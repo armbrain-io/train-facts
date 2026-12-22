@@ -36,3 +36,7 @@ id,field,old value,new value,reason
 102-029,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
 102-030,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
 102-031,record,,partial,"offline check only, source not reopened: 'tourists they had been losing' in the summary is not in the quotes"
+102-037,event_type,crime,scandal,type not in the allowed list
+102-038,event_type,weather,storm,type not in the allowed list
+102-039,event_type,engineering,business,type not in the allowed list
+102-040,event_type,people,wreck,type not in the allowed list

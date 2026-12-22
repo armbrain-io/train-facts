@@ -1,2 +1,13 @@
 id,field,old value,new value,reason
 99-001,record,,partial,"offline check only, source not reopened: no report from the time found; only a 2017 local history page retelling a life story; facts rows word place, people and how_it_ended a little differently from the main row."
+99-001,event_date,1868,1868-02-25,"page says Shrove Tuesday 1868; Easter fell on 12 April 1868, so Shrove Tuesday was 25 February"
+99-001,facts.event_date,1868-02-25,"1868-02-25 (page: Shrove Tuesday 1868; day worked out from Easter, 12 April 1868)",worked-out date noted as such
+99-001,date_precision,year,day,date worked out
+99-001,record,,checked,"local history page reopened: Shrove Tuesday 1868, rails unbolted on frozen track, drink, asleep, midday train from Wil with three rail wagons, a day and a night, 25 minutes late match; retold from a life story printed 1984"
+99-002,writing-notes.what_came_out_later,Experts found the bridge too weakly designed from the start; it had been built by the firm of Gustave Eiffel. The federal court cleared the company of gross negligence. Bridge building rules followed a year later.,"Experts found the bridge too weakly designed from the start; it had been built by the firm of Gustave Eiffel. A first civil court found gross negligence by the company, but the federal court later ruled for the railway. The first Swiss bridge-building standard followed a year later.",the page names both rulings
+99-002,record,,checked,"all three pages reopened: 73 dead, 41 badly and 91 lightly hurt, 171 in the later account, two million, 2:15 departure, singing festival, Paris express, diver, air brake match; periodical still not named on the page"
+99-003,record,,checked,"Wikisource transcription reopened; (article page, 388 and 391): 28 May at noon, tarred rope, Brügger, Gisiger, Munzinger, Pressel, Brassey and 5 million, 52 and 11 dead, bayonets, about six days match"
+99-004,record,,checked,"Wikisource transcription reopened; (article page) 19 September, about two kilometres, more than 400 guests, fog, Strasser, Steiner, sons and daughter, 1904, some 500 metres of tunnel match"
+99-005,record,,checked,"Wikisource issue page (1859, no. 13) reopened: Albrecht, hydrogen, 20 people and 10 Centner, 5 and 10 francs, 2 million, rain and snow water as ballast match; his first name was not seen in the answer"
+99-006,record,,checked,"Wikisource transcription reopened; 17 August of the year before (1888), directors, three instruments, fireworks over the storm, food store match"
+99-014,record,,checked,"Wikisource transcription reopened; (article page) December 1894 concession, safety condition, 66-metre lift, 26 per cent match; the page says the line runs in tunnel to the summit with stations at Eiger and Mönch"

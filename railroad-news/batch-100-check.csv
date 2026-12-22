@@ -3,3 +3,7 @@ id,field,old value,new value,reason
 100-002,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
 100-003,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
 100-004,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
+100-011,event_type,engineering,business,type not in the allowed list
+100-012,event_type,military,daily life,type not in the allowed list
+100-014,event_type,people,daily life,type not in the allowed list
+100-015,event_type,crime,scandal,type not in the allowed list

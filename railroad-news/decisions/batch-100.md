@@ -24,3 +24,7 @@
 - chroniclingamerica.loc.gov, which forwards to loc.gov
 - The shared web search and page fetch were rate limited for most of the hour.
 - Pictures still to be searched for: 100-001, 100-002, 100-003, 100-004, 100-005, 100-006, 100-007, 100-008, 100-009, 100-010, 100-011, 100-012, 100-013, 100-014, 100-015
+
+## Source recheck, 2026-12-22
+0 of 15 records rechecked against reopened sources; details in batch-100-check.csv. Not rechecked: 100-001, 100-002, 100-003, 100-004, 100-005, 100-006, 100-007, 100-008, 100-009, 100-010, 100-011, 100-012, 100-013, 100-014, 100-015.
+- Recheck 2026-12-22: nebnewspapers.unl.edu answered every one of the 11 cited OCR pages with an error (client_error), so no record in this batch could be compared with its page. Not tried again. Offline: event types outside the allowed list were corrected.

@@ -17,3 +17,10 @@ id,field,old value,new value,reason
 101-014,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
 101-015,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
 101-016,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+101-017,event_type,fire,daily life,type not in the allowed list
+101-018,event_type,crime,scandal,type not in the allowed list
+101-019,event_type,labor,daily life,type not in the allowed list
+101-020,event_type,weather,storm,type not in the allowed list
+101-001,record,,checked,"Wikisource transcription of the Dresdner Journal of 2 January 1906 reopened: washroom, north hall, 1 January, 10 Pf. match"
+101-002,record,,checked,"same page reopened: extra train ahead of the 7:20 to Leipzig by Riesa, end of the holiday traffic match"
+101-005,record,,checked,"Wikisource issue page (1868, no. 13) reopened: 31 January, Auerbach-Falkenstein, snow, blankets, bread and wine, soldiers, 500 to 600 workers, line free at midday on 2 February match"

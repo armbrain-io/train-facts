@@ -43,3 +43,4 @@
 
 ## Source recheck, 2026-12-22
 12 of 18 records rechecked against reopened sources; details in batch-98-check.csv. Not rechecked: 98-004, 98-005, 98-007, 98-009, 98-010, 98-012.
+- Recheck 2026-12-22: about half of the de.wikisource.org pages and all Wikimedia Commons file pages answered "url_not_found" to the page reader (not a block). Where the article page or issue page on the same site opened, it was used. The records left over were not removed.

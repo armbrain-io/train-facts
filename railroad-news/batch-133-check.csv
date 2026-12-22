@@ -1,0 +1,25 @@
+id,field,old value,new value,reason
+133-001,event_date,1881,1881-02,Le Temps of 21 February 1881 reports the vote
+133-001,date_precision,year,month,as above
+133-001,facts:event_date:value,1881,1881-02,as above
+133-001,how_it_ended,"Bill passed by the Chamber, 325 to 96","Bill passed by the Chamber, 325 to 96; it had to go back to the Senate over a change of wording",page reopened
+133-001,facts:how_it_ended:value,passed,"Bill passed by the Chamber, 325 to 96; it had to go back to the Senate over a change of wording",page reopened
+133-012,writing-notes:confidence,medium,low,date not found on the reopened page
+133-010,writing-notes:confidence,medium,low,date not found on the reopened page
+133-001,record,,checked,"page reopened: Le Temps 21 February 1881, 325 to 96 agree; month added"
+133-002,record,,checked,"page reopened: 6 July 1885, whole line agree; the 1927 cost page was not reopened, so the 22,244,000 francs was not compared"
+133-003,record,,checked,"page reopened: 9 October to 10 December 1890, barges over about 3 km agree"
+133-004,record,,checked,"page reopened: July and August 1900, normal on 15 December agree"
+133-005,record,,checked,"page reopened: 20 April against 22 April, lunch at Kelle, first stone, station opened July 1909 agree"
+133-007,record,,checked,"page reopened: ten hours, Sor, 9 October 1897 agree"
+133-008,record,,checked,"page reopened: 31 July 1889, Albert Thys agree"
+133-009,record,,checked,"page reopened: Barbados workers 1892, seven dead at Matadi agree"
+133-010,record,,partial,"the station opening dates (Mpozo 30 June, Palabala 10 December 1892) were not in the copy of the page the tool holds; not confirmed"
+133-011,record,,partial,"completion in 1898 and 1,932 deaths agree; the day 8 July 1898 was not in the copy of the page the tool holds"
+133-012,record,,partial,"rebuilding to 1,067 mm from 1923 to 1931 and forced labour agree; the day 24 December 1931 was not in the copy of the page the tool holds"
+133-013,record,,checked,page reopened: 30 July 1898 agrees
+133-001,duplicate,,same event as 90-001 and 96-023,not merged; keep one or merge
+133-002,duplicate,,same event as 90-003 and 96-022,not merged; keep one or merge
+133-003,duplicate,,same event as 90-005 and 96-020,not merged; keep one or merge
+133-004,duplicate,,same event as 90-010 and 96-021,not merged; keep one or merge
+133-005,duplicate,,same event as 90-013,not merged; keep one or merge

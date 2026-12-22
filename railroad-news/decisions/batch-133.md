@@ -16,3 +16,6 @@
 Working notes: newspaper items were read as transcriptions on entreprises-coloniales.fr, not as page images, so page numbers are blank and spelling slips in quotes may be the transcription's. ID 133-006 was dropped before release and is not reused.
 
 Sites: Papers Past answered the page fetcher with an automated bot-protection page, so it was skipped. The hourly page-fetch limit and the search limit cut the work short.
+
+## Check, 2026-12-22 15:40Z
+9 of 12 records compared with reopened pages. 010, 011 and 012 are open: the station opening days were not in the page copy the tool holds. Repeats (not merged): 001 = 90-001 and 96-023, 002 = 90-003 and 96-022, 003 = 90-005 and 96-020, 004 = 90-010 and 96-021, 005 = 90-013.

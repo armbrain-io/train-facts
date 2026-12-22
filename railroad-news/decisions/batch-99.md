@@ -33,3 +33,7 @@
 - picture not searched for lack of time: 99-013
 - 99-014: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. Printed about May 1895, some five months after the grant. A plan, not the line as built: see 99-004 for the first opening in 1898. "Bern" in a headline idea stands for the Swiss authorities.
 - picture not searched for lack of time: 99-014
+
+## Source recheck, 2026-12-22
+7 of 14 records rechecked against reopened sources; details in batch-99-check.csv. Not rechecked: 99-007, 99-008, 99-009, 99-010, 99-011, 99-012, 99-013.
+- Recheck 2026-12-22: about half of the de.wikisource.org pages and all Wikimedia Commons file pages answered "url_not_found" to the page reader (not a block). Where the article page or issue page on the same site opened, it was used. The records left over were not removed.
