@@ -49,11 +49,46 @@ record_ids,problem,detail,found_by
 61-024,contradictory count,"86 injured in one source; another records 29 serious injuries, as the record notes",tagging pass
 62-007,contradictory count,"27 dead in one source and 26 in another, as the record notes",tagging pass
 62-008,contradictory count,"14 dead in one source and 13 in another, as the record notes",tagging pass
+113-001,contradiction within record,Chinese text says people were hurt; the English translation on the source page says nobody was harmed,tagging pass
+153-001,contradiction within record,"what_came_out_later speaks of four, not five, deaths from an explosion, but the record never mentions an explosion; killed says 2",tagging pass
+158-002;159-001,"same name, different companies",Great Northern is a British company in 158-002 and a United States one in 159-001; tagged with the country in brackets,tagging pass
+158-001;158-002;153-004,country labelled different ways,"Scottish places have country Britain in some records (158-001, 158-002, 171-005) and Scotland in others (153-003, 153-004, 153-005)",tagging pass
+171-004,date conflict between sources,The two reports disagree on whether Jack was hit on Friday morning or late the evening before,tagging pass
+178-002;47-001,likely duplicate,Both tell the story of the station dog Lampo and his death on 1961-07-22; 47-001 is dated from his arrival in August 1953,tagging pass
+74-003;74-005,contradiction,74-003 says the Singapore-Kranji line was completed by 1 January 1903; 74-004 and 74-005 say it only reached Woodlands on 10 April 1903,tagging pass
+74-004;74-005,contradiction,Source pages differ on whether passengers rode to Woodlands before 10 April 1903,tagging pass
+74-016,contradiction,"Sources give $5.9 million or $5.5 million, different lengths, and 1965 or 1966 for the Jurong line opening",tagging pass
+77-007;77-004,contradiction,Formal opening dated 1892-09-26 but a 1992 report gives 22 October 1892 for the first passenger train; centenary was held 1992-10-21,tagging pass
+83-001,contradiction,Death toll given as 236 in the killed field; the same later article also gives 142,tagging pass
+80-001,contradiction,"Perner is said to be hurt a week after regular service began, but the later note says the track was still being built",tagging pass
+179-002,spelling,Guilkhera is also spelled Guilkhers in one paper,tagging pass
+74-016;74-017;74-018,naming clash,Malayan Railway and Keretapi Tanah Melayu may be the same company; checker to confirm,tagging pass
+77-006,date or status,Event is dated 2023-08-18 as an opening but the summary only says the line was due to open; confirm it opened that day,tagging pass
+101-001;101-002,possible duplicate,same day (1906-01-01) and same railroad; confirm these are different events,cross-batch check
+177-002;53-004,possible duplicate,same day (2020-11-02) and same railroad; confirm these are different events,cross-batch check
 56-001;56-003,possible duplicate,same day (1872-10-14) and same railroad; confirm these are different events,cross-batch check
 01-025,date order,first_reported 1856-01-12 is before event_date 1856-01-30,cross-batch check
 01-033,date order,first_reported 1859-10-14 is before event_date 1859-10-20,cross-batch check
 14-006,empty field,place,cross-batch check
 14-010,empty field,place,cross-batch check
+153-003,empty field,place,cross-batch check
+153-005,empty field,place,cross-batch check
+153-006,empty field,place,cross-batch check
+155-003,empty field,place,cross-batch check
+171-002,empty field,"place, country",cross-batch check
+171-003,empty field,"place, country",cross-batch check
+177-001,empty field,place,cross-batch check
+179-001,empty field,event_date,cross-batch check
+179-002,empty field,event_date,cross-batch check
+179-003,empty field,event_date,cross-batch check
+179-004,empty field,event_date,cross-batch check
+180-001,empty field,event_date,cross-batch check
 31-011,empty field,place,cross-batch check
+56-007,empty field,"event_date, place",cross-batch check
+77-006,date order,first_reported 2023-08-17 is before event_date 2023-08-18,cross-batch check
+89-002,empty field,place,cross-batch check
+89-003,empty field,place,cross-batch check
+89-005,empty field,place,cross-batch check
+89-007,empty field,place,cross-batch check
 01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (48); Republic of Texas (4); United States (27); Texas (3) (ids are one example of each),cross-batch check
 ,naming clash,Houston Tap Railroad and Houston Tap and Brazoria Railroad are listed separately in companies.csv; checker to decide whether to merge,cross-batch check
