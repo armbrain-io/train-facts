@@ -12,3 +12,7 @@
 - Every record rests on one Wikipedia source each; quotes came through the fetch tool's small model and should be rechecked against the page.
 - Coordinates for Vlissingen (51 26 39 N, 3 35 44 E) and Twello (52 14 17 N, 6 6 0 E) turned into decimals from the Wikipedia pages.
 - "Sunday" in 52-002 worked out from the calendar date 10 August 1856.
+- BROWSER PASS 06:17-06:52 UTC. 1839 opening: the newspaper text comes from a 1964 magazine reprint (Onze Taal, via DBNL), whose own source was Tussen de Rails, May 1964. The paper of 21 Sept says "Heden" (today); the opening date 20 Sept is from the Canon of the Netherlands, so the report was written the evening before print.
+- 1903 March: The Hague used as place (seat of government); the Spectator reports the German protest at second hand from The Times.
+- 1909 standard time: the Canon page says The Hague clocks were ahead of Zwolle, which looks the wrong way round (Zwolle lies further east), so not repeated.
+- collectiezeeland.nl opens in the browser but shows only a small scan with no text. Scan not viewed: 52-007.

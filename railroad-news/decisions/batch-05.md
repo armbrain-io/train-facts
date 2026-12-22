@@ -6,3 +6,11 @@
 - WebFetch hourly limit was used up at about 05:05 UTC (shared by all sessions); no page could be opened until 06:00 UTC.
 - WebSearch also returned rate-limit errors at 05:04 and again at 05:06 UTC after a wait. Stopped at 3 records. 24 unopened pages are in leads-05.csv to start from when fetches return.
 - Validator ran OK. No independent checker run; batch is unfinished.
+- 05-004: paper dated Thursday 1907-06-13 says 'ten o'clock Monday morning' = 1907-06-10. Volunteer transcription, not the scan: scan not viewed.
+- 05-005: day worked out from the column: Hillsboro, Waco, Temple and Austin follow 'the next morning' after 5 April 1905, so 6 April. Source is a modern newspaper history column.
+- no report from the time found: 05-005
+- no report from the time found: 05-006
+- no report from the time found: 05-007
+- 05-008: the page gives two dates (July 1 and June 28, 1908); both kept, confidence low.
+- no report from the time found: 05-008
+- no report from the time found: 05-009
