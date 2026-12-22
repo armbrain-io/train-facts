@@ -8,7 +8,7 @@
 - 01-008 date: report is headed "Sandy Point, Brazoria Co., June 25, '56".
 - no report from the time found: 01-009 (told in a company history printed 1 June 1859)
 - 01-011 date: item under Friday, February 10, 1860 says "yesterday" = 9 February 1860.
-- 01-012 date: announced under Friday, August 8, 1856; day of the settlement not given, so month only. PRINT DATE CHECK: weekly issue date taken from order of issues (see below).
+- 01-012 date: announced under Friday, August 8, 1856; day of the settlement not given, so month only. Weekly issue date 13 August 1856 read on the masthead.
 - 01-013: "Red River Railroad" is the paper's own wording; the company is called Houston and Texas Central in the January 1857 report.
 - 01-014 date: letter dated Huntsville, January 15, 1857 says the start was "some thirty-six to fifty hours since" on a winter morning; 13 January 1857 worked out from that, confidence medium.
 - no report from the time found: 01-015 (told by a friendly paper on 1 June 1859; the story of who spread the rumor is that paper's claim)
@@ -19,3 +19,7 @@
 - 01-021: the event is the editorial itself, so event date = print date.
 - 01-022 date: notice says "On the 20th of December, AD 1839". It carried a first run mark of 24 December; the copy opened is 4 January 1840. The fourth director's name (William ...) is hidden by the binding and left out.
 - 01-023 date: item under Friday, September 17, 1858; the appointment day itself is not given.
+- 01-024 date: invitation and reply dated Galveston, November 1st, 1852, for "this evening"; the item, taken from the Galveston News, says the event was "last night". event_type "famous passenger" is the nearest value for a dinner in honor of a public figure.
+- 01-025: this is a planned event announced beforehand ("on the 30th inst."); confidence medium because no report of the day itself was read. The word Rail Road is spelled two ways in the item.
+- 01-026 date: paper of Wednesday 12 October 1853 says McLeod "returned on Wednesday"; the item seems copied from a Galveston paper of the week before, so 5 October 1853 is worked out, confidence medium. First name Hugh for McLeod and Paul for Bremond come from the 24 September 1853 Gazette page used in 01-002.
+- 01-027 date: item stands under Saturday, April 21, 1860 and says "Thursday" = 19 April 1860.
