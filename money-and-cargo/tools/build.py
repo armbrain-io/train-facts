@@ -21,7 +21,7 @@ COLS = {
  "shipments": "id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary",
 }
 PREFIX = {"rates":"RATE","fares":"FARE","wages":"WAGE","costs":"COST","accounts":"ACCT","shipments":"SHIP"}
-KEYS = {"rates":["country","railroad","year","cargo","from_place","to_place","rate_kind","per_unit"],
+KEYS = {"rates":["country","railroad","year","cargo","from_place","to_place","distance","rate_kind","per_unit"],
         "fares":["country","railroad","year","class","from_place","to_place","per_unit"],
         "wages":["country","railroad","year","job","per_unit"],
         "costs":["country","railroad","year","item","per_unit"],

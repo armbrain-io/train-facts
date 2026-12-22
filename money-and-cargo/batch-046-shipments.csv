@@ -1,0 +1,22 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-046-001,Australia,Queensland Railways,1900,,General merchandise,"295,358",tons,,,"388,251",British pounds,Carried in the year ended 30 June 1900.
+SHIP-046-002,Australia,Queensland Railways,1900,,Agricultural produce,"351,026",tons,,,"119,404",British pounds,Carried in the year ended 30 June 1900.
+SHIP-046-003,Australia,Queensland Railways,1900,,Wool,"32,472",tons,,,"111,256",British pounds,"Carried in the year ended 30 June 1900. The source says drought and dead sheep cut wool, while starving stock and fodder moved at rates that did not pay."
+SHIP-046-004,Australia,Queensland Railways,1900,,Coal,"417,601",tons,,,"53,512",British pounds,Carried in the year ended 30 June 1900.
+SHIP-046-005,Australia,Queensland Railways,1900,,Minerals other than coal,"161,154",tons,,,"20,701",British pounds,Carried in the year ended 30 June 1900.
+SHIP-046-006,Australia,Queensland Railways,1900,,Timber,"431,024",tons,,,"89,949",British pounds,Carried in the year ended 30 June 1900.
+SHIP-046-007,Australia,Queensland Railways,1900,,Live stock,,,,,"167,153",British pounds,"Carried in the year ended 30 June 1900. The railway did not record the weight of live stock. The source says drought and dead sheep cut wool, while starving stock and fodder moved at rates that did not pay."
+SHIP-046-008,Australia,South Australian Railways,1900,,Minerals,"793,998",tons,,,"340,811",British pounds,Carried in the source's year 1900 (elsewhere the chapter's railway years end 30 June).
+SHIP-046-009,Australia,South Australian Railways,1900,,Grain,"126,027",tons,,,"41,398",British pounds,Carried in the source's year 1900 (elsewhere the chapter's railway years end 30 June).
+SHIP-046-010,Australia,South Australian Railways,1900,,Wool,"19,196",tons,,,"23,910",British pounds,Carried in the source's year 1900 (elsewhere the chapter's railway years end 30 June).
+SHIP-046-011,Australia,South Australian Railways,1900,,Live stock,"29,410",tons,,,"62,998",British pounds,Carried in the source's year 1900 (elsewhere the chapter's railway years end 30 June).
+SHIP-046-012,Australia,South Australian Railways,1900,,all traffic from the Broken Hill mining district,"647,069",tons,Barrier District of New South Wales,,"450,019",British pounds,"Mining district traffic from across the colonial border, on its way to the ports. The money is for all traffic passing through Cockburn at the border."
+SHIP-046-013,Australia,New South Wales Government Railways,1900,,"Coal, coke, and shale","3,406,769",tons,,,,,"Carried in the year ended 30 June 1900, on average 15.93 miles."
+SHIP-046-014,Australia,New South Wales Government Railways,1900,,Firewood,"204,820",tons,,,,,"Carried in the year ended 30 June 1900, on average 28.95 miles."
+SHIP-046-015,Australia,New South Wales Government Railways,1900,,"Grain, flour, &c.","361,052",tons,,,,,"Carried in the year ended 30 June 1900, on average 169.95 miles."
+SHIP-046-016,Australia,New South Wales Government Railways,1900,,"Hay, straw, and chaff","118,631",tons,,,,,"Carried in the year ended 30 June 1900, on average 176.39 miles."
+SHIP-046-017,Australia,New South Wales Government Railways,1900,,Wool,"84,678",tons,,,,,"Carried in the year ended 30 June 1900, on average 247.30 miles."
+SHIP-046-018,Australia,New South Wales Government Railways,1900,,Live stock,"188,595",tons,,,,,"Carried in the year ended 30 June 1900, on average 243.88 miles."
+SHIP-046-019,Australia,New South Wales Government Railways,1881,,all goods and live stock,"2,033,850",tons,,,"955,551",British pounds,All goods for the year.
+SHIP-046-020,Australia,Queensland Railways,1881,,all goods,"161,008",tons,,,"235,100",British pounds,All goods for the year. The weight leaves out live stock but the money includes it.
+SHIP-046-021,Australia,Western Australian Government Railways (State lines),1887,,all goods,"52,151",tons,,,"20,380",British pounds,All goods for the year.
