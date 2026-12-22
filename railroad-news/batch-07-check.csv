@@ -129,3 +129,58 @@ id,field,old value,new value,reason
 07-032,record,partial,fixed,"Page reopened; July 1970, soldiers and outcome match. One word corrected."
 07-033,record,partial,ok,Both pages reopened; September 21 and September 20 match.
 07-034,record,partial,ok,"Page reopened (stored copy); 1969, 1972 and 1976 match."
+07-035,facts.killed.exact_quote,,"An engineer, who was operating a locomotive on bowl track 17, died as a result of burns received in the accident.",Fact row had no quote; copied from the reopened page.
+07-035,facts.injured.exact_quote,,1 person died and 235 were injured.,Fact row had no quote; copied from the reopened page.
+07-036,facts.place.exact_quote,,"Marfa, Texas (Rear platform, 6:35)",Fact row had no quote; copied from the reopened page.
+07-037,facts.place.exact_quote,,"Sierra Blanca, Texas (Rear platform, 3:40 p.m.)",Fact row had no quote; copied from the reopened page.
+07-038,facts.place.exact_quote,,"Sanderson, Texas (Rear platform, 10:05 p.m.)",Fact row had no quote; copied from the reopened page.
+07-039,facts.how_it_ended.exact_quote,,"the last run of the Dallas/White Rock/Denton connection to the Texas Chief would be on Friday, July 19, 1968.","Fact row had no quote; copied from the reopened page. From a reader comment citing a paper of July 18, 1968."
+07-039,facts.place.exact_quote,,"opened on December 5, 1955 on Jupiter Road",Fact row had no quote; copied from the reopened page.
+07-040,facts.event_date.exact_quote,,"Southern Pacific crewmen assist Diboll second graders aboard train number 26 to Lufkin on May 11, 1949.",Fact row had no quote; copied from the reopened page.
+07-041,event_type,famous passenger,daily life,"Carl Vinson was the railroad's conductor, not a famous passenger."
+07-041,people_named,Carl Vinson,Carl Vinson (conductor); Haskell Welch (photographer),The caption calls Vinson the conductor of this railroad.
+07-041,facts.people_named.exact_quote,,"Carl Vinson, Conductor, Moscow, Camden & San Augustine Railway.",Fact row had no quote; copied from the reopened page.
+07-041,summary,Carl Vinson took a ride on the seven-mile sawmill railroad between Moscow and Camden. Its passenger car had started life on Long Island in 1898.,"Photographer Haskell Welch of Beaumont rode the seven-mile sawmill railroad between Moscow and Camden and pictured conductor Carl Vinson at work, setting the handbrake. The line's passenger coach had started life on Long Island in 1898.",Old text did not match the reopened page. Vinson was the conductor.
+07-041,notes.what_was_known_that_day,An important visitor rode a tiny line.,"A photographer was riding the tiny line with its conductor, Carl Vinson.",Old text did not match the reopened page.
+07-041,notes.what_came_out_later,Its last steam engine was retired in 1965.,A state marker calls it the shortest mixed-train railroad in Texas.,The date for the last steam engine was not on the opened pages.
+07-041,notes.headline_ideas,"Big man, little railroad (new); Seven miles in a Long Island coach (new); Moscow to Camden, all aboard (new)","One conductor, seven miles (new); Seven miles in a Long Island coach (new); Moscow to Camden, all aboard (new)",First idea treated the conductor as a famous visitor.
+07-042,summary,A small Cessna airplane came down on the Southern Pacific tracks in the south of Lufkin. Nobody was seriously hurt.,"A Cessna 182 ran out of gas, hit a utility pole and landed upside down on the Southern Pacific tracks in south Lufkin. The pilot, his wife and three small children all got out uninjured.",More exact wording from the reopened page.
+07-042,notes.headline_ideas,Wrong runway: plane lands on rails (new); Cessna blocks the freight (new); Pilot walks away from the tracks (new),Wrong runway: plane lands on rails (new); Out of gas and on the tracks (new); Family of five walks away (new),Page does not say a freight was blocked.
+07-043,summary,A lumber company railroad ran weekend steam rides between Diboll and Lufkin to raise money for the town festival. The trips were a hit and were repeated in 1968.,"The Texas South-Eastern ran weekend excursions between Diboll and Lufkin in the fall to raise money for the Diboll Day celebration. Diesel engines pulled second-hand coaches, and the trips were run again in 1968.","The page says diesel-electric engines, not steam."
+07-043,facts.event_date.exact_quote,,management decided to run weekend excursion trains during the falls of 1966 and 1968,Fact row had no quote; copied from the reopened page.
+07-043,notes.what_was_known_that_day,Steam engines were being used for fun rather than logs.,A line that had dropped regular passenger service in 1942 was carrying riders again.,Old text did not match the reopened page.
+07-043,notes.what_came_out_later,Engine 110 went to the Lufkin zoo in 1970.,The excursions were run again in 1968.,Engine 110 is a different story (07-044).
+07-043,notes.headline_ideas,Log train takes the family out (new); Steam for the Diboll fair (new); Ride the rails for the town (new),Log line takes the family out (new); Weekend trains for Diboll Day (new); Ride the rails for the town (new),"Engines were diesels, not steam."
+07-043,notes.player_link,Old engines can earn goodwill at weekends.,A freight line can earn goodwill with a few weekend excursions.,"Engines were diesels, not old steam engines."
+07-044,railroad,Texas South-Eastern,,The page does not link Texas South-Eastern to engine 110; it was built for the Angelina County Lumber Company.
+07-044,facts.railroad,None,removed,The page does not link Texas South-Eastern to engine 110.
+07-044,facts.event_date.exact_quote,,It has been on static display at Lufkin's Ellen Trout Zoo since July 1970.,Fact row had no quote; copied from the reopened page.
+07-044,summary,Logging engine 110 was given to the city and parked at the Lufkin zoo for children to look at. It had spent its working life hauling pine through East Texas.,Logging engine 110 was given to the city of Lufkin by a forest products company and put on show at the zoo. It had been built in 1924 for the Angelina County Lumber Company.,Reworded to what the reopened page says.
+07-045,facts.people_named.exact_quote,,"Retiring from Santa Fe Railway will be Perry Q. Jackson, a messenger and former assistant agent,",Fact row had no quote; copied from the reopened page.
+07-046,summary,A Katy fireman who had shoveled coal on the Denison and Hillsboro run was retiring. A reporter noticed that the big hands that once held the shovel had gone soft.,A former Katy railroad man looked back on the days when he shoveled coal into the firebox on the run between Denison and Hillsboro. The paper noticed that his big hands had since gone soft.,The page calls him an ex-railroader; it does not say he was just retiring.
+07-046,notes.what_was_known_that_day,An old fireman was leaving the railroad.,A former fireman was recalling the old days.,The page does not say he was just retiring.
+07-046,notes.headline_ideas,The shovel hangs up (new); Big hands gone soft (new); Last day on the Denison run (new),The shovel days (new); Big hands gone soft (new); He fed the Katy firebox (new),The page does not describe a last day at work.
+07-046,pictures.P013.description,Retiring Katy railroad man,Former Katy railroad man in a suit and bow tie,"Page says ex-railroader, not retiring."
+07-047,facts.event_date.exact_quote,,"A 54-year railroad career, all of it spent in Fort Worth, ended last week for Ward C. Alcorn of 3025 Mims",Fact row had no quote; copied from the reopened page.
+07-048,facts.place.exact_quote,,as Arlington football fans ride a special train to Terrell.,Fact row had no quote; copied from the reopened page.
+07-049,facts.place.exact_quote,,The underground tracks will run from parking area to Leonards department store.,Fact row had no quote; copied from the reopened page.
+07-049,notes.what_came_out_later,"The line ran on under later owners into the 2000s, to be checked in the 1976-today batch.",The subway made its last run in August 2002 (see 08-014).,"Replaced a line marked ""to be checked""."
+07-050,facts.people_named.exact_quote,,"left to right are Freeman Clifton, John Tarleton, Vaughan Moore, and C.E. Franks.",Fact row had no quote; copied from the reopened page.
+07-050,summary,Albany rolled a home-made copy of a Texas Central train through its Fandangle parade. Four local men rode it in place of a crew.,"A replica of a Texas Central train, built by Marshall Young, Inc., went through Albany in the Fandangle parade. Four men are named in the picture with it.",The page names the builder; it does not say home-made or that the men were local.
+07-050,notes.headline_ideas,Town builds its own train (new); Fandangle engine needs no coal (new); All aboard down Main Street (new),Old Central rides again in Albany (new); Fandangle engine on parade (new); All aboard down Main Street (new),"The page credits a company, not the town, with building it."
+07-035,record,partial,ok,"Federal report reopened (stored copy); date, one dead, 235 hurt, 231 cars, $13,364,085 total and causes match."
+07-036,record,partial,ok,"Page reopened; date, stop, belt and hatband and quote match."
+07-037,record,partial,ok,"Page reopened; date, stop and quote match."
+07-038,record,partial,ok,"Page reopened; date, 10:05 p.m. and quote match."
+07-039,record,partial,ok,"Page reopened; date, christening, lake water and 25-year claim match; the 1968 end is from a reader comment."
+07-040,record,partial,ok,"Page reopened; date, train 26 and class match."
+07-041,record,partial,fixed,"Both pages reopened; 1961, route, seven miles and coach match. Vinson was the conductor; record corrected."
+07-042,record,partial,fixed,Page reopened; date and place match. Details corrected.
+07-043,record,partial,fixed,"Page reopened; 1966, 1968, route and purpose match. Engines were diesels; record corrected."
+07-044,record,partial,fixed,"Page reopened; engine, July 1970 and zoo match. Wrong railroad removed."
+07-045,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-046,record,partial,fixed,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. Retirement claim removed."
+07-047,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-048,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-049,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-050,record,partial,fixed,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. Builder and riders corrected."

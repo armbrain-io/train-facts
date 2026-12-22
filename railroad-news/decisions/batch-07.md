@@ -96,3 +96,6 @@
 
 ## Checker pass, 2026-12-22T11:08:09Z
 - Still to reopen: 07-035, 07-036, 07-037, 07-038, 07-039, 07-040, 07-041, 07-042, 07-043, 07-044, 07-045, 07-046, 07-047, 07-048, 07-049, 07-050. Work continues.
+
+## Checker pass, 2026-12-22T11:17:40Z
+- All records rechecked against reopened sources. 
