@@ -1,0 +1,4 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-049-001,New Zealand,,1892,everyday price,bread,5d.,GBP (d),other: loaf,"Canterbury average, 5d a loaf in 1892. The online text prints the loaf size as '41b.', which looks like a misread 4lb."
+COST-049-002,New Zealand,,1892,everyday price,sugar,3d.,GBP (d),pound,"Canterbury average, 3d a pound in 1892."
+COST-049-003,New Zealand,,1892,everyday price,"flour, wholesale",10,GBP,"other: ton of 2,000 lb","Hawke's Bay average wholesale price, £10 a ton of 2,000 lb in 1892."

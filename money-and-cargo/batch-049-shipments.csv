@@ -1,0 +1,19 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-049-001,New Zealand,New Zealand railways,1893,,wool,96842,tons,,,,,"Wool carried over the railways in the 'past year', which the chapter gives as the year to 31 March 1893."
+SHIP-049-002,New Zealand,New Zealand railways,1893,,timber and firewood,257096,tons,,,,,"Timber and firewood carried over the railways in the 'past year', which the chapter gives as the year to 31 March 1893."
+SHIP-049-003,New Zealand,New Zealand railways,1893,,grain,523637,tons,,,,,"Grain carried over the railways in the 'past year', which the chapter gives as the year to 31 March 1893."
+SHIP-049-004,New Zealand,New Zealand railways,1893,,minerals,884031,tons,,,,,"Minerals carried over the railways in the 'past year', which the chapter gives as the year to 31 March 1893."
+SHIP-049-005,New Zealand,Grey mouth Section,,,coal and coke,168000,tons,,,,,"Coal and coke over the Grey mouth Section on the West Coast in 'last year'. The chapter is in the 1893 Year-book; the sentence itself gives no year, so it is left empty."
+SHIP-049-006,New Zealand,Westport line,,,coal and coke,201000,tons,,,,,"Coal and coke over the Westport line on the West Coast in 'last year'. The chapter is in the 1893 Year-book; the sentence itself gives no year, so it is left empty."
+SHIP-049-007,New Zealand,Government railways,1879–80,,"cattle, sheep and pigs",285209,other: head,,,,,Animals carried in the financial year 1879–80; the column is headed 'No.'.
+SHIP-049-008,New Zealand,Government railways,1892–93,,"cattle, sheep and pigs",1393457,other: head,,,,,Animals carried in the financial year 1892–93; the column is headed 'No.'.
+SHIP-049-009,New Zealand,,2006-07,,dairy products inc milk,2.20,million tonnes,,,,,Dairy products inc milk: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded.
+SHIP-049-010,New Zealand,,2006-07,,meat,0.48,million tonnes,,,,,Meat: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded.
+SHIP-049-011,New Zealand,,2006-07,,logs and woodchips,1.29,million tonnes,,,,,Logs and woodchips: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded.
+SHIP-049-012,New Zealand,,2006-07,,"timber, wood products and pulp and paper",1.41,million tonnes,,,,,"Timber, wood products and pulp and paper: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded."
+SHIP-049-013,New Zealand,,2006-07,,horticultural products,0.13,million tonnes,,,,,Horticultural products: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded.
+SHIP-049-014,New Zealand,,2006-07,,coal,4.07,million tonnes,,,,,Coal: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded.
+SHIP-049-015,New Zealand,,2006-07,,aluminium and steel,0.36,million tonnes,,,,,Aluminium and steel: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded.
+SHIP-049-016,New Zealand,,2006-07,,"chemicals, fertiliser and minerals",0.21,million tonnes,,,,,"Chemicals, fertiliser and minerals: study estimate of rail tonnage in 2006-07. The table's other columns are a forecast for 2031 and are not recorded."
+SHIP-049-017,New Zealand,,2017/18,,coal,1.85,million tonnes,,,,,"All coal carried by rail in 2017/18, about 54 per cent of the coal moved in the country."
+SHIP-049-018,New Zealand,,2017/18,,coal for export,1.26,million tonnes,Ngakawau (and some other places) on the West Coast,Lyttelton,,,Export coal hauled by rail from the West Coast to the port of Lyttelton; part of the 1.85 million tonnes of rail coal.

@@ -1,0 +1,7 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-049-001,New Zealand,,1892,farm-labourers,6/,GBP (s),day,,without board,Taranaki,"6s a day without board in Taranaki in 1892. District average, not a railway pay scale."
+WAGE-049-002,New Zealand,,1892,general labourers,7/,GBP (s),day,,without board,Canterbury,"7s a day without board in Canterbury in 1892. District average, not a railway pay scale."
+WAGE-049-003,New Zealand,,1892,miners,10/,GBP (s),day,,without board,Westland (Goldfield),"10s a day without board in Westland in 1892. District average, not a railway pay scale."
+WAGE-049-004,New Zealand,,1892,shepherds,60,GBP,year,,with board,Wellington,"£60 a year with board in Wellington district in 1892. District average, not a railway pay scale."
+WAGE-049-005,New Zealand,,1892,carpenters,9/,GBP (s),day,,without board,Canterbury,"9s a day without board in Canterbury in 1892. District average, not a railway pay scale."
+WAGE-049-006,New Zealand,,1892,engine-drivers,10/,GBP (s),day,,without board,Canterbury,10s a day without board in Canterbury in 1892. Listed under Miscellaneous; the table does not say these are railway engine-drivers.
