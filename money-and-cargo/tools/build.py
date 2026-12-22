@@ -103,7 +103,7 @@ def main():
             if len(q.split()) >= 40:
                 problems.append(f"{rid}: quote of {len(q.split())} words: {q[:60]}")
         out[kind].append(r)
-        unit_for = {"amount": f"{r.get('currency','')} per {r.get('per_unit','')}", "distance": fields.get("_dunit", "miles")}
+        unit_for = {"amount": " per ".join(x for x in (r.get('currency',''), r.get('per_unit','')) if x), "distance": fields.get("_dunit", "miles")}
         for c in cols:
             if c in ("id", "summary") or r[c] == "":
                 continue

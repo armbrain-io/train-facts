@@ -32,8 +32,13 @@
 - Houston and Texas Central 1888: revenue less expenses is $426,105.35, printed net is $426,103.35. Printed net kept.
 - Fort Worth and Denver City 1888: the expense lines read as $100 more than the printed total, and the passenger count is smudged. Both are left out.
 - 1878 cotton: the eight roads add to 857,209 bales, printed total 857,109. The cattle list adds up to its printed total of 244,765.
+- Texas and Pacific 1883: revenue less expenses is $1,648,010, printed net is $1,648,007. Printed net kept.
 - 1884 Nebraska car loads: the four printed totals add to 395, the grand total says 396. One row (Cisco) is unclear and left out.
 
 ## Gaps
 
 - Nothing was found for 1836-1858. No railroad crew wages, class-by-class fares or tariffs by cargo were found on open pages. The years 1866-1877 have only undated rows or none.
+
+## After the check
+- All 100 records kept. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+- The Portal to Texas History showed a robot check, so nothing from it was used.
