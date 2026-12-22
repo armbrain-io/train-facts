@@ -22,3 +22,12 @@ id,field,old value,new value,reason
 139-006,event_date,,1959-12,fact re-sourced to a page that opened
 139-006,place,,Jaffna to Colombo line,fact re-sourced to a page that opened
 139-006,first_reported,,1959-12-29 (Press; earliest report cited),fact re-sourced to a page that opened
+139-005,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. The page refuses the fetch tool now, so it was not reopened"
+139-007,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. The page refuses the fetch tool now, so it was not reopened"
+139-006,rows removed for an unverified page,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. The page refuses the fetch tool now, so it was not reopened"
+139-001,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+139-002,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+139-003,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+139-004,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+139-008,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+139-009,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today

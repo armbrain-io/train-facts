@@ -16,3 +16,5 @@ id,field,old value,new value,reason
 131-015,record,,partial,"offline check only, source not reopened: event_date rests on print date; one quote carries every field"
 131-016,record,,partial,"offline check only, source not reopened: no report from the time found; report printed 34 days after the 3 Nov dissolution; quote has ""8 millions de francs"", agrees with money"
 131-017,record,,partial,"offline check only, source not reopened: event_date rests on print date; ""after parliament put off its business"" is not in the quoted words"
+131-018,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
+131-019,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"

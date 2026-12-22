@@ -13,3 +13,9 @@ id,field,old value,new value,reason
 130-019,first_reported,1901-07-09,1901-07-11,paper was printed 11 July; 9 July is the cable date
 130-019,first_reported.value,1901-07-09,1901-07-11,paper was printed 11 July; 9 July is the cable date
 130-019,first_reported.exact_quote,"CAIRO, July 9.",,paper was printed 11 July; 9 July is the cable date
+130-002,record,removed,restored,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). The page refuses the fetch tool now, so it was not reopened"
+130-003,record,removed,restored,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). The page refuses the fetch tool now, so it was not reopened"
+130-021,record,removed,restored,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). The page refuses the fetch tool now, so it was not reopened"
+130-001,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
+130-019,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
+130-020,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"

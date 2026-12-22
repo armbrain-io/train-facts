@@ -43,3 +43,11 @@
 - - WebFetch ran out of its shared hourly budget about 05:05 UTC and WebSearch kept returning rate limits. Pictures were NOT searched for (this is not 'searched, none found').
 - - Browser: stopped at 05:56 UTC when it reported it was locked; the window was left open.
 - - Latitude and longitude are blank for all 40 records: one more WebFetch at 06:04 UTC was refused (hourly budget used up again), and no map source was opened.
+
+## Third check, 22 December 2026
+- The Portal to Texas History showed an "I'm not a robot" box that did not clear by itself. It was not clicked and the site was left, so no newspaper page was read in this round. Pages were not looked for elsewhere.
+- 01-029 and 01-030: the second check read the masthead text as 21 February 1860, which settles the "needs checking" note above as far as machine-read text can. This round could not read it again. The exact day of the 01-029 derailment is unknown (February 1860).
+- 01-031: the $40,000 price is backed by a 1907 history. 01-037: the 25 miles are backed by the same history, but it says 1858; the newspaper of May 1857 is followed.
+- 01-037 and 01-029 summaries, and the 01-008 and 01-010 writing notes, were corrected.
+- STILL NOT RECHECKED on their newspaper pages (16): 01-008, 01-017, 01-018 (totals 304 and 128 only partly read), 01-019, 01-020, 01-021, 01-022, 01-023, 01-024, 01-025, 01-026, 01-027, 01-033, 01-034, 01-038, 01-040. The batch stays "checking".
+- No repeat of these events was found in the other batches' Texas records up to 1861.

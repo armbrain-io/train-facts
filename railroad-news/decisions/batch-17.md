@@ -1,3 +1,74 @@
 # Batch 17 decisions
 
 - not started: WebFetch hourly budget ran out; leads listed, none opened
+- scan not viewed: 17-001 (machine-read text)
+- 17-001: Sunday from the company statement; print date Monday 3 July 1922, so 2 July
+- 17-001: towerman printed as both De Wald and De Walt
+- 17-001: killed: list on the page names seven, newspaper says nine, company six; final count not looked up
+- scan not viewed: 17-002 (machine-read text)
+- 17-002: human side of 17-001 kept as its own record; not a second wreck
+- scan not viewed: 17-003 (machine-read text)
+- 17-003: event date taken as print date, stories describe that day
+- scan not viewed: 17-004 (machine-read text)
+- 17-004: exact day not on the page: month only, from the print date
+- 17-004: railroad not named on the page
+- scan not viewed: 17-005 (machine-read text)
+- scan not viewed: 17-006 (machine-read text)
+- 17-006: the page gives only the dateline 26 September, no day of the week for the wreck, so month precision
+- scan not viewed: 17-007 (machine-read text)
+- 17-007: the paper of 15 September announces the opening for 20 September; that it took place was not checked
+- scan not viewed: 17-008 (machine-read text)
+- 17-008: "Monday" before Friday 15 September 1905 is 11 September
+- 17-008: total killed not on this page, left blank
+- scan not viewed: 17-009 (machine-read text)
+- 17-009: advertised in advance; that the trains ran was not checked
+- scan not viewed: 17-010 (machine-read text)
+- 17-010: "Wednesday" after Monday 8 December 1919 is 10 December
+- 17-010: headline says 17, text says 20
+- scan not viewed: 17-011 (machine-read text)
+- 17-011: "Wednesday afternoon" before Friday 1 August 1902 is 30 July
+- 17-011: read as a transcription on a local history site
+- 17-011: railroad not named in what was read
+- scan not viewed: 17-012 (machine-read text)
+- 17-012: "Monday" before Friday 5 March 1915 is 1 March
+- scan not viewed: 17-013 (machine-read text)
+- 17-013: "last week" before 27 October 1910: month only
+- scan not viewed: 17-014 (machine-read text)
+- 17-014: Sunday before Monday 31 October 1904 is 30 October
+- 17-014: transcription on nycsubway.org
+- 17-014: Hedley first name from general knowledge, check
+- scan not viewed: 17-015 (machine-read text)
+- 17-015: dateline 20 December, day of the wreck not stated: month precision
+- scan not viewed: 17-016 (machine-read text)
+- 17-016: dateline 20 December, day of the rescue not stated: month precision
+- 17-016: killed 0 means both men lived
+- scan not viewed: 17-017 (machine-read text)
+- scan not viewed: 17-018 (machine-read text)
+- 17-018: "yesterday afternoon" in a paper of 12 May 1914 is 11 May
+- 17-018: headline copied from machine-read text: OH is ON or OFF
+- scan not viewed: 17-019 (machine-read text)
+- 17-019: car capacity garbled in the machine-read text, left out; no clean sentence to quote
+- scan not viewed: 17-020 (machine-read text)
+- 17-020: Harrisburg to Altoona as the reach of the Middle Division is general knowledge
+- scan not viewed: 17-021 (machine-read text)
+- 17-021: day the extras ran not clear, month precision
+- scan not viewed: 17-022 (machine-read text)
+- 17-022: "6 p.m. Friday" in a paper of Saturday 17 March 1917 is 16 March
+- scan not viewed: 17-023 (machine-read text)
+- scan not viewed: 17-024 (machine-read text)
+- 17-024: event date taken from the dateline, Pottsville 17 March
+- scan not viewed: 17-025 (machine-read text)
+- 17-025: "Tuesday" before Friday 28 August 1931 is 25 August
+- scan not viewed: 17-026 (machine-read text)
+- 17-026: "early on a Tuesday" before 28 August 1931 is 25 August
+- 17-026: state taken from the paper's area
+- scan not viewed: 17-027 (machine-read text)
+- 17-027: "tomorrow" in the paper of 3 December 1938 is 4 December; the run itself not checked
+- scan not viewed: 17-028 (machine-read text)
+- no report from the time found: 17-029
+- no report from the time found: 17-030
+- no report from the time found: 17-031
+- 17-031: "by night" in a headline idea is loose: the hour of the stall was not read
+- no report from the time found: 17-032
+- 17-032: "guards went back to calling" is a fair reading, not on the page
+- no report from the time found: 17-033

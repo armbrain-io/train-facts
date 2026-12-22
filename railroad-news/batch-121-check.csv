@@ -1,2 +1,3 @@
 id,field,old value,new value,reason
 121-003,record,"A British correspondent took the 6 a.m. train from Havana to Pinar del Rio on a line that had been mined six times in the war. A pilot engine ran ahead to set off any bombs, and an iron battle car full of soldiers rode at the back.",removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/BOPT18980711.2.20
+121-003,record,removed,restored,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). The page refuses the fetch tool now, so it was not reopened"

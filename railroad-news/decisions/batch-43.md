@@ -6,3 +6,64 @@
 - STOPPED about 06:04 UTC: the shared web-fetch budget (400 an hour for all agents) was spent; the refusal said not to retry and to report it. Batch is unfinished and unchecked.
 - All links in leads-43.csv came from search results and were NOT opened. What they may hold is a guess from titles.
 - 43-001: single source, no newspaper report, not independently checked.
+
+- no report from the time found: 43-002
+- no report from the time found: 43-003
+- 43-003: delivery total £1,140/19/3 is given by the page as the whole cost with transport.
+- no report from the time found: 43-004
+- no report from the time found: 43-005
+- no report from the time found: 43-006
+- no report from the time found: 43-007
+- 43-007: many popular accounts date a first beer barrel shipment to 1836; the page opened gives 1839 for general freight, which is used.
+- no report from the time found: 43-008
+- 43-008: the page gives 1855 (scrapped), 1857 (withdrawn) and 1858 (sold to Riedinger) in different places; 1858 is used for the sale.
+- 43-008: "replicas" and "lost" rest on the general sense of the page, not on a quote.
+- no report from the time found: 43-009
+- no report from the time found: 43-010
+- no report from the time found: 43-011
+- 43-011: other sources give 7 April for the ceremonial run; the museum gives 8 April.
+- no report from the time found: 43-012
+- no report from the time found: 43-013
+- no report from the time found: 43-014
+- no report from the time found: 43-015
+- no report from the time found: 43-016
+- 43-016: the museum gives 1843; other accounts may give 1841. The railway is not named in the race passage, so the Berlin-Anhalt line, buyer of the first Borsig engine, is an inference.
+- no report from the time found: 43-017
+- 43-017: the namesake's full name is general knowledge, not from the page.
+- no report from the time found: 43-018
+- no report from the time found: 43-019
+- no report from the time found: 43-020
+- no report from the time found: 43-021
+- 43-021: filed as storm because a gust of wind sank the load. Date disputed: 14 or 24 February 1852.
+- no report from the time found: 43-022
+- no report from the time found: 43-023
+- no report from the time found: 43-024
+- quotes are as returned by WebFetch when asked for verbatim text; pages were not seen directly.
+- hcandersen-homepage.dk/?p=33519 opened: gives no date for his first ride; not used.
+- 43-001: https://en.wikipedia.org/wiki/1851_Avenwedde_rail_accident opened: same date; three dead, one of them the American John B. Arden; Prince Friedrich Wilhelm hurt; memorial 1865.
+
+- no report from the time found: 43-025
+- 43-025: source is a 1979 Dresden newspaper article on a university site: a later news source.
+- no report from the time found: 43-026
+- no report from the time found: 43-027
+- no report from the time found: 43-028
+- 43-028: length given as 513 m and 515 m on the same page.
+- no report from the time found: 43-029
+- 43-029: the 1979 article says late February 1836, Wikipedia 1 March 1836; the exact date is used.
+- no report from the time found: 43-030
+- no report from the time found: 43-031
+- 43-031: "Prussia's first" follows the museum text on 1838 lines (record 43-013); some sources date the first Düsseldorf section later the same year.
+- no report from the time found: 43-032
+- 43-032: the "cabbage patch" headline idea is invented colour; what the land grew is not in the source.
+- no report from the time found: 43-033
+- no report from the time found: 43-034
+- no report from the time found: 43-035
+- no report from the time found: 43-036
+- 43-036: "tallest" quoted from the page. The 31 deaths happened during construction, 1846-1851, not on opening day.
+- no report from the time found: 43-037
+- no report from the time found: 43-038
+- 43-038: "no winch" headline idea is colour, not a fact from the page.
+- no report from the time found: 43-039
+- tu-dresden article text was machine-read; scan not viewed.
+
+- no report from the time found: 43-040

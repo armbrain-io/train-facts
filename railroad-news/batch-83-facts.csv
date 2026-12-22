@@ -29,3 +29,5 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 83-004,first_reported,"1948-02-16, Hansard, House of Commons",,1948,https://api.parliament.uk/historic-hansard/commons/1948/feb/16/anglo-argentine-trade-agreement,parliament record,,
 83-004,place,"London, on the sale of the British-owned railways in Argentina",,1948,https://api.parliament.uk/historic-hansard/commons/1948/feb/16/anglo-argentine-trade-agreement,parliament record,,
 83-004,country,Argentina,,1948,https://api.parliament.uk/historic-hansard/commons/1948/feb/16/anglo-argentine-trade-agreement,parliament record,,
+83-001,killed,"up to 236, reported four days later",,1970,https://paperspast.natlib.govt.nz/newspapers/CHP19700205.2.85,newspaper of the time,,
+83-001,first_reported,"1970-02-05, Press (Christchurch); earliest report opened, not the first printed",,1970,https://paperspast.natlib.govt.nz/newspapers/CHP19700205.2.85,newspaper of the time,,

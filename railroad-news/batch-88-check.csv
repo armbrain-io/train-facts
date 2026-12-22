@@ -26,3 +26,8 @@ id,field,old value,new value,reason
 88-003,people_named,,James Edwin Wide; George Howe; Jack (a baboon),fact re-sourced to a page that opened
 88-003,people_named,James Edwin Wide; George Howe; Jack (a baboon),Mr Wide; George Howe; Jack (a baboon),first names not on the page that opened
 88-003,people_named.value,James Edwin Wide; George Howe; Jack (a baboon),Mr Wide; George Howe; Jack (a baboon),first names not on the page that opened
+88-006,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. The page refuses the fetch tool now, so it was not reopened"
+88-003,rows removed for an unverified page,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. The page refuses the fetch tool now, so it was not reopened"
+88-006,killed,15,,"second pass: the count came only from the headline in the search index, not from the page text; not restored"
+88-006,what_was_known_that_day,Fifteen were known to be dead and many badly hurt.,Many were badly hurt.,second pass: same reason
+88-012,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today

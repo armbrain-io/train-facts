@@ -3,3 +3,4 @@ id,field,old value,new value,reason
 150-002,record,,partial,"offline check only, source not reopened: no report from the time found"
 150-003,record,,partial,"offline check only, source not reopened: no report from the time found"
 150-004,record,,partial,"offline check only, source not reopened: no report from the time found"
+150-005,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes how the page prints a name; no block logged on this site. Not reopened today

@@ -11,3 +11,4 @@ id,field,old value,new value,reason
 83-001,what_was_known_that_day,"An express had hit a stopped local train. An assistant stationmaster and a signalman were in protective custody, and the health minister put the dead at 236.",,rested only on a page that could not be verified
 83-001,headline_ideas,Robbery Before the Wreck (new); Two Station Men Held (new); A Local Stands on the Line (new),A Local Stands on the Line (new),rested only on a page that could not be verified
 83-001,tone,"grim, investigative",grim,rested only on a page that could not be verified
+83-001,rows removed for an unverified page,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file says this page came back normally through the fetch tool; other pages of the site showed a check. The page refuses the fetch tool now, so it was not reopened"

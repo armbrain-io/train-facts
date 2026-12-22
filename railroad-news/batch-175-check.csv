@@ -3,3 +3,6 @@ id,field,old value,new value,reason
 175-002,record,,partial,"offline check only, source not reopened: no report from the time found; first_reported names the Lincoln Evening News of 28 June 1905 but there is no report row; the summary names the Chicago Tribune, which is not in any stored quote."
 175-003,record,,partial,"offline check only, source not reopened: quotes agree; the report text is quoted by the state historical society, not read from the paper."
 175-004,record,,partial,"offline check only, source not reopened: no report from the time found; only the hero fund case record."
+175-005,source page,not reopened,kept,second pass 2026-12-22T08:28Z: pages were read in the browser before the check at 06:26 UTC. Not reopened today
+175-006,source page,not reopened,kept,second pass 2026-12-22T08:28Z: pages were read in the browser before the check at 06:26 UTC. Not reopened today
+175-007,source page,not reopened,kept,second pass 2026-12-22T08:28Z: pages were read in the browser before the check at 06:26 UTC. Not reopened today

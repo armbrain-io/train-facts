@@ -8,3 +8,14 @@
 - Coordinates, page numbers and other fields left empty were not seen on an opened page.
 - Pictures: not searched for lack of time (not the same as "none found").
 - 64-001: the source page calls it the first steam railway in South Australia, but its words were not returned verbatim, so that claim is left out.
+
+- 64: 22 October 1917 is worked out from "Five days later" after 17 October on the National Museum page.
+
+- 1920 royal train: the railtram page calls the passenger "future King Edward III"; that is a slip for Edward VIII, as the accidents list has it. The railroad field is inferred from the place; check.
+
+- Alice Springs (1929): the town is in the Northern Territory (batch 63) but the railway ran from Port Augusta, South Australia; kept here. Merge with any batch 63 record. The Register index shows an Advertiser story of 7 August 1929 on the line.
+
+- 2018 runaway: NPR (6 Nov 2018) says "Monday", worked out as 5 November 2018.
+- Second pass 08:30 UTC: web pages opened normally. No report from the time found for the new 64 records except the NPR one: Trove refuses, so they rest on rail history lists, State Library of South Australia notes, the National Museum and Wikipedia. All need a newspaper check by someone who can open Trove.
+- Pictures: not searched. Coordinates left blank: not on an opened page.
+- Records from the Wikipedia accident lists are set to low confidence.

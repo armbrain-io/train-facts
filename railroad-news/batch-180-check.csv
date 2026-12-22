@@ -1,2 +1,3 @@
 id,field,old value,new value,reason
 180-001,record,,partial,"offline check only, source not reopened: event_date is blank because the paper gives no year"
+180-001,record,"The stationmaster at Simba wired in the small hours of a 17 August that a lion was on the platform, and was shut in his office until a hunter arrived. A later wire asked for a train to stop and rescue a pointsman who had climbed a telegraph pole with two lions below.",removed,second pass: decisions file says it came back only as a stored copy after the site had begun failing; tried once on 2026-12-22 and got a bot-protection block; unverified: https://paperspast.natlib.govt.nz/newspapers/NORAG19080622.2.34

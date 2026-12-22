@@ -16,3 +16,8 @@ id,field,old value,new value,reason
 87-005,what_was_known_that_day,"First 170, then 248 dead, on a train said to carry 1,000.",,rested only on a page that could not be verified
 87-005,what_came_out_later,"The count is still argued over: about 250 in papers of the time, 385 in later accounts.",Later accounts put the dead at 385.,rested only on a page that could not be verified
 87-005,period_words,excursion train,,rested only on a page that could not be verified
+87-004,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. The page refuses the fetch tool now, so it was not reopened"
+87-005,rows removed for an unverified page,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. The page refuses the fetch tool now, so it was not reopened"
+87-002,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+87-003,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+87-006,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
