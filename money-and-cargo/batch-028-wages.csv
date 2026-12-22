@@ -1,0 +1,11 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-028-001,France,,1875,carpenter,6.00,French francs,day,,,"Paris, small industry, worker not fed by the employer",Ordinary pay of a carpenter in Paris small industry in 1875: 6.00 francs a day without board. Not a railway job.
+WAGE-028-002,France,,1875,blacksmith,6.50,French francs,day,,,"Paris, small industry, worker not fed by the employer",Ordinary pay of a blacksmith in Paris small industry in 1875: 6.50 francs a day without board. Not a railway job.
+WAGE-028-003,France,,1875,coal and charcoal man,4.00,French francs,day,,,"Paris, small industry, worker not fed by the employer",Ordinary pay of a coal and charcoal man in Paris small industry in 1875: 4.00 francs a day without board. Not a railway job.
+WAGE-028-004,France,,1875,laundress,3.00,French francs,day,,,"Paris, small industry, worker not fed by the employer",Ordinary pay of a laundress in Paris small industry in 1875: 3.00 francs a day without board. Not a railway job.
+WAGE-028-005,France,,1870,"coal mine worker (men and women, average)",3.04,French francs,day,,,"France, all workers in mineral fuel mines",Average daily pay in French coal and lignite mines in 1870: 3.04 francs. Not a railway job.
+WAGE-028-006,France,,1890,"coal mine worker (men and women, average)",4.16,French francs,day,,,"France, all workers in mineral fuel mines",Average daily pay in French coal and lignite mines in 1890: 4.16 francs. Not a railway job.
+WAGE-028-007,France,,1910,"coal mine worker (men and women, average)",5.01,French francs,day,,,"France, all workers in mineral fuel mines",Average daily pay in French coal and lignite mines in 1910: 5.01 francs. Not a railway job.
+WAGE-028-008,France,,1873,navvy (earth digger),0.40,French francs,hour,,,Paris building trades,Average hourly pay of a navvy in Paris in 1873: 0.40 francs. Not a railway job.
+WAGE-028-009,France,,1900,navvy (earth digger),0.55,French francs,hour,,,Paris building trades,Average hourly pay of a navvy in Paris in 1900: 0.55 francs. Not a railway job.
+WAGE-028-010,France,,1910,navvy (earth digger),0.80,French francs,hour,,,Paris building trades,Average hourly pay of a navvy in Paris in 1910: 0.80 francs. Not a railway job.

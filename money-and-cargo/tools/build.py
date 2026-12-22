@@ -5,7 +5,7 @@ The data file sets BATCH (int), SOURCES {key: (link, source_type)}, TABLES {key:
 RECORDS [(type, table, row_quote, {field: value, "_q": {field: quote}})] and NOTES [dict].
 Each quote must be copied word for word. For year, amount, distance and for names (railroad, cargo, places,
 job, class, item) the quote used has to contain the value; give a per-field quote in "_q" when the row and
-table quotes do not. Amounts are always plain numerals; where the page prints them as words or non-Latin numerals, set
+table quotes do not. "_dunit": "kilometers" for distances in a metric source. Amounts are always plain numerals; where the page prints them as words or non-Latin numerals, set
 "_words": True and give the quote in "_q". "_l": {field: link} cites another page (such as the facing page) for one field.
 Money, unit and per-unit quotes must also show the money or unit (heading words are fine). Once a batch is checked, do not rebuild it from its old data file.
 """
@@ -36,10 +36,10 @@ def write(path, cols, rows):
         w.writeheader()
         w.writerows(rows)
 
-def converted(kind, r):
+def converted(kind, r, dunit="miles"):
     """Metric versions, only where the source unit is unambiguous."""
     out = []
-    if r.get("distance"):
+    if r.get("distance") and dunit == "miles":
         try:
             out.append(("distance_converted", f"{float(r['distance'])*1.609344:.1f}", "kilometers"))
         except ValueError:
@@ -67,7 +67,7 @@ def holds(quote, field, value):
     q, v = quote.lower(), value.lower()
     if field in NUMERIC:
         first = v.split()[0].replace(",", "") if field != "amount" else v.replace(",", "")
-        return v in q or first in q.replace(",", "")
+        return v in q or first in q.replace(",", "") or first in q.replace(",", ".") or first.replace(".", "") in q.replace(" ", "").replace(".", "")
     words = [w.strip(".,()") for w in v.split() if len(w.strip(".,()")) > 3] or [v]
     return any(w in q for w in words)
 
@@ -90,7 +90,7 @@ def main():
         link, stype = d["SOURCES"][src_key]
         rid = f"{PREFIX[kind]}-{n:03d}-{len(out[kind])+1:03d}"
         own = fields.get("_q", {})
-        bad = set(fields) - set(cols) - {"_q", "_l", "_words"}
+        bad = set(fields) - set(cols) - {"_q", "_l", "_words", "_dunit"}
         if bad:
             problems.append(f"{rid}: unknown fields {bad}")
         r = {c: str(fields.get(c, "")) for c in cols}
@@ -103,7 +103,7 @@ def main():
             if len(q.split()) >= 40:
                 problems.append(f"{rid}: quote of {len(q.split())} words: {q[:60]}")
         out[kind].append(r)
-        unit_for = {"amount": f"{r.get('currency','')} per {r.get('per_unit','')}", "distance": "miles"}
+        unit_for = {"amount": f"{r.get('currency','')} per {r.get('per_unit','')}", "distance": fields.get("_dunit", "miles")}
         for c in cols:
             if c in ("id", "summary") or r[c] == "":
                 continue
@@ -120,7 +120,7 @@ def main():
             facts.append({"id": rid, "field": c, "value": r[c], "unit": unit_for.get(c, ""), "year": r["year"],
                           "source_link": fields.get("_l", {}).get(c, link), "source_type": stype, "exact_quote": quote,
                           "english_translation": own.get("english_" + c, own.get("english", ""))})
-        for field, value, unit in converted(kind, r):
+        for field, value, unit in converted(kind, r, fields.get("_dunit", "miles")):
             facts.append({"id": rid, "field": field, "value": value, "unit": unit, "year": r["year"],
                           "source_link": fields.get("_l", {}).get(c, link), "source_type": "converted", "exact_quote": row_quote, "english_translation": ""})
     ids = {r["id"] for rows in out.values() for r in rows}
