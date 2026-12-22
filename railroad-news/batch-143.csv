@@ -1,0 +1,3 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+143-001,1953-06-26,day,Jakarta,Indonesia,,,,strike,,,,,"1953-06-27, The Argus (Melbourne)",,"Four thousand railway workers marched to the presidential palace in Jakarta to ask for protection from armed gangs. The report said gangs had attacked 30 trains that year, including one derailed and then fired on."
+143-002,1953,year,between Bandung and Jogjakarta,Indonesia,,,,wreck,,11,30,,"1953-06-27, The Argus (Melbourne)",,"An armed gang fired on a train after it was derailed on the line between Bandung and Jogjakarta. Eleven people were killed and thirty wounded, train crew among them."

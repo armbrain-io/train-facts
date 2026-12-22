@@ -1,0 +1,61 @@
+# Batch 128: judgment calls and log
+
+- Other helpers share the browser window, so pages were read from the answer of the call that opened them and the address checked each time.
+- Papers Past (New Zealand): the site showed a human check in the browser, so it was skipped completely, also when a search listed its pages.
+- Trove (Australia): answered with a bot-protection denial page; skipped.
+- NewspaperSG: could not be read (robots file unreachable).
+- Stabroek News: site offline.
+- La Tribuna (Honduras) and El Observador (Costa Rica): answered "Your request was blocked" in the browser; no other route tried.
+- WebFetch reached its hourly limit twice; WebSearch was rate-limited until 06:00 UTC.
+- Quotes read through WebFetch come from its short extracts; a checker may want to compare them with the pages.
+- no report from the time found: 128-001
+- 128-001: the source says Tuesday 28 January 1885, but that date was a Wednesday; date kept as printed, confidence medium. Killed = 2 on the spot + 1 next day (Charles Armstrong).
+- pictures: not searched for want of time: 128-001
+- no report from the time found: 128-002
+- 128-002: the source gives the tunnel opening as both 13 and 20 August 1898; 20 August is in its statistics list and is used.
+- pictures: not searched for want of time: 128-002
+- no report from the time found: 128-003
+- 128-003: 1 September 1914 is the date the article gives for the first passenger train; the page opened in two parts and the quoted sentence itself does not repeat the date. The statistics list says 1 October 1914. Both kept.
+- pictures: not searched for want of time: 128-003
+- no report from the time found: 128-004
+- 128-004: the date 26 August 1926 is the date the article gives the memo; the quoted words are from the memo itself. The writer is given as Traffic Inspector J. H. Brooks; name left out of people_named because no exact quote of it was saved.
+- pictures: not searched for want of time: 128-004
+- no report from the time found: 128-005
+- 128-005: source says Tuesday 6 September 1913; that date was a Saturday. Date kept as printed. The cause is not given; "storm" is the nearest allowed type for a washout or collapse.
+- pictures: not searched for want of time: 128-005
+- no report from the time found: 128-006
+- 128-006: a photo caption on the page says 14 November 1914; the text says 1913 twice and is followed. The governor is named in the text for the July inspection; the November text says "His Excellency, the Governor".
+- pictures: not searched for want of time: 128-006
+- no report from the time found: 128-007
+- pictures: not searched for want of time: 128-007
+- no report from the time found: 128-008
+- 128-008: source says Tuesday 1 April 1914, but that date was a Wednesday; the quoted newspaper says "Tuesday afternoon last", which could mean 31 March 1914. Date kept as the source states it.
+- pictures: not searched for want of time: 128-008
+- no report from the time found: 128-009
+- 128-009: 1 November 1914 is the date of the newspaper item, read as quoted in a later article; the page of the paper itself was not seen.
+- pictures: not searched for want of time: 128-009
+- no report from the time found: 128-010
+- pictures: not searched for want of time: 128-010
+- no report from the time found: 128-011
+- 128-011: page prints "Saturday, 23rd June 1877" with the day split by a superscript; 23 June 1877 was a Saturday, so it agrees.
+- pictures: not searched for want of time: 128-011
+- no report from the time found: 128-012
+- pictures: not searched for want of time: 128-012
+- no report from the time found: 128-013
+- pictures: not searched for want of time: 128-013
+- no report from the time found: 128-014
+- 128-014: the damage was spread over November and December 1896; month field holds the first of the two.
+- pictures: not searched for want of time: 128-014
+- no report from the time found: 128-015
+- pictures: not searched for want of time: 128-015
+- no report from the time found: 128-016
+- 128-016: the page prints "on 5th December 1916" with the day split by a superscript.
+- pictures: not searched for want of time: 128-016
+- no report from the time found: 128-017
+- 128-017: the page does not call William and David Smith brothers.
+- pictures: not searched for want of time: 128-017
+- no report from the time found: 128-018
+- pictures: not searched for want of time: 128-018
+- no report from the time found: 128-019
+- 128-019: library page gives Friday 8 September 1957 as a day of mourning; 8 September 1957 was a Sunday, so the day is left out. Priest is "Charles Earle" on the newspaper page, "Eberle" on the library page.
+- pictures: not searched for want of time: 128-019
