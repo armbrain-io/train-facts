@@ -4,10 +4,10 @@
 - All money is sterling. Decimal points are printed as raised dots; amounts use a normal point and the quote keeps the raised dot. Halves and quarters (2½d) are written as decimals (2.5). Figures printed in £ s d columns are written like "4s 2d" and the quote keeps the bare column figures.
 - Wages and Melbourne prices are often printed as a range ("23s. to 25s."). The range is kept as one amount, not averaged.
 - In long tables "..." in a quote marks skipped cells or leader dots.
-- Cargo breakdowns by class were only found for the year to 30 June 1900. Half of that year falls in 1899, so they are kept here, with year 1900 as printed. Batch 047 should not add them again.
+- Cargo breakdowns by class were only found for the year to 30 June 1900. That year is outside the 1854-1899 range of this batch, but half of it falls in 1899, so they are kept here, with year 1900 as printed. Batch 047 should not add them again.
 - "Average receipts per journey" is coaching receipts divided by journeys. It is not a printed fare. The class column says so.
 - Grain, sandalwood, goods class and live stock rates have the distance in the cargo name as well, because the build script treats two rows for the same cargo at different distances as repeats.
-- Yearbook years in the 1890s are taken as years to 30 June, as the chapter says for its latest year. Left empty for Tasmania (month not stated) and for Western Australia 1891 (a half-year is shown in 1893, so the year end changed).
+- Yearbook years in the 1890s: the chapter prints 30 June only for the year 1900. The year end is left empty for every earlier yearbook row (the checker removed 13 that had been inferred). Western Australia shows a half-year in 1893, so its year end changed.
 - The Victorian report labels some years 1877 to 1883 with one number and others as 1871-2. The half-year at the end of 1876 is not shown. Year end is left empty where the label is a single year.
 - Wages are general market rates in Victoria. The one engine-driver row (McIvor, 1865) does not say it is railway work.
 - Railway names are plain names for what the yearbook only calls the lines of each colony.
@@ -35,3 +35,5 @@
 - Nothing for 1854 and 1855, and no money rows for New South Wales, South Australia or Queensland railways before 1872.
 - No pay by railway job. No sleeper, water, tax or insurance costs.
 - No printed fares after 1865, and no station-to-station cargo flows.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
