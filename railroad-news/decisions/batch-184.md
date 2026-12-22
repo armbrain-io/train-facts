@@ -33,3 +33,26 @@ Records rest on museum web pages unless a report is listed.
 - 184-024: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. A camp yarn that mocks Native people; use with care or tell it as a story the workers made up. The day is not stated in the part read.
 - no report from the time found: 184-025
 - 184-025: A fire, filed as wreck for want of a closer event type.
+- no report from the time found: 184-026
+- no report from the time found: 184-027
+- no report from the time found: 184-028
+- no report from the time found: 184-029
+- no report from the time found: 184-030
+- 184-030: The page gives no year for the blast; 30 October was a Tuesday in 1900, which fits the rest of the story.
+- 184-031: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The day of the party is not stated in the part read. A woman in the crowd asked where the schools would come from now the railroad had the school lands: good detail for a writer.
+- 184-032: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. Month from the print date; the storm may have been in late December 1871. Place on the line not given.
+- no report from the time found: 184-033
+- no report from the time found: 184-034
+- no report from the time found: 184-035
+- 184-035: Place taken from where the line started; the sentence does not name it.
+- no report from the time found: 184-036
+- 184-036: Bellevue is a town on the line where the museum stands; the page gives no single place for the first train.
+- no report from the time found: 184-037
+- 184-037: A fire, filed as wreck for want of a closer event type.
+- no report from the time found: 184-038
+- 184-038: Page read in summary, so no exact quote.
+- no report from the time found: 184-039
+- 184-039: Page read in summary, so no exact quote.
+- Directories used for the checklist: Wikipedia List of railway museums and List of heritage railroads in the United States; american-rails.com main list and nine state pages; genordell.com; allabouttrains.substack.com; Iowa DOT. Theme-park rides were left out.
+- Blocked: wwfry.org (robots). Robots file unreadable, so skipped: classic.txtransportationmuseum.org, kankakeerrmuseum.com, fostoriairontriangle.com.
+- Kansas newspaper reports in batches 183 and 184 were read as reprinted by the Kansas Historical Society.

@@ -55,3 +55,5 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 194-038: Wooden rails are general knowledge, not in the quoted line.
 - no report from the time found: 194-038 (not searched)
 - no report from the time found: 194-039 (not searched)
+- 194-040: Railway name is from general knowledge of the Eaton siding line; check.
+- no report from the time found: 194-040 (not searched)

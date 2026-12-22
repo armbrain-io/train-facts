@@ -15,3 +15,11 @@
 - 201-035: Quote is cut short by the reader; full sentence must be read before use.
 - 201-037: The page says "the Emperor" and "his wife"; names added from general knowledge.
 - 201-038: 16 May 1872 was a Thursday and 18 May a Saturday (worked out).
+- 201-029 removed the same hour: repeats 46-014; kept as a second source.
+
+## Museum search, region C (applies to batches 201-205)
+- Directories used: Wikipedia (List of railway museums; in Germany; in Switzerland; in Austria; List of heritage railways), de.wikivoyage Eisenbahnmuseen in Europa, bahndampf.de museums in Germany (last 3 percent of page not read), techno-science.net tourist railways of France, a Dutch rail site; about 45 more added from the researcher's knowledge and marked so.
+- "searched" = at least one page of the site opened after a search limited to the site. "partly" = only the search engine's list of the site was looked at, or most pages are unread.
+- Left out: model-railway-only shows, rail-bike routes, most Italian lines that are tourist trains with no museum.
+- SBB Historic and the Wiener Linien blog: the rules file (robots.txt) could not be read, pages not opened. Euskotren museum pages redirect to the operator front page.
+- Many quotes are fragments cut by the page reader; where a fact came only from the reader's summary the record says so.

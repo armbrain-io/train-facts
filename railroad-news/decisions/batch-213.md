@@ -17,3 +17,12 @@
 - no report from the time found: 213-015 (rests on the museum page). 
 - no report from the time found: 213-016 (rests on the museum page). The line about car 15 is from https://www.archerparkrailmuseum.com/?p=29 (Unluckiest was No15, involved with three separate fatalities).
 - no report from the time found: 213-017 (rests on the museum page). 
+- no report from the time found: 213-018 (rests on the museum page). Built in the United States by H. K. Porter (the page names the firm).
+- no report from the time found: 213-019 (rests on the museum page). "The following year" counted from 13 November 1882 in the sentence before it, so 1883.
+- no report from the time found: 213-020 (rests on the museum page). The page gives the year; the earthquake was on 1 September 1923 (general knowledge), so September is used. "For years" rests on the gap to 1936; the page says a long time.
+- no report from the time found: 213-021 (rests on the museum page). 
+- no report from the time found: 213-022 (rests on the museum page). That the line served an estate was read on the page; the sales motive in the notes is our reading of it.
+- no report from the time found: 213-023 (rests on the museum page). 
+- no report from the time found: 213-024 (rests on the museum page). The page gives November 1923 without a day. It says the Zoo line was the only horse tram route left in Melbourne by 1919.
+- no report from the time found: 213-025 (rests on the museum page). 
+- no report from the time found: 213-026 (rests on the museum page). Another paper on the same site (https://hawthorntramdepot.org.au/papers/women.htm) gives 1955; 1956 is kept because this page repeats it for the resolution.
