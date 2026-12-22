@@ -4,3 +4,4 @@
 - no report from the time found: 158-003 (report printed 1913-08-25, event 1913-08)
 - 158-003: cable dated Aug 22 1913, day of the race not stated; month only. Driver's name as printed.
 - 158-004: "Thursday" before Saturday Nov 4 1905 = Nov 2.
+- 158-005: event date is the court day; the day of the drive is not printed. Driver's name left out of people_named (private person).

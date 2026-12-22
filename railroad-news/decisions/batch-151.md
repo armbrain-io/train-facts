@@ -1,0 +1,14 @@
+- 1877 records come from full transcriptions on railroads.unl.edu, read through a page-summary tool that allows only short quotes. No newspaper scan was viewed.
+- 151-001: the paper's special report is datelined Martinsburg, July 16; the quoted sentence itself does not name the town.
+- 151-002: paper of July 20 says "yesterday morning", so event date is July 19. The place quote is the dateline of a company order printed in the same article.
+- 151-003: same paper gives 4, 5 and 7 killed; the "five known killed" first count is in the killed field. A final official count still needs finding.
+- 151-009 to 151-019: dates are dispatch datelines; the act itself may have started a day earlier. Corning and Hornellsville share one dispatch.
+- 151-019: Chicago strike began Monday night July 23; dated by the July 24 dispatch.
+- 151-020: only the dispatch dateline (Feb 28) is known, not the wreck day, so date is month only.
+- 151-021, 151-022: "Feb. 2S" is misread type for Feb. 28 (paper of Feb 29). Railroad evidenced by the paper's "Q" strike wording; local line was a Burlington company.
+- 151-020 to 151-024: Omaha Daily Bee text is rough machine reading; scan not viewed, confidence low. Wants a scan check.
+- 151-023: Spring Valley dated by the July 10 Ottawa dispatch. Second man killed is misprinted "JOII NSALOLI" in the machine text, so only Bartmer is named.
+- 151-024: "last night" in a dispatch of July 10, so July 9. Typed as daily life.
+- Pictures: not searched, web limits used up.
+- Harper's Weekly (Apr 21, 1888) gives Feb 25 for the start of the Burlington strike; not recorded, start date needs another source.
+- cdnc.ucr.edu search refuses automated fetching; skipped.

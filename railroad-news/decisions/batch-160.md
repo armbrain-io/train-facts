@@ -1,0 +1,2 @@
+- 160-001: no report from the time found: 160-001 (printed 1901-03-02 from a letter dated January 12, more than 30 days). Month precision. Scan not viewed.
+- Web fetch limit used up at 06:01 UTC. Shared browser window in use by another helper. Leads not opened.

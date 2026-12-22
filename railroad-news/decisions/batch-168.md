@@ -1,1 +1,6 @@
 - Papers Past answered search pages with an Incapsula bot check; Trove answered with an Anubis denial; CDNC refuses by robots.txt; NewspaperSG robots unreachable. All skipped, not worked around (dynamic-rsnz.natlib.govt.nz is the same archive on another host name, so also not used).
+- no report from the time found: 168-001
+- no report from the time found: 168-002
+- 168-002: date 22 July 1886 is the blog's statement of arrival at Donald, in its own words; the quoted lines are from Spragge's 1887 book.
+- no report from the time found: 168-003
+- 168-003: the article gives June 6, 1891, which is the day Macdonald died; the train must have run some days later, so only the month is used.

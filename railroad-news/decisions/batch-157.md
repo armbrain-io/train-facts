@@ -5,3 +5,8 @@
 - 157-002: dateline June 4, "yesterday" = June 3 1908.
 - 06:00 UTC: Papers Past began answering page fetches with a bot-protection page (Incapsula). Stopped using the site from then on, in the browser too. Unread finds put in leads-157.csv.
 - Two Papers Past pages (NOT18990306.2.7, PBH19020724.2.52) came back only as a paraphrase with no verbatim lines, so no record was made from them.
+- no report from the time found: 157-003 (report printed 1976-06-30, event 1901-03)
+- 157-003: source prints "Friday, March 3, 1901" but March 3 1901 was a Sunday, so only the month is given. Speed claim kept as a claim, not in the summary.
+- newspapers.lib.utah.edu and thegagenweb.com showed bot checks in the browser; skipped.
+- no report from the time found: 157-004 (report printed 1895-09-16, event 1895-09)
+- 157-004: cable dated London Sept 12 1895; day of the run not printed, so month only. Distance is garbled in the page text (456 and a fraction), left out.

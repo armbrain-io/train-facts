@@ -1,0 +1,11 @@
+# Batch 165 decisions
+- Scans were not viewed: text came from the Spectator archive's machine text and Papers Past text through a page reader. Confidence medium throughout.
+- Event dates worked out from the weekday named and the print date: 001 (Monday), 002 (the article lists Thursday, Friday, then the special on Saturday), 003 (Thursday), 004 (Thursday), 005 (Wednesday), 006 (Monday), 007 (Monday), 008 (Tuesday), 010 (Saturday).
+- 012: the paper names no weekday, so date precision is month.
+- no report from the time found: 165-011
+- 001: the headline on the Illustrated London News text may be the website's own. The issue date is not shown there, only 1842. The Spectator never names the Great Western; the railroad comes from the ILN text.
+- 009: the paper prints the gunman's name as McLean. The Spectator of 1882-03-04 prints Maclean.
+- 010: the Gisborne Times mixes up where the nine o'clock train started. The start point is left out.
+- 011 may overlap another batch's Staplehurst wreck record; this one is about the passenger.
+- The main Papers Past address returned a bot-protection page to the page reader; not retried. Welsh Newspapers search is closed to robots; skipped.
+- Pictures: not searched (fetch limit).

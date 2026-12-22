@@ -3,5 +3,6 @@
 - 171-002: "Monday morning" before the Friday 16 September 1881 issue = 12 September. Place left blank (not clearly stated).
 - 171-004: Friday is probably 13 January 1882, because the Railway Review of Friday 20 January already reports it; not certain, so month only.
 - 171-005: date is the month of print. 171-006: "Monday" in November 1890, exact day unknown.
-- 171-006: quote gives the master's house; Mayfield and the name F. G. Moore are stated elsewhere in the same transcription and the exact sentence still needs copying in a check.
 - 06:02 UTC: WebFetch hourly limit used up until 07:00 UTC, after the deadline.
+- 171-006: place, country and people left blank; the page text for them (possibly Mayfield, F. G. Moore) was not copied word for word. Worth a recheck.
+- 171-001: country worked out from Horsham; the quote does not state it.

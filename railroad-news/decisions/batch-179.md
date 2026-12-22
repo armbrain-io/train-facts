@@ -5,3 +5,5 @@
 - no report from the time found: 179-001, 179-002, 179-003, 179-004 (gap between event and print unknown)
 - Page read as machine text through a fetch tool, scans not viewed; its quotes are short phrases. 179-002: Opunake Times prints Guilkhers, North Otago Times Guilkhera. No picture search done for any record.
 - Left out: Te Aroha News 1887-10-01 "playful tiger" railway survey story, reads as a tall tale.
+- BOT-PROTECTION FLAG: other helpers logged (from 06:00 UTC) that Papers Past answers page fetches with a bot-protection page. Here a Papers Past search page failed with "client_error" at 06:00 with no reason shown; article pages then came back as "stored copy", some from its dynamic-rsnz mirror. 179-001 to 179-004 and 180-001 all rest on those pages (179-002 and 179-003 on the mirror). Read before the block was known. No Papers Past or mirror pages used since. Lead to decide: keep, or re-source elsewhere (Trove, NewspaperSG).
+- Correction: the browser is free of the person's control now, but its one shared window is being driven by another helper (page changed between looks), so it was not used.

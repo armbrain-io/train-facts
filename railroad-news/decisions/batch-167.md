@@ -1,1 +1,7 @@
 - Papers Past answered search pages with an Incapsula bot check; Trove answered with an Anubis denial; CDNC refuses by robots.txt; NewspaperSG robots unreachable. All skipped, not worked around (dynamic-rsnz.natlib.govt.nz is the same archive on another host name, so also not used).
+- no report from the time found: 167-002
+- no report from the time found: 167-003
+- no report from the time found: 167-004
+- 167-004: "12th instant" in a letter dated September 25, 1917 worked out as September 12, 1917.
+- 167-005: Beaver State Herald text comes from bad machine text (asterisks are misread letters); headline tidied in the headline field, raw in the facts. Injured = Kawakami and Tanaka; the page also names the prince's secretary, so the count may be 3.
+- 167-003: seen only as archive captions, no article text.

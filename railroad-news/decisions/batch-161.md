@@ -4,3 +4,4 @@
 - 161-001: country has no direct sentence in the source; inferred from the place in an Indian parliament answer.
 - WebFetch hourly limit hit again about 06:01 UTC; next reset 07:00, after the deadline.
 - remote browser: only one window is given and another helper was actively using it (page changed between two looks), so it was not used, to avoid mixing up pages.
+- Fetch still limited at 06:09 UTC; browser window still in use. Stopped with 1 record; batch still open, no done marker.

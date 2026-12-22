@@ -1,0 +1,1 @@
+- No records: the hourly WebFetch limit ran out at about 06:01 UTC, before any page for this batch was opened, and the only browser window was in use by another helper. Pages in leads-162.csv come from search hits and are unopened. Batch is still open.

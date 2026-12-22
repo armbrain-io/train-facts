@@ -5,3 +5,9 @@
 - 173-005: Mataura Ensign 7 Oct 1910 repeats the Southland Times ('last night'); search shows the Southland Times item is also dated 7 Oct, so event 1910-10-06.
 - 173-006: item sub-headed 'Birth in a Train.' says 'yesterday' (site text 'yesterdcy'), so event 1937-07-06. Town read from garbled 'Tauninmnui'/'Tiiumarunui' as Taumarunui.
 - 173-007: move happened about late June or early July 1937 ('during the past week'); only the year kept because the month is unclear. Farmer's name garbled in machine text, left out.
+- 173-008: same-day report ('This Day', 'this morning').
+- 173-009: telegram dated Saturday (4 April 1925); the day she got off is not stated outright, so month only. Headline machine text says CHILO (CHILD). Child's printed name left out of the record as not needed. No follow-up found yet about the mother.
+- 173-010: no report from the time found within 30 days: a history site lists South Australian Register, 30 July 1895 p 6, and the State Library index lists Petersburg Times, 9 Aug 1895 p 4, but neither page was opened. Date of death comes from railtram.com.au (modern history site); the obituary letter is dated 5 September 1895.
+- 173-011: paper of Tuesday 4 July 1922 says 'yesterday afternoon', so event 1922-07-03. Line-end hyphens in Trove's text joined in quotes.
+- 173-012: found while looking for odd animal stories; saved as a wreck. Dispatch dated November 8 says 'this morning'. Nandaly is printed 'Nanflaly' in the machine text.
+- 173-010 update: a report from the time was then found and opened (The Advertiser, 17 Aug 1895 p 6, letters; within 30 days). Letters disagree with others on Bob's age and breed.

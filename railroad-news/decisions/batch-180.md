@@ -1,2 +1,3 @@
 - 180-001: paper gives August 17 but no year; event_date left empty. no report from the time found: 180-001. Scan not viewed. Paper's city not checked, left empty. No picture search done.
 - Web fetch hourly limit reached 06:02 UTC. Browser under someone's control, left alone.
+- 180-001 comes under the Papers Past bot-protection flag in decisions-179.md.

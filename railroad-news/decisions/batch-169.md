@@ -6,3 +6,10 @@
 - 169-004: event date worked out: "Wednesday" before the Friday 13 January issue.
 - 169-005: printed in Michigan, clearly copied from a Greenfield paper that is not named; "Saturday morning last" could be 7 or 14 August 1847, so precision is month.
 - 169-006: no report from the time found: 169-006. Source is a 2026 Guinness World Records article; its "record" claim is not repeated here.
+- 169-007: reprint from the Fall River Globe with "yesterday" but no date; the wedding was in January 1891 or shortly before, so only the year is given.
+- 169-008: reprint from the Charlotte News with only "Tuesday evening"; likely late January or early February 1891, so only the year is given.
+- 169-009: "the other day" in a weekly paper; month taken from the print date.
+- 169-010: reprinted from an unnamed paper, "Saturday" cannot be fixed, so only the year is given. "Consolidated road" was a common name for the New York, New Haven and Hartford, but the report does not say so and the field keeps the printed name.
+- 169-011: printed 25 November 1898; the day the suit was filed is not given.
+- 169-012: the machine text is very poor; place Ottumwa is read from "Ottu iwa di patea" (Ottumwa dispatch). Printed in November but the text says it was a sultry day, so the event was probably in summer 1895. The printed scan should be checked.
+- A Ride With A Madman (aadl.org/node/137728, April 1896) read but not used: a sick man in distress, not an odd or funny story.
