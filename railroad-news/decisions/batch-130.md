@@ -22,3 +22,6 @@
 - WebSearch and WebFetch hit their hourly limits for much of the session.
 - The remote browser window was shared with other helpers and locked at times.
 
+
+## Check, 2026-12-22 15:23Z
+9 of 15 records compared with reopened pages. 001, 002, 003, 019, 020 and 021 rest only on Papers Past and were not opened.

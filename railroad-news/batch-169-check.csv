@@ -27,3 +27,20 @@ id,field,old value,new value,reason
 169-013,record,,checked,"page reopened 2026-12-22: 10,000 miles, New York to Chicago, on to San Francisco agree"
 169-014,record,,checked,"page reopened 2026-12-22: Gast, engine 151, tallow, about fifteen minutes agree; credited to the Chicago Record"
 169-015,record,,checked,"page reopened 2026-12-22: Saturday, Battle Creek to Augusta, six miles agree"
+169-016,record,,checked,"page reopened 2026-12-22: Friday, two crossings run, crowding, code DFP-1889-0630 agree"
+169-017,record,,checked,page reopened 2026-12-22: facts and code DFP-1864-0816 agree
+169-018,record,,checked,page reopened 2026-12-22: facts and code DFP-1871-1004 agree
+169-019,record,,checked,"page reopened 2026-12-22: 20 November 1871, Dennison, grazed side, code JCP-1871-1207 agree; place still unsure"
+169-020,record,,checked,"page reopened 2026-12-22: bear, crowbars, code DFP-1873-0323 agree"
+169-021,record,,checked,"page reopened 2026-12-22: 106 pounds, code LSJ-1873-0912 agree"
+169-022,record,,checked,"page reopened 2026-12-22: Ranch, aged 6, Morse at 4, code DFP-1881-0828 agree"
+169-023,record,,checked,"page reopened 2026-12-22: Lapeer, limburger, code OAK-1884-1011 agree"
+169-024,record,,checked,"page reopened 2026-12-22: Ketcham, hand cars, code SAG-1888-0917 agree"
+169-025,record,,checked,"page reopened 2026-12-22: Pierce, Curran, four brakemen, 15 miles an hour, White River mention agree"
+169-027,main.summary,"Swarms of grasshoppers settled on the rails near Plattsmouth, and a New York picture paper drew the scene. Crushed insects made the track so slick that engines could not grip and trains stalled.","Swarms of grasshoppers settled on the rails near Plattsmouth, and a New York picture paper drew the scene. The state historical society says that in such swarms crushed insects could make rails so slick that engines lost their grip.","The page's words on slippery rails are general, not about this scene"
+169-027,main.how_it_ended,Trains stalled until the wheels could grip,,No outcome for this scene is given on the page
+169-027,facts.how_it_ended,Trains stalled until the wheels could grip,removed,"Quote is a general statement, not this scene's outcome; kept in the summary as general"
+169-026,record,,checked,"page reopened 2026-12-22: Peosta, Cawley, bull on the last car's platform, two hours for nine miles agree; a joking piece, confidence low"
+169-027,record,,"checked, fixed","page reopened 2026-12-22: 1875, Plattsmouth, print date 7 August 1875 agree; the picture's alt text names a different railroad (Mobile & Mississippi), unexplained"
+169-028,record,,checked,"page reopened 2026-12-22: 11 June 1897, clerk bitten, Brand, 'execution', 'gone mad', Smithsonian agree; the site's later update was not reopened, confidence low"
+169-029,record,,checked,"page reopened 2026-12-22: dateline 16 July, Monday 2 a.m., Brown, Carr, suspicion of the two men agree"

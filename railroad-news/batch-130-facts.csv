@@ -24,7 +24,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 130-007,country,Egypt,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),"a late tramway service to Mena House Hotel on the 8th, 9th, and 10th inst",
 130-007,railroad,Cairo-Mena House tramway,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),a late tramway service to Mena House Hotel,
 130-007,first_reported,1906-01-08,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),Mena House.,
-130-008,event_date,1906-01,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),left by the noon train in a special saloon carrage,
+130-008,event_date,1906-01-06,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),left by the noon train in a special saloon carrage,
 130-008,place,Alexandria to Cairo,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),left by the noon train in a special saloon carrage,
 130-008,country,Egypt,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),OUR ROYAL VISITOR.,
 130-008,people_named,Prince Charles William of Sweden,,1906,https://raw.githack.com/dig-eg-gaz/content/master/1906-01-08.xml,newspaper (transcribed text),OUR ROYAL VISITOR.,

@@ -18,3 +18,42 @@ id,field,old value,new value,reason
 131-017,record,,partial,"offline check only, source not reopened: event_date rests on print date; ""after parliament put off its business"" is not in the quoted words"
 131-018,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
 131-019,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
+131-002,summary,Company men launched the metal bridge across the Rio Salado on 15 September 1884. The river stood on the way between Oran and Aïn-Témouchent.,Men of the Fives-Lille company launched the metal bridge across the Rio Salado on 15 September 1884. The river stood on the way between Oran and Aïn-Témouchent.,"the paper names the Fives-Lille company, not the railway's own men"
+131-011,how_it_ended,,Ferrier was convicted of defamation through his managers (gérants),"stated by M. Franck in the same report, page reopened"
+131-012,event_date,1907-04,1907-04-05,the page dates the evening arrival to 5 April; paper of 7 April
+131-012,date_precision,month,day,as above
+131-012,facts:event_date:value,1907-04,1907-04-05,as above
+131-014,writing-notes:what_came_out_later,,On 22 June 1912 the railway's director answered that no precise complaint of this kind had been recorded.,page reopened
+131-014,event_date,1912-05,1912-05-21,day of the trade association meeting where it was raised
+131-014,date_precision,month,day,as above
+131-014,facts:event_date:value,1912-05,1912-05-21,as above
+131-014,summary,Second-class passengers on the Algiers train complained of having to stand all the way from Le Tlélat. The matter was raised at a public meeting in May 1912.,At a meeting of the Algerian trade association on 21 May 1912 a member said second-class passengers had been made to stand all the way from Le Tlélat to Algiers. The railway's director answered in June that no precise complaint had been recorded.,closer to the page
+131-015,event_date,1911-12,1911-12-22,day of the meeting reported
+131-015,date_precision,month,day,as above
+131-015,facts:event_date:value,1911-12,1911-12-22,as above
+131-015,railroad,,Paris-Lyon-Méditerranée (Algerian network),its director gave the wording
+131-015,summary,Goods brought to Algerian stations were turned away and stamped as refused for reasons beyond control. A business paper printed the wording that staff were writing on the papers.,"At a meeting on 22 December 1911 the director of the Paris-Lyon-Méditerranée railway in Algeria said staff would mark papers ""refused for reasons beyond control"" when stations had to turn goods away. A business paper printed the wording a week later.",closer to the page
+131-013,facts:railroad:exact_quote,portant restrictions aux transports commerciaux petite vitesse du réseau métropolitain,,old quote does not name the company
+131-011,facts row,,how_it_ended,new filled field
+131-015,facts row,,railroad,new filled field
+131-001,record,,checked,"page reopened: 1 May (Journal des finances, 26 May 1877) and 2 May 1877 (Le Temps, 15 July 1878) agree"
+131-002,record,,checked,"page reopened; bridge launched by the Fives-Lille company, summary corrected"
+131-003,record,,checked,"page reopened: Le Courrier de Tlemcen 5 November 1886, armed recruiters agree"
+131-004,record,,checked,"page reopened: 8 August 1887, L'Echo d'Oran 17 August agree"
+131-005,record,,checked,"page reopened: fourth of five tunnels, Monday (21 November 1887) agree"
+131-006,record,,checked,"page reopened: Lamoriciere, 24 August 1888 agree"
+131-007,record,,checked,"page reopened: 12 August 1889, La Gazette francaise 17 August agree; an authorisation, not a report of the opening"
+131-008,record,,checked,"page reopened: L'Echo d'Oran 16 April 1887, crossfire of mine blasts agree"
+131-009,record,,checked,"page reopened: L'Avenir de Tlemcen 11 July 1890, 250 tonnes, not over 21 mm agree"
+131-010,record,,checked,"page reopened: 6 May 1939, pier sunk about a metre, 94 hours agree; no calendar date given"
+131-011,record,,checked,"page reopened: Journal des debats 25 May 1895, Franck's suit against Ferrier agree; outcome added"
+131-012,record,,checked,page reopened; day added
+131-013,record,,checked,"page reopened: November 1868, 130 km agree"
+131-014,record,,checked,page reopened; meeting day and the railway's answer added
+131-015,record,,checked,"page reopened; meeting day and railway added, summary corrected"
+131-016,record,,checked,"page reopened: dissolved 3 November 1881, refounded, Le Capitaliste 7 December agree"
+131-017,record,,checked,"page reopened: board resignation, 9 July 1879 agree"
+131-018,record,,partial,"only sources are on Papers Past, not opened in this check; the later account in 89-037 gives 50 to 60 dead and 223 hurt, far from the first cables here"
+131-019,record,,partial,"only source is on Papers Past, not opened in this check"
+131-010,duplicate,,same event as 89-009,not merged; keep one or merge
+131-018,duplicate,,same event as 89-037,not merged; keep one or merge

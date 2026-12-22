@@ -19,3 +19,21 @@ id,field,old value,new value,reason
 130-001,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
 130-019,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
 130-020,source page,not reopened,kept,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). Not reopened today"
+130-008,event_date,1906-01,1906-01-06,page reopened: he left on Saturday; paper of Monday 8 January 1906
+130-008,date_precision,month,day,as above
+130-008,facts:event_date:value,1906-01,1906-01-06,as above
+130-001,record,,partial,"only source is on Papers Past, not opened in this check"
+130-002,record,,partial,"only source is on Papers Past, not opened in this check"
+130-003,record,,partial,"only source is on Papers Past, not opened in this check"
+130-004,record,,checked,"page reopened: Wednesday (15 August 1906), Ismailia Canal Bridge, six women, three said to have died agree"
+130-005,record,,checked,"page reopened: yesterday (16 August 1906), boy run over, died agree"
+130-006,record,,checked,"page reopened: contract reported let to the Cleveland Bridge firm of Darlington agrees; a report, not confirmed"
+130-007,record,,checked,"page reopened: 8, 9 and 10 January, full moon, last tram 10.50 pm agree"
+130-008,record,,checked,"page reopened: Prince Charles William, noon train, Khedive's saloon agree; day added (Saturday 6 January)"
+130-015,record,,checked,"page reopened: 1 November 1889, nine trains, compromise between six and twelve agree"
+130-016,record,,checked,"page reopened: 16 December 1888, fares cut agree"
+130-017,record,,checked,"page reopened: 20 February 1890, 6.5 km, Khedive Tawfiq agree"
+130-018,record,,checked,"page reopened: 1 June 1890, fireworks, Abdou El-Hamouli, free entry agree"
+130-019,record,,partial,"only source is on Papers Past, not opened in this check"
+130-020,record,,partial,"only source is on Papers Past, not opened in this check"
+130-021,record,,partial,"only source is on Papers Past, not opened in this check"

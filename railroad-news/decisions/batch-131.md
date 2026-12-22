@@ -26,3 +26,6 @@
 - The remote browser window was shared with other helpers and locked at times.
 - entreprises-coloniales.fr files are typed-up copies of period newspaper items. The original pages were not seen, page numbers are therefore blank, and text quotes are as typed there.
 
+
+## Check, 2026-12-22 15:26Z
+17 of 19 records compared with reopened pages. 018 and 019 rest only on Papers Past and were not opened. 010 repeats 89-009 and 018 repeats 89-037 (not merged).
