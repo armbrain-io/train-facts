@@ -82,3 +82,15 @@
 - coordinates left blank: no map source opened
 - WebFetch budget shared with other helpers ran out several times
 - facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field
+
+## Check, 2026-12-22
+- all 40 records compared with a reopened page
+- February 1964 overlap settled with two more pages (Altman article text and Florida History Network): 22-040 Miami blast 9 February; 22-034 Cape pickets 10-12 February; 22-039 dynamite find 12 February; 22-015 tank car near New Smyrna Beach 14 February (two days after the find). Four separate events, none removed. The "two trains blown up" in 22-034 are background only; one is probably 22-040
+- 22-015: date worked out from "two days after" 12 February on one website
+- announced-only event re-dated to the announcement: 22-018
+- 22-009 and 22-010: 55,000 first-year riders belong to Amtrak's service, moved
+- 22-023: year 1976 is inferred, the page does not state it
+- 22-020 is the ruling in the case that began with 21-018; 22-003 and 22-033, 22-036 to 22-038 are linked stories, not duplicates
+- 22-028 to 22-032 rest on one website (american-rails.com); a second source would help
+- no duplicates found against the other batches (same date/place/words comparison)
+- the reader tool summarizes pages, so quotes were confirmed only where it repeated them

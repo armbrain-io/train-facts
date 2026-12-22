@@ -65,3 +65,4 @@ id,field,old value,new value,reason
 09-012,record,,ok,Index page opened 2026-12-22: battle date 21 July 1861 confirmed; it links this item as 'Manassas Gap RR brings troops to the First Manassas battle'.
 09-009,facts.railroad.exact_quote,,Progress in removing Baltimore & Ohio RR rails and locomotives,Index entry for another paper of the same day (13 Sept 1861).
 09-009,record,,ok,"Index page opened 2026-12-22: several entries of Aug-Sept 1861 describe Baltimore & Ohio engines being taken from Martinsburg, so the railroad stands as inferred."
+09-001,facts.railroad.value,Central Railroad,Virginia Central Railroad (printed as the Central Railroad),Brought into line with the main file.

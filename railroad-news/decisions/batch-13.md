@@ -51,3 +51,4 @@
 - WebFetch hourly budget was short; batch stopped below 40
 - muse.jhu.edu chapter opened as an excerpt only
 - 13-025: summary reworded to what the opened page says
+- Checked: all 27 records reopened by a second agent on 2026-12-22 (see batch-13-check.csv). Settled: 13-004 the boy was not said to be on a train; 13-013 now typed as daily life; 13-015 the unsupported inference is gone; 13-017 one name removed and the trial's end (January 1863) added. 13-025: the article gives two last-rail dates, 19 and 21 September. Scans still not viewed.

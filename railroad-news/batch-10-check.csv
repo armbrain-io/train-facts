@@ -72,3 +72,6 @@ id,field,old value,new value,reason
 10-017,notes.what_came_out_later,,"The bridge was repaired a few weeks later, according to a modern historical marker.",From the opened HMDB marker page.
 10-017,facts.latitude,,39.4836,Fact row added from opened page https://www.hmdb.org/m.asp?m=21205
 10-017,facts.longitude,,-80.1403,Fact row added from opened page https://www.hmdb.org/m.asp?m=21205
+10-014,facts.event_date.value,1864-10,1864-10-14,"Brought into line with the main file, whose day was confirmed on the page earlier."
+10-014,facts.people_named.value,Mosby; R. E. Lee,John S. Mosby; R. E. Lee,Brought into line with the main file.
+10-014,facts.place,,"near Duffields, West Virginia",Fact row added from opened page https://www.rarenewspapers.com/newspaper/716750-a-detailed-account-of-mosby-s-famous-greenback-raid-in-a-confederate-newspaper

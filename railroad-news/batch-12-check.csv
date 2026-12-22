@@ -67,3 +67,6 @@ id,field,old value,new value,reason
 12-004,notes.what_was_known_that_day,Not checked.,,Same reason.
 12-006,notes.what_was_known_that_day,Not checked.,,Same reason.
 12-007,notes.what_was_known_that_day,Not checked.,,Same reason.
+12-002,facts.people_named.value,Michael Leonard (engineer); Michael Lacy (fireman),Michael Leonard (engineer); Michael Lacy (fireman); James M. Palin (conductor),Brought into line with the main file.
+12-002,facts.people_named,,James M. Palin (conductor),"Fact row added from opened page https://csa-railroads.com/Essays/Orignial%20Docs/NP/SMN/NP,_SMN_8-8-63.htm"
+12-001,facts.injured,,"two enslaved men badly hurt, one not expected to live; a woman; an Alabama man; several bruised (newspaper)","Fact row added from opened page https://csa-railroads.com/Essays/Orignial%20Docs/NP/SMN/NP,_SMN_1-19-63.htm"

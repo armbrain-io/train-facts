@@ -1,0 +1,66 @@
+id,field,old value,new value,reason
+22-008,place,"Dillsboro, North Carolina","Near Dillsboro and Sylva, North Carolina","the page gives the site as Haywood Road, Sylva, seen from the Dillsboro excursion"
+22-009,summary,"A new private company began carrying families to Florida with their cars riding behind them on the same train. About 55,000 people used it in its first year.",A new private company began carrying families to Florida with their cars riding behind them on the same train. Trains ran every day in both directions.,"the 55,000 first-year riders on the page belong to Amtrak's later Auto Train, not to this company"
+22-009,first_year_riders,"about 55,000",moved to 22-010,page speaks of Amtrak's service
+22-010,summary,"Two years after the private Auto-Train went under, Amtrak brought the idea back and dropped the hyphen from its name. It did so well that the trains soon ran every day.","Two years after the private Auto-Train went under, Amtrak brought the idea back and dropped the hyphen from its name. About 55,000 people rode in its first year, and the trains soon ran every day.",first-year figure belongs here
+22-015,event_date,1964-02,1964-02-14,second and third pages opened on this check settle the February 1964 overlap: three separate blasts/finds; this one was two days after the 12 February dynamite find
+22-015,place,Florida,"Near New Smyrna Beach, Florida",second and third pages opened on this check settle the February 1964 overlap: three separate blasts/finds
+22-015,second_source,,tank car exploded near New Smyrna Beach two days after 12 February 1964,second and third pages opened on this check settle the February 1964 overlap: three separate blasts/finds
+22-039,event_date,1964-02,1964-02-12,second and third pages opened on this check settle the February 1964 overlap: three separate blasts/finds
+22-039,place,"Near Titusville, Florida","North of Mims, near Titusville, Florida",second and third pages opened on this check settle the February 1964 overlap: three separate blasts/finds
+22-039,summary,"Four boys found forty-five sticks of dynamite wired to the main line near Titusville. They took the thing apart, and a few minutes later a freight of seventy cars went safely by.","Boys walking the tracks near Titusville found forty-five sticks of dynamite wired to the main line. They took the thing apart, and soon afterward a freight of seventy cars went safely by.","TIME says four boys, the Florida History Network five; number left open"
+22-039,boys_other_count,,five,"sources differ: TIME four, this page five"
+22-039,notes.headline_ideas,Four boys and forty-five sticks (new); Minutes to spare at Titusville (new); The boys who saved a train (new),A few boys and forty-five sticks (new); Minutes to spare at Titusville (new); The boys who saved a train (new),number of boys disputed
+22-040,event_date,1964-02,1964-02-09,second and third pages opened on this check settle the February 1964 overlap: three separate blasts/finds
+22-040,money,"about $1,250,000 in damage over 13 months","about $250,000 in damage","the $1,250,000 is the total for 13 months of the strike, not this blast; Altman gives $250,000 for this one"
+22-040,summary,A dynamite blast threw twenty-seven cars of a freight down a bank into a stream near Miami. Three hours later someone blew up the crane the railroad needed to clear them away.,"Dynamite threw a long freight off the rails near Miami; a news magazine counted twenty-seven cars down a bank and into a stream, a later history thirty-three cars derailed. Three hours after the blast someone blew up the crane the railroad needed to clear them away.","sources disagree: TIME 27 of 91 cars, Altman 33 of 93"
+22-040,cars_derailed_other_count,,33 of 93,"Altman, Florida Historical Quarterly"
+22-040,strike_damage_total_13_months,,"$1,250,000","TIME figure for the whole strike, kept apart from this blast"
+22-040,notes.headline_ideas,"First the train, then the crane (new); Twenty-seven cars in the creek (new); They thought of everything (new)","First the train, then the crane (new); Freight cars in the creek (new); They thought of everything (new)",number of cars disputed
+22-018,event_date,1964-07-25,1964-07-23,"source only announces it beforehand; dated by the announcement, planned day kept as a fact"
+22-018,planned_date,,1964-07-25,"source only announces it beforehand; dated by the announcement, planned day kept as a fact"
+22-018,summary,"Fred Kirby, who played the heroic marshal on the Tweetsie tourist railroad at weekends, was given a night in his honor. It was to be at the outdoor drama Horn in the West.","The Boone paper announced a night in honor of Fred Kirby, who played the heroic marshal on the Tweetsie tourist railroad at weekends. It was to be on Saturday at the outdoor drama Horn in the West.","reworded: announced, not reported as having happened"
+22-018,event_type,famous passenger,daily life,"source only announces it beforehand; dated by the announcement, planned day kept as a fact"
+22-025,summary,"The agent at the little Chappells depot had been sending telegraph messages since 1912 and had seen the river stand four feet deep in his office. Now only two passenger trains a day came by, one out at breakfast time and one home after ten at night.","The agent at the little Chappells depot had been a railroad man since 1912 and had seen the 1928 flood stand about four feet deep in it. Now only two passenger trains a day came by, one in the morning and one home after ten at night.",page: began railroad work in 1912; flood was 1928
+22-025,notes.headline_ideas,Forty-six years at the key (new); Four feet of river in the waiting room (new); Two trains a day and one good memory (new),Forty-six years on the railroad (new); Four feet of river in the waiting room (new); Two trains a day and one good memory (new),page does not say when he took up the telegraph key
+22-016,exact_quote (injured),You'd be surprised at what a factor human beings can be in these.,,quote does not support the injured figure
+22-001,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-002,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-003,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-004,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-005,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-006,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-007,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-008,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-009,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-010,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-011,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-012,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-013,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-014,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-015,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-016,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-017,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-018,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-019,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-020,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-021,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-022,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-023,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-024,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-025,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-026,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-027,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-028,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-029,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-030,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-031,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-032,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-033,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-034,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-035,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-036,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-037,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-038,record,,ok,"source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-039,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
+22-040,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
