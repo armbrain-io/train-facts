@@ -2,15 +2,15 @@
 
 Locomotive, passenger car and freight car classes from around the world, 1830 to today: who made them, what they cost, what they could do, how they looked and why they were replaced. One record is one class or type.
 
-No data has been collected yet.
+Collection is in progress. Rows are unchecked until their batch's progress file says done.
 
 ## Files
 
 | File | Holds |
 |---|---|
 | `plan.csv` | The batches and what each covers |
-| `progress.csv` | Status of each batch: open, working, checking, done |
-| `decisions.md` | Judgment calls made along the way |
+| `progress/batch-NN.csv` | Status of each batch: open, working, checking, done |
+| `decisions/batch-NN.md` | Judgment calls made along the way |
 | `templates/batch-NN.csv` | One row per class or type |
 | `templates/batch-NN-facts.csv` | One row per sourced fact |
 | `templates/batch-NN-pictures.csv` | One row per picture |
@@ -53,3 +53,7 @@ For DO NOT USE pictures, save links and details only. Never download, copy, crop
 - Date anything about the present with the date it was checked.
 
 A batch is done only after someone other than its researcher has rechecked it.
+
+## IDs
+
+Classes are `RS-BBB-NNN` (batch, then record). Pictures add `-P01`. An ID is never reused.

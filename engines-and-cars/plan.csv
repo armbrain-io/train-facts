@@ -1,1 +1,61 @@
 batch,country or region,period,kind
+001,Britain,1830-1899,steam
+002,Britain,1900-1968,steam
+003,Britain,1955-today,diesel
+004,Britain,1900-today,electric
+005,Britain,1920-today,railcar and multiple unit
+006,Britain,1830-1922,passenger car
+007,Britain,1923-today,passenger car
+008,Britain,1830-today,freight car
+009,United States,1830-1879,steam
+010,United States,1880-1919,steam
+011,United States,1920-1960,steam
+012,United States,1925-1969,diesel
+013,United States,1970-today,diesel
+014,United States,1890-today,electric
+015,United States,1900-today,railcar and multiple unit
+016,United States,1830-1914,passenger car
+017,United States,1915-today,passenger car
+018,United States,1830-1919,freight car
+019,United States,1920-today,freight car
+020,Canada,1836-1960,steam
+021,Canada,1836-today,passenger car
+022,Canada,1836-today,freight car
+023,Germany,1835-1919,steam
+024,Germany,1920-1977,steam
+025,Germany,1930-today,diesel
+026,Germany,1879-today,electric
+027,Germany and Austria,1837-today,passenger car
+028,Germany and Austria,1837-today,freight car
+029,France,1832-today,steam
+030,France,1900-today,electric
+031,France,1832-today,passenger car
+032,France,1832-today,freight car
+033,Switzerland,1890-today,electric
+034,Switzerland and Austria,1837-today,steam
+035,Italy,1839-today,steam
+036,Italy,1900-today,electric
+037,Spain and Portugal,1848-today,steam
+038,Russia and Soviet Union,1835-today,steam
+039,Russia and Soviet Union,1920-today,diesel
+040,Russia and Soviet Union,1837-today,freight car
+041,"Sweden, Norway, Denmark and Finland",1900-today,electric
+042,Netherlands and Belgium,1835-today,steam
+043,"Poland, Czechoslovakia and Hungary",1845-today,steam
+044,Japan,1872-1975,steam
+045,Japan,1895-today,electric
+046,Japan,1950-today,railcar and multiple unit
+047,Japan,1872-today,passenger car
+048,China,1876-today,steam
+049,China,1958-today,diesel
+050,"China, India and Japan",1853-today,freight car
+051,India and South Asia,1853-today,steam
+052,India and South Asia,1853-today,passenger car
+053,Australia and New Zealand,1854-today,steam
+054,Australia and New Zealand,1935-today,diesel
+055,Australia and New Zealand,1854-today,passenger car
+056,Australia and New Zealand,1854-today,freight car
+057,Africa,1856-today,steam
+058,Africa,1856-today,freight car
+059,South America,1854-today,steam
+060,"South America, Mexico and the Caribbean",1837-today,passenger car
