@@ -22,3 +22,4 @@
 - 12-015: date is the announced closing day; that it happened was not confirmed.
 - 12-016: "Saturday last" from 26 May 1864 = 21 May, as the transcriber also notes. The transcript has gaps marked with question marks.
 - Page opened but text missing (only a headline): Charleston Mercury, 3 September 1862, "A Guard Needed on the Cars".
+- Checked: all 16 records reopened by a second agent by 2026-12-22 (see batch-12-check.csv). 12-009: the article does name the Macon & Western repair shop. Scans still not viewed. The batch holds 16 records, not 40; it was not filled further.

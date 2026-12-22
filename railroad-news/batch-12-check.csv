@@ -25,3 +25,45 @@ id,field,old value,new value,reason
 12-005,record,,partial,"offline check only, source not reopened: no fact row has a quote, so nothing could be compared; single source (csa-railroads.com); main fields match the fact rows; no fact row has any quote, so the 16 dead, 55 minutes late, fourteen horses and the engine and car counts cannot be checked against the file; exact day not given."
 12-006,record,,partial,"offline check only, source not reopened: no fact row has a quote, so nothing could be compared; single source (csa-railroads.com); no report from the time found; main fields match the fact rows; no fact row has any quote and there is no report row; notes say 'Not checked'."
 12-007,record,,partial,"offline check only, source not reopened: no fact row has a quote, so nothing could be compared; single source (csa-railroads.com); no report from the time found; main fields match the fact rows; no fact row has any quote and there is no report row; notes say 'Not checked'."
+12-001,record,,ok,"List page reopened 2026-12-22: 1/17 entry, names and deaths match."
+12-002,record,,ok,"List page reopened 2026-12-22: 8/7 or 8/8, names, one mile from Savannah and low water match."
+12-005,reports.12-R001.headline_as_printed,,The Collision on the State Road,Headline shown on the opened page.
+12-005,reports.12-R001.exact_quote,,We have heard many complaints of the unwarrantable interference of the military authorities in the running of the trains.,Quote from the opened page.
+12-005,reports.12-R001.view_of_the_paper,for,against,The paper blames the military authorities.
+12-005,main.killed,"16 (engineer, fireman, seven soldiers and seven others), as listed in the paper","16 (engineer, fireman, seven soldiers and seven Black people), as listed in the paper of 12 July","Page lists 'seven soldiers, seven negroes, and fourteen horses'."
+12-005,main.summary,"The engines Excel and President met head-on near Johnson station on a Sunday; the first report gave 14 dead and about 80 hurt, and a later one listed 16 dead and fourteen horses. The paper first blamed a conductor for running on freight-train time on a day when no freights ran, while Superintendent Rowland afterwards blamed army officers who had held trains up.","The engines Excel and President met head-on near Johnson station on a Sunday; the first report gave 14 dead and about 80 hurt, and a later one listed 16 dead, seven of them Black people it did not name, and fourteen horses. The paper first blamed a conductor for running on freight-train time on a day when no freights ran, while Superintendent Rowland afterwards blamed army officers who had held trains up.",Page wording on the dead.
+12-006,main.summary,The mail train ran over a man who had fallen asleep on the track near old No. 15. He died the next day.,The mail train ran over a Black man who had fallen asleep on the track near old No. 15. He died the next day; the company report did not give his name.,Page identifies him only by race.
+12-006,main.injured,0,,0 is not stated by the source.
+12-006,facts.killed.exact_quote,,injured him so that he died next day.,Quote from the opened page.
+12-006,record,,fixed,"List page opened with WebFetch 2026-12-22 (stored copy of 2026-12-03): date 9/2, place, death next day match. No report from the time found."
+12-007,main.summary,A soldier jumped from a moving Central Railroad train at Station 13 and was run over. He lived but lost a leg.,A soldier jumped from a moving Central Railroad train at Station 13 and was run over. His leg was cut off; the company report does not say whether he lived.,Page does not say he survived.
+12-007,main.killed,0,,0 is not stated by the source.
+12-007,facts.injured.exact_quote,,"A soldier was run over and his leg cut off, by jumping from the Train at Station 13, when in motion.",Quote from the opened page.
+12-007,record,,fixed,"List page opened with WebFetch 2026-12-22 (stored copy of 2026-12-03): date 11/5, Station 13, leg cut off match. No report from the time found."
+12-006,facts.injured,0,(row removed),Not stated by the source
+12-007,facts.killed,0,(row removed),Not stated by the source
+12-005,facts.killed.value,16 (... seven others),16 (... seven Black people),Page wording; quote added
+12-001,main.injured,"several, slightly","several slightly (company report); the newspaper names two enslaved men badly hurt, one not expected to live, a woman and an Alabama man",From the opened newspaper page.
+12-001,record,,fixed,"Newspaper page opened with WebFetch 2026-12-22: Saturday 17 Jan 1863 about 1 a.m., both dead, Creed's first trip, 126 mile post, three hundred yards and all quotes match."
+12-002,main.people_named,Michael Leonard (engineer); Michael Lacy (fireman),Michael Leonard (engineer); Michael Lacy (fireman); James M. Palin (conductor),Conductor named on the opened newspaper page.
+12-002,main.injured,1,"1 (company report); several, slightly (newspaper)",Both counts are in the facts file.
+12-002,main.summary,"The locomotive Beauregard blew up one mile from Savannah on August 7 or 8, 1863, killing its engineer and fireman. The company blamed the dead engineer for letting the boiler run low on water; the source gives both days.","The locomotive Beauregard blew up about a mile from Savannah on August 7 or 8, 1863, killing its engineer and fireman. The newspaper and the company both blamed the dead engineer for letting the boiler run low on water; the sources do not settle the day.",Newspaper of 8 August says 'this morning'; the modern list gives 8/7 or 8/8.
+12-002,record,,fixed,"Newspaper page opened with WebFetch 2026-12-22: headline, names, two dead, several hurt, cannon-like noise, tender thrown a mile and both quotes match."
+12-005,record,,fixed,"Both Southern Confederacy pages opened with WebFetch 2026-12-22: Sunday (6 July 1862), Johnson, 17 miles from Chattanooga, Excel and President, Cannon, Prince, Wing, 12 soldiers, 80 and 86 wounded, later list of 16 dead, Rowland's card and quotes match. A third account in the 8 July column counts five soldiers and seven others dead."
+12-008,facts.how_it_ended.exact_quote,,"and the train passing over him, both legs were severed.",Quote from the opened Richmond page.
+12-008,record,,ok,"Both pages opened with WebFetch 2026-12-22: Friday evening 12 Sept 1862 about 7:30, hand-car and engine without lights, borrowed Seaboard & Roanoke engine, leg amputated, Richmond version that he fell from the cars, and all quotes match."
+12-009,facts.railroad.exact_quote,,Macon & Western railroad repair shop,Phrase from the opened page: the article text does name the railroad.
+12-009,record,,ok,"Both pages opened with WebFetch 2026-12-22: Atlanta Intelligencer credit, 23 tons, a little over $8,000, Hartman, Crockett, DeKalb note and quotes match. The Macon & Western is named in the text, so the earlier doubt is settled."
+12-010,main.summary,Two railroads ran cars every day to the South Carolina Railroad depot in Augusta so that sick and wounded soldiers need not cross the city between stations. Townspeople ran a wayside hospital on Reynolds Street to give them rest and food.,"The Georgia and the Augusta & Savannah railroads ran cars every day to the South Carolina Railroad depot in Augusta so that sick and wounded soldiers could change lines easily. The Georgia Hospital and Relief Association had a wayside hospital on Reynolds Street, where townspeople gave their time.",Page names the association that ran the hospital.
+12-010,record,,fixed,"Page opened with WebFetch 2026-12-22: headline, both railroads, daily cars, Reynolds Street and quotes match."
+12-011,record,,ok,"Page opened with WebFetch 2026-12-22: headline, depot hospital, cots, baths, women and doctors helping and both quotes match."
+12-012,notes.headline_ideas,Fresh Peas at the Siding (new); The Good Women of Whitaker's (new); Dinner Comes to the Train (new),Fresh Fruit at the Siding (new); The Good Women of Whitaker's (new); Dinner Comes to the Train (new),Peas were not found on the page.
+12-012,record,,ok,"Page opened with WebFetch 2026-12-22 (stored copy): headline, Whitaker's Turnout, fruit and vegetables, Magnolia 'yesterday' and both quotes match."
+12-013,record,,ok,"Page opened with WebFetch 2026-12-22: 16 July 1861 at six, Meredith (conductor per the transcriber), goblet inscription, Albers' fall of 12 June and quotes match. No headline."
+12-014,record,,ok,"Page opened with WebFetch 2026-12-22: last Saturday = 25 July 1863, 76 men, all four officers and quote match. No headline."
+12-015,record,,ok,"Page opened with WebFetch 2026-12-22: notice dated Laurinburgh 5 Aug 1863, Atkinson, 15th and 18th, 103 and quotes match."
+12-016,record,,ok,"Page opened with WebFetch 2026-12-22: Saturday last = 21 May 1864, Danville train, eighteen months' complaint and quotes match."
+12-003,notes.what_was_known_that_day,Not checked.,,"'Not checked' is a working note, not content; nothing from the time found."
+12-004,notes.what_was_known_that_day,Not checked.,,Same reason.
+12-006,notes.what_was_known_that_day,Not checked.,,Same reason.
+12-007,notes.what_was_known_that_day,Not checked.,,Same reason.

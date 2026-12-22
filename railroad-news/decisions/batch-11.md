@@ -55,3 +55,4 @@
 
 ## Blocked sites
 - None blocked. The stops were tool limits, not websites.
+- Checked: all 29 records reopened by a second agent by 2026-12-22 (see batch-11-check.csv). 11-009 now has its day (4 July 1861); 11-013 is dated August 1861, day unsettled; 11-021 stays 22 February 1862. Scans still not viewed.

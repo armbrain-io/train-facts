@@ -76,3 +76,11 @@
 - coordinates left blank: no map source opened
 - WebFetch budget shared with other helpers ran out several times
 - facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field
+
+## Check, 2026-12-22
+- all 40 records compared with a reopened page (Crimson, UPI, american-rails.com, Wikipedia and others)
+- announced-only events re-dated to the announcement, planned day kept as fact planned_date: 18-008, 18-011, 18-018
+- 18-023 to 18-029 and 18-032 to 18-040 rest on one website (american-rails.com); a second source would help
+- 18-005 and 18-006, 18-001 and 18-002, 18-020 to 18-022, and 18-024 and 18-028 are linked stories, not duplicates
+- no duplicates found against the other batches (same date/place/words comparison)
+- the reader tool summarizes pages, so quotes were confirmed only where it repeated them; none was contradicted
