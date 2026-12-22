@@ -8,3 +8,30 @@
 - Leads come from search result titles only; none of those pages was opened, so what they hold is a guess from the title.
 - Stopped early: page fetches are used up until 07:00 UTC, after the 06:52 stop, and the only browser window is in constant use by another helper. Batch left open; start from the leads file.
 - No records: no page could be opened for this batch.
+- no report from the time found: 82-001
+- no report from the time found: 82-002
+- no report from the time found: 82-003
+- no report from the time found: 82-004
+- no report from the time found: 82-005
+- no report from the time found: 82-006
+- no report from the time found: 82-007
+- no report from the time found: 82-008
+- no report from the time found: 82-009
+- no report from the time found: 82-010
+- no report from the time found: 82-011
+- no report from the time found: 82-012
+- no report from the time found: 82-013
+- no report from the time found: 82-014
+- no report from the time found: 82-015
+- no report from the time found: 82-016
+- no report from the time found: 82-017
+- no report from the time found: 82-018
+- no report from the time found: 82-019
+- no report from the time found: 82-020
+- no report from the time found: 82-021
+- no report from the time found: 82-022
+- Second session (22 Dec 2026, 07:24 UTC on): leads opened, records written; the line saying no records is out of date.
+- 82 funeral train: El Litoral (2002) says La Porteña driven by John Allan ran the first funeral train on 14 April 1871; Canal 26 (2026) says only that some accounts claim it.
+- 82 bribe: undated on the page, placed about 1863-64; kept as 1864, low.
+- 82 Retiro: opened 1 August 1915 per the page read.
+- Strikes: page12 list has only 1888 and 1917 in or near the period; the 1912 drivers' strike is still a lead.
