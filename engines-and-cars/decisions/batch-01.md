@@ -351,3 +351,9 @@
 - RS-001-032: searched, none found: drawing, front square on, period photograph in the quarry
 - RS-001-032 (pictures): Alice and Velinheli are shown without a cab; Holy War and Elidir have cabs. Both looks are described.
 - RS-001-032 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+
+## After the pilot (2026-12-21 23:59 CST)
+
+- No new batch claimed: far more than 5 batches across the four folders are marked working or checking within the last 3 hours.
+- Another run is also writing to this folder, with three-digit file names (batch-001, batch-006 and so on). Its batch 001 covers the same ground as batch 01 and reuses IDs RS-001-001 and RS-001-002. Its files are left untouched. Batch 01 is the checked set; batch 001 rows must not be merged under those IDs.
+- Before claiming batch N, read both progress/batch-NN.csv and progress/batch-0NN.csv, and search both sets of files for repeats.
