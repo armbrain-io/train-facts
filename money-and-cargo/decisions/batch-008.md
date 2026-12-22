@@ -22,3 +22,12 @@
 
 - A 1904 exposition guide and post-1930 timetables turned up and were not used: wrong decade.
 - Missing: freight rates on coal, livestock, lumber and other goods by route; one-way fares, fares by class and sleeping-car prices; bread; farm day pay; ties, water, repairs and insurance; company passenger and tonnage counts; company accounts for other years; wages after 1917; shipments by commodity for 1918 and 1919; seasonal shipments.
+
+## Second check
+
+- Every source page was reopened and every amount compared with the scan. No amount changed and no row was removed. Changes are in batch-008-check.csv.
+- The 1916 national account (table 232) leaves out switching companies only. The $100,000 cut-off applies to the traffic, freight, fare and wage tables, not to that account.
+- The 1917 hourly wages count only roads earning over $1,000,000 a year (note 1 on printed page 347).
+- The 1918 St. Louis to New York figure is a rate in force from June 25, 1918, in a table titled average rates. It stays `average` because this edition does not call it published.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
