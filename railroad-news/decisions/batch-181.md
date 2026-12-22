@@ -57,3 +57,8 @@ Records rest on museum web pages unless a report is listed.
 - no report from the time found: 181-037
 - no report from the time found: 181-038
 - 181-038: That the depot was already a museum in 1994 is from the page's account of the 1986 move.
+- 181-015, 181-016, 181-017, 181-019: railroad left blank because the page part read does not name it.
+- no report from the time found: 181-039
+- 181-039: The museum page draws on local newspapers it mostly does not name; railroad left blank before 1920 because the part read does not name it.
+- no report from the time found: 181-040
+- 181-040: The museum page draws on local newspapers it mostly does not name; railroad left blank before 1920 because the part read does not name it.

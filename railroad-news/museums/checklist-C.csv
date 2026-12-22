@@ -8,7 +8,7 @@ C-006,Brest Railway Technology Museum,Belarus,Brest,,Wikipedia: List of railway 
 C-007,Stoomtrein Dendermonde-Puurs,Belgium,Baasrode,,Wikipedia: List of railway museums,not searched,0,0,,
 C-008,PFT-TSP (Musée du rail / Chemin de fer du Bocq),Belgium,Saint-Ghislain,,Wikipedia: List of railway museums,not searched,0,0,,
 C-009,Stoomcentrum Maldegem,Belgium,Maldegem,,Wikipedia: List of railway museums,not searched,0,0,,
-C-010,Train World,Belgium,Brussels (Schaerbeek),,Wikipedia: List of railway museums,not searched,0,0,,
+C-010,Train World,Belgium,Brussels (Schaerbeek),https://www.trainworld.be,Wikipedia: List of railway museums,searched,3,5,,2026-12-22
 C-011,CFV3V,Belgium,Mariembourg,,Wikipedia: List of railway museums,not searched,0,0,,
 C-012,Hrvatski željeznički muzej,Croatia,Zagreb,,Wikipedia: List of railway museums,not searched,0,0,,
 C-013,Locomotive roundhouse Karlovac,Croatia,Karlovac,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -53,7 +53,7 @@ C-051,Skansen Taboru Kolejowego,Poland,Chabówka,,Wikipedia: List of railway mus
 C-052,Muzeum Kolejnictwa Kościerzyna,Poland,Kościerzyna,,Wikipedia: List of railway museums,not searched,0,0,,
 C-053,Parowozownia Skierniewice,Poland,Skierniewice,,Wikipedia: List of railway museums,not searched,0,0,,
 C-054,Muzeum Kolejnictwa na Śląsku,Poland,Jaworzyna Śląska,,Wikipedia: List of railway museums,not searched,0,0,,
-C-055,Stacja Muzeum,Poland,Warsaw,https://stacjamuzeum.pl,Wikipedia: List of railway museums,searched,2,5,Rzezawa 1939 wreck photo page to follow,2026-12-22
+C-055,Stacja Muzeum,Poland,Warsaw,https://stacjamuzeum.pl,Wikipedia: List of railway museums,searched,4,7,includes cyfrowa.stacjamuzeum.pl and its partner society psmk.org.pl,2026-12-22
 C-056,Parowozownia Wolsztyn,Poland,Wolsztyn,,Wikipedia: List of railway museums,not searched,0,0,,
 C-057,Núcleo Museológico de Arco de Baúlhe,Portugal,Arco de Baúlhe,,Wikipedia: List of railway museums,not searched,0,0,,
 C-058,Núcleo Museológico de Bragança,Portugal,Bragança,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -248,7 +248,7 @@ C-246,Tjuls Järnvägsmuseum,Sweden,Gotlands Tofta,,de.wikivoyage: Eisenbahnmuse
 C-247,Malta Railway Museum,Malta,Attard,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
 C-248,Museu Nacional Ferroviário,Portugal,Entroncamento,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
 C-249,Railway Museum of Athens,Greece,Athens,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
-C-250,Muzeul CFR,Romania,Bucharest,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
+C-250,Muzeul CFR,Romania,Bucharest,https://cfr.ro,de.wikivoyage: Eisenbahnmuseen in Europa,searched,1,2,museum page sits on the railway company site,2026-12-22
 C-251,Bahnmuseum Albula,Switzerland,Bergün,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-252,Rhein-Schauen (Internationale Rheinregulierung),Switzerland,Lustenau / St. Gallen Rhine valley,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-253,Chemin de fer-musée Blonay-Chamby,Switzerland,Blonay,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,

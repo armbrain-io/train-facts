@@ -22,7 +22,7 @@ B-020,Astley Green Colliery Museum,England,Astley,,Wikipedia List of British rai
 B-021,Carnforth Station Heritage Centre,England,Carnforth,,Wikipedia List of British railway museums,not searched,,,,
 B-022,Crewe Heritage Centre,England,Crewe,,Wikipedia List of British railway museums,not searched,,,,
 B-023,Hadlow Road railway station,England,Willaston,,Wikipedia List of British railway museums,not searched,,,,
-B-024,Ravenglass & Eskdale Railway Museum,England,Ravenglass,,Wikipedia List of British railway museums,not searched,,,,
+B-024,Ravenglass & Eskdale Railway Museum,England,Ravenglass,https://ravenglass-railway.co.uk,Wikipedia List of British railway museums,searched,1,3,,2026-12-22
 B-025,Science and Industry Museum,England,Manchester,,Wikipedia List of British railway museums,not searched,,,,
 B-026,Amberley Museum,England,Amberley,,Wikipedia List of British railway museums,not searched,,,,
 B-027,Bluebell Railway and Museum,England,Sheffield Park,,Wikipedia List of British railway museums,not searched,,,,
@@ -51,7 +51,7 @@ B-049,East Lancashire Railway,England,Bury,https://www.eastlancsrailway.org.uk,W
 B-050,Eden Valley Railway,England,Warcop,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-051,Embsay and Bolton Abbey Steam Railway,England,Embsay,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-052,Keighley & Worth Valley Railway,England,Haworth,https://kwvr.co.uk,Wikipedia List of British heritage and private railways,searched,1,2,,2026-12-22
-B-053,Lakeside and Haverthwaite Railway,England,Haverthwaite,,Wikipedia List of British heritage and private railways,not searched,,,,
+B-053,Lakeside and Haverthwaite Railway,England,Haverthwaite,https://www.lakesiderailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,4,,2026-12-22
 B-054,Middleton Railway,England,Leeds,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-055,North Yorkshire Moors Railway,England,Pickering,https://www.nymr.co.uk,Wikipedia List of British heritage and private railways,searched,1,0,Timeline gives years only; no day dates,2026-12-22
 B-056,Ribble Steam Railway,England,Preston,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -65,9 +65,9 @@ B-063,Hopetown Darlington (Head of Steam),England,Darlington,,Wikipedia List of 
 B-064,Heaton Park Tramway Museum,England,Manchester,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-065,Leeds Industrial Museum,England,Leeds,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-066,Locomotion,England,Shildon,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-067,National Railway Museum,England,York,https://www.railwaymuseum.org.uk,Wikipedia List of British heritage and private railways,partly,1,1,Large blog; more to read,2026-12-22
+B-067,National Railway Museum,England,York,https://www.railwaymuseum.org.uk,Wikipedia List of British heritage and private railways,partly,7,8,"Blog has many more posts (work accidents, signalling school, exhibitions)",2026-12-22
 B-068,South Yorkshire Transport Museum,England,Rotherham,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-069,Stephenson Steam Railway (Stephenson Railway Museum),England,North Shields,,Wikipedia List of British heritage and private railways,not searched,,,,
+B-069,Stephenson Steam Railway (Stephenson Railway Museum),England,North Shields,https://www.northeastmuseums.org.uk/stephensonsteamrailway,Wikipedia List of British heritage and private railways,searched,1,0,Years only,2026-12-22
 B-070,Heatherslaw Light Railway,England,Heatherslaw,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-071,South Tynedale Railway,England,Alston,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-072,Threlkeld Quarry Railway,England,Threlkeld,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -80,7 +80,7 @@ B-078,Whistlestop Valley (Kirklees Light Railway),England,Clayton West,,Wikipedi
 B-079,Colne Valley Railway,England,Castle Hedingham,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-080,Epping Ongar Railway,England,Ongar,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-081,Mid-Norfolk Railway,England,Dereham,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-082,Mid-Suffolk Light Railway,England,Wetheringsett,,Wikipedia List of British heritage and private railways,not searched,,,,
+B-082,Mid-Suffolk Light Railway,England,Wetheringsett,https://www.mslr.org.uk,Wikipedia List of British heritage and private railways,searched,1,0,Years only on the history index; linked articles not read,2026-12-22
 B-083,Nene Valley Railway,England,Wansford,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-084,North Norfolk Railway,England,Sheringham,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-085,Bressingham Steam and Gardens,England,Diss,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -125,7 +125,7 @@ B-123,Hythe Pier Railway,England,Hythe,,Wikipedia List of British heritage and p
 B-124,Old Kiln Light Railway,England,Tilford,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-125,Hampton & Kempton Waterworks Railway,England,Hanworth,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-126,The Postal Museum and Mail Rail,England,London,https://www.postalmuseum.org,Wikipedia List of British heritage and private railways,partly,1,2,Blog posts not read,2026-12-22
-B-127,"Romney, Hythe & Dymchurch Railway",England,New Romney,,Wikipedia List of British heritage and private railways,not searched,,,,
+B-127,"Romney, Hythe & Dymchurch Railway",England,New Romney,https://www.rhdr.org.uk,Wikipedia List of British heritage and private railways,searched,1,2,,2026-12-22
 B-128,Sittingbourne & Kemsley Light Railway,England,Sittingbourne,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-129,Volk's Electric Railway,England,Brighton,https://volkselectricrailway.co.uk,Wikipedia List of British heritage and private railways,partly,1,3,History pages for the main line not read,2026-12-22
 B-130,Avon Valley Railway,England,Bitton,,Wikipedia List of British heritage and private railways,not searched,,,,

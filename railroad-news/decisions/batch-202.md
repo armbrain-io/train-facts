@@ -12,3 +12,10 @@
 - 202-025: A second museum-society page (psmk.org.pl) speaks of a sabotage wreck in the rising with about 620 dead "by testimony of the time", with no place; may or may not be the same event. Not merged. Injured figure from the reader's summary.
 - 202-026: The raid ran 1-3 November; the first day is used as the event date.
 - 202-030: "Jungle" in a headline idea is colour, not a fact from the page.
+- 202-032: Year 1917 is the end of the 1915-1917 span given; "stayed in use" is general knowledge.
+- 202-033: The hundred years is worked out from the opening of 5 May 1835 on the same museum site.
+- 202-034: The page dates this only loosely to 1943; "Allied" is background.
+- 202-037: The wreck was about 23:40 on 8 April, so papers would carry it on 9 April. 173 passengers and 7 crew. Injury figures from the reader's summary.
+- 202-038: Cause, damage and casualties are not on the page. The Polish caption word "dmuch" is odd; the translation is literal.
+- 202-039: Whether the date means the foundation or the opening differs between histories; the page says "inaugurated".
+- 202-040: "Foreign control" follows from the page naming the Strousberg group as builders.

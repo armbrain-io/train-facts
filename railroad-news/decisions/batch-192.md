@@ -52,3 +52,5 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - no report from the time found: 192-038 (not searched)
 - 192-039: "Christmas parcels" is an inference from the 5 December date; the page says parcels traffic.
 - no report from the time found: 192-039 (not searched)
+- 192-040: The standing local train and the order of the crashes are the usual account; check against the inquiry report.
+- no report from the time found: 192-040 (not searched)
