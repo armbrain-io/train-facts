@@ -452,6 +452,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: NZASM collection, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:North-eastern_view_of_the_covered_platform_of_Park_Station_1897_-_NZASM_100.jpg>
   - Saved as: files/168-012-P1 (stories 168-012)
+- **Main Street looking west, Laurel, Md (73471).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Main_Street_looking_west,_Laurel,_Md_(73471).jpg>
+  - Saved as: files/182-034-P1 (stories 182-034)
+- **Michigan Central Passenger Station, with train nearby, Jackson, MI, ca. 1910 - HS18411.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Bentley Historical Library, University of Michigan, HS18411, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Michigan_Central_Passenger_Station,_with_train_nearby,_Jackson,_MI,_ca._1910_-_HS18411.jpg>
+  - Saved as: files/182-040-P1 (stories 182-040)
+- **Beautiful Southern Pacific Depot, Tucson, Arizona (65322).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Beautiful_Southern_Pacific_Depot,_Tucson,_Arizona_(65322).jpg>
+  - Saved as: files/183-003-P1 (stories 183-003)
+- **Depot ca1867 Topeka Kansas USA 5096005535.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Alexander Gardner, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Depot_ca1867_Topeka_Kansas_USA_5096005535.jpg>
+  - Saved as: files/183-036-P1 (stories 183-036)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -572,6 +596,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
   - Saved as: files/212-018-P2 (stories 212-018)
+- **Birmingham Terminal Station (1909).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Postcard, 1909 or 1910, unknown author, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Birmingham_Terminal_Station_(1909).jpg>
+  - Saved as: files/22-005-P1 (stories 22-005)
+- **CSX ES44AH 1902 On Santa Train.png**
+  - License: CC BY 4.0
+  - Rights holder: Just an image guy
+  - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CSX_ES44AH_1902_On_Santa_Train.png>
+  - Saved as: files/22-024-P1 (stories 22-024)
+- **Union Depot, Omaha, Nebraska (66662).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Depot,_Omaha,_Nebraska_(66662).jpg>
+  - Saved as: files/25-031-P1 (stories 25-031)
 - **Photograph of Freedom Train (18898435719).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
