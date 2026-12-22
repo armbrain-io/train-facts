@@ -1,5 +1,4 @@
 record_ids,problem,detail,found_by
-01-009;01-010,likely duplicate event,Both tell of the first 25 miles of the Houston Tap and Brazoria opening in April 1859 (01-009 only in its later note; main event there is the 1856 charter meeting).,tagging pass
 01-016;01-030,likely duplicate event,Same dispute: state treasurer refusing to pay the Brazoria road loan warrant. 01-016 is the refusal (1859); 01-030 is his letter defending it (Feb 1860).,tagging pass
 01-019;01-020,person spelled differently,Branch T. Archer / B. T. Archer; tagged as Branch T. Archer.,tagging pass
 01-019;01-020;01-021,company spelled differently,"Texas Rail-road / Rail road / Rail Road, Navigation and Banking Company.",tagging pass
@@ -9,13 +8,11 @@ record_ids,problem,detail,found_by
 01-025,person spelled differently,"M. B. Lamar in people_named, Mirabeau Lamar in summary; tagged as Mirabeau B. Lamar.",tagging pass
 01-038,person spelled differently,"Jas. W. Burke in people_named, James Burke in summary; tagged as James W. Burke.",tagging pass
 01-002;01-013;01-026,company spelled differently,"Galveston and Red River (01-002, 01-026) and Houston and Red River, the printed name for Houston and Texas Central (01-013), may be one company; left separate.",tagging pass
-01-009;01-010;02-002,company spelled differently,Houston Tap and Brazoria / Houston Tap & Brazoria Railroad.,tagging pass
 01-006;02-003;02-004,company spelled differently,"Galveston, Houston and Henderson / Galveston, Houston & Henderson Railroad.",tagging pass
 01-005;02-001,company spelled differently,Texas and New Orleans / Texas & New Orleans Railroad.,tagging pass
 01-031;01-040;03-010,company name clash,Southern Pacific (Texas) of the 1850s and the Southern Pacific Railroad of 1881 share a name; tagged as two companies.,tagging pass
 10-005,contradiction,"First report: 6 dead, coal car as barrier. Next day's report: 9 dead, cannon on a pole car.",tagging pass
 11-001,contradiction,"Newspaper: 35 dead, 40 to 50 wounded. Hospital agent: 30 dead, 32 wounded.",tagging pass
-14-006,company spelled differently,"Railroad field says Philadelphia, Wilmington and Baltimore Railroad; the archive's title says Philadelphia, Wilmington, and Delaware",tagging pass
 15-007,contradiction inside record,"Injured given as twenty-two, but the same source also speaks of ""two score""",tagging pass
 15-009,contradiction inside record,"Dead given as 44, 46 and nearly 40 in different sources; engineer's first name given as Edward or Samuel",tagging pass
 23-004,contradiction inside record,"Newspaper list has 29 dead and 22 hurt; later accounts give more than thirty dead and well over a hundred hurt. Injured field uses 22, killed field uses more than 30",tagging pass
@@ -62,7 +59,6 @@ record_ids,problem,detail,found_by
 131-001,contradiction,Opening given as 1 May 1877 in one paper and 2 May in another,tagging pass
 131-001;131-014,spelling,Sainte-Barbe-du-Tlélat and Le Tlélat may be the same place; checker to confirm,tagging pass
 139-002;139-003,contradiction,139-002 has the line open to Polgahawela in 1866; 139-003 says the railway was opened on 1 August 1867 (may be different sections),tagging pass
-139-001;139-002;139-003;139-004;139-005,naming clash,"Ceylon Railway, Ceylon railway service and Ceylon Government Railway may be the same railway; checker to confirm",tagging pass
 136-002,contradiction,"Summary says the railway party lost one man, a porter; the later note says the memoir names no one lost and gives no total",tagging pass
 136-006;136-007;136-008;136-009;136-010;136-011,naming clash,Kowie Railway is used for both the Grahamstown and Port Alfred Railway Company Ltd and its 1895 successor Kowie Railway Company Ltd,tagging pass
 136-006;136-007;136-011;136-012,spelling,Blaauwkrantz was respelled Bloukrans in 1953,tagging pass
@@ -160,7 +156,6 @@ record_ids,problem,detail,found_by
 98-002,spelling,Same place written Czernowitz and Chernivtsi,tagging pass
 05-009,unclear person name,J. P. Craiger (surname as printed) and John Craiger are both listed; may be one person or a misprint,tagging pass
 05-008,conflicting date,"Event date is July 1, 1908 but the record says the same source page also gives June 28, 1908 for the first trip",tagging pass
-125-005,conflicting date,1867 by one account; the record says a 1936 magazine dates the start of building to 1868,tagging pass
 73-012,uncertain date,Dated January 1918 but the record says it may have been December 1917,tagging pass
 53-007;53-005;53-006;53-008;53-010,company name varies,"Railroad is NS in 53-007 and Nederlandse Spoorwegen in the others; no record here spells out NS, so left as written",tagging pass
 73-007;73-008;73-009;73-010;73-011;73-016,company name varies,"Trans-Siberian Railway, railway, Express, train and line all used; tagged as Trans-Siberian Railway",tagging pass
@@ -180,7 +175,6 @@ record_ids,problem,detail,found_by
 165-001;32-014,likely duplicate event,"Both tell of Queen Victoria's first railway trip, Slough to Paddington behind Phlegethon; one is dated 13 June 1842, the other only June 1842.",tagging pass
 165-011;33-033,likely duplicate event,"Both tell of the Staplehurst crash of 9 June 1865 with Charles Dickens aboard; 165-011 centres on Dickens, 33-033 on the wreck.",tagging pass
 157-005;27-053,likely duplicate event,Both tell of the Central Pacific laying 10 miles and 56 feet of track in one day on 28 April 1869.,tagging pass
-133-003;96-020,likely duplicate event,Both tell of the flood that cut the Dakar to Saint-Louis railway from 9 October to 10 December 1890.,tagging pass
 111-001;87-005,likely duplicate event,Both tell of the charity excursion train wreck at the Virilla bridge on 14 March 1926.,tagging pass
 111-001;87-005,contradiction between records,Killed is 298 in 111-001 and 385 in 87-005; injured is about 90 against 93. 111-001 says counts differ and gives 385 as a modern recount.,tagging pass
 136-011;88-007,likely duplicate event,"Both tell of the Blaauwkrantz bridge wreck of 22 April 1911, with a small girl found alive on the bridge.",tagging pass
@@ -195,7 +189,6 @@ record_ids,problem,detail,found_by
 151-003;16-018,naming clash,"'Reading Railroad' (1877) and Philadelphia & Reading, called 'the Reading' in 16-018, are probably one company.",tagging pass
 15-007;15-008;14-001;151-004;151-009;16-014,naming clash,New York and Erie (1840s) and Erie Railroad or Railway (1864 on) look like earlier and later names; kept separate as possible predecessor and successor.,tagging pass
 50-033;50-035;50-037;50-043;50-045;50-046;50-012;50-031;50-039,naming clash,k.k. Staatsbahnen (Imperial-Royal State Railways) and 'State Railways' in 1906-1909 are probably the same; 50-012 is only the 1841 plan for state lines.,tagging pass
-139-001;139-002;139-003;139-005,naming clash,Ceylon Railway (1860s) and Ceylon Government Railway (1936) may be one railway.,tagging pass
 32-036;32-038;153-013;158-001;158-002;32-030;32-040;32-041;33-017;33-038,naming clash,"'North-western Railway (as printed)', 1846, is probably the London and North Western, which 32-030 describes as about to be formed.",tagging pass
 03-001;04-001;04-003;05-002;06-003;06-011,naming clash,Both are called Katy; the 1944 company has a different legal name and may be a successor or Texas unit.,tagging pass
 71-005;71-015;71-009,naming clash,'Mexican national railroad lines' in the 1926 strike is probably the National Railways of Mexico.,tagging pass
@@ -213,7 +206,6 @@ record_ids,problem,detail,found_by
 01-031;01-033;01-040;03-010,"same name, different companies",The Texas Southern Pacific of the 1850s and the later Southern Pacific share a name; keep apart.,tagging pass
 158-002;165-005;33-003;33-016;33-021;159-001;153-016,"same name, different companies","Great Northern is used for British, Irish and United States companies; keep apart.",tagging pass
 09-001;09-002;09-007;10-003;10-006,naming clash,"'Central Railroad' near Hanover Junction, Virginia, 1861, is probably the Virginia Central.",tagging pass
-14-007;14-010,naming clash,The 'Baltimore and Washington' at Relay House may be a Baltimore and Ohio line; the record does not say.,tagging pass
 171-006;171-004,naming clash,"Same dog, Jack: 171-004 names the London, Brighton and South Coast Railway, 171-006 says only 'Brighton line'.",tagging pass
 27-011;27-012;27-010;27-013,naming clash,Two early tramways and a later railroad at the Cascades of the Columbia; records do not say which are one line.,tagging pass
 74-001;74-009,possible successor,Perak railway is called the first section of the Malayan system; its link to the Federated Malay States Railways is not stated.,tagging pass
@@ -260,8 +252,14 @@ record_ids,problem,detail,found_by
 15-007,"Seaman's mill pond and Seamansville, New York","Pond and village in one record; related names, kept apart.",tagging pass
 33-015;33-018;33-023;165-010,"Victoria, London",Merged as Victoria station: every record concerns the station or the company formed to build it.,tagging pass
 101-001;101-002,possible duplicate,same day (1906-01-01) and same railroad; confirm these are different events,cross-batch check
+107-021;107-022,possible duplicate,same day (1852-03-21) and same railroad; confirm these are different events,cross-batch check
+107-025;107-026,possible duplicate,same day (1899-01-21) and same railroad; confirm these are different events,cross-batch check
 111-001;87-005,possible duplicate,same day (1926-03-14) and same railroad; confirm these are different events,cross-batch check
+122-005;86-010,possible duplicate,same day (1851-05-17) and same railroad; confirm these are different events,cross-batch check
 126-001;86-014,possible duplicate,same day (1908-06-25) and same railroad; confirm these are different events,cross-batch check
+127-001;87-002,possible duplicate,same day (1856-05-06) and same railroad; confirm these are different events,cross-batch check
+127-002;87-007,possible duplicate,same day (1856-04-15) and same railroad; confirm these are different events,cross-batch check
+128-026;87-013,possible duplicate,same day (1881-10-20) and same railroad; confirm these are different events,cross-batch check
 128-031;87-001,possible duplicate,same day (1845-11-21) and same railroad; confirm these are different events,cross-batch check
 128-033;87-006,possible duplicate,same day (1957-09-01) and same railroad; confirm these are different events,cross-batch check
 151-021;151-022,possible duplicate,same day (1888-02-28) and same railroad; confirm these are different events,cross-batch check
@@ -271,9 +269,10 @@ record_ids,problem,detail,found_by
 01-025,date order,first_reported 1856-01-12 is before event_date 1856-01-30,cross-batch check
 01-033,date order,first_reported 1859-10-14 is before event_date 1859-10-20,cross-batch check
 102-013,date order,first_reported 1897-08-06 is before event_date 1897-08-08,cross-batch check
+107-030,date order,first_reported 1917-08-07 is before event_date 1917-08-08,cross-batch check
 116-007,empty field,place,cross-batch check
+116-021,date order,first_reported 1945-12-21 is before event_date 1945-12-31,cross-batch check
 14-006,empty field,place,cross-batch check
-14-010,empty field,place,cross-batch check
 144-001,empty field,country,cross-batch check
 144-002,empty field,"place, country",cross-batch check
 144-003,empty field,country,cross-batch check
@@ -316,5 +315,5 @@ record_ids,problem,detail,found_by
 89-007,empty field,place,cross-batch check
 97-003,date order,first_reported 1843-04-08 is before event_date 1843-04-10,cross-batch check
 98-001,date order,first_reported 1880-12-31 is before event_date 1881-01-01,cross-batch check
-01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (62); Republic of Texas (4); United States (79); Texas (3) (ids are one example of each),cross-batch check
+01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (62); Republic of Texas (4); United States (89); Texas (3) (ids are one example of each),cross-batch check
 ,naming clash,Houston Tap Railroad and Houston Tap and Brazoria Railroad are listed separately in companies.csv; checker to decide whether to merge,cross-batch check
