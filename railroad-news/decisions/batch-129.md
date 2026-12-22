@@ -15,3 +15,6 @@
 - No report from the time found: 129-007 to 129-016.
 - Pictures: none looked for beyond the pages opened: 129-007 to 129-016.
 - 129-016: seventeen years is counted from the first rail (16 May 1881) to 3 May 1898, just under seventeen.
+
+## Check, 2026-12-22 15:21Z
+11 of 16 records compared with reopened pages. Open: 001, 002, 003 (Portuguese Wikipedia page for the Paulo Afonso line not found by the tool) and 015, 016 (tool holds an older copy of the page). 003 lowered to low confidence.

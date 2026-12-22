@@ -13,3 +13,5 @@
 - Start date of the 1890 strike: Lord Wemyss says 24 December; The Spectator of 27 December says only "this week". 153-003 kept at month precision.
 - 153-025: beds and meals are not dated in the source; month taken from the strike period, January 1891.
 - e-newspaperarchives.ch showed a bot check; left untouched and skipped. RTE (Century Ireland) forbids automated use; skipped.
+
+- Source check 2026-12-22T15:17Z: 153-007 and 153-012 to 153-028 fully rechecked: every Hansard, Dickens Journals Online and union branch page reopened with WebFetch. The nine others (153-001 to 153-006, 153-008, 153-009, 153-011) rest on The Spectator archive, which is for subscribers only, so they were not checked and the batch stays "checking". One Spectator page (the Llanelly inquest) was fetched before this log was read; nothing from it was used. These nine need another source or a decision on whether to keep them.

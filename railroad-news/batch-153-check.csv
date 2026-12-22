@@ -21,3 +21,33 @@ id,field,old value,new value,reason
 153-018,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only; 906 of 1,008 is nine in ten, agrees."
 153-019,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only."
 153-010,record,"Two goods men at Kingsbridge refused to touch a load of timber from a Dublin firm whose workers were on strike, and the whole goods department walked out after them. Within days the strike had reached Limerick, Waterford and Cork, and troops were called back from camp.",removed,"Same event as 38-024, merged into it (offline). Kept 38-024: rechecked against its pages, two sources against one. Its extra facts and reports moved there; rows that only repeat the kept record were not moved."
+153-012,summary,"As the Midland Railway advertised for new drivers to replace its strikers, MPs asked who would keep passengers safe. One member said a railway director had made his footman a train guard, with no experience, so that he could become a station master; told the case was surely imaginary, he answered, ""It is a fact.""","As the Midland Railway advertised for new drivers during its wage dispute, MPs asked who would keep passengers safe. One member said a railway director had made his footman a train guard, with no experience, so that he could become a station master; told the case was ""purely hypothetical"", he answered, ""It is a fact.""","Hansard page reopened: the minister's words were ""purely hypothetical"""
+153-007,how_it_ended,Settled on 27 March; promotion left to the company,"Brighton men back on Wednesday morning, 27 March, and London men that afternoon; promotion left to the company, with a right of appeal",union branch page reopened
+153-007,facts.enginemen on the staff (directors' circular),,191,added from a page opened in this check
+153-007,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-012,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-013,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-014,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-015,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-016,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-017,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-018,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-019,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-020,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-021,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-022,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-023,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-024,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-025,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-026,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-027,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-028,record,,checked,every source page reopened; fields compared 2026-12-22T15:17Z
+153-001,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-002,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-003,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-004,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-005,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-006,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-008,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-009,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
+153-011,record,,partial,"rests on The Spectator archive, which is for subscribers only (see the decisions file); its pages were not used in this check"
