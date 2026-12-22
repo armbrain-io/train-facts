@@ -219,6 +219,8 @@ RS-008-017,railroad,Midland Railway,,,https://www.midlandrailwaystudycentre.org.
 RS-008-017,capacity,8 tons,tons,1882,https://www.midlandrailwaystudycentre.org.uk/CW_drgs.htm,archive,8 TON HIGH SIDED GOODS (5 PLANK) WAGON,
 RS-008-017,capacity,8.1,t,1882,https://www.midlandrailwaystudycentre.org.uk/CW_drgs.htm,converted,8 TON HIGH SIDED GOODS (5 PLANK) WAGON,
 RS-008-017,what_it_pulled,goods,,,https://www.midlandrailwaystudycentre.org.uk/CW_drgs.htm,archive,8 TON HIGH SIDED GOODS (5 PLANK) WAGON,
+RS-008-017,length,14 ft 11 in over headstocks (drawing No. 550),ft in,1882,https://www.midlandrailwaystudycentre.org.uk/documents/88-D1879.jpg,museum,"14'-11"" OVER HEADSTOCKS",
+RS-008-017,length,4.547,m,1882,https://www.midlandrailwaystudycentre.org.uk/documents/88-D1879.jpg,converted,"14'-11"" OVER HEADSTOCKS",
 RS-008-018,name,GWR 'Toad' brake van,,,https://didcotrailwaycentre.org.uk/article.php/229/no-56400-toad,museum,'Toad' is the GWR telegraphic code for a brake van.,
 RS-008-018,kind,freight car,,,https://didcotrailwaycentre.org.uk/article.php/229/no-56400-toad,museum,'Toad' is the GWR telegraphic code for a brake van.,
 RS-008-018,country,Britain,,,https://en.wikipedia.org/wiki/Great_Western_Railway_wagons,Wikipedia,Great Western Railway wagons,

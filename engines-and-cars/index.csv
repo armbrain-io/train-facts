@@ -238,7 +238,7 @@ RS-008-011,GWR milk tank wagon,milk tanker; glass-lined milk tank,08,freight car
 RS-008-012,GWR four-plank open wagon,four-plank open; 4-plank open,08,freight car,Britain,Great Western Railway,1880s,,,wagon; open; goods,2,no,no
 RS-008-013,Colliery chaldron wagon,chaldron waggon,08,freight car,Britain,"colliery lines of North East England, e.g. Londonderry (Seaham Harbour)",,,,wagon; mineral; goods; industrial; preserved,2,no,no
 RS-008-014,Railway Clearing House 1907 private owner wagon,RCH 1907 wagon; PO wagon; 1907 specification wagon,08,freight car,Britain,"private owners, under Railway Clearing House rules",,,,wagon; mineral; private-owner; goods,0,no,no
-RS-008-015,Railway Clearing House 1923 private owner mineral wagon,RCH 1923 wagon; 1923 standard 12 ton mineral wagon; seven-plank PO wagon,08,freight car,Britain,"private owners, under Railway Clearing House rules",,,,wagon; open; mineral; private-owner; goods; preserved,2,no,no
+RS-008-015,Railway Clearing House 1923 private owner mineral wagon,RCH 1923 wagon; 1923 standard 12 ton mineral wagon; seven-plank PO wagon,08,freight car,Britain,"private owners, under Railway Clearing House rules",,,,wagon; open; mineral; private-owner; goods; preserved,0,no,no
 RS-008-016,LNWR 10-ton covered goods van (Diagram 88),LNWR D88; LNWR standard covered goods van,08,freight car,Britain,London & North Western Railway,1900s,,,wagon; covered-van; goods; numerous,3,no,no
 RS-008-017,Midland Railway 8-ton high sided goods wagon (Diagram 299),D299; 8 ton high sided goods wagon; five-plank open,08,freight car,Britain,Midland Railway,,,,wagon; open; goods,0,no,no
 RS-008-018,GWR 'Toad' brake van,Toad; AA3; AA15; AA23,08,freight car,Britain,Great Western Railway,1880s,,,wagon; brake-van; goods; preserved; numerous,3,no,no
@@ -250,7 +250,7 @@ RS-008-023,"GWR ""Siphon G"" milk van",Siphon G; Gangwayed Milk Van; GWR diagram
 RS-008-024,BR Presflo cement wagon,Diagram 1/272,08,freight car,Britain,British Railways,,,,goods; wagon; hopper; numerous; preserved,2,yes,no
 RS-008-025,TEA bogie oil tank wagon,TEA; TEB,08,freight car,Britain,Touax (owner of the 2001 wagons),,bogie (two bogies),,goods; wagon; tank; bogie,2,no,no
 RS-008-026,BR 20-ton standard goods brake van,BR standard brake van; CAO; Diagram 1/506,08,freight car,Britain,British Railways,,,,goods; wagon; brake-van; preserved,2,yes,no
-RS-008-027,BR 20-ton Weltrol well wagon,Weltrol H.C.; Well Trolley; trolley wagon,08,freight car,Britain,British Railways,,,,goods; wagon; well-wagon; preserved,3,no,no
+RS-008-027,BR 20-ton Weltrol well wagon,Weltrol H.C.; Weltrol M.C.; Well Trolley; trolley wagon,08,freight car,Britain,British Railways,,,,goods; wagon; well-wagon; preserved,2,no,no
 RS-008-028,Freightliner FGA container flat wagon,FGA; Freightliner flat; liner wagon,08,freight car,Britain,Freightliner,,,,goods; wagon; flat; container; preserved,2,no,no
 RS-008-029,Cartic-4 car transporter set,Cartic; Cartic 4,08,freight car,Britain,British Railways and car delivery agents,1960s,articulated set of four wagons,,goods; wagon; articulated; numerous,1,no,no
 RS-008-030,"GWR ""Cone"" gunpowder van",Cone; GWR diagram Z4; gunpowder van,08,freight car,Britain,Great Western Railway,,,,goods; wagon; covered-van; preserved,2,yes,no
@@ -300,36 +300,36 @@ RS-009-037,Virginia & Truckee No. 20 Tahoe type,Tahoe; Truckee (No. 19); Santiag
 RS-009-038,Virginia & Truckee No. 21 J. W. Bowker,Mexico; Sierra Nevada Wood & Lumber No. 3,09,steam,United States,Virginia & Truckee,1870s,2-4-0,,shunting; one-off; preserved,0,no,no
 RS-009-039,Virginia & Truckee No. 22 Inyo,Inyo,09,steam,United States,Virginia & Truckee,,4-4-0,4 ft 8 1/2 in,passenger; mixed-traffic; express; one-off; preserved; standard-gauge,0,no,yes
 RS-009-040,Pennsylvania Railroad class C (later D3),PRR class C; PRR class D3,09,steam,United States,Pennsylvania Railroad,1860s,4-4-0,4 ft 8 1/2 in,mixed-traffic; standard-gauge,0,no,no
-RS-010-001,Pennsylvania Railroad class H3,PRR class R; PRR H3; H3 (R),10,steam,United States,Pennsylvania Railroad,1880s,2-8-0,,goods; numerous; preserved,0,no,no
+RS-010-001,Pennsylvania Railroad class H3,PRR class R; PRR H3; H3 (R),10,steam,United States,Pennsylvania Railroad,1880s,2-8-0,,goods; preserved,0,no,no
 RS-010-002,Pennsylvania Railroad class E2 (with sub-class E2a),PRR E2; E2a; E7s (rebuilt); E7sa,10,steam,United States,Pennsylvania Railroad,1900s,4-4-2,,express; passenger; preserved,0,no,no
 RS-010-003,Pennsylvania Railroad class H6sb (superheated H6b),PRR H6b; PRR H6; H6sa (sister class),10,steam,United States,Pennsylvania Railroad,1900s,2-8-0,,goods; preserved; numerous,0,no,no
 RS-010-004,Pennsylvania Railroad class D16sb (superheated D16),PRR D16; D16b; D16d; D16sd,10,steam,United States,Pennsylvania Railroad,1890s,4-4-0,,mixed-traffic; preserved; numerous,0,no,no
 RS-010-005,Pennsylvania Railroad class E6s,PRR E6; Lindbergh Engine (No. 460),10,steam,United States,Pennsylvania Railroad,1910s,4-4-2,,express; passenger; preserved,0,no,no
-RS-010-006,Pennsylvania Railroad class H10s,PRR H10; PRR H8 and H9 (related classes),10,steam,United States,Pennsylvania Railroad,1900s,2-8-0,,goods; numerous; preserved,0,no,no
+RS-010-006,Pennsylvania Railroad class H10s,PRR H10,10,steam,United States,Pennsylvania Railroad,,2-8-0,,goods; numerous; preserved,0,no,no
 RS-010-007,Pennsylvania Railroad class B6sb,PRR B6; B6s; B6sa,10,steam,United States,Pennsylvania Railroad,1910s,0-6-0,,shunting; numerous; preserved,0,no,no
 RS-010-008,Pennsylvania Railroad class L1s,PRR L1; Pennsylvania Mikado,10,steam,United States,Pennsylvania Railroad,1910s,2-8-2,,goods; numerous; preserved,0,no,no
 RS-010-009,Pennsylvania Railroad class A5,PRR A5s; shifter,10,steam,United States,Pennsylvania Railroad,1910s,0-4-0,,shunting; dock; preserved,0,no,no
 RS-010-010,Pennsylvania Railroad class K4s,PRR K4; Pennsylvania Pacific,10,steam,United States,Pennsylvania Railroad,1910s,4-6-2,,express; passenger; numerous; preserved,0,no,no
 RS-010-011,USRA light Mikado (2-8-2A),USRA 2-8-2A; B&O class Q-3; Southern class Ms-1,10,steam,United States,Many; Baltimore & Ohio took more than 100 as class Q-3,1910s,2-8-2,,goods; numerous; preserved,0,no,no
 RS-010-012,USRA light Pacific (4-6-2A),USRA 4-6-2A; ACL class P-5-A; B&O class P-5,10,steam,United States,"Atlantic Coast Line (70 of the 81, class P-5-A)",1910s,4-6-2,,express; passenger; preserved,0,no,no
-RS-010-013,Southern Pacific class MC-2 cab-forward Mallet,cab-in-front; cab-ahead; AC-1 (after rebuilding); SP 4002-4016,10,steam,United States,Southern Pacific,1900s,2-8-8-2,4 ft 8 1/2 in,goods; mountain; articulated; compound; standard-gauge,0,no,no
-RS-010-014,"Baltimore & Ohio No. 2400 ""Old Maude""",B&O class DD-1; B&O No. 7000 (from 1915); Four Cylinder Articulated Compound Locomotive,10,steam,United States,Baltimore & Ohio,1900s,0-6-6-0,,goods; mountain; articulated; compound,0,no,no
-RS-010-015,Santa Fe 3000 class,ATSF 2-10-10-2; Santa Fe Mallet,10,steam,United States,"Atchison, Topeka & Santa Fe",1910s,2-10-10-2,,goods; articulated; compound; unsuccessful,0,no,no
+RS-010-013,Southern Pacific class MC-2 cab-forward Mallet,cab-in-front; cab-ahead; AC-1 (after rebuilding); SP 4002-4016,10,steam,United States,Southern Pacific,1900s,2-8-8-2,4 ft 8 1/2 in,articulated; compound; standard-gauge,0,no,no
+RS-010-014,"Baltimore & Ohio No. 2400 ""Old Maude""",B&O class DD-1; B&O No. 7000 (from 1915); Four Cylinder Articulated Compound Locomotive,10,steam,United States,Baltimore & Ohio,1900s,0-6-6-0,,mountain; articulated; compound,0,no,no
+RS-010-015,Santa Fe 3000 class,ATSF 2-10-10-2; Santa Fe Mallet,10,steam,United States,"Atchison, Topeka & Santa Fe",1910s,2-10-10-2,,articulated; compound; unsuccessful,0,no,no
 RS-010-016,Shay geared locomotive,Shay; Lima Shay,10,steam,United States,Logging and industrial lines,1880s,"All wheels geared; Class A has 2 cylinders and 2 trucks, Class C has 3 cylinders and 3 trucks",,industrial; mountain; numerous; preserved,0,no,no
 RS-010-018,Erie Railroad Triplex,"Erie class P-1; Matt H. Shay (the first engine); Erie 2603, later 5014; Triplex Compound",10,steam,United States,Erie Railroad,1910s,2-8-8-8-2,,goods; mountain; articulated; compound; unsuccessful,0,no,no
-RS-010-019,New York Central No. 999,New York Central and Hudson River Railroad No. 999; Empire State Express No. 999,10,steam,United States,New York Central Railroad,1890s,4-4-0,,express; passenger; preserved; one-off,0,no,no
+RS-010-019,New York Central No. 999,New York Central and Hudson River Railroad No. 999; Empire State Express No. 999,10,steam,United States,New York Central Railroad,1890s,4-4-0,,express; passenger; preserved,0,no,no
 RS-010-020,Climax geared locomotive,"Climax; Climax geared engine; Climax Class A, B and C",10,steam,United States,,1880s,,,industrial; preserved; numerous,0,no,no
 RS-010-021,Heisler geared locomotive,Heisler; Heisler geared engine,10,steam,United States,,1890s,,,industrial; preserved; numerous,0,no,no
 RS-010-022,Central Railroad of New Jersey camelback No. 592,CNJ No. 592; Atlantic Camelback; Mother Hubbard; center-cab,10,steam,United States,Central Railroad of New Jersey,1900s,4-4-2,,express; passenger; preserved,0,no,no
 RS-010-023,Vauclain compound (Baldwin),Vauclain four-cylinder compound; Baldwin compound,10,steam,United States,,,,,compound; numerous,0,no,no
 RS-010-024,Denver & Rio Grande class C-16,D&RG class 60; C-60; No. 278,10,steam,United States,Denver & Rio Grande Railroad,1880s,2-8-0,3 ft,goods; narrow-gauge; preserved,0,no,yes
 RS-010-025,Denver & Rio Grande class K-27,Mudhen; class 125; D&RGW K-27; No. 463,10,steam,United States,Denver & Rio Grande (later Denver and Rio Grande Western),1900s,2-8-2,3 ft,goods; narrow-gauge; compound; preserved,0,no,no
-RS-010-026,USRA 0-6-0 switcher,USRA six-wheel switcher; USRA 0-6-0,10,steam,United States,,,0-6-0,4 ft 8 1/2 in,shunting; standard-gauge; numerous,0,no,no
+RS-010-026,USRA 0-6-0 switcher,USRA six-wheel switcher; USRA 0-6-0,10,steam,United States,,1910s,0-6-0,4 ft 8 1/2 in,shunting; standard-gauge; numerous,0,no,no
 RS-010-027,USRA heavy Mikado (2-8-2B),USRA 2-8-2B; USRA Heavy Mikado,10,steam,United States,,1910s,2-8-2,,goods; numerous,0,no,no
 RS-010-028,USRA 2-8-8-2 Mallet (Norfolk & Western class Y3),USRA 2-8-8-2; Norfolk & Western class Y-3; N&W Y3,10,steam,United States,Norfolk and Western Railway (45 of the USRA engines),1910s,2-8-8-2,,goods; articulated; compound; standard-gauge; numerous,0,no,no
-RS-010-029,Norfolk & Western class Z-1 / Z-1a,N&W Z-1; N&W Z-1a; Z-1b,10,steam,United States,Norfolk and Western Railway,1910s,2-6-6-2,,goods; articulated; numerous,0,no,no
+RS-010-029,Norfolk & Western class Z-1 / Z-1a,N&W Z-1; N&W Z-1a; Z-1b,10,steam,United States,Norfolk and Western Railway,1910s,2-6-6-2,,articulated; numerous,0,no,no
 RS-010-030,"Great Northern class E-14, rebuilt as class H-5 (No. 1355)",Great Northern E-14; Great Northern H-5; GN 1020; GN 1355,10,steam,United States,Great Northern Railway,1900s,4-6-0 as built; 4-6-2 as rebuilt,,express; passenger; preserved,0,no,yes
 RS-010-031,"Union Pacific Harriman-standard Consolidation (No. 428, class C-57)",Union Pacific No. 428; Union Pacific No. 1648; class C-57; Harriman Consolidation,10,steam,United States,Union Pacific,1900s,2-8-0,,mixed-traffic; preserved,0,no,no
-RS-010-032,Chicago & North Western class D Atlantic,Chicago & North Western class D; C&NW D class; C&NW 1015; Omaha Road G-3,10,steam,United States,Chicago and North Western Railway,1900s,4-4-2,4 ft 8 1/2 in,express; passenger; standard-gauge; preserved,0,no,no
+RS-010-032,Chicago & North Western class D Atlantic,Chicago & North Western class D; C&NW D class; C&NW 1015; Omaha Road G-3,10,steam,United States,Chicago and North Western Railway,1900s,4-4-2,4 ft 8 1/2 in,passenger; standard-gauge; preserved,0,no,no
 RS-010-033,"East Broad Top Mikados (Nos. 12, 14-18)",EBT Mikados; EBT Nos. 12 and 14-18,10,steam,United States,East Broad Top Railroad,1910s,2-8-2,3 ft,goods; narrow-gauge; preserved,0,no,no
 RS-010-034,Virginian Triplex No. 700 (class XA),Virginian class XA; Virginian No. 700; Triplex,10,steam,United States,Virginian Railway,1910s,2-8-8-8-4,,goods; articulated; compound; one-off; unsuccessful,0,no,no

@@ -4,3 +4,210 @@
 
 - batch-008 (another run) holds unchecked rows. Batch 08 researches and checks those types itself under the same IDs; its rows supersede the unchecked ones. New types are numbered after them. The batch-008 files are left as they are.
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-22 17:29 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-08-check.csv. No record was removed.
+- There is no RS-008-010.
+- Records 006, 009, 015 and 034 have no picture.
+- RS-008-024 first_built is left blank because sources disagree.
+
+## Calls and gaps by record
+
+- RS-008-001: The page says more batches were ordered after 1948 but does not say whether 13,645 includes them; last_built left blank.
+- RS-008-001: searched, none found: any openly licensed picture, square side view, front, interior, drawing
+- RS-008-001 (pictures): The only picture of this type found is under a non-commercial licence.
+- RS-008-001 (pictures): Rejected as other types: File:LNER Hopper wagon 549931.jpg (lettered 25 TONS, a ballast-style hopper) and File:NER hopper 4551.jpg (wooden, 1902).
+- RS-008-002: Wikipedia prints 450 for the last batch in one place, but the newspaper's 10,702 + 460 adds up to 11,162, so 460 is used.
+- RS-008-002: Wikipedia dates the second prototype 1965; Rail Express (opened) says both prototypes were 1964.
+- RS-008-002: The museum's '32.5 ton' does not say whether it is load or weight, so it is not used as a fact.
+- RS-008-002: Speeds: the table's second header line reads Loaded, Empty; the HAA cells follow as 45 mph, 55 mph (checked).
+- RS-008-002: searched, none found: square side view, front, interior, underside, drawing
+- RS-008-002 (pictures): 350000 wears fresh museum paint, brighter than a wagon in service.
+- RS-008-003: Weight, capacity, length and speed come only from Wikipedia.
+- RS-008-003: 'August 11 last year' is from an April 2024 magazine, so 2023.
+- RS-008-003: searched, none found: square side view, front, interior, drawing
+- RS-008-003 (pictures): The same wagon appears in both photos, so differences between wagons are not covered.
+- RS-008-004: Sources differ by one on the number built; both kept.
+- RS-008-004: '27 ton' left unconverted because the page does not say long tons or tonnes.
+- RS-008-004: The order article is dated 01 January, 2001.
+- RS-008-004: searched, none found: front, interior, underside, drawing
+- RS-008-005: Build years, total and capacity come only from Wikipedia. The Didcot page gives diagram V.6 and lot 217.
+- RS-008-005: No length found on an allowed site.
+- RS-008-005: searched, none found: square side view, front, interior, drawing
+- RS-008-005 (pictures): The paint is a museum repaint. It shows a tare of 6.8 (tons and hundredweights) and 10 tons, painted on the wagon.
+- RS-008-006: Wikipedia used only where no better page was found. This record rests on Wikipedia alone.
+- RS-008-006: The code list says '(to 1934)', which may date the code word and not the wagons, so retired is blank.
+- RS-008-006: searched, none found: all views
+- RS-008-006 (pictures): No picture of a Tourn found on Commons.
+- RS-008-006 (pictures): The build note only repeats the fact file; no picture was seen.
+- RS-008-007: Length and capacity come only from Wikipedia. Didcot's list dates its example (No 112843) to 1934, so building went on after 1931; last_built left blank.
+- RS-008-007: searched, none found: openly licensed square side view, front, drawing
+- RS-008-007 (pictures): The Commons caption says 112888 for the van at York, but the museum page and its own photo clearly read 112884. The caption number is taken as a mistake.
+- RS-008-008: No source found for the first build year; No 70335 is lot 1372, diagram J.28, built 1939.
+- RS-008-008: The later BR name was seen only in a shop-site title, so it is a search term, not a fact.
+- RS-008-008: searched, none found: front, underside, drawing
+- RS-008-008 (pictures): P02 is dated from its caption (9 June 2010); the file date field says 2019.
+- RS-008-008 (pictures): P02 shows diagram J21, which its caption calls an earlier version of essentially the same design.
+- RS-008-009: This record rests on Wikipedia alone; no maker, museum or society page with figures was found.
+- RS-008-009: searched, none found: all views
+- RS-008-009 (pictures): No picture of a Gane found on Commons.
+- RS-008-009 (pictures): The build note only repeats the fact file; no picture was seen.
+- RS-008-011: Wikipedia articles only. They disagree on the start (1926 or 1927) and on the change to three axles (1936 for the GWR, 1931 for British wagons in general).
+- RS-008-011: The two articles also disagree on the lining: glass, or vitreous enamel that was called glass.
+- RS-008-011: The museum examples opened are LMS or Southern, not GWR, so survivors_today is blank.
+- RS-008-011: searched, none found: four-wheel version (1926-1936), front, interior, drawing
+- RS-008-011 (pictures): Only six-wheel wagons were found; the four-wheel form of the first years is not shown.
+- RS-008-011 (pictures): The Cotteswold Dairy colors are a preservation scheme: the caption says the wagon was built for United Dairies.
+- RS-008-011 (pictures): W2835 dated from its caption (9 June 2010).
+- RS-008-012: This record rests on Wikipedia alone; Didcot's wagon list shows no four-plank open.
+- RS-008-012: searched, none found: square side view, front, interior, drawing
+- RS-008-012 (pictures): The caption says this wagon was rebuilt in 1927-30 with a steel frame and better brakes, from a wooden-framed wagon of 1890. So the frame shown is not the original one.
+- RS-008-012 (pictures): The caption calls it the only survivor of the type. The fact file has survivors blank; this is a lead only.
+- RS-008-013: Chaldrons were a family of similar wagons, not one design, so every size names its example.
+- RS-008-013: The 53 cwt measure and the 4 ton load do not agree; both kept.
+- RS-008-013: The museum gives 'Darlington Wagon & Engineering Company' as maker of the Stockton & Darlington example dated 1815-1825, but the text only says its wheels carry that name, so maker is blank.
+- RS-008-013: first_built left blank: c1826 is only the believed date of the Cramlington example, and the museum dates its Stockton & Darlington example 1815-1825.
+- RS-008-013: The Beamish stock list (2015) names the Beamish Museum Transport & Industry Department as its publisher, so it is treated as a museum source.
+- RS-008-013: searched, none found: square side view, front, drawing
+- RS-008-013 (pictures): Chaldrons varied by colliery, so the two looks are kept apart.
+- RS-008-014: The standard dates from 1907 (drawings dated December 1907); that is not a first build year, so first_built is blank.
+- RS-008-014: No opened allowed page gives a length or names a surviving wagon as 1907 type; model shops do but were not used.
+- RS-008-014: The LMS Society list of December 1907 drawings has both wood and steel or iron bodies, so the summary names no material.
+- RS-008-014: country rests on these wagons running on the LMS, a British railway.
+- RS-008-014: searched, none found: any picture of a real wagon confirmed as 1907 type, front, interior, drawing
+- RS-008-014 (pictures): Preserved private owner wagons on Commons do not say 1907 specification, so none was used.
+- RS-008-014 (pictures): The museum model picture is under CC BY-NC-SA 4.0 (licence panel opened), so it may not be used.
+- RS-008-015: 1923 is the year of the standard, not a first build year, so first_built is blank.
+- RS-008-015: Both Museum Wales liveries are modern replicas; the wagons' real owners are unknown.
+- RS-008-015: The second wagon is item 87.252I/1 at https://museum.wales/collections/online/object/9702616d-2f81-389b-a5fb-83318736a0d6/Coal-wagon/?page=76 (opened, same measurements).
+- RS-008-015: The page does not say whether the length is over buffers, or whether 5 tons is exact.
+- RS-008-015: Length and weight quotes are bare table cells; the page's labels are 'Length (mm)' and 'Weight (tons)'.
+- RS-008-015: searched, none found: any picture confirmed as the 1923 specification, picture of the Museum Wales wagons, front, interior, drawing
+- RS-008-015 (pictures): Stanton 9988 (12 tons, 1931; pictures on Commons) was removed: no opened page says it was built to the 1923 specification.
+- RS-008-015 (pictures): The Science Museum page calls Stanton 9988 five-plank, but photos of it show seven planks.
+- RS-008-015 (pictures): museum.wales refused the browser (Cloudflare block page), so its pictures were not checked.
+- RS-008-016: Chosen over the opens because the page gives the fullest figures for it.
+- RS-008-016: The Science Museum Group has an LNWR covered van of 1917 built at Earlestown, 6,477 mm over buffers, but its page does not say Diagram 88, so it is a lead and not used for maker or survivors.
+- RS-008-016: The site is the LNWR History Group's own reference page, treated as a railway society.
+- RS-008-016: searched, none found: square side view, front, interior, drawing
+- RS-008-016 (pictures): The caption credits Wolverton as builder of 47972 and Earlestown for the other two; the fact file gives no maker.
+- RS-008-017: 1882 is the drawing's date, not a stated build year, so first_built is blank.
+- RS-008-017: Big totals (about 62,000) circulate on forums and shop pages; no allowed page was found, so number_built is blank.
+- RS-008-017: The Midland Railway - Butterley page shows a restored five-plank wagon but gives no diagram number, so no survivor is claimed.
+- RS-008-017: The length quote is text read by eye from the drawing image (No. 550), not page text.
+- RS-008-017: searched, none found: any photo confirmed as Diagram 299, openly licensed picture, interior
+- RS-008-017 (pictures): Dimensions read by eye from the drawing image: 14 ft 11 in over headstocks (now in the row), 14 ft 6 in and 7 ft 0 in inside, 9 ft 0 in wheelbase, wheels 3 ft 2 in diameter on tread.
+- RS-008-017 (pictures): The drawings page was opened: it lists this sheet as Diagram 299, Drawing 550, dated 1882, under a non-commercial licence.
+- RS-008-017 (pictures): Rejected: MR 1112 (12 tons, metal frame), MR 52624 (Hybar, 10 tons) and the four-plank wagon at Chatham.
+- RS-008-018: The start date differs: Didcot has 840 vans of Diagram AA3 from 1889, Wikipedia dates the standard design to 1894. Both kept.
+- RS-008-018: Totals are for three diagrams only, not all Toads.
+- RS-008-018: last_built is the latest dated van found; Wikipedia says building ran to the early 1950s.
+- RS-008-018: Tons for a brake van are its weight, not a load, so capacity is blank.
+- RS-008-018: searched, none found: front, cabin interior, drawing
+- RS-008-018 (pictures): The cabin interior (stove, seats) is not shown in the pictures used.
+- RS-008-019: Build years of single preserved wagons are given beside the maker, not as first_built or last_built, because no opened source dates the whole type.
+- RS-008-019: Covers several LMS diagrams (D1890, D1919 and the 1926 van, whose diagram the page does not give).
+- RS-008-019: The Middleton Railway page is on the address c9425687.myzen.co.uk; that site's home page opens with 'Welcome to the Middleton Railway'.
+- RS-008-019: searched, none found: square side view, front, interior, drawing
+- RS-008-019 (pictures): 297147 has vertical side planks and M730687 has horizontal ones, though both captions say diagram D1919; one may have been rebuilt.
+- RS-008-019 (pictures): PBA livery is a dock owner scheme, not LMS paint.
+- RS-008-020: The 300,000 total and the length come from Wikipedia, because no better source could be opened; Wikipedia's total may include pre-1948 wagons.
+- RS-008-020: The 1946 designer statement is about the pre-nationalisation 16-ton steel wagon.
+- RS-008-020: The museum and Wikipedia word the retirement date differently; both are kept.
+- RS-008-020: Build years of single preserved wagons are given beside the maker, not as first_built or last_built, because no opened source dates the whole type.
+- RS-008-020: bluebell-railway.co.uk was not tried because the guide lists it as blocked.
+- RS-008-020: searched, none found: front, interior, drawing, in-service color photo
+- RS-008-020 (pictures): P01 is painted B160073 although its file name and caption say B577004, so the two Commons entries look swapped. P02 is probably B577004, by elimination only.
+- RS-008-020 (pictures): A caption counts 238,276 for seven British Railways diagrams of 1950-59 only; the 300,000 in the fact file is Wikipedia's total and may include older wagons. The two count different things, so the fact stays.
+- RS-008-021: Build years of single preserved wagons are given beside the maker, not as first_built or last_built, because no opened source dates the whole type.
+- RS-008-021: No opened allowed source gave the length, tare or total built, so they are blank.
+- RS-008-021: The two owners describe their vans' type as Vanfit; ventilation is described on the group's general page for most of its fleet.
+- RS-008-021: The Quorn page is titled B763305 and also gives type Vanfit, diagram 1/208 and 12T.
+- RS-008-021: searched, none found: front, interior, drawing
+- RS-008-021 (pictures): Both vans wear preservation paint. Tare painted on them: 7-11 and 7-6 (tons and hundredweights).
+- RS-008-022: Build years of single preserved wagons are given beside the maker, not as first_built or last_built, because no opened source dates the whole type.
+- RS-008-022: No opened source gave the tare.
+- RS-008-022: searched, none found: front, drawing
+- RS-008-022 (pictures): The museum record counts 7,700 for diagram 69; a Commons caption says 11,941 for diagram 1/069 and dates them 1957-58 while dating this wagon 1959. The museum figure is kept.
+- RS-008-023: Counts differ: the museum gives 205 for 1926-1955, RCTS 175 for 1936-1955, Wikipedia 130 for an earlier diagram (1913-1927), and the museum also says 'over 130' Siphon Gs were made. The museum and RCTS counts are in the row; none is confirmed as the total for the class.
+- RS-008-023: The GWR listed these vans as coaching stock, not wagons (Didcot page); kept here as a milk freight vehicle.
+- RS-008-023: searched, none found: front, interior, drawing
+- RS-008-023 (pictures): The tan on 2980 is a weathered or undercoat state, not a service color.
+- RS-008-023 (pictures): A Commons caption calls 2796 diagram O22, built 1937; Wikipedia says O.22 vans were built from 1927, and the museum puts No. 2775 of 1936 in O.33, later O.59. No opened page confirms the diagram of 2796, so none is given.
+- RS-008-024: The Gloucestershire transport history page is a personal website (copyright Alan Drewett), so it is a lead only and nothing from it is used.
+- RS-008-024: Wikipedia says of the Presflo "B888000 built by BR Shildon in 1954" (the prototype); its 1960 start is for the Prestwin, another type. first_built is still blank.
+- RS-008-024: The museum page says 20-ton in its text but 22T in its page description.
+- RS-008-024: searched, none found: front, drawing
+- RS-008-024 (pictures): P03 is a black-and-white photo, so it gives no color evidence. Its rights are unclear because the name in the picture differs from the name on the page.
+- RS-008-024 (pictures): The yellow Blue Circle scheme belongs to a cement company wagon, not a standard British Railways one.
+- RS-008-024 (pictures): The caption of P02 counts 1,920 production wagons; Wikipedia's number list adds up to 1,841 with the prototype, which fits its 1,840. The 1,840 is kept.
+- RS-008-025: TEA is a code covering many builds, not one drawing; figures say which build they describe.
+- RS-008-025: The 2012 Greenbrier batch is a lead only, because the article does not call those wagons TEA.
+- RS-008-025: Build years are given beside the makers, not as first_built, because the reports describe only the wagons in two trains.
+- RS-008-025: searched, none found: front, underside, drawing
+- RS-008-025 (pictures): Neither photo shows the builds described in the fact file (1967-1968, and 2001 by AFR in France): TEA covers many builds.
+- RS-008-026: Build years of single preserved wagons are given beside the maker, not as first_built or last_built, because no opened source dates the whole type.
+- RS-008-026: The total of 4,638 comes only from a model-railway magazine, so number_built is blank and the page is a lead.
+- RS-008-026: No opened source gave the length or tare in service; one owner says a van was marked 21 tons.
+- RS-008-026: searched, none found: front, interior, drawing
+- RS-008-026 (pictures): P02 is captioned diagram 1/507, not 1/506.
+- RS-008-027: Weltrol chosen over Trestrol because the museum gives a length and load for it.
+- RS-008-027: Build years of single preserved wagons are given beside the maker, not as first_built or last_built, because no opened source dates the whole type.
+- RS-008-027: searched, none found: square side view, front, drawing
+- RS-008-027 (pictures): The museum text says Weltrol H.C., but its own photo shows the wagon painted WELTROL MC. The H.C. looks like a mistake in the museum text; both names are kept in other_names.
+- RS-008-027 (pictures): P02 is a later 20-ton Weltrol MC (caption: diagram 2/746, 1960) with different bogies; same name and load as the museum wagon, so it is kept.
+- RS-008-028: The museum prints '62 T' and object type as the end ('outer') wagon of a set; tonnes are not spelled out, so no conversion is given.
+- RS-008-028: The museum gives two overall lengths for two wagons; both kept.
+- RS-008-028: number_built is for one order and one lot, not the whole fleet. No total was found in an allowed source.
+- RS-008-028: searched, none found: square side view, front, drawing
+- RS-008-028 (pictures): The caption of P01 says 1968, Lot 3755; the museum page says 601652 was built at Ashford in 1971, Lot 3765. The museum is kept and the caption taken as a mistake.
+- RS-008-029: The 149, 8 and 1 are not added together, because the article does not give a total.
+- RS-008-029: Each wagon count is per four-wagon set.
+- RS-008-029: The RSSB abstract has a typing error ('wore introduced'); the quote starts after it.
+- RS-008-029: searched, none found: square side view, front, interior, drawing, color photo
+- RS-008-029 (pictures): Black-and-white photo, so no color evidence. The set is small in the frame.
+- RS-008-030: Useful for the build notes, from the same Didcot page: steel sheet body, wood lining inside with lead sheeting to several feet, and brass or copper nails and fittings so that steel never struck steel.
+- RS-008-030: Load, length and tare are not on the page.
+- RS-008-030: searched, none found: front, interior, drawing
+- RS-008-030 (pictures): 105777 falls near 105781 in number and has the same year and maker in its caption, but its diagram is not stated.
+- RS-008-030 (pictures): The 7T painted on 105777 is a load mark seen on the wagon; the fact file has no load.
+- RS-008-031: Counts and dates are for diagram X8 only; other Mica diagrams are not covered.
+- RS-008-031: The page adds that B meant the van could also run as an ordinary ventilated van.
+- RS-008-031: searched, none found: front, interior, drawing
+- RS-008-031 (pictures): P02 is diagram X.5, not X8; it is dated from its caption (2 June 2013).
+- RS-008-031 (pictures): P01 is captioned as built 1924/5, inside the 1923-1926 range in the fact file. It wears the later white livery, per its caption.
+- RS-008-032: Dogfish chosen over Shark, because load and length are stated.
+- RS-008-032: Build years of single preserved wagons are given beside the maker, not as first_built or last_built, because no opened source dates the whole type.
+- RS-008-032: bluebell-railway.co.uk has Dogfish pages but is on the guide's blocked list.
+- RS-008-032: The Middleton Railway page is on the address c9425687.myzen.co.uk.
+- RS-008-032: searched, none found: front, interior, drawing
+- RS-008-032 (pictures): Captions count 1,249 built 1959-61, while one of them dates DB993398 to 1957. 1,249 fits the "nearly 1,300" in the fact file, which is kept; the caption years are not used.
+- RS-008-032 (pictures): DB993398 is dated from its caption date field (May 2010); the caption text says 2005.
+- RS-008-033: The visit report's page is headed 'Thrail Europa' and dated 21 April 1999; the 300 may be the order size, not the final count, and is worded so.
+- RS-008-033: No load, length or tare in an allowed source.
+- RS-008-033: ORR decision letter on MBAC wagons opened, but gives no dimensions; the ORR MBAC consent notice failed to load.
+- RS-008-033: MEA dropped from this record: only passing mentions found (for example 168 still active in January 2024, The Railway Magazine).
+- RS-008-033: searched, none found: front, interior, drawing
+- RS-008-033 (pictures): The caption text of P01 says 2018 but its date field says 2008; 2008 is used.
+- RS-008-033 (pictures): P02 is dated from its caption (1 July 2010).
+- RS-008-033 (pictures): Captions support Thrall Europa, York, 1999, as in the fact file.
+- RS-008-034: Substitution: HKA and IOA appear only on fan, model and shop pages, so neither could be supported. This is a related National Power limestone hopper from The Railway Magazine. Drop it if a strict HKA/IOA match is needed.
+- RS-008-034: Rests on one source.
+- RS-008-034: The article prints the running numbers as 'NP 19400420', apparently with a dash lost (19400-420).
+- RS-008-034: 102 tonnes is probably the gross weight, but the article does not say so.
+- RS-008-034: searched, none found: all views
+- RS-008-034 (pictures): No picture lettered National Power was found. Commons has JHA hoppers of other owners (ARC, OK), a different batch or design, so none was used.
+- RS-008-035: Festipedia is a wiki hosted by the FR Heritage Group; treated as the railway's own heritage society.
+- RS-008-035: The museum's 600 mm gauge is a rounded figure for this nominal 1 ft 11 1/2 in line; quoted as printed.
+- RS-008-035: Museum Wales marks its wagon as linked to the Ffestiniog Railway Company, without a builder or date.
+- RS-008-035: 1857 is a decision date, not a first build, so first_built is blank.
+- RS-008-035: searched, none found: front, drawing
+- RS-008-035 (pictures): The 2-ton and 3-ton types cannot be told apart in these photos.
+- RS-008-035 (pictures): P03: the licence tag does not show who took the photo or made the model.
+- RS-008-036: The Bala page says the wagons had small 1 ft double-flanged wheels loose on short axles that did not cross the wagon; useful for the build notes, but the reconstructed wagons have ordinary wheels.
+- RS-008-036: The museum says over 2,000 were in use and the Bala page that as many as 2,000 were built; the two do not quite agree.
+- RS-008-036: collection.narrowgaugerailwaymuseum.org.uk opened normally with the fetch tool, though the guide lists the main site as blocked.
+- RS-008-036: searched, none found: square side view, front, double-flanged original wheels, drawing
+- RS-008-036 (pictures): The fact notes say original wagons had double-flanged wheels loose on short axles; the wheels here look ordinary.
+- RS-008-036 (pictures): File:Original padarn railway wagon. (28801959266).jpg shows a Padarn guard cabin on a host wagon with slate wagons partly hidden behind, so it was not used.
