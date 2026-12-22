@@ -301,7 +301,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Attributed to William Lyon Mackenzie King, Library and Archives Canada, PA-203283, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:King_George_VI_and_Queen_Elizabeth_on_platform_of_Royal_Train_-_Royal_Tour_1939.jpg>
-  - Saved as: files/164-010-P1 (stories 164-010, 164-011, 164-012, 164-013)
+  - Saved as: files/164-010-P1 (stories 164-010, 164-011, 164-012, 164-013, 168-006)
 - **FDR-George-VI-June-8-1939.jpg**
   - License: CC BY 2.0
   - Rights holder: FDR Presidential Library & Museum
@@ -332,6 +332,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Governor_Woodrow_Wilson_campaigning_by_train_for_president_in_Bradford,_Ohio_LCCN2016652167.jpg>
   - Saved as: files/164-020-P1 (stories 164-020)
+- **Maryborough Railway Station in Victoria, Australia.jpg**
+  - License: CC BY 2.0
+  - Rights holder: heatherbell2011
+  - Credit line: heatherbell2011, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maryborough_Railway_Station_in_Victoria,_Australia.jpg>
+  - Saved as: files/167-007-P1 (stories 167-007)
+- **Duke and Duchess of Cornwall's train, Ottawa (PR2004-010.16.1-46).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Canadian Museum of History
+  - Credit line: Edwin Lester Brittain, Canadian Museum of History, PR2004-010.16.1-46, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Duke_and_Duchess_of_Cornwall%27s_train,_Ottawa_(PR2004-010.16.1-46).jpg>
+  - Saved as: files/168-005-P1 (stories 168-005, 168-008, 168-009)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -344,6 +356,72 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: S. A. Howland, Steamboat Disasters and Railroad Accidents in the United States, 1840, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Suffolk_accident.jpg>
   - Saved as: files/19-002-P1 (stories 19-002)
+- **Paddington Station in 1854 – Illustrated London News.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Illustrated London News, 1854, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Station_in_1854_%E2%80%93_Illustrated_London_News.jpg>
+  - Saved as: files/193-002-P1 (stories 193-002)
+- **Typhoon departs Dungeness on The Romney, Hythe and Dymchurch Railway in April 1996.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: The Basingstoker
+  - Credit line: The Basingstoker (slide by Terry Foulger), CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Typhoon_departs_Dungeness_on_The_Romney,_Hythe_and_Dymchurch_Railway_in_April_1996.jpg>
+  - Saved as: files/193-007-P1 (stories 193-007)
+- **London County Council car number 106.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: David Ingham
+  - Credit line: David Ingham, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:London_County_Council_car_number_106.jpg>
+  - Saved as: files/193-029-P1 (stories 193-029)
+- **Clapham Junction Sir Winston Churchill's Funeral Train geograph-2675150-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Sir Winston Churchill's Funeral Train passing Clapham Junction / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Clapham_Junction_Sir_Winston_Churchill%27s_Funeral_Train_geograph-2675150-by-Ben-Brooksbank.jpg>
+  - Saved as: files/194-039-P1 (stories 194-039)
+- **Semmeringbahn Bauzeit.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
+  - Saved as: files/201-037-P1 (stories 201-037)
+- **Box Hill to Doncaster tram.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: State Library of Victoria, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Box_Hill_to_Doncaster_tram.jpg>
+  - Saved as: files/211-005-P1 (stories 211-005)
+- **Fort Macquarie Tram Depot.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: State Library of New South Wales, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fort_Macquarie_Tram_Depot.jpg>
+  - Saved as: files/211-023-P1 (stories 211-023)
+- **General Douglas MacArthur monument at Terowie railway station, South Australia.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Peterdownunder
+  - Credit line: Peterdownunder, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:General_Douglas_MacArthur_monument_at_Terowie_railway_station,_South_Australia.jpg>
+  - Saved as: files/212-004-P1 (stories 212-004)
+- **Station buildings, Terowie, South Australian Railways 1933 (SLSA B 8717).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: State Library of South Australia, B 8717, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_buildings,_Terowie,_South_Australian_Railways_1933_(SLSA_B_8717).jpg>
+  - Saved as: files/212-004-P2 (stories 212-004)
+- **StateLibQld 1 48944 - Rolls-Royce Eagle from Ross and Keith Smith's Vickers Vimy, 1920.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_48944_-_Rolls-Royce_Eagle_from_Ross_and_Keith_Smith%27s_Vickers_Vimy,_1920.jpg>
+  - Saved as: files/212-018-P1 (stories 212-018)
+- **StateLibQld 1 49484 Workers at Ipswich Railway Workshops, ca. 1913.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
+  - Saved as: files/212-018-P2 (stories 212-018)
 - **Fanny Kemble hand-coloured lithograph, 1830s.png**
   - License: Public domain
   - Rights holder: None (public domain)
