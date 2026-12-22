@@ -5,3 +5,7 @@
 - 106-001: the day of the arrests is not given in the paper of 29 August 1908; "Wednesday evening" (26 August) is the street meeting, after the arrests, so the date is set to the month only.
 - 106-001: only the English translation is online, so the quotes are the translator's English, not the Italian.
 - searched, none found: 106-001 (pictures; the archive scans need permission to reuse, so no picture row)
+- no report from the time found: 106-002 (Ticino newspapers are online only as scans or behind a rejected request; a reference work in Italian was used). Year only.
+- searched, none found: 106-002 (pictures; the archive scans need permission to reuse, so no picture row)
+- no report from the time found: 106-003 (same reason). Year only, because the source spreads the start of through trains over January to December 1882.
+- searched, none found: 106-003 (pictures; the archive scans need permission to reuse, so no picture row)

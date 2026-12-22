@@ -32,3 +32,9 @@
 - searched, none found: 120-013 (pictures; the archive scans need permission to reuse, so no picture row)
 - 120-014: "from the 30th" in a dispatch dated Hsinking 30 October 1935. The archive data file gives no paper name.
 - searched, none found: 120-014 (pictures; the archive scans need permission to reuse, so no picture row)
+- 120-015: agency dispatches dated 8 April 1933. Told wholly from the Japanese and Manchukuo side; the Soviet side is not heard. Paper name not in the data file.
+- searched, none found: 120-015 (pictures; the archive scans need permission to reuse, so no picture row)
+- 120-016: interview with an unnamed company official; event_date = print date. Paper name not in the data file.
+- searched, none found: 120-016 (pictures; the archive scans need permission to reuse, so no picture row)
+- 120-017: a feature article; event_date = print date. The printed 17 per cent does not match its own numbers (2,258 of 14,656 is about 15 per cent). Money is printed as 円, read here as Chinese yuan. Hostile outside view. Paper name not in the data file.
+- searched, none found: 120-017 (pictures; the archive scans need permission to reuse, so no picture row)
