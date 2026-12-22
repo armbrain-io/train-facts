@@ -18,8 +18,8 @@
 - The third class fare Madrid-San Sebastián was left out because its cents are smudged.
 - The CNMC route table does not split tonnes by cargo or say if both directions count.
 
-## Open: euro cells left empty
-`tools/build.py` has a list of money words that does not include "€" or "euro", so it rejected 11 rows. The currency cell is empty there and the summary names the money. Values to fill in once the tool knows the euro: "euro cents" on RATE-035-021 to 026; "euros" on RATE-035-027, COST-035-004 and COST-035-005; "million euros" on ACCT-035-013 and 014. The tool was not changed.
+## Euro cells
+The independent check filled in the currency of 11 euro rows that the script had rejected: euro cents on RATE-035-021 to 026, euros on RATE-035-027, COST-035-004 and COST-035-005, million euros on ACCT-035-013 and 014. All changes are in batch-035-check.csv. The script itself was not changed, so rerunning it would empty these cells again.
 
 ## Mismatches
 - Norte + M.Z.A. add up to the printed totals for receipts, slow goods receipts (1913, 1920, 1930, 1931) and costs (1913, 1931).
@@ -34,3 +34,5 @@
 - docutren.com table of Andaluces traffic 1879-1935: columns unclear.
 - INE current tables on tonnes: the page showed no figures without a query.
 - "La conferencia ferroviaria de 1905" and the 1895 book: no tables located within the budget.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
