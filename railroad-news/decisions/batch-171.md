@@ -6,3 +6,4 @@
 - 06:02 UTC: WebFetch hourly limit used up until 07:00 UTC, after the deadline.
 - 171-006: place, country and people left blank; the page text for them (possibly Mayfield, F. G. Moore) was not copied word for word. Worth a recheck.
 - 171-001: country worked out from Horsham; the quote does not state it.
+- 06:29 UTC: search also limited; fetch capped until 07:00; browser window still in use. Stopped with 6 records. Batch 171 NOT full, no done marker.

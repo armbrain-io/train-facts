@@ -8,3 +8,6 @@
 - 176-006: "yesterday morning" in the Oct 16, 1946 paper = Oct 15.
 - 176-007: "On Monday", quoted from the Manawatu Times in the Saturday Nov 2, 1895 paper = Oct 28.
 - 176-008: "last evening" from New Plymouth, Thursday (Oct 10, 1929) = Oct 9.
+- no report from the time found: 176-009, 176-010, 176-011, 176-012, 176-013 (all from one cat history website; low or medium confidence, needs a second source).
+- 176-009: website says the first memorial board had 1931 and the County Echo extract is said to be August 1930; 1930 used.
+- Bob the Railway Dog (Adelaide, 1895) is in 173-010, so skipped here. Brighton line Jack's own injury and death are in batch 171.

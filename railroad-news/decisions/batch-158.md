@@ -21,3 +21,6 @@
 - 158-015: "Sunday" in a paper of Fri Feb 13 1914 = Feb 8.
 - 158-016: day of drive and of hearing not printed; month from the print date (also in Abergavenny Chronicle Aug 26 1910). "X5" in the page text is a misread pound sign; the Abergavenny search listing shows £5.
 - 158-017: place not printed, left blank; month from the print date.
+- no report from the time found: 158-019 (report printed 1910-07-20, event 1910-07)
+- no report from the time found: 158-020 (report printed 1899-04-22, event 1899-04)
+- no report from the time found: 158-021 (report printed 1901-07-13, event 1901-07)

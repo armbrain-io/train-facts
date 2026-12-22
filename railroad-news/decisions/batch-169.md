@@ -27,3 +27,7 @@
 - 169-024: printed 17 September 1888; day not given. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
 - 169-025: "Friday morning" in a dispatch of Saturday 29 December 1888 is 28 December. "Wild engine" then meant an engine running outside the timetable, not one without a crew.
 - 169-026: a joking piece, probably from a Dubuque paper, so the tale may be stretched; the word "bull" is read from damaged machine text ("big mil", "big ovine" for bull and bovine). Also useful: it says messenger boys on horseback met the train to get the war news.
+- 169-027: the source quotes the picture's place and print date, not its text; the year is that of the infestation. The society corrected this caption in July 2026. The statement about slippery rails is general, not tied to one train.
+- Not used: "Refused the Money" (aadl.org/node/474010, Courier 25 April 1894), a $1,000 bill handed to a conductor "many years ago": no event date or railroad. The Futility Closet elephant page is about Malaya.
+- 169-028: no report from the time found: 169-028. Separate event from 16-009 (Owney taken in at Albany, 1888). The policeman's name is left out because the source corrected itself later.
+- 169-029: "Monday morning" in a dispatch of Tuesday 16 July 1895 is 15 July.

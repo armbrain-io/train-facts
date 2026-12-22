@@ -1,0 +1,21 @@
+- 174-001: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. The article gives his death as 'Sunday morning 17th April 1911', but 17 April 1911 was a Monday, so the death date is left out. Papers disagree on whether the fireman jumped.
+- 174-002: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. The article lists Ottawa Journal 2 June 1902 among its sources and does not mark which paper each passage comes from; the match to that issue is by date.
+- 174-003: no report from the time found: 174-003. The article cites Ottawa Journal 26 May 1891 and Ottawa Free Press 26 May 1891; neither was opened.
+- 174-004: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. The article says the news was gained on the Monday, so print date 1894-10-29 is worked out. The three papers differ on details and on the number of sheep.
+- 174-005: no report from the time found: 174-005 (source is Board of Railway Commissioners file papers quoted by the article). Yard name printed as Hurdman, Hurdmans Bridge.
+- 174-006: no report from the time found: 174-006 (article cites Ottawa Citizen 14 February 1961, not opened). Child's name kept out of the record and summary as the person may be living; it appears only inside the quoted citation.
+- 174-007: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed.
+- 174-008: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. The article cites Ottawa Journal February 17, 19, 20 and 27, 1908 together; the passage is matched to the 17th by sense.
+- 174-009: report printed in New Zealand 21 July 1939 says 'recently' and mentions snow, so it happened in the winter before or early spring; no Canadian report opened. Year is the print year and may be late 1938.
+- 174-010: no report from the time found: 174-010. Told fifty years later in the Ottawa Citizen's 'Old Time Stuff' column, 31 January 1931.
+- 174-011: no report from the time found: 174-011. Article cites Ottawa Journal 22 April 1901 and Ottawa Citizen 23 April 1901; neither opened.
+- 174-012: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. 'Last evening' in the paper of 28 June 1929 gives 1929-06-27.
+- 174-013: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. The Arnprior Review text is quoted by the Ottawa Citizen of 2 March 1929, itself reprinted; the 1873 day is not given ('Monday last').
+- 174-014: no report from the time found: 174-014. Told 29 years later; only 'fall 1897' is given.
+- 174-015: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. Same-day report.
+- 174-016: no report from the time found: 174-016. Year worked out: railway built 1854, had run seven years when the boy was ten, so about 1861.
+- 174-017: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. 'Yesterday' in the paper of 27 April 1882.
+- 174-018: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. Paper of Monday 22 August 1881 says 'On Friday last', so event 1881-08-19.
+- 174-019: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. Paper of Friday 23 June 1899 says 'on Sunday afternoon', read as the Sunday before, 18 June.
+- 174-020: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. Event about late October 1904 ('one day last week' in the Cobden Sun, reprinted 4 November); only the year kept.
+- Papers Past showed an Imperva security check in the browser at about 06:28 UTC on 2026-12-22; left untouched and stopped using the site. WebFetch was over its hourly limit all session; WebSearch mostly rate limited.

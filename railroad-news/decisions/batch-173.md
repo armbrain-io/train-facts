@@ -18,3 +18,5 @@
 - 173-017: photo caption printed Thursday 18 Oct 1928 says 'on Tuesday', so event 1928-10-16.
 - 173-018: cables of 10 to 11 August 1911 do not state the day of the accident; month only. First cable counted one dead, second added the driver.
 - 173-019: paper of Tuesday 15 July 1919 says 'Saturday night', so event 1919-07-12; inquest 'yesterday' = Monday.
+- 173-020: cable dated Adelaide, August 8, 1911 does not state the day; month only.
+- Papers Past showed an Imperva security check in the browser at about 06:28 UTC on 2026-12-22; left untouched and stopped using the site. WebFetch was over its hourly limit all session; WebSearch mostly rate limited.

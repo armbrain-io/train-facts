@@ -8,3 +8,7 @@
 164-010 to 164-012: three separate events from one long 9 June 1939 page, which prints several cables. 164-011 people list includes the investiture on the moving train, a side story in the same report; those men were not said to be on the pilot train.
 164-013: event date worked out: cable dated 12 June, received 8.35 pm 12 June NZ time (early morning in New York); departure "just before midnight" = 11 June. Article does not name the Hyde Park station.
 164-014, 164-015: no report from the time found: 164-014, 164-015. RFK injured count left blank.
+164-016, 018, 019, 020: no report from the time found: 164-016, 164-018, 164-019, 164-020. Source is a party caucus blog quoting news reports; confidence medium. Exact days not given for 018, 019, 020, so year only.
+164-016: year 1948 from the page context ("Everything changed in 1948 ... that fall").
+164-017: published transcript of the remarks, not a newspaper: no report from the time found: 164-017.
+Sites that refused: same list as decisions-163.md.

@@ -9,3 +9,5 @@
 - 175-007: paper says only "the other day"; filed under year 1914 (printed July 2, 1914, after sea mail).
 - 175-005 to 175-007 read as machine text on Papers Past; scans not viewed.
 - 06:26 UTC: Papers Past began to show a security check in the browser. Left untouched; no more Papers Past pages opened for batches 175 and 176 by any route.
+- no report from the time found: 175-008, 175-009, 175-010, 175-011, 175-012, 175-013, 175-014 (all from Carnegie Hero Fund case pages, which name no railroad).
+- 175-015: paper says "yesterday"; the reprint is dated Sept 23, 1921 but the first print day is not given, so the date is kept to the month. The blog's title gives Sept 23 as if it were the event date; not used.

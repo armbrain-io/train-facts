@@ -9,3 +9,9 @@
 - no report from the time found: 167-007
 - 167-006 and 167-007: the diary gives no year; 1895 worked out from the same volume ("began in 1848 ... in forty-seven years"). 167-007 is a humorist's retelling, so the stranger's figures (800 stations, 18 freight cars) are talk, not checked facts.
 - 167-008: Time of 16 June 1924 gives no day for the departure; June 1924 is worked out from the print date.
+- no report from the time found: 167-009
+- no report from the time found: 167-010
+- no report from the time found: 167-011
+- no report from the time found: 167-012
+- 167-009: Gandhi gives 7 and 8 April but not a clear day for Palwal, so April only; 1919 worked out from "Sunday, the 13th of April".
+- 167-010, 011, 012: the 1912 book gives no year; 1911 worked out from "Saturday, 16th December". Books say George V and Mary only by title; names added from the title (King-Emperor in December 1911).

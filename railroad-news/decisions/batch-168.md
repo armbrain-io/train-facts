@@ -13,3 +13,6 @@
 - no report from the time found: 168-010
 - 168-007: the newspaper text is a composite made by the article's author from two papers of 14 October 1869; the "September 1860" visit in the same line is probably his brother, the Prince of Wales, so it was not used. The article says "Globe and Mail"; the paper was then The Globe.
 - 168-009, 168-010: from Jefferys's memoir, written years later. The Banff stop was on the return trip, so October 1901 is worked out, not stated.
+- no report from the time found: 168-011
+- no report from the time found: 168-012
+- 168-011, 168-012: Gandhi's chapter gives no date; the year comes from Wikipedia. Coordinates are Wikipedia's 29°36'35"S 30°22'5"E in decimals.

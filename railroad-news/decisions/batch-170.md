@@ -13,3 +13,5 @@
 - Not used: a baby born on an Amtrak train near Turlock, California (blet.org, March 2008), because "a couple of months ago" does not fix the year. gazette.com blocked the browser; washington.mogenweb.org page is gone.
 - 170-012: "the other day" in a weekly paper; month from the print date. The exact spot is not given.
 - 170-014: "Wednesday" before Friday 25 July 1902 is 23 July.
+- 170-015: no report from the time found: 170-015. Only Wikipedia could be opened, and it carries a "needs more citations" notice; the Missouri county history page (washington.mogenweb.org) returned not found.
+- 170-016: page address is dated 16 January 2012 and the byline 17 January; "this morning" taken as Monday 16 January. Private names left out.
