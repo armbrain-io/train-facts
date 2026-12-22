@@ -9,7 +9,6 @@ Collection is in progress. Rows are unchecked until their batch's progress file 
 | File | Holds |
 |---|---|
 | `plan.csv` | The batches and what each covers |
-| `index.csv` | Start here: one line per class across all batches, with other names and tags |
 | `progress/batch-NN.csv` | Status of each batch: open, working, checking, done |
 | `decisions/batch-NN.md` | Judgment calls made along the way |
 | `templates/batch-NN.csv` | One row per class or type |
@@ -18,8 +17,6 @@ Collection is in progress. Rows are unchecked until their batch's progress file 
 | `templates/batch-NN-build-notes.csv` | One row per type per look, for 3D artists |
 | `templates/batch-NN-check.csv` | Changes made by the checking pass |
 | `templates/leads-NN.csv` | Promising sources not yet used |
-
-The batch files (`batch-NN.csv`, `batch-NN-facts.csv`, and so on) sit beside this README and follow the templates.
 
 To start a batch, copy the templates into this folder and replace `NN` with the batch number.
 
@@ -60,13 +57,3 @@ A batch is done only after someone other than its researcher has rechecked it.
 ## IDs
 
 Classes are `RS-BBB-NNN` (batch, then record). Pictures add `-P01`. An ID is never reused.
-
-## Searching and tags
-
-Search `index.csv` first, then open the batch files for the `id` you want. `other_names` and `tags` are separated by `; `.
-
-Tags: express, passenger, mixed-traffic, goods, tank, shunting, dock, industrial, quarry, suburban, narrow-gauge, standard-gauge, broad-gauge, mountain, rack, articulated, single-driver, compound, preserved, replica, one-off, unsuccessful, numerous (100 or more built). Tags are a sorting aid added by the researcher, not sourced facts.
-
-## source_type values
-
-maker, patent, museum, archive, engineering journal, book of the day, railway company, preserved railway, history society, history site, magazine, commercial site, enthusiast site, Wikipedia, other site, and converted (a metric figure worked out from the quoted original).
