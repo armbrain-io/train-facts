@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+database/train_facts.db

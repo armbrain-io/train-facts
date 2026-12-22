@@ -12,3 +12,7 @@ Sourced facts about railroad history, 1830 to today, in CSV files.
 | [railroad-towns](railroad-towns/) | Stations and the towns around them |
 
 Each folder has a README with its files and rules. Check a picture's `use_status` before using it.
+
+## Game content
+
+To turn the records into event cards, articles, storylines, a database or checks, start at [game-content/START-HERE.md](game-content/START-HERE.md).
