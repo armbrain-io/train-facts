@@ -146,10 +146,10 @@ batch,status,last updated,records kept,records removed
 64,open,2026-12-22 06:02 UTC,1,0
 65,checking,2026-12-22T08:14Z,41,0
 66,checking,2026-12-22T08:16Z,43,0
-67,working,2026-12-22T08:16Z,0,0
+67,checking,2026-12-22T08:22Z,42,0
 68,open,2026-12-22T06:06Z,8,0
 69,open,2026-12-22T06:06Z,1,0
-70,working,2026-12-22T08:20Z,0,0
+70,checking,2026-12-22T08:25Z,40,0
 71,checking,2026-12-22T07:06Z,17,1
 72,checking,2026-12-22T06:21Z,15,0
 73,checking,2026-12-22T06:26Z,16,0

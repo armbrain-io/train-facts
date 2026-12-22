@@ -7,3 +7,9 @@ id,field,old value,new value,reason
 130-006,record,,partial,"offline check only, source not reopened: one report from the time; quotes agree; the Darlington firm is not in a stored quote."
 130-007,record,,partial,"offline check only, source not reopened: one report from the time; quotes agree; a tramway item."
 130-008,record,,partial,"offline check only, source not reopened: one report from the time; the people_named quote does not contain the prince's name; day not given."
+130-002,record,A bomb laid on the line near Girgeh went off just before a train carrying the Egyptian Prime Minister was due to pass. The blast killed two watchmen and hurt three; the ministers aboard escaped.,removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/ODT19320509.2.66
+130-003,record,"A new wartime swing bridge let passenger trains run across the Suez Canal, so that trains could go direct from Cairo to Beirut. Before it the link was a small train ferry that handled about 50 trucks a day.",removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/MS19421231.2.65
+130-021,record,"Cheering crowds swarmed onto the track at Toukh to greet Nahas Pasha's decorated train, and the express from Cairo ran into them. Thirteen died; police had to save the express driver from a lynching.",removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/MT19361019.2.61
+130-019,first_reported,1901-07-09,1901-07-11,paper was printed 11 July; 9 July is the cable date
+130-019,first_reported.value,1901-07-09,1901-07-11,paper was printed 11 July; 9 July is the cable date
+130-019,first_reported.exact_quote,"CAIRO, July 9.",,paper was printed 11 July; 9 July is the cable date

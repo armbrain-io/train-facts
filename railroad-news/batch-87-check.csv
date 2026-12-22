@@ -5,3 +5,14 @@ id,field,old value,new value,reason
 87-004,record,,partial,"offline check only, source not reopened: 4 of 6 fact rows have no quote (event_date, country, first_reported, how_it_ended)."
 87-005,record,,partial,"offline check only, source not reopened: killed 385 has no quote and is the later figure (first reports of 170 and 248 are kept as separate facts); same event as record 111-001 in another batch, not an exact copy so kept; 8 of 12 fact rows have no quote (event_date, place, country, railroad, people_named, killed, first_reported, compensation_range)."
 87-006,record,,partial,"offline check only, source not reopened: main killed 187 and injured 700 are the later official figures; first report figures (205 and 400) are kept as separate facts; 7 of 12 fact rows have no quote (event_date, place, country, railroad, people_named, killed, injured)."
+87-004,record,Rebels buried dynamite under a railway in Cuba and set it off as a train of Spanish soldiers went over it. The driver and thirty soldiers were reported dead.,removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://trove.nla.gov.au/newspaper/article/14027235
+87-005,injured,93,row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://trove.nla.gov.au/newspaper/article/3740215
+87-005,first_reported,"1926-03-17, The Argus (Melbourne)",row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://trove.nla.gov.au/newspaper/article/3740215
+87-005,killed_first_report,170,row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://trove.nla.gov.au/newspaper/article/3740215
+87-005,killed_second_report,248,row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://trove.nla.gov.au/newspaper/article/3740215
+87-005,reports 87-R005,https://trove.nla.gov.au/newspaper/article/3740215,row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://trove.nla.gov.au/newspaper/article/3740215
+87-005,injured,93,,rested only on a page that could not be verified
+87-005,first_reported,"1926-03-17, The Argus (Melbourne)",,rested only on a page that could not be verified
+87-005,what_was_known_that_day,"First 170, then 248 dead, on a train said to carry 1,000.",,rested only on a page that could not be verified
+87-005,what_came_out_later,"The count is still argued over: about 250 in papers of the time, 385 in later accounts.",Later accounts put the dead at 385.,rested only on a page that could not be verified
+87-005,period_words,excursion train,,rested only on a page that could not be verified

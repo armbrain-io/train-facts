@@ -4,3 +4,21 @@ id,field,old value,new value,reason
 139-003,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); no report from the time found; main fields match the fact rows; place is only 'Ceylon' (quote does not say which section opened); report printed 54 days later."
 139-004,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); main fields match the fact rows; quote for killed ('deaths are : recorded') does not contain the number eleven; text_status is 'unclear' for a 1913 paper."
 139-005,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); main fields match the fact rows; event date is the cable date (Rugby, 11 Sept); text_status unclear (1936)."
+139-005,record,The Colonial Office announced a commission under Brigadier-General F. D. Hammond to look into the finances and future of the Ceylon Government Railway. It was to sail from Marseilles on 18 September.,removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/EP19360914.2.56
+139-007,record,"Monsoon rain sent a boulder down onto an up-country train, knocking several coaches off the track and hurting three passengers. The same storm killed six people but ended the threat of drought in Colombo.",removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/EP19500531.2.82
+139-006,event_date,1959-12-27,row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/EP19591229.2.192
+139-006,place,Jaffna to Colombo line,row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/EP19591229.2.192
+139-006,first_reported,1959-12-29 (Evening Post; earliest report opened),row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/EP19591229.2.192
+139-006,reports 139-R006,https://paperspast.natlib.govt.nz/newspapers/EP19591229.2.192,row removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/EP19591229.2.192
+139-006,event_date,1959-12-27,1959-12,rested only on a page that could not be verified
+139-006,date_precision,day,month,rested only on a page that could not be verified
+139-006,first_reported,1959-12-29 (Evening Post; earliest report opened),1959-12-29 (Press; earliest report cited),rested only on a page that could not be verified
+139-006,summary,"The night mail from Jaffna to Colombo was thrown off the line after someone took out fishplates and shifted the rails. Thirty people went to hospital, and officials said guards had foiled other attempts during the past week.","The night mail from Jaffna to Colombo was derailed by saboteurs. Thirty people lay injured in hospital in Colombo, and the paper said the wreckers had been trying for more than a week.",rested only on a page that could not be verified
+139-006,what_was_known_that_day,Thirty were in hospital and the police had no clear motive.,Thirty were in hospital.,rested only on a page that could not be verified
+139-006,period_words,fish plates; saboteurs; mail train,saboteurs; mail train,rested only on a page that could not be verified
+139-006,headline_ideas,"The Jaffna mail is wrecked (new); A week of tries, then a wreck (new); Guards foiled them until last night (new)","The Jaffna mail is wrecked (new); A week of tries, then a wreck (new)",rested only on a page that could not be verified
+139-006,player_link,"Track guards stop some attacks, not all.",,rested only on a page that could not be verified
+139-006,confidence,high,low,rested only on a page that could not be verified
+139-006,event_date,,1959-12,fact re-sourced to a page that opened
+139-006,place,,Jaffna to Colombo line,fact re-sourced to a page that opened
+139-006,first_reported,,1959-12-29 (Press; earliest report cited),fact re-sourced to a page that opened
