@@ -1,0 +1,23 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-051-001,Canada,All steam railways in Canada,1915,,grain,"9,159,793",tons,,,,,"Grain hauled by all steam railways in 1915, about half of the next year's tonnage."
+SHIP-051-002,Canada,All steam railways in Canada,1916,,grain,"18,957,627",tons,,,,,"Grain hauled by all steam railways in 1916, about twice the 1915 tonnage."
+SHIP-051-003,Canada,All steam railways in Canada,1917,,live stock,"1,554,560",tons,,,,,Live stock hauled by all steam railways in 1917.
+SHIP-051-004,Canada,All steam railways in Canada,1917,,bituminous coal,"21,782,484",tons,,,,,Bituminous coal hauled by all steam railways in 1917.
+SHIP-051-005,Canada,All steam railways in Canada,1917,,wool,"62,456",tons,,,,,"Wool hauled by all steam railways in 1917, a small cargo beside grain and coal."
+SHIP-051-006,Canada,All steam railways in Canada,1913,,iron and steel rails,"1,304,551",tons,,,,,Rails moved as freight in 1913.
+SHIP-051-007,Canada,All steam railways in Canada,1915,,iron and steel rails,"450,764",tons,,,,,"Rails moved as freight in 1915, about a third of the 1913 tonnage."
+SHIP-051-008,Canada,All steam railways in Canada,1930,,iron ore,"421,546",tons,,,,,Iron ore hauled in 1930.
+SHIP-051-009,Canada,All steam railways in Canada,1932,,iron ore,"8,367",tons,,,,,"Iron ore hauled in 1932, down from 421,546 tons in 1930."
+SHIP-051-010,Canada,All steam railways in Canada,1930,,pulpwood,"3,941,747",tons,,,,,Pulpwood hauled in 1930.
+SHIP-051-011,Canada,All steam railways in Canada,1932,,pulpwood,"1,300,749",tons,,,,,"Pulpwood hauled in 1932, about a third of the 1930 tonnage."
+SHIP-051-012,Canada,All steam railways in Canada,1934,,horses,"63,382",tons,,,,,Horses still moved by rail in 1934.
+SHIP-051-013,Canada,All railways in Canada,1950,,products of mines,"55,748",thousand tons,,,,,"Mine products carried in 1950, in thousands of tons."
+SHIP-051-014,Canada,All railways in Canada,1950,,products of agriculture,"24,376",thousand tons,,,,,"Farm products carried in 1950, in thousands of tons."
+SHIP-051-015,Canada,All railways in Canada,1986,,potash,"10,265,735",tonnes,,,,,Potash carried by all carriers in 1986.
+SHIP-051-016,Canada,All railways in Canada,1986,,"piggyback, trailers and containers","12,525,709",tonnes,,,,,Trailers and containers carried on trains in 1986.
+SHIP-051-017,Canada,All railways in Canada,2005,,coal,"34,104,277",tonnes,,,,,"Coal carried in 2005, listed at the top of the ten leading commodities."
+SHIP-051-018,Canada,All railways in Canada,2005,,wheat,"18,647,609",tonnes,,,,,"Wheat carried in 2005, down 5.6% on 2004."
+SHIP-051-019,Canada,All railways in Canada,2005,,sulphur,"8,033,978",tonnes,,,,,Sulphur carried in 2005.
+SHIP-051-020,Canada,All railways in Canada,2024,,wheat,27.8,million tonnes,,,,,Wheat carried by rail in 2024. Checked 22 December 2026.
+SHIP-051-021,Canada,All railways in Canada,2024,,canola,10.2,million tonnes,,,,,"Canola carried by rail in 2024, up 23.0% in a year. Checked 22 December 2026."
+SHIP-051-022,Canada,All railways in Canada,2024,,lumber,7.9,million tonnes,,,,,"Lumber carried by rail in 2024; the source calls it ""the lowest tonnage moved in 15 years"". Checked 22 December 2026."

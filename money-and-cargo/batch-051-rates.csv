@@ -1,0 +1,9 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-051-001,Canada,All steam railways in Canada,1917,all freight,,,,0.690,Canadian cents,ton-mile,average,Average freight receipts per ton carried one mile in 1917 (year ended June 30).
+RATE-051-002,Canada,All steam railways in Canada,1921,all freight,,,,1.200,Canadian cents,ton-mile,average,Average freight receipts per ton carried one mile in 1921 (calendar year).
+RATE-051-003,Canada,All steam railways in Canada,1932,all freight,,,,0.937,Canadian cents,ton-mile,average,Average freight receipts per ton carried one mile in 1932 (calendar year).
+RATE-051-004,Canada,All railways in Canada,1946,all freight,,,,.961,Canadian cents,ton-mile,average,Average freight receipts per ton-mile for all Canadian railways in 1946.
+RATE-051-005,Canada,All railways in Canada,1975,all freight,,,,1.695,Canadian cents,ton-mile,average,Average freight receipts per ton-mile for all Canadian railways in 1975.
+RATE-051-006,Canada,Canadian Pacific Railway,1946,all freight,,,,.93,Canadian cents,ton-mile,average,Canadian Pacific's freight revenue per ton-mile in 1946; the source says the series was begun in 1885.
+RATE-051-007,Canada,Canadian Pacific Railway,1975,all freight,,,,1.73,Canadian cents,ton-mile,average,Canadian Pacific's freight revenue per ton-mile in 1975; the source says the series was begun in 1885.
+RATE-051-008,Canada,,1994-95,grain,,,,14.72,Canadian dollars,tonne,average,"Average freight rate paid by prairie farmers (the producer's share) in the last season of the Crow subsidy, as stated by the Saskatchewan premier in March 1995. The $31 is a forecast made then, not a recorded rate."

@@ -1,0 +1,7 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-051-001,Canada,All steam railways in Canada,1917,average of all passengers,,,,1.95,Canadian cents,mile,"Average receipts per passenger carried one mile in 1917 (year ended June 30); an average, not a printed fare."
+FARE-051-002,Canada,All steam railways in Canada,1921,average of all passengers,,,,3.04,Canadian cents,mile,"Average receipts per passenger carried one mile in 1921 (calendar year); an average, not a printed fare."
+FARE-051-003,Canada,All railways in Canada,1946,average of all passengers,,,,2.15,Canadian cents,mile,"Average receipts per passenger-mile in 1946; an average, not a printed fare."
+FARE-051-004,Canada,All railways in Canada,1946,average of all passengers,,,,2.30,Canadian dollars,trip,Average receipts per passenger in 1946.
+FARE-051-005,Canada,All railways in Canada,1975,average of all passengers,,,,4.60,Canadian cents,mile,"Average receipts per passenger-mile in 1975; an average, not a printed fare."
+FARE-051-006,Canada,All railways in Canada,1975,average of all passengers,,,,3.56,Canadian dollars,trip,"Average receipts per passenger in 1975. Includes Ontario's GO Transit commuters, who shorten the average journey."

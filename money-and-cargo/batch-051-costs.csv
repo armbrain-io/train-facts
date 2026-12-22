@@ -1,0 +1,9 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-051-001,Canada,,1913,everyday price,"Bread, plain white",0.041,Canadian dollars,pound,"Bread, plain white: $0.041 per pound in 1913, average of sixty Canadian cities. A household price, not a railway one."
+COST-051-002,Canada,,1920,everyday price,"Bread, plain white",0.093,Canadian dollars,pound,"Bread, plain white: $0.093 per pound in 1920, average of sixty Canadian cities. A household price, not a railway one."
+COST-051-003,Canada,,1920,everyday price,"Eggs, fresh",0.709,Canadian dollars,dozen,"Eggs, fresh: $0.709 per dozen in 1920, average of sixty Canadian cities. A household price, not a railway one."
+COST-051-004,Canada,,1913,everyday price,"Coal, bituminous (household)",6.19,Canadian dollars,ton,"Coal, bituminous (household): $6.19 per ton in 1913, average of sixty Canadian cities. A household price, not a railway one."
+COST-051-005,Canada,,1920,everyday price,"Coal, bituminous (household)",12.38,Canadian dollars,ton,"Coal, bituminous (household): $12.38 per ton in 1920, average of sixty Canadian cities. A household price, not a railway one."
+COST-051-006,Canada,,1913,everyday price,Rent,19.00,Canadian dollars,month,"Rent: $19.00 per month in 1913, average of sixty Canadian cities. A household price, not a railway one."
+COST-051-007,Canada,,1927,everyday price,Rent,27.44,Canadian dollars,month,"Rent: $27.44 per month in 1927, average of sixty Canadian cities. A household price, not a railway one."
+COST-051-008,Canada,All railways in Canada,2005,fuel,"diesel fuel, all railways",1.2 billion,Canadian dollars,year,All Canadian railways together spent almost $1.2 billion on more than 2.1 billion litres of diesel fuel in 2005.
