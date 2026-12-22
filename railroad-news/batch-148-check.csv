@@ -2,3 +2,5 @@ id,field,old value,new value,reason
 148-001,record,,partial,"offline check only, source not reopened: first_reported gives a date but no paper name (the report row is The Argus)"
 148-001,record,"The crowded afternoon train from Dunedin to Oamaru jumped the rails on a sharp curve just short of the Waitati bridge, with about 80 people on board. The report says only those in the two front carriages were hurt, and that a few yards more would have put the train in the river.",removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://trove.nla.gov.au/newspaper/article/11558423
 148-001,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file says pages were read in the browser; no block logged on Trove. The page refuses the fetch tool now, so it was not reopened"
+148-002,record,,checked,every source page reopened; fields compared 2026-12-22T14:53Z
+148-001,record,,partial,"rests on one Trove page, which refuses page reads; not reopened"

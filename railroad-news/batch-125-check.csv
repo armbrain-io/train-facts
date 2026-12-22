@@ -12,3 +12,13 @@ id,field,old value,new value,reason
 125-008,record,,partial,"offline check only, source not reopened: single source (railwaywondersoftheworld.com); no report from the time found; main fields match the fact rows; railroad name is not in its quote."
 125-009,record,,partial,"offline check only, source not reopened: single source (railwaywondersoftheworld.com); no report from the time found; main fields match the fact rows"
 125-010,record,,partial,"offline check only, source not reopened: single source (railwaywondersoftheworld.com); no report from the time found; main fields match the fact rows; amount is in the quote; place and railroad quotes do not mention the station."
+125-001,record,,checked,"page reopened: freight train, Campo Grande near the Ytay bridge, sleepwalker, victim unidentified, El Diario of January 1921 agree; exact day not given"
+125-002,record,,checked,"page reopened: 14 June 1861, station to port agree"
+125-003,record,,checked,"page reopened: 25 December 1861, Luque, three more trains agree"
+125-004,record,,checked,"page reopened: station ball for the President's birthday, El Semanario 30 July 1863 agree; night of the ball not given"
+125-005,record,,checked,both pages reopened: 25 April 1867 horse-drawn branch; the 1936 magazine says 1868
+125-006,record,,checked,"page reopened: 1 January 1869, 18 km, Bella Vista to Las Piedras agree"
+125-007,record,,checked,"page reopened: 39 miles to the Rio Negro, July 1886 agree"
+125-008,record,,checked,"page reopened: Yi bridge January 1887, 681 yards agree"
+125-009,record,,checked,page reopened: wash-out early in 1914 (photo caption) agrees
+125-010,record,,checked,"page reopened: built 1878, 140,265 pounds, about 15,250 square yards agree"

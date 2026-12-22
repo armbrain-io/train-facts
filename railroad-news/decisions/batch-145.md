@@ -34,3 +34,5 @@ Not searched: no working page access (see below).
 
 ## Leads seen but not opened, so not recorded
 Anna Pirogova at Yasenki (1872), Chekhov's body arriving in Moscow (July 1904), the ice railway over Lake Baikal (1904).
+
+- Source check 2026-12-22T14:50Z: both Wikipedia pages reopened with WebFetch; every record still rests on Wikipedia alone. The English page has a note saying all dates are New Style, but it calls 27 September and 4 and 11 October 1836 Sundays, which is only true in the Old Style (9, 16 and 23 October New Style). So the 1836 dates are Old Style, 12 days behind Western papers, and the others probably are too.

@@ -7,3 +7,14 @@ id,field,old value,new value,reason
 145-006,record,,partial,"offline check only, source not reopened: Wikipedia (or a wiki copy) is the only source; no report from the time found. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
 145-007,record,,partial,"offline check only, source not reopened: Wikipedia (or a wiki copy) is the only source; no report from the time found. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
 145-008,record,,partial,"offline check only, source not reopened: Wikipedia (or a wiki copy) is the only source; no report from the time found. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
+145-005,writing-notes.what_was_known_that_day,,The Russian page says a drunken driver ran past the stop at Srednyaya Rogatka where he should have waited for the other train.,Russian Wikipedia page reopened
+145-005,summary,"Two trains met head-on on the Tsarskoye Selo Railway on 11 August, and afterwards trains ran only one way at a time. English Wikipedia gives the year as 1840 and Russian Wikipedia as 1841, and this was not settled.","Two trains met head-on on the Tsarskoye Selo Railway on 11 August, and afterwards trains ran only one way at a time. Russian Wikipedia blames a drunken driver and says several dozen passengers died; it gives the year as 1841, English Wikipedia as 1840, and this was not settled.",both pages reopened: cause and deaths added
+145-005,facts.deaths (Russian account),,several dozen passengers,added from a page opened in this check
+145-001,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+145-002,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+145-003,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+145-004,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+145-005,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+145-006,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+145-007,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+145-008,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z

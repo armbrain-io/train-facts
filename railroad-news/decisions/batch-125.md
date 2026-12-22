@@ -36,3 +36,6 @@ UNFINISHED: 10 records, mostly thin and from later sources. Needs another pass w
 ## Leads for the next pass (from search titles only, not opened)
 - Paraguayan civil war of 1911-1912 and its trains; Paraguay papers in FRUS 1912 (document 1704).
 - Uruguay railway strikes around 1908 and 1911-1913.
+
+## Check, 2026-12-22 14:53Z
+All 10 records compared with reopened pages; no changes needed.

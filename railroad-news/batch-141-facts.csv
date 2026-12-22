@@ -1,4 +1,9 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
-141-001,event_date,1894,,1894,https://www.ipohworld.org/2009/07/26/,local history site,"This grand old picture dates from 1894 when a bull elephant gallantly refused to move off the rail tracks,",
+141-001,event_date,1894-09-17,,1894,https://www.hmdb.org/m.asp?m=153528,marker inscription (Historical Marker Database),There is buried here a wild elephant who in defence of his herd charged and derailed a train on the 17th day of Sept. 1894.,
 141-001,place,Near Teluk Anson (now Teluk Intan),,1894,https://www.ipohworld.org/2009/07/26/,local history site,close to Teluk Anson (now Teluk Intan) in defence of his herd against what he saw as an intruder into his domain.,
 141-001,country,Malaya,,1894,https://www.ipohworld.org/2009/07/26/,local history site (country inferred from the town; see log),close to Teluk Anson (now Teluk Intan) in defence of his herd against what he saw as an intruder into his domain.,
+141-001,latitude,4.0234,,,https://www.hmdb.org/m.asp?m=153528,marker inscription (Historical Marker Database),,
+141-001,longitude,101.0451,,,https://www.hmdb.org/m.asp?m=153528,marker inscription (Historical Marker Database),,
+141-001,railroad,Teluk Anson to Tapah Road line,,,https://www.amusingplanet.com/2022/11/elephant-memorial-in-teluk-intan.html,website,between Teluk Anson (now called Teluk Intan) to Tapah Road was opened,
+141-001,killed,"2 railway workers, who died later of their injuries (by the Ipoh account); 2 passengers (by Amusing Planet)",,,https://www.ipohworld.org/2009/07/26/bull-elephant-versus-train-ends-in-0-0-draw/,local history site,"The net result was one dead elephant, three coaches derailed and two dead railway workers",
+141-001,how_it_ended,"The elephant died and was buried beside the line, under a memorial board.",,,https://www.hmdb.org/m.asp?m=153528,marker inscription (Historical Marker Database),There is buried here a wild elephant,

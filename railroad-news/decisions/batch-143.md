@@ -9,3 +9,5 @@
 - 143-007: later source only; no report from the time opened. Date given is the first day of 10-12 July.
 - 143-008: "On Wednesday" before 28 May (Thursday) 1959 = 27 May 1959. Two trains, two records from one item.
 - 143-009, 143-010: archduke's own travel notes in translation; no newspaper report from the time found. Two events of the same day at different places.
+
+- Source check 2026-12-22T14:50Z: 143-007, 143-009 and 143-010 fully rechecked; 143-006 rechecked against its Indonesian source only. 143-001 to 143-005 and 143-008 rest on Trove or Papers Past pages and were not reopened, so the batch stays "checking". 143-006: the cable says a coupling broke, the Indonesian article says four braked cars rolled back; both kept.

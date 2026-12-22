@@ -21,3 +21,6 @@
 - 123-013: the San Fernando date is from the chronology on the same page.
 - Coordinates left blank: no map page was opened.
 - Pictures: searched, none checked in the time available: all records.
+
+## Check, 2026-12-22 14:50Z
+All 15 records compared with reopened Memoria Chilena pages. The printer versions first cited refuse automatic reading; the site article pages, found by search, were opened instead and the links changed.

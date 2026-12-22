@@ -25,3 +25,5 @@ Kept: 1 record. Far short of 40 because pages could not be opened (see log); not
 - https://www.amusingplanet.com/2022/11/elephant-memorial-in-teluk-intan.html (fuller source for 141-001)
 - https://newspapers.lib.utah.edu/details?id=6683902 and ?id=3277766 (US papers; came up for Malaya elephant and train)
 - Infopedia SIP_953 (opened, paraphrase only) cites: Straits Times 2 Jan 1903, 11 Apr 1903, 17 and 21 Jan 1907, 3 May 1932, 4 Mar 1966.
+
+- Source check 2026-12-22T14:50Z: source page reopened, and three more pages opened (full Ipoh post, marker inscription, Amusing Planet). The earlier version rested on a cut-off excerpt and had the event wrong. No report from the time found. The 80 km/h speed in the Ipoh post is not used; it looks too fast for the line and has no source.

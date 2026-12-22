@@ -31,3 +31,5 @@ Not searched: no working page access (see below).
 
 ## Leads seen but not opened, so not recorded
 Anna Pirogova at Yasenki (1872), Chekhov's body arriving in Moscow (July 1904), the ice railway over Lake Baikal (1904).
+
+- Source check 2026-12-22T14:50Z: both Wikipedia pages reopened with WebFetch; every record still rests on Wikipedia alone and needs a second source.

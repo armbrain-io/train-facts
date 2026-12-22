@@ -36,3 +36,6 @@
 - Picture leads, public domain by their Commons data but not looked at, so no rows: beer wagons at Munich station (97-007) https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1891)_b_833.jpg ; Daimler motor car (97-012) https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1888)_b_148.jpg
 - 97-015: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. Printed 1881, issue of about August. The text gives "Sonnabend" (Saturday) but no date, so year only. That the outing had been put off is read from "schon früher geplant" and "endlich günstig". Railroad and headline are not on the page read, so both are blank.
 - picture not searched for lack of time: 97-015
+
+## Source recheck, 2026-12-22
+10 of 15 records rechecked against reopened sources; details in batch-97-check.csv. Not rechecked: 97-007, 97-008, 97-010, 97-011, 97-015.

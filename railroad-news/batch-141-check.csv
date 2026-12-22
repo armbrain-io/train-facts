@@ -1,2 +1,14 @@
 id,field,old value,new value,reason
 141-001,record,,partial,"offline check only, source not reopened: no report from the time found; rests on one local history site."
+141-001,event_date,1894,1894-09-17,"full post and marker page opened: the elephant charged and derailed the train, it did not just block it; day from the marker inscription"
+141-001,date_precision,year,day,"full post and marker page opened: the elephant charged and derailed the train, it did not just block it"
+141-001,latitude,,4.0234,marker page: 4° 1.403' N
+141-001,longitude,,101.0451,marker page: 101° 2.705' E
+141-001,railroad,,Teluk Anson to Tapah Road line,route named on a second site
+141-001,event_type,daily life,wreck,"full post and marker page opened: the elephant charged and derailed the train, it did not just block it"
+141-001,facts.killed,,"2 railway workers, who died later of their injuries (by the Ipoh account); 2 passengers (by Amusing Planet)",added from a page opened in this check
+141-001,facts.how_it_ended,,"The elephant died and was buried beside the line, under a memorial board.",added from a page opened in this check
+141-001,summary,A bull elephant stood on the railway near Teluk Anson and would not give way to a train. The account opened says the same train had earlier killed a calf elephant at that spot.,"A wild bull elephant charged a train near Teluk Anson and derailed it, at a spot where a train had earlier killed a calf. The elephant died and so did two people, railway workers by one later account and passengers by another; a memorial board still marks the place.","full post and marker page opened: the elephant charged and derailed the train, it did not just block it"
+141-001,writing-notes.headline_ideas,Bull Elephant Bars the Line at Teluk Anson (new); Tusker Will Not Yield to Engine (new); Herd Leader Meets the Train (new),"Bull Elephant Charges the Teluk Anson Train (new); Three Coaches Off the Rails, One Elephant Dead (new); Tusker Falls Defending His Herd (new)",old ideas had the elephant only blocking the line
+141-001,writing-notes.what_came_out_later,A later local history post says the train had killed a calf at the same place before.,"The memorial board says he acted ""in defence of his herd"". Later accounts disagree on whether the two dead were railway workers or passengers.","full post and marker page opened: the elephant charged and derailed the train, it did not just block it"
+141-001,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z

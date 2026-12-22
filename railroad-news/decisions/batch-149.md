@@ -14,3 +14,5 @@
 - 149-002: No report from the time found. "14 years" is counted from the 1937 closing. NZHistory gives the builder, dates and TNT weight.
 - 149-003: Date worked out: cable dated Sunday (March 27) says "yesterday", so Saturday March 26, 1938; printed Monday March 28. The foul play talk is a suspicion in the first report, not a finding; the inquiry result was not looked up. The dead are the count at that date.
 - 149-004: Date worked out: "yesterday afternoon" in a cable dated September 23, 1925. The hill name is garbled in the scan ("Toin Hill"), so it is left out. What set the carriages alight is not stated; the player link is only an idea.
+
+- Source check 2026-12-22T14:53Z: 149-002 fully rechecked (NZHistory page reopened). Same event as 66-024, not merged. 149-001, 149-003 and 149-004 rest on Trove only and were not reopened, so the batch stays "checking".

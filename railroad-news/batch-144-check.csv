@@ -5,3 +5,20 @@ id,field,old value,new value,reason
 144-004,record,,partial,"offline check only, source not reopened: wikipedia is the only source; no report from the time found; country is blank in main (no fact row gives one, not filled offline); writing note ""what was known that day"" is blank; the railroad fact row has no year and its quote is just the page title; 19 May 1891 matches the quote; summary already warns the calendar is not stated"
 144-005,record,,partial,"offline check only, source not reopened: wikipedia is the only source; no report from the time found; country is blank in main (no fact row gives one, not filled offline); writing note ""what was known that day"" is blank; the railroad fact row has no year and its quote is just the page title; 1898 matches; ""about ten years"" is the summary's own arithmetic (1888 to 1898)"
 144-006,record,,partial,"offline check only, source not reopened: wikipedia is the only source; no report from the time found; country is blank in main (no fact row gives one, not filled offline); writing note ""what was known that day"" is blank; the railroad fact row has no year and its quote is just the page title; 1901 matches"
+144-002,place,,Ashkabad and Merv (now Mary),Wikipedia page reopened: names both places
+144-002,summary,General Michael Annenkoff saw a further stretch of the Trans-Caspian railway finished in 1886. The line reached Samarkand two years later.,General Michael Annenkoff finished the Trans-Caspian line through Ashkabad and Merv in 1886. It reached Samarkand two years later.,Wikipedia page reopened: names both places
+144-006,summary,"The permanent bridge taking the railway over the Oxus, or Amu-Darya, was finished only in 1901. Trains had reached Samarkand, on the same railway, back in 1888.","The permanent bridge taking the railway over the Oxus, or Amu-Darya, was finished only in 1901. Until then trains crossed on a rickety wooden bridge that floods often damaged.","Wikipedia page reopened: ""trains ran over a rickety wooden construction that was often damaged by floods"""
+144-006,facts.bridge before 1901,,wooden bridge,added from a page opened in this check
+144-006,writing-notes.what_was_known_that_day,,Trains had been crossing on a wooden bridge that floods often damaged.,Wikipedia page reopened: wooden bridge
+144-001,country,,Russian Empire,"was blank; all places lay in the Russian Empire at the date given (general knowledge, not quoted)"
+144-002,country,,Russian Empire,"was blank; all places lay in the Russian Empire at the date given (general knowledge, not quoted)"
+144-003,country,,Russian Empire,"was blank; all places lay in the Russian Empire at the date given (general knowledge, not quoted)"
+144-004,country,,Russian Empire,"was blank; all places lay in the Russian Empire at the date given (general knowledge, not quoted)"
+144-005,country,,Russian Empire,"was blank; all places lay in the Russian Empire at the date given (general knowledge, not quoted)"
+144-006,country,,Russian Empire,"was blank; all places lay in the Russian Empire at the date given (general knowledge, not quoted)"
+144-001,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+144-002,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+144-003,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+144-004,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+144-005,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z
+144-006,record,,checked,every source page reopened; fields compared 2026-12-22T14:50Z

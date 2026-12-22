@@ -34,3 +34,4 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 145-008,event_date,1857,,1857,https://en.wikipedia.org/wiki/Tsarskoye_Selo_Railway,Wikipedia (English),Smoking trains were introduced in 1857.,
 145-008,country,Russia,,,https://ru.wikipedia.org/wiki/Царскосельская_железная_дорога,Wikipedia (Russian),На этой дороге 11 августа 1841 года произошла первая в России железнодорожная катастрофа.,"On this road, on 11 August 1841, the first railway disaster in Russia took place."
 145-008,railroad,Tsarskoye Selo Railway,,,https://en.wikipedia.org/wiki/Tsarskoye_Selo_Railway,"Wikipedia (English), page title",Tsarskoye Selo Railway,
+145-005,deaths (Russian account),several dozen passengers,,,https://ru.wikipedia.org/wiki/Царскосельская_железная_дорога,Wikipedia (Russian),несколько десятков пассажиров погибли,several dozen passengers died
