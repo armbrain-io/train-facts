@@ -25,7 +25,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Abbie Rowe, National Park Service, Harry S. Truman Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Truman_with_wife_and_daughter.jpg>
-  - Saved as: files/07-007-P1 (stories 07-007, 07-008, 07-009, 07-010, 07-036, 07-037, 07-038)
+  - Saved as: files/07-007-P1 (stories 07-007, 07-008, 07-009, 07-010, 07-036, 07-037, 07-038, 26-006, 26-007)
 - **Texas and Pacific Locomotive.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Renelibrary
@@ -332,6 +332,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Governor_Woodrow_Wilson_campaigning_by_train_for_president_in_Bradford,_Ohio_LCCN2016652167.jpg>
   - Saved as: files/164-020-P1 (stories 164-020)
+- **Paddington Station in 1854 – Illustrated London News.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Illustrated London News, 1854, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Station_in_1854_%E2%80%93_Illustrated_London_News.jpg>
+  - Saved as: files/165-001-P1 (stories 165-001, 193-002)
+- **2018 at Perth station - platform 4.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Geof Sheppard
+  - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2018_at_Perth_station_-_platform_4.JPG>
+  - Saved as: files/165-002-P1 (stories 165-002, 165-003)
+- **View of interior of Central Station, Newcastle-upon-Tyne, 1850.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: J. Dobson, in W. W. Tomlinson, The North Eastern Railway (1915), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_interior_of_Central_Station,_Newcastle-upon-Tyne,_1850.jpg>
+  - Saved as: files/165-004-P1 (stories 165-004, 165-008)
+- **The Royal Border Bridge - geograph.org.uk - 1480553.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: William Stafford
+  - Credit line: William Stafford / The Royal Border Bridge / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Royal_Border_Bridge_-_geograph.org.uk_-_1480553.jpg>
+  - Saved as: files/165-004-P2 (stories 165-004, 165-008)
+- **Boston railway station geograph-2298559-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Southward from Boston Station / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Boston_railway_station_geograph-2298559-by-Ben-Brooksbank.jpg>
+  - Saved as: files/165-005-P1 (stories 165-005)
+- **The Break of Gauge at Gloucester.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Illustrated London News, 6 June 1846, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Break_of_Gauge_at_Gloucester.jpg>
+  - Saved as: files/165-006-P1 (stories 165-006)
+- **Citadel Station, Carlisle, Grade II* listed - geograph.org.uk - 2944030.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Pauline E
+  - Credit line: Citadel Station, Carlisle, Grade II* listed by Pauline E, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Citadel_Station,_Carlisle,_Grade_II*_listed_-_geograph.org.uk_-_2944030.jpg>
+  - Saved as: files/165-007-P1 (stories 165-007, 165-012)
 - **Tokyo station building front view 1914.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -428,12 +470,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: WayneRay, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:McAdam_New_Brunswick_Train_Station07.jpg>
   - Saved as: files/192-028-P1 (stories 192-028)
-- **Paddington Station in 1854 – Illustrated London News.jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Illustrated London News, 1854, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Station_in_1854_%E2%80%93_Illustrated_London_News.jpg>
-  - Saved as: files/193-002-P1 (stories 193-002)
 - **Typhoon departs Dungeness on The Romney, Hythe and Dymchurch Railway in April 1996.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: The Basingstoker
@@ -536,6 +572,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
   - Saved as: files/212-018-P2 (stories 212-018)
+- **Photograph of Freedom Train (18898435719).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: U.S. National Archives, 64-NA-1-87, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Photograph_of_Freedom_Train_(18898435719).jpg>
+  - Saved as: files/26-003-P1 (stories 26-003, 26-004, 26-005)
 - **Fanny Kemble hand-coloured lithograph, 1830s.png**
   - License: Public domain
   - Rights holder: None (public domain)
