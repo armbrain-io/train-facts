@@ -61,3 +61,7 @@ id,field,old value,new value,reason
 09-013,facts.event_date.exact_quote,,The accident happened on Thursday last.,"Quote from the opened page; printed Friday 4 Oct 1861, so 3 October or 26 September; year only kept."
 09-013,facts.railroad.exact_quote,,whilst attempting to cross the track of the Winchester & Potomac Railroad,Quote from the opened page.
 09-013,record,,ok,"Source reopened with WebFetch 2026-12-22: headline, names, age about 17, squirrel, railroad, place and quote all match."
+09-012,facts.event_date.exact_quote,,"Battle of First Manassas -- July 21, 1861",Quote from the opened index page.
+09-012,record,,ok,Index page opened 2026-12-22: battle date 21 July 1861 confirmed; it links this item as 'Manassas Gap RR brings troops to the First Manassas battle'.
+09-009,facts.railroad.exact_quote,,Progress in removing Baltimore & Ohio RR rails and locomotives,Index entry for another paper of the same day (13 Sept 1861).
+09-009,record,,ok,"Index page opened 2026-12-22: several entries of Aug-Sept 1861 describe Baltimore & Ohio engines being taken from Martinsburg, so the railroad stands as inferred."

@@ -37,3 +37,4 @@
 ## Limits
 - Web search refused every request after the first five (tried 05:03 to 06:14 UTC). The page-fetch hourly limit was already used up at 05:04 and again at 06:14 UTC. No site showed a bot check.
 - Scan not viewed: 10-001 to 10-018 (all).
+- Checked: all 18 records reopened by a second agent by 2026-12-22 (see batch-10-check.csv). 10-016: official reports date the raid 29 June 1864, so that date is settled. 10-017: day 29 April 1863 from a historical marker page; the powder was put into the railroad bridge's "towers", not the suspension bridge.

@@ -32,3 +32,4 @@
 - Third stop 06:06 UTC: web tool said the hourly limit lasts until the next UTC hour (07:00), after this batch's 06:45 cut-off. Research ended with 13 records; nothing padded. Batch holds nothing from 1862 and only one record from a non-Confederate side: a gap to fill.
 - Pictures: none. No picture page could be opened before the limit.
 - Not checked by a second agent: no agent tool in this session.
+- Checked: all 13 records reopened with WebFetch by a second agent on 2026-12-22; see batch-09-check.csv. Scans still not viewed.

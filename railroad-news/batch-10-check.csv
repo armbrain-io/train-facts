@@ -42,3 +42,33 @@ id,field,old value,new value,reason
 10-016,record,,unverified,"Round two (browser): archive.wvculture.org still returns HTTP error 522; only source, not opened. Data kept, not checked."
 10-017,record,,unverified,"Round two (browser): archive.wvculture.org still returns HTTP error 522; only source, not opened. Data kept, not checked."
 10-018,record,,unverified,"Round two (browser): archive.wvculture.org still returns HTTP error 522; only source, not opened. Data kept, not checked."
+10-015,facts.event_date.exact_quote,,The express train west last night was thrown off the track near Kearneysville.,"Quote from the opened page: Brig. Gen. Kelley's report of 12 Feb 1864, so the night of 11 February."
+10-015,facts.money.exact_quote,,"The results of the capture were about $100,000 in greenbacks.","Quote from the opened page (Richmond Dispatch, 22 Feb 1864)."
+10-015,facts.raiders.exact_quote,,"a crowd of armed rebels, about forty in number, surrounded it.","Quote from the opened page (Richmond Dispatch, 19 Feb 1864)."
+10-015,reports.10-R017.exact_quote,,they were compelled to abandon it.,About the express safe; quote from the opened page.
+10-015,reports.10-R019.exact_quote,,"The results of the capture were about $100,000 in greenbacks.",Quote from the opened page.
+10-015,record,,fixed,"Page opened with WebFetch 2026-12-22 (earlier 522 error gone): night of 11 Feb 1864, Kearneysville, three newspapers and print dates, $4,000 safe left behind, $100,000 claim, 40 and 28 raiders, 'stand and deliver', train went on to Cumberland all match. Page also carries official reports giving about 25 and 20 raiders. The Maryland legislators among the passengers and the messenger hiding were not separately asked about."
+10-016,facts.raiders.exact_quote,,The rebel force is variously estimated at from two to five hundred,Quote from the opened page (4 July paper).
+10-016,reports.10-R021.exact_quote,,On Thursday morning a gang of about one hundred rebels made their appearance at Duffield's Station,Quote from the opened page.
+10-016,reports.10-R022.headline_as_printed,,The Recent Raid on the Baltimore and Ohio Railroad.,Headline shown on the opened page.
+10-016,main.summary,"Mosby's men descended on Duffields station, took a few soldiers and burned a camp, but left the railroad untouched. The Wheeling paper confessed that nobody could say why, or whether the raiders numbered 100 or 500.","Mosby's men descended on Duffields station, took some soldiers and burned a camp, but left the railroad untouched. The Wheeling paper confessed that nobody could say why, and guessed the raiders at 100 in one issue and 200 to 500 in the next; army reports said about 400 to 800.",Army reports on the same page added.
+10-016,notes.what_came_out_later,,"Army reports dated the raid 29 June 1864, put the raiders at about 400 to 800 with two to four guns, and counted 25 captured (Sigel) or 38 killed, wounded and missing (Weber).",From the official reports on the opened page.
+10-016,record,,fixed,"Page opened with WebFetch 2026-12-22: official reports on it date the raid 29 June 1864 (a Wednesday); the 2 July paper's 'Thursday' is wrong by that account, so 29 June is kept. Both papers, quote, railroad left alone, short delay match."
+10-017,main.how_it_ended,"The iron spans lay in the Monongahela, but the stone piers stood and could be built on again.","The superstructure lay in the Monongahela, but the stone piers stood and could be built on again.","Page: piers and abutments uninjured, superstructure in the river."
+10-017,facts.how_it_ended.value,"The iron spans lay in the Monongahela, but the stone piers stood and could be built on again.","The superstructure lay in the Monongahela, but the stone piers stood and could be built on again.",Same fix as main file.
+10-017,record,,fixed,"Page opened with WebFetch 2026-12-22: both headlines and print dates, all three quotes, powder put into the bridge 'towers', railroad bridge destroyed, piers standing and Pierpont's library burned all match. Page gives no event day."
+10-018,facts.event_date.exact_quote,,was completed on Sunday evening at 6 o'clock,"Quote from the opened page; printed Tuesday 5 May 1863, so 3 May."
+10-018,facts.how_it_ended.exact_quote,,a ferry will be established at once for transferring passengers and freight,Quote from the opened page.
+10-018,reports.10-R025.exact_quote,,These wooden structures appear to be fully as solid and safe for the passage of trains as the original iron ones.,Quote from the opened page.
+10-018,record,,ok,"Page opened with WebFetch 2026-12-22: headline, print date, Sunday evening 6 o'clock, two spans, timber, Showalter's men on the train, ferry and timber kept ready all match."
+10-017,main.event_date,1863-04,1863-04-29,Second source opened 2026-12-22 (HMDB marker 'Attack on Fairmont') dates the attack on the town and bridge 29 April 1863.
+10-017,main.date_precision,month,day,Same source.
+10-017,facts.event_date.value,1863-04,1863-04-29,Same source.
+10-017,facts.event_date.source_link,https://archive.wvculture.org/History/civilwar/fairmont01.html,https://www.hmdb.org/m.asp?m=21205,Source of the day.
+10-017,facts.event_date.source_type,archive,website,Source of the day.
+10-017,facts.event_date.exact_quote,,"watched on April 29, 1863, as his men attacked Fairmont to destroy the Baltimore and Ohio Railroad bridge",Quote from the opened page.
+10-017,main.latitude,,39.4836,Town point from the same marker page (39 29.017 N).
+10-017,main.longitude,,-80.1403,Town point from the same marker page (80 8.417 W).
+10-017,notes.what_came_out_later,,"The bridge was repaired a few weeks later, according to a modern historical marker.",From the opened HMDB marker page.
+10-017,facts.latitude,,39.4836,Fact row added from opened page https://www.hmdb.org/m.asp?m=21205
+10-017,facts.longitude,,-80.1403,Fact row added from opened page https://www.hmdb.org/m.asp?m=21205
