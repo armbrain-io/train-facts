@@ -2,6 +2,30 @@
 
 Every picture here is usable in the game. Show the credit line with CC BY and CC BY-SA pictures. Pictures marked **SHARE-ALIKE** also require that changed versions be shared under the same license.
 
+- **Truman with wife and daughter.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Abbie Rowe, National Park Service, Harry S. Truman Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Truman_with_wife_and_daughter.jpg>
+  - Saved as: files/07-007-P1 (stories 07-007, 07-008, 07-009, 07-010, 07-036, 07-037, 07-038)
+- **Garfield assassination engraving.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. Berghaus and C. Upham, Frank Leslie's Illustrated Newspaper, 16 July 1881, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Garfield_assassination_engraving.jpg>
+  - Saved as: files/116-002-P1 (stories 116-002)
+- **Engine Nashville of the Lincoln funeral train.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Engine_Nashville_of_the_Lincoln_funeral_train.jpg>
+  - Saved as: files/14-003-P1 (stories 14-003)
+- **President Abraham Lincoln's funeral train, Lincoln Home National Historic Site, 1865. (6128074fb49b4391b748376b38cb8c3f).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Lincoln Home National Historic Site, National Park Service, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:President_Abraham_Lincoln%27s_funeral_train,_Lincoln_Home_National_Historic_Site,_1865._(6128074fb49b4391b748376b38cb8c3f).jpg>
+  - Saved as: files/14-003-P2 (stories 14-003, 14-004)
 - **De Witt Clinton (Howden, Boys' Book of Locomotives, 1907).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -80,6 +104,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Library of Congress, Prints and Photographs Division, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Oliver_Curtis_Perry,_bank_robber,_head-and-shoulders_portrait_LCCN2006680238.jpg>
   - Saved as: files/16-002-P1 (stories 16-002)
+- **Workmen laying the new railroad track on the night of September 5th - from sketches by a staff artist. LCCN95509679.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Frank Leslie's Illustrated Newspaper, 24 September 1881, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Workmen_laying_the_new_railroad_track_on_the_night_of_September_5th_-_from_sketches_by_a_staff_artist._LCCN95509679.jpg>
+  - Saved as: files/16-007-P1 (stories 16-007)
+- **President Harry S. Truman Walks To His Train 2015-2166.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Harry S. Truman Library & Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:President_Harry_S._Truman_Walks_To_His_Train_2015-2166.jpg>
+  - Saved as: files/164-006-P1 (stories 164-006, 164-017)
+- **PuckMagazine15Apr1903.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: J. S. Pughe, Puck, 15 April 1903, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PuckMagazine15Apr1903.jpg>
+  - Saved as: files/164-008-P1 (stories 164-008)
+- **President Theodore Roosevelt's camp (26032024221).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Yellowstone National Park, catalog 11556, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:President_Theodore_Roosevelt%27s_camp_(26032024221).jpg>
+  - Saved as: files/164-009-P1 (stories 164-009)
+- **King George VI and Queen Elizabeth on platform of Royal Train - Royal Tour 1939.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Attributed to William Lyon Mackenzie King, Library and Archives Canada, PA-203283, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:King_George_VI_and_Queen_Elizabeth_on_platform_of_Royal_Train_-_Royal_Tour_1939.jpg>
+  - Saved as: files/164-010-P1 (stories 164-010, 164-011, 164-012, 164-013)
+- **FDR-George-VI-June-8-1939.jpg**
+  - License: CC BY 2.0
+  - Rights holder: FDR Presidential Library & Museum
+  - Credit line: FDR Presidential Library & Museum, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:FDR-George-VI-June-8-1939.jpg>
+  - Saved as: files/164-012-P1 (stories 164-012)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
