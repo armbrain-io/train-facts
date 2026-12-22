@@ -3,3 +3,319 @@
 ## Setup (2026-12-22 12:36 CST)
 
 - Fan, hobby, shop and print-seller sites are used only to find better sources and are not cited.
+
+## Checking (2026-12-22 14:48 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-05-check.csv. No record was removed.
+- preserved.railcar.co.uk, the Railcar Association's listing, is used for preserved vehicles.
+- No dimensioned drawing was looked for outside Wikimedia Commons. There is no usable picture of record 003, or of an LMS or LNER car for record 002.
+
+## Calls and gaps by record
+
+- RS-005-001: Weights and engine powers come from Wikipedia's table; no maker's or railway document was found open.
+- RS-005-001: Survivors page was a stored copy of 2026-10-26.
+- RS-005-001: railcar.co.uk (a personal project by its own About page) and other hobby pages were not cited; see leads.
+- RS-005-001: searched, none found: drawing, side view of an early streamlined car (Nos. 1-17)
+- RS-005-001 (pictures): All pictures show No. 22, one of the later angular cars. The early rounded streamlined cars look different; no picture of one was checked.
+- RS-005-001 (pictures): The description date on the 2014 pictures is 10 June 2014, but the caption says 26 May 2014; same year.
+- RS-005-001 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-001 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-002: Length, weight and seats are for one improved car (LMS diagram D1842, Axholme Joint Railway, sold to the LNER as 51915), not the 13 LMS cars; the paper does not give those.
+- RS-005-002: The paper calls the 13-car type D1778 in a caption and D1779 in the text.
+- RS-005-002: No survivor statement found in an allowed source; left blank.
+- RS-005-002: lner.info has far more LNER detail but is a fan site, so not cited.
+- RS-005-002: searched, none found: OK-licence picture of an LMS or LNER car, interior, cab, drawing
+- RS-005-002 (pictures): The only LNER picture found is a scan of a 1928 book plate with a United States-only public-domain tag, so DO NOT USE.
+- RS-005-002 (pictures): The 1951 Egyptian unit is listed as a related type only; do not model an LMS or LNER car from it.
+- RS-005-002 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-002 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-003: Covers only the 1920 replacement cars, not the 1904 fleet. The surviving parcels van 3267 is a 1904 vehicle, so it is not counted as a survivor and no 'preserved' tag is used.
+- RS-005-003: Wikipedia places the fire at Walkergate car shed, not Heaton.
+- RS-005-003: Mostly Wikipedia; no museum page describes the 1920 cars. Seats, length and weight not found.
+- RS-005-003: searched, none found: picture with a clear licence, interior, cab, drawing, picture before the 1937-38 refurbishment
+- RS-005-003 (pictures): The photographer had died before the picture was put online and no permission record was seen, so DO NOT USE.
+- RS-005-003 (pictures): Other Tyneside pictures found show the 1904 stock or the 1937 LNER articulated stock, so they were left out.
+- RS-005-003 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-003 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-004: Technical figures are from Wikipedia; a Marsden book is its source.
+- RS-005-004: Later units formed from other cars (3156-3166) are not counted.
+- RS-005-004: Seats not found in an allowed source.
+- RS-005-004: I tried a web.archive.org copy of a dead Railway Heritage Register link and it was refused; the guide rules out such copies, so nothing was taken from it. bluebell-railway.co.uk not tried.
+- RS-005-004: searched, none found: interior, cab, full side view, drawing
+- RS-005-004 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-004 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-005: National Transport Trust and RailStaff say the train was launched in 1933; neither gives a build year. Railway Magazine and Wikipedia say 1932, which is used.
+- RS-005-005: 172 is the sum of the two printed seat figures.
+- RS-005-005: No original price or car length found in an allowed source; brightonbelle.com not reached through search.
+- RS-005-005: searched, none found: front of the driving end, passenger saloon interior, drawing
+- RS-005-005 (pictures): The picture of car 88 shows its inner gangway end, not the driving end.
+- RS-005-005 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-005 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-006: Covers the new-built units only, not the older cars that the Southern rebuilt or lengthened into four-car sets.
+- RS-005-006: The seat range 368-386 does not include the 420-seat early units; both kept.
+- RS-005-006: A separate driving motor car, 8143, is in the national collection according to Wikipedia.
+- RS-005-006: Designer left blank: the source links Bulleid's appointment to the design but no full literal sentence was obtained.
+- RS-005-006: The survivor page shows no date, and the unit's present location was not checked.
+- RS-005-006: searched, none found: interior, cab, full side view, drawing
+- RS-005-006 (pictures): Pictures of car 8143 of unit 1293 (built 1925) were left out: it is an older Southern car, not one of the new-built 4-SUB units in this record.
+- RS-005-006 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-006 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-007: The same Wikipedia page gives 283 and 213 units; both kept. The lower figure may leave out the later British Railways-design units, but the page does not say so in words obtained.
+- RS-005-007: last_built left blank because the page gives different end years.
+- RS-005-007: Survivor source is a 2021 magazine; the September 2026 copy of the Wikipedia page still says 5176 survives.
+- RS-005-007: Ministry accident reports on railwaysarchive.co.uk (Staines and Lewisham 1957) refused automated reading; skipped. Length and weight not found.
+- RS-005-007: searched, none found: interior, cab, full side view, drawing
+- RS-005-007 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-007 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-008: 528 seats is more than one three-car unit holds: the page's per-car seats (48, 68, 60) add to 176, and three units make 528.
+- RS-005-008: Dates of the magazine pages are not shown; the museum page still lists the unit on display at Locomotion.
+- RS-005-008: searched, none found: passenger saloon interior, full side view, drawing
+- RS-005-008 (pictures): The Commons date on the cab picture is the upload or scan date (2010); the caption says late 1982.
+- RS-005-008 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-008 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-009: The 250 hp figure is Wikipedia's and is not checked against a London Transport document; the one-motor-per-bogie note is from the TfL information sheet.
+- RS-005-009: TfL's sheet says 'In service between: 1938-1987.'; the museum says 1988. The museum's date is used.
+- RS-005-009: Wikipedia gives construction as 1937-1940; first_built uses the museum's 1938.
+- RS-005-009: No track gauge or speed quote was obtained. A second TfL data sheet PDF could not be read.
+- RS-005-009: searched, none found: cab, full side view (one exists on Commons, not opened), drawing
+- RS-005-009 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-009 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-010: The three totals probably count different things (related Metro-Cammell types), but no source says so; all three kept.
+- RS-005-010: Wikipedia gives construction to 1960; two railways and the Railcar Association say 1959.
+- RS-005-010: railcar.co.uk (a personal project by its own About page) and other hobby pages were not cited; see leads.
+- RS-005-010: searched, none found: interior, cab, full side view, drawing
+- RS-005-010 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-010 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-011: Technical figures are from Wikipedia. Seats not found in an allowed source.
+- RS-005-011: railcar.co.uk (a personal project by its own About page) and other hobby pages were not cited; see leads.
+- RS-005-011: searched, none found: interior, cab, full side view, drawing
+- RS-005-011 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-011 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-012: The kind quote describes the diesel engines of one car of the class.
+- RS-005-012: The Railcar Association lists one more car, 51947, as semi-scrapped; not counted.
+- RS-005-012: Wikipedia's data box gives service as 1958-1993.
+- RS-005-012: railcar.co.uk (a personal project by its own About page) and other hobby pages were not cited; see leads.
+- RS-005-012: searched, none found: interior, cab, full side view, drawing
+- RS-005-012 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-012 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-013: The GWSR unit page also prints a length over buffers of '64 feet x 3' for the three-car set.
+- RS-005-013: Wikipedia's preserved count (35 cars) does not match its own breakdown (17 + 16 + 23), so the Railcar Association figure is used.
+- RS-005-013: The kind quote describes the diesel engines. Seats not found in an allowed source.
+- RS-005-013: railcar.co.uk (a personal project by its own About page) and other hobby pages were not cited; see leads.
+- RS-005-013: searched, none found: interior, cab, drawing
+- RS-005-013 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-013 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-014: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-014: Length: 64 ft over buffers on the owner page; Wikipedia prints car length 64 ft 0 1/2 in. Not treated as a conflict.
+- RS-005-014: South Devon page is about W55000, now with Leyland engines; originally AEC.
+- RS-005-014: railcar.co.uk not cited because the guide bars enthusiast reference sites.
+- RS-005-014: Withdrawal of the whole class left blank: only a service range was found.
+- RS-005-014: searched, none found: interior, cab, drawing
+- RS-005-014 (pictures): The 1987 picture carries a copyright stamp in another name than the one on the page, so DO NOT USE.
+- RS-005-014 (pictures): File name and caption disagree on the car number in the 2008 picture (55009 or 55006). Both numbers fall in the class.
+- RS-005-014 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-014 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-015: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-015: railcar.co.uk not cited under the source rule.
+- RS-005-015: searched, none found: interior, cab, drawing
+- RS-005-015 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-015 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-016: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-016: No seat total per set is given: none of the sources printed one.
+- RS-005-016: The magazine describes 150 hp BUT engines as an intended powertrain; the 230 hp figure is from Wikipedia for the finished cars.
+- RS-005-016: Survivors: Wikipedia lists number scrapped as All; a planned preservation failed because removing asbestos cost too much.
+- RS-005-016: searched, none found: interior, cab, full side view, drawing
+- RS-005-016 (pictures): Other Commons pictures filed under this class show mixed sets led by Class 123 cars with a gangway end; left out.
+- RS-005-016 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-016 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-017: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-017: Designer left blank: neither the opened magazine nor Wikipedia named one.
+- RS-005-017: Mid-1970s report of cars saved is not used; Wikipedia says none were preserved.
+- RS-005-017: The modern Midland Pullman charter train is a different train and is not covered.
+- RS-005-017: searched, none found: interior, cab, full side view, drawing, color picture (color ones exist on Commons, not opened)
+- RS-005-017 (pictures): 'Midland Pullman' pictures with cars 43 059 and 43 046 show modern High Speed Train cars in similar paint, not this type; left out.
+- RS-005-017 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-017 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-018: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-018: Location of the preserved unit comes from the table on the same Wikipedia page; the quote covers only that one unit is saved.
+- RS-005-018: searched, none found: interior, cab, full side view, drawing, original blue paint
+- RS-005-018 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-018 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-019: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-019: Fact 100 mph 'first' is the owning group's own wording.
+- RS-005-019: York is the builder on the group page; Wikipedia's box also lists Wolverton Works.
+- RS-005-019: searched, none found: interior, cab, drawing, original wrap-round front windows, maroon paint
+- RS-005-019 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-019 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-020: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-020: Totals disagree inside the Wikipedia page: 133 units in the text (111 4-CEP plus 22 4-BEP), 135 trainsets in the box. The 111 count is used because this record is the 4-CEP only.
+- RS-005-020: The four preserved units are listed by Wikipedia mainly under 4-BEP numbers; two run as 4-CEPs.
+- RS-005-020: One unit is said to have stayed in traffic until late September 2005, after the July 2005 withdrawal of the 411/6 units.
+- RS-005-020: Seats left blank: only barred sites offered them.
+- RS-005-020: searched, none found: interior, cab, full side view, drawing, green paint
+- RS-005-020 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-020 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-021: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-021: Weights disagree: the 1971 accident report's 299 tons for two units is about 149.5 tons each, against 155.0 long tons in Wikipedia. Both kept.
+- RS-005-021: The 1971 report is an official document hosted on a private archive site.
+- RS-005-021: Wikipedia gives service on other lines until 26 November 2005.
+- RS-005-021: searched, none found: interior, cab, full side view, drawing
+- RS-005-021 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-021 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-022: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-022: Record keeps the brief's grouping of 201 and 202; the 23-unit count also includes the Class 203 buffet units.
+- RS-005-022: Wikipedia gives a body width of 8 ft 0 in; there is no width column, so it is noted here only.
+- RS-005-022: Unit 1001 formation today includes later vehicles that are not original Hastings cars.
+- RS-005-022: A few vehicles ran on in other units after May 1986.
+- RS-005-022: Wikipedia prints unit lengths a quarter inch shorter (358 ft 9 in, 397 ft 9 in) than the owning society; the society figure is used.
+- RS-005-022: searched, none found: cab, full side view, drawing
+- RS-005-022 (pictures): The preserved train mixes cars; the second coach in the 2015 picture is not checked as a Hastings car, so notes use the power car only.
+- RS-005-022 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-022 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-023: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-023: Seats left blank: Wikipedia's 114 second and 13 first does not say which formation, and 213 on the Epping Ongar page is for one altered unit.
+- RS-005-023: The 1994 report is an official document hosted on a private archive site.
+- RS-005-023: The 18 first-order units were lengthened from two to three cars.
+- RS-005-023: searched, none found: interior, cab, clear full view of the running gear, drawing
+- RS-005-023 (pictures): Side called 'right' for the 1988 picture as seen by the viewer; which end leads is not known.
+- RS-005-023 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-023 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-024: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-024: The museum page gives withdrawal in 1986; Wikipedia gives 1985 and 1986.
+- RS-005-024: A Hansard debate of 23 December 1981 has an MP saying £37 million had been spent on the APT; that is the whole programme, so it is not entered as a new price.
+- RS-005-024: Seats left blank: no opened page gave them.
+- RS-005-024: Length of 147 m is taken as one seven-car unit because the page's figures are stated per seven-car unit.
+- RS-005-024: The older gas-turbine APT-E is a different train.
+- RS-005-024: 'articulated' tag rests on the page naming bogies 'At articulations: BREL BT11'.
+- RS-005-024: searched, none found: interior, cab, full side view, drawing
+- RS-005-024 (pictures): Pictures of the earlier experimental train APT-E came up in the same search and were left out.
+- RS-005-024 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-024 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-025: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-025: Dates of the Cummins engine change differ: 1994-1996 in the accident report, by 1995 in Rail Express, 1993-1996 in Wikipedia.
+- RS-005-025: No printed price for the class was found.
+- RS-005-025: Car length and weight come from Wikipedia; the museum page has no dimensions.
+- RS-005-025: searched, none found: cab, drawing
+- RS-005-025 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-025 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-026: Pages were read through WebFetch, which returned stored copies; Wikipedia is used only where no maker, museum, owner or official page gave the figure.
+- RS-005-026: Two official gov.uk Class 150 pages were opened but gave no seats, weights or build facts.
+- RS-005-026: Rail magazine's £149.5 million covers 568 vehicles of several later classes or orders, so it is not used as a Class 150 price.
+- RS-005-026: Retired, replaced_by and why_replaced left blank because the class is still in service.
+- RS-005-026: searched, none found: cab, end with gangway (150/2), drawing
+- RS-005-026 (pictures): The outside picture shows the no-gangway end; notes do not cover the 150/2 end.
+- RS-005-026 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-026 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-027: The Angel Trains page at the class-156 address actually shows Class 158 data, so it was not used here.
+- RS-005-027: RAIB says the class first entered service in 1987; Wikipedia gives 16 May 1988 for new services. Not entered in the row.
+- RS-005-027: Several figures rest on Wikipedia because no maker or operator page with them was found.
+- RS-005-027: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-027: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-027: searched, none found: cab, full side view, drawing
+- RS-005-027 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-027 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-028: Class 159 is not counted in this record.
+- RS-005-028: Sources disagree on the number built (182 or 180) and on car length (22.57 m or 23.23 m); both kept.
+- RS-005-028: The Angel Trains Class 158 data sits at the class-156 address.
+- RS-005-028: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-028: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-028: searched, none found: interior, cab, drawing
+- RS-005-028 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-028 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-029: Treated as one record because the assignment pairs the two classes; values say which class they cover.
+- RS-005-029: The Class 166 maker is given as BREL by Angel Trains and as ABB by Wikipedia.
+- RS-005-029: No weight was found on an allowed source, so it is blank.
+- RS-005-029: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-029: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-029: searched, none found: interior, cab, Class 165, drawing
+- RS-005-029 (pictures): The 2001 picture carries a copyright stamp in another name than the one on the page, so DO NOT USE.
+- RS-005-029 (pictures): Both pictures show Class 166; no Class 165 picture was checked.
+- RS-005-029 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-029 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-030: Class 168, 171 and 172 are not covered.
+- RS-005-030: Eversholt figures cover its own units on a page shared by Class 170 and 171.
+- RS-005-030: No price found on an opened page.
+- RS-005-030: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-030: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-030: searched, none found: interior, cab, drawing
+- RS-005-030 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-030 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-031: Two classes in one record as assigned; values say which class.
+- RS-005-031: Railway Gazette in 2000 described the Class 221 order as 40 five-car and 4 four-car units.
+- RS-005-031: The Alstom 2024 page says Alstom built the trains; Bombardier rail business is now part of Alstom, so Bombardier is entered as maker.
+- RS-005-031: Contract year is inferred from the April 2000 article saying it was placed about 18 months before the first roll-out.
+- RS-005-031: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-031: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-031: Avanti prints 118.35 m, 282.5 t and 256 seats under the label "10 cars"; the figures look like one five-car set but the page does not say so, so they are not used.
+- RS-005-031: searched, none found: cab, outside view of Class 221, drawing
+- RS-005-031 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-031 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-032: One Wikipedia sentence says the order was for 54 nine-car units, another that 53 eight-car units were originally built.
+- RS-005-032: Railway Technology gives 471 t and 439 seats for an earlier nine-car state; current operator figures kept.
+- RS-005-032: Wikipedia text says original building ran 2001-2005; Avanti says 2001-2004.
+- RS-005-032: A 2006 London to Glasgow run record is a journey time, not a speed, and is left out.
+- RS-005-032: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-032: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-032: searched, none found: cab, outside view in Avanti paint (exists on Commons, not opened), drawing
+- RS-005-032 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-032 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-033: A 2005-era article (JRTR 42) planned 354 seats; the later figure of 340 is used.
+- RS-005-033: The Hitachi Review technical paper (r2010_01_109) redirected to a notice page and could not be read.
+- RS-005-033: The Hitachi product page lists battery with the two supply voltages; its use is not explained there.
+- RS-005-033: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-033: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-033: searched, none found: cab, full view of bogies and lower side, drawing
+- RS-005-033 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-033 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-034: Record covers Class 800 only; the LNER Azuma name also covers electric Class 801 trains, which are not counted.
+- RS-005-034: The survivors figure is for the whole Hitachi 800 series, not Class 800 alone.
+- RS-005-034: The ORR report covers the wider Class 80X fleet.
+- RS-005-034: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-034: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-034: searched, none found: straight front view, cab, drawing
+- RS-005-034 (pictures): The interior picture names two different people as author, so DO NOT USE.
+- RS-005-034 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-034 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-035: The Siemens data sheet splits some values over two lines; each part is quoted on its own.
+- RS-005-035: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-035: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-035: searched, none found: cab, clear side view, drawing
+- RS-005-035 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-035 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-036: Country is set to Britain for this batch, but the train was a joint British, French and Belgian fleet, built in France and Britain and run by operators of all three countries.
+- RS-005-036: Wikipedia lists 17 scrapped and 11 in service; railvolution counts eight in the 2026 refit, and is not a fleet total.
+- RS-005-036: Railways Archive (Garnett review) and railway.supply disallow fetching and were skipped; the EPFL PDF had no readable text.
+- RS-005-036: Hansard of 24 July 1998 says the regional sets were leased at £22 million each; not entered as a new price.
+- RS-005-036: The third-rail pick-up is marked removed in the source.
+- RS-005-036: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-036: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-036: searched, none found: straight front view, cab, drawing
+- RS-005-036 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-036 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-037: TfL sheet gives 58 S8 trains and Wikipedia 59; Wikipedia total used in the row.
+- RS-005-037: TfL 2010 information sheet (FOI-0158-2021) came back as unreadable binary.
+- RS-005-037: Power rating is blank because no opened page extract showed it.
+- RS-005-037: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-037: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-037: searched, none found: interior view showing seats, cab, drawing
+- RS-005-037 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-037 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-038: Rail Engineer gives 100 t and Wikipedia 99 t; £500m and £460 million both kept.
+- RS-005-038: Seat counts differ between the standard unit (182) and the battery unit (184).
+- RS-005-038: No dated 2026 page with a count of units in service was opened, so survivors_today is blank.
+- RS-005-038: "Articulated" tag rests on the Rail Business UK sentence "Articulation means that only six bogies are required for each train".
+- RS-005-038: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-038: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-038: searched, none found: cab, full side view, drawing
+- RS-005-038 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-038 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
+- RS-005-039: Build years are those of the conversion; the bodies are older D78 cars.
+- RS-005-039: Island Line Class 484, a related Vivarail conversion, is a separate class and is not covered.
+- RS-005-039: Railway Technology gives 18.12 m car length; Wikipedia figures by car type kept.
+- RS-005-039: No weight or price found on an opened page.
+- RS-005-039: Quotes were read through WebFetch, which returns short extracts; table and infobox values are quoted as cell text only.
+- RS-005-039: Metric source values carry no conv because the guide lists only imperial conv kinds.
+- RS-005-039: searched, none found: cab, full side view, drawing, interior of a Transport for Wales unit
+- RS-005-039 (pictures): The interior picture shows the trial train of 2017, not the later passenger units, which have other seats.
+- RS-005-039 (pictures): Search depth: only the first results of one to three Wikimedia Commons searches were looked at. A view listed as not found may still exist; no museum, archive or maker site was searched for pictures or drawings.
+- RS-005-039 (pictures): Licence, author, date and caption were checked again on 2026-12-22 against Commons' own data feed.
