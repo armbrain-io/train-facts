@@ -35,3 +35,6 @@ The shared web-fetch allowance ran out at about 06:01 UTC, until 07:00 UTC, afte
 - https://digit.biblio.polito.it/4248/3/Cronaca_del_traforo_delle_Alpi_Cozie_e_memorie_di_Torino_e_Bardonecchia_OCR%20e%20diviso_PARTE_III.pdf : next part of the tunnel chronicle
 - https://www.gazzettaufficiale.it/eli/gu/1905/06/12/138/sg/pdf , .../1905/09/22/221/sg/pdf , .../1905/12/21/296/sg/pdf : 1905 issues found by a search for collisions
 - https://manoscrittisbhu.comune.udine.it/ : Udine library scans of Il Crociato, good for Friuli railway news
+
+## Source recheck, 2026-12-22
+6 of 6 records rechecked against reopened sources; details in batch-103-check.csv.

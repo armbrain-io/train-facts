@@ -24,3 +24,5 @@
 - no report from the time found: 158-019 (report printed 1910-07-20, event 1910-07)
 - no report from the time found: 158-020 (report printed 1899-04-22, event 1899-04)
 - no report from the time found: 158-021 (report printed 1901-07-13, event 1901-07)
+
+- Check pass 2026-12-22 15:50 UTC: 6 of 22 records rechecked against reopened pages. Not fully rechecked: 158-001, 158-002, 158-003, 158-004, 158-005, 158-009, 158-013, 158-014, 158-015, 158-016, 158-017, 158-018, 158-019, 158-020, 158-021, 158-022 (reasons in batch-158-check.csv).

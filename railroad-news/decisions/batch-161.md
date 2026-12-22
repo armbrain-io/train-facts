@@ -5,3 +5,5 @@
 - WebFetch hourly limit hit again about 06:01 UTC; next reset 07:00, after the deadline.
 - remote browser: only one window is given and another helper was actively using it (page changed between two looks), so it was not used, to avoid mixing up pages.
 - Fetch still limited at 06:09 UTC; browser window still in use. Stopped with 1 record; batch still open, no done marker.
+
+- Check pass 2026-12-22 15:50 UTC: 1 of 1 records rechecked against reopened pages.

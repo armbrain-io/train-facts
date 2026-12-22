@@ -31,3 +31,5 @@
 - Not used: "Refused the Money" (aadl.org/node/474010, Courier 25 April 1894), a $1,000 bill handed to a conductor "many years ago": no event date or railroad. The Futility Closet elephant page is about Malaya.
 - 169-028: no report from the time found: 169-028. Separate event from 16-009 (Owney taken in at Albany, 1888). The policeman's name is left out because the source corrected itself later.
 - 169-029: "Monday morning" in a dispatch of Tuesday 16 July 1895 is 15 July.
+
+- Check pass 2026-12-22 15:50 UTC: 29 of 29 records rechecked against reopened pages.

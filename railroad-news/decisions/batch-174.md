@@ -19,3 +19,5 @@
 - 174-019: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. Paper of Friday 23 June 1899 says 'on Sunday afternoon', read as the Sunday before, 18 June.
 - 174-020: Newspaper text read in a reprint on Colin Churcher's Ottawa railway history site; the original page was not viewed. Event about late October 1904 ('one day last week' in the Cobden Sun, reprinted 4 November); only the year kept.
 - Papers Past showed an Imperva security check in the browser at about 06:28 UTC on 2026-12-22; left untouched and stopped using the site. WebFetch was over its hourly limit all session; WebSearch mostly rate limited.
+
+- Check pass 2026-12-22 15:50 UTC: 19 of 20 records rechecked against reopened pages. Not fully rechecked: 174-009 (reasons in batch-174-check.csv).

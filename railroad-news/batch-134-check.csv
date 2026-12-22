@@ -1,0 +1,19 @@
+id,field,old value,new value,reason
+134-010,summary,"The opening section of the Ethiopian railway was officially inaugurated on 22 July 1900, running inland from Djibouti to Daoudawa. The acting governor and an envoy of Emperor Menelik are named in the report.","The opening section of the Ethiopian railway, 108 km long, was officially inaugurated on 22 July 1900, running inland from Djibouti to a place the paper prints as Daoneulé. The acting governor and an envoy of Emperor Menelik are named in the report.","page reopened: the paper prints Daoneule, not Daoudawa"
+134-010,facts row,,length of section,page reopened
+134-001,record,,checked,"page reopened: 11 December, 1,100 labourers, 100 miles of track, four-year estimate agree"
+134-002,record,,checked,"book page reopened: ostrich, Dr McCulloch, train backed up agree"
+134-003,record,,checked,"book page reopened: Ungan Singh, about three weeks after Patterson came agree"
+134-004,record,,checked,"book page reopened: rice sack, fourteen men, mattress, Pappadimitrini agree"
+134-005,record,,checked,"book and Spectator pages reopened: December 1898, three weeks, men on the rails, 28 Indian dead agree"
+134-007,record,,checked,"page reopened: 279, 83 and 220 miles, 3,000,000 pounds spent, new Bill agree"
+134-008,record,,checked,page reopened: Spoor's question and Amery's answer agree
+134-009,record,,checked,"page reopened: 13 January 1947, about 15,000, no union involved, port kept open agree"
+134-010,record,,checked,page reopened; name of the end point corrected
+134-011,record,,checked,"page reopened: track to the 310th km, 306 km in a December 1903 note agree"
+134-012,record,,partial,"page reopened in two parts, but the tool did not find the 27 May 1902 meeting; not confirmed"
+134-013,record,,partial,"page reopened in two parts, but the tool did not find the Harar reception; not confirmed"
+134-014,record,,checked,"page reopened: Whittley, Awash bridge, only railway, 28 October 1935 agree"
+134-015,record,,checked,page reopened: Nathan's question and Dr Shiels's pointer to 23 January agree
+134-005,duplicate,,same event as 90-019,not merged; keep one or merge
+134-006,record,,checked,"both pages reopened: 14,283 brought, 480 dead, 1,015 invalided, nearly 10 per cent in hospital agree"

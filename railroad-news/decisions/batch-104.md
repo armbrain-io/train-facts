@@ -22,3 +22,6 @@ The shared web-fetch allowance ran out at about 06:01 UTC, until 07:00 UTC, afte
 - https://www.gazzettaufficiale.it/eli/gu/1889/03/28/75/sg/pdf
 - https://www.filologiasarda.eu/files/documenti/pubblicazioni_pdf/cfscosta_ssca/06appendice.pdf
 The issue after 1883-10-29 was promised to hold a longer report of the Terni-Aquila festivities (104-001).
+
+## Source recheck, 2026-12-22
+2 of 2 records rechecked against reopened sources; details in batch-104-check.csv.

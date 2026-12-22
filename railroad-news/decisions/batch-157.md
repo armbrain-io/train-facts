@@ -18,3 +18,5 @@
 - 157-008: "not long ago" in June 1893, year only and not certain.
 - no report from the time found: 157-009 (report printed 1893-06-08, event 1893)
 - 157-009: quoted from a "recent issue" of a San Francisco paper; the trip was "last week" to that writer, so only the year is given.
+
+- Check pass 2026-12-22 15:50 UTC: 3 of 10 records rechecked against reopened pages. Not fully rechecked: 157-001, 157-002, 157-004, 157-007, 157-008, 157-009, 157-010 (reasons in batch-157-check.csv).

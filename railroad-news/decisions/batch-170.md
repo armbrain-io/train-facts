@@ -15,3 +15,5 @@
 - 170-014: "Wednesday" before Friday 25 July 1902 is 23 July.
 - 170-015: no report from the time found: 170-015. Only Wikipedia could be opened, and it carries a "needs more citations" notice; the Missouri county history page (washington.mogenweb.org) returned not found.
 - 170-016: page address is dated 16 January 2012 and the byline 17 January; "this morning" taken as Monday 16 January. Private names left out.
+
+- Check pass 2026-12-22 15:50 UTC: 16 of 16 records rechecked against reopened pages.

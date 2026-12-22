@@ -5,3 +5,20 @@ id,field,old value,new value,reason
 103-004,record,,partial,"offline check only, source not reopened: single source (digit.biblio.polito.it); no report from the time found; main fields match the fact rows; only a later chronicle; no death count (summary says so)."
 103-005,record,,partial,"offline check only, source not reopened: 1 of 6 fact rows have no quote; single source (varesenews.it); no report from the time found; main fields match the fact rows; how_it_ended row has no quote; mayor's name not in its quote ('preconizzo' only); 'five years after' in summary has no fact row; source is a 2024 news site."
 103-006,record,,partial,"offline check only, source not reopened: single source (gazzettaufficiale.it); main fields match the fact rows; date worked out from 'Stamane' in a telegram printed 27 Oct; the telegram's own date is not quoted."
+103-001,people_named,Biagioni (driver of the military train); Antonio Marin (fireman); Bisoffi (conductor),Biagioni (driver of the military train); Antonio Marin (fireman); Carlo Bisoffi (conductor),first name on the page
+103-001,record,,checked,"machine text reopened, scan not viewed; Il Crociato of Friday 28 August 1903: headline, 14 dead, 30 hurt, driver, fireman, Bisoffi's arrest, goods train, 14th cavalry, Macerata, 3:30 p.m. match; the hour of the crash is not given"
+103-002,facts.event_date.exact_quote,domani si festeggia l’apertura,di cui domani si festeggia l'apertura,quote for this field read on the reopened page
+103-002,reports.103-R002.headline_as_printed,,Il nuovo tronco Vernante – Limone.,headline read on the reopened page
+103-002,reports.103-R003.headline_as_printed,,LA INAUGURAZIONE DEL TRONCO VERNANTE - LIMONE,headline read on the reopened page
+103-002,record,,checked,"town website transcription reopened: 31 May 1891, 274 guests, 115 from Turin, 1,502.25 m, compass, all five names and roles match"
+103-003,facts.how_it_ended.exact_quote,Domenica 17 settembre 1871.,pranzo di inaugurazione,quote for this field read on the reopened page
+103-003,facts.guests,,about 400,added from an opened page
+103-003,facts.time_through_tunnel,,22 minutes outbound,added from an opened page
+103-003,record,,checked,"machine text reopened, scan not viewed; 17 September 1871, about 400 guests, twenty carriages, 10:30, 22 minutes, 24 degrees, gendarmes, banquet and speakers match"
+103-004,record,,checked,"machine text reopened, scan not viewed; 6 November 1865, 13,000 kg, greatest slaughter match; the chronicle gives neither the exact spot nor a death count for this explosion in the part read"
+103-005,summary,"The Milan to Saronno railway opened, five years after the first plans and the concession. At the ceremony Mayor Giulio Bellinzaghi foretold that Saronno would become a great railway junction.","The Milan to Saronno railway opened, five years after the first plans and the concession. At the ceremony the mayor of Milan, Giulio Bellinzaghi, foretold that the line would be the first stretch of the way to the Gotthard railway.",the page's own words for the prophecy; he was mayor of Milan
+103-005,people_named,Giulio Bellinzaghi (mayor),Giulio Bellinzaghi (mayor of Milan),page names the city
+103-005,facts.people_named.exact_quote,preconizzò,preconizzò che la Milano Saronno sarebbe stata il primo tronco della linea di accesso alla ferrovia del Gottardo.,quote for this field read on the reopened page
+103-005,writing-notes.what_was_known_that_day,Saronno now has trains to Milan and a mayor promising a great junction.,"Saronno now has trains to Milan, and the mayor of Milan speaks of a way to the Gotthard.",brought into line with the page
+103-005,record,,checked,"news article reopened: date, company, Bellinzaghi, 1883 name change, five years match; prophecy reworded (it did not come true, the article says)"
+103-006,record,,checked,"machine text reopened, scan not viewed; Genoa telegram of 26 October 1883, visit to the Giovi relief line, reception, promise match; page number could not be confirmed"

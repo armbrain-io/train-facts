@@ -16,3 +16,5 @@
 - no report from the time found: 168-011
 - no report from the time found: 168-012
 - 168-011, 168-012: Gandhi's chapter gives no date; the year comes from Wikipedia. Coordinates are Wikipedia's 29°36'35"S 30°22'5"E in decimals.
+
+- Check pass 2026-12-22 15:50 UTC: 11 of 11 records rechecked against reopened pages.

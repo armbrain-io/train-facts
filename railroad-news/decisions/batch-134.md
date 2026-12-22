@@ -33,3 +33,6 @@
 - 134-014: month taken from the print date (28 October 1935); the magazine gives no day. headline as shown in the archive link; bridge and river come from the article as read.
 - no report from the time found: 134-015
 - 134-015: event date is the date of the question; the refusal itself was earlier and is undated there. The refusal and sentences are as the question put them; the 23 January reply was not opened.
+
+## Check, 2026-12-22 15:48Z
+13 of 15 records compared with reopened pages. 012 and 013 are open: the tool did not find those two items in the long clippings file. 005 repeats 90-019 (not merged).

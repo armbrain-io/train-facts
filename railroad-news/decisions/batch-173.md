@@ -20,3 +20,5 @@
 - 173-019: paper of Tuesday 15 July 1919 says 'Saturday night', so event 1919-07-12; inquest 'yesterday' = Monday.
 - 173-020: cable dated Adelaide, August 8, 1911 does not state the day; month only.
 - Papers Past showed an Imperva security check in the browser at about 06:28 UTC on 2026-12-22; left untouched and stopped using the site. WebFetch was over its hourly limit all session; WebSearch mostly rate limited.
+
+- Check pass 2026-12-22 15:50 UTC: 0 of 20 records rechecked against reopened pages. Not fully rechecked: 173-001, 173-002, 173-003, 173-004, 173-005, 173-006, 173-007, 173-008, 173-009, 173-010, 173-011, 173-012, 173-013, 173-014, 173-015, 173-016, 173-017, 173-018, 173-019, 173-020 (reasons in batch-173-check.csv).

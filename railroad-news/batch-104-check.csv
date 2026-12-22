@@ -1,3 +1,6 @@
 id,field,old value,new value,reason
 104-001,record,,partial,"offline check only, source not reopened: ""ieri"" in the 29 Oct 1883 gazette agrees with 28 Oct; fifteen carriages (quindici vetture), 6 p.m., Royal March and Rieti match; Count Bastogi is not in the quoted words (people_named quote is the telegram text only); quotes are machine text with errors kept"
 104-002,record,,partial,"offline check only, source not reopened: ""ieri"" in the 5 May 1900 gazette agrees with 4 May; the recognition card is not in the quoted words"
+104-001,facts.people_named.exact_quote,ora mentre giungendo in Aquila compie l'opera promessa,"il presidente della Società delle ferrovie meridionali, conte Bastogi,",quote for this field read on the reopened page
+104-001,record,,checked,"machine text reopened, scan not viewed; telegrams of 28 October 1883: fifteen carriages, Terni 10:30, Rieti 2:10, Aquila 6 p.m., Bastogi's telegram to the King match"
+104-002,record,,checked,"machine text reopened, scan not viewed; meeting of 4 May 1900, same reduction for teachers and families, recognition card, summer holidays match"

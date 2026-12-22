@@ -12,3 +12,5 @@
 164-016: year 1948 from the page context ("Everything changed in 1948 ... that fall").
 164-017: published transcript of the remarks, not a newspaper: no report from the time found: 164-017.
 Sites that refused: same list as decisions-163.md.
+
+- Check pass 2026-12-22 15:50 UTC: 8 of 20 records rechecked against reopened pages. Not fully rechecked: 164-002, 164-003, 164-004, 164-005, 164-006, 164-007, 164-008, 164-009, 164-010, 164-011, 164-012, 164-013 (reasons in batch-164-check.csv).

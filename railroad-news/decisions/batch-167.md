@@ -15,3 +15,5 @@
 - no report from the time found: 167-012
 - 167-009: Gandhi gives 7 and 8 April but not a clear day for Palwal, so April only; 1919 worked out from "Sunday, the 13th of April".
 - 167-010, 011, 012: the 1912 book gives no year; 1911 worked out from "Saturday, 16th December". Books say George V and Mary only by title; names added from the title (King-Emperor in December 1911).
+
+- Check pass 2026-12-22 15:50 UTC: 8 of 11 records rechecked against reopened pages. Not fully rechecked: 167-010, 167-011, 167-012 (reasons in batch-167-check.csv).
