@@ -1,0 +1,7 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+120-S01,120-008,translation,medium,summary,"The Japanese says nine of the culprits were caught, so others got away; the summary makes it nine in all.","""犯人中九名は現場で公安隊のため逮捕された"" (nine of the culprits were arrested on the spot); summary: ""police found nine men about to wreck the track""","Write ""caught nine of the men""."
+120-S02,120-007;120-009,dates,low,summary,The two records on the same mutiny disagree about the hour.,"120-007: ""mutinied at dawn""; 120-009 notes: ""shooting broke out in Manzhouli at 11 in the morning of the 27th""",Say that accounts differ.
+120-S03,120-002;120-004;120-010;120-012,dates,low,event_date,The date is that of printing; only the log says so.,event_date equals first_reported in all four,"Add ""reported on"" to the summaries."
+120-S04,120-006,quote support,low,event_date,2 January is not in any quote.,"Log: dispatch of 4 January, ""the night of the 2nd""",Quote it.
+120-S05,120-001,quote support,low,summary,"The ""death-defying squad"" is in quotation marks but has no fact row, and the 1,870 dismissals found are left out.","Fact: 540 Japanese and 1,330 Chinese dismissed; summary mentions neither",Add the quote and the figures.
+120-S06,120-011;120-014,content,low,first_reported,The newspaper is not known.,"""newspaper name not shown in the archive data file""",Read the name from the archive item page.

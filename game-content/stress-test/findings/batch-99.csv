@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+99-S01,99-001,dates,low,event_date,The day can be worked out but is only in the log.,"""Fasnachtsdienstag"" 1868: Easter was 12 April, so Shrove Tuesday was 25 February",Give 1868-02-25 with a note that it is worked out.
+99-S02,99-001,translation,low,summary,"The quote says the engine broke free, not that it got across safely.","""Die Maschine riss sich los"" (the engine tore free); summary: ""the engine got across""","Write ""the engine tore loose""."

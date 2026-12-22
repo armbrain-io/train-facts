@@ -1,0 +1,5 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+125-S01,125-010,dates,medium,event_date,The date looks wrong for this station.,"""It was built in 1878, cost £140,265"" (1936 magazine). From general knowledge, not checked: the present Central Station in Montevideo was finished in 1897.",Look for a second source before using it.
+125-S02,125-002;125-003;86-012,duplicates,low,id,Three records in two batches cover the opening of one short line; both batches have the arrival at Luque.,125-003 and 86-012 both give 25 December 1861 at Luque,Link them.
+125-S03,125-004,quote support,low,summary,The President's birthday and the officers as hosts are not in the quotes.,"Quote: ""a ball that took place in the main hall of the station""",Add the quote.
+125-S04,125-005,quote support,low,summary,The quote dates an opening; the summary says work began.,"""April 25, 1867, with the opening of a branch between Paso del Molino and Cerro""",Say that the source is unclear.

@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+167-S01,167-005,sums,medium,injured,"The count is not in the quote, and the batch's own notes name a third wounded man.","injured 2 beside ""REVENGE THE CAUSE. Assassin of Prine* Ito Boast*""; notes: ""his secretary was also hurt""; log: ""the count may be 3""",Check the page and name the wounded.
+167-S02,167-002,sums,medium,killed,Two men died but killed is blank.,"""the death of General Wu Chun-sheng""; summary: the marshal ""is believed to have died that day""","Put ""at least 2""."
+167-S03,167-004,quote support,low,demand,A fact row has a quote but no value.,"field ""demand"", value blank",Fill in: the Viceroy and others should travel third class.

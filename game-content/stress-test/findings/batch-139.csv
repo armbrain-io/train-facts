@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+139-S01,139-004,quote support,medium,killed,The quote has lost the number it should prove.,"killed 11; quote ""deaths are : recorded""","Quote ""Eleven ... deaths are recorded"" as in the log."

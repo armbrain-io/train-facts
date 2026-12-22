@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+168-S01,168-001;88-004,duplicates,medium,id,The same armoured train ambush is recorded twice.,"Both 1899-11-15, Churchill, Natal; 88 leaves his fate open, 168 has his surrender","Merge, or link as first report and later account."
+168-S02,168-003,dates,medium,event_date,"The source's date is impossible, and only the log says so.","Quote: the train ran ""on June 6, 1891""; log: that ""is the day Macdonald died; the train must have run some days later""",Say so in the summary and find the day.
+168-S03,168-002,quote support,low,ride,A fact row has a quote but no value.,"field ""ride"", value blank",Fill in the value.

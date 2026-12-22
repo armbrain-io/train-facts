@@ -1,0 +1,6 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+97-S01,97-001,translation,medium,summary,The German says what the engine can do; the summary says it did it on a trial.,"""kann die Lokomotive die Distanz ... in etwa 15 Minuten zurücklegen"" = can cover; summary: ""a locomotive on trial covered in about 15 minutes""","Write ""could cover""."
+97-S02,97-001,quote support,low,event_date; people_named,"The date 25 June and the reporter Lauer have no quote, and the railway's name is backed by a sentence that does not name it.","Date quote: ""den Bau der Eisenbahn vom April 1838 bis März 1840 betreffend""",Copy the date line and the name.
+97-S03,97-002,dates,low,event_date,"The date is that of printing, not of the event; the record does not say so.","Log: ""The rules carry no date of their own""","Say ""published on""."
+97-S04,97-003,translation,low,people_named,Dietz is called a railway engineer; the German is a lower works post.,"""Bauconducteur zweiter Classe"" is translated as ""second-class building conductor""","Use ""second-class works supervisor""."
+97-S05,97-005,quote support,low,first_reported,"The date rests on a chain of reasoning, not on the quote.","""schon am vorhergehenden Tage"" = the day before; log: worked out from an issue of 27 December that was not opened",Mark as worked out.

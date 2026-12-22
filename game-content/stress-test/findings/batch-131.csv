@@ -1,0 +1,7 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+131-S01,131-002,content,medium,summary,The bridge builders are taken for the railway's own men.,"""Les agents de la Compagnie Fives Lille ont lancé ... le pont""; summary ""Company men launched the metal bridge"", railroad Ouest-Algérien","Write ""Men of the Fives-Lille company""."
+131-S02,131-007,dates,medium,summary,Permission to open is recorded as an opening.,"""a autorisé la Compagnie ... à livrer à l'exploitation, le 12 août""; event_type opening; log: ""not an eyewitness account""",Say that the opening was authorised for that day.
+131-S03,131-007;131-004,quote support,low,place,The place quotes speak of other times or sections.,"131-007 uses ""la section Aïn-Fezza–Tlemcen""; 131-004 uses a line on track laying begun the year before",Use the right sentences.
+131-S04,131-011,content,low,people_named,M. Franck has no role; the lawsuit's place is given as Algeria though the company was run from Paris.,"Log: ""The company was run from Paris""; Franck is the speaker",Add the role and correct the place.
+131-S05,131-003;131-008;131-009,quote support,low,event_date,The quotes beside the dates contain no date for the event.,"131-003 uses ""Les fièvres paludéennes ont sévi ... pendant tout l'été""",Mark the month as the month of printing.
+131-S06,131-017,quote support,low,summary,That parliament had put off the company's business is not in the quote.,"""a motivé la démission collective du conseil d'administration""",Quote the start of the sentence.

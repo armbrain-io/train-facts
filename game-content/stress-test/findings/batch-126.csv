@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+126-S01,126-001;86-005,duplicates,medium,id,Both records cover the railway reaching Quito in June 1908.,"126-001: 1908-06-25; 86-005: 1908-06, celebrations from 24 June",Link or merge.
+126-S02,126-002,quote support,low,country,The quote for 1925 comes from a telegram of 1908.,"""May this great achievement enhance the prosperity of Ecuador.""",Use the 1925 text.

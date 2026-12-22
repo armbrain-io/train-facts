@@ -1,0 +1,6 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+110-S01,110-001;86-002,duplicates,medium,id,The same opening is recorded twice.,"Both 1863-09-14, trains from Santiago and Valparaiso meeting at Llay-Llay (spelled Llai-Llai in 86)","Merge; 86 has the quotes, 110 has the detail on Meiggs."
+110-S02,110-001;110-003;110-006,quote support,medium,event_date,"These dates have no quote at all, and 110-001 has none for any field.","110-006: 1858-11-24 and Courcelle-Seneuil, quote blank; log: ""recheck""",Copy the sentences.
+110-S03,110-002,quote support,medium,event_date,The date is backed by the Latin motto.,"1852 beside ""PERSEVERANTIA OMNIA VINCIT""",Copy the sentence with the year.
+110-S04,110-004,dates,medium,event_date,The year is a reading of the context that only the log admits.,"""el 16 de setiembre de ese año"" (of that year); log: 1855 ""is the fetch tool's reading of the context. Recheck.""",Quote the sentence that names the year.
+110-S05,110-003,content,low,event_type,A change of route is filed as a scandal.,"""The company gave up its half-built route by Concon""",Use business.

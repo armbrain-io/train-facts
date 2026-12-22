@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+175-S01,175-001,dates,medium,first_reported,The date is a guess; the source says only that the story came out soon after.,"""about 1874-05-30""; quote ""published soon thereafter in the Hawk Eye""",Leave the day out.
+175-S02,175-001,dates,low,event_date,"Sources disagree on the time of day, but only the log says so.","Fact: ""at about 11 a.m.""; log: the article says ""Friday afternoon""",Add both as facts.

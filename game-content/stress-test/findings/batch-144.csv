@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+144-S01,144-004,dates,medium,event_date,"The day is almost surely Old Style, but is stored like a modern date.","19 May 1891; summary: ""without saying which calendar"". From general knowledge, not checked: the date is Old Style; it is 31 May 1891 in the modern calendar.",Store 1891-05-31 and note 19 May Old Style.
+144-S02,144-001;144-002;144-003;144-004;144-005;144-006,content,medium,country; first_reported,"These are encyclopedia lines, not dated news: one source (Wikipedia), no country and no report.","Log: ""Every record rests on Wikipedia alone""; country blank on all six",Hold back until a report of the time is found; fill Russian Empire.

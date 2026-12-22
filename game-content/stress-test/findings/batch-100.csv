@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+100-S01,100-004,sums,medium,killed,killed is 0 in a record that ends with a child's death.,"killed=0; how_it_ended ""The child was killed by a lime wagon a few days later""; quote ""erlag bald den erlittenen Verletzungen"" (soon died of its injuries)","Leave killed blank or explain it, and mark the record sensitive."
+100-S02,100-001;100-002;100-003;100-004,dates,low,event_date,The year is only the year of a reprint in Nebraska; the summaries do not say that the day is unknown.,"Fact note: ""year taken from the print date""","Add ""reported in April 1892"", and so on."

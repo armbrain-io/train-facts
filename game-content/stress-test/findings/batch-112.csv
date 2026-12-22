@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+112-S01,112-001;112-002,content,low,event_type,A hijacked train with seven bridges destroyed is filed under daily life.,"""Dinamitaron un puente y quemaron seis""","Use scandal, as batch 120 does for its mutiny."
+112-S02,112-002,quote support,low,summary; railroad,"The refused escort has no fact row, and the railway quote does not name the railway.","""no se le causen destrozos á su ferrocarril"" (his railway)",Add quotes.

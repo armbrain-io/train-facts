@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+111-S01,111-001;87-005,duplicates,medium,id,"The same disaster is recorded twice, with different figures.","Both 1926-03-14, Virilla bridge. Killed 298 against 385; injured about 90 against 93; compensation 20 to 16,000 against 2 to 20,000 colones",Merge and keep every count with its source.
+111-S02,111-001,content,low,people_named,"Sources disagree on who drove, but only the log says so.","Record: Calvo driver, Facio conductor; log: the other paper ""calls Facio the driver""",Add both as facts.
+111-S03,111-001,quote support,low,killed; money,"The recount of 385, the ""more than 300"" and the compensation range have no quote.",385 row: exact_quote blank,Add quotes.

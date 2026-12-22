@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+130-S01,130-001,dates,medium,first_reported,The record gives a day before the only report was printed.,"first_reported 1902-08-01; report row: Colonist, print_date 1902-08-02. 1 August is the cable date","Set 1902-08-02, Colonist (Nelson)."
+130-S02,130-004,quote support,low,event_date,15 August is not in any quote.,"Log: the paper of Friday 17 August says ""Wednesday""",Quote it.

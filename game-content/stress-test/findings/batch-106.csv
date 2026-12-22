@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+106-S01,106-001,translation,low,english_translation,"The column holds the word ""Same"" instead of text.","""Same (only the English translation is online)""",Leave it blank; the note belongs in the log.

@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+148-S01,148-001,sums,low,injured,"People were hurt but injured is blank, with the reason only in the log.","Log: ""only 'two at all seriously'""","Put ""several; two seriously""."

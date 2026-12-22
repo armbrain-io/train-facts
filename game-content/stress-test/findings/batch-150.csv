@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+150-S01,150-003,sums,low,injured,Hundreds of injured are left out of the record.,"""Most reports show 13 dead and hundreds injured""","Put ""hundreds""."
+150-S02,150-001;150-002;150-003;150-004;120-003,content,low,country,Taiwan is written two ways.,"""Taiwan"" here, even for 1918; ""Taiwan (then under Japanese rule)"" in batch 120",Choose one form.

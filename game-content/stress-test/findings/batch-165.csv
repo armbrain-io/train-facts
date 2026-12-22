@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+165-S01,165-004,content,high,summary; what_was_known_that_day,The summary and the notes contradict each other about what the Queen opened.,"Summary: ""opened the High Level station at Newcastle and the Royal Border Bridge""; notes: ""Two great bridges had been opened by the Queen in a day"". From general knowledge, not checked: she opened Newcastle Central Station that day; the High Level Bridge had opened in 1849.","Correct the notes to one station and one bridge, and check the station's name."
+165-S02,165-011,sums,low,killed,A fatal wreck is told without saying that anyone died.,"killed blank; summary ""tended the injured"". From general knowledge, not checked: ten people died.",Add the toll from a source.
+165-S03,165-011,quote support,low,country,The quotes do not support the values.,"Country beside ""the 2:38 tidal train""; Ellen Ternan is named only in the notes",Use other sentences.

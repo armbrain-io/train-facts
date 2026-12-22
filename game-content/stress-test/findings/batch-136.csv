@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+136-S01,136-011;88-007,duplicates,medium,id,"The same disaster is recorded twice, with different counts.","Both 1911-04-22, Blaauwkrantz bridge. Killed 28 against 29; injured 22 against 23",Merge and keep both counts.
+136-S02,136-002,sums,medium,killed,"At least one man drowned, and up to about twenty more may have, but killed is blank and the summary leads with one.","""a white porter being the one drowned""; ""three white men and about twenty natives"" on the raft; searchers found no one else","Put ""at least 1"" and say that the fate of the African workers was not recorded."
+136-S03,136-011,dates,low,first_reported,"A memorial edition nine days later, never opened, is given as the first report.","""Memorial Edition ... dated 1 May 1911""; log: ""was not opened""",Clear the field.
