@@ -24,3 +24,13 @@
 - Missing: fuel, water, rail and tie prices; bread and other food prices; dated everyday prices; fares between named towns; conductors', trackmen's and station pay; cotton, tobacco and ore tonnage; seasonal figures and shocks; start and end points for shipments.
 
 `tools/build.py` must not be rerun for this batch once it has been checked.
+
+## Second check
+
+- Every source page was reopened. No amount, year or name needed correcting and no record was removed; the changes are in batch-006-check.csv.
+- Equipment upkeep: 138,838 (1885) and 297,198 (1888) are the only readings that fit the printed totals 1,649,291 and 3,001,927.
+- 1887 passengers: the through figure can be read 23,354, which with 535,597 gives the printed 558,951. There is then no gap of 3.
+- 1887 freight tons were left empty, but the company table shows 1,829,516 local plus 379,172 through, which equals its total of 2,208,688. It could be added.
+- Rock Island coal: the article's text prints 1,117,774 and the table appears to print 1,111,774. The grand total includes unlisted items, so it cannot settle it.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
