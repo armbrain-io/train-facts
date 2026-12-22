@@ -37,3 +37,8 @@
 - 01-039 date: item under Friday, June 4, 1858; bids to be opened "Monday the 14th inst.".
 - 01-040: text read from a worn page with broken letters; the sum is spelled out as three hundred and sixty-two thousand dollars. Names of the secretaries partly worn, confidence medium.
 - 01-012: sources disagree on the price Houston got for the Tap: $130,000 in stock (Telegraph, 4 June 1858) and $125,000 (Telegraph, 1 June 1859). Both kept as facts.
+- - CORRECTION 01-028: the issue is dated Wednesday, February 8, 1860 (portal title and masthead), not 7 February as worked out earlier. Print date and first_reported changed to 1860-02-08.
+- - 01-029 and 01-030: print date 21 February 1860 was worked out from the weekly sequence and NOT read on the masthead; it may be off by a day, as 01-028 was. The browser locked before it could be read. Needs checking.
+- - No second newspaper was found for any record, and no independent check of the batch was done. 01-009, 01-010, 01-015 and 01-016 rest wholly or partly on a company history printed 1 June 1859.
+- - WebFetch ran out of its shared hourly budget about 05:05 UTC and WebSearch kept returning rate limits. Pictures were NOT searched for (this is not 'searched, none found').
+- - Browser: stopped at 05:56 UTC when it reported it was locked; the window was left open.
