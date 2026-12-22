@@ -1,0 +1,6 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-033-001,Italy,Strade Ferrate Meridionali (Tyrrhenian line),1865,fuel,"fuel, oil and other supplies for engines and sheds, year total",212561.18,lire,year,"Total spent in 1865 on the whole line, not a unit price."
+COST-033-002,Italy,Strade Ferrate Meridionali (Tyrrhenian line),1865,repairs,"repairs to locomotives and tenders, year total",93386.54,lire,year,"Total spent in 1865 on the whole line, not a unit price."
+COST-033-003,Italy,Strade Ferrate Meridionali (Tyrrhenian line),1865,repairs,"repairs to carriages and wagons, year total",125807.87,lire,year,"Total spent in 1865 on the whole line, not a unit price."
+COST-033-004,Italy,Rete del Mediterraneo,1895,fuel,"locomotive fuel, year total",11884024.78,Italian lire,year,"Total spent on locomotive fuel in 1895 for 434,614,194 kg, nearly all coal. Not a unit price."
+COST-033-005,Italy,Rete Adriatica,1895,fuel,"locomotive fuel, year total",8005821.10,Italian lire,year,"Total spent on locomotive fuel in 1895 for 324,698,055 kg, nearly all coal. Not a unit price."
