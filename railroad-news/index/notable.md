@@ -1,6 +1,6 @@
 # What keeps coming up
 
-Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked checked). Counts show what has been collected so far, not how important something was in history.
+Built Dec 22, 2026 12:22 AM CST from 1361 news records (0 in batches marked checked). Counts show what has been collected so far, not how important something was in history.
 
 ## People
 
@@ -13,6 +13,7 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Leland Stanford | 5 | struck the final spikes with Durant; Governor of California aboard the first excursion train | unchecked |
 | William Dargan | 5 | Named in the record of the opening; role not stated; Railway builder who declined the title of baronet | unchecked |
 | Ardoin | 4 | named in the record of the opening; role not stated; named in the record of the trial; role not stated | unchecked |
+| Charles Crocker | 4 | waited, then had his men lay ten miles in a day; his firm reportedly bought land for a valley railroad | unchecked |
 | Charles Dickens | 4 | wrote a leading article about the dispute two weeks later; took his first American railroad ride and described it | unchecked |
 | Ducluzeau | 4 | chief engineer named in the record; chief engineer named in the record of the trials | unchecked |
 | Henderson Bromley | 4 | Named in four records of Burrow gang train robberies in Texas, 1886-1887 | unchecked |
@@ -20,14 +21,13 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Karl von Ghega | 4 | Engineer who drove the locomotive Graetz into the city; Named in the record of the work; role not stated | unchecked |
 | Rube Burrow | 4 | Named as leader in four Texas train robberies, 1886-1887, two at the same Benbrook spot | unchecked |
 | Rudolf Müller | 4 | Deputy who spoke for the railwaymen at the congress; Speaker at the Floridsdorf anniversary meeting | unchecked |
-| Sam Bass | 4 | Named as leader, or his gang, in four Texas train robberies around Dallas in spring 1878 | unchecked |
 
 ## Companies and groups
 
 | Name | Records | Why it comes up | Status |
 |---|---|---|---|
+| Central Pacific Railroad | 26 | laid ten miles and 56 feet in one day; line named in the record | unchecked |
 | New South Wales Government Railways | 26 | Openings, wrecks and a strike, 1883-1948 | unchecked |
-| Central Pacific Railroad | 25 | line named in the record; joined its line with the Union Pacific | unchecked |
 | Kaiser Ferdinands-Nordbahn | 19 | Steam railway the privilege was granted for; Began work on its first section | unchecked |
 | Southern Pacific Railroad | 18 | Most frequent company: Texas building, El Paso arrival, mergers and train holdups | unchecked |
 | Houston and Texas Central Railway | 17 | Early Texas trunk line: openings, wrecks, a stock scandal and Bass gang robberies | unchecked |
@@ -37,40 +37,40 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Great Western Railway | 14 | line named in the walkout; employer of the driver Simpson | unchecked |
 | Compagnie de l'Ouest-Algérien | 12 | railway of the line inland to Sidi-bel-Abbès; its men launched the bridge | unchecked |
 | Great Indian Peninsula Railway | 11 | Early Indian openings and trial runs from Bombay, 1850-1869 | unchecked |
+| Palestine Railways | 11 | refused Saturday rest for Jewish workers; reported to be starting electrification | unchecked |
 | Buffalo Bayou, Brazos and Colorado Railroad | 10 | The Harrisburg road: the first Texas locomotive and its rivals | unchecked |
+| Canadian Pacific Railway | 10 | ran the train she rode; draped every engine in black | unchecked |
+| London and North Western Railway | 10 | its enginemen met over backing a strike; West Coast company in the winning side | unchecked |
 | Medina del Campo-Zamora and Orense-Vigo Railway | 10 | Built the Vigo to Redondela track; Its locomotive first crossed the viaduct | unchecked |
+| North British Railway | 10 | its men gave way on 29 January 1891; its strikers gave in after more than a month | unchecked |
+| Trinidad Government Railway | 10 | its passenger and goods trains met on single track; railway of the Tabaquite tunnel | unchecked |
+| Union Pacific Railroad | 10 | withdrew its recent wage cut; boasted its best track-laying day could not be matched | unchecked |
 | Algerian railways | 9 | its mixed train left the rails in heavy rain; its Algiers-Oran express was wrecked | unchecked |
-| Canadian Pacific Railway | 9 | ran the train she rode; draped every engine in black | unchecked |
-| East Indian Railway | 9 | ran the opening special; opened its experimental line to Raniganj | unchecked |
-| Galveston, Houston and Henderson Railroad | 9 | Galveston's link: the island bridge, early runs and accidents | unchecked |
-| Great Southern and Western Railway | 9 | its Kingsbridge goods department walked out; line named in the record | unchecked |
-| Phu-Lang-Thuong to Lang-Son railway | 9 | opened its first section to Kep; line whose sub-contractor was carried off | unchecked |
-| Union Pacific Railroad | 9 | withdrew its recent wage cut; line named in the record | unchecked |
 
 ## Places
 
 | Name | Records | Why it comes up | Status |
 |---|---|---|---|
 | Houston, Texas | 36 | 36 records, 1836-1941: money, speed or race | unchecked |
-| Vienna, Austria | 30 | 30 records, 1836-2023: politics or law, money | unchecked |
+| Vienna, Austria | 32 | 32 records, 1836-2023: politics or law, money | unchecked |
+| London, England | 22 | 22 records, 1840-1950: politics or law, speed or race | unchecked |
+| Chicago, Illinois | 16 | 16 records, 1848-1926: ceremony or fame, oddity or humor | unchecked |
 | Dallas, Texas | 16 | 16 records, 1872-1941: opening, new technology | unchecked |
+| San Francisco, California | 16 | 16 records, 1860-1959: ceremony or fame, politics or law | unchecked |
 | Dublin, Ireland | 14 | 14 records, 1834-1920: opening, politics or law | unchecked |
-| San Francisco, California | 14 | 14 records, 1860-1959: ceremony or fame, opening | unchecked |
-| Chicago, Illinois | 13 | 13 records, 1848-1905: ceremony or fame, oddity or humor | unchecked |
+| Edinburgh, Scotland | 13 | 13 records, 1849-1895: ceremony or fame, speed or race | unchecked |
 | Galveston, Texas | 13 | 13 records, 1852-1936: new technology, opening | unchecked |
 | Sydney, New South Wales | 13 | 13 records, 1855-2024: opening, ceremony or fame | unchecked |
 | El Paso, Texas | 12 | 12 records, 1858-1912: opening, rivalry | unchecked |
 | Richmond, Virginia | 12 | 12 records, 1861-1864: wreck, war | unchecked |
+| Shanghai, China | 12 | 12 records, 1863-1923: politics or law, money | unchecked |
 | Sacramento, California | 11 | 11 records, 1855-1869: opening, ceremony or fame | unchecked |
-| Shanghai, China | 11 | 11 records, 1863-1923: politics or law, money | unchecked |
 | San Antonio, Texas | 10 | 10 records, 1877-1912: opening, money | unchecked |
 | Bombay, India | 9 | 9 records, 1851-1917: opening, ceremony or fame | unchecked |
 | Fort Worth, Texas | 9 | 9 records, 1876-1936: opening, town growth | unchecked |
 | Grahamstown, South Africa | 9 | 9 records, 1879-1928: opening, money | unchecked |
-| Algiers, Algeria | 8 | 8 records, 1912-1942: new technology, speed or race | unchecked |
-| Calcutta, India | 8 | 8 records, -1870: opening, politics or law | unchecked |
-| Edinburgh, Scotland | 8 | 8 records, 1849-1895: ceremony or fame, speed or race | unchecked |
-| London, Britain | 8 | 8 records, 1846-1863: money, new technology | unchecked |
+| Paris, France | 9 | 9 records, 1842-2023: politics or law, money | unchecked |
+| Saint-Louis, Senegal | 9 | 9 records, 1881-1908: money, weather or disaster | unchecked |
 
 ## Storylines (several records, one bigger story)
 
@@ -81,6 +81,7 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Orense-Vigo railway | 10 | 107-005 107-006 107-007 107-008 107-009 107-010 107-011 107-012 107-013 107-016 | unchecked |
 | Building of the Kaiser Ferdinands-Nordbahn | 9 | 50-003 50-004 50-005 50-006 50-007 50-008 50-009 50-010 50-011 | unchecked |
 | Dublin and Kingstown Railway | 9 | 37-002 37-003 37-004 37-005 37-006 37-007 37-008 37-009 37-010 | unchecked |
+| Scottish railway strike of 1890-91 | 9 | 153-003 153-004 153-005 153-023 153-024 153-025 153-026 153-027 153-028 | unchecked |
 | Woosung railway | 9 | 54-002 54-003 54-004 54-005 54-006 54-007 54-008 54-009 54-010 | unchecked |
 | Confederate railroad wrecks | 8 | 10-001 10-002 10-003 10-006 10-007 10-008 10-009 10-012 | unchecked |
 | Tsarskoye Selo Railway | 8 | 145-001 145-002 145-003 145-004 145-005 145-006 145-007 145-008 | unchecked |
@@ -89,12 +90,15 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Railroads in the Civil War | 7 | 14-006 14-007 14-008 14-009 14-010 14-012 14-013 | unchecked |
 | Railway to Tlemcen | 7 | 131-003 131-004 131-005 131-006 131-007 131-008 131-009 | unchecked |
 | Reno gang | 7 | 23-006 23-007 23-008 23-009 23-010 23-011 23-012 | unchecked |
+| Barbados Railway | 6 | 128-011 128-012 128-013 128-014 128-015 128-016 | unchecked |
 | Building of the Semmering Railway | 6 | 50-017 50-018 50-019 50-021 50-022 50-023 | unchecked |
 | Chinese workers on the Central Pacific | 6 | 27-033 27-035 27-040 27-055 27-058 27-059 | unchecked |
+| Dakar-Saint-Louis railway | 6 | 133-001 133-002 133-003 133-004 133-005 133-007 | unchecked |
 | Santiago-Valparaiso railway | 6 | 110-001 110-002 110-003 110-004 110-005 110-006 | unchecked |
 | Singapore railway | 6 | 74-003 74-004 74-005 74-006 74-009 74-016 | unchecked |
 | Texas railroads in the Civil War | 6 | 02-009 02-011 02-013 02-014 02-015 02-017 | unchecked |
 | Algerian rail cars and diesels | 5 | 96-003 96-004 96-005 96-006 96-008 | unchecked |
+| Attacks on the Palestine railways, 1945-48 | 5 | 137-010 137-011 137-012 137-013 137-014 | unchecked |
 | Burma-Siam Railway | 5 | 75-001 75-002 75-003 75-004 75-005 | unchecked |
 | Dalkey Atmospheric Railway | 5 | 37-011 37-012 37-013 37-014 37-015 | unchecked |
 | Lang-Son railway | 5 | 96-011 96-015 96-016 96-018 96-019 | unchecked |
@@ -110,6 +114,7 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Ffestiniog Railway | 4 | 33-009 33-027 33-032 33-040 | unchecked |
 | Galveston road and island bridge | 4 | 01-006 01-011 01-028 01-037 | unchecked |
 | Houston Tap road | 4 | 01-007 01-008 01-012 01-035 | unchecked |
+| Jack the railway dog | 4 | 171-001 171-004 171-006 176-004 | unchecked |
 | Japan's first railway | 4 | 56-001 56-003 56-004 56-007 | unchecked |
 | Lang-Son railway kidnappings | 4 | 96-012 96-013 96-014 96-017 | unchecked |
 | Metropolitan Railway | 4 | 33-019 33-022 33-025 33-026 | unchecked |
@@ -117,6 +122,8 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Sam Bass train robberies | 4 | 03-002 03-003 03-004 03-005 | unchecked |
 | San Antonio and Aransas Pass railway | 4 | 04-014 04-015 04-016 04-017 | unchecked |
 | Segregation on Texas railroads | 4 | 06-018 06-019 06-020 06-021 | unchecked |
+| Seoul-Chemulpo railway construction | 4 | 150-006 150-007 150-008 150-009 | unchecked |
+| Siparia line | 4 | 128-006 128-007 128-008 128-010 | unchecked |
 | Tanjong Pagar station | 4 | 74-014 74-015 74-017 74-018 | unchecked |
 | Tasmanian Main Line Railway | 4 | 61-008 61-012 61-013 61-014 | unchecked |
 | Usui Pass line | 4 | 56-019 56-020 56-028 56-041 | unchecked |
@@ -126,6 +133,7 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Bombay-Calcutta rail link | 3 | 58-026 58-027 58-030 | unchecked |
 | Brazoria road state loan dispute | 3 | 01-015 01-016 01-030 | unchecked |
 | Burlington strike of 1888 | 3 | 151-020 151-021 151-022 | unchecked |
+| Burma-China railway trade | 3 | 140-007 140-008 140-012 | unchecked |
 | Burrow gang train robberies | 3 | 04-007 04-008 04-009 | unchecked |
 | Central Railroad of Georgia in 1863 | 3 | 12-001 12-002 12-003 | unchecked |
 | Chihuahua revolt 1910 | 3 | 112-001 112-002 112-003 | unchecked |
@@ -135,21 +143,24 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | First railways in India | 3 | 58-004 58-005 58-018 | unchecked |
 | Gladstone's Midlothian campaign | 3 | 165-007 165-008 165-012 | unchecked |
 | Golden spike ceremony at Promontory Summit | 3 | 27-054 27-056 27-057 | unchecked |
-| Jack the railway dog | 3 | 171-001 171-004 171-006 | unchecked |
+| Gotthard tunnel | 3 | 99-007 99-008 99-009 | unchecked |
 | Memphis, Clarksville and Louisville line | 3 | 11-007 11-008 11-017 | unchecked |
 | Midland Great Western's race west | 3 | 37-019 37-024 37-027 | unchecked |
 | Mönchenstein bridge disaster | 3 | 95-001 95-002 95-003 | unchecked |
+| Race to Edinburgh, 1888 | 3 | 158-010 158-011 158-012 | unchecked |
+| Races against the Blue Train, 1930 | 3 | 158-006 158-007 158-008 | unchecked |
 | Railway orphans' collecting dogs | 3 | 171-002 171-003 171-005 | unchecked |
 | Redondela-Pontevedra railway | 3 | 107-001 107-002 107-003 | unchecked |
 | Rescues from the front of a moving engine | 3 | 175-002 175-003 175-004 | unchecked |
+| Russian train robberies | 3 | 72-004 72-005 72-010 | unchecked |
 | Sam Houston Zephyr | 3 | 06-004 06-005 06-022 | unchecked |
 | San Francisco and San Jose Railroad construction | 3 | 27-017 27-018 27-019 | unchecked |
-| Scottish railway strike of 1890-91 | 3 | 153-003 153-004 153-005 | unchecked |
 | Summit Tunnel | 3 | 27-036 27-042 27-043 | unchecked |
 | Sydney Central station | 3 | 62-017 62-020 62-021 | unchecked |
 | Sydney-Parramatta railway | 3 | 62-009 62-010 62-011 | unchecked |
 | Texas Interurban Railway | 3 | 06-015 06-016 06-017 | unchecked |
 | Texas railroad and bank charter fight | 3 | 01-019 01-020 01-021 | unchecked |
+| Trans-Siberian Railway | 3 | 144-004 72-007 72-008 | unchecked |
 | Victoria station | 3 | 33-015 33-018 33-023 | unchecked |
 | Virginia and Truckee construction | 3 | 27-046 27-047 27-048 | unchecked |
 | 1855 gold train robbery | 2 | 33-007 33-010 | unchecked |
@@ -158,7 +169,9 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | 1895 railway races to Aberdeen | 2 | 158-001 158-002 | unchecked |
 | 1911 Irish railway strike | 2 | 153-010 153-011 | unchecked |
 | 1920 Irish munitions train refusal | 2 | 153-015 153-016 | unchecked |
+| 1952 presidential campaign trains | 2 | 164-005 164-007 | unchecked |
 | Al-Ahram railway complaints | 2 | 89-001 89-004 | unchecked |
+| Armed gang attacks on Indonesian trains, 1953 | 2 | 143-001 143-002 | unchecked |
 | Asuncion railway | 2 | 86-012 86-013 | unchecked |
 | Attacks on Palestine railways | 2 | 77-001 77-002 | unchecked |
 | Austria's Western Railway | 2 | 50-024 50-025 | unchecked |
@@ -189,6 +202,7 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Frontier Index newspaper | 2 | 27-051 27-052 | unchecked |
 | Galveston, Harrisburg and San Antonio line | 2 | 03-008 03-014 | unchecked |
 | Galveston-Houston Electric Railway | 2 | 06-031 06-032 | unchecked |
+| Gotthard Railway | 2 | 106-002 106-003 | unchecked |
 | Guayaquil and Quito Railway | 2 | 126-001 126-002 | unchecked |
 | Harrisburg road and Red River road rivalry | 2 | 01-002 01-026 | unchecked |
 | Hoosac Tunnel | 2 | 16-011 16-012 | unchecked |
@@ -201,6 +215,7 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Lincoln funeral train | 2 | 14-003 14-004 | unchecked |
 | Lithgow Zig Zag | 2 | 62-012 62-018 | unchecked |
 | Liverpool and Manchester opening | 2 | 31-001 31-002 | unchecked |
+| Llano de Maipo railway | 2 | 123-001 123-004 | unchecked |
 | Madras Railway beginnings | 2 | 58-019 58-020 | unchecked |
 | Malayan railway beginnings | 2 | 74-001 74-002 | unchecked |
 | Manzhouli mutiny 1932 | 2 | 120-007 120-009 | unchecked |
@@ -209,8 +224,13 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 | Montreux-Oberland railway | 2 | 95-005 95-006 | unchecked |
 | Oregon Pony locomotive | 2 | 27-014 27-015 | unchecked |
 | Ouest-Algérien company refounding | 2 | 131-016 131-017 | unchecked |
+| Palestine Railways traffic boom of 1935 | 2 | 137-007 137-008 | unchecked |
+| Puente Alto to El Volcán army railway | 2 | 123-002 123-003 | unchecked |
+| Queen Marie of Romania's American tour, 1926 | 2 | 164-003 164-004 | unchecked |
 | Queronque disasters | 2 | 86-004 86-009 | unchecked |
 | Railway reaches Delhi | 2 | 58-015 58-016 | unchecked |
+| Rio Claro line | 2 | 128-003 128-004 | unchecked |
+| Russian rail strike of 1905 | 2 | 72-002 72-003 | unchecked |
 | San Francisco and Alameda Railroad | 2 | 27-021 27-022 | unchecked |
 | Savenay to Lorient line | 2 | 91-001 91-002 | unchecked |
 | Shastri resignations | 2 | 60-002 60-003 | unchecked |
@@ -232,43 +252,52 @@ Built Dec 22, 2026 12:19 AM CST from 1153 news records (0 in batches marked chec
 
 ## Themes
 
-- opening: 275
-- wreck: 237
-- safety: 204
-- money: 174
-- politics or law: 174
-- ceremony or fame: 167
-- new technology: 153
-- daily life: 123
-- strike or labor: 98
-- crime: 94
-- oddity or humor: 91
-- war: 90
-- weather or disaster: 83
-- town growth: 80
-- animals: 59
-- rivalry: 44
-- speed or race: 44
-- rights and discrimination: 35
-- fraud or scandal: 16
+- opening: 302
+- wreck: 264
+- safety: 237
+- money: 215
+- politics or law: 215
+- ceremony or fame: 193
+- new technology: 163
+- daily life: 149
+- crime: 122
+- strike or labor: 121
+- oddity or humor: 110
+- war: 109
+- weather or disaster: 105
+- town growth: 87
+- animals: 73
+- rivalry: 57
+- speed or race: 54
+- rights and discrimination: 39
+- fraud or scandal: 18
 
 ## Where the records are from
 
-- United States: 246
-- Europe: 182
-- Britain and Ireland: 171
+- United States: 279
+- Europe: 249
+- Britain and Ireland: 191
 - Texas: 136
-- Australia and New Zealand: 92
-- East Asia: 79
-- Africa: 66
-- Latin America: 60
-- South Asia: 51
-- Southeast Asia: 27
-- Canada: 11
+- Australia and New Zealand: 101
+- East Asia: 87
+- Latin America: 75
+- Africa: 74
+- South Asia: 57
+- Southeast Asia: 30
+- Middle East: 21
+- Canada: 13
+- other: Trinidad: 10
 - : 9
 - other: Tonkin (French Indochina, now Vietnam): 9
-- Middle East: 7
+- other: Barbados: 6
 - other: Ceylon: 4
 - other: Luxembourg: 1
+- other: Gold Coast (Ghana): 1
+- other: Sierra Leone: 1
+- other: Syria / Palestine: 1
 - other: Zimbabwe and Zambia (then Rhodesia): 1
 - other: Austria-Hungary (Bohemia): 1
+- other: Austria-Hungary (Bukovina): 1
+- other: Austria-Hungary; Germany: 1
+- other: Austria-Hungary (Tyrol and Vorarlberg): 1
+- other: Austria-Hungary (Styria and Upper Austria): 1

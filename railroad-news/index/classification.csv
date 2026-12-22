@@ -169,6 +169,17 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 100-002,opening; town growth,hopeful,1866-1899,Europe,track; public,Build a short steam tramway linking two river towns by May.,,unchecked
 100-003,wreck; safety; strike or labor,touching,1900-1945,Europe,workers; public,A loyal yardman dies; decide what to pay his family.,,unchecked
 100-004,safety; daily life,touching,1900-1945,Europe,track; public,"A child on the track: whistle, brake, or fence the line.",,unchecked
+100-005,wreck; safety,grim,1900-1945,Europe,public; track,Tram derails in town; pay for safer track or lose public trust,,unchecked
+100-006,safety,grim,1900-1945,Europe,public; track,Passengers lean from platforms; post warnings or widen the bridge arches,,unchecked
+100-007,town growth; politics or law,neutral,1900-1945,Europe,track; public,"Force land sales to enlarge a station, at a cost in goodwill",,unchecked
+100-008,daily life,touching,1900-1945,Europe,public,Lost children event: run a special train home and win public favor,,unchecked
+100-009,money; politics or law,neutral,1900-1945,Europe,money; public,"Sell shares to buy freight cars, but a town council may refuse",,unchecked
+100-010,money; politics or law,hopeful,1900-1945,Europe,money; track,Collect grants from every district before track building can start,,unchecked
+100-011,town growth,hopeful,1900-1945,Europe,track; workers,Lay cheap field railways to haul stone for a new factory,,unchecked
+100-012,war; animals,celebratory,1900-1945,Europe,public,Army loading drill: tie up the station but delight the crowd,,unchecked
+100-013,opening,celebratory,1900-1945,Europe,track; public,Open a light branch line and connect a Rhine town inland,,unchecked
+100-014,daily life,neutral,1900-1945,Europe,public,Hundreds of returning emigrants need trains; add cars or crowd them,,unchecked
+100-015,crime,grim,1900-1945,Europe,workers,Old switchman robbed of savings; start a staff savings bank,,unchecked
 101-001,daily life,neutral,1900-1945,Europe,money; public,Build paid station washrooms to earn small change and please travelers,,unchecked
 101-002,daily life,neutral,1900-1945,Europe,public; track,Holiday rush: run an extra train ahead or leave passengers behind,,unchecked
 101-003,money,neutral,1900-1945,Europe,money,Monthly report compares a giant state network with a tiny local line,,unchecked
@@ -185,6 +196,10 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 101-014,oddity or humor; daily life,comic,1866-1899,Europe,public,Passengers blame drafty carriages for odd ailments; fix windows or laugh.,,unchecked
 101-015,oddity or humor,neutral,1866-1899,Europe,track; public,Track crews dig up an old cannonball; donate it for goodwill.,,unchecked
 101-016,oddity or humor; daily life,comic,1900-1945,Europe,track; public,Forgotten switch sends passengers to the wrong town; reverse and apologize.,,unchecked
+101-017,weather or disaster; safety,tense,1900-1945,Europe,weather; public,Engine sparks start forest fires in dry spells; fit spark arresters,,unchecked
+101-018,crime; oddity or humor,tense,1900-1945,Europe,public,Mystery: stolen papers worth millions turn up in a train compartment,,unchecked
+101-019,strike or labor,neutral,1900-1945,Europe,workers,Labor shortage: hire women for station digging or fall behind,,unchecked
+101-020,weather or disaster,grim,1900-1945,Europe,weather,Lightning strikes a station; telegraph goes quiet until staff recover,,unchecked
 102-001,wreck; safety; politics or law,grim,1900-1945,Europe,track; public,One station master's mistake on single track; race to stop the train.,Spremberg collision of 1905,unchecked
 102-002,animals; oddity or humor,comic,1900-1945,United States,public,An angry elephant blocks the streetcar; calm it before riders panic.,,unchecked
 102-003,wreck; animals,grim,1900-1945,United States,workers; public,Cattlemen ride with their stock; careless yard switching hurts them.,,unchecked
@@ -216,6 +231,15 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 102-029,weather or disaster; oddity or humor,comic,1866-1899,Europe,weather; track,Drought stops your water-driven railway; save water or switch power.,,unchecked
 102-030,animals; oddity or humor,comic,1866-1899,Europe,money,"Deliver 6,000 live partridges on time for a rich customer.",,unchecked
 102-031,town growth; politics or law,hopeful,1866-1899,Europe,money; track,Choose narrow gauge to bring tourists back at lower cost.,,unchecked
+102-032,politics or law; oddity or humor,comic,1900-1945,Europe,public; money,Slow ticket lines make passengers sue; hire more clerks or pay,,unchecked
+102-033,new technology; money,hopeful,1900-1945,Europe,track; money,Sell rides on the finished half while tunneling toward the summit,Jungfrau Railway,unchecked
+102-034,weather or disaster,tense,1900-1945,Europe,public; track,Rush a fire brigade by special train before the village burns,,unchecked
+102-035,money,celebratory,1900-1945,Europe,money,Bumper harvest: send extra freight trains before the fruit spoils,,unchecked
+102-036,opening,hopeful,1900-1945,Europe,track,"Announce an opening date, then race to finish track by then",,unchecked
+102-037,crime,grim,1900-1945,Europe,workers,Track death looks accidental; investigate and uncover a reported murder,,unchecked
+102-038,weather or disaster,tense,1900-1945,Europe,weather; track,Storm fells every telegraph pole; run trains blind or stop them,,unchecked
+102-039,town growth,hopeful,1900-1945,Europe,track,Close the ring around the lake; choose which towns miss out,,unchecked
+102-040,wreck; safety,grim,1900-1945,Europe,workers,"After a fatal accident, a shaken driver needs care and replacing",,unchecked
 103-001,wreck; safety; war,grim,1900-1945,Europe,track; public,A night troop special meets a goods train; sort the schedules.,,unchecked
 103-002,opening; ceremony or fame; new technology,celebratory,1866-1899,Europe,track; public,Open a spiral mountain tunnel and throw a banquet for guests.,,unchecked
 103-003,opening; ceremony or fame; new technology,celebratory,1866-1899,Europe,track; public,Finish the great Alpine tunnel and impress guests from both countries.,Mont Cenis tunnel,unchecked
@@ -225,6 +249,8 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 104-001,opening; ceremony or fame,celebratory,1866-1899,Europe,public,Run an inaugural train on time past cheering stations to win public favour.,,unchecked
 104-002,daily life; money,hopeful,1900-1945,Europe,public; money,"Offer teachers cheap fares: lose a little income, gain goodwill.",,unchecked
 106-001,strike or labor; politics or law; rights and discrimination,outraged,1900-1945,United States,workers; public,"Overcharge track workers for bunks and food, and the whole gang quits.",,unchecked
+106-002,money; politics or law,tense,1866-1899,Europe,money; public,Voters refuse more money mid-build; sacrifice your boss or cut plans,Gotthard Railway,unchecked
+106-003,opening; strike or labor; safety,grim,1866-1899,Europe,track; workers,"Finish the great tunnel, but weigh miners' lives and pay demands",Gotthard Railway,unchecked
 107-001,new technology; ceremony or fame,comic,1866-1899,Europe,public,"First engine arrives with dynamite, but the stunned crowd needs music to cheer.",Redondela-Pontevedra railway,unchecked
 107-002,opening; ceremony or fame,celebratory,1866-1899,Europe,public,"Spend on flags, rockets and a banquet to boost your opening day.",Redondela-Pontevedra railway,unchecked
 107-003,rivalry; oddity or humor,outraged,1866-1899,Europe,public; rivals,Forget to invite local newspapers and face a week of angry headlines.,Redondela-Pontevedra railway,unchecked
@@ -285,6 +311,13 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 113-001,wreck; safety,tense,1866-1899,East Asia,track; weather,Cotton cargo can catch sparks unless you buy covers and water tanks,,unchecked
 113-002,wreck; safety,grim,1866-1899,East Asia,public,Late passengers risk their lives unless platforms have gates and guards,,unchecked
 113-003,politics or law; money,hopeful,1866-1899,East Asia,money; track,"Win court approval for a trial line, then find the money",,unchecked
+116-001,wreck; weather or disaster; war,grim,1866-1899,Latin America,weather; public,Officer orders the train into a storm; obey or refuse,,unchecked
+116-002,crime; ceremony or fame,tense,1866-1899,United States,public,"President shot in your station; handle crowds, reporters and fast trains",Shooting of President Garfield,unchecked
+116-003,crime,tense,1866-1899,Britain and Ireland,public,Carriage murder scares passengers; help police trace a numbered watch,Lefroy railway murder hunt,unchecked
+116-004,strike or labor; ceremony or fame,celebratory,1866-1899,Latin America,workers; public,Welcome overseas workers well and their letters bring more recruits,,unchecked
+116-005,weather or disaster,grim,1866-1899,Australia and New Zealand,weather; track,Great flood sweeps bridges away; reroute trains and rebuild higher,Queensland flood of 1893,unchecked
+116-006,rights and discrimination; politics or law; money,grim,1866-1899,United States,money; public,Government offers fares for deportation trains; take the money or refuse,,unchecked
+116-007,politics or law; money,hopeful,1900-1945,United States,money; track,Propose a line across two continents and win each nation's backing,Pan-American railway,unchecked
 12-001,wreck; safety; money,grim,1861-1865,United States,track; money,A cheap wheel breaks at night: lives lost and baggage claims due.,Central Railroad of Georgia in 1863,unchecked
 12-002,wreck; safety,grim,1861-1865,United States,workers,Let boiler water run low and the engine may explode.,Central Railroad of Georgia in 1863,unchecked
 12-003,safety; daily life,grim,1861-1865,United States,public,Fence the depot yard or children may wander onto the track.,Central Railroad of Georgia in 1863,unchecked
@@ -306,6 +339,15 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 120-012,money,neutral,1900-1945,East Asia,money; track,"Ask for a huge double-tracking loan in a slump, at long odds.",,unchecked
 120-013,war; politics or law,tense,1900-1945,East Asia,rivals; weather,"A neutral partner refuses your troops, who must march over snow.",,unchecked
 120-014,money,neutral,1900-1945,East Asia,money,"Accept a new currency at par overnight, or lose local fares.",,unchecked
+120-015,politics or law; rivalry; fraud or scandal,tense,1900-1945,East Asia,rivals; track,Rival keeps your good cars; cut the border link or bargain,Chinese Eastern Railway dispute,unchecked
+120-016,money; weather or disaster,neutral,1900-1945,East Asia,money; public,Hard times: passengers trade down a class; adjust fares or cars,,unchecked
+120-017,money; war,tense,1900-1945,East Asia,money; track,"Worn engines and track: repair first, or cut fares for riders",,unchecked
+123-001,money; politics or law,hopeful,1866-1899,Latin America,money; track,"Win a state concession, then build it yourself or sell it",Llano de Maipo railway,unchecked
+123-002,opening; war,celebratory,1900-1945,Latin America,track; workers,Let army crews finish your mountain line after eight slow years,Puente Alto to El Volcán army railway,unchecked
+123-003,daily life; politics or law,neutral,1900-1945,Latin America,public; money,"Offer special services: sick passengers, coffins and telegrams earn extra",Puente Alto to El Volcán army railway,unchecked
+123-004,daily life; oddity or humor,neutral,1900-1945,Latin America,public,Rule card: carry the dead only in properly sealed metal coffins,Llano de Maipo railway,unchecked
+123-005,strike or labor; safety,tense,1900-1945,Latin America,workers,Drivers and firemen strike for eight hours; bargain or halt trains,,unchecked
+124-001,money; politics or law,hopeful,1900-1945,Latin America,money; track,Government pays per kilometer built; tunnels and viaducts slow your income,Amagá railway,unchecked
 125-001,safety; daily life,grim,1900-1945,Latin America,public,"An unknown man walks the line at dawn; whistle, brake or slow down.",,unchecked
 125-002,new technology,neutral,1861-1865,Latin America,track; public,"Open with a short run from station to port, then extend.",Early Paraguay railway,unchecked
 125-003,opening; ceremony or fame,celebratory,1861-1865,Latin America,public,Open on Christmas Day and add extra trains to carry the holiday crowd.,Early Paraguay railway,unchecked
@@ -318,6 +360,25 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 125-010,money; town growth,neutral,1866-1899,Latin America,money; public,Spend heavily on a grand central station to raise city prestige.,,unchecked
 126-001,opening; ceremony or fame,celebratory,1900-1945,Latin America,public,Finish the mountain line and earn a foreign president's congratulations.,Guayaquil and Quito Railway,unchecked
 126-002,weather or disaster; politics or law,grim,1900-1945,Latin America,weather; money,Floods destroy your line; accept government rebuilding and lose control.,Guayaquil and Quito Railway,unchecked
+128-001,wreck; safety; politics or law,grim,1866-1899,other: Trinidad,workers; track,One wrong pass on single track; add checks before trains meet,,unchecked
+128-002,opening; money; ceremony or fame,celebratory,1866-1899,other: Trinidad,money; track,Tunnel runs far over estimate; hold a ceremony to lift spirits,,unchecked
+128-003,opening; war,hopeful,1900-1945,other: Trinidad,track; money,Line opens as war begins; choose a toast or costly ceremony,Rio Claro line,unchecked
+128-004,rivalry; money,neutral,1900-1945,other: Trinidad,rivals; money,Cheaper motor buses empty your trains; cut fares or close lines,Rio Claro line,unchecked
+128-005,weather or disaster; safety,tense,1900-1945,other: Trinidad,track; weather,Sea wall collapses behind a train; inspect every new line,,unchecked
+128-006,opening; ceremony or fame; weather or disaster,celebratory,1900-1945,other: Trinidad,public; weather,Opening day in heavy rain: the engine cuts its own ribbon,Siparia line,unchecked
+128-007,weather or disaster,tense,1900-1945,other: Trinidad,weather; track,Rain washes out new ballast and traps engines; rebuild or wait,Siparia line,unchecked
+128-008,opening; daily life,celebratory,1900-1945,other: Trinidad,public,Everyone wants a first ride; run late or add more cars,Siparia line,unchecked
+128-009,oddity or humor; daily life,comic,1900-1945,other: Trinidad,public,Misspelled station sign angers locals; repaint it or ignore the newspaper,,unchecked
+128-010,daily life; money,hopeful,1900-1945,other: Trinidad,money; public,Add a refreshment car and advertise cheap drinks to win riders,Siparia line,unchecked
+128-011,ceremony or fame; money,celebratory,1866-1899,other: Barbados,money; track,"Hold the sod-turning now, but no contract means no building",Barbados Railway,unchecked
+128-012,opening; wreck; safety,tense,1866-1899,other: Barbados,track; public,Open too early and cars derail; close to level the track,Barbados Railway,unchecked
+128-013,opening; daily life; oddity or humor,comic,1866-1899,other: Barbados,track; public,"Steep hill: passengers climb out and push, or buy stronger engines",Barbados Railway,unchecked
+128-014,weather or disaster,hopeful,1866-1899,other: Barbados,weather; track,Storms destroy coast track; rebuild it better than before,Barbados Railway,unchecked
+128-015,money,neutral,1900-1945,other: Barbados,money,Cut the empty Saturday train or keep paying for it,Barbados Railway,unchecked
+128-016,money; politics or law,neutral,1900-1945,other: Barbados,money; public,Government buys your failing line; stop trains to repair it,Barbados Railway,unchecked
+128-017,opening; ceremony or fame,celebratory,1830-1860,Latin America,track; money,Open an island's railway with a band and ten full carriages,,unchecked
+128-018,wreck,grim,1900-1945,Latin America,track; public,"Major wreck on the cross-island run: rescue, inquiry and repairs",,unchecked
+128-019,wreck; safety,grim,1946-1999,Latin America,public; workers,Check every brake cock before a packed excursion train leaves,Kendal train crash,unchecked
 130-001,safety; daily life,grim,1900-1945,Africa,public,People use your track as a night short cut; build a footpath.,,unchecked
 130-002,crime; politics or law,grim,1900-1945,Africa,track; workers,Send watchmen ahead of a minister's train and risk their lives.,,unchecked
 130-003,war; new technology,hopeful,1900-1945,Africa,track,Replace a slow train ferry with a swing bridge that ships can pass.,,unchecked
@@ -343,6 +404,19 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 131-015,money,outraged,1900-1945,Africa,money; public,Stations refuse freight; clear the jam before traders turn against you,,unchecked
 131-016,money,neutral,1866-1899,Africa,money,Wind up the company and refound it with fresh capital,Ouest-Algérien company refounding,unchecked
 131-017,money; politics or law,tense,1866-1899,Africa,money,Parliament delays your bill and the whole board quits; find new backers,Ouest-Algérien company refounding,unchecked
+132-001,opening; ceremony or fame,celebratory,1900-1945,other: Gold Coast (Ghana),public; track,First train arrives; impress the gathered chiefs to gain local trust,,unchecked
+132-002,strike or labor; politics or law,tense,1900-1945,other: Sierra Leone,workers; public,New staff exams trigger a strike; rehire dismissed men or not,Sierra Leone railway strike of 1926,unchecked
+132-003,strike or labor,tense,1900-1945,Africa,workers; public,"During a general strike, run only trains carrying food and essentials",Nigerian general strike of 1945,unchecked
+132-004,safety; strike or labor; politics or law,outraged,1900-1945,Britain and Ireland,workers; money,"Pay families of workers killed, or face questions in Parliament",,unchecked
+132-005,politics or law; safety,tense,1946-1999,Britain and Ireland,workers; money,Engines keep failing: buy spare parts or tighten workshop discipline,,unchecked
+132-006,new technology; money; town growth,hopeful,1946-1999,Africa,track; money,Plan a 400-mile extension and choose steam or diesel engines,,unchecked
+132-007,money; politics or law,neutral,1900-1945,Britain and Ireland,money; track,Straightening old track costs a fortune; explain the unknown final bill,,unchecked
+133-001,politics or law; money,hopeful,1866-1899,Europe,money; track,Win the vote on a short line that doubles in length,Dakar-Saint-Louis railway,unchecked
+133-002,opening; money; politics or law,neutral,1866-1899,Africa,track; money,Open a costly colonial line and face its effect on kingdoms,Dakar-Saint-Louis railway,unchecked
+133-003,weather or disaster,tense,1866-1899,Africa,weather; track,River flood cuts the line; hire barges to keep goods moving across the gap.,Dakar-Saint-Louis railway,unchecked
+133-004,weather or disaster; daily life,grim,1900-1945,Africa,public; money,Epidemic empties your trains for months; survive until passengers come back.,Dakar-Saint-Louis railway,unchecked
+133-005,ceremony or fame; politics or law,celebratory,1900-1945,Africa,public,Host a minister's special train and win support for a new station.,Dakar-Saint-Louis railway,unchecked
+133-007,daily life,neutral,1866-1899,Africa,track; public,Line ends short of town; shorten the ten-hour trip and build a station.,Dakar-Saint-Louis railway,unchecked
 136-001,oddity or humor; rivalry,comic,1866-1899,Africa,workers; track,Two trains meet head on; drivers fight over who must back up,,unchecked
 136-002,weather or disaster,grim,1866-1899,Africa,weather; track,"Flood takes the bridge; wait, or risk the raft crossing",,unchecked
 136-003,opening; oddity or humor,hopeful,1900-1945,Africa,track; public,Find rock drawings of trains beside the branch to unlock a secret,,unchecked
@@ -355,6 +429,21 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 136-010,money; town growth,hopeful,1866-1899,Africa,money; public,Ten townspeople pool funds to reopen their bankrupt railway,Kowie Railway,unchecked
 136-011,wreck; safety,grim,1900-1945,Africa,track; money,Skimp on upkeep and a wagon derails on the high bridge,Kowie Railway,unchecked
 136-012,opening; new technology,celebratory,1900-1945,Africa,track; money,Build the new bridge around the old one without stopping trains,Kowie Railway,unchecked
+137-001,crime; politics or law; money,tense,1900-1945,other: Syria / Palestine,public; money,Robbed passengers want compensation; two governments argue over who pays.,,unchecked
+137-002,strike or labor; rights and discrimination,tense,1900-1945,Middle East,workers,Workers ask for their own rest day; weigh goodwill against the freight timetable.,,unchecked
+137-003,opening,hopeful,1900-1945,Middle East,track; rivals,Sell a through ticket across continents while two gaps remain to be filled.,London-Haifa-Cairo through route,unchecked
+137-004,new technology,hopeful,1900-1945,Middle East,track; money,Announce electrification early; the public expects results you may not deliver.,,unchecked
+137-005,weather or disaster,tense,1900-1945,Middle East,weather; track,Record rain floods track; stranded passengers need shelter and the mail waits.,,unchecked
+137-006,crime; rights and discrimination; daily life,tense,1900-1945,Middle East,public; workers,Fight erupts at boarding; hold the train until police arrive or leave?,,unchecked
+137-007,money; town growth,hopeful,1900-1945,Middle East,public; money,Passenger numbers jump; add early and evening trains to meet demand.,Palestine Railways traffic boom of 1935,unchecked
+137-008,money; rivalry,neutral,1900-1945,Middle East,money; rivals,A new pipeline steals your oil freight while passenger traffic soars.,Palestine Railways traffic boom of 1935,unchecked
+137-009,wreck,grim,1900-1945,Middle East,track; money,"Oil train derails; pay for lost cargo, wrecked cars and hurt crew.",,unchecked
+137-010,war; crime,grim,1900-1945,Middle East,track; public,Track is blown up in many places overnight; choose what to repair first.,"Attacks on the Palestine railways, 1945-48",unchecked
+137-011,strike or labor; safety; war,tense,1946-1999,Middle East,workers; track,Crews refuse to run over mined track; promise safety or lose all service.,"Attacks on the Palestine railways, 1945-48",unchecked
+137-012,money; politics or law; war,neutral,1946-1999,Middle East,money,Sabotage repairs cost a fortune and no outside compensation will come.,"Attacks on the Palestine railways, 1945-48",unchecked
+137-013,safety; war; politics or law,tense,1946-1999,Middle East,track; public,"Run trains only by day with patrols; safer, but slower and less income.","Attacks on the Palestine railways, 1945-48",unchecked
+137-014,war; wreck; crime,grim,1946-1999,Middle East,track; public,Mined track wrecks a passenger train; rescue the wounded and guard the line.,"Attacks on the Palestine railways, 1945-48",unchecked
+137-015,opening; ceremony or fame,celebratory,1946-1999,Middle East,public; track,"Reopen a line after war; first train brings food, books and cheering crowds.",,unchecked
 139-001,wreck; safety,grim,1861-1865,other: Ceylon,workers; track,"Lock up trolleys and add a telegraph, or risk a works-train disaster",,unchecked
 139-002,opening; daily life,tense,1866-1899,other: Ceylon,track; public,Line opens inland as rice riots spread; carry food or troops,,unchecked
 139-003,opening,hopeful,1866-1899,other: Ceylon,track; money,Open the railway in time for a good coffee crop,,unchecked
@@ -379,7 +468,17 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 140-003,war,tense,1946-1999,South Asia,track; public,Guard trains at stations; attackers cut wires to block help,Burma train attacks,unchecked
 140-004,war,grim,1946-1999,South Asia,track; money,"Pay for an armed escort on the northern line, or risk ambush",Burma train attacks,unchecked
 140-005,wreck,grim,1946-1999,Southeast Asia,track; public,Night express falls off a jungle bank; rescue news arrives slowly,,unchecked
+140-006,animals; wreck,grim,1900-1945,Southeast Asia,track,An elephant charges the train; clear the line and rerail the engine.,,unchecked
+140-007,money; strike or labor,hopeful,1900-1945,South Asia,money; workers,Rice and a new route to China keep profits up despite labor trouble.,Burma-China railway trade,unchecked
+140-008,politics or law,neutral,1866-1899,Britain and Ireland,track; public,Build to the border first; foreign permission is needed to go further.,Burma-China railway trade,unchecked
+140-009,weather or disaster,grim,1900-1945,South Asia,weather; track,Floods cut your main line in five places; bridge the worst gap first.,,unchecked
+140-010,crime,grim,1900-1945,South Asia,workers,Pay for guards at remote staff houses or risk losing officials to robbers.,,unchecked
+140-011,war; money; politics or law,neutral,1900-1945,South Asia,track; money,War fears revive an unprofitable link; build for defense or save your money?,India-Burma railway link,unchecked
+140-012,money; politics or law; rivalry,tense,1900-1945,South Asia,rivals; money,Cut fuel duty or watch freight move to a rival port.,Burma-China railway trade,unchecked
+140-013,wreck; safety,grim,1900-1945,South Asia,public; track,"Fire breaks out in a speeding coach; add alarms, exits and better brakes.",,unchecked
 141-001,animals,tense,1866-1899,Southeast Asia,track,"Elephant blocks the track: wait, back up or scare it away",,unchecked
+143-001,strike or labor; crime; safety,tense,1946-1999,Southeast Asia,workers; public,Railway workers march for protection; pay for guards or face a walkout.,"Armed gang attacks on Indonesian trains, 1953",unchecked
+143-002,crime; wreck,grim,1946-1999,Southeast Asia,track; workers,"Armed gangs derail trains; add escorts, scouts or slower running.","Armed gang attacks on Indonesian trains, 1953",unchecked
 144-001,new technology,hopeful,1866-1899,,track; money,Start cheap with narrow gauge and extend later,Trans-Caspian railway,unchecked
 144-002,new technology,hopeful,1866-1899,,track,Hire a general to push the line forward stage by stage,Trans-Caspian railway,unchecked
 144-003,opening,celebratory,1866-1899,,track,"Reach the famous city, then decide whether to stop or extend",Trans-Caspian railway,unchecked
@@ -394,6 +493,17 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 145-006,new technology,comic,1830-1860,Europe,track; money,"Buy an early telegraph that keeps failing, or wait for better",Tsarskoye Selo Railway,unchecked
 145-007,ceremony or fame; daily life,celebratory,1830-1860,Europe,public; money,Hire a star orchestra at the last station to sell summer tickets,Tsarskoye Selo Railway,unchecked
 145-008,daily life,neutral,1830-1860,Europe,public,Offer smoking trains and see which passengers are pleased or annoyed,Tsarskoye Selo Railway,unchecked
+146-001,wreck; safety,grim,1946-1999,Europe,track; public,A festival-night crossing crash; spend on gates before the next holiday.,,unchecked
+146-002,animals; wreck,grim,1900-1945,Europe,track; money,Reindeer vanish against the snow; slow down or pay the herders.,,unchecked
+146-003,opening; ceremony or fame,touching,1946-1999,Europe,public,Invite royalty on the first underground train; a child steals the show.,,unchecked
+146-004,war; politics or law,tense,1900-1945,Europe,public,A neutral railway must decide whether to carry a warring army's mail.,,unchecked
+146-005,wreck; opening; ceremony or fame,grim,1900-1945,Europe,track; public,Opening-day guests ride home; one signalling mistake ruins the celebration.,,unchecked
+146-006,weather or disaster; daily life,neutral,1900-1945,Europe,weather; track,Stock mountain stations with eight months of supplies before snow closes in.,,unchecked
+146-007,war; crime,grim,1900-1945,Europe,workers,"Under occupation, railway staff pay for attacks they had no part in.",,unchecked
+146-008,war; crime,tense,1900-1945,Europe,public; track,Inspect odd cargo at the border: preserved meat may hide explosives.,,unchecked
+147-001,oddity or humor,comic,1900-1945,Europe,public,A doll travels alone by train; helpful passengers earn your line good publicity.,,unchecked
+147-002,wreck; safety,grim,1900-1945,Europe,track; public,Back up for a fallen child? Set the signals first or risk disaster.,,unchecked
+147-003,war,tense,1900-1945,Europe,track; public,Closed goods vans may hide soldiers; inspect them or keep the ferry on time.,,unchecked
 148-001,wreck,tense,1866-1899,Australia and New Zealand,track; public,Slow for the sharp curve or tip a full train toward the river,,unchecked
 149-001,wreck; rights and discrimination; safety,grim,1900-1945,Australia and New Zealand,public; track,"Give every passenger a safe covered car, or answer for the deaths",,unchecked
 15-001,new technology; speed or race; opening,celebratory,1830-1860,United States,track; public,Choose coal or wood fuel; the wrong one makes your new engine crawl.,De Witt Clinton on the Mohawk and Hudson,unchecked
@@ -410,6 +520,11 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 150-002,safety; oddity or humor,tense,1946-1999,East Asia,public,Small hat fire is a warning: ban one item or inspect everything,Taiwan train fires of May 1948,unchecked
 150-003,wreck; safety,grim,1900-1945,East Asia,track; money,Steep climb snaps couplings; pay to rebuild on an easier slope,,unchecked
 150-004,wreck; safety,grim,1946-1999,East Asia,track; public,Teach local children about track safety or risk stones on the line,,unchecked
+150-005,war; wreck,grim,1946-1999,East Asia,track; public,"Choose which train goes first in wartime: hospital, ammunition or refugees.",,unchecked
+150-006,strike or labor; money,tense,1866-1899,East Asia,workers; money,Workers claim promised pay; raise wages a little or hire strikebreakers.,Seoul-Chemulpo railway construction,unchecked
+150-007,crime; rights and discrimination; politics or law,outraged,1866-1899,East Asia,workers; public,Your foreman frightens locals with gunfire; discipline him or lose public trust.,Seoul-Chemulpo railway construction,unchecked
+150-008,opening; money; weather or disaster,hopeful,1900-1945,East Asia,track; money,"Offer a bonus for finishing the bridge early, despite floods and sinking piers.",Seoul-Chemulpo railway construction,unchecked
+150-009,oddity or humor; new technology; weather or disaster,neutral,1866-1899,East Asia,weather; track,Consult centuries-old river records before choosing how many bridge spans to build.,Seoul-Chemulpo railway construction,unchecked
 151-001,strike or labor; politics or law,tense,1866-1899,United States,workers; money,Cut pay ten per cent and freight stops; bargain or call militia,1877 railroad strikes,unchecked
 151-002,strike or labor,tense,1866-1899,United States,workers; money,Longer trains save wages but crews walk out; weigh the risk,1877 railroad strikes,unchecked
 151-003,strike or labor,grim,1866-1899,United States,workers; public,Crowd blocks the trains; calling soldiers may turn the town against you,1877 railroad strikes,unchecked
@@ -453,6 +568,15 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 153-017,strike or labor; politics or law,grim,1900-1945,Britain and Ireland,workers; public,Call in soldiers and later face two different death counts.,1911 British railway strike,unchecked
 153-018,strike or labor,tense,1946-1999,Britain and Ireland,workers,Too many nights away from home and crews ignore their own unions.,,unchecked
 153-019,strike or labor; daily life,tense,1946-1999,Britain and Ireland,workers,"After a strike, workers who stayed on are shunned and morale drops.",1955 British footplate strike,unchecked
+153-020,strike or labor,tense,1830-1860,Britain and Ireland,workers; money,Drivers quit over a new boss; back him or keep your crews.,,unchecked
+153-021,strike or labor; politics or law,tense,1900-1945,Britain and Ireland,workers; public,"After soldiers shoot strikers, decide whether to help the families.",British rail strike of summer 1911,unchecked
+153-022,strike or labor; rivalry,tense,1946-1999,Britain and Ireland,workers,Two unions want opposite things; settle pay before the strike deadline.,British footplate strike of 1955,unchecked
+153-023,strike or labor; oddity or humor,comic,1866-1899,Britain and Ireland,workers; public,A jeering crowd with bagpipes follows your loyal driver to work.,Scottish railway strike of 1890-91,unchecked
+153-024,strike or labor; crime; safety,tense,1866-1899,Britain and Ireland,workers; track,Stone-throwers hit a driver at speed; guard bridges during strikes.,Scottish railway strike of 1890-91,unchecked
+153-025,strike or labor; daily life,tense,1866-1899,Britain and Ireland,workers; money,House and feed loyal workers inside the works while strikers wait outside.,Scottish railway strike of 1890-91,unchecked
+153-026,strike or labor; crime; wreck,tense,1866-1899,Britain and Ireland,track; workers,Someone moves the points during a strike; post guards or risk collisions.,Scottish railway strike of 1890-91,unchecked
+153-027,strike or labor; crime; safety,tense,1866-1899,Britain and Ireland,track; workers,A huge rock lies on the line; send patrols ahead during strikes.,Scottish railway strike of 1890-91,unchecked
+153-028,strike or labor; money; politics or law,outraged,1866-1899,Britain and Ireland,money; workers,A strike costs far more than wages; count lost trade before refusing talks.,Scottish railway strike of 1890-91,unchecked
 155-001,strike or labor,tense,1900-1945,South Asia,workers,Cancel a union man's fine early or face crowds blocking trains,,unchecked
 155-002,strike or labor,tense,1900-1945,South Asia,workers,"Workshops walk out in waves, so repairs keep stopping and starting",,unchecked
 155-003,strike or labor,tense,1900-1945,South Asia,workers; money,Cutting 27 jobs saves little but can start a strike of thousands,,unchecked
@@ -462,11 +586,20 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 157-002,speed or race; oddity or humor,comic,1900-1945,United States,public,Millionaire's daughter challenges your express; accept for fame or refuse for safety,,unchecked
 157-003,rivalry; speed or race; money,celebratory,1900-1945,United States,rivals; money,Race a rival for the mail contract; borrow an engine after breakdown.,Cuba mail race,unchecked
 157-004,speed or race; rivalry,celebratory,1866-1899,United States,rivals; public,Answer a foreign speed record with your own headline run.,,unchecked
+157-005,rivalry; speed or race,celebratory,1866-1899,United States,rivals; track,Time your record track-laying day so the rival has no room to answer.,Central Pacific and Union Pacific track-laying race,unchecked
+157-006,speed or race; new technology; animals,comic,1830-1860,United States,rivals; public,Race your new engine against a horse; a slipped belt can lose it.,,unchecked
 158-001,speed or race; rivalry,celebratory,1866-1899,Britain and Ireland,rivals,"Leave a station early to win the race, or keep the timetable",1895 railway races to Aberdeen,unchecked
 158-002,speed or race; rivalry,celebratory,1866-1899,Britain and Ireland,rivals; track,Set a nine-hour target and tune every stop to beat rivals,1895 railway races to Aberdeen,unchecked
 158-003,speed or race; rivalry,celebratory,1900-1945,Africa,rivals; public,"A motor car beats your express, warning that new rivals are coming",,unchecked
 158-004,animals; oddity or humor,comic,1900-1945,Australia and New Zealand,track,Loose horses run ahead of the express: slow down or chase,,unchecked
 158-005,safety; politics or law; speed or race,comic,1946-1999,Australia and New Zealand,track; public,Motorists race your trains at crossings; pay for gates or hope.,,unchecked
+158-006,speed or race; rivalry; money,celebratory,1900-1945,Europe,rivals; public,A driver bets his car can beat your crack express; speed up?,"Races against the Blue Train, 1930",unchecked
+158-007,speed or race; rivalry,celebratory,1900-1945,Europe,rivals; public,Cars now beat your luxury train by hours; cut stops or lose prestige.,"Races against the Blue Train, 1930",unchecked
+158-008,speed or race; rivalry; money,celebratory,1900-1945,Europe,rivals; public,A car maker races your train for publicity; fewer stops would beat it.,"Races against the Blue Train, 1930",unchecked
+158-009,speed or race; rivalry; new technology,hopeful,1900-1945,Britain and Ireland,rivals; track,Prove steam can match diesel with a record run before investing.,,unchecked
+158-010,speed or race; rivalry; ceremony or fame,celebratory,1866-1899,Britain and Ireland,rivals; public,Match your rival's time while crowds bet and reporters chase the result.,"Race to Edinburgh, 1888",unchecked
+158-011,speed or race; rivalry,tense,1866-1899,Britain and Ireland,rivals; public,"Skip the timetable to beat your rival today, then negotiate a truce.","Race to Edinburgh, 1888",unchecked
+158-012,speed or race; rivalry,celebratory,1866-1899,Britain and Ireland,rivals,"Set the season's best time after a truce, then stop racing.","Race to Edinburgh, 1888",unchecked
 159-001,weather or disaster,grim,1900-1945,United States,weather; track,Trains stuck in mountain snow: move passengers before the avalanche comes,Wellington avalanche,unchecked
 159-002,weather or disaster,tense,1900-1945,United States,weather,Eleven trains are snowbound; hold others back or push through,,unchecked
 159-003,weather or disaster,tense,1900-1945,United States,weather; track,Ice jams the river beside your tracks; protect the line or wait,,unchecked
@@ -497,6 +630,12 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 163-003,ceremony or fame; daily life,neutral,1830-1860,United States,public,A famous writer rides; comfort and sparks decide what he prints.,,unchecked
 163-004,ceremony or fame; oddity or humor,comic,1866-1899,United States,public; money,"A celebrity on board fills platforms with fans, mockers and ticket buyers.",Oscar Wilde's rail tour,unchecked
 164-001,ceremony or fame; politics or law,tense,1946-1999,United States,public,Host a touchy foreign leader; every stop can win or lose goodwill.,,unchecked
+164-002,safety; politics or law; crime,tense,1946-1999,United States,track; public,Objects found on a candidate's route; pay for patrols before his train.,1948 presidential campaign trains,unchecked
+164-003,ceremony or fame; money,celebratory,1900-1945,United States,public; money,"Haul a queen's train for a token fee, or refuse and cause a stir?","Queen Marie of Romania's American tour, 1926",unchecked
+164-004,ceremony or fame; politics or law; crime,tense,1900-1945,United States,public,Protesters meet a royal train; plan security or the visit is cut short.,"Queen Marie of Romania's American tour, 1926",unchecked
+164-005,politics or law; ceremony or fame,hopeful,1946-1999,United States,public; track,Schedule a candidate's special with 60 short stops without delaying regular trains.,1952 presidential campaign trains,unchecked
+164-006,politics or law; ceremony or fame,neutral,1946-1999,United States,public,A president's trackside speech makes headlines; your station gets the attention.,,unchecked
+164-007,politics or law; ceremony or fame,touching,1946-1999,United States,public,Carry a departing president home after he votes in his home town.,1952 presidential campaign trains,unchecked
 165-001,ceremony or fame,celebratory,1830-1860,Britain and Ireland,public,A royal first ride: arrive on time and fear of trains fades.,Queen Victoria's railway journeys,unchecked
 165-002,ceremony or fame; weather or disaster,neutral,1830-1860,Britain and Ireland,weather; public,Rough seas cancel the royal yacht; ready a special train overnight.,Queen Victoria's railway journeys,unchecked
 165-003,ceremony or fame; weather or disaster,celebratory,1830-1860,Britain and Ireland,public; track,Cholera closes a town; reroute the royal train and gain crowds.,Queen Victoria's railway journeys,unchecked
@@ -517,6 +656,9 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 168-001,war,tense,1866-1899,Africa,track,"Scout by armoured train, but stones on the line trap you.",,unchecked
 168-002,ceremony or fame; oddity or humor,celebratory,1866-1899,Canada,public,Seat a famous guest on the cowcatcher for daring publicity.,,unchecked
 168-003,ceremony or fame,touching,1866-1899,Canada,public,Drape every engine in black; mourning costs little and earns respect.,,unchecked
+168-004,war; politics or law,tense,1900-1945,Latin America,public; track,A fleeing government demands every train; whom do you carry first?,"Fall of Carranza, 1920",unchecked
+168-005,ceremony or fame,celebratory,1900-1945,Canada,public; money,Build a luxury royal train to win national prestige.,1901 royal tour of Canada,unchecked
+168-006,ceremony or fame,celebratory,1900-1945,Canada,public,A late-night royal stop packs the bridge; manage crowds for goodwill.,1939 royal tour of Canada,unchecked
 169-001,wreck; animals,tense,1866-1899,United States,track,Fence the line or risk a cow throwing your engine off,,unchecked
 169-002,animals; oddity or humor,comic,1866-1899,United States,track; public,Calf rides the engine front; stop to return it for goodwill,,unchecked
 169-003,wreck; safety,tense,1866-1899,United States,track; workers,Stuck throttle: spend on repairs or lose an engine and platform,,unchecked
@@ -529,6 +671,27 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 169-010,daily life; new technology,celebratory,1866-1899,United States,workers; track,A skilled engineer coasts a broken engine home on time.,,unchecked
 169-011,politics or law; money; town growth,outraged,1866-1899,United States,public; money,"Church sues over noise and smoke; settle, move track, or fight.",,unchecked
 169-012,animals; oddity or humor,comic,1866-1899,United States,track; workers,Hornets drive the crew from the cab and cost an hour.,,unchecked
+169-013,animals; oddity or humor,comic,1866-1899,United States,workers; public,Mail clerks adopt a travelling cat that lifts crew morale.,,unchecked
+169-014,animals; oddity or humor,tense,1866-1899,United States,workers; weather,A mountain lion takes the cab; wait it out or risk injury.,,unchecked
+169-015,daily life,touching,1866-1899,United States,public,A passenger is left behind; send help or lose public trust.,,unchecked
+169-016,safety; speed or race,tense,1866-1899,United States,public; track,Late express: skip the crossing stops and risk a fine?,,unchecked
+169-017,war; crime,tense,1861-1865,United States,public,Wartime troop trains carry runaways; pay for guards or lose recruits.,,unchecked
+169-018,daily life,touching,1866-1899,United States,public,An orphan arrives alone; helping her raises the town's goodwill.,,unchecked
+169-019,safety; oddity or humor,comic,1866-1899,United States,workers,Hidden loaded gun in baggage; set rules for what passengers pack.,,unchecked
+169-020,animals; oddity or humor,comic,1866-1899,United States,workers; track,An escaped bear halts track work; leave it or lose time.,,unchecked
+169-021,daily life; oddity or humor,comic,1866-1899,United States,money; public,Ship a person as a parcel for an odd express fee.,,unchecked
+169-022,daily life; new technology,touching,1866-1899,United States,workers,Train a gifted child telegrapher and gain a skilled future worker.,,unchecked
+169-023,oddity or humor,comic,1866-1899,United States,workers; public,"Suspicious smelly trunk: open it, hold it, or call police.",,unchecked
+169-024,crime; safety,comic,1866-1899,United States,public; track,Boys steal hand cars; lock them up or pay for wrecks.,,unchecked
+170-001,daily life,touching,1900-1945,United States,public; money,Pay to raise a baby found aboard and win public love.,,unchecked
+170-002,safety,tense,1900-1945,United States,track,Buy bridge signals early and survive a runaway coach.,,unchecked
+170-003,crime; oddity or humor,comic,1900-1945,United States,workers,A watchman borrows an engine; chase it on horseback.,,unchecked
+170-004,animals,tense,1900-1945,United States,workers,Lonely depot under wolf siege; will the freight arrive in time?,,unchecked
+170-005,safety,tense,1900-1945,United States,workers,A worker is missing in the coal bin; search before he suffocates.,,unchecked
+170-006,safety; crime,comic,1900-1945,United States,workers; public,Neglected tower: check on operators or face blocked crossings.,,unchecked
+170-007,wreck; oddity or humor,tense,1900-1945,United States,workers; public,Rush an injured man to the train; bad luck strikes twice.,,unchecked
+170-008,safety; wreck,tense,1900-1945,United States,track; money,Runaway cars: sacrifice them in the lake to save the town.,,unchecked
+170-009,animals,touching,1900-1945,United States,public; track,Stop traffic to rescue a horse stuck on the viaduct.,,unchecked
 171-001,animals; daily life,touching,1866-1899,Britain and Ireland,public; workers,A friendly dog rides your trains and lifts staff spirits,Jack the railway dog,unchecked
 171-002,animals; money,hopeful,1866-1899,,money; workers,Train a collecting dog to raise money for railway orphans,Railway orphans' collecting dogs,unchecked
 171-003,animals,touching,1866-1899,,workers; public,Mascot dies; find a new collecting dog to keep donations coming,Railway orphans' collecting dogs,unchecked
@@ -547,10 +710,21 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 173-010,animals; ceremony or fame,touching,1866-1899,Australia and New Zealand,workers; public,Adopt a roaming railway dog; crews are happier wherever he rides.,Bob the railway dog,unchecked
 173-011,animals; oddity or humor,comic,1900-1945,Australia and New Zealand,public; money,"Ship an elephant: snacks and straw first, or fences break.",,unchecked
 173-012,wreck; animals; safety,grim,1900-1945,Australia and New Zealand,track; workers,One sheep wrecks a work train; fences and speed limits matter.,,unchecked
+173-013,daily life,touching,1900-1945,Australia and New Zealand,public,A baby born on a desert train brings goodwill and gifts.,,unchecked
+173-014,daily life,touching,1900-1945,Australia and New Zealand,public,Birth aboard: find a nurse passenger before the next station.,,unchecked
+173-015,daily life,touching,1946-1999,Australia and New Zealand,public,Halt the mail for a birth and accept the delay.,,unchecked
+173-016,wreck; safety,tense,1900-1945,Australia and New Zealand,public; track,Impatient drivers beat the queue; build safer crossings.,,unchecked
+173-017,wreck; safety,tense,1900-1945,Australia and New Zealand,public,Crossing crash photo hits the papers; repair your reputation.,,unchecked
+173-018,wreck; animals,grim,1900-1945,Australia and New Zealand,track; workers,Fence your sugar line or risk cattle derailing trains.,,unchecked
+173-019,wreck; safety,grim,1900-1945,Australia and New Zealand,workers; track,Set trolley rules so off-duty track men get home safely.,,unchecked
 175-001,safety; ceremony or fame,touching,1866-1899,United States,workers; public,A brave engineer saves a child; reward him and win praise.,,unchecked
 175-002,safety; daily life; ceremony or fame,touching,1900-1945,United States,workers; public,A fireman risks himself for a child; honor him and pay his recovery.,Rescues from the front of a moving engine,unchecked
 175-003,safety; daily life,touching,1900-1945,United States,workers; public,A crew rescue wins lasting goodwill with a trackside family.,Rescues from the front of a moving engine,unchecked
 175-004,safety; daily life,touching,1900-1945,United States,workers; public,Quick-reaction event: climb along the engine and grab the child.,Rescues from the front of a moving engine,unchecked
+176-001,animals; ceremony or fame,touching,1900-1945,Britain and Ireland,public; workers,A collecting dog charms royalty and raises funds for railway charity.,Railway collecting dogs,unchecked
+176-002,animals; oddity or humor,comic,1900-1945,Australia and New Zealand,workers; public,"Escaped hound: chase it, even into the prison yard.",,unchecked
+176-003,animals,touching,1866-1899,United States,workers; track,An engine dog spots cattle early and cuts accident risk.,,unchecked
+176-004,animals; daily life,touching,1866-1899,Britain and Ireland,workers; public,A travelling dog mascot visits stations and lifts staff morale.,Jack the railway dog,unchecked
 177-001,money; oddity or humor,comic,2000 on,Europe,money; track,"Measure platforms before ordering trains, or pay millions to trim them",,unchecked
 177-002,wreck; oddity or humor,comic,2000 on,Europe,track; public,Train overruns the buffers; quirky art at the line's end saves it,,unchecked
 177-003,crime; politics or law,outraged,2000 on,Europe,public,Intruders misuse train loudspeakers; lock intercoms and answer upset passengers,,unchecked
@@ -1037,6 +1211,19 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 71-015,wreck; weather or disaster; safety,grim,1946-1999,Latin America,weather; workers,Fog hides a stopped train; protect its rear or face a holiday disaster.,,unchecked
 71-016,daily life,hopeful,2000 on,Latin America,public; money,Sell opening-day seats online and watch demand crash the queue.,Maya Train,unchecked
 71-017,opening; ceremony or fame; politics or law,celebratory,2000 on,Latin America,public; track,Open late with a presidential ride while environmental protests cut public support.,Maya Train,unchecked
+72-001,weather or disaster,grim,1900-1945,Europe,weather; public,Snowbound trains: send sledges or let passengers walk out.,Odessa snowstorm of 1901,unchecked
+72-002,strike or labor; politics or law,tense,1900-1945,Europe,workers; public,A strike strands thousands; feed them or give in.,Russian rail strike of 1905,unchecked
+72-003,strike or labor,tense,1900-1945,Europe,workers; rivals,Strike cuts the lines; important passengers switch to steamships.,Russian rail strike of 1905,unchecked
+72-004,crime,grim,1900-1945,Europe,money; public,"Hire guards for cash passengers, but gunfights scare riders.",Russian train robberies,unchecked
+72-005,crime,grim,1900-1945,Europe,money; public,"Robbers target the strong-room; choose guards, armour or insurance.",Russian train robberies,unchecked
+72-006,new technology,celebratory,1866-1899,Europe,track; weather,Test a double-ended engine on a snowy grade before buying.,Fairlie engine trials,unchecked
+72-007,opening; money,celebratory,1900-1945,Europe,money; track,"Declare victory early, but a lake ferry still slows traffic.",Trans-Siberian Railway,unchecked
+72-008,war; new technology; weather or disaster,tense,1900-1945,Europe,weather; track,Lay winter rails across the ice before it melts.,Trans-Siberian Railway,unchecked
+72-009,ceremony or fame,touching,1900-1945,Europe,public,A famous sick guest turns a tiny station into world news.,Tolstoy at Astapovo,unchecked
+72-010,crime; money,tense,1900-1945,Europe,money,Buy armoured cash cars and rent space to private banks.,Russian train robberies,unchecked
+72-011,fraud or scandal; money,outraged,1900-1945,Europe,money; workers,Audit your managers: someone billed for snow clearing in July.,Russian state railway theft inquiry,unchecked
+72-012,wreck,grim,1900-1945,Europe,track,Speed on a high bank saves time but risks derailment.,,unchecked
+72-013,politics or law; daily life,grim,1900-1945,Europe,public,"Carry sealed convict trains for state money, or refuse.",,unchecked
 74-001,opening; town growth,hopeful,1866-1899,Southeast Asia,money; track,"Build a short mine-to-port line first, then grow a network",Malayan railway beginnings,unchecked
 74-002,opening; town growth,hopeful,1866-1899,Southeast Asia,track; money,"Link the inland town to the coast, then extend to better port",Malayan railway beginnings,unchecked
 74-003,ceremony or fame; money,hopeful,1900-1945,Southeast Asia,money; public,Hold a first-sod ceremony to win support once funds are approved,Singapore railway,unchecked
@@ -1093,13 +1280,17 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 87-004,war; wreck,grim,1866-1899,Latin America,track; workers,Send a scout engine ahead to find buried dynamite.,Cuban train dynamitings of 1895,unchecked
 87-005,wreck; politics or law,grim,1900-1945,Latin America,public; money,Overfill a charity train and face mourning and years in court.,Virilla bridge disaster,unchecked
 87-006,wreck; safety,grim,1946-1999,Latin America,workers; public,"Limit excursion crowds and check brakes, or an inquiry blames you.",Kendal crash,unchecked
+87-007,crime; politics or law; money,grim,1830-1860,Latin America,public; money,A petty quarrel becomes a riot; calm the crowd or pay.,Panama watermelon riot,unchecked
+87-008,opening; money,hopeful,1830-1860,Latin America,money; track,Borrow abroad to build a sugar line before rivals do.,Havana to Guines railway,unchecked
+87-009,opening,celebratory,1900-1945,Latin America,track,Link scattered local lines into one island-wide network.,,unchecked
 88-001,opening,neutral,1830-1860,Africa,track,"Start with a short harbour line, the first in the country.",,unchecked
 88-002,opening; town growth,hopeful,1866-1899,Africa,track; rivals,Reach the diamond town before lines from other ports do.,,unchecked
 88-003,animals; oddity or humor; daily life,touching,1866-1899,Africa,workers; public,"Hire a signal baboon: flawless work, but passengers complain at first.",Jack the signal baboon,unchecked
 88-004,war; ceremony or fame,tense,1866-1899,Africa,track; workers,"Free the engine under fire, or lose train and men.",Churchill and the armoured train,unchecked
-88-005,opening; new technology; ceremony or fame,celebratory,1900-1945,other: Zimbabwe and Zambia (then Rhodesia),track; public,Bridge the great falls and sell the dream of Cape to Cairo.,Cape to Cairo railway,unchecked
+88-005,opening; ceremony or fame,celebratory,1900-1945,other: Zimbabwe and Zambia (then Rhodesia),track; public,Bridge a gorge beside the falls and draw tourists.,Cape to Cairo railway,unchecked
 88-006,wreck,grim,1900-1945,Africa,workers; public,Rescue trapped holiday passengers at midnight before hours run out.,,unchecked
 88-007,wreck; safety,grim,1900-1945,Africa,track; money,Replace old spikes and rotten sleepers before a truck breaks loose.,Blaauwkrantz bridge disaster,unchecked
+88-008,ceremony or fame,celebratory,1946-1999,Africa,public,Host the royal train for an hour and please the town.,1947 royal tour of South Africa,unchecked
 89-001,daily life; oddity or humor,comic,1866-1899,Africa,public; money,"Hook passengers to the fish train: cheaper, but reputation stinks",Al-Ahram railway complaints,unchecked
 89-002,daily life; fraud or scandal,neutral,1866-1899,Africa,public; workers,"Family accuses a conductor of overcharging; investigate, apologise or dismiss it",,unchecked
 89-003,daily life,neutral,1866-1899,Africa,public; money,Time trains to meet the river steamer and win connecting traffic,,unchecked
@@ -1150,5 +1341,22 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 97-003,opening,hopeful,1830-1860,Europe,track; workers,Save on staff by making the track guard sell tickets.,Baden State Railway beginnings,unchecked
 97-004,daily life,celebratory,1866-1899,Europe,money; public,Run cheap pleasure trains that sell out by nine.,,unchecked
 97-005,fraud or scandal; wreck,outraged,1866-1899,Europe,public,A paper prints a false wreck toll; correct it fast.,,unchecked
+97-006,opening; money,celebratory,1830-1860,Europe,money; public,"Win over doubters scared of speed, then reap strong profits.",Nuremberg to Fürth first railway,unchecked
+97-007,money; daily life,neutral,1866-1899,Europe,money,Run cooled beer trains nightly for steady freight income.,,unchecked
+97-008,opening; daily life,hopeful,1866-1899,Europe,public; track,Open a mountain branch and sell afternoon trips to city people.,,unchecked
 98-001,money,neutral,1866-1899,other: Austria-Hungary (Bohemia),money; rivals,Cut coal freight rates to win shippers across the border.,,unchecked
+98-002,wreck,tense,1866-1899,other: Austria-Hungary (Bukovina),track,Inspect bridges or watch a span drop under your train.,,unchecked
+98-003,politics or law; oddity or humor,neutral,1866-1899,other: Austria-Hungary; Germany,rivals,Agree on shared railway time or suffer border timetable chaos.,Railway standard time,unchecked
+98-004,opening,hopeful,1866-1899,other: Austria-Hungary (Tyrol and Vorarlberg),track; rivals,Tunnel through the mountain and skip a foreign detour.,Arlberg railway,unchecked
+98-005,weather or disaster,tense,1866-1899,other: Austria-Hungary (Styria and Upper Austria),weather; track,An avalanche buries the line; dig a cutting through deep snow.,,unchecked
+98-006,town growth; ceremony or fame,celebratory,1866-1899,Europe,money; public,Spend big on a grand station to impress the public.,,unchecked
 99-001,wreck; oddity or humor; safety,comic,1866-1899,Europe,workers; track,A drunk foreman leaves rails unbolted; train and supervise your crews.,,unchecked
+99-002,wreck; politics or law,grim,1866-1899,Europe,track; public,A weak cheap bridge fails; face court and stricter rules.,Münchenstein bridge collapse,unchecked
+99-003,weather or disaster; safety,grim,1830-1860,Europe,workers; track,Tunnel fire traps your crew; how many rescuers do you risk?,Hauenstein tunnel disaster,unchecked
+99-004,opening; ceremony or fame,celebratory,1866-1899,Europe,track; public,"Promise guests the summit by a set date, then deliver.",Jungfrau railway,unchecked
+99-005,new technology; oddity or humor,comic,1830-1860,Europe,money; track,Fund a wild balloon railway or wait for proven engines.,Railways up the Rigi,unchecked
+99-006,opening; ceremony or fame,celebratory,1866-1899,Europe,workers; public,Throw a mountain-top party for workers after the first train.,,unchecked
+99-007,ceremony or fame; new technology,celebratory,1866-1899,Europe,track; workers,Two tunnel crews meet underground; celebrate and boost morale.,Gotthard tunnel,unchecked
+99-008,safety,touching,1866-1899,Europe,workers; track,Lose your lead builder mid-tunnel; can the crew finish?,Gotthard tunnel,unchecked
+99-009,opening,celebratory,1866-1899,Europe,track; public,Open the great tunnel and draw travellers from everywhere.,Gotthard tunnel,unchecked
+99-010,daily life; town growth,comic,1861-1865,Europe,workers; public,Make your junction town a hub with a big engine workshop.,,unchecked

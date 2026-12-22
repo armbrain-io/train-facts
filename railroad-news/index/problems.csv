@@ -143,6 +143,100 @@ record_ids,problem,detail,found_by
 56-029; 56-039,company name,"Tokyo streetcar company is Tokyo Electric Railway in 56-029 and Tokyo Railway Company in 56-039; 56-032 says three companies merged in 1906, so these may be different firms.",tagging pass
 62-010,contradiction,Record itself says sources disagree whether four or five locomotives were landed.,tagging pass
 62-012,contradiction,Record itself gives both 18 and 19 October 1869 for the Great Zig Zag opening and first official train.,tagging pass
+100-006; 100-009,company spelling,Westfälische Landes-Eisenbahn / Westfälische Landeseisenbahn: same railway,tagging pass
+128-006; 128-007,overlapping records,Both tell of rain in the first two weeks washing out ballast and trapping two engines on the Siparia line; 128-006 only as a follow-up,tagging pass
+128-003,conflicting dates in record,"event_date is 1914-09-01, but the record says the source's statistics list gives 1 October 1914 as the opening date",tagging pass
+133-001,conflicting figures in record,Le Temps gave the planned line as 130 km; the line as built was about 264 km (record itself notes this),tagging pass
+102-036,planned date used as event date,1900-09-15 is the planned opening date; the record says it is not known whether the line opened that day,tagging pass
+102-037,name missing from people_named,Summary names relief watchman Kipfmüller but people_named is empty,tagging pass
+102-040,name missing from people_named,Summary names fireman Hübner and engine driver Götz but people_named is empty,tagging pass
+128-011; 128-012; 128-013; 128-014; 128-015; 128-016,company named two ways,"Barbados Railway / Bridgetown and St. Andrews Railway: both names are used for the island railway; may be a change of company, so kept separate in tags",tagging pass
+128-017; 128-018; 128-019,company named two ways,Jamaica Railway / Jamaica Government Railway: the line was taken over by the government in 1879; kept separate in tags,tagging pass
+132-003; 132-004; 132-005; 132-006,company named two ways,Nigerian Railway / Nigerian Railway Corporation (1958 record); kept separate in tags,tagging pass
+150-006,spelling,"Same port written Chemulpo (place, railroad) and Jemulpo (summary); tagged as Chemulpo",tagging pass
+150-006; 150-007; 150-008; 150-009,spelling,Same railway written as Seoul-Chemulpo line and Seoul-Chemulpo Railroad; tagged as Seoul-Chemulpo Railroad,tagging pass
+140-007; 140-008; 140-010; 140-012,spelling,"Burma's railways written as Burma Government Railways, Burma railway, and State-owned Burma railways; may be the same system",tagging pass
+133-005,contradiction,"Minister's trip is dated 20 April 1908 by one paper and 22 April by a dispatch, as the record notes",tagging pass
+140-013,contradiction,"Sixty or seventy passengers in the burning coach, but 73 reported hurt",tagging pass
+99-002,contradiction,"Injured count is 132 in one source (41 badly, 91 lightly) and 171 in a later account; both are in the record",tagging pass
+99-002,spelling,Same place written Mönchenstein and Münchenstein,tagging pass
+97-006,spelling,Same city written Nürnberg and Nuremberg,tagging pass
+72-002;72-007,spelling,Likely the same person written Count de Witte and M. de Witte,tagging pass
+98-002,spelling,Same place written Czernowitz and Chernivtsi,tagging pass
+04-012;06-018;03-012;102-003,naming clash,"'Santa Fe' alone may be the Atchison, Topeka and Santa Fe or a Texas company of the same system; the records do not say.",tagging pass
+102-006;175-003;151-020;151-021;151-022;169-006;175-001,naming clash,"'Burlington' alone, both in Nebraska, is probably the Chicago, Burlington and Quincy, which 151-020 also calls Burlington; the records do not say.",tagging pass
+157-004;159-003;16-017;16-002;16-006,naming clash,"16-002 calls the New York Central & Hudson River simply New York Central; 'New York Central' in the 1888, 1895 and 1910 records is probably the same company.",tagging pass
+16-001;16-015;16-002;16-006,naming clash,The Hudson River Railroad named in 1871 and 1882 may be the line of the New York Central & Hudson River; records do not say how they relate.,tagging pass
+151-003;16-018,naming clash,"'Reading Railroad' (1877) and Philadelphia & Reading, called 'the Reading' in 16-018, are probably one company.",tagging pass
+15-007;15-008;14-001;151-004;151-009;16-014,naming clash,New York and Erie (1840s) and Erie Railroad or Railway (1864 on) look like earlier and later names; kept separate as possible predecessor and successor.,tagging pass
+50-033;50-035;50-037;50-043;50-045;50-046;50-012;50-031;50-039,naming clash,k.k. Staatsbahnen (Imperial-Royal State Railways) and 'State Railways' in 1906-1909 are probably the same; 50-012 is only the 1841 plan for state lines.,tagging pass
+125-007;125-008;125-009;125-010;125-005,naming clash,Ferrocarril Central (1867) may be the Central Uruguay Railway in Spanish; the record does not say.,tagging pass
+139-001;139-002;139-003;139-005,naming clash,Ceylon Railway (1860s) and Ceylon Government Railway (1936) may be one railway.,tagging pass
+32-036;32-038;153-013;158-001;158-002;32-030;32-040;32-041;33-017;33-038,naming clash,"'North-western Railway (as printed)', 1846, is probably the London and North Western, which 32-030 describes as about to be formed.",tagging pass
+03-001;04-001;04-003;05-002;06-003;06-011,naming clash,Both are called Katy; the 1944 company has a different legal name and may be a successor or Texas unit.,tagging pass
+71-005;71-015;71-009,naming clash,'Mexican national railroad lines' in the 1926 strike is probably the National Railways of Mexico.,tagging pass
+71-002;112-003,naming clash,"Ferrocarril del Noroeste (Chihuahua, 1910) is probably the Spanish name of the Mexico North Western (1914); no record links them.",tagging pass
+120-006;120-005;120-008,naming clash,The Mukden-Shanhaiguan (Fengshan) line of April 1932 may be the renamed northern part of the Peking-Mukden Railway.,tagging pass
+74-016;74-017;74-018,naming clash,Malayan Railway (1966) and Keretapi Tanah Melayu may be English and Malay names of one railway.,tagging pass
+120-004;120-012;120-003;150-001;150-002,naming clash,"Taiwan's railway in 1895, the 1920s and after 1945 has three names; possibly successive operators, kept separate.",tagging pass
+04-023;06-027,naming clash,"Missouri Pacific (1890) and Missouri Pacific System (1929, with Gulf Coast Lines) may be the same company or a later group.",tagging pass
+06-030;06-006,naming clash,Both are the Cotton Belt; the 'of Texas' company may be a separate legal unit.,tagging pass
+61-015;61-028,naming clash,Same Queenstown line in 1897 and 1963; the short name is probably the same company.,tagging pass
+136-006;136-007;136-008;136-009;136-010;136-011;88-007,naming clash,"'Kowie Railway' is used both for the Grahamstown and Port Alfred company and for its 1895 successor; only 88-007, the same 1911 wreck as 136-011, was joined to the later one.",tagging pass
+103-005,naming clash,The record says the Milano-Saronno e Milano-Erba company became the Ferrovie Nord Milano in 1883; kept separate as earlier and later names.,tagging pass
+131-001;131-002;131-003;131-004;131-005;131-006;131-007;131-008;131-009;131-011;131-016;131-017;96-010,possible successor,131-016 says the western Algerian company was wound up and set up again in November 1881; records before and after are under one name.,tagging pass
+01-013;01-002;01-026,naming clash,"01-013 prints Houston and Red River for the Houston and Texas Central; Galveston and Red River, 1853, may be its earlier name.",tagging pass
+01-031;01-033;01-040;03-010,"same name, different companies",The Texas Southern Pacific of the 1850s and the later Southern Pacific share a name; keep apart.,tagging pass
+158-002;165-005;33-003;33-016;33-021;159-001;153-016,"same name, different companies","Great Northern is used for British, Irish and United States companies; keep apart.",tagging pass
+09-001;09-002;09-007;10-003;10-006,naming clash,"'Central Railroad' near Hanover Junction, Virginia, 1861, is probably the Virginia Central.",tagging pass
+14-007;14-010,naming clash,The 'Baltimore and Washington' at Relay House may be a Baltimore and Ohio line; the record does not say.,tagging pass
+171-006;171-004,naming clash,"Same dog, Jack: 171-004 names the London, Brighton and South Coast Railway, 171-006 says only 'Brighton line'.",tagging pass
+27-011;27-012;27-010;27-013,naming clash,Two early tramways and a later railroad at the Cascades of the Columbia; records do not say which are one line.,tagging pass
+74-001;74-009,possible successor,Perak railway is called the first section of the Malayan system; its link to the Federated Malay States Railways is not stated.,tagging pass
+56-013;56-029;56-039;56-031;56-032,possible successor,56-029 calls Tokyo Electric Railway the former Horse Tramway; links to the Tokyo Railway Company of 1911 are not stated.,tagging pass
+62-009;62-001;62-010;62-011,line and owner,The Sydney Railway Company began the Sydney to Parramatta railway; records do not say it still owned it at opening.,tagging pass
+32-031;32-022,naming clash,"'Rochester Railway (as printed)', 1846, may be the Gravesend and Rochester of 1845.",tagging pass
+107-005;107-001;107-002;107-003,line and owner,The Redondela-Pontevedra line starts from Redondela on the Orense-Vigo line; its owning company is not named.,tagging pass
+86-012;86-013,possible successor,The 1861 state railway and FEPASA (2009) may be the same undertaking under later names.,tagging pass
+87-001;87-006,possible successor,The 1845 Jamaica Railway and the 1957 Jamaica Government Railway may be earlier and later operators.,tagging pass
+23-005;151-004;151-011,possible successor,The Michigan Southern (1859) and Lake Shore (1877) may be connected companies; the records do not say.,tagging pass
+169-004;169-009,naming clash,"'Toledo railroad (as printed)' at Ann Arbor, 1888, may be an earlier name of the Ann Arbor Railroad.",tagging pass
+61-013;62-019,wrongly joined: two different people,"William Shaw: the 61-013 fireman drowned in Tasmania in 1886, so cannot be the William Shaw at Broken Hill in 1915. The index counts them as one; needs two entries.",tagging pass
+169-001;32-021,wrongly joined: probably two different people,"George Wilson: hurt in a Michigan derailment in 1893, and named at a Manchester Free Trade meeting in 1845. Nothing links them; needs two entries.",tagging pass
+01-022;01-036,possibly same person,"William R. Baker, Houston railroad stockholder in 1839, and W. R. Baker, Houston and Texas Central secretary in 1857. Same town and initials, but no record links them.",tagging pass
+01-036;01-032,possibly same person,"W. R. Baker, Houston and Texas Central secretary in 1857, and Mr. Baker in the same company's 1858 stock dispute. First name not given in 01-032.",tagging pass
+01-008;01-015,possibly same person,"Thomas S. Lubbock spoke for the Houston Tap in 1856; Lubbock, first name not given, was agent for the Houston Tap and Brazoria in 1858.",tagging pass
+09-007;09-006;09-012,name used for an engine,"Beauregard: 09-007 is about a locomotive carrying the general's name, not the general in person. It still counts toward the general's three records.",tagging pass
+165-003;88-005,"similar name, different people likely","Earl Grey (1849, Howick) and Lord Grey (1905, Victoria Falls) are 56 years apart; kept separate. First names are not given.",tagging pass
+50-039;50-034;50-042;50-044;50-046,"similar name, kept separate","Adolf Müller at a 1909 Vienna railway staff meeting and Rudolf Müller, the deputy. Different first names as printed; check for a slip.",tagging pass
+33-007;33-010;151-006,"same surname, different people","Burgess of the 1855 English gold robbery and Burgess in the 1877 Zanesville strike record; kept separate, but the names look identical in the index.",tagging pass
+153-017;168-001,"same surname, no link shown","Viscount Haldane, War Secretary in 1911, and Captain Haldane on the 1899 armoured train; kept separate, but the names look identical in the index.",tagging pass
+33-002;165-004,Newcastle station named two ways,"Both records have Queen Victoria opening a Newcastle station on 1850-08-29: one says Central Station, the other High Level station. Probably one event and one station.",tagging pass
+50-003;50-024;50-025;102-024,Salzberg or Salzburg,50-003 says the 1836 privilege was for a line from Vienna to Salzberg. May be a misspelling of Salzburg or a different place; not proven by the record.,tagging pass
+27-010;27-011;27-012;27-013,The Cascades split between Washington and Oregon,"Portage railways on the two banks of the Columbia River. Same stretch of river, but separate lines on separate banks, so left apart.",tagging pass
+09-006;09-012,"Manassas and Manassas Junction, Virginia",Both on the Manassas Gap Railroad in July 1861. Probably the same place.,tagging pass
+04-004;06-001,"Longview and Longview Junction, Texas",Town and a junction near a derailment. The records do not say they are the same stop.,tagging pass
+31-007;33-025,"Euston Grove and Euston, London",Probably the same London and Birmingham terminus; the 1837 record gives only Euston Grove.,tagging pass
+136-006;136-007;136-011;136-012;88-007,Blaauwkrantz gorge and Blaauwkrantz bridge,136-006 is a temporary stop near the gorge before the bridge was in use; the rest concern the bridge.,tagging pass
+56-019;56-020;56-028;56-041,Usui and Usui Pass,56-019 mentions the Usui mountain line; the others name the pass. Probably the same crossing.,tagging pass
+32-007;32-023,"Waltham and Waltham Cross, England",Both on Eastern Counties lines in the 1840s. Probably the same station; not stated.,tagging pass
+86-004;86-009,"Queronque and Queronque bridge, Chile","The 1875 event is at the bridge; the 1986 collision is on the line at Queronque. Same locality, different spots.",tagging pass
+131-001;131-014,"Sainte-Barbe-du-Tlélat and Le Tlélat, Algeria",Probably the long and short name of one junction; no record says so.,tagging pass
+03-014;03-018;04-020,"Pecos River and Pecos River High Bridge, Texas",Line met near the river in 1883; the High Bridge was finished in 1892. Bridge kept apart from the river.,tagging pass
+102-025;151-022,"Kansas City, state not given",102-025 says only Kansas City; 151-022 says Missouri. Probably the same.,tagging pass
+102-024;160-001,"Odessa, country not given",102-024 names a Mrs F. of Odessa without saying which Odessa; 160-001 is in the Russian Empire.,tagging pass
+62-016;62-039,"Hawkesbury River, two spots",Merged as one river. 62-016 is the bridge at Brooklyn; 62-039 is the runaway near Peat's Ferry.,tagging pass
+62-003;62-015,"Randwick, workshops and racecourse",Merged as one Sydney suburb. 62-003 is the workshops; 62-015 only mentions the Randwick races.,tagging pass
+58-001;58-003;58-005;58-006,Tannah and Thana,Merged as two spellings of the town reached from Bombay in April 1853. One spelling should be used in the records.,tagging pass
+58-002;58-014;58-026,Bhore Ghaut and Bhore Ghat,Merged as two spellings of the incline at Khandala. One spelling should be used in the records.,tagging pass
+60-001;58-015;58-030,Kolkata and Calcutta,Merged as the modern and older spelling of one city. The 2008 record rightly uses Kolkata.,tagging pass
+86-002;110-001,"Llai-Llai and Llay-Llay, Chile","Merged. Both records describe the same opening on 1863-09-14, so they may also be duplicate records.",tagging pass
+71-002;112-001,"Juarez and Ciudad Juarez, Mexico",Merged as the border city. 71-002 gives only Juarez as the place the news was reported from.,tagging pass
+103-003;103-004,Mont Cenis and Frejus tunnel,Merged because both records write Frejus / Mont Cenis tunnel for the Bardonecchia to Modane works.,tagging pass
+11-007;11-017,Tennessee River and its bridge at Danville,"Same crossing opposite Danville: a ferry in February 1861, a bridge by November. River and bridge kept apart.",tagging pass
+61-031,"Don and Don Junction, Tasmania",Two ends of one heritage line in the same record; kept apart.,tagging pass
+15-007,"Seaman's mill pond and Seamansville, New York","Pond and village in one record; related names, kept apart.",tagging pass
+33-015;33-018;33-023;165-010,"Victoria, London",Merged as Victoria station: every record concerns the station or the company formed to build it.,tagging pass
 101-001;101-002,possible duplicate,same day (1906-01-01) and same railroad; confirm these are different events,cross-batch check
 111-001;87-005,possible duplicate,same day (1926-03-14) and same railroad; confirm these are different events,cross-batch check
 128-017;87-001,possible duplicate,same day (1845-11-21) and same railroad; confirm these are different events,cross-batch check
