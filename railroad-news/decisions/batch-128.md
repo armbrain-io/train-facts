@@ -62,7 +62,7 @@
 - no report from the time found: 128-021
 - pictures: not searched for want of time: 128-021
 - no report from the time found: 128-022
-- 128-022: the only source opened is a personal website; the place name on the page is a link right after the quoted words ("the worst in Aguadilla"). The railway is not named there and is entered as such.
+- 128-022: the only source opened is a personal website; the place name on the page is a link right after the quoted words ("the worst in Aguadilla"). The railway is not named there, so the field is blank.
 - 128-022: the source puts election day on 6 November 1944; 7 November 1944 was a Tuesday. Not resolved.
 - pictures: not searched for want of time: 128-022
 - no report from the time found: 128-023

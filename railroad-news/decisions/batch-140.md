@@ -14,3 +14,5 @@ Quotes come from the archive's machine-read text; obvious scanning slips are lef
 - 140-012: letter dated Rangoon, 6 June 1939; the orders themselves are not dated.
 - 140-013: telegram dated Delhi, 12 March 1929; event day not given, so month only.
 - Left out: a wild elephant killed charging a train "on the Mekong line" (North Otago Times, 13 February 1909, page 1 supplement). The paper says it was a French-owned line on land the French had taken, so it is outside Siam and Burma.
+- 140-014: telegram dated Delhi, 30 January 1928; the place on the line is not given in this item.
+- 140-015: article printed in December 1934 about a visit the winter before (1933-34); dated to the year of printing. The Daily Mail original was not opened.

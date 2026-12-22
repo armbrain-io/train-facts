@@ -8,3 +8,4 @@
 - 143-006: cable dated May 29 says "yesterday" = 28 May 1959. Early toll 85; 92 dead by 5 June in an Indonesian article citing papers of the time; a Wikipedia list says 185 (seen, not used).
 - 143-007: later source only; no report from the time opened. Date given is the first day of 10-12 July.
 - 143-008: "On Wednesday" before 28 May (Thursday) 1959 = 27 May 1959. Two trains, two records from one item.
+- 143-009, 143-010: archduke's own travel notes in translation; no newspaper report from the time found. Two events of the same day at different places.

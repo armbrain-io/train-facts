@@ -9,3 +9,6 @@
 - 150-009: month is Holmes's arrival and site work (January 1898); the column does not date the meeting with the record keeper.
 - No report from the time opened: 150-006, 150-007, 150-008, 150-009 (Korea Times history columns by Robert Neff, 2021, which quote The Independent and letters).
 - 150-010 to 150-012: from The Korea Review, May 1905 (Project Gutenberg text). "25th inst." = 25 May 1905. Undated items are dated to the month of issue. It is a monthly magazine, not a newspaper, so not listed in reports; no newspaper report from the time found.
+- 150-013 to 150-021: later history columns (Korea Times 2018; Taipei Times 2024); no report from the time opened.
+- 150-018: the column links the pilgrimage to the sugar line but does not say how many pilgrims rode it; summary says so in effect.
+- 150-020, 150-021: riders' names stay in the quotes only; they are private people, so people_named left blank.

@@ -18,7 +18,7 @@
 - 130-009 to 130-014 withdrawn: the same six Al-Ahram stories of 1881, 1886 and 1896 were found already recorded as 89-001 to 89-006. The numbers are left unused.
 
 ## Sites
-- paperspast.natlib.govt.nz: the fetch tool was turned away by the site's bot protection; the shared browser opened the same pages normally with no check shown, and only the browser was used after that.
+- paperspast.natlib.govt.nz: the fetch tool was turned away by the site's bot protection; the shared browser opened the same pages normally with no check shown, and only the browser was used after that. At about 06:24 UTC two search pages in the browser showed a human security check (Imperva). It was not touched and no further pages were opened on the site from this helper after that round; story searches for Libya and Morocco were lost to it.
 - WebSearch and WebFetch hit their hourly limits for much of the session.
 - The remote browser window was shared with other helpers and locked at times.
 

@@ -18,3 +18,8 @@ All quotes are Papers Past machine-read text, copied with its reading errors lef
 - 147-007: printed 7 Sept 1960 and says "last week", which could be late August or early September, so year only.
 - searched, none found: Iceland. One Papers Past search (iceland railway reykjavik) gave no railway event.
 - "News from Oversea" (Southland Times, 15 Jan 1907) and "Items" (Oamaru Mail, 22 Jan 1886) opened and dropped: no Danish railway news.
+
+## Blocked
+- Papers Past (paperspast.natlib.govt.nz) showed a security check at about 06:26 UTC and then refused the browser. The check was not touched and no other route was tried after the refusal was read.
+- WebSearch was rate limited (429) at 05:55-05:59 UTC, and the hourly WebFetch limit was used up.
+- Leads seen in search lists only, NOT opened: Train Falls Into Sea (Feilding Star, 13 Sept 1928, Finland); Collision in Fog (Evening Star, 7 Oct 1938, Finland); Finland (Hawera Star, 6 Aug 1924).

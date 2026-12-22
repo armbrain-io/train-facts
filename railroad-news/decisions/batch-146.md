@@ -18,3 +18,11 @@ All quotes are Papers Past machine-read text, copied with its reading errors lef
 - "Swedish Train Smash" (Manawatu Times, 11 June 1923) was opened and dropped: the text describes the Amur railway, not Sweden.
 - 1955 death of a Swedish diplomat (Evening Post, 5 Jan 1955) dropped: it happened in France.
 - Coordinates left blank: no map page was opened.
+- 146-009: letter from Stockholm dated early October (day misread by the machine as "S"), printed 10 Nov 1933; the sighting is only "recently", so year only. Station "Torluna" and railway "Yaesteraas" in the machine-read text are taken as Tortuna and Västerås; the original print should be checked.
+- 146-002: second paper added; its text is nearly identical, so both likely copied one source.
+- "Railway Disaster in Finland" (Poverty Bay Herald, 19 Jan 1921) opened and dropped: Luga to Novgorod is in Russia.
+
+## Blocked
+- Papers Past (paperspast.natlib.govt.nz) showed a security check at about 06:26 UTC and then refused the browser. The check was not touched and no other route was tried after the refusal was read.
+- WebSearch was rate limited (429) at 05:55-05:59 UTC, and the hourly WebFetch limit was used up.
+- Leads seen in search lists only, NOT opened: Norway's New Railway (Taranaki Herald, 8 Feb 1910); Humours of Royal Visits (Marlborough Express, 1 May 1909); Caught on a Railway Bridge (Wairarapa Daily Times, 15 Apr 1910).

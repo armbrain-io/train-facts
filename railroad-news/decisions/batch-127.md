@@ -1,0 +1,51 @@
+# Batch 127: judgment calls and log
+
+- The browser window is shared with other helpers, so each page was read from the answer of the call that opened it, after checking its address.
+- Papers Past: showed a human check in the browser; skipped completely.
+- Trove: answered with a bot-protection denial page; skipped.
+- NewspaperSG: could not be read (robots file unreachable).
+- La Tribuna (Honduras): "Your request was blocked"; no other route tried.
+- Semanario Universidad (Costa Rica): "Please wait while your request is being verified"; skipped.
+- La Nación (Costa Rica): article is for subscribers; skipped.
+- WebFetch hit its hourly limit; WebSearch was rate-limited for much of the hour.
+- 127-001: the newspaper text was read as a transcription on panamarailroad.org, not on a scan; page number not given there. "first_reported" means the earliest report opened, not proof that no paper was earlier.
+- 127-001: Panama was then part of New Granada; country is given as today.
+- 127-001: the Deseret News of 2 July 1856, page 3, "The Accident at Panama", was opened (newspapers.lib.utah.edu details id 2573140) but its text did not show, so it is not listed as a report.
+- pictures: not searched for want of time: 127-001
+- no report from the time found: 127-002
+- 127-002: Panama was then a state of New Granada; country is given as today.
+- 127-002: the two sources disagree on the start: the article says the seller was not hit by the shot, the memoir says a local man was killed by it.
+- 127-002: both accounts are told from the American side and use the language of their day; writers should use the inquiry and local voices with care.
+- pictures: not searched for want of time: 127-002
+- no report from the time found: 127-003
+- 127-003: written from memory years later; her age and the prices are hers alone. Same riot as the record before this one, kept apart because it is the traveller's own story.
+- pictures: not searched for want of time: 127-003
+- no report from the time found: 127-004
+- 127-004: the earlier railway section opened on 19 July 1880 "para conmemorar el nacimiento de Barrios" (his birthday); 19 July is the same day of the year.
+- pictures: not searched for want of time: 127-004
+- no report from the time found: 127-005
+- 127-005: the reason given ("nacimiento") is a birthday; the summary follows the article.
+- pictures: not searched for want of time: 127-005
+- no report from the time found: 127-006
+- 127-006: the two articles differ: "ocho o más pesos" (eight or more) in one, "más de ocho pesos" (more than eight) in the other.
+- pictures: not searched for want of time: 127-006
+- no report from the time found: 127-007
+- 127-007: the page does not say which line; 60 miles probably means the Northern line, but that is not stated, so railroad is blank.
+- pictures: not searched for want of time: 127-007
+- no report from the time found: 127-008
+- pictures: not searched for want of time: 127-008
+- no report from the time found: 127-009
+- pictures: not searched for want of time: 127-009
+- no report from the time found: 127-010
+- pictures: not searched for want of time: 127-010
+- no report from the time found: 127-011
+- pictures: not searched for want of time: 127-011
+- no report from the time found: 127-012
+- pictures: not searched for want of time: 127-012
+- no report from the time found: 127-013
+- 127-013: the Spanish page was read with WebFetch at 06:01 UTC; the browser was later refused ("Your request was blocked"), and no other route was tried.
+- 127-013: a La Prensa line of 15 March 1926 is quoted on that page but the paper itself was not opened, so it is not in reports.
+- pictures: not searched for want of time: 127-013
+- no report from the time found: 127-014
+- 127-014: only Wikipedia was opened for this; its spelling "Chinadega" is kept in the quote.
+- pictures: not searched for want of time: 127-014
