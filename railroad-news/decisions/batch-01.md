@@ -1,3 +1,10 @@
 - 01-001 date: letter dated Harrisburg, Dec. 25, 1852 says steam was raised "yesterday" = 24 December 1852.
 - 01-002 date: the paper of 24 September 1853 says the adjourned meeting was "on the 16th instant". The company names are given in the paper as the Harrisburg road and the Red River road.
 - 01-003 date: item stands under the paper's own dateline Wednesday, January 25, 1860; "Monday afternoon" = 23 January 1860. The weekly reprinted it 1 February. The printed word for the injured man is a racial term of the time; the summary uses modern wording.
+- 01-004 date: paper of 17 July 1858 says "on the 29th ult." = 29 June 1858. The Marshall paper took its account from the Houston Telegraph.
+- 01-005 date: the weekly of 2 September 1857 reprints two notices. The one dated Wednesday 26 August says the first earth will be thrown up "to-morrow"; the later one says ground was to be broken "on yesterday morning" = Thursday 27 August 1857.
+- 01-006 date: notice under Wednesday 26 August 1857 says the council acted "on Monday afternoon" = 24 August 1857; the dateline is inferred from the neighbouring notices, so confidence medium.
+- 01-007 date: item stands under the dateline Friday, October 24, 1856 and says "this morning".
+- 01-008 date: report is headed "Sandy Point, Brazoria Co., June 25, '56".
+- no report from the time found: 01-009 (told in a company history printed 1 June 1859)
+- 01-011 date: item under Friday, February 10, 1860 says "yesterday" = 9 February 1860.
