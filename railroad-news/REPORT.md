@@ -1,22 +1,22 @@
 # Railroad news: running totals
 
-Updated 2026-12-22 05:25 UTC. Batches not marked done are unchecked.
+Updated 2026-12-22 05:31 UTC. Batches not marked done are unchecked.
 
 - batches done: 0
 - batches not done: 32
-- records: 242
+- records: 251
 - removed: 0
-- events with a report from the time: 62
+- events with a report from the time: 66
 - events with two papers: 8
-- reports: 95
+- reports: 100
 - pictures: 3
 
 ## Events by type
 
-- wreck: 78
+- wreck: 82
 - opening: 45
-- scandal: 34
-- business: 24
+- scandal: 35
+- business: 28
 - daily life: 21
 - first run: 20
 - storm: 6

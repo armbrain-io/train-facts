@@ -1,0 +1,5 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+32-001,1840-08-07,day,"Howden, East Riding of Yorkshire",Britain,,,Hull and Selby Railway,wreck,,5,,,,,A large casting fell from a wagon near Howden and threw passenger coaches off the line. Five people were killed.
+32-002,1840-10-25,day,"Faringdon Road, Berkshire",Britain,,,Great Western Railway,wreck,,1,4,,,,A train ran past the end of the open line at Faringdon Road with the driver asleep at the controls. One person was killed and four were hurt.
+32-003,1840-11-10,day,"Bromsgrove, Worcestershire",Britain,,,Birmingham and Gloucester Railway,wreck,,2,,,,,A locomotive boiler exploded at Bromsgrove. Two people were killed.
+32-004,1841-12-24,day,"Sonning Cutting, Berkshire",Britain,,,Great Western Railway,wreck,,8,17,,,,After heavy rain a train ran into a landslide in Sonning Cutting on Christmas Eve. The usual count is eight dead and seventeen hurt.

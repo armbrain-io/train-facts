@@ -14,3 +14,8 @@
 - no report from the time found: 01-015 (told by a friendly paper on 1 June 1859; the story of who spread the rumor is that paper's claim)
 - 01-016 date: undated in the report beyond being before 1 June 1859; "1859" is worked out from its place after the April 1859 opening and could be slightly early.
 - 01-017 date: month the third annual report was discussed in the paper; the report's own date was not seen.
+- 01-019 date: act printed with "Approved, December 16th, 1836". The seat of government was Columbia, as shown by the paper's other official papers. "No railroad was built" rests on a 1907 paper read through a summary, no verbatim quote.
+- 01-020: notice is a paid announcement signed B. T. Archer, dated Houston, June 30, 1837 ("held this day").
+- 01-021: the event is the editorial itself, so event date = print date.
+- 01-022 date: notice says "On the 20th of December, AD 1839". It carried a first run mark of 24 December; the copy opened is 4 January 1840. The fourth director's name (William ...) is hidden by the binding and left out.
+- 01-023 date: item under Friday, September 17, 1858; the appointment day itself is not given.
