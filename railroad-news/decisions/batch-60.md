@@ -9,3 +9,9 @@
 - Pictures: not searched for lack of time (not the same as "none found").
 - 60-002: no report from the time found.
 - 60-003: no report from the time found.
+
+- Second pass, 22 Dec from 08:26 UTC: most new records rest on the Indian railway enthusiasts' history pages (irfca.org), one line per event; no report from the time found for them. Dawn, ThePrint and Dawn (Lahore) reports are from the time.
+- Ghotki 2005: three tolls kept as separate facts (130 first report, 164 hospitals, 128 railway), all from the same Dawn page.
+- Boat Mail 1964: sources differ on the number drowned; both kept.
+- The shared web page budget ran out several times; the farmer who won a train (2017), Dhaka metro (2022) and Samjhauta Express pages were not opened and are in leads.
+- Pictures: not searched. Coordinates blank: not on an opened page.

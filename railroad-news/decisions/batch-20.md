@@ -57,3 +57,6 @@
 - no report from the time found: 20-027
 - 20-027: notes wording "still burning when help came" is not on the page
 - stopped below 40 because the shared WebFetch budget ran out; status left at working
+- no report from the time found: 20-028
+- no report from the time found: 20-029
+- no report from the time found: 20-030

@@ -31,3 +31,51 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 83-004,country,Argentina,,1948,https://api.parliament.uk/historic-hansard/commons/1948/feb/16/anglo-argentine-trade-agreement,parliament record,,
 83-001,killed,"up to 236, reported four days later",,1970,https://paperspast.natlib.govt.nz/newspapers/CHP19700205.2.85,newspaper of the time,,
 83-001,first_reported,"1970-02-05, Press (Christchurch); earliest report opened, not the first printed",,1970,https://paperspast.natlib.govt.nz/newspapers/CHP19700205.2.85,newspaper of the time,,
+83-005,event_date,1917-09-24,,1917,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,Entre el 24 de septiembre y el 17 de octubre de 1917 una huelga unió a L.F. con la Federación Obrera Ferroviaria,Between 24 September and 17 October 1917 a strike united La Fraternidad with the Railway Workers’ Federation
+83-005,place,Argentina,,1917,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-005,country,Argentina,,1917,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-005,railroad,British-owned railways in Argentina,,1917,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-005,people_named,"Roque Seisdedos, worker killed at Justo Daract",,1917,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-005,killed,1,people,1917,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-005,how_it_ended,The main strike ended on 17 October 1917.,,1917,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-006,event_date,1950-11-15,,1950,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-006,place,Argentina,,1950,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-006,country,Argentina,,1950,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-006,railroad,Argentine state railways,,1950,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-006,people_named,"Juan Domingo Perón, President",,1950,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-006,how_it_ended,The deal was cancelled in December and leaders were jailed.,,1950,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,una huelga por reclamos salariales que se extendió por nueve días,a strike over wage demands that lasted nine days
+83-007,event_date,1951-01,,1951,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,comenzó una nueva huelga para reclamar la libertad de los dirigentes presos,a new strike began to demand the release of the jailed leaders
+83-007,place,Argentina,,1951,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-007,country,Argentina,,1951,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-007,railroad,Argentine state railways,,1951,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-007,how_it_ended,The strike was declared illegal; 300 workers stayed in jail.,,1951,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-008,event_date,1961-10-26,,1961,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-008,place,Argentina,,1961,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-008,country,Argentina,,1961,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-008,railroad,Ferrocarriles Argentinos,,1961,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,200 mil ferroviarios fueron a la huelga contra la “reestructuración” del sector,"200,000 railway workers went on strike against the “restructuring” of the sector"
+83-008,people_named,"Arturo Frondizi, President",,1961,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-008,how_it_ended,"Leaders made a deal in late December; about 54,000 jobs were lost.",,1961,https://www.pagina12.com.ar/diario/sociedad/subnotas/232233-65512-2013-10-27.html,news outlet,,
+83-009,event_date,1951-11,,1951,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,"a comienzos de los ´50, los dos trenes fueron llevados a la línea sur",at the start of the ’50s the two trains were moved to the southern line
+83-009,place,"Plaza Constitución, Buenos Aires, to Mar del Plata",,1951,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-009,country,Argentina,,1951,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-009,railroad,General Roca Railway,,1951,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-009,how_it_ended,Floods in 2015 stopped the train for good.,,1951,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-010,event_date,1954,,1954,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,Aún se recuerda aquel viaje,That trip is still remembered
+83-010,place,Buenos Aires to Mar del Plata,,1954,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-010,country,Argentina,,1954,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-010,railroad,General Roca Railway,,1954,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-010,people_named,"Gina Lollobrigida, actress",,1954,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-011,event_date,2005,,2005,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,"En el 2005, la formación se convirtió en El Tren del Alba",In 2005 the train became the Dawn Train
+83-011,place,Buenos Aires to Mar del Plata,,2005,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-011,country,Argentina,,2005,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-011,railroad,Ferrobaires,,2005,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-011,people_named,Diego Maradona; Evo Morales; Emir Kusturica,,2005,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-012,event_date,2015,,2015,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-012,place,"Salado river, Buenos Aires province",,2015,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-012,country,Argentina,,2015,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-012,railroad,Ferrobaires,,2015,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-012,how_it_ended,El Marplatense did not come back.,,2015,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,jamás volvió a rodar el añorado El Marplatense.,the much-missed El Marplatense never ran again.
+83-013,event_date,2017-07-03,,2017,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,"Cuando el 3 de julio de 2017, el tren volvió a llegar a Mar del Plata","When, on 3 July 2017, the train again reached Mar del Plata"
+83-013,place,Mar del Plata,,2017,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-013,country,Argentina,,2017,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,
+83-013,railroad,Trenes Argentinos,,2017,https://www.lanacion.com.ar/sociedad/el-marplatense-el-triste-final-del-tren-de-lujo-que-llevo-al-jet-set-y-que-hoy-esta-olvidado-en-un-nid18012022/,news outlet,,

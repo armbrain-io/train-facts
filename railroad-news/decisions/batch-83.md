@@ -15,3 +15,8 @@
 - santafe.gob.ar hemeroteca: server error on both pages tried.
 - Mendoza flood, 11 January 1934: the New Zealand Herald report opened (13 January 1934, page 11) did not mention a railway, so no record; see leads.
 - Stopped early: the hourly limit on page fetches ran out at about 06:01 UTC and resets at 07:00, after the 06:52 stop. The one browser window was in use by another helper.
+
+- 1917 strike: the page gives no date for the death of Roque Seisdedos; the date in the record is the start of the strike.
+
+- Dawn Train: the page gives only 2005 (it was run for the fourth Summit of the Americas), so year precision. Marplatense first trip: month from the photo caption on the page.
+- Lollobrigida trip: year from a video caption on the page, not from the article text.

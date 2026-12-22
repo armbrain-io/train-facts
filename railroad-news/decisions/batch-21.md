@@ -29,3 +29,7 @@
 - scan not viewed: 21-014 (machine-read text)
 - scan not viewed: 21-015 (machine-read text)
 - scan not viewed: 21-016 (machine-read text)
+- no report from the time found: 21-017
+- 21-017: "back of a regular train" follows the page: southbound train 38
+- 21-017: no exact sentence kept from the page
+- no report from the time found: 21-018

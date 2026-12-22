@@ -1,3 +1,56 @@
 # Batch 22 decisions
 
 - not started: WebFetch hourly budget ran out; leads listed, none opened
+- no report from the time found: 22-001
+- 22-001: the page calls the company Georgia Central; the usual name is Central of Georgia
+- no report from the time found: 22-002
+- no report from the time found: 22-003
+- 22-003: Amtrak start date from the Amtrak history page
+- no report from the time found: 22-004
+- no report from the time found: 22-005
+- no report from the time found: 22-006
+- no report from the time found: 22-007
+- 22-007: event date is the derailment; explosion 24 February
+- no report from the time found: 22-008
+- 22-008: 1993 is the year of the film; the crash itself may have been filmed that year or before, not stated
+- no report from the time found: 22-009
+- no report from the time found: 22-010
+- no report from the time found: 22-011
+- 22-011: "paid millions" follows the page: a $6.7 million cash offer and then a $6.7 million deal
+- 22-011: route ends are general knowledge, check
+- no report from the time found: 22-012
+- 22-012: source is a Trains magazine article of January 1951, printed about ten weeks later, not a newspaper
+- no report from the time found: 22-013
+- 22-013: Ed Ball named from the article title
+- 22-013: "both sides expected": the page says originally expected to last a few weeks
+- no report from the time found: 22-014
+- 22-014: the summary read gives no cause, so none is stated
+- no report from the time found: 22-015
+- 22-015: day not given in what was read
+- scan not viewed: 22-016 (machine-read text)
+- 22-016: "Sunday" before Monday 19 May 1986 is 18 May
+- 22-016: wire service story
+- scan not viewed: 22-017 (machine-read text)
+- scan not viewed: 22-018 (machine-read text)
+- 22-018: "Saturday" after Thursday 23 July 1964 is 25 July
+- scan not viewed: 22-019 (machine-read text)
+- 22-019: railroad not named on the page beyond the nickname Tweetsie
+- 22-019: event is the telling of the story, in the paper of 9 May 1963
+- no report from the time found: 22-020
+- no report from the time found: 22-021
+- 22-021: "thirteen years" and "vice president" are not on the page: see fix
+- no report from the time found: 22-022
+- 22-022: filed under the engine's home base
+- no report from the time found: 22-023
+- 22-023: year 1976 inferred from context by the reader of the page
+- 22-023: place is the area of the program, exact shop not given
+- 22-023: "still in pieces" is loose
+- no report from the time found: 22-024
+- 22-024: no exact sentence kept from the page
+- 22-024: "for the day" is loose: the page says renamed Clinchfield 676
+- scan not viewed: 22-025 (machine-read text)
+- 22-025: first initial W. E. from his son "W. E. Jr."
+- 22-025: date is the month of the paper
+- no report from the time found: 22-026
+- 22-026: the magazine is openly on the side of the company
+- 22-026: "hardly slowed down": the page says business reached about 90 percent of the level before the strike

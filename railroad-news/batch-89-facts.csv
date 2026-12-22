@@ -32,3 +32,44 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 89-008,people_named,Mohammed VI; Emmanuel Macron,,2018,https://www.railwaygazette.com/africa/africas-first-high-speed-line-inaugurated/47556.article,trade press,,
 89-008,money,22.9bn dinar (as printed),,2018,https://www.railwaygazette.com/africa/africas-first-high-speed-line-inaugurated/47556.article,trade press,,
 89-008,first_reported,"Railway Gazette International, 16 November 2018",,2018,https://www.railwaygazette.com/africa/africas-first-high-speed-line-inaugurated/47556.article,trade press,,
+89-009,event_date,1939,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-009,place,"Oued Mengoub, near Souk Ahras",,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-009,country,Algeria,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-009,railroad,Oued-Kébérit to Souk-Ahras line,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-009,how_it_ended,Traffic was back 94 hours after the collapse.,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,"Quatre-vingt-quatorze heures après l'effondrement constaté un dimanche soir, la circulation était rétablie.","Ninety-four hours after the collapse was noted on a Sunday evening, traffic was restored."
+89-010,event_date,1933,,1933,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-010,place,Algiers,,1933,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-010,country,Algeria,,1933,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-010,railroad,Algerian State network; P.-L.-M. Algérien,,1933,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-010,money,receipts down 77 million francs (1931) and 45 million (1932),,1933,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,"Le déficit des chemins de fer algériens, qui allait s'aggravant chaque semaine, appelait des mesures énergiques.","The deficit of the Algerian railways, which was worsening every week, called for energetic measures."
+89-011,event_date,1936-01-14,,1936,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,"La médaille d'honneur des chemins de fer a été décernée aux agents, sous-agents et ouvriers des réseaux","The railway medal of honour was awarded to agents, sub-agents and workers of the networks."
+89-011,place,"Paris, for railway staff in Algeria",,1936,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-011,country,Algeria,,1936,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-011,railroad,Chemins de fer algériens de l'État,,1936,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-011,people_named,Pierre Lamothe; Marguerite Masson; Fernand Martin; Clémence Piétri,,1936,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-012,event_date,1903-06-24,,1903,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-012,place,"Paris, for the Oran to Arzew line",,1903,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-012,country,Algeria,,1903,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-012,railroad,Société de chemins de fer algériens,,1903,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-012,money,"loss of 25,218.95 francs",,1903,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-012,how_it_ended,The board asked for a state buy-out.,,1903,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,Le conseil d'administration a demandé aux Pouvoirs publics de faire prononcer le rachat de son réseau par l'État.,The board asked the public authorities to have the State buy back its network.
+89-013,event_date,1874-05-07,,1874,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,Est déclaré d'utilité publique l'établissement d'un chemin de fer de Bône à Guelma.,The building of a railway from Bône to Guelma is declared to be of public use.
+89-013,place,Bône to Guelma,,1874,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-013,country,Algeria,,1874,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-013,railroad,Bône to Guelma Railway,,1874,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-013,people_named,"Ernest Goüin, builder",,1874,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-014,event_date,1878-03,,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,"a obtenu, après de longs pourparlers avec le bey, la concession définitive","obtained, after long talks with the Bey, the final concession"
+89-014,place,Tunis,,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-014,country,Tunisia,,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-014,railroad,Bône to Guelma Railway,,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-014,people_named,"Charles Géry, company president; the Bey of Tunis",,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-015,event_date,1878-06-27,,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-015,place,"Paris, on the Bône to Guelma line",,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-015,country,Algeria,,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-015,railroad,Bône to Guelma Railway,,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-015,people_named,"Charles Géry, company president",,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-015,money,"1,809 francs a day",,1878,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,"En mai 1878, la recette a été de 1.809 fr. par jour, soit 7,502 fr. par kilomètre.","In May 1878 takings were 1,809 francs a day, or 7,502 francs a kilometre."
+89-016,event_date,1879-04-14,,1879,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,"Hier, lundi 14 avril, a eu lieu","Yesterday, Monday 14 April, there took place"
+89-016,place,Tunis,,1879,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-016,country,Tunisia,,1879,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,
+89-016,railroad,Bône to Guelma Railway,,1879,https://www.entreprises-coloniales.fr/afrique-du-nord/Bone-Guelma+prolong.pdf,newspaper,,

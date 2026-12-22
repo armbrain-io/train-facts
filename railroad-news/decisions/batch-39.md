@@ -62,3 +62,11 @@
 - 39-041: date is that of the broadcast.
 - rte.ie/archives/2019/0224 and 2026/0927 pages failed to load (client error); not used.
 - RTÉ Archives pages describe broadcasts of the time; they are source_type news outlet, not newspaper reports, so they are not in the reports file.
+
+- no report from the time found: 39-042
+- 39-042: the ten deaths happened in the fire, not on the railway, so killed is left blank.
+- 39-042: "tattie hokers" is a general term for Irish potato pickers, not on the page.
+
+- no report from the time found: 39-043
+- 39-043: the Echo text says 16 October, its photo caption 6 October, and RTÉ says September 1923; the text date is used.
+- no report from the time found: 39-044
