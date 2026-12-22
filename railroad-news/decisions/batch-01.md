@@ -1,0 +1,3 @@
+- 01-001 date: letter dated Harrisburg, Dec. 25, 1852 says steam was raised "yesterday" = 24 December 1852.
+- 01-002 date: the paper of 24 September 1853 says the adjourned meeting was "on the 16th instant". The company names are given in the paper as the Harrisburg road and the Red River road.
+- 01-003 date: item stands under the paper's own dateline Wednesday, January 25, 1860; "Monday afternoon" = 23 January 1860. The weekly reprinted it 1 February. The printed word for the injured man is a racial term of the time; the summary uses modern wording.

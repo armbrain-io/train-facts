@@ -1,1 +1,12 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+19-001,event_date,1831-06-17,,1831,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-001,place,"Charleston, South Carolina",,1831,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-001,country,United States,,1831,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-001,railroad,South Carolina Canal and Railroad Company,,1831,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,the first engine of the South Carolina Canal and Railroad Company,
+19-001,killed,1,,1831,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-002,event_date,1837-08-11,,1837,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-002,place,"Suffolk, Virginia",,1837,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-002,country,United States,,1837,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-002,railroad,Portsmouth and Roanoke Railroad,,1837,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-002,killed,3,,1837,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,
+19-002,people_named,Ely family,,1837,https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880),wikipedia,,

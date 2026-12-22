@@ -4,3 +4,5 @@
 - 05-002: report is datelined Dallas, October 27, 1907, but the day of the wreck itself was not confirmed; dated to the month. Text is a volunteer transcription of the Marlin Democrat, not the scan: scan not viewed.
 - no report from the time found: 05-003 (open archives only; the archive holding one blocks WebFetch). Rests on Wikipedia alone.
 - WebFetch hourly limit was used up at about 05:05 UTC (shared by all sessions); no page could be opened until 06:00 UTC.
+- WebSearch also returned rate-limit errors at 05:04 and again at 05:06 UTC after a wait. Stopped at 3 records. 24 unopened pages are in leads-05.csv to start from when fetches return.
+- Validator ran OK. No independent checker run; batch is unfinished.

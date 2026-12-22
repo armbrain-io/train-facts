@@ -1,2 +1,44 @@
 # Batch 61 decisions
 
+- no report from the time found: 61-001
+- no report from the time found: 61-002
+- no report from the time found: 61-003
+- no report from the time found: 61-004
+- no report from the time found: 61-005
+- no report from the time found: 61-006
+- no report from the time found: 61-007
+- no report from the time found: 61-008
+- no report from the time found: 61-009
+- no report from the time found: 61-010
+- no report from the time found: 61-011
+- no report from the time found: 61-012
+- no report from the time found: 61-013
+- no report from the time found: 61-014
+- 61-014/61-005: sources differ on when the state took over the Launceston and Western Railway (Wikipedia 31 Oct 1873; Companion to Tasmanian History 1888). 1873 used; the State Library page also gives 1873.
+- no report from the time found: 61-015
+- no report from the time found: 61-016
+- no report from the time found: 61-017
+- no report from the time found: 61-018
+- no report from the time found: 61-019
+- 61-019: degrees converted from 37 47 17 S, 144 49 57 E on the Wikipedia page.
+- no report from the time found: 61-020
+- no report from the time found: 61-021
+- no report from the time found: 61-022
+- no report from the time found: 61-023
+- no report from the time found: 61-024
+- no report from the time found: 61-025
+- no report from the time found: 61-026
+- no report from the time found: 61-027
+- no report from the time found: 61-028
+- no report from the time found: 61-029
+- no report from the time found: 61-030
+- no report from the time found: 61-031
+- no report from the time found: 61-032
+- 61-032: last passenger train is 18 July 1978 (Companion to Tasmanian History) or 28 July 1978 (railtram.com.au); filed by month.
+- no report from the time found: 61-033
+- no report from the time found: 61-034
+- Web budget: the shared WebFetch allowance (400 an hour for all agents) ran out at about 05:04 UTC and WebSearch was rate limited at the same time.
+- Blocked and not opened: trove.nla.gov.au, paperspast.natlib.govt.nz. Search also listed other hosts for the same archive (dynamic-rsnz.natlib.govt.nz, slbrartest.natlib.govt.nz); not used, since they are copies of a blocked site.
+- Coordinates left blank except 61-019: no map source opened.
+- Rows with an empty exact_quote: the page was opened and states the fact, but no verbatim sentence was returned.
+- pictures: searched on opened pages, none with a clear picture page found so far.
