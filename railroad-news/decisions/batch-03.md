@@ -24,3 +24,6 @@
 - 03-023: dated by the report of the affirmed judgment. killed/injured refer to the accident about two years earlier.
 - 03-024 to 03-026: one front-page survey of 1878-09-23; dated by print month.
 - historicforney.org ?p=4097 now gives page not found. home.nps.gov (1885-86 strikes) did not load in 50 seconds.
+
+## Checker pass, 2026-12-22T09:26:39Z
+- Fetch budget (shared by all agents) ran out. 13 of 25 records are rechecked against reopened sources. Still to reopen: 03-002, 03-003, 03-004, 03-005, 03-019, 03-020, 03-021, 03-022, 03-023, 03-024, 03-025, 03-026.

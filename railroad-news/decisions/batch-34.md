@@ -75,3 +75,10 @@
 - Commons file pages would not open, so there are few or no picture rows.
 - Not checked by a second person or session.
 - Most openings rest on one Wikipedia year page each.
+
+- Checker, 22 Dec 2026: 34-031 a second page gives 13 dead against the paper's 12; both kept.
+- Checker: 34-038 the paper's masthead reads South Wales Echo; its date is still worked out, not printed. Parliament spoke of the accident on Monday 14 August 1893, which fits.
+
+- Checker: 34-020 redated from 21 to 22 December 1894 on The Spectator (29 December 1894) and Wikipedia; tolls 13, 19 (first reports) and 14 kept apart.
+- Checker: 34-009 later toll of 75 added.
+- Checker: all 38 records' pages reopened 22 Dec 2026. Still single-source for most openings.

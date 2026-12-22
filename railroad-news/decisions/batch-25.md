@@ -60,3 +60,9 @@
 - Commons file pages would not open, so there are few or no picture rows.
 - Not checked by a second person or session.
 - Blocked: pubs.lib.uiowa.edu (bot check), left alone.
+
+## Second-session check, 2026-12-22
+- Not yet reopened, web-fetch budget ran out: 25-008, 25-009, 25-026, 25-027, 25-030 to 25-033, 25-035 to 25-039, 25-041 to 25-043; 25-040 in part.
+
+## Second-session check, 2026-12-22
+- 25-038 now reopened and matched.

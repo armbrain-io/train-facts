@@ -16,3 +16,9 @@
 - Clayton Tunnel and Lewisham: railway names come from headlines cited on the page, not from its text.
 - Period words and headline ideas are the researcher's own suggestions, not taken from papers.
 - Left out because the page answer did not confirm the date: Royal Border Bridge opening, Royal Albert Bridge opening, Fleet sewer burst, Leopold Redpath fraud. See leads.
+
+## Second-session check, 2026-12-22
+- 33-001 (Britannia Bridge) had the writing notes of 33-020 (Clayton Tunnel). Put back; the reworded Clayton note now sits in 33-020.
+
+## Second-session check, 2026-12-22
+- 33-002 to 33-019 and 33-021 to 33-040 still not reopened, and 33-001 reopened by nobody on record: web-fetch budget ran out. Offline only: main rows agree with fact rows.

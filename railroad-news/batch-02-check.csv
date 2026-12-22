@@ -44,3 +44,12 @@ id,field,old value,new value,reason
 02-010,record,partial,fixed,"Page reopened; cow, wrecked cars, injured and quotes match. Missing quotes added."
 02-011,record,partial,ok,Page reopened; five roads and the quote match.
 02-012,record,partial,fixed,"Page reopened; 21 Nov, three horses killed, engineer bruised and quotes match. Missing quotes added."
+02-021,record,,ok,"Page reopened; all six quotes are there word for word (492 of about 6,000 dead, 200 more suspected, 105 by 14 Sept, spread along the railways). no report from the time found"
+02-020,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch."
+02-022,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; no reports row."
+02-023,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; no reports row."
+02-024,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; no reports row."
+02-025,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; no reports row."
+02-013,facts.injured.exact_quote,,Another man was severely wounded.,Fact row had no quote; copied from the reopened page.
+02-013,facts.how_it_ended.exact_quote,,The trains will be delayed a day or two.,Fact row had no quote; copied from the reopened page.
+02-013,record,partial,fixed,"Page reopened; cow, damaged engine, one killed, one severely wounded, delay and both quotes match. Missing quotes added."

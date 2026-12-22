@@ -64,3 +64,7 @@
 - no report from the time found: 32-039
 - no report from the time found: 32-041
 - no report from the time found: 32-042
+
+## Second-session check, 2026-12-22
+- 32-001 to 32-004: main rows had been overwritten with removed records (Howden, Faringdon Road, Bromsgrove, Sonning list entry). Restored to the Bodmin excursion, Great Western opening, Maryport opening and Preston and Wyre opening that their facts, reports and notes describe. Earlier check rows for these four numbers refer to the old records.
+- Spectator archive pages (most of this batch) not reopened: subscribers-only notice met in an earlier check.

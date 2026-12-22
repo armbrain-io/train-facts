@@ -49,3 +49,4 @@ id,field,old value,new value,reason
 06-030,record,,partial,"offline check only, source not reopened: fact rows with no quote: place, country, latitude, longitude, railroad, how_it_ended; no report from the time found"
 06-031,record,,partial,"offline check only, source not reopened: fact rows with no quote: place, country, railroad, how_it_ended; wikipedia is the only source; no report from the time found"
 06-032,record,,partial,"offline check only, source not reopened: fact rows with no quote: place, country, railroad, how_it_ended; no report from the time found"
+06-017,people_named,Dallas Union Trust Company,,"Dallas Union Trust Company is a company, not a person; kept as fact row ""company_named"" and in the summary."

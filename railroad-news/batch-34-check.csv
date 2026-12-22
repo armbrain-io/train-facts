@@ -1,0 +1,56 @@
+id,field,old value,new value,reason
+34-010,facts:exact_quote,,"Volk's Electric Railway, the first of its kind in Britain, opens at Brighton.",verbatim text read from the cited page
+34-011,facts:exact_quote,,Two Clan na Gael dynamite bombs explode in the London Underground.,verbatim text read from the cited page
+34-017,facts:exact_quote,,the first real deep-level electrified 'tube' railway in the world,verbatim text read from the cited page
+34-002,facts:exact_quote,,25 people are killed when a communication error causes a mail train and an express passenger train,verbatim text read from the cited page
+34-002,railroad,,Great Eastern,cited page reopened; detail is on it
+34-002,facts:railroad,,Great Eastern <https://en.wikipedia.org/wiki/List_of_rail_accidents_(before_1880)>,second source added
+34-002,summary,"Two trains met head on at Thorpe, near Norwich, on a stretch of single line. Twenty-five people were killed and more than a hundred hurt.","A mail train and an express met head on at Thorpe, near Norwich, on a stretch of single line after a mix-up in messages. Twenty-five people were killed and more than a hundred hurt.",cited page reopened; detail is on it
+34-004,summary,An accident on the Great Northern line at Abbots Ripton killed thirteen people. One account puts the injured at 59 and another at 53.,"In a blizzard an express passed a signal jammed at clear at Abbots Ripton and ran into a freight train, and then a train coming the other way hit the wreck. Thirteen passengers were killed; one account puts the injured at 59 and another at 53.",cited page reopened; detail is on it
+34-004,facts:killed,,13 <https://en.wikipedia.org/wiki/1876_in_rail_transport>,second source added
+34-004,facts:injured,,53 <https://en.wikipedia.org/wiki/1876_in_rail_transport>,second source added
+34-006,place,Cornwall,"Fowey to Newquay, Cornwall",cited page reopened; detail is on it
+34-006,facts:exact_quote,Passenger train service begins on the Cornwall Minerals Railway,Passenger train service begins on the Cornwall Minerals Railway between Fowey and Newquay.,verbatim text read from the cited page
+34-030,facts:exact_quote,completing the Highland Railway system,completing the Highland Railway system to the far north of Scotland,verbatim text read from the cited page
+34-013,facts:exact_quote,Regular traffic (initially freight only) begins to pass through the,Regular traffic (initially freight only) begins to pass through the Great Western Railway's Severn Tunnel,verbatim text read from the cited page
+34-033,summary,Fire suddenly wrapped round an engine near Merthyr tunnel while an inspector named Morgan and two others were on it. All three were very badly burned.,"An engine near Merthyr tunnel struck a cask of naphtha lying across the line and was wrapped in flame, with an inspector named Morgan and two others on it. All three were very badly burned.",cited page reopened; detail is on it
+34-033,writing-notes:player_link,Blowback in a tunnel: a danger crews know,Spilled cargo on the line can burn a crew,"the page blames a cask of naphtha, not a blowback in the tunnel"
+34-036,people_named,William Williams; James Pullen; Isaac Liles; Morgan Weeks; John Kemp,George Monders (signalman); William Williams; James Pullen; Isaac Liles; Morgan Weeks; John Kemp,the page names the signalman
+34-036,summary,"A signalman told the strikers at Pontypridd what he earned for his long hours: 25 shillings a week, a little over fourpence an hour.","Signalman George Monders told the strikers at Pontypridd what he earned at a Treforest box with 66 levers and a telephone exchange to mind: 25 shillings a week, a little over fourpence an hour.",cited page reopened; detail is on it
+34-032,summary,"An accident at Bullhouse Bridge near Penistone killed twenty-four passengers. The government inspector, Major Marindin, blamed none of the railway's people.","A crank axle broke on an engine running fast near Penistone, and the carriages behind it went over at Bullhouse Bridge, killing twenty-four passengers. The government inspector, Major Marindin, blamed none of the railway's people.",cited page reopened; detail is on it
+34-032,writing-notes:what_came_out_later,He blamed nobody on the railway.,The inspector traced the disaster to a broken crank axle on the engine and blamed nobody on the railway.,cited page reopened; detail is on it
+34-031,facts:event_date,,1878-10-19 <https://cathayscemetery.coffeecup.com/hopkinstown1878.html>,second source added
+34-031,facts:killed,,13 <https://cathayscemetery.coffeecup.com/hopkinstown1878.html>,second source added
+34-031,killed,12 (the paper's list),12 (the paper's list); 13 in a later account,second source gives one more
+34-031,writing-notes:what_came_out_later,,A later account gives thirteen dead.,second source
+34-040,people_named,Ellis G. Roberts; Mr. Aitchison (manager); Major Marindin; Sir Douglas Fox,"Ellis G. Roberts (landlord of the Padarn Villa Hotel, Llanberis); Mr. Aitchison (manager); Major Marindin; Sir Douglas Fox",cited page reopened; detail is on it
+34-040,summary,"On Easter Monday an engine named Ladas went over a precipice on the Snowdon railway after its driver and stoker had jumped clear. Ellis Roberts, a hotel keeper, was hurt, lost a leg and died.","On Easter Monday an engine named Ladas went over a precipice on the Snowdon railway after its driver and stoker had jumped clear. Ellis Roberts, a hotel keeper, jumped from the carriage though the manager begged him to stay, lost a leg and died.",cited page reopened; detail is on it
+34-038,how_it_ended,,The government ordered a public inquiry at once.,"Parliament, 14 August 1893"
+34-038,facts:how_it_ended,,The government ordered a public inquiry at once. <https://api.parliament.uk/historic-hansard/commons/1893/aug/14/the-taff-vale-railway-accident>,second source added
+34-020,event_date,1894-12-21,1894-12-22,The Spectator and Wikipedia both give 22 December; the Omaha paper printed 21
+34-020,facts:event_date,,1894-12-22 <https://archive.spectator.co.uk/article/29th-december-1894/2/the-close-of-the-year-has-been-marked-as-usual>,second source added
+34-020,facts:killed,,13 (on the spot) <https://archive.spectator.co.uk/article/29th-december-1894/2/the-close-of-the-year-has-been-marked-as-usual>,second source added
+34-020,facts:injured,,some 60 <https://archive.spectator.co.uk/article/29th-december-1894/2/the-close-of-the-year-has-been-marked-as-usual>,second source added
+34-020,facts:killed,,14 <https://en.wikipedia.org/wiki/Chelford_rail_accident>,second source added
+34-020,facts:injured,,48 <https://en.wikipedia.org/wiki/Chelford_rail_accident>,second source added
+34-020,killed,19 (as printed),14 (first reports 13 and 19),two better sources opened
+34-020,injured,60 (as printed),48 (first reports about 60),two better sources opened
+34-020,railroad,,London & North Western,two better sources opened
+34-020,facts:railroad,,London & North Western <https://en.wikipedia.org/wiki/Chelford_rail_accident>,second source added
+34-020,first_reported,1894-12-31,1894-12-29,earlier dated report opened
+34-020,how_it_ended,,The wind had pushed a high-sided wagon out of a siding and into the way.,two better sources opened
+34-020,facts:how_it_ended,,The wind had pushed a high-sided wagon out of a siding and into the way. <https://en.wikipedia.org/wiki/Chelford_rail_accident>,second source added
+34-020,summary,The Manchester express was wrecked at Chelford just before Christmas. An American paper counted nineteen dead and sixty hurt.,"The Manchester express was wrecked in the dark at Chelford three days before Christmas, after a gale blew a wagon into the way of others during shunting. Fourteen passengers died; an American paper had counted nineteen.",two better sources opened
+34-020,writing-notes:what_was_known_that_day,Nineteen are reported dead.,Thirteen were killed on the spot and some sixty hurt.,two better sources opened
+34-020,writing-notes:what_came_out_later,,The toll reached fourteen. The wind had moved a wagon in the sidings.,two better sources opened
+34-020,writing-notes:headline_ideas,Christmas Express Wrecked (new); Manchester Waits for Its Travelers (new); Nineteen Dead at Chelford (new),Christmas Express Wrecked (new); Manchester Waits for Its Travelers (new); Thirteen Dead in the Dark at Chelford (new),two better sources opened
+34-020,writing-notes:player_link,Holiday trains at full stretch,Loose wagons and a high wind,two better sources opened
+34-020,writing-notes:confidence,low,high,two better sources opened
+34-020,reports:34-R006,,added,second newspaper opened
+34-009,facts:event_date,,1879-12-28 <https://en.wikipedia.org/wiki/1879_in_rail_transport>,second source added
+34-009,facts:killed,,75 <https://en.wikipedia.org/wiki/1879_in_rail_transport>,second source added
+34-009,killed,about 90 (first report),about 90 (first report); 75 in the later count,later count added
+34-009,summary,"The great bridge over the Firth of Tay fell in a gale on the last Sunday night of the year while a train was crossing. The first report put about ninety travelers aboard, and none lived.","The great bridge over the Firth of Tay fell in a gale on the last Sunday night of the year while a train was crossing. The first report put about ninety travelers aboard; later the count was put at seventy-five, and none lived.",later count added
+34-009,writing-notes:what_was_known_that_day,Divers have found empty carriages and a single body.,"About ninety were thought to be aboard. Only one body, a woman's, had been found.",the page says so
+34-009,writing-notes:what_came_out_later,,The count of lives lost was put at seventy-five.,later count added
+34-008,summary,"A train left Leeds for London with a dining car, and for the first time in Britain passengers could eat a meal while they traveled.","A train left Leeds for London with a dining car, a Pullman with room for just ten first-class passengers. It was the first regular dining car service in Britain.",page gives the seats

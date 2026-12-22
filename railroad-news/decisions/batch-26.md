@@ -72,3 +72,6 @@
 - Commons file pages would not open, so there are few or no picture rows.
 - Not checked by a second person or session.
 - Blocked: pubs.lib.uiowa.edu (bot check), left alone.
+
+## Second-session check, 2026-12-22
+- No source reopened for this batch: the shared web-fetch budget ran out (about 09:27 UTC). Offline only: main rows agree with fact rows, no duplicates of other batches found.

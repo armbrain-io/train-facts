@@ -16,3 +16,6 @@
 - no report from the time found: 05-009
 - 05-010: Sunday paper of 1905-10-08 says 'Tuesday' = 1905-10-03. Volunteer transcription, scan not viewed.
 - 05-011: Sunday paper of 1911-04-30 says 'Sunday night', taken as the Sunday before, 1911-04-23. Volunteer transcription, scan not viewed.
+
+## Checker pass, 2026-12-22T09:26:39Z
+- Fetch budget (shared by all agents) ran out. 3 of 11 records are rechecked against reopened sources. Still to reopen: 05-004, 05-005, 05-006, 05-007, 05-008, 05-009, 05-010, 05-011.

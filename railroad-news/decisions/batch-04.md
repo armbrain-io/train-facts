@@ -22,3 +22,6 @@
 - texashistory.unt.edu not tried (known block). tshaonline.org fails. www.loc.gov fails, and most chroniclingamerica.loc.gov pages redirect to it. historicalmarkerproject.com page came back empty.
 - Shared web fetch budget ran out at 05:03 and again at about 06:02 UTC; its message said to use what is in hand, so research stopped there at 24 records, short of 40. No picture pages could be opened.
 - Balance: 7 of 24 records are train robberies, because one book and one website held several. More openings, strikes and famous passengers are in leads-04.csv.
+
+## Checker pass, 2026-12-22T09:26:39Z
+- Fetch budget (shared by all agents) ran out. 12 of 24 records are rechecked against reopened sources. Still to reopen: 04-013, 04-014, 04-015, 04-016, 04-017, 04-018, 04-019, 04-020, 04-021, 04-022, 04-023, 04-024.

@@ -90,3 +90,6 @@
 - hometownbyhandlebar.com now serves unrelated casino text; not used
 - 07-041: summary reworded to what the opened page says
 - 07-046: summary reworded to what the opened page says
+
+## Checker pass, 2026-12-22T09:26:39Z
+- Fetch budget (shared by all agents) ran out. 0 of 48 records are rechecked against reopened sources. Still to reopen: 07-001, 07-002, 07-003, 07-004, 07-005, 07-006, 07-007, 07-008, 07-009, 07-010, 07-011, 07-012, 07-013, 07-014, 07-015, 07-016, 07-017, 07-018, 07-019, 07-022, 07-023, 07-024, 07-025, 07-026, 07-027, 07-028, 07-029, 07-030, 07-031, 07-032, 07-033, 07-034, 07-035, 07-036, 07-037, 07-038, 07-039, 07-040, 07-041, 07-042, 07-043, 07-044, 07-045, 07-046, 07-047, 07-048, 07-049, 07-050.

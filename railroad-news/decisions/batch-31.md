@@ -33,3 +33,6 @@ STATUS: INCOMPLETE. 11 records, not 40. The shared WebFetch budget (400 calls an
 - Leads opened with no railway item in the text: Spectator 19 Nov 1836 p3, 12 May 1838 p8, 17 Mar 1832 p10, 2 June 1838 p6.
 
 - 31-014 to 31-019 rest on Wikipedia articles opened in the browser; no report from the time found: 31-014, 31-015, 31-016, 31-017, 31-018, 31-019 (searches were rate limited).
+
+## Second-session check, 2026-12-22
+- Not reopened: 31-012, 31-013 (Spectator archive, subscribers-only notice in an earlier check) and 31-014 to 31-019 (Wikipedia; web-fetch budget ran out). Offline only: main rows agree with fact rows, no duplicates of other batches found.

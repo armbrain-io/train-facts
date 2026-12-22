@@ -61,3 +61,6 @@
 - 08-033: summary reworded to what the opened page says
 - 08-013: summary reworded to what the opened page says
 - 08-014: summary reworded to what the opened page says
+
+## Checker pass, 2026-12-22T09:26:39Z
+- Fetch budget (shared by all agents) ran out. 0 of 35 records are rechecked against reopened sources. Still to reopen: 08-001, 08-002, 08-003, 08-004, 08-005, 08-006, 08-007, 08-008, 08-009, 08-010, 08-011, 08-012, 08-013, 08-014, 08-015, 08-016, 08-017, 08-018, 08-019, 08-020, 08-021, 08-022, 08-023, 08-024, 08-025, 08-026, 08-027, 08-028, 08-029, 08-030, 08-031, 08-032, 08-033, 08-034, 08-035.

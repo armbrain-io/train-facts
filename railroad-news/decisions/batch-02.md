@@ -35,3 +35,6 @@
 - apiabiography.sfsu.edu (Chinese workers): page retired. WebSearch rate limited.
 - 02-024: day from the Travis County page; the Denison Daily Herald of 1878-09-23 confirms only December 1872. 02-025: dated by a newspaper history printed in 1878, so no reports row.
 - no report from the time found: 02-024, 02-025.
+
+## Checker pass, 2026-12-22T09:26:39Z
+- Fetch budget (shared by all agents) ran out. 14 of 25 records are rechecked against reopened sources. Still to reopen: 02-014, 02-015, 02-016, 02-017, 02-018, 02-019, 02-020, 02-022, 02-023, 02-024, 02-025.
