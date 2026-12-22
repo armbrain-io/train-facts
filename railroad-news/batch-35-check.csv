@@ -1,0 +1,47 @@
+id,field,old value,new value,reason
+35-004,facts:exact_quote,,converts from steam to electric traction,verbatim text read from the cited page
+35-008,facts:exact_quote,,Surface electric trains begin running from Liverpool,verbatim text read from the cited page
+35-010,facts:exact_quote,Cornish Riviera Express,which becomes known as the Cornish Riviera Express,verbatim text read from the cited page
+35-016,facts:exact_quote,,Elliot Junction rail accident in Scotland: 22 killed in a collision during a blizzard.,verbatim text read from the cited page
+35-030,facts:exact_quote,,collide head-on at Darlington Bank Top railway station,verbatim text read from the cited page
+35-031,facts:exact_quote,,Third class sleeping cars are introduced on those British railways providing such a service.,verbatim text read from the cited page
+35-029,summary,The Flying Scotsman express ran 393 miles from London to Edinburgh without stopping. Its crews changed over on the move.,"The Flying Scotsman express ran 393 miles from London to Edinburgh without stopping, the first day of a regular service. Its crews changed over on the move, through gangways on the tenders.",cited page reopened; detail is on it
+35-015,summary,An express went through Salisbury station too fast and was wrecked. Twenty-four passengers and four railwaymen were killed.,An express went through Salisbury station too fast just before two in the morning and was wrecked. Twenty-four passengers and four railwaymen were killed.,cited page reopened; detail is on it
+35-009,facts:event_date,,1904-05-09 <https://en.wikipedia.org/wiki/1904_in_rail_transport>,second source added
+35-011,facts:event_date,,1904-10-03 <https://www.inkl.com/news/the-forgotten-welsh-railway-disaster-that-killed-five-people-and-injured-dozens-more>,second source added
+35-011,facts:killed,,5 <https://www.inkl.com/news/the-forgotten-welsh-railway-disaster-that-killed-five-people-and-injured-dozens-more>,second source added
+35-011,facts:injured,,94 <https://www.inkl.com/news/the-forgotten-welsh-railway-disaster-that-killed-five-people-and-injured-dozens-more>,second source added
+35-011,killed,3 in the first report; 4 in a later one,3 in the first report; 4 in a later one; 5 in the end,second source opened
+35-011,injured,14 or 15 gravely at first; later 16 seriously and 20 to 30 others,14 or 15 gravely at first; later 16 seriously and 20 to 30 others; 94 in a modern account,second source opened
+35-011,how_it_ended,,The official inquiry of December 1904 found no certain cause; speed and an unsteady tank engine were suspected.,second source opened
+35-011,facts:how_it_ended,,The official inquiry of December 1904 found no certain cause; speed and an unsteady tank engine were suspected. <https://www.inkl.com/news/the-forgotten-welsh-railway-disaster-that-killed-five-people-and-injured-dozens-more>,second source added
+35-011,summary,"The mail express from Milford to London, behind two engines, was wrecked near the bridge at Loughor on a Monday afternoon. Driver James Lloyd and at least two more were killed.","The mail express from Milford to London, behind two engines, was wrecked near the bridge at Loughor on a Monday afternoon. A driver named Lloyd was among the dead, put at three at first and at five in the end.",second source opened
+35-011,writing-notes:what_came_out_later,,"The toll reached five. A modern account calls the driver John Lloyd, not James.",second source opened
+35-011,writing-notes:headline_ideas,"Milford Mail Wrecked at Loughor (new); Driver Lloyd Dies at His Post (new); Two Engines, One Disaster (new)","Milford Mail Wrecked at Loughor (new); Driver Lloyd Is Dead (new); Two Engines, One Disaster (new)","""at his post"" is not on any page"
+35-011,writing-notes:confidence,low,medium,second source opened
+35-012,people_named,Ralph George Farrand; Mrs. Milne; Francis Shillito; Emily Brearly; E. H. Hill (coroner),Ralph George Farrand; Mrs. Milne; Francis Shillito; Emily Brearly; Joe Calmforth; Frank Moore; Arthur Nicholson (fireman); E. H. Hill (coroner),cited page reopened; detail is on it
+35-017,how_it_ended,"The inquest and the government inquiry both looked at speed, brakes and whether anyone else was on the engine.",The inquest jury returned a verdict of accidental death and held that the train did not have enough brake power.,the inquest page gives the verdict
+35-017,facts:how_it_ended,,The inquest jury returned a verdict of accidental death and held that the train did not have enough brake power. <https://newspapers.library.wales/view/3835432/3835439>,second source added
+35-017,writing-notes:what_came_out_later,,The inquest jury called the deaths accidental and blamed weak brakes.,the inquest page gives the verdict
+35-018,writing-notes:tone,somber,"grave; a suicide, handle with great care or leave out",safety note for writers
+35-019,how_it_ended,,A coupling was reported to have snapped.,the page says so
+35-019,facts:how_it_ended,,A coupling was reported to have snapped. <https://newspapers.library.wales/view/3415748/3415753>,second source added
+35-019,facts:injured,,20 <https://archive.spectator.co.uk/article/5th-february-1910/3/a-terrible-railway-accident-took-place-at-stoats-n>,second source added
+35-019,reports:35-R051,,added,dated newspaper opened
+35-019,summary,The Pullman express from Brighton was wrecked at Stoats Nest on a Saturday evening. Five women and two men were killed.,"The Pullman express from Brighton was wrecked at Stoats Nest on a Saturday evening after a coupling snapped, and a carriage landed on the station platform. Seven people were killed.",platform and coupling on the page
+35-019,writing-notes:what_was_known_that_day,Nobody can yet say why.,Seven are dead. A coupling is said to have broken.,the page names a broken coupling
+35-019,writing-notes:headline_ideas,Pullman Express Wrecked (new); Saturday Night at Stoats Nest (new); Seven Killed on the Brighton Line (new),Pullman Express Wrecked (new); Carriage on the Platform at Stoats Nest (new); Seven Killed on the Brighton Line (new),cited page reopened; detail is on it
+35-019,writing-notes:confidence,low,medium,second source opened
+35-023,killed,,12,the cited page gives the toll
+35-023,facts:killed,,12 <https://en.wikipedia.org/wiki/1910_in_rail_transport>,second source added
+35-023,summary,"A busy signalman at Hawes Junction forgot about a pair of engines on Christmas Eve, and disaster followed.","A busy signalman at Hawes Junction forgot a pair of engines standing on the line and let an express follow them early on Christmas Eve. The train struck them and burned, and twelve people died.",the cited page gives the cause and toll
+35-023,summary,"A busy signalman at Hawes Junction forgot a pair of engines standing on the line and let an express follow them early on Christmas Eve. The train struck them and burned, and twelve people died.","A busy signalman at Hawes Junction forgot about a pair of engines on Christmas Eve and let an express into the same stretch of line. It struck them and caught fire, and twelve people died.",kept to what the page says
+35-023,writing-notes:what_was_known_that_day,The toll is not known.,The express has struck two engines and burned.,toll now known
+35-027,summary,On New Year's Day Britain's many railways were folded into four big companies by law.,On New Year's Day Britain's many main-line railways were folded into four big companies under the Railways Act of 1921.,cited page reopened; detail is on it
+35-027,facts:exact_quote,All major railways in Great Britain are amalgamated into the,"All major railways in Great Britain are amalgamated into the ""Big Four"" companies.",verbatim text read from the cited page
+35-040,facts:event_date,,1937-12-10 <https://api.parliament.uk/historic-hansard/commons/1937/dec/13/railway-disaster-castlecary>,second source added
+35-040,facts:killed,,35 (34 killed and one died since) <https://api.parliament.uk/historic-hansard/commons/1937/dec/13/railway-disaster-castlecary>,second source added
+35-040,summary,In falling snow an express ran into a local train standing at Castlecary. Thirty-five people were killed.,In falling snow the late-afternoon express from Edinburgh to Glasgow ran into the back of a train standing at Castlecary. Thirty-five people were killed.,Parliament was told that the train struck was another express; Wikipedia calls it a local train
+35-040,writing-notes:what_was_known_that_day,"Thirty-five are dead, seven of them train crew.",Thirty-four are dead and another has since died.,"Parliament, 13 December 1937"
+35-040,writing-notes:confidence,medium,high,second source opened
+35-042,facts:exact_quote,"London Underground 1938 Stock enters public service, on Northern line.","London Underground 1938 Stock enters public service, on Northern line.",verbatim text read from the cited page

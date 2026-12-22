@@ -83,3 +83,9 @@
 - Commons file pages would not open, so there are few or no picture rows.
 - Not checked by a second person or session.
 - Most records rest on one Wikipedia year page each.
+
+- Checker, 22 Dec 2026: every cited page reopened. 35-023 toll of 12 added. 35-011 final toll of 5 added; sources differ on the driver's first name (James in the Welsh paper, John in a modern account).
+- Checker: 35-040 Wikipedia calls the standing train a local; the Minister told Parliament it was the 2 p.m. express. The summary says only "a train".
+- Checker: 35-012 the year is still not proven by a second page.
+- Checker: 35-017 the inquest did reach a verdict: accidental death, brake power insufficient.
+- Checker: 35-018 is a suicide by a man charged with an assault on a child; best left out of the game.

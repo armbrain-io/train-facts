@@ -3,10 +3,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-001,place,"Schöneberg, Berlin, to Kummersdorf",,1875,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,it was opened on 15 October 1875.,
 44-001,country,Germany,,1875,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,it was opened on 15 October 1875.,
 44-001,railroad,Royal Prussian Military Railway,,1875,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,it was opened on 15 October 1875.,
-44-002,event_date,1877,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
-44-002,place,"Westend, Charlottenburg",,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
-44-002,country,Germany,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
-44-002,railroad,Berlin Ringbahn,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
+44-002,event_date,1877,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Ring railway station Westend is handed over to traffic.
+44-002,place,"Westend, Charlottenburg",,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Ring railway station Westend is handed over to traffic.
+44-002,country,Germany,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Ring railway station Westend is handed over to traffic.
+44-002,railroad,Berlin Ringbahn,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Ring railway station Westend is handed over to traffic.
 44-003,event_date,1879-05-31,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
 44-003,place,Berlin (Trades Exposition),,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
 44-003,country,Germany,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
@@ -14,10 +14,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-004,place,"Hundekehle (Grunewald), near Berlin",,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
 44-004,country,Germany,,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
 44-004,railroad,line through the Grunewald,,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
-44-005,event_date,1882-02-07,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
-44-005,place,Berlin (Zoo station),,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
-44-005,country,Germany,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
-44-005,railroad,Berliner Stadtbahn,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
+44-005,event_date,1882-02-07,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the Stadtbahn
+44-005,place,Berlin (Zoo station),,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the Stadtbahn
+44-005,country,Germany,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the Stadtbahn
+44-005,railroad,Berliner Stadtbahn,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the Stadtbahn
 44-006,event_date,1882-05-15,,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Lehrter Stadtbahnhof, the precursor to the current Berlin Hauptbahnhof, opens in Germany.",
 44-006,place,Berlin (Lehrter Stadtbahnhof),,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Lehrter Stadtbahnhof, the precursor to the current Berlin Hauptbahnhof, opens in Germany.",
 44-006,country,Germany,,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Lehrter Stadtbahnhof, the precursor to the current Berlin Hauptbahnhof, opens in Germany.",
@@ -46,10 +46,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-011,place,Prussia,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
 44-011,country,Germany,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
 44-011,railroad,Rheinische Eisenbahngesellschaft; Prussian State Railways,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
-44-012,event_date,1888-08-18,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
-44-012,place,Frankfurt am Main,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
-44-012,country,Germany,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
-44-012,railroad,three railways sharing the new Central Station,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
+44-012,event_date,1888-08-18,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,is opened and is - at this time - the world's largest railway station,
+44-012,place,Frankfurt am Main,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,is opened and is - at this time - the world's largest railway station,
+44-012,country,Germany,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,is opened and is - at this time - the world's largest railway station,
+44-012,railroad,three railways sharing the new Central Station,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,is opened and is - at this time - the world's largest railway station,
 44-013,event_date,1889-11-04,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de chemin de fer des Fagnes,inauguration of the Fagnes railway line
 44-013,place,Aachen to Troisvierges,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de chemin de fer des Fagnes,inauguration of the Fagnes railway line
 44-013,country,Germany,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de chemin de fer des Fagnes,inauguration of the Fagnes railway line
@@ -77,11 +77,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-018,country,Germany,,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
 44-018,killed,12,people,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
 44-018,injured,4,people,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
-44-019,event_date,1901-12-06,,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
-44-019,place,Frankfurt am Main (Central Station),,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
-44-019,country,Germany,,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
-44-019,killed,0,people,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
-44-019,injured,0,people,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
+44-019,event_date,1901-12-06,,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Nobody was seriously hurt.,
+44-019,place,Frankfurt am Main (Central Station),,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Nobody was seriously hurt.,
+44-019,country,Germany,,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Nobody was seriously hurt.,
+44-019,killed,0,people,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Nobody was seriously hurt.,
+44-019,injured,0,people,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Nobody was seriously hurt.,
 44-020,event_date,1902-02-15,,1902,https://en.wikipedia.org/wiki/1902_in_rail_transport,wikipedia,The Berlin U-Bahn Underground is opened in Germany.,
 44-020,place,Berlin,,1902,https://en.wikipedia.org/wiki/1902_in_rail_transport,wikipedia,The Berlin U-Bahn Underground is opened in Germany.,
 44-020,country,Germany,,1902,https://en.wikipedia.org/wiki/1902_in_rail_transport,wikipedia,The Berlin U-Bahn Underground is opened in Germany.,
@@ -107,32 +107,31 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-026,country,Germany,,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
 44-026,killed,11,people,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
 44-026,injured,32,people,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
-44-027,event_date,1913-10-22,,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
-44-027,place,"Waldenburg, Silesia",,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
-44-027,country,Germany,,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
-44-027,killed,14,people,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
+44-027,event_date,1913-10-22,,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram on a level crossing.,
+44-027,place,"Waldenburg, Silesia",,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram on a level crossing.,
+44-027,country,Germany,,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram on a level crossing.,
+44-027,killed,14,people,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram on a level crossing.,
 44-028,event_date,1914-08-01,,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
 44-028,place,Germany (nationwide),,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
 44-028,country,Germany,,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
 44-028,railroad,German state railways,,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
-44-029,event_date,1916-04-01,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
-44-029,place,"Witzleben, Charlottenburg",,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
-44-029,country,Germany,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
-44-029,railroad,Berlin Ringbahn,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
-44-030,event_date,1917-04-17,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
-44-030,place,"Nannhofen, Bavaria",,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
-44-030,country,Germany,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
-44-030,killed,30,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
-44-030,injured,80,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
+44-029,event_date,1916-04-01,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of the Witzleben city railway station
+44-029,place,"Witzleben, Charlottenburg",,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of the Witzleben city railway station
+44-029,country,Germany,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of the Witzleben city railway station
+44-029,railroad,Berlin Ringbahn,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of the Witzleben city railway station
+44-030,event_date,1917-04-17,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal and crashed into the side of a shunting mixed train.,
+44-030,place,"Nannhofen, Bavaria",,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal and crashed into the side of a shunting mixed train.,
+44-030,country,Germany,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal and crashed into the side of a shunting mixed train.,
+44-030,killed,30,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal and crashed into the side of a shunting mixed train.,
+44-030,injured,80,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal and crashed into the side of a shunting mixed train.,
 44-031,event_date,1918-01-15,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,place,Osnabrück,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,country,Germany,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,killed,31,people,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,injured,66,people,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
-44-032,event_date,1918-11-09,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.
-44-032,place,"Charlottenburg, Berlin",,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.
-44-032,country,Germany,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.
-44-032,railroad,all Berlin trains and trams,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.
+44-032,event_date,1918-11-09,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Generalstreik in Charlottenburg. Der gesamte Verkehr kommt zum Erliegen.,General strike in Charlottenburg. All traffic comes to a standstill.
+44-032,place,"Charlottenburg, Berlin",,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Generalstreik in Charlottenburg. Der gesamte Verkehr kommt zum Erliegen.,General strike in Charlottenburg. All traffic comes to a standstill.
+44-032,country,Germany,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Generalstreik in Charlottenburg. Der gesamte Verkehr kommt zum Erliegen.,General strike in Charlottenburg. All traffic comes to a standstill.
 44-033,event_date,1876-02-05,,1876,https://en.wikipedia.org/wiki/1876_in_rail_transport,wikipedia,opens between Schopfheim and Zell im Wiesental,
 44-033,place,"Schopfheim to Zell im Wiesental, Baden",,1876,https://en.wikipedia.org/wiki/1876_in_rail_transport,wikipedia,opens between Schopfheim and Zell im Wiesental,
 44-033,country,Germany,,1876,https://en.wikipedia.org/wiki/1876_in_rail_transport,wikipedia,opens between Schopfheim and Zell im Wiesental,
@@ -157,11 +156,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-038,place,"Rathenow to Paulinenaue, Havelland",,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,Kreis Westhavelland opens as a 750 mm,
 44-038,country,Germany,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,Kreis Westhavelland opens as a 750 mm,
 44-038,railroad,Kreis Westhavelland light railway,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,Kreis Westhavelland opens as a 750 mm,
-44-039,event_date,1903-10,,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,The ferry boats will take the trains and their contents on board at Dover,
-44-039,place,"Warnemünde, on the Baltic",,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,The ferry boats will take the trains and their contents on board at Dover,
-44-039,country,Germany,,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,The ferry boats will take the trains and their contents on board at Dover,
-44-039,railroad,train ferry between Warnemünde and Denmark,,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,The ferry boats will take the trains and their contents on board at Dover,
-44-039,money,"£690,000 (piers); £50,000 for each boat",,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,The ferry boats will take the trains and their contents on board at Dover,
+44-039,event_date,1903-10,,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,"The cost of the new piers at Warne- muende has amounted to £ 690,000.",
+44-039,place,"Warnemünde, on the Baltic",,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,"The cost of the new piers at Warne- muende has amounted to £ 690,000.",
+44-039,country,Germany,,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,"The cost of the new piers at Warne- muende has amounted to £ 690,000.",
+44-039,railroad,train ferry between Warnemünde and Denmark,,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,"The cost of the new piers at Warne- muende has amounted to £ 690,000.",
+44-039,money,"£690,000 (piers); £50,000 for each boat",,1903,https://newspapers.library.wales/view/3415527/3415537,newspaper,"The cost of the new piers at Warne- muende has amounted to £ 690,000.",
 44-040,event_date,1910-04-02,,1910,https://en.wikipedia.org/wiki/1910_in_rail_transport,wikipedia,Butzbach-Licher Eisenbahn in Germany opens the section from Bad Nauheim to Rockenberg.,
 44-040,place,"Bad Nauheim to Rockenberg, Hesse",,1910,https://en.wikipedia.org/wiki/1910_in_rail_transport,wikipedia,Butzbach-Licher Eisenbahn in Germany opens the section from Bad Nauheim to Rockenberg.,
 44-040,country,Germany,,1910,https://en.wikipedia.org/wiki/1910_in_rail_transport,wikipedia,Butzbach-Licher Eisenbahn in Germany opens the section from Bad Nauheim to Rockenberg.,

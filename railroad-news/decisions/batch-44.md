@@ -70,3 +70,5 @@
 - Commons file pages would not open, so there are few or no picture rows.
 - Not checked by a second person or session.
 - searched, none found: German newspapers of the day. Nearly all records rest on one Wikipedia or company page.
+
+- Checker, 22 Dec 2026: 44-032 the chronicle says "all traffic", not trains and trams, and adds the occupied police headquarters and the red flag. 44-019 "nobody was seriously hurt".

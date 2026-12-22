@@ -1,0 +1,38 @@
+id,field,old value,new value,reason
+41-005,facts:exact_quote,,The first Express d'Orient is operated between Paris and Vienna.,verbatim text read from the cited page
+41-006,facts:exact_quote,,Russian writer Ivan Turgenev's body is returned by train from Paris Gare du Nord,verbatim text read from the cited page
+41-007,facts:exact_quote,by way of Munich,The first ever Express d'Orient passenger train service leaves Paris for Constantinople.,verbatim text read from the cited page
+41-015,summary,"The Club Train was struck from behind near the Gare du Nord and one person was killed. The signalman had been given far too much to do, and the court let him off with a fine of 25 francs.","The Club Train from London ran into the back of a Lille express waiting outside the Gare du Nord late one evening, and one person was killed. The signalman had been given far too much to do, and the court let him off with a fine of 25 francs.","the page says the Club Train did the striking, not that it was struck"
+41-015,writing-notes:headline_ideas,Twenty-Five Francs for an Overworked Man (new); Club Train Struck Outside Paris (new); Court Looks at the Signalman's Hours (new),Twenty-Five Francs for an Overworked Man (new); Club Train Strikes the Lille Express (new); Court Looks at the Signalman's Hours (new),the Club Train was the train that struck
+41-022,summary,"A special train of racehorses was switched into a dead-end siding at Maisons-Laffitte and hit the buffers. The driver, the guard, two English stable lads and eight horses were killed.","A special train carrying horses and English grooms toward Chantilly was switched by mistake into a dead-end siding at Maisons-Laffitte and hit the buffers. The fireman, the guard, two stable lads and eight horses were killed.","""chauffeur"" is the fireman, not the driver; the page speaks of horses and English grooms"
+41-016,facts:killed,,43 <https://archive.spectator.co.uk/article/1st-august-1891/3/the-railway-accident-which-took-place-near-paris-o>,second source added
+41-016,facts:injured,,over 100 <https://archive.spectator.co.uk/article/1st-august-1891/3/the-railway-accident-which-took-place-near-paris-o>,second source added
+41-016,killed,49,43 (first count); 49 in the end,second source opened
+41-016,injured,more than 150,over 100 (first count); more than 150 in the end,second source opened
+41-016,first_reported,,1891-08-01,earliest dated report opened
+41-016,facts:first_reported,,1891-08-01 <https://archive.spectator.co.uk/article/1st-august-1891/3/the-railway-accident-which-took-place-near-paris-o>,second source added
+41-016,how_it_ended,The driver was given two years in prison.,The driver was given two years in prison and fined 500 francs.,cited page reopened; detail is on it
+41-016,summary,"Crowds were going home on a Sunday evening when one packed train ran into the back of another at Saint-Mandé, and fire broke out. The dead numbered 49, many of them from the open upper decks of the last cars.","Crowds were going home on a Sunday evening when an extra train ran into the back of a packed one at Saint-Mandé, and fire broke out. The dead were put at 43 at first and 49 in the end, most of them from the last two double-deck cars.",cited page reopened; detail is on it
+41-016,writing-notes:what_was_known_that_day,Dozens are dead and the coaches have burned.,Forty-three are counted dead and over a hundred hurt. Nobody has settled who is to blame.,second source opened
+41-016,writing-notes:what_came_out_later,,"The toll reached forty-nine, and the driver went to prison.",second source opened
+41-016,writing-notes:confidence,low,medium,second source opened
+41-028,facts:place,,"Couronnes station, Paris <https://archive.spectator.co.uk/article/15th-august-1903/2/a-ghastly-accident-one-of-the-worst-if-not-the>",second source added
+41-028,first_reported,,1903-08-15,earliest dated report opened
+41-028,facts:first_reported,,1903-08-15 <https://archive.spectator.co.uk/article/15th-august-1903/2/a-ghastly-accident-one-of-the-worst-if-not-the>,second source added
+41-028,summary,An electric fire on the Paris Métro at Couronnes killed eighty-four people.,"An electric train caught fire on the Paris Métro near Couronnes on a Monday, the lights failed and gas from the burning cars filled the tunnel. Eighty-four people died.",second source opened
+41-028,writing-notes:what_was_known_that_day,The number of dead is still being counted.,"The tunnel was dark and full of gas, and many never got out. The number of dead is still being counted.",second source opened
+41-028,writing-notes:confidence,medium,high,two independent sources agree
+41-006,facts:how_it_ended,,He was buried on 9 October before enormous crowds. <https://archive.spectator.co.uk/article/13th-october-1883/2/the-funeral-of-turguenieff-the-russian-novelist-on>,second source added
+41-006,how_it_ended,The train reached St. Petersburg on 9 October.,"The train reached St. Petersburg on 9 October, and enormous crowds followed the coffin that day.",second source opened
+41-006,summary,"The body of the Russian novelist Ivan Turgenev left the Gare du Nord for his homeland. The train took six days to reach St. Petersburg, and people came out along the way to honor him.","The body of the Russian novelist Ivan Turgenev left the Gare du Nord for his homeland. The train took six days to reach St. Petersburg, where crowds waited at the station to honor him.",the page puts the crowds at the St. Petersburg station
+41-016,reports:41-R002,,added,dated newspaper opened
+41-028,reports:41-R003,,added,dated newspaper opened
+41-006,reports:41-R004,,added,dated newspaper opened
+41-023,summary,"The Orléans company opened its new station, the Gare d'Orsay, in Paris. The source marks it out as a world first of its kind.","The Orléans company opened its new station, the Gare d'Orsay, in the middle of Paris. The source calls it the world's first electrified city terminal.",cited page reopened; detail is on it
+41-023,facts:exact_quote,The Compagnie du chemin de fer de Paris à Orléans opens its Gare d'Orsay station in Paris,the world's first electrified urban terminal station,verbatim text read from the cited page
+41-019,injured,passengers bruised only,"6 (2 passengers, a fireman, 2 guards and a passer-by); the French list says light bruises only",the page lists the injured
+41-019,facts:injured,,"6 (2 passengers, a fireman, 2 guards and a passer-by); the French list says light bruises only <https://en.wikipedia.org/wiki/Montparnasse_derailment>",second source added
+41-030,place,"Cerdagne, Pyrenees","Villefranche-Vernet-les-Bains to Mont-Louis, Pyrenees",the page gives the section opened
+41-030,railroad,Ligne de Cerdagne,Compagnie du Midi (Ligne de Cerdagne),the page names the company
+41-030,summary,"The mountain railway of the Cerdagne was inaugurated in the Pyrenees, on the high border with Spain.",The Midi company's mountain railway of the Cerdagne was inaugurated in the Pyrenees between Villefranche and Mont-Louis.,the border claim is not on the page
+41-039,place,Paris,Paris (Raspail to Châtelet),the page gives the section

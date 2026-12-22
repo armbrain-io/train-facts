@@ -22,19 +22,20 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-004,injured,9,people,1883,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,une fatigue excessive due à la surcharge de travail,excessive tiredness from too much work
 41-004,money,300 F (fine),,1883,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,une fatigue excessive due à la surcharge de travail,excessive tiredness from too much work
 41-004,how_it_ended,The driver was sentenced to 15 months in prison and fined 300 francs.,,1883,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,une fatigue excessive due à la surcharge de travail,excessive tiredness from too much work
-41-005,event_date,1883-06-05,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-005,place,Paris,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-005,country,France,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-005,railroad,Compagnie Internationale des Wagons-Lits,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-006,event_date,1883-10-03,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-006,place,Paris (Gare du Nord),,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-006,country,France,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-006,people_named,Ivan Turgenev,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-006,how_it_ended,The train reached St. Petersburg on 9 October.,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-007,event_date,1883-10-04,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,by way of Munich,
-41-007,place,Paris,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,by way of Munich,
-41-007,country,France,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,by way of Munich,
-41-007,railroad,Compagnie Internationale des Wagons-Lits,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,by way of Munich,
+41-005,event_date,1883-06-05,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first Express d'Orient is operated between Paris and Vienna.,
+41-005,place,Paris,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first Express d'Orient is operated between Paris and Vienna.,
+41-005,country,France,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first Express d'Orient is operated between Paris and Vienna.,
+41-005,railroad,Compagnie Internationale des Wagons-Lits,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first Express d'Orient is operated between Paris and Vienna.,
+41-006,event_date,1883-10-03,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,Russian writer Ivan Turgenev's body is returned by train from Paris Gare du Nord,
+41-006,place,Paris (Gare du Nord),,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,Russian writer Ivan Turgenev's body is returned by train from Paris Gare du Nord,
+41-006,country,France,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,Russian writer Ivan Turgenev's body is returned by train from Paris Gare du Nord,
+41-006,people_named,Ivan Turgenev,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,Russian writer Ivan Turgenev's body is returned by train from Paris Gare du Nord,
+41-006,how_it_ended,The train reached St. Petersburg on 9 October.,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,Russian writer Ivan Turgenev's body is returned by train from Paris Gare du Nord,
+41-006,how_it_ended,He was buried on 9 October before enormous crowds.,,1883,https://archive.spectator.co.uk/article/13th-october-1883/2/the-funeral-of-turguenieff-the-russian-novelist-on,newspaper,The crowds which followed were enormous.,
+41-007,event_date,1883-10-04,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first ever Express d'Orient passenger train service leaves Paris for Constantinople.,
+41-007,place,Paris,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first ever Express d'Orient passenger train service leaves Paris for Constantinople.,
+41-007,country,France,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first ever Express d'Orient passenger train service leaves Paris for Constantinople.,
+41-007,railroad,Compagnie Internationale des Wagons-Lits,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,The first ever Express d'Orient passenger train service leaves Paris for Constantinople.,
 41-008,event_date,1883-12,,1883,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,dix-huit des ouvriers sont tués sur le coup,eighteen of the workmen were killed at once
 41-008,place,"Saint-Méen, Brittany",,1883,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,dix-huit des ouvriers sont tués sur le coup,eighteen of the workmen were killed at once
 41-008,country,France,,1883,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,dix-huit des ouvriers sont tués sur le coup,eighteen of the workmen were killed at once
@@ -85,7 +86,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-016,railroad,Vincennes line,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
 41-016,killed,49,people,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
 41-016,injured,more than 150,people,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
-41-016,how_it_ended,The driver was given two years in prison.,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
+41-016,how_it_ended,The driver was given two years in prison and fined 500 francs.,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
+41-016,killed,43,people,1891,https://archive.spectator.co.uk/article/1st-august-1891/3/the-railway-accident-which-took-place-near-paris-o,newspaper,forty-three persons were killed and over one hundred injured,
+41-016,injured,over 100,people,1891,https://archive.spectator.co.uk/article/1st-august-1891/3/the-railway-accident-which-took-place-near-paris-o,newspaper,forty-three persons were killed and over one hundred injured,
+41-016,first_reported,1891-08-01,,1891,https://archive.spectator.co.uk/article/1st-august-1891/3/the-railway-accident-which-took-place-near-paris-o,newspaper,,
 41-017,event_date,1891-10,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,le sol s'effondre au passage d'un train,the ground gives way as a train passes
 41-017,place,"Craponne, near Lyon",,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,le sol s'effondre au passage d'un train,the ground gives way as a train passes
 41-017,country,France,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,le sol s'effondre au passage d'un train,the ground gives way as a train passes
@@ -103,7 +107,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-019,place,Paris (Gare Montparnasse),,1895,https://en.wikipedia.org/wiki/1895_in_rail_transport,wikipedia,an express train overruns the buffer stop and crosses more than 30 metres,
 41-019,country,France,,1895,https://en.wikipedia.org/wiki/1895_in_rail_transport,wikipedia,an express train overruns the buffer stop and crosses more than 30 metres,
 41-019,killed,1,people,1895,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Il percute le heurtoir,It strikes the buffer stop
-41-019,injured,passengers bruised only,people,1895,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Il percute le heurtoir,It strikes the buffer stop
 41-020,event_date,1897-11,,1897,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,incapable de freiner sur le rail glissant,unable to brake on the slippery rail
 41-020,place,"near Capvern and Tournay, Hautes-Pyrénées",,1897,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,incapable de freiner sur le rail glissant,unable to brake on the slippery rail
 41-020,country,France,,1897,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,incapable de freiner sur le rail glissant,unable to brake on the slippery rail
@@ -119,10 +122,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-022,place,Maisons-Laffitte,,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
 41-022,country,France,,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
 41-022,killed,"4 people, 8 horses",people,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
-41-023,event_date,1900-05-28,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,The Compagnie du chemin de fer de Paris à Orléans opens its Gare d'Orsay station in Paris,
-41-023,place,Paris (Gare d'Orsay),,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,The Compagnie du chemin de fer de Paris à Orléans opens its Gare d'Orsay station in Paris,
-41-023,country,France,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,The Compagnie du chemin de fer de Paris à Orléans opens its Gare d'Orsay station in Paris,
-41-023,railroad,Paris to Orléans,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,The Compagnie du chemin de fer de Paris à Orléans opens its Gare d'Orsay station in Paris,
+41-023,event_date,1900-05-28,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,the world's first electrified urban terminal station,
+41-023,place,Paris (Gare d'Orsay),,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,the world's first electrified urban terminal station,
+41-023,country,France,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,the world's first electrified urban terminal station,
+41-023,railroad,Paris to Orléans,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,the world's first electrified urban terminal station,
 41-024,event_date,1900-07-13,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,,
 41-024,place,Paris (Montmartre),,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,,
 41-024,country,France,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,,
@@ -144,14 +147,16 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-028,country,France,,1903,https://en.wikipedia.org/wiki/1903_in_rail_transport,wikipedia,"Paris Metro train fire, France: electric fire on Paris Métro at Couronnes; 84 killed.",
 41-028,railroad,Paris Métro,,1903,https://en.wikipedia.org/wiki/1903_in_rail_transport,wikipedia,"Paris Metro train fire, France: electric fire on Paris Métro at Couronnes; 84 killed.",
 41-028,killed,84,people,1903,https://en.wikipedia.org/wiki/1903_in_rail_transport,wikipedia,"Paris Metro train fire, France: electric fire on Paris Métro at Couronnes; 84 killed.",
+41-028,place,"Couronnes station, Paris",,1903,https://archive.spectator.co.uk/article/15th-august-1903/2/a-ghastly-accident-one-of-the-worst-if-not-the,newspaper,caught fire near the station of Couronnes,
+41-028,first_reported,1903-08-15,,1903,https://archive.spectator.co.uk/article/15th-august-1903/2/a-ghastly-accident-one-of-the-worst-if-not-the,newspaper,occurred in Paris on Monday,
 41-029,event_date,1910-01-22,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,la crue historique de la Seine atteint le métro et provoque la fermeture de 25 km de lignes,the historic flood of the Seine reaches the Métro and causes 25 km of lines to close
 41-029,place,Paris,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,la crue historique de la Seine atteint le métro et provoque la fermeture de 25 km de lignes,the historic flood of the Seine reaches the Métro and causes 25 km of lines to close
 41-029,country,France,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,la crue historique de la Seine atteint le métro et provoque la fermeture de 25 km de lignes,the historic flood of the Seine reaches the Métro and causes 25 km of lines to close
 41-029,railroad,Paris Métro,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,la crue historique de la Seine atteint le métro et provoque la fermeture de 25 km de lignes,the historic flood of the Seine reaches the Métro and causes 25 km of lines to close
 41-030,event_date,1910-07-19,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de Cerdagne,inauguration of the Cerdagne line
-41-030,place,"Cerdagne, Pyrenees",,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de Cerdagne,inauguration of the Cerdagne line
+41-030,place,"Villefranche-Vernet-les-Bains to Mont-Louis, Pyrenees",,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de Cerdagne,inauguration of the Cerdagne line
 41-030,country,France,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de Cerdagne,inauguration of the Cerdagne line
-41-030,railroad,Ligne de Cerdagne,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de Cerdagne,inauguration of the Cerdagne line
+41-030,railroad,Compagnie du Midi (Ligne de Cerdagne),,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de Cerdagne,inauguration of the Cerdagne line
 41-031,event_date,1912-04-15,,1912,https://en.wikipedia.org/wiki/1912_in_rail_transport,wikipedia,Metre gauge electrified section of Tramways de Nice et du Littoral opens from Menton to Sospel.,
 41-031,place,Menton to Sospel,,1912,https://en.wikipedia.org/wiki/1912_in_rail_transport,wikipedia,Metre gauge electrified section of Tramways de Nice et du Littoral opens from Menton to Sospel.,
 41-031,country,France,,1912,https://en.wikipedia.org/wiki/1912_in_rail_transport,wikipedia,Metre gauge electrified section of Tramways de Nice et du Littoral opens from Menton to Sospel.,
@@ -186,7 +191,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-038,country,France,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne Montérolier-Buchy - Saint-Saëns,
 41-038,railroad,Nord,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne Montérolier-Buchy - Saint-Saëns,
 41-039,event_date,1910-01-09,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
-41-039,place,Paris,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
+41-039,place,Paris (Raspail to Châtelet),,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
 41-039,country,France,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
 41-039,railroad,Paris Métro (line 4),,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
 41-040,event_date,1910-11-05,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture de la ligne 7 du métro de Paris de Porte de la Villette à Opéra,opening of line 7 of the Paris Métro from Porte de la Villette to Opéra
@@ -196,3 +201,4 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-019,people_named,Marie-Augustine Aguillard,,1895,https://en.wikipedia.org/wiki/Montparnasse_derailment,wikipedia,"had been standing in for her husband, a newspaper vendor, while he went to collect the evening newspapers.",
 41-019,how_it_ended,"The driver was given two months in prison and fined 50 francs, and a guard 25 francs. The sentences were later suspended.",,1895,https://en.wikipedia.org/wiki/Montparnasse_derailment,wikipedia,,
 41-019,injured,5 (this page); another page says passengers were only bruised,people,1895,https://en.wikipedia.org/wiki/Montparnasse_derailment,wikipedia,,
+41-019,injured,"6 (2 passengers, a fireman, 2 guards and a passer-by); the French list says light bruises only",people,1895,https://en.wikipedia.org/wiki/Montparnasse_derailment,wikipedia,"Two passengers, a fireman, two guards, and a passerby in the street sustained injuries.",

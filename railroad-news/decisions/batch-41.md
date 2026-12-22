@@ -70,3 +70,7 @@
 - Not checked by a second person or session.
 - Accident details come from French Wikipedia lists that cite newspapers of the day; none of those papers was opened. Gallica and Retronews not tried.
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 41-019. Earlier lines above that admit such details are superseded.
+
+- Checker, 22 Dec 2026: every cited page reopened. 41-015 turned round: the Club Train struck a standing Lille express. 41-022: the page's "chauffeur" is the fireman.
+- Checker: three Spectator reports added (41-006, 41-016, 41-028); 41-016 first count of 43 kept beside the final 49.
+- Checker: several French accidents are still dated only by the month of the newspaper the page cites.

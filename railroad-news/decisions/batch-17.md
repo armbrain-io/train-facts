@@ -89,3 +89,10 @@
 - coordinates left blank: no map source opened
 - WebFetch budget shared with other helpers ran out several times
 - facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field
+
+## Check, 2026-12-22
+- 38 of 40 records compared with a reopened page; 17-004 and 17-005 not reconfirmed (archive page gave a server error twice)
+- announced-only events re-dated to the day of the announcement, planned day kept as fact planned_date: 17-007, 17-009, 17-010, 17-027, 17-035, 17-038
+- 17-001 and 17-002 are one wreck kept as two stories (overlap known); do not count the dead twice
+- no duplicates found against the other batches (same date/place/words comparison)
+- the reader tool summarizes pages, so quotes were confirmed only where it repeated them; none was contradicted

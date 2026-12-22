@@ -1,0 +1,18 @@
+id,field,old value,new value,reason
+44-002,facts:exact_quote,Ringbahnhof Westend wird dem Verkehr übergeben.,Ringbahnhof Westend wird dem Verkehr übergeben.,verbatim text read from the cited page
+44-004,facts:exact_quote,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),verbatim text read from the cited page
+44-005,facts:exact_quote,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Eröffnung des Bahnhofs Zoo und der Stadtbahn,verbatim text read from the cited page
+44-009,facts:exact_quote,Eröffnung der Dampfstraßenbahnlinie vom Zoo über den Kurfürstendamm,Eröffnung der Dampfstraßenbahnlinie vom Zoo über den Kurfürstendamm,verbatim text read from the cited page
+44-029,facts:exact_quote,Eröffnung des S-Bahnhofs Witzleben,Eröffnung des S-Bahnhofs Witzleben,verbatim text read from the cited page
+44-032,facts:exact_quote,Der gesamte Verkehr kommt zum Erliegen.,Generalstreik in Charlottenburg. Der gesamte Verkehr kommt zum Erliegen.,verbatim text read from the cited page
+44-032,railroad,all Berlin trains and trams,,"the chronicle says only ""all traffic"""
+44-032,summary,A general strike stopped every train and tram in Charlottenburg on the day the German Empire fell.,A general strike brought all traffic in Charlottenburg to a standstill. Revolutionaries took over the police headquarters and a red flag flew from the town hall.,the chronicle does not name trains and trams; other details are on it
+44-019,summary,An engine with failed brakes went through the buffers at Frankfurt Central Station and burst through the wall beyond. Nobody was hurt.,An engine with failed brakes went through the buffers at Frankfurt Central Station and burst through the wall beyond. Nobody was seriously hurt.,"page says ""Nobody was seriously hurt"""
+44-019,facts:exact_quote,Failing brakes caused the engine,Nobody was seriously hurt.,verbatim text read from the cited page
+44-019,writing-notes:headline_ideas,"Engine Calls at the Station, From the Inside (new); Express Does Not Stop for Frankfurt (new); Through the Wall and Not a Scratch (new)","Engine Calls at the Station, From the Inside (new); Express Does Not Stop for Frankfurt (new); Through the Wall and Nobody Badly Hurt (new)","page says ""Nobody was seriously hurt"""
+44-017,writing-notes:what_came_out_later,"The railway and its Emperor's car are protected monuments, and people can hire the car for weddings.",The railway and its Emperor's car have been protected monuments since 26 May 1997.,"page wording on hire is unclear between the car and a replica, so left out"
+44-012,summary,Frankfurt opened a vast Central Station in place of three older ones. It was the largest railway station in the world at the time by one account.,Frankfurt opened a vast Central Station in place of three older ones. By one account it was then the largest railway station in the world.,cited page reopened; detail is on it
+44-012,facts:exact_quote,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",is opened and is - at this time - the world's largest railway station,verbatim text read from the cited page
+44-027,facts:exact_quote,A runaway freight car collided with a tram,A runaway freight car collided with a tram on a level crossing.,verbatim text read from the cited page
+44-030,facts:exact_quote,Express overran a stop signal,Express overran a stop signal and crashed into the side of a shunting mixed train.,verbatim text read from the cited page
+44-039,facts:exact_quote,The ferry boats will take the trains and their contents on board at Dover,"The cost of the new piers at Warne- muende has amounted to £ 690,000.",verbatim text read from the cited page
