@@ -1,1 +1,91 @@
 batch,country,period
+01,Texas,1836-1860
+02,Texas,1861-1872
+03,Texas,1873-1885
+04,Texas,1886-1900
+05,Texas,1901-1917
+06,Texas,1918-1945
+07,Texas,1946-1975
+08,Texas,1976-today
+09,American Civil War: Virginia and West Virginia,1861-1862
+10,American Civil War: Virginia and West Virginia,1863-1865
+11,"American Civil War: Tennessee, Kentucky, Mississippi, Alabama",1861-1865
+12,"American Civil War: Georgia, the Carolinas, Florida",1861-1865
+13,"American Civil War: Missouri, Arkansas, Louisiana",1861-1865
+14,American Civil War: Northern and border states and elsewhere outside Texas,1861-1865
+15,United States Northeast,1830-1869
+16,United States Northeast,1870-1899
+17,United States Northeast,1900-1945
+18,United States Northeast,1946-today
+19,United States South (not Texas),1830-1869
+20,United States South (not Texas),1870-1899
+21,United States South (not Texas),1900-1945
+22,United States South (not Texas),1946-today
+23,United States Midwest,1830-1869
+24,United States Midwest,1870-1899
+25,United States Midwest,1900-1945
+26,United States Midwest,1946-today
+27,United States West (not Texas),1830-1869
+28,United States West (not Texas),1870-1899
+29,United States West (not Texas),1900-1945
+30,United States West (not Texas),1946-today
+31,Britain,1830-1839
+32,Britain,1840-1849
+33,Britain,1850-1869
+34,Britain,1870-1899
+35,Britain,1900-1945
+36,Britain,1946-today
+37,Ireland,1830-1869
+38,Ireland,1870-1922
+39,Ireland,1923-today
+40,France,1830-1870
+41,France,1871-1914
+42,France,1915-today
+43,Germany,1830-1870
+44,Germany,1871-1918
+45,Germany,1919-today
+46,Italy,1830-1914
+47,Italy,1915-today
+48,Spain,1830-1914
+49,Spain,1915-today
+50,Austria,1830-1914
+51,Austria,1915-today
+52,Netherlands,1830-1914
+53,Netherlands,1915-today
+54,China,1860-1927
+55,China,1928-today
+56,Japan,1869-1912
+57,Japan,1913-today
+58,India (with Pakistan and Bangladesh),1845-1890
+59,India (with Pakistan and Bangladesh),1891-1947
+60,India (with Pakistan and Bangladesh),1948-today
+61,Australia: Victoria and Tasmania,1850-today
+62,Australia: New South Wales,1850-today
+63,Australia: Queensland and Northern Territory,1860-today
+64,Australia: South Australia and Western Australia,1850-today
+65,New Zealand,1860-1900
+66,New Zealand,1901-today
+67,Canada,1830-1885
+68,Canada,1886-1945
+69,Canada,1946-today
+70,Mexico,1850-1910
+71,Mexico,1911-today
+72,Russia,1836-1917
+73,Russia,1918-today
+74,Singapore and Malaya,1880-today
+75,"Burma, Siam, Indochina and the Philippines",1870-today
+76,Indonesia,1860-today
+77,Middle East and Turkey,1850-today
+78,Belgium and Switzerland,1830-today
+79,Nordic countries,1850-today
+80,Central and Eastern Europe (not Austria or Russia),1840-today
+81,Portugal and the Balkans (with Greece),1850-today
+82,Argentina,1850-1915
+83,Argentina,1916-today
+84,Brazil,1850-1915
+85,Brazil,1916-today
+86,"Chile, Peru and the rest of South America",1850-today
+87,Central America and the Caribbean,1835-today
+88,South Africa and southern Africa,1860-today
+89,North Africa (with Egypt and Sudan),1850-today
+90,"West, East and Central Africa",1880-today

@@ -2,15 +2,16 @@
 
 Real, dated railroad news from around the world, 1830 to today: openings, races, strikes, wrecks, storms, scandals, first runs, famous passengers and everyday stories. Each story is one a newspaper of that day could have printed.
 
-No data has been collected yet.
+Research is under way. See `REPORT.md` for totals. Treat any batch whose status is not "done" as unchecked.
 
 ## Files
 
 | File | Holds |
 |---|---|
 | `plan.csv` | The batches and what each covers |
-| `progress.csv` | Status of each batch: open, working, checking, done |
-| `decisions.md` | Judgment calls made along the way |
+| `progress/batch-NN.csv` | Status of each batch: open, working, checking, done (`progress.csv` is the roll-up) |
+| `decisions/batch-NN.md` | Judgment calls and logs for each batch |
+| `REPORT.md` | Running totals |
 | `templates/batch-NN.csv` | One row per event |
 | `templates/batch-NN-facts.csv` | One row per sourced fact |
 | `templates/batch-NN-reports.csv` | One row per newspaper report opened |
