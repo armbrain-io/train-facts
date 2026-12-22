@@ -114,6 +114,9 @@ def main():
                 continue
             if len(quote.split()) >= 40:
                 problems.append(f"{rid}: {c} quote too long")
+            if c == "currency" and not any(m in (ctx + " " + row_quote + " " + quote).lower() for m in
+                    ("$","£","¥","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael")):
+                problems.append(f"{rid}: quotes do not show the currency {r[c]}")
             facts.append({"id": rid, "field": c, "value": r[c], "unit": unit_for.get(c, ""), "year": r["year"],
                           "source_link": fields.get("_l", {}).get(c, link), "source_type": stype, "exact_quote": quote,
                           "english_translation": own.get("english_" + c, own.get("english", ""))})
