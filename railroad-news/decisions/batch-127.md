@@ -49,3 +49,6 @@
 - no report from the time found: 127-014
 - 127-014: only Wikipedia was opened for this; its spelling "Chinadega" is kept in the quote.
 - pictures: not searched for want of time: 127-014
+
+## Check, 2026-12-22 15:02Z
+All 14 records compared with reopened pages. Repeats of older records (not merged): 127-001 = 87-002, 127-002 = 87-007, 127-013 = 87-005.

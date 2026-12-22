@@ -23,3 +23,34 @@ id,field,old value,new value,reason
 151-022,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
 151-023,record,,partial,"offline check only, source not reopened: killed 2 (first report): the quote names only one man killed."
 151-024,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
+151-003,summary,"Thousands gathered along the Reading Railroad and stopped every train but the mail, and that evening soldiers fired into the crowd. The first counts in the same paper disagreed, running from four killed to seven.","Thousands gathered along the Reading Railroad and stopped every train but the mail, and that evening soldiers fired into the crowd. The first counts in the same paper disagreed, running from four killed to seven killed at once; one report said a thick notebook stopped the bullet that hit Police Chief Callen.",page reopened: a notebook in his pocket reportedly stopped the bullet
+151-003,facts.latest count in the same paper (2 A.M.),,7 killed instantly; 30 killed and wounded; 14 soldiers wounded,added from a page opened in this check
+151-007,railroad,,"Louisville, Cincinnati and Lexington (Cincinnati and Louisville short line)",page reopened: the paper calls it the Cincinnati & Louisville short line (L.C. & L.R.R.)
+151-012,summary,"Strikers controlled the railroads at Terre Haute and passenger service stopped, though the mail was left alone. The dispatch remarked on how orderly and sober the men were.","Strikers controlled the railroads at Terre Haute and stopped trains on every line but one, the Terre Haute and Evansville, which had never cut wages. The mail was left alone, and the dispatch remarked on how orderly and sober the men were.",page reopened: one line kept running
+151-012,writing-notes.what_was_known_that_day,"Strikers controlled the railroads at Terre Haute and passenger service stopped, though the mail was left alone. The dispatch remarked on how orderly and sober the men were.","Every line at Terre Haute was stopped but one, the Terre Haute and Evansville, which had never cut wages. The mail was left alone.",page reopened: one line kept running
+151-012,writing-notes.headline_ideas,"A Sober Strike at Terre Haute (new); Strikers Run the Town, Politely (new); No Trains, No Trouble, No Whiskey (new)","A Sober Strike at Terre Haute (new); Strikers Run the Town, Politely (new); The Line That Never Cut Wages Runs On (new)",trains did run on one line
+151-003,writing-notes.what_was_known_that_day,"Thousands gathered along the Reading Railroad and stopped every train but the mail, and that evening soldiers fired into the crowd. The first counts in the same paper disagreed, running from four killed to seven.","Soldiers had fired into the crowd; the paper's own counts ran from four killed to seven. Police Chief Callen was hit, and a thick notebook reportedly saved him.",page reopened
+151-001,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-002,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-003,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-004,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-005,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-006,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-007,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-008,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-009,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-010,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-011,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-012,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-013,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-014,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-015,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-016,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-017,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-018,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-019,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-020,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-021,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-022,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-023,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z
+151-024,record,,checked,every source page reopened; fields compared 2026-12-22T15:03Z

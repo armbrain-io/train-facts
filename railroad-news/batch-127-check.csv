@@ -1,0 +1,24 @@
+127-001,duplicate,,same event as 87-002,not merged; keep one or merge
+127-002,duplicate,,same event as 87-007,not merged; keep one or merge
+127-013,duplicate,,same event as 87-005,not merged; keep one or merge
+127-003,summary,A girl of ten crossing Panama by train found that food at sea cost a fortune: a dollar for a small pie and two and a half dollars for a handful of withered apples. During the riot at the station she traded her gold ring to a looter to get her little brother back.,A girl of ten crossing Panama by train found that food at sea cost a fortune: a dollar for a small pie and two and a half dollars for about twenty withered apples. During the riot in Panama she gave her gold ring to a leader of the crowd to get her little brother back.,the page has a mob leader and does not put it at the railroad station
+127-013,railroad,,Northern Railway Company,named on the reopened El Observador page
+127-013,place,Virilla river bridge,"Virilla river bridge, between Santo Domingo de Heredia and Tibás",fuller place on the reopened page
+127-013,facts:place:value,Virilla river bridge,"Virilla river bridge, between Santo Domingo de Heredia and Tibás",matches record
+127-013,facts:place:exact_quote,At 8:20 the train began to cross the bridge which lay on a left-hand curve.,,old quote gave only the bridge; place now from El Observador
+127-013,facts:place:source_link,https://en.wikipedia.org/wiki/El_Virilla_train_accident,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,matches record
+127-013,facts row,,railroad,new filled field
+127-001,record,,checked,"both pages reopened: 6 May 1856, near Gatun's Bridge, two trains behind one engine, 53 wounded carried, 30 to 40 dead (Wikipedia) agree"
+127-002,record,,checked,"both pages reopened: names, dime, fifteen dead plus one, over fifty wounded, three local dead, indemnity agree; the two sources differ on whether the first shot hit anyone, as logged"
+127-003,record,,checked,page reopened; one correction on where and with whom the ring was traded
+127-004,record,,checked,"page reopened: 19 July 1884 excursion to Amatitlan, handed over 18 May 1890 agree"
+127-005,record,,checked,"page reopened: finished 18 June, opened 19 July 1880, 250,000 peso loan agree"
+127-006,record,,checked,"both pages reopened: decree 297 of 4 August 1883, eight pesos a month, 40 pesos of shares agree"
+127-007,record,,checked,"page reopened: Penney, 1894, sixty miles agree"
+127-008,record,,checked,"both pages reopened: 12 January 1904, Flamenco and Farquhar, 99 years agree"
+127-009,record,,checked,"both pages reopened: 19 January 1908, 17 days of holiday and monument agree"
+127-010,record,,checked,"both pages reopened: 30 March 1930, 14 Belgian cars, 45 km agree"
+127-011,record,,checked,"both pages reopened: 19 September 1933, Peters, Ubico, marimba tune agree"
+127-012,record,,checked,"page reopened: November 1896, Gualan to Zacapa agree"
+127-013,record,,checked,"both pages reopened: 14 March 1926, 8:20, 248 then 385 dead, 93 hurt, company found guilty agree"
+127-014,record,,checked,"page reopened: 10 March 1882, engine November 1880, Leon 1883 agree"

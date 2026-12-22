@@ -84,3 +84,6 @@ id,field,old value,new value,reason
 123-014,record,,checked,"page reopened: 23 November 1913, Iquique to Puerto Montt, 8,883 km agree"
 123-015,record,,checked,"page reopened: Cartagena 1921, tourists, Sundays agree"
 123-012,facts:event_date:english_translation,"This station had to be rebuilt ten years later, because in 1866 it was partly destroyed when the Spanish squadron shelled Valparaíso.",31 March 1866,follows the corrected date
+123-006,duplicate,,same event as 86-002,not merged; keep one or merge
+123-007,duplicate,,same event as 86-011,not merged; keep one or merge
+123-010,duplicate,,same event as 86-001,not merged; keep one or merge

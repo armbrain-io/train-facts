@@ -12,3 +12,5 @@
 - Pictures: not searched, web limits used up.
 - Harper's Weekly (Apr 21, 1888) gives Feb 25 for the start of the Burlington strike; not recorded, start date needs another source.
 - cdnc.ucr.edu search refuses automated fetching; skipped.
+
+- Source check 2026-12-22T15:03Z: all 6 source pages of the 24 records reopened with WebFetch. The four 1877 pages are typed transcriptions; the two Omaha Daily Bee pages (151-020 to 151-024) are rough machine text and the scans were not viewed, so those five stay low confidence.
