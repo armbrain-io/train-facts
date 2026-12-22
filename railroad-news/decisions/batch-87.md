@@ -1,0 +1,11 @@
+# Batch 87 decisions
+
+- Trove quotes keep the machine-reading errors of the page text.
+- Papers Past, the California newspaper collection and Utah Digital Newspapers were skipped (human checks or access denied). ecured.cu could not be reached.
+- No coordinates found on the opened pages, so latitude and longitude are empty.
+- 87-002: the letter writes both "May 5th" and "the 6th" for the same day; the dead were buried on "the 7th", so 6 May is used. Killed 44 is the sum of 38, 4 and 2 in the table; injured 99 is the sum of 48, 1 and 50. The table total of 143 includes both groups. The paper reprints the Daily Alta California of 23 May, so that is the first report.
+- 87-003 and 87-004: cables give no day for either explosion. The Cuban line is not named.
+- 87-005: papers of the time gave 248 dead; later accounts give 385. Both are kept as separate facts. The Tico Times also says early reports listed 248. La Nacion says about 251.
+- 87-006: 187 dead is the library figure; the first cable said at least 205.
+- 87-001: the 1846 article was read as a transcript on a history blog, not on the page image.
+- Pictures: not searched for lack of time; another job collects them.

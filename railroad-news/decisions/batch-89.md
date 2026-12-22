@@ -1,0 +1,17 @@
+# Batch 89 decisions
+
+- 89-001 to 89-006: read through one later Ahram Online article that quotes old Al-Ahram reports. The original pages were not opened, so they have no rows in the reports file. No report from the time found: 89-001, 89-002, 89-003, 89-004, 89-005, 89-006.
+- 89-001, 89-002, 89-005: the event date is the date the later article gives with the report; the thing itself may have happened a little earlier.
+- 89-006: the source says early July 1896, kept as month.
+- 89-007: read through a student research post that quotes the Egyptian Gazette; the original page was not opened. The post does not say where the derailment was. No report from the time found: 89-007.
+- 89-008: the Railway Gazette page prints the cost in "dinar"; Morocco uses the dirham, so this looks like a slip. Kept as printed. Quote left blank because the reader tool returned a digest, not certain wording.
+- Quotes in 89-001 to 89-007 came through a reader tool asked for exact words. They were not checked against the page image. The Al-Ahram ones are modern English translations, not the original Arabic. The original Arabic was not seen.
+- Coordinates left blank: no opened page gave them.
+- Pictures: none looked for, for lack of access and because another job collects them.
+- Contested or uncertain items not used: the Wikipedia list of Egyptian accidents was opened, but no reports behind it could be read. It gives 383 dead for the 2002 El Ayyat fire, while Wikipedia's Egyptian National Railways page gives 373.
+
+## Access log
+- news.bbc.co.uk and the archived weekly.ahram.org.eg page: blocked. Not retried by another route.
+- Papers Past: its search page showed a human check in the shared browser. Skipped.
+- Web page reader: hourly limit hit at about 05:52 and again at about 06:01 UTC. Next reset 07:00, after the hard stop.
+- Cloud browser: the one window was in constant use by other helpers, so it was not taken over.
