@@ -20,3 +20,10 @@ id,field,old value,new value,reason
 132-012,duplicate,,same event as 90-021,not merged; keep one or merge
 132-013,duplicate,,same event as 90-024,not merged; keep one or merge
 132-014,duplicate,,same event as 90-039,not merged; keep one or merge
+132-001,merge,,90-022,"90-022 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 4 fact rows added, 1 repeats left out."
+132-010,merge,,90-020,"90-020 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 0 fact rows added, 5 repeats left out."
+132-012,merge,,90-021,"90-021 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 1 fact rows added, 5 repeats left out."
+132-012,main.how_it_ended,,Rails were at Obuasi within seventeen months.,merged from 90-021; offline
+132-013,merge,,90-024,"90-024 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 2 fact rows added, 4 repeats left out."
+132-013,main.how_it_ended,,Passenger trains between Sekondi and Kumasi became two hours forty minutes quicker in 1928.,merged from 90-024; offline
+132-014,record,"The short, steep railway from Freetown to Hill Station closed in 1929, beaten by motor cars. It had been built in 1903 so that Europeans could live in the hills above the town.",removed,"Same event as 90-039, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

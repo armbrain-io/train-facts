@@ -28,3 +28,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 149-004,injured,10,people,1925,https://trove.nla.gov.au/newspaper/article/45909511,newspaper,1 PASSENGER KILLED: 10 HURT,
 149-004,first_reported,1925-09-23,,1925,https://trove.nla.gov.au/newspaper/article/45909511,newspaper,"Wellington (N.Z.), September 23.",
 149-004,how_it_ended,The wrecked carriages burned out completely.,,1925,https://trove.nla.gov.au/newspaper/article/45909511,newspaper,The carriages were partly wrecked and were subsequently totally destroyed by fire.,
+149-002,event_date,1951-12-15,,1951,https://nzhistory.net.nz/keyword/railways,website,It was demolished by army engineers as a training exercise.,
+149-002,place,"Belmont Viaduct, near Wellington",,1951,https://nzhistory.net.nz/keyword/railways,website,,
+149-002,railroad,former Wellington and Manawatu Railway,,1951,https://nzhistory.net.nz/keyword/railways,website,,

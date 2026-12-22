@@ -67,3 +67,9 @@ id,field,old value,new value,reason
 80-031,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
 80-032,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
 80-033,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-023,merge,,81-021,"81-021 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 5 fact rows added, 1 repeats left out."
+80-025,merge,,81-023,"81-023 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 6 fact rows added, 1 repeats left out."
+80-025,main.people_named,,Stefan Stambolov (prime minister),merged from 81-023; offline
+80-025,main.summary,Sofia’s new station opened and the Orient Express came through on the same day. The line across Bulgaria was now open to trains from abroad.,"Sofia’s new station opened and the Orient Express came through on the same day. The line across Bulgaria was now open to trains from abroad, after Stambolov's government had simply taken over one stretch that a contractor had built.",merged from 81-023; offline
+80-026,merge,,81-024,"81-024 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 4 fact rows added, 1 repeats left out."
+80-030,record,"Two decorated trains left Bucharest a quarter of an hour apart to open the railway to Giurgiu on the Danube. A Briton drove the first and Nicolae Tănase, a Romanian, drove the second.",removed,"Same event as 81-001, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

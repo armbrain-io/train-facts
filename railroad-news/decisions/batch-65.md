@@ -20,3 +20,4 @@
 - 65-009: two figures for track in 1870 (74 km Te Ara, 78 km by 1869 Wikipedia); 74 kept.
 - Papers Past stays closed to us, so there is still no report from the time for any record.
 - Duplicate check: 65-007 and 148-002: same event. Not merged.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 65-007 into 148-002.

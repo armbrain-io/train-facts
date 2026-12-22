@@ -13,3 +13,7 @@ id,field,old value,new value,reason
 121-010,record,,checked,"page reopened: first trains April 1918, Tarafa, 1924 consolidation, port at five million pesos agree"
 121-009,record,,checked,"both pages reopened: 8 December 1902 first train and Van Horne (company booklet), 22 November 1902 official opening by Estrada Palma (EcuRed) agree"
 121-009,duplicate,,same event as 87-009,not merged; keep one or merge
+121-009,merge,,87-009,"87-009 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 6 fact rows added, 1 repeats left out."
+121-009,main.people_named,Sir William Van Horne,Sir William Van Horne; Tomás Estrada Palma (president),merged from 87-009; offline
+121-009,main.how_it_ended,,"Through trains from Havana to Santiago followed, and local lines in the east were joined into one network.",merged from 87-009; offline
+121-009,writing-notes.period_words,,Ferrocarril de Cuba,merged from 87-009; offline

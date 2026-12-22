@@ -16,3 +16,4 @@
 - 149-004: Date worked out: "yesterday afternoon" in a cable dated September 23, 1925. The hill name is garbled in the scan ("Toin Hill"), so it is left out. What set the carriages alight is not stated; the player link is only an idea.
 
 - Source check 2026-12-22T14:53Z: 149-002 fully rechecked (NZHistory page reopened). Same event as 66-024, not merged. 149-001, 149-003 and 149-004 rest on Trove only and were not reopened, so the batch stays "checking".
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 66-024 into 149-002.

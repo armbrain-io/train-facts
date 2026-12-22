@@ -83,3 +83,4 @@
 
 ## Independent check 22 Dec 2026 10:48 UTC
 Every record rechecked (46-001 and 46-002 earlier today, the rest now): cited pages reopened with WebFetch, answers come through a small model, no scans viewed. 46-018 and 46-035: sources disagree, both versions kept. 46-027: the gazette of 18 April prints a speech of 17 April saying the strike began "ieri", so the 17th is a day on which the strike was running, not surely its first. Same event as another batch, a different angle: 46-010 and 103-003 (Frejus tunnel opening); not merged.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 46-010 into 103-003; 78-011 into 46-028; 78-010 into 46-038.

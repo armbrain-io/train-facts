@@ -23,3 +23,5 @@
 
 ## Independent check 22 Dec 2026 10:55 UTC
 Every record rechecked: 52-001 to 52-007 earlier in the browser, 52-008 to 52-018 now with WebFetch (answers come through a small model; no scans viewed). The one picture page (52-P001) did not open, so the picture is DO NOT USE until someone opens it. 52-008: the museum page gives 38 km/h in English and 40 in Dutch. 52-011 and 154-001 cover the same April 1903 strike from different angles; not merged.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 154-001 into 52-011; 154-002 into 52-009.
+- Status back to checking: facts merged into 52-011, 52-009 have not all been reopened at their source.

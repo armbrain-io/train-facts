@@ -7,3 +7,5 @@ id,field,old value,new value,reason
 149-001,record,,partial,"rests on one Trove page, which refuses page reads; not reopened"
 149-003,record,,partial,"rests on one Trove page, which refuses page reads; not reopened"
 149-004,record,,partial,"rests on one Trove page, which refuses page reads; not reopened"
+149-002,merge,,66-024,"66-024 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 3 fact rows added, 1 repeats left out."
+149-002,writing-notes.period_words,Territorial Force; trestle; superficial feet of kauri,Territorial Force; trestle; superficial feet of kauri; viaduct; sappers,merged from 66-024; offline

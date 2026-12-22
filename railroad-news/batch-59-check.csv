@@ -54,3 +54,13 @@ id,field,old value,new value,reason
 59-038,main.summary,"Gandhi crossed India by train again, riding in a third-class compartment to Noakhali and speaking to crowds at the stations.","Gandhi went about India by train, riding in a third-class compartment on the way to Noakhali and speaking to a large crowd from the platform at Kurukshetra. A Gandhi Special Train toured the country that year to press for opening temples to the lowest castes.",captions on the page
 59-030,record,,fixed,page reopened with WebFetch 22 Dec 2026; reason for the cut toned down. No report from the time found
 59-038,record,,fixed,page reopened with WebFetch 22 Dec 2026; places and wording follow the captions. No report from the time found
+59-029,facts.event_date.exact_quote,,"about 20,000 men struck work on the 4th February","quote taken over from 155-002 (same page, same value)"
+59-029,facts.country.exact_quote,,were being actively and considerately examined both by the Railway Administration and by the Government of India,"quote taken over from 155-002 (same page, same value)"
+59-029,merge,,155-002,"155-002 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 2 fact rows added, 5 repeats left out."
+59-029,writing-notes.period_words,communiqué; lathi,communiqué; lathi; struck work; employes; leave rules,merged from 155-002; offline
+59-028,merge,,167-003,"167-003 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 7 fact rows added, 1 repeats left out."
+59-028,main.injured,,1,merged from 167-003; offline
+59-028,main.first_reported,,"1929-12-24, The Statesman",merged from 167-003; offline
+59-028,main.how_it_ended,,The Viceroy reached his residence unhurt,merged from 167-003; offline
+59-028,main.summary,"A bomb fired by a hidden cable went off as Lord Irwin's special train came into New Delhi, and the Viceroy escaped. The Statesman had the story the next day.",A bomb fired by a hidden cable wrecked an empty restaurant car as Lord Irwin's special train came into New Delhi; the Viceroy escaped and one attendant was slightly hurt. The Statesman had the story the next day.,merged from 167-003; offline
+59-028,writing-notes.period_words,Viceroy; special,Viceroy; special; restaurant car,merged from 167-003; offline

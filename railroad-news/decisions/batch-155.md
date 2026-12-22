@@ -14,3 +14,4 @@
 
 - Source check 2026-12-22T15:26Z: all 6 source pages of the 5 records reopened with WebFetch. Hansard gives the India Office account only; 155-005 rests on one modern history website. No newspaper report in the batch.
 - Same event, not merged: 155-002 = 59-029 (matched on date, places and numbers).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 155-002 into 59-029.

@@ -17,3 +17,4 @@
 - recheck before use: 165-010 relied partly on Papers Past's second address after its main address showed a bot check. Confirm by another source or a normal route, or drop.
 
 - Check pass 2026-12-22 15:50 UTC: 10 of 10 records rechecked against reopened pages.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 33-002 into 165-004; 165-011 into 33-033.

@@ -16,3 +16,4 @@
 
 - Source check 2026-12-22T12:26Z: 11 of 16 records rechecked on 11 reopened pages. 003, 006, 007, 008 and 015 rest only on Trove pages, which refuse this tool; left as first read.
 - Same event in two or more batches, matched on date and place only, not merged: 86-001 = 123-010; 86-002 = 123-006; 86-010 = 122-005; 86-011 = 123-007; 86-014 = 126-001.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 122-005 into 86-010; 123-006 into 86-002; 123-007 into 86-011; 123-010 into 86-001; 126-001 into 86-014.

@@ -17,3 +17,9 @@ id,field,old value,new value,reason
 137-013,record,,checked,every source page reopened; fields compared 2026-12-22T14:40Z
 137-014,record,,checked,every source page reopened; fields compared 2026-12-22T14:40Z
 137-015,record,,checked,every source page reopened; fields compared 2026-12-22T14:40Z
+137-011,merge,,77-025,"77-025 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 0 fact rows added, 4 repeats left out. Reports and pictures: 77-R008 not moved, same page already on 137-011."
+137-011,writing-notes.period_words,mining of tracks; discontinuance of service,mining of tracks; discontinuance of service; mines,merged from 77-025; offline
+137-014,record,"Mines laid under the sleepers and fired from an orange grove blew up the Kantara-Haifa passenger train a little north of Rehovoth, wrecking its last three coaches. Twenty-seven British service personnel were reported dead the next day and 35 were wounded.",removed,"Same event as 77-002, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."
+137-015,merge,,77-024,"77-024 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 1 fact rows added, 4 repeats left out. Reports and pictures: 77-R007 not moved, same page already on 137-015."
+137-015,main.people_named,David Ben Gurion; David Remez; Daniel Auster,"David Ben Gurion, prime minister; David Remez, minister; Daniel Auster, mayor",merged from 77-024; offline
+137-015,writing-notes.period_words,flag-bedecked; Steel-helmeted Army escort,flag-bedecked; Steel-helmeted Army escort; triple link,merged from 77-024; offline

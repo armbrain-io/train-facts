@@ -59,3 +59,7 @@ id,field,old value,new value,reason
 158-020,record,,partial,not rechecked: source site refuses the page reader
 158-021,record,,partial,not rechecked: source site refuses the page reader
 158-022,record,,partial,not rechecked: source site refuses the page reader
+158-009,merge,,35-034,"35-034 is the same event and was merged in (offline); its rows had not all been checked against reopened pages. 5 fact rows added, 1 repeats left out."
+158-009,main.place,London to Leeds,London to Leeds and back,merged from 35-034; offline
+158-009,main.summary,The London and North Eastern sent a Flying Scotsman engine from King's Cross to Leeds and back to show that steam could match the German diesel Hamburg Flyer. The paper gives 151 minutes in the headline and 154 in the text for the 186 miles out.,"The London and North Eastern sent a Flying Scotsman engine from King's Cross to Leeds and back to show that steam could match the German diesel Hamburg Flyer. For the 186 miles out the paper gives 151 minutes in the headline and 154 in the text, and a later history 151 minutes 56 seconds.",merged from 35-034; offline
+158-009,writing-notes.period_words,oil-burning; experimental run,oil-burning; experimental run; Pacific; Stoke Summit; trial,merged from 35-034; offline

@@ -42,3 +42,4 @@
 - 78-025 and 78-027: the print dates could not be seen again in the page text this time.
 - Overlaps with other batches, not merged: 78-006/99-008, 78-007/99-009, 78-008/99-002 (see also 95-001 and 95-002, its aftermath), 78-010/46-038, 78-011/46-028.
 - 78-021: no verdict is on the page.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 78-011 into 46-028; 78-010 into 46-038; 78-006 into 99-008; 78-008 into 99-002.

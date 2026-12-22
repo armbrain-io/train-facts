@@ -8,3 +8,4 @@ id,field,old value,new value,reason
 146-007,source page,not reopened,kept,second pass 2026-12-22T08:28Z: pages were read before the browser met a security check at about 06:26 UTC. Not reopened today
 146-008,source page,not reopened,kept,second pass 2026-12-22T08:28Z: pages were read before the browser met a security check at about 06:26 UTC. Not reopened today
 146-009,source page,not reopened,kept,second pass 2026-12-22T08:28Z: pages were read before the browser met a security check at about 06:26 UTC. Not reopened today
+146-005,record,A special train carrying guests home from the opening of a new Norwegian main line met a train from Christiania in the Nidareid tunnel. The cable reported six dead and many injured.,removed,"Same event as 79-009, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

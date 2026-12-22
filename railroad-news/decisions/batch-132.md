@@ -23,3 +23,4 @@ Sites: Papers Past answered the page fetcher with an automated bot-protection pa
 
 ## Check, 2026-12-22 15:36Z
 All 16 records compared with reopened pages. Repeats of batch 90 (not merged): 001 = 90-022, 010 = 90-020, 012 = 90-021, 013 = 90-024, 014 = 90-039.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 90-022 into 132-001; 90-020 into 132-010; 90-021 into 132-012; 90-024 into 132-013; 132-014 into 90-039.

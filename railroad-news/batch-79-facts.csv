@@ -179,3 +179,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 79-005,claim: first serious accident,"yes, per the museum",,,https://www.jarnvagsmuseet.se/en/explore/timeline/19th-century/1875---the-lagerlunda-accident,museum,the first serious railway accident in Sweden,
 79-014,slogan,"Easier than flying, faster than the train",,,https://www.jarnvagsmuseet.se/en/explore/timeline/20th-century/1990--x-2000,museum,"Easier than flying, faster than the train.",
 79-027,company view,signals to blame,,,https://www.thelocal.se/20170731/swedish-train-takes-wrong-track-and-ends-up-in-the-wrong-town-yet-no-one-seems-to-know-why,newspaper,"A train driver can't drive the wrong way, it's the railway signalling that was wrong.",
+79-009,event_date,1921-09,,1921,https://paperspast.natlib.govt.nz/newspapers/STEP19210920.2.23,newspaper (Papers Past),"Copenhagen, September 19. A special train returning with guests from the .opening ceremony",
+79-009,place,"Nidareid tunnel, near Trondheim",,1921,https://paperspast.natlib.govt.nz/newspapers/STEP19210920.2.23,newspaper (Papers Past),passing through the Nidareids tunnel when it crashed into a train from Christiania,
+79-009,killed,6,people,1921,https://paperspast.natlib.govt.nz/newspapers/STEP19210920.2.23,newspaper (Papers Past),Six persons wore killed and many injured.,

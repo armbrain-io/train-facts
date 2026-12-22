@@ -26,3 +26,4 @@ All quotes are Papers Past machine-read text, copied with its reading errors lef
 - Papers Past (paperspast.natlib.govt.nz) showed a security check at about 06:26 UTC and then refused the browser. The check was not touched and no other route was tried after the refusal was read.
 - WebSearch was rate limited (429) at 05:55-05:59 UTC, and the hourly WebFetch limit was used up.
 - Leads seen in search lists only, NOT opened: Norway's New Railway (Taranaki Herald, 8 Feb 1910); Humours of Royal Visits (Marlborough Express, 1 May 1909); Caught on a Railway Bridge (Wairarapa Daily Times, 15 Apr 1910).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 146-005 into 79-009.

@@ -75,3 +75,9 @@ id,field,old value,new value,reason
 43-037,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
 43-039,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
 43-040,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+43-004,merge,,97-006,"97-006 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 10 fact rows added, 0 repeats left out. Reports and pictures: 97-R005 is now 43-R002."
+43-004,main.people_named,William Wilson; King Ludwig I (namesake),"William Wilson; King Ludwig I (namesake); Johannes Scharrer; Platner; Denis, engineer",merged from 97-006; offline
+43-004,main.money,,"132,000 gulden estimated; 177,000 gulden spent; 34,000 gulden net in the second year",merged from 97-006; offline
+43-004,main.summary,"The locomotive Adler, driven by the Englishman William Wilson, opened the six kilometre Ludwig Railway between Nuremberg and Fürth. The German Historical Museum calls it the first railway connection in Germany.","Sent off by a cannon shot at eight in the morning, the locomotive Adler, driven by the Englishman William Wilson, opened the six kilometre Ludwig Railway between Nuremberg and Fürth. The German Historical Museum calls it the first railway connection in Germany.",merged from 97-006; offline
+43-004,writing-notes.what_came_out_later,"The company paid 20% for its first year, and lines spread across the German states.","The company paid 20% for its first year, and lines spread across the German states. The cost had overrun, from 132,000 gulden estimated to 177,000 spent, and the second year brought in 34,000 net.",merged from 97-006; offline
+43-004,writing-notes.period_words,Dampfwagen; Ludwigseisenbahn; Adler,Dampfwagen; Ludwigseisenbahn; Adler; Actionaire; Windsbraut; Gulden,merged from 97-006; offline

@@ -20,3 +20,4 @@
 
 ## Check, 2026-12-22 14:38Z
 Only gestion.pe could be opened. 122-001 to 122-004 rest on Papers Past alone and were not opened. 122-005 repeats 86-010: keep one.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 122-005 into 86-010.

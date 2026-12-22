@@ -7,3 +7,4 @@
 - Fetch still limited at 06:09 UTC; browser window still in use. Stopped with 1 record; batch still open, no done marker.
 
 - Check pass 2026-12-22 15:50 UTC: 1 of 1 records rechecked against reopened pages.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 60-013 into 161-001.

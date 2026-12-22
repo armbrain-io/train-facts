@@ -128,3 +128,19 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 99-014,condition,no unusual danger to life and health,,1895,https://de.wikisource.org/wiki/Seite:Die_Gartenlaube_(1895)_316.jpg,weekly illustrated magazine of the time (proofread transcription at Wikisource),in Bezug auf Leben und Gesundheit der Menschen keine ausnahmsweisen Gefahren nach sich ziehen werde,would bring no exceptional dangers for the life and health of people
 99-014,lift,"66 metres, station to summit",,1895,https://de.wikisource.org/wiki/Seite:Die_Gartenlaube_(1895)_316.jpg,weekly illustrated magazine of the time (proofread transcription at Wikisource),Von ihr aus führt noch 66 Meter höher direkt ein „Lift“,"From it a ""lift"" leads straight up another 66 metres"
 99-014,steepest_climb,26,per cent,1895,https://de.wikisource.org/wiki/Seite:Die_Gartenlaube_(1895)_316.jpg,weekly illustrated magazine of the time (proofread transcription at Wikisource),Die größte Steigung beträgt bloß 26%,The steepest climb is only 26%
+99-008,event_date,1879-07-19,,1879,https://en.wikipedia.org/wiki/Louis_Favre_(engineer),wikipedia,,
+99-008,place,Göschenen,,1879,https://en.wikipedia.org/wiki/Louis_Favre_(engineer),wikipedia,,
+99-008,railroad,Gotthard Railway (tunnel works),,1879,https://en.wikipedia.org/wiki/Louis_Favre_(engineer),wikipedia,,
+99-008,people_named,Louis Favre (contractor); Ernest von Stockalper (engineer),,1879,https://en.wikipedia.org/wiki/Louis_Favre_(engineer),wikipedia,,
+99-008,killed,1,people,1879,https://en.wikipedia.org/wiki/Louis_Favre_(engineer),wikipedia,,
+99-008,how_it_ended,He had led the building of the tunnel since 1872.,,1879,https://en.wikipedia.org/wiki/Louis_Favre_(engineer),wikipedia,,
+99-008,last words,"take my lamp, I will join you",,,https://en.wikipedia.org/wiki/Louis_Favre_(engineer),wikipedia,"take my lamp, I will join you",
+99-002,event_date,1891-06-14,,1891,https://en.wikipedia.org/wiki/M%C3%BCnchenstein_rail_disaster,wikipedia,,
+99-002,place,"Münchenstein, near Basel",,1891,https://en.wikipedia.org/wiki/M%C3%BCnchenstein_rail_disaster,wikipedia,,
+99-002,railroad,Jurabahn (later Jura-Simplon Railway),,1891,https://en.wikipedia.org/wiki/M%C3%BCnchenstein_rail_disaster,wikipedia,,
+99-002,people_named,Gustave Eiffel (bridge builder); Ludwig von Tetmajer (investigator),,1891,https://en.wikipedia.org/wiki/M%C3%BCnchenstein_rail_disaster,wikipedia,,
+99-002,killed,73,people,1891,https://aadl.org/node/517657,newspaper,Seventy-three Were Killed,
+99-002,injured,171 (Ann Arbor Register: 180),people,1891,https://en.wikipedia.org/wiki/M%C3%BCnchenstein_rail_disaster,wikipedia,seriously injured 171 people,
+99-002,first_reported,"Ann Arbor Register, 13 August 1891 (later report from Basel, 11 August)",,1891,https://aadl.org/node/517657,newspaper,,
+99-002,how_it_ended,Tetmajer showed that the usual formula was wrong for slender bars.,,1891,https://en.wikipedia.org/wiki/M%C3%BCnchenstein_rail_disaster,wikipedia,needed to be corrected for slender bars,
+99-002,people on train,590 (Ann Arbor Register),people,,https://aadl.org/node/517657,newspaper,,

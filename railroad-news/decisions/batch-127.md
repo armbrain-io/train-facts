@@ -52,3 +52,5 @@
 
 ## Check, 2026-12-22 15:02Z
 All 14 records compared with reopened pages. Repeats of older records (not merged): 127-001 = 87-002, 127-002 = 87-007, 127-013 = 87-005.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 87-002 into 127-001; 127-002 into 87-007; 127-013 into 87-005.
+- Status back to checking: facts merged into 127-001 have not all been reopened at their source.

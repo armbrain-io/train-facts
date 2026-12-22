@@ -55,3 +55,4 @@
 
 - Source check 2026-12-22T12:22Z: all 10 source pages of the 33 records reopened with WebFetch (some stored copies). 82-030: opening day disputed (12 June or 1 July) and the year is not printed beside it on the page; kept at year precision. 82-031: the page says "At Christmastime"; the 25th is the reading of the record.
 - Same event in two or more batches, matched on date and place only, not merged: 82-002 = 109-002; 82-003 = 109-001; 82-009 = 109-003.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 109-001 into 82-003; 109-002 into 82-002; 109-003 into 82-009.

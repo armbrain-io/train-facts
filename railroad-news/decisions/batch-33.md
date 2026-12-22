@@ -28,3 +28,4 @@
 - 33-031 and 33-039: the pages give 1864 and 1868, so the two years left open above are settled.
 - 33-037: the accident list row says "subsequent explosion", so the gunpowder wording stands.
 - 33-004 and 33-011: page says "tallest railway viaduct in the United Kingdom".
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 33-002 into 165-004; 165-011 into 33-033.

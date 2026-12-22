@@ -39,3 +39,4 @@ The shared web-fetch allowance ran out at about 06:01 UTC, until 07:00 UTC, afte
 ## Source recheck, 2026-12-22
 6 of 6 records rechecked against reopened sources; details in batch-103-check.csv.
 - Same event also in another batch (not merged): 103-003 and 46-010
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 46-010 into 103-003.

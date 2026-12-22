@@ -12,3 +12,4 @@
 ## Source recheck, 2026-12-22
 10 of 10 records rechecked against reopened sources; details in batch-108-check.csv.
 - Same event also in another batch (not merged): 108-010 and 70-026
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 108-010 into 70-026.

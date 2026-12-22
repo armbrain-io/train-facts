@@ -26,3 +26,4 @@
 - 27-011: closure date and 1861 flood come from the same page, which does not link them.
 - no report from the time opened for: 27-002, 27-003, 27-004, 27-005, 27-006, 27-007, 27-008, 27-009, 27-010, 27-011, 27-012, 27-013, 27-014, 27-015, 27-016, 27-017, 27-018, 27-019, 27-020, 27-021, 27-022, 27-028, 27-030, 27-031, 27-032, 27-033, 27-034, 27-035, 27-036, 27-037, 27-038, 27-039, 27-040, 27-041, 27-042, 27-043, 27-044, 27-045, 27-046, 27-047, 27-048, 27-049, 27-050, 27-051, 27-052, 27-053, 27-054, 27-055, 27-056, 27-059.
 - No checker was started: this agent has no Agent tool.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 27-053 into 157-005.

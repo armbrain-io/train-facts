@@ -17,3 +17,4 @@
 - 167-010, 011, 012: the 1912 book gives no year; 1911 worked out from "Saturday, 16th December". Books say George V and Mary only by title; names added from the title (King-Emperor in December 1911).
 
 - Check pass 2026-12-22 15:50 UTC: 8 of 11 records rechecked against reopened pages. Not fully rechecked: 167-010, 167-011, 167-012 (reasons in batch-167-check.csv).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 167-003 into 59-028.

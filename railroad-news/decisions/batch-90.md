@@ -43,3 +43,4 @@
 
 - Source check 2026-12-22T13:42Z: all 12 source pages of the 41 records reopened with WebFetch; the long press-cutting files were read in parts. French reports are typed cuttings on one site, scans not viewed. 90-029 deaths are a historians' estimate. 90-025: only the year is given.
 - Same event in two or more batches, matched on date and place only, not merged: 90-001 = 96-023; 90-003 = 96-022 = 133-002; 90-005 = 96-020 = 133-003; 90-010 = 96-021 = 133-004; 90-013 = 133-005; 90-019 = 134-005; 90-021 = 132-012; 90-022 = 132-001; 90-024 = 132-013; 90-039 = 132-014.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 90-022 into 132-001; 90-020 into 132-010; 90-021 into 132-012; 90-024 into 132-013; 132-014 into 90-039; 90-001 into 133-001; 90-003 into 133-002; 90-005 into 133-003; 90-010 into 133-004; 90-013 into 133-005; 90-019 into 134-005.

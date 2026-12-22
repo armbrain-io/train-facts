@@ -24,3 +24,4 @@
 
 ## Check, 2026-12-22 14:50Z
 All 15 records compared with reopened Memoria Chilena pages. The printer versions first cited refuse automatic reading; the site article pages, found by search, were opened instead and the links changed.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 123-006 into 86-002; 123-007 into 86-011; 123-010 into 86-001.

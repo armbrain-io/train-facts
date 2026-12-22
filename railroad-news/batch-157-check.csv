@@ -29,3 +29,7 @@ id,field,old value,new value,reason
 157-008,record,,partial,not rechecked: source site refuses the page reader
 157-009,record,,partial,not rechecked: source site refuses the page reader
 157-010,record,,partial,not rechecked: source site refuses the page reader
+157-005,merge,,27-053,"27-053 is the same event and was merged in (offline); its rows had not all been checked against reopened pages; 157-005 itself was checked. 9 fact rows added, 1 repeats left out."
+157-005,main.first_reported,,"1869-04-29, San Francisco Bulletin, p. 3 (as cited by the Stanford project)",merged from 27-053; offline
+157-005,main.summary,"The Union Pacific had boasted that its best day of track laying could not be matched. Charles Crocker waited until the gap between the two lines was too short for a reply, and then his Central Pacific men put down ten miles and 56 feet in a day.","The Union Pacific had boasted that its best day of track laying could not be matched. Charles Crocker waited until the gap between the two lines was too short for a reply, and then his Central Pacific men put down ten miles and 56 feet in about 12 hours, to win a bet by one Park Service page.",merged from 27-053; offline
+157-005,writing-notes.period_words,tamper; pioneer; iron cars,tamper; pioneer; iron cars; tracklaying; end of the track,merged from 27-053; offline

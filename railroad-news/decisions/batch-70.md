@@ -20,3 +20,5 @@
 - No report from the time for any record: words of Mexican papers come through later articles.
 - Duplicate check: 70-026 and 108-010: same event. Not merged.
 - Duplicate check: 70-021 and 03-017: related: line finished / first through cars, March 1884. Not merged.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 108-010 into 70-026; 116-001 into 70-015.
+- Status back to checking: facts merged into 70-015 have not all been reopened at their source.

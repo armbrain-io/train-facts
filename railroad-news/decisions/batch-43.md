@@ -79,3 +79,4 @@
 
 ## Independent check 22 Dec 2026 10:26 UTC
 Every record rechecked: cited pages reopened with WebFetch (answers come through a small model; no scans viewed). 43-001 had been checked in a browser earlier and its list row was reopened now. 43-011: the museum gives 8 April, Wikipedia 7 April; both kept. No duplicates found by date and country (43-011, 43-012 and 43-026 are three different stories of one opening).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 97-006 into 43-004.

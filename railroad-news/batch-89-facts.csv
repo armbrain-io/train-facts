@@ -32,9 +32,9 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 89-008,people_named,Mohammed VI; Emmanuel Macron,,2018,https://www.railwaygazette.com/africa/africas-first-high-speed-line-inaugurated/47556.article,trade press,King Mohammed VI and French President Emmanuel Macron,
 89-008,money,22.9bn dinar (as printed),,2018,https://www.railwaygazette.com/africa/africas-first-high-speed-line-inaugurated/47556.article,trade press,22·9bn dinar,
 89-008,first_reported,"Railway Gazette International, 16 November 2018",,2018,https://www.railwaygazette.com/africa/africas-first-high-speed-line-inaugurated/47556.article,trade press,,
-89-009,event_date,1939,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-009,event_date,1939,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,Par suite des grosses pluies qui se sont abattues dans la région de Souk-Ahras,Following the heavy rains that fell in the Souk-Ahras region
 89-009,place,"Oued Mengoub, near Souk Ahras",,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,la pile centrale de cet ouvrage s'est affaissée d'environ un mètre,
-89-009,country,Algeria,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
+89-009,country,Algeria,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,Par suite des grosses pluies qui se sont abattues dans la région de Souk-Ahras,Following the heavy rains that fell in the Souk-Ahras region
 89-009,railroad,Oued-Kébérit to Souk-Ahras line,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
 89-009,how_it_ended,Traffic was back 94 hours after the collapse.,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,"Quatre-vingt-quatorze heures après l'effondrement constaté un dimanche soir, la circulation était rétablie.","Ninety-four hours after the collapse was noted on a Sunday evening, traffic was restored."
 89-010,event_date,1933,,1933,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper,,
@@ -184,3 +184,12 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 89-037,"killed (Singer, 2013 book, as cited)",52,people,1932,https://en.yabiladi.com/articles/details/70041/1932-when-more-than-french.html,news outlet,,
 89-022,people_named,"David Tremblay, engineer; Khedive Abbas Hilmi II opened it",,,https://en.wikipedia.org/wiki/Imbaba_Bridge,wikipedia,It was designed by the French engineer David Tremblay.,
 89-022,event_date,1892-05-15,,,https://en.wikipedia.org/wiki/Imbaba_Bridge,wikipedia,"The bridge was officially opened on May 15, 1892, by Khedive Abbas Hilmi II.",
+89-009,first_reported,1939-05-06,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper transcription (collection of period press items),"Quatre-vingt-quatorze heures après l'effondrement constaté un dimanche soir, la circulation était rétablie.","Ninety-four hours after the collapse was noticed one Sunday evening, traffic was restored."
+89-009,how_it_ended,Traffic restored after 94 hours.,,1939,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_algeriens.pdf,newspaper transcription (collection of period press items),"Quatre-vingt-quatorze heures après l'effondrement constaté un dimanche soir, la circulation était rétablie.","Ninety-four hours after the collapse was noticed one Sunday evening, traffic was restored."
+89-037,event_date,1932-09,,1932,https://paperspast.natlib.govt.nz/newspapers/MEX19320916.2.41.1,newspaper,"ORAN, Sept. 14. In the railway disaster 100 legionnaires were killed and 100 were injured.",
+89-037,place,"near Turenne, Tlemcen district",,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,"Only slightly hurt, he ran to Turenne",
+89-037,killed,120,,1932,https://paperspast.natlib.govt.nz/newspapers/MEX19320916.2.41.1,newspaper,In the railway disaster 100 legionnaires were killed and 100 were injured.,
+89-037,killed,120,,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,is 120 dead and 150 injured,
+89-037,injured,150,,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,is 120 dead and 150 injured,
+89-037,first_reported,1932-09-14,,1932,https://paperspast.natlib.govt.nz/newspapers/MEX19320916.2.41.1,newspaper,"ORAN, Sept. 14.",
+89-037,how_it_ended,The injured were brought back to Tlemcen by special train.,,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,A special train took back to Tlemcen the first batch of injured.,

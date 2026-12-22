@@ -12,3 +12,4 @@
 5 of 9 records rechecked against reopened sources; details in batch-109-check.csv. Not rechecked: 109-004, 109-005, 109-006, 109-007.
 - Recheck 2026-12-22: the cited Wikipedia page for the records left over answered url_not_found (not a block); nothing removed.
 - Same event also in another batch (not merged): 109-001 and 82-003; 109-003 and 82-009
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 109-001 into 82-003; 109-002 into 82-002; 109-003 into 82-009.

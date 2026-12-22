@@ -28,3 +28,4 @@ UNFINISHED: 2 records, both Ecuador. Nothing on Bolivia could be opened. Needs a
 
 ## Check, 2026-12-22 14:55Z
 Both records compared with reopened pages; no changes needed.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 126-001 into 86-014.

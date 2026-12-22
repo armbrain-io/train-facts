@@ -36,3 +36,4 @@
 
 ## Check, 2026-12-22 15:48Z
 13 of 15 records compared with reopened pages. 012 and 013 are open: the tool did not find those two items in the long clippings file. 005 repeats 90-019 (not merged).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 90-019 into 134-005.

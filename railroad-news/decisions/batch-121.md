@@ -23,3 +23,4 @@
 
 ## Check, 2026-12-22 14:36Z
 Reopened: aadl.org, nebnewspapers.unl.edu, camagueycuba.org, ecured.cu. 121-003, 004 and 005 rest only on Papers Past and were not opened, so the batch stays 'checking'.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 87-009 into 121-009.

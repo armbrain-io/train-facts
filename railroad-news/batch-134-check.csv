@@ -17,3 +17,5 @@ id,field,old value,new value,reason
 134-015,record,,checked,page reopened: Nathan's question and Dr Shiels's pointer to 23 January agree
 134-005,duplicate,,same event as 90-019,not merged; keep one or merge
 134-006,record,,checked,"both pages reopened: 14,283 brought, 480 dead, 1,015 invalided, nearly 10 per cent in hospital agree"
+134-005,merge,,90-019,"90-019 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 3 fact rows added, 4 repeats left out. Reports and pictures: 90-R017 not moved, same page already on 134-005."
+134-005,main.killed,,"28 Indian workers and perhaps twice as many Africans, by this account",merged from 90-019; offline

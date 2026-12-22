@@ -19,3 +19,4 @@ Sites: Papers Past answered the page fetcher with an automated bot-protection pa
 
 ## Check, 2026-12-22 15:40Z
 9 of 12 records compared with reopened pages. 010, 011 and 012 are open: the station opening days were not in the page copy the tool holds. Repeats (not merged): 001 = 90-001 and 96-023, 002 = 90-003 and 96-022, 003 = 90-005 and 96-020, 004 = 90-010 and 96-021, 005 = 90-013.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 90-001 into 133-001; 96-023 into 133-001; 90-003 into 133-002; 96-022 into 133-002; 90-005 into 133-003; 96-020 into 133-003; 90-010 into 133-004; 96-021 into 133-004; 90-013 into 133-005.

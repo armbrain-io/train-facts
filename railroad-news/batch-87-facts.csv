@@ -9,18 +9,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 87-001,top_speed,30,miles an hour,1845,https://historicjamaic.blogspot.com/2013/05/the-opening-of-jamaica-railway-1845.html,"transcript of The Illustrated London News, 31 Jan 1846, on a history blog",a maximum speed of 30 miles an hour having been attained,
 87-001,engine,The Projector,,1845,https://historicjamaic.blogspot.com/2013/05/the-opening-of-jamaica-railway-1845.html,"transcript of The Illustrated London News, 31 Jan 1846, on a history blog",The Company’s new engine “The Projector” having been attached to the train,
 87-001,lunch_guests,about 120,people,1845,https://historicjamaic.blogspot.com/2013/05/the-opening-of-jamaica-railway-1845.html,"transcript of The Illustrated London News, 31 Jan 1846, on a history blog",about 120 of the civil and military authorities and influential gentlemen of the city,
-87-002,event_date,1856-05-06,,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),,
-87-002,place,Near Aspinwall (Colon),,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),,
-87-002,country,Panama (then New Granada),,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),,
-87-002,railroad,Panama Railroad,,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),,
-87-002,people_named,Washington Wright; Abraham Jones; John Halpin; Mr. Center; R. F. Paris,,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),,
-87-002,killed,44,people,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),Killed most immediately and taken up dead. 38,
-87-002,injured,99,people,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),Sent in badly wounded and left at Aspinwall 48,
-87-002,first_reported,"1856-05-23, Daily Alta California",,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),,
-87-002,how_it_ended,"The writer blamed rotten ties, a long overloaded train and speed, and asked for public condemnation.",,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),,
-87-002,killed_estimate_by_eyewitness,nearly 100,people,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),"survive, is neatly one hundred !",
-87-002,speed,28,miles an hour,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),a velocity of 28 miles an hour which was the case at the time of the accident,
-87-002,cars_destroyed,9,cars,1856,https://trove.nla.gov.au/newspaper/article/12986374,newspaper page (Trove),"Nine cars, containing each 60 persons, were destroyed",
 87-003,event_date,1895-08,,1895,https://trove.nla.gov.au/newspaper/article/9370763,newspaper page (Trove),,
 87-003,place,Near Bolondron,,1895,https://trove.nla.gov.au/newspaper/article/9370763,newspaper page (Trove),"Bolondron a terrific explosion, evidently of dynamite, took place",
 87-003,country,Cuba,,1895,https://trove.nla.gov.au/newspaper/article/9370763,newspaper page (Trove),,
@@ -46,10 +34,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 87-006,killed_first_report,at least 205,people,1957,https://trove.nla.gov.au/newspaper/article/91597535,newspaper page (Trove),205 persons were killed and 400 injured when a train,
 87-006,injured_first_report,400,people,1957,https://trove.nla.gov.au/newspaper/article/91597535,newspaper page (Trove),205 persons were killed and 400 injured when a train,
 87-006,people_waiting_at_Kingston,"10,000",people,1957,https://trove.nla.gov.au/newspaper/article/91597535,newspaper page (Trove),"An estimated 10,000 peo- ple including weeping rel- atives, waited at Kingston",
-87-007,event_date,1856-04-15,,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968",,
+87-007,event_date,1856-04-15,,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968","Earlier on this Tuesday, April 15, 1856, nine hundred and forty people, more than half of them women and children, had arrived at the port of Aspinwall",
 87-007,place,Panama City railway station,,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968",The railroad terminal was situated along the beach three eighths of a mile north of the walled city of Panama.,
 87-007,country,Panama (then New Granada),,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968",,
-87-007,railroad,Panama Railroad,,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968",,
+87-007,railroad,Panama Railroad,,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968",They had gone directly to the waiting coaches of the American-owned Panama Railroad,
 87-007,people_named,Jack Oliver; José Luna; Miguel Habrahan; Alexander Center; Allan McLane; Thomas Ward; Francisco Fábrega; Amos Corwine,,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968",,
 87-007,killed,19,people,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968","In all, there were fifteen dead, another who would die two days later, and more than fifty wounded. There were also at least three natives dead",
 87-007,injured,50,people,1856,https://www.americanheritage.com/incident-isthmus,"history magazine article, 1968",more than fifty wounded,
@@ -67,13 +55,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 87-008,how_it_ended,"It was carried on to Guines the next year, and Cardenas had its own railway in 1840.",,1837,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,Al año siguiente se amplió este tramo hasta Güines.,The next year this stretch was extended to Güines.
 87-008,length,27.3,km,1837,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,"abarcaba de La Habana a Bejucal, con 27,3 km","ran from Havana to Bejucal, 27.3 km"
 87-008,claim,first country in Spanish America with a railway,,1837,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,la Isla se convirtió en el primer país de Hispanoamérica y el séptimo en el mundo en emplear este medio de transporte,the island became the first country in Spanish America and the seventh in the world to use this means of transport
-87-009,event_date,1902,,1902,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,La obra comenzó en 1898 y fue inaugurada en 1902 por el presidente Tomás Estrada Palma,Work began in 1898 and it was opened in 1902 by President Tomás Estrada Palma
-87-009,place,Santa Clara to Santiago de Cuba,,1902,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,unió a Santa Clara con Santiago de Cuba en un trazado de 573 km,it joined Santa Clara and Santiago de Cuba on a route of 573 km
-87-009,country,Cuba,,1902,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,,
-87-009,railroad,Cuba Railroad,,1902,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,inaugurada en 1902 por el presidente,
-87-009,people_named,Tomás Estrada Palma,,1902,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,,
-87-009,how_it_ended,"Through trains from Havana to Santiago followed, and local lines in the east were joined into one network.",,1902,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,,
-87-009,length,573,km,1902,https://www.cubanet.org/cuba-primer-pais-de-hispanoamerica-que-tuvo-ferrocarril/,later news article,en un trazado de 573 km,on a route of 573 km
 87-010,event_date,1884-11-10,,1884,https://trinidadexpress.com/features/local/the-two-railways-into-princes-town/article_d52b67be-4230-11ec-b256-c773d230bbfa.html,later news article by a railway historian,"officially opened all the way to Princes Town, a distance of 9 ¾ miles, on 10 November 1884",
 87-010,place,Princes Town,,1884,https://trinidadexpress.com/features/local/the-two-railways-into-princes-town/article_d52b67be-4230-11ec-b256-c773d230bbfa.html,later news article by a railway historian,,
 87-010,country,Trinidad and Tobago,,1884,https://trinidadexpress.com/features/local/the-two-railways-into-princes-town/article_d52b67be-4230-11ec-b256-c773d230bbfa.html,later news article by a railway historian,,
@@ -108,13 +89,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 87-013,first_trip_time,40,minutes,1881,https://www.barbadospocketguide.com/our-island-barbados/about-barbados/railway.html,"local guide site, history page",The first train trip took approximately 40 minutes.,
 87-013,excuse_given,only a test,,1881,https://www.barbadospocketguide.com/our-island-barbados/about-barbados/railway.html,"local guide site, history page",The public was told that the opening a week before was only a test of the tracks,
 87-013,derailments,"cause of the stop, by another account",,1881,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),"After derailments, the passenger trains were temporarily cancelled after one week",
-87-014,event_date,1883,,1883,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),was officially inaugurated in 1883 with a festive banquet,
-87-014,place,Belleplaine,,1883,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),,
-87-014,country,Barbados,,1883,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),,
-87-014,railroad,Barbados Railway,,1883,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),,
-87-014,how_it_ended,The line closed for good in 1937.,,1883,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),until the railway was closed completely on 12 October 1937,
-87-014,banquet_sound,"knives, forks and corks",,1883,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),nothing was heard for sometime but the rattle of knives and forks and the popping of soda-water and Ginger Ale corks,
-87-014,guests_puzzled,end of the line,,1883,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia (nothing better could be opened),"wondered, why the railway should have ended so abruptly among barren sand hills",
 87-015,event_date,1894,,1894,https://www.barbadospocketguide.com/our-island-barbados/about-barbados/railway.html,"local guide site, history page","In 1894 a new General Manager, Mr. Walter Merrivale, was appointed",
 87-015,place,Bridgetown and the outlying villages,,1894,https://www.barbadospocketguide.com/our-island-barbados/about-barbados/railway.html,"local guide site, history page",,
 87-015,country,Barbados,,1894,https://www.barbadospocketguide.com/our-island-barbados/about-barbados/railway.html,"local guide site, history page",,
@@ -184,3 +158,33 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 87-005,killed,385 (modern recount),people,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,later news article,,
 87-005,money,"1.5 colones a ticket; compensation from 20 to 16,000 colones",,1926,https://www.nacion.com/archivo/y-el-virilla-se-tino-de-rojo/KC4HP7METRENHGK75VPDYCYMZE/story/,"later newspaper article (La Nacion, 12 March 2006) quoting the paper of the day",vendieron los tiquetes a precios baratísimos: solo un colón y medio por persona,they sold the tickets at very cheap prices: only one and a half colones a person
 87-005,how_it_ended,The government declared three days of national mourning; claims against the company ran for about ten years.,,1926,https://www.nacion.com/archivo/y-el-virilla-se-tino-de-rojo/KC4HP7METRENHGK75VPDYCYMZE/story/,"later newspaper article (La Nacion, 12 March 2006) quoting the paper of the day",El Gobierno declaró tres días de duelo nacional.,The Government declared three days of national mourning.
+87-007,killed,"16, and at least 3 local people",,1856,https://www.americanheritage.com/incident-isthmus,later magazine article (1968),"In all, there were fifteen dead, another who would die two days later, and more than fifty wounded. There were also at least three natives dead and a number wounded.",
+87-007,injured,more than 50,,1856,https://www.americanheritage.com/incident-isthmus,later magazine article (1968),"In all, there were fifteen dead, another who would die two days later, and more than fifty wounded.",
+87-007,child witness,ring for a brother,,1856,https://panamarailroad.org/panamariot.html,"memoir by Carrie Stevens Walter, aged ten at the time",I take the little boy I give him to you.,
+87-005,event_date,1926-03-14,,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,later newspaper article,"Fue un 14 de marzo, pero de 1926","It was a 14 March, but of 1926"
+87-005,place,"Virilla river bridge, between Santo Domingo de Heredia and Tibás",,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,Wikipedia,,
+87-005,people_named,Claudio Volio,,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,later newspaper article,El sacerdote Claudio Volio organizó una actividad para recaudar fondos para el asilo de ancianos de la localidad,The priest Claudio Volio organised an event to raise money for the local old people’s home
+87-005,killed,248 in an early count,,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,later newspaper article,Un primer conteo hablaba de 248 víctimas,A first count spoke of 248 victims
+87-005,injured,93,,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,later newspaper article,a las que se sumaron 93 heridos,to which 93 injured were added
+87-005,time,8:20 am,,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,later newspaper article,El momento crítico de la tragedia llegó a las 8:20 de la mañana,The critical moment of the tragedy came at 8:20 in the morning
+87-005,how_it_ended,Railway company found at fault,,1926,https://observador.cr/accidente-virilla-tragedia-tren-muertos-heredia-1926/,later newspaper article,fue la empresa quien debió responder judicialmente al ser hallada culpable por el Juzgado de Crimen de Heredia,"it was the company that had to answer in law, being found guilty by the criminal court of Heredia"
+87-013,event_date,1881-10-20,,1881,https://bajanthings.com/the-barbados-railway-1881-1937/,later history article,"The railway opened from Bridgetown to Carrington on Thursday October 20, 1881 with little fanfare",
+87-013,place,Bridgetown to Carrington,,1881,https://bajanthings.com/the-barbados-railway-1881-1937/,later history article,"The railway opened from Bridgetown to Carrington on Thursday October 20, 1881 with little fanfare",
+87-013,people_named,Mr. Grundy,,1881,https://bajanthings.com/the-barbados-railway-1881-1937/,later history article,Mr. Grundy had recently died of yellow fever and never lived to see the line completed,
+87-013,derailment,first day,,1881,https://bajanthings.com/the-barbados-railway-1881-1937/,later history article,A car derailed on the first day (an omen of things to come) and service was suspended,
+87-013,how_it_ended,Three trains each way ran from mid-December,,1881,https://bajanthings.com/the-barbados-railway-1881-1937/,later history article,three trains in each direction operated between Bridgetown and Three Houses,
+87-001,event_date,1845-11-21,,1845,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,"In 1845, the Illustrated London News (pictured above) described the JRC's ceremonious opening on November 21",
+87-001,place,Kingston,,1845,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,The 10 carriage train pulled out of the Kingston terminal to the sounds of the 1st West India Regiment,
+87-001,people_named,William Smith; David Smith,,1845,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,"It owed its development to two pioneers, William and David Smith, merchant/landowner and planter respectively.",
+87-001,money,"£222,250",,1845,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,"The £222,250 railway, a feat of engineering, was built soon after the first public railway in England",
+87-001,how_it_ended,Government took the line over in 1879,,1845,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,In 1879 the railway system was taken over by the government for a 10 year period,
+87-006,event_date,1957-09-01,,1957,https://nlj.gov.jm/?p=30632,national library article,"On Sunday morning, September 1, 1957",
+87-006,place,Kendal,,1957,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,hundreds of members of the Holy Name Society,
+87-006,people_named,Rev. Father Charles Eberle,,1957,https://nlj.gov.jm/?p=30632,national library article,"the Holy Name Society of St. Anne's Roman Catholic Church in Kingston, led by the Rev. Father Charles Eberle",
+87-006,killed,187,,1957,https://nlj.gov.jm/?p=30632,national library article,left 187 dead,
+87-006,killed,close to 200,,1957,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,"Close to 200 persons lost their lives, and 700 sustained injuries",
+87-006,injured,700,,1957,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,"Close to 200 persons lost their lives, and 700 sustained injuries",
+87-006,time,11:10 pm,,1957,https://nlj.gov.jm/?p=30632,national library article,At around 11:10pm,
+87-006,time,11:30 pm,,1957,https://old.jamaica-gleaner.com/pages/history/story009.html,newspaper history page,At around 11:30 p.m. on the train's return leg,
+87-006,looting,thefts from the dead,,1957,https://nlj.gov.jm/?p=30632,national library article,looters brazenly stole the possessions of the dead and dying,
+87-006,how_it_ended,Enquiry blamed a closed brake cock,,1957,https://nlj.gov.jm/?p=30632,national library article,the closure of an angled wheel (brake) cock,

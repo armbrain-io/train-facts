@@ -26,3 +26,5 @@
 
 - Source check 2026-12-22T13:42Z: all 9 source pages of the 37 records reopened with WebFetch, plus one new page for 89-022. The two press-cutting files are typed text, scans not viewed. 89-017 to 89-036 still rest on Wikipedia alone.
 - Same event in two or more batches, matched on date and place only, not merged: 89-009 = 131-010; 89-037 = 131-018.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 131-010 into 89-009; 131-018 into 89-037.
+- Status back to checking: facts merged into 89-037 have not all been reopened at their source.

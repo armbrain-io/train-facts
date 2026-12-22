@@ -1,6 +1,6 @@
 id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,player_link,confidence
 77-001,"Two dead, two badly hurt; nobody yet knew whether passengers had been shot.",,sabotage; military convoy; assistant engineer,"Bridge Cut Beyond Lydda, Haifa Train Goes Down (new); Shots From the Hills After Train Leaves Rails (new); Relief Train Carries Passengers On to Haifa (new)",grim,track,medium
-77-002,"26 soldiers dead, 50 in hospital, claimed by the Stern Group as revenge for a Jerusalem bombing.",Parliament was told on 1 March of 27 dead and 35 wounded.,troop train; military coaches; orange grove,Mines Under the Haifa Troop Train (new); Orange Grove Hid the Hands on the Switch (new); Fourth Mine Fails; Three Were Enough (new),grim,track,high
+77-002,"26 soldiers dead, 50 in hospital, claimed by the Stern Group as revenge for a Jerusalem bombing.",Parliament was told on 1 March of 27 dead and 35 wounded.,troop train; military coaches; orange grove; outrage; ammonal; ignition point,Mines Under the Haifa Troop Train (new); Orange Grove Hid the Hands on the Switch (new); Fourth Mine Fails; Three Were Enough (new),grim,track,high
 77-003,"Track finished, first freight train expected within days.",,spur; section; junction,"Rails Reach the Desert at Beersheba (new); Negev Minerals to Ride, Not Truck (new); Three Years, 48 Miles, One Desert Town (new)",hopeful,money,high
 77-004,Guests rode new commuter coaches up the old mountain curves.,,romantic steam engine; VIPs; mountain curves,"President Gets His Boyhood Train at Last (new); A Hundred Years Up the Hill to Jerusalem (new); Same Curves, Half the Time (new)","touching, light",track,high
 77-005,"Free rides, one train an hour, and teething trouble.",,glitches; high-speed; free ride,"Free Ride to the Airport, If the Train Shows Up (new); Jerusalem in 20 Minutes, Glitches Allowing (new); Late Train Knocks Out the Next One (new)",wry,money,high
@@ -22,15 +22,12 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 77-021,,,museum,"MEDINA STATION OPENS AGAIN (new) | NO TRAINS, PLENTY OF VISITORS (new) | DESERT RAILWAY GETS A MUSEUM (new)",happy,famous,low
 77-022,No treasure was reported in the source.,,treasure hunters,GOLD UNDER THE SLEEPERS? (new) | TREASURE HUNTERS DIG UP A RAILWAY (new) | LEGEND PAYS NOBODY (new),comic,money,low
 77-023,,,valley train,"THE VALLEY TRAIN IS BACK (new) | HAIFA TO BEIT SHE’AN AGAIN (new) | OLD ROUTE, WIDER RAILS (new)",happy,passengers,low
-77-024,Food prices were falling and were expected to fall more.,,triple link,"SEVENTY THOUSAND BOOKS ON THE TRAIN (new) | JERUSALEM GREETS ITS TRAIN (new) | FLOWERS, FLAGS AND STEEL HELMETS (new)",touching,passengers,medium
-77-025,Passenger trains had stopped across the country.,,mines,JEWS AND ARABS STRIKE TOGETHER (new) | NO TRAINS TILL THE MINES STOP (new) | RAILWAYMEN REFUSE TO DIE AT WORK (new),tense,workers,medium
 77-026,"It was a demand, not yet a right.",,rest day; remuneration,"SATURDAY OFF, PLEASE, WITH PAY (new) | RAILWAYMEN WANT THEIR SABBATH (new) | ONE DAY IN SEVEN (new)",hopeful,workers,medium
 77-027,Their own union had threatened to throw them out.,,wildcat strike,DRIVERS DEFY THEIR UNION (new) | BACK TO WORK WITH HOURS TO SPARE (new) | FOOD TRAINS ROLL AFTER MIDNIGHT (new),tense,workers,medium
 77-028,Seven trips a day were planned.,,up-to-date,TRAIN BEATS THE TAXI TO HAIFA (new) | NEW STATION FOR TEL AVIV (new) | AN HOUR AND THIRTY-FIVE MINUTES (new),proud,speed,medium
 77-029,,,Darulaman,"KABUL’S ONLY TRAIN (new) | A SHORT RIDE TO DARULAMAN (new) | AFGHANISTAN HAS A RAILWAY, JUST THE ONE (new)",curious,building,low
 77-030,,,Toros Ekspresi,TAURUS EXPRESS HEADS SOUTH (new) | FROM THE BOSPORUS TO THE OILFIELDS (new) | SLEEP YOUR WAY TO SYRIA (new),excited,famous,low
 77-031,,,wagon-lit,"EVERY PASSENGER GETS A BED (new) | BEDTIME IN ISTANBUL, BREAKFAST IN ANKARA (new) | THE CAPITAL BY SLEEPING CAR (new)",happy,passengers,low
-77-032,,,Shah,GULF TO CASPIAN BY TRAIN (new) | IRAN CROSSES ITSELF (new) | THE SHAH’S LONG LINE (new),proud,building,low
 77-033,,,,"GAZA TO CAIRO AGAIN (new) | A TRAIN BETWEEN TWO WARS (new) | CAIRO, CHANGE FOR THE WORLD (new)",wistful,passengers,low
 77-034,,,high-speed,TURKEY GOES FAST (new) | ANKARA AND ISTANBUL DRAW CLOSER (new) | SLEEK TRAINS ON THE PLATEAU (new),proud,speed,low
 77-035,,,Smyrna; Aidin,SMYRNA HAS A RAILWAY (new) | ENGLISH RAILS IN ANATOLIA (new) | FIGS WILL GO BY TRAIN (new),proud,cargo,low

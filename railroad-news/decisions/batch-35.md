@@ -89,3 +89,4 @@
 - Checker: 35-012 the year is still not proven by a second page.
 - Checker: 35-017 the inquest did reach a verdict: accidental death, brake power insufficient.
 - Checker: 35-018 is a suicide by a man charged with an assault on a child; best left out of the game.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 35-034 into 158-009.

@@ -11,3 +11,4 @@ id,field,old value,new value,reason
 122-004,record,,partial,"only source is on Papers Past, not opened in this check; record not compared"
 122-005,record,,checked,"page reopened: 17 May 1851, 28 minutes, Castilla and Echenique, English private capital, freight only later, closed late 1930s agree. Same event as 86-010 (not merged)"
 122-005,duplicate,,same event as 86-010,not merged; keep one or merge
+122-005,record,"The railway from Lima, then still a walled city, to its port at Callao began official service on 17 May 1851 and took 28 minutes. It was built with English private money while Castilla was president but opened under his successor, Echenique.",removed,"Same event as 86-010, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

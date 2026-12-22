@@ -67,3 +67,6 @@ id,field,old value,new value,reason
 79-027,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
 79-028,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
 79-029,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-009,merge,,146-005,"146-005 is the same event and was merged in (offline); its rows had not all been checked against reopened pages. 3 fact rows added, 1 repeats left out. Reports and pictures: 146-R006 is now 79-R008."
+79-009,writing-notes.what_was_known_that_day,,"Six dead and many hurt, on a train of opening-day guests; the cable gave no names.",merged from 146-005; offline
+79-009,writing-notes.period_words,"natt til mandag (""night to Monday"")","natt til mandag (""night to Monday""); trunk railway; special train; opening ceremony",merged from 146-005; offline

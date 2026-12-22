@@ -20,3 +20,4 @@ Sites
 Pictures: searched, none found (no time): all records.
 
 - Source check 2026-12-22T14:40Z: all 15 source pages reopened with WebFetch. Hansard and JTA text only, no scans. Same event in other batches, not merged: 137-011 = 77-025; 137-014 = 77-002 (77-002 gives 26 dead, the minister gives 27); 137-015 = 77-024. 137-015 day rests on the bulletin's "today".
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 77-025 into 137-011; 137-014 into 77-002; 77-024 into 137-015.

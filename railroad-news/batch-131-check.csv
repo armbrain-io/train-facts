@@ -57,3 +57,5 @@ id,field,old value,new value,reason
 131-019,record,,partial,"only source is on Papers Past, not opened in this check"
 131-010,duplicate,,same event as 89-009,not merged; keep one or merge
 131-018,duplicate,,same event as 89-037,not merged; keep one or merge
+131-010,record,Heavy rain round Souk-Ahras swelled the Oued Mengoub until a bridge pier sank. Gangs had trains running again 94 hours after the collapse was found one Sunday evening.,removed,"Same event as 89-009, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."
+131-018,record,"The ground gave way under a troop train of the Foreign Legion near Tlemcen and it fell into a deep ravine. The guard saw it going, jumped, rolled to the bottom and ran to Turenne for help; early counts of the dead ran from 100 to 120.",removed,"Same event as 89-037, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

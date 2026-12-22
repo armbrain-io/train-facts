@@ -45,3 +45,4 @@ id,field,old value,new value,reason
 35-040,writing-notes:what_was_known_that_day,"Thirty-five are dead, seven of them train crew.",Thirty-four are dead and another has since died.,"Parliament, 13 December 1937"
 35-040,writing-notes:confidence,medium,high,second source opened
 35-042,facts:exact_quote,"London Underground 1938 Stock enters public service, on Northern line.","London Underground 1938 Stock enters public service, on Northern line.",verbatim text read from the cited page
+35-034,record,Flying Scotsman ran from London to Leeds in 151 minutes 56 seconds. On the way back it was timed at 100 miles an hour.,removed,"Same event as 158-009, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

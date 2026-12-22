@@ -94,3 +94,18 @@ id,field,old value,new value,reason
 82-031,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
 82-032,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
 82-033,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-003,merge,,109-001,"109-001 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 8 fact rows added, 1 repeats left out."
+82-003,main.people_named,"Domingo Faustino Sarmiento; Bartolomé Mitre; Dalmacio Vélez Sársfield; Valentín Alsina; Estanislao del Campo; Alfonso Corazzi (mechanic and first professional driver, per El Litoral)","Domingo Faustino Sarmiento; Bartolomé Mitre; Dalmacio Vélez Sársfield; Valentín Alsina (governor); Pastor Obligado; Estanislao del Campo; Alfonso Corazzi (mechanic and first professional driver, per El Litoral); John Allan (engine driver that day)",merged from 109-001; offline
+82-003,main.first_reported,,"1857-08-30, La Tribuna (Buenos Aires)",merged from 109-001; offline
+82-003,writing-notes.what_was_known_that_day,,The two engines had run and the public could ride from the 30th.,merged from 109-001; offline
+82-003,writing-notes.what_came_out_later,,A later tale that La Porteña had served in the Crimean War is judged very unlikely by the article's author.,merged from 109-001; offline
+82-003,writing-notes.period_words,,camino de fierro; La Porteña; La Argentina,merged from 109-001; offline
+82-002,merge,,109-002,"109-002 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 1 fact rows added, 4 repeats left out."
+82-002,writing-notes.what_was_known_that_day,,A trial train had left the rails and nobody was reported badly hurt.,merged from 109-002; offline
+82-002,writing-notes.what_came_out_later,,The line opened on August 29 with the same kind of engines.,merged from 109-002; offline
+82-002,writing-notes.period_words,,descarrilamiento; viaje de prueba,merged from 109-002; offline
+82-009,merge,,109-003,"109-003 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 3 fact rows added, 4 repeats left out."
+82-009,main.people_named,John Allan (engineer),John Allan (engineer); Emilio Castro (governor),merged from 109-003; offline
+82-009,writing-notes.what_was_known_that_day,,The first coffin train had run to the new cemetery.,merged from 109-003; offline
+82-009,writing-notes.what_came_out_later,One source doubts that La Porteña herself pulled the trains; another names her and Allan.,One source doubts that La Porteña herself pulled the trains; another names her and Allan. Allan was dead within three days.,merged from 109-003; offline
+82-009,writing-notes.period_words,,Estación Fúnebre; fiebre amarilla,merged from 109-003; offline

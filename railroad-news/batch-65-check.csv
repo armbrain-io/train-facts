@@ -55,3 +55,4 @@ id,field,old value,new value,reason
 65-040,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
 65-041,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
 65-007,duplicate check,,148-002,same event; not merged
+65-007,record,"Southland opened a proper iron railway to its port at Bluff, the colony's third public line. The effort helped to bankrupt the province.",removed,"Same event as 148-002, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

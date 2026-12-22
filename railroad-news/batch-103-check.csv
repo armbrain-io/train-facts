@@ -22,3 +22,10 @@ id,field,old value,new value,reason
 103-005,writing-notes.what_was_known_that_day,Saronno now has trains to Milan and a mayor promising a great junction.,"Saronno now has trains to Milan, and the mayor of Milan speaks of a way to the Gotthard.",brought into line with the page
 103-005,record,,checked,"news article reopened: date, company, Bellinzaghi, 1883 name change, five years match; prophecy reworded (it did not come true, the article says)"
 103-006,record,,checked,"machine text reopened, scan not viewed; Genoa telegram of 26 October 1883, visit to the Giovi relief line, reception, promise match; page number could not be confirmed"
+103-003,merge,,46-010,"46-010 is the same event and was merged in (offline); its rows had been checked against reopened pages before the merge. 8 fact rows added, 1 repeats left out."
+103-003,main.latitude,,45.14083,merged from 46-010; offline
+103-003,main.longitude,,6.68889,merged from 46-010; offline
+103-003,main.railroad,,Turin-Modane railway,merged from 46-010; offline
+103-003,main.people_named,Visconti Venosta; Devincenzi; Sella; Grattoni; Lefranc (French minister),Visconti Venosta; Devincenzi; Sella; Grattoni; Lefranc (French minister); Germain Sommeiller (engineer),merged from 46-010; offline
+103-003,writing-notes.what_came_out_later,,The French entrance was replaced in 1881 on firmer ground.,merged from 46-010; offline
+103-003,writing-notes.period_words,traforo (tunnel); convoglio (train),traforo (tunnel); convoglio (train); Mont Cenis; compressed air,merged from 46-010; offline

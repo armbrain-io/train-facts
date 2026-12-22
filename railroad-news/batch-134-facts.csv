@@ -102,3 +102,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 134-015,railroad,Jinja-Kampala railway,,1930,https://api.parliament.uk/historic-hansard/written-answers/1930/feb/05/east-africa-railway-construction-labour,parliamentary record (Hansard),"a number of impressed labourers called out to work on the Jinja-Kampala railway refused to obey the order, and were thereupon sentenced in the courts of Uganda",
 134-015,people_named,Major Nathan; Dr. Shiels,,1930,https://api.parliament.uk/historic-hansard/written-answers/1930/feb/05/east-africa-railway-construction-labour,parliamentary record (Hansard),Major NATHAN [...] Dr. SHIELS,
 134-010,length of section,108,km,,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Cie_imperiale_chfer_ethiopiens.pdf,transcription of period press clippings,,
+134-005,event_date,1898-12,,1898,https://archive.spectator.co.uk/article/3rd-march-1900/11/the-lions-that-stopped-the-railway,newspaper,,
+134-005,killed,"28 Indian workers and perhaps twice as many Africans, by this account",people,1898,https://archive.spectator.co.uk/article/3rd-march-1900/11/the-lions-that-stopped-the-railway,newspaper,twenty-eight Indians,
+134-005,how_it_ended,Work went on once both lions were dead.,,1898,https://archive.spectator.co.uk/article/3rd-march-1900/11/the-lions-that-stopped-the-railway,newspaper,,

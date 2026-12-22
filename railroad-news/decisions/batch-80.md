@@ -28,3 +28,4 @@
 - 80-030: 19 October 1869 is in the old calendar Romania then used; 81-001 has 31 October 1869 for the same opening. 80-031 (26 August 1869) comes from the same page, so it is likely old calendar too.
 - Same event in two records, not merged: 80-023/81-021, 80-025/81-023, 80-026/81-024, 80-030/81-001.
 - 80-023: the source names "William Gladstone, a politician" as manager of the English company.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 81-021 into 80-023; 81-023 into 80-025; 81-024 into 80-026; 80-030 into 81-001.

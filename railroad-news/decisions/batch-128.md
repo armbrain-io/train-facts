@@ -95,3 +95,4 @@
 
 ## Check, 2026-12-22 15:12Z
 All 33 records compared with reopened pages. Three weekday slips in the sources (001, 005, 008) noted. Repeats of batch 87 (not merged): 026 = 87-013, 027 = 87-014, 031 = 87-001, 033 = 87-006.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 128-026 into 87-013; 87-014 into 128-027; 128-031 into 87-001; 128-033 into 87-006.

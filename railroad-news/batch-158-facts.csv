@@ -154,3 +154,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 158-022,first_reported,"1904-04-30, The Cardiff Times",,1904,https://newspapers.library.wales/view/3427127/3427131/51/,newspaper (searchable text of page),GREAT RAILWAY RACE.,
 158-022,how_it_ended,Both specials reached London the same day,,1904,https://newspapers.library.wales/view/3427127/3427131/51/,newspaper (searchable text of page),"in four hours and four minutes, eclipsing all previous travelling between the same stations",
 158-022,gwr_miles,246,miles,1904,https://newspapers.library.wales/view/3427127/3427131/51/,newspaper (searchable text of page),the 246 miles' journey thus being,
+158-009,event_date,1934-11-30,,1934,https://losthistory.net/engrailhistory/r070.html,website,"The run was made in thirteen minutes less - 151 minutes 56 seconds, to be precise.",
+158-009,place,London (King's Cross) to Leeds and back,,1934,https://losthistory.net/engrailhistory/r070.html,website,"The run was made in thirteen minutes less - 151 minutes 56 seconds, to be precise.",
+158-009,railroad,London & North Eastern,,1934,https://losthistory.net/engrailhistory/r070.html,website,"The run was made in thirteen minutes less - 151 minutes 56 seconds, to be precise.",
+158-009,time_out (later history),151 minutes 56 seconds,,1934,https://losthistory.net/engrailhistory/r070.html,website,,
+158-009,top speed on the way back,100,miles an hour,1934,https://losthistory.net/engrailhistory/r070.html,website,,

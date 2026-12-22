@@ -20,3 +20,4 @@
 - 157-009: quoted from a "recent issue" of a San Francisco paper; the trip was "last week" to that writer, so only the year is given.
 
 - Check pass 2026-12-22 15:50 UTC: 3 of 10 records rechecked against reopened pages. Not fully rechecked: 157-001, 157-002, 157-004, 157-007, 157-008, 157-009, 157-010 (reasons in batch-157-check.csv).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 27-053 into 157-005.

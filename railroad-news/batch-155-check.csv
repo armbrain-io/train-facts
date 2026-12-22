@@ -13,3 +13,4 @@ id,field,old value,new value,reason
 155-003,record,,checked,every source page reopened; fields compared 2026-12-22T15:26Z
 155-004,record,,checked,every source page reopened; fields compared 2026-12-22T15:26Z
 155-005,record,,checked,every source page reopened; fields compared 2026-12-22T15:26Z
+155-002,record,"About 20,000 railwaymen struck on 4 February 1930, most of them from the workshops at Parel, Matunga, Jhansi and Manmad. Nearly 5,000 shop hands went back the next day, then the Jhansi men walked out again on the 6th.",removed,"Same event as 59-029, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

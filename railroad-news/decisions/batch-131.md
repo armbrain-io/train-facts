@@ -29,3 +29,4 @@
 
 ## Check, 2026-12-22 15:26Z
 17 of 19 records compared with reopened pages. 018 and 019 rest only on Papers Past and were not opened. 010 repeats 89-009 and 018 repeats 89-037 (not merged).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 131-010 into 89-009; 131-018 into 89-037.

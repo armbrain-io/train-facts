@@ -33,3 +33,4 @@ Batch notes
 ## Source recheck, 2026-12-22
 23 of 23 records rechecked against reopened sources; details in batch-96-check.csv.
 - Same event also in another batch (not merged): 96-022 with 90-003 and 133-002; 96-020 with 90-005 and 133-003
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 96-023 into 133-001; 96-022 into 133-002; 96-020 into 133-003; 96-021 into 133-004.

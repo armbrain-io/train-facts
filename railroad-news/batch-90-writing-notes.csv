@@ -1,28 +1,18 @@
 id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,player_link,confidence
-90-001,,,,Deputies Vote Rails for Senegal (new); 325 to 96 (new); Paris Says Yes to Africa's Railway (new),political,Parliament votes your subsidy.,medium
 90-002,,,,No More Millions for the Upper River (new); Faidherbe Pleads in Vain (new); Chamber Shuts the Purse (new),political,Funding cut in mid-build.,medium
-90-003,,The date comes from an engineer writing in La Dépêche coloniale on 9 October 1897.,,"Dakar to Saint-Louis in a Day (new); Ten Hours, Stops Included (new); Senegal Has Its Railway (new)",festive,First line in French West Africa on this list; groundnut cargo.,medium
 90-004,,,,"Gallieni Lays His Own Rails (new); Toy Railway, Serious Work (new); Rations Go by Decauville (new)",brisk,Cheap portable track as a stopgap.,medium
-90-005,"Found in a company report printed a year later, on 28 September 1891.",,,Sixteen Kilometres Under Water (new); No Trains Till December (new); The Railway Becomes a River (new),rueful,Flood closes a line for 60 days.,medium
 90-006,,,,"Too Cheap by Half (new); ""No Thought for Its Strength"" (new); Deputy Would Sue the Railway (new)",indignant,"Cut corners now, questions in parliament later.",medium
 90-007,,"Yellow fever is now known to come from mosquitoes, not graves.",,Fever Out of the Old Graves (new); Diggers Struck Down on the Line (new); What the Spades Turned Up (new),eerie,Disease outbreak on the works.,medium
 90-008,,,,Eight Millions Wasted (new); A Captain Tells the Truth (new); Where Did the Money Go? (new),blunt,Audit finds waste.,medium
 90-009,,,,From Haiphong to Bamako (new); Forty-Six Men and a Three-Year Contract (new); The Longest Way to Work (new),curious,Recruit skilled crews from another continent.,medium
-90-010,Told in a company report printed on 24 September 1901.,,,Dakar Shut Off (new); All Change at Rufisque (new); Fever Stops the Trains (new),anxious,Quarantine closes your terminus.,medium
 90-011,,,,First Train at Bamako (new); Two Great Rivers Joined (new); Twenty Years to the Niger (new),triumphant,River-to-river link.,high
 90-012,,,,Champagne for the Sudan (new); Bubbles by Rail (new); What Goes Up the Line? Fizz (new),funny,Luxury cargo for a remote station.,medium
-90-013,"One paper dated its report 22 April, another gave the trip as 20 April.","The two papers differ on Édouard de Traz: president of the company in one, managing director in the other.",,"Horsemen Race the Minister's Train (new); Rifles in the Air, Sand in the Hooves (new); The Minister Rides in State (new)",colourful,VIP tour with an escort of riders.,medium
 90-014,,,,"630 Tonnes on Narrow Rails (new); The Director's Heavy Train (new); Little Line, Big Load (new)",boastful,Tonnage record test.,medium
 90-015,,,,Atlantic to Niger in Forty Hours (new); The Gap Is Closed (new); Dakar to the Great River (new),triumphant,Through route bonus.,medium
 90-016,,,,The Rains Win Again (new); Line Cut at Kilometre 528 (new); New Railway Washes Away (new),exasperated,Rainy season breaks cheap embankments.,medium
 90-017,,,,Shots at the Crossing (new); A Warning Shot Misheard (new); Six Dead at Thiès (new),grim,Two-tier workforce ends in a strike.,medium
 90-018,,,,The Long Strike Begins (new); Five Months Without Trains (new); No Whistle From Dakar to Bamako (new),epic,A months-long strike drains both sides.,medium
-90-019,,"The Spectator told the story on 3 March 1900, more than a year afterwards.",,Lions Stop the Railway (new); Nobody Sleeps at Tsavo (new); Patterson Gets Them Both (new),"terror, with a grin afterwards",Man-eaters stop construction.,medium
-90-020,,,,"War Stops the Railway (new); Labourers Flee the Line (new); Hammers Down, Loads Up (new)",tense,War takes your workers.,medium
-90-021,The surveyors' wooden pegs had sprouted into trees and were hard to find.,,,Forty Pounds Becomes Five (new); The Mines Get Their Railway (new); Out of the Swamp at Last (new),relieved,Mine traffic pays at once.,medium
-90-022,,,,First Train at Kumasi (new); Through the Forest to Ashanti (new); 168 Miles of Green Wall (new),triumphant,Forest line: trees fall on it 200 times a year.,medium
 90-023,,,,Fifteen Coaches for a Prince (new); Sixteen Hours in Kumasi (new); Royal Train at Break of Day (new),pomp,Royal train: clear the line.,medium
-90-024,,,,No More Surf Boats (new); Former Minister Opens a Harbour (new); Takoradi Is Ready (new),confident,Build a port at the railhead.,medium
 90-025,,,,"Lagos to Ibadan by Rail (new); Eight Years, 120 Miles (new); The Iron Road Inland (new)",proud,Port to big inland city.,medium
 90-026,,,,Kano Goes Nuts (new); The Train Changes the Crop (new); From Camel to Wagon (new),lively,A new line creates its own cargo.,medium
 90-027,,,,Trains Walk Over the Benue (new); Goodbye to the Train Ferry (new); A Million-Pound Bridge (new),grand,Replace a ferry with a costly bridge.,medium
@@ -37,6 +27,6 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 90-036,,,,Overloaded Train Leaves the Rails (new); Too Many Aboard at Eséka (new); Cameroon Mourns (new),grim,Extra coaches added in haste.,medium
 90-037,,,,North and South Joined (new); 622 Kilometres Through Cameroon (new); A Railway With Many Godparents (new),hopeful,Several donors share the cost.,medium
 90-038,,,,Freetown Has a Railway (new); Thirty-Two Miles Into the Bush (new); A Line Paid For in Fever (new),sober,Narrow and cheap colonial line.,medium
-90-039,,,,Hill Train Beaten by a Bus (new); Last Climb to Hill Station (new); Motor Wins the Mountain (new),wistful,Bus competition kills a short line.,medium
+90-039,Cars were taking the hill passengers.,,Hill Station; gradient,Hill Train Beaten by a Bus (new); Last Climb to Hill Station (new); Motor Wins the Mountain (new),wistful,Bus competition kills a short line.,medium
 90-040,,,,"Jaurès Attacks the Ethiopian Deal (new); What Was Promised to Menelik? (new); Against the Vote, Says Jaurès (new)",heated,A concession row between an emperor and a parliament.,medium
 90-041,,,,"3,000 Francs a Day Till You Take Them Back (new); Contractors Win in Court (new); Peace at Cotonou, Rails Go Down (new)","legal, wry","Sack your contractor, face the court.",medium

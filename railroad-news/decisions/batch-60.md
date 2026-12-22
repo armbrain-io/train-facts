@@ -19,3 +19,4 @@
 ## Check 22 Dec 2026, second checker
 All 36 records rechecked against reopened pages; status done. 60-004 to 60-016 and 60-020 to 60-035 rest on one website (IRFCA chronologies). 60-036: the paper of the day announces the opening; no report of the opening itself was opened.
 - Same event in another batch, not merged: 60-013 and 161-001 (Dhanushkodi train, 23 December 1964).
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 60-013 into 161-001.

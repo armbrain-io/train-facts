@@ -7,7 +7,7 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 89-006,The express ran twice a week.,,express; merchants,"GIVE US A DAILY EXPRESS, SAYS UPPER EGYPT (new); ASSIUT TRAIN TOO RARE FOR TRADE (new); MERCHANTS TIRED OF WAITING (new)",earnest,money,medium
 89-007,A derailment made the Alexandria train late.,,late in arrival,"OFF THE RAILS, AND LATE FOR ALEXANDRIA (new); EIGHTY MINUTES LOST TO A DERAILMENT (new); TRAIN JUMPS TRACK, CLOCK KEEPS RUNNING (new)",dry,track,medium
 89-008,The line was inaugurated and trials had touched 357 km/h.,,high speed line,KING AND PRESIDENT OPEN THE FAST LINE (new); TANGIER TO KENITRA AT 320 (new); MOROCCO BUILDS FOR SPEED (new),proud,track,high
-89-009,The gap had been closed in under four days.,,arche; pont,FLOOD EATS A BRIDGE (new) | NINETY-FOUR HOURS TO MEND IT (new) | FLAGMAN SAVES THE TRAIN (new),dramatic,weather,low
+89-009,The gap had been closed in under four days.,,arche; pont; effondrement; circulation rétablie,FLOOD EATS A BRIDGE (new) | NINETY-FOUR HOURS TO MEND IT (new) | FLAGMAN SAVES THE TRAIN (new),dramatic,weather,low
 89-010,More losses were forecast for the year.,,fusion; déficit,"TWO LOSERS TO BECOME ONE (new) | ALGERIA’S RAILWAYS RUN DRY (new) | WORSE EVERY WEEK, SAYS REPORT (new)",serious,money,low
 89-011,"The list covered Algiers, Constantine and Oran.",,médaille d'honneur,"MEDALS FOR THE MEN AND WOMEN OF THE LINE (new) | YOUR NEIGHBOUR IS IN THE LIST (new) | LONG SERVICE, SMALL RIBBON (new)",happy,workers,low
 89-012,Traffic was up even so.,,rachat,"BUY US OUT, COMPANY TELLS STATE (new) | BUSY LINE, EMPTY PURSE (new) | ORAN LINE LOOKS FOR A WAY OUT (new)",serious,money,low
@@ -35,4 +35,4 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 89-034,,,ONCF,FOUR RAILWAYS BECOME ONE (new) | MOROCCO TAKES THE CONTROLS (new) | ONE TICKET FOR THE KINGDOM (new),proud,rival,low
 89-035,,,Mahdist War,KITCHENER’S DESERT SHORT CUT (new) | A RAILWAY ACROSS THE SANDS (new) | THE ARMY WILL GO BY TRAIN (new),serious,building,low
 89-036,,,railhead,EIGHTEEN DAYS CUT TO ONE (new) | RAILS REACH ABU HAMED (new) | ARMY LEAVES THE CAMELS BEHIND (new),proud,speed,low
-89-037,People of Turenne were first to reach the wreck.,,Légion étrangère,LEGION TRAIN FALLS INTO RAVINE (new) | RAIN UNDID THE BANK (new) | VILLAGERS CLIMB DOWN TO HELP (new),grim,weather,medium
+89-037,People of Turenne were first to reach the wreck.,,Légion étrangère; legionnaires; subsidence of the track; ravine,LEGION TRAIN FALLS INTO RAVINE (new) | RAIN UNDID THE BANK (new) | VILLAGERS CLIMB DOWN TO HELP (new),grim,weather,medium

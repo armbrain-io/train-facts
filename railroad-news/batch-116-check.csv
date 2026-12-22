@@ -49,3 +49,4 @@ id,field,old value,new value,reason
 116-020,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
 116-021,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
 116-001,duplicate,,same event as 70-015,not merged; keep one or merge
+116-001,record,"A Mexican troop train carrying several hundred soldiers and their families dropped through a bridge in a storm, and a hundred casks of brandy broke open and caught fire from the engine. The driver had asked to wait for better weather, but the officer, afraid his men would desert, made him go; only about sixty got out.",removed,"Same event as 70-015, merged into it (offline). Its extra facts and reports moved there; rows that only repeat the kept record were not moved. Number not to be reused."

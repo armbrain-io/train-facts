@@ -51,3 +51,4 @@
 
 ## Check, 2026-12-22 14:29Z
 Chinese Wikisource could not be opened by the fetch tool (two addresses, "url_not_found"; not a block). None of the 21 Shen Bao texts was compared again; Wikipedia parts of 116-002, 116-009, 116-012, 116-013 were. All 21 stay unverified. Lunar dates recomputed and agree for 001, 005, 008, 018, 019. Wikipedia rows had been labelled as newspaper; corrected.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 116-001 into 70-015.

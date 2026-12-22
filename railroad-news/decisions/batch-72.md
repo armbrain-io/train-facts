@@ -16,3 +16,4 @@
 - All 15 records rest on Papers Past and stay unverified, so the batch stays "checking".
 - Second sources added for 72-009 (Astapovo) and 72-014 (Borki), with exact days.
 - 72-001 and 160-001 tell the same blizzard, not merged.
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 160-001 into 72-001.

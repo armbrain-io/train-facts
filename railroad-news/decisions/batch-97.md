@@ -44,3 +44,4 @@
 11 of 15 records rechecked against reopened sources; details in batch-97-check.csv. Not rechecked: 97-007, 97-008, 97-010, 97-011.
 - Recheck 2026-12-22: about half of the de.wikisource.org pages and all Wikimedia Commons file pages answered "url_not_found" to the page reader (not a block). Where the article page or issue page on the same site opened, it was used. The records left over were not removed.
 - Same event also in another batch (not merged): 97-006 and 43-004
+- Merged 2026-12-22T16:16Z (same event, offline; replaces any "not merged" note above): 97-006 into 43-004.
