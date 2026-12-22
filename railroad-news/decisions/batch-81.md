@@ -46,3 +46,4 @@
 - "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
 
 - Source check 2026-12-22T12:21Z: all 16 source pages of the 32 records reopened with WebFetch (some answers came from a stored copy). 81-027: the page gives only the year; the usual day, 28 October 1856, was not checked. Records still rest mostly on one modern page each.
+- Same event in two or more batches, matched on date and place only, not merged: 81-021 = 80-023; 81-023 and 80-025 (same day and line); 81-024 = 80-026.

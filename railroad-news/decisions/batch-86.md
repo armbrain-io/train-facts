@@ -15,3 +15,4 @@
 - No report within 30 days of the event: 003 and 015 (the reports opened were printed months later), 013 (later article).
 
 - Source check 2026-12-22T12:26Z: 11 of 16 records rechecked on 11 reopened pages. 003, 006, 007, 008 and 015 rest only on Trove pages, which refuse this tool; left as first read.
+- Same event in two or more batches, matched on date and place only, not merged: 86-001 = 123-010; 86-002 = 123-006; 86-010 = 122-005; 86-011 = 123-007; 86-014 = 126-001.

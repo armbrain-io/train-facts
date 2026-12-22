@@ -28,3 +28,4 @@
 - 87-005: 111-001 (same event) was merged in. La Nacion (2006) calls Calvo the driver and Facio the conductor; Observador calls Facio the driver. La Nacion followed.
 
 - Source check 2026-12-22T13:23Z: 13 of 20 records rechecked. Left: 002, 003, 004 (Trove only), 005 and 006 (first counts on Trove), 017 (clipping page not found), 020 (caption not returned).
+- Same event in two or more batches, matched on date and place only, not merged: 87-001 = 128-031; 87-002 = 127-001; 87-005 = 127-013; 87-006 = 128-033; 87-007 = 127-002; 87-009 and 121-009 (opening day 8 December 1902 there); 87-013 = 128-026; 87-014 = 128-027 (18 August 1883 there).

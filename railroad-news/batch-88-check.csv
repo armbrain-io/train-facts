@@ -37,3 +37,20 @@ id,field,old value,new value,reason
 88-004,writing-notes.period_words,blue jackets; veldt; armoured train,blue jackets; veldt; armoured train; breakdown gang; Capivy,"Merged from 168-001 (same event); offline, source not reopened."
 88-004,facts,,6 rows added,"Moved from 168-001 (same event), including figures that disagree; offline, sources not reopened."
 88-007,record,"A truck broke loose on a high bridge and pulled carriages into the gorge. One child, Hazel Smith, was caught in the girders and lived.",removed,"Same event as 136-011, merged into it (offline). Kept 136-011: its casualty, date and cause facts all carry quotes; the other had none for these. Its facts and reports moved there; not moved because identical to the kept record: event_date, country."
+88-002,place.exact_quote,,By 1885 Kimberley was successfully linked to Cape Town.,quote read on the reopened page
+88-008,people_named.exact_quote,,was given the great honour of leading the procession,quote read on the reopened page
+88-009,place.exact_quote,,"Bloemfontein went out on strike, and Durban went out on strike",quote read on the reopened page
+88-011,place.exact_quote,,Stand shoulder to shoulder all of you here.,quote read on the reopened page
+88-011,summary,"Miners voted 2,500 to 971 to join the railwaymen and a general strike was called from the Trades Hall. When the bakers walked out, one owner baked the town's bread with his own hands and was cheered for it in Parliament.","Miners voted 2,500 to 971 to join the railwaymen and a general strike was called from the Trades Hall. When the bakers walked out, one owner put on an apron and baked the bread himself, and the minister told Parliament about it.",cheers in Parliament were not confirmed on the reopened page
+88-003,writing-notes.what_came_out_later,"In 1990 a letter in Nature corrected the old report: Uitenhage, not Natal.","A 1990 letter in Nature corrected the 1890 report: Jack worked at Uitenhage, not in Natal.",the page names an 1890 report as the one corrected
+88-001,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-002,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-004,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-005,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-008,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-009,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-010,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-011,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+88-003,record,,partial,"the Nature letter reopened and matches (Mr Wide, Howe, signals, protests, reliability); the death, the first names and the weeping rest on a Trove page that blocks this tool"
+88-006,record,,partial,"the only source page is on Trove, which blocks this tool; not reopened"
+88-012,record,,partial,"the only source page is on Trove, which blocks this tool; not reopened"

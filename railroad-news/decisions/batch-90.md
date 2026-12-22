@@ -40,3 +40,6 @@
 - Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
 - Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
 - "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
+
+- Source check 2026-12-22T13:42Z: all 12 source pages of the 41 records reopened with WebFetch; the long press-cutting files were read in parts. French reports are typed cuttings on one site, scans not viewed. 90-029 deaths are a historians' estimate. 90-025: only the year is given.
+- Same event in two or more batches, matched on date and place only, not merged: 90-001 = 96-023; 90-003 = 96-022 = 133-002; 90-005 = 96-020 = 133-003; 90-010 = 96-021 = 133-004; 90-013 = 133-005; 90-019 = 134-005; 90-021 = 132-012; 90-022 = 132-001; 90-024 = 132-013; 90-039 = 132-014.

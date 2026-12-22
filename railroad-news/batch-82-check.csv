@@ -18,8 +18,6 @@ id,field,old value,new value,reason
 82-008,event_date.exact_quote,,"En 1869 La Argentina fue vendida, al igual que otras cuatro, al Paraguay",quote read on the reopened page
 82-008,how_it_ended.exact_quote,,Fue radiada de servicio en 1890,quote read on the reopened page
 82-009,event_date.exact_quote,,"El 14 de abril de 1871, una pequeña formación compuesta por dos coches",quote read on the reopened page
-82-009,facts.killed,"about 14,000 in the epidemic","cerca de 14,000","as worded; the number is on the Canal 26 page, not El Litoral"
-82-009,facts.killed,"cerca de 14,000","about 14,000 in the epidemic",restored wording
 82-009,facts.killed.source_link,El Litoral page,Canal 26 page,the count is only on the Canal 26 page
 82-009,summary,"In the yellow fever epidemic a line was laid in about a month to a new burial ground, and trains began carrying the dead along Corrientes. John Allan drove the first with La Porteña and died of the fever himself three days later.","In the yellow fever epidemic a line was laid in 30 days to a new burial ground, and trains began carrying the dead along Corrientes. El Litoral says John Allan drove La Porteña on the first one and died of the fever three days later; another account is less sure the engine was hers.",the two pages differ
 82-010,event_date.exact_quote,,"On May 6, 1883, the first train arrived to Tandil.",quote read on the reopened page

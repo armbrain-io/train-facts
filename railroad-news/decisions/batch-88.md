@@ -15,3 +15,5 @@
 - 88-011: the day is the Tuesday after Monday 12 January. Only the vote and the bakery detail are used.
 - Quotes from pages read through the fetch tool are as the tool returned them; the original page image was not seen.
 - No report from the time found: 003 (first dated report opened is from 1920).
+
+- Source check 2026-12-22T13:42Z: 8 of 11 records rechecked on 10 reopened pages. Left: 003 (death and first names on Trove), 006 and 012 (Trove only).

@@ -23,3 +23,6 @@
 - Pictures: not searched. Coordinates blank.
 
 - UPI 1985 Qena page did not load: no record. Turenne 1932: three tolls, all as cited on one page.
+
+- Source check 2026-12-22T13:42Z: all 9 source pages of the 37 records reopened with WebFetch, plus one new page for 89-022. The two press-cutting files are typed text, scans not viewed. 89-017 to 89-036 still rest on Wikipedia alone.
+- Same event in two or more batches, matched on date and place only, not merged: 89-009 = 131-010; 89-037 = 131-018.

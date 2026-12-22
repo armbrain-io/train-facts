@@ -7,3 +7,69 @@ id,field,old value,new value,reason
 89-006,record,,partial,"offline check only, source not reopened: single later article quoting Al-Ahram, no report row; quote supports the merchants' travel but does not contain Beni Suef, Assiut, 'twice a week' or July 1896; no problems to fix"
 89-007,record,,partial,"offline check only, source not reopened: a student research post quoting the Egyptian Gazette is the only source, no report row; quote contains 'an hour and twenty minutes late' and Alexandria but not the date or the derailment; event_date 1905-09-15 is the paper's print date, so the derailment may be a day or more earlier; place is blank"
 89-008,record,,partial,"offline check only, source not reopened: every quote cell is empty, so the date, names, the 186 km, 320 and 357 km/h figures and the money are not shown by any quote; money reads '22.9bn dinar (as printed)' while Morocco's currency is the dirham, already flagged by the researcher as printed, to be confirmed when the page is reopened; report is dated the day after the event, consistent"
+89-002,event_date.exact_quote,exaggerated and that there was no maltreatment,"When they convinced him that the child was still very young, he asked instead for ""a tip"".",quote read on the reopened page
+89-005,event_date.exact_quote,in return for which he received a significant gratuity from the aforesaid merchants,help smuggle their goods in the car meant to transport rocks,quote read on the reopened page
+89-006,place.exact_quote,many merchants whose occupation demands that they travel frequently from one village to another,the Assiut express operate daily instead of twice a week,quote read on the reopened page
+89-008,money.exact_quote,,22·9bn dinar,quote read on the reopened page
+89-008,people_named.exact_quote,,King Mohammed VI and French President Emmanuel Macron,quote read on the reopened page
+89-009,place.exact_quote,,la pile centrale de cet ouvrage s'est affaissée d'environ un mètre,quote read on the reopened page
+89-010,money.exact_quote,"Le déficit des chemins de fer algériens, qui allait s'aggravant chaque semaine, appelait des mesures énergiques.",celles-ci furent inférieures de 77 millions à celles de 1930,quote read on the reopened page
+89-012,money.exact_quote,,s'est donc soldé par une perte de 25.218 fr. 95.,quote read on the reopened page
+89-012,event_date.exact_quote,,L'assemblée générale annuelle s'est tenue le 24 juin.,quote read on the reopened page
+89-013,people_named.exact_quote,,"sieur Ernest Goüin, administrateur de la Société de construction des Batignolles",quote read on the reopened page
+89-014,place.exact_quote,,la concession définitive de la ligne tunisienne de Béja à la frontière française,quote read on the reopened page
+89-014,summary,"After long talks with the Bey, the French company won the right to build across Tunisia. An earlier British concession had run out.","After long talks with the Bey, the French company won the right to build from Béja to the French border. It took the place of an English company whose own right to build from Tunis to Béja had fallen into disuse.",terms as on the reopened page
+89-016,event_date.exact_quote,"Hier, lundi 14 avril, a eu lieu","Hier, lundi 14 avril, a eu lieu I'inauguration solennelle du premier tronçon achevé",quote read on the reopened page
+89-020,event_date.exact_quote,to put the railway's affairs in order,"A Council of Administration with Egyptian, British and French members was appointed in 1877",quote read on the reopened page
+89-022,people_named,"Gustave Eiffel, engineer","David Tremblay, engineer (by one page); Gustave Eiffel, engineer (by another); Khedive Abbas Hilmi II",two pages name different engineers
+89-022,people_named.exact_quote,The civil engineer for the bridge was Gustave Eiffel,The civil engineer for the bridge was Gustave Eiffel.,quote read on the reopened page
+89-022,facts.people_named,,"David Tremblay, engineer; Khedive Abbas Hilmi II opened it",added from a page opened in this check
+89-022,facts.event_date,,1892-05-15,added from a page opened in this check
+89-022,summary,A railway bridge opened over the Nile at Imbaba in Cairo. The source names Gustave Eiffel as its engineer.,"Khedive Abbas Hilmi II opened a railway bridge over the Nile at Imbaba in Cairo. Sources disagree on the engineer: one page names David Tremblay, another Gustave Eiffel.",second source opened
+89-022,writing-notes.headline_ideas,OVER THE NILE BY TRAIN (new) | EIFFEL’S IRON AT CAIRO (new) | IMBABA BRIDGE IS OPEN (new),OVER THE NILE BY TRAIN (new) | KHEDIVE OPENS THE NILE BRIDGE (new) | IMBABA BRIDGE IS OPEN (new),Eiffel is disputed
+89-025,event_date.exact_quote,,During the Second World War a steel swing bridge was built in 1942 but this was damaged by a steamship and removed in 1947.,quote read on the reopened page
+89-026,killed.exact_quote,"A train packed to double capacity catches fire, 373 are killed",The 2002 Al Ayyat railway accident was the deadliest train disaster that killed over 373 people.,quote read on the reopened page
+89-026,killed,373,373 or more,"the page gives both 373 and ""over 373"""
+89-035,people_named.exact_quote,Major Horatio Kitchener decided to build the railroad Ismail had planned,"insisted on the Cape gauge of 3 feet 6 inches (1,067 mm)",quote read on the reopened page
+89-036,how_it_ended.exact_quote,,"approximately 18 days by canal and river on steamers and with camels, to only 24 hours on the railway",quote read on the reopened page
+89-036,summary,The army’s desert railway reached Abu Hamed. A trip that took troops about 18 days now took about 24 hours.,"The army's desert railway reached Abu Hamed. The trip from northern Egypt to the Sudan, about 18 days by steamer and camel, could now be done in about 24 hours if the engines did not fail.",as on the page
+89-037,killed,more than 60,60 by the article; 50 and 52 in two books it cites,as on the reopened page
+89-037,injured.exact_quote,,injured 223 others,quote read on the reopened page
+89-037,summary,"A train with about 500 men of the Foreign Legion ran off a rain-soaked bank in the mountains and fell some 250 feet. Counts of the dead run from 50 to more than 60, and 223 were hurt.","A train with about 500 men of the Foreign Legion ran off a rain-soaked bank in the mountains and fell some 250 feet. Counts of the dead run from 50 to 60, and 223 were hurt.",as on the page
+89-001,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-002,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-003,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-004,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-005,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-006,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-007,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-008,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-009,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-010,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-011,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-012,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-013,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-014,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-015,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-016,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-017,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-018,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-019,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-020,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-021,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-022,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-023,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-024,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-025,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-026,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-027,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-028,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-029,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-030,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-031,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-032,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-033,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-034,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-035,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-036,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+89-037,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z

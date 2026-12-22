@@ -11,7 +11,7 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 90-010,Told in a company report printed on 24 September 1901.,,,Dakar Shut Off (new); All Change at Rufisque (new); Fever Stops the Trains (new),anxious,Quarantine closes your terminus.,medium
 90-011,,,,First Train at Bamako (new); Two Great Rivers Joined (new); Twenty Years to the Niger (new),triumphant,River-to-river link.,high
 90-012,,,,Champagne for the Sudan (new); Bubbles by Rail (new); What Goes Up the Line? Fizz (new),funny,Luxury cargo for a remote station.,medium
-90-013,"One paper dated its report 22 April, another gave the trip as 20 April.",,,"Horsemen Race the Minister's Train (new); Rifles in the Air, Sand in the Hooves (new); The Minister Rides in State (new)",colourful,VIP tour with an escort of riders.,medium
+90-013,"One paper dated its report 22 April, another gave the trip as 20 April.","The two papers differ on Édouard de Traz: president of the company in one, managing director in the other.",,"Horsemen Race the Minister's Train (new); Rifles in the Air, Sand in the Hooves (new); The Minister Rides in State (new)",colourful,VIP tour with an escort of riders.,medium
 90-014,,,,"630 Tonnes on Narrow Rails (new); The Director's Heavy Train (new); Little Line, Big Load (new)",boastful,Tonnage record test.,medium
 90-015,,,,Atlantic to Niger in Forty Hours (new); The Gap Is Closed (new); Dakar to the Great River (new),triumphant,Through route bonus.,medium
 90-016,,,,The Rains Win Again (new); Line Cut at Kilometre 528 (new); New Railway Washes Away (new),exasperated,Rainy season breaks cheap embankments.,medium
@@ -38,5 +38,5 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 90-037,,,,North and South Joined (new); 622 Kilometres Through Cameroon (new); A Railway With Many Godparents (new),hopeful,Several donors share the cost.,medium
 90-038,,,,Freetown Has a Railway (new); Thirty-Two Miles Into the Bush (new); A Line Paid For in Fever (new),sober,Narrow and cheap colonial line.,medium
 90-039,,,,Hill Train Beaten by a Bus (new); Last Climb to Hill Station (new); Motor Wins the Mountain (new),wistful,Bus competition kills a short line.,medium
-90-040,,,,"Jaurès Attacks the Ethiopian Deal (new); What Was Promised to Menelik? (new); Secret Clause, Says Jaurès (new)",heated,A concession row between an emperor and a parliament.,medium
+90-040,,,,"Jaurès Attacks the Ethiopian Deal (new); What Was Promised to Menelik? (new); Against the Vote, Says Jaurès (new)",heated,A concession row between an emperor and a parliament.,medium
 90-041,,,,"3,000 Francs a Day Till You Take Them Back (new); Contractors Win in Court (new); Peace at Cotonou, Rails Go Down (new)","legal, wry","Sack your contractor, face the court.",medium

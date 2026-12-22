@@ -1,0 +1,80 @@
+id,field,old value,new value,reason
+90-002,money.exact_quote,,"un crédit de 3.299.000 francs, pour travaux de chemins de fer et de fortifications au Sénégal",quote read on the reopened page
+90-002,summary,"The Chamber of Deputies refused 3.3 million francs for the railway being built inland from Kayes. It said the work could go on, but only under a law of its own; General Faidherbe had begged senators to save the money.","The Chamber of Deputies refused 3.3 million francs for railway and fort works, among them the line being built inland from Kayes. It said the work could go on, but only under a law of its own; General Faidherbe had pleaded for the money.",the credit covered forts as well
+90-003,railroad.exact_quote,,"Le trajet de Dakar à Saint-Louis se fait en dix heures, arrêts compris",quote read on the reopened page
+90-006,event_date.exact_quote,,pense qu'il est nécessaire d'intenter un procès a la Compagnie,quote read on the reopened page
+90-009,event_date.exact_quote,,ont signé un engagement de trois ans,quote read on the reopened page
+90-010,event_date.exact_quote,,laissant Rufisque devenir tête de ligne,quote read on the reopened page
+90-013,event_date.exact_quote,,"Le 20 avril, au matin, un train spécial emmenait le ministre de Dakar à Saint-Louis.",quote read on the reopened page
+90-013,how_it_ended.exact_quote,,la cérémonie de la pose de la première pierre de la nouvelle gare,quote read on the reopened page
+90-013,writing-notes.what_came_out_later,,"The two papers differ on Édouard de Traz: president of the company in one, managing director in the other.",found on the reopened page
+90-014,people_named,,Captain Ballabey (director of the Thiès to Kayes railway),named on the reopened page
+90-015,money.exact_quote,,emprunt de 100 millions contracté par le gouvernement général de l'A. O. F.,quote read on the reopened page
+90-016,event_date.exact_quote,,"le 10 juillet 1925, une coupure. se produit au kilomètre 528.",quote read on the reopened page
+90-017,killed.exact_quote,,Il y a six morts sur le terrain et quatre-vingt-dix blessés (dont quarante-sept pour les forces de l'ordre).,quote read on the reopened page
+90-017,injured.exact_quote,,Il y a six morts sur le terrain et quatre-vingt-dix blessés (dont quarante-sept pour les forces de l'ordre).,quote read on the reopened page
+90-017,how_it_ended,The governor-general and the railway chief lost their posts.,"The governor-general, both railway directors and the acting administrator of Thiès lost their posts.",as on the page
+90-018,people_named.exact_quote,,qui s'appellera plus tard la Régie des Chemins de fer de l'A.O.F.,quote read on the reopened page
+90-019,killed.exact_quote,,twenty-eight Indians,quote read on the reopened page
+90-023,event_date.exact_quote,,At half-past six on Good Friday morning the train arrived at Kumasi station.,quote read on the reopened page
+90-023,how_it_ended.exact_quote,,"He arrived in HMS Repulse on April 9, and landed at a temporary stage at the breakwater.",quote read on the reopened page
+90-024,event_date.exact_quote,,"the harbour was opened on April 3, 1928",quote read on the reopened page
+90-024,how_it_ended,Journeys to Kumasi became more than two and a half hours shorter.,Passenger trains between Sekondi and Kumasi became two hours forty minutes quicker in 1928.,exact figure on the page
+90-026,event_date.exact_quote,,extended to Kano in 1912-13,quote read on the reopened page
+90-026,how_it_ended.exact_quote,,"the total tonnage amounting to more than 205,000 in the year ended March 31, 1934",quote read on the reopened page
+90-027,event_date.exact_quote,,"a bridge was opened on May 24, 1932, by the Governor of Nigeria",quote read on the reopened page
+90-027,how_it_ended,The bridge was wholly finished in 1934.,The page gives two finishing dates: spring 1932 in the text and 1934 in a caption.,the page is inconsistent
+90-033,how_it_ended.exact_quote,,"By 1978, 19 to 27 of the locomotives were out of operation",quote read on the reopened page
+90-035,how_it_ended.exact_quote,,the next ten years before it is handed over to Kenya,quote read on the reopened page
+90-036,event_date,2016-10,2016,the page gives only the year
+90-036,date_precision,month,year,month not on the page
+90-036,event_date.exact_quote,,the worst rail accident in its history,quote read on the reopened page
+90-037,place.exact_quote,,622 km (386 mi) extension of the Central Railway from Yaoundé to Ngaoundéré,quote read on the reopened page
+90-037,summary,"The Trans-Cameroon Railway came into use over 622 km, joining the capital to the north of the country. Europe, France and the United States had all helped to pay.","The Trans-Cameroon Railway came into use over 622 km, joining the capital to the north of the country. The European Common Market, France and the United States helped pay for the first part, as far as Belabo.",the funding on the page is for the Yaoundé to Belabo part
+90-038,event_date.exact_quote,,the railway was opened for traffic for thirty-two miles as far as Songo,quote read on the reopened page
+90-039,event_date.exact_quote,,this was closed in 1929 and a bus service was substituted,quote read on the reopened page
+90-040,summary,"The socialist leader Jean Jaurès told the French Chamber that ministers had secretly reopened a deal with Emperor Menelik over the Ethiopian railway. The foreign minister, Stéphen Pichon, denied it.","The socialist leader Jean Jaurès told the French Chamber that the government had committed the country's policy over the Ethiopian railway against a formal vote of Parliament. The foreign minister, Stéphen Pichon, answered that Emperor Menelik had pressed for the agreement.",as worded on the reopened page
+90-040,writing-notes.headline_ideas,"Jaurès Attacks the Ethiopian Deal (new); What Was Promised to Menelik? (new); Secret Clause, Says Jaurès (new)","Jaurès Attacks the Ethiopian Deal (new); What Was Promised to Menelik? (new); Against the Vote, Says Jaurès (new)",matches the page
+90-041,money.exact_quote,,ceux-ci devront être mis en possession de leur entreprise sous peine d'une astreinte de 3.000 francs par jour de retard,quote read on the reopened page
+90-041,summary,"A Paris court ordered the Dahomey railway company to take back two contractors it had thrown off the works, or pay 3,000 francs for every day it refused. By May they had made peace and track was going down at Cotonou.","A Paris court ordered the Dahomey railway company to give two contractors their works back, or pay 3,000 francs for every day of delay. By May the quarrel was settled and the permanent track was being laid from Cotonou.",wording as on the page
+90-001,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-002,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-003,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-004,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-005,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-006,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-007,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-008,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-009,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-010,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-011,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-012,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-013,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-014,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-015,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-016,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-017,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-018,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-019,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-020,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-021,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-022,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-023,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-024,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-025,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-026,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-027,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-028,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-029,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-030,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-031,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-032,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-033,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-034,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-035,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-036,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-037,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-038,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-039,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-040,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
+90-041,record,,checked,every source page reopened; fields compared 2026-12-22T13:42Z
