@@ -16,6 +16,6 @@
 - Alice Springs (1929): the town is in the Northern Territory (batch 63) but the railway ran from Port Augusta, South Australia; kept here. Merge with any batch 63 record. The Register index shows an Advertiser story of 7 August 1929 on the line.
 
 - 2018 runaway: NPR (6 Nov 2018) says "Monday", worked out as 5 November 2018.
-- Second pass 08:30 UTC: web pages opened normally. No report from the time found for the new 64 records except the NPR one: Trove refuses, so they rest on rail history lists, State Library of South Australia notes, the National Museum and Wikipedia. All need a newspaper check by someone who can open Trove.
+- Second pass, 22 Dec from 08:26 UTC: web pages opened normally. No report from the time found for the new 64 records except the NPR one: Trove refuses, so they rest on rail history lists, State Library of South Australia notes, the National Museum and Wikipedia. All need a newspaper check by someone who can open Trove.
 - Pictures: not searched. Coordinates left blank: not on an opened page.
 - Records from the Wikipedia accident lists are set to low confidence.

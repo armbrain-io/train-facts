@@ -1,3 +1,33 @@
 # Batch 18 decisions
 
 - not started: WebFetch hourly budget ran out; leads listed
+- scan not viewed: 18-001 (machine-read text)
+- 18-001: articles read as reproduced on a modelers' blog
+- 18-001: two lengths are given: 541 and 550 miles
+- scan not viewed: 18-002 (machine-read text)
+- no report from the time found: 18-003
+- 18-003: "most had gone" : eight left on 4 April 1963 per the page
+- no report from the time found: 18-004
+- 18-004: the page dates the first strike to 1960 in one place and 1961 in another
+- no report from the time found: 18-005
+- no report from the time found: 18-006
+- scan not viewed: 18-007 (machine-read text)
+- 18-007: opinion column used as the report
+- scan not viewed: 18-008 (machine-read text)
+- 18-008: announced in advance; that the trains ran was not checked
+- scan not viewed: 18-009 (machine-read text)
+- 18-009: national event filed under the city of the paper used
+- 18-009: view "against" means against the government plan
+- scan not viewed: 18-010 (machine-read text)
+- scan not viewed: 18-011 (machine-read text)
+- 18-011: announced in advance; that the train ran was not checked
+- no report from the time found: 18-012
+- no report from the time found: 18-013
+- 18-013: year taken from the page section
+- 18-010: "the day before" 1 March 1955 is 28 February; place of the announcement not on the page, so New England
+- scan not viewed: 18-014 (machine-read text)
+- 18-014: wire service story, counted as a report of the time
+- 18-014: outcome of the case not read
+- no report from the time found: 18-015
+- 18-015: known from a wire story of 17 September 1986, not a report from the time of the event
+- scan not viewed: 18-016 (machine-read text)

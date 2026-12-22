@@ -1,2 +1,39 @@
 id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,player_link,confidence
 69-001,Five of a family are dead and the daughter is in critical condition.,Not found.,level crossing; unguarded; freight,Crossing With No Guard Claims Five (new); Driver Never Saw the Train (new); One Child Survives Petawawa Crash (new),"grim, respectful",track,high
+69-002,The robber was still free and police from Hull and Montreal were on the case.,,till; ticket wicket,BANDIT LEAVES $800 BEHIND (new) | GUN AT THE TICKET WINDOW (new) | THIEF IN TOO MUCH OF A HURRY (new),comic,money,low
+69-003,"One of the first riders, Joseph Rock, was aboard for the last trip.",,wind-up run; car barn,LAST CAR TO DESCHENES (new) | FIRST RIDER TAKES THE FINAL RIDE (new) | FIFTY YEARS END AT MIDNIGHT (new),wistful,passengers,low
+69-004,The crowd was away with no serious injuries.,,pilgrims; Union Station,EIGHTY THOUSAND GO HOME BY RAIL (new) | PILGRIMS FILL EVERY PLATFORM (new) | RAILWAYMEN WORK THROUGH THE NIGHT (new),busy,passengers,low
+69-005,The motor was thought to be the cause.,,street car,"FORTY WALK OFF BURNING TRAM (new) | NO PANIC ON THE BRITANNIA CAR (new) | SMOKE AT THE BACK, EXIT AT THE FRONT (new)",calm,safety,low
+69-006,The hole in the wall was about 15 feet square.,,car barn,"CINDER IN EYE, TRAM THROUGH WALL (new) | STREET CAR LEAVES BY THE BACK (new) | BARN GETS A NEW DOOR (new)",comic,safety,low
+69-007,Men had come from across Canada and the United States.,,Old Boys; life pass,"THE OLD BOYS RIDE AGAIN (new) | LINE IS GONE, ITS MEN ARE NOT (new) | FORTY YEARS ON, STILL TALKING TRAINS (new)",warm,workers,low
+69-008,It was one idea among several.,Ottawa’s new station of 1966 was built elsewhere.,terminal scheme,"FILL THE RIVER, BUILD A STATION? (new) | BROAD STREET BACK IN THE RUNNING (new) | WHERE SHALL THE CAPITAL CATCH ITS TRAIN? (new)",serious,building,low
+69-009,The builder was Canadian Car and Foundry.,,all-steel coaches,"LEAN BACK TO MONTREAL (new) | TWO DOWN, 216 TO COME (new) | COOL AIR AND SOFT SEATS (new)",proud,passengers,low
+69-010,The old car had stood up to the train.,,coupe,OLD COUPE FIGHTS TRAIN TO A DRAW (new) | PUSHED SIDEWAYS AT ECHO DRIVE (new) | THEY DO NOT BUILD CARS LIKE THIS ANY MORE (new),comic,safety,low
+69-011,"Buses already served the route, the company said.",,City Solicitor,"COUNCIL LETS THE TRAIN GO (new) | NO FIGHT FOR THE HELENA TRAIN (new) | EMPTY SEATS COST $19,773 (new)",serious,money,low
+69-012,A steam man had taken to the new engines.,,observation,"OLD HAND LIKES THE NEW ENGINE (new) | NO TEARS FOR STEAM, SAYS WEESE (new) | FIFTY YEARS ON, A CLEANER CAB (new)",warm,workers,low
+69-013,Packed snow had held the car on the crossing.,,broadside,"SAVED BY THE ICE (new) | TWO HUNDRED FEET IN FRONT OF A FREIGHT (new) | CAR GONE, DRIVER FINE (new)",dramatic,weather,low
+69-014,No one had been caught.,,upset,BARS ON THE TRACK AT RENFREW (new) | ENGINE BITES IRON IN TWO (new) | CHILDREN SUSPECTED IN TRAIN PRANK (new),tense,safety,low
+69-015,The soldier was on his way back for the funeral at Buckingham.,,,SOLDIER CALLED HOME FROM THE SEA (new) | EVENING WALK ENDS AT MASSON (new) | ARMY TURNS A CORPORAL TOWARD HOME (new),sad,safety,low
+69-016,Three people were wanted.,,piggy-back train,FURS FLY FROM MOVING TRAIN (new) | THREE HUNTED IN SMITHS FALLS WOODS (new) | ROBBERS RIDE THE PIGGY-BACK (new),tense,cargo,low
+69-017,The legal limit was five minutes.,,crossing blockade,WATER FOR THE CANADIENS COSTS $25 (new) | TOWN WAITS WHILE HOCKEY TRAIN DRINKS (new) | TWELVE MINUTES IN THE PENALTY BOX (new),comic,passengers,low
+69-018,The carriage was in pieces and the baby was fine.,,pram,"BABY THROWN CLEAR OF TRAIN (new) | PRAM GONE, CHILD UNHURT (new) | A TOY, A TRAIN AND A LUCKY LANDING (new)",touching,safety,low
+69-019,The MP called the cars obsolete.,,steamed up,"MP THAWS OUT IN BAGGAGE CAR (new) | TWENTY-FOUR AND ONE SMALL STOVE (new) | COLD COACH, HOT TEMPER (new)",comic,weather,low
+69-020,The boys were home and had ridden for nothing.,,steam special,BOYS OVERSHOOT BY A WHOLE CITY (new) | FREE RIDE TO MONTREAL (new) | LAST STEAM TRAIN FORGETS TO STOP (new),comic,passengers,low
+69-021,The reindeer had the day off.,,'copter; Toyland,"SANTA CHANGES AT VARS (new) | NO REINDEER, NINETEEN COACHES (new) | CHILDREN PACK THE SANTA TRAIN (new)",festive,passengers,low
+69-022,The rides were going up at last.,,midway; show train,"WORLD OF MIRTH ARRIVES GRUMPY (new) | SIXTY-THREE CARS, SIX HOURS LATE (new) | CARNIVAL WAITS FOR ITS TRAIN (new)",comic,cargo,low
+69-023,The cars were meant for the Montreal to Rigaud run in spring.,,two-deck,"UPSTAIRS, PLEASE (new) | TWO FLOORS ON ONE SET OF WHEELS (new) | RIGAUD RIDERS TO GET A VIEW (new)",curious,passengers,low
+69-024,The engine would stay until 18 September.,,bitter (beer),"THE SCOTSMAN IS IN, THE PUB IS SHUT (new) | FAMOUS ENGINE, DRY VISIT (new) | EIGHT THOUSAND FOR THE ENGINE, A FORTUNE FOR THE PAINT (new)",comic,famous,low
+69-025,The station was open but quiet.,,the Valley,SIX TRAINS A WEEK AND NEVER LONELY (new) | THE LAST MAN AT EGANVILLE STATION (new) | HE MISSES THE TELEGRAPH (new),touching,workers,low
+69-026,The train had stopped in time.,,main switch,SWITCH THROWN ON THE CANADIAN (new) | CROSS-COUNTRY TRAIN STOPS SHORT (new) | SIX MONTHS FOR A TAMPERED SWITCH (new),tense,safety,low
+69-027,The rest of the cuts were due to start that day.,,commission,"SUNDAY TRAIN SAVED (new) | COMMISSION SAYS NO TO CP (new) | COUNT THE RIDERS, THEN CUT (new)",serious,rival,low
+69-028,The rails were coming up.,,end of an era,"RAILS OUT, ROADS IN (new) | EGANVILLE PULLS UP 1892 (new) | LAST SPIKES COME OUT (new)",wistful,rival,low
+69-029,The station had left by road.,,LIP grant,STATION TAKES THE ROAD (new) | VARS WAVES OFF ITS DEPOT (new) | ALL ABOARD FOR CUMBERLAND (new),warm,building,low
+69-030,"The guests were reporters, officials and union leaders.",,Turbo; LRC,140 MILES AN HOUR (new) | TURBO TAKES BACK THE CROWN (new) | RIVAL’S RECORD LASTS A MONTH (new),excited,race,low
+69-031,The old engine was back at work for summer trips.,,chug,"OLD 1201 WAKES UP (new) | SIXTEEN YEARS COLD, NOW STEAMING (new) | CREW AND ENGINE BREATHE AS ONE (new)",warm,power,low
+69-032,Both trains went on late.,,bomb scare,"THREE HOURS IN A FIELD (new) | TURBO STOPPED BY A TELEPHONE (new) | NO BOMB, NO SUPPER, NO MONTREAL (new)",tense,safety,low
+69-033,Youths were suspected.,,vandals; siding,"CEMENT CARS GO BOWLING (new) | NINE LOOSE CARS, ONE DITCHED ENGINE (new) | WHO LET THE BRAKES OFF? (new)",grim,safety,low
+69-034,"The robbers were 12, 14 and 15.",,CB radio,"GREAT TRAIN ROBBERS AGED 12 TO 15 (new) | TEN-FOUR, YOU ARE UNDER ARREST (new) | BOYS TAKE TENTS AND RADIOS (new)",comic,cargo,low
+69-035,The house was gone and the family had no insurance.,"CP Rail claimed $507,624 from the trucking firm.",trapper,TRAPPER WANTS HIS HOUSE BACK (new) | FIRE FROM THE RAILS TAKES A HOME (new) | ALL I WANT IS A ROOF (new),sad,money,low
+69-036,The 16-car train was bound for Hamilton.,,royal train,RAIN ON THE ROYAL GOODBYE (new) | AWAY WITH A WHISPER (new) | QUEEN COMES BACK OUT TO WAVE (new),touching,famous,low
+69-037,Canadian National said most people liked the bus better.,Letters asking for the train were still arriving three years later.,the Bullet; the Caribou (its proper name),THE BULLET IS SPENT (new) | SLOW TRAIN GOES FOR GOOD (new) | ISLAND LINES THE TRACK TO SAY GOODBYE (new),wistful,rival,medium
+69-038,The fast train had a dented nose and a full load of reporters to see it.,The Turbos were retired in 1982.,Turbo,"TURBO MEETS MEAT TRUCK (new) | REPORTERS GET THEIR STORY (new) | FAST TRAIN, SLOW TRUCK (new)",comic,speed,medium

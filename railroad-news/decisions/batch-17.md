@@ -68,7 +68,16 @@
 - no report from the time found: 17-029
 - no report from the time found: 17-030
 - no report from the time found: 17-031
-- 17-031: "by night" in a headline idea is loose: the hour of the stall was not read
 - no report from the time found: 17-032
-- 17-032: "guards went back to calling" is a fair reading, not on the page
 - no report from the time found: 17-033
+- scan not viewed: 17-034 (machine-read text)
+- 17-034: "Saturday night" before Monday 22 November 1926 is 20 November
+- scan not viewed: 17-035 (machine-read text)
+- 17-035: "tomorrow" in the paper of 21 November 1924 is 22 November; the actual working not checked
+- scan not viewed: 17-036 (machine-read text)
+- 17-036: headline is the column heading, not a story headline
+- 17-036: whether the bridge was ever built was not checked
+- no report from the time found: 17-037
+- 17-037: "still being restored in 2026" rests on a page copy of 21 December 2026
+- scan not viewed: 17-038 (machine-read text)
+- 17-038: announced in advance; the running not checked

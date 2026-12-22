@@ -2,3 +2,30 @@
 
 - no report from the time found: 21-001
 - WebFetch hourly budget (shared by all helpers) ran out before this batch was researched; one record only
+- scan not viewed: 21-002 (machine-read text)
+- 21-002: "today" under a dateline of 18 May
+- 21-002: whether it was built was not checked
+- 21-002: "not a rail had been laid" follows from the story being of the founding
+- scan not viewed: 21-003 (machine-read text)
+- 21-003: "today" under a dateline of 18 May
+- scan not viewed: 21-004 (machine-read text)
+- 21-004: "today" under a dateline of 18 May
+- scan not viewed: 21-005 (machine-read text)
+- 21-005: total garbled in the machine-read text and left out
+- scan not viewed: 21-006 (machine-read text)
+- 21-006: day of the meeting cut off in the scan text: month only
+- scan not viewed: 21-007 (machine-read text)
+- 21-007: date is the dateline, 11 February
+- scan not viewed: 21-008 (machine-read text)
+- scan not viewed: 21-009 (machine-read text)
+- 21-009: no day given, month from the print date
+- scan not viewed: 21-010 (machine-read text)
+- 21-010: final count not found
+- scan not viewed: 21-011 (machine-read text)
+- 21-011: "last Friday morning" in a paper of Thursday 14 November 1907 is 8 November
+- 21-011: railroad not named on the page
+- scan not viewed: 21-012 (machine-read text)
+- scan not viewed: 21-013 (machine-read text)
+- scan not viewed: 21-014 (machine-read text)
+- scan not viewed: 21-015 (machine-read text)
+- scan not viewed: 21-016 (machine-read text)

@@ -2,3 +2,63 @@
 - Coordinates left blank: not checked on a map page.
 - 1953 last train: the page gives both July 1953 (introduction) and 8 August 1953 (detail); the detailed date is used. The Derry Journal words are quoted from Wikipedia, not from the paper itself, so there is no reports row.
 - 2014: the page gives 18 April for ceasing to trade and 19 April for the last buses.
+
+- 39-005: the report of Saturday 20 January says "Thursday night", so 18 January 1923. Read as a 2010 reprint; original headline not known.
+- 39-005: railway company is not named on the page; GS&WR is an inference from the line.
+- no report from the time found: 39-006
+- 39-006: the day, 1 January 1925, comes from the Wikipedia page on the Tralee and Dingle line, which says that line was taken over then.
+- no report from the time found: 39-007
+- no report from the time found: 39-008
+- no report from the time found: 39-009
+- no report from the time found: 39-010
+- no report from the time found: 39-011
+- no report from the time found: 39-012
+- 39-012: the page gives 1955 for the end of diesel-hauled use and 1956/57 and 1964 for scrapping.
+- no report from the time found: 39-013
+- no report from the time found: 39-014
+- 39-014: page read through a summary tool: only the opening phrase is quoted; whether he asked for a train is not confirmed, so the headline ideas are colour.
+- no report from the time found: 39-015
+- no report from the time found: 39-016
+- 39-016: date is that of the drafted letter; the incident was some days earlier. The article says the letter is in the CIÉ archives; it was not seen. It never became news at the time.
+- no report from the time found: 39-017
+- 39-017: date taken from the debate address (Dáil, 20 April 1944). first name of "Mr. Larkin" not given in the extract.
+- no report from the time found: 39-018
+- no report from the time found: 39-019
+- 39-019: 6 May 1949 is the delivery date given for No. 2.
+- no report from the time found: 39-020
+- 39-020: dated by the release year on the page; filming was earlier.
+- no report from the time found: 39-021
+- 39-021: 4 May 2019 is the date of the article; the open day may be a day or more later.
+- no report from the time found: 39-022
+- 39-022: date is that of the board vote; the ticket meeting has no date on the page.
+- no report from the time found: 39-023
+- 39-023: RTÉ gives 31 March 1961, The Irish Times 1 April 1961. The Kinsale branch had already closed in 1931 according to The Irish Times, though RTÉ lists it.
+- no report from the time found: 39-024
+- 39-024: RTÉ page: radio report of 5 February 1961. "No one killed" is a railwayman's memory; record 38-003 (Lartigue line) is another railway.
+- no report from the time found: 39-025
+- no report from the time found: 39-026
+- 39-026: the page gives only the broadcast date, 6 January 1963; the accident day is not stated, so month precision.
+- no report from the time found: 39-027
+- 39-027: 25 June 1963 is the broadcast date.
+- no report from the time found: 39-028
+- no report from the time found: 39-029
+- no report from the time found: 39-030
+- 39-030: date is that of the broadcast.
+- no report from the time found: 39-031
+- no report from the time found: 39-032
+- 39-032: the open day itself is undated; broadcast 23 September 1975. Preservation: railway history as news.
+- 39-033: read as the Irish Times own online reprint of its 1 April 1976 report; the original headline is not given.
+- no report from the time found: 39-034
+- no report from the time found: 39-035
+- 39-035: "at the weekend" before the broadcast of Monday 7 March 1977: 5 or 6 March, so month precision.
+- no report from the time found: 39-036
+- 39-036: injured: more than 70 on the accident page, 62 on the history page; both kept.
+- no report from the time found: 39-037
+- no report from the time found: 39-038
+- 39-038: 22 October 1984 is the broadcast date.
+- no report from the time found: 39-039
+- no report from the time found: 39-040
+- no report from the time found: 39-041
+- 39-041: date is that of the broadcast.
+- rte.ie/archives/2019/0224 and 2026/0927 pages failed to load (client error); not used.
+- RTÉ Archives pages describe broadcasts of the time; they are source_type news outlet, not newspaper reports, so they are not in the reports file.

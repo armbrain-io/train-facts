@@ -1,3 +1,43 @@
 id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,player_link,confidence
 63-001,The luggage van had come off the track well before the bridge without being noticed.,The Court of Inquiry could not name the cause with certainty; mail trains got new baggage cars.,composite coach; luggage van; matchwood,"NIGHT MAIL BREAKS ON THE BRIDGE (new) | VAN DRAGGED OVER A MILE, NOBODY KNEW (new) | INQUIRY: WE CANNOT BE SURE (new)",grim,track,medium
 63-002,,"The driver died in hospital, taking the toll to 16.",excursion train,"EXCURSION TRAIN ENDS IN GRIEF AT CAMP MOUNTAIN (new) | DRIVER DIES, TOLL SIXTEEN (new) | CITY MOURNS ITS EXCURSIONISTS (new)",grim,workers,medium
+63-003,The debate had already filled a sitting on 17 May.,,narrow gauge,HOW WIDE IS A RAILWAY? (new) | CHEAP TRACK OR PROPER TRACK (new) | MEMBERS QUARREL OVER INCHES (new),serious,money,medium
+63-004,Twenty-one miles were open toward Toowoomba.,A week-long haul of wool by dray became a five-hour trip.,Bigge's Camp,"IPSWICH HAS A RAILWAY (new) | NARROW RAILS, WIDE HOPES (new) | STATION MASTER WANTED: £150 A YEAR (new)",proud,building,medium
+63-005,The Darling Downs had a train.,,dray,SEVEN DAYS CUT TO FIVE HOURS (new) | WOOL GOES BY STEAM (new) | TRAIN CLIMBS THE RANGE (new),proud,cargo,medium
+63-006,The two towns were joined by rail.,,Albert Bridge,TRAINS OVER THE RIVER (new) | BRISBANE AND IPSWICH SHAKE HANDS (new) | IRON OVER THE WATER (new),proud,building,medium
+63-007,Both towns were sure of their claim.,,Railway League,"TWO TOWNS, ONE RAILWAY (new) | PORT DOUGLAS CHALLENGES CAIRNS (new) | LEAGUES GO TO WAR WITH INK (new)",tense,rival,medium
+63-008,"The route was hopeless, in his view.",,No chance of road,"FEARFUL TRIP, NO ROAD (new) | JUNGLE ONE, INSPECTOR NIL (new) | WHO WILL FIND A WAY DOWN? (new)",dramatic,building,medium
+63-009,The easy part had been done with silver.,Section one broke two contractors before the state finished it.,first sod; silver spade,"SILVER SPADE AT CAIRNS (new) | PREMIER DIGS, NAVVIES TO FOLLOW (new) | UP THE MOUNTAIN BY CONTRACT (new)",festive,building,medium
+63-010,A new contractor was needed.,,section one,CONTRACTOR BEATEN BY SWAMP (new) | FEVER HALTS THE LINE (new) | WHO WILL TAKE SECTION ONE? (new),grim,workers,medium
+63-011,The men now had a body to speak for them.,In 1890 a second union won a small raise.,Labour League; navvies,NAVVIES FORM A LEAGUE (new) | KAMERUNGA MEN HAVE HAD ENOUGH (new) | UNION BORN IN THE JUNGLE (new),serious,workers,medium
+63-012,The guests had dined above the gorge.,,falls; banquet,"DINNER OVER THE ABYSS (new) | WATERFALL SILENCES THE SPEAKERS (new) | PASS THE WINE, MIND THE EDGE (new)",comic,building,medium
+63-013,The men had put in their claim.,,United Sons of Toil,SONS OF TOIL WANT MORE (new) | MOUNTAIN MEN NAME THEIR PRICE (new) | A LITTLE MORE EACH DAY (new),serious,workers,medium
+63-014,Freight could go up the mountain.,"The build took five years, over 1,500 workers and 15 tunnels.",goods only,"CAIRNS LINE REACHES THE TOP (new) | GOODS FIRST, PEOPLE LATER (new) | FIFTEEN TUNNELS TO KURANDA (new)",proud,cargo,medium
+63-015,Brisbane was linked by rail to the south.,,break of gauge,COLONIES MEET AT WALLANGARRA (new) | RAILS MEET ON THE BORDER (new) | BRISBANE JOINED TO THE SOUTH (new),proud,passengers,medium
+63-016,The outback town had its train.,,the west,RAILS REACH LONGREACH (new) | SHEEP COUNTRY GETS A TRAIN (new) | ROCKHAMPTON REACHES WEST (new),proud,cargo,medium
+63-017,The horses’ days were numbered.,,electric tram,BRISBANE RIDES THE SPARK (new) | HORSES MAKE WAY AT THE GABBA (new) | NO WHIP NEEDED (new),excited,speed,medium
+63-018,It was an experiment.,,Renard Road Train,A TRAIN WITHOUT RAILS (new) | IPSWICH TRIES THE ROAD TRAIN (new) | WILL IT PUT THE LINE OUT OF WORK? (new),curious,rival,medium
+63-019,Old and new could be compared at a glance.,,Railway Jubilee,GRANDFATHER ENGINE MEETS THE YOUNGSTER (new) | FIFTY YEARS OF IRON (new) | JUBILEE ENGINES IN THE SQUARE (new),festive,power,medium
+63-020,The war was still being fought.,,honour board,RAILWAYMEN NAMED IN WOOD (new) | TOOWOOMBA HONOURS ITS OWN (new) | A LIST ON THE STATION WALL (new),touching,workers,medium
+63-021,It was a day off for the families.,,railway picnic,ENGINE IN ITS SUNDAY BEST (new) | PICNIC DAY AT MOUNT MORGAN (new) | CHILDREN TAKE THE FOOTPLATE (new),happy,workers,low
+63-022,The guard had survived.,,light engine,RUNAWAY ON THE KURANDA RANGE (new) | ENGINE HITS THE ROCK WALL (new) | TWO LOST ABOVE THE GORGE (new),grim,safety,low
+63-023,The coast line was whole.,,the gap,LAST GAP CLOSED (new) | CAIRNS TO PERTH BY TRAIN (new) | NORTH JOINS THE NATION (new),proud,passengers,medium
+63-024,The mine town had its rails.,,the Isa,RAILS REACH MOUNT ISA (new) | ORE MEETS THE TRAIN (new) | TOWNSVILLE LINE HITS PAY DIRT (new),proud,cargo,medium
+63-025,It was one small engine among hundreds of steamers.,,diesel,"SMALL ENGINE, NO STEAM (new) | MEET DL1 (new) | THE KETTLE HAS A RIVAL (new)",curious,power,medium
+63-026,The men wanted more pay and the depots were quiet.,One estimate put the cost to the state at up to £20 million.,tradesmen,ONE MINUTE PAST MIDNIGHT (new) | TRAINS STOP ACROSS QUEENSLAND (new) | SHOPS EMPTY AS TRADESMEN WALK (new),tense,workers,medium
+63-027,Thousands gathered in protest in the days after.,Paterson’s head injuries were serious.,St Patrick’s Day bash; baton,BATONS IN EDWARD STREET (new) | MEMBER OF PARLIAMENT STRUCK DOWN (new) | COFFIN MARCH ENDS IN BLOWS (new),grim,workers,medium
+63-028,Steam still did nearly all the work.,The last regular steam trains ran in December 1969.,diesel-electric,No. 1213 TAKES THE MAIN LINE (new) | BIG DIESEL FOR BIG TRAINS (new) | STEAM MEN WATCH AND WAIT (new),curious,power,medium
+63-029,The bridge had looked sound until the train was on it.,,the Midlander,TREE BRINGS DOWN A BRIDGE (new) | MIDLANDER FALLS INTO FLOODED CREEK (new) | SEVEN DEAD AT MEDWAY CREEK (new),grim,weather,low
+63-030,Sixty-five cars were gone.,,tram depot,SIXTY-FIVE TRAMS BURN (new) | PADDINGTON DEPOT IN FLAMES (new) | HOW WILL BRISBANE GET TO WORK? (new),grim,passengers,medium
+63-031,Buses would run in the morning.,,last tram,LAST TRAM HOME (new) | BRISBANE PUTS AWAY ITS TRAMS (new) | CAR 554 WILL NOT BE SCRAPPED (new),wistful,rival,medium
+63-032,The fires were dropped for good.,,PB15,MACKAY SEES STEAM OUT (new) | 446 AND 1070 SIGN OFF (new) | THE LAST FIRES OF QUEENSLAND (new),wistful,power,medium
+63-033,The sums looked hopeless.,,railmotor,"$3,000 IN, $64,000 OUT (new) | WHO WILL SAVE THE GULFLANDER? (new) | LONELY LINE IN TROUBLE (new)",touching,money,low
+63-034,The north and south sides were joined.,,cross-river,SEVENTEEN CARS OVER THE RIVER (new) | BRISBANE’S MISSING LINK (new) | SOUTH MEETS NORTH AT LAST (new),proud,building,medium
+63-035,The new trains were quiet and quick off the mark.,,electrification,BRISBANE PLUGS IN ITS TRAINS (new) | DARRA TO FERNY GROVE BY WIRE (new) | NO MORE FUMES AT THE PLATFORM (new),hopeful,passengers,medium
+63-036,In daily service it was held to 160 km/h.,,Tilt Train,LEAN INTO IT (new) | ROCKHAMPTON IN A HURRY (new) | THE TRAIN THAT TIPS ITS HAT (new),excited,speed,medium
+63-037,Speed was the question at once.,,tilt train,"TILT TRAIN TOO FAST FOR THE BEND (new) | HUNDRED HURT, NONE KILLED (new) | 112 IN A 60 ZONE (new)",grim,speed,low
+63-038,A promise more than a century old had been kept.,,the Peninsula,BETTER LATE THAN NEVER (new) | A HUNDRED YEARS ON THE WAITING LIST (new) | KIPPA-RING RINGS THE BELL (new),comic,passengers,medium
+63-039,The Top End had its train.,,Top End,RAILS IN THE TROPICS (new) | THREE THOUSAND CHINESE BUILD A RAILWAY (new) | PALMERSTON TO THE GOLD COUNTRY (new),proud,building,medium
+63-040,"There was one train a week, and everyone knew her.",,Leaping Lena; mixed,"HERE COMES LEAPING LENA (new) | ONE TRAIN A WEEK, IF YOU ARE LUCKY (new) | LENA TAKES HER TIME (new)",comic,passengers,medium
+63-041,Every engine and car was needed.,,railhead,147 TRAINS A WEEK (new) | SOLDIERS RIDE IN CATTLE CARS (new) | SLEEPY LINE WAKES FOR WAR (new),serious,power,medium
+63-042,The order had come in May.,,closure,"DARWIN LOSES ITS RAILWAY (new) | NO ORE, NO TRAINS (new) | LAST TRAIN SOUTH (new)",wistful,money,medium

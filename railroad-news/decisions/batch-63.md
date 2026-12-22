@@ -9,3 +9,10 @@
 - Pictures: not searched for lack of time (not the same as "none found").
 - 63-001: no report from the time found.
 - 63-002: no report from the time found.
+
+- 63 Cairns line: the company page gives money in dollars (80c to 85c a day; $40,000 and $580,188 contracts), converted from the pounds of the time, so money is left blank.
+
+- Second pass, 22 Dec from 08:26 UTC: records rest on a rail history site, Queensland State Archives and State Library pages, company history pages and Wikipedia; Trove refuses, so no report from the time found for any of the new records. All need a check by someone who can open Trove.
+- Brisbane and Mackay trams and railmotors kept as rail stories.
+- Northern Territory: the 1929 and 1980 Alice Springs openings and the 2004 first train to Darwin are filed in batch 64 (they ran from South Australia). The Palmerston line stories were added afterwards from Wikipedia.
+- Pictures: not searched. Coordinates blank: not on an opened page.

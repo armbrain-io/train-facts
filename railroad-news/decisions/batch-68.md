@@ -12,3 +12,14 @@
 - 68-006: the article says papers of the time claimed $100; the 1982 newsletter gave $15.50. The same article mentions both $35,000 in gold and $40,000 in missed cash.
 - 68-007: five dead in first reports, six later. Papers disagree on whether the express was from Toronto or Chicago, so the summary just says express. Injured counts differ (four to seven), left empty.
 - Research is not finished; best next steps are in leads-68.csv.
+
+- 1891 silk: "last week" in a paper of 9 January 1891, so dated to the month; some of the week may fall in the last days of December 1890.
+
+- First train ride: the Citizen of 7 February 1898 says "a few days ago", so dated to the month (could be the last days of January).
+
+- Second pass, 22 Dec from 08:26 UTC: Colin Churcher's transcriptions for 1891, 1898, 1906 and 1926 and his royal trains page opened normally. Page scans not viewed, so confidence is low.
+- Wilbur 1906: "On Tuesday" in a paper of Friday 16 March, so 13 March. Elbe Mills 1891: "Wednesday morning last" in the paper of Tuesday 3 March, so 25 February. Renfrew burglary: "Friday morning last" in the paper of Friday 10 April 1891, so 3 April.
+- Ottawa repair work 1906: print date stands in for the council discussion.
+- An item on a child killed at Britannia (1926) and one on a boy losing a leg (1926) were left out to keep the balance.
+- Vankleek Hill as home of the Eastern Ontario Review, and Kemptville, Athens, Winchester as homes of their papers, are taken from the papers' names or general knowledge.
+- Pictures: not searched. Coordinates blank: not on an opened page.
