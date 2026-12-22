@@ -38,6 +38,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: A. Berghaus and C. Upham, Frank Leslie's Illustrated Newspaper, 16 July 1881, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Garfield_assassination_engraving.jpg>
   - Saved as: files/116-002-P1 (stories 116-002)
+- **Old Infiernillo Viaduct. On the Callao–Lima–Oroya railroad, in the Peruvian Andes, one of most difficult pieces of railway engineering ever completed.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, c. 1893, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Infiernillo_Viaduct._On_the_Callao%E2%80%93Lima%E2%80%93Oroya_railroad,_in_the_Peruvian_Andes,_one_of_most_difficult_pieces_of_railway_engineering_ever_completed.jpg>
+  - Saved as: files/122-001-P1 (stories 122-001)
+- **Railway Station, Cairo. (NBY 419845).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Raphael Tuck & Sons postcard, Newberry Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station,_Cairo._(NBY_419845).jpg>
+  - Saved as: files/130-008-P1 (stories 130-008)
+- **Pont Des Cascades en construction à TLEMCEN (Algérie).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, 1887-1889, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pont_Des_Cascades_en_construction_%C3%A0_TLEMCEN_(Alg%C3%A9rie).jpg>
+  - Saved as: files/131-008-P1 (stories 131-008)
+- **Train traversant le Pont des Cascades à Tlemcen, 1905.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Serehen, 1905, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_traversant_le_Pont_des_Cascades_%C3%A0_Tlemcen,_1905.jpg>
+  - Saved as: files/131-008-P2 (stories 131-008, 131-012)
+- **Dakar-Gare.JPG**
+  - License: Public domain
+  - Rights holder: Ji-Elle (released to the public domain)
+  - Credit line: Ji-Elle, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dakar-Gare.JPG>
+  - Saved as: files/133-005-P1 (stories 133-005)
 - **Engine Nashville of the Lincoln funeral train.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -62,6 +92,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: KITLV 19391, Leiden University Libraries, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Spoortunnel_van_de_Staatsspoorwegen_bij_halte_Lampegan_tussen_Soekaboemi_en_Tjiandjoer,_KITLV_19391.tiff>
   - Saved as: files/143-009-P2 (stories 143-009)
+- **Bernstorff Slot set fra Fortunen 1860.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: O. B. Schulin, 1860, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bernstorff_Slot_set_fra_Fortunen_1860.jpg>
+  - Saved as: files/147-004-P1 (stories 147-004)
 - **Nikita Khrushchev visits Helsinki on President Urho Kekkonen's 60th Birthday 1960 (JOKAVN4A2A02-5).tif**
   - License: CC BY 4.0
   - Rights holder: Bror Brandt / Finnish Heritage Agency
