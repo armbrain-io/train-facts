@@ -25,3 +25,6 @@ UNFINISHED: 2 records, both Ecuador. Nothing on Bolivia could be opened. Needs a
 - FRUS 1908 documents 223-231 on finishing the Guayaquil-Quito line (history.state.gov).
 - University of Cuenca PDF on the Ecuador railway (biblioteca.ucuenca.edu.ec).
 - Bolivia: Antofagasta line to Oruro, 1892; Uyuni.
+
+## Check, 2026-12-22 14:55Z
+Both records compared with reopened pages; no changes needed.

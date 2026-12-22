@@ -12,3 +12,5 @@
 - 150-013 to 150-021: later history columns (Korea Times 2018; Taipei Times 2024); no report from the time opened.
 - 150-018: the column links the pilgrimage to the sugar line but does not say how many pilgrims rode it; summary says so in effect.
 - 150-020, 150-021: riders' names stay in the quotes only; they are private people, so people_named left blank.
+
+- Source check 2026-12-22T14:58Z: 20 of 21 records fully rechecked: all 7 source pages other than Trove reopened with WebFetch. 150-005 rests on Trove only and was not reopened, so the batch stays "checking". 150-011 and 150-012 are undated items in the May 1905 issue.

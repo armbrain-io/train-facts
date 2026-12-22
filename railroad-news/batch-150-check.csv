@@ -4,3 +4,26 @@ id,field,old value,new value,reason
 150-003,record,,partial,"offline check only, source not reopened: no report from the time found"
 150-004,record,,partial,"offline check only, source not reopened: no report from the time found"
 150-005,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes how the page prints a name; no block logged on this site. Not reopened today
+150-011,summary,The magistrate of Si Heung district complained about the behaviour of Japanese workmen building the railway. The answer he got was that it would naturally stop once the line was complete.,The magistrate of Si Heung district complained that Japanese workmen on the railway behaved so badly that people were leaving the district. The answer he got was that it would naturally stop once the line was complete.,The Korea Review text reopened: local Koreans were leaving because of it
+150-018,railroad,,"Dainippon sugar company line, Beigang to Huwei","Taipei Times page reopened: names the company and the line, opened 1911"
+150-001,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-002,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-003,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-004,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-006,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-007,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-008,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-009,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-010,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-011,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-012,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-013,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-014,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-015,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-016,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-017,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-018,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-019,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-020,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-021,record,,checked,every source page reopened; fields compared 2026-12-22T14:58Z
+150-005,record,,partial,"rests on one Trove page, which refuses page reads; not reopened"

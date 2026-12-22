@@ -1,3 +1,5 @@
 id,field,old value,new value,reason
 126-001,record,,partial,"offline check only, source not reopened: no report from the time found; two sources give different dates (25 June telegram, 25 July station opening), the summary says so"
 126-002,record,,partial,"offline check only, source not reopened: no report from the time found"
+126-001,record,,checked,both pages reopened: telegram of 25 June 1908 and the 25 July 1908 Chimbacalle opening agree
+126-002,record,,checked,"page reopened: hard winter of 1925, km 89 to km 11, government took over building agree"

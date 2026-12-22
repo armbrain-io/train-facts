@@ -37,7 +37,7 @@ batch,status,last updated,records kept,records removed
 123,done,2026-12-22T14:50Z,15,0
 124,done,2026-12-22T14:50Z,1,0
 125,done,2026-12-22T14:53Z,10,0
-126,open,2026-12-22T07:05:36Z,2,0
+126,done,2026-12-22T14:55Z,2,0
 127,open,2026-12-22T07:05:36Z,14,0
 128,open,2026-12-22T07:05:36Z,33,0
 129,open,2026-12-22T07:05:36Z,16,0
@@ -64,7 +64,7 @@ batch,status,last updated,records kept,records removed
 148,checking,2026-12-22T14:53Z,2,0
 149,checking,2026-12-22T14:53Z,4,0
 15,done,2026-12-22T10:20Z,10,0
-150,open,2026-12-22T07:05:36Z,21,0
+150,checking,2026-12-22T14:58Z,21,0
 151,open,2026-12-22T07:03Z,24,0
 152,open,2026-12-22T07:03Z,0,0
 153,open,2026-12-22T11:49Z,27,1
