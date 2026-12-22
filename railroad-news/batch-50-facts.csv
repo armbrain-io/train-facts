@@ -34,7 +34,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 50-007,place,Vienna,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
 50-007,country,Austria,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
 50-007,railroad,Kaiser Ferdinands-Nordbahn,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
-50-007,injured,0,people,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-007,injured,0,people,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Niemand kam zu Schaden.,Nobody came to harm.
 50-007,passengers,218,people,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Die Lokomotive „Moravia“ fährt mit zehn Waggons und 218 Passagieren.,The locomotive Moravia runs with ten carriages and 218 passengers.
 50-007,locomotive,Moravia,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Die Lokomotive „Moravia“ fährt mit zehn Waggons und 218 Passagieren.,The locomotive Moravia runs with ten carriages and 218 passengers.
 50-007,locomotive,Ajax,,1838,https://en.wikipedia.org/wiki/Emperor_Ferdinand_Northern_Railway,wikipedia,,
@@ -78,6 +78,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 50-015,country,Austria,,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
 50-015,railroad,Kaiser Ferdinands-Nordbahn,,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
 50-015,how_it_ended,Trains used Floridsdorf until 20 March 1847,,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Vom 19. 2. 1847 bis zum 20. 3. 1847 ist der Zugsverkehr nur von Floridsdorf aus möglich.,From 19 February 1847 to 20 March 1847 train service is possible only from Floridsdorf.
+50-015,bays_destroyed,3,count,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,website,Ein Eisstoß auf der Donau zerstört drei Joche (Übergänge) der Donaubrücke.,An ice jam on the Danube destroys three bays of the Danube bridge.
 50-016,event_date,1848-10-06,,1848,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Die kleinere der beiden Donaubrücken wird am 6. Oktober aufgrund der Oktoberrevolution ein Raub der Flammen.,The smaller of the two Danube bridges falls prey to the flames on 6 October because of the October revolution.
 50-016,place,Vienna (Danube bridge),,1848,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
 50-016,country,Austria,,1848,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
@@ -136,7 +137,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 50-026,place,Brenner line,,1867,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
 50-026,country,Austria,,1867,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
 50-026,railroad,Südbahngesellschaft (Southern Railway Company),,1867,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
-50-027,event_date,1872-05-01,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,"am 1. Mai 1872 wird bei Bahnkilometer 75,111 in Bernhardsthal","on 1 May 1872, at railway kilometre 75.111 in Bernhardsthal, ..."
+50-027,event_date,1872-05-01,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,"am 1. Mai 1872 wird bei Bahnkilometer 75,111 in Bernhardsthal auf № 258 die Personen-Bahnhaltestelle eröffnet.",on 1 May 1872 the passenger stop is opened at kilometre 75.111 in Bernhardsthal at no. 258.
 50-027,event_date,1872-05-15,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
 50-027,place,Bernhardsthal,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
 50-027,country,Austria,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
@@ -165,7 +166,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 50-032,country,Austria,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
 50-032,railroad,Mariazell Railway,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
 50-032,how_it_ended,Electrified in 1911,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,"1904 Stubaital-, 1906 Mariazeller (1911 elektrifiziert)","1904 Stubaital, 1906 Mariazell (1911 electrified)"
-50-033,event_date,1908-12-30,,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,Mit dem Tage der Verlautbarung dieses Erlasses ist in den Heizhauswerkstätten die Arbeitszeit ebenfalls mit 54 Stunden,"From the day this decree is announced, working time in the engine-shed workshops is likewise [set] at 54 hours"
+50-033,event_date,1908-12-30,,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,die Arbeitszeit ebenfalls mit 54 Stunden in der Woche,the working time likewise at 54 hours a week
 50-033,place,Vienna,,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
 50-033,country,Austria,,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
 50-033,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
@@ -217,6 +218,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 50-041,event_date,1910-09-20,,1910,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,"Eisenbahnzusammenstoß, der sich am 20. September 1910 in der Station Rottenmann ereignete",railway collision which took place on 20 September 1910 in Rottenmann station
 50-041,place,Rottenmann,,1910,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,,
 50-041,country,Austria,,1910,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,,
+50-041,people_named,"Ignaz Mandl (head guard, injured)",,1913,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,,
+50-041,deaths_mentioned,some railwaymen (number not given),,1910,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,Einige blieben sofort tot an der Stelle,Some were left dead on the spot at once
 50-042,event_date,1912-06-03,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,Die erste dieser Jubiläumsversammlungen fand am 3. Juni abends statt.,The first of these anniversary meetings took place on the evening of 3 June.
 50-042,place,Vienna (Floridsdorf),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,,
 50-042,country,Austria,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,,
@@ -228,12 +231,13 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 50-043,country,Austria,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
 50-043,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
 50-043,people_named,Angerer,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
-50-043,first_reported,1912-10-10 (Der Eisenbahner; earliest report found),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
+50-043,first_reported,"1912-09-29 (Arbeiter-Zeitung, reprinted in Der Eisenbahner of 10 October 1912)",,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
+50-043,protesters,several hundred,people,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,am Perron vor der Verkehrskanzlei einige Hundert Zugsbegleiter in Uniform,on the platform before the traffic office some hundred train attendants in uniform
 50-044,event_date,1913-06,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,im Parlament im Juni 1913 interpelliert,questioned in parliament in June 1913
 50-044,place,Vienna,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
 50-044,country,Austria,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
 50-044,railroad,Kaiser Ferdinands-Nordbahn (state-run),,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
-50-044,people_named,Tomschik; Rudolf Müller; Matthias Falgenhauer; Matthias Grund,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-044,people_named,Tomschik; Rudolf Müller; Matthias Falgenhauer; Matthias Grund,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,wurde zum Nachtwächter nach Wien überstellt,was moved to Vienna as night watchman
 50-044,money,100 crowns pay and 100 crowns lodging money lost a year,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,Der Verlust per Jahr beträgt 100 Kr. Gehalt und 100 Kr. Quartiergeld,The loss per year is 100 crowns pay and 100 crowns lodging money
 50-045,event_date,1914-01-01,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,Am Neujahrstag wurde den Eisenbahnern eine gar merkwürdige Ueberraschung.,On New Year's Day the railwaymen [had] a most strange surprise.
 50-045,place,Vienna,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
@@ -246,5 +250,5 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 50-046,country,Austria,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
 50-046,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
 50-046,people_named,von Förster; Rudolf Müller; Burival; Glöckel; Heine,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
-50-046,money,more than three million crowns,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-046,money,more than three million crowns,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,Mehraufwand beläuft sich auf mehr als drei Millionen Kronen,the extra cost comes to more than three million crowns
 50-046,first_reported,1914-01-10 (Der Eisenbahner; earliest report found),,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
