@@ -70,3 +70,5 @@ Tags: express, passenger, mixed-traffic, goods, tank, shunting, dock, industrial
 ## source_type values
 
 maker, patent, museum, archive, engineering journal, book of the day, railway company, preserved railway, history society, history site, magazine, commercial site, enthusiast site, Wikipedia, other site, and converted (a metric figure worked out from the quoted original).
+
+Fan and shop sites are used only to find better sources. Their pages are listed in the leads files. A few name, kind, country and railroad facts still cite one (`source_type` enthusiast site).

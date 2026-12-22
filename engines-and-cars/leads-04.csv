@@ -1,17 +1,23 @@
 link,place,what it may hold,why it matters
 https://electric-edwardians.blogspot.com/2012/10/,Britain,Period journal material on the Quayside electrics (not opened),may lead to 1905 engineering-press drawings
 https://gracesguide.co.uk/BTH:_Electric_Traction,Britain,British Thomson-Houston traction page (not opened),maker's own account
+https://lner.info/locos/Electric/es1.php,Britain,"RS-004-001: first_built, fuel_or_current, known_faults, length, maker, power, replaced_by, retired, survivors_today, weight",fan or shop site; find a better source for these fields
 https://www.gracesguide.co.uk/Vincent_Raven,Britain,Raven biography and obituaries (not opened),may name the designer
+https://lner.info/locos/Electric/ee1.php,Britain,"RS-004-002: first_built, last_built, length, maker, number_built, power, price_new, pulling_force, retired, survivors_today, top_speed, weight, what_it_pulled, wheel_arrangement, why_replaced",fan or shop site; find a better source for these fields
 https://api.parliament.uk/historic-hansard/written-answers/1952/feb/25/new-locomotives-costs,Britain,1952 parliamentary answer on the cost of new locomotives (not opened),possible printed price of the Woodhead electrics
 https://www.nrmfriends.org.uk/post/how-comfy-was-your-cab,Britain,Friends of the National Railway Museum article on cabs (not opened),possible crew opinion
 https://trainstobeyond.com/tommy-electra/,Britain,'Woodhead Electric' feature (not opened),prototype history
+https://lner.info/locos/Electric/em1.php,Britain,"RS-004-003: first_built, fuel_or_current, known_faults, last_built, number_built, power, pulling_force, retired, survivors_today, weight, what_it_pulled, why_replaced",fan or shop site; find a better source for these fields
 https://www.pressreader.com/uk/the-railway-magazine/20200803/282909502857277,Netherlands,Railway Magazine piece on an EM2 'world track record' engine in the Dutch museum (fetch budget ran out),possible record and survivor facts
 https://www.magzter.com/article/Automotive/Rail-Express/Going-Dutch-The-Class-77-story,Britain,Class 77 story (not opened),sale details
+https://lner.info/locos/Electric/em2.php,Britain,"RS-004-004: first_built, known_faults, last_built, length, maker, number_built, power, pulling_force, retired, survivors_today, top_speed, weight, wheel_arrangement, why_replaced",fan or shop site; find a better source for these fields
 https://sremg.org.uk/electric/class70.shtml,Britain,Southern E-Group class page with dimensions,"best class detail, but the site showed a check before"
+https://www.loco-info.com/view.aspx?id=17034,Britain,"RS-004-005: first_built, last_built, length, power, top_speed",fan or shop site; find a better source for these fields
 https://sremg.org.uk/electric/class71.shtml,Britain,Southern E-Group class page with dimensions,"length and details, but the site showed a check before"
 https://api.parliament.uk/historic-hansard/written-answers/1986/jun/18/br-locomotive-purchases,Britain,"Parliamentary answer on British Rail locomotive purchases (title seen in search, not opened)",possible printed new prices
 https://www.railmagazine.com/trains/specifications/golden-oldies-continue-to-play-their-tune?p=2,Britain,RAIL magazine on surviving Class 73s (fetch budget ran out),survivor count
 https://sremg.org.uk/electric/class73.shtml,Britain,Southern E-Group class page,"dimensions and history, but the site showed a check before"
+http://kentrail.uk/Class%2073.htm,Britain,"RS-004-007: first_built, fuel_or_current, maker, power, top_speed",fan or shop site; find a better source for these fields
 https://sremg.org.uk/electric/class74.shtml,Britain,Southern E-Group class page,"better source for faults and dates, but the site showed a check before"
 https://en.wikipedia.org/wiki/British_Rail_Class_82,Britain,"Wheel arrangement, gauge, traffic (not opened, budget ran out)",fills empty fields
 https://archives.sciencemuseumgroup.ac.uk/Details/archive/110072266,Britain,"Wiring diagrams, schematics and general arrangements of a British Railways class 84 (title seen in search, not opened)",general arrangement drawings for modellers
@@ -23,7 +29,9 @@ https://www.railfreight.com/railfreight/2024/05/15/freightliner-strengthens-elec
 https://class90electriclocogroup.co.uk/fleet-operations.html,Britain,fleet status by engine,Better than Wikipedia for engines left; not opened (fetch limit)
 https://railmagazine.com/news/network/2023/01/04/crewe-s-record-breaking-91-saved-for-bo-ness-museum,Britain,91031 (later 91131) test run in March 1991 and its move to Bo'ness,"Gives the end of building; the fetch only paraphrased it, so last_built was left empty"
 https://railadvent.co.uk/?p=363804,Britain,current InterCity 225 status,Not opened (fetch limit)
+https://www.apt-p.com/DocClass91ELFBRIC.htm,Britain,"RS-004-018: fuel_or_current, length, maker, power, top_speed, weight, wheel_arrangement",fan or shop site; find a better source for these fields
 https://en.wikipedia.org/wiki/British_Rail_Class_92,Britain,engine-by-engine status and wheel arrangement,Not opened; wheel_arrangement is empty
+http://kentrail.uk/Class%2092.htm,Britain,"RS-004-019: maker, what_it_pulled, wheel_arrangement",fan or shop site; find a better source for these fields
 https://beaconrail.com/es/fleet-item/cl-88/,Britain,owner's data: weight and length,Neither is on the maker's sheet; not opened (fetch limit)
 https://www.directrailservices.com/about-us/,Britain,current fleet,For survivors_today; not opened (fetch limit)
 https://www.railmagazine.com/news/class-93s-makes-their-commercial-debut,Britain,report of the commercial debut,Better than Wikipedia for the date; not opened (fetch limit)
@@ -35,4 +43,6 @@ https://topstastic.blogspot.com/2018/07/central-london-railway-locomotives.html,
 https://www.ltmuseum.co.uk/collections/collections-online/photographs/item/1998-61401,Britain,London Transport Museum photograph,May name maker and date; not opened (fetch limit)
 https://www.ltmuseum.co.uk/collections/collections-online/vehicles/item/1981-537-part-0,Britain,"museum dimensions of No. 5: the fetch reported length 12050 mm (39 ft 6 in), height 3850 mm, width 2700 mm","It was not given as a literal quote, so length is empty; one more look would fill it"
 https://railmagazine.com/news/2024/08/23/12-sarah-siddons-receives-repaint,Britain,repaint of No. 12 in 2024,Recent state; not opened (fetch limit)
+https://tube-history.uk/rolling-stock/metropolitan-loco.php,Britain,"RS-004-024: first_built, last_built, power, retired, top_speed, weight",fan or shop site; find a better source for these fields
 https://www.taylorfrancis.com/books/9781482271157/chapters/10.1201/9781482271157-17,Britain,book chapter on tunnel rolling stock,May give maker's figures for weight and length; not opened
+http://kentrail.uk/eurotunnel_tri_bo_2.htm,Britain,"RS-004-025: first_built, top_speed",fan or shop site; find a better source for these fields

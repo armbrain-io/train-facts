@@ -357,3 +357,7 @@
 - No new batch claimed: far more than 5 batches across the four folders are marked working or checking within the last 3 hours.
 - Another run is also writing to this folder, with three-digit file names (batch-001, batch-006 and so on). Its batch 001 covers the same ground as batch 01 and reuses IDs RS-001-001 and RS-001-002. Its files are left untouched. Batch 01 is the checked set; batch 001 rows must not be merged under those IDs.
 - Before claiming batch N, read both progress/batch-NN.csv and progress/batch-0NN.csv, and search both sets of files for repeats.
+
+## Fan and shop sites (2026-12-22 13:11 CST)
+
+- Facts that rested only on fan or shop sites were removed from batch 01 and the fields blanked. The pages are in leads-01.csv. Changes are in batch-01-check.csv. This replaces earlier notes on how those sites were used.

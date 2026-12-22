@@ -9,3 +9,301 @@
 
 - Railroad-news batches are no longer counted toward the five-batch limit. The other job folders are counted as before.
 - Pace: keep up to three engine batches running at a time, claiming the next as one finishes.
+
+## Checking (2026-12-22 13:11 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-02-check.csv. No record was removed.
+- lner.info and thompsonb1.org refused the browser. They were left alone.
+- Fan and shop sites are not a source for facts. Such facts were removed, the fields blanked where nothing else supported them, and the pages kept in leads-02.csv. A few name, kind, country and railroad facts still cite one.
+
+## Calls and gaps by record
+
+- RS-002-001: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-001: Length differs by source: 70 ft 5 in for the class (Wikipedia), 70 ft for Flying Scotsman (Wikipedia engine page, not used), 21396 mm over buffers (museum). Both main figures kept.
+- RS-002-001: The 100 mph run of 1934 is disputed on preservedbritishsteamlocomotives.com, which reports a view that it reached 98 mph. Kept as the museum journal words it.
+- RS-002-001: A3 has three tractive effort figures; the metric conversion covers only the highest.
+- RS-002-001: Checker: the stored-copy dates of the pages read run from 2026-10-29 to 2026-12-21.
+- RS-002-001: searched, none found: cab controls, rear, underside, engine drawing with a clear licence
+- RS-002-001 (pictures): The tender drawing is tagged public domain for the UK only and comes through a 1973 book, so DO NOT USE.
+- RS-002-001 (pictures): The 1928 book photo carries both UK and US public-domain tags and a traceable published source, but the photographer is unknown and nothing covers other countries, so DO NOT USE to be safe.
+- RS-002-001 (pictures): A 1934 picture of No. 2500 and a picture of No. 1470 were skipped: UK-only tag and a fan-wiki source.
+- RS-002-002: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-002: preservedbritishsteamlocomotives.com gives the engine weight as 109t 19cwt. The LNER Encyclopedia figure (102 tons 19 cwt) agrees with the museum kilogram figure, so the other was left out.
+- RS-002-002: No new price found.
+- RS-002-002: Wikipedia says the rest of the class was withdrawn 1963-1966; the other site says the first were scrapped at the end of 1962.
+- RS-002-002: searched, none found: square side view with an open licence, rear, dimensioned drawing
+- RS-002-002 (pictures): Two cab pictures differ in fittings: Mallard is a museum exhibit, 60009 was running on the main line with later safety equipment.
+- RS-002-003: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-003: Sources disagree on the last engine withdrawn (60831 on LNER Encyclopedia, 60836 on preservedbritishsteamlocomotives.com). Both say December 1966, so only the date is used.
+- RS-002-003: No new price found.
+- RS-002-003: searched, none found: cab interior, square side view, dimensioned drawing
+- RS-002-003 (pictures): Picture 4 is dated 1964 from the file name; the page's date field is the scan date.
+- RS-002-004: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-004: One engine, No. 61057, was scrapped after a 1950 collision, so it is not counted in the 1961-1967 withdrawals. Some were kept as stationary boilers until 1968.
+- RS-002-004: Overall length not found; only wheelbase was given.
+- RS-002-004: Crew views were reported second-hand without a named crew member, so crew_opinion is empty.
+- RS-002-004: loco-info gives water and coal in metric units only; no conversion added. Its cells came back from a table read, so recheck them.
+- RS-002-004: searched, none found: whole-engine square side view, head-on front, dimensioned drawing
+- RS-002-004 (pictures): Year of picture 1 is from its caption (05/75).
+- RS-002-005: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-005: Beyer, Peacock batch: LNER Encyclopedia says it was built between 1926 and 1937; Wikipedia says 1935. Only the count (28) is in the row.
+- RS-002-005: No new price or top speed found.
+- RS-002-005: Tagged goods only: Wikipedia says mixed-traffic work, the LNER Encyclopedia says primarily a goods engine.
+- RS-002-005: searched, none found: cab interior, rear, dimensioned drawing
+- RS-002-005 (pictures): No picture free of share-alike terms was found. Years for pictures 4 and 5 come from their captions.
+- RS-002-005 (pictures): Pictures 4 and 5 were uploaded by a different person than the photographer. The page only claims permission and shows no proof, so both are marked DO NOT USE.
+- RS-002-006: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-006: No source opened calls the class unsuccessful (one says "mixed success"), so it is not tagged unsuccessful.
+- RS-002-006: Overall length, gauge, and water and coal capacity not found as printed figures; left empty.
+- RS-002-006: The 1930s New Zealand Railways Magazine page redirected to a web archive copy; not followed.
+- RS-002-006: No replica tag: No. 2007 was still under construction in the pages read.
+- RS-002-006: searched, none found: cab, rear, front of an original engine, dimensioned drawing, any original-engine picture with a clear open licence
+- RS-002-006 (pictures): The 1934 picture claims the author died over 70 years ago but also says the photographer is unknown, and it has no US tag, so DO NOT USE.
+- RS-002-006 (pictures): Only new-build pictures (share-alike) are usable; no plain OK picture was found.
+- RS-002-006 (pictures): The Commons pages disagree on the picture year: 1934 on the cropped copy, 1932 on the uncropped one. The page says the engine was built in 1934.
+- RS-002-006 (pictures): The picture is of the engine as built; later engines of the class looked different and were not found in open pictures.
+- RS-002-007: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-007: last_built rests on there being only one engine.
+- RS-002-007: Kind quote shows a coal-then-oil burner rather than the words steam locomotive.
+- RS-002-007: The LNER Encyclopedia calls it the most powerful British locomotive of any type; Beyer Peacock-era horsepower was not found, so power is empty.
+- RS-002-007: Wikipedia repeats crew remarks without naming a crew member, so crew_opinion is empty.
+- RS-002-007: searched, none found: cab, head-on front, drawing with a clear licence, any color picture, any picture with a clear open licence
+- RS-002-007 (pictures): No picture has a licence that is clearly good worldwide: the tags are UK-only, or rest on an unknown author. All three are links for reference only.
+- RS-002-008: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-008: Number built differs: 126 (two sources) against 131 (Great Central Railway page). Both kept.
+- RS-002-008: Build date of the survivor differs: museum says 1911; the preserved railway says January 1912; the railwayarchive page shows an 1912 builder plate.
+- RS-002-008: Resale prices only: preservedbritishsteamlocomotives.com says the LNER paid £340 each for its last surplus ROD engines. That is not a new price, so price_new is empty.
+- RS-002-008: No quote for coal as fuel was collected, so fuel_or_current is empty.
+- RS-002-008: The archive page says Railway Operations Division; the usual name is Railway Operating Division.
+- RS-002-008: searched, none found: cab controls, rear, square side view, dimensioned drawing
+- RS-002-008 (pictures): No picture free of share-alike terms was found on Commons.
+- RS-002-008 (pictures): Years for pictures 3 and 4 come from captions (04/80 and 10/99), not the upload dates.
+- RS-002-009: Science Museum Group prints the weight on two lines ('75 tons' / '12 cwt'); the quote joins the line break with a space.
+- RS-002-009: Didcot says '73 further units produced' after the 1906 prototype; Wikipedia gives 73 in total. Kept 73 as the total.
+- RS-002-009: Length is over buffers and is read as engine plus tender because of its size; the page does not say so.
+- RS-002-009: searched, none found: rear of tender, dimensioned drawing
+- RS-002-009 (pictures): Pictures 4 and 5 are labelled only "No restrictions", which is not a named public-domain or Creative Commons licence, so DO NOT USE to be safe; a rights check may clear them.
+- RS-002-009 (pictures): The painting in picture 5 is not evidence of real colors.
+- RS-002-010: STEAM museum page misprints the build span as '1932 and 1950'; Science Museum Group and Didcot give 1923-1950, so that sentence was not used.
+- RS-002-010: No new price found (searched).
+- RS-002-010: Didcot gives the 1932 average as 81.6 mph, Wikipedia 81.68 mph.
+- RS-002-010: searched, none found: square side view, rear, dimensioned drawing
+- RS-002-010 (pictures): Chimney shapes differ between the engines seen (narrower on 4079, wider on 7029 and 5043), so one engine should not stand for the whole class.
+- RS-002-010 (pictures): Labels in the cab picture were added for visitors.
+- RS-002-011: 30 or 31 built: the extra one is an engine built in 1936; Science Museum Group counts a fleet of thirty.
+- RS-002-011: 109 mph claim for No. 6001 is described by the source as unverified, so left out.
+- RS-002-011: Science Museum Group shows measurements in metric or feet depending on the fetch (20777 mm / 68' 2").
+- RS-002-011: No new price found.
+- RS-002-011: Checker: the Wikipedia page says the 1936 engine replaced No. 6007, damaged at Shrivenham, under the same number and name.
+- RS-002-011: searched, none found: rear, dimensioned drawing
+- RS-002-011 (pictures): The line drawing is a hobby drawing, not a maker's drawing, so do not scale from it without a check.
+- RS-002-012: Counts differ (258, 259, 330): 330 includes the Hawksworth Modified Halls from No. 6959, which are a separate 6959 class.
+- RS-002-012: The two prices are for different engines and may cover different things (one says it includes ATC gear); neither quote says whether the tender is included.
+- RS-002-012: £4,375 is printed in a footnote on the Wikipedia 5700 class page, naming Hall No. 4953.
+- RS-002-012: searched, none found: square side view, rear, dimensioned drawing
+- RS-002-013: The 1904 speed is a claim: Science Museum Group says 'claimed', and the Wikipedia page on the engine reports doubts. Recorded as claimed.
+- RS-002-013: Science Museum Group lists William Dean as designer in one field and Churchward in the description; the description was used.
+- RS-002-013: Science Museum Group prints the weight on two lines ('55 tons' / '6 cwt'); the quote joins the line break with a space. Wikipedia gives the same figure as engine weight.
+- RS-002-013: Tractive effort differs slightly between sources; both kept.
+- RS-002-013: Checker: the Science Museum Group page says the accuracy of the 1904 speed evidence has since been debated, and credits the design to Churchward 'after William Dean'.
+- RS-002-013: searched, none found: cab, rear, dimensioned drawing
+- RS-002-013 (pictures): Picture 4 carries only a "no known copyright restrictions" label, which is not a named licence, so DO NOT USE to be safe.
+- RS-002-013 (pictures): City of Truro has carried both 3440 and 3717 in preservation pictures; they are the same engine.
+- RS-002-014: Another 83 similar engines (2884 class, 1938-42) are not counted here.
+- RS-002-014: Wikipedia's text says six preserved, its infobox five; its table lists six numbers, so six was used.
+- RS-002-014: Tag 'numerous' not used: 84 is below 100.
+- RS-002-014: 'first locomotive of the 2-8-0 wheel arrangement in Britain' is quoted only for the country field.
+- RS-002-014: searched, none found: square side view, dimensioned drawing
+- RS-002-014 (pictures): Year of picture 5 is from its caption, not the upload date.
+- RS-002-014 (pictures): The caption of picture 5 points out that No. 2857 has outside steam pipes and round drop ends, so not every engine of the class looked the same; check details before mixing pictures.
+- RS-002-015: End of building differs: 1949 (South Devon Railway) and 1950 (Wikipedia); both kept.
+- RS-002-015: Weights differ: Didcot's 50 tons is for a later engine, the 47 tons 10 cwt figure is Wikipedia's for the class; both kept.
+- RS-002-015: £3,160 is what London Transport paid for a used engine, not a new price, so it was left out. Wikipedia has a table of new costs whose rows did not come through the fetch.
+- RS-002-015: Checker: the memoir page has no by-line; the site's list 'Articles written by Colin Churcher' includes 'Reading Fireman - Steam Days, September 1992'.
+- RS-002-015: searched, none found: cab controls, square rear view, dimensioned drawing
+- RS-002-015 (pictures): Picture 5 cannot be tied to one engine number.
+- RS-002-015 (pictures): Early and late cabs differ: 7714 and L94 have an open cut-out and round front windows; 3738 has a squarer window. Do not mix them on one model.
+- RS-002-016: Didcot says 'no fewer than eight have survived'; the Erlestoke Manor Fund and Wikipedia say nine. Nine used.
+- RS-002-016: Didcot gives coal as 6 tons, Wikipedia 7 long tons; both kept.
+- RS-002-016: No. 7808 later had a larger 4,000 gallon tender according to Didcot; the listed 3,500 gallons is the page's table figure.
+- RS-002-016: January 1938 is the source's build date for No. 7802, the third number of the class.
+- RS-002-016: searched, none found: rear, dimensioned drawing
+- RS-002-017: Dimensions are for the engines as built, not the 1943-1955 rebuilds; the rebuilt type is not a separate record here.
+- RS-002-017: number_built excludes the experimental high-pressure engine 6399 Fury, later rebuilt as 6170; pages counting 71 include it.
+- RS-002-017: The £7,725 price is dated 1927 from the order; the source prints no year in that sentence.
+- RS-002-017: Withdrawal end differs: 1965 on two sites, while a Wikipedia table shows January 1966 for 6115.
+- RS-002-017: top_speed left blank: NYMR prints 'Max Speed Over 100mph' without saying design, service or record.
+- RS-002-017: searched, none found: cab interior, rear, dimensioned drawing with a clear licence
+- RS-002-017 (pictures): Picture 1 is marked DO NOT USE because the page does not show that the person who tagged it held the rights.
+- RS-002-017 (pictures): Picture 3 is tagged CC0 on Commons, but the print is stamped as copyright of the photographer, so DO NOT USE.
+- RS-002-017 (pictures): Pictures 1 and 3 show fittings added for the North American tour (headlamp, bell, side lamps, pilot). Leave them off a model of the engine at work in Britain.
+- RS-002-017 (pictures): Pictures 4 and 5 show the rebuilt engines, which have a different boiler, cylinders and front from the engines first built.
+- RS-002-017 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-018: The Science Museum Group page says all 38 were built in 1938; other sources give 1937-1948, which was used.
+- RS-002-018: The 1937 newspaper gives 112.5 mph and the indicator 114 mph for the trial run; both kept. The 3,333 hp cylinder figure sometimes given is an estimate and was left out.
+- RS-002-018: Other cost figures exist: £11,641 average for one batch (Wikipedia) and an estimated £13,800 each for 6233's batch (preservation site).
+- RS-002-018: Crew opinion removed at checking: the museum blog does not name the fireman.
+- RS-002-018: searched, none found: square rear view, dimensioned drawing with a clear licence
+- RS-002-018 (pictures): No. 6229 wears a casing put back on in 2009 (its picture page says "after re-streamlining at Tyseley"), so it is a restoration and not an untouched survivor.
+- RS-002-018 (pictures): Not every engine of the class had the streamlined casing; choose one look per model.
+- RS-002-018 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-019: Crewe's share is 241 on Wikipedia and 211 on a preservation site; only 241 makes the maker totals add up to 842 (241+120+54+327+100). Maker shares are therefore not in the row.
+- RS-002-019: The £13,278 engine was a non-standard one with Stephenson valve gear, not a typical price. The source prints no year for it.
+- RS-002-019: The fuel quote is a single table cell. known_faults and crew_opinion left blank: no named crew source found.
+- RS-002-019: searched, none found: dimensioned drawing with a clear licence
+- RS-002-019 (pictures): The five pictures show three engines (5000, 44806, 44871) and one unnamed cab. Dome and boiler-top details differ between 5000 and the later engines, so do not mix them on one model.
+- RS-002-019 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-020: Survivor counts differ: Wikipedia 14; RailAdvent 15 (8 in the UK); a preservation site says 7 LMS/BR engines in the UK. Wikipedia's figure matches Great Central Railway's 6 plus 8.
+- RS-002-020: Tender water differs: 4,000 gal (Wikipedia) and 3,500 gal (Great Central Railway page); both kept.
+- RS-002-020: SVR Wiki gives a length of 60 ft 0 1/2 in against 63 ft 0 1/2 in elsewhere; treated as a likely slip and left out. Great Central Railway also gives 63 ft 1/2 in, but repeats that same figure for a small tank engine, so it was not cited.
+- RS-002-020: The War Department later chose the cheaper Austerity 2-8-0 for new building, but that did not replace the 8Fs in traffic, so replaced_by is blank.
+- RS-002-020: searched, none found: cab interior, dimensioned drawing with a clear licence
+- RS-002-020 (pictures): The headboards in pictures 3 and 4 are for events and are not part of the engine.
+- RS-002-020 (pictures): Nos 8233 and 48773 are the same engine under two railway numbers.
+- RS-002-020 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-021: Tractive effort is 20,830 lb at Midland Railway Butterley and 20,835 lbf elsewhere.
+- RS-002-021: The Somerset & Dorset engines are listed at 46 tons 3 cwt on one preservation site.
+- RS-002-021: The Great Central Railway page gives 63 ft 1/2 in as the length of this small tank engine, which cannot be right; the 31 ft 4 3/4 in figure was used.
+- RS-002-021: A preservation site counts eight engines leaving stock for the War Department in 1940, earlier than Wikipedia's first withdrawals in 1945. Nothing found states what replaced them on British Railways.
+- RS-002-021: searched, none found: cab interior, square side view, dimensioned drawing with a clear licence
+- RS-002-021 (pictures): Picture 5 is filed under "underside" because the guide has no view name for a dismantled engine.
+- RS-002-021 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-022: The speed is a planned working speed with a stated load, not a maximum.
+- RS-002-022: crew_opinion left blank: the Toton blog's remarks are second-hand or from an unnamed commenter.
+- RS-002-022: Most dimensions rest on Wikipedia; no maker's or railway diagram page could be opened. The Key Model World article showed only its opening.
+- RS-002-022: Many engines later had a revolving coal bunker, driven by a small two-cylinder steam engine: https://warwickshirerailways.com/lms/mrbb643.htm . Useful for the build notes.
+- RS-002-022: searched, none found: cab interior, color picture, dimensioned drawing with a clear licence
+- RS-002-022 (pictures): Pictures 4 and 5 are tagged CC BY-SA, but the page lists the author as unknown and gives no sign that the tagger holds the rights, so DO NOT USE.
+- RS-002-022 (pictures): Picture 3 is tagged CC BY by a relative of the photographer; the page does not say that the rights passed to the uploader, so DO NOT USE until that is checked.
+- RS-002-022 (pictures): A picture of No. 4977 and one of No. 4998 from a 1928 book were left out: public-domain tags without a clear original source, or a named book whose author died too recently for the tag to hold everywhere.
+- RS-002-022 (pictures): Engines have three numbers over time (4967-4999 series, 7967-7999 series, 47967-47999 series).
+- RS-002-022 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-023: Midland and LMS versions share this record as asked; every differing figure is labelled. LMS engines had 6 ft 9 in driving wheels against 7 ft 0 in on the Midland engines: https://preservedbritishsteamlocomotives.com/4p-41000-41044-mr-class-1000-4-4-0-deeley-johnson-compound/
+- RS-002-023: The Science Museum Group gives the weight of No. 1000 as 61 ton; a preservation site gives 61 tons 14 cwt.
+- RS-002-023: One reference site gives 195 as the total for both railways; the other pages count 45 plus 195.
+- RS-002-023: The museum's page says No. 1000 went on display at Clapham in 1959; that is not its present place. The Barrow Hill location is from Wikipedia and a preservation site.
+- RS-002-023: The Midland engines' length was not found.
+- RS-002-023: searched, none found: cab interior, rear, dimensioned drawing with a clear licence, picture without share-alike terms
+- RS-002-023 (pictures): No plain OK picture was found on Commons; all usable ones are share-alike. The public-domain book pictures (1907 and 1928) were not used because their tags were not checked for every country.
+- RS-002-023 (pictures): Pictures 1 and 2 show No. 1000 in museum paint; its picture page says it was rebuilt in 1914, so it does not show the engine as first built in 1902.
+- RS-002-023 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-024: Power differs: 2,000 hp in a 1930s magazine and 2,400 hp on Wikipedia; both kept.
+- RS-002-024: Dates differ: Grace's Guide says withdrawn 1946 and rebuilt 1950; Railway Magazine says withdrawn for rebuilding in 1950; Wikipedia says failed 1949 and rebuilt 1952. The 1949 failure is also on the Warwickshire Railways page, and 1952 was used for the rebuild.
+- RS-002-024: Tractive effort left blank: Wikipedia's 41,536 lbf matches no second source and may be a figure for the rebuilt engine.
+- RS-002-024: The New Zealand Railways Magazine page (NZETC) showed a bot-protection page and was skipped. No printed price found.
+- RS-002-024: searched, none found: left side (forward turbine side), front, rear, cab interior, dimensioned drawing with a clear licence, any picture with a clear open licence
+- RS-002-024 (pictures): No picture with a clear open licence was found. Both pictures are for reference only.
+- RS-002-024 (pictures): The year 1935 for picture 1 is taken from the engine being unfinished in it and from the build year in the fact file; the Commons page gives only an archive date of 2006.
+- RS-002-024 (pictures): The Science Museum Group has a card with a works photograph and the works engine diagram (object 2002-7527, https://collection.sciencemuseumgroup.org.uk/objects/co8019630/lms-6202), but no picture is shown on the page. Worth asking them.
+- RS-002-024 (pictures): The image link for picture 2 was not read from the page, so it is blank.
+- RS-002-024 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. Science Museum Group was also checked for this engine. No separate museum or archive drawing search was made beyond that, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-025: Length disagrees: 69 ft 8 in (Wikipedia), 71 ft 8 in (society), 21946 mm (museum, No. 35029); all kept.
+- RS-002-025: The society page's text gives 5 tons of coal and 5,000 or 6,000 gallons, but its table gives 7 tons and 5700 gallons; the text values were used.
+- RS-002-025: Rebuilding: the society page says all members of the class were rebuilt by British Railways in the late 1950s.
+- RS-002-025: £3,850 was the 1967 preservation price of 35028, not a new price, so price_new is blank.
+- RS-002-025: Crew opinion concerns one engine (35005); the same page has another writer calling 35005's condition dreadful, with no railway job stated for him.
+- RS-002-025: Science Museum Journal page failed to load.
+- RS-002-025: sremg.org.uk and bluebell-railway.co.uk were not tried because the guide lists them as refusing.
+- RS-002-025: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-025: searched, none found: cab interior, square side view, rear, dimensioned drawing with a clear licence
+- RS-002-025 (pictures): The page of picture 3 says No. 35029 was cut open for display; this side is whole, the other side is sectioned.
+- RS-002-025 (pictures): No open color picture of an engine in its first form was found.
+- RS-002-025 (pictures): A 1993 color picture of No. 35005 was left out because its page says it came from another photographer's album.
+- RS-002-025 (pictures): White and round badges on 35005 in 2025 are event badges.
+- RS-002-025 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-026: Last withdrawal month disagrees: Wikipedia says July 1966, Kent Rail says January 1966; only the year is given in the row.
+- RS-002-026: Museum gives 51.25 tons, matching 51 tons 5 cwt.
+- RS-002-026: bulleidlocos.org.uk says the engines were liked by drivers but names no crew member, so crew_opinion is blank.
+- RS-002-026: No printed speed or new price found on an opened page.
+- RS-002-026: sremg.org.uk and bluebell-railway.co.uk were not tried because the guide lists them as refusing.
+- RS-002-026: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-026: searched, none found: cab interior, rear, dimensioned drawing with a clear licence
+- RS-002-026 (pictures): All pictures show one engine, the only survivor, under two of its numbers.
+- RS-002-026 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-027: Tractive effort: 25,130 lbf (Wikipedia, Watercress Line) against 25,135 lbf (hobby site); the first was used.
+- RS-002-027: Two pages say crews regarded the class as the finest Southern engines up to 1930, but no crew member is named, so crew_opinion is blank.
+- RS-002-027: The New Zealand Railways Magazine page returned an access check; skipped.
+- RS-002-027: 95 mph: the hobby site's text dates it to 1938 near Wool with No. 928 Stowe.
+- RS-002-027: sremg.org.uk and bluebell-railway.co.uk were not tried because the guide lists them as refusing.
+- RS-002-027: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-027: searched, none found: cab interior, rear, dimensioned drawing with a clear licence
+- RS-002-027 (pictures): Train boards and white discs in the pictures are display or running items.
+- RS-002-027 (pictures): The green in 2013 is a preservation repaint. In a 2025 museum picture of another engine (RS-002-026 picture 3), No. 925 stands behind in a duller green with the number 30925.
+- RS-002-027 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-028: Number built: museum page says fifty; Model Rail, Kent Rail and Wikipedia say 51. Both kept.
+- RS-002-028: Last built: Kent Rail says 1908, Model Rail and Wikipedia say 1907; 1907 used.
+- RS-002-028: Price of £2,600 comes from one hobby site only.
+- RS-002-028: Tender weight disagrees (38 tons 5 cwt on Wikipedia, 39 tons 2 cwt on a hobby site), so it is left out.
+- RS-002-028: Twenty-one engines were rebuilt as class D1 from 1921; D1 engines lasted to 1961 and are not counted in 'retired'.
+- RS-002-028: No fault, speed or crew comment found on an opened page.
+- RS-002-028: sremg.org.uk and bluebell-railway.co.uk were not tried because the guide lists them as refusing.
+- RS-002-028: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-028: searched, none found: rear, picture in service with a clear licence, dimensioned drawing with a clear licence
+- RS-002-028 (pictures): All pictures show the only survivor in museum paint; its shine and bare metal are display finish.
+- RS-002-028 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-029: First built: Wikipedia says January 1954, Model Rail says late 1953; both kept.
+- RS-002-029: New price of about £33,500 comes from one hobby site only.
+- RS-002-029: The survivor count source is a 2022 magazine page; Great Central Railway's undated page also says 9 preserved.
+- RS-002-029: The museum gives No. 92220 as 86,711 kg and 20,168 mm; the imperial figures were used in the row.
+- RS-002-029: The article on the 1958 run says an 80 mph limit was then placed on the class.
+- RS-002-029: The hobby site's crew remark about running as fast as felt safe is unnamed; the named Ted Baur quote was used.
+- RS-002-029: sremg.org.uk and bluebell-railway.co.uk were not tried because the guide lists them as refusing.
+- RS-002-029: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-029: searched, none found: cab interior, square side view, square front view, dimensioned drawing with a clear licence
+- RS-002-029 (pictures): No. 92220 wears green with a copper chimney cap and a name; No. 92240 shows the plain black look. Do not use the green engine as the standard for the class.
+- RS-002-029 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-030: Build month disagrees (April 1954 on two pages, May 1954 on a hobby site); only the year is given.
+- RS-002-030: Withdrawal month disagrees (end of the summer timetable, November and December 1962); only the year is given.
+- RS-002-030: Pages say crews thought it a failure but name nobody, so crew_opinion is blank and the tag 'unsuccessful' is not used: the trust also calls the restored engine one of the most efficient in Britain.
+- RS-002-030: £4,950 was the scrapyard purchase price, not a new price, so price_new is blank.
+- RS-002-030: Its design was replaced by nothing named on the pages; the trust's history points to a future of diesel and electric traction.
+- RS-002-030: Weights and tender data are as built or in BR service, not as running now.
+- RS-002-030: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-030: searched, none found: cab interior, dimensioned drawing with a clear licence
+- RS-002-030 (pictures): All pictures show the restored engine, not the engine in its 1954-1962 service. Orange axle covers, white discs and headboards are running or event items.
+- RS-002-030 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-031: Total built disagrees: 485 (Wikipedia; ORR's 377 + 108 gives the same), 484 (Industrial Railway Society table), 464 (North Norfolk Railway page).
+- RS-002-031: Survivors disagree: about 75 (ORR article) and 70 (Wikipedia); both kept.
+- RS-002-031: The two tractive efforts match different shares of boiler pressure; only the lower one states its basis (75%).
+- RS-002-031: The ORR article is by Steve Turner, an inspector who owns the Austerity Whiston; the 25 mph figure is about heritage use.
+- RS-002-031: Hunslet's own share of the total is not printed on the opened pages, so no count is given for it.
+- RS-002-031: Sold for industrial use as well; no new price found.
+- RS-002-031: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-031: searched, none found: cab interior, square front view, dimensioned drawing with a clear licence
+- RS-002-031 (pictures): Colors are all owner or preservation liveries. No open picture in wartime use was found.
+- RS-002-031 (pictures): Chimneys differ: Nos 22 and 68067 have a flared lip, NCB 66 has a plain tapered one.
+- RS-002-031 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-032: Kept because Grace's Guide says in words that the Leader was unsuccessful; the museum's record of the 1950 memo also says it recommended scrapping the class.
+- RS-002-032: Weight: 120 tons was the design figure; Wikipedia lists 150 tons. Both kept.
+- RS-002-032: Wikipedia gives two tractive efforts; both kept.
+- RS-002-032: Wikipedia puts the scrapping in or after November 1950 in one place and 1951 in another; the Bulleid Society's March 1951 was used.
+- RS-002-032: Wikipedia gives £178,865 5s 0d as the cost of the whole project. That is not the price of one engine, so price_new is blank.
+- RS-002-032: The Railway Magazine says more than one fireman collapsed in the heat, and Wikipedia says firemen complained of cramped conditions, but neither names a crew member, so crew_opinion is blank.
+- RS-002-032: It never entered regular service, so replaced_by and why_replaced are blank.
+- RS-002-032: sremg.org.uk was not tried because the guide lists it as refusing.
+- RS-002-032: Fetched quotes were limited to about 125 characters, so some quotes are fragments of longer sentences.
+- RS-002-032: searched, none found: cab interior, square side view, rear, color picture, dimensioned drawing with a clear licence, any picture with a clear open licence
+- RS-002-032 (pictures): The three Commons files claim UK government copyright expiry and a free licence at once; two come from an enthusiast website and one from a 1977 book. That is not a clear licence, so DO NOT USE.
+- RS-002-032 (pictures): Commons also has CC BY pictures of a scale model of this engine. A model is not evidence of the real engine, so they are not listed.
+- RS-002-032 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+- RS-002-033: WebFetch text answers only; quotes were asked for as literal short extracts. Dates for present-day facts are the page copy or fetch date.
+- RS-002-033: The 1902 Davies & Metcalfe engines are treated as the earlier form in this record; facts about them are labelled so.
+- RS-002-033: No. 9 (ex 1213) was booked by the railway in 1924 as a repair of the 1902 engine at £2589. The Vale of Rheidol Railway and Wikipedia call it a new engine; it is counted as new here.
+- RS-002-033: Designer: Wikipedia credits Collett; the society article says he was told to produce the solution, with William Stanier supervising.
+- RS-002-033: Wheel arrangement printed as 2-6-2 by the railway; T added because the sources call them tank engines.
+- RS-002-033: £2737 is an accounting value, not a sale price.
+- RS-002-033: The No. 9 return to oil in 2026 rests on the railway news page of 7 May 2026.
+- RS-002-033: searched, none found: square side view, rear, dimensioned drawing with a clear licence
+- RS-002-033 (pictures): Pictures show Nos 8 and 9 only; no open picture of one of the 1902 engines as built was found.
+- RS-002-033 (pictures): The page of picture 4 says No. 9 was built at Swindon in 1923; that was not checked here, so use the fact file for build history.
+- RS-002-034: No designer, overall length or price is given in the main source.
+- RS-002-034: The Neal order of 27 is described as a sewer scheme (Industrial Railway Record, 'believed') and as the Southern Arterial Road (Amerton Railway).
+- RS-002-034: No count of survivors is given: Wikipedia lists about nine Kerr Stuart ones worldwide plus two modern Hunslet-built copies.
+- RS-002-034: narrowgaugerailwaymuseum.org.uk not tried because batch 01 found it blocked.
+- RS-002-034: 5.5 cubic ft has no conv kind in the guide.
+- RS-002-034: Checker: the source says Kerr Stuart worked out 2,016 lb at 89% of boiler pressure; at 75% it gives 1,701 lb.
+- RS-002-034: searched, none found: square front view, rear, dimensioned outline drawing with a clear licence
+- RS-002-034 (pictures): The catalogue page is the best source for sizes, but its tag covers the UK only, so use the figures and not the picture.
+- RS-002-034 (pictures): The only plain OK picture is the cab view; whole-engine pictures are share-alike.
+- RS-002-034 (pictures): A very altered Wren on display in Thailand (No. 2387) was left out: its orange paint and patched parts would mislead a modeller.
+- RS-002-034 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
