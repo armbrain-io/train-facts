@@ -8,3 +8,9 @@
 - 01-008 date: report is headed "Sandy Point, Brazoria Co., June 25, '56".
 - no report from the time found: 01-009 (told in a company history printed 1 June 1859)
 - 01-011 date: item under Friday, February 10, 1860 says "yesterday" = 9 February 1860.
+- 01-012 date: announced under Friday, August 8, 1856; day of the settlement not given, so month only. PRINT DATE CHECK: weekly issue date taken from order of issues (see below).
+- 01-013: "Red River Railroad" is the paper's own wording; the company is called Houston and Texas Central in the January 1857 report.
+- 01-014 date: letter dated Huntsville, January 15, 1857 says the start was "some thirty-six to fifty hours since" on a winter morning; 13 January 1857 worked out from that, confidence medium.
+- no report from the time found: 01-015 (told by a friendly paper on 1 June 1859; the story of who spread the rumor is that paper's claim)
+- 01-016 date: undated in the report beyond being before 1 June 1859; "1859" is worked out from its place after the April 1859 opening and could be slightly early.
+- 01-017 date: month the third annual report was discussed in the paper; the report's own date was not seen.

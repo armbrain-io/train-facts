@@ -4,3 +4,5 @@
 - Gazzetta Ufficiale del Regno d'Italia is treated as a newspaper: it was a daily that printed Agenzia Stefani news telegrams. scan not viewed for every gazette record; quotes are machine-read text with its errors kept.
 - no report from the time found: 46-002
 - 46-002: Naples was then in the Kingdom of the Two Sicilies; country given as Italy (present-day).
+- Shared limits: WebFetch hourly limit used up at about 05:03 UTC and WebSearch returned HTTP 429 from about 05:03 UTC; research paused until the limits reset.
+- paperspast.natlib.govt.nz answered with a bot-protection page: skipped. Alternate Papers Past host names in search results were not used, since that would be a way round the block.
