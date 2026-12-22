@@ -1,0 +1,2 @@
+id,field,old value,new value,reason
+64-001,record,,partial,"offline check only, source not reopened: no report from the time found (reports file empty); one rail history site is the only source and every fact row has an empty quote, so the 19 April 1856 opening, the 21 April public start, the champagne lunch and the failed private companies are not shown by any quote; dates are consistent with each other (19 Apr 1856 a Saturday, 21 Apr a Monday, matching the 'PUBLIC MONDAY' headline idea, marked new); no duplicate."

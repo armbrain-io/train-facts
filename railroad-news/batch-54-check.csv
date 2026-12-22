@@ -1,34 +1,24 @@
 id,field,old value,new value,reason
 54-001,facts.people_named.exact_quote,A request of 20 July 1863 by 27 firms for a Shanghai-to-Suzhou line was similarly rejected.,A request of 20 July 1863 by 27 firms for a Shanghai-to-Suzhou line was similarly rejected by the governor of Jiangsu Li Hongzhang,old quote did not contain the name; full sentence from the page
-54-001,record,,fixed,"Wikipedia opened; date, 27 firms, Li Hongzhang, rejection all match; one quote completed; no report from the time found"
 54-002,facts.people_named.exact_quote,hammered in the first spike on 20 January 1876.,The British engineer Gabriel J. Morrison hammered in the first spike on 20 January 1876.,old quote did not contain the name
-54-002,record,,fixed,Wikipedia opened; first spike 20 Jan 1876 and stock arriving 18 Dec 1875 match; one quote completed; no report from the time found
 54-003,facts.people_named.exact_quote,"Within a week, the circuit intendant of Shanghai Feng Zhunguang had written a protest.","Within a week, the circuit intendant of Shanghai Feng Zhunguang had written a protest to the British consul Walter H. Medhurst.",old quote cut off before Medhurst
-54-003,record,,fixed,"Wikipedia opened; 14 Feb trials, protest, 20 March all match (year 1876 from context); one quote completed; no report from the time found"
 54-004,facts.event_date.exact_quote,"set the line's record, reaching 25 mph.","On June 12, the 0-6-0 Celestial Empire set the line's record, reaching 25 mph.","old quote did not contain the date; page gives no year in this sentence, 1876 from context"
-54-004,record,,fixed,"Wikipedia opened; 12 June, Celestial Empire, 25 mph match; one quote completed; no report from the time found"
 54-005,facts.people_named.exact_quote,,"Mr. Morrison, the engineer and traffic-manager, gave the word “Go,” [...] a contract was entered into with Mr. Dixon, of London, for the completion of the line",quote copied from the opened source page
 54-005,facts.first_reported.exact_quote,,"[From the North China Daily News, Shanghai.]",quote copied from the opened source page
 54-005,reports.54-R001.headline_as_printed,,Opening of the Woosung Railway to Kungwang.,heading printed above the reprinted article on the opened page (shown there in lower case)
-54-005,record,,fixed,"FRUS 1876 d45 and Wikipedia opened; 30 June, 164 guests, six carriages, 17 minutes, 3 July all match; article says 'Yesterday', so the paper was printed 1 July 1876 (print date left blank as the reprint shows none); missing quotes and headline added; both pictures opened, All Rights Reserved, DO NOT USE is right"
 54-006,facts.event_date.exact_quote,,"On the 1st instant trains were run, upon which Chinese were given free passages.",quote copied from the opened source page
 54-006,facts.place.exact_quote,,thousands of Chinese presenting themselves to take advantage of the opportunity offered for a free jaunt to Kungwan and back,quote copied from the opened source page
 54-006,facts.railroad.exact_quote,,The neighborhood of the Woosung Railway presented a remarkable scene all day on Saturday,quote copied from the opened source page
 54-006,facts.first_reported.exact_quote,,"[From the North China Daily News, Shanghai.]",quote copied from the opened source page
 54-006,reports.54-R002.exact_quote,,"The neighborhood of the Woosung Railway presented a remarkable scene all day on Saturday, thousands of Chinese presenting themselves to take advantage of the opportunity offered for a free jaunt to Kungwan and back.",report had no quote; copied from the second newspaper slip on the opened page
 54-006,notes.what_came_out_later,"The line is said to have carried 187,876 passengers in its first year.","The line is said to have carried 187,876 passengers in its year of service.","Wikipedia says 'In its year of service', not first year"
-54-006,record,,fixed,"FRUS 1876 d45 opened; free rides on 1 July (a Saturday) and thousands of Chinese match; quotes added, note wording fixed; rides ran Shanghai to Kungwan"
 54-007,facts.people_named.exact_quote,,"The train driver David Banks was charged with manslaughter, but tried in a Western tribunal and acquitted",quote copied from the opened source page
 54-007,facts.how_it_ended.exact_quote,,"The train driver David Banks was charged with manslaughter, but tried in a Western tribunal and acquitted",quote copied from the opened source page
-54-007,record,,fixed,"Wikipedia opened; 3 Aug death, garrison troops, Banks acquitted all match; two missing quotes added; no report from the time found"
 54-008,facts.event_date.exact_quote,The Articles of Purchasing the Wusong Railway.,"These lasted throughout October, but on the 24th, the Qing government signed with Wade ""The Articles of Purchasing the Wusong Railway""",old quote had no date
 54-008,facts.money.exact_quote,The Articles of Purchasing the Wusong Railway.,"which committed them to provide the railway's owners Tls. 285,000",old quote had no amount
 54-008,facts.people_named.exact_quote,,"Although Wade had originally only asked for Tls. 200,000, Shen initially offered to pay Tls. 300,000 within 24 hours",quote copied from the opened source page
-54-008,record,,fixed,"Wikipedia opened; 24 Oct, 285,000 taels, 200,000 and 300,000 all match; quotes fixed; page says talks were in Shanghai and Nanjing and does not say where it was signed; no report from the time found"
-54-009,record,,ok,Wikipedia opened; 1 Dec 1876 extension to Wusong and nine cars by February match; no report from the time found
 54-010,main.summary,"Chinese authorities took over the Woosung railway they had bought, and official Shen Baozhen had it taken apart. It had carried a reported 187,876 passengers in its first year.","Chinese authorities took over the Woosung railway they had bought, and official Shen Baozhen had it taken apart. It had carried a reported 187,876 passengers in its year of service.",Wikipedia says 'In its year of service'
 54-010,facts.money.exact_quote,,"which committed them to provide the railway's owners Tls. 285,000",quote copied from the opened source page
-54-010,record,,fixed,"Wikipedia opened; October 1877 takeover, dismantling, 187,876 passengers, 285,000 taels match; wording and one quote fixed; no report from the time found"
 54-011,main.place,Chengtingfu (Zhengding) to Peking,Cheng-tung-fu (railway terminus) to Pekin,page prints Cheng-tung-fu and Pekin; the modern name is not on the page
 54-011,facts.place.value,Chengtingfu (Zhengding) to Peking,Cheng-tung-fu (railway terminus) to Pekin,same as main
 54-011,facts.place.exact_quote,,"singular picture of the journey of the Chinese Court from Cheng-tung-fu, the railway terminus, to Pekin.",quote copied from the opened source page
@@ -41,7 +31,6 @@ id,field,old value,new value,reason
 54-011,reports.54-R003.exact_quote,,"Her dominant idea was that, happen what might, she would neither lose nor be parted from her luggage, and as it nearly filled four freight trains the difficulties may be conceived.",report had no quote; copied from the opened page
 54-011,notes.what_came_out_later,The Dowager Empress was soon receiving foreign ministers in Peking.,,not on the opened page
 54-011,notes.period_words,Dowager Empress; the Court,Empress-Regent; Empress-Dowager; the Chinese Court,words as printed
-54-011,record,,fixed,"Spectator 15 March 1902 p.2 opened; luggage filling four freight trains and Belgian Engineer-in-Chief match; place spelling, names and railway cut back to what is printed; the page gives no date for the journey, so event year 1902 rests only on the print date (left as is, flag)"
 54-012,facts.event_date.exact_quote,,"Express train which left Shanghai Saturday morning held up by bandits near Lincheng, Shantung, about 2 o’clock Sunday morning; 19 of 26 foreigners, including Powell of Weekly Review, held captive; Rothman, British subject, killed (telegram dated May 6, 1923; 6 May 1923 was a Sunday)",quote copied from the opened source page
 54-012,facts.place.exact_quote,,"Express train which left Shanghai Saturday morning held up by bandits near Lincheng, Shantung, about 2 o’clock Sunday morning; 19 of 26 foreigners, including Powell of Weekly Review, held captive; Rothman, British subject, killed",quote copied from the opened source page
 54-012,facts.railroad.exact_quote,,"derailed the ""Blue Express"" near the town of Lincheng (Xuecheng) on the Tianjin-Pukou Railway in Shandong Province",quote copied from the opened source page
@@ -50,4 +39,15 @@ id,field,old value,new value,reason
 54-012,facts.people_named.exact_quote,,"as well as a British subject, Joseph Rothman [...] followed Shandong warlord Sun Meiyao [...] the Shanghai Green Gang leader Du Yuesheng secured the release of the remaining hostages",quote copied from the opened source page
 54-012,facts.killed.exact_quote,,"Rothman, British subject, killed",quote copied from the opened source page
 54-012,facts.how_it_ended.exact_quote,,"Du Yuesheng secured the release of the remaining hostages on June 12, 1923 [...] Many of the bandits were accepted into the military [...] their chief, Sun Meiyao, was executed",quote copied from the opened source page
+54-001,record,,fixed,"Wikipedia opened; date, 27 firms, Li Hongzhang, rejection all match; one quote completed; no report from the time found"
+54-002,record,,fixed,Wikipedia opened; first spike 20 Jan 1876 and stock arriving 18 Dec 1875 match; one quote completed; no report from the time found
+54-003,record,,fixed,"Wikipedia opened; 14 Feb trials, protest, 20 March all match (year 1876 from context); one quote completed; no report from the time found"
+54-004,record,,fixed,"Wikipedia opened; 12 June, Celestial Empire, 25 mph match; one quote completed; no report from the time found"
+54-005,record,,fixed,"FRUS 1876 d45 and Wikipedia opened; 30 June, 164 guests, six carriages, 17 minutes, 3 July all match; article says 'Yesterday', so the paper was printed 1 July 1876 (print date left blank as the reprint shows none); missing quotes and headline added; both pictures opened, All Rights Reserved, DO NOT USE is right"
+54-006,record,,fixed,"FRUS 1876 d45 opened; free rides on 1 July (a Saturday) and thousands of Chinese match; quotes added, note wording fixed; rides ran Shanghai to Kungwan"
+54-007,record,,fixed,"Wikipedia opened; 3 Aug death, garrison troops, Banks acquitted all match; two missing quotes added; no report from the time found"
+54-008,record,,fixed,"Wikipedia opened; 24 Oct, 285,000 taels, 200,000 and 300,000 all match; quotes fixed; page says talks were in Shanghai and Nanjing and does not say where it was signed; no report from the time found"
+54-009,record,,ok,Wikipedia opened; 1 Dec 1876 extension to Wusong and nine cars by February match; no report from the time found
+54-010,record,,fixed,"Wikipedia opened; October 1877 takeover, dismantling, 187,876 passengers, 285,000 taels match; wording and one quote fixed; no report from the time found"
+54-011,record,,fixed,"Spectator 15 March 1902 p.2 opened; luggage filling four freight trains and Belgian Engineer-in-Chief match; place spelling, names and railway cut back to what is printed; the page gives no date for the journey, so event year 1902 rests only on the print date (left as is, flag)"
 54-012,record,,fixed,"FRUS 1923 d494 and Wikipedia opened; 6 May, 19 of 26 foreigners, Rothman, 300 hostages with 25 westerners, $85,000, 12 June, Mrs. Verea released 21 May all match; missing quotes added; no report from the time found"

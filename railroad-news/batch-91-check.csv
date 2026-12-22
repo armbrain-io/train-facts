@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+91-001,record,,partial,"offline check only, source not reopened: single later local-history article quoting papers of the day, no report row; quotes contain '21 septembre', 'dimanche 21' (21 Sept 1862 was a Sunday, checked) and two engines; 'last Sunday' fits a paper of Wednesday 24 Sept; no quote contains the three names, the 200 and 300 banquet figures or 8 September 1863; confidence is already low"
+91-002,record,,partial,"offline check only, source not reopened: single later local-history article, no report from the time found; no quote contains 13 September, Hisselin, 330 metres or 2002; 13 Sept is eight days before 21 Sept, so main, facts and summary agree with each other; confidence is already low"

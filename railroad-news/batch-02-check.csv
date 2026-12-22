@@ -1,14 +1,14 @@
 id,field,old value,new value,reason
-02-001,record,,ok,"Both pages opened; all fields match. Note: date rests on ""Wednesday last"" in a Liberty Gazette item of unknown print date, reprinted 5 Feb; 30 Jan is the latest Wednesday it can be, an earlier one is possible."
-02-002,record,,ok,"Page opened; name, place, road, injury, headline and ""yesterday"" (20 Mar) all match."
 02-003,reports.02-R004.headline_as_printed,Sad Accident -- Two Men Killed.,Sad Accident -- Two Men Killed,Page prints the headline with no full stop.
 02-003,reports.02-R004.exact_quote,,"Two soldiers employed on the water train {Galveston, Houston & Henderson RR}, which runs between here and Galveston, were killed this evening by falling under the cars.",Report row had no quote; copied from the opened page.
 02-003,facts.event_date.exact_quote,,"Dickinson's Bayou, Dec. 19, 1861, 4 P. M.",Fact row had no quote; copied from the opened page.
 02-003,facts.killed.exact_quote,,"Two soldiers employed on the water train {Galveston, Houston & Henderson RR}, which runs between here and Galveston, were killed this evening by falling under the cars.",Fact row had no quote; copied from the opened page.
 02-003,facts.people_named.exact_quote,,The operator there learns their names were Franklin and Anderson.,Fact row had no quote; copied from the opened page.
-02-003,record,,fixed,Page opened; facts match. Removed a full stop from the printed headline and added missing quotes.
 02-004,notes.what_was_known_that_day,"Houston had only ""severely injured, not expected to survive"" by wire.","Houston had only ""severely hurt and not expected to live"" by wire.","Words in quote marks were not the page's words; the Houston Telegraph says ""severely hurt and not expected to live""."
 02-004,facts.event_date.exact_quote,,"Quite a serious accident happened to the G. H. & H. {Galveston, Houston & Henderson} R. R. train this morning at 10 o'clock.","Fact row had no quote; dispatch is dated ""Galveston, Feb. 22""."
 02-004,facts.place.exact_quote,,the train had run off the track about 7 miles above the bridge,Fact row had no quote; copied from the opened page.
 02-004,facts.how_it_ended.exact_quote,,The track will probably be repaired by tomorrow.,Fact row had no quote; copied from the opened page.
+02-001,record,,ok,"Both pages opened; all fields match. Note: date rests on ""Wednesday last"" in a Liberty Gazette item of unknown print date, reprinted 5 Feb; 30 Jan is the latest Wednesday it can be, an earlier one is possible."
+02-002,record,,ok,"Page opened; name, place, road, injury, headline and ""yesterday"" (20 Mar) all match."
+02-003,record,,fixed,Page opened; facts match. Removed a full stop from the printed headline and added missing quotes.
 02-004,record,,fixed,Both pages opened; facts match (22 Feb 1865 was a Wednesday). Corrected a misquote in the writing notes and added missing quotes.
