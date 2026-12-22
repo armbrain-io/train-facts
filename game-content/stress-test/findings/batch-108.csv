@@ -1,0 +1,5 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+108-S01,108-001;108-009,dates,medium,what_came_out_later; headline_ideas,The fight is called five years long but the dates make it under four.,"""A five-year fight followed, up to the Supreme Court"" and ""Five Years' War Ends With a Checkbook""; 1878-07-16 to 1882-04-19 is 3 years 9 months.","Say ""nearly four years""."
+108-S02,108-003,quote support,low,summary,"The ""three days earlier"" for the council's ban has no quote.",The quote on Plateros and San Francisco streets has no date.,Quote the date (it should be 11 October 1878).
+108-S03,108-001;108-002;108-003;108-004;108-005;108-006;108-007;108-008,quote support,medium,how_it_ended,None of these eight endings has a quote.,exact_quote is empty for how_it_ended in every record but 108-009.,"Add the Spanish sentence for each, first for 108-004 (peace of 29 July 1879)."
+108-S04,108-005,dates,low,reports.print_date,The only newspaper report in the batch has no print date.,"108-R001, La Libertad, print_date blank; it is quoted through a later study.",Take the date from the study's footnote or mark it as quoted second-hand.

@@ -1,0 +1,525 @@
+[
+ {
+  "storyline_id": "SL-world-more-01",
+  "kind": "rivalry",
+  "title": "The War of the Mexico City Streets",
+  "premise": "Two street-railway companies fight over the same streets in Mexico City. The council promises one route twice, judges order rails lifted, a treaty lasts about a year, and the winner in court ends up bought by the loser. The player runs a tram company where paper rights matter as much as iron.",
+  "link_basis": "All nine records follow street-railway rights in Mexico City, 1878 to 1882: the Federal District company, its new rival, and applicants caught between them.",
+  "record_ids": [
+   "108-001",
+   "108-002",
+   "108-003",
+   "108-004",
+   "108-006",
+   "108-005",
+   "108-007",
+   "108-008",
+   "108-009"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "108-001": "62ea8751ad",
+   "108-002": "52454148cd",
+   "108-003": "9739e3a3d7",
+   "108-004": "55e6917eef",
+   "108-006": "c6cb8bb01f",
+   "108-005": "f29db52f05",
+   "108-007": "5b6c10cfa2",
+   "108-008": "0909aa75af",
+   "108-009": "4ff0018c5f"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "108-001",
+    "card_id": "EC-108-001",
+    "beat": "The council grants the old company streets already promised to a new rival. Ramón Guzmán's men have the track built and joined up practically by the next day. Game hook: you hold a doubtful permit. Lay rails overnight and dare a judge to lift them, or wait and risk losing the street."
+   },
+   {
+    "order": 2,
+    "record_id": "108-002",
+    "card_id": "EC-108-002",
+    "beat": "Engineer and councilman Eleuterio Méndez asks for one map of every line built or promised, and the council agrees. Game hook: pay your surveyors to help finish the map, or stay quiet about the gaps that suit you."
+   },
+   {
+    "order": 3,
+    "record_id": "108-003",
+    "card_id": "EC-108-003",
+    "beat": "Concepción A. de Escalante holds a federal grant for a line to Tacubaya but is refused the city streets she wants. Game hook: buy her rights, plead for a different street, or build outside the city line and make passengers walk the rest."
+   },
+   {
+    "order": 4,
+    "record_id": "108-004",
+    "card_id": "EC-108-004",
+    "beat": "The old company's disputed rails come up at last under a court order won by the new one. Game hook: you have won the street and a crew is standing by. Relay at once, or spend the money suing for damages."
+   },
+   {
+    "order": 5,
+    "record_id": "108-006",
+    "card_id": "EC-108-006",
+    "beat": "Pedro Vigil reads about the quarrel in the papers and withdraws his own application for several lines. Game hook: a cautious rival leaves the field. Take over his planned routes, or take the hint and slow down."
+   },
+   {
+    "order": 6,
+    "record_id": "108-005",
+    "card_id": "EC-108-005",
+    "beat": "Four days after a treaty divides the streets, the new company's cars run. Game hook: sign a treaty and give up your second-best route, or fight on for all of it while the cars stand idle."
+   },
+   {
+    "order": 7,
+    "record_id": "108-007",
+    "card_id": "EC-108-007",
+    "beat": "The new company's founders tell the city that Julia G. de Escalante has joined them and will run the business alone. Game hook: hire a manager who knows the fight from the inside, or one the council has never quarrelled with."
+   },
+   {
+    "order": 8,
+    "record_id": "108-008",
+    "card_id": "EC-108-008",
+    "beat": "The city rejects the old company's claim that no rival rail may cross its own near Buenavista station. Game hook: every crossing is a weapon. Keep yours open and earn goodwill, or block it and slow the other side's cars."
+   },
+   {
+    "order": 9,
+    "record_id": "108-009",
+    "card_id": "EC-108-009",
+    "beat": "The Supreme Court again decides for the new company, and the beaten side answers by buying up its rival's property. Game hook: you lost in court and still have cash. Make an offer, or rebuild your name line by line."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Ramón Guzmán",
+    "real": true,
+    "note": "Head of the old company, 108-001."
+   },
+   {
+    "name": "Julia G. de Escalante",
+    "real": true,
+    "note": "Director of the tramways company, 108-007; named as Julia Escalante in 108-008."
+   },
+   {
+    "name": "Eleuterio Méndez",
+    "real": true,
+    "note": "Engineer and councilman who asked for the map, 108-002."
+   },
+   {
+    "name": "Tomasa Rivas",
+    "real": false,
+    "note": "Invented for the game; not in any record. A mapmaker's assistant who inks each line in and scratches it out again."
+   }
+  ],
+  "ending_hooks": [
+   "One Network: you buy the rival and run every street under one name.",
+   "The Honest Map: your survey becomes law and no street is promised twice again.",
+   "Rails in the Yard: you win every case and have no money left to lay track."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-02",
+  "kind": "campaign",
+  "title": "La Porteña: From Flags to the Fever Train",
+  "premise": "The Buenos Aires Western Railway opens in 1857 after a derailment delays it. Fourteen years later the engine La Porteña and driver John Allan are called to a line nobody wanted, built in 30 days during the yellow fever. The player learns that a railway serves its city in bad times too.",
+  "link_basis": "All three records are about the early Buenos Aires Western Railway; La Porteña and driver John Allan appear in both the 1857 opening and the 1871 funeral line.",
+  "record_ids": [
+   "109-002",
+   "109-001",
+   "109-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "109-002": "396fb29711",
+   "109-001": "6de74cea12",
+   "109-003": "0000879a9e"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "109-002",
+    "card_id": "EC-109-002",
+    "beat": "A trial train coming back from San José de Flores leaves the rails without serious harm, and the opening slips to the end of the month. Game hook: tell the public about the mishap and delay, or repair the track quietly and give another reason."
+   },
+   {
+    "order": 2,
+    "record_id": "109-001",
+    "card_id": "EC-109-001",
+    "beat": "La Porteña and La Argentina leave Parque station under flags and flowers for La Floresta, with the governor aboard. Paying service starts the next day. Game hook: spend on the ceremony, or on a second set of brakes."
+   },
+   {
+    "order": 3,
+    "record_id": "109-003",
+    "card_id": "EC-109-003",
+    "beat": "Yellow fever fills the cemeteries. In 30 days the railway lays a line to new ground at Chacarita, and John Allan drives La Porteña on its first run. Three days later the fever kills him. Game hook: choose who works this line, how you protect them, and what you owe their families."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "John Allan",
+    "real": true,
+    "note": "Engine driver at the opening and on the 1871 funeral line, 109-001 and 109-003."
+   },
+   {
+    "name": "La Porteña",
+    "real": true,
+    "note": "The engine named in both 109-001 and 109-003."
+   },
+   {
+    "name": "Benito Sosa",
+    "real": false,
+    "note": "Invented for the game; not in any record. An engine cleaner who polishes La Porteña for both of its first runs."
+   }
+  ],
+  "ending_hooks": [
+   "The Engine Kept: La Porteña is preserved, and the city knows both of her stories.",
+   "The Doctor's Train: your fever-time timetable becomes a plan for the next emergency.",
+   "Back to La Floresta: the line grows, and nobody mentions Chacarita."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-03",
+  "kind": "campaign",
+  "title": "Tolosa: The Silent Workshops",
+  "premise": "In August 1896 all 740 men at the Western Railway's Tolosa shops walk out for an eight-hour day. The shops fall silent, tempers break, and after three months the strike ends with nothing won. The player must keep a railway running, a town calm and a promise possible.",
+  "link_basis": "All four records cover one strike at the Buenos Aires Western Railway workshops at Tolosa, August to November 1896.",
+  "record_ids": [
+   "109-004",
+   "109-005",
+   "109-006",
+   "109-007"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "109-004": "2e727c7ef4",
+   "109-005": "4a6d6b3ff4",
+   "109-006": "94131ea095",
+   "109-007": "61b3de9ffb"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "109-004",
+    "card_id": "EC-109-004",
+    "beat": "All 740 men walk out for eight hours' work at ten hours' pay and an end to piecework. The local paper says they can hold out for two months. Game hook: meet them on piecework alone, offer shorter hours at less pay, or wait."
+   },
+   {
+    "order": 2,
+    "record_id": "109-005",
+    "card_id": "EC-109-005",
+    "beat": "Six weeks on, the shops are silent. Drivers and firemen have already gone back with better terms. Game hook: engines are running but none can be repaired. Cut the timetable now, or run them until something breaks."
+   },
+   {
+    "order": 3,
+    "record_id": "109-006",
+    "card_id": "EC-109-006",
+    "beat": "Some men try to return, strikers block them, an elderly foreman is hurt and about thirty men are locked up. Game hook: close the gates and cool things down, or press on with the reopening under police guard."
+   },
+   {
+    "order": 4,
+    "record_id": "109-007",
+    "card_id": "EC-109-007",
+    "beat": "The strike ends with nothing gained. 450 men return, and the leaders find every railway closed to them. Game hook: join the other companies' agreement, or break it, hire skilled men back and face your fellow owners."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Buenos Aires Western Railway",
+    "real": true,
+    "note": "Owner of the Tolosa workshops in all four records."
+   },
+   {
+    "name": "Rosa Ferrante",
+    "real": false,
+    "note": "Invented for the game; not in any record. She runs the eating house across from the gates and keeps a slate of who owes what."
+   }
+  ],
+  "ending_hooks": [
+   "Eight Hours After All: you settle late, but you settle, and the best smiths stay.",
+   "The Quiet List: the shops hum again, short of the hands that knew them best.",
+   "A Town Moves On: repairs shift elsewhere and Tolosa empties street by street."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-04",
+  "kind": "campaign",
+  "title": "Perseverance Conquers All: Valparaíso to Santiago",
+  "premise": "Chile's port and capital set out to join hands in 1852 and take eleven years to do it. The route is changed, a tunnel holds everyone up and London bankers step in before two decorated trains meet at Llay-Llay. Then a night in 1875 tests what was built.",
+  "link_basis": "All seven records concern the railway between Santiago and Valparaíso, from first stone to the Limache bridge accident.",
+  "record_ids": [
+   "110-002",
+   "110-003",
+   "110-004",
+   "110-005",
+   "110-006",
+   "110-001",
+   "86-004"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "110-002": "321cc4da3b",
+   "110-003": "823dba098c",
+   "110-004": "cab391ce58",
+   "110-005": "5a464fbd54",
+   "110-006": "19aa37688f",
+   "110-001": "83278f0134",
+   "86-004": "fa1b7f500f"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "110-002",
+    "card_id": "EC-110-002",
+    "beat": "The first stone is laid at Valparaíso under a Latin motto meaning perseverance conquers all. Game hook: announce a bold finishing date to sell shares, or give no date and answer questions for years."
+   },
+   {
+    "order": 2,
+    "record_id": "110-003",
+    "card_id": "EC-110-003",
+    "beat": "The company abandons its half-built route by Concon, with 327,303 pesos already spent, and turns inland by Limache. Game hook: swallow the loss and move, or spend more to save what is already in the ground."
+   },
+   {
+    "order": 3,
+    "record_id": "110-004",
+    "card_id": "EC-110-004",
+    "beat": "A locomotive reaches Viña del Mar for the first time and a blessing ceremony marks the run. Game hook: open the short stretch to the public for early fares, or keep it clear for hauling material."
+   },
+   {
+    "order": 4,
+    "record_id": "110-005",
+    "card_id": "EC-110-005",
+    "beat": "Trains reach Quillota once the San Pedro tunnel, the hardest of the works, stops holding them back. Game hook: next time, start the tunnel first, or build a temporary way over the hill."
+   },
+   {
+    "order": 5,
+    "record_id": "110-006",
+    "card_id": "EC-110-006",
+    "beat": "Chile takes a loan from Baring Brothers of London to pay for the line. Game hook: borrow it all and build fast, or borrow less and let the frontier of track creep forward."
+   },
+   {
+    "order": 6,
+    "record_id": "110-001",
+    "card_id": "EC-110-001",
+    "beat": "Decorated trains from both ends meet at Llay-Llay. Builder Henry Meiggs thanks his workers and rejects the claim that Chilean labourers are lazy. Game hook: divide the banquet money between guests of honour and the gangs who built the line."
+   },
+   {
+    "order": 7,
+    "record_id": "86-004",
+    "card_id": "EC-86-004",
+    "beat": "A bridge over the Limache stream gives way under a night train. Nine die, and a French passenger is credited with rescuing six people. No cause is settled. Game hook: inspect every bridge and halt traffic, or slow all trains and inspect by turns."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Henry Meiggs",
+    "real": true,
+    "note": "Builder at the opening, 110-001."
+   },
+   {
+    "name": "Baring Brothers",
+    "real": true,
+    "note": "London lender in 110-006."
+   },
+   {
+    "name": "Clemente Araya",
+    "real": false,
+    "note": "Invented for the game; not in any record. A mule driver who carried stone for the first works and later rides as a passenger."
+   }
+  ],
+  "ending_hooks": [
+   "The Motto Holds: the line runs safely and its slogan is carved over the station door.",
+   "The Other Route: you reopen the Concon works as a second line to the port.",
+   "London's Railway: trains run, but every timetable change needs a banker's letter."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-05",
+  "kind": "campaign",
+  "title": "The Golden Spike at Chimbacalle",
+  "premise": "The Guayaquil and Quito Railway climbs to the capital in June 1908 with a golden spike, cannon and a presidential telegram. Rain wrecks part of it in 1925, and in 2011 a descendant walks the whole route with old photographs. The player builds a mountain line and then has to keep it.",
+  "link_basis": "All five records name the Guayaquil and Quito Railway, from its 1908 finish to a 2011 walk along the track.",
+  "record_ids": [
+   "86-005",
+   "86-014",
+   "126-001",
+   "126-002",
+   "86-016"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "86-005": "651f6d5162",
+   "86-014": "4024d76903",
+   "126-001": "9aec116b48",
+   "126-002": "578dbef742",
+   "86-016": "5e97b22382"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "86-005",
+    "card_id": "EC-86-005",
+    "beat": "América Alfaro, the president's daughter, sets the last golden spike at Chimbacalle. Game hook: the track is joined but the first official train is still days away. Rest your crews, or use the time to ballast the worst curves."
+   },
+   {
+    "order": 2,
+    "record_id": "86-014",
+    "card_id": "EC-86-014",
+    "beat": "Cannon on three hills signal the train and about 30,000 people watch it pass under an arch of flowers. Game hook: the station is outside the centre. Build trams to meet the crowds, or leave them to the carriage drivers."
+   },
+   {
+    "order": 3,
+    "record_id": "126-001",
+    "card_id": "EC-126-001",
+    "beat": "President Theodore Roosevelt telegraphs his congratulations to President Alfaro. A later history gives another date for the station opening. Game hook: your own records disagree about opening day. Pick one for the plaque, or print both."
+   },
+   {
+    "order": 4,
+    "record_id": "126-002",
+    "card_id": "EC-126-002",
+    "beat": "A hard rainy season destroys part of the line and the government takes on the rebuilding. Game hook: accept state money and lose control of the company, or patch the track with what you have."
+   },
+   {
+    "order": 5,
+    "record_id": "86-016",
+    "card_id": "EC-86-016",
+    "beat": "A photographer walks 466 kilometres of the railway his ancestor's company built, retaking 100 old views from the same spots. Game hook: help him find his way and learn which stations still stand, then choose one to restore."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Eloy Alfaro",
+    "real": true,
+    "note": "President of Ecuador, named in the 1908 records."
+   },
+   {
+    "name": "América Alfaro",
+    "real": true,
+    "note": "The president's daughter who set the spike, 86-005."
+   },
+   {
+    "name": "Archer Harman",
+    "real": true,
+    "note": "Named with the railway in 86-005 and 86-014."
+   },
+   {
+    "name": "Inés Quishpe",
+    "real": false,
+    "note": "Invented for the game; not in any record. A station photographer's apprentice; her granddaughter meets the walker."
+   }
+  ],
+  "ending_hooks": [
+   "Same Spot, New Photo: the restored line is photographed from every old viewpoint.",
+   "The State Takes the Throttle: trains return under a new crest.",
+   "A Walking Trail: the rails fade, but the route is still followed on foot."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-06",
+  "kind": "campaign",
+  "title": "Asunción: Balls, Trains and a House on Wheels",
+  "premise": "Paraguay's railway opens step by step in 1861, with trains to the port, to Trinidad and, on Christmas Day, to Luque. Its station hosts a ball. Nearly a century and a half later the tourist steam train stops and someone is living in a carriage. The player decides what a national railway is for.",
+  "link_basis": "All five records concern the railway from the Asunción station, from its first runs in 1861 to the end of the Lake Train in 2009.",
+  "record_ids": [
+   "125-002",
+   "86-012",
+   "125-003",
+   "125-004",
+   "86-013"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "125-002": "1ae7f7ff59",
+   "86-012": "f060536f90",
+   "125-003": "85384ffafc",
+   "125-004": "e19556e0a5",
+   "86-013": "2fa53e3040"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "125-002",
+    "card_id": "EC-125-002",
+    "beat": "The first trip runs from the station down to the port. The source does not say who rode or what the train carried. Game hook: fill in the blank yourself. Load cargo and earn, or load neighbours and win friends."
+   },
+   {
+    "order": 2,
+    "record_id": "86-012",
+    "card_id": "EC-86-012",
+    "beat": "Passengers can now ride from the central station to Trinidad, with crews already pushing on toward Luque. Game hook: run more trains on the open stretch, or lend the engine to the builders."
+   },
+   {
+    "order": 3,
+    "record_id": "125-003",
+    "card_id": "EC-125-003",
+    "beat": "The line reaches Luque on Christmas Day with games, dances and a masquerade. Trains run from five in the morning and still cannot carry everyone. Game hook: add open wagons for the crowd, or sell places in advance."
+   },
+   {
+    "order": 4,
+    "record_id": "125-004",
+    "card_id": "EC-125-004",
+    "beat": "Officers hold a ball for the President's birthday in the station's main hall. Game hook: hire out the hall for income and move the night train, or keep the platforms clear and refuse a powerful guest."
+   },
+   {
+    "order": 5,
+    "record_id": "86-013",
+    "card_id": "EC-86-013",
+    "beat": "The Lake Train, a steam ride for tourists, stops. Two years later a reporter finds stolen rails and people living in old carriages. Game hook: rescue the engine, the station or the homes. You have money for one this year."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Ña Eulalia",
+    "real": false,
+    "note": "Invented for the game; not in any record. A seller of chipa bread whose family keeps the same platform corner in every chapter."
+   }
+  ],
+  "ending_hooks": [
+   "The Lake Train Returns: steam runs on Sundays and pays for itself.",
+   "The Carriage House: the old coaches become proper homes and a small museum.",
+   "Only the Station: the tracks go, and the hall still hosts a ball each year."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ }
+]

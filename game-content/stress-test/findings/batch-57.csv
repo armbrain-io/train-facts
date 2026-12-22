@@ -1,0 +1,6 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+57-S01,57-002,quote support,medium,how_it_ended,"A provisional conclusion has been hardened into a finding, and the Hokkaido test track is not in the quote.","Value: ""reached a finding in February 1972""; quote: 一応の結論を得た, translated beside it as ""A provisional conclusion was reached"".","Say ""reached a provisional conclusion"" and add the test track sentence."
+57-S02,57-002,sums,low,killed,"The memorial has one name fewer than the death toll, and the record does not say so.","killed 161; ""names on the memorial"" 160.","Mention the difference in the notes so nobody ""corrects"" either number."
+57-S03,57-003,content,medium,headline_ideas,A headline gives a journey time that no fact in the batch supports.,"""Four Hours to Osaka (new)""; facts give only 60 runs a day, 210 km/h and 553 km.",Source the journey time or drop the headline.
+57-S04,57-001,quote support,low,how_it_ended,The memorial statue a year later is not in the quote.,The quote covers only the rebuilding of the cars.,Add the sentence on the statue.
+57-S05,57-004,dates,low,reports.print_date,"The report has only a month, though its own text puts the closure in the past.","print_date 2016-03; quote ""last March 25, the station was closed"".",Fill in the day from the article.
