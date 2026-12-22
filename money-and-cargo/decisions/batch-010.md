@@ -15,7 +15,7 @@
 - The fare table calls its fares approximate. Berth and seat charges come on top of the ticket and are marked as space charges, not trip fares.
 - The mark in front of "Los Angeles" on the fare table points to a note on intermediate class fares, and "(F49.90)" is that kind of fare. The mark cannot be typed, so the row quote starts at the name. "E" beside the Denver berth points to a summer round-trip offer; that berth is not used.
 - The three per-mile fares and all six freight rates are averages (income divided by work done), not posted prices.
-- Chronicle company rows: "From Jan. 1" in the December table is taken as the calendar year. Running costs are not printed there, so the field is empty. "Net after rents" is used for the result. The long dash the paper prints for a loss is typed as a minus sign.
+- Chronicle company rows: "From Jan. 1" in the December table is taken as the calendar year. Running costs are not printed there, so the field is empty. "Net after rents" is used for the result. The paper prints a long dash for a loss; the quotes keep it and the values use a minus sign.
 - Pullman: the result is the table's "Operating income", as in batch 009. The 1932 and 1933 deficits are in italics and hard to read, so those years are not used.
 - Railway Express 1932: the final result is a deficit of 5 thousand, printed with a footnote mark and no minus sign. It is in the summary and the field is empty.
 - Rails, ties and equipment upkeep are yearly totals in thousands of dollars, not unit prices.
@@ -31,9 +31,9 @@
 - Pullman 1937: income minus costs gives 7,546 and the table prints 7,547. Not used in a row.
 - Class I accounts here are not the same as the "all roads" figures in table No. 471, which include smaller roads.
 
-## Not zoomed
+## Second check
 
-Taxes by state 1932, wages by job group, 1932 wheat, 1932 automobiles and 1932 rails were read from the full-page picture. The wheat figure is confirmed by the farm-products sum, the wage rows by monthly pay divided out, and the tax rows by total tax divided by miles against 1930. The 1932 automobiles (2,317) and rails (419) figures have no such check and should be looked at first.
+All 74 records were compared with the scans again. The 1932 automobiles (2,317) and rails (419) figures are right: the 32 lines of manufactures for 1932 add up exactly to the printed 143,682. Taxes, wages by job group and 1932 wheat were zoomed and match. Changes are in batch-010-check.csv.
 
 ## Skipped and missing
 
@@ -43,3 +43,5 @@ Taxes by state 1932, wages by job group, 1932 wheat, 1932 automobiles and 1932 r
 - No source read here names the cause of any change.
 
 `tools/build.py` must not be rerun for this batch from the old data file once it has been checked.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.

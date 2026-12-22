@@ -40,7 +40,8 @@ for r, spans in [
         add(r, a, b)
 assert len(P) == 60, len(P)
 # run order: pilot first, then a spread of countries with published statistics
-order = [1,19,39,46,44,28,51,15,42,30,7,54]
+# done first, then countries with no batch yet (decided Dec 22 so every required country is covered early)
+order = [1,19,39,46,44,28,51,15,42,30,7,54,2,3,4,5,6,8,9,10,25,33,35,36,38,52,49,16,41,43,56,57,58,59,60,55,14,20,31,27,50,40]
 order += [n for n in range(1,61) if n not in order]
 rank = {n: i+1 for i, n in enumerate(order)}
 here = os.path.dirname(os.path.abspath(__file__))

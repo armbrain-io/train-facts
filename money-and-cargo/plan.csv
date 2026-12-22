@@ -9,53 +9,53 @@ batch,country_or_region,from_year,to_year,scope,run_order
 008,United States,1910,1919,outside Texas,18
 009,United States,1920,1929,outside Texas,19
 010,United States,1930,1939,outside Texas,20
-011,United States,1940,1949,outside Texas,21
-012,United States,1950,1969,outside Texas,22
-013,United States,1970,2026,outside Texas,23
-014,American Civil War: Union states,1861,1865,outside Texas,24
+011,United States,1940,1949,outside Texas,43
+012,United States,1950,1969,outside Texas,44
+013,United States,1970,2026,outside Texas,45
+014,American Civil War: Union states,1861,1865,outside Texas,37
 015,American Civil War: Confederate states,1861,1865,includes Texas in these years,8
-016,Texas,1836,1889,except 1861-1865,25
-017,Texas,1890,1919,,26
-018,Texas,1920,2026,,27
+016,Texas,1836,1889,except 1861-1865,28
+017,Texas,1890,1919,,46
+018,Texas,1920,2026,,47
 019,Britain,1830,1849,,2
-020,Britain,1850,1869,,28
-021,Britain,1870,1889,,29
-022,Britain,1890,1913,,30
-023,Britain,1914,1947,,31
-024,Britain,1948,2026,,32
-025,Ireland,1834,1899,,33
-026,Ireland,1900,2026,,34
-027,France,1830,1869,,35
+020,Britain,1850,1869,,38
+021,Britain,1870,1889,,48
+022,Britain,1890,1913,,49
+023,Britain,1914,1947,,50
+024,Britain,1948,2026,,51
+025,Ireland,1834,1899,,21
+026,Ireland,1900,2026,,52
+027,France,1830,1869,,40
 028,France,1870,1913,,6
-029,France,1914,2026,,36
+029,France,1914,2026,,53
 030,Germany,1835,1870,,10
-031,Germany,1871,1913,,37
-032,Germany,1914,2026,,38
-033,Italy,1839,1905,,39
-034,Italy,1906,2026,,40
-035,Spain,1848,2026,,41
-036,Austria (Austria-Hungary to 1918),1837,1918,,42
-037,Austria (Austria-Hungary to 1918),1919,2026,,43
-038,Netherlands,1839,2026,,44
+031,Germany,1871,1913,,39
+032,Germany,1914,2026,,54
+033,Italy,1839,1905,,22
+034,Italy,1906,2026,,55
+035,Spain,1848,2026,,23
+036,Austria (Austria-Hungary to 1918),1837,1918,,24
+037,Austria (Austria-Hungary to 1918),1919,2026,,56
+038,Netherlands,1839,2026,,25
 039,Japan,1872,1919,,3
-040,Japan,1920,2026,,45
-041,China,1876,1936,,46
+040,Japan,1920,2026,,42
+041,China,1876,1936,,29
 042,China,1937,2026,,9
-043,India,1853,1899,,47
+043,India,1853,1899,,30
 044,India,1900,1947,,5
-045,India,1948,2026,,48
+045,India,1948,2026,,57
 046,Australia,1854,1899,,4
-047,Australia,1900,1949,,49
-048,Australia,1950,2026,,50
-049,New Zealand,1863,2026,,51
-050,Canada,1836,1899,,52
+047,Australia,1900,1949,,58
+048,Australia,1950,2026,,59
+049,New Zealand,1863,2026,,27
+050,Canada,1836,1899,,41
 051,Canada,1900,2026,,7
-052,Mexico,1850,1910,,53
-053,Mexico,1911,2026,,54
+052,Mexico,1850,1910,,26
+053,Mexico,1911,2026,,60
 054,Russia and Soviet Union,1837,2026,,12
-055,"Belgium, Switzerland and the Nordic countries",1835,2026,,55
-056,Argentina,1857,2026,,56
-057,Brazil and the rest of Latin America (not Mexico or Argentina),1837,2026,,57
-058,South Africa,1860,2026,,58
-059,Africa outside South Africa,1854,2026,,59
-060,"Rest of Asia (Ceylon, Southeast and West Asia, Korea)",1856,2026,,60
+055,"Belgium, Switzerland and the Nordic countries",1835,2026,,36
+056,Argentina,1857,2026,,31
+057,Brazil and the rest of Latin America (not Mexico or Argentina),1837,2026,,32
+058,South Africa,1860,2026,,33
+059,Africa outside South Africa,1854,2026,,34
+060,"Rest of Asia (Ceylon, Southeast and West Asia, Korea)",1856,2026,,35
