@@ -44,6 +44,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, c. 1893, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Old_Infiernillo_Viaduct._On_the_Callao%E2%80%93Lima%E2%80%93Oroya_railroad,_in_the_Peruvian_Andes,_one_of_most_difficult_pieces_of_railway_engineering_ever_completed.jpg>
   - Saved as: files/122-001-P1 (stories 122-001)
+- **Trinidad Government Railway Locomotive 21.jpg**
+  - License: CC0
+  - Rights holder: None (CC0)
+  - Credit line: Internet Archive Book Images, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trinidad_Government_Railway_Locomotive_21.jpg>
+  - Saved as: files/128-013-P1 (stories 128-013)
 - **Railway Station, Cairo. (NBY 419845).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -62,6 +68,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Serehen, 1905, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_traversant_le_Pont_des_Cascades_%C3%A0_Tlemcen,_1905.jpg>
   - Saved as: files/131-008-P2 (stories 131-008, 131-012)
+- **Freetown Railway Museum.jpg**
+  - License: Public domain
+  - Rights holder: Davidbstanley (released to the public domain)
+  - Credit line: Davidbstanley, Wikivoyage, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Freetown_Railway_Museum.jpg>
+  - Saved as: files/132-015-P1 (stories 132-015)
 - **Dakar-Gare.JPG**
   - License: Public domain
   - Rights holder: Ji-Elle (released to the public domain)
@@ -127,7 +139,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: S. E. Brown, The Lowell Directory, 1852, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Boston_and_Lowell_Railroad_terminal_in_Boston,_1852.jpg>
-  - Saved as: files/15-003-P2 (stories 15-003, 15-004, 15-005)
+  - Saved as: files/15-003-P2 (stories 15-003, 15-004, 15-005, 163-003)
 - **Locomotive Race on the Lowell Railroad, 1851.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -194,12 +206,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: C. Bunnell, Frank Leslie's Illustrated Newspaper, 8 February 1890, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nellie_Bly_Reception_1890.jpg>
   - Saved as: files/16-008-P1 (stories 16-008)
+- **Appalling calamity at Johnstown, Pa., on Friday, Sept. 14th, caused by the falling of a railroad bridge crowded with the citizens of the town, during the visit of President Johnson and suite LCCN98510867.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: C. E. H. Bonwill, Frank Leslie's Illustrated Newspaper, 6 October 1866, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Appalling_calamity_at_Johnstown,_Pa.,_on_Friday,_Sept._14th,_caused_by_the_falling_of_a_railroad_bridge_crowded_with_the_citizens_of_the_town,_during_the_visit_of_President_Johnson_and_suite_LCCN98510867.jpg>
+  - Saved as: files/163-001-P1 (stories 163-001)
 - **Oscar Wilde by Sarony 1882 01.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Napoleon Sarony, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Sarony_1882_01.jpg>
   - Saved as: files/163-004-P1 (stories 163-004)
+- **JohnBull1833.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Supplement to Scientific American, 1 May 1897, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JohnBull1833.jpg>
+  - Saved as: files/163-005-P1 (stories 163-005)
+- **Grace-bedell.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, 1870s, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Grace-bedell.jpg>
+  - Saved as: files/163-006-P1 (stories 163-006)
 - **Engraving of Jane M. Pierce, by John Chester Buttre.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
