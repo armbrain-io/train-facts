@@ -14,41 +14,22 @@ record_ids,problem,detail,found_by
 01-005;02-001,company spelled differently,Texas and New Orleans / Texas & New Orleans Railroad.,tagging pass
 01-031;01-040;03-010,company name clash,Southern Pacific (Texas) of the 1850s and the Southern Pacific Railroad of 1881 share a name; tagged as two companies.,tagging pass
 03-014,contradiction,"Dated 1883-01-12, but what_came_out_later says one source gives 1883-02-05 as the opening date of the through line.",tagging pass
-04-003,contradiction,Killed field says 2; summary says another source counts at least three.,tagging pass
-05-001,contradiction,"Killed field says 26; summary adds about 10 more missing and presumed dead, and a woman killed in a house.",tagging pass
 10-005,contradiction,"First report: 6 dead, coal car as barrier. Next day's report: 9 dead, cannon on a pole car.",tagging pass
-10-007,contradiction,First report of a three-train smash was corrected the next day to a slight accident.,tagging pass
 10-015,contradiction,"Wheeling paper: about $4,000 left in an unopened safe. Richmond paper: about $100,000 in greenbacks taken.",tagging pass
 11-001,contradiction,"Newspaper: 35 dead, 40 to 50 wounded. Hospital agent: 30 dead, 32 wounded.",tagging pass
-11-002,contradiction,First dispatches range from 25 to 50 dead; no settled count.,tagging pass
-12-002,contradiction,"Source gives both August 7 and August 8, 1863; event_date has only the month.",tagging pass
-14-001,contradiction,Early account: 16 soldiers and nearly 50 prisoners dead. Later account: 17 guards and 48 prisoners.,tagging pass
-04-001;04-003;05-002;06-003,spelling,"Same railroad written as Missouri, Kansas and Texas Railway (Katy); Missouri, Kansas & Texas (Katy); Missouri, Kansas & Texas Railway (the Katy).",tagging pass
-03-013;03-014;03-018;05-001,spelling,"Same railroad written as Galveston, Harrisburg and San Antonio Railway and Galveston, Harrisburg & San Antonio.",tagging pass
-10-007;10-008;10-010,spelling,"Same place written as Coalfield Station, Virginia and Coalfield, Virginia.",tagging pass
-10-014;10-016,spelling,Same man written as John S. Mosby and Mosby.,tagging pass
-03-012;03-013;03-014;03-015;03-016;03-017;03-018;04-001;04-002;04-003;04-004;04-005;04-006;04-007;04-008;04-009;04-010;04-011;04-012;05-001;05-002;05-003;06-001;06-002;06-003;06-004;06-005,spelling,Country field for Texas records varies: United States; United States (Texas); Texas.,tagging pass
 14-006,company spelled differently,"Railroad field says Philadelphia, Wilmington and Baltimore Railroad; the archive's title says Philadelphia, Wilmington, and Delaware",tagging pass
 15-007,contradiction inside record,"Injured given as twenty-two, but the same source also speaks of ""two score""",tagging pass
 15-009,contradiction inside record,"Dead given as 44, 46 and nearly 40 in different sources; engineer's first name given as Edward or Samuel",tagging pass
-15-010,contradiction inside record,One account names ten dead and seventeen wounded; a later list gives thirteen dead and fifty hurt,tagging pass
 23-004,contradiction inside record,"Newspaper list has 29 dead and 22 hurt; later accounts give more than thirty dead and well over a hundred hurt. Injured field uses 22, killed field uses more than 30",tagging pass
-23-013,date in doubt,"Archive page prints the year as 1864, but the picture ran in Harper's Weekly in December 1867; record uses 1867",tagging pass
-27-002,contradiction inside record,Sources give 14 or 15 dead,tagging pass
 31-009,contradiction inside record,Halford said he carried Lockley in himself; the Lancet said he never left his seat,tagging pass
-58-001; 58-003; 58-005; 58-006,spelling,"Same place spelled Tannah (58-001, 58-003) and Thana (58-005, 58-006); tagged as Thana.",tagging pass
-58-001; 58-003,spelling,Same place spelled Callian (58-001) and Kalyan (58-003); tagged as Kalyan.,tagging pass
 54-002; 54-005,spelling,Same person given as Gabriel J. Morrison and as Mr. Morrison; tagged as Gabriel J. Morrison.,tagging pass
 54-012,contradiction,"The killed field is blank, but the summary says passenger Joseph Rothman was killed and reports Chinese passengers killed too.",tagging pass
 54-008,contradiction,"The summary has the sellers first asking 200,000 taels and the buyer's side offering 300,000, with a final price of 285,000; the two figures may be swapped. Check the source.",tagging pass
 58-010; 58-011,contradiction,Country is given by modern borders for Karachi and Kotri (Pakistan) but as India for Lahore; use one rule.,tagging pass
-48-003,field error,"The railroad field holds a train (Andalusia-Madrid mail train), not a railroad company; no company tagged.",tagging pass
 61-002,spelling variant,"people_named gives John Clarke and Jane Clarke; the summary writes Clark(e), so the spelling is uncertain",tagging pass
-61-032,contradictory date,The record says one source gives 18 July 1978 and another 28 July 1978; only the month is used,tagging pass
 61-023,contradictory count,"Injured is 114 in one source and more than 400 in another, as the record notes",tagging pass
 61-024,contradictory count,"86 injured in one source; another records 29 serious injuries, as the record notes",tagging pass
 62-007,contradictory count,"27 dead in one source and 26 in another, as the record notes",tagging pass
-62-008,contradictory count,"14 dead in one source and 13 in another, as the record notes",tagging pass
 113-001,contradiction within record,Chinese text says people were hurt; the English translation on the source page says nobody was harmed,tagging pass
 153-001,contradiction within record,"what_came_out_later speaks of four, not five, deaths from an explosion, but the record never mentions an explosion; killed says 2",tagging pass
 158-002;159-001,"same name, different companies",Great Northern is a British company in 158-002 and a United States one in 159-001; tagged with the country in brackets,tagging pass
@@ -64,19 +45,91 @@ record_ids,problem,detail,found_by
 179-002,spelling,Guilkhera is also spelled Guilkhers in one paper,tagging pass
 74-016;74-017;74-018,naming clash,Malayan Railway and Keretapi Tanah Melayu may be the same company; checker to confirm,tagging pass
 77-006,date or status,Event is dated 2023-08-18 as an opening but the summary only says the line was due to open; confirm it opened that day,tagging pass
+102-019,contradiction,Injured field is blank but the summary says two women were thrown out and hurt.,tagging pass
+102-008,contradiction,"Killed says ""at least 1"" but the summary has eleven men buried and nine brought out alive, which leaves two.",tagging pass
+10-014,contradiction,"Haul is $200,000 in the headline and money field but $168,000 in the report printed by the same paper; place is ""Duffields"" in one field and ""Duffield"" in the summary.",tagging pass
+04-003,contradiction,"Killed says 2, but the summary says another source counts at least three.",tagging pass
+04-003; 06-003,spelling,"Same railroad written ""Missouri, Kansas and Texas Railway"" and ""Missouri, Kansas & Texas Railway"".",tagging pass
+04-012; 102-003,spelling,"""Santa Fe"" and ""Atchison, Topeka and Santa Fe"" may be the same railroad; left as separate names because 04-012 does not say.",tagging pass
+10-007; 10-008,spelling,"Same place written ""Coalfield Station"" and ""Coalfield"".",tagging pass
+107-014;107-015;107-009,place spelling,"Tui (107-014, 107-015) and Tuy (107-009) are the same town; tidied to Tui.",tagging pass
+107-003;107-012;107-013;107-005,place spelling,Orense (in the railway and line name) and Ourense (in place and summary text) are both used for the same city.,tagging pass
+107-009;107-010,person spelling,"Possible same person: José R. Ballesteros (engineer, March 1878) and Mr. Ballester (head of the railway company, August 1878). Not certain; kept separate.",tagging pass
+112-001;112-002,company spelling,El Paso y Northwestern and El Paso & Northwestern (both 'as printed'); tidied to El Paso & Northwestern.,tagging pass
+120-005;120-006;120-008,company spelling,"Mukden-Peking Railway, Peking-Mukden (Beining) Railway and Mukden-Shanhaiguan (Fengshan) line appear to be the same railway or parts of it; first two are the same name reversed. Kept as in each record.",tagging pass
+125-005;125-007;125-008;125-009;125-010,company spelling,"Ferrocarril Central (125-005), Central Uruguay Railway and Uruguay Central (125-009) may be one company; Ferrocarril Central kept separate.",tagging pass
+125-005,contradiction,Start of railway building in Uruguay is given as 1867-04-25 by one account and 1868 by a 1936 magazine.,tagging pass
+126-001,contradiction,"Telegram congratulating on the finished railway is dated 25 June 1908, but a later history dates the Chimbacalle station opening to 25 July 1908; one month may be wrong.",tagging pass
+111-001,contradiction,"Death counts differ within the record: 298 (killed field, rescuers), more than 300 (papers), 385 (modern recount).",tagging pass
+12-002,date unclear,"Source gives both August 7 and August 8, 1863 for the explosion.",tagging pass
+120-004,date unclear,Record dated 1924-11-27 says the Yilan line was opening; a later article in the same paper dates the extension to December 1924.,tagging pass
+131-001,contradiction,Opening given as 1 May 1877 in one paper and 2 May in another,tagging pass
+131-001;131-014,spelling,Sainte-Barbe-du-Tlélat and Le Tlélat may be the same place; checker to confirm,tagging pass
+139-002;139-003,contradiction,139-002 has the line open to Polgahawela in 1866; 139-003 says the railway was opened on 1 August 1867 (may be different sections),tagging pass
+139-001;139-002;139-003;139-004;139-005,naming clash,"Ceylon Railway, Ceylon railway service and Ceylon Government Railway may be the same railway; checker to confirm",tagging pass
+136-002,contradiction,"Summary says the railway party lost one man, a porter; the later note says the memoir names no one lost and gives no total",tagging pass
+136-006;136-007;136-008;136-009;136-010;136-011,naming clash,Kowie Railway is used for both the Grahamstown and Port Alfred Railway Company Ltd and its 1895 successor Kowie Railway Company Ltd,tagging pass
+136-006;136-007;136-011;136-012,spelling,Blaauwkrantz was respelled Bloukrans in 1953,tagging pass
+136-011,contradiction,Death toll given as 28 but one or two more may have died later,tagging pass
+14-001,contradiction,"Papers gave different tolls: sixteen soldiers and nearly fifty prisoners, or seventeen guards and forty-eight prisoners",tagging pass
+144-003;144-005,likely duplicate,Both tell of the 1898 extension from Samarkand to Tashkent and Andijan,tagging pass
+144-002,spelling,Michael Nicolaivitch Annenkoff is also written Michael Annenkoff,tagging pass
+145-005,contradiction,Collision year given as 1840 in one source and 1841 in another; unsettled,tagging pass
+15-010,contradiction,One account lists eleven dead and seventeen wounded; a later list gives thirteen dead and fifty hurt,tagging pass
+150-001,contradiction,Official count is 21 dead but another 43 missing were presumed dead,tagging pass
+151-003,contradiction,First counts of the dead run from four to seven; the killed field says 5,tagging pass
+153-017,contradiction inside record,War Secretary said five were shot dead over the rail strike; the War Office count in November was two in Wales plus two at Liverpool in a separate dispute. Killed field uses 5.,tagging pass
+165-009,person spelled differently,"Roderick Maclean, printed McLean; tagged as Roderick Maclean.",tagging pass
+167-002,contradiction inside record,"Killed field is blank, but the summary says the bomb killed a general and that Chang Tso-lin is believed to have died that day.",tagging pass
+151-020;151-021;151-022,company spelled differently,"Chicago, Burlington and Quincy also given as Burlington and as the ""Q""; tagged as Chicago, Burlington and Quincy.",tagging pass
+23-013,date conflict,"Archive page dates the collision November 21, 1864, but the picture ran December 7, 1867; record uses 1867 and the day is unconfirmed",tagging pass
+56-007,missing date,event_date and place are blank; the record only shows Morel died before the line opened on 14 October 1872,tagging pass
+58-002,unclear death count,Field says 15 or more; the summary also lists two lascars and their wives killed and does not say whether they are within the 15,tagging pass
+23-008; 23-012,company spelled differently,"""Jeffersonville line"" and ""Jeffersonville railroad""; tagged as Jeffersonville Railroad",tagging pass
+71-005; 71-015,company spelled differently,"""National Railways of Mexico"" and ""Mexican National Railways""; probably the same company, tagged as National Railways of Mexico; 71-009 has only ""Mexican national railroad lines"", left as written",tagging pass
+71-004; 71-010,place spelled differently,"""Veracruz"" and ""Vera Cruz""; tagged as Veracruz, Mexico",tagging pass
+54-011,place spelled differently,"""Pekin"" in the place field and ""Peking"" in the summary; tagged as Peking, China",tagging pass
+175-002,contradiction between sources,"One source says Poell lost the left foot, the Chicago Tribune says the right",tagging pass
+52-006,contradiction within source,Text describes running into rear carriages but the info box says head-on; badly hurt given as twelve and as fifteen,tagging pass
+71-015,contradiction between sources,Two papers on the same day give 41 and 46 dead and different causes,tagging pass
+87-005,contradictory count,Deaths field says 385; the record notes about 250 in papers of the time,tagging pass
+96-012,contradictory amount,"Ransom given as 25,000 francs, 100,000 francs, or 25,210 dollars by different sources, as the record notes",tagging pass
+97-005,contradictory account,One paper reported a passenger train wrecked with 3 dead and 12 to 14 badly hurt; its rival disputed this and the record says it was a goods train,tagging pass
+86-010,uncertain date,The record says sources differ on the opening date; 1851-05-17 follows El Comercio,tagging pass
+95-001;95-002;95-003,spelling variant,Same place written Mönchenstein and Münchenstein; tagged as Mönchenstein,tagging pass
+97-001;97-002;97-003;98-001,company name variant,"Same railway written Mannheim-Heidelberg railway (Baden State Railway), Grossherzogliche Eisenbahn (Baden State Railway) and Baden's state railway; tagged as Baden State Railway",tagging pass
 101-001;101-002,possible duplicate,same day (1906-01-01) and same railroad; confirm these are different events,cross-batch check
+111-001;87-005,possible duplicate,same day (1926-03-14) and same railroad; confirm these are different events,cross-batch check
+151-021;151-022,possible duplicate,same day (1888-02-28) and same railroad; confirm these are different events,cross-batch check
 177-002;53-004,possible duplicate,same day (2020-11-02) and same railroad; confirm these are different events,cross-batch check
 56-001;56-003,possible duplicate,same day (1872-10-14) and same railroad; confirm these are different events,cross-batch check
+96-015;96-016,possible duplicate,same day (1893-09-03) and same railroad; confirm these are different events,cross-batch check
 01-025,date order,first_reported 1856-01-12 is before event_date 1856-01-30,cross-batch check
 01-033,date order,first_reported 1859-10-14 is before event_date 1859-10-20,cross-batch check
+102-013,date order,first_reported 1897-08-06 is before event_date 1897-08-08,cross-batch check
 14-006,empty field,place,cross-batch check
 14-010,empty field,place,cross-batch check
+144-001,empty field,country,cross-batch check
+144-002,empty field,"place, country",cross-batch check
+144-003,empty field,country,cross-batch check
+144-004,empty field,country,cross-batch check
+144-005,empty field,country,cross-batch check
+144-006,empty field,country,cross-batch check
+145-003,empty field,place,cross-batch check
+145-004,empty field,place,cross-batch check
+145-005,empty field,place,cross-batch check
+145-006,empty field,place,cross-batch check
+145-008,empty field,place,cross-batch check
 153-003,empty field,place,cross-batch check
 153-005,empty field,place,cross-batch check
 153-006,empty field,place,cross-batch check
+153-012,empty field,place,cross-batch check
+153-016,empty field,place,cross-batch check
+153-019,empty field,place,cross-batch check
 155-003,empty field,place,cross-batch check
 171-002,empty field,"place, country",cross-batch check
 171-003,empty field,"place, country",cross-batch check
+171-006,empty field,"place, country",cross-batch check
 177-001,empty field,place,cross-batch check
 179-001,empty field,event_date,cross-batch check
 179-002,empty field,event_date,cross-batch check
@@ -86,9 +139,12 @@ record_ids,problem,detail,found_by
 31-011,empty field,place,cross-batch check
 56-007,empty field,"event_date, place",cross-batch check
 77-006,date order,first_reported 2023-08-17 is before event_date 2023-08-18,cross-batch check
+87-004,empty field,place,cross-batch check
 89-002,empty field,place,cross-batch check
 89-003,empty field,place,cross-batch check
 89-005,empty field,place,cross-batch check
 89-007,empty field,place,cross-batch check
-01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (48); Republic of Texas (4); United States (27); Texas (3) (ids are one example of each),cross-batch check
+97-003,date order,first_reported 1843-04-08 is before event_date 1843-04-10,cross-batch check
+98-001,date order,first_reported 1880-12-31 is before event_date 1881-01-01,cross-batch check
+01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (54); Republic of Texas (4); United States (75); Texas (3) (ids are one example of each),cross-batch check
 ,naming clash,Houston Tap Railroad and Houston Tap and Brazoria Railroad are listed separately in companies.csv; checker to decide whether to merge,cross-batch check
