@@ -67,3 +67,12 @@
 - tu-dresden article text was machine-read; scan not viewed.
 
 - no report from the time found: 43-040
+
+- 43-023: L'Illustration of 21 October 1843 reports the festivities at Antwerp and Liège as just held, so month precision; a ceremony at Cologne was still to come. Transcription read, scan not viewed. The earlier line "no report from the time found: 43-023" no longer holds.
+
+- railroad left blank, because the page opened does not name the company: 43-016
+- Records added 22 Dec 2026, 08:30-09:20 UTC: written from WebFetch answers, which come through a small model. Quotes are as it returned them; the pages were not seen directly, so every quote needs a second look.
+- In the writing notes, what_was_known_that_day sometimes has a playful turn of phrase, and headline ideas are invented. Take facts only from the summary and the facts file.
+- The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
+
+- Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.

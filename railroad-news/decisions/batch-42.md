@@ -45,3 +45,20 @@
 
 - 42-032: the paper of Saturday 6 March 1920 says the strike began "on Wednesday" and ended by "Monday": read as 25 February and 1 March 1920.
 - 42-032: the May 1920 strike is general knowledge.
+
+- 42-033: "the week before" the issue of 16 June 1947: month precision.
+- 42-034: "last week" in the issue of 25 June 1945: month precision. Two counts by two governments, both kept.
+- 42-035: those arrested are living people and were only suspects: not named. The case later failed in court (general knowledge): check before use.
+- 42-036: exact day and dead not given in the article, so left out; company from general knowledge.
+
+- no report from the time found: 42-037
+- no report from the time found: 42-038
+- no report from the time found: 42-039
+- no report from the time found: 42-040
+
+- railroad left blank, because the page opened does not name the company: 42-036
+- Records added 22 Dec 2026, 08:30-09:20 UTC: written from WebFetch answers, which come through a small model. Quotes are as it returned them; the pages were not seen directly, so every quote needs a second look.
+- In the writing notes, what_was_known_that_day sometimes has a playful turn of phrase, and headline ideas are invented. Take facts only from the summary and the facts file.
+- The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
+
+- Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.

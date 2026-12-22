@@ -74,3 +74,10 @@
 - no report from the time found: 39-045
 - 39-045: date and the retirement detail from a retired station manager's recollection; RTÉ's page is undated.
 - 39-045: "steel coaches credited" comes from an opened forum thread (irishrailwaymodeller.com topic 17694).
+
+- railroad left blank, because the page opened does not name the company: 39-005
+- Records added 22 Dec 2026, 08:30-09:20 UTC: written from WebFetch answers, which come through a small model. Quotes are as it returned them; the pages were not seen directly, so every quote needs a second look.
+- In the writing notes, what_was_known_that_day sometimes has a playful turn of phrase, and headline ideas are invented. Take facts only from the summary and the facts file.
+- The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
+
+- Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.

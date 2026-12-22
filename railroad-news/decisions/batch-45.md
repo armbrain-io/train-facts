@@ -47,3 +47,14 @@
 - https://www.bpb.de and bundesregierung.de pages on the Prague refugee trains (Dresden, 4 October 1989) found by search: strong record still to add.
 
 - 45-037: "last week" in an issue dated 21 August 1964: mid-August, so month precision. The paper is a weekly news magazine.
+
+- no report from the time found: 45-038
+
+- no report from the time found: 45-040
+- 45-040: handle with care: recent, real people.
+
+- Records added 22 Dec 2026, 08:30-09:20 UTC: written from WebFetch answers, which come through a small model. Quotes are as it returned them; the pages were not seen directly, so every quote needs a second look.
+- In the writing notes, what_was_known_that_day sometimes has a playful turn of phrase, and headline ideas are invented. Take facts only from the summary and the facts file.
+- The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
+
+- Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.

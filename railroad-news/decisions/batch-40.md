@@ -45,3 +45,34 @@
 - no report from the time found: 40-023
 
 - 40-024: the paper printed the story about ten weeks after 1 August 1843, so it is not within 30 days. Headline as spelled in the transcription. The British part of the trip is out of scope; filed for its French start and Paris estimate.
+
+- 40-025: the day of the feast is not in the extract; the issue is dated 1 April 1843, so March 1843 is an estimate.
+- 40-025: the earthquake (Guadeloupe, 8 February 1843) is named from general knowledge; the paper says "sinistrés de la Pointe-à-Pitre".
+- 40-026: event date is the print date: it is an opinion piece. Article title not in the extract.
+
+- no report from the time found: 40-028
+- 40-028: "before the line had opened" follows from the 1847 reopening.
+- no report from the time found: 40-029
+- no report from the time found: 40-030
+- 40-030: emperor in December 1852: general knowledge.
+- no report from the time found: 40-031
+- no report from the time found: 40-032
+- 40-032: the time saving is colour.
+- no report from the time found: 40-033
+- no report from the time found: 40-034
+- 40-034: page: left-bank service 25 February 1867, exhibition track two days later. Champ de Mars as the site is general knowledge.
+- no report from the time found: 40-035
+- no report from the time found: 40-036
+- 40-036: six streets, and the painters' dates: general knowledge. Page: opened 1868, shown in an engraving by Auguste Lamy.
+- no report from the time found: 40-037
+- no report from the time found: 40-038
+- no report from the time found: 40-039
+- no report from the time found: 40-040
+- 40-040: damage spread over 1870 and 1871; the Commune part falls outside this batch.
+
+- railroad left blank, because the page opened does not name the company: 40-036
+- Records added 22 Dec 2026, 08:30-09:20 UTC: written from WebFetch answers, which come through a small model. Quotes are as it returned them; the pages were not seen directly, so every quote needs a second look.
+- In the writing notes, what_was_known_that_day sometimes has a playful turn of phrase, and headline ideas are invented. Take facts only from the summary and the facts file.
+- The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
+
+- Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.

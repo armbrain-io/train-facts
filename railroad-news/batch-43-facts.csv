@@ -84,7 +84,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-016,event_date,1843,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,Der Durchbruch kam 1843 nach einer von Borsig inszenierten Wettfahrt,The breakthrough came in 1843 after a race staged by Borsig
 43-016,place,Berlin,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-016,country,Germany,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
-43-016,railroad,Berlin-Anhaltische Eisenbahn,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-016,people_named,August Borsig,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-016,money,"about 12,000 Taler per locomotive",,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-016,how_it_ended,Borsig won by ten minutes and orders followed.,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
@@ -120,7 +119,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-022,place,Magdeburg to Leipzig,,1840,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-022,country,Germany,,1840,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-022,railroad,Magdeburg-Leipziger Eisenbahn,,1840,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
-43-023,event_date,1843,,1843,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,realisierte 1843 mit der Strecke von Aachen in die belgische Handelsmetropole Antwerpen,achieved in 1843 with the line from Aachen to the Belgian trading city of Antwerp
+43-023,event_date,1843-10,,1843,https://www.gutenberg.org/cache/epub/39327/pg39327-images.html,newspaper,realisierte 1843 mit der Strecke von Aachen in die belgische Handelsmetropole Antwerpen,achieved in 1843 with the line from Aachen to the Belgian trading city of Antwerp
 43-023,place,Aachen to Antwerp,,1843,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-023,country,Germany,,1843,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-023,railroad,Rheinische Eisenbahn,,1843,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
@@ -214,3 +213,5 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-040,railroad,Magdeburg-Leipziger Eisenbahn,,1840,https://andersen.sdu.dk/liv/tidstavle/vis_e.html?aar=1840,archive,,
 43-040,people_named,Hans Christian Andersen,,1840,https://andersen.sdu.dk/liv/tidstavle/vis_e.html?aar=1840,archive,,
 43-040,journey,7 am to about 10.30 am,time,1840,https://andersen.sdu.dk/liv/tidstavle/vis_e.html?aar=1840,archive,The trip from Magdeburg to Leipzig (approx. 110 km) lasted from 7 am till approx. 10.30 am.,
+43-023,first_reported,"L'Illustration, 21 October 1843",,1843,https://www.gutenberg.org/cache/epub/39327/pg39327-images.html,newspaper,,
+43-023,people_named,Baron von Arnim (Prussian minister),,1843,https://www.gutenberg.org/cache/epub/39327/pg39327-images.html,newspaper,,
