@@ -1,0 +1,7 @@
+- The shared hourly limit on page fetches ran out at about 05:05 UTC, after 6 page fetches, with a reset at 06:00 UTC, after this batch's 05:50 stop. Batch is unfinished: 5 stations, no routes, no pictures.
+- STN-057-001 to 005: pictures not yet searched properly (exterior or interior). No picture page was opened. This is not a "none found".
+- Quotes came through the fetch tool's text copy and were not re-checked against the live pages. Present-day facts rest on stored page copies: Whitefish 2026-12-08, Livingston 2026-09-04, SAH Archipedia pages undated.
+- STN-057-001: sources differ on the lower story, "clad in horizontal wood siding" (Amtrak) or "clad with brick" with a clapboard band (SAH Archipedia). Build notes list both.
+- STN-057-002: closed left empty. The source gives only the last Portland Rose train (1971), not a closing date. Country left empty: no quote states it.
+- STN-057-003: town, railroad and industries left empty: the opened page did not state them.
+- STN-057-005: status_today and architect left empty: not stated in the Library of Congress record.

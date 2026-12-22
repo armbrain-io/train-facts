@@ -1,0 +1,3 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-038-001,JR Taisha Line,,,,,STN-038-002,,1990,,abandoned,,The Taisha Line served the old Taisha station by the Izumo Taisha shrine. It closed in 1990.
+RTE-038-002,"Chugoku Railway, Okayama to Tsuyama",,Chugoku Railway,Okayama,Tsuyama,STN-038-005,,,,,,This Chugoku Railway line ran between Okayama and Tsuyama. Takebe station was added two years after the line opened.

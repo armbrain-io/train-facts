@@ -1,0 +1,11 @@
+# Batch 51 decisions
+- Web page fetching hit its hourly limit at about 05:04 UTC; reset was due at 06:00, after the 05:50 STOP. Batch is short for that reason, not for lack of sources. Unopened pages are in leads-51.csv.
+- No pictures were searched to completion for ANY station (search was rate limited, picture pages could not be opened). This is "not done", not "none found". Applies to STN-051-001 to 008.
+- No routes saved: no route page was opened.
+- STN-051-004 to 008: status_today and use_today left empty. The register pages name VIA Rail or GO Transit but do not clearly state present use.
+- STN-051-003: every fact is from Wikipedia; the Parks Canada page failed with a server error. Town and country left empty (no quote captured). Architect spelling "Prindel" is the source's, needs a second source.
+- STN-051-002: closing date and pies are from Wikipedia. Parks Canada says two and a half storeys, historicplaces.ca says three. Street address also differs (146 vs 92 Saunders Road), so it is not recorded.
+- STN-051-001: building date is "either 1870 or 1880" in the sources; opened = 1900 is when railway use began per heritage.nf.ca.
+- STN-051-007: register dates interior finishes to the "early 19th century", which cannot be right for an 1897 building; not recorded.
+- "opened" for 002 and 004 to 008 is the building year; exact opening dates were not found.
+- Build notes are text only, confidence low, no images viewed.

@@ -1,0 +1,7 @@
+- Batch cut short: the hourly web fetch limit ran out a few minutes after the start (about 05:05 UTC) and resets at 06:00 UTC, after STOP 05:50. Only STN-059-001 and 002 had opened sources. Unopened pages are in leads-59.csv.
+- STN-059-001, 002: picture search was stopped by the limits, so interior pictures were NOT fully searched. Do not read this as "none found".
+- STN-059-001: the address of the estacoesferroviarias.com.br page was guessed rather than taken from a search result. The page opened and is about Luz station.
+- STN-059-001: town and country left empty, STN-059-002: town left empty, because no saved quote states them.
+- STN-059-001: P01 image link left empty; the page does not make clear which image file goes with the caption.
+- STN-059-002: completion date conflict, 1938 (heritage listing) against 1929 (cultural centre). Both kept.
+- Paranapiacaba: page opened but only a paraphrase came back, so no record.

@@ -1,0 +1,2 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-016-001,Madrid to Aranjuez railway,Spain,,Madrid,Aranjuez,STN-016-004,1851-07-09,,,,,The line that joined Madrid to Aranjuez in 1851. It ended at Atocha.

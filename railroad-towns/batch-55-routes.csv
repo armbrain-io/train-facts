@@ -1,0 +1,2 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-055-001,Duluth to Two Harbors line,United States,,"Duluth, Minnesota","Two Harbors, Minnesota",STN-055-002,1886 (passenger service),,,,passengers and freight,"A line along the Lake Superior shore that carried passengers from 1886. It served Endion station in Duluth, which lost its passenger trains in 1961."

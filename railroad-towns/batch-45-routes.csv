@@ -1,0 +1,3 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-045-001,Rand Tram,,NZASM,Springs,Krugersdorp,STN-045-003 STN-045-008,March 1890 (Boksburg to Johannesburg); October 1890 (Boksburg to Springs); February 1891 (Johannesburg to Krugersdorp),,"81 km (complete line, 1891)",,,"A line linking the mining towns either side of Johannesburg, opened in sections from 1890 to 1891. The source says it was the busiest railway line in the Transvaal by 1900."
+RTE-045-002,South-Western Line,,,Krugersdorp,Klerksdorp,STN-045-003 STN-045-002,,,,,,"A line built west from Krugersdorp to Klerksdorp, with work starting in July 1895. Its two end stations were both large NZASM buildings."

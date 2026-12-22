@@ -1,0 +1,5 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-007-001,Mallaig extension of the West Highland line,,North British Railway,Fort William,Mallaig,STN-007-002; STN-007-008,,,,,,This line extended the West Highland route from Fort William to Mallaig. Glenfinnan station on it opened in April 1901.
+RTE-007-002,West Highland Railway,,West Highland Railway,Craigendoran,Fort William,STN-007-007,1894,,,,,The West Highland Railway opened in 1894 between Craigendoran and Fort William. Spean Bridge station was built for it.
+RTE-007-003,Greenock to Wemyss Bay railway,,Greenock and Wemyss Bay Railway,Greenock,Wemyss Bay,STN-007-001,15 May 1865,,,,,This line linked Greenock with the pier station at Wemyss Bay from 1865. The Caledonian Railway absorbed the company in 1893.
+RTE-007-004,Dunkeld to Pitlochry line,,,Dunkeld,Pitlochry,STN-007-004,1 June 1863,,,,,The section between Dunkeld and Pitlochry opened on 1 June 1863. The Highland Railway ran it from 1865.

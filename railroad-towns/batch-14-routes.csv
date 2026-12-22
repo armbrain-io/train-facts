@@ -1,0 +1,2 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-014-001,"Brenner Railway, Bolzano to Innsbruck section",,,Bolzano,Innsbruck,STN-014-003,24 August 1867,,,,,"This is the final section of the Brenner Railway, between Bolzano and Innsbruck. Work began in 1864 and it was completed on 24 August 1867."

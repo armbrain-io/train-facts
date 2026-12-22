@@ -1,0 +1,12 @@
+# Batch 58 decisions
+- Web fetches hit the hourly limit at about 05:03 UTC; the reset (06:00) was after STOP (05:50). Work ended with the pages already opened.
+- Pictures (exterior and interior) were NOT searched for any station. This does not mean none exist. No picture records saved.
+- No routes saved: no route page could be opened.
+- Jamaica stations 003-017: the heritage register gives construction dates, stored in "opened" and marked "(built)". Opening and closing dates still needed. status_today left empty: no opened page states it.
+- Where no page names a town, "town" holds the parish. "country" for those rests on the parish line of the Jamaican heritage register.
+- STN-058-001: 1845 is given for the building, but Wikipedia reports a source saying the station was "utterly destroyed" in the 1907 earthquake, and the Jamaica Observer says it was rebuilt. "rebuilt" left empty: no date found.
+- STN-058-002: decimal coordinates are the fetch tool's reading of the page's degrees, minutes and seconds.
+- STN-058-019: status left empty. The article says the surviving building was lived in, but not when.
+- STN-058-021: town and country left empty: no quote captured for them. The coordinates come from the page.
+- Montpelier (Jamaica) and Puebla Interoceanico were opened but the quotes were not verbatim enough, so they are leads only.
+- All build notes come from text only, confidence low.

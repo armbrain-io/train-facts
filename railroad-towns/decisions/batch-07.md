@@ -1,0 +1,11 @@
+# Batch 07 decisions (Scotland)
+- Research was cut short at about 05:04 UTC on 2026-12-22: the web fetch tool reported its hourly limit as most likely used up, until 06:00 UTC, after this batch's 05:50 stop. A web search request was also rate limited. 8 of up to 40 stations done.
+- No picture records: two Wemyss Bay picture page addresses failed and the other picture pages could not be opened. This does not mean no pictures exist. Links are in the leads file.
+- Interior pictures were searched only for STN-007-001 (archive interior views exist, see leads); NOT yet searched for STN-007-002 to STN-007-008.
+- status_today is empty for STN-007-003, 004, 006, 007, 008: no opened page stated present use. Country is empty where no opened page stated it.
+- STN-007-004: the listing gives both "circa 1890" and 1894 for the rebuilding; both kept.
+- STN-007-001: Wikipedia coordinates (55°52′37″N 4°53′21″W) differ slightly from the listing site's; the listing site's are used.
+- STN-007-007 and 008: "opened" holds a building date, marked as such.
+- Wikipedia pages were stored copies from November 2026, as marked in the facts file.
+- Quotes came through WebFetch asked for verbatim text; a garbled one ("mock hall timber") was not used. Recheck all quotes.
+- Build notes are from text only, so confidence is low.

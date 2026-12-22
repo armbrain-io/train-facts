@@ -1,0 +1,9 @@
+- Web page fetches hit an hourly limit at about 05:04 UTC on 2026-12-22 (resets 06:00 UTC, after this batch's STOP), and web searches were rate limited too. Work stopped there and was not continued by other routes.
+- STN-055-001 to 010: interior and exterior pictures NOT yet searched (searches were refused). This does not mean none exist. All build notes rest on text only, confidence low.
+- Quotes came through the fetch tool, which cuts them at about 125 characters, so many are fragments of longer sentences.
+- STN-055-002: page calls the depot's future uncertain after a 2012 sale. Marked reused; use_today left empty.
+- STN-055-005: source text dates from 2012, so status_today is empty until a current source is opened.
+- STN-055-006: the name comes from the page title; the quote supports the station but does not repeat the name. The railroad field is empty because the quote found concerns the earlier depot.
+- STN-055-007: marked open because the page says a train station is still there; opening date left empty, no verbatim quote.
+- STN-055-009 and 010: fate not clear from the quotes (the page also covers later depots), so status_today is empty.
+- Milwaukee Road Depot, Minneapolis: page opened but only paraphrase returned, so no record. Listed as a lead.

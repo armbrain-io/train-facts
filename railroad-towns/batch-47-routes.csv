@@ -1,0 +1,3 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-047-001,Main Southern Line,Australia,,,Albury,STN-047-004; STN-047-003; STN-047-001,"Goulburn 1869, Yass Junction 1876, Junee 1878, Wagga 1879, Albury 1881",,,,,The line reached Goulburn in 1869 and was extended in stages to Albury by 1881. Albury was its terminus until 1962.
+RTE-047-002,Line to Narrandera and Hay,Australia,,,Hay,STN-047-003,Narrandera 1881; Hay July 1882,,,,"Produce, after extensions to Leeton (1912) and Griffith (1916)",This line opened to Narrandera in 1881 and to Hay in 1882. Later extensions to Leeton and Griffith sent more produce through Junee.

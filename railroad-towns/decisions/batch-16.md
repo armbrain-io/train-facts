@@ -1,0 +1,9 @@
+- WebFetch hourly limit was used up at about 05:04 UTC (13 pages opened). It resets on the next UTC hour, after this batch's STOP time, so no more pages could be opened. No other route to the pages was tried.
+- No picture rows: no picture page could be opened. Interior and exterior picture searches are still to do for every station.
+- STN-016-003: town left empty; no copied sentence names the city.
+- STN-016-005 and STN-016-007: country left empty; no copied sentence names it.
+- STN-016-003, 005, 006, 007: status_today left empty; no copied sentence states it clearly.
+- STN-016-007: name, town and engineer rest on the article's title, as given in the search result for the same file. Opening date left empty: the article's dates concern different building stages. Building details describe the design, not a check of the finished building.
+- STN-016-002: closing date differs by source (1971, or 1969 for passengers); both kept.
+- STN-016-004: old hall length differs by source (152 m or 157 m); both noted.
+- WebSearch was also rate limited (429) from 05:03 through 05:07 UTC. Batch closed early at 7 stations.

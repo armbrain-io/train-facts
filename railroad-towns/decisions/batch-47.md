@@ -1,0 +1,11 @@
+# Batch 47 decisions
+- Stopped early: WebFetch hit its hourly limit about 05:04 UTC (resets 06:00, after the 05:50 stop) and WebSearch returned rate limits. 7 stations and 2 routes saved; the rest are in leads-47.csv.
+- Pictures: none recorded. The Albury Commons category address failed; no picture page could be opened before the limit. Interior pictures have NOT been properly searched for any station except one search for Junee (results are leads).
+- The heritage inventory says "Current use: Railway Station" for Tenterfield, although the same page says its last train left in 1988. That phrase is therefore not used as proof of status. status_today is empty for Tenterfield, Goulburn, Werris Creek, Newcastle and Broken Hill.
+- STN-047-001 status rests on the heritage page's "remains as an operational railway yard and passenger station"; STN-047-003 on Wikipedia's train service sentence.
+- No page opened names the original operator for most stations, so railroad holds the owner on the register (TAHE - Sydney Trains), except Junee.
+- country = Australia is inferred from the NSW address quoted; it is not spelled out in the quote.
+- Pages were served as stored copies and quotes came through the WebFetch model. A checker should re-open them.
+- STN-047-005: the page gives 1923, 1925 and 1939 for upper-floor work. All kept.
+- Rows of this batch were corrected once in place (removed weak status values and one unsupported date).
+- STN-047-007 covers the 1957 Broken Hill building. The older museum station listed with it needs its own record.

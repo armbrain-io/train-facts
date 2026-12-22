@@ -1,0 +1,11 @@
+# Batch 34 decisions (India: north and west)
+- Research stopped early: at about 05:03 UTC on 2026-12-22 the hourly web fetch limit was used up until 06:00 UTC, after the 05:50 STOP. Web searches were also rate limited.
+- Pictures (exterior and interior) were NOT searched for any station in this batch. This is a gap, not "none found". The Commons pages tried could not be fetched.
+- All build notes come from text only; confidence low.
+- Most facts rest on Wikipedia because better sources could not be opened. Replace when possible.
+- Page answers came through a paraphrasing reader. Several quotes are fragments; the checker should re-test each one.
+- STN-034-003 and STN-034-004 are two separate buildings: the working Churchgate station, and the 1899 terminus now used as railway offices.
+- STN-034-003 and 004: country left empty because the opened page gave no sentence naming it.
+- STN-034-005: opened 1903 is the date of the line, not a date stated for the station itself.
+- STN-034-007: 1914 and 1926 both recorded; 1926 used because it is the inauguration of the building.
+- Victoria Terminus (CSMT) and Bandra held back as leads: no verbatim quote for the opening date.

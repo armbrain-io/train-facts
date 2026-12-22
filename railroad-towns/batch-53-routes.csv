@@ -1,0 +1,2 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-053-001,Easton Branch Railroad,United States,Easton Branch Railroad,Stoughton,North Easton,STN-053-005,"May 16, 1855","September 5, 1958 (commuter service past Stoughton)",,abandoned,,A short Massachusetts branch that reached North Easton from Stoughton in 1855. Commuter trains past Stoughton ended in 1958 and the tracks by North Easton station are disused.

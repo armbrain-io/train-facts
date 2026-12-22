@@ -1,0 +1,4 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-041-001,,,,Alexandria,Cairo,STN-041-001;STN-041-002,1856,,,,,The railway between Alexandria and Cairo opened in 1856. Its Cairo end is where Ramses Station now stands.
+RTE-041-002,,,,Port Said,Ismailia,STN-041-003;STN-041-004,1893,,,,,This line first joined Port Said to Ismailia in 1893. Port Said was then connected to Cairo in 1904.
+RTE-041-003,,,Strada Ferrata tra Alessandria e Ramleh,Alexandria,Ramleh,,,,,,,The Ramleh line grew out of a company founded in Alexandria in 1862 and later became the city's electric tram. By 1901 it had twelve stations besides its main terminus.

@@ -1,0 +1,12 @@
+# Batch 53 decisions (New England and New York)
+- Research stopped early: at about 05:03 UTC on Dec 22, 2026 the hourly page-fetch limit ran out until 06:00 UTC, after the 05:50 stop time. Nothing was fetched another way. Unopened pages are in leads-53.csv.
+- No picture rows: no picture page could be opened. Interior and exterior pictures still need searching for every station here. This does NOT mean none exist.
+- All quotes came through the fetch tool's reader model as short excerpts, often parts of sentences. They need re-checking against the pages.
+- STN-053-007 (Buffalo Central Terminal): station, town, country, railroad, architect and opened are empty because no verbatim quote was obtained. The page was reported as saying it opened June 22, 1929.
+- STN-053-010 (Waterbury Union Station, CT): town and country empty, no verbatim quote. use_today rests on a quote about the newspaper buying it; the source also mentions a limited commuter waiting room.
+- STN-053-003 (Brattleboro): facts for closed, use_today, exterior_materials (quartzite) and main_industries were found after the station row was saved, so they are in the facts file but not in the station row. Copy them across. Its first status_today quote is weak; the 1972 museum quote is the better one.
+- STN-053-009 (St. Albans): the page title quote was seen in search results for the page that was then opened. 1866 is in the summary only, no verbatim quote for an opened date.
+- STN-053-004 (Waterbury VT) and STN-053-002 (Hudson): no clean quote for "open"; the source page describes current Amtrak use in words that were only paraphrased.
+- STN-053-006 (North Conway): built date and architect's first name left empty, not on the page opened.
+- RTE-053-001: "abandoned" is based on the page calling the tracks "now disused".
+- Build notes are from text only, so confidence is low throughout.

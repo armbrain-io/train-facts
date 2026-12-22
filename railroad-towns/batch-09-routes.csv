@@ -1,0 +1,2 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-009-001,Dublin and Drogheda Railway,,Dublin and Drogheda Railway,,,STN-009-003,24 May 1844,,,,,"This was the railway that used Connolly Station as its Dublin terminal. It began public service in May 1844, about six months before the date given for the station."

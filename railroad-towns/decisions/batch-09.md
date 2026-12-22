@@ -1,0 +1,10 @@
+- STN-009-001: picture search ran, but picture pages could not be opened (shared hourly web-fetch limit hit 05:03 UTC), so exterior/interior pictures are still to do. This does not mean none exist
+- STN-009-002: picture search ran, but picture pages could not be opened (shared hourly web-fetch limit hit 05:03 UTC), so exterior/interior pictures are still to do. This does not mean none exist
+- STN-009-002: railroad left empty: the page names the Great Southern and Western Railway for the terminals it replaced, and no opened page says who built this one
+- STN-009-003: one exterior picture page opened; the rest, interiors included, still to do (shared hourly web-fetch limit hit 05:03 UTC)
+- STN-009-004: picture search ran, but picture pages could not be opened (shared hourly web-fetch limit hit 05:03 UTC), so exterior/interior pictures are still to do. This does not mean none exist
+- STN-009-004: status_today, country, coordinates and railroad left empty: the only page opened is a 2000 survey that does not state them
+- STN-009-005: picture search ran, but picture pages could not be opened (shared hourly web-fetch limit hit 05:03 UTC), so exterior/interior pictures are still to do. This does not mean none exist
+- STN-009-005: status_today, country, coordinates and railroad left empty: the only page opened is a 2005 survey that does not state them
+- Latitude/longitude for STN-009-002 and -003 converted from degrees, minutes and seconds on the cited page
+- Batch stopped early: the shared hourly web-fetch limit was used up at 05:03 UTC and resets at 06:00 UTC, after the 05:50 stop time. Unopened pages are listed in leads-09.csv

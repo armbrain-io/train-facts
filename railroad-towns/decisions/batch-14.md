@@ -1,0 +1,7 @@
+- Page fetches hit the hourly limit at about 05:03 UTC; it resets at 06:00 UTC, after the 05:50 STOP. Batch ended early with 4 stations.
+- Pictures: none recorded for STN-014-001 to 004. No picture page was opened, so interior pictures are NOT searched in full; do not read this as none found. Milano Commons links are in leads.
+- STN-014-004: country left empty, no captured quote names it.
+- STN-014-001: longer Italian quotes come from the fetch tool; the canopy width (72 m) in build notes is tourism board text only.
+- Fetch tool served stored copies: Genova page 2026-12-01, Bolzano and Torino Wikipedia pages 2026-09-04. "Checked" dates mean the day of reading, not the date of the copy.
+- STN-014-003: Wikipedia gives two platform counts (6 in text, 7 plus 4 bays in the box); no count used.
+- Venezia Santa Lucia, Trieste Centrale and Trieste Campo Marzio were opened but not recorded: the answers were paraphrased, so no safe quotes. See leads.

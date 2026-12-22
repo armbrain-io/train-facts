@@ -1,0 +1,16 @@
+# Batch 56 decisions (Texas and South Central)
+- Stopped early, about 05:06 UTC: the hourly web fetch limit was used up until 06:00 UTC, after this batch's stop time.
+- No pictures recorded. Searches found picture links (see leads) but no picture page could be opened, so interior pictures are NOT yet checked for any station here.
+- The fetch tool gives quotes under about 125 characters, so some quotes are fragments. They were reported as verbatim by the tool and not compared with the raw page.
+- STN-056-005 to 008, and 004: pages came from a stored copy with no retrieval date, so "checked 2026-12-21" is the day it was read, not the age of the copy.
+- country left empty for STN-056-004 to 011: no quote naming the country or state was captured.
+- station left empty for STN-056-009 (Malvern) and 011 (Arkadelphia), both Missouri Pacific depots: no quote stating the name was captured.
+- STN-056-001 and 005: status_today left empty, current use not confirmed by a quote.
+- STN-056-002: architects left empty. The page credits Louis Sullivan with the older 1892 Union Station, not this 1954 terminal.
+- STN-056-003: architect left empty. The page only says it was probably a Santa Fe in-house architect.
+- STN-056-004: source says 1899; a Wikipedia title found in search says 1900. Not resolved.
+- STN-056-009: shipped_out left empty. The page says brick and timber were shipped, but the quote captured does not name them. Status rests on a source written about 2018.
+- "opened" marked "(date built)" where the source gives only a construction date.
+- Build notes come from page text only, so confidence is low.
+- Baton Rouge depot kept as a lead, not a record: no quote naming the town was captured.
+- No routes: no route pages could be opened.

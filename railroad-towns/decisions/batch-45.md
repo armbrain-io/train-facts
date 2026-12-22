@@ -1,0 +1,9 @@
+- Web page limit hit at about 05:03 UTC on 2026-12-22, due to reset after this batch's stop time. Research ended at 8 stations; pages found but not opened are in leads-45.csv.
+- No picture pages could be opened, so no picture rows. Exterior and interior pictures still need searching for all 8 stations.
+- country is empty on all stations: no opened page gave an exact quote naming the country.
+- The page reader returned exact excerpts, not full sentences, so quotes are partial sentences.
+- STN-045-005 Pretoria: status_today left empty, current use not confirmed on an opened page.
+- STN-045-006 Port Elizabeth: architect (J. Bisset for the first building) seen only as a paraphrase, so left empty. Build notes also draw on that paraphrased text.
+- STN-045-007 Denver: source gives 1903 once, then says no date was found. Both kept.
+- STN-045-008 Park Station: coordinates converted from degrees, minutes and seconds. Rebuild dates come from Wikipedia.
+- STN-045-002 Klerksdorp: town added to the station row after first save, with a matching fact.

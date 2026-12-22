@@ -1,0 +1,7 @@
+id,era,footprint_and_size,floors,roof_shape,towers_or_canopies,window_and_door_layout,interior_layout,materials,colors,signs_and_fittings,picture_ids_seen,confidence
+STN-010-001,before 1900,"front about 180 m long; central hall 72 m wide and 200 m long; total area 36,000 m2 at the 1864 opening",,,iron and glass train hall on cast-iron columns with Polonceau trusses,,,"masonry, cast iron, iron, glass",,,,low
+STN-010-002,1900-1945,"hall 32 m high, 40 m wide, 138 m long",,,,,,"metal frame inside, stone front outside",,,,low
+STN-010-003,1900-1945,,long part has one level; east pavilion has two storeys and an attic,,turret beside the pavilion,,,"brick, render, slate",,,,low
+STN-010-004,1900-1945,,ground floor only,,,,main hall under a cloister vault on a rectangular plan,"red brick, stone base, slate",red brick,,,low
+STN-010-005,before 1900,,one storey more than the Paris front it came from,,,,,stone front,,large clock on the front,,low
+STN-010-006,1900-1945,,,,"tower 23 m high, standing for a locomotive chimney",,,,,,,low

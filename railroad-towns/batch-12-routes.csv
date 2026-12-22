@@ -1,0 +1,3 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-012-001,Hamburg to Berlin line,Germany,,Berlin,Hamburg,STN-012-001,,,,,,"The railway between Berlin and Hamburg. Its Berlin terminus, the Hamburger Bahnhof, went into service in December 1846."
+RTE-012-002,Schwerin to Hagenow line,Germany,,Schwerin,Hagenow,STN-012-008,1847,,,,,The line to Hagenow that first put Schwerin on the railway in 1847. It predates the 1890 station building.

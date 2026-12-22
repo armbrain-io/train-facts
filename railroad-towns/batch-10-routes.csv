@@ -1,0 +1,3 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-010-001,Saint-Quentin-Hirson line,,,Saint-Quentin,Hirson,STN-010-003,,1970s,,,,"This line served Guise, where a station was built in 1875. The heritage record for Guise says the line was removed in the 1970s; it does not say whether that covers the whole route."
+RTE-010-002,Saint-Quentin-Erquelinnes line,,,Saint-Quentin,Erquelinnes (Belgium),STN-010-004,,,,,,This line runs between Saint-Quentin in France and Erquelinnes in Belgium. The station at Jeumont stands on it.

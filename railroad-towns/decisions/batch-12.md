@@ -1,0 +1,7 @@
+- Country = Germany is backed by the quote naming the German city, since most local pages do not name the country.
+- Research stopped at about 05:05 UTC: the shared hourly web fetch limit ran out and resets only at 06:00, after STOP. 11 stations saved from pages opened before that.
+- Pictures: NOT searched for any station in this batch (limit reached before any picture page opened). This does not mean none exist. All build notes are from text only.
+- STN-012-004: closed left empty. Berlin pages mention 1952 but no word-for-word quote with the year was captured. Demolition end differs: heritage office 1962, city sights page 1961.
+- STN-012-006 to 011: status_today and use_today left empty because the booklet covers 2004 to 2012, not today.
+- STN-012-007, 009, 011: the booklet building years (1847, 1843, 1847) may refer to the first station, not the present building. Check against a heritage register. The booklet also shows 1853 for Hannover in a photo caption.
+- STN-012-006: Hundertwasser redesign is in the booklet but no quote tying him to the building was captured, so architect is empty.

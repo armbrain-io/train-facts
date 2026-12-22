@@ -1,0 +1,2 @@
+route_id,name,country,railroad,from_place,to_place,station_ids,opened,closed,length,status_today,what_it_carried,summary
+RTE-034-001,Kalka–Shimla Railway,,Delhi–Ambala–Kalka Railway Company (builder),Kalka,Shimla,STN-034-006;STN-034-005;STN-034-002,1903,,,,,"Narrow gauge hill line from Kalka to Shimla, opened to traffic in 1903. It is part of a UNESCO World Heritage Site."
