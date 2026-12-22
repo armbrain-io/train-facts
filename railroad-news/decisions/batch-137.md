@@ -18,3 +18,5 @@ Sites
 - Web page fetching ran out at 06:01 UTC until 07:00, and the shared browser window was in use by other helpers too.
 
 Pictures: searched, none found (no time): all records.
+
+- Source check 2026-12-22T14:40Z: all 15 source pages reopened with WebFetch. Hansard and JTA text only, no scans. Same event in other batches, not merged: 137-011 = 77-025; 137-014 = 77-002 (77-002 gives 26 dead, the minister gives 27); 137-015 = 77-024. 137-015 day rests on the bulletin's "today".

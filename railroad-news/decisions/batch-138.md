@@ -17,3 +17,5 @@ Sites
 
 Searched, none found: Iraq. No dated, small Iraqi story could be opened, so there is none here.
 Pictures: searched, none found (no time): all records.
+
+- Source check 2026-12-22T14:43Z: all 3 source pages reopened with WebFetch. 138-002 is the same event as 77-032 (not merged). 138-003: the ride was "a few months back" before the March/April 1968 issue, so it may have been late 1967. 138-001: the page shows no printed date; 24 April 1858 comes from the article number in its citation.
