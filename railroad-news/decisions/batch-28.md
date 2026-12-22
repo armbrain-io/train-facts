@@ -74,3 +74,20 @@
 - 28-033: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
 - 28-034: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
 - 28-034: day taken as the day before the paper of 28 Feb 1893; the item gives no day
+- 28-035: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-035: printed 30 Jan 1889 "yesterday afternoon" = 29 Jan
+- 28-035: the two reports differ on how the men died: the first says both jumped, at the inquest the conductor thought Young had not
+- 28-035: the brakeman was also slightly hurt at the knee per the inquest
+- 28-036: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-036: Tribune of 24 July 1891 "last evening" = 23 July
+- 28-036: quote for event_date is about the public start on 19 July
+- 28-037: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-037: only the print date is known; filed by month
+- 28-037: that it was a joke about a small engine is UtahRails' reading too
+- 28-038: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-038: Herald dated 18 May 1892 "yesterday" would be 17 May, and the page files it 17 May
+- 28-039: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-039: Tribune 27 Oct 1896 "yesterday" = 26 Oct
+- 28-039: quotes in facts are UtahRails' summary wording
+- 28-040: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-040: printed Monday 21 March 1898 "Friday" = 18 March

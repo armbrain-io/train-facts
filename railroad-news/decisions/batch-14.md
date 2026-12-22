@@ -28,3 +28,18 @@
 - scan not viewed: 14-004
 - scan not viewed: 14-005
 - Blocked: newspapers.lib.utah.edu (bot check).
+- Second session (browser): 14-006 to 14-014 filled from their own House Divided pages; the earlier note that these rest on title lines no longer holds. Those pages name papers of the time (New York Times 1862-03-16, 1861-05-06; New York Herald 1865-04-01 p. 8; Portsmouth Chronicle 1865-09-18 p. 1) that were not opened.
+- 14-013: the archive files it under western Maryland, but its cited headline says near Green Spring, a place name also used across the river in West Virginia; the exact state is not settled.
+- 14-008: the archive says 'nineteenth Illinois'; bridge gave way after a derailment.
+- no report from the time found: 14-015
+- no report from the time found: 14-016
+- no report from the time found: 14-017
+- no report from the time found: 14-018
+- no report from the time found: 14-019
+- no report from the time found: 14-020
+- no report from the time found: 14-021
+- no report from the time found: 14-022
+- no report from the time found: 14-023
+- no report from the time found: 14-024
+- Cleveland records rest on 'Annals of Cleveland', a later printed abstract of the Cleveland Morning Leader read online with small machine-reading errors. Quotes are the abstract's words, not the newspaper's, with line-break hyphens joined. The newspaper pages were not opened, so none is in reports. Where the abstract gives no day, the date is the month of printing.
+- 14-017: printed June 23 says 'last night', so June 22. 7th Ohio: the paper of Monday June 27 says 'came back today' in the abstract; the day could be June 26 or 27, kept to the month.

@@ -1,0 +1,3 @@
+- Browser pass 22 Dec 2026, 06:17-06:52 UTC. WebSearch answered "rate limited" on every try, so records rest on Wikipedia pages (last resort) read in full in the browser, and no report from the time was found unless a reports row says so.
+- Coordinates left blank: not checked on a map page.
+- 1888 monorail: the cow-and-calves tale is told as fact on the page; the summary calls it a story.

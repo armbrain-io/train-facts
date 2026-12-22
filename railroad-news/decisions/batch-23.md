@@ -43,3 +43,25 @@
 - Balance: six of the 13 are the Reno robberies and lynchings (one source). The batch needs openings, business and daily life, and at least 2 more odd or happy records.
 - Latitude and longitude left blank: no map source was opened.
 - 23-004: railroad left blank because the opened extracts did not name it (probably the Pacific Railroad; recheck)
+- no report from the time found: 23-014
+- no report from the time found: 23-015
+- no report from the time found: 23-016
+- no report from the time found: 23-017
+- no report from the time found: 23-018
+- no report from the time found: 23-019
+- no report from the time found: 23-020
+- no report from the time found: 23-021
+- no report from the time found: 23-022
+- no report from the time found: 23-023
+- no report from the time found: 23-024
+- no report from the time found: 23-025
+- no report from the time found: 23-026
+- no report from the time found: 23-027
+- no report from the time found: 23-028
+- no report from the time found: 23-029
+- no report from the time found: 23-030
+- no report from the time found: 23-031
+- Second session (browser): Cleveland 1864 records rest on 'Annals of Cleveland', a later printed abstract of the Cleveland Morning Leader read online with small machine-reading errors. Quotes are the abstract's words, not the newspaper's, with line-break hyphens joined; the newspaper pages were not opened, so none is in reports. No day given means month of printing.
+- Balance: many records are now Cleveland 1864; the batch needs other states and years.
+- Union founding filed as 'strike', the nearest allowed type.
+- Richland explosion: printed December 14, 'yesterday', so December 13.

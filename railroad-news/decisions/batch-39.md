@@ -1,0 +1,4 @@
+- Browser pass 22 Dec 2026, 06:17-06:52 UTC. WebSearch answered "rate limited" on every try, so records rest on Wikipedia pages (last resort) read in full in the browser, and no report from the time was found unless a reports row says so.
+- Coordinates left blank: not checked on a map page.
+- 1953 last train: the page gives both July 1953 (introduction) and 8 August 1953 (detail); the detailed date is used. The Derry Journal words are quoted from Wikipedia, not from the paper itself, so there is no reports row.
+- 2014: the page gives 18 April for ceasing to trade and 19 April for the last buses.

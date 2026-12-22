@@ -33,3 +33,5 @@
 - 02-022: "three days later" is counted from December 25. 02-023: the page does not date the last-spike ceremony; month used.
 - no report from the time found: 02-021, 02-022, 02-023 (the Statesman of 1871-12-28 is quoted by the page; not opened).
 - apiabiography.sfsu.edu (Chinese workers): page retired. WebSearch rate limited.
+- 02-024: day from the Travis County page; the Denison Daily Herald of 1878-09-23 confirms only December 1872. 02-025: dated by a newspaper history printed in 1878, so no reports row.
+- no report from the time found: 02-024, 02-025.

@@ -11,3 +11,14 @@
 - 12-006, 12-007 and 12-003 come from the same accident table as 12-001. No coordinates filled: no map source opened.
 - No pictures: searched none, because searches were rate limited too.
 - 2026-12-22 06:08 UTC: tried again after the hour turned; the proxy said the shared budget of 400 page fetches an hour was used up and not to retry in a loop. Research stopped there. Batch is far short of 40: 7 records, three of them wrecks plus one freight derailment, so the wreck share is above a quarter.
+- 2026-12-22 browser session: csa-railroads.com newspaper pages opened directly (typed transcripts of the papers, not scans: scan not viewed for all of them; confidence low where the record rests only on one). Earlier "no report from the time found" lines for 12-001 and 12-002 no longer apply.
+- 12-005: 8 July 1862 paper says "Sunday"; the Sunday before was 6 July 1862, so date is now a day. Two papers of the same title disagree on the dead (14, then 16) and on the cause.
+- 12-002: the 8 August paper says "this morning", but the site's table gives 7 or 8 August; still filed as month.
+- Where a date is the newspaper's own day only (no event day in the text), the record is filed as month.
+- 12-008: "last evening" in the 13 September paper = 12 September; the Richmond paper says Friday night, and 12 September 1862 was a Friday. The cause is told two ways.
+- 12-009: railroad name taken from the link label on csa-railroads.com, not the article text, which names only the Macon shop.
+- 12-013: "yesterday" in the 17 July paper = 16 July 1861. Charleston is inferred from the paper; the text says only the South Carolina work shops. "Conductor" comes from the transcriber's note.
+- 12-014: "last Saturday" from Tuesday 28 July 1863 = 25 July.
+- 12-015: date is the announced closing day; that it happened was not confirmed.
+- 12-016: "Saturday last" from 26 May 1864 = 21 May, as the transcriber also notes. The transcript has gaps marked with question marks.
+- Page opened but text missing (only a headline): Charleston Mercury, 3 September 1862, "A Guard Needed on the Cars".

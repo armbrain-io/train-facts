@@ -1,0 +1,19 @@
+- no report from the time found: 30-001
+- 30-001: rests on UtahRails.net, not on a newspaper
+- 30-001: quote is from Trains magazine, Sept 1961, as given on the page
+- 30-001: an excursion also ran in Aug 1965, so "last" means last regular-style trip
+- no report from the time found: 30-002
+- 30-002: rests on UtahRails.net, not on a newspaper
+- no report from the time found: 30-003
+- 30-003: rests on UtahRails.net, not on a newspaper
+- 30-004: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 30-004: quotes are UtahRails' summary wording
+- 30-004: the article covers the year before; "April" may be April 1955 or 1956
+- 30-005: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 30-005: quotes are UtahRails' summary wording
+- no report from the time found: 30-006
+- 30-006: rests on UtahRails.net, not on a newspaper
+- 30-006: filed under wreck as the nearest type for a fire
+- no report from the time found: 30-007
+- 30-007: rests on UtahRails.net, not on a newspaper
+- 30-007: page cites Trains magazine, January 1966

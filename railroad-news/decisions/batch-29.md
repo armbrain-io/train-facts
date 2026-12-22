@@ -1,0 +1,29 @@
+- 29-001: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-001: Tuesday before 21 June 1900 = 19 June
+- 29-001: filed under wreck as the nearest type for a fire
+- 29-002: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-002: day taken as the holiday before the paper of 5 July 1900
+- no report from the time found: 29-003
+- 29-003: rests on UtahRails.net, not on a newspaper
+- 29-003: source quotes the Salt Lake City Engineer's Report for 1907
+- 29-004: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-004: cars placed some time before 21 April 1908; filed by month
+- 29-004: quotes are UtahRails' summary wording
+- 29-005: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-005: page also gives 8 Aug 1908 for Salt Lake City-Ogden passenger service; both kept
+- 29-006: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-006: only the print date is known; filed by month
+- no report from the time found: 29-007
+- 29-007: rests on UtahRails.net, not on a newspaper
+- 29-007: quote is from the Salt Lake Tribune of 29 July 1956, as given on the page
+- no report from the time found: 29-008
+- 29-008: rests on UtahRails.net, not on a newspaper
+- 29-008: text is from Electric Railway Journal, 10 Aug 1918, as quoted on the page; a trade magazine, so not in reports
+- 29-008: filed under wreck as the nearest type for a fire
+- 29-009: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-009: quotes are UtahRails' summary wording
+- 29-009: "four years" in the headline idea counts from Dec 1916, about three and a half
+- 29-010: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-010: quotes are UtahRails' summary wording
+- 29-011: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 29-011: event date is the print date; quote is UtahRails' summary wording

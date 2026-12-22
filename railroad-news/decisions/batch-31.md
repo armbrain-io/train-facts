@@ -31,3 +31,5 @@ STATUS: INCOMPLETE. 11 records, not 40. The shared WebFetch budget (400 calls an
 - 31-006 filled out from the Wikipedia article on the accident, which cites The Times of 14 December 1836 (not opened).
 - scan not viewed: 31-012, 31-013 (page text read in the browser).
 - Leads opened with no railway item in the text: Spectator 19 Nov 1836 p3, 12 May 1838 p8, 17 Mar 1832 p10, 2 June 1838 p6.
+
+- 31-014 to 31-019 rest on Wikipedia articles opened in the browser; no report from the time found: 31-014, 31-015, 31-016, 31-017, 31-018, 31-019 (searches were rate limited).

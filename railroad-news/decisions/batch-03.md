@@ -15,3 +15,12 @@
 - 03-014: marker coordinates exist (29 45.945 N, 101 23.182 W) but the marker was moved to a roadside pull-off, so latitude/longitude of the event are left blank.
 - 03-015: the paper is dated January 11, 1884 and says "yesterday", so the wreck was January 10, 1884. The site heading "Fatal Railroad Accident" may be the printed headline or the site's; left blank.
 - No report from the time opened for 03-010 to 03-014, 03-016 and 03-017. The El Paso timeline site cites the papers (named in first_reported) but does not print their text; those scans were not viewed.
+
+## Browser session, 2026-12-22 from 06:17 UTC
+- 03-019 to 03-026: Denison newspaper text read as typed transcriptions on Grayson County TXGenWeb; scan not viewed.
+- 03-019: printed Wednesday 1873-03-19, guests left "this morning"; ball taken as the evening of March 18.
+- 03-021: printed Saturday 1878-01-26, "Friday morning" = January 25.
+- 03-022: accident on "circus day", before the Tuesday paper of October 14; exact day not stated, month used.
+- 03-023: dated by the report of the affirmed judgment. killed/injured refer to the accident about two years earlier.
+- 03-024 to 03-026: one front-page survey of 1878-09-23; dated by print month.
+- historicforney.org ?p=4097 now gives page not found. home.nps.gov (1885-86 strikes) did not load in 50 seconds.
