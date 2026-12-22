@@ -52,3 +52,21 @@
 - no report from the time found: 44-032
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 44-001, 44-003, 44-005, 44-007, 44-008, 44-011, 44-014, 44-024, 44-026, 44-030, 44-031. Earlier lines above that admit such details are superseded.
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 44-003. Earlier lines above that admit such details are superseded.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 44-013, 44-017, 44-023, 44-028, 44-031, 44-032. Earlier lines above that admit such details are superseded.
+- no report from the time found: 44-033
+- no report from the time found: 44-034
+- no report from the time found: 44-035
+- no report from the time found: 44-036
+- 44-037: dateline Berlin, February, day not legible; headline garbled. Scan not viewed.
+- no report from the time found: 44-038
+- 44-039: the Welsh page shows no title or date; dated to about October 1903 from its wording ("last week") and other items, unproven. The quote is about the Dover proposal.
+- no report from the time found: 44-039
+- no report from the time found: 44-040
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 44-003. Earlier lines above that admit such details are superseded.
+- Removed 44-024: same wreck already in batch 102 (which gives twenty dead where the source here gave nineteen).
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- searched, none found: German newspapers of the day. Nearly all records rest on one Wikipedia or company page.

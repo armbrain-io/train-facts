@@ -127,3 +127,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 82-022,longitude,-58.3747,,1915,https://en.wikipedia.org/wiki/Retiro_Mitre_railway_station,wikipedia,,
 82-022,railroad,Central Argentine Railway,,1915,https://en.wikipedia.org/wiki/Retiro_Mitre_railway_station,wikipedia,,
 82-022,how_it_ended,It has stayed in use ever since.,,1915,https://en.wikipedia.org/wiki/Retiro_Mitre_railway_station,wikipedia,,
+82-023,event_date,1912-01,,1912,https://dialnet.unirioja.es/descarga/articulo/8554877.pdf,book,,
+82-023,place,Argentina,,1912,https://dialnet.unirioja.es/descarga/articulo/8554877.pdf,book,,
+82-023,country,Argentina,,1912,https://dialnet.unirioja.es/descarga/articulo/8554877.pdf,book,,
+82-023,railroad,British-owned railways of Argentina,,1912,https://dialnet.unirioja.es/descarga/articulo/8554877.pdf,book,,
+82-023,how_it_ended,The union spent its funds and dismissed men waited years for their jobs.,,1912,https://dialnet.unirioja.es/descarga/articulo/8554877.pdf,book,Después de la huelga han aparecido algunas organizaciones amarillas fomentadas por las empresas.,"After the strike some yellow organisations have appeared, promoted by the companies."

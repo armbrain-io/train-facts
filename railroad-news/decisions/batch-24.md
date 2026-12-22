@@ -36,3 +36,11 @@
 - 24-046: credit code OAK-1884-1011 (paper not named in full); dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
 - no report from the time found: 24-046
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 24-007, 24-030. Earlier lines above that admit such details are superseded.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 24-030. Earlier lines above that admit such details are superseded.
+- Removed 24-002, 24-003, 24-006, 24-041, 24-043: same events already recorded in batches 151 and 169.
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- Blocked or failing: chroniclingamerica.loc.gov and loc.gov, idnc.library.illinois.edu, newspapers.library.in.gov, d.lib.msu.edu (access limited).

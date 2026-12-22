@@ -53,3 +53,10 @@
 - 25-043: event date from the page. The second headline idea is changed: the war had not yet ended on 9 Aug 1945.
 - no report from the time found: 25-043
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 25-003, 25-020, 25-031. Earlier lines above that admit such details are superseded.
+- Removed 25-001, 25-007, 25-034: 25-001 and 25-007 are already in batch 170; 25-034 cut to bring the share of wrecks down.
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- Blocked: pubs.lib.uiowa.edu (bot check), left alone.

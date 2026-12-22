@@ -156,3 +156,43 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-031,place,Menton to Sospel,,1912,https://en.wikipedia.org/wiki/1912_in_rail_transport,wikipedia,Metre gauge electrified section of Tramways de Nice et du Littoral opens from Menton to Sospel.,
 41-031,country,France,,1912,https://en.wikipedia.org/wiki/1912_in_rail_transport,wikipedia,Metre gauge electrified section of Tramways de Nice et du Littoral opens from Menton to Sospel.,
 41-031,railroad,Tramways de Nice et du Littoral,,1912,https://en.wikipedia.org/wiki/1912_in_rail_transport,wikipedia,Metre gauge electrified section of Tramways de Nice et du Littoral opens from Menton to Sospel.,
+41-032,event_date,1881-08-15,,1881,https://en.wikipedia.org/wiki/1881_in_rail_transport,wikipedia,featuring the first tramway designed by Werner von Siemens.,
+41-032,place,Paris,,1881,https://en.wikipedia.org/wiki/1881_in_rail_transport,wikipedia,featuring the first tramway designed by Werner von Siemens.,
+41-032,country,France,,1881,https://en.wikipedia.org/wiki/1881_in_rail_transport,wikipedia,featuring the first tramway designed by Werner von Siemens.,
+41-032,railroad,electric tramway at the International Exposition of Electricity (Siemens),,1881,https://en.wikipedia.org/wiki/1881_in_rail_transport,wikipedia,featuring the first tramway designed by Werner von Siemens.,
+41-032,people_named,Werner von Siemens,,1881,https://en.wikipedia.org/wiki/1881_in_rail_transport,wikipedia,featuring the first tramway designed by Werner von Siemens.,
+41-032,how_it_ended,The line was removed after the exposition closed on 15 November.,,1881,https://en.wikipedia.org/wiki/1881_in_rail_transport,wikipedia,featuring the first tramway designed by Werner von Siemens.,
+41-033,event_date,1889-01-24,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,déclarant d'utilité publique,declaring it of public utility
+41-033,place,Paris (Belleville),,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,déclarant d'utilité publique,declaring it of public utility
+41-033,country,France,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,déclarant d'utilité publique,declaring it of public utility
+41-033,railroad,Belleville funicular tramway,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,déclarant d'utilité publique,declaring it of public utility
+41-034,event_date,1889-03-22,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon,opening of the section
+41-034,place,"Draguignan to Meyrargues, Provence",,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon,opening of the section
+41-034,country,France,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon,opening of the section
+41-034,railroad,Central-Var line,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon,opening of the section
+41-035,event_date,1892-07-25,,1892,https://en.wikipedia.org/wiki/1892_in_rail_transport,wikipedia,Tramway de Pithiviers à Toury opened in France.,
+41-035,place,Pithiviers to Toury,,1892,https://en.wikipedia.org/wiki/1892_in_rail_transport,wikipedia,Tramway de Pithiviers à Toury opened in France.,
+41-035,country,France,,1892,https://en.wikipedia.org/wiki/1892_in_rail_transport,wikipedia,Tramway de Pithiviers à Toury opened in France.,
+41-035,railroad,Tramway de Pithiviers à Toury,,1892,https://en.wikipedia.org/wiki/1892_in_rail_transport,wikipedia,Tramway de Pithiviers à Toury opened in France.,
+41-036,event_date,1900-07-01,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,Completion of a dual-gauge connection unifies Normandy's narrow-gauge Chemins de fer du Calvados.,
+41-036,place,Normandy,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,Completion of a dual-gauge connection unifies Normandy's narrow-gauge Chemins de fer du Calvados.,
+41-036,country,France,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,Completion of a dual-gauge connection unifies Normandy's narrow-gauge Chemins de fer du Calvados.,
+41-036,railroad,Chemins de fer du Calvados,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,Completion of a dual-gauge connection unifies Normandy's narrow-gauge Chemins de fer du Calvados.,
+41-037,event_date,1900-08-30,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne de chemin de fer de Plaisir-Grignon à Épône-Mézières,
+41-037,place,"Plaisir-Grignon to Épône-Mézières, near Paris",,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne de chemin de fer de Plaisir-Grignon à Épône-Mézières,
+41-037,country,France,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne de chemin de fer de Plaisir-Grignon à Épône-Mézières,
+41-038,event_date,1900-10-14,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne Montérolier-Buchy - Saint-Saëns,
+41-038,place,"Montérolier-Buchy to Saint-Saëns, Normandy",,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne Montérolier-Buchy - Saint-Saëns,
+41-038,country,France,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne Montérolier-Buchy - Saint-Saëns,
+41-038,railroad,Nord,,1900,https://fr.wikipedia.org/wiki/1900_dans_les_chemins_de_fer,wikipedia,ligne Montérolier-Buchy - Saint-Saëns,
+41-039,event_date,1910-01-09,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
+41-039,place,Paris,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
+41-039,country,France,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
+41-039,railroad,Paris Métro (line 4),,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture du tronçon central de la ligne 4 du métro de Paris,opening of the central section of line 4 of the Paris Métro
+41-040,event_date,1910-11-05,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture de la ligne 7 du métro de Paris de Porte de la Villette à Opéra,opening of line 7 of the Paris Métro from Porte de la Villette to Opéra
+41-040,place,Paris (Porte de la Villette to Opéra),,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture de la ligne 7 du métro de Paris de Porte de la Villette à Opéra,opening of line 7 of the Paris Métro from Porte de la Villette to Opéra
+41-040,country,France,,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture de la ligne 7 du métro de Paris de Porte de la Villette à Opéra,opening of line 7 of the Paris Métro from Porte de la Villette to Opéra
+41-040,railroad,Paris Métro (line 7),,1910,https://fr.wikipedia.org/wiki/1910_dans_les_chemins_de_fer,wikipedia,ouverture de la ligne 7 du métro de Paris de Porte de la Villette à Opéra,opening of line 7 of the Paris Métro from Porte de la Villette to Opéra
+41-019,people_named,Marie-Augustine Aguillard,,1895,https://en.wikipedia.org/wiki/Montparnasse_derailment,wikipedia,"had been standing in for her husband, a newspaper vendor, while he went to collect the evening newspapers.",
+41-019,how_it_ended,"The driver was given two months in prison and fined 50 francs, and a guard 25 francs. The sentences were later suspended.",,1895,https://en.wikipedia.org/wiki/Montparnasse_derailment,wikipedia,,
+41-019,injured,5 (this page); another page says passengers were only bruised,people,1895,https://en.wikipedia.org/wiki/Montparnasse_derailment,wikipedia,,

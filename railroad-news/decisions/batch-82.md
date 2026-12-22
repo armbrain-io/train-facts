@@ -35,3 +35,4 @@
 - 82 bribe: undated on the page, placed about 1863-64; kept as 1864, low.
 - 82 Retiro: opened 1 August 1915 per the page read.
 - Strikes: page12 list has only 1888 and 1917 in or near the period; the 1912 drivers' strike is still a lead.
+- The 1912 strike report quotes the union paper La Fraternidad as given in a later study; paper itself not opened, printed more than 30 days after the strike.

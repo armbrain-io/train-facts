@@ -1,0 +1,63 @@
+- no report from the time found: 36-001
+- 36-002: 23 January 1955 was a Sunday.
+- no report from the time found: 36-002
+- 36-003: the quote is the title of the report.
+- no report from the time found: 36-003
+- 36-004: no verbatim sentence obtained; 17 days counted from 28 May to 14 June.
+- no report from the time found: 36-004
+- no report from the time found: 36-005
+- 36-006: no verbatim sentence obtained.
+- no report from the time found: 36-006
+- no report from the time found: 36-007
+- no report from the time found: 36-008
+- no report from the time found: 36-009
+- no report from the time found: 36-010
+- 36-011: how a slip coach worked is explained by the writer and is not on the page.
+- no report from the time found: 36-011
+- no report from the time found: 36-012
+- 36-013: no verbatim sentence obtained; closure figure from Railnews.
+- no report from the time found: 36-013
+- no report from the time found: 36-014
+- no report from the time found: 36-015
+- no report from the time found: 36-016
+- no report from the time found: 36-017
+- no report from the time found: 36-018
+- 36-019: Railnews says timetables began using it from 1964.
+- no report from the time found: 36-019
+- no report from the time found: 36-020
+- no report from the time found: 36-021
+- 36-022: no verbatim sentence obtained.
+- no report from the time found: 36-022
+- 36-023: no verbatim sentence obtained.
+- no report from the time found: 36-023
+- 36-024: no verbatim sentence obtained.
+- no report from the time found: 36-024
+- 36-025: no verbatim sentence obtained.
+- no report from the time found: 36-025
+- no report from the time found: 36-026
+- no report from the time found: 36-027
+- no report from the time found: 36-028
+- no report from the time found: 36-029
+- 36-030: no verbatim sentence obtained.
+- no report from the time found: 36-030
+- no report from the time found: 36-031
+- no report from the time found: 36-032
+- 36-033: the page's sentence was read cut short; checker should read the rest.
+- no report from the time found: 36-033
+- no report from the time found: 36-034
+- no report from the time found: 36-035
+- no report from the time found: 36-036
+- no report from the time found: 36-037
+- no report from the time found: 36-038
+- no report from the time found: 36-039
+- no report from the time found: 36-040
+- no report from the time found: 36-041
+- 36-042: no verbatim sentence obtained.
+- no report from the time found: 36-042
+- no report from the time found: 36-043
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- searched, none found: newspaper reports of the time. Every record rests on a single later page, nearly all of them Wikipedia year pages. This batch most needs a second source.

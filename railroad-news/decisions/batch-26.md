@@ -65,3 +65,10 @@
 - 26-040: article says "Thursday" in the week before 9 Sept 2024 = 5 Sept.
 - 26-041: city of publication not on the page, taken as the county seat.
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 26-006, 26-020, 26-023. Earlier lines above that admit such details are superseded.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 26-002, 26-021, 26-040. Earlier lines above that admit such details are superseded.
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- Blocked: pubs.lib.uiowa.edu (bot check), left alone.

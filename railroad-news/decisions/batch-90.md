@@ -13,3 +13,24 @@
 - French reports come from entreprises-coloniales.fr, a site of typed or scanned-text press cuttings with paper and date. Scans of the pages themselves not viewed: confidence medium. One paper printed there as "La Journal industrielle" by the reader is taken to be La Journée industrielle.
 - Chdfer_Conakry-Niger.pdf failed to load; not retried.
 - Tsavo: the Spectator says the attacks ran from March to end December; filed as 1898-12 (year from general knowledge; the article is of 1900).
+- no report from the time found: 90-020
+- no report from the time found: 90-021
+- no report from the time found: 90-022
+- no report from the time found: 90-023
+- no report from the time found: 90-024
+- no report from the time found: 90-025
+- no report from the time found: 90-026
+- no report from the time found: 90-027
+- no report from the time found: 90-028
+- no report from the time found: 90-029
+- no report from the time found: 90-030
+- no report from the time found: 90-031
+- no report from the time found: 90-032
+- no report from the time found: 90-033
+- no report from the time found: 90-034
+- no report from the time found: 90-036
+- no report from the time found: 90-037
+- no report from the time found: 90-038
+- no report from the time found: 90-039
+- newspapers.lib.utah.edu returned a bot-protection page (Anubis): site skipped, not used. monitor.co.ug refuses automated reading: skipped.
+- Prince of Wales 1925: page says Good Friday and landing on 9 April 1925; Good Friday 1925 was 10 April, but month precision kept.

@@ -74,3 +74,12 @@
 - no report from the time found: 35-042
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 35-001, 35-004, 35-005, 35-006, 35-009, 35-015, 35-016, 35-017, 35-023, 35-024, 35-025, 35-026, 35-028, 35-029, 35-030, 35-032, 35-034, 35-036, 35-037, 35-042. Earlier lines above that admit such details are superseded.
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 35-002, 35-007, 35-014, 35-020, 35-021, 35-031, 35-034, 35-038, 35-041. Earlier lines above that admit such details are superseded.
+- 35-011: date now rests on The Spectator of Saturday 8 October 1904, which says "Monday" = 3 October 1904. A second Welsh-page report had already been read; first_reported is the earliest dated report opened, not the first printed.
+- 35-012: the year 1905 is worked out, not printed; a search found no page confirming it. Treat the date as unproven.
+- Removed 35-026: thin wreck entry cut to bring the share of wrecks down.
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- Most records rest on one Wikipedia year page each.

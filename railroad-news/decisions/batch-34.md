@@ -68,3 +68,10 @@
 - Blocked: newspapers.library.wales search and some issue pages (robots rules); article pages open.
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 34-002, 34-004, 34-008, 34-010, 34-011, 34-012, 34-019, 34-020, 34-024, 34-027, 34-035, 34-037, 34-038, 34-040. Earlier lines above that admit such details are superseded.
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 34-005, 34-009, 34-010, 34-011, 34-015, 34-017, 34-018, 34-020, 34-021, 34-023, 34-025, 34-026, 34-032, 34-038, 34-040. Earlier lines above that admit such details are superseded.
+- Removed 34-015, 34-019, 34-027: 34-015 already in batch 158; 34-019 and 34-027 were thin wreck entries cut to bring the share of wrecks down.
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- Most openings rest on one Wikipedia year page each.

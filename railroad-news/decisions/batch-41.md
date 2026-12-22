@@ -54,3 +54,19 @@
 - no report from the time found: 41-031
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 41-001, 41-002, 41-006, 41-013, 41-015, 41-016, 41-019, 41-021, 41-022, 41-028. Earlier lines above that admit such details are superseded.
 - CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 41-002, 41-003, 41-007, 41-010, 41-016, 41-021, 41-022, 41-029. Earlier lines above that admit such details are superseded.
+- no report from the time found: 41-032
+- no report from the time found: 41-033
+- no report from the time found: 41-034
+- no report from the time found: 41-035
+- no report from the time found: 41-036
+- no report from the time found: 41-037
+- no report from the time found: 41-038
+- no report from the time found: 41-039
+- no report from the time found: 41-040
+- Quotes were read through the fetch tool, which passes a page through a small model. They were asked for word for word but none was compared with the page by eye; long sentences sometimes came back cut short. Machine-read newspaper text can hold scanning slips. Scans not viewed for any newspaper record.
+- One quote is repeated on every fact row of a record. It supports the main event and not always the field on that row.
+- Latitude and longitude are blank except where an opened page printed them.
+- Commons file pages would not open, so there are few or no picture rows.
+- Not checked by a second person or session.
+- Accident details come from French Wikipedia lists that cite newspapers of the day; none of those papers was opened. Gallica and Retronews not tried.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 41-019. Earlier lines above that admit such details are superseded.
