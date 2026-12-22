@@ -13,3 +13,6 @@
 - 75-002: deaths are for the whole construction, not for the day. A bombing on 13 February 1945 was left out because the article marks that claim as failing verification.
 - 75-003 is wartime bombing, filed as wreck because no other type fits; two of five are wrecks, over the one-quarter guide.
 - All five are about one railway. Nothing yet for Burma, Indochina or the Philippines.
+
+- Second pass, 22 Dec from 08:26 UTC. 75 Kabeu 1938: the page is an English translation of a two-part article in L'Effort, Hanoi, 17 and 24 June 1938; the original French was not given, so the quote is the translation. Two different tolls stand in the page.
+- Indochina openings rest on one railway historian's site; no report from the time found.

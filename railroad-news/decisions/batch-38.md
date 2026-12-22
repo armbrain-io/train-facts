@@ -42,3 +42,12 @@
 - no report from the time found: 38-032
 - 38-032: total for June to December 1922, filed at December.
 - https://kennys.ie/old-galway/1231-86the-royals-in-galway-1903 opened: gives 30 August 1903 and calls the visitor Prince of Wales, though he was already king and other pages put the visit in July; not used for a record.
+
+- no report from the time found: 38-033
+- 38-033: the page says Sunday 7 September 1878, but 7 September was a Saturday, so month precision only.
+- 38-033: the two papers of the time are quoted at second hand, so no reports row.
+
+- no report from the time found: 38-034
+- 38-034: from the recollections of a retired station manager; railway company not named on the page: check.
+- no report from the time found: 38-035
+- 38-035: the page gives only the year of the visit.

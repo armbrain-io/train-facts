@@ -38,19 +38,20 @@
 - 22-019: event is the telling of the story, in the paper of 9 May 1963
 - no report from the time found: 22-020
 - no report from the time found: 22-021
-- 22-021: "thirteen years" and "vice president" are not on the page: see fix
 - no report from the time found: 22-022
 - 22-022: filed under the engine's home base
 - no report from the time found: 22-023
 - 22-023: year 1976 inferred from context by the reader of the page
 - 22-023: place is the area of the program, exact shop not given
-- 22-023: "still in pieces" is loose
 - no report from the time found: 22-024
 - 22-024: no exact sentence kept from the page
-- 22-024: "for the day" is loose: the page says renamed Clinchfield 676
 - scan not viewed: 22-025 (machine-read text)
 - 22-025: first initial W. E. from his son "W. E. Jr."
 - 22-025: date is the month of the paper
 - no report from the time found: 22-026
 - 22-026: the magazine is openly on the side of the company
 - 22-026: "hardly slowed down": the page says business reached about 90 percent of the level before the strike
+- scan not viewed: 22-027 (machine-read text)
+- 22-027: "Tuesday" before Thursday 12 November 1970 is 10 November
+- 22-027: "copy" (replica) is general knowledge; the page says train from yesterday
+- 22-027: the ID of the paper's headline is machine-read: Rest is Best

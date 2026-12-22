@@ -31,3 +31,9 @@
 - no report from the time found: 18-015
 - 18-015: known from a wire story of 17 September 1986, not a report from the time of the event
 - scan not viewed: 18-016 (machine-read text)
+- scan not viewed: 18-017 (machine-read text)
+- 18-017: Sunday before Thursday 26 April 1956 is 22 April
+- scan not viewed: 18-018 (machine-read text)
+- 18-018: "tomorrow" in the paper of 15 October 1948 is 16 October
+- scan not viewed: 18-019 (machine-read text)
+- 18-019: "Tuesday" before Wednesday 21 October 1981 is 20 October

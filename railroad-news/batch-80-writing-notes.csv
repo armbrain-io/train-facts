@@ -2,3 +2,11 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 80-001,A ceremonial steam train had reached Prague and was met with cannon fire.,The engineer who planned the line died after an inspection ride on track still being built.,,Guns greet the steam train at Prague's walls (new); Prague joined to Vienna by rail (new); Young engineer's line reaches the city (new),"proud, then sad",track,medium
 80-002,An express had fallen from a viaduct outside Budapest after an explosion.,One of the supposed survivors had planted the bomb himself.,,Night express hurled from viaduct (new); Suitcase bomb wrecks Vienna train (new); Passenger who walked away was the bomber (new),grim,track,medium
 80-003,Railway workers in Lublin had stopped work.,The story that strikers welded an engine to the track is described as a legend.,,"Rails go quiet at Lublin (new); Repairmen down tools over mud and pay (new); One junction stops, two armies wait (new)",tense,workers,medium
+80-004,Silesia had its first train.,,,BRESLAU HAS A RAILWAY (new) | TO OHLAU AND BACK BY STEAM (new) | SILESIA GETS UP STEAM (new),proud,building,low
+80-005,,,iron road,"WARSAW’S IRON ROAD BEGINS (new) | NEXT STOP VIENNA, ONE DAY (new) | OUT TO GRODZISK BY STEAM (new)",proud,building,low
+80-006,The two banks were joined by rail.,,,TRAINS OVER THE VISTULA (new) | WARSAW’S TWO BANKS MEET (new) | IRON BRIDGE OPENS (new),proud,building,low
+80-007,,,superheated steam,"HOTTER STEAM, STRONGER ENGINE (new) | SCHMIDT’S NEW BOILER TRICK (new) | STETTIN BUILDS A WONDER (new)",curious,power,low
+80-008,The office had new masters.,,Directorate,"RAILWAYMEN TAKE THE HEAD OFFICE (new) | KRAKÓW CHANGES TRAINS, AND EMPIRES (new) | POLES AT THE CONTROLS (new)",excited,workers,low
+80-009,,,EKD,"ELECTRIC TRAIN FOR WARSAW (new) | SUBURBS GO ELECTRIC (new) | NO COAL, NO SMOKE (new)",proud,passengers,low
+80-010,War had come by rail.,,armoured train,RAILWAYMEN STOP AN ARMOURED TRAIN (new) | THE SWITCHMAN WHO WOULD NOT (new) | BRIDGE BLOWN IN THE ENEMY’S FACE (new),dramatic,workers,low
+80-011,,,PKP,"POLAND GETS RUINED RAILWAYS (new) | HANDED OVER, IN PIECES (new) | WHO WILL MEND THE LINES? (new)",serious,building,low

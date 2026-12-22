@@ -3,3 +3,22 @@
 - no report from the time found: 42-001 to 42-006. All rest on Wikipedia, so confidence is low.
 - 42-004 coordinates come from the Wikipedia article (50 27 57 N, 2 58 26 E), turned into decimals. "Injured 4" counts the attacker.
 - 42-003 filed as scandal (sabotage), not wreck.
+
+- no report from the time found: 42-007
+- no report from the time found: 42-008
+- 42-008: deportation facts belong in what_came_out_later; treat them gravely and never as a game mechanic.
+- no report from the time found: 42-009
+- 42-009: the page gives the year.
+- no report from the time found: 42-010
+- no report from the time found: 42-011
+- 42-011: the page gives 1995 only.
+- no report from the time found: 42-012
+- no report from the time found: 42-013
+- 42-013: place: the page does not name the line of the record; the eastern line is general knowledge.
+- no report from the time found: 42-014
+- 42-014: "cheap seats and few extras" explains "budget"; headline price jokes are colour.
+- no report from the time found: 42-015
+- no report from the time found: 42-016
+- 42-016: cause not given on the page; the third headline idea is a question.
+- no report from the time found: 42-017
+- sncf timeline page dates the 515.3 km/h run to 1991; other sources say May 1990: not used.

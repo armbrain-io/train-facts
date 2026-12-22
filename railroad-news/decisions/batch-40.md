@@ -19,3 +19,9 @@
 - No pictures searched for (limit reached first). Coordinates filled only for the two wreck sites, from the Wikipedia pages; not checked on a map.
 - No second newspaper was opened for any event, so no disagreeing newspaper reports are recorded.
 - No separate checker was run: this session has no Agent tool.
+
+- no report from the time found: 40-009
+- no report from the time found: 40-010
+- 40-010: "mill owners" is general knowledge.
+- no report from the time found: 40-011
+- no report from the time found: 40-012

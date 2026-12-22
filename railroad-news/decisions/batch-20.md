@@ -60,3 +60,24 @@
 - no report from the time found: 20-028
 - no report from the time found: 20-029
 - no report from the time found: 20-030
+- scan not viewed: 20-031 (machine-read text)
+- 20-031: railroad named from the line through Langley (South Carolina Railway): the page as read did not name it; check
+- 20-031: the reading gives both "from Charleston" and "left Aiken"
+- scan not viewed: 20-032 (machine-read text)
+- 20-032: railroad as for the Langley record
+- scan not viewed: 20-033 (machine-read text)
+- 20-033: no clean sentence read for this item
+- scan not viewed: 20-034 (machine-read text)
+- 20-034: killed 0: the page as read reports panic and no deaths on this train
+- scan not viewed: 20-035 (machine-read text)
+- 20-035: no clean sentence read for this item
+- scan not viewed: 20-036 (machine-read text)
+- 20-036: "Wednesday" before Friday 26 February 1892 is 24 February
+- 20-036: "one line" is loose
+- scan not viewed: 20-037 (machine-read text)
+- 20-037: the item is credited to the Augusta Evening News
+- 20-037: whether it was built was not checked
+- 20-037: the superlative is the paper's own words
+- scan not viewed: 20-038 (machine-read text)
+- 20-036: "Wednesday" before Friday 26 February 1892 is 24 February
+- 20-038: who gave the order was not clear in what was read

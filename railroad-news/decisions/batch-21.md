@@ -30,6 +30,35 @@
 - scan not viewed: 21-015 (machine-read text)
 - scan not viewed: 21-016 (machine-read text)
 - no report from the time found: 21-017
-- 21-017: "back of a regular train" follows the page: southbound train 38
 - 21-017: no exact sentence kept from the page
 - no report from the time found: 21-018
+- scan not viewed: 21-019 (machine-read text)
+- 21-019: headline rebuilt from garbled machine-read text; check against the scan
+- 21-019: no final outcome read
+- scan not viewed: 21-020 (machine-read text)
+- 21-020: headline rebuilt from garbled machine-read text
+- 21-020: whether the safe had been opened was not read
+- 21-020: "few feet": about five feet
+- scan not viewed: 21-021 (machine-read text)
+- 21-021: railroad not named on the page
+- 21-021: killed 0 because the headline and story give only two wounded
+- scan not viewed: 21-022 (machine-read text)
+- scan not viewed: 21-023 (machine-read text)
+- 21-023: company statement, one-sided; view against means against the strike
+- scan not viewed: 21-024 (machine-read text)
+- 21-024: 7 September 1922 was a Thursday
+- no report from the time found: 21-025
+- 21-025: local history article resting on The Atlanta Georgian of 2 March 1907, which was not opened: no row in reports
+- 21-025: no report from the time opened
+- scan not viewed: 21-026 (machine-read text)
+- 21-026: announced for "next Monday"; that it came was not checked
+- 21-026: headline from machine-read text: TRAIT is TRAIN
+- scan not viewed: 21-027 (machine-read text)
+- 21-027: whether it was built was not checked
+- scan not viewed: 21-028 (machine-read text)
+- 21-028: the page gives his birth as 29 May 1820 and his age as 89, which do not agree
+- 21-028: the item is credited to the Monroe Journal
+- scan not viewed: 21-029 (machine-read text)
+- 21-029: name of the paper not given in what was read
+- scan not viewed: 21-030 (machine-read text)
+- 21-030: dateline Fairfax, 20 December

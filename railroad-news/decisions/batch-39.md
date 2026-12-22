@@ -70,3 +70,7 @@
 - no report from the time found: 39-043
 - 39-043: the Echo text says 16 October, its photo caption 6 October, and RTÉ says September 1923; the text date is used.
 - no report from the time found: 39-044
+
+- no report from the time found: 39-045
+- 39-045: date and the retirement detail from a retired station manager's recollection; RTÉ's page is undated.
+- 39-045: "steel coaches credited" comes from an opened forum thread (irishrailwaymodeller.com topic 17694).

@@ -33,3 +33,12 @@
 - 46-010: New-York Tribune of 20 September 1871 is in the leads, not opened
 - no report from the time found: 46-010
 - oregonnews.uoregon.edu: its page text opened, but its search page asks for a human check (Turnstile); left alone. loc.gov showed a Cloudflare check; not waited out because the window is shared. WebSearch was rate limited (429) all through 06:20-06:35 UTC. Gazzetta Ufficiale PDFs show no text in the browser and paging by screenshot is not workable in a shared window.
+
+- no report from the time found: 46-011
+- no report from the time found: 46-012
+- no report from the time found: 46-013
+- no report from the time found: 46-014
+- 46-014: gondoliers headline is colour.
+- no report from the time found: 46-015
+- no report from the time found: 46-016
+- no report from the time found: 46-017
