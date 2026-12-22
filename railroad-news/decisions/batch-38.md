@@ -66,3 +66,5 @@
 
 - Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.
 - Check, 2026-12-22 10:47 UTC: all 39 records rechecked against reopened pages. 38-023 moved to December 1920, 38-033 to 8 September 1878, 38-039 to Lispole Viaduct. 38-024 is the same event as 153-010 (not merged).
+
+- 2026-12-22: status back to checking: facts moved in from a merged duplicate record have not been reopened at their source.

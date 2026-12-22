@@ -2,8 +2,8 @@
 
 Updated 2026-12-22 11:49 UTC. Batches not marked done are unchecked. Counts cover batch-NN.csv files only.
 
-- batches done: 47
-- batches not done: 133
+- batches done: 45
+- batches not done: 135
 - records: 3679
 - removed: 46
 - events with a report from the time: 768
