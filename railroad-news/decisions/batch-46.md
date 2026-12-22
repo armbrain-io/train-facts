@@ -9,3 +9,27 @@
 - 46-001: killed, injured, first-clash and outcome figures come from the fetch tool's summary of the opened gazette page, not from verbatim text; exact_quote left empty for them. No second source opened. Re-read before use.
 - 46-002: rests on one Wikipedia page; no newspaper report opened.
 - At 06:03 UTC the proxy answered: web-fetch budget exhausted (400 per hour, shared by every agent), do not retry in a loop. Fetching stopped there. Batch is unfinished: 2 records of 40. Status set to open, not checking. No checker run.
+- 46-003: rests on one Wikipedia page
+- no report from the time found: 46-003
+- 46-004: exact festival day not given by the source; year precision
+- 46-004: rests on one Wikipedia page
+- no report from the time found: 46-004
+- 46-005: event ran over 7-8 April; filed under the first day
+- 46-005: filed as storm because no eruption type exists
+- 46-005: rests on one Wikipedia page
+- no report from the time found: 46-005
+- 46-006: rests on one Wikipedia page
+- no report from the time found: 46-006
+- 46-007: what_was_known_that_day is kept general: no 1893 report opened
+- 46-007: the page names Filippello and Fontana as killers; court outcome for them not checked
+- 46-007: rests on one Wikipedia page
+- no report from the time found: 46-007
+- 46-008: Il Messaggero of 14 August 1900 is cited by the page but was not opened
+- 46-008: the page itself doubts whether the stopped train was an accelerato or a direttissimo
+- no report from the time found: 46-008
+- 46-009: tunnel crosses the France-Italy border; filed under Italy
+- 46-009: rests on one Wikipedia page
+- no report from the time found: 46-009
+- 46-010: New-York Tribune of 20 September 1871 is in the leads, not opened
+- no report from the time found: 46-010
+- oregonnews.uoregon.edu: its page text opened, but its search page asks for a human check (Turnstile); left alone. loc.gov showed a Cloudflare check; not waited out because the window is shared. WebSearch was rate limited (429) all through 06:20-06:35 UTC. Gazzetta Ufficiale PDFs show no text in the browser and paging by screenshot is not workable in a shared window.

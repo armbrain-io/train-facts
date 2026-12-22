@@ -12,3 +12,18 @@
 - 48-001 to 48-005 lack coordinates except 48-004 (none looked up). Pictures: none searched (limit).
 - Odd/funny records: only 48-001; the target of 5 was not met.
 - Not checked by a second agent (no Agent tool).
+- 48-006: the page gives this date for the Perruca tunnel; its ceremony section was not read
+- 48-006: rests on one Wikipedia page
+- no report from the time found: 48-006
+- 48-007: year 1880 taken from the page's run of dates (27 April and 19 May 1880 just before); 27 June 1880 was a Sunday, which agrees
+- 48-007: rests on one Wikipedia page
+- no report from the time found: 48-007
+- 48-008: rests on one Wikipedia page
+- no report from the time found: 48-008
+- 48-009: scan not viewed; machine-read columns are interleaved, so quotes are short fragments copied as they stand
+- 48-009: headline read from OCR "PLUNOE OFF BRIDOE"; a second heading was too garbled to use
+- 48-009: the report says the train fell "last night" with no usable date line, so month precision only; the village name comes from the earlier-opened Wikipedia accident list
+- 48-010: the source does not say why the crowd was there or which royals travelled; not guessed
+- 48-010: rests on one Wikipedia list
+- no report from the time found: 48-010
+- oregonnews.uoregon.edu: its page text opened, but its search page asks for a human check (Turnstile); left alone. loc.gov showed a Cloudflare check; not waited out because the window is shared. WebSearch was rate limited (429) all through 06:20-06:35 UTC. Gazzetta Ufficiale PDFs show no text in the browser and paging by screenshot is not workable in a shared window.
