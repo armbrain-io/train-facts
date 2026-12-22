@@ -2,7 +2,10 @@
 
 Usage: python3 money-and-cargo/tools/build.py /path/to/batch_data.py
 The data file sets BATCH (int), SOURCES {key: (link, source_type)}, TABLES {key: (source, context_quote)},
-RECORDS [(type, table, row_quote, {field: value})] and NOTES [dict].
+RECORDS [(type, table, row_quote, {field: value, "_q": {field: quote}})] and NOTES [dict].
+Each quote must be copied word for word. For year, amount, distance and for names (railroad, cargo, places,
+job, class, item) the quote used has to contain the value; give a per-field quote in "_q" when the row and
+table quotes do not. Once a batch is checked, do not rebuild it from its old data file.
 """
 import csv, glob, os, runpy, sys, datetime, zoneinfo
 
@@ -47,6 +50,15 @@ def converted(kind, r):
             out.append(("amount_converted", f"{float(a)/1.609344:.3f}", f"{cur} per kilometer"))
     return out
 
+CHECKED = ("year","amount","distance","railroad","cargo","from_place","to_place","job","class","item")
+
+def holds(quote, field, value):
+    q, v = quote.lower(), value.lower()
+    if field in ("year","amount","distance"):
+        return v in q.replace(",", "")  or v in q
+    words = [w.strip(".,()") for w in v.split() if len(w.strip(".,()")) > 3] or [v]
+    return any(w in q for w in words)
+
 def main():
     d = runpy.run_path(sys.argv[1])
     n = d["BATCH"]
@@ -65,7 +77,8 @@ def main():
         src_key, ctx = d["TABLES"][table]
         link, stype = d["SOURCES"][src_key]
         rid = f"{PREFIX[kind]}-{n:03d}-{len(out[kind])+1:03d}"
-        bad = set(fields) - set(cols)
+        own = fields.get("_q", {})
+        bad = set(fields) - set(cols) - {"_q"}
         if bad:
             problems.append(f"{rid}: unknown fields {bad}")
         r = {c: str(fields.get(c, "")) for c in cols}
@@ -82,9 +95,16 @@ def main():
         for c in cols:
             if c in ("id", "summary") or r[c] == "":
                 continue
+            choices = [own[c]] if c in own else ([row_quote, ctx] if c in ("amount", "year", "distance") else [ctx, row_quote])
+            quote = next((q for q in choices if c not in CHECKED or holds(q, c, r[c])), None)
+            if quote is None:
+                problems.append(f"{rid}: no quote holds {c}={r[c]}")
+                continue
+            if len(quote.split()) >= 40:
+                problems.append(f"{rid}: {c} quote too long")
             facts.append({"id": rid, "field": c, "value": r[c], "unit": unit_for.get(c, ""), "year": r["year"],
-                          "source_link": link, "source_type": stype,
-                          "exact_quote": row_quote if c in ("amount", "year") else ctx, "english_translation": ""})
+                          "source_link": link, "source_type": stype, "exact_quote": quote,
+                          "english_translation": own.get("english_" + c, own.get("english", ""))})
         for field, value, unit in converted(kind, r):
             facts.append({"id": rid, "field": field, "value": value, "unit": unit, "year": r["year"],
                           "source_link": link, "source_type": "converted", "exact_quote": row_quote, "english_translation": ""})
