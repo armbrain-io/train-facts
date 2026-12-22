@@ -20,3 +20,6 @@
 - 50-043: "am 27. d.M." read as 27 September 1912, since the issue is dated 10 October. The page reader gave the same date. The paper's "strange picture" was not explained in the text returned.
 - 50-046: "Dienstag" for the committee sitting, probably 6 January 1914; filed by month only.
 - No coordinates: no map source was opened. No pictures: searched none, budget gone.
+
+## Independent check 22 Dec 2026 11:31 UTC
+Every record rechecked with WebFetch (answers come through a small model; the newspaper issues were read as machine-read text, first 100,000 characters each, scans not viewed, so 50-033 to 50-046 stay low confidence). The strange picture at Stadlau (50-043) is now explained: several hundred train attendants in uniform protesting on the platform. 50-041: the paper says some railwaymen died on the spot, with no number. No duplicates found by date and country.
