@@ -5,7 +5,7 @@ batch,status,last updated,records kept,records removed
 04,checking,2026-12-22T06:02:38Z,24,0
 05,working,2026-12-22T06:28Z,11,0
 06,checking,2026-12-22T06:10Z,32,0
-07,checking,2026-12-22T07:14:16Z,48,0
+07,checking,2026-12-22T07:44:37Z,48,2
 08,checking,2026-12-22T07:14:16Z,35,0
 09,checking,2026-12-22T06:06Z,13,0
 10,checking,2026-12-22T06:14:37Z,18,0
@@ -85,6 +85,7 @@ batch,status,last updated,records kept,records removed
 167,open,2026-12-22T07:03Z,12,0
 168,open,2026-12-22T07:03Z,12,0
 169,open,2026-12-22T07:03Z,29,0
+17,open,2026-12-22T07:44:28Z,0,0
 170,open,2026-12-22T07:03Z,16,0
 171,open,2026-12-22T07:03Z,6,0
 172,open,2026-12-22T07:03Z,0,0
@@ -95,8 +96,12 @@ batch,status,last updated,records kept,records removed
 177,open,2026-12-22T07:03Z,4,0
 178,open,2026-12-22T07:03Z,2,0
 179,open,2026-12-22T07:03Z,0,0
+18,open,2026-12-22T07:44:28Z,0,0
 180,open,2026-12-22T07:03Z,1,0
 19,working,2026-12-22T06:28Z,6,0
+20,working,2026-12-22T07:44:28Z,27,0
+21,open,2026-12-22T07:44:28Z,1,0
+22,open,2026-12-22T07:44:28Z,0,0
 23,working,2026-12-22T06:29Z,31,0
 24,working,2026-12-22T07:13:28Z,46,0
 25,working,2026-12-22T07:21:56Z,43,0
@@ -112,8 +117,10 @@ batch,status,last updated,records kept,records removed
 38,working,2026-12-22T06:31:58Z,7,0
 39,working,2026-12-22T06:31:58Z,4,0
 40,checking,2026-12-22 06:14 UTC,8,0
+41,working,2026-12-22T07:38:48Z,31,0
 42,working,2026-12-22T06:25Z,6,0
 43,open,2026-12-22T06:03Z,1,0
+44,working,2026-12-22T07:42:27Z,32,0
 45,working,2026-12-22T06:25Z,4,0
 46,working,2026-12-22T06:33Z,10,0
 47,open,2026-12-22 06:07 UTC,1,0
@@ -151,8 +158,8 @@ batch,status,last updated,records kept,records removed
 81,working,2026-12-22T07:22Z,27,0
 82,working,2026-12-22T07:27Z,22,0
 83,open,2026-12-22T06:03Z,4,0
-84,working,2026-12-22T07:32Z,11,0
-85,working,2026-12-22T07:32Z,6,0
+84,working,2026-12-22T07:38Z,20,0
+85,working,2026-12-22T07:38Z,16,0
 86,checking,2026-12-22T07:06Z,11,5
 87,checking,2026-12-22T07:06Z,19,1
 88,checking,2026-12-22T07:06Z,11,1

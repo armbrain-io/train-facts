@@ -1,0 +1,54 @@
+- 41-001: first name of the minister and his office are common knowledge, not on the page.
+- no report from the time found: 41-001
+- 41-002: the page as read shows no day; month taken from the newspaper it cites (Le Figaro and La Presse, 30 August 1881), which was not opened. Machine summary of the page: check names and figures against the paper. The operating company is this researcher's reading of the route.
+- no report from the time found: 41-002
+- no report from the time found: 41-003
+- 41-004: the page as read shows no day; month taken from the newspaper it cites (Le Temps, 17 April 1883), which was not opened. Machine summary of the page: check names and figures against the paper. The paper's date may be that of the trial and not the crash.
+- no report from the time found: 41-004
+- 41-005: no verbatim sentence obtained.
+- no report from the time found: 41-005
+- 41-006: no verbatim sentence obtained.
+- no report from the time found: 41-006
+- no report from the time found: 41-007
+- 41-008: the page as read shows no day; month taken from the newspaper it cites (Le Petit Parisien, 3 and 5 December 1883), which was not opened. Machine summary of the page: check names and figures against the paper.
+- no report from the time found: 41-008
+- 41-009: the page as read shows no day; month taken from the newspaper it cites (Le Petit Parisien, 13 March 1886), which was not opened. Machine summary of the page: check names and figures against the paper.
+- no report from the time found: 41-009
+- no report from the time found: 41-010
+- 41-011: the page as read shows no day; month taken from the newspaper it cites (Le Figaro, 14 February 1889), which was not opened. Machine summary of the page: check names and figures against the paper.
+- no report from the time found: 41-011
+- 41-012: the page as read shows no day; month taken from the newspaper it cites (La Presse, 14 January 1890), which was not opened. Machine summary of the page: check names and figures against the paper.
+- no report from the time found: 41-012
+- 41-013: no verbatim sentence obtained; what a Mallet engine is comes from general knowledge.
+- no report from the time found: 41-013
+- 41-014: no verbatim sentence obtained.
+- no report from the time found: 41-014
+- 41-015: the page as read shows no day; month taken from the newspaper it cites (Le Figaro, 14 July 1891, and 17 February 1892 for the fine), which was not opened. Machine summary of the page: check names and figures against the paper.
+- no report from the time found: 41-015
+- 41-016: page gives "Sunday evening", July 1891, and cites Le Petit Journal of 28 July 1891 (Tuesday); the Sunday before is 26 July. Company taken from the line name. An English weekly on the same crash, The Spectator of 1 August 1891, was found but could not be opened.
+- no report from the time found: 41-016
+- 41-017: the page as read shows no day; month taken from the newspaper it cites (La Presse, 23 October 1891), which was not opened. Machine summary of the page: check names and figures against the paper.
+- no report from the time found: 41-017
+- 41-018: the page as read shows no day; month taken from the newspaper it cites (La Presse, 30 October 1895), which was not opened. Machine summary of the page: check names and figures against the paper.
+- no report from the time found: 41-018
+- 41-019: the French page calls the victim "a newspaper seller"; that she was a woman and the name of the square are common knowledge, not on the opened pages.
+- no report from the time found: 41-019
+- 41-020: the page as read shows no day; month taken from the newspaper it cites (Le Figaro, 25 November 1897), which was not opened. Machine summary of the page: check names and figures against the paper. Slope given as 33 per thousand.
+- no report from the time found: 41-020
+- 41-021: scan not viewed; quote keeps the scanning slips of the machine-read text ("bad" for "had"). Dateline Paris, 20 August.
+- 41-022: the page as read shows no day; month taken from the newspaper it cites (Le Matin, 30 September 1899), which was not opened. Machine summary of the page: check names and figures against the paper. Company taken from the location.
+- no report from the time found: 41-022
+- 41-023: the page's sentence was read cut off after "the world's first"; the rest must be checked.
+- no report from the time found: 41-023
+- 41-024: no verbatim sentence kept.
+- no report from the time found: 41-024
+- no report from the time found: 41-025
+- 41-026: eight stations from the French page for 1900.
+- no report from the time found: 41-026
+- 41-027: counts: line 1 (19 July), Étoile to Trocadéro (2 October), this branch.
+- no report from the time found: 41-027
+- 41-028: the smoke is the usual account; the page says only electric fire and 84 killed. "The Lights Went Out" is a headline idea without a source on the page.
+- no report from the time found: 41-028
+- no report from the time found: 41-029
+- no report from the time found: 41-030
+- no report from the time found: 41-031

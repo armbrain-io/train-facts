@@ -50,3 +50,4 @@
 - no report from the time found: 13-027
 - WebFetch hourly budget was short; batch stopped below 40
 - muse.jhu.edu chapter opened as an excerpt only
+- 13-025: summary reworded to what the opened page says

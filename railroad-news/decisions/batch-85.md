@@ -8,3 +8,13 @@
 - no report from the time found: 85-004
 - no report from the time found: 85-005
 - no report from the time found: 85-006
+- no report from the time found: 85-007
+- no report from the time found: 85-008
+- no report from the time found: 85-009
+- no report from the time found: 85-011
+- no report from the time found: 85-014
+- Second session (22 Dec 2026, 07:30 UTC on): records written; the first line is out of date.
+- 2007 collision: the report says "near Rio de Janeiro"; Nova Iguaçu comes from a search-result title only. New York Sun article is paywalled after its first paragraph.
+- 1985 Pantanal train: newspaper's own reprint of its 1985 report, not the original page.
+- Madureira 2015: the report of 1 August does not give the exact day; month used.
+- Goat's station printed "Botuju" by the reader; station name is Botujuru.

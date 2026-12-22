@@ -13,3 +13,15 @@
 - no report from the time found: 84-009
 - no report from the time found: 84-010
 - no report from the time found: 84-011
+- no report from the time found: 84-012
+- no report from the time found: 84-013
+- no report from the time found: 84-014
+- no report from the time found: 84-015
+- no report from the time found: 84-016
+- no report from the time found: 84-017
+- no report from the time found: 84-018
+- no report from the time found: 84-019
+- no report from the time found: 84-020
+- Second session (22 Dec 2026, 07:30 UTC on): records written; the first line is out of date.
+- Several openings rest on one hobby page (oocities.org, e_hist.htm) that gives years only: confidence medium at best, check against another source. Porongaba on that page read as Parangaba.
+- Porto Alegre line name is general knowledge. Madeira-Mamoré end points are general knowledge.

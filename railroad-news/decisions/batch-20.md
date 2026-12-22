@@ -1,0 +1,59 @@
+# Batch 20 decisions
+
+- no report from the time found: 20-001
+- no report from the time found: 20-002
+- 20-002: railroad inferred from the place and the paragraph
+- no report from the time found: 20-003
+- 20-003: headline idea "thirteen years": first section opened 1858 per the same encyclopedia
+- no report from the time found: 20-004
+- no report from the time found: 20-005
+- 20-005: "biggest gap" is my wording; check
+- no report from the time found: 20-006
+- 20-006: the quote is about completion of two lines the same year, not the merger itself
+- no report from the time found: 20-007
+- 20-007: "followed him" and the nomination are general knowledge, check
+- no report from the time found: 20-008
+- 20-008: "missed by the main line" is general knowledge about Washington, Arkansas; check
+- no report from the time found: 20-009
+- 20-009: only the year 1879 is given; month in the date column is corrected to year
+- 20-009: stagecoach detail is general knowledge, check
+- no report from the time found: 20-010
+- no report from the time found: 20-011
+- 20-011: railroad named from the paragraph on the Frisco line
+- no report from the time found: 20-012
+- 20-012: cotton purpose is general knowledge about Paramore, check
+- no report from the time found: 20-013
+- no report from the time found: 20-014
+- no report from the time found: 20-015
+- 20-015: railroad not named in what I read; Illinois Central from general knowledge, check
+- no report from the time found: 20-016
+- 20-016: Rube Smith's end not seen; wording in notes is loose
+- no report from the time found: 20-017
+- 20-017: "most wanted" is my wording; "in the street" to be checked
+- 20-018: machine-read text only, scan not viewed
+- 20-018: "Tuesday" before Thursday 5 November 1891 is 3 November
+- 20-019: machine-read text only, scan not viewed
+- 20-019: "Monday night" is 2 November 1891
+- 20-019: state set as South Carolina from the railroad; the paper says near Augusta
+- 20-020: machine-read text only, scan not viewed
+- 20-020: "brothers" is an assumption from the shared name; "Sunday" is 1 November 1891
+- 20-021: machine-read text only, scan not viewed
+- 20-022: machine-read text only, scan not viewed
+- 20-023: machine-read text only, scan not viewed
+- 20-023: winter season is my inference
+- no report from the time found: 20-024
+- no report from the time found: 20-025
+- gahistoricnewspapers.galileo.usg.edu: only the /ocr/ or ocr.txt page holds text; the plain page address gives metadata only
+- reports from the time are one Savannah Morning News page; the Arkansas records rest on the Encyclopedia of Arkansas
+- 20-015: railroad blanked, not on an opened page
+- 20-009: summary reworded to what the opened page says
+- 20-008: summary reworded to what the opened page says
+- 20-012: summary reworded to what the opened page says
+- 20-007: summary reworded to what the opened page says
+- 20-017: summary reworded to what the opened page says
+- 20-005: summary reworded to what the opened page says
+- no report from the time found: 20-026
+- 20-026: that the trestle gave way is my reading of the page; check
+- no report from the time found: 20-027
+- 20-027: notes wording "still burning when help came" is not on the page
+- stopped below 40 because the shared WebFetch budget ran out; status left at working

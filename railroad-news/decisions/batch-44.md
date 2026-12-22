@@ -1,0 +1,52 @@
+- 44-001: the training purpose is general knowledge about the military railway, not in the text read.
+- no report from the time found: 44-001
+- 44-002: year only on the page.
+- no report from the time found: 44-002
+- 44-003: "first" is the source's word, quoted. Maker and that visitors rode are general knowledge.
+- no report from the time found: 44-003
+- no report from the time found: 44-004
+- 44-005: that the line ran on arches above the streets is general knowledge.
+- no report from the time found: 44-005
+- no report from the time found: 44-006
+- 44-007: the German history site places the picture in Alsace; other pages place Hugstetten in Baden. Wikipedia's two lists give 230 and 225 injured.
+- no report from the time found: 44-007
+- 44-008: "holiday" and the line name are the usual account; the page says a crowd out of control. 2 Sept 1883 was a Sunday.
+- no report from the time found: 44-008
+- no report from the time found: 44-009
+- no report from the time found: 44-010
+- 44-011: place is the company's home city from general knowledge; the page names only Prussia.
+- no report from the time found: 44-011
+- 44-012: "largest in the world" is claimed by the Wikipedia year page as read by the fetch tool.
+- no report from the time found: 44-012
+- 44-013: other accounts give earlier dates for parts of the line; the page gives this date for the whole.
+- no report from the time found: 44-013
+- 44-014: no verbatim sentence obtained; its winding course is general knowledge.
+- no report from the time found: 44-014
+- no report from the time found: 44-015
+- no report from the time found: 44-016
+- 44-017: wikiwand is a copy of Wikipedia.
+- no report from the time found: 44-017
+- no report from the time found: 44-018
+- 44-019: railway not named on the page.
+- no report from the time found: 44-019
+- 44-020: the date of the Zoo station is from the Charlottenburg chronicle used in other records.
+- no report from the time found: 44-020
+- 44-021: page gives the date without the maker.
+- no report from the time found: 44-021
+- 44-022: "world record" is the source's claim, quoted.
+- no report from the time found: 44-022
+- 44-023: filed as storm for want of a fire value.
+- no report from the time found: 44-023
+- no report from the time found: 44-024
+- 44-025: "first" is quoted from the source.
+- no report from the time found: 44-025
+- no report from the time found: 44-026
+- no report from the time found: 44-027
+- 44-028: "never before" is the railroad company's own claim.
+- no report from the time found: 44-028
+- no report from the time found: 44-029
+- no report from the time found: 44-030
+- 44-031: the page calls them Finnish jägers.
+- no report from the time found: 44-031
+- 44-032: the chronicle speaks of all traffic.
+- no report from the time found: 44-032

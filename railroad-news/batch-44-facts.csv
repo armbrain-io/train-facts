@@ -1,0 +1,147 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+44-001,event_date,1875-10-15,,1875,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,it was opened on 15 October 1875.,
+44-001,place,"Schöneberg, Berlin, to Kummersdorf",,1875,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,it was opened on 15 October 1875.,
+44-001,country,Germany,,1875,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,it was opened on 15 October 1875.,
+44-001,railroad,Royal Prussian Military Railway,,1875,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,it was opened on 15 October 1875.,
+44-002,event_date,1877,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
+44-002,place,"Westend, Charlottenburg",,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
+44-002,country,Germany,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
+44-002,railroad,Berlin Ringbahn,,1877,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Ringbahnhof Westend wird dem Verkehr übergeben.,Westend ring station is opened to traffic.
+44-003,event_date,1879-05-31,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
+44-003,place,Berlin (Trades Exposition),,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
+44-003,country,Germany,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
+44-003,railroad,Siemens & Halske demonstration line,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
+44-004,event_date,1879-08-01,,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
+44-004,place,"Hundekehle (Grunewald), near Berlin",,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
+44-004,country,Germany,,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
+44-004,railroad,line through the Grunewald,,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
+44-005,event_date,1882-02-07,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
+44-005,place,Berlin (Zoo station),,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
+44-005,country,Germany,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
+44-005,railroad,Berliner Stadtbahn,,1882,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Zoo und der Stadtbahn,Opening of Zoo station and of the city railway
+44-006,event_date,1882-05-15,,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Lehrter Stadtbahnhof, the precursor to the current Berlin Hauptbahnhof, opens in Germany.",
+44-006,place,Berlin (Lehrter Stadtbahnhof),,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Lehrter Stadtbahnhof, the precursor to the current Berlin Hauptbahnhof, opens in Germany.",
+44-006,country,Germany,,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Lehrter Stadtbahnhof, the precursor to the current Berlin Hauptbahnhof, opens in Germany.",
+44-006,railroad,Berliner Stadtbahn,,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Lehrter Stadtbahnhof, the precursor to the current Berlin Hauptbahnhof, opens in Germany.",
+44-007,event_date,1882-09-03,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
+44-007,place,"Hugstetten, Baden",,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
+44-007,country,Germany,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
+44-007,railroad,Baden State Railway,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
+44-007,killed,64,people,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
+44-007,injured,230 (another list gives 225),people,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
+44-007,how_it_ended,Poor upkeep and too much speed were blamed as well as the storm.,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
+44-008,event_date,1883-09-02,,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
+44-008,place,"Steglitz, near Berlin",,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
+44-008,country,Germany,,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
+44-008,railroad,Berlin to Potsdam line,,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
+44-008,killed,39,people,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
+44-008,injured,8 or more,people,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
+44-009,event_date,1886-05-05,,1886,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung der Dampfstraßenbahnlinie vom Zoo über den Kurfürstendamm,Opening of the steam tram line from the Zoo along the Kurfürstendamm
+44-009,place,Berlin (Zoo to the Kurfürstendamm),,1886,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung der Dampfstraßenbahnlinie vom Zoo über den Kurfürstendamm,Opening of the steam tram line from the Zoo along the Kurfürstendamm
+44-009,country,Germany,,1886,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung der Dampfstraßenbahnlinie vom Zoo über den Kurfürstendamm,Opening of the steam tram line from the Zoo along the Kurfürstendamm
+44-009,railroad,steam tramway,,1886,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung der Dampfstraßenbahnlinie vom Zoo über den Kurfürstendamm,Opening of the steam tram line from the Zoo along the Kurfürstendamm
+44-010,event_date,1886-07-01,,1886,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,two traffic controllers brings two trains onto the same track,
+44-010,place,"Würzburg, Bavaria",,1886,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,two traffic controllers brings two trains onto the same track,
+44-010,country,Germany,,1886,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,two traffic controllers brings two trains onto the same track,
+44-010,killed,16,people,1886,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,two traffic controllers brings two trains onto the same track,
+44-010,injured,70,people,1886,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,two traffic controllers brings two trains onto the same track,
+44-011,event_date,1886,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
+44-011,place,"Cologne, Prussia",,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
+44-011,country,Germany,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
+44-011,railroad,Rheinische Eisenbahngesellschaft; Prussian State Railways,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
+44-012,event_date,1888-08-18,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
+44-012,place,Frankfurt am Main,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
+44-012,country,Germany,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
+44-012,railroad,three railways sharing the new Central Station,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
+44-013,event_date,1889-11-04,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de chemin de fer des Fagnes,inauguration of the Fagnes railway line
+44-013,place,Aachen to Troisvierges,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de chemin de fer des Fagnes,inauguration of the Fagnes railway line
+44-013,country,Germany,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de chemin de fer des Fagnes,inauguration of the Fagnes railway line
+44-013,railroad,Vennbahn,,1889,https://fr.wikipedia.org/wiki/1889_dans_les_chemins_de_fer,wikipedia,inauguration de la ligne de chemin de fer des Fagnes,inauguration of the Fagnes railway line
+44-014,event_date,1890-05-20,,1890,https://en.wikipedia.org/wiki/1890_in_rail_transport,wikipedia,,
+44-014,place,"Wutach Valley, Baden",,1890,https://en.wikipedia.org/wiki/1890_in_rail_transport,wikipedia,,
+44-014,country,Germany,,1890,https://en.wikipedia.org/wiki/1890_in_rail_transport,wikipedia,,
+44-014,railroad,Wutach Valley Railway,,1890,https://en.wikipedia.org/wiki/1890_in_rail_transport,wikipedia,,
+44-015,event_date,1891-10-01,,1891,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,A special suburban fare was introduced on the line between Berlin and Zossen on 1 October 1891.,
+44-015,place,Berlin to Zossen,,1891,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,A special suburban fare was introduced on the line between Berlin and Zossen on 1 October 1891.,
+44-015,country,Germany,,1891,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,A special suburban fare was introduced on the line between Berlin and Zossen on 1 October 1891.,
+44-015,railroad,Royal Prussian Military Railway,,1891,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,A special suburban fare was introduced on the line between Berlin and Zossen on 1 October 1891.,
+44-016,event_date,1899-10-10,,1899,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,was founded on 10 October 1899.,
+44-016,place,Berlin,,1899,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,was founded on 10 October 1899.,
+44-016,country,Germany,,1899,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,was founded on 10 October 1899.,
+44-016,railroad,AEG; Siemens & Halske; research association,,1899,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,was founded on 10 October 1899.,
+44-016,how_it_ended,In October 1903 an AEG car reached 210.2 kilometers an hour.,,1899,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,was founded on 10 October 1899.,
+44-017,event_date,1900-10-24,,1900,https://www.wikiwand.com/en/Kaiserwagen,wikipedia,The Kaiserwagen (Emperor's car) is a carriage car built for the Wuppertal Schwebebahn (suspension railway) in 1900.,
+44-017,place,Wuppertal,,1900,https://www.wikiwand.com/en/Kaiserwagen,wikipedia,The Kaiserwagen (Emperor's car) is a carriage car built for the Wuppertal Schwebebahn (suspension railway) in 1900.,
+44-017,country,Germany,,1900,https://www.wikiwand.com/en/Kaiserwagen,wikipedia,The Kaiserwagen (Emperor's car) is a carriage car built for the Wuppertal Schwebebahn (suspension railway) in 1900.,
+44-017,railroad,Wuppertaler Schwebebahn,,1900,https://www.wikiwand.com/en/Kaiserwagen,wikipedia,The Kaiserwagen (Emperor's car) is a carriage car built for the Wuppertal Schwebebahn (suspension railway) in 1900.,
+44-017,people_named,Kaiser Wilhelm II; Empress Augusta Victoria,,1900,https://www.wikiwand.com/en/Kaiserwagen,wikipedia,The Kaiserwagen (Emperor's car) is a carriage car built for the Wuppertal Schwebebahn (suspension railway) in 1900.,
+44-018,event_date,1900-11-08,,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
+44-018,place,"Mühlheim am Main, near Offenbach",,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
+44-018,country,Germany,,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
+44-018,killed,12,people,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
+44-018,injured,4,people,1900,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Rear-end collision under heavy fog,
+44-019,event_date,1901-12-06,,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
+44-019,place,Frankfurt am Main (Central Station),,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
+44-019,country,Germany,,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
+44-019,killed,0,people,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
+44-019,injured,0,people,1901,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Failing brakes caused the engine,
+44-020,event_date,1902-02-15,,1902,https://en.wikipedia.org/wiki/1902_in_rail_transport,wikipedia,The Berlin U-Bahn Underground is opened in Germany.,
+44-020,place,Berlin,,1902,https://en.wikipedia.org/wiki/1902_in_rail_transport,wikipedia,The Berlin U-Bahn Underground is opened in Germany.,
+44-020,country,Germany,,1902,https://en.wikipedia.org/wiki/1902_in_rail_transport,wikipedia,The Berlin U-Bahn Underground is opened in Germany.,
+44-020,railroad,Berlin U-Bahn (Hochbahngesellschaft),,1902,https://en.wikipedia.org/wiki/1902_in_rail_transport,wikipedia,The Berlin U-Bahn Underground is opened in Germany.,
+44-021,event_date,1903-10-07,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,200 km/h was exceeded on 7 October 1903.,
+44-021,place,Marienfelde to Zossen,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,200 km/h was exceeded on 7 October 1903.,
+44-021,country,Germany,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,200 km/h was exceeded on 7 October 1903.,
+44-021,railroad,Royal Prussian Military Railway; Siemens & Halske and AEG,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,200 km/h was exceeded on 7 October 1903.,
+44-022,event_date,1903-10-27,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,The experimental railcars of AEG established a new world record of 210.2 km/h on 27 October 1903.,
+44-022,place,Marienfelde to Zossen,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,The experimental railcars of AEG established a new world record of 210.2 km/h on 27 October 1903.,
+44-022,country,Germany,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,The experimental railcars of AEG established a new world record of 210.2 km/h on 27 October 1903.,
+44-022,railroad,Royal Prussian Military Railway; AEG,,1903,https://en.wikipedia.org/wiki/Royal_Prussian_Military_Railway,wikipedia,The experimental railcars of AEG established a new world record of 210.2 km/h on 27 October 1903.,
+44-023,event_date,1904-08-15,,1904,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Sparks of a steam engine ignited a forest,
+44-023,place,"Primkenau, Silesia",,1904,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Sparks of a steam engine ignited a forest,
+44-023,country,Germany,,1904,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Sparks of a steam engine ignited a forest,
+44-023,killed,1,people,1904,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Sparks of a steam engine ignited a forest,
+44-024,event_date,1905-08-07,,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
+44-024,place,"Spremberg, Lusatia",,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
+44-024,country,Germany,,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
+44-024,railroad,Prussian State Railways,,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
+44-024,killed,19,people,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
+44-024,injured,40,people,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
+44-025,event_date,1909-10-28,,1909,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,First documented level crossing crash between a train and a motor car,
+44-025,place,"Züllichau, Brandenburg",,1909,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,First documented level crossing crash between a train and a motor car,
+44-025,country,Germany,,1909,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,First documented level crossing crash between a train and a motor car,
+44-025,killed,4,people,1909,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,First documented level crossing crash between a train and a motor car,
+44-026,event_date,1911-07-17,,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
+44-026,place,"Müllheim, Baden",,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
+44-026,country,Germany,,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
+44-026,railroad,Baden State Railway,,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
+44-026,killed,11,people,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
+44-026,injured,32,people,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
+44-027,event_date,1913-10-22,,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
+44-027,place,"Waldenburg, Silesia",,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
+44-027,country,Germany,,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
+44-027,killed,14,people,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
+44-028,event_date,1914-08-01,,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
+44-028,place,Germany (nationwide),,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
+44-028,country,Germany,,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
+44-028,railroad,German state railways,,1914,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,So funktioniert die Zusammenarbeit bei der Mobilmachung des deutschen Heeres am 1. August 1914 auch reibungslos.,Cooperation thus also runs smoothly in the mobilization of the German army on 1 August 1914.
+44-029,event_date,1916-04-01,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
+44-029,place,"Witzleben, Charlottenburg",,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
+44-029,country,Germany,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
+44-029,railroad,Berlin Ringbahn,,1916,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des S-Bahnhofs Witzleben,Opening of Witzleben city railway station
+44-030,event_date,1917-04-17,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
+44-030,place,"Nannhofen, Bavaria",,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
+44-030,country,Germany,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
+44-030,railroad,Bavarian State Railways,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
+44-030,killed,30,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
+44-030,injured,80,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
+44-031,event_date,1918-01-15,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
+44-031,place,Osnabrück,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
+44-031,country,Germany,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
+44-031,railroad,Prussian State Railways,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
+44-031,killed,31,people,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
+44-031,injured,66,people,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
+44-032,event_date,1918-11-09,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.
+44-032,place,"Charlottenburg, Berlin",,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.
+44-032,country,Germany,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.
+44-032,railroad,all Berlin trains and trams,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.

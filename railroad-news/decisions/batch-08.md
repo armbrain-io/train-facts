@@ -51,3 +51,13 @@
 - 08-034: fire chief reports alligators, sheriff's office saw none; both kept
 - WebFetch hourly budget (400, shared by all helpers) ran out while this batch was open; several leads were left unopened
 - upi.com did not open (client error); not retried
+- 08-023: railroad blanked, not on an opened page
+- 08-023: how_it_ended blanked, not on an opened page
+- 08-023: summary reworded to what the opened page says
+- 08-031: railroad blanked, not on an opened page
+- 08-010: railroad blanked, not on an opened page
+- 08-029: railroad blanked, not on an opened page
+- 08-032: railroad reworded to what the opened page says
+- 08-033: summary reworded to what the opened page says
+- 08-013: summary reworded to what the opened page says
+- 08-014: summary reworded to what the opened page says

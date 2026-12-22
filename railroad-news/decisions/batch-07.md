@@ -88,3 +88,5 @@
 - no report from the time found: 07-050
 - 07-050: archive date 1953-06-29; parade day not stated
 - hometownbyhandlebar.com now serves unrelated casino text; not used
+- 07-041: summary reworded to what the opened page says
+- 07-046: summary reworded to what the opened page says
