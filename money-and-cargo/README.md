@@ -1,0 +1,25 @@
+# Money and cargo
+
+Sourced railroad money and cargo figures, 1830 to today, for game designers: freight rates, passenger fares, wages, running costs, company earnings and what was shipped where.
+
+**Rows are unchecked until their batch's file in `progress/` says `done`.** An empty field means the source did not give it. Nothing is guessed. Amounts are as printed, in their own currency and year, with no inflation adjustment and no currency conversion.
+
+## Files
+
+| File | What it holds |
+|---|---|
+| `plan.csv` | The batches, split by country or region and decade, with no overlap |
+| `progress/batch-NNN.csv` | Status of one batch (open, working, checking, done), last update in US Central time, records kept and removed |
+| `decisions/batch-NNN.md` | Choices made while researching a batch, sites skipped and table totals that did not add up |
+| `batch-NNN-rates.csv` | Freight rates. `rate_kind` separates published, actually paid and average |
+| `batch-NNN-fares.csv` | Passenger fares |
+| `batch-NNN-wages.csv` | Pay |
+| `batch-NNN-costs.csv` | Running costs and everyday prices |
+| `batch-NNN-accounts.csv` | Company results, one row per railroad per year |
+| `batch-NNN-shipments.csv` | What moved where |
+| `batch-NNN-facts.csv` | One row for each filled field: value, source link, source type, exact quote and English translation |
+| `batch-NNN-game-notes.csv` | What drove prices, by country and decade, resting only on the listed record IDs |
+| `batch-NNN-check.csv` | Every change made by the independent check |
+| `leads-NNN.csv` | Promising sources not yet used |
+
+Record IDs are `RATE`, `FARE`, `WAGE`, `COST`, `ACCT` or `SHIP`, then batch and record number (`RATE-007-012` is batch 7, record 12). IDs are never reused or renumbered.
