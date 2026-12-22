@@ -17,3 +17,14 @@
 - 107-017: no report from the time found; 2020 feature article used.
 - 107-018: no report from the time found: only headlines of Faro de Vigo (2 and 16 March 1920) are given. Confidence low.
 - 107-019: Witness words quoted from Las Provincias; exact print day not given, so month only. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-020: Print date July 23, 1851 taken from the file name of the clipping shown on the page. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-021: newspaper text read as a transcription in the cited document, not on the scanned page. Chapter 2 of the same series adds that some farm hands threw stones at the trains.
+- 107-022: Print date of the closing notice worked out as the opening day, March 21, 1852; the page does not give it outright. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-023: no report from the time found: modern text without a period citation, year only. Confidence low.
+- 107-024: event_date is the print date of the editorial. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-025: no report from the time found: the source draws on the Valencia press and the Las Provincias almanac without citing an issue. Its passenger figures (56 + 43 + 596) add to 695, not 694.
+- 107-026: newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-027: newspaper text read as a transcription in the cited document, not on the scanned page. Third headline idea plays on the Las Provincias line; it is not a period headline.
+- 107-028: Strike began at midnight July 18-19; July 19 used. The source says no paper appeared on July 22 yet cites La Correspondencia de Valencia of July 22; both kept as printed. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-029: no report from the time found: "first passengers" is the modern author's judgment, drawn from the size of the train.
+- 107-030: Midnight between Aug 7 and 8: the Las Provincias almanac says Aug 7; Aug 8 used because service began as the clock struck twelve at the end of the 7th. Headline idea "finest in Spain" echoes Las Provincias ("la mejor de España"). newspaper text read as a transcription in the cited document, not on the scanned page.

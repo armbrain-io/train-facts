@@ -18,3 +18,33 @@
 - searched, none found: 116-006 (pictures; the archive scans need permission to reuse, so no picture row)
 - 116-007: event_date = print date; the meeting day is not given. "About 500 miles" is as printed and looks like a slip in the original. Loomis is my reading of 林媚. "Place" is not in the report.
 - searched, none found: 116-007 (pictures; the archive scans need permission to reuse, so no picture row)
+- Lunar dates in telegrams were turned into Western dates by me from the lunar calendar; a checker should confirm them.
+- All Shen Bao records: only the Wikisource text was read, not the scanned page, so confidence is low throughout the batch.
+- 116-008: event_date is the date of the telegram (28th of the third lunar month = 2 May 1905, my conversion); the day the trains started is not given.
+- searched, none found: 116-008 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-009: Shen Bao gives the line, the deep cut and the counts; the exact date and place come from Wikipedia.
+- searched, none found: 116-009 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-010: the telegram is dated the 4th of the lunar month (4 January 1911, my conversion); the day of the robbery is not given. The place, 哇格丹, may be Ogden but I could not confirm it. The railway is not named.
+- searched, none found: 116-010 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-011: "yesterday" counted back from a telegram of 4 January 1911 (4th lunar day, my conversion).
+- searched, none found: 116-011 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-012: counts differ between Shen Bao (18 dead, 4 hurt) and Wikipedia's list (14 dead, 9 hurt); both kept.
+- searched, none found: 116-012 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-013: Shen Bao places the trial in Dorset (杜賽脫); Wikipedia gives Gillingham and does not name the county in the article I opened, so the county is left out. In England, so check for overlap with the Britain batches.
+- searched, none found: 116-013 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-014: no exact day for the ruling (a foreign paper "of the 26th" is cited), so the date is the year. The railway link is the letter-writers' own argument. No single railway is named. The report was printed in Shanghai from a Hong Kong paper.
+- searched, none found: 116-014 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-015: event_date is the date of the telegram (19th of the 11th lunar month = 3 January 1907, my conversion). Which French bank is meant by 法蘭西銀行 is unclear.
+- searched, none found: 116-015 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-016: telegram dated 19th of the 11th lunar month (3 January 1907, my conversion); the day of the crash is not given. 押款貨物 is literally "pledged goods"; "securities" is my reading and a checker should look for an English version. No death count is given in this item. Outside the batch's lands (Germany), kept as Chinese-language news from abroad.
+- searched, none found: 116-016 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-017: undated item taken from a Western paper; date is the month of printing. The report names no company, so railroad is blank. It says the line is about 60 miles long and that the first underground dates from before 1850; both look wrong and are left out of the summary. In England, so check for overlap with the Britain batches.
+- searched, none found: 116-017 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-018: event_date is the date of the telegram (11th of the 7th lunar month = 7 August 1908, my conversion), not the start of the strike. The claim about Japanese workers rests on this one cable.
+- searched, none found: 116-018 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-019: event_date is the date of the telegram (18th of the 10th lunar month = 23 November 1907, my conversion). Checker: look for overlap with any India batch.
+- searched, none found: 116-019 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-020: a feature printed in 1919, not a news report; it dates the trains only to "the start of the European war", so 1914 is used. No single train, line or battle is named. The credit reads 美國科學週刊 ("American science weekly"); that this is Scientific American is a guess.
+- searched, none found: 116-020 (pictures; the archive scans need permission to reuse, so no picture row)
+- 116-021: the report was printed ten days before the start date; it does not show that the change went ahead on the day. Cable from the Associated Press, Washington, 19 December.
+- searched, none found: 116-021 (pictures; the archive scans need permission to reuse, so no picture row)
