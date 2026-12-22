@@ -1,0 +1,55 @@
+id,field,old value,new value,reason
+51-032,main.summary,"On the eve of the Südbahnhof closing, a writer asked where its Venetian stone lion had gone and was given three reasons by one railwayman: the euro, the football championship and security. The lion turned up five years later in the new main station.","On the eve of the Südbahnhof closing, a writer asked where its Venetian stone lion had gone. A railwayman said it was because of the euro and for security; the writer himself guessed at the football championship. The lion turned up five years later in the new main station.",page: the championship was the writer's own question
+51-037,main.summary,"Llamas escaped from a circus tent and strolled on to one of the busiest stretches of railway in Austria, stopping every train for twenty minutes. Circus hands, police and railway managers caught them together.","Llamas escaped from a circus tent and strolled on to the railway between Matzleinsdorfer Platz and Meidling, stopping the trains. Circus hands, police and railway managers caught them together.","twenty minutes and ""busiest"" are not in the text returned"
+51-038,main.summary,"An elk called Emil, who had walked from Poland and had his own fan page, wandered on to the main line at St. Pölten and stopped the trains until nearly one in the morning. Delays ran to two hours, and he left town by himself on Sunday.","An elk called Emil, who came from Poland and had his own fan page, wandered on to the main line at St. Pölten and stopped the trains until nearly one in the morning. Delays ran to two hours, and by early Sunday things were back to normal.",page wording
+51-039,main.event_date,2026-07,2026,"page of 28 July 2026 says only ""vor einiger Zeit"" (some time ago), so the month is not known"
+51-039,facts.event_date.value,2026-07,2026,"page of 28 July 2026 says only ""vor einiger Zeit"" (some time ago), so the month is not known"
+51-039,main.date_precision,month,year,"page of 28 July 2026 says only ""vor einiger Zeit"" (some time ago), so the month is not known"
+51-039,facts.event_date.exact_quote,,Für einen Railjet aus Wien in Richtung Villach war vor einiger Zeit in Graz Endstation.,quote as returned from the reopened page
+51-039,facts.event_date.english_translation,,"For a Railjet from Vienna towards Villach, Graz was the end of the line some time ago.",translation of the quote
+51-040,main.summary,"A swan settled on the underground tracks at Donaumarina in the late morning, and trains were held for its sake. After about twenty minutes of persuasion it left on its own.","A swan settled on the underground tracks at Donaumarina in the late morning, and the line was stopped so as not to hurt it. Trains switched tracks for about twenty minutes until it left on its own.",page wording
+51-001,facts.event_date.exact_quote,,"Colonel Strutt organised their departure, which took place on 23 March.",quote as returned from the reopened page
+51-009,facts.event_date.exact_quote,,two failed attempts to derail trains in Austria in December 1930 and January 1931,quote as returned from the reopened page
+51-022,facts.event_date.exact_quote,,Two steam locomotives losted 14 freight cars after a break of the coupling.,quote as returned from the reopened page
+51-028,facts.event_date.exact_quote,,Heute vor 50 Jahren haben Terroristen aus Nahost im niederösterreichischen Marchegg einen Zug mit jüdischen Emigranten überfallen,quote as returned from the reopened page
+51-028,facts.event_date.english_translation,,Fifty years ago today terrorists from the Middle East attacked a train with Jewish emigrants at Marchegg in Lower Austria,translation of the quote
+51-001,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-009,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-022,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-028,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-032,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-037,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-038,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-039,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-040,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+51-002,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-003,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-004,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-005,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-006,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-007,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-008,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-010,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-011,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-012,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-013,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-014,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-015,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-016,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-017,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-018,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-019,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-020,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-021,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-023,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-024,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-025,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-026,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-027,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-029,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-030,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-031,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-033,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-034,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-035,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-036,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"

@@ -38,3 +38,102 @@ id,field,old value,new value,reason
 08-033,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: event_date, place, railroad, money."
 08-034,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: event_date, railroad, people_named, injured."
 08-035,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: event_date, railroad."
+08-004,facts.event_date.exact_quote,,"the Lone Star was discontinued on October 8, 1979",Fact row had no quote; copied from the reopened page.
+08-004,summary,"Amtrak's Lone Star, the train that tied Texas to Chicago through Oklahoma, ran for the last time after Congress cut the budget. Towns from Gainesville to Galveston lost a passenger train.","Amtrak's Lone Star, the train that tied Texas to Chicago through Oklahoma, ran for the last time after Congress cut the budget. Fort Worth, Houston and the towns between lost a passenger train.","By then the train ended at Houston, not Galveston."
+08-004,facts.how_it_ended.exact_quote,,without passenger train service until 1999,Fact row had no quote; copied from the reopened page.
+08-006,facts.event_date.exact_quote,,"About 10:09 a.m. on November 12, 1983, Amtrak train No. 21 (The Eagle)",Fact row had no quote; copied from the reopened page.
+08-006,facts.how_it_ended.exact_quote,,The break had occurred at a field weld in a length of new continuous-welded,Fact row had no quote; copied from the reopened page.
+08-006,facts.casualties_first_report.exact_quote,,Four passengers were killed,Fact row had no quote; copied from the reopened page.
+08-007,facts.money.exact_quote,,$6.8 billion,Fact row had no quote; copied from the reopened page.
+08-007,facts.how_it_ended.exact_quote,,The $6.5 billion project ultimately failed in 1994.,Fact row had no quote; copied from the reopened page. From the airlinegeeks.com page.
+08-007,facts.how_it_ended.source_link,https://www.csmonitor.com/layout/set/amphtml/1992/0303/03071.html,https://airlinegeeks.com/2024/03/13/how-southwest-squashed-high-speed-rail-in-texas/,The 1992 article cannot report the 1994 end; the later article does.
+08-008,facts.event_date.exact_quote,,The $6.5 billion project ultimately failed in 1994.,Fact row had no quote; copied from the reopened page.
+08-008,summary,The Texas bullet train died before a mile of track was laid. An early backer later claimed that Southwest Airlines had spent $37 million on lobbying to stop it.,The $6.5 billion Texas bullet train plan failed without a line being built. An early backer later claimed that Southwest Airlines had spent $37 million on lobbying to stop it.,Reworded to what the reopened page says.
+08-009,summary,"Dallas opened its first eleven miles of light rail in heat of about 100 degrees, with free rides for all. So many people came that they walked out on the tracks to get on first.","Dallas opened its first 11.2 miles of light rail, with 14 stations, in heat of about 100 degrees and with free rides for all. Crowds turned out to be among the first aboard.","""Walked out on the tracks"" over-read the page, which says ""crowds took to the tracks""."
+08-009,facts.place.exact_quote,weathered 100-degree heat.,historic DART Rail dedication ceremony,Old quote did not support the field; replaced from the reopened page.
+08-009,notes.what_was_known_that_day,Electric trains were back in Dallas forty years after the last streetcar.,"Dallas had electric trains for the public, on 11.2 miles of line.",The page says nothing of the last streetcar.
+08-009,notes.headline_ideas,Dallas gets its trains back (new); Free rides at a hundred degrees (new); They walked the tracks to be first (new),Dallas gets its trains back (new); Free rides at a hundred degrees (new); First aboard in the heat (new),Page does not clearly say people walked on the tracks.
+08-011,how_it_ended,The federal rail board held a hearing on 1997-10-27 and stepped in on service,The federal rail board held a hearing on 1997-10-27 and set a decision for 1997-12-03,"The page gives a hearing and a decision date, not a step already taken."
+08-011,facts.place.exact_quote,,"If you had to put a finger on the spot where the train wreck began, it was in Southern Pacific's Englewood switching yard.",Fact row had no quote; copied from the reopened page.
+08-011,facts.money.exact_quote,,A pair of University of North Texas economists estimate that UP-SP snafus have already cost U.S. companies $2 billion.,Fact row had no quote; copied from the reopened page.
+08-011,facts.cost_to_union_pacific.exact_quote,,Operating problems ate up $353 million at UP last year,Fact row had no quote; copied from the reopened page.
+08-011,facts.freight_delay.exact_quote,,"supposed to arrive in three or four days, have been taking 30 days, 45 days.",Fact row had no quote; copied from the reopened page.
+08-012,how_it_ended,"Funding was in doubt again in 2025 and 2026, and was found for service into 2027",Funding was in doubt in 2025 and 2026; Oklahoma officials then said they could run the train through 2027,"Matched to the reopened page (read 2026-12-22, stored copy of 2026-10-12)."
+08-012,facts.how_it_ended.exact_quote,,"ODOT Director Tim Gatz confirmed ODOT had funding to continue the train through 2027, but not necessarily beyond",Fact row had no quote; copied from the reopened page.
+08-013,facts.place.exact_quote,,"surrendered to law enforcement officials yesterday on a bridge connecting Mexico to El Paso, Texas.",Fact row had no quote; copied from the reopened page.
+08-013,facts.how_it_ended.exact_quote,The surrender was the result of a deal brokered between Maturino Resendez's sister and a member of the Texas Rangers.,a deal brokered between Maturino Resendez's sister and a member of the Texas Rangers.,Trimmed to the words seen on the reopened page.
+08-014,people_named,Lauren Leonard,,"Lauren Leonard spoke about a later visit to the empty tunnel, not the last run."
+08-014,facts.people_named,None,removed,"Her words are about a later visit to the empty tunnel, not the last run."
+08-014,facts.event_date.exact_quote,,"Left on its own since Aug. 30, 2002.",Fact row had no quote; copied from the reopened page.
+08-014,notes.headline_ideas,"Store subway closes its doors (new); 39 years, one tunnel, no fare (new); Last ride under Fort Worth (new)",Store subway closes its doors (new); 39 years and one tunnel (new); Last ride under Fort Worth (new),"""No fare"" is not on the page."
+08-015,facts.money.exact_quote,,Metro spent $324 million in the past three years constructing a 7.5-mile line.,Fact row had no quote; copied from the reopened page.
+08-015,facts.event_date.exact_quote,,the trains began paid service after a grand opening and four days of free rides.,"Fact row had no quote; copied from the reopened page. Paid service began January 5, so the opening was January 1."
+08-016,facts.crashes_since_opening.exact_quote,,More than 50 collisions have occurred along the 7.5-mile route since it opened in November,Fact row had no quote; copied from the reopened page.
+08-017,facts.event_date.exact_quote,,"About 5:03 a.m., central daylight time, on Monday, June 28, 2004,",Fact row had no quote; copied from the reopened page.
+08-017,facts.killed.exact_quote,,"Three persons, including the conductor of the UP train and two local residents, died",Fact row had no quote; copied from the reopened page.
+08-017,facts.injured.exact_quote,,"The UP train engineer, 23 civilians, and 6 emergency responders were treated",Fact row had no quote; copied from the reopened page.
+08-017,facts.money.exact_quote,,"Damages to rolling stock, track, and signal equipment were estimated at $5.7 million,",Fact row had no quote; copied from the reopened page.
+08-017,facts.how_it_ended.exact_quote,Contributing to the accident was the lack of a positive train control system in the accident location.,Union Pacific Railroad train crew fatigue that resulted in the failure of the engineer and conductor,Old quote did not support the field; replaced from the reopened page.
+08-018,facts.event_date.exact_quote,,Union Pacific Railroad security found the 29 migrants in the train car at about 12:30 a.m. Monday.,Fact row had no quote; copied from the reopened page.
+08-018,facts.people_named.exact_quote,,"Socorro Cordova, spokeswoman for the Mexican consulate in El Paso,",Fact row had no quote; copied from the reopened page.
+08-020,facts.event_date.exact_quote,,before departing Tuesday to complete their run to the Rio Grande Valley,Fact row had no quote; copied from the reopened page.
+08-021,facts.event_date.exact_quote,We do know that the majority of (riders) were commuter passengers.,"Austin's brand-new commuter train, MetroRail officially opened yesterday.",Old quote did not support the field; replaced from the reopened page.
+08-021,facts.first_day_boardings.exact_quote,,"there were a total of 2,942 boardings.",Fact row had no quote; copied from the reopened page.
+08-021,summary,"Austin's long-delayed commuter train carried 2,942 riders on its first day. Some of them were caught out when trains stopped short of the station they wanted.","Austin's long-delayed commuter train counted 2,942 boardings on its first day. Some riders were caught out when trains stopped short of the station they wanted.","The count is of boardings, not riders."
+08-022,facts.place.exact_quote,,About all that remains are the ruins of the once-magnificent depot with its 12-foot ceilings.,Fact row had no quote; copied from the reopened page.
+08-023,facts.place.exact_quote,The truck was towing the float to a banquet to honor the veterans.,Garfield railroad crossing in Midland,Old quote did not support the field; replaced from the reopened page.
+08-023,facts.earlier_accidents_at_crossing.exact_quote,,There were 10 previous collisions at the West Texas railroad crossing,Fact row had no quote; copied from the reopened page.
+08-024,facts.railroad.exact_quote,Customers should expect continued delays on shipments scheduled to move through the area.,All three Class I railroads that serve the Gulf coast region are on hold,Old quote did not support the field; replaced from the reopened page.
+08-024,facts.place.exact_quote,,"from Brownsville, Texas to Lake Charles, Louisiana are currently suspended",Fact row had no quote; copied from the reopened page.
+08-025,summary,"Former President George H. W. Bush went to his burial by train, behind a blue engine numbered 4141 for his place in the line of presidents. Thousands stood along the line with flags, and a two-year-old boy saluted.","Former President George H. W. Bush went to his burial by train, behind an engine numbered 4141 and painted like Air Force One. Thousands stood along the line with flags, and a two-year-old boy saluted as the motorcade passed on its way to the train.",The page says the boy saluted the motorcade; the number's meaning is not on the reopened pages.
+08-025,facts.event_date.exact_quote,"Through tears, cheers and waving American flags, the crowds honored the 41st president.",Thousands of people spanning multiple generations witnessed history Thursday.,Old quote did not support the field; replaced from the reopened page.
+08-026,people_named,Betsy Price; William D. Tate; Scott Mahaffey; Paul Ballard; Oscar Trevino; Carlos Flores; R. D. Cavazos,Betsy Price; William D. Tate; Scott Mahaffey; Paul Ballard; Oscar Trevino; Carlos Flores,R. D. Cavazos was quoted but did not ride.
+08-027,facts.event_date.exact_quote,"For the first few weeks of operation, rides on the train are free.",began Thursday morning,Old quote did not support the field; replaced from the reopened page.
+08-028,facts.event_date.exact_quote,,departed Houston on Friday morning,Fact row had no quote; copied from the reopened page.
+08-030,summary,"Two ice storms and a failing power grid stopped every local passenger railroad in Dallas, Fort Worth, Houston and Austin. Freight lines fought frozen switches and blacked-out signals.","Two winter storms and widespread power outages stopped all passenger rail in Dallas, Fort Worth, Houston and Austin. Frozen switches, outages and closed roads held up freight trains as well.","The page says winter storms, and does not mention blacked-out signals."
+08-030,facts.how_it_ended.exact_quote,,"CapMetro's Red Line train service in Austin will resume on Monday, February 22.",Fact row had no quote; copied from the reopened page.
+08-031,summary,"A truck carrying a giant windmill blade got stuck on the crossing in Luling and a freight train went straight through it. Nobody was hurt, and the film of it went around the world.","A truck carrying a giant windmill blade had not cleared a crossing in downtown Luling when the gates came down, and a freight train went straight through it. Nobody was hurt, and the video was shared online.",The page does not say the truck was stuck or that the film went around the world.
+08-031,facts.place.exact_quote,,the gates came down before the vehicle could fully clear the tracks.,Fact row had no quote; copied from the reopened page.
+08-032,facts.event_date.exact_quote,,"closed railroad operations in Eagle Pass and El Paso, Texas, on Monday",Fact row had no quote; copied from the reopened page.
+08-032,facts.money.exact_quote,,Union Pacific estimated that the closures cost $200 million in daily losses,Fact row had no quote; copied from the reopened page.
+08-032,facts.how_it_ended.exact_quote,We will restore normal operations as quickly as possible,Operations resumed at both cities as of Friday afternoon.,Old quote did not support the field; replaced from the reopened page.
+08-033,facts.money.exact_quote,,a $63.9 million planning grant for the proposed Texas Central route.,Fact row had no quote; copied from the reopened page.
+08-034,facts.place.exact_quote,"The car was then hit by the train going 60 miles per hour, authorities said.",the crash happened on Lockwood Road between West Lake Houston Parkway and East Sam Houston Parkway.,Old quote did not support the field; replaced from the reopened page.
+08-034,facts.injured.exact_quote,,rushed to the hospital in critical condition,Fact row had no quote; copied from the reopened page.
+08-035,facts.event_date.exact_quote,,arrived in Texas Tuesday.,Fact row had no quote; copied from the reopened page.
+08-035,facts.place.exact_quote,Train enthusiasts are asked to stay at least 25 feet away from the tracks.,passed through Gilmer Tuesday afternoon.,Old quote did not support the field; replaced from the reopened page.
+08-001,record,partial,ok,"Page reopened (stored copy); February 29, return on March 5 and brass repairs match."
+08-002,record,partial,ok,"Page reopened; July 4, 1976, prisoners, 1881 and ore and fuel match."
+08-003,record,partial,ok,"Both pages reopened; Robbie Knievel, 2000 and head-on jump match."
+08-004,record,partial,fixed,"Both pages reopened (stored copies); date, budget cut and 1999 return match. Route wording corrected."
+08-005,record,partial,ok,"Page reopened (stored copy); date, 1977 to 1980 excursions and storage match."
+08-006,record,partial,ok,"Both pages reopened; date, four dead, 72 hurt, nine cars, used rail and torch cut match. The NTSB page states no cause."
+08-007,record,partial,fixed,"Both pages reopened; franchise, $6.8 billion, cities, 1998 date, names and headline match. Source for the 1994 end corrected."
+08-008,record,partial,fixed,"Page reopened; 1994, $37 million claim and names match. Summary trimmed."
+08-009,record,partial,fixed,"Page reopened; date, 11.2 miles, 14 stations, heat and free rides match. Unsupported lines removed."
+08-010,record,partial,ok,"Page reopened; headline, date and the one sentence of text match; the page shows no more of the story."
+08-011,record,partial,fixed,"Both pages reopened; delays, $2 billion, $353 million, Davidson's apology, hearing and quote match. Outcome corrected."
+08-012,record,partial,fixed,Page reopened (stored copy); both days and the gap match. Funding line updated.
+08-013,record,partial,ok,"Both pages reopened; date, bridge, sister and Texas Ranger match."
+08-014,record,partial,fixed,"Page reopened; August 30, 2002, 1963 and tunnel match. Quote from a later visit removed."
+08-015,record,partial,ok,"Page reopened; crowds, free rides, 7.5 miles, $324 million and quote match. Opening day worked out from four free days before January 5."
+08-016,record,partial,ok,"Page reopened; date, over 50 crashes, six a month, Gaver and blame match."
+08-017,record,partial,ok,"NTSB page reopened; date, 3 dead, 30 hurt, $5.7 million and fatigue match."
+08-018,record,partial,ok,"Page reopened; date, place, 29 people and no treatment match."
+08-019,record,partial,ok,"Both pages reopened; date, headline, near closure and 2007 lease match."
+08-020,record,partial,ok,"Page reopened; 844, 1944, tour, names and quote match."
+08-021,record,partial,fixed,"Page reopened; date, 2,942 boardings, short-turn trains and headline match. Wording corrected."
+08-022,record,partial,ok,"Page reopened; paper, date, headline, failed fund, salvage plan and quote match. Text is a copy in a forum post; confidence stays medium."
+08-023,record,partial,ok,"Page reopened; date, place, first casualty count, 10 earlier accidents and headline match."
+08-024,record,partial,ok,"Page reopened; suspended lines, closed Houston station, three freight railroads and flooded roads match."
+08-025,record,partial,fixed,"Both pages reopened; date, route, crowds, headlines and quotes match. Salute corrected."
+08-026,record,partial,fixed,"Page reopened; guests, Saturday plan, headline and quote match. One name removed."
+08-027,record,partial,ok,"Page reopened; date, both reasons for the delay, free rides and headline match."
+08-028,record,partial,ok,"Page reopened; date, crowd, quote and headline match. Its Bush funeral train claim is not used."
+08-029,record,partial,ok,"Page reopened; 2020, automation in the 1990s and protests match. No owner named."
+08-030,record,partial,fixed,"Page reopened; cities, outages, switches and restart dates match. Summary corrected."
+08-031,record,partial,fixed,"Page reopened; date, place, no injuries and headline match. Union Pacific police investigated; owner of the train not stated, so railroad stays blank."
+08-032,record,partial,ok,"Page reopened; dates, $200 million a day, five migrants in five weeks and headline match."
+08-033,record,partial,ok,"Page reopened; date, $63.9 million, over $40 billion, names, quote and headline match."
+08-034,record,partial,ok,"Page reopened; date, place, two hurt, alligator report and sheriff's denial match."
+08-035,record,partial,ok,"Page reopened; date, Gilmer, 25 feet, tour and headline match."

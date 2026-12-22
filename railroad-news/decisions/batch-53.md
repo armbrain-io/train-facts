@@ -18,3 +18,6 @@
 - 53-011: event date is the day the trains stopped; the report is ten days later. The quote on Molkwerum runs across two links on the page.
 - digital.bentley.umich.edu (Michigan Daily) showed a security check: skipped.
 - 53-004: 177-002 (same event) was merged in. NOS page dated 2 Nov 2020; neighbour woken at 00:15, so event dated 2 Nov.
+
+## Independent check 22 Dec 2026 11:47 UTC
+Every record rechecked with WebFetch (answers come through a small model; no scans viewed). The batch itself is only 13 records long. 53-004 and 177-002 are the same event (already in CHECK-NOTES); not merged.

@@ -1,5 +1,5 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
-51-001,event_date,1919-03-23,,1919,https://www.habsburger.net/en/chapter/schloss-eckartsau-emperor-karl-his-way-exile,museum,,
+51-001,event_date,1919-03-23,,1919,https://www.habsburger.net/en/chapter/schloss-eckartsau-emperor-karl-his-way-exile,museum,"Colonel Strutt organised their departure, which took place on 23 March.",
 51-001,place,"Kopfstetten, near Eckartsau, Lower Austria",,1919,https://www.habsburger.net/en/chapter/schloss-eckartsau-emperor-karl-his-way-exile,museum,"then Karl drove to the railway station in nearby Kopfstetten, where the coaches of the imperial Court train were waiting.",
 51-001,country,Austria,,1919,https://www.habsburger.net/en/chapter/schloss-eckartsau-emperor-karl-his-way-exile,museum,,
 51-001,railroad,former Imperial Court train,,1919,https://www.habsburger.net/en/chapter/schloss-eckartsau-emperor-karl-his-way-exile,museum,,
@@ -34,7 +34,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 51-008,place,Austria,,1974,https://austria-forum.org/af/AustriaWiki/%C3%96sterreichische_Bundesbahnen,wikipedia,,
 51-008,country,Austria,,1974,https://austria-forum.org/af/AustriaWiki/%C3%96sterreichische_Bundesbahnen,wikipedia,,
 51-008,railroad,Österreichische Bundesbahnen,,1974,https://austria-forum.org/af/AustriaWiki/%C3%96sterreichische_Bundesbahnen,wikipedia,,
-51-009,event_date,1931-01,,1931,https://en.wikipedia.org/wiki/Szilveszter_Matuska,wikipedia,,
+51-009,event_date,1931-01,,1931,https://en.wikipedia.org/wiki/Szilveszter_Matuska,wikipedia,two failed attempts to derail trains in Austria in December 1930 and January 1931,
 51-009,place,Lower Austria (exact spot not given in the source),,1931,https://en.wikipedia.org/wiki/Szilveszter_Matuska,wikipedia,,
 51-009,country,Austria,,1931,https://en.wikipedia.org/wiki/Szilveszter_Matuska,wikipedia,,
 51-009,people_named,Szilveszter Matuska,,1931,https://en.wikipedia.org/wiki/Szilveszter_Matuska,wikipedia,,
@@ -104,7 +104,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 51-021,railroad,ÖBB Koralmbahn,,2025,https://orf.at/stories/3414416/,news outlet,,
 51-021,journey time,41,minutes,2025,https://orf.at/stories/3414416/,news outlet,,
 51-021,"booked passengers, first day, about",10000,people,2025,https://orf.at/stories/3414416/,news outlet,,
-51-022,event_date,1924-01,,1924,https://en.wikipedia.org/wiki/Arlberg_railway,wikipedia,,
+51-022,event_date,1924-01,,1924,https://en.wikipedia.org/wiki/Arlberg_railway,wikipedia,Two steam locomotives losted 14 freight cars after a break of the coupling.,
 51-022,place,"Langen am Arlberg to Dalaas, Vorarlberg",,1924,https://en.wikipedia.org/wiki/Arlberg_railway,wikipedia,,
 51-022,country,Austria,,1924,https://en.wikipedia.org/wiki/Arlberg_railway,wikipedia,,
 51-022,latitude,47.1275,,1924,https://en.wikipedia.org/wiki/Arlberg_railway,wikipedia,,
@@ -142,7 +142,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 51-027,people_named,four young men (names shortened in the source),,1971,https://www.meinbezirk.at/neunkirchen/c-lokales/sie-hatten-glueck-im-unglueck_a5075671,newspaper,,
 51-027,killed,0,people,1971,https://www.meinbezirk.at/neunkirchen/c-lokales/sie-hatten-glueck-im-unglueck_a5075671,newspaper,,
 51-027,injured,0,people,1971,https://www.meinbezirk.at/neunkirchen/c-lokales/sie-hatten-glueck-im-unglueck_a5075671,newspaper,Dabei wurden vom zehnten bis siebzehnten Waggon zum Teil die Trittbretter abgerissen und die Bremsleitungen beschädigt.,"In this, some of the footboards were torn off and the brake pipes damaged on the tenth to the seventeenth wagon."
-51-028,event_date,1973-09-28,,1973,https://orf.at/stories/3332759/,news outlet,,
+51-028,event_date,1973-09-28,,1973,https://orf.at/stories/3332759/,news outlet,Heute vor 50 Jahren haben Terroristen aus Nahost im niederösterreichischen Marchegg einen Zug mit jüdischen Emigranten überfallen,Fifty years ago today terrorists from the Middle East attacked a train with Jewish emigrants at Marchegg in Lower Austria
 51-028,place,"Marchegg, Lower Austria",,1973,https://orf.at/stories/3332759/,news outlet,,
 51-028,country,Austria,,1973,https://orf.at/stories/3332759/,news outlet,,
 51-028,people_named,Bruno Kreisky (Chancellor),,1973,https://orf.at/stories/3332759/,news outlet,Bundeskanzler Bruno Kreisky schloss als Konzession an die Geiselnehmer das Transitlager Schönau.,Federal Chancellor Bruno Kreisky closed the Schönau transit camp as a concession to the hostage-takers.
@@ -203,7 +203,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 51-038,railroad,ÖBB Westbahn main line,,2025,https://www.heidelberg24.de/welt/grosseinsatz-in-oesterreich-elch-emil-bringt-gesamten-zugverkehr-zum-stillstand-zr-93922177.html,news outlet,,
 51-038,people_named,Emil (an elk),,2025,https://www.heidelberg24.de/welt/grosseinsatz-in-oesterreich-elch-emil-bringt-gesamten-zugverkehr-zum-stillstand-zr-93922177.html,news outlet,"Elche sind Fluchttiere, sie kommen in der Natur bestens alleine zurecht.","Elk are flight animals, they get on perfectly well alone in nature."
 51-038,"estimated weight of the elk, about",500,kg,2025,https://www.heidelberg24.de/welt/grosseinsatz-in-oesterreich-elch-emil-bringt-gesamten-zugverkehr-zum-stillstand-zr-93922177.html,news outlet,,
-51-039,event_date,2026-07,,2026,https://www.5min.at/graz/5202607282032/wegen-strenger-gesetzeslage-railjet-fuhr-als-geisterzug-nach-villach/,news outlet,,
+51-039,event_date,2026,,2026,https://www.5min.at/graz/5202607282032/wegen-strenger-gesetzeslage-railjet-fuhr-als-geisterzug-nach-villach/,news outlet,Für einen Railjet aus Wien in Richtung Villach war vor einiger Zeit in Graz Endstation.,"For a Railjet from Vienna towards Villach, Graz was the end of the line some time ago."
 51-039,place,Graz to Villach,,2026,https://www.5min.at/graz/5202607282032/wegen-strenger-gesetzeslage-railjet-fuhr-als-geisterzug-nach-villach/,news outlet,,
 51-039,country,Austria,,2026,https://www.5min.at/graz/5202607282032/wegen-strenger-gesetzeslage-railjet-fuhr-als-geisterzug-nach-villach/,news outlet,,
 51-039,railroad,ÖBB Railjet,,2026,https://www.5min.at/graz/5202607282032/wegen-strenger-gesetzeslage-railjet-fuhr-als-geisterzug-nach-villach/,news outlet,Ein leerer Zug ohne Zugbegleiter darf übrigens laut Gesetz abfahren.,"An empty train without a conductor may, by the way, depart under the law."

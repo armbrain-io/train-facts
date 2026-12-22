@@ -19,3 +19,6 @@
 - no report from the time found within 30 days for all records without a row in the reports file.
 - searched, none found: pictures (Wikimedia Commons file pages do not open with WebFetch here).
 - derstandard.at list of worst accidents opened but its list was missing.
+
+## Independent check 22 Dec 2026 11:47 UTC
+Every record rechecked with WebFetch (answers come through a small model). 51-039 is now dated by year only. 51-003: the page gives both 21 October and 21 November 1919 for the next name. 51-019 and 177-003 look like the same event (Hitler speech on a train, 14 May 2023); not merged.

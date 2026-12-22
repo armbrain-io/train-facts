@@ -15,3 +15,6 @@
 - Villaseca 2025: passengers got back on Tuesday morning after 14 hours, so the event is dated Monday 30 June 2025.
 - Orain page was first published 28 October 2026 and updated to 31 October; its headline is the updated one.
 - Pictures: Wikimedia Commons file pages could not be opened with WebFetch (url_not_found); only one museum page picture row. Pages that failed: upi.com, deia.eus, 3cat.cat.
+
+## Independent check 22 Dec 2026 11:47 UTC
+Not started: none of the 52 records had its pages reopened in this check (the 90 minutes ran out). Status left at checking. Same events in other batches, seen while looking for duplicates: 49-001 and 107-030 (Valencia Norte station, 8 August 1917); 49-044 and 178-001 (Osorno, 13 September 2016).
