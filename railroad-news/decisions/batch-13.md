@@ -1,0 +1,52 @@
+# Batch 13 decisions
+
+- no report from the time found: 13-001
+- 13-001: source is a 2015 newspaper timeline
+- 13-002: read as a modern transcription on csa-railroads.com, scan not viewed
+- 13-002: day is the print date; the Vicksburg Whig item was of the 26th, so late February
+- 13-002: the name Fannin and the initial R. do not agree in the transcription; likely one misprint
+- no report from the time found: 13-003
+- no report from the time found: 13-004
+- 13-004: that he was on a train is how I read the summary; check the page
+- no report from the time found: 13-005
+- 13-005: coordinates from the Wikipedia page, converted from degrees and minutes
+- 13-006: read as a modern transcription on csa-railroads.com, scan not viewed
+- 13-006: "the following Friday" after Tuesday 27 August 1861 is 30 August
+- 13-006: exact quote left empty: the reading tool would only summarize
+- 13-007: read as a modern transcription on csa-railroads.com, scan not viewed
+- 13-007: "Good idea" answers something in the item that I did not see
+- 13-008: read as a modern transcription on csa-railroads.com, scan not viewed
+- 13-008: notice dated 14 December 1861; "Sunday the 15th" is 15 December 1861
+- no report from the time found: 13-009
+- 13-010: read as a modern transcription on csa-railroads.com, scan not viewed
+- no report from the time found: 13-011
+- 13-011: source says early 1862; place taken from the working part of the line
+- 13-012: read as a modern transcription on csa-railroads.com, scan not viewed
+- 13-012: the train was missing "the previous day", so 2 April 1862
+- no report from the time found: 13-013
+- 13-013: the page gives April 1862; 25 April is the day the fleet arrived, from general knowledge, check
+- 13-013: event type chosen for lack of a military type
+- no report from the time found: 13-014
+- no report from the time found: 13-015
+- 13-015: "only repair works" is inference, drop if not checked
+- 13-016: read as a modern transcription on csa-railroads.com, scan not viewed
+- no report from the time found: 13-017
+- 13-017: the quoted letter wording looks garbled on the page; check before use
+- 13-017: Davis is called general on one page; his post office role is from search listings
+- no report from the time found: 13-018
+- no report from the time found: 13-019
+- 13-019: ox wagons are my image in a headline idea only; the page says hauled
+- no report from the time found: 13-020
+- no report from the time found: 13-021
+- no report from the time found: 13-022
+- 13-022: typed as wreck because track and property were wrecked; a raid, not a collision
+- no report from the time found: 13-023
+- no report from the time found: 13-024
+- 13-024: typed as wreck: destruction of the line
+- no report from the time found: 13-025
+- 13-025: the timeline puts the special of 20 September before the spike of 21 September; both kept
+- 13-025: "fourteen years" from the 1851 start is general knowledge, check
+- no report from the time found: 13-026
+- no report from the time found: 13-027
+- WebFetch hourly budget was short; batch stopped below 40
+- muse.jhu.edu chapter opened as an excerpt only
