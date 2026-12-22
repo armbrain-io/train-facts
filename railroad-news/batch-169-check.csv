@@ -11,3 +11,10 @@ id,field,old value,new value,reason
 169-010,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
 169-011,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
 169-012,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
+169-006,main.summary,Strong wind pushed eight coal-laden cars out of the yard at Akron and they rolled off eastward with nobody aboard. An engine chased them for about 97 miles before a brakeman coupled on and the runaway was stopped that evening.,"Strong wind pushed eight coal-laden cars out of the yard at Akron and they rolled off eastward with nobody aboard. They ran 97 miles; an engine from Benkelman gave chase, a brakeman on its front coupled on, and the runaway was stopped at about 7:30 that evening.",The page gives 97 miles as the cars' run; the engine only joined at Benkelman
+169-001,record,,checked,"page reopened 2026-12-22: headline, Daw, Wilson, ditch, dateline agree"
+169-002,record,,checked,"page reopened 2026-12-22: calf, about two miles, credited to the Leavenworth Times agree"
+169-003,record,,checked,"page reopened 2026-12-22: Shorts, throttle pin, a mile and a quarter, platform, credited to the Smyrna Times agree"
+169-004,record,,checked,"page reopened 2026-12-22: Wednesday, sleigh, cow catcher, slight cut agree"
+169-005,record,,checked,"page reopened 2026-12-22: Greenfield, a mile from South Deerfield, 38 miles agree"
+169-006,record,,"checked, fixed","page reopened 2026-12-22: date, eight cars, coal, wind, 7:30 p.m. agree"

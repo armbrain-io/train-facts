@@ -1,2 +1,16 @@
 id,field,old value,new value,reason
 98-001,record,,partial,"offline check only, source not reopened: report printed the day before the change took effect (announcement), date order is right; main place and first_reported carry extra wording not in the facts values. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
+98-001,record,,checked,"Karlsruher Zeitung of 31 December 1880 reopened as machine text: notice of 29 December, lower coal freight from 1 January 1881, details at goods offices match"
+98-002,record,,checked,"Wikisource transcription reopened; 4 March, before seven, Pruth bridge, two engines and nine wagons, load, one missing, driver and fireman hurt, one wagon between passenger cars and the gap match"
+98-003,record,,checked,"Wikisource issue page (1891, no. 35) reopened: 1 June, staff timetables only, 15th meridian, Belgian and Dutch Greenwich time, 5:00 to 6:15 example match"
+98-004,record,,partial,"page 544 reopened: 14 hours, two customs searches, route by Munich and Kufstein match; opening, building time, tunnel and Bludenz are not on that page (they belong to pages 542-543, which could not be opened)"
+98-006,record,,checked,"Wikisource transcription reopened; (article page) seven years, last boards, Hofmann, fourth stair behind a grille, granite, reddish marble, coloured glass match"
+98-008,record,,checked,"Wikisource transcription reopened; summer 1889 cog railway from Jenbach, seven hours on foot, dusty road match"
+98-011,record,,checked,"Wikisource transcription reopened; Laibach, Steinbrück, afternoon mail train, night train home, half a year, two or three times a week, conductor, chain match"
+98-013,record,,checked,"Wikisource transcription reopened; (article page) 1859, 1,100 Centner, Hamburg, Lukasiewicz, Trzecieski match"
+98-014,record,,checked,Wikisource transcription reopened; all sums and winters match
+98-015,record,,checked,"Wikisource transcription reopened; tale is marked unverbürgt (unconfirmed); ball, stairs, Southern station, Trieste, Venice, three days match"
+98-016,record,,checked,"Wikisource transcription reopened; (article page) tramway origin, coffee machines, hour and a half, hop gardens and fir woods, Salzkammergut opening the previous autumn match"
+98-017,record,,checked,"Wikisource transcription reopened; State Railway, Gattinger, 6 kg, bamboo pole, Hütteldorf-Purkersdorf, three minutes match; no trial date given"
+98-018,facts.cheap_rates,special low freight for ice,"special low freight for ice (said of ice from Czorba to Breslau, not of Zell)",the sentence belongs to the paragraph before the Zell passage
+98-018,record,,checked,"Wikisource transcription reopened; February and March, eight lanes, 90 cars in 6 hours, Munich and Vienna match; the page gives no year for the harvest, so it rests on the print year 1898"

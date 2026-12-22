@@ -1,0 +1,46 @@
+id,field,old value,new value,reason
+128-026,duplicate,,same event as 87-013,not merged; keep one or merge
+128-027,duplicate,,same event as 87-014,not merged; keep one or merge
+128-031,duplicate,,same event as 87-001,not merged; keep one or merge
+128-033,duplicate,,same event as 87-006,not merged; keep one or merge
+128-033,writing-notes:what_came_out_later,An enquiry found a brake cock had been closed.,An enquiry found a brake cock had been closed and suggested the brakes may have been tampered with; overcrowding made it worse.,National Library page reopened
+128-001,people_named,Mr. Lord; Louisa Gomes,Mr. Lord; Louisa Gomes; Charles Armstrong; Louis Fanovich (stationmaster),two more names on the reopened page
+128-001,facts:people_named:value,Mr. Lord; Louisa Gomes,Mr. Lord; Louisa Gomes; Charles Armstrong; Louis Fanovich (stationmaster),two more names on the reopened page
+128-001,writing-notes:what_came_out_later,A third man died the next day; the stationmaster was tried and acquitted.,"A third man, the builder Charles Armstrong, died the next day; the stationmaster was tried and acquitted. The source calls 28 January 1885 a Tuesday, but it was a Wednesday.","page reopened, weekday worked out"
+128-005,writing-notes:what_came_out_later,All the new lines were looked at again and delayed.,"All the new lines were looked at again and delayed. The source calls 6 September 1913 a Tuesday, but it was a Saturday, so the day is uncertain.",weekday worked out
+128-005,writing-notes:confidence,medium,low,date uncertain
+128-002,how_it_ended,Tunnel opened 20 August 1898,Tunnel opened 13 or 20 August 1898 (the source gives both),page gives two dates
+128-002,facts:how_it_ended:value,Tunnel opened 20 August 1898,Tunnel opened 13 or 20 August 1898 (the source gives both),page gives two dates
+128-001,record,,checked,"page reopened: date, place, two killed on the spot, third next day, eight or more hurt, mistaken pass, acquittal agree; the page calls 28 January 1885 a Tuesday but it was a Wednesday, so the day may be off by one"
+128-002,record,,checked,"page reopened: Mrs Fitt, 11 March 1898, 8,000 and 12,821 pounds agree; the page gives both 13 and 20 August for the tunnel opening"
+128-003,record,,checked,"page reopened: 1 September 1914, toast, war, 155,491 pounds, 1 October in the statistics agree"
+128-004,record,,checked,"page reopened: 26 August 1926, empty trains, cheaper buses agree"
+128-005,record,,checked,"page reopened: 6 September 1913 and fifty feet unsupported agree; the page text stored calls it a Tuesday but it was a Saturday, so the day is uncertain; the sea wall cost was not seen in this reading"
+128-006,record,,checked,"page reopened: 14 November 1913, Campbell, engine 17, governor, 166,837 pounds, 17 November agree"
+128-007,record,,checked,page reopened: mid-November closing and two engines locked in agree
+128-008,record,,checked,"page reopened: 1 April 1914 and the late, crowded train agree; that day was a Wednesday, not a Tuesday as the page has it"
+128-009,record,,checked,page reopened: Port-of-Spain Gazette 1 November 1914 agrees
+128-010,record,,checked,"page reopened: 1922 refreshment car, three-hour run agree"
+128-011,record,,checked,page reopened: 12 December 1881 order agrees
+128-012,record,,checked,"page reopened: 25 August and 1 September 1897, 79,856 pounds agree"
+128-013,record,,checked,page reopened: 2 February 1907 excursion agrees
+128-014,record,,checked,"page reopened: 31 October 1918, engine 11, local crude oil agree"
+128-015,record,,checked,"page reopened: 2,600 bags agree"
+128-016,record,,checked,"page reopened: 4 July 1920, Gonzales burned agree"
+128-017,record,,checked,page reopened: 22 January 1923 agrees (a Monday)
+128-018,record,,checked,"page reopened: 12 November 1923, Guanapo to Cumuto agree"
+128-019,record,,checked,"page reopened: three blasts, schoolboy, closing on 1 April 1953 agree"
+128-020,record,,checked,"page reopened: 3 November 1848, three engines, Catherwood dismissed May 1849 agree"
+128-021,record,,checked,"page reopened: 31 August 1864, Hincks, 313,890 pounds agree"
+128-022,record,,checked,"page reopened: 7 November 1944, 16 dead, about 50 hurt, driver Roman agree; single personal website, so confidence stays low"
+128-023,record,,checked,"page reopened: September 1903, 30-inch gauge, 1932, 1995 agree"
+128-024,record,,checked,"page reopened: 1932 handover to HASCO under Vincent, end in 1992 agree"
+128-025,record,,checked,"page reopened: 23 June 1877, painted barrow, 200,000 pounds in May 1879 agree"
+128-026,record,,checked,"page reopened: 20 October 1881, car derailed, stop from 27 October to 15 December agree"
+128-027,record,,checked,page reopened: 18 August 1883 agrees (a Saturday)
+128-028,record,,checked,"page reopened: November and December 1896, Mr Law agree"
+128-029,record,,checked,"page reopened: October 1906, 572 pounds agree"
+128-030,record,,checked,"page reopened: 5 December 1916, 20,000 pounds, February and August 1917 agree"
+128-031,record,,checked,"page reopened: 21 November 1845, ten carriages, 222,250 pounds, the Smiths agree"
+128-032,record,,checked,"page reopened: 30 July 1938, 32 dead, over 70 hurt agree"
+128-033,record,,checked,"page reopened: both pages reopened: 1 September 1957, 700 hurt, closed brake cock agree; Gleaner says close to 200 dead"

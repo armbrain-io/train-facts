@@ -1,3 +1,4 @@
+id,field,old value,new value,reason
 127-001,duplicate,,same event as 87-002,not merged; keep one or merge
 127-002,duplicate,,same event as 87-007,not merged; keep one or merge
 127-013,duplicate,,same event as 87-005,not merged; keep one or merge

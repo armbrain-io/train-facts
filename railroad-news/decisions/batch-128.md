@@ -92,3 +92,6 @@
 - no report from the time found: 128-033
 - 128-033: library page gives Friday 8 September 1957 as a day of mourning; 8 September 1957 was a Sunday, so the day is left out. Priest is "Charles Earle" on the newspaper page, "Eberle" on the library page.
 - pictures: not searched for want of time: 128-033
+
+## Check, 2026-12-22 15:12Z
+All 33 records compared with reopened pages. Three weekday slips in the sources (001, 005, 008) noted. Repeats of batch 87 (not merged): 026 = 87-013, 027 = 87-014, 031 = 87-001, 033 = 87-006.

@@ -40,3 +40,6 @@
 - picture not searched for lack of time: 98-017
 - 98-018: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. Printed summer 1898 on that winter's ice trade; the year is taken from the print year since the page read is the end of an article begun on an earlier page not opened. Proofread once, not twice. Railroad left blank: not named. Austria is inferred from Salzburg.
 - picture not searched for lack of time: 98-018
+
+## Source recheck, 2026-12-22
+12 of 18 records rechecked against reopened sources; details in batch-98-check.csv. Not rechecked: 98-004, 98-005, 98-007, 98-009, 98-010, 98-012.

@@ -39,3 +39,6 @@
 
 ## Source recheck, 2026-12-22
 10 of 15 records rechecked against reopened sources; details in batch-97-check.csv. Not rechecked: 97-007, 97-008, 97-010, 97-011, 97-015.
+
+## Source recheck, 2026-12-22
+11 of 15 records rechecked against reopened sources; details in batch-97-check.csv. Not rechecked: 97-007, 97-008, 97-010, 97-011.
