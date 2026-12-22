@@ -6,7 +6,7 @@
 - Receipts are after passenger tax. The 1896 table prints no net figure, so it is left empty. The 1906 net is as printed; notes under the table explain small adjustments, so it can differ slightly from receipts less expenses.
 - "Slow goods" is petite vitesse. Freight tonnes in the yearly rows leave out vehicles, horses and cattle.
 - General tariff rates come from the figures printed on a chart. The 400 km figures and the 6th series at 800 km agree with the rate per kilometre printed along each line. The pages read do not list which goods belong to which series, so the series is given and no goods are named. The chart prints "francs" only; "tonne" comes from the heading of that chapter section.
-- Fares and tariff rates described as in force in the 1908 book carry the year 1908. The source does not date them more closely.
+- Fares and tariff rates that the 1908 book describes as in force have no year (FARE-028-001 to 003 and 007 to 013, RATE-028-009 to 015). The source does not date them; 1908 is only the year on its title page.
 - Distances are in kilometres. The build script labels every distance "miles", so the unit was set to "kilometers" in the facts file after the build. Rebuilding would undo this.
 - Pay rows are for Paris trades and coal miners, not railway staff.
 - The row lines in the pay table are slightly out of step with the years. Only years that line up clearly were used.
@@ -25,3 +25,8 @@
 ## Gaps
 - No pay by railway job, no fares between named towns, no rates for named goods or routes, no rails, ties, water, tolls or insurance costs, nothing after 1910 and no seasonal figures.
 - Company annual reports, Baedeker guides, Office du travail surveys and gallica.bnf.fr were not opened. No site blocked the work.
+
+## Independent check
+- Every cited page was reopened. All amounts, years and route lengths match the scans. The two 1906 total mismatches are in the source as printed. Changes are in batch-028-check.csv.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
