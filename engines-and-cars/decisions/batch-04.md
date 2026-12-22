@@ -3,3 +3,195 @@
 ## Setup (2026-12-22 11:07 CST)
 
 - Electric locomotives only. Electric multiple units belong to batch 05.
+
+## Checking (2026-12-22 13:36 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-04-check.csv. No record was removed.
+- Fan and shop sites are not a source for facts; see leads-04.csv.
+- RS-004-002 and RS-004-023 have no usable picture.
+
+## Calls and gaps by record
+
+- RS-004-001: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-001: Build date: museum says 1902, Railways Illustrated 1903/04, Model Rail in traffic 1904, LNER Encyclopedia built and in stock 1905. first_built uses 1903 (magazine; Wikipedia agrees); the others are kept as facts.
+- RS-004-001: Weight: museum 46 ton, LNER Encyclopedia and Wikipedia 56 tons; both kept.
+- RS-004-001: Speed and tractive effort only found on Wikipedia.
+- RS-004-001: searched, none found: front (square-on), rear, full side (square-on), cab interior, drawing
+- RS-004-001 (pictures): P04 is tagged public domain but the page itself names no author or source (own work only assumed), so DO NOT USE.
+- RS-004-001 (pictures): Bonnet side cover discs with a pierced flower pattern sit near each bonnet end.
+- RS-004-001 (pictures): P03 is labelled left side but the engine is the same at both ends and the page names no side: treat the label as arbitrary.
+- RS-004-002: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-002: Designer left empty: the page describes Sir Vincent Raven as promoting electrification but no fetched sentence says he designed No. 13.
+- RS-004-002: Tractive effort: 15,900/9,480 lb (LNER Encyclopedia, hour/continuous) against 28,000 lbf (Wikipedia); all kept.
+- RS-004-002: The wheel-arrangement quote is the page title.
+- RS-004-002: searched, none found: any freely usable picture, front (square-on), cab interior, drawing
+- RS-004-002 (pictures): P01 was published in 1922 (the file page cites the Institution of Mechanical Engineers, p. 274) and carries both UK and US public-domain tags. The UK tag depends on a reasonable search for the author, and the page describes none, so it is held as DO NOT USE. The lead may judge otherwise.
+- RS-004-002 (pictures): Only one picture was found; two general Commons searches missed it and it came from the Wikipedia article. lner.info blocked the browser and was not pursued.
+- RS-004-003: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-003: Prototype date: completed August 1940 (LNER Encyclopedia) against 1941 (Wikipedia); 1940 used.
+- RS-004-003: Weight: 87 t 14 cwt (LNER Encyclopedia), 88 tons (museum), 87 t 18 cwt (Wikipedia).
+- RS-004-003: Wikipedia names Gresley as designer of the prototype, but no literal quote was obtained, so designer is empty.
+- RS-004-003: searched, none found: front (square-on), full side (square-on), cab interior, drawing, prototype 6701/6000
+- RS-004-003 (pictures): The museum pictures are of the production type; no usable picture of the 1940-41 prototype was looked for beyond one search.
+- RS-004-003 (pictures): This engine has a cab at each end, so left side / right side is only a label: it takes the cab seen in the picture as the front (P04 of this record is a detail and shows no end, so its label is arbitrary).
+- RS-004-004: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-004: The museum page says the Woodhead route closed in 1970; the LNER Encyclopedia says it closed to all traffic in 1981. Not used in the record.
+- RS-004-004: One-hour power 2,760 hp (LNER Encyclopedia) against 2,490 hp (Wikipedia, rating not stated).
+- RS-004-004: Museum overall length 18.11 m against 59 ft 0 in; both kept.
+- RS-004-004: searched, none found: front (square-on), rear, driver's desk, drawing
+- RS-004-004 (pictures): Cab picture is black and white, so no colour is taken from it.
+- RS-004-004 (pictures): This engine has a cab at each end, so left side / right side is only a label: it takes the cab seen in the picture as the front.
+- RS-004-005: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-005: No museum, maker or journal page could be opened in the time available, so this rests on Wikipedia and a hobby locomotive site.
+- RS-004-005: Wikipedia contradicts itself on where 20003 was built (Eastleigh or Brighton); both kept.
+- RS-004-005: The hobby site gives 1,115 PS hourly power against 1,470 hp on Wikipedia; only the latter used.
+- RS-004-005: sremg.org.uk (class page) not tried because it refused the browser in batch 01.
+- RS-004-005: searched, none found: full side (square-on), cab interior, drawing, third engine 20003
+- RS-004-005 (pictures): Colour of the 1968 front is not stated on the page and cannot be told from a black-and-white picture.
+- RS-004-006: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-006: The museum says all 24 were built in 1958; Wikipedia says 1958 to 1960. last_built uses 1960.
+- RS-004-006: Heritage Railway (2021) also says 24 built at Doncaster and all withdrawn on New Year's Eve 1977: https://www.pressreader.com/uk/heritage-railway/20210608/281951725744663
+- RS-004-006: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-006 (pictures): A third Commons view of E5001 (Barrow Hill 2013) was seen but left out: crowd hides the lower half.
+- RS-004-006 (pictures): Colour slide of 1963 may have shifted colour.
+- RS-004-006 (pictures): P03: the page shows a reviewed e-mail permission from the copyright holder (VRT ticket), so CC BY-SA 2.5 stands.
+- RS-004-007: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-007: Kept as electric because it runs from the live rail with a diesel engine as well.
+- RS-004-007: GB Railfreight's page calls the original engine 400 hp; three other pages say 600 hp, so 600 is used.
+- RS-004-007: A total count of survivors was not found; the entry lists examples only.
+- RS-004-007: searched, none found: rear, cab interior, drawing
+- RS-004-007 (pictures): No picture of the 1965-67 JB type in original condition was collected; it is not covered by these notes.
+- RS-004-007 (pictures): This engine has a cab at each end, so left side / right side is only a label: it takes the cab front seen in the picture as the front.
+- RS-004-008: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-008: Rests mainly on Wikipedia; Heritage Railway magazine supports the conversion at Crewe and the number.
+- RS-004-008: Wikipedia says the class was unpopular with crew and fitters, but that is not a named crew member or report, so crew_opinion is empty.
+- RS-004-008: first_built is the rebuild date; the bodies date from 1958-60.
+- RS-004-008: searched, none found: front (square-on), cab interior, drawing
+- RS-004-008 (pictures): Class_74_74003.jpg on Commons is tagged "Copyrighted free use" with no sign that the uploader held the rights: not used.
+- RS-004-008 (pictures): P02: the Flickr owner calls it a scan of a slide taken by "my dad Terry Foulger", so the CC BY-SA tag was put on by someone other than the photographer: DO NOT USE. The page spells the name Fougler in the author line.
+- RS-004-008 (pictures): This engine has a cab at each end, so left side / right side is only a label: it takes the cab front seen in the picture as the front.
+- RS-004-009: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-009: Specification figures come from the technical tables of the AC Locomotive Group, which owns or cared for an engine of this class; quotes are the bare cell text.
+- RS-004-009: Maximum tractive effort: 48,000/60,000 lb (AC Locomotive Group) against 50,000 lbf (Wikipedia).
+- RS-004-009: Weight: 80 tons against 79.60 long tons (Wikipedia).
+- RS-004-009: Purchase of 81002: one page of the society says bought by Peter Holt, another says bought by the group in 1997.
+- RS-004-009: searched, none found: front (square-on), cab interior, drawing
+- RS-004-009 (pictures): P01 carries a printed "Copyright Steve Jones 2011" line. It names the same person who licensed it (Tutenkhamun Sleeping), so it does not conflict with the CC BY 2.0 tag.
+- RS-004-010: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-010: Specification figures come from the technical tables of the AC Locomotive Group, which owns or cared for an engine of this class; quotes are the bare cell text.
+- RS-004-010: The society calls these the heaviest of the five designs yet its own tables give 80 tons for Classes 81 and 85; the claim is not used.
+- RS-004-010: That 82008 is still at Barrow Hill was also shown on the society's fleet page, but not as a literal quote.
+- RS-004-010: searched, none found: front (square-on), cab interior, drawing
+- RS-004-011: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-011: Specification figures come from the technical tables of the AC Locomotive Group, which owns or cared for an engine of this class; quotes are the bare cell text.
+- RS-004-011: Weight: 73 tons (society) against 76.40 long tons (Wikipedia); the difference may be the later rebuild, but no source says so. Both kept.
+- RS-004-011: The society's text names E3023 as an early AL3 although its own Class 81 list has E3023 as a Class 81; the date of July 1960 is what is used.
+- RS-004-011: searched, none found: front (square-on), cab interior, drawing
+- RS-004-011 (pictures): P01 is mislabelled Class 85 in its file name; the running number E3035 settles it as Class 83.
+- RS-004-011 (pictures): Pictures by Steve Jones carry a printed "Copyright Steve Jones" line. It names the same person who licensed them (Tutenkhamun Sleeping), so it does not conflict with the CC BY 2.0 tag.
+- RS-004-012: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-012: Specification figures come from the technical tables of the AC Locomotive Group, which owns or cared for an engine of this class; quotes are the bare cell text.
+- RS-004-012: The museum page prints a weight of 5 1/2 tons, clearly a catalogue error, so it is not used.
+- RS-004-012: Length: 53 ft 6 in (society) against 53 ft 10 in (museum); both kept.
+- RS-004-012: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-012 (pictures): Pictures by Steve Jones carry a printed "Copyright Steve Jones" line. It names the same person who licensed them (Tutenkhamun Sleeping), so it does not conflict with the CC BY 2.0 tag.
+- RS-004-013: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-013: Specification figures come from the technical tables of the AC Locomotive Group, which owns or cared for an engine of this class; quotes are the bare cell text.
+- RS-004-013: The society's fleet page describes 85006/85101 as on display at Barrow Hill, but its engine page last mentions a 2013 move to Washwood Heath; location left out of the value.
+- RS-004-013: retired year 1991 comes from the page's preceding sentence, which dates the end to after August 1991.
+- RS-004-013: Fact check: Wikipedia gives a starting pulling force of 50,000 lb against 48,000 lb from the society; its cell could not be quoted cleanly, so it is only noted here.
+- RS-004-013: searched, none found: front (square-on), cab interior, drawing
+- RS-004-013 (pictures): 85101 later wore a freight grey scheme which its Commons caption says it never carried in service; that picture was not opened or used.
+- RS-004-013 (pictures): Pictures by Steve Jones carry a printed "Copyright Steve Jones" line. It names the same person who licensed them (Tutenkhamun Sleeping), so it does not conflict with the CC BY 2.0 tag.
+- RS-004-014: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-014: Specification figures come from the technical tables of the AC Locomotive Group, which owns or cared for an engine of this class; quotes are the bare cell text.
+- RS-004-014: The 3,600 hp, 100 mph and 83-84 tonne figures are from the table for sub-class 86/4; Model Rail also gives 3,600 hp for the original engines.
+- RS-004-014: Regular use in Britain ended after Freightliner stored its engines in 2021 (society page, not a literal quote), so retired is empty.
+- RS-004-014: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-014 (pictures): The engines shown are later sub-types (86/2 and 86/4), not as-built condition; no as-built picture was collected.
+- RS-004-014 (pictures): This engine has a cab at each end, so left side / right side is only a label: it takes the cab seen in the picture as the front.
+- RS-004-015: Web fetch returns quotes of at most about 125 characters, so longer sentences are cited as partial excerpts.
+- RS-004-015: Specification figures come from the technical tables of the AC Locomotive Group, which owns or cared for an engine of this class; quotes are the bare cell text.
+- RS-004-015: Museum height 3,766 mm and width 2,648 mm (No. 87001) are on the same page; there is no row field for them.
+- RS-004-015: Build period: society text says 1972 to 1974; first into traffic June 1973. The build date of the single 87/1 (87101) was not found, so last_built covers standard engines.
+- RS-004-015: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-015 (pictures): This engine has a cab at each end, so left side / right side is only a label: it takes the cab seen in the picture as the front.
+- RS-004-015 (pictures): Pictures by Steve Jones carry a printed "Copyright Steve Jones" line. It names the same person who licensed them (Tutenkhamun Sleeping), so it does not conflict with the CC BY 2.0 tag.
+- RS-004-016: Tractive effort, weight, length and power were table cells; only the cell text is quoted.
+- RS-004-016: replaced_by means the design chosen instead: the Class 89 fleet was never built.
+- RS-004-016: No new price found. Track gauge left empty: no opened page states it.
+- RS-004-016: searched, none found: front (square-on), full side (square-on), cab interior, drawing
+- RS-004-017: Build start differs: 1987 (RAIL) and 1985 (Class 90 group). Both kept.
+- RS-004-017: 192 kN and 58000 lbf, printed together by the Class 90 group, do not agree with each other; RAIL's 258 kN matches 58,000 lbf. Both kept.
+- RS-004-017: Wikipedia's own counts of engines in service, stored and scrapped disagree with each other, so no count is given.
+- RS-004-017: The Class 90 group mentions failures since the Mk3 driving vans arrived, but it is unclear whether the engines were at fault: left out.
+- RS-004-017: Date of the group's PDF (21 Jan 2024 or 24 Jan 2021 from its file name) is not certain.
+- RS-004-017: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-017: searched, none found: front (square-on), full side (square-on), cab interior, drawing
+- RS-004-017 (pictures): P03: page is tagged CC BY 2.0 but the picture itself carries a large faint watermark about reproduction, which conflicts with the tag, so DO NOT USE.
+- RS-004-017 (pictures): This engine has a cab at each end, so left side / right side is only a label: it takes the cab seen in the picture as the front.
+- RS-004-017 (pictures): Pictures by Steve Jones carry a printed "Copyright Steve Jones" line. It names the same person who licensed them (Tutenkhamun Sleeping), so it does not conflict with the CC BY 2.0 tag.
+- RS-004-018: Record run of 17 September 1989 is given as 161.7 mph and 162.8 mph by two RAIL articles (the 225 Group list says 162). All are the same test run; two kept.
+- RS-004-018: The 1988 sheet's 240 km/h and the 140 mph (225 km/h) design figure are both kept.
+- RS-004-018: No later count than October 2025 was opened.
+- RS-004-018: Unnamed drivers' view of the record run left out: crew_opinion needs a named person.
+- RS-004-018: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-018: searched, none found: front (square-on), blunt end outside, drawing
+- RS-004-018 (pictures): P02: the page says "I was kindly given permission to release this by the original author" with no permission ticket, so DO NOT USE.
+- RS-004-018 (pictures): P01 left side takes the wedge-shaped end as the front.
+- RS-004-019: 5.040 kW and 21.360 mm on the Romanian page use a point for thousands: read as 5,040 kW and 21,360 mm.
+- RS-004-019: Top speed is printed as 140 km/h, 87 mph and 90 mph by three operators. All kept.
+- RS-004-019: DB Cargo UK's page also shows the figure 6 for its Class 92s.
+- RS-004-019: The systems were duplicated so a failure would not strand a train in the tunnel; that is a design choice, not a fault, so known_faults is empty.
+- RS-004-019: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-019: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-020: kind is 'electric' as the batch requires; it is an electro-diesel, and the value says so.
+- RS-004-020: Weight and length left empty: not on the maker's sheet or in the articles opened.
+- RS-004-020: Article dated 24 Sep 2016 supports 'by September 2016', not an exact building date.
+- RS-004-020: survivors_today left empty: no dated page on the present fleet was opened.
+- RS-004-020: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-020: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-021: An older British Rail Class 93 name was used for an unbuilt InterCity 250 locomotive (general knowledge, not checked on a page); this record is the Stadler class only.
+- RS-004-021: Weight is not on the maker's sheet. RAIL's 87 tonnes (Dec 2018) is a plan; Wikipedia's 86 tonnes is later. Both kept.
+- RS-004-021: Building dates, number built and entry to service rest on Wikipedia for now.
+- RS-004-021: railmarket.com could not be opened (client error).
+- RS-004-021: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-021: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-021 (pictures): P03 carries the mark D201@EAL, which is the name of the person who licensed it, so it does not conflict with the tag.
+- RS-004-022: GB Railfreight says the class 'will replace the outgoing Class 66 locomotives'. That is what Class 99 replaces, not what replaced it, so replaced_by is empty.
+- RS-004-022: GBRf's June 2025 page gives 6,000 kW at the wheel; the maker's sheet (Sept 2024) gives 6,170 kW. Only the maker's figure is in the facts.
+- RS-004-022: The maker quote is the title of a Rail Business UK article in Wikipedia's reference list.
+- RS-004-022: Railvolution prints 28 July 2027 for the opening run, plainly a misprint; GBRf's own page is dated 29 July 2026.
+- RS-004-022: last_built is empty: delivery was still going on at the latest date seen.
+- RS-004-022: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-022: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-022 (pictures): P03 carries the mark D201@EAL, which is the name of the person who licensed it, so it does not conflict with the tag.
+- RS-004-023: Weight differs: 44 tons and 48 long tons. Both kept.
+- RS-004-023: The topstastic blog gives 1,045 hp and General Electric (USA) as builder, but the fetch gave no literal quotes, so maker is empty and the power figure is only noted here. 468 hp is four motors of 117 hp.
+- RS-004-023: The 44 'tons' are taken as long tons for conversion.
+- RS-004-023: Period journals at libraryarchives.metro.net and archive.org would not open (client error).
+- RS-004-023: Wikipedia says No. 12 was scrapped in 1942; no page opened states plainly how many survive, so survivors_today is empty.
+- RS-004-023: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-023: searched, none found: any freely usable picture, front (photograph), full side (photograph), cab interior
+- RS-004-023 (pictures): P01 licence section read: the tag is public domain in the United States only, so DO NOT USE under the batch rule. P02 is from the same book and carries the same US-only tag (section read).
+- RS-004-023 (pictures): P03 was scanned from a 2004 book with no original source given, so DO NOT USE.
+- RS-004-023 (pictures): Dimensions are taken from the 1907 drawing and are facts that a researcher could add to the record (length is empty there).
+- RS-004-023 (pictures): The drawing is of the gearless type; the class had a geared version or experiment too, so check which engine a model represents.
+- RS-004-023 (pictures): P01 and P02 carry printed dimensions. They were taken out of the build notes because no record field holds them; the fact researcher can add them from the 1907 book.
+- RS-004-024: The maker quote for the class comes from the museum's No. 5.
+- RS-004-024: Ordered as rebuilds of the 1906-07 locomotives; tube-history.uk says rebuilding proved 'uneconomical and impracticable', so they were new. Counted as one new class.
+- RS-004-024: Withdrawal is 1961 at the museum and 1962 elsewhere. Both kept.
+- RS-004-024: steamlocomotives.org was opened but not used: it contradicts itself on voltage and survivors.
+- RS-004-024: The 61 1/2 'tons' are taken as long tons for conversion.
+- RS-004-024: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-024: searched, none found: front (square-on), full side (square-on), driver's controls, drawing, No. 12 Sarah Siddons
+- RS-004-024 (pictures): P04 is a close detail; left side takes the end seen in P01 as the front.
+- RS-004-025: Serves both Britain and France: it runs through the Channel Tunnel between the two. Country is set to Britain with France noted.
+- RS-004-025: The tag list has no fitting tag for a shuttle locomotive, so none is set.
+- RS-004-025: The fleet total is 58 on Wikipedia and 57 today; that fits the loss of 9030.
+- RS-004-025: Kent Rail gives 5.76 MW for the early engines, Getlink 5.6 MW. Getlink's figure is used.
+- RS-004-025: Kent Rail says an engine was completed in December 1992; Wikipedia's table starts at 1993. Both kept.
+- RS-004-025: Weight, length and pulling force rest on Wikipedia only.
+- RS-004-025: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
+- RS-004-025: searched, none found: full side (square-on), cab interior, drawing
+- RS-004-025 (pictures): P03 was photographed from a 1993 publication and the uploader is not the named author, so DO NOT USE.
