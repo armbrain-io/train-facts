@@ -1,0 +1,4 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-052-001,Mexico,,1901,everyday price,"rice, las Villas (in lots of 101.4 pounds)",0.079-0.089,Mexican pesos (silver),pound,Mexico City market price of rice on 4 January 1901: 0.079-0.089 silver dollars a pound. It stayed there on all five dates to 3 May.
+COST-052-002,Mexico,,1901,everyday price,"sugar, ordinary (in lots of 25.35 pounds)",0.093-0.099,Mexican pesos (silver),pound,Mexico City market price of ordinary sugar on 4 January 1901: 0.093-0.099 silver dollars a pound. From February to May it was 0.084 to 0.089.
+COST-052-003,Mexico,,1901,everyday price,"flour, superfine (in lots of 25.35 pounds)",0.049-0.053,Mexican pesos (silver),pound,Mexico City market price of superfine flour on 4 January 1901: 0.049-0.053 silver dollars a pound. From March to May it was 0.056 to 0.059.
