@@ -50,6 +50,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Lincoln Home National Historic Site, National Park Service, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:President_Abraham_Lincoln%27s_funeral_train,_Lincoln_Home_National_Historic_Site,_1865._(6128074fb49b4391b748376b38cb8c3f).jpg>
   - Saved as: files/14-003-P2 (stories 14-003, 14-004)
+- **Station te Tjiandjoer, KITLV 40312.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Leiden University Libraries, KITLV
+  - Credit line: KITLV 40312, Leiden University Libraries, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_te_Tjiandjoer,_KITLV_40312.tiff>
+  - Saved as: files/143-009-P1 (stories 143-009, 143-010)
+- **Spoortunnel van de Staatsspoorwegen bij halte Lampegan tussen Soekaboemi en Tjiandjoer, KITLV 19391.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Leiden University Libraries, KITLV
+  - Credit line: KITLV 19391, Leiden University Libraries, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Spoortunnel_van_de_Staatsspoorwegen_bij_halte_Lampegan_tussen_Soekaboemi_en_Tjiandjoer,_KITLV_19391.tiff>
+  - Saved as: files/143-009-P2 (stories 143-009)
 - **Nikita Khrushchev visits Helsinki on President Urho Kekkonen's 60th Birthday 1960 (JOKAVN4A2A02-5).tif**
   - License: CC BY 4.0
   - Rights holder: Bror Brandt / Finnish Heritage Agency
@@ -140,18 +152,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frank Leslie's Illustrated Newspaper, 24 September 1881, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Workmen_laying_the_new_railroad_track_on_the_night_of_September_5th_-_from_sketches_by_a_staff_artist._LCCN95509679.jpg>
   - Saved as: files/16-007-P1 (stories 16-007)
+- **Nellie Bly Reception 1890.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: C. Bunnell, Frank Leslie's Illustrated Newspaper, 8 February 1890, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nellie_Bly_Reception_1890.jpg>
+  - Saved as: files/16-008-P1 (stories 16-008)
+- **Oscar Wilde by Sarony 1882 01.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Napoleon Sarony, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Sarony_1882_01.jpg>
+  - Saved as: files/163-004-P1 (stories 163-004)
+- **Engraving of Jane M. Pierce, by John Chester Buttre.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: John Chester Buttre, White House Historical Association, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Engraving_of_Jane_M._Pierce,_by_John_Chester_Buttre.jpg>
+  - Saved as: files/163-007-P1 (stories 163-007)
 - **Soviet leader Nikita Khrushchev and entourage watching filming at 20th Century-Fox studio in Los Angeles, Calif., 1959.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Los Angeles Times
   - Credit line: Los Angeles Times, UCLA Library, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Soviet_leader_Nikita_Khrushchev_and_entourage_watching_filming_at_20th_Century-Fox_studio_in_Los_Angeles,_Calif.,_1959.jpg>
   - Saved as: files/164-001-P1 (stories 164-001)
+- **President Truman with Governor Dewey at dedication of the Idlewild Airport.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Harry S. Truman Presidential Library and Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:President_Truman_with_Governor_Dewey_at_dedication_of_the_Idlewild_Airport.jpg>
+  - Saved as: files/164-002-P1 (stories 164-002, 164-016)
 - **Queen Marie at Station, 10-18-26 LCCN2016842550.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: National Photo Company Collection, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Queen_Marie_at_Station,_10-18-26_LCCN2016842550.jpg>
   - Saved as: files/164-003-P1 (stories 164-003, 164-004)
+- **Dwight D. Eisenhower and Earl Warren campaigning in Los Angeles 1952.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Los Angeles Daily News
+  - Credit line: Los Angeles Daily News, UCLA Library, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower_and_Earl_Warren_campaigning_in_Los_Angeles_1952.jpg>
+  - Saved as: files/164-005-P1 (stories 164-005)
 - **President Harry S. Truman Walks To His Train 2015-2166.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -200,6 +242,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hikki Nagasaki, TrainWeb, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Amtrak_4934_at_Elizabeth,_November_1974.jpg>
   - Saved as: files/164-015-P1 (stories 164-015)
+- **President Gerald R. Ford, First Lady Betty Ford, and Others Aboard the "The Honest Abe" Train Car at the Bloomington Amtrak Station During a Whistle Stop Campaign Tour Through Illinois.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: White House photo, National Archives, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford,_First_Lady_Betty_Ford,_and_Others_Aboard_the_%22The_Honest_Abe%22_Train_Car_at_the_Bloomington_Amtrak_Station_During_a_Whistle_Stop_Campaign_Tour_Through_Illinois.jpg>
+  - Saved as: files/164-019-P1 (stories 164-019)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
