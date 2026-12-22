@@ -1,0 +1,21 @@
+id,field,old value,new value,reason
+45-018,killed,,101,the cited chronicle gives the toll
+45-018,facts:killed,,101 <https://www.deutschebahn.com/de/konzern/geschichte/Chronik-von-1835-bis-heute-5660730>,second source added
+45-018,summary,A high-speed train was wrecked at Eschede in northern Germany. The railway's own chronicle says the disaster overshadowed everything else it did that year.,A high-speed train was wrecked at Eschede in northern Germany and 101 people were killed.,toll added
+45-018,writing-notes:what_came_out_later,,The toll was 101.,toll added
+45-018,writing-notes:player_link,Act on a passenger's warning about a strange noise.,A high-speed disaster tests every safety rule you have,the noise warning is not on any page opened
+45-023,summary,The high-speed line between Hannover and Berlin was shut from 10 June until 4 November.,"Floods on the Elbe, Saale and Danube paralysed trains in parts of Germany, and the high-speed line between Hannover and Berlin was out of normal use from 10 June until 4 November.",the chronicle names the floods
+45-015,summary,"Germany's first high-speed lines opened, with new ICE trains timed to run at up to 280 kilometres an hour.","Germany's first new high-speed lines opened, built for 280 kilometres an hour from Hannover to Würzburg and 250 from Mannheim to Stuttgart.",the page gives 280 for one line and 250 for the other
+45-015,writing-notes:headline_ideas,THE ICE AGE BEGINS (new) | 280 AN HOUR WITH COFFEE (new) | FAST LINES OPEN AT LAST (new),THE ICE AGE BEGINS (new) | 280 AN HOUR TO WÜRZBURG (new) | FAST LINES OPEN AT LAST (new),cited page reopened; detail is on it
+45-033,summary,Storm Kyrill tore a steel beam weighing more than a tonne from the new Berlin main station and dropped it 40 metres. Nobody was hurt.,Storm Kyrill tore a steel beam weighing 1.35 tonnes from the new Berlin main station and dropped it about 40 metres onto a staircase. Nobody was hurt.,cited page reopened; detail is on it
+45-013,summary,"West Germany's federal railway ran its last steam locomotives, on the Emsland line. It had announced the end of steam in 1968.",West Germany's federal railway ended the age of steam; a picture of the farewell trip shows an engine on the Emsland line. It had announced the end of steam in 1968.,the page names the Emsland line only in a picture caption
+45-027,summary,"A diesel train called the Fliegender Hamburger, the Flying Hamburger, began a regular service from Berlin to Hamburg, covering 287 kilometres in two hours and 18 minutes.","A diesel train called the Fliegender Hamburger, the Flying Hamburger, began a regular service from Berlin to Hamburg, covering 287 kilometres in two hours and 18 minutes. That was an average of 125.6 kilometres an hour.",cited page reopened; detail is on it
+45-010,summary,The streamlined steam engine 05 002 ran at 200.4 kilometres an hour between Hamburg and Berlin. The page opened calls it the first rail speed record above 200.,"The streamlined steam engine 05 002 ran at 200.4 kilometres an hour between Hamburg and Berlin. The page opened calls it the first rail speed record above 200, though a propeller railcar had gone faster in 1931.",clash with record 45-003 made plain
+45-008,facts:exact_quote,,In 1928 the Rheingold Express started riding between Hook of Holland and Basel.,verbatim text read from the cited page
+45-006,facts:exact_quote,,"On 31 October 1922, it was closed and used for a tramway.",verbatim text read from the cited page
+45-016,facts:exact_quote,Die Deutsche Bahn wird in das Handelsregister der Stadt Berlin eingetragen.,came into effect on 1 January 1994,verbatim text read from the cited page
+45-002,facts:exact_quote,,"On 10 May 1931, the Schienenzeppelin exceeded a speed of 200 km/h (120 mph) for the first time.",verbatim text read from the cited page
+45-004,facts:exact_quote,,"In July 1934 it was sold to Deutsche Reichsbahn (German Imperial Railway) for 10,000 Reichsmarks.",verbatim text read from the cited page
+45-034,facts:exact_quote,,The first services commenced on 2 June 1957,verbatim text read from the cited page
+45-003,place,"Between Karstadt and Dergenthin, Berlin-Hamburg line","Between Karstädt and Dergenthin, Berlin-Hamburg line",spelling as on the page
+45-016,facts:exact_quote,came into effect on 1 January 1994,restored,that sentence belongs to the Wikipedia row only

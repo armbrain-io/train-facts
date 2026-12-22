@@ -72,3 +72,8 @@
 - searched, none found: German newspapers of the day. Nearly all records rest on one Wikipedia or company page.
 
 - Checker, 22 Dec 2026: 44-032 the chronicle says "all traffic", not trains and trams, and adds the occupied police headquarters and the red flag. 44-019 "nobody was seriously hurt".
+
+- Checker: every cited page reopened. 44-039 the year 1903 is confirmed by the ferry company; the month still comes from the Welsh page's "last week".
+- Checker: 44-008 and most openings still rest on one page.
+
+- Checker: the picture page for 44-007 was reopened; caption and "© bpk" credit match, so DO NOT USE stands.

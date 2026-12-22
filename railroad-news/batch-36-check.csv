@@ -52,3 +52,37 @@ id,field,old value,new value,reason
 36-014,summary,Robbers held up a train and got away with £2.6 million. The country called it the Great Train Robbery.,"Robbers held up the Glasgow to London mail train near Cheddington, struck the driver, Jack Mills, on the head and got away with £2.6 million in used notes. The country called it the Great Train Robbery.",second page opened
 36-014,writing-notes:headline_ideas,"Two and a Half Million, Gone by Rail (new); The Great Train Robbery (new); Robbers Clean Out a Train (new)","Two and a Half Million, Gone by Rail (new); Mail Train Held Up at Sears Crossing (new); Robbers Clean Out a Train (new)","""The Great Train Robbery"" is an established name, not a new headline"
 36-014,writing-notes:confidence,medium,high,two independent sources agree
+36-041,facts:event_date,,2007-02-23 <https://www.gov.uk/raib-reports/derailment-at-grayrigg>,second source added
+36-041,facts:killed,,1 <https://www.gov.uk/raib-reports/derailment-at-grayrigg>,second source added
+36-041,injured,,30 seriously; 59 slightly,second source opened
+36-041,facts:injured,,30 seriously; 59 slightly <https://www.gov.uk/raib-reports/derailment-at-grayrigg>,second source added
+36-041,summary,A Virgin train from London to Glasgow left the rails at Grayrigg in Cumbria and an elderly passenger died. Badly kept points were blamed.,"A Virgin train from London to Glasgow left the rails at Grayrigg in Cumbria while running at the permitted 95 miles an hour, and one elderly passenger died. Inspectors traced it to a set of points that had failed.",second source opened
+36-041,writing-notes:confidence,medium,high,second source opened
+36-029,facts:killed,,"7 (2 drivers, 5 passengers) <https://en.wikipedia.org/wiki/Paisley_Gilmour_Street_rail_accident>",second source added
+36-029,injured,,68 (67 passengers and a guard),second source opened
+36-029,facts:injured,,68 (67 passengers and a guard) <https://en.wikipedia.org/wiki/Paisley_Gilmour_Street_rail_accident>,second source added
+36-029,how_it_ended,,"British Rail changed its rules so that the ""Right Away"" was given only after the starting signal had cleared.",second source opened
+36-029,facts:how_it_ended,,"British Rail changed its rules so that the ""Right Away"" was given only after the starting signal had cleared. <https://en.wikipedia.org/wiki/Paisley_Gilmour_Street_rail_accident>",second source added
+36-029,summary,Two trains met head on near Paisley Gilmour Street station and seven people died.,"A diesel train left Paisley Gilmour Street against a red signal and met an electric train head on. Seven people died, both drivers among them.",second source opened
+36-029,writing-notes:what_came_out_later,,The diesel train had started against a red signal.,second source opened
+36-012,facts:event_date,,1960-10-25 <https://www.theforester.co.uk/news/sixty-years-on-from-bridge-tragedy-480422>,second source added
+36-012,killed,,5,second source opened
+36-012,facts:killed,,5 <https://www.theforester.co.uk/news/sixty-years-on-from-bridge-tragedy-480422>,second source added
+36-012,summary,"Two barges lost in thick fog struck a column of the Severn Railway Bridge, and two of its spans fell. The bridge was never mended.","Two tanker barges, the Wastdale and the Arkendale, struck a column of the Severn Railway Bridge in fog and darkness, and two of its spans fell. Five men died, and the bridge was never mended.",second source opened
+36-012,writing-notes:what_was_known_that_day,Two of the 22 spans are down.,Two of the 22 spans are down and men are missing in the river.,second source opened
+36-012,writing-notes:confidence,medium,high,second source opened
+36-023,place,England (the Fifteen Guinea Special),"Liverpool to Carlisle and back, by way of Manchester",second source opened
+36-023,facts:place,,"Liverpool to Carlisle and back, by way of Manchester <https://blog.railwaymuseum.org.uk/fifteen-guineas-the-price-of-progress/>",second source added
+36-023,money,,£15 15s. (fifteen guineas) a ticket,second source opened
+36-023,facts:money,,£15 15s. (fifteen guineas) a ticket <https://blog.railwaymuseum.org.uk/fifteen-guineas-the-price-of-progress/>,second source added
+36-023,summary,British Rail ran its last steam locomotives on standard gauge. The train was called the Fifteen Guinea Special.,"British Rail ran its last steam train on the standard gauge, from Liverpool to Carlisle and back. It was called the Fifteen Guinea Special after the price of a ticket, and 450 people paid it.",second source opened
+36-023,writing-notes:confidence,medium,high,second source opened
+36-025,facts:event_date,,1968-10-14 <https://www.railengineer.co.uk/euston-station-at-50/>,second source added
+36-025,money,,£15 million,second source opened
+36-025,facts:money,,£15 million <https://www.railengineer.co.uk/euston-station-at-50/>,second source added
+36-025,writing-notes:confidence,medium,high,second source opened
+36-004,first_reported,,1955-06-03,earliest dated report opened
+36-004,facts:first_reported,,1955-06-03 <https://archive.spectator.co.uk/article/3rd-june-1955/3/footplate-folly>,second source added
+36-004,reports:36-R001,,added,dated newspaper opened
+36-015,summary,A set of experimental carriages in a new blue paint ran for the first time between Marylebone and High Wycombe.,"A set of experimental carriages in a new blue paint made its first demonstration run, between Marylebone and High Wycombe.",cited page reopened; detail is on it
+36-015,facts:exact_quote,The experimental XP64 rake of coaches entered service,The XP64 set was painted in a new blue livery.,sentence as read on the page

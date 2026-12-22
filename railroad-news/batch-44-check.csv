@@ -16,3 +16,5 @@ id,field,old value,new value,reason
 44-027,facts:exact_quote,A runaway freight car collided with a tram,A runaway freight car collided with a tram on a level crossing.,verbatim text read from the cited page
 44-030,facts:exact_quote,Express overran a stop signal,Express overran a stop signal and crashed into the side of a shunting mixed train.,verbatim text read from the cited page
 44-039,facts:exact_quote,The ferry boats will take the trains and their contents on board at Dover,"The cost of the new piers at Warne- muende has amounted to £ 690,000.",verbatim text read from the cited page
+44-039,place,"Warnemünde, on the Baltic","Warnemünde to Gedser, on the Baltic",second source opened
+44-039,facts:place,,"Warnemünde to Gedser, on the Baltic <https://www.scandlines.com/about-us/our-history/>",second source added

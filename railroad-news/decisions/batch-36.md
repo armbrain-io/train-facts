@@ -61,3 +61,6 @@
 - Commons file pages would not open, so there are few or no picture rows.
 - Not checked by a second person or session.
 - searched, none found: newspaper reports of the time. Every record rests on a single later page, nearly all of them Wikipedia year pages. This batch most needs a second source.
+
+- Checker, 22 Dec 2026: every cited page reopened. Second sources added to 36-002, 004, 006, 008, 012, 014, 022, 023, 025, 028, 029, 033, 037, 041 (Parliament, rail accident inspectors, museums, newspapers). The rest still rest on one page each.
+- Checker: 36-012 five deaths added; 36-034 the test run was between Darlington and York.

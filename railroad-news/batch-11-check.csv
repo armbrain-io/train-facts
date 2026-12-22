@@ -72,3 +72,29 @@ id,field,old value,new value,reason
 11-016,record,,ok,"Page reopened with WebFetch 2026-12-22: headline, Sunday night last = 13 Oct 1861, misread orders, two spans and both quotes match."
 11-017,facts.event_date.exact_quote,,"Yesterday, for the first time","Quote from the opened page; printed 6 Nov 1861, so 5 November."
 11-017,record,,ok,"Both pages reopened with WebFetch 2026-12-22: 'yesterday, for the first time', up passenger train, Tennessee River bridge and quote match."
+11-009,main.event_date,1861-07,1861-07-04,Item is credited to the Nashville Patriot of the 5th and says 'yesterday'.
+11-009,main.date_precision,month,day,Same reason.
+11-009,facts.event_date.value,1861-07,1861-07-04,Same reason.
+11-009,facts.event_date.exact_quote,,Acting under his orders yesterday Gen. Zollicoffer stopped the morning train for Louisville at Camp Trousdale,Quote from the opened page; credit line gives the Nashville Patriot of the 5th.
+11-009,facts.how_it_ended.exact_quote,Acting under his orders yesterday Gen. Zollicoffer stopped the morning train for Louisville at Camp Trousdale,"if the Directory should determine to continue the daily trains, with other locomotives",Quote from the opened page that supports this field.
+11-009,record,,fixed,"Page reopened with WebFetch 2026-12-22: headline, print date, names, two engines held, Anderson's promise and both quotes match; day added."
+11-015,facts.event_date.exact_quote,,"Yesterday morning, quite early, a construction train passed our town and proceeded to the 'Big Fill,' over Sharp's Branch.","Quote from the opened page; letter dated Franklin, Ky., 25 Aug 1861, so 24 August."
+11-015,main.summary,"A construction train arrived near the Tennessee line to carry off the railroad's own rails and ties. Local people laid a log over the track, faced down the crew at Franklin and sent them back to repair what they had taken up.","A construction train arrived near the Tennessee line to carry off the railroad's own rails and ties. Local people tore up a rail and laid a log over the track, then faced down the crew at Franklin and sent them back to repair what they had taken up.",Page adds that the townspeople lifted one rail themselves.
+11-015,record,,fixed,"Page reopened with WebFetch 2026-12-22: headline, letter date, log on the track, conductor made to restore the line, train held and both quotes match."
+11-013,main.event_date,1861,1861-08,"The transcriber's brackets read 'Friday [August 2]' and 'yesterday [August 2d]', but the paper itself is dated 2 August; so 1 or 2 August 1861. Month used."
+11-013,main.date_precision,year,month,Same reason.
+11-013,facts.event_date.value,1861,1861-08,Same reason.
+11-013,facts.event_date.exact_quote,,About 12 o'clock yesterday [August 2d] there arrived here from Camp Pulaski a regiment of Louisiana volunteers,Quote from the opened page.
+11-013,facts.injured.exact_quote,,which resulted in the death of two on the spot and the mortally wounding of some five or six others,Quote from the opened page; also supports the two shot dead.
+11-013,main.summary,"Soldiers bound for Virginia by rail got drunk, wrecked the hotel at Grand Junction and twice tried to burn it. Their colonel ordered his officers to shoot; earlier on the trip one man had been thrown from a car platform and killed by the train.","A Louisiana regiment travelling by rail got drunk, wrecked the hotel at Grand Junction and twice tried to burn it. Their colonel had his officers open fire, killing two on the spot; earlier on the trip one man had been thrown from a car platform and killed by the train.",Page names the troops as Louisiana volunteers and gives two shot dead.
+11-013,record,,fixed,"Page reopened with WebFetch 2026-12-22 (stored copy of 2026-12-18): headline, names, 2 shot dead plus 1 under the train, five or six mortally and six dangerously wounded and both quotes match; date tightened to August 1861."
+11-018,facts.killed.exact_quote,,The indications are that one of the incendiaries was killed.,Quote from the opened page.
+11-018,facts.injured.exact_quote,,The guard had one hand cut off and his skull fractured.,Quote from the opened page.
+11-018,record,,ok,"Page reopened with WebFetch 2026-12-22: Friday night last = 8 Nov 1861, two bridges at Chickamauga Creek and one each at the Hiwassee, Lick Creek and Holston, Strawberry Plains saved, three arrests and both quotes match."
+11-019,facts.killed.exact_quote,,probably killed their leader,Phrase from the opened page.
+11-019,record,,ok,"Page reopened with WebFetch 2026-12-22: headline, Keelan, sixteen men, three shots, hand severed at the wrist, Elmore's house, large poor family and both quotes match."
+11-020,facts.how_it_ended.exact_quote,,road will be run on Friday next,Phrase from the opened page.
+11-020,record,,ok,"Page reopened with WebFetch 2026-12-22: headline, print date, Montgomery Mail of the 12th, first train 'Friday next' and quote match."
+11-029,record,,ok,"List page reopened with WebFetch 2026-12-22: '3/?' 1862, battery train and eastbound passenger train at Burnsville, several cars smashed, guns and men unhurt (Daniel, Cannoneers in Gray) match."
+11-022,record,,ok,"Page reopened with WebFetch 2026-12-22: headline, 'Two Lives Lost', engineer and one or two firemen killed, several soldiers hurt, three washouts, iron through the boiler, Mobile Tribune credit all match. 'Wednesday last' (9 April at the earliest reading) and the modern list's 11 April disagree, so month kept."
+11-024,record,,ok,"Page reopened with WebFetch 2026-12-22: headline, print date, Chattanooga Rebel credit and quote match."

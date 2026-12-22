@@ -58,3 +58,6 @@
 - The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
 
 - Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.
+
+- Checker, 22 Dec 2026: every cited page reopened. 45-018 toll of 101 added from the railway's own chronicle. 45-015 speeds split by line. 45-013 the Emsland line is only in a picture caption.
+- Checker: Berlin_Hauptbahnhof, Berlin_Blockade and the Time pages match their records.
