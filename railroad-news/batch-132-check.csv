@@ -1,0 +1,22 @@
+id,field,old value,new value,reason
+132-001,record,,checked,"thesis page 46, both magazine pages reopened: 1 October 1903 and Morris's diary words agree (diary says the train was due); the blog page was not reopened"
+132-002,record,,checked,"three pages reopened: 14 January, return on 26 February 1926, 200 and 37, Lansbury and Amery agree"
+132-003,record,,checked,"page reopened: midnight 4 August, 7 August return, 32,600 men, index 170, one derailment without casualties agree"
+132-004,record,,checked,"page reopened: 12 deaths in three years, seven run over, compensation in two agree"
+132-005,record,,checked,"page reopened: four and a half times, repair output down by more than half, decay in discipline, shortages agree"
+132-006,record,,checked,"page reopened: about 400 miles, 19.5 million pounds, 214 steam, 10 diesel-electric, 25 on order, late 1963 agree"
+132-007,record,,checked,"page reopened: Sir Walter de Frece, Mr Ormsby-Gore, 1,000,000 pound estimate, unfinished work agree"
+132-008,record,,checked,"page reopened: 29 September 1957, 66 of 370, seven of 16 cars, caution sign agree"
+132-009,record,,checked,"page reopened: August 1898, sprouting stakes, concrete blocks agree"
+132-010,record,,checked,"page reopened: 1900 rising, labourers taken as carriers, work stopped agree"
+132-011,record,,checked,"page reopened: Shelford, one assistant and fifty porters, three weeks, blackwater fever agree"
+132-012,record,,checked,"page reopened: May 1901, forty miles, 40 to 5 pounds a ton, ten chief engineers agree"
+132-013,record,,checked,"page reopened: 3 April 1928, J. H. Thomas agree"
+132-014,record,,checked,"page reopened: built 1903, closed 1929 through motor cars, 1 in 22 agree"
+132-015,record,,checked,"page reopened: 1961 royal coach, displaced persons, Cline Town museum agree"
+132-016,record,,checked,"page reopened: 51,000 pounds in 1905 and 183,798 in 1911 agree; the bar prices were not seen in this reading"
+132-001,duplicate,,same event as 90-022,not merged; keep one or merge
+132-010,duplicate,,same event as 90-020,not merged; keep one or merge
+132-012,duplicate,,same event as 90-021,not merged; keep one or merge
+132-013,duplicate,,same event as 90-024,not merged; keep one or merge
+132-014,duplicate,,same event as 90-039,not merged; keep one or merge

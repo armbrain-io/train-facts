@@ -20,3 +20,6 @@
 Working notes: Hansard is a parliamentary record, so it is used in facts and not listed as a newspaper report. The records dated to a Commons sitting give the day of the statement.
 
 Sites: Papers Past answered the page fetcher with an automated bot-protection page, so it was skipped. dailytrust.com refused the browser. Trove search pages did not load in one step in the shared browser window. learningonscreen.ac.uk newsreel page no longer online. The hourly page-fetch limit and the search limit cut the work short.
+
+## Check, 2026-12-22 15:36Z
+All 16 records compared with reopened pages. Repeats of batch 90 (not merged): 001 = 90-022, 010 = 90-020, 012 = 90-021, 013 = 90-024, 014 = 90-039.
