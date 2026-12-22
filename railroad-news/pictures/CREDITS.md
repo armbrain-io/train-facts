@@ -332,18 +332,72 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Governor_Woodrow_Wilson_campaigning_by_train_for_president_in_Bradford,_Ohio_LCCN2016652167.jpg>
   - Saved as: files/164-020-P1 (stories 164-020)
+- **Central Station, Madras - Tuck Oilette 1911.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Raphael Tuck & Sons, TuckDB, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Central_Station,_Madras_-_Tuck_Oilette_1911.jpg>
+  - Saved as: files/167-004-P1 (stories 167-004)
+- **Ito before death.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, 1909, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ito_before_death.jpg>
+  - Saved as: files/167-005-P1 (stories 167-005)
 - **Maryborough Railway Station in Victoria, Australia.jpg**
   - License: CC BY 2.0
   - Rights holder: heatherbell2011
   - Credit line: heatherbell2011, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Maryborough_Railway_Station_in_Victoria,_Australia.jpg>
   - Saved as: files/167-007-P1 (stories 167-007)
+- **Palwal railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Anup Sadi
+  - Credit line: Anup Sadi, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Palwal_railway_station.jpg>
+  - Saved as: files/167-009-P1 (stories 167-009)
+- **King George V Hunting in Nepal in 1911 (1).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, 1911, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:King_George_V_Hunting_in_Nepal_in_1911_(1).jpg>
+  - Saved as: files/167-011-P1 (stories 167-011)
+- **Kota railway station, kota rajasthan.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ritukejai
+  - Credit line: Ritukejai, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kota_railway_station,_kota_rajasthan.jpg>
+  - Saved as: files/167-012-P1 (stories 167-012)
+- **Funeral of Sir John A. Macdonald, Cataraqui Cemetery, Kingston, Ont.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: James W. Powell, Library and Archives Canada, C-000165, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Funeral_of_Sir_John_A._Macdonald,_Cataraqui_Cemetery,_Kingston,_Ont.jpg>
+  - Saved as: files/168-003-P1 (stories 168-003)
 - **Duke and Duchess of Cornwall's train, Ottawa (PR2004-010.16.1-46).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Canadian Museum of History
   - Credit line: Edwin Lester Brittain, Canadian Museum of History, PR2004-010.16.1-46, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Duke_and_Duchess_of_Cornwall%27s_train,_Ottawa_(PR2004-010.16.1-46).jpg>
   - Saved as: files/168-005-P1 (stories 168-005, 168-008, 168-009)
+- **Falls "Des Chats." Ottawa River, Canada LCCN95503142.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Currier & Ives, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Falls_%22Des_Chats.%22_Ottawa_River,_Canada_LCCN95503142.jpg>
+  - Saved as: files/168-007-P1 (stories 168-007)
+- **PMB 1898 Railway Station.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: J. Forsyth Ingram, The Story of an African City (1898), British Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PMB_1898_Railway_Station.jpg>
+  - Saved as: files/168-011-P1 (stories 168-011)
+- **North-eastern view of the covered platform of Park Station 1897 - NZASM 100.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: NZASM collection, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:North-eastern_view_of_the_covered_platform_of_Park_Station_1897_-_NZASM_100.jpg>
+  - Saved as: files/168-012-P1 (stories 168-012)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -356,6 +410,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: S. A. Howland, Steamboat Disasters and Railroad Accidents in the United States, 1840, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Suffolk_accident.jpg>
   - Saved as: files/19-002-P1 (stories 19-002)
+- **McAdam New Brunswick Train Station07.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: WayneRay, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:McAdam_New_Brunswick_Train_Station07.jpg>
+  - Saved as: files/192-028-P1 (stories 192-028)
 - **Paddington Station in 1854 – Illustrated London News.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -374,6 +434,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: David Ingham, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:London_County_Council_car_number_106.jpg>
   - Saved as: files/193-029-P1 (stories 193-029)
+- **Alderney Railway 1993 1b.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Helmut Seger
+  - Credit line: Helmut Seger, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Alderney_Railway_1993_1b.jpg>
+  - Saved as: files/194-035-P1 (stories 194-035)
 - **Clapham Junction Sir Winston Churchill's Funeral Train geograph-2675150-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
@@ -386,6 +452,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
   - Saved as: files/201-037-P1 (stories 201-037)
+- **König Franz Joseph I. eröffnet die Földalatti - 1896.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, 1896, Hungarian Electronic Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:K%C3%B6nig_Franz_Joseph_I._er%C3%B6ffnet_die_F%C3%B6ldalatti_-_1896.jpg>
+  - Saved as: files/203-041-P1 (stories 203-041)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
