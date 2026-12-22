@@ -1,0 +1,7 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+204-001,1974-03-29,day,Forssa,Finland,,,Jokioinen Railway,daily life,,,,,,Lifting of the track and scrapping of the wagons began in April,"The last train on the narrow Jokioinen railway pulled into Forssa on 29 March 1974 behind the little engine Tubize. Someone had written ""It is over"" on the engine's side."
+204-002,1879-07-01,day,The Hague to Scheveningen,Netherlands,,,NRS steam tramway,opening,,,,,,,"The first steam tram line in the Netherlands opened on 1 July 1879, from The Hague to the beach at Scheveningen."
+204-003,1882-06-24,day,The Hague (Lijnbaan) to Loosduinen,Netherlands,,,Westlandsche Stoomtramweg Maatschappij,opening,,,,,,,Steam trams began to run from the Lijnbaan in The Hague to the village of Loosduinen on 24 June 1882.
+204-004,1924-04-12,day,Scheveningen to Leiden,Netherlands,,,Blue Tram,opening,,,,,,,The Blue Tram began to run between the beach at Scheveningen and the university town of Leiden on 12 April 1924.
+204-005,1924-07-01,day,Delft to 's-Gravenmade,Netherlands,,,HTM,daily life,,,,,,,"Steam trams made their last runs on the piece of line between Delft and 's-Gravenmade on 1 July 1924, after the wires had come."
+204-006,1926-01-01,day,The Hague to Scheveningen,Netherlands,,,HTM,business,,,,,,,The city tram company HTM took over the old steam tram line to Scheveningen on New Year's Day 1926.

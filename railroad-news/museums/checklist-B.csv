@@ -222,7 +222,7 @@ B-220,Jurby Transport Museum,Isle of Man,Jurby,,Wikipedia List of railway museum
 B-221,Alderney Railway,Channel Islands,Alderney,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-222,Pallot Heritage Steam Museum,Channel Islands,Jersey,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-223,Fintown Railway,Ireland,Fintown,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
-B-224,Lartigue Monorailway and Museum,Ireland,Listowel,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
+B-224,Lartigue Monorailway and Museum,Ireland,Listowel,https://www.lartiguemonorail.com,Wikipedia List of heritage railways in the Republic of Ireland,searched,1,0,Event already in 38-001,2026-12-22
 B-225,Stradbally Woodland Railway and Steam Museum,Ireland,Stradbally,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-226,Waterford Suir Valley Railway,Ireland,Kilmeaden,https://www.wsvrailway.ie,Wikipedia List of heritage railways in the Republic of Ireland,searched,1,6,,2026-12-22
 B-227,Connemara Railway,Ireland,Maam Cross,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
@@ -232,12 +232,12 @@ B-230,Tralee and Dingle Light Railway,Ireland,Tralee,,Wikipedia List of heritage
 B-231,Hell's Kitchen Railway Museum,Ireland,Castlerea,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-232,Cavan and Leitrim Railway,Ireland,Dromod,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-233,Donegal Railway Heritage Centre,Ireland,Donegal,https://donegalrailway.com,Wikipedia List of heritage railways in the Republic of Ireland,partly,1,0,History page is a list of links; no story text,2026-12-22
-B-234,National Transport Museum of Ireland,Ireland,Howth,,web search,not searched,,,,
+B-234,National Transport Museum of Ireland,Ireland,Howth,https://www.nationaltransportmuseum.org,web search,searched,1,2,,2026-12-22
 B-235,Alberta Central Railway Museum,Canada,Wetaskiwin,,Wikipedia List of railway museums,not searched,,,,
 B-236,Alberta Prairie Railway,Canada,Stettler,,Wikipedia List of railway museums,not searched,,,,
 B-237,Alberta Railway Museum,Canada,Edmonton,https://albertarailwaymuseum.com,Wikipedia List of railway museums,searched,1,0,Mostly years,2026-12-22
 B-238,Cranbrook History Centre (Canadian Museum of Rail Travel),Canada,Cranbrook,,Wikipedia List of railway museums,not searched,,,,
-B-239,"Exporail, the Canadian Railway Museum",Canada,Saint-Constant,,Wikipedia List of railway museums,not searched,,,,
+B-239,"Exporail, the Canadian Railway Museum",Canada,Saint-Constant,https://exporail.org,Wikipedia List of railway museums,partly,5,14,"Museum magazine Canadian Rail (1949-2024, hundreds of issues) read in 5 issues only",2026-12-22
 B-240,Champion Park,Canada,Okotoks,,Wikipedia List of railway museums,not searched,,,,
 B-241,Edmonton Radial Railway Society,Canada,Edmonton,https://www.edmontonstreetcars.ca,Wikipedia List of railway museums,searched,1,1,,2026-12-22
 B-242,Elgin County Railway Museum,Canada,St. Thomas,https://ecrm5700.org,Wikipedia List of railway museums,searched,0,0,Site search shows no dated history pages,2026-12-22
@@ -310,7 +310,7 @@ B-308,Tatamagouche Railway Dining Car,Canada,Tatamagouche,,web search,not search
 B-309,Lost Villages / Aultsville Station,Canada,Long Sault,,web search,not searched,,,,
 B-310,Antigua Estación del Ferrocarril / Museo Vivencial 279,Mexico,Cuautla,,mexlist.com museums,not searched,,,,
 B-311,Casa Redonda Museo,Mexico,Chihuahua,,mexlist.com museums,not searched,,,,
-B-312,Museo del Ferrocarril de Tulancingo,Mexico,Tulancingo,,mexlist.com museums,not searched,,,,
+B-312,Museo del Ferrocarril de Tulancingo,Mexico,Tulancingo,https://www.tulancingocultural.cc,mexlist.com museums,searched,1,0,No dated events,2026-12-22
 B-313,Museo del Ferrocarril de Acámbaro José Cardoso Téllez,Mexico,Acámbaro,,mexlist.com museums,not searched,,,,
 B-314,Museo del Ferrocarril en Otumba,Mexico,Otumba,,mexlist.com museums,not searched,,,,
 B-315,Museo del Ferrocarril Estación Heroica Matamoros,Mexico,Matamoros,,mexlist.com museums,not searched,,,,
@@ -319,7 +319,7 @@ B-317,Museo de los Ferrocarriles de Yucatán,Mexico,Mérida,,mexlist.com museums
 B-318,Museo Ferrocarrilero de Aguascalientes,Mexico,Aguascalientes,,mexlist.com museums,not searched,,,,
 B-319,Museo Ferrocarrilero de Empalme,Mexico,Empalme,,mexlist.com museums,not searched,,,,
 B-320,Museo Infantil de Oaxaca (old station),Mexico,Oaxaca,,mexlist.com museums,not searched,,,,
-B-321,Museo Nacional de los Ferrocarriles Mexicanos,Mexico,Puebla,,mexlist.com museums,not searched,,,,
+B-321,Museo Nacional de los Ferrocarriles Mexicanos,Mexico,Puebla,https://museoferrocarrilesmexicanos.gob.mx,mexlist.com museums,searched,2,0,One archive page unreachable (robots file did not load); station page gives 1869 opening already in 70-010,2026-12-22
 B-322,MUTEC / MUSTE CDMX,Mexico,Mexico City,,mexlist.com museums,not searched,,,,
 B-323,Museo del Ferrocarril Jesús García Corona,Mexico,San Luis Potosí,,whichmuseum Mexico railway list,not searched,,,,
 B-324,Centro Cultural del Ferrocarril,Mexico,Pachuca,,whichmuseum Mexico railway list,not searched,,,,

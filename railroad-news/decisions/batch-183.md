@@ -23,3 +23,27 @@ Records rest on museum web pages unless a report is listed.
 - 183-012: Year comes from the page's sentence on the January 1957 washout.
 - no report from the time found: 183-013
 - no report from the time found: 183-014
+- no report from the time found: 183-015
+- 183-015: End points Boyertown and Pottstown describe the line; the page gives no strike location.
+- no report from the time found: 183-016
+- 183-016: The museum quotes a newspaper line: 'Silk Hats Suffered Martyrdom in the Ardor of the Reception.' Paper not named.
+- no report from the time found: 183-017
+- no report from the time found: 183-018
+- no report from the time found: 183-019
+- no report from the time found: 183-020
+- no report from the time found: 183-021
+- 183-021: Timeline PDF was read in summary, so there is no exact quote.
+- no report from the time found: 183-022
+- 183-022: Timeline PDF was read in summary, so there is no exact quote.
+- no report from the time found: 183-023
+- 183-023: Timeline PDF was read in summary, so there is no exact quote. A fire, filed as wreck for want of a closer event type.
+- no report from the time found: 183-024
+- 183-024: Timeline PDF was read in summary, so there is no exact quote.
+- no report from the time found: 183-025
+- no report from the time found: 183-026
+- 183-027: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The report is the railroad's own notice, printed three days before; the State Record of 29 June says cars were running. Another item on the page speaks of the first regular train leaving at 6:15 'yesterday', print date unclear.
+- 183-028: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. 'First' is from the page's account of the shipment.
+- 183-029: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. 
+- 183-030: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The page places the work on 28 or 29 October 1867; 'yesterday' was worked back from a paper of 29 October, which is not certain.
+- 183-031: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. 
+- 183-032: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The words in square brackets were added by the journal.

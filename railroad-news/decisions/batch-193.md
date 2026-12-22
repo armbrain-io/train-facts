@@ -45,3 +45,11 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 193-033: That 1207 later ran on the Downtown Historic Railway should be checked against the issue.
 - no report from the time found: 193-033 (not searched)
 - no report from the time found: 193-034 (not searched)
+- no report from the time found: 193-036 (not searched)
+- no report from the time found: 193-037 (not searched)
+- no report from the time found: 193-038 (not searched)
+- no report from the time found: 193-039 (not searched)
+- 193-035: Museum magazine Canadian Rail 480 (2001) reprints the Herald piece; the date may be the print date rather than the ride.
+- no report from the time found: 193-035 (not searched)
+- 193-040: Fire filed under storm for want of a fire value.
+- no report from the time found: 193-040 (not searched)

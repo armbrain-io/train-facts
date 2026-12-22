@@ -1,0 +1,5 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+194-001,1955-06-26,day,"Côte-des-Neiges, Montreal, Quebec",Canada,,,Montreal Transportation Commission,daily life,,,,,,,Montreal's streetcars over the mountain by Côte-des-Neiges gave way to buses in the small hours of the morning. Streetcar fans had hired a car for a farewell trip the day before.
+194-002,1959-03-15,day,"Quebec City, Quebec",Canada,,,Canadian National Railways,daily life,,,,,,,"The last electric interurban cars in the province ran at Quebec City, and a big Canadian Pacific steam engine brought enthusiasts down for the day."
+194-003,1901,year,"Sutton to Howth, County Dublin",Ireland,,,Hill of Howth Tramway,opening,,,,,,,"The Great Northern Railway built an electric tram line over the Hill of Howth to join its stations on either side, with eight big open-topped cars."
+194-004,1959-05-31,day,"Hill of Howth, County Dublin",Ireland,,,Hill of Howth Tramway,daily life,,,,,,,"Car No. 9 took the last passengers over the Hill of Howth, and with it went the last tram in Ireland."

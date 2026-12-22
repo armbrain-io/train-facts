@@ -21,7 +21,7 @@ C-019,Muzeum ozubnicové dráhy,Czech Republic,Kořenov,,Wikipedia: List of rail
 C-020,Danmarks Jernbanemuseum,Denmark,Odense,https://www.jernbanemuseet.dk,Wikipedia: List of railway museums,searched,3,4,school and history PDFs,2026-12-22
 C-021,Djurslands Jernbanemuseum,Denmark,Ryomgård,,Wikipedia: List of railway museums,not searched,0,0,,
 C-022,Magyar Vasúttörténeti Park,Hungary,Budapest,,Wikipedia: List of railway museums,not searched,0,0,,
-C-023,Földalatti Vasúti Múzeum,Hungary,Budapest,,Wikipedia: List of railway museums,not searched,0,0,,
+C-023,Földalatti Vasúti Múzeum,Hungary,Budapest,https://www.bkv.hu,Wikipedia: List of railway museums,searched,1,2,,2026-12-22
 C-024,Magyar Műszaki és Közlekedési Múzeum,Hungary,Budapest,,Wikipedia: List of railway museums,not searched,0,0,,
 C-025,Museo Ferroviario di Primolano,Italy,Primolano,,Wikipedia: List of railway museums,not searched,0,0,,
 C-026,Museo delle Industrie e del Lavoro del Saronnese,Italy,Saronno,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -64,7 +64,7 @@ C-062,Museum of the Moscow Railway (Paveletskaya),Russia,Moscow,https://mzd.rzd.
 C-063,"Museum of rolling stock, Rizhsky terminal",Russia,Moscow,,Wikipedia: List of railway museums,not searched,0,0,,
 C-064,Russian Railway Museum (Музей железных дорог России),Russia,Saint Petersburg,,Wikipedia: List of railway museums,not searched,0,0,,
 C-065,Museum of the Gorky Railway / Steam locomotives,Russia,Nizhny Novgorod,,Wikipedia: List of railway museums,not searched,0,0,,
-C-066,Pereslavl Railway Museum (Talitsy),Russia,Pereslavl-Zalessky,,Wikipedia: List of railway museums,not searched,0,0,,
+C-066,Pereslavl Railway Museum (Talitsy),Russia,Pereslavl-Zalessky,https://www.kukushka.ru,Wikipedia: List of railway museums,partly,1,0,"story list read; stories 1, 2, 3, 5 and 7 left",2026-12-22
 C-067,North Caucasus Railway Museum,Russia,Rostov-on-Don,,Wikipedia: List of railway museums,not searched,0,0,,
 C-068,Sverdlovsk Railway Museum,Russia,Yekaterinburg,,Wikipedia: List of railway museums,not searched,0,0,,
 C-069,Narrow Gauge Museum,Serbia,Požega,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -293,7 +293,7 @@ C-291,Mecklenburgische Bäderbahn Molli (museum),Germany,Kühlungsborn,,Wikipedi
 C-292,Döllnitzbahn / Mügeln network,Germany,Mügeln,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-293,Lößnitzgrundbahn / Traditionsbahn Radebeul,Germany,Radebeul,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-294,Waldbahn museum Riedlhütte,Germany,Riedlhütte,,Wikipedia: List of heritage railways,not searched,0,0,,
-C-295,Gyermekvasút (Children's Railway) museum,Hungary,Budapest,,Wikipedia: List of heritage railways,not searched,0,0,,
+C-295,Gyermekvasút (Children's Railway) museum,Hungary,Budapest,https://gyermekvasut.hu,Wikipedia: List of heritage railways,searched,1,0,its story was already in batch 80,2026-12-22
 C-296,Tren de la Fresa,Spain,Madrid,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-297,Tren dels Llacs,Spain,Lleida,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-298,Böda Skogsjärnväg,Sweden,Öland,,Wikipedia: List of heritage railways,not searched,0,0,,
@@ -364,7 +364,7 @@ C-362,AMTUIR,France,Chelles,https://amtuir.org,"researcher knowledge, confirmed 
 C-363,Musée du chemin de fer de Nîmes,France,Nîmes,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-364,Rotonde ferroviaire de Chambéry,France,Chambéry,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-365,Suomen Rautatiemuseo,Finland,Hyvinkää,https://rautatiemuseo.fi,"researcher knowledge, confirmed only where status is searched",searched,2,5,RTM story pages; other story pages left in leads,2026-12-22
-C-366,Jokioisten Museorautatie,Finland,Minkiö,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
+C-366,Jokioisten Museorautatie,Finland,Minkiö,https://www.jokioistenmuseorautatie.fi,"researcher knowledge, confirmed only where status is searched",searched,1,1,,2026-12-22
 C-367,Krøderbanen,Norway,Krøderen,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-368,Setesdalsbanen,Norway,Vennesla,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-369,Urskog-Hølandsbanen (Tertitten),Norway,Sørumsand,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
@@ -381,7 +381,7 @@ C-379,Museum RTM,Netherlands,Ouddorp,,"researcher knowledge, confirmed only wher
 C-380,Ferrovia Museo della Stazione di Colonna,Italy,Colonna,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-381,Museo dei tram e treni ATAC Porta San Paolo,Italy,Rome,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-382,Museo della ferrovia Bagheria / Palermo,Italy,Sicily,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
-C-383,National Transport Museum,Bulgaria,Ruse,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
+C-383,National Transport Museum,Bulgaria,Ruse,https://fan.bdz.bg,"researcher knowledge, confirmed only where status is searched",searched,1,0,its dates were already in batches 80 and 81,2026-12-22
 C-384,Railway Museum,Bosnia and Herzegovina,Sarajevo,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-385,Railway Museum,North Macedonia,Bitola,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-386,Thessaloniki Railway Museum,Greece,Thessaloniki,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,

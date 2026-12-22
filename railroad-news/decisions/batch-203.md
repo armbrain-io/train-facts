@@ -25,3 +25,6 @@
 - 203-037: Page belongs to the Moscow Railway, whose museum is at Paveletskaya. Dates are Old Style (Julian) as far as can be told.
 - 203-038: Page belongs to the Moscow Railway, whose museum is at Paveletskaya. Dates are Old Style (Julian) as far as can be told.
 - 203-039: "Overnight" and "spread across the country" are general knowledge. New Style date.
+- 203-040 removed the same hour: repeats 80-028; kept as a second source.
+- 203-041 removed the same hour: repeats 81-022; kept as a second source.
+- 203-040: Hours and headway from the reader's table.
