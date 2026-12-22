@@ -4,3 +4,224 @@
 
 - batch-006 (another run) holds unchecked rows. Batch 06 researches and checks those types itself under the same IDs; its rows supersede the unchecked ones. New types are numbered after them. The batch-006 files are left as they are.
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-22 16:30 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-06-check.csv. No record was removed.
+- Records 003, 010, 019, 023 and 032 have no picture and no build note.
+- Record 032 rests mainly on a page that is no longer live; a stored copy was read.
+
+## Calls and gaps by record
+
+- RS-006-001: No 358 (Vintage Carriages Trust, 1886, Derby) is treated as the same type as No 901: both are Derby six-wheel first/third composites, 34 ft (10363 mm), with a central luggage compartment. No source states they share one diagram.
+- RS-006-001: The museum's two unlabelled figures (2591 x 10363 mm) are read as width and length; No 358's labelled 8' 6" x 34' 0" agrees.
+- RS-006-001: Museum also says: 'When built, carriages of this type were lit by oil lamps, but from 1892 most were fitted for burning oil gas,' and livery crimson lake.
+- RS-006-001: Picture checker: The drawing dimensions the body only; at its own scale the length over buffers comes out near 34 ft, so 34 ft and 31 ft may both be right. No source says so. The two weights are not explained.
+- RS-006-001: searched, none found: front, rear, any freely licensed view
+- RS-006-001 (pictures): The drawing prints dimensions (body 31 ft, width 8 ft, wheel spacing 10 ft 6 in + 10 ft 6 in, heights, compartment lengths, weight 11 tons 3 cwt, 32 seats). They are not in the record, and 31 ft differs from the record length of 34 ft for No 358, so they are not copied into the build note. Worth a fact check.
+- RS-006-001 (pictures): Commons searches for the Midland six-wheel carriage found nothing usable.
+- RS-006-002: Museum also says it was originally first class only, so the composite layout is a later state.
+- RS-006-002: Maker, designer and seat numbers not found on opened pages.
+- RS-006-002: searched, none found: front, drawing
+- RS-006-002 (pictures): In P02 the carriage is only the second vehicle; do not model the black carriage in front of it from this record.
+- RS-006-003: Page also gives width 2450 mm and height 1829 mm (no field for these; the height is probably of the body only, not stated).
+- RS-006-003: The page lists the railway itself under maker/people; not taken as proof that it built the carriage, so maker is blank.
+- RS-006-003: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-006-003 (pictures): The museum image list for co205838 (1978-7054) is empty: no picture on the museum page.
+- RS-006-003 (pictures): No picture known to be this carriage was found, so no build note is written.
+- RS-006-003 (pictures): The dedicated Commons search was refused for too many requests (2026-12-22); worth a later try.
+- RS-006-004: Page says the design was 'based on a type initially built from 1837' for ordinary first-class passengers.
+- RS-006-004: Page gives width of body 1676 mm and over stepboards 2604 mm.
+- RS-006-004: Number of wheels is not stated on the page; left blank.
+- RS-006-004: searched, none found: front, drawing, interior
+- RS-006-004 (pictures): The museum page lists 8 more pictures, probably some of the inside, but they answered Bad Gateway (tried twice), so they are not listed.
+- RS-006-005: Museum calls No 76 'an entirely typical turn of the century vehicle', 'one of many similar carriages'; no count, so number_built is blank.
+- RS-006-005: The preserved car is not as built: new chassis 1938/39, and in 1942 fixed seats in one compartment were replaced by a table and armchairs.
+- RS-006-005: searched, none found: front, drawing, any freely licensed view
+- RS-006-005 (pictures): The museum image list gives no working address for the pictures (blank or Bad Gateway), so image_link is empty; they were seen on the object page.
+- RS-006-005 (pictures): One Commons search (LNWR dining 76) found nothing.
+- RS-006-005 (pictures): Livery in P01 is the 1977 repaint; the page says it carries London, Midland & Scottish Railway insignia.
+- RS-006-006: Maker spelling 'Tweedale & Barton' is from the museum's entry on Google Arts & Culture (opened); the collection page splits the word.
+- RS-006-006: Wheels, length and weight not stated on opened pages; left blank.
+- RS-006-006: searched, none found: front, interior, drawing
+- RS-006-006 (pictures): The museum record says first and third class, but the doors of No 59 read SECOND CLASS, FIRST CLASS, SECOND CLASS, and the picture file name says 1st and 2nd composite, built 1845. The record has 1847.
+- RS-006-006 (pictures): Commons also has clear pictures of a very similar composite, No 31, at the same museum (14035032105 and October 2014). Not used here because the number differs.
+- RS-006-007: The body lost its chassis and was grounded; it now sits on a later wagon chassis ('put on to wagon chassis ex 555859'), so its wheels and running gear are not evidence of the original.
+- RS-006-007: Recorded on the Shrewsbury & Hereford Railway by 1874, when it was derailed. No withdrawal date, so retired is blank.
+- RS-006-007: The page lists the railway under maker; the text says only 'built for', so maker is blank.
+- RS-006-007: searched, none found: front, interior, drawing
+- RS-006-007 (pictures): Only about a third is thought original and it stands on a later wagon chassis, so the running gear seen is not evidence for 1840.
+- RS-006-008: Didcot does not say how many were built or give a weight.
+- RS-006-008: crew_opinion left blank: 'unpopular with staff' is the museum's remark, not a named crew source.
+- RS-006-008: 'Our example is now unique' is read as: the only Dreadnought left.
+- RS-006-008: Width 9 ft 6 in per the source (no field).
+- RS-006-008: searched, none found: front, interior, drawing, a complete side view
+- RS-006-008 (pictures): The Didcot museum page refused the browser (403 Forbidden), so its own pictures were not seen.
+- RS-006-008 (pictures): The coach is shown with lower panels removed; the visible timber framing is a repair state, not a finished look.
+- RS-006-009: 80 seats is 8 x 10 from the quoted sentence.
+- RS-006-009: The railway's name is quoted from the museum's page heading; the body text says GWR.
+- RS-006-009: searched, none found: front, interior, drawing
+- RS-006-009 (pictures): didcotrailwaycentre.org.uk refused the browser (403), so its own pictures could not be seen.
+- RS-006-009 (pictures): The picture is small (597 x 400).
+- RS-006-010: Lead 006 list asked if No 6824 is the same type: yes, same diagram U29 and same Lot 370, so it is merged here.
+- RS-006-010: No 6824's body now sits on an LMS Stove R underframe, so its running gear is not original.
+- RS-006-010: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-006-010 (pictures): Commons search "GWR Dean tricomposite coach" found nothing.
+- RS-006-010 (pictures): Both source pages are on didcotrailwaycentre.org.uk, which refused the browser (403).
+- RS-006-010 (pictures): No picture seen, so no build note is written.
+- RS-006-011: Festipedia is a wiki hosted by the FR Heritage Group; classed as the railway's own heritage society, not a fan site. Checker may want to confirm that reading.
+- RS-006-011: No 15 has been restored to Victorian condition with lottery funding, so its present look is a restoration.
+- RS-006-011: searched, none found: front, interior, drawing
+- RS-006-011 (pictures): Pictures show No 15 only. The Festipedia page says No 16 is shown in its 1930s look; no picture of it is listed here.
+- RS-006-011 (pictures): Paint is a modern restoration (2001, repainted 2019), not evidence of 1872 color.
+- RS-006-012: Dates disagree on the society's own pages: 1864-7 in the introduction, 1863/4 in the tables. Both kept.
+- RS-006-012: The name Bug Box is modern (about 1955 per the page).
+- RS-006-012: Checker: narrowed to the six enclosed carriages. The two open ones (first numbered 12 and 13, given enclosed bodies after 1887 as 11 and 12) are a different design; see leads. Present Nos 1 and 12 are replicas using old parts.
+- RS-006-012: searched, none found: front, interior, drawing, any freely licensed view
+- RS-006-012 (pictures): Commons search "Ffestiniog bug box" found nothing.
+- RS-006-012 (pictures): A distant train view on Festipedia (Prince on the Cob, 2025) includes Nos 3 and 4 but is too far off and not free.
+- RS-006-013: Record NARROWED: the lead lumped 6 North Wales Narrow Gauge carriages (1893-94) with 2 Festiniog ones (1897). The source says they were 'built to three different designs for two different railways', so one record cannot cover them. This keeps the 1897 Festiniog pair only; the North Wales types are leads.
+- RS-006-013: No 22's infobox gives 1896 as build year; text on both pages says 1897, which is used.
+- RS-006-013: No 21 (present) is a modern replica of 2013-19 and is not counted as a survivor.
+- RS-006-013: Country is shown by a page naming Ashbury of Manchester.
+- RS-006-013: searched, none found: front, drawing, a freely licensed outside view
+- RS-006-013 (pictures): IMPORTANT for the fact record: the Festipedia Carriage 22 page (opened 2026-12-22) now says the 1980s body was completely life expired by 2025 and has been demolished, and a new body in the original style is to be built on the frames. The record says No 22 is in service. The page table still says In service too.
+- RS-006-013 (pictures): P01 and P02 show the 1984 body, which the page says bears little resemblance to the original.
+- RS-006-014: Museum page conflicts with itself: heading says No 30, details table says fleet number 10. The museum's story page also says 30, so 30 is used.
+- RS-006-014: No total built found on an opened source; blank.
+- RS-006-014: The survivor was given windows about 1900 and put back to original condition (1925 per the story page).
+- RS-006-014: Picture checker: P01 (inside the exhibit) shows No 30 above the end doors, P02 and P03 show No 10 on the outside end panel. Both numbers are therefore on the exhibit; why is not stated.
+- RS-006-014: searched, none found: front, drawing
+- RS-006-014 (pictures): NUMBER CONFLICT: the end panel of the coach in P02 and P03 reads No 10, while the museum page and the record call the museum coach No 30. Both views look like the same museum exhibit; not resolved.
+- RS-006-014 (pictures): The museum pages give no direct picture address in the page text, so image_link is empty for P04 and P05.
+- RS-006-015: 12700 mm and 41 ft 6 in are both printed by the museum but differ by about 2 in; both kept.
+- RS-006-015: Bluebell Railway pages hold more coaches of this type but that site is on the guide's refused list, so not opened; survivors given as 'at least 1'.
+- RS-006-015: Interior of No 400 is restored to several periods (1900, 1930s, 1950s).
+- RS-006-015: searched, none found: front, interior, drawing
+- RS-006-015 (pictures): The museum has an interior photo of 1948 (1999/10865, © TfL) but the picture did not load, so it is not listed.
+- RS-006-015 (pictures): No direct picture address in the museum page text, so image_link is empty for P02.
+- RS-006-015 (pictures): No 400 now has a driving cab in place of one compartment and 1939 control gear, not its 1900 form.
+- RS-006-015 (pictures): Picture checker: The Commons caption says Neasden built and withdrawn 1946; the museum says Birmingham and July 1960, which the record follows.
+- RS-006-016: No 465 wears London Transport's last dark brown livery, not its 1919 finish.
+- RS-006-016: The source gives nearly 100 for the whole type; thirds are not counted separately.
+- RS-006-016: Page is by the owning trust.
+- RS-006-016: searched, none found: front, interior, drawing
+- RS-006-016 (pictures): The address in the record now forwards to a newer page.
+- RS-006-016 (pictures): P01 shows the brown London Transport paint that the page text describes; P02 shows an earlier or later red-brown and white paint.
+- RS-006-017: The museum prints 'Length over buffers: 18 5/8'' which is about 18 ft 7.5 in, but its own metric figure 5639 mm is 18 ft 6 in. Used the metric figure only.
+- RS-006-017: The 5820 mm figure in the size line cannot be a height; not used.
+- RS-006-017: 'Survivors' are replicas, not original carriages.
+- RS-006-017: searched, none found: front, interior, drawing
+- RS-006-017 (pictures): P01 and P04 are plain side views; left or right cannot be told on a double-ended carriage, so left side is only a label.
+- RS-006-017 (pictures): All pictures show 1930 replicas; no picture of an original carriage was found.
+- RS-006-018: The museum dates the design 1834 yet says roofs were added from 1831, so open carriages existed before 1834. Kept 1834 as the design date only.
+- RS-006-018: The museum's page for replica 1975-7036 has '3rd-class' in its web address but the title and text say 2nd class.
+- RS-006-018: A 1990 working replica at the Science and Industry Museum sits on a 1956 British Rail wagon chassis; not used for dimensions.
+- RS-006-018: Width 6 ft 1 in (1930 replica) is printed on the co205826 page; no field for width.
+- RS-006-018: searched, none found: front, interior, drawing, a freely licensed full view
+- RS-006-018 (pictures): Museum objects co205835 has no picture; co8671416 was not checked for pictures.
+- RS-006-018 (pictures): Commons pictures of Traveller (RS-006-017) show the blue-green carriage only partly, in the background.
+- RS-006-019: Sonning vehicles were converted from luggage trucks according to the museum Friends' article, so they may differ from the 1838 design the museum reproduced.
+- RS-006-019: Whether the Didcot replica is the same object as museum number 1987-7016 is likely but not stated on the pages read.
+- RS-006-019: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-006-019 (pictures): The museum page for the reproduction (co205869) has no pictures.
+- RS-006-019 (pictures): Commons search "Didcot broad gauge third class carriage" found nothing.
+- RS-006-019 (pictures): didcotrailwaycentre.org.uk refused the browser (403).
+- RS-006-019 (pictures): No picture seen, so no build note is written.
+- RS-006-020: Sources disagree on origin: the museum and Wikipedia say the first carriage was a converted horse box; the magazine Railway Wonders of the World says a horse box was used for trials and a new carriage was then built.
+- RS-006-020: The replica's 6480 mm overall probably includes buffers; the 16 ft figure is probably the body. Neither source says, so both are kept.
+- RS-006-020: Wheel count is not stated on any page read.
+- RS-006-020: The magazine spells the inventor Ramsey, the museum Ramsay.
+- RS-006-020: searched, none found: interior, drawing
+- RS-006-020 (pictures): All pictures show the 1938 replica, on a wagon frame; its running gear is not evidence for 1838. The net side is shown in P04; left or right cannot be told.
+- RS-006-021: The Science Museum Group people page dates the Midland's Pullman idea to 1876; the Midland Railway Study Centre and the 1898 Railway Magazine both say 1874. Railway Wonders of the World says 1875. 1874 used.
+- RS-006-021: The drawing-room, parlour and sleeping cars are kept as one record because no source read gives separate figures.
+- RS-006-021: Eighteen cars were agreed in 1873 according to Husband's book; that is an order figure, not a build total.
+- RS-006-021: searched, none found: left side, front, three-quarter, drawing, any freely licensed view
+- RS-006-021 (pictures): Commons search "Midland Railway Pullman car 1874" found nothing.
+- RS-006-021 (pictures): No direct picture address in the page text, so image_link is empty.
+- RS-006-021 (pictures): The date of the interior photo is not given on the page.
+- RS-006-022: Electric lighting: Husband's Pullman book ties the first use to the 1888 Brighton train, other writers to 1881. No good source for 1881 could be opened, so it is left out of the facts.
+- RS-006-022: Husband says single cars had run for 'five or six years' before 1888; the 1898 Railway Magazine says since 1875. Kept 1875.
+- RS-006-022: Wikipedia credits William Stroudley with the 1888 cars; Husband says Detroit-built Pullmans. Designer left blank.
+- RS-006-022: This is a family record: car types differed, and only the 1898 vestibule cars have a length.
+- RS-006-022: searched, none found: left side, front, three-quarter, drawing, any freely licensed view
+- RS-006-022 (pictures): Commons search "Brighton Pullman Limited Express car 1881" found nothing.
+- RS-006-022 (pictures): The same article shows the outside of a car named Gladiolus. It is not said to be a Brighton car and has six-wheel trucks and low American steps, so it is not used.
+- RS-006-022 (pictures): The scan is from 1898 and may be free, but the page states no terms and the photographer is not named.
+- RS-006-023: No usable source was found for a Great Northern Railway built or East Coast Joint Stock sleeping car of the 1870s-80s, so the record covers the North British car that ran over the East Coast route into the Great Northern's King's Cross.
+- RS-006-023: Dates disagree: Wikipedia has a first revenue trip on 24 February 1873; the NBR Study Group and the present operator say 2 April 1873 (possibly the start of regular service).
+- RS-006-023: The 10/- figure is a fare supplement, not a price for the car.
+- RS-006-023: Thin record: no size, weight or wheel count found.
+- RS-006-023: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-006-023 (pictures): Commons search "North British Railway sleeping carriage" found nothing.
+- RS-006-023 (pictures): nbrstudygroup.co.uk timed out in the browser.
+- RS-006-023 (pictures): No picture seen, so no build note is written.
+- RS-006-024: Year of the twelve-wheel rebuild is not given on the page read (other writers say 1895), so it is left out.
+- RS-006-024: Price comes only from Wikipedia; the museum says the Queen and the LNWR shared the cost.
+- RS-006-024: The museum records blue silks in the day room, red in the night room, painted Royal Arms on the lower panels, and oil lamps and candle holders kept at the Queen's request after she refused gas; useful for the build notes.
+- RS-006-024: searched, none found: front, drawing
+- RS-006-024 (pictures): Pictures show the later joined, twelve-wheel form, not the two six-wheel carriages of 1869.
+- RS-006-024 (pictures): The museum text says the day room is decorated in blue silks and the night room in red.
+- RS-006-024 (pictures): Picture checker: The Commons caption gives 1865 for the first two saloons and 1895 for the rebuild; the museum gives 1869.
+- RS-006-025: The main source is the carriage owner's own article, not a primary record; no length or weight is given there.
+- RS-006-025: Dates differ: ordered 1893 (owner), 1896 (Wikipedia). An 1894 third class diner is also being restored by the LNER Coach Association and may be a sister car; not claimed.
+- RS-006-025: An earlier batch of four thirds was built before the 1893 order; not counted here.
+- RS-006-025: searched, none found: front, drawing, any freely licensed view
+- RS-006-025 (pictures): The postcard is an old printed color picture, so its colors are not evidence.
+- RS-006-025 (pictures): The coach stands on a later Gresley underframe and bogies; do not take the running gear from the pictures. The 1908 pantry changes may also show.
+- RS-006-025 (pictures): Commons search "East Coast Joint Stock dining" found nothing.
+- RS-006-026: dropped. No page that could be opened describes the 1908 American Special boat train carriages (no builder, size, seats or numbers). Only Science Museum Group print pages (co419392, co419393) name the train, and the rest is forums and hobby sites. Replacement ready in /home/claude/b06/scratch/b/RS-006-026-alternative.json: LNWR first class corridor brake, diagram 127, Nos 5154 and 5155 (1906).
+- RS-006-027: Family record: brake, composite and third versions existed. Capacity is only for the diagram C28 third.
+- RS-006-027: First Toplights were wooden bodied; steel panels came later (Wikipedia: steel panelled coaches from 1912).
+- RS-006-027: No source read gives the total built or a weight.
+- RS-006-027: searched, none found: interior, drawing
+- RS-006-027 (pictures): didcotrailwaycentre.org.uk refused the browser (403), so no view of No 3963 from there.
+- RS-006-027 (pictures): P01 No 3930 is another corridor third of the same type family; its diagram number was not checked.
+- RS-006-028: The 54 ft coaches are one Birdcage version; the longer 60 ft version is not covered because no usable source was found.
+- RS-006-028: LMR on the page means Longmoor Military Railway.
+- RS-006-028: No 61's red British Railways livery is one it never carried in service, according to its owner; note for the build notes.
+- RS-006-028: searched, none found: front, interior, drawing
+- RS-006-028 (pictures): The K&ESR page says the red S3368S paint is a livery No 61 never carried in service.
+- RS-006-028 (pictures): Two other Commons files named Birdcage (1061 and 1170) show covered-up coaches at another railway and were not used.
+- RS-006-028 (pictures): The K&ESR page pictures did not show in the browser.
+- RS-006-029: Two Wikipedia pages differ in detail: one says converted vehicles in 1907, the other says the first conversions were East Coast Joint Stock and then Great Northern carriages.
+- RS-006-029: The idea of a common pivot 'to reduce weight and drag' is from the National Railway Museum blog.
+- RS-006-029: Thin record: no length, seats, weight or numbers found in a citable source.
+- RS-006-029: searched, none found: front, interior, drawing, any freely licensed view, a view of the 1907 conversion itself
+- RS-006-029 (pictures): The picture is of a 1914 suburban pair, not the vehicles converted in 1907.
+- RS-006-029 (pictures): Commons search "Gresley articulated twin coach" found nothing.
+- RS-006-029 (pictures): Left or right side cannot be told from the picture.
+- RS-006-030: Carriage No 4 (Lancaster Wagon Co, 1867) and brake van No 5 are different types and are not counted.
+- RS-006-030: The seat number 18 is a table cell in the owner's Carriage Summary (rows 1 to 3: '3 comp closed', '18', 'Brown Marshalls'); checked in the table.
+- RS-006-030: Length is not given, only that No 3 is 1 foot shorter than Nos 1 and 2.
+- RS-006-030: Wikipedia gives the width as 5 ft 3.5 in and says doors are on one side only; useful for the build notes.
+- RS-006-030: searched, none found: front, a full interior view, drawing
+- RS-006-030 (pictures): The railway's page says a maker's drawing survives in Birmingham Central Library for brake van No 5, not for these carriages.
+- RS-006-030 (pictures): Commons also has a photo of No 2 (Talyllyn Carriage No 2.JPG, CC BY-SA 3.0) and of a Brown Marshalls plate (CC BY-SA 4.0); neither was opened.
+- RS-006-031: Pages date individual carriages 1897 or 1898; the railway opened in 1898. First year kept as 1897.
+- RS-006-031: Original length and weight are only on model-maker and hobby pages, so they are blank.
+- RS-006-031: Bogies are not stated in a quoted sentence on the pages read; wheel_arrangement left blank. Festipedia counts 15 carriages from Bristol, Wikipedia 16.
+- RS-006-031: Wikipedia gives the early livery as terracotta with off-white upper panels; for the build notes.
+- RS-006-031: searched, none found: front, interior, drawing
+- RS-006-031 (pictures): Many Commons pictures titled Lynton & Barnstaple coaches (2012, bright red, plain boarded) show newer stock at Woody Bay, not the 1897 type. They were left out.
+- RS-006-031 (pictures): P01 is a modern rebuild; how much is original was not checked.
+- RS-006-031 (pictures): Picture checker: Licence calls checked: P01 and P02 CC BY-SA 2.0 stand. P03 and P04 carry a (c) D. J. Maciulaitis mark while the file pages credit only nzsteam, so they stay DO NOT USE. P05 is CC0 by the son of the photographer who died in 1999; his right to release it is not shown, so it stays DO NOT USE.
+- RS-006-032: The brief covered Isle of Man carriages from the 1870s; one type was chosen, the 1876 bogies, because their owner gives dimensions.
+- RS-006-032: Dates differ on the owner's own site: this page says 1876 and quotes an 1875 newspaper on the first bogie stock; the A.12 page says the first bogies came in 1874. 1876 kept.
+- RS-006-032: The page table shows '40 / 48' under capacity with no explanation; not used.
+- RS-006-032: The Isle of Man is a Crown dependency, not part of the United Kingdom; listed under Britain as assigned.
+- RS-006-032: The page says the other five carriages of the order had no first class, so the class layout is for F.6 only.
+- RS-006-032: Picture checker: The F.6 page answers only as a stored copy through the fetch tool; the live address gave 404 in the browser on 2026-12-22. The stored text was reread on 2026-12-22 and every quote checked is there (order of six, builder, designer, 1876, length, compartments, 1965, June 2025), so the facts stay.
+- RS-006-032: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-006-032 (pictures): The source page for F.6 on iomsrsa.org now gives a 404 page.
+- RS-006-032 (pictures): Commons has a CC BY-SA photo of Isle of Man carriages (geograph 5037353), but the coach in it is numbered F.45, not F.1 to F.6, so it is not used.
+- RS-006-032 (pictures): Two other Commons searches found nothing of this type.
+- RS-006-032 (pictures): No picture seen, so no build note is written.
+- RS-006-033: Nothing read links these carriages to the American Special trains.
+- RS-006-033: added in place of dropped RS-006-026 under a new number
+- RS-006-033: searched, none found: front, interior, drawing, any freely licensed view, any view of No 5154
+- RS-006-033 (pictures): Three museum pictures of No 5154 are listed; the two tried gave Bad Gateway and the third was not tried.
+- RS-006-033 (pictures): Commons search "LNWR royal train brake 5155" found nothing.
+- RS-006-033 (pictures): Both coaches were converted for the royal train in 1925, so the pictures do not show the 1906 layout.
+- RS-006-033 (pictures): Picture checker: All seven museum pictures of No 5155 are outside views; 89/141 (added as P04) is a side view and 89/142 an end three-quarter view on the trailer. No interior exists there.
