@@ -76,3 +76,4 @@ Use only public web pages. Don't use my email, calendar, files or contacts. Don'
 - pilot-ok.txt is written only when batch 1 is done, checked, and the method fixes are written in method.md. Every later batch reads method.md first.
 - Changed Dec 21, 11:18 PM CT, from the owner's rewritten prompt: added routes to the goal and the superlative rule under SOURCES.
 - Routes (coordinator's choice, since the owner named no file): batch-NN-routes.csv with route_id, route, railroad, station_ids, towns, opened, closed, status_today. Every filled field has a facts row (id = route_id), checked like station facts. Same source rules. Batches finished before this change get routes and the superlative check added.
+- Added by the owner in the research thread, Dec 21, 11:23 PM CT: "when you find photos, try to identify the locomotive, cars, location, etc. about it and put that in the research." Layout: the extra columns at the end of batch-NN-photos.csv (see method.md).

@@ -5,9 +5,10 @@ All CSV, UTF-8, written with Python's csv module (quoting matters). Headers exac
 
 - batch-NN.csv: id,station,town,country,latitude,longitude,railroad,architect,opened,rebuilt,closed,status_today,use_today,main_industries,shipped_in,shipped_out,exterior_materials,exterior_colors,interior_features,local_customs,summary
 - batch-NN-facts.csv: id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
-- batch-NN-photos.csv: photo_id,id,view,era,year_taken,description,page_link,image_link,license,rights_holder,credit_line,use_status,color
+- batch-NN-photos.csv: photo_id,id,view,era,year_taken,description,page_link,image_link,license,rights_holder,credit_line,use_status,color,locomotive,rolling_stock,scene_location,other_details,id_basis
 - batch-NN-build-notes.csv: id,era,footprint_and_size,floors,roof_shape,towers_or_canopies,window_and_door_layout,interior_layout,materials,colors,signs_and_fittings,photo_ids_seen,confidence
 - batch-NN-check.csv: id,field,old value,new value,reason
+- batch-NN-routes.csv: route_id,route,railroad,station_ids,towns,opened,closed,status_today
 - leads-NN.csv: link,place,what_it_may_hold,why_it_matters
 
 IDs: station BNN-SMM (B01-S01). Photo BNN-SMM-PKK (B01-S01-P01).
@@ -16,6 +17,18 @@ Dates: YYYY or YYYY-MM-DD. Present-day facts carry "(checked 2026-12-21)" with t
 view: exterior, interior, platform, town. era: before 1900, 1900-1945, 1946-1979, 1980 to today.
 status_today: one of open, reused, abandoned, demolished, then "(checked YYYY-MM-DD)"; details go in use_today. Check dates are Central time dates (TZ=America/Chicago date). use_status: OK / OK, SHARE-ALIKE / DO NOT USE. color: yes / no.
 source_type: heritage register, listing mirror, government report, museum or archive, local history society, rail operator, rail infrastructure owner, community rail partnership, architect website, council, tourism site, newspaper, old book, enthusiast site, photo caption, colour photograph, Wikipedia.
+
+## Routes (added from the owner's rewritten prompt)
+- batch-NN-routes.csv: the railway lines that serve the batch's stations. IDs BNN-R01. route = the line's name and end points; station_ids = the batch stations on it, separated by "; "; towns = those stations' towns.
+- route, railroad, opened, closed and status_today each need facts rows (id = route_id, field = column name), with the same source rules as stations. A line with several stages keeps each date with what it refers to.
+
+## Superlatives
+- Never write peak, first, largest, fastest, only (or oldest, biggest, longest, busiest, earliest) unless a source says it. The exact_quote of a fact row for that station or route must contain the word. This covers every cell, the summary and build notes.
+
+## What each photo shows (the owner, Dec 21)
+- locomotive: class, number and name. rolling_stock: coaches, wagons, multiple units. scene_location: where in the station and which way the view looks. other_details: signs, vehicles, people's activity, anything useful to an artist.
+- Name a class, number or place only from the page's caption or description, or from a number or sign you can read in the picture. Plain description of what is visible ("steam tank locomotive", "diesel multiple unit") is fine. Never guess a class from shape. No locomotive or cars in view: leave empty.
+- id_basis: "caption", "number or sign visible", "seen in picture" (more than one allowed). Do not identify people.
 
 ## Facts
 - Every filled cell in batch-NN.csv except id and summary needs at least one row in facts, including station, town, country, latitude and longitude. A cell with several items needs a row per item.
@@ -78,6 +91,28 @@ The checker: change the batch files directly, log each change in batch-NN-check.
 - Do not rely on these as sole sources (human check, refused or not loading): disused-stations.org.uk (subbrit station pages redirect there), mainlymuseums.com, mkheritage.org.uk, livingarchive.org.uk, bluebell-railway.com, ribaj.com, railwaygazette.com, railscot.co.uk in the browser, paperspast.natlib.govt.nz, ianvisits.co.uk.
 - kentrail.org.uk is now kentrail.uk; scrca.foscl.org.uk is now scrca.aire2eden.uk; use www.visionofbritain.org.uk.
 - Photo catalogue titles can name the wrong station (Britain from Above EPW039652 is Ventnor West). Many Historic England photo pages show "Image not available".
+
+- Zoom a screenshot of the picture to read signs and running numbers. Copy licence wording exactly; some museum pictures on Commons show both a non-commercial and a public-domain notice (then DO NOT USE).
+- Open the photo's own page; checking a picture only through a site's data feed is not enough.
+
+- Wikimedia Commons file pages: open them about 10 seconds apart (it refuses bursts) and copy the full licence sentence. nhe.esdm.co.uk would not open in the browser.
+
+- Do not use an old text for present-day status. Confirm Wikipedia wording on the live page. The same picture reposted can carry a different caption year: check. Geograph's reuse.php page shows a human check: skip it, the licence is on the photo page.
+
+- Quote a register's current wording, and zoom in to read unit numbers.
+
+- Blocked (human check or refused), never cite, not even a stored copy: canmore.org.uk and trove.scot, museum.wales, Geograph's /browser/ map pages. Cite an official register itself, not a mirror, and use the credit line a page asks for.
+
+- Enlarge photos to read numbers. Also re-source rather than cite when these refuse the browser: subbrit.org.uk, visionofbritain.org.uk, casgliadywerin, narrowgaugerailwaymuseum. holyhead.com has a new owner.
+
+- Re-source dead or refused pages (fca-magazine, dublincity.ie, irishrail.ie pages were dead; building.co.uk shows a human check).
+
+- pressherald.com and bostonmagazine.com block the browser; farmcollector.com hides text: do not rely on them. Record the final address after redirects, name the PDF page, and open collapsed page sections. "All rights are not reserved" is not the same as "all rights reserved".
+
+- When a site answers "too many requests" (Wikimedia Commons does), slow down: space its pages 40 seconds or more apart and work on other sources in between. Do not use another address to get round the limit. Retry npgallery timeouts later.
+- A home-made permission ("use my photos freely, but ...") is not public domain, CC0, CC BY or CC BY-SA: DO NOT USE.
+
+- Blocked or dead, do not cite: theclio, enr, tcatrains, tamaquastation, nps.gov/nr/travel. TrainWeb pages by Nagasaki carry a home-made permission: DO NOT USE. Use #page=N on PDF links to name the page.
 
 ## Run rules
 - Batches run from the setup thread (scheduled runs cannot see the folder). Order per batch: (1) a text helper, no browser, writes work/batch-NN/T-stations.csv, T-facts.csv, T-leads.csv, T-decisions.md; (2) a photo helper with the browser writes P-photos.csv, P-build-notes.csv, P-decisions.md; (3) tools/batch.py merge NN, delete the part CSVs; (4) a fresh checker with the browser; (5) tools/batch.py check NN, then progress NN done kept removed. Only one browser helper at a time; text helpers for later batches run alongside it. Stop if a STOP file exists in this folder.

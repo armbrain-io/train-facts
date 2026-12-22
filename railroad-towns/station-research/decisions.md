@@ -31,3 +31,49 @@ All times Central.
 ## Batch 02 done (Dec 21 2026, England - South East)
 - 13 stations kept, 0 removed. Check: 349 facts and 89 photos; 17 facts removed, 26 added (358), 2 photos removed (87). Log in batch-02-check.csv.
 - Verney Junction is marked abandoned on Wikipedia's word only.
+
+## Changes from the owner (Dec 21 2026, 11:18-11:23 PM CT)
+- Rewritten prompt: routes added to the goal; superlatives (peak, first, largest, fastest, only) need a source that says so. Routes go in batch-NN-routes.csv (method.md).
+- Photos: identify locomotive, cars and location. Five columns added at the end of every photos file; filled only from captions, readable numbers or signs, or plain description.
+- Batches 03 onward get all three in their check. To do after batch 06: routes, superlative check and photo details for batches 01 and 02 (they stay marked done meanwhile).
+
+## Batch 03 done (Dec 22 2026, England - London)
+- 13 stations and 13 routes kept, 0 removed. 427 facts, 83 photos; 6 facts removed, 12 added. Quotes mostly matched by web fetch, not every one in the live browser. Log in batch-03-check.csv.
+
+## Batch 04 done (Dec 22 2026, England - East)
+- 15 stations and 15 routes kept, 0 removed. 509 facts, 108 photos; 5 facts removed, 14 added, 103 photo rows edited (mostly licence wording). Some quotes, including all nhe.esdm.co.uk pages, were matched by web fetch only. Log in batch-04-check.csv.
+
+## Batch 05 check notes (Dec 22 2026)
+- geograph.org.uk/reuse.php showed a human check; left alone. The normal /photo/ pages open and show the licence.
+- Quotes were compared mostly by web fetch, some from stored copies. All photo pages or pictures were opened in the browser. Log in batch-05-check.csv.
+
+## Batch 05 done (Dec 22 2026, England - Midlands)
+- 17 stations and 13 routes kept, 0 removed. 472 facts, 101 photos. Quotes mostly matched by web fetch. Nottingham Victoria has no coordinates. Log in batch-05-check.csv.
+
+## Batch 06 done (Dec 22 2026, England - North)
+- 13 stations and 13 routes kept, 0 removed. 453 facts, 55 photos. Some pages read only as stored copies. Log in batch-06-check.csv.
+
+## Batches 01 and 02 second pass (Dec 22 2026)
+- Routes added and checked: 25 routes, 2 changed. Superlatives without a source reworded in 13 station cells and 3 build-note cells. Photo details filled for all 177 photos (unnamed trains marked "not identified"). Changes appended to batch-01-check.csv and batch-02-check.csv.
+
+## Batch 07 done (Dec 22 2026, Scotland)
+- 13 stations and 12 routes kept, 0 removed. 58 photos. canmore.org.uk now forwards to trove.scot, which shows a human check: 23 facts that rested on it were re-sourced from other sites (21) or removed (2). Skipped from now on. Log in batch-07-check.csv.
+
+## Batch 08 done (Dec 22 2026, Wales)
+- 14 stations and 11 routes kept, 0 removed. 402 facts, 62 photos, all checked live; 9 facts removed, 28 added. Log in batch-08-check.csv.
+
+## Batch 09 done (Dec 22 2026, Ireland)
+- 13 stations and 11 routes kept, 0 removed. 364 facts, 77 photos; 2 facts removed (building.co.uk shows a human check), 7 added. Log in batch-09-check.csv.
+
+## Batch 10 done (Dec 22 2026, USA - New England)
+- 13 stations and 11 routes kept, 0 removed. 460 facts, 83 photos; 9 facts removed, 43 added. Log in batch-10-check.csv.
+
+## Batch 11 done (Dec 22 2026, USA - New York)
+- 14 stations and 10 routes kept, 0 removed. 453 facts, 70 photos; 9 facts removed, 12 added. Log in batch-11-check.csv.
+
+## Batch 12 done (Dec 22 2026, USA - Pennsylvania and New Jersey)
+- 13 stations and 8 routes kept, 0 removed. 412 facts, 69 photos; 34 facts removed, 31 added. Log in batch-12-check.csv.
+- 9 photos in batch 10 that carried a home-made permission were moved to DO NOT USE.
+
+## Daily summary (Dec 22 2026, 8:00 AM CT)
+- Posted in the research thread: 12 batches done, 160 stations kept, 0 removed, 142 routes, 145 stations with exterior and 108 with interior photos, 943 photos (158 OK, 624 share-alike, 161 do not use). If a routine asks for today's summary again, point to that post.
