@@ -20,3 +20,6 @@
 - no report from the time found: 106-007 (Trentino and Trieste papers of the day were not readable online tonight).
 - 106-007: Italian Wikipedia is the only source I could open.
 - searched, none found: 106-007 (pictures; the archive scans need permission to reuse, so no picture row)
+
+## Source recheck, 2026-12-22
+5 of 7 records rechecked against reopened sources; details in batch-106-check.csv. Not rechecked: 106-006, 106-007.
