@@ -84,3 +84,12 @@
 - coordinates left blank: no map source opened
 - WebFetch budget shared with other helpers ran out several times
 - facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field
+
+## Check, 2026-12-22
+- all 40 records compared with a reopened page
+- announced-only events re-dated to the announcement, planned day kept as fact planned_date: 21-026, 21-036
+- 21-029: the paper is The Anderson Daily Intelligencer (named on the reopened page)
+- 21-004 and 21-036 (same convention), 21-019 and 21-020 (same robbery), 21-012 to 21-016 (same strike) are linked stories, not duplicates; 21-018 and 22-020 are the journey and the ruling in one case
+- 21-031 to 21-035 rest on one website (american-rails.com); a second source would help
+- no duplicates found against the other batches (same date/place/words comparison)
+- the reader tool summarizes pages, so quotes were confirmed only where it repeated them; none was contradicted

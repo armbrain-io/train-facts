@@ -43,3 +43,4 @@
 - no report from the time found: 14-024
 - Cleveland records rest on 'Annals of Cleveland', a later printed abstract of the Cleveland Morning Leader read online with small machine-reading errors. Quotes are the abstract's words, not the newspaper's, with line-break hyphens joined. The newspaper pages were not opened, so none is in reports. Where the abstract gives no day, the date is the month of printing.
 - 14-017: printed June 23 says 'last night', so June 22. 7th Ohio: the paper of Monday June 27 says 'came back today' in the abstract; the day could be June 26 or 27, kept to the month.
+- Checked: all 24 records reopened by a second agent by 2026-12-22 (see batch-14-check.csv). 14-004's 11 o'clock departure and 14-006's railroad name are settled. Cleveland records still rest on a later abstract. The Annals railroads page holds more 1864 items (mice nesting in several hundred dollars of railroad notes, 15 Feb; ball signals on the bridge, 9 Aug) not filed here.

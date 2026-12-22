@@ -1,0 +1,98 @@
+id,field,old value,new value,reason
+13-001,facts.event_date.exact_quote,,"Feb. 1, 1861 - Smithtown to Sedalia",Timeline entry on the opened page.
+13-001,record,,ok,"Page opened with WebFetch 2026-12-22: Feb. 1, 1861 opening to Sedalia and next stretch on May 2, 1864 match. No report from the time."
+13-002,main.event_date,1861-03-01,1861-02,"The item quotes the Vicksburg Whig of the 26th, so the purchase was made by late February; 1 March is only the print date."
+13-002,main.date_precision,day,month,Same reason.
+13-002,facts.event_date.value,1861-03-01,1861-02,Same reason.
+13-002,facts.people_named.exact_quote,"It is known that under the contract, Messrs. R., G. & Co. agreed to run the trains","purchased from Messrs. Fannin, Grant & Co., their contract for the building of the road",Clearer quote from the opened page.
+13-002,main.first_reported,,"New Orleans Times Picayune, 1861-03-01, from the Vicksburg Whig of the 26th",Field was empty.
+13-002,reports.13-R001.headline_as_printed,,"Vicksburg, Shreveport & Texas Railroad",Headline shown on the opened page.
+13-002,reports.13-R001.exact_quote,"It is known that under the contract, Messrs. R., G. & Co. agreed to run the trains","purchased from Messrs. Fannin, Grant & Co., their contract for the building of the road",The earlier quote's opening words were not confirmed on reopening.
+13-002,main.summary,"Stockholders of the Vicksburg, Shreveport and Texas bought back the building contract from their contractors, who had also been running the trains. The line at that time ran 75 miles from the river opposite Vicksburg to Monroe.","Stockholders of the Vicksburg, Shreveport and Texas bought back the building contract from their contractors, who had also undertaken to run the trains. The line at that time ran 75 miles from the river opposite Vicksburg to Monroe.",Page: under the contract the firm 'agreed to run the trains'.
+13-002,record,,fixed,"Both pages opened with WebFetch 2026-12-22; contract purchase, firm, 75 miles to Monroe by January 1861 match."
+13-003,facts.event_date.exact_quote,,"These Yankee troops were to inspect the rails, trestles, bridges, and depots along the way.",Quote from the opened page.
+13-003,record,,ok,"Page opened with WebFetch 2026-12-22: early June 1861, 2nd Iowa Infantry, Hannibal to St. Joseph match."
+13-004,main.summary,Hidden riflemen fired on a train east of St. Joseph and killed a boy of fifteen from Hannibal. Five days later the same stretch of road saw something much worse.,"Snipers east of St. Joseph killed a boy of fifteen from Hannibal. A few days later a conductor on the line said shots had gone through his sleeves, lapel and hat.",Page does not say the boy was on a train; the conductor's story is on the page.
+13-004,facts.event_date.exact_quote,,"On Aug. 29, a 15-year-old Hannibal boy had been killed by snipers east of St. Joseph.",Quote from the opened page.
+13-004,notes.headline_ideas,Boy shot on the cars (new); Rifles in the brush (new); Who fires on a passenger train? (new),Hannibal boy shot near St. Joseph (new); Rifles in the brush (new); Conductor finds holes in his hat (new),Page does not put the boy on the cars.
+13-004,record,,fixed,"Page opened with WebFetch 2026-12-22: date, age, snipers, place match."
+13-011,record,,ok,Page opened with WebFetch 2026-12-22: 'early 1862' seizure over the directors' Union sympathies and quote match.
+13-019,record,,ok,"Page opened with WebFetch 2026-12-22: August 1863, equipment dismantled and hauled to Shreveport match."
+13-020,facts.event_date.exact_quote,,"May 2, 1864 - Sedalia to Knob Noster",Timeline entry on the opened page.
+13-020,record,,ok,"Page opened with WebFetch 2026-12-22: 2 May 1864 Knob Noster, 3 July Warrensburg match."
+13-025,main.summary,"The last rail across Missouri was laid at the Little Blue, and company president George Taylor drove the final spike. The timeline has him riding by special train from Kansas City to St. Louis in fourteen hours the day before.","Company president George Taylor drove the final spike of the railroad across Missouri. The article says the last rail went down at the Little Blue on September 19 and at the west end on September 21, and has Taylor riding a special from Kansas City to St. Louis in fourteen hours on the day between.",The page gives both dates.
+13-025,facts.event_date.exact_quote,,"assisted in placing the last rail at the west end at about 2 p.m. Sept. 21, 1865.",Quote from the opened page (of L. M. Kennett).
+13-025,record,,fixed,"Page opened with WebFetch 2026-12-22: names, 21 Sept, special of 20 Sept 3 a.m. to 5 p.m., 30 Sept, 2 Oct and 44 stops match; the two last-rail dates are now stated."
+13-026,facts.event_date.exact_quote,,"The first through train from St. Louis arrived at Kansas City on Sept. 30, 1865.",Quote from the opened page.
+13-026,record,,ok,"Page opened with WebFetch 2026-12-22: 30 Sept 1865, on to Lawrence match."
+13-006,main.first_reported,,"Daily Picayune, 1861-08-27",Field was empty.
+13-006,facts.event_date.exact_quote,,on and after Friday next the night passenger train from this city,"Phrase from the opened page; printed Tuesday 27 Aug 1861, so 30 August."
+13-006,reports.13-R002.exact_quote,,A train will leave Canton at 9 1/2 o'clock every day,Phrase from the opened page.
+13-006,record,,ok,"Page opened with WebFetch 2026-12-22 (stored copy): headline, Friday next, night train dropped, 7 a.m. departure, two connections match. The day train from Canton was dropped too."
+13-007,main.first_reported,,"Shreveport Weekly News, 1861-11-18",Field was empty.
+13-007,main.summary,A Shreveport paper sighed over its unfinished railroad and wrote that perhaps the town would get its own part done some day. The gap between Monroe and Shreveport had not been bridged.,"The local Police Jury proposed splitting the railroad west of the Red River from the eastern part, and a Shreveport paper liked the idea. Perhaps then, it sighed, the town could finish its own portion some day.",Page explains what 'Good idea' answers.
+13-007,record,,fixed,"Page opened with WebFetch 2026-12-22: print date, railroad and quote match; summary now says what the item was about."
+13-008,main.first_reported,,"New Orleans Daily Crescent, 1861-12-25 (earliest report opened)",Field was empty.
+13-008,facts.event_date.exact_quote,,"On and after Sunday, the 15th inst., the Passenger Trains on this Road will leave New Orleans at 7 A. M. and 5 P. M.",Quote from the opened page; notice dated 14 Dec 1861.
+13-008,facts.railroad.exact_quote,The morning train connects with the Mississippi Central Road.,The morning train connects with the Mississippi Central Road,The sentence runs on after 'Road'; full stop dropped.
+13-008,reports.13-R005.exact_quote,The morning train connects with the Mississippi Central Road.,The morning train connects with the Mississippi Central Road,Same reason.
+13-008,reports.13-R005.headline_as_printed,,"Office of New Orleans, Jackson & Great Northern Rail Road",Heading of the notice on the opened page.
+13-008,reports.13-R004.exact_quote,,"The Morning Train connects with the Mississippi Central, and the Evening Train with the Southern Road for Mobile.",Quote from the opened page.
+13-008,record,,ok,"Both pages opened with WebFetch 2026-12-22: Williams, 15 December, 7 A.M. and 5 P.M., Mobile connection match."
+13-009,record,,ok,"List page opened with WebFetch 2026-12-22: 2/2 1862, 9th Texas (Maxey), uncoupled car, rear engine ran into it, ten injured match. The page's source is a paper of 5 Feb 1862 that was not opened."
+13-010,main.first_reported,,"Shreveport Semi-Weekly News, 1862-02-07",Field was empty.
+13-010,facts.event_date.exact_quote,,"the Confederate Congress has passed a bill to complete the construction of the Vicksburg, Shreveport & Texas Railroad",Quote from the opened page.
+13-010,record,,ok,"Page opened with WebFetch 2026-12-22: private source, nine months, bill and quote match."
+13-012,main.first_reported,,"New Orleans Times-Picayune, 1862-04-03",Field was empty.
+13-012,record,,ok,"Page opened with WebFetch 2026-12-22: 'yesterday', freshet just this side of Jackson, four o'clock and quote match."
+13-013,facts.how_it_ended.exact_quote,,"For the rest of the war, the road operated with Ponchatoula as its southern terminal.",Quote from the opened page.
+13-013,main.event_type,famous passenger,daily life,'famous passenger' does not fit an evacuation; nearest neutral type.
+13-013,main.summary,"With Farragut's ships at the levee, the Jackson railroad ran for four days to carry soldiers, guns and stores out of New Orleans. It stopped only when Union troops came ashore.","As New Orleans fell to Farragut's fleet, the Jackson railroad spent four frantic days hauling troops, supplies and equipment north out of the city. After that Ponchatoula was the southern end of the line for the rest of the war.",Page does not say the trains stopped only when troops landed.
+13-013,record,,fixed,"Page opened with WebFetch 2026-12-22 (stored copy): four days, Ponchatoula and four locomotives at the end match."
+13-016,main.first_reported,,"Shreveport Daily News, 1862-07-22",Field was empty.
+13-016,main.summary,"Shreveport's trustees offered $6,000 for old rails from Alexandria so that their railroad could reach the Texas line. The paper warned that the town had been slow and might lose the Texas trade for good.","Shreveport's trustees put up $6,000 for railroad iron from Alexandria so that their railroad could reach the Texas line. The paper warned that if this chance passed, the Texas trade would go elsewhere for good.","Page says railroad iron, not old rails."
+13-016,facts.money.exact_quote,,six thousand dollars for said object.,Phrase from the opened page.
+13-016,facts.event_date.exact_quote,Now is the accepted time.,Now is the accepted time,The sentence runs on; full stop dropped.
+13-016,reports.13-R008.exact_quote,Now is the accepted time.,Now is the accepted time,Same reason.
+13-016,notes.headline_ideas,"Shreveport goes shopping for rails (new); Now or never, says the paper (new); Six thousand dollars for old iron (new)","Shreveport goes shopping for rails (new); Now or never, says the paper (new); Six thousand dollars for iron (new)",'Old' is not on the page.
+13-016,record,,fixed,"Page opened with WebFetch 2026-12-22: headline, trustees, committee of three, Alexandria iron, $6,000, Texas trade warning match."
+13-005,facts.killed.source_link,https://daviesscountyhistoricalsociety.com/2023/02/08/upper/,https://en.wikipedia.org/wiki/Platte_Bridge_Railroad_Tragedy,The range 17 to 20 is on this page; the historical society page says 'up to 20'.
+13-005,facts.killed.source_type,website,wikipedia,Same reason.
+13-005,facts.railroad.exact_quote,"an act of terrorism, directed at a peaceful citizenry.","a 160-foot bridge spanning the Little Platte River, some 10 miles east of St. Joseph.",Earlier quote was not confirmed on reopening; this one is on the page.
+13-005,notes.headline_ideas,The bridge looked sound (new); Train falls into the Platte (new); A hundred hurt in the dark (new),The bridge looked sound (new); Train falls into the Platte (new); Scores hurt in the dark (new),Avoids a figure not known on the first day.
+13-005,record,,fixed,"Both pages opened with WebFetch 2026-12-22 (Wikipedia as a stored copy): 3 Sept 1861, coordinates, 17 to 20 dead, 100 hurt, lower timbers, Coppock, Patee House, Platte City burned twice match."
+13-014,main.place,"Algiers to Brashear City, Louisiana","Whole line, Louisiana (Brashear end named on the page)",Algiers is not on the opened page.
+13-014,facts.place.value,"Algiers to Brashear City, Louisiana","Whole line, Louisiana (Brashear end named on the page)",Same reason.
+13-014,main.summary,Union troops took the whole of the Opelousas railroad and set its trains running again for their own use. Before the month was out Confederates had won back the western end.,"Union troops took the whole of the Opelousas railroad early in May 1862 and put its trains back in operation. Before the month was out Confederates had won back the western end, and both armies ran their own parts of it until November.",Follows the opened page.
+13-014,facts.event_date.exact_quote,"In early May 1862, Union troops captured the entire length of the road","In early May 1862, Union troops captured the entire length of the road and put it back into operation.",Full sentence from the opened page.
+13-014,record,,fixed,"Page opened with WebFetch 2026-12-22: May capture, late May recapture of the west, November 1862 recapture match."
+13-015,main.summary,"The railroad shops at Hopefield, across the river from Memphis, fell into Federal hands. From there on the eastern end of the line served the Union army.","The railroad shops at Hopefield, across the river from Memphis, and the railroad itself fell under Federal control. They stayed there until the end of the war.",The claim about the eastern end serving the army was inference; the page has the line returned on 1 November 1865.
+13-015,record,,fixed,Page opened with WebFetch 2026-12-22: June 1862 and quote match.
+13-018,record,,ok,"Page opened with WebFetch 2026-12-22: 19 Feb 1863, shops, depot and engine shed lost when Federal troops burned Hopefield; return on 1 Nov 1865 and rebuilding match."
+13-021,main.injured,,several,Page: the derailment killed the fireman and injured several others.
+13-021,main.summary,Confederate raiders tore up the rails near Hicks Station and a train ran off the end of them. The fireman was killed.,Confederate skirmishers tore up the rails near Hicks Station and a train was derailed. The fireman was killed and several others were hurt.,Same reason.
+13-021,record,,fixed,"Page opened with WebFetch 2026-12-22: 6 July 1864, place, fireman killed match; injured added."
+13-022,facts.how_it_ended.exact_quote,The Confederate attackers swiftly captured three forts.,The Confederate attackers swiftly captured three forts,The sentence runs on after 'forts'; full stop dropped.
+13-022,main.summary,"General Shelby's cavalry swept along the Little Rock railroad, burned the hay machines of the Union army and tore up track. An Illinois regiment guarding the hayfields was taken with its forts.","General Shelby's cavalry swept along the Little Rock railroad, burned the Union army's hay machines and, by Shelby's own count, tore up ten miles of track. An Illinois regiment guarding the hayfields was taken with its forts; the two sides put the prisoners at 577 and at 400 to 500.",Page gives both prisoner figures and credits the track figure to Shelby.
+13-022,facts.union_relief_force_killed.exact_quote,,"reporting nine of his men killed, forty-three wounded, and one missing.",Quote from the opened page.
+13-022,record,,fixed,"Both pages opened with WebFetch 2026-12-22: 24 Aug 1864, Shelby, Mitchell, 2,500 men, three forts, nine killed in the relief force match."
+13-023,main.summary,"Bloody Bill Anderson's guerrillas stopped a North Missouri train at Centralia, took 24 unarmed Union soldiers off it and shot them. They set the empty cars on fire and sent them rolling down the line.","Bloody Bill Anderson's guerrillas stopped a North Missouri train at Centralia, took 24 unarmed Union soldiers off it and shot them. They then set fire to the train and sent it down the line toward Sturgeon.",Page does not say the cars were empty.
+13-023,record,,fixed,"Page opened with WebFetch 2026-12-22 (stored copy): 27 Sept 1864, 24 soldiers on leave killed, 125 passengers, Goodman's ten days, 123 killed later and all three quotes match. Only Wikipedia; no report from the time."
+13-024,record,,ok,"Both pages opened with WebFetch 2026-12-22 (the book chapter as an excerpt): Price's order, Fisk's order on the Osage and Gasconade bridges, Eitzen's militia and both quotes match. Fisk is on the newspaper page only, Eitzen on the book page only."
+13-027,record,,ok,"Page opened with WebFetch 2026-12-22: 1 Nov 1865 return, rebuilding, final spike 11 April 1871 match."
+13-017,main.people_named,William A. Davis; G. W. McLellan,William A. Davis,G. W. McLellan is on none of the four pages opened.
+13-017,facts.people_named.value,William A. Davis; G. W. McLellan,William A. Davis,Same reason.
+13-017,facts.people_named.exact_quote,This will be all the necessary to secure the entire success of the disruption on the road.,"This will be all the necessary to secure the entire success of the disruption on the road,",The sentence runs on ('providing we have competent men to do the work'); full stop dropped.
+13-017,main.how_it_ended,"The trial was dropped, and mail sorting on trains spread across the country after the war",The trial was discontinued in January 1863; mail sorting on trains came back after 1864,US Postal Service history page opened 2026-12-22: 'discontinued in January 1863'; official start of the Railway Post Office in 1864.
+13-017,facts.how_it_ended.value,"The trial was dropped, and mail sorting on trains spread across the country after the war",The trial was discontinued in January 1863; mail sorting on trains came back after 1864,Same reason.
+13-017,facts.how_it_ended.source_link,https://www.maryloumontgomery.com/single-post/2014/12/09/local-legacies-first-mail-car-built-in-hannibal,https://about.usps.com/who/profile/history/pdf/mail-by-rail.pdf,Source of the end date.
+13-017,facts.how_it_ended.source_type,website,government report,Same reason.
+13-017,facts.how_it_ended.exact_quote,,discontinued in January 1863,Phrase from the opened page.
+13-017,main.summary,"A St. Joseph postmaster wrote to Washington about sorting letters inside a moving baggage car between Hannibal and St. Joseph. It was meant to get the California mail away faster, but guerrillas and bad track broke up the trial.","William A. Davis of the St. Joseph post office reported on his plan for sorting letters inside a moving baggage car between Hannibal and St. Joseph. It was meant to get mail for the overland stage away faster, but guerrillas and a badly kept line brought suspensions, and the trial was dropped in January 1863.","Follows the pages opened: Hannibal local history, Wikipedia, US Postal Service history."
+13-017,notes.what_was_known_that_day,Clerks were sorting letters as the train ran.,Davis's plan was on its way to Washington and the sorting car was a new thing.,Local history page says trial runs came around a Monday the 28th.
+13-017,notes.what_came_out_later,The idea returned and lasted more than a century.,The National Archives magazine says the Postmaster General called for the car on 7 July 1862; the trial ended in January 1863 and the idea returned in 1864.,From pages opened 2026-12-22.
+13-017,record,,fixed,"Hannibal page and Wikipedia reopened, two new sources opened (US Postal Service, National Archives Prologue): the 5 August 1862 report by Davis matches. One name removed, ending corrected."
+13-017,facts.ordered_by_postmaster_general,,1862-07-07,Fact row added from opened page https://www.archives.gov/publications/prologue/2005/fall/fast-mail-1.html
+13-021,facts.injured,,several,Fact row added from opened page https://encyclopediaofarkansas.net/entries/memphis-and-little-rock-railroad-2304/
+13-022,facts.track_destroyed,,ten (Shelby's claim),Fact row added from opened page https://encyclopediaofarkansas.net/entries/Action-at-Ashleys-Station-1139
+13-022,facts.prisoners,,577 (Shelby's claim); 400 to 500 (Union general),Fact row added from opened page https://encyclopediaofarkansas.net/entries/Action-at-Ashleys-Station-1139

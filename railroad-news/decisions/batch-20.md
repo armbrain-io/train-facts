@@ -87,3 +87,13 @@
 - pictures: none; records 20-028 on added 22 Dec 2026
 - facts rows named supporting_quote (20-028 on) hold a sentence that backs the event as a whole
 - coordinates left blank: no map source opened
+
+## Check, 2026-12-22
+- all 40 records compared with a reopened page
+- railroad for 20-031 and 20-032 confirmed on a second page (damfailures.org: South Carolina Railroad); 20-033 to 20-035 keep the same line by place, the paper does not name it
+- 20-031 to 20-035 are five separate events of the one earthquake night, not duplicates; the two dam-flood deaths are one in 20-031 and one in 20-032
+- 20-003: the main Arkansas page dates the opening of service to 21 August 1871 and says the Brinkley to DeValls Bluff part waited for a bridge; the line article gives the last spike as 11 April 1871; both kept
+- 20-020: the page prints Thursday 6 November; 6 November 1891 was a Friday
+- 20-023, 20-037 and 20-040 are plans and are worded as plans
+- no duplicates found against the other batches (same date/place/words comparison)
+- the reader tool summarizes pages, so quotes were confirmed only where it repeated them; none was contradicted
