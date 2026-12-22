@@ -2,6 +2,24 @@
 
 Every picture here is usable in the game. Show the credit line with CC BY and CC BY-SA pictures. Pictures marked **SHARE-ALIKE** also require that changed versions be shared under the same license.
 
+- **BBB&C 1856 complete.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Richmond Reporter, 12 July 1856, The Portal to Texas History, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BBB%26C_1856_complete.png>
+  - Saved as: files/01-024-P1 (stories 01-024)
+- **Rand, McNally and Co. Map of the Houston and Texas Central Railway 1880 UTA (Court House, Austin).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Rand, McNally and Company, University of Texas at Arlington Libraries, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rand,_McNally_and_Co._Map_of_the_Houston_and_Texas_Central_Railway_1880_UTA_(Court_House,_Austin).jpg>
+  - Saved as: files/02-022-P1 (stories 02-022)
+- **Theodore Roosevelt greeting "the boys" who fought in Cuba - "Rough Rider" reunion at San Antonio, Texas LCCN2009633750.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_greeting_%22the_boys%22_who_fought_in_Cuba_-_%22Rough_Rider%22_reunion_at_San_Antonio,_Texas_LCCN2009633750.jpg>
+  - Saved as: files/05-005-P1 (stories 05-005, 05-006)
 - **Truman with wife and daughter.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -212,6 +230,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: C. E. H. Bonwill, Frank Leslie's Illustrated Newspaper, 6 October 1866, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Appalling_calamity_at_Johnstown,_Pa.,_on_Friday,_Sept._14th,_caused_by_the_falling_of_a_railroad_bridge_crowded_with_the_citizens_of_the_town,_during_the_visit_of_President_Johnson_and_suite_LCCN98510867.jpg>
   - Saved as: files/163-001-P1 (stories 163-001)
+- **1848 Lynn station with flag.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ballou's Pictorial, 1857, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1848_Lynn_station_with_flag.jpg>
+  - Saved as: files/163-002-P1 (stories 163-002)
 - **Oscar Wilde by Sarony 1882 01.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -308,12 +332,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hikki Nagasaki, TrainWeb, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Amtrak_4934_at_Elizabeth,_November_1974.jpg>
   - Saved as: files/164-015-P1 (stories 164-015)
+- **George W. Bush in Concord, New Hampshire signing papers for presidential run.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Craig Michaud
+  - Credit line: Craig Michaud, English Wikipedia, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:George_W._Bush_in_Concord,_New_Hampshire_signing_papers_for_presidential_run.jpg>
+  - Saved as: files/164-018-P1 (stories 164-018)
 - **President Gerald R. Ford, First Lady Betty Ford, and Others Aboard the "The Honest Abe" Train Car at the Bloomington Amtrak Station During a Whistle Stop Campaign Tour Through Illinois.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: White House photo, National Archives, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford,_First_Lady_Betty_Ford,_and_Others_Aboard_the_%22The_Honest_Abe%22_Train_Car_at_the_Bloomington_Amtrak_Station_During_a_Whistle_Stop_Campaign_Tour_Through_Illinois.jpg>
   - Saved as: files/164-019-P1 (stories 164-019)
+- **Governor Woodrow Wilson campaigning by train for president in Bradford, Ohio LCCN2016652167.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Governor_Woodrow_Wilson_campaigning_by_train_for_president_in_Bradford,_Ohio_LCCN2016652167.jpg>
+  - Saved as: files/164-020-P1 (stories 164-020)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
