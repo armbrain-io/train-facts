@@ -11,3 +11,4 @@
 - Trove and Utah Digital Newspapers: access denied by bot protection, skipped. loc.gov newspaper pages: fetch failed.
 - Page fetches ran out (shared hourly limit) shortly after 06:00 UTC, before the deadline.
 - Pictures: not searched for 77-001 to 77-007 for lack of page fetches.
+- Stopped at 06:29 UTC: page fetches used up until 07:00 UTC, and the shared browser window was still in use by another helper each time it was checked between 05:52 and 06:28 UTC. Reopen when page fetches work again; start from the leads file.
