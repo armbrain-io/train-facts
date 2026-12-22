@@ -1,0 +1,22 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-019-001,Britain,Arbroath and Forfar Railway,,way-men,12s.,GBP (s d),week,,,,"Track workers, each. The page gives no year for it, so the year is left empty."
+WAGE-019-002,Britain,Bodmin and Wadebridge Railway,1838,engine-driver,21s.,GBP (s d),week,,,,The line's one engine-driver. Dated from the 1838 traffic figures on the same page.
+WAGE-019-003,Britain,Bodmin and Wadebridge Railway,1838,fireman,15s.,GBP (s d),week,,,,The line's one fireman. Dated from the 1838 traffic figures on the same page.
+WAGE-019-004,Britain,Durham and Sunderland Railway,1838,waymen,25s.,GBP (s d),week,,,,"Track workers, each; their labourers got 12s to 18s. Dated from the 1838 traffic figures on the same page."
+WAGE-019-005,Britain,Edinburgh and Dalkeith Railway,,engine-man (stationary engine at the incline),£1 10 0,GBP (£ s d),week,,,,"Worked the fixed engine that pulled wagons up the Edinburgh incline. The page gives no year for it, so the year is left empty."
+WAGE-019-006,Britain,Edinburgh and Dalkeith Railway,,stoker (stationary engine at the incline),0 17 0,GBP (£ s d),week,,rooms and an allowance of coal,,"Cash pay on top of rooms and coal. The page gives no year for it, so the year is left empty."
+WAGE-019-007,Britain,Dundee and Arbroath Railway,1839,manager,£315 0 0,GBP (£ s d),year,,,,"Annual salary, in pounds, shillings and pence. Dated from the 1839 accounts on the same page."
+WAGE-019-008,Britain,Dundee and Arbroath Railway,1839,resident engineer,300 0 0,GBP (£ s d),year,,,,"Annual salary, in pounds, shillings and pence. Dated from the 1839 accounts on the same page."
+WAGE-019-009,Britain,Dundee and Arbroath Railway,1839,intermediate-station clerk,50 0 0,GBP (£ s d),year,,dwelling,,"Annual salary, in pounds, shillings and pence. The same clerk without a dwelling got £60. Dated from the 1839 accounts on the same page."
+WAGE-019-010,Britain,Dundee and Newtyle Railway,,locomotive engine-drivers,93 12 0,GBP (£ s d),year,,,two men together,"Yearly pay for two men together, not per man. The page gives no year for it, so the year is left empty."
+WAGE-019-011,Britain,Dundee and Newtyle Railway,,firemen,62 8 0,GBP (£ s d),year,,,two men together,"Yearly pay for two men together, not per man. The page gives no year for it, so the year is left empty."
+WAGE-019-012,Britain,Dundee and Newtyle Railway,,guards,78 0 0,GBP (£ s d),year,,,two men together,"Yearly pay for two men together, not per man. The page gives no year for it, so the year is left empty."
+WAGE-019-013,Britain,Dundee and Newtyle Railway,,way-men,312 0 0,GBP (£ s d),year,,,ten men together,"Yearly pay for ten men together, not per man. The page gives no year for it, so the year is left empty."
+WAGE-019-014,Britain,Leeds and Selby Railway,1840,engine-drivers,30s.,GBP (s d),week,,,,Each. Dated from the accounts to 30 June 1840 on the same page.
+WAGE-019-015,Britain,Leeds and Selby Railway,1840,firemen,15s.,GBP (s d),week,,,,Each. Dated from the accounts to 30 June 1840 on the same page.
+WAGE-019-016,Britain,Leeds and Selby Railway,1840,porters on jetties,18s.,GBP (s d),week,,,,"Sixteen men at Selby, each. Dated from the accounts to 30 June 1840 on the same page."
+WAGE-019-017,Britain,Leeds and Selby Railway,1840,night-watchman,20s.,GBP (s d),week,,,,At Selby. Dated from the accounts to 30 June 1840 on the same page.
+WAGE-019-018,Britain,Leeds and Selby Railway,1840,smiths,24s. to 28s.,GBP (s d),week,,,,"Seven men, each. Dated from the accounts to 30 June 1840 on the same page."
+WAGE-019-019,Britain,Leeds and Selby Railway,,policemen,17s. 6d.,GBP (s d),week,,,,"Twenty men who worked the points and level crossings, each. The page gives no year for it, so the year is left empty."
+WAGE-019-020,Britain,Stockton and Darlington Railway,1839,men keeping the double way in order,3s.,GBP (s d),day,,,,"Track workers, each, about six per mile. Dated from the author's visit in 1839 on the same page."
+WAGE-019-021,Britain,,1848,"workmen, locomotive works at Crewe","£3,800",GBP (£ s d),other: fortnight,,,"1,600 workmen together","Total for all 1,600 men, not per man. The page calls the owner only 'the Company'; the text is from December 1848."
