@@ -1,0 +1,9 @@
+id,field,old value,new value,reason
+130-001,record,,partial,"offline check only, source not reopened: one report from the time; first_reported says 1902-08-01 but the only report row is printed 1902-08-02, and the first_reported quote is the cable dateline ""Cairo, August 1"", not a print date; event_date 1902-07 against a cable dated 1 August needs the page; the killed quote has no count (one man, by sense)."
+130-002,record,,partial,"offline check only, source not reopened: one report from the time; event day 6 May is read from a garbled dateline ""CAIRO, May C."" and is the cable date, not surely the event day; text_status ""unclear""."
+130-003,record,,partial,"offline check only, source not reopened: one report from the time; year only; ""about 50 trucks a day"" is not in a stored quote; text_status ""unclear""."
+130-004,record,,partial,"offline check only, source not reopened: one report from the time; the event day (15 August) is not in any stored quote; deaths are ""said to have died"", as the units column notes; source is a transcription."
+130-005,record,,partial,"offline check only, source not reopened: one report from the time; ""yesterday"" in the 17 August issue gives 16 August, agrees; this is a street tram, not a railway."
+130-006,record,,partial,"offline check only, source not reopened: one report from the time; quotes agree; the Darlington firm is not in a stored quote."
+130-007,record,,partial,"offline check only, source not reopened: one report from the time; quotes agree; a tramway item."
+130-008,record,,partial,"offline check only, source not reopened: one report from the time; the people_named quote does not contain the prince's name; day not given."

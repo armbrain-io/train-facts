@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+168-002,facts.ride.value,,whole trip from the summit down the pass on the seat above the cowcatcher,fact row had an empty value; filled from its own quote
+168-001,record,,partial,"offline check only, source not reopened: no report from the time found; same event as 88-004 (armoured train, 15 November 1899), not an exact copy; sources are a journal and Churchill's own book."
+168-002,record,,partial,"offline check only, source not reopened: no report from the time found; the event day (22 July 1886) is not in any stored quote; the ""ride"" fact had an empty value, filled from its own quote; the quote prints ""Kicking House Pass"". (fix applied from the file's own text)"
+168-003,record,,partial,"offline check only, source not reopened: no report from the time found; the stored quote dates the train to June 6, 1891 while the record keeps the month only; source is a later railway history article."

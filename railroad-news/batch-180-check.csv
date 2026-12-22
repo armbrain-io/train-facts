@@ -1,0 +1,2 @@
+id,field,old value,new value,reason
+180-001,record,,partial,"offline check only, source not reopened: event_date is blank because the paper gives no year"

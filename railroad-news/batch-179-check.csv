@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+179-001,record,,partial,"offline check only, source not reopened: event_date is blank (only the 1908-06-02 reprint date is known)."
+179-002,record,,partial,"offline check only, source not reopened: event_date is blank; report 179-R002-2 (North Otago Times, the first_reported paper) has an empty quote; papers spell the station two ways, noted in place."
+179-003,record,,partial,"offline check only, source not reopened: event_date is blank; single humorous report, may be embroidered (already said in notes)."
+179-004,record,,partial,"offline check only, source not reopened: event_date is blank; station not named."

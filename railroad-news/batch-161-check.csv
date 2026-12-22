@@ -1,0 +1,4 @@
+id,field,old value,new value,reason
+161-001,facts.money.value,370000,"Rs. 3,70,000 (damage to railway property)","Facts value and main field must agree; both say the same thing as the quote, so the facts value now uses the main file's wording."
+161-001,facts.how_it_ended.value,Inquiry by three senior railway officers,A committee of three senior railway officers held an inquiry,"Facts value and main field must agree; both say the same thing as the quote, so the facts value now uses the main file's wording."
+161-001,record,,partial,"offline check only, source not reopened: made the facts values for money and how_it_ended read the same as the main file (same amount and meaning, wording only); no report from the time found."

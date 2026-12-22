@@ -1,0 +1,7 @@
+id,field,old value,new value,reason
+95-001,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+95-002,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+95-003,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+95-004,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+95-005,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+95-006,record,,partial,"offline check only, source not reopened: fact rows with no quote: event_date, place, country, railroad, money; no report from the time found"

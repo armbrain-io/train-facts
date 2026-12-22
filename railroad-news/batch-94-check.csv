@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+94-001,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts; no report from the time found"
+94-002,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+94-003,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+94-004,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"

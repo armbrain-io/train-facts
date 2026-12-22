@@ -1,0 +1,6 @@
+id,field,old value,new value,reason
+158-001,record,,partial,"offline check only, source not reopened: only report is a New Zealand reprint 49 days later, so no report within 30 days; weekday arithmetic agrees (20 Aug 1895 a Tuesday)."
+158-002,record,,partial,"offline check only, source not reopened: only report is a New Zealand reprint 48 days later, so no report within 30 days; Tuesday night to Wednesday morning agrees with 21 Aug 1895."
+158-003,record,,partial,"offline check only, source not reopened: "
+158-004,record,,partial,"offline check only, source not reopened: date arithmetic agrees (Thursday before Saturday 4 Nov 1905 = 2 Nov)."
+158-005,record,,partial,"offline check only, source not reopened: event_date is the court date (""today""), not the day of the drive."

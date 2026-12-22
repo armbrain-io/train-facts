@@ -1,0 +1,7 @@
+id,field,old value,new value,reason
+171-001,record,,partial,"offline check only, source not reopened: one quote is reused for every fact row, so it does not show the names, place or date"
+171-002,record,,partial,"offline check only, source not reopened: no internal problem found"
+171-003,record,,partial,"offline check only, source not reopened: no internal problem found"
+171-004,record,,partial,"offline check only, source not reopened: the two reports disagree on Friday morning or the evening before, the summary says so"
+171-005,record,,partial,"offline check only, source not reopened: no internal problem found"
+171-006,record,,partial,"offline check only, source not reopened: no internal problem found"

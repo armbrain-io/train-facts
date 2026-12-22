@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+150-001,record,,partial,"offline check only, source not reopened: two killed rows (21 official; 64 counting 43 presumed dead); main keeps the official 21 and the summary gives both; no report from the time found"
+150-002,record,,partial,"offline check only, source not reopened: no report from the time found"
+150-003,record,,partial,"offline check only, source not reopened: no report from the time found"
+150-004,record,,partial,"offline check only, source not reopened: no report from the time found"

@@ -1,0 +1,13 @@
+id,field,old value,new value,reason
+68-001,main.event_date,1887-08-09,1887-08,"date_precision is month and the quote only says trains ""are now running""; 9 August is the print date"
+68-001,facts.event_date.value,1887-08-09,1887-08,"date_precision is month and the quote only says trains ""are now running""; 9 August is the print date"
+68-003,main.event_date,1892-12-22,1892-12,"date_precision is month; 22 December is the print date, the day of the patent is not in the quote"
+68-003,facts.event_date.value,1892-12-22,1892-12,"date_precision is month; 22 December is the print date, the day of the patent is not in the quote"
+68-001,record,,partial,"offline check only, source not reopened: event_date was a full day with precision ""month"" and the quote only says trains ""are now running"", so the date is cut to the month. (fix applied from the file's own text)"
+68-002,record,,partial,"offline check only, source not reopened: quotes agree; date is the day the notice was printed."
+68-003,record,,partial,"offline check only, source not reopened: event_date was the print day with precision ""month"", so the date is cut to the month; place, railroad and names have no quote. (fix applied from the file's own text)"
+68-004,record,,partial,"offline check only, source not reopened: killed 4 is the settled count, first reports of 5 and 3 are kept in their own fact rows; names have no quote."
+68-005,record,,partial,"offline check only, source not reopened: no report from the time found; only a local history website; ""only four years old"" is not in a stored quote."
+68-006,record,,partial,"offline check only, source not reopened: no report from the time found; only a local history website; quotes agree ($15.50, $40,000, 14 May 1906, 8 Aug 1907)."
+68-007,record,,partial,"offline check only, source not reopened: killed 6 final against 5 in the first report, both in fact rows; event day and names have no quote."
+68-008,record,,partial,"offline check only, source not reopened: no report from the time found; only a local history website."

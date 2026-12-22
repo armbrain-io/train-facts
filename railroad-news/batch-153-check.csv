@@ -1,0 +1,22 @@
+id,field,old value,new value,reason
+153-017,main.killed,5,5 (first count; a later count gave 4),casualty first vs final: the record's own killed_later_count row gives 2 in Wales and 2 at Liverpool
+153-017,facts.killed.value,5,5 (first count; a later count gave 4),casualty first vs final: the record's own killed_later_count row gives 2 in Wales and 2 at Liverpool
+153-001,record,,partial,"offline check only, source not reopened: dates and counts agree with the quotes; the notes cite Wikipedia for the later explosion toll."
+153-002,record,,partial,"offline check only, source not reopened: ""Friday week"" from the 26 August issue gives 18 August, agrees."
+153-003,record,,partial,"offline check only, source not reopened: quotes agree (7,000 men, ten-hour day)."
+153-004,record,,partial,"offline check only, source not reopened: Monday before the 10 January 1891 issue is 5 January, agrees."
+153-005,record,,partial,"offline check only, source not reopened: Thursday before the 31 January issue is 29 January, agrees; the railroad quote names the Caledonian, not the North British."
+153-006,record,,partial,"offline check only, source not reopened: quotes agree; month only."
+153-007,record,,partial,"offline check only, source not reopened: the Daily Telegraph text is taken from a union history page, not the paper itself; 26 March 1867 was a Tuesday, agrees."
+153-008,record,,partial,"offline check only, source not reopened: money quote contains £5,536 but not £15,974."
+153-009,record,,partial,"offline check only, source not reopened: ""Sunday last"" from the 14 December issue gives 8 December, agrees."
+153-010,record,,partial,"offline check only, source not reopened: ""Friday week"" from the 23 September issue gives 15 September, agrees."
+153-011,record,,partial,"offline check only, source not reopened: Wednesday before the 7 October issue is 4 October, agrees; ""nine in ten of the rest"" is not in a stored quote."
+153-012,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only."
+153-013,record,,partial,"offline check only, source not reopened: no report from the time found; only source is a scholarly note citing The Times of 27 December 1850; first_reported names The Times but there is no report row."
+153-014,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only; the quote spells the place ""Goatbridge""."
+153-015,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only; the ""8 July"" date in the summary is not in a stored quote."
+153-016,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only."
+153-017,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only; killed changed to show 5 is the first count (the file's own later count is 2 in Wales and 2 at Liverpool). (fix applied from the file's own text)"
+153-018,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only; 906 of 1,008 is nine in ten, agrees."
+153-019,record,,partial,"offline check only, source not reopened: no report from the time found; Hansard only."

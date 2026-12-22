@@ -1,0 +1,2 @@
+id,field,old value,new value,reason
+148-001,record,,partial,"offline check only, source not reopened: first_reported gives a date but no paper name (the report row is The Argus)"

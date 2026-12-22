@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+126-001,record,,partial,"offline check only, source not reopened: no report from the time found; two sources give different dates (25 June telegram, 25 July station opening), the summary says so"
+126-002,record,,partial,"offline check only, source not reopened: no report from the time found"

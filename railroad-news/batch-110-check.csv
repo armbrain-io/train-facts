@@ -1,0 +1,7 @@
+id,field,old value,new value,reason
+110-001,record,,partial,"offline check only, source not reopened: PROBABLE DUPLICATE of 86-002 (same event, 1863-09-14 opening at Llay-Llay/Llai-Llai, different batch and source); not an exact copy so not deleted, one of the two should be merged. No report from the time listed; facts have no quotes. 5 of 5 fact rows have no quote."
+110-002,record,,partial,"offline check only, source not reopened: no report from the time found; the quote is only the Latin motto and does not contain the year 1852. 3 of 4 fact rows have no quote."
+110-003,record,,partial,"offline check only, source not reopened: no report from the time found. 5 of 6 fact rows have no quote."
+110-004,record,,partial,"offline check only, source not reopened: no report from the time found. 3 of 4 fact rows have no quote."
+110-005,record,,partial,"offline check only, source not reopened: no report from the time found. 3 of 4 fact rows have no quote."
+110-006,record,,partial,"offline check only, source not reopened: no report from the time found; money quote shows only the 5 million, the 7,000,000 authorised is not in the quote. 5 of 6 fact rows have no quote."

@@ -1,0 +1,18 @@
+id,field,old value,new value,reason
+173-010,main.first_reported,"1895-10-19, The Spectator","1895-08-17, The Advertiser","the record's own reports file lists The Advertiser (Adelaide) of 17 Aug 1895, two months before The Spectator"
+173-010,facts.first_reported.value,"1895-10-19, The Spectator","1895-08-17, The Advertiser",match first_reported to the earliest listed report (report row 173-R010-2)
+173-010,facts.first_reported.source_link,https://archive.spectator.co.uk/article/19th-october-1895/17/the-death-of-bob-the-south-australian-railway-dog,https://trove.nla.gov.au/newspaper/article/34519790,match first_reported to the earliest listed report (report row 173-R010-2)
+173-010,facts.first_reported.exact_quote,"THE DEATH OF BOB,' THE SOUTH AUSTRALIAN RAILWAY DOG.","BOB, THE RAILWAY DOG.",match first_reported to the earliest listed report (report row 173-R010-2)
+173-010,facts.first_reported.source_type,magazine letter,newspaper,match first_reported to the earliest listed report (report row 173-R010-2)
+173-001,record,,partial,"offline check only, source not reopened: paper printed 15 Feb says 'yesterday', which would be 14 Feb unless the item carried a 14 Feb dateline; event_date 13 Feb not confirmed by the quote"
+173-002,record,,partial,"offline check only, source not reopened: paper printed 4 Feb says 'yesterday afternoon', which fits 2 Feb only if the wire was datelined 3 Feb; dateline not quoted"
+173-003,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+173-004,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+173-005,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+173-006,record,,partial,"offline check only, source not reopened: the day is not in the quote"
+173-007,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+173-008,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+173-009,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+173-010,record,,partial,"offline check only, source not reopened: first_reported named The Spectator (19 Oct) though the record's own reports list The Advertiser of 17 Aug 1895; corrected to the earlier listed report"
+173-011,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+173-012,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"

@@ -1,0 +1,38 @@
+id,field,old value,new value,reason
+102-003,reports.102-R003.headline_as_printed,Badenufalb [machine text,"Badenufalb [machine text, probably Bahnunfall]",broken CSV row: unquoted comma in the headline shifted every column one to the right
+102-003,reports.102-R003.page_link, probably Bahnunfall],https://nebnewspapers.unl.edu/lccn/2019270502/1905-08-11/ed-1/seq-2/ocr/,broken CSV row: move the value back to its own column
+102-003,reports.102-R003.exact_quote,https://nebnewspapers.unl.edu/lccn/2019270502/1905-08-11/ed-1/seq-2/ocr/,"Eine Nangierlotomotive der Atchis son, Topeta sc Santa FesBahn stieß mit einem Vielizng zusammen und etwa ein Dutzend Personen, meistens Viel)ziichter, erlitt Verletzungen",broken CSV row: move the value back to its own column
+102-003,reports.102-R003.english_translation,"Eine Nangierlotomotive der Atchis son, Topeta sc Santa FesBahn stieß mit einem Vielizng zusammen und etwa ein Dutzend Personen, meistens Viel)ziichter, erlitt Verletzungen","A switch engine of the Atchison, Topeka and Santa Fe railway collided with a stock train, and about a dozen people, mostly cattle raisers, were hurt",broken CSV row: move the value back to its own column
+102-003,reports.102-R003.view_of_the_paper,"A switch engine of the Atchison, Topeka and Santa Fe railway collided with a stock train, and about a dozen people, mostly cattle raisers, were hurt",neutral,broken CSV row: move the value back to its own column
+102-003,reports.102-R003.text_status,neutral,public domain,broken CSV row: move the value back to its own column
+102-001,record,,partial,"offline check only, source not reopened: 'yesterday' in the quote depends on the wire dateline, which is not quoted, so the day (7 Aug) could not be confirmed from the file"
+102-002,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-003,record,,partial,"offline check only, source not reopened: event_date is the date of the wire; the report row for this record was broken in the CSV (unquoted comma in the headline shifted every column), repaired"
+102-004,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-005,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-006,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-007,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-008,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-009,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-010,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-011,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-012,record,,partial,"offline check only, source not reopened: killed 2 is the driver and the fireman named in the quote"
+102-013,record,,partial,"offline check only, source not reopened: advance notice: printed 6 Aug for a trip on 8 Aug, so print date before event date is expected"
+102-014,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-015,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-016,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-017,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-018,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-019,record,,partial,"offline check only, source not reopened: summary details (two women hurt, child unharmed) have no fact row"
+102-020,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-021,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-022,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-023,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-024,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-025,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-026,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-027,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-028,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-029,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-030,record,,partial,"offline check only, source not reopened: fields, quotes, summary and dates agree with each other"
+102-031,record,,partial,"offline check only, source not reopened: 'tourists they had been losing' in the summary is not in the quotes"

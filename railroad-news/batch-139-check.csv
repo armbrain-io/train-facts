@@ -1,0 +1,6 @@
+id,field,old value,new value,reason
+139-001,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); no report from the time found; main fields match the fact rows; quotes contain the counts in words (thirty-six, twenty-six); first report in the file is 56 days after the event; the 129 men in the notes has no fact row."
+139-002,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); main fields match the fact rows; year only; quote spells the place 'Polgahivelles'."
+139-003,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); no report from the time found; main fields match the fact rows; place is only 'Ceylon' (quote does not say which section opened); report printed 54 days later."
+139-004,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); main fields match the fact rows; quote for killed ('deaths are : recorded') does not contain the number eleven; text_status is 'unclear' for a 1913 paper."
+139-005,record,,partial,"offline check only, source not reopened: single source (paperspast.natlib.govt.nz); main fields match the fact rows; event date is the cable date (Rugby, 11 Sept); text_status unclear (1936)."

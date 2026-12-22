@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+177-001,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
+177-002,record,,partial,"offline check only, source not reopened: same event as record 53-004 in another batch, not an exact copy so kept."
+177-003,record,,partial,"offline check only, source not reopened: first_reported and the report print_date are blank; no report from the time found."
+177-004,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."

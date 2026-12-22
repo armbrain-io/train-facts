@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+178-001,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
+178-002,record,,partial,"offline check only, source not reopened: no report from the time found."
