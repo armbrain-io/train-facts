@@ -247,3 +247,5 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 38-034,railroad,Great Southern and Western Railway,,1916,https://en.wikipedia.org/wiki/List_of_Irish_railway_accidents,wikipedia,,
 38-034,injured,10,people,1916,https://en.wikipedia.org/wiki/List_of_Irish_railway_accidents,wikipedia,,
 38-033,date as printed in The Echo,"Sunday, September 7, 1878",,1878,https://www.echolive.ie/nostalgia/arid-41314744.html,news outlet,"Sunday, September 7, 1878",
+38-024,event_date,1911-09-15,,1911,https://archive.spectator.co.uk/article/23rd-september-1911/2/serious-railway-trouble-has-broken-out-in-ireland-,newspaper (weekly),On Friday week two men in the goods department of the Great Southern and Western Railway at Kingsbridge struck work,
+38-024,how_it_ended,Ended 4 October 1911; the men accepted the company terms (other date than late September; see 153-011),,1911,https://archive.spectator.co.uk/article/7th-october-1911/18/the-irish-railway-strike-which-lasted-1s-days-and-,newspaper (weekly),ended on Wednesday in a complete victory for the companies.,

@@ -5,3 +5,4 @@ id,field,old value,new value,reason
 55-004,record,,ok,"all cited pages reopened with WebFetch; date, place, names and figures match"
 55-005,record,,ok,"all cited pages reopened with WebFetch; date, place, names and figures match"
 55-006,record,,ok,"all cited pages reopened with WebFetch; date, place, names and figures match"
+55-006,merge,,167-002,"167-002 is the same event and was merged in (offline, moved rows not reopened)."

@@ -17,3 +17,6 @@ id,field,old value,new value,reason
 107-016,record,,partial,"offline check only, source not reopened: no report from the time found; fact rows with no quote: event_date, place, country, railroad; no quote, no report row and no first_reported"
 107-017,record,,partial,"offline check only, source not reopened: no report from the time found; fact rows with no quote: place, country, railroad, how_it_ended; source is a modern page; ""first railway line in Galicia"" is in the quote; the 1943 closing has no quote"
 107-018,record,,partial,"offline check only, source not reopened: no report from the time found; fact rows with no quote: event_date, place, country, railroad, people_named, first_reported, how_it_ended; no quote and no report row at all"
+107-030,main.people_named,Demetrio Ribes (architect); Luis Sanjosé (station master),Demetrio Ribes (architect); Enrique Grasset (engineer); Luis Sanjosé (station master),from the merged record; source not reopened
+107-030,writing-notes.what_came_out_later,A national general strike followed within days.,A national general strike followed within days. The station became a landmark; it kept working through its centenary in 2017.,from the merged record; source not reopened
+107-030,merge,,49-001,"49-001 is the same event and was merged in (offline, moved rows not reopened)."

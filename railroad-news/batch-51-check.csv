@@ -53,3 +53,6 @@ id,field,old value,new value,reason
 51-034,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
 51-035,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
 51-036,record,,ok,"cited pages reopened with WebFetch; date, place, names and figures match"
+51-019,main.place,Railjet in Austria (route not given in the source),"Railjet from Bregenz to Vienna, Austria",from the merged record; source not reopened (Der Standard)
+51-019,main.how_it_ended,,Two suspects identified on video and reported,from the merged record; source not reopened (Der Standard)
+51-019,merge,,177-003,"177-003 is the same event and was merged in (offline, moved rows not reopened). Reports: 177-R003-1 is now 51-R018."

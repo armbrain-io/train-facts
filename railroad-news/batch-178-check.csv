@@ -1,3 +1,4 @@
 id,field,old value,new value,reason
 178-001,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
 178-002,record,,partial,"offline check only, source not reopened: no report from the time found."
+178-001,record,"The driver of an evening Alvia express stopped at the small station of Osorno and got off, because he had reached the legal limit on his driving hours. Unions said he had warned the railway beforehand and that no relief driver had been arranged.",removed,"Same event as 49-044, merged into it (offline). Kept 49-044: equal sourcing (one dated report each), lower batch number. Its extra facts and reports moved there; rows that only repeat the kept record were not moved."

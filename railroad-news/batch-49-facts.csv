@@ -1,9 +1,4 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
-49-001,event_date,1917-08-08,,1917,https://www.valenciabonita.es/2017/02/27/la-estacion-del-norte-de-valencia-cumple-100-anos/,website,La Estación del Norte tuvo su inauguración el 8 de agosto de 1917.,The North Station had its inauguration on 8 August 1917.
-49-001,place,"Valencia, Estación del Norte",,1917,https://www.valenciabonita.es/2017/02/27/la-estacion-del-norte-de-valencia-cumple-100-anos/,website,,
-49-001,country,Spain,,1917,https://www.valenciabonita.es/2017/02/27/la-estacion-del-norte-de-valencia-cumple-100-anos/,website,,
-49-001,railroad,Compañía de los Caminos de Hierro del Norte de España,,1917,https://www.valenciabonita.es/2017/02/27/la-estacion-del-norte-de-valencia-cumple-100-anos/,website,,
-49-001,people_named,Demetrio Ribes (architect); Enrique Grasset (engineer),,1917,https://www.valenciabonita.es/2017/02/27/la-estacion-del-norte-de-valencia-cumple-100-anos/,website,,
 49-002,event_date,1917-08-10,,1917,https://repositorioinstitucional.ceu.es/bitstream/10637/12210/70/El%20Debate%2019170810.pdf,newspaper,La huelga anunciada es impopular entre los ferroviarios: carece de base; los obreros lo saben.,The announced strike is unpopular among the railwaymen: it lacks a basis; the workers know it.
 49-002,place,Madrid and the Norte network,,1917,https://repositorioinstitucional.ceu.es/bitstream/10637/12210/70/El%20Debate%2019170810.pdf,newspaper,,
 49-002,country,Spain,,1917,https://repositorioinstitucional.ceu.es/bitstream/10637/12210/70/El%20Debate%2019170810.pdf,newspaper,,
@@ -312,3 +307,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 49-052,railroad,"Renfe AVE, Madrid to Figueres",,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,,
 49-052,killed,0,people,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,,
 49-052,injured,0,people,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,La operadora no ha registrado heridos y la circulación sigue interrumpida.,The operator has recorded no injured and traffic is still stopped.
+49-044,event_date,2016-09-13,,2016,https://www.eldiario.es/economia/contamos_1_3834681.html,established news outlet,Son los enfoques más repetidos para hablar del suceso que tuvo lugar en la noche del 13 de septiembre.,These are the most repeated angles on the event that took place on the night of 13 September.
+49-044,place,"Osorno, Palencia",,2016,https://www.eldiario.es/economia/contamos_1_3834681.html,established news outlet,"un conductor de un tren Alvia se detuvo y abandonó el tren a mitad de camino (Osorno, Palencia)","a driver of an Alvia train stopped and left the train halfway (Osorno, Palencia)"
+49-044,how_it_ended,Renfe opened an internal inquiry,,2016,https://www.eldiario.es/economia/contamos_1_3834681.html,established news outlet,Renfe ha abierto una investigación interna para aclarar las circunstancias del suceso.,Renfe has opened an internal inquiry to clarify the circumstances of the event.
+49-044,unions' account,He had warned the railway beforehand and no relief driver had been arranged (from the summary of 178-001; no quote on file),,2016,https://www.eldiario.es/economia/contamos_1_3834681.html,established news outlet,,

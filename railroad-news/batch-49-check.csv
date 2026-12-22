@@ -1,1 +1,5 @@
 id,field,old value,new value,reason
+49-001,record,"Valencia's new North station, dressed in ceramic oranges and orange blossom, opened after railway strikes and unrest had delayed it. The opening fell only two days before a new Norte strike was due to begin.",removed,"Same event as 107-030, merged into it (offline). Kept 107-030: three newspaper reports of 7 and 8 August 1917 against one modern website with no report. Its extra facts and reports moved there; rows that only repeat the kept record were not moved."
+49-044,main.how_it_ended,,Renfe opened an internal inquiry,from the merged record; source not reopened (elDiario.es)
+49-044,writing-notes.period_words,jornada (working day),jornada (working day); Alvia; maquinista,from the merged record; source not reopened
+49-044,merge,,178-001,"178-001 is the same event and was merged in (offline, moved rows not reopened). Reports: 178-R001-1 is now 49-R018."
