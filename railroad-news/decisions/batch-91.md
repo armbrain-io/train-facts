@@ -17,3 +17,6 @@ Page fetches hit the shared hourly limit at about 06:01 UTC and stay blocked unt
 - https://nutrisco-patrimoine.lehavre.fr/ark:/12148/bpt6k3270158j Havre-Éclair illustré issues
 - https://fr.wikisource.org/wiki/Nouvelles_en_trois_lignes news in brief; may hold rail items for any French batch
 - Opened, outside this batch's area: Le Petit Havre, 6 November 1913, on the Melun collision of 4 November 1913 (https://nutrisco-patrimoine.lehavre.fr/ark:/12148/bd6t52638626f?rk=42918). Use for batch 41.
+
+## Source recheck, 2026-12-22
+2 of 2 records rechecked against reopened sources; details in batch-91-check.csv.

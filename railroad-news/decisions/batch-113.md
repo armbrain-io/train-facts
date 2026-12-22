@@ -16,3 +16,6 @@
 - https://scalar.chass.ncsu.edu/bodies-and-structures-2/media/train-plunges-into-sea : overseas story 海外奇談, may belong in another batch.
 - https://www.thepaper.cn/newsDetail_forward_3354922 and https://paper.people.com.cn/rmzk/html/2017-10/13/content_1810612.htm : search results for the Beijing-Zhangjiakou opening, 1909.
 - Trove, Chinese-language Sydney papers: articles 226734764, 227975444, 227914233, 227913338 (need a person's browser).
+
+## Check, 2026-12-22 14:23Z
+All 3 records rechecked against reopened pages. Page numbers differ between sites (NCSU: v. 22 p. 56 and v. 2 p. 96; MIT: vol. 2 p. 46). Confidence stays low (scans not viewed).

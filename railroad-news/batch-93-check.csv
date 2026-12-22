@@ -1,3 +1,16 @@
 id,field,old value,new value,reason
 93-001,record,,partial,"offline check only, source not reopened: quotes contain the special train at five minutes to noon at Layrac and the five brigades; no quote contains the date 29 June 1875 (a Tuesday, two days before the paper of Thursday 1 July) or the names de Champagnac and Massol; the how_it_ended quote does not mention Agen or the prefect; no problems to fix"
 93-002,record,,partial,"offline check only, source not reopened: quotes contain P.-L.-M., the blocked track, the 18 mm gradient and the traction-department blame; no quote contains the place, the four names or the day of the wreck (kept at month, paper dated 1891-10-29); summary speaks of dead but killed and injured are blank; report 93-R002 has no headline_as_printed"
+93-001,facts.event_date.exact_quote,,"après avoir quitté Tarbes mardi matin,",quote for this field read on the reopened page
+93-001,facts.people_named.exact_quote,"Dans la cour de la gare, étaient rangées cinq brigades de gendarmerie",cinq brigades de gendarmerie sous le commandement de M. le chef d'escadron Massol.,quote for this field read on the reopened page
+93-001,how_it_ended,"The Marshal went on to Agen, where the prefect greeted him on behalf of the department.","The prefect, de Champagnac, thanked the Marshal at Layrac; at Agen the mayor and town council received him.",the paper has the prefect greeting him at Layrac and the mayor at Agen
+93-001,facts.how_it_ended.exact_quote,"A sa descente de wagon, le maréchal a été salué",M. le maire entouré de son conseil municipal a reçu M. le Maréchal,quote for this field read on the reopened page
+93-001,record,,checked,"paper of Thursday 1 July 1875 reopened (machine text): special train, 11:55, Layrac, five brigades, Massol, de Champagnac match; Tuesday = 29 June 1875; who greeted him where corrected; scan not viewed"
+93-002,reports.93-R002.headline_as_printed,,Le déraillement de Moirans,headline read on the reopened page
+93-002,facts.place.exact_quote,,La pente est très accusée entre Voiron et Moirans,quote for this field read on the reopened page
+93-002,facts.people_named.exact_quote,,"Mme Détroyat et de M. Prévost, les deux victimes de la catastrophe de Moirans.",quote for this field read on the reopened page
+93-002,killed,,2 (victims named in this report; no official total seen),the paper names 'the two victims of the Moirans disaster'
+93-002,facts.killed,,2 (victims named in this report; no official total seen),added from an opened page
+93-002,people_named,Mme Détroyat; Prévost; Allègre; Yves Guyot (minister),"Mme Détroyat; Prévost; Allègre, of Domène (injured); Yves Guyot (minister)",Allègre is described as injured: two broken ribs and internal injuries
+93-002,facts.carriages crushed,,two carriages and the van,added from an opened page
+93-002,record,,checked,"paper of Thursday 29 October 1891 reopened (machine text): place, victims, Allègre injured, Guyot, gradient, cause, blocked track, prosecution match; exact day of the wreck not stated (dispatches of 27 and 28 October); scan not viewed"

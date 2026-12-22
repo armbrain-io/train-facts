@@ -9,3 +9,6 @@ Batch notes
 - WebFetch hourly limit ran out about 06:02 UTC; the shared browser window was in use by another helper and was left alone.
 - Thin batch. No opened source for Corsica, the Alps, Transcorrezien or the narrow-gauge lines apart from the Lot tramway plan.
 - Leads: further Journal du Lot PDFs (archives.lot.fr, 1904-1914); the 14 September 1913 issue also recalls the Brive-Cahors opening "about twenty years" earlier.
+
+## Source recheck, 2026-12-22
+4 of 4 records rechecked against reopened sources; details in batch-94-check.csv.

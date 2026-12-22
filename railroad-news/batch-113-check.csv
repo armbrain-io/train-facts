@@ -2,3 +2,8 @@ id,field,old value,new value,reason
 113-001,record,,partial,"offline check only, source not reopened: lunar date converted by the researcher (16th of 2nd month = 25 March 1891, arithmetic agrees); source text and its English translation disagree on whether people were hurt, as the summary says"
 113-002,record,,partial,"offline check only, source not reopened: no internal problem found"
 113-003,record,,partial,"offline check only, source not reopened: no internal problem found"
+113-003,facts:railroad:exact_quote,興辦鐵路,a trial would first start in the section between Dagu and Tianjin,the old quote was only the title; this is from the page's English translation
+113-003,facts:people_named:exact_quote,興辦鐵路,,the quote was only the title and does not name him; the page text does (June 23 decree to Li Hongzhang)
+113-001,record,,checked,"both source pages reopened: 16th of 2nd month, print date 04/24/1891, sparks, cotton, no water, translation says people unharmed; page also says circa 1886(?) as already logged"
+113-002,record,,checked,"source page reopened: Tianjin, latecomer crushed as train left, 10/16/1892, public domain"
+113-003,record,,checked,"both source pages reopened: 08/26/1884, trial Dagu to Tianjin, June 23 decree to Li Hongzhang for Tianjin to Tongzhou, licenses as stated"

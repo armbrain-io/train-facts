@@ -36,3 +36,26 @@ id,field,old value,new value,reason
 158-020,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the page text; no block logged at the time of reading. The page refuses the fetch tool now, so it was not reopened"
 158-021,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the page text; no block logged at the time of reading. The page refuses the fetch tool now, so it was not reopened"
 158-022,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the page text; no block logged at the time of reading. The page refuses the fetch tool now, so it was not reopened"
+158-006,writing-notes.what_was_known_that_day,A dinner-table bet made the night before.,"A dinner-table bet, made at the Carlton Hotel in Cannes.",The page puts the bet at a dinner at the Carlton Hotel but the text read does not say it was the night before
+158-006,record,,"checked, fixed","source page reopened 2026-12-22 (Wikipedia): dates, 17:45, 15:20, £100, four minutes, rain, fog, burst tyre, Dale Bourn agree"
+158-007,record,,checked,"source page reopened 2026-12-22 (Wikipedia): early March, three hours, Lyon petrol after midnight, level crossing agree; Wikipedia only, confidence low"
+158-008,record,,checked,"source page reopened 2026-12-22 (Wikipedia): route, 38 mph, 20 minutes, Daily Express agree; Wikipedia only, confidence low"
+158-010,record,,checked,"source page reopened 2026-12-22 (Wikipedia): 6 August, Euston crowds, bookmakers, cabs, New York Herald agree; confidence low"
+158-011,record,,checked,"source page reopened 2026-12-22 (Wikipedia): 17:45, 17:38 and the 14 August meeting agree; confidence low"
+158-012,record,,checked,"source page reopened 2026-12-22 (Wikipedia): 17:27, 52.8 mph and end of racing agree; confidence low"
+158-001,record,,partial,"not rechecked: source site refuses the page reader; same night as 34-022, not merged"
+158-002,record,,partial,not rechecked: source site refuses the page reader; the next night after 34-022
+158-003,record,,partial,not rechecked: source site refuses the page reader
+158-004,record,,partial,not rechecked: source site refuses the page reader
+158-005,record,,partial,not rechecked: source site refuses the page reader
+158-009,record,,partial,"not rechecked: source site refuses the page reader; same event as 35-034, not merged"
+158-013,record,,partial,not rechecked: source site refuses the page reader
+158-014,record,,partial,not rechecked: source site refuses the page reader
+158-015,record,,partial,not rechecked: source site refuses the page reader
+158-016,record,,partial,not rechecked: source site refuses the page reader
+158-017,record,,partial,not rechecked: source site refuses the page reader
+158-018,record,,partial,not rechecked: source site refuses the page reader
+158-019,record,,partial,not rechecked: source site refuses the page reader
+158-020,record,,partial,not rechecked: source site refuses the page reader
+158-021,record,,partial,not rechecked: source site refuses the page reader
+158-022,record,,partial,not rechecked: source site refuses the page reader

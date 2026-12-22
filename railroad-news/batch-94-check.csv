@@ -3,3 +3,31 @@ id,field,old value,new value,reason
 94-002,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
 94-003,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
 94-004,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
+94-001,facts.event_date.exact_quote,"Marcel Perez, 27 ans, ouvrier mineur, trouve les tarifs de chemin de fer trop élevés.",le 25 juin dernier,quote for this field read on the reopened page
+94-001,facts.money.exact_quote,"Marcel Perez, 27 ans, ouvrier mineur, trouve les tarifs de chemin de fer trop élevés.",25 francs d'amende par défaut,quote for this field read on the reopened page
+94-001,facts.how_it_ended.exact_quote,"Marcel Perez, 27 ans, ouvrier mineur, trouve les tarifs de chemin de fer trop élevés.",Audience du 12 août 1911.,quote for this field read on the reopened page
+94-001,facts.place.exact_quote,"Marcel Perez, 27 ans, ouvrier mineur, trouve les tarifs de chemin de fer trop élevés.",,quote reused from another field; it does not name the place
+94-001,facts.country.exact_quote,"Marcel Perez, 27 ans, ouvrier mineur, trouve les tarifs de chemin de fer trop élevés.",,quote reused from another field
+94-001,facts.first_reported.exact_quote,"Marcel Perez, 27 ans, ouvrier mineur, trouve les tarifs de chemin de fer trop élevés.",,quote reused from another field
+94-001,record,,checked,"paper reopened as machine text, scan not viewed; ride on 25 June from Brive to Cahors, 25 francs by default, hearing of 12 August 1911 all match"
+94-002,facts.event_date.exact_quote,La question des tramways dans le Lot est à la veille d'être solutionnée.,jusqu'au 6 septembre inclus.,quote for this field read on the reopened page
+94-002,facts.place.exact_quote,La question des tramways dans le Lot est à la veille d'être solutionnée.,,quote reused from another field; it does not show this value
+94-002,facts.country.exact_quote,La question des tramways dans le Lot est à la veille d'être solutionnée.,,quote reused from another field; it does not show this value
+94-002,facts.railroad.exact_quote,La question des tramways dans le Lot est à la veille d'être solutionnée.,,quote reused from another field; it does not show this value
+94-002,facts.people_named.exact_quote,La question des tramways dans le Lot est à la veille d'être solutionnée.,,quote reused from another field; it does not show this value
+94-002,facts.first_reported.exact_quote,La question des tramways dans le Lot est à la veille d'être solutionnée.,,quote reused from another field; it does not show this value
+94-002,record,,checked,"paper reopened as machine text, scan not viewed; route, two town halls (Labastide-Murat, Livernon), registers to 6 September, commission on 11 September and its seven members match"
+94-003,facts.people_named.exact_quote,qui ne s'est pas conformé à l'arrêté préfectoral concernant la police des gares,"Un voiturier de Rocamadour, Louis Pradel, qui ne s'est pas conformé à l'arrêté préfectoral concernant la police des gares,",quote for this field read on the reopened page
+94-003,facts.money.exact_quote,qui ne s'est pas conformé à l'arrêté préfectoral concernant la police des gares,est condamné à 16 francs d'amende avec sursis.,quote for this field read on the reopened page
+94-003,facts.event_date.exact_quote,qui ne s'est pas conformé à l'arrêté préfectoral concernant la police des gares,,quote reused from another field; it does not show this value
+94-003,facts.place.exact_quote,qui ne s'est pas conformé à l'arrêté préfectoral concernant la police des gares,,quote reused from another field; it does not show this value
+94-003,facts.country.exact_quote,qui ne s'est pas conformé à l'arrêté préfectoral concernant la police des gares,,quote reused from another field; it does not show this value
+94-003,facts.first_reported.exact_quote,qui ne s'est pas conformé à l'arrêté préfectoral concernant la police des gares,,quote reused from another field; it does not show this value
+94-003,record,,checked,"paper reopened as machine text, scan not viewed; name, trade, offence, 16 francs suspended, Gourdon court and paper of Friday 21 June 1912 match; hearing day not given"
+94-004,facts.event_date.exact_quote,le chauffeur frappa le mécanicien qui coincé contre la chaudière buta de la tète contre les robinets.,"Mercredi après midi,",quote for this field read on the reopened page
+94-004,facts.place.exact_quote,le chauffeur frappa le mécanicien qui coincé contre la chaudière buta de la tète contre les robinets.,gare de Pûyoô (prés Bayonne).,quote for this field read on the reopened page
+94-004,facts.people_named.exact_quote,le chauffeur frappa le mécanicien qui coincé contre la chaudière buta de la tète contre les robinets.,M. le docteur Ribeton,quote for this field read on the reopened page
+94-004,facts.how_it_ended.exact_quote,le chauffeur frappa le mécanicien qui coincé contre la chaudière buta de la tète contre les robinets.,le mécanicien de réserve,quote for this field read on the reopened page
+94-004,facts.country.exact_quote,le chauffeur frappa le mécanicien qui coincé contre la chaudière buta de la tète contre les robinets.,,quote reused from another field; it does not show this value
+94-004,facts.first_reported.exact_quote,le chauffeur frappa le mécanicien qui coincé contre la chaudière buta de la tète contre les robinets.,,quote reused from another field; it does not show this value
+94-004,record,,checked,"paper reopened as machine text, scan not viewed; 5:30 express for Pau, Wednesday (10 September 1913, paper of Sunday 14), Puyoô, 300 metres, Lacoste, Dr Ribeton and reserve driver match; machine text spells the fireman Ilirigoyen"

@@ -17,3 +17,15 @@ id,field,old value,new value,reason
 157-008,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the page text, read before the site began refusing at 06:00 UTC, or on a site with no block logged. The page refuses the fetch tool now, so it was not reopened"
 157-009,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the page text, read before the site began refusing at 06:00 UTC, or on a site with no block logged. The page refuses the fetch tool now, so it was not reopened"
 157-010,record,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file describes the page text, read before the site began refusing at 06:00 UTC, or on a site with no block logged. The page refuses the fetch tool now, so it was not reopened"
+157-001,main.injured,1,,"The only quote, 'His niece was the only survivor', does not say she was hurt"
+157-001,facts.injured,1,removed,"The only quote, 'His niece was the only survivor', does not say she was hurt"
+157-003,record,,checked,"source page reopened 2026-12-22: date, engines 107 and 111, all four names and jobs, 120 mph claim, scrapping in 1942 and the reprint dates agree; one late source only, so confidence stays low"
+157-005,record,,checked,"source page reopened 2026-12-22 (NPS): date, 10 miles 56 feet, 8.5 miles, the boast, 1,000 men agree. Same event as 27-053 (this one tells the rivalry); not merged"
+157-006,record,,checked,"source page reopened 2026-12-22 (Wikipedia): the three disputed dates, 8 miles, belt slip and horse's win agree; confidence stays low"
+157-001,record,,partial,not rechecked: both source sites refuse the page reader (see earlier rows)
+157-002,record,,partial,not rechecked: source site refuses the page reader
+157-004,record,,partial,not rechecked: source site refuses the page reader
+157-007,record,,partial,not rechecked: source site refuses the page reader
+157-008,record,,partial,not rechecked: source site refuses the page reader
+157-009,record,,partial,not rechecked: source site refuses the page reader
+157-010,record,,partial,not rechecked: source site refuses the page reader

@@ -27,3 +27,6 @@ Page fetches hit the shared hourly limit at about 06:01 UTC and stay blocked unt
 - https://archives.lot.fr/_depot_adlot/_depot_images_local//JOURNALDULOT/JOURNALDULOT_1897_12_23.pdf
 - https://archives.lot.fr/_depot_adlot/_depot_images_local/JOURNALDULOT/JOURNALDULOT_1914_05_27.pdf
 - Opened, for a Spanish batch: Journal du Lot, 29 October 1891 (link in 93-002), carries a Madrid dispatch on a tunnel collapse between Vilches and Santa Elena.
+
+## Source recheck, 2026-12-22
+2 of 2 records rechecked against reopened sources; details in batch-93-check.csv.

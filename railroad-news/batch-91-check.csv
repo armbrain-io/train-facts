@@ -1,3 +1,14 @@
 id,field,old value,new value,reason
 91-001,record,,partial,"offline check only, source not reopened: single later local-history article quoting papers of the day, no report row; quotes contain '21 septembre', 'dimanche 21' (21 Sept 1862 was a Sunday, checked) and two engines; 'last Sunday' fits a paper of Wednesday 24 Sept; no quote contains the three names, the 200 and 300 banquet figures or 8 September 1863; confidence is already low"
 91-002,record,,partial,"offline check only, source not reopened: single later local-history article, no report from the time found; no quote contains 13 September, Hisselin, 330 metres or 2002; 13 Sept is eight days before 21 Sept, so main, facts and summary agree with each other; confidence is already low"
+91-001,facts.people_named.exact_quote,,"Monsieur Lefèbvre, préfet du Morbihan,",quote for this field read on the reopened page
+91-001,facts.how_it_ended.exact_quote,,"Un an plus tard, le 8 septembre 1863, on procèdera à l'inauguration du tronçon Lorient-Quimper",quote for this field read on the reopened page
+91-001,facts.municipal banquet.exact_quote,,se dressait un magnifique service de 200 couverts,quote for this field read on the reopened page
+91-001,facts.second banquet.exact_quote,,"vous avez réuni, au nombre de trois cents des ouvriers, des industriels des marchands.",quote for this field read on the reopened page
+91-001,record,,checked,"article reopened: date, bishop, prefect, mayor, altar and blessing, decorated station, both banquets, boat jousts and duck hunt, fireworks and the 1863-64 extensions all match; newspapers seen only as quoted in the article"
+91-002,facts.event_date.exact_quote,,La réception de l'ouvrage se fera le 13 septembre 1862,quote for this field read on the reopened page
+91-002,facts.people_named.exact_quote,,Les travaux sont exécutés sous la direction de l'ingénieur Hisselin,quote for this field read on the reopened page
+91-002,facts.how_it_ended.exact_quote,,"Fatigué après 140 années de service, le « meccano » sera démonté en 2002,",quote for this field read on the reopened page
+91-002,facts.total length including masonry arches.exact_quote,,soit 330 mètres au total avec les arches maçonnées de 10 mètres d'ouverture.,quote for this field read on the reopened page
+91-002,writing-notes.what_came_out_later,Men working in compressed air to sink the piers had been killed and hurt through the lack of decompression stops.,The iron viaduct served for 140 years and was dismantled in 2002.,the article's line on deaths without decompression stops follows its mention of the 1870 Brooklyn works; it does not clearly say men died at the Scorff
+91-002,record,,checked,"article reopened: 13 September 1862, repeated passes of locomotives and loaded trains, Hisselin, 330 m and 2002 match"

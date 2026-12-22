@@ -29,3 +29,5 @@
 - no report from the time found: 135-012
 - 135-012: quotes read through a fetch tool; the page draws on Gilbert's own book, which was not opened.
 - 135-004 (Victoria Falls Bridge opening, September 1905) dropped: batch 88 already has it as 88-005. Number and report id R001 not reused.
+
+- Source check 2026-12-22T14:24Z: all 7 source pages of the 11 records reopened with WebFetch. No newspaper report in this batch; 135-008 picture not seen, 135-009 to 135-012 rest on one local history site. 135-010: the same page also gives 23 May 1899 for completion of the line.
