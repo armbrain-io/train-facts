@@ -29,3 +29,11 @@ id,field,old value,new value,reason
 56-007,facts.people_named.exact_quote,,"Railway construction work began in 1870, but before its completion the British overseer Morel died of lung disease at the age of just 30.",Quote added from the opened page.
 56-007,notes.what_came_out_later,The railway opened the following year without him.,The railway opened in October 1872 without him.,Death year is not in the source.
 56-007,record,,fixed,"nippon.com opened: Morel died aged 30 before completion, Diack took over - confirmed. Year 1871 and place Yokohama are not on the page, so both blanked (record now has no date; needs a source for the death date). No report from the time found."
+56-001,record,,fixed,"mynavi trivia-375, nippon.com and oldphotosjapan all opened; date 14 Oct 1872, Emperor, 23.8 km, 'over four months' all match. Cut date quote completed, two empty quotes filled, one note softened. No report from the time found."
+56-002,facts.railroad.exact_quote,,"Initially, the line took passengers and freight to Shinagawa.",Quote added from the opened page.
+56-002,record,,ok,"oldphotosjapan opened in browser; June 12, 1872, Shinagawa, October extension to Shinbashi all match (one empty quote filled). No report from the time found."
+56-005,facts.people_named.exact_quote,,増澤政吉という商売人が、商用のため新橋駅から横浜駅まで汽車に乗ることになった。,Quote added from the opened page; name and trade confirmed.
+56-005,facts.people_named.english_translation,,A tradesman named Masuzawa Masakichi was to take the train from Shimbashi Station to Yokohama Station on business.,Translation of the added quote.
+56-005,facts.money.exact_quote,罰金10円を科せられてしまった,さすがにそれは許されることではなく、罰金10円を科せられてしまった。,Full sentence as on the opened page.
+56-005,notes.what_came_out_later,Toilets came to trains much later.,Toilets were fitted in trains from about the middle of the Meiji era.,Page says toilets came in mid-Meiji; 'much later' is vaguer than the source.
+56-005,record,,fixed,"bunshun page 2 opened in browser; 1873, name, merchant, window, 10 yen fine all match; quotes completed and one note tightened. No report from the time found."

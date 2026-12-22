@@ -9,7 +9,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-002,event_date,1872-06-12,,1872,https://www.oldphotosjapan.com/photos/166/yokohama-station,website,"Yokohama Station was a terminal station on Japan's very first railroad, opened on June 12, 1872 (Meiji 5).",
 56-002,place,Yokohama,,1872,https://www.oldphotosjapan.com/photos/166/yokohama-station,website,,
 56-002,country,Japan,,1872,https://www.oldphotosjapan.com/photos/166/yokohama-station,website,,
-56-002,railroad,Government railway (Shinagawa-Yokohama),,1872,https://www.oldphotosjapan.com/photos/166/yokohama-station,website,,
+56-002,railroad,Government railway (Shinagawa-Yokohama),,1872,https://www.oldphotosjapan.com/photos/166/yokohama-station,website,"Initially, the line took passengers and freight to Shinagawa.",
 56-002,how_it_ended,The line reached Shimbashi in central Tokyo that October.,,1872,https://www.oldphotosjapan.com/photos/166/yokohama-station,website,"In October it was extended to Shinbashi, connecting the port city to the very center of Tokyo.",
 56-003,event_date,1872-10-14,,1872,https://news.mynavi.jp/article/trivia-375/,news outlet,,
 56-003,place,"Shimbashi Station, Tokyo",,1872,https://news.mynavi.jp/article/trivia-375/,news outlet,,
@@ -26,8 +26,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-005,place,Between Shimbashi and Yokohama,,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,,
 56-005,country,Japan,,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,,
 56-005,railroad,Government railway (Shimbashi-Yokohama line),,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,,
-56-005,people_named,増澤政吉 (merchant),,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,,
-56-005,money,10 yen,yen,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,罰金10円を科せられてしまった,He was fined 10 yen.
+56-005,people_named,増澤政吉 (merchant),,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,増澤政吉という商売人が、商用のため新橋駅から横浜駅まで汽車に乗ることになった。,A tradesman named Masuzawa Masakichi was to take the train from Shimbashi Station to Yokohama Station on business.
+56-005,money,10 yen,yen,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,さすがにそれは許されることではなく、罰金10円を科せられてしまった。,He was fined 10 yen.
 56-005,how_it_ended,He was fined.,,1873,https://bunshun.jp/articles/-/76177?page=2,news outlet,,
 56-006,event_date,1898-02-25,,1898,https://news.mynavi.jp/article/trivia-400/,news outlet,1898(明治31)年2月24日、福島機関区から労働罷免が始まり、翌25日、ついに上野～青森間全列車が止まった。,"On 24 February 1898 the stoppage began at the Fukushima engine depot, and the next day, the 25th, all trains between Ueno and Aomori finally stopped."
 56-006,place,Ueno (Tokyo) to Aomori; begun at Fukushima,,1898,https://news.mynavi.jp/article/trivia-400/,news outlet,,

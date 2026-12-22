@@ -1,5 +1,5 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
-48-001,event_date,1848-10-28,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,,
+48-001,event_date,1848-10-28,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,El primer ferrocarril peninsular se inauguró el 28 de octubre de 1848 entre Barcelona y Mataró,The first railway on the Peninsula was opened on 28 October 1848 between Barcelona and Mataró
 48-001,place,Barcelona to Mataró,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,400 personas realizaron el viaje inaugural Barcelona -Mataró en 35 minutos.,400 people made the inaugural Barcelona-Mataró journey in 35 minutes.
 48-001,railroad,Barcelona-Mataró railway,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,,
 48-001,people_named,Tom Ros (engine driver),,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,"Tom Ros, el maquinista que inauguró el primer ferrocarril de España en la Península","Tom Ros, the driver who opened the first railway in Spain on the Peninsula"
@@ -12,7 +12,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 48-002,people_named,José de Salamanca (promoter); Queen Isabel II,,1851,https://museodelferrocarril.org/pdf/BoletinMuseos/Boletin-Informativo-32-Extra.pdf,museum,la reina Isabel II que también fue entusiasta viajera del primer ferrocarril,"Queen Isabel II, who was also an enthusiastic traveller on the first railway"
 48-002,country,Spain,,1851,https://museodelferrocarril.org/pdf/BoletinMuseos/Boletin-Informativo-32-Extra.pdf,museum,,
 48-003,event_date,1872-03-31,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
-48-003,place,"Consolación halt, between Manzanares and Valdepeñas, Ciudad Real",,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,The Manzanares Train Robbery occurred in La Mancha in Southern Spain,
+48-003,place,"railway stop by the Consolación tavern, between Manzanares and Valdepeñas, Ciudad Real",,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,at a railway stop next to a tavern called Consolación,
 48-003,railroad,Andalusia-Madrid mail train,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
 48-003,people_named,José Manuel Lalama (army officer); Dr. Santero; Luis Angulo (mayor of Manzanares),,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
 48-003,killed,1,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
@@ -32,7 +32,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 48-005,event_date,1912-10,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,
 48-005,place,Catalonia and Madrid,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,el servicio de trenes ha quedado reducido á menos de la mitad,the train service has been reduced to less than half
 48-005,railroad,"several companies, including Norte, MZA and Andaluces",,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,
-48-005,people_named,José Canalejas (prime minister),,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,la huelga ferroviaria adquiere caracteres francamente demoledores,the railway strike is taking on a frankly destructive character
+48-005,people_named,José Canalejas (prime minister),,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,El Sr. Canalejas hizo grandes elogios del desinterés,Mr. Canalejas spoke in high praise of the selflessness
 48-005,money,Andaluces company said to have a deficit of seven million pesetas,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,un déficit de siete millones de pesetas,a deficit of seven million pesetas
 48-005,first_reported,1912-10-02,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,
 48-005,country,Spain,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,

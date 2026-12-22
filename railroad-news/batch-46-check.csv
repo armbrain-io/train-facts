@@ -1,0 +1,7 @@
+id,field,old value,new value,reason
+46-001,facts.killed.exact_quote,,La truppa rispose e nel conflitto vi furono tre morti e sette feriti.,Quote from the opened gazette supporting the value.
+46-001,facts.killed.english_translation,,The troops replied and in the clash there were three dead and seven wounded.,Translation of the added quote.
+46-001,facts.injured.exact_quote,,La truppa rispose e nel conflitto vi furono tre morti e sette feriti.,Quote from the opened gazette supporting the value.
+46-001,facts.injured.english_translation,,The troops replied and in the clash there were three dead and seven wounded.,Translation of the added quote.
+46-001,record,,fixed,"Gazzetta Ufficiale 19 Apr 1905 opened (p. 1706, 'Lo sciopero dei ferrovieri'): 'Iersera' = 18 April, about a thousand peasants, 1 soldier and 2 rioters hurt first, then three dead and seven wounded, inquiry, reinforcements all confirmed; only added supporting quotes to two fact rows."
+46-002,record,,ok,"Wikipedia page opened: 3 October 1839, 7.25 km, Ferdinand II, Bayard de la Vingtrie, 131,116 passengers, 1842 and 1844 extensions, Longridge engines confirmed. no report from the time found"

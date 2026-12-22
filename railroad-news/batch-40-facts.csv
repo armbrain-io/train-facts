@@ -16,25 +16,25 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 40-002,first_reported,"L'Illustration, 6 May 1843",,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,,
 40-002,how_it_ended,The day closed with a banquet of about 800 places at which the duc de Nemours presided.,,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,"Rien n'y a manqué, ni un splendide et délicieux banquet de huit cents couverts, présidé par le duc de Nemours","Nothing was lacking, not even a splendid and delicious banquet of eight hundred places, presided over by the duc de Nemours"
 40-002,work_began,1841-05-01,date,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,"Le chemin de fer que nous allons parcourir a été commencé, dit la chronique, le 1er mai 1841.","The railway we are about to travel was begun, says the chronicle, on 1 May 1841."
-40-002,rolleboise_tunnel_length,2625,metres,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,,
-40-002,workers_fed_at_maisons,600,people (about),1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,,
+40-002,rolleboise_tunnel_length,2625,metres,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,"le souterrain forme une ligne droite de 2,625 mètres de longueur","the tunnel forms a straight line 2,625 metres long"
+40-002,workers_fed_at_maisons,600,people (about),1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,"Un boeuf entier a été servi rôti à six cents ouvriers, qui venaient de mettre la dernière main au pont de Maisons.","A whole ox was served roasted to six hundred workers, who had just put the finishing touches to the bridge at Maisons."
 40-003,event_date,1842-05-08,,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
 40-003,place,Meudon,,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
 40-003,country,France,,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
 40-003,latitude,48.81833,,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
 40-003,longitude,2.23111,,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
-40-003,railroad,Chemin de fer de Paris à Versailles (rive gauche),,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
+40-003,railroad,Chemin de fer de Paris à Versailles (rive gauche),,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,"catastrophe du chemin de fer de Paris à Versailles, rive gauche.","catastrophe of the Paris to Versailles railway, left bank."
 40-003,people_named,Jules Dumont d'Urville,,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
 40-003,killed,52-200 (estimates vary),,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,The fire was so intense that the number of fatalities could not be determined,
 40-003,how_it_ended,"French railways stopped locking passengers into carriages, and a commission recommended testing axles.",,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
 40-003,killed_other_source,55,people,1842,https://www.techno-science.net/fr/definitions/liste-des-accidents-ferroviaires-en-france,website,,
 40-003,doors_locked,yes,,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,The passengers were locked in their compartments as was the custom in continental Europe at the time.,
 40-003,passengers_aboard,770,people (about),1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
-40-004,event_date,1842-11-16,,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
+40-004,event_date,1842-11-16,,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,"a été inaugurée, le 16 novembre 1842, par M. l'évêque de Versailles.",was inaugurated on 16 November 1842 by the bishop of Versailles.
 40-004,place,"Bellevue, Meudon",,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,"l'endroit même où a éclaté, l'année dernière, l'horrible catastrophe du chemin de fer de Paris à Versailles, rive gauche.","the very spot where, last year, the horrible catastrophe of the Paris to Versailles railway, left bank, broke out."
 40-004,country,France,,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
 40-004,railroad,Chemin de fer de Paris à Versailles (rive gauche),,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
-40-004,people_named,Lemarié (architect); the bishop of Versailles,,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
+40-004,people_named,Lemarié (architect); the bishop of Versailles,,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,"ayant perdu, dans ce jour néfaste, son fils, sa belle-soeur et un cousin","having lost, on that fatal day, his son, his sister-in-law and a cousin"
 40-004,first_reported,"L'Illustration, 13 May 1843 (earliest report opened)",,1842,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
 40-004,how_it_ended,"The chapel was listed as a monument in 1938, delisted in 1959 and pulled down soon after.",,1842,https://en.wikipedia.org/wiki/Versailles_rail_accident,wikipedia,,
 40-005,event_date,1843-05-08,,1843,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,ANNIVERSAIRE DU 8 MAI.,ANNIVERSARY OF 8 MAY.
@@ -43,7 +43,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 40-005,railroad,Chemin de fer de Paris à Versailles (rive gauche),,1843,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
 40-005,people_named,the curé of Meudon,,1843,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
 40-005,first_reported,"L'Illustration, 13 May 1843",,1843,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
-40-005,masses_per_year,4,masses,1843,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,,
+40-005,masses_per_year,4,masses,1843,https://www.gutenberg.org/cache/epub/35100/pg35100-images.html,newspaper,"une institution régulière de quatre messes par an, qui doivent être dites par M. le curé de Meudon","a regular foundation of four masses a year, which are to be said by the curé of Meudon"
 40-006,event_date,1846-06-14,,1846,https://en.wikipedia.org/wiki/Fampoux_rail_accident,wikipedia,,
 40-006,place,Lille,,1846,https://en.wikipedia.org/wiki/Fampoux_rail_accident,wikipedia,,
 40-006,country,France,,1846,https://en.wikipedia.org/wiki/Fampoux_rail_accident,wikipedia,,

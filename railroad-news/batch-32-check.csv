@@ -1,0 +1,18 @@
+id,field,old value,new value,reason
+32-001,main.railroad,Hull and Selby Railway,,The opened list row does not name the railway company; no other source listed.
+32-001,"facts row {""field"": ""railroad""}",present,removed,Railway company is not stated in the list row on the opened page.
+32-002,main.railroad,Great Western Railway,,The opened list row does not name the railway company; no other source listed.
+32-002,"facts row {""field"": ""railroad""}",present,removed,Railway company is not stated in the list row on the opened page.
+32-003,main.railroad,Birmingham and Gloucester Railway,,The opened list row does not name the railway company; no other source listed.
+32-003,"facts row {""field"": ""railroad""}",present,removed,Railway company is not stated in the list row on the opened page.
+32-004,main.railroad,Great Western Railway,,The opened list row does not name the railway company; no other source listed.
+32-004,"facts row {""field"": ""railroad""}",present,removed,Railway company is not stated in the list row on the opened page.
+32-001,main.summary,A large casting fell from a wagon near Howden and threw passenger coaches off the line. Five people were killed.,A large casting fell from a wagon near Howden and derailed coaches. Five people were killed.,"Page says ""derailed coaches""; it does not say passenger coaches."
+32-003,main.summary,A locomotive boiler exploded at Bromsgrove. Two people were killed.,A boiler exploded at Bromsgrove. Two people were killed.,"Page says only ""Boiler explosion""; ""locomotive"" is not stated."
+32-004,main.place,"Sonning Cutting, Berkshire",Sonning Cutting,"The list row says ""Railway accident at Sonning Cutting""; the county is not given."
+32-004,facts.place.value,"Sonning Cutting, Berkshire",Sonning Cutting,"The list row says ""Railway accident at Sonning Cutting""; the county is not given."
+32-004,main.summary,After heavy rain a train ran into a landslide in Sonning Cutting on Christmas Eve. The usual count is eight dead and seventeen hurt.,After heavy rain a train ran into a landslide in Sonning Cutting on Christmas Eve. The list gives eight dead and seventeen hurt.,"""The usual count"" is not supported; the page simply lists 8 killed and 17 injured."
+32-001,record,,fixed,"Wikipedia list opened in the browser. 7 August 1840, 5 killed, Howden, East Riding, casting fell from wagon: match. Railway name blanked (not in the list row). Only source is a Wikipedia list; no report from the time found."
+32-002,record,,fixed,"Wikipedia list opened in the browser. 25 October 1840, 1 killed, 4 injured, Faringdon Road, Berkshire, driver asleep, train overran line end: match. Railway name blanked (not in the list row). Only source is a Wikipedia list; no report from the time found."
+32-003,record,,fixed,"Wikipedia list opened in the browser. 10 November 1840, 2 killed, Bromsgrove, Worcestershire, boiler explosion: match. Railway name blanked (not in the list row). Only source is a Wikipedia list; no report from the time found."
+32-004,record,,fixed,"Wikipedia list opened in the browser. 24 December 1841, 8 killed, 17 injured, landslide caused by heavy rain: match. Railway name blanked (not in the list row). Only source is a Wikipedia list; no report from the time found."
