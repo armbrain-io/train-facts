@@ -1,0 +1,4 @@
+- 37-001: The Spectator of Saturday 8 Oct 1853 says "Wednesday night" = 5 Oct 1853. Spectator page text is machine read; scan not viewed: 37-001.
+- 37-001: death toll kept as 18 (Wikipedia article); Wikipedia accident list says 16, papers of the time reached 15. Injured left blank in main file: 8 against about 50.
+- Blocked: newspapers.library.wales search pages (robots); single issue pages not blocked. eresources.nlb.gov.sg search (robots.txt unreachable).
+- 05:05 UTC: shared hourly web fetch limit hit; searched for links until it reset.

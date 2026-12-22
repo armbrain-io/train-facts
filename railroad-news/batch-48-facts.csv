@@ -1,0 +1,38 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+48-001,event_date,1848-10-28,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,,
+48-001,place,Barcelona to Mataró,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,400 personas realizaron el viaje inaugural Barcelona -Mataró en 35 minutos.,400 people made the inaugural Barcelona-Mataró journey in 35 minutes.
+48-001,railroad,Barcelona-Mataró railway,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,,
+48-001,people_named,Tom Ros (engine driver),,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,"Tom Ros, el maquinista que inauguró el primer ferrocarril de España en la Península","Tom Ros, the driver who opened the first railway in Spain on the Peninsula"
+48-001,money,"12 reales first class, 9 second, 6 third",,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,"eran 12 reales en primera clase, 9 en segunda y 6 tercera.","they were 12 reales in first class, 9 in second and 6 in third."
+48-001,how_it_ended,"Train reached Mataró in 35 minutes, at 11:45; a coach of gatecrashers was left behind",,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,muchas personas que no estaban invitadas encontraron la manera de introducirse en la estación a última hora.,many people who were not invited found a way to get into the station at the last moment.
+48-001,country,Spain,,1848,https://museudelferrocarril.org/pdf/DosierHistorico_LocomotraMataro.pdf,museum,,
+48-002,event_date,1851-02-09,,1851,https://museodelferrocarril.org/pdf/BoletinMuseos/Boletin-Informativo-32-Extra.pdf,museum,una de las 8 locomotoras que el 9 de febrero de 1851 participaron,one of the 8 locomotives that took part on 9 February 1851
+48-002,place,Madrid to Aranjuez,,1851,https://museodelferrocarril.org/pdf/BoletinMuseos/Boletin-Informativo-32-Extra.pdf,museum,,
+48-002,railroad,Madrid-Aranjuez railway,,1851,https://museodelferrocarril.org/pdf/BoletinMuseos/Boletin-Informativo-32-Extra.pdf,museum,,
+48-002,people_named,José de Salamanca (promoter); Queen Isabel II,,1851,https://museodelferrocarril.org/pdf/BoletinMuseos/Boletin-Informativo-32-Extra.pdf,museum,la reina Isabel II que también fue entusiasta viajera del primer ferrocarril,"Queen Isabel II, who was also an enthusiastic traveller on the first railway"
+48-002,country,Spain,,1851,https://museodelferrocarril.org/pdf/BoletinMuseos/Boletin-Informativo-32-Extra.pdf,museum,,
+48-003,event_date,1872-03-31,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
+48-003,place,"Consolación halt, between Manzanares and Valdepeñas, Ciudad Real",,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,The Manzanares Train Robbery occurred in La Mancha in Southern Spain,
+48-003,railroad,Andalusia-Madrid mail train,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
+48-003,people_named,José Manuel Lalama (army officer); Dr. Santero; Luis Angulo (mayor of Manzanares),,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
+48-003,killed,1,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
+48-003,injured,2,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
+48-003,money,"40,000 to 50,000 pesetas (Spanish sources); 125,000 to 200,000 pesetas (foreign sources)",,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
+48-003,how_it_ended,About twenty suspects were arrested and released in January 1873; nobody was prosecuted,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,The perpetrators of the Manzanares Train Robbery were never caught or prosecuted,
+48-003,country,Spain,,1872,https://en.wikipedia.org/wiki/Manzanares_Train_Robbery,wikipedia,,
+48-004,event_date,1884-04-27,,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-004,place,"Alcudia river bridge, Alamillo, Ciudad Real",,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-004,latitude,38.72028,,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-004,longitude,-4.84250,,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-004,railroad,"MZA, Madrid-Ciudad Real-Badajoz line",,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-004,killed,59,,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-004,injured,56,,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-004,how_it_ended,Train drivers were tried from 1885; the workers and the company were cleared and the cause stayed inconclusive,,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,cleared both the workers and MZA.,
+48-004,country,Spain,,1884,https://en.wikipedia.org/wiki/Alcudia_bridge_disaster,wikipedia,,
+48-005,event_date,1912-10,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,
+48-005,place,Catalonia and Madrid,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,el servicio de trenes ha quedado reducido á menos de la mitad,the train service has been reduced to less than half
+48-005,railroad,"several companies, including Norte, MZA and Andaluces",,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,
+48-005,people_named,José Canalejas (prime minister),,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,la huelga ferroviaria adquiere caracteres francamente demoledores,the railway strike is taking on a frankly destructive character
+48-005,money,Andaluces company said to have a deficit of seven million pesetas,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,un déficit de siete millones de pesetas,a deficit of seven million pesetas
+48-005,first_reported,1912-10-02,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,
+48-005,country,Spain,,1912,https://repositorioinstitucional.ceu.es/bitstream/10637/12105/64/El%20Debate%2019121002.pdf,newspaper,,

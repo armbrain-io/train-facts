@@ -1,0 +1,45 @@
+# Batch 23 decisions (United States Midwest, 1830-1869)
+
+- 23-001: no report from the time found: web budget ran out before one could be opened
+- 23-001: date rests on one modern marker; check it against another source, since the opening date may be given differently elsewhere
+- 23-002: no report from the time found: web budget ran out before one could be opened
+- 23-002: date kept to the month because the museum says the exact day is disputed
+- 23-003: no report from the time found: web budget ran out before one could be opened
+- 23-003: month taken from the local paper's modern article, which gives no day; other accounts may date the arrival to about October 1, not checked
+- 23-004: report is a web transcription of the paper's casualty list; scan not viewed; headline not given on the page, left blank
+- 23-004: the web page's own introduction says 30 dead, but the list it copies has 29 entries
+- 23-004: people_named: Mayor King comes from Wikipedia, the others from the transcribed list
+- 23-005: killed and injured left blank: the transcribed list gives no totals and only a rough tally (about 36 dead, 33 hurt) could be made
+- 23-005: Dayton Daily Empire report is a web transcription; scan not viewed; headline not given, left blank
+- 23-005: Harper's Weekly page is an engraving with a caption only
+- 23-005: whether the Tulips were related was not stated
+- 23-006: newspaper words are quoted from the Indiana history blog post, not from the newspaper page itself; scan not viewed (Indianapolis Daily Herald, 1866-10-08)
+- 23-006: no report from the time found: web budget ran out before one could be opened
+- 23-006: train robbery filed as 'scandal', the nearest allowed event_type; the same for 23-007 to 23-012
+- 23-007: the quoted words come from a later book cited by the blog, not a newspaper
+- 23-007: no report from the time found: web budget ran out before one could be opened
+- 23-008: newspaper words are quoted from the Indiana history blog post, not from the newspaper page itself; scan not viewed (Indiana Daily Sentinel, 1868-05-26: 'six men approached it suddenly, and at once commanded an assault on the engineer and fireman')
+- 23-008: no report from the time found: web budget ran out before one could be opened
+- 23-008: the loss is the blog's figure; first press figures not checked
+- 23-009: newspaper words are quoted from the Indiana history blog post, not from the newspaper page itself; scan not viewed (paper of 1868-07-11 not named by the blog; Terre Haute Daily Express, 1868-07-13)
+- 23-009: no report from the time found: web budget ran out before one could be opened
+- 23-010: newspaper words are quoted from the Indiana history blog post, not from the newspaper page itself; scan not viewed (Terre Haute Weekly Express, 1868-07-22: 'it was stopped by a mob of about two hundred men from Seymour and vicinity')
+- 23-010: no report from the time found: web budget ran out before one could be opened
+- 23-010: railroad left blank: not stated in the extract
+- 23-011: newspaper words are quoted from the Indiana history blog post, not from the newspaper page itself; scan not viewed (Indiana Daily State Sentinel, 1868-09-10)
+- 23-011: no report from the time found: web budget ran out before one could be opened
+- 23-011: the extract said mid-September but cites a paper of September 10, so the date is kept to the month
+- 23-012: newspaper words are quoted from the Indiana history blog post, not from the newspaper page itself; scan not viewed (Indiana Daily State Sentinel, 1868-12-14: 'sixty to seventy Seymour Regulators, masked and heavily armed')
+- 23-012: no report from the time found: web budget ran out before one could be opened
+- 23-013: date working: the site says November 21, 1864, but the issue is dated December 7, 1867; the year is my inference
+- 23-013: headline: the site's inserted place notes '(OH)' and '(Lockland, OH)' were removed
+- 23-013: railroad left blank: not on the opened page
+
+## Batch notes
+- INCOMPLETE: 13 of 40 records. At about 05:05 UTC the shared web-fetch budget (400 an hour across all agents) and the search rate limit both ran out. The limit's message said not to retry in a loop, so research stopped there.
+- Quotes came through WebFetch's reading model, not from scans. None were checked against the printed page.
+- No pictures: no picture page was opened.
+- Left out as war-related: Ohio and Mississippi troop train wreck near Huron, Indiana, September 17, 1861.
+- Balance: six of the 13 are the Reno robberies and lynchings (one source). The batch needs openings, business and daily life, and at least 2 more odd or happy records.
+- Latitude and longitude left blank: no map source was opened.
+- 23-004: railroad left blank because the opened extracts did not name it (probably the Pacific Railroad; recheck)

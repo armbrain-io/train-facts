@@ -1,0 +1,8 @@
+- Batch 06: Texas, 1918-1945. Started 2026-12-22.
+- 06-001: no report from the time found: 06-001. Rests on the ICC report; the pdf text is machine-read, and the opening sentence is quoted in parts because it is over the word limit.
+- 06-002: no report from the time found: 06-002. Rests on the ICC report (machine-read text). "unprecedented" rainfall is the word reported from the ICC text. Filed as storm, not wreck, because a washout caused it.
+- 06-003: date July 26, 1922 is from a local-history article, which also cites a Marshall newspaper headline of that date; not checked against a newspaper yet. The first name Pat for Governor Neff is general knowledge.
+- 06-004: no report from the time found: 06-004. Date from Wikipedia; the Oct. 4, 1936 Dallas display (06-005) fits it.
+- 06-005: the Oct. 4 paper is quoted by the Flashback Dallas page; the newspaper itself was not opened, so no reports row. The ox carts were pageant props, probably reproductions.
+- Blocked: newspapers.lib.utah.edu (bot check on most pages); trove, paperspast, texashistory.unt.edu not tried (known blocked).
+- WebFetch hit its hourly limit at about 05:05 UTC (limit seems shared by all batches). No pages could be opened until 06:00 UTC.

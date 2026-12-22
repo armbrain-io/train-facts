@@ -1,0 +1,16 @@
+# Batch 62 decisions (Australia: New South Wales, 1850-today)
+- no report from the time found: 62-001
+- no report from the time found: 62-002
+- no report from the time found: 62-003
+- 62-003: the museum page calls Randwick a rail workshop; it was the tramway workshop to the best of my knowledge, not checked in a source
+- no report from the time found: 62-004
+- 62-004: the page is a council local-studies article based on Sydney Morning Herald reports; the original paper was not opened
+- 62-004: the count of 3 injured is mine, from the people the page names as hurt
+- no report from the time found: 62-005
+- no report from the time found: 62-006
+- 62-006: sources disagree on the drop: region.com.au 6 m, Wikipedia 9 m. The claim of 22 fatality-free years looks doubtful, since the 1944 Brooklyn bus crash killed people; kept only as a quote
+- no report from the time found: 62-007
+- 62-007: the AIDR quick-statistics box lists 38 fatalities; its own text says 27 killed and 38 injured, so the box looks like a slip
+- no report from the time found: 62-008
+- 62-008: the AIDR statistics box (2 dead, 1 injured) contradicts its own text (14, 27); the text is used
+- 2026-12-22 05:1x UTC: WebFetch hourly limit and WebSearch rate limit reached; waited and retried as the tool said.

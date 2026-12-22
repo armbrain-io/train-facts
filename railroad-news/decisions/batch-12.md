@@ -1,0 +1,3 @@
+- Events 12-001 to 12-004: taken from an accident table compiled on csa-railroads.com from company annual reports. Table wording came through a page-reading tool, so exact_quote is left empty.
+- 12-002: table gives "8/7 or 8/8/1863", so filed as month until the newspaper is opened.
+- 2026-12-22 05:05 UTC: web page fetching hit an hourly limit; research paused until 06:00 UTC.

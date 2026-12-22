@@ -1,0 +1,5 @@
+- 09-001: report of Saturday 1861-08-03 says 'Sunday night'; taken as the Sunday before, 1861-07-28.
+- 09-001: scan not viewed; read as a transcription through the web tool, which summarised rather than copied, so only one short phrase is quoted.
+- 09-001: the coordinates are blank, no map source opened.
+- Web fetch budget (400 an hour, shared by all agents) ran out about 05:05 UTC after this batch had read 7 pages; web search was also rate limited. Waited for the hourly reset instead of retrying.
+- 1861-06-02 East Tennessee & Virginia troop train derailment (Richmond Dispatch 1861-06-08) not filed: the men were sent back to Knoxville, so it probably happened in Tennessee, outside this scope.

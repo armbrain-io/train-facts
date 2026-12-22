@@ -1,0 +1,30 @@
+# Batch 14 decisions
+
+- Research stopped early: at about 05:05 UTC WebFetch answered that the budget shared by all agents (400 per hour) was used up and said not to retry in a loop. Written from pages opened before then. Batch is NOT complete.
+- 14-006 to 14-014 rest only on the dated title lines of one opened page, the House Divided (Dickinson College) railroads index. Their own detail pages were not opened (see leads). Quotes are those title lines, a modern archive's words, not period words.
+- 14-010: the title does not say where; place left blank. 14-006: place left blank, company name differs in the title.
+- 14-013: the title does not name the company; railroad left blank.
+- 14-014: is after the fighting ended but concerns soldiers going home; kept. No event_type fits fire; filed as storm.
+- 14-002: sabotage and 14-013: raid have no event_type; filed as scandal. 19 April is the start of the night of 19-20 April.
+- 14-001: Philadelphia papers are transcriptions on a blog. The opened page did not give the exact day, so the date is July 1864 (month). No official final count opened. Cause: papers' opinion only.
+- 14-002: the archive notes a dateline of April 30 inside an April 21 issue; taken as a misprint, print date April 21 used.
+- 14-003, 14-004: print date May 1, 1865; event dates are those the paper gives. Its times clash (Richmond 2 A.M., but New Paris, the stop before, 2:41 A.M.), so those times are not used. It is unclear which leg the engine Nashville pulled; left out.
+- 14-005: known only from a later abstract of the Cleveland Morning Leader of 8 April 1864; the paper itself was not opened, so it is not in reports. Day of the event unknown.
+- Wartime events with no war link are left to batches 15, 23 and 27; listed in leads.
+- Coordinates left blank: no map source opened. No pictures: none opened.
+- no report from the time found: 14-005
+- no report from the time found: 14-006
+- no report from the time found: 14-007
+- no report from the time found: 14-008
+- no report from the time found: 14-009
+- no report from the time found: 14-010
+- no report from the time found: 14-011
+- no report from the time found: 14-012
+- no report from the time found: 14-013
+- no report from the time found: 14-014
+- scan not viewed: 14-001
+- scan not viewed: 14-002
+- scan not viewed: 14-003
+- scan not viewed: 14-004
+- scan not viewed: 14-005
+- Blocked: newspapers.lib.utah.edu (bot check).

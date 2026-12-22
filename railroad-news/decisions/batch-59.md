@@ -1,0 +1,3 @@
+- Batch 59: India (with Pakistan and Bangladesh), 1891-1947. Started 2026-12-22.
+- STOPPED about 05:05 UTC: shared WebFetch budget exhausted (400/hour across all agents); all 6 page fetches refused (HTTP 403) and a WebSearch was rate limited (HTTP 429). The refusal said not to retry in a loop, so no more were tried. No page was opened, so no record was written. The data files hold headers only.
+- To resume: open the links in leads-59.csv, IRFCA and Singapore newspapers first.
