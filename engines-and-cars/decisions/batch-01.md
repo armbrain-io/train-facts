@@ -9,3 +9,319 @@
 - Gaps the 60 batches leave (for example Canadian, Indian, South American and African diesels and electrics) are for batches 061 and up.
 - "Britain" includes the Isle of Man for this batch.
 - File names use two digits (batch-01); IDs use three (RS-001-001).
+
+## Method, set in the pilot
+
+- Every measured figure keeps the source's unit; a second fact with source_type 'converted' gives the metric value.
+- Quotes are short literal excerpts, because long passages could not be copied reliably.
+- Picture licences for Wikimedia Commons files are taken from the file's own licence data.
+- A picture that is public domain in one country only is marked DO NOT USE.
+
+## Calls and gaps by record
+
+- RS-001-001: Extra dimensions with no column of their own: cylinders 11 in x 16 in, driving wheels 5 ft, leading wheels 3 ft (Colburn & Clark 1871, quoted on the Tring museum page).
+- RS-001-001: Tring page quotes an older book for weight and trial speed; it gives the trial load as 76 tons, the Science Museum model page about 80 tons gross.
+- RS-001-001: The original's boiler pressure is given as 50 psig by Grace's Guide; the 1992 replica differs (100 psig, 8 in cylinders), so replica figures were not used for the class.
+- RS-001-001: number_built left empty: sources give different partial counts (Wikipedia: six more from Stephenson and three from Murray & Wood; its L&MR list shows more 2-2-0s).
+- RS-001-001: Wikipedia weight (4 tons 5 cwt) not used: it conflicts with the other sources and looks like a single-axle figure.
+- RS-001-001: victorianweb.org Planet page did not load. Quotes are as returned by WebFetch as literal text; several source sentences are cut to an exact fragment.
+- RS-001-001: searched, none found: front (photograph), cab, underside
+- RS-001-001 (pictures): No photograph of an original engine is possible to expect from this date and none was found; all color photographs show the 1992 replica.
+- RS-001-001 (pictures): The Miller plate is of a later engine similar to Planet, not Planet itself: chimney and dome differ from the Ahrons drawing.
+- RS-001-001 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-002: Extra dimensions with no column: cylinders 11 in x 18 in; driving wheels 5 ft, without flanges (Railway Wonders of the World).
+- RS-001-002: One Tring page gives both 1833 (completed) and 1834 (delivered); both kept.
+- RS-001-002: No opened source gave numbers built, speed, length or what survives, so those are empty. The Museum archive page calls the class 'the best of its day' (Warren 1923).
+- RS-001-002: Quotes are as returned by WebFetch as literal text; several source sentences are cut to an exact fragment.
+- RS-001-002: searched, none found: front, three-quarter, cab, photograph of a British-railway original
+- RS-001-002 (pictures): Commons search results for the type also gave the German Adler and the Belgian Le Belge. They were left out: foreign engines or replicas, not the engines of this British record.
+- RS-001-002 (pictures): The two drawings show two different engines (1835 and 1837); the Ahrons text on the file page says the 1837 one was often wrongly called Harvey Combe.
+- RS-001-002 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-003: Extra dimensions with no column: driving wheels 5 ft; cylinders 12 x 18 in originally, now 14 x 18 in (preservedbritishsteamlocomotives); Whishaw is cited for an original 20 in stroke (newton-le-willows); boiler today 40 in diameter, 104 in long, 98 tubes of 2 in; pressure 50 psi.
+- RS-001-003: Identity doubt: Wikipedia reports historian Anthony Dawson finds no evidence beyond oral tradition that the preserved engine is the original Lion.
+- RS-001-003: Wikipedia says Lion was one of six engines ordered from the maker; the museum says two luggage engines. The museum count is used.
+- RS-001-003: Withdrawal: 1857 (Grace's Guide) against 1859 (enthusiast site); 1859 is the year of sale. The tender is said to be apparently a Furness Railway relic, not original.
+- RS-001-003: The Old Locomotive Committee site is offline (expired domain). Track gauge left empty: not stated on an opened page. Quotes are as returned by WebFetch as literal text; several source sentences are cut to an exact fragment.
+- RS-001-003: searched, none found: cab, drawing, underside
+- RS-001-003 (pictures): Left out: File:L&MR 57 "LION".jpg (CC0, 2025). It is a miniature-railway engine whose plate reads LYON, not the 1838 engine.
+- RS-001-003 (pictures): Left out: a 1980 Liverpool Road Station picture where Lion is mostly hidden behind a carriage.
+- RS-001-003 (pictures): No drawing of the class with a free license was found on Commons.
+- RS-001-003 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-004: Extra dimensions with no column: passenger cylinders 12 in x 18 in, wheels 5 1/2 ft and 4 ft (Lecount 1839, on the Tring page); wheelbase 6 ft 5 in, heating surface about 463 sq ft (tracings, Hopkin Thomas Project).
+- RS-001-004: No count of the passenger engines alone was found. Wikipedia's 110 of 180 covers all types and was not used.
+- RS-001-004: Weights differ: 9 tons 13 cwt (Bury's 1840 paper, through steamindex); 'between 10 and 11 tons' (The Standard, 1846, on the Tring page).
+- RS-001-004: The 'not strong enough' remark is by H. Stowell Brown, quoted by the museum; put under known_faults, not crew_opinion, because his job on the engines was not shown.
+- RS-001-004: The 25 mph average (Monthly Chronicle, 1840) does not say whether it covers passenger trains only or goods trains too.
+- RS-001-004: 'steam' for kind rests on a page heading calling them locomotives plus its account of steam pipes and coke. Quotes are as returned by WebFetch as literal text; some are exact fragments of longer sentences.
+- RS-001-004: searched, none found: front, cab, color photograph
+- RS-001-004 (pictures): Coppernob (Furness Railway No 3) pictures are plentiful and free, and show the same maker's round firebox, but it is a four-coupled goods engine of another railway, so none are listed.
+- RS-001-004 (pictures): P02 identity is probable, not certain.
+- RS-001-004 (pictures): P03 marked DO NOT USE because the Crown Copyright claim looks doubtful.
+- RS-001-004 (pictures): Project Gutenberg pictures: the page link jumps to the figure. The separate image file address was not visible, so image_link is blank. The public domain statement covers the USA only.
+- RS-001-004 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-005: Extra dimensions with no column: cylinders 15 x 18 in, later 16 in bore; driving wheels 7 ft, carrying wheels 4 ft; boiler 4 ft diameter, 131 tubes, 50 lb per sq in, later possibly 75; wheelbase 6 ft 8 in + 6 ft 8 in on the 20 Fenton, Murray & Jackson engines, 2 in shorter on the rest (steamindex).
+- RS-001-005: Number built: 62 (BIAS journal, Wikipedia, steamindex), 61 (Didcot), 60 (preservedbritishsteamlocomotives). The BIAS article says seven companies built this class; its eight includes the Sun class.
+- RS-001-005: Not tagged express: no opened page used the word for this class. Quotes are as returned by WebFetch as literal text; several source sentences are cut to an exact fragment.
+- RS-001-005: searched, none found: cab, drawing
+- RS-001-005 (pictures): Argus stands in later, altered condition; the date is only given as during or after 1840.
+- RS-001-005 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-006: Extra dimensions with no column: driving wheels 8 ft, cylinders 18 x 24 in, pressure 100 psi, later 115 psi; heating surface 1,944.8 sq ft.
+- RS-001-006: The Great Western of April 1846 (2-2-2, later rebuilt as 4-2-2 after its leading axle broke) is treated as the prototype, not the first of the class.
+- RS-001-006: Withdrawal dates disagree: class gone 1870-1884 (Didcot) or by 1880 (steamindex); Iron Duke itself 1871 (Didcot) or 1873 (Science Museum Group). The Science Museum Group gives approximately 80 mph for the class; the timed 78.2 mph is used.
+- RS-001-006: Museum lengths belong to the replica, not measured originals. The later Rover class (renewals) is not counted here.
+- RS-001-006: Quotes are as returned by WebFetch as literal text; several source sentences are cut to an exact fragment.
+- RS-001-006: searched, none found: front (square-on), drawing
+- RS-001-006 (pictures): Left out: 1892 pictures of Dragon and Inkermann. They show a late form with a cab and a different smokebox, probably the later renewals, and would mislead for the 1847 design.
+- RS-001-006 (pictures): Commons also has pictures of model engines (Emperor, Iron Duke Modell); not used.
+- RS-001-006 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-007: Extra dimensions with no column: driving wheels 6 ft (museum); outside cylinders 15 x 20 in (enthusiast site and Locobase, which cites Ahrons).
+- RS-001-007: Designer is disputed: the museum says Allan (spelt Allen) for Columbine but Buddicom and Trevithick for the layout; Stuart & Reed (quoted on steamindex) say records of 1840-57 do not support Allan.
+- RS-001-007: Boiler pressure disagrees: 50 psi (Locobase, early engines) and 120 psi (enthusiast site for Columbine as it now is).
+- RS-001-007: Length left empty: the museum gives two different overall sizes (4500 mm and about 6665 mm as the longest side) without saying what each covers.
+- RS-001-007: Number and last year rest on Locobase, an enthusiast site citing Ahrons (1926). The cab now stored separately was a later addition; the engine is shown as in the early 1870s.
+- RS-001-007: bbc.co.uk was blocked to the fetch tool and skipped. Quotes are as returned by WebFetch as literal text; several source sentences are cut to an exact fragment.
+- RS-001-007: searched, none found: drawing, tender, period photograph
+- RS-001-007 (pictures): All pictures show one museum engine, without its tender.
+- RS-001-007 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-008: Extra dimensions with no column: Hurricane driving wheels 10 ft, cylinders 16 x 20 in, 17 sq ft grate, 135 tubes, 516 sq ft heating surface; Thunderer wheels 6 ft geared 10:27, cylinders 16 x 20 in.
+- RS-001-008: A claimed 84 mph average by Hurricane is left out of top_speed: the museum friends' article itself calls it ridiculous.
+- RS-001-008: The 60 mph figure is George Gibbs's diary quoted on a modeller's blog, not checked in the original. The engine is taken as Thunderer because Hurricane had not yet been delivered.
+- RS-001-008: One record covers both engines, as assigned, though their layouts differ.
+- RS-001-008: Quotes are as returned by WebFetch as literal text; several source sentences are cut to an exact fragment.
+- RS-001-008: searched, none found: front, three-quarter, cab, photograph (none expected from this date)
+- RS-001-008 (pictures): Project Gutenberg pictures: the page link jumps to the figure. The separate image file address was not visible, so image_link is blank. The public domain statement covers the USA only.
+- RS-001-008 (pictures): Science Museum Group lists 1:24 blueprints of both engines (object 1891-101, https://collection.sciencemuseumgroup.org.uk/objects/co26765), but the page shows no picture. Good lead for dimensions.
+- RS-001-008 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-009: Length disagrees: museum 51 ft (as preserved) against Wikipedia 50 ft 2 in (1870 series). Both kept.
+- RS-001-009: Weight disagrees: museum 38 tons 9 cwt against Wikipedia 39.45 long tons. Both kept.
+- RS-001-009: The museum lists two galleries (National Railway Museum Great Hall and Locomotion New Hall) for the engine-and-tender record; the engine-only record co8352583 gives York Great Hall.
+- RS-001-009: No matching field: Wikipedia gives cylinders 18 x 28 in, 140 psi and driving wheels 8 ft 1 in for the 1870 series.
+- RS-001-009: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-009: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-009: searched, none found: cab, drawing
+- RS-001-009 (pictures): No 1 has been shown with different tenders: compare P02 and P05 (tall, with coal rails) with P04 (lower, plain top).
+- RS-001-009 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-010: Withdrawal of No. 214 disagrees: the museum text and Stephenson Locomotive Society page say December 1926; the museum's short description says 1927 and the LB&SCR history site says April 1927.
+- RS-001-010: Length and 38000 kg are printed in metric by the museum, and the guide has no mm or kg conversion kind, so they carry no conv.
+- RS-001-010: A museum phrase about No. 214 being the sole surviving express engine with leading driving wheels was not used because only part of the sentence was seen.
+- RS-001-010: No matching field: Southern E-Group gives cylinders 18 1/4 x 26 in, 150 psi and 6 ft 6 in driving wheels; Wikipedia gives 140 psi before 1889.
+- RS-001-010: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-010: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-010: searched, none found: front (square-on), cab (close view), drawing, period photograph
+- RS-001-010 (pictures): A museum close-up of the air pump exists on Commons (August 2018 - 04) and was looked at but not listed.
+- RS-001-010 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-011: Hardwicke's date: the museum says built 1873, but the renewed class dates from 1887. The museum also says the class were officially renewals of the Precedent class, so 1873 looks like the original engine's date; first_built uses 1887.
+- RS-001-011: Wikipedia gives 158 built 1887-1897 and also mentions two further additions in 1898 and 1901; whether they are inside the 158 is unclear.
+- RS-001-011: Average speed of the 1895 run: museum 67 mph, LNWR Society 67 1/4 mph, Wikipedia 67.1 mph.
+- RS-001-011: Location disagrees: the museum says Locomotion (Shildon); the LNWR Society page says York. Museum followed.
+- RS-001-011: Extinct date disagrees: one Wikipedia passage says No. 5001 Snowdon survived beyond 1933, another says extinct by 1933; neither used.
+- RS-001-011: Replacement not filled: Wikipedia only implies that Whale's Precursor and Experiment classes led to withdrawals.
+- RS-001-011: No matching field: Wikipedia gives cylinders 17 x 24 in, 150 psi and 6 ft 9 in driving wheels.
+- RS-001-011: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-011: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-011: searched, none found: cab, front (square-on), drawing
+- RS-001-011 (pictures): The name plate carries the date 1873, older than the present engine: worth checking against the build date in the facts.
+- RS-001-011 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-012: Scope: 'Spinner' covers several related Johnson 4-2-2 groups built from 1887, but the 115 class itself dates from 1896. Dimensions in this record are for the 115 class; both build counts and date ranges are kept and labelled.
+- RS-001-012: Length is printed in metric by the museum, so it carries no conv.
+- RS-001-012: conv for the 200-250 ton load uses the upper figure.
+- RS-001-012: No matching field: Wikipedia gives cylinders 19 1/2 x 26 in, 170 psi and 7 ft 9 1/2 in driving wheels.
+- RS-001-012: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-012: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-012: searched, none found: front (square-on), drawing, period photograph of an engine as first built
+- RS-001-012 (pictures): The oval plate on No 673 reads "rebuilt Derby", so its present form is not necessarily as first built. The plate year was not read with certainty.
+- RS-001-012 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-013: Weight disagrees: museum 50 tons 2 cwt against 52 tons 10 cwt on the LNER site. Both kept; the museum prints tons and cwt as separate items, so its quote shows only '50 tons' and the '2 cwt' follows on the page.
+- RS-001-013: No. 1620's figure: museum 65 mph, LNER site 66 mph for Newcastle to Edinburgh. No. 1621: museum 61.5 mph, LNER site 61.6 mph.
+- RS-001-013: Boiler pressure 160 psi as built, soon raised to 175 psi (LNER site); cylinders 19 x 26 in, coupled wheels 7 ft 1 1/4 in. No matching fields.
+- RS-001-013: Wikipedia describes 50 engines because it covers M1 and Q together; this record counts M1 only.
+- RS-001-013: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-013: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-013: searched, none found: front (square-on), cab, drawing, period photograph
+- RS-001-013 (pictures): In the York pictures a platform hides the wheels; only P03 shows them.
+- RS-001-013 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-014: Thin sourcing: no museum page on the class was found, so most facts rest on Wikipedia, plus SteamIndex and a print seller.
+- RS-001-014: SteamIndex also says the engine ran the 117 3/4 miles from Carlisle to Stirling in 125 minutes; no average speed is printed, so top_speed is left empty.
+- RS-001-014: Wikipedia's infobox withdrawal range 1930-1958 covers later related classes; the text's 1930-1935 for the 721 class is used.
+- RS-001-014: The Caledonian Railway Association PDF opened covers Dunalastair III only.
+- RS-001-014: No matching field: Wikipedia and SteamIndex agree on cylinders 18 1/4 x 26 in, 160 psi and 6 ft 6 in driving wheels.
+- RS-001-014: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-014: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-014: searched, none found: front, cab, drawing, color photograph
+- RS-001-014 (pictures): P03 marked DO NOT USE: the CC BY-SA tag rests on a hobby wiki's blanket notice, not on the photographer.
+- RS-001-014 (pictures): Sekon 1899, Fig. 121 also shows Dunalastair, but the picture itself was not viewed, only its caption and text.
+- RS-001-014 (pictures): Commons also has No 769, a later Dunalastair type; left out.
+- RS-001-014 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-015: Length disagrees: museum 57 ft 5 1/4 in against 63 ft 9 in on the 563 Locomotive Group, SREMG and Wikipedia pages. Both kept. The class ran with both six-wheel and longer eight-wheel tenders, which may explain it, but no source opened says so.
+- RS-001-015: The museum prints tons and cwt as separate items, so its weight quote shows '51 tons' and '18 cwt' follows on the page. SREMG gives 96 tons 3 cwt without saying what is included; not used.
+- RS-001-015: Last withdrawal: SREMG names No. 30287 in August 1961 as the last; museum and society say No. 120 in 1963. Museum followed.
+- RS-001-015: Water: SREMG gives 3,500 gal (six-wheel tender) or 4,000 gal (eight-wheel); coal 4 or 5 tons.
+- RS-001-015: The Bluebell Railway page says No. 120 is at the Swanage Railway; SREMG still says Bluebell and is out of date.
+- RS-001-015: No matching field: cylinders 19 x 26 in, 175 psi, 6 ft 7 in driving wheels.
+- RS-001-015: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-015: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-015: searched, none found: cab, drawing, period photograph of an engine as first built
+- RS-001-015 (pictures): All pictures show one engine, No 120 (later 30120), in later condition. No free picture of the class as built was found on Commons.
+- RS-001-015 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-016: Wheel arrangement: Pattinson (1893) and the print seller title call it a 2-4-0; the driving axles were not coupled, so 2-2-2-0 is used.
+- RS-001-016: The Jeanie Deans quotes are Ahrons's words as reproduced on Wikipedia; the original book was not opened.
+- RS-001-016: The LNWR Society calls the class 'the most successful and, when built, the largest of F.W. Webb's 2-2-2-0 three-cylinder compounds'; kept here, not in the row.
+- RS-001-016: Known faults left empty: no page opened names a specific fault of this class.
+- RS-001-016: No length, tractive effort, speed, fuel or water figure found.
+- RS-001-016: Driving wheel size: LNWR Society 7 ft 1 in; Wikipedia 6 ft 10 in plus tyres; Pattinson 7 ft. Cylinders two 14 x 24 in high-pressure and one 30 x 24 in low-pressure, 175 psi (Wikipedia). No matching fields.
+- RS-001-016: conv for the 260-310 ton load uses the upper figure.
+- RS-001-016: Wikipedia infobox quotes are written 'label: value'; on the page the label and value sit in separate table cells.
+- RS-001-016: Wikipedia and enthusiast pages used only where museum or society pages opened gave no figure.
+- RS-001-016: searched, none found: front, cab, drawing, color photograph
+- RS-001-016 (pictures): Project Gutenberg pictures: the page link jumps to the figure. The separate image file address was not visible, so image_link is blank. The public domain statement covers the USA only.
+- RS-001-016 (pictures): The museum also lists a 1904 postcard of Jeannie Deans (object 1996-7559), with no picture on its page.
+- RS-001-016 (pictures): Views listed as missing were looked for by title in the general search results for the class (mainly Wikimedia Commons). No separate search was made for each view, and not every result was opened, so one may still exist.
+- RS-001-017: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-017: Count disagreement kept: 943 (857 + 86) in Wikipedia; 963 + 80 on steamindex.
+- RS-001-017: Wikipedia itself also lists 80 engines delivered new to the L&YR beside its figure of 86.
+- RS-001-017: Wikipedia is the main source: the LNWR Society page opened (https://lnwrs.org.uk/?p=2338) gives only designer, 1858 and class name.
+- RS-001-017: steamlocomotives.org page not used: it contradicts itself on designer and date.
+- RS-001-017: Grace's Guide describes an 1858 Ramsbottom goods engine with 5 ft wheels but does not name it DX, so not used.
+- RS-001-017: The source does not say whether the weight includes the tender.
+- RS-001-017: searched, none found: front, cab, drawing, color photograph
+- RS-001-017 (pictures): P03 is marked public domain only by a United States rule and its first publication is unknown, so DO NOT USE.
+- RS-001-017 (pictures): P04 was taken from a Reddit post with no photographer or original source, so its public domain claim is in doubt: DO NOT USE.
+- RS-001-017 (pictures): A second Commons copy of No 578 (LNWR engine No.578 DX Class.jpg) was not used; it too rests on the United States rule.
+- RS-001-017 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-018: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-018: Builder and total disagree (Swindon 260 or Wolverhampton 280); both kept.
+- RS-001-018: The museum gives 36 tons 16 cwt for No. 2516 too, without saying engine only; the enthusiast table lists that figure and the tender separately.
+- RS-001-018: STEAM museum page (steam-museum.org.uk/?p=570) came back empty, so the display location rests on Wikipedia.
+- RS-001-018: The museum does not say whether the length includes the tender.
+- RS-001-018: searched, none found: drawing
+- RS-001-018 (pictures): The engine is shown in the museum without its tender in P01 to P03; P05 shows a tender in service.
+- RS-001-018 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-019: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-019: A1 and rebuilt A1X figures are labelled by engine.
+- RS-001-019: The museum link address contains 'locomotion-no-1' but the page is No. 82 Boxhill.
+- RS-001-019: Wikipedia gives a coal capacity of 1 long ton; the Bluebell figure (about 18 cwt) was used.
+- RS-001-019: searched, none found: drawing, rear, left side
+- RS-001-019 (pictures): P04 shows the rebuilt A1X form, whose boiler front differs from the A1.
+- RS-001-019 (pictures): A Commons picture of Boxhill with an auto-train (1905 to 1912) shows it running as a 2-4-0 for a time; it was not used because its source is a model railway site with no photographer named.
+- RS-001-019 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-020: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-020: The Southern E-Group page is an enthusiast site; no maker or railway drawing was found for the dimensions.
+- RS-001-020: The island railway page gives 23 engines sent to the island.
+- RS-001-020: searched, none found: drawing, mainland engine without the Westinghouse air pump
+- RS-001-020 (pictures): P05 carries a photography business watermark that differs from the uploader name, so the license is treated as doubtful: DO NOT USE. It is kept because no other cab view was found.
+- RS-001-020 (pictures): All pictures show one engine as it runs on the Isle of Wight, with an air pump, air cylinder on the tank and enlarged bunker. Mainland engines differed.
+- RS-001-020 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-021: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-021: Designer disagreement kept: museum says W.G. Beattie for No. 298; Southern E-Group credits Joseph Beattie with the type.
+- RS-001-021: 0298 was the later class number for the three survivors of an 85-engine class, so building figures cover the whole class.
+- RS-001-021: Start date differs: museum says introduced 1862, Wikipedia says built from 1863.
+- RS-001-021: Length and coal rest on the Southern E-Group page alone; its labels and values were read twice.
+- RS-001-021: SR numbers in other_names: 3298, 3314 and 3329 follow from adding 3000 to 298, 314 and 329 as that page describes.
+- RS-001-021: searched, none found: cab, drawing, rear
+- RS-001-021 (pictures): P01 shows No 44 of the wider 85-engine class. It is not one of the three later 0298 engines.
+- RS-001-021 (pictures): The coupling rod is not in place in P03, so use P02 and P04 for the rods.
+- RS-001-021 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-022: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-022: No length or water capacity found on the pages opened.
+- RS-001-022: J.M. Dunn's remarks on steamindex are second-hand excerpts, so crew_opinion is left empty.
+- RS-001-022: Survivor ownership date differs: owner's page July 2024, Wikipedia February 2024; left out of the row.
+- RS-001-022: searched, none found: drawing, cab (only glimpsed through the side opening in P01), left side
+- RS-001-022 (pictures): All pictures show the one survivor, in two different preserved paint schemes.
+- RS-001-022 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-023: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-023: replaced_by left empty: Wikipedia says 0-8-0s took the longer coal trains from 1900, which is not a replacement of the class.
+- RS-001-023: Totals of 490 and 484 both kept. The enthusiast page also mentions 468.
+- RS-001-023: Weights differ between sources; both kept.
+- RS-001-023: The enthusiast page's build date for No. 1300 is December 1895, in service 1896; Wikipedia says 1895.
+- RS-001-023: The enthusiast page (copy of 2026-10-15) lists No. 1300 as under overhaul; working state left out of the row.
+- RS-001-023: searched, none found: drawing
+- RS-001-023 (pictures): All pictures show the one survivor; it carries 1300, 12322 or 52322 depending on the paint scheme.
+- RS-001-023 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-024: WebFetch returns only excerpts of about 120 characters, so quotes are short pieces of longer sentences.
+- RS-001-024: Count and dates disagree: the museum says 66 built 1864-1869; Wikipedia splits 40 A class (to 1870) and 26 B class (1879-1885). Both kept.
+- RS-001-024: Museum prints metric and imperial lengths run together in the page text; the ft-in figure is used.
+- RS-001-024: Another enthusiast page gives 45 tons for the A class and 42 tons 3 cwt for the B class; both kept because Wikipedia ties 42 tons 3 cwt to the original engines. That page also gives 13,056 lbf tractive effort, not used.
+- RS-001-024: Museum page 'the only surviving' refers to early Underground steam locomotives; not repeated in the row. Wikipedia mentions a preserved Bilbao & Tudela engine of related design.
+- RS-001-024: The remark that crews disliked the cabs names no crew member, so crew_opinion is empty.
+- RS-001-024: searched, none found: drawing, period photograph
+- RS-001-024 (pictures): An oval plate on the bunker of No 23 (P03) refers to a rebuild at Neasden, so the engine is not in its 1866 form.
+- RS-001-024 (pictures): Commons also has pictures of models of the class; not used.
+- RS-001-024 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-025: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-025: Festipedia's class page lists Prince as in service; its Prince page says awaiting overhaul since 2022. The engine page was used.
+- RS-001-025: The 1865 discussion figure of an 'engine weighing only 71 tons' is a scan error and was not used.
+- RS-001-025: Wheels 2 ft as built, later 2 ft 2 in with larger tyres; pressure 130 psi small and 160 psi large; cylinders 8 x 12 in small, 8 1/8 x 12 in large (England Engines page).
+- RS-001-025: Reason and replacement for withdrawn engines not found; left empty.
+- RS-001-025: searched, none found: cab, drawing, small engine as built with side tanks
+- RS-001-025 (pictures): Palmerston (P01, P02) is one of the small engines; Welsh Pony (P03 to P05) is one of the two large ones. Both appear in later saddle-tank form.
+- RS-001-025 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-026: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-026: Papers Past answered with a bot-protection page; skipped, no other route tried.
+- RS-001-026: Weight rests on Wikipedia alone; no better source opened gives it.
+- RS-001-026: Trial loads differ: Festipedia 75 loaded and 8 empty wagons, about 210 tons; Wikipedia 112 wagons, 206 long tons.
+- RS-001-026: The crew_opinion entry is a railway condition report by William Williams, not a driver's view.
+- RS-001-026: Cylinders 8.188 x 13 in, wheels 2 ft 4 in, 160 psi (Festipedia). Length and water capacity not found.
+- RS-001-026: searched, none found: front photograph, cab, color photograph, drawing with dimensions
+- RS-001-026 (pictures): The engine is the same at both ends. For the view names, the end carrying the LITTLE WONDER plate is taken as the front.
+- RS-001-026 (pictures): P04 is an artist engraving, not a scale drawing. It is from a Spanish edition of 1872 on HathiTrust; the file page states public domain (the PD-old-70-expired tag), not in one country only.
+- RS-001-026 (pictures): All four pictures show the same side of the engine or one end; no picture of the other side was found.
+- RS-001-026 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-027: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-027: Dimensions are for the engine as rebuilt and preserved, not as built in 1864.
+- RS-001-027: Cylinders 8 5/8 x 16 in, driving wheels 2 ft 4 in, trailing wheels 1 ft 9 in, 160 psi (railway's page).
+- RS-001-027: Wikipedia dates the conversion to January 1867; the railway's page only calls it rapid.
+- RS-001-027: Country rests on the maker's town, Whitehaven.
+- RS-001-027: Fuel, price, designer and water capacity not found; left empty.
+- RS-001-027: searched, none found: cab, drawing, rear, as built without trailing wheels
+- RS-001-027 (pictures): A circa 1867 picture on Dolgoch viaduct and a 1904 picture are on Commons with unknown photographers, copied from later books; not used.
+- RS-001-027 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-028: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-028: Weight, length, power and capacity left empty: no opened page ties a figure to these engines.
+- RS-001-028: £1,525 is printed under a 1922-24 heading beside a sentence about all the railway's steam engines, so it may be the price of the 1920s engines.
+- RS-001-028: The museum page prints Eryri as 'Eyri'.
+- RS-001-028: searched, none found: front (chimney end), cab, drawing, right side, period photograph
+- RS-001-028 (pictures): A coach usually hides the chimney end. All pictures show No 2 Enid of the original group; the later 1922-23 engines differ and were not used.
+- RS-001-028 (pictures): P04 has no named author on its page.
+- RS-001-028 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-029: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-029: The museum list has 15 Beyer Peacock 2-4-0Ts from 1873 to 1926 (my count), including one built for the Manx Northern Railway; the row uses the 1902 article's nine.
+- RS-001-029: The 1902 transcription prints tank capacity as '38,5 gallons', a scan error; the supporters' association gives 385 gallons for later tanks.
+- RS-001-029: The association's page says 320 gallons 'each', which may mean each engine's pair of tanks.
+- RS-001-029: Driving wheels: 3 ft 9¼ in (1902) against 3 ft 9 in (association). Cylinders 11 x 18 in.
+- RS-001-029: The museum list gives No. 3 the same works number as No. 2, a likely slip.
+- RS-001-029: Pender's length is printed in millimetres by the museum, so no conversion entry was added; that engine is now sectioned.
+- RS-001-029: searched, none found: cab controls, drawing, small-boiler engine in original condition
+- RS-001-029 (pictures): All pictures show No 4 Loch. The record names No 1 Sutherland and No 3 Pender as well, but no openly licensed picture of either came up in the searches made.
+- RS-001-029 (pictures): Loch in these pictures has large tanks; the record says No 1 had smaller original tanks.
+- RS-001-029 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-030: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-030: Taw is dated 1898 by the museum list and 1897 by SREMG.
+- RS-001-030: Wikipedia gives an engine weight of 22.05 long tons for Yeo against 27 tons 5 cwt on SREMG; the basis for each is not stated.
+- RS-001-030: SREMG is an enthusiast site; the maker's records were not found online.
+- RS-001-030: 'Reportedly very reliable' (Steam Railway, 2018) has no named speaker, so it is not entered as crew opinion.
+- RS-001-030: Cylinders 10½ x 16 in, wheels 2 ft 9 in, 160 psi (SREMG).
+- RS-001-030: searched, none found: cab controls, drawing, broadside photograph of an original engine
+- RS-001-030 (pictures): All original engines are gone, so clear color pictures show only the replica Lyd (P03 to P06). It wears Southern Railway style paint and a number no original carried in the record.
+- RS-001-030 (pictures): P01 and P02 are tagged on Commons as anonymous works whose term has expired (PD-anon-expired); the author is unknown.
+- RS-001-030 (pictures): The enthusiast page sremg.org.uk has photographs of Exe and Lew used by permission of others, with permission to be asked first. Its picture address showed a request-checking page in the browser, so they were not seen and are not listed.
+- RS-001-030 (pictures): A separate smaller-scale engine named Yeo on the Fairbourne Railway also turns up in searches; it is not one of these engines and was not used.
+- RS-001-030 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-031: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-031: No. 96 is dated May 1893 by the Bulleid Society and November 1893 by the Bluebell Railway.
+- RS-001-031: Water and coal capacity differ between sources; both kept.
+- RS-001-031: Wheels 3 ft 10 in (SREMG) or 3 ft 9.75 in (Bulleid Society); cylinders 16 x 22 in.
+- RS-001-031: Track gauge left empty: no opened page states it.
+- RS-001-031: No. 102's present location rests on a statement about 1971 and should be rechecked.
+- RS-001-031: searched, none found: drawing, rear, open-license period photograph
+- RS-001-031 (pictures): P05 is a scan of a printed 1891 railway photograph that the uploader labels as own work, so the license cannot be relied on: DO NOT USE. It is listed because it shows the earlier cab.
+- RS-001-031 (pictures): A wartime Imperial War Museums view of docks (Q 33554) is filed under this class on Commons, but the main engine is a tender engine and the small tanks are too distant; not used.
+- RS-001-031 (pictures): P04, dated May 2026 and titled Bressingham Steam Museum, supports Granville still being at Bressingham.
+- RS-001-031 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
+- RS-001-032: WebFetch returned some pages as stored copies with an unknown retrieval date; present-day facts say so. WebFetch capped quotations at about 125 characters, so long sentences are quoted in part.
+- RS-001-032: Museum text counts eighteen similar engines; Wikipedia and the museum's own Dinorwic list show eleven at Dinorwic.
+- RS-001-032: Cloister (No. 542) is dated 1891 by the museum and 1892 by Wikipedia.
+- RS-001-032: Dimensions are for the restored No. 780, whose wheels were later re-gauged; width 5 ft 4 in, height 7 ft 3 in, cylinders 7 x 10 in, wheels 1 ft 8 in, 140 psi.
+- RS-001-032: Price, designer, faults in quarry service and replacement not found; left empty.
+- RS-001-032: searched, none found: drawing, front square on, period photograph in the quarry
+- RS-001-032 (pictures): Alice and Velinheli are shown without a cab; Holy War and Elidir have cabs. Both looks are described.
+- RS-001-032 (pictures): Views listed as missing were looked for by title in the search results for the class (mainly Wikimedia Commons). Not every result was opened, so one may still exist.
