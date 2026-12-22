@@ -27,3 +27,7 @@
 - The 1850s have only Leipzig-Dresden yearly totals, and the 1860s have no published rates or fares.
 - Not found or not opened: Prussian government railway statistics, Hendschel's timetables, Baedeker guides, Cöln-Minden reports. Berlin-Potsdam and Nuremberg-Fürth are covered thinly or not at all.
 - No site blocked the work. archive.org's search inside a book failed with a server error, so pages were found by position.
+
+- 1869 average journey: printed 2.79 Meilen (Ludwigsbahn) and 2.36 (Maximiliansbahn), but the report's own figures give about 2.70 and 2.28. Kept as printed.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
