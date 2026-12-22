@@ -11,3 +11,6 @@
 - Dhum is spelled "Dham" in the source of the Chittagong record; the railway name there is from general knowledge of the line in the IRFCA chronology.
 - searched, none found: open-licence pictures (Commons file pages do not open with WebFetch).
 - newspapers.library.wales pages found by search held no Indian accident.
+
+## Check 22 Dec 2026, second checker
+All 40 records rechecked against reopened pages; status done. Railway Gazette rows were read in the IRFCA transcription, scans not viewed. 59-032: the chronology entry for Madras Beach to Tambaram is itself unsure of the date. 59-035: the IRFCA article warns that some of its facts were shown wrong. 59-030: the railway name comes from the chronology, not from the page on the raid.

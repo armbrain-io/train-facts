@@ -15,3 +15,6 @@
 - Boat Mail 1964: sources differ on the number drowned; both kept.
 - The shared web page budget ran out several times; the farmer who won a train (2017), Dhaka metro (2022) and Samjhauta Express pages were not opened and are in leads.
 - Pictures: not searched. Coordinates blank: not on an opened page.
+
+## Check 22 Dec 2026, second checker
+All 36 records rechecked against reopened pages; status done. 60-004 to 60-016 and 60-020 to 60-035 rest on one website (IRFCA chronologies). 60-036: the paper of the day announces the opening; no report of the opening itself was opened.

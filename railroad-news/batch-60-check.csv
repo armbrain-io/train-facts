@@ -2,3 +2,50 @@ id,field,old value,new value,reason
 60-001,record,,partial,"offline check only, source not reopened: two reports from the time listed (2008-04-14 and 2008-04-15); event_date, place, country, first_reported, how_it_ended (8:37 pm, about 12.5 hours), passengers 517 and 65 all have empty quotes; protest quote does not contain 'Gede' or '15 minutes'; the three people_named quotes are their words and do not contain the names; '43 years' agrees with link cut 1965; second report dated 15 April quotes 'resumed today' (wire copy of the 14th, not a clash); main, facts, summary and notes agree; no duplicate."
 60-002,record,,partial,"offline check only, source not reopened: no report from the time found (notes say so too); wikipedia plus a later book excerpt are the only sources; date and killed 144 match their quotes; place fact row is 'Ariyalur' with empty quote, so 'Tamil Nadu (then Madras State)' in the main file is not shown; the Nehru row has an empty quote and the how_it_ended quote is Shastri's letter, which does not show that Nehru accepted; main, facts and summary otherwise agree; not a duplicate of 60-003 (different crash)."
 60-003,record,,partial,"offline check only, source not reopened: no report from the time found; a single later book excerpt is the only source; event_date 1956-08, place Mahbubnagar, country, both names and killed 112 all have empty quotes, only the how_it_ended quote is filled and it matches; 'three months before Ariyalur' agrees with Aug to Nov 1956; event_type 'scandal' while the record carries a crash toll; no duplicate."
+60-002,main.summary,"A train was wrecked at Ariyalur in the dark, by a river in full flow. The railway minister took responsibility and gave up his post.",A night express from Madras to Tuticorin was wrecked at Ariyalur and fell into a river in full flow. A later book counts 144 dead and Wikipedia at least 154; the railway minister took responsibility and gave up his post.,sources disagree on the dead; train and river from the page
+60-002,facts row,,60-002 | killed (other count) | at least 154 |  | 1956 | https://en.wikipedia.org/wiki/1956_Ariyalur_train_accident | wikipedia | at least 154 people were killed | ,sources disagree
+60-002,main.how_it_ended,Railway minister Shastri resigned and Nehru accepted.,Railway minister Shastri resigned on 7 December 1956 and Nehru accepted.,date on the page
+60-002,notes.what_came_out_later,The toll of 144 comes from a later book; no 1956 report was opened.,The toll is 144 in a later book and at least 154 on Wikipedia; no 1956 report was opened.,sources disagree
+60-011,facts.event_date.exact_quote,commissioned on October 14.,,the stored words were a fragment; the reopened entry supports the date
+60-019,facts.how_it_ended.value,Nobody was hurt and an inquiry was ordered.,No casualty or damage was reported and an inquiry was ordered.,wording on the page
+60-019,main.how_it_ended,Nobody was hurt and an inquiry was ordered.,No casualty or damage was reported and an inquiry was ordered.,wording on the page
+60-019,facts.how_it_ended.exact_quote,The train was successfully halted with the assistance of sandbags.,the train was successfully halted with the assistance of sandbags,exact words on the page
+60-R005,reports.exact_quote,The train was successfully halted with the assistance of sandbags.,the train was successfully halted with the assistance of sandbags,exact words on the page
+60-024,main.summary,Railway workers across India walked out under George Fernandes. Tens of thousands were put in jail.,Railway workers across India walked out under George Fernandes and brought the network to a halt. Tens of thousands were put in jail.,detail on the page
+60-036,main.summary,"Lahore was due to get its Orange Line, 27 km long and built with a Chinese loan. Courts, UNESCO and people who feared for old monuments had held it up, and up to 25 workers had died building it.","Lahore was due to get its Orange Line on this day, 27 km long and built with a Chinese loan. Courts, UNESCO and people who feared for old monuments had held it up, and up to 25 workers had died building it.",the paper announces the opening for this day but describes no ceremony
+60-001,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+60-002,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+60-003,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-004,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-005,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-006,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-007,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-008,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-009,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-010,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-011,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+60-012,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-013,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-014,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-015,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-016,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-017,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+60-018,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+60-019,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+60-020,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-021,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-022,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-023,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-024,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+60-025,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-026,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-027,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-028,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-029,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-030,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-031,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-032,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-033,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-034,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-035,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+60-036,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above

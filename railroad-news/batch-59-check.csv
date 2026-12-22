@@ -1,0 +1,56 @@
+id,field,old value,new value,reason
+59-013,main.summary,"By one careful account the Punjab Mail began running on this day. Railway anniversaries use 1 June 1912 instead, which that account says belongs to another train, the Punjab Limited.","By one careful account the Punjab Mail began running on this day, between Bombay and Lahore. Many sources, the IRFCA chronology among them, say 1 June 1912, which that account calls wrong.",page read again: the 1912 date is called incorrect; the Punjab Limited was a separate train of October 1927
+59-013,facts.event_date.exact_quote,,commenced operations from 15 March 1905,quote added from the page
+59-017,main.summary,"A bomb went off under the train of Bengal's Lieutenant-Governor, Sir Andrew Fraser, and he escaped. Two earlier tries that autumn to derail him had failed.","A bomb was thrown at the train of Bengal's Lieutenant-Governor, Sir Andrew Fraser, and he escaped. Two earlier tries that autumn to derail him had failed.",page says the bomb was thrown at the train
+59-017,facts.event_date.exact_quote,,On 5 December 1907 another bomb was thrown at Fraser's train in Narayangar.,quote added from the page
+59-019,main.summary,"A passenger, Okhil Chandra Sen, got down at Ahmedpur to relieve himself and saw his train leave while he ran after it holding his water pot and his dhoti. His furious letter to the railway is now shown in the National Rail Museum and is said to have got toilets put into the cheap carriages.","A passenger, Okhil Chandra Sen, got down at Ahmedpur to relieve himself and saw his train leave while he ran after it holding his water pot and his dhoti. His furious letter to the railway, of which a re-created copy hangs in the National Rail Museum, is said to have got toilets put into the cheap carriages.",source says the museum shows a re-created version and the original could not be found
+59-028,main.summary,"A bomb fired by a hidden cable went off as Lord Irwin's special train came into New Delhi, and the Viceroy escaped. The Statesman and the Times of India had the story the next day.","A bomb fired by a hidden cable went off as Lord Irwin's special train came into New Delhi, and the Viceroy escaped. The Statesman had the story the next day.",the Times of India report shown is of 25 December
+59-029,main.people_named,William Wedgwood Benn (Secretary of State for India); Peter Freeman MP,William Wedgwood Benn (Secretary of State for India); Mr Freeman MP,first name not on the page
+59-029,facts.people_named.value,William Wedgwood Benn (Secretary of State for India); Peter Freeman MP,William Wedgwood Benn (Secretary of State for India); Mr Freeman MP,first name not on the page
+59-033,main.railroad,North Western Railway,,the page does not name the railway
+59-033,facts row,59-033 | railroad | North Western Railway |  | 1935 | https://en.wikipedia.org/wiki/1935_Quetta_earthquake | wikipedia |  | ,removed,the page does not name the railway
+59-012,facts.event_date.exact_quote,Kalka-Shimla Railway line opened,Nov. 9: Kalka-Shimla Railway line opened,date added to the quote
+59-001,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-002,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-003,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-004,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-005,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-006,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-007,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-008,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-009,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-010,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-011,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-012,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-013,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+59-014,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-015,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-016,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-017,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+59-018,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-019,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+59-020,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-021,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-022,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-023,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-024,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-025,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. Scan not viewed"
+59-026,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-027,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-028,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+59-029,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+59-031,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-032,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-033,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+59-034,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-035,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-036,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-037,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+59-039,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. Scan not viewed"
+59-040,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. Scan not viewed"
+59-030,main.summary,On the night of the Chittagong armoury raid the rebels cut the railway at two places so that no help could come by train. Goods trains were derailed.,On the night of the Chittagong armoury raid the rebels cut the railway at two places as part of a plan to sever the district. Goods trains were derailed.,"page gives cutting off rail links as the plan but not ""so that no help could come"""
+59-038,main.place,"Bengal and Madras, by train","India (Kurukshetra, Madras and the way to Noakhali)",places on the page
+59-038,facts.place.value,"Bengal and Madras, by train","India (Kurukshetra, Madras and the way to Noakhali)",places on the page
+59-038,main.summary,"Gandhi crossed India by train again, riding in a third-class compartment to Noakhali and speaking to crowds at the stations.","Gandhi went about India by train, riding in a third-class compartment on the way to Noakhali and speaking to a large crowd from the platform at Kurukshetra. A Gandhi Special Train toured the country that year to press for opening temples to the lowest castes.",captions on the page
+59-030,record,,fixed,page reopened with WebFetch 22 Dec 2026; reason for the cut toned down. No report from the time found
+59-038,record,,fixed,page reopened with WebFetch 22 Dec 2026; places and wording follow the captions. No report from the time found
