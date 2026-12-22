@@ -1,6 +1,5 @@
 # Batch 18 decisions
 
-- not started: WebFetch hourly budget ran out; leads listed
 - scan not viewed: 18-001 (machine-read text)
 - 18-001: articles read as reproduced on a modelers' blog
 - 18-001: two lengths are given: 541 and 550 miles
@@ -37,3 +36,43 @@
 - 18-018: "tomorrow" in the paper of 15 October 1948 is 16 October
 - scan not viewed: 18-019 (machine-read text)
 - 18-019: "Tuesday" before Wednesday 21 October 1981 is 20 October
+- no report from the time found: 18-020
+- 18-020: president named on the American Heritage page
+- no report from the time found: 18-021
+- no report from the time found: 18-022
+- 18-022: article of December 1968; exact day of the ride not read
+- no report from the time found: 18-023
+- no report from the time found: 18-024
+- no report from the time found: 18-025
+- no report from the time found: 18-026
+- no report from the time found: 18-027
+- no report from the time found: 18-028
+- no report from the time found: 18-029
+- scan not viewed: 18-030 (machine-read text)
+- 18-030: "yesterday" in a paper of 17 February 1988 is 16 February
+- 18-030: Maryland filed with the Northeast because the crash was on the Northeast Corridor
+- 18-030: not counted as a wreck: the event is the court plea
+- scan not viewed: 18-031 (machine-read text)
+- 18-031: the date Monday 19 January is on the page; Barack Obama is general knowledge
+- no report from the time found: 18-032
+- 18-032: place is the head office city, not on the page as read
+- no report from the time found: 18-033
+- no report from the time found: 18-034
+- 18-034: place is the head office city; the page does not name a test site
+- no report from the time found: 18-035
+- no report from the time found: 18-036
+- 18-036: place of the sale not on the page
+- no report from the time found: 18-037
+- no report from the time found: 18-038
+- 18-038: the page calls it the largest industrial bankruptcy in the country at that time
+- 18-038: 21 June 1970 was a Sunday
+- 18-038: 871 days: 1 February 1968 to 21 June 1970
+- no report from the time found: 18-039
+- no report from the time found: 18-040
+- 18-040: filed as wreck for want of a type for fires
+- 18-040: "never carried trains again" is general knowledge; the page says it was not repaired and the gateway closed
+- pictures: Wikimedia Commons pages would not open with WebFetch (page not found answers), so no picture rows; links are in leads
+- several UPI and Georgia Historic Newspapers pages failed at the site; each left alone after the failure
+- coordinates left blank: no map source opened
+- WebFetch budget shared with other helpers ran out several times
+- facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field

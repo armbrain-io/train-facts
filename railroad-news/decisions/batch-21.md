@@ -1,7 +1,6 @@
 # Batch 21 decisions
 
 - no report from the time found: 21-001
-- WebFetch hourly budget (shared by all helpers) ran out before this batch was researched; one record only
 - scan not viewed: 21-002 (machine-read text)
 - 21-002: "today" under a dateline of 18 May
 - 21-002: whether it was built was not checked
@@ -62,3 +61,26 @@
 - 21-029: name of the paper not given in what was read
 - scan not viewed: 21-030 (machine-read text)
 - 21-030: dateline Fairfax, 20 December
+- no report from the time found: 21-031
+- no report from the time found: 21-032
+- no report from the time found: 21-033
+- 21-033: later life of 611 from the wire story used for 22-016
+- no report from the time found: 21-034
+- 21-034: "first" is the page's own claim: the South's first
+- no report from the time found: 21-035
+- scan not viewed: 21-036 (machine-read text)
+- 21-036: story dated 6 May says the convention begins the following day
+- scan not viewed: 21-037 (machine-read text)
+- 21-037: railroad not named on the page
+- scan not viewed: 21-038 (machine-read text)
+- 21-038: the ruling was not looked up
+- scan not viewed: 21-039 (machine-read text)
+- 21-039: no day given; month from the print date
+- scan not viewed: 21-040 (machine-read text)
+- 21-040: "Wednesday afternoon" before Friday 28 June 1907 is 26 June
+- 21-040: a street railway story, kept for the odd-and-funny quota
+- pictures: Wikimedia Commons pages would not open with WebFetch (page not found answers), so no picture rows; links are in leads
+- several UPI and Georgia Historic Newspapers pages failed at the site; each left alone after the failure
+- coordinates left blank: no map source opened
+- WebFetch budget shared with other helpers ran out several times
+- facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field

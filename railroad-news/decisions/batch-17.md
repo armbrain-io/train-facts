@@ -1,6 +1,5 @@
 # Batch 17 decisions
 
-- not started: WebFetch hourly budget ran out; leads listed, none opened
 - scan not viewed: 17-001 (machine-read text)
 - 17-001: Sunday from the company statement; print date Monday 3 July 1922, so 2 July
 - 17-001: towerman printed as both De Wald and De Walt
@@ -36,7 +35,6 @@
 - scan not viewed: 17-014 (machine-read text)
 - 17-014: Sunday before Monday 31 October 1904 is 30 October
 - 17-014: transcription on nycsubway.org
-- 17-014: Hedley first name from general knowledge, check
 - scan not viewed: 17-015 (machine-read text)
 - 17-015: dateline 20 December, day of the wreck not stated: month precision
 - scan not viewed: 17-016 (machine-read text)
@@ -81,3 +79,13 @@
 - 17-037: "still being restored in 2026" rests on a page copy of 21 December 2026
 - scan not viewed: 17-038 (machine-read text)
 - 17-038: announced in advance; the running not checked
+- scan not viewed: 17-039 (machine-read text)
+- 17-039: "yesterday" in a paper of Tuesday 20 May 1902 is 19 May
+- scan not viewed: 17-040 (machine-read text)
+- 17-040: removed "a few days ago": month only
+- 17-040: fourteen passenger trains each way makes twenty-eight; the Honesdale branch had more
+- pictures: Wikimedia Commons pages would not open with WebFetch (page not found answers), so no picture rows; links are in leads
+- several UPI and Georgia Historic Newspapers pages failed at the site; each left alone after the failure
+- coordinates left blank: no map source opened
+- WebFetch budget shared with other helpers ran out several times
+- facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field

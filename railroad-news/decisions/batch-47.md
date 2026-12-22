@@ -13,3 +13,23 @@
 - no report from the time found: 47-003
 - no report from the time found: 47-004
 - no report from the time found: 47-005
+
+- no report from the time found: 47-006
+- no report from the time found: 47-007
+- no report from the time found: 47-008
+- 47-008: work done in 1947 and 1948.
+- no report from the time found: 47-009
+- no report from the time found: 47-010
+- 47-010: council opened 11 October 1962: general knowledge.
+- no report from the time found: 47-011
+- 47-011: the page says October 2019; no day given.
+- no report from the time found: 47-012
+- no report from the time found: 47-013
+- no report from the time found: 47-014
+- no report from the time found: 47-015
+- no report from the time found: 47-016
+- no report from the time found: 47-017
+- 47-017: tunnel name from general knowledge.
+- no report from the time found: 47-018
+- no report from the time found: 47-019
+- no report from the time found: 47-020

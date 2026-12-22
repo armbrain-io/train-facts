@@ -16,3 +16,7 @@
 
 - Second pass, 22 Dec from 08:26 UTC. 75 Kabeu 1938: the page is an English translation of a two-part article in L'Effort, Hanoi, 17 and 24 June 1938; the original French was not given, so the quote is the translation. Two different tolls stand in the page.
 - Indochina openings rest on one railway historian's site; no report from the time found.
+
+- Thailand and Philippines records rest on Wikipedia histories, so confidence is low; Burma 1877 on The Irrawaddy. No report from the time found.
+- Paknam 1893: the page dates the opening to 11 April 1893.
+- Singapore newspapers not tried again; Papers Past skipped. Pictures: not searched. Coordinates blank.

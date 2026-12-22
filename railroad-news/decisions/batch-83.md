@@ -20,3 +20,7 @@
 
 - Dawn Train: the page gives only 2005 (it was run for the fourth Summit of the Americas), so year precision. Marplatense first trip: month from the photo caption on the page.
 - Lollobrigida trip: year from a video caption on the page, not from the article text.
+
+- Once 2012: only the first count (La Jornada, next day) is held here; the final official count still has to be added as a second fact from an opened page.
+- 1993 closure: one record for the Mendoza last train (La Nación) and one for the national closure; both fall on 10 March 1993.
+- Pictures: not searched. Coordinates blank.

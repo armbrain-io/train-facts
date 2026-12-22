@@ -42,3 +42,7 @@
 - no report from the time found: 46-015
 - no report from the time found: 46-016
 - no report from the time found: 46-017
+
+- no report from the time found: 46-018
+- no report from the time found: 46-019
+- 46-019: the page gives a distance of about three kilometres, which does not fit Cecchina to Rome, so distance left out.

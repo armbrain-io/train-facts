@@ -56,7 +56,6 @@
 - 20-026: that the trestle gave way is my reading of the page; check
 - no report from the time found: 20-027
 - 20-027: notes wording "still burning when help came" is not on the page
-- stopped below 40 because the shared WebFetch budget ran out; status left at working
 - no report from the time found: 20-028
 - no report from the time found: 20-029
 - no report from the time found: 20-030
@@ -81,3 +80,10 @@
 - scan not viewed: 20-038 (machine-read text)
 - 20-036: "Wednesday" before Friday 26 February 1892 is 24 February
 - 20-038: who gave the order was not clear in what was read
+- scan not viewed: 20-039 (machine-read text)
+- 20-039: "Friday" before Monday 22 December 1890 is 19 December
+- scan not viewed: 20-040 (machine-read text)
+- 20-040: whether it came was not checked
+- pictures: none; records 20-028 on added 22 Dec 2026
+- facts rows named supporting_quote (20-028 on) hold a sentence that backs the event as a whole
+- coordinates left blank: no map source opened

@@ -15,3 +15,9 @@
 - Papers Past: its search page showed a human check in the shared browser. Skipped.
 - Web page reader: hourly limit hit at about 05:52 and again at about 06:01 UTC. Next reset 07:00, after the hard stop.
 - Cloud browser: the one window was in constant use by other helpers, so it was not taken over.
+
+- Second pass, 22 Dec from 08:26 UTC: Algerian and Tunisian items come from French press cuttings gathered at entreprises-coloniales.fr (typed text, scans not viewed). Egypt, Morocco and Sudan items rest on Wikipedia, mostly to the year; low confidence, no report from the time found.
+- Kafr el-Zayat 1858: the page on Egyptian railways gives 15 May, the page on the Sudan railway 14 May 1858; 15 May kept in the row. The second page blames wheels that were not chained and says the dead prince's brother Ismail then stood to inherit.
+- Oued Mengoub bridge 1939: the flood day is not given, only the print date of 6 May 1939, so year precision.
+- Egypt 1854 line: another page says the whole Alexandria to Cairo line was complete in 1856.
+- Pictures: not searched. Coordinates blank.

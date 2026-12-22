@@ -1,6 +1,5 @@
 # Batch 22 decisions
 
-- not started: WebFetch hourly budget ran out; leads listed, none opened
 - no report from the time found: 22-001
 - 22-001: the page calls the company Georgia Central; the usual name is Central of Georgia
 - no report from the time found: 22-002
@@ -17,7 +16,6 @@
 - no report from the time found: 22-010
 - no report from the time found: 22-011
 - 22-011: "paid millions" follows the page: a $6.7 million cash offer and then a $6.7 million deal
-- 22-011: route ends are general knowledge, check
 - no report from the time found: 22-012
 - 22-012: source is a Trains magazine article of January 1951, printed about ten weeks later, not a newspaper
 - no report from the time found: 22-013
@@ -55,3 +53,32 @@
 - 22-027: "Tuesday" before Thursday 12 November 1970 is 10 November
 - 22-027: "copy" (replica) is general knowledge; the page says train from yesterday
 - 22-027: the ID of the paper's headline is machine-read: Rest is Best
+- no report from the time found: 22-028
+- 22-028: the page gives May 6-7, 1960
+- no report from the time found: 22-029
+- 22-029: place is the home city of the Central, not given on the page as read
+- no report from the time found: 22-030
+- no report from the time found: 22-031
+- no report from the time found: 22-032
+- no report from the time found: 22-033
+- no report from the time found: 22-034
+- 22-034: NASA history Moonport, read on a copy at another website
+- no report from the time found: 22-035
+- 22-035: end in late 1974 from the Florida Historical Quarterly page
+- no report from the time found: 22-036
+- 22-036: no exact sentence kept from the page
+- no report from the time found: 22-037
+- 22-037: "wearing her old number again" follows the page calling her No. 4501 on the run
+- no report from the time found: 22-038
+- 22-038: no exact sentence kept from the page
+- scan not viewed: 22-039 (machine-read text)
+- 22-039: the boys' ages are not on the page
+- 22-039: month from the magazine date; the exact day was not read
+- scan not viewed: 22-040 (machine-read text)
+- 22-040: may include the same week as 22-015, which is a different blast with fire and a tank car
+- 22-040: month from the magazine date
+- pictures: Wikimedia Commons pages would not open with WebFetch (page not found answers), so no picture rows; links are in leads
+- several UPI and Georgia Historic Newspapers pages failed at the site; each left alone after the failure
+- coordinates left blank: no map source opened
+- WebFetch budget shared with other helpers ran out several times
+- facts rows named supporting_quote hold a sentence that backs the event as a whole, not one field

@@ -12,3 +12,9 @@
 - Page fetches ran out (shared hourly limit) shortly after 06:00 UTC, before the deadline.
 - Pictures: not searched for 77-001 to 77-007 for lack of page fetches.
 - Stopped at 06:29 UTC: page fetches used up until 07:00 UTC, and the shared browser window was still in use by another helper each time it was checked between 05:52 and 06:28 UTC. Reopen when page fetches work again; start from the leads file.
+
+- Second pass, 22 Dec from 08:26 UTC. Turkish openings rest on one railway site that gives years only; Hejaz railway items on Wikipedia. No report from the time found for them.
+- 1923 rest day: the report is dated 21 September; the meeting day is not given, so month precision.
+- JTA is a news agency; its bulletin city is entered as New York from general knowledge.
+- JTA 1949 gives the independence date wrongly (4 May 1948 for 14 May); not repeated.
+- Pictures: not searched.
