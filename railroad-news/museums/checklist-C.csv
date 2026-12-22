@@ -53,7 +53,7 @@ C-051,Skansen Taboru Kolejowego,Poland,Chabówka,,Wikipedia: List of railway mus
 C-052,Muzeum Kolejnictwa Kościerzyna,Poland,Kościerzyna,,Wikipedia: List of railway museums,not searched,0,0,,
 C-053,Parowozownia Skierniewice,Poland,Skierniewice,,Wikipedia: List of railway museums,not searched,0,0,,
 C-054,Muzeum Kolejnictwa na Śląsku,Poland,Jaworzyna Śląska,,Wikipedia: List of railway museums,not searched,0,0,,
-C-055,Stacja Muzeum,Poland,Warsaw,,Wikipedia: List of railway museums,not searched,0,0,,
+C-055,Stacja Muzeum,Poland,Warsaw,https://stacjamuzeum.pl,Wikipedia: List of railway museums,searched,2,5,Rzezawa 1939 wreck photo page to follow,2026-12-22
 C-056,Parowozownia Wolsztyn,Poland,Wolsztyn,,Wikipedia: List of railway museums,not searched,0,0,,
 C-057,Núcleo Museológico de Arco de Baúlhe,Portugal,Arco de Baúlhe,,Wikipedia: List of railway museums,not searched,0,0,,
 C-058,Núcleo Museológico de Bragança,Portugal,Bragança,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -86,7 +86,7 @@ C-084,Dal-Västra Värmlands Järnväg,Sweden,Åmål / Bengtsfors,,Wikipedia: Li
 C-085,Östergötlands Järnvägsmuseum,Sweden,Linköping,,Wikipedia: List of railway museums,not searched,0,0,,
 C-086,Östra Södermanlands Järnväg,Sweden,Mariefred,,Wikipedia: List of railway museums,not searched,0,0,,
 C-087,Ringlinien (tram),Sweden,Gothenburg,,Wikipedia: List of railway museums,not searched,0,0,,
-C-088,Föreningen Gotlandståget,Sweden,Dalhem,,Wikipedia: List of railway museums,not searched,0,0,,
+C-088,Föreningen Gotlandståget,Sweden,Dalhem,https://forening.gotlandstaget.se,Wikipedia: List of railway museums,searched,1,3,,2026-12-22
 C-089,Grängesbergsbanornas Järnvägsmuseum (Lokmuseet),Sweden,Grängesberg,,Wikipedia: List of railway museums,not searched,0,0,,
 C-090,Hagfors Järnvägsmuseum,Sweden,Hagfors,,Wikipedia: List of railway museums,not searched,0,0,,
 C-091,Jädraås-Tallås Järnväg,Sweden,Jädraås,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -208,7 +208,7 @@ C-206,Feldbahnmuseum Herrenleite,Germany,Lohmen,,bahndampf.de: Eisenbahnmuseen D
 C-207,Museum Historischer Lokschuppen Wilsdruff,Germany,Wilsdruff,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-208,Museum zur Rollbockbahn,Germany,Oberheinsdorf,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-209,Sächsisches Schmalspurbahn-Museum,Germany,Rittersgrün,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-210,Schmalspurbahnmuseum Oybin,Germany,Oybin,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
+C-210,Schmalspurbahnmuseum Oybin,Germany,Oybin,https://www.zoje.de,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),searched,1,5,run by the ZOJE association,2026-12-22
 C-211,Straßenbahnmuseum Chemnitz,Germany,Chemnitz,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-212,Straßenbahnmuseum Dresden,Germany,Dresden,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-213,Straßenbahnmuseum Leipzig,Germany,Leipzig,https://www.strassenbahnmuseum.de,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),searched,1,6,,2026-12-22
@@ -253,7 +253,7 @@ C-251,Bahnmuseum Albula,Switzerland,Bergün,,Wikipedia: List of railway museums 
 C-252,Rhein-Schauen (Internationale Rheinregulierung),Switzerland,Lustenau / St. Gallen Rhine valley,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-253,Chemin de fer-musée Blonay-Chamby,Switzerland,Blonay,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-254,Dampfbahn-Verein Zürcher Oberland,Switzerland,Bauma,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
-C-255,Dampfbahn Furka-Bergstrecke,Switzerland,Realp,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
+C-255,Dampfbahn Furka-Bergstrecke,Switzerland,Realp,https://www.dfb.ch,Wikipedia: List of railway museums in Switzerland,searched,1,5,,2026-12-22
 C-256,Schinznacher Baumschulbahn,Switzerland,Schinznach-Dorf,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-257,Verkehrshaus der Schweiz,Switzerland,Lucerne,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-258,Zürcher Museums-Bahn,Switzerland,Zurich,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
@@ -360,7 +360,7 @@ C-358,Haags Openbaar Vervoer Museum,Netherlands,The Hague,,dutch-railway: museum
 C-359,Stichting RoMeO,Netherlands,Rotterdam,,dutch-railway: museum trains and trams,not searched,0,0,,
 C-360,Cité du Train,France,Mulhouse,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-361,MTVS Musée des tramways à vapeur,France,Butry-sur-Oise / Crèvecœur,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
-C-362,AMTUIR,France,Chelles,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
+C-362,AMTUIR,France,Chelles,https://amtuir.org,"researcher knowledge, confirmed only where status is searched",searched,3,7,many more dated pages left in leads,2026-12-22
 C-363,Musée du chemin de fer de Nîmes,France,Nîmes,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-364,Rotonde ferroviaire de Chambéry,France,Chambéry,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-365,Suomen Rautatiemuseo,Finland,Hyvinkää,https://rautatiemuseo.fi,"researcher knowledge, confirmed only where status is searched",searched,2,5,RTM story pages; other story pages left in leads,2026-12-22

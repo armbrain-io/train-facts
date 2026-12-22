@@ -45,12 +45,12 @@ D-043,Savannahlander,Australia,Cairns,,Wikipedia List of heritage railways in Au
 D-044,Durundur Railway,Australia,Woodford,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-045,Cobdogla Irrigation and Steam Museum,Australia,Cobdogla,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-046,Moonta Mines Tourist Railway,Australia,Moonta,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-047,National Railway Museum,Australia,Port Adelaide,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-048,Pichi Richi Railway,Australia,Quorn,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-047,National Railway Museum,Australia,Port Adelaide,https://nrm.org.au,Wikipedia List of heritage railways in Australia,partly,1,2,Station stories part A read; collection pages not all read.,2026-12-22
+D-048,Pichi Richi Railway,Australia,Quorn,https://www.pichirichirailway.org.au,Wikipedia List of heritage railways in Australia,searched,9,8,Accident pages read; Ghan story and wartime pages next.,2026-12-22
 D-049,Semaphore to Fort Glanville Tourist Railway,Australia,Semaphore,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-050,South Australian Light Railway Centre,Australia,Milang,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-051,SteamRanger Heritage Railway,Australia,Mount Barker SA,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-052,"Tramway Museum, St Kilda",Australia,St Kilda SA,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-052,"Tramway Museum, St Kilda",Australia,St Kilda SA,,Wikipedia List of heritage railways in Australia,partly,1,0,"trammuseumadelaide.com.au opened: text is general and its owner is unclear, so nothing taken from it; the museum's own site was not confirmed.",2026-12-22
 D-053,Victor Harbor Horse Drawn Tram,Australia,Victor Harbor,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-054,Bush Mill Railway,Australia,Port Arthur,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-055,Derwent Valley Railway,Australia,New Norfolk,,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -62,7 +62,7 @@ D-060,Railtrack Riders,Australia,Maydena,,Wikipedia List of heritage railways in
 D-061,Redwater Creek Railway,Australia,Sheffield TAS,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-062,Tasmanian Transport Museum,Australia,Glenorchy,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-063,Wee Georgie Wood Steam Railway,Australia,Tullah,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-064,West Coast Wilderness Railway,Australia,Queenstown TAS,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-064,West Coast Wilderness Railway,Australia,Queenstown TAS,https://wcwr.com.au,Wikipedia List of heritage railways in Australia,searched,1,0,History page read; other openings on it are year only.,2026-12-22
 D-065,Alexandra Timber Tramway,Australia,Alexandra VIC,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-066,Ballarat Tramway Museum,Australia,Ballarat,https://btm.org.au,Wikipedia List of heritage railways in Australia,searched,1,0,Exhibits page gives years only.,2026-12-22
 D-067,Bendigo Tramways,Australia,Bendigo,,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -80,7 +80,7 @@ D-078,South Gippsland Railway,Australia,Korumburra,,Wikipedia List of heritage r
 D-079,Tramway Heritage Centre,Australia,Bylands,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-080,The Stringybark Express,Australia,Wahgunyah,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-081,Victorian Goldfields Railway,Australia,Maldon,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-082,Walhalla Goldfields Railway,Australia,Walhalla,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-082,Walhalla Goldfields Railway,Australia,Walhalla,https://www.walhallarail.com.au,Wikipedia List of heritage railways in Australia,searched,1,1,,2026-12-22
 D-083,Yarra Valley Railway,Australia,Healesville,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-084,Bennett Brook Railway,Australia,"Whiteman Park, Perth",,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-085,Carnarvon Jetty Tramway,Australia,Carnarvon,,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -94,7 +94,7 @@ D-092,Wheatbelt Heritage Rail,Australia,Dowerin,,Wikipedia List of heritage rail
 D-093,Canberra Railway Museum,Australia,Canberra,,Wikipedia List of railway museums,not searched,,0,,
 D-094,Newport Railway Museum,Australia,Newport VIC,,Wikipedia List of railway museums,not searched,,0,,
 D-095,Rail Motor Society,Australia,Paterson,,Wikipedia List of railway museums,not searched,,0,,
-D-096,Railway Museum (Rail Heritage WA),Australia,Bassendean,,Wikipedia List of railway museums,not searched,,0,,
+D-096,Railway Museum (Rail Heritage WA),Australia,Bassendean,https://www.railheritagewa.org.au,Wikipedia List of railway museums,partly,1,6,,2026-12-22
 D-097,Steamtown Heritage Rail Centre,Australia,Peterborough SA,,Wikipedia List of railway museums,not searched,,0,,
 D-098,The Workshops Rail Museum,Australia,Ipswich QLD,,Wikipedia List of railway museums,not searched,,0,,
 D-099,Bay of Islands Vintage Railway,New Zealand,Kawakawa,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
@@ -297,7 +297,7 @@ D-295,Museo Nacional Ferroviario,Argentina,Buenos Aires,,Wikipedia List of railw
 D-296,"Ferroclub Argentino (Escalada, Lynch, Tolosa)",Argentina,Buenos Aires,,Wikipedia List of railway museums,not searched,,0,,
 D-297,Museo Ferroviario de Campana,Argentina,Campana,,Wikipedia List of railway museums,not searched,,0,,
 D-298,Museo Juan Murray,Argentina,Funes,,whichmuseum.com Argentina,not searched,,0,,
-D-299,Ferrowhite Museo Taller,Argentina,Ingeniero White,,whichmuseum.com Argentina,not searched,,0,,
+D-299,Ferrowhite Museo Taller,Argentina,Ingeniero White,http://museotaller.blogspot.com,whichmuseum.com Argentina,partly,1,0,One page read; strikes of 1958 and 1961 named without details.,2026-12-22
 D-300,Museo Ferroportuario Teodoro Nurnberg,Argentina,Comodoro Rivadavia,,whichmuseum.com Argentina,not searched,,0,,
 D-301,Museo Ferroviario Roberto Galian,Argentina,Rio Gallegos,,whichmuseum.com Argentina,not searched,,0,,
 D-302,Museo Ferroviario de Haedo,Argentina,Haedo,,whichmuseum.com Argentina,not searched,,0,,

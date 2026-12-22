@@ -32,3 +32,14 @@
 - no report from the time found: 211-027 (rests on the museum page). 
 - no report from the time found: 211-028 (rests on the museum page). The date was read on the page; only the short phrase was captured word for word.
 - no report from the time found: 211-029 (rests on the museum page). The third headline idea is invented; the page gives no journey time.
+- no report from the time found: 211-030 (rests on the museum page). The museum page reprints the Quorn Mercury of 3 and 10 February 1911; the newspaper itself was not opened, so it is not in reports. "Saturday afternoon last" before Friday 3 February 1911 is 28 January.
+- no report from the time found: 211-031 (rests on the museum page). 
+- no report from the time found: 211-032 (rests on the museum page). The train left on the evening of 8 October; the crash came at about 1 a.m., so 9 October. Facts with an empty quote were read in the article but not captured word for word.
+- no report from the time found: 211-033 (rests on the museum page). The page says a Tuesday in March 1921, about 8 a.m. The 22nd is a commonly given date and was a Tuesday, but this page does not state the day of the month.
+- no report from the time found: 211-034 (rests on the museum page). 28 August 1930 is the date of the report as the page gives it; the clash may have been a day or so earlier.
+- no report from the time found: 211-035 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. Dated by the notice.
+- no report from the time found: 211-036 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. 
+- no report from the time found: 211-037 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. 
+- no report from the time found: 211-038 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. 
+- no report from the time found: 211-039 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. 
+- no report from the time found: 211-040 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. The source spells Railways as Ralways. The strike start date is not given; this is the date of the notice.

@@ -32,3 +32,23 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - no report from the time found: 192-024 (not searched)
 - no report from the time found: 192-025 (not searched)
 - no report from the time found: 192-026 (not searched)
+- 192-027: The page says he went to the bridge shortly before 8 pm on Monday (1 February) and gives 2 February as the date of the attempt, a Tuesday. Bridge between the two countries.
+- no report from the time found: 192-027 (not searched)
+- 192-028: CHECK DATE: Churchill was in Canada for the Quebec Conference in mid-August 1943 (arrived 9-10 August, then went to Hyde Park about 12-14 August), so the page's 13 August with "journey back to England" may be wrong; the page also calls Bracken Secretary of War, when he was Minister of Information.
+- no report from the time found: 192-028 (not searched)
+- 192-029: Newspaper is transcribed on the museum society site; not opened as a scan.
+- no report from the time found: 192-029 (not searched)
+- 192-030: Five miles and the Brontë link are general knowledge, not in the quoted line.
+- no report from the time found: 192-030 (not searched)
+- no report from the time found: 192-031 (not searched)
+- no report from the time found: 192-032 (not searched)
+- no report from the time found: 192-033 (not searched)
+- 192-034: Page gives the year only; look for the day in a 1932 newspaper.
+- no report from the time found: 192-034 (not searched)
+- 192-035: "One of the earliest" rests on the page's 1834 opening date for the Bodmin and Wadebridge.
+- no report from the time found: 192-035 (not searched)
+- no report from the time found: 192-036 (not searched)
+- no report from the time found: 192-037 (not searched)
+- no report from the time found: 192-038 (not searched)
+- 192-039: "Christmas parcels" is an inference from the 5 December date; the page says parcels traffic.
+- no report from the time found: 192-039 (not searched)

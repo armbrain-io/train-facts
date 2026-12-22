@@ -30,3 +30,30 @@ Records rest on museum web pages unless a report is listed.
 - 181-018: End points of the main line runs are not given on the page; place is the railroad's main line.
 - no report from the time found: 181-019
 - 181-019: Tunnel number and railroad are not in the quoted sentence.
+- no report from the time found: 181-020
+- no report from the time found: 181-021
+- 181-021: Railroad named is the one whose police kept the file.
+- no report from the time found: 181-022
+- no report from the time found: 181-023
+- 181-023: The museum's transcript of railroad police files was read in summary; no exact quote for the parts left blank. Child's name left out on purpose. What the boy did is not explained.
+- no report from the time found: 181-024
+- 181-024: The museum's transcript of railroad police files was read in summary; no exact quote for the parts left blank. Names left out: children.
+- no report from the time found: 181-025
+- no report from the time found: 181-026
+- 181-026: The museum's transcript of railroad police files was read in summary; no exact quote for the parts left blank.
+- no report from the time found: 181-027
+- no report from the time found: 181-028
+- no report from the time found: 181-029
+- no report from the time found: 181-030
+- no report from the time found: 181-031
+- 181-031: City is the museum's and company's base, not given in the sentence.
+- no report from the time found: 181-032
+- no report from the time found: 181-033
+- no report from the time found: 181-034
+- no report from the time found: 181-035
+- 181-035: The end points (Rochester, Mount Morris) are not in the quoted sentence; check before use.
+- no report from the time found: 181-036
+- 181-036: Page gives the date as October 20 and lists it after the 1908-09 rebuilding; the reader tool dated it 1909.
+- no report from the time found: 181-037
+- no report from the time found: 181-038
+- 181-038: That the depot was already a museum in 1994 is from the page's account of the 1986 move.
