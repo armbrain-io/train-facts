@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+ST-64-01,64-001,quote-support,low,facts,"No fact row in the record has a quote, including the opening date and the later public service.",all five rows have exact_quote blank,Reopen the page and quote the date.

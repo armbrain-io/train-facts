@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+ST-60-01,60-002,quote-support,high,headline_ideas,A headline idea puts words in Shastri's mouth inside quotation marks. The source sentence is conditional and in a different order.,"idea: ""I QUIETLY QUIT"": SHASTRI GOES; source: ""it will be good for me and the Government as a whole, if I quietly quit the office I hold.""","Drop the quotation marks, or quote exactly."
+ST-60-02,60-003,quote-support,medium,event_date; killed,"Neither the month nor the 112 dead has a quote. General knowledge, not looked up: this crash is usually dated 2 September 1956.","event_date=1956-08 and killed=112, both with exact_quote blank","Find a dated source, and quote the date and toll."
+ST-60-03,60-002;60-003,later-claim,low,what_came_out_later,"60-002 holds a research note, not story content.","""The toll of 144 comes from a later book; no 1956 report was opened.""",Move it to the decisions file.

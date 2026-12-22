@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+ST-63-01,63-001,quote-support,medium,railroad,"The railroad field holds the name of a train, not a railway.","railroad=""Rockhampton Mail""; summary: ""A luggage van of the Rockhampton Mail""",Move it to the summary and source the operator.
+ST-63-02,63-002,quote-support,low,killed; injured,"The 16 dead and 38 injured have no quote, and one fact row has a blank value.","killed and injured rows have exact_quote blank; ""standing among Australian wrecks"" has no value",Add quotes and fill or drop the empty row.
+ST-63-03,63-001,quote-support,low,headline_ideas,"""Van Dragged Over a Mile"" has no distance in the facts or summary.",facts give only the 35-foot fall,Add the distance as a fact or drop the idea.

@@ -1,0 +1,5 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+ST-75-01,75-002,dates,medium,what_was_known_that_day,The notes place the ceremony on 17 October. The record puts it eight days later.,"notes: ""had its through line and marked it with a ceremony""; how_it_ended: ""ceremonially opened on 25 October 1943""",Move the ceremony to what_came_out_later.
+ST-75-02,75-001,quote-support,low,what_was_known_that_day,What the prisoners knew is not in any fact row.,"""The prisoners knew only that a bridge was to be built.""",Say only that they were set to build a bridge.
+ST-75-03,75-002,quote-support,low,place,The quote beside Konkoita does not name it.,"""The two sections of the line met at kilometre 263""",Quote the words that name Konkoita.
+ST-75-04,75-005,later-claim,low,what_came_out_later,The line as a place of remembrance has no fact row.,no matching row in batch-75-facts.csv,Add a sourced fact or cut.

@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+ST-80-01,80-003,quote-support,medium,summary,The striking claim about cut links to Soviet garrisons has no fact row or quote.,"""cut rail links between the Soviet Union and its garrisons in East Germany""; the only quote is ""We repaired wagons in canals, completely smeared with mud""",Add a quoted fact or cut the claim.
+ST-80-02,80-002,quote-support,low,killed; injured; railroad,"The 22 dead, 120 injured and suitcase bomb have no quote, and the railroad field holds a train name and a remark.","killed and injured rows have exact_quote blank; railroad=""Vienna Express, line not stated""",Add quotes and blank the railroad.
+ST-80-03,80-001,quote-support,low,event_date,The quote beside the date is about cannon and holds no date.,"""Ozvaly se salvy z děl"" (""Cannon salvos rang out"")",Quote the dated sentence.
