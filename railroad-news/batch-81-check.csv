@@ -1,0 +1,98 @@
+id,field,old value,new value,reason
+81-001,people_named,John Trevor Barkley (engineer); John Staniforth (partner),John Trevor Barkley (entrepreneur); John Staniforth (partner),the page calls Barkley an entrepreneur
+81-001,how_it_ended,The state bought back the line and formed one railway in 1880.,The state later bought back the lines and put them under one administration; a railway department was set up in 1880.,the page dates only the department to 1880
+81-001,summary,"A 67 km railway from Bucharest to the Danube at Giurgiu was opened, built by the British engineer John Trevor Barkley. A horseman rode ahead blowing a horn to clear people off the track, and passengers were badly scared by the speed.","A 67 km railway from Bucharest to the Danube at Giurgiu was opened, built by the British entrepreneur John Trevor Barkley and his partner. A horseman rode ahead blowing a horn to clear people off the track, and passengers were badly frightened.",does not match the reopened page
+81-001,event_date.exact_quote,,"on October 31, 1869 the Bucharest-Giurgiu railway was inaugurated",quote read on the reopened page
+81-001,people_named.exact_quote,,entrepreneur John Trevor Barkley,quote read on the reopened page
+81-002,summary,Romania set up one state department for its railways and began buying back lines from the foreign companies that had built them.,Romania set up a state department for its railways in 1880. The state also bought back lines from the foreign companies that held the concessions and put them under one administration.,buy-back is not dated on the page
+81-002,event_date.exact_quote,,"in 1880, the Princely Department of the Romanian Railways was established",quote read on the reopened page
+81-003,event_date.exact_quote,,The line opened on 10 March 1896.,quote read on the reopened page
+81-003,people_named,Theodoros Deligiannis (prime minister); Charilaos Trikoupis (former prime minister),Theodoros Deligiannis (prime minister at the opening); Charilaos Trikoupis (his government had authorised the line),roles as on the page
+81-003,how_it_ended.exact_quote,,"On April 29, 2024, service resumed with 3 roundtrips 7 days a week",quote read on the reopened page
+81-004,killed.exact_quote,,"most sources indicating between 800 and 1,000 deaths",quote read on the reopened page
+81-004,how_it_ended.exact_quote,,There was no formal investigation.,quote read on the reopened page
+81-004,how_it_ended,No formal investigation was held and the exact cause is unknown.,"No formal investigation is known for certain, and the exact cause is unknown; brakes that worked on only two wagons were blamed.",the page says both that there was none and that it is unclear
+81-004,summary,"A packed wartime train full of refugees, soldiers and foreign officers ran away downhill and left the rails at Ciurea, then burned. Between 800 and 1,000 people are thought to have died, but only 374 were identified.","A packed wartime train of civilians leaving threatened Muntenia, students, soldiers on leave and foreign officers left the rails at Ciurea and burned in less than two hours. Between 800 and 1,000 people are thought to have died, but only 374 were identified.",does not match the reopened page
+81-005,event_date.exact_quote,,a well-dressed man by the name of Count Rilski was known to be none other than the Tsar of the Bulgars.,quote read on the reopened page
+81-006,event_date.exact_quote,,"Early in the morning of 16 February, the Army and gendarmes surrounded the workshops.",quote read on the reopened page
+81-006,money.exact_quote,,a minimum wage of 4000 lei,quote read on the reopened page
+81-006,killed.exact_quote,,"seven workers (three died on the spot, four in hospital) and 20 workers were wounded",quote read on the reopened page
+81-006,how_it_ended,The leaders were jailed; one of them later ruled the country.,"Gheorghiu-Dej was sentenced to 12 years' forced labour, escaped in 1944 and later led the Communist Party that ruled the country.",only his sentence is on the page
+81-007,event_date.exact_quote,,"and, in October 1972, Queen Elizabeth II",quote read on the reopened page
+81-007,summary,Queen Elizabeth II rode in Marshal Tito's Blue Train during her visit to Yugoslavia. More than sixty heads of state and leaders used it in his time.,Queen Elizabeth II rode in Marshal Tito's Blue Train in October 1972. More than 60 statesmen and world leaders travelled on it during its service.,does not match the reopened page
+81-007,how_it_ended,The train is now open to visitors in Belgrade.,Some of the carriages can now be visited for a fee.,as on the page
+81-008,place.exact_quote,,the opening of the final section of the Belgrade–Bar railway,quote read on the reopened page
+81-009,event_date.exact_quote,,to transfer Tito's body from Ljubljana via Zagreb to Belgrade on 5 May 1980,quote read on the reopened page
+81-010,killed,167 (as given by the source read; other counts exist),153 or 167 (sources differ),second source opened gives 153
+81-010,facts.killed,153 or 167 (sources differ),167,value of this page only
+81-010,killed.exact_quote,,tragically killing 167 passengers,quote read on the reopened page
+81-010,facts.killed,,153,added from a page opened in this check
+81-010,facts.injured,,60,added from a page opened in this check
+81-010,how_it_ended.exact_quote,,sentenced to 15 years in prison,quote read on the reopened page
+81-010,summary,An express from Athens to Dortmund came into Zagreb far too fast and turned over on the curve. Many of the dead were migrant workers going back to Germany; the crew had been on duty for days and were asleep.,"An express bound for Dortmund came into Zagreb far too fast and left the rails; most on board were guest workers going back to Germany after their holidays. The two men on the engine had been on duty for 45 hours (52 in another account), and sources disagree on the dead: 153 or 167, and whether the train started from Athens or Belgrade.",two opened sources disagree
+81-011,killed.exact_quote,,killed 57 people,quote read on the reopened page
+81-011,how_it_ended.exact_quote,,suspended the service while it reviews safety,quote read on the reopened page
+81-011,summary,Tens of thousands marched and workers stopped for a day over the head-on collision of 28 February that killed 57 people. Railwaymen said that years of cuts and too few staff were to blame.,"Tens of thousands marched and workers walked out for 24 hours over the head-on collision of 28 February that killed 57 people. Strikers blamed years of neglect, underinvestment and too few staff.",does not match the reopened page
+81-012,people_named,Georgi Gvozdeikov (caretaker transport minister),Georgi Gvozdeikov (transport minister),"""caretaker"" is not on the page"
+81-012,summary,"Bulgaria brought in better second-hand carriages from Germany, and someone stole the air fresheners as soon as they arrived. The transport minister said it was not funny.","Bulgaria brought in passenger carriages from Germany, and the air fresheners were reported stolen as soon as they reached the depot. The transport minister said it was not funny.","""better second-hand"" not confirmed on the page"
+81-013,event_date.exact_quote,,for the railway on 3 July [ O.S. 21 June] 1881,quote read on the reopened page
+81-014,people_named.exact_quote,,"the first passengers were now King Milan, Queen Natalie and the Crown Prince Alexander",quote read on the reopened page
+81-015,first_reported,"an unnamed Belgrade journalist, as quoted later","Novi beogradski dnevnik (Belgrade), as quoted later",the page names the journal
+81-015,how_it_ended.exact_quote,,The regular traffic was established 10 days later.,quote read on the reopened page
+81-016,event_date.exact_quote,,in 1892 a ceremonial reception for Nikola Tesla was organized,quote read on the reopened page
+81-017,event_date.exact_quote,,"The very first automobile in Belgrade arrived by train, via the main station, on 3 April 1903",quote read on the reopened page
+81-018,event_date.exact_quote,,"It was hit during the bombing of Belgrade, part of the German attack on Yugoslavia on 6 April 1941.",quote read on the reopened page
+81-019,event_date.exact_quote,,"On 25 September 1968, three steel-made bombs exploded in the station's cloakroom, injuring 13 people.",quote read on the reopened page
+81-019,how_it_ended.exact_quote,,sentenced to death and executed in 1978,quote read on the reopened page
+81-020,event_date.exact_quote,,"international train 340 to Budapest, left the station at 21:40",quote read on the reopened page
+81-020,how_it_ended,The Historical Museum of Serbia took over the building in 2020.,In November 2020 the government decided to move the Historical Museum of Serbia into the building.,"the page gives a decision, not a takeover"
+81-021,how_it_ended.exact_quote,,The state buys off the Ruse Varna railway line.,quote read on the reopened page
+81-022,people_named.exact_quote,,Todor Kableskov station master at Belovo railway station,quote read on the reopened page
+81-023,event_date.exact_quote,,"On 1 August, the whole of the Caribrod Sofia Belovo railway line is opened for international traffic.",quote read on the reopened page
+81-024,event_date.exact_quote,,"the first electrified line, Sofia Plovdiv, enters into operation",quote read on the reopened page
+81-025,event_date.exact_quote,,"Nevertheless, by 1869, Greece had its first railway.",quote read on the reopened page
+81-026,people_named.exact_quote,,scrapped the contracts approved by his predecessor,quote read on the reopened page
+81-026,how_it_ended,Much of the Peloponnese got narrow-gauge lines.,The network took 25 years to complete.,Peloponnese gauge claim is not on the page
+81-026,how_it_ended.exact_quote,An integral element of the modernization of the Greek state.,it took 25 years to complete the rail systems,quote read on the reopened page
+81-026,summary,The new prime minister Charilaos Trikoupis tore up his rival's four contracts for full-width railways and signed his own for cheap narrow ones. He thought the work would take five years; it took twenty-five.,The new prime minister Charilaos Trikoupis scrapped his predecessor's railway contracts and chose narrow-gauge lines to save money. He thought the work would take five years; it took twenty-five.,does not match the reopened page
+81-027,summary,"Portugal's first train ran from Lisbon to Carregado. The day is known from other sources as 28 October, but the page read gives only the year.",The first train journey between Lisbon and Carregado was made in 1856. The railway company still counts its history from that trip.,working note taken out of the summary
+81-028,place.exact_quote,,"close to the Radomirești locality, in Olt county",quote read on the reopened page
+81-028,how_it_ended.exact_quote,,scheduled to reach Bucharest at 8:22 but arrived instead at 11:40,quote read on the reopened page
+81-029,event_date.exact_quote,,completed and ready for exploitation back in 1909,quote read on the reopened page
+81-029,railroad.exact_quote,,built by the Marmorosch Blanc & Comp bank,quote read on the reopened page
+81-029,how_it_ended.exact_quote,,the train today runs with two carriages,quote read on the reopened page
+81-030,event_date.exact_quote,,until the end of 1989,quote read on the reopened page
+81-031,event_date.exact_quote,,the train with which King Carol II left the country,quote read on the reopened page
+81-032,event_date.exact_quote,,"his departure from the country on the night of January 3, 1948",quote read on the reopened page
+81-001,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-002,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-003,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-004,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-005,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-006,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-007,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-008,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-009,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-010,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-011,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-012,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-013,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-014,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-015,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-016,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-017,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-018,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-019,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-020,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-021,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-022,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-023,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-024,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-025,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-026,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-027,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-028,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-029,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-030,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-031,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z
+81-032,record,,checked,every source page reopened; fields compared 2026-12-22T12:21Z

@@ -6,3 +6,65 @@ id,field,old value,new value,reason
 77-005,record,,partial,"offline check only, source not reopened: 'on Tuesday' before a bulletin of Friday 2018-09-28 works out to 2018-09-25, matches; the money fact ($2 billion) has an empty quote, so the amount is not shown by any quote; summary's 25-minute delay has no quote either; no problems to fix"
 77-006,record,,partial,"offline check only, source not reopened: 'Friday' after a bulletin of Thursday 2023-08-17 works out to 2023-08-18, matches; quote contains 'nearly $5 billion' and Huldai; no quote names Regev or Netanyahu, or the 34 stops and two-year delay; the only report is a preview printed the day before the opening; no problems to fix"
 77-007,record,,partial,"offline check only, source not reopened: Wikipedia is the only source and no report from the time found; quotes contain 26 September 1892 and 10 million francs (400,000 pounds); main how_it_ended ('Regular trains began') is not what its fact row and quote say ('opening event received media coverage worldwide'), left as is for an online checker; the notes already flag a clash with the 22 October 1892 date in record 77-004's source; no quote for the workers' deaths"
+77-002,main.event_date,1948,1948-02-29,"Hansard page of 1 March 1948, opened for record 137-014, gives 8.40 a.m. on 29 February; the bulletin itself is dated 1 March"
+77-002,facts.event_date.value,1948,1948-02-29,"Hansard page of 1 March 1948, opened for record 137-014, gives 8.40 a.m. on 29 February; the bulletin itself is dated 1 March"
+77-002,main.date_precision,year,day,day now known
+77-002,facts.event_date.source_link,https://www.jta.org/archive/26-britons-killed-as-sternists-blast-troop-train-in-retaliation-for-jerusalem-bombing,https://api.parliament.uk/historic-hansard/commons/1948/mar/01/palestine-cairo-haifa-train-outrage,"date comes from this page, as quoted in record 137-014"
+77-002,facts.event_date.source_type,news agency report (archive page),parliamentary record (Hansard),source changed
+77-002,facts.event_date.exact_quote,Twenty-six British soldiers were killed today end 50 wounded seriously enough to require hospitalization,at approximately 8.40 in the morning of 29th February the passenger train from Kantara to Haifa was blown up by unknown persons,"quote taken from record 137-014, which opened the page"
+77-002,"facts.killed (official, next day)",(new row),27,second source or missing fact added
+77-002,notes.what_came_out_later,,Parliament was told on 1 March of 27 dead and 35 wounded.,"second count, from the source of record 137-014"
+77-003,facts.place.exact_quote,,"Beersheba, the economic center of Israel’s Negev, was linked directly by rail",quote read on page
+77-005,facts.money.exact_quote,,The $2 billion high-speed connection project,quote read on page
+77-006,main.summary,"Tel Aviv's first light rail line was due to open to the public two years late, with 34 stops. The mayor stayed away from the ceremony because trains would not run on the Sabbath, and protesters turned out as well.","Tel Aviv's long-awaited light rail line was due to open to the public two years late, with 34 stops. The mayor stayed away from the ceremony because trains would not run on the Sabbath, and protesters turned out as well.",Page does not call it the first
+77-007,main.how_it_ended,Regular trains began between Jaffa and Jerusalem.,The opening was reported in papers around the world.,Old text (regular trains began) is not on the page; the fact row already says this
+77-010,facts.event_date.exact_quote,The narrow gauge Mudanya-Bursa railway was commissioned by Ottoman government,The narrow gauge Mudanya-Bursa railway was commissioned by Ottoman government.,full sentence
+77-012,facts.event_date.exact_quote,Eskisehir-Konya railway completed,Eskisehir-Konya railway completed. Travel time by rail from Istanbul to Konya fallen to 2 days.,now carries the two days
+77-013,facts.length.exact_quote,,to connect Konya to Basra via Adana-Mosul-Bagdad (2467 km),quote read on page
+77-013,facts.company owner,(new row),Deutsche Bank,second source or missing fact added
+77-019,facts.how_it_ended.exact_quote,,Traffic was held up for three days of repair and investigation.,quote read on page
+77-024,facts.event_date.exact_quote,,The train pulled into the crowded Jerusalem station at exactly noon.,quote read on page
+77-027,facts.event_date.exact_quote,,"The strike, which began on a small scale Sunday, spread rapidly on Monday and Tuesday",quote read on page
+77-027,facts.how_it_ended.exact_quote,"Meanwhile, the pressure on the inter-urban bus lines slackened.",The nationwide wildcat strike of rail engineers and firemen ended late last night,Old quote was about buses
+77-027,reports.77-R010.exact_quote,"Meanwhile, the pressure on the inter-urban bus lines slackened.",The nationwide wildcat strike of rail engineers and firemen ended late last night,Old quote was about buses
+77-028,facts.event_date.exact_quote,,Israel's largest and most modern railway station was inaugurated here this morning,quote read on page
+77-026,facts.event_date.exact_quote,,went on record as favoring Saturday as the day of rest for all railroad workers,quote read on page
+77-002,duplicate,,137-014,same event is also in the other batch; not merged
+77-024,duplicate,,137-015,same event is also in the other batch; not merged
+77-025,duplicate,,137-011,same event is also in the other batch; not merged
+77-032,duplicate,,138-002,same event is also in the other batch; not merged
+77-001,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; ""this morning"" under a page date of 28 June 1936, so day left open"
+77-002,record,,fixed,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-003,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-004,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-005,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-006,record,,fixed,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-007,record,,fixed,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; Wikipedia, and the 1992 JTA report gives a different first-train date"
+77-008,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-009,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-010,record,,fixed,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-011,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-012,record,,fixed,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-013,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-014,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-015,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-016,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-017,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-018,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-019,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-020,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-021,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-022,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-023,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-024,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-025,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-026,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-027,record,,fixed,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-028,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match"
+77-029,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-030,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-031,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-032,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-033,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-034,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"
+77-035,record,,ok,"rechecked 2026-12-22T12:25Z: page reopened; date, place, names, figures and quotes match; one modern web source, confidence stays low"

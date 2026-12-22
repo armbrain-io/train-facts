@@ -56,3 +56,5 @@ id,field,old value,new value,reason
 51-019,main.place,Railjet in Austria (route not given in the source),"Railjet from Bregenz to Vienna, Austria",from the merged record; source not reopened (Der Standard)
 51-019,main.how_it_ended,,Two suspects identified on video and reported,from the merged record; source not reopened (Der Standard)
 51-019,merge,,177-003,"177-003 is the same event and was merged in (offline, moved rows not reopened). Reports: 177-R003-1 is now 51-R018."
+51-019,facts.what was heard.value,Nazi slogans (from the summary of 177-003; no quote on file),"""Heil Hitler"" and several ""Sieg Heil"" shouts, in every car of the train","page reopened, wording made exact"
+51-019,record,,ok,"Der Standard page reopened 22 Dec 2026: route, suspects, video, intercom quote and headline match; the page shows no print date, so that field stays blank"

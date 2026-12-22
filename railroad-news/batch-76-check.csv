@@ -1,0 +1,91 @@
+id,field,old value,new value,reason
+76-001,facts.how_it_ended.exact_quote,,"In 1956, the newspaper was closed.",quote read on page
+76-002,facts.event_date.exact_quote,,"The construction of the railroad began with the first excavation which was carried out on June 17, 1864.",quote read on page (the other page says 7 June)
+76-003,facts.money.exact_quote,,"Train ticket prices vary, ranging from 0.45 guilders, 1.5 guilders, to 3 guilders.",quote read on page
+76-003,facts.how_it_ended.source_link,https://voi.id/en/memori/74761,https://en.wikipedia.org/wiki/History_of_rail_transport_in_Indonesia,The VOI page does not mention Solo; the Wikipedia page does
+76-003,facts.how_it_ended.source_type,news outlet,wikipedia,source changed
+76-003,facts.how_it_ended.exact_quote,,"By 21 May 1873, the line had connected to Solo",quote read on page
+76-003,main.summary,The first railway in the Dutch East Indies opened over 25 km from Semarang to Tanggung. One train left Semarang at seven in the morning and the return left Tanggung at four in the afternoon.,"The first railway in the Dutch East Indies opened over 25 km from Semarang to Tanggung. The first train of the day left Semarang at seven in the morning, and an afternoon train left at four.",Page gives a 4 pm departure reaching Semarang at 5 pm; wording made safe
+76-003,notes.headline_ideas,"Java Rides the Rails (new); Semarang to Tanggung in an Hour (new); Three Classes, Three Prices (new)",Java Rides the Rails (new); Semarang to Tanggung in an Hour (new); Three Fares to Tanggung (new),"Page gives three prices, no classes"
+76-005,main.summary,Locomotives and wagons ordered from Britain arrived in Aceh for a short military railway from the port to Koeta Radja. The Dutch army engineers built the line during the Aceh War.,"Three small locomotives, two from Fox Walker in Britain and one from Hohenzollern in Germany, arrived in Aceh with other material for a short military railway from the port to Koeta Radja. Dutch army engineers built the line during the Aceh War.","Page: two Fox Walker engines and one Hohenzollern, not all British"
+76-005,notes.headline_ideas,Engines Land at Oleh Leh (new); An Army Builds Its Own Railway (new); Three British Engines for Aceh (new),Engines Land at Oleh Leh (new); An Army Builds Its Own Railway (new); Three Little Engines for Aceh (new),One of the three engines was German
+76-005,facts.event_date.exact_quote,,These arrived on 5 May 1875.,quote read on page
+76-005,facts.how_it_ended.exact_quote,,shortage of labor meant that the line was not completed until September 1876,quote read on page
+76-006,main.how_it_ended,State and private lines joined Surabaya and Batavia by 1894.,The state line linked Buitenzorg (Bogor) and Surabaya by 1894.,"Page: Buitenzorg and Surabaya were the cities connected by 1894, not Batavia"
+76-006,facts.how_it_ended.value,State and private lines joined Surabaya and Batavia by 1894.,The state line linked Buitenzorg (Bogor) and Surabaya by 1894.,"Page: Buitenzorg and Surabaya were the cities connected by 1894, not Batavia"
+76-006,facts.how_it_ended.exact_quote,,both cities were connected by 1894,quote read on page
+76-007,facts.event_date.exact_quote,,"inaugurated on January 1, 1894",quote read on page
+76-008,facts.event_date.exact_quote,,Keputusan Pemerintah tanggal 4 Maret 1907 No. 42,quote read on page
+76-008,facts.event_date.english_translation,,"Government Decision of 4 March 1907, No. 42",quote read on page
+76-008,facts.money.exact_quote,,sebesar 30.000.000 gulden,quote read on page
+76-008,facts.money.english_translation,,"amounting to 30,000,000 guilders",quote read on page
+76-008,facts.how_it_ended.exact_quote,,meninggal pada 14 Februari 1911,quote read on page
+76-008,facts.how_it_ended.english_translation,,died on 14 February 1911,quote read on page
+76-009,facts.event_date.exact_quote,,"May 9, 1923, there was a general strike in Semarang.",quote read on page
+76-010,main.summary,"The Eendaagsche Expres began running between Batavia and Surabaya in a single day. The journey of about 827 km took about 13 and a half hours, where travellers had once needed two days.",The Eendaagsche Expres began running between Batavia and Surabaya in a single day. The journey of about 827 km was cut to about 13 and a half hours.,"The old ""two days"" comparison was not found on the page"
+76-010,notes.headline_ideas,"Java From End to End Before Dark (new); No More Night at Maos (new); Fast, Safe, Comfortable (new)","Java From End to End Before Dark (new); Batavia to Surabaya in a Day (new); Fast, Safe, Comfortable (new)","""No More Night at Maos"" rested on the two-day journey, not on the page"
+76-011,facts.event_date.exact_quote,,mulai tersedia pada 1 September 1930,quote read on page
+76-011,facts.event_date.english_translation,,became available on 1 September 1930,quote read on page
+76-012,facts.event_date.exact_quote,,"Di Cirebon dan Purwokerto, Polisi harus bekerja keras mengamankan jalur dan stasiun",quote read on page
+76-012,facts.event_date.english_translation,,In Cirebon and Purwokerto the police had to work hard to keep the tracks and stations safe,quote read on page
+76-013,facts.money.exact_quote,,Penumpang kelas 1 yang ingin menggunakan kabin tidur akan dikenakan biaya 10 gulden per orang.,quote read on page
+76-013,facts.money.english_translation,,First-class passengers who want a sleeping cabin will be charged 10 guilders each.,quote read on page
+76-014,facts.money.exact_quote,,kehilangan gelang dan 25 berlian berukuran besar dan kecil yang bernilai 400 gulden,quote read on page
+76-014,facts.money.english_translation,,lost a bracelet and 25 large and small diamonds worth 400 guilders,quote read on page
+76-016,facts.event_date.exact_quote,,tidak lagi digunakan sebagai sarana pengangkutan penumpang,quote read on page
+76-016,facts.event_date.english_translation,,no longer used as a means of carrying passengers,quote read on page
+76-015,facts.event_date.exact_quote,,the date was 6th February 1942,"quote read on page; page does not make clear whether this is the landing or the crash, so month kept"
+76-017,facts.killed.exact_quote,,sekitar 200 orang meninggal dunia,quote read on page
+76-017,facts.killed.english_translation,,about 200 people died,quote read on page
+76-018,facts.killed.source_link,https://theconversation.com/world-war-ii-ended-70-years-ago-while-the-forgotten-death-railway-was-completed-45612,https://en.wikipedia.org/wiki/Sumatra_Railway,"703 and about 20,000 are on the Wikipedia page; The Conversation gives 693 and over 80,000"
+76-018,facts.killed.source_type,news outlet,wikipedia,source changed
+76-018,facts.killed.exact_quote,,703 prisoners of wars had died,quote read on page
+76-018,facts.killed (other count),(new row),"693 prisoners of war; over 80,000 romusha",second source or missing fact added
+76-019,facts.event_date.exact_quote,,"the takeover of the Bandung Railways Headquarters on September 28, 1945",quote read on page
+76-023,main.how_it_ended,Four railwaymen were convicted; the driver served about five years.,Four railwaymen were convicted; the driver was given five years.,"Page gives the sentence, not time served"
+76-023,facts.how_it_ended.value,Four railwaymen were convicted; the driver served about five years.,Four railwaymen were convicted; the driver was given five years.,"Page gives the sentence, not time served"
+76-023,facts.injured.exact_quote,,sedikitnya 254 orang lainnya mengalami luka-luka,quote read on page
+76-023,facts.injured.english_translation,,at least 254 others were hurt,quote read on page
+76-023,facts.killed (later count),(new row),more than 139,"The figure is on this page, not on the tirto page cited in the other row"
+76-029,main.summary,The railway put up brooms soaked in a foul-smelling mixture to brush people off the roofs of commuter trains. Officials would not say what was in it.,The railway set about hanging brooms soaked in a foul-smelling mixture to brush people off the roofs of commuter trains. Officials would not say what was in it.,Page describes a plan being put in place
+76-031,main.place,Jakarta (Halim station) to Bandung,Jakarta to Bandung,Page names no stations
+76-031,facts.place.value,Jakarta (Halim station) to Bandung,Jakarta to Bandung,Page names no stations
+76-032,facts.killed.exact_quote,,menewaskan empat petugas kereta api,quote read on page
+76-032,facts.killed.english_translation,,killed four railway staff,quote read on page
+76-034,facts.killed.exact_quote,,"16 people, all women, killed",quote read on page
+76-034,facts.people_named.source_link,https://www.thestar.com.my/news/world/2026/04/29/women-paid-the-highest-price-in-jakarta-train-tragedy,https://www.thenationalnews.com/news/2026/04/28/more-than-a-dozen-killed-in-indonesia-train-crash/,"Name is on this page, not in The Star"
+76-001,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match; mainly Wikipedia"
+76-002,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match; mainly Wikipedia"
+76-003,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-004,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match; mainly Wikipedia"
+76-005,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match; mainly Wikipedia"
+76-006,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match; mainly Wikipedia"
+76-007,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-008,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-009,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-010,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-011,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-012,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-013,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-014,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-015,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-016,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-017,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-018,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-019,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-020,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-021,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-022,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match; mainly Wikipedia"
+76-023,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-024,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match; mainly Wikipedia"
+76-025,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-026,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-027,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-028,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-029,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-030,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-031,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-032,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-033,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-034,record,,fixed,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"
+76-035,record,,ok,"rechecked 2026-12-22T12:24Z: page reopened; date, places, names, sums and quotes match"

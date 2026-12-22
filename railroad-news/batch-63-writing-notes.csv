@@ -1,5 +1,5 @@
 id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,player_link,confidence
-63-001,The luggage van had come off the track well before the bridge without being noticed.,The Court of Inquiry could not name the cause with certainty; mail trains got new baggage cars.,composite coach; luggage van; matchwood,"NIGHT MAIL BREAKS ON THE BRIDGE (new) | VAN DRAGGED OVER A MILE, NOBODY KNEW (new) | INQUIRY: WE CANNOT BE SURE (new)",grim,track,medium
+63-001,The luggage van had come off the track well before the bridge without being noticed.,The Court of Inquiry could not name the cause with certainty; mail trains got new baggage cars.,composite coach; luggage van; matchwood,"NIGHT MAIL BREAKS ON THE BRIDGE (new) | VAN DRAGGED ALONG THE LINE, NOBODY KNEW (new) | INQUIRY: WE CANNOT BE SURE (new)",grim,track,medium
 63-002,,"The driver died in hospital, taking the toll to 16.",excursion train,"EXCURSION TRAIN ENDS IN GRIEF AT CAMP MOUNTAIN (new) | DRIVER DIES, TOLL SIXTEEN (new) | CITY MOURNS ITS EXCURSIONISTS (new)",grim,workers,medium
 63-003,The debate had already filled a sitting on 17 May.,,narrow gauge,HOW WIDE IS A RAILWAY? (new) | CHEAP TRACK OR PROPER TRACK (new) | MEMBERS QUARREL OVER INCHES (new),serious,money,medium
 63-004,Twenty-one miles were open toward Toowoomba.,A week-long haul of wool by dray became a five-hour trip.,Bigge's Camp,"IPSWICH HAS A RAILWAY (new) | NARROW RAILS, WIDE HOPES (new) | STATION MASTER WANTED: £150 A YEAR (new)",proud,building,medium
@@ -17,7 +17,7 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 63-016,The outback town had its train.,,the west,RAILS REACH LONGREACH (new) | SHEEP COUNTRY GETS A TRAIN (new) | ROCKHAMPTON REACHES WEST (new),proud,cargo,medium
 63-017,The horses’ days were numbered.,,electric tram,BRISBANE RIDES THE SPARK (new) | HORSES MAKE WAY AT THE GABBA (new) | NO WHIP NEEDED (new),excited,speed,medium
 63-018,It was an experiment.,,Renard Road Train,A TRAIN WITHOUT RAILS (new) | IPSWICH TRIES THE ROAD TRAIN (new) | WILL IT PUT THE LINE OUT OF WORK? (new),curious,rival,medium
-63-019,Old and new could be compared at a glance.,,Railway Jubilee,GRANDFATHER ENGINE MEETS THE YOUNGSTER (new) | FIFTY YEARS OF IRON (new) | JUBILEE ENGINES IN THE SQUARE (new),festive,power,medium
+63-019,Old and new could be compared at a glance.,"The Queensland Rail captions disagree on the spot: one says Albert Square, Brisbane, the other the North Ipswich workshops; one dates the old engine 1865, the other 1866.",Railway Jubilee,GRANDFATHER ENGINE MEETS THE YOUNGSTER (new) | FIFTY YEARS OF IRON (new) | JUBILEE ENGINES IN THE SQUARE (new),festive,power,medium
 63-020,The war was still being fought.,,honour board,RAILWAYMEN NAMED IN WOOD (new) | TOOWOOMBA HONOURS ITS OWN (new) | A LIST ON THE STATION WALL (new),touching,workers,medium
 63-021,It was a day off for the families.,,railway picnic,ENGINE IN ITS SUNDAY BEST (new) | PICNIC DAY AT MOUNT MORGAN (new) | CHILDREN TAKE THE FOOTPLATE (new),happy,workers,low
 63-022,The guard had survived.,,light engine,RUNAWAY ON THE KURANDA RANGE (new) | ENGINE HITS THE ROCK WALL (new) | TWO LOST ABOVE THE GORGE (new),grim,safety,low
@@ -36,7 +36,7 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 63-035,The new trains were quiet and quick off the mark.,,electrification,BRISBANE PLUGS IN ITS TRAINS (new) | DARRA TO FERNY GROVE BY WIRE (new) | NO MORE FUMES AT THE PLATFORM (new),hopeful,passengers,medium
 63-036,In daily service it was held to 160 km/h.,,Tilt Train,LEAN INTO IT (new) | ROCKHAMPTON IN A HURRY (new) | THE TRAIN THAT TIPS ITS HAT (new),excited,speed,medium
 63-037,Speed was the question at once.,,tilt train,"TILT TRAIN TOO FAST FOR THE BEND (new) | HUNDRED HURT, NONE KILLED (new) | 112 IN A 60 ZONE (new)",grim,speed,low
-63-038,A promise more than a century old had been kept.,,the Peninsula,BETTER LATE THAN NEVER (new) | A HUNDRED YEARS ON THE WAITING LIST (new) | KIPPA-RING RINGS THE BELL (new),comic,passengers,medium
+63-038,A line first proposed in the late 1800s was running at last.,,the Peninsula,BETTER LATE THAN NEVER (new) | A HUNDRED YEARS ON THE WAITING LIST (new) | KIPPA-RING RINGS THE BELL (new),comic,passengers,medium
 63-039,The Top End had its train.,,Top End,RAILS IN THE TROPICS (new) | THREE THOUSAND CHINESE BUILD A RAILWAY (new) | PALMERSTON TO THE GOLD COUNTRY (new),proud,building,medium
 63-040,"There was one train a week, and everyone knew her.",,Leaping Lena; mixed,"HERE COMES LEAPING LENA (new) | ONE TRAIN A WEEK, IF YOU ARE LUCKY (new) | LENA TAKES HER TIME (new)",comic,passengers,medium
 63-041,Every engine and car was needed.,,railhead,147 TRAINS A WEEK (new) | SOLDIERS RIDE IN CATTLE CARS (new) | SLEEPY LINE WAKES FOR WAR (new),serious,power,medium

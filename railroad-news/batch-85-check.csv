@@ -1,0 +1,65 @@
+id,field,old value,new value,reason
+85-001,event_date.exact_quote,,"The clock, with four faces, is second only to London's Big Ben in size.",quote read on the reopened page
+85-002,event_date.exact_quote,,On 16 March of that year,quote read on the reopened page
+85-002,railroad.exact_quote,,founded in a merger of 18 (later 19) individual regional companies,quote read on the reopened page
+85-003,event_date.exact_quote,,14 de junho de 1960,quote read on the reopened page
+85-002,how_it_ended,It was broken up and leased out from 1996 and wound up in 2007.,It was privatised between 1996 and 1998 and dissolved in 2007.,does not match the reopened page
+85-003,place.exact_quote,,"trecho de Japeri, no Rio de Janeiro",quote read on the reopened page
+85-003,people_named.exact_quote,,liderada por Tião Medonho,quote read on the reopened page
+85-003,money.exact_quote,,27 milhões de cruzeiros,quote read on the reopened page
+85-003,summary,"A gang led by the man known as Tião Medonho cut the communication lines, stopped the pay train and took about 27 million cruzeiros of railwaymen's wages. A great manhunt in Rio brought in nearly all of them.","A gang led by the man known as Tião Medonho cut the communication lines, stopped the pay train and took about 27 million cruzeiros of railwaymen's wages; the page says the affair led to deaths but gives no number. A great manhunt brought in nearly all of them.",deaths are on the page and were left out
+85-004,event_date.exact_quote,,o trem Santa Cruz fez sua última viagem,quote read on the reopened page
+85-005,money.exact_quote,,R$ 85 (cabine simples) e R$ 120 - cabine dupla,quote read on the reopened page
+85-005,money,"single cabin R$85, double R$120; minimum wage about R$70","single cabin R$85, double R$120; minimum wage R$64.79, about R$70 by the end of 1994",exact figure on the page
+85-006,how_it_ended.exact_quote,,Outras foram reformadas e viraram um restaurante chamado Trem de Prata,quote read on the reopened page
+85-008,event_date.exact_quote,,até a inauguração da Ponte Francisco de Sá (1926),quote read on the reopened page
+85-009,event_type,scandal,daily life,"a fire, no wrongdoing on the page"
+85-014,event_type,scandal,daily life,"a fire, no wrongdoing on the page"
+85-009,event_date.exact_quote,,It was destroyed in a fire in 1946 but was replaced five years later.,quote read on the reopened page
+85-014,place.exact_quote,,started at the Museum of the Portuguese Language,quote read on the reopened page
+85-009,how_it_ended,A new tower and an extra floor were built.,The tower was replaced five years later.,the extra floor was not confirmed on the reopened page
+85-010,money.exact_quote,,"O garçom, contudo, cobrou 50 mil.",quote read on the reopened page
+85-010,how_it_ended,Passenger trains to Corumbá ended in 1996.,Passenger trains out of Campo Grande ended in the 1990s; the page gives both 1993 and 1996.,the page has both years
+85-011,how_it_ended.exact_quote,,"Estava prometido que iria até Corumbá em 2011, mas isso nao aconteceu até hoje.",quote read on the reopened page
+85-011,summary,"President Lula opened a tourist train into the Pantanal wetlands, on a line that had lost its passenger service in 1996. It was meant to go on to Corumbá and never did.","President Lula opened a tourist train into the Pantanal wetlands, on a line that had lost its passenger service in the 1990s. It was promised to reach Corumbá in 2011 and never did.",as on the page
+85-012,killed.exact_quote,,killing eight people,quote read on the reopened page
+85-012,injured.exact_quote,,"injuring more than 80, officials said",quote read on the reopened page
+85-012,summary,A fast commuter train with hundreds aboard hit an empty train outside Rio. Eight people were killed and more than eighty hurt.,"A train slammed into an empty train near Rio de Janeiro. Eight people were killed and more than eighty hurt, officials said.","""fast commuter train with hundreds aboard"" was not confirmed on the reopened page"
+85-012,writing-notes.headline_ideas,Commuters Hit Empty Train (new); Eight Dead on the Way Home (new); Crash Outside Rio (new),Train Hits Empty Train (new); Eight Dead Near Rio (new); Crash Outside Rio (new),matches what the page says
+85-013,how_it_ended.exact_quote,risco de problemas mais graves,O Ministério Público já instaurou uma investigação,quote read on the reopened page
+85-015,event_date.exact_quote,,manhã desta 3ª feira (9.jan),quote read on the reopened page
+85-016,event_date.exact_quote,,manhã desta terça-feira (14),quote read on the reopened page
+85-015,how_it_ended,The goat was taken to a stable.,The goat was taken to a stud farm at Campo Limpo Paulista.,the page says Haras de Campo Limpo Paulista
+85-017,killed.exact_quote,,119 people were killed,quote read on the reopened page
+85-017,injured.exact_quote,,as many as 250 were injured,quote read on the reopened page
+85-017,summary,"A broken rail threw a crowded wooden train off the track in the path of another and 119 people died. Newspapers led the anger at the state of the railway, and extra police were sent to the main station.","A broken rail threw a crowded steam passenger train off the track in the path of an electric freight train, and 119 people died. Newspapers led the anger at the state of the railway, and extra police were sent to the main station.",train types as on the page
+85-018,killed.exact_quote,,killing 128 people,quote read on the reopened page
+85-018,injured.exact_quote,,injuring more than 300,quote read on the reopened page
+85-018,injured,more than 300 (one source: up to 300),more than 300,as on the page
+85-019,summary,A driver named Romão Justo Filho was chosen to get ready the train that took King Albert of Belgium over the coastal mountains. The visit was in all the papers and on a postage stamp.,A young railwayman named Romão Justo Filho was told to get a train gleaming for the visit of King Albert of Belgium. He worked so hard that he wore himself out and missed seeing the king go by.,the page says he prepared the train and missed the king
+85-019,people_named,Romão Justo Filho (driver); King Albert I of Belgium,"Romão Justo Filho (young railwayman, later a driver); King Albert I of Belgium",does not match the reopened page
+85-019,writing-notes.headline_ideas,A Train Fit for a King (new); Romão Polishes the Brass (new); King Albert Climbs the Serra (new),A Train Fit for a King (new); Romão Polishes the Brass (new); He Slept Through the King (new),matches the page
+85-019,event_date.exact_quote,,"deixar um trem tinindo para receber o Rei Alberto, da Bélgica, em 1920",quote read on the reopened page
+85-020,killed,0,,"the page gives lives saved, not a count of dead"
+85-020,how_it_ended.exact_quote,,uma placa com o nome do maquinista no Locobreque número 04,quote read on the reopened page
+85-020,facts.lives_saved,,more than 150,added from a page opened in this check
+85-001,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-002,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-003,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-004,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-005,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-006,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-007,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-008,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-009,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-010,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-011,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-012,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-013,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-014,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-015,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-016,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-017,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-018,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-019,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+85-020,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z

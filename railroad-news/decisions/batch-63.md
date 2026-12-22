@@ -16,3 +16,9 @@
 - Brisbane and Mackay trams and railmotors kept as rail stories.
 - Northern Territory: the 1929 and 1980 Alice Springs openings and the 2004 first train to Darwin are filed in batch 64 (they ran from South Australia). The Palmerston line stories were added afterwards from Wikipedia.
 - Pictures: not searched. Coordinates blank: not on an opened page.
+
+
+## Independent check, 22 Dec 2026
+- Every source page reopened. All claims hold except those listed in batch-63-check.csv.
+- Trove stays closed to us, so there is still no report from the time for any record.
+- The reopened pages were read through the fetch tool, which gives short extracts; long quotes were compared in part.

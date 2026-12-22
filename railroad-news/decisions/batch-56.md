@@ -77,3 +77,6 @@
 - no report from the time found: 56-041
 - no report from the time found: 56-042
 - 56-042: The page quotes Terry's guidebook of 1914; no newspaper was opened.
+
+## Check 22 Dec 2026, second checker
+Records 56-008 to 56-042 rechecked against reopened pages (56-001 to 56-007 were done earlier); status done. 56-039: a footnote on the page puts the price finally paid at about 64.58 million yen. The Japanese pages opened as stored copies of April 2025.

@@ -12,3 +12,91 @@ id,field,old value,new value,reason
 83-001,headline_ideas,Robbery Before the Wreck (new); Two Station Men Held (new); A Local Stands on the Line (new),A Local Stands on the Line (new),rested only on a page that could not be verified
 83-001,tone,"grim, investigative",grim,rested only on a page that could not be verified
 83-001,rows removed for an unverified page,removed,restored,"second pass 2026-12-22T08:28Z: the decisions file says this page came back normally through the fetch tool; other pages of the site showed a check. The page refuses the fetch tool now, so it was not reopened"
+83-002,event_date.exact_quote,,aquella trágica madrugada del 7 de julio de 1927,quote read on the reopened page
+83-002,killed.exact_quote,,"Murieron dos cadetes chilenos, diez militares chilenos y 17 empleados ferroviarios.",quote read on the reopened page
+83-002,injured.exact_quote,,"Resultaron heridos, muchos de gravedad, 48 cadetes y militares chilenos.",quote read on the reopened page
+83-002,how_it_ended.exact_quote,,fue reservado hasta octubre de 1968,quote read on the reopened page
+83-002,people_named.exact_quote,,ordenó al foguista saltar y se inmoló con su máquina,quote read on the reopened page
+83-002,summary,"A train of Chilean cadets bound for the July 9 parade in Buenos Aires met another train head-on at Alpatacal. The wreck burned, and the uninjured cadets were sent on to the capital.","A train of Chilean cadets bound for the July 9 parade in Buenos Aires met another train head-on at Alpatacal; the uninjured cadets were sent on to the capital. The railway's own report counted 29 dead and 57 hurt, while Wikipedia gives 30 dead and 31 hurt.",the clash between the two reopened pages is now stated
+83-002,writing-notes.period_words,"Salven primero a mis cadetes (Save my cadets first), credited to the colonel by Wikipedia","Salven primero a mis cadetes (Save my cadets first), credited to Colonel José María Barceló by Wikipedia",name read on the page
+83-003,event_date,1978,1978-02-25,the list on the page gives the day
+83-003,date_precision,year,day,day found on the page
+83-003,injured,,56,on the page
+83-003,injured.exact_quote,,Hubo 55 muertos y 56 heridos,quote read on the reopened page
+83-003,killed.exact_quote,,Hubo 55 muertos y 56 heridos,quote read on the reopened page
+83-003,writing-notes.confidence,low,medium,"date, place and counts read on the page; still one later source"
+83-004,event_date.exact_quote,,provides for early payment by the Argentine Government of the purchase price of the British-owned Argentine railways,quote read on the reopened page
+83-005,killed.exact_quote,,una “bala perdida” mató al trabajador Roque Seisdedos.,quote read on the reopened page
+83-005,writing-notes.what_came_out_later,"A worker, Roque Seisdedos, was killed at Justo Daract, San Luis, during the protests.","A stray bullet killed a worker, Roque Seisdedos, when the army put down a protest at Justo Daract, San Luis.",as on the page
+83-005,summary,"Engine drivers, other railway workers and telegraph staff struck together after two men were fired by the British-run lines. The stoppage ran to 17 October, and protests went on into the next year.","Engine drivers, other railway workers, telegraph and postal staff struck together after two men were fired by the British-run lines. The stoppage ran to 17 October.","""protests went on into the next year"" was not confirmed on the page; postal staff added"
+83-006,how_it_ended.exact_quote,una huelga por reclamos salariales que se extendió por nueve días,"En diciembre la U.F. intervino ocho seccionales, el gobierno dejó sin efecto el acuerdo",quote read on the reopened page
+83-006,event_date.exact_quote,,que se extendió por nueve días y terminó con “un pacto de caballeros” entre trabajadores y el Ministerio de Trabajo.,quote read on the reopened page
+83-007,how_it_ended.exact_quote,,fueron detenidos dos mil trabajadores; 300 quedaron presos.,quote read on the reopened page
+83-008,event_date.exact_quote,,Hubo paros desde el 26 de octubre hasta fines de diciembre.,quote read on the reopened page
+83-008,how_it_ended.exact_quote,,Unos 54 mil ferroviarios quedaron sin empleo.,quote read on the reopened page
+83-008,how_it_ended,"Leaders made a deal in late December; about 54,000 jobs were lost.","Sources differ: strikes into late December and about 54,000 jobs lost, or a settlement on 10 December after 42 days with about 3,000 men dismissed.",both reopened pages
+83-008,summary,"About 200,000 railway workers walked out against a plan to pull up 4,000 km of track and sell off workshops. It lasted into late December, and about 54,000 jobs went in the end.","About 200,000 railway workers walked out against a plan to pull up 4,000 km of track. Página 12 says the stoppages ran from 26 October into late December; La Izquierda Diario says 42 days from 30 October.",workshops sale not confirmed on the page; clash stated
+83-009,event_date.exact_quote,"a comienzos de los ´50, los dos trenes fueron llevados a la línea sur",viaje inaugural de El Marplatense,quote read on the reopened page
+83-010,event_date.exact_quote,Aún se recuerda aquel viaje,Gina Lollobrigida visita la ciudad de Mar del Plata (1954),quote read on the reopened page
+83-011,people_named.exact_quote,,"Diego Maradona, Evo Morales y Emir Kusturica",quote read on the reopened page
+83-012,event_date.exact_quote,,el Río Salado se desbordó,quote read on the reopened page
+83-014,place.exact_quote,,a más de 35 kilómetros de la capital mendocina,quote read on the reopened page
+83-014,people_named.exact_quote,,la senadora nacional Anabel Fernández Sagasti,quote read on the reopened page
+83-014,money.exact_quote,,$6.000 por pasajero,quote read on the reopened page
+83-015,event_date.exact_quote,,ocurrió el 10 de marzo de 1993,quote read on the reopened page
+83-018,event_date.exact_quote,closed all the services from Buenos Aires to the rest of the country,"On 10 March 1993, the Government of Argentina closed all the services from Buenos Aires to the rest of the country.",quote read on the reopened page
+83-020,event_date.exact_quote,arrived to Argentina for the San Martín urban service,"In December 2012, the first locomotives and coaches by Chinese company CSR arrived to Argentina",quote read on the reopened page
+83-021,event_date.exact_quote,,"El 31 de marzo de 1921, el ingeniero norteamericano nacionalizado argentino, Richard Maury",quote read on the reopened page
+83-021,how_it_ended.exact_quote,,el 17 de enero de 1948 se unieron los rieles en Socompa,quote read on the reopened page
+83-024,killed.exact_quote,,al menos 49 muertos,quote read on the reopened page
+83-024,injured.exact_quote,,675 heridos,quote read on the reopened page
+83-025,event_date.exact_quote,,1 de agosto de 1951,quote read on the reopened page
+83-026,people_named,"Gustavo Gago, company spokesman; Lidia Quinteros, cardboard collector","Gustavo Gago, company spokesman; Lidia Quinteros and Noemí, cardboard collectors","the ""no way out"" line is Noemí's, not Quinteros's"
+83-026,money.exact_quote,,pagando un abono mensual de 18 pesos,quote read on the reopened page
+83-033,event_date.exact_quote,,"all recovered by June 1, 2011",quote read on the reopened page
+83-034,injured.exact_quote,,"The entire train fell on its side, causing injuries to four of the passengers aboard.",quote read on the reopened page
+83-034,place.exact_quote,,mostly British and American,quote read on the reopened page
+83-034,summary,"A hired steam train with nearly 60 people, mostly British and American, fell on its side where the bank had washed away. Then a wood stove set one car alight, and it was put out.","A hired steam train with nearly 60 people, mostly British and American, fell on its side where the bank had been eroded. Then a wood stove started a fire, and it was put out.",does not match the reopened page
+83-035,event_date.exact_quote,the Mar del Plata south station was definitively closed,"On May 3, 1949, the Mar del Plata south station was definitively closed",quote read on the reopened page
+83-036,event_date,1968,1968-12,the page gives December 1968
+83-036,date_precision,year,month,month found on the page
+83-036,event_date.exact_quote,,the last train to Necochea crossed the bridge over the Quequén River in December 1968,quote read on the reopened page
+83-037,event_date.exact_quote,arrived to Mar del Plata station in November 2014,The first CNR CKD8 unit arrived to Mar del Plata station in November 2014.,quote read on the reopened page
+83-002,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-003,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-004,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-005,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-006,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-007,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-008,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-009,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-010,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-011,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-012,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-013,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-014,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-015,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-016,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-017,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-018,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-019,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-020,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-021,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-022,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-023,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-024,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-025,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-026,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-027,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-028,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-029,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-030,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-031,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-032,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-033,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-034,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-035,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-036,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-037,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-038,record,,checked,every source page reopened; fields compared 2026-12-22T12:24Z
+83-001,record,,partial,"both later accounts reopened and match (236 dead; or 142 dead and 368 hurt), but the Press page of 5 February 1970 behind the robbery and station-men lines is on a site that blocks this tool and was not reopened"

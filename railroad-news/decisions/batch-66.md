@@ -9,3 +9,10 @@
 - 2006 Overlander: another NZHistory page says it was discontinued in 2006; Wikipedia and NZHistory rail tourism page say it was reprieved.
 - Khandallah and City Rail Link state of knowledge checked 2026-12-22.
 - 66-040/042: Te Huia page carries both 5 and 6 April 2021; publish date 6 April used.
+
+
+## Independent check, 22 Dec 2026
+- Every source page reopened; changes are in batch-66-check.csv.
+- 66-001 and 66-012 now have exact days (Wikipedia royal train page).
+- 66-R001: the ODT page shows no date in the text read; 2010-11 kept as worked out earlier.
+- 66-014: the NZHistory page says 4 August 1923 in its text but 1922 in its hidden description; 1923 kept.

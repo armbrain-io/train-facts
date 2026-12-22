@@ -1,0 +1,56 @@
+id,field,old value,new value,reason
+65-011,main.summary,"John Long, a labourer, was killed when blasting powder went off without warning in the tunnel. Another man, Robert Carr, had died under a fall of earth the October before.","John Long, a labourer, went back into the tunnel to light a second powder charge after the first blast, and it exploded and killed him. Another man, Robert Carr, had died after a fall of earth the October before.","page says he re-entered to light the second fuse; ""without warning"" replaced"
+65-013,facts.event_date.exact_quote,all the plant is being constructed under the supervision of Mr Fairlie,arriving at Port Chalmers New Zealand on the 28th August 1872,"same date, quote replaced: the old one is from the Otago Witness of 30 September 1871"
+65-022,facts.people_named,,Dugald Mitchell (driver); Alexander Taylor (contractor's clerk),row added: second figure or source
+65-022,main.people_named,,Dugald Mitchell (driver); Alexander Taylor (contractor's clerk),names given on the reopened page
+65-003,facts.name in later records,,Glascott,row added: second figure or source
+65-021,main.event_date,1876,1876-09-01,page gives the day
+65-021,facts.event_date.value,1876,1876-09-01,page gives the day
+65-021,main.date_precision,year,day,page gives the day
+65-024,main.event_date,1878-01,1878-01-25,page gives the day
+65-024,facts.event_date.value,1878-01,1878-01-25,page gives the day
+65-024,main.date_precision,month,day,page gives the day
+65-025,main.summary,"The first through train between Christchurch and Dunedin became a contest between the American engine Washington and Otago's own Josephine, which broke down near Seacliff and was left behind. Some 10,000 people met the train, over an hour late, and the driver slept in a chair because there was no turntable to turn his engine.","The first through train between Christchurch and Dunedin became a contest between the American engine Washington and Otago's own Josephine, which broke down near Seacliff and was left behind. A crowd put at 10,000 to 12,000 met the train, over an hour late, and the driver and fireman slept in chairs because no beds could be had.","page: chairs because ""proper accommodation being impossible to obtain"", not for want of a turntable"
+65-025,facts.event date in another account,,1878-09-07,row added: second figure or source
+65-039,facts.year built in another place on the page,,1893,row added: second figure or source
+65-001,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-002,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-003,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-004,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-005,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-006,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-007,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-008,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-009,record,,ok,source reopened: Te Ara gives 74 km in 1870; Wikipedia gives 78 km open by 1869
+65-010,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-011,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-012,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-013,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-014,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-015,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-016,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-017,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-018,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-019,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-020,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-021,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-022,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-023,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-024,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-025,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-026,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-027,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-028,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-029,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-030,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-031,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-032,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-033,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-034,record,,ok,"sources reopened; they disagree on day and Governor, as the record says"
+65-035,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-036,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-037,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-038,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-039,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-040,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+65-041,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"

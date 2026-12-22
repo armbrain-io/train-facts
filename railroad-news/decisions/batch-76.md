@@ -52,3 +52,10 @@
 - Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
 - Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
 - "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
+
+## Check, 2026-12-22T12:24Z
+- All 35 records rechecked against the pages they cite.
+- 76-002: 7 June (Wikipedia) and 17 June (VOI) 1864 both confirmed on their pages; month kept.
+- 76-009: VOI puts the arrest of Semaoen the day before the strike; tirto, from Darmo Kondo, on 9 May. VOI calls Kadarisman the union secretary, tirto a sympathiser who collected money.
+- 76-015: page says "the date was 6th February 1942"; whether landing or crash is unclear.
+- 76-018: the two pages differ on prisoners (703, 693) and on labourers (about 20,000, over 80,000).

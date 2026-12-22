@@ -20,3 +20,7 @@
 - Thailand and Philippines records rest on Wikipedia histories, so confidence is low; Burma 1877 on The Irrawaddy. No report from the time found.
 - Paknam 1893: the page dates the opening to 11 April 1893.
 - Singapore newspapers not tried again; Papers Past skipped. Pictures: not searched. Coordinates blank.
+
+## Check, 2026-12-22T12:22Z
+- All 34 records rechecked against the pages they cite (Wikipedia x3, historicvietnam.com x2, The Irrawaddy). "Done" means the rows match those pages. 24 records rest on Wikipedia alone.
+- 75-014 carries several tolls (15; 17 dead and 23 dying; 13 bodies and 6 dying removed); the page does not settle them.

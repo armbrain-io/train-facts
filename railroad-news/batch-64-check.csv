@@ -1,2 +1,52 @@
 id,field,old value,new value,reason
 64-001,record,,partial,"offline check only, source not reopened: no report from the time found (reports file empty); one rail history site is the only source and every fact row has an empty quote, so the 19 April 1856 opening, the 21 April public start, the champagne lunch and the failed private companies are not shown by any quote; dates are consistent with each other (19 Apr 1856 a Saturday, 21 Apr a Monday, matching the 'PUBLIC MONDAY' headline idea, marked new); no duplicate."
+64-001,facts.event_date.exact_quote,,South Australia's first steam-powered railway was officially opened between Adelaide and Port Adelaide,quote found on the reopened page; field was empty
+64-008,main.summary,"Adelaide papers warned that the state railways were about to shed staff on a large scale. The figure given was about 2,000 jobs.","The Register, an Adelaide paper, reported that the state railways were about to shed staff on a large scale. Its headline put the figure at about 2,000 jobs.","only the Register is named on the page, as an index entry, not several papers"
+64-008,facts.first_reported.exact_quote,,"Railway Dismissals - About 2,000 Jobs To Go",headline as listed in the State Library index
+64-023,main.summary,The state government bought out the private Midland Railway Company and its line north to Walkaway. The company had run trains since the 1890s on land-grant money.,"The state government bought out the private Midland Railway Company and its line north to Walkaway. The first part of the company’s line, from Midland Junction to Gin Gin, had opened on 9 April 1891.","""land-grant money"" is not on the page"
+64-023,notes.period_words,land grant,private railway,land grant wording is not on the page
+64-025,main.summary,Freight could run from Port Pirie to Perth on one width of track once the line west of Kalgoorlie was rebuilt. Goods no longer had to be shifted between trains there.,"The standard gauge line reached Kalgoorlie, finishing one width of track from Perth. From this day freight trains began running between Port Pirie and Perth.",page does not say that goods stopped being shifted between trains
+64-025,notes.headline_ideas,ONE GAUGE TO PERTH (new) | NO MORE CHANGING AT KALGOORLIE (new) | WIDER RAILS FOR THE WEST (new),ONE GAUGE TO PERTH (new) | PORT PIRIE TO PERTH WITHOUT A BREAK (new) | WIDER RAILS FOR THE WEST (new),matches the corrected summary
+64-027,facts.place in another account,,"Level crossing at Roseworthy, near Gawler",row added: second figure or source
+64-027,main.summary,A double-decker bus ran into the side of a two-car Bluebird railcar at a crossing near Wasleys. Seventeen people died and 45 were hurt.,"A double-decker bus ran into the side of a two-car Bluebird railcar at a level crossing near Gawler, given as Wasleys in one list and Roseworthy in another. Seventeen people died and 45 were hurt.",the two sources name different places
+64-031,main.summary,A train loaded with cement and stone came off the rails after it met three steers on the track. Nobody aboard was reported hurt.,A train loaded with cement and stone came off the rails after it met three steers on the track. The list says nothing about injuries or the place.,"""nobody aboard was reported hurt"" is not on the page"
+64-038,main.railroad,BHP Mount Newman line,BHP iron ore railway,the article does not name the line
+64-038,facts.railroad.value,BHP Mount Newman line,BHP iron ore railway,the article does not name the line
+64-001,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+64-002,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-003,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-004,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-005,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-006,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-007,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-008,record,,fixed,"source reopened; it is a library index of headlines, the Register story itself was not read"
+64-009,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-010,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-011,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-012,record,,ok,"source reopened; date worked out from ""five days later"""
+64-013,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-014,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-015,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-016,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-017,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-018,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-019,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-020,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-021,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-022,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-023,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+64-024,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-025,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+64-026,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-027,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+64-028,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-029,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-030,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-031,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+64-032,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-033,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-034,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-035,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-036,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-037,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+64-038,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"

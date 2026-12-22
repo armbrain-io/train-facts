@@ -28,3 +28,5 @@
 - Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
 - Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
 - "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
+
+- Source check 2026-12-22T12:26Z: all 12 source pages of the 20 records reopened with WebFetch. The New York Sun page shows little beyond the first paragraph. 85-006: the page gives 30 November 1998 in the text and 1 December in a picture name.

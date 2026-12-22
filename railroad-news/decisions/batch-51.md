@@ -24,3 +24,5 @@
 Every record rechecked with WebFetch (answers come through a small model). 51-039 is now dated by year only. 51-003: the page gives both 21 October and 21 November 1919 for the next name. 51-019 and 177-003 look like the same event (Hitler speech on a train, 14 May 2023); not merged.
 
 - 2026-12-22: status back to checking: facts moved in from a merged duplicate record have not been reopened at their source.
+
+- 2026-12-22 checker: the Der Standard facts merged into 51-019 were reopened and match. Every record has now been rechecked; status done.

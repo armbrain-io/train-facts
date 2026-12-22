@@ -19,3 +19,9 @@
 - Second pass, 22 Dec from 08:26 UTC: web pages opened normally. No report from the time found for the new 64 records except the NPR one: Trove refuses, so they rest on rail history lists, State Library of South Australia notes, the National Museum and Wikipedia. All need a newspaper check by someone who can open Trove.
 - Pictures: not searched. Coordinates left blank: not on an opened page.
 - Records from the Wikipedia accident lists are set to low confidence.
+
+
+## Independent check, 22 Dec 2026
+- Every source page reopened; changes are in batch-64-check.csv.
+- 64-027: Wikipedia puts the crossing at Wasleys, railtram.com.au at Roseworthy. Both kept.
+- Trove stays closed to us, so there is still no report from the time except the NPR story (64-038).

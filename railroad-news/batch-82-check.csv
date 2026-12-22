@@ -1,0 +1,98 @@
+id,field,old value,new value,reason
+82-001,how_it_ended.exact_quote,,que culmina el 27 de enero de 1857,quote read on the reopened page
+82-001,event_date.exact_quote,recibidas,Son recibidas el 25 de diciembre de aquel año,quote read on the reopened page
+82-002,event_date.exact_quote,,aquel descarrilamiento a principios de agosto de 1857,quote read on the reopened page
+82-002,place.exact_quote,,"al regreso de un viaje de prueba hasta San José de Flores, sin consecuencias graves",quote read on the reopened page
+82-002,killed,0,,"the page says only ""sin consecuencias graves"", no count"
+82-002,summary,"A test train came off the rails on its way back from Flores a few weeks before the line was due to open. Nobody was badly hurt, but the opening had to wait until the end of the month.","A test train came off the rails on its way back from Flores in early August, weeks before the line opened. It did no serious harm, and the public opening followed on 29 August.",no page says the derailment delayed the opening
+82-002,writing-notes.headline_ideas,Test Train Leaves the Rails (new); Opening Put Off (new); A Bump on the Way From Flores (new),Test Train Leaves the Rails (new); Red Faces Before the Opening (new); A Bump on the Way From Flores (new),a delayed opening is not on the page
+82-003,event_date.exact_quote,,El recorrido oficial fue realizado el sábado 29 de agosto de 1857.,quote read on the reopened page
+82-003,people_named.exact_quote,,"Domingo Faustino Sarmiento, Bartolomé Mitre, Dalmacio Vélez Sársfield, Valentín Alsina y Estanislao del Campo",quote read on the reopened page
+82-003,people_named,Domingo Faustino Sarmiento; Bartolomé Mitre; Dalmacio Vélez Sársfield; Valentín Alsina; Alfonso Corazzi (driver),"Domingo Faustino Sarmiento; Bartolomé Mitre; Dalmacio Vélez Sársfield; Valentín Alsina; Estanislao del Campo; Alfonso Corazzi (mechanic and first professional driver, per El Litoral)",guest added from the page; Corazzi is on the El Litoral page
+82-004,event_date.exact_quote,,"The contract was officialized by the Government of Argentina on June 12, 1862.",quote read on the reopened page
+82-004,money.exact_quote,,an interest rate of 7% on the costs of construction over 40 years,quote read on the reopened page
+82-005,money.exact_quote,,"Finally Robertson paid a bribe of GBP 22,000.",quote read on the reopened page
+82-005,how_it_ended.exact_quote,,the new contract determined that the line would be extended to Dolores and Azul,quote read on the reopened page
+82-006,event_date.exact_quote,,"On March 7, 1864, works began",quote read on the reopened page
+82-007,event_date.exact_quote,,"The first section of the railroad (77 km from Buenos Aires to Jeppener) was inaugurated on August 14, 1865.",quote read on the reopened page
+82-008,event_date.exact_quote,,"En 1869 La Argentina fue vendida, al igual que otras cuatro, al Paraguay",quote read on the reopened page
+82-008,how_it_ended.exact_quote,,Fue radiada de servicio en 1890,quote read on the reopened page
+82-009,event_date.exact_quote,,"El 14 de abril de 1871, una pequeña formación compuesta por dos coches",quote read on the reopened page
+82-009,facts.killed,"about 14,000 in the epidemic","cerca de 14,000","as worded; the number is on the Canal 26 page, not El Litoral"
+82-009,facts.killed,"cerca de 14,000","about 14,000 in the epidemic",restored wording
+82-009,facts.killed.source_link,El Litoral page,Canal 26 page,the count is only on the Canal 26 page
+82-009,summary,"In the yellow fever epidemic a line was laid in about a month to a new burial ground, and trains began carrying the dead along Corrientes. John Allan drove the first with La Porteña and died of the fever himself three days later.","In the yellow fever epidemic a line was laid in 30 days to a new burial ground, and trains began carrying the dead along Corrientes. El Litoral says John Allan drove La Porteña on the first one and died of the fever three days later; another account is less sure the engine was hers.",the two pages differ
+82-010,event_date.exact_quote,,"On May 6, 1883, the first train arrived to Tandil.",quote read on the reopened page
+82-010,how_it_ended.exact_quote,,On September 1 the definitive opening of the line was promulgated.,quote read on the reopened page
+82-011,event_date.exact_quote,,"Finally the line reached the city of Bahía Blanca in April 1884, opening the service to passengers on July 7.",quote read on the reopened page
+82-011,how_it_ended.exact_quote,,The dock was made of steel and finished in 1885.,quote read on the reopened page
+82-012,event_date.exact_quote,,"On 26 September 1886, the first train arrived to",quote read on the reopened page
+82-013,people_named,Juan E. Clark (promoter),Juan E. Clark (concession holder),the page calls him the holder of the 1872 concession
+82-013,how_it_ended.exact_quote,,was opened in 1910,quote read on the reopened page
+82-014,killed.exact_quote,,La medida se dio en el marco de un accidente en el que murió una persona.,quote read on the reopened page
+82-014,place,Buenos Aires area,Argentina,the page names no place
+82-015,event_type,scandal,daily life,"a fire, no wrongdoing on the page"
+82-015,writing-notes.headline_ideas,Central Station in Flames (new); Nothing Left but the Clock (new); Homeless Railway Moves to La Boca (new),Central Station in Flames (new); Ensenada Trains Have No Home (new); Homeless Railway Moves to La Boca (new),a clock is not on the page
+82-015,event_date.exact_quote,,The fire that destroyed the Estación Central of Buenos Aires in 1897.,quote read on the reopened page
+82-015,how_it_ended.exact_quote,,"On July 1, 1898, the Buenos Aires and Ensenada Port Railway was acquired",quote read on the reopened page
+82-016,event_date.exact_quote,,"employed nearly 2,700 men",quote read on the reopened page
+82-017,how_it_ended.exact_quote,,Due to lack of funds the line was never built.,quote read on the reopened page
+82-018,people_named.exact_quote,osa negra,"con el mote de ""osa negra"" por parte de los soldados",quote read on the reopened page
+82-020,event_date.exact_quote,,"On December 1, 1910",quote read on the reopened page
+82-019,event_date.exact_quote,,the link between Mendoza and Santa Rosa de Los Andes in Chile,quote read on the reopened page
+82-021,event_date.exact_quote,,Building began in June 1909,quote read on the reopened page
+82-022,event_date.exact_quote,,the station was opened on 1 August 1915,quote read on the reopened page
+82-023,event_date.exact_quote,,se había extendido por 52 días,quote read on the reopened page
+82-023,how_it_ended.exact_quote,,el fondo social del gremio se había agotado,quote read on the reopened page
+82-024,how_it_ended,Building began in 1863.,A company led by William Wheelwright was given the concession in 1863.,as on the page
+82-024,summary,"The American engineer Allan Campbell reported on a railway from Rosario to Córdoba and put it at £4,000 a mile. It was the plan for what became the country's great inland line.","The American engineer Allan Campbell sent the government a proposal for a railway from Rosario to Córdoba with its costs worked out, 4,974,200 in all. A study put the cost at £4,000 a mile.","the page ties the per-mile figure to a study, not to Campbell by name"
+82-024,event_date.exact_quote,,Allan Campbell sent a proposal to members of the government,quote read on the reopened page
+82-024,money.exact_quote,,"revealed a cost of 4,000 sterling per mile built",quote read on the reopened page
+82-025,event_date.exact_quote,,"In September 1867, the government authorized a new disbursement of $1,500,000 to conclude the pending works.",quote read on the reopened page
+82-025,people_named.exact_quote,,Minister Rawson expressed disagreement for the paralysis of the works.,quote read on the reopened page
+82-025,summary,"Work on the line to Córdoba stopped at Villa María because the company said it had not been given its promised land. The minister Rawson complained, and the state then found another 1.5 million to finish it.","The line to Córdoba had reached Villa María when work stood still, because the company said it could not go on until it was given its pending land. The minister Rawson objected, and in September the government authorised another 1.5 million to finish the job.",does not match the reopened page
+82-026,event_date.exact_quote,,President Domingo Faustino Sarmiento inaugurated the Córdoba-Rosario line on 18 April1870.,quote read on the reopened page
+82-027,event_date.exact_quote,,arrived at Puerto Madryn carrying 465 immigrants and materials for the line's construction,quote read on the reopened page
+82-028,writing-notes.what_came_out_later,,Date worked out from the page: Roca rode four days after 19 January 1887.,date is derived
+82-029,event_date.exact_quote,,photographers were present at the meeting calling the strike by the workers during the construction of the railway in 1887,quote read on the reopened page
+82-030,writing-notes.what_came_out_later,A navy captain had doubted it would pay.,"A navy captain had doubted it would pay. The page gives the opening as June 12th, or possibly July 1st, without a year next to it.",day is disputed on the page
+82-030,event_date.exact_quote,,June 12th (or possibly July 1st),quote read on the reopened page
+82-030,money.exact_quote,,"the works and equipment would have cost around £100,000",quote read on the reopened page
+82-030,summary,"The railway from the bay to Trelew opened, a town named after its Welsh promoter Lewis Jones. The first through train did the 70 km in 75 minutes, though the timetable later allowed 135.","The railway from the bay to Trelew opened, a town named after its Welsh promoter Lewis Jones. The first through train, a light one with extra engine help, did the 70 km in 75 minutes, though the timetable later allowed 135.",the page explains the fast time
+82-031,event_date.exact_quote,,"At Christmastime in 1889, almost 70 people met in a bar",quote read on the reopened page
+82-032,event_date.exact_quote,,were laid in 1909 and 1910 for use with a steam locomotive,quote read on the reopened page
+82-032,how_it_ended.exact_quote,,the service was not viable and closed in 1952,quote read on the reopened page
+82-033,event_date.exact_quote,,El Rápido (inaugurated in 1910),quote read on the reopened page
+82-001,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-002,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-003,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-004,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-005,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-006,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-007,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-008,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-009,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-010,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-011,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-012,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-013,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-014,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-015,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-016,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-017,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-018,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-019,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-020,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-021,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-022,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-023,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-024,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-025,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-026,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-027,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-028,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-029,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-030,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-031,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-032,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z
+82-033,record,,checked,every source page reopened; fields compared 2026-12-22T12:22Z

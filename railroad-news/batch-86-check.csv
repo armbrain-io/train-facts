@@ -27,3 +27,32 @@ id,field,old value,new value,reason
 86-002,writing-notes.what_came_out_later,"Meiggs, who had restarted the works in 1861, went on to build railways in Peru.","Meiggs, who had restarted the works in 1861, went on to build railways in Peru. The finished line measured 187 km, according to the National Library.","Merged from 110-001 (same event); offline, source not reopened."
 86-002,writing-notes.period_words,trenes prolijamente adornados,trenes prolijamente adornados; banquete; comitiva; ferrocarril,"Merged from 110-001 (same event); offline, source not reopened."
 86-002,facts,,6 rows added,"Moved from 110-001 (same event), including figures that disagree; offline, sources not reopened. banquet and builder_speech rows were written from its summary, whose only source is that page; no quote."
+86-001,people_named,William Wheelwright; Juan Mouat; Agustín Edwards Ossandon; Diego Carballo; Candelaria Goyenechea de Gallo,William Wheelwright (engineer); Juan Mouat (first proposed it); Agustín Edwards Ossandon; Diego Carballo; Candelaria Goyenechea de Gallo,roles read on the page
+86-001,summary,"The first stretch of a desert railway opened at the port of Caldera in July 1851. The engine Copiapo ran on it, and local mining money had backed the scheme.","The first 41 km of a desert railway opened from the port of Caldera to Monte Amargo in July 1851. The engine Copiapo ran on it, and local mining money had backed the scheme.",end point read on the page
+86-002,facts.banquet,outdoor banquet; Meiggs was given a jewel,outdoor banquet; Meiggs was given a jewel,"same value, quote found"
+86-002,banquet.exact_quote,,gran banquete campestre,quote read on the reopened page
+86-004,killed.exact_quote,,Nueve fueron los muertos,quote read on the reopened page
+86-004,event_date.exact_quote,,11 y 45 minutos de la noche,quote read on the reopened page
+86-005,summary,"The president's daughter, América Alfaro, put in the last golden spike at Chimbacalle in Quito. The American minister wrote home about a lunch for diplomats and sent out 500 invitations for a party of his own.","The president's daughter, América Alfaro, put in the last golden spike at Chimbacalle in Quito. The American minister wrote home about the president's lunch for diplomats and sent out 500 invitations for a party of his own.",the lunch was given by President Alfaro
+86-005,invitations_sent_by_US_minister.exact_quote,,to which we have issued 500 invitations,quote read on the reopened page
+86-009,killed.exact_quote,,provocó la muerte de 58 personas,quote read on the reopened page
+86-009,injured.exact_quote,,dejó a otras 510 con diversas lesiones,quote read on the reopened page
+86-009,seriously_injured.exact_quote,,111 de ellas de gravedad,quote read on the reopened page
+86-014,summary,"Cannon on three hills told Quito that the train was coming, and about 30,000 people watched it pass under an arch of flowers. The archbishop had every church bell rung each hour until night, and seven new postage stamps were issued.","Cannon on three hills told Quito that the train was coming, and about 30,000 people turned out. The archbishop had the church bells rung through the day, and seven new postage stamps were issued.",an arch of flowers and hourly bells were not confirmed on the reopened page
+86-014,writing-notes.headline_ideas,Cannon! The train is here (new) | Bells every hour (new) | The dead city wakes (new),Cannon! The train is here (new) | Bells all day long (new) | The dead city wakes (new),matches the page
+86-001,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-002,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-004,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-005,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-009,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-010,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-011,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-012,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-013,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-014,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-016,record,,checked,every source page reopened; fields compared 2026-12-22T12:26Z
+86-003,record,,partial,"the only source page is on Trove, which blocks this tool; not reopened"
+86-006,record,,partial,"the only source page is on Trove, which blocks this tool; not reopened"
+86-007,record,,partial,"the only source page is on Trove, which blocks this tool; not reopened"
+86-008,record,,partial,"the only source page is on Trove, which blocks this tool; not reopened"
+86-015,record,,partial,"the only source page is on Trove, which blocks this tool; not reopened"

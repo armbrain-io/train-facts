@@ -4,3 +4,63 @@ id,field,old value,new value,reason
 75-003,record,,partial,"offline check only, source not reopened: wikipedia is the only source, no report from the time found; date, RAF and 'out of commission for the rest of the war' are in the quotes; which bridges is not stated in the quote; event_type 'wreck' for an air raid; country and railroad rows have no quote."
 75-004,record,,partial,"offline check only, source not reopened: wikipedia is the only source, no report from the time found; date, name, office, two killed and Konkoita are all in the quote; country and railroad rows have no quote."
 75-005,record,,partial,"offline check only, source not reopened: wikipedia is the only source, no report from the time found; date and Nam Tok are in the quote; 'went into regular use' and 'the rest of the way to Burma was not restored' have no quote; country and railroad rows have no quote."
+75-011,main.how_it_ended,By 1936 seventeen big German-built engines had gone to Saigon.,By 1936 twenty German-built Hanomag engines had gone to Saigon.,"Page lists 7 Pacifics, 10 Decapods and 3 2-8-2Ts: 20, not 17"
+75-011,facts.how_it_ended.value,By 1936 seventeen big German-built engines had gone to Saigon.,By 1936 twenty German-built Hanomag engines had gone to Saigon.,"Page lists 7 Pacifics, 10 Decapods and 3 2-8-2Ts: 20, not 17"
+75-014,main.summary,"A train on the rack railway to Đà Lạt ran off the track at night and crushed a fourth-class car. A Hanoi weekly said it was the fourth deadly wreck in ten months and blamed old engines, few staff and low pay.","The night train from Đà Lạt to Saigon ran off the rack railway at Kabeu and a fourth-class car was crushed. A Hanoi weekly said it was the fourth deadly wreck in ten months and blamed old engines, few staff and low pay.","Page: the 8pm overnight train ran from Đà Lạt to Saigon, not to Đà Lạt"
+75-014,main.place,"Kabeu, on the climb to Đà Lạt","Kabeu, on the Đà Lạt rack railway",Direction of travel was wrong in the old wording
+75-014,facts.place.value,"Kabeu, on the climb to Đà Lạt","Kabeu, on the Đà Lạt rack railway",Direction of travel was wrong in the old wording
+75-014,main.first_reported,The introduction to the page gives 15 dead; the 1938 article itself speaks of 17 dead and 23 dying.,"L'Effort, Hanoi, 17 and 24 June 1938 (translation): 17 dead and 23 dying of 44 passengers; the page's modern introduction gives 15 dead and about 20 injured",Print dates and both tolls read on the page
+75-014,facts.first_reported.value,The introduction to the page gives 15 dead; the 1938 article itself speaks of 17 dead and 23 dying.,"L'Effort, Hanoi, 17 and 24 June 1938 (translation): 17 dead and 23 dying of 44 passengers; the page's modern introduction gives 15 dead and about 20 injured",Print dates and both tolls read on the page
+75-014,facts.event_date.exact_quote,This is the fourth fatal rail disaster in less than 10 months.,At around 10pm on Friday 13 May 1938,Old quote did not carry the date
+75-014,facts.killed.exact_quote,,leaving 15 dead and around 20 injured,quote read on page
+75-014,facts.injured.exact_quote,,leaving 15 dead and around 20 injured,quote read on page
+75-014,facts.killed (article text).exact_quote,,17 dead and 23 dying out of 44 passengers,quote read on page
+75-015,main.summary,"At six in the morning the first train in Burma pulled out of Rangoon with the British commissioner aboard. The line to Prome had taken three years, and Indian labourers had done much of the work.","At six in the morning the first train in Burma pulled out of Rangoon with the British commissioner aboard, and went as far as Insein. The line to Prome had taken three years, and Indian labourers had done much of the work.",Page: the first trip ran only from Rangoon to Insein and back
+75-019,main.summary,The king opened a private railway from Bangkok to the river mouth at Paknam. The source calls it the first workable railway in Siam.,The king opened a private railway from Bangkok to the river mouth at Paknam. The source calls it the first viable railway in Siam.,"Page says ""viable"", not ""workable"""
+75-019,facts.claim: first viable railway,(new row),"yes, per the source",second source or missing fact added
+75-024,main.summary,"King Vajiravudh put the northern and southern railways under one head, Prince Kamphaeng Phet. He was the first Thai in the post, at a time when the war had left few foreign engineers.","King Vajiravudh put the northern and southern railways under one head, Prince Kamphaeng Phet. He was the first Thai in the post, and the war had cost the department its 28 German engineers.","Page speaks of 28 German engineers dismissed, not a general lack of foreign engineers"
+75-024,facts.German engineers,(new row),28,second source or missing fact added
+75-018,facts.contractor,(new row),Murray Campbell,second source or missing fact added
+75-021,facts.event_date.exact_quote,,"In December 1896, King Chulalongkorn took the opportunity to travel by train to the construction site",quote read on page
+75-023,facts.travel time.exact_quote,,"took five days, by train it was reduced to six hours",quote read on page
+75-025,facts.event_date.exact_quote,The line opened as the Ferrocarril de Manila a Dagupan,"The line opened as the Ferrocarril de Manila a Dagupan on November 24, 1892",Old quote stopped before the date
+75-028,facts.event_date.exact_quote,,"In 1983, underfunding resulted in more cutting of services and the layoff of 1,000 employees",quote read on page
+75-031,facts.event_date.exact_quote,,"On July 14, 2009, President Arroyo presided over the launch of new diesel multiple units from Hyundai Rotem",quote read on page
+75-032,main.summary,"The Bicol Express set out on its comeback trip, but the bank under the track gave way at Sipocot. The train had been off the timetable for years.","The Bicol Express set out on its comeback trip, but the bank under the track gave way at Sipocot. Regular intercity service had ended in 2006.","Page gives 2006 for the end of regular service; ""for years"" was loose"
+75-032,facts.how_it_ended.exact_quote,,"the Bicol Express service was indefinitely suspended on October 26, 2012",quote read on page
+75-012,main.how_it_ended,The last stretch opened to trains on 1 October.,"The last stretch, Hảo Sơn to Đại Lãnh, opened to trains on 1 October.",Section named on page
+75-012,facts.how_it_ended.value,The last stretch opened to trains on 1 October.,"The last stretch, Hảo Sơn to Đại Lãnh, opened to trains on 1 October.",Section named on page
+75-001,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source"
+75-002,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source"
+75-003,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source"
+75-004,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source"
+75-005,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source"
+75-006,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-007,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-008,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-009,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-010,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-011,record,,fixed,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-012,record,,fixed,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-013,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one specialist history site"
+75-014,record,,fixed,rechecked 2026-12-22T12:22Z: translated 1938 article reopened; tolls differ inside the page and are kept apart
+75-015,record,,fixed,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; one news feature"
+75-016,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-017,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-018,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-019,record,,fixed,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-020,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-021,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-022,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-023,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-024,record,,fixed,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-025,record,,fixed,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-026,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-027,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-028,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-029,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-030,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-031,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-032,record,,fixed,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-033,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"
+75-034,record,,ok,"rechecked 2026-12-22T12:22Z: page reopened; date, places, names and quotes match; Wikipedia is the only source, confidence stays low"

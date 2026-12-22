@@ -79,3 +79,5 @@ id,field,old value,new value,reason
 38-038,record,,fixed,"History Ireland and Advertiser pages reopened: 1903, summer train; the Advertiser wrongly dates the closure 1934. No report from the time found"
 38-039,record,,fixed,"Ask About Ireland and Wikipedia pages reopened: 1 March 1907, place corrected to Lispole Viaduct. No report from the time found"
 38-024,merge,,153-010,"153-010 is the same event and was merged in (offline, moved rows not reopened). Reports: 153-R010-1 is now 38-R002; 153-R010-2 is now 38-R003."
+38-024,record,,ok,"merged rows reopened 22 Dec 2026: the two Spectator pages of 23 September 1911 and the page of 7 October 1911 (strike ended Wednesday, 4 October) all hold the quoted words; dates match"
+38-024,main.how_it_ended,The strike collapsed in late September; about one in ten strikers was not taken back.,The men accepted the company terms on 4 October 1911 (The Spectator; a later account says late September); about one in ten strikers was not taken back.,"the paper of 7 October 1911 dates the end to Wednesday, 4 October"

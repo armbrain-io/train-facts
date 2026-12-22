@@ -62,7 +62,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-010,place,"Osakayama, between Kyoto and Otsu",,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
 56-010,country,Japan,,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
 56-010,railroad,Government railway,,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
-56-010,people_named,Inoue Masaru,,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
 56-010,tunnel length,664.8,m,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,the Japanese dug Osakayama tunnel between Kyoto and Otsu (664.8m) without the help of foreigners.,
 56-011,event_date,1880-11,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
 56-011,place,"Temiya (Otaru) to Sapporo, Hokkaido",,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
@@ -77,7 +76,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-012,place,"Otaru to Sapporo, Hokkaido",,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
 56-012,country,Japan,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
 56-012,railroad,Horonai Railway,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
-56-012,people_named,Emperor Meiji,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-012,people_named,Emperor Meiji,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,"rode the line from Otaru to Sapporo, and gave his approval",
 56-013,event_date,1882-06-25,,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,1882年(明治15年)年6月25日にまず新橋 - 日本橋間で開始され,Began first between Shimbashi and Nihonbashi on 25 June 1882
 56-013,place,"Shimbashi to Nihonbashi, Tokyo",,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
 56-013,country,Japan,,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
@@ -119,8 +118,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-019,event_date,1891-10-28,,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,濃尾地震は、1891年(明治24年)10月28日6時38分50秒に発生した。,The Nobi earthquake struck at 6:38:50 on 28 October 1891.
 56-019,place,"Nagara River bridge, Gifu",,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,長良川鉄橋の落下をはじめ、耐震構造になっていなかった橋梁や煉瓦の建築物などが破壊された,"Bridges and brick buildings not made to resist earthquakes were destroyed, beginning with the fall of the Nagara River railway bridge"
 56-019,country,Japan,,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,,
-56-019,railroad,Government railway (Tokaido line),,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,,
-56-019,how_it_ended,Earthquake protection was added on the Usui line.,,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,,
+56-019,railroad,Government railway,,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,,
+56-019,how_it_ended,Earthquake protection was added on the Usui line.,,1891,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,濃尾地震でレンガ造りの建造物が倒壊したことを受け、橋脚に石柱を組み合わせたりレンガを縦に積むなどの地震対策が採り入れられた,"After brick structures collapsed in the Nobi earthquake, protective measures such as stone columns in the piers and bricks laid upright were adopted."
 56-020,event_date,1893-04-01,,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,官営鉄道中山道線として横川 - 軽井沢間が開通した,Yokokawa-Karuizawa opened as part of the government railway's Nakasendo line
 56-020,place,Yokokawa to Karuizawa (Usui Pass),,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
 56-020,country,Japan,,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
@@ -157,7 +156,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-024,how_it_ended,The flag runners lasted until 1904.,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,告知人の制度自体は1904年（明治37年）まで継続された。,The warner system itself continued until 1904.
 56-024,runners,"boys with red flag by day, lantern by night",,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,告知人は子供が多く登用され、昼は赤旗を、夜は提灯を持って,"Many of the warners taken on were children, with a red flag by day and a lantern by night"
 56-024,accidents to runners,many,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,告知人が電車に轢かれる事故が多発した。,Accidents in which warners were run over by the cars were frequent.
-56-025,event_date,1899-05-25,,1899,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,"a dining car service (1899), and connecting sleeping cars (1900)",
+56-025,event_date,1899-05-25,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,日本初の食堂車は、1899年5月25日に私鉄の山陽鉄道,"Japan's first dining car was on 25 May 1899, by the private Sanyo Railway"
 56-025,place,Kyoto to Mitajiri,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,,
 56-025,country,Japan,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,,
 56-025,railroad,Sanyo Railway,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,,
@@ -201,14 +200,14 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-031,place,Tokyo,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
 56-031,country,Japan,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
 56-031,railroad,Tokyo street railways,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
-56-031,how_it_ended,Martial law was declared; the Katsura cabinet fell on 7 January 1906.,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-031,how_it_ended,Martial law was declared; the Katsura cabinet fell on 7 January 1906.,,1905,https://en.wikipedia.org/wiki/Hibiya_incendiary_incident,wikipedia,,
 56-031,streetcars burned,11,cars,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,"on the night of Sept. 6, when eleven electric cars were burnt.",
 56-031,"killed in the whole riot, not on the railway",17,people,1905,https://en.wikipedia.org/wiki/Hibiya_incendiary_incident,wikipedia,"Casualties included 17 people killed, and over 450 policemen, 48 firemen, and civilians injured.",
 56-032,event_date,1906-03-15,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,Mar. 15th a group of the agitators head by the members of the Japan Socialists,
 56-032,place,"Hibiya Park, Tokyo",,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
 56-032,country,Japan,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
 56-032,railroad,Tokyo street railways,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
-56-032,money,4 sen flat fare,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-032,money,4 sen flat fare,,1906,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
 56-032,how_it_ended,The fare rose to a flat 4 sen on 12 September 1906.,,1906,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,翌12日には運賃を4銭均一に引き上げた.,"On the next day, the 12th, the fare was raised to a flat 4 sen."
 56-032,arrests in September,113,people,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,"dozens of injuries, and 113 arrests.",
 56-033,event_date,1906-03,,1906,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,"In March 1906, the Diet passed the Railway Nationalization Act",

@@ -3,3 +3,99 @@ id,field,old value,new value,reason
 49-044,main.how_it_ended,,Renfe opened an internal inquiry,from the merged record; source not reopened (elDiario.es)
 49-044,writing-notes.period_words,jornada (working day),jornada (working day); Alvia; maquinista,from the merged record; source not reopened
 49-044,merge,,178-001,"178-001 is the same event and was merged in (offline, moved rows not reopened). Reports: 178-R001-1 is now 49-R018."
+49-003,main.summary,"A Norte train left the rails on a curve at Bilbao on the first morning of the general strike and its engine went down the bank, killing five. The company side said rails had been lifted, while Socialists including Prieto blamed poor track and excessive speed.","A mail train left the rails near the Cantalojas tunnel at Bilbao on the first day of the general strike and its engine went down the bank, killing five. The authorities said strikers had lifted the rails, while the Socialists, Prieto among them, blamed poor track and excessive speed.","the blame came from the authorities and the paper El Nervión, not the company; time of day differs between sources (morning, midday)"
+49-003,facts.railroad.source_link,https://en.wikipedia.org/wiki/1917_Spanish_general_strike,https://repositorioinstitucional.ceu.es/jspui/bitstream/10637/12210/79/El%20Debate%2019170820.pdf,Wikipedia does not name the company of this train; El Debate ties it to the Norte line by context
+49-003,facts.railroad.source_type,wikipedia,newspaper,follows the source change
+49-004,facts.railroad.source_link,https://www.libertaddigital.com/cultura/historia/almanaque-de-la-historia-de-espana/1919-se-inaugura-la-primera-linea-del-metro-de-madrid-10495/,https://repositorioinstitucional.ceu.es/bitstream/10637/12249/61/El%20Debate%2019191101.pdf,cited page names no company; El Debate of 1 November 1919 does
+49-004,facts.railroad.source_type,news outlet,newspaper,follows the source change
+49-005,main.first_reported,"More than 24,000 passengers by 2 p.m.; about 78,000 expected for the day (El Debate)","More than 24,000 passengers by 2 p.m.; about 78,000 for the day by the paper's own estimate (El Debate)","78,000 is the estimate for the whole day (390 trips of about 200), not a forecast"
+49-005,facts.first_reported.value,"More than 24,000 passengers by 2 p.m.; about 78,000 expected for the day (El Debate)","More than 24,000 passengers by 2 p.m.; about 78,000 for the day by the paper's own estimate (El Debate)",same
+49-005,main.summary,"The public got its first day on the Madrid underground, with the first train at 6:30 in the morning and crowds all day. El Debate expected about 78,000 riders; later accounts give just over 56,000.","The public got its first day on the Madrid underground, with the first train at 6:30 in the morning and crowds all day. El Debate reckoned about 78,000 riders; a later account gives just over 56,000.",same
+49-005,notes.what_came_out_later,"The exact first-day count is still given differently: 78,000 expected, 56,000 later.","The first-day count is given differently: about 78,000 by El Debate's estimate, 56,000 in a later account.",same
+49-005,notes.period_words,perra (small coin); taquilla (ticket window),taquilla (ticket window); viajeros (passengers),"""perra"" is not in the article"
+49-R003,reports.headline_as_printed,UN GRAN ÉXITO,Se inaugura el Metropolitano,"""UN GRAN ÉXITO"" is the line above the headline"
+49-006,main.summary,Toledo's new railway station was inaugurated. The chronology that records it gives no more than the day.,Toledo's new railway station was inaugurated. It was built in the neo-Mudéjar style to a design by Narciso Clavería.,chronology gives style and architect
+49-006,main.people_named,,Narciso Clavería (architect),named on the page
+49-006,facts row,,"49-006 | people_named | Narciso Clavería (architect) |  | 1919 | https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf | archive | de estilo neomudéjar, obra de Narciso Clavería. | in neo-Mudéjar style, the work of Narciso Clavería.",added from the page
+49-009,main.how_it_ended,,Closed on 15 January 1966.,on the page
+49-009,facts row,,49-009 | how_it_ended | Closed on 15 January 1966. |  | 1966 | https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf | archive | Clausurado el 15 de enero de 1966. | Closed on 15 January 1966.,added from the page
+49-009,main.summary,A metre-gauge railway opened up the Cidacos valley from Calahorra to the spa village of Arnedillo. The source chronology gives the day and little else.,A metre-gauge railway opened up the Cidacos valley from Calahorra to the spa village of Arnedillo. It lasted until 1966.,closing date is in the source
+49-010,main.summary,Barcelona's first Metro line opened between the Plaza de Cataluña and Lesseps. Madrid had had its own underground for five years.,Barcelona's Metro opened between the Plaza de Cataluña and Lesseps. Madrid had had its own underground for five years.,no source read calls it the first line; Wikipedia gives that title to an 1863 railway
+49-014,main.summary,A steam railcar went into regular service between Zafra and Huelva. The chronology calls it the only one of its kind Spain ever had.,"A steam railcar nicknamed El Piojo Verde, the Green Louse, went into regular service between Zafra and Huelva. The chronology calls it the only one of its kind Spain ever had.",nickname is in the source
+49-014,facts row,,49-014 | nickname | El Piojo verde (the Green Louse) |  | 1929 | https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf | archive |  | ,added from the page
+49-016,main.summary,"The day after the Republic was proclaimed, Queen Victoria Eugenia left Spain by train with her children, waiting at the roadside until it came. The Duke of Zaragoza, drove the engine to the frontier.","The day after the Republic was proclaimed, Queen Victoria Eugenia left Spain by train with her children, waiting at the roadside until it came. The Duke of Zaragoza drove the engine to the frontier.",comma slip
+49-020,main.how_it_ended,"The royal carriage Franco used was retired in 1956, sold for scrap in 1975 and sits half restored in Soria province.","The royal carriage Franco used was retired in 1956, sold off in 1975 and sits partly dismantled in a warehouse in Soria province.","page says ""medio desmontado""; ""half restored"" was wrong"
+49-020,facts.how_it_ended.value,"The royal carriage Franco used was retired in 1956, sold for scrap in 1975 and sits half restored in Soria province.","The royal carriage Franco used was retired in 1956, sold off in 1975 and sits partly dismantled in a warehouse in Soria province.",same
+49-022,main.summary,"The Franco government put the broad-gauge railways into one state company, RENFE. About twenty private companies disappeared into it.","The Franco government put the broad-gauge railways into one state company, RENFE. It began with some 12,400 km of line, only 444 km of it electrified.","""about twenty private companies"" is not on the page; figures on the page used"
+49-022,notes.headline_ideas,Twenty Railways Become One (new) | The State Takes the Throttle (new) | RENFE Is Born (new),Spain Makes Its Railways One (new) | The State Takes the Throttle (new) | RENFE Is Born (new),"""Twenty Railways"" has no source"
+49-024,facts.killed.exact_quote,"La cifra oficial fue de 78 muertos y 75 heridos, aunque se estima que hubo alrededor de 500 fallecidos.",Según informó Renfe posteriormente hubo 78 muertos y 75 heridos,"earlier quote was a paraphrase, not on the page"
+49-024,main.summary,"A mail train ran into a shunting engine in a tunnel and a coal train then hit the wreck, which burned for two days. The official count was 78, popular estimates ran to 500 or more, and recent historians say about 100 or at least fewer than 200.","A mail express with failing brakes ran into a shunting engine in a tunnel and a coal train then hit the wreck, which burned for two days. The official count was 78, popular estimates ran to 500 or more, and recent historians say about 100 or at least fewer than 200.",brake failure is in the source
+49-025,notes.what_came_out_later,"The Talgo II made its last run, Madrid to Palencia, on 15 January 1971.",Talgo II trains ran in Spain until 1972.,last-run date and route not found on the pages read; Wikipedia gives 1972
+49-029,facts row,,"49-029 | injured, another list | 160 |  | 1970 | https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain | wikipedia |  | ",sources disagree
+49-029,main.summary,"Two trains on the Plentzia to Bilbao line met head-on at Urduliz on an August Sunday, killing 33 and injuring 47.","Two trains on the Plentzia to Bilbao line met head-on at Urduliz on an August Sunday, killing 33. The injured are put at 47 in one list and 160 in another.",sources disagree
+49-037,main.summary,"The Transcantábrico, a hotel train on narrow gauge, made its inaugural trip over a line built for coal. Its lounge cars were Pullmans dating from 1923.","The Transcantábrico, a hotel train on narrow gauge, made its inaugural trip over rails that had long carried coal. Its lounge cars were Pullmans dating from 1923.","page says the rails historically carried coal, not that they were built for it"
+49-043,main.how_it_ended,"On 26 July 2024 the driver and the former safety director were each sentenced to two years, six months and one day.","On 26 July 2024 the driver and the former safety director were each sentenced to two years, six months and one day in prison.",clearer
+49-046,main.people_named,"a baby girl, Adhara",,private newborn child: name left out
+49-046,facts row,"49-046 | people_named | a baby girl, Adhara |  | 2024 | https://www.vozpopuli.com/espana/madrid/nace-nina-estacion-chamartin.html | news outlet |  | ",removed,private newborn child: name left out
+49-R016,reports.print_date,2026-10-28,2026-10-31,the headline and quote are of the update of Saturday 31 October; the page was first posted on 28 October
+49-002,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-003,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-004,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-005,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-006,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-007,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-008,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-009,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-010,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-011,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-012,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-013,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-014,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-015,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-016,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-017,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-018,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-019,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-020,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-021,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-022,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-023,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-024,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-025,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-026,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-027,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-028,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-029,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-030,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-031,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-032,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-033,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-034,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-035,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-036,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-037,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-038,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-039,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-040,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-041,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-042,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-043,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-044,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-045,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-046,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-047,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-049,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-050,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-051,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above
+49-052,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+49-048,facts.money.exact_quote,"Según la valoración de la empresa ADIF, el cableado sustraído y los daños derivados se estima en unos 25.000 euros.",ascienden a unos 25.000 euros,Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.money.english_translation,"By ADIF's valuation, the stolen cable and resulting damage are put at some 25,000 euros.","amount to about 25,000 euros",Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.money.source_type,government report,news outlet,Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.money.source_link,https://www.interior.gob.es/opencms/es/detalle/articulo/Detenidos-los-presuntos-autores-del-robo-de-cable-de-cobre-en-las-vias-del-Ave-que-afecto-a-decenas-de-trenes-y-miles-de-viajeros-el-pasado-4-de-mayo/,https://forbes.es/economia/755429/detenidas-dos-personas-por-el-robo-de-cobre-en-las-vias-del-ave-en-mayo-con-danos-de-25-000-euros/,Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.how_it_ended.exact_quote,Han sido detenidas dos personas que vivían en localidades próximas a los lugares donde se cometieron los robos.,Detenidas dos personas por el robo de cobre en las vías del AVE en mayo,Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.how_it_ended.english_translation,Two people who lived in towns near the places of the thefts have been arrested.,Two people arrested over the copper theft on the high-speed tracks in May,Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.how_it_ended.source_type,government report,news outlet,Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.how_it_ended.source_link,https://www.interior.gob.es/opencms/es/detalle/articulo/Detenidos-los-presuntos-autores-del-robo-de-cable-de-cobre-en-las-vias-del-Ave-que-afecto-a-decenas-de-trenes-y-miles-de-viajeros-el-pasado-4-de-mayo/,https://forbes.es/economia/755429/detenidas-dos-personas-por-el-robo-de-cobre-en-las-vias-del-ave-en-mayo-con-danos-de-25-000-euros/,Interior Ministry page would not load on recheck; same facts reopened at Forbes España
+49-048,facts.first estimate of cable value.exact_quote,Puede tener un valor muy reducido.,Tan sólo 300 euros.,wording on the page
+49-048,facts.first estimate of cable value.english_translation,It may have a very small value.,Only 300 euros.,follows the quote
+49-048,record,,fixed,"Ara page reopened and matches; arrests and 25,000 euros now rest on Forbes España, 4 July 2025"

@@ -31,3 +31,5 @@
 - 1961 strike: Página 12 starts it on 26 October and says it lasted to late December; La Izquierda Diario says 30 October, 42 days, ended 10 December. Both dates kept.
 - La Trochita, Roca line and national items rest on Wikipedia, mostly to the year: low confidence, no report from the time found.
 - diariojornada.com.ar did not load; santafe.gob.ar not tried again.
+
+- Source check 2026-12-22T12:24Z: 37 of 38 records rechecked on their reopened pages. Only 83-001 is left: its Papers Past page cannot be reopened, so the robbery theory and the two men held rest on the first reading.

@@ -1,3 +1,64 @@
 id,field,old value,new value,reason
 63-001,record,,partial,"offline check only, source not reopened: no report from the time found (reports file empty); killed 9 / injured 48 match the quote from a local history site; event_date, place, country, railroad, how_it_ended and the 35 feet fall all have empty quotes; notes headline idea says 'OVER A MILE' and notes say 'new baggage cars', neither in any fact row (main says rules limited goods wagons); 'railroad' holds a train name (Rockhampton Mail), not a company; no duplicate."
 63-002,record,,partial,"offline check only, source not reopened: no report from the time found (reports file empty); event_date, place, country, driver's name, killed 16 and injured 38 all have empty quotes, only the coordinates and the 'worst in almost 21 years' quote are filled (that row has an empty value); summary and notes agree that the driver's death in hospital made the toll 16, but no quote shows it or an earlier count; no duplicate."
+63-001,main.railroad,Rockhampton Mail,Queensland Railways,"held a train name, not a company; page names ""the Queensland railways"""
+63-001,facts.railroad.value,Rockhampton Mail,Queensland Railways,"held a train name, not a company; page names ""the Queensland railways"""
+63-001,facts.injured (first report),,over fifty,row added: second figure or source
+63-001,notes.headline_ideas,"NIGHT MAIL BREAKS ON THE BRIDGE (new) | VAN DRAGGED OVER A MILE, NOBODY KNEW (new) | INQUIRY: WE CANNOT BE SURE (new)","NIGHT MAIL BREAKS ON THE BRIDGE (new) | VAN DRAGGED ALONG THE LINE, NOBODY KNEW (new) | INQUIRY: WE CANNOT BE SURE (new)",the distance is not in any fact row
+63-002,main.railroad,,Queensland Government Railways,was empty; operator named on the Wikipedia page
+63-002,facts.railroad,,Queensland Government Railways,row added: was empty; operator named on the Wikipedia page
+63-002,facts.railroad.source_link,,https://en.wikipedia.org/wiki/Camp_Mountain_rail_accident,was empty; operator named on the Wikipedia page
+63-008,main.how_it_ended,Christie Palmerston was hired to look for other ways through.,"Bushman Christie Palmerston, hired in March 1882, was also looking for a way through.","page dates his commission to March 1882, before this trip"
+63-008,facts.how_it_ended.value,Christie Palmerston was hired to look for other ways through.,"Bushman Christie Palmerston, hired in March 1882, was also looking for a way through.","page dates his commission to March 1882, before this trip"
+63-019,main.summary,"Brisbane marked fifty years since work began on the colony’s first railway. An 1866 engine and a new one stood nose to tail in Albert Square, both polished for the crowd.","Brisbane marked fifty years since work began on the colony’s first railway. An 1866 engine and a new one stood side by side, both polished and freshly painted for the photograph.",caption says side by side; the two captions disagree on Albert Square or the North Ipswich workshops
+63-019,notes.what_came_out_later,,"The Queensland Rail captions disagree on the spot: one says Albert Square, Brisbane, the other the North Ipswich workshops; one dates the old engine 1865, the other 1866.",conflict on the source page
+63-033,main.how_it_ended,The line survived and the train still ran in 2008.,The line survived; the page read says the train still runs once a week.,page states a weekly service; 2008 is only a photo date
+63-033,facts.how_it_ended.value,The line survived and the train still ran in 2008.,The line survived; the page read says the train still runs once a week.,page states a weekly service; 2008 is only a photo date
+63-033,facts.how_it_ended.exact_quote,,"The service runs once per week to Croydon on Wednesdays, returning to Normanton on Thursdays.",page states a weekly service; 2008 is only a photo date
+63-036,facts.event_date.exact_quote,In 1999 the Tilt Train set the Australian rail speed record of 210 km/h.,"The Tilt Train, the fastest train in Australia, entered service between Brisbane and Rockhampton.","old quote was about 1999, not the start of service"
+63-036,"facts.speed record, 1999",,210,row added: second figure or source
+63-038,facts.event_date.exact_quote,"Construction of the line was funded by federal, state and local governments.",Redcliffe Peninsula railway line opened between Petrie and Kippa-Ring in Brisbane's northern suburbs.,"old quote was about funding, not the opening"
+63-038,main.summary,Trains began running to Kippa-Ring on the Redcliffe Peninsula. People there had been asking for the line since the late 1800s.,Trains began running to Kippa-Ring on the Redcliffe Peninsula. A railway to Redcliffe had first been proposed in the late 1800s.,"page says proposed, not that people had been asking for it ever since"
+63-038,notes.what_was_known_that_day,A promise more than a century old had been kept.,A line first proposed in the late 1800s was running at last.,"page says proposed, not promised"
+63-001,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+63-002,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+63-003,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-004,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-005,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-006,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-007,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-008,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+63-009,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-010,record,,ok,source reopened; its text and its timeline disagree on whether McBride took over or gave up in January 1887
+63-011,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-012,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-013,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-014,record,,ok,"sources reopened; ksr.com.au and railtram.com.au agree on 15 June 1891; page gives about 1,500 men"
+63-015,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-016,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-017,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-018,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-019,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+63-020,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-021,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-022,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-023,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-024,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-025,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-026,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-027,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-028,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-029,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-030,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-031,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-032,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-033,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+63-034,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-035,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-036,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+63-037,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-038,record,,fixed,"source page reopened, dates, names, numbers and quotes compared"
+63-039,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-040,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-041,record,,ok,"source page reopened, dates, names, numbers and quotes compared"
+63-042,record,,ok,"source page reopened, dates, names, numbers and quotes compared"

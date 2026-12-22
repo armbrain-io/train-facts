@@ -80,7 +80,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 67-017,people_named,William Burnie (engineer),,1864,https://en.wikipedia.org/wiki/St-Hilaire_train_disaster,wikipedia,,
 67-017,killed,99,people,1864,https://churcher.crcml.org/candate/candate.htm,website,,
 67-017,injured,about 100,people,1864,https://en.wikipedia.org/wiki/St-Hilaire_train_disaster,wikipedia,The crash killed 99 people aboard and approximately 100 more were injured.,
-67-017,how_it_ended,Burnie was sentenced to ten years on 16 July 1864; a grand jury in October held the Grand Trunk mainly responsible.,,1864,https://en.wikipedia.org/wiki/St-Hilaire_train_disaster,wikipedia,"Burnie was convicted of negligence on July 16, 1864, and sentenced to 10 years in prison.",
+67-017,how_it_ended,"Burnie was sentenced to ten years on 16 July 1864; a grand jury on 5 October placed full responsibility on the Grand Trunk, which was only reprimanded.",,1864,https://en.wikipedia.org/wiki/St-Hilaire_train_disaster,wikipedia,"Burnie was convicted of negligence on July 16, 1864, and sentenced to 10 years in prison.",
 67-018,event_date,1867,,1867,https://churcher.crcml.org/candate/candate.htm,website,the first dining car is introduced on the Great Western Railway.,
 67-018,place,Canada West / Ontario,,1867,https://churcher.crcml.org/candate/candate.htm,website,,
 67-018,country,Canada,,1867,https://churcher.crcml.org/candate/candate.htm,website,,
@@ -205,3 +205,4 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 67-042,place,"Port Moody, British Columbia",,1885,https://churcher.crcml.org/candate/candate.htm,website,,
 67-042,country,Canada,,1885,https://churcher.crcml.org/candate/candate.htm,website,,
 67-042,railroad,Canadian Pacific Railway,,1885,https://churcher.crcml.org/candate/candate.htm,website,,
+67-035,people_named,"Prince George (later George V), drove the last spike",,,https://churcher.crcml.org/candate/candate.htm,website,,

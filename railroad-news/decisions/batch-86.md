@@ -13,3 +13,5 @@
 - 86-015: the London writer describes arriving at Callao on an April morning. The year is taken as 1910 from the print dates and may be earlier. Heights are as printed.
 - 86-016: walkers were due at the last station at 18:00 on 3 July 2011; the paper went out the next day. The builder is called John Harman there while other sources name Archer Harman as the railway's head; the two were not cross-checked.
 - No report within 30 days of the event: 003 and 015 (the reports opened were printed months later), 013 (later article).
+
+- Source check 2026-12-22T12:26Z: 11 of 16 records rechecked on 11 reopened pages. 003, 006, 007, 008 and 015 rest only on Trove pages, which refuse this tool; left as first read.

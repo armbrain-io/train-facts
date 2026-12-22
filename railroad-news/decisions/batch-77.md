@@ -20,3 +20,9 @@
 - Pictures: not searched.
 
 - 1951 strike: the bulletin of 19 October (Friday) says it began in a small way on Sunday, so 14 October. Trains-worldexpresses.com gives years only; its 1858 for Smyrna-Aidin may be the first section.
+
+## Check, 2026-12-22T12:25Z
+- All 35 records rechecked against the pages they cite.
+- 77-002 is now dated 29 February 1948, from the Hansard page used by record 137-014 (that page was opened by the other record's researcher, not reopened here). First count 26, next-day official count 27.
+- Same event in two records, not merged: 77-002 and 137-014; 77-024 and 137-015; 77-025 and 137-011; 77-032 and 138-002.
+- 77-024: the bulletin's 4 May 1948 for independence is its own slip.

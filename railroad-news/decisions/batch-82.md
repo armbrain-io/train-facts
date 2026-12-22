@@ -52,3 +52,5 @@
 - Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
 - Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
 - "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
+
+- Source check 2026-12-22T12:22Z: all 10 source pages of the 33 records reopened with WebFetch (some stored copies). 82-030: opening day disputed (12 June or 1 July) and the year is not printed beside it on the page; kept at year precision. 82-031: the page says "At Christmastime"; the 25th is the reading of the record.

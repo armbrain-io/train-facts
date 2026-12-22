@@ -1,0 +1,69 @@
+id,field,old value,new value,reason
+84-001,event_date.exact_quote,,"on April 30, 1854, on the small railroad constructed by Irineu Evangelista de Souza",quote read on the reopened page
+84-001,place.exact_quote,,the 14.5- kilometer journey to the village of Fragoso,quote read on the reopened page
+84-001,people_named.exact_quote,,Canon Chaves blessed the three locomotives,quote read on the reopened page
+84-001,how_it_ended,The company later took its builder's name; the line was extended up to Petrópolis about thirty years later.,,the renaming and the later extension to Petrópolis are not on either reopened page
+84-002,event_date.exact_quote,,"The works began 150 years ago, on June 1st of the same year.",quote read on the reopened page
+84-002,how_it_ended.exact_quote,,"the first building, inaugurated in 1858",quote read on the reopened page
+84-003,how_it_ended.exact_quote,,after the Proclamation of the Republic became E.F. Central do Brasil,quote read on the reopened page
+84-003,place.exact_quote,,From Corte to Queimados,quote read on the reopened page
+84-004,place.exact_quote,,From Cinco Pontas to Cabo,quote read on the reopened page
+84-005,place.exact_quote,,From Calçada to Paripe,quote read on the reopened page
+84-006,place.exact_quote,,From Santos to Jundiaí,quote read on the reopened page
+84-008,place.exact_quote,,From Porto Alegre to São Leopoldo,quote read on the reopened page
+84-009,place.exact_quote,,From Sítio to Barroso,quote read on the reopened page
+84-006,summary,The São Paulo Railway opened 139 km from the port of Santos up the coastal wall to São Paulo and Jundiaí. The company ran it until 1946.,The São Paulo Railway opened its 139 km line from the port of Santos to Jundiaí. It gave the São Paulo highlands a railway to the sea.,the end year of the company is not on the page
+84-007,place.exact_quote,,From fortaleza to Porongaba,quote read on the reopened page
+84-007,writing-notes.what_came_out_later,,The source prints the end point as Porongaba; read here as Parangaba.,spelling on the page
+84-008,railroad,,"Companhia Brasileira Ltda, Estrada de Ferro Porto Alegre a Novo Hamburgo",name read on the page
+84-008,railroad.exact_quote,,"Companhia Brasileira Ltda, Estrada de Ferro Porto Alegre a Novo Hamburgo",quote read on the reopened page
+84-010,people_named.exact_quote,,the checker had twice requested permission from the station chief to visit his family in Itatiba,quote read on the reopened page
+84-011,killed,3,4,"the page names two strikers, a mounted policeman and a soldier"
+84-011,killed.exact_quote,,"two strikers, Ernesto Gould and Manoel Dias, were killed, as were a mounted policeman and a soldier named Pedro Evangelista de Araújo",quote read on the reopened page
+84-011,people_named,"Ernesto Gould and Manoel Dias (strikers, killed); Pedro Evangelista de Araújo (policeman, killed)","Ernesto Gould and Manoel Dias (strikers, killed); Pedro Evangelista de Araújo (soldier, killed)",does not match the reopened page
+84-011,summary,Police fired on railway strikers in the church square at Jundiaí. Two strikers and a mounted policeman were killed.,"Shooting broke out between police and railway strikers in Jundiaí. Two strikers, a mounted policeman and a soldier were killed.",does not match the reopened page
+84-011,writing-notes.headline_ideas,Shots in the Church Square (new); Three Dead at Jundiaí (new); Strike Ends in Blood (new),Shots at Jundiaí (new); Four Dead at Jundiaí (new); Strike Ends in Blood (new),count corrected
+84-011,place,"Largo da Matriz, Jundiaí",Jundiaí,the square was not confirmed on the reopened page
+84-011,how_it_ended.exact_quote,,a clear-cut consequence of the railway strike of 1906,quote read on the reopened page
+84-012,event_date.exact_quote,,the final leg of the Madeira-Mamoré Railway was inaugurated,quote read on the reopened page
+84-012,killed.exact_quote,,"6,000 workers lost their lives",quote read on the reopened page
+84-012,how_it_ended.exact_quote,,in 1972 Brazil completed the BR-364,quote read on the reopened page
+84-013,people_named.exact_quote,,made two attempts to overcome the Madeira River rapids,quote read on the reopened page
+84-013,summary,Brazil got the rubber land of Acre from Bolivia and promised in return to build a railway round the Madeira rapids. Two earlier attempts by the American George Earl Church had failed with heavy loss of life.,"Brazil got the territory of Acre from Bolivia and promised in return, with other land and a payment, to build a railway round the Madeira rapids. Two attempts by the American George Earl Church in the 1870s had failed.",terms as on the page
+84-014,event_date.exact_quote,,Dom Pedro II inaugurated the first section of the Corcovado rack railway on 9 October 1884,quote read on the reopened page
+84-015,people_named.exact_quote,,three-phase motors over direct current,quote read on the reopened page
+84-016,people_named.exact_quote,,J.J. Aubertin requested to the governor that the station be constructed,quote read on the reopened page
+84-017,event_date.exact_quote,,The current building was finished in 1901.,quote read on the reopened page
+84-017,people_named.exact_quote,,designed by the British architect Charles Henry Driver,quote read on the reopened page
+84-017,how_it_ended.exact_quote,,It was destroyed in a fire in 1946 but was replaced five years later.,quote read on the reopened page
+84-017,summary,"The great new Luz station was finished in São Paulo, with ironwork made in Glasgow and brought over by sea. The architect was the Englishman Charles Henry Driver.","The great new Luz station was finished in São Paulo, put together first in Glasgow and then shipped over and built again on the spot. The architect was Charles Henry Driver, from Britain.",does not match the reopened page
+84-018,event_date.exact_quote,,A inauguração do primeiro trecho se deu em 29 de setembro de 1906.,quote read on the reopened page
+84-019,event_date.exact_quote,,Araçatuba foi inaugurada em 2 de dezembro de 1908.,quote read on the reopened page
+84-019,how_it_ended,The rails went on to the Paraná river by 1910.,The rails reached Itapura at the start of 1910.,the page ties 1910 to Itapura
+84-019,how_it_ended.exact_quote,,finalmente atingir Itapura no início de 1910,quote read on the reopened page
+84-020,event_date.exact_quote,,A ligação foi feita em 1914.,quote read on the reopened page
+84-020,how_it_ended.exact_quote,,"Em 1915, a União rescindiu o contrato.",quote read on the reopened page
+84-021,event_date.exact_quote,,25 de julho de 1890,quote read on the reopened page
+84-022,summary,"The São Paulo Railway bought twenty odd-looking engines called Locobreques, half locomotive and half brake, to work its mountain inclines. They gripped the moving cable to go up and down.","The São Paulo Railway bought twenty odd-looking engines called Locobreques, half locomotive and half brake, to work its mountain inclines on the cable. They were built in 1900 and 1901.",does not match the reopened page
+84-001,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-002,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-003,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-004,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-005,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-006,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-007,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-008,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-009,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-010,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-011,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-012,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-013,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-014,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-015,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-016,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-017,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-018,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-019,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-020,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-021,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z
+84-022,record,,checked,every source page reopened; fields compared 2026-12-22T12:25Z

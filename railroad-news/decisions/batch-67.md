@@ -6,3 +6,9 @@
 - 67-036: Newfoundland was a separate colony in 1884; kept in this batch as today it is in Canada.
 - Latitude and longitude left blank: pages read gave none.
 - searched, none found: open-licence pictures that could be opened.
+
+
+## Independent check, 22 Dec 2026
+- Every source page reopened; changes are in batch-67-check.csv. The last tenth of the Churcher chronology page was not needed: all entries used stand in the part read.
+- 67-012: the page says Pullman saw the car and took out a patent.
+- 67-035: naming Prince George comes from the chronology; not cross-checked.

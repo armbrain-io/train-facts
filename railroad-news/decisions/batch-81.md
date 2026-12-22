@@ -44,3 +44,5 @@
 - Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
 - Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
 - "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
+
+- Source check 2026-12-22T12:21Z: all 16 source pages of the 32 records reopened with WebFetch (some answers came from a stored copy). 81-027: the page gives only the year; the usual day, 28 October 1856, was not checked. Records still rest mostly on one modern page each.

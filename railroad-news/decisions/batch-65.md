@@ -12,3 +12,10 @@
 - 65-030: two government pages disagree on the toll (4 dead and 13 hurt; 3 dead and 21 hurt). Both kept.
 - 65-039/040: general date precision is the year only.
 - Latitude and longitude left blank except Rakaia.
+
+
+## Independent check, 22 Dec 2026
+- Every source page reopened; changes are in batch-65-check.csv.
+- 65-021 and 65-024 now have exact days from the Knowledge Bank page.
+- 65-009: two figures for track in 1870 (74 km Te Ara, 78 km by 1869 Wikipedia); 74 kept.
+- Papers Past stays closed to us, so there is still no report from the time for any record.

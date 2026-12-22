@@ -17,3 +17,8 @@
 - 74-002: Infopedia shows money approved in 1899; kept as background, not as the cost of the ceremony.
 - 74-006: a second report, "Railway Extension" (17 January 1907), is also cited by Infopedia.
 - 74-016: cost and length differ ($5.9 million and 19 km against $5.5 million and 24 km), and Infopedia also lists the railway under 1965.
+
+## Check, 2026-12-22T12:21Z
+- All 18 records rechecked against the two National Library Board Singapore pages they cite. Quotes confirmed line by line. Both pages belong to one publisher, so no record has an independent second source, and no newspaper of the day was opened.
+- 74-005: the refunded fare is told by "Old Timer", which the text dates to 1925 while its note cites a 1948 paper.
+- 74-015: one place in the reference page gives 3 May 1932 (the print date of its source); 2 May is the opening day in BiblioAsia.

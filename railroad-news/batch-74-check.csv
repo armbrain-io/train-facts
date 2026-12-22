@@ -19,3 +19,30 @@ id,field,old value,new value,reason
 74-016,record,,partial,"offline check only, source not reopened: only library reference pages listed, no report from the time found (Straits Times 4 Mar 1966 only cited, same day as the event); the two pages conflict on cost ($5.9m vs $5.5m, both kept and labelled) and the notes say the reference page elsewhere gives 1965 for the opening; summary says the pages give different lengths but only one length (24 km) is quoted; country and railroad rows have no quote."
 74-017,record,,partial,"offline check only, source not reopened: only library reference pages listed, no report from the time found; summary's 'family that had leased the hotel ... since 1931' has no quote and sits oddly with this batch's own dates (station in use from 1932); headline idea 'Sixty Years' depends on it; year precision only; country and railroad rows have no quote."
 74-018,record,,partial,"offline check only, source not reopened: only library reference pages listed, no report from the time found; date quote does not contain 30 June 2011 and how_it_ended quote does not contain 1 July 2011; the Sultan driving is in the quote (event_type says 'famous passenger' though he drove); notes' Woodlands and January 2012 claims have no quote; country and railroad rows have no quote."
+74-005,main.summary,"The railway reached Woodlands, where a steam ferry crossed to Johor. The whole trip from Singapore station took about 80 minutes.","The railway reached Woodlands, where a steam ferry crossed to Johor. The ride from Singapore station to Woodlands took about 80 minutes.","Page gives 80 minutes for Singapore to Woodlands stations, not for the whole trip with the ferry"
+74-016,main.summary,A branch line opened between Bukit Timah and the new industrial estate at Jurong. The two library pages give different lengths and costs for it.,"A 19-kilometre branch line opened between Bukit Timah and the new industrial estate at Jurong. A second library page gives 24 kilometres, and the two pages also differ on the cost.",Both lengths read on the two pages
+74-007,facts.event_date.exact_quote,,With the opening of the Segamat to Johor Bahru stretch on July 1909,quote read on page
+74-015,facts.event_date.exact_quote,,"was opened on 2 May 1932 by Governor Cecil Clementi, who had travelled on the new stretch on a special train",quote read on page
+74-016,facts.length,(new row),19,second source or missing fact added
+74-016,facts.length,(new row),24,second source or missing fact added
+74-017,facts.lease,(new row),leased to the Lim family from 1931,second source or missing fact added
+74-015,facts.statues,(new row),"four white marble statues by Angelo Vannetti: agriculture, commerce, transport, industry",second source or missing fact added
+74-006,facts.noise complaints,(new row),one reason for the removal,second source or missing fact added
+74-001,record,,ok,"rechecked 2026-12-22T12:21Z: reference page reopened; date, places and quotes match; no newspaper report opened"
+74-002,record,,ok,"rechecked 2026-12-22T12:21Z: reference page reopened; date, places and quotes match; no newspaper report opened"
+74-003,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-004,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-005,record,,fixed,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-006,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-007,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-008,record,,ok,rechecked 2026-12-22T12:21Z: BiblioAsia page reopened; date and quotes match; no newspaper report opened
+74-009,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-010,record,,ok,"rechecked 2026-12-22T12:21Z: reference page reopened; date, places and quotes match; no newspaper report opened"
+74-011,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-012,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-013,record,,ok,rechecked 2026-12-22T12:21Z: BiblioAsia page reopened; date and quotes match; no newspaper report opened
+74-014,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-015,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-016,record,,fixed,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"
+74-017,record,,ok,rechecked 2026-12-22T12:21Z: BiblioAsia page reopened; date and quotes match; no newspaper report opened
+74-018,record,,ok,"rechecked 2026-12-22T12:21Z: both library pages reopened where cited; dates, names, sums and quotes match; no newspaper report opened"

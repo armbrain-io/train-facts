@@ -18,3 +18,6 @@
 
 ## Independent check 22 Dec 2026 11:47 UTC
 Not started: none of the 52 records had its pages reopened in this check (the 90 minutes ran out). Status left at checking. Same events in other batches, seen while looking for duplicates: 49-001 and 107-030 (Valencia Norte station, 8 August 1917); 49-044 and 178-001 (Osorno, 13 September 2016).
+
+## Check 22 Dec 2026, second checker
+All 51 records rechecked against reopened pages; status done. El Debate PDFs were read as machine text only, scans not viewed. 49-030 stays with a date conflict (RTVC gives 11 February 1972). 49-043: Wikipedia itself gives 78 in its lead and 79 further down. 49-047: Diario de León gives both 116 and 126 trains. 49-048: the Interior Ministry page did not load.
