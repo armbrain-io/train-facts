@@ -48,3 +48,7 @@
 - 25-041: coordinates from the Wikipedia page, 41°08'22"N 100°45'36"W. Quote is from Rae Wilson's letter to The Daily Bulletin as given on that page.
 - no report from the time found: 25-041
 - 25-040: the 16 Sept caption was read on the library's list page (taxonomy term 965, page 5) which carries it, not on the item page itself.
+- 25-042: event date = the Dickinson Press report of 28 Apr 1917 cited by the opened page; the paper was not opened. No verbatim sentence obtained, quote left empty.
+- no report from the time found: 25-042
+- 25-043: event date from the page. The second headline idea is changed: the war had not yet ended on 9 Aug 1945.
+- no report from the time found: 25-043

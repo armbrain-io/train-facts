@@ -1,0 +1,66 @@
+- 26-001: coordinates from the Wikipedia page, 41°46'47"N 88°8'31"W; quote is the grand jury phrase as given there.
+- no report from the time found: 26-001
+- 26-002: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. Date taken as the day before the paper of 21 Dec 1946; not stated in the text read.
+- 26-003: the page cites the Minot Daily News of 27 and 28 April 1948; the page also prints 1947 for Grand Forks, which cannot be right since the tour started in September 1947. No verbatim quote kept.
+- no report from the time found: 26-003
+- 26-004: The Gazette looked back at its own 1948 coverage in 2018; the 1948 paper was not opened.
+- no report from the time found: 26-004
+- 26-005: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. The earlier crowd figure of 2,550 is from the paper of 19 Aug 1948.
+- 26-006: transcript of the remarks held by the presidential library; the election result is common knowledge, not on the page.
+- no report from the time found: 26-006
+- no report from the time found: 26-007
+- no report from the time found: 26-008
+- 26-009: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. The headline belongs to the paper's story of the same day on the same crash. Day of the crash not stated; month only.
+- 26-010: the quoted caption was printed on 6 Aug 1951 and says "yesterday morning", but the paper already had the wreck on 4 Aug (headline page https://aadl.org/aa_news_19510804-12_cars_of_freight_train_jump_tracks), so 4 Aug is used, uncertain by a day. read from the photo caption as printed in the paper and shown on the library site; the full article was not read.
+- 26-011: from a railroad historians' year-by-year timeline; no paper of the day opened. Steam ran elsewhere on the New York Central in Michigan after this; see Jackson, 1956.
+- no report from the time found: 26-011
+- 26-012: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-012
+- 26-013: from a railroad historians' year-by-year timeline; no paper of the day opened. The railroad's name is not given in that entry; the tunnel is called the MCRR Detroit River Tunnel elsewhere on the same site.
+- no report from the time found: 26-013
+- 26-014: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. "Yesterday afternoon" in the paper of 23 Jan 1954 = 22 Jan.
+- 26-015: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. Read on the library list page https://aadl.org/taxonomy/term/965?page=4. Names of the couple left out on purpose. Day not stated.
+- 26-016: read from the photo caption as printed in the paper and shown on the library site; the full article was not read.
+- 26-017: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-017
+- 26-018: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-018
+- 26-019: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. Read on the library list page https://aadl.org/taxonomy/term/1923?page=5; no verbatim sentence taken.
+- 26-020: from a railroad historians' year-by-year timeline; no paper of the day opened. The page does not name the operator; New York Central is this researcher's reading.
+- no report from the time found: 26-020
+- 26-021: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-021
+- 26-022: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-022
+- 26-023: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. Paper printed the boys' pictures; no names recorded here.
+- 26-024: the page gives "May (or March) 27"; March used, not settled. "Last" is the source's claim, quoted.
+- no report from the time found: 26-024
+- 26-025: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-025
+- 26-026: read from the photo caption as printed in the paper and shown on the library site; the full article was not read. First report 6 Aug 1966 read on the list page https://aadl.org/taxonomy/term/1923?page=9.
+- 26-027: from a railroad historians' year-by-year timeline; no paper of the day opened. Loss figure is listed under 21 June 1970 on the same page. The Amtrak date is from the Wikipedia page used for the 1971 Salem record.
+- no report from the time found: 26-027
+- 26-028: from a railroad historians' year-by-year timeline; no paper of the day opened. What was taken was not stated in the text read.
+- no report from the time found: 26-028
+- 26-029: coordinates 38°39'56"N 88°58'39"W from the page. "Forty days" counted from 1 May to 10 June 1971.
+- no report from the time found: 26-029
+- 26-030: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-030
+- 26-031: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-031
+- 26-032: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-032
+- 26-033: from a railroad historians' year-by-year timeline; no paper of the day opened.
+- no report from the time found: 26-033
+- 26-034: from a railroad historians' year-by-year timeline; no paper of the day opened. Month from a separate entry on the same page ("July", southern Michigan).
+- no report from the time found: 26-034
+- 26-035: page gives 65 miles in the text and 66 in its fact box.
+- no report from the time found: 26-035
+- 26-036: from the federal safety board's case page.
+- no report from the time found: 26-036
+- no report from the time found: 26-037
+- 26-038: MPR News is a radio newsroom site, not a printed paper.
+- 26-039: the article's own print date was not shown in the text read, so first_reported is month only.
+- no report from the time found: 26-039
+- 26-040: article says "Thursday" in the week before 9 Sept 2024 = 5 Sept.
+- 26-041: city of publication not on the page, taken as the county seat.
