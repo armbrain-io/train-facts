@@ -24,3 +24,21 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - no report from the time found: 194-016 (not searched)
 - no report from the time found: 194-017 (not searched)
 - no report from the time found: 194-018 (not searched)
+- no report from the time found: 194-019 (not searched)
+- 194-020: Fire filed under storm for want of a fire value. The page does not say what the pier trains did that day; day not given.
+- no report from the time found: 194-020 (not searched)
+- 194-021: The same page elsewhere says May 1959.
+- no report from the time found: 194-021 (not searched)
+- no report from the time found: 194-022 (not searched)
+- 194-023: DATE CONFLICT on the page: the memoir says 18 June 1940, the site's footnote says the line closed a month earlier (18 May). Year only used. "Never carried passengers again" to be checked.
+- no report from the time found: 194-023 (not searched)
+- no report from the time found: 194-024 (not searched)
+- no report from the time found: 194-025 (not searched)
+- 194-026: The quote does not carry the date: the page gives May 23, 1887. "Decked out" is general knowledge.
+- no report from the time found: 194-026 (not searched)
+- 194-027: Other sources give different death counts. Air-raid damage filed as wreck for want of a war value.
+- no report from the time found: 194-027 (not searched)
+- no report from the time found: 194-028 (not searched)
+- 194-029: Other museum pages treat the Harris story with some doubt; the day (4 October 1911) was not on the page read.
+- no report from the time found: 194-029 (not searched)
+- no report from the time found: 194-030 (not searched)

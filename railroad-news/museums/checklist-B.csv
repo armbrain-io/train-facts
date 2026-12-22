@@ -1,6 +1,6 @@
 museum_id,name,country,city,website,listed_from,status,pages_searched,records_added,note,checked_date
 B-001,London Museum of Water & Steam (Kew Bridge),England,London,,Wikipedia List of British railway museums,not searched,,,,
-B-002,London Transport Museum (Covent Garden and Acton Depot),England,London,,Wikipedia List of British railway museums,not searched,,,,
+B-002,London Transport Museum (Covent Garden and Acton Depot),England,London,https://www.ltmuseum.co.uk,Wikipedia List of British railway museums,partly,3,4,Large stories section; more to read,2026-12-22
 B-003,Southall Railway Centre,England,London,,Wikipedia List of British railway museums,not searched,,,,
 B-004,Walthamstow Pump House Museum,England,London,,Wikipedia List of British railway museums,not searched,,,,
 B-005,Barrow Hill Roundhouse,England,Chesterfield,,Wikipedia List of British railway museums,not searched,,,,
@@ -27,7 +27,7 @@ B-025,Science and Industry Museum,England,Manchester,,Wikipedia List of British 
 B-026,Amberley Museum,England,Amberley,,Wikipedia List of British railway museums,not searched,,,,
 B-027,Bluebell Railway and Museum,England,Sheffield Park,,Wikipedia List of British railway museums,not searched,,,,
 B-028,Buckinghamshire Railway Centre,England,Quainton,,Wikipedia List of British railway museums,not searched,,,,
-B-029,Colonel Stephens Railway Museum,England,Tenterden,https://www.colonelstephenssociety.co.uk,Wikipedia List of British railway museums,partly,2,2,Very large site; many more story pages and magazine PDFs to read,2026-12-22
+B-029,Colonel Stephens Railway Museum,England,Tenterden,https://www.colonelstephenssociety.co.uk,Wikipedia List of British railway museums,partly,4,4,Very large site; many more story pages and magazine PDFs,2026-12-22
 B-030,Didcot Railway Centre,England,Didcot,,Wikipedia List of British railway museums,not searched,,,,
 B-031,Hollycombe Steam Collection,England,Liphook,,Wikipedia List of British railway museums,not searched,,,,
 B-032,Isle of Wight Steam Railway,England,Havenstreet,https://iwsteamrailway.co.uk,Wikipedia List of British railway museums,searched,1,9,,2026-12-22
@@ -38,11 +38,11 @@ B-036,Bideford Railway Heritage Centre,England,Bideford,,Wikipedia List of Briti
 B-037,Bristol Harbour Railway / M Shed,England,Bristol,,Wikipedia List of British railway museums,not searched,,,,
 B-038,Coleford Great Western Railway Museum,England,Coleford,,Wikipedia List of British railway museums,not searched,,,,
 B-039,Devon Railway Centre,England,Bickleigh,,Wikipedia List of British railway museums,not searched,,,,
-B-040,STEAM Museum of the Great Western Railway,England,Swindon,,Wikipedia List of British railway museums,not searched,,,,
+B-040,STEAM Museum of the Great Western Railway,England,Swindon,https://www.steam-museum.org.uk,Wikipedia List of British railway museums,searched,1,1,Object of the month pages not read,2026-12-22
 B-041,Shillingstone Railway Project,England,Shillingstone,,Wikipedia List of British railway museums,not searched,,,,
-B-042,Somerset & Dorset Railway Heritage Trust,England,Midsomer Norton,,Wikipedia List of British railway museums,not searched,,,,
+B-042,Somerset & Dorset Railway Heritage Trust,England,Midsomer Norton,https://sdjr.co.uk,Wikipedia List of British railway museums,searched,1,1,,2026-12-22
 B-043,Swanage Railway,England,Swanage,https://www.swanagerailway.co.uk,Wikipedia List of British railway museums,searched,1,1,Timeline gives years only for other events,2026-12-22
-B-044,Tiverton Museum of Mid Devon Life,England,Tiverton,,Wikipedia List of British railway museums,not searched,,,,
+B-044,Tiverton Museum of Mid Devon Life,England,Tiverton,https://www.tivertonmuseum.org.uk,Wikipedia List of British railway museums,searched,1,0,Years only,2026-12-22
 B-045,Westonzoyland Pumping Station Museum,England,Bridgwater,,Wikipedia List of British railway museums,not searched,,,,
 B-046,Aln Valley Railway,England,Alnwick,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-047,Bowes Railway,England,Gateshead,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -90,7 +90,7 @@ B-088,Railworld Wildlife Haven,England,Peterborough,,Wikipedia List of British h
 B-089,Whitwell & Reepham Railway,England,Reepham,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-090,Bure Valley Railway,England,Aylsham,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-091,Leighton Buzzard Light Railway,England,Leighton Buzzard,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-092,Southend Pier Railway and Museum,England,Southend-on-Sea,,Wikipedia List of British heritage and private railways,not searched,,,,
+B-092,Southend Pier Railway and Museum,England,Southend-on-Sea,https://www.southendpier.co.uk,Wikipedia List of British heritage and private railways,searched,1,2,,2026-12-22
 B-093,Southwold Railway (Steamworks),England,Southwold,https://www.southwoldrailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,3,,2026-12-22
 B-094,"Gunpowder Railway, Royal Gunpowder Mills",England,Waltham Abbey,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-095,Yaxham Light Railway,England,Yaxham,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -150,7 +150,7 @@ B-148,Lappa Valley Steam Railway,England,Newlyn East,,Wikipedia List of British 
 B-149,Perrygrove Railway,England,Coleford,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-150,Seaton Tramway,England,Seaton,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-151,Churnet Valley Railway,England,Cheddleton,https://www.churnetvalleyrailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,1,,2026-12-22
-B-152,Foxfield Railway,England,Blythe Bridge,,Wikipedia List of British heritage and private railways,not searched,,,,
+B-152,Foxfield Railway,England,Blythe Bridge,https://foxfieldrailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,1,,2026-12-22
 B-153,Gloucestershire Warwickshire Railway,England,Toddington,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-154,Severn Valley Railway,England,Bewdley,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-155,Telford Steam Railway,England,Horsehay,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -230,7 +230,7 @@ B-228,West Clare Railway,Ireland,Moyasta,,Wikipedia List of heritage railways in
 B-229,Clonmacnoise and West Offaly Railway,Ireland,Shannonbridge,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-230,Tralee and Dingle Light Railway,Ireland,Tralee,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-231,Hell's Kitchen Railway Museum,Ireland,Castlerea,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
-B-232,Cavan and Leitrim Railway,Ireland,Dromod,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
+B-232,Cavan and Leitrim Railway,Ireland,Dromod,https://www.cavanandleitrimrailway.com,Wikipedia List of heritage railways in the Republic of Ireland,searched,1,1,,2026-12-22
 B-233,Donegal Railway Heritage Centre,Ireland,Donegal,https://donegalrailway.com,Wikipedia List of heritage railways in the Republic of Ireland,partly,1,0,History page is a list of links; no story text,2026-12-22
 B-234,National Transport Museum of Ireland,Ireland,Howth,https://www.nationaltransportmuseum.org,web search,searched,1,2,,2026-12-22
 B-235,Alberta Central Railway Museum,Canada,Wetaskiwin,,Wikipedia List of railway museums,not searched,,,,
@@ -256,14 +256,14 @@ B-254,Railway Museum of British Columbia (West Coast Railway Heritage Park),Cana
 B-255,Winnipeg Railway Museum,Canada,Winnipeg,,Wikipedia List of railway museums,not searched,,,,
 B-256,Kettle River Museum,Canada,Midway,,whichmuseum Canada railway list,not searched,,,,
 B-257,McLean Mill / Alberni Pacific Railway,Canada,Port Alberni,,whichmuseum Canada railway list,not searched,,,,
-B-258,Central BC Railway and Forestry Museum,Canada,Prince George,,whichmuseum Canada railway list,not searched,,,,
+B-258,Central BC Railway and Forestry Museum,Canada,Prince George,https://pgrfm.bc.ca,whichmuseum Canada railway list,searched,1,0,Years only,2026-12-22
 B-259,BC Forest Discovery Centre,Canada,Duncan,,whichmuseum Canada railway list,not searched,,,,
 B-260,Yukon Transportation Museum,Canada,Whitehorse,,whichmuseum Canada railway list,not searched,,,,
 B-261,Nanaimo Museum,Canada,Nanaimo,,whichmuseum Canada railway list,not searched,,,,
 B-262,McAdam Railway Station,Canada,McAdam,https://mcadamstation.ca,whichmuseum Canada railway list,partly,3,2,War effort and Onawa wreck posts not read,2026-12-22
 B-263,Dauphin Rail Museum,Canada,Dauphin,,whichmuseum Canada railway list,not searched,,,,
 B-264,Outlook & District Heritage Museum,Canada,Outlook,,whichmuseum Canada railway list,not searched,,,,
-B-265,Engine 374 Pavilion,Canada,Vancouver,,whichmuseum Canada railway list,not searched,,,,
+B-265,Engine 374 Pavilion,Canada,Vancouver,https://www.roundhouse.ca,whichmuseum Canada railway list,searched,1,1,,2026-12-22
 B-266,Miami Railway Station Museum,Canada,"Miami, Manitoba",,whichmuseum Canada railway list,not searched,,,,
 B-267,Markham Museum,Canada,Markham,,whichmuseum Canada railway list,not searched,,,,
 B-268,Grand Trunk Railway Station,Canada,Caledonia,,whichmuseum Canada railway list,not searched,,,,

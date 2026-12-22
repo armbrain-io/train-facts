@@ -21,7 +21,7 @@ D-019,Richmond Vale Railway Museum,Australia,Kurri Kurri,,Wikipedia List of heri
 D-020,Sydney Tramway Museum,Australia,Sydney,https://www.sydneytramwaymuseum.com.au,Wikipedia List of heritage railways in Australia,partly,6,29,Read 5 issues of its magazine Trolley Wire; about 340 more issues are online and unread.,2026-12-22
 D-021,Timbertown Heritage Railway,Australia,Wauchope,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-022,Valley Heights Rail Museum,Australia,Valley Heights,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-023,Zig Zag Railway,Australia,Lithgow,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-023,Zig Zag Railway,Australia,Lithgow,https://zigzagrailway.com.au,Wikipedia List of heritage railways in Australia,partly,1,0,Page read has no dated events.,2026-12-22
 D-024,Adelaide River and Snake Creek Railway,Australia,Adelaide River,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-025,The Old Ghan (Ghan Preservation Society),Australia,Alice Springs,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-026,Archer Park Rail Museum,Australia,Rockhampton,,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -60,7 +60,7 @@ D-058,Launceston & North East Railway,Australia,Launceston,,Wikipedia List of he
 D-059,Launceston Tramway Museum,Australia,Launceston,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-060,Railtrack Riders,Australia,Maydena,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-061,Redwater Creek Railway,Australia,Sheffield TAS,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-062,Tasmanian Transport Museum,Australia,Glenorchy,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-062,Tasmanian Transport Museum,Australia,Glenorchy,https://tasmaniantransportmuseum.com.au,Wikipedia List of heritage railways in Australia,searched,1,0,Tram page has years only.,2026-12-22
 D-063,Wee Georgie Wood Steam Railway,Australia,Tullah,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-064,West Coast Wilderness Railway,Australia,Queenstown TAS,https://wcwr.com.au,Wikipedia List of heritage railways in Australia,searched,1,0,History page read; other openings on it are year only.,2026-12-22
 D-065,Alexandra Timber Tramway,Australia,Alexandra VIC,https://alexandratramway.org.au,Wikipedia List of heritage railways in Australia,searched,1,1,,2026-12-22
@@ -133,7 +133,7 @@ D-131,Blenheim Riverside Railway,New Zealand,Blenheim,,Wikipedia List of New Zea
 D-132,Nelson Railway Society (Founders Heritage Park),New Zealand,Nelson,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-133,Charming Creek Railway,New Zealand,Ngakawau,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-134,Reefton Historic Trust Board,New Zealand,Reefton,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
-D-135,West Coast Historical & Mechanical Society (Shantytown),New Zealand,Greymouth,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
+D-135,West Coast Historical & Mechanical Society (Shantytown),New Zealand,Greymouth,https://shantytown.co.nz,Wikipedia List of New Zealand railway museums and heritage lines,searched,1,0,Only the park's own dates.,2026-12-22
 D-136,Westport Railway Preservation Society,New Zealand,Westport,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-137,Ashburton Railway & Preservation Society (Plains Railway),New Zealand,Ashburton,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-138,Canterbury Railway Society (Ferrymead Railway),New Zealand,Christchurch,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
@@ -202,7 +202,7 @@ D-200,Heritage Galleries,India,Rajkot and Ahmedabad,,International Steam Pages A
 D-201,Heritage Park,India,Dabhoi,,International Steam Pages Asia,not searched,,0,,
 D-202,Heritage Park,India,Kota,,International Steam Pages Asia,not searched,,0,,
 D-203,Heritage Room (Kolkata Metro),India,Noapara,,International Steam Pages Asia,not searched,,0,,
-D-204,Indonesian Railway Museum,Indonesia,Ambarawa,,Wikipedia List of railway museums; International Steam Pages Asia,not searched,,0,,
+D-204,Indonesian Railway Museum,Indonesia,Ambarawa,https://heritage.kai.id,Wikipedia List of railway museums; International Steam Pages Asia,partly,2,1,heritage.kai.id: robots.txt could not be read; one page on kai.id read.,2026-12-22
 D-205,"Museum of Transport, Taman Mini Indonesia Indah",Indonesia,Jakarta,,Wikipedia List of railway museums; International Steam Pages Asia,not searched,,0,,
 D-206,Sawahlunto Railway Museum,Indonesia,Sawahlunto,,Wikipedia List of railway museums; International Steam Pages Asia,not searched,,0,,
 D-207,Bondowoso Rail and Train Museum,Indonesia,Bondowoso,,Wikipedia List of railway museums,not searched,,0,,
@@ -293,7 +293,7 @@ D-291,Eskom Heritage (locomotives),South Africa,Johannesburg,https://www.eskom.c
 D-292,Uganda Railway Museum,Uganda,Jinja,,International Steam Pages Africa,not searched,,0,,
 D-293,Railway Museum,Zambia,Livingstone,,International Steam Pages Africa,not searched,,0,,
 D-294,Bulawayo Railway Museum,Zimbabwe,Bulawayo,,International Steam Pages Africa,not searched,,0,,
-D-295,Museo Nacional Ferroviario,Argentina,Buenos Aires,,Wikipedia List of railway museums,not searched,,0,,
+D-295,Museo Nacional Ferroviario,Argentina,Buenos Aires,https://www.argentina.gob.ar/museoferroviario,Wikipedia List of railway museums,partly,,0,Page reads were limited by the fetch service twice; not read.,2026-12-22
 D-296,"Ferroclub Argentino (Escalada, Lynch, Tolosa)",Argentina,Buenos Aires,,Wikipedia List of railway museums,not searched,,0,,
 D-297,Museo Ferroviario de Campana,Argentina,Campana,,Wikipedia List of railway museums,not searched,,0,,
 D-298,Museo Juan Murray,Argentina,Funes,,whichmuseum.com Argentina,not searched,,0,,
@@ -312,12 +312,12 @@ D-310,Museu Ferroviario de Juiz de Fora,Brazil,Juiz de Fora,,Wikipedia List of r
 D-311,Museu Funicular de Paranapiacaba (ABPF),Brazil,Santo Andre,,Wikipedia List of railway museums; whichmuseum.co.uk Brazil,not searched,,0,,
 D-312,Museu Ferroviario,Brazil,Sao Joao del-Rei,,International Steam Pages Americas,not searched,,0,,
 D-313,Mundo a Vapor (Steam World Museum),Brazil,Canela,,whichmuseum.co.uk Brazil,not searched,,0,,
-D-314,Museu Vale,Brazil,Vila Velha,,whichmuseum.co.uk Brazil,not searched,,0,,
+D-314,Museu Vale,Brazil,Vila Velha,https://museuvale.com,whichmuseum.co.uk Brazil,partly,1,0,robots.txt could not be read; not opened.,2026-12-22
 D-315,Estacao Central Capiba - Museu do Trem,Brazil,Recife,,whichmuseum.co.uk Brazil,not searched,,0,,
 D-316,Museu Historico de Londrina,Brazil,Londrina,,whichmuseum.co.uk Brazil,not searched,,0,,
 D-317,Historic Train Station,Brazil,Louveira,,whichmuseum.co.uk Brazil,not searched,,0,,
 D-318,Museu do Algodao,Brazil,Campina Grande,,whichmuseum.co.uk Brazil,not searched,,0,,
-D-319,Museu Ferroviario Regional de Bauru,Brazil,Bauru,,whichmuseum.co.uk Brazil,not searched,,0,,
+D-319,Museu Ferroviario Regional de Bauru,Brazil,Bauru,https://sites.bauru.sp.gov.br/museuferroviario/,whichmuseum.co.uk Brazil,partly,1,0,robots.txt could not be read; not opened.,2026-12-22
 D-320,Museu Militar Conde de Linhares,Brazil,Rio de Janeiro,,whichmuseum.co.uk Brazil,not searched,,0,,
 D-321,Museu Ferroviario,Brazil,Curitiba,,whichmuseum.co.uk Brazil,not searched,,0,,
 D-322,Museu da Estrada de Ferro Madeira-Mamore,Brazil,Porto Velho,,whichmuseum.co.uk Brazil,not searched,,0,,
@@ -342,4 +342,4 @@ D-340,Sapucai workshops,Paraguay,Sapucai,,International Steam Pages Americas,not
 D-341,Museo Nacional Ferroviario,Peru,Tacna,,International Steam Pages Americas,not searched,,0,,
 D-342,Museo del Transporte,Venezuela,Caracas,,International Steam Pages Americas,not searched,,0,,
 D-343,Museo Ferroviario / Centro Interpretativo Penarol,Uruguay,Montevideo,,web search result (Montevideo city site),not searched,,0,,
-D-344,Melbourne Tram Museum,Australia,"Hawthorn, Melbourne",https://hawthorntramdepot.org.au,web search result (own site),partly,3,5,One of many papers read.,2026-12-22
+D-344,Melbourne Tram Museum,Australia,"Hawthorn, Melbourne",https://hawthorntramdepot.org.au,web search result (own site),partly,8,17,One of many papers read. About 80 more papers on the site are unread.,2026-12-22

@@ -35,3 +35,8 @@
 - no report from the time found: 212-033 (rests on the museum page). 
 - no report from the time found: 212-034 (rests on the museum page). 
 - no report from the time found: 212-035 (rests on the museum page). Filed under storm as the nearest type for a natural disaster.
+- no report from the time found: 212-036 (rests on the museum page). 
+- no report from the time found: 212-037 (rests on the museum page). 
+- no report from the time found: 212-038 (rests on the museum page). The sums were read in the article; the captured sentence does not repeat the figure.
+- no report from the time found: 212-039 (rests on the museum page). 
+- no report from the time found: 212-040 (rests on the museum page). 

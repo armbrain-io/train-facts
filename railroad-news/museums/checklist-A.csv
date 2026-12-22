@@ -12,7 +12,7 @@ A-010,Phoenix Trolley Museum,United States,"Phoenix, Arizona",,Wikipedia: List o
 A-011,Southern Arizona Transportation Museum,United States,"Tucson, Arizona",https://tucsonhistoricdepot.org,Wikipedia: List of railway museums; american-rails.com museums,searched,2,1,2016 program describes the first train but gives no exact date,2026-12-22
 A-012,McCormick-Stillman Railroad Park,United States,"Scottsdale, Arizona",,Wikipedia: List of heritage railroads in the United States; american-rails.com museums,not searched,0,0,,
 A-013,Adobe Mountain Desert Railroad Park,United States,"Glendale, Arizona",,genordell.com railroad museums,not searched,0,0,,
-A-014,Grand Canyon Railway,United States,"Williams, Arizona",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-014,Grand Canyon Railway,United States,"Williams, Arizona",https://www.thetrain.com,Wikipedia: List of heritage railroads in the United States,searched,2,3,,2026-12-22
 A-015,Old Pueblo Trolley,United States,"Tucson, Arizona",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-016,Verde Canyon Railroad,United States,"Clarkdale, Arizona",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-017,Arkansas Railroad Museum,United States,"Pine Bluff, Arkansas",,Wikipedia: List of railway museums; american-rails.com museums; allabouttrains.substack.com museums,not searched,0,0,,
@@ -24,7 +24,7 @@ A-022,Laws Railroad Museum and Historic Site,United States,"Laws, California",ht
 A-023,Lomita Railroad Museum,United States,"Lomita, California",,Wikipedia: List of railway museums; genordell.com railroad museums,not searched,0,0,,
 A-024,Nevada County Narrow Gauge Railroad & Transportation Museum,United States,"Nevada City, California",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-025,Niles Canyon Railway / Pacific Locomotive Association,United States,"Fremont, California",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; genordell.com railroad museums,not searched,0,0,,
-A-026,Pacific Southwest Railway Museum,United States,"Campo, California",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; genordell.com railroad museums,not searched,0,0,,
+A-026,Pacific Southwest Railway Museum,United States,"Campo, California",https://psrm.org,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; genordell.com railroad museums,partly,1,0,history page came back empty,2026-12-22
 A-027,RailGiants Train Museum,United States,"Pomona, California",,Wikipedia: List of railway museums; genordell.com railroad museums,not searched,0,0,,
 A-028,Railtown 1897 State Historic Park,United States,"Jamestown, California",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-029,San Diego Electric Railway Association,United States,"National City, California",,Wikipedia: List of railway museums,not searched,0,0,,
@@ -48,7 +48,7 @@ A-046,Black Butte Center for Railroad Culture,United States,"Weed, California",,
 A-047,Roots of Motive Power,United States,"Willits, California",,genordell.com railroad museums,not searched,0,0,,
 A-048,Santa Maria Valley Railway Historical Museum,United States,"Santa Maria, California",,genordell.com railroad museums,not searched,0,0,,
 A-049,Chinese Railroad Workers History Center,United States,"San Francisco, California",,allabouttrains.substack.com museums,not searched,0,0,,
-A-050,Angels Flight,United States,"Los Angeles, California",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-050,Angels Flight,United States,"Los Angeles, California",https://www.angelsflight.org,Wikipedia: List of heritage railroads in the United States,searched,1,3,,2026-12-22
 A-051,Fillmore and Western Railway,United States,"Fillmore, California",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-052,California Western Railroad,United States,"Fort Bragg, California",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-053,Poway-Midland Railroad,United States,"Poway, California",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
@@ -359,7 +359,7 @@ A-357,Museum of Culpeper History,United States,"Culpeper, Virginia",https://culp
 A-358,Ashland Depot,United States,"Ashland, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
 A-359,Norge Depot,United States,"Norge, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
 A-360,Eastern Shore Railway Museum,United States,"Parksley, Virginia",,Wikipedia: List of railway museums; genordell.com railroad museums; allabouttrains.substack.com museums,not searched,0,0,,
-A-361,Montpelier Depot,United States,"Montpelier Station, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
+A-361,Montpelier Depot,United States,"Montpelier Station, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,2026-12-22
 A-362,Tazewell Train Station,United States,"Tazewell, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
 A-363,Strasburg Museum,United States,"Strasburg, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
 A-364,Rural Retreat Depot,United States,"Rural Retreat, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
@@ -396,7 +396,7 @@ A-394,Stumptown Historical Society depot museum,United States,"Whitefish, Montan
 A-395,Harrington Railroad Tower Museum,United States,"Harrington, Delaware",,american-rails.com/delrrms.html,not searched,0,0,,
 A-396,Felton Railroad Station,United States,"Felton, Delaware",,american-rails.com/delrrms.html,not searched,0,0,,
 A-397,Selbyville Museum,United States,"Selbyville, Delaware",,american-rails.com/delrrms.html,not searched,0,0,,
-A-398,Kansas Museum of History,United States,"Topeka, Kansas",https://www.kansashistory.gov,american-rails.com/ksrailmsms.html,partly,9,14,Kansas Historical Society journal pages; more Bypaths columns remain,2026-12-22
+A-398,Kansas Museum of History,United States,"Topeka, Kansas",https://www.kansashistory.gov,american-rails.com/ksrailmsms.html,partly,10,17,Kansas Historical Society journal pages; more Bypaths columns remain,2026-12-22
 A-399,Heart of the Heartlands,United States,"Scammon, Kansas",,american-rails.com/ksrailmsms.html,not searched,0,0,,
 A-400,Kingman Santa Fe Depot,United States,"Kingman, Kansas",,american-rails.com/ksrailmsms.html,not searched,0,0,,
 A-401,Cody Park Railroad Museum,United States,"North Platte, Nebraska",,american-rails.com/nerrms.html,not searched,0,0,,

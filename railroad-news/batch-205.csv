@@ -1,0 +1,7 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+205-001,1862-12-01,day,"Rome, Piazza Termini",Italy (then Papal States),,,Rome to Ceprano line,opening,,,,,,,"A makeshift station of four sheds and two canopies came into use at Termini in Rome on 1 December 1862, with the line to Ceprano."
+205-002,1873-04-20,day,Rome Termini station,Italy,,,Società per le Strade Ferrate Romane,opening,"Salvatore Bianchi, architect",,,,,,"Rome opened its grand Termini station, by the architect Salvatore Bianchi, on 20 April 1873. It had six tracks."
+205-003,1883,year,Rome Termini station,Italy,,,Rome Termini station,first run,,,,,,,The front of Rome's Termini station was lit up in 1883 with 22 Siemens lamps.
+205-004,1921-11-01,day,Rome Termini station,Italy,,,Ferrovie dello Stato,famous passenger,,,,,,,The train bringing Italy's Unknown Soldier from Aquileia reached Termini on the morning of 1 November 1921.
+205-005,1932-12-02,day,Rome Termini to Littoria,Italy,,,Ferrovie dello Stato,first run,Benito Mussolini (reportedly),,,,,,One of the new Littorina railcars left Termini for the new town of Littoria on 2 December 1932. Mussolini is said to have been aboard.
+205-006,1943-07-19,day,"Rome, San Lorenzo yard",Italy,,,Ferrovie dello Stato,wreck,,,,,,,Bombs meant for the rail yard fell thickly on the working district of San Lorenzo beside Termini on 19 July 1943.

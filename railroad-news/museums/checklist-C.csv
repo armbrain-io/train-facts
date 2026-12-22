@@ -26,10 +26,10 @@ C-024,Magyar Műszaki és Közlekedési Múzeum,Hungary,Budapest,,Wikipedia: Lis
 C-025,Museo Ferroviario di Primolano,Italy,Primolano,,Wikipedia: List of railway museums,not searched,0,0,,
 C-026,Museo delle Industrie e del Lavoro del Saronnese,Italy,Saronno,,Wikipedia: List of railway museums,not searched,0,0,,
 C-027,Museo Europeo dei Trasporti Ogliari (Volandia),Italy,Ranco / Somma Lombardo,,Wikipedia: List of railway museums,not searched,0,0,,
-C-028,Museo Ferroviario di Trieste Campo Marzio,Italy,Trieste,,Wikipedia: List of railway museums,not searched,0,0,,
+C-028,Museo Ferroviario di Trieste Campo Marzio,Italy,Trieste,https://www.fondazionefs.it,Wikipedia: List of railway museums,searched,1,0,only year-level history on the page,2026-12-22
 C-029,Museo Ferroviario Piemontese,Italy,Savigliano,,Wikipedia: List of railway museums,not searched,0,0,,
 C-030,Museo Nazionale dei Trasporti,Italy,La Spezia,,Wikipedia: List of railway museums,not searched,0,0,,
-C-031,Museo Nazionale Ferroviario di Pietrarsa,Italy,Naples,https://www.fondazionefs.it,Wikipedia: List of railway museums,searched,1,9,"museum now part of Fondazione FS, whose site was searched",2026-12-22
+C-031,Museo Nazionale Ferroviario di Pietrarsa,Italy,Naples,https://www.fondazionefs.it,Wikipedia: List of railway museums,searched,2,16,"museum now part of Fondazione FS, whose site was searched",2026-12-22
 C-032,Museo Nazionale Scienza e Tecnologia Leonardo da Vinci,Italy,Milan,,Wikipedia: List of railway museums,not searched,0,0,,
 C-033,Museo Ferroviario della Puglia,Italy,Lecce,,Wikipedia: List of railway museums,not searched,0,0,,
 C-034,Latvijas dzelzceļa vēstures muzejs,Latvia,Riga,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -72,13 +72,13 @@ C-070,Železnički muzej,Serbia,Belgrade,https://www.zeleznicesrbije.com/zelezni
 C-071,Železniški muzej Slovenskih železnic,Slovenia,Ljubljana,,Wikipedia: List of railway museums,not searched,0,0,,
 C-072,Muzej južne železnice,Slovenia,Šentjur,,Wikipedia: List of railway museums,not searched,0,0,,
 C-073,Museum park Breda,Slovenia,Ilirska Bistrica,,Wikipedia: List of railway museums,not searched,0,0,,
-C-074,Museo Vasco del Ferrocarril (Euskotren),Spain,Azpeitia,,Wikipedia: List of railway museums,not searched,0,0,,
+C-074,Museo Vasco del Ferrocarril (Euskotren),Spain,Azpeitia,https://www.euskotren.eus,Wikipedia: List of railway museums,partly,0,0,2026-12-22: museum pages now redirect to the operator front page (euskotren.euskadi.eus),2026-12-22
 C-075,Museo del Ferrocarril de Asturias,Spain,Gijón,,Wikipedia: List of railway museums,not searched,0,0,,
 C-076,Museu del Ferrocarril Móra la Nova,Spain,Móra la Nova,,Wikipedia: List of railway museums,not searched,0,0,,
 C-077,Museo del Ferrocarril de Ponferrada,Spain,Ponferrada,,Wikipedia: List of railway museums,not searched,0,0,,
-C-078,Museo del Ferrocarril de Madrid,Spain,Madrid,,Wikipedia: List of railway museums,not searched,0,0,,
+C-078,Museo del Ferrocarril de Madrid,Spain,Madrid,https://www.museodelferrocarril.org,Wikipedia: List of railway museums,searched,1,6,museum working paper on its own station,2026-12-22
 C-079,Museo del Ferrocarril de Galicia (MUFERGA),Spain,Monforte de Lemos,,Wikipedia: List of railway museums,not searched,0,0,,
-C-080,Museu del Ferrocarril de Catalunya,Spain,Vilanova i la Geltrú,,Wikipedia: List of railway museums,not searched,0,0,,
+C-080,Museu del Ferrocarril de Catalunya,Spain,Vilanova i la Geltrú,https://museudelferrocarril.org,Wikipedia: List of railway museums,searched,1,1,,2026-12-22
 C-081,Museo del Ferrocarril de Mallorca,Spain,Son Carrió,,Wikipedia: List of railway museums,not searched,0,0,,
 C-082,Åmål-Årjängs Järnvägssällskap,Sweden,Åmål,,Wikipedia: List of railway museums,not searched,0,0,,
 C-083,Anten-Gräfsnäs Järnväg,Sweden,Alingsås,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -266,7 +266,7 @@ C-264,Reblaus-Express,Austria,Retz,,Wikipedia: List of railway museums in Austri
 C-265,Waldviertlerbahn,Austria,Gmünd,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
 C-266,Ybbstalbahn-Bergstrecke,Austria,Lunz am See,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
 C-267,Florianerbahn,Austria,St. Florian,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
-C-268,Steyrtalbahn,Austria,Steyr,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
+C-268,Steyrtalbahn,Austria,Steyr,https://www.oegeg.at,Wikipedia: List of railway museums in Austria / heritage railways,searched,1,3,run by ÖGEG,2026-12-22
 C-269,Taurachbahn,Austria,Mauterndorf,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
 C-270,Feistritztalbahn,Austria,Weiz,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
 C-271,Museumstramway Mariazell-Erlaufsee,Austria,Mariazell,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
@@ -390,7 +390,7 @@ C-388,Cyprus Railways Museum,Cyprus,Evrychou,,"researcher knowledge, confirmed o
 C-389,SBB Historic,Switzerland,Windisch,https://sbbhistoric.ch,"researcher knowledge, confirmed only where status is searched",partly,0,0,"site rules file (robots.txt) could not be read, so pages were not opened",2026-12-22
 C-390,La Traction,Switzerland,Pré-Petitjean,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-391,Tram-Museum Zürich,Switzerland,Zurich,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
-C-392,Verkehrsmuseum Remise,Austria,Vienna,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
+C-392,Verkehrsmuseum Remise,Austria,Vienna,https://www.remise.wien,"researcher knowledge, confirmed only where status is searched",partly,0,0,Wiener Linien blog rules file could not be read; other pages are school leaflets,2026-12-22
 C-393,Tramway Museum Graz,Austria,Graz,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-394,Tiroler MuseumsBahnen,Austria,Innsbruck,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-395,Museo del Ferrocarril de Aragón (AZAFT),Spain,Zaragoza,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
