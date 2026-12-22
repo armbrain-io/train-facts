@@ -1,0 +1,10 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-008-001,United States,,1910,Enginemen,4.55,US dollars,day,,,Excludes compensation of employees of switching and terminal companies,"Average daily pay of enginemen on US railroads, year ended June 30, 1910: $4.55."
+WAGE-008-002,United States,,1910,Other trackmen,1.47,US dollars,day,,,Excludes compensation of employees of switching and terminal companies,"Average daily pay of other trackmen on US railroads, year ended June 30, 1910: $1.47."
+WAGE-008-003,United States,,1914,Enginemen,5.24,US dollars,day,,,"Excludes returns for so-called small roads (having operating revenues below $100,000 for the year) and returns for switching and terminal companies","Average daily pay of enginemen on US railroads, year ended June 30, 1914: $5.24."
+WAGE-008-004,United States,,1914,Firemen,3.22,US dollars,day,,,"Excludes returns for so-called small roads (having operating revenues below $100,000 for the year) and returns for switching and terminal companies","Average daily pay of firemen on US railroads, year ended June 30, 1914: $3.22."
+WAGE-008-005,United States,,1914,Other trackmen,1.59,US dollars,day,,,"Excludes returns for so-called small roads (having operating revenues below $100,000 for the year) and returns for switching and terminal companies","Average daily pay of other trackmen on US railroads, year ended June 30, 1914: $1.59."
+WAGE-008-006,United States,,1917,Road freight engineers and motormen,.691,US dollars,hour,,,,"Average hourly pay of road freight engineers and motormen on US steam railways, calendar year 1917: $.691."
+WAGE-008-007,United States,,1917,Road passenger conductors,.737,US dollars,hour,,,,"Average hourly pay of road passenger conductors on US steam railways, calendar year 1917: $.737."
+WAGE-008-008,United States,,1917,Machinists,.462,US dollars,hour,,,,"Average hourly pay of machinists on US steam railways, calendar year 1917: $.462."
+WAGE-008-009,United States,,1917,Section men,.192,US dollars,hour,,,,"Average hourly pay of section men on US steam railways, calendar year 1917: $.192."
