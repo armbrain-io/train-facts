@@ -9,3 +9,5 @@
 - Correction: the browser is free of the person's control now, but its one shared window is being driven by another helper (page changed between looks), so it was not used.
 - 179-001 quote "morudn-g" is the machine-text error for "morning". first_reported quotes in 179 and 180 are the page's issue line, not article words.
 - 06:15 UTC: fetch still capped, shared browser window still in use by another helper. Stopped. Batch NOT full: leads-179.csv has dated stories ready to open.
+- recheck before use: 179-002 relied partly on Papers Past's second address after its main address showed a bot check. Confirm by another source or a normal route, or drop.
+- recheck before use: 179-003 relied partly on Papers Past's second address after its main address showed a bot check. Confirm by another source or a normal route, or drop.
