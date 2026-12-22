@@ -36,3 +36,7 @@ STATUS: INCOMPLETE. 11 records, not 40. The shared WebFetch budget (400 calls an
 
 ## Second-session check, 2026-12-22
 - Not reopened: 31-012, 31-013 (Spectator archive, subscribers-only notice in an earlier check) and 31-014 to 31-019 (Wikipedia; web-fetch budget ran out). Offline only: main rows agree with fact rows, no duplicates of other batches found.
+
+## Third-session check, 2026-12-22
+- 31-014 to 31-019 reopened and matched (Wikipedia only). 31-014: coordinates did not come back in the page text.
+- Left: 31-007 to 31-013, all on the Spectator archive (subscribers-only notice), so the batch stays "checking".

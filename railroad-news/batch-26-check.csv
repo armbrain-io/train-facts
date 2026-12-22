@@ -37,3 +37,27 @@ id,field,old value,new value,reason
 26-032,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
 26-033,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
 26-034,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-010,facts.how_it_ended.source_link,https://aadl.org/N084_0079_003,https://aadl.org/aa_news_19510806-news_in_pictures_train_wreck_on_the_ann_arbor,"The gasoline, the 7 o'clock reopening and the caption date come from this page of the paper of 6 August 1951, not from the photo page cited."
+26-010,facts.overturned_car,,"tank car of gasoline, reported not to have caught fire","The gasoline, the 7 o'clock reopening and the caption date come from this page of the paper of 6 August 1951, not from the photo page cited."
+26-010,facts.overturned_car.source_link,https://aadl.org/N084_0079_003,https://aadl.org/aa_news_19510806-news_in_pictures_train_wreck_on_the_ann_arbor,"The gasoline, the 7 o'clock reopening and the caption date come from this page of the paper of 6 August 1951, not from the photo page cited."
+26-010,facts.people_named.source_link,https://aadl.org/N084_0079_003,https://aadl.org/N084_0079_008,Officer DeDula is named on this photo page.
+26-010,facts.first_reported.source_link,https://aadl.org/N084_0079_003,https://aadl.org/aa_news_19510804-12_cars_of_freight_train_jump_tracks,Headline page of 4 August 1951.
+26-010,reports.26-R004.print_date,1951-08-04,1951-08-06,The quoted caption was printed on 6 August; the 4 August headline is on another page.
+26-010,reports.26-R004.headline_as_printed,12 Cars Of Freight Train Jump Tracks,News In Pictures -- Train Wreck On The Ann Arbor,Same.
+26-026,notes.what_came_out_later,"The little line was still there in 1988, when it was photographed.",,The 1988 photograph did not come back from the opened pages.
+26-026,facts.first_reported.source_link,https://aadl.org/N026_0761_010,https://aadl.org/taxonomy/term/1923?page=9,The 6 August 1966 captions are on this list page.
+26-026,facts.how_it_ended.source_link,https://aadl.org/N026_0761_010,https://aadl.org/taxonomy/term/1923?page=9,Caption of 29 August 1966 on this list page.
+26-030,main.how_it_ended,Federal permission to abandon the whole line had been given that August.,"Federal permission to abandon the whole line had been given that August, though a union appeal held the order up for a time.","Page: permission granted 24 August 1972, order stayed because of a union appeal."
+26-010,record,,fixed,"Source reopened; changes above, rest matches."
+26-026,record,,fixed,"Source reopened; changes above, rest matches."
+26-030,record,,fixed,"Source reopened; changes above, rest matches."
+26-027,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-028,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-029,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-035,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-036,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-037,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-038,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-039,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-040,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-041,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."

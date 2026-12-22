@@ -107,3 +107,11 @@ id,field,old value,new value,reason
 37-036,record,,ok,"Wikipedia page reopened: tunnel December 1855, Lee station, Glanmire Road July 1856. No report from the time found"
 37-037,record,,fixed,"Wikipedia list reopened: 9 October 1857, mail train, cow, 1 killed, injured unknown. No report from the time found"
 37-038,record,,ok,"Wikipedia page reopened: 7 February 1867, aged 67, 2 Fitzwilliam Square East, Glasnevin, fall in 1866. No report from the time found"
+37-023,facts.event_date.exact_quote,,the earthworks of railways,words read on reopened page
+37-039,facts.people_named.exact_quote,,The 6.30 a.m. Enniscorthy to Dublin train derailed on the bridge.,quote read on reopened page
+37-039,facts.how_it_ended.exact_quote,,the engine and three carriages plunged into the ravine,quote read on reopened page
+37-011,pictures.37-P001.description,"Engraving from sketches by James Mahony, starting of a train on the Kingstown and Dalkey atmospheric line","Engraving from sketches by James Mahony, starting of a train on the Kingstown and Dalkey line (the page's own title says 1866, its source note 1844)",page gives two dates
+37-011,record,,fixed,"Two Wikipedia pages and the Victorian Web picture page reopened: 19 August 1843 (unofficial opening) against 18 August, seven carriages with 200 people, 29 March 1844; no licence wording on the picture page. No report from the time found"
+37-023,record,,ok,"Spectator page reopened: Wednesday (3 November 1847), City Assembly House, six names, earthworks, loans, granaries match. Scan not viewed"
+37-031,record,,ok,"Household Narrative and both Spectator pages reopened: 15 September 1854, about 900, stone near three hundredweight, one engine driver killed, two badly hurt, arrests, Londonderry meeting denying an Orange demonstration, reward. Place name Trillick was not in the extracts returned. Scan not viewed"
+37-039,record,,ok,"All four pages reopened: 9 August 1867, Haikman and Murphy, 23 or 25 hurt, short trestle, inland side; picture page credit line and unnamed licence match"

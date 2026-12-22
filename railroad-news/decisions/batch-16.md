@@ -57,6 +57,6 @@
 - scan not viewed: 16-020
 - 16-020: The day of travel was not confirmed, so only the month is given. That he went by train is assumed from the page summary, not from a quoted line.
 - 16-020: The headline was not read, so there is no reports row.
-- Check, 2026-12-22 10:20-10:35 UTC: every record reopened except 16-001 (its only page, catskillarchive.com, showed a bot check; Wikipedia's list confirms the wreck, its date and Senator Wagner's death, but not the Frank Leslie's text). Batch stays at "checking" for that record alone.
+- Check, 2026-12-22 10:20-10:31 UTC: every record reopened except 16-001 (its only page, catskillarchive.com, showed a bot check; Wikipedia's list confirms the wreck, its date and Senator Wagner's death, but not the Frank Leslie's text). Batch stays at "checking" for that record alone.
 - 16-020: neither page opened mentions a train. Use it only if a source for the train ride is found. The day is now 21 June 1899 (a Wednesday, "Wednesday evening").
 - 16-019: papers disagree on the day (June 10 paper already has it; June 21 dateline in Asheville), so month precision stays.

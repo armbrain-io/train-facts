@@ -49,3 +49,4 @@
 - 06:10 UTC: shared fetch budget ran out again (400 an hour for all agents); 12 planned pages were not opened, listed in leads.
 - confidence low: records resting on one Wikipedia page only, or on machine-read newspaper text.
 - 06:11 UTC: fetch limit hit again, message said until the next hour (07:00), after the 06:45 cutoff. Stopped at 39 records; no checker run (no Agent tool in this session).
+- Check, 2026-12-22: every record rechecked against reopened pages. 37-007 corrected (Vauxhall hit another engine, not a carriage). 37-019: the month July 1845 and 37-031: the name Trillick were not seen in the text returned this time.

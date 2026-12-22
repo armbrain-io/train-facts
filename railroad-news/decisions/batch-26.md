@@ -75,3 +75,12 @@
 
 ## Second-session check, 2026-12-22
 - No source reopened for this batch: the shared web-fetch budget ran out (about 09:27 UTC). Offline only: main rows agree with fact rows, no duplicates of other batches found.
+
+## Third-session check, 2026-12-22
+- All 41 records have now been compared with a reopened page; status set to done.
+- 26-010: still uncertain by a day. The headline is in the paper of 4 August 1951, yet captions of 6 August say "yesterday morning".
+- 26-024: the page gives "May (or March) 27"; not settled.
+- 26-035: Wikipedia gives 65 miles in the text and 66 in its box; 65 kept, so the reworded headline idea stands.
+- 26-029: "forty days" is counted by us, not stated on the page.
+- 26-034: the page has no month on the Detroit entry; July comes from a separate entry on southern Michigan.
+- 26-038: the page does not call Amy Fisher a mother in so many words; it says her son is at school in Chicago.
