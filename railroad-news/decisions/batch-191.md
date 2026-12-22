@@ -21,3 +21,39 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 191-010: Railway name not in the quoted line; check.
 - no report from the time found: 191-010 (not searched)
 - no report from the time found: 191-011 (not searched)
+- no report from the time found: 191-012 (not searched)
+- no report from the time found: 191-013 (not searched)
+- no report from the time found: 191-014 (not searched)
+- no report from the time found: 191-015 (not searched)
+- no report from the time found: 191-016 (not searched)
+- no report from the time found: 191-017 (not searched)
+- 191-018: The page puts the opening the day after permission (27 November); the year 1896 is worked out from construction starting June 1894 and the storm of 4 December 1896 a week later.
+- no report from the time found: 191-018 (not searched)
+- no report from the time found: 191-019 (not searched)
+- no report from the time found: 191-020 (not searched)
+- no report from the time found: 191-021 (not searched)
+- no report from the time found: 191-022 (not searched)
+- no report from the time found: 191-023 (not searched)
+- no report from the time found: 191-024 (not searched)
+- 191-025: The same-day start of The Canadian is from the Toronto timeline page https://www.trha.ca/history/timeline/.
+- no report from the time found: 191-025 (not searched)
+- 191-026: Same page has a photo caption implying 31 July 1898 for the first train; body text says 21 July. Event is in Alaska: filed here because the railway is on the region B checklist.
+- no report from the time found: 191-026 (not searched)
+- no report from the time found: 191-027 (not searched)
+- 191-028: Boat building by gold seekers at Bennett is well known but not in the quoted line; check.
+- no report from the time found: 191-028 (not searched)
+- no report from the time found: 191-029 (not searched)
+- 191-030: Fire filed under storm for want of a fire value.
+- no report from the time found: 191-030 (not searched)
+- no report from the time found: 191-031 (not searched)
+- no report from the time found: 191-032 (not searched)
+- no report from the time found: 191-033 (not searched)
+- no report from the time found: 191-034 (not searched)
+- no report from the time found: 191-035 (not searched)
+- 191-036: "Workers" and "standing train" are the usual account, not in the quoted line; check against the inquiry report.
+- no report from the time found: 191-036 (not searched)
+- no report from the time found: 191-037 (not searched)
+- no report from the time found: 191-038 (not searched)
+- no report from the time found: 191-039 (not searched)
+- 191-040: 15 March 1891 was a Sunday; the day should be checked.
+- no report from the time found: 191-040 (not searched)

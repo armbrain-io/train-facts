@@ -18,7 +18,7 @@ C-016,Národní technické muzeum,Czech Republic,Prague,,Wikipedia: List of rail
 C-017,Železniční muzeum KHKD,Czech Republic,Kněževes,,Wikipedia: List of railway museums,not searched,0,0,,
 C-018,Železniční muzeum výtopna Jaroměř,Czech Republic,Jaroměř,,Wikipedia: List of railway museums,not searched,0,0,,
 C-019,Muzeum ozubnicové dráhy,Czech Republic,Kořenov,,Wikipedia: List of railway museums,not searched,0,0,,
-C-020,Danmarks Jernbanemuseum,Denmark,Odense,,Wikipedia: List of railway museums,not searched,0,0,,
+C-020,Danmarks Jernbanemuseum,Denmark,Odense,https://www.jernbanemuseet.dk,Wikipedia: List of railway museums,searched,3,4,school and history PDFs,2026-12-22
 C-021,Djurslands Jernbanemuseum,Denmark,Ryomgård,,Wikipedia: List of railway museums,not searched,0,0,,
 C-022,Magyar Vasúttörténeti Park,Hungary,Budapest,,Wikipedia: List of railway museums,not searched,0,0,,
 C-023,Földalatti Vasúti Múzeum,Hungary,Budapest,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -46,7 +46,7 @@ C-044,Veluwsche Stoomtrein Maatschappij,Netherlands,Beekbergen,,Wikipedia: List 
 C-045,Zuid-Limburgse Stoomtrein Maatschappij,Netherlands,Simpelveld,,Wikipedia: List of railway museums,not searched,0,0,,
 C-046,Stichting Stadskanaal Rail,Netherlands,Stadskanaal,,Wikipedia: List of railway museums,not searched,0,0,,
 C-047,Museum Buurtspoorweg,Netherlands,Haaksbergen,,Wikipedia: List of railway museums,not searched,0,0,,
-C-048,Norsk Jernbanemuseum,Norway,Hamar,,Wikipedia: List of railway museums,not searched,0,0,,
+C-048,Norsk Jernbanemuseum,Norway,Hamar,https://jernbanemuseet.no,Wikipedia: List of railway museums,searched,3,18,history timeline and picture-of-the-month pages; searches limited to the domain,2026-12-22
 C-049,Muzeum Kolei Wąskotorowej,Poland,Sochaczew,,Wikipedia: List of railway museums,not searched,0,0,,
 C-050,Muzeum Kolei Wąskotorowej w Wenecji,Poland,Wenecja,,Wikipedia: List of railway museums,not searched,0,0,,
 C-051,Skansen Taboru Kolejowego,Poland,Chabówka,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -363,7 +363,7 @@ C-361,MTVS Musée des tramways à vapeur,France,Butry-sur-Oise / Crèvecœur,,"r
 C-362,AMTUIR,France,Chelles,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-363,Musée du chemin de fer de Nîmes,France,Nîmes,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-364,Rotonde ferroviaire de Chambéry,France,Chambéry,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
-C-365,Suomen Rautatiemuseo,Finland,Hyvinkää,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
+C-365,Suomen Rautatiemuseo,Finland,Hyvinkää,https://rautatiemuseo.fi,"researcher knowledge, confirmed only where status is searched",searched,2,5,RTM story pages; other story pages left in leads,2026-12-22
 C-366,Jokioisten Museorautatie,Finland,Minkiö,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-367,Krøderbanen,Norway,Krøderen,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-368,Setesdalsbanen,Norway,Vennesla,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,

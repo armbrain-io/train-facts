@@ -3,3 +3,32 @@
 - Directories used for checklist-D: Wikipedia List of railway museums, List of heritage railways in Australia, List of New Zealand railway museums and heritage lines; International Steam Pages museum lists (Asia, Africa, Americas); whichmuseum (Argentina, Brazil, Chile, Japan); JapanVisitor railway museums; web searches for South Africa, Uruguay, Bolivia.
 - Left off the checklist: model engineering, live steamer and theme-park miniature lines on the Wikipedia lists. Turkey belongs to region C. The lists for Japan, China and South America are known to be incomplete.
 - A blank website cell means not looked up yet, not "no website".
+- no report from the time found: 211-001 (rests on the museum page). The death, place and inquest were read in the article but only the quoted sentence was captured word for word.
+- no report from the time found: 211-002 (rests on the museum page). The page gives the date; his calling as a composer is general knowledge, not from the quoted line.
+- no report from the time found: 211-003 (rests on the museum page). 
+- no report from the time found: 211-004 (rests on the museum page). Date clash: https://www.sydneytramwaymuseum.com.au/tramway/wp-content/uploads/2023/07/243-Trolley-Wire-Nov-1990.pdf gives 15 October 1889; 14 October kept because the photo caption names the opening day.
+- no report from the time found: 211-005 (rests on the museum page). Quote prints 4 1/4 miles as 41/4 in the text layer.
+- no report from the time found: 211-006 (rests on the museum page). 
+- no report from the time found: 211-007 (rests on the museum page). 
+- no report from the time found: 211-008 (rests on the museum page). 
+- no report from the time found: 211-009 (rests on the museum page). 
+- no report from the time found: 211-010 (rests on the museum page). 
+- no report from the time found: 211-011 (rests on the museum page). Trial trip dated 19 September 1893 in the article; "following morning" worked out as 20 September.
+- no report from the time found: 211-012 (rests on the museum page). The closing month comes from existing record 64-021, not from this page; quote left empty.
+- no report from the time found: 211-013 (rests on the museum page). 
+- no report from the time found: 211-014 (rests on the museum page). The article says about 8 seconds; 564 trams in 90 minutes is 9.6 seconds, so the summary gives a range.
+- no report from the time found: 211-015 (rests on the museum page). 
+- no report from the time found: 211-016 (rests on the museum page). The names were read in the article but no sentence naming them was captured.
+- no report from the time found: 211-017 (rests on the museum page). 
+- no report from the time found: 211-018 (rests on the museum page). 
+- no report from the time found: 211-019 (rests on the museum page). The headline ideas are invented; the page does not say what flowers were grown.
+- no report from the time found: 211-020 (rests on the museum page). 
+- no report from the time found: 211-021 (rests on the museum page). 
+- no report from the time found: 211-022 (rests on the museum page). 
+- no report from the time found: 211-023 (rests on the museum page). The page gives 3 February 1954 as the date of the photograph; it does not say the Queen rode the tram.
+- no report from the time found: 211-024 (rests on the museum page). 
+- no report from the time found: 211-025 (rests on the museum page). 
+- no report from the time found: 211-026 (rests on the museum page). That the whole system closed that day is supported by the page only as "one of the last trams to run".
+- no report from the time found: 211-027 (rests on the museum page). 
+- no report from the time found: 211-028 (rests on the museum page). The date was read on the page; only the short phrase was captured word for word.
+- no report from the time found: 211-029 (rests on the museum page). The third headline idea is invented; the page gives no journey time.
