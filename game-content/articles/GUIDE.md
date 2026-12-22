@@ -9,7 +9,7 @@ One new article per news record, written as a paper of that day might have. It i
 | `article_id` | `NA-<record id>` |
 | `record_ids`, `source_status`, `source_hash` | as for event cards |
 | `masthead` | one of the invented names below |
-| `issue_date` | the date at the start of `first_reported`; if none, the record's `event_date` |
+| `issue_date` | the first date written as `YYYY-MM-DD` (or `YYYY-MM`) anywhere in `first_reported`; if none, the record's `event_date` (empty if the record has none) |
 | `headline` | up to 90 characters, your own (not copied from `headlines_as_printed`) |
 | `body` | 80 to 230 words; shorter is better than padded |
 | `new_writing` | `true` |

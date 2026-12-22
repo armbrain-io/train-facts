@@ -108,7 +108,7 @@ def article(where, a):
         errors.append(f"{where}: masthead must be one of the invented ones in the guide")
     if a.get("new_writing") is not True or not a.get("notice"):
         errors.append(f"{where}: new_writing true and a notice are required")
-    first = re.match(r"\d{4}(-\d\d)?(-\d\d)?", row.get("first_reported") or "")
+    first = re.search(r"\b\d{4}-\d\d(-\d\d)?\b", row.get("first_reported") or "")
     want = first.group(0) if first else row.get("event_date")
     if a.get("issue_date") != want:
         errors.append(f"{where}: issue_date should be {want}")

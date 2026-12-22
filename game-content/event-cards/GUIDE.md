@@ -13,7 +13,7 @@ One card per news record. The player runs a railroad, meets the event, picks a c
 | `title` | up to 70 characters |
 | `setup` | up to 450 characters, facts from the record only, told to the player |
 | `choices` | 2 or 3, each `label` (70), `effects`, `result` (260) |
-| `effects` | whole numbers -3 to 3 for `money`, `workers`, `track`; optional `rivals`, `public` |
+| `effects` | whole numbers -3 to 3 for `money`, `workers`, `track`; optional `rivals`, `public`. Higher is always better for the player: `rivals` +2 means your line gains on its rivals |
 | `what_really_happened` | from `how_it_ended`; `""` if the record has none. Do not use it to make one choice "correct" |
 | `invented` | `["title","choices","effects","results"]` |
 | `sensitive` | `true` if anyone was killed or hurt, or the event involves violence or discrimination |
