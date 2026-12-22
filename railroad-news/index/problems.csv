@@ -147,8 +147,6 @@ record_ids,problem,detail,found_by
 102-036,planned date used as event date,1900-09-15 is the planned opening date; the record says it is not known whether the line opened that day,tagging pass
 102-037,name missing from people_named,Summary names relief watchman Kipfmüller but people_named is empty,tagging pass
 102-040,name missing from people_named,Summary names fireman Hübner and engine driver Götz but people_named is empty,tagging pass
-128-011; 128-012; 128-013; 128-014; 128-015; 128-016,company named two ways,"Barbados Railway / Bridgetown and St. Andrews Railway: both names are used for the island railway; may be a change of company, so kept separate in tags",tagging pass
-128-017; 128-018; 128-019,company named two ways,Jamaica Railway / Jamaica Government Railway: the line was taken over by the government in 1879; kept separate in tags,tagging pass
 132-003; 132-004; 132-005; 132-006,company named two ways,Nigerian Railway / Nigerian Railway Corporation (1958 record); kept separate in tags,tagging pass
 150-006,spelling,"Same port written Chemulpo (place, railroad) and Jemulpo (summary); tagged as Chemulpo",tagging pass
 150-006; 150-007; 150-008; 150-009,spelling,Same railway written as Seoul-Chemulpo line and Seoul-Chemulpo Railroad; tagged as Seoul-Chemulpo Railroad,tagging pass
@@ -164,10 +162,32 @@ record_ids,problem,detail,found_by
 05-008,conflicting date,"Event date is July 1, 1908 but the record says the same source page also gives June 28, 1908 for the first trip",tagging pass
 125-005,conflicting date,1867 by one account; the record says a 1936 magazine dates the start of building to 1868,tagging pass
 73-012,uncertain date,Dated January 1918 but the record says it may have been December 1917,tagging pass
-153-017,conflicting death count,"Five shot dead in the first count; four in the November War Office count, only two of them over the rail strike",tagging pass
 53-007;53-005;53-006;53-008;53-010,company name varies,"Railroad is NS in 53-007 and Nederlandse Spoorwegen in the others; no record here spells out NS, so left as written",tagging pass
 73-007;73-008;73-009;73-010;73-011;73-016,company name varies,"Trans-Siberian Railway, railway, Express, train and line all used; tagged as Trans-Siberian Railway",tagging pass
 86-005;86-014,overlapping event,"Both cover the June 1908 completion at Chimbacalle and mention the first official train of 25 June; 86-005 is the spike, 86-014 the arrival",tagging pass
+108-007;108-008,name spelled different ways,Same tramways director written as Julia G. de Escalante and Julia Escalante,tagging pass
+130-020,contradiction within record,"Killed field says 41, but the summary says the paper gives 41 dead in one cable and 40 in the next",tagging pass
+131-018,contradiction within record,"Killed field says 120, but the summary says early counts ran from 100 to 120",tagging pass
+128-025;128-026;128-027;128-028;128-029;128-030,company named different ways,Island railway is Barbados Railway up to 1896 and Bridgetown and St. Andrews Railway in 1906 and 1916; the records do not say whether this is a renaming or a new company,tagging pass
+143-006,contradiction,"Record counts 92 dead by 5 June but also cites a list giving 185, marked not confirmed; first cable said 85.",tagging pass
+153-017,contradiction,"killed is 5 (War Secretary, August 1911), but the War Office count in November was two in Wales over the strike and two at Liverpool in a separate dispute.",tagging pass
+99-011,date,"Opening is June 1893 'after' a trial run on 1 October with no year; 1 October cannot be in 1893, so the trial year needs checking.",tagging pass
+170-010,contradiction,TheGrio says the baby was born before the stop at Aberdeen; CBS says she was delivered at the station.,tagging pass
+165-004;33-002,likely duplicate event,Both tell of Queen Victoria opening Newcastle's new station on 29 August 1850; 165-004 also covers the Berwick bridge and her earlier trip north.,tagging pass
+110-001;86-002,likely duplicate event,Both tell of decorated trains from Santiago and Valparaiso meeting at Llay-Llay (Llai-Llai) on 14 September 1863 to open the railway.,tagging pass
+177-002;53-004,likely duplicate event,"Both tell of the metro train that overran the track at De Akkers, Spijkenisse, on 2 November 2020 and landed on a whale tail sculpture.",tagging pass
+32-004;32-013,likely duplicate event,"Both tell of the Sonning Cutting landslide wreck of 24 December 1841, with 8 dead and 17 hurt.",tagging pass
+165-001;32-014,likely duplicate event,"Both tell of Queen Victoria's first railway trip, Slough to Paddington behind Phlegethon; one is dated 13 June 1842, the other only June 1842.",tagging pass
+165-011;33-033,likely duplicate event,"Both tell of the Staplehurst crash of 9 June 1865 with Charles Dickens aboard; 165-011 centres on Dickens, 33-033 on the wreck.",tagging pass
+157-005;27-053,likely duplicate event,Both tell of the Central Pacific laying 10 miles and 56 feet of track in one day on 28 April 1869.,tagging pass
+133-003;96-020,likely duplicate event,Both tell of the flood that cut the Dakar to Saint-Louis railway from 9 October to 10 December 1890.,tagging pass
+111-001;87-005,likely duplicate event,Both tell of the charity excursion train wreck at the Virilla bridge on 14 March 1926.,tagging pass
+111-001;87-005,contradiction between records,Killed is 298 in 111-001 and 385 in 87-005; injured is about 90 against 93. 111-001 says counts differ and gives 385 as a modern recount.,tagging pass
+136-011;88-007,likely duplicate event,"Both tell of the Blaauwkrantz bridge wreck of 22 April 1911, with a small girl found alive on the bridge.",tagging pass
+136-011;88-007,contradiction between records,136-011 gives 28 killed and 22 injured; 88-007 gives 29 killed and 23 injured.,tagging pass
+168-001;88-004,likely duplicate event,Both tell of the Boer attack on the armoured train carrying Winston Churchill in Natal on 15 November 1899.,tagging pass
+133-002;96-022,likely duplicate event,Both tell of the opening of the Dakar to Saint-Louis railway on 6 July 1885.,tagging pass
+133-002;96-022,contradiction between records,"Cost per kilometre is 84,600 francs in 133-002 and about 70,000 francs in 96-022.",tagging pass
 04-012;06-018;03-012;102-003,naming clash,"'Santa Fe' alone may be the Atchison, Topeka and Santa Fe or a Texas company of the same system; the records do not say.",tagging pass
 102-006;175-003;151-020;151-021;151-022;169-006;175-001,naming clash,"'Burlington' alone, both in Nebraska, is probably the Chicago, Burlington and Quincy, which 151-020 also calls Burlington; the records do not say.",tagging pass
 157-004;159-003;16-017;16-002;16-006,naming clash,"16-002 calls the New York Central & Hudson River simply New York Central; 'New York Central' in the 1888, 1895 and 1910 records is probably the same company.",tagging pass
@@ -296,5 +316,5 @@ record_ids,problem,detail,found_by
 89-007,empty field,place,cross-batch check
 97-003,date order,first_reported 1843-04-08 is before event_date 1843-04-10,cross-batch check
 98-001,date order,first_reported 1880-12-31 is before event_date 1881-01-01,cross-batch check
-01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (60); Republic of Texas (4); United States (75); Texas (3) (ids are one example of each),cross-batch check
+01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (62); Republic of Texas (4); United States (79); Texas (3) (ids are one example of each),cross-batch check
 ,naming clash,Houston Tap Railroad and Houston Tap and Brazoria Railroad are listed separately in companies.csv; checker to decide whether to merge,cross-batch check
