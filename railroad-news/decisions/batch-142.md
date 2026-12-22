@@ -4,7 +4,7 @@ Kept: 0 records. No usable page could be opened before the limits closed; nothin
 ## Access log (22 Dec 2026, UTC)
 - WebSearch: rate limited (429) 05:55-05:58, worked from 06:00.
 - WebFetch: hourly limit already used up at 05:55; worked briefly from 06:00, then used up again before 06:02.
-- Remote browser: the only window offered was already in use on other pages by another worker (page changed between looks), so it was not navigated.
+- Remote browser: the only window offered was in use by another researcher (on Papers Past at 06:01 and 06:10), so it was not navigated.
 - trove.nla.gov.au: bot check / access denied page. Not worked around.
 - paperspast.natlib.govt.nz: bot-protection page on the search address. Not worked around.
 - eresources.nlb.gov.sg: some issue pages opened, others refused because robots.txt could not be read. Issue pages show only short snippets.

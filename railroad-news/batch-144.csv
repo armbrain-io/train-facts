@@ -1,0 +1,7 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+144-001,1879,year,Gyzylarbat,,,,Trans-Caspian railway,business,,,,,,,Work began in 1879 on a narrow-gauge railway towards Gyzylarbat. It was the start of what became the Trans-Caspian railway.
+144-002,1886,year,,,,,Trans-Caspian railway,business,Michael Nicolaivitch Annenkoff,,,,,,General Michael Annenkoff saw a further stretch of the Trans-Caspian railway finished in 1886. The line reached Samarkand two years later.
+144-003,1888,year,Samarkand,,,,Trans-Caspian railway,opening,,,,,,,"The Trans-Caspian railway reached Samarkand in 1888, coming by way of Bukhara. It went no further until 1898, when it was extended to Tashkent and Andijan."
+144-004,1891-05-19,day,Vladivostok,,,,Trans-Siberian Railway,opening,Tsarevich Nicholas,,,,,,"Tsarevich Nicholas, who later became Tsar Nicholas II, opened construction of the Trans-Siberian Railway at Vladivostok on 19 May 1891. The page gives the date without saying which calendar it uses."
+144-005,1898,year,Tashkent and Andijan,,,,Trans-Caspian railway,opening,,,,,,,"After about ten years with its end at Samarkand, the railway was extended to Tashkent and Andijan in 1898. A rail link to the rest of the Russian network came later."
+144-006,1901,year,Oxus (Amu-Darya),,,,Trans-Caspian railway,opening,,,,,,,"The permanent bridge taking the railway over the Oxus, or Amu-Darya, was finished only in 1901. Trains had reached Samarkand, on the same railway, back in 1888."

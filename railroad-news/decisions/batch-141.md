@@ -3,12 +3,12 @@ Kept: 1 record. Far short of 40 because pages could not be opened (see log); not
 
 ## Judgment calls
 - no report from the time found: 141-001. Year only: the post dates the picture 1894, taken here as the year of the event. Country is worked out from the town, not stated in the quote. The opened page is an excerpt that breaks off, so the outcome is blank. The summary's line on the calf rests on "Unfortunately the train, which had previously killed a calf elephant in the same place".
-- searched, none found: 141-001 (pictures: not checked).
+- Pictures for 141-001 were not searched for.
 
 ## Access log (22 Dec 2026, UTC)
 - WebSearch: rate limited (429) 05:55-05:58, worked from 06:00.
 - WebFetch: hourly limit already used up at 05:55; worked briefly from 06:00, then used up again before 06:02.
-- Remote browser: the only window offered was already in use on other pages by another worker (page changed between looks), so it was not navigated.
+- Remote browser: the only window offered was in use by another researcher (on Papers Past at 06:01 and 06:10), so it was not navigated.
 - trove.nla.gov.au: bot check / access denied page. Not worked around.
 - paperspast.natlib.govt.nz: bot-protection page on the search address. Not worked around.
 - eresources.nlb.gov.sg: some issue pages opened, others refused because robots.txt could not be read. Issue pages show only short snippets.
