@@ -1,36 +1,62 @@
 #!/usr/bin/env python3
-"""Download the usable pictures listed in pictures-found.csv into files/ (1600 px wide at most)."""
-import csv, pathlib, sys, time, urllib.parse, urllib.request
+"""Download the usable pictures in pictures-found.csv into files/, at most 1280 px wide.
+
+One file per picture, named as CREDITS.md says. Safe to run again: it only fetches what is missing.
+"""
+import csv, pathlib, sys, time, urllib.error, urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
 OUT = HERE / "files"
-OUT.mkdir(exist_ok=True)
-AGENT = "train-facts-picture-fetch/1.0"
-failed = []
-for row in csv.DictReader(open(HERE / "pictures-found.csv", encoding="utf-8", newline="")):
-    if row["use_status"] not in ("OK", "OK, SHARE-ALIKE"):
-        continue
-    page, image = row["page_link"], row["image_link"]
-    if page.startswith("https://commons.wikimedia.org/wiki/File:"):
-        name = page.split("/wiki/File:", 1)[1]
-        url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + name + "?width=1600"
-    else:
-        url = image
-    if not url.startswith("https://"):
-        continue
-    ext = pathlib.Path(urllib.parse.urlparse(image or url).path).suffix.lower()
-    if ext not in (".jpg", ".jpeg", ".png", ".gif"):
-        ext = ".jpg"
-    safe = "".join(c for c in row["picture_id"] if c.isalnum() or c in "-_")
-    target = OUT / (safe + ext)
-    if target.exists():
-        continue
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=60) as r:
-            target.write_bytes(r.read())
-        time.sleep(1)
-    except Exception as e:
-        failed.append((row["picture_id"], str(e)))
-for pid, err in failed:
-    print("failed", pid, err, file=sys.stderr)
-print("done;", len(list(OUT.iterdir())), "files in", OUT)
+AGENT = "train-facts-picture-fetch/1.0 (https://github.com/armbrain-io/train-facts)"
+EXT = {"image/jpeg": ".jpg", "image/png": ".png", "image/gif": ".gif", "image/webp": ".webp"}
+WIKI = "https://commons.wikimedia.org/wiki/File:"
+
+
+def fetch(url):
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": AGENT})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.headers.get_content_type(), r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 3:
+                raise
+            time.sleep(60 * (attempt + 1))
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    rows = csv.DictReader(open(HERE / "pictures-found.csv", encoding="utf-8", newline=""))
+    wanted = {}
+    for row in rows:
+        if row["use_status"] in ("OK", "OK, SHARE-ALIKE"):
+            page = row["page_link"]
+            if page not in wanted or row["picture_id"] < wanted[page]["picture_id"]:
+                wanted[page] = row
+    failed = []
+    for page, row in sorted(wanted.items(), key=lambda kv: kv[1]["picture_id"]):
+        name = "".join(c for c in row["picture_id"] if c.isalnum() or c in "-_")
+        if any(OUT.glob(name + ".*")):
+            continue
+        if page.startswith(WIKI):
+            url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + page[len(WIKI):] + "?width=1280"
+        else:
+            url = row["image_link"]
+        if not url.startswith("https://"):
+            failed.append((name, "no https link"))
+            continue
+        try:
+            kind, data = fetch(url)
+            if kind not in EXT:
+                raise ValueError("not a picture: " + kind)
+            (OUT / (name + EXT[kind])).write_bytes(data)
+            time.sleep(2)
+        except Exception as e:
+            failed.append((name, str(e)))
+    for name, err in failed:
+        print("failed", name, err, file=sys.stderr)
+    print(f"done: {len(list(OUT.iterdir()))} of {len(wanted)} files in {OUT}")
+
+
+if __name__ == "__main__":
+    main()

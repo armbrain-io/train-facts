@@ -10,6 +10,8 @@
 
 Licenses are as worded on the picture's page on the date in `checked_on`. CC BY and CC BY-SA pictures need the `credit_line` shown with them.
 
+`CREDITS.md` lists each usable picture with its license, rights holder, credit line and page.
+
 Image files are not in this folder yet. To fetch them (usable ones only):
 
     python3 railroad-news/pictures/download_ok_pictures.py

@@ -1,0 +1,748 @@
+# Picture credits
+
+Every picture here is usable in the game. Show the credit line with CC BY and CC BY-SA pictures. Pictures marked **SHARE-ALIKE** also require that changed versions be shared under the same license.
+
+- **De Witt Clinton (Howden, Boys' Book of Locomotives, 1907).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: From Howden, Boys' Book of Locomotives, 1907, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:De_Witt_Clinton_(Howden,_Boys%27_Book_of_Locomotives,_1907).jpg>
+  - Saved as: files/15-001-P1 (stories 15-001, 15-002)
+- **The First Railroad Train on the Mohawk and Hudson River, by Edward Lamson Henry, 1892-1893, oil on canvas, (official opening of Albany-Schenectady on Sep 24, 1831) - Albany Institute of History and Art - DSC08112.JPG**
+  - License: Public domain (painting); CC0 (photo)
+  - Rights holder: None (public domain)
+  - Credit line: Edward Lamson Henry, Albany Institute of History and Art; photo by Daderot, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_First_Railroad_Train_on_the_Mohawk_and_Hudson_River,_by_Edward_Lamson_Henry,_1892-1893,_oil_on_canvas,_(official_opening_of_Albany-Schenectady_on_Sep_24,_1831)_-_Albany_Institute_of_History_and_Art_-_DSC08112.JPG>
+  - Saved as: files/15-002-P1 (stories 15-002)
+- **1836 Boston and Lowell Railroad map.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: James Fowle Baldwin, Norman B. Leventhal Map Center, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1836_Boston_and_Lowell_Railroad_map.jpg>
+  - Saved as: files/15-003-P1 (stories 15-003, 15-004)
+- **Boston and Lowell Railroad terminal in Boston, 1852.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: S. E. Brown, The Lowell Directory, 1852, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Boston_and_Lowell_Railroad_terminal_in_Boston,_1852.jpg>
+  - Saved as: files/15-003-P2 (stories 15-003, 15-004, 15-005)
+- **Locomotive Race on the Lowell Railroad, 1851.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Gleason's Pictorial, Boston Athenaeum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_Race_on_the_Lowell_Railroad,_1851.jpg>
+  - Saved as: files/15-005-P2 (stories 15-005, 15-006)
+- **A map prepared for the report of the New York & Erie R.R. Co., 1844, exhibiting the line of the N.Y. & E. R. Road - & the present state of the work, together with the area of the country tributary to NYPL434732.tiff**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: New York Public Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_map_prepared_for_the_report_of_the_New_York_%26_Erie_R.R._Co.,_1844,_exhibiting_the_line_of_the_N.Y._%26_E._R._Road_-_%26_the_present_state_of_the_work,_together_with_the_area_of_the_country_tributary_to_NYPL434732.tiff>
+  - Saved as: files/15-007-P1 (stories 15-007, 15-008)
+- **Millard Fillmore.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Mathew Brady, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Millard_Fillmore.jpg>
+  - Saved as: files/15-008-P1 (stories 15-008)
+- **Norwalk rail disaster.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown artist, 1853, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Norwalk_rail_disaster.jpg>
+  - Saved as: files/15-009-P1 (stories 15-009)
+- **L. Wright - Train wreck on the Providence Worcester Railroad near Pawtucket, Rhode Island - Google Art Project.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: L. Wright, George Eastman Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:L._Wright_-_Train_wreck_on_the_Providence_Worcester_Railroad_near_Pawtucket,_Rhode_Island_-_Google_Art_Project.jpg>
+  - Saved as: files/15-010-P1 (stories 15-010)
+- **Scene of the late disaster on the Providence and Worcester R.R. - IN (NY) 1853.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Illustrated News (New York), 27 August 1853, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Scene_of_the_late_disaster_on_the_Providence_and_Worcester_R.R._-_IN_(NY)_1853.jpg>
+  - Saved as: files/15-010-P2 (stories 15-010)
+- **1882 Spuyten Duyvil train wreck contemporary illustration.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Frank Leslie's Illustrated Newspaper, 21 January 1882, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1882_Spuyten_Duyvil_train_wreck_contemporary_illustration.png>
+  - Saved as: files/16-001-P1 (stories 16-001)
+- **1882 Spuyten Duyvil train wreck coroner's jury investigation at site.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Frank Leslie's Illustrated Newspaper, 28 January 1882, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1882_Spuyten_Duyvil_train_wreck_coroner%27s_jury_investigation_at_site.png>
+  - Saved as: files/16-001-P2 (stories 16-001)
+- **Oliver Curtis Perry, bank robber, head-and-shoulders portrait LCCN2006680238.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Library of Congress, Prints and Photographs Division, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oliver_Curtis_Perry,_bank_robber,_head-and-shoulders_portrait_LCCN2006680238.jpg>
+  - Saved as: files/16-002-P1 (stories 16-002)
+- **PSM V12 D284 The best friend 1830.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Robert Henry Thurston, The Popular Science Monthly, January 1878, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PSM_V12_D284_The_best_friend_1830.jpg>
+  - Saved as: files/19-001-P1 (stories 19-001)
+- **Suffolk accident.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: S. A. Howland, Steamboat Disasters and Railroad Accidents in the United States, 1840, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Suffolk_accident.jpg>
+  - Saved as: files/19-002-P1 (stories 19-002)
+- **Fanny Kemble hand-coloured lithograph, 1830s.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: After Sir Thomas Lawrence, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fanny_Kemble_hand-coloured_lithograph,_1830s.png>
+  - Saved as: files/31-001-P1 (stories 31-001)
+- **S G Hughes - Travelling on the Liverpool - Manchester Railway, A Train of the First Class Carriages, with the Ma - B1993.30.129 - Yale Center for British Art.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0); held by Yale Center for British Art
+  - Credit line: S. G. Hughes, Yale Center for British Art, CC0
+  - Page: <https://commons.wikimedia.org/wiki/File:S_G_Hughes_-_Travelling_on_the_Liverpool_-_Manchester_Railway,_A_Train_of_the_First_Class_Carriages,_with_the_Ma_-_B1993.30.129_-_Yale_Center_for_British_Art.jpg>
+  - Saved as: files/31-001-P2 (stories 31-001, 31-003, 31-011)
+- **Opening of the Liverpool and Manchester Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: I. Shaw Junior, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Opening_of_the_Liverpool_and_Manchester_Railway.jpg>
+  - Saved as: files/31-002-P1 (stories 31-002)
+- **Taking in Water at Parkside, from Bury's Liverpool and Manchester Railway, 1831 - artfinder 267572.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Henry Pyall after Thomas Talbot Bury, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Taking_in_Water_at_Parkside,_from_Bury's_Liverpool_and_Manchester_Railway,_1831_-_artfinder_267572.jpg>
+  - Saved as: files/31-002-P2 (stories 31-002)
+- **BagworthInclineHouse 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: MaltaGC
+  - Credit line: MaltaGC / Bagworth incline-keeper's house / CC BY-SA 3.0
+  - Page: <https://commons.wikimedia.org/wiki/File:BagworthInclineHouse_01.jpg>
+  - Saved as: files/31-004-P1 (stories 31-004)
+- **View of the Railway across Chat Moss, from Bury's Liverpool and Manchester Railway, 1831 - artfinder 267570 full 1024x836.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Henry Pyall after Thomas Talbot Bury, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_the_Railway_across_Chat_Moss,_from_Bury's_Liverpool_and_Manchester_Railway,_1831_-_artfinder_267570_full_1024x836.jpg>
+  - Saved as: files/31-005-P1 (stories 31-005)
+- **Station Master's House and offices, Wetheral Station, Station Road, Wetheral - geograph.org.uk - 7541440.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Jo and Steve Turner
+  - Credit line: Jo and Steve Turner / Station Master's House and offices, Wetheral Station / CC BY-SA 2.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Master's_House_and_offices,_Wetheral_Station,_Station_Road,_Wetheral_-_geograph.org.uk_-_7541440.jpg>
+  - Saved as: files/31-006-P1 (stories 31-006)
+- **Euston Station showing wrought iron roof of 1837.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Artist not named, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Euston_Station_showing_wrought_iron_roof_of_1837.jpg>
+  - Saved as: files/31-007-P1 (stories 31-007)
+- **JMW Turner - Rain Steam and Speed - 1844.jpg**
+  - License: CC BY 2.0
+  - Rights holder: kitmasterbloke (photo of the painting)
+  - Credit line: J. M. W. Turner; photo by kitmasterbloke / CC BY 2.0
+  - Page: <https://commons.wikimedia.org/wiki/File:JMW_Turner_-_Rain_Steam_and_Speed_-_1844.jpg>
+  - Saved as: files/31-008-P1 (stories 31-008)
+- **Tring Cutting, 1839.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: John Cooke Bourne, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tring_Cutting,_1839.jpg>
+  - Saved as: files/31-009-P1 (stories 31-009)
+- **The former Sheffield ^ Rotherham Railway - geograph.org.uk - 4820162.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson / The former Sheffield & Rotherham Railway / CC BY-SA 2.0
+  - Page: <https://commons.wikimedia.org/wiki/File:The_former_Sheffield_%5E_Rotherham_Railway_-_geograph.org.uk_-_4820162.jpg>
+  - Saved as: files/31-010-P1 (stories 31-010)
+- **Former Howden Railway Station buildings - geograph.org.uk - 6529421.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ian S
+  - Credit line: Ian S / Former Howden Railway Station buildings / CC BY-SA 2.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Former_Howden_Railway_Station_buildings_-_geograph.org.uk_-_6529421.jpg>
+  - Saved as: files/32-001-P1 (stories 32-001)
+- **Bromsgrove Scaife Rutherford 1840.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: PicturePrince
+  - Credit line: PicturePrince / Bromsgrove Scaife Rutherford 1840 / CC BY-SA 4.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Bromsgrove_Scaife_Rutherford_1840.jpg>
+  - Saved as: files/32-003-P1 (stories 32-003)
+- **Sonning Cutting - geograph.org.uk - 763808.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Andrew Smith
+  - Credit line: Andrew Smith / Sonning Cutting / CC BY-SA 2.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Sonning_Cutting_-_geograph.org.uk_-_763808.jpg>
+  - Saved as: files/32-004-P1 (stories 32-004)
+- **Clayton Tunnel, West Sussex, England - May 2012.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: David Iliff
+  - Credit line: Photo by DAVID ILIFF. License: CC BY-SA 3.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Clayton_Tunnel,_West_Sussex,_England_-_May_2012.jpg>
+  - Saved as: files/33-001-P1 (stories 33-001)
+- **Freight train at site of Straffan station (geograph 2436124).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: TheTurfBurner
+  - Credit line: TheTurfBurner / Freight train at site of Straffan station / CC BY-SA 2.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Freight_train_at_site_of_Straffan_station_(geograph_2436124).jpg>
+  - Saved as: files/37-001-P1 (stories 37-001)
+- **Inauguration du chemin de fer de Paris à Orléans - estampe - btv1b6945235d.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain); held by Bibliothèque nationale de France
+  - Credit line: Chassaignon (printer), Bibliothèque nationale de France, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inauguration_du_chemin_de_fer_de_Paris_%C3%A0_Orl%C3%A9ans_-_estampe_-_btv1b6945235d.jpg>
+  - Saved as: files/40-001-P1 (stories 40-001, 40-002)
+- **Rouen, embarcadère du chemin de fer.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Henri Daniaud, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rouen,_embarcad%C3%A8re_du_chemin_de_fer.jpg>
+  - Saved as: files/40-002-P1 (stories 40-002)
+- **A. Provost - Versailles - Railroad Disaster.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. Provost, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A._Provost_-_Versailles_-_Railroad_Disaster.jpg>
+  - Saved as: files/40-003-P1 (stories 40-003)
+- **8 mai 1842 Accident sur le chemin de fer de Versailles Rive gauche.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain); held by Bibliothèque nationale de France
+  - Credit line: Artist unknown, Bibliothèque nationale de France, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:8_mai_1842_Accident_sur_le_chemin_de_fer_de_Versailles_Rive_gauche.jpg>
+  - Saved as: files/40-003-P2 (stories 40-003)
+- **Chapelle de Notre-Dame-des-Flammes à Bellevue (Meudon).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Artist unknown, Illustrirte Zeitung, 3 November 1849, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chapelle_de_Notre-Dame-des-Flammes_%C3%A0_Bellevue_(Meudon).jpg>
+  - Saved as: files/40-004-P1 (stories 40-004, 40-005)
+- **Inauguration du chemin de fer du nord, juin 1846, NJ10304(1).jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0); held by Musée Carnavalet
+  - Credit line: A. Lecomte, Musée Carnavalet, CC0
+  - Page: <https://commons.wikimedia.org/wiki/File:Inauguration_du_chemin_de_fer_du_nord,_juin_1846,_NJ10304(1).jpg>
+  - Saved as: files/40-006-P1 (stories 40-006)
+- **Catastrophe de Fampoux.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Félix Robaut, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Catastrophe_de_Fampoux.jpg>
+  - Saved as: files/40-007-P1 (stories 40-007, 40-008)
+- **Jules Petiet.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Artist unknown, via Gallica and Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jules_Petiet.png>
+  - Saved as: files/40-008-P1 (stories 40-008)
+- **Foggia - stazione ferroviaria - tettoia.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Photographer unknown, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Foggia_-_stazione_ferroviaria_-_tettoia.jpg>
+  - Saved as: files/46-001-P1 (stories 46-001)
+- **Fergola, Salvatore The Inauguration of the Naples - Portici Railway, 1840.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain); painting in Museo Nazionale di San Martino, Naples
+  - Credit line: Salvatore Fergola, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fergola,_Salvatore_The_Inauguration_of_the_Naples_-_Portici_Railway,_1840.JPG>
+  - Saved as: files/46-002-P1 (stories 46-002)
+- **La Mataró por Garbayo.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Manuel Garbayo Moreno, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_Matar%C3%B3_por_Garbayo.jpg>
+  - Saved as: files/48-001-P1 (stories 48-001)
+- **Aranjuez EstacionFFCC Placas.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Ángel Serrano Sánchez de León
+  - Credit line: Ángel Serrano Sánchez de León / Wikimedia Commons / CC BY-SA 3.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Aranjuez_EstacionFFCC_Placas.jpg>
+  - Saved as: files/48-002-P1 (stories 48-002)
+- **Marqués de Salamanca.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Artist not stated, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Marqu%C3%A9s_de_Salamanca.jpg>
+  - Saved as: files/48-002-P2 (stories 48-002)
+- **Estacion de ferrocarril.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: GsusLopez
+  - Credit line: GsusLopez / Wikimedia Commons / CC BY-SA 3.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_de_ferrocarril.jpg>
+  - Saved as: files/48-003-P1 (stories 48-003)
+- **Gobierno Canalejas 1912.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: José Demaría López, Mundo Gráfico, 20 March 1912, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gobierno_Canalejas_1912.jpg>
+  - Saved as: files/48-005-P1 (stories 48-005)
+- **Gezicht op spoorbrug over de Leede, Objectnr PV PV89526.1.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0); Historische Vereniging Oud Leiden
+  - Credit line: Jan Holvast, Erfgoed Leiden en Omstreken, CC0
+  - Page: <https://commons.wikimedia.org/wiki/File:Gezicht_op_spoorbrug_over_de_Leede,_Objectnr_PV_PV89526.1.jpg>
+  - Saved as: files/52-001-P1 (stories 52-001)
+- **Voormalig station in Schiedam.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: HSM, 1889, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Voormalig_station_in_Schiedam.jpg>
+  - Saved as: files/52-002-P1 (stories 52-002)
+- **HUA-161545-Gezicht op de Heerenweg te Warmond, met op de achtergrond de spoorwegovergang en overwegpost bij het station Warmond van de H.S.M.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain); held by Het Utrechts Archief
+  - Credit line: Het Utrechts Archief, catalog number 161545
+  - Page: <https://commons.wikimedia.org/wiki/File:HUA-161545-Gezicht_op_de_Heerenweg_te_Warmond,_met_op_de_achtergrond_de_spoorwegovergang_en_overwegpost_bij_het_station_Warmond_van_de_H.S.M.jpg>
+  - Saved as: files/52-003-P1 (stories 52-003)
+- **HUA-154688-Gezicht op de perronzijde en voetgangersbrug van het station Woerden van de Staatsspoorwegen te Woerden.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain); held by Het Utrechts Archief
+  - Credit line: Nederlandse Spoorwegen, Het Utrechts Archief, catalog number 154688
+  - Page: <https://commons.wikimedia.org/wiki/File:HUA-154688-Gezicht_op_de_perronzijde_en_voetgangersbrug_van_het_station_Woerden_van_de_Staatsspoorwegen_te_Woerden.jpg>
+  - Saved as: files/52-004-P1 (stories 52-004)
+- **HUA-165016-Gezicht op het S.S.-station Vlissingen te Vlissingen.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain); held by Het Utrechts Archief
+  - Credit line: Het Utrechts Archief, catalog number 165016
+  - Page: <https://commons.wikimedia.org/wiki/File:HUA-165016-Gezicht_op_het_S.S.-station_Vlissingen_te_Vlissingen.jpg>
+  - Saved as: files/52-005-P1 (stories 52-005)
+- **Spoorwegongeluk Capelle aan den IJssel op 15 november 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Photographer unknown, via Historische Vereniging Capelle and Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Spoorwegongeluk_Capelle_aan_den_IJssel_op_15_november_1899.jpg>
+  - Saved as: files/52-006-P1 (stories 52-006)
+- **Locomotief 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Photographer unknown, via Historische Vereniging Capelle and Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotief_1899.jpg>
+  - Saved as: files/52-006-P2 (stories 52-006)
+- **Twello train station (1900).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Photographer unknown, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Twello_train_station_(1900).jpg>
+  - Saved as: files/52-007-P1 (stories 52-007)
+- **Liang Shitai Portrait of Li Hongzhang.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Liang Shitai, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Liang_Shitai_Portrait_of_Li_Hongzhang.jpg>
+  - Saved as: files/54-001-P1 (stories 54-001)
+- **The 'Woosung Road' in June 1876 shortly before the opening of the line in Shanghai. On the left is construction engine 'PIONEER' and centre is 'CELESTIAL EMPIRE' hauling the passenger carriages. Photograph by L. F. Fisler.webp**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: L. F. Fisler, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_'Woosung_Road'_in_June_1876_shortly_before_the_opening_of_the_line_in_Shanghai._On_the_left_is_construction_engine_'PIONEER'_and_centre_is_'CELESTIAL_EMPIRE'_hauling_the_passenger_carriages._Photograph_by_L._F._Fisler.webp>
+  - Saved as: files/54-002-P1 (stories 54-002, 54-003, 54-004, 54-007, 54-008, 54-009, 54-010)
+- **0-6-0 Celestial Empire Locomotive of Woosung Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Photographer unknown, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:0-6-0_Celestial_Empire_Locomotive_of_Woosung_Railway.jpg>
+  - Saved as: files/54-004-P1 (stories 54-004)
+- **Starting the first railway train in China at Shanghai - opening of the Woosung Line to Kungwang (1876).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain); held by Hong Kong Baptist University Library
+  - Credit line: The Graphic, 23 December 1876, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Starting_the_first_railway_train_in_China_at_Shanghai_-_opening_of_the_Woosung_Line_to_Kungwang_(1876).jpg>
+  - Saved as: files/54-005-P1 (stories 54-005)
+- **Illus.London-News-75dpi-reduced.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Illustrated London News, 2 September 1876, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Illus.London-News-75dpi-reduced.jpg>
+  - Saved as: files/54-005-P2 (stories 54-005, 54-006)
+- **Sing Bo-ting2.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: Photographer not stated, via Wikimedia Commons, CC0
+  - Page: <https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg>
+  - Saved as: files/54-008-P1 (stories 54-008, 54-010)
+- **Qing Court Return, The Emperess Dowerger 1902 George E. Morrison (RESTORED).jpg**
+  - License: CC BY 2.0
+  - Rights holder: ralph repo (retouched version); original photo is public domain
+  - Credit line: George E. Morrison; restored by ralph repo / CC BY 2.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Qing_Court_Return,_The_Emperess_Dowerger_1902_George_E._Morrison_(RESTORED).jpg>
+  - Saved as: files/54-011-P1 (stories 54-011)
+- **May 7, 1923 NYT map of the Lincheng Incident.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Associated Press, The New York Times, 7 May 1923, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:May_7,_1923_NYT_map_of_the_Lincheng_Incident.png>
+  - Saved as: files/54-012-P1 (stories 54-012)
+- **Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Utagawa Hiroshige III, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png>
+  - Saved as: files/56-001-P2 (stories 56-001, 56-002, 56-004, 56-005)
+- **First Yokohama Station 1872.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Photographer unknown, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_Yokohama_Station_1872.jpg>
+  - Saved as: files/56-002-P1 (stories 56-002)
+- **Shimbashi Station 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: From James Stafford Ransome, Japan in Transition, 1899; British Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Shimbashi_Station_1899.jpg>
+  - Saved as: files/56-003-P1 (stories 56-003)
+- **No.199 steam locomotive of Nippon Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Japanese National Railways, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:No.199_steam_locomotive_of_Nippon_Railway.jpg>
+  - Saved as: files/56-006-P1 (stories 56-006)
+- **E Morell Engineer-in-Chief.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ministry of Railways, Japan Railway History, 1921, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:E_Morell_Engineer-in-Chief.jpg>
+  - Saved as: files/56-007-P1 (stories 56-007)
+- **Edmund Morel grave Yokohama 20061104.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: DAJF
+  - Credit line: © DAJF / Wikimedia Commons / CC BY-SA 3.0
+  - Page: <https://commons.wikimedia.org/wiki/File:Edmund_Morel_grave_Yokohama_20061104.JPG>
+  - Saved as: files/56-007-P2 (stories 56-007)
+- **Early GIPR Railway Timetable, Bombay Times 8-4-1853.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: Historical Trains, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Early_GIPR_Railway_Timetable,_Bombay_Times_8-4-1853.jpg>
+  - Saved as: files/58-001-P1 (stories 58-001)
+- **An Indian Railway Station - ILN 1854.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Illustrated London News, 2 September 1854, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:An_Indian_Railway_Station_-_ILN_1854.jpg>
+  - Saved as: files/58-001-P2 (stories 58-001, 58-005)
+- **Tanna Railway Viaduct.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William Johnson, Southern Methodist University Libraries, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tanna_Railway_Viaduct.jpg>
+  - Saved as: files/58-001-P3 (stories 58-001, 58-006)
+- **1869 Bhor Ghat train crash.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Illustrated London News, 6 March 1869, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1869_Bhor_Ghat_train_crash.jpg>
+  - Saved as: files/58-002-P1 (stories 58-002)
+- **The reversing station, Bhore Ghaut, 1869.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Illustrated London News, 6 March 1869, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_reversing_station,_Bhore_Ghaut,_1869.jpg>
+  - Saved as: files/58-002-P2 (stories 58-002)
+- **Sion Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Trinidade
+  - Credit line: Trinidade, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sion_Railway_Station.jpg>
+  - Saved as: files/58-003-P1 (stories 58-003)
+- **Ganges canal roorkee1860.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William Simpson, British Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ganges_canal_roorkee1860.jpg>
+  - Saved as: files/58-004-P1 (stories 58-004)
+- **Old Byculla Station, 1853.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Illustrated London News, 4 June 1853, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Byculla_Station,_1853.jpg>
+  - Saved as: files/58-005-P1 (stories 58-005)
+- **Plaque at Howrah station for first train in Eastern India on 15th August 1854 IMG 20190815 073929.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Goutam1962
+  - Credit line: Goutam1962, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Plaque_at_Howrah_station_for_first_train_in_Eastern_India_on_15th_August_1854_IMG_20190815_073929.jpg>
+  - Saved as: files/58-007-P2 (stories 58-007)
+- **Raniganj Railway Station 14.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Tarunsamanta
+  - Credit line: Tarunsamanta, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Raniganj_Railway_Station_14.jpg>
+  - Saved as: files/58-008-P1 (stories 58-008)
+- **KITLV 92069 - Unknown - Royapuram station at the coast at Madras, India - Around 1870.tif**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Royal Netherlands Institute of Southeast Asian and Caribbean Studies and Leiden University Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KITLV_92069_-_Unknown_-_Royapuram_station_at_the_coast_at_Madras,_India_-_Around_1870.tif>
+  - Saved as: files/58-009-P1 (stories 58-009)
+- **Kotri Railway Station.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Sarmad Baloch
+  - Credit line: Sarmad Baloch, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kotri_Railway_Station.JPG>
+  - Saved as: files/58-010-P1 (stories 58-010)
+- **Lahore railway station1880s.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: George Craddock, British Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lahore_railway_station1880s.JPG>
+  - Saved as: files/58-011-P1 (stories 58-011, 58-017)
+- **Jagati railway station.jpg**
+  - License: CC BY 4.0
+  - Rights holder: মোঃ সাকিবুল হাসান
+  - Credit line: মোঃ সাকিবুল হাসান, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jagati_railway_station.jpg>
+  - Saved as: files/58-012-P1 (stories 58-012)
+- **Bullocks hauled train on 2 feet 6 inches wide 3 lbs rail to connect Dabhoi with Miagam.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Baroda Railway Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bullocks_hauled_train_on_2_feet_6_inches_wide_3_lbs_rail_to_connect_Dabhoi_with_Miagam.png>
+  - Saved as: files/58-013-P1 (stories 58-013)
+- **The Bhore Ghaut incline (a very taxing track engineering feat), from the Illustrated London News, 1867.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Illustrated London News, 21 September 1867, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Bhore_Ghaut_incline_(a_very_taxing_track_engineering_feat),_from_the_Illustrated_London_News,_1867.jpg>
+  - Saved as: files/58-014-P1 (stories 58-014)
+- **Reversing station or switchback on the Bhor Ghat incline of the Great Indian Peninsula Railway, near Bombay LCCN2004707347.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William Henry Jackson, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Reversing_station_or_switchback_on_the_Bhor_Ghat_incline_of_the_Great_Indian_Peninsula_Railway,_near_Bombay_LCCN2004707347.jpg>
+  - Saved as: files/58-014-P2 (stories 58-014)
+- **Delhi Shahdara Junction railway station - Station board.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Superfast1111
+  - Credit line: Superfast1111, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Delhi_Shahdara_Junction_railway_station_-_Station_board.jpg>
+  - Saved as: files/58-015-P1 (stories 58-015)
+- **Old Yamuna Bridge Delhi 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Goutam1962
+  - Credit line: Goutam1962, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Yamuna_Bridge_Delhi_01.jpg>
+  - Saved as: files/58-016-P1 (stories 58-016)
+- **Multan railway station - 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Hassankhan12345
+  - Credit line: Hassankhan12345, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Multan_railway_station_-_1.jpg>
+  - Saved as: files/58-017-P1 (stories 58-017)
+- **Melbourne and Hobson's Bay Railway -- train at City Terminus (Samuel Thomas Gill) ca 1854.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Samuel Thomas Gill, National Library of Australia, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Melbourne_and_Hobson%27s_Bay_Railway_--_train_at_City_Terminus_(Samuel_Thomas_Gill)_ca_1854.jpg>
+  - Saved as: files/61-001-P1 (stories 61-001)
+- **Robertson, Martin and Smith's locomotive for inauguration of Melbourne and Hobson's Bay railway, 1854.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Victorian Railways, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Robertson,_Martin_and_Smith%27s_locomotive_for_inauguration_of_Melbourne_and_Hobson%27s_Bay_railway,_1854.jpg>
+  - Saved as: files/61-001-P2 (stories 61-001)
+- **John Albert Goldthorpe with Tasmanian Government Railways (TGR) loco B5 with passenger train at Longford (northern Tasmania), c. 1915.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Special Collections, University of Newcastle, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:John_Albert_Goldthorpe_with_Tasmanian_Government_Railways_(TGR)_loco_B5_with_passenger_train_at_Longford_(northern_Tasmania),_c._1915.jpg>
+  - Saved as: files/61-002-P1 (stories 61-002, 61-007)
+- **Duke of Edinburgh, Alfred Ernest Albert, ca. 1868, Montagu Scott.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 AU (scan; original photograph public domain)
+  - Rights holder: State Library of New South Wales
+  - Credit line: Montagu Scott, State Library of New South Wales, CC BY-SA 3.0 AU
+  - Page: <https://commons.wikimedia.org/wiki/File:Duke_of_Edinburgh,_Alfred_Ernest_Albert,_ca._1868,_Montagu_Scott.jpg>
+  - Saved as: files/61-003-P1 (stories 61-003)
+- **Inveresk Railway Workshops 20190425-008.jpg**
+  - License: CC0
+  - Rights holder: None (CC0)
+  - Credit line: Gary Houston, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inveresk_Railway_Workshops_20190425-008.jpg>
+  - Saved as: files/61-004-P1 (stories 61-004)
+- **Map of Main Line Railway, Tasmania.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Tasmanian Main Line Railway Company, National Library of Australia, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_of_Main_Line_Railway,_Tasmania.jpg>
+  - Saved as: files/61-005-P1 (stories 61-005, 61-006, 61-008, 61-012, 61-014)
+- **Rail-bridge-Deloraine-20070422-033.jpg**
+  - License: CC0
+  - Rights holder: None (CC0)
+  - Credit line: Gary Houston, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rail-bridge-Deloraine-20070422-033.jpg>
+  - Saved as: files/61-005-P2 (stories 61-005)
+- **Accident on T.M.L. Railway at Coal Mine Bend between Colebrook and Rhyndaston on 24 April 1877.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: E. R. Pretyman collection, Archives Office of Tasmania, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Accident_on_T.M.L._Railway_at_Coal_Mine_Bend_between_Colebrook_and_Rhyndaston_on_24_April_1877.jpg>
+  - Saved as: files/61-008-P2 (stories 61-008, 61-020)
+- **Ships at Melbourne and Hobson's Bay Railway Company pier ca 1875.tif**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Charles Nettleton, State Library of Victoria, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ships_at_Melbourne_and_Hobson%27s_Bay_Railway_Company_pier_ca_1875.tif>
+  - Saved as: files/61-009-P1 (stories 61-009)
+- **East-richmond-station-melbourne.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Marcus Wong (Wongm)
+  - Credit line: Marcus Wong (Wongm), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:East-richmond-station-melbourne.jpg>
+  - Saved as: files/61-010-P1 (stories 61-010)
+- **Little River railway station 2026 1.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Totallynotarandomalt69
+  - Credit line: Totallynotarandomalt69, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Little_River_railway_station_2026_1.jpg>
+  - Saved as: files/61-011-P1 (stories 61-011)
+- **105415 Bridgewater Derwent River Bridge 1-35pm Down New Norfolk Passenger DP 30.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Weston Langford
+  - Credit line: Weston Langford, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:105415_Bridgewater_Derwent_River_Bridge_1-35pm_Down_New_Norfolk_Passenger_DP_30.jpg>
+  - Saved as: files/61-013-P1 (stories 61-013)
+- **West Coast Wilderness Railway Mount Lyell No. 3.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: EurovisionNim
+  - Credit line: EurovisionNim, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:West_Coast_Wilderness_Railway_Mount_Lyell_No._3.JPG>
+  - Saved as: files/61-015-P1 (stories 61-015, 61-028)
+- **EL054 063 (13272482795).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ted Lidster collection, via Trainiac and Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:EL054_063_(13272482795).jpg>
+  - Saved as: files/61-016-P1 (stories 61-016)
+- **Ulverstone (27464776174).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Possibly M. F. Nichols, via Trainiac and Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ulverstone_(27464776174).jpg>
+  - Saved as: files/61-017-P1 (stories 61-017)
+- **RAILWAY STATION SOUTH YARRA 1900.jpg**
+  - License: CC0
+  - Rights holder: None (CC0); held by Public Record Office Victoria
+  - Credit line: Public Record Office Victoria, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:RAILWAY_STATION_SOUTH_YARRA_1900.jpg>
+  - Saved as: files/61-018-P1 (stories 61-018)
+- **Railway Accident, Sunshine, Victoria, Apr 1908.jpg**
+  - License: CC0
+  - Rights holder: None (CC0); held by Museums Victoria
+  - Credit line: Museums Victoria Collections, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Accident,_Sunshine,_Victoria,_Apr_1908.jpg>
+  - Saved as: files/61-019-P1 (stories 61-019)
+- **K1 works photograph.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Beyer Peacock works photograph, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:K1_works_photograph.jpg>
+  - Saved as: files/61-022-P1 (stories 61-022)
+- **Tasmanian Railways K1 Porthmadog 1961.jpg**
+  - License: CC BY 2.0
+  - Rights holder: jeffowenphotos
+  - Credit line: jeffowenphotos, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tasmanian_Railways_K1_Porthmadog_1961.jpg>
+  - Saved as: files/61-022-P2 (stories 61-022)
+- **Richmond-station-platforms.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Marcus Wong (Wongm)
+  - Credit line: Marcus Wong (Wongm), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Richmond-station-platforms.jpg>
+  - Saved as: files/61-023-P1 (stories 61-023)
+- **EL052 004 (12177087703).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ted Lidster collection, via Trainiac and Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:EL052_004_(12177087703).jpg>
+  - Saved as: files/61-025-P1 (stories 61-025)
+- **Tasmanian Government Railways X class locomotive X4 at the Don River Railway - September 2016.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Steven Penton
+  - Credit line: Steven Penton, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tasmanian_Government_Railways_X_class_locomotive_X4_at_the_Don_River_Railway_-_September_2016.jpg>
+  - Saved as: files/61-026-P1 (stories 61-026)
+- **Tasmanian Government Railways M class locomotive M4 at the Don River Railway - September 2016.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Steven Penton
+  - Credit line: Steven Penton, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tasmanian_Government_Railways_M_class_locomotive_M4_at_the_Don_River_Railway_-_September_2016.jpg>
+  - Saved as: files/61-027-P1 (stories 61-027)
+- **Regatta Point railway station Tasmania.jpg**
+  - License: CC BY 2.5 AU
+  - Rights holder: JarrahTree
+  - Credit line: Photographs by JarrahTree...commons.wikimedia.org, CC BY 2.5 AU
+  - Page: <https://commons.wikimedia.org/wiki/File:Regatta_Point_railway_station_Tasmania.jpg>
+  - Saved as: files/61-028-P1 (stories 61-028)
+- **On board the Southern Aurora in 1962.jpg**
+  - License: CC BY 2.0
+  - Rights holder: State Archives and Records Authority of New South Wales
+  - Credit line: State Archives and Records Authority of New South Wales, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:On_board_the_Southern_Aurora_in_1962.jpg>
+  - Saved as: files/61-029-P1 (stories 61-029)
+- **Don River Railway Devonport Tasmania.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Steven Penton
+  - Credit line: Steven Penton, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Don_River_Railway_Devonport_Tasmania.jpg>
+  - Saved as: files/61-031-P1 (stories 61-031)
+- **Hobart Railway Station Tas Dec 1972.jpg**
+  - License: CC BY 4.0
+  - Rights holder: David H. Jones
+  - Credit line: David H. Jones, Libraries Tasmania, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hobart_Railway_Station_Tas_Dec_1972.jpg>
+  - Saved as: files/61-032-P1 (stories 61-032)
+- **Tasrail-2002-20151117-001.jpg**
+  - License: CC0
+  - Rights holder: None (CC0)
+  - Credit line: Gary Houston, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tasrail-2002-20151117-001.jpg>
+  - Saved as: files/61-033-P1 (stories 61-033)
+- **Bri-interchange4(pic-lab).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Wiki ian
+  - Credit line: Wiki ian, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bri-interchange4(pic-lab).jpg>
+  - Saved as: files/61-034-P1 (stories 61-034)
+- **Locomotive No. 1 at the Australia Powerhouse Museum - December 2011.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Merryjack
+  - Credit line: Merryjack, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_No._1_at_the_Australia_Powerhouse_Museum_-_December_2011.jpg>
+  - Saved as: files/62-001-P1 (stories 62-001)
+- **Railway Station - St James, Sydney 1954-1.jpg**
+  - License: CC BY 2.0
+  - Rights holder: State Archives and Records Authority of New South Wales
+  - Credit line: State Archives and Records Authority of New South Wales, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station_-_St_James,_Sydney_1954-1.jpg>
+  - Saved as: files/62-002-P1 (stories 62-002)
+- **Free Labourers, Sydney Strike, SLNSW, 1917.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Government Printing Office, State Library of New South Wales, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Free_Labourers,_Sydney_Strike,_SLNSW,_1917.jpg>
+  - Saved as: files/62-003-P1 (stories 62-003)
+- **Homebush Railway Station 2.JPG**
+  - License: CC BY 2.5
+  - Rights holder: J Bar
+  - Credit line: J Bar, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Homebush_Railway_Station_2.JPG>
+  - Saved as: files/62-004-P1 (stories 62-004)
+- **Railway Station - Harden (2554841697).jpg**
+  - License: CC BY 2.0
+  - Rights holder: State Archives and Records Authority of New South Wales
+  - Credit line: State Archives and Records Authority of New South Wales, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station_-_Harden_(2554841697).jpg>
+  - Saved as: files/62-005-P1 (stories 62-005)
+- **Railway refreshment room - Harden (3064652134).jpg**
+  - License: CC BY 2.0
+  - Rights holder: State Archives and Records Authority of New South Wales
+  - Credit line: State Archives and Records Authority of New South Wales, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_refreshment_room_-_Harden_(3064652134).jpg>
+  - Saved as: files/62-006-P1 (stories 62-006)
+- **Redfern Station, NSW, 1900.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Tyrrell Photographic Collection, Powerhouse Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Redfern_Station,_NSW,_1900.jpg>
+  - Saved as: files/62-008-P1 (stories 62-008)
