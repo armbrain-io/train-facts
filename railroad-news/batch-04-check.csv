@@ -48,3 +48,34 @@ id,field,old value,new value,reason
 04-022,record,,partial,"offline check only, source not reopened: fact rows without a quote: event_date, people_named, first_reported. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
 04-023,record,,partial,"offline check only, source not reopened: fact rows without a quote: event_date, first_reported. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
 04-024,record,,partial,"offline check only, source not reopened: fact rows without a quote: event_date, people_named, first_reported. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
+04-013,facts.tracks_met.exact_quote,,"on March 14, 1888",Fact row had no quote; copied from the reopened page.
+04-013,facts.railroad.exact_quote,,The Fort Worth and Denver City Railway Company (FW&DC) was chartered by the Texas Legislature.,Fact row had no quote; copied from the reopened page.
+04-016,people_named,Uriah Lott; Augustus Belknap; Mifflin Kenedy; Richard King,Uriah Lott; Augustus Belknap; Mifflin Kenedy,"The page ties Richard King to Lott's three Texas lines in general, not to this road by name."
+04-016,facts.people_named.exact_quote,,"With no progress upon completion of Polk's survey, Belknap was replaced by Lott as president of the board.",Fact row had no quote; copied from the reopened page.
+04-015,facts.event_date.exact_quote,"ultimately, reached Kerrville, Texas in August of 1887.","reached Kerrville, Texas in August of 1887.",Trimmed to the words seen on the reopened page.
+04-019,event_date,1886-08,1886-08-20,The reopened page gives the day of landfall.
+04-019,date_precision,month,day,The reopened page gives the day of landfall.
+04-019,facts.event_date.exact_quote,,"At 13:00 UTC it hit the southern end of Matagorda Island, Texas",Fact row had no quote; copied from the reopened page.
+04-019,facts.killed.exact_quote,,At Indianola 46 deaths were confirmed.,Fact row had no quote; copied from the reopened page.
+04-019,summary,"A hurricane drove Matagorda Bay over Indianola and wiped out two and a half miles of railroad track, cutting off help. The same storm wrecked a freight depot at New Braunfels and overturned a freight train at Victoria.","A hurricane drove Matagorda Bay over Indianola and washed out two and a half miles of railroad track bed, making rescue harder. The same storm wrecked a freight depot at New Braunfels and overturned a freight train at Victoria.","The page says the loss complicated rescue, not that help was cut off."
+04-019,notes.what_was_known_that_day,"The port was flooded, its track gone, and rescuers could not get through by rail.","The port was flooded, its track bed washed out, and rescue was slowed.",The page does not say rescuers could not get through by rail.
+04-020,facts.people_named.exact_quote,,designed by SP chief engineer,Fact row had no quote; copied from the reopened page.
+04-021,facts.event_date.exact_quote,,"erupted on the night of May 30, 1890",Fact row had no quote; copied from the reopened page.
+04-021,facts.money.exact_quote,,"built at a cost of $35,000 in just 31 days",Fact row had no quote; copied from the reopened page.
+04-021,facts.killed.exact_quote,,died of injuries he sustained while saving women and children from the massive fire,Fact row had no quote; copied from the reopened page.
+04-021,facts.how_it_ended.exact_quote,,A monument was erected in honor of Hayne in 1893.,Fact row had no quote; copied from the reopened page.
+04-021,facts.attendance.exact_quote,,"over 5,000 visitors in the building attending one of the nightly balls",Fact row had no quote; copied from the reopened page.
+04-021,facts.time_to_burn.exact_quote,,was leveled in less than 15 minutes,Fact row had no quote; copied from the reopened page.
+04-022,facts.assessment.exact_quote,,making the subscriptions a 10 per cent assessment S per cent at a time,Fact row had no quote; copied from the reopened page. Machine-read text.
+04-013,record,partial,ok,"Page reopened; April 1, 1888, March 14 meeting at Union Park and 528 miles match."
+04-014,record,partial,ok,Page reopened; both dates and Kerrville match.
+04-015,record,partial,ok,Page reopened; August 1887 matches.
+04-016,record,partial,fixed,"Page reopened; construction 1885, first train 1886 and Lott match. One name removed."
+04-017,record,partial,ok,"Page reopened; 1890, 1892 and Southern Pacific stock match."
+04-018,record,partial,ok,Page reopened; 1899 and the buyer match.
+04-019,record,partial,fixed,"Page reopened; deaths, track bed, New Braunfels, Victoria and second storm match. Day added, summary corrected."
+04-020,record,partial,ok,"Page reopened; builder, 1892 and designer match."
+04-021,record,partial,fixed,"Page reopened; date, cost, attendance, time, Hayne and 1893 match. Quotes added."
+04-022,record,partial,ok,"Page reopened (stored copy); names, counties taking stock, assessment and quote match. Machine-read text, scan not viewed."
+04-023,record,partial,ok,"Page reopened (stored copy); headline, names, resolution and quote match. Machine-read text, scan not viewed."
+04-024,record,partial,ok,"Page reopened (stored copy); route, directors and dateline fit the badly garbled text. Scan not viewed; confidence stays low."

@@ -29,3 +29,26 @@ id,field,old value,new value,reason
 25-029,record,,ok,"Newspaper page reopened (machine-read text, scan not viewed): facts returned match."
 25-040,record,,partial,"Report page N186_0021_017 reopened: 16 Sept 1940, one killed behind the engine, copyright credit match. Page node/354881 not reopened (fetch budget ran out)."
 25-038,record,,ok,"Nebraska history page reopened: 6:05 a.m., 84 miles an hour from Cheyenne, 56 hours 55 minutes and the three railroad presidents match."
+25-030,main.summary,A fast Missouri Pacific passenger train ran past a signal and smashed into a local that was taking on water at Sulphur Springs. The first count was 38 dead and about 137 hurt; two coaches fell from a trestle into the creek bed.,A fast Missouri Pacific passenger train ran past a signal and smashed into a local that was taking on water at Sulphur Springs. The first count was 38 dead and about 137 hurt; two coaches were thrown down a 50-foot embankment.,Page: 'hurled two of the local coaches down a 50-foot embankment'; the trestle and creek bed did not come back on reopening.
+25-033,notes.what_was_known_that_day,No. 24 between Cincinnati and St. Louis is spared.,"No. 24 between Cincinnati and St. Louis, taken off some time ago, is to be put back on 5 September.","Page says No. 24 was restored, not spared."
+25-035,notes.what_was_known_that_day,All eight should live.,"Eight are hurt, the four crewmen named most seriously.",No prognosis on the page.
+25-036,notes.what_was_known_that_day,"The train is in, almost an hour early.","The train is in, 13 hours and 5 minutes out of Denver.",'Almost an hour early' did not come back from the page.
+25-037,main.summary,"The Union Pacific's new streamliner went on show at the Chicago World's Fair, where published counts gave 565,922 visitors by summer. The train had toured 65 cities.","The Union Pacific's new streamliner went on show at the Chicago World's Fair, where published counts gave 565,922 visitors by 12 July. On its whole national tour the train visited 65 cities.","Page ties the 65 cities to the full tour, not to the time before Chicago; display ended 12 July 1934."
+25-043,main.summary,"The Empire Builder ran as two trains that evening, and the first stopped at the village of Michigan with an overheated bearing. The second ran into its rear sleeping car, and about 35 people died, most of them in the armed services.","The Empire Builder ran as two trains that evening, and the first stopped at the village of Michigan with an overheated bearing. The second ran into its rear sleeping car, and about 35 people died, roughly two-thirds of them military.",Page: 'Roughly two-thirds were military.'
+25-043,main.how_it_ended,The last survivor freed from the wreck died in the ambulance.,"The only person found alive in the wrecked car, Mrs. George Bannan, died in the ambulance.",Page: 'the only person found alive'; she died 15 minutes later. It does not call her the last survivor.
+25-030,record,,fixed,"Source reopened; changes above, rest matches. Quotes confirmed only where the reader tool repeated them."
+25-033,record,,fixed,"Source reopened; changes above, rest matches. Quotes confirmed only where the reader tool repeated them."
+25-035,record,,fixed,"Source reopened; changes above, rest matches. Quotes confirmed only where the reader tool repeated them."
+25-036,record,,fixed,"Source reopened; changes above, rest matches. Quotes confirmed only where the reader tool repeated them."
+25-037,record,,fixed,"Source reopened; changes above, rest matches. Quotes confirmed only where the reader tool repeated them."
+25-043,record,,fixed,"Source reopened; changes above, rest matches. Quotes confirmed only where the reader tool repeated them."
+25-008,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-009,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-026,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-027,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-031,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-032,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-039,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-041,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-042,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+25-040,record,,ok,"Item page node/354881 and list page 965?page=5 reopened: 11:10 a.m., one man killed behind the engine, two cranes, thousands watching, 14-year-old boy admitted it all match."

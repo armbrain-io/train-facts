@@ -3,3 +3,4 @@ id,field,old value,new value,reason
 177-002,record,,partial,"offline check only, source not reopened: same event as record 53-004 in another batch, not an exact copy so kept."
 177-003,record,,partial,"offline check only, source not reopened: first_reported and the report print_date are blank; no report from the time found."
 177-004,record,,partial,"offline check only, source not reopened: fields, quotes, dates and summary agree with each other."
+177-002,record,"A metro train ran through the buffers at the end of the line just after midnight and came to rest about ten metres up on a giant sculpture of a whale's tail. No passengers were thought to be aboard, and the driver climbed out unaided.",removed,"Same event as 53-004, merged into it (offline). Kept 53-004: two reports from the day (DutchNews.nl, NPR) against one (NOS). Its facts and reports moved there; not moved because identical to the kept record: country, railroad."

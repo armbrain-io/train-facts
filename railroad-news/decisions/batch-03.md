@@ -27,3 +27,6 @@
 
 ## Checker pass, 2026-12-22T09:26:39Z
 - Fetch budget (shared by all agents) ran out. 13 of 25 records are rechecked against reopened sources. Still to reopen: 03-002, 03-003, 03-004, 03-005, 03-019, 03-020, 03-021, 03-022, 03-023, 03-024, 03-025, 03-026.
+
+## Checker pass, 2026-12-22T10:22:50Z
+- All records rechecked against reopened sources. Period text is a modern transcription; scans not viewed. Mesquite headline block: a web reading tool could not tie the convict guards to the 1878 body text, only to its subhead.

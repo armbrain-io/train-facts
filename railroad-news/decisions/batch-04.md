@@ -25,3 +25,6 @@
 
 ## Checker pass, 2026-12-22T09:26:39Z
 - Fetch budget (shared by all agents) ran out. 12 of 24 records are rechecked against reopened sources. Still to reopen: 04-013, 04-014, 04-015, 04-016, 04-017, 04-018, 04-019, 04-020, 04-021, 04-022, 04-023, 04-024.
+
+## Checker pass, 2026-12-22T10:22:50Z
+- All records rechecked against reopened sources. Records 04-013 to 04-021 rest on Wikipedia alone.

@@ -1,2 +1,3 @@
 id,field,old value,new value,reason
 111-001,record,,partial,"offline check only, source not reopened: main killed is the rescuers' 298; the 385 'modern recount' row has no quote; fact rows with no quote: country, killed; no report from the time found"
+111-001,record,"Three packed cars of a charity excursion from Alajuela and Heredia to Cartago left the rails at the Virilla bridge. Counts of the dead differ: rescuers gave 298, papers of the day more than 300, and a modern recount 385.",removed,"Same event as 87-005, merged into it (offline). Kept 87-005: a newspaper report from the time (The Argus, 1926-03-17) and several sources. Its facts and reports moved there; not moved because identical to the kept record: country."

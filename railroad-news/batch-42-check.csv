@@ -1,0 +1,102 @@
+id,field,old value,new value,reason
+42-005,facts.event_date.source_link,https://en.wikipedia.org/wiki/2015_Thalys_train_attack,https://www.thegardenisland.com/2019/01/31/news/3-men-granted-french-citizenship-for-thwarting-train-attack/,2018 decree not on the cited page when reopened; dated naturalisation report used
+42-005,facts.event_date.source_type,wikipedia,newspaper,source changed
+42-005,facts.event_date.exact_quote,"who played a key role in thwarting the attack, were granted French citizenship by a decree","Spencer Stone, Alek Skarlatos and Anthony Sadler were naturalized Thursday at a ceremony in Sacramento.",quote as returned from the reopened page
+42-005,main.event_date,2018,2019-01-31,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,facts.event_date.value,2018,2019-01-31,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,main.date_precision,year,day,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,facts.event_date.year,2018,2019,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,main.place,Paris,"Sacramento, California (French ceremony)",page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,facts.place.value,Paris,"Sacramento, California (French ceremony)",page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,main.people_named,Spencer Stone; Anthony Sadler; Alek Skarlatos; Edouard Philippe,Spencer Stone; Anthony Sadler; Alek Skarlatos; Emmanuel Lebrun-Damiens,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,facts.people_named.value,Spencer Stone; Anthony Sadler; Alek Skarlatos; Edouard Philippe,Spencer Stone; Anthony Sadler; Alek Skarlatos; Emmanuel Lebrun-Damiens,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,facts.place.source_link,https://en.wikipedia.org/wiki/2015_Thalys_train_attack,https://www.thegardenisland.com/2019/01/31/news/3-men-granted-french-citizenship-for-thwarting-train-attack/,page that supports the new value
+42-005,facts.place.source_type,wikipedia,newspaper,source changed
+42-005,facts.place.year,2018,2019,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,facts.people_named.source_link,https://en.wikipedia.org/wiki/2015_Thalys_train_attack,https://www.thegardenisland.com/2019/01/31/news/3-men-granted-french-citizenship-for-thwarting-train-attack/,page that supports the new value
+42-005,facts.people_named.source_type,wikipedia,newspaper,source changed
+42-005,facts.people_named.year,2018,2019,page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,main.first_reported,,"The Garden Island, 31 January 2019",dated report opened
+42-005,facts.first_reported,,"The Garden Island, 31 January 2019",added from reopened page
+42-005,main.summary,"Three Americans who helped stop the 2015 attack on the Thalys train were made French citizens. The decree was issued by the prime minister, Edouard Philippe.","Three Americans who helped stop the 2015 attack on the Thalys train were made French citizens. The ceremony was held in Sacramento, California, with the French consul general from San Francisco there to honour them.",page gives only the naturalisation ceremony of 31 January 2019; no 2018 decree and no Edouard Philippe on it
+42-005,notes.period_words,decree; citizenship,naturalized; honorary consul,decree not in the opened sources
+42-005,notes.headline_ideas,France Adopts Three Train Heroes (new); From Passengers To Citizens (new); A Decree For Three Friends (new),France Adopts Three Train Heroes (new); From Passengers To Citizens (new); Three Friends Become French (new),decree not in the opened sources
+42-005,reports,,row added: The Garden Island 2019-01-31,report printed on the day
+42-004,main.how_it_ended,"Passengers held the gunman down; he was sentenced to life imprisonment in 2020, and an appeal court upheld this in 2022",Passengers held the gunman down; he was convicted in Paris in December 2020 and sentenced to life imprisonment.,the cited page does not mention the 2022 appeal
+42-004,facts.how_it_ended.value,"Passengers held the gunman down; he was sentenced to life imprisonment in 2020, and an appeal court upheld this in 2022",Passengers held the gunman down; he was convicted in Paris in December 2020 and sentenced to life imprisonment.,the cited page does not mention the 2022 appeal
+42-004,main.summary,"A gunman attacked an Amsterdam to Paris train and was overpowered by French, American and British passengers. Nobody was killed and four people were hurt, counting the attacker.","A gunman attacked an Amsterdam to Paris train and was overpowered by French, American and British passengers. Nobody was killed and four people were hurt, counting the attacker and an actor injured indirectly.",page footnote lists the four
+42-009,main.summary,France's first high-speed line opened between Paris and Lyon for the new TGV trains. The same year a TGV had set a rail speed record of 380 kilometres an hour.,"The first stretch of France's first high-speed line, between Paris and Lyon, was inaugurated for the new TGV trains. The same year a TGV had set a rail speed record.",both pages say first stretch; the reopened company page does not give the 380 figure in the text returned
+42-009,facts.event_date.exact_quote,,"22 septembre 1981, inauguration du premier tronçon de la ligne à grande vitesse Paris-Lyon",quote as returned from the reopened page
+42-009,facts.event_date.english_translation,,"22 September 1981, opening of the first section of the Paris-Lyon high-speed line",translation of the quote
+42-010,facts.event_date.exact_quote,,"In 1994, the Channel Tunnel opened, connecting France and Great Britain by rail under the English Channel.",quote as returned from the reopened page
+42-012,facts.event_date.exact_quote,Launches France's first e-commerce platform: Voyages-sncf.com.,2001: Online ticketing site launched,quote as returned from the reopened page
+42-013,main.summary,"A specially prepared TGV ran at 574.8 kilometres an hour, the fastest the French railway had ever gone. The high-speed line to Strasbourg opened the same year.","A TGV ran at 574.8 kilometres an hour, beating the French record of 1991. The high-speed line to Strasbourg dates from the same year.",page does not say specially prepared
+42-013,facts.event_date.exact_quote,When it reaches an astounding 574.8 km/h.,"and then again in 2007, when it reaches an astounding 574.8 km/h",quote as returned from the reopened page
+42-018,facts.event_date.exact_quote,,décida d'imposer le courant continu 1500 V pour toutes les nouvelles électrifications,quote as returned from the reopened page
+42-018,facts.event_date.english_translation,,"decided to impose 1,500 V direct current for all new electrification",translation of the quote
+42-019,facts.event_date.exact_quote,,"1 juillet 1940, la Reichsbahn commence l'exploitation directe du réseau Alsace-Lorraine.",quote as returned from the reopened page
+42-019,facts.event_date.english_translation,,"1 July 1940, the Reichsbahn begins running the Alsace-Lorraine network directly.",translation of the quote
+42-022,facts.event_date.exact_quote,,Fin 1987: Phase initiant la séparation des filières avec la suppression du grade de Chef de Gare.,quote as returned from the reopened page
+42-022,facts.event_date.english_translation,,"End of 1987: phase beginning the separation of trades, with the abolition of the grade of station master.",translation of the quote
+42-025,facts.event_date.exact_quote,,Première circulation commerciale d'un train privé de marchandises de la société Connex au départ de Dugny,quote as returned from the reopened page
+42-025,facts.event_date.english_translation,,"First commercial run of a private goods train of the company Connex, leaving from Dugny",translation of the quote
+42-024,main.summary,"France split its railway in two: a new body, Réseau ferré de France, took the tracks and the SNCF kept the trains.","France split its railway in two by a law of 13 February 1997: a new body, Réseau ferré de France, took ownership of the tracks, while the SNCF kept the trains and went on maintaining the line for it.",page: SNCF continues to maintain track and manage traffic for RFF
+42-026,main.how_it_ended,"He was not badly hurt, and resigned on 21 September 1920.",He resigned on 21 September 1920.,"""not badly hurt"" was an inference, not on the page"
+42-026,facts.how_it_ended.value,"He was not badly hurt, and resigned on 21 September 1920.",He resigned on 21 September 1920.,"""not badly hurt"" was an inference, not on the page"
+42-026,facts.how_it_ended.exact_quote,,His resignation was offered on 21 September 1920,quote as returned from the reopened page
+42-029,main.summary,"Hitler had the old armistice car pulled out of its museum to the very spot where it had stood in 1918, and made France sign its surrender in it. The car was taken to Berlin and put on show, and was destroyed in 1945.","Hitler had the old armistice car pulled out of its museum to the very spot where it had stood in 1918, and France signed its armistice with Germany in it. The car was taken to Berlin and put on show, and is believed to have been destroyed in 1945.","armistice, not surrender; page says ""believed"""
+42-029,main.how_it_ended,"Destroyed in 1945; a sister car, renumbered 2419D, took its place on 11 November 1950.","Believed destroyed in 1945; a sister car, 2439D, was renumbered 2419D and took its place on 11 November 1950.",page wording
+42-029,facts.how_it_ended.value,"Destroyed in 1945; a sister car, renumbered 2419D, took its place on 11 November 1950.","Believed destroyed in 1945; a sister car, 2439D, was renumbered 2419D and took its place on 11 November 1950.",page wording
+42-038,facts.event_date.exact_quote,,On 27 April 1924 the inner suburban lines were electrified with 750 V DC third rail.,quote as returned from the reopened page
+42-040,facts.event_date.exact_quote,,"Since December 14, 2021, a regular freight service has used a portion of the line in the 17th arrondissement every week.",quote as returned from the reopened page
+42-040,main.summary,A weekly goods train began running again on a piece of the abandoned ring railway in north-west Paris.,A regular weekly goods train began using a piece of the old ring railway in the 17th arrondissement of Paris.,page wording
+42-030,facts.visitors.exact_quote,,"sur 6 394 614 visiteurs, 40% n’ont pas pris le train !",quote as returned from the reopened page
+42-030,facts.visitors.english_translation,,"of 6,394,614 visitors, 40% did not take the train!",translation of the quote
+42-031,facts.event_date.exact_quote,,"En 2018, elle accueillait 292 millions de voyageurs",quote as returned from the reopened page
+42-031,facts.event_date.english_translation,,In 2018 it received 292 million travellers,translation of the quote
+42-034,facts.injured.exact_quote,,"61 Spaniards seriously injured, 300 slightly hurt, 23 missing",quote as returned from the reopened page
+42-034,facts.killed.exact_quote,,From Spain came reports that eight Spaniards had been killed.,quote as returned from the reopened page
+42-035,facts.event_date.exact_quote,,a coordinated operation Nov. 8 that targeted four different rail lines in northern France,quote as returned from the reopened page
+42-036,main.summary,"A holiday express ran into Amiens station at nearly 60 miles an hour, where 25 was said to be the limit, and was wrecked. The Spectator blamed a rule that fined drivers for each minute lost and paid them for each minute made up.","A holiday express ran into Amiens station at nearly 60 miles an hour, where 25 was said to be the limit, and was wrecked; it was said to have run at about 80 on the way. The Spectator blamed unready companies, and a rule that fined drivers for each minute lost and paid them for each minute made up.",page adds the 80 mph and the companies
+42-009,notes.headline_ideas,"PARIS TO LYON AT A GALLOP (new) | THE FAST TRAIN IS HERE (new) | 380 AN HOUR, AND NOW WITH PASSENGERS (new)",PARIS TO LYON AT A GALLOP (new) | THE FAST TRAIN IS HERE (new) | FASTEST TRAIN TAKES PASSENGERS (new),380 not confirmed
+42-009,facts.record_speed,380 | ,(row removed),380 km/h not in the text of the reopened page
+42-001,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-002,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-003,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-006,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-007,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-008,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-011,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-014,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-015,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-016,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-017,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-020,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-021,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-023,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-027,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-028,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-032,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-033,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-037,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-039,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+42-004,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-005,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-009,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-010,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-012,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-013,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-018,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-019,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-022,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-024,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-025,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-026,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-029,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-030,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-031,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-034,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-035,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-036,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-038,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+42-040,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"

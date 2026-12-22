@@ -25,3 +25,4 @@
 - Wrecks and train attacks are 5 of 20.
 - 87-014, 018, 019 and 020 rest on Wikipedia alone because web search and page fetching were used up; they should be the first to get better sources.
 - 87-019: "it took nineteen" in the headline idea is 1871 to 1890, my own count.
+- 87-005: 111-001 (same event) was merged in. La Nacion (2006) calls Calvo the driver and Facio the conductor; Observador calls Facio the driver. La Nacion followed.

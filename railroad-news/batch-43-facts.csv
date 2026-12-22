@@ -60,11 +60,12 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-011,place,Leipzig to Dresden,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-011,country,Germany,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-011,railroad,Leipzig-Dresdner Eisenbahn,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
+43-011,alternate_date,1839-04-07,date,1839,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,the entire route from Leipzig to Dresden was finally opened.,
 43-012,event_date,1839-04-08,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-012,place,"Dresden-Übigau works, on the Leipzig-Dresden line",,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-012,country,Germany,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-012,railroad,Leipzig-Dresdner Eisenbahn,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
-43-012,people_named,Johann Andreas Schubert,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,von Johann Andreas Schubert (1808-1870) in der Maschinenbauanstalt Dresden-Übigau entwickelten,developed by Johann Andreas Schubert (1808-1870) at the Dresden-Übigau engineering works
+43-012,people_named,Johann Andreas Schubert,,1839,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,in der Maschinenbauanstalt Dresden-Übigau,at the Dresden-Übigau engineering works
 43-013,event_date,1838,,1838,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
 43-013,place,Berlin to Potsdam,,1838,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,nahmen im Königreich Preußen die Städteverbindungen Berlin-Potsdam und Düsseldorf-Erkrath den Betrieb auf,in the Kingdom of Prussia the city links Berlin-Potsdam and Düsseldorf-Erkrath went into operation
 43-013,country,Germany,,1838,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
@@ -75,7 +76,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-014,railroad,Berlin-Potsdamer Eisenbahn,,1837,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-014,people_named,August Borsig,,1837,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-014,how_it_ended,His firm went on to build locomotives; the thousandth was finished in 1858.,,1837,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
-43-014,screws_ordered,117000,count,1837,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
+43-014,screws_ordered,117000,count,1837,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,117.000 Schrauben für die Berlin-Potsdamer Eisenbahn,"117,000 screws for the Berlin-Potsdam railway"
 43-015,event_date,1841,,1841,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,1841 baute er einen verbesserten Typ,In 1841 he built an improved type
 43-015,place,Berlin,,1841,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-015,country,Germany,,1841,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
@@ -86,7 +87,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-016,country,Germany,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-016,people_named,August Borsig,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-016,money,"about 12,000 Taler per locomotive",,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
-43-016,how_it_ended,Borsig won by ten minutes and orders followed.,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
+43-016,how_it_ended,Borsig won by ten minutes and orders followed.,,1843,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,mit einem Vorsprung von zehn Minuten,with a lead of ten minutes
 43-017,event_date,1844,,1844,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,Auf der preußischen Gewerbeausstellung präsentierte Borsig 1844 seine Lokomotive,At the Prussian trade exhibition in 1844 Borsig presented his locomotive
 43-017,place,Berlin,,1844,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-017,country,Germany,,1844,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
@@ -104,8 +105,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-020,place,Berlin,,1858,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-020,country,Germany,,1858,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
 43-020,how_it_ended,"About 2,800 workers received medals.",,1858,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
-43-020,workers_given_medals,2800,count (about),1858,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,,
-43-021,event_date,1852-02-14,,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
+43-020,workers_given_medals,2800,count (about),1858,https://www.dhm.de/lemo/rueckblick/die-gruendung-der-maschinenbauanstalt-august-borsig-1837.html,museum,alle 2800 Borsig-Arbeiter trugen eine,"all 2,800 Borsig workers wore one"
+43-021,event_date,1852-02-14,,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,am 14. Februar 1852,on 14 February 1852
 43-021,place,Rhine near Germersheim and Mechtersheim,,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
 43-021,country,Germany,,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
 43-021,railroad,Düsseldorf-Elberfelder Eisenbahn,,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
@@ -113,7 +114,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-021,money,"insured for 36,000 Gulden; insurer paid 26,000 Gulden",,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
 43-021,first_reported,"Pfälzer Zeitung (as cited by the heritage page), which valued it at 25,000 Gulden",,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
 43-021,how_it_ended,Salvage by some 200 men in March 1852 failed; a 9-metre-deep excavation in September 2018 found nothing and was called off on 2 October 2018.,,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,Heute ist unser Lebenstraum geplatzt.,Today our lifelong dream has burst.
-43-021,alternate_date,1852-02-24,date,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
+43-021,alternate_date,1852-02-24,date,1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,24. Februar 1852,24 February 1852
 43-021,weight,20,tonnes (about),1852,https://www.kuladig.de/Objektansicht/Drucken/KLD-355907,archive,,
 43-022,event_date,1840,,1840,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,1840 waren die Königreiche Preußen und Sachsen über die Eisenbahnstrecke Magdeburg-Leipzig verbunden,In 1840 the kingdoms of Prussia and Saxony were linked by the Magdeburg-Leipzig railway
 43-022,place,Magdeburg to Leipzig,,1840,https://www.dhm.de/lemo/rueckblick/erste-eisenbahnen-in-deutschland.html,museum,,
@@ -131,7 +132,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-025,place,Dresden to Radebeul (Weintraube),,1838,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
 43-025,country,Germany,,1838,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
 43-025,railroad,Leipzig-Dresdner Eisenbahn,,1838,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
-43-025,riders_first_week,13000,people (over),1838,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
+43-025,riders_first_week,13000,people (over),1838,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,über 13 000 Personen,"over 13,000 people"
 43-026,event_date,1839-04-08,,1839,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
 43-026,place,"Dresden, Leipzig station",,1839,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
 43-026,country,Germany,,1839,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
@@ -141,7 +142,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-027,place,"Riesa, Elbe bridge",,1839,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
 43-027,country,Germany,,1839,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
 43-027,railroad,Leipzig-Dresdner Eisenbahn,,1839,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
-43-027,piers,11,count,1839,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
+43-027,piers,11,count,1839,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,auf elf Pfeilern ruhende Elbbrücke,Elbe bridge resting on eleven piers
 43-027,through_time,3 h 40 min,time,1839,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,The travel time between Leipzig and Dresden was three hours and 40 minutes.,
 43-028,event_date,1839,,1839,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
 43-028,place,"Oberau, Saxony",,1839,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
@@ -153,12 +154,12 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-029,place,"Machern, Saxony",,1836,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
 43-029,country,Germany,,1836,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
 43-029,railroad,Leipzig-Dresdner Eisenbahn,,1836,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
-43-029,workers_peak,7000,people,1836,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,,
-43-030,event_date,1837-04-24,,1837,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,The line was brought into operation in several stages.,
+43-029,workers_peak,7000,people,1836,https://redundancy.webcms.tu-dresden.de/ua/mitarbeiter-und-kontakte/angela-buchwald/ressourcen/dateien/hfv/L-017-Kanonendonner-und-SAXONIA-DNN-1979.pdf,news outlet,Zeitweise waren 7 000 Arbeiter beim Bahnbau eingesetzt,"at times 7,000 workers were employed on building the railway"
+43-030,event_date,1837-04-24,,1837,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,"1837, 24 April: Leipzig–Althen (10.60 km).",
 43-030,place,Leipzig to Althen,,1837,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
 43-030,country,Germany,,1837,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
 43-030,railroad,Leipzig-Dresdner Eisenbahn,,1837,https://en.wikipedia.org/wiki/Leipzig%E2%80%93Dresden_railway,wikipedia,,
-43-031,event_date,1838-09-22,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
+43-031,event_date,1838-09-22,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,the section between Potsdam and Zehlendorf on 22 September and the main line to Berlin on 29 October,
 43-031,place,Potsdam to Zehlendorf,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
 43-031,country,Germany,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
 43-031,railroad,Berlin-Potsdamer Eisenbahn,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
@@ -166,11 +167,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-032,place,"Berlin, Potsdamer Platz site",,1837,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
 43-032,country,Germany,,1837,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
 43-032,railroad,Berlin-Potsdamer Eisenbahn,,1837,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
-43-032,money,"12,400 thalers",,1837,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,"12,400 thalers",
-43-033,event_date,1838-11-03,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
+43-032,money,"12,400 thalers",,1837,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,"acquired land for the station from the Unity of the Brethren in Berlin and Rixdorf for 12,400 thalers.",
+43-033,event_date,1838-11-03,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,The Prussian Railway Act of 3 November 1838 established the basis for operating private railway companies.,
 43-033,place,Berlin,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
 43-033,country,Germany,,1838,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
-43-034,event_date,1846-08-07,,1846,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
+43-034,event_date,1846-08-07,,1846,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,"was opened on 7 August 1846, but the Havel crossing was not opened until 12 September 1846.",
 43-034,place,Potsdam to Magdeburg,,1846,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
 43-034,country,Germany,,1846,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,
 43-034,railroad,Berlin-Potsdam-Magdeburger Eisenbahn,,1846,https://en.wikipedia.org/wiki/Berlin%E2%80%93Magdeburg_railway,wikipedia,,

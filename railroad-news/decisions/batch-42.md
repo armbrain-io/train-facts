@@ -62,3 +62,6 @@
 - The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
 
 - Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.
+
+## Independent check 22 Dec 2026 10:25 UTC
+Every record's cited pages were reopened with WebFetch (answers come through a small model; no scans viewed). 42-005 changed from a 2018 decree to the dated ceremony of 31 January 2019. No duplicates found by date and country.

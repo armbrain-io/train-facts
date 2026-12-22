@@ -1,26 +1,26 @@
 # Railroad news: running totals
 
-Updated 2026-12-22 10:19 UTC. Batches not marked done are unchecked. Counts cover batch-NN.csv files only.
+Updated 2026-12-22 10:26 UTC. Batches not marked done are unchecked. Counts cover batch-NN.csv files only.
 
-- batches done: 18
-- batches not done: 162
-- records: 3689
-- removed: 36
+- batches done: 25
+- batches not done: 155
+- records: 3684
+- removed: 41
 - events with a report from the time: 766
 - events with two papers: 68
-- reports: 1477
+- reports: 1480
 - pictures: 56
 
 ## Events by type
 
-- opening: 708
-- daily life: 691
+- opening: 707
+- daily life: 690
 - business: 597
-- wreck: 537
+- wreck: 535
 - first run: 289
 - scandal: 272
 - strike: 196
-- famous passenger: 193
+- famous passenger: 192
 - storm: 103
 - race: 91
 - crime: 3

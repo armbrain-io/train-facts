@@ -53,3 +53,19 @@ id,field,old value,new value,reason
 02-013,facts.injured.exact_quote,,Another man was severely wounded.,Fact row had no quote; copied from the reopened page.
 02-013,facts.how_it_ended.exact_quote,,The trains will be delayed a day or two.,Fact row had no quote; copied from the reopened page.
 02-013,record,partial,fixed,"Page reopened; cow, damaged engine, one killed, one severely wounded, delay and both quotes match. Missing quotes added."
+02-014,facts.event_date.exact_quote,,"On and after Monday next, 27th int, trains will leave Harrisburg",Fact row had no quote; copied from the reopened page.
+02-014,facts.people_named.exact_quote,,"O. C. Mulligan, Supt.",Fact row had no quote; copied from the reopened page.
+02-014,facts.railroad.exact_quote,,"B. B. B. & C. Railroad {Buffalo Bayou, Brazos & Colorado RR}",Fact row had no quote; copied from the reopened page.
+02-015,facts.event_date.exact_quote,,{12/22/64},Fact row had no quote; copied from the reopened page. The date in braces was added by the transcriber.
+02-016,facts.event_date.exact_quote,,"On the night of the 1st inst,",Fact row had no quote; copied from the reopened page.
+02-014,record,partial,ok,"Page reopened; first day (Monday 27th), days of running, hours, connections, superintendent, headline and quote match."
+02-015,record,partial,ok,"Page reopened; date given by the transcriber, place, two passenger and four freight cars, no injuries and delay match."
+02-016,record,partial,ok,"Page reopened; date, name, railroad, headline and both quotes match."
+02-017,record,partial,ok,"Page reopened (stored copy); 1865, the two surviving roads and ""unsafe and unreliable"" match; picture caption matches and the page gives no license."
+02-018,record,partial,ok,"Page reopened; date, 15 hours, 5,000 people, barbecue, $5,000 and right-of-way match."
+02-019,record,partial,ok,"Page reopened (stored copy); date, track finished on Christmas and Waller Creek stop match."
+02-020,record,partial,ok,"Page reopened; seizure of the train, about 200 volunteers, both death counts, names, paper, date, page and headline match. Transcription; scan not viewed."
+02-022,record,partial,ok,"Page reopened; date worked out from ""Three days later"", two excursion trains, cannon, bands, ball and Capitol dinner match."
+02-023,record,partial,ok,"Page reopened; Swisher, last spike, crowd and quote match."
+02-024,record,partial,ok,"Both pages reopened; December 25, 1872, December 1872 and Houston to Chicago cars match."
+02-025,record,partial,ok,"Page reopened (stored copy); Millican from 1865, Bryan in 1867, 100 miles and building again in 1868 match."

@@ -66,3 +66,12 @@
 
 ## Second-session check, 2026-12-22
 - 25-038 now reopened and matched.
+
+## Third-session check, 2026-12-22
+- All 36 records have now been compared with a reopened page; status set to done.
+- 25-027: the page says only "yesterday" (paper of 11 April 1920), so 10 April stands.
+- 25-009: the page gives both 7 h 33 min (453 minutes) and 470 minutes; its own direction labels conflict.
+- 25-035: headline says eight hurt; the names given in the text do not add up cleanly.
+- 25-041: the page gives both "almost seven million" and "over six million" served.
+- 25-043: 34 plus Mrs. Bannan makes 35; the page itself never prints 35.
+- Scans still not viewed; newspaper records rest on machine-read text.

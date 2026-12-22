@@ -34,3 +34,28 @@ id,field,old value,new value,reason
 03-024,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch."
 03-025,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch."
 03-026,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch."
+03-002,facts.event_date.exact_quote,,"robbed the Texas Central train at the Allen Station on February 22, 1878 producing $1,300",Fact row had no quote; copied from the reopened page.
+03-002,facts.money.exact_quote,,"robbed the Texas Central train at the Allen Station on February 22, 1878 producing $1,300",Fact row had no quote; copied from the reopened page.
+03-002,facts.railroad.exact_quote,,robbed the Texas Central railroad at Allen and Hutchins,Fact row had no quote; copied from the reopened page.
+03-003,facts.event_date.exact_quote,,"Next, they hit the Texas Central, this time in Hutchins on March 18, 1878.",Fact row had no quote; copied from the reopened page.
+03-003,facts.railroad.exact_quote,,robbed the Texas Central railroad at Allen and Hutchins,Fact row had no quote; copied from the reopened page.
+03-004,facts.event_date.exact_quote,,"almost certainly the robbery that was perpetrated on April 4, 1878 by the famous outlaw Sam Bass and his gang",Fact row had no quote; copied from the reopened page.
+03-004,facts.money.exact_quote,,the amount taken could not be much over fifty dollars,Fact row had no quote; copied from the reopened page.
+03-004,facts.how_it_ended.exact_quote,,"a posse of men, headed by Captain June Peak, started in pursuit",Fact row had no quote; copied from the reopened page.
+03-004,summary,"Four masked men with Winchesters held the station agent, engineer and fireman at Eagle Ford, west of Dallas, and went through the express and mail cars of the westbound train. The Dallas paper guessed they got only about fifty dollars, and passengers were left alone.","Four masked men with Winchesters and pistols held the station agent, engineer and fireman at Eagle Ford, west of Dallas, and went through the express and mail cars of the westbound train. The express agent guessed they got only about fifty dollars.","""Passengers were left alone"" comes from a 1921 article about Mesquite, not Eagle Ford; the fifty-dollar guess was the express agent's."
+03-005,facts.money.exact_quote,,They held up the express car but only came away with $152.,Fact row had no quote; copied from the reopened page.
+03-005,facts.money said to have been hidden in the stove.exact_quote,,"express agents had buried the real loot of $30,000 in the ashes of the car's unlit wood stove.",Fact row had no quote; copied from the reopened page.
+03-005,reports.R003.exact_quote,,The Messenger and Conductor Open Fire on the Bandits - In the Exchange of Shots the Coaches are Riddled.,Report row had no quote; subhead copied from the reopened page.
+03-024,notes.what_was_known_that_day,"The paper expected a link to the Gulf and, soon, the Pacific.",The paper spoke of two ocean outlets toward the Atlantic and hoped for one to the Pacific soon.,The page does not mention the Gulf.
+03-002,record,partial,fixed,"Both pages reopened; date, $1,300, Texas Central and the later robberies match. Quotes added."
+03-003,record,partial,fixed,"Both pages reopened; date, place and railroad match. Quotes added."
+03-004,record,partial,fixed,"Both pages reopened; date, 12:10 at night, four men, Hixcox, fifty dollars, June Peak and headline match. Claim about passengers removed."
+03-005,record,partial,fixed,"Both pages reopened; date, $152, $30,000 and the 1878 subheads on the messenger, conductor and convict guards match. Quotes added."
+03-019,record,partial,ok,"Page reopened; Sedalia party, Pullman, 70 to 80 couples, violinist, midnight supper, hundred lanterns, $40,000, $11,900 and quotes match."
+03-020,record,partial,ok,"Page reopened; whole item read, matches."
+03-021,record,partial,ok,"Page reopened; date, train, names, age, place, telegram, headline and quotes match."
+03-022,record,partial,ok,"Page reopened; names, circus day, leg, amputation, headline and quotes match."
+03-023,record,partial,ok,"Page reopened (stored copy); names, both judgments, speed finding, headline and quotes match."
+03-024,record,partial,fixed,"Page reopened; 21 miles, $10,000, 80 miles, Mineola and headline match. Writing note corrected."
+03-025,record,partial,ok,"Page reopened; shared cars, one man free, agents, headline and quotes match."
+03-026,record,partial,ok,"Page reopened (stored copy); 500 miles, 34 trains, 800 men, 58,000 bales, 12 miles, officers and quotes match."

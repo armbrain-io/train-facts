@@ -38,3 +38,6 @@
 
 ## Checker pass, 2026-12-22T09:26:39Z
 - Fetch budget (shared by all agents) ran out. 14 of 25 records are rechecked against reopened sources. Still to reopen: 02-014, 02-015, 02-016, 02-017, 02-018, 02-019, 02-020, 02-022, 02-023, 02-024, 02-025.
+
+## Checker pass, 2026-12-22T10:22:50Z
+- All records rechecked against reopened sources. Many pages were served from a stored copy. Period text there is a modern transcription; scans not viewed.

@@ -5,3 +5,69 @@ id,field,old value,new value,reason
 43-001,notes.what_was_known_that_day,A train had left the rails near Gütersloh with a Prussian prince aboard.,A train had left the rails at Gütersloh-Avenwedde with a Prussian prince aboard.,Opened list row names the accident 'Gütersloh-Avenwedde rail accident' with an empty Location cell; it does not say 'near'.
 43-001,notes.headline_ideas,Prince Hurt as Train Leaves Rails (new); Three Dead near Gütersloh (new); Engine Drags Coaches off the Line (new),Prince Hurt as Train Leaves Rails (new); Three Dead at Gütersloh-Avenwedde (new); Engine and Coaches off the Line (new),'near' and 'drags' are not in the opened source.
 43-001,record,,fixed,"Wikipedia list row opened in browser: 21 January 1851, 3 killed, 7 injured, Prince Frederick of Prussia injured all match; place wording tightened to the row's 'Gütersloh-Avenwedde'. Only source is a Wikipedia list; no report from the time found."
+43-011,main.summary,The line from Leipzig to Dresden opened after three years of building. The German Historical Museum calls it the first long-distance railway in Germany.,The line from Leipzig to Dresden opened after three years of building. The German Historical Museum calls it the first long-distance railway in Germany and dates it 8 April 1839; Wikipedia gives 7 April.,sources disagree on the day
+43-011,facts.alternate_date,,1839-04-07,added from reopened page
+43-012,facts.people_named.exact_quote,von Johann Andreas Schubert (1808-1870) in der Maschinenbauanstalt Dresden-Übigau entwickelten,in der Maschinenbauanstalt Dresden-Übigau,quote as returned from the reopened page
+43-012,facts.people_named.english_translation,developed by Johann Andreas Schubert (1808-1870) at the Dresden-Übigau engineering works,at the Dresden-Übigau engineering works,translation of the quote
+43-014,facts.screws_ordered.exact_quote,,117.000 Schrauben für die Berlin-Potsdamer Eisenbahn,quote as returned from the reopened page
+43-014,facts.screws_ordered.english_translation,,"117,000 screws for the Berlin-Potsdam railway",translation of the quote
+43-016,facts.how_it_ended.exact_quote,,mit einem Vorsprung von zehn Minuten,quote as returned from the reopened page
+43-016,facts.how_it_ended.english_translation,,with a lead of ten minutes,translation of the quote
+43-020,facts.workers_given_medals.exact_quote,,alle 2800 Borsig-Arbeiter trugen eine,quote as returned from the reopened page
+43-020,facts.workers_given_medals.english_translation,,"all 2,800 Borsig workers wore one",translation of the quote
+43-021,facts.event_date.exact_quote,,am 14. Februar 1852,quote as returned from the reopened page
+43-021,facts.event_date.english_translation,,on 14 February 1852,translation of the quote
+43-021,facts.alternate_date.exact_quote,,24. Februar 1852,quote as returned from the reopened page
+43-021,facts.alternate_date.english_translation,,24 February 1852,translation of the quote
+43-025,facts.riders_first_week.exact_quote,,über 13 000 Personen,quote as returned from the reopened page
+43-025,facts.riders_first_week.english_translation,,"over 13,000 people",translation of the quote
+43-027,main.summary,"The first train crossed the Elbe bridge at Riesa, the last gap in the Leipzig to Dresden route. The wooden bridge stood on eleven piers.",The first train crossed the Elbe bridge at Riesa on the Leipzig to Dresden route. The wooden bridge stood on eleven piers.,"""last gap"" not on the reopened pages"
+43-027,facts.piers.exact_quote,,auf elf Pfeilern ruhende Elbbrücke,quote as returned from the reopened page
+43-027,facts.piers.english_translation,,Elbe bridge resting on eleven piers,translation of the quote
+43-028,main.summary,"Miners from Freiberg dug the Oberau tunnel on the Leipzig to Dresden line in two years. At a little over 500 metres it was the costliest work on the line, and it was opened out into a cutting in 1933 and 1934.","Miners from Freiberg dug the Oberau tunnel on the Leipzig to Dresden line in two years. It was a little over 500 metres long, and was opened out into a cutting in 1933 and 1934.","""costliest work"" not in the text returned"
+43-029,facts.workers_peak.exact_quote,,Zeitweise waren 7 000 Arbeiter beim Bahnbau eingesetzt,quote as returned from the reopened page
+43-029,facts.workers_peak.english_translation,,"at times 7,000 workers were employed on building the railway",translation of the quote
+43-030,main.summary,The first ten kilometres of the Leipzig to Dresden railway opened from Leipzig to the village of Althen. English-built engines pulled the trains.,"The first stage of the Leipzig to Dresden railway, a little over ten kilometres, opened from Leipzig to the village of Althen.",English engines not stated in the text returned
+43-030,facts.event_date.exact_quote,The line was brought into operation in several stages.,"1837, 24 April: Leipzig–Althen (10.60 km).",quote as returned from the reopened page
+43-031,main.summary,"Prussia's first steam passenger section opened between Potsdam and Zehlendorf. The rest, into Berlin, opened on 29 October 1838.","The first section of the Berlin to Potsdam railway opened between Potsdam and Zehlendorf. The rest, into Berlin, opened on 29 October 1838.","""Prussia's first"" is not on the cited page"
+43-031,facts.event_date.exact_quote,,the section between Potsdam and Zehlendorf on 22 September and the main line to Berlin on 29 October,quote as returned from the reopened page
+43-032,main.summary,"The Berlin to Potsdam railway bought the land for its Berlin terminus for 12,400 thalers. The sellers were a congregation of the Unity of the Brethren and the village of Rixdorf.","The Berlin to Potsdam railway bought the land for its Berlin terminus for 12,400 thalers from the Unity of the Brethren, a Protestant church, in Berlin and Rixdorf.","page: the Brethren in Berlin and Rixdorf sold it, not the village"
+43-032,facts.money.exact_quote,"12,400 thalers","acquired land for the station from the Unity of the Brethren in Berlin and Rixdorf for 12,400 thalers.",quote as returned from the reopened page
+43-033,facts.event_date.exact_quote,,The Prussian Railway Act of 3 November 1838 established the basis for operating private railway companies.,quote as returned from the reopened page
+43-034,facts.event_date.exact_quote,,"was opened on 7 August 1846, but the Havel crossing was not opened until 12 September 1846.",quote as returned from the reopened page
+43-002,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-003,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-004,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-005,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-006,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-007,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-008,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-009,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-010,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-013,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-015,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-017,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-018,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-019,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-022,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-023,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-024,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-026,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-035,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-036,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-038,record,,ok,"cited pages reopened with WebFetch; date, place and figures match"
+43-011,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-012,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-014,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-016,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-020,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-021,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-025,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-027,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-028,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-029,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-030,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-031,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-032,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-033,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-034,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
