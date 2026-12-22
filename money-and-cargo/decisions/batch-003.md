@@ -6,7 +6,7 @@
 - Average ton-mile rates keep the railroad names the 1898 bulletin uses, even where the company had another name in the 1850s.
 - Bulletin 604 gives day rates by state and names no employer, so the railroad is empty. Its engineer, fireman and conductor rows for the 1850s are all Massachusetts. The bulletin says it does not know what work its general laborers did.
 - Farm day pay is recorded under costs as an everyday price.
-- Pennsylvania Railroad: the General Statement and the wood page print no year. The year comes from page 47 of the same report, dated December 31, 1852. The 70 cent coal figure is what the engineer said coal could be delivered for, not a price paid, and has no year.
+- Pennsylvania Railroad: the General Statement and the wood page print no year. The account year comes from page 43, which prints the same receipts for the year ending December 31, 1852. The wood year comes from page 47, the start of the same division report. The 70 cent coal figure is what the engineer said coal could be delivered for, not a price paid, and has no year.
 - Tennessee roads: the introduction dates all the reports to the year ending June 30, 1859. Rates printed with no unit (Nashville & Chattanooga through freight "1.7", Memphis & Charleston "8.84", "4 cents" and "3.8") were left out.
 - November 1855 and February 1856 freight money rows have no quantity because the page prints none.
 
@@ -31,3 +31,5 @@
 - The South Western Railroad of Georgia volume (see leads-003.csv).
 
 `tools/build.py` must not be rerun for this batch from the old data file once the checker has made fixes.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
