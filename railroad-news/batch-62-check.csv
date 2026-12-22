@@ -55,3 +55,46 @@ id,field,old value,new value,reason
 62-038,record,,partial,"offline check only, source not reopened: wikipedia is the only source; no report from the time found. 5 of 7 fact rows have no quote."
 62-039,record,,partial,"offline check only, source not reopened: wikipedia is the only source; no report from the time found; killed 6 and injured 70 have no quote in the facts file. 7 of 7 fact rows have no quote."
 62-040,record,,partial,"offline check only, source not reopened: wikipedia is the only source; no report from the time found. 5 of 5 fact rows have no quote."
+62-029,main.summary,"Steam locomotive 3801 ran non-stop from Sydney to Newcastle in 2 hours 1 minute 51 seconds, against the clock. Its return trip came in just under two hours.","Steam locomotive 3801 ran non-stop from Sydney to Newcastle in 2 hours 1 minute 51 seconds, against the clock. On the way back it again just missed the two-hour mark.","page says the return ""again fell just short of the two-hour mark"", so it did not beat two hours"
+62-029,notes.what_was_known_that_day,"The old steam engine had nearly beaten two hours going north, and did beat it coming home.","The old steam engine had missed two hours by less than two minutes going north, and just missed it again coming home.",same
+62-029,notes.headline_ideas,"Steam Beats the Clock on the Way Home (new) | 3801 Races for Newcastle (new) | Two Hours, One Minute and a Bit (new)","So Close: Steam Misses Two Hours Twice (new) | 3801 Races for Newcastle (new) | Two Hours, One Minute and a Bit (new)",same
+62-029,facts.event_date.exact_quote,,a non-stop run from Sydney to Newcastle on 28 June 1964,quote added from the page
+62-009,main.summary,"The Governor's daughter, Mrs Stewart, turned the first sod of the Sydney to Parramatta railway at Cleveland Paddocks. It rained, and people later took the rain as a warning of the trouble the project would meet.","The Governor's daughter, Mrs Stewart, turned the first sod of the Sydney to Parramatta railway, by most accounts at Cleveland Paddocks. It rained, and people later took the rain as a warning of the trouble the project would meet.",one page says the exact spot is in doubt
+62-039,main.place,"Cowan Bank, near Peat's Ferry, Hawkesbury River, New South Wales","Cowan Bank, near Hawkesbury River station, New South Wales",the cited page does not mention Peat's Ferry
+62-039,facts.place.value,"Cowan Bank, near Peat's Ferry, Hawkesbury River, New South Wales","Cowan Bank, near Hawkesbury River station, New South Wales",the cited page does not mention Peat's Ferry
+62-039,main.summary,"An excursion train ran away down the bank towards the Hawkesbury River, and its engine finished in the water. Six people were killed and 70 hurt.","An excursion train from Sydney ran away down Cowan Bank and the station master turned it into a siding, where it hit empty wagons and its engine slid into the river. Six people were killed and 70 hurt.",detail on the page
+62-039,main.how_it_ended,,The driver drowned; the fireman escaped.,on the page
+62-039,facts row,,62-039 | how_it_ended | The driver drowned; the fireman escaped. |  | 1887 | https://en.wikipedia.org/wiki/Railway_accidents_in_New_South_Wales | wikipedia |  | ,added from the page
+62-020,main.summary,"Trouble that history calls the Liverpool riot reached Central station, where one rioter was shot dead and several people were hurt. It is sometimes called the battle of Central.","Soldiers in revolt over camp conditions at Liverpool rode into the city on trains they had seized, and in the clash at Central station one rioter was shot dead and several were hurt. It is sometimes called the battle of Central station.",detail on the page
+62-009,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+62-010,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-011,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-012,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match; page itself gives 18 and 19 October. No report from the time found"
+62-013,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-014,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-015,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match; page box gives 28 January, its text 25 January. No report from the time found"
+62-016,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-017,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-018,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-019,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-020,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+62-021,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-022,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-023,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-024,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-025,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-026,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-027,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-028,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-029,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+62-030,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-031,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-032,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-033,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-034,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match; the page box gives 8 April 1982 for entry into service, while its text says January 1982 for the first set and April for the Dubbo run. No report from the time found"
+62-035,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-036,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-037,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-038,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"
+62-039,record,,fixed,cited pages reopened with WebFetch 22 Dec 2026; corrected as logged above. No report from the time found
+62-040,record,,ok,"cited pages reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match. No report from the time found"

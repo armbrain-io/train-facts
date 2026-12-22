@@ -68,3 +68,6 @@
 - 62-040: place is the state only; the page names no departure station in the text relayed
 - searched, none found that could be opened: newspaper reports of the time for every record. Pictures: none looked up, fetch budget gone.
 - Not checked by a second agent: this researcher has no Agent tool. Quotes were relayed by the fetch model and need a recheck.
+
+## Check 22 Dec 2026, second checker
+Records 62-009 to 62-040 rechecked against reopened pages (62-001 to 62-008 were done earlier); status done. No newspaper of the time was opened for any record; most rest on Wikipedia.
