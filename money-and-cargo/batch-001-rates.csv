@@ -1,0 +1,47 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-001-001,United States,,1890,all freight,,,,.941,US cents,ton-mile,average,"Average freight revenue per ton per mile, all reporting US railways, 1890: .941 cents."
+RATE-001-002,United States,,1893,all freight,,,,.878,US cents,ton-mile,average,"Average freight revenue per ton per mile, all reporting US railways, 1893: .878 cents."
+RATE-001-003,United States,,1896,all freight,,,,.806,US cents,ton-mile,average,"Average freight revenue per ton per mile, all reporting US railways, 1896: .806 cents."
+RATE-001-004,United States,Fitchburg R.R.,1890,all freight,,,,.995,US cents,ton-mile,average,Fitchburg R.R. average freight rate per ton per mile in 1890: .995 cents.
+RATE-001-005,United States,Boston and Maine R.R.,1893,all freight,,,,1.538,US cents,ton-mile,average,Boston and Maine R.R. average freight rate per ton per mile in 1893: 1.538 cents.
+RATE-001-006,United States,Baltimore and Ohio R.R.,1890,all freight,,,,.636,US cents,ton-mile,average,Baltimore and Ohio R.R. average freight rate per ton per mile in 1890: .636 cents.
+RATE-001-007,United States,Baltimore and Ohio R.R.,1897,all freight,,,,.521,US cents,ton-mile,average,Baltimore and Ohio R.R. average freight rate per ton per mile in 1897: .521 cents.
+RATE-001-008,United States,Erie R.R.,1890,all freight,,,,.643,US cents,ton-mile,average,Erie R.R. average freight rate per ton per mile in 1890: .643 cents.
+RATE-001-009,United States,Erie R.R.,1895,all freight,,,,.604,US cents,ton-mile,average,Erie R.R. average freight rate per ton per mile in 1895: .604 cents.
+RATE-001-010,United States,New York Central and Hudson River R.R.,1890,all freight,,,,.730,US cents,ton-mile,average,New York Central and Hudson River R.R. average freight rate per ton per mile in 1890: .730 cents.
+RATE-001-011,United States,New York Central and Hudson River R.R.,1897,all freight,,,,.679,US cents,ton-mile,average,New York Central and Hudson River R.R. average freight rate per ton per mile in 1897: .679 cents.
+RATE-001-012,United States,Lake Shore and Michigan Southern Ry.,1893,all freight,,,,.599,US cents,ton-mile,average,Lake Shore and Michigan Southern Ry. average freight rate per ton per mile in 1893: .599 cents.
+RATE-001-013,United States,Pennsylvania R.R.,1890,all freight,,,,.661,US cents,ton-mile,average,Pennsylvania R.R. average freight rate per ton per mile in 1890: .661 cents.
+RATE-001-014,United States,Pennsylvania R.R.,1897,all freight,,,,.561,US cents,ton-mile,average,Pennsylvania R.R. average freight rate per ton per mile in 1897: .561 cents.
+RATE-001-015,United States,"Pittsburg, Fort Wayne and Chicago Ry.",1895,all freight,,,,.64,US cents,ton-mile,average,"Pittsburg, Fort Wayne and Chicago Ry. average freight rate per ton per mile in 1895: .64 cents."
+RATE-001-016,United States,Chesapeake and Ohio Ry.,1890,all freight,,,,.561,US cents,ton-mile,average,Chesapeake and Ohio Ry. average freight rate per ton per mile in 1890: .561 cents.
+RATE-001-017,United States,Chesapeake and Ohio Ry.,1897,all freight,,,,.419,US cents,ton-mile,average,Chesapeake and Ohio Ry. average freight rate per ton per mile in 1897: .419 cents.
+RATE-001-018,United States,"New York, New Haven and Hartford R.R.",1893,all freight,,,,1.867,US cents,ton-mile,average,"New York, New Haven and Hartford R.R. average freight rate per ton per mile in 1893: 1.867 cents."
+RATE-001-019,United States,Illinois Central R.R.,1890,all freight,,,,.942,US cents,ton-mile,average,Illinois Central R.R. average freight rate per ton per mile in 1890: .942 cents.
+RATE-001-020,United States,Illinois Central R.R.,1897,all freight,,,,.671,US cents,ton-mile,average,Illinois Central R.R. average freight rate per ton per mile in 1897: .671 cents.
+RATE-001-021,United States,Boston and Albany R.R.,1895,all freight,,,,.969,US cents,ton-mile,average,Boston and Albany R.R. average freight rate per ton per mile in 1895: .969 cents.
+RATE-001-022,United States,,1890,wheat,Chicago,New York,,14.30,US cents,other: bushel,average,"Average rail rate, wheat, Chicago to New York, 1890: 14.30 US cents per bushel."
+RATE-001-023,United States,,1893,wheat,Chicago,New York,,14.63,US cents,other: bushel,average,"Average rail rate, wheat, Chicago to New York, 1893: 14.63 US cents per bushel."
+RATE-001-024,United States,,1897,wheat,Chicago,New York,,12.50,US cents,other: bushel,average,"Average rail rate, wheat, Chicago to New York, 1897: 12.50 US cents per bushel."
+RATE-001-025,United States,,1890,corn,Chicago,New York,,11.36,US cents,other: bushel,average,"Average rail rate, corn, Chicago to New York, 1890: 11.36 US cents per bushel."
+RATE-001-026,United States,,1896,corn,Chicago,New York,,10.50,US cents,other: bushel,average,"Average rail rate, corn, Chicago to New York, 1896: 10.50 US cents per bushel."
+RATE-001-027,United States,,1890,cattle,Chicago,New York,,23,US cents,other: 100 pounds,average,"Average rail rate, cattle, Chicago to New York, 1890: 23 US cents per 100 pounds."
+RATE-001-028,United States,,1890,hogs,Chicago,New York,,28,US cents,other: 100 pounds,average,"Average rail rate, hogs, Chicago to New York, 1890: 28 US cents per 100 pounds."
+RATE-001-029,United States,,1890,sheep,Chicago,New York,,30,US cents,other: 100 pounds,average,"Average rail rate, sheep, Chicago to New York, 1890: 30 US cents per 100 pounds."
+RATE-001-030,United States,,1890,horses and mules,Chicago,New York,,60,US cents,other: 100 pounds,average,"Average rail rate, horses and mules, Chicago to New York, 1890: 60 US cents per 100 pounds."
+RATE-001-031,United States,,1890,dressed beef,Chicago,New York,,39,US cents,other: 100 pounds,average,"Average rail rate, dressed beef, Chicago to New York, 1890: 39 US cents per 100 pounds."
+RATE-001-032,United States,,1895,cattle,Chicago,New York,,28,US cents,other: 100 pounds,average,"Average rail rate, cattle, Chicago to New York, 1895: 28 US cents per 100 pounds."
+RATE-001-033,United States,,1895,dressed beef,Chicago,New York,,45,US cents,other: 100 pounds,average,"Average rail rate, dressed beef, Chicago to New York, 1895: 45 US cents per 100 pounds."
+RATE-001-034,United States,,1890,packed meats,Cincinnati,New York,,23.89,US cents,other: 100 pounds,average,"Average rail rate, packed meats, Cincinnati to New York, 1890: 23.89 US cents per 100 pounds."
+RATE-001-035,United States,,1890,crude petroleum,"Olean, N.Y., Clarendon and Warren, Pa.",Baltimore and Philadelphia,,40,US cents,other: barrel,average,"Average rail rate, crude petroleum, Olean, N.Y., Clarendon and Warren, Pa. to Baltimore and Philadelphia, 1890: 40 US cents per barrel."
+RATE-001-036,United States,,1890,crude petroleum,Pittsburg and Oil City districts,"Communipaw, N.J.",,55,US cents,other: barrel,average,"Average rail rate, crude petroleum, Pittsburg and Oil City districts to Communipaw, N.J., 1890: 55 US cents per barrel."
+RATE-001-037,United States,,1890,bituminous coal,Clearfield region,Jersey City,,2.25,US dollars,"other: long ton (2,240 pounds)",average,"Average rail rate, bituminous coal, Clearfield region to Jersey City, 1890: 2.25 US dollars per long ton (2,240 pounds)."
+RATE-001-038,United States,,1890,bituminous coal,Clearfield region,Philadelphia,,2.00,US dollars,"other: long ton (2,240 pounds)",average,"Average rail rate, bituminous coal, Clearfield region to Philadelphia, 1890: 2.00 US dollars per long ton (2,240 pounds)."
+RATE-001-039,United States,,1895,"anthracite coal, prepared sizes",Lehigh and Mahanoy region,Perth Amboy,,1.50,US dollars,"other: long ton (2,240 pounds)",average,"Average rail rate, anthracite coal, prepared sizes, Lehigh and Mahanoy region to Perth Amboy, 1895: 1.50 US dollars per long ton (2,240 pounds)."
+RATE-001-040,United States,,1895,"anthracite coal, culm",Lehigh and Mahanoy region,Perth Amboy,,1.35,US dollars,"other: long ton (2,240 pounds)",average,"Average rail rate, anthracite coal, culm, Lehigh and Mahanoy region to Perth Amboy, 1895: 1.35 US dollars per long ton (2,240 pounds)."
+RATE-001-041,United States,,1892,"coal, in coal cars",Wyoming region,Buffalo,,2.24,US dollars,"other: long ton (2,240 pounds)",average,"Average rail rate, coal, in coal cars, Wyoming region to Buffalo, 1892: 2.24 US dollars per long ton (2,240 pounds)."
+RATE-001-042,United States,,1890,compressed cotton,New Orleans,New York,,50,US cents,other: 100 pounds,average,"Average rail rate, compressed cotton, New Orleans to New York, 1890: 50 US cents per 100 pounds."
+RATE-001-043,United States,,1894,compressed cotton,New Orleans,Boston,,51,US cents,other: 100 pounds,average,"Average rail rate, compressed cotton, New Orleans to Boston, 1894: 51 US cents per 100 pounds."
+RATE-001-044,United States,,1893,compressed cotton,Memphis,New York,,47,US cents,other: 100 pounds,average,"Average rail rate, compressed cotton, Memphis to New York, 1893: 47 US cents per 100 pounds."
+RATE-001-045,United States,,1890,dry goods,New York,Chicago,,54,US cents,other: 100 pounds,average,"Average rail rate, dry goods, New York to Chicago, 1890: 54 US cents per 100 pounds. Lake and rail route."
+RATE-001-046,United States,,1890,cotton piece goods,New York,Chicago,,37,US cents,other: 100 pounds,average,"Average rail rate, cotton piece goods, New York to Chicago, 1890: 37 US cents per 100 pounds. Lake and rail route."
