@@ -26,3 +26,5 @@
 - 87-014, 018, 019 and 020 rest on Wikipedia alone because web search and page fetching were used up; they should be the first to get better sources.
 - 87-019: "it took nineteen" in the headline idea is 1871 to 1890, my own count.
 - 87-005: 111-001 (same event) was merged in. La Nacion (2006) calls Calvo the driver and Facio the conductor; Observador calls Facio the driver. La Nacion followed.
+
+- Source check 2026-12-22T13:23Z: 13 of 20 records rechecked. Left: 002, 003, 004 (Trove only), 005 and 006 (first counts on Trove), 017 (clipping page not found), 020 (caption not returned).
