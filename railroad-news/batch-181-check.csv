@@ -1,0 +1,63 @@
+id,field,old value,new value,reason
+181-001,summary,"Construction gangs started work at Cobre on the Nevada Northern, a railroad meant to reach the copper mines around Ely. The company had been incorporated only that May.",Construction gangs started work at Cobre on the Nevada Northern Railway. The company had been incorporated only that May.,Not on the cited page
+181-009,summary,"The last BHP copper train left Riepetown, passing Ruth at 10:45 in the morning on its way to East Ely and the Union Pacific. The railroad had reopened only a few years earlier.","The last BHP ore train left Riepetown, passing Ruth at 10:45 in the morning. It was on its way to East Ely and the Union Pacific connection.","Not on the cited page (reopening, copper)"
+181-009,notes.what_was_known_that_day,The last ore train of the reopened mine had left for the Union Pacific at Shafter.,The last BHP ore train had left for the Union Pacific connection.,Not on the cited page
+181-010,summary,"Seattle's townspeople turned out on May Day to begin building a railroad of their own, the Seattle and Walla Walla. It was the town's first railroad.",Seattle's townspeople turned out on May Day to begin building a railroad of their own. It was to be the Seattle and Walla Walla.,Not on the cited page (first railroad)
+181-010,notes.what_was_known_that_day,Seattle people had started grading their own road with their own hands.,Seattle citizens had turned out to start building their own railroad.,Not on the cited page
+181-012,summary,"Building came to a standstill on the Seattle, Lake Shore and Eastern after its New York backers pulled out their support. Suburban trains to Gilman's Addition were busy all the same.","Building came to a standstill on the Seattle, Lake Shore and Eastern by August 1888. Its Wall Street backers had withdrawn their support in July.","Not on the cited page (New York, suburban trains)"
+181-012,notes.what_was_known_that_day,"Work had stopped for want of money, though the short stretch in use was busy.",Work had stopped after the backers withdrew.,Not on the cited page
+181-020,event_date,1930-09-14,1930-09,Page date is a scan caption; exact day of the incident not given
+181-020,date_precision,day,month,Exact day not given
+181-021,summary,"A man and woman wanted for passing forged checks in several states, Wilmington, North Carolina, among them, were arrested in Riverside. Railroad police kept the file on the pair.","A man and woman wanted for passing fictitious checks in several states were arrested in Riverside, California. Their spree had touched North Carolina and seven other states.",Page does not name Wilmington
+181-022,summary,"Someone broke into the little station at Dixie, stole beans and set a fire. Railroad police had a suspect but the file shows no arrest.","Someone broke into the little station at Dixie, stole beans and set a fire. Railroad police filed it as burglary, theft and arson.",Not on the cited page (suspect)
+181-022,notes.what_was_known_that_day,The depot had been robbed of beans and set alight; police suspected a local man.,The station had been broken into and set on fire.,Not on the cited page
+181-022,notes.what_came_out_later,The museum's file shows no arrest.,Not stated on the page.,Not on the cited page
+181-023,summary,Railroad police booked a six-year-old boy on a charge written down as 'Runaway Train'. He was given a whipping at City Hall and let go.,Railroad police booked a six-year-old boy on a charge written down as 'Runaway Train'. The sentence was a whipping at City Hall.,Not on the cited page (let go)
+181-025,event_date,1943-12-02,1943,Entry has no date; 2 December 1943 is a neighbouring scan caption
+181-025,date_precision,day,year,Entry has no date
+181-036,summary,The little Erie depot that had been Scottsville and then Oatka got its third name in six years: Industry. A new building had just gone up there.,"The little Erie depot near Rush, once called Scottsville and then Oatka, was renamed Industry on October 20. The new depot building had gone up about that time.",Not on the cited page (third name in six years); year 1909 is inferred from the building date
+181-036,notes.headline_ideas,"Third Name in Six Years for Erie Stop (new); Goodbye Oatka, Hello Industry (new); Travellers, Check Your Tickets (new)","Erie Depot Gets a New Name (new); Goodbye Oatka, Hello Industry (new); Travellers, Check Your Tickets (new)",Six-year count not supported
+181-037,summary,"The last passenger train called at the Erie's Industry depot. Agents had sold tickets on the spot, in one building or another, since 1853.",The last passenger train stopped at the Erie's Industry depot. The depot stayed open as an agency until 1950.,"1853 is when the first depot was built, not ticket sales"
+181-038,summary,The last train to serve Wallace left the silver-mining town. It was a Union Pacific train; the town's old Northern Pacific depot was already a museum.,"The last train to serve the Wallace area, a Union Pacific train, ran. The town's Northern Pacific depot, built in 1901, is now a railroad museum.",Museum opening date not given
+181-038,notes.what_came_out_later,The museum still marks the day.,Not stated on the page.,Not on the cited page
+181-040,summary,"George Harris, walking home drunk from Plymouth to Ashland, lay down on the track. A freight train killed him.","George Harris, walking home drunk from Plymouth to Ashland, lay down beside the track. He rolled onto it in his sleep and was killed by a freight train.",Page says beside the track
+181-001,record,,fixed,Source page reopened 2026-12-22
+181-002,record,,ok,Source page reopened 2026-12-22
+181-003,record,,ok,Source page reopened 2026-12-22
+181-004,record,,ok,Source page reopened 2026-12-22
+181-005,record,,ok,Source page reopened 2026-12-22
+181-006,record,,ok,Source page reopened 2026-12-22
+181-007,record,,ok,Source page reopened 2026-12-22
+181-008,record,,ok,Source page reopened 2026-12-22
+181-009,record,,fixed,Source page reopened 2026-12-22
+181-010,record,,fixed,Source page reopened 2026-12-22
+181-011,record,,ok,Source page reopened 2026-12-22
+181-012,record,,fixed,Source page reopened 2026-12-22
+181-013,record,,ok,Source page reopened 2026-12-22
+181-014,record,,ok,Source page reopened 2026-12-22
+181-015,record,,ok,Source page reopened 2026-12-22
+181-016,record,,ok,Source page reopened 2026-12-22
+181-017,record,,ok,Source page reopened 2026-12-22
+181-018,record,,ok,Source page reopened 2026-12-22
+181-019,record,,ok,Source page reopened 2026-12-22
+181-020,record,,fixed,Source page reopened 2026-12-22
+181-021,record,,fixed,Source page reopened 2026-12-22
+181-022,record,,fixed,Source page reopened 2026-12-22
+181-023,record,,fixed,Source page reopened 2026-12-22
+181-024,record,,ok,Source page reopened 2026-12-22
+181-025,record,,fixed,Source page reopened 2026-12-22
+181-026,record,,ok,Source page reopened 2026-12-22
+181-027,record,,ok,Source page reopened 2026-12-22
+181-028,record,,ok,Source page reopened 2026-12-22
+181-029,record,,ok,Source page reopened 2026-12-22
+181-030,record,,ok,Source page reopened 2026-12-22
+181-031,record,,ok,Source page reopened 2026-12-22
+181-032,record,,ok,Source page reopened 2026-12-22
+181-033,record,,ok,Source page reopened 2026-12-22
+181-034,record,,ok,Source page reopened 2026-12-22
+181-035,record,,ok,Source page reopened 2026-12-22
+181-036,record,,fixed,Source page reopened 2026-12-22
+181-037,record,,fixed,Source page reopened 2026-12-22
+181-038,record,,fixed,Source page reopened 2026-12-22
+181-039,record,,ok,Source page reopened 2026-12-22
+181-040,record,,fixed,Source page reopened 2026-12-22

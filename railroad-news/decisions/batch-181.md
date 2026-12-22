@@ -62,3 +62,6 @@ Records rest on museum web pages unless a report is listed.
 - 181-039: The museum page draws on local newspapers it mostly does not name; railroad left blank before 1920 because the part read does not name it.
 - no report from the time found: 181-040
 - 181-040: The museum page draws on local newspapers it mostly does not name; railroad left blank before 1920 because the part read does not name it.
+
+## Check, 2026-12-22
+- All 11 museum pages reopened with the fetch tool. 181-020 cut to month, 181-025 to year. 181-036 year 1909 is inferred from the building date. No newspaper of the time was opened for this batch.
