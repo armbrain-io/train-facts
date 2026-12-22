@@ -2,8 +2,8 @@
 
 ## Sources
 
-- Five documents on csa-railroads.com carry most of the batch: 1864 annual reports of the Richmond & Petersburg, Virginia Central and Wilmington & Weldon, and the railroad conventions of October 1861 and December 1862. These are typed transcriptions, not scans. No scan was opened, so typing slips cannot be ruled out. `source_type` says so on every fact.
-- The Macon to Savannah cargo rows come from a table compiled by the same site, which does not name its original source. They are the weakest rows here. Leads list the two company reports that may be behind it.
+- Five documents on csa-railroads.com carry most of the batch: 1864 annual reports of the Richmond & Petersburg, Virginia Central and Wilmington & Weldon, and the railroad conventions of October 1861 and December 1862. The Wilmington & Weldon facts were checked against a page scan of the printed report at the State Library of North Carolina and now cite it. The other four are typed transcriptions, not scans, so typing slips there cannot be ruled out; `source_type` says so.
+- The 16 Macon to Savannah cargo rows (SHIP-015-003 to 018) were removed in checking. The website table names no source, and the Central of Georgia superintendent reports for 1861, 1862 and 1863 do not hold it. The table is kept as a lead.
 
 ## Money
 
@@ -24,7 +24,8 @@
 ## Totals checked
 
 - Richmond & Petersburg receipts, expenses, quarterly expenses and tonnage add up. So do Virginia Central receipts, working expenses and net, and Wilmington & Weldon receipts, cost and net.
-- Wilmington & Weldon road repairs: the page prints a subtotal of $47,060.50, but its lines add to $347,060.50, and the grand total needs the larger figure. The subtotal is not used.
+- Wilmington & Weldon road repairs: the transcription prints a subtotal of $47,060.50, a typing slip. The scan prints 347,060 50, which adds up. The transcription also dropped the cents of the 1864 net receipts (1,232,301.62), now corrected.
+- The scan prints cents after a space (1,777,738 35). Quotes keep that; values use a decimal point.
 - Virginia Central expenditure is 2,212,122.38 in the table and $2,212,128.38 in the text. The table figure is used, because it agrees with the net.
 
 ## Gaps
@@ -32,3 +33,5 @@
 - Nothing from Texas, nothing dated 1865, and no accounts for 1861 or 1862. No tie, rail, water, toll or insurance prices, no lodging price, and wages only for mechanics and machinists.
 - No seasonal figures; the field is empty in the game note.
 - No site blocked the browser. The Official Records and docsouth.unc.edu were not opened.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
