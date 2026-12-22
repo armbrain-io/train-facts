@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-32-F01,32-001;32-002;32-003;32-004,content,low,writing notes,The batch has no writing notes for any of its four records.,batch-32-writing-notes.csv holds a header only.,Write the four notes.

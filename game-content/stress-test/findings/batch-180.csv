@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+180-S01,180-001,dates,medium,event_date,"No event year, while date_precision says year.","Paper of 1908-06-22 gives ""August 17"" and no year. From general knowledge, not checked: the same Simba telegrams are printed in J. H. Patterson's The Man-Eaters of Tsavo, dated 1905 as remembered.",Look up the book and fill the date; it would also be an earlier print source.
+180-S02,180-001,quote support,low,summary,"The lion on the platform, the stationmaster shut in, and the hunter have no fact row.","Only the pointsman is quoted, and only in the reports file",Add quotes.
+180-S03,180-001,content,low,city,The paper's city is blank in the reports file.,"180-R001-1 Northland Age, no city",Fill after confirming.

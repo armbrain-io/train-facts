@@ -1,0 +1,908 @@
+[
+ {
+  "storyline_id": "SL-asia-01",
+  "kind": "campaign",
+  "title": "The Woosung Road: Built, Loved, Bought, Broken Up",
+  "premise": "A short foreign-built railway runs out of Shanghai in 1876. Officials protest at its trials, thousands crowd its free trains, a man is killed, and the government buys the line and has it taken up. The player builds a success that depends on a permission never truly settled.",
+  "link_basis": "All nine records name the Woosung railway at Shanghai, from first spike to dismantling.",
+  "record_ids": [
+   "54-002",
+   "54-003",
+   "54-004",
+   "54-005",
+   "54-006",
+   "54-007",
+   "54-008",
+   "54-009",
+   "54-010"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "54-002": "43aeabd538",
+   "54-003": "358395f9f6",
+   "54-004": "10b2df1028",
+   "54-005": "6134a4f56a",
+   "54-006": "e875770347",
+   "54-007": "ff775d4948",
+   "54-008": "3516facc0e",
+   "54-009": "1c00d7aee0",
+   "54-010": "8c1ce34e16"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "54-002",
+    "card_id": "EC-54-002",
+    "beat": "Engineer Gabriel J. Morrison drives the first spike of the narrow-gauge line from Shanghai toward Woosung, with rails and rolling stock sent out from Britain. Game hook: your track is ready and your papers are vague. Tell the officials exactly what you are building, or lay rails and explain later."
+   },
+   {
+    "order": 2,
+    "record_id": "54-003",
+    "card_id": "EC-54-003",
+    "beat": "The little engine Pioneer runs its first trials on about a mile of track. Within a week the intendant, Feng Zhunguang, has written a protest to Walter H. Medhurst. Game hook: cool the engine while the letters go back and forth, or keep testing and let the noise make your argument."
+   },
+   {
+    "order": 3,
+    "record_id": "54-004",
+    "card_id": "EC-54-004",
+    "beat": "The engine Celestial Empire reaches 25 miles an hour, given as the line's speed record, with the public opening still weeks away. Game hook: publish the figure and draw a crowd, or keep it quiet so nobody asks how fast is safe."
+   },
+   {
+    "order": 4,
+    "record_id": "54-005",
+    "card_id": "EC-54-005",
+    "beat": "Six carriages take 164 invited guests from Shanghai to the halfway station in 17 minutes. Game hook: you hold the guest list. Fill the seats with merchants who may buy shares, or with the officials who can still close the line."
+   },
+   {
+    "order": 5,
+    "record_id": "54-006",
+    "card_id": "EC-54-006",
+    "beat": "The next day Chinese passengers ride free. Thousands turn up and try to get aboard. Game hook: more people than seats. Run extra trips until dark and strain the engine, or hand out numbered tickets for tomorrow and send most of them home."
+   },
+   {
+    "order": 6,
+    "record_id": "54-007",
+    "card_id": "EC-54-007",
+    "beat": "A train kills a local man. Troops from the Woosung garrison are posted along the track, and the driver, David Banks, is charged with manslaughter and acquitted. Game hook: stop the service and support the family, or run on under guard while the case is heard."
+   },
+   {
+    "order": 7,
+    "record_id": "54-008",
+    "card_id": "EC-54-008",
+    "beat": "The Qing government agrees to buy the line for 285,000 taels. Game hook: a fair price, and the buyer will not say what comes next. Sell outright, or take less money in return for a written promise that trains will go on running."
+   },
+   {
+    "order": 8,
+    "record_id": "54-009",
+    "card_id": "EC-54-009",
+    "beat": "The extension is finished and trains run the whole way to Woosung, on a railway already sold. Game hook: spend the last season's takings on proper stations, or do the least the contract asks and bank the rest."
+   },
+   {
+    "order": 9,
+    "record_id": "54-010",
+    "card_id": "EC-54-010",
+    "beat": "The Chinese authorities take over, and the official Shen Baozhen has the railway taken apart. It had carried a reported 187,876 passengers in its first year. Game hook: buy back the rails for a line elsewhere, or keep one engine as proof that it ran."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Gabriel J. Morrison",
+    "real": true,
+    "note": "Engineer who drove the first spike, 54-002; Mr. Morrison, engineer and traffic manager, in 54-005."
+   },
+   {
+    "name": "Shen Baozhen",
+    "real": true,
+    "note": "Official named in the sale, 54-008, and in the dismantling, 54-010."
+   },
+   {
+    "name": "Pioneer",
+    "real": true,
+    "note": "The small engine of the February trials, 54-003."
+   },
+   {
+    "name": "Lin Yuhe",
+    "real": false,
+    "note": "Invented for the game; not in any record. A ticket seller who keeps the first ticket and the last, and appears in every chapter."
+   }
+  ],
+  "ending_hooks": [
+   "The Kept Promise: you won a written guarantee, and a shorter line survives under local management.",
+   "The Rails Move On: the track is lifted, shipped and relaid for a new client far from Shanghai.",
+   "The Last Ticket: the line is gone, but its passengers remember it, and your next permit starts with public support."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-02",
+  "kind": "campaign",
+  "title": "Shimbashi to Yokohama: Japan's First Railway",
+  "premise": "The engineer in charge dies before his line is done. His successor finishes it, and the public learns to live with trains: keep off the track, mind the ash pit, and wait for the station. The player takes over a half-built railway and must teach a city how to use it.",
+  "link_basis": "All six records name the government railway linking Tokyo and Yokohama; 56-002 is its first section, before Shimbashi was reached.",
+  "record_ids": [
+   "56-007",
+   "56-004",
+   "56-002",
+   "56-001",
+   "56-003",
+   "56-005"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "56-007": "79ec00d097",
+   "56-004": "2fdae6053f",
+   "56-002": "b8ee4fa928",
+   "56-001": "c1ee07166a",
+   "56-003": "9457bac5de",
+   "56-005": "89e8ceb606"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "56-007",
+    "card_id": "EC-56-007",
+    "beat": "Edmund Morel, the British engineer in charge, dies aged 30 before the line is finished, and John Diack takes his place. The record gives no exact date. Game hook: choose your own successor. An outsider knows the drawings; a local deputy knows the crews and costs less."
+   },
+   {
+    "order": 2,
+    "record_id": "56-004",
+    "card_id": "EC-56-004",
+    "beat": "A notice in Tokyo forbids people to cross or wander on the track or leave baggage on it, and warns that lives could be lost. Game hook: print posters, hire watchmen, or fence the line. Each reaches a different part of the city."
+   },
+   {
+    "order": 3,
+    "record_id": "56-002",
+    "card_id": "EC-56-002",
+    "beat": "Yokohama's station opens for trains to the edge of Tokyo while the last stretch into the city is still being built. Game hook: earn fares early on part of a line, or keep it shut so that every crew can finish the city end."
+   },
+   {
+    "order": 4,
+    "record_id": "56-001",
+    "card_id": "EC-56-001",
+    "beat": "Emperor Meiji, his ministers and foreign guests open the railway between Shimbashi and Yokohama. Game hook: every eye is on your best engine. Run it gently and arrive late, or keep to the minute and hope the new track holds."
+   },
+   {
+    "order": 5,
+    "record_id": "56-003",
+    "card_id": "EC-56-003",
+    "beat": "On the day of the ceremony a sightseer walks onto the track at Shimbashi, falls into the ash pit and loses a finger to an engine as he climbs out. Game hook: tell the guests and stop the show, or treat the man quietly and put up a rope before the next train."
+   },
+   {
+    "order": 6,
+    "record_id": "56-005",
+    "card_id": "EC-56-005",
+    "beat": "A merchant on a train with no toilet relieves himself out of the window between Shimbashi and Yokohama and is fined ten yen. Game hook: a funny case with a real complaint in it. Collect more fines, add a stop, or pay to rebuild the cars."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Edmund Morel",
+    "real": true,
+    "note": "British engineer in charge, who died before the opening, 56-007."
+   },
+   {
+    "name": "John Diack",
+    "real": true,
+    "note": "Took over the work, 56-007."
+   },
+   {
+    "name": "Emperor Meiji",
+    "real": true,
+    "note": "Opened the line, 56-001."
+   },
+   {
+    "name": "Okiku",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional station sweeper who warns the player each time the crowd is about to do something unwise."
+   }
+  ],
+  "ending_hooks": [
+   "The Mannered Railway: posters, ropes and patient staff; accidents fall and your line becomes a model for others.",
+   "The Early Opener: fares from the unfinished line pay for the next one, though the city end is always under repair.",
+   "The Comfort Car: you build the first cars with washrooms, and travellers let your rival's cheaper train go by."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-03",
+  "kind": "campaign",
+  "title": "Up the Ghats: Bombay Climbs to the Deccan",
+  "premise": "A first sod at Sion, a contractors' engine, a trial for dignitaries, a royal salute, and then the long climb of the Bhore Ghat. Less than six years after the incline opens, a mail train runs away on it. The player builds a line whose greatest feat is also its greatest danger.",
+  "link_basis": "All six records name the Great Indian Peninsula Railway; 58-014 and 58-002 both concern the Bhore Ghat incline below Khandala.",
+  "record_ids": [
+   "58-003",
+   "58-005",
+   "58-006",
+   "58-001",
+   "58-014",
+   "58-002"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "58-003": "76ac6b2cf6",
+   "58-005": "44b7b7a8b2",
+   "58-006": "eb468c75f7",
+   "58-001": "10bf98ab48",
+   "58-014": "e5c8f5f672",
+   "58-002": "2c79aaf385"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "58-003",
+    "card_id": "EC-58-003",
+    "beat": "The first sod of the Bombay to Kalyan line is turned at Sion, with building proper to follow in February 1851. Game hook: ground is broken and nothing is built. Hire crews now and pay them through the slow weeks, or wait and lose your place in the season."
+   },
+   {
+    "order": 2,
+    "record_id": "58-005",
+    "card_id": "EC-58-005",
+    "beat": "The contractors' locomotive Falkland starts shunting near Byculla, more than a year before the public opening. Game hook: use your only engine for the works, or let paying sightseers near it and raise a little cash while the rails go down."
+   },
+   {
+    "order": 3,
+    "record_id": "58-006",
+    "card_id": "EC-58-006",
+    "beat": "A trial train carries dignitaries from Bombay to Thana, five months before the public opening. Game hook: one trip, many opinions. Fill the train with investors, engineers or newspaper writers; each group will help with a different trouble later."
+   },
+   {
+    "order": 4,
+    "record_id": "58-001",
+    "card_id": "EC-58-001",
+    "beat": "Fourteen carriages behind three engines leave Boree Bunder after a royal salute with about 500 guests, who are given tiffin under a large tent. Game hook: a grand opening costs money. Feast the guests, or spend the sum on a spare engine and serve tea."
+   },
+   {
+    "order": 5,
+    "record_id": "58-014",
+    "card_id": "EC-58-014",
+    "beat": "The Bhore Ghat incline is inaugurated at Khandala and lifts the Bombay line up the mountains to the Deccan. Game hook: the hill line is open. Limit each train to a safe weight, or run heavy and trust the brakes and the reversing station."
+   },
+   {
+    "order": 6,
+    "record_id": "58-002",
+    "card_id": "EC-58-002",
+    "beat": "In the small hours the mail runs away down the Bhore Ghaut, breaks through the earth buffer at the reversing station and falls down the bank. Third-class passengers suffer worst. Game hook: rebuild with stronger brakes and more brakemen, or cut a new and gentler route at far greater cost."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Great Indian Peninsula Railway",
+    "real": true,
+    "note": "The company in all six records."
+   },
+   {
+    "name": "Falkland",
+    "real": true,
+    "note": "The contractors' locomotive, 58-005."
+   },
+   {
+    "name": "Mr. Berkley",
+    "real": true,
+    "note": "Named among those at the 1853 opening, 58-001."
+   },
+   {
+    "name": "Shanta Pawar",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional brakeman's daughter who grows up beside the incline and becomes the player's inspector of brakes."
+   }
+  ],
+  "ending_hooks": [
+   "The Gentle Grade: you pay for a longer, safer climb; freight is slower and the hill loses its terrors.",
+   "The Brake School: every hill crew trains at the summit, and other lines pay to send their men.",
+   "The Heavy Mail: you keep the steep line and the big trains, and each night run is a test of nerve."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-04",
+  "kind": "campaign",
+  "title": "The Long Road from Howrah to Delhi",
+  "premise": "The East Indian Railway opens with a short run to Hooghly, reaches the coal at Raniganj, and ten years after its first special stands in sight of Delhi with a river in the way. The player drives a line inland, step by step, and learns that the last bridge can take longer than the last hundred miles.",
+  "link_basis": "All four records name the East Indian Railway, from the first section to the bridge into Delhi.",
+  "record_ids": [
+   "58-007",
+   "58-008",
+   "58-015",
+   "58-016"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "58-007": "8a36275f08",
+   "58-008": "6a69e4256b",
+   "58-015": "6d98a5257d",
+   "58-016": "7b83d02d72"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "58-007",
+    "card_id": "EC-58-007",
+    "beat": "The railway runs its opening special from Howrah to Hooghly. A train has already been tried over the longer run to Pundooah. Game hook: open the short, sure section, or wait a few weeks and announce the longer one with a louder band."
+   },
+   {
+    "order": 2,
+    "record_id": "58-008",
+    "card_id": "EC-58-008",
+    "beat": "The line is opened through to the Raniganj coalfield, 121 miles from Howrah. Game hook: coal is waiting at the railhead. Sign a long contract at a low rate for steady income, or sell space by the wagon and ride the market."
+   },
+   {
+    "order": 3,
+    "record_id": "58-015",
+    "card_id": "EC-58-015",
+    "beat": "The first train from the Calcutta side reaches Delhi but stops at Shahdara, on the far bank of the Yamuna. The city must wait for the bridge. Game hook: run ferries from your riverside terminus, build a cheap temporary crossing, or put every rupee into the permanent bridge."
+   },
+   {
+    "order": 4,
+    "record_id": "58-016",
+    "card_id": "EC-58-016",
+    "beat": "On New Year's Day the first train crosses the Yamuna bridge into Delhi. Trains had stopped on the opposite bank since 1864. Game hook: the ferrymen who carried your passengers have lost their trade. Offer them railway work, or let the bridge speak for itself."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "East Indian Railway",
+    "real": true,
+    "note": "The company in all four records."
+   },
+   {
+    "name": "Haripada the ferryman",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional boatman at the last river, who can become the player's ally or rival when the bridge is built."
+   }
+  ],
+  "ending_hooks": [
+   "The Iron Crossing: the bridge opens early and debt follows it all the way into the city.",
+   "The Coal Railway: you never reach the capital, but the mine traffic makes you rich.",
+   "The Two Banks: ferries and trains share one ticket, and the river towns prosper with you."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-05",
+  "kind": "campaign",
+  "title": "From Khargpur to Perambur: Four Strikes on India's Railways",
+  "premise": "A fine and a transfer order, a workshop walk-out, and jobs cut by the dozen: between 1927 and 1936 Indian railwaymen stop work four times in these records, twice on the Bengal-Nagpur. The player learns how a dispute about a few names can empty a workshop of thousands.",
+  "link_basis": "All four are strikes of Indian railwaymen; 155-001 and 155-003 are both on the Bengal-Nagpur Railway, and 155-003 and 155-004 are both over men cut from the workforce. No record says one strike caused another.",
+  "record_ids": [
+   "155-001",
+   "155-002",
+   "155-004",
+   "155-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "155-001": "3c11633449",
+   "155-002": "7cf07c9d9e",
+   "155-004": "22a534da39",
+   "155-003": "ee35981e5f"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "155-001",
+    "card_id": "EC-155-001",
+    "beat": "Wagon-shop men at Khargpur walk out after a union branch secretary is ordered to transfer and fined. Crowds try to stop trains, police fire two rounds and 16 injuries are reported. Game hook: cancel the fine today and look weak, or stand firm while the yard fills."
+   },
+   {
+    "order": 2,
+    "record_id": "155-002",
+    "card_id": "EC-155-002",
+    "beat": "About 20,000 men strike, most from the workshops at Parel, Matunga, Jhansi and Manmad. Nearly 5,000 go back the next day, then the Jhansi men walk out again. Game hook: settle shop by shop with different terms, or make one offer to all and wait."
+   },
+   {
+    "order": 3,
+    "record_id": "155-004",
+    "card_id": "EC-155-004",
+    "beat": "The Commons hears that some 7,800 workmen of the Perambur and other shops are on strike over 93 men cut the year before. Game hook: work is short. Share it out in shorter weeks for everybody, or keep full weeks for those who remain."
+   },
+   {
+    "order": 4,
+    "record_id": "155-003",
+    "card_id": "EC-155-003",
+    "beat": "A strike on the Bengal-Nagpur over the reduction of 27 men grows to about 30,000. Passenger trains run on while goods traffic falls to between 50 and 80 per cent of normal. Game hook: find places for the few, or pay for a strike by the many."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Bengal-Nagpur Railway",
+    "real": true,
+    "note": "Scene of the 1927 and 1936 strikes, 155-001 and 155-003."
+   },
+   {
+    "name": "Madras and Southern Mahratta Railway",
+    "real": true,
+    "note": "The railway in the Perambur strike, 155-004."
+   },
+   {
+    "name": "Kamala Rao",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional pay clerk who shows the player what each decision costs per week, on both sides."
+   }
+  ],
+  "ending_hooks": [
+   "The Short Week: nobody is dismissed, everybody earns less, and the workshops stay open.",
+   "The Standing Board: a permanent panel hears each dispute within days; you give up the power to dismiss quickly.",
+   "The Empty Shop: you win the strike and find that no one is left who can mend the engines."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-06",
+  "kind": "recurring-character",
+  "title": "Elephants on the Line",
+  "premise": "From India to Siam and the Malay Peninsula, elephants meet the railway and do not give way. One is pushed along the track, one charges, one herd raids a station and one bull simply stands there. The player lays track through country that already has owners.",
+  "link_basis": "Each record tells of elephants on or beside a railway. Different lines and lands, and no record links the animals. Three carry no event date, so they come first, in order of first report.",
+  "record_ids": [
+   "179-002",
+   "179-001",
+   "179-004",
+   "141-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "179-002": "10286b4b38",
+   "179-001": "1f134baa27",
+   "179-004": "09ec06044a",
+   "141-001": "60f9ad74b9"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "179-002",
+    "card_id": "EC-179-002",
+    "beat": "A mail train on the Bengal and Nagpore hits a wild elephant, and the engine and first five carriages leave the rails. The elephant is found dead below the bank; nobody aboard is hurt. The report dates from 1894. Game hook: slow the night mail through the jungle, or clear a wide strip beside the track."
+   },
+   {
+    "order": 2,
+    "record_id": "179-001",
+    "card_id": "EC-179-001",
+    "beat": "Near Ban Klap in Siam an elephant ignores the whistle and charges the morning train. It is killed, the engine is derailed, and the tusks vanish before anyone can collect them. Game hook: spend your time finding the missing ivory, or let it go and get the line open by dark."
+   },
+   {
+    "order": 3,
+    "record_id": "179-004",
+    "card_id": "EC-179-004",
+    "beat": "Wild elephants raid a station in the Malay Peninsula and wreck the stationmaster's kitchen while the staff watch from the trees. One carries off the weighing machine and drops it on the track. Game hook: move the station, build a ditch around it, or stop storing anything that smells of supper."
+   },
+   {
+    "order": 4,
+    "record_id": "141-001",
+    "card_id": "EC-141-001",
+    "beat": "A bull elephant stands on the railway near Teluk Anson and will not give way. The account says the same train had earlier killed a calf there. Game hook: wait until he leaves and miss the steamer, or back the train away and plan a crossing place for the herd."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Bengal and Nagpore Railway",
+    "real": true,
+    "note": "The line in 179-002."
+   },
+   {
+    "name": "Grey Matriarch",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional elephant who leads the herd in the player's own district and remembers how the railway has treated it."
+   }
+  ],
+  "ending_hooks": [
+   "The Elephant Crossing: you leave gaps in the fences and slow each train; the herd passes and so do you.",
+   "The Long Way Round: a costly detour spares the forest and gives travellers a view they pay to see.",
+   "The Siege: you fence the whole line, and every wet season part of the fence comes down."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-07",
+  "kind": "campaign",
+  "title": "An Island Reaches for the Mainland",
+  "premise": "Singapore builds a railway across the island, meets the Johor strait with a ferry, and twenty years later sends trains over a causeway. Neighbours complain, floods return and the owner changes. The player pushes a small line toward a bigger one, with water in the way at every stage.",
+  "link_basis": "All nine records are about the railway across Singapore: the Singapore-Kranji Railway up to its sale in 1918, then the Federated Malay States Railways, the buyer's system.",
+  "record_ids": [
+   "74-003",
+   "74-004",
+   "74-005",
+   "74-006",
+   "74-008",
+   "74-009",
+   "74-011",
+   "74-012",
+   "74-013"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "74-003": "37091fe85d",
+   "74-004": "37283f6c5d",
+   "74-005": "74e77e7a99",
+   "74-006": "2cc6286d29",
+   "74-008": "f5b5e0e67f",
+   "74-009": "95777ad1f0",
+   "74-011": "c462b6c8d8",
+   "74-012": "09165a2961",
+   "74-013": "4ced712d9c"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "74-003",
+    "card_id": "EC-74-003",
+    "beat": "Acting Governor Alexander Swettenham cuts the first sod at the Tank Road station site, and building can begin toward Kranji. Game hook: spend on a handsome city station now, or push the track toward the far shore and let passengers wait under canvas."
+   },
+   {
+    "order": 2,
+    "record_id": "74-004",
+    "card_id": "EC-74-004",
+    "beat": "Trains begin running between Tank Road and Bukit Timah on New Year's Day. Game hook: half a line is open. Set low fares to build the habit of riding, or charge more and pay for the second half sooner."
+   },
+   {
+    "order": 3,
+    "record_id": "74-005",
+    "card_id": "EC-74-005",
+    "beat": "The railway reaches Woodlands, where a steam ferry crosses to Johor. The whole trip takes about 80 minutes. Game hook: the ferry sets your timetable. Buy a second boat, or hold every train until the slow one comes in."
+   },
+   {
+    "order": 4,
+    "record_id": "74-006",
+    "card_id": "EC-74-006",
+    "beat": "The line is extended past the docks to Pasir Panjang. Noise complaints from people nearby help bring its removal within a few years. Game hook: neighbours are writing letters. Run quieter and slower at night, or stand on your permit and risk losing the whole branch."
+   },
+   {
+    "order": 5,
+    "record_id": "74-008",
+    "card_id": "EC-74-008",
+    "beat": "Floodwater rises almost to platform height. The roads around are more than waist-deep, and a train creeps through Newton station. Game hook: you are the last thing still moving. Carry stranded people for nothing, or stop before the water reaches the fire."
+   },
+   {
+    "order": 6,
+    "record_id": "74-009",
+    "card_id": "EC-74-009",
+    "beat": "The railway's properties and estates are sold to the Federated Malay States government for a stated $4,136,000. Game hook: a larger system wants your line. Sell and keep a role in running it, or stay independent with a strait at the end of your track."
+   },
+   {
+    "order": 7,
+    "record_id": "74-011",
+    "card_id": "EC-74-011",
+    "beat": "Goods trains begin crossing the new causeway between Singapore and Johor, while passengers wait two weeks more. Game hook: freight pays first. Open to goods alone, or hold everything back for one grand day with a band."
+   },
+   {
+    "order": 8,
+    "record_id": "74-012",
+    "card_id": "EC-74-012",
+    "beat": "Passenger trains start over the causeway to Johor. The full rail and road causeway is completed the next June. Game hook: the ferry crews are out of work. Retrain them for the railway, or keep one boat for the day the track is cut."
+   },
+   {
+    "order": 9,
+    "record_id": "74-013",
+    "card_id": "EC-74-013",
+    "beat": "Early January floods wash out track between Woodlands and Bukit Panjang, and travellers must get to Johor Bahru to catch their trains. Game hook: repair fast on the same bank, or raise the line and stay closed for longer."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Alexander Swettenham",
+    "real": true,
+    "note": "Acting Governor who cut the first sod, 74-003."
+   },
+   {
+    "name": "Singapore-Kranji Railway",
+    "real": true,
+    "note": "The original line, 74-003 to 74-009."
+   },
+   {
+    "name": "Federated Malay States Railways",
+    "real": true,
+    "note": "The mainland system, 74-011 to 74-013."
+   },
+   {
+    "name": "Skipper Osman",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional ferry master who meets the first train at the water's edge and sees the last boat leave."
+   }
+  ],
+  "ending_hooks": [
+   "The Through Line: goods and passengers cross without changing, and the island becomes the end of a very long railway.",
+   "The Island Line: you never sell; the ferry stays, and so does your independence.",
+   "The High Bank: you rebuild above the floods and become the one route that is always open."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-08",
+  "kind": "recurring-character",
+  "title": "Tanjong Pagar: The Life of a Station",
+  "premise": "A grand Singapore terminus holds a trade show before it has a train, opens with a governor and marble statues, loses its hotel after a fight over rent, and sees its last departure in 2011. The player follows one building from ribbon to final whistle and decides what a station is for.",
+  "link_basis": "All four records are set in Tanjong Pagar station, Singapore, from 1932 to 2011.",
+  "record_ids": [
+   "74-014",
+   "74-015",
+   "74-017",
+   "74-018"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "74-014": "01e0f4cb95",
+   "74-015": "0984dc7a49",
+   "74-017": "851ea233d2",
+   "74-018": "df5553b0b4"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "74-014",
+    "card_id": "EC-74-014",
+    "beat": "The new station hosts a trade exhibition months before it is formally opened. Game hook: your terminus is finished and the track is late. Rent the empty hall to exhibitors, or keep it closed and unmarked for opening day."
+   },
+   {
+    "order": 2,
+    "record_id": "74-015",
+    "card_id": "EC-74-015",
+    "beat": "Governor Cecil Clementi arrives by special train and opens the terminus. Marble statues at the entrance stand for the pillars of the colony's economy. Game hook: choose what your own statues show: trade, workers, or the places the line has joined."
+   },
+   {
+    "order": 3,
+    "record_id": "74-017",
+    "card_id": "EC-74-017",
+    "beat": "The family that has leased the station hotel since 1931 shuts it after a long legal fight over the rent. Game hook: a tenant at your own terminus disputes the new rent. Lower the rent and keep the lights on, or clear the rooms for something that earns."
+   },
+   {
+    "order": 4,
+    "record_id": "74-018",
+    "card_id": "EC-74-018",
+    "beat": "The last train leaves with Sultan Ibrahim Iskandar of Johor at the controls, and the railway land passes to Singapore the next day. Game hook: you may save one part of your old terminus. Keep the hall, the platforms or the track bed, and sell the rest."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Cecil Clementi",
+    "real": true,
+    "note": "Governor who opened the station, 74-015."
+   },
+   {
+    "name": "Sultan Ibrahim Iskandar",
+    "real": true,
+    "note": "Drove the last train out, 74-018."
+   },
+   {
+    "name": "Tanjong Pagar",
+    "real": true,
+    "note": "The station in all four records."
+   },
+   {
+    "name": "The Clock Winder",
+    "real": false,
+    "note": "Invented for the game; not in any record. A post handed down in a fictional family; each generation tells the player what the station has become."
+   }
+  ],
+  "ending_hooks": [
+   "The Living Hall: the trains are gone, but markets and concerts fill the building.",
+   "The Green Track: the old line becomes a path from the city to the shore.",
+   "The New Terminus: you sell everything and build again at the edge of town, with half the marble."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-09",
+  "kind": "campaign",
+  "title": "The Burma-Siam Railway: What a Line Cost",
+  "premise": "Prisoners of war and Asian labourers are forced to build a railway between Thailand and Burma, and very many die. The bridges are bombed, an inspection ends in more deaths, and only part returns to use. The player is never its builder; the task is to record, care for and remember.",
+  "link_basis": "All five records follow the same line, from the bridge camp at Tamarkan to the section reopened as far as Nam Tok.",
+  "record_ids": [
+   "75-001",
+   "75-002",
+   "75-003",
+   "75-004",
+   "75-005"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "75-001": "49b23ca3d4",
+   "75-002": "b88502bcec",
+   "75-003": "02372d4389",
+   "75-004": "265a462712",
+   "75-005": "b0f67193c1"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "75-001",
+    "card_id": "EC-75-001",
+    "beat": "British prisoners of war reach Tamarkan, where the Japanese army sets them to build a bridge for its railway to Burma. They are forced labourers. Game hook: the player is a keeper of records after the war. Trace names from the camps first, or map the places where people were buried."
+   },
+   {
+    "order": 2,
+    "record_id": "75-002",
+    "card_id": "EC-75-002",
+    "beat": "The tracks pushed from Burma and Thailand meet near Konkoita, and a copper spike is driven eight days later on a line that has cost tens of thousands of lives. Game hook: write the panel for this place. Begin with the workers, and decide how to honour those whose names are missing from your files."
+   },
+   {
+    "order": 3,
+    "record_id": "75-003",
+    "card_id": "EC-75-003",
+    "beat": "British aircraft destroy the bridges, and the line does not run through again before the war ends. Game hook: the wreckage is still in the river. Leave it as evidence, or clear it so that boats can bring food and medicine to the villages."
+   },
+   {
+    "order": 4,
+    "record_id": "75-004",
+    "card_id": "EC-75-004",
+    "beat": "A bridge near Konkoita gives way during an official inspection. Thailand's transport minister, Momluang Kri Dechatiwong, is one of two people killed. Game hook: close the wartime line until every bridge is tested, or reopen only the lowest and safest section."
+   },
+   {
+    "order": 5,
+    "record_id": "75-005",
+    "card_id": "EC-75-005",
+    "beat": "The line is completed to Nam Tok and part of the wartime railway returns to ordinary use. The rest is not restored. Game hook: local people need trains and visitors come to mourn. Plan a timetable and a place of quiet that can share one valley."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Burma-Siam Railway",
+    "real": true,
+    "note": "The wartime line, 75-001 to 75-004."
+   },
+   {
+    "name": "Momluang Kri Dechatiwong",
+    "real": true,
+    "note": "Minister of Transport, killed in the bridge collapse, 75-004."
+   },
+   {
+    "name": "Konkoita",
+    "real": true,
+    "note": "Where the tracks met in 75-002 and where the bridge gave way in 75-004."
+   },
+   {
+    "name": "The Archivist",
+    "real": false,
+    "note": "Invented for the game; not in any record. The player's role: a fictional keeper of records who works only after the war and commands no labour."
+   }
+  ],
+  "ending_hooks": [
+   "The Long List: your archive names as many of the dead as can be found, and families write for decades.",
+   "The Valley Line: a modest local railway serves the living and stops each year for the dead.",
+   "The Silent Track: nothing runs beyond the last station, and the forest is left to keep the rest."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-10",
+  "kind": "recurring-character",
+  "title": "Letters from the Line: Egypt's Railway in the Papers",
+  "premise": "Salted fish in the next car, no shade at the station, a fare for a small child, goods hidden among rocks: Al-Ahram prints what passengers put up with, and what they ask for. The player runs a railway whose sharpest inspector is the newspaper on the breakfast table.",
+  "link_basis": "All six reports were first printed in Al-Ahram between 1881 and 1896 and concern train service in Egypt. They are separate complaints and notices.",
+  "record_ids": [
+   "89-004",
+   "89-001",
+   "89-002",
+   "89-003",
+   "89-005",
+   "89-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "89-004": "93154b5b6b",
+   "89-001": "f062ed45be",
+   "89-002": "db15097eed",
+   "89-003": "37c1e4464d",
+   "89-005": "0207c22542",
+   "89-006": "a944452a1b"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "89-004",
+    "card_id": "EC-89-004",
+    "beat": "The correspondent at Maghagha complains that passengers have nowhere to wait out of the sun or cold, third class worst of all. Game hook: build one fine waiting room at the biggest station, or plain shelters at every halt."
+   },
+   {
+    "order": 2,
+    "record_id": "89-001",
+    "card_id": "EC-89-001",
+    "beat": "Damietta passengers object to riding in cars hooked to a freight train loaded with salted fish. The smell fills the carriages for the whole trip. Game hook: run a separate train at a loss, or move the fish to the back and cut the fares."
+   },
+   {
+    "order": 3,
+    "record_id": "89-002",
+    "card_id": "EC-89-002",
+    "beat": "A conductor is accused of charging a family for a small child and then asking for a tip. The authority investigates and calls the complaint exaggerated. Game hook: print clear fare rules in every carriage, or back your staff and answer each letter by hand."
+   },
+   {
+    "order": 4,
+    "record_id": "89-003",
+    "card_id": "EC-89-003",
+    "beat": "The railway announces a train twice a week timed to meet the Nile postal steamer. Game hook: the steamer is often late. Hold the train for the mail and upset the passengers, or leave on time with empty sacks."
+   },
+   {
+    "order": 5,
+    "record_id": "89-005",
+    "card_id": "EC-89-005",
+    "beat": "A railway worker is reported to have hidden merchants' goods in a car meant for rocks, and to have been well paid for it. Game hook: weigh every wagon and slow the yard, or ask why merchants would rather pay a worker than use your freight office."
+   },
+   {
+    "order": 6,
+    "record_id": "89-006",
+    "card_id": "EC-89-006",
+    "beat": "People of Upper Egypt ask for the Assiut express to run every day and not twice a week. Al-Ahram's correspondent in Beni Suef says merchants need it. Game hook: run daily with half-empty cars and hope that trade grows, or add one more day and watch the numbers."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Al-Ahram",
+    "real": true,
+    "note": "The newspaper that printed these reports; named in the records."
+   },
+   {
+    "name": "Assiut express",
+    "real": true,
+    "note": "The train at the centre of 89-006."
+   },
+   {
+    "name": "Umm Salma",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional regular passenger who travels third class and writes to the player after every journey."
+   }
+  ],
+  "ending_hooks": [
+   "The Answered Letter: you reply to every complaint, and the paper starts printing your improvements.",
+   "The Daily Express: trade in the south grows around your timetable, and so does the crowd without a seat.",
+   "The Fish Train: you keep the freight money, and the nickname stays with your line for good."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ }
+]

@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-12-F01,12-001;12-002;12-003;12-004,content,low,writing notes,"The batch has no writing notes for any of its four records, so cards and articles have no ""known that day"" guidance.",batch-12-writing-notes.csv holds a header only.,Write the four notes.

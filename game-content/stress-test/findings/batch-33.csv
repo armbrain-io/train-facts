@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-33-F01,33-001,content,medium,headline_ideas,The headline and note suggest a head-on meeting; it was a rear-end collision.,"Headline ""Two Trains Meet in the Tunnel"" and note ""Two trains had met inside the tunnel""; quote: ""A train ran into the back of another inside the tunnel"".","Use ""Train Runs Into Train in the Tunnel""."

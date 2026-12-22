@@ -1,0 +1,5 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+178-S01,178-002;47-001,duplicates,medium,id,"Both records tell the life and death of the dog Lampo at the same station; one is dated by his arrival, the other by his death.","47-001: 1953-08, how_it_ended gives 22 July 1961; 178-002: 1961-07-22, summary gives 1953","Merge, or keep one for the arrival and one for the death and link them."
+178-S02,178-002,quote support,low,summary,The year 1953 and the monument have no quote.,"Quote covers only slipping off ""un vagone merci""; how_it_ended quote covers only the burial",Add quotes for both.
+178-S03,178-001,dates,low,first_reported,Blank although the batch holds a report from two days later.,178-R001-1 print_date 2016-09-15; event 13 September,"Fill 2016-09-15, elDiario.es (earliest opened)."
+178-S04,178-002;47-001,sums,low,how_it_ended,The two records disagree on the grave.,"178: ""ai piedi di un'acacia della sua stazioncina"" (foot of an acacia); 47: ""buried in the station flowerbed""",Keep both as separate facts or word it so that both fit.

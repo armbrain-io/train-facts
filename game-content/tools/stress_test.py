@@ -11,7 +11,8 @@ RANK = {"high": 0, "medium": 1, "low": 2}
 # Most serious kinds first; used only to order the "20 most serious" list.
 WEIGHT = ["reading-pass", "event-date-conflict", "impossible-date", "report-before-event", "weekday-mismatch",
           "killed-conflict", "casualty-mismatch", "bad-coordinates", "lifespan-order", "unknown-id", "duplicate-id",
-          "no-facts", "unsupported-number"]
+          "no-facts", "first-reported-text", "disagreement-not-stated", "likely-duplicate", "missing-date",
+          "missing-country", "not-the-first-report", "late-first-report", "unsupported-number"]
 TODAY = datetime.date.today()
 found = {}
 
@@ -73,7 +74,7 @@ def dates_in(text):
 def numbers(text):
     """{value: as written} for digits and English number words."""
     out, t = {}, (text or "").replace("\u2019", "'")
-    for m in re.finditer(r"(\d+(?:[ ,]\d{3})+(?!\d)|\d+)(\.\d+)?(?:\s*(hundred|thousand|millions?|billion|lakhs?|crore)\b)?", t, re.I):
+    for m in re.finditer(r"(\d+(?:,\d{2,3})*,\d{3}(?!\d)|\d+(?: \d{3})+(?!\d)|\d+)(\.\d+)?(?:\s*(hundred|thousand|millions?|billion|lakhs?|crore)\b)?", t, re.I):
         v = float(re.sub(r"[ ,]", "", m.group(1)) + (m.group(2) or ""))
         out[v] = m.group().strip()
         if m.group(3):
@@ -236,6 +237,9 @@ def news(recs):
         for line in text.splitlines():
             if re.search(r"no (newspaper |period |contemporary )?(report|account|paper)|not opened|30 days", line, re.I):
                 no_report |= expand_ids(line)
+                if re.search(r"every (wreck|record|event)|all (records|events)|applies to every", line, re.I):
+                    no_report |= {i for i, v in recs.items() if v["unit"] == os.path.basename(p)[:-3]
+                                  and (v["row"].get("event_type") == "wreck" or "every wreck" not in line.lower())}
             if re.search(r"30 days|months? (later|after)|weeks? (later|after)|days (later|after)|earliest report|no report|reprint|only (newspaper|report|account)", line, re.I):
                 lag_ok |= expand_ids(line)
 
@@ -291,7 +295,7 @@ def news(recs):
         fspan = span(fr) or ((min(fds), min(fds)) if fds else None)
         if fr.strip() and not re.search(r"\d{4}", fr) and not re.search(r"date not", fr):
             add(rid, "first-reported-text", "medium", "first_reported", "first_reported holds no date; the value looks misplaced", fr, "Move the text to its own field and give the date")
-        ahead = re.compile(r"\b(will|is to|are to|to be|announce\w*|advertis\w*|notice|planned|proposed|intend\w*|scheduled|beforehand)\b", re.I)
+        ahead = re.compile(r"\b(will (?:be|open|run|start|begin|leave)|(?:is|are|was|were) (?:to|due to|set to) (?:be|open|run|start|begin|leave)|announce\w*|advertis\w*|notice|planned|proposed|intend\w*|scheduled|beforehand)\b", re.I)
         planned = ahead.search(" ".join([row.get("summary") or "", row.get("how_it_ended") or ""]))
         logtext = " ".join(l for l in logs.get(v["unit"], "").splitlines() if rid in l)
         planned = planned or ahead.search(logtext)
@@ -351,21 +355,47 @@ def news(recs):
                     add(rid, "casualty-mismatch", "high", col, f"{col} in the record differs from its own fact rows", f"{col}={text}; facts: " + "; ".join(f.get("value") or "" for f in col_facts), "Settle the count")
         rowtext = " | ".join(row.get(k) or "" for k in ("killed", "injured", "money", "how_it_ended"))
         elsewhere = set(numbers(rowtext))
-        miss, inrow = [], []
-        for x, s in num_groups(row.get("summary")).items():
-            if x in have or x <= 3 or (x < 13 and not s[0].isdigit()):
+        text = row.get("summary") or ""
+        logged = set(numbers(logtext))
+        big, small = [], []
+        for x, n in num_groups(text).items():
+            if x in have or x <= 3 or (x < 13 and not n[0].isdigit()):
                 continue
-            if any(abs(x - a) < .001 for a in (h * 10 for h in have if 1800 <= h * 10 <= 2030)):
-                continue
-            (inrow if x in elsewhere else miss).append(s)
-        if miss or inrow:
-            add(rid, "unsupported-number", "medium" if miss else "low", "summary", "Summary has numbers no fact row gives: " + ", ".join(miss + inrow), row.get("summary") or "", "Add the fact that carries the number, or take it out")
+            at = re.search(r"(?<![\d,])" + re.sub(r"[ -]", "[ -]", re.escape(n).replace("\\ ", " ").replace("\\-", "-")), text, re.I)
+            around = text[max(0, at.start() - 14):at.end() + 14] if at else ""
+            minor = (x in elsewhere or x in logged or (1500 <= x <= 2030 and n.isdigit())                     # years, or explained nearby
+                     or re.search(r"\d:\d\d|\b[ap]\.? ?m\b|o'clock|in the morning", around)                    # clock times
+                     or re.search(MON + r"\s+" + re.escape(n) + r"\b|\b" + re.escape(n) + r"(?:st|nd|rd|th)?\s+(?:a )?" + MON, around, re.I)
+                     or re.search(r"\b(over|about|nearly|more than|almost|barely|a|than)\s+" + re.escape(n), around) and any(.8 * x <= h <= 1.25 * x and h != x for h in have)
+                     or re.search(re.escape(n) + r"(st|nd|rd|th)\b", around) or re.match(r"\W*years?\b", text[at.end():] if at else ""))
+            (small if minor else big).append(n)
+        if big:
+            add(rid, "unsupported-number", "medium", "summary", "Summary has numbers no fact row gives: " + ", ".join(big), text, "Add the fact that carries the number, or take it out")
+        if small:
+            add(rid, "unsupported-number", "low", "summary", "Summary has dates, times or rounded figures no fact row gives: " + ", ".join(small), text, "Add a fact row for it")
+        # counts that disagree but are not explained
+        for col in ("killed", "injured"):
+            vals = {}
+            for f in facts:
+                ns = set(num_groups(f.get("value")))
+                if f.get("field") == col and ns:
+                    vals[f["value"]] = (ns, (f.get("exact_quote") or "") + f["value"])
+            mine = set(num_groups(row.get(col)))
+            told = mine | set(numbers(text))
+            hidden = {t for t, (ns, q) in vals.items() if not ns & told and not re.search(r"instantly|on impact|at once|on the spot", q)}
+            said_so = re.search(r"differ|disagree|dispute|varies|vary", text, re.I)
+            if mine and hidden and not said_so:
+                add(rid, "disagreement-not-stated", "medium", col, f"Fact rows also give {col} = {'; '.join(sorted(hidden))}, but the record gives only {row.get(col)} and the summary does not mention it",
+                    text, "Say in the summary that sources differ")
+            elif vals and not mine and not (row.get(col) or "").strip():
+                add(rid, "disagreement-not-stated", "low", col, f"{col} is blank although fact rows give {'; '.join(vals)}", text, "Fill the field, or log why it is blank")
         # summary casualty counts against the columns
         for col, verbs in (("killed", r"(?:were |was )?killed|dead|died"), ("injured", r"(?:were |was )?(?:injured|hurt|wounded)")):
             mine = set(num_groups(row.get(col)))
-            m = re.findall(r"\b(\d+|[a-z]+(?:-[a-z]+)?) (?:people |persons |men |passengers |soldiers )?(?:" + verbs + r")\b", (row.get("summary") or "").lower())
+            m = re.findall(r"(?<!of )(?<!\w)(\d+|[a-z]+(?:-[a-z]+)?) (?:people |persons |men |passengers |soldiers )?(?:" + verbs + r")\b", (row.get("summary") or "").lower())
             said = {x for s in m for x in num_groups(s)}
-            if mine and said and max(said) > max(mine) and not re.search(r"\d", re.sub(r"^\D*\d+\D*$", "", row.get(col) or "")) and "report" not in (row.get("summary") or "").lower():
+            facts_say = {x for f in facts if f.get("field") == col for x in num_groups(f.get("value"))}
+            if mine and said and not said & (mine | facts_say) and max(said) > max(mine):
                 add(rid, "casualty-mismatch", "medium", col, f"Summary says {max(said):g} {col}, the {col} field says {row.get(col)}", row.get("summary") or "", "Make the two agree or explain the difference")
         check_quotes(rid, facts, "facts")
         check_quotes(rid, reports, "reports")
@@ -485,9 +515,11 @@ def side(folder, mains, order_checks, refs):
                 nm = r.get("name") or ((r.get("station") or "") + " " + (r.get("town") or "")).strip()
                 key = re.sub(r"[^\w]+", " ", re.sub(r"\(.*?\)", "", nm).lower()).strip()
                 if key and key != "station":
-                    names[kind, key].append(rid)
+                    names[kind, key].append((rid, words_of((r.get("maker") or "") + " " + (r.get("railroad") or ""))))
     for (kind, key), ids in names.items():
-        ids = sorted(set(ids))
+        if kind == "main" and all(m for _, m in ids) and not set.intersection(*[m for _, m in ids]):
+            continue        # same nickname, different maker and railroad
+        ids = sorted({i for i, _ in ids})
         if len(ids) > 1:
             add(ids, "likely-duplicate", "medium", "name", f"{folder}: the same name appears {len(ids)} times", key, "Merge them, or add what tells them apart")
 
@@ -505,6 +537,7 @@ def write(recs, logged_missing):
         batches.append(os.path.basename(p)[:-4])
         for r in gc.read_csv(p):
             r = {k: (r.get(k) or "").strip() for k in HEADER}
+            r["check"] = re.sub(r"[\s_]+", "-", r["check"].lower())
             r["severity"] = r["severity"].lower() if r["severity"].lower() in RANK else "low"
             hand.append(r)
 
@@ -523,7 +556,7 @@ def write(recs, logged_missing):
 
     def weight(r):
         k = "reading-pass" if r in hand else r["check"]
-        return RANK[r["severity"]], WEIGHT.index(k) if k in WEIGHT else 99, r["check"], r["record_ids"]
+        return RANK[r["severity"]], WEIGHT.index(k) if k in WEIGHT else 99, r["check"], -len(r["problem"]) if k == "unsupported-number" else 0, r["record_ids"]
     # one line per record, reading-pass items taking up to half the places
     top, seen = [], set()
     ordered = sorted(hand + rows, key=weight)

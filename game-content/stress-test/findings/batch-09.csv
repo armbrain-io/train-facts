@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+09-F001,09-001,quote support,medium,facts.exact_quote,"No fact in the record has a quote, and the page was read as a summary.","9 of 9 facts are empty; decisions: the web tool ""summarised rather than copied"". The one report quote, ""A scene of indescribable terror"", backs no name, date or count.","Re-read the page and copy the lines for the death, the names and ""Sunday night""."

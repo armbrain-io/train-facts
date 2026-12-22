@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+160-S01,160-001,quote support,low,summary,That the railway authorities were blamed has no fact row.,Not found in batch-160-facts,Add the quote.
+160-S02,160-001,dates,low,event_date,The quotes allow a closer date than the month.,"Letter ""under date of January 12"" and ""Six days ago the first train"" give about 6 January 1901",Add that the first train left about 6 January.

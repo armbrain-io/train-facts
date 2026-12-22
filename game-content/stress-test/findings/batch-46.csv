@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-46-F01,46-002,content,low,headline_ideas,The headline says the King rode; the source line says only that he opened the line.,"""King Rides the Iron Road to Portici""; quote: ""The king opened the first 7.25 kilometres"".","Use ""King Opens the Iron Road to Portici""."

@@ -1,0 +1,7 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-48-F01,48-002,dates,medium,event_date,The source gives two dates but only one is recorded.,"Decisions: ""page header prints 10 February 1851; its text says 9 February, which is used""; neither the facts nor the summary mention it.",Add a fact row for 10 February and say so in the summary.
+batch-48-F02,48-003,content,medium,headline_ideas,The headline contradicts the record.,"""Twenty-Five Bandits, No Arrests""; how_it_ended: ""About twenty suspects were arrested and released in January 1873; nobody was prosecuted"".","Use ""Twenty-Five Bandits, No Convictions""."
+batch-48-F03,48-003,content,medium,railroad,"The field names a train, not a railroad.","railroad = ""Andalusia-Madrid mail train"".",Leave blank until a source names the company; move the train name elsewhere.
+batch-48-F04,48-004,quote support,medium,what_came_out_later,Unsupported figure.,"""54 of the dead belonged to the Castilla regiment""; the only killed fact is 59.",Add a sourced fact or remove.
+batch-48-F05,48-003,quote support,low,what_came_out_later,Unsupported claims in the notes.,"""more train attacks followed in La Mancha"" and headline ""Actor Slain Aiding the Guards""; no fact row covers either.",Add sourced facts or remove.
+batch-48-F06,48-005,content,low,headline_ideas,The headline understates the quote.,"""Half the Trains Stand Still""; quote: ""reducido á menos de la mitad"" (reduced to less than half).","Use ""More Than Half the Trains Stand Still""."

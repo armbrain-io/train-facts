@@ -16,7 +16,7 @@
   "source_hash": {
    "19-001": "bc457cbd8f",
    "15-001": "6c26f01d1d",
-   "15-002": "add5e4bca0",
+   "15-002": "376108503c",
    "23-001": "eebf7a2d44",
    "23-002": "79eae2216a"
   },
@@ -25,7 +25,7 @@
     "order": 1,
     "record_id": "19-001",
     "card_id": "EC-19-001",
-    "beat": "The Best Friend of Charleston bursts its boiler after the safety valve is tied down. The fireman is dead and the engineer is among the hurt. Your own crew finds the hiss of the valve annoying too. Post a rule, pay for a guarded valve, or hope nobody reaches for a rope?"
+    "beat": "The Best Friend of Charleston bursts its boiler after the safety valve is tied down. The fireman is dead and the engineer is among the hurt. Your own crew finds the hiss of the valve annoying too. Silas Oakum has a guarded valve in his catalogue. Pay for it, post a rule, or hope nobody reaches for a rope?"
    },
    {
     "order": 2,
@@ -37,7 +37,7 @@
     "order": 3,
     "record_id": "15-002",
     "card_id": "EC-15-002",
-    "beat": "Dignitaries fill an excursion of ten cars, with the American De Witt Clinton on three of them and an English engine as its rival. The Argus crowns the home-built machine. Decide which builder gets your next order, and whether the Governor's seat should be on the fast train or the safe one."
+    "beat": "Dignitaries ride an excursion of ten cars: three behind the De Witt Clinton, seven drawn by single horses. The rival English engine is laid up with a faulty supply pipe, and the Argus crowns the home-built machine anyway. Is a win by default good enough to order your next engine on, or do you demand a fair race?"
    },
    {
     "order": 4,
@@ -102,7 +102,7 @@
   "source_status": "unchecked",
   "source_hash": {
    "15-003": "26ad44bdaa",
-   "15-004": "52b1a317e6",
+   "15-004": "b2fc111580",
    "15-006": "58bfd0ffed",
    "15-005": "ef05694837"
   },
@@ -129,7 +129,7 @@
     "order": 4,
     "record_id": "15-005",
     "card_id": "EC-15-005",
-    "beat": "Step back to March of that same year: engineer Isaac Hall is said to bring the Whistler from Lowell to Boston in 28 minutes. The tale was still being told in 1909, with no timing sheet found. Try for a record on your own line, and decide who holds the watch."
+    "beat": "Step back to March of that same year: engineer Isaac Hall is said to bring the Whistler from Lowell to Boston in 28 minutes. The tale was still being told in 1909, with no timing sheet found. Try for a record on your own line. Do you let Tabby Marsh hold the watch, or someone kinder?"
    }
   ],
   "recurring": [
@@ -192,7 +192,7 @@
   "source_hash": {
    "15-007": "8a3a4c96e0",
    "15-008": "849840afe4",
-   "14-001": "c461fd28ef"
+   "14-001": "7bf0689b2e"
   },
   "chapters": [
    {
@@ -267,7 +267,7 @@
    "23-004": "28297b069f",
    "23-005": "344f4656dd",
    "14-008": "a7059dc772",
-   "11-002": "882963a16d"
+   "11-002": "e1a33719d9"
   },
   "chapters": [
    {
@@ -292,13 +292,13 @@
     "order": 4,
     "record_id": "14-008",
     "card_id": "EC-14-008",
-    "beat": "A troop train breaks through a bridge near Huron, Indiana, and 18 Illinois soldiers are killed. The army wants your line at full speed and full weight. Set a load limit and argue with a colonel, or brace the timbers overnight at your own cost."
+    "beat": "A troop train breaks through a bridge near Huron, Indiana, and 18 Illinois soldiers are killed. The army wants your line at full speed and full weight. Nell Corrigan has chalked a load limit on yours. Back her and argue with a colonel, or brace the timbers overnight at your own cost."
    },
    {
     "order": 5,
     "record_id": "11-002",
     "card_id": "EC-11-002",
-    "beat": "Rain washes out the track near the Chunky River, and the engine Hercules takes a freight train carrying soldiers into the water. Officers of the road say the men had been warned and broke into the cars. Early counts of the dead vary widely. Your track walker has not come back. Wait for him?"
+    "beat": "After rains the track is badly washed, and the engine Hercules takes a freight train carrying soldiers into the river near Chunky. A newspaper says the men had been warned; a dispatch says they had broken open the cars. Early counts of the dead vary widely. Your track walker has not come back. Wait for him?"
    }
   ],
   "recurring": [
@@ -351,16 +351,16 @@
   "source_status": "unchecked",
   "source_hash": {
    "19-002": "2ba098c6d3",
-   "15-010": "f0d4f0d41f",
+   "15-010": "0d63e225ea",
    "11-001": "3c0cf60e76",
-   "27-002": "2f242fccc2"
+   "27-002": "7f937393b5"
   },
   "chapters": [
    {
     "order": 1,
     "record_id": "19-002",
     "card_id": "EC-19-002",
-    "beat": "A lumber train comes down a grade, rounds a curve and strikes a passenger train near Suffolk. Three members of the Ely family are killed. Write your first rule: which train waits, which one moves, and what happens when neither can see the other."
+    "beat": "A lumber train comes down a grade, rounds a curve and strikes a passenger train near Suffolk. Three members of the Ely family are killed. Ada Quill hands you a blank book. Write your first rule: which train waits, which one moves, and what happens when neither can see the other."
    },
    {
     "order": 2,
@@ -445,7 +445,7 @@
     "order": 3,
     "record_id": "14-007",
     "card_id": "EC-14-007",
-    "beat": "Union troops occupy the Relay House, on the road between Baltimore and Washington, and fortify it. Your junction is about to become a fort as well. Decide where the guns go, where the passengers wait, and which trains still have the right to pass."
+    "beat": "Union troops occupy the Relay House, on the road between Baltimore and Washington, and fortify it. Your junction is about to become a fort as well. Clem Ferris has already moved his ticket window twice. Decide where the guns go, where the passengers wait, and which trains still have the right to pass."
    }
   ],
   "recurring": [
@@ -482,7 +482,7 @@
   "storyline_id": "SL-united-states-07",
   "kind": "campaign",
   "title": "Keep the Baltimore and Ohio Open",
-  "premise": "No line in these records is stopped so often or starts again so quickly. The Baltimore and Ohio reopens after a year, loses its iron bridge, throws up a timber one in days, and is robbed by riders in the night. The player must keep a border railroad running with timber, guards and nerve.",
+  "premise": "One border railroad keeps being stopped and keeps starting again. The Baltimore and Ohio reopens after a year, loses its iron bridge, throws up a timber one in days, and is robbed by riders in the night. The player must keep a border railroad running with timber, guards and nerve.",
   "link_basis": "Six records name the Baltimore and Ohio. The seventh, 14-013, names only the Baltimore to Wheeling mail train, not the company; it is included because raiders again stop a train in the same region.",
   "record_ids": [
    "14-010",
@@ -520,7 +520,7 @@
     "order": 3,
     "record_id": "10-018",
     "card_id": "EC-10-018",
-    "beat": "Four days after its bridges were wrecked, the railroad has a new timber bridge over Buffalo Creek and runs a troop train across it. Cut timber had been kept ready. Your storekeeper wants money for lumber you may never need. How many spare bridges will you keep in the yard?"
+    "beat": "Four days after its bridges were wrecked, the railroad has a new timber bridge over Buffalo Creek and runs a troop train across it. Cut timber had been kept ready. Hob Tanner wants money for lumber you may never need. How many spare bridges will you keep in the yard?"
    },
    {
     "order": 4,
@@ -591,7 +591,7 @@
   "storyline_id": "SL-united-states-08",
   "kind": "recurring-character",
   "title": "The Hard-Luck Danville Road",
-  "premise": "The Richmond and Danville hauls soldiers, corn, mail and coal through the war, and nearly everything that can go wrong does: a cow, sparks, snow, a stray coal train, a barrier nobody mentioned, a worn rail. The player inherits a tired railroad that is not allowed to rest.",
+  "premise": "The Richmond and Danville hauls soldiers, corn, mail and coal through the war, and nearly everything that can go wrong does: a cow, sparks, snow, a stray coal train, a barrier nobody mentioned, a broken rail. The player inherits a tired railroad that is not allowed to rest.",
   "link_basis": "All seven records name the Richmond & Danville Railroad between April 1863 and November 1864. Coalfield, Virginia, appears in three of them.",
   "record_ids": [
    "10-010",
@@ -695,7 +695,7 @@
   "kind": "recurring-character",
   "title": "The Roads Around Richmond",
   "premise": "Six troubles on two railroads that serve one wartime city: a washed-out track, a borrowed engine lost, two burst boilers, a broken axle, a meeting on the line. Between them come small mercies from strangers. The player runs worn engines into a crowded city and must decide what to mend first.",
-  "link_basis": "Three records name the Virginia Central Railroad and three the Richmond & Petersburg Railroad, all in Virginia between 1861 and 1864. In four of them the train is running to or from Richmond.",
+  "link_basis": "Three records name the Virginia Central Railroad and three the Richmond & Petersburg Railroad, all in Virginia between 1861 and 1864. The records are otherwise separate accidents.",
   "record_ids": [
    "09-001",
    "10-012",
@@ -736,7 +736,7 @@
     "order": 4,
     "record_id": "10-006",
     "card_id": "EC-10-006",
-    "beat": "An axle breaks on the last car of a train above Bumpass. A soldier going back to his regiment is killed and is known only from the letters in his pockets. He is buried on Dr. Buckner's farm. Your railroad holds the letters. Will you find where they should go?"
+    "beat": "An axle breaks on the last car of a train above Bumpass. A soldier going back to his regiment is killed and is known only from the letters in his pockets. He is buried on Dr. Buckner's farm. On your line, Lettie Graves has a drawer of letters like these. Will you pay her to find where they belong?"
    },
    {
     "order": 5,
@@ -822,7 +822,7 @@
     "order": 1,
     "record_id": "14-009",
     "card_id": "EC-14-009",
-    "beat": "A train carrying the 94th New York Volunteers leaves the rails in Dutchess County, and five men are killed before they reach the front. A regiment boards your train tomorrow. Walk the track tonight, or run fewer cars at a slower speed?"
+    "beat": "A train carrying the 94th New York Volunteers leaves the rails in Dutchess County, and five men are killed before they reach the front. Your own passenger, Corporal Amos Tilley, boards tomorrow with his regiment. Walk the track tonight, or run fewer cars at a slower speed?"
    },
    {
     "order": 2,
@@ -846,7 +846,7 @@
     "order": 5,
     "record_id": "14-014",
     "card_id": "EC-14-014",
-    "beat": "A train taking about seven hundred Maine soldiers home runs through fire at Cedar Swamp. Smoke lies across your own track, and every man aboard wants to see home tonight. Stop, back up, or shut the windows and go?"
+    "beat": "A train taking about seven hundred Maine soldiers home runs through fire at Cedar Swamp. Smoke lies across your own track, and Amos Tilley can almost see home. Stop, back up, or shut the windows and go?"
    }
   ],
   "recurring": [
@@ -901,8 +901,8 @@
    "23-008": "58f1c337ad",
    "23-009": "5fb76761a1",
    "23-010": "e3fe6e4b3b",
-   "23-011": "9e11c7e8a2",
-   "23-012": "b99f82cc9f"
+   "23-011": "173becc8b0",
+   "23-012": "c143d2ebb0"
   },
   "chapters": [
    {
@@ -933,19 +933,19 @@
     "order": 5,
     "record_id": "23-010",
     "card_id": "EC-23-010",
-    "beat": "A mob stops the train carrying three accused robbers and hangs them near Seymour. No court has tried them. A red lantern is swinging ahead of your own prisoner train. Your crew looks to you: run through, reverse, or stop and hold the doors?"
+    "beat": "A mob stops the train carrying three accused robbers and hangs them near Seymour. The record calls them accused men, nothing more. A red lantern is swinging ahead of your own prisoner train. Your crew looks to you: run through, reverse, or stop and hold the doors?"
    },
    {
     "order": 6,
     "record_id": "23-011",
     "card_id": "EC-23-011",
-    "beat": "About 85 men ride a train to Lexington to seize Simeon and William Reno, but the brothers are not there. Strangers are buying tickets at your window with no luggage and no talk. Refuse the sale, warn the sheriff, or delay the train?"
+    "beat": "Eighty-five men travel from Seymour to Vienna and walk eight miles to Lexington to seize Simeon and William Reno. They search a train, find neither brother and go home. Silent strangers with no luggage are at your window. Josie Blackwood has her hand on the telegraph key. Refuse the sale, warn the sheriff, or delay the train?"
    },
    {
     "order": 7,
     "record_id": "23-012",
     "card_id": "EC-23-012",
-    "beat": "Masked men overpower the sheriff at New Albany and hang three Reno brothers and Charles Anderson, then leave on a train they have taken over. The railroad was used to do it. Decide how your company makes sure no one can take its trains this way again."
+    "beat": "Masked men come through the New Albany station, demand the jail keys from the sheriff and hang three Reno brothers and Charles Anderson. Then they commandeer a train and are gone by early morning. Decide how your company makes sure no one can take its trains for such a thing again."
    }
   ],
   "recurring": [
@@ -992,7 +992,7 @@
   "storyline_id": "SL-united-states-12",
   "kind": "campaign",
   "title": "The President's Train",
-  "premise": "Nothing tests a railroad like a train the whole country is watching. In April 1865 Lincoln's funeral train crosses Ohio and Indiana almost to the minute. The next year a crowd gathers for Andrew Johnson, and the platform built for it falls. The player must handle the train and the crowd.",
+  "premise": "Nothing tests a railroad like a train the whole country is watching. In April 1865 Lincoln's funeral train crosses Ohio and Indiana, timed at small stations through the night. The next year a crowd gathers for Andrew Johnson, and the platform built for it falls. The player must handle the train and the crowd.",
   "link_basis": "All three records are about a train carrying a President, living or dead, in 1865 and 1866. The first two are successive days of the Lincoln funeral journey, reported by the same Indianapolis newspaper.",
   "record_ids": [
    "14-003",
@@ -1010,7 +1010,7 @@
     "order": 1,
     "record_id": "14-003",
     "card_id": "EC-14-003",
-    "beat": "The funeral train of Abraham Lincoln reaches Columbus at 7:30 in the morning after leaving Cleveland just past midnight. The paper names the crew and times the small stations. Your company has been handed one night of such a journey. Pick your crew, and decide what all other trains must do."
+    "beat": "The funeral train of Abraham Lincoln reaches Columbus at 7:30 in the morning after leaving Cleveland just past midnight. The paper names the crew and times the small stations. Your company has been handed one night of such a journey. Ruth Pomeroy lays out the clock sheets. Pick your crew, and decide what all other trains must do."
    },
    {
     "order": 2,
@@ -1093,7 +1093,7 @@
     "order": 2,
     "record_id": "169-003",
     "card_id": "EC-169-003",
-    "beat": "John Shorts finds the throttle will not close, and the engine bolts from Smyrna for Clayton. He jumps clear unhurt; the engine smashes into the depot platform. The same model stands in your yard, and its throttle has been stiff all week. Pull it from service on your busiest day?"
+    "beat": "John Shorts finds the throttle will not close, and the engine bolts from Smyrna for Clayton. He jumps clear unhurt; the engine smashes into the depot platform. In your yard, Old Biscuit's throttle has been stiff all week. Pull it from service on your busiest day?"
    },
    {
     "order": 3,
@@ -1136,7 +1136,7 @@
   "storyline_id": "SL-united-states-14",
   "kind": "recurring-character",
   "title": "Something on the Cowcatcher",
-  "premise": "The front of the engine meets whatever is on the track. A cow puts a Civil War freight in the ditch, a calf rides two miles and walks home, a man lands on the cowcatcher after his sleigh is hit, and another cow wrecks a train in Michigan. The player's line runs through farm country.",
+  "premise": "The front of the engine meets whatever is on the track. A cow throws a freight off the track in 1863, a calf rides two miles and walks home, a man lands on the cowcatcher after his sleigh is hit, and another cow wrecks a train in Michigan. The player's line runs through farm country.",
   "link_basis": "In all four records an engine meets an animal or a sleigh on the track. The railroads are different and the events are separate.",
   "record_ids": [
    "12-004",
@@ -1146,7 +1146,7 @@
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "12-004": "a8c8003652",
+   "12-004": "7251fdbc85",
    "169-002": "b2d28af5c6",
    "169-004": "dd10ffdd49",
    "169-001": "fc341a4452"
@@ -1156,7 +1156,7 @@
     "order": 1,
     "record_id": "12-004",
     "card_id": "EC-12-004",
-    "beat": "A cow puts a Charleston & Savannah freight off the track, and the engine is badly damaged. That is one line in a company report. Your line has no fences and many cows. Build fences, pay farmers for losses, or fit a stouter cowcatcher?"
+    "beat": "A cow puts a Charleston & Savannah freight off the track, and the engine is considerably damaged, by the company's own report. Your line has no fences, and a cow named Duchess is on the track again. Build fences, pay farmers for losses, or fit a stouter cowcatcher?"
    },
    {
     "order": 2,

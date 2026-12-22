@@ -1,0 +1,756 @@
+[
+ {
+  "storyline_id": "SL-europe-01",
+  "kind": "recurring-character",
+  "title": "Liverpool to Manchester: Lessons of a Pioneer Line",
+  "premise": "A new railway opens in triumph and grief on the same day, then spends its first years learning what can go wrong: a guest on the track, a man asleep at the points, a broken axle, two trains that meet. The player runs a pioneer line where each lesson has to be paid for.",
+  "link_basis": "All five records name the Liverpool and Manchester Railway. No record says one event led to another.",
+  "record_ids": [
+   "31-001",
+   "31-002",
+   "31-003",
+   "31-005",
+   "31-011"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "31-001": "6d620f1fac",
+   "31-002": "d25c8ae73a",
+   "31-003": "c48cabf978",
+   "31-005": "c35ef40247",
+   "31-011": "b3fcac1168"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "31-001",
+    "card_id": "EC-31-001",
+    "beat": "Three weeks before opening, the actress Fanny Kemble rides beside George Stephenson on his engine and writes about it the next day. Game hook: choose your own footplate guest. A famous name wins public favour, but the trial timetable slips while you entertain."
+   },
+   {
+    "order": 2,
+    "record_id": "31-002",
+    "card_id": "EC-31-002",
+    "beat": "Opening day. The Duke of Wellington is among the guests when William Huskisson falls as the Rocket comes past at Parkside; he dies that evening. Game hook: your procession is half run. Finish the journey for the waiting crowds, or stop the day out of respect and lose the money spent on it."
+   },
+   {
+    "order": 3,
+    "record_id": "31-003",
+    "card_id": "EC-31-003",
+    "beat": "A railway policeman sleeps at his post, a set of points stays wrong and an accident follows at Newton Junction. He is fined £3. Game hook: punish one man and move on, or pay for shorter watches and a second pair of eyes at every junction."
+   },
+   {
+    "order": 4,
+    "record_id": "31-005",
+    "card_id": "EC-31-005",
+    "beat": "A front axle snaps at about thirty miles an hour near Manchester. The engine and all but two carriages go over and down a bank. Game hook: the press wants earth mounds along the high places. Build them, inspect every axle, or slow the trains. You can afford only one this season."
+   },
+   {
+    "order": 5,
+    "record_id": "31-011",
+    "card_id": "EC-31-011",
+    "beat": "Two trains collide on a Monday in late November. Some passengers are seriously hurt, but the paper gives no count and no exact place. Game hook: rumours fill the gap. Publish everything your own inquiry finds, or say little and hope the matter fades."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "George Stephenson",
+    "real": true,
+    "note": "Kemble rode beside him on his engine during the trial trip, 31-001."
+   },
+   {
+    "name": "William Huskisson",
+    "real": true,
+    "note": "Killed on opening day, 31-002."
+   },
+   {
+    "name": "Tabitha Crewe",
+    "real": false,
+    "note": "Invented for the game; not in any record. A clerk who keeps the line's accident book and brings the player each new entry."
+   }
+  ],
+  "ending_hooks": [
+   "The Model Line: you spent early on watchmen, mounds and inspections; growth is slow, but other companies hire your staff to teach theirs.",
+   "The Fast Line: you kept speed and dividends up; the line is rich, and one more bad entry in the accident book brings a public inquiry.",
+   "The Sold Line: your repair debts mount and a larger rival offers to buy you out."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-02",
+  "kind": "campaign",
+  "title": "The Locked Doors of Meudon",
+  "premise": "A crowded holiday train burns near Paris with its carriage doors locked. Within months a bereaved architect's chapel stands beside the rails, and a year later the service for the dead is held within earshot of passing trains. The player must decide what a railway owes to the people it has failed.",
+  "link_basis": "All three records name the Paris to Versailles left-bank railway and the wreck of 8 May 1842 near Meudon; the chapel records are about its memorial.",
+  "record_ids": [
+   "40-003",
+   "40-004",
+   "40-005"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "40-003": "0f271c8a08",
+   "40-004": "77ec860163",
+   "40-005": "ade4eabd38"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "40-003",
+    "card_id": "EC-40-003",
+    "beat": "An axle breaks on the leading engine of a train full of people coming home from Versailles. The carriages pile up and burn with the doors locked. The explorer Jules Dumont d'Urville and his family are among the dead. Game hook: order every door on your line unlocked tonight, or wait for the commission."
+   },
+   {
+    "order": 2,
+    "record_id": "40-004",
+    "card_id": "EC-40-004",
+    "beat": "The bishop of Versailles opens a small chapel, Our Lady of the Flames, beside the track. Its architect, Lemarié, lost his son, his sister-in-law and a cousin in the wreck. Game hook: a family asks your line for land by the rails. Give the plot, sell it, or offer one farther away."
+   },
+   {
+    "order": 3,
+    "record_id": "40-005",
+    "card_id": "EC-40-005",
+    "beat": "A year to the day after the fire, a service is held in the chapel at eleven in the morning, and passing trains drown the prayer for peace at every moment. Game hook: hold your trains for an hour each year and upset the timetable, or run them past at a crawl."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Jules Dumont d'Urville",
+    "real": true,
+    "note": "Explorer killed with his family in the wreck, 40-003."
+   },
+   {
+    "name": "Lemarié",
+    "real": true,
+    "note": "Architect of the chapel, who lost three relatives in the wreck, 40-004."
+   },
+   {
+    "name": "Our Lady of the Flames",
+    "real": true,
+    "note": "The memorial chapel at Bellevue. It returns in 40-005 as the setting of the anniversary service."
+   }
+  ],
+  "ending_hooks": [
+   "The Open Door: your line drops locked carriages and pays for axle tests; passengers trust you when the next scare comes.",
+   "The Silent Hour: your trains stop each year for the memorial. It costs money every spring and earns lasting public goodwill.",
+   "The Hard Bargain: you change little until ordered to, and every new permit now takes longer."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-03",
+  "kind": "campaign",
+  "title": "Three Weeks of Glory: The Nord on Trial",
+  "premise": "The Paris to Lille line opens with two days of ceremony in June 1846. Less than a month later a long train goes into the marsh at Fampoux, and by the year's end the company's men stand before a second court. The player follows one railway from the banquet to the dock.",
+  "link_basis": "All three records name the Compagnie des chemins de fer du Nord; 40-006 looks ahead to the Fampoux wreck and 40-008 is the court case over it.",
+  "record_ids": [
+   "40-006",
+   "40-007",
+   "40-008"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "40-006": "75d635e3c9",
+   "40-007": "c91124b2ac",
+   "40-008": "8f56130600"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "40-006",
+    "card_id": "EC-40-006",
+    "beat": "Two days of ceremony link Paris with Lille and the Belgian railways, and the public is let aboard about five days later. Game hook: your own new line is ready on paper. Open at once and start earning, or keep the inspectors out on the soft ground a while longer."
+   },
+   {
+    "order": 2,
+    "record_id": "40-007",
+    "card_id": "EC-40-007",
+    "beat": "A long train with two engines leaves the rails near the Scarpe viaduct and carriages fall into the marsh. The official count is 14 dead, and witnesses and some newspapers dispute it. The cause is never established. Game hook: open your books to outsiders, or stand by the official figure."
+   },
+   {
+    "order": 3,
+    "record_id": "40-008",
+    "card_id": "EC-40-008",
+    "beat": "The court at Douai overturns an acquittal and finds Jules Petiet and Alexandre Duthoit guilty of involuntary manslaughter: 15 days in prison each, and a 3,000 franc fine for Petiet. Two others are cleared. Game hook: your own managers face trial. Pay for an appeal, or settle and rewrite the speed rules."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Jules Petiet",
+    "real": true,
+    "note": "Found guilty at Douai over the Fampoux wreck, 40-008."
+   },
+   {
+    "name": "Alexandre Duthoit",
+    "real": true,
+    "note": "Found guilty in the same judgment, 40-008."
+   },
+   {
+    "name": "Compagnie des chemins de fer du Nord",
+    "real": true,
+    "note": "The company in all three records."
+   },
+   {
+    "name": "Colette Wattel",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional newspaper writer who asks the player for the passenger list after each accident. She accuses no real person."
+   }
+  ],
+  "ending_hooks": [
+   "The Slow Road North: you cap the speed of double-headed trains; the express loses its record and keeps its passengers.",
+   "The Long Appeal: you fight in every court, drain the treasury and keep your chief engineer.",
+   "The Full List: you publish the names of everyone aboard; the shock is sharp, and the rumours stop."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-04",
+  "kind": "recurring-character",
+  "title": "The Great Western Against the Elements",
+  "premise": "Wind, sleep and rain take turns with the young Great Western. A gale moves carriages with no engine, a driver asleep runs past the end of the open line, and a wet cutting comes down on Christmas Eve. The tone darkens from comedy to disaster as the player learns that nature keeps no timetable.",
+  "link_basis": "All three records name the Great Western Railway between 1838 and 1841. They are separate mishaps; no record links their causes.",
+  "record_ids": [
+   "31-008",
+   "32-002",
+   "32-004"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "31-008": "6e9b4f53d4",
+   "32-002": "523ff336f5",
+   "32-004": "2a77a863df"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "31-008",
+    "card_id": "EC-31-008",
+    "beat": "On a Monday morning two carriages are found well away from Maidenhead, one of the places being Slough. The Spectator says the wind carried them there in the gale. Game hook: a cheap warning. Buy chocks and a night watch for every siding, or laugh it off and save the money."
+   },
+   {
+    "order": 2,
+    "record_id": "32-002",
+    "card_id": "EC-32-002",
+    "beat": "A train runs past the end of the open line at Faringdon Road with its driver asleep. One person is killed and four are hurt. Game hook: your crews are tired and the new section is nearly ready. Shorten the shifts and delay the works, or put a barrier and a lamp at the railhead."
+   },
+   {
+    "order": 3,
+    "record_id": "32-004",
+    "card_id": "EC-32-004",
+    "beat": "After heavy rain a train runs into a landslide in Sonning Cutting on Christmas Eve. The usual count is eight dead and seventeen hurt. Game hook: it is raining on your own deepest cutting tonight. Stop the trains until daylight, or send a man ahead with a lantern."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Great Western Railway",
+    "real": true,
+    "note": "The company in all three records."
+   },
+   {
+    "name": "Old Mercy Pratley",
+    "real": false,
+    "note": "Invented for the game; not in any record. A weather-wise crossing keeper whose forecasts are right just often enough to matter."
+   }
+  ],
+  "ending_hooks": [
+   "The Lantern Patrol: men walk every cutting after rain; wages rise and one slide is caught in time.",
+   "The Weather Desk: you hire a forecaster and lose trade on days when the storm never comes.",
+   "The Gamble: you run through the rain all winter, and the last night is settled by a single roll."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-05",
+  "kind": "recurring-character",
+  "title": "The Holland Iron Railway: Water, Bridges and Red Signals",
+  "premise": "In a wet country the ground, the bridges and the signals all need watching. A trial engine leaves the rails at Warmond, two trains meet near Rotterdam, two more meet near Warmond during bridge works, and in 1918 a rain-soaked bank gives way at Weesp. The player inherits a careful railway that keeps finding one more thing to be careful about.",
+  "link_basis": "52-002, 52-003 and 53-001 name the Holland Iron Railway. 52-001 names no company; it is at Warmond, as is 52-003. No record links the causes.",
+  "record_ids": [
+   "52-001",
+   "52-002",
+   "52-003",
+   "53-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "52-001": "a7ba3a788f",
+   "52-002": "cebb4ceb62",
+   "52-003": "51b69a9e73",
+   "53-001": "0fc4d626e6"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "52-001",
+    "card_id": "EC-52-001",
+    "beat": "An engine on a test run leaves the rails on the bridge at Warmond and one person dies. The source calls it the first railway crash in the Netherlands. Game hook: test your own bridge with an empty engine and a small crew, or wait for the masons to finish and miss the season."
+   },
+   {
+    "order": 2,
+    "record_id": "52-002",
+    "card_id": "EC-52-002",
+    "beat": "Late on a Sunday, one passenger train runs into the back of another between Schiedam and Rotterdam. Three die. The second train was let go before the ten-minute gap was up, and the first had no safety lamp. Game hook: the platform is full and angry. Hold the next train, or send it early."
+   },
+   {
+    "order": 3,
+    "record_id": "52-003",
+    "card_id": "EC-52-003",
+    "beat": "Bridge works leave a single track near Warmond. A passenger train passes a red signal and meets a military goods train. Two health officers aboard give first aid and later get free travel for life. Game hook: shut your line while the bridge is mended, or run both ways on one track and trust the signals."
+   },
+   {
+    "order": 4,
+    "record_id": "53-001",
+    "card_id": "EC-53-001",
+    "beat": "A passenger train falls from the approach to the canal bridge at Weesp when the bank gives way, killing 41 people by the higher count. The inquiry blames ground soaked by a long spell of rain. Game hook: it has rained for weeks. Test the soil under every approach and slow the whole line, or inspect only the oldest banks."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Hollandsche IJzeren Spoorweg-Maatschappij",
+    "real": true,
+    "note": "The Holland Iron Railway, named in 52-002, 52-003 and 53-001."
+   },
+   {
+    "name": "D.G.J. Roesink",
+    "real": true,
+    "note": "Driver of the passenger train in 52-003; the record says he was sentenced to six months in prison."
+   },
+   {
+    "name": "J. van Koetsveld and F. Daniels",
+    "real": true,
+    "note": "The two health officers who gave first aid, 52-003."
+   },
+   {
+    "name": "Warmond",
+    "real": true,
+    "note": "The place in 52-001 and 52-003. The records do not say that both concern the same bridge."
+   }
+  ],
+  "ending_hooks": [
+   "The Block System: you divide the line into sections with one train in each; fewer trains run and none meet.",
+   "The Soil Office: you found a small team that does nothing but test the ground, and other builders pay for its advice.",
+   "The Doctors' Carriage: you put first-aid chests and trained staff on every express, a small cost the public remembers."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-06",
+  "kind": "recurring-character",
+  "title": "Railway Jack and the Collecting Dogs",
+  "premise": "Jack rides the Brighton line alone and has friends in every guard's van. Fred, a puppy, and then Help, a collie, gather coins for railway orphans. Over eleven years the railwaymen's dogs bring their readers laughter, loss and good works. For the player they are a lighter thread that raises crew spirits.",
+  "link_basis": "Jack appears in 171-001, 171-004 and 171-006. Fred and Help are successive collectors for railway orphans in 171-002, 171-003 and 171-005. The Railway Review reported both groups.",
+  "record_ids": [
+   "171-001",
+   "171-002",
+   "171-003",
+   "171-004",
+   "171-005",
+   "171-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "171-001": "aff77ff905",
+   "171-002": "dbd4dc763f",
+   "171-003": "2c4bcd671e",
+   "171-004": "642de26d9e",
+   "171-005": "3884954b76",
+   "171-006": "4f7af69c3b"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "171-001",
+    "card_id": "EC-171-001",
+    "beat": "A passenger waiting for the 9.20 evening train at Horsham meets Jack, a dog who rides the railway by himself. Drivers and guards have grown very fond of him. Game hook: your inspector finds a dog in the van. Enforce the rules, or issue the line's first pass to a passenger with four legs."
+   },
+   {
+    "order": 2,
+    "record_id": "171-002",
+    "card_id": "EC-171-002",
+    "beat": "Railwaymen name a collie puppy Fred and set him up to collect for their Orphan Fund. He has already travelled in three counties. Game hook: let your crews keep a collecting dog. Spirits rise and the fund grows, but someone has to mind him on a busy platform."
+   },
+   {
+    "order": 3,
+    "record_id": "171-003",
+    "card_id": "EC-171-003",
+    "beat": "The union paper announces that Fred is dead after an illness through which his trainer nursed him kindly. Game hook: the fund box has gone quiet. Match what the dog raised from company money, or ask the crews to find a new collector."
+   },
+   {
+    "order": 4,
+    "record_id": "171-004",
+    "card_id": "EC-171-004",
+    "beat": "Jack is struck by the mail train while crossing the track at Norwood Junction and loses a leg. The two reports disagree on whether it was Friday morning or late the evening before. Game hook: stations keep wiring for news. Tie up the telegraph with bulletins, or keep the wires for trains."
+   },
+   {
+    "order": 5,
+    "record_id": "171-005",
+    "card_id": "EC-171-005",
+    "beat": "William Riddell of Dawyk, Stobo, gives his collie Help to collect for railway orphans, and the union paper introduces the new collector. Game hook: pick his route. A tour of big city stations raises more, and quiet country halts win new friends for your line."
+   },
+   {
+    "order": 6,
+    "record_id": "171-006",
+    "card_id": "EC-171-006",
+    "beat": "Jack dies at the home of his master, F. G. Moore, once stationmaster at Lewes. He was nearly thirteen and had been shown to royalty. Game hook: the crews want a memorial. Pay for a plaque at the terminus, or start a yearly collection in his name."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Jack",
+    "real": true,
+    "note": "The travelling dog of the Brighton line, 171-001, 171-004 and 171-006."
+   },
+   {
+    "name": "Fred",
+    "real": true,
+    "note": "Collie puppy who collected for the Orphan Fund, 171-002 and 171-003."
+   },
+   {
+    "name": "Help",
+    "real": true,
+    "note": "Collie given to the railwaymen as a collector, 171-005."
+   },
+   {
+    "name": "F. G. Moore",
+    "real": true,
+    "note": "Jack's master, former Lewes stationmaster, 171-006."
+   }
+  ],
+  "ending_hooks": [
+   "The Kennel Van: your line becomes known for its dogs, and children wave at every train.",
+   "The Orphan Fund: the collecting tin grows into a lasting charity that softens the next labour dispute.",
+   "Rules Are Rules: you ban animals from the vans; trains leave on time and nobody whistles in the yard."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-07",
+  "kind": "campaign",
+  "title": "The Christmas Strike for a Ten-Hour Day",
+  "premise": "In Christmas week of 1890 thousands of Scottish railwaymen stop work for a ten-hour day in place of twelve. January brings evictions and cavalry to Motherwell, and by the month's end the men of one line give in while another's hold out. The player can sit on either side of the table.",
+  "link_basis": "All three records follow the Scottish railway strike of December 1890 and January 1891; 153-005 names both the North British and the Caledonian men.",
+  "record_ids": [
+   "153-003",
+   "153-004",
+   "153-005"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "153-003": "6c8828fc7e",
+   "153-004": "929ce0c45d",
+   "153-005": "acc8a7f404"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "153-003",
+    "card_id": "EC-153-003",
+    "beat": "Thousands strike in Christmas week for a ten-hour day in place of twelve. Goods traffic all but stops while the companies bring in new hands. Game hook: grant shorter days and hire more crews, or run a thin passenger service with untried men in the dark of winter."
+   },
+   {
+    "order": 2,
+    "record_id": "153-004",
+    "card_id": "EC-153-004",
+    "beat": "The Caledonian turns strikers out of company houses at Motherwell. Miners pack the town, the Riot Act is read and Hussars are called in. The Spectator says the outrages were, as far as known, not the strikers' work. Game hook: you own the crews' houses. Use them as a weapon, or promise they are safe."
+   },
+   {
+    "order": 3,
+    "record_id": "153-005",
+    "card_id": "EC-153-005",
+    "beat": "The North British men give in after more than a month, winning only first call on vacancies for two months. The Caledonian men are still out. Game hook: the crews are beaten and bitter. Take them all back on the old terms, or keep the new hands and risk the grudge."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Caledonian Railway",
+    "real": true,
+    "note": "Evicted strikers at Motherwell, 153-004; its men were still out in 153-005."
+   },
+   {
+    "name": "North British Railway",
+    "real": true,
+    "note": "Its strikers gave way on 29 January 1891, 153-005."
+   },
+   {
+    "name": "Ishbel Rennie",
+    "real": false,
+    "note": "Invented for the game; not in any record. A signalman's daughter who carries messages between the player's office and the strike committee room."
+   }
+  ],
+  "ending_hooks": [
+   "Ten Hours: you grant the shorter day; wages climb, and tired-crew accidents fall in later seasons.",
+   "Hollow Victory: the strike breaks, but the best drivers leave for other lines.",
+   "The Go-Between: a third party settles it, and both sides must give up one demand."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-08",
+  "kind": "recurring-character",
+  "title": "The North Eastern: Fast Trains, Proud Drivers",
+  "premise": "The North Eastern meets us five times: running without its own drivers in 1867, racing for Aberdeen in 1895, halted in the great walk-out of 1911, and stopped again in 1912 over one driver's five-shilling fine. The player runs a line whose glory and whose trouble both stand on the footplate.",
+  "link_basis": "153-006, 158-002, 153-002 and 153-009 name the North Eastern Railway. 158-001 is the first night of the Aberdeen race, told as the East Coast companies; 158-002 names the North Eastern in it.",
+  "record_ids": [
+   "153-006",
+   "158-001",
+   "158-002",
+   "153-002",
+   "153-009"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "153-006": "1515b61866",
+   "158-001": "14e377f77d",
+   "158-002": "48aec02ea1",
+   "153-002": "81fc10fae5",
+   "153-009": "dfc99e02c0"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "153-006",
+    "card_id": "EC-153-006",
+    "beat": "Drivers walk out with little warning. The directors get trains moving again in under a week without them, and the strikers complain that managers and a foreman were rude. Game hook: the trains are running, but the insult is remembered. Send an apology, or send dismissal papers."
+   },
+   {
+    "order": 2,
+    "record_id": "158-001",
+    "card_id": "EC-158-001",
+    "beat": "Two night expresses leave London at 8 for Aberdeen by rival coasts. The East Coast train loses 11 minutes at Edinburgh waiting for its booked departure and comes in second. Game hook: your racer is early at a station. Hold to the printed time, or leave before passengers expect it."
+   },
+   {
+    "order": 3,
+    "record_id": "158-002",
+    "card_id": "EC-158-002",
+    "beat": "The West Coast companies set themselves nine hours to Aberdeen and do it with two minutes to spare. The East Coast express arrives at 5.11. Game hook: you have lost again. Strip carriages for one more try, or call a truce with the rival coast and sell comfort in place of speed."
+   },
+   {
+    "order": 4,
+    "record_id": "153-002",
+    "card_id": "EC-153-002",
+    "beat": "Railwaymen on many lines, the North Eastern among them, walk out together. Holidaymakers are stranded at the seaside and some walk home. It is over by the next evening. Game hook: one train is left with a crew. Fetch the families, or move the food that is spoiling."
+   },
+   {
+    "order": 5,
+    "record_id": "153-009",
+    "card_id": "EC-153-009",
+    "beat": "Men strike because driver Knox, fined five shillings for being drunk while off duty, has been moved from express goods trains to a pilot engine. The Home Secretary orders a new inquiry into the conviction. Game hook: put your man back while the inquiry sits, or hold to the rule book and lose the week."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "North Eastern",
+    "real": true,
+    "note": "The North Eastern Railway, named in 153-006, 158-002, 153-002 and 153-009."
+   },
+   {
+    "name": "Driver Knox",
+    "real": true,
+    "note": "His moved post set off the 1912 strike, 153-009."
+   },
+   {
+    "name": "Ned Harbottle",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional driver whose career runs from the first strike to the last; he comments only on the player's own line."
+   }
+  ],
+  "ending_hooks": [
+   "The Drivers' Railway: crews help write the rules; you rarely strike and seldom cut costs.",
+   "The Record Holder: you win one last race to the north, with worn engines and an empty repair fund.",
+   "The Rule Book: every dispute goes to a fixed board; it is slow and dull, and the trains run."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-09",
+  "kind": "campaign",
+  "title": "The Hot Summer of 1911: Troops on the Line",
+  "premise": "A walk-out stops trains in the Midlands and the North in August 1911 and soldiers guarding the line at Llanelly open fire. In September two goods men in Dublin refuse a load of timber and another strike spreads to Limerick, Waterford and Cork. The player faces a season in which the smallest order can stop a network.",
+  "link_basis": "Four railway strikes and clashes of August to October 1911. 153-001 names the national strike of 153-002, and 153-011 ends the Irish strike of 153-010. No record says the British strike caused the Irish one.",
+  "record_ids": [
+   "153-002",
+   "153-001",
+   "153-010",
+   "153-011"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "153-002": "81fc10fae5",
+   "153-001": "71ba074eb3",
+   "153-010": "f944ba5390",
+   "153-011": "3c63471dac"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "153-002",
+    "card_id": "EC-153-002",
+    "beat": "Railwaymen on many lines stop most trains in the Midlands and the North, though it is over by the next evening. Holidaymakers are stranded at the seaside and some walk home. Game hook: with a handful of willing crews, choose between passengers, milk and coal."
+   },
+   {
+    "order": 2,
+    "record_id": "153-001",
+    "card_id": "EC-153-001",
+    "beat": "Soldiers guarding the line at Llanelly fire on a crowd that has held up a train, killing two men and wounding three. An inquest jury finds justifiable homicide but says other means would have been better. Game hook: troops are offered for your own line. Accept them, or guard it with local volunteers."
+   },
+   {
+    "order": 3,
+    "record_id": "153-010",
+    "card_id": "EC-153-010",
+    "beat": "Two goods men at Kingsbridge will not touch timber from a Dublin firm whose workers are on strike, and the whole goods department follows them out. Within days Limerick, Waterford and Cork are affected. Game hook: leave one load on the platform, or insist that every parcel moves."
+   },
+   {
+    "order": 4,
+    "record_id": "153-011",
+    "card_id": "EC-153-011",
+    "beat": "The Irish strike ends in defeat. The company offers to take back all its locomotive men and nine in ten of the rest, and keeps its new hands. A bakers' strike leaves Dublin's poor short of bread. Game hook: decide who gets the last jobs, and whether your first trains carry flour or paying freight."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Great Southern and Western Railway",
+    "real": true,
+    "note": "Scene of the Kingsbridge walk-out, 153-010."
+   },
+   {
+    "name": "Major Brownlow Stuart",
+    "real": true,
+    "note": "Named in the record of the Llanelly shooting and inquest, 153-001."
+   },
+   {
+    "name": "Jim Larkin",
+    "real": true,
+    "note": "Named in the record of the end of the Irish strike, 153-011."
+   },
+   {
+    "name": "Annie Tolan",
+    "real": false,
+    "note": "Invented for the game; not in any record. A fictional station tea-room keeper who feeds travellers, troops and strikers alike and tells the player what each group needs."
+   }
+  ],
+  "ending_hooks": [
+   "One Load of Timber: you let the disputed freight wait, and the quarrel never leaves the goods yard.",
+   "The Guarded Line: trains run behind bayonets; income holds and public trust collapses.",
+   "The Bread Train: you run flour for the city during the stoppage, and both sides let it through."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-10",
+  "kind": "recurring-character",
+  "title": "New Year at Dresden: A Railway of Small Things",
+  "premise": "No wreck and no villain: a month of returns, a crowded express and a washroom with soap for sale. The Royal Saxon State Railways of 1905 and 1906 give the player a management story, where millions of tickets and ten-pfennig towels both belong in the same ledger.",
+  "link_basis": "All three records name the Royal Saxon State Railways and come from the same Dresden newspaper issue of 2 January 1906.",
+  "record_ids": [
+   "101-003",
+   "101-001",
+   "101-002"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "101-003": "b6da66f9df",
+   "101-001": "ba0364095e",
+   "101-002": "f0c66657a6"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "101-003",
+    "card_id": "EC-101-003",
+    "beat": "The books for August 1905 show 7,108,392 passengers and 12,388,511 marks taken, while the little Zittau-Oybin-Jonsdorf line carried 64,675 people. Game hook: spend the summer's surplus on the busy main lines, or keep the smallest line in paint and good repair."
+   },
+   {
+    "order": 2,
+    "record_id": "101-001",
+    "card_id": "EC-101-001",
+    "beat": "A washroom for travellers opens in the north hall of Dresden main station on New Year's Day. Soap and a towel cost 10 pfennigs. Game hook: small comforts for your terminus. Charge for them and earn a trickle, or give them away and win the passengers' hearts."
+   },
+   {
+    "order": 3,
+    "record_id": "101-002",
+    "card_id": "EC-101-002",
+    "beat": "Fine weather, returning schoolchildren and officers bound for the King's reception fill the stations. The 7:20 express to Leipzig needs an extra train run ahead of it. Game hook: you have one spare engine. Send the relief train, or keep the engine for the breakdown you cannot foresee."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Royal Saxon State Railways",
+    "real": true,
+    "note": "The railway in all three records."
+   },
+   {
+    "name": "Zittau-Oybin-Jonsdorf Railway",
+    "real": true,
+    "note": "The small line listed beside the state railways in 101-003."
+   },
+   {
+    "name": "Lotte Krahl",
+    "real": false,
+    "note": "Invented for the game; not in any record. The washroom attendant, who hears every complaint on the station and passes the useful ones to the player."
+   }
+  ],
+  "ending_hooks": [
+   "The Comfortable Railway: soap, towels and warm waiting rooms; your fares stay high and the seats stay full.",
+   "The Punctual Railway: a spare engine always stands in steam; it costs dearly on quiet days and saves the holidays.",
+   "The Little Line: the smallest branch loses money every month, and visitors come to your network because of it."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ }
+]

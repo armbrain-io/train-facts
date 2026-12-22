@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-27-F01,27-002,quote support,low,what_came_out_later,"The key claim that the switchman could not read has no fact row, and the only quote covers the inquest.","Summary: ""could not read them""; note: ""could not read his written orders""; quote: ""the ignorance and incompetency of the switchman, Bernard Kane"".",Add fact rows with quotes for the illiteracy and the acquittal.

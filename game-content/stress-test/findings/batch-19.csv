@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-19-F01,19-002,quote support,low,what_came_out_later,The quoted phrase in the summary and note has no fact row.,"""first head-on collision to result in passenger fatalities"" appears in both, with no matching fact.",Add a fact row holding the quote.

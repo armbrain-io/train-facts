@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+141-S01,141-001,content,medium,summary; how_it_ended,"The story stops before its ending. The elephant stands in the way but nothing says what happened, and how_it_ended is blank.","Log: ""opened page is an excerpt that breaks off"". From general knowledge, not checked: a marker at Teluk Intan says the elephant charged and derailed the train on 17 September 1894 and was buried there.","Open the fuller source already listed in the log, then add the day and ending."
+141-S02,141-001,quote support,low,summary,The calf killed earlier at the same spot has no fact row.,The sentence is quoted only in the decisions log,Move the quote into batch-141-facts.

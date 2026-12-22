@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+161-S01,161-001,sums,low,killed,"A train ""totally lost"" with more than 100 aboard has a blank death count, and the summary does not say the toll was not given.","Notes: later accounts ""say all 200 aboard died"" (Wikipedia, not in the facts)",Say in the summary that the statement gave no death toll; add a marked later figure as its own fact.
+161-S02,161-001,content,low,article NA-161-001,"The article dated the day of the storm already reports the train lost and full, which the data shows only from a statement two months later.",issue_date 1964-12-23; only source is the parliamentary answer of 19 February 1965,"Move the issue date later, or write only of the storm and no word from the train."

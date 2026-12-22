@@ -1,0 +1,5 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+158-S01,158-001;158-002,dates,medium,first_reported,"The New Zealand reprint is given as the first report, but the quote says it is a Times article written seven weeks earlier.","first_reported ""1895-10-08, Poverty Bay Herald""; quote ""A special correspondent of the Times, writing on August 20th""","Write ""The Times, London, August 1895 (not opened); reprinted 1895-10-08""."
+158-S02,158-001,sums,low,west_coast_time,"Leaving at 8 p.m. and arriving at 5.16 a.m. is 556 minutes, not 555. The other run is right: 8 p.m. to 4.58 is 538.","""reached at 5.16, 540 miles in 555 minutes""",Keep the quote and note the one-minute difference in the source.
+158-S03,158-003;158-004,content,low,railroad,"The field holds a train description, not a railroad.","""Johannesburg-Durban express""; ""First express from Invercargill""",Leave blank unless a source names the company.
+158-S04,158-004,quote support,low,summary,"The three covered horses, the two middle planks and the culvert have no fact row.","Facts hold only the date, six miles, surfacemen and six minutes late",Add quotes.

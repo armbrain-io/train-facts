@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-31-F01,31-005,quote support,high,railroad,The fact row cites the newspaper for a company name that the checker did not find there.,"Check file: ""the railway's name is missing from the page's text ... railroad field left as is, not confirmed by the page words"".",Mark as inferred from the Liverpool to Manchester route.
+batch-31-F02,31-009,quote support,high,railroad,"The company is a guess, but the fact row cites the newspaper for it.","railroad = ""London and Birmingham Railway"" cited to The Spectator; decisions: ""the railway is not named in the quotes returned; London and Birmingham is inferred from Tring station"".","Mark as ""(inferred from Tring station)"" in the record and the fact."
