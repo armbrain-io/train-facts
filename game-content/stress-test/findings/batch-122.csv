@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+122-S01,122-001;122-002,quote support,low,event_date,The quotes beside the year do not give a year; it is the print year.,"122-001 quotes the chaplain leaving Norwich Cathedral; 122-002 quotes ""until a few weeks ago Mr Michael Grace"". The trips may be earlier.","Note ""year of print; day of the event not stated""."
+122-S02,122-001,quote support,low,what_came_out_later,"Blown bridges and cut wires are mentioned but are in no fact row, and the field holds a researcher remark.","""Not looked up; the bridges blown and wires cut suggest more than simple robbery""",Add a fact row with the quote and move the opinion to the log.

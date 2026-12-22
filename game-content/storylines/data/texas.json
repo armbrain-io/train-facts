@@ -192,7 +192,7 @@
    "01-007": "39fdc81070",
    "01-015": "6bac4370ba",
    "01-016": "9dd994769d",
-   "01-010": "6a3b2376ca",
+   "01-010": "c4ba30b20b",
    "01-030": "30e89a5ee8",
    "02-002": "a45ce1d155"
   },
@@ -384,7 +384,7 @@
    "01-038": "05b62fedf4",
    "01-032": "9e9b59d5c1",
    "01-003": "964b3ad2b2",
-   "01-029": "1032e31038"
+   "01-029": "07d1d054f4"
   },
   "chapters": [
    {
@@ -619,21 +619,19 @@
   "kind": "campaign",
   "title": "A Cot in the House, Crooked Track to Fort Worth",
   "premise": "The Texas and Pacific's deadline to reach Fort Worth is tied to the end of the legislative session. A sick legislator is carried in to vote against going home, and the track is thrown down on a dirt road in time. Five years on, the same company is far to the west, meeting the Southern Pacific's Texas line in the desert and running trains into El Paso.",
-  "link_basis": "All five records name the Texas and Pacific Railway. Two describe the same Fort Worth deadline, and two describe the same El Paso connection.",
+  "link_basis": "All four records name the Texas and Pacific Railway. Two describe the same Fort Worth deadline, and two describe the same El Paso connection.",
   "record_ids": [
    "03-007",
    "03-006",
    "03-013",
-   "03-016",
-   "03-015"
+   "03-016"
   ],
   "source_status": "unchecked",
   "source_hash": {
    "03-007": "fb9277c3ed",
-   "03-006": "ed84b4a403",
+   "03-006": "6860a7a0ac",
    "03-013": "9482e81e77",
-   "03-016": "3c885ed938",
-   "03-015": "3a571f8b1d"
+   "03-016": "3c885ed938"
   },
   "chapters": [
    {
@@ -646,25 +644,19 @@
     "order": 2,
     "record_id": "03-006",
     "card_id": "EC-03-006",
-    "beat": "Engine No. 20 crosses into Fort Worth at 11:23 in the morning, over track thrown down on a dirt road to beat the deadline. Lay rough track and win the date, then pay to rebuild it, or build well and risk being late."
+    "beat": "The first train runs into Fort Worth at 11:23 in the morning, over track thrown down on a dirt road to beat the deadline. Lay rough track and win the date, then pay to rebuild it, or build well and risk being late."
    },
    {
     "order": 3,
     "record_id": "03-013",
     "card_id": "EC-03-013",
-    "beat": "The Southern Pacific's Texas company, building east, meets the Texas and Pacific at Sierra Blanca, giving El Paso its first rail link to the east. Two builders now share the desert. Agree to share the rails into town, or lay a costly second line beside them."
+    "beat": "The Southern Pacific's Texas company, building east, meets the Texas and Pacific at Sierra Blanca, giving El Paso a rail link across Texas. Two builders now share the desert. Agree to share the rails into town, or lay a costly second line beside them."
    },
    {
     "order": 4,
     "record_id": "03-016",
     "card_id": "EC-03-016",
     "beat": "Texas and Pacific trains begin running into El Paso on New Year's Day. Southern Pacific sleeping cars stop at Deming, where passengers for El Paso change to a Texas and Pacific sleeper. Bargain for a car that runs through, or make the change so pleasant that nobody minds."
-   },
-   {
-    "order": 5,
-    "record_id": "03-015",
-    "card_id": "EC-03-015",
-    "beat": "An eastbound freight is wrecked near Forney, destroying the engine and seven stock cars. Brakeman Nelson Allison is killed and two men are hurt, yet the line opens again by 3 a.m. Hurry the wreck crew, or hold trains until you know what went wrong."
    }
   ],
   "recurring": [
@@ -713,10 +705,10 @@
   "source_status": "unchecked",
   "source_hash": {
    "03-009": "1d85a2baa1",
-   "03-008": "786b813f1d",
+   "03-008": "70cde0d4fe",
    "03-010": "14723df0b1",
    "03-018": "d657668ce8",
-   "03-014": "2f8236aef6"
+   "03-014": "30ccfaedac"
   },
   "chapters": [
    {
@@ -747,7 +739,7 @@
     "order": 5,
     "record_id": "03-014",
     "card_id": "EC-03-014",
-    "beat": "Two crews meet near the Pecos and Thomas Pierce drives a silver spike to finish the line between San Antonio and El Paso. Mayor Joseph Magoffin of El Paso telegraphs his congratulations. Choose who swings your last hammer: the banker, the governor, or the track gang."
+    "beat": "Two crews meet near the Pecos and Thomas Pierce drives a silver spike to finish the line between San Antonio and El Paso. Mayor Joseph Magoffin of El Paso telegraphs that the town has long looked forward to the day. Choose who swings your last hammer: the banker, the governor, or the track gang."
    }
   ],
   "recurring": [
@@ -789,7 +781,7 @@
   "storyline_id": "SL-texas-10",
   "kind": "recurring-character",
   "title": "El Paso, the Town Where the Lines Meet",
-  "premise": "At the start of May 1881 El Paso has no railroad. By the next New Year it has three, and in 1884 through cars from Mexico City roll in. A decade later the town uses that crossroads in its own way: its citizens charter a train for jobless marchers stranded in the desert.",
+  "premise": "At the start of May 1881 El Paso has no railroad. By the next New Year it has three, and in 1884 through cars from Mexico City roll in. A decade later the town uses that crossroads in its own way: its citizens charter a train for jobless marchers stranded on a stopped freight.",
   "link_basis": "El Paso is named in all five records, four of them arrivals by different railroads: the Southern Pacific, Santa Fe, Texas and Pacific, and Mexican Central. The fifth tells what El Paso's citizens did for stranded travelers.",
   "record_ids": [
    "03-011",
@@ -804,7 +796,7 @@
    "03-012": "d83ad24386",
    "03-016": "3c885ed938",
    "03-017": "9a2c4ad271",
-   "04-004": "c8c885ba33"
+   "04-004": "c4205fb949"
   },
   "chapters": [
    {
@@ -835,7 +827,7 @@
     "order": 5,
     "record_id": "04-004",
     "card_id": "EC-04-004",
-    "beat": "Southern Pacific officials leave jobless men bound for Washington on a siding in the desert for three days. Ranchers give cows, Mexican families bring water, and El Paso citizens finally charter a train. Haul the men free, wait for the town to pay, or leave the choice to the governor."
+    "beat": "Southern Pacific officials stop a freight carrying jobless men bound for Washington, 70 miles east of El Paso, and it stands there for three days. Ranchers give cows, Mexican families bring water, and El Paso citizens finally charter a train. Haul the men free, wait for the town to pay, or leave the choice to the governor."
    }
   ],
   "recurring": [
@@ -885,7 +877,7 @@
    "03-002": "45a7bc96d2",
    "03-003": "b164f5e459",
    "03-004": "f955ace925",
-   "03-005": "3635718e54"
+   "03-005": "bd9e03488a"
   },
   "chapters": [
    {
@@ -947,7 +939,7 @@
   "storyline_id": "SL-texas-12",
   "kind": "recurring-character",
   "title": "Rube Burrow Knows the Place",
-  "premise": "Between December 1886 and September 1887 a gang led by Rube Burrow robs four Texas trains. It starts at a water tank on the Fort Worth and Denver City, then turns to the Texas and Pacific. Twice it uses the same trestle at Ben Brook, with the same engineer at the throttle.",
+  "premise": "Between December 1886 and September 1887 a gang led by Rube Burrow robs four Texas trains. It starts at a water tank on the Fort Worth and Denver, then turns to the Texas and Pacific. Twice it uses the same trestle at Ben Brook, with the same engineer at the throttle.",
   "link_basis": "All four records name Rube Burrow and Henderson Bromley. Three are on the Texas and Pacific, and one record says it was the same place and the same engineer as the robbery before it.",
   "record_ids": [
    "04-006",
@@ -957,10 +949,10 @@
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "04-006": "3754f96530",
-   "04-007": "2f1175df04",
-   "04-008": "b2d1657dd6",
-   "04-009": "878b7d86d1"
+   "04-006": "1154d53c9c",
+   "04-007": "fdff6d34f5",
+   "04-008": "7f48fdb9a9",
+   "04-009": "e48cdc9934"
   },
   "chapters": [
    {
@@ -1033,7 +1025,7 @@
   "source_status": "unchecked",
   "source_hash": {
    "04-005": "f2d5d6f957",
-   "04-011": "482d585e55",
+   "04-011": "f534f91fda",
    "04-012": "3e6e4ae327",
    "05-003": "79e8d75d77"
   },
@@ -1114,10 +1106,10 @@
   "source_status": "unchecked",
   "source_hash": {
    "03-001": "c146329170",
-   "04-001": "69916888f5",
-   "04-003": "494c2fb6db",
+   "04-001": "d2332da5ea",
+   "04-003": "28f4413bef",
    "05-002": "9c24cc1415",
-   "06-003": "a5af064739"
+   "06-003": "0c4d1ca23c"
   },
   "chapters": [
    {

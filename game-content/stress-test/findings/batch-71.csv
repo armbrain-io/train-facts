@@ -1,0 +1,8 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+71-S01,71-018,quote support,medium,summary,"None of the striking figures has a fact row: 125 pesos spent for 100 earned, and freight taking 100 days for 430 miles. Two headline ideas rest on them.","No money or distance fact; ideas ""Spend 125, Earn 100"" and ""Freight Arrives After 100 Days""",Add facts with quotes for both.
+71-S02,71-018,quote support,low,what_was_known_that_day,The 222 engines waiting for repair and 195 to be withdrawn have no fact row.,Writing notes only,Add the quote.
+71-S03,71-002,quote support,low,summary,"That a bandit set the tunnel on fire has no quote, though the summary states it as fact from a first cable.","Quote: ""reported to have run into a burning tunnel""","Quote the line on the bandit and keep ""reported""."
+71-S04,71-004,quote support,low,summary,The candidates for governor on board have no fact row.,"Headline idea ""Would-Be Governors Aboard Wrecked Train""",Add the quote.
+71-S05,71-004;71-015,dates,low,event_date,"The day is worked out from ""last night"" or ""yesterday"", but the cable date is not in the facts, so it cannot be tested there.","71-004 printed 1936-04-09, ""last night""; 71-015 printed 1964-12-22, ""yesterday""",Store the cable datelines.
+71-S06,71-012,sums,low,killed; injured,Casualties are known but the record shows none.,"Notes: ""with several casualties""; killed and injured blank","Write ""several casualties, number not given""."
+71-S07,71-003;71-012;71-014,content,low,event_type,"Three attacks on trains are typed two ways, and two of them as wrecks.",71-003 and 71-014 wreck; 71-012 scandal,Use one type for attacks and robberies.

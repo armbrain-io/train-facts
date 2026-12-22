@@ -5,3 +5,4 @@ finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 107-S04,107-013,sums,low,summary,Seventeen years does not match the date the source gives for the start of works.,"""Diecisiete años han pasado""; log: works began 23 June 1863, ""nearer eighteen years""",Add the start date as a fact.
 107-S05,107-013,dates,low,reports,The only report quoted was printed before the opening it is attached to.,"La Ilustración Gallega y Asturiana, 1881-04-18; event 1881-06-09",Note that it is background.
 107-S06,107-009;107-010,content,low,people_named,Possibly one man under two names.,"""José R. Ballesteros (engineer)"" and ""Mr. Ballester (head of the railway company)""",Check the source.
+107-S07,107-019,quote support,medium,how_it_ended,The claim about the stand-in driver and the company's answer has no quote.,"""Talk blamed a stand-in driver""; the only quotes cover the date, the dead and the injured.",Quote both sides.

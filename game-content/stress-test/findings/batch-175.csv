@@ -1,3 +1,6 @@
 finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 175-S01,175-001,dates,medium,first_reported,The date is a guess; the source says only that the story came out soon after.,"""about 1874-05-30""; quote ""published soon thereafter in the Hawk Eye""",Leave the day out.
 175-S02,175-001,dates,low,event_date,"Sources disagree on the time of day, but only the log says so.","Fact: ""at about 11 a.m.""; log: the article says ""Friday afternoon""",Add both as facts.
+175-S03,175-005,content,low,event_type; killed,"A bridge collapse that dropped a locomotive into a creek is filed as daily life, and the record says nothing about the crew.","""the locomotive had toppled into the swollen stream""; killed blank; no mention of the crew","State what the source says of the crew, or that it says nothing."
+175-S04,175-007,content,low,country,"The country is Britain here and United Kingdom in other batches, so a filter will miss it.",175-007 country = Britain; 116-003 country = United Kingdom,Use United Kingdom.
+175-S05,175-006,dates,low,event_date,The day and month are unknown and the year is taken from the print date. The summary does not say so.,"""One afternoon recently""; New Zealand Herald, 3 October 1885","Say ""reported in October 1885""."

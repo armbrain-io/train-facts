@@ -1,0 +1,4 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+143-S01,143-007,quote support,low,summary,"The first half of the story, that the matches were in aid of the wreck's victims, is not in the fact quotes for the date, place or score.","""Ketiga tim tersebut bermain di Lapangan Ikada""",Quote the line on the benefit.
+143-S02,143-004;143-005,dates,low,event_date,"The day rests on ""yesterday"" but the cable date is not kept. Counting from the print date gives a day later.","143-004 printed 1947-10-02, stored 1947-09-30; 143-005 printed 1949-10-11, stored 1949-10-09",Store the datelines that show the extra day.
+143-S03,143-006,quote support,low,summary,"The cause given in the summary, a train waiting on a climb for a second engine, has no quote.","Quotes give ""a coupling broke and four cars dived into a ravine""",Add the quote on the second engine.

@@ -1,0 +1,909 @@
+[
+ {
+  "storyline_id": "SL-europe-more-01",
+  "kind": "campaign",
+  "title": "Seventeen Years to Ourense",
+  "premise": "A railway from Vigo toward Ourense reaches its opening day in 1881, seventeen years after works began. A tunnel falls in, a test train stalls on the viaduct, a watchman dies and one halt matters because of a ferry. The player finishes what others stopped believing in.",
+  "link_basis": "All nine records name the Medina del Campo-Zamora and Orense-Vigo Railway and follow its line from Vigo to Ourense.",
+  "record_ids": [
+   "107-005",
+   "107-006",
+   "107-007",
+   "107-008",
+   "107-009",
+   "107-010",
+   "107-011",
+   "107-012",
+   "107-013"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "107-005": "ad06bbba4e",
+   "107-006": "d3b3f5da5f",
+   "107-007": "484a9fc75e",
+   "107-008": "04419d8401",
+   "107-009": "f331bd94f1",
+   "107-010": "5b97ae87b8",
+   "107-011": "9a70537452",
+   "107-012": "158fe36fec",
+   "107-013": "c722108eb3"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "107-005",
+    "card_id": "EC-107-005",
+    "beat": "Manager Antonio Cantero takes an engine over the nine kilometers of new track to Redondela and is reported well satisfied. Game hook: open this short piece to earn fares, or keep it for hauling rails."
+   },
+   {
+    "order": 2,
+    "record_id": "107-006",
+    "card_id": "EC-107-006",
+    "beat": "An engine crosses the great Redondela viaduct for the first time, carrying material, and returns the same afternoon. Game hook: publish the feat to calm investors, or say nothing until a full test."
+   },
+   {
+    "order": 3,
+    "record_id": "107-007",
+    "card_id": "EC-107-007",
+    "beat": "Part of the Valos tunnel falls in. Nobody is killed, and the company hands the job from Carlos Vaquero to Bartolomé Peña. Game hook: change contractors and lose weeks, or keep the one who knows the rock."
+   },
+   {
+    "order": 4,
+    "record_id": "107-008",
+    "card_id": "EC-107-008",
+    "beat": "To prove the viaduct an engine pulls 22 loaded vehicles, stalls for want of steam and needs a second engine. Game hook: count it as a pass, or repeat the whole test tomorrow in front of the inspector."
+   },
+   {
+    "order": 5,
+    "record_id": "107-009",
+    "card_id": "EC-107-009",
+    "beat": "The first 37 km open from Vigo to Guillarei, with fares printed in the paper. Game hook: set a low third-class fare to fill the train, or a high first-class fare to impress the bank."
+   },
+   {
+    "order": 6,
+    "record_id": "107-010",
+    "card_id": "EC-107-010",
+    "beat": "Every train is ordered to stop at the little halt of Cerquido, where travellers for Portugal leave by coach and ferry. Game hook: build a shelter and run your own ferry, or leave the trade to the boatmen."
+   },
+   {
+    "order": 7,
+    "record_id": "107-011",
+    "card_id": "EC-107-011",
+    "beat": "While the Salvaterra extension is being opened, watchman José Rouco is struck at Porriño as he shuts a carriage door. He dies hours later. Game hook: halt the celebrations, support his family and change how doors are closed."
+   },
+   {
+    "order": 8,
+    "record_id": "107-012",
+    "card_id": "EC-107-012",
+    "beat": "The rails reach the bridge at Ribadavia and the town turns out to greet the locomotive. Game hook: stay for the feast and lose a day, or push on while the weather holds."
+   },
+   {
+    "order": 9,
+    "record_id": "107-013",
+    "card_id": "EC-107-013",
+    "beat": "A special train carries the board from Vigo and the whole line opens at Ourense. A magazine has noted how long the works took. Game hook: invite those who built the first mile, or only those who paid for the last."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Antonio Cantero",
+    "real": true,
+    "note": "Company manager, 107-005."
+   },
+   {
+    "name": "Bartolomé Peña",
+    "real": true,
+    "note": "Contractor who finished the Valos tunnel, 107-007."
+   },
+   {
+    "name": "José Rouco",
+    "real": true,
+    "note": "Telegraph watchman killed at Porriño, 107-011."
+   },
+   {
+    "name": "Carmiña Loureiro",
+    "real": false,
+    "note": "Invented for the game; not in any record. A water carrier on the first works who is a grandmother by opening day."
+   }
+  ],
+  "ending_hooks": [
+   "The Long Promise Kept: the first gang rides the first train to Ourense.",
+   "The Ferry Halt: Cerquido grows richer than the terminus.",
+   "Eighteen Years: one more delay, and one fewer accident."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-02",
+  "kind": "rivalry",
+  "title": "Pontevedra Opens, the Press Is Not Amused",
+  "premise": "In 1884 the Redondela to Pontevedra line gets dynamite, garlands and a blessing, and then a newspaper war over who was invited. The player learns that an opening day can be lost at the guest list.",
+  "link_basis": "All three records concern the opening of the Redondela-Pontevedra line in May to July 1884.",
+  "record_ids": [
+   "107-001",
+   "107-002",
+   "107-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "107-001": "9d5a65ed4d",
+   "107-002": "0c3f07e3ff",
+   "107-003": "0fb3ec941f"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "107-001",
+    "card_id": "EC-107-001",
+    "beat": "A trial train arrives before a crowd put at 5,000 to 6,000. The people stand silent until the charity-house band strikes up a muiñeira. Game hook: hire bands for every town on the line, or let the engine speak for itself."
+   },
+   {
+    "order": 2,
+    "record_id": "107-002",
+    "card_id": "EC-107-002",
+    "beat": "After several postponements the line opens with engine No. 52 in flags and laurel, a roadside blessing and a banquet. Game hook: spend on the banquet for officials, or give free rides to the crowd."
+   },
+   {
+    "order": 3,
+    "record_id": "107-003",
+    "card_id": "EC-107-003",
+    "beat": "A Pontevedra paper prints a special number attacking the company over its press invitations and mocks a rival's report. Game hook: apologise and lay on a second press train, or trust that public service will answer the critics."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Ricardo Catarineu",
+    "real": true,
+    "note": "Company managing director on the trial train, 107-001."
+   },
+   {
+    "name": "Pontevedra",
+    "real": true,
+    "note": "Name of engine No. 52, 107-002."
+   },
+   {
+    "name": "Brais Outeiro",
+    "real": false,
+    "note": "Invented for the game; not in any record. A junior reporter for an invented weekly who walks to the opening because no one sent him a ticket."
+   }
+  ],
+  "ending_hooks": [
+   "Everyone Invited: your second press train gets the best notices.",
+   "The Special Number: the feud sells papers and, oddly, tickets.",
+   "The Band Plays On: people forget the banquet and remember the tune."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-03",
+  "kind": "rivalry",
+  "title": "Bagpipes at the Engine Works",
+  "premise": "In January 1891 a strike grips the North British Railway. A driver is piped to work by a jeering crowd, another brings his express in with a broken collarbone and the company feeds men in camps. By March the Lords are arguing over the bill. The player looks for a way to end it.",
+  "link_basis": "All five records concern the Scottish railway strike of January 1891 on the North British Railway and its aftermath in the Lords.",
+  "record_ids": [
+   "153-025",
+   "153-023",
+   "153-024",
+   "153-026",
+   "153-028"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "153-025": "39f1361e17",
+   "153-023": "1f8b181d91",
+   "153-024": "f4f8d67ce0",
+   "153-026": "fdcaaca561",
+   "153-028": "f96924896b"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "153-025",
+    "card_id": "EC-153-025",
+    "beat": "The company turns its engine works into a camp, with 180 beds at Cowlairs and cooks feeding 270 men who will not strike. Game hook: pay for beds to keep trains running, or pay for shorter hours and send the beds back."
+   },
+   {
+    "order": 2,
+    "record_id": "153-023",
+    "card_id": "EC-153-023",
+    "beat": "Driver David Marshall is followed to the works by a jostling crowd with a piper. A lord says a Scottish driver can hardly be frightened by bagpipes. Game hook: ask for police, bring him in by train, or send him home on pay."
+   },
+   {
+    "order": 3,
+    "record_id": "153-024",
+    "card_id": "EC-153-024",
+    "beat": "A stone breaks driver George Mitchell's collarbone as his express passes under Cadder Bridge. He brings the train in safely. Game hook: screen the cabs, watch the bridges, or stop the expresses until tempers cool."
+   },
+   {
+    "order": 4,
+    "record_id": "153-026",
+    "card_id": "EC-153-026",
+    "beat": "Somebody moves the points and an engine runs into another. Nobody is caught. Game hook: you do not know who did it, so accuse no one. Lock the points, or put a man at each box from both sides."
+   },
+   {
+    "order": 5,
+    "record_id": "153-028",
+    "card_id": "EC-153-028",
+    "beat": "Lord Wemyss puts the cost at about a million pounds in lost trade and scolds a marquess for sending the strikers £25. Game hook: publish what the strike cost and what the hours would have cost, or bury both figures."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "North British Railway",
+    "real": true,
+    "note": "The company in all five records."
+   },
+   {
+    "name": "George Mitchell",
+    "real": true,
+    "note": "Driver hurt at Cadder Bridge, 153-024."
+   },
+   {
+    "name": "David Marshall",
+    "real": true,
+    "note": "Driver followed by the crowd, 153-023."
+   },
+   {
+    "name": "Isla Rennie",
+    "real": false,
+    "note": "Invented for the game; not in any record. A camp cook at Cowlairs with a brother outside the gate; she feeds one and writes to the other."
+   }
+  ],
+  "ending_hooks": [
+   "Shorter Hours: you settle for less than the strike was costing each day.",
+   "The Camp Stays: trains run and the works never quite feels like home again.",
+   "The Piper's Fee: you hire him for the peace party."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-04",
+  "kind": "campaign",
+  "title": "Tsarskoye Selo: Horses, Steam and Strauss",
+  "premise": "Russia's Tsarskoye Selo Railway starts with horses in 1836 and learns everything as it goes: steam, a timetable, one-way running after a collision, a telegraph that will not work, smoking trains and summer concerts at the end of the line. The player invents a railway's habits.",
+  "link_basis": "All eight records are about the Tsarskoye Selo Railway between 1836 and 1857.",
+  "record_ids": [
+   "145-001",
+   "145-002",
+   "145-003",
+   "145-004",
+   "145-005",
+   "145-006",
+   "145-007",
+   "145-008"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "145-001": "927863d210",
+   "145-002": "8ac0beaa70",
+   "145-003": "515dcc56a6",
+   "145-004": "38129d9811",
+   "145-005": "cc2798b87e",
+   "145-006": "04cd69aedf",
+   "145-007": "197b6ed188",
+   "145-008": "b621fd3bc7"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "145-001",
+    "card_id": "EC-145-001",
+    "beat": "On a Sunday, trains of two carriages run to Pavlovsk behind horses, before any steam tests. Game hook: the track is ready and the engines are not. Carry the curious now, or keep the surprise."
+   },
+   {
+    "order": 2,
+    "record_id": "145-002",
+    "card_id": "EC-145-002",
+    "beat": "The railway opens, and the first regular train makes its trip in 35 minutes. Game hook: tell the public the best time you can do, or the time you can do every day."
+   },
+   {
+    "order": 3,
+    "record_id": "145-003",
+    "card_id": "EC-145-003",
+    "beat": "The horses go and steam takes over. Almost 14,000 passengers travel that month. Game hook: sell the horses, or keep a few for the day an engine fails."
+   },
+   {
+    "order": 4,
+    "record_id": "145-004",
+    "card_id": "EC-145-004",
+    "beat": "A fixed timetable begins: five trips a day between nine in the morning and ten at night. Game hook: keep the timetable even with empty seats, or go back to leaving when full."
+   },
+   {
+    "order": 5,
+    "record_id": "145-005",
+    "card_id": "EC-145-005",
+    "beat": "Two trains meet head-on, and afterwards trains run only one way at a time. Sources disagree on the year. Game hook: accept fewer trains and safe running, or pay for a second track."
+   },
+   {
+    "order": 6,
+    "record_id": "145-006",
+    "card_id": "EC-145-006",
+    "beat": "The electric telegraph, put in three years before, breaks down so often that it is taken out. Game hook: keep mending the new device, or return to flags and wait for a better one."
+   },
+   {
+    "order": 7,
+    "record_id": "145-007",
+    "card_id": "EC-145-007",
+    "beat": "Johann Strauss II and his orchestra begin their summers at Pavlovsk, at the end of the line. Game hook: a concert hall fills evening trains. Pay for the orchestra, or for more carriages home."
+   },
+   {
+    "order": 8,
+    "record_id": "145-008",
+    "card_id": "EC-145-008",
+    "beat": "Smoking trains are introduced. The source does not say how the arrangement works. Game hook: you must decide. Set aside carriages, whole trains, or only the open platforms."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Tsarskoye Selo Railway",
+    "real": true,
+    "note": "The railway in all eight records."
+   },
+   {
+    "name": "Johann Strauss II",
+    "real": true,
+    "note": "Played summers at Pavlovsk from 1856, 145-007."
+   },
+   {
+    "name": "Foma the Coachman",
+    "real": false,
+    "note": "Invented for the game; not in any record. He drives the horses on the first Sunday and later collects tickets for the concerts."
+   }
+  ],
+  "ending_hooks": [
+   "The Last Waltz Train: music earns more than the fares ever did.",
+   "First Rules: other railways copy your timetable, bell and one-way staff.",
+   "The Horse Returns: on snowy days Foma still gets you there."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-05",
+  "kind": "campaign",
+  "title": "After Mönchenstein: Every Bridge Under Suspicion",
+  "premise": "In June 1891 an iron bridge falls into the Birs under a Jura-Simplon train. Experts cannot yet say why, managers defend the clearing of the wreck and another railway inspects every bridge it owns. The player inherits a network where nobody knows which bridge is next.",
+  "link_basis": "All three records concern the Mönchenstein bridge collapse and its immediate consequences in June 1891.",
+  "record_ids": [
+   "95-003",
+   "95-002",
+   "95-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "95-003": "044ad6871a",
+   "95-002": "f779b9dce0",
+   "95-001": "fb200d9137"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "95-003",
+    "card_id": "EC-95-003",
+    "beat": "The North-East railway orders an immediate inspection of all its iron bridges, and the canton of Bern does much the same. Game hook: stop trains on every bridge until it is seen, or inspect the oldest first and keep running."
+   },
+   {
+    "order": 2,
+    "record_id": "95-002",
+    "card_id": "EC-95-002",
+    "beat": "Professors Ritter and Tetmayer report that iron quality, design and a derailment are all possible causes. Part of the wreck is still under water. Game hook: wait for certainty, or strengthen everything against all three."
+   },
+   {
+    "order": 3,
+    "record_id": "95-001",
+    "card_id": "EC-95-001",
+    "beat": "A manager defends how the wreck is being cleared. Director Marti puts the dead at 72, and critics ask why he was not at the scene. Game hook: go to the river yourself, open the books, or answer by letter."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Ritter",
+    "real": true,
+    "note": "Professor and investigator, 95-002."
+   },
+   {
+    "name": "Tetmayer",
+    "real": true,
+    "note": "Professor and investigator, 95-002."
+   },
+   {
+    "name": "Jura-Simplon",
+    "real": true,
+    "note": "The railway whose bridge fell."
+   },
+   {
+    "name": "Verena Amsler",
+    "real": false,
+    "note": "Invented for the game; not in any record. A draughtswoman who redraws every bridge on the line and pencils in one question on each."
+   }
+  ],
+  "ending_hooks": [
+   "The Bridge Book: every span has a file, a load and a date, open to anyone.",
+   "Three Causes, Three Cures: the answer comes late, but your bridges are already stronger.",
+   "The Slow Order: trains crawl for a year and no one complains."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-06",
+  "kind": "campaign",
+  "title": "Baden Writes the Rules",
+  "premise": "Baden's first state railway runs trials in 1840, prints strict rules for passengers and pushes on toward Karlsruhe by 1843. The player decides how the public should behave on something no one has ridden before.",
+  "link_basis": "All three records concern the Baden State Railway between Mannheim, Heidelberg and Karlsruhe, 1840 to 1843.",
+  "record_ids": [
+   "97-001",
+   "97-002",
+   "97-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "97-001": "8663c65b07",
+   "97-002": "cbb04e0ae1",
+   "97-003": "98d4d8d571"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "97-001",
+    "card_id": "EC-97-001",
+    "beat": "A commission reports that an engine on trial takes about 15 minutes over a distance the mail coach needs two hours for. The bill keeps rising. Game hook: use the speed to win more money, or answer the cost first."
+   },
+   {
+    "order": 2,
+    "record_id": "97-002",
+    "card_id": "EC-97-002",
+    "beat": "Rules appear: tickets half an hour ahead, two warning bells, no dogs, and nobody may question the engine driver. Game hook: write your own five rules. Each one you add prevents trouble and annoys somebody."
+   },
+   {
+    "order": 3,
+    "record_id": "97-003",
+    "card_id": "EC-97-003",
+    "beat": "The Karlsruhe line is set to open, at first only for passengers and their baggage. At Weingarten the track guard is given the ticket office as well. Game hook: open early with people doing two jobs, or wait until each post is filled."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Ferdinand Dietz",
+    "real": true,
+    "note": "Railway engineer named in 97-003."
+   },
+   {
+    "name": "Erasmus Scheyrer",
+    "real": true,
+    "note": "Postmaster and head of the Heidelberg railway office, 97-003."
+   },
+   {
+    "name": "Herr Knopf",
+    "real": false,
+    "note": "Invented for the game; not in any record. A traveller with a dog under his coat who questions every driver he meets."
+   }
+  ],
+  "ending_hooks": [
+   "Rule Six: Be Kind: the shortest rule book in Germany works best.",
+   "The Guard of Weingarten: one man runs a station so well you copy him everywhere.",
+   "The Second Bell: trains leave exactly on time, with half the passengers."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-07",
+  "kind": "rivalry",
+  "title": "One in the Morning: The Dutch Strikes of 1903",
+  "premise": "A sudden strike stops Amsterdam's trains in January 1903. Tram men at The Hague stop too and win terms of their own. In April a call goes out at one in the morning for the whole country. The player gets two warnings before the third stoppage.",
+  "link_basis": "All three records describe linked railway and steam-tram stoppages in the Netherlands from January to April 1903.",
+  "record_ids": [
+   "154-002",
+   "154-003",
+   "154-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "154-002": "0516f84fea",
+   "154-003": "bfe900e057",
+   "154-001": "143925ce74"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "154-002",
+    "card_id": "EC-154-002",
+    "beat": "A strike halts trains at Amsterdam and is over by 1 February. The socialist daily Het Volk, which backs the strikers, apologises to readers because its own papers are late. Game hook: use the calm to talk, or to prepare."
+   },
+   {
+    "order": 2,
+    "record_id": "154-003",
+    "card_id": "EC-154-003",
+    "beat": "Steam tram men stop work in support, then stay out for something of their own. After one more day they win much on pay, hours and pensions. Game hook: settle fast on a small line, knowing the big one is watching."
+   },
+   {
+    "order": 3,
+    "record_id": "154-001",
+    "card_id": "EC-154-001",
+    "beat": "Union meetings at one in the morning call a national strike, and the first trains cannot leave on time. Game hook: you have until dawn. Offer talks, run a skeleton service, or close and keep everyone safe."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Otterspoor",
+    "real": true,
+    "note": "Named in the tram stoppage, 154-003."
+   },
+   {
+    "name": "Ter Laan",
+    "real": true,
+    "note": "Named in the tram stoppage, 154-003."
+   },
+   {
+    "name": "Griet Vos",
+    "real": false,
+    "note": "Invented for the game; not in any record. A newspaper seller at the station who is late whenever the trains are."
+   }
+  ],
+  "ending_hooks": [
+   "The Tram Men's Bargain: one quick fair deal becomes the national pattern.",
+   "Dawn Service: a handful of trains carry milk, mail and nobody's flag.",
+   "Third Time: the country stops, and starts again under new rules."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-08",
+  "kind": "rivalry",
+  "title": "Nights Away From Home: Footplate Disputes of 1954 and 1955",
+  "premise": "British Railways faces its enginemen twice in two years: first over nights lodging away, then over pay compared with other grades. Even after the 1955 strike some workmates will not speak. The player finds that ending a dispute is not the same as healing it.",
+  "link_basis": "All three records concern British Railways footplate crews in disputes between May 1954 and July 1955.",
+  "record_ids": [
+   "153-018",
+   "153-022",
+   "153-019"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "153-018": "e2125a42f4",
+   "153-022": "44d594c2d3",
+   "153-019": "73929404cb"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "153-018",
+    "card_id": "EC-153-018",
+    "beat": "Nine in ten Western Region enginemen at three depots stay away rather than accept more nights lodging away, though their unions had agreed the plan. Game hook: redraw the timetable so crews sleep at home, or improve the lodgings."
+   },
+   {
+    "order": 2,
+    "record_id": "153-022",
+    "card_id": "EC-153-022",
+    "beat": "Two days before a strike date, the minister tells MPs that talks have failed. The drivers want their pay lead restored and will not meet with the rival union present. Game hook: hold two meetings in two rooms, or insist on one table."
+   },
+   {
+    "order": 3,
+    "record_id": "153-019",
+    "card_id": "EC-153-019",
+    "beat": "Weeks after the strike, drivers who kept working are still shunned by those who did not. The government leaves it to the unions and the railway. Game hook: move people to other depots, pair them in cabs, or give it time."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Sir Walter Monckton",
+    "real": true,
+    "note": "Minister of Labour in 153-018 and 153-022."
+   },
+   {
+    "name": "British Railways",
+    "real": true,
+    "note": "The employer in all three records."
+   },
+   {
+    "name": "Fireman Ted Askew",
+    "real": false,
+    "note": "Invented for the game; not in any record. A young fireman rostered with two drivers who have not spoken to each other for weeks."
+   }
+  ],
+  "ending_hooks": [
+   "Home by Midnight: a new roster costs one train and saves the summer.",
+   "The Silent Cab: two drivers share a flask at last, somewhere past Reading.",
+   "Two Tables: both unions sign, on different days, the same page."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-09",
+  "kind": "recurring-character",
+  "title": "The Queen Changes Trains",
+  "premise": "Queen Victoria rides by rail from 1842 until her coffin goes to Windsor in 1901. She changes at Gloucester because the gauges differ, passes bonfires in Northumberland and is shot at outside Windsor station. The player carries one passenger for a lifetime.",
+  "link_basis": "Queen Victoria is named in all eight records, each of them a railway journey or an arrival at a station.",
+  "record_ids": [
+   "165-001",
+   "165-002",
+   "165-003",
+   "165-004",
+   "165-005",
+   "165-006",
+   "165-009",
+   "165-010"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "165-001": "8c256199fe",
+   "165-002": "fc84309602",
+   "165-003": "d64d1d1dfd",
+   "165-004": "e5968c007d",
+   "165-005": "3d0baa75e4",
+   "165-006": "a37d023668",
+   "165-009": "ff4a75fe17",
+   "165-010": "7a467ee5fd"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "165-001",
+    "card_id": "EC-165-001",
+    "beat": "The Queen takes her first railway trip, from Slough to Paddington behind Phlegethon, with Brunel and Gooch on the engine. Game hook: run slowly to reassure her, or at normal speed to show the public it is safe."
+   },
+   {
+    "order": 2,
+    "record_id": "165-002",
+    "card_id": "EC-165-002",
+    "beat": "Rough seas off Aberdeen make her give up the yacht, and a special train is needed from Perth. Game hook: no time to plan. Clear the line and delay everyone, or fit her between the ordinary trains."
+   },
+   {
+    "order": 3,
+    "record_id": "165-003",
+    "card_id": "EC-165-003",
+    "beat": "Cholera at Perth changes her route south. People light bonfires along the Northumberland line after dark. Game hook: the new route crosses three companies. Borrow engines, or insist on your own all the way."
+   },
+   {
+    "order": 4,
+    "record_id": "165-004",
+    "card_id": "EC-165-004",
+    "beat": "She opens Newcastle's High Level station and the Royal Border Bridge at Berwick on one trip. Game hook: finish the last work in haste for the royal date, or ask the palace to wait."
+   },
+   {
+    "order": 5,
+    "record_id": "165-005",
+    "card_id": "EC-165-005",
+    "beat": "On the Great Northern's first royal journey a small boy in Highland dress gives her flowers, and at Boston the crowd breaks across the rails. Game hook: hold the crowd behind barriers, or stop the train and let them come."
+   },
+   {
+    "order": 6,
+    "record_id": "165-006",
+    "card_id": "EC-165-006",
+    "beat": "The Queen herself has to change trains at Gloucester, where broad gauge meets narrow. Game hook: lay a red carpet between the platforms, or use the embarrassment to win money for one gauge."
+   },
+   {
+    "order": 7,
+    "record_id": "165-009",
+    "card_id": "EC-165-009",
+    "beat": "A man fires a pistol at her carriage outside Windsor station. A bystander stops a second shot and she is unhurt. Game hook: close the station yard at every arrival, or keep it open and post more people."
+   },
+   {
+    "order": 8,
+    "record_id": "165-010",
+    "card_id": "EC-165-010",
+    "beat": "Her last journey runs to Windsor behind a pilot engine. There a horse chilled by the wait will not pull the gun carriage. Game hook: every minute has been planned except this one. Who steps forward, and what do you use?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Queen Victoria",
+    "real": true,
+    "note": "Named in every record, 1842 to 1901."
+   },
+   {
+    "name": "Isambard Kingdom Brunel",
+    "real": true,
+    "note": "Rode the engine on the first trip, 165-001."
+   },
+   {
+    "name": "Prince Albert",
+    "real": true,
+    "note": "Travelled with her in the journeys of 1848 to 1852."
+   },
+   {
+    "name": "Thomas Pell",
+    "real": false,
+    "note": "Invented for the game; not in any record. A lamp boy on the first journey and an old stationmaster on the last."
+   }
+  ],
+  "ending_hooks": [
+   "One Gauge: the Queen's walk at Gloucester does what engineers could not.",
+   "The Royal Handbook: your plans for her trains become the rules for every train.",
+   "The Lamp Boy's Salute: an ordinary railwayman closes the story."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-10",
+  "kind": "recurring-character",
+  "title": "Mr Gladstone's Moving Platform",
+  "premise": "In 1879 and 1880 William Gladstone's train journeys to and from Scotland turn stations into meeting halls. Thousands wait, he speaks, and the timetable suffers. The player runs the train and keeps the platforms safe.",
+  "link_basis": "William Ewart Gladstone is the traveller in all three records of political journeys to and from Scotland.",
+  "record_ids": [
+   "165-007",
+   "165-012",
+   "165-008"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "165-007": "171618b47f",
+   "165-012": "4fac0ee910",
+   "165-008": "05cad87047"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "165-007",
+    "card_id": "EC-165-007",
+    "beat": "The ride north becomes a string of crowded receptions. In Edinburgh an admirer has him step onto two fine wool rugs. Game hook: add minutes to each stop, or run through and disappoint the towns."
+   },
+   {
+    "order": 2,
+    "record_id": "165-012",
+    "card_id": "EC-165-012",
+    "beat": "On the way home he speaks at Wigan, and Chester turns out with torches. Game hook: torches and a packed station are a fire risk. Ask for lanterns, clear the goods shed, or move the crowd outside."
+   },
+   {
+    "order": 3,
+    "record_id": "165-008",
+    "card_id": "EC-165-008",
+    "beat": "About 2,000 wait at Grantham and thousands more at York. The train reaches Edinburgh forty minutes late, and the crowd is still there. Game hook: offer the other party the same service, on the same terms, or refuse both."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "William Ewart Gladstone",
+    "real": true,
+    "note": "The traveller in all three records."
+   },
+   {
+    "name": "Guard Silas Wren",
+    "real": false,
+    "note": "Invented for the game; not in any record. A guard with a green flag, a strict watch and no opinion he will admit to."
+   }
+  ],
+  "ending_hooks": [
+   "Equal Minutes: every party gets the same stop, and both complain.",
+   "The Station Hall: you build a place for meetings, away from the platform edge.",
+   "Forty Minutes Late: the crowd cheers and the freight manager resigns."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-europe-more-11",
+  "kind": "rivalry",
+  "title": "August 1888: Rivals Run for Edinburgh",
+  "premise": "Two groups of British railway companies race their day trains from London to Edinburgh in the summer of 1888. Bookmakers take bets, reporters chase cabs and one side throws away its timetable before a truce is made. The player finds out what speed is worth.",
+  "link_basis": "All three records cover the August 1888 race between the East Coast and West Coast companies from London to Edinburgh.",
+  "record_ids": [
+   "158-010",
+   "158-011",
+   "158-012"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "158-010": "4cbd8f6260",
+   "158-011": "130e6560ad",
+   "158-012": "1c93c6989f"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "158-010",
+    "card_id": "EC-158-010",
+    "beat": "The West Coast companies cut their time on the Bank Holiday to match their rivals. Crowds come to Euston and reporters race along Princes Street in cabs. Game hook: match every cut, or hold your time and sell comfort."
+   },
+   {
+    "order": 2,
+    "record_id": "158-011",
+    "card_id": "EC-158-011",
+    "beat": "The East Coast books a faster arrival, but the West Coast ignores its own timetable at the stops and beats it the same day. The rivals then agree on limits. Game hook: sign the truce, or run one more train first."
+   },
+   {
+    "order": 3,
+    "record_id": "158-012",
+    "card_id": "EC-158-012",
+    "beat": "Two weeks after the truce the East Coast train still arrives eleven minutes better than the best rival time of the month. Then the racing ends. Game hook: keep the fast engine ready, or return it to ordinary work."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "London and North Western",
+    "real": true,
+    "note": "A West Coast company named in the race records."
+   },
+   {
+    "name": "Great Northern",
+    "real": true,
+    "note": "An East Coast company named in the race records."
+   },
+   {
+    "name": "Mabel Crick",
+    "real": false,
+    "note": "Invented for the game; not in any record. A tea-room manager who must serve a trainload in half the usual stop."
+   }
+  ],
+  "ending_hooks": [
+   "The Eight-Hour Peace: both sides agree a time and compete on lunch.",
+   "One More Run: you take the record and lose the truce.",
+   "Tea at Speed: shorter stops lead you to put the kitchen on the train."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ }
+]

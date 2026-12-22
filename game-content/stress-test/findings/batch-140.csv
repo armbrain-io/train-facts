@@ -2,3 +2,6 @@ finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 140-S01,140-001;140-002;140-003;140-004,dates,low,event_date,The months are only cable or print months.,"Log: 140-001 ""could have been the very end of May""",Say so in the summaries.
 140-S02,140-001;140-002;140-003;140-004;140-005,content,low,railroad,"The field names a train, not a railway.","""Mandalay-bound train""; ""Northern Express""",Leave blank or name the company.
 140-S03,140-001,quote support,low,summary,The lifted rails and the dynamite have no fact row.,Not found in batch-140-facts,Add quotes.
+140-S04,140-006;179-001,duplicates,high,record; first_reported,"The same elephant charge is held twice, and the other copy has the earlier paper.","Both: near Ban Klap, morning train from Bangkok, after the Bangkok Times. 140-006: 1908-06-04 as ""earliest report opened""; 179-001: Press, 1908-06-02.",Merge and use 2 June.
+140-S05,140-006;140-013,content,low,railroad,"The field names a train, not a railway.","""Morning train from Bangkok""; ""Mandalay express"".",Leave blank or name the company.
+140-S06,140-013,sums,low,injured; summary,"More people are hurt than the coach is said to have held, with no comment.","""Sixty or seventy third-class passengers""; injured 73.",Note that the two messages do not fit together.

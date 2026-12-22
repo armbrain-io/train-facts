@@ -5,3 +5,6 @@ finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 173-S04,173-001;173-002;173-006,dates,low,event_date,The dates are right but rest on datelines that are only in the log.,"Quotes say ""yestenUy"" (yesterday) and ""yesterday afternoon""; log: datelines Feb. 14 (1883) and Feb. 3 (1910)",Add the datelines to the facts.
 173-S05,173-002;173-007,quote support,low,summary,"Fordell and the oat field (002), and the five lorries and nine pig wagons (007), have no quote.",Not found in batch-173-facts,Add quotes.
 173-S06,173-007,dates,low,event_date,Only the year is given though the log has it to about a week.,"Log: ""about late June or early July 1937 ('during the past week')""",Say so in the summary.
+173-S07,173-013,dates,medium,event_date; place,The quote does not support 15 May or Karonie.,"""PERTH, May 16. Just before the Transcontinental train"" is cut off with no ""yesterday"" and no place name.","Copy the full sentence, and drop to May 1927 if it gives no day."
+173-S08,173-018,quote support,low,killed; summary,"The second dead man, the one who weighed the cane, has no quote.","""Driver Conway was also killed""",Paste the first cable too.
+173-S09,173-015,quote support,low,summary,The eight-pound weight and the part played by two passengers have no quote.,Only the halt near Benaraby and the 18 minutes are quoted.,Add the sentences.

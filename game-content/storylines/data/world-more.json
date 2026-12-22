@@ -521,5 +521,1315 @@
    "ending_hooks",
    "fictional recurring character"
   ]
+ },
+ {
+  "storyline_id": "SL-world-more-07",
+  "kind": "campaign",
+  "title": "The Bridge That Came Last: Uruguay Goes North",
+  "premise": "Uruguay's railways begin with a horse-drawn branch and grow a grand Montevideo station, then push north past the Yi River before the bridge there is finished. Floods come later. The player runs a line with a gap in the middle.",
+  "link_basis": "All six records concern the early railways out of Montevideo and the Central Uruguay Railway, drawn largely from the same 1936 account of its history.",
+  "record_ids": [
+   "125-005",
+   "125-006",
+   "125-010",
+   "125-007",
+   "125-008",
+   "125-009"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "125-005": "b44cbda3af",
+   "125-006": "ee07217583",
+   "125-010": "5c91f3ccad",
+   "125-007": "45b41f8399",
+   "125-008": "1d4624dc6c",
+   "125-009": "4bef70d9cc"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "125-005",
+    "card_id": "EC-125-005",
+    "beat": "By one account the work begins with a horse-drawn branch from Paso del Molino to the Cerro; another dates the start a year later. Game hook: horses are cheap and ready. Open with them now, or wait for an engine."
+   },
+   {
+    "order": 2,
+    "record_id": "125-006",
+    "card_id": "EC-125-006",
+    "beat": "An 18-kilometre branch from Bella Vista to Las Piedras opens on New Year's Day. Game hook: a holiday opening brings crowds but no freight. Run excursions, or sign up farmers first."
+   },
+   {
+    "order": 3,
+    "record_id": "125-010",
+    "card_id": "EC-125-010",
+    "beat": "The Central Station goes up in Montevideo at a cost of £140,265. Game hook: build a station the city will boast of, or a plain shed and forty more wagons."
+   },
+   {
+    "order": 4,
+    "record_id": "125-007",
+    "card_id": "EC-125-007",
+    "beat": "The section from Durazno north to the Rio Negro opens while the bridge over the Yi is still unfinished. Game hook: ferry goods over the river and run trains on both banks, or hold the northern stretch until the bridge is done."
+   },
+   {
+    "order": 5,
+    "record_id": "125-008",
+    "card_id": "EC-125-008",
+    "beat": "The Yi bridge is finished at last, 681 yards long, months after the track beyond it opened. Game hook: send a heavy test train first, or let the waiting traffic across today."
+   },
+   {
+    "order": 6,
+    "record_id": "125-009",
+    "card_id": "EC-125-009",
+    "beat": "Floods wash out track early in the year, and a photograph records the damage. Game hook: rebuild at the same height and reopen quickly, or raise the line and lose the season."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Central Uruguay Railway",
+    "real": true,
+    "note": "Named in the station, Yi bridge and flood records."
+   },
+   {
+    "name": "Bautista Olmos",
+    "real": false,
+    "note": "Invented for the game; not in any record. A ferryman on the Yi whose trade ends when the bridge opens and briefly returns with the floods."
+   }
+  ],
+  "ending_hooks": [
+   "High and Dry: your raised track rides out the next flood.",
+   "The Ferryman's Season: the gap is served so well by boat that towns grow at both landings.",
+   "A Palace and a Puddle: the station shines, and the line beyond it waits for repairs."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-08",
+  "kind": "campaign",
+  "title": "Sangre Grande: Cocoa, Oil and Three Sad Blasts",
+  "premise": "A branch railway reaches Cunapo in Trinidad in 1897 and even changes the place's name. It carries visitors, cocoa and new engines, suffers a fire and a derailment, and closes in 1953 with one schoolboy riding the first train of the last day.",
+  "link_basis": "All seven records are about the Trinidad Government Railway's line to Sangre Grande.",
+  "record_ids": [
+   "128-012",
+   "128-013",
+   "128-015",
+   "128-016",
+   "128-017",
+   "128-018",
+   "128-019"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "128-012": "139928b6f9",
+   "128-013": "137a29a05d",
+   "128-015": "d147479b4a",
+   "128-016": "c23480e45a",
+   "128-017": "dad382a7db",
+   "128-018": "7d55a2abed",
+   "128-019": "48146d8d7a"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "128-012",
+    "card_id": "EC-128-012",
+    "beat": "The governor rides the first train into Cunapo under arches of coconut branches. The station takes the name Sangre Grande and the old name fades. Game hook: you name the station. Keep the village's name, or choose one that looks better on a map."
+   },
+   {
+    "order": 2,
+    "record_id": "128-013",
+    "card_id": "EC-128-013",
+    "beat": "The Earl and Countess of Dudley come by special train for a day out with the governor. Game hook: clear the line for the special and delay the freight, or fit the visitors around the cocoa."
+   },
+   {
+    "order": 3,
+    "record_id": "128-015",
+    "card_id": "EC-128-015",
+    "beat": "One goods train brings 2,600 bags of cocoa to Port of Spain, 1,600 of them from this line. Game hook: buy more wagons on the strength of one good load, or wait to see the next harvest."
+   },
+   {
+    "order": 4,
+    "record_id": "128-016",
+    "card_id": "EC-128-016",
+    "beat": "Oil-burning engine No. 9 catches fire in its shed and a cleaner named Gonzales is badly burned. Game hook: go back to coal, or keep oil and pay for new sheds, drills and safer fittings."
+   },
+   {
+    "order": 5,
+    "record_id": "128-017",
+    "card_id": "EC-128-017",
+    "beat": "A heavy new engine from Canada makes its first working trip after three bridges are finished. Game hook: keep it for goods as the paper promised, or put it on the passenger train and show it off."
+   },
+   {
+    "order": 6,
+    "record_id": "128-018",
+    "card_id": "EC-128-018",
+    "beat": "A goods train leaves the rails between Guanapo and Cumuto, and Guard Julius is hurt. Game hook: slow every train on the branch, or repair this one spot and hope it was the only weak one."
+   },
+   {
+    "order": 7,
+    "record_id": "128-019",
+    "card_id": "EC-128-019",
+    "beat": "The last trains leave and the final engine gives three long blasts. The day's first train had one rider, a schoolboy with a season ticket. Game hook: close on the date set, or find a way to get one boy to school."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Trinidad Government Railway",
+    "real": true,
+    "note": "Operator of the line in every chapter."
+   },
+   {
+    "name": "Gonzales",
+    "real": true,
+    "note": "Engine cleaner burned in the 1920 shed fire, 128-016."
+   },
+   {
+    "name": "Miss Ottoline",
+    "real": false,
+    "note": "Invented for the game; not in any record. A cocoa sorter who can tell the hour by the engine's whistle, from the first train to the last."
+   }
+  ],
+  "ending_hooks": [
+   "The Schoolboy's Train: one railcar a day keeps the branch alive.",
+   "The Cocoa Road: lorries take the crop and the track bed becomes the road.",
+   "Three Blasts: the line closes with everyone on the platform to say goodbye."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-09",
+  "kind": "campaign",
+  "title": "Siparia: Two Weeks of Rain",
+  "premise": "Trinidad opens its railway to Siparia in 1913 between a collapsing sea wall and two weeks of rain that trap engines at the far end. The line recovers, draws crowds, quarrels over an accent mark and later sells cold drinks on board. The player learns how to win passengers back.",
+  "link_basis": "All six records concern the Trinidad Government Railway's line through San Fernando to Siparia.",
+  "record_ids": [
+   "128-005",
+   "128-007",
+   "128-006",
+   "128-008",
+   "128-009",
+   "128-010"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "128-005": "cf45eb0b97",
+   "128-007": "8f6b713632",
+   "128-006": "1b0abf5df5",
+   "128-008": "94f967b70b",
+   "128-009": "9469640f58",
+   "128-010": "9677f5102d"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "128-005",
+    "card_id": "EC-128-005",
+    "beat": "A piece of the new sea wall at San Fernando gives way just after the train called the Pick-Up has gone by. Fifty feet of track hang in the air. Game hook: check every new line before the Siparia opening, or fix the wall and keep the date."
+   },
+   {
+    "order": 2,
+    "record_id": "128-007",
+    "card_id": "EC-128-007",
+    "beat": "Rain washes the ballast away and traps two engines at the far end. Passengers return to cabs and omnibuses. Game hook: rescue the engines first, or lay on your own buses to keep the passengers."
+   },
+   {
+    "order": 3,
+    "record_id": "128-006",
+    "card_id": "EC-128-006",
+    "beat": "In heavy rain the governor's special opens the line, and the engine breaks the ribbon by steaming through it. Game hook: the ground is soaking. Start public trains within days, or let the banks settle first."
+   },
+   {
+    "order": 4,
+    "record_id": "128-008",
+    "card_id": "EC-128-008",
+    "beat": "The finished Siparia station opens, and so many people take a ride to the city that the train runs late. Game hook: add coaches and accept lateness, or hold to time and leave people waiting."
+   },
+   {
+    "order": 5,
+    "record_id": "128-009",
+    "card_id": "EC-128-009",
+    "beat": "A newspaper complains that the sign at Peñal station has lost its accent and now reads like a prison. The spelling stays. Game hook: repaint one sign and win a town, or save the paint for the bridges."
+   },
+   {
+    "order": 6,
+    "record_id": "128-010",
+    "card_id": "EC-128-010",
+    "beat": "The train offers a refreshment car on its three-hour run, with cheap drinks and meals ordered by telephone. Game hook: sell comfort because you cannot sell speed, or spend the same money on a faster engine."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Trinidad Government Railway",
+    "real": true,
+    "note": "Operator of the line in every chapter."
+   },
+   {
+    "name": "Cuthbert Lal",
+    "real": false,
+    "note": "Invented for the game; not in any record. A cab driver who wins the railway's passengers in the wet and loses them in the dry."
+   }
+  ],
+  "ending_hooks": [
+   "Dinner by Telephone: slow trains become the pleasantest way to travel.",
+   "The Accent Restored: a small apology brings a district back to your platform.",
+   "The Cabs Win: passengers never quite forget the two weeks of rain."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-10",
+  "kind": "campaign",
+  "title": "Get Out and Push: The Barbados Railway",
+  "premise": "The Barbados Railway has its first sod turned in 1877, stops within a week of opening, asks riders to push on the climbs, loses track to the sea and runs trains empty until the government buys it in 1916. The player keeps a small island line alive.",
+  "link_basis": "All six records follow one island railway, the Barbados Railway, later the Bridgetown and St. Andrews Railway.",
+  "record_ids": [
+   "128-025",
+   "128-026",
+   "128-027",
+   "128-028",
+   "128-029",
+   "128-030"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "128-025": "2063a94bd9",
+   "128-026": "4d8bc1e10d",
+   "128-027": "819b33b2e5",
+   "128-028": "b1c749de6f",
+   "128-029": "dc668fa101",
+   "128-030": "f6c7fcf710"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "128-025",
+    "card_id": "EC-128-025",
+    "beat": "The lieutenant-governor turns the first sod with a painted barrow, but the contract is not signed for almost two years. Game hook: hold the ceremony now to win support, or wait until the money is real."
+   },
+   {
+    "order": 2,
+    "record_id": "128-026",
+    "card_id": "EC-128-026",
+    "beat": "The line opens to Carrington and a car leaves the rails on the first day. Within a week trains stop so the track can be levelled. Game hook: stop at once and take the shame, or run slowly and level by night."
+   },
+   {
+    "order": 3,
+    "record_id": "128-027",
+    "card_id": "EC-128-027",
+    "beat": "A train runs the whole length for the first time, down a very steep grade to the coast. Later history says riders were often asked to get out and push on the way back. Game hook: buy a stronger engine, or make the push part of the picnic."
+   },
+   {
+    "order": 4,
+    "record_id": "128-028",
+    "card_id": "EC-128-028",
+    "beat": "Storms almost wipe out parts of the line along the Atlantic shore. The replacement track is so good that the inspector wishes the whole line matched it. Game hook: rebuild only the gap, or borrow to do it all."
+   },
+   {
+    "order": 5,
+    "record_id": "128-029",
+    "card_id": "EC-128-029",
+    "beat": "The company complains that many trains lose money. One comes back empty every Saturday at a cost of £572 a year. Game hook: cancel the empty train and lose a promise, or find something to put in it."
+   },
+   {
+    "order": 6,
+    "record_id": "128-030",
+    "card_id": "EC-128-030",
+    "beat": "The government buys the railway for £20,000, part of it from private subscribers, and closes it for repairs. Passengers wait until the next August. Game hook: carry goods first to earn money, or people first to earn goodwill."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Barbados Railway",
+    "real": true,
+    "note": "The island line, named in the records from 1877 to 1896."
+   },
+   {
+    "name": "Bridgetown and St. Andrews Railway",
+    "real": true,
+    "note": "The later company name, 128-029 and 128-030."
+   },
+   {
+    "name": "Aunt Drusilla Gill",
+    "real": false,
+    "note": "Invented for the game; not in any record. A basket seller who has pushed the train more often than she has ridden it."
+   }
+  ],
+  "ending_hooks": [
+   "The Picnic Line: Sunday trains to the sea carry the rest of the week.",
+   "Track Like That Stretch: the whole line is rebuilt to the inspector's taste.",
+   "The Island's Own: subscribers keep a share and a seat on the board."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-11",
+  "kind": "campaign",
+  "title": "The Pilot Engine: Railways in the Cuban War",
+  "premise": "During Cuba's war against Spain the railways are a target again and again. Trains of volunteers, soldiers and supplies are blown up, trainmen die and a correspondent rides behind an engine sent ahead to find the bombs. The player must protect crews on a line both sides need.",
+  "link_basis": "All five records describe attacks on, or precautions for, military and passenger trains in Cuba between 1895 and 1898.",
+  "record_ids": [
+   "87-003",
+   "87-004",
+   "121-001",
+   "121-002",
+   "121-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "87-003": "f9c320b4cf",
+   "87-004": "862356c35f",
+   "121-001": "95df2a60ad",
+   "121-002": "ce84172f46",
+   "121-003": "773c2990de"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "87-003",
+    "card_id": "EC-87-003",
+    "beat": "A train of volunteers is blown up near Bolondron. The cable gives no number of dead. Game hook: the army wants another train tomorrow. Refuse until the track is walked, or run it in daylight at a crawl."
+   },
+   {
+    "order": 2,
+    "record_id": "87-004",
+    "card_id": "EC-87-004",
+    "beat": "Dynamite buried under the rails wrecks a train of Spanish soldiers. The driver and thirty soldiers are reported dead. Game hook: hire watchmen from the villages beside the line, or ask for soldiers and be seen to take a side."
+   },
+   {
+    "order": 3,
+    "record_id": "121-001",
+    "card_id": "EC-121-001",
+    "beat": "Rebels blow up an army supply train on a trestle, loot it and burn the cars. Prisoners are let go, and a dispatch says their captain sent General Weyler sweetbread and a polite note. Game hook: rebuild the trestle in timber quickly, or in iron slowly."
+   },
+   {
+    "order": 4,
+    "record_id": "121-002",
+    "card_id": "EC-121-002",
+    "beat": "A bomb under a culvert destroys engine No. 17 near Artemisa. Engineer Genaro Rodriquez, his fireman and three soldiers die, and large crowds walk them to the grave. Game hook: pay the families first, or replace the engine first."
+   },
+   {
+    "order": 5,
+    "record_id": "121-003",
+    "card_id": "EC-121-003",
+    "beat": "A correspondent rides from Havana to Pinar del Rio on a line mined six times in the war. A pilot engine goes ahead and an iron battle car rides behind. Game hook: who drives the pilot engine? Ask for volunteers, raise the pay, or push loaded wagons in front instead."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Genaro Rodriquez",
+    "real": true,
+    "note": "Engineer killed near Artemisa, 121-002."
+   },
+   {
+    "name": "General Weyler",
+    "real": true,
+    "note": "Spanish commander named in 121-001."
+   },
+   {
+    "name": "Mateo Pino",
+    "real": false,
+    "note": "Invented for the game; not in any record. A track walker who reads the ballast for fresh digging; he belongs to neither side."
+   }
+  ],
+  "ending_hooks": [
+   "The Walked Line: village watchers keep the crews alive and the war passes them by.",
+   "Iron Cars: the railway becomes a fortress and few civilians dare ride.",
+   "The First Free Train: after the war you run a train with no engine ahead of it."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-12",
+  "kind": "rivalry",
+  "title": "July 1877: Who Moves the Trains?",
+  "premise": "In one week of July 1877 a pay cut and longer trains set off strikes from Martinsburg to Buffalo, Columbus and Erie. Some places see gunfire, others see strikers guarding the cars and passing the mail. The player holds a railroad together while each town makes its own rules.",
+  "link_basis": "All ten records are dated between 16 and 24 July 1877 and describe the same spreading railroad strike in the eastern United States.",
+  "record_ids": [
+   "151-001",
+   "151-002",
+   "151-003",
+   "151-004",
+   "151-009",
+   "151-010",
+   "151-011",
+   "151-014",
+   "151-015",
+   "151-018"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "151-001": "1ee862c280",
+   "151-002": "587a28def1",
+   "151-003": "91fca987d7",
+   "151-004": "37aacc455b",
+   "151-009": "c6ecd7adac",
+   "151-010": "2b27b4048c",
+   "151-011": "72945c9f64",
+   "151-014": "cc12c5f1e6",
+   "151-015": "ad506b1738",
+   "151-018": "669bc39693"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "151-001",
+    "card_id": "EC-151-001",
+    "beat": "Freight firemen angry at a ten per cent pay cut block trains at Martinsburg, and Governor Matthews orders out militia. Game hook: withdraw the cut before it spreads, share it with the managers, or hold firm."
+   },
+   {
+    "order": 2,
+    "record_id": "151-002",
+    "card_id": "EC-151-002",
+    "beat": "Crews at Pittsburgh stop freight over longer double-header trains that need fewer men. David Watt, an assistant superintendent, is hit in a scuffle. Game hook: longer trains save wages. Drop them, or promise that no one loses a place."
+   },
+   {
+    "order": 3,
+    "record_id": "151-003",
+    "card_id": "EC-151-003",
+    "beat": "Thousands stop every train on the Reading but the mail. That evening soldiers fire into the crowd, and first counts of the dead disagree. Game hook: ask for the troops to leave, or stop all trains yourself so there is nothing to fight over."
+   },
+   {
+    "order": 4,
+    "record_id": "151-004",
+    "card_id": "EC-151-004",
+    "beat": "A crowd put at about 2,000 drives some 200 soldiers from a Buffalo roundhouse and barricades it. Game hook: your engines are inside. Bargain for them one by one, or leave them and run from the next town."
+   },
+   {
+    "order": 5,
+    "record_id": "151-009",
+    "card_id": "EC-151-009",
+    "beat": "Erie strikers at Hornellsville send a committee with terms. The company refuses and offers nothing in return. Game hook: a committee is at your door. Refuse, bargain, or ask them to run the milk train while you talk."
+   },
+   {
+    "order": 6,
+    "record_id": "151-010",
+    "card_id": "EC-151-010",
+    "beat": "The railroad shuts its Columbus shops while strikers and idle men close most of the mills. No violence is reported. Game hook: pay your shopmen to stay home, or lock up and save the wages."
+   },
+   {
+    "order": 7,
+    "record_id": "151-011",
+    "card_id": "EC-151-011",
+    "beat": "Strikers at Erie try to run a passenger train the company has forbidden, then give it up quietly when the mayor asks. Game hook: stranded travellers need a train. Let the strikers run it under your rules, or keep everyone waiting."
+   },
+   {
+    "order": 8,
+    "record_id": "151-014",
+    "card_id": "EC-151-014",
+    "beat": "Strikers empty the freight houses near Albany and spike the track at Greenbush. Some cars move after the crowd leaves. Game hook: use the quiet hours to move food only, or everything you can."
+   },
+   {
+    "order": 9,
+    "record_id": "151-015",
+    "card_id": "EC-151-015",
+    "beat": "At East Syracuse the strikers themselves guard hundreds of cars and let mail and passenger trains through. Game hook: trust them with the yard keys and a written list, or send your own watchmen."
+   },
+   {
+    "order": 10,
+    "record_id": "151-018",
+    "card_id": "EC-151-018",
+    "beat": "A Brooklyn regiment bound for Hornellsville is stopped at Corning by torn-up track. Game hook: your gang can mend the rails in an hour. Mend them for the soldiers, or say you will only mend them for the mail."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Governor Henry M. Matthews",
+    "real": true,
+    "note": "Ordered out militia at Martinsburg, 151-001."
+   },
+   {
+    "name": "David Watt",
+    "real": true,
+    "note": "Assistant superintendent at Pittsburgh, 151-002."
+   },
+   {
+    "name": "Nell Garrity",
+    "real": false,
+    "note": "Invented for the game; not in any record. A telegraph operator who passes along news from every town and never says which side she is on."
+   }
+  ],
+  "ending_hooks": [
+   "The Syracuse Rule: strikers guard, mail moves, and talks begin within the week.",
+   "The Cut Withdrawn: you pay for peace early and rivals call you weak.",
+   "A Line of Bayonets: trains run on time past people who will not wave again."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-13",
+  "kind": "rivalry",
+  "title": "The Q Strike: Strangers at the Throttle",
+  "premise": "In February 1888 the Chicago, Burlington and Quincy runs trains with replacement engineers. One who does not know the road hits another train, a town refuses to guard the crews, and police box in a cab at Kansas City. The player weighs keeping trains moving against who is driving them.",
+  "link_basis": "All three records concern the Chicago, Burlington and Quincy, called the Q, and its replacement crews in February 1888.",
+  "record_ids": [
+   "151-020",
+   "151-021",
+   "151-022"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "151-020": "6be4a25a91",
+   "151-021": "0c23867b37",
+   "151-022": "908d4becc2"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "151-020",
+    "card_id": "EC-151-020",
+    "beat": "A newly hired engineer who does not know the road hits a mail and express car at a crossing. Eighteen trainmen are hurt by the first report. Game hook: ride a pilot who knows the line with every new man, and run half the trains, or run them all."
+   },
+   {
+    "order": 2,
+    "record_id": "151-021",
+    "card_id": "EC-151-021",
+    "beat": "The railroad asks the sheriff at McCook for citizens to guard its crews, and nobody comes. Forty businessmen protest that the town is peaceful. Game hook: listen to the town and send no guards, or bring your own and lose its trade."
+   },
+   {
+    "order": 3,
+    "record_id": "151-022",
+    "card_id": "EC-151-022",
+    "beat": "Police stand on both sides of a cab at Kansas City so nobody can speak to the new engineer. Union men claim he has only run an engine in a steam laundry. Game hook: test every hire in public and answer the claim, or keep the results to yourself."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Chicago, Burlington and Quincy",
+    "real": true,
+    "note": "The railroad in all three records."
+   },
+   {
+    "name": "Walt Dreyer",
+    "real": false,
+    "note": "Invented for the game; not in any record. A signalman who lines the route for old hands and new ones alike and keeps count of near misses."
+   }
+  ],
+  "ending_hooks": [
+   "Pilots Wanted: old hands return first as teachers, then as drivers.",
+   "The McCook Lesson: you settle because the towns along the line ask you to.",
+   "Full Timetable: every train runs, and the repair bill arrives in spring."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-14",
+  "kind": "campaign",
+  "title": "The King's Train and the Hundred Reporters",
+  "premise": "In June 1939 King George VI and Queen Elizabeth cross Canada and the United States by royal train. Lords are turned away, the pilot train breaks down, crowds cheer the wrong train and Hyde Park says goodbye at midnight. The player runs a perfect journey while small things go wrong.",
+  "link_basis": "All five records name King George VI and Queen Elizabeth, or the King alone, and follow their 1939 royal train.",
+  "record_ids": [
+   "168-006",
+   "164-010",
+   "164-011",
+   "164-012",
+   "164-013"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "168-006": "ed648bc485",
+   "164-010": "487f493216",
+   "164-011": "7b0ad47946",
+   "164-012": "cfa0ebcdb6",
+   "164-013": "1f8386d0c7"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "168-006",
+    "card_id": "EC-168-006",
+    "beat": "The blue and silver train pulls into Brandon at eleven at night, with people packed on the long bridge above the tracks. Game hook: the schedule allows a short stop. Lengthen it for the crowd, or keep to time and dim the lights."
+   },
+   {
+    "order": 2,
+    "record_id": "164-010",
+    "card_id": "EC-164-010",
+    "beat": "The train crosses into the United States at a tiny, dim platform. Guards turn away two lords of the king's own household, while Canada's prime minister slips by unnoticed. Game hook: loosen the pass system for speed, or keep it strict and apologise later."
+   },
+   {
+    "order": 3,
+    "record_id": "164-011",
+    "card_id": "EC-164-011",
+    "beat": "An overheated axle box stops the pilot train that runs ahead. The king goes on without it, and a hundred reporters race after him at 75 miles an hour. Game hook: hold the royal train until the way is checked, or go on alone."
+   },
+   {
+    "order": 4,
+    "record_id": "164-012",
+    "card_id": "EC-164-012",
+    "beat": "President Roosevelt greets the king at Union Station in heat near 90 degrees. Game hook: you manage the platform. Use the last cold air on the reception room, or on the crews who brought the train in."
+   },
+   {
+    "order": 5,
+    "record_id": "164-013",
+    "card_id": "EC-164-013",
+    "beat": "The visitors say goodbye at Hyde Park just before midnight. An hour later people waiting in the rain at Rensselaer see only a dark train. Game hook: wake no one, or slow down and light one window for those who waited."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "King George VI",
+    "real": true,
+    "note": "Named in all five records."
+   },
+   {
+    "name": "Queen Elizabeth",
+    "real": true,
+    "note": "Named in four of the five records."
+   },
+   {
+    "name": "Franklin D. Roosevelt",
+    "real": true,
+    "note": "Host in Washington and Hyde Park."
+   },
+   {
+    "name": "Porter Amos Reed",
+    "real": false,
+    "note": "Invented for the game; not in any record. A sleeping-car attendant on the press train who arrives late to every historic moment."
+   }
+  ],
+  "ending_hooks": [
+   "One Lit Window: the crowd at a small station remembers you longer than the capital does.",
+   "On the Dot: the timetable is perfect and nobody saw the king.",
+   "The Wrong Train: the press car's welcome becomes the best story of the tour."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-15",
+  "kind": "recurring-character",
+  "title": "Reporters First: The Royal Train of 1901",
+  "premise": "The Canadian Pacific builds a ten-car train for the Duke and Duchess of Cornwall and York in 1901. The press train runs ahead and collects the cheers. At Banff one reporter hurts an ankle and a photographer meets a buffalo. The player looks after the guests nobody planned for.",
+  "link_basis": "All four records follow the 1901 royal tour by Canadian Pacific train and the newspapermen travelling with it.",
+  "record_ids": [
+   "168-005",
+   "168-008",
+   "168-009",
+   "168-010"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "168-005": "224a417460",
+   "168-008": "8e7ead3aa4",
+   "168-009": "9542e5f77b",
+   "168-010": "db0328043e"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "168-005",
+    "card_id": "EC-168-005",
+    "beat": "A ten-car train sets out with cars named Cornwall, York, India and South Africa, and a car for the reporters. Game hook: divide a fixed budget between the royal cars, the kitchen and the press car."
+   },
+   {
+    "order": 2,
+    "record_id": "168-008",
+    "card_id": "EC-168-008",
+    "beat": "The reporters' train leaves Ottawa half an hour ahead. At each stop crowds cheer it, then are cross to find newspapermen. Game hook: put up signs saying which train is which, or let the reporters wave."
+   },
+   {
+    "order": 3,
+    "record_id": "168-009",
+    "card_id": "EC-168-009",
+    "beat": "Reporter Martin J. Eagan catches his foot in a switch in the dark at Banff. The Duchess sends her doctor, then daily messages. Game hook: light the yard and fence the switches, or carry a doctor on every special."
+   },
+   {
+    "order": 4,
+    "record_id": "168-010",
+    "card_id": "EC-168-010",
+    "beat": "A stout photographer goes for a close-up of the buffalo beside Banff station and is chased back and forth over the fence. He still wants more pictures. Game hook: sell guided visits to the park, or build a taller fence."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Martin J. Eagan",
+    "real": true,
+    "note": "Associated Press reporter hurt at Banff, 168-009."
+   },
+   {
+    "name": "C. W. Jefferys",
+    "real": true,
+    "note": "Named with the press party in 168-008 and 168-010."
+   },
+   {
+    "name": "Canadian Pacific",
+    "real": true,
+    "note": "Built and ran the royal train."
+   },
+   {
+    "name": "Hector Quill",
+    "real": false,
+    "note": "Invented for the game; not in any record. A sketch artist for an invented paper who misses every deadline by one station."
+   }
+  ],
+  "ending_hooks": [
+   "The Press Car Special: tourists pay to ride where the reporters rode.",
+   "Banff Station, Mind the Buffalo: a warning sign becomes a famous postcard.",
+   "A Quiet Tour: nothing goes wrong and no one writes a word."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-16",
+  "kind": "recurring-character",
+  "title": "Whistle Stop: Candidates on the Rear Platform",
+  "premise": "From 1948 to 1952 American presidents and candidates campaign from the backs of trains. A junk pile appears on Dewey's track, Truman talks too freely in Eugene and Eisenhower plans about 60 short speeches. The player runs the train and must favour nobody.",
+  "link_basis": "All four records describe special trains used by President Truman or presidential candidates between 1948 and 1952; Truman appears in two.",
+  "record_ids": [
+   "164-006",
+   "164-002",
+   "164-005",
+   "164-007"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "164-006": "7ed3f05885",
+   "164-002": "a5c24b322f",
+   "164-005": "5000c5df71",
+   "164-007": "eca1f7ca54"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "164-006",
+    "card_id": "EC-164-006",
+    "beat": "At Eugene, President Truman tells the crowd something he had said only in private before: that he likes Stalin, who he says is a prisoner of the Politburo. Game hook: the reporters rush for a telephone. Hold the train for them, or leave on time."
+   },
+   {
+    "order": 2,
+    "record_id": "164-002",
+    "card_id": "EC-164-002",
+    "beat": "Rocks, a ladder and a bag are found on the line Thomas E. Dewey's train will use next day. Police think children did it but set patrols. Game hook: send an empty engine ahead, or move the train to another route."
+   },
+   {
+    "order": 3,
+    "record_id": "164-005",
+    "card_id": "EC-164-005",
+    "beat": "General Eisenhower sets out on nearly 4,000 miles through 12 states, with about 60 short speeches from the rear platform. Game hook: every stop upsets the freight timetable. Trim the stops, or charge for the delay."
+   },
+   {
+    "order": 4,
+    "record_id": "164-007",
+    "card_id": "EC-164-007",
+    "beat": "President Truman votes early in Independence, then boards his special back to Washington with his family. Game hook: his time in office is nearly over. Run this train exactly as you ran the first, or save money and attach it to a regular service."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Harry S. Truman",
+    "real": true,
+    "note": "President whose special train appears in 164-006 and 164-007."
+   },
+   {
+    "name": "Thomas E. Dewey",
+    "real": true,
+    "note": "Republican candidate, 164-002."
+   },
+   {
+    "name": "General Dwight Eisenhower",
+    "real": true,
+    "note": "Candidate in 1952, 164-005."
+   },
+   {
+    "name": "Dolores Finch",
+    "real": false,
+    "note": "Invented for the game; not in any record. A brakeman's daughter who sets the rear-platform microphone for every speaker and has no party."
+   }
+  ],
+  "ending_hooks": [
+   "Same Service for All: both parties ask for your crew by name.",
+   "The Runaway Quote: a remark on your platform makes the station famous.",
+   "Freight First: the stops are cut and candidates turn to the air."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-17",
+  "kind": "recurring-character",
+  "title": "Railway Dogs and One Well-Travelled Cat",
+  "premise": "Between 1881 and 1895 four animals make railways their home: Jack at a Sussex funeral, Napoleon in a Colorado cab, Bob all over South Australia and a Maltese cat on the American mail. The player's own railway animal earns loyalty that no timetable can.",
+  "link_basis": "All four records are about an animal that travelled by train and was looked after by railway workers.",
+  "record_ids": [
+   "176-004",
+   "176-003",
+   "169-013",
+   "173-010"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "176-004": "a346627be6",
+   "176-003": "246d690c40",
+   "169-013": "c21b73e302",
+   "173-010": "83c8d5f57e"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "176-004",
+    "card_id": "EC-176-004",
+    "beat": "The railway dog Jack arrives by train at midday and joins the funeral of Mr Bryant, a platform inspector at Eastbourne. He had done the same at Lewes. Game hook: write the dog a free pass, or make him ride as luggage."
+   },
+   {
+    "order": 2,
+    "record_id": "176-003",
+    "card_id": "EC-176-003",
+    "beat": "Napoleon has ridden one engine out of Salida for two and a half years, warning his master of cattle and carrying notes to watering stations. Game hook: allow a dog in the cab against the rule book, or lose a good lookout."
+   },
+   {
+    "order": 3,
+    "record_id": "169-013",
+    "card_id": "EC-169-013",
+    "beat": "A Maltese cat rolls into Chicago, sleek after a reported 10,000 miles on mail trains. Its tag asks people to feed it and keep it moving. Game hook: add your own station to its route and win the clerks over, or give it a home."
+   },
+   {
+    "order": 4,
+    "record_id": "173-010",
+    "card_id": "EC-173-010",
+    "beat": "Bob, who rode engines all over South Australia and belonged to no one, dies of old age. Railwaymen had always paid for his licence. Game hook: hold a collection for a collar and a case, or name an engine after him."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Jack",
+    "real": true,
+    "note": "The travelling dog of 176-004."
+   },
+   {
+    "name": "Napoleon",
+    "real": true,
+    "note": "The engine dog of 176-003."
+   },
+   {
+    "name": "Bob",
+    "real": true,
+    "note": "The South Australian railway dog of 173-010."
+   },
+   {
+    "name": "Biscuit",
+    "real": false,
+    "note": "Invented for the game; not in any record. A terrier of no fixed station who boards your trains and gets off where trouble is."
+   }
+  ],
+  "ending_hooks": [
+   "The Collar in the Glass Case: your museum's most visited object cost nothing.",
+   "A Pass for Biscuit: morale rises on every shift the dog works.",
+   "No Animals: the rule is kept, and the crews hide him in the tender."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-18",
+  "kind": "recurring-character",
+  "title": "Born Before the Station",
+  "premise": "Six babies arrive on trains: in New Zealand, across the Australian desert, near Benaraby and on Amtrak. Each time guards, nurses and strangers turn a carriage into a ward. The player plans for the passenger who is not on the list.",
+  "link_basis": "All six records describe a woman giving birth, or going into labour, on a passenger train and being helped by crew or fellow passengers.",
+  "record_ids": [
+   "173-005",
+   "173-013",
+   "173-014",
+   "173-006",
+   "173-015",
+   "170-010"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "173-005": "5268d344da",
+   "173-013": "713fc9f284",
+   "173-014": "6f39c44d4c",
+   "173-006": "dddc995206",
+   "173-015": "5c189d6f9d",
+   "170-010": "ee5524d90e"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "173-005",
+    "card_id": "EC-173-005",
+    "beat": "A Dipton woman gives birth on the evening train to Invercargill. Dr Todd of Lumsden happens to be aboard. Game hook: wire ahead for a closed carriage and hold the connection, or keep to time."
+   },
+   {
+    "order": 2,
+    "record_id": "173-013",
+    "card_id": "EC-173-013",
+    "beat": "A boy arrives early on the Transcontinental train on the way to Kalgoorlie, and passengers collect fourteen pounds for him. Game hook: match the collection, or put the money into a proper sick bay on the long run."
+   },
+   {
+    "order": 3,
+    "record_id": "173-014",
+    "card_id": "EC-173-014",
+    "beat": "A nurse travelling as a passenger and a St John Ambulance man help on the Whangarei express just short of Helensville. Game hook: train your guards in first aid, or carry a kit and hope for a nurse."
+   },
+   {
+    "order": 4,
+    "record_id": "173-006",
+    "card_id": "EC-173-006",
+    "beat": "The Auckland express stops so a Maori woman travelling home can be moved to the guard's van, where her baby is born on a very cold morning. Game hook: heat the van from the engine and lose steam, or wrap up and press on."
+   },
+   {
+    "order": 5,
+    "record_id": "173-015",
+    "card_id": "EC-173-015",
+    "beat": "The Townsville mail halts for eighteen minutes near Benaraby. Two passengers and the conductor help deliver an eight-pound baby. Game hook: a following train is due. Send a man back with a flag, or move to the next loop."
+   },
+   {
+    "order": 6,
+    "record_id": "170-010",
+    "card_id": "EC-170-010",
+    "beat": "A passenger goes into labour just out of Baltimore and asks a stranger with a book for help. The baby gets the stranger's first name as a middle name. Game hook: make an unplanned stop, or run for the city hospital."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Dr Todd",
+    "real": true,
+    "note": "The Lumsden doctor of 173-005."
+   },
+   {
+    "name": "Guard Winnie Marsh",
+    "real": false,
+    "note": "Invented for the game; not in any record. A guard who keeps clean towels in the van and has lost count of her namesakes."
+   }
+  ],
+  "ending_hooks": [
+   "The Name on the Timetable: a child born aboard returns years later as your driver.",
+   "The Lying-in Van: every long train carries a bed, a stove and a kit.",
+   "Eighteen Minutes: your late train is the only one anyone remembers fondly."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-19",
+  "kind": "recurring-character",
+  "title": "Out on the Cowcatcher",
+  "premise": "Between 1874 and 1914 engineers, firemen, a signalman, a mother and a fifteen-year-old girl beat a moving train by yards. The records tell of toddlers lifted off the rails and one long crawl over a dark bridge. The player builds a railway where fewer heroes are needed.",
+  "link_basis": "All seven records tell of a person saved from a train, or a train saved from a wreck, by someone acting at the last moment.",
+  "record_ids": [
+   "175-001",
+   "175-005",
+   "175-006",
+   "175-004",
+   "175-002",
+   "175-003",
+   "175-007"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "175-001": "0e5e1f5bfd",
+   "175-005": "1f89207b22",
+   "175-006": "c17d8c9cfa",
+   "175-004": "a236f7e5b2",
+   "175-002": "d675f5df89",
+   "175-003": "267f8ccea3",
+   "175-007": "6773890611"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "175-001",
+    "card_id": "EC-175-001",
+    "beat": "Jack Evans, once a circus trapeze performer, throws his engine into reverse, runs out to the cowcatcher near Farragut and catches a toddler. Game hook: reward him with full pay while he heals, and then fence the line or not."
+   },
+   {
+    "order": 2,
+    "record_id": "175-005",
+    "card_id": "EC-175-005",
+    "beat": "Kate Shelley, fifteen, hears an engine fall through a flooded bridge and crawls over the Des Moines River bridge in the dark to warn the station. The train is held. Game hook: put night watchmen on your bridges, or pay for signals."
+   },
+   {
+    "order": 3,
+    "record_id": "175-006",
+    "card_id": "EC-175-006",
+    "beat": "A woman with two small children is caught on a sixty-foot trestle. She swings down between the ties and hangs on as the train runs overhead. Game hook: add a walkway and refuges to your trestles, or post warnings."
+   },
+   {
+    "order": 4,
+    "record_id": "175-004",
+    "card_id": "EC-175-004",
+    "beat": "Charles Haight climbs out of his cab window and along the moving engine to scoop up two-year-old Marguerete Urino. Game hook: praise the act and forbid it, or fit a step and a rail for next time."
+   },
+   {
+    "order": 5,
+    "record_id": "175-002",
+    "card_id": "EC-175-002",
+    "beat": "Fireman George Poell pushes a boy of three off the track, then falls and loses a foot. President Roosevelt writes to him about a new medal. Game hook: a medal costs you nothing. Find him work he can do as well."
+   },
+   {
+    "order": 6,
+    "record_id": "175-003",
+    "card_id": "EC-175-003",
+    "beat": "Fireman Marion Lux jumps from his moving engine and rolls Gladys Dixon clear. The families are still friends in 1920. Game hook: slow every train through town, or teach the town to keep its gates shut."
+   },
+   {
+    "order": 7,
+    "record_id": "175-007",
+    "card_id": "EC-175-007",
+    "beat": "Signalman George Leafe, walking to work, outruns an engine and picks up a small child with about ten yards to spare. Game hook: homes stand right beside your line. Pay for a fence, or move the footpath."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Kate Shelley",
+    "real": true,
+    "note": "The girl who crossed the bridge, 175-005."
+   },
+   {
+    "name": "George Poell",
+    "real": true,
+    "note": "Fireman hurt in the 1905 rescue, 175-002."
+   },
+   {
+    "name": "George Leafe",
+    "real": true,
+    "note": "Midland signalman, 175-007."
+   },
+   {
+    "name": "Inspector Lyle Pruett",
+    "real": false,
+    "note": "Invented for the game; not in any record. A safety inspector who collects rescue stories and asks each time why it came to that."
+   }
+  ],
+  "ending_hooks": [
+   "No More Medals: fences, gates and lamps make the brave unnecessary.",
+   "The Honour Board: your crews are famous, and still running out along the engine.",
+   "The Watchman's Lamp: one light on one bridge saves the night train."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-20",
+  "kind": "campaign",
+  "title": "Broad Street, Ottawa: Fire, Tent and an Empty Hall",
+  "premise": "The Canadian Pacific at Ottawa tries an inventive switch, suffers the Stittsville collision, loses its Broad Street station to the great fire of 1900, works from a tent, rebuilds and then moves out in 1920. The player follows one station from pride to silence.",
+  "link_basis": "All four records concern the Canadian Pacific Railway at or near Ottawa; two are about the same Broad Street station.",
+  "record_ids": [
+   "68-003",
+   "68-004",
+   "68-005",
+   "68-008"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "68-003": "acef7aa9cc",
+   "68-004": "4fc46f8c5c",
+   "68-005": "8ec92195ca",
+   "68-008": "8bd93fd861"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "68-003",
+    "card_id": "EC-68-003",
+    "beat": "Track foreman J. P. Kelly and roadmaster Jos. Leslie patent a switch meant to keep trains on the rails even when left open. Game hook: test your own men's invention on a busy line, or on a siding where little can be learned."
+   },
+   {
+    "order": 2,
+    "record_id": "68-004",
+    "card_id": "EC-68-004",
+    "beat": "The express called the Cannon Ball meets a freight head-on near Stittsville. Four die. The night operator is arrested first, but the jury blames two others. Game hook: change how orders are confirmed between stations before anyone is judged."
+   },
+   {
+    "order": 3,
+    "record_id": "68-005",
+    "card_id": "EC-68-005",
+    "beat": "The Ottawa-Hull fire burns the four-year-old Broad Street station. The railway works from the roundhouse, then a tent. Game hook: rebuild on the same spot in haste, or stay under canvas and plan something fireproof."
+   },
+   {
+    "order": 4,
+    "record_id": "68-008",
+    "card_id": "EC-68-008",
+    "beat": "Passenger trains leave Broad Street for the Grand Trunk's Union Station. The depot still stands empty ten years later. Game hook: share a rival's station and save rent, or keep your own front door."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Canadian Pacific Railway",
+    "real": true,
+    "note": "The railway in all four records."
+   },
+   {
+    "name": "J. P. Kelly",
+    "real": true,
+    "note": "Track foreman and co-inventor, 68-003."
+   },
+   {
+    "name": "Mrs. Oonagh Tierney",
+    "real": false,
+    "note": "Invented for the game; not in any record. A lunch-counter keeper who moves her kettle from station to tent to station."
+   }
+  ],
+  "ending_hooks": [
+   "Union Station: rivals share a roof and the travellers win.",
+   "The Fireproof Hall: Broad Street outlives every plan to close it.",
+   "Still Standing: the empty depot becomes a workshop for your next invention."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-world-more-21",
+  "kind": "rivalry",
+  "title": "Beat the Blue Train",
+  "premise": "In early 1930 three motorists race the Blue Train across France to prove what their cars can do. The train stops often and has a sea to meet; the drivers have rain, fog and a hunt for petrol. The player runs the train that everyone uses as a measuring stick.",
+  "link_basis": "All three records describe a motor car racing the same express, Le Train Bleu, in early 1930.",
+  "record_ids": [
+   "158-008",
+   "158-007",
+   "158-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "158-008": "edb0d99a41",
+   "158-007": "7dce93128c",
+   "158-006": "44cf551625"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "158-008",
+    "card_id": "EC-158-008",
+    "beat": "Dudley Noble races a new Rover to sell it and reaches Calais with about 20 minutes in hand. The train's many stops keep its average low. Game hook: cut stops to defend your name, or keep the passengers those stops serve."
+   },
+   {
+    "order": 2,
+    "record_id": "158-007",
+    "card_id": "EC-158-007",
+    "beat": "E. J. P. Eugster loses time to rain, a midnight search for petrol and a shut level crossing, and still beats the train to Calais by three hours. Game hook: your gatekeeper asks what to do with racing cars. Keep the gate shut, always, or find another answer."
+   },
+   {
+    "order": 3,
+    "record_id": "158-006",
+    "card_id": "EC-158-006",
+    "beat": "Woolf Barnato bets 100 pounds on his Bentley, from Cannes to his London club. After fog and a burst tyre he wins by four minutes. Game hook: ignore the stunt, or invite him to try it again beside your fastest engine."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Woolf Barnato",
+    "real": true,
+    "note": "Bentley driver who made the bet, 158-006."
+   },
+   {
+    "name": "Dudley Noble",
+    "real": true,
+    "note": "Rover publicity man, 158-008."
+   },
+   {
+    "name": "E. J. P. Eugster",
+    "real": true,
+    "note": "Alvis driver, 158-007."
+   },
+   {
+    "name": "Chef de train Armand Roux",
+    "real": false,
+    "note": "Invented for the game; not in any record. The conductor of the Blue Train, who has never once looked out to see if he is winning."
+   }
+  ],
+  "ending_hooks": [
+   "Dinner, Not Dust: you sell sleep and supper, and let the cars have the record.",
+   "The Fast Blue: fewer stops, a new average and angry small towns.",
+   "Motor-Rail: you carry the cars, and their drivers, overnight."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
  }
 ]

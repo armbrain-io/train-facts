@@ -1,2 +1,3 @@
 finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 148-S01,148-001,sums,low,injured,"People were hurt but injured is blank, with the reason only in the log.","Log: ""only 'two at all seriously'""","Put ""several; two seriously""."
+148-S02,148-002,quote support,medium,summary,"The best part, passengers asked to push the train uphill before paying, has no fact row, and it belongs to the older wooden line, not to the opening in 1867.","Facts cover only the date, the line, the iron rails and the bankruptcy; idea ""Passengers Pushed, Then Paid""","Add the quote, and keep the story apart from the Bluff opening."

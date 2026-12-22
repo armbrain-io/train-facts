@@ -1,3 +1,8 @@
 finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 130-S01,130-001,dates,medium,first_reported,The record gives a day before the only report was printed.,"first_reported 1902-08-01; report row: Colonist, print_date 1902-08-02. 1 August is the cable date","Set 1902-08-02, Colonist (Nelson)."
 130-S02,130-004,quote support,low,event_date,15 August is not in any quote.,"Log: the paper of Friday 17 August says ""Wednesday""",Quote it.
+130-S03,130-015,dates,high,event_date,"The source contradicts itself on the opening, and the record hides it.","Log: the same article says ""building work began in November 1889 and lasted a year, which clashes with its opening date of 1 November 1889"".",Say so in the summary and lower the precision until checked.
+130-S04,130-018,quote support,medium,summary,A concert that was only announced is told as if it took place.,"Summary: the company ""put on an evening""; log: ""Announced in advance by Al-Ahram""; note: ""was promised"".","Write ""promised"" or ""advertised""."
+130-S05,130-020,quote support,medium,killed,One of two fact rows for 41 killed carries a quote that says 40.,"killed = 41 beside ""The burning train casualties were 40 killed and 41 injured.""",Set that row to 40.
+130-S06,130-019;130-020;130-021,dates,medium,first_reported,"The field holds the cable date, before the only report was printed.","1901-07-09, 1931-04-29 and 1936-10-18; report rows 1901-07-11, 1931-05-01 and 1936-10-19.",Use the print dates.
+130-S07,130-015,sums,low,summary,"The complaints came just over a month after the opening, not within it.","""Within a month""; note: ""by 3 December"", opening 1 November.","Write ""about a month later""."

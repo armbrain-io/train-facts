@@ -1,1 +1,5 @@
 finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+164-S01,164-011,content,medium,people_named,The three officials listed had nothing to do with the stopped train.,"Log: Lindsay, Lascelles and Steward come from ""a side story"" and ""were not said to be on the pilot train"".",Remove them or move them to a note.
+164-S02,164-011,content,low,place,"The place says near Harrisburg, but the train stopped a long way off.","""85 miles north, of Harrisburg"".","Write ""about 85 miles north of Harrisburg""."
+164-S03,164-014,content,low,railroad,"The field names the owner of one sleeping car, not the railroad that ran the train.","""Richmond, Fredericksburg and Potomac (sleeping car)""; the trip was New York to Washington.",Leave blank or name the operator.
+164-S04,164-008;164-009,content,low,headline_ideas,Headlines use details that no field or fact holds.,"""13,800 Miles and 400 Speeches""; ""Side-Tracked for a Mountain Lion"".",Add the source lines or drop them.

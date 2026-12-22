@@ -1,0 +1,8 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+170-S01,170-008,dates,high,event_date; summary,"The page gives two years eleven years apart, and the record shows only one.","event_date 1912 from the code ""[BCE-1912-0514]""; fact row ""year given in the page text"" 1923.",State both years in the summary and hold it from dated cards until a newspaper settles it.
+170-S02,170-007,sums,medium,injured,"The one injury is from a fall off a scaffold, not the railway.","injured ""1 (from the earlier fall)""; quote: ""No one was hurt but the accident delayed his care.""",Set injured to 0 and keep the broken leg in the summary.
+170-S03,170-012,quote support,low,place,Nothing quoted puts the heifer near Ann Arbor.,"The place quote is only the line's name, ""D.Y.A.A. & J.""; the line runs from Detroit to Jackson.","Say ""on the Detroit to Jackson line""."
+170-S04,170-014,quote support,low,how_it_ended,The quote does not say the trunk made the late boat.,"""failed to show up until after 9 o'clock in the evening""",Add the sentence on the late boat.
+170-S05,170-004,dates,low,event_date,The day could be worked out but was not.,"""early yesterday morning"", printed 1912-08-31.",30 August 1912 if the item has no earlier dateline.
+170-S06,170-003;170-005;170-007;170-008;170-009,quote support,low,first_reported,"The newspapers are not named, only the website's codes.","SAG, GRP, DET, PHTH, BCE, IDG.",Decode them from the site's source list.
+170-S07,170-008,content,medium,article NA-170-008; card EC-170-008,Both use 1912 as settled although the page also gives 1923.,issue_date 1912-05-14; card date 1912.,Hold both until the year is settled.

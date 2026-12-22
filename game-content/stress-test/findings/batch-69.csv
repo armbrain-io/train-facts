@@ -1,0 +1,2 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+69-S01,69-001,quote support,high,summary,"The summary says only the daughter was pulled out alive, but the quoted paper says that two of the boys lived for three more hours.","Summary: ""only their seven-year-old daughter was pulled out alive""; Cobden Sun quote: ""Leonard and Nelson died three hours after the accident.""","Say ""only their seven-year-old daughter was still alive when the papers went to press"" and add that she was given little chance."

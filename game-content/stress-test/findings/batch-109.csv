@@ -1,0 +1,5 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+109-S01,109-003,quote support,medium,how_it_ended; summary,"Allan's death ""three days after the first trip"" is not in the quote, yet it is the point of the record and of storyline SL-world-more-02.","""cae abatido por el terrible mal el propio John Allan. Tenía 37 años.""",Quote the sentence that gives the timing.
+109-S02,109-005,quote support,low,summary; how_it_ended,"That drivers and firemen had gone back with better terms, and that strike-breakers were hired, has no quote.",Quote covers only the strollers and the silent shops,Add both quotes.
+109-S03,109-001,quote support,low,people_named; first_reported; how_it_ended,"Six named people, the first report and the start of paid service have no quotes.",exact_quote blank in all three rows,Add the quotes.
+109-S04,109-004,quote support,low,how_it_ended; summary,The demands and the end of the strike have no quote here.,how_it_ended quote blank; 109-007 has the 10 November line,Reuse the 109-007 quote and add one for the demands.

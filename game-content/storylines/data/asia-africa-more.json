@@ -1,0 +1,1321 @@
+[
+ {
+  "storyline_id": "SL-asia-africa-more-01",
+  "kind": "campaign",
+  "title": "The Kowie: A Line Over the Gorge",
+  "premise": "Grahamstown gets a branch railway in 1879, then a line of its own to Port Alfred. It opens before it is ready, runs out of money, is rescued by ten residents and suffers the Blaauwkrantz bridge disaster of 1911. A new bridge is built around the old one. The player learns what thrift costs.",
+  "link_basis": "All eight records concern Grahamstown's railways, seven of them the Kowie line to Port Alfred and its Blaauwkrantz bridge.",
+  "record_ids": [
+   "136-005",
+   "136-006",
+   "136-007",
+   "136-008",
+   "136-009",
+   "136-010",
+   "136-011",
+   "136-012"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "136-005": "0ec80b85f6",
+   "136-006": "3efc56f6d0",
+   "136-007": "6e5ccb0847",
+   "136-008": "d68ccd24bd",
+   "136-009": "b6558e0f1c",
+   "136-010": "b9293a6424",
+   "136-011": "e831af5d71",
+   "136-012": "86a562b1e7"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "136-005",
+    "card_id": "EC-136-005",
+    "beat": "Grahamstown gets its railway, on a branch rather than the main line it asked for. The platform is so packed that passengers cannot get off. Game hook: accept the branch and plan your own line to the sea, or keep petitioning."
+   },
+   {
+    "order": 2,
+    "record_id": "136-006",
+    "card_id": "EC-136-006",
+    "beat": "Short of cash, contractor George Pauling starts running passengers to a temporary stop near the gorge, where a horse-drawn post-cart takes over. Game hook: earn from an unfinished line, or finish it first on borrowed money."
+   },
+   {
+    "order": 3,
+    "record_id": "136-007",
+    "card_id": "EC-136-007",
+    "beat": "Officials ride the engine Port Alfred over the new Blaauwkrantz bridge. Ten days later four engines and sixteen loaded wagons are stopped dead in the middle to test it. Game hook: decide how often this test should be repeated."
+   },
+   {
+    "order": 4,
+    "record_id": "136-008",
+    "card_id": "EC-136-008",
+    "beat": "The line opens, and its first train takes twelve hours to cover a little over 43 miles. Game hook: cut the number of trains and mend the track, or keep two a day and hope the riders are patient."
+   },
+   {
+    "order": 5,
+    "record_id": "136-009",
+    "card_id": "EC-136-009",
+    "beat": "The money runs out and scheduled trains stop. Brokers seize even the manager's household goods, and the staff go unpaid. Game hook: pay the staff first, the creditors first, or keep one weekly train alive."
+   },
+   {
+    "order": 6,
+    "record_id": "136-010",
+    "card_id": "EC-136-010",
+    "beat": "Ten residents of Grahamstown form a syndicate and reopen the line themselves. Game hook: volunteers can run trains but not rebuild a bridge. Spend the little you have on engines, or on upkeep."
+   },
+   {
+    "order": 7,
+    "record_id": "136-011",
+    "card_id": "EC-136-011",
+    "beat": "A stone wagon leaves the rails on the bridge and two coaches fall into the gorge. This account gives 28 killed. The magistrate blames poor upkeep. Game hook: close the line, tell the truth about the track, and choose what to repair."
+   },
+   {
+    "order": 8,
+    "record_id": "136-012",
+    "card_id": "EC-136-012",
+    "beat": "The mayor opens a new bridge, built around the old one so that trains never had to stop. Game hook: build in place and keep running, or close for a year and build it straighter."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "George Pauling",
+    "real": true,
+    "note": "Contractor on the line, 136-006 and 136-008."
+   },
+   {
+    "name": "J. C. Rae",
+    "real": true,
+    "note": "Named with the opening of the new bridge, 136-012."
+   },
+   {
+    "name": "Nomsa Dyani",
+    "real": false,
+    "note": "Invented for the game; not in any record. A gatekeeper near the gorge who writes down every loose bolt and hands in the list each month."
+   }
+  ],
+  "ending_hooks": [
+   "Nomsa's List: upkeep comes first, and the old bridge is replaced in time.",
+   "The Syndicate Railway: the town owns its line and its mistakes.",
+   "Through to Port Alfred: heavy trains cross, and a stone by the track names the lost."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-02",
+  "kind": "campaign",
+  "title": "The Road to Lang-Son",
+  "premise": "From 1891 to 1894 a colonial railway creeps from Phu-Lang-Thuong toward Lang-Son in Tonkin. Contractors are kidnapped, conscripted labourers jump from their train, works close after an attack and a newspaper is summoned. The player must build where many people do not want, or did not choose, the work.",
+  "link_basis": "All nine records name the Phu-Lang-Thuong to Lang-Son railway in Tonkin between 1891 and 1894.",
+  "record_ids": [
+   "96-011",
+   "96-012",
+   "96-017",
+   "96-018",
+   "96-013",
+   "96-015",
+   "96-016",
+   "96-014",
+   "96-019"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "96-011": "ea1b42b6af",
+   "96-012": "e7e04c7efe",
+   "96-017": "85baad6446",
+   "96-018": "cf172e5a1d",
+   "96-013": "00d5e556cc",
+   "96-015": "aaf6f8e0a9",
+   "96-016": "96973c95e4",
+   "96-014": "14a21e0910",
+   "96-019": "4d7a928e21"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "96-011",
+    "card_id": "EC-96-011",
+    "beat": "The first section opens to Kep on a stifling Sunday. Guests shut in an overheated compartment smash the windows for air. Game hook: hold a grand opening in the heat, or run at dawn with the doors open."
+   },
+   {
+    "order": 2,
+    "record_id": "96-012",
+    "card_id": "EC-96-012",
+    "beat": "Sub-contractor Vézin is carried off near kilometre 45 and freed about a month later against a ransom. The papers cannot agree on the sum. Game hook: pay and invite another, or refuse and stop work while you search."
+   },
+   {
+    "order": 3,
+    "record_id": "96-017",
+    "card_id": "EC-96-017",
+    "beat": "Thirty raiders come by night to a contractor's post at Song-Hoa and carry off the Hanoi contractor Laithuan. Game hook: gather the camps into one guarded place, or move them close to villages that will warn you."
+   },
+   {
+    "order": 4,
+    "record_id": "96-018",
+    "card_id": "EC-96-018",
+    "beat": "A bailiff serves a summons on the manager of L'Avenir du Tonkin in an affair involving a railway engineer. Game hook: a paper prints things you dislike. Go to law, open your books, or say nothing."
+   },
+   {
+    "order": 5,
+    "record_id": "96-013",
+    "card_id": "EC-96-013",
+    "beat": "Roty, an employee of the contractors, is seized while surveying and held under watch in a camp. Game hook: survey from a train and lose accuracy, or send out parties only with people who know the hills."
+   },
+   {
+    "order": 6,
+    "record_id": "96-015",
+    "card_id": "EC-96-015",
+    "beat": "A switch comes loose at Sui-Ganh. A lime wagon and a munitions car derail, nobody is hurt and the train arrives late. Game hook: hunt for the cause before running again, or guard the switch and go on."
+   },
+   {
+    "order": 7,
+    "record_id": "96-016",
+    "card_id": "EC-96-016",
+    "beat": "Three or four hundred conscripted labourers are sent by train. Forty jump off on the way, and two die. The Hanoi paper blames forced recruiting. Game hook: end conscription and pay a fair wage, whatever it does to the finishing date."
+   },
+   {
+    "order": 8,
+    "record_id": "96-014",
+    "card_id": "EC-96-014",
+    "beat": "Attackers strike the works near Than-Moi. The younger Piganiol is mortally wounded and Bouyer is carried off. Work stops for two weeks. Game hook: reopen under guard, or use the pause to ask why the line is hated."
+   },
+   {
+    "order": 9,
+    "record_id": "96-019",
+    "card_id": "EC-96-019",
+    "beat": "The governor-general reaches Lang-Son after following the nearly finished railway. A gap of a few kilometres remains. Game hook: announce the line complete, or bring him to see the gap and the people closing it."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Vézin",
+    "real": true,
+    "note": "Sub-contractor held for ransom, 96-012."
+   },
+   {
+    "name": "Roty",
+    "real": true,
+    "note": "Contractors' employee seized in 1893, 96-013."
+   },
+   {
+    "name": "Laithuan",
+    "real": true,
+    "note": "Hanoi contractor carried off at Song-Hoa, 96-017."
+   },
+   {
+    "name": "Hoa",
+    "real": false,
+    "note": "Invented for the game; not in any record. A porter who walks beside the line, knows both camps and villages, and will leave if she is not paid."
+   }
+  ],
+  "ending_hooks": [
+   "Paid Hands: wages replace force and the last gap closes quietly.",
+   "The Gap: you stop short of Lang-Son and let carts do the rest.",
+   "The Guarded Line: it is finished on time, with a sentry at every kilometre."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-03",
+  "kind": "campaign",
+  "title": "Ten Kilometres From Tlemcen",
+  "premise": "The Ouest-Algérien company resigns, refounds itself and builds toward Tlemcen by way of bridges, five tunnels and a waterfall. In 1889 only ten kilometres are left. The player pushes a railway through money troubles, malaria and impatient travellers.",
+  "link_basis": "All ten records concern the Compagnie de l'Ouest-Algérien and its lines in western Algeria, 1877 to 1890.",
+  "record_ids": [
+   "131-001",
+   "131-017",
+   "131-016",
+   "131-002",
+   "131-003",
+   "131-008",
+   "131-004",
+   "131-005",
+   "131-006",
+   "131-007"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "131-001": "02a06295cf",
+   "131-017": "d090910eac",
+   "131-016": "c98bec72ed",
+   "131-002": "1a3ce21f91",
+   "131-003": "b74f41dc1e",
+   "131-008": "9f9daaab6a",
+   "131-004": "8949abc9d6",
+   "131-005": "a33bae0dc2",
+   "131-006": "f0881d4aa8",
+   "131-007": "9dc9602935"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "131-001",
+    "card_id": "EC-131-001",
+    "beat": "The line inland to Sidi-bel-Abbès opens at the start of May; two papers give different days. Game hook: take the first earnings as profit, or put them into the next survey."
+   },
+   {
+    "order": 2,
+    "record_id": "131-017",
+    "card_id": "EC-131-017",
+    "beat": "The whole board resigns together after parliament puts off its business. Game hook: you are left with a railway and no directors. Find new ones in Paris, or in Oran."
+   },
+   {
+    "order": 3,
+    "record_id": "131-016",
+    "card_id": "EC-131-016",
+    "beat": "The company is wound up and set up again at once with eight million francs of capital. Game hook: spend it on one long line, or on several short branches."
+   },
+   {
+    "order": 4,
+    "record_id": "131-002",
+    "card_id": "EC-131-002",
+    "beat": "Company men launch the metal bridge across the Rio Salado. Game hook: the span is hanging over the river and the wind is rising. Go on, or pull it back and lose a week."
+   },
+   {
+    "order": 5,
+    "record_id": "131-003",
+    "card_id": "EC-131-003",
+    "beat": "Armed recruiters try to lure labourers away from the works, and malaria has struck the gangs all summer. Game hook: raise pay to keep your people, or move the camp to higher ground first."
+   },
+   {
+    "order": 6,
+    "record_id": "131-008",
+    "card_id": "EC-131-008",
+    "beat": "A visiting minister is taken to the works at the Tlemcen waterfalls and greeted by mine blasts on every side. Game hook: put on a show for the man who controls the grant, or show him the unfinished parts."
+   },
+   {
+    "order": 7,
+    "record_id": "131-004",
+    "card_id": "EC-131-004",
+    "beat": "The section from Tabia to Aïn-Tellout is inaugurated, and an Oran paper sends a reporter along it days later. Game hook: tidy the line for the press, or let the reporter find what is there."
+   },
+   {
+    "order": 8,
+    "record_id": "131-005",
+    "card_id": "EC-131-005",
+    "beat": "Miners break through the fourth of five tunnels. Game hook: give the crew a rest and a bonus, or move them straight to the last one."
+   },
+   {
+    "order": 9,
+    "record_id": "131-006",
+    "card_id": "EC-131-006",
+    "beat": "Rails reach Lamoricière, but the coach onward does not match the timetable and travellers wait three extra hours. Game hook: run your own coach, or open a restaurant and call it a feature."
+   },
+   {
+    "order": 10,
+    "record_id": "131-007",
+    "card_id": "EC-131-007",
+    "beat": "The stretch to Aïn-Fezza opens, leaving only the last ten kilometres to Tlemcen. Game hook: the town is offering money for speed. Take it and hurry, or finish at your own pace."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Compagnie de l'Ouest-Algérien",
+    "real": true,
+    "note": "The company in every record."
+   },
+   {
+    "name": "Yamina Belkacem",
+    "real": false,
+    "note": "Invented for the game; not in any record. She sells bread at each railhead in turn and always knows how far it is to Tlemcen."
+   }
+  ],
+  "ending_hooks": [
+   "The Falls Line: the last bridge holds and the waterfall becomes a stop.",
+   "The Railhead Town: the coach stays, and Lamoricière grows rich on waiting.",
+   "Paris Calls: the grant is cut and the last stretch waits for another board."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-04",
+  "kind": "campaign",
+  "title": "Algiers Tries Everything That Runs on Rails",
+  "premise": "Between 1934 and 1942 Algerian railways test diesels, a Michelin rail car, a desert express with a bar and, in a time of substitute fuels, a car burning charcoal gas. Reporters ride along. The player chooses what replaces steam.",
+  "link_basis": "All six records concern the Algerian railways and their engines or rail cars, 1934 to 1942; chief engineer Ducluzeau is named in three.",
+  "record_ids": [
+   "96-005",
+   "96-009",
+   "96-003",
+   "96-008",
+   "96-004",
+   "96-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "96-005": "c271879b81",
+   "96-009": "925f07af9c",
+   "96-003": "4f7821a8c8",
+   "96-008": "5ea00e841f",
+   "96-004": "e20273ee37",
+   "96-006": "c0ab319224"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "96-005",
+    "card_id": "EC-96-005",
+    "beat": "A light train behind a 940-horsepower diesel runs from Algiers to Oran in 6 hours 26 minutes. Game hook: order more after one good morning, or run it through a summer first."
+   },
+   {
+    "order": 2,
+    "record_id": "96-009",
+    "card_id": "EC-96-009",
+    "beat": "A reporter meets the crew of a giant Garratt steam engine and is tickled to learn that it is sold by weight. Game hook: the steam engine is strong and thirsty. Buy it for the hills, or trust the new motors."
+   },
+   {
+    "order": 3,
+    "record_id": "96-003",
+    "card_id": "EC-96-003",
+    "beat": "A Michelin rail car is tried between Algiers and Oran with a newspaperman aboard. A broken-down goods train gets in the way. Game hook: fast cars need a clear line. Give them priority, or build more passing loops."
+   },
+   {
+    "order": 4,
+    "record_id": "96-008",
+    "card_id": "EC-96-008",
+    "beat": "Railwaymen run newspaper correspondents overnight from the Tunisian border to Algiers, arriving at 8:15 in the morning. Game hook: use your best crew for one night's praise, or keep them on the mail."
+   },
+   {
+    "order": 5,
+    "record_id": "96-004",
+    "card_id": "EC-96-004",
+    "beat": "The Flèche du Sud opens to Touggourt with 114 seats and a bar, within fifteen hours of Algiers. Game hook: sell the desert to tourists, or put on cheap seats for the people who live there."
+   },
+   {
+    "order": 6,
+    "record_id": "96-006",
+    "card_id": "EC-96-006",
+    "beat": "A rail car burning charcoal gas arrives from Tunis on a trial in 17 hours 14 minutes, having also used 90 litres of peanut oil. Game hook: fuel is short. Burn what you can find, or run fewer trains well."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Ducluzeau",
+    "real": true,
+    "note": "Chief engineer, named in 96-003, 96-005 and 96-008."
+   },
+   {
+    "name": "Lang",
+    "real": true,
+    "note": "Inventor named with the gas-burning car, 96-006."
+   },
+   {
+    "name": "Malika Haddad",
+    "real": false,
+    "note": "Invented for the game; not in any record. A workshop fitter who keeps a jar of every fuel the railway has ever tried."
+   }
+  ],
+  "ending_hooks": [
+   "The Desert Arrow: one good train makes the whole railway look modern.",
+   "The Jar Shelf: your fleet can burn anything and breaks down less than most.",
+   "Back to Steam: the experiments end and the Garratt carries on."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-05",
+  "kind": "campaign",
+  "title": "Helwan: Fireworks by the Line",
+  "premise": "Felix Suares's company takes over the loss-making state line from Cairo to the spa town of Helwan in 1888. It cuts fares, opens a new station in the city, runs to the Nile and brings a star singer to a free concert. Riders still complain. The player sells a day out.",
+  "link_basis": "All four records concern the Cairo-Helwan railway under the company led by Felix Suares, 1888 to 1890.",
+  "record_ids": [
+   "130-016",
+   "130-015",
+   "130-017",
+   "130-018"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "130-016": "a4b64d5990",
+   "130-015": "8e45bffd86",
+   "130-017": "1f67bc5cf2",
+   "130-018": "a6840e33db"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "130-016",
+    "card_id": "EC-130-016",
+    "beat": "The company takes over, cuts fares, puts on six trains a day and says so in a newspaper notice. Game hook: cheaper seats and more trains at once will drain your cash. Which do you change first?"
+   },
+   {
+    "order": 2,
+    "record_id": "130-015",
+    "card_id": "EC-130-015",
+    "beat": "The new line opens from the heart of Cairo with nine trains a day. Within a month riders write in about lateness, shaking carriages and nosy ticket inspectors. Game hook: answer the letters with repairs, manners, or both."
+   },
+   {
+    "order": 3,
+    "record_id": "130-017",
+    "card_id": "EC-130-017",
+    "beat": "A short line of 6.5 kilometres opens from Helwan to the Nile with Khedive Tawfiq there to see it. Game hook: meet the river boats, or build bathing huts and keep visitors to yourself."
+   },
+   {
+    "order": 4,
+    "record_id": "130-018",
+    "card_id": "EC-130-018",
+    "beat": "The company gives an evening of fireworks and song, free to all, starring Abdou El-Hamouli. Game hook: everyone will want the last train home. Hold it, double it, or let the music run until morning."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Felix Suares",
+    "real": true,
+    "note": "Leader of the company, 130-015 and 130-016."
+   },
+   {
+    "name": "Abdou El-Hamouli",
+    "real": true,
+    "note": "Singer at the free concert, 130-018."
+   },
+   {
+    "name": "Khedive Tawfiq",
+    "real": true,
+    "note": "Present at the opening of the Nile branch, 130-017."
+   },
+   {
+    "name": "Nabawiyya",
+    "real": false,
+    "note": "Invented for the game; not in any record. A lemonade seller who judges each season by how many cups the last train buys."
+   }
+  ],
+  "ending_hooks": [
+   "The Song Season: free concerts fill paid trains all year.",
+   "The Quiet Carriage: comfort wins back the letter writers.",
+   "The River Stop: the short branch to the Nile earns more than the main line."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-06",
+  "kind": "campaign",
+  "title": "Pegs That Sprouted: The Gold Coast Line to Kumasi",
+  "premise": "From 1898 a railway is cut from Sekondi into forest that swallows its survey marks. It passes gold-town Tarkwa, stops for the Ashanti war of 1900, reaches Kumasi in 1903 and gains a harbour in 1928. The player builds through a country that is not empty and not at peace.",
+  "link_basis": "All seven records concern the railway from Sekondi to Tarkwa and Kumasi in the Gold Coast, 1898 to 1928.",
+  "record_ids": [
+   "132-009",
+   "132-010",
+   "132-011",
+   "132-012",
+   "132-001",
+   "132-007",
+   "132-013"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "132-009": "0d32657828",
+   "132-010": "81f49d46df",
+   "132-011": "66817eea12",
+   "132-012": "f6481efc01",
+   "132-001": "d005effc4c",
+   "132-007": "ddb4e49537",
+   "132-013": "854e880f9d"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "132-009",
+    "card_id": "EC-132-009",
+    "beat": "Survey pegs cut from green wood sprout, and the forest grows back over the line. Concrete blocks are carried in on men's heads. Game hook: pay more carriers for lasting marks, or survey fast and build before the leaves return."
+   },
+   {
+    "order": 2,
+    "record_id": "132-010",
+    "card_id": "EC-132-010",
+    "beat": "The Ashanti rise over the Governor's demand for the Golden Stool. Work stops, and remaining labourers are taken to carry loads for the troops. Game hook: protect your workers from being taken, or lose their trust along with the season."
+   },
+   {
+    "order": 3,
+    "record_id": "132-011",
+    "card_id": "EC-132-011",
+    "beat": "Frederic Shelford cuts a survey from Tarkwa to Kumasi, not knowing a war is going on ahead. His assistant falls ill on the way. Game hook: turn back for your friend, or press on and send help."
+   },
+   {
+    "order": 4,
+    "record_id": "132-012",
+    "card_id": "EC-132-012",
+    "beat": "The line to Tarkwa is finished. An account says goods to the mines now cost £5 a ton to move, not £40, after sickness had gone through ten chief engineers. Game hook: use the savings for a hospital, or for the next forty miles."
+   },
+   {
+    "order": 5,
+    "record_id": "132-001",
+    "card_id": "EC-132-001",
+    "beat": "The first train is due into Kumasi, and chiefs turn out under their best umbrellas with gold ornaments. Game hook: ask the chiefs how the opening should be done, or follow the plan sent from the coast."
+   },
+   {
+    "order": 6,
+    "record_id": "132-007",
+    "card_id": "EC-132-007",
+    "beat": "An MP asks what it is costing to straighten the Sekondi to Kumasi railway. The minister cannot say, because the job is unfinished. Game hook: admit you do not know, or give a figure you may regret."
+   },
+   {
+    "order": 7,
+    "record_id": "132-013",
+    "card_id": "EC-132-013",
+    "beat": "Takoradi harbour opens and the main line gains a deep-water terminus. Before that cargo came ashore in surf boats and much was lost. Game hook: move everything to the new port, or keep work for the boat crews at Sekondi."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Frederic Shelford",
+    "real": true,
+    "note": "Engineer who surveyed to Kumasi, 132-011."
+   },
+   {
+    "name": "Captain J. J. Morris",
+    "real": true,
+    "note": "Described the chiefs at Kumasi in his diary, 132-001."
+   },
+   {
+    "name": "Kojo Ansah",
+    "real": false,
+    "note": "Invented for the game; not in any record. A carrier who bears the first concrete block and later drives a train past it."
+   }
+  ],
+  "ending_hooks": [
+   "Kojo's Milestone: the first concrete block stands at the engine shed door.",
+   "The Two Ports: Sekondi's boats find new work beside the harbour.",
+   "Straightened at Last: the curves go, and so does the budget."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-07",
+  "kind": "campaign",
+  "title": "Nigerian Railway: Repairs in Arrears",
+  "premise": "From 1941 to 1958 the Nigerian Railway is asked hard questions: unpaid compensation, a general strike, engines that fail more than before, a washout near Lalupon and a plan for 400 new miles. The player must mend the old railway while everyone talks about the new one.",
+  "link_basis": "All five records name the Nigerian Railway or its successor corporation, 1941 to 1958.",
+  "record_ids": [
+   "132-004",
+   "132-003",
+   "132-005",
+   "132-008",
+   "132-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "132-004": "7b84f20551",
+   "132-003": "128f110149",
+   "132-005": "9d8755a696",
+   "132-008": "d9d637c12e",
+   "132-006": "c22ba9b202"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "132-004",
+    "card_id": "EC-132-004",
+    "beat": "Parliament hears that 12 railway men died at work in three financial years and that only two deaths were compensated. Game hook: pay every family now, then change how men are warned of moving trains."
+   },
+   {
+    "order": 2,
+    "record_id": "132-003",
+    "card_id": "EC-132-003",
+    "beat": "A general strike that left a skeleton service for food and essentials is called off. One derailment is reported, with nobody hurt. Game hook: honour the workers who kept food moving, and settle quickly with those who stopped."
+   },
+   {
+    "order": 3,
+    "record_id": "132-005",
+    "card_id": "EC-132-005",
+    "beat": "A report finds engines failing four and a half times as often as ten years before. One member blames discipline, another the shortage of engines and parts. Game hook: buy parts, train crews, or ask the crews which they need."
+   },
+   {
+    "order": 4,
+    "record_id": "132-008",
+    "card_id": "EC-132-008",
+    "beat": "After days of rain a passenger train leaves the washed-out track near Lalupon. Sixty-six people die, although trains had been given a caution sign. Game hook: change the rule. Who has the power to stop a train, not only slow it?"
+   },
+   {
+    "order": 5,
+    "record_id": "132-006",
+    "card_id": "EC-132-006",
+    "beat": "A single-track line of about 400 miles is planned from Kuru to Maiduguri. The railway has 214 main-line steam engines and 10 diesel-electrics. Game hook: build outward, or hold back a share for drains, banks and bridges."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Nigerian Railway",
+    "real": true,
+    "note": "The railway in all five records."
+   },
+   {
+    "name": "George Hall",
+    "real": true,
+    "note": "Named in 132-003 and 132-004."
+   },
+   {
+    "name": "Bisi Adewale",
+    "real": false,
+    "note": "Invented for the game; not in any record. A permanent-way clerk who files every rain warning and follows up the ones nobody answered."
+   }
+  ],
+  "ending_hooks": [
+   "Stop Means Stop: a track clerk's warning can now halt the express.",
+   "The Line to Maiduguri: it opens late, with good drains.",
+   "Paid in Full: every family on the old list is found."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-08",
+  "kind": "campaign",
+  "title": "Dakar to Saint-Louis: The Longer Line",
+  "premise": "French deputies vote for a railway from Dakar to Saint-Louis in 1881, and it proves about twice as long as the paper says. Trains take ten hours, a flood means barges and fever stops traffic for months. The player keeps the only fast road between two cities open.",
+  "link_basis": "All six records concern the Dakar-Saint-Louis Railway in Senegal, 1881 to 1908.",
+  "record_ids": [
+   "133-001",
+   "133-002",
+   "133-003",
+   "133-007",
+   "133-004",
+   "133-005"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "133-001": "150ae7dce5",
+   "133-002": "62f0a7b6e7",
+   "133-003": "56fc4a71eb",
+   "133-007": "c0996354bd",
+   "133-004": "38723d4c22",
+   "133-005": "0083ef6752"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "133-001",
+    "card_id": "EC-133-001",
+    "beat": "The bill passes by 325 votes to 96. The paper gives a planned length of 130 km; the line as built is about 264 km. Game hook: correct the figure before the vote, or win first and explain later."
+   },
+   {
+    "order": 2,
+    "record_id": "133-002",
+    "card_id": "EC-133-002",
+    "beat": "The whole line opens to traffic. Game hook: you have trains and two cities. Set one fare for all, or cheap places for traders and dear ones for officials."
+   },
+   {
+    "order": 3,
+    "record_id": "133-003",
+    "card_id": "EC-133-003",
+    "beat": "A very high flood stops through trains for two months. Barges carry people and goods over a gap of about three kilometres. Game hook: run the barges for free to keep your customers, or charge what the work costs."
+   },
+   {
+    "order": 4,
+    "record_id": "133-007",
+    "card_id": "EC-133-007",
+    "beat": "A paper reports ten hours from end to end, stops included. For now the train ends at Sor. Game hook: cut stops to save time, or keep them because that is where the groundnuts and the people are."
+   },
+   {
+    "order": 5,
+    "record_id": "133-004",
+    "card_id": "EC-133-004",
+    "beat": "Yellow fever all but stops the trains in July and August. Service is not normal until 15 December. Game hook: close the line to slow the sickness, or run a guarded train for food and medicine."
+   },
+   {
+    "order": 6,
+    "record_id": "133-005",
+    "card_id": "EC-133-005",
+    "beat": "A minister rides a special, stops for a company lunch at Kelle and lays the first stone of a new station. Game hook: papers disagree about the date. Your concern is the lunch bill or the station roof. Choose."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Dakar-Saint-Louis Railway",
+    "real": true,
+    "note": "The railway in all six records."
+   },
+   {
+    "name": "Milliès-Lacroix",
+    "real": true,
+    "note": "Colonies minister on the 1908 trip, 133-005."
+   },
+   {
+    "name": "Fatou Sarr",
+    "real": false,
+    "note": "Invented for the game; not in any record. A trader who ships cloth one way and fish the other and knows which stops are worth keeping."
+   }
+  ],
+  "ending_hooks": [
+   "Ten Hours, Well Spent: markets grow at every stop you kept.",
+   "The Barge Crews: your flood service becomes a business of its own.",
+   "The New Station: the roof is on before the speeches end."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-09",
+  "kind": "campaign",
+  "title": "The Mandalay Line Under Attack and Under Water",
+  "premise": "Between 1929 and 1948 the railway from Rangoon to Mandalay suffers a coach fire, removed rails, a dynamited bridge, floods and an attack at a station. The player runs a night mail that must arrive, and drivers who need reasons to trust the track.",
+  "link_basis": "All five records concern trains on the Rangoon to Mandalay line in Burma, 1929 to 1948.",
+  "record_ids": [
+   "140-013",
+   "140-002",
+   "140-001",
+   "140-009",
+   "140-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "140-013": "44411aa556",
+   "140-002": "b821d6484f",
+   "140-001": "3289f6dc03",
+   "140-009": "4c8b46f1a7",
+   "140-003": "b2c0ce8b46"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "140-013",
+    "card_id": "EC-140-013",
+    "beat": "The leading coach of the Mandalay express bursts into flames at full speed near Rangoon. Passengers fight for the windows. Game hook: refit coaches with wider exits and an alarm cord, or ban dangerous goods and search the baggage."
+   },
+   {
+    "order": 2,
+    "record_id": "140-002",
+    "card_id": "EC-140-002",
+    "beat": "The mail for Rangoon leaves the track near Toungoo after a rail has been removed. Two people die. Game hook: send a trolley ahead of every mail, or run only by day and lose the contract."
+   },
+   {
+    "order": 3,
+    "record_id": "140-001",
+    "card_id": "EC-140-001",
+    "beat": "Rebels take up rails and dynamite a bridge. The driver sees by his searchlight that a pier is gone and stops in time, though coaches overturn. Game hook: fit searchlights to every engine, or pay for bridge guards."
+   },
+   {
+    "order": 4,
+    "record_id": "140-009",
+    "card_id": "EC-140-009",
+    "beat": "Floods cut the railway in five places and leave one gap 400 feet long. Pegu lies under water. Game hook: repair for through trains, or first carry food to the towns that are cut off."
+   },
+   {
+    "order": 5,
+    "record_id": "140-003",
+    "card_id": "EC-140-003",
+    "beat": "Insurgents board a train standing at Pyu and fire on soldiers inside, then cut wires and tear up track to hold back help. Game hook: carry troops and passengers in separate trains, or refuse the troops altogether."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Driver Ba Thein",
+    "real": false,
+    "note": "Invented for the game; not in any record. He drives the night mail, trusts his lamp more than his orders and brings his own spare bulb."
+   }
+  ],
+  "ending_hooks": [
+   "The Searchlight Mail: slow, bright and always there by breakfast.",
+   "Daylight Only: nights are quiet and the roads take the mail.",
+   "The Pegu Relief: a flood train wins your railway more friends than guards could."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-10",
+  "kind": "campaign",
+  "title": "Seoul to Chemulpo: The Owner of the Rivers",
+  "premise": "Korean labourers strike over a day's pay, a foreman scares people with a revolver, and bridge builders discover river records more than five centuries long. In 1900 a trial train crosses the Han. The player learns to listen to the people whose river it is.",
+  "link_basis": "All four records concern the building of the Seoul-Chemulpo railway between 1897 and 1900; Horace N. Allen and William H. Holmes each appear in two.",
+  "record_ids": [
+   "150-006",
+   "150-007",
+   "150-009",
+   "150-008"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "150-006": "068756de6f",
+   "150-007": "4e1c759465",
+   "150-009": "18ea4e3382",
+   "150-008": "7ece92f452"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "150-006",
+    "card_id": "EC-150-006",
+    "beat": "About 150 Korean labourers strike for the 50 cents a day they believe was promised. The company hires strikebreakers, and the men return for 35 cents. Game hook: read the promise aloud and pay it, or explain why you will not."
+   },
+   {
+    "order": 2,
+    "record_id": "150-007",
+    "card_id": "EC-150-007",
+    "beat": "The governor of Seoul complains that a tall American foreman has been firing his revolver toward Koreans to scare them. Horace N. Allen demands that it stop. Game hook: dismiss a skilled foreman, or keep him and lose the city."
+   },
+   {
+    "order": 3,
+    "record_id": "150-009",
+    "card_id": "EC-150-009",
+    "beat": "Builders learn that Korea has river-level records going back more than five centuries, kept by an official called the owner of the rivers. The plan changes. Game hook: add costly spans because of old books, or trust your own short survey."
+   },
+   {
+    "order": 4,
+    "record_id": "150-008",
+    "card_id": "EC-150-008",
+    "beat": "A trial train crosses the new Han River bridge after floods washed away work and two piers sank. The owners had offered a 100,000 yen bonus for a June finish. Game hook: chase the bonus through flood season, or wait for low water."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Horace N. Allen",
+    "real": true,
+    "note": "American minister, 150-007 and 150-008."
+   },
+   {
+    "name": "William H. Holmes",
+    "real": true,
+    "note": "Bridge engineer, 150-008 and 150-009."
+   },
+   {
+    "name": "Clerk Han Seok",
+    "real": false,
+    "note": "Invented for the game; not in any record. A copyist who carries the river books to the engineers and checks their sums."
+   }
+  ],
+  "ending_hooks": [
+   "The Long Bridge: the extra spans stand through a flood the old books foretold.",
+   "Fifty Cents: a kept promise brings you the best crews in the country.",
+   "The June Bonus: you win the money and spend it on two sunken piers."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-11",
+  "kind": "rivalry",
+  "title": "The Chinese Eastern: Whose Trains, Whose Track?",
+  "premise": "In 1932 and 1933 the Chinese Eastern Railway is caught between powers. Soviet managers refuse to carry Japanese troops, guards mutiny at Manzhouli, 150 frightened people reach Harbin and the border link is cut over missing wagons. The player runs a railway that everyone claims.",
+  "link_basis": "All four records name the Chinese Eastern Railway in 1932 and 1933, two of them the Manzhouli mutiny and its first train out.",
+  "record_ids": [
+   "120-013",
+   "120-007",
+   "120-009",
+   "120-015"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "120-013": "2fd5aa1c58",
+   "120-007": "eb3a7eb478",
+   "120-009": "3f00e5984d",
+   "120-015": "f6f62c5494"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "120-013",
+    "card_id": "EC-120-013",
+    "beat": "The Soviet side refuses to carry Japanese soldiers, so the troops set out on foot over open snow. Game hook: carry no army at all and publish the rule, or carry one and expect the other to answer."
+   },
+   {
+    "order": 2,
+    "record_id": "120-007",
+    "card_id": "EC-120-007",
+    "beat": "Railway guards mutiny at dawn, hold the trains, cut traffic and pull down a flag at Manzhouli. Some residents escape over the border. Game hook: your staff are inside the town. Bargain for one train of civilians, or wait."
+   },
+   {
+    "order": 3,
+    "record_id": "120-009",
+    "card_id": "EC-120-009",
+    "beat": "The first train out reaches Harbin with 150 frightened people. None can say what really happened. Game hook: set up food and beds before the reporters arrive, or let them tell their story at once."
+   },
+   {
+    "order": 4,
+    "record_id": "120-015",
+    "card_id": "EC-120-015",
+    "beat": "Officials cut the border link to stop about fifty cars a day rolling away, and accuse Moscow of keeping the good ones. Game hook: count every wagon with both sides present, or lock the gate and lose the through trade."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Chinese Eastern Railway",
+    "real": true,
+    "note": "The railway in all four records."
+   },
+   {
+    "name": "Su Bingwen",
+    "real": true,
+    "note": "Named in the Manzhouli mutiny, 120-007."
+   },
+   {
+    "name": "Vera Lantseva",
+    "real": false,
+    "note": "Invented for the game; not in any record. A Harbin wagon clerk who knows each car by number and is asked by every side where it went."
+   }
+  ],
+  "ending_hooks": [
+   "Neutral Rails: no soldiers, no flags, and trains that still run.",
+   "The Wagon Ledger: a shared count reopens the border.",
+   "The Closed Gate: Harbin's yards fill with cars that have nowhere to go."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-12",
+  "kind": "campaign",
+  "title": "South Manchuria: Third Class and Silver",
+  "premise": "The South Manchuria Railway grows to run Korea's lines in 1917, meets a revolt in its workshops in 1920, watches passengers trade down in 1921 and switches to new notes overnight in 1935. The player manages a giant that is easily shaken by small money.",
+  "link_basis": "All four records concern the South Manchuria Railway, its staff, passengers and fares, 1917 to 1935.",
+  "record_ids": [
+   "120-011",
+   "120-001",
+   "120-016",
+   "120-014"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "120-011": "1e4e616a3b",
+   "120-001": "25d3847004",
+   "120-016": "adb3af4a0b",
+   "120-014": "4cf8208a18"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "120-011",
+    "card_id": "EC-120-011",
+    "beat": "The company takes over the running of Korea's state railways under a new office in Seoul. Its chief director praises the rice fields he saw from the train. Game hook: send your own managers, or keep the people who know the line."
+   },
+   {
+    "order": 2,
+    "record_id": "120-001",
+    "card_id": "EC-120-001",
+    "beat": "More than two thousand workmen come in at dawn at Shahekou but refuse to work over planned mass dismissals. The unrest is settled within days. Game hook: share out shorter hours, or cut jobs and train people for others."
+   },
+   {
+    "order": 3,
+    "record_id": "120-016",
+    "card_id": "EC-120-016",
+    "beat": "Income falls short as first-class riders take second, second-class take third, and labourers paid in falling silver walk. Game hook: cut third-class fares to bring back the walkers, or attach fewer carriages."
+   },
+   {
+    "order": 4,
+    "record_id": "120-014",
+    "card_id": "EC-120-014",
+    "beat": "Stations are told to take Manchukuo notes for every fare and freight bill from the next morning. Game hook: you have one night. Train the clerks, print new fare tables, or open late and get it right."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "South Manchuria Railway",
+    "real": true,
+    "note": "The company in all four records."
+   },
+   {
+    "name": "Kunisawa",
+    "real": true,
+    "note": "Chief director in 1917, 120-011."
+   },
+   {
+    "name": "Ito Haruo",
+    "real": false,
+    "note": "Invented for the game; not in any record. A ticket clerk who can guess a traveller's year by the class they ask for."
+   }
+  ],
+  "ending_hooks": [
+   "The Fourth Class: cheap benches fill trains that velvet never could.",
+   "One Night's Work: the fare tables are right by dawn and nobody knows how.",
+   "The Shahekou Hours: shared work keeps the shops whole for the next boom."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-13",
+  "kind": "rivalry",
+  "title": "January 1914: The Baker in the White Apron",
+  "premise": "South Africa's railwaymen strike over job cuts in January 1914. Police hold the stations, someone tries to blow up a mail train and miners vote to join. In the general strike a bakery owner bakes the town's bread himself. The player has days before the country stops.",
+  "link_basis": "All three records concern the South African railway and general strike of January 1914; Andrew Watson is named in two.",
+  "record_ids": [
+   "88-010",
+   "88-009",
+   "88-011"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "88-010": "474585654b",
+   "88-009": "4419e8558c",
+   "88-011": "1db823323e"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "88-010",
+    "card_id": "EC-88-010",
+    "beat": "Someone tries to blow up the Cape mail train soon after the strike begins, and the attempt fails. A minister uses it to defend calling out the commandos. Game hook: you do not know who did it. Say so, and guard the mail."
+   },
+   {
+    "order": 2,
+    "record_id": "88-009",
+    "card_id": "EC-88-009",
+    "beat": "Railwaymen strike over job cuts, but police have taken the main stations at midnight and some trains move. The stoppage spreads within days. Game hook: withdraw the cuts and talk, or run what you can behind a police line."
+   },
+   {
+    "order": 3,
+    "record_id": "88-011",
+    "card_id": "EC-88-011",
+    "beat": "Miners vote 2,500 to 971 to join and a general strike is called. When the bakers walk out, Mr. Quinn puts on an apron and bakes the bread himself. Game hook: carry flour as an essential load, and agree with the strikers how."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Andrew Watson",
+    "real": true,
+    "note": "Named in 88-009 and 88-011."
+   },
+   {
+    "name": "Mr. Quinn",
+    "real": true,
+    "note": "Bakery owner who baked the bread, 88-011."
+   },
+   {
+    "name": "Lena Petersen",
+    "real": false,
+    "note": "Invented for the game; not in any record. A station tea-maid who serves pickets and police from the same urn."
+   }
+  ],
+  "ending_hooks": [
+   "The Flour Train: both sides let one train through, and then another.",
+   "Cuts Withdrawn: the strike ends before the miners' votes are counted.",
+   "Midnight Stations: the trains run, and the argument moves to Parliament."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-14",
+  "kind": "campaign",
+  "title": "The Trans-Caspian: Sand, Samarkand and the Oxus",
+  "premise": "From 1879 a narrow line heads into Central Asia. It reaches Samarkand in 1888, waits about ten years, goes on to Tashkent and Andijan and only in 1901 gets a permanent bridge over the Oxus. The player lives with what is temporary.",
+  "link_basis": "All five records name the Trans-Caspian railway and follow its growth from 1879 to 1901.",
+  "record_ids": [
+   "144-001",
+   "144-002",
+   "144-003",
+   "144-005",
+   "144-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "144-001": "c901ca3ffa",
+   "144-002": "924848d293",
+   "144-003": "51c209c3d9",
+   "144-005": "db7f9ad8e5",
+   "144-006": "752b7928af"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "144-001",
+    "card_id": "EC-144-001",
+    "beat": "Work begins on a narrow-gauge railway toward Gyzylarbat. Game hook: narrow track is quick and cheap. Use it to get going, or lay wide track once and never again."
+   },
+   {
+    "order": 2,
+    "record_id": "144-002",
+    "card_id": "EC-144-002",
+    "beat": "General Michael Annenkoff sees a further stretch finished. Game hook: the next wells are far off. Carry water by train ahead of the gangs, or dig before you build."
+   },
+   {
+    "order": 3,
+    "record_id": "144-003",
+    "card_id": "EC-144-003",
+    "beat": "The railway reaches Samarkand by way of Bukhara and stops there. Game hook: you have reached a famous city. Invest in the station and its trade, or save every coin for the next leg."
+   },
+   {
+    "order": 4,
+    "record_id": "144-005",
+    "card_id": "EC-144-005",
+    "beat": "After about ten years with its end at Samarkand, the line goes on to Tashkent and Andijan. Game hook: Samarkand has grown used to being the end. Soften the blow with workshops, or let its traders move on."
+   },
+   {
+    "order": 5,
+    "record_id": "144-006",
+    "card_id": "EC-144-006",
+    "beat": "The permanent bridge over the Oxus is finished at last, though trains had reached Samarkand long before. Game hook: the makeshift crossing still works. Pull it down for its timber, or keep it in case."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "General Michael Annenkoff",
+    "real": true,
+    "note": "Named with the 1886 stretch, 144-002."
+   },
+   {
+    "name": "Trans-Caspian railway",
+    "real": true,
+    "note": "The railway in all five records."
+   },
+   {
+    "name": "Gulnara the Well-Finder",
+    "real": false,
+    "note": "Invented for the game; not in any record. She walks ahead of the gangs with a stick and a memory for water."
+   }
+  ],
+  "ending_hooks": [
+   "Wells First: a chain of green stops marks your line across the desert.",
+   "The Spare Bridge: the old crossing saves the railway in one bad spring.",
+   "End of the Line: Samarkand keeps the workshops and never misses the crowds."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ },
+ {
+  "storyline_id": "SL-asia-africa-more-15",
+  "kind": "campaign",
+  "title": "Hill Station and the Hidden Coach",
+  "premise": "Sierra Leone's railway sees a six-week strike in 1926, loses its steep Hill Station line to motor cars in 1929 and prepares a coach for Queen Elizabeth II in 1961. That coach later survives a war in the old workshops. The player decides what is worth saving.",
+  "link_basis": "All three records name the Sierra Leone Government Railway, from the 1926 strike to the coach prepared in 1961.",
+  "record_ids": [
+   "132-002",
+   "132-014",
+   "132-015"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "132-002": "e0bee0994f",
+   "132-014": "295438d313",
+   "132-015": "f9db5d6d39"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "132-002",
+    "card_id": "EC-132-002",
+    "beat": "Workers strike for six weeks after a new manager brings in periodic examinations. About 200 men are refused their jobs back. Game hook: test everyone, managers included, or drop the tests and train on the job."
+   },
+   {
+    "order": 2,
+    "record_id": "132-014",
+    "card_id": "EC-132-014",
+    "beat": "The short, steep line from Freetown to Hill Station closes, beaten by motor cars. It had been built so that Europeans could live above the town. Game hook: open it to everyone at a low fare, or let the road have it."
+   },
+   {
+    "order": 3,
+    "record_id": "132-015",
+    "card_id": "EC-132-015",
+    "beat": "A coach is specially prepared for the Queen's visit. Long after the line shuts, it is found to have survived the civil war, while displaced people sheltered in the workshops. Game hook: with little money, shelter the people first and lock the coach away safely."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Sierra Leone Government Railway",
+    "real": true,
+    "note": "The railway in all three records."
+   },
+   {
+    "name": "Queen Elizabeth II",
+    "real": true,
+    "note": "The coach was prepared for her 1961 visit, 132-015."
+   },
+   {
+    "name": "Mr. Tamba Kai",
+    "real": false,
+    "note": "Invented for the game; not in any record. A workshop carpenter who polishes the coach once and hides its key for years."
+   }
+  ],
+  "ending_hooks": [
+   "The Museum Key: the coach rolls out, and the people who sheltered beside it are guests of honour.",
+   "The Hill Tram: a cheap fare gives the steep line a second life.",
+   "The Fair Test: exams come with lessons and the strike never starts."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "game hooks",
+   "ending_hooks",
+   "fictional recurring character"
+  ]
+ }
+]

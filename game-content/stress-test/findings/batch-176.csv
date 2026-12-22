@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+176-S01,176-005;88-003,duplicates,medium,id,The same baboon signalman is recorded twice under two names with no link.,"Both at Uitenhage, a man who lost both legs, a baboon on the levers and trolley. 176-005 (1884) ""Jacko""; 88-003 (1890) ""Jack"", owner James Edwin Wide.","Link the two as early and later reports of one story, and use one name in the game."
+176-S02,176-004,dates,low,article NA-176-004 issue_date,The game article is dated the day of the funeral but tells it as past.,"issue_date 1881-11-03; the source paper says ""yesterday (November 3)"".",Date it 1881-11-04.

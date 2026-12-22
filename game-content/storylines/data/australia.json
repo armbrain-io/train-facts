@@ -16,9 +16,9 @@
   "source_hash": {
    "61-002": "c0f24546bf",
    "61-003": "ae35186f1c",
-   "61-004": "729862f603",
+   "61-004": "cf02ad26c1",
    "61-005": "362b64fd26",
-   "61-007": "d4f9207575"
+   "61-007": "ccd7ad4783"
   },
   "chapters": [
    {
@@ -189,7 +189,7 @@
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "61-015": "fa6042b671",
+   "61-015": "d396cd5348",
    "61-016": "dc0bc71075",
    "61-017": "08cba09f36",
    "61-028": "0673b9876c"
@@ -268,7 +268,7 @@
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "61-022": "2d544abdcf",
+   "61-022": "61c00fa6ed",
    "61-026": "c1030ee3fa",
    "61-027": "5f80d9a408"
   },
@@ -340,8 +340,8 @@
   "source_hash": {
    "61-025": "77c6f55cd0",
    "61-030": "04a9710099",
-   "61-031": "f530c69d80",
-   "61-032": "61ce46ad90",
+   "61-031": "9508d7c612",
+   "61-032": "cf63f9474b",
    "61-033": "d745d717f2",
    "61-034": "20684dfcd2"
   },
@@ -362,7 +362,7 @@
     "order": 3,
     "record_id": "61-031",
     "card_id": "EC-61-031",
-    "beat": "A short piece of the closed Melrose branch near Devonport comes back to life as the Don River Railway. Hook: a group of enthusiasts asks for your abandoned track. Give it, lease it, or lift the rails for scrap."
+    "beat": "A short piece of the closed Melrose branch at Don comes back to life as the Don River Railway. Hook: a group of enthusiasts asks for your abandoned track. Give it, lease it, or lift the rails for scrap."
    },
    {
     "order": 4,
@@ -434,7 +434,7 @@
   "source_status": "unchecked",
   "source_hash": {
    "61-001": "37cbac258a",
-   "61-009": "1cc8834585",
+   "61-009": "3b0aae8ed9",
    "61-010": "8c0345b1b3",
    "61-018": "7831f34854",
    "61-023": "cd6a0933be"
@@ -523,7 +523,7 @@
    "61-011": "9c5075ca34",
    "61-019": "0aa85b383d",
    "61-021": "ad5f1a0c30",
-   "61-029": "db09680fe2"
+   "61-029": "d2e4e7ab9b"
   },
   "chapters": [
    {
@@ -536,7 +536,7 @@
     "order": 2,
     "record_id": "61-019",
     "card_id": "EC-61-019",
-    "beat": "A crowded holiday train from Ballarat, running late, is struck from behind by a Bendigo train at Sunshine. Forty-four people are killed. The railway pays £125,000 in compensation, and both Bendigo train drivers are found not guilty. Hook: build a safety fund before the holidays, or gamble the whole budget on full trains."
+    "beat": "A crowded holiday train from Ballarat, running late, is struck from behind by a train from Bendigo at Sunshine. Forty-four people are killed. The railway pays £125,000 in compensation, and both Bendigo train drivers are found not guilty. Hook: build a safety fund before the holidays, or gamble the whole budget on full trains."
    },
    {
     "order": 3,
@@ -548,7 +548,7 @@
     "order": 4,
     "record_id": "61-029",
     "card_id": "EC-61-029",
-    "beat": "The Southern Aurora sleeper runs head on into a goods train near Violet Town. Nine people die. The express driver had died or lost consciousness about ten kilometres earlier. Hook: fit a device that stops the train when a driver stops responding, or add a second person to every cab."
+    "beat": "The Southern Aurora sleeper runs head on into a goods train near Violet Town. Nine people die. The express driver had died or lost consciousness at least ten kilometres earlier. Hook: fit a device that stops the train when a driver stops responding, or add a second person to every cab."
    }
   ],
   "recurring": [
@@ -584,23 +584,21 @@
  {
   "storyline_id": "SL-australia-08",
   "kind": "recurring-character",
-  "title": "Redfern to the Underground: Sydney Grows Up by Rail",
-  "premise": "Sydney takes a holiday for its first train in 1855. As the city grows, its railway gathers stories: a woodcarter hit at a crossing and then thrown from a runaway ambulance, a fatal collision outside the Redfern terminus, and a workshop dispute that grows until about 100,000 people are on strike. In 1926 trains begin to run beneath the streets.",
-  "link_basis": "All five are Sydney rail records. Redfern links the first three: it is the starting point in 1855, the city station in the woodcarter's story and the scene of the 1894 collision. Four name the New South Wales Government Railways.",
+  "title": "Redfern and the City: Sydney Grows Up by Rail",
+  "premise": "Sydney takes a holiday for its first train in 1855. As the city grows, its railway gathers stories: a woodcarter hit at a crossing and then thrown from a runaway ambulance, a fatal collision outside the Redfern terminus, and a workshop dispute that grows until about 100,000 people are on strike.",
+  "link_basis": "All four are Sydney rail records. Redfern links the first three: it is the starting point in 1855, the city station in the woodcarter's story and the scene of the 1894 collision. The 1894 record names the New South Wales Government Railways; the strike began in its Sydney rail workshops.",
   "record_ids": [
    "62-001",
    "62-004",
    "62-008",
-   "62-003",
-   "62-002"
+   "62-003"
   ],
   "source_status": "unchecked",
   "source_hash": {
    "62-001": "f24b494507",
-   "62-004": "799e36f026",
-   "62-008": "2efc990a43",
-   "62-003": "6086abfce3",
-   "62-002": "0b425a436f"
+   "62-004": "c147587b7f",
+   "62-008": "e0dbf8722b",
+   "62-003": "6eaa099293"
   },
   "chapters": [
    {
@@ -619,26 +617,20 @@
     "order": 3,
     "record_id": "62-008",
     "card_id": "EC-62-008",
-    "beat": "In the morning a suburban train from Strathfield and another train meet head to head outside Redfern terminus after a stop signal is passed. Sources count 13 or 14 dead. Hook: rebuild the approach with linked signals and points, or limit how many trains may enter the terminus each hour."
+    "beat": "In the morning a train from Strathfield, due to end its run at Redfern, collides with the 9.30 bound for Goulburn, which has passed a stop signal. Sources count 13 or 14 dead. Hook: rebuild the approach with linked signals and points, or limit how many trains may enter the terminus each hour."
    },
    {
     "order": 4,
     "record_id": "62-003",
     "card_id": "EC-62-003",
     "beat": "A strike begins at the Randwick and Eveleigh workshops and spreads to other industries until about 100,000 workers are out. Hook: talk early and give ground, hold firm and watch repairs pile up, or offer a trial period that both sides can leave with dignity."
-   },
-   {
-    "order": 5,
-    "record_id": "62-002",
-    "card_id": "EC-62-002",
-    "beat": "The first section of Sydney's underground railway begins operating, and crowds are photographed at the entrance to St James station. Hook: dig deeper into debt for a second section while the city is excited, or let the first one earn its keep."
    }
   ],
   "recurring": [
    {
     "name": "New South Wales Government Railways",
     "real": true,
-    "note": "Named in every chapter after the opening day."
+    "note": "Named in the record of the 1894 collision."
    },
    {
     "name": "David McKenzie",
@@ -652,7 +644,7 @@
    }
   ],
   "ending_hooks": [
-   "A city beneath the city: the underground pays for itself and the player links every suburb to it.",
+   "A gate at every crossing: the player pays for keepers and signals, and the city learns to trust the trains.",
    "Settled before breakfast: the player ends the workshop dispute on its first day and gains the most loyal crews in the game.",
    "Gridlock at the terminus: too many trains chase too few platforms, and the player must build a new city station."
   ],
@@ -669,7 +661,7 @@
   "kind": "recurring-character",
   "title": "An Axle, a Coupling Pin and a Rail",
   "premise": "Small pieces of metal bring big trains to grief in New South Wales. A cracked axle is blamed when the paper train leaves the bend at Rocky Ponds. A cheap coupling pin is named after runaway wagons roll into the Moree Mail at Murulla. Then the South-West Mail goes down a bank at Rocky Ponds, and tests find a broken rail. The player must decide what upkeep is worth.",
-  "link_basis": "All three records name the New South Wales Government Railways and a small failed part. The first and last also share Rocky Ponds near Harden, 50 years apart.",
+  "link_basis": "All three records are accidents on the New South Wales government railways, and each involves a small failed part. The first and last also share Rocky Ponds near Harden, 50 years apart.",
   "record_ids": [
    "62-005",
    "62-007",
@@ -679,7 +671,7 @@
   "source_hash": {
    "62-005": "0cd70764a0",
    "62-007": "d36bfd8242",
-   "62-006": "fd87242160"
+   "62-006": "b6d4678967"
   },
   "chapters": [
    {

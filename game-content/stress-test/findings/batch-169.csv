@@ -7,3 +7,9 @@ finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 169-S06,169-011,content,low,money,The sum has no currency.,"money ""17000""; quote ""$17,000 damages""","Write $17,000."
 169-S07,169-012,dates,low,event_date,Printed in November about a sultry day; the record does not say that the season is unknown.,"""It was i BUltry day""; first_reported 1895-11-21",Add that the event was probably in summer.
 169-S08,169-006,content,low,article NA-169-006,The article claims a source the record does not have.,"""It is well that we have the railroad's word for it""; the only source is a 2026 record-book article",Cut the line.
+169-S09,169-023,dates,medium,event_date,"The day can be worked out and was not. ""This Monday evening"" in a paper of Saturday 11 October 1884 is 6 October.","event_date=1884-10; quote: ""in Lapeer this Monday evening""",Use 1884-10-06 and mark it as worked out.
+169-S10,169-015,dates,low,event_date,"""On Saturday"" in a paper of Friday 3 December 1880 points to 27 November.",event_date=1880-11,"Add the likely day, noting that it may be a reprint."
+169-S11,169-015,quote support,low,how_it_ended,The quote does not mention the express or an early arrival in Chicago.,"""she went back to the station and was duly forwirded""",Quote the line on the express.
+169-S12,169-016,quote support,low,summary,"The summary says the train ran straight over both crossings. At the second it stopped, but too late.","""except that the train stopped after it had crossed""",Say that it stopped only after the second crossing.
+169-S13,169-014,dates,low,event_date,"""Last winter"" in a paper of 3 January 1895 may mean late 1893 as well as early 1894.",event_date=1894,"Write ""winter of 1893-94""."
+169-S14,169-024,quote support,low,headline_ideas,"""Average Age Ten"" is not in the record.","Facts say only ""mischievous boys""",Drop the age.

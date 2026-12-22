@@ -1,0 +1,3 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+batch-124-F01,124-001,quote support,low,summary,"The contract date is not in the facts, though the summary relies on it.","Summary: ""Six days later the national government signed up""; notes: ""signed on 20 February""; no fact row gives that day. The sum itself is right (14 to 20 February).",Add a fact with the quote.
+batch-124-F02,124-001,reports,low,first_reported,"The whole record rests on one history article from 2024, with no report of the time.","Every fact cites El Colombiano, 16 August 2024; batch-124-reports.csv is empty.",Look for a 1924 Medellín paper.

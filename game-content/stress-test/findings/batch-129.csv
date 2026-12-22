@@ -1,0 +1,5 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+129-S01,129-003,sums,medium,injured; summary,The source says several people were hurt; the record leaves this out.,"""deixou vários feridos"" (left several injured); injured is blank.","Write ""several"" and add it to the summary."
+129-S02,129-003,content,low,headline_ideas,The headlines add a jury and irons that no fact mentions.,"""Jury Frees Man Who Confessed""; ""Driver in Irons"". Quote: ""foi absolvido de pena e culpa"".","Use ""Court Clears"" and ""Driver Arrested""."
+129-S03,129-006,content,medium,how_it_ended,The ending drops what the quote says next: the bandit left behind was captured and killed by the police.,"""foi preso e 'justiçado' pela polícia local"".",Add it.
+129-S04,129-006,dates,low,event_date; summary,The packed trains may have run over more than one day.,"Log: ""the evacuation may have run over more than one day"".","Say ""in the days up to 13 June""."

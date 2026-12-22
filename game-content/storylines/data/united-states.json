@@ -424,7 +424,7 @@
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "14-002": "723b625a28",
+   "14-002": "b0ccd6cb3c",
    "14-006": "29f7d81ed0",
    "14-007": "2b03bd3c17"
   },
@@ -433,7 +433,7 @@
     "order": 1,
     "record_id": "14-002",
     "card_id": "EC-14-002",
-    "beat": "Marylanders who side with the South burn railroad bridges north and east of Baltimore. Northern troops leave the cars at Havre de Grace and go on by water to Annapolis. Your line is cut in two. Hire steamers to fill the gap, or put every man on the bridges?"
+    "beat": "Marylanders who side with the South burn parts of the railroad bridges over the Gunpowder and Bush Rivers, near Baltimore. Northern troops leave the cars at Havre de Grace and go on by water to Annapolis. Your line is cut in two. Hire steamers to fill the gap, or put every man on the bridges?"
    },
    {
     "order": 2,
@@ -482,7 +482,7 @@
   "storyline_id": "SL-united-states-07",
   "kind": "campaign",
   "title": "Keep the Baltimore and Ohio Open",
-  "premise": "One border railroad keeps being stopped and keeps starting again. The Baltimore and Ohio reopens after a year, loses its iron bridge, throws up a timber one in days, and is robbed by riders in the night. The player must keep a border railroad running with timber, guards and nerve.",
+  "premise": "One border railroad keeps being stopped and keeps starting again. The Baltimore and Ohio reopens after a year, loses its iron bridge, throws up a timber one in days, and is robbed by riders. The player must keep a border railroad running with timber, guards and nerve.",
   "link_basis": "Six records name the Baltimore and Ohio. The seventh, 14-013, names only the Baltimore to Wheeling mail train, not the company; it is included because raiders again stop a train in the same region.",
   "record_ids": [
    "14-010",
@@ -496,11 +496,11 @@
   "source_status": "unchecked",
   "source_hash": {
    "14-010": "34c027b2b2",
-   "10-017": "c0d697141b",
-   "10-018": "a91d4e0daa",
-   "10-015": "85300af4f9",
+   "10-017": "4c7b9a93a5",
+   "10-018": "1708b547cb",
+   "10-015": "e55f740742",
    "10-016": "b4af784ea4",
-   "10-014": "d4b69af187",
+   "10-014": "ac5927cd9c",
    "14-013": "16cbffdbb2"
   },
   "chapters": [
@@ -520,7 +520,7 @@
     "order": 3,
     "record_id": "10-018",
     "card_id": "EC-10-018",
-    "beat": "Four days after its bridges were wrecked, the railroad has a new timber bridge over Buffalo Creek and runs a troop train across it. Cut timber had been kept ready. Hob Tanner wants money for lumber you may never need. How many spare bridges will you keep in the yard?"
+    "beat": "Days after its bridges were wrecked, the railroad has a new timber bridge over Buffalo Creek and runs a troop train across it. Cut timber had been kept ready. Hob Tanner wants money for lumber you may never need. How many spare bridges will you keep in the yard?"
    },
    {
     "order": 4,
@@ -538,7 +538,7 @@
     "order": 6,
     "record_id": "10-014",
     "card_id": "EC-10-014",
-    "beat": "Mosby's men stop a train by night near Duffields and ride off with government pay money and prisoners. Richmond's paper puts the haul at $200,000. A pay chest is due on your line. Guard it heavily, send it quietly, or run a decoy?"
+    "beat": "Mosby's men strike the line near Duffields, destroy a mail train and take government pay money and prisoners. Richmond's headline says $200,000; General Lee's report says $168,000. A pay chest is due on your line. Guard it heavily, send it quietly, or run a decoy?"
    },
    {
     "order": 7,
@@ -559,7 +559,7 @@
     "note": "His men appear at Duffields in June and October 1864"
    },
    {
-    "name": "Major Harry Gilmor",
+    "name": "Harry Gilmor",
     "real": true,
     "note": "Named in the record of the Kearneysville robbery"
    },
@@ -575,7 +575,7 @@
    }
   ],
   "ending_hooks": [
-   "Four-day bridges: raiders stop coming because the line is always open again before they get home.",
+   "Quick bridges: raiders stop coming because the line is always open again before they get home.",
    "The armored purse: no pay chest is ever lost, but the guards eat the profits.",
    "Rebuilt in stone and iron: peace comes, and your first act is to replace every timber span."
   ],
@@ -606,11 +606,11 @@
   "source_hash": {
    "10-010": "27a1aa667b",
    "10-011": "89e7c2831a",
-   "10-007": "57d4984f56",
-   "10-008": "065763fc4c",
+   "10-007": "f2ac09b461",
+   "10-008": "19041b4004",
    "10-005": "09f630eecd",
-   "10-001": "300a323c40",
-   "10-009": "497eb3cdaa"
+   "10-001": "7daca03f01",
+   "10-009": "5ab5f86508"
   },
   "chapters": [
    {
@@ -647,13 +647,13 @@
     "order": 6,
     "record_id": "10-001",
     "card_id": "EC-10-001",
-    "beat": "A rail snaps under a Richmond-bound train near Amelia Court House and the last two box cars go down a bank. Conductor George W. Lindsay moves the hurt men to a passenger car and gets in two hours late. Run your worn rails slowly, or tear up a siding to replace them?"
+    "beat": "A rail snaps under a Richmond-bound train near Amelia Court House and the last two box cars go down a bank. Conductor George W. Lindsay moves the hurt men to a passenger car and gets in about two in the morning. Run your worn rails slowly, or tear up a siding to replace them?"
    },
    {
     "order": 7,
     "record_id": "10-009",
     "card_id": "EC-10-009",
-    "beat": "Two trains, one climbing and one coming down, meet at Chula. Two people die, and the paper does not name the enslaved man among them, only the estate that held him. Your report must list everyone who was aboard. Decide what your company writes down, and whom it owes."
+    "beat": "Two trains, one going up the line and one coming down, run together at Chula. Two Black men die. The paper names neither, only the estate that held one of them in slavery. Your report must list everyone who was aboard. Decide what your company writes down, and whom it owes."
    }
   ],
   "recurring": [
@@ -694,7 +694,7 @@
   "storyline_id": "SL-united-states-09",
   "kind": "recurring-character",
   "title": "The Roads Around Richmond",
-  "premise": "Six troubles on two railroads that serve one wartime city: a washed-out track, a borrowed engine lost, two burst boilers, a broken axle, a meeting on the line. Between them come small mercies from strangers. The player runs worn engines into a crowded city and must decide what to mend first.",
+  "premise": "Six troubles on two railroads that serve one wartime city: a washed-out track, a borrowed engine lost, two burst boilers, a broken axle, one train run into another. Between them come small mercies from strangers. The player runs worn engines into a crowded city and must decide what to mend first.",
   "link_basis": "Three records name the Virginia Central Railroad and three the Richmond & Petersburg Railroad, all in Virginia between 1861 and 1864. The records are otherwise separate accidents.",
   "record_ids": [
    "09-001",
@@ -706,12 +706,12 @@
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "09-001": "7efb8575cb",
-   "10-012": "b029af3e44",
+   "09-001": "c77bba8cd6",
+   "10-012": "22879fb4e3",
    "10-013": "739d7e722b",
-   "10-006": "16a9e47354",
-   "10-004": "6cedab9b43",
-   "10-003": "9dffe1c477"
+   "10-006": "fdd44ce6ab",
+   "10-004": "83b771d194",
+   "10-003": "e9c5ccb00c"
   },
   "chapters": [
    {
@@ -742,13 +742,13 @@
     "order": 5,
     "record_id": "10-004",
     "card_id": "EC-10-004",
-    "beat": "The boiler of a freight engine bursts in a deep cut outside Petersburg. Four railroad men die, and the paper thinks the cause will never be known. Your engines run hot and late every day. Lower the pressure and miss your times, or shop them one by one?"
+    "beat": "The boiler of a freight engine bursts in a deep cut outside Petersburg. Four men die, and the paper thinks the cause will never be known. Your engines run hot and late every day. Lower the pressure and miss your times, or shop them one by one?"
    },
    {
     "order": 6,
     "record_id": "10-003",
     "card_id": "EC-10-003",
-    "beat": "A passenger accommodation train and a southbound freight meet near Beaver Dam. An engine and cars are badly damaged, but nobody is hurt and the line is soon open. You have been lucky. Spend the evening celebrating, or rewriting the meeting orders?"
+    "beat": "An accommodation train runs into a freight going the same way near Beaver Dam. An engine and cars are badly damaged, but nobody is hurt and the line is soon open. You have been lucky. Spend the evening celebrating, or rewriting the running orders?"
    }
   ],
   "recurring": [
@@ -813,7 +813,7 @@
   "source_hash": {
    "14-009": "a3c0dd889f",
    "14-005": "346fbf7560",
-   "10-002": "0431d55d6f",
+   "10-002": "2e2dba39a6",
    "14-012": "52382a73be",
    "14-014": "1b4176f56a"
   },
@@ -834,7 +834,7 @@
     "order": 3,
     "record_id": "10-002",
     "card_id": "EC-10-002",
-    "beat": "A freight runs past a red signal at Stony Creek and strikes a mail train stopped for fuel and water. A wounded South Carolina soldier on his way home is killed. Your train is standing at the tank right now. Who walks back along the track, and how far?"
+    "beat": "A freight runs past a red signal at Stony Creek and strikes a mail train stopped for fuel and water. A wounded South Carolina soldier, being moved to a hospital nearer his home, is killed. Your train is standing at the tank right now. Who walks back along the track, and how far?"
    },
    {
     "order": 4,

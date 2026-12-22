@@ -1,0 +1,6 @@
+finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
+121-S01,121-001;121-002,dates,medium,first_reported,"The field holds the cable date, not the date of the only paper opened.","first_reported 1897-02-02; report rows: Ann Arbor Democrat, 1897-02-05.",Use 1897-02-05 and keep 2 February as the cable date.
+121-S02,121-001,content,medium,summary; killed,"The summary leaves out that the attack killed or badly hurt 45 of 100 guards, so it reads as a comic tale.","Writing note: ""45 of 100 guards killed or badly hurt""; log: blank because it is ""one mixed figure"".",Put the mixed figure in the summary.
+121-S03,121-002,sums,medium,injured; summary,"Injured is blank and the summary silent, although a quote lists more than a dozen wounded.","""Gonzales Aedo, the conductor, the brakemen and twelve private soldiers were wounded."" That is at least 14 plus the brakemen.","Write ""at least 14, plus brakemen""."
+121-S04,121-002,quote support,low,how_it_ended,"The quote covers the repair train only, not the bodies going to Havana.","""A repair train was sent out from Candelaria"".",Quote the burial line.
+121-S05,121-003,quote support,low,summary,The line being mined six times has no fact row.,"""a line that had been mined six times in the war"".",Add the quote.

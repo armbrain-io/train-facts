@@ -1,2 +1,4 @@
 finding_id,record_ids,check,severity,field,problem,evidence,suggested_fix
 106-S01,106-001,translation,low,english_translation,"The column holds the word ""Same"" instead of text.","""Same (only the English translation is online)""",Leave it blank; the note belongs in the log.
+106-S02,106-003,sums,medium,killed,177 deaths over years of building are placed on an opening in 1882.,"killed = ""177 (during construction of the summit tunnel)""; event_type opening.","Leave killed blank and keep 177 as its own fact, or totals for 1882 will be wrong."
+106-S03,106-003,quote support,medium,summary,The claim that militia put down miners who asked for better pay has no fact row.,"Facts cover the dates, 15 km, 177 deaths and Favre only.",Add the quote and the year of the strike.

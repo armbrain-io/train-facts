@@ -382,7 +382,7 @@
    "171-003": "2c4bcd671e",
    "171-004": "642de26d9e",
    "171-005": "3884954b76",
-   "171-006": "4f7af69c3b"
+   "171-006": "2bd2c08254"
   },
   "chapters": [
    {
@@ -419,7 +419,7 @@
     "order": 6,
     "record_id": "171-006",
     "card_id": "EC-171-006",
-    "beat": "Jack dies at the home of his master, F. G. Moore, once stationmaster at Lewes. He was nearly thirteen and had been shown to royalty. Game hook: the crews want a memorial. Pay for a plaque at the terminus, or start a yearly collection in his name."
+    "beat": "Jack dies at the home of his master. He was nearly thirteen and had been shown to royalty. Game hook: the crews want a memorial. Pay for a plaque at the terminus, or start a yearly collection in his name."
    }
   ],
   "recurring": [
@@ -437,11 +437,6 @@
     "name": "Help",
     "real": true,
     "note": "Collie given to the railwaymen as a collector, 171-005."
-   },
-   {
-    "name": "F. G. Moore",
-    "real": true,
-    "note": "Jack's master, former Lewes stationmaster, 171-006."
    }
   ],
   "ending_hooks": [
