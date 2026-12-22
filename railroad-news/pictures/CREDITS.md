@@ -8,6 +8,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Abbie Rowe, National Park Service, Harry S. Truman Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Truman_with_wife_and_daughter.jpg>
   - Saved as: files/07-007-P1 (stories 07-007, 07-008, 07-009, 07-010, 07-036, 07-037, 07-038)
+- **Texas and Pacific Locomotive.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Renelibrary
+  - Credit line: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Locomotive.jpg>
+  - Saved as: files/08-001-P1 (stories 08-001)
+- **UP844 - Flickr - pinemikey.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Michael Martin
+  - Credit line: Michael Martin, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:UP844_-_Flickr_-_pinemikey.jpg>
+  - Saved as: files/08-020-P1 (stories 08-020)
+- **State Funeral for 41st President George H. W. Bush Train Departure Ceremony 181206-A-EV635-500.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Spc. James Harvey, U.S. Army, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:State_Funeral_for_41st_President_George_H._W._Bush_Train_Departure_Ceremony_181206-A-EV635-500.jpg>
+  - Saved as: files/08-025-P1 (stories 08-025)
+- **Union Pacific Big Boy No. 4014 in Hearne, Texas - October 2024 - 01.jpg**
+  - License: CC BY 2.0
+  - Rights holder: David Rives
+  - Credit line: David Rives, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_No._4014_in_Hearne,_Texas_-_October_2024_-_01.jpg>
+  - Saved as: files/08-028-P1 (stories 08-028, 08-035)
 - **Garfield assassination engraving.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -26,6 +50,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Lincoln Home National Historic Site, National Park Service, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:President_Abraham_Lincoln%27s_funeral_train,_Lincoln_Home_National_Historic_Site,_1865._(6128074fb49b4391b748376b38cb8c3f).jpg>
   - Saved as: files/14-003-P2 (stories 14-003, 14-004)
+- **Nikita Khrushchev visits Helsinki on President Urho Kekkonen's 60th Birthday 1960 (JOKAVN4A2A02-5).tif**
+  - License: CC BY 4.0
+  - Rights holder: Bror Brandt / Finnish Heritage Agency
+  - Credit line: Bror Brandt, JOKA, Vastra Nyland, Finnish Heritage Agency, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nikita_Khrushchev_visits_Helsinki_on_President_Urho_Kekkonen%27s_60th_Birthday_1960_(JOKAVN4A2A02-5).tif>
+  - Saved as: files/147-007-P1 (stories 147-007)
 - **De Witt Clinton (Howden, Boys' Book of Locomotives, 1907).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -110,12 +140,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frank Leslie's Illustrated Newspaper, 24 September 1881, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Workmen_laying_the_new_railroad_track_on_the_night_of_September_5th_-_from_sketches_by_a_staff_artist._LCCN95509679.jpg>
   - Saved as: files/16-007-P1 (stories 16-007)
+- **Soviet leader Nikita Khrushchev and entourage watching filming at 20th Century-Fox studio in Los Angeles, Calif., 1959.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Los Angeles Times
+  - Credit line: Los Angeles Times, UCLA Library, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Soviet_leader_Nikita_Khrushchev_and_entourage_watching_filming_at_20th_Century-Fox_studio_in_Los_Angeles,_Calif.,_1959.jpg>
+  - Saved as: files/164-001-P1 (stories 164-001)
+- **Queen Marie at Station, 10-18-26 LCCN2016842550.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: National Photo Company Collection, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Queen_Marie_at_Station,_10-18-26_LCCN2016842550.jpg>
+  - Saved as: files/164-003-P1 (stories 164-003, 164-004)
 - **President Harry S. Truman Walks To His Train 2015-2166.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Harry S. Truman Library & Museum, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:President_Harry_S._Truman_Walks_To_His_Train_2015-2166.jpg>
   - Saved as: files/164-006-P1 (stories 164-006, 164-017)
+- **TrumanDepot.jpg**
+  - License: Public domain
+  - Rights holder: EGDJ (released to the public domain)
+  - Credit line: EGDJ, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TrumanDepot.jpg>
+  - Saved as: files/164-007-P1 (stories 164-007)
 - **PuckMagazine15Apr1903.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -140,6 +188,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: FDR Presidential Library & Museum, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:FDR-George-VI-June-8-1939.jpg>
   - Saved as: files/164-012-P1 (stories 164-012)
+- **Beatles Washington Coliseum.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Marion S. Trikosko, U.S. News & World Report collection, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Beatles_Washington_Coliseum.jpg>
+  - Saved as: files/164-014-P1 (stories 164-014)
+- **Amtrak 4934 at Elizabeth, November 1974.jpg**
+  - License: Public domain
+  - Rights holder: Hikki Nagasaki (released all rights)
+  - Credit line: Hikki Nagasaki, TrainWeb, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Amtrak_4934_at_Elizabeth,_November_1974.jpg>
+  - Saved as: files/164-015-P1 (stories 164-015)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
