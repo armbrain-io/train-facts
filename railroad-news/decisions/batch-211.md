@@ -43,3 +43,10 @@
 - no report from the time found: 211-038 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. 
 - no report from the time found: 211-039 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. 
 - no report from the time found: 211-040 (rests on the museum page). From a researcher's typed summary of the railway's Weekly Notices to staff, hosted by the museum; the notice itself was not seen. The source spells Railways as Ralways. The strike start date is not given; this is the date of the notice.
+
+## How these records were read
+- Every page was read through a tool that answers with a small language model. It was asked for exact sentences, but the wording was not checked letter by letter, so check quotes against the page before printing them. No scan was viewed. Magazine and journal PDFs are machine-read text.
+- No newspaper from the time was opened, so batch-NN-reports.csv is empty. No picture was recorded (none opened and confirmed).
+- A fact row with an empty quote means the detail was in the page but no exact sentence was captured. Latitude and longitude are left blank.
+- "Museum" pages here include the museum's own magazine, papers and collection stories.
+- Sites or pages that did not open are named in museums/checklist-D.csv. No site showed a bot check. "robots.txt could not be read" pages were not opened.

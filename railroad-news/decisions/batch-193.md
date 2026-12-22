@@ -53,3 +53,7 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - no report from the time found: 193-035 (not searched)
 - 193-040: Fire filed under storm for want of a fire value.
 - no report from the time found: 193-040 (not searched)
+
+- 101 of 192 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
+- Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
+- Latitude and longitude left blank.

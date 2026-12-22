@@ -40,3 +40,10 @@
 - no report from the time found: 212-038 (rests on the museum page). The sums were read in the article; the captured sentence does not repeat the figure.
 - no report from the time found: 212-039 (rests on the museum page). 
 - no report from the time found: 212-040 (rests on the museum page). 
+
+## How these records were read
+- Every page was read through a tool that answers with a small language model. It was asked for exact sentences, but the wording was not checked letter by letter, so check quotes against the page before printing them. No scan was viewed. Magazine and journal PDFs are machine-read text.
+- No newspaper from the time was opened, so batch-NN-reports.csv is empty. No picture was recorded (none opened and confirmed).
+- A fact row with an empty quote means the detail was in the page but no exact sentence was captured. Latitude and longitude are left blank.
+- "Museum" pages here include the museum's own magazine, papers and collection stories.
+- Sites or pages that did not open are named in museums/checklist-D.csv. No site showed a bot check. "robots.txt could not be read" pages were not opened.

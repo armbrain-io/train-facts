@@ -49,3 +49,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 195-012,place,"Tunbridge Wells West, Kent",,1996,https://spavalleyrailway.co.uk/history-line-closure/,museum,The first public services operated on 21st December 1996,
 195-012,country,Britain,,1996,https://spavalleyrailway.co.uk/history-line-closure/,museum,,
 195-012,railroad,Spa Valley Railway,,1996,https://spavalleyrailway.co.uk/history-line-closure/,museum,,
+195-013,event_date,1991-02-09,,1991,https://www.barrowhill.org/history/,museum,The final hours of 9 February were well documented,
+195-013,place,"Barrow Hill, near Chesterfield, Derbyshire",,1991,https://www.barrowhill.org/history/,museum,"Both Class 20 locomotives departed for Worksop, driven by Bob Hill",
+195-013,country,Britain,,1991,https://www.barrowhill.org/history/,museum,,
+195-013,railroad,British Rail,,1991,https://www.barrowhill.org/history/,museum,,
+195-013,people_named,Pete Hodges (shed foreman); Joe Denston; Bob Hill (driver),,1991,https://www.barrowhill.org/history/,museum,"Both Class 20 locomotives departed for Worksop, driven by Bob Hill",

@@ -57,3 +57,7 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - no report from the time found: 191-039 (not searched)
 - 191-040: 15 March 1891 was a Sunday; the day should be checked.
 - no report from the time found: 191-040 (not searched)
+
+- 103 of 187 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
+- Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
+- Latitude and longitude left blank.

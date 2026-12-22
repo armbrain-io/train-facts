@@ -26,3 +26,16 @@
 - no report from the time found: 213-024 (rests on the museum page). The page gives November 1923 without a day. It says the Zoo line was the only horse tram route left in Melbourne by 1919.
 - no report from the time found: 213-025 (rests on the museum page). 
 - no report from the time found: 213-026 (rests on the museum page). Another paper on the same site (https://hawthorntramdepot.org.au/papers/women.htm) gives 1955; 1956 is kept because this page repeats it for the resolution.
+- no report from the time found: 213-027 (rests on the museum page). 
+- no report from the time found: 213-028 (rests on the museum page). A petition, not a walkout; filed under strike as the nearest type.
+- no report from the time found: 213-029 (rests on the museum page). 
+- no report from the time found: 213-030 (rests on the museum page). 
+- no report from the time found: 213-031 (rests on the museum page). The opening date of the electric line is from https://hawthorntramdepot.org.au/papers/horse.htm.
+- no report from the time found: 213-032 (rests on the museum page). 
+
+## How these records were read
+- Every page was read through a tool that answers with a small language model. It was asked for exact sentences, but the wording was not checked letter by letter, so check quotes against the page before printing them. No scan was viewed. Magazine and journal PDFs are machine-read text.
+- No newspaper from the time was opened, so batch-NN-reports.csv is empty. No picture was recorded (none opened and confirmed).
+- A fact row with an empty quote means the detail was in the page but no exact sentence was captured. Latitude and longitude are left blank.
+- "Museum" pages here include the museum's own magazine, papers and collection stories.
+- Sites or pages that did not open are named in museums/checklist-D.csv. No site showed a bot check. "robots.txt could not be read" pages were not opened.

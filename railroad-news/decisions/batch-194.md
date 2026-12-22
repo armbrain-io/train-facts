@@ -57,3 +57,7 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - no report from the time found: 194-039 (not searched)
 - 194-040: Railway name is from general knowledge of the Eaton siding line; check.
 - no report from the time found: 194-040 (not searched)
+
+- 97 of 186 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
+- Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
+- Latitude and longitude left blank.
