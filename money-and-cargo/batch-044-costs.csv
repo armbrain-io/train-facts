@@ -1,0 +1,10 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-044-001,India,,1908,fuel,"Bengal coal, sold in Bombay",17-0-0,INR (Rs a p),ton,Bengal coal at Bombay after the sharp rise.
+COST-044-002,India,,1905,fuel,"Bengal coal, sold in Bombay",Rs. 10-0-0 to Rs. 12-4-0,INR (Rs a p),ton,Bengal coal at Bombay before the rise; a printed range.
+COST-044-003,India,,1908,fuel,"English coal, sold in Bombay",Rs. 12-8-0 to Rs. 18-6-0,INR (Rs a p),ton,Imported coal at Bombay; a printed range.
+COST-044-004,India,East Indian,1905,tolls,"terminal charge, class goods",6,Indian pies,other: maund,Fixed station charge added to the mileage rate.
+COST-044-005,India,,1939-40,everyday price,"rice, wholesale, Calcutta",Rs 4 0a 0p,INR (Rs a p),other: Bengal maund,"Wholesale price, last week of April in 1939-40."
+COST-044-006,India,,1940-41,everyday price,"rice, wholesale, Calcutta",Rs 5 0a 0p,INR (Rs a p),other: Bengal maund,"Wholesale price, last week of July in 1940-41."
+COST-044-007,India,,1939-40,everyday price,"wheat, wholesale, Karachi",Rs 24 14a 0p,INR (Rs a p),other: candy of 656 pounds,"Wholesale price, last week of April in 1939-40."
+COST-044-008,India,,1940-41,everyday price,"wheat, wholesale, Karachi",Rs 34 14a 0p,INR (Rs a p),other: candy of 656 pounds,"Wholesale price, last week of December in 1940-41."
+COST-044-009,India,,1940-41,everyday price,"cement, wholesale, Calcutta",Rs 37 0a 0p,INR (Rs a p),ton,"Wholesale price, last week of September in 1940-41. The April to August prices that year carried a surcharge of Rs. 1-8 per ton 'to cover average increased Railway freight charges'."
