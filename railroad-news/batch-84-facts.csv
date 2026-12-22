@@ -113,3 +113,13 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 84-020,country,Brazil,,1914,https://www.correiodoestado.com.br/memorias/viagem-insolita-nos-trilhos-do-acaso-o-inicio-do-fim-do-trem-do/335359/,newspaper,,
 84-020,railroad,Noroeste do Brasil Railway,,1914,https://www.correiodoestado.com.br/memorias/viagem-insolita-nos-trilhos-do-acaso-o-inicio-do-fim-do-trem-do/335359/,newspaper,,
 84-020,how_it_ended,The federal government took over the line in 1915.,,1914,https://www.correiodoestado.com.br/memorias/viagem-insolita-nos-trilhos-do-acaso-o-inicio-do-fim-do-trem-do/335359/,newspaper,,
+84-021,event_date,1890-07-25,,1890,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-021,place,"Paranapiacaba, Serra do Mar",,1890,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,Lugar de onde se avista o mar.,Place from which the sea can be seen.
+84-021,country,Brazil,,1890,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-021,railroad,São Paulo Railway,,1890,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-021,how_it_ended,The cemetery is now a protected site.,,1890,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-022,event_date,1900,,1900,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-022,place,"Paranapiacaba, Serra do Mar",,1900,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-022,country,Brazil,,1900,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-022,railroad,São Paulo Railway,,1900,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,
+84-022,how_it_ended,One of them saved a train when a cable broke in 1956.,,1900,https://diariodotransporte.com.br/2019/03/10/historia-paranapiacaba-e-um-modesto-heroi-da-ferrovia/,news outlet,,

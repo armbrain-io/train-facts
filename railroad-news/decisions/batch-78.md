@@ -28,3 +28,5 @@
 - 78-024 gold: found October 2019; first public notice June 2020.
 - vrtnws.be camel tweet and driverless train in Vorst: good odd stories, but the pages show no date; put in leads.
 - houseofswitzerland.org calls the Rigi line "Europe's first mountain railway" (its title).
+- no report from the time found: 78-028
+- no report from the time found: 78-029

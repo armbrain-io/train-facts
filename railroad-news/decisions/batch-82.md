@@ -36,3 +36,13 @@
 - 82 Retiro: opened 1 August 1915 per the page read.
 - Strikes: page12 list has only 1888 and 1917 in or near the period; the 1912 drivers' strike is still a lead.
 - The 1912 strike report quotes the union paper La Fraternidad as given in a later study; paper itself not opened, printed more than 30 days after the strike.
+- no report from the time found: 82-024
+- no report from the time found: 82-025
+- no report from the time found: 82-026
+- no report from the time found: 82-027
+- no report from the time found: 82-028
+- no report from the time found: 82-029
+- no report from the time found: 82-030
+- no report from the time found: 82-031
+- no report from the time found: 82-032
+- no report from the time found: 82-033

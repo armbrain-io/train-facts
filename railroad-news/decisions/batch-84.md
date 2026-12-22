@@ -25,3 +25,5 @@
 - Second session (22 Dec 2026, 07:30 UTC on): records written; the first line is out of date.
 - Several openings rest on one hobby page (oocities.org, e_hist.htm) that gives years only: confidence medium at best, check against another source. Porongaba on that page read as Parangaba.
 - Porto Alegre line name is general knowledge. Madeira-Mamoré end points are general knowledge.
+- no report from the time found: 84-021
+- no report from the time found: 84-022

@@ -19,3 +19,6 @@
 - Madureira 2015: the report of 1 August does not give the exact day; month used.
 - Goat's station printed "Botuju" by the reader; station name is Botujuru.
 - no report from the time found: 85-017
+- no report from the time found: 85-018
+- no report from the time found: 85-019
+- no report from the time found: 85-020
