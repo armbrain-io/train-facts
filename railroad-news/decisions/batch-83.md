@@ -24,3 +24,6 @@
 - Once 2012: only the first count (La Jornada, next day) is held here; the final official count still has to be added as a second fact from an opened page.
 - 1993 closure: one record for the Mendoza last train (La Nación) and one for the national closure; both fall on 10 March 1993.
 - Pictures: not searched. Coordinates blank.
+
+- White Train 2007: the report of 6 July does not date the change itself, so month precision.
+- La Capital page on Eva Perón in Rosario opened: it does not mention trains, so no record.

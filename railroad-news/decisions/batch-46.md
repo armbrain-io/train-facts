@@ -46,3 +46,15 @@
 - no report from the time found: 46-018
 - no report from the time found: 46-019
 - 46-019: the page gives a distance of about three kilometres, which does not fit Cecchina to Rome, so distance left out.
+
+- no report from the time found: 46-020
+- no report from the time found: 46-021
+- no report from the time found: 46-022
+
+- no report from the time found: 46-023
+- no report from the time found: 46-024
+- no report from the time found: 46-025
+- no report from the time found: 46-026
+- 46-027: strike began about 16 or 17 April: the Chamber said on 17 April "da ieri". Machine-read text; scan not viewed.
+- no report from the time found: 46-028
+- 46-028: the page calls the Swiss president Louis Forrer; the usual name is Ludwig.

@@ -18,3 +18,5 @@
 - JTA is a news agency; its bulletin city is entered as New York from general knowledge.
 - JTA 1949 gives the independence date wrongly (4 May 1948 for 14 May); not repeated.
 - Pictures: not searched.
+
+- 1951 strike: the bulletin of 19 October (Friday) says it began in a small way on Sunday, so 14 October. Trains-worldexpresses.com gives years only; its 1858 for Smyrna-Aidin may be the first section.

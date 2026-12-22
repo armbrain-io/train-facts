@@ -22,3 +22,23 @@
 - 42-016: cause not given on the page; the third headline idea is a question.
 - no report from the time found: 42-017
 - sncf timeline page dates the 515.3 km/h run to 1991; other sources say May 1990: not used.
+
+- no report from the time found: 42-018
+- no report from the time found: 42-019
+- no report from the time found: 42-020
+- no report from the time found: 42-021
+- no report from the time found: 42-022
+- 42-022: the white cap is general knowledge.
+- no report from the time found: 42-023
+- no report from the time found: 42-024
+- no report from the time found: 42-025
+
+- no report from the time found: 42-026
+- 42-026: "not badly hurt" is an inference from the page: he walked. His health later failed: be kind.
+- no report from the time found: 42-027
+- no report from the time found: 42-028
+- no report from the time found: 42-029
+- no report from the time found: 42-030
+- 42-030: source is a travel guide, not a newspaper; see facts.
+- no report from the time found: 42-031
+- 42-031: the two figures may be from different years.

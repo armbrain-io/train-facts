@@ -33,3 +33,20 @@
 - no report from the time found: 47-018
 - no report from the time found: 47-019
 - no report from the time found: 47-020
+
+- no report from the time found: 47-021
+- no report from the time found: 47-022
+- 47-022: the page gives no date; the year 1921 is general knowledge.
+- no report from the time found: 47-023
+- 47-023: handle as remembrance, not as a game mechanic.
+- no report from the time found: 47-024
+- 47-024: page says spring 1960; the route Milan-Rome and front lounge are general knowledge.
+- no report from the time found: 47-025
+- 47-025: from a dramatised railway history for schools; treat as colour.
+- no report from the time found: 47-026
+- no report from the time found: 47-027
+- 47-027: most sources give 85 dead; the page opened says 86. Checker to settle.
+- no report from the time found: 47-028
+- 47-028: the page says "Christmas Eve 1984"; other sources say 23 December, so month precision.
+- no report from the time found: 47-029
+- 47-029: page says early 2000s; no year is given, so 2002 only stands for "early 2000s" and must be checked.

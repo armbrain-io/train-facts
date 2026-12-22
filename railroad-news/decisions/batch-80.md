@@ -12,3 +12,13 @@
 - 80-001, 80-002, 80-003: pictures not searched (no page fetches left).
 - Leads come from search result titles only; none of those pages was opened, so what they hold is a guess from the title.
 - Stopped early: page fetches are used up until 07:00 UTC, after the 06:52 stop, and the only browser window is in constant use by another helper. Batch left open; start from the leads file.
+
+- Second pass, 22 Dec from 08:26 UTC. Szczekociny: "Saturday night" in the Irish Times of Monday 5 March 2012, so 3 March.
+- Ciurea: the page says both the night of 31 December 1916 and New Year's Eve 1917; 31 December 1916 used.
+- 1951 train: Czech Television history article; no report from the time found.
+- Places are filed by today's country with the ruler of the day in brackets.
+
+- Kramatorsk is filed as wreck because no other type fits an attack on a station.
+- Łódź trams: the report of 14 January 2008 gives no day for the event, so month precision.
+
+- Bulgarian dates from the railway’s own fan page are mostly to the year. King Carol I held the title of prince in 1869; the page calls him king.

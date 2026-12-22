@@ -25,3 +25,21 @@
 - 40-010: "mill owners" is general knowledge.
 - no report from the time found: 40-011
 - no report from the time found: 40-012
+
+- no report from the time found: 40-013
+- no report from the time found: 40-014
+- no report from the time found: 40-015
+- no report from the time found: 40-016
+- 40-016: "first international line" is the page's claim; other railways dispute it.
+- no report from the time found: 40-017
+
+- no report from the time found: 40-018
+- 40-018: source is a dealer's listing of the signed letter; date is that of the letter, the trip was planned for the next Saturday.
+- no report from the time found: 40-019
+- 40-019: the page gives the year only and does not say who burned it.
+- no report from the time found: 40-020
+- 40-020: "many of them brought over by British contractors": the page says French and English firms employed them; the food headline is colour.
+- no report from the time found: 40-021
+- 40-021: the grip rail is general knowledge of the Fell system.
+- no report from the time found: 40-022
+- no report from the time found: 40-023

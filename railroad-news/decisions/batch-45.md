@@ -30,3 +30,7 @@
 - no report from the time found: 45-024
 - no report from the time found: 45-025
 - 45-025: the sentence does not name the line in the extract; Berlin-Munich is the reading, opened December 2017. The airline headline is colour.
+
+- no report from the time found: 45-026
+- 45-026: the page is dated 5 December 1961 but its text once says 1962; 1961 is used.
+- no report from the time found: 45-027
