@@ -1,0 +1,61 @@
+batch,name,covers,continent,starting_sources
+01,England - South West,"Cornwall, Devon, Somerset, Bristol, Wiltshire, Gloucestershire, Dorset",Europe,Historic England list; Geograph; Wikimedia Commons; county record offices
+02,England - South East,"Kent, Surrey, Sussex, Hampshire, Isle of Wight, Berkshire, Buckinghamshire, Oxfordshire",Europe,Historic England list; Geograph
+03,England - London,Greater London,Europe,Historic England list; London Transport Museum; council records
+04,England - East,"Norfolk, Suffolk, Essex, Cambridgeshire, Hertfordshire, Bedfordshire",Europe,Historic England list; Geograph
+05,England - Midlands,West and East Midlands counties including Lincolnshire,Europe,Historic England list; Geograph
+06,England - North,"Yorkshire, North West, North East, Cumbria",Europe,Historic England list; National Railway Museum; Geograph
+07,Scotland,All of Scotland,Europe,Historic Environment Scotland; Canmore; RAILSCOT
+08,Wales,All of Wales,Europe,Cadw; Coflein; People's Collection Wales
+09,Ireland,Republic of Ireland and Northern Ireland,Europe,National Inventory of Architectural Heritage; National Library of Ireland
+10,USA - New England,"ME, NH, VT, MA, RI, CT",North America,NPS National Register files; state historical commissions
+11,USA - New York,New York State,North America,NPS National Register files; New York State archives
+12,USA - Pennsylvania and New Jersey,"PA, NJ",North America,NPS National Register files; Hagley Museum
+13,USA - Chesapeake and Capital,"MD, DE, DC, VA, WV",North America,NPS National Register files; B&O Railroad Museum
+14,USA - Southeast,"NC, SC, GA, FL, AL, MS, TN, KY",North America,NPS National Register files; state archives
+15,"USA - Ohio, Michigan, Indiana","OH, MI, IN",North America,NPS National Register files; state historical societies
+16,USA - Illinois and Wisconsin,"IL, WI",North America,NPS National Register files; Wisconsin Historical Society
+17,USA - Upper Plains,"MN, IA, MO, ND, SD, NE, KS",North America,NPS National Register files; state historical societies
+18,USA - South Central,"TX, OK, AR, LA",North America,NPS National Register files; Portal to Texas History
+19,USA - Mountain West,"MT, ID, WY, CO, UT, NV, AZ, NM",North America,NPS National Register files; Denver Public Library
+20,USA - California,CA,North America,NPS National Register files; Calisphere
+21,"USA - Northwest, Alaska, Hawaii","WA, OR, AK, HI",North America,NPS National Register files; state archives
+22,Canada - East,Quebec and the Atlantic provinces,North America,Canadian Register of Historic Places; BAnQ
+23,Canada - Ontario,Ontario,North America,Canadian Register of Historic Places; Toronto Public Library
+24,Canada - West and North,"MB, SK, AB, BC, territories",North America,Canadian Register of Historic Places; provincial archives
+25,Mexico,Mexico,North America,INAH; Museo de los Ferrocarriles Mexicanos; Mediateca INAH
+26,"Central America, Caribbean, northern South America","Central America, Caribbean, Colombia, Venezuela, the Guianas",Central and South America,National libraries and heritage registers; dLOC
+27,Brazil,Brazil,South America,IPHAN; Biblioteca Nacional Digital; Arquivo Nacional
+28,Rio de la Plata,"Argentina, Uruguay, Paraguay",South America,Comision Nacional de Monumentos; Archivo General de la Nacion
+29,Andes,"Chile, Peru, Bolivia, Ecuador",South America,Consejo de Monumentos Nacionales de Chile; Memoria Chilena
+30,France - North,Northern half including Paris,Europe,Base Merimee (POP); Gallica
+31,France - South,Southern half,Europe,Base Merimee (POP); Gallica
+32,Germany - North and East,"Berlin, Hamburg, northern and eastern states",Europe,State monument databases; Deutsche Fotothek
+33,Germany - South and West,"Bavaria, Baden-Wurttemberg, Hesse, Rhineland states",Europe,State monument databases; Deutsche Digitale Bibliothek
+34,Low Countries,"Netherlands, Belgium, Luxembourg",Europe,Rijksmonumenten; Inventaris Onroerend Erfgoed; national archives
+35,Alps,"Switzerland, Austria, Liechtenstein",Europe,ETH-Bibliothek image archive; Austrian National Library
+36,Italy,"Italy, San Marino, Vatican",Europe,Fondazione FS archive; Catalogo generale dei beni culturali
+37,Iberia,"Spain, Portugal",Europe,Biblioteca Nacional de Espana; SIPA monument database
+38,Nordics,"Denmark, Norway, Sweden, Finland",Europe,DigitaltMuseum; Finna; Kulturminnesok
+39,Poland and Baltics,"Poland, Lithuania, Latvia, Estonia",Europe,Polona; national heritage registers
+40,Central Europe,"Czechia, Slovakia, Hungary",Europe,National monument catalogues; Fortepan
+41,Southeast Europe,"Slovenia, Croatia, Bosnia, Serbia, Montenegro, Kosovo, North Macedonia, Albania, Greece, Bulgaria, Romania, Moldova",Europe,National heritage registers; Europeana
+42,"European Russia, Ukraine, Belarus",West of the Urals,Europe,National libraries; heritage registers
+43,Turkey and Middle East,"Turkey, Levant, Arabia, Iraq, Iran",Asia,SALT Research; UNESCO files; heritage registers
+44,"Caucasus, Central and North Asia","Georgia, Armenia, Azerbaijan, Central Asia, Siberia, Russian Far East, Mongolia",Asia,Library collections; heritage registers
+45,India - North and East,"Northern, central and eastern India",Asia,Indian Railways heritage pages; British Library; gazetteers
+46,India - West and South,Western and southern India,Asia,Indian Railways heritage pages; British Library; gazetteers
+47,South Asia - other,"Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan",Asia,National archives; British-era gazetteers
+48,Japan,Japan,Asia,National Diet Library; Agency for Cultural Affairs database
+49,China,"Mainland China, Hong Kong, Macau",Asia,Hong Kong Antiquities Office; museum and university collections
+50,Korea and Taiwan,"South and North Korea, Taiwan",Asia,Korea Heritage Service; Taiwan cultural heritage registers
+51,Southeast Asia,"Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, Philippines, Brunei, Timor-Leste",Asia,National archives; KITLV Leiden collections
+52,North Africa,"Morocco, Algeria, Tunisia, Libya, Egypt, Sudan",Africa,National libraries; French and British era archives
+53,East Africa,"Kenya, Uganda, Tanzania, Ethiopia, Djibouti, Eritrea, Somalia, Rwanda, Burundi, South Sudan",Africa,National Museums of Kenya; UK National Archives
+54,West and Central Africa,Countries from Senegal to DR Congo,Africa,Colonial-era archives; heritage registers
+55,South Africa,"South Africa, Lesotho, Eswatini",Africa,SAHRIS; DRISA rail image collection
+56,Southern Africa - other,"Namibia, Botswana, Zimbabwe, Zambia, Malawi, Mozambique, Angola, Madagascar, Mauritius, Reunion, Seychelles, Comoros",Africa,National heritage registers; colonial-era archives
+57,Australia - New South Wales and ACT,"NSW, ACT",Oceania,NSW State Heritage Register; Trove
+58,Australia - Victoria and Tasmania,"VIC, TAS",Oceania,Victorian Heritage Database; Tasmanian Archives; Trove
+59,Australia - North and West,"QLD, SA, WA, NT",Oceania,State heritage registers; Trove; state libraries
+60,New Zealand and Pacific,New Zealand and Pacific islands,Oceania,Heritage New Zealand; Papers Past; Archives NZ
