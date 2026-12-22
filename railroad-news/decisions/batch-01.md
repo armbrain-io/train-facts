@@ -23,3 +23,9 @@
 - 01-025: this is a planned event announced beforehand ("on the 30th inst."); confidence medium because no report of the day itself was read. The word Rail Road is spelled two ways in the item.
 - 01-026 date: paper of Wednesday 12 October 1853 says McLeod "returned on Wednesday"; the item seems copied from a Galveston paper of the week before, so 5 October 1853 is worked out, confidence medium. First name Hugh for McLeod and Paul for Bremond come from the 24 September 1853 Gazette page used in 01-002.
 - 01-027 date: item stands under Saturday, April 21, 1860 and says "Thursday" = 19 April 1860.
+- 01-028 date: item under Friday, February 3, 1860 says "on Wednesday" = 1 February 1860. The weekly issue date is 7 February 1860 (one week after the issue of 1 February and one before 14 February).
+- 01-029 date: item under Thursday, February 16, 1860 says "yesterday" = 15 February 1860. Weekly issue date 21 February 1860 from the one-week sequence after 14 February.
+- 01-030: event = the letter dated Austin, Feb. 7, 1860. Treasurer's name: the paper calls him Mr. Randolph; initials C. H. come from the state ticket printed in the Texas Republican, 5 June 1858. This record follows the loan refusal in 01-016.
+- 01-031 date: paper of Saturday 5 June 1858 says "Tuesday last" = 1 June 1858. This is not the later transcontinental company of the same name. exact_quote left empty: the zoomed scan cut off the line ends, so the text was read but not copied letter for letter. Saunders is spelled so in the paper; a 1907 paper has "Sanders".
+- 01-032 date: undated item in the paper of 5 June 1858 about recent events; May 1858 is worked out, confidence medium. exact_quote left empty for the same reason as 01-031. Bremond's first name comes from the page used in 01-002.
+- 01-033: paid notice dated October 14, 1859, "on and after the twentieth inst." = planned start 20 October 1859.
