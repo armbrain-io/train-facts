@@ -87,7 +87,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 52-011,how_it_ended,Called off after a day by this account; nearly two thousand railwaymen were dismissed.,,1903,https://isgeschiedenis.nl/nieuws/de-spoorwegstaking-van-1903,website,bijna tweeduizend spoorwegarbeiders werden ontslagen,nearly two thousand railway workers were dismissed
 52-011,dismissed,"nearly 2,000",,1903,https://isgeschiedenis.nl/nieuws/de-spoorwegstaking-van-1903,website,bijna tweeduizend spoorwegarbeiders werden ontslagen,nearly two thousand railway workers were dismissed
 52-011,penalty for striking,up to six months in prison,,1903,https://isgeschiedenis.nl/nieuws/de-spoorwegstaking-van-1903,website,hing een celstraf tot zes maanden boven het hoofd,faced a prison term of up to six months
-52-012,event_date,1909,,1909,https://www.canonvannederland.nl/en/eerstespoorlijn,museum,"That is quite cumbersome for a nationwide timetable, which is why the standard time is introduced in 1909",
+52-012,event_date,1909,,1909,https://www.canonvannederland.nl/en/eerstespoorlijn,museum,"The standard time is introduced in 1909: all over the Netherlands, clocks show the same time.",
 52-012,place,Netherlands (nationwide),,1909,https://www.canonvannederland.nl/en/eerstespoorlijn,museum,,
 52-012,country,Netherlands,,1909,https://www.canonvannederland.nl/en/eerstespoorlijn,museum,,
 52-012,town clocks before 1909,each town set its own time,,1909,https://www.canonvannederland.nl/en/eerstespoorlijn,museum,"For centuries, cities were free to determine their own time.",
@@ -117,7 +117,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 52-016,place,Utrecht to Arnhem,,1845,https://en.wikipedia.org/wiki/History_of_rail_transport_in_the_Netherlands,wikipedia,,
 52-016,country,Netherlands,,1845,https://en.wikipedia.org/wiki/History_of_rail_transport_in_the_Netherlands,wikipedia,,
 52-016,railroad,Nederlandsche Rhijnspoorweg-Maatschappij (Dutch Rhenish Railway),,1845,https://en.wikipedia.org/wiki/History_of_rail_transport_in_the_Netherlands,wikipedia,,
-52-016,how_it_ended,"The link to Germany came 11 years later, in 1856.",,1845,https://en.wikipedia.org/wiki/History_of_rail_transport_in_the_Netherlands,wikipedia,"the connection with Germany, was only completed 11 years later, in 1856",
+52-016,how_it_ended,"The link to Germany came 11 years later, in 1856.",,1845,https://en.wikipedia.org/wiki/History_of_rail_transport_in_the_Netherlands,wikipedia,"The final stretch, the connection with Germany, was only completed 11 years later, in 1856",
 52-017,event_date,1837-08-08,,1837,https://en.wikipedia.org/wiki/Hollandsche_IJzeren_Spoorweg-Maatschappij,wikipedia,"founded on 8 August 1837 as a private company, starting operation in 1839 with a line between Amsterdam and Haarlem",
 52-017,place,Netherlands,,1837,https://en.wikipedia.org/wiki/Hollandsche_IJzeren_Spoorweg-Maatschappij,wikipedia,,
 52-017,country,Netherlands,,1837,https://en.wikipedia.org/wiki/Hollandsche_IJzeren_Spoorweg-Maatschappij,wikipedia,,

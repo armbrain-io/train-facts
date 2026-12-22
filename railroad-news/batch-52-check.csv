@@ -42,3 +42,18 @@ id,field,old value,new value,reason
 52-005,record,,fixed,"Article page opened in browser: 2 June 1899, coordinates (51°26′39″N 3°35′44″E), 3 killed, 2 injured, dining room, broken link, unknown cause all match. Removed unsupported 'young'. No report from the time found."
 52-006,record,,fixed,"Article page opened in browser: 15 November 1899, coordinates (51°56′13″N 4°35′24″E), 8 killed (5 at once), 12 or 15 badly hurt, Mayor Dirk Bakker, up to a year in hospital all match. Summary corrected from head-on to rear-end as the page body describes. No report from the time found."
 52-007,record,,ok,"Article page opened in browser: 22 December 1900, coordinates (52°14′17″N 6°6′0″E), express from Amsterdam into stationary regional train, wrongly set switch, 2 killed, 7 injured (5 serious, 2 minor), six weeks' prison all match; only supporting quotes added. No report from the time found."
+52-012,facts.event_date.exact_quote,"That is quite cumbersome for a nationwide timetable, which is why the standard time is introduced in 1909","The standard time is introduced in 1909: all over the Netherlands, clocks show the same time.",quote as returned from the reopened page
+52-015,facts.event_date.exact_quote,"The first stretch connecting Amsterdam to Utrecht opened on December 18, 1843","The first stretch connecting Amsterdam to Utrecht opened on December 18, 1843",quote as returned from the reopened page
+52-016,facts.how_it_ended.exact_quote,"the connection with Germany, was only completed 11 years later, in 1856","The final stretch, the connection with Germany, was only completed 11 years later, in 1856",quote as returned from the reopened page
+52-013,pictures.52-P001.use_status,OK,DO NOT USE,"picture page did not open on recheck (url_not_found), so the licence could not be reconfirmed; set back to OK if the page opens and says public domain"
+52-012,record,,fixed,"cited pages reopened with WebFetch; quotes or picture status corrected, rest matches"
+52-013,record,,fixed,"cited pages reopened with WebFetch; quotes or picture status corrected, rest matches"
+52-015,record,,fixed,"cited pages reopened with WebFetch; quotes or picture status corrected, rest matches"
+52-016,record,,fixed,"cited pages reopened with WebFetch; quotes or picture status corrected, rest matches"
+52-008,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+52-009,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+52-010,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+52-011,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+52-014,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+52-017,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+52-018,record,,ok,"cited page reopened with WebFetch; date, place and figures match"

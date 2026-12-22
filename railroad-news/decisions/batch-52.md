@@ -20,3 +20,6 @@
 - Zandvoort stands off the Haarlem-Leiden line; the page's statement that this was "the first railway line in the Netherlands" is wrong (1839 was first) and was not used.
 - No report from the time found: 52-009, 52-011, 52-012, 52-013 to 52-018.
 - Searched, none found: nothing could be searched, because WebSearch answered "rate limited" each time (06:17-06:30 UTC).
+
+## Independent check 22 Dec 2026 10:55 UTC
+Every record rechecked: 52-001 to 52-007 earlier in the browser, 52-008 to 52-018 now with WebFetch (answers come through a small model; no scans viewed). The one picture page (52-P001) did not open, so the picture is DO NOT USE until someone opens it. 52-008: the museum page gives 38 km/h in English and 40 in Dutch. 52-011 and 154-001 cover the same April 1903 strike from different angles; not merged.

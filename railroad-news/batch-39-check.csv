@@ -1,0 +1,87 @@
+id,field,old value,new value,reason
+39-006,facts.place.exact_quote,,brought about the amalgamation of those companies operating exclusively within what was now the Irish Free State,quote read on reopened page
+39-007,main.railroad,Waterford and Tramore line,Waterford and Tramore Railway,name in the article title
+39-007,facts.railroad.value,Waterford and Tramore line,Waterford and Tramore Railway,match main
+39-008,facts.event_date.exact_quote,,"narrowly missing the hundreds of people milling around, waiting to catch the train back to Waterford",quote read on reopened page
+39-009,facts.event_date.exact_quote,,the last train ran on the last day of December 1960,quote read on reopened page
+39-010,facts.event_date.exact_quote,,a trip with President Cosgrave on 2 December 1931,quote read on reopened page
+39-011,facts.event_date.exact_quote,,a collapsed wall resulting from a burst storm sewer during a storm,quote read on reopened page
+39-012,main.how_it_ended,The coaches were hauled by diesels for a time; the last two units were scrapped in 1964.,The coaches were hauled by diesels until 1955; the last two units were scrapped in 1964.,year given on the reopened page
+39-012,facts.how_it_ended.value,The coaches were hauled by diesels for a time; the last two units were scrapped in 1964.,The coaches were hauled by diesels until 1955; the last two units were scrapped in 1964.,match main
+39-012,main.summary,The Drumm battery trains were taken off when their batteries wore out and electricity was short. They had been a great help in the coal famine of the war years.,"The Drumm battery trains were taken off when their batteries wore out, electricity was short and cheaper alternatives were at hand.",reasons as on the reopened page; the wartime remark was not seen
+39-014,main.summary,"A German agent turned up at Dingle railway station, which had not seen a passenger train for more than a year.","Walter Simon, a German agent put ashore by submarine the night before, turned up at Dingle railway station and asked when the next train would leave. The station had not seen a passenger train for more than a year; he took the bus, was followed by detectives and was arrested in Dublin.",full story read on the reopened page
+39-014,main.people_named,,Walter Simon,named on the reopened page
+39-014,main.how_it_ended,,He was arrested in Dublin and interned for the rest of the war.,read on the reopened page
+39-014,notes.what_came_out_later,He is described on the page as a German spy.,"He was a German spy landed by the submarine U-38. A train took him on from Tralee to Dublin, where he was arrested.",read on the reopened page
+39-016,main.summary,"D. O'Donoghue of the Kingsbridge cloakroom wrote a long apology for not answering the telephone, explaining that an engine was blowing steam at his door while he shouted into an old lady's ear trumpet and a new priest wanted to bless a colleague. He invited the person who complained to run the cloakroom for five minutes.","D. O'Donoghue of the Kingsbridge cloakroom wrote a long apology for not answering the telephone, explaining that an engine was blowing steam at his door while he shouted into an old lady's ear trumpet and a new priest came to give a colleague his blessing. He invited the person who complained to run the cloakroom for five minutes.",wording matched to the letter
+39-016,notes.what_came_out_later,"The Irish Times columnist who found the letter named the old lady as Lady Albinia Brodrick, aged 81, an earl's sister turned republican nurse.","The Irish Times columnist who found the letter picked out another passenger in it as Lady Albinia Brodrick, aged 81, an earl's sister turned republican nurse from Kerry.",the ear-trumpet lady came from Co. Clare; Brodrick is a different passenger
+39-016,facts.event_date.exact_quote,,if you could supervise here for 5 minutes on one of these busy periods,quote read on reopened page
+39-018,facts.event_date.exact_quote,,a seven-carriage steam train left Belfast,quote read on reopened page
+39-021,main.event_date,2019-05-04,2019-05-05,article of Saturday 4 May 2019 says the open day was the following Sunday
+39-021,facts.event_date.value,2019-05-04,2019-05-05,match main
+39-021,main.summary,"Volunteers opened the old Quiet Man station to show how far its repair had come. An American visitor had sent €200,000 worth of timber from Tennessee.","Volunteers announced an open day at the old Quiet Man station to show how far its repair had come after 15 years of work. An American visitor had sent €200,000 worth of timber from Tennessee.",article was printed the day before the open day
+39-023,main.place,"Cork to Bantry, Baltimore and Kinsale","Cork to Bantry and Baltimore, County Cork",Kinsale branch had closed in 1931 according to The Irish Times
+39-023,facts.place.value,"Cork to Bantry, Baltimore and Kinsale","Cork to Bantry and Baltimore, County Cork",match main
+39-023,facts.event_date.exact_quote,,After 112 years in operation the line closed on 31 March 1961.,quote read on reopened page
+39-024,notes.what_was_known_that_day,The last train has gone and sixty people are standing in the rain.,The last train has gone and sixty people are left standing at Kilrush on a cold winter evening.,page does not mention rain
+39-024,main.how_it_ended,Buses took over the route.,People waiting at Kilrush had to be taken on by road.,page does not say in so many words that buses took over the route
+39-024,facts.how_it_ended.value,Buses took over the route.,People waiting at Kilrush had to be taken on by road.,match main
+39-026,main.injured,,none serious,page: passengers escaped death or serious injury
+39-029,facts.event_date.exact_quote,,publicly swallowed the aspirin,quote read on reopened page
+39-029,main.summary,"Members of the Irish Women's Liberation Movement took the train to Belfast to buy contraceptives, which were banned in the Republic, and waved them at customs in Dublin on the way home. Unable to get the pill without a prescription, some had bought aspirin and swallowed that instead.","Members of the Irish Women's Liberation Movement took the train to Belfast to buy contraceptives, which were banned in the Republic, and waved them at Connolly station on the way home. Unable to get the pill without a prescription, some had bought aspirin and swallowed that instead.",match page
+39-036,facts.event_date.exact_quote,,had set the points for the diversion to the siding without obtaining permission from the signalman,quote read on reopened page
+39-036,main.how_it_ended,Wooden-bodied coaches were withdrawn and new steel coaches bought.,"A review of rail safety followed, and CIÉ ordered a new coach fleet built from 1983 to 1989.",as on the reopened page
+39-036,facts.how_it_ended.value,Wooden-bodied coaches were withdrawn and new steel coaches bought.,"A review of rail safety followed, and CIÉ ordered a new coach fleet built from 1983 to 1989.",match main
+39-038,facts.event_date.exact_quote,,took control of one of the green electric trains on a journey to Dun Laoghaire,quote read on reopened page
+39-040,facts.event_date.exact_quote,,CIÉ abandoned the Limerick to Kerry line in 1987,quote read on reopened page
+39-040,facts.track_shipped_to_Sudan.exact_quote,,Twelve miles of the removed track was shipped to the Sudan in Africa.,quote read on reopened page
+39-040,notes.what_came_out_later,,"The RTÉ page says 1987 but dates its film 19 November 1981, so one of the two may be a slip.",dates on the page do not fit together
+39-040,notes.confidence,medium,low,dates on the page do not fit together
+39-014,facts.added,,"{""id"": ""39-014"", ""field"": ""people_named"", ""value"": ""Walter Simon"", ""year"": ""1940"", ""source_link"": ""https://en.wikipedia.org/wiki/Tralee_and_Dingle_Light_Railway"", ""source_type"": ""wikipedia""}",name added
+39-014,facts.added,,"{""id"": ""39-014"", ""field"": ""how_it_ended"", ""value"": ""He was arrested in Dublin and interned for the rest of the war."", ""year"": ""1940"", ""source_link"": ""https://en.wikipedia.org/wiki/Tralee_and_Dingle_Light_Railway"", ""source_type"": ""wikipedia""}",outcome added
+39-026,facts.added,,"{""id"": ""39-026"", ""field"": ""injured"", ""value"": ""none serious"", ""year"": ""1963"", ""source_link"": ""https://www.rte.ie/archives/2018/0106/930851-belfast-dublin-train-derailed/"", ""source_type"": ""news outlet"", ""exact_quote"": ""escaped death or serious injury""}",casualty line added
+39-001,record,,ok,"Wikipedia page reopened: 14 October 1924, Civil War damage, left out of the merger, 2003 replica. No report from the time found"
+39-002,record,,ok,"Wikipedia page reopened: 30 January 1925, four names, five hurt, up to 120 mph; Wikipedia's accident list gives 9 hurt. No report from the time found"
+39-003,record,,ok,"Wikipedia page reopened: 8 August 1953, crew, 14 wagons, 50 minutes late, Derry Journal quoted second hand. No report from the time found"
+39-004,record,,ok,"Wikipedia page reopened: 19 April 2014 last buses, 80 jobs, winding-up petition. No report from the time found"
+39-005,record,,ok,"Irish Times reprint reopened: Thursday night, Liscahane, 20 to 30 men, names, families, 30 mph; 26 wagons in the train. The 17 down the bank was not in the text returned. Scan not viewed"
+39-006,record,,ok,"Ask About Ireland and Wikipedia pages reopened: 1924 Act, 1923 notice, 1 January 1925; CIÉ 1945 is on the Irish Times Tramore page. No report from the time found"
+39-007,record,,ok,"Irish Times page reopened: Daily Express 1929 words, moving museum. No report from the time found"
+39-008,record,,ok,"Irish Times page reopened: August 1947, last train from Waterford, wall, roadway, hundreds waiting. No report from the time found"
+39-009,record,,ok,"Irish Times page reopened: 31 December 1960, 107 years, over 400,000 in 1959, £3,000 a year, dearer buses, tuppence. No report from the time found"
+39-010,record,,ok,"Wikipedia page reopened: 2 December 1931 with Cosgrave, 60 mph, one minute a mile. No report from the time found"
+39-011,record,,ok,"Wikipedia page reopened: 25 June 1935, collapsed wall, storm sewer, charring only. No report from the time found"
+39-012,record,,fixed,"Wikipedia page reopened: 1949 withdrawal, reasons, 1955, 1964. No report from the time found"
+39-013,record,,ok,"Wikipedia page reopened: 17 April 1939, goods continued. No report from the time found"
+39-014,record,,fixed,Wikipedia page reopened: Walter Simon's story read in full; name and outcome added. No report from the time found
+39-015,record,,ok,Wikipedia page reopened: June 1953; about 3 km reopened 1993. No report from the time found
+39-016,record,,fixed,"Irish Times page reopened: 25 August 1943, letter in CIÉ archives; two passengers had been merged into one, corrected. No report from the time found"
+39-017,record,,ok,"Dáil debate page reopened (last 10,000 characters not read): two days, four days, eight branches, milk trains, 4,000 tons, Monday. Official record, no newspaper opened"
+39-018,record,,ok,"RTÉ page reopened: 11 August 1947, 10.30, seven carriages, one train each way, GNR. No report from the time found"
+39-019,record,,ok,"Irish Times page reopened: Barclay, three engines, No. 2 on 6 May 1949, 10.75 tons, out by 1954. The page names Clonsast and Cushina, not which engine went where. No report from the time found"
+39-020,record,,ok,"Irish Times page reopened: Ballyglunin as Castletown, 1952, closed 1976, group formed 2004. No report from the time found"
+39-021,record,,fixed,"Irish Times page reopened: open day was the Sunday after the 4 May 2019 article; €200,000 timber. No report from the time found"
+39-022,record,,ok,"Irish Times page reopened: 26 September 1960, one vote, over £50,000, tickets story, 37,000 names. No report from the time found"
+39-023,record,,fixed,"RTÉ and Irish Times pages reopened: 31 March or 1 April 1961, 112 years, Garda escort, shilling sleepers, Nigeria; place corrected. No report from the time found"
+39-024,record,,fixed,"Clare Champion and RTÉ pages reopened: 31 January 1961, 60 at Kilrush, Kirby, Hanrahan; the 'no-one killed' words are Joe Conway's. No report from the time found"
+39-025,record,,ok,"RTÉ Archives page reopened: last night of 1959, Joe Thompson, Sam Carse. No report from the time found"
+39-026,record,,fixed,"RTÉ Archives page reopened: 60 mph, two hundred aboard, five carriages, loose wheel; accident day not stated. No report from the time found"
+39-027,record,,ok,"RTÉ Archives page reopened: Loco Pat, almost 80 years, Delaney 40 years, 25 June 1963. No report from the time found"
+39-028,record,,ok,"Railway Magazine page reopened: 10 April 1966, 15 stations, three Dublin names. No report from the time found"
+39-029,record,,fixed,"Wikipedia page reopened: 22 May 1971, aspirin swallowed, contraceptives waved. No report from the time found"
+39-030,record,,ok,"RTÉ Archives page reopened: 11 July 1974, Devlin, five-year plan, no loss of employment. No report from the time found"
+39-031,record,,ok,"RTÉ Archives page reopened: 31 May 1975, 230 people, £13, engines, 604 km. No report from the time found"
+39-032,record,,ok,"RTÉ Archives page reopened: second open day, Columbkille 1907, 23 September 1975. No report from the time found"
+39-033,record,,ok,"Irish Times and RTÉ pages reopened: about 3 am 31 March 1976, 12-strong gang, £150,000 then IR£200,000, quote, later acquittals and pardon"
+39-034,record,,ok,"RTÉ Archives page reopened: 3 April 1976 broadcast, towns, protest, Expressway bus. The day rests on the broadcast. No report from the time found"
+39-035,record,,ok,"RTÉ Archives page reopened: Ferns, seven stations, ten year fight, 7 March 1977. No report from the time found"
+39-036,record,,fixed,"Wikipedia page reopened: 18 dead, over 70 or 62 hurt (the accident list says 75), points set without the signalman, 60 mph; aftermath corrected. No report from the time found"
+39-037,record,,ok,"RTÉ Archives page reopened: 23 July 1984, Bray and Howth; green trains are on the second DART page. No report from the time found"
+39-038,record,,ok,"RTÉ Archives page reopened: FitzGerald at the controls, Lawlor, 22 October 1984. No report from the time found"
+39-039,record,,ok,"RTÉ Archives page reopened: 20 May 1987, 1913 engine, 125 years, £3, £1 a pint, mayor. No report from the time found"
+39-040,record,,fixed,"RTÉ Archives page reopened: 1987, Ballingrane first, twelve miles to Sudan; page dates conflict, confidence lowered. No report from the time found"
+39-041,record,,ok,"RTÉ Archives page reopened: 85,000 a day, Murphy, 7 March 2001. No report from the time found"
+39-042,record,,ok,"Ask About Ireland page reopened: 16 September 1937, ten boys, special train, closure 30 September. Company not named on the page. No report from the time found"
+39-043,record,,ok,"Echo page reopened: 16 October 1923 (caption 6 October), ten spans, nine months, £293 7s 5d, £18,125; RTÉ says September 1923. No report from the time found"
+39-044,record,,ok,"History Ireland page reopened: 27 April 1935, crowds, wagons, German scrap firm, folklore. No report from the time found"
+39-045,record,,ok,"Connaught Telegraph and RTÉ pages reopened: 24 September 1989, cattle, 89 hurt or more than seventy, ten kept overnight, retirement day. No report from the time found"

@@ -81,3 +81,4 @@
 - The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
 
 - Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.
+- Check, 2026-12-22 10:58 UTC: all 45 records rechecked against reopened pages. 39-040: the RTE page gives 1987 for the closure but 1981 for its film. 39-029, 39-033 involve living people: public role only.
