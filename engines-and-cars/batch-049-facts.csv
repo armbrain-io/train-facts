@@ -1,0 +1,57 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-049-001,name,DF (Dongfeng),,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"DF, DF3 Class Co'-Co' Diesel-Electrics",
+RS-049-001,kind,diesel,,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"DF, DF3 Class Co'-Co' Diesel-Electrics",
+RS-049-001,country,China,,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"Some hung on in CNR service until the mid 1990s but few, if any, made it beyond the Millenium.",
+RS-049-001,railroad,China National Railway (CNR),,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"Some hung on in CNR service until the mid 1990s but few, if any, made it beyond the Millenium.",
+RS-049-001,first_built,1964,,1964,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,Around 700 DF and 260 of the similar DF3 class were built between 1964 and 1974.,
+RS-049-001,last_built,1974,,1974,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,Around 700 DF and 260 of the similar DF3 class were built between 1964 and 1974.,
+RS-049-001,number_built,around 700 (all DF),locomotives,1964-1974,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,Around 700 DF and 260 of the similar DF3 class were built between 1964 and 1974.,
+RS-049-001,wheel_arrangement,"Co-Co, single ended",,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,a single ended Co-Co producing 1800 hp / 1350 kW,
+RS-049-001,power,1800 hp / 1350 kW,hp / kW,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,producing 1800 hp / 1350 kW with a maximum speed of 100 km/h,
+RS-049-001,top_speed,"100 km/h (maximum, as stated)",km/h,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,with a maximum speed of 100 km/h,
+RS-049-001,retired,"mid 1990s for the last in CNR service; few, if any, after 2000",,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"Some hung on in CNR service until the mid 1990s but few, if any, made it beyond the Millenium.",
+RS-049-001,replaced_by,"DF4B and other more modern diesels, on primary routes",,late 1980s,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"by the late 1980s more modern diesels, such as the DF4B, had ousted them from primary routes",
+RS-049-002,name,DF3 (Dongfeng 3),,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"DF, DF3 Class Co'-Co' Diesel-Electrics",
+RS-049-002,kind,diesel,,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"DF, DF3 Class Co'-Co' Diesel-Electrics",
+RS-049-002,country,China,,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"Some hung on in CNR service until the mid 1990s but few, if any, made it beyond the Millenium.",
+RS-049-002,railroad,China National Railway (CNR),,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"Some hung on in CNR service until the mid 1990s but few, if any, made it beyond the Millenium.",
+RS-049-002,first_built,1964,,1964,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,Around 700 DF and 260 of the similar DF3 class were built between 1964 and 1974.,
+RS-049-002,last_built,1974,,1974,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,Around 700 DF and 260 of the similar DF3 class were built between 1964 and 1974.,
+RS-049-002,number_built,around 260 (all DF3),locomotives,1964-1974,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,Around 700 DF and 260 of the similar DF3 class were built between 1964 and 1974.,
+RS-049-002,wheel_arrangement,Co-Co,,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"DF, DF3 Class Co'-Co' Diesel-Electrics",
+RS-049-002,top_speed,120 km/h (maximum by gearing),km/h,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,geared for a maximum speed of 120 km/h,
+RS-049-002,what_it_pulled,passenger trains (intended use),,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,The DF3 was intended for passenger work,
+RS-049-002,retired,"mid 1990s for the last in CNR service; few, if any, after 2000",,,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"Some hung on in CNR service until the mid 1990s but few, if any, made it beyond the Millenium.",
+RS-049-002,replaced_by,"DF4B and other more modern diesels, on primary routes",,late 1980s,https://railography.co.uk/info/cn_diesels/p02.htm,enthusiast reference site,"by the late 1980s more modern diesels, such as the DF4B, had ousted them from primary routes",
+RS-049-003,name,DF4 (Dongfeng 4),,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,东风4型0001号内燃机车,Dongfeng 4 diesel locomotive no. 0001
+RS-049-003,kind,diesel,,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The locos are double ended Co-Co diesel-electrics,
+RS-049-003,country,China,,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The DF4 is recognised as a Chinese design,
+RS-049-003,maker,Dalian works,,1969,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,DF4 construction began at Dalian in 1969.,
+RS-049-003,first_built,1969 (first prototype); batch production from second half of 1973,,1969,https://www.thepaper.cn/newsDetail_forward_12727015,news article,东风4型第1台样车1969年9月就已经试制成功，正式出厂于1973年。,The first DF4 prototype was successfully trial-built in September 1969 and formally left the works in 1973.
+RS-049-003,first_built,1973 (batch production),,1973,https://www.thepaper.cn/newsDetail_forward_12727015,news article,从1973年下半年起，东风4型内燃机车投入批量生产,From the second half of 1973 the DF4 went into batch production
+RS-049-003,wheel_arrangement,"Co-Co, double ended",,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The locos are double ended Co-Co diesel-electrics,
+RS-049-003,length,21.1 m (no. 0001),m,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,全长21.1米，设计时速100公里,"Overall length 21.1 metres, design speed 100 km/h"
+RS-049-003,power,"2430 kW / 3250 HP (DF4 family, as stated)",kW / HP,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,"powered by a 2430 kW / 3250 HP, 16 cylinder ""V"" engine",
+RS-049-003,top_speed,100 km/h (design),km/h,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,全长21.1米，设计时速100公里,"Overall length 21.1 metres, design speed 100 km/h"
+RS-049-003,what_it_pulled,primarily freight,,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,primarily intended as a freight loco,
+RS-049-003,retired,no. 0001: 2002,,2002,https://www.thepaper.cn/newsDetail_forward_12727015,news article,1973年诞生，2002年于临汾机务段退役,"Born in 1973, retired in 2002 at Linfen locomotive depot"
+RS-049-003,survivors_today,"DF4 0001, Beijing Railway Museum (source undated; page text refers to early 2006)",,source text early 2006; page read 2026-12-22,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,DF4 0001 has an assured future as an exhibit at the Beijing Railway Museum,
+RS-049-004,name,DF4B (Dongfeng 4B),,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The standard DF4 / 4A / 4B has a maximum speed of 100 km/h.,
+RS-049-004,kind,diesel,,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The locos are double ended Co-Co diesel-electrics,
+RS-049-004,country,China,,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The DF4 is recognised as a Chinese design,
+RS-049-004,maker,Dalian works (one of several builders),,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,Dalian building around 1700 DF4B over the next 10 years,
+RS-049-004,number_built,around 1700 (Dalian only),locomotives,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,Dalian building around 1700 DF4B over the next 10 years,
+RS-049-004,wheel_arrangement,"Co-Co, double ended",,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The locos are double ended Co-Co diesel-electrics,
+RS-049-004,top_speed,"100 km/h (standard version, maximum as stated)",km/h,,https://railography.co.uk/info/cn_diesels/p04.htm,enthusiast reference site,The standard DF4 / 4A / 4B has a maximum speed of 100 km/h.,
+RS-049-005,name,DF4DD (Dongfeng 4DD),,,https://www.163.com/dy/article/L385JIN205532G91.html,enthusiast blog article,成为中国铁路史上功率最强的调车型内燃机车,became the most powerful shunting-type diesel locomotive in Chinese railway history
+RS-049-005,kind,diesel,,,https://www.163.com/dy/article/L385JIN205532G91.html,enthusiast blog article,成为中国铁路史上功率最强的调车型内燃机车,became the most powerful shunting-type diesel locomotive in Chinese railway history
+RS-049-005,country,China,,,https://www.163.com/dy/article/L385JIN205532G91.html,enthusiast blog article,成为中国铁路史上功率最强的调车型内燃机车,became the most powerful shunting-type diesel locomotive in Chinese railway history
+RS-049-005,power,3240 kW (4400 hp) rated; 2940 kW (4000 hp) installed,kW (metric hp),,https://www.163.com/dy/article/L385JIN205532G91.html,enthusiast blog article,标定功率为3240千瓦（4400马力），装车功率为2940千瓦（4000马力）。,"Rated power 3240 kW (4400 hp), installed power 2940 kW (4000 hp)."
+RS-049-005,top_speed,100 km/h (maximum operating),km/h,,https://www.163.com/dy/article/L385JIN205532G91.html,enthusiast blog article,最大运行时速为每小时100公里。,The maximum operating speed is 100 km/h.
+RS-049-006,name,DFH5 (Dongfanghong 5),,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,东方红5型0001号内燃机车,Dongfanghong 5 diesel locomotive no. 0001
+RS-049-006,kind,diesel,,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,东方红5型0001号内燃机车,Dongfanghong 5 diesel locomotive no. 0001
+RS-049-006,country,China,,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,1976年4月27日诞生，2002年于天津北机务段退役,"Born 27 April 1976, retired in 2002 at Tianjin North locomotive depot"
+RS-049-006,first_built,1976 (no. 0001),,1976,https://www.thepaper.cn/newsDetail_forward_12727015,news article,1976年4月27日诞生，2002年于天津北机务段退役,"Born 27 April 1976, retired in 2002 at Tianjin North locomotive depot"
+RS-049-006,length,13.7 m,m,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,全长13.7米，时速40至80公里,"Overall length 13.7 metres, speed 40 to 80 km/h"
+RS-049-006,top_speed,40 to 80 km/h (range as printed; not explained),km/h,,https://www.thepaper.cn/newsDetail_forward_12727015,news article,全长13.7米，时速40至80公里,"Overall length 13.7 metres, speed 40 to 80 km/h"
+RS-049-006,retired,no. 0001: 2002,,2002,https://www.thepaper.cn/newsDetail_forward_12727015,news article,1976年4月27日诞生，2002年于天津北机务段退役,"Born 27 April 1976, retired in 2002 at Tianjin North locomotive depot"

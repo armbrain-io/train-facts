@@ -1,0 +1,22 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-024-001,name,DR-Baureihe 01 (Class 01),,,https://de.wikipedia.org/wiki/DR-Baureihe_01,Wikipedia,106 (ab 01 077),106 (from 01 077)
+RS-024-001,railroad,"Deutsche Bundesbahn (DB), among others",,,https://de.wikipedia.org/wiki/DR-Baureihe_01,Wikipedia,DB: 1973,DB: 1973
+RS-024-001,number_built,"231 new, plus 10 converted (all makers)",locomotives,,https://de.wikipedia.org/wiki/DR-Baureihe_01,Wikipedia,Anzahl: 231 + 10 ehem.,Number: 231 + 10 former [text cut off in the extract]
+RS-024-001,top_speed,120 (original permitted limit),km/h,,https://de.wikipedia.org/wiki/DR-Baureihe_01,Wikipedia,Ursprünglich war die Höchstgeschwindigkeit auf 120 km/h begrenzt.,Originally the top speed was limited to 120 km/h.
+RS-024-001,known_faults,Pumps were hard to reach for maintenance,,,https://de.wikipedia.org/wiki/DR-Baureihe_01,Wikipedia,Dies erschwerte die Zugänglichkeit der Pumpen für Wartungsarbeiten,This made the pumps harder to reach for maintenance work
+RS-024-001,retired,1973 (DB),,1973,https://de.wikipedia.org/wiki/DR-Baureihe_01,Wikipedia,DB: 1973,DB: 1973
+RS-024-001,replaced_by,Imported Soviet large diesel locomotives (East German DR),,,https://de.wikipedia.org/wiki/DR-Baureihe_01,Wikipedia,Erst mit der Einfuhr der sowjetischen Großdiesellokomotiven,Only with the import of the large Soviet diesel locomotives
+RS-024-002,name,DRG Class 44,,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,The Class 44 used a lot of steam and correspondingly large amounts of coal.,
+RS-024-002,kind,steam locomotive,,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,Power type: Steam,
+RS-024-002,railroad,Deutsche Reichsbahn (DRG); later Deutsche Bundesbahn (DB),,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,DRG: 44 001 ... 44 2025,
+RS-024-002,first_built,1926,,1926,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"From 1926 to 1949, a total of 1,989 locomotives were manufactured.",
+RS-024-002,last_built,1949,,1949,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"From 1926 to 1949, a total of 1,989 locomotives were manufactured.",
+RS-024-002,last_built,1946 (infobox on the same page),,1946,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,Build date: 1926–1946,
+RS-024-002,number_built,"1,989 (all makers)",locomotives,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"From 1926 to 1949, a total of 1,989 locomotives were manufactured.",
+RS-024-002,number_built,"1,987 (infobox on the same page)",locomotives,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"Total produced: 1,987",
+RS-024-002,wheel_arrangement,1'E h3 (UIC),,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,UIC: 1′E h3,
+RS-024-002,track_gauge,"1,435",mm,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"Gauge: 1,435 mm (4 ft 8+1⁄2 in)",
+RS-024-002,top_speed,"70 or 80 forward, 50 in reverse (maximum)",km/h,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,Maximum speed: Forward: 70 or 80 km/h (43 or 50 mph); Reverse: 50 km/h (31 mph);,
+RS-024-002,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,Fuel type: Coal,
+RS-024-002,known_faults,High steam and coal consumption,,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,The Class 44 used a lot of steam and correspondingly large amounts of coal.,
+RS-024-002,retired,1977 (last coal-fired engine on the DB),,1977,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,The last coal-fired Class 44 locomotive with the DB was taken out of service in 1977 at the,

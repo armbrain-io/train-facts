@@ -1,0 +1,28 @@
+link,place,what it may hold,why it matters
+https://comrails.com/sar_locos/sarl_bg_steam.html,South Australia,"Index of broad gauge steam classes, each with a dimension table","Fills missing cylinder, weight and length fields; not opened, fetch limit"
+https://comrails.com/sar_locos/sarl_ng_steam.html,South Australia,Index of narrow gauge steam classes,"T, Y and other narrow gauge classes; not opened, fetch limit"
+https://comrails.com/sar_locos/r_b_520.html,South Australia,"520 class dimension table (opened, but no exact quotes obtained)",Second source for RS-053-003; reopen for verbatim lines
+https://comrails.com/sar_locos/p_b_520.html,South Australia,Pictures of the 520 class,Pictures for RS-053-003
+https://trainweb.us/nzsteam/htmlfiles.html,New Zealand,Index of New Zealand steam class pages,"Route to most New Zealand classes; not opened, fetch limit"
+https://trainweb.us/nzsteam/ka_class.html,New Zealand,"Ka dimensions, number built, later changes (opened, but no exact quotes obtained)","Gives 30,815 lbf tractive effort against 32,740 at Steam Incorporated; reopen for verbatim lines"
+https://steaminc.org.nz/our-rail-fleet/steam-locomotives/ab608/,New Zealand,"Ab class, No. 608",New record
+https://steaminc.org.nz/our-rail-fleet/steam-locomotives/j-1234/,New Zealand,"J class, No. 1234",New record
+https://steaminc.org.nz/our-rail-fleet/steam-locomotives/ja1271/,New Zealand,"Ja class, No. 1271",New record
+https://steaminc.org.nz/our-rail-fleet/steam-locomotives/wf386/,New Zealand,"Wf class, No. 386",New record
+https://steaminc.org.nz/our-rail-fleet/steam-locomotives/k917/,New Zealand,"K class, No. 917",Second source for RS-053-021
+https://steaminc.org.nz/our-rail-fleet/steam-locomotives/garratt-398/,South Africa,Garratt 398,Check origin first; probably belongs to an Africa batch
+https://paperspast.natlib.govt.nz/newspapers/DOM19390713.2.122,New Zealand,1939 newspaper story headed POWERFUL EXPRESS LOCOMOTIVE,"Period source, probably on the new Ka class"
+https://nzetc.victoria.ac.nz/tm/scholarly/tei-Gov07_07Rail-t1-body-d18-d3.html,New Zealand,"New Zealand Railways Magazine, December 1932","Period railway source, may cover the K class"
+https://natlib.govt.nz/records/23204478,New Zealand,Blueprint plan for K class No. 900,Maker drawing for RS-053-021; check license
+https://collection.motat.nz/topics/71/the-arrival-of-a-motat-icon,New Zealand,"Museum page on a preserved locomotive, probably K 900",Second source for RS-053-021
+https://www.teara.govt.nz/mi/artwork/21389/restored-steam-train,New Zealand,Picture of a restored steam train,Possible picture; check class and license
+https://www.thnsw.com.au/3801,New South Wales,Operator page on No. 3801,"Weight, length and pulling force for RS-053-022"
+https://heritage.engineersaustralia.org.au/wiki/Place:Locomotive_3801,New South Wales,Engineering heritage record for No. 3801,Second source for RS-053-022
+https://victoriancollections.net.au/items/5e3b3c7421ea6709c8282f89,Victoria,"Collection item, found in a Victorian Railways R class search",Possible R class source
+https://preservedbritishsteamlocomotives.com/north-british-locomotive-company-works-no-26994-class-r-r-704-4-6-4/,Victoria,R class No. 704,New record; look for a better source too
+https://downsexplorer.org.au/the-c17-steam-locomotive/,Queensland,Heritage operator page on the C17 class,"New record; not opened, fetch limit"
+https://collections.qm.qld.gov.au/objects/421253/number-plate-c17-locomotive-no15,Queensland,"Queensland Museum record, C17 number plate","New record, museum source"
+https://collections.qm.qld.gov.au/objects/421269/builders-plate-pb15-class-locomotive-no554,Queensland,"Queensland Museum record, PB15 builder plate","New record, museum source"
+https://qrig.org/?p=265,Queensland,Queensland rail interest group page,"May list classes; not opened, fetch limit"
+https://www.railheritagewa.org.au/museum/pages/exhibits.php,Western Australia,"Exhibit list naming classes C, A, R, N, O, Es, Fs, P, Pr, Dd, S, U, Ut, Pm, W and V",About 15 new records; its links to class pages were not visible to the fetch tool
+https://collectionswa.net.au/items/c2fad25c-182e-498c-bc76-88d8bd37a820,Western Australia,Museum collection item found in a locomotive search,Possible source for a Western Australian class

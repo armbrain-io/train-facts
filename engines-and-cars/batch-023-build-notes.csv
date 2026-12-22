@@ -1,0 +1,5 @@
+id,look,years,main_dimensions,wheel_sizes_and_spacing,body_shape,chimney_domes_or_roof_gear,cab_shape,windows_and_doors,moving_parts,lights_and_couplers,materials,colors_and_lettering,interior_layout,load_carried,picture_ids_seen,confidence
+RS-023-001,as listed by DB Museum,,"Length 6,700 mm",,,,,,,,,,,,,low
+RS-023-002,as built,1906,"Length 21,200 mm","Driving wheels 220 cm; six axles, two of them driven",Streamlined front end,,Streamlined cab,,,,,,,,,low
+RS-023-003,series a-c and f-i,1908-1918,Length 21.40 m,"Driving wheels 1,870 mm; wheelbase 11.36 m, rigid wheelbase 4.16 m",,,,,Four-cylinder compound,,,,,,,low
+RS-023-004,"99 562 as preserved, after 1950-1964 renewal and 1964 boiler",,Length over buffers 9 000 mm,Driving wheels 760 mm; two groups of two coupled axles,,,,,"Four cylinders, 2 x 240/400 mm, 380 mm stroke",,,,,,,low

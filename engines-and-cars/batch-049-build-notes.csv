@@ -1,0 +1,7 @@
+id,look,years,main_dimensions,wheel_sizes_and_spacing,body_shape,chimney_domes_or_roof_gear,cab_shape,windows_and_doors,moving_parts,lights_and_couplers,materials,colors_and_lettering,interior_layout,load_carried,picture_ids_seen,confidence
+RS-049-001,early build,,,,Single-ended,,Two-window cab,,,,,,,,,low
+RS-049-001,main build,,,,Single-ended,,"Most had a streamlined, curved cab front with three windows",,,,,,,,,low
+RS-049-002,as built,,,,,,"Streamlined, curved cab front with three windows on all",,,,,,,,,low
+RS-049-003,green livery,,Length 21.1 m (no. 0001),Two three-axle bogies; wheel sizes not found,"Double-ended; DF4, DF4A and DF4B look alike from outside",,,,,,,"Most 100 km/h engines of the DF4 family: green with white, cream or pale blue lining",,,,low
+RS-049-004,green livery,,,Two three-axle bogies; wheel sizes not found,Double-ended; outwardly like DF4 and DF4A,,,,,,,"Most 100 km/h engines: green with white, cream or pale blue lining",,,,low
+RS-049-004,orange passenger livery,,,,Double-ended,,,,,,,Passenger-geared 2xxx number series: orange,,,,low

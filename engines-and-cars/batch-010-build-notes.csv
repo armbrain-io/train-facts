@@ -1,0 +1,6 @@
+id,look,years,main_dimensions,wheel_sizes_and_spacing,body_shape,chimney_domes_or_roof_gear,cab_shape,windows_and_doors,moving_parts,lights_and_couplers,materials,colors_and_lettering,interior_layout,load_carried,picture_ids_seen,confidence
+RS-010-003,As described in the source,1905 engine,Length 73'; cylinders 22 x 28 in; drivers 56 in; grate 49 sq ft,,,,,,,,,,,,,low
+RS-010-004,As described in the source,1905 engine,Drivers 68 in; grate 33.2 sq ft. The length and cylinder size are garbled in the scan and left out,,,,,,,,,,,,,low
+RS-010-006,As described in the source,1915 engine,Length 70'; cylinders 26 x 28 in; drivers 62 in; grate 55.2 sq ft,,,,,,,,,,,,,low
+RS-010-009,As described in the source,1917 engine,Cylinders 20 x 24 in; drivers 50 in,,,,,,,,,,,,,low
+RS-010-010,As described in the source,as listed in 1978 form,"Cylinders 27 x 28 in; drivers 80 in; driving wheelbase 13' 10""; engine and tender wheelbase 71' 10""",,,,,,,,,,,,,low

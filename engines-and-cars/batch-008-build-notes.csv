@@ -1,0 +1,13 @@
+id,look,years,main_dimensions,wheel_sizes_and_spacing,body_shape,chimney_domes_or_roof_gear,cab_shape,windows_and_doors,moving_parts,lights_and_couplers,materials,colors_and_lettering,interior_layout,load_carried,picture_ids_seen,confidence
+RS-008-001,as built,,Overall 24 1/2 ft,,"Hopper body, sides tapering inward toward the floor",,,,Discharge doors in the floor,,Steel; some examples welded,,,Coal,,low
+RS-008-002,as built (HAA),from 1964,,,"Open-topped hopper, no canopy; later HBA, HFA and HNA versions gained a canopy",,,,,,,,,Coal,,low
+RS-008-003,as built,from 1987-88,,,,,,,,,,,,China clay,,low
+RS-008-004,as built,from 2001,,Runs on bogies,Hopper body,,,,,,,,,Coal,,low
+RS-008-005,as built,1886-1902,,,Closed box van with a metal body,,,,,,Iron body,,,"General goods, favored for foodstuffs such as flour and grain",,low
+RS-008-006,as raised,,36 ft long,Runs on bogies,"Long open wagon, first two planks high, soon raised to four",,,,,,,,,,,low
+RS-008-007,as built,1931,30 ft long,,Long closed van,,,,,,,,,,,low
+RS-008-008,as built,,45 ft long,Runs on bogies,Long flat wagon with bolsters,,,,,,,,,,,low
+RS-008-009,as built,,62 ft long,,,,,,,,,,,Rails,,low
+RS-008-011,two-axle version,from 1926,,Two axles,Tank on a flat wagon chassis,,,,,,,,,Milk,,low
+RS-008-011,three-axle version,from 1936,,Three axles,Tank on a flat wagon chassis,,,,,,,,,Milk,,low
+RS-008-012,as built,from 1886,16 ft long (usual),,"Open wagon, sides four planks high",,,,,,,,,,,low
