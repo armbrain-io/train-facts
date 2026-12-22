@@ -1,15 +1,15 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
 COST-019-001,Britain,Arbroath and Forfar Railway,,fuel,"coke, made from Newcastle coal",28s. 4d.,GBP (s d),ton,"Made at Arbroath under contract. The page gives no year for it, so the year is left empty."
-COST-019-002,Britain,"Bolton and Leigh, and Kenyon and Leigh Junction Railways",1838,fuel,coke,18s.,GBP (s d),ton,"Local coke, from about 3½ miles away. Dated from the 1838 traffic figures on the same page."
-COST-019-003,Britain,Stockton and Darlington Railway,1839,fuel,"coke, delivered at Darlington",10s.,GBP (s d),ton,Coke made at a colliery on the line. Dated from the author's visit in 1839 on the same page.
+COST-019-002,Britain,"Bolton and Leigh, and Kenyon and Leigh Junction Railways",,fuel,coke,18s.,GBP (s d),ton,"Local coke, from about 3½ miles away. The source does not date this figure, so the year is left empty."
+COST-019-003,Britain,Stockton and Darlington Railway,,fuel,"coke, delivered at Darlington",10s.,GBP (s d),ton,"Coke made at a colliery on the line. The source does not date this figure, so the year is left empty."
 COST-019-004,Britain,Edinburgh and Glasgow Railway,1847,fuel,"coke, made by the company",29s.,GBP (s d),ton,"What the company's own coke had cost it, per its chairman."
 COST-019-005,Britain,Edinburgh and Glasgow Railway,1847,fuel,"coke, contract price delivered at Edinburgh",22s. 6d.,GBP (s d),ton,"New contract price, against 29s for coke it made itself."
-COST-019-006,Britain,Bodmin and Wadebridge Railway,1838,water,water for seven water-stations,35s.,GBP (s d),year,Upper limit for the whole line. Dated from the 1838 traffic figures on the same page.
+COST-019-006,Britain,Bodmin and Wadebridge Railway,,water,water for seven water-stations,35s.,GBP (s d),year,"Upper limit for the whole line. The source does not date this figure, so the year is left empty."
 COST-019-007,Britain,Arbroath and Forfar Railway,,taxes,government tax on passengers,one-eighth of a penny,British pence,passenger-mile,"Same tax for every passenger, whatever the fare. The page gives no year for it, so the year is left empty."
 COST-019-008,Britain,Newcastle and Carlisle Railway,1839,taxes,duty on passengers,"2,235l. 14s. 9d.",GBP (£ s d),year,Tax paid in 1839.
 COST-019-009,Britain,London and Birmingham Railway,1840,taxes,mileage-duty to government,"22,848 9 1",GBP (£ s d),year,Passenger tax for the year ending 30 June 1840.
 COST-019-010,Britain,Grand Junction Railway,1840,tolls,toll to the Liverpool and Manchester Railway,"30,979 15 1",GBP (£ s d),other: eighteen months,"Paid to use a neighbour's track, over eighteen months ending 30 June 1840."
-COST-019-011,Britain,Durham and Sunderland Railway,1838,tolls,way-leaves (rent for crossing land),5000l.,GBP (£ s d),year,Yearly rent to landowners. Dated from the 1838 traffic figures on the same page.
+COST-019-011,Britain,Durham and Sunderland Railway,,tolls,way-leaves (rent for crossing land),5000l.,GBP (£ s d),year,"Yearly rent to landowners. The source does not date this figure, so the year is left empty."
 COST-019-012,Britain,London and Birmingham Railway,1840,repairs,"maintenance of way, including slips","£80,763 13 11",GBP (£ s d),year,Track upkeep for the year ending 30 June 1840.
 COST-019-013,Britain,,1831,everyday price,"agricultural labourer's wage, Sussex",12s.,GBP (s d),week,"A week's farm pay in Sussex, enough for 5.8 pecks of wheat. From a later wage history, not a source of the day."
 COST-019-014,Britain,,1834,everyday price,"agricultural labourer's wage, Sussex",10s.,GBP (s d),week,"A week's farm pay in Sussex, enough for 7 pecks of wheat. From a later wage history, not a source of the day."

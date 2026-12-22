@@ -5,7 +5,8 @@ The data file sets BATCH (int), SOURCES {key: (link, source_type)}, TABLES {key:
 RECORDS [(type, table, row_quote, {field: value, "_q": {field: quote}})] and NOTES [dict].
 Each quote must be copied word for word. For year, amount, distance and for names (railroad, cargo, places,
 job, class, item) the quote used has to contain the value; give a per-field quote in "_q" when the row and
-table quotes do not. Once a batch is checked, do not rebuild it from its old data file.
+table quotes do not. "_l": {field: link} cites another page (such as the facing page) for one field.
+Money, unit and per-unit quotes must also show the money or unit (heading words are fine). Once a batch is checked, do not rebuild it from its old data file.
 """
 import csv, glob, os, runpy, sys, datetime, zoneinfo
 
@@ -56,12 +57,16 @@ def converted(kind, r):
             out.append(("amount_converted", f"{float(a)/1.609344:.3f}", f"{cur} per kilometer"))
     return out
 
-CHECKED = ("year","amount","distance","railroad","cargo","from_place","to_place","job","class","item")
+CHECKED = ("year","amount","distance","railroad","cargo","from_place","to_place","job","class","item","quantity","revenue",
+           "freight_revenue","passenger_revenue","operating_cost","net_result","passengers_carried","freight_carried","route_length","hours_worked")
+NUMERIC = ("year","amount","distance","quantity","revenue","freight_revenue","passenger_revenue","operating_cost","net_result",
+           "passengers_carried","freight_carried","route_length","hours_worked")
 
 def holds(quote, field, value):
     q, v = quote.lower(), value.lower()
-    if field in ("year","amount","distance"):
-        return v in q.replace(",", "")  or v in q
+    if field in NUMERIC:
+        first = v.split()[0].replace(",", "") if field != "amount" else v.replace(",", "")
+        return v in q or first in q.replace(",", "")
     words = [w.strip(".,()") for w in v.split() if len(w.strip(".,()")) > 3] or [v]
     return any(w in q for w in words)
 
@@ -84,7 +89,7 @@ def main():
         link, stype = d["SOURCES"][src_key]
         rid = f"{PREFIX[kind]}-{n:03d}-{len(out[kind])+1:03d}"
         own = fields.get("_q", {})
-        bad = set(fields) - set(cols) - {"_q"}
+        bad = set(fields) - set(cols) - {"_q", "_l"}
         if bad:
             problems.append(f"{rid}: unknown fields {bad}")
         r = {c: str(fields.get(c, "")) for c in cols}
@@ -109,11 +114,11 @@ def main():
             if len(quote.split()) >= 40:
                 problems.append(f"{rid}: {c} quote too long")
             facts.append({"id": rid, "field": c, "value": r[c], "unit": unit_for.get(c, ""), "year": r["year"],
-                          "source_link": link, "source_type": stype, "exact_quote": quote,
+                          "source_link": fields.get("_l", {}).get(c, link), "source_type": stype, "exact_quote": quote,
                           "english_translation": own.get("english_" + c, own.get("english", ""))})
         for field, value, unit in converted(kind, r):
             facts.append({"id": rid, "field": field, "value": value, "unit": unit, "year": r["year"],
-                          "source_link": link, "source_type": "converted", "exact_quote": row_quote, "english_translation": ""})
+                          "source_link": fields.get("_l", {}).get(c, link), "source_type": "converted", "exact_quote": row_quote, "english_translation": ""})
     ids = {r["id"] for rows in out.values() for r in rows}
     for note in d["NOTES"]:
         for i in note["ids_used"].split():
