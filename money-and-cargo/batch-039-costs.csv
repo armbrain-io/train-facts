@@ -1,0 +1,16 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-039-001,Japan,,1890,fuel,Coal,4.200,Japanese yen,ton,"Average price throughout the empire in 1890: coal, 4.200 yen a ton. A market price, not what a railway paid."
+COST-039-002,Japan,,1897,fuel,Coal,6.910,Japanese yen,ton,"Average price throughout the empire in 1897: coal, 6.910 yen a ton. A market price, not what a railway paid."
+COST-039-003,Japan,,1899,fuel,Coal,5.800,Japanese yen,ton,"Average price throughout the empire in 1899: coal, 5.800 yen a ton. A market price, not what a railway paid."
+COST-039-004,Japan,,1899,fuel,Charcoal,0.750,Japanese yen,other: 10 kwan,"Average price throughout the empire in 1899: charcoal, 0.750 yen per 10 kwan. A market price, not what a railway paid."
+COST-039-005,Japan,,1890,everyday price,Rice,8.150,Japanese yen,other: koku,"Average price throughout the empire in 1890: rice, 8.150 yen a koku. A market price, not what a railway paid."
+COST-039-006,Japan,,1897,everyday price,Rice,11.810,Japanese yen,other: koku,"Average price throughout the empire in 1897: rice, 11.810 yen a koku. A market price, not what a railway paid."
+COST-039-007,Japan,,1899,everyday price,Rice,9.840,Japanese yen,other: koku,"Average price throughout the empire in 1899: rice, 9.840 yen a koku. A market price, not what a railway paid."
+COST-039-008,Japan,,1899,everyday price,Soy,15.940,Japanese yen,other: koku,"Average price throughout the empire in 1899: soy, 15.940 yen a koku. A market price, not what a railway paid."
+COST-039-009,Japan,,1899,everyday price,Beef,19.790,Japanese yen,other: 100 kin,"Average price throughout the empire in 1899: beef, 19.790 yen per 100 kin. A market price, not what a railway paid."
+COST-039-010,Japan,Temiya-Sapporo and Poronai Railway,1883,repairs,Repairs to line and buildings,"42,190",Japanese yen,year,"Biggest of the six lines printed in this railway's 100,289 yen of spending that year."
+COST-039-011,Japan,Temiya-Sapporo and Poronai Railway,1883,repairs,Clearing the line of snow,"2,593",Japanese yen,year,"Snow clearing on the Hokkaido coal line, year to June 1883. The report says winter trains had so far not run beyond Sapporo."
+COST-039-012,Japan,Imperial Government Railways,1915,taxes,"Transit duty, 1st class, 200 miles and above",50,Japanese sen,other: ticket,Travel tax added to each 1st class ticket for 200 miles and more: 50 sen. Under 50 miles it was 5 sen.
+COST-039-013,Japan,Imperial Government Railways,1915,taxes,"Transit duty, 3rd class, 200 miles and above",4,Japanese sen,other: ticket,Travel tax added to each 3rd class ticket for 200 miles and more: 4 sen. Under 50 miles it was 1 sen.
+COST-039-014,Japan,Imperial Government Railways,1915,everyday price,"San-yō Hotel, American plan (board and bath included)",4.50,Japanese yen,other: 24 hours,"The railway's foreign-style hotel at Shimonoseki, the western end of the San-yō main line. Starting price for 24 hours with meals; room only was from 2.00 yen."
+COST-039-015,Japan,Imperial Government Railways,1915,everyday price,"San-yō Hotel, dinner",1.50,Japanese yen,other: meal,"The railway's foreign-style hotel at Shimonoseki, the western end of the San-yō main line. Breakfast cost 1.00 yen."

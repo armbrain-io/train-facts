@@ -5,7 +5,8 @@ The data file sets BATCH (int), SOURCES {key: (link, source_type)}, TABLES {key:
 RECORDS [(type, table, row_quote, {field: value, "_q": {field: quote}})] and NOTES [dict].
 Each quote must be copied word for word. For year, amount, distance and for names (railroad, cargo, places,
 job, class, item) the quote used has to contain the value; give a per-field quote in "_q" when the row and
-table quotes do not. "_l": {field: link} cites another page (such as the facing page) for one field.
+table quotes do not. Amounts are always plain numerals; where the page prints them as words or non-Latin numerals, set
+"_words": True and give the quote in "_q". "_l": {field: link} cites another page (such as the facing page) for one field.
 Money, unit and per-unit quotes must also show the money or unit (heading words are fine). Once a batch is checked, do not rebuild it from its old data file.
 """
 import csv, glob, os, runpy, sys, datetime, zoneinfo
@@ -89,7 +90,7 @@ def main():
         link, stype = d["SOURCES"][src_key]
         rid = f"{PREFIX[kind]}-{n:03d}-{len(out[kind])+1:03d}"
         own = fields.get("_q", {})
-        bad = set(fields) - set(cols) - {"_q", "_l"}
+        bad = set(fields) - set(cols) - {"_q", "_l", "_words"}
         if bad:
             problems.append(f"{rid}: unknown fields {bad}")
         r = {c: str(fields.get(c, "")) for c in cols}
@@ -107,7 +108,7 @@ def main():
             if c in ("id", "summary") or r[c] == "":
                 continue
             choices = [own[c]] if c in own else ([row_quote, ctx] if c in ("amount", "year", "distance") else [ctx, row_quote])
-            quote = next((q for q in choices if c not in CHECKED or holds(q, c, r[c])), None)
+            quote = next((q for q in choices if c not in CHECKED or holds(q, c, r[c]) or (c in own and fields.get("_words"))), None)
             if quote is None:
                 problems.append(f"{rid}: no quote holds {c}={r[c]}")
                 continue
