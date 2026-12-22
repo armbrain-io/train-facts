@@ -3,3 +3,32 @@
 - 09-001: the coordinates are blank, no map source opened.
 - Web fetch budget (400 an hour, shared by all agents) ran out about 05:05 UTC after this batch had read 7 pages; web search was also rate limited. Waited for the hourly reset instead of retrying.
 - 1861-06-02 East Tennessee & Virginia troop train derailment (Richmond Dispatch 1861-06-08) not filed: the men were sent back to Knoxville, so it probably happened in Tennessee, outside this scope.
+- 09-002: paper of 1861-11-20 says "yesterday", so 1861-11-19.
+- 09-002: scan not viewed; rests on a transcription read through the web tool.
+- 09-003: scan not viewed; rests on a transcription read through the web tool.
+- 09-004: dispatch dated Thursday 1861-10-10; washout "Monday night" = 10-07, train fell Tuesday = 10-08.
+- 09-004: scan not viewed; rests on a transcription read through the web tool.
+- 09-005: no report from the time found: 09-005. Wikipedia used; coordinates converted from its 38-54-03 N, 77-15-23 W.
+- 09-005: scan not viewed; rests on a transcription read through the web tool.
+- 09-006: undated in the paper; placed in July 1861 because it concerns the joining of Johnston and Beauregard before the 21 July battle. An allegation, not a finding.
+- 09-006: scan not viewed; rests on a transcription read through the web tool.
+- 09-007: the paper says a few days before 1861-09-09; exact day not given, month used.
+- 09-007: scan not viewed; rests on a transcription read through the web tool.
+- 09-008: letter dated 1861-08-13 says "yesterday", so 1861-08-12. The railroad is not named, so left blank.
+- 09-008: scan not viewed; rests on a transcription read through the web tool.
+- 09-009: the report does not name the railroad; Baltimore & Ohio taken from the same site's index entries on engines removed from Martinsburg (July-September 1861 index).
+- 09-009: scan not viewed; rests on a transcription read through the web tool.
+- 09-010: the paper says the jury took the matter up the day before, so 1861-11-08. Place taken as Richmond: a Richmond paper writing of "the town".
+- 09-010: scan not viewed; rests on a transcription read through the web tool.
+- 09-011: date is that of the letter, not of a single event.
+- 09-011: scan not viewed; rests on a transcription read through the web tool.
+- 09-012: the report gives no date; 1861-07-21 is the date of First Manassas in the site's index. One-sided account; troop figures left out.
+- 09-012: scan not viewed; rests on a transcription read through the web tool.
+- 09-013: "Thursday last" in a Friday paper of 1861-10-04 could be 09-26 or 10-03, so only the year is given.
+- 09-013: scan not viewed; rests on a transcription read through the web tool.
+- 09-005: no event_type fits a train under fire; "wreck" used as nearest.
+- Web fetch budget ran out again about 06:01 UTC.
+- 09-001: a second transcription dated 1861-08-13 tells the same wreck and names about 22 hurt; it may be a misdated copy of the 1861-08-03 item (3 and 13), so both are kept. The word "ears" is as shown there, an evident misreading of "cars".
+- Third stop 06:06 UTC: web tool said the hourly limit lasts until the next UTC hour (07:00), after this batch's 06:45 cut-off. Research ended with 13 records; nothing padded. Batch holds nothing from 1862 and only one record from a non-Confederate side: a gap to fill.
+- Pictures: none. No picture page could be opened before the limit.
+- Not checked by a second agent: no agent tool in this session.

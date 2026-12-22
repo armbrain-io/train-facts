@@ -6,4 +6,9 @@
 - 48-003: station seized 21:00 on 30 March, train stopped about 00:15 on 31 March; dated 31 March.
 - 48-005: exact day not shown by the source; El Debate of 2 October 1912 describes it as under way, so month precision (its start may be September). scan not viewed: 48-005 (machine-read text, confidence low). Headline and paper's view left blank: could not be confirmed.
 - Wikipedia lists for accidents give paraphrased text only; exact_quote left empty for figures.
-- searched, none found: pictures not searched yet.
+- 06:02 UTC: fetches tried again in the new hour; the proxy answered that the shared budget (400 per hour for all agents) was exhausted and said not to retry. Stopped there. WebSearch was also rate limited from about 05:04 to at least 05:33.
+- Batch is short because of that limit (5 records of 40), not because sources ran out. See leads-48.csv.
+- 48-001: the museum file calls Tom Ros the driver who opened the line but does not name him in its account of 28 October.
+- 48-001 to 48-005 lack coordinates except 48-004 (none looked up). Pictures: none searched (limit).
+- Odd/funny records: only 48-001; the target of 5 was not met.
+- Not checked by a second agent (no Agent tool).

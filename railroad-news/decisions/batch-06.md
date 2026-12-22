@@ -6,3 +6,36 @@
 - 06-005: the Oct. 4 paper is quoted by the Flashback Dallas page; the newspaper itself was not opened, so no reports row. The ox carts were pageant props, probably reproductions.
 - Blocked: newspapers.lib.utah.edu (bot check on most pages); trove, paperspast, texashistory.unt.edu not tried (known blocked).
 - WebFetch hit its hourly limit at about 05:05 UTC (limit seems shared by all batches). No pages could be opened until 06:00 UTC.
+- 06-008: a transcription on the Historic Forney site, not the papers themselves, was read. March 20, 1920 was a Saturday, so "today" and "Monday morning" cannot both be right; the April story could even be a second accident. Date kept to the month.
+- 06-010: rests on the Wikipedia list alone; year 1922 taken from the section it sits in and from search-result titles. Needs the ICC report and a newspaper.
+- 06-012: read from machine-read newspaper text; scan not viewed: 06-012. The reading tool said it had tidied some quotes, so exact_quote is left empty. The construction start is printed "1526" in the text; read as 1926. The paper, printed that morning, describes the celebration as today's.
+- 06-014: the event date is the print date handwritten on the clipping; the drawing is of everyday work, not a one-day event. The quoted line is the caption as given on the page.
+- Slaton, Pullman order, Stamps and dining-car records rest on one article on texassantafehistory.com, read as a summary; almost no exact wording was given, so quotes are blank.
+- 06-004: american-rails.com gives September 11, 1936; Wikipedia gives October 1, 1936. Kept October 1, both in facts.
+- 06-027: the page tells of the plan and of a booklet with the remarks; that the day went ahead as planned is inferred from the booklet.
+- 06-028: Centennial News is the exposition's own publicity sheet, not an independent paper. The day of the reservation is not given, so month only. "First railroad" is the sheet's claim.
+- no report from the time found: 06-006 (later or official sources used)
+- no report from the time found: 06-007 (later or official sources used)
+- no report from the time found: 06-009 (later or official sources used)
+- no report from the time found: 06-010 (later or official sources used)
+- no report from the time found: 06-011 (later or official sources used)
+- no report from the time found: 06-013 (later or official sources used)
+- no report from the time found: 06-015 (later or official sources used)
+- no report from the time found: 06-016 (later or official sources used)
+- no report from the time found: 06-017 (later or official sources used)
+- no report from the time found: 06-018 (later or official sources used)
+- no report from the time found: 06-019 (later or official sources used)
+- no report from the time found: 06-020 (later or official sources used)
+- no report from the time found: 06-021 (later or official sources used)
+- no report from the time found: 06-022 (later or official sources used)
+- no report from the time found: 06-023 (later or official sources used)
+- no report from the time found: 06-024 (later or official sources used)
+- no report from the time found: 06-025 (later or official sources used)
+- no report from the time found: 06-026 (later or official sources used)
+- no report from the time found: 06-027 (later or official sources used)
+- no report from the time found: 06-029 (later or official sources used)
+- no report from the time found: 06-030 (later or official sources used)
+- no report from the time found: 06-031 (later or official sources used)
+- no report from the time found: 06-032 (later or official sources used)
+- WebFetch budget for the whole session ran out again at about 06:02 UTC (400 an hour shared by all agents).
+- Stopped at about 06:11 UTC: the fetch limit does not reset until 07:00 UTC, past the 06:45 cutoff. No checker was run (no Agent tool in this session). 32 of the 40 aimed for.

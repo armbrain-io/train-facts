@@ -42,3 +42,7 @@
 - Coordinates left blank except 61-019: no map source opened.
 - Rows with an empty exact_quote: the page was opened and states the fact, but no verbatim sentence was returned.
 - pictures: searched on opened pages, none with a clear picture page found so far.
+- WebFetch refused again at 06:07 UTC, saying the limit lasts until the next UTC hour (07:00), after the 06:45 cutoff. Stopped at 34 records rather than write any from search results or memory.
+- Known gaps: no strike, no famous passenger as an event type, no newspaper reports, no pictures, more Tasmania than Victoria. Most records rest on one tertiary source (Wikipedia, museum, university or hobby site).
+- Quotes came through WebFetch's small model as verbatim text and were not compared with the raw pages. Place, country and railroad facts are cited to the event page; the operating railroad was sometimes worked out from the date and line and needs checking.
+- Not checked by a second agent: this session has no Agent tool.

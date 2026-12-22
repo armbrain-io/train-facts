@@ -1,2 +1,18 @@
 link,place,what it may hold,why it matters
 https://www.loc.gov/item/99401037,New York,Library of Congress item that came up for the 1882 Spuyten Duyvil wreck,did not open with WebFetch (client error)
+https://catskillarchive.com/rrextra/accipage.Html,Northeast,Index of retyped period articles: railroad accidents,Opens with WebFetch; not read because the hourly budget ran out
+https://catskillarchive.com/rrextra/stpage.Html,Northeast,Index of retyped period articles: railroad stories,Opens with WebFetch; not read because the hourly budget ran out
+https://catskillarchive.com/rrextra/odpage.Html,Northeast,Index of retyped period articles: oddities,Opens with WebFetch; not read because the hourly budget ran out
+https://catskillarchive.com/rrextra/skpage.Html,Northeast,Index of retyped period articles: strikes,Opens with WebFetch; not read because the hourly budget ran out
+https://catskillarchive.com/rrextra/mothnat.Html,Northeast,Index of retyped period articles: storms and snow,Opens with WebFetch; not read because the hourly budget ran out
+https://catskillarchive.com/rrextra/brpage.Html,Northeast,Index of retyped period articles: bridges,Opens with WebFetch; not read because the hourly budget ran out
+https://catskillarchive.com/rrextra/tupage.Html,Northeast,Index of retyped period articles: tunnels,Opens with WebFetch; not read because the hourly budget ran out
+https://catskillarchive.com/rrextra/wkbkch14.Html,"Revere, Massachusetts",1879 book chapter on the 1871 Revere collision,Not opened
+https://www.nycsubway.org/articles/1888-blizzard.html,New York City,1888 blizzard on the elevated lines,Not opened
+https://blair.pagenweb.org/news/main-circus-wreck-1.htm,"Tyrone, Pennsylvania",Retyped newspaper report of the 1893 circus wreck,Could settle five or six dead
+https://panewsarchive.psu.edu/lccn/sn83032058/1888-03-22/ed-1/seq-5.pdf,Pennsylvania,"Paper of March 22, 1888 found for snowbound trains",Period report of the blizzard
+https://newspapers.lib.utah.edu/ark:/87278/s6029xtj/11702861,New York to San Francisco,Machine-read text on the 1876 Jarrett and Palmer train,First run record
+https://commons.wikimedia.org/wiki/Category:New%20Hamburg%20rail%20disaster,"New Hamburg, New York",Pictures of the 1871 wreck,Check licences
+https://en.wikipedia.org/wiki/List_of_rail_accidents_(1880%E2%80%931889),Northeast,"Mud Run 1888, Silver Creek 1886, Deerfield 1886, Hartford Vermont 1887",Opened; left out to keep wrecks near a quarter
+https://en.wikipedia.org/wiki/List_of_rail_accidents_(1890%E2%80%931899),Northeast,"Quincy 1890, Shoemakersville 1890, Greenvale horse 1891, East Thompson 1891, Atlantic City 1896, Garrison 1897",Opened; left out to keep wrecks near a quarter
+https://en.wikipedia.org/wiki/Frog_war,New Jersey,"Crossing fights at Weehawken 1886, Jersey City 1891 and Woodbine 1894",Opened; too thin for records yet

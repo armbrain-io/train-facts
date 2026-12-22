@@ -3,8 +3,16 @@
 - Railway dates before 1873 were printed in the old lunar calendar (Meiji 5, 9th month 12th day = 14 October 1872). event_date uses the Western calendar.
 - Papers Past and Trove refuse the fetch tool; their pages are listed as leads and not used. No other address of the same library was tried as a way round.
 - Pages were read through a fetch tool that returns extracts; exact_quote is filled only where the tool returned the sentence as copied text. Quotes are not checked against scans.
+- The shared web-fetch budget ran out just after 06:00 UTC on 2026-12-22 (400 an hour for all agents), so newspaper reports, map positions and free pictures could not be opened. latitude and longitude are blank for that reason.
+- Most records rest on Wikipedia or other later pages, some of them stored copies from April 2025. Fact rows with an empty exact_quote rest on the tool's summary of the page, not on copied text.
+- Blocked: newspapers.lib.utah.edu (bot check). Refused to the fetch tool: Papers Past, Trove. Not found: ja.wikipedia pages for 長野政雄 and 豆相人車鉄道.
+- No records for: Osaka-Kyoto line 1876/1877 (sources disagree on the year), Lay loan as its own record, Tokyo streetcar strike 1911-12 (no page opened).
+- 'searched, none found' is not claimed for any record: newspaper searching was cut short by the limits.
+- Fact rows for country, place and railroad with no quote may be our reading of the page (for example 'Government railway' in 56-042) and should be checked first.
+- No checker agent was run: this session has no Agent tool. records_removed = 1 is the Edmund Morel record.
 - no report from the time found: 56-001
 - no report from the time found: 56-002
+- 56-002: Pictures were not viewed, only their captions; colour of the postcard left blank.
 - no report from the time found: 56-003
 - no report from the time found: 56-004
 - 56-004: Date is as given by the source; it does not say whether 4 May is the lunar or the Western date. The quote is shortened with an ellipsis.
@@ -13,3 +21,59 @@
 - no report from the time found: 56-006
 - 56-006: event_date is the day all trains stopped (25 February); the dispute ran 24-27 February.
 - no report from the time found: 56-007
+- 56-007: Old calendar date Meiji 2, 11th month 10th day; the page gives 12 December 1869.
+- no report from the time found: 56-008
+- 56-008: Old calendar date 9th month 9th day; the page gives 11 October 1872.
+- no report from the time found: 56-009
+- no report from the time found: 56-010
+- 56-010: Only the year was on the opened pages.
+- no report from the time found: 56-011
+- 56-011: The page says late November 1880; filed as a month.
+- no report from the time found: 56-012
+- 56-012: Year worked out from the page's 'the following year' after the 1880 opening.
+- no report from the time found: 56-013
+- no report from the time found: 56-014
+- 56-014: Railroad name is from general knowledge of the line to Utsunomiya, not from the quoted passage; check.
+- 56-014: First place disputed: Osaka, Kobe, Kumagaya, Ueno, Tsuruga, Takasaki and others are also claimed.
+- no report from the time found: 56-015
+- no report from the time found: 56-016
+- no report from the time found: 56-017
+- no report from the time found: 56-018
+- no report from the time found: 56-019
+- 56-019: Filed as storm because the list has no value for earthquakes.
+- 56-019: That the bridge carried the Tokaido line is inferred from its name and place; the page calls it only the Nagara River railway bridge.
+- no report from the time found: 56-020
+- no report from the time found: 56-021
+- no report from the time found: 56-022
+- 56-023: The Ann Arbor headline is the library's title for the clipping; scan not viewed.
+- 56-023: Page 6 comes from the library's image file name. The article text was only summarised by the tool, so no quote.
+- 56-023: The paper says near Yokohama; the later account places it between Onomichi and Itozaki.
+- no report from the time found: 56-024
+- no report from the time found: 56-025
+- no report from the time found: 56-026
+- no report from the time found: 56-027
+- no report from the time found: 56-028
+- 56-028: Reading of the name Mori Shigesuke is ours; the page gives only the characters 毛利重輔.
+- 56-028: Which railway ran the train is not clear from the extract: the page lists it under the Shin'etsu line.
+- no report from the time found: 56-029
+- 56-029: 'First in the capital' rests on the page's order of events, not a quoted sentence; check before use.
+- no report from the time found: 56-030
+- no report from the time found: 56-031
+- 56-031: Filed as strike, the nearest allowed type for a riot. The killed field is empty because the 17 dead belong to the whole riot.
+- no report from the time found: 56-032
+- 56-032: Rallies ran 15 to 18 March; the first day is used. Filed as strike, the nearest allowed type for a riot.
+- no report from the time found: 56-033
+- no report from the time found: 56-034
+- 56-034: Reading of 清水太右衛門 as Shimizu Taemon is ours.
+- no report from the time found: 56-035
+- 56-035: 'Near Takasaki' is inferred from the train having left Takasaki.
+- no report from the time found: 56-036
+- no report from the time found: 56-037
+- no report from the time found: 56-038
+- no report from the time found: 56-039
+- 56-039: The strike of New Year 1912 rests only on a newspaper title listed among the page's references.
+- no report from the time found: 56-040
+- 56-040: Sensitive: a suicide. Name of the foreman not given on the opened page, so left out. Use with care in the game.
+- no report from the time found: 56-041
+- no report from the time found: 56-042
+- 56-042: The page quotes Terry's guidebook of 1914; no newspaper was opened.

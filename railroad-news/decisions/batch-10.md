@@ -20,3 +20,20 @@
 - 10-012: Tue 30 June 1863, "Sunday" = 28 June.
 - 10-013: Tue 7 July 1863, "yesterday afternoon" = 6 July.
 - 10-018: Tue 5 May 1863, "Sunday evening" = 3 May.
+- 10-007 second report: Tue 19 Jan 1864.
+
+## Judgment calls
+- 10-014: the opened page does not give the day or place of the raid, so the date is kept to October 1864 and the place is blank. The Richmond headline sum ($200,000) is a claim, not a checked figure.
+- 10-015: day taken from the archive's own timeline page (11 Feb 1864). Raider numbers (about 28 / about 40) and the money disagree; all kept.
+- 10-016: the archive files this under 29 June 1864; the 2 July paper says "Thursday", which was 30 June. The archive date was kept. Not settled.
+- 10-017: the opened page gives print dates (4 and 5 May 1863) but no event day, so April 1863 is used as the month; the month itself still needs a source. It was also unclear in the page reader's answer whether the powder-in-the-pillars passage means the railroad bridge or the town's suspension bridge. CHECK BEFORE USE; confidence low.
+- 10-012: the page reader said one of "four" men was badly hurt and "the other four" bruised; the count aboard is unclear, so only "others" is used.
+- 10-013: the count of five dead is the first report; no final count was found.
+- 10-001: the paper's Petersburg collision that week is mentioned in the notes only, because its day is unclear.
+- Wrecks are 12 of 18 records, far over the one-quarter limit: non-wreck topics were still to be researched when the limits hit. They are listed in leads-10.csv.
+- Latitude and longitude left blank throughout: no map source could be opened.
+- No pictures: none could be opened. Searched, none found does not apply; they were never searched.
+
+## Limits
+- Web search refused every request after the first five (tried 05:03 to 06:14 UTC). The page-fetch hourly limit was already used up at 05:04 and again at 06:14 UTC. No site showed a bot check.
+- Scan not viewed: 10-001 to 10-018 (all).

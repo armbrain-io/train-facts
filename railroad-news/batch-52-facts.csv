@@ -10,7 +10,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 52-002,people_named,Hendrik van der Kolk; Cornelis Geenemans; C.W.M. Steinheuer (killed); Jacobus Molenaar; Jacobus Paulus de Heer; Nicolaas Nieuwenhout; Maria Verhagen (injured),,1856,https://en.wikipedia.org/wiki/1856_Schiedam_train_accident,wikipedia,,
 52-002,killed,3,people,1856,https://en.wikipedia.org/wiki/1856_Schiedam_train_accident,wikipedia,,
 52-002,injured,9,people,1856,https://en.wikipedia.org/wiki/1856_Schiedam_train_accident,wikipedia,Three passengers lost their lives and at least nine were injured.,
-52-002,how_it_ended,The courts and the railway board investigated; block signals and tail lamps came in later.,,1856,https://en.wikipedia.org/wiki/1856_Schiedam_train_accident,wikipedia,A key factor was the lack of a safety lamp on the first train.,
 52-002,killed,4,"people (one newspaper of the time, as reported by Wikipedia)",1856,https://en.wikipedia.org/wiki/1856_Schiedam_train_accident,wikipedia,Another newspaper article reported four deaths and nine injuries.,
 52-002,injured,5,people (list page; may mean severe cases only),1856,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_the_Netherlands,wikipedia,Three people were killed and five injured.,
 52-002,event_detail,driver of the front train did not notice,,1856,https://en.wikipedia.org/wiki/1856_Schiedam_train_accident,wikipedia,The train driver of the first train didn't notice the crash and continued to Rotterdam.,
@@ -57,3 +56,5 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 52-007,killed,2,people,1900,https://en.wikipedia.org/wiki/Twello_train_accident,wikipedia,Two men from Deventer died.,
 52-007,injured,7,people,1900,https://en.wikipedia.org/wiki/Twello_train_accident,wikipedia,Five passengers were seriously injured and two conductors sustained minor injuries.,
 52-007,how_it_ended,Two station officials were sentenced in January 1901 to six weeks in prison.,,1900,https://en.wikipedia.org/wiki/Twello_train_accident,wikipedia,Two station officials were sentenced in January 1901 to six weeks' imprisonment.,
+52-002,how_it_ended,The justice authorities and the railway board investigated; block signals and tail lamps came in later.,,1856,https://en.wikipedia.org/wiki/1856_Schiedam_train_accident,wikipedia,A key factor was the lack of a safety lamp on the first train.,
+52-003,how_it_ended,Driver Roesink was sentenced on 25 January 1875 to six months in prison; his appeal was declared inadmissible.,,1874,https://en.wikipedia.org/wiki/1874_Warmond_train_accident,wikipedia,,

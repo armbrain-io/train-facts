@@ -16,3 +16,7 @@
 - Scientific American, a New York weekly, is counted as a newspaper. Its 1853-05-14 date is taken from the DOI printed on the page.
 - no report from the time found: 15-010
 - 15-010: the New York Times of 1853-08-13 was seen only through interment.net, so it is not entered in the reports file.
+- Tool limits, not sources, stopped this batch: the web-fetch budget shared by all batches (400 an hour) and the web-search limit ran out within minutes of the start (about 05:03 UTC) and were still refusing calls at 06:02 UTC on 2026-12-22. No website blocked this batch.
+- No search for further events ran, so "searched, none found" is claimed for no record. Topics still to search: Elizabeth Jennings 1854, Phineas Gage 1848, the Erie gauge war 1853, the Kensington railroad riots 1840, Dickens at Lowell 1842, the Erie War 1868, the Susquehanna War 1869, the Mount Washington railway 1869.
+- Latitude, longitude and pictures are empty for every record: no map or picture page could be opened.
+- Scans not viewed: 15-001, 15-002, 15-009. Quotes come through a fetch tool that returns short extracts; none was checked against a scan.

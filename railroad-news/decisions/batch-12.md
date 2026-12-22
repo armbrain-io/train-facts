@@ -1,3 +1,13 @@
 - Events 12-001 to 12-004: taken from an accident table compiled on csa-railroads.com from company annual reports. Table wording came through a page-reading tool, so exact_quote is left empty.
 - 12-002: table gives "8/7 or 8/8/1863", so filed as month until the newspaper is opened.
-- 2026-12-22 05:05 UTC: web page fetching hit an hourly limit; research paused until 06:00 UTC.
+- 2026-12-22 about 05:04 UTC: web page fetching hit an hourly limit; research paused until 06:00 UTC.
+- no report from the time found: 12-001 (a transcript link, where the table gave one, is in leads-12.csv, not opened)
+- no report from the time found: 12-002 (a transcript link, where the table gave one, is in leads-12.csv, not opened)
+- no report from the time found: 12-003 (a transcript link, where the table gave one, is in leads-12.csv, not opened)
+- no report from the time found: 12-004 (a transcript link, where the table gave one, is in leads-12.csv, not opened)
+- no report from the time found: 12-006 (a transcript link, where the table gave one, is in leads-12.csv, not opened)
+- no report from the time found: 12-007 (a transcript link, where the table gave one, is in leads-12.csv, not opened)
+- 12-005: the day of the collision was not in the text I got, so filed as month. The place in Georgia is taken from the railroad and the stations named (Dalton, Cartersville). Killed = 1+1+7+7, my sum. The paper is the source for every field; the page is a typed transcript on csa-railroads.com, not a scan, and came to me as a summary, so headline and quote are blank. The paper backed the railroad, hence "for".
+- 12-006, 12-007 and 12-003 come from the same accident table as 12-001. No coordinates filled: no map source opened.
+- No pictures: searched none, because searches were rate limited too.
+- 2026-12-22 06:08 UTC: tried again after the hour turned; the proxy said the shared budget of 400 page fetches an hour was used up and not to retry in a loop. Research stopped there. Batch is far short of 40: 7 records, three of them wrecks plus one freight derailment, so the wreck share is above a quarter.

@@ -42,3 +42,4 @@
 - - No second newspaper was found for any record, and no independent check of the batch was done. 01-009, 01-010, 01-015 and 01-016 rest wholly or partly on a company history printed 1 June 1859.
 - - WebFetch ran out of its shared hourly budget about 05:05 UTC and WebSearch kept returning rate limits. Pictures were NOT searched for (this is not 'searched, none found').
 - - Browser: stopped at 05:56 UTC when it reported it was locked; the window was left open.
+- - Latitude and longitude are blank for all 40 records: one more WebFetch at 06:04 UTC was refused (hourly budget used up again), and no map source was opened.

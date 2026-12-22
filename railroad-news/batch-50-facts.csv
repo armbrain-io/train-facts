@@ -1,1 +1,250 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+50-001,event_date,1832,,1832,https://austria-forum.org/af/AEIOU/Eisenbahn,website,1832 wurde die erste Pferdeeisenbahn Linz- Budweis eröffnet,"In 1832 the first horse railway, Linz-Budweis, was opened"
+50-001,place,Linz,,1832,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-001,country,Austria,,1832,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-001,railroad,Horse railway Linz-Budweis,,1832,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-002,event_date,1835-08-01,,1835,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,Die Eröffnung der Strecke Linz—Gmunden fand am 1. August 1835 statt.,The opening of the Linz-Gmunden line took place on 1 August 1835.
+50-002,place,Linz to Gmunden,,1835,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-002,country,Austria,,1835,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-002,railroad,Horse railway Linz-Gmunden,,1835,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-003,event_date,1836-03-04,,1836,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Am 4. März 1836 erhält Rothschild das Privileg zur Errichtung einer Dampfeisenbahn,On 4 March 1836 Rothschild receives the privilege to build a steam railway
+50-003,place,Vienna,,1836,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-003,country,Austria,,1836,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-003,railroad,Kaiser Ferdinands-Nordbahn,,1836,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-003,people_named,Salomon von Rothschild; Emperor Ferdinand I,,1836,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-003,anecdote,Remark attributed to Emperor Ferdinand I,,1836,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Das Ding hat ja doch kein’ Halt!,The thing will not last anyway!
+50-004,event_date,1837-04-07,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Am 7. April wird unter Generalinspekteur Alois Negrelli,"On 7 April, under general inspector Alois Negrelli, [work] is..."
+50-004,place,Floridsdorf to Deutsch-Wagram,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-004,country,Austria,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-004,railroad,Kaiser Ferdinands-Nordbahn,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-004,people_named,Alois Negrelli; Franz von Bretschneider,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-005,event_date,1837-11-13,,1837,https://austria-forum.org/af/AEIOU/Eisenbahn,website,fanden bereits am 13. und 14. November erste Probefahrten statt,the first trial runs already took place on 13 and 14 November
+50-005,place,Floridsdorf to Deutsch-Wagram,,1837,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-005,country,Austria,,1837,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-005,railroad,Kaiser Ferdinands-Nordbahn,,1837,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-006,event_date,1837-11-23,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,So gilt der 23. November 1837 als Datum der ersten Dampfeisenbahn in Österreich.,So 23 November 1837 counts as the date of the first steam railway in Austria.
+50-006,event_date,1837-11-23,,1837,https://austria-forum.org/af/AEIOU/Eisenbahn,website,Am 23. November 1837 fuhr offiziell die erste Dampflok von Floridsdorf nach Deutsch-Wagram,On 23 November 1837 the first steam engine officially ran from Floridsdorf to Deutsch-Wagram
+50-006,place,Floridsdorf to Deutsch-Wagram,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-006,country,Austria,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-006,railroad,Kaiser Ferdinands-Nordbahn,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-006,people_named,Archduke Carl,,1837,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-006,locomotive,Austria,,1837,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,"Die vierrädrige Lokomotive „Austria"", die 1837 verwendet wurde,","The four-wheeled locomotive ""Austria"", which was used in 1837"
+50-007,event_date,1838-01-06,,1838,https://austria-forum.org/af/AEIOU/Eisenbahn,website,am 6. Jänner 1838 um 9.30 Uhr den Wiener Nordbahnhof mit 218 zahlenden Passagieren verließ,left the Vienna North Station on 6 January 1838 at 9.30 with 218 paying passengers
+50-007,event_date,1838-01-06,,1838,https://en.wikipedia.org/wiki/Emperor_Ferdinand_Northern_Railway,wikipedia,first public run from the North Railway Station in Vienna to Deutsch-Wagram on 6 January 1838,
+50-007,place,Vienna,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-007,country,Austria,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-007,railroad,Kaiser Ferdinands-Nordbahn,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-007,injured,0,people,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-007,passengers,218,people,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Die Lokomotive „Moravia“ fährt mit zehn Waggons und 218 Passagieren.,The locomotive Moravia runs with ten carriages and 218 passengers.
+50-007,locomotive,Moravia,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Die Lokomotive „Moravia“ fährt mit zehn Waggons und 218 Passagieren.,The locomotive Moravia runs with ten carriages and 218 passengers.
+50-007,locomotive,Ajax,,1838,https://en.wikipedia.org/wiki/Emperor_Ferdinand_Northern_Railway,wikipedia,,
+50-008,event_date,1838-04-16,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,am 16. April wird die ebenfalls 2-gleisige Nordbahn-Etappe von Deutsch-Wagram nach Gänserndorf freigegeben.,on 16 April the likewise double-track Nordbahn stage from Deutsch-Wagram to Gänserndorf is opened.
+50-008,place,Gänserndorf,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-008,country,Austria,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-008,railroad,Kaiser Ferdinands-Nordbahn,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-009,event_date,1838,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-009,place,Bernhardsthal,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-009,country,Austria,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-009,railroad,Kaiser Ferdinands-Nordbahn,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-009,people_named,Karl Konall,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-009,summary_detail,many hundreds of skulls and bones,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,"wurden zuerst einzelne, sodann viele hundert Totenschädel und Menschengebeine ausgegraben","first single, then many hundreds of skulls and human bones were dug up"
+50-009,work_start,July (earthworks); building work from early May,,1838,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Im Monate Juli sind die Erdarbeiten in Angriff genommen worden.,In the month of July the earthworks were begun.
+50-010,event_date,1839-05-09,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,am 9. Mai wird die Etappe Gänserndorf - Angern - Dürnkrut für den Verkehr freigegeben,on 9 May the stage Gänserndorf - Angern - Dürnkrut is opened to traffic
+50-010,place,Dürnkrut,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-010,country,Austria,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-010,railroad,Kaiser Ferdinands-Nordbahn,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-011,event_date,1839-06-06,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,am 6. Juni 1839 die Strecke Dürnkrut - Hohenau - Lundenburg,on 6 June 1839 the line Dürnkrut - Hohenau - Lundenburg
+50-011,place,Hohenau,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-011,country,Austria,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-011,railroad,Kaiser Ferdinands-Nordbahn,,1839,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-012,event_date,1841-12-23,,1841,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,Hofkanzleidekret vom 23. Dezember 1841 verlautbarte Entschluß,decision made known by the court chancellery decree of 23 December 1841
+50-012,place,Vienna,,1841,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-012,country,Austria,,1841,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-012,railroad,Austrian state railways (planned),,1841,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-012,people_named,Karl von Kübeck,,1841,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-012,background,state building programme,,1841,https://austria-forum.org/af/AEIOU/Eisenbahn,website,1841 übernahm der Staat zum größten Teil das weitere Bauprogramm,In 1841 the state took over most of the further building programme
+50-013,event_date,1842-03-05,,1842,https://austria-forum.org/af/AEIOU/Eisenbahn,website,Festlicher Empfang des ersten Zugs der Wien-Gloggnitzer Eisenbahn in der Station Gloggnitz am 5. März 1842,Festive reception of the first train of the Vienna-Gloggnitz railway at Gloggnitz station on 5 March 1842
+50-013,event_date,1842-05,,1842,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,im Mai 1842 war Gloggnitz erreicht,in May 1842 Gloggnitz was reached
+50-013,place,Gloggnitz,,1842,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-013,country,Austria,,1842,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-013,railroad,Vienna-Gloggnitz Railway,,1842,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-014,event_date,1844-10-21,,1844,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,Am 21. Oktober dieses Jahres wurde die Strecke Mürzzuschlag—Graz,On 21 October of this year the line Mürzzuschlag-Graz was...
+50-014,place,Graz,,1844,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-014,country,Austria,,1844,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-014,people_named,Archduke Johann; Karl von Ghega,,1844,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-014,works,"Badlwand arcade near Peggau: 228 m long, built by 1,200 to 1,500 workers",,1844,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-015,event_date,1847-02-19,,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Vom 19. 2. 1847 bis zum 20. 3. 1847 ist der Zugsverkehr nur von Floridsdorf aus möglich.,From 19 February 1847 to 20 March 1847 train service is possible only from Floridsdorf.
+50-015,place,Vienna (Danube bridge),,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-015,country,Austria,,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-015,railroad,Kaiser Ferdinands-Nordbahn,,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-015,how_it_ended,Trains used Floridsdorf until 20 March 1847,,1847,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Vom 19. 2. 1847 bis zum 20. 3. 1847 ist der Zugsverkehr nur von Floridsdorf aus möglich.,From 19 February 1847 to 20 March 1847 train service is possible only from Floridsdorf.
+50-016,event_date,1848-10-06,,1848,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,Die kleinere der beiden Donaubrücken wird am 6. Oktober aufgrund der Oktoberrevolution ein Raub der Flammen.,The smaller of the two Danube bridges falls prey to the flames on 6 October because of the October revolution.
+50-016,place,Vienna (Danube bridge),,1848,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-016,country,Austria,,1848,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-016,railroad,Kaiser Ferdinands-Nordbahn,,1848,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-017,event_date,1848,,1848,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,wurde bereits im Sommer 1848 mit den Bauarbeiten an beiden Streckenenden von Gloggnitz und Mürzzuschlag aus begonnen.,"work was begun as early as summer 1848 from both ends of the line, Gloggnitz and Mürzzuschlag."
+50-017,place,Gloggnitz and Mürzzuschlag,,1848,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-017,country,Austria,,1848,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-017,railroad,Semmering Railway,,1848,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-017,people_named,Karl von Ghega,,1848,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-017,reason,relief of unemployment,,1848,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,Unter dem Eindruck der Märzrevolution von 1848 und um die Arbeitslosigkeit zu mildern,Under the impression of the March revolution of 1848 and to ease unemployment
+50-017,workers,"up to 20,000",people,1848,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-018,event_date,1850-10-27,,1850,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,"musste nach einem Felssturz am 27. Oktober 1850, bei dem 14 Bergleute starben, neu trassiert werden.",had to be re-routed after a rockfall on 27 October 1850 in which 14 miners died.
+50-018,place,"Weinzettelwand, Semmering",,1850,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-018,country,Austria,,1850,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-018,railroad,Semmering Railway,,1850,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-018,killed,14,people,1850,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,"musste nach einem Felssturz am 27. Oktober 1850, bei dem 14 Bergleute starben, neu trassiert werden.",had to be re-routed after a rockfall on 27 October 1850 in which 14 miners died.
+50-018,how_it_ended,The line was re-routed at this point,,1850,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-019,event_date,1851,,1851,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,Der im Jahr 1851 am Semmering durchgeführte Wettbewerb führte weltweit zu einem Entwicklungsschub im Lokomotivbau.,The competition held on the Semmering in 1851 led to a worldwide leap in locomotive building.
+50-019,place,Semmering,,1851,https://www.wikiwand.com/en/articles/Semmering_Trials,wikipedia,,
+50-019,country,Austria,,1851,https://www.wikiwand.com/en/articles/Semmering_Trials,wikipedia,,
+50-019,railroad,Semmering Railway,,1851,https://www.wikiwand.com/en/articles/Semmering_Trials,wikipedia,,
+50-019,people_named,Karl von Brück; Wilhelm von Engerth,,1851,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,,
+50-019,money,"20,000 ducats prize",,1851,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,von 20.000 Dukaten für eine leistungsfähige Semmeringlokomotive,"of 20,000 ducats for a capable Semmering locomotive"
+50-019,how_it_ended,All met the conditions; none was reliable in daily use,,1851,https://www.wikiwand.com/en/articles/Semmering_Trials,wikipedia,"All four locomotives fulfilled the conditions of the trial, but did not prove reliable in practice.",
+50-019,minimum_speed,11.5,km/h,1851,https://www.wikiwand.com/en/articles/Semmering_Trials,wikipedia,,
+50-020,event_date,1852-09-06,,1852,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,am 6. September im Bereich Angern - Gänserndorf das zweite Streckengleis in Betrieb genommen.,on 6 September the second running track was put into use in the Angern - Gänserndorf section.
+50-020,place,Angern to Gänserndorf,,1852,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-020,country,Austria,,1852,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-020,railroad,Kaiser Ferdinands-Nordbahn,,1852,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-021,event_date,1853-10-23,,1853,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,Am 23. Oktober 1853 fuhr die erste Lokomotive über die Strecke Mürzzuschlag–Payerbach,On 23 October 1853 the first locomotive ran over the Mürzzuschlag-Payerbach line
+50-021,place,Mürzzuschlag to Payerbach,,1853,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-021,country,Austria,,1853,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-021,railroad,Semmering Railway,,1853,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-022,event_date,1854-04-12,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,Am 12. April 1854 befuhr Kaiser Franz Joseph gemeinsam mit Ghega,"On 12 April 1854 Emperor Franz Joseph travelled, together with Ghega, ..."
+50-022,place,Semmering,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-022,country,Austria,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-022,railroad,Semmering Railway,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-022,people_named,Emperor Franz Joseph I; Karl von Ghega,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-023,event_date,1854-07-17,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,Am 17. Juli 1854 wurde sie für den Personenverkehr freigegeben.,On 17 July 1854 it was opened for passenger traffic.
+50-023,event_date,1854-07-17,,1854,https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg55_Anton-Adalbert-KLEIN-Von-den-Anf%C3%A4ngen-des-Eisenbahnbaues-in-%C3%96sterreich.pdf,book,am 17. Juli 1854 fuhr der erste fahrplanmäßige Personenzug über den Semmering,on 17 July 1854 the first scheduled passenger train ran over the Semmering
+50-023,place,Semmering,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-023,country,Austria,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-023,railroad,Semmering Railway,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-023,people_named,Karl von Ghega,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,,
+50-023,ceremony,none,,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,wurde sie nie feierlich eröffnet.,it was never ceremonially opened.
+50-023,workers_killed_in_accidents_during_building,89,people,1854,https://austria-forum.org/af/AustriaWiki/Semmeringbahn,wikipedia,89 Menschen starben bei Arbeitsunfällen,89 people died in work accidents
+50-024,event_date,1858,,1858,https://austria-forum.org/af/AEIOU/Eisenbahn,website,"1858 Wien-Linz, 1860 Linz- Salzburg, 1861 Wels-Passau","1858 Vienna-Linz, 1860 Linz-Salzburg, 1861 Wels-Passau"
+50-024,place,Vienna to Linz,,1858,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-024,country,Austria,,1858,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-024,railroad,Western Railway (Westbahn),,1858,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-025,event_date,1860,,1860,https://austria-forum.org/af/AEIOU/Eisenbahn,website,"1858 Wien-Linz, 1860 Linz- Salzburg, 1861 Wels-Passau","1858 Vienna-Linz, 1860 Linz-Salzburg, 1861 Wels-Passau"
+50-025,place,Salzburg,,1860,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-025,country,Austria,,1860,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-025,railroad,Western Railway (Westbahn),,1860,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-026,event_date,1867,,1867,https://austria-forum.org/af/AEIOU/Eisenbahn,website,eröffnete 1867 auch die Brennerstrecke,in 1867 also opened the Brenner line
+50-026,place,Brenner line,,1867,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-026,country,Austria,,1867,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-026,railroad,Südbahngesellschaft (Southern Railway Company),,1867,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-027,event_date,1872-05-01,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,"am 1. Mai 1872 wird bei Bahnkilometer 75,111 in Bernhardsthal","on 1 May 1872, at railway kilometre 75.111 in Bernhardsthal, ..."
+50-027,event_date,1872-05-15,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-027,place,Bernhardsthal,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-027,country,Austria,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-027,railroad,Kaiser Ferdinands-Nordbahn,,1872,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-028,event_date,1873-03-31,,1873,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,die am 31. März eröffnet und mit Ausstellungsschluss am 31. Oktober 1873 wieder aufgelassen wird.,which is opened on 31 March and given up again when the exhibition closes on 31 October 1873.
+50-028,place,Vienna (World Exhibition grounds),,1873,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-028,country,Austria,,1873,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-028,railroad,Kaiser Ferdinands-Nordbahn,,1873,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-028,how_it_ended,Closed 31 October 1873 with the exhibition,,1873,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,die am 31. März eröffnet und mit Ausstellungsschluss am 31. Oktober 1873 wieder aufgelassen wird.,which is opened on 31 March and given up again when the exhibition closes on 31 October 1873.
+50-029,event_date,1874-02-11,,1874,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,fährt Kaiser Franz Josef I. bei seinem Russlandbesuch am 11. Februar als erster auf der neuen Nordbahn-Trasse.,"Emperor Franz Josef I, on his visit to Russia, is the first to travel on the new Nordbahn route on 11 February."
+50-029,place,Vienna,,1874,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-029,country,Austria,,1874,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-029,railroad,Kaiser Ferdinands-Nordbahn,,1874,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-029,people_named,Emperor Franz Joseph I,,1874,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-030,event_date,1883,,1883,https://austria-forum.org/af/AEIOU/Eisenbahn,website,wurde ab 1883 die Lokalbahn von Mödling in Richtung Hinterbrühl,from 1883 the local railway from Mödling towards Hinterbrühl was ...
+50-030,place,Mödling,,1883,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-030,country,Austria,,1883,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-030,railroad,Mödling-Hinterbrühl local railway,,1883,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-031,event_date,1906,,1906,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,1906 wird die KFNB verstaatlicht; ab 1907 übernehmen die k.k. österreichischen Staatsbahnen den Betrieb.,In 1906 the KFNB is nationalised; from 1907 the imperial-royal Austrian State Railways take over operation.
+50-031,place,Vienna,,1906,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-031,country,Austria,,1906,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-031,railroad,Kaiser Ferdinands-Nordbahn,,1906,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-031,how_it_ended,Run by the state railways from 1907,,1906,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-032,event_date,1906,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,"1904 Stubaital-, 1906 Mariazeller (1911 elektrifiziert)","1904 Stubaital, 1906 Mariazell (1911 electrified)"
+50-032,place,Mariazell,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-032,country,Austria,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-032,railroad,Mariazell Railway,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-032,how_it_ended,Electrified in 1911,,1906,https://austria-forum.org/af/AEIOU/Eisenbahn,website,"1904 Stubaital-, 1906 Mariazeller (1911 elektrifiziert)","1904 Stubaital, 1906 Mariazell (1911 electrified)"
+50-033,event_date,1908-12-30,,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,Mit dem Tage der Verlautbarung dieses Erlasses ist in den Heizhauswerkstätten die Arbeitszeit ebenfalls mit 54 Stunden,"From the day this decree is announced, working time in the engine-shed workshops is likewise [set] at 54 hours"
+50-033,place,Vienna,,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-033,country,Austria,,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-033,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-033,first_reported,1909-01-20 (Der Eisenbahner; earliest report found),,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-033,hours,54,hours a week,1908,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,Mit dem Tage der Verlautbarung dieses Erlasses ist in den Heizhauswerkstätten die Arbeitszeit ebenfalls mit 54 Stunden,"From the day this decree is announced, working time in the engine-shed workshops is likewise [set] at 54 hours"
+50-034,event_date,1909-01-07,,1909,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,"Die Eisenbahner sagten kurzweg, daß dieser Entwurf für sie undiskutabel sei und nie Gesetz werden kann.",The railwaymen said flatly that this draft was not open to discussion for them and can never become law.
+50-034,place,Vienna (Weigls Katharinensaal),,1909,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-034,country,Austria,,1909,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-034,railroad,Austrian railways (all lines),,1909,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-034,people_named,Rudolf Müller,,1909,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-034,first_reported,1909-01-20 (Der Eisenbahner; earliest report found),,1909,https://www.dlib.si/stream/URN:NBN:SI:DOC-NHE1QSZP/08bb9a97-e2ca-44b0-b3c6-2be8b30918a4/PDF,newspaper,,
+50-035,event_date,1909,,1909,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,So begann man in Österreich bereits 1909 schrittweise mit der Umstellung auf Rechtsverkehr.,So in Austria the step-by-step change to right-hand running began as early as 1909.
+50-035,place,Vienna,,1909,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-035,country,Austria,,1909,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-035,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1909,https://prattenberg.lima-city.de/lostresviajeros/documents/2008_KFNB.pdf,book,,
+50-036,event_date,1909,,1909,https://austria-forum.org/af/AEIOU/Eisenbahn,website,1909 Tauernbahn (unter der Leitung von Karl Wurmb),1909 Tauern Railway (under the direction of Karl Wurmb)
+50-036,place,Tauern line,,1909,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-036,country,Austria,,1909,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-036,railroad,Tauern Railway,,1909,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-036,people_named,Karl Wurmb,,1909,https://austria-forum.org/af/AEIOU/Eisenbahn,website,,
+50-037,event_date,1909-07-22,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,Die Eröffnung der Tauernbahn und die damit zusammenhängenden Verschiebungen in den Fahrdiensteinteilungen,The opening of the Tauern Railway and the shifts in duty rosters connected with it
+50-037,place,Villach,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-037,country,Austria,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-037,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-037,first_reported,1909-09-01 (Der Eisenbahner; earliest report found),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-037,extra_staff,38,people,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-037,train_km_shortfall,"231,971",train-kilometres,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-038,event_date,1909-07-23,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,"Der Arbeiterausschuß hat den Zweck, den statutenmäßig gewählten Vertretern der Arbeiter Gelegenheit zu geben",The workers' committee has the purpose of giving the duly elected representatives of the workers the opportunity
+50-038,place,Vienna,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-038,country,Austria,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-038,railroad,k.k. priv. Südbahngesellschaft (Southern Railway Company),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-038,people_named,Eger (general director),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-038,first_reported,1909-09-01 (Der Eisenbahner; earliest report found),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-039,event_date,1909-08-22,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,Die Konferenz ersucht die Zentrale des Allgemeinen Rechtsschutz- und Gewerkschaftsvereines für Oesterreich,The conference asks the head office of the General Legal Protection and Trade Union Association for Austria
+50-039,place,"Vienna (Arbeiterheim, Favoriten)",,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-039,country,Austria,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-039,railroad,State Railways and Nordbahn,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-039,people_named,Adolf Müller; Brodecky; Sommerfeld,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-039,money,1 crown an hour demanded for Sunday and holiday work,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-039,first_reported,1909-09-01 (Der Eisenbahner; earliest report found),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-039,delegates,about 20 from 16 local groups,people,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-040,event_date,1909-08-23,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,Die Bewilligung von Unterstützungen aus dem Krankenkassenfonds im Höchstausmaß von 25 Kr.,The granting of support from the sickness fund up to a maximum of 25 crowns
+50-040,place,Vienna,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-040,country,Austria,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-040,railroad,Kaiser Ferdinands-Nordbahn (state-run),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-040,people_named,Dr Wengraf,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-040,money,25 crowns cap; 30 crowns refused,,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-040,first_reported,1909-09-01 (Der Eisenbahner; earliest report found),,1909,https://dlib.si/stream/URN:NBN:SI:doc-WGZ0357R/f3b96214-b309-4726-9a1e-865eb0e91df9/PDF,newspaper,,
+50-041,event_date,1910-09-20,,1910,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,"Eisenbahnzusammenstoß, der sich am 20. September 1910 in der Station Rottenmann ereignete",railway collision which took place on 20 September 1910 in Rottenmann station
+50-041,place,Rottenmann,,1910,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,,
+50-041,country,Austria,,1910,https://www.dlib.si/stream/URN:NBN:SI:doc-MJXYQKSF/75c9df8a-8a0d-43f3-8acc-de643933bab7/PDF,newspaper,,
+50-042,event_date,1912-06-03,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,Die erste dieser Jubiläumsversammlungen fand am 3. Juni abends statt.,The first of these anniversary meetings took place on the evening of 3 June.
+50-042,place,Vienna (Floridsdorf),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,,
+50-042,country,Austria,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,,
+50-042,railroad,Austrian railways (union),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,,
+50-042,people_named,Rudolf Müller; Tomschik,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,,
+50-042,first_reported,1912-06 (Der Eisenbahner no. 17; earliest report found),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-5UMRR648/c8d8f0e1-12fc-4812-8d5c-bc1e1a782205/PDF,newspaper,,
+50-043,event_date,1912-09-27,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,Der Personenbahnhof in Stadlau bot am 27. d.M. um 5 Uhr nachmittags ein merkwürdiges Bild.,The passenger station at Stadlau offered a strange picture on the 27th of this month at 5 in the afternoon.
+50-043,place,Vienna (Stadlau),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
+50-043,country,Austria,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
+50-043,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
+50-043,people_named,Angerer,,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
+50-043,first_reported,1912-10-10 (Der Eisenbahner; earliest report found),,1912,https://www.dlib.si/stream/URN:NBN:SI:DOC-9LHYLLPG/e0798da2-ef48-4489-8009-2a129f6f81fb/PDF,newspaper,,
+50-044,event_date,1913-06,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,im Parlament im Juni 1913 interpelliert,questioned in parliament in June 1913
+50-044,place,Vienna,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-044,country,Austria,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-044,railroad,Kaiser Ferdinands-Nordbahn (state-run),,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-044,people_named,Tomschik; Rudolf Müller; Matthias Falgenhauer; Matthias Grund,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-044,money,100 crowns pay and 100 crowns lodging money lost a year,,1913,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,Der Verlust per Jahr beträgt 100 Kr. Gehalt und 100 Kr. Quartiergeld,The loss per year is 100 crowns pay and 100 crowns lodging money
+50-045,event_date,1914-01-01,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,Am Neujahrstag wurde den Eisenbahnern eine gar merkwürdige Ueberraschung.,On New Year's Day the railwaymen [had] a most strange surprise.
+50-045,place,Vienna,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-045,country,Austria,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-045,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-045,people_named,von Förster,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-045,first_reported,1914-01-10 (Der Eisenbahner; earliest report found),,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-046,event_date,1914-01,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,Diese Demonstration gegen die Regierung brachte endlich den Eisenbahnminister zum Reden.,This demonstration against the government at last made the railway minister speak.
+50-046,place,Vienna,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-046,country,Austria,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-046,railroad,k.k. Staatsbahnen (Imperial-Royal State Railways),,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-046,people_named,von Förster; Rudolf Müller; Burival; Glöckel; Heine,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-046,money,more than three million crowns,,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,
+50-046,first_reported,1914-01-10 (Der Eisenbahner; earliest report found),,1914,https://dlib.si/stream/URN:NBN:SI:DOC-1GXT2MAL/20a62769-171a-4422-b236-fef361d58a87/PDF,newspaper,,

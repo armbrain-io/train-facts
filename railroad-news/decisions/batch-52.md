@@ -6,3 +6,9 @@
 - Spectator 7 March 1903 page opened, but only a paraphrase was returned; no quote recorded.
 - Blocked or failed: resolver.kb.nl (Delpher), nha.courant.nu, kranten.archiefalkmaar.nl. krantenbankzeeland.nl redirects to zoeken.collectiezeeland.nl (not yet tested).
 - The web budget (400 fetches an hour, shared by all agents) ran out at about 05:05 UTC.
+- INCOMPLETE BATCH. Waited for the hourly reset; at 06:10 UTC the shared budget was already spent again, and the next reset (07:00) is past the 06:45 stop. Only 7 records, all wrecks, so the "at most a quarter wrecks" and "5 odd or funny" rules are NOT met. Next pass must add openings, the 1903 strikes, business, daily life (see leads-52.csv).
+- No newspaper reports and no pictures: none could be opened.
+- No report from the time found: 52-001, 52-002, 52-003, 52-004, 52-005, 52-006, 52-007.
+- Every record rests on one Wikipedia source each; quotes came through the fetch tool's small model and should be rechecked against the page.
+- Coordinates for Vlissingen (51 26 39 N, 3 35 44 E) and Twello (52 14 17 N, 6 6 0 E) turned into decimals from the Wikipedia pages.
+- "Sunday" in 52-002 worked out from the calendar date 10 August 1856.

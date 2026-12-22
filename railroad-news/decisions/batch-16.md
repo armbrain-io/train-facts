@@ -1,6 +1,59 @@
 # Decisions, batch 16
 
 - WebFetch hourly limit was used up at about 05:03 UTC (shared with other batches); the limit message said to wait for the next hour.
+- The hourly WebFetch budget (shared by all batches) ran out again shortly after 06:00 UTC, and WebSearch was refused from about 05:03 to 05:53 UTC. The batch stops short of 40 records for that reason; nothing was padded.
+- No pictures were opened, so batch-16-pictures.csv has no rows.
+- Blocked or failed: loc.gov/item/99401037 (client error).
+- Many records rest only on Wikipedia; they are marked confidence low.
+- Quotes are as returned by WebFetch and could not be compared with the page itself.
+- A blank exact_quote in the facts file means no word-for-word text was copied for that field.
+- No fresh checker was started: this researcher had no tool to start another agent. Status is left at "checking".
 - 16-001: Date from the paper: "early in the evening of January 13th", issue for the week ending January 21, 1882.
 - scan not viewed: 16-002
+- 16-002: Only the month is given: the paper is dated February 26, 1892 and the exact day was not confirmed on an opened page.
 - 16-002: The machine-read text prints "Perrv"; read as Perry.
+- scan not viewed: 16-003
+- 16-003: Date from the Asheville dateline, June 21. The Oregon dateline reads "July 8" in the machine-read text, which is after that paper was printed, so it was not used.
+- 16-003: Misprints in the headline and quotes are left as the machine-read text shows them.
+- 16-003: It is assumed that both papers describe the same ride; the times differ (65 and 67 4-5 seconds).
+- scan not viewed: 16-004
+- 16-004: "Tuesday morning" in a paper dated Friday, June 2, 1893 is May 30, 1893; the Wikipedia list also gives May 30.
+- 16-005: The page is a retyped account that mentions "a Globe reporter" and "The Evening Globe"; the paper is inferred. It speaks of the accident as "yesterday", so the print date is taken as March 15, 1887. The original headline is not given and is left blank.
+- 16-005: The last part of the page (about 15,000 characters) was not read.
+- no report from the time found: 16-006
+- 16-006: The article prints "Thursday, May 10, 1893"; that day was a Wednesday. The date is kept and the weekday dropped.
+- 16-006: The Buffalo Evening News words are quoted from the later article, so no reports row was made.
+- 16-006: Speed is as claimed; nobody on the opened page checks it.
+- no report from the time found: 16-007
+- 16-007: A caption on the page prints the year as 1861, a plain misprint for 1881.
+- 16-007: A reader comment there about ties made into a shed is unproved and was left out.
+- no report from the time found (fetch budget ran out before a proper search): 16-008
+- no report from the time found (fetch budget ran out before a proper search): 16-009
+- 16-009: Year is "about 1888" in the source.
+- 16-009: "Stray" is a general description and is not quoted from the page.
+- no report from the time found (fetch budget ran out before a proper search): 16-010
+- 16-010: McKean County is from general knowledge and the coordinates, not quoted.
+- 16-010: August 29 is the end of building; the first train date was not found.
+- no report from the time found (fetch budget ran out before a proper search): 16-011
+- 16-011: The place name North Adams comes from general knowledge, not from a quoted line.
+- no report from the time found (fetch budget ran out before a proper search): 16-012
+- no report from the time found (fetch budget ran out before a proper search): 16-013
+- 16-013: Filed as "race" because it was a contest between two companies; no closer type exists.
+- 16-013: The opened page does not say how it ended.
+- no report from the time found (fetch budget ran out before a proper search): 16-014
+- 16-015: Wikipedia gives the night of February 6. The 1879 book puts a February 23 report "sixteen days after the accident", which gives February 7; February 6 at 10:26 p.m. is kept.
+- 16-015: The Harper's Weekly item is a picture page; the site adds the bracketed place in its headline.
+- no report from the time found (fetch budget ran out before a proper search): 16-016
+- 16-016: The list on Wikipedia is the only source opened; the first_reported field is taken from its "one man outright", not from a paper of the day.
+- no report from the time found (fetch budget ran out before a proper search): 16-017
+- 16-017: "Great March snow" is taken from the date, days after the blizzard of March 1888.
+- 16-017: Filed as storm since the train was out clearing snow; it is also a wreck.
+- scan not viewed: 16-018
+- 16-018: The month is that of the paper; the day the deal was made was not on the opened page. Philadelphia is the city of the reprinted Evening Herald piece, used as the place.
+- 16-018: No sentence was copied word for word, so exact_quote is empty.
+- scan not viewed: 16-019
+- 16-019: The Asheville paper of June 22, 1899 dates the item June 21, but it was not checked whether that was the day of the vote, so only the month is given.
+- 16-019: The headline was not read, so there is no reports row.
+- scan not viewed: 16-020
+- 16-020: The day of travel was not confirmed, so only the month is given. That he went by train is assumed from the page summary, not from a quoted line.
+- 16-020: The headline was not read, so there is no reports row.

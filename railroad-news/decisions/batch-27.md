@@ -6,3 +6,23 @@
 - 27-001: UNL transcription of the Salt Lake Telegram. scan not viewed: 27-001. The transcription does not name the paper's page.
 - no report from the time found: 27-002 (localwiki cites Daily Alta California 16 Nov 1869, but that page is blocked).
 - Web fetch hourly limit was hit at 05:03 UTC (limit shared with other batches).
+- WebFetch returns short quotes only, passed through a small model. Quotes are as returned and were not compared with the page itself.
+- Newspaper wording on the Alameda Canyon site, WyoHistory, Wikipedia and Stanford pages is transcribed or quoted there. scan not viewed: every row in batch-27-reports.csv. Confidence is low or medium for that reason.
+- "as cited by" in first_reported means the newspaper itself was not opened; those papers are not in reports.csv.
+- Paper codes RBI and SDU are shown as the source page gives them; SDU read as Sacramento Daily Union. The reports row of 9 Sep 1869 keeps the source page's name, Appeal-Democrat.
+- Date workings: Livermore Tunnel, printed 1 Aug 1869 "last night" = 31 July. First rail, printed 27 Oct 1863 "yesterday" = 26 Oct. Items where only a print date is known are filed by month (1858-06, 1866-01, 1866-08, 1866-10, 1867-02, 1867-05, 1868-05, 1868-06, 1868-10, 1869-05, 1869-07, 1869-08, 1869-12).
+- Free excursion filed 2 Oct 1866 (date of the San Jose Patriot piece and of completion); the Union reports the opening on 3 Oct.
+- Camp 9 blast: printed 18 April 1866, so the blast may be earlier; Linda Hall dates it 18 April. Filed by month.
+- Chinese strike start: 24 June (National Park Service) or 25 June 1867 (PBS, Stanford). Filed 25 June.
+- Hayward earthquake / SF&A sale: two Wikipedia articles disagree (after October 1868, or August 1868). Both kept.
+- Lincoln ruling was made in Washington; filed at Arcade Creek, the place it concerns. The higher mountain subsidy is general background, not checked on an opened page.
+- Civil War years: only California and Northwest events with no war link are used.
+- Coordinates: only the Sacramento depot was found on an opened page; the rest are blank because the fetch budget ran out.
+- Pictures: digitalsf.org last-spike photograph opened. Others not opened, budget ran out.
+- Web fetch budget (400 an hour, shared) ran out at 05:03 and again at about 06:02 UTC; search was refused from 05:03 to about 06:00.
+- Other pages that failed: loc.gov item (client error); Issuu copies of Utah Historical Quarterly (no text).
+- "wording" rows in the facts file hold a quote about the event that does not itself state the date.
+- 27-036: Linda Hall also has the old locomotive Sacramento hauling a snow plow in late 1866, which sits oddly with its engine being in the summit tunnel. Not resolved.
+- 27-011: closure date and 1861 flood come from the same page, which does not link them.
+- no report from the time opened for: 27-002, 27-003, 27-004, 27-005, 27-006, 27-007, 27-008, 27-009, 27-010, 27-011, 27-012, 27-013, 27-014, 27-015, 27-016, 27-017, 27-018, 27-019, 27-020, 27-021, 27-022, 27-028, 27-030, 27-031, 27-032, 27-033, 27-034, 27-035, 27-036, 27-037, 27-038, 27-039, 27-040, 27-041, 27-042, 27-043, 27-044, 27-045, 27-046, 27-047, 27-048, 27-049, 27-050, 27-051, 27-052, 27-053, 27-054, 27-055, 27-056, 27-059.
+- No checker was started: this agent has no Agent tool.

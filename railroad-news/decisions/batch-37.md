@@ -2,3 +2,50 @@
 - 37-001: death toll kept as 18 (Wikipedia article); Wikipedia accident list says 16, papers of the time reached 15. Injured left blank in main file: 8 against about 50.
 - Blocked: newspapers.library.wales search pages (robots); single issue pages not blocked. eresources.nlb.gov.sg search (robots.txt unreachable).
 - 05:05 UTC: shared hourly web fetch limit hit; searched for links until it reset.
+- no report from the time found: 37-002 (rests on a later source)
+- no report from the time found: 37-003 (rests on a later source)
+- no report from the time found: 37-004 (rests on a later source)
+- no report from the time found: 37-005 (rests on a later source)
+- no report from the time found: 37-006 (rests on a later source)
+- no report from the time found: 37-007 (rests on a later source)
+- no report from the time found: 37-008 (rests on a later source)
+- no report from the time found: 37-009 (rests on a later source)
+- no report from the time found: 37-010 (rests on a later source)
+- no report from the time found: 37-011 (rests on a later source)
+- no report from the time found: 37-012 (rests on a later source)
+- no report from the time found: 37-013 (rests on a later source)
+- no report from the time found: 37-014 (rests on a later source)
+- no report from the time found: 37-015 (rests on a later source)
+- no report from the time found: 37-017 (rests on a later source)
+- no report from the time found: 37-018 (rests on a later source)
+- no report from the time found: 37-019 (rests on a later source)
+- no report from the time found: 37-020 (rests on a later source)
+- no report from the time found: 37-021 (rests on a later source)
+- no report from the time found: 37-022 (rests on a later source)
+- no report from the time found: 37-024 (rests on a later source)
+- no report from the time found: 37-025 (rests on a later source)
+- no report from the time found: 37-026 (rests on a later source)
+- no report from the time found: 37-027 (rests on a later source)
+- no report from the time found: 37-028 (rests on a later source)
+- no report from the time found: 37-029 (rests on a later source)
+- no report from the time found: 37-030 (rests on a later source)
+- no report from the time found: 37-032 (rests on a later source)
+- no report from the time found: 37-033 (rests on a later source)
+- no report from the time found: 37-034 (rests on a later source)
+- no report from the time found: 37-035 (rests on a later source)
+- no report from the time found: 37-036 (rests on a later source)
+- no report from the time found: 37-037 (rests on a later source)
+- no report from the time found: 37-038 (rests on a later source)
+- no report from the time found: 37-039 (rests on a later source)
+- Pages were read through a tool that gives short excerpts; fact rows with no exact_quote had no verbatim wording captured.
+- Coordinates left blank throughout: no public map page was opened for them.
+- 37-022 (Irish Council): paper of Saturday 6 Nov 1847 says Wednesday = 3 Nov 1847. Trillick: Spectator of Saturday 23 Sept 1854 says 'Friday week' = 15 Sept 1854, and the Household Narrative says 'the 15th instant'.
+- Household Narrative of Current Events (Charles Dickens's monthly news digest) entered as a report; print_date is the month only. The opened page excerpts do not show whether it carried a headline.
+- The 1838 Spectator piece is a reader's letter; event date is the date on the letter, view is the writer's.
+- scan not viewed: all Spectator and Household Narrative rows (machine-read text).
+- Most records rest on Wikipedia or local newspaper history features, and need a second source from the time.
+- Blocked by robots rules: ncse.ac.uk (Leader, Northern Star), newspapers.library.wales article pages, not only its search. Papers Past not opened (known to block).
+- Skipped as extra wrecks to keep wrecks near a quarter: Bansha 1852, Kilsheelan 1853, Dunkitt 1856, Ballinasloe 1864 (see leads).
+- 06:10 UTC: shared fetch budget ran out again (400 an hour for all agents); 12 planned pages were not opened, listed in leads.
+- confidence low: records resting on one Wikipedia page only, or on machine-read newspaper text.
+- 06:11 UTC: fetch limit hit again, message said until the next hour (07:00), after the 06:45 cutoff. Stopped at 39 records; no checker run (no Agent tool in this session).

@@ -37,7 +37,243 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 56-006,how_it_ended,Agreement on 6 March; job titles changed from 28 March and a union was founded on 5 April.,,1898,https://news.mynavi.jp/article/trivia-400/,news outlet,3月28日から職名の改正が行われた。,
 56-006,strikers,400,people,1898,https://news.mynavi.jp/article/trivia-400/,news outlet,「日本初の鉄道ストライキの参加者は400人」というネタが出てきた。,The participants in Japan's first railway strike numbered 400.
 56-006,daily pay of drivers,60 sen to 1 yen 30 sen,yen per day,1898,https://news.mynavi.jp/article/trivia-400/,news outlet,待遇について、当時の機関方は日給60銭～1円30銭だった。,
-56-007,country,Japan,,1871,https://www.nippon.com/en/articles/-/12679,website,,
-56-007,railroad,Government railway (Shimbashi-Yokohama line),,1871,https://www.nippon.com/en/articles/-/12679,website,,
 56-007,people_named,Edmund Morel; John Diack,,1871,https://www.nippon.com/en/articles/-/12679,website,"Railway construction work began in 1870, but before its completion the British overseer Morel died of lung disease at the age of just 30.",
 56-007,how_it_ended,John Diack took over the work and the line opened on 14 October 1872.,,1871,https://www.nippon.com/en/articles/-/12679,website,"His assistant John Diack took over, supported by Inoue Masaru, newly appointed as Japan’s first director of railways.",
+56-001,"fare, first class",1 yen 12 sen 5 rin,yen,1872,https://www.nippon.com/en/articles/-/12679,website,,
+56-001,trains on first full day of service (15 October),9 a day,round trips,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-001,journey time,53,minutes,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-002,money,1 yen 50 sen first class; 1 yen second; 50 sen third,yen,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-007,event_date,1869-12-12,,1869,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,政府は、東京・京都間(中山道経由)、東京・横浜間、京都・神戸間、琵琶湖・敦賀間の鉄道建設を決定し,"The government decided to build railways Tokyo-Kyoto (by the Nakasendo), Tokyo-Yokohama, Kyoto-Kobe and Lake Biwa-Tsuruga"
+56-007,place,Tokyo,,1869,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-007,country,Japan,,1869,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-007,railroad,Government railway,,1869,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-007,people_named,Lay,,1869,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-007,money,"£1,000,000 loan",,1869,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-007,how_it_ended,Survey and building of the Tokyo-Yokohama line began in 1870.,,1869,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-008,event_date,1872-10-11,,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-008,place,"Shimbashi, Tokyo",,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-008,country,Japan,,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-008,railroad,Government railway (Shimbashi-Yokohama line),,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-008,how_it_ended,Opened 14 October instead.,,1872,https://ja.wikipedia.org/wiki/日本の鉄道開業,wikipedia,,
+56-009,event_date,1874-05-11,,1874,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,"a line between Osaka Station and Kobe Station started operation on May 11, 1874.",
+56-009,place,Osaka to Kobe,,1874,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-009,country,Japan,,1874,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-009,railroad,Government railway,,1874,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-009,how_it_ended,The formal opening ceremony was held in 1877.,,1874,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,the formal opening ceremony took place in 1877 when the line was extended to Kyoto station.,
+56-010,event_date,1880,,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,the Japanese dug Osakayama tunnel between Kyoto and Otsu (664.8m) without the help of foreigners.,
+56-010,place,"Osakayama, between Kyoto and Otsu",,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-010,country,Japan,,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-010,railroad,Government railway,,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-010,people_named,Inoue Masaru,,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-010,tunnel length,664.8,m,1880,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,the Japanese dug Osakayama tunnel between Kyoto and Otsu (664.8m) without the help of foreigners.,
+56-011,event_date,1880-11,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-011,place,"Temiya (Otaru) to Sapporo, Hokkaido",,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-011,country,Japan,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-011,railroad,Horonai Railway,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-011,people_named,Crawford; Kuroda Kiyotaka,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-011,how_it_ended,The line was complete to Horonai by November 1882.,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-011,construction started,January 1880,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,Construction began in January 1880.,
+56-011,official opening,1883-09-17,,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,"The official opening ceremonies were held on September 17, 1883.",
+56-011,passenger cars bought from Harlan and Hollingsworth,8,cars,1880,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-012,event_date,1881,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-012,place,"Otaru to Sapporo, Hokkaido",,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-012,country,Japan,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-012,railroad,Horonai Railway,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-012,people_named,Emperor Meiji,,1881,https://en.wikipedia.org/wiki/Horonai_Railway,wikipedia,,
+56-013,event_date,1882-06-25,,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,1882年(明治15年)年6月25日にまず新橋 - 日本橋間で開始され,Began first between Shimbashi and Nihonbashi on 25 June 1882
+56-013,place,"Shimbashi to Nihonbashi, Tokyo",,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-013,country,Japan,,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-013,railroad,Tokyo Horse Tramway,,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-013,how_it_ended,The loop line was fully open on 1 October 1882.,,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,同年10月1日には循環線が全線開業した.,The whole loop line opened on 1 October that year.
+56-013,horses in 1902,2000,horses,1882,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,年収140万円、客車300両と馬匹2000頭を擁し.,"With yearly income of 1.4 million yen, 300 cars and 2,000 horses"
+56-014,event_date,1885-07-16,,1885,https://ja.wikipedia.org/wiki/駅弁,wikipedia,握り飯2個とたくあんを竹の皮に包んで販売した例が、最初の事例とされる,The sale of two rice balls and pickled radish wrapped in bamboo leaf is held to be the first case
+56-014,place,Utsunomiya Station,,1885,https://ja.wikipedia.org/wiki/駅弁,wikipedia,,
+56-014,country,Japan,,1885,https://ja.wikipedia.org/wiki/駅弁,wikipedia,,
+56-014,railroad,Nippon Railway,,1885,https://ja.wikipedia.org/wiki/駅弁,wikipedia,,
+56-014,how_it_ended,16 July is now marked as Ekiben Memorial Day.,,1885,https://ja.wikipedia.org/wiki/駅弁,wikipedia,,
+56-015,event_date,1885-10-13,,1885,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-015,place,"Omori Station, Tokyo",,1885,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-015,country,Japan,,1885,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-015,railroad,Government railway (Tokaido line),,1885,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-015,killed,1,people,1885,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,乗客1名死亡、1名負傷。,"One passenger dead, one injured."
+56-015,injured,1,people,1885,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,乗客1名死亡、1名負傷。,"One passenger dead, one injured."
+56-015,how_it_ended,The government paid burial and family allowances.,,1885,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-016,event_date,1888-10-28,,1888,https://ja.wikipedia.org/wiki/伊予鉄道,wikipedia,,
+56-016,place,"Matsuyama to Mitsu, Shikoku",,1888,https://ja.wikipedia.org/wiki/伊予鉄道,wikipedia,,
+56-016,country,Japan,,1888,https://ja.wikipedia.org/wiki/伊予鉄道,wikipedia,,
+56-016,railroad,Iyo Railway,,1888,https://ja.wikipedia.org/wiki/伊予鉄道,wikipedia,,
+56-016,people_named,Kobayashi Nobuchika,,1888,https://ja.wikipedia.org/wiki/伊予鉄道,wikipedia,,
+56-016,gauge,762,mm,1888,https://ja.wikipedia.org/wiki/伊予鉄道,wikipedia,,
+56-016,Soseki's words for the cars,matchbox-like train,,1888,https://ja.wikipedia.org/wiki/伊予鉄道,wikipedia,マッチ箱のような汽車,A train like a matchbox
+56-017,event_date,1889-04-27,,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,藤枝駅で走りはじめた列車に飛び乗ろうとして転落、負傷したため,Fell and was injured trying to jump onto a train that had begun to move at Fujieda Station
+56-017,place,Fujieda Station,,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,,
+56-017,country,Japan,,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,,
+56-017,railroad,Government railway (Tokaido line),,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,,
+56-017,people_named,Hida Hamagoro,,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,,
+56-017,killed,1,people,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,,
+56-017,how_it_ended,He died on 28 April 1889.,,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,翌28日午後1時卒去した,"He died at one in the afternoon of the next day, the 28th"
+56-017,reason he had got down,no toilet on the train,,1889,https://ja.wikipedia.org/wiki/肥田浜五郎,wikipedia,当時の列車に便所がなかったため、駅で用を足した後、無理に戻ろうとしたためとされる,"It is said that, trains then having no toilet, he had relieved himself at the station and tried to force his way back"
+56-018,event_date,1889-07-01,,1889,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,"the entire line was opened on July 1, 1889.",
+56-018,place,Tokyo (Shimbashi) to Kobe,,1889,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-018,country,Japan,,1889,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-018,railroad,Government railway (Tokaido line),,1889,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-018,how_it_ended,The coastal route replaced a mountain plan dropped in 1886.,,1889,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,"Thus in 1886, the change of the route to Tokaido was decided",
+56-019,event_date,1891-10-28,,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,濃尾地震は、1891年(明治24年)10月28日6時38分50秒に発生した。,The Nobi earthquake struck at 6:38:50 on 28 October 1891.
+56-019,place,"Nagara River bridge, Gifu",,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,長良川鉄橋の落下をはじめ、耐震構造になっていなかった橋梁や煉瓦の建築物などが破壊された,"Bridges and brick buildings not made to resist earthquakes were destroyed, beginning with the fall of the Nagara River railway bridge"
+56-019,country,Japan,,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,,
+56-019,railroad,Government railway (Tokaido line),,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,,
+56-019,how_it_ended,Earthquake protection was added on the Usui line.,,1891,https://ja.wikipedia.org/wiki/濃尾地震,wikipedia,,
+56-020,event_date,1893-04-01,,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,官営鉄道中山道線として横川 - 軽井沢間が開通した,Yokokawa-Karuizawa opened as part of the government railway's Nakasendo line
+56-020,place,Yokokawa to Karuizawa (Usui Pass),,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
+56-020,country,Japan,,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
+56-020,railroad,Government railway,,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
+56-020,workers killed in construction (disputed),more than 500,people,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,完成を急いだことなどから500名以上もの殉職者が生じている,"Haste to finish, among other causes, led to more than 500 deaths on duty"
+56-020,work begun,1891-03-24,,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
+56-020,work finished,1892-12-22,,1893,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,1892年(明治25年)12月22日に工事が完了し,Work was finished on 22 December 1892
+56-021,event_date,1894-06-10,,1894,https://ja.wikipedia.org/wiki/山陽鉄道,wikipedia,,
+56-021,place,Itozaki (Mihara) to Hiroshima,,1894,https://ja.wikipedia.org/wiki/山陽鉄道,wikipedia,,
+56-021,country,Japan,,1894,https://ja.wikipedia.org/wiki/山陽鉄道,wikipedia,,
+56-021,railroad,Sanyo Railway,,1894,https://ja.wikipedia.org/wiki/山陽鉄道,wikipedia,,
+56-021,how_it_ended,War in August turned it into a supply line.,,1894,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,The Sino-Japanese War started in August this year,
+56-022,event_date,1895-02-01,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,翌1895年（明治28年）2月1日、初の路線として東洞院塩小路下ル,"On 1 February of the next year, 1895, as its first line, from Higashinotoin Shiokoji-sagaru ..."
+56-022,place,Kyoto (near the station to Fushimi),,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,,
+56-022,country,Japan,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,,
+56-022,railroad,Kyoto Electric Railway,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,,
+56-022,how_it_ended,A line to the exhibition ground followed on 1 April.,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,4月1日には七条から岡崎の博覧会場にいたる路線も開業させ,On 1 April it also opened a line from Shichijo to the exhibition ground at Okazaki
+56-022,"first death, about two months after opening",fatal accident,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,開業2か月後には轢死事故が発生した。,Two months after the opening there was a fatal running-over.
+56-023,event_date,1895-07-25,,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-023,place,"Between Onomichi and Itozaki, Hiroshima",,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-023,country,Japan,,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-023,railroad,Sanyo Railway,,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-023,killed,11,people,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,11名死亡(うち乗員3名)し、98名が負傷した。,"11 died, three of them train crew, and 98 were injured."
+56-023,injured,98,people,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,11名死亡(うち乗員3名)し、98名が負傷した。,"11 died, three of them train crew, and 98 were injured."
+56-023,first_reported,"Ann Arbor Register, 1895-08-01 (earliest report opened)",,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-023,how_it_ended,A memorial was put up in 1936.,,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-023,soldiers said to be aboard or lost in early report,about 400,people,1895,https://aadl.org/node/542247,archive,400 Japanese Soldiers Drowned,
+56-023,cars said to have fallen in early report,23 cars and two engines,,1895,https://aadl.org/node/542247,archive,,
+56-023,people on the train,358,people,1895,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-024,event_date,1895-08-26,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,1895年（明治28年）8月26日、京都府によって電気鉄道取締規則が制定された,On 26 August 1895 Kyoto Prefecture enacted rules to control electric railways
+56-024,place,Kyoto,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,,
+56-024,country,Japan,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,,
+56-024,railroad,Kyoto Electric Railway,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,,
+56-024,how_it_ended,The flag runners lasted until 1904.,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,告知人の制度自体は1904年（明治37年）まで継続された。,The warner system itself continued until 1904.
+56-024,runners,"boys with red flag by day, lantern by night",,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,告知人は子供が多く登用され、昼は赤旗を、夜は提灯を持って,"Many of the warners taken on were children, with a red flag by day and a lantern by night"
+56-024,accidents to runners,many,,1895,https://ja.wikipedia.org/wiki/京都電気鉄道,wikipedia,告知人が電車に轢かれる事故が多発した。,Accidents in which warners were run over by the cars were frequent.
+56-025,event_date,1899-05-25,,1899,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,"a dining car service (1899), and connecting sleeping cars (1900)",
+56-025,place,Kyoto to Mitajiri,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,,
+56-025,country,Japan,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,,
+56-025,railroad,Sanyo Railway,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,,
+56-025,how_it_ended,The government railway followed on 15 December 1901.,,1899,https://ja.wikipedia.org/wiki/食堂車,wikipedia,,
+56-026,event_date,1899-10-07,,1899,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-026,place,"Hoki River bridge, between Yaita and Nozaki",,1899,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-026,country,Japan,,1899,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-026,railroad,Nippon Railway,,1899,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-026,killed,19,people,1899,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,死者19名、負傷者38名,"19 dead, 38 injured"
+56-026,injured,38,people,1899,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,死者19名、負傷者38名,"19 dead, 38 injured"
+56-027,event_date,1900-05-10,,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,1900年5月10日に第1集東海道篇を発売したものの,"Although the first volume, on the Tokaido, was put on sale on 10 May 1900"
+56-027,place,Osaka,,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,,
+56-027,country,Japan,,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,,
+56-027,railroad,none (publishing),,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,,
+56-027,people_named,Owada Takeki; Ichida Motozo; Miki Sasuke,,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,,
+56-027,how_it_ended,It became a nationwide hit after a new publisher took over.,,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,,
+56-027,first printing,3000,copies,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,,
+56-027,total sales claimed,20 million,copies,1900,https://ja.wikipedia.org/wiki/鉄道唱歌,wikipedia,,
+56-028,event_date,1901-07-13,,1901,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-028,place,"Usui Pass, between Yokokawa and Karuizawa",,1901,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-028,country,Japan,,1901,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-028,railroad,Nippon Railway / Shin'etsu line,,1901,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-028,people_named,Mori Shigesuke,,1901,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,日本鉄道副社長毛利重輔が偶然巻き込まれ死亡した,"Mori Shigesuke, vice-president of the Nippon Railway, happened to be caught up in it and died"
+56-028,killed,2,people,1901,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-028,injured,2,people,1901,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,機関助士2名が車外に飛ばされて重軽傷を負った。,"Two firemen were thrown out of the engine and hurt, one badly, one slightly."
+56-028,how_it_ended,The driver stopped the train after about 1.9 km.,,1901,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-029,event_date,1903-08-22,,1903,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,1903年(明治36年)8月22日に馬車鉄道線のうち品川 - 新橋間を電化して,On 22 August 1903 the Shinagawa-Shimbashi part of the horse tramway was electrified
+56-029,place,"Shinagawa to Shimbashi, Tokyo",,1903,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-029,country,Japan,,1903,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-029,railroad,Tokyo Electric Railway (former Tokyo Horse Tramway),,1903,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-029,money,3 sen,,1903,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,(3銭。乗客8872人).,"(3 sen. 8,872 passengers)"
+56-029,how_it_ended,Electric cars reached Ueno on 25 November.,,1903,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-029,passengers,8872,people,1903,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,(3銭。乗客8872人).,"(3 sen. 8,872 passengers)"
+56-030,event_date,1904-08-21,,1904,https://ja.wikipedia.org/wiki/甲武鉄道,wikipedia,電車運転開始(飯田町 - 中野間 架空複線式、直流600V),"Electric train operation begun (Iidamachi-Nakano, double overhead wire, 600 V DC)"
+56-030,place,"Iidamachi to Nakano, Tokyo",,1904,https://ja.wikipedia.org/wiki/甲武鉄道,wikipedia,,
+56-030,country,Japan,,1904,https://ja.wikipedia.org/wiki/甲武鉄道,wikipedia,,
+56-030,railroad,Kobu Railway,,1904,https://ja.wikipedia.org/wiki/甲武鉄道,wikipedia,,
+56-030,how_it_ended,Extended to Ochanomizu on 31 December 1904.,,1904,https://ja.wikipedia.org/wiki/甲武鉄道,wikipedia,,
+56-030,claim to be first,first on an ordinary railway in Japan,,1904,https://ja.wikipedia.org/wiki/甲武鉄道,wikipedia,日本の普通鉄道では初めて電車運転を行った,It ran the first electric trains on an ordinary railway in Japan
+56-031,event_date,1905-09-06,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,"on the night of Sept. 6, when eleven electric cars were burnt.",
+56-031,place,Tokyo,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-031,country,Japan,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-031,railroad,Tokyo street railways,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-031,how_it_ended,Martial law was declared; the Katsura cabinet fell on 7 January 1906.,,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-031,streetcars burned,11,cars,1905,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,"on the night of Sept. 6, when eleven electric cars were burnt.",
+56-031,"killed in the whole riot, not on the railway",17,people,1905,https://en.wikipedia.org/wiki/Hibiya_incendiary_incident,wikipedia,"Casualties included 17 people killed, and over 450 policemen, 48 firemen, and civilians injured.",
+56-032,event_date,1906-03-15,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,Mar. 15th a group of the agitators head by the members of the Japan Socialists,
+56-032,place,"Hibiya Park, Tokyo",,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-032,country,Japan,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-032,railroad,Tokyo street railways,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-032,money,4 sen flat fare,,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,,
+56-032,how_it_ended,The fare rose to a flat 4 sen on 12 September 1906.,,1906,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,翌12日には運賃を4銭均一に引き上げた.,"On the next day, the 12th, the fare was raised to a flat 4 sen."
+56-032,arrests in September,113,people,1906,https://visualizingcultures.mit.edu/social_protest_japan/trg_essay05.html,website,"dozens of injuries, and 113 arrests.",
+56-033,event_date,1906-03,,1906,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,"In March 1906, the Diet passed the Railway Nationalization Act",
+56-033,place,Tokyo,,1906,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-033,country,Japan,,1906,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,,
+56-033,railroad,17 private railways,,1906,https://en.wikipedia.org/wiki/History_of_rail_transport_in_Japan,wikipedia,1906–1907 – Nationalization of 17 private railways,
+56-033,how_it_ended,The state finished buying the lines in October 1907.,,1906,https://www.japanesewiki.com/history/History%20of%20Japanese%20Railways%20(the%20Meiji%20Period).html,website,The buyout started in October 1906 and was completed in October 1907.,
+56-034,event_date,1907-05-31,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-034,place,"West No. 1 crossing, Osaka Station",,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-034,country,Japan,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-034,railroad,Nishinari line,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-034,people_named,Shimizu Taemon,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-034,killed,1,people,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,列車と接触して重傷を負い、幼女を気遣いながらも22時間後に入院先で死亡した。,"He was struck by a train and badly hurt, and died in hospital 22 hours later, worrying about the little girl."
+56-034,how_it_ended,A monument was put up in October 1907.,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-035,event_date,1907-08-17,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-035,place,"Karasu River bridge, near Takasaki",,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-035,country,Japan,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-035,railroad,not stated,,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-035,killed,1,people,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,即死1名・軽重傷8名を出した。,One was killed at once and eight were slightly or badly hurt.
+56-035,injured,8,people,1907,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,即死1名・軽重傷8名を出した。,One was killed at once and eight were slightly or badly hurt.
+56-036,event_date,1908-03-07,,1908,https://ja.wikipedia.org/wiki/青函連絡船,wikipedia,,
+56-036,place,Aomori to Hakodate,,1908,https://ja.wikipedia.org/wiki/青函連絡船,wikipedia,,
+56-036,country,Japan,,1908,https://ja.wikipedia.org/wiki/青函連絡船,wikipedia,,
+56-036,railroad,Government railway (Seikan ferry),,1908,https://ja.wikipedia.org/wiki/青函連絡船,wikipedia,,
+56-036,how_it_ended,A wooden pier was built at Hakodate on 15 December 1910.,,1908,https://ja.wikipedia.org/wiki/青函連絡船,wikipedia,,
+56-036,no quay at either port,passengers taken out by launch and barge,,1908,https://ja.wikipedia.org/wiki/青函連絡船,wikipedia,青森、函館とも連絡船が着岸できる岸壁はなく、沖繋りで,"Neither Aomori nor Hakodate had a quay for the ferries, which lay offshore"
+56-037,event_date,1908-11-18,,1908,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,停車地点で丁度死点となってしまい,It happened to stop exactly at dead centre
+56-037,place,"Maiko Station, Hyogo",,1908,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-037,country,Japan,,1908,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-037,railroad,Government railway,,1908,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-037,people_named,Emperor Meiji,,1908,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-037,first_reported,"Tokyo Asahi, 1908-11-19, as cited on the page (newspaper not opened)",,1908,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-037,"headline cited from Tokyo Asahi, 19 November 1908",聖上御乗の宮廷列車動かず,,1908,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,聖上御乗の宮廷列車動かず,Palace train carrying His Majesty does not move
+56-038,event_date,1909-01-13,,1909,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-038,place,Near Kamakura Station,,1909,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-038,country,Japan,,1909,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-038,railroad,Government railway (Yokosuka line),,1909,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-038,injured,21,people,1909,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,旅客9名と郵便係員2名、職員10名が負傷した。,"Nine passengers, two mail clerks and ten staff were injured."
+56-038,deaths,none mentioned on the page,,1909,https://ja.wikipedia.org/wiki/日本の鉄道事故_(1949年以前),wikipedia,,
+56-039,event_date,1911-08-01,,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,1911年8月1日から新設された東京市電気局に引き継がれ.,From 1 August 1911 they passed to the newly made Tokyo Municipal Electric Bureau.
+56-039,place,Tokyo,,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-039,country,Japan,,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-039,railroad,Tokyo Railway Company to Tokyo Municipal Electric Bureau,,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-039,money,"64,165,518 yen",yen,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,買収価格6416万5518円で合意し.,"Agreed on a purchase price of 64,165,518 yen."
+56-039,how_it_ended,The trams were run by the city from this day.,,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,,
+56-039,"earlier offer refused, October 1909","58,000,000 yen",yen,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,買収価格5800万円を不服としたので物別れに終わった.,Talks broke down because the company was not satisfied with a price of 58 million yen.
+56-039,"earlier provisional price, December 1907","67,500,000 yen",yen,1911,https://ja.wikipedia.org/wiki/東京都電車,wikipedia,買収価格6750万円で仮契約を締結した.,A provisional contract was signed at a price of 67.5 million yen.
+56-040,event_date,1911-11-10,,1911,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,カバーから垂れた紐が風で転轍てこを引掛けたために4輪が脱線した,A cord hanging from a cover caught the points lever in the wind and four wheels were derailed
+56-040,place,"Moji Station, Kyushu",,1911,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-040,country,Japan,,1911,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-040,railroad,Government railway,,1911,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-040,people_named,Emperor Meiji; Hara Takashi,,1911,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-040,money,300 yen,yen,1911,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,操車主任の死亡につき、宮中より遺族に対し、300円の下賜があり,On the death of the yard foreman the palace granted his family 300 yen
+56-040,how_it_ended,The palace gave his family 300 yen on 22 November.,,1911,https://ja.wikipedia.org/wiki/お召し列車,wikipedia,,
+56-041,event_date,1912-05-11,,1912,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,同区間は直流電化された,The section was electrified with direct current
+56-041,place,Yokokawa to Karuizawa (Usui Pass),,1912,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
+56-041,country,Japan,,1912,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
+56-041,railroad,Government railway (Shin'etsu line),,1912,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,,
+56-041,how_it_ended,A power station had been built at Yokokawa in 1911.,,1912,https://ja.wikipedia.org/wiki/碓氷峠,wikipedia,横川駅付近に火力発電所が設置され,A steam power station was set up near Yokokawa Station
+56-042,event_date,1912-09-14,,1912,https://www.oldtokyo.com/?p=16529,website,,
+56-042,place,Tokyo to Kyoto (Momoyama),,1912,https://www.oldtokyo.com/?p=16529,website,,
+56-042,country,Japan,,1912,https://www.oldtokyo.com/?p=16529,website,,
+56-042,railroad,Government railway,,1912,https://www.oldtokyo.com/?p=16529,website,,
+56-042,people_named,Emperor Meiji,,1912,https://www.oldtokyo.com/?p=16529,website,,
+56-042,how_it_ended,He was buried at Momoyama.,,1912,https://www.oldtokyo.com/?p=16529,website,From the station a hundred picked men carried the wonderful catafalque to the sepulcher.,
+56-042,a guidebook writer's claim,first steam train to carry a Mikado to his grave,,1912,https://www.oldtokyo.com/?p=16529,website,the first steam railway train ever to bear a Mikado to his grave!,

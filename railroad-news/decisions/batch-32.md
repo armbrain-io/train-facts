@@ -2,3 +2,65 @@
 
 - 2026-12-22 about 05:05 UTC: WebFetch returned "hourly limit on web fetches is most likely used up"; no fetching until the next UTC hour. Used search only to line up pages in the meantime.
 - newspapers.library.wales search pages are closed to WebFetch by robots rules; not worked around.
+- 2026-12-22 06:02 UTC: second fetch round refused: the session's shared web-fetch budget (400 an hour) ran out. Research stopped there, as the notice asked. Unread pages are in leads-32.csv.
+- robots rules close newspapers.library.wales and ncse.ac.uk (Northern Star) to WebFetch; skipped, listed in leads.
+- NOT yet checked by a second agent (no agent tool in this session).
+- The page reader mostly summarized the Spectator pages and gave only short quotes. exact_quote holds only words it marked as exact; elsewhere it is empty. The text is machine-read, so names (Hind/Rind, Tootall/Toothill, Bownay, Formby) and prices may be misread.
+- headline_as_printed is filled only where a real heading was seen; most Spectator columns have a general column title that the scan garbles, so it is blank.
+- Print dates come from the page addresses. The Spectator came out on Saturdays; "Monday", "Tuesday" and so on were counted back from the print date. Examples: Tuesday before Sat 21 Nov 1846 = 17 Nov; Thursday before Sat 15 Nov 1845 = 13 Nov; "Monday last" before Sat 14 Mar 1846 = 9 Mar; Saturday before Sat 26 Apr 1845 = 19 Apr; Wednesday before Sat 1 Nov 1845 = 29 Oct. "Last week" or no day given = month only.
+- Haywood trial: claim reported as £500 but award to Mrs. Haywood as £800; likely a misread figure, check the scan.
+- 32-014 (Queen's first rail trip): opened pages give no day, so the month only. Search result titles say 13 June 1842; confirm and fill in.
+- 32-016 (Stapleford Park): the 1844 paper puts the main clash on Saturday 16 November; nrmfriends.org.uk says 28 November. A paper printed 23 November cannot report the 28th, so the paper's date is kept.
+- 32-019 (Ashton): the paper gives both "at least fourteen lives" and fifteen bodies; both kept. Railway company not named on the page, left blank.
+- 32-010 (Stockport): height "nearly 300 feet" is the paper's figure as summarized by the page reader; it looks too great. No second source opened.
+- 32-017 (Wordsworth): dated by the Spectator's print month; the letter itself may be slightly earlier.
+- 32-027: a line sinking into a bog fits no event_type well; filed as daily life.
+- 32-028 (Gorebridge): page says February 1846, night of Saturday to Sunday; day not stated.
+- 32-043 (Hudson): share prices are from badly machine-read text.
+- Removed: three thin wreck records saved early (Howden, Faringdon Road, Bromsgrove; Wikipedia list only) to keep wrecks to a quarter. Their early ID numbers 32-001 to 32-003 were reused.
+- Read but left out: Cobden-era and wreck items of small interest (Lewes, Mortimer bridge, Maryport collision, Kennett Wharf trucks, Kirkham, Oulton inquest).
+- No strike record: searched, only an unopened article on the 1848 engine drivers' dispute (see leads).
+- The one picture page (Queen's trip) states no license, so DO NOT USE.
+- scan not viewed: 32-002
+- scan not viewed: 32-003
+- scan not viewed: 32-004
+- scan not viewed: 32-005
+- scan not viewed: 32-006
+- scan not viewed: 32-007
+- scan not viewed: 32-008
+- scan not viewed: 32-009
+- scan not viewed: 32-010
+- scan not viewed: 32-011
+- scan not viewed: 32-013
+- scan not viewed: 32-014
+- scan not viewed: 32-016
+- scan not viewed: 32-017
+- scan not viewed: 32-019
+- scan not viewed: 32-021
+- scan not viewed: 32-022
+- scan not viewed: 32-023
+- scan not viewed: 32-024
+- scan not viewed: 32-025
+- scan not viewed: 32-026
+- scan not viewed: 32-027
+- scan not viewed: 32-029
+- scan not viewed: 32-030
+- scan not viewed: 32-031
+- scan not viewed: 32-032
+- scan not viewed: 32-033
+- scan not viewed: 32-034
+- scan not viewed: 32-035
+- scan not viewed: 32-036
+- scan not viewed: 32-037
+- scan not viewed: 32-038
+- scan not viewed: 32-040
+- scan not viewed: 32-043
+- no report from the time found: 32-001
+- no report from the time found: 32-012
+- no report from the time found: 32-015
+- no report from the time found: 32-018
+- no report from the time found: 32-020
+- no report from the time found: 32-028
+- no report from the time found: 32-039
+- no report from the time found: 32-041
+- no report from the time found: 32-042

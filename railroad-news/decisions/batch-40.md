@@ -15,3 +15,7 @@
 - no report from the time found: 40-008
 - Shared WebFetch budget (400 an hour for all agents) ran out by 05:04 UTC, and WebSearch was rate-limited; records so far rest on the pages opened before that.
 - newspapers.library.wales: article pages open, but its search page is refused (robots_disallowed).
+- BATCH INCOMPLETE: 8 of 40 records. Fetches failed again at about 05:10 and 06:14 UTC (hourly limit used up); searches kept returning a rate limit. Scope still largely unresearched, especially 1830-1841 and 1847-1870.
+- No pictures searched for (limit reached first). Coordinates filled only for the two wreck sites, from the Wikipedia pages; not checked on a map.
+- No second newspaper was opened for any event, so no disagreeing newspaper reports are recorded.
+- No separate checker was run: this session has no Agent tool.

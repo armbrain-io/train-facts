@@ -14,3 +14,57 @@
 - no report from the time found: 62-008
 - 62-008: the AIDR statistics box (2 dead, 1 injured) contradicts its own text (14, 27); the text is used
 - 2026-12-22 05:1x UTC: WebFetch hourly limit and WebSearch rate limit reached; waited and retried as the tool said.
+- no report from the time found: 62-009
+- no report from the time found: 62-010
+- no report from the time found: 62-011
+- no report from the time found: 62-012
+- 62-012: opening date conflict on one page (18 or 19 October 1869); 18 October used as the event date
+- no report from the time found: 62-013
+- 62-013: the walking anecdote is undated and belongs to the line in general, not to opening day
+- no report from the time found: 62-014
+- no report from the time found: 62-015
+- 62-015: the page gives 25 January in its text and 28 January in its infobox; 25 January used, as the accident list also has it
+- no report from the time found: 62-016
+- no report from the time found: 62-017
+- no report from the time found: 62-018
+- no report from the time found: 62-019
+- 62-019: killed = 6 includes the two attackers; four victims
+- 62-019: event_type has no value for an attack; filed as daily life (an excursion)
+- no report from the time found: 62-020
+- 62-020: the page opened gives only the year 1916; I recall 14 February 1916 but did not open a page that says so, so the precision stays at year. "Soldiers from the camp" follows from the page's name for it, the Liverpool riot, and general knowledge; check
+- no report from the time found: 62-021
+- no report from the time found: 62-022
+- 62-022: the "longest ever train" line is kept only as the source's claim; it is hard to believe for all time
+- no report from the time found: 62-023
+- 62-023: other histories date the first electric run to March 1926 (from memory, no page opened); the state transport page says June; needs a period newspaper
+- no report from the time found: 62-024
+- 62-024: the summary says "both later reinstated" on the strength of a page saying a newspaper feature may have helped get both men reinstated
+- no report from the time found: 62-025
+- no report from the time found: 62-026
+- no report from the time found: 62-027
+- 62-027: place set to Sydney from the services described; the page does not name where it entered service
+- no report from the time found: 62-028
+- no report from the time found: 62-029
+- 62-029: page wording relayed as "return trip fell just short of two hours"; read as slightly under two hours; a checker may want the exact sentence
+- no report from the time found: 62-030
+- no report from the time found: 62-031
+- 62-031: injured: accident list says 200+, the event page 213
+- no report from the time found: 62-032
+- 62-032: railroad name in 1979 taken from the operator named for 1977; the opening page names no operator
+- no report from the time found: 62-033
+- no report from the time found: 62-034
+- no report from the time found: 62-035
+- no report from the time found: 62-036
+- no report from the time found: 62-037
+- 62-037: place not stated on the page; Sydney assumed
+- no report from the time found: 62-038
+- 62-027 and 62-037: place set to the state only, because the page opened names no exact place.
+- 62-006 to 62-008, 62-015, 62-031: wrecks and disasters (with 62-005) are 6 of 38, under the one-quarter limit.
+- Web fetch budget is 400 an hour shared by all agents; it ran out in the first minutes of 05:00 and 06:00 UTC, so few records have a second source, and no newspaper page of the time could be opened. batch-62-reports.csv is therefore empty.
+- Blocked: cdnc.ucr.edu (robots rule), tile.loc.gov PDF of the Los Angeles Herald 1 Nov 1894 (site error), trove.nla.gov.au and paperspast.natlib.govt.nz (known blocks, not tried). A mirror of Papers Past (dynamic-rsnz.natlib.govt.nz) came up in searches and was not used, per the no-mirrors rule.
+- no report from the time found: 62-039
+- 62-039: rests on one entry in a Wikipedia list; the name Peat's Ferry comes from search results for newspaper reports that could not be opened
+- no report from the time found: 62-040
+- 62-040: place is the state only; the page names no departure station in the text relayed
+- searched, none found that could be opened: newspaper reports of the time for every record. Pictures: none looked up, fetch budget gone.
+- Not checked by a second agent: this researcher has no Agent tool. Quotes were relayed by the fetch model and need a recheck.

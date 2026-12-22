@@ -56,7 +56,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 03-008,railroad,"Galveston, Harrisburg and San Antonio Railway",,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,,
 03-008,people_named,Governor Richard B. Hubbard; Lieutenant Governor Wells Thompson,,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,,
 03-008,money,"$500,000 (bonus offered by San Antonio in 1873)",US dollars,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,,
-03-008,how_it_ended,"Over 8,000 people turned out and regular rail service began.",,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,"Over 8,000 people turned out to welcome the arrival",
 03-009,event_date,1877-02-15,,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,,
 03-009,place,"San Antonio, Texas",,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,,
 03-009,country,United States,,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,,
@@ -114,3 +113,4 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 03-018,country,United States,,1881,https://www.txtransportationmuseum.org/southern-pacific,museum,,
 03-018,railroad,"Galveston, Harrisburg and San Antonio Railway (Southern Pacific)",,1881,https://www.txtransportationmuseum.org/southern-pacific,museum,,
 03-018,how_it_ended,The two halves of the line met near the Pecos River on 1883-01-12.,,1881,https://www.txtransportationmuseum.org/southern-pacific,museum,,
+03-008,how_it_ended,"Over 8,000 people turned out for the railroad.",,1877,https://www.txtransportationmuseum.org/southern-pacific,museum,"Over 8,000 people turned out to welcome the arrival",
