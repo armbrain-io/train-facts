@@ -10,3 +10,18 @@
 - 203-011: Ascension Day 1907 worked out as 9 May (Easter Sunday was 31 March). "In time for the holiday walkers" is colour.
 - 203-015: Probably the North Sea flood of 16-17 February 1962, but the page gives only the year.
 - 203-016: The doubling is from the reader's summary.
+- 203-017: "Mill town" is general knowledge.
+- 203-020: That "the whole town" came is colour, not on the page.
+- 203-021: Boiler failure is from the reader's summary; no casualties given.
+- 203-022: No toll in the extract; read the page before use.
+- 203-025: Page is on the site of HŽ Infrastruktura, which runs the Croatian Railway Museum.
+- 203-027: "Freed the next day" is general knowledge.
+- 203-028: The reader gave 19 December 1944, yet Sarajevo was still under occupation until April 1945; the year needs checking on the page.
+- 203-029: The river (Sava) and "with the bridges down" follow from the later bridge entry.
+- 203-034: Dates may be in the Julian calendar then used in Serbia. "Spa town" is general knowledge.
+- 203-026 removed the same hour: repeats 81-018; kept as a second source.
+- 203-035: Page belongs to the Moscow Railway, whose museum is at Paveletskaya. Dates are Old Style (Julian) as far as can be told.
+- 203-036: Page belongs to the Moscow Railway, whose museum is at Paveletskaya. Dates are Old Style (Julian) as far as can be told.
+- 203-037: Page belongs to the Moscow Railway, whose museum is at Paveletskaya. Dates are Old Style (Julian) as far as can be told.
+- 203-038: Page belongs to the Moscow Railway, whose museum is at Paveletskaya. Dates are Old Style (Julian) as far as can be told.
+- 203-039: "Overnight" and "spread across the country" are general knowledge. New Style date.

@@ -28,3 +28,20 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - no report from the time found: 193-019 (not searched)
 - no report from the time found: 193-020 (not searched)
 - no report from the time found: 193-021 (not searched)
+- no report from the time found: 193-022 (not searched)
+- no report from the time found: 193-023 (not searched)
+- no report from the time found: 193-024 (not searched)
+- no report from the time found: 193-025 (not searched)
+- no report from the time found: 193-026 (not searched)
+- 193-027: The page gives no number killed.
+- no report from the time found: 193-027 (not searched)
+- no report from the time found: 193-028 (not searched)
+- no report from the time found: 193-029 (not searched)
+- 193-030: Museum magazine (Canadian Rail 471, 1999). The page read gives "spectator"; name not captured.
+- no report from the time found: 193-030 (not searched)
+- 193-031: The date is the end of operation; the washout itself was a little earlier. "Never" follows from the magazine's account of later abandonments: check.
+- no report from the time found: 193-031 (not searched)
+- no report from the time found: 193-032 (not searched)
+- 193-033: That 1207 later ran on the Downtown Historic Railway should be checked against the issue.
+- no report from the time found: 193-033 (not searched)
+- no report from the time found: 193-034 (not searched)

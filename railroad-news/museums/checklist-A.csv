@@ -32,7 +32,7 @@ A-030,San Diego Model Railroad Museum,United States,"San Diego, California",,Wik
 A-031,San Francisco Cable Car Museum,United States,"San Francisco, California",,Wikipedia: List of railway museums; genordell.com railroad museums; allabouttrains.substack.com museums,not searched,0,0,,
 A-032,San Francisco Railway Museum / Market Street Railway,United States,"San Francisco, California",,Wikipedia: List of railway museums; genordell.com railroad museums,not searched,0,0,,
 A-033,Society for the Preservation of Carter Railroad Resources,United States,"Fremont, California",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
-A-034,South Coast Railroad Museum,United States,"Goleta, California",,Wikipedia: List of railway museums; genordell.com railroad museums,not searched,0,0,,
+A-034,South Coast Railroad Museum,United States,"Goleta, California",https://goletadepot.org,Wikipedia: List of railway museums; genordell.com railroad museums,searched,1,2,,2026-12-22
 A-035,Southern California Railway Museum,United States,"Perris, California",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; genordell.com railroad museums; allabouttrains.substack.com museums,not searched,0,0,,
 A-036,Tehachapi Railroad Depot,United States,"Tehachapi, California",https://tehachapidepot.org,Wikipedia: List of railway museums,searched,0,0,site search found nothing,2026-12-22
 A-037,Travel Town Museum,United States,"Los Angeles, California",https://traveltown.org,Wikipedia: List of railway museums,partly,0,0,site search only; newsletters not opened,2026-12-22
@@ -72,7 +72,7 @@ A-070,Como Roundhouse,United States,"Como, Colorado",,Wikipedia: List of heritag
 A-071,Cumbres & Toltec Scenic Railroad,United States,"Antonito, Colorado",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-072,Fort Collins Trolley,United States,"Fort Collins, Colorado",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-073,Leadville Colorado & Southern Railroad,United States,"Leadville, Colorado",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
-A-074,Manitou and Pikes Peak Railway,United States,"Manitou Springs, Colorado",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-074,Manitou and Pikes Peak Railway,United States,"Manitou Springs, Colorado",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,2026-12-22
 A-075,Cripple Creek & Victor Narrow Gauge Railroad,United States,"Cripple Creek, Colorado",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-076,Denver Trolley,United States,"Denver, Colorado",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-077,Connecticut Trolley Museum,United States,"East Windsor, Connecticut",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; allabouttrains.substack.com museums,not searched,0,0,,
@@ -81,13 +81,13 @@ A-079,Railroad Museum of New England,United States,"Thomaston, Connecticut",,Wik
 A-080,Shore Line Trolley Museum,United States,"East Haven, Connecticut",https://shorelinetrolley.org,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; allabouttrains.substack.com museums,searched,1,2,,2026-12-22
 A-081,Essex Steam Train,United States,"Essex, Connecticut",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-082,Wilmington & Western Railroad,United States,"Wilmington, Delaware",,genordell.com railroad museums,not searched,0,0,,
-A-083,National Museum of American History (America on the Move),United States,"Washington, District of Columbia",,american-rails.com museums; genordell.com railroad museums,not searched,0,0,,
+A-083,National Museum of American History (America on the Move),United States,"Washington, District of Columbia",https://wwrr.com,american-rails.com museums; genordell.com railroad museums,partly,1,0,timeline is in large PDFs; interactive page to be opened,2026-12-22
 A-084,Florida Railroad Museum,United States,"Parrish, Florida",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; allabouttrains.substack.com museums,not searched,0,0,,
 A-085,Gold Coast Railroad Museum,United States,"Miami, Florida",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,partly,0,0,site search found nothing under the addresses tried,2026-12-22
 A-086,Railroad Museum of South Florida,United States,"Fort Myers, Florida",,Wikipedia: List of railway museums,not searched,0,0,,
-A-087,West Florida Railroad Museum,United States,"Milton, Florida",,Wikipedia: List of railway museums,not searched,0,0,,
+A-087,West Florida Railroad Museum,United States,"Milton, Florida",https://wfrm.org,Wikipedia: List of railway museums,searched,1,3,,2026-12-22
 A-088,Boca Express Train Museum,United States,"Boca Raton, Florida",,american-rails.com museums,not searched,0,0,,
-A-089,Central Florida Railroad Museum,United States,"Winter Garden, Florida",,american-rails.com museums,not searched,0,0,,
+A-089,Central Florida Railroad Museum,United States,"Winter Garden, Florida",https://www.cfrhs.org,american-rails.com museums,searched,1,0,club history only,2026-12-22
 A-090,Sugar Express,United States,"Clewiston, Florida",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-091,Georgia State Railroad Museum,United States,"Savannah, Georgia",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums,not searched,0,0,,
 A-092,Southeastern Railway Museum,United States,"Duluth, Georgia",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; genordell.com railroad museums; allabouttrains.substack.com museums,not searched,0,0,,
@@ -96,21 +96,21 @@ A-094,Atlanta History Center (locomotive Texas),United States,"Atlanta, Georgia"
 A-095,Tallulah Falls Railway Museum,United States,"Dillard, Georgia",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-096,SAM Shortline,United States,"Cordele, Georgia",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-097,Blue Ridge Scenic Railway,United States,"Blue Ridge, Georgia",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
-A-098,Hawaiian Railway Society,United States,"Ewa Beach, Hawaii",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; allabouttrains.substack.com museums,not searched,0,0,,
-A-099,Grove Farm Plantation Museum Railroad,United States,"Lihue, Hawaii",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-098,Hawaiian Railway Society,United States,"Ewa Beach, Hawaii",https://www.hawaiianrailway.com,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; allabouttrains.substack.com museums,searched,1,1,,2026-12-22
+A-099,Grove Farm Plantation Museum Railroad,United States,"Lihue, Hawaii",https://grovefarm.org,Wikipedia: List of heritage railroads in the United States,partly,0,0,site search only,2026-12-22
 A-100,Lahaina Kaanapali & Pacific Railroad,United States,"Lahaina, Hawaii",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-101,Avery Museum,United States,"Avery, Idaho",,Wikipedia: List of railway museums,not searched,0,0,,
 A-102,Northern Pacific Depot Railroad Museum,United States,"Wallace, Idaho",https://npdepot.org,Wikipedia: List of railway museums; american-rails.com museums; allabouttrains.substack.com museums,searched,1,1,,2026-12-22
 A-103,Nampa Train Depot Museum,United States,"Nampa, Idaho",,american-rails.com museums,not searched,0,0,,
 A-104,Boise Depot,United States,"Boise, Idaho",,american-rails.com museums,not searched,0,0,,
 A-105,Thunder Mountain Line,United States,"Horseshoe Bend, Idaho",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
-A-106,Fox River Trolley Museum,United States,"South Elgin, Illinois",,Wikipedia: List of railway museums; allabouttrains.substack.com museums,not searched,0,0,,
+A-106,Fox River Trolley Museum,United States,"South Elgin, Illinois",https://foxtrolley.org,Wikipedia: List of railway museums; allabouttrains.substack.com museums,partly,1,5,one newsletter article read; many more history issues online,2026-12-22
 A-107,Galesburg Railroad Museum,United States,"Galesburg, Illinois",,Wikipedia: List of railway museums,not searched,0,0,,
 A-108,National Railroad Hall of Fame,United States,"Galesburg, Illinois",,genordell.com railroad museums,not searched,0,0,,
 A-109,Illinois Railway Museum,United States,"Union, Illinois",https://www.irm.org,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,partly,0,0,site search only; car history pages not opened,2026-12-22
 A-110,Monticello Railway Museum,United States,"Monticello, Illinois",,Wikipedia: List of railway museums; allabouttrains.substack.com museums,not searched,0,0,,
 A-111,Elizabeth Railroad Museum,United States,"Elizabeth, Illinois",,genordell.com railroad museums,not searched,0,0,,
-A-112,Kankakee Railroad Museum,United States,"Kankakee, Illinois",,genordell.com railroad museums,not searched,0,0,,
+A-112,Kankakee Railroad Museum,United States,"Kankakee, Illinois",http://www.kankakeerrmuseum.com,genordell.com railroad museums,partly,0,0,"robots file could not be read, so not opened",2026-12-22
 A-113,Hesston Steam Museum,United States,"Hesston, Indiana",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; genordell.com railroad museums,not searched,0,0,,
 A-114,Hoosier Valley Railroad Museum,United States,"North Judson, Indiana",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-115,National New York Central Railroad Museum,United States,"Elkhart, Indiana",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums,not searched,0,0,,
@@ -149,7 +149,7 @@ A-147,Baltimore Streetcar Museum,United States,"Baltimore, Maryland",,Wikipedia:
 A-148,B&O Railroad Museum,United States,"Baltimore, Maryland",https://www.borail.org,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,partly,0,0,site search only,2026-12-22
 A-149,Ellicott City B&O Station & Museum,United States,"Ellicott City, Maryland",,Wikipedia: List of railway museums,not searched,0,0,,
 A-150,Irish Railroad Workers Museum,United States,"Baltimore, Maryland",,Wikipedia: List of railway museums,not searched,0,0,,
-A-151,National Capital Trolley Museum,United States,"Colesville, Maryland",,Wikipedia: List of railway museums; allabouttrains.substack.com museums,not searched,0,0,,
+A-151,National Capital Trolley Museum,United States,"Colesville, Maryland",https://www.dctrolley.org,Wikipedia: List of railway museums; allabouttrains.substack.com museums,searched,1,4,,2026-12-22
 A-152,Oakland B&O Railroad Museum,United States,"Oakland, Maryland",https://www.oaklandbandomuseum.org,Wikipedia: List of railway museums,searched,1,0,About page: building dates only,2026-12-22
 A-153,Queponco Railway Station,United States,"Newark, Maryland",,Wikipedia: List of railway museums,not searched,0,0,,
 A-154,La Plata Train Station Museum,United States,"La Plata, Maryland",,Wikipedia: List of railway museums,not searched,0,0,,
@@ -182,7 +182,7 @@ A-180,Saginaw Railway Museum,United States,"Saginaw, Michigan",,Wikipedia: List 
 A-181,Saline Area Historical Society,United States,"Saline, Michigan",,Wikipedia: List of railway museums,not searched,0,0,,
 A-182,Sanford Historical Museum,United States,"Sanford, Michigan",,Wikipedia: List of railway museums,not searched,0,0,,
 A-183,Shepherd Depot Museum,United States,"Shepherd, Michigan",,Wikipedia: List of railway museums,not searched,0,0,,
-A-184,Southern Michigan Railroad Society,United States,"Clinton, Michigan",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-184,Southern Michigan Railroad Society,United States,"Clinton, Michigan",https://southernmichiganrailroad.com,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,searched,1,4,,2026-12-22
 A-185,Sparta Depot Museum,United States,"Sparta, Michigan",,Wikipedia: List of railway museums,not searched,0,0,,
 A-186,St. Charles Area Museum,United States,"St. Charles, Michigan",,Wikipedia: List of railway museums,not searched,0,0,,
 A-187,Standish Depot Museum,United States,"Standish, Michigan",,Wikipedia: List of railway museums,not searched,0,0,,
@@ -266,7 +266,7 @@ A-264,Mad River & NKP Railroad Museum,United States,"Bellevue, Ohio",https://mad
 A-265,Ohio Railway Museum,United States,"Worthington, Ohio",,Wikipedia: List of railway museums; allabouttrains.substack.com museums,not searched,0,0,,
 A-266,Age of Steam Roundhouse,United States,"Sugarcreek, Ohio",,Wikipedia: List of heritage railroads in the United States; american-rails.com museums,not searched,0,0,,
 A-267,Dennison Railroad Depot Museum,United States,"Dennison, Ohio",https://dennisondepot.org,american-rails.com museums; allabouttrains.substack.com museums,searched,1,1,,2026-12-22
-A-268,Fostoria Rail Park & Museum,United States,"Fostoria, Ohio",,genordell.com railroad museums,not searched,0,0,,
+A-268,Fostoria Rail Park & Museum,United States,"Fostoria, Ohio",http://www.fostoriairontriangle.com,genordell.com railroad museums,partly,0,0,"robots file could not be read, so not opened",2026-12-22
 A-269,EnterTRAINment Junction,United States,"West Chester, Ohio",,genordell.com railroad museums,not searched,0,0,,
 A-270,Carillon Historical Park,United States,"Dayton, Ohio",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-271,Cincinnati Museum Center at Union Terminal,United States,"Cincinnati, Ohio",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
@@ -275,7 +275,7 @@ A-273,Lake Shore Railway Association,United States,"Wellington, Ohio",,Wikipedia
 A-274,Cuyahoga Valley Scenic Railroad,United States,"Peninsula, Ohio",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-275,Oklahoma Railway Museum,United States,"Oklahoma City, Oklahoma",,Wikipedia: List of railway museums; american-rails.com museums,not searched,0,0,,
 A-276,Railroad Museum of Oklahoma,United States,"Enid, Oklahoma",,Wikipedia: List of railway museums; american-rails.com museums,not searched,0,0,,
-A-277,Waynoka Air-Rail Museum,United States,"Waynoka, Oklahoma",,american-rails.com museums,not searched,0,0,,
+A-277,Waynoka Air-Rail Museum,United States,"Waynoka, Oklahoma",https://waynoka.org,american-rails.com museums,searched,1,0,years only,2026-12-22
 A-278,Yukon's Best Railroad Museum,United States,"Yukon, Oklahoma",,genordell.com railroad museums,not searched,0,0,,
 A-279,Mount Hood Railroad,United States,"Hood River, Oregon",,Wikipedia: List of railway museums,not searched,0,0,,
 A-280,Oregon Coast Scenic Railroad,United States,"Garibaldi, Oregon",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,

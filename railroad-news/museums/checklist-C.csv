@@ -10,7 +10,7 @@ C-008,PFT-TSP (Musée du rail / Chemin de fer du Bocq),Belgium,Saint-Ghislain,,W
 C-009,Stoomcentrum Maldegem,Belgium,Maldegem,,Wikipedia: List of railway museums,not searched,0,0,,
 C-010,Train World,Belgium,Brussels (Schaerbeek),https://www.trainworld.be,Wikipedia: List of railway museums,searched,3,5,,2026-12-22
 C-011,CFV3V,Belgium,Mariembourg,,Wikipedia: List of railway museums,not searched,0,0,,
-C-012,Hrvatski željeznički muzej,Croatia,Zagreb,,Wikipedia: List of railway museums,not searched,0,0,,
+C-012,Hrvatski željeznički muzej,Croatia,Zagreb,https://muzej.hzinfra.hr,Wikipedia: List of railway museums,partly,2,1,history section and posts left (see leads),2026-12-22
 C-013,Locomotive roundhouse Karlovac,Croatia,Karlovac,,Wikipedia: List of railway museums,not searched,0,0,,
 C-014,Locomotive roundhouse Rijeka,Croatia,Rijeka,,Wikipedia: List of railway museums,not searched,0,0,,
 C-015,Muzeum Českých drah,Czech Republic,Lužná u Rakovníka,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -60,7 +60,7 @@ C-058,Núcleo Museológico de Bragança,Portugal,Bragança,,Wikipedia: List of r
 C-059,Núcleo Museológico de Chaves,Portugal,Chaves,,Wikipedia: List of railway museums,not searched,0,0,,
 C-060,Núcleo Museológico de Lousado,Portugal,Lousado,,Wikipedia: List of railway museums,not searched,0,0,,
 C-061,Museum for Railway Technology (Seyatel),Russia,Novosibirsk,,Wikipedia: List of railway museums,not searched,0,0,,
-C-062,Museum of the Moscow Railway (Paveletskaya),Russia,Moscow,,Wikipedia: List of railway museums,not searched,0,0,,
+C-062,Museum of the Moscow Railway (Paveletskaya),Russia,Moscow,https://mzd.rzd.ru,Wikipedia: List of railway museums,partly,1,5,history page of the parent railway; the museum has no site of its own that the search showed,2026-12-22
 C-063,"Museum of rolling stock, Rizhsky terminal",Russia,Moscow,,Wikipedia: List of railway museums,not searched,0,0,,
 C-064,Russian Railway Museum (Музей железных дорог России),Russia,Saint Petersburg,,Wikipedia: List of railway museums,not searched,0,0,,
 C-065,Museum of the Gorky Railway / Steam locomotives,Russia,Nizhny Novgorod,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -68,7 +68,7 @@ C-066,Pereslavl Railway Museum (Talitsy),Russia,Pereslavl-Zalessky,,Wikipedia: L
 C-067,North Caucasus Railway Museum,Russia,Rostov-on-Don,,Wikipedia: List of railway museums,not searched,0,0,,
 C-068,Sverdlovsk Railway Museum,Russia,Yekaterinburg,,Wikipedia: List of railway museums,not searched,0,0,,
 C-069,Narrow Gauge Museum,Serbia,Požega,,Wikipedia: List of railway museums,not searched,0,0,,
-C-070,Železnički muzej,Serbia,Belgrade,,Wikipedia: List of railway museums,not searched,0,0,,
+C-070,Železnički muzej,Serbia,Belgrade,https://www.zeleznicesrbije.com/zeleznicki-muzej/,Wikipedia: List of railway museums,searched,1,8,museum sits on the railway company site,2026-12-22
 C-071,Železniški muzej Slovenskih železnic,Slovenia,Ljubljana,,Wikipedia: List of railway museums,not searched,0,0,,
 C-072,Muzej južne železnice,Slovenia,Šentjur,,Wikipedia: List of railway museums,not searched,0,0,,
 C-073,Museum park Breda,Slovenia,Ilirska Bistrica,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -137,10 +137,10 @@ C-135,Münchner Dampflokgesellschaft,Germany,Munich,,Wikipedia: List of railway 
 C-136,Eisenbahnmuseum Neustadt (DGEG),Germany,Neustadt an der Weinstraße,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-137,Gesellschaft zur Erhaltung von Schienenfahrzeugen,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-138,Eisenbahn & Technik Museum Rügen / Oldtimer Museum,Germany,Prora,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-139,Sächsisches Eisenbahnmuseum,Germany,Chemnitz-Hilbersdorf,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-139,Sächsisches Eisenbahnmuseum,Germany,Chemnitz-Hilbersdorf,https://www.sem-chemnitz.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
 C-140,Selfkantbahn,Germany,Gangelt-Schierwaldenrath,https://www.selfkantbahn.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
 C-141,Technik Museum Sinsheim,Germany,Sinsheim,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-142,Süddeutsches Eisenbahnmuseum,Germany,Heilbronn,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-142,Süddeutsches Eisenbahnmuseum,Germany,Heilbronn,https://www.eisenbahnmuseum-heilbronn.de,Wikipedia: List of railway museums / in Germany,searched,1,5,,2026-12-22
 C-143,Straßenbahnmuseum Stuttgart,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-144,Technik Museum Speyer,Germany,Speyer,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-145,Traditionsbahnbetriebswerk Staßfurt,Germany,Staßfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -148,7 +148,7 @@ C-146,Ulmer Eisenbahnfreunde,Germany,Ulm / Amstetten,,Wikipedia: List of railway
 C-147,Feldbahn- und Industriemuseum Wiesloch,Germany,Wiesloch,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-148,Härtsfeld-Museumsbahn,Germany,Neresheim,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-149,Britzer Museumseisenbahn,Germany,Berlin,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-150,Kleinbahnmuseum Pollo,Germany,Lindenberg (Groß Pankow),,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-150,Kleinbahnmuseum Pollo,Germany,Lindenberg (Groß Pankow),https://www.pollo.de,Wikipedia: List of railway museums / in Germany,searched,1,0,"only year-level dates (opened 1897, closed 1969/1971)",2026-12-22
 C-151,Niederlausitzer Museumseisenbahn,Germany,Finsterwalde-Crinitz,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-152,"Das Depot, Bremer Straßenbahnmuseum",Germany,Bremen,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-153,Frankfurter Feldbahnmuseum,Germany,Frankfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,

@@ -6,3 +6,27 @@
 - no report from the time found: 212-004 (rests on the museum page). The page cites The Mail of 21 March 1942 and gives no day for the stop, so month precision.
 - no report from the time found: 212-005 (rests on the museum page). The page quotes The Advertiser of 28 February 1942 for these words; the newspaper itself was not opened. The arrival day is not given.
 - no report from the time found: 212-006 (rests on the museum page). That Mrs Hastwell led the work was read on the page; the sentence naming her was not captured.
+- no report from the time found: 212-007 (rests on the museum page). 
+- no report from the time found: 212-008 (rests on the museum page). 
+- no report from the time found: 212-009 (rests on the museum page). 
+- no report from the time found: 212-010 (rests on the museum page). 
+- no report from the time found: 212-011 (rests on the museum page). 
+- no report from the time found: 212-012 (rests on the museum page). What the Saturday passengers travelled for is not stated; the headline ideas are invented.
+- no report from the time found: 212-013 (rests on the museum page). 
+- no report from the time found: 212-014 (rests on the museum page). 
+- no report from the time found: 212-015 (rests on the museum page). The page cites the Ipswich Observer for a passenger's remark; the newspaper was not opened.
+- no report from the time found: 212-016 (rests on the museum page). The page gives the date and the ceremony; whether the engine ran that day is not stated.
+- no report from the time found: 212-017 (rests on the museum page). Lubricators are described as pads in our own words; the page says axle box lubricators.
+- no report from the time found: 212-018 (rests on the museum page). The page dates the repair December 1919 to January 1920; January is used for the end of it.
+- no report from the time found: 212-019 (rests on the museum page). Concerts are dated 23 July to 5 August 1925 on the page; the first day is used.
+- no report from the time found: 212-020 (rests on the museum page). The page cites the Grey River Argus of 26 August 1878; not opened.
+- no report from the time found: 212-021 (rests on the museum page). 
+- no report from the time found: 212-022 (rests on the museum page). 
+- no report from the time found: 212-023 (rests on the museum page). The article says late August 1909.
+- no report from the time found: 212-024 (rests on the museum page). 
+- no report from the time found: 212-025 (rests on the museum page). 
+- no report from the time found: 212-026 (rests on the museum page). 
+- no report from the time found: 212-027 (rests on the museum page). 
+- no report from the time found: 212-028 (rests on the museum page). The page does not state the day of the hatpin incident outright; it tells it with the march of 2 February.
+- no report from the time found: 212-029 (rests on the museum page). 
+- no report from the time found: 212-030 (rests on the museum page). 
