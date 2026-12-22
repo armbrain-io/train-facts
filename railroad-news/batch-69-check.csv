@@ -1,0 +1,2 @@
+id,field,old value,new value,reason
+69-001,record,,partial,"offline check only, source not reopened: 4 of 10 fact rows have no quote; single source (churcher.crcml.org); main fields match the fact rows; 'yesterday afternoon' in the 5 Aug paper gives 4 Aug, correct; killed 5 and one survivor match the quotes; country, people and first_reported rows have no quote; text_status unclear (1952 papers, likely still in copyright)."

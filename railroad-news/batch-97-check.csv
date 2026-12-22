@@ -1,0 +1,6 @@
+id,field,old value,new value,reason
+97-001,record,,partial,"offline check only, source not reopened: 2 of 10 fact rows have no quote (first_reported, people_named)"
+97-002,record,,partial,"offline check only, source not reopened: 2 of 11 fact rows have no quote (country, railroad)"
+97-003,record,,partial,"offline check only, source not reopened: 1 of 9 fact rows have no quote (first_reported); no report from the time found; the only report is the official notice printed 2 days before the opening, so no report after the event"
+97-004,record,,partial,"offline check only, source not reopened: 1 of 5 fact rows have no quote (first_reported); one quote is reused for every fact row, so it does not show the names, place or date"
+97-005,record,,partial,"offline check only, source not reopened: 1 of 7 fact rows have no quote (country); the 3 dead and 12 to 14 hurt are a disputed claim, correctly left out of killed and injured"

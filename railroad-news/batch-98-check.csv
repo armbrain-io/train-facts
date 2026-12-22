@@ -1,0 +1,2 @@
+id,field,old value,new value,reason
+98-001,record,,partial,"offline check only, source not reopened: report printed the day before the change took effect (announcement), date order is right; main place and first_reported carry extra wording not in the facts values. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."

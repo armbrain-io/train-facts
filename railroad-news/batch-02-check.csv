@@ -12,3 +12,18 @@ id,field,old value,new value,reason
 02-002,record,,ok,"Page opened; name, place, road, injury, headline and ""yesterday"" (20 Mar) all match."
 02-003,record,,fixed,Page opened; facts match. Removed a full stop from the printed headline and added missing quotes.
 02-004,record,,fixed,Both pages opened; facts match (22 Feb 1865 was a Wednesday). Corrected a misquote in the writing notes and added missing quotes.
+02-005,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 7 fact rows have no quote (event_date, place, railroad, first_reported)."
+02-006,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 5 of 6 fact rows have no quote (event_date, place, railroad, money, first_reported)."
+02-007,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 2 of 4 fact rows have no quote (event_date, first_reported)."
+02-008,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 5 fact rows have no quote (event_date, place, railroad, first_reported)."
+02-009,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 4 fact rows have no quote (event_date, place, railroad, first_reported)."
+02-010,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 6 of 7 fact rows have no quote (event_date, place, railroad, people_named, injured, first_reported)."
+02-011,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 4 fact rows have no quote (event_date, place, railroad, first_reported)."
+02-012,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 6 fact rows have no quote (event_date, place, railroad, first_reported)."
+02-013,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 8 fact rows have no quote (railroad, injured, first_reported, how_it_ended)."
+02-014,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 5 fact rows have no quote (event_date, railroad, people_named, first_reported)."
+02-015,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 5 of 6 fact rows have no quote (event_date, place, railroad, first_reported, how_it_ended)."
+02-016,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 4 of 6 fact rows have no quote (event_date, place, railroad, first_reported)."
+02-017,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 2 of 3 fact rows have no quote (place, railroad); no report from the time found."
+02-018,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 1 of 7 fact rows have no quote (railroad); no report from the time found."
+02-019,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); no report from the time found."
