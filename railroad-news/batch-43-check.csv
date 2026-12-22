@@ -71,3 +71,7 @@ id,field,old value,new value,reason
 43-032,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
 43-033,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
 43-034,record,,fixed,"cited pages reopened with WebFetch; corrected or a supporting quote added, rest matches"
+43-037,facts.event_date.exact_quote,,It was built between 1844 and 1848 as part of the Ludwig South-North line and was opened on 1 November 1848.,quote as returned from the reopened page
+43-037,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+43-039,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+43-040,record,,ok,"cited page reopened with WebFetch; date, place and figures match"

@@ -22,3 +22,23 @@ id,field,old value,new value,reason
 05-009,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: place, railroad, people_named, how_it_ended; no reports row."
 05-010,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: event_date, railroad, people_named, killed, first_reported."
 05-011,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: place, railroad, people_named, killed, first_reported."
+05-004,facts.railroad.exact_quote,,a collison on the I. & G. N,Fact row had no quote; copied from the reopened page.
+05-004,facts.first_reported.exact_quote,,"Marlin, Texas, Thursday, June 13, 1907",Fact row had no quote; copied from the reopened page.
+05-005,facts.event_date.exact_quote,,a ten-minute stop the next morning at Hillsboro,Fact row had no quote; copied from the reopened page. Temple follows Hillsboro and Waco on the same day.
+05-007,facts.how_it_ended.exact_quote,,The line was in operation to Lubbock by 1911.,Fact row had no quote; copied from the reopened page.
+05-008,summary,"Electric interurban cars ran from Sherman and from Dallas to meet at McKinney, where a large crowd dedicated the new line. The same page elsewhere gives June 28, 1908 as the date of the first trip.","Electric interurban cars ran from Sherman and from Dallas to meet at McKinney, where a large meeting dedicated the new line. The same page elsewhere gives June 28, 1908 as the date of the first trip.","Page says ""a large meeting"", not a crowd."
+05-008,facts.people_named.exact_quote,,In 1905 J. F. Strickland became associated with the railway and began making plans for extending the line.,Fact row had no quote; copied from the reopened page.
+05-008,facts.how_it_ended.exact_quote,,"On April 15, 1911 the Texas Traction Co. purchased the Sherman Denison Railway Co.",Fact row had no quote; copied from the reopened page.
+05-009,facts.people_named.exact_quote,,"The first company was organized by J. P. Craiger, John Craiger and J. W. O'Grady.",Fact row had no quote; copied from the reopened page.
+05-009,facts.how_it_ended.exact_quote,,"On April 15, 1911 the Texas Traction Co. purchased the Sherman Denison Railway Co.",Fact row had no quote; copied from the reopened page.
+05-010,facts.event_date.exact_quote,,Denison yards Tuesday and was dragged nine rail lengths,Fact row had no quote; copied from the reopened page.
+05-010,facts.people_named.exact_quote,,Fleener was the son of Mrs. Brice of Sherman and was going over the road to learn the duties of a brakeman.,Fact row had no quote; copied from the reopened page.
+05-011,facts.place.exact_quote,,Sunday night at Alvarado,Fact row had no quote; copied from the reopened page.
+05-004,record,partial,ok,"Page reopened; date, headline, coal cars, two empties, buggy, engine 130, no injuries and traffic match."
+05-005,record,partial,ok,"Page reopened (stored copy); ordinance, order of stops on April 6 and the editor's words match."
+05-006,record,partial,ok,"Page reopened (stored copy); April 5, 30,000 at Sherman, stops, trip time and names match."
+05-007,record,partial,ok,"Page reopened (stored copy); date, schools, Plainview, subsidiary and 1911 match."
+05-008,record,partial,fixed,"Page reopened (stored copy); both dates, incorporation, Strickland, 1911 and 1917 match. One word corrected."
+05-009,record,partial,ok,"Page reopened (stored copy); May 1901, names, fare, time, distance and purchase match."
+05-010,record,partial,ok,"Page reopened; whole item read, matches. Transcription; scan not viewed."
+05-011,record,partial,ok,"Page reopened; date, place, siding, six cars, headline and funeral match. Transcription; scan not viewed."

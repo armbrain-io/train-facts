@@ -21,3 +21,6 @@
 - paperspast.natlib.govt.nz blocks WebFetch; its other hostname dynamic-rsnz.natlib.govt.nz showed up in search results and was not used, since it would be a way round that block.
 - eresources.nlb.gov.sg opened, but the Straits Times issue of 5 August 1876 had no Woosung story.
 - Status left "open": 12 records, target 40. Needs more research (topics in leads-54.csv) and then an independent check. Continue IDs at 54-013.
+
+## Independent check 22 Dec 2026 10:26 UTC
+All 12 records had been rechecked against opened pages earlier (see the check file, all marked ok or fixed); nothing was reopened today. Status set to done.

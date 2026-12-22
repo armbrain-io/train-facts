@@ -3,7 +3,7 @@ batch,status,last updated,records kept,records removed
 02,done,2026-12-22T10:22:50Z,25,0
 03,done,2026-12-22T10:22:50Z,25,1
 04,done,2026-12-22T10:22:50Z,24,0
-05,checking,2026-12-22T09:26:39Z,11,0
+05,done,2026-12-22T10:27:00Z,11,0
 06,checking,2026-12-22T09:26:39Z,32,0
 07,checking,2026-12-22T09:26:39Z,48,2
 08,checking,2026-12-22T09:26:39Z,35,0
@@ -74,7 +74,7 @@ batch,status,last updated,records kept,records removed
 157,open,2026-12-22T08:28Z,10,0
 158,open,2026-12-22T08:28Z,22,0
 159,open,2026-12-22T07:03Z,3,0
-16,checking,2026-12-22T10:22Z,20,0
+16,checking,2026-12-22T10:27Z,20,0
 160,open,2026-12-22T07:03Z,1,0
 161,open,2026-12-22T07:03Z,1,0
 162,open,2026-12-22T07:03Z,0,0
@@ -102,10 +102,10 @@ batch,status,last updated,records kept,records removed
 20,done,2026-12-22T09:59:00Z,40,0
 21,done,2026-12-22T10:03:09Z,40,0
 22,done,2026-12-22T10:08:03Z,40,0
-23,working,2026-12-22T06:29Z,31,0
+23,done,2026-12-22T10:27Z,31,0
 24,done,2026-12-22T09:22:02Z,37,9
 25,done,2026-12-22T10:22:24Z,36,7
-26,checking,2026-12-22T09:27:38Z,41,0
+26,checking,2026-12-22T10:27:56Z,41,0
 27,checking,2026-12-22T06:06:53Z,59,0
 28,checking,2026-12-22 06:31 UTC,40,0
 29,working,2026-12-22 06:31 UTC,11,0
@@ -116,13 +116,13 @@ batch,status,last updated,records kept,records removed
 34,done,2026-12-22T09:29:43Z,38,3
 35,done,2026-12-22T09:37:50Z,41,1
 36,done,2026-12-22T09:49:45Z,43,0
-37,checking,2026-12-22T06:11Z,39,0
+37,checking,2026-12-22T10:32Z,39,0
 38,checking,2026-12-22T09:18Z,39,0
 39,checking,2026-12-22T09:18Z,45,0
 40,checking,2026-12-22T09:18Z,40,0
 41,done,2026-12-22T09:45:05Z,40,0
 42,done,2026-12-22T10:25Z,40,0
-43,checking,2026-12-22T09:18Z,40,0
+43,done,2026-12-22T10:26Z,40,0
 44,done,2026-12-22T09:50:06Z,39,1
 45,done,2026-12-22T09:50:06Z,40,0
 46,checking,2026-12-22T09:18Z,38,0
@@ -133,7 +133,7 @@ batch,status,last updated,records kept,records removed
 51,checking,2026-12-22T07:46Z,40,0
 52,checking,2026-12-22T06:28:58Z,18,0
 53,open,2026-12-22T06:28:01Z,13,0
-54,open,2026-12-22T05:05Z,12,0
+54,done,2026-12-22T10:26Z,12,0
 55,open,2026-12-22T06:32:45Z,6,0
 56,checking,2026-12-22T06:05:03Z,42,1
 57,open,2026-12-22T06:32:45Z,10,0

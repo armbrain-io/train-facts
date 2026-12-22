@@ -193,7 +193,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 43-036,killed,31,,1851,https://en.wikipedia.org/wiki/G%C3%B6ltzsch_Viaduct,wikipedia,"In total, 1,736 construction workers built the bridge, with 31 on-site fatalities.",
 43-036,money,2.2 million thalers,,1851,https://en.wikipedia.org/wiki/G%C3%B6ltzsch_Viaduct,wikipedia,,
 43-036,bricks_per_day,50000,bricks,1851,https://en.wikipedia.org/wiki/G%C3%B6ltzsch_Viaduct,wikipedia,,
-43-037,event_date,1848-11-01,,1848,https://en.wikipedia.org/wiki/Schiefe_Ebene,wikipedia,,
+43-037,event_date,1848-11-01,,1848,https://en.wikipedia.org/wiki/Schiefe_Ebene,wikipedia,It was built between 1844 and 1848 as part of the Ludwig South-North line and was opened on 1 November 1848.,
 43-037,place,"Neuenmarkt to Marktschorgast, Upper Franconia",,1848,https://en.wikipedia.org/wiki/Schiefe_Ebene,wikipedia,,
 43-037,country,Germany,,1848,https://en.wikipedia.org/wiki/Schiefe_Ebene,wikipedia,,
 43-037,railroad,Ludwig South-North Railway,,1848,https://en.wikipedia.org/wiki/Schiefe_Ebene,wikipedia,It was built between 1844 and 1848 as part of the Ludwig South-North line.,

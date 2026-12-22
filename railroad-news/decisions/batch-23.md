@@ -65,3 +65,4 @@
 - Balance: many records are now Cleveland 1864; the batch needs other states and years.
 - Union founding filed as 'strike', the nearest allowed type.
 - Richland explosion: printed December 14, 'yesterday', so December 13.
+- Check, 2026-12-22 10:35 UTC: all 31 records rechecked against reopened pages; 23-014 to 23-031 rest on later abstracts, not on the newspaper pages.

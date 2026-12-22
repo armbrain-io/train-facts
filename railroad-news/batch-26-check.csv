@@ -1,2 +1,39 @@
 id,field,old value,new value,reason
 26-035,notes.headline_ideas,Nobody at the Throttle (new); Sixty-Six Miles With No One Aboard (new); Jon Hosfeld Runs for It and Climbs On (new),Nobody at the Throttle (new); Sixty-Five Miles With No One Aboard (new); Jon Hosfeld Runs for It and Climbs On (new),Headline idea disagreed with the 65 miles in the summary. Source not reopened: confirm the distance.
+26-003,notes.what_came_out_later,The tour ended in Washington on 22 January 1949.,The tour lasted 413 days from its start in Philadelphia on 17 September 1947.,The end date in Washington is not on the page; the page gives 413 days.
+26-005,main.summary,"Loudspeakers hung in the trees played music for people waiting to board the Freedom Train at Ferry Field. More than 8,000 passed through in twelve hours and there was nowhere left to park.","Loudspeakers fixed to trees played music for people waiting to board the Freedom Train at Ferry Field. More than 8,000 passed through in twelve hours and a parking place close by was hard to find.",List page: 'speakers mounted on trees'; 'finding a close-by- parking place'. 'Nowhere left' is stronger than the page.
+26-005,facts.people_named.source_link,https://aadl.org/N034_0843_003,https://aadl.org/taxonomy/term/18780?page=4,"Dr. Gale is named on the library list page (photo N034_0845_001), not on the cited photo page."
+26-005,facts.visitors_by_one_oclock,,"2,550","Adds the source of the earlier crowd figure: list page, photo N034_0843_004, paper of 19 August 1948."
+26-005,facts.visitors_by_one_oclock.source_link,https://aadl.org/N034_0843_003,https://aadl.org/taxonomy/term/18780?page=4,"Adds the source of the earlier crowd figure: list page, photo N034_0843_004, paper of 19 August 1948."
+26-009,main.event_date,1950-11,1950-11-28,Caption in the paper of 28 November 1950 says the car was hit 'this morning'.
+26-009,main.date_precision,month,day,Same.
+26-019,main.event_date,1956-11,1956-11-01,Caption in the paper of 2 November 1956: 'arrived here yesterday'.
+26-019,main.date_precision,month,day,Same.
+26-003,record,,fixed,"Source reopened; changes above, rest matches."
+26-005,record,,fixed,"Source reopened; changes above, rest matches."
+26-009,record,,fixed,"Source reopened; changes above, rest matches."
+26-019,record,,fixed,"Source reopened; changes above, rest matches."
+26-001,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-002,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-004,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-006,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-007,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-008,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-011,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-012,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-013,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-014,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-015,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-016,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-017,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-018,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-020,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-021,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-022,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-023,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-024,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-025,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-031,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-032,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-033,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."
+26-034,record,,ok,"Source reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them."

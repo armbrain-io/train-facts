@@ -45,3 +45,65 @@ id,field,old value,new value,reason
 37-037,record,,partial,"offline check only, source not reopened: wikipedia is the only source; 5 of 5 fact rows have no quote (country, event_date, killed, place, railroad); no report from the time found"
 37-038,record,,partial,"offline check only, source not reopened: wikipedia is the only source; 6 of 6 fact rows have no quote (country, event_date, how_it_ended, people_named, place, railroad); no report from the time found"
 37-039,record,,partial,"offline check only, source not reopened: 11 of 11 fact rows have no quote (country, event_date, how_it_ended, injured, killed, people_named, place, railroad); no report from the time found"
+37-002,facts.place.exact_quote,,traversed the whole length of the line and back,quote read on reopened page
+37-003,facts.place.exact_quote,,wrecking the bridge over the River Dodder,quote read on reopened page
+37-005,facts.killed.exact_quote,,the first passenger fatality,quote read on reopened page
+37-006,facts.event_date.exact_quote,,a woman gave birth in a third class carriage on the 20:00 train from Dublin to Kingstown,quote read on reopened page
+37-007,main.summary,The locomotive Vauxhall ran into a carriage and then struck a wall. The engine needed about a week of repairs.,"The locomotive Vauxhall ran into another engine, the Dublin, coming out of the yard, and then crashed tender-first into a wall. Repairs took about a week.","page: Vauxhall collided with Dublin (a locomotive), not a carriage"
+37-007,facts.event_date.exact_quote,,"collided with Dublin coming out of a locomotive yard, then crashed tender-first into a wall",quote read on reopened page
+37-007,notes.what_was_known_that_day,Vauxhall was damaged after hitting a carriage and a wall.,Vauxhall was damaged after hitting another engine and a wall.,match page
+37-007,notes.headline_ideas,"Vauxhall meets a wall (new) | Engine hits carriage, then masonry (new) | A week in the shop for Vauxhall (new)",Vauxhall meets a wall (new) | Vauxhall runs into the Dublin (new) | A week in the shop for Vauxhall (new),carriage was wrong
+37-009,facts.event_date.exact_quote,,a directors' special train ran in 13 minutes from Westland Row on that date,quote read on reopened page
+37-010,facts.event_date.exact_quote,,the inner firebox of locomotive Hibernia collapsed,quote read on reopened page
+37-012,main.money,"£15,000 estimated cost (1841)","£15,000 expected cost",page gives no year next to the figure in the extract; plainer
+37-012,facts.money.value,"£15,000 estimated cost (1841)","£15,000 expected cost",match main
+37-014,main.summary,A boy leaning out of a third-class carriage on the atmospheric line struck a bridge and was killed. The source does not name him.,"A boy leaned out of a third-class carriage on the atmospheric line to see a balloon, struck his head on a bridge and was killed. The carriage had waist-high sides and open windows, and the source does not name him.",fuller detail on the reopened page
+37-014,facts.event_date.exact_quote,,a boy leaned out to see a balloon,quote read on reopened page
+37-014,notes.what_was_known_that_day,A boy had been struck by a bridge while leaning out.,A boy had been struck by a bridge while leaning out to look at a balloon.,match page
+37-018,facts.people_named.exact_quote,,"On 20 May 1844 Major General C. W. Pasley, the Inspector General of Railways inspected",quote read on reopened page
+37-018,facts.event_date.exact_quote,,The opening of the line occurred on 24 May 1844.,quote read on reopened page
+37-021,facts.event_date.exact_quote,,Work began in January 1845 with services commencing on 4 August 1846.,quote read on reopened page
+37-022,facts.how_it_ended.exact_quote,,compromise gauge of 5 ft 3 in,quote read on reopened page
+37-025,facts.event_date.exact_quote,,In October 1849 the main line reached the outskirts of Cork,quote read on reopened page
+37-036,facts.event_date.exact_quote,,Services through the tunnel began in December 1855,quote read on reopened page
+37-036,facts.how_it_ended.exact_quote,,Finally the present Cork terminus in Glanmire Road opened in July 1856.,quote read on reopened page
+37-032,facts.place.exact_quote,,opened a hotel next to Killarney station,quote read on reopened page
+37-034,facts.event_date.exact_quote,,Freight train broke into three portions,quote read on reopened page
+37-037,facts.event_date.exact_quote,,Mail train hit cow and derailed,quote read on reopened page
+37-037,main.summary,The mail train struck a cow near Carrigans and came off the rails. One person died; the source shows no passenger among the dead.,"The mail train struck a cow near Carrigans and came off the rails. One person died; the list does not say who, or how many were hurt.",match the list row
+37-038,facts.how_it_ended.exact_quote,,seriously injured by a fall from his horse,quote read on reopened page
+37-024,notes.what_came_out_later,Livestock specials followed in November.,The Athlone extension was begun in March 1849.,year of the livestock specials is not stated on the page
+37-002,record,,ok,"Wikipedia page reopened: 9 October 1834, eight carriages, whole line and back, Westland Row to Kingstown (history page). No report from the time found"
+37-003,record,,ok,"Wikipedia page reopened: Dodder bridge wrecked, service planned for 22 October 1834 delayed. Month is inferred from that date. No report from the time found"
+37-004,record,,ok,"Three Wikipedia pages reopened: 17 December 1834, nine trains, almost 5,000, fares, eight trains each way, 17 November footnote. No report from the time found"
+37-005,record,,ok,"Wikipedia page reopened: 22 February 1835, Thomson, carriage step, first passenger fatality. No report from the time found"
+37-006,record,,ok,"Wikipedia page reopened: 24 February 1835, third class, first record in Ireland. No report from the time found"
+37-007,record,,fixed,"Wikipedia page reopened: 28 March 1835; it hit the locomotive Dublin, not a carriage. No report from the time found"
+37-008,record,,ok,"Wikipedia page reopened: tower demolished May 1835, extension announced complete 13 May 1837. No report from the time found"
+37-009,record,,ok,"Wikipedia page reopened: 13 May 1837, directors' special, 13 minutes. No report from the time found"
+37-010,record,,ok,"Wikipedia page reopened: 27 October 1842, firebox, crew in waiting room, scrapped. No report from the time found"
+37-012,record,,fixed,"Wikipedia page reopened: 29 March 1844, just over three minutes, braking for curves, £15,000 expected, 12 April 1854. No report from the time found"
+37-013,record,,ok,"Wikipedia page reopened: August 1844, Brunel with other Great Western men. No report from the time found"
+37-014,record,,fixed,Wikipedia page reopened: August 1853; balloon detail added. No report from the time found
+37-015,record,,ok,"Two Wikipedia pages reopened: 12 April 1854, reopened October 1855. No report from the time found"
+37-016,record,,ok,"Spectator page reopened: headline, signature, Westminster 15 August, four names, six or eight millions, 6 per cent, quote. Machine-read text, scan not viewed"
+37-017,record,,ok,"Wikipedia page reopened: August 1839, about 7.75 miles, £107,602 11s. 5d., Lurgan 1841, Portadown 1842, gauge. No report from the time found"
+37-018,record,,fixed,"Wikipedia page reopened: inspected 20 May, opened 24 May 1844, single track, temporary terminus, 29 November; quotes added. No report from the time found"
+37-019,record,,ok,"Wikipedia page reopened: 1845 act, £1,000,000, Mullingar and Longford, Royal Canal, January 1846. The month July was not in the text returned. No report from the time found"
+37-020,record,,ok,"Wikipedia page reopened: Sutton 30 July 1846, Howth 30 May 1847. No report from the time found"
+37-021,record,,ok,"Wikipedia page reopened: 4 August 1846, Carlow branch 23.5 miles, Purcell, MacNeill, Dargan, October 1849. No report from the time found"
+37-022,record,,ok,"Wikipedia page reopened: 1846 act, 5 ft 3 in, Ulster line relaid. No report from the time found"
+37-024,record,,fixed,"Westmeath Examiner and Wikipedia pages reopened: 2 October 1848, 1,768 men, March 1849, Dargan; note trimmed. No report from the time found"
+37-025,record,,ok,"Wikipedia page reopened: October 1849, Blackpool temporary terminus, tunnel December 1855. No report from the time found"
+37-026,record,,ok,"Westmeath Examiner page reopened: November 1849 wool fair special, Costello's saloon. No report from the time found"
+37-027,record,,ok,"Advertiser and Westmeath Examiner pages reopened: 1 August 1851, five months early, £500,000, no public entertainment, on time. Ahead of its rival is from the Wikipedia company page. No report from the time found"
+37-028,record,,ok,"Westmeath Examiner page reopened: gas lamps November 1851, telegraph office 1852. No report from the time found"
+37-029,record,,ok,"Wikipedia page reopened: 29 August 1853, baronetcy declined, £20,000, £88,000, £20,000 loss. No report from the time found"
+37-030,record,,ok,"Wikipedia page reopened: 10 July 1854, Bray, Dalkey, Harcourt Street; takeover 30 June or 1 July 1856. No report from the time found"
+37-032,record,,ok,"Wikipedia page reopened: hotel beside Killarney station, 1854, reportedly first railway-owned hotel in Ireland. No report from the time found"
+37-033,record,,ok,"Wikipedia page reopened: 5 April 1855, Boyne Viaduct, completed the line. No report from the time found"
+37-034,record,,ok,"Wikipedia list reopened: 20 October 1855, three portions, pig drover, 1 killed, 0 injured. No report from the time found"
+37-035,record,,ok,"Westmeath Examiner page reopened: 8 November 1855, work from 1853. No report from the time found"
+37-036,record,,ok,"Wikipedia page reopened: tunnel December 1855, Lee station, Glanmire Road July 1856. No report from the time found"
+37-037,record,,fixed,"Wikipedia list reopened: 9 October 1857, mail train, cow, 1 killed, injured unknown. No report from the time found"
+37-038,record,,ok,"Wikipedia page reopened: 7 February 1867, aged 67, 2 Fitzwilliam Square East, Glasnevin, fall in 1866. No report from the time found"
