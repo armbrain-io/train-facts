@@ -13,3 +13,40 @@ id,field,old value,new value,reason
 120-012,record,,partial,"offline check only, source not reopened: event_date equals the print date; money agrees with the quote (80-odd million yen); how_it_ended mentions April 1919 and 1925, which the quote does not contain."
 120-013,record,,partial,"offline check only, source not reopened: event_date 1932-02-28 is not in any quote (print date 29 Feb)."
 120-014,record,,partial,"offline check only, source not reopened: newspaper name and city are blank in the report row; rate quotes agree with the money field."
+120-011,first_reported,"1917-08-10, newspaper name not shown in the archive data file","1917-08-10, Manshu Nichinichi Shimbun","newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-011,facts:first_reported:value,"1917-08-10, newspaper name not shown in the archive data file","1917-08-10, Manshu Nichinichi Shimbun","newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-011,facts:first_reported:source_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100203704.json,https://da.lib.kobe-u.ac.jp/da/np/0100203704/,item page that opens
+120-011,reports:paper,newspaper name not shown in the archive data file,Manshu Nichinichi Shimbun,"newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-011,reports:city,,Dairen,"newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-011,reports:page_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100203704.json,https://da.lib.kobe-u.ac.jp/da/np/0100203704/,item page that opens; the data file address refuses automatic reading
+120-014,first_reported,"1935-10-31, newspaper name not shown in the archive data file","1935-10-31, Osaka Asahi Shimbun","newspaper named on the archive item page, opened"
+120-014,facts:first_reported:value,"1935-10-31, newspaper name not shown in the archive data file","1935-10-31, Osaka Asahi Shimbun","newspaper named on the archive item page, opened"
+120-014,facts:first_reported:source_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100101674.json,https://da.lib.kobe-u.ac.jp/da/np/0100101674/,item page that opens
+120-014,reports:paper,newspaper name not shown in the archive data file,Osaka Asahi Shimbun,"newspaper named on the archive item page, opened"
+120-014,reports:city,,Osaka,"newspaper named on the archive item page, opened"
+120-014,reports:page_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100101674.json,https://da.lib.kobe-u.ac.jp/da/np/0100101674/,item page that opens; the data file address refuses automatic reading
+120-015,first_reported,"1933-04-09, newspaper name not shown in the archive data file","1933-04-09, Kobe Shimbun","newspaper named on the archive item page, opened"
+120-015,facts:first_reported:value,"1933-04-09, newspaper name not shown in the archive data file","1933-04-09, Kobe Shimbun","newspaper named on the archive item page, opened"
+120-015,facts:first_reported:source_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100159133.json,https://da.lib.kobe-u.ac.jp/da/np/0100159133/,item page that opens
+120-015,reports:paper,newspaper name not shown in the archive data file,Kobe Shimbun,"newspaper named on the archive item page, opened"
+120-015,reports:city,,Kobe,"newspaper named on the archive item page, opened"
+120-015,reports:page_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100159133.json,https://da.lib.kobe-u.ac.jp/da/np/0100159133/,item page that opens; the data file address refuses automatic reading
+120-016,first_reported,"1921-04-16, newspaper name not shown in the archive data file","1921-04-16, Manshu Nichinichi Shimbun","newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-016,facts:first_reported:value,"1921-04-16, newspaper name not shown in the archive data file","1921-04-16, Manshu Nichinichi Shimbun","newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-016,facts:first_reported:source_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100168320.json,https://da.lib.kobe-u.ac.jp/da/np/0100168320/,item page that opens
+120-016,reports:paper,newspaper name not shown in the archive data file,Manshu Nichinichi Shimbun,"newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-016,reports:city,,Dairen,"newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-016,reports:page_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100168320.json,https://da.lib.kobe-u.ac.jp/da/np/0100168320/,item page that opens; the data file address refuses automatic reading
+120-017,first_reported,"1936-02-01, newspaper name not shown in the archive data file","1936-02-01, Manshu Nichinichi Shimbun","newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-017,facts:first_reported:value,"1936-02-01, newspaper name not shown in the archive data file","1936-02-01, Manshu Nichinichi Shimbun","newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-017,facts:first_reported:source_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100214962.json,https://da.lib.kobe-u.ac.jp/da/np/0100214962/,item page that opens
+120-017,reports:paper,newspaper name not shown in the archive data file,Manshu Nichinichi Shimbun,"newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-017,reports:city,,Dairen,"newspaper named on the archive item page, opened (catalogue covers 満州日日新聞 / 満州日報 together)"
+120-017,reports:page_link,https://da.lib.kobe-u.ac.jp/files/manifest/1/20000/0100214962.json,https://da.lib.kobe-u.ac.jp/da/np/0100214962/,item page that opens; the data file address refuses automatic reading
+120-017,facts:freight_cars_in_shops:value,"2,258 of 14,656","2,258 of 14,656 (printed as 17 per cent; works out to 15)",arithmetic check
+120-011,record,,partial,"item page reopened: paper, print date and headline agree; the article text is not on that page and the data file refuses automatic reading, so the story details and quotes were not compared"
+120-014,record,,partial,"item page reopened: paper, print date and headline agree; the article text is not on that page and the data file refuses automatic reading, so the story details and quotes were not compared"
+120-015,record,,partial,"item page reopened: paper, print date and headline agree; the article text is not on that page and the data file refuses automatic reading, so the story details and quotes were not compared"
+120-016,record,,partial,"item page reopened: paper, print date and headline agree; the article text is not on that page and the data file refuses automatic reading, so the story details and quotes were not compared"
+120-017,record,,partial,"item page reopened: paper, print date and headline agree; the article text is not on that page and the data file refuses automatic reading, so the story details and quotes were not compared"
+120-001,record,,partial,"item page reopened: Osaka Jiji Shimpo, 1920-06-06, headline, 2,000 men, death-defying squads, halve the dismissals even at lower pay all agree; article text (the South Seas remark, Nakanishi, Shahekou) not on that page"

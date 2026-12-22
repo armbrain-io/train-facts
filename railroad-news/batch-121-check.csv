@@ -1,3 +1,14 @@
 id,field,old value,new value,reason
 121-003,record,"A British correspondent took the 6 a.m. train from Havana to Pinar del Rio on a line that had been mined six times in the war. A pilot engine ran ahead to set off any bombs, and an iron battle car full of soldiers rode at the back.",removed,page returned a bot-protection block to WebFetch on 2026-12-22; unverified: https://paperspast.natlib.govt.nz/newspapers/BOPT18980711.2.20
 121-003,record,removed,restored,"second pass 2026-12-22T08:28Z: pages were read in the browser, which showed no check until after the reading (the fetch tool had been refused by the site). The page refuses the fetch tool now, so it was not reopened"
+121-007,writing-notes:what_came_out_later,Not looked up. The two wire stories on the page disagree on the number of wounded guards.,Not looked up. The two wire stories on the page disagree on the number of wounded guards; Spanish reports also claimed 17 rebels dead and gave three volunteers killed.,page reopened
+121-001,record,,checked,"page reopened: paper, date, headline, place, Burke of Indiana, sweetbread, 100 guards with about 45 killed or badly hurt all agree"
+121-002,record,,checked,"page reopened: engine train from Artemisa, culvert at Oceguera between Candelaria and Mangas, the named dead and crowds agree"
+121-003,record,,partial,"only source is on Papers Past, not opened in this check; record not compared"
+121-004,record,,partial,"only source is on Papers Past, not opened in this check; record not compared"
+121-005,record,,partial,"only source is on Papers Past, not opened in this check; record not compared"
+121-006,record,,checked,"page reopened: January 7, 400 rebels under Nunez, armed women on horseback, passengers put off, two men walked about 100 miles agree"
+121-007,record,,checked,"page reopened: Wednesday attack by Garcia, station burned, fight of over an hour, two civil guards wounded in one wire agree"
+121-008,record,,checked,"page reopened: armored cars as fortresses from Havana to Batabano, Gomez and Maceo agree"
+121-010,record,,checked,"page reopened: first trains April 1918, Tarafa, 1924 consolidation, port at five million pesos agree"
+121-009,record,,checked,"both pages reopened: 8 December 1902 first train and Van Horne (company booklet), 22 November 1902 official opening by Estrada Palma (EcuRed) agree"

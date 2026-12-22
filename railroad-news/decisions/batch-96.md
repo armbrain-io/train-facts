@@ -29,3 +29,6 @@ Batch notes
 - No record for Madagascar, and none for the Yunnan, Langbiang, Thies-Niger or PLM Algerian lines: their pages were not fetched before the quota ran out. Error on fetch: Hanoi_Lang-son_Na-cham.pdf and Ch._fer_transindochinois.pdf.
 - Leads: same site, Chfer_Thies-Niger, PLM-reseau_algerien, Tramway_Bone-La_Calle, Ch._fer_Langbiang, Ch._fer_IC-Yunnan-docu, Chemins_fer_Est-Algerien; also the 14 April 1879 opening at Tunis in Bone-Guelma+prolong.pdf (Journal des debats, 23 April 1879), left out because Tunisia is not in this batch.
 - Nine records concern one line, Phu-Lang-Thuong to Lang-Son; several are pirate raids filed as "scandal" because no closer event type exists.
+
+## Source recheck, 2026-12-22
+23 of 23 records rechecked against reopened sources; details in batch-96-check.csv.

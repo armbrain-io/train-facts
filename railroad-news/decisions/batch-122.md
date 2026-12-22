@@ -17,3 +17,6 @@
 - loc.gov (Chronicling America): fetch limit. Not read.
 - The browser window was shared with other helpers, so only pages whose address matched the request were used.
 - Pictures: none looked for.
+
+## Check, 2026-12-22 14:38Z
+Only gestion.pe could be opened. 122-001 to 122-004 rest on Papers Past alone and were not opened. 122-005 repeats 86-010: keep one.

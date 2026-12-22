@@ -38,3 +38,6 @@
 - searched, none found: 120-016 (pictures; the archive scans need permission to reuse, so no picture row)
 - 120-017: a feature article; event_date = print date. The printed 17 per cent does not match its own numbers (2,258 of 14,656 is about 15 per cent). Money is printed as 円, read here as Chinese yuan. Hostile outside view. Paper name not in the data file.
 - searched, none found: 120-017 (pictures; the archive scans need permission to reuse, so no picture row)
+
+## Check, 2026-12-22 14:34Z
+Item pages at da.lib.kobe-u.ac.jp/da/np/ open with title, paper and date only. The data files (files/manifest) refuse automatic reading (robots), so no article text could be compared; all 17 records stay unverified in detail. Item pages opened for 001, 011, 014, 015, 016, 017; the missing newspaper names were filled in from them.

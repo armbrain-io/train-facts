@@ -22,3 +22,163 @@ id,field,old value,new value,reason
 96-021,record,,partial,"offline check only, source not reopened: quote does not contain the amount for money; one quote is reused for every fact row, so it does not show the names, place or date; no report from the time found"
 96-022,record,,partial,"offline check only, source not reopened: quote does not contain the amount for money; one quote is reused for every fact row, so it does not show the names, place or date; no report from the time found"
 96-023,record,,partial,"offline check only, source not reopened: quote does not contain the amount for money; one quote is reused for every fact row, so it does not show the names, place or date"
+96-001,facts.event_date.exact_quote,"le train mixte no 6 Constantine-Alger a déraillé au kilomètre 305,600","Constantine, 11 octobre.",quote for this field read on the reopened page
+96-001,facts.place.exact_quote,"le train mixte no 6 Constantine-Alger a déraillé au kilomètre 305,600",entre Mechta-Châteaudun et Télergma,quote for this field read on the reopened page
+96-001,facts.people_named.exact_quote,"Par suite d'un affaissement de la voie, provoqué par les pluies d'une extrême violence","sergent-chef Houllier, du 3e zouaves à Sétif",quote for this field read on the reopened page
+96-001,facts.country.exact_quote,"Par suite d'un affaissement de la voie, provoqué par les pluies d'une extrême violence",,quote reused from another field; it does not show this value
+96-001,facts.first_reported.exact_quote,"Par suite d'un affaissement de la voie, provoqué par les pluies d'une extrême violence",,quote reused from another field; it does not show this value
+96-001,record,,checked,"typed transcript reopened, scan not viewed; dateline 11 October, place, three dead by name, five hurt (two rather seriously) match"
+96-002,facts.killed.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,ce qui porte à six le nombre des décès,quote for this field read on the reopened page
+96-002,facts.how_it_ended.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,il a été mis sous mandat de dépôt et écroué,quote for this field read on the reopened page
+96-002,facts.people_named.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,"M. Albertini, juge d'instruction d'Orléansville",quote for this field read on the reopened page
+96-002,facts.event_date.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,,quote reused from another field; it does not show this value
+96-002,facts.place.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,,quote reused from another field; it does not show this value
+96-002,facts.country.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,,quote reused from another field; it does not show this value
+96-002,facts.railroad.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,,quote reused from another field; it does not show this value
+96-002,facts.first_reported.exact_quote,l'auteur présumé de l'acte de sabotage qui a causé le désastreux déraillement de l'express Alger-Oran,,quote reused from another field; it does not show this value
+96-002,record,,checked,"typed transcript reopened, scan not viewed; six dead, Mlle Barcelot the sixth, borrowed wrench, unbolted switch, Cavert jailed, driver's forearm match; day of the wreck not in the text"
+96-003,facts.event_date.exact_quote,une panne d'un train de marchandises au kilomètre 274 dans la région de Saint-Aimé,"Oran, 2 octobre",quote for this field read on the reopened page
+96-003,facts.people_named.exact_quote,une panne d'un train de marchandises au kilomètre 274 dans la région de Saint-Aimé,"M. Thirot, ingénieur des établissements Michelin",quote for this field read on the reopened page
+96-003,people_named,F. Herlin (reporter); Thirot (Michelin engineer); Ducluzeau (chief engineer); Lecas (driver),F. Herlin (reporter); Thirot (Michelin engineer); Ducluzeau (deputy director); Lecas (driver),this article calls Ducluzeau sous-directeur
+96-003,facts.country.exact_quote,une panne d'un train de marchandises au kilomètre 274 dans la région de Saint-Aimé,,quote reused from another field; it does not show this value
+96-003,facts.railroad.exact_quote,une panne d'un train de marchandises au kilomètre 274 dans la région de Saint-Aimé,,quote reused from another field; it does not show this value
+96-003,facts.first_reported.exact_quote,une panne d'un train de marchandises au kilomètre 274 dans la région de Saint-Aimé,,quote reused from another field; it does not show this value
+96-003,record,,checked,"typed transcript reopened, scan not viewed; dateline, names, goods train at Saint-Aimé and the headline word concluants match"
+96-004,facts.event_date.exact_quote,"Le Sahel aux portes du Souf, tel est, en quelques mots, le nouveau miracle accompli",Le gouverneur Le Beau a inauguré hier la Flèche du Sud,quote for this field read on the reopened page
+96-004,facts.place.exact_quote,"Le Sahel aux portes du Souf, tel est, en quelques mots, le nouveau miracle accompli",le voyage Alger-Touggourt en moins de quinze heures,quote for this field read on the reopened page
+96-004,facts.people_named.exact_quote,"Le Sahel aux portes du Souf, tel est, en quelques mots, le nouveau miracle accompli","M. de Dietrich, maître de forges",quote for this field read on the reopened page
+96-004,facts.country.exact_quote,"Le Sahel aux portes du Souf, tel est, en quelques mots, le nouveau miracle accompli",,quote reused from another field; it does not show this value
+96-004,facts.railroad.exact_quote,"Le Sahel aux portes du Souf, tel est, en quelques mots, le nouveau miracle accompli",,quote reused from another field; it does not show this value
+96-004,facts.first_reported.exact_quote,"Le Sahel aux portes du Souf, tel est, en quelques mots, le nouveau miracle accompli",,quote reused from another field; it does not show this value
+96-004,summary,"Governor-General Le Beau opened the Flèche du Sud, a diesel rail car service to the Saharan town of Touggourt. The 114-seat train had a bar and brought Touggourt within fifteen hours of Algiers.","Governor-General Le Beau opened the Flèche du Sud, a diesel rail car service to the Saharan town of Touggourt. The train had a bar, a trailer for 114 passengers, and brought Touggourt within fifteen hours of Algiers.",the 114 places are those of the trailer (remorque)
+96-004,record,,checked,"typed transcript reopened, scan not viewed; hier, under fifteen hours, 114, bar, 51 metres, 70 tonnes, 300 horsepower each match"
+96-005,facts.event_date.exact_quote,accomplissant le trajet de 425 kilomètres en 6 h. 26,"Oran, 25 juin.",quote for this field read on the reopened page
+96-005,facts.people_named.exact_quote,"un train léger, conduit par une Diesel de 940 chevaux, parti d'Alger à 4 h. 51","M. Ellia, ingénieur principal",quote for this field read on the reopened page
+96-005,facts.country.exact_quote,accomplissant le trajet de 425 kilomètres en 6 h. 26,,quote reused from another field; it does not show this value
+96-005,facts.first_reported.exact_quote,accomplissant le trajet de 425 kilomètres en 6 h. 26,,quote reused from another field; it does not show this value
+96-005,record,,checked,"typed transcript reopened, scan not viewed; date, 425 km, 4:51 to 11:17, 940 horsepower and the run on to Oujda match"
+96-006,summary,"A rail car burning gas made from charcoal arrived in Algiers from Tunis on a trial run in 17 hours 14 minutes. The trip was meant to test a 16-hour link at a time when the car had to run on substitute fuels, and it also used 90 litres of peanut oil.","A rail car burning gas made from charcoal arrived in Algiers from Tunis on a trial run at 17:14; the paper's headline gives 17 hours 14 minutes as the length of the trip, so one of the two may be a slip. The run was meant to test a 16-hour link, and the car also used 90 litres of peanut oil.","text gives 17:14 as the hour of arrival, headline as the length of the trip"
+96-006,facts.event_date.exact_quote,"le premier auto-rail système Lang, équipé en gazogène, destiné à relier en 16 heures Tunis-Alger","Hier, à 17 h. 14, est arrivé en gare d'Alger le premier auto-rail système Lang, équipé en gazogène",quote for this field read on the reopened page
+96-006,facts.people_named.exact_quote,"le premier auto-rail système Lang, équipé en gazogène, destiné à relier en 16 heures Tunis-Alger","M. Barbant, directeur de la Cie fermière des Chemins de fer tunisiens",quote for this field read on the reopened page
+96-006,facts.country.exact_quote,"le premier auto-rail système Lang, équipé en gazogène, destiné à relier en 16 heures Tunis-Alger",,quote reused from another field; it does not show this value
+96-006,facts.railroad.exact_quote,"le premier auto-rail système Lang, équipé en gazogène, destiné à relier en 16 heures Tunis-Alger",,quote reused from another field; it does not show this value
+96-006,facts.first_reported.exact_quote,"le premier auto-rail système Lang, équipé en gazogène, destiné à relier en 16 heures Tunis-Alger",,quote reused from another field; it does not show this value
+96-006,record,,checked,"typed transcript reopened, scan not viewed; names, peanut oil, arrival match; summary reworded on 17:14"
+96-007,facts.people_named.exact_quote,Il s'agit de la reconstruction d'une ligne qui avait été détruite,Le gouverneur général Y.-C. Châtel et M. le préfet Pagès sont partis hier soir,quote for this field read on the reopened page
+96-007,facts.place.exact_quote,Il s'agit de la reconstruction d'une ligne qui avait été détruite,l'évacuation des céréales du Sersou,quote for this field read on the reopened page
+96-007,facts.event_date.exact_quote,Il s'agit de la reconstruction d'une ligne qui avait été détruite,,quote reused from another field; it does not show this value
+96-007,facts.country.exact_quote,Il s'agit de la reconstruction d'une ligne qui avait été détruite,,quote reused from another field; it does not show this value
+96-007,facts.railroad.exact_quote,Il s'agit de la reconstruction d'une ligne qui avait été détruite,,quote reused from another field; it does not show this value
+96-007,facts.first_reported.exact_quote,Il s'agit de la reconstruction d'une ligne qui avait été détruite,,quote reused from another field; it does not show this value
+96-007,record,,checked,"typed transcript reopened, scan not viewed; names, Sersou grain, rebuilt line match; printed on the day and announces the ceremony"
+96-008,facts.place.exact_quote,les envoyés spéciaux entraient en gare d'Alger à 8 h. 15,un train ne pouvait guère être mis en route de Ghardimaou avant 20 heures,quote for this field read on the reopened page
+96-008,facts.people_named.exact_quote,les envoyés spéciaux entraient en gare d'Alger à 8 h. 15,"M. Ardoin et ses collaborateurs immédiats : MM. Blaisse, Ducluzeau et Godrefoy.",quote for this field read on the reopened page
+96-008,people_named,Ardoin; Blaisse; Ducluzeau; Godefroy; Nullet (inspector),Ardoin; Blaisse; Ducluzeau; Godrefoy (so spelled); Nullet (inspector),spelling on the page
+96-008,facts.country.exact_quote,les envoyés spéciaux entraient en gare d'Alger à 8 h. 15,,quote reused from another field; it does not show this value
+96-008,facts.railroad.exact_quote,les envoyés spéciaux entraient en gare d'Alger à 8 h. 15,,quote reused from another field; it does not show this value
+96-008,facts.first_reported.exact_quote,les envoyés spéciaux entraient en gare d'Alger à 8 h. 15,,quote reused from another field; it does not show this value
+96-008,facts.event_date.exact_quote,les envoyés spéciaux entraient en gare d'Alger à 8 h. 15,,quote reused from another field; it does not show this value
+96-008,record,,checked,"typed transcript reopened, scan not viewed; Ghardimaou after 8 p.m., Algiers 8:15, Daladier, names match; day not stated"
+96-009,facts.place.exact_quote,cette mécanique minutieuse est vendue au poids,La Garratt est au repos au dépôt de la Chapelle,quote for this field read on the reopened page
+96-009,facts.people_named.exact_quote,cette mécanique minutieuse est vendue au poids,"nos compatriotes MM. Vergnoux, Grinenez et Bily",quote for this field read on the reopened page
+96-009,facts.money.exact_quote,cette mécanique minutieuse est vendue au poids,"vendue au poids, soit à l'ancien cours, un peu plus de huit francs le kilo",quote for this field read on the reopened page
+96-009,facts.event_date.exact_quote,cette mécanique minutieuse est vendue au poids,,quote reused from another field; it does not show this value
+96-009,facts.country.exact_quote,cette mécanique minutieuse est vendue au poids,,quote reused from another field; it does not show this value
+96-009,facts.railroad.exact_quote,cette mécanique minutieuse est vendue au poids,,quote reused from another field; it does not show this value
+96-009,facts.first_reported.exact_quote,cette mécanique minutieuse est vendue au poids,,quote reused from another field; it does not show this value
+96-009,record,,checked,"typed transcript reopened, scan not viewed; names, depot, price by weight match"
+96-010,facts.money.exact_quote,PRIX D'ÉMISSION : 335 Fr.,"58,687 Obligations",quote for this field read on the reopened page
+96-010,facts.place.exact_quote,La souscription sera ouverte le 28 juillet 1885,,quote reused from another field; it does not show this value
+96-010,facts.country.exact_quote,La souscription sera ouverte le 28 juillet 1885,,quote reused from another field; it does not show this value
+96-010,facts.railroad.exact_quote,La souscription sera ouverte le 28 juillet 1885,,quote reused from another field; it does not show this value
+96-010,facts.first_reported.exact_quote,La souscription sera ouverte le 28 juillet 1885,,quote reused from another field; it does not show this value
+96-010,record,,checked,"paper of Thursday 23 July 1885 reopened as machine text: 58,687 bonds, 500 francs, 335 francs, 4.50 per cent, 28 July and both banks match; state guarantee heading is garbled in the machine text"
+96-011,facts.people_named.exact_quote,"Bien piteuse cérémonie que cette inauguration, rien, pas une branche, pas un drapeau","M. de Vésine-Larue, ingénieur en chef du chemin de fer.",quote for this field read on the reopened page
+96-011,facts.event_date.exact_quote,"Bien piteuse cérémonie que cette inauguration, rien, pas une branche, pas un drapeau",Dimanche dernier,quote for this field read on the reopened page
+96-011,facts.place.exact_quote,"Bien piteuse cérémonie que cette inauguration, rien, pas une branche, pas un drapeau",,quote reused from another field; it does not show this value
+96-011,facts.country.exact_quote,"Bien piteuse cérémonie que cette inauguration, rien, pas une branche, pas un drapeau",,quote reused from another field; it does not show this value
+96-011,facts.railroad.exact_quote,"Bien piteuse cérémonie que cette inauguration, rien, pas une branche, pas un drapeau",,quote reused from another field; it does not show this value
+96-011,facts.first_reported.exact_quote,"Bien piteuse cérémonie que cette inauguration, rien, pas une branche, pas un drapeau",,quote reused from another field; it does not show this value
+96-011,record,,checked,"typed transcript reopened, scan not viewed; Sunday before 13 May 1891 = 10 May; bare ceremony, broken windows, names match"
+96-012,facts.event_date.exact_quote,"M. Vézin, sous-entrepreneur des travaux du chemin de fer de Lang-Son, a été enlevé",M. Vézin a été enlevé le 1er juillet 1892.,quote for this field read on the reopened page
+96-012,facts.place.exact_quote,"M. Vézin, sous-entrepreneur des travaux du chemin de fer de Lang-Son, a été enlevé","près du kilomètre 45, entre Singanh et Bac-lê.",quote for this field read on the reopened page
+96-012,facts.people_named.exact_quote,"M. Vézin, sous-entrepreneur des travaux du chemin de fer de Lang-Son, a été enlevé",avec la connivence d'un des lieutenants de Luu-ky.,quote for this field read on the reopened page
+96-012,facts.country.exact_quote,"M. Vézin, sous-entrepreneur des travaux du chemin de fer de Lang-Son, a été enlevé",,quote reused from another field; it does not show this value
+96-012,facts.first_reported.exact_quote,"M. Vézin, sous-entrepreneur des travaux du chemin de fer de Lang-Son, a été enlevé",,quote reused from another field; it does not show this value
+96-012,summary,Railway sub-contractor Vézin was carried off near kilometre 45 by the band of Luu-Ky. He was freed after about a month against a ransom that the papers could not agree on.,Railway sub-contractor Vézin was carried off near kilometre 45; one Paris paper blamed a lieutenant of the band leader Luu-Ky. He was freed after a month against a ransom that the papers could not agree on.,the page links a lieutenant of Luu-Ky to the capture
+96-012,record,,checked,"typed transcript reopened, scan not viewed; date, place, 25,000 and 100,000 francs, 25,210 dollars, a month's captivity, Marseille in September match"
+96-013,facts.event_date.exact_quote,il est gardé à vue dans un camp,"Le 28 juillet, à neuf heures du matin.",quote for this field read on the reopened page
+96-013,facts.people_named.exact_quote,il est gardé à vue dans un camp,employé de la maison Daniel et Cie.,quote for this field read on the reopened page
+96-013,facts.place.exact_quote,il est gardé à vue dans un camp,,quote reused from another field; it does not show this value
+96-013,facts.country.exact_quote,il est gardé à vue dans un camp,,quote reused from another field; it does not show this value
+96-013,facts.railroad.exact_quote,il est gardé à vue dans un camp,,quote reused from another field; it does not show this value
+96-013,facts.first_reported.exact_quote,il est gardé à vue dans un camp,,quote reused from another field; it does not show this value
+96-013,record,,checked,"typed transcript reopened, scan not viewed; 28 July, Daniel & Cie, levelling work, guarded in a camp, Le Temps of 12 September 1893 match"
+96-015,facts.killed.exact_quote,Un déraillement s'est produit le 3 au matin.,Pas d'accident de personne.,quote for this field read on the reopened page
+96-015,facts.injured.exact_quote,Un déraillement s'est produit le 3 au matin.,Pas d'accident de personne.,quote for this field read on the reopened page
+96-015,facts.place.exact_quote,Un déraillement s'est produit le 3 au matin.,,quote reused from another field; it does not show this value
+96-015,facts.country.exact_quote,Un déraillement s'est produit le 3 au matin.,,quote reused from another field; it does not show this value
+96-015,facts.railroad.exact_quote,Un déraillement s'est produit le 3 au matin.,,quote reused from another field; it does not show this value
+96-015,facts.first_reported.exact_quote,Un déraillement s'est produit le 3 au matin.,,quote reused from another field; it does not show this value
+96-015,facts.how_it_ended.exact_quote,l'aiguille s'étant défaite,avec 1 h. 25 de retard.,quote for this field read on the reopened page
+96-015,record,,checked,"typed transcript reopened, scan not viewed; 3 September, switch, lime wagon, munitions van, no injuries, 1 h 25 late match"
+96-016,facts.killed.exact_quote,"Le 3 courant, un train spécial emmenait 3 ou 400 de ces coolies à Kep","Sur ces 40 hommes, 2 s'étaient tués, 5 ou 6 s'étaient blessés.",quote for this field read on the reopened page
+96-016,facts.injured.exact_quote,"Le 3 courant, un train spécial emmenait 3 ou 400 de ces coolies à Kep","Sur ces 40 hommes, 2 s'étaient tués, 5 ou 6 s'étaient blessés.",quote for this field read on the reopened page
+96-016,facts.country.exact_quote,"Le 3 courant, un train spécial emmenait 3 ou 400 de ces coolies à Kep",,quote reused from another field; it does not show this value
+96-016,facts.railroad.exact_quote,"Le 3 courant, un train spécial emmenait 3 ou 400 de ces coolies à Kep",,quote reused from another field; it does not show this value
+96-016,facts.first_reported.exact_quote,"Le 3 courant, un train spécial emmenait 3 ou 400 de ces coolies à Kep",,quote reused from another field; it does not show this value
+96-016,record,,checked,"typed transcript reopened, scan not viewed; 3 September, 300 or 400 men, 40 missing, 2 dead, 5 or 6 hurt, forced levy, second party of 247 on 5 September match"
+96-017,facts.people_named.exact_quote,"Dans la nuit du 14, un groupe de 30 Chinois, dont quinze armés fusils à tir rapide",l'entrepreneur d'Hanoï bien connu.,quote for this field read on the reopened page
+96-017,facts.country.exact_quote,"Dans la nuit du 14, un groupe de 30 Chinois, dont quinze armés fusils à tir rapide",,quote reused from another field; it does not show this value
+96-017,facts.railroad.exact_quote,"Dans la nuit du 14, un groupe de 30 Chinois, dont quinze armés fusils à tir rapide",,quote reused from another field; it does not show this value
+96-017,facts.first_reported.exact_quote,"Dans la nuit du 14, un groupe de 30 Chinois, dont quinze armés fusils à tir rapide",,quote reused from another field; it does not show this value
+96-017,record,,checked,"typed transcript reopened, scan not viewed; night of the 14th, paper of 22 April 1893, thirty men, Laithuan, Daniel's post match"
+96-018,facts.event_date.exact_quote,"Fait sommation à monsieur Th. Chesnay, gérant du journal « L'Avenir du Tonkin »","L'an mil-huit-cent-quatre-vingt-treize, le premier mai.",quote for this field read on the reopened page
+96-018,facts.money.exact_quote,"Fait sommation à monsieur Th. Chesnay, gérant du journal « L'Avenir du Tonkin »","Coût : une piastre treize cents, sauf enregistrement.",quote for this field read on the reopened page
+96-018,facts.place.exact_quote,"Fait sommation à monsieur Th. Chesnay, gérant du journal « L'Avenir du Tonkin »",,quote reused from another field; it does not show this value
+96-018,facts.country.exact_quote,"Fait sommation à monsieur Th. Chesnay, gérant du journal « L'Avenir du Tonkin »",,quote reused from another field; it does not show this value
+96-018,facts.railroad.exact_quote,"Fait sommation à monsieur Th. Chesnay, gérant du journal « L'Avenir du Tonkin »",,quote reused from another field; it does not show this value
+96-018,facts.first_reported.exact_quote,"Fait sommation à monsieur Th. Chesnay, gérant du journal « L'Avenir du Tonkin »",,quote reused from another field; it does not show this value
+96-018,record,,checked,"typed transcript reopened, scan not viewed; 1 May 1893, Boyé, Assaud, Lion, cost match"
+96-020,facts.place.exact_quote,interrompant ainsi la circulation des trains du 9 octobre au 10 décembre,,quote reused from another field; it does not show this value
+96-020,facts.country.exact_quote,interrompant ainsi la circulation des trains du 9 octobre au 10 décembre,,quote reused from another field; it does not show this value
+96-020,facts.railroad.exact_quote,interrompant ainsi la circulation des trains du 9 octobre au 10 décembre,,quote reused from another field; it does not show this value
+96-020,facts.first_reported.exact_quote,interrompant ainsi la circulation des trains du 9 octobre au 10 décembre,,quote reused from another field; it does not show this value
+96-020,facts.place.exact_quote,,sur une longueur d'environ 16 km.,quote for this field read on the reopened page
+96-020,record,,checked,"typed transcript reopened, scan not viewed; annual report for 1890: 9 October to 10 December, km 248, about 16 km match"
+96-021,facts.money.exact_quote,"En juillet et en août, le service des trains était à peu près supprimé",Fr. 2.131.268 97.,quote for this field read on the reopened page
+96-021,facts.how_it_ended.exact_quote,"En juillet et en août, le service des trains était à peu près supprimé",ne redevenir normal que le 15 décembre.,quote for this field read on the reopened page
+96-021,facts.place.exact_quote,"En juillet et en août, le service des trains était à peu près supprimé",,quote reused from another field; it does not show this value
+96-021,facts.country.exact_quote,"En juillet et en août, le service des trains était à peu près supprimé",,quote reused from another field; it does not show this value
+96-021,facts.railroad.exact_quote,"En juillet et en août, le service des trains était à peu près supprimé",,quote reused from another field; it does not show this value
+96-021,facts.first_reported.exact_quote,"En juillet et en août, le service des trains était à peu près supprimé",,quote reused from another field; it does not show this value
+96-021,record,,checked,"typed transcript reopened, scan not viewed; July and August, 15 December, receipts match (a 1902 article on the same page prints 2,131,268.27)"
+96-022,facts.money.exact_quote,l'inauguration eut lieu le 6 juillet 1885,Le prix de revient kilométrique a été de 70.000 francs,quote for this field read on the reopened page
+96-022,facts.people_named.exact_quote,l'inauguration eut lieu le 6 juillet 1885,Les travaux ont été dirigés par M. Blondelet.,quote for this field read on the reopened page
+96-022,facts.place.exact_quote,l'inauguration eut lieu le 6 juillet 1885,,quote reused from another field; it does not show this value
+96-022,facts.country.exact_quote,l'inauguration eut lieu le 6 juillet 1885,,quote reused from another field; it does not show this value
+96-022,facts.railroad.exact_quote,l'inauguration eut lieu le 6 juillet 1885,,quote reused from another field; it does not show this value
+96-022,facts.first_reported.exact_quote,l'inauguration eut lieu le 6 juillet 1885,,quote reused from another field; it does not show this value
+96-022,record,,checked,"typed transcript reopened, scan not viewed; 6 July 1885, cost, Blondelet, yellow fever match"
+96-023,facts.money.exact_quote,le projet de loi à été voté par 325 voix contre 96,un crédit de 8 millions et demi.,quote for this field read on the reopened page
+96-023,facts.event_date.exact_quote,le projet de loi à été voté par 325 voix contre 96,,quote reused from another field; it does not show this value
+96-023,facts.place.exact_quote,le projet de loi à été voté par 325 voix contre 96,,quote reused from another field; it does not show this value
+96-023,facts.country.exact_quote,le projet de loi à été voté par 325 voix contre 96,,quote reused from another field; it does not show this value
+96-023,facts.railroad.exact_quote,le projet de loi à été voté par 325 voix contre 96,,quote reused from another field; it does not show this value
+96-023,facts.people_named.exact_quote,le projet de loi à été voté par 325 voix contre 96,,quote reused from another field; it does not show this value
+96-023,facts.first_reported.exact_quote,le projet de loi à été voté par 325 voix contre 96,,quote reused from another field; it does not show this value
+96-023,summary,The French Chamber passed the Senegal railway bill by 325 votes to 96 after a lively debate. It granted a credit of 8.5 million francs for the first section.,The French Chamber passed the Senegal railway bill by 325 votes to 96 after a lively debate. It granted a credit of 8.5 million francs for the section between Médine and Bafoulabé.,the page names the section
+96-023,record,,checked,"typed transcript reopened, scan not viewed; vote, credit, speakers match; the page says yesterday under 21 February 1881"
+96-014,facts.event_date.exact_quote,"M. Piganiol, qui vient de mourir, était le jeune frère de M. [Auguste] Piganiol",les regrettables incidents qui ont eu lieu le 5 courant près de Bâclé,quote for this field read on the reopened page
+96-014,facts.killed.exact_quote,"M. Piganiol, qui vient de mourir, était le jeune frère de M. [Auguste] Piganiol",est mort samedi dans l'après-midi des suites de la grave blessure qu'il avait reçue.,quote for this field read on the reopened page
+96-014,killed,1 (Piganiol); Le Temps adds one militiaman lost,1 (Piganiol); Le Temps adds one of the militia escort,"Le Temps, 22 October 1893: the escort 'ont perdu un des leurs'"
+96-014,facts.place.exact_quote,"M. Piganiol, qui vient de mourir, était le jeune frère de M. [Auguste] Piganiol",,quote reused from another field; it does not show this value
+96-014,facts.country.exact_quote,"M. Piganiol, qui vient de mourir, était le jeune frère de M. [Auguste] Piganiol",,quote reused from another field; it does not show this value
+96-014,facts.railroad.exact_quote,"M. Piganiol, qui vient de mourir, était le jeune frère de M. [Auguste] Piganiol",,quote reused from another field; it does not show this value
+96-014,facts.first_reported.exact_quote,"M. Piganiol, qui vient de mourir, était le jeune frère de M. [Auguste] Piganiol",,quote reused from another field; it does not show this value
+96-014,record,,checked,"typed transcript reopened, scan not viewed; 5 September, Piganiol's death from his wound, Bouyer captive, escort's loss, works reopened 19 September, Auguste Piganiol leaving on the Friday before 30 December match"
+96-019,facts.country.exact_quote,arrivait à Lang-son à 5 h. du soir.,,quote reused from another field; it does not show this value
+96-019,facts.railroad.exact_quote,arrivait à Lang-son à 5 h. du soir.,,quote reused from another field; it does not show this value
+96-019,facts.first_reported.exact_quote,arrivait à Lang-son à 5 h. du soir.,,quote reused from another field; it does not show this value
+96-019,facts.people_named.exact_quote,arrivait à Lang-son à 5 h. du soir.,,quote reused from another field; it does not show this value
+96-019,record,,checked,"typed transcript reopened, scan not viewed; 5 p.m. arrival, boat aground near Hung-Yen, gap of a few kilometres between Lang-Nac and Keoai, papers of 10 and 13 January 1894 match; the day (10 January) was not seen in so many words"
