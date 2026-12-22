@@ -9,3 +9,10 @@
 - Prices in the costs file are wholesale averages, not what a worker paid in a shop. They are not tied to one town.
 - No record yet for farm day pay, bread or a night's lodging. The 1943 farm wage PDF at ageconsearch.umn.edu loaded blank in the browser and was skipped.
 - No accounts or shipments rows in this batch yet: no page with them was opened and read.
+
+## After the independent check
+
+- 105 records checked against their scans, none removed, no number wrong. Most changes made quotes show the value they support. Every change is in `batch-001-check.csv`.
+- RATE-001-035: the source prints "Clarendon, Kans.", likely a slip since the other towns are in Pennsylvania and New York. It is recorded as printed.
+- `tools/build.py` must not be rerun for batch 001 from the old data file, because that would overwrite the checker's fixes.
+- Method for later batches: each field's quote contains that field's value (row or column heading), titles and footnotes are copied word for word, and nothing printed is silently corrected.
