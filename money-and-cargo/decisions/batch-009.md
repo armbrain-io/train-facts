@@ -17,7 +17,7 @@
 ## Totals
 
 - Commodity parts add up to the printed group totals exactly or within 1 for: manufactures 1920 and 1923, mines 1920 and 1923, agriculture 1920 and 1922, animals 1920 and 1928.
-- Mines 1922: my reading of the parts gives 532,996. The printed total looks like 539,998 or 532,998 on the scan, so it is not used.
+- Mines 1922: the parts give 532,996. The printed total is hard to read, but table No. 446 (351,846 coal and coke plus 181,152 other) gives 532,998, within 2 of the parts. It is not used in a row.
 - Income minus running costs matches the printed net from operations for every 1921 and 1922 company used, and for the country in 1920, 1921 and 1922 and Pullman in 1926. "Net after rents" cannot be checked this way.
 - 1928 companies: running costs divided by income match the printed operating ratios.
 - Rails and ties 1927: the three districts add up to the printed totals.
@@ -30,3 +30,5 @@
 - The American Railway Express 1920 loss was seen but not zoomed, so it is not used.
 - Brooklyn Eastern District Terminal: the 1922 mileage is not readable, so it is empty.
 - Missing: published freight rates by route and cargo (all seven rates are averages), fares by class and sleeping-car prices, 1929 figures, farm day pay, water, repairs and insurance, from-and-to shipments, and which shops struck in 1922. No source read here names the cause of any change.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.

@@ -55,7 +55,7 @@ def converted(kind, r, dunit="miles"):
         elif per == "other: long ton (2,240 pounds)":
             out.append(("amount_converted", f"{usd/1.0160469088:.3f}", "US dollars per tonne"))
         elif per == "mile":
-            out.append(("amount_converted", f"{float(a)/1.609344:.3f}", f"{cur} per kilometer"))
+            out.append(("amount_converted", f"{float(a)/1.609344:.4g}", f"{cur} per kilometer"))
     return out
 
 CHECKED = ("year","amount","distance","railroad","cargo","from_place","to_place","job","class","item","quantity","revenue",
