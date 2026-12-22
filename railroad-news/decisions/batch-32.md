@@ -68,3 +68,8 @@
 ## Second-session check, 2026-12-22
 - 32-001 to 32-004: main rows had been overwritten with removed records (Howden, Faringdon Road, Bromsgrove, Sonning list entry). Restored to the Bodmin excursion, Great Western opening, Maryport opening and Preston and Wyre opening that their facts, reports and notes describe. Earlier check rows for these four numbers refer to the old records.
 - Spectator archive pages (most of this batch) not reopened: subscribers-only notice met in an earlier check.
+
+## Third-session check, 2026-12-22
+- Reopened and matched: 32-012, 32-015, 32-018, 32-020, 32-028, 32-039, 32-041, 32-042. Later sources of 32-013 and 32-016 also match.
+- 32-042: the page gives 13 September 1847 for the first atmospheric passenger train and 8 September for four extra trains; both are in the record.
+- Left: every record resting on the Spectator archive (32-002 to 32-011, 32-013, 32-016, 32-017, 32-019, 32-021 to 32-027, 32-029 to 32-038, 32-040, 32-043). Not opened because of the subscribers-only notice, so the batch stays "checking".

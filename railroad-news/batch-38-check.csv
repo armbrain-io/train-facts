@@ -1,0 +1,80 @@
+id,field,old value,new value,reason
+38-009,facts.how_it_ended.exact_quote,,had arrived in Kilkee four-and-a-half hours after the scheduled time,quote read on reopened page
+38-010,facts.how_it_ended.exact_quote,,subsequently upheld in a reserved judgment,quote read on reopened page
+38-011,facts.event_date.exact_quote,,sued the Railway successfully when she was struck by a donkey,quote read on reopened page
+38-014,notes.what_came_out_later,,The Portrush to Bushmills section had already opened on 29 January; the September ceremony marked electric running. The Causeway extension opened in 1887.,fuller dates on the reopened page
+38-014,facts.event_date.exact_quote,,"ceremonial opening, using electric traction, took place on 28 September 1883",quote read on reopened page
+38-017,main.place,"Ballinamore, County Leitrim","Cavan and Leitrim line, Ireland",page does not say where the engine was painted; Ballinamore was an inference
+38-017,facts.place.value,"Ballinamore, County Leitrim","Cavan and Leitrim line, Ireland",match main
+38-018,main.place,Ballinamore to Killeshandra,"Cavan and Leitrim line to Killeshandra, County Cavan",starting point is not stated on the page
+38-018,facts.place.value,Ballinamore to Killeshandra,"Cavan and Leitrim line to Killeshandra, County Cavan",match main
+38-019,main.summary,"Two rival companies settled who should carry Waterford's cattle by racing 300-ton trains to Dublin by different routes. The Great Southern's Nick Kavanagh won with an 1880 engine after skipping a water stop, while a guard is said to have lain on the floor and prayed.","Two rival companies settled who should carry Waterford's cattle by racing 300-ton trains to Dublin by different routes. The Great Southern's Nick Kavanagh won with an 1880 engine after skipping a water stop, while his guard lay on the van floor and prayed. The tale comes from railwaymen's memories printed in 1979.",source of the story added; the page says around 1910
+38-020,facts.event_date.exact_quote,,started refusing to transport British weapons and forces,quote read on reopened page
+38-023,main.event_date,1920-11,1920-12,"page: the conference met just over a week after martial law was declared in the south west; that was on 10 December 1920. November is only the date of the 15,000 figure"
+38-023,facts.event_date.value,1920-11,1920-12,match main
+38-023,main.summary,"With more than 15,000 railwaymen out of work, a conference at the Mansion House voted without a dissenting voice to go back to work. Supporters had raised almost £120,000 for the men.","With more than 15,000 railwaymen out of work by November, a conference at the Mansion House voted without a dissenting voice for an unconditional return to work. The unions had raised almost £120,000 for the men.",match page after date correction
+38-023,facts.money.exact_quote,,"almost £120,000",quote read on reopened page
+38-024,main.summary,"Two goods men at Kingsbridge refused to handle timber from a Dublin yard in dispute with its workers, and within days the stoppage had spread to Cork, Limerick and Waterford. Perishable goods piled up at the North Wall docks.","Two goods men at Kingsbridge refused to handle timber from a Dublin firm in dispute with its workers, and within days the stoppage had spread to Cork, Limerick and Waterford. Perishable goods piled up at the North Wall docks.",page says 'firm'
+38-025,facts.event_date.exact_quote,,demanding an increase of six pence per day,quote read on reopened page
+38-028,main.money,"about £9,000 a mile; £264,000 government grant","£9,000 a mile; £264,000 government grant","page gives £9,000 per mile"
+38-028,facts.money.value,"about £9,000 a mile; £264,000 government grant","£9,000 a mile; £264,000 government grant",match main
+38-028,facts.event_date.exact_quote,,with very little ceremony,quote read on reopened page
+38-033,main.event_date,1878-09,1878-09-08,"Wikipedia's accident list gives 8 September 1878, which was a Sunday as The Echo says; The Echo prints 'Sunday, September 7', a Saturday"
+38-033,facts.event_date.value,1878-09,1878-09-08,match main
+38-033,main.date_precision,month,day,same
+38-033,facts.event_date.source_link,https://www.echolive.ie/nostalgia/arid-41314744.html,https://en.wikipedia.org/wiki/List_of_Irish_railway_accidents,source of the corrected day
+38-033,facts.event_date.source_type,newspaper,wikipedia,match source
+38-034,main.railroad,,Great Southern and Western Railway,"named in Wikipedia's accident list and company page, both opened"
+38-034,main.injured,,10,Wikipedia's accident list
+38-035,main.place,"Inchicore Works, Dublin","Ireland (coach later shown at Inchicore Works, Dublin)",page does not say where it was built
+38-035,facts.place.value,"Inchicore Works, Dublin","Ireland (coach later shown at Inchicore Works, Dublin)",match main
+38-035,main.summary,"The Inchicore works built a royal carriage for Edward VII's 1904 visit, with a smoking room for the king and a boudoir for the queen. It later carried the presidents of independent Ireland.","A royal carriage was designed for Edward VII's 1904 visit, with a smoking room for the king and a boudoir for the queen. It later carried the leaders of independent Ireland.",page does not say that Inchicore built it
+38-035,notes.what_was_known_that_day,A carriage fit for a king stands at Inchicore.,A carriage fit for a king is ready for the visit.,Inchicore claim removed
+38-035,notes.headline_ideas,"A SMOKING ROOM ON WHEELS (new) | BOUDOIR FOR THE QUEEN, CIGARS FOR THE KING (new) | INCHICORE BUILDS A PALACE (new)","A SMOKING ROOM ON WHEELS (new) | BOUDOIR FOR THE QUEEN, CIGARS FOR THE KING (new) | A PALACE ON THE RAILS (new)",Inchicore claim removed
+38-038,main.summary,"A daily tourist train began running from Dublin to Clifden, bringing well-off visitors to Connemara for the shooting and fishing. For many local people the same railway was mainly the way to the emigrant ship.","A daily summer tourist train with a dining car began running from Dublin to Clifden, bringing well-off visitors to Connemara for the shooting and fishing. For many local people the same railway was mainly the way to the emigrant ship.","page: summer train, dining car"
+38-039,main.place,"Near Camp, County Kerry","Lispole Viaduct, County Kerry","page puts the 1907 accident at the eastern end of the Lispole Viaduct, not near Camp"
+38-039,facts.place.value,"Near Camp, County Kerry","Lispole Viaduct, County Kerry",match main
+38-039,main.summary,"Another train came to grief on the Dingle line, though this time nobody was hurt. The same year a grant of £23,000 was found to take the line round the spot where three men had died in 1893.","A special goods train from Tralee to Dingle left the rails at the end of the Lispole Viaduct and its engine turned over, but nobody was hurt. The same year a grant of £23,000 was found to take the line round the other spot, Curraduff, where three men had died in 1893.",match page
+38-039,notes.what_was_known_that_day,The Dingle train has been off the road again and everyone walked away.,"The Dingle goods train has been off the road and its engine is on its side, but nobody is hurt.",match page
+38-034,facts.added,,"{""id"": ""38-034"", ""field"": ""railroad"", ""value"": ""Great Southern and Western Railway"", ""year"": ""1916"", ""source_link"": ""https://en.wikipedia.org/wiki/List_of_Irish_railway_accidents"", ""source_type"": ""wikipedia""}",company was missing
+38-034,facts.added,,"{""id"": ""38-034"", ""field"": ""injured"", ""value"": ""10"", ""unit"": ""people"", ""year"": ""1916"", ""source_link"": ""https://en.wikipedia.org/wiki/List_of_Irish_railway_accidents"", ""source_type"": ""wikipedia""}",injured was missing
+38-033,facts.added,,"{""id"": ""38-033"", ""field"": ""date as printed in The Echo"", ""value"": ""Sunday, September 7, 1878"", ""year"": ""1878"", ""source_link"": ""https://www.echolive.ie/nostalgia/arid-41314744.html"", ""source_type"": ""news outlet"", ""exact_quote"": ""Sunday, September 7, 1878""}",second date kept
+38-001,record,,ok,"Wikipedia page reopened: 29 February 1888, 5 March, £33,000, cow and calves, 14 October 1924. No report from the time found"
+38-002,record,,ok,"Wikipedia page reopened: 29 September 1889, Galey Bridge, sabotage suspected, no one hurt. No report from the time found"
+38-003,record,,ok,"Wikipedia page reopened: 14 October 1914, James Lynch, milesman, Moybella. No report from the time found"
+38-004,record,,ok,"Wikipedia page reopened: 26 January 1885, Parnell, work since November 1884. No report from the time found"
+38-005,record,,ok,Wikipedia page reopened: 2 July 1887; £51 then £60 a year; injunction case. No report from the time found
+38-006,record,,ok,Wikipedia page reopened: 11 May 1892; 1894 meeting and Board of Trade rule. No report from the time found
+38-007,record,,ok,"Wikipedia page reopened: 1903 joint venture, no profit, closed 1940, part reopened 1941 to 1947. No report from the time found"
+38-008,record,,ok,"Wikipedia page reopened: 12 June 1889, 80 dead, 260 hurt, about 940 aboard, names, trial, Act, coordinates. No report from the time found"
+38-009,record,,ok,"Wikipedia page reopened: 10 August 1896, four and a half hours late, much-reduced audience. No report from the time found"
+38-010,record,,ok,"Wikipedia and Irish Times pages reopened: £10 and expenses, January 1897, appeal failed at the spring assizes, Palles. No report from the time found"
+38-011,record,,ok,"Wikipedia page reopened: Mary Ann Butler, donkey, Ennis platform. No report from the time found"
+38-012,record,,ok,"Ask About Ireland page reopened: 1894, hooker, Clew Bay; a caption gives 32 drowned; line still under construction; prophecy. Company not named. No report from the time found"
+38-013,record,,ok,"Page reopened: 14 February 1900, 29 wagons, names, slippery rails, amputation, withdrawn 1929; Irish Times quoted second hand. No report from the time found"
+38-014,record,,fixed,Wikipedia page reopened: 28 September and 5 November 1883; January opening added. No report from the time found
+38-015,record,,ok,"Wikipedia page reopened: 1895 cyclist, voltage lowered, overhead wire 26 July 1899. No report from the time found"
+38-016,record,,ok,"Irish Times page reopened: 1887, 3 ft, £60,000, eight engines, Queen Victoria. No report from the time found"
+38-017,record,,fixed,"Irish Times page reopened: 1917, colours, nickname; place corrected. No report from the time found"
+38-018,record,,fixed,"Irish Times page reopened: 1920, Rogers, 12 miles, Killeshandra, 1922 letter; place corrected. No report from the time found"
+38-019,record,,fixed,"Irish Times page reopened: around 1910, crews, routes 193 and 190 km, praying guard, Ballyhale stop skipped. Later recollection only. No report from the time found"
+38-020,record,,ok,"RTÉ page reopened: 20 May 1920, dockers first, Johnson's phrase. No report from the time found"
+38-021,record,,ok,RTÉ page reopened: two mail deliveries in five days up to 1 July 1920. No report from the time found
+38-022,record,,ok,"RTÉ page reopened: 900 to 1,000 dismissed by August, about thirty after Kingsbridge in mid-July. No report from the time found"
+38-023,record,,fixed,"RTÉ page reopened: unanimous vote, almost £120,000; month corrected to December. The martial law date is general knowledge, not on the page. No report from the time found"
+38-024,record,,fixed,"Spectator and Irish Story pages reopened: 15 September 1911, two men, timber, spread, North Wall, about 10 percent not taken back. Same event as 153-010. Scan not viewed"
+38-025,record,,ok,"History Ireland page reopened: March 1891, hundred men, sixpence, twelve shillings, 118 men in May 1892. No report from the time found"
+38-026,record,,ok,"History Ireland page reopened: 8 July 1892, Braddock, Faulkner, 1,500 by November 1893. No report from the time found"
+38-027,record,,ok,"History Ireland page reopened: 1 January 1895, twelve passengers, church holiday. No report from the time found"
+38-028,record,,fixed,"History Ireland page reopened: 1 July 1895, £9,000 a mile against £3,000 to £5,000, £264,000. No report from the time found"
+38-029,record,,ok,"Ask About Ireland and Wikipedia pages reopened: 22 May 1893, three names, £5,000, £23,000. No report from the time found"
+38-030,record,,ok,"Ask About Ireland page reopened: 2 May 1904, 12.50, crimson, HMS Aeolus, Power knighted, 16.05 to Lismore. Company not named. No report from the time found"
+38-031,record,,ok,"Echo and RTÉ pages reopened: 9 or 8 August 1922, three northern arches, 14 months, jaunting cars. Reopening: Echo 16 October 1923 (caption 6 October), RTÉ September 1923. No report from the time found"
+38-032,record,,ok,"RTÉ page reopened: 47, 71, 255, Russell, 3,095 men in June 1923. No report from the time found"
+38-033,record,,fixed,"Echo page and Wikipedia list reopened: names, 5 dead, about 70 hurt, drink claim denied; day corrected. No report from the time found"
+38-034,record,,fixed,"Connaught Telegraph page and Wikipedia list reopened: 19 December 1916, six dead, fog, signal passed; company and injured added. No report from the time found"
+38-035,record,,fixed,"Irish Times page reopened: 1904 visit, smoking room, boudoir, Mallow 1923, de Valera, 1991 fire; builder claim removed. No report from the time found"
+38-036,record,,ok,"Wikipedia page reopened: 31 March 1891, income below costs from the start. No report from the time found"
+38-037,record,,ok,"Wikipedia page reopened: 2 km, opened 1 May 1891. No report from the time found"
+38-038,record,,fixed,"History Ireland and Advertiser pages reopened: 1903, summer train; the Advertiser wrongly dates the closure 1934. No report from the time found"
+38-039,record,,fixed,"Ask About Ireland and Wikipedia pages reopened: 1 March 1907, place corrected to Lispole Viaduct. No report from the time found"

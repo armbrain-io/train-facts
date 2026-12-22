@@ -50,3 +50,70 @@ id,field,old value,new value,reason
 06-031,record,,partial,"offline check only, source not reopened: fact rows with no quote: place, country, railroad, how_it_ended; wikipedia is the only source; no report from the time found"
 06-032,record,,partial,"offline check only, source not reopened: fact rows with no quote: place, country, railroad, how_it_ended; no report from the time found"
 06-017,people_named,Dallas Union Trust Company,,"Dallas Union Trust Company is a company, not a person; kept as fact row ""company_named"" and in the summary."
+06-006,facts.event_date.exact_quote,,"On June 18, 1918, a troop train",Fact row had no quote; copied from the reopened page.
+06-006,facts.railroad.exact_quote,,"St. Louis Southwestern Railway of Texas, also known as the Cotton Belt line",Fact row had no quote; copied from the reopened page.
+06-006,facts.injured.exact_quote,,about 30 military personnel and four employees of the railroad were injured,Fact row had no quote; copied from the reopened page.
+06-006,facts.killed.exact_quote,,"Corporals Laurn Harrell and August Handschumacher, Jr., were killed",Fact row had no quote; copied from the reopened page.
+06-008,facts.railroad.exact_quote,,Texas and Pacific westbound passenger train No. 3,Fact row had no quote; copied from the reopened page.
+06-008,facts.how_it_ended.exact_quote,,The freight cars were reduced to kindling,Fact row had no quote; copied from the reopened page.
+06-010,facts.killed.exact_quote,,twenty-two are killed and 11 injured,Fact row had no quote; copied from the reopened page.
+06-010,facts.injured.exact_quote,,twenty-two are killed and 11 injured,Fact row had no quote; copied from the reopened page.
+06-011,facts.injured.exact_quote,,1 killed; 66 injured,Fact row had no quote; copied from the reopened page.
+06-012,people_named,Mayor Harley D. Woods; Frank E. Clarity; James Valentine; Albert Reed,Mayor Harley D. Woods; Frank E. Clarity; James Valentine; Albert Reed (sent regrets by telegram),The page shows Reed did not attend.
+06-012,facts.construction began.exact_quote,,"from the time it was started, December 20, 1526",Fact row had no quote; copied from the reopened page. Machine-read; 1526 stands for 1926.
+06-012,facts.length of the line.exact_quote,,the new 204 mile trackage,Fact row had no quote; copied from the reopened page.
+06-014,facts.event_date.exact_quote,,"Handwritten notations identify the intersection as ""Commerce at Lamar"" and the date as ""3-2-35.""",Fact row had no quote; copied from the reopened page.
+06-016,facts.how_it_ended.exact_quote,,Public service started the next day,Fact row had no quote; copied from the reopened page.
+06-018,facts.event_date.exact_quote,,"held a hearing on the matter in Slaton on July 6, 1923.",Fact row had no quote; copied from the reopened page.
+06-018,facts.how_it_ended.exact_quote,,construct a separate waiting room at Slaton for blacks,Fact row had no quote; copied from the reopened page.
+06-019,facts.event_date.exact_quote,,"approved the order on November 4, 1939.",Fact row had no quote; copied from the reopened page.
+06-019,facts.how_it_ended.exact_quote,,the injunction prevented the order's enforcement,Fact row had no quote; copied from the reopened page.
+06-020,facts.people_named.exact_quote,,seated them in the baggage compartment,Fact row had no quote; copied from the reopened page.
+06-022,facts.how_it_ended.exact_quote,,the power car caught fire and was ultimately scrapped.,Fact row had no quote; copied from the reopened page.
+06-023,facts.event_date.exact_quote,,"re-equipped on September 19, 1937, as a streamlined train in the Daylight paint scheme",Fact row had no quote; copied from the reopened page.
+06-023,facts.how_it_ended.exact_quote,,The initial streamliner schedule over the 264 miles (425 km) was 4 hours 45 minutes.,Fact row had no quote; copied from the reopened page.
+06-024,facts.how_it_ended.exact_quote,,By 1941 flag stops at Ennis and College Station had been added to the Sunbeam's schedule,Fact row had no quote; copied from the reopened page.
+06-025,facts.railroad.exact_quote,,The San Antonio and Aransas Pass (subsidiary of the Southern Pacific) Railway,Fact row had no quote; copied from the reopened page.
+06-025,facts.latitude.exact_quote,,"26° 12.213′ N, 98° 14.374′ W",Fact row had no quote; copied from the reopened page.
+06-025,facts.how_it_ended.exact_quote,,Passenger service ceased in 1952,Fact row had no quote; copied from the reopened page.
+06-026,facts.event_date.exact_quote,,began operating in November of the same year,Fact row had no quote; copied from the reopened page.
+06-026,summary,"The Southern Pacific reached Brownsville, and railroad and city leaders drove a ceremonial golden spike. A local writer says the station was in use that November, while the historical marker dates the depot to 1928.","The Southern Pacific reached Brownsville, and a ceremonial golden spike was driven before railroad and city leaders. A local writer says the station was in use that November but does not date the ceremony; the historical marker dates the depot to 1928.",The page does not say who drove the spike or on what day.
+06-026,notes.what_was_known_that_day,"The Southern Pacific had reached the border at Brownsville, and officials from Houston and the city had driven a golden spike.","The Southern Pacific had reached the border at Brownsville, and officials from Houston and city leaders had gathered for a golden spike.",The page does not say who drove the spike.
+06-027,facts.event_date.exact_quote,,"To celebrate the Fourth of July in 1929, a San Benito committee conceived the idea",Fact row had no quote; copied from the reopened page.
+06-028,reports.R007.exact_quote,"Interest in the Texas Centennial Exposition is evidenced in the way clubs, organizations and trades are setting conventions in Dallas.",is the first of the rail carriers to enter the Texas Centennial Exposition.,"Old quote was about conventions, not this story."
+06-028,facts.money.exact_quote,,"paying $10,944.",Fact row had no quote; copied from the reopened page.
+06-028,facts.exhibit space.exact_quote,,"has taken 2,280 feet in the Hall of Transportation.",Fact row had no quote; copied from the reopened page.
+06-028,facts.people_named.exact_quote,,"Frank Jensen, general passenger agent of the Texas & Pacific railroad,",Fact row had no quote; copied from the reopened page.
+06-029,railroad,,Texas & Pacific Railway,The reopened page names the railroad whose tracks ran on Pacific Avenue.
+06-029,facts.how_it_ended.exact_quote,,"the tracks remained, an eyesore and an impediment to traffic.",Fact row had no quote; copied from the reopened page.
+06-030,summary,The Cotton Belt depot at Grapevine was taken to pieces and moved to the east side of Main Street. The town was a cantaloupe-growing center that had shipped by rail for years.,The Cotton Belt depot at Grapevine was taken to pieces and moved to a spot east of Main Street. The town was known in those years as a cantaloupe center.,Marker does not say how long the town had shipped by rail.
+06-032,facts.how_it_ended.exact_quote,,Interurban service officially ended in 1936,Fact row had no quote; copied from the reopened page.
+06-006,record,partial,fixed,"Page reopened; date, names, casualties, 103 degrees, engineer, inquiry, paper and image credit match. Quotes added."
+06-007,record,partial,ok,"Federal report reopened; date, train, 1:50 a.m., box car, casualties and cause match."
+06-008,record,partial,ok,"Page reopened (stored copy); both reports, 40 miles an hour, no injuries and the date conflict match. Scans not viewed."
+06-009,record,partial,ok,"Federal report reopened; date, time, casualties, speed limit, tank car and cause match."
+06-010,record,partial,ok,"Page reopened (stored copy); date, railroad, 22 killed and 11 injured match. Page itself marks the entry ""citation needed""; confidence stays low."
+06-011,record,partial,ok,"Federal report reopened; date, time, 1 killed, 66 injured, order error, no block signals and cause match."
+06-012,record,partial,fixed,"Page reopened; headlines, conflicting miles, costs and train counts, 500 visitors and depot match. Machine-read text, scan not viewed."
+06-013,record,partial,ok,"Both source pages and the picture page reopened; opening date, designers, 1900 station, coordinates and license match."
+06-014,record,partial,ok,"Page reopened; artist, paper, handwritten date, place and caption match."
+06-015,record,partial,ok,Page reopened (stored copy); date and 29 miles match.
+06-016,record,partial,ok,Page reopened (stored copy); both dates match.
+06-017,record,partial,ok,Page reopened (stored copy); date and foreclosure match.
+06-018,record,partial,ok,"Page reopened; hearing date, Eaves, Splawn, Slaton and Lubbock waiting rooms match."
+06-019,record,partial,ok,"Both pages reopened; date, three commissioners, injunction and case number match."
+06-020,record,partial,ok,"Page reopened; date, baggage compartment, partitions and October 1942 decision match."
+06-021,record,partial,ok,"Page reopened; opinion number, date, dining cars and Boulden letter match."
+06-022,record,partial,ok,"Page reopened; date, cause and scrapping match; page gives no place."
+06-023,record,partial,ok,"Page reopened (stored copy); date, colors, 264 miles and both times match."
+06-024,record,partial,ok,"Page reopened (stored copy); no passenger stops, 265 minutes and flag stops match."
+06-025,record,partial,ok,"Marker page reopened; 1927, August, architect, 1952 and coordinates match."
+06-026,record,partial,fixed,"Both pages reopened; November 1927, 1928 marker date and coordinates match. Spike wording corrected."
+06-027,record,partial,ok,"Page reopened (stored copy); plan, anniversary, brochure and 141 miles match."
+06-028,record,partial,fixed,"Page reopened (stored copy); date, $10,944, 2,280 feet, Jensen and first-carrier claim match. Report quote replaced."
+06-029,record,partial,fixed,Page reopened; 1923 and Kessler Plan match. Railroad added.
+06-030,record,partial,fixed,"Marker page reopened; 1937, move and coordinates match. Summary trimmed."
+06-031,record,partial,ok,Page reopened (stored copy); 1925 and 1926 match; no source named for the title.
+06-032,record,partial,ok,Page reopened (stored copy); 1936 matches.
+06-029,facts.railroad,,Texas & Pacific Railway,Fact row added from the reopened page.
+06-032,facts.earlier title,,fastest interurban line in 1925 and 1926,Fact row added from the reopened page.

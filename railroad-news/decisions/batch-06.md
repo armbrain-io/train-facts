@@ -42,3 +42,6 @@
 
 ## Checker pass, 2026-12-22T09:26:39Z
 - Fetch budget (shared by all agents) ran out. 5 of 32 records are rechecked against reopened sources. Still to reopen: 06-006, 06-007, 06-008, 06-009, 06-010, 06-011, 06-012, 06-013, 06-014, 06-015, 06-016, 06-017, 06-018, 06-019, 06-020, 06-021, 06-022, 06-023, 06-024, 06-025, 06-026, 06-027, 06-028, 06-029, 06-030, 06-031, 06-032.
+
+## Checker pass, 2026-12-22T10:45:46Z
+- All records rechecked against reopened sources. 

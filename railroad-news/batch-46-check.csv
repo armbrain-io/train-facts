@@ -5,3 +5,67 @@ id,field,old value,new value,reason
 46-001,facts.injured.english_translation,,The troops replied and in the clash there were three dead and seven wounded.,Translation of the added quote.
 46-001,record,,fixed,"Gazzetta Ufficiale 19 Apr 1905 opened (p. 1706, 'Lo sciopero dei ferrovieri'): 'Iersera' = 18 April, about a thousand peasants, 1 soldier and 2 rioters hurt first, then three dead and seven wounded, inquiry, reinforcements all confirmed; only added supporting quotes to two fact rows."
 46-002,record,,ok,"Wikipedia page opened: 3 October 1839, 7.25 km, Ferdinand II, Bayard de la Vingtrie, 131,116 passengers, 1842 and 1844 extensions, Longridge engines confirmed. no report from the time found"
+46-011,main.people_named,Holzhammer,"Holzhammer (firm, of Bolzano)",page calls Holzhammer a firm
+46-011,facts.people_named.value,Holzhammer,"Holzhammer (firm, of Bolzano)",page calls Holzhammer a firm
+46-011,main.summary,A Bolzano man named Holzhammer got the Austrian emperor's privilege to build a 12 kilometre railway from Milan to Monza. It was the second railway in Italy.,"The firm Holzhammer of Bolzano got an imperial privilege to build a railway from Milan to Monza, which opened a year after the Naples line. It was the second railway in Italy.",page: a firm; the 12 km length was not in the text returned
+46-011,facts.event_date.exact_quote,,"the firm Holzhammer of Bolzano was granted the ""Imperial-Royal privilege"" to build the Milano–Monza line",quote as returned from the reopened page
+46-012,facts.event_date.exact_quote,,King Charles Albert ordered on 18 July 1844 the construction of the Turin–Genoa railway,quote as returned from the reopened page
+46-013,facts.event_date.exact_quote,,which was inaugurated on 18 December 1853,quote as returned from the reopened page
+46-014,facts.event_date.exact_quote,,"followed in 1846 by the Milan- Treviglio and Padua- Vicenza, as well as the bridge spanning the lagoon of Venice.",quote as returned from the reopened page
+46-015,facts.event_date.exact_quote,,"Sicily had its first, short railway only in 1863",quote as returned from the reopened page
+46-016,facts.total.exact_quote,,"for a total of 2,064 km (1,283 mi) active railways.",quote as returned from the reopened page
+46-017,facts.lines.exact_quote,,"with a total of 10,557 km (6,560 mi) of lines, of which it already owned 9,686 km (6,019 mi)",quote as returned from the reopened page
+46-018,main.summary,"The first railway in the Papal States opened from Rome to Frascati, 19 kilometres in a little over half an hour.","A railway opened from Rome to Frascati, in the Papal States. One source gives 19 kilometres in a little over half an hour, the other 20 kilometres in 28 minutes.",the two cited pages differ on length and time
+46-018,facts.alternate_distance,,20,added from reopened page
+46-019,facts.event_date.exact_quote,,"Il 3 luglio 1859, il Papa fece il suo primo viaggio a bordo del treno.",quote as returned from the reopened page
+46-019,facts.event_date.english_translation,,On 3 July 1859 the Pope made his first journey aboard the train.,translation of the quote
+46-022,main.summary,"The coast line was carried north from Civitavecchia to the border with Tuscany, linking the Pope's railways to the rest of Italy.",The coast line was carried north from Civitavecchia to the border with Tuscany.,"link to the rest of Italy is an inference, not on the page"
+46-024,facts.event_date.exact_quote,,"From 7 to 10 November 1868, there was a heavy fall of snow, and a locomotive broke down.",quote as returned from the reopened page
+46-026,facts.event_date.exact_quote,,"The tunnel service started on 16 October 1871, and the MCR service ended on the previous day.",quote as returned from the reopened page
+46-028,facts.event_date.exact_quote,,"Officially inaugurated on May 19, 1906",quote as returned from the reopened page
+46-028,facts.first_passenger_train.exact_quote,,"The first passenger train passed through Simplon tunnel I on January 25, 1906",quote as returned from the reopened page
+46-031,facts.event_date.exact_quote,was electrified in 1902 and became Europe's first electrified main line railway.,On 15 October 1902 the electrification began,quote as returned from the reopened page
+46-033,facts.event_date.exact_quote,,"Bologna–Vergato, 39 km, 18 August 1862.",quote as returned from the reopened page
+46-034,facts.event_date.exact_quote,,The last stretch between Pracchia and Pistoia was inaugurated on 2 November 1864.,quote as returned from the reopened page
+46-034,main.summary,"The last and steepest part of the railway over the Apennines opened, joining Bologna to Tuscany by some 47 tunnels. King Victor Emmanuel II came to open the line.","The last and steepest part of the railway over the Apennines opened, joining Bologna to Tuscany by nearly fifty tunnels. King Victor Emmanuel II came to open the line.","page gives 47, 48 and 49 tunnels in different places"
+46-035,main.summary,"A railway pulled by a cable opened up the steep hill of Superga, with its great church above Turin.","A railway worked by a cable opened up the steep hill of Superga, with its great church above Turin. The page gives 26 April in one place and 27 April in another.",page contradicts itself on the day
+46-035,facts.alternate_date,,1884-04-27,added from reopened page
+46-036,facts.event_date.exact_quote,,laid the cornerstone of the new station on 28 April 1906.,quote as returned from the reopened page
+46-037,facts.event_date.exact_quote,,"in 1842, the Royal Workshop for Mechanical works, nautical and locomotive production was founded",quote as returned from the reopened page
+46-037,facts.workers.exact_quote,,"employed 1,100 workers",quote as returned from the reopened page
+46-038,facts.event_date.exact_quote,,In November 1899,quote as returned from the reopened page
+46-011,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-012,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-013,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-014,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-015,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-016,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-017,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-018,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-019,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-022,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-024,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-026,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-028,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-031,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-033,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-034,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-035,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-036,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-037,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-038,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+46-003,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-004,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-005,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-006,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-007,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-008,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-009,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-010,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-020,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-021,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-023,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-027,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-029,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-030,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-032,record,,ok,"cited page reopened with WebFetch; date, place and figures match"

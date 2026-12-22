@@ -1,2 +1,70 @@
 id,field,old value,new value,reason
 47-001,record,,partial,"offline check only, source not reopened: wikipedia (Italian) is the only source; no report from the time found; fact rows for event_date, place, country, people_named and how_it_ended have empty quotes, so the August 1953 arrival, the three names and the 22 July 1961 death are not shown by any quote; writing-notes claims (monument paid for by railway workers and a US magazine appeal, 1962 book) have no fact row; main and facts agree with each other; headline ideas marked new; no duplicate in any batch."
+47-002,facts.event_date.exact_quote,,on 6 December 1937 an ETR 200 travelled on the Rome-Naples line at a speed of 201 km/h (125 mph),quote as returned from the reopened page
+47-004,facts.event_date.exact_quote,,The line was the first high-speed line opened in Europe when more than half of it opened on 24 February 1977.,quote as returned from the reopened page
+47-005,main.summary,The state railway started its own ferry service to Sardinia.,"The state railway started its own ferry service to Sardinia, though at first the ships did not carry railway cars.",page adds this limit
+47-005,facts.event_date.exact_quote,,"in 1961, a similar service was begun to Sardinia, although not providing transport of railway cars.",quote as returned from the reopened page
+47-009,facts.event_date.exact_quote,,il 25 aprile 1956 il Presidente Gronchi lo utilizzò fino a Parigi.,quote as returned from the reopened page
+47-009,facts.event_date.english_translation,,on 25 April 1956 President Gronchi used it as far as Paris.,translation of the quote
+47-010,facts.event_date.exact_quote,,Papa Giovanni XXIII nel viaggio da Roma ad Assisi utilizzò il treno presidenziale.,quote as returned from the reopened page
+47-010,facts.event_date.english_translation,,Pope John XXIII used the presidential train on his journey from Rome to Assisi.,translation of the quote
+47-011,facts.event_date.exact_quote,,"Nell'ottobre 2019, in occasione dei 180 anni della prima ferrovia italiana Napoli Portici.",quote as returned from the reopened page
+47-011,facts.event_date.english_translation,,"In October 2019, for the 180th anniversary of the first Italian railway, Naples-Portici.",translation of the quote
+47-012,facts.top_speed.exact_quote,,"Il treno, tra Campoleone e Latina, tocco i 205 chilometri orari.",quote as returned from the reopened page
+47-012,facts.top_speed.english_translation,,Between Campoleone and Latina the train touched 205 kilometres an hour.,translation of the quote
+47-014,facts.speed.exact_quote,,"nel 1989, sulla Direttissima Roma-Firenze, raggiunse i 317 chilometri orari.",quote as returned from the reopened page
+47-014,facts.speed.english_translation,,"in 1989, on the Rome-Florence Direttissima, it reached 317 kilometres an hour.",translation of the quote
+47-016,facts.event_date.exact_quote,,"Nel 2008, l'Etr 500 cambiò livrea passando al colore rosso Ferrari.",quote as returned from the reopened page
+47-016,facts.event_date.english_translation,,In 2008 the ETR 500 changed its livery to Ferrari red.,translation of the quote
+47-018,facts.killed.exact_quote,,Seventy-one of them died on impact,quote as returned from the reopened page
+47-019,facts.killed.exact_quote,,Thirty-two people were killed,quote as returned from the reopened page
+47-020,facts.killed.exact_quote,,Twenty-three people were killed,quote as returned from the reopened page
+47-026,facts.killed.exact_quote,,"Muoiono sei persone, 70 feriti.",quote as returned from the reopened page
+47-026,facts.killed.english_translation,,"Six people die, 70 injured.",translation of the quote
+47-027,facts.killed.exact_quote,,"Uccide 86 persone, ne ferisce più di 300.",quote as returned from the reopened page
+47-027,facts.killed.english_translation,,It kills 86 people and injures more than 300.,translation of the quote
+47-028,facts.killed.exact_quote,,"Muoiono 15 persone, 230 i feriti.",quote as returned from the reopened page
+47-028,facts.killed.english_translation,,"Fifteen people die, 230 are injured.",translation of the quote
+47-031,facts.event_date.exact_quote,,"On 16 December 1945, the first train departed from Milan and travelled to Reggio Emilia, carrying 1,800 children.",quote as returned from the reopened page
+47-032,facts.children.exact_quote,,"That year, 12,000 Neapolitan children boarded trains to the north to spend the winter with host families.",quote as returned from the reopened page
+47-033,main.summary,The Settebello began running between Milan and Rome by way of Bologna and Florence. Writers at the time said it set a standard of speed and luxury Italy had not known before.,The Settebello began running between Milan and Rome by way of Bologna and Florence. The railway writer O.S. Nock later said it set a standard of speed and luxury Italy had not known before.,"the remark is from a 1978 atlas, not from writers at the time"
+47-035,facts.event_date.exact_quote,,"relegated to handle local traffic only, with five pairs of trains each day.",quote as returned from the reopened page
+47-036,facts.event_date.exact_quote,,from Bologna to Pracchia on 5 October 1947 and between Pracchia and Pistoia on 29 May 1949.,quote as returned from the reopened page
+47-038,main.summary,"Milan's giant central station was to have a €100 million clean and repair, a fifth of it for the parts of high artistic value.","A €100 million project to refurbish Milan's giant central station, already under way, was announced. A fifth of the money was for areas of high artistic value.","page: announced on this day, already in progress"
+47-002,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-004,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-005,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-009,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-010,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-011,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-012,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-014,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-016,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-018,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-019,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-020,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-026,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-027,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-028,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-031,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-032,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-033,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-035,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-036,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-038,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-003,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-006,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-008,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-013,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-015,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-017,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-021,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-022,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-023,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-024,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-025,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-029,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-030,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-034,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-037,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-039,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
