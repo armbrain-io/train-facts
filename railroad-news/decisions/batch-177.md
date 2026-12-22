@@ -1,0 +1,6 @@
+- Web fetch hourly limit used up twice (before 06:00 and again at about 06:02 UTC); limit shared by all helpers.
+- 177-001: date is the day the railways' admission was reported (20 May 2014). No single place.
+- 177-002: page dated 2 Nov 2020; neighbour woken at 00:15, so event dated 2 Nov.
+- 177-003: page shows no print date to the fetch tool; "am Sonntag" with a picture path of 14 May 2023 gives Sunday 14 May 2023. Inferred, please recheck.
+- 177-004: dated by the court ruling, not the January incident.
+- Papers Past pages returned a bot-protection page: skipped.

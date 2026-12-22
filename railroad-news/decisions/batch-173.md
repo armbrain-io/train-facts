@@ -1,0 +1,7 @@
+- 173-001: telegram dated Wanganui, Feb. 14 says 'yesterday' so event 1883-02-13. Quotes are the site's machine text; 'yestenUy' = yesterday, 'Wanganni' = Wanganui; place 'Nitknmaru' read as Nukumaru. Scan not viewed closely.
+- 173-002: telegram dated Wanganui, Feb. 3 says 'yesterday afternoon' so event 1910-02-02.
+- 173-003: printed the same day ('This Day', 'this morning'), so event 1944-10-17.
+- 173-004: telegram dated Auckland, August 20 gives no day for the trip out; month kept only.
+- 173-005: Mataura Ensign 7 Oct 1910 repeats the Southland Times ('last night'); search shows the Southland Times item is also dated 7 Oct, so event 1910-10-06.
+- 173-006: item sub-headed 'Birth in a Train.' says 'yesterday' (site text 'yesterdcy'), so event 1937-07-06. Town read from garbled 'Tauninmnui'/'Tiiumarunui' as Taumarunui.
+- 173-007: move happened about late June or early July 1937 ('during the past week'); only the year kept because the month is unclear. Farmer's name garbled in machine text, left out.

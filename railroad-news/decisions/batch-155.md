@@ -1,0 +1,8 @@
+- 06:00 UTC: paperspast.natlib.govt.nz returned a bot-protection (Incapsula) page to WebFetch; skipped the site and did not use the browser or its mirror (dynamic-rsnz) to get round it.
+- 06:02 UTC: trove.nla.gov.au gave Access Denied (Anubis) to WebFetch; skipped. NLB Singapore issue pages open but list no article links.
+- 06:05 UTC: WebFetch hourly limit used up until 07:00 UTC.
+- no report from the time found: 155-001
+- no report from the time found: 155-002
+- no report from the time found: 155-003
+- no report from the time found: 155-004
+- no report from the time found: 155-005

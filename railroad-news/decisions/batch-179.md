@@ -1,0 +1,7 @@
+- 2026-12-22T05:56:36Z web search 429 and hourly web fetch limit used up at start; waiting, then using the browser if free.
+- Web fetch hourly limit reached again at 06:02 UTC after about 20 pages; no fetch possible until 07:00, past the 06:52 deadline.
+- Browser was under someone's control, so it was left alone.
+- 179-001 to 179-004: the papers opened print no event date. event_date left empty (date_precision "year" is only a required placeholder). first_reported = earliest report opened, not proven to be the first.
+- no report from the time found: 179-001, 179-002, 179-003, 179-004 (gap between event and print unknown)
+- Page read as machine text through a fetch tool, scans not viewed; its quotes are short phrases. 179-002: Opunake Times prints Guilkhers, North Otago Times Guilkhera. No picture search done for any record.
+- Left out: Te Aroha News 1887-10-01 "playful tiger" railway survey story, reads as a tall tale.

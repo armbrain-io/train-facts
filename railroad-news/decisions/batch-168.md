@@ -1,0 +1,1 @@
+- Papers Past answered search pages with an Incapsula bot check; Trove answered with an Anubis denial; CDNC refuses by robots.txt; NewspaperSG robots unreachable. All skipped, not worked around (dynamic-rsnz.natlib.govt.nz is the same archive on another host name, so also not used).

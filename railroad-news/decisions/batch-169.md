@@ -1,0 +1,8 @@
+- General: most stories come from the Ann Arbor District Library (aadl.org), which shows the machine text of old Ann Arbor papers. The scans were not viewed, so confidence is medium or low; machine-text slips are kept inside exact_quote. Page numbers come from the scan file names.
+- Utah Digital Newspapers shows a bot check, so it was skipped. No pictures were looked for in this batch.
+- 169-001: date is the dateline of the dispatch; the wreck may have been a day earlier. Railroad not named in the report.
+- 169-002: reprint from the Leavenworth Times that says "a few days ago", so only the month is given and even that is worked out from the print date; state of Kansas inferred from the paper and railroad.
+- 169-003: "Last Monday" is counted from the Smyrna (Delaware) Times, whose own print date is not shown, so the exact day (late September or early October 1876) is left open.
+- 169-004: event date worked out: "Wednesday" before the Friday 13 January issue.
+- 169-005: printed in Michigan, clearly copied from a Greenfield paper that is not named; "Saturday morning last" could be 7 or 14 August 1847, so precision is month.
+- 169-006: no report from the time found: 169-006. Source is a 2026 Guinness World Records article; its "record" claim is not repeated here.

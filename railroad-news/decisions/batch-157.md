@@ -1,0 +1,7 @@
+- no report from the time found: 157-001 (report printed 1907-08-21, event 1907-08)
+- no report from the time found: 157-002 (report printed 1908-08-03, event 1908-06-03)
+- Method: loc.gov and cdnc.ucr.edu showed a bot check in the browser and were skipped. WebSearch and WebFetch were rate limited. US stories taken from cables and reprints in Papers Past (New Zealand), read in the searchable text, so confidence is medium.
+- 157-001: cable dated Aug 20 1907 gives no day for the crash; month only.
+- 157-002: dateline June 4, "yesterday" = June 3 1908.
+- 06:00 UTC: Papers Past began answering page fetches with a bot-protection page (Incapsula). Stopped using the site from then on, in the browser too. Unread finds put in leads-157.csv.
+- Two Papers Past pages (NOT18990306.2.7, PBH19020724.2.52) came back only as a paraphrase with no verbatim lines, so no record was made from them.

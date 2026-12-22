@@ -1,0 +1,6 @@
+- no report from the time found: 158-001 (report printed 1895-10-08, event 1895-08-20)
+- no report from the time found: 158-002 (report printed 1895-10-08, event 1895-08-21)
+- 158-001/002: Times writer dated Aug 20 1895 (a Tuesday) describes the run of the night Aug 19-20; "Tuesday night" run ended Wed Aug 21. NZ reprint of the London report. Read in Papers Past searchable text; OCR slips silently avoided by picking clean sentences.
+- no report from the time found: 158-003 (report printed 1913-08-25, event 1913-08)
+- 158-003: cable dated Aug 22 1913, day of the race not stated; month only. Driver's name as printed.
+- 158-004: "Thursday" before Saturday Nov 4 1905 = Nov 2.
