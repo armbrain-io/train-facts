@@ -235,7 +235,7 @@ B-233,Donegal Railway Heritage Centre,Ireland,Donegal,https://donegalrailway.com
 B-234,National Transport Museum of Ireland,Ireland,Howth,,web search,not searched,,,,
 B-235,Alberta Central Railway Museum,Canada,Wetaskiwin,,Wikipedia List of railway museums,not searched,,,,
 B-236,Alberta Prairie Railway,Canada,Stettler,,Wikipedia List of railway museums,not searched,,,,
-B-237,Alberta Railway Museum,Canada,Edmonton,,Wikipedia List of railway museums,not searched,,,,
+B-237,Alberta Railway Museum,Canada,Edmonton,https://albertarailwaymuseum.com,Wikipedia List of railway museums,searched,1,0,Mostly years,2026-12-22
 B-238,Cranbrook History Centre (Canadian Museum of Rail Travel),Canada,Cranbrook,,Wikipedia List of railway museums,not searched,,,,
 B-239,"Exporail, the Canadian Railway Museum",Canada,Saint-Constant,,Wikipedia List of railway museums,not searched,,,,
 B-240,Champion Park,Canada,Okotoks,,Wikipedia List of railway museums,not searched,,,,
@@ -246,7 +246,7 @@ B-244,Toronto Railway Museum (John Street Roundhouse),Canada,Toronto,https://www
 B-245,Middleton Railway Museum,Canada,Middleton,,Wikipedia List of railway museums,not searched,,,,
 B-246,New Brunswick Railway Museum,Canada,Hillsborough,,Wikipedia List of railway museums,not searched,,,,
 B-247,Northern Ontario Railroad Museum,Canada,Capreol,,Wikipedia List of railway museums,not searched,,,,
-B-248,Nova Scotia Museum of Industry,Canada,Stellarton,,Wikipedia List of railway museums,not searched,,,,
+B-248,Nova Scotia Museum of Industry,Canada,Stellarton,https://museumofindustry.novascotia.ca,Wikipedia List of railway museums,searched,1,1,,2026-12-22
 B-249,PoMo Museum (Port Moody Station Museum),Canada,Port Moody,,Wikipedia List of railway museums,not searched,,,,
 B-250,Railway Coastal Museum,Canada,St. John's,http://www.railwaycoastalmuseum.ca,Wikipedia List of railway museums,partly,0,0,Search shows only the home page,2026-12-22
 B-251,Railway Museum of Eastern Ontario,Canada,Smiths Falls,https://rmeo.org,Wikipedia List of railway museums,searched,1,2,,2026-12-22
@@ -271,7 +271,7 @@ B-269,Lac Cardinal Pioneer Village Museum,Canada,Grimshaw,,whichmuseum Canada ra
 B-270,North Lanark Regional Museum,Canada,Mississippi Mills,,whichmuseum Canada railway list,not searched,,,,
 B-271,Aspen Crossing Railway,Canada,Mossleigh,,Wikipedia List of heritage railways in Canada,not searched,,,,
 B-272,Fort Edmonton Park,Canada,Edmonton,,Wikipedia List of heritage railways in Canada,not searched,,,,
-B-273,Galt Historic Railway Park,Canada,"Stirling, Alberta",,Wikipedia List of heritage railways in Canada,not searched,,,,
+B-273,Galt Historic Railway Park,Canada,"Stirling, Alberta",https://galtrailway.com,Wikipedia List of heritage railways in Canada,searched,1,2,,2026-12-22
 B-274,Heritage Park Historical Village,Canada,Calgary,,Wikipedia List of heritage railways in Canada,not searched,,,,
 B-275,Rocky Mountain Rail Society,Canada,Alberta,,Wikipedia List of heritage railways in Canada,not searched,,,,
 B-276,Southern Prairie Railway,Canada,Ogema,,Wikipedia List of heritage railways in Canada,not searched,,,,
@@ -288,11 +288,11 @@ B-286,Kwinitsa Railway Station Museum,Canada,Prince Rupert,,RailServe Canada,not
 B-287,Copperbelt Railway and Mining Museum (Miles Canyon Historic Railway Society),Canada,Whitehorse,,RailServe Canada,not searched,,,,
 B-288,Musquodoboit Harbour Railway Museum,Canada,Musquodoboit Harbour,,RailServe Canada,not searched,,,,
 B-289,Niagara Railway Museum,Canada,Niagara Falls / Fort Erie,,RailServe Canada,not searched,,,,
-B-290,Nova Scotia Railway Heritage Society,Canada,Nova Scotia,,RailServe Canada,not searched,,,,
-B-291,Orangedale Railway Museum,Canada,Orangedale,,RailServe Canada,not searched,,,,
+B-290,Nova Scotia Railway Heritage Society,Canada,Nova Scotia,https://novascotiarailwayheritage.com,RailServe Canada,partly,0,0,Inverness and Hubbards pages not read,2026-12-22
+B-291,Orangedale Railway Museum,Canada,Orangedale,https://novascotiarailwayheritage.com/orangedale/,RailServe Canada,searched,1,0,Years only,2026-12-22
 B-292,Palmerston Railway Heritage Museum,Canada,Palmerston,,RailServe Canada,not searched,,,,
 B-293,Petrolia Discovery,Canada,Petrolia,,RailServe Canada,not searched,,,,
-B-294,Port Stanley Terminal Rail,Canada,Port Stanley,,RailServe Canada,not searched,,,,
+B-294,Port Stanley Terminal Rail,Canada,Port Stanley,https://portstanleyterminalrail.ca,RailServe Canada,searched,1,3,,2026-12-22
 B-295,Prairie Dog Central Railway,Canada,Winnipeg,,RailServe Canada,not searched,,,,
 B-296,Rusty Relics Museum,Canada,Carlyle,,RailServe Canada,not searched,,,,
 B-297,Sloman School on Wheels (CNR School Car),Canada,Clinton,https://schoolcar.ca,RailServe Canada,searched,1,0,Years only,2026-12-22
@@ -305,7 +305,7 @@ B-303,York-Durham Heritage Railway,Canada,Uxbridge,,RailServe Canada,not searche
 B-304,Craigleith Heritage Depot,Canada,Blue Mountains,,web search,not searched,,,,
 B-305,Memory Junction Museum,Canada,"Brighton, Ontario",,web search,not searched,,,,
 B-306,Myra Canyon Trestle Restoration Society,Canada,Kelowna,,web search,not searched,,,,
-B-307,Avon Railway Station / Sydney & Louisburg Railway Museum,Canada,Louisbourg,,web search,not searched,,,,
+B-307,Avon Railway Station / Sydney & Louisburg Railway Museum,Canada,Louisbourg,https://novascotiarailwayheritage.com/louisbourg/,web search,searched,1,0,Years only,2026-12-22
 B-308,Tatamagouche Railway Dining Car,Canada,Tatamagouche,,web search,not searched,,,,
 B-309,Lost Villages / Aultsville Station,Canada,Long Sault,,web search,not searched,,,,
 B-310,Antigua Estación del Ferrocarril / Museo Vivencial 279,Mexico,Cuautla,,mexlist.com museums,not searched,,,,
@@ -342,9 +342,9 @@ B-340,Estación al Pacífico,Costa Rica,San José,,web search,not searched,,,,
 B-341,"Museo del Ferrocarril, Antigua Estación",Nicaragua,Granada,,web search,not searched,,,,
 B-342,Panama Interoceanic Canal Museum (railroad section),Panama,Panama City,,web search,not searched,,,,
 B-343,Panama Railroad heritage pages,Panama,Panama,,web search,not searched,,,,
-B-344,St. Nicholas Abbey Heritage Railway,Barbados,St Peter,,web search,not searched,,,,
+B-344,St. Nicholas Abbey Heritage Railway,Barbados,St Peter,https://stnicholasabbey.com,web search,searched,1,1,,2026-12-22
 B-345,Barbados Museum & Historical Society,Barbados,Bridgetown,,web search,not searched,,,,
-B-346,Jamaica National Heritage Trust railway stations,Jamaica,Kingston,,web search,not searched,,,,
+B-346,Jamaica National Heritage Trust railway stations,Jamaica,Kingston,https://www.jnht.com,web search,partly,1,0,Individual station pages not read,2026-12-22
 B-347,St. Kitts Scenic Railway,Saint Kitts and Nevis,Basseterre,,web search,not searched,,,,
 B-348,National Museum / Railway heritage pages,Trinidad and Tobago,Port of Spain,,web search,not searched,,,,
 B-349,"Museo del Ferrocarril, Puerto Plata",Dominican Republic,Puerto Plata,,web search,not searched,,,,

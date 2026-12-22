@@ -57,3 +57,21 @@ Records rest on museum web pages unless a report is listed.
 - 182-027: Source is the Monon Railroad Historical-Technical Society, not a museum of its own; one-line entry.
 - no report from the time found: 182-028
 - 182-028: Source is the Monon Railroad Historical-Technical Society, not a museum of its own; one-line entry.
+- no report from the time found: 182-029
+- 182-029: Museum newsletter article, Fall 2000, which cites the Elgin newspapers.
+- no report from the time found: 182-030
+- 182-030: Museum newsletter article, Fall 2000, which cites the Elgin newspapers.
+- no report from the time found: 182-031
+- 182-031: Museum newsletter article, Fall 2000, which cites the Elgin newspapers. The article calls 20 June 1896 a Sunday; it was a Saturday, so the true day may be 20 or 21 June.
+- no report from the time found: 182-032
+- 182-032: Museum newsletter article, Fall 2000, which cites the Elgin newspapers. The franchise lapsed at 12:01 a.m. on 1 July.
+- no report from the time found: 182-033
+- 182-033: Museum newsletter article, Fall 2000, which cites the Elgin newspapers.
+- no report from the time found: 182-034
+- 182-034: From a photo caption; 'Laurel' for the mayor's town is implied, not stated. 21 September 1902 was a Sunday.
+- no report from the time found: 182-035
+- no report from the time found: 182-036
+- no report from the time found: 182-037
+- no report from the time found: 182-038
+- no report from the time found: 182-039
+- no report from the time found: 182-040

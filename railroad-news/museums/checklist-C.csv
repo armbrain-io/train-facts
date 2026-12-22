@@ -16,7 +16,7 @@ C-014,Locomotive roundhouse Rijeka,Croatia,Rijeka,,Wikipedia: List of railway mu
 C-015,Muzeum Českých drah,Czech Republic,Lužná u Rakovníka,,Wikipedia: List of railway museums,not searched,0,0,,
 C-016,Národní technické muzeum,Czech Republic,Prague,,Wikipedia: List of railway museums,not searched,0,0,,
 C-017,Železniční muzeum KHKD,Czech Republic,Kněževes,,Wikipedia: List of railway museums,not searched,0,0,,
-C-018,Železniční muzeum výtopna Jaroměř,Czech Republic,Jaroměř,,Wikipedia: List of railway museums,not searched,0,0,,
+C-018,Železniční muzeum výtopna Jaroměř,Czech Republic,Jaroměř,https://www.vytopnajaromer.cz,Wikipedia: List of railway museums,partly,2,7,"13-part town railway history: parts III and XIII read, eleven parts left (see leads)",2026-12-22
 C-019,Muzeum ozubnicové dráhy,Czech Republic,Kořenov,,Wikipedia: List of railway museums,not searched,0,0,,
 C-020,Danmarks Jernbanemuseum,Denmark,Odense,https://www.jernbanemuseet.dk,Wikipedia: List of railway museums,searched,3,4,school and history PDFs,2026-12-22
 C-021,Djurslands Jernbanemuseum,Denmark,Ryomgård,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -130,7 +130,7 @@ C-128,Fränkische Museums-Eisenbahn,Germany,Nuremberg,,Wikipedia: List of railwa
 C-129,Historische Eisenbahn Frankfurt,Germany,Frankfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-130,Lokwelt Freilassing,Germany,Freilassing,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-131,Deutsches Technikmuseum,Germany,Berlin,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-132,Deutsches Dampflokomotiv-Museum,Germany,Neuenmarkt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-132,Deutsches Dampflokomotiv-Museum,Germany,Neuenmarkt,https://www.dampflokmuseum.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
 C-133,Hannoversches Straßenbahn-Museum,Germany,Sehnde-Wehmingen,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-134,Rhön-Zügle (Mellrichstadt-Fladungen),Germany,Fladungen,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-135,Münchner Dampflokgesellschaft,Germany,Munich,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -154,7 +154,7 @@ C-152,"Das Depot, Bremer Straßenbahnmuseum",Germany,Bremen,,Wikipedia: List of 
 C-153,Frankfurter Feldbahnmuseum,Germany,Frankfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-154,Feld- und Grubenbahnmuseum Fortuna,Germany,Solms-Oberbiel,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-155,Museumspferdebahn Spiekeroog,Germany,Spiekeroog,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-156,Borkumer Kleinbahn,Germany,Borkum,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-156,Borkumer Kleinbahn,Germany,Borkum,https://www.borkumer-kleinbahn.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
 C-157,Museumseisenbahn Küstenbahn Ostfriesland,Germany,Norden,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-158,Museumseisenbahn Ammerland-Saterland,Germany,Westerstede,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-159,Osnabrücker Dampflokfreunde Piesberg,Germany,Osnabrück,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -190,7 +190,7 @@ C-188,Eisenbahnmuseum Gramzow,Germany,Gramzow,,bahndampf.de: Eisenbahnmuseen Deu
 C-189,Eisenbahnmuseum Rheinsberg,Germany,Rheinsberg,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-190,Heidekrautbahn-Museum,Germany,Basdorf,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-191,Historischer Lokschuppen Wittenberge,Germany,Wittenberge,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-192,Kleinbahnmuseum Wohldorf,Germany,Hamburg,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
+C-192,Kleinbahnmuseum Wohldorf,Germany,Hamburg,https://www.vvm-museumsbahn.de,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),searched,1,3,,2026-12-22
 C-193,Henschel-Museum,Germany,Kassel,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-194,Lokschuppen Pomerania,Germany,Pasewalk,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-195,Mecklenburgisches Eisenbahn- und Technikmuseum,Germany,Schwerin,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
@@ -221,7 +221,7 @@ C-219,Röhrigschacht Wettelrode,Germany,Sangerhausen,,bahndampf.de: Eisenbahnmus
 C-220,Straßenbahnmuseum Halle,Germany,Halle (Saale),,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-221,Eisenbahnfreunde Schwarzenbek,Germany,Schwarzenbek,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-222,KulturLokschuppen Neumünster,Germany,Neumünster,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-223,Lokschuppen Aumühle,Germany,Aumühle,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
+C-223,Lokschuppen Aumühle,Germany,Aumühle,https://www.vvm-museumsbahn.de,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,0,0,domain search only; exhibition leaflets (Falter) in leads,2026-12-22
 C-224,Bahnbetriebswerk Arnstadt,Germany,Arnstadt,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-225,Dampflok Erlebniswelt,Germany,Meiningen,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-226,Eisenbahnmuseum Weimar,Germany,Weimar,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
@@ -255,7 +255,7 @@ C-253,Chemin de fer-musée Blonay-Chamby,Switzerland,Blonay,,Wikipedia: List of 
 C-254,Dampfbahn-Verein Zürcher Oberland,Switzerland,Bauma,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-255,Dampfbahn Furka-Bergstrecke,Switzerland,Realp,https://www.dfb.ch,Wikipedia: List of railway museums in Switzerland,searched,1,5,,2026-12-22
 C-256,Schinznacher Baumschulbahn,Switzerland,Schinznach-Dorf,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
-C-257,Verkehrshaus der Schweiz,Switzerland,Lucerne,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
+C-257,Verkehrshaus der Schweiz,Switzerland,Lucerne,https://www.verkehrshaus.ch,Wikipedia: List of railway museums in Switzerland,partly,1,0,online collection is large; accident items only sampled,2026-12-22
 C-258,Zürcher Museums-Bahn,Switzerland,Zurich,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
 C-259,Märchenbahn,Austria,Grosspetersdorf,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
 C-260,Gurktalbahn,Austria,Treibach-Althofen,,Wikipedia: List of railway museums in Austria / heritage railways,not searched,0,0,,
@@ -387,7 +387,7 @@ C-385,Railway Museum,North Macedonia,Bitola,,"researcher knowledge, confirmed on
 C-386,Thessaloniki Railway Museum,Greece,Thessaloniki,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-387,Railway museum Volos (Thessaly Railways),Greece,Volos,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-388,Cyprus Railways Museum,Cyprus,Evrychou,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
-C-389,SBB Historic,Switzerland,Windisch,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
+C-389,SBB Historic,Switzerland,Windisch,https://sbbhistoric.ch,"researcher knowledge, confirmed only where status is searched",partly,0,0,"site rules file (robots.txt) could not be read, so pages were not opened",2026-12-22
 C-390,La Traction,Switzerland,Pré-Petitjean,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-391,Tram-Museum Zürich,Switzerland,Zurich,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-392,Verkehrsmuseum Remise,Austria,Vienna,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
