@@ -1,5 +1,5 @@
 museum_id,name,country,city,website,listed_from,status,pages_searched,records_added,note,checked_date
-A-001,Heart of Dixie Railroad Museum,United States,"Calera, Alabama",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums,not searched,0,0,,
+A-001,Heart of Dixie Railroad Museum,United States,"Calera, Alabama",https://hodrrm.org,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums,partly,1,0,"site search only; history pages listed, not opened yet",2026-12-22
 A-002,North Alabama Railroad Museum,United States,"Huntsville, Alabama",,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums,not searched,0,0,,
 A-003,Huntsville Depot Museum,United States,"Huntsville, Alabama",,allabouttrains.substack.com museums,not searched,0,0,,
 A-004,Shelby & Southern Railroad,United States,"Calera, Alabama",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
@@ -216,7 +216,7 @@ A-214,Livingston Depot Center,United States,"Livingston, Montana",,Wikipedia: Li
 A-215,Historical Museum at Fort Missoula,United States,"Missoula, Montana",,american-rails.com museums,not searched,0,0,,
 A-216,Alder Gulch Shortline Railroad,United States,"Virginia City, Montana",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-217,Durham Museum,United States,"Omaha, Nebraska",,american-rails.com museums,not searched,0,0,,
-A-218,Kenefick Park,United States,"Omaha, Nebraska",,american-rails.com museums,not searched,0,0,,
+A-218,Kenefick Park,United States,"Omaha, Nebraska",,american-rails.com museums,not searched,0,0,,2026-12-22
 A-219,Golden Spike Tower,United States,"North Platte, Nebraska",,american-rails.com museums,not searched,0,0,,
 A-220,Nebraska Railroad Museum,United States,"Fremont, Nebraska",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-221,Nevada Northern Railway Museum,United States,"Ely, Nevada",,Wikipedia: List of railway museums; american-rails.com museums; allabouttrains.substack.com museums,not searched,0,0,,

@@ -2,7 +2,7 @@ museum_id,name,country,city,website,listed_from,status,pages_searched,records_ad
 C-001,Austrian Railway Museum (Technisches Museum Wien),Austria,Vienna,,Wikipedia: List of railway museums,not searched,0,0,,
 C-002,Eisenbahn- und Bergbaumuseum Ampflwang (Lokpark),Austria,Ampflwang,,Wikipedia: List of railway museums,not searched,0,0,,
 C-003,Eisenbahnmuseum Sigmundsherberg,Austria,Sigmundsherberg,,Wikipedia: List of railway museums,not searched,0,0,,
-C-004,SÜDBAHN Museum,Austria,Mürzzuschlag,,Wikipedia: List of railway museums,not searched,0,0,,
+C-004,SÜDBAHN Museum,Austria,Mürzzuschlag,https://www.suedbahnmuseum.at,Wikipedia: List of railway museums,searched,1,1,blog; other blog posts in leads,2026-12-22
 C-005,Eisenbahnmuseum Strasshof (Das Heizhaus),Austria,Strasshof,,Wikipedia: List of railway museums,not searched,0,0,,
 C-006,Brest Railway Technology Museum,Belarus,Brest,,Wikipedia: List of railway museums,not searched,0,0,,
 C-007,Stoomtrein Dendermonde-Puurs,Belgium,Baasrode,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -29,7 +29,7 @@ C-027,Museo Europeo dei Trasporti Ogliari (Volandia),Italy,Ranco / Somma Lombard
 C-028,Museo Ferroviario di Trieste Campo Marzio,Italy,Trieste,,Wikipedia: List of railway museums,not searched,0,0,,
 C-029,Museo Ferroviario Piemontese,Italy,Savigliano,,Wikipedia: List of railway museums,not searched,0,0,,
 C-030,Museo Nazionale dei Trasporti,Italy,La Spezia,,Wikipedia: List of railway museums,not searched,0,0,,
-C-031,Museo Nazionale Ferroviario di Pietrarsa,Italy,Naples,,Wikipedia: List of railway museums,not searched,0,0,,
+C-031,Museo Nazionale Ferroviario di Pietrarsa,Italy,Naples,https://www.fondazionefs.it,Wikipedia: List of railway museums,searched,1,9,"museum now part of Fondazione FS, whose site was searched",2026-12-22
 C-032,Museo Nazionale Scienza e Tecnologia Leonardo da Vinci,Italy,Milan,,Wikipedia: List of railway museums,not searched,0,0,,
 C-033,Museo Ferroviario della Puglia,Italy,Lecce,,Wikipedia: List of railway museums,not searched,0,0,,
 C-034,Latvijas dzelzceļa vēstures muzejs,Latvia,Riga,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -138,7 +138,7 @@ C-136,Eisenbahnmuseum Neustadt (DGEG),Germany,Neustadt an der Weinstraße,,Wikip
 C-137,Gesellschaft zur Erhaltung von Schienenfahrzeugen,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-138,Eisenbahn & Technik Museum Rügen / Oldtimer Museum,Germany,Prora,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-139,Sächsisches Eisenbahnmuseum,Germany,Chemnitz-Hilbersdorf,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-140,Selfkantbahn,Germany,Gangelt-Schierwaldenrath,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-140,Selfkantbahn,Germany,Gangelt-Schierwaldenrath,https://www.selfkantbahn.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
 C-141,Technik Museum Sinsheim,Germany,Sinsheim,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-142,Süddeutsches Eisenbahnmuseum,Germany,Heilbronn,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-143,Straßenbahnmuseum Stuttgart,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -211,7 +211,7 @@ C-209,Sächsisches Schmalspurbahn-Museum,Germany,Rittersgrün,,bahndampf.de: Eis
 C-210,Schmalspurbahnmuseum Oybin,Germany,Oybin,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-211,Straßenbahnmuseum Chemnitz,Germany,Chemnitz,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-212,Straßenbahnmuseum Dresden,Germany,Dresden,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-213,Straßenbahnmuseum Leipzig,Germany,Leipzig,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
+C-213,Straßenbahnmuseum Leipzig,Germany,Leipzig,https://www.strassenbahnmuseum.de,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),searched,1,6,,2026-12-22
 C-214,Brikettfabrik Herrmannschacht,Germany,Zeitz,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-215,DB Museum Halle,Germany,Halle (Saale),,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-216,Eisenbahnmuseum Kötzschau,Germany,Leuna,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,

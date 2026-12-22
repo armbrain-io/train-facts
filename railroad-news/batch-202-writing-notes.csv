@@ -1,0 +1,14 @@
+id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,player_link,confidence
+202-001,Women are to collect the fares.,The first women drivers followed early in 1916.,,"Fares, please, says she (new) | Women take over the trams (new) | While the men are away (new)",human,Wartime staffing,medium
+202-002,Some trams are running again.,Fourteen lines were back by 3 July.,,The trams are back (new) | From tank trap to tram (new) | Nine days after the guns (new),hopeful,Rebuild after war,medium
+202-003,See the city from the tram.,,,All aboard the glass tram (new) | See Leipzig from the rails (new) | A Sunday tour by tram (new),sunny,Tourist car,medium
+202-004,The little railway is running to the border.,Passenger trains ended in 1960 and enthusiasts began museum trains in 1969.,,Little railway for the border villages (new) | From Alsdorf to the edge of Germany (new) | Farmers get their train (new),homely,,medium
+202-005,Aircraft have attacked the local train; many are dead.,Fighting shut the line until 1946.,,Death from the sky at a country station (new) | At least 33 lost on the little train (new) | A Sunday train attacked (new),grave,,medium
+202-006,The villages at the end of the line are now under Dutch rule.,,,The end of the line is in another country (new) | Dutch flag over the Selfkant (new) | A railway with a border on it (new),odd,Border change event,low
+202-007,Rail cars now run up to the Arch.,The company went bankrupt in 1884.,,Rails to the Arc de Triomphe (new) | Courbevoie comes to town (new) | New tramway for the north side (new),bright,,medium
+202-008,A steam engine has pulled a tram through the streets.,Regular steam service followed on 9 August 1876 and ended in February 1878.,,"Steam in the streets of Paris (new) | The horse looks on (new) | Little engine, big city (new)",curious,Street steam tram trial,medium
+202-009,Steam cars run to a timetable on the Left Bank.,Horses took the work back in February 1878.,,"Steam cars for Montparnasse (new) | Paris rides behind a kettle (new) | No whip, no oats (new)",excited,Street steam unlock,medium
+202-010,The engines are gone and the horses are back.,,,The horses win (new) | Steam trams sent home (new) | Oats beat coal on the Left Bank (new),wry,Technology setback,medium
+202-011,Big new cars carry visitors to the Exhibition.,,,Fifty-one seats to the fair (new) | Bigger trams for the great Exhibition (new) | All Paris rides to the Champ de Mars (new),festive,World fair traffic boom,medium
+202-012,The engine has no fire; it runs on hot water.,,,The engine with no fire (new) | To Marly on hot water (new) | A kettle that never boils over (new),wonder,Fireless engine unlock,medium
+202-013,The tramway companies cannot pay.,,,Paris trams go bust (new) | North and South both broke (new) | Who will run the trams now? (new),sober,Rival bankruptcy,medium

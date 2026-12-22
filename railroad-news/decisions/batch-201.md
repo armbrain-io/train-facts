@@ -11,3 +11,7 @@
 - 201-020: "censored" is background inference, not from the page.
 - 201-026: "Widow" in a headline idea is not confirmed for 1905; writer should check before use.
 - 201-027: Which station she kept when fined is not clear from the extract.
+- 201-034: That these charges began the Fréjus tunnel is my reading; the extract gives only the blasting.
+- 201-035: Quote is cut short by the reader; full sentence must be read before use.
+- 201-037: The page says "the Emperor" and "his wife"; names added from general knowledge.
+- 201-038: 16 May 1872 was a Thursday and 18 May a Saturday (worked out).
