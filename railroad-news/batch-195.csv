@@ -12,3 +12,13 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 195-011,1985-07-06,day,"Tunbridge Wells to Eridge, Kent and Sussex",Britain,,,British Rail,daily life,,,,,,The Spa Valley Railway ran into Eridge again on 25 March 2011.,British Rail shut the old route from Tunbridge Wells to Eridge with a day of non-stop shuttle trains.
 195-012,1996-12-21,day,"Tunbridge Wells West, Kent",Britain,,,Spa Valley Railway,opening,,,,,,,"A closed railway at Tunbridge Wells came back to life with Father Christmas aboard, running just as far as Cold Bath Bridge."
 195-013,1991-02-09,day,"Barrow Hill, near Chesterfield, Derbyshire",Britain,,,British Rail,daily life,Pete Hodges (shed foreman); Joe Denston; Bob Hill (driver),,,,,,The old engine roundhouse at Barrow Hill shut after a hundred and twenty years. Its last two engines rolled away to Worksop just after noon with Bob Hill at the controls.
+195-014,1959-11-21,day,Stafford,England,,,,daily life,,,,,,,Sixteen men and lads met at a hotel in Stafford to form a West Midlands branch of a society that wanted to save old railways.
+195-015,1963-06-15,day,Sheffield to London Marylebone,England,,,,business,,,,over 100 GBP lost,,,A small band of railway preservers hired the Flying Scotsman for a day trip from Sheffield to London and lost more than a hundred pounds on it.
+195-016,1968-06-29,day,"Chasewater, near Brownhills",England,,,Chasewater Railway,first run,,,,,,,"The Chasewater preservers held their first steam open day, with a small engine named Asbestos pulling an old brake van."
+195-017,1982-10,month,"Chasewater, near Brownhills",England,,,Chasewater Railway,daily life,,,,,,,"On a poor last day only two paying passengers rode the last train, and the little Chasewater line in effect shut."
+195-018,1899-03-09,day,London Extension,England,,,Great Central Railway,opening,,,,,,,The Great Central Railway opened its new London Extension.
+195-019,1963-03-04,day,"Ruddington, Nottinghamshire",England,,,Great Central line,daily life,,,,,,,Ruddington station closed to passengers.
+195-020,1975-09-08,day,"Liverpool Road, Manchester",England,,,,daily life,,,,,,,"Liverpool Road Station in Manchester, a terminus of the old Liverpool and Manchester line, closed."
+195-021,1965-10-02,day,"Torrington to Barnstaple, Devon",England,,,,daily life,,,,,,,The last timetabled passenger train ran from Torrington to Barnstaple.
+195-022,1982-11-06,day,"Torrington, Devon",England,,,,daily life,,,,,,,A railtour named The Last Train to Torrington made the final passenger trip to the town.
+195-023,1872-03-11,day,Bristol Floating Harbour,England,,,Bristol Harbour Railway,opening,,,,,,,"The Bristol Harbour Railway was formally opened for goods, as a single line laid for both gauges."

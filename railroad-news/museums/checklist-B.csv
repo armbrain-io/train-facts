@@ -6,8 +6,8 @@ B-004,Walthamstow Pump House Museum,England,London,,Wikipedia List of British ra
 B-005,Barrow Hill Roundhouse,England,Chesterfield,https://www.barrowhill.org,Wikipedia List of British railway museums,searched,1,1,,2026-12-22
 B-006,Bishop's Castle Railway Museum,England,Bishop's Castle,,Wikipedia List of British railway museums,not searched,,,,
 B-007,Cambrian Heritage Railways,England,Oswestry,,Wikipedia List of British railway museums,not searched,,,,
-B-008,Chasewater Railway,England,Brownhills,https://www.chasewaterrailway.co.uk/our-history/,Wikipedia List of British railway museums,not searched,,,Site address from a search result; history page not opened yet,
-B-009,Great Central Railway (Nottingham) / Nottingham Heritage Railway,England,Ruddington,https://www.gcrn.co.uk/our-story,Wikipedia List of British railway museums,not searched,,,Site address from a search result; history page not opened yet,
+B-008,Chasewater Railway,England,Brownhills,https://www.chasewaterrailway.co.uk/our-history/,Wikipedia List of British railway museums,searched,1,4,History page read; 4 records,2026-12-22
+B-009,Great Central Railway (Nottingham) / Nottingham Heritage Railway,England,Ruddington,https://www.gcrn.co.uk/our-story,Wikipedia List of British railway museums,searched,1,2,History page read; 2 records,2026-12-22
 B-010,Heritage Shunters Trust,England,Rowsley,,Wikipedia List of British railway museums,not searched,,,,
 B-011,Kidderminster Railway Museum,England,Kidderminster,,Wikipedia List of British railway museums,not searched,,,,
 B-012,Apedale Valley Light Railway / Moseley Railway Trust,England,Newcastle-under-Lyme,,Wikipedia List of British railway museums,not searched,,,,
@@ -18,15 +18,15 @@ B-016,Rushden Station Railway Museum,England,Rushden,,Wikipedia List of British 
 B-017,Rutland Railway Museum (Rocks by Rail),England,Cottesmore,,Wikipedia List of British railway museums,not searched,,,,
 B-018,Statfold Barn Railway,England,Tamworth,,Wikipedia List of British railway museums,not searched,,,,
 B-019,Tyseley Locomotive Works,England,Birmingham,,Wikipedia List of British railway museums,not searched,,,,
-B-020,Astley Green Colliery Museum,England,Astley,https://www.agcm.org.uk/history.html,Wikipedia List of British railway museums,not searched,,,Site address from a search result; history page not opened yet,
+B-020,Astley Green Colliery Museum,England,Astley,https://www.agcm.org.uk/history.html,Wikipedia List of British railway museums,blocked,0,0,Page failed with a site error; not retried,2026-12-22
 B-021,Carnforth Station Heritage Centre,England,Carnforth,,Wikipedia List of British railway museums,not searched,,,,
 B-022,Crewe Heritage Centre,England,Crewe,,Wikipedia List of British railway museums,not searched,,,,
 B-023,Hadlow Road railway station,England,Willaston,,Wikipedia List of British railway museums,not searched,,,,
 B-024,Ravenglass & Eskdale Railway Museum,England,Ravenglass,https://ravenglass-railway.co.uk,Wikipedia List of British railway museums,searched,1,3,,2026-12-22
-B-025,Science and Industry Museum,England,Manchester,https://www.scienceandindustrymuseum.org.uk/objects-and-stories/making-the-liverpool-and-manchester-railway,Wikipedia List of British railway museums,not searched,,,Site address from a search result; history page not opened yet,
+B-025,Science and Industry Museum,England,Manchester,https://www.scienceandindustrymuseum.org.uk/objects-and-stories/making-the-liverpool-and-manchester-railway,Wikipedia List of British railway museums,searched,1,1,History article read; 1 record,2026-12-22
 B-026,Amberley Museum,England,Amberley,,Wikipedia List of British railway museums,not searched,,,,
 B-027,Bluebell Railway and Museum,England,Sheffield Park,https://www.bluebell-railway.co.uk,Wikipedia List of British railway museums,searched,1,2,,2026-12-22
-B-028,Buckinghamshire Railway Centre,England,Quainton,https://bucksrailcentre.org/enthusiast-and-education/history/,Wikipedia List of British railway museums,not searched,,,Site address from a search result; history page not opened yet,
+B-028,Buckinghamshire Railway Centre,England,Quainton,https://bucksrailcentre.org/enthusiast-and-education/history/,Wikipedia List of British railway museums,searched,1,0,History page gives years only; no record,2026-12-22
 B-029,Colonel Stephens Railway Museum,England,Tenterden,https://www.colonelstephenssociety.co.uk,Wikipedia List of British railway museums,partly,4,4,Very large site; many more story pages and magazine PDFs,2026-12-22
 B-030,Didcot Railway Centre,England,Didcot,,Wikipedia List of British railway museums,not searched,,,,
 B-031,Hollycombe Steam Collection,England,Liphook,,Wikipedia List of British railway museums,not searched,,,,
@@ -34,8 +34,8 @@ B-032,Isle of Wight Steam Railway,England,Havenstreet,https://iwsteamrailway.co.
 B-033,One:One Collection,England,Margate,,Wikipedia List of British railway museums,not searched,,,,
 B-034,Pendon Museum,England,Long Wittenham,,Wikipedia List of British railway museums,not searched,,,,
 B-035,Tamar Belle Heritage Centre (Bere Ferrers),England,Bere Ferrers,,Wikipedia List of British railway museums,not searched,,,,
-B-036,Bideford Railway Heritage Centre,England,Bideford,https://www.bidefordrailway.co.uk/line-history/,Wikipedia List of British railway museums,not searched,,,Site address from a search result; history page not opened yet,
-B-037,Bristol Harbour Railway / M Shed,England,Bristol,https://collections.bristolmuseums.org.uk/stories/m-sheds-working-exhibits/the-history-of-the-bristol-harbour-railway/,Wikipedia List of British railway museums,not searched,,,Site address from a search result; history page not opened yet,
+B-036,Bideford Railway Heritage Centre,England,Bideford,https://www.bidefordrailway.co.uk/line-history/,Wikipedia List of British railway museums,searched,1,2,Line history page read; 2 records,2026-12-22
+B-037,Bristol Harbour Railway / M Shed,England,Bristol,https://collections.bristolmuseums.org.uk/stories/m-sheds-working-exhibits/the-history-of-the-bristol-harbour-railway/,Wikipedia List of British railway museums,searched,1,1,Harbour railway history read; 1 record,2026-12-22
 B-038,Coleford Great Western Railway Museum,England,Coleford,,Wikipedia List of British railway museums,not searched,,,,
 B-039,Devon Railway Centre,England,Bickleigh,,Wikipedia List of British railway museums,not searched,,,,
 B-040,STEAM Museum of the Great Western Railway,England,Swindon,https://www.steam-museum.org.uk,Wikipedia List of British railway museums,searched,1,1,Object of the month pages not read,2026-12-22
@@ -45,7 +45,7 @@ B-043,Swanage Railway,England,Swanage,https://www.swanagerailway.co.uk,Wikipedia
 B-044,Tiverton Museum of Mid Devon Life,England,Tiverton,https://www.tivertonmuseum.org.uk,Wikipedia List of British railway museums,searched,1,0,Years only,2026-12-22
 B-045,Westonzoyland Pumping Station Museum,England,Bridgwater,,Wikipedia List of British railway museums,not searched,,,,
 B-046,Aln Valley Railway,England,Alnwick,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-047,Bowes Railway,England,Gateshead,http://bowesrailway.uk/about-us/history/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-047,Bowes Railway,England,Gateshead,http://bowesrailway.uk/about-us/history/,Wikipedia List of British heritage and private railways,partly,1,0,History page read; 1986 and 1974 dates not yet turned into records,2026-12-22
 B-048,Derwent Valley Light Railway,England,Murton,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-049,East Lancashire Railway,England,Bury,https://www.eastlancsrailway.org.uk,Wikipedia List of British heritage and private railways,searched,1,1,,2026-12-22
 B-050,Eden Valley Railway,England,Warcop,https://evr-cumbria.org.uk,Wikipedia List of British heritage and private railways,searched,1,1,,2026-12-22
@@ -56,7 +56,7 @@ B-054,Middleton Railway,England,Leeds,https://middletonrailway.org.uk,Wikipedia 
 B-055,North Yorkshire Moors Railway,England,Pickering,https://www.nymr.co.uk,Wikipedia List of British heritage and private railways,searched,1,0,Timeline gives years only; no day dates,2026-12-22
 B-056,Ribble Steam Railway,England,Preston,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-057,Stainmore Railway,England,Kirkby Stephen,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-058,Tanfield Railway,England,Gateshead,https://tanfield-railway.co.uk/history/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-058,Tanfield Railway,England,Gateshead,https://tanfield-railway.co.uk/history/,Wikipedia List of British heritage and private railways,partly,1,0,History page gives only a 1725 date (before 1830),2026-12-22
 B-059,Weardale Railway,England,Stanhope,https://www.weardale-railway.org.uk,Wikipedia List of British heritage and private railways,searched,1,3,,2026-12-22
 B-060,Wensleydale Railway,England,Leeming Bar,https://wensleydale-railway.co.uk,Wikipedia List of British heritage and private railways,searched,1,2,,2026-12-22
 B-061,Yorkshire Wolds Railway,England,Fimber,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -81,10 +81,10 @@ B-079,Colne Valley Railway,England,Castle Hedingham,https://www.colnevalleyrailw
 B-080,Epping Ongar Railway,England,Ongar,https://www.eorailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,2,,2026-12-22
 B-081,Mid-Norfolk Railway,England,Dereham,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-082,Mid-Suffolk Light Railway,England,Wetheringsett,https://www.mslr.org.uk,Wikipedia List of British heritage and private railways,searched,1,0,Years only on the history index; linked articles not read,2026-12-22
-B-083,Nene Valley Railway,England,Wansford,https://www.nvr.org.uk/article.php/164/history-of-the-nene-valley-railway,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-083,Nene Valley Railway,England,Wansford,https://www.nvr.org.uk/article.php/164/history-of-the-nene-valley-railway,Wikipedia List of British heritage and private railways,blocked,0,0,Page failed with a site error; not retried,2026-12-22
 B-084,North Norfolk Railway,England,Sheringham,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-085,Bressingham Steam and Gardens,England,Diss,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-086,East Anglian Railway Museum,England,Chappel,https://earm.co.uk/history-of-earm/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-086,East Anglian Railway Museum,England,Chappel,https://earm.co.uk/history-of-earm/,Wikipedia List of British heritage and private railways,searched,1,0,History page gives years only; no record,2026-12-22
 B-087,Mangapps Railway Museum,England,Burnham-on-Crouch,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-088,Railworld Wildlife Haven,England,Peterborough,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-089,Whitwell & Reepham Railway,England,Reepham,,Wikipedia List of British heritage and private railways,not searched,,,,
