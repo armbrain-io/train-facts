@@ -28,8 +28,8 @@ D-026,Archer Park Rail Museum,Australia,Rockhampton,,Wikipedia List of heritage 
 D-027,Atherton-Herberton Historic Railway,Australia,Herberton,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-028,Australian Sugar Cane Railway,Australia,Bundaberg,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-029,Bally Hooley Steam Railway,Australia,Port Douglas,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-030,Beaudesert Rail,Australia,Beaudesert,https://www.brisbanetramwaymuseum.org,Wikipedia List of heritage railways in Australia,partly,1,3,The timeline PDF failed to load (client error).,2026-12-22
-D-031,Brisbane Tramway Museum,Australia,Ferny Grove,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-030,Beaudesert Rail,Australia,Beaudesert,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-031,Brisbane Tramway Museum,Australia,Ferny Grove,https://www.brisbanetramwaymuseum.org,Wikipedia List of heritage railways in Australia,partly,1,3,The timeline PDF failed to load (client error).,2026-12-22
 D-032,Burrum Mining Museum,Australia,Howard,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-033,Downs Explorer (Southern Downs Steam Railway),Australia,Warwick,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-034,DownsSteam Tourist Railway & Museum,Australia,"Drayton, Toowoomba",,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -63,7 +63,7 @@ D-061,Redwater Creek Railway,Australia,Sheffield TAS,,Wikipedia List of heritage
 D-062,Tasmanian Transport Museum,Australia,Glenorchy,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-063,Wee Georgie Wood Steam Railway,Australia,Tullah,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-064,West Coast Wilderness Railway,Australia,Queenstown TAS,https://wcwr.com.au,Wikipedia List of heritage railways in Australia,searched,1,0,History page read; other openings on it are year only.,2026-12-22
-D-065,Alexandra Timber Tramway,Australia,Alexandra VIC,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-065,Alexandra Timber Tramway,Australia,Alexandra VIC,https://alexandratramway.org.au,Wikipedia List of heritage railways in Australia,searched,1,1,,2026-12-22
 D-066,Ballarat Tramway Museum,Australia,Ballarat,https://btm.org.au,Wikipedia List of heritage railways in Australia,searched,1,0,Exhibits page gives years only.,2026-12-22
 D-067,Bendigo Tramways,Australia,Bendigo,https://www.bendigotramways.com,Wikipedia List of heritage railways in Australia,searched,1,4,,2026-12-22
 D-068,Bellarine Railway,Australia,Queenscliff,,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -332,7 +332,7 @@ D-330,Museu Ferroviario de Indaiatuba,Brazil,Indaiatuba,,whichmuseum.co.uk Brazi
 D-331,Fazenda Sao Bernardino,Brazil,Nova Iguacu,,whichmuseum.co.uk Brazil,not searched,,0,,
 D-332,Museu Etno-Arqueologico,Brazil,Itajai,,whichmuseum.co.uk Brazil,not searched,,0,,
 D-333,Mina de Visitacao Octavio Fontana,Brazil,Criciuma,,whichmuseum.co.uk Brazil,not searched,,0,,
-D-334,ABPF Associacao Brasileira de Preservacao Ferroviaria (Viacao Ferrea Campinas-Jaguariuna),Brazil,Campinas,https://www.abpf.com.br,"web search result (ABPF, Wikipedia)",partly,1,1,Station pages; more stations to read.,2026-12-22
+D-334,ABPF Associacao Brasileira de Preservacao Ferroviaria (Viacao Ferrea Campinas-Jaguariuna),Brazil,Campinas,https://www.abpf.com.br,"web search result (ABPF, Wikipedia)",partly,3,1,Station pages; more stations to read. Anhumas and Marcelino Ramos pages failed to load (client error).,2026-12-22
 D-335,Museo Nacional Ferroviario Pablo Neruda,Chile,Temuco,,Wikipedia List of railway museums; International Steam Pages Americas,not searched,,0,,
 D-336,Museo Ferroviario de Santiago,Chile,Santiago,,Wikipedia List of railway museums; International Steam Pages Americas,not searched,,0,,
 D-337,Museo Casa de Maquinas de Baquedano,Chile,Baquedano,,International Steam Pages Americas,not searched,,0,,
@@ -342,4 +342,4 @@ D-340,Sapucai workshops,Paraguay,Sapucai,,International Steam Pages Americas,not
 D-341,Museo Nacional Ferroviario,Peru,Tacna,,International Steam Pages Americas,not searched,,0,,
 D-342,Museo del Transporte,Venezuela,Caracas,,International Steam Pages Americas,not searched,,0,,
 D-343,Museo Ferroviario / Centro Interpretativo Penarol,Uruguay,Montevideo,,web search result (Montevideo city site),not searched,,0,,
-D-344,Melbourne Tram Museum,Australia,"Hawthorn, Melbourne",https://hawthorntramdepot.org.au,web search result (own site),partly,1,1,One of many papers read.,2026-12-22
+D-344,Melbourne Tram Museum,Australia,"Hawthorn, Melbourne",https://hawthorntramdepot.org.au,web search result (own site),partly,3,5,One of many papers read.,2026-12-22

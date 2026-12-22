@@ -17,7 +17,7 @@ C-015,Muzeum Českých drah,Czech Republic,Lužná u Rakovníka,,Wikipedia: List
 C-016,Národní technické muzeum,Czech Republic,Prague,,Wikipedia: List of railway museums,not searched,0,0,,
 C-017,Železniční muzeum KHKD,Czech Republic,Kněževes,,Wikipedia: List of railway museums,not searched,0,0,,
 C-018,Železniční muzeum výtopna Jaroměř,Czech Republic,Jaroměř,https://www.vytopnajaromer.cz,Wikipedia: List of railway museums,partly,2,7,"13-part town railway history: parts III and XIII read, eleven parts left (see leads)",2026-12-22
-C-019,Muzeum ozubnicové dráhy,Czech Republic,Kořenov,,Wikipedia: List of railway museums,not searched,0,0,,
+C-019,Muzeum ozubnicové dráhy,Czech Republic,Kořenov,https://www.zubacka.cz,Wikipedia: List of railway museums,searched,1,4,,2026-12-22
 C-020,Danmarks Jernbanemuseum,Denmark,Odense,https://www.jernbanemuseet.dk,Wikipedia: List of railway museums,searched,3,4,school and history PDFs,2026-12-22
 C-021,Djurslands Jernbanemuseum,Denmark,Ryomgård,,Wikipedia: List of railway museums,not searched,0,0,,
 C-022,Magyar Vasúttörténeti Park,Hungary,Budapest,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -40,7 +40,7 @@ C-038,Noord-Nederlands Trein & Tram Museum,Netherlands,Zuidbroek,,Wikipedia: Lis
 C-039,Het Spoorwegmuseum,Netherlands,Utrecht,,Wikipedia: List of railway museums,not searched,0,0,,
 C-040,Stoom Stichting Nederland,Netherlands,Rotterdam,,Wikipedia: List of railway museums,not searched,0,0,,
 C-041,Stoomtrein Goes-Borsele,Netherlands,Goes,,Wikipedia: List of railway museums,not searched,0,0,,
-C-042,Museumstoomtram Hoorn-Medemblik,Netherlands,Hoorn,,Wikipedia: List of railway museums,not searched,0,0,,
+C-042,Museumstoomtram Hoorn-Medemblik,Netherlands,Hoorn,https://www.stoomtram.nl,Wikipedia: List of railway museums,searched,1,2,,2026-12-22
 C-043,Stoomtrein Katwijk Leiden (Valkenburgse Meer),Netherlands,Katwijk,,Wikipedia: List of railway museums,not searched,0,0,,
 C-044,Veluwsche Stoomtrein Maatschappij,Netherlands,Beekbergen,,Wikipedia: List of railway museums,not searched,0,0,,
 C-045,Zuid-Limburgse Stoomtrein Maatschappij,Netherlands,Simpelveld,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -93,7 +93,7 @@ C-091,Jädraås-Tallås Järnväg,Sweden,Jädraås,,Wikipedia: List of railway m
 C-092,Kristianstad Järnvägsmuseum (Regionmuseet),Sweden,Kristianstad,,Wikipedia: List of railway museums,not searched,0,0,,
 C-093,Landeryds Järnvägsmuseum,Sweden,Landeryd,,Wikipedia: List of railway museums,not searched,0,0,,
 C-094,Nässjö Järnvägsmuseum,Sweden,Nässjö,,Wikipedia: List of railway museums,not searched,0,0,,
-C-095,Nora Bergslags Veteran-Jernväg,Sweden,Nora,,Wikipedia: List of railway museums,not searched,0,0,,
+C-095,Nora Bergslags Veteran-Jernväg,Sweden,Nora,https://www.nbvj.se,Wikipedia: List of railway museums,searched,1,7,,2026-12-22
 C-096,Norrbottens Järnvägsmuseum,Sweden,Luleå,,Wikipedia: List of railway museums,not searched,0,0,,
 C-097,Nynäshamns Järnvägsmuseum,Sweden,Nynäshamn,,Wikipedia: List of railway museums,not searched,0,0,,
 C-098,Järnvägens Museum,Sweden,Ängelholm,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -161,7 +161,7 @@ C-159,Osnabrücker Dampflokfreunde Piesberg,Germany,Osnabrück,,Wikipedia: List 
 C-160,Museumseisenbahn Minden,Germany,Minden,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-161,Museumseisenbahn Hamm,Germany,Hamm,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-162,Gruben- und Feldbahnmuseum Zeche Theresia,Germany,Witten,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-163,Lokschuppen Hochdahl,Germany,Erkrath,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-163,Lokschuppen Hochdahl,Germany,Erkrath,https://www.lokschuppen-hochdahl.de,Wikipedia: List of railway museums / in Germany,searched,1,1,,2026-12-22
 C-164,Eisenbahnmuseum Alter Bahnhof Lette,Germany,Coesfeld-Lette,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-165,Westfälisches Eisenbahnmuseum,Germany,Münster,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-166,Eisenbahnmuseum Metelen Land,Germany,Metelen,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -246,7 +246,7 @@ C-244,Rallarmuseet Finse,Norway,Finse,,de.wikivoyage: Eisenbahnmuseen in Europa,
 C-245,Flåmsbanamuseet,Norway,Flåm,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
 C-246,Tjuls Järnvägsmuseum,Sweden,Gotlands Tofta,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
 C-247,Malta Railway Museum,Malta,Attard,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
-C-248,Museu Nacional Ferroviário,Portugal,Entroncamento,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
+C-248,Museu Nacional Ferroviário,Portugal,Entroncamento,https://www.fmnf.pt,de.wikivoyage: Eisenbahnmuseen in Europa,searched,1,0,backs record 81-027,2026-12-22
 C-249,Railway Museum of Athens,Greece,Athens,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
 C-250,Muzeul CFR,Romania,Bucharest,https://cfr.ro,de.wikivoyage: Eisenbahnmuseen in Europa,searched,1,2,museum page sits on the railway company site,2026-12-22
 C-251,Bahnmuseum Albula,Switzerland,Bergün,,Wikipedia: List of railway museums in Switzerland,not searched,0,0,,
@@ -344,7 +344,7 @@ C-342,Chemin de fer touristique de la vallée de l'Aa,France,Arques,,techno-scie
 C-343,Chemin de fer de la vallée de l'Eure,France,Pacy-sur-Eure,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-344,Train touristique du Cotentin,France,Barneville-Carteret,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-345,Train touristique Étretat-Pays de Caux,France,Étretat,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
-C-346,Chemin de fer de la baie de Somme,France,Saint-Valery-sur-Somme,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
+C-346,Chemin de fer de la baie de Somme,France,Saint-Valery-sur-Somme,https://www.chemindefer-baiedesomme.fr,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),searched,1,6,,2026-12-22
 C-347,P'tit train de la Haute Somme (Froissy-Dompierre),France,Froissy,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-348,Chemin de fer touristique du Vermandois,France,Saint-Quentin,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-349,P'tit train de Saint-Trojan,France,Île d'Oléron,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
@@ -356,7 +356,7 @@ C-354,Petit train de La Mure,France,La Mure,,techno-science.net: Liste des chemi
 C-355,Chemin de fer du Montenvers,France,Chamonix,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-356,Train de l'Ardèche (Chemin de fer du Vivarais),France,Tournon-sur-Rhône,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-357,Tramway du Mont-Blanc,France,Saint-Gervais-les-Bains,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
-C-358,Haags Openbaar Vervoer Museum,Netherlands,The Hague,,dutch-railway: museum trains and trams,not searched,0,0,,
+C-358,Haags Openbaar Vervoer Museum,Netherlands,The Hague,https://hovm.nl,dutch-railway: museum trains and trams,searched,2,9,,2026-12-22
 C-359,Stichting RoMeO,Netherlands,Rotterdam,,dutch-railway: museum trains and trams,not searched,0,0,,
 C-360,Cité du Train,France,Mulhouse,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,
 C-361,MTVS Musée des tramways à vapeur,France,Butry-sur-Oise / Crèvecœur,,"researcher knowledge, confirmed only where status is searched",not searched,0,0,,

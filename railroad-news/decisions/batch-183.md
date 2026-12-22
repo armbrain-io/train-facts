@@ -47,3 +47,12 @@ Records rest on museum web pages unless a report is listed.
 - 183-030: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The page places the work on 28 or 29 October 1867; 'yesterday' was worked back from a paper of 29 October, which is not certain.
 - 183-031: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. 
 - 183-032: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The words in square brackets were added by the journal.
+- 183-033: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. Event date taken as the day before printing; not stated in the part read, so treat as approximate.
+- 183-034: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The Enterprise was reprinting the Burlington Gazette, so the day is not known.
+- 183-035: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. 
+- 183-036: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. The original article mocks the delegates; write it from their side or neutrally. 'Ordinary clothes' paraphrases the page's note that no war costume was seen. The day of the visit is taken as the day of printing.
+- 183-037: Newspaper text read as reprinted by the Kansas Historical Society, not from the paper itself. K. & C. is as printed; the full name is not given.
+- no report from the time found: 183-038
+- no report from the time found: 183-039
+- 183-039: That the money was in the express car is not in the part read.
+- no report from the time found: 183-040

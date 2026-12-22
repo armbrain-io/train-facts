@@ -156,7 +156,7 @@ A-154,La Plata Train Station Museum,United States,"La Plata, Maryland",,Wikipedi
 A-155,Hagerstown Roundhouse Museum,United States,"Hagerstown, Maryland",,allabouttrains.substack.com museums,not searched,0,0,,
 A-156,Western Maryland Railway Historical Society,United States,"Union Bridge, Maryland",,allabouttrains.substack.com museums,not searched,0,0,,
 A-157,Bowie Railroad Museum,United States,"Bowie, Maryland",,genordell.com railroad museums,not searched,0,0,,
-A-158,Berkshire Scenic Railway Museum,United States,"Lenox, Massachusetts",,Wikipedia: List of railway museums; american-rails.com museums; allabouttrains.substack.com museums,not searched,0,0,,
+A-158,Berkshire Scenic Railway Museum,United States,"Lenox, Massachusetts",https://www.berkshiretrains.org,Wikipedia: List of railway museums; american-rails.com museums; allabouttrains.substack.com museums,partly,0,0,site search only,2026-12-22
 A-159,Shelburne Falls Trolley Museum,United States,"Shelburne Falls, Massachusetts",https://www.sftm.org,Wikipedia: List of railway museums; american-rails.com museums,searched,1,0,years only,2026-12-22
 A-160,Edaville,United States,"Carver, Massachusetts",,american-rails.com museums,not searched,0,0,,
 A-161,Amherst Railway Society,United States,"Amherst, Massachusetts",,genordell.com railroad museums,not searched,0,0,,
@@ -213,7 +213,7 @@ A-211,Belton Grandview & Kansas City Railroad,United States,"Belton, Missouri",,
 A-212,Southwest Missouri Electric Railway Association,United States,"Webb City, Missouri",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-213,Harlowton Depot Museum,United States,"Harlowton, Montana",,Wikipedia: List of railway museums; american-rails.com museums,not searched,0,0,,
 A-214,Livingston Depot Center,United States,"Livingston, Montana",https://www.livingstondepot.org,Wikipedia: List of railway museums; american-rails.com museums,partly,0,0,site search only,2026-12-22
-A-215,Historical Museum at Fort Missoula,United States,"Missoula, Montana",,american-rails.com museums,not searched,0,0,,
+A-215,Historical Museum at Fort Missoula,United States,"Missoula, Montana",https://fortmissoulamuseum.org,american-rails.com museums,partly,0,0,site search only,2026-12-22
 A-216,Alder Gulch Shortline Railroad,United States,"Virginia City, Montana",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-217,Durham Museum,United States,"Omaha, Nebraska",,american-rails.com museums,not searched,0,0,,
 A-218,Kenefick Park,United States,"Omaha, Nebraska",,american-rails.com museums,not searched,0,0,,2026-12-22
@@ -231,8 +231,8 @@ A-229,Silver Lake Railroad,United States,"Madison, New Hampshire",,Wikipedia: Li
 A-230,Black River & Western Railroad,United States,"Ringoes, New Jersey",,Wikipedia: List of railway museums,not searched,0,0,,
 A-231,Delaware River Railroad Excursions,United States,"Phillipsburg, New Jersey",,Wikipedia: List of railway museums,not searched,0,0,,
 A-232,Friar Mountain Model Railroad Museum,United States,"Sparta, New Jersey",,Wikipedia: List of railway museums,not searched,0,0,,
-A-233,Maywood Station Museum,United States,"Maywood, New Jersey",,Wikipedia: List of railway museums; american-rails.com museums,not searched,0,0,,
-A-234,New Jersey Museum of Transportation,United States,"Wall, New Jersey",,Wikipedia: List of railway museums; american-rails.com museums,not searched,0,0,,
+A-233,Maywood Station Museum,United States,"Maywood, New Jersey",https://www.maywoodstation.com,Wikipedia: List of railway museums; american-rails.com museums,partly,0,0,site search only,2026-12-22
+A-234,New Jersey Museum of Transportation,United States,"Wall, New Jersey",https://njmt.org,Wikipedia: List of railway museums; american-rails.com museums,searched,1,0,sunken engines: dates only approximate,2026-12-22
 A-235,North Pemberton Railroad Station Museum,United States,"Pemberton, New Jersey",,Wikipedia: List of railway museums,not searched,0,0,,
 A-236,Northlandz,United States,"Flemington, New Jersey",,Wikipedia: List of railway museums,not searched,0,0,,
 A-237,Whippany Railway Museum,United States,"Whippany, New Jersey",https://whippanyrailwaymuseum.net,Wikipedia: List of railway museums; american-rails.com museums; allabouttrains.substack.com museums,partly,0,0,site search only,2026-12-22
@@ -255,7 +255,7 @@ A-253,Catskill Mountain Railroad,United States,"Kingston, New York",,Wikipedia: 
 A-254,Cooperstown & Charlotte Valley Railroad,United States,"Cooperstown, New York",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-255,Delaware & Ulster Railroad,United States,"Arkville, New York",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-256,North Carolina Railroad Museum / New Hope Valley Railway,United States,"Bonsal, North Carolina",,Wikipedia: List of railway museums,not searched,0,0,,
-A-257,North Carolina Transportation Museum,United States,"Spencer, North Carolina",https://www.nctransportationmuseum.org,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,partly,0,0,site search only,2026-12-22
+A-257,North Carolina Transportation Museum,United States,"Spencer, North Carolina",https://www.nctransportationmuseum.org,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,searched,1,0,shop building dates only,2026-12-22
 A-258,Wilmington Railroad Museum,United States,"Wilmington, North Carolina",https://www.wrrm.org,Wikipedia: List of railway museums; allabouttrains.substack.com museums,searched,2,8,railroad police exhibit file,2026-12-22
 A-259,National Railroad Museum and Hall of Fame,United States,"Hamlet, North Carolina",,genordell.com railroad museums,not searched,0,0,,
 A-260,North Dakota State Railroad Museum,United States,"Mandan, North Dakota",,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums,not searched,0,0,,
@@ -339,10 +339,10 @@ A-337,Grapevine Vintage Railroad,United States,"Grapevine, Texas",,Wikipedia: Li
 A-338,Historic Jefferson Railway,United States,"Jefferson, Texas",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-339,Golden Spike National Historical Park,United States,"Promontory, Utah",https://www.nps.gov/gosp/,Wikipedia: List of railway museums; american-rails.com museums,partly,1,0,history index only,2026-12-22
 A-340,Tie Fork Rest Area,United States,"Tucker, Utah",,Wikipedia: List of railway museums,not searched,0,0,,
-A-341,Tooele Valley Museum,United States,"Tooele, Utah",,Wikipedia: List of railway museums; genordell.com railroad museums,not searched,0,0,,
+A-341,Tooele Valley Museum,United States,"Tooele, Utah",https://museum.tooelecity.gov,Wikipedia: List of railway museums; genordell.com railroad museums,partly,0,0,site search only,2026-12-22
 A-342,Utah State Railroad Museum (Ogden Union Station),United States,"Ogden, Utah",https://www.ogdencity.gov/2713/Utah-State-Railroad-Museum,Wikipedia: List of railway museums; american-rails.com museums; allabouttrains.substack.com museums,searched,1,1,,2026-12-22
 A-343,Western Mining and Railroad Museum,United States,"Helper, Utah",,Wikipedia: List of railway museums,not searched,0,0,,
-A-344,Shelburne Museum,United States,"Shelburne, Vermont",,american-rails.com museums,not searched,0,0,,
+A-344,Shelburne Museum,United States,"Shelburne, Vermont",https://shelburnemuseum.org,american-rails.com museums,partly,0,0,site search only,2026-12-22
 A-345,Rappahannock Railroad Museum,United States,"Fredericksburg, Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
 A-346,Richmond Railroad Museum,United States,"Richmond, Virginia",,Wikipedia: List of railway museums; allabouttrains.substack.com museums,not searched,0,0,,
 A-347,Virginia Museum of Transportation,United States,"Roanoke, Virginia",https://vmt.org,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums,partly,0,0,site search found nothing,2026-12-22
@@ -392,11 +392,11 @@ A-390,Camp Five / Lumberjack Steam Train,United States,"Laona, Wisconsin",,Wikip
 A-391,Cheyenne Depot Museum,United States,"Cheyenne, Wyoming",https://www.cheyennedepotmuseum.org,Wikipedia: List of railway museums; american-rails.com museums,searched,1,0,years only,2026-12-22
 A-392,Douglas Railroad Interpretive Center,United States,"Douglas, Wyoming",,american-rails.com museums,not searched,0,0,,
 A-393,Laramie Railroad Depot Museum,United States,"Laramie, Wyoming",,american-rails.com museums,not searched,0,0,,
-A-394,Stumptown Historical Society depot museum,United States,"Whitefish, Montana",,american-rails.com/mtrrms.html,not searched,0,0,,
+A-394,Stumptown Historical Society depot museum,United States,"Whitefish, Montana",https://www.stumptownhistoricalsociety.org,american-rails.com/mtrrms.html,searched,2,5,,2026-12-22
 A-395,Harrington Railroad Tower Museum,United States,"Harrington, Delaware",,american-rails.com/delrrms.html,not searched,0,0,,
 A-396,Felton Railroad Station,United States,"Felton, Delaware",,american-rails.com/delrrms.html,not searched,0,0,,
 A-397,Selbyville Museum,United States,"Selbyville, Delaware",,american-rails.com/delrrms.html,not searched,0,0,,
-A-398,Kansas Museum of History,United States,"Topeka, Kansas",https://www.kansashistory.gov,american-rails.com/ksrailmsms.html,partly,3,6,Kansas Historical Society journal pages; many more Bypaths columns to read,2026-12-22
+A-398,Kansas Museum of History,United States,"Topeka, Kansas",https://www.kansashistory.gov,american-rails.com/ksrailmsms.html,partly,9,14,Kansas Historical Society journal pages; more Bypaths columns remain,2026-12-22
 A-399,Heart of the Heartlands,United States,"Scammon, Kansas",,american-rails.com/ksrailmsms.html,not searched,0,0,,
 A-400,Kingman Santa Fe Depot,United States,"Kingman, Kansas",,american-rails.com/ksrailmsms.html,not searched,0,0,,
 A-401,Cody Park Railroad Museum,United States,"North Platte, Nebraska",,american-rails.com/nerrms.html,not searched,0,0,,

@@ -30,3 +30,8 @@
 - no report from the time found: 212-028 (rests on the museum page). The page does not state the day of the hatpin incident outright; it tells it with the march of 2 February.
 - no report from the time found: 212-029 (rests on the museum page). 
 - no report from the time found: 212-030 (rests on the museum page). 
+- no report from the time found: 212-031 (rests on the museum page). 
+- no report from the time found: 212-032 (rests on the museum page). "A month later" counted from the stone-laying of 24 May 1905.
+- no report from the time found: 212-033 (rests on the museum page). 
+- no report from the time found: 212-034 (rests on the museum page). 
+- no report from the time found: 212-035 (rests on the museum page). Filed under storm as the nearest type for a natural disaster.
