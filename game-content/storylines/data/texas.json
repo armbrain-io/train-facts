@@ -1,0 +1,1189 @@
+[
+ {
+  "storyline_id": "SL-texas-01",
+  "kind": "campaign",
+  "title": "The Five Million Dollar Charter",
+  "premise": "In the first months of the Republic of Texas, one company is chartered to join the Rio Grande to the Sabine by water and rail, and to run a bank. It offers its shares widely, and a Houston editor sets out to destroy it. Its charter never builds a railroad. Two years after that quarrel, a smaller Houston company tries again with a shorter line and a full slate of officers.",
+  "link_basis": "The first three records name the same company, the Texas Rail Road, Navigation and Banking Company. The fourth is a different company, chartered by the same republic's congress and also meeting at Houston; the records do not tie the two together.",
+  "record_ids": [
+   "01-019",
+   "01-020",
+   "01-021",
+   "01-022"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "01-019": "16ee0c5423",
+   "01-020": "cb876217f1",
+   "01-021": "78361fc7ac",
+   "01-022": "5430b81224"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "01-019",
+    "card_id": "EC-01-019",
+    "beat": "President Sam Houston approves a charter for a railroad, canal and banking company that may raise five million dollars. The bank cannot open until a million in coin is paid in. Your rival project must now choose: seek a grand charter of its own, or ask for one short line and draw less notice."
+   },
+   {
+    "order": 2,
+    "record_id": "01-020",
+    "card_id": "EC-01-020",
+    "beat": "The directors invite ordinary Texans to buy shares for ten per cent down in gold, silver or United States Bank bills, with a cap of fifty shares each. Decide how your own company sells stock: small lots that win friends, or big blocks that bring in coin faster."
+   },
+   {
+    "order": 3,
+    "record_id": "01-021",
+    "card_id": "EC-01-021",
+    "beat": "Editor Francis Moore, Jr. attacks the charter as a dangerous monopoly and prints it on a separate slip for readers to pass around. The same issue carries the company's own share notice. Your line must decide whether to defend big charters, stay silent, or give up some privileges to calm the voters."
+   },
+   {
+    "order": 4,
+    "record_id": "01-022",
+    "card_id": "EC-01-022",
+    "beat": "Stockholders of the Houston and Brazos Rail Road meet and elect James Love president and Peter J. Menard treasurer. They have officers, but this record shows no track. You may back the smaller scheme with money, offer it a survey, or wait and watch."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Branch T. Archer",
+    "real": true,
+    "note": "President of the chartered company; one record prints him as B. T. Archer"
+   },
+   {
+    "name": "Francis Moore, Jr.",
+    "real": true,
+    "note": "Houston editor who campaigns against the charter"
+   },
+   {
+    "name": "James Love",
+    "real": true,
+    "note": "Elected president of the later Houston and Brazos company"
+   },
+   {
+    "name": "Tabitha Crane, stock clerk",
+    "real": false,
+    "note": "Invented character. Keeps the player's subscription book and warns when coin runs short. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Paper Empire: you win a sweeping charter but never raise the coin, and it lapses.",
+   "Short and Sure: a modest charter keeps the editors quiet and your survey party goes out first.",
+   "Charter Undone: voters send new representatives who strip your company of its bank."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-02",
+  "kind": "rivalry",
+  "title": "Two Roads Woo the Planters",
+  "premise": "The Harrisburg road lands the first locomotive in Texas and soon has to sell itself, county by county, against the Red River road and its president, Paul Bremond. Generals and presidents ride the same planter country asking for the same money. The Harrisburg road reaches Richmond by early 1856.",
+  "link_basis": "All five records concern the Buffalo Bayou, Brazos and Colorado (the Harrisburg road). Two of them name the rival Galveston and Red River road and Paul Bremond as competitors for the same stock.",
+  "record_ids": [
+   "01-024",
+   "01-001",
+   "01-002",
+   "01-026",
+   "01-025"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "01-024": "6dd9a5dc1a",
+   "01-001": "9091d5af73",
+   "01-002": "cf11762612",
+   "01-026": "635f1c0ed3",
+   "01-025": "019d2f0a99"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "01-024",
+    "card_id": "EC-01-024",
+    "beat": "Galveston gives General Sidney Sherman a dinner because a locomotive, iron and supplies have arrived for his road, the first in Texas. No track is down. Fame has come before mileage: spend it now on selling stock, or save it for the day the engine moves."
+   },
+   {
+    "order": 2,
+    "record_id": "01-001",
+    "card_id": "EC-01-001",
+    "beat": "The engine at Harrisburg is put under steam on Christmas Eve, and its whistle echoes the steamboats on the bayou. Grading of 20 miles is done and a ship with rails has reached Galveston. Choose whether to rush track-laying or first show the engine off to investors."
+   },
+   {
+    "order": 3,
+    "record_id": "01-002",
+    "card_id": "EC-01-002",
+    "beat": "A public meeting in Washington County backs the Harrisburg line after a speech by General Hugh McLeod. Paul Bremond of the Red River road had worked the same towns shortly before. Win the room: offer a depot, a lower freight rate, or seats on your board."
+   },
+   {
+    "order": 4,
+    "record_id": "01-026",
+    "card_id": "EC-01-026",
+    "beat": "The Harrisburg men return from a tour of four counties, and a rumor that the rival has bought them out is laughed off. Captain Todd is ill from hard travel, and building waits on the end of the yellow fever. Decide how to spend an idle season: more meetings, more iron, or care for your crews."
+   },
+   {
+    "order": 5,
+    "record_id": "01-025",
+    "card_id": "EC-01-025",
+    "beat": "Richmond plans a free dinner for the people who built the railroad to its door, with former president Mirabeau Lamar as speaker. The town hopes for five to ten thousand guests; the true crowd is not known. Pay for extra cars and cheap fares, or keep the freight moving."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Sidney Sherman",
+    "real": true,
+    "note": "General honored for bringing in the engine; also on the 1853 stock tour"
+   },
+   {
+    "name": "Hugh McLeod",
+    "real": true,
+    "note": "General who speaks for the Harrisburg road in both 1853 records"
+   },
+   {
+    "name": "Paul Bremond",
+    "real": true,
+    "note": "President of the rival Red River road"
+   },
+   {
+    "name": "Asa Pettibone, planter",
+    "real": false,
+    "note": "Invented character. Owns the land both player and rival want to cross, and changes terms at each meeting. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Every Courthouse Won: four counties subscribe and your line needs no outside loan.",
+   "Split County: both roads get half the money, and neither can finish on time.",
+   "Joint Junction: you and your rival agree to meet at one depot and share the planters' trade."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-03",
+  "kind": "campaign",
+  "title": "The Sugar Road and the Unpaid Warrant",
+  "premise": "Planters of the Brazoria sugar country want a railroad. They get a charter over the protests of rival roads, buy the short Houston Tap, and find iron in spite of a damaging rumor. Then the state treasurer refuses to pay their loan, even though two commissioners signed the warrant and the governor approved it. The road opens anyway, and the argument goes on in court and in print.",
+  "link_basis": "All nine records name the Houston Tap or the Houston Tap and Brazoria road it became part of. A later note in one record says the city sold the finished Tap to the Brazoria company. Two records share the same treasury loan dispute.",
+  "record_ids": [
+   "01-008",
+   "01-009",
+   "01-012",
+   "01-007",
+   "01-015",
+   "01-016",
+   "01-010",
+   "01-030",
+   "02-002"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "01-008": "9bf7619369",
+   "01-009": "cae21ec22a",
+   "01-012": "1b87277a95",
+   "01-007": "39fdc81070",
+   "01-015": "6bac4370ba",
+   "01-016": "9dd994769d",
+   "01-010": "6a3b2376ca",
+   "01-030": "30e89a5ee8",
+   "02-002": "a45ce1d155"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "01-008",
+    "card_id": "EC-01-008",
+    "beat": "Planters gather at Sandy Point to push the Tap road south to the Brazos. Thomas S. Lubbock comes from Houston to argue that the stock will pay and land will rise. Promise the planters a landing on the river, or promise only what you have money to build."
+   },
+   {
+    "order": 2,
+    "record_id": "01-009",
+    "card_id": "EC-01-009",
+    "beat": "A crowded Independence Day meeting at Columbia votes to ask for a charter. Friends of other companies want the same state loan money and fight it in the legislature, but the charter is granted. Send a lobbyist, trade away a branch line, or let the crowd's petition speak."
+   },
+   {
+    "order": 3,
+    "record_id": "01-012",
+    "card_id": "EC-01-012",
+    "beat": "Houston's quarrel with the Harrisburg railroad over the Tap line is settled, clearing the way to finish the short link to its rival's track. Settle early and share the junction, or hold out and pay for a separate line."
+   },
+   {
+    "order": 4,
+    "record_id": "01-007",
+    "card_id": "EC-01-007",
+    "beat": "A Houston editor rides the short Tap out to its junction and watches two trains race in over the prairie from different directions. He reports little jolting. The line's own passenger car has not come: borrow one, run on flat cars, or wait and lose the season."
+   },
+   {
+    "order": 5,
+    "record_id": "01-015",
+    "card_id": "EC-01-015",
+    "beat": "Agents reach New York for iron and meet a rumor that their road cannot get the state loan. Dealers ask far above the cash price. Merchants in Houston, Galveston and New York lend the money, and 2,000 tons are bought. The rumor's source is never named. Pay the high price, borrow from friends, or go home empty."
+   },
+   {
+    "order": 6,
+    "record_id": "01-016",
+    "card_id": "EC-01-016",
+    "beat": "The record gives only the year. Two of three commissioners sign a $150,000 loan warrant and the governor approves it, but the state treasurer will not pay because he does not think the road is entitled to it. Keep building on credit, halt the crews, or take the matter to law."
+   },
+   {
+    "order": 7,
+    "record_id": "01-010",
+    "card_id": "EC-01-010",
+    "beat": "The first 25 miles open to Sandy Point after an epidemic at Galveston made it hard to find men to unload the iron. Sugar, molasses and cotton start to move. Set your first rates: low to fill the cars, or high to cover the missing loan."
+   },
+   {
+    "order": 8,
+    "record_id": "01-030",
+    "card_id": "EC-01-030",
+    "beat": "Treasurer C. H. Randolph writes to a Houston paper to defend his refusal. He says he offered to let a court settle the whole matter and the company would not agree. Answer in print, accept a full trial, or drop the claim and look for private money."
+   },
+   {
+    "order": 9,
+    "record_id": "02-002",
+    "card_id": "EC-02-002",
+    "beat": "James Whalen falls from a moving car near Sandy Point and loses his left arm under the wheels. The record does not say if he lived. The trains are running, and safety is now your problem: pay for rails and steps on the cars, or keep the schedule and take the risk."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Thomas S. Lubbock",
+    "real": true,
+    "note": "Speaks for the extension in 1856. The 1858 record names an agent called only Lubbock, who may or may not be the same man"
+   },
+   {
+    "name": "C. H. Randolph",
+    "real": true,
+    "note": "State treasurer who defends his refusal in 1860; the 1859 record gives only his office"
+   },
+   {
+    "name": "Delphine Ware, purchasing agent",
+    "real": false,
+    "note": "Invented character. Buys the player's iron and tracks what each rumor adds to the price. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Paid at Last: a court rules on the whole case and your loan warrant is honored.",
+   "Built Without It: merchants' credit carries the road, and you owe favors in three cities.",
+   "Rust in the Cane: the money runs out short of the river and the sugar goes by boat."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-04",
+  "kind": "campaign",
+  "title": "The Central Goes North",
+  "premise": "The Houston and Texas Central moves up the prairie one railhead at a time. A town springs up at Cypress, an editor rides out for hot coffee and crackers, and a month's cargo list shows what a frontier line carries. Hempstead throws a barbecue at fifty miles. In 1873 the road reaches Denison and joins the line from the north.",
+  "link_basis": "All five records name the Houston and Texas Central (one prints it as the Houston and Red River). They follow its end of track from Cypress to Hempstead to Denison.",
+  "record_ids": [
+   "01-013",
+   "01-014",
+   "01-036",
+   "01-004",
+   "03-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "01-013": "ab7a2f7818",
+   "01-014": "1a8ccdb9da",
+   "01-036": "435c42099d",
+   "01-004": "e6fd6c4698",
+   "03-001": "c146329170"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "01-013",
+    "card_id": "EC-01-013",
+    "beat": "A town is rising at the end of the first 25 miles of track, with a two-story hotel and a stable for about 100 horses nearly done. Buy town lots now, build your own warehouse, or push on before the merchants settle in."
+   },
+   {
+    "order": 2,
+    "record_id": "01-014",
+    "card_id": "EC-01-014",
+    "beat": "An editor with a carpet bag rides to Cypress at 18 miles an hour, then changes to a stagecoach. He finds hot coffee, crackers and cheese at the railhead. Good press is cheap here: open an eating house, or run a faster coach link to the towns beyond."
+   },
+   {
+    "order": 3,
+    "record_id": "01-036",
+    "card_id": "EC-01-036",
+    "beat": "The Central prints a list of all it carried in one month. Outbound cars take anvils, millstones and a printing press; inbound ones bring cotton, deer skins, pecans, a box of goats and one cow with her calf. Passengers earn more than freight either way. Choose your next car: a coach or a boxcar."
+   },
+   {
+    "order": 4,
+    "record_id": "01-004",
+    "card_id": "EC-01-004",
+    "beat": "Crowds ride from Houston to Hempstead to mark 50 miles in running order, with speeches, a barbecue and a military band. Put on free trains and win the counties ahead, or sell tickets and buy iron."
+   },
+   {
+    "order": 5,
+    "record_id": "03-001",
+    "card_id": "EC-03-001",
+    "beat": "The first Texas Central train pulls into Denison at seven in the evening and closes the link with the M. K. & T. The local paper notes that nobody made a speech and nobody drank whisky. Your track now meets a northern road: share the depot, or fight over the through traffic."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Houston and Texas Central",
+    "real": true,
+    "note": "The company itself, moving its railhead north"
+   },
+   {
+    "name": "Lewis Kosse",
+    "real": true,
+    "note": "Named in the April 1857 traffic record"
+   },
+   {
+    "name": "Orrin Fogg, railhead cook",
+    "real": false,
+    "note": "Invented character. Moves his coffee tent each time the end of track moves and brings the player gossip. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Rail's End City: your railhead town outgrows the place you were building toward.",
+   "The Quiet Link: you join the northern road first and own the through freight.",
+   "Tent Town: the track moves on and the hotel you paid for stands empty."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-05",
+  "kind": "recurring-character",
+  "title": "The Central in the Dock",
+  "premise": "The same railroad that throws a barbecue also keeps landing in the news for the wrong reasons: a cotton fire, a lawsuit by a poor man, stockholders crying foul over an election, and two trains off the track in a few weeks. Each time the company must decide how to answer for itself in public.",
+  "link_basis": "All five records name the Houston and Texas Central, called the Central road, and each is a complaint, a claim or an accident between 1857 and 1860. The records do not say that one led to another.",
+  "record_ids": [
+   "01-034",
+   "01-038",
+   "01-032",
+   "01-003",
+   "01-029"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "01-034": "c189889231",
+   "01-038": "05b62fedf4",
+   "01-032": "9e9b59d5c1",
+   "01-003": "964b3ad2b2",
+   "01-029": "1032e31038"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "01-034",
+    "card_id": "EC-01-034",
+    "beat": "Eighteen bales of cotton burn on a freight car that was carelessly covered. The first report puts the loss at $1,000. The company pays within three days and the paper praises it. Pay fast and buy covers for every car, or dispute the bill and save the cash."
+   },
+   {
+    "order": 2,
+    "record_id": "01-038",
+    "card_id": "EC-01-038",
+    "beat": "James Burke, a poor man, wins his suit against the Central, and then the judge throws out the verdict and orders a new trial. How the second trial ended is not known. Offer Burke's case a settlement, or let your lawyers go again and see what the town thinks."
+   },
+   {
+    "order": 3,
+    "record_id": "01-032",
+    "card_id": "EC-01-032",
+    "beat": "Stockholders accuse the men running the road of issuing about $350,000 of stock to swing an election of directors. Paul Bremond calls the charges false and says it was issued in good faith. The record does not settle it. Open your own books, call a new vote, or stand firm."
+   },
+   {
+    "order": 4,
+    "record_id": "01-003",
+    "card_id": "EC-01-003",
+    "beat": "A train leaves the track six miles above Hempstead and three cars are smashed. Several people are slightly hurt, and a Black man whose name the paper left out is hurt seriously, perhaps fatally. The paper blames a defect in a new car. Test every new car before use, or trust the builder."
+   },
+   {
+    "order": 5,
+    "record_id": "01-029",
+    "card_id": "EC-01-029",
+    "beat": "Cars leave the track a little south of Navasota. The train is late and nobody is hurt. The paper gives it three lines. A near miss is a cheap warning: close the line for a day and walk the track, or keep running."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Paul Bremond",
+    "real": true,
+    "note": "Answers for the road and denies the stock charges in 1858"
+   },
+   {
+    "name": "James Burke",
+    "real": true,
+    "note": "Man whose verdict against the road was set aside"
+   },
+   {
+    "name": "Prudence Hale, claims clerk",
+    "real": false,
+    "note": "Invented character. Handles every complaint against the player's line and keeps score of the town's goodwill. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "The Open Ledger: you publish the stock book and the next election is quiet.",
+   "Paid in Three Days: quick claims make your line the shippers' favorite, at a cost.",
+   "A Jury of Neighbors: too many slow answers, and every local case goes against you."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-06",
+  "kind": "campaign",
+  "title": "Rails to the Island",
+  "premise": "The Galveston, Houston and Henderson must get trains from Houston to an island port. The first 25 miles go down on the mainland, the city votes for a bridge, and in 1860 cannon greet the first cars across it. Then the line learns what its new traffic brings: fast news, supper parties, soldiers and stray cattle.",
+  "link_basis": "All seven records name the Galveston, Houston and Henderson railroad. Several also mention the bridge to Galveston.",
+  "record_ids": [
+   "01-037",
+   "01-006",
+   "01-028",
+   "01-011",
+   "01-027",
+   "02-003",
+   "02-004"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "01-037": "27a7c83862",
+   "01-006": "1ef2b893a6",
+   "01-028": "8d4fde989d",
+   "01-011": "5db43da5d5",
+   "01-027": "15b6a0f607",
+   "02-003": "475b8e07b3",
+   "02-004": "f6cabc44a5"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "01-037",
+    "card_id": "EC-01-037",
+    "beat": "The first 25 miles are finished on the last day of April, but the end of track is still some fifteen miles short of Houston and no regular trains run yet. Finish the inland gap first, or put your money toward the water."
+   },
+   {
+    "order": 2,
+    "record_id": "01-006",
+    "card_id": "EC-01-006",
+    "beat": "Galveston's council passes an ordinance for a railroad bridge from the island to Virginia Point and asks for bids. The city will do what the company needs. Accept the town's bridge and its conditions, or build your own and owe nobody."
+   },
+   {
+    "order": 3,
+    "record_id": "01-028",
+    "card_id": "EC-01-028",
+    "beat": "Cars roll over the new bridge for the first time and are met with artillery fire. A Houston paper jokingly calls the welcome affectionate. Run a free excursion to celebrate, or load the first train with paying freight."
+   },
+   {
+    "order": 4,
+    "record_id": "01-011",
+    "card_id": "EC-01-011",
+    "beat": "The Galveston cars reach Houston at half past three with passengers who left New Orleans only the day before. The editor boasts of having New Orleans papers in thirty-one and a half hours. Add a daily mail train, or team up with the night boat."
+   },
+   {
+    "order": 5,
+    "record_id": "01-027",
+    "card_id": "EC-01-027",
+    "beat": "A party of Houston Knights Templar takes the half past four train to Galveston for a lodge supper and rides home next morning. Onlookers are puzzled by them. Try evening fares and a late train, or keep your crews on day work."
+   },
+   {
+    "order": 6,
+    "record_id": "02-003",
+    "card_id": "EC-02-003",
+    "beat": "Two soldiers working on a water train fall under the cars at Dickinson's Bayou and are killed. One had tried to jump on a flat car after the train started and pulled a companion down. Set a rule that no train moves until everyone is aboard, even if it slows the water runs."
+   },
+   {
+    "order": 7,
+    "record_id": "02-004",
+    "card_id": "EC-02-004",
+    "beat": "Cattle on the track wreck an engine, tender and five platform cars above the bridge. No passenger is hurt. A Galveston paper says brakeman Henry Sholiboh died within minutes. Fence the line, slow the trains, or pay herders to keep the track clear."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Galveston, Houston and Henderson",
+    "real": true,
+    "note": "The railroad itself; two records print it with an ampersand"
+   },
+   {
+    "name": "Henry Sholiboh",
+    "real": true,
+    "note": "Brakeman named by the Galveston paper in 1865"
+   },
+   {
+    "name": "Captain Barnaby Quill, ferry owner",
+    "real": false,
+    "note": "Invented character. His boats lose trade when the bridge opens, so he bargains with the player for a share. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "The Island Express: day boats and night boats now run to your timetable.",
+   "Toll on the Tide: the city owns the bridge and raises what you pay to cross.",
+   "Fenced to the Sea: slower and dearer, but no train leaves the track again."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-07",
+  "kind": "rivalry",
+  "title": "Old Company, New Company",
+  "premise": "The Southern Pacific of Texas is auctioned at the Marshall courthouse while lawyers shout that the sale is illegal. Two companies then claim the same road and the same name. After nearly a year of lawsuits they sign a treaty, and by autumn the line is advertising for cotton.",
+  "link_basis": "All three records name the Southern Pacific (Texas) at Marshall. The first two name Dr. J. Fowlkes or Jeptha Fowlkes, very likely one man. This is the 1850s Texas company, not the later railroad from California.",
+  "record_ids": [
+   "01-031",
+   "01-040",
+   "01-033"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "01-031": "d7b26c314c",
+   "01-040": "50390f267f",
+   "01-033": "a3bbc14f01"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "01-031",
+    "card_id": "EC-01-031",
+    "beat": "A local character called Uncle Joe auctions the Southern Pacific for $40,000 as the stockholders' lawyers protest. A new company forms, but the old stockholders win a court order that stops it using the road. Bid on a bargain with a lawsuit attached, or fund the old owners and wait."
+   },
+   {
+    "order": 2,
+    "record_id": "01-040",
+    "card_id": "EC-01-040",
+    "beat": "The two companies sign an agreement and, for the document, call each other the Old Company and the New Company. The older one will get the road back by paying off the newer one in stages. Stage your own payments: small and long, or large and quick while cotton prices hold."
+   },
+   {
+    "order": 3,
+    "record_id": "01-033",
+    "card_id": "EC-01-033",
+    "beat": "The railroad says it will carry cotton from its railhead, a mile and a half short of Marshall, to Swanson's Landing for 75 cents a bale, storage and handling included. Build the last stretch into town now, or earn a season of freight money first."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Fowlkes",
+    "real": true,
+    "note": "Dr. J. Fowlkes in 1858, Jeptha Fowlkes in 1859; treated as one man, though the records do not prove it"
+   },
+   {
+    "name": "C. E. Hynson",
+    "real": true,
+    "note": "General superintendent who announces the cotton rates"
+   },
+   {
+    "name": "Posy Dunn, process server",
+    "real": false,
+    "note": "Invented character. Serves papers on whichever company the player backs and forgets which is which. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "One Name, One Road: the last payment is made and the old owners keep their railroad.",
+   "Sold Again: a payment is missed and Uncle Joe's step is crowded once more.",
+   "Landing King: river cotton pays so well that you never hurry into Marshall."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-08",
+  "kind": "campaign",
+  "title": "A Cot in the House, Crooked Track to Fort Worth",
+  "premise": "The Texas and Pacific's deadline to reach Fort Worth is tied to the end of the legislative session. A sick legislator is carried in to vote against going home, and the track is thrown down on a dirt road in time. Five years on, the same company is far to the west, meeting the Southern Pacific's Texas line in the desert and running trains into El Paso.",
+  "link_basis": "All five records name the Texas and Pacific Railway. Two describe the same Fort Worth deadline, and two describe the same El Paso connection.",
+  "record_ids": [
+   "03-007",
+   "03-006",
+   "03-013",
+   "03-016",
+   "03-015"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "03-007": "fb9277c3ed",
+   "03-006": "ed84b4a403",
+   "03-013": "9482e81e77",
+   "03-016": "3c885ed938",
+   "03-015": "3a571f8b1d"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "03-007",
+    "card_id": "EC-03-007",
+    "beat": "The deadline runs until the session ends, so Fort Worth's allies keep voting not to adjourn. General Darnell, too ill to walk in, is carried in on a cot each day. The House holds out for fifteen days. Spend favors to stretch the session, or spend money to speed the track."
+   },
+   {
+    "order": 2,
+    "record_id": "03-006",
+    "card_id": "EC-03-006",
+    "beat": "Engine No. 20 crosses into Fort Worth at 11:23 in the morning, over track thrown down on a dirt road to beat the deadline. Lay rough track and win the date, then pay to rebuild it, or build well and risk being late."
+   },
+   {
+    "order": 3,
+    "record_id": "03-013",
+    "card_id": "EC-03-013",
+    "beat": "The Southern Pacific's Texas company, building east, meets the Texas and Pacific at Sierra Blanca, giving El Paso its first rail link to the east. Two builders now share the desert. Agree to share the rails into town, or lay a costly second line beside them."
+   },
+   {
+    "order": 4,
+    "record_id": "03-016",
+    "card_id": "EC-03-016",
+    "beat": "Texas and Pacific trains begin running into El Paso on New Year's Day. Southern Pacific sleeping cars stop at Deming, where passengers for El Paso change to a Texas and Pacific sleeper. Bargain for a car that runs through, or make the change so pleasant that nobody minds."
+   },
+   {
+    "order": 5,
+    "record_id": "03-015",
+    "card_id": "EC-03-015",
+    "beat": "An eastbound freight is wrecked near Forney, destroying the engine and seven stock cars. Brakeman Nelson Allison is killed and two men are hurt, yet the line opens again by 3 a.m. Hurry the wreck crew, or hold trains until you know what went wrong."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "General Darnell",
+    "real": true,
+    "note": "The county's member in the House, carried in on a cot to vote"
+   },
+   {
+    "name": "W. R. Bell",
+    "real": true,
+    "note": "Conductor of the first train into Fort Worth"
+   },
+   {
+    "name": "Hattie Sorrel, track boss",
+    "real": false,
+    "note": "Invented character. Tells the player how long rushed track will last before it fails. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Beat the Gavel: the whistle blows inside the city limits before the House goes home.",
+   "Session Closed: the vote fails, the grant is lost, and private money must finish the line.",
+   "Shared Desert: one track, two companies, and a quarrel over every timetable."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-09",
+  "kind": "campaign",
+  "title": "Closing the Sunset Line",
+  "premise": "San Antonio greets its first railroad with a governor, a band and more than 8,000 people, four days after a carload of lumber got there first. The Southern Pacific reaches El Paso from the west, buys into the Texas company and builds to meet it. A silver spike near the Pecos joins the two halves.",
+  "link_basis": "Five records name the Galveston, Harrisburg and San Antonio or the Southern Pacific, which one record says bought into it. The records present the 1881 deal and the 1883 meeting as parts of one line.",
+  "record_ids": [
+   "03-009",
+   "03-008",
+   "03-010",
+   "03-018",
+   "03-014"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "03-009": "1d85a2baa1",
+   "03-008": "786b813f1d",
+   "03-010": "14723df0b1",
+   "03-018": "d657668ce8",
+   "03-014": "2f8236aef6"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "03-009",
+    "card_id": "EC-03-009",
+    "beat": "The first freight to reach San Antonio by rail is a carload of lumber for J. H. Kampmann, four days before the official party. Give the first car to a paying builder, or hold it for a grand arrival."
+   },
+   {
+    "order": 2,
+    "record_id": "03-008",
+    "card_id": "EC-03-008",
+    "beat": "San Antonio opens its first railroad with the governor, three mayors, an Army band, cavalry and the Alamo Rifles. More than 8,000 people are said to have come. The city once offered a $500,000 bonus. Ask for the next town's bonus now, while the band is still playing."
+   },
+   {
+    "order": 3,
+    "record_id": "03-010",
+    "card_id": "EC-03-010",
+    "beat": "A day after the Southern Pacific track gang reaches El Paso, train master James Campbell takes the first engine over the new Rio Grande bridge. A strong company now stands at the far edge of Texas. Race it, sell to it, or build toward it."
+   },
+   {
+    "order": 4,
+    "record_id": "03-018",
+    "card_id": "EC-03-018",
+    "beat": "The Southern Pacific officially buys into the Texas company that owns the Sunset line, and under its control the road starts building west. Take the outside money and give up control, or stay independent and build slowly."
+   },
+   {
+    "order": 5,
+    "record_id": "03-014",
+    "card_id": "EC-03-014",
+    "beat": "Two crews meet near the Pecos and Thomas Pierce drives a silver spike to finish the line between San Antonio and El Paso. Mayor Joseph Magoffin of El Paso telegraphs his congratulations. Choose who swings your last hammer: the banker, the governor, or the track gang."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "J. H. Kampmann",
+    "real": true,
+    "note": "Received San Antonio's first carload of freight"
+   },
+   {
+    "name": "Thomas Pierce",
+    "real": true,
+    "note": "Drives the silver spike in 1883"
+   },
+   {
+    "name": "James Campbell",
+    "real": true,
+    "note": "Train master who takes the first engine over the river at El Paso"
+   },
+   {
+    "name": "Ines Calloway, surveyor",
+    "real": false,
+    "note": "Invented character. Maps the canyon country between the player's two railheads and argues for the safer route. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Silver by the River: your two gangs meet on the day you promised.",
+   "Sold West: the line is finished, but the orders now come from another state.",
+   "Gap in the Canyon: both halves run, and stagecoaches still carry travelers between them."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-10",
+  "kind": "recurring-character",
+  "title": "El Paso, the Town Where the Lines Meet",
+  "premise": "At the start of May 1881 El Paso has no railroad. By the next New Year it has three, and in 1884 through cars from Mexico City roll in. A decade later the town uses that crossroads in its own way: its citizens charter a train for jobless marchers stranded in the desert.",
+  "link_basis": "El Paso is named in all five records, four of them arrivals by different railroads: the Southern Pacific, Santa Fe, Texas and Pacific, and Mexican Central. The fifth tells what El Paso's citizens did for stranded travelers.",
+  "record_ids": [
+   "03-011",
+   "03-012",
+   "03-016",
+   "03-017",
+   "04-004"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "03-011": "b1da2805ab",
+   "03-012": "d83ad24386",
+   "03-016": "3c885ed938",
+   "03-017": "9a2c4ad271",
+   "04-004": "c8c885ba33"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "03-011",
+    "card_id": "EC-03-011",
+    "beat": "El Paso greets a special train at nine in the morning with a sixteen-gun salute. Speeches are given in English and Spanish, and guests from Mexico are received. As the town, grant the first railroad all it asks, or keep land back for the next one."
+   },
+   {
+    "order": 2,
+    "record_id": "03-012",
+    "card_id": "EC-03-012",
+    "beat": "Engineer Billy Hockett runs the first Santa Fe work train into town, one month after the Southern Pacific. El Paso now has two railroads. Build one union depot, or let the companies compete for the best street."
+   },
+   {
+    "order": 3,
+    "record_id": "03-016",
+    "card_id": "EC-03-016",
+    "beat": "Texas and Pacific trains begin arriving on New Year's Day, giving the town direct trains to the east. Sleeping car passengers from the west must change at Deming first. Lobby the companies for a joint ticket, or build hotels for tired travelers."
+   },
+   {
+    "order": 4,
+    "record_id": "03-017",
+    "card_id": "EC-03-017",
+    "beat": "The first through passenger cars from Mexico City pass through, two days out, on their way to Chicago. The Mexican Central had finished its main line less than three weeks before. Set up a customs shed that moves people quickly, or one that charges more."
+   },
+   {
+    "order": 5,
+    "record_id": "04-004",
+    "card_id": "EC-04-004",
+    "beat": "Southern Pacific officials leave jobless men bound for Washington on a siding in the desert for three days. Ranchers give cows, Mexican families bring water, and El Paso citizens finally charter a train. Haul the men free, wait for the town to pay, or leave the choice to the governor."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "El Paso",
+    "real": true,
+    "note": "The town itself, the recurring character"
+   },
+   {
+    "name": "William \"Billy\" Hockett",
+    "real": true,
+    "note": "Engineer of the first Santa Fe work train into town"
+   },
+   {
+    "name": "Rosalinda Vance, hotel keeper",
+    "real": false,
+    "note": "Invented character. Greets every new line, posts its timetable and asks the player for a better one. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Union Depot: every line uses one station and the town sets the rent.",
+   "Four Depots: rival stations split the town, and travelers cross it by mule cart.",
+   "The Kindest Crossing: feeding the stranded costs you money and wins the whole valley."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-11",
+  "kind": "recurring-character",
+  "title": "Sam Bass and the Spring of Four Robberies",
+  "premise": "Four trains around Dallas are held up in seven weeks in 1878. The first two are on the Texas Central, the next two on the Texas and Pacific. A posse goes out after Eagle Ford, and at Mesquite the train shoots back. Bass dies after a gunfight at Round Rock in July.",
+  "link_basis": "All four records describe the Dallas-area robberies of spring 1878 tied to Sam Bass and his gang. For Eagle Ford the Texas State Library calls it almost certain, not proven.",
+  "record_ids": [
+   "03-002",
+   "03-003",
+   "03-004",
+   "03-005"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "03-002": "45a7bc96d2",
+   "03-003": "b164f5e459",
+   "03-004": "f955ace925",
+   "03-005": "3635718e54"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "03-002",
+    "card_id": "EC-03-002",
+    "beat": "Sam Bass and his gang hold up a Texas Central train at Allen Station, the first of four that spring. A modern account puts the take at $1,300. Your express car has no guard. Hire one, hide the money, or trust that it will not happen twice."
+   },
+   {
+    "order": 2,
+    "record_id": "03-003",
+    "card_id": "EC-03-003",
+    "beat": "The gang strikes the Texas Central again at Hutchins, south of Dallas, its second train in under a month. Shippers want an answer. Arm the crews, change the night timetable, or offer a reward."
+   },
+   {
+    "order": 3,
+    "record_id": "03-004",
+    "card_id": "EC-03-004",
+    "beat": "Four masked men hold the agent, engineer and fireman at Eagle Ford and search the express and mail cars. The Dallas paper guesses they got about fifty dollars. Passengers are left alone. The trouble has crossed to another company: share what you know with your rival, or let it learn alone."
+   },
+   {
+    "order": 4,
+    "record_id": "03-005",
+    "card_id": "EC-03-005",
+    "beat": "At Mesquite the messenger and conductor open fire, and guards from a nearby convict train join in. A modern account says the gang left with $152 while $30,000 lay hidden in the stove ashes. Reward a crew that fights, or order your people to hand over the box and stay alive."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Sam Bass",
+    "real": true,
+    "note": "Leader of the gang named for the robberies"
+   },
+   {
+    "name": "June Peak",
+    "real": true,
+    "note": "Captain of the posse after Eagle Ford"
+   },
+   {
+    "name": "Minnie Ashworth, express clerk",
+    "real": false,
+    "note": "Invented character. Decides each night where the player's money is hidden. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Ashes in the Stove: the robbers leave with small change and give up on your line.",
+   "An Armed Railroad: no more holdups, but guards eat your profit and scare off families.",
+   "Common Cause: two rival roads share guards and warnings, and start to talk of more."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-12",
+  "kind": "recurring-character",
+  "title": "Rube Burrow Knows the Place",
+  "premise": "Between December 1886 and September 1887 a gang led by Rube Burrow robs four Texas trains. It starts at a water tank on the Fort Worth and Denver City, then turns to the Texas and Pacific. Twice it uses the same trestle at Ben Brook, with the same engineer at the throttle.",
+  "link_basis": "All four records name Rube Burrow and Henderson Bromley. Three are on the Texas and Pacific, and one record says it was the same place and the same engineer as the robbery before it.",
+  "record_ids": [
+   "04-006",
+   "04-007",
+   "04-008",
+   "04-009"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "04-006": "3754f96530",
+   "04-007": "2f1175df04",
+   "04-008": "b2d1657dd6",
+   "04-009": "878b7d86d1"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "04-006",
+    "card_id": "EC-04-006",
+    "beat": "Rube Burrow and three others hold up a Fort Worth and Denver train at a water tank near Bellevue. They rob the passengers and take the revolvers of a squad of Black U.S. soldiers aboard. Every water stop is a weak point: post a guard, move the tank nearer town, or fit a bigger tender."
+   },
+   {
+    "order": 2,
+    "record_id": "04-007",
+    "card_id": "EC-04-007",
+    "beat": "The gang boards an engine at Gordon, stops the train just past the station and empties the express and mail cars. A new recruit loses his nerve and runs off. Registered mail pays well and draws thieves. Keep the contract, or give it up until the line is safe."
+   },
+   {
+    "order": 3,
+    "record_id": "04-008",
+    "card_id": "EC-04-008",
+    "beat": "The gang rides an engine out of Ben Brook and stops the train on a trestle just past the station. They take $2,450 in express money and leave the passengers and mail alone. The spot suits them. Post a watchman at the trestle, or spend the money on a chase."
+   },
+   {
+    "order": 4,
+    "record_id": "04-009",
+    "card_id": "EC-04-009",
+    "beat": "The gang returns to Ben Brook and robs the train at the same spot, with the same engineer. He knows them at once. They take $2,725. If you left the trestle unguarded, this chapter comes for you. Now choose: guards on board, a decoy train, or a stronger car."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Rube Burrow",
+    "real": true,
+    "note": "Leader of the gang in all four records"
+   },
+   {
+    "name": "Henderson Bromley",
+    "real": true,
+    "note": "Gang member named in all four records"
+   },
+   {
+    "name": "Gus Tolliver, trestle watchman",
+    "real": false,
+    "note": "Invented character. A lonely lookout the player may hire or dismiss; his lamp is the early warning. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Lamp on the Trestle: a watchman's signal stops your train a mile short of the ambush.",
+   "Third Time: you save the watchman's wage and lose another express box.",
+   "The Decoy: an empty express car draws the gang while the real one goes by freight."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-13",
+  "kind": "recurring-character",
+  "title": "The Express After Midnight",
+  "premise": "From Flatonia in 1887 to Baxter's Curve in 1912, robbers stop lonely night trains across Texas, three of them on the Southern Pacific. The man in the express car is beaten in the first story and ends the last one himself. Between them, one name, Bud Newman, is tied to two holdups on two railroads.",
+  "link_basis": "Three records are holdups of Southern Pacific trains. The Comstock and Coleman Switch records are linked by Bud Newman, named in a later account of the first. Nothing in the records ties the Flatonia or Baxter's Curve robbers to him or to each other.",
+  "record_ids": [
+   "04-005",
+   "04-011",
+   "04-012",
+   "05-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "04-005": "f2d5d6f957",
+   "04-011": "482d585e55",
+   "04-012": "3e6e4ae327",
+   "05-003": "79e8d75d77"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "04-005",
+    "card_id": "EC-04-005",
+    "beat": "Two men climb onto the engine as a train leaves Flatonia and stop it beside a big fire, where about a dozen robbers wait. The messenger is beaten, but much of the express money had been hidden beforehand. Decide who on your line may know where the money is."
+   },
+   {
+    "order": 2,
+    "record_id": "04-011",
+    "card_id": "EC-04-011",
+    "beat": "Robbers stop Southern Pacific train No. 20 about midnight, less than a mile west of Comstock. A later account names a gang led by Bud Newman. The desert is wide and help is far off: run by daylight, pay for guards, or string a telegraph wire to each siding."
+   },
+   {
+    "order": 3,
+    "record_id": "04-012",
+    "card_id": "EC-04-012",
+    "beat": "Bud Newman and three other masked men hold up a Santa Fe passenger train at Coleman Switch, about eleven at night. The trouble has moved to a different company. Send your guards to help, or keep them on your own line."
+   },
+   {
+    "order": 4,
+    "record_id": "05-003",
+    "card_id": "EC-05-003",
+    "beat": "Two men, one of them the old Wild Bunch rider Ben Kilpatrick, hold up a train just after midnight, and express messenger David Trousdale kills both. He reports that the packages they picked were worth only $2 and $37. Train your messengers to resist, or tell them no box is worth a life."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Bud Newman",
+    "real": true,
+    "note": "Named in the 1896 and 1898 records, the first by a later account only"
+   },
+   {
+    "name": "David A. Trousdale",
+    "real": true,
+    "note": "Express messenger rewarded in 1912"
+   },
+   {
+    "name": "Ben Kilpatrick",
+    "real": true,
+    "note": "Robber killed in 1912"
+   },
+   {
+    "name": "Walter Inch, night dispatcher",
+    "real": false,
+    "note": "Invented character. Tracks the player's trains by wire and raises the alarm when one goes silent. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "The Wire Holds: every siding reports in, and a silent train brings help within the hour.",
+   "Thirty-Nine Dollars: the last robbers choose the wrong packages and the age of holdups closes.",
+   "Daylight Only: your night trains stop, the robberies stop, and so does the mail contract."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-texas-14",
+  "kind": "recurring-character",
+  "title": "The Katy's Hard Luck Years",
+  "premise": "The Missouri, Kansas and Texas, called the Katy, meets the Texas Central at Denison in 1873. Later records find it sabotaged near Houston, wrecking two engines on purpose for a crowd, and meeting a freight head-on because of a slow watch. The story returns to Denison in 1922, when the town is put under martial law in a strike.",
+  "link_basis": "All five records name the Missouri, Kansas and Texas Railway, the Katy or the M. K. & T. Denison is the place of the first and the last. The events are separate; no record says one caused another.",
+  "record_ids": [
+   "03-001",
+   "04-001",
+   "04-003",
+   "05-002",
+   "06-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "03-001": "c146329170",
+   "04-001": "69916888f5",
+   "04-003": "494c2fb6db",
+   "05-002": "9c24cc1415",
+   "06-003": "a5af064739"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "03-001",
+    "card_id": "EC-03-001",
+    "beat": "A Texas Central train reaches Denison in the evening and closes the rail link with the M. K. & T. A large crowd waits at the foot of Main Street. As the northern road, decide what to offer the newcomer: a fair share of through freight, or a hard bargain."
+   },
+   {
+    "order": 2,
+    "record_id": "04-001",
+    "card_id": "EC-04-001",
+    "beat": "Someone unbolts a rail north of a bridge outside Houston and the Katy passenger train leaves the track. The flagman is then shot from ambush, yet no passenger is hurt. Nobody is named for it. Send track walkers ahead of night trains, or hire detectives after the fact."
+   },
+   {
+    "order": 3,
+    "record_id": "04-003",
+    "card_id": "EC-04-003",
+    "beat": "The Katy runs two old engines into each other as an excursion show for a crowd put at 40,000. Both boilers burst and metal flies into the crowd. Sources differ on whether two or at least three died. Your passenger agent brings you a grand stunt: approve it, move the crowd far back, or say no."
+   },
+   {
+    "order": 4,
+    "record_id": "05-002",
+    "card_id": "EC-05-002",
+    "beat": "A train with about 500 people bound for the Dallas Fair runs an hour late and meets a freight engine head-on. The fireman is killed and some forty to fifty are hurt. The freight engineer finds his watch thirty-six minutes slow. Pay for watch inspections, or trust each man's own."
+   },
+   {
+    "order": 5,
+    "record_id": "06-003",
+    "card_id": "EC-06-003",
+    "beat": "Governor Neff declares martial law in Denison during the national shopmen's strike over wage cuts and contract labor. Guardsmen camp in Forest Park, and a federal injunction later shuts the strike's organizing down. Settle with your shopmen, or keep the shops open behind troops."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Katy",
+    "real": true,
+    "note": "The railroad itself, under several spellings"
+   },
+   {
+    "name": "William George Crush",
+    "real": true,
+    "note": "Passenger agent of the 1896 crash show"
+   },
+   {
+    "name": "Governor Pat Neff",
+    "real": true,
+    "note": "Declares martial law at Denison in 1922"
+   },
+   {
+    "name": "Clara Benning, watch inspector",
+    "real": false,
+    "note": "Invented character. Checks the player's crews each week and is the first job cut when money is short. Not in any record."
+   }
+  ],
+  "ending_hooks": [
+   "Time Kept: every watch agrees and the fair trains run full and safe.",
+   "The Big Show: ticket sales soar for a week and claims follow for years.",
+   "Shop Door Open: you settle early, and your division town stays quiet without tents in the park."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ }
+]

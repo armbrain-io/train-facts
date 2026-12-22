@@ -1,0 +1,1220 @@
+[
+ {
+  "storyline_id": "SL-united-states-01",
+  "kind": "campaign",
+  "title": "Horse, Coal or Wood: The First Engines",
+  "premise": "Five young railroads face the same question: what should pull the train? One engine bursts, one crawls on coal and then flies, one line begins with horses, and one engine comes to town by sailing ship. The player starts with a short track, a thin purse and no settled answer.",
+  "link_basis": "Each record is an early railroad trying out its motive power between 1831 and 1848. The two Mohawk and Hudson records also share the railroad and the engine De Witt Clinton. The records do not say the five events influenced each other.",
+  "record_ids": [
+   "19-001",
+   "15-001",
+   "15-002",
+   "23-001",
+   "23-002"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "19-001": "bc457cbd8f",
+   "15-001": "6c26f01d1d",
+   "15-002": "add5e4bca0",
+   "23-001": "eebf7a2d44",
+   "23-002": "79eae2216a"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "19-001",
+    "card_id": "EC-19-001",
+    "beat": "The Best Friend of Charleston bursts its boiler after the safety valve is tied down. The fireman is dead and the engineer is among the hurt. Your own crew finds the hiss of the valve annoying too. Post a rule, pay for a guarded valve, or hope nobody reaches for a rope?"
+   },
+   {
+    "order": 2,
+    "record_id": "15-001",
+    "card_id": "EC-15-001",
+    "beat": "The De Witt Clinton runs the length of the Mohawk and Hudson before a delighted crowd, weeks after a July trial that crawled at six or seven miles an hour and was blamed on the coal. Now it touches 30 on part of the road. Your line must choose its fuel before its own trial day."
+   },
+   {
+    "order": 3,
+    "record_id": "15-002",
+    "card_id": "EC-15-002",
+    "beat": "Dignitaries fill an excursion of ten cars, with the American De Witt Clinton on three of them and an English engine as its rival. The Argus crowns the home-built machine. Decide which builder gets your next order, and whether the Governor's seat should be on the fast train or the safe one."
+   },
+   {
+    "order": 4,
+    "record_id": "23-001",
+    "card_id": "EC-23-001",
+    "beat": "The Erie and Kalamazoo opens from Toledo to Adrian behind horses. Steam comes the next year. Open now with oats and harness and earn small fares, or keep the gates shut until you can afford an engine?"
+   },
+   {
+    "order": 5,
+    "record_id": "23-002",
+    "card_id": "EC-23-002",
+    "beat": "The little Pioneer, landed from the brig Buffalo, carries prominent Chicagoans out toward Des Plaines and comes home with grain. Your first train has a full load of guests one way. Find a farmer with something to ship, or pay to haul empty cars back."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Mohawk and Hudson Railroad",
+    "real": true,
+    "note": "New York line in two of the five chapters"
+   },
+   {
+    "name": "De Witt Clinton",
+    "real": true,
+    "note": "A locomotive, not a person; runs in both Mohawk and Hudson chapters"
+   },
+   {
+    "name": "John Ebbert",
+    "real": true,
+    "note": "Later claimed to have been the Pioneer's first engineer, as the record says"
+   },
+   {
+    "name": "Silas Oakum",
+    "real": false,
+    "note": "Invented traveling engine salesman who turns up in each chapter with a new catalogue; he claims no part in the real events"
+   }
+  ],
+  "ending_hooks": [
+   "Steam champion: every train runs behind an engine you own, and other lines ask to copy your valve rule.",
+   "The patient stable: you kept horses until you had savings, opened late and never owed a dollar.",
+   "All whistle, no wallet: you own the fastest engine in the region and cannot afford its fuel."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-02",
+  "kind": "rivalry",
+  "title": "Fast One, Strong One: The Lowell Engines",
+  "premise": "The Boston and Lowell goes from a careful trial trip to a place where rival railroads bring their best machines to fight for bragging rights. A run that took 77 minutes in 1835 is said to take 28 fifteen years later. The player builds a stable of engines and picks a side: speed or strength.",
+  "link_basis": "All four records are tagged to the Boston and Lowell Railroad. The record of the 1850 fast run itself compares it with the 1835 trial, and the engine contests were held at Lowell.",
+  "record_ids": [
+   "15-003",
+   "15-004",
+   "15-006",
+   "15-005"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "15-003": "26ad44bdaa",
+   "15-004": "52b1a317e6",
+   "15-006": "58bfd0ffed",
+   "15-005": "ef05694837"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "15-003",
+    "card_id": "EC-15-003",
+    "beat": "Patrick T. Jackson, George W. Whistler and James F. Baldwin ride behind the Stephenson on the first trial trip, 26 miles to Boston in an hour and seventeen minutes. Your trial train has three seats for guests. Fill them with a banker, a builder or a newspaperman."
+   },
+   {
+    "order": 2,
+    "record_id": "15-004",
+    "card_id": "EC-15-004",
+    "beat": "One day after agent George M. Dexter prints the timetable, the cars run for the public, with first departures from Lowell at six and half past nine. You must publish your own times tonight. Promise little and keep it, or promise much and sell more seats?"
+   },
+   {
+    "order": 3,
+    "record_id": "15-006",
+    "card_id": "EC-15-006",
+    "beat": "In the fall of 1850 (the record gives no day) railroads send engines to Lowell for days of contests. Mr. Griggs of the Boston and Providence wins for speed; Mr. King of Lowell wins for strength with the Milow. Enter one engine in one class only, and choose what to tune it for."
+   },
+   {
+    "order": 4,
+    "record_id": "15-005",
+    "card_id": "EC-15-005",
+    "beat": "Step back to March of that same year: engineer Isaac Hall is said to bring the Whistler from Lowell to Boston in 28 minutes. The tale was still being told in 1909, with no timing sheet found. Try for a record on your own line, and decide who holds the watch."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Boston and Lowell Railroad",
+    "real": true,
+    "note": "The line, or the host, in every chapter"
+   },
+   {
+    "name": "George W. Whistler",
+    "real": true,
+    "note": "Rode the 1835 trial trip"
+   },
+   {
+    "name": "Isaac Hall",
+    "real": true,
+    "note": "Engineer credited with the 1850 fast run"
+   },
+   {
+    "name": "Mr. Griggs",
+    "real": true,
+    "note": "Won for speed at Lowell, for the Boston and Providence"
+   },
+   {
+    "name": "Mr. King",
+    "real": true,
+    "note": "Of Lowell; won for strength with the Milow"
+   },
+   {
+    "name": "Tabby Marsh",
+    "real": false,
+    "note": "Invented timekeeper on the player's line who refuses to round a number down"
+   }
+  ],
+  "ending_hooks": [
+   "The proven record: your fast run is timed at both ends and nobody can argue with it.",
+   "The strong hand: you lose every race and win the freight contracts.",
+   "The tall tale: your record becomes a legend, though the watch was never found."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-03",
+  "kind": "recurring-character",
+  "title": "The Erie Grows Up",
+  "premise": "One name comes back three times: Erie. First a bad wheel wrecks a trestle. Then a President rides the finished road to the lake. Then, in wartime, a prisoner train meets a coal train on a single line. The player runs a long trunk road where each triumph makes the next mistake larger.",
+  "link_basis": "The records name the New York and Erie Railroad (1846, 1851) and the Erie Railroad (1864). The records do not explain the change of name, so treating them as one company needs a checker's yes.",
+  "record_ids": [
+   "15-007",
+   "15-008",
+   "14-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "15-007": "8a3a4c96e0",
+   "15-008": "849840afe4",
+   "14-001": "c461fd28ef"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "15-007",
+    "card_id": "EC-15-007",
+    "beat": "A wheel breaks on the last milk car of a mixed train at Seamansville and tears up the trestle, dropping the passenger cars behind it. Crane and Stevens die at once, Monnell the next day. The cheap wheel was on the freight stock. Decide whether your milk cars get the same inspection as your coaches."
+   },
+   {
+    "order": 2,
+    "record_id": "15-008",
+    "card_id": "EC-15-008",
+    "beat": "President Millard Fillmore and his cabinet gather to ride the new line to Dunkirk on Lake Erie. He had asked for as little ceremony as he could get. Every town on your road wants a stop and a band. Choose which ones get him, and who will be offended."
+   },
+   {
+    "order": 3,
+    "record_id": "14-001",
+    "card_id": "EC-14-001",
+    "beat": "A train of Confederate prisoners and Union guards bound for Elmira meets a coal train head-on near Shohola. Newspapers print different counts, and later ones blame a telegraph operator, which is press opinion and not a finding. Your next special is late. Hold the coal, or trust the wire?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "New York and Erie Railroad",
+    "real": true,
+    "note": "Named in the 1846 and 1851 chapters"
+   },
+   {
+    "name": "Erie Railroad",
+    "real": true,
+    "note": "Named in the 1864 chapter"
+   },
+   {
+    "name": "Millard Fillmore",
+    "real": true,
+    "note": "President who rode the new line in 1851"
+   },
+   {
+    "name": "Ira S. Crane",
+    "real": true,
+    "note": "Killed at Seamansville in 1846"
+   }
+  ],
+  "ending_hooks": [
+   "Lake to city: the trunk line pays its way, with a wheel inspector at every yard.",
+   "The President's favorite: your stations are famous, and your repair fund is empty.",
+   "One wire too few: after a near miss you must rebuild the whole meeting system before the next special runs."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-04",
+  "kind": "campaign",
+  "title": "Test the Bridge First",
+  "premise": "An open drawbridge, a new span that falls under its own guests, a ravine in the dark, a troop train through broken timbers, and a river that takes the track. The player has a line to finish and five crossings to build, and every deadline comes with a reason to skip the test.",
+  "link_basis": "In every record a train is lost at a crossing: an open draw, a bridge that gives way, a ravine or washed-out track beside a river. The railroads and causes differ, and no record links one accident to another.",
+  "record_ids": [
+   "15-009",
+   "23-004",
+   "23-005",
+   "14-008",
+   "11-002"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "15-009": "c47f20ae71",
+   "23-004": "28297b069f",
+   "23-005": "344f4656dd",
+   "14-008": "a7059dc772",
+   "11-002": "882963a16d"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "15-009",
+    "card_id": "EC-15-009",
+    "beat": "At South Norwalk an express runs through an open drawbridge after its engineer misses or misreads the signal. Many of the dead are doctors going home. The inquest finds him negligent, and the railroad later settles claims of about $290,000. Pay now for a second signal at your draw?"
+   },
+   {
+    "order": 2,
+    "record_id": "23-004",
+    "card_id": "EC-23-004",
+    "beat": "St. Louis notables ride a celebration train onto the new Gasconade bridge, and it gives way in the rain. Chief engineer Thomas S. O'Sullivan is among the dead. A commission blames speed; others blame the bridge. Your guests have been invited and the band is paid. Do you send a heavy empty train across first?"
+   },
+   {
+    "order": 3,
+    "record_id": "23-005",
+    "card_id": "EC-23-005",
+    "beat": "The Chicago to Toledo night express drops into a ravine of mud and water near South Bend. The engineer and fireman, both named Tulip, are among the dead. Tonight your own express is due over soft ground. Slow it and refund the angry, or send a man ahead with a lantern?"
+   },
+   {
+    "order": 4,
+    "record_id": "14-008",
+    "card_id": "EC-14-008",
+    "beat": "A troop train breaks through a bridge near Huron, Indiana, and 18 Illinois soldiers are killed. The army wants your line at full speed and full weight. Set a load limit and argue with a colonel, or brace the timbers overnight at your own cost."
+   },
+   {
+    "order": 5,
+    "record_id": "11-002",
+    "card_id": "EC-11-002",
+    "beat": "Rain washes out the track near the Chunky River, and the engine Hercules takes a freight train carrying soldiers into the water. Officers of the road say the men had been warned and broke into the cars. Early counts of the dead vary widely. Your track walker has not come back. Wait for him?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Thomas S. O'Sullivan",
+    "real": true,
+    "note": "Chief engineer killed at the Gasconade bridge"
+   },
+   {
+    "name": "Edward (or Samuel) Tucker",
+    "real": true,
+    "note": "Engineer at South Norwalk; sources differ on his first name"
+   },
+   {
+    "name": "David Tulip",
+    "real": true,
+    "note": "Engineer killed near South Bend"
+   },
+   {
+    "name": "Nell Corrigan",
+    "real": false,
+    "note": "Invented bridge inspector on the player's line; she judges only the player's bridges"
+   }
+  ],
+  "ending_hooks": [
+   "Every span proven: you open late, and no train is ever lost at your crossings.",
+   "The ribbon and the reckoning: you open on the day, then close the line for a season to rebuild.",
+   "The inspector's name on the bridge: the town names your longest span after Nell Corrigan."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-05",
+  "kind": "campaign",
+  "title": "One Track, Two Trains",
+  "premise": "A rounded curve, a slow watch, a late train running hard for the station, orders nobody could read. Four times, on four railroads, two trains meet where only one should be. The player begins with one track and no rules, and must write the rule book a line at a time.",
+  "link_basis": "Each record describes two trains meeting on the same line, and each names a different weakness: a curve, a faulty watch, a race to make the station, or a switchman who could not read his orders. The accidents are not otherwise linked.",
+  "record_ids": [
+   "19-002",
+   "15-010",
+   "11-001",
+   "27-002"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "19-002": "2ba098c6d3",
+   "15-010": "f0d4f0d41f",
+   "11-001": "3c0cf60e76",
+   "27-002": "2f242fccc2"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "19-002",
+    "card_id": "EC-19-002",
+    "beat": "A lumber train comes down a grade, rounds a curve and strikes a passenger train near Suffolk. Three members of the Ely family are killed. Write your first rule: which train waits, which one moves, and what happens when neither can see the other."
+   },
+   {
+    "order": 2,
+    "record_id": "15-010",
+    "card_id": "EC-15-010",
+    "beat": "At Valley Falls a southbound train running about two minutes late reaches the junction just as another pulls out. A conductor and his faulty watch are blamed, and the company is criticized for using an inexperienced man. Buy one good clock for the office, or a good watch for every conductor?"
+   },
+   {
+    "order": 3,
+    "record_id": "11-001",
+    "card_id": "EC-11-001",
+    "beat": "Two passenger trains meet near Duck Hill on a Sunday morning, one of them running fast to make the station on time. Soldiers with no seats are riding on open platform cars. The paper calls for an investigation. Add cars, turn men away, or hold the late train where it stands?"
+   },
+   {
+    "order": 4,
+    "record_id": "27-002",
+    "card_id": "EC-27-002",
+    "beat": "In morning fog an Alameda train and an eastbound overland meet after the switchman gives the go-ahead. He had written orders but could not read them, and a jury later acquits him. Your best switchman asks you quietly for lessons. Pay for a teacher, or change how orders are given?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Portsmouth and Roanoke Railroad",
+    "real": true,
+    "note": "The road in the 1837 chapter"
+   },
+   {
+    "name": "Bernard Kane",
+    "real": true,
+    "note": "Switchman in the 1869 chapter; blamed by an inquest, tried and acquitted"
+   },
+   {
+    "name": "Ada Quill",
+    "real": false,
+    "note": "Invented train dispatcher on the player's line who adds one rule after each chapter"
+   }
+  ],
+  "ending_hooks": [
+   "The Quill rule book: your rules are copied by every road that connects with yours.",
+   "Second track: you spend the whole reserve to make the question disappear.",
+   "Everyone reads: a night school for railroad hands becomes your most famous station."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-06",
+  "kind": "campaign",
+  "title": "1861: The Road to Washington",
+  "premise": "In less than three weeks the rails to the capital are cut, seized and fortified. Bridges burn around Baltimore, troops take to the water, the government takes over a railroad, and soldiers dig in at a junction. The player owns a line that both the public and the army now need.",
+  "link_basis": "All three records cover the rail route around Baltimore toward Washington in April and May 1861. The seizure record says it came days after bridges on that railroad had been burned.",
+  "record_ids": [
+   "14-002",
+   "14-006",
+   "14-007"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "14-002": "723b625a28",
+   "14-006": "29f7d81ed0",
+   "14-007": "2b03bd3c17"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "14-002",
+    "card_id": "EC-14-002",
+    "beat": "Marylanders who side with the South burn railroad bridges north and east of Baltimore. Northern troops leave the cars at Havre de Grace and go on by water to Annapolis. Your line is cut in two. Hire steamers to fill the gap, or put every man on the bridges?"
+   },
+   {
+    "order": 2,
+    "record_id": "14-006",
+    "card_id": "EC-14-006",
+    "beat": "The government takes over the railroad running south from Philadelphia, days after its bridges were burned. An officer now stands in your office with a paper. Offer your crews and keep a say in the timetable, or stand on your rights and lose the keys?"
+   },
+   {
+    "order": 3,
+    "record_id": "14-007",
+    "card_id": "EC-14-007",
+    "beat": "Union troops occupy the Relay House, on the road between Baltimore and Washington, and fortify it. Your junction is about to become a fort as well. Decide where the guns go, where the passengers wait, and which trains still have the right to pass."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Philadelphia, Wilmington and Baltimore Railroad",
+    "real": true,
+    "note": "Bridges burned in April 1861; taken over by the government days later"
+   },
+   {
+    "name": "Baltimore and Washington Railroad",
+    "real": true,
+    "note": "Name the source gives for the road through the Relay House"
+   },
+   {
+    "name": "Clem Ferris",
+    "real": false,
+    "note": "Invented stationmaster at the player's junction, forever moving his ticket window to make room for sandbags"
+   }
+  ],
+  "ending_hooks": [
+   "Line of the capital: you keep the trains moving and get your railroad back with its bridges renewed.",
+   "The steamer king: your boats did so well that you never rebuild one of the bridges.",
+   "Fort Junction: the war passes, but the earthworks stay and trains must wind around them."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-07",
+  "kind": "campaign",
+  "title": "Keep the Baltimore and Ohio Open",
+  "premise": "No line in these records is stopped so often or starts again so quickly. The Baltimore and Ohio reopens after a year, loses its iron bridge, throws up a timber one in days, and is robbed by riders in the night. The player must keep a border railroad running with timber, guards and nerve.",
+  "link_basis": "Six records name the Baltimore and Ohio. The seventh, 14-013, names only the Baltimore to Wheeling mail train, not the company; it is included because raiders again stop a train in the same region.",
+  "record_ids": [
+   "14-010",
+   "10-017",
+   "10-018",
+   "10-015",
+   "10-016",
+   "10-014",
+   "14-013"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "14-010": "34c027b2b2",
+   "10-017": "c0d697141b",
+   "10-018": "a91d4e0daa",
+   "10-015": "85300af4f9",
+   "10-016": "b4af784ea4",
+   "10-014": "d4b69af187",
+   "14-013": "16cbffdbb2"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "14-010",
+    "card_id": "EC-14-010",
+    "beat": "The Baltimore and Ohio opens service for the first time in a year. The first train through will be watched by friends and enemies alike. Run it full of passengers to win confidence, or full of rails and timber to be ready for the next cut?"
+   },
+   {
+    "order": 2,
+    "record_id": "10-017",
+    "card_id": "EC-10-017",
+    "beat": "Confederate raiders take Fairmont and blow up the iron bridge over the Monongahela by packing powder into its columns. The iron falls, but the stone piers stand. Rebuild in iron and wait, or lay timber on the old piers and roll within weeks?"
+   },
+   {
+    "order": 3,
+    "record_id": "10-018",
+    "card_id": "EC-10-018",
+    "beat": "Four days after its bridges were wrecked, the railroad has a new timber bridge over Buffalo Creek and runs a troop train across it. Cut timber had been kept ready. Your storekeeper wants money for lumber you may never need. How many spare bridges will you keep in the yard?"
+   },
+   {
+    "order": 4,
+    "record_id": "10-015",
+    "card_id": "EC-10-015",
+    "beat": "Riders derail a westbound express near Kearneysville with a pile of rails and rob the passengers, Maryland legislators among them. The Wheeling paper says the safe was never opened; a Richmond paper claims $100,000. Which story do you print on your own notice board?"
+   },
+   {
+    "order": 5,
+    "record_id": "10-016",
+    "card_id": "EC-10-016",
+    "beat": "Mosby's men descend on Duffields, take a few soldiers, burn a camp and leave the railroad alone. Nobody knows why, or whether there were 100 riders or 500. Do you stop every train for a rumor, or send one engine out to look?"
+   },
+   {
+    "order": 6,
+    "record_id": "10-014",
+    "card_id": "EC-10-014",
+    "beat": "Mosby's men stop a train by night near Duffields and ride off with government pay money and prisoners. Richmond's paper puts the haul at $200,000. A pay chest is due on your line. Guard it heavily, send it quietly, or run a decoy?"
+   },
+   {
+    "order": 7,
+    "record_id": "14-013",
+    "card_id": "EC-14-013",
+    "beat": "Raiders in western Maryland capture and burn the mail train between Baltimore and Wheeling. The train is gone and the towns are waiting for letters. Send a second train with an escort tonight, or carry the mail by wagon until the road is quiet?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Baltimore & Ohio Railroad",
+    "real": true,
+    "note": "The railroad in six of the seven chapters"
+   },
+   {
+    "name": "John S. Mosby",
+    "real": true,
+    "note": "His men appear at Duffields in June and October 1864"
+   },
+   {
+    "name": "Major Harry Gilmor",
+    "real": true,
+    "note": "Named in the record of the Kearneysville robbery"
+   },
+   {
+    "name": "Gov. Pierpont",
+    "real": true,
+    "note": "His library was wrecked in the Fairmont raid"
+   },
+   {
+    "name": "Hob Tanner",
+    "real": false,
+    "note": "Invented timber boss on the player's line who counts spare bridges the way others count sheep"
+   }
+  ],
+  "ending_hooks": [
+   "Four-day bridges: raiders stop coming because the line is always open again before they get home.",
+   "The armored purse: no pay chest is ever lost, but the guards eat the profits.",
+   "Rebuilt in stone and iron: peace comes, and your first act is to replace every timber span."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-08",
+  "kind": "recurring-character",
+  "title": "The Hard-Luck Danville Road",
+  "premise": "The Richmond and Danville hauls soldiers, corn, mail and coal through the war, and nearly everything that can go wrong does: a cow, sparks, snow, a stray coal train, a barrier nobody mentioned, a worn rail. The player inherits a tired railroad that is not allowed to rest.",
+  "link_basis": "All seven records name the Richmond & Danville Railroad between April 1863 and November 1864. Coalfield, Virginia, appears in three of them.",
+  "record_ids": [
+   "10-010",
+   "10-011",
+   "10-007",
+   "10-008",
+   "10-005",
+   "10-001",
+   "10-009"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "10-010": "27a1aa667b",
+   "10-011": "89e7c2831a",
+   "10-007": "57d4984f56",
+   "10-008": "065763fc4c",
+   "10-005": "09f630eecd",
+   "10-001": "300a323c40",
+   "10-009": "497eb3cdaa"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "10-010",
+    "card_id": "EC-10-010",
+    "beat": "Two rear cars of a crowded train leave the track near Coalfield; a passenger says the engine had hit a cow. A man on the platform and Albert, an enslaved brakeman, are killed. Fence the pastures, bar riders from the platforms, or hire more hands to watch the rear?"
+   },
+   {
+    "order": 2,
+    "record_id": "10-011",
+    "card_id": "EC-10-011",
+    "beat": "Sparks from the engine set the express car alight near News Ferry, and it burns with everything in it. Your shippers want their goods paid for. Fit spark catchers and lose some pull, or move the express car to the far end of the train?"
+   },
+   {
+    "order": 3,
+    "record_id": "10-007",
+    "card_id": "EC-10-007",
+    "beat": "The paper reports three trains piled together at Coalfield, then admits a day later that the facts were much exaggerated and it was a slight accident. Your own small bump is tomorrow's headline. Invite the editor to see the track, or mend it before anyone comes?"
+   },
+   {
+    "order": 4,
+    "record_id": "10-008",
+    "card_id": "EC-10-008",
+    "beat": "Snowdrifts stop a passenger train west of Richmond, and a freight runs into it because the warning signal cannot be seen through the storm. Nobody is hurt, but they are a day late. Send men back along the line with noise instead of lamps, or stop all trains until it clears?"
+   },
+   {
+    "order": 5,
+    "record_id": "10-005",
+    "card_id": "EC-10-005",
+    "beat": "A freight loaded with army corn runs in the dark into a car the guards had pushed onto the Staunton River bridge, and part of it falls. The paper first gives six dead, then nine. Guards block your bridge tonight. Who must be told, and who makes sure they were?"
+   },
+   {
+    "order": 6,
+    "record_id": "10-001",
+    "card_id": "EC-10-001",
+    "beat": "A rail snaps under a Richmond-bound train near Amelia Court House and the last two box cars go down a bank. Conductor George W. Lindsay moves the hurt men to a passenger car and gets in two hours late. Run your worn rails slowly, or tear up a siding to replace them?"
+   },
+   {
+    "order": 7,
+    "record_id": "10-009",
+    "card_id": "EC-10-009",
+    "beat": "Two trains, one climbing and one coming down, meet at Chula. Two people die, and the paper does not name the enslaved man among them, only the estate that held him. Your report must list everyone who was aboard. Decide what your company writes down, and whom it owes."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Richmond & Danville Railroad",
+    "real": true,
+    "note": "The railroad in all seven chapters"
+   },
+   {
+    "name": "Albert (enslaved brakeman)",
+    "real": true,
+    "note": "Killed near Coalfield in April 1863; the record gives only this name"
+   },
+   {
+    "name": "George W. Lindsay",
+    "real": true,
+    "note": "Conductor who brought the hurt men in to Richmond in 1864"
+   },
+   {
+    "name": "Captain Taylor",
+    "real": true,
+    "note": "In charge of the train stalled in the snow"
+   }
+  ],
+  "ending_hooks": [
+   "The full list: your railroad becomes known for naming every worker and passenger in its reports.",
+   "Slow and certain: half the speed, new rails, and not one more wreck on your watch.",
+   "Run into the ground: the traffic never stops, the track gives out, and you start again from bare earth."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-09",
+  "kind": "recurring-character",
+  "title": "The Roads Around Richmond",
+  "premise": "Six troubles on two railroads that serve one wartime city: a washed-out track, a borrowed engine lost, two burst boilers, a broken axle, a meeting on the line. Between them come small mercies from strangers. The player runs worn engines into a crowded city and must decide what to mend first.",
+  "link_basis": "Three records name the Virginia Central Railroad and three the Richmond & Petersburg Railroad, all in Virginia between 1861 and 1864. In four of them the train is running to or from Richmond.",
+  "record_ids": [
+   "09-001",
+   "10-012",
+   "10-013",
+   "10-006",
+   "10-004",
+   "10-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "09-001": "7efb8575cb",
+   "10-012": "b029af3e44",
+   "10-013": "739d7e722b",
+   "10-006": "16a9e47354",
+   "10-004": "6cedab9b43",
+   "10-003": "9dffe1c477"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "09-001",
+    "card_id": "EC-09-001",
+    "beat": "A night train from Richmond carrying the Davies Rangers and the Davis Guards runs into a gap opened by heavy rain. Soldier John Larkin is killed. The rain is still falling on your line. Hold the troops until daylight, or send them at walking pace?"
+   },
+   {
+    "order": 2,
+    "record_id": "10-012",
+    "card_id": "EC-10-012",
+    "beat": "The bridge at Swift Creek gives way under the borrowed engine Jos. R. Anderson, which falls about forty feet into the water. The men aboard live. Trains drop to one each way a day. The engine was not yours. Pay its owner, lend one of yours, or fish it out?"
+   },
+   {
+    "order": 3,
+    "record_id": "10-013",
+    "card_id": "EC-10-013",
+    "beat": "The engine of a packed mail train blows up at Falling Creek, six miles from Richmond, killing five. Captured Union surgeons riding as prisoners treat the wounded. When help comes from the other side, how does your railroad repay it?"
+   },
+   {
+    "order": 4,
+    "record_id": "10-006",
+    "card_id": "EC-10-006",
+    "beat": "An axle breaks on the last car of a train above Bumpass. A soldier going back to his regiment is killed and is known only from the letters in his pockets. He is buried on Dr. Buckner's farm. Your railroad holds the letters. Will you find where they should go?"
+   },
+   {
+    "order": 5,
+    "record_id": "10-004",
+    "card_id": "EC-10-004",
+    "beat": "The boiler of a freight engine bursts in a deep cut outside Petersburg. Four railroad men die, and the paper thinks the cause will never be known. Your engines run hot and late every day. Lower the pressure and miss your times, or shop them one by one?"
+   },
+   {
+    "order": 6,
+    "record_id": "10-003",
+    "card_id": "EC-10-003",
+    "beat": "A passenger accommodation train and a southbound freight meet near Beaver Dam. An engine and cars are badly damaged, but nobody is hurt and the line is soon open. You have been lucky. Spend the evening celebrating, or rewriting the meeting orders?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Virginia Central Railroad",
+    "real": true,
+    "note": "The railroad in three chapters"
+   },
+   {
+    "name": "Richmond & Petersburg Railroad",
+    "real": true,
+    "note": "The railroad in three chapters"
+   },
+   {
+    "name": "Superintendent Gill",
+    "real": true,
+    "note": "Named in the Falling Creek record"
+   },
+   {
+    "name": "Robert Carpenter",
+    "real": true,
+    "note": "Soldier of the 55th North Carolina named in the Bumpass record"
+   },
+   {
+    "name": "Dr. B. M. Buckner",
+    "real": true,
+    "note": "The dead soldier was buried on his farm"
+   },
+   {
+    "name": "Lettie Graves",
+    "real": false,
+    "note": "Invented mail clerk on the player's line who takes charge of lost letters"
+   }
+  ],
+  "ending_hooks": [
+   "The letters go home: your lost-letter office outlives the war and becomes a beloved institution.",
+   "The good neighbor: every road that lent you an engine gets one back, and they send trade your way.",
+   "Cold boilers: you retire half the engines for safety and run a small, reliable railroad."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-10",
+  "kind": "recurring-character",
+  "title": "The Soldier in the Cars",
+  "premise": "He is never the same man, but he keeps coming back: the soldier as passenger. He leaves the rails on his way to war, jumps off a freight, is struck while going home on leave, and at last rides through a burning swamp to Maine. The player's railroad must carry him both ways.",
+  "link_basis": "Every record is about soldiers traveling by train between 1862 and 1865. They are different men on different railroads, and the records do not link the incidents.",
+  "record_ids": [
+   "14-009",
+   "14-005",
+   "10-002",
+   "14-012",
+   "14-014"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "14-009": "a3c0dd889f",
+   "14-005": "346fbf7560",
+   "10-002": "0431d55d6f",
+   "14-012": "52382a73be",
+   "14-014": "1b4176f56a"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "14-009",
+    "card_id": "EC-14-009",
+    "beat": "A train carrying the 94th New York Volunteers leaves the rails in Dutchess County, and five men are killed before they reach the front. A regiment boards your train tomorrow. Walk the track tonight, or run fewer cars at a slower speed?"
+   },
+   {
+    "order": 2,
+    "record_id": "14-005",
+    "card_id": "EC-14-005",
+    "beat": "A soldier jumps from a freight train at the foot of Superior Street in Cleveland. He bruises his back, and a wheel runs over his heel. Men keep riding your freights. Give them a safe car, stop the trains at the street, or chase them off?"
+   },
+   {
+    "order": 3,
+    "record_id": "10-002",
+    "card_id": "EC-10-002",
+    "beat": "A freight runs past a red signal at Stony Creek and strikes a mail train stopped for fuel and water. A wounded South Carolina soldier on his way home is killed. Your train is standing at the tank right now. Who walks back along the track, and how far?"
+   },
+   {
+    "order": 4,
+    "record_id": "14-012",
+    "card_id": "EC-14-012",
+    "beat": "Two troop trains collide near Bristol, Pennsylvania. Five people are killed and many more are hurt. The army has asked you for two specials close together. Space them out and be called slow, or add a lookout to the second?"
+   },
+   {
+    "order": 5,
+    "record_id": "14-014",
+    "card_id": "EC-14-014",
+    "beat": "A train taking about seven hundred Maine soldiers home runs through fire at Cedar Swamp. Smoke lies across your own track, and every man aboard wants to see home tonight. Stop, back up, or shut the windows and go?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Paulson",
+    "real": true,
+    "note": "South Carolina soldier named in the Stony Creek record"
+   },
+   {
+    "name": "Petersburg & Weldon Railroad",
+    "real": true,
+    "note": "The railroad in the Stony Creek chapter"
+   },
+   {
+    "name": "Corporal Amos Tilley",
+    "real": false,
+    "note": "Invented passenger who rides the player's trains in every chapter and hopes to get home; he was at none of the real accidents"
+   }
+  ],
+  "ending_hooks": [
+   "Home by supper: Tilley steps down at his own station, and the town turns out for the whole train.",
+   "The soldiers' railroad: veterans ride your line for years because you got them home.",
+   "One more stop: Tilley never leaves; he takes a job as your flagman and always walks back far enough."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-11",
+  "kind": "recurring-character",
+  "title": "The Reno Gang and the Express",
+  "premise": "Around Seymour, Indiana, the express car becomes the most dangerous place on the train. Robbers strike, other robbers copy them, guards shoot back, and then mobs take the law into their own hands and use the railroad to do it. The player must protect the money, the crew and, hardest of all, the prisoners.",
+  "link_basis": "Four of the seven records name the Renos. The other three tell of a robbery blamed on the gang and of Charles Roseberry, who was caught after an express robbery attempt and then hanged by a mob.",
+  "record_ids": [
+   "23-006",
+   "23-007",
+   "23-008",
+   "23-009",
+   "23-010",
+   "23-011",
+   "23-012"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "23-006": "a547effed3",
+   "23-007": "e078df83cd",
+   "23-008": "58f1c337ad",
+   "23-009": "5fb76761a1",
+   "23-010": "e3fe6e4b3b",
+   "23-011": "9e11c7e8a2",
+   "23-012": "b99f82cc9f"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "23-006",
+    "card_id": "EC-23-006",
+    "beat": "Two men hold revolvers to the head of the man in charge of a car leaving Seymour and rifle the safe. John and Simeon Reno and Frank Sparks are arrested five days later and freed on bail. Your express contract is up for renewal. Pay for a guard, or lower the price and take the risk?"
+   },
+   {
+    "order": 2,
+    "record_id": "23-007",
+    "card_id": "EC-23-007",
+    "beat": "Walker Hammond and Michael Colleran rob an express shipment of $10,000, and the Reno gang then takes it from them. The express company wants to know how word of the shipment got out. Change your schedules every week, or find out who has been talking?"
+   },
+   {
+    "order": 3,
+    "record_id": "23-008",
+    "card_id": "EC-23-008",
+    "beat": "Six men rush the engineer and fireman while the train takes water at Marshfield. About $96,000 goes from the safes, and the messenger is badly hurt. Your loneliest water tank is on the same kind of ground. Light it, guard it, or build a new one in town?"
+   },
+   {
+    "order": 4,
+    "record_id": "23-009",
+    "card_id": "EC-23-009",
+    "beat": "Robbers who try an express car are met by a volley from the guard inside and driven off. Charles Roseberry is later caught in a thicket near Rockford. Your guards want to try the same trap. It may work, but there are passengers in the next car. Do you allow it?"
+   },
+   {
+    "order": 5,
+    "record_id": "23-010",
+    "card_id": "EC-23-010",
+    "beat": "A mob stops the train carrying three accused robbers and hangs them near Seymour. No court has tried them. A red lantern is swinging ahead of your own prisoner train. Your crew looks to you: run through, reverse, or stop and hold the doors?"
+   },
+   {
+    "order": 6,
+    "record_id": "23-011",
+    "card_id": "EC-23-011",
+    "beat": "About 85 men ride a train to Lexington to seize Simeon and William Reno, but the brothers are not there. Strangers are buying tickets at your window with no luggage and no talk. Refuse the sale, warn the sheriff, or delay the train?"
+   },
+   {
+    "order": 7,
+    "record_id": "23-012",
+    "card_id": "EC-23-012",
+    "beat": "Masked men overpower the sheriff at New Albany and hang three Reno brothers and Charles Anderson, then leave on a train they have taken over. The railroad was used to do it. Decide how your company makes sure no one can take its trains this way again."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Simeon Reno",
+    "real": true,
+    "note": "Arrested in 1866, sought at Lexington, killed by the mob at New Albany in 1868"
+   },
+   {
+    "name": "John Reno",
+    "real": true,
+    "note": "Arrested in 1866 and freed on bail"
+   },
+   {
+    "name": "Charles Roseberry",
+    "real": true,
+    "note": "Caught near Rockford and then hanged by a mob in July 1868"
+   },
+   {
+    "name": "Ohio and Mississippi Railway",
+    "real": true,
+    "note": "The railroad in three chapters"
+   },
+   {
+    "name": "Josie Blackwood",
+    "real": false,
+    "note": "Invented telegraph operator on the player's line who can warn a sheriff if the player lets her; she accuses no real person"
+   }
+  ],
+  "ending_hooks": [
+   "The law arrives on time: your prisoner trains reach the courthouse, and trials are held.",
+   "The empty safe: you stop carrying cash, lose the contract, and the robbers lose interest.",
+   "The silent wire: a warning you did not send costs the line its good name, and you must earn it back."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-12",
+  "kind": "campaign",
+  "title": "The President's Train",
+  "premise": "Nothing tests a railroad like a train the whole country is watching. In April 1865 Lincoln's funeral train crosses Ohio and Indiana almost to the minute. The next year a crowd gathers for Andrew Johnson, and the platform built for it falls. The player must handle the train and the crowd.",
+  "link_basis": "All three records are about a train carrying a President, living or dead, in 1865 and 1866. The first two are successive days of the Lincoln funeral journey, reported by the same Indianapolis newspaper.",
+  "record_ids": [
+   "14-003",
+   "14-004",
+   "163-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "14-003": "45901b98e7",
+   "14-004": "b1f0f076ae",
+   "163-001": "4dea35b9a3"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "14-003",
+    "card_id": "EC-14-003",
+    "beat": "The funeral train of Abraham Lincoln reaches Columbus at 7:30 in the morning after leaving Cleveland just past midnight. The paper names the crew and times the small stations. Your company has been handed one night of such a journey. Pick your crew, and decide what all other trains must do."
+   },
+   {
+    "order": 2,
+    "record_id": "14-004",
+    "card_id": "EC-14-004",
+    "beat": "The nine-car train comes into Indianapolis at 7 in the morning, half an hour behind a pilot engine sent to clear the line. The departure is moved up to 11 that night. Change your orders at every station by wire, or refuse the new hour and keep the plan everyone knows?"
+   },
+   {
+    "order": 3,
+    "record_id": "163-001",
+    "card_id": "EC-163-001",
+    "beat": "A crowded temporary platform put up so people can see President Andrew Johnson's train collapses at Johnstown. At least four people are crushed and hundreds more are hurt. Your town's carpenters have built you a viewing stand overnight. Limit the crowd, test the boards, or move the train?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Abraham Lincoln",
+    "real": true,
+    "note": "His funeral train is the subject of two chapters"
+   },
+   {
+    "name": "Andrew Johnson",
+    "real": true,
+    "note": "President whose passing train drew the crowd at Johnstown"
+   },
+   {
+    "name": "E. S. Flint",
+    "real": true,
+    "note": "Superintendent named for the run to Columbus"
+   },
+   {
+    "name": "B. E. Smith",
+    "real": true,
+    "note": "President of the road that carried the funeral train to Indianapolis"
+   },
+   {
+    "name": "Ruth Pomeroy",
+    "real": false,
+    "note": "Invented special-trains clerk on the player's line; she plans only the player's trains"
+   }
+  ],
+  "ending_hooks": [
+   "To the minute: your line is asked to run every important train from then on.",
+   "The quiet station: you turn down ceremony, keep the crowd small, and nobody is hurt.",
+   "The company of carpenters: your tested, folding grandstands sell better than your tickets."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-13",
+  "kind": "recurring-character",
+  "title": "The Engine That Ran Away",
+  "premise": "Now and then the train leaves without its crew. A Massachusetts engine lets itself out for a run, a Delaware engine bolts for the next town, and the wind steals eight cars in Colorado. Nobody is reported killed in any of the three. The player's machines are about to grow minds of their own.",
+  "link_basis": "Each record tells of an engine or cars running along the line out of control with no crew left aboard by the end. The three runaways happen on different railroads and are not linked by the records.",
+  "record_ids": [
+   "169-005",
+   "169-003",
+   "169-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "169-005": "b6146ed9e3",
+   "169-003": "d4e6bbb684",
+   "169-006": "78941723f8"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "169-005",
+    "card_id": "EC-169-005",
+    "beat": "A freight engine left alone with steam up at Greenfield lets itself out of the engine house and runs until its steam gives out near South Deerfield. The crew fetches it home and still takes a train to Springfield. Who watches your engines at dawn: a paid hostler, a locked throttle, or nobody?"
+   },
+   {
+    "order": 2,
+    "record_id": "169-003",
+    "card_id": "EC-169-003",
+    "beat": "John Shorts finds the throttle will not close, and the engine bolts from Smyrna for Clayton. He jumps clear unhurt; the engine smashes into the depot platform. The same model stands in your yard, and its throttle has been stiff all week. Pull it from service on your busiest day?"
+   },
+   {
+    "order": 3,
+    "record_id": "169-006",
+    "card_id": "EC-169-006",
+    "beat": "Strong wind pushes eight coal-laden cars out of the yard at Akron and they roll off eastward. An engine chases them for about 97 miles until a brakeman couples on. Your cars are rolling now. Chase them, clear the line ahead, or turn them onto a siding and lose the coal?"
+   }
+  ],
+  "recurring": [
+   {
+    "name": "John Shorts",
+    "real": true,
+    "note": "Fireman who jumped clear at Smyrna"
+   },
+   {
+    "name": "Chicago, Burlington and Quincy",
+    "real": true,
+    "note": "The railroad in the Akron chapter"
+   },
+   {
+    "name": "Old Biscuit",
+    "real": false,
+    "note": "Invented locomotive on the player's line with a bad habit of leaving early"
+   }
+  ],
+  "ending_hooks": [
+   "Caught on the fly: your brakeman makes the coupling, and the chase becomes the line's favorite story.",
+   "Chocks and chains: after one escape every wheel in your yard is tied down, and mornings start later.",
+   "Retired with honors: Old Biscuit is put behind a fence in the town square, with its fire out."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ },
+ {
+  "storyline_id": "SL-united-states-14",
+  "kind": "recurring-character",
+  "title": "Something on the Cowcatcher",
+  "premise": "The front of the engine meets whatever is on the track. A cow puts a Civil War freight in the ditch, a calf rides two miles and walks home, a man lands on the cowcatcher after his sleigh is hit, and another cow wrecks a train in Michigan. The player's line runs through farm country.",
+  "link_basis": "In all four records an engine meets an animal or a sleigh on the track. The railroads are different and the events are separate.",
+  "record_ids": [
+   "12-004",
+   "169-002",
+   "169-004",
+   "169-001"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "12-004": "a8c8003652",
+   "169-002": "b2d28af5c6",
+   "169-004": "dd10ffdd49",
+   "169-001": "fc341a4452"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "12-004",
+    "card_id": "EC-12-004",
+    "beat": "A cow puts a Charleston & Savannah freight off the track, and the engine is badly damaged. That is one line in a company report. Your line has no fences and many cows. Build fences, pay farmers for losses, or fit a stouter cowcatcher?"
+   },
+   {
+    "order": 2,
+    "record_id": "169-002",
+    "card_id": "EC-169-002",
+    "beat": "A Kansas Pacific engine scoops up a calf, carries it for about two miles and lets it hop off when the train stops. The owner walks it home. Your passengers would love such a story. Give the calf a name on the station board, or keep quiet before the next farmer sends a bill?"
+   },
+   {
+    "order": 3,
+    "record_id": "169-004",
+    "card_id": "EC-169-004",
+    "beat": "A locomotive hits the sleigh of Adam Duschlap of Ann Arbor. He lands on the cowcatcher and rides it until the train stops, with only a small cut. His sled is broken. Replace the sled at once, put a bell at the crossing, or do both and skip the new paint?"
+   },
+   {
+    "order": 4,
+    "record_id": "169-001",
+    "card_id": "EC-169-001",
+    "beat": "A train on the Sand Beach division hits a cow and leaves the rails. Fireman Albert Daw is scalded and engineer George Wilson is cut; the engine and baggage car end in the ditch. The joke is over. Your crews want fences before they will run at night."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Adam Duschlap",
+    "real": true,
+    "note": "Ann Arbor man who rode the cowcatcher"
+   },
+   {
+    "name": "Albert Daw",
+    "real": true,
+    "note": "Fireman scalded on the Sand Beach division"
+   },
+   {
+    "name": "George Wilson",
+    "real": true,
+    "note": "Engineer cut in the same accident"
+   },
+   {
+    "name": "Kansas Pacific",
+    "real": true,
+    "note": "The railroad in the calf chapter"
+   },
+   {
+    "name": "Duchess",
+    "real": false,
+    "note": "Invented cow on the player's line who prefers the track to the pasture"
+   }
+  ],
+  "ending_hooks": [
+   "Good fences: the farmers and the railroad split the cost, and both sleep better.",
+   "Duchess rides again: the cow becomes the line's mascot, painted on every tender.",
+   "The bill of the herd: claims pile up until the line must hire a full-time cattle agent."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters"
+  ]
+ }
+]

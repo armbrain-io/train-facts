@@ -1,0 +1,822 @@
+[
+ {
+  "storyline_id": "SL-australia-01",
+  "kind": "campaign",
+  "title": "The Line Launceston Could Not Afford",
+  "premise": "A Tasmanian town renames its hotel for a railway that has not been started. A royal duke turns the first sod, eager passengers ride on ballast wagons, and the Launceston and Western opens already deep in debt. The government takes it over in 1873, the district is taxed for it, and the people of Longford answer with a din of improvised instruments and broken windows.",
+  "link_basis": "All five records name the Launceston and Western Railway. Longford appears in three of them: the hotel, the costly river bridge and the protest over the railway rate.",
+  "record_ids": [
+   "61-002",
+   "61-003",
+   "61-004",
+   "61-005",
+   "61-007"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "61-002": "c0f24546bf",
+   "61-003": "ae35186f1c",
+   "61-004": "729862f603",
+   "61-005": "362b64fd26",
+   "61-007": "d4f9207575"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "61-002",
+    "card_id": "EC-61-002",
+    "beat": "Before any building work begins, the Clarkes of Longford rename their hotel for the railway and make the licence formal. John Wright, who has put up a Railway Hotel sign without a proper licence, must find another name. Hook: sell naming rights early for quick cash, but every sign you allow raises the town's hopes and starts a clock on your opening day."
+   },
+   {
+    "order": 2,
+    "record_id": "61-003",
+    "card_id": "EC-61-003",
+    "beat": "The visiting Duke of Edinburgh turns the first sod at Launceston, only a year after the company was founded. Hook: spend heavily on the ceremony to win new subscribers, or keep the money for rails and accept a smaller crowd."
+   },
+   {
+    "order": 3,
+    "record_id": "61-004",
+    "card_id": "EC-61-004",
+    "beat": "People ride out from Inveresk on ballast wagons behind a contractor's engine, long before the line is ready. Hook: run more trial trips on unfinished track to lift public goodwill, at the risk of slowing the builders."
+   },
+   {
+    "order": 4,
+    "record_id": "61-005",
+    "card_id": "EC-61-005",
+    "beat": "The railway opens from Launceston to Deloraine with the company already deep in debt; the bridge over the South Esk at Longford alone cost £30,000. Hook: open on time and hide nothing from lenders, sell a share of the line, or ask the government for help before it comes asking for the railway."
+   },
+   {
+    "order": 5,
+    "record_id": "61-007",
+    "card_id": "EC-61-007",
+    "beat": "With the company failed, bailiffs seize flour, sugar and gin from people who will not pay the railway rate. A Longford crowd raises a din, breaks windows at two homes and vanishes. Refusals go on for months. Hook: press for every shilling, forgive the poorest, or win the town back with cheap fares."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Launceston and Western Railway",
+    "real": true,
+    "note": "The company at the centre of every chapter."
+   },
+   {
+    "name": "Duke of Edinburgh",
+    "real": true,
+    "note": "Turned the first sod, as named in the record."
+   },
+   {
+    "name": "John Wright",
+    "real": true,
+    "note": "Rival publican at Longford who had to rename his house."
+   },
+   {
+    "name": "Tilda Marrow",
+    "real": false,
+    "note": "Invented for the game. A company bookkeeper who shows the player the debt after each chapter. She has no part in the real events."
+   }
+  ],
+  "ending_hooks": [
+   "Solvent at last: the player clears the bridge debt before the government steps in and the town never sees a rate notice.",
+   "The people's line: the government takes over, but the player trades lower fares for an end to the protest.",
+   "The Railway Hotel outlives the railway company: the player goes under and the sign is the only thing still making money."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-02",
+  "kind": "recurring-character",
+  "title": "Hobart to Launceston: The Main Line's Hard Road",
+  "premise": "The Tasmanian Main Line Railway links Hobart with Launceston in 1876. Ten years later it suffers two fatal wrecks within a month, one with the Premier aboard and one on an unfastened swing bridge. Its money troubles end in a government purchase. A generation later, under state ownership, an express goes over near Campania, close to the ground of the earlier wreck.",
+  "link_basis": "Four records name the Tasmanian Main Line Railway, from opening to buyout. The fifth shares Campania with the June 1886 wreck and tells of the government system that the buyout created.",
+  "record_ids": [
+   "61-008",
+   "61-012",
+   "61-013",
+   "61-014",
+   "61-024"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "61-008": "14f9b03336",
+   "61-012": "99917b09cc",
+   "61-013": "6f1df76652",
+   "61-014": "ba4c5370c8",
+   "61-024": "c130019e78"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "61-008",
+    "card_id": "EC-61-008",
+    "beat": "The company opens its narrow gauge line from Hobart to Evandale, and a last extension in November reaches Western Junction and completes the link with Launceston. The western line there has a different gauge. Hook: pay for a transfer yard, relay one line, or make passengers and freight change trains."
+   },
+   {
+    "order": 2,
+    "record_id": "61-012",
+    "card_id": "EC-61-012",
+    "beat": "On a curve between Campania and Brighton a train leaves the rails. Driver John Bradshaw and fireman Joseph Rogers are killed; the Premier, the Attorney-General and the Treasurer are among the hurt. Hook: every politician is now watching. Ease the curves at great cost, or cut speeds and lose time on every trip."
+   },
+   {
+    "order": 3,
+    "record_id": "61-013",
+    "card_id": "EC-61-013",
+    "beat": "Within a month the express overturns at Bridgewater when a swing span that was not fastened opens beneath it. Fireman William Shaw and passenger Daniel Turner drown in the Derwent. Hook: buy locks that hold signals at danger until the span is secure, or post extra staff at the bridge day and night."
+   },
+   {
+    "order": 4,
+    "record_id": "61-014",
+    "card_id": "EC-61-014",
+    "beat": "After long money troubles the company is bought out by the Tasmanian government, and the purchase creates the Tasmanian Government Railways. Hook: name your price now, hold out and risk a worse offer, or stay on as manager under public ownership."
+   },
+   {
+    "order": 5,
+    "record_id": "61-024",
+    "card_id": "EC-61-024",
+    "beat": "The Hobart express leaves a curve about two miles north of Campania and overturns, killing driver Louis Goodchild and six passengers. No cause is ever settled. Hook: with no answer to act on, choose between inspecting every curve, every engine, or both, and explain the bill to the public."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Tasmanian Main Line Railway",
+    "real": true,
+    "note": "The company from opening to purchase."
+   },
+   {
+    "name": "Tasmanian Government Railways",
+    "real": true,
+    "note": "The state system that the 1890 purchase created."
+   },
+   {
+    "name": "Louis Goodchild",
+    "real": true,
+    "note": "Driver of the 1916 express, killed in the wreck."
+   },
+   {
+    "name": "Ewan Thackeray",
+    "real": false,
+    "note": "Invented for the game. A track walker who reports the state of curves and bridges to the player. He makes no claim about the cause of any real wreck."
+   }
+  ],
+  "ending_hooks": [
+   "The safe crossing: every swing span on the player's map is locked with its signals, and the insurers cut their rates.",
+   "One gauge, one island: the player joins both systems into a single line before the government makes an offer.",
+   "Sold for the debts: the player hands over the keys, keeps a small salary and starts the next chapter as a state manager."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-03",
+  "kind": "campaign",
+  "title": "Two Roads Out of the Copper Country",
+  "premise": "The mines of Tasmania's west coast need a way to the sea. The Mount Lyell company climbs out of Queenstown with a rack railway, and three years later the Emu Bay Railway ties Zeehan to the port of Burnie. The government line reaches Burnie as well. The rack line lasts until 1963, then comes back for tourists. The contest between routes is the game's framing; the records do not describe a feud.",
+  "link_basis": "Two records are the opening and closing of the Mount Lyell line from Queenstown. The Emu Bay record gives the west coast its other rail outlet, and it shares the port of Burnie with the government extension.",
+  "record_ids": [
+   "61-015",
+   "61-016",
+   "61-017",
+   "61-028"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "61-015": "fa6042b671",
+   "61-016": "dc0bc71075",
+   "61-017": "08cba09f36",
+   "61-028": "0673b9876c"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "61-015",
+    "card_id": "EC-61-015",
+    "beat": "The Mount Lyell company opens its line from Queenstown to Teepookana, with a rack section for the steep climbs, and the copper mines gain their own way out. Hook: buy costly rack engines that climb anywhere, or survey a longer and gentler route while the ore piles up."
+   },
+   {
+    "order": 2,
+    "record_id": "61-016",
+    "card_id": "EC-61-016",
+    "beat": "The last section of the Emu Bay Railway opens and joins the port of Burnie with the mining town of Zeehan, giving the west coast a rail route to the north-west coast. Hook: a second outlet has appeared. Cut your ore rates, seek a shared traffic deal, or win the mines with faster loading."
+   },
+   {
+    "order": 3,
+    "record_id": "61-017",
+    "card_id": "EC-61-017",
+    "beat": "The government carries its line from Ulverstone to Burnie and completes the rail connection between Hobart, Launceston and Burnie. Hook: the port now has more than one railway at its door. Pay for a better berth, or offer through tickets and share the wharf."
+   },
+   {
+    "order": 4,
+    "record_id": "61-028",
+    "card_id": "EC-61-028",
+    "beat": "After more than sixty years serving the copper mines, the line from Queenstown to Regatta Point closes. Decades later it returns as a tourist railway, with original rack engines put back in working order. Hook: scrap the old engines for cash today, or pay to store them and hope that visitors come."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Mount Lyell Mining and Railway Company",
+    "real": true,
+    "note": "Built the rack line from Queenstown."
+   },
+   {
+    "name": "Emu Bay Railway",
+    "real": true,
+    "note": "Joined Burnie with Zeehan."
+   },
+   {
+    "name": "Tasmanian Government Railways",
+    "real": true,
+    "note": "Brought the government line to Burnie."
+   },
+   {
+    "name": "Constance Weld",
+    "real": false,
+    "note": "Invented for the game. An ore broker who offers the player rival freight contracts. She stands for no real company."
+   }
+  ],
+  "ending_hooks": [
+   "King of the ore: both mining towns ship on the player's rails and the port doubles in size.",
+   "Shared wharf: the player and the rival road split the traffic and both survive the next slump.",
+   "Steam for sightseers: the mines close, but the stored rack engines earn more from visitors than they ever did from copper."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-04",
+  "kind": "campaign",
+  "title": "The Island That Kept Trying New Engines",
+  "premise": "Tasmania runs small railways with sharp curves, yet a rail history site credits it with two great firsts: the first Garratt type locomotive in the world, tried in 1910, and the first mainline diesels in Australia, which entered service in 1950. Two years after the diesels arrive, one more steam engine joins the fleet, and it is the last.",
+  "link_basis": "All three records are first runs or entries into service on the Tasmanian Government Railways and come from the same island fleet.",
+  "record_ids": [
+   "61-022",
+   "61-026",
+   "61-027"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "61-022": "2d544abdcf",
+   "61-026": "c1030ee3fa",
+   "61-027": "5f80d9a408"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "61-022",
+    "card_id": "EC-61-022",
+    "beat": "The small jointed engine K1, built for the North East Dundas line, makes its first trial run. A rail history site calls it the first Garratt type in the world. Hook: fund an untried engine that bends through sharp curves, or buy a proven one that needs straighter and dearer track."
+   },
+   {
+    "order": 2,
+    "record_id": "61-026",
+    "card_id": "EC-61-026",
+    "beat": "The first two diesel-electric engines, X1 and X2, enter service, and a rail history site calls them the first mainline diesels in Australia. By 1954 there are 32 of them. Hook: order the whole class at once for a better price, or test two and let other railways learn at their own expense."
+   },
+   {
+    "order": 3,
+    "record_id": "61-027",
+    "card_id": "EC-61-027",
+    "beat": "Two years after the diesels came, steam engine M7 goes to work, and no other steam engine enters service on the island after it. Hook: keep one steam shed alive for heavy days, or retrain its crews now and sell the spare parts while someone still wants them."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Tasmanian Government Railways",
+    "real": true,
+    "note": "The railway that ran all three engines."
+   },
+   {
+    "name": "Ada Quill",
+    "real": false,
+    "note": "Invented for the game. A workshop drafter who offers the player one risky design in each era. She did not design any real engine."
+   },
+   {
+    "name": "Old Kettle",
+    "real": false,
+    "note": "Invented for the game. A game-only nickname for the player's last steam engine. It is not a nickname given in the records."
+   }
+  ],
+  "ending_hooks": [
+   "First in the world: the player's strange little engine is copied everywhere and design fees pay for the diesels.",
+   "The last fire: the player keeps one steam engine for special trains, and it becomes the best loved thing on the railway.",
+   "Too early, too dear: the new engines arrive before the track can carry them and the player must sell half the order."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-05",
+  "kind": "campaign",
+  "title": "Smaller, Sadder, Still Running",
+  "premise": "From 1926 Tasmania's railway starts to shed the lines that do not pay. Over nearly ninety years it closes branches and gives up its regular passenger trains, yet it also opens a new port line, sees a dead branch revived by a preservation railway, comes back into public hands and moves its freight out of Hobart. The player's task is to choose what to save.",
+  "link_basis": "All six records follow the same Tasmanian network: the Tasmanian Government Railways, the closed branch at Don that found new life, and TasRail, the state company that later ran the system.",
+  "record_ids": [
+   "61-025",
+   "61-030",
+   "61-031",
+   "61-032",
+   "61-033",
+   "61-034"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "61-025": "77c6f55cd0",
+   "61-030": "04a9710099",
+   "61-031": "f530c69d80",
+   "61-032": "61ce46ad90",
+   "61-033": "d745d717f2",
+   "61-034": "20684dfcd2"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "61-025",
+    "card_id": "EC-61-025",
+    "beat": "The isolated line from Bellerive to Sorell shuts after thirty-four years, the first in a run of closures of lines that did not pay. Hook: close a losing branch and keep the cash, or spend to join it to the main network and hope the traffic follows."
+   },
+   {
+    "order": 2,
+    "record_id": "61-030",
+    "card_id": "EC-61-030",
+    "beat": "While other lines are cut back, a new railway opens to the deep-water port and industries at Bell Bay. Hook: put your last building money into one freight line to the docks, or share it among the old branches that voters love."
+   },
+   {
+    "order": 3,
+    "record_id": "61-031",
+    "card_id": "EC-61-031",
+    "beat": "A short piece of the closed Melrose branch near Devonport comes back to life as the Don River Railway. Hook: a group of enthusiasts asks for your abandoned track. Give it, lease it, or lift the rails for scrap."
+   },
+   {
+    "order": 4,
+    "record_id": "61-032",
+    "card_id": "EC-61-032",
+    "beat": "The last regular passenger train in Tasmania runs from Wynyard to Hobart in July. Hook: end the service quietly, run a grand farewell trip, or keep one train a week at a loss and see who thanks you."
+   },
+   {
+    "order": 5,
+    "record_id": "61-033",
+    "card_id": "EC-61-033",
+    "beat": "State-owned TasRail begins running the island's trains after years of private control. Hook: the network is back in public hands. Ask for money to repair track first, or show quick results with better freight trains."
+   },
+   {
+    "order": 6,
+    "record_id": "61-034",
+    "card_id": "EC-61-034",
+    "beat": "Freight handling leaves Hobart for a new hub at Brighton, about 25 km to the north, and goods trains no longer need the city yard. Hook: sell the old yard, keep a corridor for passengers some day, or build over it and never look back."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Tasmanian Government Railways",
+    "real": true,
+    "note": "Ran the lines that were cut."
+   },
+   {
+    "name": "Don River Railway",
+    "real": true,
+    "note": "Brought part of a closed branch back to life."
+   },
+   {
+    "name": "TasRail",
+    "real": true,
+    "note": "The state-owned company that took over the trains."
+   },
+   {
+    "name": "Hector Plumley",
+    "real": false,
+    "note": "Invented for the game. A letter writer who objects to every closure and buys a ticket on every last train. He stands for no real person."
+   }
+  ],
+  "ending_hooks": [
+   "Lean and solid: only freight remains, but every mile pays and the player finally balances the books.",
+   "The branch that would not die: a revived line draws so many visitors that the player reopens the next stop.",
+   "Passengers again: the player kept the old corridor, and a new government pays to put people back on it."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-06",
+  "kind": "recurring-character",
+  "title": "Melbourne's First Rails and the City They Made",
+  "premise": "It starts with a short steam line to the port, the Lieutenant-Governor on board and two warships firing salutes. The private company grows with Melbourne until the state buys it in 1878 for more than a million pounds. The Victorian Railways then inherits the headaches of a big city: head-on trains near Hawthorn, a flooded cutting at South Yarra and a fatal collision at Richmond station.",
+  "link_basis": "The first two records name the Melbourne and Hobson's Bay Railway, whose lines became part of the Victorian Railways. The other three are Victorian Railways events on Melbourne's suburban lines.",
+  "record_ids": [
+   "61-001",
+   "61-009",
+   "61-010",
+   "61-018",
+   "61-023"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "61-001": "37cbac258a",
+   "61-009": "1cc8834585",
+   "61-010": "8c0345b1b3",
+   "61-018": "7831f34854",
+   "61-023": "cd6a0933be"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "61-001",
+    "card_id": "EC-61-001",
+    "beat": "The line from Melbourne to the port at Sandridge opens. Sir Charles and Lady Hotham ride the train, and two warships fire salutes. The trip takes ten minutes. Hook: build your own engine in a hurry for the opening, or wait for a ship to bring one and lose the summer trade."
+   },
+   {
+    "order": 2,
+    "record_id": "61-009",
+    "card_id": "EC-61-009",
+    "beat": "The Victorian government buys the private company that ran the city's early suburban lines for £1,320,820. Hook: sell the whole network at a high price, keep the best line and sell the rest, or refuse and face a state rival."
+   },
+   {
+    "order": 3,
+    "record_id": "61-010",
+    "card_id": "EC-61-010",
+    "beat": "Two suburban trains meet head on between East Richmond and Hawthorn. One person dies and many are hurt; the enginemen stay on board until the last moments, then jump. Hook: double the track, or buy a system that lets only one train at a time onto a single section."
+   },
+   {
+    "order": 4,
+    "record_id": "61-018",
+    "card_id": "EC-61-018",
+    "beat": "Flood water fills the railway cutting at South Yarra, and a steam train is photographed pushing through it. Hook: send the next train into the water with a brave crew and a slow bell, or stop the line and pay for cabs and drains."
+   },
+   {
+    "order": 5,
+    "record_id": "61-023",
+    "card_id": "EC-61-023",
+    "beat": "A steam train runs into another passenger train standing at Richmond station. Nine people are killed, and sources disagree on how many are hurt. Hook: traffic has outgrown the signals. Run fewer trains now, or raise fares to pay for closer signal control."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Melbourne and Hobson's Bay Railway",
+    "real": true,
+    "note": "The private company from opening day to sale."
+   },
+   {
+    "name": "Victorian Railways",
+    "real": true,
+    "note": "The state system that took over the lines."
+   },
+   {
+    "name": "Sir Charles Hotham",
+    "real": true,
+    "note": "Rode the opening train, as named in the record."
+   },
+   {
+    "name": "Pip Larkin",
+    "real": false,
+    "note": "Invented for the game. A station messenger who grows old with the network and introduces each new era. Pip witnesses nothing that the records do not show."
+   }
+  ],
+  "ending_hooks": [
+   "The ten-minute promise: the player keeps the port line fast, safe and profitable through every change of owner.",
+   "Million-pound handshake: the player sells at the top of the market and uses the cash to start again in open country.",
+   "City at a standstill: traffic outruns the signals and the player must close a line for a season to rebuild it."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-07",
+  "kind": "recurring-character",
+  "title": "Four Hard Lessons on the Victorian Railways",
+  "premise": "The Victorian Railways carries people far across the state, and the same company meets trouble in four different shapes: two trains in rain and darkness, a late holiday special struck from behind, a bridge weakened by winter floods, and a sleeper express whose driver had collapsed. Each chapter asks the player what one more safeguard is worth.",
+  "link_basis": "All four records name the Victorian Railways as the operator. Three are collisions between two trains; the fourth is a bridge failure under a train.",
+  "record_ids": [
+   "61-011",
+   "61-019",
+   "61-021",
+   "61-029"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "61-011": "9c5075ca34",
+   "61-019": "0aa85b383d",
+   "61-021": "ad5f1a0c30",
+   "61-029": "db09680fe2"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "61-011",
+    "card_id": "EC-61-011",
+    "beat": "Two trains run into each other head on in darkness and heavy rain near Little River, and three people are killed. Hook: hold all trains at stations in bad weather and miss every timetable, or pay for telegraph checks before a train may leave."
+   },
+   {
+    "order": 2,
+    "record_id": "61-019",
+    "card_id": "EC-61-019",
+    "beat": "A crowded holiday train from Ballarat, running late, is struck from behind by a Bendigo train at Sunshine. Forty-four people are killed. The railway pays £125,000 in compensation, and both Bendigo train drivers are found not guilty. Hook: build a safety fund before the holidays, or gamble the whole budget on full trains."
+   },
+   {
+    "order": 3,
+    "record_id": "61-021",
+    "card_id": "EC-61-021",
+    "beat": "After winter floods, a railway bridge over McCallums Creek gives way beneath a train because the footing of one support has been weakened. Nobody is killed. Hook: send divers and inspectors to every bridge after high water, or reopen quickly and trust the ones that look sound."
+   },
+   {
+    "order": 4,
+    "record_id": "61-029",
+    "card_id": "EC-61-029",
+    "beat": "The Southern Aurora sleeper runs head on into a goods train near Violet Town. Nine people die. The express driver had died or lost consciousness about ten kilometres earlier. Hook: fit a device that stops the train when a driver stops responding, or add a second person to every cab."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "Victorian Railways",
+    "real": true,
+    "note": "Operator in all four chapters."
+   },
+   {
+    "name": "Southern Aurora",
+    "real": true,
+    "note": "The sleeper express in the last chapter."
+   },
+   {
+    "name": "Inspector Maud Ferrier",
+    "real": false,
+    "note": "Invented for the game. A safety adviser who offers the player one new device in each chapter. She blames no real person and took part in no real inquiry."
+   }
+  ],
+  "ending_hooks": [
+   "The guardian line: every safeguard is in place, and the player's railway becomes the one families choose at holiday time.",
+   "The compensation year: one bad night empties the treasury, and the player must sell a branch to pay what is owed.",
+   "Slow but sure: trains run late in every storm, passengers grumble, and nobody is hurt."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-08",
+  "kind": "recurring-character",
+  "title": "Redfern to the Underground: Sydney Grows Up by Rail",
+  "premise": "Sydney takes a holiday for its first train in 1855. As the city grows, its railway gathers stories: a woodcarter hit at a crossing and then thrown from a runaway ambulance, a fatal collision outside the Redfern terminus, and a workshop dispute that grows until about 100,000 people are on strike. In 1926 trains begin to run beneath the streets.",
+  "link_basis": "All five are Sydney rail records. Redfern links the first three: it is the starting point in 1855, the city station in the woodcarter's story and the scene of the 1894 collision. Four name the New South Wales Government Railways.",
+  "record_ids": [
+   "62-001",
+   "62-004",
+   "62-008",
+   "62-003",
+   "62-002"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "62-001": "f24b494507",
+   "62-004": "799e36f026",
+   "62-008": "2efc990a43",
+   "62-003": "6086abfce3",
+   "62-002": "0b425a436f"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "62-001",
+    "card_id": "EC-62-001",
+    "beat": "The first railway in New South Wales opens from Redfern to Parramatta. Public offices, banks and most shops close, and ships and streets are hung with flags. Hook: decorate every station for a crowd bonus, or save the bunting money for extra carriages when over 350,000 people ride in the first full year."
+   },
+   {
+    "order": 2,
+    "record_id": "62-004",
+    "card_id": "EC-62-004",
+    "beat": "A train smashes David McKenzie's cart at the Homebush crossing. He is put on the same train to reach hospital, only to be thrown out when the borrowed ambulance horse bolts in the city. He survives. Hook: pay for gates and a keeper at busy crossings, or keep a proper ambulance ready at the terminus."
+   },
+   {
+    "order": 3,
+    "record_id": "62-008",
+    "card_id": "EC-62-008",
+    "beat": "In the morning a suburban train from Strathfield and another train meet head to head outside Redfern terminus after a stop signal is passed. Sources count 13 or 14 dead. Hook: rebuild the approach with linked signals and points, or limit how many trains may enter the terminus each hour."
+   },
+   {
+    "order": 4,
+    "record_id": "62-003",
+    "card_id": "EC-62-003",
+    "beat": "A strike begins at the Randwick and Eveleigh workshops and spreads to other industries until about 100,000 workers are out. Hook: talk early and give ground, hold firm and watch repairs pile up, or offer a trial period that both sides can leave with dignity."
+   },
+   {
+    "order": 5,
+    "record_id": "62-002",
+    "card_id": "EC-62-002",
+    "beat": "The first section of Sydney's underground railway begins operating, and crowds are photographed at the entrance to St James station. Hook: dig deeper into debt for a second section while the city is excited, or let the first one earn its keep."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "New South Wales Government Railways",
+    "real": true,
+    "note": "Named in every chapter after the opening day."
+   },
+   {
+    "name": "David McKenzie",
+    "real": true,
+    "note": "Woodcarter who survived two accidents in one day."
+   },
+   {
+    "name": "Flora Banks",
+    "real": false,
+    "note": "Invented for the game. A flag seller who appears at each opening, crossing and station gate to tell the player the public's mood. She stands for no real person."
+   }
+  ],
+  "ending_hooks": [
+   "A city beneath the city: the underground pays for itself and the player links every suburb to it.",
+   "Settled before breakfast: the player ends the workshop dispute on its first day and gains the most loyal crews in the game.",
+   "Gridlock at the terminus: too many trains chase too few platforms, and the player must build a new city station."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-09",
+  "kind": "recurring-character",
+  "title": "An Axle, a Coupling Pin and a Rail",
+  "premise": "Small pieces of metal bring big trains to grief in New South Wales. A cracked axle is blamed when the paper train leaves the bend at Rocky Ponds. A cheap coupling pin is named after runaway wagons roll into the Moree Mail at Murulla. Then the South-West Mail goes down a bank at Rocky Ponds, and tests find a broken rail. The player must decide what upkeep is worth.",
+  "link_basis": "All three records name the New South Wales Government Railways and a small failed part. The first and last also share Rocky Ponds near Harden, 50 years apart.",
+  "record_ids": [
+   "62-005",
+   "62-007",
+   "62-006"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "62-005": "0cd70764a0",
+   "62-007": "d36bfd8242",
+   "62-006": "fd87242160"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "62-005",
+    "card_id": "EC-62-005",
+    "beat": "The paper train leaves the rails on the bend at Rocky Ponds, and its passenger carriage swings out over a steep bank without falling. A cracked axle on a goods wagon is blamed, and a man is later jailed for stealing from the wreck. Hook: test every axle, or post guards and hope that the bank holds next time."
+   },
+   {
+    "order": 2,
+    "record_id": "62-007",
+    "card_id": "EC-62-007",
+    "beat": "Runaway wagons from a goods train roll into the Sydney-bound Moree Mail near Murulla. Sources count 26 or 27 dead. A disaster archive says that a coupling pin worth about 1s 3d could have prevented it. Hook: replace every worn pin on the railway, or spend the money where passengers will see it."
+   },
+   {
+    "order": 3,
+    "record_id": "62-006",
+    "card_id": "EC-62-006",
+    "beat": "Before dawn the South-West Mail goes down a bank near Rocky Ponds, and four people in a first-class carriage die. More than an hour later a two-year-old girl is found alive. A fractured rail is found and the deaths are ruled accidental. Hook: renew old track before fast night trains run, or slow them down on every bend."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "New South Wales Government Railways",
+    "real": true,
+    "note": "Operator in all three chapters."
+   },
+   {
+    "name": "Rocky Ponds",
+    "real": true,
+    "note": "The bend near Harden where two of the chapters take place."
+   },
+   {
+    "name": "Moree Mail",
+    "real": true,
+    "note": "The night train struck near Murulla."
+   },
+   {
+    "name": "Bert Callow",
+    "real": false,
+    "note": "Invented for the game. A stores clerk who shows the player what each small part costs and what is left in the box. He supplied nothing to any real train."
+   }
+  ],
+  "ending_hooks": [
+   "Pennies well spent: the player replaces every worn part, and a dull ledger becomes the safest record in the country.",
+   "The bend is gone: the player pays for a new route around the worst curve and the old one becomes a walking track.",
+   "Show over substance: new paint wins prizes, then a small part fails and the player must win back every passenger."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ },
+ {
+  "storyline_id": "SL-australia-10",
+  "kind": "rivalry",
+  "title": "New Zealand Trains Against the Animal Kingdom",
+  "premise": "Across sixty years New Zealand trains are held up by everything that crawls, gallops or charges. Caterpillars cover the rails near Waverley and again near Fordell. Three covered horses race the Invercargill express. A stray dog chases a train up the Remuera hill and wins a berth on a battleship. A bull takes on an express and knocks a carriage off the line. The running score is a game idea.",
+  "link_basis": "All five records are New Zealand trains delayed, chased or stopped by animals. The two caterpillar records share the same cause and the same cure, sand on the rails, and both happened on the Wanganui side of the North Island.",
+  "record_ids": [
+   "173-001",
+   "158-004",
+   "173-002",
+   "173-004",
+   "173-003"
+  ],
+  "source_status": "unchecked",
+  "source_hash": {
+   "173-001": "3706fd7265",
+   "158-004": "717dd2fb03",
+   "173-002": "be6c8c0666",
+   "173-004": "623003de74",
+   "173-003": "6d866dea73"
+  },
+  "chapters": [
+   {
+    "order": 1,
+    "record_id": "173-001",
+    "card_id": "EC-173-001",
+    "beat": "Morning and evening trains toward Wanganui are halted by a mass of caterpillars on the rails between Waverley and Nukumaru. Staff must sweep the line and spread sand before the wheels will grip. Hook: score one to the caterpillars. Carry sand on every engine from now on, or keep brooms at the stations and pray."
+   },
+   {
+    "order": 2,
+    "record_id": "158-004",
+    "card_id": "EC-158-004",
+    "beat": "Three covered horses run ahead of the morning express for six miles, cross a bridge on its two middle planks and leap a culvert before trackmen turn them off. The train is six minutes late. Hook: fence the line, whistle harder, or sell tickets for the window seats."
+   },
+   {
+    "order": 3,
+    "record_id": "173-002",
+    "card_id": "EC-173-002",
+    "beat": "The afternoon train for Auckland meets millions of caterpillars crossing the line near Fordell on their way to a field of oats. Its wheels skid until sand is put down. Hook: if you learned the lesson of Waverley, the sand is already aboard. If not, the oats go to the caterpillars and the hour goes to them too."
+   },
+   {
+    "order": 4,
+    "record_id": "173-004",
+    "card_id": "EC-173-004",
+    "beat": "A guard refuses to let 500 visiting American sailors take a stray dog to Rotorua. The dog waits, chases the train as it labours up the Remuera hill, and is pulled aboard. It returns as a ship's mascot. Hook: add a helper engine for the hill, or run slowly and see who else climbs on."
+   },
+   {
+    "order": 5,
+    "record_id": "173-003",
+    "card_id": "EC-173-003",
+    "beat": "A bull charges the New Plymouth to Wellington express at a level crossing and partly derails it. The damaged second carriage is left at Normanby, and the train goes on two hours late with nobody hurt. Hook: put gates on farm crossings, keep a spare carriage nearby, or order a stouter front end."
+   }
+  ],
+  "recurring": [
+   {
+    "name": "The Scorekeeper",
+    "real": false,
+    "note": "Invented for the game. A newspaper reader who keeps a tally of trains against animals and awards the player a prize at the end."
+   },
+   {
+    "name": "Sandy",
+    "real": false,
+    "note": "Invented for the game. The game's name for the player's sand crew. It is not a person named in the records."
+   },
+   {
+    "name": "Admiral Biscuit",
+    "real": false,
+    "note": "Invented for the game. The game's own stray dog, which may follow the player's trains. It is not the name of the real dog; the record gives none."
+   }
+  ],
+  "ending_hooks": [
+   "Trains win on points: sand, fences and gates are all in place, and the last chapter passes with nothing but a disappointed bull.",
+   "Mascot of the line: the player lets the dog stay, and ticket sales rise wherever it rides.",
+   "The animals take the cup: the player ignores every warning and the winter timetable is rewritten around the caterpillars."
+  ],
+  "invented": [
+   "title",
+   "premise",
+   "beats",
+   "ending_hooks",
+   "fictional characters in recurring"
+  ]
+ }
+]
