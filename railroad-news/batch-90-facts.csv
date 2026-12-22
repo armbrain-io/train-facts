@@ -12,19 +12,18 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-002,people_named,General Louis Faidherbe,,1884,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-002,money,"3,299,000 francs refused",,1884,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-002,first_reported,"Le Sémaphore de Marseille, 6 February 1884",,1884,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
-90-002,how_it_ended,Work limped on; the Niger was reached only in 1904.,,1884,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,"Le vote, d'ailleurs, n'implique pas la suspension des travaux sur la ligne de Kayes à Bafoulabé","The vote, moreover, does not mean the works on the line from Kayes to Bafoulabé are suspended"
+90-002,how_it_ended,Work limped on; the Niger was reached only in 1904.,,1884,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
+90-002,detail,supporting detail quoted from the page,,1884,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,"Le vote, d'ailleurs, n'implique pas la suspension des travaux sur la ligne de Kayes à Bafoulabé","The vote, moreover, does not mean the works on the line from Kayes to Bafoulabé are suspended"
 90-003,event_date,1885-07-06,,1885,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,l'inauguration eut lieu le 6 juillet 1885,the opening took place on 6 July 1885
 90-003,place,Dakar to Saint-Louis,,1885,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-003,country,Senegal,,1885,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-003,railroad,Dakar to Saint-Louis Railway,,1885,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
-90-003,how_it_ended,Groundnut traffic made the line pay.,,1885,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,"Le trajet de Dakar à Saint-Louis se fait en dix heures, arrêts compris","The trip from Dakar to Saint-Louis takes ten hours, stops included"
 90-004,event_date,1888-01,,1888,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-004,place,Kayes to Bafoulabé,,1888,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-004,country,Mali (then French Sudan),,1888,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-004,railroad,Kayes to Niger Railway,,1888,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,"fait poser, dans ce but, un chemin de fer Decauville de Kayes à Bafoulabé.",is having a Decauville railway laid for this purpose from Kayes to Bafoulabé.
 90-004,people_named,Colonel Joseph Gallieni,,1888,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-004,first_reported,"Le Soleil, 16 January 1888",,1888,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
-90-004,how_it_ended,A full railway followed slowly.,,1888,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-005,event_date,1890-10-09,,1890,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,interrompant ainsi la circulation des trains du 9 octobre au 10 décembre.,so stopping the running of trains from 9 October to 10 December.
 90-005,place,Dakar to Saint-Louis line,,1890,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-005,country,Senegal,,1890,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
@@ -43,7 +42,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-007,railroad,Kayes to Niger Railway,,1897,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-007,people_named,"André Lebon (minister, then touring)",,1897,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-007,first_reported,"Journal des débats, 14 November 1897",,1897,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
-90-007,how_it_ended,Work went on.,,1897,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-008,event_date,1897-10,,1897,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-008,place,Kayes to Bamako works,,1897,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-008,country,Mali (then French Sudan),,1897,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
@@ -58,12 +56,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-009,railroad,Kayes to Niger Railway,,1899,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-009,people_named,46 Chinese workers (not named),,1899,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,"Quarante-six de ces derniers, sous la conduite de trois caïs et d'un compradore, sont partis","Forty-six of them, led by three foremen and a compradore, have left"
 90-009,first_reported,"L'Avenir du Tonkin, 25 September 1899",,1899,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
-90-009,how_it_ended,The paper does not say how they fared.,,1899,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-010,event_date,1900-07,,1900,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-010,place,Dakar and Rufisque,,1900,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,L'exploitation de la ligne de Dakar à Saint-Louis a été considérablement troublée,The working of the line from Dakar to Saint-Louis was considerably disturbed
 90-010,country,Senegal,,1900,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-010,railroad,Dakar to Saint-Louis Railway,,1900,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
-90-010,how_it_ended,Service came back when the epidemic passed.,,1900,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-011,event_date,1904-05-19,,1904,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,"un train est, pour la première fois, entré en gare de Bamako.",a train has for the first time come into Bamako station.
 90-011,place,Bamako,,1904,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-011,country,Mali (then French Sudan),,1904,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
@@ -75,7 +71,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-012,country,Mali (then French Sudan),,1907,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-012,railroad,Kayes to Niger Railway,,1907,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-012,first_reported,"La Dépêche coloniale, 23 May 1907",,1907,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
-90-012,how_it_ended,The supplies went on.,,1907,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,les champagnes Deutz et Geldermann sont largement représentés dans les réapprovisionnements annuels.,Deutz and Geldermann champagnes are well represented in the yearly supplies.
 90-013,event_date,1908-04-20,,1908,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-013,place,Dakar to Saint-Louis,,1908,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
 90-013,country,Senegal,,1908,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Dakar-Saint-Louis.pdf,archive,,
@@ -88,7 +83,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-014,country,Senegal,,1912,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-014,railroad,Thiès to Kayes Railway,,1912,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-014,first_reported,"La Dépêche coloniale, 17 March 1912",,1912,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
-90-014,how_it_ended,The through line was finished in 1923.,,1912,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,me disait avoir fait circuler sur sa voie un train de 630 tonnes.,told me that he had run a train of 630 tonnes on his track.
+90-014,how_it_ended,The through line was finished in 1923.,,1912,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
+90-014,detail,supporting detail quoted from the page,,1912,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,me disait avoir fait circuler sur sa voie un train de 630 tonnes.,told me that he had run a train of 630 tonnes on his track.
 90-015,event_date,1923-08,,1923,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,"Depuis le début du mois d’août dernier, le chemin de fer de Thiès à Kayes est terminé.",Since the beginning of last August the railway from Thiès to Kayes has been finished.
 90-015,place,Thiès to Kayes,,1923,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-015,country,Senegal and Mali (then French Sudan),,1923,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
@@ -102,7 +98,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-016,railroad,Thiès to Niger Railway,,1925,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-016,people_named,Pierre Valude (deputy and writer); Governor-General Jules Carde,,1925,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
 90-016,first_reported,"Les Annales coloniales, 1 December 1925",,1925,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
-90-016,how_it_ended,New engines and wagons were ordered.,,1925,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,Un seul train du Thiès-Kayes suffit pour évacuer 7 trains du Kayes-Niger.,A single Thiès-Kayes train is enough to clear 7 trains of the Kayes-Niger.
+90-016,how_it_ended,New engines and wagons were ordered.,,1925,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,,
+90-016,detail,supporting detail quoted from the page,,1925,https://www.entreprises-coloniales.fr/afrique-occidentale/Chfer_Thies-Niger.pdf,archive,Un seul train du Thiès-Kayes suffit pour évacuer 7 trains du Kayes-Niger.,A single Thiès-Kayes train is enough to clear 7 trains of the Kayes-Niger.
 90-017,event_date,1938-09-27,,1938,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
 90-017,place,Thiès,,1938,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
 90-017,country,Senegal,,1938,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
@@ -116,7 +113,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-018,country,Senegal and Mali (then French Sudan),,1947,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
 90-018,railroad,Dakar to Niger Railway,,1947,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
 90-018,people_named,Henri Cunéo (railway director),,1947,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
-90-018,how_it_ended,It ended in March 1948; the page read does not give the terms.,,1947,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
+90-018,how_it_ended,It ended in March 1948.,,1947,https://www.academieoutremer.fr/wp-content/uploads/2021/05/Lescanne-Greve-Dakar-Niger.pdf,archive,,
 90-019,event_date,1898-12,,1898,https://archive.spectator.co.uk/article/3rd-march-1900/11/the-lions-that-stopped-the-railway,newspaper,,
 90-019,place,Tsavo,,1898,https://archive.spectator.co.uk/article/3rd-march-1900/11/the-lions-that-stopped-the-railway,newspaper,,
 90-019,country,Kenya (then East Africa Protectorate),,1898,https://archive.spectator.co.uk/article/3rd-march-1900/11/the-lions-that-stopped-the-railway,newspaper,,
@@ -139,7 +136,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-022,place,Kumasi,,1903,https://railwaywondersoftheworld.com/gold-coast.html,website,,
 90-022,country,Ghana (then Gold Coast),,1903,https://railwaywondersoftheworld.com/gold-coast.html,website,,
 90-022,railroad,Gold Coast Government Railway,,1903,https://railwaywondersoftheworld.com/gold-coast.html,website,,
-90-022,how_it_ended,Cocoa became the line's great traffic.,,1903,https://railwaywondersoftheworld.com/gold-coast.html,website,,
 90-023,event_date,1925-04,,1925,https://railwaywondersoftheworld.com/gold-coast.html,website,,
 90-023,place,Kumasi,,1925,https://railwaywondersoftheworld.com/gold-coast.html,website,,
 90-023,country,Ghana (then Gold Coast),,1925,https://railwaywondersoftheworld.com/gold-coast.html,website,,
@@ -180,13 +176,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-029,country,Kenya (then East Africa Protectorate),,1901,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-029,railroad,Uganda Railway,,1901,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-029,people_named,George Whitehouse (chief engineer),,1901,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
-90-029,how_it_ended,Steamers brought up in pieces carried on across the lake.,,1901,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-030,event_date,1909,,1909,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-030,place,Mombasa to Nairobi,,1909,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-030,country,Kenya (then East Africa Protectorate),,1909,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-030,railroad,Uganda Railway,,1909,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-030,people_named,Theodore Roosevelt (former US president),,1909,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
-90-030,how_it_ended,The line became the way to go on safari.,,1909,https://en.wikipedia.org/wiki/Uganda_Railway,wikipedia,,
 90-031,event_date,1967-09-06,,1967,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
 90-031,place,"Beijing, on the Tanzania to Zambia railway",,1967,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
 90-031,country,Tanzania and Zambia,,1967,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
@@ -198,7 +192,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-032,place,"Great Ruaha River, Tanzania",,1970,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
 90-032,country,Tanzania,,1970,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
 90-032,railroad,TAZARA,,1970,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
-90-032,how_it_ended,Both the road and the railway were finished.,,1970,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
 90-033,event_date,1975-10-24,,1975,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
 90-033,place,Dar es Salaam,,1975,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
 90-033,country,Tanzania,,1975,https://en.wikipedia.org/wiki/Tanzam,wikipedia,,
@@ -223,12 +216,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-036,country,Cameroon,,2016,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
 90-036,railroad,Camrail,,2016,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
 90-036,killed,at least 70,people,2016,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
-90-036,how_it_ended,The page read gives no outcome.,,2016,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,the worst rail accident in its history.,
 90-037,event_date,1974,,1974,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
 90-037,place,Yaoundé to Ngaoundéré,,1974,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
 90-037,country,Cameroon,,1974,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
 90-037,railroad,Trans-Cameroon Railway,,1974,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
-90-037,how_it_ended,It is still the country's main line.,,1974,https://wikiwand.com/en/articles/History_of_rail_transport_in_Cameroon,wikipedia,,
 90-038,event_date,1899-05,,1899,https://railwaywondersoftheworld.com/nigeria.html,website,,
 90-038,place,Freetown to Songo,,1899,https://railwaywondersoftheworld.com/nigeria.html,website,,
 90-038,country,Sierra Leone,,1899,https://railwaywondersoftheworld.com/nigeria.html,website,,
@@ -238,14 +229,12 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-039,place,Freetown (Hill Station),,1929,https://railwaywondersoftheworld.com/nigeria.html,website,,
 90-039,country,Sierra Leone,,1929,https://railwaywondersoftheworld.com/nigeria.html,website,,
 90-039,railroad,Sierra Leone Government Railway,,1929,https://railwaywondersoftheworld.com/nigeria.html,website,,
-90-039,how_it_ended,The buses stayed.,,1929,https://railwaywondersoftheworld.com/nigeria.html,website,,
 90-040,event_date,1909-12,,1909,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Ch._fer_Djibouti-Addis-Abeba.pdf,archive,,
 90-040,place,"Paris, on the Djibouti to Addis Ababa line",,1909,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Ch._fer_Djibouti-Addis-Abeba.pdf,archive,,
 90-040,country,Djibouti and Ethiopia,,1909,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Ch._fer_Djibouti-Addis-Abeba.pdf,archive,,
 90-040,railroad,Djibouti to Addis Ababa Railway,,1909,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Ch._fer_Djibouti-Addis-Abeba.pdf,archive,,
 90-040,people_named,Jean Jaurès (deputy); Stéphen Pichon (foreign minister); Emperor Menelik II,,1909,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Ch._fer_Djibouti-Addis-Abeba.pdf,archive,Je constate que vous avez engagé gravement la politique de ce pays,I note that you have seriously committed this country's policy
 90-040,first_reported,"Journal officiel de la République française, 30 December 1909",,1909,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Ch._fer_Djibouti-Addis-Abeba.pdf,archive,,
-90-040,how_it_ended,The railway was carried on under a new company.,,1909,https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Ch._fer_Djibouti-Addis-Abeba.pdf,archive,,
 90-041,event_date,1902-03-12,,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,,
 90-041,place,"Paris, on the Cotonou line",,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,,
 90-041,country,Benin (then Dahomey),,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,,
@@ -253,4 +242,5 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 90-041,people_named,Planche and Peyroche (contractors),,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,,
 90-041,money,"3,000 francs a day penalty",,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,,
 90-041,first_reported,"La Dépêche coloniale, 19 March 1902",,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,,
-90-041,how_it_ended,Settled by early May 1902.,,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,Nous apprenons avec plaisir que les difficultés pendantes,We learn with pleasure that the outstanding difficulties
+90-041,how_it_ended,Settled by early May 1902.,,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,,
+90-041,detail,supporting detail quoted from the page,,1902,https://www.entreprises-coloniales.fr/afrique-occidentale/Chemins_fer_Dahomey.pdf,archive,Nous apprenons avec plaisir que les difficultés pendantes,We learn with pleasure that the outstanding difficulties

@@ -46,3 +46,9 @@
 - 76-015: the page gives 6 February 1942 near the landing; not clear whether that is the landing or the crash, so month only.
 - 76-020: 4 January used; the page notes other sources say 3 January.
 - 76-028: NBC page has no date of its own; 17 January 2012 taken from "Tuesday" and from other search listings of the same AP story dated 17 January 2012 (a Tuesday).
+- Quotes came through a fetch tool asked for verbatim text; its reader can paraphrase or trim. Check quotes against the page before use. Rows without a quote had no exact wording returned.
+- Scans not viewed for any record (no browser). Records resting only on Wikipedia or one modern page are "medium" at best and need a second source.
+- Coordinates left blank unless the opened page gave them.
+- Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
+- Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
+- "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.

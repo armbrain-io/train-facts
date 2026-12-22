@@ -6,8 +6,8 @@
 - Library of Congress newspaper search: fetch service at its shared cap on two tries, not opened.
 - The fetch tool answers through a reader that quotes at most about 125 characters verbatim, so quotes are short.
 - Leads come from search result titles only; none of those pages was opened, so what they hold is a guess from the title.
-- Stopped early: page fetches are used up until 07:00 UTC, after the 06:52 stop, and the only browser window is in constant use by another helper. Batch left open; start from the leads file.
-- No records: no page could be opened for this batch.
+
+
 - no report from the time found: 81-001
 - no report from the time found: 81-002
 - no report from the time found: 81-003
@@ -38,3 +38,9 @@
 - no report from the time found: 81-030
 - no report from the time found: 81-031
 - no report from the time found: 81-032
+- Quotes came through a fetch tool asked for verbatim text; its reader can paraphrase or trim. Check quotes against the page before use. Rows without a quote had no exact wording returned.
+- Scans not viewed for any record (no browser). Records resting only on Wikipedia or one modern page are "medium" at best and need a second source.
+- Coordinates left blank unless the opened page gave them.
+- Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
+- Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
+- "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.

@@ -34,3 +34,9 @@
 - no report from the time found: 90-039
 - newspapers.lib.utah.edu returned a bot-protection page (Anubis): site skipped, not used. monitor.co.ug refuses automated reading: skipped.
 - Prince of Wales 1925: page says Good Friday and landing on 9 April 1925; Good Friday 1925 was 10 April, but month precision kept.
+- Quotes came through a fetch tool asked for verbatim text; its reader can paraphrase or trim. Check quotes against the page before use. Rows without a quote had no exact wording returned.
+- Scans not viewed for any record (no browser). Records resting only on Wikipedia or one modern page are "medium" at best and need a second source.
+- Coordinates left blank unless the opened page gave them.
+- Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
+- Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
+- "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
