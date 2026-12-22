@@ -1,1 +1,61 @@
 batch,country or region,period
+01,US Northeast,1830-1860
+02,US Northeast,1861-1893
+03,US Northeast,1894-present
+04,US South,1830-1865
+05,US South,1866-present
+06,US Midwest (Chicago and Great Lakes),1830-1873
+07,US Midwest (Chicago and Great Lakes),1874-present
+08,US transcontinental and Plains,1850-1883
+09,US West and Pacific Coast,1860-1915
+10,"US labor and Black, Chinese, Mexican and immigrant railroad workers",1860-present
+11,Texas and US Southwest,1850-present
+12,Canada,1830-1885
+13,Canada,1886-present
+14,Mexico,1837-present
+15,Central America and Caribbean,1837-present
+16,Brazil,1850-present
+17,Argentina and Uruguay,1855-present
+18,"Chile, Bolivia and Peru",1849-present
+19,"Colombia, Venezuela, Ecuador and the Guianas",1850-present
+20,England,1830-1850
+21,England and Wales,1851-1923
+22,Britain,1924-present
+23,Scotland,1830-present
+24,Ireland,1830-present
+25,France,1830-1870
+26,France,1871-present
+27,"Belgium, Netherlands and Luxembourg",1835-present
+28,Germany,1835-1879
+29,Germany,1880-present
+30,"Austria, Hungary and Czech lands",1830-1918
+31,Switzerland,1844-present
+32,Italy,1839-present
+33,Spain,1843-present
+34,Portugal,1850-present
+35,"Sweden, Norway, Denmark, Finland and Iceland",1844-present
+36,Russia,1836-1890
+37,"Russia, USSR and Trans-Siberian",1891-present
+38,"Poland, Baltics, Ukraine and Belarus",1840-present
+39,"Balkans, Greece and Ottoman Europe",1856-present
+40,"Ottoman Middle East, Turkey, Iran and Arabia",1856-present
+41,Egypt and Sudan,1850-present
+42,North Africa (Maghreb) and Libya,1857-present
+43,West Africa,1880-present
+44,East Africa and Horn of Africa,1890-present
+45,Central Africa and Angola,1887-present
+46,Southern Africa,1860-present
+47,India,1844-1900
+48,India,1901-present
+49,"Pakistan, Bangladesh, Sri Lanka and Burma",1855-present
+50,China,1865-1911
+51,China,1912-present
+52,Japan,1868-1906
+53,Japan,1907-present
+54,"Korea, Taiwan and Manchuria",1880-present
+55,Southeast Asia,1867-present
+56,Central Asia and the Caucasus,1865-present
+57,Australia: New South Wales and Victoria,1850-present
+58,Australia: other states and national lines,1855-present
+59,New Zealand and Pacific islands,1863-present
+60,"Worldwide investors, contractors and engineers who worked across many countries",1830-1914

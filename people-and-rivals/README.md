@@ -2,15 +2,15 @@
 
 Real railroad people and companies from around the world, 1830 to today: founders, financiers, engineers, labor leaders and swindlers, what they built, who they fought, the deals and how it ended.
 
-No data has been collected yet.
+Rows are unchecked until the batch progress file says done. IDs are PER-BBB-NNN, CO-BBB-NNN and DEAL-BBB-NNN (batch, then record); picture IDs add -P01.
 
 ## Files
 
 | File | Holds |
 |---|---|
 | `plan.csv` | The batches and what each covers |
-| `progress.csv` | Status of each batch: open, working, checking, done |
-| `decisions.md` | Judgment calls made along the way |
+| `progress/batch-NN.csv` | Status of each batch: open, working, checking, done |
+| `decisions/batch-NN.md` | Judgment calls made along the way |
 | `templates/batch-NN-people.csv` | One row per person |
 | `templates/batch-NN-companies.csv` | One row per company |
 | `templates/batch-NN-deals.csv` | One row per deal or fight |
