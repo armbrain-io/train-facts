@@ -1,12 +1,12 @@
 # Batch 002: United States outside Texas, 1830 to 1849
 
 ## Choices
-- Cents are dropped from the money columns of accounts and shipments and kept in the row quotes. Averages, fares and pay keep every printed digit.
+- Every amount is written with its cents where the page prints them. The Boston and Worcester table prints whole dollars.
 - The travellers' guide prints no date for its fares, so the year is empty on 16 fares. The library dates the book 1846. The Boston to Worcester fare comes from a report dated May 25, 1844 and also has no year.
 - Fuel and train-crew wages per mile run come from an engineer's article of the 1840s that used company reports, not from the reports themselves. They are whole-crew costs per mile, not one man's pay. Road names are kept as he prints them ("Georgia Road", "Central Road", "Western Road").
 - The 1835 Charleston and Hamburg rates come from a 1908 book that reprints an 1835 almanac. "Per ft." is kept as printed; a line below the table speaks of cubic feet.
-- The two Boston and Worcester freight rates were set by referees as one railroad's payment to the other. They are marked published because the list has no better word, and the summaries say they are not what a shipper paid. The award's date was not read.
-- Boston and Worcester 1843: the table is for "the year ending on the first of December last" in a report dated May 25, 1844. The year is worked out from that; the year quote is a heading lower on the same page.
+- The two Boston and Worcester freight rates were set by referees as one railroad's payment to the other, so rate_kind is empty. The award is signed May 21, 1844, which gives the year.
+- Boston and Worcester 1843: the page before the table says it covers "the year ending on the first of December last", and the page with the table is signed May 25, 1844. That fixes the year as the one to December 1, 1843; the year quote is that sentence.
 - Brakemen and conductors on the Baltimore and Ohio: the page gives no date for the rates, so the year is empty. The report answers an order of January 1843.
 - Clerk and depot agent pay is the rate for the number of men named in who_it_covers; the table lists several rates for each job.
 - Year for a May to May or June to May year is the year it ends.
@@ -28,3 +28,5 @@
 - The Georgia Railroad reports for 1840-1842 on archive.org would not show page images through the image address.
 - The American Railroad Journal volumes and the 1840 Tanner guide were only partly searched, by page reader; nothing was taken from them.
 - Von Gerstner's reports and the Massachusetts returns were not found on archive.org in the searches made.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
