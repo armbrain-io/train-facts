@@ -1,0 +1,59 @@
+record_ids,problem,detail,found_by
+01-009;01-010,likely duplicate event,Both tell of the first 25 miles of the Houston Tap and Brazoria opening in April 1859 (01-009 only in its later note; main event there is the 1856 charter meeting).,tagging pass
+01-016;01-030,likely duplicate event,Same dispute: state treasurer refusing to pay the Brazoria road loan warrant. 01-016 is the refusal (1859); 01-030 is his letter defending it (Feb 1860).,tagging pass
+01-019;01-020,person spelled differently,Branch T. Archer / B. T. Archer; tagged as Branch T. Archer.,tagging pass
+01-019;01-020;01-021,company spelled differently,"Texas Rail-road / Rail road / Rail Road, Navigation and Banking Company.",tagging pass
+01-031;01-040,person spelled differently,"Dr. J. Fowlkes / Jeptha Fowlkes, both in the Southern Pacific (Texas) dispute; tagged as Jeptha Fowlkes.",tagging pass
+01-022;01-032;01-036,person spelled differently,"William R. Baker (1839) / Mr. Baker (1858) / W. R. Baker, secretary (1857) may be one person; the records do not prove it, so left separate.",tagging pass
+01-008;01-015,person spelled differently,"Thomas S. Lubbock / Lubbock (agent) may be one person; not proven by the records, so left separate.",tagging pass
+01-025,person spelled differently,"M. B. Lamar in people_named, Mirabeau Lamar in summary; tagged as Mirabeau B. Lamar.",tagging pass
+01-038,person spelled differently,"Jas. W. Burke in people_named, James Burke in summary; tagged as James W. Burke.",tagging pass
+01-002;01-013;01-026,company spelled differently,"Galveston and Red River (01-002, 01-026) and Houston and Red River, the printed name for Houston and Texas Central (01-013), may be one company; left separate.",tagging pass
+01-009;01-010;02-002,company spelled differently,Houston Tap and Brazoria / Houston Tap & Brazoria Railroad.,tagging pass
+01-006;02-003;02-004,company spelled differently,"Galveston, Houston and Henderson / Galveston, Houston & Henderson Railroad.",tagging pass
+01-005;02-001,company spelled differently,Texas and New Orleans / Texas & New Orleans Railroad.,tagging pass
+01-031;01-040;03-010,company name clash,Southern Pacific (Texas) of the 1850s and the Southern Pacific Railroad of 1881 share a name; tagged as two companies.,tagging pass
+03-014,contradiction,"Dated 1883-01-12, but what_came_out_later says one source gives 1883-02-05 as the opening date of the through line.",tagging pass
+04-003,contradiction,Killed field says 2; summary says another source counts at least three.,tagging pass
+05-001,contradiction,"Killed field says 26; summary adds about 10 more missing and presumed dead, and a woman killed in a house.",tagging pass
+10-005,contradiction,"First report: 6 dead, coal car as barrier. Next day's report: 9 dead, cannon on a pole car.",tagging pass
+10-007,contradiction,First report of a three-train smash was corrected the next day to a slight accident.,tagging pass
+10-015,contradiction,"Wheeling paper: about $4,000 left in an unopened safe. Richmond paper: about $100,000 in greenbacks taken.",tagging pass
+11-001,contradiction,"Newspaper: 35 dead, 40 to 50 wounded. Hospital agent: 30 dead, 32 wounded.",tagging pass
+11-002,contradiction,First dispatches range from 25 to 50 dead; no settled count.,tagging pass
+12-002,contradiction,"Source gives both August 7 and August 8, 1863; event_date has only the month.",tagging pass
+14-001,contradiction,Early account: 16 soldiers and nearly 50 prisoners dead. Later account: 17 guards and 48 prisoners.,tagging pass
+04-001;04-003;05-002;06-003,spelling,"Same railroad written as Missouri, Kansas and Texas Railway (Katy); Missouri, Kansas & Texas (Katy); Missouri, Kansas & Texas Railway (the Katy).",tagging pass
+03-013;03-014;03-018;05-001,spelling,"Same railroad written as Galveston, Harrisburg and San Antonio Railway and Galveston, Harrisburg & San Antonio.",tagging pass
+10-007;10-008;10-010,spelling,"Same place written as Coalfield Station, Virginia and Coalfield, Virginia.",tagging pass
+10-014;10-016,spelling,Same man written as John S. Mosby and Mosby.,tagging pass
+03-012;03-013;03-014;03-015;03-016;03-017;03-018;04-001;04-002;04-003;04-004;04-005;04-006;04-007;04-008;04-009;04-010;04-011;04-012;05-001;05-002;05-003;06-001;06-002;06-003;06-004;06-005,spelling,Country field for Texas records varies: United States; United States (Texas); Texas.,tagging pass
+14-006,company spelled differently,"Railroad field says Philadelphia, Wilmington and Baltimore Railroad; the archive's title says Philadelphia, Wilmington, and Delaware",tagging pass
+15-007,contradiction inside record,"Injured given as twenty-two, but the same source also speaks of ""two score""",tagging pass
+15-009,contradiction inside record,"Dead given as 44, 46 and nearly 40 in different sources; engineer's first name given as Edward or Samuel",tagging pass
+15-010,contradiction inside record,One account names ten dead and seventeen wounded; a later list gives thirteen dead and fifty hurt,tagging pass
+23-004,contradiction inside record,"Newspaper list has 29 dead and 22 hurt; later accounts give more than thirty dead and well over a hundred hurt. Injured field uses 22, killed field uses more than 30",tagging pass
+23-013,date in doubt,"Archive page prints the year as 1864, but the picture ran in Harper's Weekly in December 1867; record uses 1867",tagging pass
+27-002,contradiction inside record,Sources give 14 or 15 dead,tagging pass
+31-009,contradiction inside record,Halford said he carried Lockley in himself; the Lancet said he never left his seat,tagging pass
+58-001; 58-003; 58-005; 58-006,spelling,"Same place spelled Tannah (58-001, 58-003) and Thana (58-005, 58-006); tagged as Thana.",tagging pass
+58-001; 58-003,spelling,Same place spelled Callian (58-001) and Kalyan (58-003); tagged as Kalyan.,tagging pass
+54-002; 54-005,spelling,Same person given as Gabriel J. Morrison and as Mr. Morrison; tagged as Gabriel J. Morrison.,tagging pass
+54-012,contradiction,"The killed field is blank, but the summary says passenger Joseph Rothman was killed and reports Chinese passengers killed too.",tagging pass
+54-008,contradiction,"The summary has the sellers first asking 200,000 taels and the buyer's side offering 300,000, with a final price of 285,000; the two figures may be swapped. Check the source.",tagging pass
+58-010; 58-011,contradiction,Country is given by modern borders for Karachi and Kotri (Pakistan) but as India for Lahore; use one rule.,tagging pass
+48-003,field error,"The railroad field holds a train (Andalusia-Madrid mail train), not a railroad company; no company tagged.",tagging pass
+61-002,spelling variant,"people_named gives John Clarke and Jane Clarke; the summary writes Clark(e), so the spelling is uncertain",tagging pass
+61-032,contradictory date,The record says one source gives 18 July 1978 and another 28 July 1978; only the month is used,tagging pass
+61-023,contradictory count,"Injured is 114 in one source and more than 400 in another, as the record notes",tagging pass
+61-024,contradictory count,"86 injured in one source; another records 29 serious injuries, as the record notes",tagging pass
+62-007,contradictory count,"27 dead in one source and 26 in another, as the record notes",tagging pass
+62-008,contradictory count,"14 dead in one source and 13 in another, as the record notes",tagging pass
+56-001;56-003,possible duplicate,same day (1872-10-14) and same railroad; confirm these are different events,cross-batch check
+01-025,date order,first_reported 1856-01-12 is before event_date 1856-01-30,cross-batch check
+01-033,date order,first_reported 1859-10-14 is before event_date 1859-10-20,cross-batch check
+14-006,empty field,place,cross-batch check
+14-010,empty field,place,cross-batch check
+31-011,empty field,place,cross-batch check
+01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (48); Republic of Texas (4); United States (27); Texas (3) (ids are one example of each),cross-batch check
+,naming clash,Houston Tap Railroad and Houston Tap and Brazoria Railroad are listed separately in companies.csv; checker to decide whether to merge,cross-batch check
