@@ -1,0 +1,53 @@
+# Batch 08 decisions
+
+- no report from the time found: 08-001
+- no report from the time found: 08-002
+- no report from the time found: 08-003
+- no report from the time found: 08-004
+- no report from the time found: 08-005
+- 08-005: "four seasons" from 1977-1981 service dates on the same subject page set
+- 08-006: paper says "early Saturday" near Marshall; NTSB gives 10:09 a.m. on 12 November 1983 near Woodlawn; print date from the web address
+- 08-006: county name is mine
+- 08-007: place Austin assumed as seat of the state agency
+- no report from the time found: 08-008
+- 08-008: the $37 million figure is one side's claim
+- no report from the time found: 08-009
+- 08-010: the paper gives no town; Devine and Union Pacific come from the search wording and general record, to be checked
+- 08-010: Sunday before 24 June 1997 is 22 June
+- 08-011: headline taken from the page address
+- 08-011: month set by the federal hearing; the jam lasted from summer 1997 into 1998
+- 08-011: "stepped in on service" is general; check the board order
+- no report from the time found: 08-012
+- no report from the time found: 08-013
+- 08-013: execution known from search listing only; check before use
+- no report from the time found: 08-014
+- 08-014: her remark may belong to a 2015 tunnel visit, not the last run; check
+- 08-014: ownership had passed to Tandy and then RadioShack
+- no report from the time found: 08-015
+- 08-015: METRO Magazine gives January 2004; an AP story of August 2004 says the line opened in November 2003
+- 08-016: AP story read on the engineers' union website; headline from the page address
+- no report from the time found: 08-017
+- 08-017: injured = engineer 1 + civilians 23 + responders 6
+- 08-018: read on the engineers' union website; headline from the page address
+- no report from the time found: 08-019
+- 08-020: read on the engineers' union website; headline from the page address
+- 08-021: headline from the page address
+- 08-022: the Express-News story was read as copied into a forum post; confidence lowered
+- 08-023: Thursday before 19 November 2012 is 15 November
+- 08-023: railroad and the planning finding seen in search listings (NTSB headline), not opened; check
+- no report from the time found: 08-024
+- 08-024: event date set at the height of the flood; the page is dated 2017-08-30
+- 08-024: "still dry" is my reading of roads blocking access to the Pearland yard
+- 08-025: mileage "seventy-odd" is my estimate; check or drop
+- 08-028: the page says Big Boy pulled the Bush funeral train; that is wrong, diesel 4141 did
+- no report from the time found: 08-029
+- 08-029: railroad assumed to be Union Pacific; "busiest" is my wording, drop if not checked
+- no report from the time found: 08-030
+- 08-030: page dated 2021-02-19; day set to the middle of the storm; "four biggest cities" is loose wording, San Antonio is larger than Austin, reword before use
+- 08-031: Sunday before 31 August 2021 is 29 August
+- 08-031: railroad assumed Union Pacific; check
+- 08-032: BNSF named from general knowledge of the El Paso crossing; check
+- 08-033: that no track was laid comes from another headline in the search list, not opened
+- 08-034: fire chief reports alligators, sheriff's office saw none; both kept
+- WebFetch hourly budget (400, shared by all helpers) ran out while this batch was open; several leads were left unopened
+- upi.com did not open (client error); not retried

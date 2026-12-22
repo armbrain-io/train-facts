@@ -4,3 +4,32 @@
 - The browser window was shared with other helpers, so it was not used for this batch; work done with web search and page fetches.
 - Leads found by web search only; none of the pages in the leads file has been opened, so what they hold is judged from title and address.
 - Stopped at 06:29 UTC: page fetches used up until 07:00 UTC, and the shared browser window was still in use by another helper each time it was checked between 05:52 and 06:28 UTC. Reopen when page fetches work again; start from the leads file.
+- no report from the time found: 79-001
+- no report from the time found: 79-002
+- no report from the time found: 79-003
+- no report from the time found: 79-004
+- no report from the time found: 79-005
+- no report from the time found: 79-006
+- no report from the time found: 79-007
+- no report from the time found: 79-008
+- no report from the time found: 79-009
+- no report from the time found: 79-010
+- no report from the time found: 79-011
+- no report from the time found: 79-012
+- no report from the time found: 79-013
+- no report from the time found: 79-014
+- no report from the time found: 79-015
+- no report from the time found: 79-017
+- no report from the time found: 79-019
+- no report from the time found: 79-021
+- no report from the time found: 79-022
+- no report from the time found: 79-023
+- no report from the time found: 79-024
+- no report from the time found: 79-025
+- no report from the time found: 79-026
+- Second session (22 Dec 2026, 07:10 UTC on): leads opened, 26 records written.
+- 79-001 onward: Holstein (Altona-Kiel 1844) left out, now in Germany.
+- Lenin 1917: filed under Finland because the engine and line were Finnish and the trip ended there.
+- 79 Saltsjöbaden: first story (theft) and later finding (accident) kept as two reports/facts.
+- 79 Tornio bridge: "different track widths" and "only rail link" are general knowledge, not on the cited page; check.
+- 79 Nordland Line name for the reindeer deaths is general knowledge; the page says only northern Norway.

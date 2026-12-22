@@ -50,10 +50,10 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 49-008,country,Spain,,1924,https://repositorioinstitucional.ceu.es/bitstream/10637/12361/68/El%20Debate%2019240425.pdf,newspaper,,
 49-008,people_named,"Francisco de Dios Piqueras; Miguel Pedrero (driver, freed)",,1924,https://repositorioinstitucional.ceu.es/bitstream/10637/12361/68/El%20Debate%2019240425.pdf,newspaper,"Puesto en libertad, una vez comprobada su inocencia, tras de doce días de encierro e incomunicación, ayer ha vuelto a pasar el día entre los suyos.","Set free once his innocence was proved, after twelve days locked up and held incommunicado, yesterday he again spent the day among his own."
 49-008,how_it_ended,Piqueras was executed on 9 May 1924.,,1924,https://en.wikipedia.org/wiki/Andalusian_Mail_Train_Robbery,wikipedia,,
-49-009,event_date,1921-05-30,,1921,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,30 de mayo. Inauguración del Ferrocarril de vía métrica de Calahorra a Arnedillo.,30 May. Inauguration of the metre-gauge railway from Calahorra to Arnedillo.
-49-009,place,"Calahorra to Arnedillo, La Rioja",,1921,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
-49-009,country,Spain,,1921,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
-49-009,railroad,Ferrocarril de Calahorra a Arnedillo,,1921,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-009,event_date,1922-05-30,,1922,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,30 de mayo. Inauguración del Ferrocarril de vía métrica de Calahorra a Arnedillo.,30 May. Inauguration of the metre-gauge railway from Calahorra to Arnedillo.
+49-009,place,"Calahorra to Arnedillo, La Rioja",,1922,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-009,country,Spain,,1922,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-009,railroad,Ferrocarril de Calahorra a Arnedillo,,1922,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
 49-010,event_date,1924-12-30,,1924,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,30 de diciembre. Inauguración del Metro de Barcelona entre Plaza de Cataluña y Lesseps.,30 December. Inauguration of the Barcelona Metro between Plaza de Cataluña and Lesseps.
 49-010,place,"Barcelona, Plaza de Cataluña to Lesseps",,1924,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
 49-010,country,Spain,,1924,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
@@ -87,7 +87,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 49-015,climb,1062,m,1931,https://en.wikipedia.org/wiki/Vall_de_N%C3%BAria_Rack_Railway,wikipedia,,
 49-015,"opening, second source",1931-03-22,,1931,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,22 de marzo. Inauguración del Cremallera de Nuria.,22 March. Inauguration of the Núria rack railway.
 49-016,event_date,1931-04-15,,1931,https://royalmusingsblogspotcom.blogspot.com/2016/04/royal-exile-queen-ena-arrives-in-france.html,website,,
-49-016,place,El Plantío (near El Escorial) to the French frontier,,1931,https://royalmusingsblogspotcom.blogspot.com/2016/04/royal-exile-queen-ena-arrives-in-france.html,website,,
+49-016,place,"El Plantillo (so spelled in the source), near El Escorial, to the French frontier",,1931,https://royalmusingsblogspotcom.blogspot.com/2016/04/royal-exile-queen-ena-arrives-in-france.html,website,,
 49-016,country,Spain,,1931,https://royalmusingsblogspotcom.blogspot.com/2016/04/royal-exile-queen-ena-arrives-in-france.html,website,,
 49-016,people_named,Queen Victoria Eugenia; Prince of Asturias; Infante Jaime; Infantas Beatriz and María Cristina; Duke of Zaragoza (driver),,1931,https://royalmusingsblogspotcom.blogspot.com/2016/04/royal-exile-queen-ena-arrives-in-france.html,website,,
 49-016,how_it_ended,The party crossed into France and was expected in Paris the next day.,,1931,https://royalmusingsblogspotcom.blogspot.com/2016/04/royal-exile-queen-ena-arrives-in-france.html,website,The Queen and her family are expected to arrive tomorrow in Paris and will stay at the Hotel Meurice.,
@@ -97,3 +97,218 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 49-017,country,Spain,,1935,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
 49-017,railroad,"MZA (Madrid, Zaragoza y Alicante)",,1935,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
 49-017,"Spanish diesel speed record, 1935",140,km/h,1935,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,Primer récord español de velocidad con tracción diésel: 140 Km/h.,First Spanish speed record with diesel traction: 140 km/h.
+49-018,event_date,1936-08-12,,1936,https://carolineangus.com/2026/08/11/spotlight-the-jaen-train-massacres-of-11-12-august-1936/,website,,
+49-018,place,"El Pozo del Tío Raimundo, Vallecas, Madrid",,1936,https://carolineangus.com/2026/08/11/spotlight-the-jaen-train-massacres-of-11-12-august-1936/,website,,
+49-018,country,Spain,,1936,https://carolineangus.com/2026/08/11/spotlight-the-jaen-train-massacres-of-11-12-august-1936/,website,,
+49-018,people_named,Manuel Basulto Jiménez (Bishop of Jaén); Teresa Basulto Jiménez,,1936,https://carolineangus.com/2026/08/11/spotlight-the-jaen-train-massacres-of-11-12-august-1936/,website,Teresa Basulto was the only woman known to have travelled on the train.,
+49-018,killed,193,people,1936,https://carolineangus.com/2026/08/11/spotlight-the-jaen-train-massacres-of-11-12-august-1936/,website,,
+49-018,"prisoners aboard, about",245,people,1936,https://carolineangus.com/2026/08/11/spotlight-the-jaen-train-massacres-of-11-12-august-1936/,website,,
+49-018,spared,52,people,1936,https://carolineangus.com/2026/08/11/spotlight-the-jaen-train-massacres-of-11-12-august-1936/,website,,
+49-019,event_date,1939-08-27,,1939,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,27 de agosto. El Ministerio de Obras Públicas entrega el Ferrocarril de Bargas a Toledo…,27 August. The Ministry of Public Works hands over the Bargas to Toledo railway…
+49-019,place,Bargas to Toledo,,1939,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-019,country,Spain,,1939,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-019,railroad,Ferrocarril de Bargas a Toledo,,1939,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-019,passenger cars unfit,71,percent,1939,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,"el 42% de las locomotoras, el 71% de los coches de viajeros y el 44% de los vagones no están aptos para el servicio.","42% of the locomotives, 71% of the passenger cars and 44% of the wagons are not fit for service."
+49-020,event_date,1940-10-23,,1940,https://www.elindependiente.com/tendencias/historia/2025/10/23/el-vagon-de-alfonso-xiii-que-uso-franco-para-verse-con-hitler-en-hendaya-y-hoy-se-pudre-en-una-nave-de-soria/,news outlet,Franco llegó con casi diez minutos de retraso,Franco arrived almost ten minutes late
+49-020,place,"Hendaye frontier station (France), on the line from Pasajes",,1940,https://www.elindependiente.com/tendencias/historia/2025/10/23/el-vagon-de-alfonso-xiii-que-uso-franco-para-verse-con-hitler-en-hendaya-y-hoy-se-pudre-en-una-nave-de-soria/,news outlet,,
+49-020,country,Spain,,1940,https://www.elindependiente.com/tendencias/historia/2025/10/23/el-vagon-de-alfonso-xiii-que-uso-franco-para-verse-con-hitler-en-hendaya-y-hoy-se-pudre-en-una-nave-de-soria/,news outlet,,
+49-020,railroad,Compañía de los Caminos de Hierro del Norte de España,,1940,https://www.elindependiente.com/tendencias/historia/2025/10/23/el-vagon-de-alfonso-xiii-que-uso-franco-para-verse-con-hitler-en-hendaya-y-hoy-se-pudre-en-una-nave-de-soria/,news outlet,,
+49-020,people_named,Francisco Franco; Adolf Hitler; Ramón Serrano Suñer; Joachim von Ribbentrop,,1940,https://www.elindependiente.com/tendencias/historia/2025/10/23/el-vagon-de-alfonso-xiii-que-uso-franco-para-verse-con-hitler-en-hendaya-y-hoy-se-pudre-en-una-nave-de-soria/,news outlet,,
+49-020,how_it_ended,"The royal carriage Franco used was retired in 1956, sold for scrap in 1975 and sits half restored in Soria province.",,1940,https://www.elindependiente.com/tendencias/historia/2025/10/23/el-vagon-de-alfonso-xiii-que-uso-franco-para-verse-con-hitler-en-hendaya-y-hoy-se-pudre-en-una-nave-de-soria/,news outlet,Nadie quiere destinar dinero público o privado,Nobody wants to put in public or private money
+49-021,event_date,1941-02-15,,1941,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-021,place,"Zumaya, bridge over the Urola",,1941,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-021,country,Spain,,1941,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-021,killed,26,people,1941,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-021,injured,120,people,1941,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-021,"gust at San Sebastián (Igueldo), low figure",180,km/h,1941,https://www.tiempo.com/ram/numero4/pdf/tempestad41.pdf,website,"El viento sur azotó también con gran violencia el País Vasco aquella madrugada, en especial la costa guipuzcoana","The south wind also lashed the Basque Country with great violence that early morning, especially the Gipuzkoan coast"
+49-022,event_date,1941-02-01,,1941,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,1 de febrero. Constitución de la Red Nacional de los Ferrocarriles Españoles (RENFE).,1 February. Constitution of the National Network of Spanish Railways (RENFE).
+49-022,place,Madrid,,1941,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-022,country,Spain,,1941,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-022,railroad,RENFE,,1941,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-022,later split,RENFE divided into Adif and Renfe Operadora in 2005,,1941,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,RENFE se dividió entre Adif y Renfe Operadora.,RENFE was divided between Adif and Renfe Operadora.
+49-023,event_date,1942-10,,1942,https://en.wikipedia.org/wiki/Talgo,wikipedia,,
+49-023,place,Madrid to Guadalajara,,1942,https://en.wikipedia.org/wiki/Talgo,wikipedia,,
+49-023,country,Spain,,1942,https://en.wikipedia.org/wiki/Talgo,wikipedia,,
+49-023,railroad,Talgo,,1942,https://en.wikipedia.org/wiki/Talgo,wikipedia,,
+49-023,people_named,Alejandro Goicoechea,,1942,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,"28 de octubre. Constitución de Patentes TALGO, novedoso sistema ideado por el ingeniero español Alejandro Goicoechea Omar…","28 October. Founding of Patentes TALGO, a novel system devised by the Spanish engineer Alejandro Goicoechea Omar…"
+49-023,how_it_ended,"The trainset burned on 5 February 1944 after about 3,000 km of tests.",,1942,https://en.wikipedia.org/wiki/Talgo,wikipedia,"The trainset was destroyed on February 5, 1944, after approximately 3000 km of testing.",
+49-023,speed reached 18 January 1944,135,km/h,1942,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,18 de enero. El TALGO I alcanza 135 km/h.,18 January. TALGO I reaches 135 km/h.
+49-024,event_date,1944-01-03,,1944,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-024,place,"Torre del Bierzo, León, Tunnel No. 20",,1944,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-024,country,Spain,,1944,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-024,railroad,RENFE,,1944,https://en.wikipedia.org/wiki/Torre_del_Bierzo_rail_disaster,wikipedia,,
+49-024,killed,78 (official count at the time),people,1944,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,"La cifra oficial fue de 78 muertos y 75 heridos, aunque se estima que hubo alrededor de 500 fallecidos.","The official figure was 78 dead and 75 injured, although around 500 deaths are estimated."
+49-024,injured,75,people,1944,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-024,first_reported,Official figure of 78 dead; wartime censorship kept it out of the news,,1944,https://en.wikipedia.org/wiki/Torre_del_Bierzo_rail_disaster,wikipedia,,
+49-024,how_it_ended,Tunnel No. 20 was closed in 1985; later research puts the dead at about 100 to under 200.,,1944,https://en.wikipedia.org/wiki/Torre_del_Bierzo_rail_disaster,wikipedia,"Tunnel No. 20, the scene of the accident, was closed in 1985 due to geological problems.",
+49-024,later estimate (Tito Fernández),fewer than 200,people,1944,https://www.diariodeleon.es/bierzo/190103/302719/historiador-tito-fernandez-rebaja-200-muertos-tren-421_amp.html,newspaper,el número de muertos nunca pudo ser tan alto como algunos dijeron,the number of dead could never have been as high as some said
+49-024,later estimate (Vicente Fernández),101,people,1944,https://en.wikipedia.org/wiki/Torre_del_Bierzo_rail_disaster,wikipedia,,
+49-024,duration of fire,2,days,1944,https://en.wikipedia.org/wiki/Torre_del_Bierzo_rail_disaster,wikipedia,"The fire burned for two days, delaying any rescue effort and making the identification of most of the victims impossible.",
+49-025,event_date,1950-07-14,,1950,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,"14 de julio. Se pone en servicio el TALGO II entre Madrid e Irún, que con una velocidad máxima de 120 km/h…","14 July. TALGO II goes into service between Madrid and Irún, with a top speed of 120 km/h…"
+49-025,place,Madrid to Irún / Hendaye,,1950,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-025,country,Spain,,1950,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-025,railroad,RENFE; Talgo,,1950,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-025,"trial speed, 3 February 1950",142,km/h,1950,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,"3 de febrero. Se realizan las primeras pruebas del tren TALGO que, entre Corella y Castejón, alcanza 142 km/h.",3 February. The first tests of the TALGO train are made; between Corella and Castejón it reaches 142 km/h.
+49-026,event_date,1954-04-27,,1954,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,Entra en servicio el primer CTC entre Ponferrada y Brañuelas.,The first CTC between Ponferrada and Brañuelas enters service.
+49-026,place,"Ponferrada to Brañuelas, León",,1954,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-026,country,Spain,,1954,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-026,railroad,RENFE,,1954,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-026,date in another account,1958,,1954,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,primer centro de Control de Tráfico Centralizado de Europa.,first Centralized Traffic Control centre in Europe.
+49-027,event_date,1946,,1946,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,,
+49-027,place,"Madrid, Atocha station",,1946,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,Una gran cantidad de público se agolpó en la Estación de Tren de Atocha de Madrid.,A great crowd packed the Atocha railway station in Madrid.
+49-027,country,Spain,,1946,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,,
+49-027,railroad,RENFE,,1946,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,,
+49-027,people_named,Jacinto Benavente (Nobel laureate),,1946,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,,
+49-028,event_date,1960-09-05,,1960,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-028,place,"Belalcázar, Córdoba province",,1960,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-028,country,Spain,,1960,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-028,killed,0,people,1960,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-028,injured,85,people,1960,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-029,event_date,1970-08-09,,1970,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-029,place,"Urduliz, Vizcaya",,1970,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,Dos trenes que cubrían la línea Plentzia-Bilbao chocan frontalmente en Urduliz,Two trains working the Plentzia-Bilbao line collide head-on at Urduliz
+49-029,country,Spain,,1970,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-029,railroad,Plentzia to Bilbao line,,1970,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-029,killed,33,people,1970,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-029,injured,47,people,1970,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,,
+49-030,event_date,1972-07-21,,1972,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-030,place,"Between El Cuervo and Lebrija, Seville province",,1972,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-030,country,Spain,,1972,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-030,railroad,RENFE,,1972,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-030,killed,86,people,1972,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-030,injured,103,people,1972,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,,
+49-030,first_reported,79 dead by the official figures of 23 July,,1972,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,79 personas muertas (según datos oficiales del día 23 de julio) tras descarrilar el ferrobús,79 people dead (by official data of 23 July) after the railbus derailed
+49-030,"deaths in a 2026 news list, which gives another date (11 February 1972)",76,people,1972,https://rtvc.es/accidentes-ferroviarios-mas-graves-historia-espana-28-octubre-2026/,news outlet,,
+49-031,event_date,1972-05-20,,1972,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,la 3005-T “Virgen de la Bien Aparecida” alcanza 222 Km/h en Azuqueca de Henares,3005-T “Virgen de la Bien Aparecida” reaches 222 km/h at Azuqueca de Henares
+49-031,place,"Azuqueca de Henares, Guadalajara",,1972,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-031,country,Spain,,1972,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-031,railroad,RENFE; Talgo,,1972,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-031,"later record, 4 May 1978",230,km/h,1972,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,récord mundial de velocidad para una locomotora diesel.,world speed record for a diesel locomotive.
+49-032,event_date,1973-10-01,,1973,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,Se crea la Tarjeta Dorada para mayores de 60 años.,The Golden Card for people over 60 is created.
+49-032,place,Spain,,1973,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-032,country,Spain,,1973,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-032,railroad,RENFE,,1973,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-033,event_date,1975-06-23,,1975,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,"dando por concluida, tras 137 años, la tracción vapor en España.","bringing to an end, after 137 years, steam traction in Spain."
+49-033,place,"Vicálvaro depot, Madrid",,1975,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-033,country,Spain,,1975,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-033,railroad,RENFE,,1975,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-033,people_named,Prince Juan Carlos,,1975,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,apagara en Madrid la última locomotora Mikado de tracción a vapor.,put out in Madrid the last Mikado steam locomotive.
+49-033,locomotive,141-F-2348,,1975,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-034,event_date,1976-01-19,,1976,https://libcom.org/article/notes-militarised-spanish-renfe-rail-worker-1976,website,"On the 19th of January, 72,000 people in Renfe were subject to military discipline.",
+49-034,place,"Villaverde Bajo works, Madrid, and the RENFE network",,1976,https://libcom.org/article/notes-militarised-spanish-renfe-rail-worker-1976,website,,
+49-034,country,Spain,,1976,https://libcom.org/article/notes-militarised-spanish-renfe-rail-worker-1976,website,,
+49-034,railroad,RENFE,,1976,https://libcom.org/article/notes-militarised-spanish-renfe-rail-worker-1976,website,,
+49-034,strike began,1976-01-15,,1976,https://libcom.org/article/notes-militarised-spanish-renfe-rail-worker-1976,website,,
+49-034,workers put under military discipline,72000,people,1976,https://libcom.org/article/notes-militarised-spanish-renfe-rail-worker-1976,website,The Yard changed into a real concentration camp.,
+49-035,event_date,1976-01-26,,1976,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,Un incendio destruye la estación de Almansa.,A fire destroys Almansa station.
+49-035,place,"Almansa, Albacete",,1976,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-035,country,Spain,,1976,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-035,railroad,RENFE,,1976,https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf,archive,,
+49-036,event_date,1980,,1980,https://vialibre-ffe.com/PDF/1980.pdf,archive,,
+49-036,place,"Madrid to Barcelona and Port Bou, Costa Brava express",,1980,https://vialibre-ffe.com/PDF/1980.pdf,archive,un coche-cine capaz para sesenta espectadores en sus quince filas de cuatro asientos.,a cinema car with room for sixty spectators in its fifteen rows of four seats.
+49-036,country,Spain,,1980,https://vialibre-ffe.com/PDF/1980.pdf,archive,,
+49-036,railroad,RENFE,,1980,https://vialibre-ffe.com/PDF/1980.pdf,archive,,
+49-036,money,100 pesetas supplement,,1980,https://vialibre-ffe.com/PDF/1980.pdf,archive,,
+49-037,event_date,1983-07-30,,1983,https://en.wikipedia.org/wiki/Transcant%C3%A1brico,wikipedia,It opened for business on 30 July 1983 with an inaugural trip between La Robla and Cistierna in Leon.,
+49-037,place,"La Robla to Cistierna, León",,1983,https://en.wikipedia.org/wiki/Transcant%C3%A1brico,wikipedia,,
+49-037,country,Spain,,1983,https://en.wikipedia.org/wiki/Transcant%C3%A1brico,wikipedia,,
+49-037,railroad,FEVE,,1983,https://en.wikipedia.org/wiki/Transcant%C3%A1brico,wikipedia,,
+49-037,later account,trip La Robla-Cistierna-León,,1983,https://www.diariodeleon.es/leon/50515/10065/crucero-sobre-railes.html,newspaper,El viaje inaugural se realizó en 1983 entre La Robla-Cistierna-León,The inaugural trip was made in 1983 between La Robla-Cistierna-León
+49-038,event_date,1984-05-27,,1984,https://en.wikipedia.org/wiki/Strawberry_train,wikipedia,,
+49-038,place,Madrid to Aranjuez,,1984,https://en.wikipedia.org/wiki/Strawberry_train,wikipedia,The original purpose of the 49 kilometres (30 mi) railway was to connect Spain's capital with the Royal Palace of Aranjuez.,
+49-038,country,Spain,,1984,https://en.wikipedia.org/wiki/Strawberry_train,wikipedia,,
+49-038,railroad,Fundación de los Ferrocarriles Españoles; RENFE,,1984,https://en.wikipedia.org/wiki/Strawberry_train,wikipedia,,
+49-039,event_date,1992-04-21,,1992,https://www.elindependiente.com/economia/2017/04/19/asi-se-hizo-el-ave-madrid-sevilla-la-obra-maestra-que-estuvo-a-punto-de-descarrilar/,news outlet,,
+49-039,place,Madrid to Seville,,1992,https://www.elindependiente.com/economia/2017/04/19/asi-se-hizo-el-ave-madrid-sevilla-la-obra-maestra-que-estuvo-a-punto-de-descarrilar/,news outlet,,
+49-039,country,Spain,,1992,https://www.elindependiente.com/economia/2017/04/19/asi-se-hizo-el-ave-madrid-sevilla-la-obra-maestra-que-estuvo-a-punto-de-descarrilar/,news outlet,,
+49-039,railroad,RENFE AVE,,1992,https://www.elindependiente.com/economia/2017/04/19/asi-se-hizo-el-ave-madrid-sevilla-la-obra-maestra-que-estuvo-a-punto-de-descarrilar/,news outlet,,
+49-039,people_named,José Luis Villa,,1992,https://www.elindependiente.com/economia/2017/04/19/asi-se-hizo-el-ave-madrid-sevilla-la-obra-maestra-que-estuvo-a-punto-de-descarrilar/,news outlet,Yo me encontré una obra muy verde que habían empezado los políticos,I found a very unripe job that the politicians had started
+49-039,money,"450,000 million pesetas",,1992,https://www.elindependiente.com/economia/2017/04/19/asi-se-hizo-el-ave-madrid-sevilla-la-obra-maestra-que-estuvo-a-punto-de-descarrilar/,news outlet,,
+49-039,ceremonial first train reached Seville,1992-04-14,,1992,https://www.museodelferrocarril.org/pdf/Noticias/Club42_Renfe.pdf,museum,el objetivo era resolver el cuello de botella que suponía Despeñaperros.,the aim was to solve the bottleneck that Despeñaperros was.
+49-039,passengers in 1993,3.3,million,1992,https://www.elindependiente.com/economia/2017/04/19/asi-se-hizo-el-ave-madrid-sevilla-la-obra-maestra-que-estuvo-a-punto-de-descarrilar/,news outlet,,
+49-040,event_date,2004-03-11,,2004,https://en.wikipedia.org/wiki/2004_Madrid_train_bombings,wikipedia,,
+49-040,place,"Madrid: Atocha, Calle Téllez, El Pozo and Santa Eugenia",,2004,https://en.wikipedia.org/wiki/2004_Madrid_train_bombings,wikipedia,,
+49-040,country,Spain,,2004,https://en.wikipedia.org/wiki/2004_Madrid_train_bombings,wikipedia,,
+49-040,railroad,Renfe Cercanías,,2004,https://en.wikipedia.org/wiki/2004_Madrid_train_bombings,wikipedia,,
+49-040,killed,193,people,2004,https://en.wikipedia.org/wiki/2004_Madrid_train_bombings,wikipedia,"The explosions killed 193 people and injured around 2,500.",
+49-040,injured,"about 2,500",people,2004,https://en.wikipedia.org/wiki/2004_Madrid_train_bombings,wikipedia,,
+49-040,"injured, another list",2050,people,2004,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,wikipedia,"was an act of terrorism, not an accident.",
+49-041,event_date,2008-02-20,,2008,https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-dos-primeros-trenes-del-ave-madrid-barcelona-llegan-a-su-destino-con-una-ligera-antelacion-2008-02-20/,news outlet,En los trenes no viajaba ninguna autoridad.,No officials were travelling on the trains.
+49-041,place,Madrid Atocha and Barcelona Sants,,2008,https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-dos-primeros-trenes-del-ave-madrid-barcelona-llegan-a-su-destino-con-una-ligera-antelacion-2008-02-20/,news outlet,,
+49-041,country,Spain,,2008,https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-dos-primeros-trenes-del-ave-madrid-barcelona-llegan-a-su-destino-con-una-ligera-antelacion-2008-02-20/,news outlet,,
+49-041,railroad,Renfe AVE,,2008,https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-dos-primeros-trenes-del-ave-madrid-barcelona-llegan-a-su-destino-con-una-ligera-antelacion-2008-02-20/,news outlet,,
+49-041,people_named,José Salgueiro (president of Renfe),,2008,https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-dos-primeros-trenes-del-ave-madrid-barcelona-llegan-a-su-destino-con-una-ligera-antelacion-2008-02-20/,news outlet,,
+49-041,"passengers on the train from Madrid, about",158,people,2008,https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-dos-primeros-trenes-del-ave-madrid-barcelona-llegan-a-su-destino-con-una-ligera-antelacion-2008-02-20/,news outlet,"Los viajes se desarrollaron con normalidad, según lo previsto.","The trips went normally, as planned."
+49-041,"journalists among them, about",50,people,2008,https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-dos-primeros-trenes-del-ave-madrid-barcelona-llegan-a-su-destino-con-una-ligera-antelacion-2008-02-20/,news outlet,,
+49-042,event_date,2012-07-20,,2012,https://www.theclinic.cl/2012/07/21/zapatillas-de-clavos-chofer-dejo-tirado-un-tren-lleno-de-pasajeros-cuando-termino-su-turno/,news outlet,,
+49-042,place,Barcelona Sants,,2012,https://www.theclinic.cl/2012/07/21/zapatillas-de-clavos-chofer-dejo-tirado-un-tren-lleno-de-pasajeros-cuando-termino-su-turno/,news outlet,,
+49-042,country,Spain,,2012,https://www.theclinic.cl/2012/07/21/zapatillas-de-clavos-chofer-dejo-tirado-un-tren-lleno-de-pasajeros-cuando-termino-su-turno/,news outlet,,
+49-042,railroad,Renfe,,2012,https://www.theclinic.cl/2012/07/21/zapatillas-de-clavos-chofer-dejo-tirado-un-tren-lleno-de-pasajeros-cuando-termino-su-turno/,news outlet,Pedimos disculpas y atenderemos las reclamaciones.,We apologise and will deal with the claims.
+49-043,event_date,2013-07-24,,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,place,"Angrois, Santiago de Compostela",,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,country,Spain,,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,latitude,42.8595,,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,longitude,-8.5278,,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,railroad,Renfe Alvia,,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,people_named,Francisco José Garzón (driver); Andrés Cortabitarte (Adif safety director),,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,killed,79,people,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,The crash was Spain's worst rail accident in over 40 years.,
+49-043,injured,143,people,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,how_it_ended,"On 26 July 2024 the driver and the former safety director were each sentenced to two years, six months and one day.",,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-043,deaths in newspaper list,80,people,2013,https://www.publico.es/sociedad/accidentes-siniestro-ferroviario-grave-registrado-espana.html,newspaper,80 personas fallecen y 143 resultan heridas al descarrilar un tren de velocidad alta,80 people die and 143 are injured when a high-speed train derails
+49-043,speed at derailment,179,km/h,2013,https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment,wikipedia,,
+49-044,event_date,2016-09-13,,2016,https://euroweeklynews.com/2016/09/15/spanish-train-driver-leaves-109-passengers-stranded/,newspaper,MORE than 100 train passengers were left stranded after their driver left the train,
+49-044,place,"Osorno, Palencia",,2016,https://euroweeklynews.com/2016/09/15/spanish-train-driver-leaves-109-passengers-stranded/,newspaper,,
+49-044,country,Spain,,2016,https://euroweeklynews.com/2016/09/15/spanish-train-driver-leaves-109-passengers-stranded/,newspaper,,
+49-044,railroad,"Renfe, Santander to Madrid",,2016,https://euroweeklynews.com/2016/09/15/spanish-train-driver-leaves-109-passengers-stranded/,newspaper,,
+49-044,passengers,109,people,2016,https://euroweeklynews.com/2016/09/15/spanish-train-driver-leaves-109-passengers-stranded/,newspaper,,
+49-045,event_date,2023-02-20,,2023,https://theobjective.com/espana/2023-02-20/dimite-renfe-transportes-cantabria-asturias/,news outlet,,
+49-045,place,Madrid; Asturias and Cantabria,,2023,https://theobjective.com/espana/2023-02-20/dimite-renfe-transportes-cantabria-asturias/,news outlet,,
+49-045,country,Spain,,2023,https://theobjective.com/espana/2023-02-20/dimite-renfe-transportes-cantabria-asturias/,news outlet,,
+49-045,railroad,Renfe; Adif; metre-gauge network,,2023,https://theobjective.com/espana/2023-02-20/dimite-renfe-transportes-cantabria-asturias/,news outlet,Renfe contrató dichos trenes en 2020 con medidas erróneas para los túneles de la red de ancho métrico,Renfe contracted those trains in 2020 with wrong measurements for the tunnels of the metre-gauge network
+49-045,people_named,Isaías Taboas (president of Renfe); Isabel Pardo de Vera (secretary of state),,2023,https://theobjective.com/espana/2023-02-20/dimite-renfe-transportes-cantabria-asturias/,news outlet,,
+49-045,money,161 million euros (tender),,2023,https://www.elindependiente.com/espana/2023/02/03/el-gobierno-admite-que-los-nuevos-trenes-para-asturias-y-cantabria-no-caben-en-los-tuneles-y-tendra-que-retrasarlos/,news outlet,,
+49-045,trains ordered,31,trains,2023,https://theobjective.com/espana/2023-02-20/dimite-renfe-transportes-cantabria-asturias/,news outlet,,
+49-045,delay,2 to 3,years,2023,https://www.elindependiente.com/espana/2023/02/03/el-gobierno-admite-que-los-nuevos-trenes-para-asturias-y-cantabria-no-caben-en-los-tuneles-y-tendra-que-retrasarlos/,news outlet,Todo ello provocará un retraso de dos y tres años.,All this will cause a delay of two to three years.
+49-046,event_date,2024-02-05,,2024,https://www.vozpopuli.com/espana/madrid/nace-nina-estacion-chamartin.html,news outlet,El alumbramiento ha ocurrido sobre las 14.30 horas de este lunes.,The birth happened at about 2.30 p.m. this Monday.
+49-046,place,Madrid Chamartín-Clara Campoamor,,2024,https://www.vozpopuli.com/espana/madrid/nace-nina-estacion-chamartin.html,news outlet,,
+49-046,country,Spain,,2024,https://www.vozpopuli.com/espana/madrid/nace-nina-estacion-chamartin.html,news outlet,,
+49-046,people_named,"a baby girl, Adhara",,2024,https://www.vozpopuli.com/espana/madrid/nace-nina-estacion-chamartin.html,news outlet,,
+49-047,event_date,2025-04-28,,2025,https://es.ara.cat/sociedad/movilidad/mossos-encontraron-tren-pasajeros-explico-radio_1_5362648.amp.html,newspaper,,
+49-047,place,"Les Garrigues and L'Albi, Lleida",,2025,https://es.ara.cat/sociedad/movilidad/mossos-encontraron-tren-pasajeros-explico-radio_1_5362648.amp.html,newspaper,La gente de Albi han sido espectaculares,The people of Albi have been spectacular
+49-047,country,Spain,,2025,https://es.ara.cat/sociedad/movilidad/mossos-encontraron-tren-pasajeros-explico-radio_1_5362648.amp.html,newspaper,,
+49-047,railroad,"Renfe high-speed, Madrid to Barcelona",,2025,https://es.ara.cat/sociedad/movilidad/mossos-encontraron-tren-pasajeros-explico-radio_1_5362648.amp.html,newspaper,,
+49-047,"trains stopped nationwide, first estimate",116,trains,2025,https://www.diariodeleon.es/leon/250429/2007865/6-horas-pajares-evacuados-bembibre.html,newspaper,,
+49-047,passengers affected nationwide,"30,000 to 35,000",people,2025,https://www.diariodeleon.es/leon/250429/2007865/6-horas-pajares-evacuados-bembibre.html,newspaper,,
+49-048,event_date,2025-05-04,,2025,https://es.ara.cat/sociedad/movilidad/10-000-pasajeros-30-trenes-afectados-robo-cobre-madrid_1_5368615.html,newspaper,,
+49-048,place,"Five points in Toledo province, Madrid to Seville line",,2025,https://es.ara.cat/sociedad/movilidad/10-000-pasajeros-30-trenes-afectados-robo-cobre-madrid_1_5368615.html,newspaper,Las incidencias fueron provocadas por el robo de cable de cobre en cinco puntos de la provincia de Toledo.,The disruption was caused by the theft of copper cable at five points in the province of Toledo.
+49-048,country,Spain,,2025,https://es.ara.cat/sociedad/movilidad/10-000-pasajeros-30-trenes-afectados-robo-cobre-madrid_1_5368615.html,newspaper,,
+49-048,railroad,Adif high-speed line,,2025,https://es.ara.cat/sociedad/movilidad/10-000-pasajeros-30-trenes-afectados-robo-cobre-madrid_1_5368615.html,newspaper,,
+49-048,money,"cable worth about 300 euros (first estimate); 25,000 euros with damage (Adif)",,2025,https://www.interior.gob.es/opencms/es/detalle/articulo/Detenidos-los-presuntos-autores-del-robo-de-cable-de-cobre-en-las-vias-del-Ave-que-afecto-a-decenas-de-trenes-y-miles-de-viajeros-el-pasado-4-de-mayo/,government report,"Según la valoración de la empresa ADIF, el cableado sustraído y los daños derivados se estima en unos 25.000 euros.","By ADIF's valuation, the stolen cable and resulting damage are put at some 25,000 euros."
+49-048,how_it_ended,Two people were arrested; announced on 4 July 2025.,,2025,https://www.interior.gob.es/opencms/es/detalle/articulo/Detenidos-los-presuntos-autores-del-robo-de-cable-de-cobre-en-las-vias-del-Ave-que-afecto-a-decenas-de-trenes-y-miles-de-viajeros-el-pasado-4-de-mayo/,government report,Han sido detenidas dos personas que vivían en localidades próximas a los lugares donde se cometieron los robos.,Two people who lived in towns near the places of the thefts have been arrested.
+49-048,"cable stolen, about",150,m,2025,https://es.ara.cat/sociedad/movilidad/10-000-pasajeros-30-trenes-afectados-robo-cobre-madrid_1_5368615.html,newspaper,,
+49-048,first estimate of cable value,300,euros,2025,https://es.ara.cat/sociedad/movilidad/10-000-pasajeros-30-trenes-afectados-robo-cobre-madrid_1_5368615.html,newspaper,Puede tener un valor muy reducido.,It may have a very small value.
+49-049,event_date,2025-06-30,,2025,https://vivirediciones.es/madrid/atrapados-14-horas-en-el-ave-de-madrid-a-malaga-nos-cobraban-hasta-el-agua/,newspaper,,
+49-049,place,"Near Villaseca de la Sagra, Toledo",,2025,https://vivirediciones.es/madrid/atrapados-14-horas-en-el-ave-de-madrid-a-malaga-nos-cobraban-hasta-el-agua/,newspaper,,
+49-049,country,Spain,,2025,https://vivirediciones.es/madrid/atrapados-14-horas-en-el-ave-de-madrid-a-malaga-nos-cobraban-hasta-el-agua/,newspaper,,
+49-049,railroad,"Renfe AVE, Madrid to Málaga",,2025,https://vivirediciones.es/madrid/atrapados-14-horas-en-el-ave-de-madrid-a-malaga-nos-cobraban-hasta-el-agua/,newspaper,Una situación impropia de este siglo,A situation unworthy of this century
+49-049,passengers,318,people,2025,https://vivirediciones.es/madrid/atrapados-14-horas-en-el-ave-de-madrid-a-malaga-nos-cobraban-hasta-el-agua/,newspaper,,
+49-050,event_date,2026-01-18,,2026,https://rtvc.es/accidentes-ferroviarios-mas-graves-historia-espana-28-octubre-2026/,news outlet,,
+49-050,place,"Adamuz, Córdoba",,2026,https://rtvc.es/accidentes-ferroviarios-mas-graves-historia-espana-28-octubre-2026/,news outlet,,
+49-050,country,Spain,,2026,https://rtvc.es/accidentes-ferroviarios-mas-graves-historia-espana-28-octubre-2026/,news outlet,,
+49-050,railroad,Iryo; Renfe Alvia; Madrid to Andalusia high-speed line,,2026,https://rtvc.es/accidentes-ferroviarios-mas-graves-historia-espana-28-octubre-2026/,news outlet,Varios de sus vagones invadieron la vía contigua y colisionaron con un Alvia de Renfe,Several of its cars fouled the adjoining track and collided with a Renfe Alvia
+49-050,killed,46,people,2026,https://rtvc.es/accidentes-ferroviarios-mas-graves-historia-espana-28-octubre-2026/,news outlet,,
+49-050,injured,152 (first reports),people,2026,https://www.rnz.co.nz/news/top/584461/death-toll-from-high-speed-train-collision-in-spain-rises-to-39-rtve-reports,news outlet,,
+49-050,first_reported,"39 dead, 152 injured (RTVE, by 19 January)",,2026,https://www.rnz.co.nz/news/top/584461/death-toll-from-high-speed-train-collision-in-spain-rises-to-39-rtve-reports,news outlet,,
+49-050,"people aboard both trains, about",400,people,2026,https://www.rnz.co.nz/news/top/584461/death-toll-from-high-speed-train-collision-in-spain-rises-to-39-rtve-reports,news outlet,,
+49-051,event_date,2026-10-28,,2026,https://maldita.es/desinfo/20261103/preguntas-respuestas-accidente-tren-urda/,news outlet,,
+49-051,place,"Urda, Toledo, km 118 of the Madrid to Seville line",,2026,https://maldita.es/desinfo/20261103/preguntas-respuestas-accidente-tren-urda/,news outlet,,
+49-051,country,Spain,,2026,https://maldita.es/desinfo/20261103/preguntas-respuestas-accidente-tren-urda/,news outlet,,
+49-051,railroad,Renfe AVE; Iryo; Adif,,2026,https://maldita.es/desinfo/20261103/preguntas-respuestas-accidente-tren-urda/,news outlet,,
+49-051,killed,69 (figure of 29 October to 3 November; not final then),people,2026,https://maldita.es/desinfo/20261103/preguntas-respuestas-accidente-tren-urda/,news outlet,No hay una cifra definitiva.,There is no final figure.
+49-051,injured,more than 200,people,2026,https://maldita.es/desinfo/20261103/preguntas-respuestas-accidente-tren-urda/,news outlet,,
+49-051,first_reported,"10 dead (Adif, 11:08 a.m.); at least 30 (regional government, 11:31 a.m.)",,2026,https://orain.eus/es/actualidad/sociedad/2026/10/28/accidente-tren-en-toledo/,news outlet,El número de fallecidos se mantiene en los 69 y hay 70 denuncias por personas desaparecidas.,The number of dead stays at 69 and there are 70 missing-person reports.
+49-052,event_date,2026-10-12,,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,,
+49-052,place,"Ricla, Zaragoza",,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,,
+49-052,country,Spain,,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,,
+49-052,railroad,"Renfe AVE, Madrid to Figueres",,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,,
+49-052,killed,0,people,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,,
+49-052,injured,0,people,2026,https://www.moncloa.com/2026/10/12/incendio-ave-ricla-zaragoza-3447130/,news outlet,La operadora no ha registrado heridos y la circulación sigue interrumpida.,The operator has recorded no injured and traffic is still stopped.

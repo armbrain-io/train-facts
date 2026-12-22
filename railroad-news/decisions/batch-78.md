@@ -4,3 +4,27 @@
 - The browser window was shared with other helpers, so it was not used for this batch; work done with web search and page fetches.
 - Leads found by web search only; none of the pages in the leads file has been opened, so what they hold is judged from title and address.
 - Stopped at 06:29 UTC: page fetches used up until 07:00 UTC, and the shared browser window was still in use by another helper each time it was checked between 05:52 and 06:28 UTC. Reopen when page fetches work again; start from the leads file.
+- no report from the time found: 78-001
+- no report from the time found: 78-002
+- no report from the time found: 78-003
+- no report from the time found: 78-004
+- no report from the time found: 78-005
+- no report from the time found: 78-006
+- no report from the time found: 78-007
+- no report from the time found: 78-009
+- no report from the time found: 78-010
+- no report from the time found: 78-011
+- no report from the time found: 78-012
+- no report from the time found: 78-013
+- no report from the time found: 78-014
+- no report from the time found: 78-015
+- no report from the time found: 78-016
+- no report from the time found: 78-017
+- no report from the time found: 78-018
+- no report from the time found: 78-019
+- no report from the time found: 78-020
+- Second session (22 Dec 2026, 07:10 UTC on): 27 records written; the leads were opened. Railway names not on the cited page (Jura-Simplon for Münchenstein) are from general knowledge and should be checked: 78-008, 78-010.
+- 78-008: 1891 report opened at aadl.org is two months after the wreck (Ann Arbor Register, 13 Aug 1891); scan not viewed, text garbled.
+- 78-024 gold: found October 2019; first public notice June 2020.
+- vrtnws.be camel tweet and driverless train in Vorst: good odd stories, but the pages show no date; put in leads.
+- houseofswitzerland.org calls the Rigi line "Europe's first mountain railway" (its title).

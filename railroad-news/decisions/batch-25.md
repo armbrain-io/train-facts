@@ -1,0 +1,50 @@
+- 25-001: credited to the Detroit Free Press, 28 Jan 1904; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 25-001
+- 25-002: credited to the Port Huron paper of 3 Apr 1908 (code PHTH); the opened page does not say exactly where he died; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 25-002
+- 25-003: credited to Saginaw and Grand Rapids papers of 17 Feb 1909; "the same night" in the notes is likely, not stated; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 25-003
+- 25-004: credited to a Port Huron paper of 9 Feb 1917 and a Detroit paper of 24 Feb 1917; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 25-004
+- 25-005: credited to the Detroit Free Press, 2 Feb 1921; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 25-005
+- 25-006: credited to a Grand Rapids paper of 14 Oct 1921; exact sequence read only in summary; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 25-006
+- 25-007: credit code IDG-1935-0828; the event may have been the day before; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 25-007
+- 25-008: source is a scan of The Railway Age, 16 June 1905, on a private site. It is a trade weekly printed 5 days after the event; entered here as a website source, not as a newspaper report.
+- no report from the time found: 25-008
+- 25-009: scan of The Railway Age, 16 June 1905. The page gives 7 h 33 min total running time and also 470 minutes outbound, figures that do not agree exactly; both kept.
+- no report from the time found: 25-009
+- 25-010: read in a modern transcription on a county history site; scan not viewed.
+- 25-011: read in a modern transcription on a county history site; scan not viewed. It is unclear whether the prize Holstein was one of the three cows.
+- 25-012: announced beforehand; no report of the evening itself read. read in a modern transcription on a county history site; scan not viewed.
+- 25-013: announced beforehand. read in a modern transcription on a county history site; scan not viewed.
+- 25-014: read in a modern transcription on a county history site; scan not viewed. The transcription dates one of the two reports 15 June 1911, which conflicts with the dateline of 18 Dec 1911; December used. The list of the dead names nine.
+- 25-015: effective "the first of the new year" = 1 January 1912. read in a modern transcription on a county history site; scan not viewed.
+- 25-016: read in a modern transcription on a county history site; scan not viewed.
+- 25-017: event = the year counted; released 12 Apr 1912. Injured employees printed as 2,529 against 1,089 the year before. read in a modern transcription on a county history site; scan not viewed.
+- 25-018: read in a modern transcription on a county history site; scan not viewed.
+- 25-019: read in a modern transcription on a county history site; scan not viewed. The fireman's death is in the same paper, 16 Apr 1912, on the same page.
+- 25-020: "Thursday night" before 14 May 1912 = 9 May. State taken as Missouri from the line's route, not stated in the text read. read in a modern transcription on a county history site; scan not viewed.
+- 25-021: read in a modern transcription on a county history site; scan not viewed.
+- 25-022: read in a modern transcription on a county history site; scan not viewed.
+- 25-023: read in a modern transcription on a county history site; scan not viewed.
+- 25-025: the claim of leading the world for the day is the paper's own ("Leads All Others").
+- 25-027: day of the accident not stated in the text read; 10 April assumed from the issue date of 11 April.
+- 25-028: no quote kept: machine-read text garbled.
+- 25-030: dispatch dated Sulphur Springs, 6 Aug (Sunday); event taken as the evening before, Saturday 5 Aug. No final official count was opened. Engineer's name is garbled in the machine-read text ("Matt Enger Glenn").
+- 25-031: Mrs. Coolidge's first name and the later presidency are common knowledge, not on the opened page.
+- 25-033: printed headline too garbled to copy.
+- 25-036: no paper of the day could be opened.
+- no report from the time found: 25-036
+- 25-037: attendance is for May to July 1934.
+- no report from the time found: 25-037
+- 25-038: page quotes the Norfolk Daily News; the paper itself was not opened.
+- no report from the time found: 25-038
+- 25-039: source cites Thomas R. Lee's book.
+- no report from the time found: 25-039
+- 25-040: from photo captions and headlines on the library site, not the full article. The headline about the youth was seen as a link title only.
+- 25-041: coordinates from the Wikipedia page, 41°08'22"N 100°45'36"W. Quote is from Rae Wilson's letter to The Daily Bulletin as given on that page.
+- no report from the time found: 25-041
+- 25-040: the 16 Sept caption was read on the library's list page (taxonomy term 965, page 5) which carries it, not on the item page itself.

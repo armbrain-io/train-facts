@@ -61,3 +61,30 @@
 - no report from the time found: 07-035
 - texashistory.unt.edu not tried again (known to block)
 - searched, none found: contemporary newspaper pages for the 1960s last-run records
+- removed 07-020: kept the share of wrecks down; weakest wreck source
+- removed 07-021: cause of death rested on an inference; also a wreck too many
+- no report from the time found: 07-036
+- 07-036: "ranch people" is my wording; the givers are not named in what I read
+- no report from the time found: 07-037
+- no report from the time found: 07-038
+- no report from the time found: 07-039
+- 07-039: Dallas Morning News of 1955-12-06 is quoted on the page; the paper itself not opened
+- no report from the time found: 07-040
+- no report from the time found: 07-041
+- 07-041: "Congressman" is background knowledge about Carl Vinson; the page gives the name only
+- no report from the time found: 07-042
+- no report from the time found: 07-043
+- 07-043: page gives September-October 1966 and 1968; "a hit" is inferred from the repeat
+- no report from the time found: 07-044
+- no report from the time found: 07-045
+- 07-046: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-046: that diesels softened his hands is my reading; the name could not be read
+- no report from the time found: 07-047
+- 07-047: archive date 1958-05-03 and "last week" gives late April 1958; "around 1904" is 1958 minus 54
+- 07-048: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-048: event date from the archive date; the game may have been the night before
+- 07-049: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-049: event date from the archive date
+- no report from the time found: 07-050
+- 07-050: archive date 1953-06-29; parade day not stated
+- hometownbyhandlebar.com now serves unrelated casino text; not used

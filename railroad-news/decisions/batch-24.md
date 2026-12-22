@@ -25,3 +25,13 @@
 - 24-038: event date is the likely dispatch day; the shop town is not stated in the text read, Plattsmouth is inferred from the neighbouring item. Checker: confirm on the scan.
 - 24-039: dispatch dated Genoa, Feb. 23 says "yesterday morning" = 22 Feb 1896.
 - 24-040: report says the suit began "today"; dispatch day taken as 25 Feb 1896. The outcome was not searched for: this is a claim, not a finding.
+- 24-042: credited to the Detroit Free Press, 4 Oct 1871; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 24-042
+- 24-043: credited to the Detroit Free Press, 23 Mar 1873; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 24-043
+- 24-044: credited to the Lansing State Journal, 12 Sept 1873; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 24-044
+- 24-045: credited to the Detroit Free Press, 28 Aug 1881; third headline idea is playful, not a fact; dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 24-045
+- 24-046: credit code OAK-1884-1011 (paper not named in full); dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 24-046
