@@ -18,3 +18,4 @@
 - 1985 Pantanal train: newspaper's own reprint of its 1985 report, not the original page.
 - Madureira 2015: the report of 1 August does not give the exact day; month used.
 - Goat's station printed "Botuju" by the reader; station name is Botujuru.
+- no report from the time found: 85-017

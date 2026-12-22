@@ -1,0 +1,76 @@
+- 35-001: the queen's birthday and the owning railways are general knowledge.
+- no report from the time found: 35-001
+- 35-002: official opening 27 June 1900 on the same page.
+- no report from the time found: 35-002
+- no report from the time found: 35-003
+- 35-004: no verbatim sentence obtained; that the tunnel was smoky is the usual account.
+- no report from the time found: 35-004
+- 35-005: 27 July 1903 was a Monday. That it was a holiday train is general knowledge; the company too.
+- no report from the time found: 35-005
+- 35-006: "instead of building" is the usual account.
+- no report from the time found: 35-006
+- 35-007: the page as read did not show the paper's title or date, so it is not entered in reports.csv; quote from machine-read text, scan not viewed. Dated to early October 1903 by another item on the page: the Warnemünde train ferry, begun "last week".
+- no report from the time found: 35-007
+- 35-008: no verbatim sentence obtained.
+- no report from the time found: 35-008
+- 35-009: the 102.3 figure is a claim, as the source says. That the mail was American and that the company kept quiet are the usual account.
+- no report from the time found: 35-009
+- no report from the time found: 35-010
+- 35-011: the page as read did not show the paper's title or date, so it is not entered in reports.csv; quote from machine-read text, scan not viewed. The page gives only "Monday"; 3 October 1904 is the date generally given for the Loughor accident and was not checked on an opened page.
+- no report from the time found: 35-011
+- 35-012: the page as read did not show the paper's title or date, so it is not entered in reports.csv; quote from machine-read text, scan not viewed. "Friday afternoon", inquest on Saturday and adjourned to 18 May; the page also covers the Devereux murder case of April 1905. 21 April 1905 was a Friday. Checker should confirm.
+- no report from the time found: 35-012
+- 35-013: the page as read did not show the paper's title or date, so it is not entered in reports.csv; quote from machine-read text, scan not viewed. Dated by the other items on the page. Only the charge was read, no verdict. "Among them", "had teased him": the paper says he was probably chaffed.
+- no report from the time found: 35-013
+- 35-014: no verbatim sentence obtained.
+- no report from the time found: 35-014
+- 35-015: no verbatim sentence obtained. The boat train and the hour are the usual account.
+- no report from the time found: 35-015
+- 35-016: no verbatim sentence obtained; filed as storm since the page puts the collision in a blizzard.
+- no report from the time found: 35-016
+- 35-017: print date of the Glamorgan Gazette worked out as Friday 18 October 1907, not read on the page. The first name of fireman Fletcher differs between papers (W. and Frederick). Whether the clerk rode on the engine was a question, not a finding. "Night mail" and "too fast": the page says express and early morning.
+- 35-018: day not stated. A suicide: writers should treat it with care or leave it out. No quote kept on purpose. Print date worked out, not read.
+- 35-019: the page as read did not show the paper's title or date, so it is not entered in reports.csv; quote from machine-read text, scan not viewed. "Saturday evening" with a letter dated 31 January 1910 on the page = 29 January 1910. The paper gives both "over 20" and "30" injured.
+- no report from the time found: 35-019
+- 35-020: the page as read did not show the paper's title or date, so it is not entered in reports.csv; quote from machine-read text, scan not viewed. Date worked out as for the Stoats Nest record.
+- no report from the time found: 35-020
+- 35-021: the page as read did not show the paper's title or date, so it is not entered in reports.csv; quote from machine-read text, scan not viewed. Day not stated; month from the page's other items. Speed in a headline idea is a flourish, not a fact.
+- no report from the time found: 35-021
+- no report from the time found: 35-022
+- 35-023: the page's sentence was read cut short and gave no toll, so killed is left blank. That an express hit them and burned is the usual account.
+- no report from the time found: 35-023
+- no report from the time found: 35-024
+- 35-025: the weather and the troops are general knowledge, not on the page.
+- no report from the time found: 35-025
+- 35-026: evening is the usual account.
+- no report from the time found: 35-026
+- 35-027: "a hundred" is a round general figure for a headline idea, not a fact.
+- no report from the time found: 35-027
+- 35-028: the engine's color is general knowledge.
+- no report from the time found: 35-028
+- 35-029: no verbatim sentence obtained; that a corridor through the tender let crews change is the usual account.
+- no report from the time found: 35-029
+- 35-030: no verbatim sentence obtained; night and the kinds of train are the usual account.
+- no report from the time found: 35-030
+- 35-031: no verbatim sentence obtained.
+- no report from the time found: 35-031
+- 35-032: propellers, the inventor's first name and the later failure are general knowledge.
+- no report from the time found: 35-032
+- 35-033: the "no other" claim is the website author's, quoted.
+- no report from the time found: 35-033
+- 35-034: that diesels were the reason is the usual account.
+- no report from the time found: 35-034
+- no report from the time found: 35-035
+- 35-036: that reporters were aboard is the usual account. London to Newcastle is the route of the train named.
+- no report from the time found: 35-036
+- 35-037: 37 years counted from May 1898.
+- no report from the time found: 35-037
+- no report from the time found: 35-038
+- no report from the time found: 35-039
+- no report from the time found: 35-040
+- 35-041: the highest certified steam speed is the page's claim.
+- no report from the time found: 35-041
+- 35-042: the motors under the floor are general knowledge.
+- no report from the time found: 35-042
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 35-001, 35-004, 35-005, 35-006, 35-009, 35-015, 35-016, 35-017, 35-023, 35-024, 35-025, 35-026, 35-028, 35-029, 35-030, 35-032, 35-034, 35-036, 35-037, 35-042. Earlier lines above that admit such details are superseded.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 35-002, 35-007, 35-014, 35-020, 35-021, 35-031, 35-034, 35-038, 35-041. Earlier lines above that admit such details are superseded.

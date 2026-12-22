@@ -52,3 +52,5 @@
 - no report from the time found: 41-029
 - no report from the time found: 41-030
 - no report from the time found: 41-031
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 41-001, 41-002, 41-006, 41-013, 41-015, 41-016, 41-019, 41-021, 41-022, 41-028. Earlier lines above that admit such details are superseded.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 41-002, 41-003, 41-007, 41-010, 41-016, 41-021, 41-022, 41-029. Earlier lines above that admit such details are superseded.

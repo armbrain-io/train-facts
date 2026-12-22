@@ -1,0 +1,70 @@
+- 34-001: the site gives 20 April 1870, from the Star of Gwent, and calls it a Sunday afternoon. 20 April 1870 was a Wednesday, so the Sunday before, 17 April, is used and the 20th taken as the paper's date. Modern retelling; the paper was not opened.
+- no report from the time found: 34-001
+- 34-002: the page as read showed day and month without the year heading; 1874 comes from its place in the list and general knowledge. Railway company, darkness and the mistaken order are general knowledge too.
+- no report from the time found: 34-002
+- no report from the time found: 34-003
+- 34-004: two Wikipedia pages give 59 and 53 injured. The course of the accident is the well-known account, not in the text read; checker to confirm.
+- no report from the time found: 34-004
+- no report from the time found: 34-005
+- no report from the time found: 34-006
+- no report from the time found: 34-007
+- 34-008: "first" is the source's word, quoted. Company taken from the route.
+- no report from the time found: 34-008
+- 34-009: The Spectator is a weekly review printed six days after the event.
+- 34-010: no verbatim sentence obtained; first name is general knowledge. "First of its kind in Britain" is the page's claim.
+- no report from the time found: 34-010
+- 34-011: no verbatim sentence obtained; "same evening" is general knowledge.
+- no report from the time found: 34-011
+- 34-012: that it was the first railway under the river is general knowledge.
+- no report from the time found: 34-012
+- no report from the time found: 34-013
+- 34-014: the quote describes the consequence.
+- no report from the time found: 34-014
+- 34-015: 13 August 1888 was a Monday.
+- no report from the time found: 34-015
+- 34-016: no single sentence quoted; times as given on the page.
+- no report from the time found: 34-016
+- 34-017: no verbatim sentence obtained.
+- no report from the time found: 34-017
+- no report from the time found: 34-018
+- 34-019: railway company is general knowledge.
+- no report from the time found: 34-019
+- 34-020: the Omaha paper prints December 21; the accident is generally dated 22 December and 14 dead is the figure usually given, neither checked here. No quote kept: text garbled. Railway is general knowledge.
+- no report from the time found: 34-021
+- 34-022: the page prints 540 miles as the distance, which looks wrong, so distance is left out. Its west coast date is given as the night of 20 to 21 August.
+- no report from the time found: 34-022
+- no report from the time found: 34-023
+- 34-024: that Gullane was a golfing place is general knowledge.
+- no report from the time found: 34-024
+- 34-025: public service from 16 May 1898, a Monday. Closing date from the 1935 page used in batch 35.
+- no report from the time found: 34-025
+- no report from the time found: 34-026
+- 34-027: that it was an express is general knowledge. 2 Sept 1898 was a Friday.
+- no report from the time found: 34-027
+- 34-028: the issue is read as "Saturday, May 11, 1870", but that day was a Wednesday, so the print date is given as month only. The paper took the story from the Railway News.
+- no report from the time found: 34-029
+- no report from the time found: 34-030
+- 34-031: the page as read did not show the paper's title or date, so it is not entered in reports.csv and first_reported is left empty; quote from machine-read text, scan not viewed. Date worked out: "Saturday", with a letter dated 21 October 1878 (a Monday) = 19 October 1878.
+- no report from the time found: 34-031
+- 34-032: the year is not printed on either page as read; 1884 fits the list's order and the paper's "July 16". The Welsh paper's title was not shown.
+- no report from the time found: 34-032
+- 34-033: the page as read did not show the paper's title or date, so it is not entered in reports.csv and first_reported is left empty; quote from machine-read text, scan not viewed. "Saturday" in a page whose only printed date is 11 August 1890 (a Monday) = 9 August.
+- no report from the time found: 34-033
+- 34-034: the page as read did not show the paper's title or date, so it is not entered in reports.csv and first_reported is left empty; quote from machine-read text, scan not viewed. "Monday" = 11 August 1890.
+- no report from the time found: 34-034
+- 34-035: the page as read did not show the paper's title or date, so it is not entered in reports.csv and first_reported is left empty; quote from machine-read text, scan not viewed. "Tuesday" = 12 August 1890. Mr. Harford's first name is general knowledge.
+- no report from the time found: 34-035
+- 34-036: the page as read did not show the paper's title or date, so it is not entered in reports.csv and first_reported is left empty; quote from machine-read text, scan not viewed. The quote keeps the scanning slip "hcur" for "hour". Which of the named men said it is not clear.
+- no report from the time found: 34-036
+- 34-037: "first" is the source's word. That it followed the docks is general knowledge.
+- no report from the time found: 34-037
+- 34-038: the paper's date is not printed on the page as read; Monday 14 August 1893 is worked out from its wording ("Saturday" accident, Monday share prices) and should be checked. Coaches going down a bank is the usual account, not in the text read.
+- 34-039: date worked out as in the Treforest record.
+- 34-040: the page as read did not show the paper's title or date, so it is not entered in reports.csv and first_reported is left empty; quote from machine-read text, scan not viewed. "Easter Monday" = 6 April 1896; another page of the same archive (https://newspapers.library.wales/view/3603129/3603132) dates it 6 April in its review of the year. That it was the opening day is general knowledge. A columnist in the paper made the joke about hats.
+- no report from the time found: 34-040
+- 34-041: the page as read did not show the paper's title or date, so it is not entered in reports.csv and first_reported is left empty; quote from machine-read text, scan not viewed. "Saturday, days after" Easter Monday, taken as 11 April 1896.
+- no report from the time found: 34-041
+- 34-002: date confirmed on the Wikipedia page for 1874 (10 September 1874, head-on collision on a single line, 25 killed).
+- Blocked: newspapers.library.wales search and some issue pages (robots rules); article pages open.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 34-002, 34-004, 34-008, 34-010, 34-011, 34-012, 34-019, 34-020, 34-024, 34-027, 34-035, 34-037, 34-038, 34-040. Earlier lines above that admit such details are superseded.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 34-005, 34-009, 34-010, 34-011, 34-015, 34-017, 34-018, 34-020, 34-021, 34-023, 34-025, 34-026, 34-032, 34-038, 34-040. Earlier lines above that admit such details are superseded.

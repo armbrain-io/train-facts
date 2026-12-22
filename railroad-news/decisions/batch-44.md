@@ -50,3 +50,5 @@
 - no report from the time found: 44-031
 - 44-032: the chronicle speaks of all traffic.
 - no report from the time found: 44-032
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 44-001, 44-003, 44-005, 44-007, 44-008, 44-011, 44-014, 44-024, 44-026, 44-030, 44-031. Earlier lines above that admit such details are superseded.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 44-003. Earlier lines above that admit such details are superseded.

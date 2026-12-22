@@ -9,3 +9,13 @@
 - 51-017: Star-Advertiser web address and story are of 10 January 2019 (Thursday), the rescue "Wednesday", so 9 January; the fetch tool wrongly gave a March date.
 - 51-019: Digi24 of Monday 15 May 2023 says Sunday, so 14 May. 51-020: Euronews of Monday 11 Aug 2025 says late Saturday, so 9 August.
 - scan not viewed: none used.
+- 51-022: coordinates are those given for the closed Dalaas station, where the cars derailed.
+- 51-025: the Wien West station; no source read names the railway administration of the day, Reichsbahn follows from 51-006.
+- 51-029: another list on the web gives three dead; only Wikipedia (four) was opened.
+- 51-032: the fetched essay is dated 12 December 2009, the day before closing (its own words).
+- 51-033: ORF links its report of the tank to 16 May 2012; month used.
+- 51-037: ORF story of 2 June 2023 is same-day. 51-038: Heidelberg24 of 9 Sept 2025 names Saturday 6 September.
+- 51-039: print date taken from the page address (28 July 2026); no event day given, so month only.
+- no report from the time found within 30 days for all records without a row in the reports file.
+- searched, none found: pictures (Wikimedia Commons file pages do not open with WebFetch here).
+- derstandard.at list of worst accidents opened but its list was missing.

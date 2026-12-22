@@ -35,3 +35,4 @@
 - no report from the time found: 24-045
 - 24-046: credit code OAK-1884-1011 (paper not named in full); dated by the credit code the site gives (paper and date); the paper itself was not opened, so it is not in reports.csv.
 - no report from the time found: 24-046
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 24-007, 24-030. Earlier lines above that admit such details are superseded.

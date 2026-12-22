@@ -10,7 +10,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-003,event_date,1879-05-31,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
 44-003,place,Berlin (Trades Exposition),,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
 44-003,country,Germany,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
-44-003,railroad,Siemens & Halske demonstration line,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,The first electric railway opens at the Berlin Trades Exposition.,
 44-004,event_date,1879-08-01,,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
 44-004,place,"Hundekehle (Grunewald), near Berlin",,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
 44-004,country,Germany,,1879,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung des Bahnhofs Hundekehle (ab 1884 Grunewald),Opening of Hundekehle station (Grunewald from 1884)
@@ -26,14 +25,12 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-007,event_date,1882-09-03,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
 44-007,place,"Hugstetten, Baden",,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
 44-007,country,Germany,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
-44-007,railroad,Baden State Railway,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
 44-007,killed,64,people,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
 44-007,injured,230 (another list gives 225),people,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
 44-007,how_it_ended,Poor upkeep and too much speed were blamed as well as the storm.,,1882,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Track failure (after a strong thunderstorm),
 44-008,event_date,1883-09-02,,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
 44-008,place,"Steglitz, near Berlin",,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
 44-008,country,Germany,,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
-44-008,railroad,Berlin to Potsdam line,,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
 44-008,killed,39,people,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
 44-008,injured,8 or more,people,1883,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,"A large crowd, out of control, crossed the main line",
 44-009,event_date,1886-05-05,,1886,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Eröffnung der Dampfstraßenbahnlinie vom Zoo über den Kurfürstendamm,Opening of the steam tram line from the Zoo along the Kurfürstendamm
@@ -46,7 +43,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-010,killed,16,people,1886,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,two traffic controllers brings two trains onto the same track,
 44-010,injured,70,people,1886,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,two traffic controllers brings two trains onto the same track,
 44-011,event_date,1886,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
-44-011,place,"Cologne, Prussia",,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
+44-011,place,Prussia,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
 44-011,country,Germany,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
 44-011,railroad,Rheinische Eisenbahngesellschaft; Prussian State Railways,,1886,https://www.deutschebahn.com/de/1835-1918-Ein-Jahrhundert-unter-Dampf-6879064,company,Damit sind fast alle Eisenbahnstrecken in den Ländern des 1871 gegründeten Deutschen Reiches verstaatlicht.,"With this, almost all railway lines in the states of the German Empire founded in 1871 are nationalized."
 44-012,event_date,1888-08-18,,1888,https://en.wikipedia.org/wiki/1888_in_rail_transport,wikipedia,"In the City of Frankfurt am Main, Germany (at the time: German Reich), Frankfurt Central Station",
@@ -104,7 +101,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-024,event_date,1905-08-07,,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
 44-024,place,"Spremberg, Lusatia",,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
 44-024,country,Germany,,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
-44-024,railroad,Prussian State Railways,,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
 44-024,killed,19,people,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
 44-024,injured,40,people,1905,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A drunken train controller let two trains on the same track,
 44-025,event_date,1909-10-28,,1909,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,First documented level crossing crash between a train and a motor car,
@@ -114,7 +110,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-026,event_date,1911-07-17,,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
 44-026,place,"Müllheim, Baden",,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
 44-026,country,Germany,,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
-44-026,railroad,Baden State Railway,,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
 44-026,killed,11,people,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
 44-026,injured,32,people,1911,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Drunken engineer falls asleep,
 44-027,event_date,1913-10-22,,1913,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,A runaway freight car collided with a tram,
@@ -132,13 +127,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 44-030,event_date,1917-04-17,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
 44-030,place,"Nannhofen, Bavaria",,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
 44-030,country,Germany,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
-44-030,railroad,Bavarian State Railways,,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
 44-030,killed,30,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
 44-030,injured,80,people,1917,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Express overran a stop signal,
 44-031,event_date,1918-01-15,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,place,Osnabrück,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,country,Germany,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
-44-031,railroad,Prussian State Railways,,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,killed,31,people,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-031,injured,66,people,1918,https://en.wikipedia.org/wiki/List_of_German_rail_accidents,wikipedia,Train stopped for an obstacle on the railway,
 44-032,event_date,1918-11-09,,1918,https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/chronik/artikel.162227.php,government report,Der gesamte Verkehr kommt zum Erliegen.,All traffic comes to a standstill.

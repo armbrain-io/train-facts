@@ -64,3 +64,4 @@
 - no report from the time found: 26-039
 - 26-040: article says "Thursday" in the week before 9 Sept 2024 = 5 Sept.
 - 26-041: city of publication not on the page, taken as the county seat.
+- CORRECTION: background details not found on the opened page were taken out of these records (summary, company, names or notes): 26-006, 26-020, 26-023. Earlier lines above that admit such details are superseded.

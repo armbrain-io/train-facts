@@ -3,11 +3,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-001,place,Paris,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,Freycinet Plan enacted in France to extend rail and other transportation systems.,
 41-001,country,France,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,Freycinet Plan enacted in France to extend rail and other transportation systems.,
 41-001,railroad,French state (Freycinet plan),,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,Freycinet Plan enacted in France to extend rail and other transportation systems.,
-41-001,people_named,Charles de Freycinet,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,Freycinet Plan enacted in France to extend rail and other transportation systems.,
+41-001,people_named,Freycinet,,1879,https://en.wikipedia.org/wiki/1879_in_rail_transport,wikipedia,Freycinet Plan enacted in France to extend rail and other transportation systems.,
 41-002,event_date,1881-08,,1881,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,un rail a été ôté par malveillance,a rail had been removed out of malice
 41-002,place,"Le Trayas, on the Toulon to Nice line",,1881,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,un rail a été ôté par malveillance,a rail had been removed out of malice
 41-002,country,France,,1881,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,un rail a été ôté par malveillance,a rail had been removed out of malice
-41-002,railroad,"Paris, Lyon and Mediterranean (Toulon to Nice line)",,1881,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,un rail a été ôté par malveillance,a rail had been removed out of malice
+41-002,railroad,Toulon to Nice line,,1881,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,un rail a été ôté par malveillance,a rail had been removed out of malice
 41-002,killed,2,people,1881,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,un rail a été ôté par malveillance,a rail had been removed out of malice
 41-002,injured,"9 (7 passengers, 2 conductors)",people,1881,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1880,wikipedia,un rail a été ôté par malveillance,a rail had been removed out of malice
 41-003,event_date,1882-10-10,,1882,https://en.wikipedia.org/wiki/1882_in_rail_transport,wikipedia,"Departure 'Train Éclair de luxe', the test train for the Express d'Orient, the later Orient Express,",
@@ -29,7 +29,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-006,event_date,1883-10-03,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
 41-006,place,Paris (Gare du Nord),,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
 41-006,country,France,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
-41-006,railroad,Nord,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
 41-006,people_named,Ivan Turgenev,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
 41-006,how_it_ended,The train reached St. Petersburg on 9 October.,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,,
 41-007,event_date,1883-10-04,,1883,https://en.wikipedia.org/wiki/1883_in_rail_transport,wikipedia,by way of Munich,
@@ -75,7 +74,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-015,event_date,1891-07,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
 41-015,place,Paris (near the Gare du Nord),,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
 41-015,country,France,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
-41-015,railroad,Nord (Club Train),,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
+41-015,railroad,Club Train,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
 41-015,killed,1,people,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
 41-015,injured,about 15,people,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
 41-015,money,25 F (fine),,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Compte tenu de sa surcharge de travail,In view of his excessive workload
@@ -83,7 +82,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-016,event_date,1891-07-26,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
 41-016,place,"Saint-Mandé, near Paris",,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
 41-016,country,France,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
-41-016,railroad,Vincennes line (Est),,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
+41-016,railroad,Vincennes line,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
 41-016,killed,49,people,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
 41-016,injured,more than 150,people,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
 41-016,how_it_ended,The driver was given two years in prison.,,1891,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Un incendie s'ensuit,A fire follows
@@ -103,7 +102,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-019,event_date,1895-10-22,,1895,https://en.wikipedia.org/wiki/1895_in_rail_transport,wikipedia,an express train overruns the buffer stop and crosses more than 30 metres,
 41-019,place,Paris (Gare Montparnasse),,1895,https://en.wikipedia.org/wiki/1895_in_rail_transport,wikipedia,an express train overruns the buffer stop and crosses more than 30 metres,
 41-019,country,France,,1895,https://en.wikipedia.org/wiki/1895_in_rail_transport,wikipedia,an express train overruns the buffer stop and crosses more than 30 metres,
-41-019,railroad,Ouest,,1895,https://en.wikipedia.org/wiki/1895_in_rail_transport,wikipedia,an express train overruns the buffer stop and crosses more than 30 metres,
 41-019,killed,1,people,1895,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Il percute le heurtoir,It strikes the buffer stop
 41-019,injured,passengers bruised only,people,1895,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,Il percute le heurtoir,It strikes the buffer stop
 41-020,event_date,1897-11,,1897,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,incapable de freiner sur le rail glissant,unable to brake on the slippery rail
@@ -115,13 +113,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 41-021,event_date,1899-08-20,,1899,https://nebnewspapers.unl.edu/lccn/sn99021999/1899-08-21/ed-1/seq-1/ocr,newspaper,"A body of rioters who bad taken refuge In the courtyard of the Gare de 1'Est WAS expelled by the police, who made twenty-five arrests.",
 41-021,place,Paris (Gare de l'Est),,1899,https://nebnewspapers.unl.edu/lccn/sn99021999/1899-08-21/ed-1/seq-1/ocr,newspaper,"A body of rioters who bad taken refuge In the courtyard of the Gare de 1'Est WAS expelled by the police, who made twenty-five arrests.",
 41-021,country,France,,1899,https://nebnewspapers.unl.edu/lccn/sn99021999/1899-08-21/ed-1/seq-1/ocr,newspaper,"A body of rioters who bad taken refuge In the courtyard of the Gare de 1'Est WAS expelled by the police, who made twenty-five arrests.",
-41-021,railroad,Est,,1899,https://nebnewspapers.unl.edu/lccn/sn99021999/1899-08-21/ed-1/seq-1/ocr,newspaper,"A body of rioters who bad taken refuge In the courtyard of the Gare de 1'Est WAS expelled by the police, who made twenty-five arrests.",
 41-021,people_named,Sebastian Faure (arrested elsewhere that day),,1899,https://nebnewspapers.unl.edu/lccn/sn99021999/1899-08-21/ed-1/seq-1/ocr,newspaper,"A body of rioters who bad taken refuge In the courtyard of the Gare de 1'Est WAS expelled by the police, who made twenty-five arrests.",
 41-021,first_reported,1899-08-21,,1899,https://nebnewspapers.unl.edu/lccn/sn99021999/1899-08-21/ed-1/seq-1/ocr,newspaper,"A body of rioters who bad taken refuge In the courtyard of the Gare de 1'Est WAS expelled by the police, who made twenty-five arrests.",
 41-022,event_date,1899-09,,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
 41-022,place,Maisons-Laffitte,,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
 41-022,country,France,,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
-41-022,railroad,Ouest,,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
 41-022,killed,"4 people, 8 horses",people,1899,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_années_1890,wikipedia,ainsi que huit chevaux,as well as eight horses
 41-023,event_date,1900-05-28,,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,The Compagnie du chemin de fer de Paris à Orléans opens its Gare d'Orsay station in Paris,
 41-023,place,Paris (Gare d'Orsay),,1900,https://en.wikipedia.org/wiki/1900_in_rail_transport,wikipedia,The Compagnie du chemin de fer de Paris à Orléans opens its Gare d'Orsay station in Paris,
