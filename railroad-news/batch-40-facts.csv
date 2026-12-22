@@ -1,6 +1,6 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 40-001,event_date,1843-05-02,,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,2 MAI 1843.,2 May 1843.
-40-001,place,Orléans,,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,,
+40-001,place,Orléans,,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,quatre convois les transportent à Orléans,four trains carry them to Orléans
 40-001,country,France,,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,,
 40-001,railroad,Chemin de fer de Paris à Orléans,,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,,
 40-001,people_named,duc de Nemours; duc de Montpensier; Bartholony; Jullien; Thoyot; abbé Fayet,,1843,https://www.gutenberg.org/cache/epub/35028/pg35028-images.html,newspaper,,
@@ -92,20 +92,20 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 40-013,place,Paris to Le Pecq (Saint-Germain-en-Laye),,1837,https://www.herodote.net/L_epopee_ferroviaire-synthese-2379-381.php?resume=1,website,Cette ligne relie Paris à Le Pecq,This line links Paris to Le Pecq
 40-013,country,France,,1837,https://www.herodote.net/L_epopee_ferroviaire-synthese-2379-381.php?resume=1,website,,
 40-013,railroad,Paris to Saint-Germain railway,,1837,https://www.herodote.net/L_epopee_ferroviaire-synthese-2379-381.php?resume=1,website,,
-40-013,people_named,Queen Marie-Amélie; Eugène Flachat (engineer),,1837,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
+40-013,people_named,Queen Marie-Amélie; Eugène Flachat (engineer),,1837,https://www.herodote.net/L_epopee_ferroviaire-synthese-2379-381.php?resume=1,website,,
 40-013,distance,18,km,1837,https://www.herodote.net/L_epopee_ferroviaire-synthese-2379-381.php?resume=1,website,,
 40-013,journey_time,25,minutes,1837,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
-40-014,event_date,1832,,1832,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
+40-014,event_date,1832,,1832,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,C'est la première ligne de voyageurs payants.,It is the first line with paying passengers.
 40-014,place,Saint-Étienne to Lyon,,1832,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-014,country,France,,1832,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-014,railroad,Chemin de fer de Saint-Étienne à Lyon,,1832,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-014,people_named,Seguin brothers,,1832,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-014,length,58,km,1832,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
-40-015,event_date,1838,,1838,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
+40-015,event_date,1838,,1838,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,trace le réseau grandes lignes en étoile centrée sur Paris,draws the main line network as a star centred on Paris
 40-015,place,Paris,,1838,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-015,country,France,,1838,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-015,people_named,Baptiste Alexis Victor Legrand,,1838,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
-40-016,event_date,1841,,1841,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
+40-016,event_date,1841,,1841,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,première ligne internationale européenne,first European international line
 40-016,place,Strasbourg to Basel,,1841,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-016,country,France,,1841,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-016,railroad,Compagnie du chemin de fer de Strasbourg à Bâle,,1841,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
@@ -115,7 +115,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 40-017,place,France,,1859,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-017,country,France,,1859,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
 40-017,railroad,Six great companies,,1859,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
-40-017,people_named,Duke of Morny,,1859,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,,
+40-017,people_named,Duke of Morny,,1859,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,website,à l'inspiration du duc de Morny,at the prompting of the duke of Morny
 40-018,event_date,1851-08-13,,1851,https://www.proantic.com/en/1844445-alexandre-dumas-takes-his-first-pleasure-trips-1851-signed-autograph-letter.html,website,,
 40-018,place,Paris to Le Havre,,1851,https://www.proantic.com/en/1844445-alexandre-dumas-takes-his-first-pleasure-trips-1851-signed-autograph-letter.html,website,I wish to take a pleasure train to Le Havre next Saturday.,
 40-018,country,France,,1851,https://www.proantic.com/en/1844445-alexandre-dumas-takes-his-first-pleasure-trips-1851-signed-autograph-letter.html,website,,
@@ -232,7 +232,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 40-039,place,Paris to Marseille,,1857,https://en.wikipedia.org/wiki/Paris%E2%80%93Marseille_railway,wikipedia,,
 40-039,country,France,,1857,https://en.wikipedia.org/wiki/Paris%E2%80%93Marseille_railway,wikipedia,,
 40-039,railroad,Chemins de fer de Paris à Lyon et à la Méditerranée (PLM),,1857,https://en.wikipedia.org/wiki/Paris%E2%80%93Marseille_railway,wikipedia,,
-40-040,event_date,1870,,1870,https://en.wikipedia.org/wiki/Chemin_de_fer_de_Petite_Ceinture,wikipedia,,
+40-040,event_date,1870,,1870,https://en.wikipedia.org/wiki/Chemin_de_fer_de_Petite_Ceinture,wikipedia,The Ceinture Rive Droite was only slightly damaged from Prussian bombardments from the north,
 40-040,place,"Paris, western suburbs",,1870,https://en.wikipedia.org/wiki/Chemin_de_fer_de_Petite_Ceinture,wikipedia,,
 40-040,country,France,,1870,https://en.wikipedia.org/wiki/Chemin_de_fer_de_Petite_Ceinture,wikipedia,,
 40-040,railroad,Ligne d'Auteuil and Petite Ceinture,,1870,https://en.wikipedia.org/wiki/Chemin_de_fer_de_Petite_Ceinture,wikipedia,,

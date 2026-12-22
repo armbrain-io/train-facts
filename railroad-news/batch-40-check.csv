@@ -25,3 +25,67 @@ id,field,old value,new value,reason
 40-006,record,,ok,"Wikipedia (Fampoux) and fr-academic opened: inauguration 14-15 June 1846, public opening five days later, concession 9 Sept 1845, Paris-Brussels link 14 June all match. No report from the time found."
 40-007,record,,ok,"Wikipedia and techno-science opened: 8 July 1846, 15:55, coordinates, 14 dead (disputed), about 40 hurt, 35-40 km/h vs 24 limit, report quote all match. No report from the time found."
 40-008,record,,ok,"Wikipedia opened: Douai ruling 26 Dec 1846, Petiet and Duthoit 15 days, Petiet fined 3,000 francs, Hovelt and Bolu cleared, Lille acquittal 11-15 Nov, Cassation 24 April 1847 all match. No report from the time found."
+40-001,facts.place.exact_quote,,quatre convois les transportent à Orléans,quote read on reopened page
+40-001,facts.place.english_translation,,four trains carry them to Orléans,translation of the added quote
+40-012,main.summary,"To go by rail from Lyon to Clermont-Ferrand, only about 120 kilometres apart, a traveller had to go by way of Paris, more than 700 kilometres.","To move goods or people by rail from Lyon to Clermont-Ferrand, only about 120 kilometres apart, the route went by way of Paris, more than 700 kilometres.",page speaks of goods or passengers
+40-013,facts.people_named.source_link,https://www.techno-science.net/fr/definitions/histoire-des-chemins-de-fer-francais,https://www.herodote.net/L_epopee_ferroviaire-synthese-2379-381.php?resume=1,"the queen is named on this page, not on the Techno-Science page"
+40-013,notes.what_came_out_later,,The line was extended to Saint-Germain-en-Laye itself ten years later.,read on the reopened page
+40-014,facts.event_date.exact_quote,,C'est la première ligne de voyageurs payants.,quote read on reopened page
+40-014,facts.event_date.english_translation,,It is the first line with paying passengers.,translation of the added quote
+40-015,facts.event_date.exact_quote,,trace le réseau grandes lignes en étoile centrée sur Paris,quote read on reopened page
+40-015,facts.event_date.english_translation,,draws the main line network as a star centred on Paris,translation of the added quote
+40-016,facts.event_date.exact_quote,,première ligne internationale européenne,quote read on reopened page
+40-016,facts.event_date.english_translation,,first European international line,translation of the added quote
+40-017,facts.people_named.exact_quote,,à l'inspiration du duc de Morny,quote read on reopened page
+40-017,facts.people_named.english_translation,,at the prompting of the duke of Morny,translation of the added quote
+40-020,main.summary,"About 10,000 people, many of them brought over by British contractors, began digging the railway from Paris to Rouen.","About 10,000 French and English workers began digging the railway from Paris to Rouen, with the British firms of Mackenzie and Brassey among the builders.",page says workers of both countries
+40-022,main.summary,"A flood tore up the works of the mountain railway over the Mont Cenis pass in about fifty places. More than 2,000 people were building it.","A side stream swept rubble into the river Arc and dammed it, and when the dam gave way the flood damaged the mountain railway works at about fifty places. Visitors earlier that month had counted 2,200 men building the line.",cause and worker count as on the page
+40-023,main.summary,The big new Gare du Nord by the architect Hittorff opened to trains while the builders were still at work on it. The front of the old station was moved to Lille stone by stone.,The big new Gare du Nord by the architect Hittorff opened to trains in part while the builders were still at work on it. The front of the old station was moved to Lille.,'stone by stone' not on the page; only part opened in 1864
+40-024,main.summary,"A party left Boulogne by steamer at 9.35 in the morning to show that, with the new railway to Folkestone, London was less than six hours away. L'Illustration reckoned that a line from Paris to Boulogne would bring the two capitals within fifteen hours.","A party with the mayor of Boulogne left by steamer at 9.35 in the morning and reached Folkestone, where the new railway to London began, at a quarter past twelve. On the first trip in June the directors had come from London to Boulogne in under six hours, and L'Illustration reckoned that a line from Paris to Boulogne would bring the two capitals within fifteen hours.","the six-hour journey was the June trip, not the 1 August one"
+40-024,notes.headline_ideas,BOULOGNE TO LONDON IN SIX HOURS (new) | PARIS TO LONDON IN FIFTEEN? (new) | THE MAYOR CATCHES THE TIDE AND THE TRAIN (new),BOULOGNE TO FOLKESTONE BEFORE LUNCH (new) | PARIS TO LONDON IN FIFTEEN HOURS? (new) | THE MAYOR CATCHES THE TIDE AND THE TRAIN (new),six hours belonged to the June trip
+40-026,notes.headline_ideas,NOBODY LAUGHS ON THE TRAIN (new) | THE COUCOU HAS HAD ITS DAY (new) | SIX TO A BENCH AND NOT A JOKE (new),NOBODY LAUGHS ON THE TRAIN (new) | THE COUCOU HAS HAD ITS DAY (new) | FIFTEEN IN A CART AND ALL OF THEM JOKING (new),page speaks of twelve or fifteen people in a coucou
+40-036,main.summary,A great iron bridge carrying six streets opened over the tracks of Saint-Lazare station. Painters would soon be setting up their easels there to paint the smoke.,"A great bridge, the Place de l'Europe, opened over the tracks of Saint-Lazare station. Painters would soon be drawn there by the trains and the smoke.",'iron' and 'six streets' are not on the page
+40-040,main.summary,"The war with Prussia and then the Paris Commune wrecked parts of the railways round Paris, including the station at Neuilly-Porte Maillot.","Prussian guns to the north did slight damage to the ring railway round Paris in 1870. Far worse came with the Commune fighting of 1871, which destroyed the station at Neuilly-Porte Maillot and wrecked most of the Auteuil terminus.","page blames the heavy damage on the Commune, not on the war with Prussia"
+40-040,notes.what_came_out_later,,The heavy damage came in 1871: Neuilly-Porte Maillot station was completely destroyed.,match page
+40-040,notes.headline_ideas,STATION RUINED AT PORTE MAILLOT (new) | THE RING RAILWAY IS BROKEN (new) | NO TRAINS TO THE WOODS (new),SHELLS FALL BY THE RING RAILWAY (new) | THE GUNS FIND THE GOODS LINE (new) | TRAINS UNDER FIRE NORTH OF PARIS (new),1871 damage removed from the 1870 headlines
+40-040,facts.event_date.exact_quote,,The Ceinture Rive Droite was only slightly damaged from Prussian bombardments from the north,quote read on reopened page
+40-001,record,,ok,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): 1,500 guests, four trains, 6.30 start, blessing, Legion of Honour, back at 8.15. Scan not viewed"
+40-002,record,,ok,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): two trains, eighteen carriages and two engines, ox for 600 workers in the days before, 800 places, 2,625 metres. Scan not viewed"
+40-003,record,,ok,"Three pages reopened: 8 May 1842, 770 aboard, axle, locked doors, 52 to 200, 55 in the French list; one wiki copy prints 4 May. No report from the time found"
+40-004,record,,ok,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): 16 November 1842, bishop, Lemarié's losses. Wikipedia: 1938, 1959. Report printed six months later. Scan not viewed"
+40-005,record,,ok,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): anniversary service at eleven, four masses, noise of passing trains. Scan not viewed"
+40-006,record,,ok,"Wikipedia page reopened: 14 and 15 June 1846, public five days later, concession 9 September 1845; wiki copy has Paris to Brussels on 14 June. No report from the time found"
+40-007,record,,ok,"Wikipedia and Techno-Science pages reopened: 8 July 1846, 14 dead, about 40 hurt, disputed, 35 to 40 km/h against 24, coordinates. No report from the time found"
+40-008,record,,ok,"Wikipedia page reopened: 26 December 1846, Petiet and Duthoit, 15 days, 3,000 francs, 24 April 1847. The names of the two cleared men were not in the text returned. No report from the time found"
+40-009,record,,ok,"Wikipedia and Techno-Science pages reopened: 11 June 1842, Thiers, 36 years, 300 against 1,900 miles. No report from the time found"
+40-010,record,,ok,"Wikipedia page reopened: 1838, Koechlin brothers, opened 1840 to 1844. No report from the time found"
+40-011,record,,ok,"Wikipedia page reopened: six companies by 1857, crisis of 1857 and 1858 delayed work. No report from the time found"
+40-012,record,,fixed,"Wikipedia page reopened: 1860, over 700 km against 120 km, goods or passengers. No report from the time found"
+40-013,record,,fixed,"Herodote and Techno-Science pages reopened: 24 August 1837, 18 km, 25 minutes, Flachat; queen's source corrected. Wikipedia's Saint-Lazare page has 26 August in one place. No report from the time found"
+40-014,record,,ok,"Techno-Science page reopened: 58 km, opened 1830 to 1832, Seguin brothers, paying passengers. No report from the time found"
+40-015,record,,ok,"Techno-Science page reopened: 1838, Legrand's star. No report from the time found"
+40-016,record,,ok,"Techno-Science page reopened: 1841, 140 km, Koechlin. Wikipedia says opened in stages 1840 to 1844, see 40-010. No report from the time found"
+40-017,record,,ok,"Techno-Science page reopened: 1859 agreements, six companies, Morny. No report from the time found"
+40-018,record,,ok,"Dealer's page reopened: 13 August 1851, three second-class return seats, Le Havre, pleasure train. No report from the time found"
+40-019,record,,ok,"Nanterre history society PDF reopened: wooden viaduct at Bezons burned 1848, rebuilt in iron. No report from the time found"
+40-020,record,,fixed,"Nanterre history society PDF reopened: 1841, about 10,000 workers of both countries, Mackenzie and Brassey, 3 May 1843. No report from the time found"
+40-021,record,,ok,"Wikipedia page reopened: trials began 28 February 1865, five governments' officials, Tyler; test line from Lanslebourg to the summit. No report from the time found"
+40-022,record,,fixed,"Wikipedia page reopened: 25 September 1866, fifty places between Termignon and St Michel, 2,200 men. No report from the time found"
+40-023,record,,fixed,"Wikipedia page reopened: partly open 1864, built 1861 to 1865, Hittorff, front moved to Lille. No report from the time found"
+40-024,record,,fixed,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): 1 August trip, 9.35 to 12.15, Adam, 8 h 20, fifteen hours; the six-hour trip was on 2 June. Printed ten weeks later. Scan not viewed"
+40-025,record,,ok,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): 250 workers, 150 kg, ten hectolitres, five barrels, collection. Day not given, March is an estimate. Scan not viewed"
+40-026,record,,fixed,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): coucou passage and quote, in L'Été Parisien. Print date used as event date. Scan not viewed"
+40-027,record,,ok,"Gutenberg transcription of L'Illustration reopened (its last 20,000 characters not read): Boulogne and Calais passage and quote. Print date used. Scan not viewed"
+40-028,record,,ok,"Wikipedia page reopened: 10 January 1846, heavy rain, cause unknown, Brassey paid, reopened 1847, coordinates. No report from the time found"
+40-029,record,,ok,"Wikipedia page reopened: 5 July 1849, Strasbourg platform, renamed 1854. No report from the time found"
+40-030,record,,ok,"Wikipedia page reopened: ceremony the year after opening, with President Bonaparte. No report from the time found"
+40-031,record,,ok,"Wikipedia page reopened: 12 December 1852, Batignolles to Pont du Nord, five companies, 1 million francs each. No report from the time found"
+40-032,record,,ok,"Wikipedia page reopened: 2 May 1854, about 9.5 km, 14 bridges. No report from the time found"
+40-033,record,,ok,"Wikipedia page reopened: 14 July 1862, five hasty stations. No report from the time found"
+40-034,record,,ok,"Wikipedia page reopened: left bank 25 February 1867, Champ de Mars track two days later. No report from the time found"
+40-035,record,,ok,"Wikipedia page reopened: 25 March 1869, Courcelles, full circle. No report from the time found"
+40-036,record,,fixed,"Wikipedia page reopened: bridge opened 1868, Manet 1874, Monet 1877; two details removed. No report from the time found"
+40-037,record,,ok,"Wikipedia page reopened: 1847 from Rognonas to Pas-des-Lanciers, Marseille 1848. No report from the time found"
+40-038,record,,ok,"Wikipedia page reopened: 1856, La Guillotière to Vaise. No report from the time found"
+40-039,record,,ok,"Wikipedia page reopened: 1857, three companies' sections under PLM; two of them had joined in 1852. No report from the time found"
+40-040,record,,fixed,"Wikipedia page reopened: slight Prussian damage 1870, heavy Commune damage 1871. No report from the time found"

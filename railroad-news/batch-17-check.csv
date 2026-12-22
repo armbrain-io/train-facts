@@ -69,3 +69,6 @@ id,field,old value,new value,reason
 17-040,record,,"checked, fixed","source page reopened and compared; machine-read text or article summary by the reader tool, scan not viewed"
 17-004,record,,unverified,"the archive page returned a server error twice on this check (2026-12-22); kept as researched, not reconfirmed"
 17-005,record,,unverified,"the archive page returned a server error twice on this check (2026-12-22); kept as researched, not reconfirmed"
+17-005,main.summary,Long strings of empty coal cars stood on every siding around Harrisburg because the mines had shut down. Railroad men expected to call them all back the moment the mines started again.,"Long strings of idle coal cars stood on sidings around Harrisburg, along the Northern Central, because the mines had shut down. The paper said the cars would go back to work in earnest once the mines started again.",Page says 'long strings of them' on sidings 'in this vicinity' and 'thousands in the Harrisburg district'; it does not say empty or on every siding.
+17-004,record,,ok,"Archive page now opens: names, ages, crossing, fog, grocery wagon and quotes match. Railroad and day of the accident are not named on the page. Machine-read text, scan not viewed."
+17-005,record,,fixed,"Archive page now opens; summary changed, rest matches. Machine-read text, scan not viewed."

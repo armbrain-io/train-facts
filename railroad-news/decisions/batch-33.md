@@ -22,3 +22,9 @@
 
 ## Second-session check, 2026-12-22
 - 33-002 to 33-019 and 33-021 to 33-040 still not reopened, and 33-001 reopened by nobody on record: web-fetch budget ran out. Offline only: main rows agree with fact rows.
+
+## Third-session check, 2026-12-22
+- All records now compared with a reopened page; status set to done. "Done" here means "matches Wikipedia": no newspaper or second source has been opened for any record, so confidence stays low.
+- 33-031 and 33-039: the pages give 1864 and 1868, so the two years left open above are settled.
+- 33-037: the accident list row says "subsequent explosion", so the gunpowder wording stands.
+- 33-004 and 33-011: page says "tallest railway viaduct in the United Kingdom".

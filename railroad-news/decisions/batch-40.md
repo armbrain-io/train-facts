@@ -76,3 +76,4 @@
 - The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
 
 - Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.
+- Check, 2026-12-22 11:06 UTC: all 40 records rechecked against reopened pages. 40-040: most of the damage belongs to 1871, outside this batch.

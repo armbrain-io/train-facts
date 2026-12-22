@@ -51,3 +51,81 @@ id,field,old value,new value,reason
 07-048,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: event_date, place."
 07-049,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: place, railroad."
 07-050,record,,partial,"offline check only, source not reopened (shared fetch budget used up): main fields agree with fact rows, event and print dates fit, headline ideas marked new, no duplicate found in any batch; fact rows with no quote: event_date, place, people_named; no reports row."
+07-001,facts.people_named.exact_quote,,"John F. Foster Junior, district president of the striking Convair machinists was among those arrested.",Fact row had no quote; copied from the reopened page.
+07-001,facts.casualties_first_report.exact_quote,,The 31 pickets were arrested and carried in police patrol wagons to the sheriff's office,Fact row had no quote; copied from the reopened page.
+07-002,summary,Passenger trains stood empty under the sheds at the Texas and Pacific station on a Saturday afternoon while crews waited for word on the national rail strike. News came that the walkout had been put off.,Passenger trains stood empty under the sheds at the Texas and Pacific station on a Saturday afternoon. Engineers and trainmen were waiting for word that the national rail strike had been postponed.,The caption says crews awaited the word; it does not say it had come.
+07-002,facts.event_date.exact_quote,,"morning edition, May 19, 1946.",Fact row had no quote; copied from the reopened page.
+07-003,facts.people_named.exact_quote,,"W. C. Tripp, H. C. Beck, G. F. Lasater, Jack Huffman, Tommy Fitzpatrick, Willard Brock.",Fact row had no quote; copied from the reopened page.
+07-004,facts.event_date.exact_quote,,"Accident near Wendell, Tex., on July 19, 1947",Fact row had no quote; copied from the reopened page.
+07-004,facts.injured.exact_quote,,3 killed; 3 injured,Fact row had no quote; copied from the reopened page.
+07-004,facts.how_it_ended.exact_quote,,caused by failure to provide adequate protection for the inferior train,Fact row had no quote; copied from the reopened page.
+07-005,facts.injured.exact_quote,,the injury of 30 passengers and 2 train-service employees,Fact row had no quote; copied from the reopened page.
+07-005,facts.place.exact_quote,,"At Kirkland, 66.4 miles south of Denison",Fact row had no quote; copied from the reopened page.
+07-007,facts.place.exact_quote,,"TEMPLE, TEXAS (Rear platform, 10 a.m.)",Fact row had no quote; copied from the reopened page.
+07-007,notes.what_was_known_that_day,Truman was making a dozen stops across Texas in one day.,Truman was making eleven stops across Texas in one day.,The page lists eleven stops.
+07-008,facts.place.exact_quote,,"SAN MARCOS, TEXAS (Rear platform, 6:40 a.m.)",Fact row had no quote; copied from the reopened page.
+07-009,facts.place.exact_quote,,"FORT WORTH, TEXAS (Outside the Railroad Station, 2:30 p.m.)",Fact row had no quote; copied from the reopened page.
+07-009,summary,"Truman looked out over the people packed outside the Fort Worth station and guessed that they covered fifteen acres. He was speaking from his campaign train, on its run north through Texas.","Truman looked out over the people packed outside the Fort Worth station and guessed that they covered fifteen acres. He spoke there at 2:30 in the afternoon, on his campaign train's run north through Texas.","The page places this speech outside the station, not on the train."
+07-009,notes.period_words,rear platform; station crowd,station crowd; campaign train,This speech was not from the rear platform.
+07-010,facts.place.exact_quote,,"WHITESBORO, TEXAS (Rear platform, 9:25 a.m.)",Fact row had no quote; copied from the reopened page.
+07-013,facts.place.exact_quote,,The derailment of Santa Fe's Los Angeles to Houston train near Lometa caused injury to 45 people.,Fact row had no quote; copied from the reopened page.
+07-014,facts.event_date.exact_quote,,"May 7, 1951",Fact row had no quote; copied from the reopened page.
+07-014,facts.killed.exact_quote,,"Tiner, the front brakeman, was killed when he was crushed between the tender and the first car.",Fact row had no quote; copied from the reopened page.
+07-014,facts.place.exact_quote,,"1.5 miles west of Finlay, Texas, about 70 miles southwest of El Paso",Fact row had no quote; copied from the reopened page.
+07-015,facts.injured.exact_quote,,"resulted in the injury of eight passengers, one dining-car employee and one train-service employee",Fact row had no quote; copied from the reopened page.
+07-015,facts.event_date.exact_quote,,"near Mingo, Tex., on July 4, 1951",Fact row had no quote; copied from the reopened page.
+07-015,notes.what_came_out_later,A stuck relay and a loose wire were also found in the signals.,Investigators also found a loose connection on a signal relay and a cattle guard touching one of the rails.,Corrected to what the report says about the signals.
+07-016,facts.event_date.exact_quote,,"Accident near Humble, Tex., on December 14, 1951",Fact row had no quote; copied from the reopened page.
+07-016,facts.injured.exact_quote,,24 Injured,Fact row had no quote; copied from the reopened page.
+07-018,facts.how_it_ended.exact_quote,,pulls out of Fort Worth to be taken to Marshall to be scrapped.,Fact row had no quote; copied from the reopened page.
+07-019,facts.place.exact_quote,,"paralleling the 3900 block of Old Granbury Road, south of Pafford Street.",Fact row had no quote; copied from the reopened page.
+07-022,facts.money.exact_quote,,about one hundred thousand dollars in 1956,Fact row had no quote; copied from the reopened page.
+07-022,facts.place.exact_quote,,Arrowhead Park near Old Spanish Trail and Main,Fact row had no quote; copied from the reopened page.
+07-022,facts.how_it_ended.exact_quote,The short-lived and short-tracked Houston monorail test.,ended seven months later in September of 1956,Old quote did not support the field; replaced from the reopened page.
+07-023,facts.event_date.exact_quote,,"Trailblazer, at the Texas State fair in Dallas in October of 1957.",Fact row had no quote; copied from the reopened page.
+07-023,facts.money.exact_quote,,charging 25 cents per ride until 1964.,Fact row had no quote; copied from the reopened page.
+07-023,facts.how_it_ended.exact_quote,But the nail in the coffin really was the bus industry.,An old Trailblazer train car was converted into a home in Wills Point east of Dallas.,Old quote did not support the field; replaced from the reopened page.
+07-024,summary,"The new miniature streamliner in Forest Park hit a car, and the paper ran a picture of its small passengers looking over the dents. The little railroad had only just opened that year.","A miniature streamliner in Forest Park and an automobile collided, and the paper ran a picture of its small passengers looking over the damage.",The page does not say when the railroad opened or who hit whom.
+07-024,notes.what_came_out_later,The ride went on running for decades.,,The line about later decades had no opened source.
+07-024,notes.headline_ideas,Crack streamliner cracked up (new); Tiny train takes on a sedan (new); Young riders inspect the wreck (new),Little streamliner comes off second best (new); Tiny train meets an automobile (new); Young riders inspect the wreck (new),"First idea repeated the printed caption; ""sedan"" is not on the page."
+07-026,facts.trains_a_day_1965.exact_quote,Passenger service from the MOPAC railroad station in San Antonio is down to just one train a day.,Passenger service from the MOPAC railroad station in San Antonio is down to just one train a day,Copied as shown on the reopened page.
+07-031,facts.event_date.exact_quote,,"The very last train, carrying gravel, was run om May 15, 1970.","Fact row had no quote; copied from the reopened page. Misprint ""om"" is on the page."
+07-031,how_it_ended,The Interstate Commerce Commission approved abandonment on 1971-02-02,The petition to abandon the line was approved on 1971-02-02,The page does not name who approved it.
+07-031,facts.how_it_ended.exact_quote,is being operated at a loss.,"was approved on February 2, 1971.",Old quote did not support the field; replaced from the reopened page.
+07-032,summary,Two soldiers from Fort Sam Houston held up the little zoo train in Brackenridge Park at gunpoint. Riders thought it was a show until a pistol was put to a passenger's head.,Two soldiers from Fort Sam Houston held up the little zoo train in Brackenridge Park at gunpoint. Riders thought it was a show until a gun was put to a passenger's head.,"The page says gun, not pistol."
+07-032,facts.event_date.exact_quote,,"One Saturday in July of 1970 though, the experience that families relish turned downright weird.",Fact row had no quote; copied from the reopened page.
+07-032,facts.railroad.exact_quote,,"Zoo Train, formerly the Brackenridge Eagle.",Fact row had no quote; copied from the reopened page.
+07-033,notes.what_came_out_later,Amtrak later brought trains back to the route.,"Amtrak began serving San Antonio on May 1, 1971.",Reworded to what the opened page says.
+07-034,facts.how_it_ended.exact_quote,,1883–1969 1976–present,Fact row had no quote; copied from the reopened page.
+07-001,record,partial,fixed,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. Quotes added."
+07-002,record,partial,fixed,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. Summary corrected."
+07-003,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. Archive date only; no print date on the page."
+07-004,record,partial,ok,"Federal report reopened; date, 3 killed, 3 injured, ten cars, cause and report date match."
+07-005,record,partial,ok,"Federal report reopened; date, 32 injured and cause match."
+07-006,record,partial,ok,"Both pages reopened; last day of 1948, Waco and Denison lines and Plano depot match."
+07-007,record,partial,fixed,"Page reopened; date, stop and ordinance joke match. Stop count corrected."
+07-008,record,partial,ok,"Page reopened; 6:40 a.m., quote, eleven stops ending at Bells match."
+07-009,record,partial,fixed,"Page reopened; date, time and quote match. Speech was outside the station; summary corrected."
+07-010,record,partial,ok,"Page reopened; date, stop, Rayburn quote and Oklahoma stops match."
+07-011,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-012,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. Archive date is August 24, the print date; event day is still the working in the decisions file."
+07-013,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-014,record,partial,ok,"Article reopened; date, place, engine 703, names, quote and cause match."
+07-015,record,partial,fixed,"Federal report reopened; date, 10 injured, no flag protection and cause match. Signal note corrected."
+07-016,record,partial,ok,"Federal report reopened (stored copy); date, 24 injured, no deaths and broken rail match."
+07-017,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-018,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-019,record,partial,ok,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. "
+07-022,record,partial,fixed,"Both pages reopened; date, 55 seats, 10 mph, both track lengths, cost and closing match. Quotes corrected."
+07-023,record,partial,fixed,"Page reopened; October 1957, 25 cents, first commercial, 1964 and Wills Point match. Quotes corrected."
+07-024,record,partial,fixed,"Page reopened; caption, names, dates and CC BY-NC 4.0 license match. Unsupported lines removed; headline idea that repeated the caption replaced."
+07-025,record,partial,ok,Page reopened; 1956 and the later exits match.
+07-026,record,partial,ok,"Page reopened; July 31, 1961 and one train a day match. Page gives 1970 and 1971 for the main station closing."
+07-027,record,partial,ok,"Page reopened; July 26, 1964 and the mail loss match."
+07-028,record,partial,ok,Page reopened (stored copy); both dates match.
+07-029,record,partial,ok,"Page reopened (stored copy); date, mail contract and end of passenger service match."
+07-030,record,partial,ok,"Both pages reopened; date, one dead, 47 hurt and storage match."
+07-031,record,partial,fixed,"Page reopened; date, gravel, Wallace, car counts and 1971 approval match. Quotes corrected."
+07-032,record,partial,fixed,"Page reopened; July 1970, soldiers and outcome match. One word corrected."
+07-033,record,partial,ok,Both pages reopened; September 21 and September 20 match.
+07-034,record,partial,ok,"Page reopened (stored copy); 1969, 1972 and 1976 match."

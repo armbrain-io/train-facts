@@ -96,3 +96,7 @@
 - 17-001 and 17-002 are one wreck kept as two stories (overlap known); do not count the dead twice
 - no duplicates found against the other batches (same date/place/words comparison)
 - the reader tool summarizes pages, so quotes were confirmed only where it repeated them; none was contradicted
+
+## Third-session check, 2026-12-22
+- 17-004 and 17-005: the archive page opened this time and both were compared with it. All 40 records are now rechecked; status set to done.
+- 17-004, 17-005: neither item has a dated dateline in the text, so month only.
