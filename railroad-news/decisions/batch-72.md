@@ -8,3 +8,6 @@
 - Siberian line: the same Press article says the first sod was cut on May 24, 1891. Not used, to be checked.
 - Russian-language papers were not reached in the time available.
 - Pictures: not searched; all ids open for the pictures job.
+- Borki: Auckland Star gives 21 dead on October 31; the longer cables of November 1 give no total. The event day was not stated in any page opened, so only the month is given. Later papers spell the place "Berki".
+- doaj.org (abstract on the German press and the 1888 wreck) showed a bot check: skipped, not worked.
+- Counts: 15 records, 2 of them wrecks.

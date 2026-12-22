@@ -8,4 +8,8 @@
 - 86-006: the page text reads "LONDON, Nov. 20" but the index title reads Nov. 29, so only the month is given.
 - 86-008: the cable gives no day for the accident, only the sending date of about 24 February 1911.
 - Pictures: searched none in this batch for lack of time; another job collects them.
-- No report from the time found: 001, 002, 004, 005 (government letter of the time instead), 009, 010, 011, 012.
+- No report from the time found: 001, 002, 004, 005 (government letter of the time instead), 009, 010, 011, 012, 014 (El Imparcial of the day is quoted by a later writer).
+- 86-014: the first report date is the day El Imparcial ran a piece on the celebration, as quoted in a later article; the page itself was not opened.
+- 86-015: the London writer describes arriving at Callao on an April morning. The year is taken as 1910 from the print dates and may be earlier. Heights are as printed.
+- 86-016: walkers were due at the last station at 18:00 on 3 July 2011; the paper went out the next day. The builder is called John Harman there while other sources name Archer Harman as the railway's head; the two were not cross-checked.
+- No report within 30 days of the event: 003 and 015 (the reports opened were printed months later), 013 (later article).

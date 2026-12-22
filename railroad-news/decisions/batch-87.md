@@ -12,3 +12,7 @@
 - 87-007: killed 19 is fifteen, plus one who died later, plus at least three local people. Injured is "more than fifty" and does not count local wounded. The view that the station was stormed comes mostly from American witnesses; the magazine text uses the racial language of 1968, which was not copied.
 - 87-009: only the year is given on the page, and other accounts differ on when works began, so confidence is low.
 - No report from the time found: 007 (the magazine quotes the New York Herald without a date), 008, 009.
+- Wrecks and train attacks are more than a quarter of this batch (see the event_type column). No padding was added; it needs more openings, strikes and daily-life stories, so the batch is left open.
+- Quotes from pages read through the fetch tool are as the tool returned them; the original page image was not seen.
+- Sites that failed: jamaicaobserver.com (error 503), jamaica-gleaner.com (not readable in the time left), ecured.cu (no connection).
+- No report within 30 days opened: 001 (printed about ten weeks later), 002 (the paper opened is a reprint three months later).

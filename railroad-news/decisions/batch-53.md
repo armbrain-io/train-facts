@@ -10,3 +10,10 @@
 - Pictures: searched none (no time or fetch budget); none recorded for 53-001 to 53-004.
 - Blocked or refused: paperspast.natlib.govt.nz (human check), trove.nla.gov.au (access denied). Not worked round.
 - The shared web fetch limit was used up twice (05:51 and shortly after 06:00 UTC).
+- No report from the time found: 53-005 (museum page), 53-006 (rail news article of 2011).
+- 53-005 to 53-011 were read in full in the browser, so their quotes are word for word.
+- 53-006: article year 2011 worked out from its "100 years since 1911" text; the page shows no print date.
+- 53-007 money: the page says "1 miljard" with no currency; euro is implied by "tienduizend euro per meter spoor" in the next line.
+- 53-008: the page is dated Tuesday 4 June 2013 and says "on Monday", so the event is 3 June.
+- 53-011: event date is the day the trains stopped; the report is ten days later. The quote on Molkwerum runs across two links on the page.
+- digital.bentley.umich.edu (Michigan Daily) showed a security check: skipped.

@@ -13,3 +13,5 @@
 - elcongresista.mx did not load: skipped.
 - Reports from the time in Mexican papers were not reached; most records rest on New Zealand prints of agency cables.
 - Pictures: none searched (time ran short); all ids open for the pictures job.
+- 71-018: one Reuter's report by Luis Verdin, sent by air mail and printed in two papers; the exact day it was written is not given, so the date is the month of printing.
+- Opened, not used: CHP19770119.2.92 (1977 level crossing wreck near Mexico City, 36 killed, 14 injured): left out because the batch already has too many wrecks.
