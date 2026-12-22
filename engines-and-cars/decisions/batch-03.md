@@ -3,3 +3,272 @@
 ## Setup (2026-12-22 11:07 CST)
 
 - batch-003 (another run) holds two unchecked rows, RS-003-001 (Class 40) and RS-003-002 (Class 47). Batch 03 researches and checks those two classes itself under the same IDs; its rows supersede the unchecked ones. New classes start at RS-003-003. The batch-003 files are left as they are.
+
+## Checking (2026-12-22 13:25 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-03-check.csv. No record was removed.
+- railmagazine.com refused the browser and was left alone. One fact that could not be confirmed there was removed; its other facts rest on a plain page fetch.
+- Four pictures from one Flickr account are marked DO NOT USE because other uploads there look scanned from print.
+- Fan and shop sites are not a source for facts; see leads-03.csv.
+
+## Calls and gaps by record
+
+- RS-003-001: Bogie construction differs: the society text says cast frame, Wikipedia speaks of plate-frame bogies on some; both quoted.
+- RS-003-001: Museum weight is printed '135 ton', probably tonnes (133 long tons = 135 t), so no metric conversion is given.
+- RS-003-001: After January 1985 a few ran in departmental use and D200 (40122) stayed until April 1988 per the society page.
+- RS-003-001: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-001: searched, none found: cab interior, square-on side view, drawing
+- RS-003-001 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-001 (pictures): Two other files titled "40088 Cab" exist from the same day and were not opened.
+- RS-003-002: Wikipedia gives last building as 1968, Rail magazine 1967; both kept.
+- RS-003-002: Stratford 47 Group figures are for Class 47/0 only.
+- RS-003-002: The society page does not say what kind of ton it means, so it has no conversion.
+- RS-003-002: RAIL page also lists present operators, but the number still at work was not found.
+- RS-003-002: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-002: Checker: Wikipedia gives a wider weight range (112 to 125 long tons) than RAIL magazine; its text dates the preserved count to July 2024.
+- RS-003-002: searched, none found: drawing
+- RS-003-002 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-002 (pictures): The side view shows a much later private operator's paint, not the original.
+- RS-003-003: Dimensions rest on Wikipedia only.
+- RS-003-003: The later weight of 130.65 long tons is in the same Wikipedia cell ('later 130.65 long tons (132.75 t)').
+- RS-003-003: Withdrawal date of 10001 was not captured as a quote.
+- RS-003-003: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-003: searched, none found: square-on side view, cab, drawing
+- RS-003-003 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-003 (pictures): The 1948 picture is marked DO NOT USE because it was taken by one person (dead) and posted from another's account, with no note on who holds the rights.
+- RS-003-003 (pictures): A file titled "LMS 10000.jpg" shows a small maroon ride-on model, not the engine; left out. Another file is a model too.
+- RS-003-003 (pictures): Checker: P02 (Flickr account of Phil Sangwell) shows no print pattern itself, but the same account posted printed-page scans of HS4000 under the same CC BY tag, so it is marked DO NOT USE to be safe. Ask the photographer before any use.
+- RS-003-004: sremg.org.uk page exists but is on the blocked list, so not opened.
+- RS-003-004: Power of 10201/2 left out: the leaflet sentence ('rated at 1600 and 1750bhp respectively') is unclear as returned.
+- RS-003-004: The kind fact quote does not contain the word diesel; checker may add a better quote (leaflet title names a diesel).
+- RS-003-004: The leaflet's 135 tons may be tonnes (133 long tons = 135 t); no conversion given.
+- RS-003-004: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-004: Checker: Wikipedia's infobox gives 10203 its own class code D20/3.
+- RS-003-004: searched, none found: full square-on side view, front, cab, drawing, color picture free to use
+- RS-003-004 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-004 (pictures): No picture of 10203 was found.
+- RS-003-004 (pictures): The third picture is also listed under RS-003-003.
+- RS-003-004 (pictures): Checker: P03 (Flickr account of Phil Sangwell) shows no print pattern itself, but the same account posted printed-page scans of HS4000 under the same CC BY tag, so it is marked DO NOT USE to be safe. Ask the photographer before any use.
+- RS-003-005: NNR words 'most numerous of all British locomotive classes' is a superlative from the railway's page and was not cross-checked, so it is not in the row.
+- RS-003-005: Wikipedia traces the design to the LMS 12033 series (Class 11).
+- RS-003-005: Maker cell on Wikipedia is a list with line breaks; quote may read with commas.
+- RS-003-005: Gauge not stated on the pages opened, so left empty.
+- RS-003-005: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-005: searched, none found: front, drawing
+- RS-003-005 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-005 (pictures): Left out: "08697 Leicester Shed side 1984" is a good side view, but its page says a late friend of the uploader took it, so the rights are not clear.
+- RS-003-005 (pictures): Front (bonnet) end seen only from the side.
+- RS-003-006: The brief asks for one record; it joins two related types (D3/6 and D3/7) and labels every differing figure. Nos. 7120 onward (Class 11, two motors, built into BR days) are left out.
+- RS-003-006: All facts are from Wikipedia. Its LMS diesel shunters page says Armstrong Whitworth built this series in 1936, which conflicts with its own class pages; not used.
+- RS-003-006: Jackshaft wording in the summary: 'the jackshaft drives all three driving axles via connecting rod and coupling rods' (Wikipedia D3/7).
+- RS-003-006: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-006: searched, none found: cab, drawing
+- RS-003-006 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-006 (pictures): The 7080 picture is marked DO NOT USE: its page claims public domain in the UK only, photographer unknown, taken from a blog.
+- RS-003-006 (pictures): No picture of 7069 to 7079 was found.
+- RS-003-007: The kind fact quote is indirect (diesel depot); checker may prefer the museum page's object type.
+- RS-003-007: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-007: searched, none found: hood end, square-on side view, drawing
+- RS-003-007 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-008: Museum says 1959 for the first building, though it dates No. D6700 itself to 1960; Wikipedia says 1960. RAIL magazine gives 1960-1966.
+- RS-003-008: South Devon page prints '100 long tons (107,000kg)', which does not add up; not used.
+- RS-003-008: Regeared 80 mph bogies are from Wikipedia: '80 mph (130 km/h) with regeared CP7 bogies'.
+- RS-003-008: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-008: searched, none found: square-on side view, drawing, square-on front view
+- RS-003-008 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-008 (pictures): All outside views are of the first engine, D6700, with split route boxes; later engines have one route box in the middle of the nose, not pictured here.
+- RS-003-009: retired left empty: the withdrawal years (January 1980 to December 1981, last run 31 December 1981) came back only as paraphrase, not as a full quote.
+- RS-003-009: 22 x £156,000 = £3,432,000, close to but not equal to the order value; both kept.
+- RS-003-009: Great Central page specifications also give '3,300 bhp', 99 tons, 100 mph and about 50,000 lbf.
+- RS-003-009: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-009: Checker: The Great Central page says the last service run was on 31 December 1981; Wikipedia prints withdrawal as 1980-1982.
+- RS-003-009: searched, none found: full square-on side view, drawing, square-on front view
+- RS-003-009 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-009 (pictures): The third picture is also listed under RS-003-011.
+- RS-003-010: number_built left empty and no one-off tag: no quote giving the count was captured.
+- RS-003-010: The museum page gives 'length over buffers: 3531 mm', clearly not the length of the locomotive; not used.
+- RS-003-010: The museum text about services 'regularly running at 100mph' concerns the later production engines, so not used here.
+- RS-003-010: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-010: searched, none found: drawing
+- RS-003-010 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-011: Building dates differ: DEPG 1961-1963, Western Locomotive Association 1962-1964, Wikipedia 1961-1964.
+- RS-003-011: The association says the class could reach 100 mph 'in favourable conditions'; not listed as a record because no run is named.
+- RS-003-011: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-011: searched, none found: left side, right side, drawing
+- RS-003-011 (pictures): Wikimedia Commons pages are read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-012: The weight '78t' on the SVR wiki has no loading or ton type; Wikipedia's 78 long tons used.
+- RS-003-012: V200 origin in the summary: 'Based on the German V200 design' (SVR wiki).
+- RS-003-012: The North British-built Class 43 is a separate class and is not counted here.
+- RS-003-012: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-012: searched, none found: square-on side view, cab, drawing
+- RS-003-012 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-012 (pictures): A 1962 picture of D854 was left out: that engine belongs to the North British-built batch, not this record.
+- RS-003-013: The owning society's figures (73 tons, 1,740 hp, 49,000 lb, 600 gallons) differ from Wikipedia's (75 long tons, 1,700 bhp, 46,600 lbf, 800 gallons); both kept.
+- RS-003-013: 'Single-engine' and 'diesel-hydraulic' in the summary rest on the listed MD870 engine and the 'Stone-Maybach-Mekydro K184 4-speed hydraulic gearbox'.
+- RS-003-013: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-013: searched, none found: square-on side view, drawing
+- RS-003-013 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-013 (pictures): A picture of "D7036" was left out: it is a scale model.
+- RS-003-014: The Northampton & Lamport table gives 42,800 lbf, but it mixes data for two locomotives, so it is only noted here.
+- RS-003-014: The withdrawal dates for the class as a whole were not found.
+- RS-003-014: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-014: Checker: The Northampton & Lamport table gives 60 mph for Class 31/1; not used, as it conflicts with its own text and Wikipedia.
+- RS-003-014: searched, none found: left side, right side, drawing, square-on front view
+- RS-003-014 (pictures): Wikimedia Commons pages are read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-014 (pictures): 31018 has route discs on its front; later engines of the class had a route number box on the roof, which none of these pictures shows.
+- RS-003-015: sremg.org.uk and bluebell-railway.co.uk pages exist but are on the blocked list, so not opened.
+- RS-003-015: DEPG rounds the length to 51 ft; the closer figure is used.
+- RS-003-015: Class-wide withdrawal dates were not found; one locomotive (33 048) left service in 1995.
+- RS-003-015: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-015: searched, none found: front, cab, square-on side view, drawing
+- RS-003-015 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-015 (pictures): All good pictures found are of one engine, D6515 (33012). A 2001 picture of it was left out because its page says the uploader's father took it.
+- RS-003-016: number_built 327 is printed in the Wikipedia infobox; its disposal line '20 preserved, 307 scrapped' adds up to it.
+- RS-003-016: The kind and fuel quotes name the engine but not the word diesel; checker may add a better quote.
+- RS-003-016: Wikipedia gives a maximum tractive effort up to 45,000 lbf; the class website figures are used.
+- RS-003-016: crew_opinion left empty: the 'Splut' remark is not from a named crew member.
+- RS-003-016: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-016: searched, none found: square-on side view, drawing
+- RS-003-016 (pictures): Wikimedia Commons pages are read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-016 (pictures): Two body styles exist in the class: earlier engines like 25059 keep a flat middle door panel and side grilles; later ones like D7612 have a plain front and grilles moved to the roof edge.
+- RS-003-017: One source only (Wikipedia); better pages are listed as leads. Weakest record of the set.
+- RS-003-017: The kind quote does not contain the word diesel; checker should replace it, or use a lead page. fuel_or_current left empty for the same reason.
+- RS-003-017: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-017: Checker: One engine, 24061 (97201), is said on the page to have gone only on 4 December 1987.
+- RS-003-017: searched, none found: cab, square-on side view, drawing
+- RS-003-017 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-017 (pictures): The page for the 1967 picture calls D5135 a Beyer Peacock engine; the fact record gives only railway works as builders, so do not use the title for the maker.
+- RS-003-018: The kind quote names the Sulzer type but not the word diesel; checker may add a better quote. fuel_or_current left empty for the same reason.
+- RS-003-018: Gauge not stated on the pages opened, so left empty.
+- RS-003-018: Dimensions rest on Wikipedia only.
+- RS-003-018: The first ten Peaks with mountain names (Class 44) are a separate class.
+- RS-003-018: Hourly WebFetch limit reached after the main pages were opened; further sources are listed as leads, unopened.
+- RS-003-018: searched, none found: cab, square-on side view, drawing
+- RS-003-018 (pictures): Commons licence and author details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-019: Sources disagree on where D8 is now: Wikipedia lists Peak Rail, steamlocomotives.org lists Butterley (last confirmed before 2024). Location left out.
+- RS-003-019: Dimensions come mainly from the Wikipedia data box because no maker drawing or diagram book was found as a readable page.
+- RS-003-019: The shared hourly web-fetch limit was reached before every planned page could be opened; unopened pages are listed as leads, not cited.
+- RS-003-019: searched, none found: cab, full square-on side view, drawing
+- RS-003-019 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-019 (pictures): Colors describe a preserved engine only; how all ten looked in service was not checked in pictures.
+- RS-003-020: Not tagged unsuccessful: no opened source used that word or an equivalent.
+- RS-003-020: Dimensions come mainly from the Wikipedia data box because no maker drawing or diagram book was found as a readable page.
+- RS-003-020: searched, none found: cab, full square-on side view, drawing, square-on front view
+- RS-003-020 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-020 (pictures): The Commons dates for scanned pictures are upload dates; the year in the caption was used.
+- RS-003-021: Tagged unsuccessful on the Wikipedia words "arguably the least successful diesel locomotive".
+- RS-003-021: SVR Wiki prints the weight as 69 tons; Wikipedia gives 68 long tons = 69 t, so the 69 looks like tonnes. The long-ton figure is used.
+- RS-003-021: A 2021 magazine places D8568 at Chinnor; the SVR Wiki page now places it at the Severn Valley Railway.
+- RS-003-021: Dimensions come mainly from the Wikipedia data box because no maker drawing or diagram book was found as a readable page.
+- RS-003-021: searched, none found: square-on side view, square-on front view, cab interior, drawing
+- RS-003-021 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-021 (pictures): Only the one survivor is pictured, so differences between Clayton and Beyer, Peacock built engines are not covered.
+- RS-003-022: Survivor counts differ: 19 (Wikipedia, SVR Wiki) against 17 (RAIL, 2020).
+- RS-003-022: RAIL calls the £14,000 build cost a reported figure ("was said to be").
+- RS-003-022: searched, none found: cab interior (only a picture taken up by a child in the seat; not listed), full square-on side view, drawing
+- RS-003-022 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-022 (pictures): Paint is from preserved engines; service paint was not checked in a period picture.
+- RS-003-023: The museum page prints the engine power as "2046hp", an obvious misprint for 204 hp; other sources used for power.
+- RS-003-023: Last year of building differs: 1962 (Chinnor Railway, Wikipedia text) against 1961 (Wikipedia data box).
+- RS-003-023: sremg.org.uk was not tried because the guide lists it as blocked.
+- RS-003-023: searched, none found: radiator end square on, cab interior, drawing
+- RS-003-023 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-023 (pictures): One museum engine is pictured; the wide variety of cab and exhaust details in the class was not surveyed.
+- RS-003-024: Survivor counts differ: 20 (Wikipedia data box), 21 (Wikipedia text), 19 (Model Rail 2019), 18 (NYMR). Last-withdrawal date also differs (end of 1971 or May 1972).
+- RS-003-024: Weights, pulling force, speed and fuel are printed as ranges, so no single conversion is given.
+- RS-003-024: searched, none found: radiator end square on, cab interior, drawing
+- RS-003-024 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-024 (pictures): A yard view at Stewarts Lane with a Drewry shunter in the distance was found but not used: too small to help.
+- RS-003-025: Length: the Class 50 Alliance prints 68 ft 9 in next to 20.88 m, but 20.88 m is 68 ft 6 in, so the row uses 68 ft 6 in. Both facts kept.
+- RS-003-025: Weight: 117 "Ton" on the Alliance page may be tonnes, because Wikipedia equates 115 long tons with 117 t.
+- RS-003-025: Fuel capacity differs widely between sources (1,055 or 1,540 gallons); both kept.
+- RS-003-025: The shared hourly web-fetch limit was reached before every planned page could be opened; unopened pages are listed as leads, not cited.
+- RS-003-025: searched, none found: square-on side view, cab, drawing
+- RS-003-025 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-025 (pictures): The centre headlamp is present on the 1992 engines and absent on 50035 in 2018.
+- RS-003-026: Wikipedia contradicts itself on preserved engines (3 in the data box, 2 in its table) and on which works built 56115. The data box is quoted.
+- RS-003-026: Dimensions come mainly from the Wikipedia data box because no maker drawing or diagram book was found as a readable page.
+- RS-003-026: searched, none found: square-on side view, cab, drawing
+- RS-003-026 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-026 (pictures): Early (Romanian-built) 56006 and later 56097 were pictured. Fine front differences between builders were not checked.
+- RS-003-026 (pictures): Checker: P04 (Flickr account of Phil Sangwell) shows no print pattern itself, but the same account posted printed-page scans of HS4000 under the same CC BY tag, so it is marked DO NOT USE to be safe. Ask the photographer before any use.
+- RS-003-027: Wikipedia lists 58022 among the preserved five but marks it as being dismantled. Its counts of engines sent abroad (32 or 36) also differ.
+- RS-003-027: Only Wikipedia was opened for this class before the web-fetch limit was reached, so every fact needs a second source.
+- RS-003-027: The shared hourly web-fetch limit was reached before every planned page could be opened; unopened pages are listed as leads, not cited.
+- RS-003-027: First building: the page says 58001 was handed over on December 9, 1982, but its data box says 1983. Both kept.
+- RS-003-027: searched, none found: square-on side view, cab interior, drawing, square-on front view free to use
+- RS-003-027 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-027 (pictures): Checker: P03 (Flickr account of Phil Sangwell) shows no print pattern itself, but the same account posted printed-page scans of HS4000 under the same CC BY tag, so it is marked DO NOT USE to be safe. Ask the photographer before any use.
+- RS-003-028: The May 1991 long-train trial is not recorded as a haulage record: the opened page calls it a trial.
+- RS-003-028: The first four engines: page text gives 99.8% availability over ten years; no field for it.
+- RS-003-028: Only Wikipedia was opened for this class before the web-fetch limit was reached.
+- RS-003-028: The shared hourly web-fetch limit was reached before every planned page could be opened; unopened pages are listed as leads, not cited.
+- RS-003-028: searched, none found: large square-on side view, cab interior, drawing
+- RS-003-028 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-028 (pictures): Some of the listed pictures come from one Flickr account (train_photos); the Commons page credits that account as the photographer.
+- RS-003-029: RAIL prints 500 kN beside 106,500 lbf, but 106,500 lbf is 474 kN, so the lbf figure is used.
+- RS-003-029: Wikipedia contradicts itself on today's numbers: its fleet table adds up to 16 working engines and one preserved, against 7 and 3 in the data box. Check before using.
+- RS-003-029: The Accurascale article says building ended in 1991; RAIL and Wikipedia say 1993.
+- RS-003-029: searched, none found: cab interior, drawing
+- RS-003-029 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-029 (pictures): A 2013 view of 60100 at Toton was opened and left out: most of it is hidden behind a Class 66 and a silo.
+- RS-003-030: First arrival date differs: April 18, 1998 (RAIL) against June 1998 at Immingham (Wikipedia). Not used as a build date.
+- RS-003-030: Length: RAIL prints 21.35 m, Wikipedia 21.39 m; the labelled Wikipedia figure is used.
+- RS-003-030: The £375 million quote does not itself name the order; the page ties it to the EWS order for 250.
+- RS-003-030: The shared hourly web-fetch limit was reached before every planned page could be opened; unopened pages are listed as leads, not cited.
+- RS-003-030: Checker: the drivers' union view was removed because railmagazine.com blocked the browser and the quote could not be confirmed.
+- RS-003-030: searched, none found: cab interior, drawing
+- RS-003-030 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-030 (pictures): Only the first type (66001, 66005) is pictured. Later versions were not checked.
+- RS-003-030 (pictures): A 2001 picture of 66005 at Bescot by the same photographer as P01 was opened and not listed: it repeats the view and has a caption burned into the corner.
+- RS-003-031: Length left empty: RAIL prints "19.74x2.72m" without saying what each figure measures, and neither Wikipedia nor the maker sheet gave one.
+- RS-003-031: Fuel: maker says up to 5,600 l, Wikipedia 5,000 L; the maker figure is used.
+- RS-003-031: The operators quote also lists past users; the page text says TransPennine and ScotRail use has ended.
+- RS-003-031: The shared hourly web-fetch limit was reached before every planned page could be opened; unopened pages are listed as leads, not cited.
+- RS-003-031: searched, none found: square-on side view, square-on front view free to use, cab interior, drawing
+- RS-003-031 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-031 (pictures): P03 carries a CC BY 2.0 tag on Commons, but a watermark in the picture appears to claim copyright and forbid copying, so it is marked DO NOT USE. A second picture from the same Flickr account (68006, 2021) was left out for the same reason.
+- RS-003-032: Not the old electric Class 70 of the Southern Railway.
+- RS-003-032: Build dates differ: 2008-2017 (Wikipedia) and 2009-2014 (RAIL, whose stored page lists fewer engines).
+- RS-003-032: Pulling force differs: 544 kN (RAIL) and 534 kN (Wikipedia); both kept.
+- RS-003-032: 70012 was damaged and never entered the RAIL number list; Wikipedia says its frame was bent.
+- RS-003-032: The shared hourly web-fetch limit was reached before every planned page could be opened; unopened pages are listed as leads, not cited.
+- RS-003-032: searched, none found: Freightliner-colored engine (none came up in the one search), cab interior, drawing
+- RS-003-032 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-032 (pictures): Only one engine, 70805 of the Colas batch, is pictured. The earlier Freightliner engines may differ in detail and wore other colors.
+- RS-003-032 (pictures): The first category search returned nothing because the category name was wrong; a plain word search worked.
+- RS-003-033: Record speed: the museum pages give 148.5 mph (43302) and 148 mph (43002). The November 1, 1987 date comes from the 43302 museum page.
+- RS-003-033: Wikipedia's 143 mph record was by the 1973 prototype, not this class, so it is not in the row.
+- RS-003-033: Build year of 43002: the museum says 1976; class dates 1975-1982 are from Wikipedia.
+- RS-003-033: Preserved count is 18 in Wikipedia's table and 19 in its text.
+- RS-003-033: Wikipedia prints the length as 58.4 ft (decimal), so no ft-in conversion is given.
+- RS-003-033: Most were re-engined with MTU engines; the power given is the data box figure.
+- RS-003-033: searched, none found: square-on side view, square-on front view, cab interior, drawing
+- RS-003-033 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-033 (pictures): A 2024 museum picture tagged simply Public domain, copied from Flickr, was left out because the page data did not show the photographer had released it that way.
+- RS-003-033 (pictures): Lamp details changed between P04 and the later pictures, so model the lamps for one chosen year.
+- RS-003-034: Tagged unsuccessful because The Railway Magazine says "They were not a success and all were withdrawn and scrapped by August 1973."
+- RS-003-034: The same magazine says D5901 lasted in departmental use until broken up in 1977, so not all had gone by 1973.
+- RS-003-034: The Baby Deltic Project says that after rebuilding the engines had a reputation for good availability and reliability; that differs from the magazine view.
+- RS-003-034: searched, none found: square-on side view, square-on front view, cab interior, drawing
+- RS-003-034 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-034 (pictures): P04 is tagged only Attribution on Commons and was copied by an uploader from a closed photo-sharing site; nothing shows the photographer agreed, so it is marked DO NOT USE. A cab picture of the same engine from the same source was left out for that reason.
+- RS-003-034 (pictures): A toy model picture was found and ignored.
+- RS-003-035: The loan to British Railways began January 29, 1968, at Marylebone (Railway Magazine).
+- RS-003-035: Not tagged unsuccessful: no opened source says so in those terms (the magazine calls it "grossly overweight" and "overly sophisticated").
+- RS-003-035: Pulling force differs: 70,000 lb (Railway Magazine) against 100,000 lbf (Wikipedia); magazine figure used.
+- RS-003-035: Speed: Wikipedia gives a maximum of 110 mph; the magazine gives design 125 mph and 102 mph on test.
+- RS-003-035: Scrapping year: 1993 (Wikipedia, "believed") or 1993/94 (Railway Magazine).
+- RS-003-035: Checker: axle load after the 1969 truck change differs: 22.5 long tons (Wikipedia) against 20.8 tons (Railway Magazine: "to give an axle-loading of 20.8 tons").
+- RS-003-035: searched, none found: square-on side view, square-on front view, cab interior, drawing
+- RS-003-035 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-035 (pictures): P02 and P03 carry a CC BY 2.0 tag, but enlarging both shows a printing dot or line pattern, as if copied from a printed page, so nothing safely shows that the uploader held the rights. Both are marked DO NOT USE; ask the photographer before any use.
+- RS-003-035 (pictures): P01 was altered by a later Commons user to reduce a color cast and noise.
+- RS-003-035 (pictures): No picture of the engine in Soviet use was found.
+- RS-003-035 (pictures): Checker: The Commons dates of P02 (September 1971) and P03 (May 9, 1968) clash with the Railway Magazine article, so no year is given for them.
+- RS-003-036: Wikipedia's data box ends withdrawals in 1994, but its text and the NYMR page say 1993; 1993 is used.
+- RS-003-036: The llangollen-railway.co.uk/class-26 page returned no class information and is not cited.
+- RS-003-036: Dimensions come mainly from the Wikipedia data box because no maker drawing or diagram book was found as a readable page.
+- RS-003-036: searched, none found: square-on side view, cab interior, drawing
+- RS-003-036 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
+- RS-003-036 (pictures): Another 26040 picture with a brake van in front was opened and left out: the van hides one end.
