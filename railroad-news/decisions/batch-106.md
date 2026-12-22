@@ -23,3 +23,4 @@
 
 ## Source recheck, 2026-12-22
 5 of 7 records rechecked against reopened sources; details in batch-106-check.csv. Not rechecked: 106-006, 106-007.
+- Recheck 2026-12-22: the cited Wikipedia page for the records left over answered url_not_found (not a block); nothing removed.

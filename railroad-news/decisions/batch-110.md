@@ -8,3 +8,6 @@
 - Pictures: the 110-001 page has two images with no clear license; not confirmed, not listed. No picture search was done for any record.
 - Overlap risk: main plan batch 86 (Chile, Peru) could pick the same events.
 - Good unread leads: Tauzin paper on the Arequipa railway (halshs-02123749), archive.org "ferrocarrildelim00unse".
+
+## Source recheck, 2026-12-22
+5 of 5 records rechecked against reopened sources; details in batch-110-check.csv.

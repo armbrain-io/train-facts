@@ -1,0 +1,15 @@
+id,field,old value,new value,reason
+108-001,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): council session of 16 July 1878, Guzmán, next-day building match"
+108-002,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): 4 October 1878, Méndez, 1 to 1,000 map, later dropping of the limits match"
+108-003,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): refusal of 14 October 1878 and the Plateros rule of 11 October match"
+108-004,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): rails lifted after the 8 July amparo, 82,000 pesos match; the year 1879 is worked out from the article's order of events"
+108-005,reports.108-R001.print_date,,1879-08-01,date of La Libertad read on the page
+108-005,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): agreement of 29 July 1879, cars from 2 August, La Libertad of 1 August 1879 match"
+108-006,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): Vigil's withdrawal of 1 August 1879 match"
+108-007,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): 12 October 1879 and sole management match"
+108-008,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): 31 December 1880 decision, letter of 11 February 1880, Buenavista match"
+108-009,record,,checked,"journal article reopened (it quotes council records and papers, which were not opened): ruling of 19 April 1882 for the tramways company and the later purchase match"
+108-010,people_named,"Emigdio Corona (survivor); Tadeo Dávila (conductor of train No. 42, first to help); Andrés Zarza (municipal president)",Emigdio Corona (survivor),"two rereads of the page show no Tadeo Dávila, Andrés Zarza or train 42"
+108-010,summary,"A cheap extra train of ten cars, packed with pilgrims coming home from the Sacro Monte shrine at Amecameca, ran too fast down a grade and left the rails in a curved cutting. Survivor Emigdio Corona was chopped out unhurt from under a platform; the capital put on plays and circus shows to raise money for the injured.","A cheap extra train of ten cars, packed with pilgrims coming home from the Sacro Monte shrine at Amecameca, ran too fast and left the rails at a very sharp curve in a cutting between Tenango del Aire and Temamatla. Survivor Emigdio Corona said the crash was over in an instant and only cries were left; the capital put on plays and circus shows to raise money for the injured.",reworded to what the reopened page says about the survivor
+108-010,facts.place.exact_quote,,"entre Tenango del Aire y Temamatla,",quote for this field read on the reopened page
+108-010,record,,checked,"both pages reopened: 28 February (Wikipedia, citing El Noticioso) against 7 March 1895 (ministry page) still disagree; ten cars, speed, crowding, benefits match; no death toll on either page"

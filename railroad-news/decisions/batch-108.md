@@ -8,3 +8,7 @@
 - 108-008: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. 
 - 108-009: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. 
 - 108-010: Date conflict: Feb 28, 1895 (town history citing El Noticioso) against March 7, 1895 (transport ministry page). Feb 28 kept because it cites a daily paper. The page dates El Mundo May 10, 1895, which looks late and may be a slip for March 10; kept as printed there. Neither page gives a count of the dead, so killed is blank. newspaper text read as a transcription in the cited document, not on the scanned page.
+
+## Source recheck, 2026-12-22
+10 of 10 records rechecked against reopened sources; details in batch-108-check.csv.
+- Same event also in another batch (not merged): 108-010 and 70-026

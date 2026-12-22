@@ -9,3 +9,6 @@
 - Blocked: texashistory.unt.edu (validation page), loc.gov (bot check). Left alone.
 - Pictures: no search done.
 - Good unread leads: other Regeneracion issues at marxists.org (1910-1912), clear scans, open in the browser; El Clamor Publico at digitallibrary.usc.edu.
+
+## Source recheck, 2026-12-22
+3 of 3 records rechecked against reopened sources; details in batch-112-check.csv.

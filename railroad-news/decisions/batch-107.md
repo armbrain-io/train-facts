@@ -28,3 +28,6 @@
 - 107-028: Strike began at midnight July 18-19; July 19 used. The source says no paper appeared on July 22 yet cites La Correspondencia de Valencia of July 22; both kept as printed. newspaper text read as a transcription in the cited document, not on the scanned page.
 - 107-029: no report from the time found: "first passengers" is the modern author's judgment, drawn from the size of the train.
 - 107-030: Midnight between Aug 7 and 8: the Las Provincias almanac says Aug 7; Aug 8 used because service began as the clock struck twelve at the end of the 7th. Headline idea "finest in Spain" echoes Las Provincias ("la mejor de España"). newspaper text read as a transcription in the cited document, not on the scanned page.
+
+## Source recheck, 2026-12-22
+30 of 30 records rechecked against reopened sources; details in batch-107-check.csv.
