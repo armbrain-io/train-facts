@@ -13,9 +13,7 @@ record_ids,problem,detail,found_by
 01-006;02-003;02-004,company spelled differently,"Galveston, Houston and Henderson / Galveston, Houston & Henderson Railroad.",tagging pass
 01-005;02-001,company spelled differently,Texas and New Orleans / Texas & New Orleans Railroad.,tagging pass
 01-031;01-040;03-010,company name clash,Southern Pacific (Texas) of the 1850s and the Southern Pacific Railroad of 1881 share a name; tagged as two companies.,tagging pass
-03-014,contradiction,"Dated 1883-01-12, but what_came_out_later says one source gives 1883-02-05 as the opening date of the through line.",tagging pass
 10-005,contradiction,"First report: 6 dead, coal car as barrier. Next day's report: 9 dead, cannon on a pole car.",tagging pass
-10-015,contradiction,"Wheeling paper: about $4,000 left in an unopened safe. Richmond paper: about $100,000 in greenbacks taken.",tagging pass
 11-001,contradiction,"Newspaper: 35 dead, 40 to 50 wounded. Hospital agent: 30 dead, 32 wounded.",tagging pass
 14-006,company spelled differently,"Railroad field says Philadelphia, Wilmington and Baltimore Railroad; the archive's title says Philadelphia, Wilmington, and Delaware",tagging pass
 15-007,contradiction inside record,"Injured given as twenty-two, but the same source also speaks of ""two score""",tagging pass
@@ -98,8 +96,57 @@ record_ids,problem,detail,found_by
 86-010,uncertain date,The record says sources differ on the opening date; 1851-05-17 follows El Comercio,tagging pass
 95-001;95-002;95-003,spelling variant,Same place written Mönchenstein and Münchenstein; tagged as Mönchenstein,tagging pass
 97-001;97-002;97-003;98-001,company name variant,"Same railway written Mannheim-Heidelberg railway (Baden State Railway), Grossherzogliche Eisenbahn (Baden State Railway) and Baden's state railway; tagged as Baden State Railway",tagging pass
+03-008;04-022,name variant,"Governor Richard B. Hubbard (03-008) and former Governor Hubbard, surname only (04-022), look like the same person; tagged separately",tagging pass
+04-013;04-018;04-021,name variant,Fort Worth and Denver City Railway is also written Fort Worth & Denver Railway (04-021),tagging pass
+04-007;04-008;04-009;04-023;06-007;06-008;06-009;06-013;06-028,name variant,Texas and Pacific Railway / Texas & Pacific Railway,tagging pass
+04-010;06-010,name variant,Houston East and West Texas Railway / Houston East & West Texas Railway,tagging pass
+02-009;02-013;06-023;06-024,name variant,Texas & New Orleans Railroad / Texas and New Orleans Railroad,tagging pass
+06-006;06-030,name variant,Cotton Belt is written St. Louis Southwestern Railway of Texas (06-006) and St. Louis Southwestern Railway (06-030),tagging pass
+04-001;06-011,name variant,"Katy is written Missouri, Kansas and Texas Railway (04-001) and Missouri-Kansas-Texas Railroad Company of Texas (06-011)",tagging pass
+03-014,date conflict,Record gives 1883-01-12 but notes one source with 1883-02-05 as the opening date of the through line,tagging pass
+06-004,date conflict,Record gives 1936-10-01 but notes another source with September 11 as the first day,tagging pass
+06-026,date conflict,"Station in use November 1927 per a local writer, but the historical marker dates the depot to 1928",tagging pass
+11-003,name spelling,Engineer is Dougharty in the newspaper and William Dougherty in the later annual report; Downes is the same in both.,tagging pass
+10-015,name spelling,Printed as Major Gilmer; the record gives the usual form as Harry Gilmor.,tagging pass
+10-015,contradiction,"Wheeling paper says the safe with about $4,000 was never opened; Richmond paper claims about $100,000 in greenbacks was taken.",tagging pass
+11-018;11-019,overlapping event,Both cover the night of 1861-11-08; the saved Strawberry Plains bridge in 11-018 is the full story of 11-019. The single injured guard may be counted twice.,tagging pass
+11-022,contradiction,Headline counts two dead; the text names the engineer and one or two firemen.,tagging pass
+16-003,contradiction,Murphy's time is given as 65 seconds in one paper and 67 4-5 seconds in another.,tagging pass
+16-004,contradiction,Killed is 6 in the local paper; a later list says five circus workers.,tagging pass
+16-005,contradiction,First account says 38 dead and about 40 hurt; a later list gives 23 dead and more than 100 hurt.,tagging pass
+27-010;27-011,possible same company,Cascades portage tramway and Bradford portage tramway are both on the Washington side of the Cascades; the records do not say whether they are one line.,tagging pass
+27-011;27-012,name spelling,Oregon Portage company in 27-011 and Oregon Portage Railroad in 27-012 appear to be the same company.,tagging pass
+27-011,contradiction,"The line shut on 1861-05-17 when traffic moved across the river, but the same source also says an undated 1861 flood wiped it out.",tagging pass
+27-034,contradiction,"Second source dates the Camp 9 explosion 18 April 1866, which is the day the newspaper dispatch was printed; exact day unsettled",tagging pass
+27-040,contradiction,"Strike start is given as 25 June 1867, but one source says 24 June",tagging pass
+27-027,contradiction,"Accounts differ on the first through train: 11 cars, or three locomotives and twelve first-class cars",tagging pass
+27-052,contradiction,Accounts conflict on whether anyone was killed in the Bear River City riot,tagging pass
+32-010,unlikely figure,Viaduct height given as nearly 300 feet; the record itself says to check it before use,tagging pass
+32-016,contradiction,The Spectator puts the main clash in the week of 13 November 1844; a modern page dates the large fight to 28 November,tagging pass
+32-019,contradiction,Report speaks of at least fourteen lives lost and also of fifteen bodies; killed field says 15,tagging pass
+27-033;27-040;27-055;27-057,name spelling,"James Harvey Strobridge in people_named, James Strobridge in some summaries; tagged as James Harvey Strobridge",tagging pass
+27-036;27-041;27-042;27-043,name spelling,"Tunnel 6, summit tunnel and Summit Tunnel appear to be the same tunnel at Donner Pass; tagged as Summit Tunnel",tagging pass
+33-001;33-020,contradiction,33-001 (Britannia Bridge) has a what_came_out_later about signalman Killick and a tunnel; it seems to belong to 33-020 (Clayton Tunnel).,tagging pass
+32-030;32-036,spelling,Edward Tootall (32-030) and Mr. Toothill (32-036) may be the same person spelled two ways; records do not confirm it.,tagging pass
+32-030;32-036;32-038;32-040;32-041,spelling,"Probably one company written three ways: London and North-western Railway, London and North Western Railway, and North-western Railway (as printed).",tagging pass
+50-013,contradiction,"Inside the record: a picture caption gives 5 March 1842 for the first train to Gloggnitz, an article says May 1842.",tagging pass
+50-027,contradiction,"Inside the record: railway history gives 1 May 1872 for the Bernhardsthal stop, parish records say 15 May.",tagging pass
+37-039,contradiction,"Inside the record: one source says 23 hurt, another 25; the injured field uses 23.",tagging pass
+50-007,contradiction,Inside the record: sources disagree on whether the derailed engine was Moravia or Ajax.,tagging pass
+50-003; 50-010; 50-025,place spelling or fact to check,"50-003 says the Nordbahn privilege was for Vienna to 'Salzberg'. Other records spell the city Salzburg and have the Nordbahn building north towards Moravia, so the end point needs checking.",tagging pass
+37-018; 37-021,person spelling,"John MacNeill and John Benjamin MacNeill, probably one person; tagged as John MacNeill.",tagging pass
+37-030; 37-039,company names,"Dublin and Wicklow Railway and Dublin, Wicklow and Wexford Railway may be one company under two names; the records do not say. Tagged separately.",tagging pass
+50-003; 50-031; 50-039; 50-040; 50-044,company spelling,"Kaiser Ferdinands-Nordbahn, Nordbahn and Kaiser Ferdinands-Nordbahn (state-run) are one railway; tagged as Kaiser Ferdinands-Nordbahn.",tagging pass
+50-026; 50-038,company spelling,Südbahngesellschaft and k.k. priv. Südbahngesellschaft are one company; tagged as Südbahngesellschaft (Southern Railway Company).,tagging pass
+50-012; 50-031; 50-033; 50-039,company names,"Austrian state railways, State Railways and k.k. Staatsbahnen (Imperial-Royal State Railways) overlap. Tagged as Austrian state railways where the record uses the plain name, else Imperial-Royal State Railways.",tagging pass
+56-020; 56-028; 56-041,contradiction,"The Usui Pass line is given as Government railway in 56-020 and 56-041 but as Nippon Railway / Shin'etsu line in 56-028; Mori was Nippon Railway vice-president, which may not mean it owned the line.",tagging pass
+56-029; 56-039,company name,"Tokyo streetcar company is Tokyo Electric Railway in 56-029 and Tokyo Railway Company in 56-039; 56-032 says three companies merged in 1906, so these may be different firms.",tagging pass
+62-010,contradiction,Record itself says sources disagree whether four or five locomotives were landed.,tagging pass
+62-012,contradiction,Record itself gives both 18 and 19 October 1869 for the Great Zig Zag opening and first official train.,tagging pass
 101-001;101-002,possible duplicate,same day (1906-01-01) and same railroad; confirm these are different events,cross-batch check
 111-001;87-005,possible duplicate,same day (1926-03-14) and same railroad; confirm these are different events,cross-batch check
+128-017;87-001,possible duplicate,same day (1845-11-21) and same railroad; confirm these are different events,cross-batch check
+128-019;87-006,possible duplicate,same day (1957-09-01) and same railroad; confirm these are different events,cross-batch check
 151-021;151-022,possible duplicate,same day (1888-02-28) and same railroad; confirm these are different events,cross-batch check
 177-002;53-004,possible duplicate,same day (2020-11-02) and same railroad; confirm these are different events,cross-batch check
 56-001;56-003,possible duplicate,same day (1872-10-14) and same railroad; confirm these are different events,cross-batch check
@@ -107,6 +154,7 @@ record_ids,problem,detail,found_by
 01-025,date order,first_reported 1856-01-12 is before event_date 1856-01-30,cross-batch check
 01-033,date order,first_reported 1859-10-14 is before event_date 1859-10-20,cross-batch check
 102-013,date order,first_reported 1897-08-06 is before event_date 1897-08-08,cross-batch check
+116-007,empty field,place,cross-batch check
 14-006,empty field,place,cross-batch check
 14-010,empty field,place,cross-batch check
 144-001,empty field,country,cross-batch check
@@ -126,6 +174,10 @@ record_ids,problem,detail,found_by
 153-012,empty field,place,cross-batch check
 153-016,empty field,place,cross-batch check
 153-019,empty field,place,cross-batch check
+153-020,empty field,place,cross-batch check
+153-022,empty field,place,cross-batch check
+153-026,empty field,place,cross-batch check
+153-027,empty field,place,cross-batch check
 155-003,empty field,place,cross-batch check
 171-002,empty field,"place, country",cross-batch check
 171-003,empty field,"place, country",cross-batch check
