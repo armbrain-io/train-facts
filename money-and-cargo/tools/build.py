@@ -38,10 +38,16 @@ def converted(kind, r):
     """Metric versions, only where the source unit is unambiguous."""
     out = []
     if r.get("distance"):
-        out.append(("distance_converted", f"{float(r['distance'])*1.609344:.1f}", "kilometers"))
+        try:
+            out.append(("distance_converted", f"{float(r['distance'])*1.609344:.1f}", "kilometers"))
+        except ValueError:
+            pass
     a, cur, per = r.get("amount"), r.get("currency"), r.get("per_unit")
     if a:
-        usd = float(a)/100 if cur == "US cents" else float(a)
+        try:
+            usd = float(a.replace(",", ""))/100 if cur == "US cents" else float(a.replace(",", ""))
+        except ValueError:
+            return out
         if per == "other: 100 pounds":
             out.append(("amount_converted", f"{usd*1000/45.359237:.2f}", "US dollars per tonne"))
         elif per == "other: long ton (2,240 pounds)":
