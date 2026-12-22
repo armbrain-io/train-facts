@@ -55,8 +55,6 @@ record_ids,problem,detail,found_by
 107-009;107-010,person spelling,"Possible same person: José R. Ballesteros (engineer, March 1878) and Mr. Ballester (head of the railway company, August 1878). Not certain; kept separate.",tagging pass
 112-001;112-002,company spelling,El Paso y Northwestern and El Paso & Northwestern (both 'as printed'); tidied to El Paso & Northwestern.,tagging pass
 120-005;120-006;120-008,company spelling,"Mukden-Peking Railway, Peking-Mukden (Beining) Railway and Mukden-Shanhaiguan (Fengshan) line appear to be the same railway or parts of it; first two are the same name reversed. Kept as in each record.",tagging pass
-125-005;125-007;125-008;125-009;125-010,company spelling,"Ferrocarril Central (125-005), Central Uruguay Railway and Uruguay Central (125-009) may be one company; Ferrocarril Central kept separate.",tagging pass
-125-005,contradiction,Start of railway building in Uruguay is given as 1867-04-25 by one account and 1868 by a 1936 magazine.,tagging pass
 126-001,contradiction,"Telegram congratulating on the finished railway is dated 25 June 1908, but a later history dates the Chimbacalle station opening to 25 July 1908; one month may be wrong.",tagging pass
 111-001,contradiction,"Death counts differ within the record: 298 (killed field, rescuers), more than 300 (papers), 385 (modern recount).",tagging pass
 12-002,date unclear,"Source gives both August 7 and August 8, 1863 for the explosion.",tagging pass
@@ -76,7 +74,6 @@ record_ids,problem,detail,found_by
 15-010,contradiction,One account lists eleven dead and seventeen wounded; a later list gives thirteen dead and fifty hurt,tagging pass
 150-001,contradiction,Official count is 21 dead but another 43 missing were presumed dead,tagging pass
 151-003,contradiction,First counts of the dead run from four to seven; the killed field says 5,tagging pass
-153-017,contradiction inside record,War Secretary said five were shot dead over the rail strike; the War Office count in November was two in Wales plus two at Liverpool in a separate dispute. Killed field uses 5.,tagging pass
 165-009,person spelled differently,"Roderick Maclean, printed McLean; tagged as Roderick Maclean.",tagging pass
 167-002,contradiction inside record,"Killed field is blank, but the summary says the bomb killed a general and that Chang Tso-lin is believed to have died that day.",tagging pass
 151-020;151-021;151-022,company spelled differently,"Chicago, Burlington and Quincy also given as Burlington and as the ""Q""; tagged as Chicago, Burlington and Quincy.",tagging pass
@@ -163,6 +160,14 @@ record_ids,problem,detail,found_by
 97-006,spelling,Same city written Nürnberg and Nuremberg,tagging pass
 72-002;72-007,spelling,Likely the same person written Count de Witte and M. de Witte,tagging pass
 98-002,spelling,Same place written Czernowitz and Chernivtsi,tagging pass
+05-009,unclear person name,J. P. Craiger (surname as printed) and John Craiger are both listed; may be one person or a misprint,tagging pass
+05-008,conflicting date,"Event date is July 1, 1908 but the record says the same source page also gives June 28, 1908 for the first trip",tagging pass
+125-005,conflicting date,1867 by one account; the record says a 1936 magazine dates the start of building to 1868,tagging pass
+73-012,uncertain date,Dated January 1918 but the record says it may have been December 1917,tagging pass
+153-017,conflicting death count,"Five shot dead in the first count; four in the November War Office count, only two of them over the rail strike",tagging pass
+53-007;53-005;53-006;53-008;53-010,company name varies,"Railroad is NS in 53-007 and Nederlandse Spoorwegen in the others; no record here spells out NS, so left as written",tagging pass
+73-007;73-008;73-009;73-010;73-011;73-016,company name varies,"Trans-Siberian Railway, railway, Express, train and line all used; tagged as Trans-Siberian Railway",tagging pass
+86-005;86-014,overlapping event,"Both cover the June 1908 completion at Chimbacalle and mention the first official train of 25 June; 86-005 is the spike, 86-014 the arrival",tagging pass
 04-012;06-018;03-012;102-003,naming clash,"'Santa Fe' alone may be the Atchison, Topeka and Santa Fe or a Texas company of the same system; the records do not say.",tagging pass
 102-006;175-003;151-020;151-021;151-022;169-006;175-001,naming clash,"'Burlington' alone, both in Nebraska, is probably the Chicago, Burlington and Quincy, which 151-020 also calls Burlington; the records do not say.",tagging pass
 157-004;159-003;16-017;16-002;16-006,naming clash,"16-002 calls the New York Central & Hudson River simply New York Central; 'New York Central' in the 1888, 1895 and 1910 records is probably the same company.",tagging pass
@@ -170,7 +175,6 @@ record_ids,problem,detail,found_by
 151-003;16-018,naming clash,"'Reading Railroad' (1877) and Philadelphia & Reading, called 'the Reading' in 16-018, are probably one company.",tagging pass
 15-007;15-008;14-001;151-004;151-009;16-014,naming clash,New York and Erie (1840s) and Erie Railroad or Railway (1864 on) look like earlier and later names; kept separate as possible predecessor and successor.,tagging pass
 50-033;50-035;50-037;50-043;50-045;50-046;50-012;50-031;50-039,naming clash,k.k. Staatsbahnen (Imperial-Royal State Railways) and 'State Railways' in 1906-1909 are probably the same; 50-012 is only the 1841 plan for state lines.,tagging pass
-125-007;125-008;125-009;125-010;125-005,naming clash,Ferrocarril Central (1867) may be the Central Uruguay Railway in Spanish; the record does not say.,tagging pass
 139-001;139-002;139-003;139-005,naming clash,Ceylon Railway (1860s) and Ceylon Government Railway (1936) may be one railway.,tagging pass
 32-036;32-038;153-013;158-001;158-002;32-030;32-040;32-041;33-017;33-038,naming clash,"'North-western Railway (as printed)', 1846, is probably the London and North Western, which 32-030 describes as about to be formed.",tagging pass
 03-001;04-001;04-003;05-002;06-003;06-011,naming clash,Both are called Katy; the 1944 company has a different legal name and may be a successor or Texas unit.,tagging pass
@@ -210,7 +214,6 @@ record_ids,problem,detail,found_by
 165-003;88-005,"similar name, different people likely","Earl Grey (1849, Howick) and Lord Grey (1905, Victoria Falls) are 56 years apart; kept separate. First names are not given.",tagging pass
 50-039;50-034;50-042;50-044;50-046,"similar name, kept separate","Adolf Müller at a 1909 Vienna railway staff meeting and Rudolf Müller, the deputy. Different first names as printed; check for a slip.",tagging pass
 33-007;33-010;151-006,"same surname, different people","Burgess of the 1855 English gold robbery and Burgess in the 1877 Zanesville strike record; kept separate, but the names look identical in the index.",tagging pass
-153-017;168-001,"same surname, no link shown","Viscount Haldane, War Secretary in 1911, and Captain Haldane on the 1899 armoured train; kept separate, but the names look identical in the index.",tagging pass
 33-002;165-004,Newcastle station named two ways,"Both records have Queen Victoria opening a Newcastle station on 1850-08-29: one says Central Station, the other High Level station. Probably one event and one station.",tagging pass
 50-003;50-024;50-025;102-024,Salzberg or Salzburg,50-003 says the 1836 privilege was for a line from Vienna to Salzberg. May be a misspelling of Salzburg or a different place; not proven by the record.,tagging pass
 27-010;27-011;27-012;27-013,The Cascades split between Washington and Oregon,"Portage railways on the two banks of the Columbia River. Same stretch of river, but separate lines on separate banks, so left apart.",tagging pass
@@ -226,7 +229,6 @@ record_ids,problem,detail,found_by
 102-025;151-022,"Kansas City, state not given",102-025 says only Kansas City; 151-022 says Missouri. Probably the same.,tagging pass
 102-024;160-001,"Odessa, country not given",102-024 names a Mrs F. of Odessa without saying which Odessa; 160-001 is in the Russian Empire.,tagging pass
 62-016;62-039,"Hawkesbury River, two spots",Merged as one river. 62-016 is the bridge at Brooklyn; 62-039 is the runaway near Peat's Ferry.,tagging pass
-62-003;62-015,"Randwick, workshops and racecourse",Merged as one Sydney suburb. 62-003 is the workshops; 62-015 only mentions the Randwick races.,tagging pass
 58-001;58-003;58-005;58-006,Tannah and Thana,Merged as two spellings of the town reached from Bombay in April 1853. One spelling should be used in the records.,tagging pass
 58-002;58-014;58-026,Bhore Ghaut and Bhore Ghat,Merged as two spellings of the incline at Khandala. One spelling should be used in the records.,tagging pass
 60-001;58-015;58-030,Kolkata and Calcutta,Merged as the modern and older spelling of one city. The 2008 record rightly uses Kolkata.,tagging pass
@@ -239,8 +241,9 @@ record_ids,problem,detail,found_by
 33-015;33-018;33-023;165-010,"Victoria, London",Merged as Victoria station: every record concerns the station or the company formed to build it.,tagging pass
 101-001;101-002,possible duplicate,same day (1906-01-01) and same railroad; confirm these are different events,cross-batch check
 111-001;87-005,possible duplicate,same day (1926-03-14) and same railroad; confirm these are different events,cross-batch check
-128-017;87-001,possible duplicate,same day (1845-11-21) and same railroad; confirm these are different events,cross-batch check
-128-019;87-006,possible duplicate,same day (1957-09-01) and same railroad; confirm these are different events,cross-batch check
+126-001;86-014,possible duplicate,same day (1908-06-25) and same railroad; confirm these are different events,cross-batch check
+128-031;87-001,possible duplicate,same day (1845-11-21) and same railroad; confirm these are different events,cross-batch check
+128-033;87-006,possible duplicate,same day (1957-09-01) and same railroad; confirm these are different events,cross-batch check
 151-021;151-022,possible duplicate,same day (1888-02-28) and same railroad; confirm these are different events,cross-batch check
 177-002;53-004,possible duplicate,same day (2020-11-02) and same railroad; confirm these are different events,cross-batch check
 56-001;56-003,possible duplicate,same day (1872-10-14) and same railroad; confirm these are different events,cross-batch check
@@ -273,6 +276,7 @@ record_ids,problem,detail,found_by
 153-026,empty field,place,cross-batch check
 153-027,empty field,place,cross-batch check
 155-003,empty field,place,cross-batch check
+158-017,empty field,place,cross-batch check
 171-002,empty field,"place, country",cross-batch check
 171-003,empty field,"place, country",cross-batch check
 171-006,empty field,"place, country",cross-batch check
@@ -292,5 +296,5 @@ record_ids,problem,detail,found_by
 89-007,empty field,place,cross-batch check
 97-003,date order,first_reported 1843-04-08 is before event_date 1843-04-10,cross-batch check
 98-001,date order,first_reported 1880-12-31 is before event_date 1881-01-01,cross-batch check
-01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (54); Republic of Texas (4); United States (75); Texas (3) (ids are one example of each),cross-batch check
+01-001;01-019;02-001;05-001,naming clash,Texas records use several country values: United States (Texas) (60); Republic of Texas (4); United States (75); Texas (3) (ids are one example of each),cross-batch check
 ,naming clash,Houston Tap Railroad and Houston Tap and Brazoria Railroad are listed separately in companies.csv; checker to decide whether to merge,cross-batch check

@@ -1,6 +1,6 @@
 name,other_spellings,records,record_ids,why_notable,status
 Central Pacific Railroad,Central Pacific,26,157-005 163-004 27-001 27-008 27-022 27-029 27-030 27-031 27-032 27-033 27-034 27-035 27-036 27-037 27-040 27-041 27-042 27-043 27-044 27-045 27-053 27-055 27-056 27-057 27-058 27-059,Built east from Sacramento over the Sierra to Promontory; its Chinese workers appear in many records,unchecked
-New South Wales Government Railways,,26,62-003 62-004 62-005 62-006 62-007 62-008 62-012 62-013 62-014 62-015 62-016 62-017 62-018 62-020 62-021 62-022 62-023 62-024 62-025 62-026 62-027 62-028 62-029 62-030 62-039 62-040,"State railway behind Sydney's stations and bridges, several wrecks, a strike and engine 3801's runs",unchecked
+New South Wales Government Railways,,23,62-005 62-007 62-008 62-012 62-013 62-014 62-015 62-016 62-017 62-018 62-020 62-021 62-022 62-023 62-024 62-025 62-026 62-027 62-028 62-029 62-030 62-039 62-040,"State railway behind Sydney's stations and bridges, several wrecks, a strike and engine 3801's runs",unchecked
 Japanese Government Railway,Government railway; Government railway (Shimbashi-Yokohama line); Government railway (Shinagawa-Yokohama); government railway,21,56-001 56-002 56-003 56-004 56-005 56-007 56-008 56-009 56-010 56-015 56-017 56-018 56-019 56-020 56-025 56-036 56-037 56-038 56-040 56-041 56-042,"Japan's state line: the 1872 opening between Tokyo and Yokohama, later extensions, wrecks and imperial trains",unchecked
 Kaiser Ferdinands-Nordbahn,Nordbahn,19,50-003 50-004 50-005 50-006 50-007 50-008 50-009 50-010 50-011 50-015 50-016 50-020 50-027 50-028 50-029 50-031 50-039 50-040 50-044,"Northern railway from Vienna, built from 1837; openings, flood damage and its 1906 state takeover",unchecked
 Southern Pacific Railroad,Southern Pacific,18,03-010 03-011 03-012 03-013 03-014 03-016 03-018 04-004 04-005 04-011 04-017 04-020 05-001 05-003 06-023 06-024 06-025 06-026,"Reached El Paso in 1881; Texas links, train robberies, a 1912 boiler explosion and the Sunbeam train",unchecked
@@ -25,11 +25,12 @@ East Indian Railway,East Indian,9,58-007 58-008 58-015 58-016 58-022 58-023 58-0
 Great Southern and Western Railway,Great Southern and Western,9,153-010 153-016 37-001 37-021 37-025 37-027 37-032 37-034 37-036,Built from Dublin to Cork; wrecks near Straffan and Mallow and strikes in 1911 and 1920,unchecked
 North Eastern Railway,North Eastern,9,153-002 153-006 153-009 158-002 158-010 158-011 158-012 33-016 33-021,"Strikes in 1867, 1911 and 1912, and a part in the east coast route to Scotland",unchecked
 Phu-Lang-Thuong to Lang-Son railway,,9,96-011 96-012 96-013 96-014 96-015 96-016 96-017 96-018 96-019,"Railway works in Tonkin in the 1890s, marked by kidnappings and armed attacks",unchecked
+South Manchuria Railway,,9,120-001 120-005 120-006 120-011 120-014 120-016 167-002 167-005 55-001,"Japanese-run line in Manchuria; a 1920 works strike, Korean railways, and noted passengers",unchecked
 Victorian Railways,,9,61-009 61-010 61-011 61-018 61-019 61-021 61-023 61-029 62-014,"Took over Melbourne's early lines in 1878; mostly wrecks, including Sunshine in 1908",unchecked
 Woosung railway,Woosung Railway,9,54-002 54-003 54-004 54-005 54-006 54-007 54-008 54-009 54-010,"Shanghai to Woosung line opened in 1876, bought by the Chinese authorities within months",unchecked
 Ferrocarril de Santiago a Valparaiso,Valparaiso and Santiago Railway,8,110-001 110-002 110-003 110-004 110-005 110-006 86-002 86-004,"Joined Chile's capital and main port in 1863; its building, loan and an 1875 bridge collapse",unchecked
 Great Northern Railway,Great Northern,8,158-002 158-010 158-011 158-012 165-005 33-003 33-016 33-021,"British east coast company: King's Cross in 1852, a royal journey and the 1895 race to Aberdeen",unchecked
-South Manchuria Railway,,8,120-001 120-005 120-006 120-011 120-014 120-016 167-002 167-005,"Japanese-run line in Manchuria; a 1920 works strike, Korean railways, and noted passengers",unchecked
+South African Railways,,8,136-004 136-012 88-006 88-008 88-009 88-010 88-011 88-012,railway of the George to Knysna line; railway of the new bridge,unchecked
 Tsarskoye Selo Railway,,8,145-001 145-002 145-003 145-004 145-005 145-006 145-007 145-008,"Line from St Petersburg opened in 1837; early steam, timetables and Strauss concerts at Pavlovsk",unchecked
 Western Pacific Railroad,Western Pacific,8,27-002 27-023 27-024 27-025 27-026 27-027 27-028 27-029,"Linked Sacramento and San Francisco Bay by 1869; a contractor lawsuit, a strike and a fog collision",unchecked
 Federated Malay States Railways,,7,74-009 74-010 74-011 74-012 74-013 74-014 74-015,Took over the Singapore line in 1918; Johor causeway trains and Tanjong Pagar station,unchecked
@@ -39,12 +40,14 @@ Richmond & Danville Railroad,,7,10-001 10-005 10-007 10-008 10-009 10-010 10-011
 South Eastern Railway,South Eastern,7,32-015 32-035 33-007 33-010 33-028 33-033 33-035,"The 1855 gold train theft, the 1865 Staplehurst wreck and new London stations",unchecked
 Tasmanian Government Railways,,7,61-014 61-017 61-024 61-025 61-026 61-027 61-030,"Bought the Main Line company in 1890; new lines, first diesels and a 1916 express wreck",unchecked
 Texas and New Orleans Railroad,Texas & New Orleans Railroad; Texas and New Orleans,7,01-005 02-001 02-009 02-013 06-002 06-023 06-024,"Groundbreaking at Houston in 1857, wartime wrecks and the 1930s Sunbeam train",unchecked
+Trans-Siberian Railway,Trans-Siberian; Trans-Siberian railway,7,144-004 73-007 73-008 73-009 73-010 73-011 73-016,construction opened at Vladivostok; route of the international train,unchecked
 Baden State Railway,Baden State Railways; Baden's state railway,6,102-007 102-035 97-001 97-002 97-003 98-001,"Early line at Mannheim, Heidelberg and Karlsruhe in the 1840s; old engines still working in 1900",unchecked
 Caledonian Railway,Caledonian,6,153-004 153-005 158-001 158-002 158-010 158-011,turned strikers out of company houses; its men were still on strike,unchecked
 Dakar-Saint-Louis Railway,,6,133-001 133-002 133-003 133-004 133-005 133-007,its bill passed the Chamber 325 to 96; opened its whole line on 6 July 1885,unchecked
 "Galveston, Harrisburg and San Antonio Railway","Galveston, Harrisburg & San Antonio; Galveston, Harrisburg & San Antonio Railway",6,03-008 03-009 03-013 03-014 03-018 05-001,Brought the first railroad to San Antonio in 1877 and finished the line to El Paso in 1883,unchecked
 Imperial-Royal State Railways,k.k. Staatsbahnen,6,50-033 50-035 50-037 50-043 50-045 50-046,"Austria's state lines, 1908 to 1914: staff hours, timetables, running side and a crowded station",unchecked
 Midland Railway,Midland,6,153-002 153-006 153-012 165-006 32-016 33-039,"Strikes in 1887 and 1911, the 1868 opening of St Pancras and a fight with Lord Harborough's men",unchecked
+Nederlandse Spoorwegen,,6,53-002 53-003 53-005 53-006 53-008 53-010,made to bring in a new safety system; railroad of the hijacked train,unchecked
 Semmering Railway,,6,50-017 50-018 50-019 50-021 50-022 50-023,"Mountain line in Austria: a rockfall that killed 14, engine trials and its 1854 opening",unchecked
 Singapore-Kranji Railway,,6,74-003 74-004 74-005 74-006 74-008 74-009,"Singapore's first railway, begun in 1900, opened in 1903 and sold in 1918",unchecked
 Boston and Lowell Railroad,Boston and Lowell,5,15-003 15-004 15-005 15-006 163-003,"First trips in 1835, engine speed contests in 1850 and Charles Dickens's 1842 ride",unchecked
@@ -54,6 +57,7 @@ Chinese Eastern Railway,,5,120-007 120-009 120-010 120-013 120-015,Its western l
 Dalkey Atmospheric Railway,,5,37-011 37-012 37-013 37-014 37-015,Irish hill line worked by air pressure from 1843 to 1854,unchecked
 Eastern Counties Railway,Eastern Counties,5,153-020 32-007 32-023 32-029 32-033,refused drivers' demand and hired new men; its route to Stratford was shared,unchecked
 Grahamstown and Port Alfred Railway Company Ltd,,5,136-006 136-007 136-008 136-009 136-010,"Cape line opened in 1884, bankrupt by 1887 and reopened by ten residents in 1888",unchecked
+Guayaquil and Quito Railway,,5,126-001 126-002 86-005 86-014 86-016,Finished its railway to Quito; Line destroyed by rain; government began taking it over,unchecked
 Launceston and Western Railway,,5,61-002 61-003 61-004 61-005 61-007,Tasmanian private line opened in 1871 already in debt; townspeople protested the tax for it,unchecked
 Liverpool and Manchester Railway,,5,31-001 31-002 31-003 31-005 31-011,Opened in 1830 with the Duke of Wellington present; Fanny Kemble's ride and early accidents,unchecked
 Madras Railway,Madras Railway Company,5,58-009 58-019 58-020 58-024 58-030,First passenger service in south India in 1856 and a coast-to-coast mail train by 1862,unchecked
@@ -63,25 +67,23 @@ Sacramento Valley Railroad,,5,27-003 27-004 27-005 27-006 27-007,"Judah's 1855 h
 San Antonio and Aransas Pass Railway,,5,04-014 04-015 04-016 04-017 06-025,Home-grown Texas road of 1886 that reached Kerrville and went into receivership in 1890,unchecked
 San Francisco and San Jose Railroad,,5,27-009 27-017 27-018 27-019 27-020,"Failed first company, the Bernal Cut and the 1864 opening to San Jose",unchecked
 Trans-Caspian railway,,5,144-001 144-002 144-003 144-005 144-006,"Built from 1879, reaching Samarkand in 1888 and later Tashkent, with an Oxus bridge in 1901",unchecked
-Barbados Railway,,4,128-011 128-012 128-013 128-014,"first sod turned; building delayed until 1879; opened, then stopped trains to level the track",unchecked
 Burma-Siam Railway,,4,75-001 75-002 75-003 75-004,built with forced labour of prisoners; tracks from Burma and Thailand met,unchecked
 Cape Government Railways,,4,136-003 136-005 88-002 88-003,railway of the new Karoo branch; railway of the Alicedale to Grahamstown branch,unchecked
 Central Uruguay Railway,,4,125-007 125-008 125-009 125-010,Opened 39 miles from Durazno to the Rio Negro; Finished its Yi River railway bridge,unchecked
 Erie Railroad,Erie; Erie Railway,4,14-001 151-004 151-009 16-014,railroad of the wrecked prisoner train; line named in the strike,unchecked
 Ffestiniog Railway,,4,33-009 33-027 33-032 33-040,published a timetable; ran its first official steam-hauled train,unchecked
 Fort Worth and Denver City Railway,Fort Worth & Denver Railway; Fort Worth and Denver Railway,4,04-006 04-013 04-018 04-021,"Through service to Denver in 1888, an 1886 Burrow gang holdup and its 1899 sale",unchecked
+Hollandsche IJzeren Spoorweg-Maatschappij,,4,52-002 52-003 52-009 53-001,railway on whose line the trains collided; gave two health officers free travel for life,unchecked
 House of Commons,Commons,4,137-012 137-013 140-008 153-021,heard the question about railway damage; heard the exchange on train safety,unchecked
-House of Lords,the Lords,4,153-017 153-023 153-027 153-028,heard the War Secretary's report; debated the incident on 6 March 1891,unchecked
+House of Lords,the Lords,4,153-017 153-023 153-027 153-028,chamber that heard the statement; debated the incident on 6 March 1891,unchecked
 Houston Tap Railroad,Houston Tap,4,01-007 01-008 01-012 01-035,short road the editor rode to its junction; planters backed its extension to the Brazos,unchecked
 "London, Brighton and South Coast Railway",Brighton,4,153-007 171-004 33-018 33-023,its engine drivers struck over pay; line the dog Jack rode,unchecked
 Louisville and Nashville Railroad,Louisville & Nashville Railroad,4,11-009 11-014 11-015 11-016,had a train halted and two locomotives held; carried ordinary goods south without permits,unchecked
 Metropolitan Railway,,4,33-019 33-022 33-025 33-026,railway named with the engine; ran the guest trip under London,unchecked
 Mississippi and Tennessee Railroad,Mississippi & Tennessee Railroad,4,11-003 11-004 11-012 11-023,owned the locomotive that exploded; published the notice restricting Black travelers,unchecked
 Nippon Railway,,4,56-006 56-014 56-026 56-028,its drivers and firemen stopped the trains; railway serving Utsunomiya Station,unchecked
-Prussian State Railways,,4,101-006 101-007 101-009 101-013,Looked for ways to cut running costs; Sued over vending machines and lost,unchecked
 San Francisco and Alameda Railroad,,4,27-002 27-021 27-022 27-027,its train was in the collision; tried out its new ferryboat Alameda,unchecked
 Seoul-Chemulpo Railroad,Seoul-Chemulpo line,4,150-006 150-007 150-008 150-009,its labourers struck for higher pay; line under construction where the complaint arose,unchecked
-South African Railways,,4,136-004 136-012 88-006 88-008,railway of the George to Knysna line; railway of the new bridge,unchecked
 Tasmanian Main Line Railway,,4,61-008 61-012 61-013 61-014,opened its Hobart to Evandale railway; ran the train that derailed,unchecked
 The Spectator,,4,165-009 31-008 32-016 32-017,reported on the attack on 4 March 1882; said the wind had carried the carriages,unchecked
 Virginia Central Railroad,,4,09-002 09-007 10-003 10-006,its locomotive Monroe blew up; railroad of the repaired engine,unchecked
@@ -99,9 +101,7 @@ Detroit and Milwaukee,,3,169-017 169-018 169-019,railroad named in the record,un
 Dublin and Drogheda Railway,Dublin and Drogheda company,3,37-017 37-018 37-020,Did not follow the wide gauge; Opened with only one track ready,unchecked
 East Tennessee and Virginia Railroad,East Tennessee & Virginia; East Tennessee & Virginia Railroad,3,11-018 11-019 11-025,one of the lines listed in the attacks; its bridge was attacked and saved,unchecked
 Gotthardbahn,,3,99-007 99-008 99-009,railway of the Gotthard tunnel; opened the tunnel to the public,unchecked
-Guayaquil and Quito Railway,,3,126-001 126-002 86-005,Finished its railway to Quito; Line destroyed by rain; government began taking it over,unchecked
-Hollandsche IJzeren Spoorweg-Maatschappij,,3,52-002 52-003 53-001,railway on whose line the trains collided; gave two health officers free travel for life,unchecked
-Jamaica Government Railway,,3,128-018 128-019 87-006,railway of the wrecked train; railway of the wrecked excursion train,unchecked
+Japanese National Railways,,3,57-001 57-002 57-003,ran the train that burned; railway of the crash; later ran tests,unchecked
 Kowie Railway Company Ltd,Kowie Railway,3,136-010 136-011 88-007,Took over the Port Alfred line in 1895; the 1911 Blaauwkrantz bridge wreck,unchecked
 Le Temps,,3,133-001 96-012 96-014,"newspaper that reported the vote; newspaper that gave the ransom as 25,000 francs",unchecked
 Le Train Bleu,Blue Train,3,158-006 158-007 158-008,express train beaten by the car; express whose many stops kept its average low,unchecked
@@ -110,14 +110,17 @@ London and Birmingham Railway,London and Birmingham,3,31-007 31-009 32-030,its d
 Manassas Gap Railroad,,3,09-006 09-011 09-012,railroad named with the bribery claim; proposed branch from Gainesville,unchecked
 "Memphis, Clarksville and Louisville Railroad","Memphis, Clarksville & Louisville Railroad",3,11-007 11-008 11-017,ran the excursion to the river; finished laying its track,unchecked
 Mexican Central Railway,,3,03-017 71-001 71-013,finished its main line; ran first through cars; its line carried the troop train,unchecked
+National Railways of Mexico,Mexican National Railways,3,71-005 71-015 71-018,taken over by presidential decree; railroad named for the collision,unchecked
 New York Central,New York Central Railroad,3,157-004 159-003 16-017,claimed the world record for the Buffalo run; its tracks lay by the worst flooding,unchecked
 Nigerian Railway,,3,132-003 132-004 132-005,ran only a skeleton service during the strike; 12 of its men died at work,unchecked
 Ohio and Mississippi Railway,,3,23-006 23-007 23-009,its train was robbed leaving Seymour; line where the shipment was robbed,unchecked
 Pennsylvania Railroad,,3,151-002 16-013 16-019,ordered longer double-header trains with fewer crews; backed the Mercer and Somerset,unchecked
+Prussian State Railways,,3,101-006 101-007 101-009,Looked for ways to cut running costs; Sued over vending machines and lost,unchecked
 Public Transport Commission of New South Wales,Public Transport Commission,3,62-030 62-031 62-032,named with the state railways in the record; ran the railway where the train derailed,unchecked
 Redondela-Pontevedra line,,3,107-001 107-002 107-003,Ran the trial train into Pontevedra; Line opened after several postponements,unchecked
 Richmond & Petersburg Railroad,Richmond and Petersburg Railroad,3,10-004 10-012 10-013,line where the boiler blew up; Its Swift Creek bridge gave way,unchecked
 Royal Saxon State Railways,,3,101-001 101-002 101-003,state railway at Dresden; state railway serving Dresden,unchecked
+Santa Fe,,3,04-012 05-007 06-018,Its passenger train was held up; parent of the line reaching Lubbock,unchecked
 Sanyo Railway,,3,56-021 56-023 56-025,"reached Hiroshima, then moved troops and supplies; its night train fell into the Inland Sea",unchecked
 Schweizerische Centralbahn,,3,95-004 99-003 99-010,shareholders voted to sell the line to the state; railway of the Hauenstein tunnel,unchecked
 Southern Pacific Railroad (Texas company of the 1850s),Southern Pacific (Texas),3,01-031 01-033 01-040,"Early Texas company: auction, rival claims and settlement",unchecked
@@ -131,9 +134,8 @@ Al-Ahram,,2,89-001 89-004,its local correspondent reported the complaint; its co
 "Atchison, Topeka and Santa Fe Railway","Atchison, Topeka and Santa Fe",2,03-012 102-003,ran its first work train into El Paso; Its switch engine ran into a stock train,unchecked
 Bavarian State Railways,,2,102-018 97-007,Railroad at Hof whose workers founded a cooperative; railway named for the beer trains,unchecked
 Boston and Providence Railroad,Boston & Providence Railroad; Boston and Providence,2,15-006 16-005,its machine won the speed honors; line where the bridge gave way,unchecked
-Bridgetown and St. Andrews Railway,,2,128-015 128-016,"complained that many trains lost money; taken over by the government for £20,000",unchecked
 Burlington,,2,102-006 175-003,Getting its own well at the depot; railroad named for the rescue,unchecked
-Canada Atlantic Railway,,2,68-001 68-002,began running all regular trains through to the Chaudiere; suspended trains at Richmond Road station,unchecked
+Canada Atlantic Railway,,2,68-001 68-002,extended all regular trains to the Chaudiere; suspended trains at Richmond Road station,unchecked
 Chester and Holyhead Railway,,2,32-039 33-001,railway named with the broken bridge; gained its missing link through the bridge,unchecked
 "Chicago, Rock Island and Pacific Railroad","Chicago, Rock Island and Pacific",2,102-025 151-023,Advertised tourist cars to German-speaking travelers; its train carrying soldiers was stoned,unchecked
 Colonial Office,,2,132-004 139-005,wrote to the Governor about unpaid cases; announced the commission,unchecked
@@ -152,9 +154,9 @@ Horonai Railway,,2,56-011 56-012,started regular trains between Temiya and Sappo
 Houston East and West Texas Railway,Houston East & West Texas Railway,2,04-010 06-010,its trains collided and an engine was stolen; its passenger train sideswiped a standing engine,unchecked
 Hudson River Railroad,,2,16-001 16-015,line where the collision happened; line where the wreck happened,unchecked
 International bridge over the Miño,,2,107-014 107-015,Bridge loaded and tested by engineers; Bridge joining the Galician and Portuguese railways,unchecked
+International-Great Northern Railway,International & Great Northern,2,05-004 06-001,railroad where the two trains collided; Its train No. 2 derailed on a curve,unchecked
 Interstate Commerce Commission,,2,06-001 06-020,Blamed curve surface and too little banking; dismissed the complaint in October 1942,unchecked
 Israel Railways,,2,77-004 77-005,railroad of the centenary special; opened the fast airport line,unchecked
-Jamaica Railway,,2,128-017 87-001,opened with a ten-carriage train from Kingston; ran its first train from Kingston to Spanish Town,unchecked
 Jeffersonville Railroad,Jeffersonville line; Jeffersonville railroad,2,23-008 23-012,its train was robbed at a water stop; its New Albany station was used by the mob,unchecked
 Jura-Simplon,,2,95-001 95-002,railway criticised over clearing the bridge wreck; railway whose bridge had fallen,unchecked
 Keretapi Tanah Melayu,,2,74-017 74-018,railroad named in the station hotel record; railroad of the last train,unchecked
@@ -168,8 +170,6 @@ Mississippi Central Railroad,Mississippi Central,2,11-001 11-012,two of its pass
 Mobile and Ohio Railroad,Mobile & Ohio Railroad,2,11-006 11-029,agreed to carry the stranded mail; railroad listed for the collision,unchecked
 Mohawk and Hudson Railroad,,2,15-001 15-002,line the De Witt Clinton ran on; ran the ten-car excursion for dignitaries,unchecked
 Montreux-Oberland bernois,Montreux-Oberland bernois (MOB),2,95-005 95-006,opened its electric line to Les Avants; granted a concession for an electric metre-gauge line,unchecked
-National Railways of Mexico,Mexican National Railways,2,71-005 71-015,taken over by presidential decree; railroad named for the collision,unchecked
-Nederlandse Spoorwegen,,2,53-002 53-003,made to bring in a new safety system; railroad of the hijacked train,unchecked
 New York Central and Hudson River Railroad,New York Central & Hudson River Railroad,2,16-002 16-006,its money car was robbed; line of the Engine 999 speed run,unchecked
 New York and Erie Railroad,,2,15-007 15-008,its mixed milk and passenger train was wrecked; opened its finished line to Lake Erie,unchecked
 Newcastle and Carlisle Railway,,2,31-006 33-002,its train left the rails at Wetheral; railway named with the new station,unchecked
@@ -184,11 +184,11 @@ Panama Railroad,,2,87-002 87-007,its overloaded passenger train left the rails; 
 Paris-Lyon-Méditerranée,Paris-Lyon-Méditerranée (P.-L.-M.),2,131-013 93-002,Algerian network opened Oran to Relizane section; railway whose train left the rails,unchecked
 Peking-Mukden Railway,Mukden-Peking Railway; Peking-Mukden (Beining) Railway,2,120-005 120-006,Railway of the Dahushan-Tongliao line; Line run by South Manchuria Railway crews,unchecked
 "Philadelphia, Wilmington and Baltimore Railroad",,2,14-002 14-006,listed railroad of the burned bridges; taken over by the United States government,unchecked
+ProRail,,2,53-007 53-011,named with the new line; track manager that moved the badgers,unchecked
 Punjab Railway,,2,58-011 58-017,opened its Amritsar to Lahore section; opened throughout for public traffic,unchecked
 RET,,2,177-002 53-004,metro operator; operator of the metro train,unchecked
 "Richmond, Fredericksburg and Potomac Railroad","Richmond, Fredericksburg & Potomac Railroad",2,09-003 09-010,its shops built the small carriage; named in three indictments over small notes,unchecked
 SNCF,,2,177-001 177-004,French railway named in the wide trains report; fined by a Paris court for negligence,unchecked
-Santa Fe,,2,04-012 06-018,Its passenger train was held up; built a separate waiting room for Black passengers,unchecked
 Scinde Railway,,2,58-010 58-021,opened between Karachi and Kotri; began building the Karachi to Kotri line,unchecked
 Siberian Railway,,2,72-007 72-008,line declared finished except around Lake Baikal; moved engines and wagons over the frozen lake,unchecked
 Swedish State Railways,,2,146-002 146-004,was to pay the Sami owners; ended German army mail carriages' right to cross Sweden,unchecked
@@ -196,6 +196,7 @@ Südbahngesellschaft (Southern Railway Company),,2,50-026 50-038,Opened its line
 Taiwan Railways Administration,,2,150-001 150-002,"posted notices, checked luggage, trained staff on fire; banned the hats from its trains",unchecked
 TasRail,,2,61-033 61-034,state-owned company that began running the trains; railroad when freight handling moved to Brighton,unchecked
 Texas State Library,,2,02-017 03-004,source of the modern summary; says who almost certainly did the robbery,unchecked
+Texas Traction Company,,2,05-008 05-009,ran the new interurban line; bought the line in 1911,unchecked
 Tokyo Horse Tramway,,2,56-013 56-029,ran horse trams on rails through central Tokyo; former name of the company,unchecked
 Tokyo street railways,,2,56-031 56-032,eleven electric cars were burned; three companies merged and raised the fare,unchecked
 Transandine Railway,,2,86-006 86-007,its tunnel crews met under the Andes; ran a first train through its summit tunnel,unchecked
@@ -223,9 +224,11 @@ Arequipa railway,,1,86-003,reported to be moving fast,unchecked
 Arlbergbahn,,1,98-004,railway due to open in autumn 1884,unchecked
 Army railway battalion,army railway battalion,1,123-002,ran and maintained the line,unchecked
 Aussig-Teplitzer Eisenbahn,k.k. priv. Aussig-Teplitzer Eisenbahn,1,98-001,announced lower freight rates from some collieries,unchecked
+Azoff Railway,,1,72-014,line where the Czar's train was wrecked,unchecked
 Baden Second Chamber,,1,97-001,its commission reported on the railway's costs,unchecked
 Baden post directorate,,1,97-002,published the passenger rules,unchecked
 Badische Landeszeitung,,1,97-005,printed a letter reporting a deadly passenger wreck,unchecked
+Baikal-Amur railway,,1,73-014,second long line being built,unchecked
 Baltimore and Potomac Railroad,,1,116-002,its Washington station was the scene,unchecked
 Baltimore and Washington Railroad,,1,14-007,railroad where Union troops took the Relay House,unchecked
 Barcelona-Mataró railway,,1,48-001,ran its inaugural train,unchecked
@@ -293,6 +296,7 @@ Damascus-Haifa line,,1,137-001,its train was attacked and passengers robbed,unch
 Daniel & Cie,,1,96-013,contractors whose employee was seized,unchecked
 Danzig railway directorate,,1,101-008,Had already begun the first work,unchecked
 Delaware and Bound Brook Railroad,,1,16-013,wanted to lay its line across,unchecked
+Denison and Sherman Railway,,1,05-009,opened the electric interurban,unchecked
 Denver and Rio Grande,,1,176-003,railroad at Salida,unchecked
 "Detroit, Toledo and Ironton",,1,170-006,railroad at the crossing,unchecked
 District council around Koblenz,district council around Koblenz,1,100-010,agreed to pay the grant the state demanded,unchecked
@@ -315,7 +319,7 @@ Emu Bay Railway,,1,61-016,"opened its last section, joining Burnie and Zeehan",u
 Erie and Kalamazoo Railroad,,1,23-001,made its first run with horse-drawn cars,unchecked
 Fairfax & Roberts,,1,62-021,firm that supplied the clock,unchecked
 Federated Malay States government,,1,74-009,bought the Singapore railway,unchecked
-Ferrocarril Central,,1,125-005,Railroad named for the horse-drawn branch,unchecked
+Ferrocarril Central,,1,125-005,railway named with the first Uruguayan branch,unchecked
 Ferrocarril de Amagá,,1,124-001,pushed its line toward the Cauca river,unchecked
 Ferrocarril de Antioquia,,1,124-001,named with the Amagá railway,unchecked
 Ferrocarril de Antofagasta,,1,123-005,its engine drivers and firemen struck,unchecked
@@ -337,7 +341,6 @@ Galena and Chicago Union Railroad,,1,23-002,ran the engine Pioneer out of Chicag
 Galveston City Council,Galveston's city council,1,01-006,passed the bridge ordinance and sought bids,unchecked
 German Club,,1,62-019,burned by a mob that night,unchecked
 Gold Coast Government Railway,,1,132-001,its first train was due into Kumasi,unchecked
-Government of Barbados,government of Barbados,1,128-016,took over the island railway,unchecked
 Gravesend and Rochester Railway,,1,32-022,had not agreed a land price with Formby,unchecked
 Great Central,,1,153-002,line named in the walkout,unchecked
 Great Northern (Ireland),,1,153-016,parts of the line were shut,unchecked
@@ -362,12 +365,14 @@ Illustrated London News,,1,58-002,printed an engraving and account of the wreck,
 Imperial Hotel,,1,61-018,stands behind the train in the photograph,unchecked
 Imperial Household,,1,56-017,Hida was a high official there,unchecked
 India-Burma railway link,,1,140-011,proposed line; two surveyed routes were dropped as unprofitable,unchecked
-International-Great Northern Railway,,1,06-001,Its train No. 2 derailed on a curve,unchecked
 Irish Railway Commission,,1,37-016,named with the report attacked in the letter,unchecked
 Iyo Railway,,1,56-016,opened the first railway on Shikoku,unchecked
 JTA,,1,137-014,its headline spoke of 26 Britons killed,unchecked
 Jackson County Vigilance Committee,,1,23-010,blamed by the Indiana history bureau's account,unchecked
 Jaffa-Jerusalem railway,,1,77-007,formally opened to Jerusalem,unchecked
+Jamaica Government Railway,,1,87-006,its overcrowded church excursion train left the rails,unchecked
+Jamaica Railway,,1,87-001,ran its first train from Kingston to Spanish Town,unchecked
+Japan Railways,,1,57-004,railway of the closed station,unchecked
 Japanese army,,1,75-001,set prisoners to build the bridge,unchecked
 Jiyutei Hotel,,1,56-025,later took over the dining car catering,unchecked
 Johor Railway,,1,74-007,opened the Segamat to Johor Bahru section,unchecked
@@ -443,11 +448,14 @@ Mondariz-Vigo electric tramway,,1,107-018,Tramway inaugurated after official tes
 Montgomery and West Point Railroad,Montgomery & West Point Railroad,1,11-026,had its track torn up by raiders,unchecked
 Morning Post,,1,32-017,newspaper that printed Wordsworth's letter,unchecked
 Morris and Essex Railroad,Morris & Essex Railroad,1,16-014,other side of the crossing fight,unchecked
+Moscow underground,,1,73-001,city underground railway that opened,unchecked
 Mount Lyell Company,Mount Lyell Railway,1,61-015,"line with a rack section, open until 1963; opened a railway for its copper mines",unchecked
 Mount Lyell Mining and Railway Company,,1,61-028,closed its railway after more than sixty years,unchecked
 Mukden-Shanhaiguan line,Mukden-Shanhaiguan (Fengshan) line,1,120-008,Line nine men were reportedly about to wreck,unchecked
 Mödling-Hinterbrühl local railway,,1,50-030,Electric line that began opening in stages,unchecked
 NOS,,1,177-002,ran a later headline on the inquiry,unchecked
+NS,,1,53-007,named with the new line,unchecked
+NSW Railways,,1,62-006,ran the South-West Mail,unchecked
 Naples-Portici railway,,1,46-002,opened its first 7.25 kilometres,unchecked
 Nashville and Chattanooga Railroad,Nashville & Chattanooga Railroad,1,11-021,"lost bridges, locomotives and cars",unchecked
 Natal Government Railways,,1,88-004,railway of the ambushed armoured train,unchecked
@@ -486,8 +494,11 @@ Oregon Central Railroad,,1,27-016,grading its line with Chinese workers,unchecke
 Pacific Railways,,1,71-008,state-owned railway named for the derailment,unchecked
 Pan-American railway,,1,116-007,proposed line joining North and South America,unchecked
 Paraguay state railway,Paraguay state railway (later Ferrocarril Carlos Antonio Lopez),1,86-012,opened passenger service from Asuncion to Trinidad,unchecked
+Pecos and Northern Texas,,1,05-007,Santa Fe subsidiary named for the new line,unchecked
 Perak railway,,1,74-001,opened the Taiping-Port Weld line,unchecked
 Perry Bros.,,1,173-011,named as buyers of the elephant,unchecked
+Peruvian Central Railway,,1,86-015,mountain railway from Callao,unchecked
+Peruvian Corporation,,1,86-015,named with the Peruvian Central Railway,unchecked
 Petersburg & Weldon Railroad,,1,10-002,Its freight train struck a stopped mail train,unchecked
 Philadelphia and Reading Railroad,Philadelphia & Reading Railroad,1,16-018,joined forces with the Lehigh Valley,unchecked
 Phoenix Bridge Company,,1,04-020,built the bridge,unchecked
@@ -501,6 +512,7 @@ Prince of Wales Hotel,,1,61-002,new name of Wright's house,unchecked
 Providence and Worcester Railroad,,1,15-010,criticized for hiring an inexperienced man,unchecked
 Pullman Company,,1,06-019,went to court and had enforcement stopped,unchecked
 Qing government,,1,54-008,"agreed to buy the line for 285,000 taels",unchecked
+Qinghai-Tibet railway,,1,55-003,line opened from Golmud to Lhasa,unchecked
 Queretaro-Guadalajara railway,,1,71-012,its guarded train was robbed,unchecked
 Rabbinical office,,1,137-002,asked that Jewish workers have Saturday off,unchecked
 Railroad Commission of Texas,,1,06-019,ordered conductors onto all Pullman cars,unchecked
@@ -531,6 +543,7 @@ See Yup Company,See Yup,1,27-055,Chinese company whose workers fought a rival's,
 Sekondi-Kumasi Railway,,1,132-007,its line was being straightened,unchecked
 Selangor railway,,1,74-002,opened the Kuala Lumpur-Klang line,unchecked
 Senegal railways,,1,96-023,granted 8.5 million francs for a first section,unchecked
+Shanghai maglev line,,1,55-002,magnetic train to the airport,unchecked
 Sharp Brothers,Sharp Brothers of Manchester,1,102-007,Built the six locomotives in 1846,unchecked
 Sheffield and Rotherham Railroad,,1,31-010,its line was obstructed with planks and logs,unchecked
 Shirokiya inn,,1,56-014,sold rice balls to travellers at the station,unchecked
@@ -548,6 +561,7 @@ South-Western Railway,,1,32-009,two of its trains collided at Nine Elms,unchecke
 Southern Railroad of Mississippi,Southern Railroad (of Mississippi),1,11-002,Its freight train carried soldiers into the river,unchecked
 Southern Railway,Southern Railway (state),1,86-011,state railway that crossed the new bridge,unchecked
 Southern Railway (Südbahn),Südbahn (Southern Railway),1,102-032,sued by a passenger shut out of his train,unchecked
+Southern Traction Company,,1,05-008,merged with Texas Traction in 1917,unchecked
 St John Ambulance,,1,173-014,one of its men helped the mother,unchecked
 St. Goarshausen-Nastätten light railway,,1,100-013,opened to general traffic,unchecked
 St. Joseph and Grand Island Railway,St. Joseph and Grand Island,1,102-013,Offered a two-dollar round trip,unchecked
@@ -566,6 +580,7 @@ Succursale dei Giovi,,1,103-006,Second line over the Giovi pass,unchecked
 Swiss Confederation,,1,95-004,agreed buyer in the shareholders' vote,unchecked
 Swiss federal chambers,,1,95-006,granted the railway's concession,unchecked
 Sydney Metro,,1,62-038,opened new platforms at Central station,unchecked
+Sydney Morning Herald,,1,73-008,newspaper of the reporter,unchecked
 Sydney Railway Company,,1,62-009,began the Sydney to Parramatta railway,unchecked
 Taff Vale Railway,,1,153-008,went to court to stop union picketing,unchecked
 Taiwan railway,,1,120-003,Line patched up by engineers after the takeover,unchecked
@@ -577,10 +592,10 @@ Tel Aviv light rail,,1,77-006,"opening its first line, the Red Line",unchecked
 Tel Aviv-Jerusalem line,,1,137-015,ran first train since independence,unchecked
 Texas Centennial Exposition,,1,06-028,rented out Hall of Transportation space,unchecked
 Texas Rangers,,1,03-005,Hunted the gang until Bass was shot,unchecked
-The Citizen,Citizen,1,68-003,reported the invention,unchecked
+The Citizen,Citizen,1,68-003,newspaper that expected a test,unchecked
 The Dalles and Celilo Railroad,,1,27-013,portage line that went into service that day,unchecked
 The Elevator,,1,27-058,newspaper that pointed out Chinese workers were missing,unchecked
-The Journal,Journal,1,68-001,reported the station plans,unchecked
+The Journal,Journal,1,68-001,newspaper that reported the station plan,unchecked
 The Lancet,the Lancet,1,31-009,said Halford never left his seat,unchecked
 Tianjin-Pukou railway,,1,54-012,railroad of the hold-up,unchecked
 Tokyo Electric Railway,,1,56-029,ran the capital's first electric streetcars,unchecked
@@ -590,7 +605,7 @@ Toledo railroad,,1,169-004,"line named in the report, as printed",unchecked
 "Toledo, Saginaw and Mackinaw",,1,169-024,railroad at Saginaw,unchecked
 Town council of Soest,town council of Soest,1,100-009,voted unanimously against taking shares,unchecked
 Tralee and Dingle,,1,153-016,line named in the record,unchecked
-Trans-Siberian Railway,,1,144-004,construction opened at Vladivostok,unchecked
+Trans-Caucasus Railway,,1,73-004,line of the derailment,unchecked
 Transbaikal line,,1,120-015,Soviet line on the other side of the border,unchecked
 Transport Heritage NSW,,1,62-037,listed as the railroad for 3801's return,unchecked
 Tunisian railways,,1,96-006,took part in the Tunis to Algiers trial,unchecked

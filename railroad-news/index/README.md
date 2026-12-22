@@ -1,6 +1,6 @@
 # Index of the railroad news records
 
-Built Dec 22, 2026 12:22 AM CST from 1361 of 1361 records in batch-NN.csv. Made only from those records; no new web reading.
+Built Dec 22, 2026 12:28 AM CST from 1412 of 1540 records in batch-NN.csv. Made only from those records; no new web reading.
 
 - people.csv, companies.csv, places.csv: each name with other spellings, record count, record ids, why notable, checked status
 - classification.csv: per record themes, tone, era, region, game link, game idea, storyline
