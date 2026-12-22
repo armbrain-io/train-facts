@@ -1,0 +1,6 @@
+# Batch 09 decisions (US West and Pacific Coast, 1860-1915)
+
+Claimed early so other batches do not duplicate: Theodore Judah, Collis P. Huntington, Leland Stanford, Charles Crocker, Mark Hopkins, David D. Colton, Ellen Colton, James H. Strobridge, Alfred A. Cohen, Ben Holladay, Henry Villard, Peter Donahue, Andrew Hallidie, Claus Spreckels, John D. Spreckels, Henry E. Huntington, Francis M. "Borax" Smith, William A. Clark, Patrick Calhoun, William F. Herrin, Otto Mears, David H. Moffat, Michael J. Heney; companies Central Pacific, Southern Pacific, Oregon & California, Pacific Electric, Key System, Western Pacific, Virginia & Truckee. (A claim is not a promise that a record will be kept.)
+
+- 05:0x UTC: direct downloads (curl) are refused by this machine's network settings for every site tried (pbs.org, gutenberg.org, wikipedia.org, history.com, oregonencyclopedia.org, cdnc.ucr.edu, justia.com, amerisurv.com). Pages were read with WebFetch only, which passes the page through a small model; quotes come from its word-for-word extracts and a checker should reconfirm them.
+- WebFetch then hit its hourly limit (shared with other batches) after 8 pages; no fetches possible until 06:00 UTC.

@@ -1,0 +1,7 @@
+id,wanted_most,feared_most,how_they_bargained,how_they_treated_workers,how_they_treated_rivals,way_of_speaking,weakness_a_rival_could_use,what_in_a_game_this_could_become,confidence
+PER-046-001,,,,,Went into a rage over losing the Falls bridge [fact: PER-046-001 biggest_loss],,Heavy drinking and a quick fist [fact: PER-046-001 habits_and_manner],A rival builder who finishes fast but may fall out with officials,medium
+PER-046-005,,,,,,,Did so much himself that the work leaned on him [fact: PER-046-005 methods],A careful engineer who is slow to delegate but rescues a failed contract,medium
+PER-046-006,,,,Ran troop trains against strikers [fact: PER-046-006 methods],,,Would bend rules for important guests [fact: PER-046-006 habits_and_manner],A state railway chief who can lay desert track fast and break strikes,medium
+PER-046-003,,,,,,,Favors to an associate could be exposed [fact: PER-046-003 methods],A minister who can hand out or lose monopolies,low
+PER-046-010,,,Through her government rather than alone [fact: PER-046-010 methods],,,,,An investor who brings in a foreign power when a line is seized,medium
+PER-046-011,,,Stopped work when his contract was in danger [fact: PER-046-011 biggest_loss],,,,Inexperience [fact: PER-046-011 rivals],A cheap contractor who may walk off the job,low
