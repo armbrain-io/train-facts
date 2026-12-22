@@ -17,6 +17,8 @@
 - 131-015: Month taken from the print date (28 December 1911). The item is about the P.-L.-M. network in Algeria, the subject of the source file.
 - 131-016: Printed 34 days after the event, so just outside the 30-day window.
 - 131-017: Day of the resignation not captured; month of printing used.
+- 131-018: The two papers give different counts (100 and 100; "latest estimate" 120 and 150). The later estimate is used; neither is a final count. Day of the crash not stated in either; the first cable is of 14 September 1932.
+- 131-019: The place name is as printed in a cable and may be misspelled; it was not matched to a map.
 
 ## Sites
 - paperspast.natlib.govt.nz: the fetch tool was turned away by the site's bot protection; the shared browser opened the same pages normally with no check shown, and only the browser was used after that.

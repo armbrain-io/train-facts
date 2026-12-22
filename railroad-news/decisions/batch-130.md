@@ -8,6 +8,14 @@
 - 130-006: Only the date of the report is known; month precision. The article names the Cleveland Bridge and Engineering Company of Darlington.
 - 130-007: "Inst." in a paper of 8 January 1906, so 8 to 10 January; dated to the first night. The transcription garbles the opening words ("Them will he"), left out of the quote.
 - 130-008: Day of travel not captured from the transcription; month precision. The prince's name was read in the article body (Prince Charles William of Sweden); the fact quote is the headline.
+- 130-015: No report from the time found: 130-015. The original Al-Ahram page was not seen; the wording is the English of a history article by Yunan Labib Rizq (Al-Ahram Weekly, 1994), so nothing is listed in reports. The same article says building work began in November 1889 and lasted a year, which clashes with its opening date of 1 November 1889; the opening date is kept because it is stated outright and fits the 3 December 1889 complaints.
+- 130-016: No report from the time found: 130-016. The original Al-Ahram page was not seen; the wording is the English of a history article by Yunan Labib Rizq (Al-Ahram Weekly, 1994), so nothing is listed in reports. Year worked out: the notice of 3 January 1889 speaks of "16 December", so 1888.
+- 130-017: No report from the time found: 130-017. The original Al-Ahram page was not seen; the wording is the English of a history article by Yunan Labib Rizq (Al-Ahram Weekly, 1994), so nothing is listed in reports.
+- 130-018: No report from the time found: 130-018. The original Al-Ahram page was not seen; the wording is the English of a history article by Yunan Labib Rizq (Al-Ahram Weekly, 1994), so nothing is listed in reports. Announced in advance by Al-Ahram.
+- 130-019: The cable is dated Cairo, July 9; the day of the derailment is not stated. The Sirdar is not named, so no name is given.
+- 130-020: Cables dated 29 and 30 April 1931; the day of the fire is not stated. The first cable says 41 killed, the second 40; 41 is used and both are in facts. A heading in the scan ("46 KILLED") looks like a scanning error. The paper's web address changed from the HC to the LDC code when opened.
+- 130-021: Cable dated Cairo, 18 October 1936; the day itself is not stated.
+- 130-009 to 130-014 withdrawn: the same six Al-Ahram stories of 1881, 1886 and 1896 were found already recorded as 89-001 to 89-006. The numbers are left unused.
 
 ## Sites
 - paperspast.natlib.govt.nz: the fetch tool was turned away by the site's bot protection; the shared browser opened the same pages normally with no check shown, and only the browser was used after that.

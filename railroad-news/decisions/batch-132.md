@@ -7,6 +7,14 @@
 - 132-005: no report from the time found.
 - 132-006: no report from the time found. Statement date used as the event date; place is the junction where the extension would start.
 - 132-007: no report from the time found.
+- 132-008: no report from the time found. All accident details rest on Wikipedia, which cites a 1957 Railway Gazette report. In 1957 the railway was run by the Nigerian Railway Corporation; the plain name is used.
+- 132-009: no report from the time found. The pegs story has no date of its own; it is placed at the start of construction.
+- 132-010: no report from the time found. No event type fits a war stoppage; "strike" is used because work stopped when the labourers left. The magazine tells it from the British side.
+- 132-011: no report from the time found. Year taken from the article's dating of the rising. The article does not say what became of the assistant.
+- 132-012: no report from the time found. The ten chief engineers and the labour figures cover the building of the whole line, not only this section.
+- 132-013: no report from the time found. The source calls Thomas a former Secretary of State for the Colonies.
+- 132-014: no report from the time found; Wikipedia only.
+- 132-015: no report from the time found; Wikipedia only. The source does not say whether the Queen rode in the coach, so the summary does not either.
 
 Working notes: Hansard is a parliamentary record, so it is used in facts and not listed as a newspaper report. The records dated to a Commons sitting give the day of the statement.
 

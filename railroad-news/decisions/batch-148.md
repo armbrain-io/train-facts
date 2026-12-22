@@ -11,3 +11,4 @@
 
 ## Record by record
 - 148-001: Event date is given in the report. Scanned text spells the station Waitara, Waitati and Waitaki; Waitati is the one that fits "near Blueskin". Report is 17 days after the event, taken from New Zealand papers brought by steamer. The injured are not counted, only "two at all seriously", so the field is blank.
+- 148-002: No report from the time found. The pushing story is about the earlier Makarewa line, not opening day at Bluff, and NZHistory does not date it. The country quote comes from the NZHistory railways index page (nzhistory.govt.nz/keyword/railways), which was also opened.

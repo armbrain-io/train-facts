@@ -11,3 +11,6 @@
 
 ## Record by record
 - 149-001: Event date worked out: "this morning" in a cable dated January 22, printed January 23. A stray mark in the scan before "white people" may hide a number, so no number of white passengers is given. "Maoris" is the wording of the time.
+- 149-002: No report from the time found. "14 years" is counted from the 1937 closing. NZHistory gives the builder, dates and TNT weight.
+- 149-003: Date worked out: cable dated Sunday (March 27) says "yesterday", so Saturday March 26, 1938; printed Monday March 28. The foul play talk is a suspicion in the first report, not a finding; the inquiry result was not looked up. The dead are the count at that date.
+- 149-004: Date worked out: "yesterday afternoon" in a cable dated September 23, 1925. The hill name is garbled in the scan ("Toin Hill"), so it is left out. What set the carriages alight is not stated; the player link is only an idea.

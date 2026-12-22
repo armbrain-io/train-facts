@@ -12,3 +12,9 @@ All quotes are Papers Past machine-read text, copied with its reading errors lef
 - "The Danish State Railways" (Te Puke Times, 12 Aug 1932) opened and dropped: a description, no event.
 - Finnish Senate item (Gisborne Times, 26 Feb 1909) opened and dropped: not railway news.
 - Coordinates left blank: no map page was opened.
+- 147-004: item says "recently"; year taken from the print date, 26 Dec 1878, so the near miss was most likely that autumn. No report within 30 days confirmed.
+- 147-005: statement dated Rugby, March 5; it covers attacks over an unstated time, so month only.
+- 147-006: "has just been opened", printed 27 Aug 1935; exact day not given, so year only.
+- 147-007: printed 7 Sept 1960 and says "last week", which could be late August or early September, so year only.
+- searched, none found: Iceland. One Papers Past search (iceland railway reykjavik) gave no railway event.
+- "News from Oversea" (Southland Times, 15 Jan 1907) and "Items" (Oamaru Mail, 22 Jan 1886) opened and dropped: no Danish railway news.

@@ -86,3 +86,17 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 131-017,country,Algeria,,1879,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_Ouest-Algerien.pdf,newspaper transcription (collection of period press items),la Compagnie des Chemins de fer de l'Ouest algérien,the Western Algeria Railway Company
 131-017,first_reported,1879-07-09,,1879,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_Ouest-Algerien.pdf,newspaper transcription (collection of period press items),a motivé la démission collective du conseil d'administration,led to the collective resignation of the board of directors
 131-017,railroad,Compagnie de l'Ouest-Algérien,,1879,https://www.entreprises-coloniales.fr/afrique-du-nord/Chemins_fer_Ouest-Algerien.pdf,newspaper transcription (collection of period press items),la Compagnie des Chemins de fer de l'Ouest algérien,the Western Algeria Railway Company
+131-018,event_date,1932-09,,1932,https://paperspast.natlib.govt.nz/newspapers/MEX19320916.2.41.1,newspaper,"ORAN, Sept. 14. In the railway disaster 100 legionnaires were killed and 100 were injured.",
+131-018,place,"near Turenne, Tlemcen district",,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,"Only slightly hurt, he ran to Turenne",
+131-018,country,Algeria,,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,"According to a message from Oran, Algeria",
+131-018,killed,120,,1932,https://paperspast.natlib.govt.nz/newspapers/MEX19320916.2.41.1,newspaper,In the railway disaster 100 legionnaires were killed and 100 were injured.,
+131-018,killed,120,,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,is 120 dead and 150 injured,
+131-018,injured,150,,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,is 120 dead and 150 injured,
+131-018,first_reported,1932-09-14,,1932,https://paperspast.natlib.govt.nz/newspapers/MEX19320916.2.41.1,newspaper,"ORAN, Sept. 14.",
+131-018,how_it_ended,The injured were brought back to Tlemcen by special train.,,1932,https://paperspast.natlib.govt.nz/newspapers/DOM19320917.2.58,newspaper,A special train took back to Tlemcen the first batch of injured.,
+131-019,event_date,1910-07,,1910,https://paperspast.natlib.govt.nz/newspapers/TC19100727.2.47,newspaper,"Algiers, July 25. A train at Groha collided with a stage-coach",
+131-019,place,"""Groha"" (as printed), Algeria",,1910,https://paperspast.natlib.govt.nz/newspapers/TC19100727.2.47,newspaper,A train at Groha collided with a stage-coach,
+131-019,country,Algeria,,1910,https://paperspast.natlib.govt.nz/newspapers/TC19100727.2.47,newspaper,AN ALGERIAN RAILWAY DISASTER.,
+131-019,killed,10,,1910,https://paperspast.natlib.govt.nz/newspapers/TC19100727.2.47,newspaper,10 were killed and 11 injured,
+131-019,injured,11,,1910,https://paperspast.natlib.govt.nz/newspapers/TC19100727.2.47,newspaper,10 were killed and 11 injured,
+131-019,first_reported,1910-07-25,,1910,https://paperspast.natlib.govt.nz/newspapers/TC19100727.2.47,newspaper,"Algiers, July 25.",

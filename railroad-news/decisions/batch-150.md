@@ -8,3 +8,4 @@
 - 150-006: strike came before mid-August 1897 per the column; month not given, so year only.
 - 150-009: month is Holmes's arrival and site work (January 1898); the column does not date the meeting with the record keeper.
 - No report from the time opened: 150-006, 150-007, 150-008, 150-009 (Korea Times history columns by Robert Neff, 2021, which quote The Independent and letters).
+- 150-010 to 150-012: from The Korea Review, May 1905 (Project Gutenberg text). "25th inst." = 25 May 1905. Undated items are dated to the month of issue. It is a monthly magazine, not a newspaper, so not listed in reports; no newspaper report from the time found.

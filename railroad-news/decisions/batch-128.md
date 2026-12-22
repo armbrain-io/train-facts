@@ -37,25 +37,58 @@
 - no report from the time found: 128-010
 - pictures: not searched for want of time: 128-010
 - no report from the time found: 128-011
-- 128-011: page prints "Saturday, 23rd June 1877" with the day split by a superscript; 23 June 1877 was a Saturday, so it agrees.
 - pictures: not searched for want of time: 128-011
 - no report from the time found: 128-012
 - pictures: not searched for want of time: 128-012
 - no report from the time found: 128-013
+- 128-013: the article dates the newspaper "Sunday 3rd February 1908" but gives the trip as 2 Feb 1907. 3 February was a Sunday in 1907 and a Monday in 1908, so 1907 is used: yesterday = Saturday 2 February 1907.
 - pictures: not searched for want of time: 128-013
 - no report from the time found: 128-014
-- 128-014: the damage was spread over November and December 1896; month field holds the first of the two.
 - pictures: not searched for want of time: 128-014
 - no report from the time found: 128-015
+- 128-015: the newspaper is quoted in a later article and says "today"; print date 6 January 1920 is used for the event.
 - pictures: not searched for want of time: 128-015
 - no report from the time found: 128-016
-- 128-016: the page prints "on 5th December 1916" with the day split by a superscript.
 - pictures: not searched for want of time: 128-016
 - no report from the time found: 128-017
-- 128-017: the page does not call William and David Smith brothers.
 - pictures: not searched for want of time: 128-017
 - no report from the time found: 128-018
 - pictures: not searched for want of time: 128-018
 - no report from the time found: 128-019
-- 128-019: library page gives Friday 8 September 1957 as a day of mourning; 8 September 1957 was a Sunday, so the day is left out. Priest is "Charles Earle" on the newspaper page, "Eberle" on the library page.
+- 128-019: the newspaper report quoted in the article is datelined "Sangre Grande April 1" and says "last night", so the event is 31 March 1953.
 - pictures: not searched for want of time: 128-019
+- no report from the time found: 128-020
+- pictures: not searched for want of time: 128-020
+- no report from the time found: 128-021
+- pictures: not searched for want of time: 128-021
+- no report from the time found: 128-022
+- 128-022: the only source opened is a personal website; the place name on the page is a link right after the quoted words ("the worst in Aguadilla"). The railway is not named there and is entered as such.
+- 128-022: the source puts election day on 6 November 1944; 7 November 1944 was a Tuesday. Not resolved.
+- pictures: not searched for want of time: 128-022
+- no report from the time found: 128-023
+- pictures: not searched for want of time: 128-023
+- no report from the time found: 128-024
+- pictures: not searched for want of time: 128-024
+- no report from the time found: 128-025
+- 128-025: page prints "Saturday, 23rd June 1877" with the day split by a superscript; 23 June 1877 was a Saturday, so it agrees.
+- pictures: not searched for want of time: 128-025
+- no report from the time found: 128-026
+- pictures: not searched for want of time: 128-026
+- no report from the time found: 128-027
+- pictures: not searched for want of time: 128-027
+- no report from the time found: 128-028
+- 128-028: the damage was spread over November and December 1896; month field holds the first of the two.
+- pictures: not searched for want of time: 128-028
+- no report from the time found: 128-029
+- pictures: not searched for want of time: 128-029
+- no report from the time found: 128-030
+- 128-030: the page prints "on 5th December 1916" with the day split by a superscript.
+- pictures: not searched for want of time: 128-030
+- no report from the time found: 128-031
+- 128-031: the page does not call William and David Smith brothers.
+- pictures: not searched for want of time: 128-031
+- no report from the time found: 128-032
+- pictures: not searched for want of time: 128-032
+- no report from the time found: 128-033
+- 128-033: library page gives Friday 8 September 1957 as a day of mourning; 8 September 1957 was a Sunday, so the day is left out. Priest is "Charles Earle" on the newspaper page, "Eberle" on the library page.
+- pictures: not searched for want of time: 128-033
