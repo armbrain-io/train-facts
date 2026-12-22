@@ -13,3 +13,10 @@
 - picture not searched for lack of time: 98-005
 - 98-006: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. Issue 22 of 1867; "last year" taken as 1866.
 - picture not searched for lack of time: 98-006
+- 98-007: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. Signed L. M., issue 1 of 1866, so written about the turn of the year; event dated by print year. Austria is inferred from Tyrol. The writer is hostile to Tyrol's clergy and speaks loosely of nationalities; none of that was carried over. The page also says the workers' "Opfer" lie in Botzen churchyard, with no number.
+
+## Batch-wide notes
+- 98-007 year_taken is the print year; the drawing was looked at and matches its description.
+- Fewer than 40 records: anno.onb.ac.at put up a security check and was left alone, WebFetch quota ran out about 06:01 UTC, searches were rate limited. Several records rest on Die Gartenlaube, a Leipzig weekly, not a local paper.
+- 98-008: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. By Max Haushofer, second half of 1889. The text says "summer of this year" with no day, so year only. Railroad left blank: no company named. Austria is inferred from Tyrol.
+- picture not searched for lack of time: 98-008

@@ -1,0 +1,9 @@
+- 108-001: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. 
+- 108-002: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. 
+- 108-003: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. Tacubaya answered about a month after a late-September request.
+- 108-004: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. The year of "8 de julio" is not printed beside the date; 1879 worked out from the article's order of events (before the July 29, 1879 settlement). Date of the damages suit not given.
+- 108-005: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. La Libertad quoted in the article; print date left blank; scan not seen.
+- 108-006: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. 
+- 108-007: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. Julia G. de Escalante and Concepción A. de Escalante (108-003) appear as two different people in the source.
+- 108-008: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. 
+- 108-009: no report from the time found: the paper or council record is quoted in the article; exact print dates sit in footnotes not reached. 

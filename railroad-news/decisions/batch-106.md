@@ -9,3 +9,14 @@
 - searched, none found: 106-002 (pictures; the archive scans need permission to reuse, so no picture row)
 - no report from the time found: 106-003 (same reason). Year only, because the source spreads the start of through trains over January to December 1882.
 - searched, none found: 106-003 (pictures; the archive scans need permission to reuse, so no picture row)
+- no report from the time found: 106-004 (Trentino and Trieste papers of the day were not readable online tonight).
+- searched, none found: 106-004 (pictures; the archive scans need permission to reuse, so no picture row)
+- no report from the time found: 106-005 (Trentino and Trieste papers of the day were not readable online tonight).
+- 106-005: opening date rests on one source, the provincial press office page.
+- searched, none found: 106-005 (pictures; the archive scans need permission to reuse, so no picture row)
+- no report from the time found: 106-006 (Trentino and Trieste papers of the day were not readable online tonight).
+- 106-006: Italian Wikipedia is the only source I could open.
+- searched, none found: 106-006 (pictures; the archive scans need permission to reuse, so no picture row)
+- no report from the time found: 106-007 (Trentino and Trieste papers of the day were not readable online tonight).
+- 106-007: Italian Wikipedia is the only source I could open.
+- searched, none found: 106-007 (pictures; the archive scans need permission to reuse, so no picture row)

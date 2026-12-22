@@ -1,0 +1,7 @@
+- 109-001: no report from the time found: La Tribuna of Aug 30, 1857 is cited in the article, not opened.
+- 109-002: no report from the time found. Confidence low: one modern article.
+- 109-003: no report from the time found. Confidence low: one modern article.
+- 109-004: Wikipedia article used (nothing better reachable): it quotes El Mercurio (taken to be the La Plata paper; city left as La Plata area). Quotes read there, not on the scan. Confidence low. Railway named as Ferrocarril del Oeste in the source. 
+- 109-005: Wikipedia article used (nothing better reachable): it quotes El Mercurio (taken to be the La Plata paper; city left as La Plata area). Quotes read there, not on the scan. Confidence low. Railway named as Ferrocarril del Oeste in the source. Month from the print date.
+- 109-006: Wikipedia article used (nothing better reachable): it quotes El Mercurio (taken to be the La Plata paper; city left as La Plata area). Quotes read there, not on the scan. Confidence low. Railway named as Ferrocarril del Oeste in the source. 
+- 109-007: Wikipedia article used (nothing better reachable): it quotes El Mercurio (taken to be the La Plata paper; city left as La Plata area). Quotes read there, not on the scan. Confidence low. Railway named as Ferrocarril del Oeste in the source. "Ayer" in the Nov 11 paper = Nov 10.

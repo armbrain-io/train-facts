@@ -16,3 +16,4 @@
 - 107-016: no report from the time found. Confidence low.
 - 107-017: no report from the time found; 2020 feature article used.
 - 107-018: no report from the time found: only headlines of Faro de Vigo (2 and 16 March 1920) are given. Confidence low.
+- 107-019: Witness words quoted from Las Provincias; exact print day not given, so month only. newspaper text read as a transcription in the cited document, not on the scanned page.

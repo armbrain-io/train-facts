@@ -22,3 +22,9 @@
 - picture not searched for lack of time: 99-009
 - 99-010: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. Issue 9 of 1863, signed A. H. Describes normal working, so dated by print year.
 - picture not searched for lack of time: 99-010
+- 99-011: Read in the Wikisource transcription of Die Gartenlaube (Leipzig weekly), which was checked against the scan by Wikisource editors; the scan itself was not viewed by us. The issue carries a number but no day in the text read, so print date is given as year only and we cannot show that it is within 30 days of the event unless noted. By Alexander Francke, issue 32 of 1893, by count about August, some two months after the event. The transcription has been proofread once, not twice. The year of the 1 October trial run is not in the passage we kept, so none is given.
+- picture not searched for lack of time: 99-011
+
+## Batch-wide notes
+- Fewer than 40 records: WebFetch quota ran out about 06:01 UTC and searches were rate limited. No Swiss local paper could be read; most records rest on Die Gartenlaube, a Leipzig weekly.
+- Batch 106 has 106-003 on the Gotthard line in 1882 (whole year, whole line); 99-009 is the tunnel's public opening on 2 January 1882. Close, so a checker should decide whether to keep both.
