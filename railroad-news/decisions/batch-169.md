@@ -13,3 +13,15 @@
 - 169-011: printed 25 November 1898; the day the suit was filed is not given.
 - 169-012: the machine text is very poor; place Ottumwa is read from "Ottu iwa di patea" (Ottumwa dispatch). Printed in November but the text says it was a sultry day, so the event was probably in summer 1895. The printed scan should be checked.
 - A Ride With A Madman (aadl.org/node/137728, April 1896) read but not used: a sick man in distress, not an odd or funny story.
+- 169-013: "recently" in a paper of 17 May 1895, so only the year is given; the place is read as Chicago from damaged machine text ("i cago").
+- 169-014: credited to the Chicago Record; "last winter" means the winter of 1893-94, entered as 1894. Told as a yarn, so treat as a story a paper printed, not a proven event. no report from the time found: 169-014.
+- 169-015: reprint from the Jackson Citizen; "Saturday" was 20 or 27 November 1880, so the month is given. Railroad not named in the text.
+- 169-016: text comes from michiganrailroads.com, which transcribes the Detroit Free Press of 30 June 1889 (code DFP-1889-0630); 30 June 1889 was a Sunday, so "last Friday" is 28 June.
+- 169-017: Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-018: printed 4 October 1871; the day she arrived is not given. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-019: the site prints the station as "Hudeon" and could not place it; Hudson is a guess at the misprint and is marked so. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-020: printed 23 March 1873; day not given. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-021: "recently" in a paper of 12 September 1873. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-022: Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-023: "Monday evening" was probably 6 October 1884; month given because the count is not certain. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-024: printed 17 September 1888; day not given. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.

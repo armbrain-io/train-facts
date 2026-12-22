@@ -9,3 +9,6 @@
 - 011 may overlap another batch's Staplehurst wreck record; this one is about the passenger.
 - The main Papers Past address returned a bot-protection page to the page reader; not retried. Welsh Newspapers search is closed to robots; skipped.
 - Pictures: not searched (fetch limit).
+- PAYWALL FLAG: another helper saw "The archive is for subscribers only" on archive.spectator.co.uk in a browser. The page reader returned this text openly here and no paywall was seen, but records 165-001 to 165-008 and 165-012 rest on that site. The checker should decide whether to keep them and look for a second source.
+- BOT-CHECK FLAG: 165-009, 165-010 and the later note on 165-001 use dynamic-rsnz.natlib.govt.nz, a second address of Papers Past given by the web search. It answered normally, but the main address had shown a bot-protection page. Recheck these on the main site by a normal route. Do not collect more this way until that is settled.
+- Several quotes were returned in fragments, so check them against the page. Web fetch limit used up about 06:02 UTC until 07:00; shared browser window in use by another helper. Batch still open, no done marker.

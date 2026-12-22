@@ -1,0 +1,2 @@
+- No records: web fetch limit used up at about 06:02 UTC, before any page for this batch was opened, and the shared browser window was in use by another helper.
+- leads-166.csv lists unopened search hits. Some are on archive.spectator.co.uk (possible paywall) or Papers Past addresses (bot protection); find open copies where possible.

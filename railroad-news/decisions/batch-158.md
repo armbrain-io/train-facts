@@ -5,3 +5,11 @@
 - 158-003: cable dated Aug 22 1913, day of the race not stated; month only. Driver's name as printed.
 - 158-004: "Thursday" before Saturday Nov 4 1905 = Nov 2.
 - 158-005: event date is the court day; the day of the drive is not printed. Driver's name left out of people_named (private person).
+- no report from the time found: 158-006 (source type: wikipedia)
+- no report from the time found: 158-007 (source type: wikipedia)
+- no report from the time found: 158-008 (source type: wikipedia)
+- 158-006/007/008: only Wikipedia could be opened; no paper of the time found. 158-007: the page gives no starting town for Eugster, so the place is Calais, where he finished.
+- no report from the time found: 158-010 (source type: wikipedia)
+- no report from the time found: 158-011 (source type: wikipedia)
+- no report from the time found: 158-012 (source type: wikipedia)
+- 158-010/011/012: Wikipedia only (it cites O. S. Nock, 1958). Best West Coast time that summer read from the page table, 17:38.

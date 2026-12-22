@@ -10,3 +10,6 @@
 - newspapers.lib.utah.edu and thegagenweb.com showed bot checks in the browser; skipped.
 - no report from the time found: 157-004 (report printed 1895-09-16, event 1895-09)
 - 157-004: cable dated London Sept 12 1895; day of the run not printed, so month only. Distance is garbled in the page text (456 and a fraction), left out.
+- no report from the time found: 157-005 (source type: government history page quoting a newspaper of the time)
+- no report from the time found: 157-006 (source type: wikipedia)
+- 157-006: day disputed in the sources, so month only (August is what the two dated accounts share; one biography says September).

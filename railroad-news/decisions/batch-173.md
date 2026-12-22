@@ -11,3 +11,10 @@
 - 173-011: paper of Tuesday 4 July 1922 says 'yesterday afternoon', so event 1922-07-03. Line-end hyphens in Trove's text joined in quotes.
 - 173-012: found while looking for odd animal stories; saved as a wreck. Dispatch dated November 8 says 'this morning'. Nandaly is printed 'Nanflaly' in the machine text.
 - 173-010 update: a report from the time was then found and opened (The Advertiser, 17 Aug 1895 p 6, letters; within 30 days). Letters disagree with others on Bob's age and breed.
+- 173-013: dispatch dated Perth, May 16 says 'yesterday morning', so event 1927-05-15. Station printed 'Karonio' in machine text, read as Karonie.
+- 173-014: paper of Tuesday 7 July 1936 says 'Saturday afternoon', so event 1936-07-04.
+- 173-015: dispatch dated Brisbane, February 14, day of birth not stated, so month only.
+- 173-016: dispatch dated Tuesday (16 April 1929) says 'last evening', so event 1929-04-15.
+- 173-017: photo caption printed Thursday 18 Oct 1928 says 'on Tuesday', so event 1928-10-16.
+- 173-018: cables of 10 to 11 August 1911 do not state the day of the accident; month only. First cable counted one dead, second added the driver.
+- 173-019: paper of Tuesday 15 July 1919 says 'Saturday night', so event 1919-07-12; inquest 'yesterday' = Monday.

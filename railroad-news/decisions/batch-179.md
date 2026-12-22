@@ -7,3 +7,5 @@
 - Left out: Te Aroha News 1887-10-01 "playful tiger" railway survey story, reads as a tall tale.
 - BOT-PROTECTION FLAG: other helpers logged (from 06:00 UTC) that Papers Past answers page fetches with a bot-protection page. Here a Papers Past search page failed with "client_error" at 06:00 with no reason shown; article pages then came back as "stored copy", some from its dynamic-rsnz mirror. 179-001 to 179-004 and 180-001 all rest on those pages (179-002 and 179-003 on the mirror). Read before the block was known. No Papers Past or mirror pages used since. Lead to decide: keep, or re-source elsewhere (Trove, NewspaperSG).
 - Correction: the browser is free of the person's control now, but its one shared window is being driven by another helper (page changed between looks), so it was not used.
+- 179-001 quote "morudn-g" is the machine-text error for "morning". first_reported quotes in 179 and 180 are the page's issue line, not article words.
+- 06:15 UTC: fetch still capped, shared browser window still in use by another helper. Stopped. Batch NOT full: leads-179.csv has dated stories ready to open.

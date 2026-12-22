@@ -4,3 +4,7 @@
 - 168-002: date 22 July 1886 is the blog's statement of arrival at Donald, in its own words; the quoted lines are from Spragge's 1887 book.
 - no report from the time found: 168-003
 - 168-003: the article gives June 6, 1891, which is the day Macdonald died; the train must have run some days later, so only the month is used.
+- no report from the time found: 168-004
+- no report from the time found: 168-005
+- no report from the time found: 168-006
+- 168-006: the source gives the tour dates and the hour but not the day at Brandon, so only the year is used.

@@ -8,3 +8,8 @@
 - 153-012 to 153-019: source is the official Hansard page itself (read in full in the browser, exact wording). no report from the time found (newspaper): 153-012, 153-013, 153-014, 153-015, 153-016, 153-017, 153-018, 153-019. The event date is the date of the statement in Parliament, except 153-013 and 153-015.
 - 153-014: Hansard prints "Goatbridge"; taken as Coatbridge, Lanarkshire (scanning slip).
 - 153-017: two official death counts differ; both kept as facts.
+- no report from the time found (newspaper): 153-021, 153-022 (Hansard only). 153-020 print date taken from the date list on the site (28/8/1850 issue covers August); the page label showed 28/7/1850, but the page reports events of 22 August.
+- no report from the time found (newspaper): 153-023 to 153-028, all from the Lords debate of 6 March 1891 (Hansard). Lord Wemyss was hostile to the strikers; his list came from the company, and Lord Dunraven disputed that strikers were proved to blame.
+- Start date of the 1890 strike: Lord Wemyss says 24 December; The Spectator of 27 December says only "this week". 153-003 kept at month precision.
+- 153-025: beds and meals are not dated in the source; month taken from the strike period, January 1891.
+- e-newspaperarchives.ch showed a bot check; left untouched and skipped. RTE (Century Ireland) forbids automated use; skipped.

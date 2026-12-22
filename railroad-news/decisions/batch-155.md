@@ -6,3 +6,8 @@
 - no report from the time found: 155-003
 - no report from the time found: 155-004
 - no report from the time found: 155-005
+- 155-004 is dated by the Commons statement (12 Dec 1932); start day of the strike not on the page.
+- 155-002 railroad and 155-003 place left empty: not in the text the fetch returned.
+- 1922 and 1925 Indian strikes and the 1948 Queensland strike held back as leads: no start date or no verbatim quotes.
+- 06:12 UTC: stopped. Browser window is shared and in use by other helpers; navigating would change their page.
+- No pictures looked for; no page scans viewed.
