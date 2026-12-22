@@ -14,3 +14,5 @@
 - 05-008: the page gives two dates (July 1 and June 28, 1908); both kept, confidence low.
 - no report from the time found: 05-008
 - no report from the time found: 05-009
+- 05-010: Sunday paper of 1905-10-08 says 'Tuesday' = 1905-10-03. Volunteer transcription, scan not viewed.
+- 05-011: Sunday paper of 1911-04-30 says 'Sunday night', taken as the Sunday before, 1911-04-23. Volunteer transcription, scan not viewed.

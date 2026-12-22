@@ -25,3 +25,9 @@ STATUS: INCOMPLETE. 11 records, not 40. The shared WebFetch budget (400 calls an
 
 ## Blocked
 - newspapers.library.wales: robots_disallowed for the search page and three article pages (it had been listed as opening).
+
+## Browser session, 2026-12-22 from 06:17 UTC
+- 31-012: "Thursday" before Saturday 2 June 1838 = 31 May. 31-013: "Wednesday" before Saturday 25 July 1835 = 22 July.
+- 31-006 filled out from the Wikipedia article on the accident, which cites The Times of 14 December 1836 (not opened).
+- scan not viewed: 31-012, 31-013 (page text read in the browser).
+- Leads opened with no railway item in the text: Spectator 19 Nov 1836 p3, 12 May 1838 p8, 17 Mar 1832 p10, 2 June 1838 p6.

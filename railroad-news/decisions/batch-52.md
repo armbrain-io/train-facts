@@ -16,3 +16,7 @@
 - 1903 March: The Hague used as place (seat of government); the Spectator reports the German protest at second hand from The Times.
 - 1909 standard time: the Canon page says The Hague clocks were ahead of Zwolle, which looks the wrong way round (Zwolle lies further east), so not repeated.
 - collectiezeeland.nl opens in the browser but shows only a small scan with no text. Scan not viewed: 52-007.
+- Van der Gaag lane: sources say the bend was used five days and the line was finished in 1847; the drawing appeared on 6 June 1847. Exact days not given, so date kept to the year.
+- Zandvoort stands off the Haarlem-Leiden line; the page's statement that this was "the first railway line in the Netherlands" is wrong (1839 was first) and was not used.
+- No report from the time found: 52-009, 52-011, 52-012, 52-013 to 52-018.
+- Searched, none found: nothing could be searched, because WebSearch answered "rate limited" each time (06:17-06:30 UTC).

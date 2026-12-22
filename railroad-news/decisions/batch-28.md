@@ -1,0 +1,76 @@
+- 28-001: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-001: printed 5 Nov 1872 "yesterday" = 4 Nov
+- 28-002: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-002: printed 1 March 1873 "yesterday" = 28 Feb
+- 28-003: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-003: printed 5 April 1873 "yesterday" = 4 April
+- 28-004: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-004: Salt Lake Herald of 1 May 1873 says "yesterday" (UtahRails summary) = 30 April
+- 28-005: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-005: printed 11 Nov 1873 "yesterday" = 10 Nov
+- 28-006: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-006: printed 24 Jan 1874 "yesterday afternoon" = 23 Jan
+- 28-006: place worked out: the page puts the two lines' junction at Sandy; the item itself names no town
+- 28-007: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-008: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-008: printed 4 April 1878 "yesterday" = 3 April
+- 28-009: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-009: printed Sunday 11 May 1879 "on Friday" = 9 May
+- 28-010: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-010: event date is the date on the letter
+- 28-011: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-011: finished "just" before 11 Dec 1879; filed by month
+- 28-012: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-012: quotes in facts are UtahRails' summary wording, not the paper's
+- 28-013: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-013: "recently" on 16 Jan 1880; filed by month
+- 28-013: quote is UtahRails' summary wording
+- 28-014: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-014: printed 23 Jan 1880 "yesterday" = 22 Jan
+- 28-014: place is the town of the paper; the item names no town
+- 28-015: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-016: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-016: the Leader took the item from the Ogden Junction
+- 28-016: quotes are UtahRails' summary wording
+- 28-017: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-017: only the print date is known; filed by month
+- 28-017: place is the town of the paper
+- 28-018: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-018: only the print date is known; filed by month
+- 28-018: place is the town of the paper
+- 28-019: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-019: Junction 18 Aug "yesterday" = 17 Aug; Herald 19 Aug "last night" = 18 Aug; Register says up from Ogden Wednesday (18 Aug) morning. Filed 17 Aug
+- 28-019: Bennett's first initial differs between papers
+- 28-020: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-020: which territory High Bridge was in is not stated on the page
+- 28-020: the Tribune of 31 Dec 1880 has a wreck near Beaver Canyon on Thursday (30 Dec); may be the same or a second wreck
+- 28-021: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-021: "this morning" in the paper of 25 Feb 1885
+- 28-022: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-022: printed 11 Aug 1886 "yesterday" = 10 Aug
+- 28-023: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-023: only the print date is known; filed by month
+- 28-024: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-024: only the print date is known; filed by month
+- 28-025: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-025: "the other day" on 27 March 1887; filed by month
+- 28-025: the tale is the paper's joke and may be exaggerated
+- 28-026: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-026: only the print date is known; filed by month
+- 28-027: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-027: reached some days before 6 Dec 1887; filed by month
+- 28-028: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-028: both papers of 2 June 1888 "yesterday" = 1 June
+- 28-029: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-029: printed 8 Sept 1888 "yesterday" = 7 Sept
+- 28-029: claim sits oddly with the public trains since June 1888
+- 28-030: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-030: the paper announced the train for that day; no report that it ran was seen
+- 28-030: quotes are UtahRails' summary wording
+- 28-031: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-031: printed 21 Dec 1888 "yesterday afternoon" = 20 Dec
+- 28-032: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-032: only the print date is known; filed by month
+- 28-033: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-034: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
+- 28-034: day taken as the day before the paper of 28 Feb 1893; the item gives no day

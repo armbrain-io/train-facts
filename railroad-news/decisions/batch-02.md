@@ -26,3 +26,10 @@
 - latitude and longitude left blank everywhere: no map source opened.
 - 2026-12-22: the shared WebFetch budget ran out twice (about 05:03 and again just after 06:00 UTC) and WebSearch was rate limited from 05:04 to at least 05:45 UTC. After the second message, which said not to retry, no more pages were fetched.
 - Facts with an empty exact_quote: the fact was on the opened page, but WebFetch gave only a paraphrase, so no quote is claimed.
+
+## Browser session, 2026-12-22 from 06:17 UTC
+- 02-020: "Wednesday afternoon" and "last night" worked out from the Galveston News of 1868-07-17, whose express messenger wrote "yesterday" (July 16): Wednesday was July 15, 1868. The text is a typed transcription at millican.omeka.net; scan not viewed. killed left blank because only partisan first reports were opened; filed as "scandal" for want of a type for mob violence.
+- 02-021: killed is the page's city-wide fever deaths for the season, not deaths on the railroad.
+- 02-022: "three days later" is counted from December 25. 02-023: the page does not date the last-spike ceremony; month used.
+- no report from the time found: 02-021, 02-022, 02-023 (the Statesman of 1871-12-28 is quoted by the page; not opened).
+- apiabiography.sfsu.edu (Chinese workers): page retired. WebSearch rate limited.

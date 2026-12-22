@@ -6,3 +6,14 @@
 - House Divided (Dickinson): four newspaper pages opened (nodes 22787, 23421, 24673, 20876). The first three have no transcription, only scans; 20876 covers Pennsylvania and New York, out of scope. None used.
 - Georgia and South Carolina newspaper sites: plain page addresses return metadata only to WebFetch. The /ocr/ addresses are untested.
 - Not recorded: Florida, Atlantic and Gulf Central cattle derailment (16 May, year inferred as about 1860), year not confirmed; see leads. 1862-63 wrecks at Ponchatoula, Manassas and Chunky River left out as Civil War.
+
+## Second session, 2026-12-22 (browser)
+- gahistoricnewspapers.galileo.usg.edu: "Verify Access" browser check; left at once, not to be reopened.
+- blogs.lib.unc.edu page did not load (connection timeout).
+- North Carolina DNCR page: the lead's address had an odd "index%2ephp" in it; the plain blog address was opened instead and shows the same article.
+- 19-005: railfanning.org says "Passengers apparently expressed concerns"; treated as a story, not proven. Atlanta was not yet called that in 1842.
+- 19-006: the Southern Recorder (May 14, 1850) is quoted only at second hand, so it is not in reports.csv.
+- no report from the time found: 19-003
+- no report from the time found: 19-004
+- no report from the time found: 19-005
+- no report from the time found: 19-006
