@@ -1,0 +1,12 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-025-001,Ireland,Ulster Railway,,fuel,coke,42s,British shillings,ton,"The same paragraph gives coke use of 2·642 tons a day in autumn 1839. The price itself is not dated, so the year is empty."
+COST-025-002,Ireland,Dublin and Kingstown Railway,1839,fuel,"fuel for locomotives, whole line","2,648l. 17s. 2d.",GBP (£ s d),year,Fuel bill for the year ending February 1839. Drivers' and firemen's wages came to 777l 12s 11d in the same year.
+COST-025-003,Ireland,,1838,tolls,average canal and river toll,1d,British pence,ton-mile,"An estimate for all Irish canals and navigable rivers, the railways' water rivals. The toll does not include the cost of the boat."
+COST-025-004,Ireland,Railways in Ireland (all lines),1882,repairs,maintenance of way,8.54,British pence,other: train mile,"Average for all Irish railways, out of 31.89 pence total spending for each train mile."
+COST-025-005,Ireland,Railways in Ireland (all lines),1882,taxes,rates and taxes,1.66,British pence,other: train mile,Average for all Irish railways. No government passenger duty was payable in Ireland.
+COST-025-006,Ireland,,1878,everyday price,"wheat, Dublin Corn Exchange",26 7,GBP (s d),other: barrel of 20 stone,"Average for 1 November 1877 to 31 October 1878, in shillings and pence."
+COST-025-007,Ireland,,1878,everyday price,"oatmeal, Dublin Corn Exchange",17 8½,GBP (s d),other: cwt. of 112 lbs.,"Average for 1 November 1877 to 31 October 1878, in shillings and pence."
+COST-025-008,Ireland,,1881,everyday price,"wheat, Dublin Corn Exchange",23 8,GBP (s d),other: barrel of 20 stone,"Average for 1 November 1880 to 31 October 1881, in shillings and pence."
+COST-025-009,Ireland,,1881,everyday price,"oatmeal, Dublin Corn Exchange",13 11¾,GBP (s d),other: cwt. of 112 lbs.,"Average for 1 November 1880 to 31 October 1881, in shillings and pence."
+COST-025-010,Ireland,,1883,everyday price,"wheat, Dublin Corn Exchange",21 1,GBP (s d),other: barrel of 20 stone,"Average for 1 November 1882 to 31 October 1883, in shillings and pence."
+COST-025-011,Ireland,,1883,everyday price,"oatmeal, Dublin Corn Exchange",17 1¼,GBP (s d),other: cwt. of 112 lbs.,"Average for 1 November 1882 to 31 October 1883, in shillings and pence."

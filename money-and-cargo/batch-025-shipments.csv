@@ -1,0 +1,9 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-025-001,Ireland,Great Southern and Western Railway,1899,,general merchandise,"852,649",tons,,,"305,498",GBP (£),"General merchandise carried over the whole line in 1899, and what it earned. Live stock is counted separately."
+SHIP-025-002,Ireland,Great Southern and Western Railway,1899,,minerals,"351,661",tons,,,"48,079",GBP (£),"Minerals carried over the whole line in 1899, and what it earned. Live stock is counted separately."
+SHIP-025-003,Ireland,Great Northern Railway of Ireland,1899,,general merchandise,"738,528",tons,,,"293,591",GBP (£),"General merchandise carried over the whole line in 1899, and what it earned. Live stock is counted separately."
+SHIP-025-004,Ireland,Great Northern Railway of Ireland,1899,,minerals,"404,242",tons,,,"56,839",GBP (£),"Minerals carried over the whole line in 1899, and what it earned. Live stock is counted separately."
+SHIP-025-005,Ireland,Midland Great Western Railway,1899,,general merchandise,"442,285",tons,,,"198,163",GBP (£),"General merchandise carried over the whole line in 1899, and what it earned. Live stock is counted separately."
+SHIP-025-006,Ireland,Midland Great Western Railway,1899,,minerals,"63,770",tons,,,"11,108",GBP (£),"Minerals carried over the whole line in 1899, and what it earned. Live stock is counted separately."
+SHIP-025-007,Ireland,Londonderry and Lough Swilly Railway,1899,,general merchandise,"54,628",tons,,,"7,294",GBP (£),"General merchandise carried over the whole line in 1899, and what it earned. Live stock is counted separately."
+SHIP-025-008,Ireland,Listowel and Ballybunion Railway,1899,,minerals,"4,761",tons,,,392,GBP (£),"Minerals carried over the whole line in 1899, and what it earned. Live stock is counted separately."
