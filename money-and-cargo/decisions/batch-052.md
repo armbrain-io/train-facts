@@ -7,7 +7,7 @@
 - The 1851 and 1854 tariffs name no company. The railroad field describes the section of line. The 1854 tariff runs over onto page 3; its date and distance are cited from page 2.
 - Mexican Railway accounts: income other than fares is printed as "productos diversos". It is not entered as freight income. Figures include the Ometusco to Pachuca line, which the book says it could not separate.
 - Mexican National passenger income includes mail.
-- Mexican International: the page prints a second table, furnished by the company, with higher gross earnings (1890: 1,126,366.41; 1896: 2,900,925.33). The first table is used because it splits freight from passengers.
+- Mexican International: the page prints two tables, both furnished by the company; the second has higher gross earnings (1890: 1,126,366.41; 1896: 2,900,925.33). The first table is used because it splits freight from passengers.
 - Mexican Year Book rows for 1909-10 cover freight traffic only, so total income is empty. The kind of ton is not named.
 - The archive lists this Year Book scan as 1908, but its tables run to December 1910.
 - Food prices are ranges, as printed, for 4 January 1901. Prices printed with small fractions were left out because the fractions are hard to read.
@@ -24,5 +24,9 @@
 ## Gaps
 
 - No shipments by commodity were found. The shipment rows give direction or border point only. Company reports of the Mexican Central, the Mexican Railway and the Interoceanic are the likely place; none turned up on archive.org in the searches made.
-- No fuel, tie, rail or repair costs. No accounts before 1873 and no national totals.
+- No fuel, tie, rail or repair costs. No accounts before 1873. National totals for 1873 to 1895 are announced on page 210 of the 1898 book but were not opened (see leads).
 - The University of Wisconsin library page showed "Browser not allowed" and was skipped. The Memorias and the Anuario estadístico were not found as scans.
+- Mexican Central (1885, 1890) and Mexican National (1889): page 197 of the same book prints other official totals. They are kept as amount_conflicting facts. The Central table there includes the Tula to Pachuca branch.
+- "Silver" is printed in the 1902 bulletin and the 1898 book says the railways earned in silver. For the 1854 tariff and the 1895 book, which print only $, it rests on the date.
+
+`tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
