@@ -6,71 +6,71 @@ Built Dec 22, 2026 12:22 AM CST from 1361 news records (0 in batches marked chec
 
 | Name | Records | Why it comes up | Status |
 |---|---|---|---|
-| Queen Victoria | 12 | took her first railway trip; gave up her yacht and went home by rail | unchecked |
-| Prince Albert | 6 | named in the record as a passenger; named in the record of the Queen's first railway journey | unchecked |
-| Emperor Meiji | 5 | opened Japan's first railway; travelled by train from Otaru to Sapporo on his Hokkaido tour | unchecked |
-| Isambard Kingdom Brunel | 5 | rode the engine; rode on the engine Phlegethon | unchecked |
-| Leland Stanford | 5 | struck the final spikes with Durant; Governor of California aboard the first excursion train | unchecked |
-| William Dargan | 5 | Named in the record of the opening; role not stated; Railway builder who declined the title of baronet | unchecked |
-| Ardoin | 4 | named in the record of the opening; role not stated; named in the record of the trial; role not stated | unchecked |
-| Charles Crocker | 4 | waited, then had his men lay ten miles in a day; his firm reportedly bought land for a valley railroad | unchecked |
-| Charles Dickens | 4 | wrote a leading article about the dispute two weeks later; took his first American railroad ride and described it | unchecked |
-| Ducluzeau | 4 | chief engineer named in the record; chief engineer named in the record of the trials | unchecked |
-| Henderson Bromley | 4 | Named in four records of Burrow gang train robberies in Texas, 1886-1887 | unchecked |
-| James Harvey Strobridge | 4 | foreman persuaded to try Chinese workers; named in the record of the summit strike | unchecked |
-| Karl von Ghega | 4 | Engineer who drove the locomotive Graetz into the city; Named in the record of the work; role not stated | unchecked |
-| Rube Burrow | 4 | Named as leader in four Texas train robberies, 1886-1887, two at the same Benbrook spot | unchecked |
-| Rudolf Müller | 4 | Deputy who spoke for the railwaymen at the congress; Speaker at the Floridsdorf anniversary meeting | unchecked |
+| Queen Victoria | 12 | Her railway journeys from 1842, station openings, a pistol attack at Windsor, and her 1901 funeral train. | unchecked |
+| Prince Albert | 6 | Travelled with Queen Victoria on early royal trains; later opened Brunel's Saltash bridge. | unchecked |
+| Emperor Meiji | 5 | Opened Japan's first railway in 1872; later imperial journeys, mishaps and his 1912 funeral train. | unchecked |
+| Isambard Kingdom Brunel | 5 | Great Western engineer: rode Queen Victoria's 1842 engine; Paddington station, Saltash bridge, Dalkey atmospheric line visit. | unchecked |
+| Leland Stanford | 5 | California governor and Central Pacific head; broke ground in 1863 and struck a final spike in 1869. | unchecked |
+| William Dargan | 5 | Irish railway builder named at several line openings; declined Queen Victoria's offer of a baronet's title. | unchecked |
+| Ardoin | 4 | Named in four Algerian railway records, 1939 to 1942; the records do not state a role. | unchecked |
+| Charles Crocker | 4 | Central Pacific figure linked to hiring Chinese workers, the 1867 strike, and a reported land purchase. | unchecked |
+| Charles Dickens | 4 | Rode an American train in 1842, wrote on an 1850 rail dispute, survived the 1865 Staplehurst crash. | unchecked |
+| Ducluzeau | 4 | Algerian railways chief engineer, named in 1930s rail car trials, a fast run and a wreck. | unchecked |
+| Henderson Bromley | 4 | Named with the Burrow gang in four Texas train robberies, 1886 to 1887. | unchecked |
+| James Harvey Strobridge | 4 | Central Pacific foreman: Chinese workers hired, the 1867 strike, and a dinner after the last spike. | unchecked |
+| Karl von Ghega | 4 | Engineer of the Semmering mountain railway; drove the first locomotive into Graz in 1844. | unchecked |
+| Rube Burrow | 4 | Named as leader in four Texas train robberies, 1886 to 1887, two at the same Benbrook spot. | unchecked |
+| Rudolf Müller | 4 | Austrian deputy who spoke for railwaymen at meetings and in parliament, 1909 to 1914. | unchecked |
 
 ## Companies and groups
 
 | Name | Records | Why it comes up | Status |
 |---|---|---|---|
-| Central Pacific Railroad | 26 | laid ten miles and 56 feet in one day; line named in the record | unchecked |
-| New South Wales Government Railways | 26 | Openings, wrecks and a strike, 1883-1948 | unchecked |
-| Kaiser Ferdinands-Nordbahn | 19 | Steam railway the privilege was granted for; Began work on its first section | unchecked |
-| Southern Pacific Railroad | 18 | Most frequent company: Texas building, El Paso arrival, mergers and train holdups | unchecked |
-| Houston and Texas Central Railway | 17 | Early Texas trunk line: openings, wrecks, a stock scandal and Bass gang robberies | unchecked |
-| Texas and Pacific Railway | 16 | Raced deadlines in west Texas and was robbed repeatedly | unchecked |
-| Japanese Government Railway | 15 | line whose grand opening was postponed; began running trains between Osaka and Kobe | unchecked |
-| Dublin and Kingstown Railway | 14 | ran the trial trip; its new bridge was wrecked | unchecked |
-| Great Western Railway | 14 | line named in the walkout; employer of the driver Simpson | unchecked |
-| Compagnie de l'Ouest-Algérien | 12 | railway of the line inland to Sidi-bel-Abbès; its men launched the bridge | unchecked |
-| Great Indian Peninsula Railway | 11 | Early Indian openings and trial runs from Bombay, 1850-1869 | unchecked |
+| Central Pacific Railroad | 26 | Built east from Sacramento over the Sierra to Promontory; its Chinese workers appear in many records | unchecked |
+| New South Wales Government Railways | 26 | State railway behind Sydney's stations and bridges, several wrecks, a strike and engine 3801's runs | unchecked |
+| Japanese Government Railway | 21 | Japan's state line: the 1872 opening between Tokyo and Yokohama, later extensions, wrecks and imperial trains | unchecked |
+| Kaiser Ferdinands-Nordbahn | 19 | Northern railway from Vienna, built from 1837; openings, flood damage and its 1906 state takeover | unchecked |
+| Southern Pacific Railroad | 18 | Reached El Paso in 1881; Texas links, train robberies, a 1912 boiler explosion and the Sunbeam train | unchecked |
+| Houston and Texas Central Railway | 17 | Built up from Houston; early Texas openings, stock quarrels, derailments and two Sam Bass gang robberies | unchecked |
+| Texas and Pacific Railway | 16 | Reached Fort Worth in 1876; robbed by the Bass and Burrow gangs, with wrecks in the 1920s | unchecked |
+| Dublin and Kingstown Railway | 14 | Opened between Dublin and Kingstown in 1834; early accidents and the air-powered line to Dalkey | unchecked |
+| Great Western Railway | 14 | Carried Queen Victoria's first train trip in 1842; also a cutting wreck and new London stations | unchecked |
+| Compagnie de l'Ouest-Algérien | 13 | Built the line to Tlemcen in western Algeria; works, openings, bonds and a defamation case | unchecked |
+| Great Indian Peninsula Railway | 11 | Opened the Bombay to Tannah line in 1853, then climbed the Bhore and Thull Ghats | unchecked |
 | Palestine Railways | 11 | refused Saturday rest for Jewish workers; reported to be starting electrification | unchecked |
-| Buffalo Bayou, Brazos and Colorado Railroad | 10 | The Harrisburg road: the first Texas locomotive and its rivals | unchecked |
-| Canadian Pacific Railway | 10 | ran the train she rode; draped every engine in black | unchecked |
-| London and North Western Railway | 10 | its enginemen met over backing a strike; West Coast company in the winning side | unchecked |
-| Medina del Campo-Zamora and Orense-Vigo Railway | 10 | Built the Vigo to Redondela track; Its locomotive first crossed the viaduct | unchecked |
-| North British Railway | 10 | its men gave way on 29 January 1891; its strikers gave in after more than a month | unchecked |
+| Buffalo Bayou, Brazos and Colorado Railroad | 10 | The Harrisburg road, with a locomotive under steam in 1852; rivalry with Houston and wartime wrecks | unchecked |
+| Canadian Pacific Railway | 10 | Lady Macdonald's ride and Macdonald's funeral train; also wrecks, a holdup and its Ottawa station | unchecked |
+| London and North Western Railway | 10 | Took part in the 1895 race to Aberdeen; also the 1868 Abergele wreck and first water trough | unchecked |
+| Medina del Campo-Zamora and Orense-Vigo Railway | 10 | Built the Vigo to Orense line in stages from 1876 to 1881, including the Redondela viaduct | unchecked |
+| North British Railway | 10 | The Scottish strike of 1890 to 1891 and the east coast route to Edinburgh | unchecked |
 | Trinidad Government Railway | 10 | its passenger and goods trains met on single track; railway of the Tabaquite tunnel | unchecked |
-| Union Pacific Railroad | 10 | withdrew its recent wage cut; boasted its best track-laying day could not be matched | unchecked |
-| Algerian railways | 9 | its mixed train left the rails in heavy rain; its Algiers-Oran express was wrecked | unchecked |
+| Union Pacific Railroad | 10 | Met the Central Pacific at Promontory in 1869; new towns, unpaid tie workers and an 1877 wage cut | unchecked |
+| Algerian railways | 9 | Railcar and diesel trials of the 1930s and 1940s, plus two wrecks | unchecked |
 
 ## Places
 
 | Name | Records | Why it comes up | Status |
 |---|---|---|---|
-| Houston, Texas | 36 | 36 records, 1836-1941: money, speed or race | unchecked |
-| Vienna, Austria | 32 | 32 records, 1836-2023: politics or law, money | unchecked |
-| London, England | 22 | 22 records, 1840-1950: politics or law, speed or race | unchecked |
-| Chicago, Illinois | 16 | 16 records, 1848-1926: ceremony or fame, oddity or humor | unchecked |
-| Dallas, Texas | 16 | 16 records, 1872-1941: opening, new technology | unchecked |
-| San Francisco, California | 16 | 16 records, 1860-1959: ceremony or fame, politics or law | unchecked |
-| Dublin, Ireland | 14 | 14 records, 1834-1920: opening, politics or law | unchecked |
-| Edinburgh, Scotland | 13 | 13 records, 1849-1895: ceremony or fame, speed or race | unchecked |
-| Galveston, Texas | 13 | 13 records, 1852-1936: new technology, opening | unchecked |
-| Sydney, New South Wales | 13 | 13 records, 1855-2024: opening, ceremony or fame | unchecked |
-| El Paso, Texas | 12 | 12 records, 1858-1912: opening, rivalry | unchecked |
-| Richmond, Virginia | 12 | 12 records, 1861-1864: wreck, war | unchecked |
-| Shanghai, China | 12 | 12 records, 1863-1923: politics or law, money | unchecked |
-| Sacramento, California | 11 | 11 records, 1855-1869: opening, ceremony or fame | unchecked |
-| San Antonio, Texas | 10 | 10 records, 1877-1912: opening, money | unchecked |
-| Bombay, India | 9 | 9 records, 1851-1917: opening, ceremony or fame | unchecked |
-| Fort Worth, Texas | 9 | 9 records, 1876-1936: opening, town growth | unchecked |
-| Grahamstown, South Africa | 9 | 9 records, 1879-1928: opening, money | unchecked |
-| Paris, France | 9 | 9 records, 1842-2023: politics or law, money | unchecked |
-| Saint-Louis, Senegal | 9 | 9 records, 1881-1908: money, weather or disaster | unchecked |
+| Houston, Texas | 36 | Hub of early Texas railroads: charters, first lines, loan quarrels, wrecks, and later streamliners and electric trains. | unchecked |
+| Vienna, Austria | 32 | Starting point of Austria's first steam railway, later main lines, railway ministry decisions and railwaymen's meetings. | unchecked |
+| London, England | 31 | Starting point of the 1895 races to Aberdeen, home of the first underground railway and company business. | unchecked |
+| Chicago, Illinois | 17 | Early engine Pioneer, Lincoln's funeral train, the 1877 strike, long-distance trains and a streetcar-bumped elephant. | unchecked |
+| Dallas, Texas | 16 | Railroad arrival in 1872, Sam Bass train robberies nearby, electric interurbans and streamliners to Houston. | unchecked |
+| San Francisco, California | 16 | Building of the San Jose line, little Oregon Pony engine, court fights and attacks on Chinese workers. | unchecked |
+| Dublin, Ireland | 14 | Start of the Kingstown line and main lines to Cork, Drogheda and Mullingar; also rail strikes. | unchecked |
+| Edinburgh, Scotland | 13 | Destination of Queen Victoria's and Gladstone's journeys, and a stop in the 1895 race to Aberdeen. | unchecked |
+| Galveston, Texas | 13 | Island port tied to Houston by rail: the bay bridge, a storm washout and the later interurban. | unchecked |
+| Sydney, New South Wales | 13 | First New South Wales line in 1855, a 1917 strike, the 1977 bridge disaster and new trains. | unchecked |
+| El Paso, Texas | 12 | Rival railroads met here in 1881; later through trains from Mexico and trouble during the Mexican revolution. | unchecked |
+| Richmond, Virginia | 12 | Civil War trains to and from the city: wrecks, boiler explosions, a snow blockade and Confederate raids. | unchecked |
+| Shanghai, China | 12 | Start of the foreign-built Woosung railway of 1876, bought by Chinese authorities and taken apart. | unchecked |
+| Sacramento, California | 11 | Starting point of California's first railroad and the Central Pacific, with excursions, first rails and an 1869 jubilee. | unchecked |
+| San Antonio, Texas | 10 | First railroad in 1877, then the San Antonio and Aransas Pass, and a 1912 boiler explosion. | unchecked |
+| Shimbashi, Tokyo | 10 | Tokyo end of Japan's first railway, opened in 1872; later horse trams and electric streetcars. | unchecked |
+| Bombay, India | 9 | Start of the 1853 passenger line to Thana, then mountain inclines and the through link to Calcutta. | unchecked |
+| Calcutta, India | 9 | Eastern end of the lines towards Delhi and Bombay; passenger trains to Dhaka resumed in 2008. | unchecked |
+| Fort Worth, Texas | 9 | First train in 1876, the line to Denver, the Texas Spring Palace fire and a 1931 terminal. | unchecked |
+| Grahamstown, South Africa | 9 | Railway arrival in 1879, the struggling Kowie line and the 1911 Blaauwkrantz bridge disaster. | unchecked |
 
 ## Storylines (several records, one bigger story)
 
@@ -253,13 +253,13 @@ Built Dec 22, 2026 12:22 AM CST from 1361 news records (0 in batches marked chec
 ## Themes
 
 - opening: 302
-- wreck: 264
+- wreck: 265
 - safety: 237
 - money: 215
 - politics or law: 215
 - ceremony or fame: 193
 - new technology: 163
-- daily life: 149
+- daily life: 148
 - crime: 122
 - strike or labor: 121
 - oddity or humor: 110

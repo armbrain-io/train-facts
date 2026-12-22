@@ -1128,7 +1128,7 @@ record_id,themes,tone,era,region,game_link,game_use,storyline,status
 61-017,opening,hopeful,1900-1945,Australia and New Zealand,track,Finish the last gap to connect three cities and earn a network bonus.,,unchecked
 61-018,weather or disaster,tense,1900-1945,Australia and New Zealand,weather; track,A flooded cutting: push the train through or wait for the water?,,unchecked
 61-019,wreck; safety; politics or law,grim,1900-1945,Australia and New Zealand,money; public,Crowded holiday trains plus late running can bring disaster and huge compensation.,Sunshine rail disaster,unchecked
-61-020,safety; daily life,grim,1900-1945,Australia and New Zealand,public; track,Run a train early without warning and people on the line are endangered.,,unchecked
+61-020,wreck; safety,grim,1900-1945,Australia and New Zealand,track; public,An early express catches walkers inside a tunnel.,,unchecked
 61-021,weather or disaster; safety,tense,1900-1945,Australia and New Zealand,weather; track,Winter floods weaken bridge supports: pay to inspect or risk a collapse.,,unchecked
 61-022,new technology,hopeful,1900-1945,Australia and New Zealand,track,"Trial a new jointed engine before rivals do, then order more.",,unchecked
 61-023,wreck; safety,grim,1900-1945,Australia and New Zealand,track; public,A train standing at a busy station is hit when spacing fails.,,unchecked

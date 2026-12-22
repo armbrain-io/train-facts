@@ -1,72 +1,76 @@
 name,other_spellings,records,record_ids,why_notable,status
-"Houston, Texas",Houston,36,01-004 01-005 01-006 01-007 01-008 01-011 01-012 01-014 01-015 01-018 01-019 01-020 01-021 01-022 01-023 01-026 01-027 01-028 01-030 01-032 01-034 01-035 01-036 01-037 01-038 02-001 02-004 02-008 02-011 04-001 06-004 06-020 06-023 06-024 06-031 06-032,"36 records, 1836-1941: money, speed or race",unchecked
-"Vienna, Austria",Vienna,32,102-012 102-024 102-030 102-031 102-032 177-003 50-003 50-005 50-006 50-007 50-012 50-013 50-015 50-016 50-020 50-024 50-025 50-028 50-029 50-031 50-033 50-034 50-035 50-038 50-039 50-040 50-042 50-044 50-045 50-046 80-002 98-006,"32 records, 1836-2023: politics or law, money",unchecked
-"London, England",London,22,132-004 132-005 132-007 137-003 137-012 137-013 140-008 153-017 153-021 153-028 158-001 158-002 158-006 158-009 158-010 158-011 158-012 176-001 32-008 32-024 58-018 83-004,"22 records, 1840-1950: politics or law, speed or race",unchecked
-"Chicago, Illinois",Chicago,16,03-017 102-002 102-025 14-003 14-004 151-019 151-024 16-006 16-008 164-004 169-013 169-015 23-002 23-003 23-005 27-050,"16 records, 1848-1926: ceremony or fame, oddity or humor",unchecked
-"Dallas, Texas",Dallas,16,02-018 03-002 03-003 03-004 05-002 06-004 06-012 06-014 06-015 06-016 06-017 06-020 06-023 06-024 06-028 06-029,"16 records, 1872-1941: opening, new technology",unchecked
-"San Francisco, California",San Francisco,16,03-014 116-006 16-008 164-001 169-013 27-009 27-012 27-014 27-015 27-017 27-018 27-019 27-020 27-024 27-038 27-058,"16 records, 1860-1959: ceremony or fame, politics or law",unchecked
-"Dublin, Ireland",Dublin,14,153-011 153-015 32-024 37-001 37-004 37-018 37-019 37-020 37-021 37-022 37-024 37-025 37-033 37-039,"14 records, 1834-1920: opening, politics or law",unchecked
-"Edinburgh, Scotland",Edinburgh,13,153-023 153-025 158-001 158-010 158-011 158-012 165-003 165-004 165-005 165-006 165-007 165-008 33-016,"13 records, 1849-1895: ceremony or fame, speed or race",unchecked
-"Galveston, Texas",Galveston,13,01-001 01-006 01-010 01-011 01-015 01-018 01-024 01-027 01-028 02-004 02-008 06-031 06-032,"13 records, 1852-1936: new technology, opening",unchecked
-"Sydney, New South Wales",Sydney,13,62-001 62-003 62-007 62-011 62-014 62-016 62-026 62-029 62-030 62-031 62-032 62-034 62-038,"13 records, 1855-2024: opening, ceremony or fame",unchecked
-"El Paso, Texas",El Paso,12,01-017 03-010 03-011 03-012 03-013 03-014 03-016 03-017 03-018 04-004 112-002 71-013,"12 records, 1858-1912: opening, rivalry",unchecked
-"Richmond, Virginia",Richmond,12,09-001 09-002 09-003 09-009 09-010 10-001 10-004 10-008 10-010 10-013 10-014 10-015,"12 records, 1861-1864: wreck, war",unchecked
-"Shanghai, China",Shanghai,12,116-005 54-001 54-002 54-003 54-004 54-005 54-006 54-007 54-008 54-009 54-010 54-012,"12 records, 1863-1923: politics or law, money",unchecked
-"Sacramento, California",Sacramento,11,27-003 27-004 27-005 27-006 27-007 27-008 27-027 27-030 27-031 27-032 27-056,"11 records, 1855-1869: opening, ceremony or fame",unchecked
-"San Antonio, Texas",San Antonio,10,03-008 03-009 03-014 03-018 04-004 04-005 04-015 04-016 04-017 05-001,"10 records, 1877-1912: opening, money",unchecked
-"Bombay, India",Bombay,9,167-004 58-001 58-002 58-004 58-006 58-014 58-026 58-027 58-030,"9 records, 1851-1917: opening, ceremony or fame",unchecked
-"Fort Worth, Texas",Fort Worth,9,03-006 03-007 04-013 04-018 04-021 04-023 06-004 06-012 06-013,"9 records, 1876-1936: opening, town growth",unchecked
-"Grahamstown, South Africa",Grahamstown,9,136-005 136-006 136-007 136-008 136-009 136-010 136-011 136-012 88-007,"9 records, 1879-1928: opening, money",unchecked
-"Paris, France",Paris,9,133-001 177-004 40-001 40-002 40-003 40-006 40-007 96-010 96-023,"9 records, 1842-2023: politics or law, money",unchecked
+"Houston, Texas",Houston,36,01-004 01-005 01-006 01-007 01-008 01-011 01-012 01-014 01-015 01-018 01-019 01-020 01-021 01-022 01-023 01-026 01-027 01-028 01-030 01-032 01-034 01-035 01-036 01-037 01-038 02-001 02-004 02-008 02-011 04-001 06-004 06-020 06-023 06-024 06-031 06-032,"Hub of early Texas railroads: charters, first lines, loan quarrels, wrecks, and later streamliners and electric trains.",unchecked
+"Vienna, Austria",Vienna,32,102-012 102-024 102-030 102-031 102-032 177-003 50-003 50-005 50-006 50-007 50-012 50-013 50-015 50-016 50-020 50-024 50-025 50-028 50-029 50-031 50-033 50-034 50-035 50-038 50-039 50-040 50-042 50-044 50-045 50-046 80-002 98-006,"Starting point of Austria's first steam railway, later main lines, railway ministry decisions and railwaymen's meetings.",unchecked
+"London, England",London,31,110-006 132-004 132-005 132-007 137-003 137-012 137-013 139-005 140-008 153-017 153-021 153-028 158-001 158-002 158-006 158-009 158-010 158-011 158-012 176-001 32-008 32-024 32-030 32-035 33-016 33-019 33-022 33-025 33-026 58-018 83-004,"Starting point of the 1895 races to Aberdeen, home of the first underground railway and company business.",unchecked
+"Chicago, Illinois",Chicago,17,03-017 102-002 102-025 106-001 14-003 14-004 151-019 151-024 16-006 16-008 164-004 169-013 169-015 23-002 23-003 23-005 27-050,"Early engine Pioneer, Lincoln's funeral train, the 1877 strike, long-distance trains and a streetcar-bumped elephant.",unchecked
+"Dallas, Texas",Dallas,16,02-018 03-002 03-003 03-004 05-002 06-004 06-012 06-014 06-015 06-016 06-017 06-020 06-023 06-024 06-028 06-029,"Railroad arrival in 1872, Sam Bass train robberies nearby, electric interurbans and streamliners to Houston.",unchecked
+"San Francisco, California",San Francisco,16,03-014 116-006 16-008 164-001 169-013 27-009 27-012 27-014 27-015 27-017 27-018 27-019 27-020 27-024 27-038 27-058,"Building of the San Jose line, little Oregon Pony engine, court fights and attacks on Chinese workers.",unchecked
+"Dublin, Ireland",Dublin,14,153-011 153-015 32-024 37-001 37-004 37-018 37-019 37-020 37-021 37-022 37-024 37-025 37-033 37-039,"Start of the Kingstown line and main lines to Cork, Drogheda and Mullingar; also rail strikes.",unchecked
+"Edinburgh, Scotland",Edinburgh,13,153-023 153-025 158-001 158-010 158-011 158-012 165-003 165-004 165-005 165-006 165-007 165-008 33-016,"Destination of Queen Victoria's and Gladstone's journeys, and a stop in the 1895 race to Aberdeen.",unchecked
+"Galveston, Texas",Galveston,13,01-001 01-006 01-010 01-011 01-015 01-018 01-024 01-027 01-028 02-004 02-008 06-031 06-032,"Island port tied to Houston by rail: the bay bridge, a storm washout and the later interurban.",unchecked
+"Sydney, New South Wales",Sydney,13,62-001 62-003 62-007 62-011 62-014 62-016 62-026 62-029 62-030 62-031 62-032 62-034 62-038,"First New South Wales line in 1855, a 1917 strike, the 1977 bridge disaster and new trains.",unchecked
+"El Paso, Texas",El Paso,12,01-017 03-010 03-011 03-012 03-013 03-014 03-016 03-017 03-018 04-004 112-002 71-013,Rival railroads met here in 1881; later through trains from Mexico and trouble during the Mexican revolution.,unchecked
+"Richmond, Virginia",Richmond,12,09-001 09-002 09-003 09-009 09-010 10-001 10-004 10-008 10-010 10-013 10-014 10-015,"Civil War trains to and from the city: wrecks, boiler explosions, a snow blockade and Confederate raids.",unchecked
+"Shanghai, China",Shanghai,12,116-005 54-001 54-002 54-003 54-004 54-005 54-006 54-007 54-008 54-009 54-010 54-012,"Start of the foreign-built Woosung railway of 1876, bought by Chinese authorities and taken apart.",unchecked
+"Sacramento, California",Sacramento,11,27-003 27-004 27-005 27-006 27-007 27-008 27-027 27-030 27-031 27-032 27-056,"Starting point of California's first railroad and the Central Pacific, with excursions, first rails and an 1869 jubilee.",unchecked
+"San Antonio, Texas",San Antonio,10,03-008 03-009 03-014 03-018 04-004 04-005 04-015 04-016 04-017 05-001,"First railroad in 1877, then the San Antonio and Aransas Pass, and a 1912 boiler explosion.",unchecked
+"Shimbashi, Tokyo","Shimbashi; Shimbashi Station, Tokyo",10,56-001 56-002 56-003 56-004 56-005 56-007 56-008 56-013 56-018 56-029,"Tokyo end of Japan's first railway, opened in 1872; later horse trams and electric streetcars.",unchecked
+"Bombay, India",Bombay,9,167-004 58-001 58-002 58-004 58-006 58-014 58-026 58-027 58-030,"Start of the 1853 passenger line to Thana, then mountain inclines and the through link to Calcutta.",unchecked
+"Calcutta, India",Calcutta; Kolkata,9,179-003 58-015 58-019 58-022 58-023 58-027 58-028 58-030 60-001,Eastern end of the lines towards Delhi and Bombay; passenger trains to Dhaka resumed in 2008.,unchecked
+"Fort Worth, Texas",Fort Worth,9,03-006 03-007 04-013 04-018 04-021 04-023 06-004 06-012 06-013,"First train in 1876, the line to Denver, the Texas Spring Palace fire and a 1931 terminal.",unchecked
+"Grahamstown, South Africa",Grahamstown,9,136-005 136-006 136-007 136-008 136-009 136-010 136-011 136-012 88-007,"Railway arrival in 1879, the struggling Kowie line and the 1911 Blaauwkrantz bridge disaster.",unchecked
+"Paris, France",Paris,9,133-001 177-004 40-001 40-002 40-003 40-006 40-007 96-010 96-023,"Lines opened to Orléans, Rouen and Lille; two 1840s wrecks and railway finance votes.",unchecked
 "Saint-Louis, Senegal",Saint-Louis,9,133-001 133-002 133-003 133-004 133-005 133-007 96-020 96-021 96-022,"9 records, 1881-1908: money, weather or disaster",unchecked
-"Algiers, Algeria",Algiers,8,131-014 96-001 96-002 96-003 96-004 96-005 96-006 96-008,"8 records, 1912-1942: new technology, speed or race",unchecked
-"Calcutta, India",Calcutta,8,179-003 58-015 58-019 58-022 58-023 58-027 58-028 58-030,"8 records, -1870: opening, politics or law",unchecked
+"Algiers, Algeria",Algiers,8,131-014 96-001 96-002 96-003 96-004 96-005 96-006 96-008,"Fast diesel and rail-car runs in the 1930s, two wrecks and complaints about crowded trains.",unchecked
 "Dakar, Senegal",Dakar,8,133-001 133-002 133-004 133-005 133-007 96-020 96-021 96-022,"8 records, 1881-1908: money, politics or law",unchecked
-"London, Britain",London,8,110-006 32-030 32-035 33-016 33-019 33-022 33-025 33-026,"8 records, 1846-1863: money, new technology",unchecked
-"Cairo, Egypt",Cairo,7,130-001 130-003 130-004 130-007 130-008 137-003 77-002,"7 records, 1902-1948: safety, daily life",unchecked
+"Kingstown, County Dublin",Kingstown,8,37-002 37-004 37-008 37-009 37-011 37-012 37-015 37-030,End of the 1834 line from Dublin and start of the air-pressure railway to Dalkey.,unchecked
+"Mexico City, Mexico",Mexico City,8,03-017 102-025 168-004 71-001 71-003 71-004 71-005 71-009,"Through trains to Chicago, attacks on trains, the 1937 railway takeover and a strike called off in 1926.",unchecked
+"Cairo, Egypt",Cairo,7,130-001 130-003 130-004 130-007 130-008 137-003 77-002,"Crossing and walking accidents, a prince's visit, pyramid trams and wartime trains towards Beirut and Haifa.",unchecked
 "Haifa, Palestine",Haifa,7,137-001 137-003 137-006 137-007 137-014 77-001 77-002,"7 records, 1920-1948: crime, war",unchecked
-"Hempstead, Texas",Hempstead,7,01-003 01-004 01-014 01-018 01-039 02-005 02-007,"7 records, 1857-1861: opening, town growth",unchecked
-"Kingstown, County Dublin",Kingstown,7,37-002 37-004 37-008 37-009 37-011 37-012 37-015,"7 records, 1834-1854: new technology, opening",unchecked
-"Kyoto, Japan",Kyoto,7,167-001 56-009 56-010 56-022 56-024 56-025 56-042,"7 records, 1874-1921: new technology, opening",unchecked
-"Mexico City, Mexico",Mexico City,7,102-025 168-004 71-001 71-003 71-004 71-005 71-009,"7 records, 1895-1937: politics or law, wreck",unchecked
-"Oran, Algeria",Oran,7,131-002 131-004 131-012 131-013 96-002 96-003 96-005,"7 records, 1868-1938: new technology, opening",unchecked
-"Paddington, London",Paddington,7,153-018 165-001 165-010 32-014 32-018 33-005 33-025,"7 records, 1842-1954: ceremony or fame, new technology",unchecked
-"Port Alfred, South Africa",Port Alfred,7,136-005 136-006 136-008 136-009 136-010 136-012 88-007,"7 records, 1879-1928: opening, money",unchecked
-"Shimbashi, Tokyo",Shimbashi,7,56-002 56-004 56-007 56-008 56-013 56-018 56-029,"7 records, -1903: opening, daily life",unchecked
-"Tokyo, Japan",Tokyo,7,56-002 56-004 56-018 56-031 56-033 56-039 56-042,"7 records, 1872-1912: politics or law, money",unchecked
-"Valparaiso, Chile",Valparaiso,7,110-001 110-002 110-003 110-004 110-005 86-002 86-009,"7 records, 1852-1986: ceremony or fame, opening",unchecked
-"Vigo, Spain",Vigo,7,107-003 107-005 107-008 107-009 107-013 107-015 107-018,"7 records, 1876-1920: opening, new technology",unchecked
-"Austin, Texas",Austin,6,01-009 01-016 01-030 02-019 03-007 04-004,"6 records, 1856-1894: politics or law, money",unchecked
-"Cork, Ireland",Cork,6,153-010 153-016 37-001 37-021 37-025 37-036,"6 records, 1846-1920: opening, strike or labor",unchecked
-"Floridsdorf, Austria",Floridsdorf,6,50-004 50-005 50-006 50-015 50-042 50-044,"6 records, 1837-1913: new technology, ceremony or fame",unchecked
-"Launceston, Tasmania",Launceston,6,61-003 61-004 61-005 61-008 61-017 61-030,"6 records, 1868-1974: opening, ceremony or fame",unchecked
-"Memphis, Tennessee",Memphis,6,11-003 11-004 11-008 11-011 11-012 11-017,"6 records, 1861: opening, rivalry",unchecked
+"Hempstead, Texas",Hempstead,7,01-003 01-004 01-014 01-018 01-039 02-005 02-007,Reached by the Texas Central in 1858 with a barbecue; also two wrecks and a branch line.,unchecked
+"Kyoto, Japan",Kyoto,7,167-001 56-009 56-010 56-022 56-024 56-025 56-042,"Early line to Osaka and Kobe, Japan's first electric street railway and Emperor Meiji's funeral train.",unchecked
+"Manchester, England",Manchester,7,102-007 31-002 31-005 32-011 32-021 32-024 32-030,"End of the 1830 line from Liverpool; also Trent Valley plans, a court case and locally built engines.",unchecked
+"Oran, Algeria",Oran,7,131-002 131-004 131-012 131-013 96-002 96-003 96-005,"Hub of western Algerian lines, with opening trips, fast runs to Algiers and a 1938 express wreck.",unchecked
+"Paddington, London",Paddington,7,153-018 165-001 165-010 32-014 32-018 33-005 33-025,"Queen Victoria's first and last train journeys, Brunel's 1854 station and a telegraph alert after a murder.",unchecked
+"Port Alfred, South Africa",Port Alfred,7,136-005 136-006 136-008 136-009 136-010 136-012 88-007,"Seaside end of the Kowie line to Grahamstown, bankrupt in 1887 and reopened by residents.",unchecked
+"Sierra Nevada, California","Eastern Sierra Nevada, California; Sierra; Sierra Nevada",7,27-004 27-032 27-040 27-041 27-042 27-043 27-045,"The mountain barrier crossed by the Central Pacific: tunnels, nitroglycerin and the 1867 Chinese workers' strike.",unchecked
+"Tokyo, Japan",Tokyo,7,56-002 56-004 56-018 56-031 56-033 56-039 56-042,"Japan's first railway in 1872, the coast line to Kobe, streetcars, riots and an emperor's funeral train.",unchecked
+"Valparaiso, Chile",Valparaiso,7,110-001 110-002 110-003 110-004 110-005 86-002 86-009,"Port end of the railway to Santiago, begun in 1852 and finished in 1863; also a 1986 collision.",unchecked
+"Vigo, Spain",Vigo,7,107-003 107-005 107-008 107-009 107-013 107-015 107-018,"Port end of the line to Ourense, opened between 1878 and 1881, with a later link to Portugal.",unchecked
+"Austin, Texas",Austin,6,01-009 01-016 01-030 02-019 03-007 04-004,"State loan warrant fights, the first train in 1871 and lawmakers stretching a railroad deadline in 1876.",unchecked
+"Cork, Ireland",Cork,6,153-010 153-016 37-001 37-021 37-025 37-036,Reached from Dublin in 1849 and tunnelled to the river in 1855; also strikes and a wreck.,unchecked
+"Dalkey, County Dublin",Dalkey,6,37-011 37-012 37-013 37-014 37-015 37-030,"End of the air-pressure railway from Kingstown, which ran from 1843 to 1854 and drew Brunel's visit.",unchecked
+"Floridsdorf, Austria",Floridsdorf,6,50-004 50-005 50-006 50-015 50-042 50-044,Starting place of Austria's first official steam run in 1837; later railwaymen's union meetings.,unchecked
+"Launceston, Tasmania",Launceston,6,61-003 61-004 61-005 61-008 61-017 61-030,"A duke turned the first sod in 1868; lines followed to Deloraine, Hobart, Burnie and Bell Bay.",unchecked
+"Liverpool, England",Liverpool,6,153-017 31-001 31-002 31-005 32-024 32-030,"Start of the 1830 railway to Manchester, with Fanny Kemble's engine ride and the Huskisson accident.",unchecked
+"Memphis, Tennessee",Memphis,6,11-003 11-004 11-008 11-011 11-012 11-017,"In 1861: new links to Nashville, a depot fire, a boiler explosion and limits on Black travelers.",unchecked
 Palestine,,6,137-002 137-004 137-008 137-011 137-012 137-013,"6 records, 1923-1947: war, strike or labor",unchecked
 "Rangoon, Burma",Rangoon,6,140-001 140-002 140-003 140-009 140-012 140-013,"6 records, 1929-1948: war, crime",unchecked
-"Sierra Nevada, California","Eastern Sierra Nevada, California; Sierra; Sierra Nevada",6,27-032 27-040 27-041 27-042 27-043 27-045,"6 records, 1864-1868: money, new technology",unchecked
-"Tlemcen, Algeria",Tlemcen,6,131-003 131-005 131-007 131-008 131-009 131-012,"6 records, 1886-1907: new technology, ceremony or fame",unchecked
-"Woosung, China",Woosung; Woosung (Wusong),6,54-002 54-004 54-007 54-008 54-009 54-010,"6 records, 1876-1877: politics or law, new technology",unchecked
-"Yokohama, Japan",Yokohama,6,56-001 56-002 56-004 56-005 56-007 56-008,"6 records, -1873: opening, ceremony or fame",unchecked
-"Asunción, Paraguay","Asuncion; Asuncion, Paraguay; Asunción",5,125-001 125-002 125-004 86-012 86-013,"5 records, 1861-2009: daily life, safety",unchecked
-"Dalkey, County Dublin",Dalkey,5,37-011 37-012 37-013 37-014 37-015,"5 records, 1843-1854: new technology, opening",unchecked
-"Deutsch-Wagram, Austria",Deutsch-Wagram,5,50-004 50-005 50-006 50-007 50-008,"5 records, 1837-1838: new technology, opening",unchecked
-"Harrisburg, Texas",Harrisburg,5,01-001 01-007 01-024 01-026 02-014,"5 records, 1852-1863: new technology, ceremony or fame",unchecked
-"Hobart, Tasmania",Hobart,5,61-008 61-017 61-024 61-032 61-034,"5 records, 1876-2014: opening, wreck",unchecked
+"Tlemcen, Algeria",Tlemcen,6,131-003 131-005 131-007 131-008 131-009 131-012,"Hard-won mountain line of the 1880s: tunnels, a tested cascade bridge, labour trouble and official visits.",unchecked
+"Woosung, China",Woosung; Woosung (Wusong),6,54-002 54-004 54-007 54-008 54-009 54-010,"Far end of the 1876 railway from Shanghai, sold to the Chinese government and taken apart in 1877.",unchecked
+"Yokohama, Japan",Yokohama,6,56-001 56-002 56-004 56-005 56-007 56-008,"Port end of Japan's first railway, opened in stages in 1872 despite a storm.",unchecked
+"Asunción, Paraguay","Asuncion; Asuncion, Paraguay; Asunción",5,125-001 125-002 125-004 86-012 86-013,"Start of Paraguay's railway in 1861, a station ball, and the Lake Train that stopped in 2009.",unchecked
+"Deutsch-Wagram, Austria",Deutsch-Wagram,5,50-004 50-005 50-006 50-007 50-008,Destination of Austria's first official steam run in 1837 and its first scheduled passenger train in 1838.,unchecked
+"Harrisburg, Texas",Harrisburg,5,01-001 01-007 01-024 01-026 02-014,Home of an early Texas locomotive in 1852 and a railroad that competed with a Houston rival.,unchecked
+"Hobart, Tasmania",Hobart,5,61-008 61-017 61-024 61-032 61-034,"Main Line railway opened in 1876, a deadly 1916 express wreck and the last regular passenger train.",unchecked
 "King's Cross, London",King's Cross; London King's Cross,5,158-009 165-005 33-003 33-021 33-025,"5 records, 1851-1934: opening, speed or race",unchecked
-"Lowell, Massachusetts",Lowell,5,15-003 15-004 15-005 15-006 163-003,"5 records, 1835-1850: new technology, opening",unchecked
+"Lowell, Massachusetts",Lowell,5,15-003 15-004 15-005 15-006 163-003,"Boston and Lowell opening in 1835, engine contests in 1850 and Charles Dickens's first American train ride.",unchecked
 "Mandalay, Burma",Mandalay,5,140-001 140-002 140-003 140-004 140-009,"5 records, 1930-1951: war, crime",unchecked
-"Mullingar, County Westmeath",Mullingar,5,37-019 37-024 37-026 37-028 37-035,"5 records, 1845-1855: opening, town growth",unchecked
-"New Orleans, Louisiana",New Orleans,5,01-005 01-011 01-033 11-012 11-020,"5 records, 1857-1861: opening, ceremony or fame",unchecked
-Samarkand,,5,144-001 144-002 144-003 144-005 144-006,"5 records, 1879-1901: new technology, opening",unchecked
+"Mullingar, County Westmeath",Mullingar,5,37-019 37-024 37-026 37-028 37-035,"Reached from Dublin in 1848; junction for Longford, with wool-fair trains and early station gas lamps.",unchecked
+"New Orleans, Louisiana",New Orleans,5,01-005 01-011 01-033 11-012 11-020,"The goal or connecting point for lines from Texas, Mississippi and Alabama between 1857 and 1861.",unchecked
+"New York City, New York",New York; New York City,5,01-015 15-008 169-013 27-050 33-029,"5 records, 1851-1895: oddity or humor, money",unchecked
+"Newcastle upon Tyne, England",Newcastle; Newcastle upon Tyne,5,153-009 165-003 165-004 165-008 33-002,Queen Victoria opened its station in 1850; also Gladstone's 1880 crowds and a 1912 strike.,unchecked
+Samarkand,,5,144-001 144-002 144-003 144-005 144-006,Reached by the Trans-Caspian railway in 1888 and its end point until the 1898 extension.,unchecked
 "Santiago, Chile",Santiago,5,110-001 110-002 123-001 86-002 86-009,"5 records, 1852-1986: ceremony or fame, opening",unchecked
 Scotland,,5,153-003 153-005 153-026 153-027 153-028,"5 records, 1890-1891: strike or labor, crime",unchecked
-"Semmering, Austria",Semmering,5,50-014 50-017 50-019 50-022 50-023,"5 records, 1844-1854: opening, ceremony or fame",unchecked
+"Semmering, Austria",Semmering,5,50-014 50-017 50-019 50-022 50-023,"Mountain railway by Karl von Ghega, with an 1851 engine contest, opening in 1854 and many worker deaths.",unchecked
 "Seoul, Korea",Seoul,5,120-011 150-006 150-007 150-008 150-009,"5 records, 1897-1917: politics or law, money",unchecked
 "St. Petersburg, Russia",St. Petersburg,5,145-002 72-003 72-006 72-007 72-011,"5 records, 1837-1912: opening, money",unchecked
-"Woodlands, Singapore",Woodlands,5,74-004 74-005 74-011 74-012 74-013,"5 records, 1903-1926: opening, town growth",unchecked
-"Aberdeen, Scotland",Aberdeen,4,157-004 158-001 158-002 165-002,"4 records, 1848-1895: speed or race, rivalry",unchecked
-"Albany, New York",Albany,4,15-001 15-002 151-014 16-009,"4 records, 1831-1888: new technology, ceremony or fame",unchecked
-Algeria,,4,131-011 131-015 131-016 131-017,"4 records, 1879-1911: money, politics or law",unchecked
+Tasmania,,5,61-014 61-022 61-026 61-027 61-033,"Island-wide railway changes: government takeover in 1890, early Garratt and diesel engines, and TasRail in 2009.",unchecked
+"Woodlands, Singapore",Woodlands,5,74-004 74-005 74-011 74-012 74-013,"Ferry point for Johor from 1903, then the causeway trains of 1923 and floods in 1926.",unchecked
+"Aberdeen, Scotland",Aberdeen,4,157-004 158-001 158-002 165-002,Finish line of the 1895 races from London; rough seas put Queen Victoria on a train in 1848.,unchecked
+"Albany, New York",Albany,4,15-001 15-002 151-014 16-009,"Early De Witt Clinton runs in 1831, an 1877 strike and Owney the mail-train dog.",unchecked
+Algeria,,4,131-011 131-015 131-016 131-017,"Troubles of the western Algerian railway company, plus stations refusing goods in 1911.",unchecked
 "Auckland, New Zealand",Auckland,4,173-002 173-004 173-006 173-009,"4 records, 1910-1937: animals, oddity or humor",unchecked
 "Bac-Lé, Tonkin",Bac-Lé,4,96-012 96-013 96-014 96-015,"4 records, 1892-1893: crime, money",unchecked
 "Baltimore, Maryland",Baltimore,4,14-002 14-007 14-013 157-006,"4 records, 1830-1865: war, politics or law",unchecked
@@ -75,41 +79,51 @@ Algeria,,4,131-011 131-015 131-016 131-017,"4 records, 1879-1911: money, politic
 "Boston, Massachusetts",Boston,4,15-003 15-004 15-005 163-003,"4 records, 1835-1850: opening, new technology",unchecked
 Burma,,4,140-007 140-008 140-011 75-001,"4 records, 1898-1942: money, strike or labor",unchecked
 "Calais, France",Calais,4,137-003 158-006 158-007 158-008,"4 records, 1927-1930: speed or race, rivalry",unchecked
+"Central station, Sydney, New South Wales",Central station,4,62-017 62-020 62-021 62-038,"4 records, 1906-2024: opening, town growth",unchecked
 England,,4,116-003 153-006 153-012 153-020,"4 records, 1850-1887: strike or labor, crime",unchecked
 "Gotthard tunnel, Switzerland","Gotthard Tunnel, Switzerland; Gotthard tunnel; summit tunnel",4,106-003 99-007 99-008 99-009,"4 records, 1879-1882: opening, safety",unchecked
 "Hanoi, Tonkin",Hanoi,4,96-011 96-016 96-017 96-018,"4 records, 1891-1893: oddity or humor, opening",unchecked
+"Heidelberg, Germany",Heidelberg,4,102-007 97-001 97-002 97-003,"4 records, 1840-1900: new technology, oddity or humor",unchecked
 India,,4,140-007 140-011 155-003 58-031,"4 records, 1872-1939: money, strike or labor",unchecked
 "Johor Bahru, Johor",Johor Bahru,4,74-007 74-011 74-012 74-013,"4 records, 1909-1926: opening, new technology",unchecked
+"Karlsruhe, Germany","Karlsruhe; Karlsruhe station, Baden",4,102-016 97-001 97-003 97-004,"4 records, 1840-1900: crime, money",unchecked
 "Linz, Austria",Linz,4,50-001 50-002 50-024 50-025,"4 records, 1832-1860: opening, animals",unchecked
 "Madras, India",Madras,4,167-004 58-019 58-020 58-024,"4 records, 1847-1917: daily life, rights and discrimination",unchecked
-"Manchester, England",Manchester,4,102-007 32-011 32-021 32-024,"4 records, 1840-1900: politics or law, new technology",unchecked
 "Marshall, Texas",Marshall,4,01-031 01-032 01-033 01-040,"4 records, 1858-1859: money, politics or law",unchecked
+"Melbourne, Victoria",Melbourne,4,61-001 61-009 61-019 62-014,"4 records, 1854-1908: opening, politics or law",unchecked
 "Montego Bay, Jamaica",Montego Bay,4,128-018 128-019 87-001 87-006,"4 records, 1845-1957: wreck, safety",unchecked
+"Nashville, Tennessee",Nashville,4,11-009 11-017 11-021 151-013,"4 records, 1861-1877: war, politics or law",unchecked
+"Oakland, California",Oakland,4,163-004 27-002 27-027 27-028,"4 records, 1869-1882: ceremony or fame, opening",unchecked
 "Petersburg, Virginia",Petersburg,4,09-008 10-004 10-012 10-013,"4 records, 1861-1864: wreck, safety",unchecked
 "Pontevedra, Spain",Pontevedra,4,107-001 107-002 107-003 107-004,"4 records, 1884-1899: ceremony or fame, opening",unchecked
+"Promontory Summit, Utah","Promontory Summit; Promontory Summit, Utah Territory",4,27-001 27-053 27-054 27-057,"4 records, 1869: ceremony or fame, opening",unchecked
 "Puente Alto, Chile",Puente Alto,4,123-001 123-002 123-003 123-004,"4 records, 1889-1938: politics or law, daily life",unchecked
 "Redondela, Spain",Redondela,4,107-002 107-005 107-007 107-009,"4 records, 1876-1884: opening, ceremony or fame",unchecked
 "Richmond, Texas",Richmond,4,01-007 01-025 02-010 02-015,"4 records, 1856-1864: wreck, daily life",unchecked
 "Seymour, Indiana",Seymour,4,23-006 23-008 23-010 23-011,"4 records, 1866-1868: crime, politics or law",unchecked
 "Siparia, Trinidad",Siparia,4,128-006 128-007 128-008 128-010,"4 records, 1913-1922: opening, weather or disaster",unchecked
+"Slough, England",Slough,4,165-001 31-008 32-014 32-018,"4 records, 1838-1845: ceremony or fame, new technology",unchecked
 "Summit Tunnel, Donner Pass, California",Summit Tunnel; Tunnel 6; summit tunnel,4,27-036 27-041 27-042 27-043,"4 records, 1866-1867: new technology, oddity or humor",unchecked
 "Taipei, Taiwan",Taipei,4,120-003 120-012 150-001 150-002,"4 records, 1895-1948: oddity or humor, safety",unchecked
 "Tanjong Pagar station, Singapore",,4,74-014 74-015 74-017 74-018,"4 records, 1932-2011: ceremony or fame, politics or law",unchecked
-Tasmania,,4,61-014 61-026 61-027 61-033,"4 records, 1890-2009: money, politics or law",unchecked
 "Tel Aviv, Israel",Tel Aviv,4,137-015 77-004 77-005 77-006,"4 records, 1949-2023: opening, ceremony or fame",unchecked
 Texas,,4,02-017 06-019 06-021 06-022,"4 records, 1865-1945: war, rights and discrimination",unchecked
+"Thana, India",Tannah; Thana,4,58-001 58-003 58-005 58-006,"4 records, 1850-1853: ceremony or fame, opening",unchecked
+"Victoria station, London","Victoria station; Victoria, London",4,165-010 33-015 33-018 33-023,"4 records, 1859-1901: opening, rivalry",unchecked
 "Albury, New South Wales",Albury,3,62-014 62-033 62-034,"3 records, 1883-1982: opening, new technology",unchecked
 "Alexandria, Egypt",Alexandria,3,130-005 130-008 89-007,"3 records, 1905-1906: safety, daily life",unchecked
+"Amritsar, Punjab",Amritsar,3,58-011 58-017 58-029,"3 records, 1862-1868: opening, town growth",unchecked
 "Ann Arbor, Michigan",Ann Arbor,3,169-004 169-009 169-016,"3 records, 1888-1898: oddity or humor, wreck",unchecked
 "Bangkok, Thailand",Bangkok,3,140-005 179-001 74-010,"3 records, -1961: wreck, animals",unchecked
 Barbados,,3,128-011 128-015 128-016,"3 records, 1877-1916: money, ceremony or fame",unchecked
 "Belfast, Ireland",Belfast,3,37-017 37-022 37-033,"3 records, 1839-1855: new technology, opening",unchecked
 "Berlin, Germany",Berlin,3,101-006 101-018 97-007,"3 records, 1891-1900: money, crime",unchecked
 "Berwick, England",Berwick,3,165-003 165-004 165-008,"3 records, 1849-1880: ceremony or fame, weather or disaster",unchecked
+"Bhore Ghat, India",Bhore Ghat; Bhore Ghaut,3,58-002 58-014 58-026,"3 records, 1863-1869: opening, wreck",unchecked
 "Broad Street, Ottawa",Broad Street,3,68-001 68-005 68-008,"3 records, 1887-1920: daily life, opening",unchecked
 "Broken Hill, New South Wales",Broken Hill,3,62-019 62-026 62-035,"3 records, 1915-1989: daily life, crime",unchecked
 "Bukit Timah, Singapore",Bukit Timah,3,74-004 74-008 74-016,"3 records, 1903-1966: opening, weather or disaster",unchecked
-"Central station, Sydney, New South Wales",,3,62-017 62-020 62-021,"3 records, 1906-1921: opening, town growth",unchecked
+"Carlisle, England",Carlisle,3,165-007 165-012 31-006,"3 records, 1836-1879: politics or law, ceremony or fame",unchecked
 "Coalfield Station, Virginia","Coalfield, Virginia",3,10-007 10-008 10-010,"3 records, 1863-1864: wreck, oddity or humor",unchecked
 "Cypress, Texas",,3,01-013 01-014 01-036,"3 records, 1856-1857: daily life, town growth",unchecked
 "Delhi, India",Delhi,3,58-008 58-015 58-016,"3 records, 1855-1867: opening, money",unchecked
@@ -120,7 +134,6 @@ Barbados,,3,128-011 128-015 128-016,"3 records, 1877-1916: money, ceremony or fa
 "Ffestiniog, Wales",Ffestiniog,3,33-009 33-032 33-040,"3 records, 1856-1869: daily life, opening",unchecked
 "Guadalajara, Jalisco",Guadalajara,3,71-003 71-007 71-012,"3 records, 1926-1955: wreck, crime",unchecked
 "Gänserndorf, Austria",Gänserndorf,3,50-008 50-010 50-020,"3 records, 1838-1852: opening, safety",unchecked
-"Heidelberg, Germany",Heidelberg,3,97-001 97-002 97-003,"3 records, 1840-1843: money, new technology",unchecked
 Indiana,,3,14-003 23-007 23-009,"3 records, 1865-1868: crime, ceremony or fame",unchecked
 "Indianapolis, Indiana",Indianapolis,3,14-004 151-017 151-024,"3 records, 1865-1894: strike or labor, ceremony or fame",unchecked
 "Invercargill, New Zealand",Invercargill,3,158-004 173-005 176-002,"3 records, 1905-1924: animals, oddity or humor",unchecked
@@ -128,47 +141,43 @@ Indiana,,3,14-003 23-007 23-009,"3 records, 1865-1868: crime, ceremony or fame",
 Jerusalem,,3,77-004 77-005 77-007,"3 records, 1892-2018: ceremony or fame, opening",unchecked
 Johor,,3,74-005 74-010 74-018,"3 records, 1903-2011: opening, town growth",unchecked
 "Kantara, Egypt",Kantara,3,130-003 137-005 137-014,"3 records, 1930-1948: war, new technology",unchecked
-"Karlsruhe, Germany",Karlsruhe,3,97-001 97-003 97-004,"3 records, 1840-1880: money, new technology",unchecked
 "Karuizawa, Japan",Karuizawa,3,56-020 56-028 56-041,"3 records, 1893-1912: safety, opening",unchecked
 "Keelung, Taiwan",Keelung,3,120-003 120-004 120-012,"3 records, 1895-1924: war, oddity or humor",unchecked
 "Kingston, Jamaica",Kingston,3,128-017 128-018 87-001,"3 records, 1845-1938: opening, ceremony or fame",unchecked
 "Kobe, Japan",Kobe,3,56-009 56-018 56-025,"3 records, 1874-1899: opening, new technology",unchecked
 "Limache, Chile",Limache,3,110-003 86-004 86-009,"3 records, 1854-1986: wreck, safety",unchecked
-"Liverpool, Britain",Liverpool,3,31-001 31-002 32-030,"3 records, 1830-1846: ceremony or fame, new technology",unchecked
 "Louisville, Kentucky",Louisville,3,11-009 11-014 151-007,"3 records, 1861-1877: politics or law, war",unchecked
 "Madrid, Spain",Madrid,3,48-002 48-003 48-005,"3 records, 1851-1912: opening, ceremony or fame",unchecked
+"Mannheim, Germany",Mannheim,3,102-007 97-001 97-002,"3 records, 1840-1900: new technology, oddity or humor",unchecked
 "Manzhouli, China",Manzhouli,3,120-007 120-009 120-015,"3 records, 1932-1933: war, politics or law",unchecked
-"Melbourne, Victoria",Melbourne,3,61-001 61-009 61-019,"3 records, 1854-1908: politics or law, opening",unchecked
 "Moscow, Russia",Moscow,3,72-002 72-006 72-013,"3 records, 1871-1906: politics or law, strike or labor",unchecked
+"Multan, Punjab",Multan,3,58-011 58-017 58-029,"3 records, 1862-1868: opening, town growth",unchecked
 "Mönchenstein, Switzerland",Mönchenstein; Mönchenstein (Münchenstein),3,95-001 95-002 95-003,"3 records, 1891: wreck, safety",unchecked
 "Mürzzuschlag, Austria",Mürzzuschlag,3,50-014 50-017 50-021,"3 records, 1844-1853: opening, ceremony or fame",unchecked
-"Nashville, Tennessee",Nashville,3,11-009 11-017 11-021,"3 records, 1861-1862: war, politics or law",unchecked
 New South Wales,,3,62-027 62-037 62-040,"3 records, 1943-2021: new technology, ceremony or fame",unchecked
-"Newcastle, England",Newcastle,3,165-003 165-004 165-008,"3 records, 1849-1880: ceremony or fame, weather or disaster",unchecked
-"Oakland, California",Oakland,3,27-002 27-027 27-028,"3 records, 1869: opening, ceremony or fame",unchecked
 "Ottawa, Ontario",Ottawa,3,168-003 68-003 68-004,"3 records, 1891-1897: safety, ceremony or fame",unchecked
 "Parramatta, New South Wales",Parramatta,3,62-001 62-009 62-010,"3 records, 1850-1855: ceremony or fame, opening",unchecked
 "Philadelphia, Pennsylvania",Philadelphia,3,14-006 16-018 16-019,"3 records, 1861-1899: politics or law, money",unchecked
 "Porriño, Spain",Porriño,3,107-007 107-009 107-018,"3 records, 1876-1920: opening, weather or disaster",unchecked
 "Port of Spain, Trinidad",Port of Spain,3,128-006 128-008 128-010,"3 records, 1913-1922: opening, daily life",unchecked
-"Promontory Summit, Utah",Promontory Summit,3,27-053 27-054 27-057,"3 records, 1869: ceremony or fame, speed or race",unchecked
+"Redfern, Sydney",Redfern,3,62-001 62-004 62-008,"3 records, 1855-1894: safety, opening",unchecked
 "Salzburg, Austria",Salzburg,3,102-024 50-024 50-025,"3 records, 1858-1895: opening, crime",unchecked
 "San Jose, California",San Jose,3,27-019 27-020 27-023,"3 records, 1864-1866: opening, ceremony or fame",unchecked
 "Sandy Point, Texas",Sandy Point,3,01-008 01-010 02-002,"3 records, 1856-1861: money, town growth",unchecked
-"Shimbashi, Tokyo, Japan","Shimbashi; Shimbashi Station, Tokyo",3,56-001 56-003 56-005,"3 records, 1872-1873: opening, oddity or humor",unchecked
 Singapore,,3,74-007 74-009 74-010,"3 records, 1909-1918: opening, money",unchecked
-"Slough, England",Slough,3,165-001 32-014 32-018,"3 records, 1842-1845: ceremony or fame, new technology",unchecked
 "Taranaki, New Zealand",Taranaki,3,173-001 173-003 173-007,"3 records, 1883-1944: animals, oddity or humor",unchecked
-"Thana, India",Tannah; Thana,3,58-003 58-005 58-006,"3 records, 1850-1852: ceremony or fame, new technology",unchecked
 "The Cascades, Columbia River, Washington","The Cascades; The Cascades, Columbia River, Washington side",3,27-010 27-011 27-013,"3 records, 1851-1863: opening, animals",unchecked
 "Tianjin, China",Tianjin,3,113-001 113-002 113-003,"3 records, 1884-1892: wreck, safety",unchecked
 "Toledo, Ohio",Toledo,3,16-009 23-001 23-005,"3 records, 1836-1888: animals, oddity or humor",unchecked
 "Tui, Spain",Tuy,3,107-009 107-014 107-015,"3 records, 1878-1886: opening, money",unchecked
 "Usui Pass, Japan",Usui Pass,3,56-020 56-028 56-041,"3 records, 1893-1912: safety, opening",unchecked
-"Victoria, London",,3,33-015 33-018 33-023,"3 records, 1859-1862: opening, rivalry",unchecked
+"Utica, New York",Utica,3,15-002 159-002 16-002,"3 records, 1831-1904: ceremony or fame, rivalry",unchecked
 "Virginia City, Nevada",Virginia City,3,27-046 27-047 27-048,"3 records, 1868-1869: money, strike or labor",unchecked
+"Washington, D.C.","Washington; Washington, District of Columbia",3,04-004 14-007 14-011,"3 records, 1861-1894: politics or law, strike or labor",unchecked
 "Wellington, New Zealand",Wellington,3,173-003 173-009 173-019,"3 records, 1919-1944: wreck, safety",unchecked
 "Yokokawa, Japan",Yokokawa,3,56-020 56-028 56-041,"3 records, 1893-1912: safety, opening",unchecked
+"York, England",York,3,165-008 32-043 33-021,"3 records, 1849-1880: politics or law, ceremony or fame",unchecked
+"Adelaide, South Australia",Adelaide,2,173-010 64-001,"2 records, 1856-1895: ceremony or fame, animals",unchecked
 "Airolo, Switzerland",Airolo,2,99-007 99-009,"2 records, 1880-1882: ceremony or fame, new technology",unchecked
 "Alameda County, California",,2,27-022 27-025,"2 records, 1868-1869: weather or disaster, money",unchecked
 "Alleyton, Texas",,2,02-012 02-014,"2 records, 1862-1863: wreck, animals",unchecked
@@ -180,19 +189,21 @@ Andijan,,2,144-003 144-005,"2 records, 1888-1898: opening",unchecked
 "Ban Klap, Siam",Ban Klap,2,140-006 179-001,"2 records, -1908: animals, wreck",unchecked
 "Barcelona, Spain",Barcelona,2,147-001 48-001,"2 records, 1848-1929: oddity or humor, opening",unchecked
 "Beaumont, Texas",Beaumont,2,01-005 02-013,"2 records, 1857-1863: opening, ceremony or fame",unchecked
+"Bellevue, Meudon, France","Bellevue, Meudon",2,40-004 40-005,"2 records, 1842-1843: wreck, ceremony or fame",unchecked
 "Benbrook, Texas","Ben Brook (Benbrook) station, Texas; Ben Brook (Benbrook), Texas",2,04-008 04-009,"2 records, 1887: crime, money",unchecked
 "Bern, Switzerland",Bern,2,95-003 95-006,"2 records, 1891-1899: safety, politics or law",unchecked
 "Bernhardsthal, Austria",Bernhardsthal,2,50-009 50-027,"2 records, 1838-1872: oddity or humor, daily life",unchecked
-"Bhore Ghat, India",Bhore Ghat,2,58-014 58-026,"2 records, 1863-1865: opening, ceremony or fame",unchecked
 "Birmingham, Britain",Birmingham,2,32-037 32-038,"2 records, 1846: money, fraud or scandal",unchecked
 "Boerne, Texas",Boerne,2,04-014 04-015,"2 records, 1887: opening, town growth",unchecked
 "Bray, Ireland",Bray,2,37-015 37-030,"2 records, 1854: new technology, opening",unchecked
 "Brazoria County, Texas",,2,01-008 01-010,"2 records, 1856-1859: money, town growth",unchecked
 "Brazos River, Texas",Brazos; Brazos River,2,01-008 01-022,"2 records, 1839-1856: money, town growth",unchecked
+"Bregenz, Austria","Bregenz; Bregenz, Vorarlberg",2,102-031 177-003,"2 records, 1893-2023: politics or law, town growth",unchecked
 "Bridgetown, Barbados",Bridgetown,2,128-012 128-013,"2 records, 1881-1883: opening, wreck",unchecked
 "Brighton, Tasmania",Brighton,2,61-012 61-034,"2 records, 1886-2014: wreck, politics or law",unchecked
 "Brisbane, Queensland",Brisbane,2,116-005 63-002,"2 records, 1893-1947: weather or disaster, wreck",unchecked
 British India,,2,58-033 58-034,"2 records, 1875-1885: daily life, rights and discrimination",unchecked
+"Bromsgrove, England","Bromsgrove; Bromsgrove, Worcestershire",2,165-006 32-003,"2 records, 1840-1852: new technology, ceremony or fame",unchecked
 "Buffalo, New York",,2,151-004 157-004,"2 records, 1877-1895: strike or labor, crime",unchecked
 "Burnie, Tasmania",Burnie,2,61-016 61-017,"2 records, 1900-1901: opening, town growth",unchecked
 "Cahors, France",Cahors,2,94-001 96-010,"2 records, 1885-1911: crime, oddity or humor",unchecked
@@ -203,14 +214,15 @@ California,,2,102-025 116-006,"2 records, 1894-1895: money, rivalry",unchecked
 "Campiglia Marittima, Italy",Campiglia Marittima,2,178-002 47-001,"2 records, 1953-1961: animals, daily life",unchecked
 "Cancun, Mexico",Cancun,2,71-016 71-017,"2 records, 2023: daily life, opening",unchecked
 "Cape Town, South Africa",Cape Town,2,88-002 88-005,"2 records, 1885-1905: opening, town growth",unchecked
-"Carlisle, England",Carlisle,2,165-007 165-012,"2 records, 1879: politics or law, ceremony or fame",unchecked
 "Carril, Spain",Carril,2,107-004 107-017,"2 records, 1873-1899: opening, daily life",unchecked
 "Carson City, Nevada",Carson City,2,27-046 27-047,"2 records, 1868-1869: money, strike or labor",unchecked
 Ceylon,,2,139-003 139-004,"2 records, 1867-1913: opening, weather or disaster",unchecked
 "Chaudiere, Ottawa",Chaudiere,2,68-001 68-002,"2 records, 1887-1888: opening, town growth",unchecked
+"Chester, England",Chester,2,165-012 32-039,"2 records, 1847-1879: politics or law, ceremony or fame",unchecked
 China,,2,120-017 140-012,"2 records, 1936-1939: money, war",unchecked
 "Christiania, Norway",Christiania,2,146-005 146-006,"2 records, 1908-1921: wreck, opening",unchecked
 "Cisco, California",Cisco,2,27-037 27-040,"2 records, 1866-1867: weather or disaster, strike or labor",unchecked
+"Ciudad Juarez, Chihuahua",Juarez,2,112-001 71-002,"2 records, 1910-1914: crime, war",unchecked
 "Clarksville, Tennessee",Clarksville,2,11-007 11-008,"2 records, 1861: daily life, ceremony or fame",unchecked
 "Clear Creek bridge, Texas",Clear Creek bridge,2,02-005 02-006,"2 records, 1861: wreck, weather or disaster",unchecked
 "Cleveland, Ohio",Cleveland,2,14-003 14-005,"2 records, 1864-1865: ceremony or fame, safety",unchecked
@@ -235,6 +247,7 @@ China,,2,120-017 140-012,"2 records, 1936-1939: money, war",unchecked
 "Eagle Ford, Texas",Eagle Ford,2,03-003 03-004,"2 records, 1878: crime",unchecked
 "Euston, London",Euston,2,158-010 33-025,"2 records, 1863-1888: speed or race, rivalry",unchecked
 "Fairmont, West Virginia",Fairmont,2,10-017 10-018,"2 records, 1863: war, new technology",unchecked
+"Frejus / Mont Cenis tunnel, Italy",Frejus / Mont Cenis tunnel; Mont Cenis tunnel,2,103-003 103-004,"2 records, 1865-1871: opening, ceremony or fame",unchecked
 "Galveston Bay bridge, Texas","Galveston bridge, Texas",2,01-028 02-004,"2 records, 1860-1865: opening, ceremony or fame",unchecked
 "Gloggnitz, Austria",Gloggnitz,2,50-013 50-017,"2 records, 1842-1848: opening, ceremony or fame",unchecked
 "Gordon, Texas","Gordon; Gordon station, Texas",2,04-006 04-007,"2 records, 1886-1887: crime, money",unchecked
@@ -245,11 +258,13 @@ China,,2,120-017 140-012,"2 records, 1936-1939: money, war",unchecked
 "Harden, New South Wales",Harden,2,62-005 62-006,"2 records, 1898-1948: wreck, crime",unchecked
 "Havana, Cuba",Havana,2,87-008 87-009,"2 records, 1837-1902: opening, money",unchecked
 "Hawera, New Zealand",Hawera,2,173-003 173-007,"2 records, 1937-1944: animals, wreck",unchecked
+"Hawkesbury River, New South Wales","Hawkesbury River; Hawkesbury River, Brooklyn, New South Wales",2,62-016 62-039,"2 records, 1887-1889: opening, ceremony or fame",unchecked
 "Hohenau, Austria",Hohenau,2,50-010 50-011,"2 records, 1839: opening",unchecked
 "Hoosac Tunnel, Massachusetts",Hoosac Tunnel,2,16-011 16-012,"2 records, 1873-1875: new technology, opening",unchecked
 "Hornellsville, New York",Hornellsville,2,151-009 151-018,"2 records, 1877: strike or labor",unchecked
 "Howrah, India",Howrah,2,58-007 58-008,"2 records, 1854-1855: opening, money",unchecked
 "Innsbruck, Tyrol",Innsbruck,2,102-021 98-004,"2 records, 1884-1900: crime, fraud or scandal",unchecked
+"Itozaki, Hiroshima",Itozaki (Mihara),2,56-021 56-023,"2 records, 1894-1895: war, opening",unchecked
 "Jersey City, New Jersey",,2,16-008 16-014,"2 records, 1870-1890: speed or race, ceremony or fame",unchecked
 "Jinzhou, China",Jinzhou,2,120-006 120-008,"2 records, 1932: safety, war",unchecked
 Johor Causeway,,2,74-011 74-012,"2 records, 1923: opening, new technology",unchecked
@@ -261,14 +276,16 @@ Johor Causeway,,2,74-011 74-012,"2 records, 1923: opening, new technology",unche
 "Konkoita, Thailand",Konkoita,2,75-002 75-004,"2 records, 1943-1947: war, ceremony or fame",unchecked
 "Kotri, Pakistan",Kotri,2,58-010 58-021,"2 records, 1858-1861: opening, ceremony or fame",unchecked
 "Kumasi, Gold Coast",Kumasi,2,132-001 132-007,"2 records, 1903-1925: opening, ceremony or fame",unchecked
+"Lahore, Punjab",Lahore,2,58-011 58-017,"2 records, 1862-1865: opening, town growth",unchecked
 "Lake Baikal, Siberia",Lake Baikal,2,72-007 72-008,"2 records, 1901-1904: opening, money",unchecked
 Lake Erie,,2,15-002 15-008,"2 records, 1831-1851: ceremony or fame, rivalry",unchecked
 "Lamoricière, Algeria",Lamoricière,2,131-006 131-007,"2 records, 1888-1889: opening, daily life",unchecked
 "Lancashire, England",Lancashire,2,153-002 176-001,"2 records, 1911-1913: strike or labor, animals",unchecked
 "Las Piedras, Uruguay",Las Piedras,2,125-005 125-006,"2 records, 1867-1869: new technology, opening",unchecked
+"Leipzig, Germany","Leipzig; Leipzig, Saxony",2,101-002 101-015,"2 records, 1893-1906: daily life, oddity or humor",unchecked
 "Lima, Peru",Lima,2,86-003 86-010,"2 records, 1851-1869: money, opening",unchecked
 "Lithgow, New South Wales",,2,62-012 62-018,"2 records, 1869-1910: opening, new technology",unchecked
-"Liverpool, England",Liverpool,2,153-017 32-024,"2 records, 1845-1911: politics or law, strike or labor",unchecked
+"Llay-Llay, Chile",Llai-Llai; Llay-Llay,2,110-001 86-002,"2 records, 1863: opening, ceremony or fame",unchecked
 "Longford, Ireland",Longford,2,37-019 37-035,"2 records, 1845-1855: money, politics or law",unchecked
 "Longford, Tasmania",,2,61-002 61-007,"2 records, 1866-1874: daily life, rivalry",unchecked
 "Lorient, Morbihan",Lorient,2,91-001 91-002,"2 records, 1862: opening, ceremony or fame",unchecked
@@ -278,8 +295,7 @@ Lake Erie,,2,15-002 15-008,"2 records, 1831-1851: ceremony or fame, rivalry",unc
 "Luque, Paraguay",Luque,2,125-003 86-012,"2 records, 1861: opening, ceremony or fame",unchecked
 "Lydda, Palestine",Lydda,2,137-010 77-001,"2 records, 1936-1945: war, crime",unchecked
 "Maipo canyon, Chile",Maipo canyon,2,123-002 123-003,"2 records, 1914-1937: opening, war",unchecked
-"Manchester, Britain",Manchester,2,31-002 32-030,"2 records, 1830-1846: opening, ceremony or fame",unchecked
-"Mannheim, Germany",Mannheim,2,97-001 97-002,"2 records, 1840: money, new technology",unchecked
+"Marseille, France",Marseille; Marseilles,2,139-005 96-012,"2 records, 1892-1936: money, politics or law",unchecked
 "Martinsburg, West Virginia",Martinsburg,2,09-009 151-001,"2 records, 1861-1877: war, oddity or humor",unchecked
 "Mesquite, Texas",Mesquite,2,03-004 03-005,"2 records, 1878: crime, money",unchecked
 Mexico,,2,116-001 71-006,"2 records, 1881-1945: wreck, weather or disaster",unchecked
@@ -290,14 +306,12 @@ Miño bridge,,2,107-014 107-015,"2 records, 1885-1886: safety, new technology",u
 "Monongahela River, West Virginia",Monongahela,2,10-017 10-018,"2 records, 1863: war, new technology",unchecked
 "Montgomery, Alabama",Montgomery,2,11-020 11-022,"2 records, 1861-1862: opening, weather or disaster",unchecked
 "Montreux, Switzerland",Montreux,2,95-005 95-006,"2 records, 1899-1901: opening, new technology",unchecked
-Multan,,2,58-017 58-029,"2 records, 1865-1868: opening",unchecked
+"Motherwell, Scotland","Motherwell; Motherwell, Lanarkshire",2,153-004 165-012,"2 records, 1879-1891: strike or labor, politics or law",unchecked
 "Munich, Bavaria",Munich,2,102-020 97-007,"2 records, 1891-1900: crime, money",unchecked
 "Nam Tok, Thailand",Nam Tok,2,75-004 75-005,"2 records, 1947-1958: wreck, safety",unchecked
 "New Albany, Indiana",New Albany,2,23-011 23-012,"2 records, 1868: crime, politics or law",unchecked
 "New Plymouth, New Zealand",New Plymouth,2,173-003 173-006,"2 records, 1937-1944: animals, wreck",unchecked
-New York,,2,27-050 33-029,"2 records, 1864-1868: daily life, oddity or humor",unchecked
 New York City,,2,164-003 164-005,"2 records, 1926-1952: ceremony or fame, money",unchecked
-"New York, New York",New York,2,01-015 169-013,"2 records, 1858-1895: money, rivalry",unchecked
 "Newcastle, New South Wales",Newcastle,2,62-016 62-029,"2 records, 1889-1964: opening, ceremony or fame",unchecked
 Nigeria,,2,132-004 132-005,"2 records, 1941-1950: safety, politics or law",unchecked
 "North Adams, Massachusetts",,2,16-011 16-012,"2 records, 1873-1875: new technology, opening",unchecked
@@ -310,15 +324,18 @@ Norway,,2,146-004 146-007,"2 records, 1943-1944: war, politics or law",unchecked
 "Ourense, Spain",Ourense,2,107-003 107-012,"2 records, 1881-1884: rivalry, oddity or humor",unchecked
 "Parkes, New South Wales",Parkes,2,62-026 62-035,"2 records, 1937-1989: daily life, new technology",unchecked
 "Pavlovsk, Russia",Pavlovsk,2,145-001 145-007,"2 records, 1836-1856: animals, new technology",unchecked
+"Pecos River, Texas","Pecos River; Pecos River, Val Verde County, Texas",2,03-014 03-018,"2 records, 1881-1883: opening, ceremony or fame",unchecked
 "Peking, China",Pekin; Peking,2,167-002 54-011,"2 records, 1902-1928: war, crime",unchecked
 "Perth, Scotland",Perth,2,165-002 165-003,"2 records, 1848-1849: ceremony or fame, weather or disaster",unchecked
+"Perth, Western Australia",Perth,2,158-005 62-040,"2 records, 1951-1970: safety, politics or law",unchecked
+"Port Adelaide, South Australia",Port Adelaide,2,173-010 64-001,"2 records, 1856-1895: ceremony or fame, animals",unchecked
 "Port Elizabeth, South Africa",Port Elizabeth,2,136-005 88-002,"2 records, 1879-1885: opening, town growth",unchecked
 "Preston, England",Preston,2,165-007 165-012,"2 records, 1879: politics or law, ceremony or fame",unchecked
 "Queenstown, Tasmania",Queenstown,2,61-015 61-028,"2 records, 1897-1963: money, opening",unchecked
 "Quillota, Chile",Quillota,2,110-004 110-005,"2 records, 1855-1857: new technology, ceremony or fame",unchecked
 "Quito, Ecuador",Quito,2,126-001 86-005,"2 records, 1908: opening, ceremony or fame",unchecked
+"Randwick, Sydney",Randwick,2,62-003 62-015,"2 records, 1885-1917: strike or labor, wreck",unchecked
 "Raniganj, India",Raniganj,2,58-007 58-008,"2 records, 1854-1855: opening, money",unchecked
-"Redfern, Sydney",Redfern,2,62-001 62-008,"2 records, 1855-1894: opening, ceremony or fame",unchecked
 "Redondela viaduct, Spain",Redondela viaduct,2,107-006 107-008,"2 records, 1876-1877: new technology, safety",unchecked
 "Rehovoth, Palestine",Rehovoth,2,137-014 77-002,"2 records, 1948: war, wreck",unchecked
 "Relay House, Maryland",Relay House,2,14-007 157-006,"2 records, 1830-1861: war, speed or race",unchecked
@@ -330,6 +347,7 @@ Norway,,2,146-004 146-007,"2 records, 1943-1944: war, politics or law",unchecked
 "Rotterdam, Netherlands",Rotterdam,2,52-002 52-006,"2 records, 1856-1899: wreck, safety",unchecked
 "Round Rock, Texas",Round Rock,2,03-002 03-005,"2 records, 1878: crime, money",unchecked
 "Royal Canal, Ireland",Royal Canal,2,37-018 37-019,"2 records, 1844-1845: opening, safety",unchecked
+"Royapuram, Madras, India","Royapuram; Royapuram, Madras",2,58-009 58-020,"2 records, 1855-1856: opening, ceremony or fame",unchecked
 "Sabine, Texas",Sabine,2,01-018 01-019,"2 records, 1836-1860: opening, town growth",unchecked
 "San Fernando, Trinidad",San Fernando,2,128-005 128-006,"2 records, 1913: weather or disaster, safety",unchecked
 "Sapporo, Hokkaido",,2,56-011 56-012,"2 records, 1880-1881: opening, new technology",unchecked
@@ -337,13 +355,18 @@ Norway,,2,146-004 146-007,"2 records, 1943-1944: war, politics or law",unchecked
 "Savenay, France",Savenay,2,91-001 91-002,"2 records, 1862: opening, ceremony or fame",unchecked
 "Schenectady, New York",,2,15-001 15-002,"2 records, 1831: new technology, speed or race",unchecked
 "Sekondi, Gold Coast",Sekondi,2,132-001 132-007,"2 records, 1903-1925: opening, ceremony or fame",unchecked
+"Shahdara, Delhi, India",Delhi (Shahdara); Shahdara,2,58-015 58-023,"2 records, 1862-1864: opening",unchecked
+"Shinagawa, Tokyo",Shinagawa,2,56-002 56-029,"2 records, 1872-1903: opening, money",unchecked
 "Siberia, Russia",Siberia,2,72-011 72-013,"2 records, 1906-1912: fraud or scandal, money",unchecked
 "Sindian River Bridge, Taiwan",Sindian River Bridge,2,150-001 150-002,"2 records, 1948: safety, wreck",unchecked
+"Sion, Bombay, India","Sion; Sion, near Bombay",2,58-003 58-018,"2 records, 1849-1850: opening, ceremony or fame",unchecked
 "Soest, Westphalia",Soest,2,100-006 100-009,"2 records, 1900: safety, money",unchecked
 "Song-Hoa, Tonkin",Song-Hoa,2,96-013 96-017,"2 records, 1893: crime",unchecked
+"Sonning Cutting, Berkshire",Sonning Cutting,2,32-004 32-013,"2 records, 1841: wreck, weather or disaster",unchecked
 "Springfield, Massachusetts",Springfield,2,16-020 169-005,"2 records, 1847-1899: ceremony or fame, oddity or humor",unchecked
 "St. Louis, Missouri",St. Louis,2,151-008 23-004,"2 records, 1855-1877: strike or labor, wreck",unchecked
 "Staplehurst, Kent",,2,165-011 33-033,"2 records, 1865: wreck, ceremony or fame",unchecked
+"Stratford, Essex",Stratford,2,32-007 32-033,"2 records, 1840-1846: opening, wreck",unchecked
 "Strawberry Plains, Tennessee",Strawberry Plains,2,11-018 11-019,"2 records, 1861: war, crime",unchecked
 "Stuttgart, Württemberg",Stuttgart,2,102-022 102-028,"2 records, 1893: wreck, crime",unchecked
 "Sui-Ganh, Tonkin",Sui-Ganh; Sui-Ganh station,2,96-012 96-015,"2 records, 1892-1893: crime, money",unchecked
@@ -360,7 +383,6 @@ Tashkent,,2,144-003 144-005,"2 records, 1888-1898: opening",unchecked
 "Ueno, Tokyo",Ueno,2,56-006 56-029,"2 records, 1898-1903: strike or labor, rights and discrimination",unchecked
 "Umballa, India",Umballa,2,58-016 58-029,"2 records, 1867-1868: opening, ceremony or fame",unchecked
 United Kingdom,,2,153-019 153-022,"2 records, 1955: strike or labor, daily life",unchecked
-Utica,,2,15-002 16-002,"2 records, 1831-1892: ceremony or fame, rivalry",unchecked
 "Valença, Portugal",,2,107-014 107-015,"2 records, 1885-1886: safety, new technology",unchecked
 "Veracruz, Mexico",Vera Cruz,2,71-004 71-010,"2 records, 1921-1936: wreck, crime",unchecked
 "Versailles, France",Versailles,2,40-003 40-004,"2 records, 1842: wreck, safety",unchecked
@@ -371,11 +393,11 @@ Utica,,2,15-002 16-002,"2 records, 1831-1892: ceremony or fame, rivalry",uncheck
 "Warmond, Netherlands",Warmond,2,52-001 52-003,"2 records, 1843-1874: wreck, new technology",unchecked
 Washington,,2,164-003 164-007,"2 records, 1926-1952: ceremony or fame, money",unchecked
 "Washington County, Texas",Washington County,2,01-002 02-007,"2 records, 1853-1861: rivalry, money",unchecked
-"Washington, District of Columbia",Washington,2,14-007 14-011,"2 records, 1861-1863: war, rights and discrimination",unchecked
 "Waterford, Ireland",Waterford,2,153-010 153-015,"2 records, 1911-1920: strike or labor, war",unchecked
+"Wheeling, West Virginia",Wheeling,2,10-015 14-013,"2 records, 1864-1865: crime, war",unchecked
+"Wigan, England","Wigan; Wigan, Lancashire",2,165-012 32-025,"2 records, 1845-1879: politics or law, ceremony or fame",unchecked
 "Yi River bridge, Uruguay",bridge over the Yi River,2,125-007 125-008,"2 records, 1886-1887: opening",unchecked
 "Yingge, Taiwan",Yingge,2,150-003 150-004,"2 records, 1918-1957: wreck, safety",unchecked
-"York, Britain",York,2,32-043 33-021,"2 records, 1849-1862: fraud or scandal, money",unchecked
 "Zurich, Switzerland",Zurich,2,106-002 95-003,"2 records, 1878-1891: money, politics or law",unchecked
 "127th mile, Central Railroad of Georgia",,1,12-001,"1 record, 1863: wreck, safety",unchecked
 "63rd Street and South Park Avenue, Chicago, Illinois",,1,102-002,"1 record, 1905: animals, oddity or humor",unchecked
@@ -387,8 +409,6 @@ Washington,,2,164-003 164-007,"2 records, 1926-1952: ceremony or fame, money",un
 "Abterode, Hesse-Nassau",,1,102-026,"1 record, 1911: strike or labor, daily life",unchecked
 "Acre, Palestine",Acre,1,137-006,"1 record, 1935: crime, rights and discrimination",unchecked
 "Adams, Massachusetts",,1,16-020,"1 record, 1899: ceremony or fame",unchecked
-"Adelaide, Australia",Adelaide,1,64-001,"1 record, 1856: opening, politics or law",unchecked
-"Adelaide, South Australia",,1,173-010,"1 record, 1895: animals, ceremony or fame",unchecked
 "Adrian, Michigan",,1,23-001,"1 record, 1836: opening, new technology",unchecked
 "Agar Town, London",Agar Town,1,33-039,"1 record, 1868: opening, town growth",unchecked
 "Agen, France",Agen,1,93-001,"1 record, 1875: weather or disaster, ceremony or fame",unchecked
@@ -405,9 +425,6 @@ Washington,,2,164-003 164-007,"2 records, 1926-1952: ceremony or fame, money",un
 "Amarillo, Texas",Amarillo,1,04-013,"1 record, 1888: opening, town growth",unchecked
 "Amelia Court House, Virginia",,1,10-001,"1 record, 1864: wreck, safety",unchecked
 "Amiens Street station, Dublin",Amiens Street station,1,37-018,"1 record, 1844: opening, safety",unchecked
-Amritsar,,1,58-017,"1 record, 1865: opening",unchecked
-"Amritsar, India",Amritsar,1,58-029,"1 record, 1868: opening",unchecked
-"Amritsar, Punjab",Amritsar,1,58-011,"1 record, 1862: opening, town growth",unchecked
 "Andalusia, Spain",Andalusia,1,48-003,"1 record, 1872: crime, wreck",unchecked
 "Annapolis, Maryland",Annapolis,1,14-002,"1 record, 1861: war, politics or law",unchecked
 "Antofagasta, Chile",Antofagasta,1,123-005,"1 record, 1919: strike or labor, safety",unchecked
@@ -475,8 +492,6 @@ Beirut,,1,130-003,"1 record, 1942: war, new technology",unchecked
 "Bellaire, Michigan",,1,170-007,"1 record, 1921: wreck, oddity or humor",unchecked
 "Bellefonte, Pennsylvania",Bellefonte,1,16-018,"1 record, 1892: rivalry, politics or law",unchecked
 "Bellerive, Tasmania",Bellerive,1,61-025,"1 record, 1926: money",unchecked
-"Bellevue, Meudon",,1,40-005,"1 record, 1843: daily life, wreck",unchecked
-"Bellevue, Meudon, France","Bellevue, Meudon",1,40-004,"1 record, 1842: wreck, ceremony or fame",unchecked
 "Bellevue, Texas","Bellevue station, Texas",1,04-006,"1 record, 1886: crime",unchecked
 "Ben Gurion Airport, Israel",Ben Gurion Airport,1,77-005,"1 record, 2018: opening, new technology",unchecked
 "Benaraby, Queensland",,1,173-015,"1 record, 1946: daily life",unchecked
@@ -493,7 +508,6 @@ Bengal,,1,139-003,"1 record, 1867: opening",unchecked
 "Bernese Oberland, Switzerland",Bernese Oberland,1,102-023,"1 record, 1893: daily life, town growth",unchecked
 "Beypore, India",Beypore,1,58-024,"1 record, 1862: opening, speed or race",unchecked
 "Bezau, Vorarlberg",Bezau,1,102-031,"1 record, 1893: town growth, politics or law",unchecked
-"Bhore Ghaut, India",Bhore Ghaut,1,58-002,"1 record, 1869: wreck, safety",unchecked
 "Biatorbágy, Hungary",Biatorbágy,1,80-002,"1 record, 1931: crime, wreck",unchecked
 "Big Rapids, Michigan",Big Rapids,1,169-018,"1 record, 1871: daily life",unchecked
 "Bingera, Queensland",,1,173-018,"1 record, 1911: wreck, animals",unchecked
@@ -525,9 +539,7 @@ Bengal,,1,139-003,"1 record, 1867: opening",unchecked
 "Brandy Hole, Bray Head",Brandy Hole,1,37-039,"1 record, 1867: wreck, safety",unchecked
 "Bray Head, County Wicklow",,1,37-039,"1 record, 1867: wreck, safety",unchecked
 "Bray's Bayou, Texas",,1,01-035,"1 record, 1857: daily life, ceremony or fame",unchecked
-"Bregenz, Austria",Bregenz,1,177-003,"1 record, 2023: crime, politics or law",unchecked
 "Bregenz, Austria-Hungary",Bregenz,1,98-004,"1 record, 1884: opening",unchecked
-"Bregenz, Vorarlberg",,1,102-031,"1 record, 1893: town growth, politics or law",unchecked
 "Brenham, Texas",Brenham,1,01-039,"1 record, 1858: politics or law, money",unchecked
 "Brenner line, Austria",Brenner line,1,50-026,"1 record, 1867: opening",unchecked
 "Briansk, Russia",Briansk,1,72-012,"1 record, 1907: wreck",unchecked
@@ -541,8 +553,6 @@ Bengal,,1,139-003,"1 record, 1867: opening",unchecked
 "Brive, France",Brive,1,94-001,"1 record, 1911: crime, oddity or humor",unchecked
 "Brno, Austria",Brno (Brünn),1,102-030,"1 record, 1893: animals, oddity or humor",unchecked
 "Broken Bow, Nebraska",,1,102-006,"1 record, 1911: town growth",unchecked
-"Bromsgrove, England",Bromsgrove,1,165-006,"1 record, 1852: ceremony or fame, new technology",unchecked
-"Bromsgrove, Worcestershire",,1,32-003,"1 record, 1840: wreck, new technology",unchecked
 Brooklyn,,1,151-018,"1 record, 1877: strike or labor",unchecked
 "Brownsville, Texas",,1,06-026,"1 record, 1927: opening, ceremony or fame",unchecked
 "Broxbourne, Hertfordshire",,1,32-007,"1 record, 1840: opening",unchecked
@@ -586,7 +596,6 @@ Bukhara,,1,144-003,"1 record, 1888: opening",unchecked
 "Capelle aan den IJssel, Netherlands",Capelle aan den IJssel,1,52-006,"1 record, 1899: wreck, weather or disaster",unchecked
 "Cardenas, Cuba",Cardenas,1,87-008,"1 record, 1837: opening, money",unchecked
 "Cardiff, Wales",Cardiff,1,153-008,"1 record, 1900: strike or labor, politics or law",unchecked
-"Carlisle, Britain",Carlisle,1,31-006,"1 record, 1836: wreck, safety",unchecked
 "Carlow, Ireland",Carlow,1,37-021,"1 record, 1846: opening",unchecked
 "Carrigans, County Donegal",,1,37-037,"1 record, 1857: wreck, animals",unchecked
 "Carrington, Barbados",Carrington,1,128-012,"1 record, 1881: opening, wreck",unchecked
@@ -605,7 +614,6 @@ Cedar Rapids,,1,102-013,"1 record, 1897: daily life, money",unchecked
 "Central Station, Montevideo, Uruguay",Central Station,1,125-010,"1 record, 1878: money, town growth",unchecked
 "Central Station, Newcastle upon Tyne",Central Station,1,33-002,"1 record, 1850: ceremony or fame, opening",unchecked
 "Central West, New South Wales",Central West,1,62-034,"1 record, 1982: new technology, opening",unchecked
-"Central station, New South Wales",Central station,1,62-038,"1 record, 2024: opening, town growth",unchecked
 "Centreville, Virginia",,1,09-011,"1 record, 1861: war, politics or law",unchecked
 "Cerquido halt, Spain",Cerquido halt,1,107-010,"1 record, 1878: daily life",unchecked
 "Cerro, Montevideo, Uruguay",Cerro,1,125-005,"1 record, 1867: new technology",unchecked
@@ -620,11 +628,8 @@ Chat Moss,,1,31-005,"1 record, 1836: wreck, speed or race",unchecked
 "Chelmsford, Essex",,1,32-029,"1 record, 1846: politics or law, weather or disaster",unchecked
 "Chemulpo, Korea",Chemulpo,1,150-006,"1 record, 1897: strike or labor, money",unchecked
 "Cheng-tung-fu, China",Cheng-tung-fu,1,54-011,"1 record, 1902: ceremony or fame, oddity or humor",unchecked
-"Chester, Britain",Chester,1,32-039,"1 record, 1847: wreck, weather or disaster",unchecked
-"Chester, England",Chester,1,165-012,"1 record, 1879: politics or law, ceremony or fame",unchecked
 "Chesterfield, England",Chesterfield,1,32-006,"1 record, 1840: wreck, safety",unchecked
 "Cheyenne, Wyoming",,1,27-049,"1 record, 1867: town growth",unchecked
-"Chicago, United States",Chicago,1,106-001,"1 record, 1908: strike or labor, politics or law",unchecked
 "Chickamauga Creek, Tennessee",Chickamauga Creek,1,11-018,"1 record, 1861: war, crime",unchecked
 "Chieveley, Natal",,1,168-001,"1 record, 1899: war",unchecked
 "Chihuahua, Mexico",Chihuahua,1,112-003,"1 record, 1910: war, money",unchecked
@@ -635,7 +640,6 @@ Chile,,1,116-007,"1 record, 1903: politics or law, money",unchecked
 "Chunky, Mississippi",Chunky,1,11-002,"1 record, 1863: wreck, weather or disaster",unchecked
 "Châteaulin, France",Châteaulin,1,91-001,"1 record, 1862: opening, ceremony or fame",unchecked
 "City Assembly House, Dublin",,1,37-023,"1 record, 1847: politics or law, daily life",unchecked
-"Ciudad Juarez, Chihuahua",,1,112-001,"1 record, 1910: war, crime",unchecked
 "Clarendon, Texas",Clarendon,1,04-013,"1 record, 1888: opening, town growth",unchecked
 "Claudelands, Hamilton, Waikato",,1,173-017,"1 record, 1928: wreck, safety",unchecked
 "Clayton Tunnel, Britain",Clayton Tunnel,1,33-020,"1 record, 1861: wreck, safety",unchecked
@@ -692,7 +696,6 @@ Cuba,,1,87-004,"1 record, 1895: war, wreck",unchecked
 "Dahushan, China",Dahushan,1,120-005,"1 record, 1927: opening, rivalry",unchecked
 "Dairen, China",Dairen,1,120-001,"1 record, 1920: strike or labor",unchecked
 "Daling River bridge, China",Daling River bridge,1,120-006,"1 record, 1932: war, safety",unchecked
-"Dalkey, Ireland",Dalkey,1,37-030,"1 record, 1854: opening",unchecked
 "Dalton, Georgia",Dalton,1,12-005,"1 record, 1862: wreck, war",unchecked
 "Damascus, Syria",Damascus,1,137-001,"1 record, 1920: crime, politics or law",unchecked
 "Damietta, Egypt",Damietta,1,89-001,"1 record, 1881: daily life, oddity or humor",unchecked
@@ -806,7 +809,6 @@ Frankfurt am Main Hauptbahnhof,,1,102-017,"1 record, 1900: crime, fraud or scand
 "Freetown, Sierra Leone",Freetown,1,132-002,"1 record, 1926: strike or labor, politics or law",unchecked
 "Freiburg im Breisgau, Baden",Freiburg im Breisgau,1,97-008,"1 record, 1887: opening, daily life",unchecked
 "Freiburg, Germany",Freiburg,1,97-004,"1 record, 1880: daily life",unchecked
-"Frejus / Mont Cenis tunnel, Italy",Frejus / Mont Cenis tunnel,1,103-004,"1 record, 1865: wreck, safety",unchecked
 "Frere, Natal",Frere,1,168-001,"1 record, 1899: war",unchecked
 "Frickenfelden, Germany",Frickenfelden,1,102-037,"1 record, 1900: crime",unchecked
 "Friedrichroda, Thuringia",,1,102-011,"1 record, 1892: town growth, money",unchecked
@@ -907,11 +909,8 @@ Haiphong,,1,140-012,"1 record, 1939: money, politics or law",unchecked
 "Hauenstein tunnel, Switzerland",Hauenstein tunnel,1,99-003,"1 record, 1857: weather or disaster, safety",unchecked
 "Havre de Grace, Maryland",Havre de Grace,1,14-002,"1 record, 1861: war, politics or law",unchecked
 "Hawick, Scotland",Hawick,1,165-007,"1 record, 1879: politics or law, ceremony or fame",unchecked
-"Hawkesbury River, Brooklyn, New South Wales",,1,62-016,"1 record, 1889: opening, ceremony or fame",unchecked
-"Hawkesbury River, New South Wales",Hawkesbury River,1,62-039,"1 record, 1887: wreck, safety",unchecked
 "Hawthorn, Victoria",Hawthorn,1,61-010,"1 record, 1882: wreck",unchecked
 "Hayward, California",Hayward,1,27-022,"1 record, 1868: weather or disaster, money",unchecked
-"Heidelberg, Baden",Heidelberg,1,102-007,"1 record, 1900: new technology, oddity or humor",unchecked
 "Heilbronn, Württemberg",,1,102-015,"1 record, 1900: opening, town growth",unchecked
 "Helensville, New Zealand",Helensville,1,173-014,"1 record, 1936: daily life",unchecked
 "Helouan, Egypt",Helouan,1,130-001,"1 record, 1902: safety, daily life",unchecked
@@ -965,8 +964,6 @@ Hull,,1,68-005,"1 record, 1900: weather or disaster, daily life",unchecked
 "Ipswich, Queensland",,1,116-005,"1 record, 1893: weather or disaster",unchecked
 "Ishpeming, Michigan",,1,170-009,"1 record, 1935: animals",unchecked
 "Ismailia Canal Bridge, Cairo, Egypt",Ismailia Canal Bridge,1,130-004,"1 record, 1906: wreck, safety",unchecked
-"Itozaki, Hiroshima",,1,56-023,"1 record, 1895: wreck, war",unchecked
-"Itozaki, Mihara, Japan",Itozaki (Mihara),1,56-021,"1 record, 1894: opening, war",unchecked
 "Jack's Spur, Ranger, Texas",Jack's Spur,1,06-007,"1 record, 1920: wreck, crime",unchecked
 "Jacksonville, Florida",,1,157-003,"1 record, 1901: rivalry, speed or race",unchecked
 "Jaffa, Ottoman Empire",Jaffa,1,77-007,"1 record, 1892: opening, ceremony or fame",unchecked
@@ -981,7 +978,6 @@ Hull,,1,68-005,"1 record, 1900: weather or disaster, daily life",unchecked
 "Johnson, Georgia",Johnson,1,12-005,"1 record, 1862: wreck, war",unchecked
 "Johnstown, Pennsylvania",,1,163-001,"1 record, 1866: weather or disaster, safety",unchecked
 "Jos, Nigeria",Jos,1,132-006,"1 record, 1958: new technology, money",unchecked
-"Juarez, Mexico",Juarez,1,71-002,"1 record, 1914: wreck, crime",unchecked
 "Jurong, Singapore",Jurong,1,74-016,"1 record, 1966: opening, town growth",unchecked
 "Kalgoorlie, Western Australia",Kalgoorlie,1,173-013,"1 record, 1927: daily life",unchecked
 "Kalkilia, Palestine",Kalkilia,1,137-009,"1 record, 1938: wreck",unchecked
@@ -993,7 +989,6 @@ Kansas City,,1,102-025,"1 record, 1895: rivalry, money",unchecked
 "Kansas City, Missouri",,1,151-022,"1 record, 1888: strike or labor, oddity or humor",unchecked
 "Karasu River bridge, Japan",Karasu River bridge,1,56-035,"1 record, 1907: wreck, weather or disaster",unchecked
 "Karasuyama, Japan",Karasuyama,1,56-026,"1 record, 1899: wreck, weather or disaster",unchecked
-"Karlsruhe, Baden","Karlsruhe station, Baden",1,102-016,"1 record, 1900: crime",unchecked
 "Karonie, Western Australia",,1,173-013,"1 record, 1927: daily life",unchecked
 "Katy bridge no. 2180, near Houston, Texas",Katy bridge no. 2180,1,04-001,"1 record, 1894: crime, wreck",unchecked
 "Kearneysville, West Virginia",,1,10-015,"1 record, 1864: crime, war",unchecked
@@ -1013,7 +1008,6 @@ Kicking Horse Pass,,1,168-002,"1 record, 1886: ceremony or fame, oddity or humor
 "Kingdom of Saxony, Germany",Kingdom of Saxony,1,101-003,"1 record, 1905: money",unchecked
 "Kingsbridge, Dublin",,1,153-010,"1 record, 1911: strike or labor",unchecked
 "Kingston, Ontario",,1,168-003,"1 record, 1891: ceremony or fame",unchecked
-"Kingstown, Ireland",Kingstown,1,37-030,"1 record, 1854: opening",unchecked
 "Kinzua Bridge, Pennsylvania",Kinzua Bridge,1,16-010,"1 record, 1882: opening, new technology",unchecked
 "Kipps, Scotland",Kipps,1,153-025,"1 record, 1891: strike or labor, daily life",unchecked
 "Klang, Selangor",,1,74-002,"1 record, 1886: opening, town growth",unchecked
@@ -1021,7 +1015,6 @@ Kicking Horse Pass,,1,168-002,"1 record, 1886: ceremony or fame, oddity or humor
 "Knoxville, Tennessee",Knoxville,1,11-025,"1 record, 1863: war",unchecked
 "Knysna, South Africa",Knysna,1,136-004,"1 record, 1928: opening, ceremony or fame",unchecked
 "Koblenz, Rhine Province",Koblenz,1,100-010,"1 record, 1900: money, politics or law",unchecked
-"Kolkata, India",Kolkata,1,60-001,"1 record, 2008: opening, politics or law",unchecked
 "Koppental, Austria-Hungary",Koppental,1,98-005,"1 record, 1878: weather or disaster",unchecked
 "Kosten, Posen",Kosten,1,101-010,"1 record, 1900: wreck, strike or labor",unchecked
 "Kranji, Singapore",Kranji,1,74-003,"1 record, 1900: ceremony or fame, money",unchecked
@@ -1042,8 +1035,6 @@ Kicking Horse Pass,,1,168-002,"1 record, 1886: ceremony or fame, oddity or humor
 Lackawaxen,,1,14-001,"1 record, 1864: wreck, war",unchecked
 "Ladysmith, South Africa",Ladysmith,1,88-004,"1 record, 1899: war, ceremony or fame",unchecked
 "Lagos, Nigeria",Lagos,1,132-003,"1 record, 1945: strike or labor",unchecked
-Lahore,,1,58-017,"1 record, 1865: opening",unchecked
-"Lahore, Punjab",Lahore,1,58-011,"1 record, 1862: opening, town growth",unchecked
 "Lake Constance, Baden",,1,102-039,"1 record, 1900: town growth",unchecked
 "Lake Zug, Switzerland",Lake Zug,1,99-005,"1 record, 1859: new technology, oddity or humor",unchecked
 "Lang-Son, Tonkin",Lang-Son,1,96-019,"1 record, 1894: ceremony or fame, politics or law",unchecked
@@ -1064,8 +1055,6 @@ Laporte,,1,23-005,"1 record, 1859: wreck, weather or disaster",unchecked
 "Leeds, Britain",Leeds,1,33-039,"1 record, 1868: opening, town growth",unchecked
 "Leeds, England",Leeds,1,158-009,"1 record, 1934: speed or race, rivalry",unchecked
 "Leicester, Leicestershire",Leicester,1,32-012,"1 record, 1841: daily life",unchecked
-"Leipzig, Germany",Leipzig,1,101-002,"1 record, 1906: daily life",unchecked
-"Leipzig, Saxony",,1,101-015,"1 record, 1893: oddity or humor",unchecked
 "Lemberg, Austria-Hungary",Lemberg,1,98-002,"1 record, 1868: wreck",unchecked
 "Leoben, Styria",,1,102-008,"1 record, 1900: weather or disaster, strike or labor",unchecked
 "Les Attafs, Algeria",Les Attafs,1,96-002,"1 record, 1938: wreck, crime",unchecked
@@ -1085,16 +1074,12 @@ Laporte,,1,23-005,"1 record, 1859: wreck, weather or disaster",unchecked
 "Little Silver, New Jersey",,1,16-016,"1 record, 1882: wreck, ceremony or fame",unchecked
 "Livermore Tunnel, Alameda County, California",,1,27-025,"1 record, 1869: new technology",unchecked
 "Livernon, France","Livernon, Lot",1,94-002,"1 record, 1911: politics or law",unchecked
-Liverpool,,1,31-005,"1 record, 1836: wreck, speed or race",unchecked
-"Llai-Llai, Chile",Llai-Llai,1,86-002,"1 record, 1863: opening, ceremony or fame",unchecked
 "Llanelly, Carmarthenshire",,1,153-001,"1 record, 1911: strike or labor, politics or law",unchecked
-"Llay-Llay, Chile",Llay-Llay,1,110-001,"1 record, 1863: opening, ceremony or fame",unchecked
 "Loachapoka, Alabama",Loachapoka,1,11-026,"1 record, 1864: war",unchecked
 "Lochnerstrasse, Aachen",Lochnerstrasse,1,102-010,"1 record, 1900: wreck, animals",unchecked
 "Lockland, Ohio",,1,23-013,"1 record, 1867: wreck",unchecked
 "London Bridge, London",London Bridge,1,33-007,"1 record, 1855: crime",unchecked
 "London Necropolis railway station, London",,1,33-006,"1 record, 1854: opening, daily life",unchecked
-"London, United Kingdom",London,1,139-005,"1 record, 1936: money, politics or law",unchecked
 "Londonderry, Ireland",Londonderry,1,37-031,"1 record, 1854: wreck, crime",unchecked
 "Long Cove viaduct, near Lewisham, New South Wales",,1,62-011,"1 record, 1855: ceremony or fame",unchecked
 "Long Island, New York",,1,16-003,"1 record, 1899: speed or race, oddity or humor",unchecked
@@ -1128,16 +1113,12 @@ Malay Peninsula,,1,179-004,"1 record, : animals, oddity or humor",unchecked
 "Malovishera, Russia",Malovishera,1,72-006,"1 record, 1871: new technology",unchecked
 "Manassas Junction, Virginia",,1,09-012,"1 record, 1861: war, speed or race",unchecked
 "Manassas, Virginia",,1,09-006,"1 record, 1861: war, fraud or scandal",unchecked
-Manchester,,1,31-005,"1 record, 1836: wreck, speed or race",unchecked
 Manchuria,,1,167-002,"1 record, 1928: war, crime",unchecked
 "Manmad, India",Manmad,1,155-002,"1 record, 1930: strike or labor",unchecked
-"Mannheim, Baden",Mannheim,1,102-007,"1 record, 1900: new technology, oddity or humor",unchecked
 "Manzanares, Ciudad Real",Manzanares,1,48-003,"1 record, 1872: crime, wreck",unchecked
 "Marbach, Württemberg",Marbach,1,102-015,"1 record, 1900: opening, town growth",unchecked
 "Mariazell, Austria",Mariazell,1,50-032,"1 record, 1906: opening, new technology",unchecked
 "Marienwerder, West Prussia",,1,101-008,"1 record, 1900: town growth, money",unchecked
-"Marseille, France",Marseille,1,96-012,"1 record, 1892: crime, money",unchecked
-Marseilles,,1,139-005,"1 record, 1936: money, politics or law",unchecked
 "Marshfield, Indiana",,1,23-008,"1 record, 1868: crime, money",unchecked
 "Matagorda Bay, Texas",Matagorda Bay,1,04-019,"1 record, 1886: weather or disaster",unchecked
 "Matamata, Waikato",,1,173-016,"1 record, 1929: wreck, safety",unchecked
@@ -1156,14 +1137,12 @@ Marseilles,,1,139-005,"1 record, 1936: money, politics or law",unchecked
 "Mechta-Châteaudun, Algeria",Mechta-Châteaudun,1,96-001,"1 record, 1935: wreck, weather or disaster",unchecked
 "Meersburg, Germany",Meersburg,1,102-039,"1 record, 1900: town growth",unchecked
 "Meerut, India",Meerut,1,58-029,"1 record, 1868: opening",unchecked
-"Melbourne, Australia",Melbourne,1,62-014,"1 record, 1883: opening, rivalry",unchecked
 "Melrose, Tasmania",Melrose,1,61-031,"1 record, 1976: opening",unchecked
 "Menlo Park, California",Menlo Park,1,27-018,"1 record, 1863: opening, ceremony or fame",unchecked
 "Meridian, Mississippi",,1,11-002,"1 record, 1863: wreck, weather or disaster",unchecked
 "Merwede Canal bridge, Weesp",bridge over the Merwede Canal,1,53-001,"1 record, 1918: wreck, weather or disaster",unchecked
 "Meudon, France",Meudon,1,40-003,"1 record, 1842: wreck, safety",unchecked
 "Mexia, Texas",,1,06-002,"1 record, 1927: wreck, weather or disaster",unchecked
-Mexico City,,1,03-017,"1 record, 1884: opening, ceremony or fame",unchecked
 "Michelbach, Bavaria",Michelbach,1,102-027,"1 record, 1911: crime",unchecked
 "Midlands, England",Midlands,1,153-002,"1 record, 1911: strike or labor",unchecked
 "Milan, Italy",Milan,1,103-005,"1 record, 1879: opening, ceremony or fame",unchecked
@@ -1181,7 +1160,6 @@ Mexico City,,1,03-017,"1 record, 1884: opening, ceremony or fame",unchecked
 "Mondariz, Spain",Mondariz,1,107-018,"1 record, 1920: opening, new technology",unchecked
 "Monforte, Spain",Monforte,1,107-013,"1 record, 1881: opening, ceremony or fame",unchecked
 "Monroe, New York",,1,15-007,"1 record, 1846: wreck, safety",unchecked
-Mont Cenis tunnel,,1,103-003,"1 record, 1871: opening, ceremony or fame",unchecked
 "Montbovon, Switzerland",Montbovon,1,95-005,"1 record, 1901: opening, new technology",unchecked
 "Montevideo, Uruguay",Montevideo,1,125-010,"1 record, 1878: money, town growth",unchecked
 "Montparnasse station, Paris",Montparnasse station,1,177-004,"1 record, 2023: animals, politics or law",unchecked
@@ -1189,14 +1167,11 @@ Moravia,,1,50-010,"1 record, 1839: opening",unchecked
 "Moree, New South Wales",Moree,1,62-007,"1 record, 1926: wreck, safety",unchecked
 "Mossdale, California",,1,27-029,"1 record, 1869: money, oddity or humor",unchecked
 "Mossy Creek, Tennessee",,1,11-025,"1 record, 1863: war",unchecked
-"Motherwell, Lanarkshire",,1,153-004,"1 record, 1891: strike or labor",unchecked
-"Motherwell, Scotland",Motherwell,1,165-012,"1 record, 1879: politics or law, ceremony or fame",unchecked
 "Mount Anville, Dublin",,1,37-029,"1 record, 1853: ceremony or fame",unchecked
 Mountains of Utah,mountains of Utah,1,169-014,"1 record, 1894: animals, oddity or humor",unchecked
 "Mudgee, New South Wales",Mudgee,1,62-024,"1 record, 1930: crime, politics or law",unchecked
 "Mughalsarai, India",Mughalsarai,1,58-023,"1 record, 1862: opening",unchecked
 "Mukden (Shenyang), China",Mukden (Shenyang),1,167-002,"1 record, 1928: war, crime",unchecked
-"Multan, Punjab",Multan,1,58-011,"1 record, 1862: opening, town growth",unchecked
 "Murfreesboro, Tennessee",,1,11-021,"1 record, 1862: weather or disaster, wreck",unchecked
 "Murray River, Australia",Murray River,1,62-014,"1 record, 1883: opening, rivalry",unchecked
 "Murulla, New South Wales",Murulla,1,62-007,"1 record, 1926: wreck, safety",unchecked
@@ -1212,7 +1187,6 @@ Mountains of Utah,mountains of Utah,1,169-014,"1 record, 1894: animals, oddity o
 "Nalhati, India",Nalhati,1,58-025,"1 record, 1863: opening, new technology",unchecked
 "Nandaly, Victoria",Nandaly,1,173-012,"1 record, 1933: wreck, animals",unchecked
 "Naples, Italy",Naples,1,46-002,"1 record, 1839: opening, ceremony or fame",unchecked
-Nashville,,1,151-013,"1 record, 1877: strike or labor",unchecked
 "Nastätten, Germany",Nastätten,1,100-013,"1 record, 1900: opening",unchecked
 "Natoma Street, San Francisco, California",,1,27-014,"1 record, 1863: weather or disaster",unchecked
 "Navasota, Texas",,1,01-029,"1 record, 1860: wreck, safety",unchecked
@@ -1224,11 +1198,8 @@ Nashville,,1,151-013,"1 record, 1877: strike or labor",unchecked
 "New Delhi station, India",New Delhi station,1,167-003,"1 record, 1929: crime, politics or law",unchecked
 "New Hamburg, New York",,1,16-015,"1 record, 1871: wreck, safety",unchecked
 "New Westminster, British Columbia",New Westminster,1,68-006,"1 record, 1906: crime, oddity or humor",unchecked
-"New York City, New York",New York City,1,15-008,"1 record, 1851: opening, ceremony or fame",unchecked
 New Zealand,,1,149-001,"1 record, 1915: wreck, rights and discrimination",unchecked
 "Newburyport, Massachusetts",Newburyport,1,163-002,"1 record, 1841: rights and discrimination, ceremony or fame",unchecked
-"Newcastle upon Tyne, Britain",Newcastle upon Tyne,1,33-002,"1 record, 1850: ceremony or fame, opening",unchecked
-"Newcastle upon Tyne, England",Newcastle upon Tyne,1,153-009,"1 record, 1912: strike or labor, politics or law",unchecked
 "Newgate Prison, London",,1,33-031,"1 record, 1864: crime, politics or law",unchecked
 "News Ferry, Virginia",,1,10-011,"1 record, 1863: weather or disaster, safety",unchecked
 "Newton Abbot, England",Newton Abbot,1,153-018,"1 record, 1954: strike or labor",unchecked
@@ -1257,7 +1228,6 @@ Norwalk River,,1,15-009,"1 record, 1853: wreck, safety",unchecked
 "Nyarrin, Victoria",Nyarrin,1,173-012,"1 record, 1933: wreck, animals",unchecked
 "Nürnberg, Bavaria",Nürnberg,1,97-006,"1 record, 1835: opening, money",unchecked
 "Oakdale, Long Island, New York",,1,157-002,"1 record, 1908: speed or race, oddity or humor",unchecked
-Oakland,,1,163-004,"1 record, 1882: ceremony or fame, oddity or humor",unchecked
 "Oakland Point, Oakland, California",,1,27-028,"1 record, 1869: opening, ceremony or fame",unchecked
 "Oamaru, New Zealand",Oamaru,1,148-001,"1 record, 1882: wreck",unchecked
 "Oatlands, Tasmania",Oatlands,1,61-025,"1 record, 1926: money",unchecked
@@ -1322,8 +1292,6 @@ Passau,,1,50-024,"1 record, 1858: opening",unchecked
 "Peak Creek, Pulaski County, Virginia",,1,09-004,"1 record, 1861: wreck, weather or disaster",unchecked
 "Peat's Ferry, New South Wales",Peat's Ferry,1,62-039,"1 record, 1887: wreck, safety",unchecked
 "Pecos River High Bridge, Texas",Pecos River High Bridge,1,04-020,"1 record, 1892: new technology, opening",unchecked
-"Pecos River, Texas",Pecos River,1,03-018,"1 record, 1881: money, rivalry",unchecked
-"Pecos River, Val Verde County, Texas",,1,03-014,"1 record, 1883: opening, ceremony or fame",unchecked
 "Pegu, Burma",Pegu,1,140-009,"1 record, 1932: weather or disaster",unchecked
 "Penablanca, Chile",Penablanca,1,86-009,"1 record, 1986: wreck, crime",unchecked
 "Penal, Trinidad",Penal,1,128-009,"1 record, 1914: oddity or humor, daily life",unchecked
@@ -1332,8 +1300,6 @@ Passau,,1,50-024,"1 record, 1858: opening",unchecked
 "Penistone, Yorkshire",,1,32-020,"1 record, 1845: wreck, animals",unchecked
 "Penjamo, Mexico",Penjamo,1,71-012,"1 record, 1926: crime",unchecked
 "Perambur, Madras",,1,155-004,"1 record, 1932: strike or labor, politics or law",unchecked
-"Perth, Australia",Perth,1,62-040,"1 record, 1970: ceremony or fame, daily life",unchecked
-"Perth, Western Australia",,1,158-005,"1 record, 1951: safety, politics or law",unchecked
 "Petawawa Village, Ontario",,1,69-001,"1 record, 1952: wreck, safety",unchecked
 "Peterborough, England",Peterborough,1,165-005,"1 record, 1851: ceremony or fame",unchecked
 "Phu-Lang-Thuong, Tonkin",Phu-Lang-Thuong,1,96-011,"1 record, 1891: opening, oddity or humor",unchecked
@@ -1348,8 +1314,6 @@ Passau,,1,50-024,"1 record, 1858: opening",unchecked
 "Ponders End, England",Ponders End,1,32-007,"1 record, 1840: opening",unchecked
 "Poonah, India",Poonah,1,58-002,"1 record, 1869: wreck, safety",unchecked
 "Porriño station, Spain",Porriño station,1,107-011,"1 record, 1878: wreck, safety",unchecked
-"Port Adelaide, Australia",Port Adelaide,1,64-001,"1 record, 1856: opening, politics or law",unchecked
-"Port Adelaide, South Australia",Port Adelaide,1,173-010,"1 record, 1895: animals, ceremony or fame",unchecked
 "Port Austin, Michigan",,1,169-001,"1 record, 1893: wreck, animals",unchecked
 "Port Canning, India",Port Canning,1,58-028,"1 record, 1868: money, politics or law",unchecked
 "Port Melbourne, Victoria","Sandridge (Port Melbourne), Victoria",1,61-001,"1 record, 1854: opening, ceremony or fame",unchecked
@@ -1369,7 +1333,6 @@ Passau,,1,50-024,"1 record, 1858: opening",unchecked
 "Prague, Austrian Empire",Prague,1,80-001,"1 record, 1845: opening, ceremony or fame",unchecked
 Pretoria,,1,168-001,"1 record, 1899: war",unchecked
 "Princes Street, Edinburgh",Princes Street,1,158-010,"1 record, 1888: speed or race, rivalry",unchecked
-"Promontory Summit, Utah Territory",,1,27-001,"1 record, 1869: opening, ceremony or fame",unchecked
 "Promontory, Utah",,1,157-005,"1 record, 1869: rivalry, speed or race",unchecked
 "Prospect, Alabama",,1,170-004,"1 record, 1912: animals",unchecked
 "Pukerau, New Zealand",Pukerau,1,158-004,"1 record, 1905: animals, oddity or humor",unchecked
@@ -1389,8 +1352,6 @@ Pretoria,,1,168-001,"1 record, 1899: war",unchecked
 "Raichur, India",Raichur,1,58-030,"1 record, 1870: opening",unchecked
 "Railway Tavern, Hampstead Road, London",,1,153-013,"1 record, 1850: strike or labor",unchecked
 Ranaghat,,1,58-012,"1 record, 1862: opening",unchecked
-"Randwick, New South Wales",Randwick,1,62-015,"1 record, 1885: wreck, weather or disaster",unchecked
-"Randwick, Sydney",Randwick,1,62-003,"1 record, 1917: strike or labor",unchecked
 "Ranger, Texas",,1,06-007,"1 record, 1920: wreck, crime",unchecked
 "Ras-el-Ein, Palestine",Ras-el-Ein,1,137-009,"1 record, 1938: wreck",unchecked
 "Ravenna, Nebraska",,1,102-005,"1 record, 1911: crime, strike or labor",unchecked
@@ -1400,7 +1361,6 @@ Ranaghat,,1,58-012,"1 record, 1862: opening",unchecked
 "Reading, Berkshire",,1,32-013,"1 record, 1841: wreck, weather or disaster",unchecked
 "Reading, Pennsylvania",,1,151-003,"1 record, 1877: strike or labor",unchecked
 "Recklinghausen, Westphalia","Recklinghausen station, Westphalia",1,100-003,"1 record, 1900: wreck, safety",unchecked
-"Redfern, Sydney, New South Wales",Redfern,1,62-004,"1 record, 1883: safety, oddity or humor",unchecked
 "Regatta Point, Tasmania",Regatta Point,1,61-028,"1 record, 1963: money",unchecked
 "Rehme, Westphalia",,1,100-001,"1 record, 1892: wreck",unchecked
 "Relizane, Algeria",Relizane,1,131-013,"1 record, 1868: opening",unchecked
@@ -1410,7 +1370,7 @@ Ranaghat,,1,58-012,"1 record, 1862: opening",unchecked
 "Rheingönheim, Palatinate",,1,102-038,"1 record, 1900: weather or disaster",unchecked
 "Rheydt, Rhine Province",Rheydt,1,100-005,"1 record, 1900: wreck, safety",unchecked
 "Rhine, Germany",Rhine,1,97-007,"1 record, 1891: money, daily life",unchecked
-"Rhyndaston Tunnel, Tasmania",Rhyndaston Tunnel,1,61-020,"1 record, 1908: safety, daily life",unchecked
+"Rhyndaston Tunnel, Tasmania",,1,61-020,"1 record, 1908: wreck, safety",unchecked
 "Ribadavia, Spain",Ribadavia,1,107-012,"1 record, 1881: ceremony or fame, town growth",unchecked
 "Richmond Road, Ottawa",,1,68-002,"1 record, 1888: daily life",unchecked
 "Richmond station, Melbourne, Victoria",,1,61-023,"1 record, 1910: wreck, safety",unchecked
@@ -1441,8 +1401,6 @@ Ranaghat,,1,58-012,"1 record, 1862: opening",unchecked
 "Round Down Cliff, Kent",Round Down Cliff,1,32-015,"1 record, 1843: new technology, ceremony or fame",unchecked
 "Round Oak, Britain",Round Oak,1,33-014,"1 record, 1858: wreck, safety",unchecked
 "Royal Border Bridge, Berwick",Royal Border Bridge,1,165-004,"1 record, 1850: ceremony or fame, opening",unchecked
-"Royapuram, India",Royapuram,1,58-020,"1 record, 1855: ceremony or fame",unchecked
-"Royapuram, Madras, India","Royapuram, Madras",1,58-009,"1 record, 1856: opening",unchecked
 "Rozel, Utah",Rozel,1,27-053,"1 record, 1869: speed or race, rivalry",unchecked
 "Ruabon, Britain",Ruabon,1,32-039,"1 record, 1847: wreck, weather or disaster",unchecked
 "Rufisque, Senegal",Rufisque,1,96-021,"1 record, 1900: weather or disaster, money",unchecked
@@ -1499,31 +1457,21 @@ Seattle,,1,164-003,"1 record, 1926: ceremony or fame, money",unchecked
 "Senegal River, Senegal",Senegal river,1,133-003,"1 record, 1890: weather or disaster",unchecked
 "Sersou, Algeria",Sersou,1,96-007,"1 record, 1942: opening",unchecked
 "Seward, Nebraska",,1,175-003,"1 record, 1907: safety, daily life",unchecked
-"Shahdara, Delhi",Delhi (Shahdara),1,58-023,"1 record, 1862: opening",unchecked
-"Shahdara, Delhi, India",Shahdara,1,58-015,"1 record, 1864: opening",unchecked
 "Shahekou works, Dairen, China",Shahekou works,1,120-001,"1 record, 1920: strike or labor",unchecked
 "Shandong, China",Shandong,1,120-016,"1 record, 1921: money, weather or disaster",unchecked
 "Sheffield, Britain",Sheffield,1,31-010,"1 record, 1838: crime, safety",unchecked
-"Shinagawa, Japan",Shinagawa,1,56-002,"1 record, 1872: opening, money",unchecked
-"Shinagawa, Tokyo",Shinagawa,1,56-029,"1 record, 1903: new technology, opening",unchecked
 "Shishan station, China",Shishan station,1,120-008,"1 record, 1932: crime, politics or law",unchecked
 "Shohola, Pennsylvania",,1,14-001,"1 record, 1864: wreck, war",unchecked
 "Sidi-bel-Abbès, Algeria",Sidi-bel-Abbès,1,131-001,"1 record, 1877: opening",unchecked
 "Sierra Blanca, Texas",,1,03-013,"1 record, 1881: opening, rivalry",unchecked
-"Sierra, California",Sierra,1,27-004,"1 record, 1855: opening, new technology",unchecked
 "Silverton, New South Wales",Silverton,1,62-019,"1 record, 1915: crime, war",unchecked
 "Simba, British East Africa",Simba,1,180-001,"1 record, : animals, daily life",unchecked
 "Simpson County, Kentucky",,1,11-015,"1 record, 1861: war, politics or law",unchecked
 "Simpson's Station (later Melrose), California",Simpson's Station (later Melrose),1,27-002,"1 record, 1869: wreck, safety",unchecked
-"Sion, Bombay, India","Sion, near Bombay",1,58-003,"1 record, 1850: opening, ceremony or fame",unchecked
-"Sion, India",Sion,1,58-018,"1 record, 1849: money, politics or law",unchecked
 "Sipingjie, China",Sipingjie,1,120-002,"1 record, 1917: weather or disaster, oddity or humor",unchecked
 "Slaton, Texas",,1,06-018,"1 record, 1923: rights and discrimination, politics or law",unchecked
-"Slough, Britain",Slough,1,31-008,"1 record, 1838: weather or disaster, oddity or humor",unchecked
 "Smyrna, Delaware",Smyrna,1,169-003,"1 record, 1876: wreck, safety",unchecked
 "Son River bridge, near Ara, India",Son river bridge near Ara,1,58-023,"1 record, 1862: opening",unchecked
-Sonning Cutting,,1,32-004,"1 record, 1841: wreck, weather or disaster",unchecked
-"Sonning Cutting, Berkshire",Sonning Cutting,1,32-013,"1 record, 1841: wreck, weather or disaster",unchecked
 "Sor, Senegal",Sor,1,133-007,"1 record, 1897: daily life",unchecked
 "Sorell, Tasmania",Sorell,1,61-025,"1 record, 1926: money",unchecked
 "Souk-Ahras, Algeria",Souk-Ahras,1,131-010,"1 record, 1939: weather or disaster",unchecked
@@ -1575,8 +1523,6 @@ Southern California,,1,164-003,"1 record, 1926: ceremony or fame, money",uncheck
 "Stony Creek Station, Virginia",,1,10-002,"1 record, 1864: wreck, safety",unchecked
 "Straffan, County Kildare",,1,37-001,"1 record, 1853: wreck, safety",unchecked
 "Strahan, Tasmania",Strahan,1,61-028,"1 record, 1963: money",unchecked
-"Stratford, England",Stratford,1,32-007,"1 record, 1840: opening",unchecked
-"Stratford, Essex",,1,32-033,"1 record, 1846: wreck, politics or law",unchecked
 "Strathfield, New South Wales",Strathfield,1,62-008,"1 record, 1894: wreck, safety",unchecked
 "Straubing, Bavaria",,1,102-040,"1 record, 1900: wreck, safety",unchecked
 "Suao, Taiwan",Suao,1,120-004,"1 record, 1924: opening, town growth",unchecked
@@ -1602,9 +1548,7 @@ Swedish-Finnish frontier,,1,146-008,"1 record, 1917: war, crime",unchecked
 "Tamworth, Staffordshire",,1,32-024,"1 record, 1845: opening, ceremony or fame",unchecked
 "Tanggu, China",Tanggu,1,113-001,"1 record, 1891: wreck, safety",unchecked
 "Tangier, Morocco",Tangier,1,89-008,"1 record, 2018: opening, speed or race",unchecked
-"Tannah, India",Tannah,1,58-001,"1 record, 1853: opening, ceremony or fame",unchecked
 "Taoyuan, Taiwan",Taoyuan,1,150-003,"1 record, 1918: wreck, safety",unchecked
-"Tasmania, Australia",Tasmania,1,61-022,"1 record, 1910: new technology",unchecked
 "Tauern line, Austria",Tauern line,1,50-036,"1 record, 1909: opening, new technology",unchecked
 "Te Awamutu, Waikato",,1,173-009,"1 record, 1925: daily life, safety",unchecked
 "Teague, Texas",Teague,1,06-004,"1 record, 1936: new technology, speed or race",unchecked
@@ -1660,7 +1604,6 @@ Union Park,,1,04-013,"1 record, 1888: opening, town growth",unchecked
 "Union Station, Ottawa",Union Station,1,68-008,"1 record, 1920: daily life",unchecked
 Upper Egypt,,1,89-006,"1 record, 1896: daily life, money",unchecked
 "Usui, Japan",Usui,1,56-019,"1 record, 1891: weather or disaster, safety",unchecked
-"Utica, New York",Utica,1,159-002,"1 record, 1904: weather or disaster",unchecked
 "Utsunomiya Station, Japan",Utsunomiya Station,1,56-014,"1 record, 1885: daily life",unchecked
 "Valdepeñas, Ciudad Real",Valdepeñas,1,48-003,"1 record, 1872: crime, wreck",unchecked
 "Vallejo Canyon, California",,1,27-023,"1 record, 1866: opening, ceremony or fame",unchecked
@@ -1674,7 +1617,6 @@ Upper Egypt,,1,89-006,"1 record, 1896: daily life, money",unchecked
 "Victoria Bridge, Queensland",Victoria Bridge,1,116-005,"1 record, 1893: weather or disaster",unchecked
 "Victoria Falls, Zambezi river",,1,88-005,"1 record, 1905: opening, ceremony or fame",unchecked
 "Victoria West, South Africa",Victoria West,1,136-003,"1 record, 1905: opening, oddity or humor",unchecked
-"Victoria station, London",Victoria station,1,165-010,"1 record, 1901: ceremony or fame",unchecked
 "Victoria, Texas",Victoria,1,04-019,"1 record, 1886: weather or disaster",unchecked
 "Vienna, Indiana",Vienna,1,23-011,"1 record, 1868: crime, politics or law",unchecked
 "Vienna, Virginia","Vienna, Fairfax County, Virginia",1,09-005,"1 record, 1861: war",unchecked
@@ -1702,7 +1644,6 @@ Wales,,1,153-017,"1 record, 1911: strike or labor, politics or law",unchecked
 "Warnemünde, Germany",Warnemünde,1,147-003,"1 record, 1940: war",unchecked
 "Warrington, England",Warrington,1,165-012,"1 record, 1879: politics or law, ceremony or fame",unchecked
 "Warwick, Britain",Warwick,1,32-038,"1 record, 1846: politics or law, wreck",unchecked
-"Washington, D.C.",Washington,1,04-004,"1 record, 1894: strike or labor, politics or law",unchecked
 "Washington, Texas",,1,01-002,"1 record, 1853: rivalry, money",unchecked
 "Watertown, New York",,1,159-002,"1 record, 1904: weather or disaster",unchecked
 "Waverley, New Zealand",Waverley,1,173-001,"1 record, 1883: animals, oddity or humor",unchecked
@@ -1729,11 +1670,7 @@ Western Maryland,western Maryland,1,14-013,"1 record, 1865: war, crime",unchecke
 Westport,,1,169-007,"1 record, 1891: daily life, oddity or humor",unchecked
 "Wetheral, Britain",Wetheral,1,31-006,"1 record, 1836: wreck, safety",unchecked
 "Whangarei, New Zealand",Whangarei,1,173-014,"1 record, 1936: daily life",unchecked
-Wheeling,,1,14-013,"1 record, 1865: war, crime",unchecked
-"Wheeling, West Virginia",Wheeling,1,10-015,"1 record, 1864: crime, war",unchecked
 "Wichita, Kansas",,1,170-001,"1 record, 1902: daily life",unchecked
-"Wigan, England",Wigan,1,165-012,"1 record, 1879: politics or law, ceremony or fame",unchecked
-"Wigan, Lancashire",,1,32-025,"1 record, 1845: weather or disaster, wreck",unchecked
 "Wil, Switzerland",Wil,1,99-001,"1 record, 1868: wreck, oddity or humor",unchecked
 "Williamsburg, Indiana",,1,106-001,"1 record, 1908: strike or labor, politics or law",unchecked
 "Wilmington, North Carolina",,1,169-008,"1 record, 1891: animals, daily life",unchecked
@@ -1756,7 +1693,6 @@ Winton,,1,31-005,"1 record, 1836: wreck, speed or race",unchecked
 "Yanwath, Britain",Yanwath,1,33-037,"1 record, 1867: wreck, safety",unchecked
 "Yilan, Taiwan",Yilan,1,120-004,"1 record, 1924: opening, town growth",unchecked
 "Yimianpo, China",Yimianpo,1,120-013,"1 record, 1932: war, politics or law",unchecked
-"York, England",York,1,165-008,"1 record, 1880: politics or law, ceremony or fame",unchecked
 "Yorkshire, England",Yorkshire,1,153-002,"1 record, 1911: strike or labor",unchecked
 "Ypacarai, Paraguay",Ypacarai,1,86-012,"1 record, 1861: opening",unchecked
 "Ytay bridge, Asunción, Paraguay",Ytay bridge,1,125-001,"1 record, 1921: safety, daily life",unchecked
