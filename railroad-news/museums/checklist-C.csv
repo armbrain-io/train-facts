@@ -9,7 +9,7 @@ C-007,Stoomtrein Dendermonde-Puurs,Belgium,Baasrode,,Wikipedia: List of railway 
 C-008,PFT-TSP (Musée du rail / Chemin de fer du Bocq),Belgium,Saint-Ghislain,,Wikipedia: List of railway museums,not searched,0,0,,
 C-009,Stoomcentrum Maldegem,Belgium,Maldegem,,Wikipedia: List of railway museums,not searched,0,0,,
 C-010,Train World,Belgium,Brussels (Schaerbeek),https://www.trainworld.be,Wikipedia: List of railway museums,searched,3,5,,2026-12-22
-C-011,CFV3V,Belgium,Mariembourg,,Wikipedia: List of railway museums,not searched,0,0,,
+C-011,CFV3V,Belgium,Mariembourg,https://site.cfv3v.eu,Wikipedia: List of railway museums,searched,1,3,,2026-12-22
 C-012,Hrvatski željeznički muzej,Croatia,Zagreb,https://muzej.hzinfra.hr,Wikipedia: List of railway museums,partly,2,1,history section and posts left (see leads),2026-12-22
 C-013,Locomotive roundhouse Karlovac,Croatia,Karlovac,,Wikipedia: List of railway museums,not searched,0,0,,
 C-014,Locomotive roundhouse Rijeka,Croatia,Rijeka,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -34,7 +34,7 @@ C-032,Museo Nazionale Scienza e Tecnologia Leonardo da Vinci,Italy,Milan,,Wikipe
 C-033,Museo Ferroviario della Puglia,Italy,Lecce,,Wikipedia: List of railway museums,not searched,0,0,,
 C-034,Latvijas dzelzceļa vēstures muzejs,Latvia,Riga,,Wikipedia: List of railway museums,not searched,0,0,,
 C-035,Geležinkelių muziejus,Lithuania,Vilnius,,Wikipedia: List of railway museums,not searched,0,0,,
-C-036,Aukštaitijos siaurasis geležinkelis,Lithuania,Panevėžys and Anykščiai,,Wikipedia: List of railway museums,not searched,0,0,,
+C-036,Aukštaitijos siaurasis geležinkelis,Lithuania,Panevėžys and Anykščiai,https://siaurukas.eu,Wikipedia: List of railway museums,searched,1,2,,2026-12-22
 C-037,Train 1900,Luxembourg,Fond-de-Gras,,Wikipedia: List of railway museums,not searched,0,0,,
 C-038,Noord-Nederlands Trein & Tram Museum,Netherlands,Zuidbroek,,Wikipedia: List of railway museums,not searched,0,0,,
 C-039,Het Spoorwegmuseum,Netherlands,Utrecht,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -119,7 +119,7 @@ C-117,Bayerisches Eisenbahnmuseum,Germany,Nördlingen,,Wikipedia: List of railwa
 C-118,Eisenbahnmuseum Bochum,Germany,Bochum-Dahlhausen,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-119,Dampfbahn Fränkische Schweiz,Germany,Ebermannstadt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-120,Bahnwelt Darmstadt-Kranichstein,Germany,Darmstadt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-121,DB Museum Nürnberg,Germany,Nuremberg,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-121,DB Museum Nürnberg,Germany,Nuremberg,https://dbmuseum.de,Wikipedia: List of railway museums / in Germany,searched,1,0,only year-level facts; 1907 speed record of engine S 2/6 left as a lead,2026-12-22
 C-122,DBK Historische Bahn,Germany,Crailsheim,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-123,Deutscher Eisenbahn-Verein (Kleinbahn-Museum),Germany,Bruchhausen-Vilsen,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-124,Deutsches Museum / Verkehrszentrum,Germany,Munich,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -146,7 +146,7 @@ C-144,Technik Museum Speyer,Germany,Speyer,,Wikipedia: List of railway museums /
 C-145,Traditionsbahnbetriebswerk Staßfurt,Germany,Staßfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-146,Ulmer Eisenbahnfreunde,Germany,Ulm / Amstetten,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-147,Feldbahn- und Industriemuseum Wiesloch,Germany,Wiesloch,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-148,Härtsfeld-Museumsbahn,Germany,Neresheim,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-148,Härtsfeld-Museumsbahn,Germany,Neresheim,https://www.hmb-ev.de,Wikipedia: List of railway museums / in Germany,searched,1,4,,2026-12-22
 C-149,Britzer Museumseisenbahn,Germany,Berlin,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-150,Kleinbahnmuseum Pollo,Germany,Lindenberg (Groß Pankow),https://www.pollo.de,Wikipedia: List of railway museums / in Germany,searched,1,0,"only year-level dates (opened 1897, closed 1969/1971)",2026-12-22
 C-151,Niederlausitzer Museumseisenbahn,Germany,Finsterwalde-Crinitz,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -225,7 +225,7 @@ C-223,Lokschuppen Aumühle,Germany,Aumühle,https://www.vvm-museumsbahn.de,bahnd
 C-224,Bahnbetriebswerk Arnstadt,Germany,Arnstadt,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-225,Dampflok Erlebniswelt,Germany,Meiningen,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-226,Eisenbahnmuseum Weimar,Germany,Weimar,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-227,Sauschwänzlebahn (Wutachtalbahn) museum,Germany,Blumberg,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
+C-227,Sauschwänzlebahn (Wutachtalbahn) museum,Germany,Blumberg,https://sauschwaenzlebahn.de,de.wikivoyage: Eisenbahnmuseen in Europa,searched,1,4,,2026-12-22
 C-228,Eisenbahn-Erlebniswelt,Germany,Horb am Neckar,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
 C-229,Verkehrsmuseum Karlsruhe,Germany,Karlsruhe,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
 C-230,Eisenbahnfreunde Pforzheim,Germany,Pforzheim,,de.wikivoyage: Eisenbahnmuseen in Europa,not searched,0,0,,
@@ -283,7 +283,7 @@ C-281,Limfjordsbanen,Denmark,Aalborg,,Wikipedia: List of heritage railways,not s
 C-282,Mariager-Handest Veteranjernbane,Denmark,Mariager,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-283,Museumsbanen Maribo-Bandholm,Denmark,Maribo,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-284,Nordsjællands Veterantog,Denmark,Græsted,,Wikipedia: List of heritage railways,not searched,0,0,,
-C-285,Sporvejsmuseet Skjoldenæsholm,Denmark,Jystrup,,Wikipedia: List of heritage railways,not searched,0,0,,
+C-285,Sporvejsmuseet Skjoldenæsholm,Denmark,Jystrup,https://www.sporvejsmuseet.dk,Wikipedia: List of heritage railways,searched,1,2,other line pages hold last-run dates (see leads),2026-12-22
 C-286,Struer Museum (Jernbanemuseum),Denmark,Struer,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-287,Sydfyenske Veteranjernbane,Denmark,Faaborg,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-288,Veteranbanen Bryrup-Vrads,Denmark,Bryrup,,Wikipedia: List of heritage railways,not searched,0,0,,
@@ -305,7 +305,7 @@ C-303,Skånska Järnvägar,Sweden,Brösarp,,Wikipedia: List of heritage railways
 C-304,Smalspårsjärnvägen Hultsfred-Västervik,Sweden,Hultsfred,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-305,Trenino Verde della Sardegna,Italy,Sardinia,,Wikipedia: List of heritage railways,not searched,0,0,,
 C-306,Chemin de fer touristique du Rhin,France,Volgelsheim,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
-C-307,Train Thur Doller Alsace,France,Cernay,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
+C-307,Train Thur Doller Alsace,France,Cernay,https://www.train-doller.org,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),searched,1,3,,2026-12-22
 C-308,Petit train de la Rhune,France,Sare,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-309,Petit train d'Artouste,France,Laruns,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,
 C-310,Train touristique de Guîtres-Marcenais,France,Guîtres,,techno-science.net: Liste des chemins de fer touristiques de France (cycle-rail left out),not searched,0,0,,

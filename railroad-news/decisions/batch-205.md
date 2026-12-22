@@ -7,3 +7,9 @@
 - 205-002: Company name is general knowledge, not from the extract.
 - 205-005: The naming in one headline idea is popular lore; check.
 - 205-006: "Meant for the rail yard" is general knowledge. No toll in the extract.
+- 205-007: From whom he sheltered is not in the extract; the "fans" in a headline idea should be checked on the page.
+- 205-009: Car colour in a headline idea is general knowledge.
+- 205-010: "Flax country" is colour. The exact end points are not in the extract.
+- 205-013: The day comes from the reader's table; the quoted fragment lacks it.
+- 205-021: "Poor upland farms" is colour; Stuttgart as the seat of parliament is general knowledge.
+- 205-023: 16 is the total for two raids before the closure, dates not in the extract; it is from the reader's summary.

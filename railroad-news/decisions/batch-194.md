@@ -42,3 +42,16 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 194-029: Other museum pages treat the Harris story with some doubt; the day (4 October 1911) was not on the page read.
 - no report from the time found: 194-029 (not searched)
 - no report from the time found: 194-030 (not searched)
+- no report from the time found: 194-031 (not searched)
+- no report from the time found: 194-032 (not searched)
+- no report from the time found: 194-033 (not searched)
+- no report from the time found: 194-034 (not searched)
+- 194-035: The page says April 1854; other accounts put the royal visit in August 1854. Check the month in a newspaper before use.
+- no report from the time found: 194-035 (not searched)
+- 194-036: Winter 1911/1912: year is 1911 or 1912.
+- no report from the time found: 194-036 (not searched)
+- 194-037: DATE PROBLEM: Easter Saturday 1980 was 5 April, not 5 March; the page probably means 5 April 1980.
+- no report from the time found: 194-037 (not searched)
+- 194-038: Wooden rails are general knowledge, not in the quoted line.
+- no report from the time found: 194-038 (not searched)
+- no report from the time found: 194-039 (not searched)
