@@ -332,6 +332,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Governor_Woodrow_Wilson_campaigning_by_train_for_president_in_Bradford,_Ohio_LCCN2016652167.jpg>
   - Saved as: files/164-020-P1 (stories 164-020)
+- **Tokyo station building front view 1914.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, 1914, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tokyo_station_building_front_view_1914.jpg>
+  - Saved as: files/167-001-P1 (stories 167-001, 167-008)
 - **Central Station, Madras - Tuck Oilette 1911.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -344,6 +350,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, 1909, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ito_before_death.jpg>
   - Saved as: files/167-005-P1 (stories 167-005)
+- **Rogers K 88 (9444648967).jpg**
+  - License: CC0
+  - Rights holder: None (CC0)
+  - Credit line: Bernard Spragg, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rogers_K_88_(9444648967).jpg>
+  - Saved as: files/167-006-P1 (stories 167-006)
 - **Maryborough Railway Station in Victoria, Australia.jpg**
   - License: CC BY 2.0
   - Rights holder: heatherbell2011
@@ -446,18 +458,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank / Sir Winston Churchill's Funeral Train passing Clapham Junction / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Clapham_Junction_Sir_Winston_Churchill%27s_Funeral_Train_geograph-2675150-by-Ben-Brooksbank.jpg>
   - Saved as: files/194-039-P1 (stories 194-039)
+- **Napoli Castel Nuovo museo civico - ingresso di Garibaldi a Napoli - Wenzel bis.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Lalupa; F l a n k e r
+  - Credit line: Print by Franz Wenzel Schwarz, photo by Lalupa, edited by F l a n k e r, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Napoli_Castel_Nuovo_museo_civico_-_ingresso_di_Garibaldi_a_Napoli_-_Wenzel_bis.jpg>
+  - Saved as: files/201-035-P1 (stories 201-035)
 - **Semmeringbahn Bauzeit.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
   - Saved as: files/201-037-P1 (stories 201-037)
+- **Sosnowiec - Dworzec W. W. 1921 (71432491).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: National Library of Poland (Polona), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sosnowiec_-_Dworzec_W._W._1921_(71432491).jpg>
+  - Saved as: files/202-024-P1 (stories 202-024)
 - **König Franz Joseph I. eröffnet die Földalatti - 1896.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Unknown author, 1896, Hungarian Electronic Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:K%C3%B6nig_Franz_Joseph_I._er%C3%B6ffnet_die_F%C3%B6ldalatti_-_1896.jpg>
   - Saved as: files/203-041-P1 (stories 203-041)
+- **Inauguración de la Estación definitiva del ferrocarril de Madrid a Ciudad Real y Badajoz (Comba).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Juan Comba, La Ilustración Española y Americana, 8 April 1880, Biblioteca Nacional de España, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inauguraci%C3%B3n_de_la_Estaci%C3%B3n_definitiva_del_ferrocarril_de_Madrid_a_Ciudad_Real_y_Badajoz_(Comba).jpg>
+  - Saved as: files/204-036-P1 (stories 204-036)
+- **Milite Ignoto 1921 - Treno.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: L'Illustrazione Italiana, 1921, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Milite_Ignoto_1921_-_Treno.jpg>
+  - Saved as: files/205-004-P1 (stories 205-004)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -470,6 +506,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: State Library of New South Wales, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fort_Macquarie_Tram_Depot.jpg>
   - Saved as: files/211-023-P1 (stories 211-023)
+- **Train on a bend, descending the Rimutaka Incline ATLIB 274576.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. P. Godber, Godber Collection, Alexander Turnbull Library, APG-0158-1/2-G, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_on_a_bend,_descending_the_Rimutaka_Incline_ATLIB_274576.png>
+  - Saved as: files/211-028-P1 (stories 211-028)
 - **General Douglas MacArthur monument at Terowie railway station, South Australia.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Peterdownunder
