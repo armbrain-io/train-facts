@@ -1,0 +1,27 @@
+- 24-001: report read in a modern transcription on a county history site; scan not viewed. 29 Feb 1872 was a Thursday, matching the report.
+- 24-003: end of the stoppage from the same paper, 30 July 1877, https://railroads.unl.edu/documents/view_document_id=rail.str.0300.html
+- 24-005: exact quote includes the archive editor's bracketed place note; date is the dispatch date, the day the committee formed is not stated exactly.
+- 24-006: casualties and ending come from the same paper, 30 July 1877 (https://railroads.unl.edu/documents/view_document_id=rail.str.0300.html), not from the 25 July report; the fact rows for killed, injured and how_it_ended carry that second link.
+- 24-007: the railroad name for the receiver is taken from the Evansville item in the same report; low certainty.
+- 24-014: the paper says only "the other night"; month worked out from the issue date 11 Jan 1884, could be late December 1883.
+- 24-015: "the other morning": month worked out from issue date.
+- 24-016: day not given; month worked out from issue date.
+- 24-017: "the other morning": month worked out from issue date. A shop fire has no event type of its own, so filed as business.
+- 24-018: the National Weather Service page quotes the Rapid City Journal of 13 January 1888; the paper itself was not opened, so it is not in reports.csv.
+- no report from the time found: 24-018
+- 24-019: NWS page quoting local papers of 14-15 January 1888; the papers were not opened.
+- no report from the time found: 24-019
+- 24-021: place name is badly garbled in the machine-read text ("Lowell or similar"); check on the scan. The story is one traveler's claim.
+- 24-024: printed headline too garbled to copy, left blank.
+- 24-025: no quote kept: the machine-read sentence is garbled.
+- 24-026: the page says "extension"; that it concerned the company's government debt is this researcher's reading, not stated in the text read. The mayor's name is spelled "Mclntosh" in the machine-read text.
+- 24-027: no quote kept: machine-read text garbled.
+- 24-030: report datelined St. Paul, 2 Sept 1894; fire day taken as the day before (Saturday 1 Sept). Quote has scanning slips corrected by the fetch tool. No "fire" event type, so filed as storm.
+- 24-031: date worked out as for the Root train.
+- 24-033: read in a year-end list of 31 Dec 1894, not a report within 30 days; day garbled, so month only.
+- 24-034: year-end list, printed 31 Dec 1894; town name as machine-read, not matched to a map.
+- 24-036: date 27 June as printed in the year-end review; other histories give 26 June for the start of the boycott.
+- 24-037: toll from a year-end review; other counts exist and were not compared.
+- 24-038: event date is the likely dispatch day; the shop town is not stated in the text read, Plattsmouth is inferred from the neighbouring item. Checker: confirm on the scan.
+- 24-039: dispatch dated Genoa, Feb. 23 says "yesterday morning" = 22 Feb 1896.
+- 24-040: report says the suit began "today"; dispatch day taken as 25 Feb 1896. The outcome was not searched for: this is a claim, not a finding.

@@ -1,10 +1,4 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
-71-001,place,Mexican Central Railway (exact spot not given),,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,On the Mexican Central Railway,
-71-001,country,Mexico,,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,"MEXICO CITY, 19th September",
-71-001,railroad,Mexican Central Railway,,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,On the Mexican Central Railway,
-71-001,killed,11,people,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,Eleven soldiers were killed and fortyseven injured,
-71-001,injured,47,people,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,Eleven soldiers were killed and fortyseven injured,
-71-001,first_reported,"1912-09-20, Evening Post (Wellington, New Zealand)",,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,SOLDIERS KILLED. BURROS CAUSE A TRAIN'S DERAILMENT.,
 71-002,place,"Tunnel on the Mexico North Western line, reported from Juarez",,1914,https://paperspast.natlib.govt.nz/newspapers/AS19140209.2.23.1,newspaper,"A message from Jaurez, Mexico, states that the Mexico and Northwestern train is reported to have run into a burning tunnel",
 71-002,country,Mexico,,1914,https://paperspast.natlib.govt.nz/newspapers/AS19140209.2.23.1,newspaper,"A message from Jaurez, Mexico",
 71-002,railroad,Mexico North Western Railway,,1914,https://paperspast.natlib.govt.nz/newspapers/AS19140209.2.23.1,newspaper,the Mexico and Northwestern train is reported to have run into a burning tunnel,
@@ -105,7 +99,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 71-017,people_named,President López Obrador; Governor Layda Sansores; Luis Cresencio Sandoval,,2023,https://mexiconewsdaily.com/travel/inauguration-sections-maya-train-connecting-campeche-cancun/,newspaper,National Defense Minister Luis Cresencio Sandoval and Campeche Governor Layda Sansores unveiled an inauguration plaque,
 71-017,how_it_ended,The line opened late; it had been promised for October 2022.,,2023,https://mexiconewsdaily.com/travel/inauguration-sections-maya-train-connecting-campeche-cancun/,newspaper,"pledged at the time that it would be finished in 28 months, or by October 2022",
 71-017,first_reported,"2023-12-15, Mexico News Daily (Mexico (online))",,2023,https://mexiconewsdaily.com/travel/inauguration-sections-maya-train-connecting-campeche-cancun/,newspaper,President López Obrador inaugurates first 3 sections of Maya Train,
-71-001,event_date,1912-09,,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,"MEXICO CITY, 19th September",
 71-002,event_date,1914-02,,1914,https://paperspast.natlib.govt.nz/newspapers/AS19140209.2.23.1,newspaper,"NEW YORK, February 8",
 71-003,event_date,1927-04,,1927,https://paperspast.natlib.govt.nz/newspapers/WAG19270422.2.42,newspaper,"MEXICO CITY, April 20",
 71-006,event_date,1945-02,,1945,https://paperspast.natlib.govt.nz/newspapers/AS19450203.2.30,newspaper,MEXICO CITY. Feb. 2,

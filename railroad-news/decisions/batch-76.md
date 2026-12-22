@@ -9,4 +9,40 @@
 - Coordinates left blank: no opened page gave any.
 - Quotes came through a fetch tool asked for verbatim text. Check them against the page before publishing. Facts with a blank quote are ones the page supports but where no exact wording was returned.
 - Writing notes: words in period_words come from the opened modern pages, not from papers of the day.
-- No records: no page on Indonesia could be opened. See leads-76.csv.
+
+- no report from the time found: 76-001
+- no report from the time found: 76-002
+- no report from the time found: 76-003
+- no report from the time found: 76-004
+- no report from the time found: 76-005
+- no report from the time found: 76-006
+- no report from the time found: 76-007
+- no report from the time found: 76-008
+- no report from the time found: 76-009
+- no report from the time found: 76-010
+- no report from the time found: 76-011
+- no report from the time found: 76-012
+- no report from the time found: 76-013
+- no report from the time found: 76-014
+- no report from the time found: 76-015
+- no report from the time found: 76-016
+- no report from the time found: 76-017
+- no report from the time found: 76-018
+- no report from the time found: 76-019
+- no report from the time found: 76-020
+- no report from the time found: 76-021
+- no report from the time found: 76-022
+- no report from the time found: 76-023
+- no report from the time found: 76-024
+- no report from the time found: 76-025
+- no report from the time found: 76-026
+- no report from the time found: 76-032
+- no report from the time found: 76-035
+- Second session (22 Dec 2026, from 07:03 UTC): 37 or so records written. The lines above saying "No records" are out of date.
+- Many quotes come from newspapers as cited in later articles (tirto.id etc.); the papers themselves were not opened, so they are named in first_reported only, not in batch-76-reports.csv.
+- upi.com and two thejakartapost.com 2024 pages failed to load; skipped, no other route tried. NLB Singapore issue pages opened only sometimes and gave no article links; not used.
+- 76-001: the source ties the 1863 name to a "first train" that other sources date to 1867; kept as year, low.
+- 76-002: 7 June (Wikipedia) against 17 June (VOI) 1864; month precision used.
+- 76-015: the page gives 6 February 1942 near the landing; not clear whether that is the landing or the crash, so month only.
+- 76-020: 4 January used; the page notes other sources say 3 January.
+- 76-028: NBC page has no date of its own; 17 January 2012 taken from "Tuesday" and from other search listings of the same AP story dated 17 January 2012 (a Tuesday).

@@ -1,0 +1,63 @@
+# Batch 07 decisions
+
+- 07-001: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-001: city taken from the paper and the plant; the page does not name it
+- 07-002: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-002: "Saturday afternoon" with a paper of Sunday 19 May 1946 gives 18 May 1946
+- 07-002: headline is the title given on the archive page
+- no report from the time found: 07-003
+- 07-003: date is the archive date of the photo; the strike runs may be some days earlier
+- no report from the time found: 07-004
+- no report from the time found: 07-005
+- 07-005: "north of Dallas" is from the line of the railway; check the exact spot
+- 07-005: the scanned report closes with the year 1943 in machine-read text; taken as a misread of 1948
+- no report from the time found: 07-006
+- no report from the time found: 07-007
+- 07-007: the ordinance is known only from Truman's own joke
+- no report from the time found: 07-008
+- no report from the time found: 07-009
+- 07-009: "one of the bigger crowds" is my reading of the remarks, not a count
+- no report from the time found: 07-010
+- 07-011: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-011: event date from the archive date, the day before the paper
+- 07-012: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-012: event date set one day before the morning edition; not stated on the page
+- 07-013: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-013: photo archived 1950-08-31 and printed 1950-09-01; the exact day of the wreck is not stated, so month only
+- no report from the time found: 07-014
+- 07-014: source is a railroad club article (PDF) that quotes the federal report
+- no report from the time found: 07-015
+- 07-015: "north of Fort Worth" from the division named in the report
+- no report from the time found: 07-016
+- no report from the time found: 07-017
+- no report from the time found: 07-018
+- 07-018: date is the archive date of the photo
+- no report from the time found: 07-019
+- 07-019: 8 May 1953 was a Friday, matching the caption
+- no report from the time found: 07-020
+- 07-020: "late Saturday" and archive date 1953-05-09, which was a Saturday
+- no report from the time found: 07-021
+- 07-021: that a train struck the car is inferred from the report summary; check
+- no report from the time found: 07-022
+- 07-022: track length differs: Chronicle blog 1,600 feet, Texas Highways 970 feet
+- no report from the time found: 07-023
+- 07-023: "first commercial" rests on the magazine only
+- 07-024: caption read on the UTA archive page; the printed page itself was not seen (scan not viewed)
+- 07-024: first headline idea echoes the printed caption; reword before use
+- no report from the time found: 07-025
+- no report from the time found: 07-026
+- no report from the time found: 07-027
+- no report from the time found: 07-028
+- 07-028: another source (Texas Transportation Museum) gives 1984 for a "last run" of the Texas Special in San Antonio, apparently an excursion or slip
+- no report from the time found: 07-029
+- no report from the time found: 07-030
+- 07-030: Wikipedia list of rail accidents calls it a derailment; the San Antonio library calendar calls it a collision
+- no report from the time found: 07-031
+- no report from the time found: 07-032
+- 07-032: TPR says a Saturday in July 1970, no day given
+- no report from the time found: 07-033
+- 07-033: two sources give 20 and 21 September 1970; both kept
+- no report from the time found: 07-034
+- no report from the time found: 07-035
+- texashistory.unt.edu not tried again (known to block)
+- searched, none found: contemporary newspaper pages for the 1960s last-run records
