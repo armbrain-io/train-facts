@@ -69,3 +69,6 @@ id,field,old value,new value,reason
 46-029,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
 46-030,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
 46-032,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+46-025,main.summary,"A test run carried the mail for India over the Alps. It got to the mountain 67 minutes late and won back 57 of them on the climb and descent, and the mail became a regular traffic.","A test run carried the mail for India over the Alps. It reached Susa 67 minutes late, the mountain railway won back 57 of them, and the mail soon became a regular service.",page wording
+46-025,facts.event_date.exact_quote,,A test Indian Mail delivery was carried on 15 October.,quote as returned from the reopened page
+46-025,record,,fixed,"cited page reopened with WebFetch; wording corrected, rest matches"

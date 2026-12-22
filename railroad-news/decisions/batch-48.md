@@ -27,3 +27,6 @@
 - 48-010: rests on one Wikipedia list
 - no report from the time found: 48-010
 - oregonnews.uoregon.edu: its page text opened, but its search page asks for a human check (Turnstile); left alone. loc.gov showed a Cloudflare check; not waited out because the window is shared. WebSearch was rate limited (429) all through 06:20-06:35 UTC. Gazzetta Ufficiale PDFs show no text in the browser and paging by screenshot is not workable in a shared window.
+
+## Independent check 22 Dec 2026 10:48 UTC
+Every record rechecked: 48-001 to 48-005 earlier today, 48-006 to 48-010 now with WebFetch (OCR text read for 48-009, scan not viewed). 48-009: the Madrid dispatch dated 1 July says "last night", the accident list says 27 June; the list is followed. No duplicates found by date and country.

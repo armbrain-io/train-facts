@@ -3,7 +3,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 47-001,place,Campiglia Marittima station,,1953,https://it.wikipedia.org/wiki/Lampo_(cane),Wikipedia,,
 47-001,country,Italy,,1953,https://it.wikipedia.org/wiki/Lampo_(cane),Wikipedia,,
 47-001,people_named,Elvio Barlettani; Mirna Barlettani; Andrea Spadini,,1953,https://it.wikipedia.org/wiki/Lampo_(cane),Wikipedia,,
-47-001,how_it_ended,Killed by a shunting freight train 1961-07-22; buried in the station flowerbed; monument by Andrea Spadini,,1961,https://it.wikipedia.org/wiki/Lampo_(cane),Wikipedia,,
+47-001,how_it_ended,Killed by a shunting freight train 1961-07-22; buried in the station flowerbed; monument by Andrea Spadini,,1961,https://it.wikipedia.org/wiki/Lampo_(cane),Wikipedia,investito da un treno merci in manovra,struck by a shunting goods train
 47-001,description of the dog,stray spotted mongrel,,1953,https://it.wikipedia.org/wiki/Lampo_(cane),Wikipedia,"piccolo bastardello pezzato, senza famiglia né dimora","small spotted mongrel, with neither family nor home"
 47-002,event_date,1937-12-06,,1937,https://en.wikipedia.org/wiki/History_of_rail_transport_in_Italy,wikipedia,on 6 December 1937 an ETR 200 travelled on the Rome-Naples line at a speed of 201 km/h (125 mph),
 47-002,place,"Between Campoleone and Cisterna, Rome-Naples line",,1937,https://en.wikipedia.org/wiki/History_of_rail_transport_in_Italy,wikipedia,,
@@ -29,11 +29,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 47-006,railroad,Royal train,,1928,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
 47-006,people_named,Victor Emmanuel III; Giulio Casanova,,1928,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
 47-006,how_it_ended,"Badly damaged in the Second World War; rebuilt in 1947 and 1948 as the president's train, with the royal emblems taken off.",,1928,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
-47-007,event_date,1930-01-03,,1930,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
+47-007,event_date,1930-01-03,,1930,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,che arrivò appunto sul convoglio con i genitori il 3 gennaio del 1930.,who arrived on that very train with her parents on 3 January 1930.
 47-007,place,Rome,,1930,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
 47-007,country,Italy,,1930,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
 47-007,railroad,Royal train,,1930,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
-47-007,people_named,Umberto of Savoy; Marie José of Belgium,,1930,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
+47-007,people_named,Umberto of Savoy; Marie José of Belgium and her parents,,1930,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
 47-008,event_date,1948,,1948,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
 47-008,place,Florence (Porta al Prato) and Voghera,,1948,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,
 47-008,country,Italy,,1948,https://lavocedinewyork.com/arts/2024/06/20/la-storia-sui-binari-i-treni-di-re-presidenti-e-papi-in-italia,newspaper,,

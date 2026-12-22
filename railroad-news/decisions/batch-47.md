@@ -72,3 +72,6 @@
 - The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
 
 - Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.
+
+## Independent check 22 Dec 2026 10:48 UTC
+Every record rechecked: cited pages reopened with WebFetch (answers come through a small model; no scans viewed). 47-022: the cited page does not print the year 1921; it is general knowledge. 47-034: the page dates the last run 2 June 1984 and the new name 3 June. No duplicates found by date and country.

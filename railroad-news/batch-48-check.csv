@@ -13,3 +13,17 @@ id,field,old value,new value,reason
 48-003,record,,fixed,"Wikipedia opened; date, 25 bandits, 1 dead, 2 injured, names, money ranges, January 1873 release all match; fixed place wording and the summary (train derailed, was not stopped); no report from the time found"
 48-004,record,,ok,"Wikipedia opened; date, 04:00, place, coordinates, MZA line, 59 dead, 56 injured, cut pier, trial from 1885 and acquittal all match; no report from the time found"
 48-005,record,,ok,"El Debate of 2 October 1912 opened twice (first 100,000 of 120,000 characters read); print date, report quote, service cut to less than half, seven million deficit of Andaluces, general stoppage instructions, navy engine men in Madrid, Canalejas, shot and stone in Catalonia all found; replaced an unrelated Canalejas quote and filled the printed headline; page number not shown; OCR is noisy"
+48-009,main.event_date,1903-06,1903-06-27,"accident list opened: Montalvo bridge derailment, 27 June 1903, 44 killed, 84 injured"
+48-009,facts.event_date.value,1903-06,1903-06-27,"accident list opened: Montalvo bridge derailment, 27 June 1903, 44 killed, 84 injured"
+48-009,main.date_precision,month,day,"accident list opened: Montalvo bridge derailment, 27 June 1903, 44 killed, 84 injured"
+48-009,facts.event_date.source_link,https://oregonnews.uoregon.edu/lccn/sn96088076/1903-07-03/ed-1/seq-2/ocr/,https://en.wikipedia.org/wiki/List_of_rail_accidents_in_Spain,"accident list opened: Montalvo bridge derailment, 27 June 1903, 44 killed, 84 injured"
+48-009,facts.event_date.source_type,newspaper,wikipedia,"accident list opened: Montalvo bridge derailment, 27 June 1903, 44 killed, 84 injured"
+48-009,facts.event_date.exact_quote,,A train from Bilbao derailed near La Rioja while crossing the Montalvo bridge,quote as returned from the reopened page
+48-009,main.how_it_ended,,The accident list on Wikipedia now gives 44 killed and 84 injured.,"accident list opened: Montalvo bridge derailment, 27 June 1903, 44 killed, 84 injured"
+48-009,facts.how_it_ended,,The accident list on Wikipedia now gives 44 killed and 84 injured.,added from reopened page
+48-009,notes.what_came_out_later,,"The dead are now counted as 44, fewer than the highest early figures. The Madrid dispatch of 1 July said ""last night"", which does not fit 27 June.","accident list opened: Montalvo bridge derailment, 27 June 1903, 44 killed, 84 injured"
+48-009,record,,fixed,"OCR page reopened: 30/60, later higher counts, two engines, ten coaches, guard nearly lynched match; date and final count added from the accident list"
+48-006,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+48-007,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+48-008,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+48-010,record,,ok,"cited page reopened with WebFetch; date, place and figures match"

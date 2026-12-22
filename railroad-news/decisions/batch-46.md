@@ -80,3 +80,6 @@
 - The railroad name is sometimes the usual name for the line and not a phrase from the cited page: check it before printing.
 
 - Pictures: Wikimedia Commons file and category pages would not open with WebFetch (22 Dec 2026, about 09:20 UTC), so no picture rows were added.
+
+## Independent check 22 Dec 2026 10:48 UTC
+Every record rechecked (46-001 and 46-002 earlier today, the rest now): cited pages reopened with WebFetch, answers come through a small model, no scans viewed. 46-018 and 46-035: sources disagree, both versions kept. 46-027: the gazette of 18 April prints a speech of 17 April saying the strike began "ieri", so the 17th is a day on which the strike was running, not surely its first. Same event as another batch, a different angle: 46-010 and 103-003 (Frejus tunnel opening); not merged.

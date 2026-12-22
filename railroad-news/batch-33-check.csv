@@ -47,3 +47,31 @@ id,field,old value,new value,reason
 33-001,notes.tone,grim,proud,Notes held the Clayton Tunnel text (33-020) by mistake; the researcher's own Britannia Bridge notes put back.
 33-001,notes.player_link,A player running trains close together with telegraph signals faces the same risk.,A player who bridges the strait joins two separate lines into one route.,Notes held the Clayton Tunnel text (33-020) by mistake; the researcher's own Britannia Bridge notes put back.
 33-001,notes.confidence,medium,low,Notes held the Clayton Tunnel text (33-020) by mistake; the researcher's own Britannia Bridge notes put back.
+33-019,main.event_date,1861,1861-10,Page: first trial in October 1861 near Hanwell on the Great Western.
+33-019,main.date_precision,year,month,Same.
+33-019,main.place,Great Western Railway,"Near Hanwell, on the Great Western Railway",Same.
+33-013,main.how_it_ended,Later opened by Prince Albert,Opened by Prince Albert on 2 May 1859,Page gives the date; public trains from 4 May 1859.
+33-013,record,,fixed,"Wikipedia page reopened; changes above, rest matches. No second source."
+33-019,record,,fixed,"Wikipedia page reopened; changes above, rest matches. No second source."
+33-001,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-002,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-003,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-004,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-005,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-006,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-007,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-008,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-009,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-010,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-011,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-012,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-014,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-015,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-016,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-017,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-018,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-021,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-023,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-027,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-032,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."
+33-040,record,,ok,"Wikipedia page reopened: dates, names and numbers match. Quotes confirmed only where the reader tool repeated them. No second source."

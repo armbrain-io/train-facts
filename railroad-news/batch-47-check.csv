@@ -68,3 +68,12 @@ id,field,old value,new value,reason
 47-034,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
 47-037,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
 47-039,record,,ok,"cited page reopened with WebFetch; date, place and figures match"
+47-007,main.people_named,Umberto of Savoy; Marie José of Belgium,Umberto of Savoy; Marie José of Belgium and her parents,page: the bride arrived on the train with her parents
+47-007,facts.people_named.value,Umberto of Savoy; Marie José of Belgium,Umberto of Savoy; Marie José of Belgium and her parents,page: the bride arrived on the train with her parents
+47-007,main.summary,"The royal train brought the royal family to Rome for the wedding of Prince Umberto and Marie José, held on 8 January at the Quirinal Palace.","The royal train brought Princess Marie José of Belgium and her parents to Italy for her wedding to Prince Umberto, held on 8 January at the Quirinal Palace in Rome.",page: it carried the bride and her parents
+47-007,facts.event_date.exact_quote,,che arrivò appunto sul convoglio con i genitori il 3 gennaio del 1930.,quote as returned from the reopened page
+47-007,facts.event_date.english_translation,,who arrived on that very train with her parents on 3 January 1930.,translation of the quote
+47-001,facts.how_it_ended.exact_quote,,investito da un treno merci in manovra,quote as returned from the reopened page
+47-001,facts.how_it_ended.english_translation,,struck by a shunting goods train,translation of the quote
+47-001,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
+47-007,record,,fixed,"cited page reopened with WebFetch; corrected or a supporting quote added, rest matches"
