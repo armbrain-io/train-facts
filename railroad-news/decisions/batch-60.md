@@ -1,1 +1,11 @@
 # Batch 60 decisions
+- 60-002 rests partly on Wikipedia: no better page could be opened.
+- 60-003 is filed as scandal because the record is about the resignation offer; it still counts toward the wreck share when judging balance.
+- thehindu.com: refused as a blocked site; skipped.
+- paperspast.natlib.govt.nz: showed a human check; skipped with its mirror host dynamic-rsnz.natlib.govt.nz.
+- Limits: WebSearch was rate limited until 06:00 UTC and WebFetch hit its hourly cap about a minute after that; reset 07:00 UTC, after the 06:52 stop. The cloud browser window was in live use by other helpers, so it was not used. That is why this batch is short; its leads file lists pages found by search but NOT opened.
+- WebFetch answers through a summary. A quote is filled only where the tool gave the words in quotation marks as verbatim; other quotes are left blank. Recheck quotes before publishing.
+- Coordinates, page numbers and other fields left empty were not seen on an opened page.
+- Pictures: not searched for lack of time (not the same as "none found").
+- 60-002: no report from the time found.
+- 60-003: no report from the time found.

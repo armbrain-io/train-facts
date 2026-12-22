@@ -1,0 +1,12 @@
+# Batch 53 decisions (Netherlands 1915-today)
+- No report from the time found: 53-001, 53-002. (Papers Past held some cables in search results but shows a human check in the browser, so it was skipped; Trove returned an access-denied page.)
+- 53-001: the dbnl.org page is a later chronicle written in the style of a news item (dated 13 September, no year shown). It is kept as a fact source for the lower count of 36 dead and 37 injured, not as a newspaper report. "42 injured" and "41 dead" follow Wikipedia.
+- 53-002: the museum page says the braking-safety system was demanded afterwards; it does not name it.
+- 53-003: number of hijackers differs: Time (20 June 1977) says 13 across both sieges, Wikipedia says nine on the train. Injured: Wikipedia 6; the fetch tool summarised Time as one hijacker, two marines and nine captives. The number for the table is Wikipedia's.
+- 53-003 event_type: no "crime" type exists, so "scandal" is the nearest.
+- 53-004: page texts came through a tool that summarises; only words it returned inside quotation marks are in exact_quote. Blank quotes mean the fact was read there but not returned word for word.
+- 53-004 first_reported and 53-003 first_reported are the earliest reports opened, not proven first.
+- NPR print date taken from the date in its address.
+- Pictures: searched none (no time or fetch budget); none recorded for 53-001 to 53-004.
+- Blocked or refused: paperspast.natlib.govt.nz (human check), trove.nla.gov.au (access denied). Not worked round.
+- The shared web fetch limit was used up twice (05:51 and shortly after 06:00 UTC).

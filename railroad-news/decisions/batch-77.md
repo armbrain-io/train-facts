@@ -2,3 +2,12 @@
 
 - Papers Past showed a human check in the shared browser window; site skipped, check not touched.
 - The browser window was shared with other helpers, so it was not used for this batch; work done with web search and page fetches.
+- 77-007: no report from the time found
+- 77-001, 77-003: the agency page shows only its own date, so the event is dated to the month.
+- 77-002: the report dated 1948-03-01 says "today", but the page may be dated a day after the blast; year precision kept and both possible days left open. "end" is a misprint in the source, kept.
+- 77-004, 77-005, 77-006: day worked out from the weekday named and the report date (Wednesday, Tuesday, Friday).
+- 77-007: Wikipedia only; Hebrew papers of the week are linked there but were not opened. The 1992 JTA report (77-004) says the first passenger train ran on 22 October 1892; clash left open.
+- Some fetched pages came as a mix of summary and quotes. Only wording the tool gave inside quote marks was used; other quotes are blank (for example the $2 billion in 77-005).
+- Trove and Utah Digital Newspapers: access denied by bot protection, skipped. loc.gov newspaper pages: fetch failed.
+- Page fetches ran out (shared hourly limit) shortly after 06:00 UTC, before the deadline.
+- Pictures: not searched for 77-001 to 77-007 for lack of page fetches.
