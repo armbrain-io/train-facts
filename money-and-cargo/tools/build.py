@@ -115,7 +115,7 @@ def main():
             if len(quote.split()) >= 40:
                 problems.append(f"{rid}: {c} quote too long")
             if c == "currency" and not any(m in (ctx + " " + row_quote + " " + quote).lower() for m in
-                    ("руб","коп","rbl","ruble","kop","$","£","¥","元","yuan","rmb","thlr","thaler","sgr","silbergr","sg.","pfennig","pf.","pfg","fl.","gulden","kr.","xr.","kreuzer","mk","lire","fr.","peseta","réis","$","piastre","krone","öre","penni","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael")):
+                    ("€","euro","руб","коп","rbl","ruble","kop","$","£","¥","元","yuan","rmb","thlr","thaler","sgr","silbergr","sg.","pfennig","pf.","pfg","fl.","gulden","kr.","xr.","kreuzer","mk","lire","fr.","peseta","réis","$","piastre","krone","öre","penni","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael")):
                 problems.append(f"{rid}: quotes do not show the currency {r[c]}")
             facts.append({"id": rid, "field": c, "value": r[c], "unit": unit_for.get(c, ""), "year": r["year"],
                           "source_link": fields.get("_l", {}).get(c, link), "source_type": stype, "exact_quote": quote,
