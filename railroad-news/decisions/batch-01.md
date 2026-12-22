@@ -26,6 +26,14 @@
 - 01-028 date: item under Friday, February 3, 1860 says "on Wednesday" = 1 February 1860. The weekly issue date is 7 February 1860 (one week after the issue of 1 February and one before 14 February).
 - 01-029 date: item under Thursday, February 16, 1860 says "yesterday" = 15 February 1860. Weekly issue date 21 February 1860 from the one-week sequence after 14 February.
 - 01-030: event = the letter dated Austin, Feb. 7, 1860. Treasurer's name: the paper calls him Mr. Randolph; initials C. H. come from the state ticket printed in the Texas Republican, 5 June 1858. This record follows the loan refusal in 01-016.
-- 01-031 date: paper of Saturday 5 June 1858 says "Tuesday last" = 1 June 1858. This is not the later transcontinental company of the same name. exact_quote left empty: the zoomed scan cut off the line ends, so the text was read but not copied letter for letter. Saunders is spelled so in the paper; a 1907 paper has "Sanders".
-- 01-032 date: undated item in the paper of 5 June 1858 about recent events; May 1858 is worked out, confidence medium. exact_quote left empty for the same reason as 01-031. Bremond's first name comes from the page used in 01-002.
+- 01-031 date: paper of Saturday 5 June 1858 says "Tuesday last" = 1 June 1858. This is not the later transcontinental company of the same name. Saunders is spelled so in the paper; a 1907 paper has "Sanders".
+- 01-032 date: undated item in the paper of 5 June 1858 about recent events; May 1858 is worked out, confidence medium. Bremond's first name comes from the page used in 01-002.
 - 01-033: paid notice dated October 14, 1859, "on and after the twentieth inst." = planned start 20 October 1859.
+- 01-034 date: item under Wednesday May 13 [1857] says "yesterday" = 12 May 1857; follow-up under Friday May 15, same issue. Filed as wreck because no "fire" value exists.
+- 01-035: announcement made before the day and reprinted in the weekly of 6 May 1857; no report of the day itself read, so confidence medium.
+- 01-036: the last word of the total and the third digit of the total receipts are blurred on the scan, so no total is given; the three parts are clear. Outbound weight read as 999,800 (middle figures slightly blurred).
+- 01-037 date: review dated Friday, May 8, 1857 says "completed on the 30th ult." = 30 April 1857; the 30 is slightly blurred and could be 29, so confidence medium.
+- 01-038 date: item stands beside notices of the week of 21 December 1857; day of the ruling not given. What Burke sued over is not stated. "Jas." read as James in the summary.
+- 01-039 date: item under Friday, June 4, 1858; bids to be opened "Monday the 14th inst.".
+- 01-040: text read from a worn page with broken letters; the sum is spelled out as three hundred and sixty-two thousand dollars. Names of the secretaries partly worn, confidence medium.
+- 01-012: sources disagree on the price Houston got for the Tap: $130,000 in stock (Telegraph, 4 June 1858) and $125,000 (Telegraph, 1 June 1859). Both kept as facts.
