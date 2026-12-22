@@ -1,0 +1,18 @@
+- 107-001: newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-002: newspaper text read as a transcription in the cited document, not on the scanned page. The Madrid report quoted is 39 days after the event; La Voz de Helenes printed specials on July 1 and 6.
+- 107-003: event_date is the print date of the special number; the row was about the June 30 opening. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-004: "del pasado" in the Aug 9 paper = July. The Xunta document gives September 1899 in its running text but also cites Faro de Vigo opening coverage of July 23 and 25, 1899; July 24 kept. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-005: newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-006: "Ayer" in the July 1 paper = June 30. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-007: no report from the time found: only cited, not quoted, in the source, so no report row. Confidence low.
+- 107-008: "El jueves" in the Saturday Dec 8, 1877 paper = Dec 6. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-009: newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-010: Day of the order not given; month taken from the Aug 3 print date (the order could be from late July). Onward route by coach and ferry from the second Xunta document. newspaper text read as a transcription in the cited document, not on the scanned page.
+- 107-011: no report from the time found: the paper is cited but not quoted. Second Xunta document says he died a few hours later. Confidence low.
+- 107-012: no report from the time found: the magazine is cited but its own words not seen. Confidence low.
+- 107-013: The report quoted was printed 52 days before the opening; for Faro de Vigo June 11, 1881 only the headline "Orense y Vigo. Inauguración de la línea férrea" is given in the source. The same source dates the start of works to June 23, 1863, so nearer eighteen years.
+- 107-014: Source dates the tests Feb 8-12 citing Faro de Vigo of 14-II-1885 (headline "Pruebas del Puente Internacional sobre el Miño"); one pass over the text read the year as 1884, the print date fixes 1885. Only the headline seen. Confidence low.
+- 107-015: no report from the time found: only the headline "Inauguración del Puente Internacional" (Faro de Vigo, 27-III-1886) is given. Confidence low.
+- 107-016: no report from the time found. Confidence low.
+- 107-017: no report from the time found; 2020 feature article used.
+- 107-018: no report from the time found: only headlines of Faro de Vigo (2 and 16 March 1920) are given. Confidence low.

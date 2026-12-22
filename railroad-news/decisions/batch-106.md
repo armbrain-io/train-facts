@@ -1,0 +1,7 @@
+# Batch 106: judgment calls
+
+- Blocked or checked sites, left alone: Library of Congress newspapers (security check), Pennsylvania newspaper archive (browser check), Ticino school review PDFs on ti.ch (request rejected).
+- The hourly page-fetch limit was used up by 06:05 UTC; pages were read in the browser instead.
+- 106-001: the day of the arrests is not given in the paper of 29 August 1908; "Wednesday evening" (26 August) is the street meeting, after the arrests, so the date is set to the month only.
+- 106-001: only the English translation is online, so the quotes are the translator's English, not the Italian.
+- searched, none found: 106-001 (pictures; the archive scans need permission to reuse, so no picture row)
