@@ -1,0 +1,11 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-007-001,United States,,1901,,grain,"29,467,295",tons,,,,,"Grain loaded on US railways, year ending June 30, 1901: 29,467,295 tons, counted on the road where it started."
+SHIP-007-002,United States,,1901,,bituminous coal,"137,254,971",tons,,,,,"Bituminous coal loaded on US railways, year ending June 30, 1901: 137,254,971 tons, counted on the road where it started."
+SHIP-007-003,United States,,1901,,lumber,"42,030,554",tons,,,,,"Lumber loaded on US railways, year ending June 30, 1901: 42,030,554 tons, counted on the road where it started."
+SHIP-007-004,United States,,1901,,live stock,"8,597,820",tons,,,,,"Live stock loaded on US railways, year ending June 30, 1901: 8,597,820 tons, counted on the road where it started."
+SHIP-007-005,United States,,1901,,wool,"263,393",tons,,,,,"Wool loaded on US railways, year ending June 30, 1901: 263,393 tons, counted on the road where it started."
+SHIP-007-006,United States,,1901,,iron and steel rails,"3,920,774",tons,,,,,"Iron and steel rails loaded on US railways, year ending June 30, 1901: 3,920,774 tons, counted on the road where it started."
+SHIP-007-007,United States,,1902,,anthracite coal,"83,720,175",short tons,,,,,"Anthracite coal carried by US railroads, year ended June 30, 1902: 83,720,175 short tons, including freight received from connecting roads, so some tons count more than once."
+SHIP-007-008,United States,,1903,,anthracite coal,"68,350,635",short tons,,,,,"Anthracite coal carried by US railroads, year ended June 30, 1903: 68,350,635 short tons, including freight received from connecting roads, so some tons count more than once."
+SHIP-007-009,United States,,1904,,anthracite coal,"91,391,018",short tons,,,,,"Anthracite coal carried by US railroads, year ended June 30, 1904: 91,391,018 short tons, including freight received from connecting roads, so some tons count more than once."
+SHIP-007-010,United States,,1907,,fruit and vegetables,"21,982,354",short tons,,,,,"Fruit and vegetables carried by US railroads, year ended June 30, 1907: 21,982,354 short tons, including freight received from connecting roads, so some tons count more than once."
