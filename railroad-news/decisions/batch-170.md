@@ -8,3 +8,8 @@
 - 170-008: the page heads this "1923. May" but its newspaper code reads 14 May 1912. The code date is used because it points to a paper; the clash is kept as a fact and must be checked. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
 - 170-009: day not given; month from the print date. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
 - General: records 170-002 to 170-009 come from the "Bizarre or Funny" page of michiganrailroads.com, which quotes or shortens dated newspaper items. Items about crimes against children and deaths on that page were left out. No pictures were looked for.
+- 170-010: private names of the family left out. "Saturday evening" before Tuesday 23 February 2016 is 20 February. The two outlets disagree on whether the birth came before or after the train stopped, and both are quoted.
+- 170-011: "August" is the magazine date; the day is not given.
+- Not used: a baby born on an Amtrak train near Turlock, California (blet.org, March 2008), because "a couple of months ago" does not fix the year. gazette.com blocked the browser; washington.mogenweb.org page is gone.
+- 170-012: "the other day" in a weekly paper; month from the print date. The exact spot is not given.
+- 170-014: "Wednesday" before Friday 25 July 1902 is 23 July.

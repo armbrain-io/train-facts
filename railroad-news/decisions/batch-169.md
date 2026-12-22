@@ -25,3 +25,5 @@
 - 169-022: Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
 - 169-023: "Monday evening" was probably 6 October 1884; month given because the count is not certain. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
 - 169-024: printed 17 September 1888; day not given. Text as given by michiganrailroads.com, which may have shortened the newspaper; the original page was not seen and the headings on that site are its own.
+- 169-025: "Friday morning" in a dispatch of Saturday 29 December 1888 is 28 December. "Wild engine" then meant an engine running outside the timetable, not one without a crew.
+- 169-026: a joking piece, probably from a Dubuque paper, so the tale may be stretched; the word "bull" is read from damaged machine text ("big mil", "big ovine" for bull and bovine). Also useful: it says messenger boys on horseback met the train to get the war news.

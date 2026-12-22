@@ -5,3 +5,7 @@
 - 167-004: "12th instant" in a letter dated September 25, 1917 worked out as September 12, 1917.
 - 167-005: Beaver State Herald text comes from bad machine text (asterisks are misread letters); headline tidied in the headline field, raw in the facts. Injured = Kawakami and Tanaka; the page also names the prince's secretary, so the count may be 3.
 - 167-003: seen only as archive captions, no article text.
+- no report from the time found: 167-006
+- no report from the time found: 167-007
+- 167-006 and 167-007: the diary gives no year; 1895 worked out from the same volume ("began in 1848 ... in forty-seven years"). 167-007 is a humorist's retelling, so the stranger's figures (800 stations, 18 freight cars) are talk, not checked facts.
+- 167-008: Time of 16 June 1924 gives no day for the departure; June 1924 is worked out from the print date.

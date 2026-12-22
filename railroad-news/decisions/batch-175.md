@@ -4,3 +4,8 @@
 - 175-002: Carnegie record says left foot, Chicago Tribune says right foot; both facts kept. no report from the time found (only quoted): 175-002
 - 175-003: Carnegie obituary gives a wrong 1904 date for the medal; the act date Sept 26, 1907 is used.
 - no report from the time found: 175-004
+- 175-005: no report from the time found: 175-005 (1928 paper, plus Wikipedia for the exact day). Later dates in the notes come from newspaper items summarized at celticcousins.net/irishiniowa/kateshelley.htm.
+- 175-006: paper says only "one afternoon recently"; filed under year 1885. Story may be embroidered; confidence low.
+- 175-007: paper says only "the other day"; filed under year 1914 (printed July 2, 1914, after sea mail).
+- 175-005 to 175-007 read as machine text on Papers Past; scans not viewed.
+- 06:26 UTC: Papers Past began to show a security check in the browser. Left untouched; no more Papers Past pages opened for batches 175 and 176 by any route.

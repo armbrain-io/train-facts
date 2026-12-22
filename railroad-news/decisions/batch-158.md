@@ -13,3 +13,11 @@
 - no report from the time found: 158-011 (source type: wikipedia)
 - no report from the time found: 158-012 (source type: wikipedia)
 - 158-010/011/012: Wikipedia only (it cites O. S. Nock, 1958). Best West Coast time that summer read from the page table, 17:38.
+- no report from the time found: 158-013 (report printed 1896-08-28, event 1896-08)
+- 158-013: "the other day", told at a meeting on Fri Aug 21 1896; month is a best reading.
+- no report from the time found: 158-016 (report printed 1910-08-27, event 1910-08)
+- no report from the time found: 158-017 (report printed 1901-01-18, event 1901-01)
+- 158-014: "Saturday evening", then "On Sunday", in a paper of Sat Apr 13 1907 = Apr 6. Child's name left out.
+- 158-015: "Sunday" in a paper of Fri Feb 13 1914 = Feb 8.
+- 158-016: day of drive and of hearing not printed; month from the print date (also in Abergavenny Chronicle Aug 26 1910). "X5" in the page text is a misread pound sign; the Abergavenny search listing shows £5.
+- 158-017: place not printed, left blank; month from the print date.

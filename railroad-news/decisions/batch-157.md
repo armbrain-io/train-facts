@@ -1,7 +1,7 @@
 - no report from the time found: 157-001 (report printed 1907-08-21, event 1907-08)
 - no report from the time found: 157-002 (report printed 1908-08-03, event 1908-06-03)
 - Method: loc.gov and cdnc.ucr.edu showed a bot check in the browser and were skipped. WebSearch and WebFetch were rate limited. US stories taken from cables and reprints in Papers Past (New Zealand), read in the searchable text, so confidence is medium.
-- 157-001: cable dated Aug 20 1907 gives no day for the crash; month only.
+- 157-001: Evening Express of Aug 19 1907 says "yesterday", so Aug 18; it is filed at Great Barrington. The New Zealand cable of Aug 20 has the family driving toward Ashley and calls the train the Pittsfield express. Record edited by hand after adding.
 - 157-002: dateline June 4, "yesterday" = June 3 1908.
 - 06:00 UTC: Papers Past began answering page fetches with a bot-protection page (Incapsula). Stopped using the site from then on, in the browser too. Unread finds put in leads-157.csv.
 - Two Papers Past pages (NOT18990306.2.7, PBH19020724.2.52) came back only as a paraphrase with no verbatim lines, so no record was made from them.
@@ -13,3 +13,8 @@
 - no report from the time found: 157-005 (source type: government history page quoting a newspaper of the time)
 - no report from the time found: 157-006 (source type: wikipedia)
 - 157-006: day disputed in the sources, so month only (August is what the two dated accounts share; one biography says September).
+- no report from the time found: 157-008 (report printed 1893-06-20, event 1893)
+- 157-007: "CHICAGO, Thursday" in a Friday Apr 8 1910 paper = Apr 7. Page text reads "Sane Fe", taken as Santa Fe.
+- 157-008: "not long ago" in June 1893, year only and not certain.
+- no report from the time found: 157-009 (report printed 1893-06-08, event 1893)
+- 157-009: quoted from a "recent issue" of a San Francisco paper; the trip was "last week" to that writer, so only the year is given.

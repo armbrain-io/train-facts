@@ -3,3 +3,8 @@
 164-003: exact landing day not in the article; month precision. Dispatch dated 20 Oct. Printed 15 Nov.
 164-004: dateline 14 Nov, "last evening" = 13 Nov.
 164-006: report dated 13 June does not give the day of the Eugene stop; month precision.
+164-008: no report from the time found within 30 days of 1 Apr 1903 (paper printed 22 Jul, dispatch dated 4 Jun); no report from the time found: 164-008.
+164-009: machine text gives the dateline as "April IS" (15 or 18); month precision.
+164-010 to 164-012: three separate events from one long 9 June 1939 page, which prints several cables. 164-011 people list includes the investiture on the moving train, a side story in the same report; those men were not said to be on the pilot train.
+164-013: event date worked out: cable dated 12 June, received 8.35 pm 12 June NZ time (early morning in New York); departure "just before midnight" = 11 June. Article does not name the Hyde Park station.
+164-014, 164-015: no report from the time found: 164-014, 164-015. RFK injured count left blank.
