@@ -4,3 +4,223 @@
 
 - Locomotive-hauled carriages only. Multiple unit cars belong to batch 05.
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-22 16:44 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-07-check.csv. No record was removed.
+- Facts that a browser could not see on partly paywalled pages were removed or re-sourced.
+- Records 005 and 012 have no usable picture.
+
+## Calls and gaps by record
+
+- RS-007-001: Record covers a family of designs; figures are labelled with the vehicle type they belong to.
+- RS-007-001: The LMS Society page describes the style; it names no designer, so designer is blank.
+- RS-007-001: No. 7828 is an open (vestibule) third of the same period, not a side-corridor coach; its count is labelled.
+- RS-007-001: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-001: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-001: No new price, track gauge or crew opinion was found in an allowed source, so those fields are blank.
+- RS-007-001: searched, none found: front, drawing, compartment interior
+- RS-007-001 (pictures): The 1928 plate is tagged public domain by the person who scanned it, with no proof the rights had ended: marked DO NOT USE.
+- RS-007-001 (pictures): Rejected "LMS carriage (14031890492)": it shows only a crest on an older coach in another scheme.
+- RS-007-001 (pictures): LMS No. 7965 on Commons is an older four-wheeled coach, not this stock.
+- RS-007-002: The museum prints the length as 60 13/16' but also gives 18309 mm, which equals 60 ft 0 13/16 in; converted on that basis.
+- RS-007-002: The accident report has a column headed only 'Weight' and does not call it tare or label the coaches Period III. Nos. 13183 and 26864 were matched by number and 1950 date to the Period 3 series in the RCTS list (Nos. 12992 and 26880); that match is our inference.
+- RS-007-002: First and last building years are blank: no allowed source stated them plainly.
+- RS-007-002: Accident report quotes keep the scanned text's stray marks.
+- RS-007-002: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-002: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-002: No new price, track gauge or crew opinion was found in an allowed source, so those fields are blank.
+- RS-007-002: searched, none found: front, interior, drawing
+- RS-007-003: The record covers a family of types; every figure names the vehicle it belongs to.
+- RS-007-003: The common '61 ft 6 in' body length was seen only on hobby sites, so it is not used as a fact.
+- RS-007-003: The Welwyn 1935 report lists the coaches only as 'Third class', with steel frame, wood body, not by diagram; they are taken as this stock from their building years, our inference.
+- RS-007-003: Last building year is blank: not stated in an allowed source.
+- RS-007-003: Accident report quotes keep the scanned text's stray marks.
+- RS-007-003: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-003: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-003: No new price, track gauge or crew opinion was found in an allowed source, so those fields are blank.
+- RS-007-003: Builder of No. 10178 disagrees within one owner's papers: its history sheet says Doncaster, its stock list of 24 January 2026 says York. Both works are in the maker field.
+- RS-007-003: searched, none found: front, compartment interior, drawing
+- RS-007-003 (pictures): No. 24105 (Diagram 186) is also used in RS-007-027, because both records cover Diagram 186.
+- RS-007-004: Observation car seats disagree: the period magazine says 14, Wikipedia (citing Harris) and the RCTS list say 16. Both kept.
+- RS-007-004: Designer left blank: the period article credits Gresley with the articulation principle, not plainly with these coaches.
+- RS-007-004: Wikipedia's note on restoration is older than the 2021 Railway Magazine report that No. 1729 was finished.
+- RS-007-004: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-004: No price, gauge, or per-coach weight found in an allowed source.
+- RS-007-004: searched, none found: front (other coaches), interior, drawing, 1937 condition in color
+- RS-007-004 (pictures): The tail glazing shown belongs to a later rebuilt form; the picture must not be used as evidence for the 1937 shape or colors.
+- RS-007-005: The period article prints 'miles and hour'; the quote keeps that misprint.
+- RS-007-005: Maker and designer are blank: no opened allowed source stated them for the coaches.
+- RS-007-005: Wikipedia gives 462 ft 2 3/8 in for engine and train together, not the coaches, so it is not entered as the length.
+- RS-007-005: Papers Past (natlib.govt.nz) 1935 reports showed a bot check when fetched; skipped.
+- RS-007-005: No survivor was found and no source said none exist, so survivors_today is blank.
+- RS-007-005: searched, none found: side, front, interior, drawing, any picture free to use
+- RS-007-005 (pictures): P01: a 1935 photo posted under an open license by a modern contributor; nothing on the page shows that they took it or own the rights, so DO NOT USE.
+- RS-007-005 (pictures): P02: unknown photographer, newspaper of 1935, "old" public-domain tag without proof: DO NOT USE.
+- RS-007-005 (pictures): Both pictures are black and white, so no color is noted from them.
+- RS-007-006: Years built are blank: the coaches were formed from existing carriages and no opened source gave their building dates.
+- RS-007-006: The separate 1939 train sent to the United States is described as new stock on hobby sites, but no allowed source opened described its coaches; it is only mentioned.
+- RS-007-006: Three New Zealand Railways Magazine and Papers Past pages led to bot checks and were skipped.
+- RS-007-006: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-006: Brake third No. 5987 at the National Railway Museum wears red and gold Coronation Scot paint, but its museum page gives diagram 1968 and Wikipedia gives the 1937 train's brake thirds as D1905. It is not counted as a survivor of the blue 1937 train.
+- RS-007-006: No maker, designer or survivor was confirmed.
+- RS-007-006: searched, none found: front of a coach in blue, interior, drawing, free picture of the 1937 blue train
+- RS-007-006 (pictures): P01 is public domain in France only: DO NOT USE.
+- RS-007-006 (pictures): P02 removed: it shows the train sent to America in 1939, a different set of coaches.
+- RS-007-006 (pictures): P03 removed: No. 5987 is diagram 1968 on the museum page, while Wikipedia gives the 1937 train's brake thirds as D1905, so it is not shown to belong here. It is kept in RS-007-002.
+- RS-007-007: Record covers a family of designs, from bow-ended coaches of the 1920s to the later large-window type; figures name the coach they belong to.
+- RS-007-007: The bow ends were meant to shorten the corridor connections after complaints from nervous passengers (2857 Society page).
+- RS-007-007: The common name '57 ft' and the listed 58 ft 4½ in are both in the society's text: the longer figure is overall over the bowed ends.
+- RS-007-007: The £3,600 price comes from a heritage trust page without a year.
+- RS-007-007: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-007: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-007: searched, none found: front, drawing
+- RS-007-007 (pictures): P04 is Diagram C54, one of the 1920s types. Its end is in shadow, so the end shape is not described.
+- RS-007-007 (pictures): P01-P03 show 1930s coaches with flat ends; do not copy those ends for the 1920s bow-ended form.
+- RS-007-008: Body width 9 ft 7 in has no field of its own, so it is given under known_faults because the source ties it to route limits.
+- RS-007-008: As built the coaches had full-width lowering windows, replaced in 1938 by fixed lights with shallow sliding ventilators (Didcot page): useful for the build notes.
+- RS-007-008: No weight, price, gauge or retirement year found in an allowed source.
+- RS-007-008: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-008: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-008: searched, none found: whole side, dining room interior, drawing
+- RS-007-009: Maker of the Diagram D.133 brake thirds (Lot 1732) disagrees: the RCTS list says Swindon, while Didcot and the South Devon Railway Association say Metropolitan-Cammell. Both kept; the owners' pages look more reliable.
+- RS-007-009: Seats of the D.133 brake third disagree: RCTS says 32, the South Devon Railway Association page for No. 2180 says 64. The 32 figure is used.
+- RS-007-009: Milton 1955 accident report was read but does not say its Great Western coaches were Hawksworth type, so its construction notes are not used.
+- RS-007-009: No weight, total built, or retirement year found in an allowed source.
+- RS-007-009: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-009: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-009: Fact check: the South Devon Railway Association page gives 64 seats only for a previous owner's planned, unfinished layout of No. 2180, so it does not contradict the 32 seats in the RCTS list.
+- RS-007-009: Length of No. 2202: a Wikimedia Commons caption says 63 ft; the 64 ft figures are for Nos. 7372 and 2232. The Didcot page for No. 2202 could not be opened in this check (error 403), so its own length is not confirmed.
+- RS-007-009: searched, none found: front, drawing
+- RS-007-009 (pictures): Picture captions call No. 2202 a 63 ft coach built at Swindon; the fact file gives 64 ft for two other brake coaches and records the maker as disputed.
+- RS-007-010: Built to several body widths for restricted lines (narrow stock for the Hastings line); width is not a field, noted here.
+- RS-007-010: The RCTS list calls No. 1309 a joint Lancing/Eastleigh product, agreeing with the Bluebell page.
+- RS-007-010: The present-day count comes from Wikipedia only.
+- RS-007-010: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-010: No new price, track gauge or crew opinion was found in an allowed source, so those fields are blank.
+- RS-007-010: searched, none found: front, drawing
+- RS-007-011: Lengths of the same open third type differ: Bluebell gives 64 ft 6 in for No. 1481, the Vintage Carriages Trust gives 67 ft 1 in for No. 1469. The longer figure may be over buffers, but the page does not say, so both are kept.
+- RS-007-011: First, last and total built are blank: preserved examples date from 1946-47 to 1951 (RCTS list, 1 January 2026), but no source opened gave the full range.
+- RS-007-011: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-011: No new price, track gauge or crew opinion was found in an allowed source, so those fields are blank.
+- RS-007-011: searched, none found: front, whole side view, compartment interior, drawing
+- RS-007-012: A Science Museum end-vestibule model of 1932 is not this stock.
+- RS-007-012: No weight found in an allowed source.
+- RS-007-012: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-012: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-012: First building year, the count of 488, the price of 5,609 pounds and the withdrawal dates were removed: one page is now paywalled and the other is gone, so no reader can check them.
+- RS-007-012: searched, none found: any free picture of a corridor coach of this type
+- RS-007-012 (pictures): P01 removed: its caption names no coach number, and the coach is said elsewhere to be an open third, not this corridor type.
+- RS-007-012 (pictures): No free picture of a Thompson corridor coach with compartments was found, so there are no build notes.
+- RS-007-013: Renamed from '1928 British Pullman kitchen/parlour cars (K type)' because the record is limited to the all-steel cars.
+- RS-007-013: Builder disagrees: Bluebell, RCTS and two trade magazines give the Metropolitan company; keymodelworld.com says Birmingham Railway Carriage & Wagon Company. The Metropolitan company is used.
+- RS-007-013: Car No. 64 'Christine' (also 1928, 63 ft 10 in, 39 tons) is left out: its Bluebell page names a different builder and describes rotten timber, so it is not one of the all-steel cars.
+- RS-007-013: Length of 68 ft 10 in is as printed for Car No. 76; Car No. 64 is printed as 63 ft 10 in on the same site, so a typing slip is possible. The checker should compare.
+- RS-007-013: GWR cars Zena and Ione are listed by RCTS as Metropolitan cars of 1928.
+- RS-007-013: The magazine site greatbritishlife.co.uk refused the fetch, Papers Past showed a bot check; both skipped. A doctoral thesis on the Pullman company (White Rose repository) could not be read as a .docx.
+- RS-007-013: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-013: No designer or price found in an allowed source.
+- RS-007-013: Fact check: the 68 ft 10 in length was removed. No allowed source confirmed it; the only other figure found was 63 ft 10 in over headstocks on a hobby database.
+- RS-007-013: searched, none found: front, interior, drawing
+- RS-007-014: Count: the RCTS page's batch table (4 + 4 + 16 + 2) adds up to 26, but its introduction gives 10 + 17 = 27. The introduction's figures are quoted; one car (24276) never got a later number.
+- RS-007-014: No. 650 is the original number of the museum's No. 9135.
+- RS-007-014: Eighteen cars were changed in 1958-59 to propane cooking and plastic laminate interiors (LNER Coach Association page); useful for the build notes.
+- RS-007-014: No. 641's weight, a price and the final withdrawal year were not found in an allowed source.
+- RS-007-014: RCTS preserved-stock lists (dated 1 January 2026) cover preserved vehicles only; the PDF text runs columns together and repeated spaces were collapsed in quotes.
+- RS-007-014: Several quotes come from stored copies whose retrieval date was not shown; present-day facts carry the date this batch checked them, or the source's own date.
+- RS-007-014: Builder of No. 9135: the museum page says York and a Wikimedia Commons caption says Doncaster; the museum is followed.
+- RS-007-014: The sheet on No. 641 says York in its text, but one of its picture captions says the coach left Doncaster Works in 1937; the text and the owner's 2026 stock list both say York.
+- RS-007-014: searched, none found: front, drawing
+- RS-007-014 (pictures): A Commons caption says No. 9135 was built at Doncaster; the museum page, opened in this check, says York, so York stands.
+- RS-007-015: No opened page gave a total number built, so number_built is blank.
+- RS-007-015: Length differs by source: 64 ft 6 in body (Wikipedia) against 63 ft 6 in (Avon Valley Railway); both kept. Shorter 57 ft vehicles also existed.
+- RS-007-015: Weight is one preserved coach only; the page does not say tare or loaded.
+- RS-007-015: Hidden Report view, via Wikipedia, was that the vehicles 'are not intrinsically lacking in collision resistance'; ORR's page calls the safety record poor. Later regulator view used.
+- RS-007-015: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-015: searched, none found: front, drawing
+- RS-007-016: No opened page gave a weight; left blank.
+- RS-007-016: Designer left blank: the White Rose journal article credits J. W. Innes of Swindon with the integral structure, but the fetch gave no literal sentence naming him. Worth reopening.
+- RS-007-016: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-016: searched, none found: front, drawing, later air-conditioned versions (2D-2F) not viewed
+- RS-007-017: No opened page gave a weight; left blank.
+- RS-007-017: The '848' count is Wikipedia's; the page does not say whether multiple-unit relatives are left out.
+- RS-007-017: Sleeping cars, royal saloons and Driving Van Trailers of the Mark 3 family have their own records (021, 026, 028).
+- RS-007-017: South Devon Railway says the first coach entered service in 1975; the 1972 coaches were for the prototype train.
+- RS-007-017: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-017: searched, none found: front, drawing, interior as built
+- RS-007-018: 225group.org.uk fleet list failed to load (client error); not retried.
+- RS-007-018: Transport for Wales sets have a different seating layout (246 standard, 41 first per set).
+- RS-007-018: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-018: The RAIL magazine article used earlier is paywalled and shows none of its quotes in a browser, so its eleven facts were sourced again from Wikipedia's Mark 4 page, and its count of Driving Van Trailers was dropped.
+- RS-007-018: searched, none found: front, drawing, interior as built
+- RS-007-019: first_built and last_built blank: only Wikipedia's builder cells give 'CAF ... 2016-18', without saying which year the first was finished.
+- RS-007-019: Operator's page lists 11+11+40+12 coaches (74) though it says 75; Rail Engineer and Railway Magazine agree on 11, 10, 40 and 14.
+- RS-007-019: Seated coach: 31 seats (Rail Engineer) against 'up to thirty' (operator).
+- RS-007-019: No opened page gave weight or this fleet's maximum speed; Rail Engineer's 100 mph sentence is about the Mark 5A.
+- RS-007-019: Contract price differs: £150 million (Railway Magazine) and about €200m (Rail Business UK); different currencies, both kept as printed.
+- RS-007-019: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-019: Wikipedia splits the 75 as 11 seated, 11 lounge, 41 sleeper and 12 accessible coaches; the record keeps Rail Engineer's 11, 10, 40 and 14.
+- RS-007-019: searched, none found: front, beds in a compartment, club car interior, seated coach interior, drawing
+- RS-007-020: Width differs: 2.7 m (Rail Engineer) against 2.75 m (Wikipedia); no width field, noted only.
+- RS-007-020: RAIL (September 2023) called it a £110 million fleet; not used as price_new because it is not stated to be the new price.
+- RS-007-020: International Railway Journal's 2018 seat figures (310 plus 30) do not match the 291 in later sources; 291 used.
+- RS-007-020: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-020: searched, none found: drawing, standard-class interior, interior in TransPennine use
+- RS-007-021: Total differs: 208 on Wikipedia's Sleeper Either Class page, 207 on its Mark 3 page (order cut from 236).
+- RS-007-021: Weight disagrees strongly: 43 t (Wikipedia) and 33 tons (Avon Valley Railway); both kept. The 33-ton figure looks low for a sleeping car and equals that site's figure for a Mark 1 open coach.
+- RS-007-021: Avon Valley lists 11 berths for 10542, which does not fit the 12 or 13 compartments elsewhere; not used.
+- RS-007-021: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-021: Wikipedia's Sleeper Either Class page gives 1981-1984 in its table but 1982-1984 in its text; 1981 is kept because a preserved car is dated to that year.
+- RS-007-021: searched, none found: front, corridor interior, interior as built, drawing
+- RS-007-021 (pictures): The record says the Caledonian Sleeper withdrew its cars in 2019. These pictures show other cars still in use with Great Western Railway, so "retired" applies only to that operator.
+- RS-007-022: Wikipedia's old sleeping-car article now redirects to its Mark 1 article; facts come from that page (copy of 2026-07-25).
+- RS-007-022: An older mirror of the article gives 11 berths (first) and 22 (second), a 63 ft underframe, and 133 SLF, 55 SLC, 192 SLSTP. Not cited because it is a mirror; look for them on the live page.
+- RS-007-022: Survivors left blank: the live table lists Nos. 2080, 2108, 2127, 2131, 2132 and 2500, but the entries were only paraphrased. Avon Valley's No. 2599 was sold in October 2007.
+- RS-007-022: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-022: searched, none found: front, interior, drawing
+- RS-007-023: Maker: the museum page names Wagons-Lits as maker, Wikipedia names ANF; the builder is used.
+- RS-007-023: Museum's web address and an older copy say 1933, the present title says 1936; 1936 used. Wikipedia dates the batch 1935/36.
+- RS-007-023: The 31 December 1974 withdrawal date for 3792 is on the museum page but was only paraphrased by the fetch, so it is not in the row.
+- RS-007-023: A final seven cars were built in 1952 (French register: one of 7 replacing war losses). Wikipedia says No. 3801 was destroyed by fire in 2025. No. 3987 is held at Saint-Quentin, France.
+- RS-007-023: Built to fit the British loading gauge (Wikipedia; French register: 'Voiture au gabarit britannique pour le Night-Ferry'). Museum also gives height 3835 mm and width 2769 mm.
+- RS-007-023: No opened page gave berths or weight. nzetc.victoria.ac.nz sent the fetch to a page with a bot check; stopped there.
+- RS-007-023: Checker: the cars were built in France for a French-based company; country "Britain" rests on the route only. Consider "Britain / France".
+- RS-007-023: searched, none found: front, interior, drawing
+- RS-007-023 (pictures): The caption says the car was at York in 2010; the record says it is now at Shildon. No conflict, it moved.
+- RS-007-023 (pictures): Wheels and bogies are hidden by the platform in the picture.
+- RS-007-024: Counted as a 1947 type because the observation bodies date from then, though the vehicles are older (No. 13 from 1917, No. 14 from 1918; both became Pullman cars in 1921).
+- RS-007-024: The Heritage Railway article says one 'of only two surviving examples of the type'; Wikipedia says two were used in all.
+- RS-007-024: No opened page gave length or weight; blank.
+- RS-007-024: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-024: Number of the Swanage car: 14 is painted on it and Wikipedia agrees; captions by one photographer say 13. That is why a caption giving 1918 and the record's 1917 seemed to clash: they are different cars.
+- RS-007-024: searched, none found: drawing, 1947 condition in color, No. 13, the Dartmouth car
+- RS-007-024 (pictures): Picture captions by one photographer call the Swanage car No. 13. The fact file and the number painted on the car in P02 say No. 14.
+- RS-007-025: Weight: Countryfile calls the cars '56-ton armour-plated versions'; the Avanti page says '56-ton armour-plated roof', which looks like a garbled version. Read as the whole armoured car.
+- RS-007-025: Heritage Railway (2022) says 799-type car had 'armour plating and shutters over the windows'.
+- RS-007-025: Armour: the museum says No. 799's plates were removed in 1947, and Wikipedia says the plating came off shortly after the war, so the 56 tons is the wartime state only.
+- RS-007-025: Bogies: six wheels each can be counted in the pictures, but no opened page says so, so the wheel field stays blank.
+- RS-007-025: searched, none found: front, drawing, bedroom and bathroom interior
+- RS-007-025 (pictures): The interior picture was copied from an enthusiast wiki and tagged public domain with no sign that the photographer gave it away: DO NOT USE.
+- RS-007-025 (pictures): Captions say the armour was removed after the war; the museum page for No. 799 confirms it and gives 1947.
+- RS-007-026: Maker left blank: no opened page names who did the 1977 conversion.
+- RS-007-026: Wikipedia lists other Mark 3 royal vehicles (2914 and 2915 sleeping cars, converted 1985); 2914 was sold in 2001.
+- RS-007-026: Rail Staff says two coaches were High Speed Train prototypes; the Science Museum has no entry for these saloons that we found.
+- RS-007-026: 2904 was built for the Duke of Edinburgh and has a kitchen according to Yahoo News.
+- RS-007-026: searched, none found: front, whole side, interior, drawing
+- RS-007-026 (pictures): Saloons 2903 and 2904 could not be identified by number in any free picture seen.
+- RS-007-027: first_built and last_built left blank: opened pages date single survivors (1934 to 1938), not the class. The usual 1933 start date is only on enthusiast sites.
+- RS-007-027: Green and cream Tourist livery: the LNER Coach Association confirms the colours existed ('LNER Tourist colours of green and cream'), though No. 43632 was painted so in preservation. Other survivors are finished in varnished teak.
+- RS-007-027: No. 56856 was built with 'the famed LNER bucket seats', later changed for straight-backed seats.
+- RS-007-027: SVR page gives Diagram 168 in its details and 186 in its text; the owning association's list says 186.
+- RS-007-027: No. 23956 is dated 1936 in the May 2025 list and a newsletter, 1938 on another of the association's pages.
+- RS-007-027: SVR page says the first welded underframes cut the weight of No. 43600's batch 'by about one ton'; no total weight found.
+- RS-007-027: No opened page gave seats, length or number built. nzetc.victoria.ac.nz sent the fetch to a page with a bot check; stopped there.
+- RS-007-027: 'North York Moors Railway' in this record is the association's NYMR.
+- RS-007-027: The May 2025 stock list has been taken down; the list of 24 January 2026 is a picture of a table, and quotes from it join the cells of one row. It also dates No. 23956 to 1936.
+- RS-007-027: searched, none found: front (without train), drawing
+- RS-007-028: It carries no passengers: Wikipedia notes a rule 'that prohibited passengers in the leading carriages of trains that run faster than 100 miles per hour'. Kept as kind 'passenger car' to match the batch; capacity blank.
+- RS-007-028: Length and weight are one shared infobox figure for both marks.
+- RS-007-028: Infobox build dates start in 1988, though the page says the first was delivered in March 1989.
+- RS-007-028: Several pages came back as a stored copy; where a value is about today, the stored copy's date is given.
+- RS-007-028: A count of 31 Mark 4 vehicles was seen earlier in RAIL magazine, but the page is paywalled and does not show it, so only Wikipedia's 32 is kept.
+- RS-007-028: searched, none found: cab interior, van interior, drawing
