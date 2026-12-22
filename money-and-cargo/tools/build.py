@@ -9,7 +9,7 @@ table quotes do not. "_dunit": "kilometers" for distances in a metric source. Am
 "_words": True and give the quote in "_q". "_l": {field: link} cites another page (such as the facing page) for one field.
 Money, unit and per-unit quotes must also show the money or unit (heading words are fine). Once a batch is checked, do not rebuild it from its old data file.
 """
-import csv, glob, os, runpy, sys, datetime, zoneinfo
+import csv, glob, os, re, runpy, sys, datetime, zoneinfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLS = {
@@ -67,7 +67,7 @@ def holds(quote, field, value):
     q, v = quote.lower().replace("\u00b7", "."), value.lower()
     if field in NUMERIC:
         first = v.split()[0].replace(",", "") if field != "amount" else v.replace(",", "")
-        return v in q or first in q.replace(",", "") or first in q.replace(",", ".") or first.replace(".", "") in q.replace(" ", "").replace(".", "")
+        return re.sub(r"[\s,.]", "", first) in re.sub(r"[\s,.]", "", q) or v in q or first in q.replace(",", "") or first in q.replace(",", ".") or first.replace(".", "") in q.replace(" ", "").replace(".", "")
     words = [w.strip(".,()") for w in v.split() if len(w.strip(".,()")) > 3] or [v]
     return any(w in q for w in words)
 

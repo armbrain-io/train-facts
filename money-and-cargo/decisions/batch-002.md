@@ -1,0 +1,30 @@
+# Batch 002: United States outside Texas, 1830 to 1849
+
+## Choices
+- Cents are dropped from the money columns of accounts and shipments and kept in the row quotes. Averages, fares and pay keep every printed digit.
+- The travellers' guide prints no date for its fares, so the year is empty on 16 fares. The library dates the book 1846. The Boston to Worcester fare comes from a report dated May 25, 1844 and also has no year.
+- Fuel and train-crew wages per mile run come from an engineer's article of the 1840s that used company reports, not from the reports themselves. They are whole-crew costs per mile, not one man's pay. Road names are kept as he prints them ("Georgia Road", "Central Road", "Western Road").
+- The 1835 Charleston and Hamburg rates come from a 1908 book that reprints an 1835 almanac. "Per ft." is kept as printed; a line below the table speaks of cubic feet.
+- The two Boston and Worcester freight rates were set by referees as one railroad's payment to the other. They are marked published because the list has no better word, and the summaries say they are not what a shipper paid. The award's date was not read.
+- Boston and Worcester 1843: the table is for "the year ending on the first of December last" in a report dated May 25, 1844. The year is worked out from that; the year quote is a heading lower on the same page.
+- Brakemen and conductors on the Baltimore and Ohio: the page gives no date for the rates, so the year is empty. The report answers an order of January 1843.
+- Clerk and depot agent pay is the rate for the number of men named in who_it_covers; the table lists several rates for each job.
+- Year for a May to May or June to May year is the year it ends.
+
+## Total check
+- Raleigh and Gaston 1841-42: the printed cotton total is 749, the same as the flour total. The nine depots add to 5,146 bales. The total is not used; one depot is. All other column totals used add up.
+- Baltimore and Ohio 1842, Baltimore and Susquehanna 1841, Boston and Worcester 1843 and Raleigh and Gaston 1842: receipts and expenses add to the printed totals.
+- Raleigh and Gaston 1842: net is receipts less payments less $3,441.24 still owed.
+- Boston and Worcester tons are 88,324 on the scan; the machine text reads 88,824.
+
+## Gaps
+- No daily pay for enginemen, firemen or track laborers; no hours.
+- No shippers' tariff by kind of cargo for the 1840s, and no coal rates.
+- No everyday prices, rails, ties, water, tolls or insurance.
+- 1830s are thin: one account (1838), one tariff (1835), some Baltimore and Ohio pay (1835 to 1839). Nothing before 1835.
+- Philadelphia and Reading, South Carolina and Western Railroad have no account rows.
+
+## Not reached
+- The Georgia Railroad reports for 1840-1842 on archive.org would not show page images through the image address.
+- The American Railroad Journal volumes and the 1840 Tanner guide were only partly searched, by page reader; nothing was taken from them.
+- Von Gerstner's reports and the Massachusetts returns were not found on archive.org in the searches made.
