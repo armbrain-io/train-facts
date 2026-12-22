@@ -11,3 +11,8 @@
 - Borki: Auckland Star gives 21 dead on October 31; the longer cables of November 1 give no total. The event day was not stated in any page opened, so only the month is given. Later papers spell the place "Berki".
 - doaj.org (abstract on the German press and the 1888 wreck) showed a bot check: skipped, not worked.
 - Counts: 15 records, 2 of them wrecks.
+
+## Check, 2026-12-22T12:30Z
+- All 15 records rest on Papers Past and stay unverified, so the batch stays "checking".
+- Second sources added for 72-009 (Astapovo) and 72-014 (Borki), with exact days.
+- 72-001 and 160-001 tell the same blizzard, not merged.

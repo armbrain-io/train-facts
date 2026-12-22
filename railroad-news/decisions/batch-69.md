@@ -28,3 +28,10 @@
 - Kingston Turbo crash: Ottawa Journal of 16 May 1970 also mentions it. No report from the time found.
 - Newfie Bullet: no newspaper report from the time found (CBC archive page with its own 1969 report).
 - Pictures: not searched. Coordinates blank: not on an opened page.
+
+
+## Independent check, 22 Dec 2026
+- Every source page reopened; the one change is in batch-69-check.csv.
+- 69-011: the loss figure and the council decision come from two issues of the Ottawa Journal (6 April and 4 May 1954).
+- 69-035: one scan text reads "$167,00"; the paper of 29 September 1976 gives $167,800, which is used.
+- Page scans were not viewed; confidence stays low where it was low.

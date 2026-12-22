@@ -33,3 +33,28 @@ id,field,old value,new value,reason
 71-014,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
 71-015,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
 71-018,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+71-003,main.event_date,1927-04,1927-04-19,"Wikipedia article on Jose Reyes Vega dates the La Barca raid to April 19, 1927; the cable is dated April 20"
+71-003,main.date_precision,month,day,"Wikipedia article on Jose Reyes Vega dates the La Barca raid to April 19, 1927; the cable is dated April 20"
+71-003,facts.event_date (second source),(new row),1927-04-19,second source or missing fact added
+71-003,facts.killed (later count),(new row),51 civilian passengers,second source or missing fact added
+71-003,facts.killed (magazine of the time),(new row),about 50 adults and children; all but three of the train guards,second source or missing fact added
+71-003,notes.what_came_out_later,The first figure is a newspaper estimate; no official count was opened.,"Later accounts give about 50 passengers dead, not 185, and name the priest Jose Reyes Vega as leader of the attack at La Barca.",second sources opened
+71-005,facts.decree handed over,(new row),"night of 1937-06-23, for publication the next day",second source or missing fact added
+71-001,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-002,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-003,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened; second source added, see rows above"
+71-004,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-005,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-006,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-007,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-008,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-009,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-010,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-011,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-012,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-013,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-014,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-015,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+71-016,record,,ok,"rechecked 2026-12-22T12:30Z: page reopened; date, prices, sale time and quote match"
+71-017,record,,ok,"rechecked 2026-12-22T12:30Z: page reopened; date, sections, names, distance and quotes match"
+71-018,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"

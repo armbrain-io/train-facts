@@ -22,3 +22,9 @@
 - Łódź trams: the report of 14 January 2008 gives no day for the event, so month precision.
 
 - Bulgarian dates from the railway’s own fan page are mostly to the year. King Carol I held the title of prince in 1869; the page calls him king.
+
+## Check, 2026-12-22T12:28Z
+- All 33 records rechecked against the pages they cite.
+- 80-030: 19 October 1869 is in the old calendar Romania then used; 81-001 has 31 October 1869 for the same opening. 80-031 (26 August 1869) comes from the same page, so it is likely old calendar too.
+- Same event in two records, not merged: 80-023/81-021, 80-025/81-023, 80-026/81-024, 80-030/81-001.
+- 80-023: the source names "William Gladstone, a politician" as manager of the English company.

@@ -11,3 +11,12 @@
 - 70-032: the Met holds the sheet and marks other sheets of the same set as public domain, but this page states no licence, so DO NOT USE.
 - 70-038: decree July 1907, company in effect 1908, Central taken over February 1909.
 - 70-037: dead counted as García and 12 (human rights commission) or García and 14 (Reed Quest).
+
+
+## Independent check, 22 Dec 2026
+- Every source page reopened; changes are in batch-70-check.csv.
+- 70-005: the woman's death is undated in the source; year only.
+- 70-039: the State Department page is the programme written before the meeting; a toast text of the same day (American Presidency Project) was added as proof.
+- No report from the time for any record: words of Mexican papers come through later articles.
+- Duplicate check: 70-026 and 108-010: same event. Not merged.
+- Duplicate check: 70-021 and 03-017: related: line finished / first through cars, March 1884. Not merged.

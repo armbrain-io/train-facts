@@ -117,3 +117,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 71-001,injured,47,people,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,Eleven soldiers were killed and fortyseven injured,
 71-001,first_reported,"1912-09-20, Evening Post (Wellington, New Zealand)",,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,SOLDIERS KILLED. BURROS CAUSE A TRAIN'S DERAILMENT.,
 71-001,event_date,1912-09,,1912,https://paperspast.natlib.govt.nz/newspapers/EP19120920.2.95,newspaper,"MEXICO CITY, 19th September",
+71-003,event_date (second source),1927-04-19,,,https://en.wikipedia.org/wiki/Jos%C3%A9_Reyes_Vega,wikipedia,said to be carrying a shipment of money,
+71-003,killed (later count),51 civilian passengers,people,,https://en.wikipedia.org/wiki/Jos%C3%A9_Reyes_Vega,wikipedia,,
+71-003,killed (magazine of the time),about 50 adults and children; all but three of the train guards,people,,"https://content.time.com/time/subscriber/article/0,33009,751671-2,00.html",news magazine of the time (2 May 1927),Some 50 adults and children were murdered.,
+71-005,decree handed over,"night of 1937-06-23, for publication the next day",,,https://history.state.gov/historicaldocuments/frus1937v05/d659,government archive (US State Department telegram),to be published here tomorrow,

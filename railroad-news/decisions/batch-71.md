@@ -15,3 +15,8 @@
 - Pictures: none searched (time ran short); all ids open for the pictures job.
 - 71-018: one Reuter's report by Luis Verdin, sent by air mail and printed in two papers; the exact day it was written is not given, so the date is the month of printing.
 - Opened, not used: CHP19770119.2.92 (1977 level crossing wreck near Mexico City, 36 killed, 14 injured): left out because the batch already has too many wrecks.
+
+## Check, 2026-12-22T12:30Z
+- 71-016 and 71-017 reopened and confirmed. The other 16 records rest on Papers Past and stay unverified, so the batch stays "checking".
+- 71-003 now has a day (19 April 1927) and lower later counts (about 50) from two other sources; 71-005 has a second source (US State Department telegram).
+- 71-002: Wikipedia's Cumbre Tunnel page says only that a hijacked train was set afire in the tunnel in 1914; not added. This may be the same tunnel, to be checked.

@@ -73,3 +73,56 @@ id,field,old value,new value,reason
 58-033,record,,partial,"offline check only, source not reopened: no fact row has a quote, so nothing could be compared; single source (irfca.org); no report from the time found; main fields match the fact rows"
 58-034,record,,partial,"offline check only, source not reopened: no fact row has a quote, so nothing could be compared; single source (irfca.org); no report from the time found; main fields match the fact rows; the railroad field holds 'Royal train', which is not a railroad."
 58-035,record,,partial,"offline check only, source not reopened: no fact row has a quote, so nothing could be compared; single source (irfca.org); no report from the time found; main fields match the fact rows"
+58-018,facts.event_date.exact_quote,,August 1: Great Indian Peninsular Railway incorporated by an Act of Parliament.,quote added from the reopened page
+58-019,facts.event_date.exact_quote,,June: The Madras Railway company is dissolved due to a disagreement with the East India Company,quote added from the reopened page
+58-020,facts.event_date.exact_quote,,"August 11: Lord Harris, the Governor of Madras, along with some other dignitaries, participates in a trial run",quote added from the reopened page
+58-021,facts.event_date.exact_quote,,April 29: First sod turned for the Scinde Railway’s Karachi-Kotri line.,quote added from the reopened page
+58-022,facts.event_date.exact_quote,,March 3: Allahabad - Kanpur line (180km) opened.,quote added from the reopened page
+58-023,facts.event_date.exact_quote,,December 22: The EIR mainline is complete till Mughalsarai.,quote added from the reopened page
+58-024,facts.event_date.exact_quote,,May 6: The Madras-Beypore mail commences operations.,quote added from the reopened page
+58-025,facts.event_date.exact_quote,,December 21: Nalhati - Azimganj 4' gauge line opened by the Indian Branch Railway Co.,quote added from the reopened page
+58-026,facts.event_date.exact_quote,,January 1 : The Thull ghat incline between Kasara and Igatpuri is opened for public traffic.,quote added from the reopened page
+58-027,facts.event_date.exact_quote,,October - The overland mail service between Bombay and Calcutta commences.,quote added from the reopened page
+58-028,facts.event_date.exact_quote,,"April 1: Calcutta and South-Eastern Railway, having suffered extensive losses on their Sealdah-Canning line",quote added from the reopened page
+58-029,facts.event_date.exact_quote,,"The then Viceroy of India, Sir John Lawrence, declares the Meerut-Umballa section",quote added from the reopened page
+58-030,facts.event_date.exact_quote,,GIPR connection over the Thull Ghat reaches Jubbulpore (Jabalpur) from Itarsi,quote added from the reopened page
+58-031,facts.event_date.exact_quote,,The Saunders system of air-cooling first-class coaches is introduced on the GIPR.,quote added from the reopened page
+58-032,facts.event_date.exact_quote,,"Colaba Terminus commissioned, envisioned as a temporary station pending completion of a permanent line",quote added from the reopened page
+58-033,facts.event_date.exact_quote,,Seats are provided in Fourth Class accommodation.,quote added from the reopened page
+58-034,facts.event_date.exact_quote,,Special train built for the Prince of Wales on his visit to India,quote added from the reopened page
+58-035,facts.event_date.exact_quote,,"Dufferin Bridge constructed over the Ganga at Varanasi, allowing EIR trains to go from Mughalsarai to Varanasi.",quote added from the reopened page
+58-020,main.people_named,Lord Harris,Lord Harris (Governor of Madras),role on the page
+58-020,facts.people_named.value,Lord Harris,Lord Harris (Governor of Madras),role on the page
+58-020,main.place,Madras,Madras (Royapuram to Chinnammapettah),route on the page
+58-020,facts.place.value,Madras,Madras (Royapuram to Chinnammapettah),route on the page
+58-020,main.summary,Lord Harris rode on a trial run over the Madras railway. Regular passenger service was still almost a year away.,"Lord Harris, Governor of Madras, and other dignitaries rode on a trial run over some 35 miles of the new Madras railway. Regular passenger service was still almost a year away.",detail on the page
+58-025,main.railroad,,Indian Branch Railway Company,named on the page
+58-025,facts row,,58-025 | railroad | Indian Branch Railway Company |  | 1863 | https://irfca.org/faq/faq-hist.html | website | opened by the Indian Branch Railway Co. | ,added from the page
+58-028,main.summary,The Calcutta and South Eastern Railway handed its line to the government. The chronology calls it the first railway taken over by the state.,"After heavy losses, some from floods, the Calcutta and South Eastern Railway handed its Canning line to the government for the cost of building it. The chronology calls it the first railway taken over by the state.",reason and terms are on the page
+58-029,main.people_named,,Sir John Lawrence (Viceroy),named on the page
+58-029,facts row,,"58-029 | people_named | Sir John Lawrence (Viceroy) |  | 1868 | https://irfca.org/faq/faq-hist.html | website | The then Viceroy of India, Sir John Lawrence, declares the Meerut-Umballa section | ",added from the page
+58-030,main.event_date,1870,1870-03-07,the page gives 7 March
+58-030,main.date_precision,year,day,the page gives 7 March
+58-030,facts.event_date.value,1870,1870-03-07,the page gives 7 March
+58-033,main.summary,Seats were added to Fourth Class carriages and the classes were reorganised. Before that the cheapest ticket did not buy a seat.,"Seats were added to Fourth Class carriages, which then became the new Third Class. Fourth Class had been brought in without seats in 1874 to ease crowding.",detail on the page
+58-034,main.summary,A special train was built for the Prince of Wales in 1875.,A special train was built for the Prince of Wales's visit to India. It then served as the Viceroy's train for the next thirty years.,detail on the page
+58-034,main.how_it_ended,,Later used as the Viceroy's train for three decades.,on the page
+58-034,facts row,,58-034 | how_it_ended | Later used as the Viceroy's train for three decades. |  | 1875 | https://irfca.org/faq/faq-history2.html | website | is later used as the vice-regal train for the next 3 decades. | ,added from the page
+58-018,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-019,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-020,record,,fixed,"IRFCA page reopened with WebFetch 22 Dec 2026; entry matches, details corrected as logged above. No report from the time found; one website only"
+58-021,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-022,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-023,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-024,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-025,record,,fixed,"IRFCA page reopened with WebFetch 22 Dec 2026; entry matches, details corrected as logged above. No report from the time found; one website only"
+58-026,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-027,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-028,record,,fixed,"IRFCA page reopened with WebFetch 22 Dec 2026; entry matches, details corrected as logged above. No report from the time found; one website only"
+58-029,record,,fixed,"IRFCA page reopened with WebFetch 22 Dec 2026; entry matches, details corrected as logged above. No report from the time found; one website only"
+58-030,record,,fixed,"IRFCA page reopened with WebFetch 22 Dec 2026; entry matches, details corrected as logged above. No report from the time found; one website only"
+58-031,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-032,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only
+58-033,record,,fixed,"IRFCA page reopened with WebFetch 22 Dec 2026; entry matches, details corrected as logged above. No report from the time found; one website only"
+58-034,record,,fixed,"IRFCA page reopened with WebFetch 22 Dec 2026; entry matches, details corrected as logged above. No report from the time found; one website only"
+58-035,record,,ok,IRFCA page reopened with WebFetch 22 Dec 2026; entry matches. No report from the time found; one website only

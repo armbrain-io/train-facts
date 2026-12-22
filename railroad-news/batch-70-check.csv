@@ -1,0 +1,69 @@
+id,field,old value,new value,reason
+70-004,main.people_named,General Sierra y Rosso; Bishop of Tenango; Jorge Luis Hammeken,General Sierra y Rosso; Bishop of Tenagra; Jorge Luis Hammeken,"page: ""obispo de Tenagra"""
+70-004,facts.people_named.value,General Sierra y Rosso; Bishop of Tenango; Jorge Luis Hammeken,General Sierra y Rosso; Bishop of Tenagra; Jorge Luis Hammeken,"page: ""obispo de Tenagra"""
+70-005,main.event_date,1858-04,1858,the source gives no date for the death; April 1858 is the date of the complaints it quotes
+70-005,facts.event_date.value,1858-04,1858,the source gives no date for the death; April 1858 is the date of the complaints it quotes
+70-005,main.date_precision,month,year,same
+70-005,main.summary,"A train killed a woman in front of Santa Clara church, and those who hated trains in narrow streets had their proof. That month passengers were also complaining of late starts, too many tickets sold and fights for seats.","A train killed a woman in front of Santa Clara church, and those who hated trains in narrow streets had their proof. In April 1858 passengers were also complaining of late starts, too many tickets sold and fights for seats.",the death itself is undated in the source
+70-011,main.summary,The Mexican Railway cut its fares for trips to Otumba and ran pleasure trains to the fair at Ocotlán. Before the line was even finished it was selling days out.,"In July the Mexican Railway cut its fares for trips from the capital to Otumba, and that year it also ran pleasure trains from Puebla for the feast at Ocotlán. Before the line was even finished it was selling days out.","page: the Ocotlán trains ran from Puebla, not from Mexico City"
+70-011,notes.headline_ideas,"Cheap Trains to the Fair (new) | A Day at Otumba, Half Price (new) | Railway Discovers Sunday (new)",Cheap Trains to the Fair (new) | A Day at Otumba for Less (new) | Railway Discovers Sunday (new),no price is given for 1872
+70-012,main.summary,"President Lerdo de Tejada set out on the first train to run all the way to Veracruz, through brass bands, rockets and paper arches. Reporters sent telegrams from every stop.","President Lerdo de Tejada set out on the first train to run all the way to Veracruz, through brass bands, rockets and triumphal arches. Reporters sent telegrams from every stop.","page: ""arcos de triunfo"""
+70-018,notes.what_was_known_that_day,The first through freight had come from Texas.,Monterrey had a railway.,first freight from Texas is not on the page
+70-019,notes.what_was_known_that_day,The band had played both anthems.,The two lines were joined at the border.,no band or anthems on the page
+70-022,notes.headline_ideas,Bandits Pick the Wrong Train (new) | Burning Bridge Ahead! (new) | Passengers Shoot Back (new),Bandits Pick the Wrong Train (new) | Burning Bridge Ahead! (new) | Passengers Fight Back (new),"page says they defended themselves, not how"
+70-023,main.summary,"The National finished its narrow-gauge line from Mexico City to the Texas border, a shorter way north than its rival the Central.","The National finished its narrow-gauge line from Mexico City to the Texas border, a second way north beside its rival the Central.",the page does not compare the two whole lines
+70-023,notes.headline_ideas,Second Road to the Border (new) | Narrow but Shorter (new) | The Central Has Company (new),Second Road to the Border (new) | Narrow but Finished (new) | The Central Has Company (new),same
+70-027,main.summary,More than fifty North American mechanics walked out because a Mexican had been promoted over them. The mayor gave them ten days to find work or be taken up as vagrants.,More than fifty North American workers walked out after a clash over a Mexican who had been promoted above them. The mayor gave them ten days to find work or be taken up as vagrants.,page: the stoppage followed an attack on the promoted man by a North American
+70-032,main.railroad,Mexican Central Railway,,no railway is named on the page
+70-032,facts.railroad.value,Mexican Central Railway,,no railway is named on the page
+70-032,facts.railroad,,,no railway is named on the page
+70-033,facts.event_date.exact_quote,El conflicto tuvo repercusiones nacionales.,,quote removed: on the page it belongs to the June 1907 conflict
+70-033,main.summary,The Union of Mexican Mechanics struck for the same pay that foreigners got for the same work. The movement spread across the country.,The Union of Mexican Mechanics struck for more pay and for Mexicans to earn the same as foreigners for the same work.,page does not say that the 1906 movement spread across the country
+70-033,main.place,Monterrey and other railway towns,"Monterrey, Nuevo León",page places the strike in Monterrey (branch 9 of the union)
+70-033,facts.place.value,Monterrey and other railway towns,"Monterrey, Nuevo León",page places the strike in Monterrey (branch 9 of the union)
+70-033,notes.what_was_known_that_day,Shops were silent from the border to the centre.,The Monterrey mechanics were out.,page does not say shops were silent from border to centre
+70-039,facts.proof that it took place,,toasts given at the Custom House in Juárez on 16 October 1909,"row added: second source added: the first is only the programme, written before the day"
+70-039,main.summary,"The presidents of Mexico and the United States met on the border, with every step across the railway bridges set down beforehand in a protocol. Each went into the other's country and dined, with guns firing salutes.","The presidents of Mexico and the United States met on the border, with every step across the railway bridges set down beforehand in a protocol. Each went into the other’s country, and toasts were given at the custom house in Juárez.",the salutes are only in the plan; toasts confirmed by a second source
+70-039,notes.headline_ideas,"Two Presidents, One Bridge (new) | Noon Sharp at Juárez (new) | Protocol Counts the Steps (new)","Two Presidents, One Bridge (new) | Taft Crosses to Juárez (new) | Protocol Counts the Steps (new)",noon is only the planned time
+70-001,record,,ok,"sources reopened; 11 km in the article, 13.6 km in the other account, both kept"
+70-002,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-003,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-004,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-005,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-006,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-007,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-008,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-009,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-010,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-011,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-012,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-013,record,,ok,source reopened; the ball had been planned for 20 January 1873
+70-014,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-015,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-016,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-017,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-018,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-019,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-020,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-021,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-022,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-023,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-024,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-025,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-026,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-027,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-028,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-029,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-030,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-031,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-032,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-033,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-034,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-035,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-036,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-037,record,,ok,"sources reopened; toll differs (13 or 15 with the driver), both kept"
+70-038,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-039,record,,fixed,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-040,record,,ok,"source page reopened, dates, names, numbers and quotes compared; picture page reopened where there is one"
+70-026,duplicate check,,108-010,same event; not merged
+70-021,duplicate check,,03-017,"related: line finished / first through cars, March 1884; not merged"

@@ -17,3 +17,7 @@
 - The 1979 page in leads-73 (CHP19791113.2.105) was opened later and is now 73-014.
 - 73-012 to 73-016: pictures not searched, for lack of time.
 - Opened, not used: CHP19651002.2.19.1 (1965 traveller, little on the railway), CHP19761027.2.72 (nothing on Russia).
+
+## Check, 2026-12-22T12:30Z
+- All 16 records rest on Papers Past and stay unverified, so the batch stays "checking".
+- Second sources added for 73-001, 73-002, 73-003 and 73-011, with exact days for 73-001 73-003 and 73-011 and the final official toll for 73-011.

@@ -1,0 +1,93 @@
+id,field,old value,new value,reason
+78-001,facts.how_it_ended.exact_quote,The first train journey on the European mainland had gone off successfully.,just over an hour later,quote read on page
+78-002,facts.event_date.exact_quote,,Am 7. August 1847 um 13.00 Uhr war es soweit.,quote read on page
+78-002,facts.event_date.english_translation,,On 7 August 1847 at 1 p.m. the time had come.,quote read on page
+78-002,facts.how_it_ended.exact_quote,,45 Minuten später traf die Spanisch-Brötli-Bahn mit seinen 140 geladenen Gästen in Baden ein.,quote read on page
+78-002,facts.how_it_ended.english_translation,,45 minutes later the Spanisch-Brötli-Bahn arrived in Baden with its 140 invited guests.,quote read on page
+78-002,main.summary,The first railway line within Switzerland opened with a train of 140 guests from Zurich to Baden. People named it after a flaky pastry from Baden.,"The first railway line in Switzerland, as the source calls it, opened with a train of 140 guests from Zurich to Baden. Its nickname probably came from a flaky pastry made in Baden.","Page: ""Die erste Bahnlinie der Schweiz""; the name origin is given as probable"
+78-003,facts.place.exact_quote,,one in five Belgian workers,quote read on page
+78-004,facts.event_date.exact_quote,,inaugurated on 21 May 1871,quote read on page
+78-004,facts.how_it_ended.exact_quote,,"Four years later, another line was inaugurated, also on the Rigi, departing from Arth",quote read on page
+78-005,main.summary,"Italian miners stopped work in the Gotthard tunnel because the blasting smoke choked them, and asked for a franc more pay. Police and local armed men fired on them and four were killed.","Italian miners in the Gotthard tunnel had struck the day before for working air vents, safer work and a franc more pay. In a clash with police and armed local men shots were fired and four men were killed.",Page: strike began 27 July; it is unknown who fired the first shot
+78-005,facts.strike began,(new row),1875-07-27,second source or missing fact added
+78-005,facts.killed.exact_quote,,Amongst them four people died and several got injured.,quote read on page
+78-005,facts.injured.exact_quote,,Amongst them four people died and several got injured.,quote read on page
+78-005,facts.money.exact_quote,,"increase of their salary by one Frank, functioning ventilation system and safer working conditions",quote read on page
+78-006,main.how_it_ended,The tunnel was broken through the next year without him.,He had led the building of the tunnel since 1872.,The breakthrough is not on the page cited
+78-006,facts.how_it_ended.value,The tunnel was broken through the next year without him.,He had led the building of the tunnel since 1872.,The breakthrough is not on the page cited
+78-006,facts.how_it_ended.exact_quote,"take my lamp, I will join you.",,"Quote belongs to the lamp story, moved to its own row"
+78-006,facts.last words,(new row),"take my lamp, I will join you",second source or missing fact added
+78-006,main.summary,"Louis Favre, the contractor of the Gotthard tunnel, died inside it while showing a visitor round. He handed his lamp to a colleague, said he would catch up, and was found dead minutes later.","Louis Favre, the contractor of the Gotthard tunnel, died inside it while a French engineer was visiting the works. He asked a companion to take his lamp, said he would catch up, and was found dead against the rock soon after.",Wording brought in line with the page
+78-006,notes.headline_ideas,"Tunnel Builder Dies in His Tunnel (new); ""Take My Lamp"" (new); Favre Will Not See the Other Side (new)",Tunnel Builder Dies in His Tunnel (new); The Lamp He Handed On (new); Favre Will Not See the Other Side (new),A headline idea was a real quote from the source
+78-007,main.people_named,Alfred Escher (railway head),Alfred Escher (headed the railway company during construction),Page does not say he was at the opening or still in office
+78-007,facts.people_named.value,Alfred Escher (railway head),Alfred Escher (headed the railway company during construction),Page does not say he was at the opening or still in office
+78-007,facts.event_date.exact_quote,,is officially inaugurated on 22 May 1882,quote read on page
+78-007,facts.killed.exact_quote,,"at least, not including deaths from illness and malnutrition",quote read on page
+78-007,facts.how_it_ended.exact_quote,,six times as many passengers and twice the volume of freight originally forecast,quote read on page
+78-008,facts.injured.exact_quote,,seriously injured 171 people,quote read on page
+78-008,facts.how_it_ended.exact_quote,,needed to be corrected for slender bars,quote read on page
+78-008,main.railroad,Jura-Simplon Railway,Jurabahn (later Jura-Simplon Railway),"Page names the Jurabahn, later the Jura-Simplon Railway"
+78-008,facts.railroad.value,Jura-Simplon Railway,Jurabahn (later Jura-Simplon Railway),"Page names the Jurabahn, later the Jura-Simplon Railway"
+78-008,facts.people on train,(new row),590 (Ann Arbor Register),second source or missing fact added
+78-010,facts.event_date.exact_quote,,of overwork while inside the tunnel at the age of 54,quote read on page
+78-011,facts.people_named.exact_quote,,King Victor Emanuel III of Italy and the Swiss president Louis Forrer,quote read on page
+78-011,facts.heat,(new row),up to 50 °C,second source or missing fact added
+78-011,facts.how_it_ended.exact_quote,,"Train operations began in Simplon tunnel II on October 16, 1922.",quote read on page
+78-012,facts.first_reported.exact_quote,,just four sentences,quote read on page
+78-013,facts.event_date.exact_quote,,"On 9 April 1917, Lenin boarded a train at Zurich's main railway station along with about 30 others.",quote read on page
+78-014,facts.event_date.exact_quote,,law establishing the National Railway Company of Belgium,quote read on page
+78-017,facts.event_date.exact_quote,,"carrying 1,631 Jewish men, women, and children",quote read on page
+78-017,facts.killed.exact_quote,,"26 others were killed, either by shooting or by the fall",quote read on page
+78-017,facts.how_it_ended.exact_quote,,"On 22 April 1943, the train arrived at Auschwitz.",quote read on page
+78-020,facts.killed.exact_quote,,8 dead,quote read on page
+78-021,main.summary,Two rush-hour trains hit each other at Buizingen in light snow after one passed a red signal. The first counts ran from 12 to 25 dead; the final figure was 19.,Two rush-hour trains hit each other at Buizingen in light snow after one passed a red signal. The first reports ran from 8 to 25 dead; the final figure was 19.,"Page gives ""8 to 25"" as the early range"
+78-021,main.how_it_ended,"Railway, track company and driver were taken to court; the case ran to 2019.","Railway, track company and driver were taken to court; pleas ended in 2019.",Page covers the case to 2019 but gives no verdict
+78-021,facts.how_it_ended.value,"Railway, track company and driver were taken to court; the case ran to 2019.","Railway, track company and driver were taken to court; pleas ended in 2019.",Page covers the case to 2019 but gives no verdict
+78-022,facts.money.exact_quote,,12 million-franc inauguration,quote read on page
+78-023,facts.event_date.exact_quote,,found on a train heading from the northeastern Swiss city of St Gallen to Lucerne last October,quote read on page
+78-023,facts.how_it_ended.source_link,https://www.swissinfo.ch/eng/swiss-authorities-looking-for-owner-of-gold-bars-left-on-train/45830802,https://www.swissinfo.ch/eng/red-cross-gifted-gold-bars-left-on-a-swiss-train/48763834,The 2020 page cannot hold the 2023 ending; this page was opened and does
+78-023,facts.how_it_ended.exact_quote,,The gold will therefore be handed over to the ICRC,quote read on page
+78-023,facts.gold,(new row),"120 bars, 3.7 kg",second source or missing fact added
+78-024,facts.place.exact_quote,The Albula/Bernina railway line is a monument to the pioneering days of railway building,from Preda to Alvaneu,quote read on page
+78-024,facts.how_it_ended.exact_quote,The world record was officially confirmed on site by Guinness World Records,"The previous world record of 1,732.9 metres dates from 1991.",quote read on page
+78-025,facts.event_date.exact_quote,,Two escaped horses disrupted train traffic on Tuesday morning.,quote read on page
+78-025,facts.how_it_ended.exact_quote,,"By 8:15, train traffic had returned to normal.",quote read on page
+78-026,main.summary,A dog in a red collar took the train by itself from Flums to Walenstadt on the day after Christmas. A passenger rang the police at almost the same moment as the owner did.,"A dog in a red half-band took the train by itself from Flums to Walenstadt on the day after Christmas. A passenger rang the police, and so did the owner.","Page says ""red half-band"""
+78-026,facts.place.exact_quote,,The dog traveled alone from Flums to Walenstadt.,quote read on page
+78-027,facts.missed stops,(new row),99 in 2018; 57 in 2017,second source or missing fact added
+78-028,facts.event_date.exact_quote,,"386,634 votes in favour to 182,718 votes against",quote read on page
+78-029,facts.event_date.exact_quote,,at 2am on New Year's Day 1901,quote read on page
+78-006,duplicate,,99-008,same event or story is also in the other batch; not merged
+78-007,duplicate,,99-009,same event or story is also in the other batch; not merged
+78-008,duplicate,,99-002,same event or story is also in the other batch; not merged
+78-010,duplicate,,46-038,same event or story is also in the other batch; not merged
+78-011,duplicate,,46-028,same event or story is also in the other batch; not merged
+78-001,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-002,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-003,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-004,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-005,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-006,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-007,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-008,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; newspaper text is a poor machine reading (scan not viewed)"
+78-009,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-010,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-011,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-012,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-013,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-014,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-015,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-016,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-017,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-018,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-019,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-020,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-021,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-022,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-023,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-024,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-025,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; page shows only ""Tuesday"", 9 September 2025 was a Tuesday"
+78-026,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-027,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; page read here shows no print date, so 15 July 2019 rests on the researcher's reading"
+78-028,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+78-029,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"

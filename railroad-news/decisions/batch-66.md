@@ -16,3 +16,4 @@
 - 66-001 and 66-012 now have exact days (Wikipedia royal train page).
 - 66-R001: the ODT page shows no date in the text read; 2010-11 kept as worked out earlier.
 - 66-014: the NZHistory page says 4 August 1923 in its text but 1922 in its hidden description; 1923 kept.
+- Duplicate check: 66-024 and 149-002: same event. Not merged.

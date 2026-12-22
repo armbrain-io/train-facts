@@ -1,0 +1,25 @@
+id,field,old value,new value,reason
+57-003,main.people_named,Reisuke Ishida,,"not on the cited page when read twice today, and no second source opened names him"
+57-003,facts row,"57-003 | people_named | Reisuke Ishida |  | 1964 | https://www.japantimes.co.jp/news/2004/10/02/business/tokaido-shinkansen-line-fetes-40-years | newspaper website, 2004 | Reisuke Ishida, president of the now-privatized Japanese National Railway, cuts a ribbon | ",removed,"not on the cited page when read twice today, and no second source opened names him"
+57-003,facts row,"57-003 | runs per day at opening | 60 | trains | 1964 | https://www.japantimes.co.jp/news/2004/10/02/business/tokaido-shinkansen-line-fetes-40-years | newspaper website, 2004 | The Tokaido Shinkansen Line was inaugurated in 1964 with 60 runs a day | ",removed,figure and quote not on the cited page when read twice today
+57-003,facts.event_date.exact_quote,"cuts a ribbon before the first Hikari train departs JR Tokyo Station on Oct. 1, 1964.","Since opening on Oct. 1, 1964, as the first bullet train line",earlier quote about the ribbon is not on the page
+57-003,facts.place.exact_quote,pioneering the bullet train service linking Tokyo and Osaka just ahead of the 1964 Tokyo Olympic Games.,,quote not confirmed on the page
+57-003,facts.top speed at opening.exact_quote,using Series 0 bullet trains that reached a maximum speed of 210 kph.,its maximum speed of 210 kph,earlier quote not on the page; second Japan Times article used
+57-003,facts.top speed at opening.source_link,https://www.japantimes.co.jp/news/2004/10/02/business/tokaido-shinkansen-line-fetes-40-years,https://www.japantimes.co.jp/life/2014/09/27/lifestyle/shinkansen-50-fast-track-future,same
+57-003,facts.top speed at opening.source_type,"newspaper website, 2004","newspaper website, 2014",same
+57-003,main.summary,The head of the national railway cut a ribbon at Tokyo Station and the first Hikari bullet train left for Osaka. The new line opened just ahead of the Tokyo Olympics.,"The first Hikari bullet train left Tokyo Station for Osaka at 5:59 in the morning, and passengers heard over the loudspeakers when it touched 210 km/h. The new line opened just ahead of the Tokyo Olympics.",ribbon-cutting by Ishida could not be confirmed; departure time and speed from the 2014 article
+57-003,facts row,,"57-003 | first train left | 5:59 a.m. |  | 1964 | https://www.japantimes.co.jp/life/2014/09/27/lifestyle/shinkansen-50-fast-track-future | newspaper website, 2014 |  | ",added from the second article
+57-003,notes.what_came_out_later,By 2004 it had carried 4.16 billion passengers and ran 300 trains a day.,By 2004 it had carried 4.16 billion passengers.,300 trains a day is not on the page
+57-003,notes.headline_ideas,"Ribbon Cut, Hikari Away (new)|Four Hours to Osaka (new)|Bullet Train Beats the Olympic Torch (new)",Hikari Away at One Minute to Six (new)|Bullet Train for Osaka (new)|Bullet Train Beats the Olympic Torch (new),ribbon and four-hour figure have no source
+57-003,notes.confidence,high,medium,part of the record could not be confirmed
+57-009,notes.what_came_out_later,The labour office got the cut halved before the case went to court.,"After advice from the Labour Bureau the company counted one minute of delay instead of two, before the case went to court.",wording on the page
+57-001,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+57-002,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+57-003,record,,fixed,cited page reopened with WebFetch 22 Dec 2026; corrected as logged above
+57-004,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+57-005,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+57-006,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+57-007,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+57-008,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"
+57-009,record,,fixed,cited page reopened with WebFetch 22 Dec 2026; corrected as logged above
+57-010,record,,ok,"cited page reopened with WebFetch 22 Dec 2026; date, place, names, figures and quotes match"

@@ -2,3 +2,68 @@ id,field,old value,new value,reason
 80-001,record,,partial,"offline check only, source not reopened: single later source (Czech Television) and no report from the time found; the only quote is about cannon salvos and does not contain the date 1845-08-20, the names, or 1 September; main and facts agree; no problems to fix"
 80-002,record,,partial,"offline check only, source not reopened: Wikipedia is the only source and no report from the time found; no quote contains the date, 22 killed, 120 injured or the 10 October arrest (those quote cells are empty); main and facts agree apart from main railroad adding 'line not stated'; 13 Sept to 10 Oct is 27 days, fits 'four weeks'; no first-count figure is recorded"
 80-003,record,,partial,"offline check only, source not reopened: Wikipedia is the only source and no report from the time found; no quote contains 16 July or 25 July 1980 (quote cells empty except one worker's remark); main and facts agree; no problems to fix"
+80-001,facts.event_date.exact_quote,Ozvaly se salvy z děl,První slavnostní vlak vedený parní lokomotivou přijel do Prahy na Masaryčku 20. srpna 1845.,quote read on page
+80-001,facts.event_date.english_translation,Cannon salvos rang out,The first ceremonial steam-hauled train arrived in Prague at Masaryk station on 20 August 1845.,quote read on page
+80-001,facts.how_it_ended.exact_quote,,Týden po zahájení pravidelného provozu utrpěl smrtelné zranění,quote read on page
+80-001,facts.how_it_ended.english_translation,,A week after regular service began he suffered a fatal injury,quote read on page
+80-002,facts.event_date.exact_quote,,12:20 am on 13 September 1931,quote read on page
+80-002,facts.severely injured,(new row),17,second source or missing fact added
+80-003,facts.event_date.exact_quote,,Lublin's rail workers began the strike on July 16,quote read on page
+80-003,facts.how_it_ended.exact_quote,,The last strikes in Lublin ended on July 25,quote read on page
+80-004,main.summary,Trains began running between Breslau and Ohlau in Prussian Silesia. No older railway survives inside today’s Poland.,Trains began running between Breslau and Ohlau in Prussian Silesia. The source counts it among the oldest stretches of railway in today’s Poland.,"Page: ""These are the oldest railway sections of present Poland"""
+80-004,facts.place.exact_quote,,Breslau (Wrocław) to Ohlau (Oława) on 22 May,quote read on page
+80-012,main.how_it_ended,The state shut nearly all rail traffic across that border.,The state shut most rail lines across that border.,Page: traffic halted on most border lines
+80-012,facts.how_it_ended.value,The state shut nearly all rail traffic across that border.,The state shut most rail lines across that border.,Page: traffic halted on most border lines
+80-012,facts.place.exact_quote,,Ve vlaku bylo v tu chvíli 110 cestujících,quote read on page
+80-012,facts.place.english_translation,,There were 110 passengers on the train at that moment,quote read on page
+80-013,facts.killed.exact_quote,,"About 1,000 people lost their lives.",quote read on page
+80-013,facts.how_it_ended.exact_quote,"Oftentimes the dead person takes all the blame, in Romanian society.",because of the people on board who blocked the maneuvers,quote read on page
+80-013,facts.people on board,(new row),"about 5,000, with seats for 1,000",second source or missing fact added
+80-015,main.how_it_ended,The first section opened at the end of July 1948.,"The first section, three kilometres, opened on 31 July 1948.",Page gives the day
+80-015,facts.how_it_ended.value,The first section opened at the end of July 1948.,"The first section, three kilometres, opened on 31 July 1948.",Page gives the day
+80-015,facts.how_it_ended.exact_quote,,the first three-kilometer section was handed over,quote read on page
+80-020,main.summary,A boy of 14 turned a TV remote into a gadget that could switch the points on Łódź’s tramways. Four trams left the rails and twelve people were hurt.,"A boy of 14 turned a TV remote into a gadget that could switch the points on Łódź’s tramways. Four trams left the rails, and twelve people were hurt in one of the derailments.",Page ties the twelve injured to one derailment
+80-021,facts.event_date.exact_quote,,kept secret for security reasons,quote read on page
+80-022,facts.event_date.exact_quote,,"On April 8, two missiles hit the Kramatorsk train station",quote read on page
+80-022,notes.headline_ideas,"MISSILES HIT STATION FULL OF FAMILIES (new) | I HAVE FEAR, BUT I HAVE MY DUTY (new) | TRAINS KEEP RUNNING (new)",MISSILES HIT STATION FULL OF FAMILIES (new) | DRIVERS GO BACK FOR MORE (new) | TRAINS KEEP RUNNING (new),One idea was close to a real quote in the source
+80-023,main.people_named,"The Barkley brothers, engineers","The Barkley brothers, engineers; William Gladstone, politician (company manager, per the source)",Named in the 1864 entry on the page
+80-023,facts.people_named.value,"The Barkley brothers, engineers","The Barkley brothers, engineers; William Gladstone, politician (company manager, per the source)",Named in the 1864 entry on the page
+80-023,facts.people_named.exact_quote,,"an English company managed by William Gladstone, a politician, and the Barkley brothers, civil engineers",quote read on page
+80-025,facts.how_it_ended.exact_quote,,"the Bulgarian State Railways, BDZ, were founded",quote read on page
+80-023,duplicate,,81-021,same event is also in the other batch; not merged
+80-025,duplicate,,81-023,same event is also in the other batch; not merged
+80-026,duplicate,,81-024,same event is also in the other batch; not merged
+80-030,duplicate,,81-001,"same event is also in the other batch; not merged (81-001 dates it 1869-10-31, the western calendar; 19 October is the old calendar)"
+80-001,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-002,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-003,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-004,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-005,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-006,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-007,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-008,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-009,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-010,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-011,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+80-012,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-013,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; page itself also says ""New Year's Eve of 1917"" once"
+80-014,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-015,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-016,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-017,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-018,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-019,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-020,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-021,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-022,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-023,record,,fixed,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-024,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-025,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-026,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-027,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-028,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-029,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-030,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match; date is old calendar, 31 October in the western one"
+80-031,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-032,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"
+80-033,record,,ok,"rechecked 2026-12-22T12:28Z: page reopened; date, place, names, figures and quotes match"

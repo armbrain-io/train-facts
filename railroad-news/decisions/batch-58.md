@@ -14,3 +14,6 @@
 - Latitude and longitude left blank throughout: no map source could be opened. No pictures: no picture page could be opened for its licence.
 - Balance: heavy on openings, with 1 wreck and no strike, storm or scandal, for the same reason. leads-58.csv lists the pages to open next.
 - Not checked by a second agent (no agent tool available here).
+
+## Check 22 Dec 2026, second checker
+Records 58-018 to 58-035 rechecked against the reopened IRFCA pages and exact quotes added (58-001 to 58-017 were done earlier); status done. They still rest on one website, so confidence stays low.

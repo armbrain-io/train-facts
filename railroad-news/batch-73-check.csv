@@ -15,3 +15,32 @@ id,field,old value,new value,reason
 73-014,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
 73-015,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
 73-016,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+73-002,facts.killed (second source),(new row),68,second source or missing fact added
+73-003,main.event_date,1934-03,1934-03-12,"second source gives 12 March 1934, 33 killed"
+73-003,main.date_precision,month,day,"second source gives 12 March 1934, 33 killed"
+73-003,facts.event_date (second source),(new row),1934-03-12,second source or missing fact added
+73-011,main.event_date,1989-06,1989-06-04,second source gives 4 June 1989 local time
+73-011,main.date_precision,month,day,second source gives 4 June 1989 local time
+73-011,facts.event_date (second source),(new row),1989-06-04,second source or missing fact added
+73-011,facts.killed (later official count),(new row),575 (unofficial estimate about 780),second source or missing fact added
+73-011,notes.what_came_out_later,No final count was opened.,The later official count was 575 dead; an unofficial estimate is about 780. The line belonged to the Kuybyshev Railway.,second source opened
+73-001,main.event_date,1935-05,1935-05-15,second source gives the opening day
+73-001,main.date_precision,month,day,second source gives the opening day
+73-001,facts.event_date (second source),(new row),1935-05-15,second source or missing fact added
+73-001,facts.name (second source),(new row),L. M. Kaganovich Metropolitan System,second source or missing fact added
+73-001,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened; second source added, see rows above"
+73-002,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-003,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened; second source added, see rows above"
+73-004,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-005,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-006,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-007,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-008,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-009,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-010,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-011,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened; second source added, see rows above"
+73-012,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-013,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-014,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-015,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+73-016,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"

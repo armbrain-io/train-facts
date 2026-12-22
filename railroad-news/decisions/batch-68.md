@@ -23,3 +23,10 @@
 - An item on a child killed at Britannia (1926) and one on a boy losing a leg (1926) were left out to keep the balance.
 - Vankleek Hill as home of the Eastern Ontario Review, and Kemptville, Athens, Winchester as homes of their papers, are taken from the papers' names or general knowledge.
 - Pictures: not searched. Coordinates blank: not on an opened page.
+
+
+## Independent check, 22 Dec 2026
+- 35 of 37 records rechecked against reopened pages; changes are in batch-68-check.csv.
+- NOT verified: 68-017 (first train ride, Ottawa Citizen 7 Feb 1898) and 68-022 (Alexander Cote, Ottawa Journal 29 Jan 1898). The cited 1898 page no longer shows them in the part the fetch tool can read. Someone should open the PDF itself and search for "never been on a train" and "black serge". Batch stays "checking" until then.
+- 68-019 and 68-020 were found on the Winchester and Interprovincial Bridge pages of the same site; links changed.
+- Duplicate check: 68-037 and 168-008: same royal train, same day, other scene. Not merged.

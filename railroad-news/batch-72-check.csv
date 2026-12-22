@@ -14,3 +14,29 @@ id,field,old value,new value,reason
 72-013,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
 72-014,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
 72-015,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+72-014,main.event_date,1888-10,1888-10-29,"second source gives the day, western calendar"
+72-014,main.date_precision,month,day,"second source gives the day, western calendar"
+72-014,facts.event_date (second source),(new row),1888-10-29,second source or missing fact added
+72-014,facts.killed (later count),(new row),"23 (21 at once, 2 later)",second source or missing fact added
+72-014,notes.what_came_out_later,Charges against railway chiefs came in March 1889.,"Charges against railway chiefs were reported in March 1889, but the Czar closed the case and let the minister, Posyet, retire. The final toll was 23.",second source opened
+72-009,main.event_date,1910-11,1910-11-13,second source gives the day he left the train at Astapovo (31 October in the old calendar)
+72-009,main.date_precision,month,day,second source gives the day he left the train at Astapovo (31 October in the old calendar)
+72-009,facts.event_date (second source),(new row),1910-11-13,second source or missing fact added
+72-009,facts.stationmaster,(new row),Ivan Ozolin,second source or missing fact added
+72-009,notes.what_came_out_later,His death there followed; no page on it was opened here.,He died in the stationmaster's house on 20 November (7 November in the old calendar).,second source opened
+72-001,duplicate,,160-001,same blizzard and same station; not merged
+72-001,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-002,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-003,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-004,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-005,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-006,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-007,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-008,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-009,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened; second source added, see rows above"
+72-010,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-011,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-012,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-013,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"
+72-014,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened; second source added, see rows above"
+72-015,record,,partial,"rechecked 2026-12-22T12:30Z: rests on Papers Past, which is not opened from here; fields, dates and quotes agree with each other offline; source not reopened"

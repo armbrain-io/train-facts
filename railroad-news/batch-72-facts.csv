@@ -95,3 +95,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 72-015,people_named,The Czar and Czarina,,1889,https://paperspast.natlib.govt.nz/newspapers/NZH18890329.2.39,newspaper,conveying the Czar and Czarina from St. Petersburg to Gatschina,
 72-015,how_it_ended,No harm was done.,,1889,https://paperspast.natlib.govt.nz/newspapers/NZH18890329.2.39,newspaper,fortunately in time to prevent a catastrophe,
 72-015,first_reported,"1889-03-29, New Zealand Herald (Auckland, New Zealand)",,1889,https://paperspast.natlib.govt.nz/newspapers/NZH18890329.2.39,newspaper,THE CZAR IN DANGER. ATTEMPT TO WRECK THE ROYAL TRAIN. A TIMELY DISCOVERY.,
+72-014,event_date (second source),1888-10-29,,,https://en.wikipedia.org/wiki/Borki_train_disaster,wikipedia,29 October [O.S. 17 October] 1888,
+72-014,killed (later count),"23 (21 at once, 2 later)",people,,https://en.wikipedia.org/wiki/Borki_train_disaster,wikipedia,Twenty-one people were killed instantly.,
+72-009,event_date (second source),1910-11-13,,,https://www.gw2ru.com/travel/1628-astapovo-tolstoy-final-journey,website,it was November 13 according to the Gregorian calendar used elsewhere in Europe,
+72-009,stationmaster,Ivan Ozolin,,,https://www.gw2ru.com/travel/1628-astapovo-tolstoy-final-journey,website,,

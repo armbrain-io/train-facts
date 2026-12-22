@@ -1,0 +1,69 @@
+id,field,old value,new value,reason
+79-003,facts.event_date.exact_quote,,"In 1854, the Riksdag (parliament) decided that the state should build main lines for the railway.",quote read on page
+79-004,facts.people_named.exact_quote,,On board is King Karl XV.,quote read on page
+79-004,facts.how_it_ended.exact_quote,,The inauguration lasts for four days.,quote read on page
+79-004,facts.time difference,(new row),24 minutes,second source or missing fact added
+79-005,facts.claim: first serious accident,(new row),"yes, per the museum",second source or missing fact added
+79-006,facts.event_date.exact_quote,,On 1 October 1918,quote read on page
+79-008,facts.event_date.exact_quote,,officially opened on 17 September 1921,quote read on page
+79-008,facts.how_it_ended.exact_quote,,returning from the celebrations collided just after leaving Trondheim,quote read on page
+79-009,facts.event_date.exact_quote,,"At 23:57, the two trains collided just after Litra D had emerged from the tunnel.",quote read on page
+79-010,facts.event_date.exact_quote,,had to flee Petrograd on the August 9 [O.S. July 27] 1917,quote read on page
+79-011,facts.event_date.exact_quote,,"On June 13, 1957, the VR gifted the locomotive to the Soviet Union.",quote read on page
+79-012,facts.event_date.exact_quote,,electrification was completed 1 November 1970,quote read on page
+79-013,facts.killed.exact_quote,,killing 27 people and wounding 25,quote read on page
+79-013,facts.injured.exact_quote,,killing 27 people and wounding 25,quote read on page
+79-014,main.place,Stockholm to Gothenburg,Sweden,Page names no route
+79-014,facts.place.value,Stockholm to Gothenburg,Sweden,Page names no route
+79-014,facts.how_it_ended.exact_quote,,"Since 1990, long-distance travel has increased by 50%, and regional travel by 270% (2022).",quote read on page
+79-014,facts.slogan,(new row),"Easier than flying, faster than the train",second source or missing fact added
+79-014,notes.headline_ideas,"The Train That Leans (new); Thirty Years of Tests, One New Train (new); Easier Than Flying? (new)","The Train That Leans (new); Thirty Years of Tests, One New Train (new); Sweden Tilts Into the Nineties (new)",One idea repeated the real slogan
+79-016,facts.event_date.exact_quote,,seven hours and 16 minutes,quote read on page
+79-021,facts.event_date.exact_quote,The line was opened in 1862.,"January 31, 1862, with the opening of the railway line between Helsinki and Hämeenlinna",quote read on page
+79-021,facts.people_named.exact_quote,,"came under criticism for the project cost, resigning in 1861",quote read on page
+79-022,facts.money.exact_quote,,just over 10 million marks,quote read on page
+79-023,facts.how_it_ended.exact_quote,,The whole line was open by September 1870.,quote read on page
+79-024,facts.event_date.exact_quote,,a rail bridge was built across the river Torne between Tornio and Haparanda,quote read on page
+79-026,main.how_it_ended,Some rails were later used in a cave to haul hay.,In the 1930s a farmer used some rails in a cave to haul hay.,Page gives the decade
+79-026,facts.how_it_ended.value,Some rails were later used in a cave to haul hay.,In the 1930s a farmer used some rails in a cave to haul hay.,Page gives the decade
+79-026,facts.event_date.exact_quote,,All of the wagons were sold to Poland when the operations of the railway ceased.,quote read on page
+79-027,main.how_it_ended,Buses took them back; they were about three hours late.,They were helped back to Södertälje to board a new train; about three hours late.,Page mentions no buses
+79-027,facts.how_it_ended.value,Buses took them back; they were about three hours late.,They were helped back to Södertälje to board a new train; about three hours late.,Page mentions no buses
+79-027,facts.how_it_ended.exact_quote,"A train driver can't drive the wrong way, it's the railway signalling that was wrong.",,"Quote is about the signals, not the ending"
+79-027,facts.company view,(new row),signals to blame,second source or missing fact added
+79-027,notes.headline_ideas,"Right Train, Wrong Town (new); 130 Go to Gnesta by Mistake (new); ""He Drove in the Wrong Direction"" (new)","Right Train, Wrong Town (new); 130 Go to Gnesta by Mistake (new); Seaside Express Goes Inland (new)",One idea was a real quote
+79-018,notes.headline_ideas,"A Hundred Reindeer Dead on the Line (new); Herder: ""Totally Tragic"" (new); Slow Down for the Herds (new)",A Hundred Reindeer Dead on the Line (new); Herders Count Their Losses (new); Slow Down for the Herds (new),One idea used a real quote
+79-006,pictures.79-P002.license,not stated,PDM (Public Domain Mark),"caption on the page reads ""Photo: Gottfrid Svensson, Järnvägsmuseet/SMTM. PDM"""
+79-006,pictures.79-P002.credit_line,"Gottfrid Svensson, Järnvägsmuseet/SMTM","Photo: Gottfrid Svensson, Järnvägsmuseet/SMTM. PDM","caption on the page reads ""Photo: Gottfrid Svensson, Järnvägsmuseet/SMTM. PDM"""
+79-006,pictures.79-P002.use_status,DO NOT USE,OK,"caption on the page reads ""Photo: Gottfrid Svensson, Järnvägsmuseet/SMTM. PDM"""
+79-006,pictures.79-P002.color,,no,1918 photograph
+79-009,duplicate,,146-005,same event is also in the other batch; not merged
+79-001,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-002,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-003,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-004,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-005,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-006,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-007,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-008,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-009,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-010,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-011,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-012,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-013,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-014,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-015,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-016,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-017,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-018,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-019,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-020,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-021,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-022,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-023,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-024,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-025,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-026,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match; Wikipedia is the only source"
+79-027,record,,fixed,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-028,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"
+79-029,record,,ok,"rechecked 2026-12-22T12:27Z: page reopened; date, place, names, figures and quotes match"

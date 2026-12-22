@@ -39,3 +39,9 @@
 - Wikimedia Commons file pages would not load in the fetch tool; pictures searched, links kept in leads.
 - Some family names, first names and railway full names were completed from general knowledge where the page gave a short form; check people_named and railroad.
 - "detail" rows in the facts file hold a quote that backs the summary, not the field it was first filed under.
+
+## Check, 2026-12-22T12:27Z
+- All 29 records and both pictures rechecked against the pages they cite.
+- 79-P002 (Getå wreck) carries "PDM" (Public Domain Mark) in its caption, so it is now marked OK. 79-P001 confirmed CC-BY.
+- 79-009 and 146-005 are the same event, not merged.
+- 79-019: that 11 July 1897 was a Sunday comes from the calendar, not the page.

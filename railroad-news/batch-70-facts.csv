@@ -20,8 +20,8 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 70-004,place,Mexico City to Tacubaya,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
 70-004,country,Mexico,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
 70-004,railroad,Tacubaya railway,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
-70-004,people_named,General Sierra y Rosso; Bishop of Tenango; Jorge Luis Hammeken,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
-70-005,event_date,1858-04,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,Siguen en el público los quejas contra el desorden.,The public's complaints against the disorder go on.
+70-004,people_named,General Sierra y Rosso; Bishop of Tenagra; Jorge Luis Hammeken,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
+70-005,event_date,1858,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,Siguen en el público los quejas contra el desorden.,The public's complaints against the disorder go on.
 70-005,place,"Mexico City, Santa Clara street",,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
 70-005,country,Mexico,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
 70-005,railroad,Tacubaya railway,,1858,https://historiamexicana.colmex.mx/index.php/RHM/article/download/794/685/991,academic article,,
@@ -161,10 +161,9 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 70-032,event_date,1904-04-18,,1904,https://artsandculture.google.com/asset/broadsheet-relating-to-a-train-that-derailed-in-zacatecas-on-18-april-1904-a-description-in-the-bottom-section-jos%C3%A9-guadalupe-posada-antonio-vanegas-arroyo/BwH28k8aEYWRbw,museum,"Broadsheet relating to a train that derailed in Zacatecas on 18 April 1904, a description in the bottom section",
 70-032,place,Zacatecas,,1904,https://artsandculture.google.com/asset/broadsheet-relating-to-a-train-that-derailed-in-zacatecas-on-18-april-1904-a-description-in-the-bottom-section-jos%C3%A9-guadalupe-posada-antonio-vanegas-arroyo/BwH28k8aEYWRbw,museum,,
 70-032,country,Mexico,,1904,https://artsandculture.google.com/asset/broadsheet-relating-to-a-train-that-derailed-in-zacatecas-on-18-april-1904-a-description-in-the-bottom-section-jos%C3%A9-guadalupe-posada-antonio-vanegas-arroyo/BwH28k8aEYWRbw,museum,,
-70-032,railroad,Mexican Central Railway,,1904,https://artsandculture.google.com/asset/broadsheet-relating-to-a-train-that-derailed-in-zacatecas-on-18-april-1904-a-description-in-the-bottom-section-jos%C3%A9-guadalupe-posada-antonio-vanegas-arroyo/BwH28k8aEYWRbw,museum,,
 70-032,people_named,José Guadalupe Posada (artist); Antonio Vanegas Arroyo (publisher),,1904,https://artsandculture.google.com/asset/broadsheet-relating-to-a-train-that-derailed-in-zacatecas-on-18-april-1904-a-description-in-the-bottom-section-jos%C3%A9-guadalupe-posada-antonio-vanegas-arroyo/BwH28k8aEYWRbw,museum,,
-70-033,event_date,1906-08,,1906,https://ingenierias.uanl.mx/anteriores/44/44_Conflictos.pdf,academic article,El conflicto tuvo repercusiones nacionales.,The conflict had national repercussions.
-70-033,place,Monterrey and other railway towns,,1906,https://ingenierias.uanl.mx/anteriores/44/44_Conflictos.pdf,academic article,,
+70-033,event_date,1906-08,,1906,https://ingenierias.uanl.mx/anteriores/44/44_Conflictos.pdf,academic article,,The conflict had national repercussions.
+70-033,place,"Monterrey, Nuevo León",,1906,https://ingenierias.uanl.mx/anteriores/44/44_Conflictos.pdf,academic article,,
 70-033,country,Mexico,,1906,https://ingenierias.uanl.mx/anteriores/44/44_Conflictos.pdf,academic article,,
 70-033,railroad,Several railways,,1906,https://ingenierias.uanl.mx/anteriores/44/44_Conflictos.pdf,academic article,,
 70-034,event_date,1907-01,,1907,https://encartes.mx/en/?p=39889,academic article,,
@@ -203,3 +202,4 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 70-040,event_date,1910-11-28,,1910,https://www.eluniversal.com.mx/colaboracion/mochilazo-en-el-tiempo/nacion/sociedad/como-atacaban-antes-los-trenes/,news outlet,Las voladuras de puentes y vías tenían como objetivo obstaculizar su desplazamiento.,The blowing up of bridges and tracks was meant to hinder their movement.
 70-040,place,"La Loma and Pedriceña, La Laguna region",,1910,https://www.eluniversal.com.mx/colaboracion/mochilazo-en-el-tiempo/nacion/sociedad/como-atacaban-antes-los-trenes/,news outlet,,
 70-040,country,Mexico,,1910,https://www.eluniversal.com.mx/colaboracion/mochilazo-en-el-tiempo/nacion/sociedad/como-atacaban-antes-los-trenes/,news outlet,,
+70-039,proof that it took place,toasts given at the Custom House in Juárez on 16 October 1909,,,https://presidency.ucsb.edu/node/365219,archive,,
