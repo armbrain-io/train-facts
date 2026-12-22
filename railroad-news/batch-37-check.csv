@@ -1,0 +1,9 @@
+id,field,old value,new value,reason
+37-001,main.first_reported,"The Spectator, 8 October 1853","The Spectator, 8 October 1853 (earliest report opened)","The opened Wikipedia page cites Freeman's Journal of 6 October 1853, so the Spectator is not shown to be the first report; it is only the earliest one opened."
+37-001,facts.first_reported.value,"The Spectator, 8 October 1853","The Spectator, 8 October 1853 (earliest report opened)","The opened Wikipedia page cites Freeman's Journal of 6 October 1853, so the Spectator is not shown to be the first report; it is only the earliest one opened."
+37-001,facts row,,place,"Main place includes County Kildare, which the existing place fact row (Spectator: 'near Straffan') does not cover; the opened Wikipedia page's opening sentence gives it."
+37-001,facts.event_date.exact_quote,,"An ""accident"" occurred on Wednesday night, near Straffan, within a few miles of Dublin","Quote from opened page; printed Saturday 8 October 1853, so Wednesday is 5 October."
+37-001,facts.killed.exact_quote,,he saw fourteen dead bodies,Quote from opened page.
+37-001,facts.killed.exact_quote,,18 people died in what is still Ireland's third-worst railway tragedy,Quote from opened page.
+37-001,facts.money.exact_quote,,"A total of £27,000 compensation was paid to victims",Quote from opened page.
+37-001,record,,fixed,"All five sources opened in browser. Date, place, railway, names, counts 14/15/16/18, 8 injured, about 50 wounded, £27,000, manslaughter verdict and both quotes match (quotes run across line-break hyphens in the page text). first_reported relabelled as earliest opened; a place fact row and four quotes added. Reports from the time: 3 and 17 days after. The 22 October Spectator page showed a subscribers-only notice over the text."
