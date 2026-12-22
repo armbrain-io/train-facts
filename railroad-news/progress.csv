@@ -26,7 +26,7 @@ batch,status,last updated,records kept,records removed
 113,done,2026-12-22T14:23Z,3,0
 114,open,2026-12-22T07:04Z,0,0
 115,open,2026-12-22T07:04Z,0,0
-116,open,2026-12-22T07:04Z,21,0
+116,checking,2026-12-22T14:29Z,21,0
 117,open,2026-12-22T07:04Z,0,0
 118,open,2026-12-22T07:04Z,0,0
 119,open,2026-12-22T07:04Z,0,0
@@ -48,7 +48,7 @@ batch,status,last updated,records kept,records removed
 133,open,2026-12-22T07:05:36Z,12,0
 134,open,2026-12-22T07:05:36Z,15,0
 135,done,2026-12-22T14:24Z,11,0
-136,open,2026-12-22T07:05:36Z,12,0
+136,done,2026-12-22T14:29Z,12,0
 137,open,2026-12-22T07:05:36Z,15,0
 138,open,2026-12-22T07:05:36Z,3,0
 139,open,2026-12-22T08:28Z,9,0
@@ -174,7 +174,7 @@ batch,status,last updated,records kept,records removed
 92,open,2026-12-22T07:04Z,0,0
 93,done,2026-12-22T14:23Z,2,0
 94,done,2026-12-22T14:25Z,4,0
-95,open,2026-12-22T07:04Z,6,0
+95,done,2026-12-22T14:27Z,6,0
 96,open,2026-12-22T07:04Z,23,0
 97,open,2026-12-22T07:04Z,15,0
 98,open,2026-12-22T07:04Z,18,0

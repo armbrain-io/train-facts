@@ -4,3 +4,7 @@ id,field,old value,new value,reason
 159-003,record,,partial,"offline check only, source not reopened: the date quote does not show the year or month. Main fields agree with the facts rows and quotes where quotes exist; headline ideas all marked new; no exact duplicate in any batch."
 159-001,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
 159-002,source page,not reopened,kept,second pass 2026-12-22T08:28Z: the decisions file describes the machine-read text of the page itself and logs no block on this site. Not reopened today
+159-003,writing-notes.what_was_known_that_day,The paper called it the worst flood the valley had known.,The paper said the flood had never been equalled in the history of the Mohawk Valley.,Reworded to what the page prints; it does not say 'worst flood'
+159-003,record,,"checked, fixed","page text reopened 2026-12-22: headline, sub-head, Herkimer, print date agree; machine text only, confidence low"
+159-001,record,,partial,"Raleigh Times page reopened 2026-12-22 and agrees (headline, sixty dead, injured or missing, wires down within 15 miles); the second source refuses the page reader"
+159-002,record,,partial,not rechecked: source site refuses the page reader

@@ -12,3 +12,6 @@ Batch notes
 - 95-006: no quote captured from the Montreux archives page, so quote cells are blank; no report from the time found: 95-006.
 - No record for Quebec or Belgium. Blocked: BAnQ (redirects to a security page), Erudit (bot check). Not reached: e-newspaperarchives.ch (error through WebFetch).
 - Leads: La Sentinelle PDFs on doc.rero.ch (1890-1899); Belgian papers of 1835 and 1838 on donum.uliege.be. The 26 June 1891 Sentinelle also reports the end of the Bordeaux tramway strike on 22 June 1891 (batch 93 territory).
+
+## Source recheck, 2026-12-22
+6 of 6 records rechecked against reopened sources; details in batch-95-check.csv.

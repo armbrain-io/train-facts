@@ -48,3 +48,6 @@
 - searched, none found: 116-020 (pictures; the archive scans need permission to reuse, so no picture row)
 - 116-021: the report was printed ten days before the start date; it does not show that the change went ahead on the day. Cable from the Associated Press, Washington, 19 December.
 - searched, none found: 116-021 (pictures; the archive scans need permission to reuse, so no picture row)
+
+## Check, 2026-12-22 14:29Z
+Chinese Wikisource could not be opened by the fetch tool (two addresses, "url_not_found"; not a block). None of the 21 Shen Bao texts was compared again; Wikipedia parts of 116-002, 116-009, 116-012, 116-013 were. All 21 stay unverified. Lunar dates recomputed and agree for 001, 005, 008, 018, 019. Wikipedia rows had been labelled as newspaper; corrected.

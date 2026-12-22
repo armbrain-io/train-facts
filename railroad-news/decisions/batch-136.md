@@ -10,3 +10,5 @@
 - 136-007: the summary's "ten days later" is counted by the source from 27 Aug 1884, so about 6 Sep 1884.
 - 136-009: the source gives the closing notice as 19 July and no scheduled trains after 20 July 1887; event date is 20 July.
 - 136-011: 28 killed / 22 hurt is this source's figure; it says one or two more may have died later. Other totals not checked.
+
+- Source check 2026-12-22T14:29Z: all 5 source pages of the 12 records reopened with WebFetch (the long Grahamstown page in two passes). All are later history sites or a railway magazine; no daily paper of the time. 136-011: the two sites differ on dead, injured and coaches lost; both kept. 136-011 is the same event as 88-007 (already merged).

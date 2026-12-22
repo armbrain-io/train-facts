@@ -1,0 +1,50 @@
+id,field,old value,new value,reason
+116-012,facts:event_date:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-012,facts:railroad:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-012,facts:later_counts:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-009,facts:event_date:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-009,facts:place:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-009,facts:later_death_count:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-013,facts:event_date:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-013,facts:place:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-013,facts:how_it_ended:source_type,newspaper (Wikisource transcription),wikipedia,"page is Wikipedia, was mislabelled as a newspaper"
+116-012,summary,"Two electric cars were reported to have run into each other at Vancouver, with 18 dead and four hurt. A later account says a streetcar met a flatcar of lumber at Lakeview station, and gives 14 dead and nine hurt.","The first cable to Shanghai said two electric cars had run into each other at Vancouver, killing 18 and hurting four. An Oregon paper of the same day blamed a broken coupling that let a lumber car run away into an interurban, with 14 or 15 dead; a later list gives 14 dead and nine hurt.",cause and same-day count from a newspaper opened by the checker
+116-003,event_date,1881,1881-06-27,"date of the murder from Wikipedia, page opened; was year only"
+116-003,railroad,,"London, Brighton and South Coast Railway","from Wikipedia, page opened"
+116-003,place,England,"London Bridge to Brighton express (body found in Balcombe tunnel), England","from Wikipedia, page opened; the report names only England"
+116-003,facts:event_date:value,1881,1881-06-27,matches record
+116-003,facts:event_date:exact_quote,前哥爾脫至我舖中持此表囑爲修理其號數正與所言黎福來身上之數相符,,old quote gave no date
+116-003,facts:event_date:source_link,https://zh.wikisource.org/w/api.php?action=parse&page=申報/1881/08/18&prop=wikitext&section=5&format=json&utf8=1,https://en.wikipedia.org/wiki/Percy_Lefroy_Mapleton,matches record
+116-003,facts:event_date:source_type,newspaper (Wikisource transcription),wikipedia,matches record
+116-003,facts:place:value,England,"London Bridge to Brighton express (body found in Balcombe tunnel), England",matches record
+116-003,facts:place:exact_quote,前哥爾脫至我舖中持此表囑爲修理其號數正與所言黎福來身上之數相符,,old quote gave no place
+116-003,facts:place:source_link,https://zh.wikisource.org/w/api.php?action=parse&page=申報/1881/08/18&prop=wikitext&section=5&format=json&utf8=1,https://en.wikipedia.org/wiki/Percy_Lefroy_Mapleton,matches record
+116-003,facts:place:source_type,newspaper (Wikisource transcription),wikipedia,matches record
+116-003,writing-notes:what_came_out_later,,"Lefroy (Percy Lefroy Mapleton) had in fact been arrested on 8 July 1881, before this issue was printed in Shanghai, and was hanged on 29 November 1881.","Wikipedia, page opened"
+116-002,writing-notes:what_came_out_later,,"Later accounts say he was on his way to Williams College to give a speech, then on holiday; and that Guiteau asked to see the jail beforehand but was told to come back later.","Wikipedia, page opened"
+116-003,facts row,,railroad,new filled field
+116-009,facts row,,early_death_count,"second early count, page opened"
+116-012,reports row,,116-R022,"second newspaper, page opened"
+116-012,facts row,,cause,page opened
+116-012,facts row,,killed (same-day report),page opened
+116-001,record,,partial,"lunar date converts correctly; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-002,record,,partial,"Wikipedia part reopened: 2 July 1881, 9:30 AM, station, two shots, Guiteau; the jail tour differs (he was told to come back later); the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-003,record,,partial,"murder date, line and arrest date added from Wikipedia; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-004,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-005,record,,partial,"lunar date converts correctly (9 Feb 1893); the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-006,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-007,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-008,record,,partial,"lunar date converts correctly; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-009,record,,partial,"Wikipedia part reopened: 21 March 1910, 52 dead, Rock Island trains over Chicago Great Western; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-010,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-011,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-012,record,,partial,"year 1909 confirmed by a Roseburg, Oregon paper of 10 November 1909 (page opened), added as a second report; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-013,record,,partial,"Wikipedia part reopened: 10 November 1909, Gillingham, not a commercial success; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-014,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-015,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-016,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-017,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-018,record,,partial,"lunar date converts correctly; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-019,record,,partial,"lunar date converts correctly; the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-020,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"
+116-021,record,,partial,"the Shen Bao text on Chinese Wikisource could not be opened (fetch tool: page not found), so it was not compared"

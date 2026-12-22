@@ -5,3 +5,43 @@ id,field,old value,new value,reason
 95-004,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
 95-005,record,,partial,"offline check only, source not reopened: one quote is reused for every field and does not contain the date, names or amounts"
 95-006,record,,partial,"offline check only, source not reopened: fact rows with no quote: event_date, place, country, railroad, money; no report from the time found"
+95-001,facts.killed.exact_quote,"J’ai pris la direction des travaux de déblaiement, sur le lieu de la catastrophe de Mônchenstein",M. Marti évalue à 72 le nombre des morts ;,quote for this field read on the reopened page
+95-001,people_named,Marti (director); Dumur (management),"Marti (director); Dumur (member of the Jura-Simplon management, writer of the letter)",role of Dumur read on the page
+95-001,facts.event_date.exact_quote,"J’ai pris la direction des travaux de déblaiement, sur le lieu de la catastrophe de Mônchenstein",,quote reused from another field; it does not show this value
+95-001,facts.country.exact_quote,"J’ai pris la direction des travaux de déblaiement, sur le lieu de la catastrophe de Mônchenstein",,quote reused from another field; it does not show this value
+95-001,facts.railroad.exact_quote,"J’ai pris la direction des travaux de déblaiement, sur le lieu de la catastrophe de Mônchenstein",,quote reused from another field; it does not show this value
+95-001,facts.people_named.exact_quote,"J’ai pris la direction des travaux de déblaiement, sur le lieu de la catastrophe de Mônchenstein",,quote reused from another field; it does not show this value
+95-001,facts.first_reported.exact_quote,"J’ai pris la direction des travaux de déblaiement, sur le lieu de la catastrophe de Mônchenstein",,quote reused from another field; it does not show this value
+95-001,record,,checked,"paper of Friday 26 June 1891 reopened as machine text, scan not viewed; letter by Dumur dated 23 June to the Basler Nachrichten, 72 dead per Marti, and the complaint that he was not on the spot that Sunday all match"
+95-002,summary,"Professors Ritter and Tetmayer reported that nobody could yet say why the Mönchenstein bridge had fallen. Iron quality, design and a derailment were all possible, and part of the wreck was still under water.","Professors Ritter and Tetmayer reported that it was still doubtful whether the cause of the Mönchenstein bridge collapse could ever be settled. They could not so far blame the design or the iron; the position of the two engines pointed to a derailment as the likelier cause, but part of the wreck still lay under water.",the old summary said design and iron were possible causes; the experts said they could not blame either so far
+95-002,facts.design and iron,,not blamed so far,added from an opened page
+95-002,writing-notes.what_was_known_that_day,The two experts will not guess until the river gives up the ironwork.,The two experts lean towards a derailment but will not say so for certain until the river gives up the ironwork.,brought into line with the page
+95-002,facts.event_date.exact_quote,Il est encore douteux que l’on puisse arriver à établir avec certitude la cause de l’accident.,,quote reused from another field; it does not show this value
+95-002,facts.place.exact_quote,Il est encore douteux que l’on puisse arriver à établir avec certitude la cause de l’accident.,,quote reused from another field; it does not show this value
+95-002,facts.country.exact_quote,Il est encore douteux que l’on puisse arriver à établir avec certitude la cause de l’accident.,,quote reused from another field; it does not show this value
+95-002,facts.railroad.exact_quote,Il est encore douteux que l’on puisse arriver à établir avec certitude la cause de l’accident.,,quote reused from another field; it does not show this value
+95-002,facts.people_named.exact_quote,Il est encore douteux que l’on puisse arriver à établir avec certitude la cause de l’accident.,,quote reused from another field; it does not show this value
+95-002,facts.first_reported.exact_quote,Il est encore douteux que l’on puisse arriver à établir avec certitude la cause de l’accident.,,quote reused from another field; it does not show this value
+95-002,record,,checked,"paper of Friday 26 June 1891 reopened as machine text, scan not viewed; provisional report dated 20 June, addressed to Welti, match; summary corrected; page spells Tetmajer as Tetmayer"
+95-003,facts.event_date.exact_quote,La Compagnie du Nord-Est a décidé de faire inspecter immédiatement tous les ponts de fer de ses lignes.,,quote reused from another field; it does not show this value
+95-003,facts.place.exact_quote,La Compagnie du Nord-Est a décidé de faire inspecter immédiatement tous les ponts de fer de ses lignes.,,quote reused from another field; it does not show this value
+95-003,facts.country.exact_quote,La Compagnie du Nord-Est a décidé de faire inspecter immédiatement tous les ponts de fer de ses lignes.,,quote reused from another field; it does not show this value
+95-003,facts.first_reported.exact_quote,La Compagnie du Nord-Est a décidé de faire inspecter immédiatement tous les ponts de fer de ses lignes.,,quote reused from another field; it does not show this value
+95-003,record,,checked,"paper of Friday 26 June 1891 reopened as machine text, scan not viewed; Nord-Est order matches; the Bern circulars are printed as 26 May and 17 June, the first before the collapse, so only the second can be a reaction to it"
+95-004,facts.event_date.exact_quote,a ratifié à l’unanimité la vente de la ligne à la Confédération.,l’assemblée générale des actionnaires du Central réunie hier à Bâle a ratifié à l’unanimité,quote for this field read on the reopened page
+95-004,facts.place.exact_quote,a ratifié à l’unanimité la vente de la ligne à la Confédération.,l’assemblée générale des actionnaires du Central réunie hier à Bâle a ratifié à l’unanimité,quote for this field read on the reopened page
+95-004,facts.money.exact_quote,a ratifié à l’unanimité la vente de la ligne à la Confédération.,Dividende 32 fr.,quote for this field read on the reopened page
+95-004,people_named,Weissenbach (president of the management); Dr Vischer; Schuster-Burkhardt; Graffenried; Siemens,Weissenbach (president of the management); Dr Vischer (new president of the Central); Schuster-Burkhardt (president he replaced); Graffenried and Dr Siemens (new board members),roles read on the page
+95-004,facts.country.exact_quote,a ratifié à l’unanimité la vente de la ligne à la Confédération.,,quote reused from another field; it does not show this value
+95-004,facts.first_reported.exact_quote,a ratifié à l’unanimité la vente de la ligne à la Confédération.,,quote reused from another field; it does not show this value
+95-004,facts.people_named.exact_quote,a ratifié à l’unanimité la vente de la ligne à la Confédération.,,quote reused from another field; it does not show this value
+95-004,record,,checked,"paper of Friday 26 June 1891 reopened as machine text, scan not viewed; meeting of 25 June in Basel, unanimous vote, 32 francs and the names match"
+95-005,facts.event_date.exact_quote,"Le trajet est ravissant: la vue s'étend, le panorama est grandiose.","le 16 décembre 1901, un soleil éclatant accueillit les festivités.",quote for this field read on the reopened page
+95-005,facts.country.exact_quote,"Le trajet est ravissant: la vue s'étend, le panorama est grandiose.",,quote reused from another field; it does not show this value
+95-005,facts.railroad.exact_quote,"Le trajet est ravissant: la vue s'étend, le panorama est grandiose.",,quote reused from another field; it does not show this value
+95-005,facts.first_reported.exact_quote,"Le trajet est ravissant: la vue s'étend, le panorama est grandiose.",,quote reused from another field; it does not show this value
+95-005,writing-notes.what_came_out_later,The line went through to Montbovon and later Zweisimmen.,The line went on through the Jaman tunnel to Montbovon and in July 1905 to Zweisimmen.,date read on the page
+95-005,record,,checked,"Montreux archives document reopened: date, sunshine, the quoted paper and its phrase on the annals of Montreux match; the newspaper itself was not opened"
+95-006,facts.event_date.exact_quote,,fut accordée par les Chambres fédérales le 22 décembre 1899.,quote for this field read on the reopened page
+95-006,facts.money.exact_quote,,de l'ordre de 4 centimes par kilomètre,quote for this field read on the reopened page
+95-006,record,,checked,"Montreux archives document reopened: concession date, one-metre gauge, electric traction, 4 and 24 centimes, building from April 1900 match"
