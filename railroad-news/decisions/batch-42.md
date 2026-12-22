@@ -42,3 +42,6 @@
 - 42-030: source is a travel guide, not a newspaper; see facts.
 - no report from the time found: 42-031
 - 42-031: the two figures may be from different years.
+
+- 42-032: the paper of Saturday 6 March 1920 says the strike began "on Wednesday" and ended by "Monday": read as 25 February and 1 March 1920.
+- 42-032: the May 1920 strike is general knowledge.

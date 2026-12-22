@@ -50,3 +50,18 @@
 - 47-028: the page says "Christmas Eve 1984"; other sources say 23 December, so month precision.
 - no report from the time found: 47-029
 - 47-029: page says early 2000s; no year is given, so 2002 only stands for "early 2000s" and must be checked.
+
+- no report from the time found: 47-030
+- 47-030: the page calls Galeazzo Ciano foreign minister, a post he held only later: check; his father Costanzo was the transport minister.
+- no report from the time found: 47-031
+- no report from the time found: 47-032
+- 47-032: the snow headline is colour.
+- no report from the time found: 47-033
+- 47-033: the driver-upstairs layout and the card game are general knowledge.
+- no report from the time found: 47-034
+- no report from the time found: 47-035
+- no report from the time found: 47-036
+- no report from the time found: 47-037
+- no report from the time found: 47-038
+
+- 47-017: Time, 2 April 1951, opened: about 530 dead of about 700 aboard; the list page says over 500. News suppressed at the time, so no report within 30 days can be expected.

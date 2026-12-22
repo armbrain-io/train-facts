@@ -58,3 +58,16 @@
 - 46-027: strike began about 16 or 17 April: the Chamber said on 17 April "da ieri". Machine-read text; scan not viewed.
 - no report from the time found: 46-028
 - 46-028: the page calls the Swiss president Louis Forrer; the usual name is Ludwig.
+
+- no report from the time found: 46-029
+- no report from the time found: 46-030
+- 46-030: the page gives no date for the verse; filed under the opening year.
+- no report from the time found: 46-031
+- no report from the time found: 46-032
+- no report from the time found: 46-033
+- no report from the time found: 46-034
+- 46-034: the page counts 47, 48 and 49 tunnels in different places.
+- no report from the time found: 46-035
+- 46-035: the page gives both 26 and 27 April 1884.
+- no report from the time found: 46-036
+- no report from the time found: 46-037

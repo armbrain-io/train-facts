@@ -150,3 +150,11 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 40-023,railroad,Chemins de fer du Nord,,1864,https://en.wikipedia.org/wiki/Gare_du_Nord,wikipedia,,
 40-023,people_named,Jacques Ignace Hittorff,,1864,https://en.wikipedia.org/wiki/Gare_du_Nord,wikipedia,,
 40-023,how_it_ended,Finished in 1865.,,1864,https://en.wikipedia.org/wiki/Gare_du_Nord,wikipedia,,
+40-024,event_date,1843-08-01,,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,,
+40-024,place,Boulogne-sur-Mer to London,,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,,
+40-024,country,France,,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,,
+40-024,railroad,South Eastern Railway and Boulogne steamer,,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,,
+40-024,people_named,M. Adam (mayor of Boulogne),,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,,
+40-024,first_reported,"L'Illustration, 14 October 1843",,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,Le plus court chemin d'un point à un autre est la ligne droite.,The shortest way from one point to another is a straight line.
+40-024,folkestone_arrival,12:15,time,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,,
+40-024,paris_boulogne_estimate,8 h 20,time,1843,https://www.gutenberg.org/cache/epub/39117/pg39117-images.html,newspaper,,

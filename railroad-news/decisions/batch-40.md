@@ -43,3 +43,5 @@
 - 40-021: the grip rail is general knowledge of the Fell system.
 - no report from the time found: 40-022
 - no report from the time found: 40-023
+
+- 40-024: the paper printed the story about ten weeks after 1 August 1843, so it is not within 30 days. Headline as spelled in the transcription. The British part of the trip is out of scope; filed for its French start and Paris estimate.

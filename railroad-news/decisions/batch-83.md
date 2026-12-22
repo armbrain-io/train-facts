@@ -21,9 +21,13 @@
 - Dawn Train: the page gives only 2005 (it was run for the fourth Summit of the Americas), so year precision. Marplatense first trip: month from the photo caption on the page.
 - Lollobrigida trip: year from a video caption on the page, not from the article text.
 
-- Once 2012: only the first count (La Jornada, next day) is held here; the final official count still has to be added as a second fact from an opened page.
+- Once 2012: first count 49 (La Jornada, next day) and later count 51 (Wikipedia) kept as separate facts.
 - 1993 closure: one record for the Mendoza last train (La Nación) and one for the national closure; both fall on 10 March 1993.
 - Pictures: not searched. Coordinates blank.
 
 - White Train 2007: the report of 6 July does not date the change itself, so month precision.
 - La Capital page on Eva Perón in Rosario opened: it does not mention trains, so no record.
+
+- 1961 strike: Página 12 starts it on 26 October and says it lasted to late December; La Izquierda Diario says 30 October, 42 days, ended 10 December. Both dates kept.
+- La Trochita, Roca line and national items rest on Wikipedia, mostly to the year: low confidence, no report from the time found.
+- diariojornada.com.ar did not load; santafe.gob.ar not tried again.

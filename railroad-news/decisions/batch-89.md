@@ -21,3 +21,5 @@
 - Oued Mengoub bridge 1939: the flood day is not given, only the print date of 6 May 1939, so year precision.
 - Egypt 1854 line: another page says the whole Alexandria to Cairo line was complete in 1856.
 - Pictures: not searched. Coordinates blank.
+
+- UPI 1985 Qena page did not load: no record. Turenne 1932: three tolls, all as cited on one page.

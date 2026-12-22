@@ -34,3 +34,16 @@
 - no report from the time found: 45-026
 - 45-026: the page is dated 5 December 1961 but its text once says 1962; 1961 is used.
 - no report from the time found: 45-027
+
+- no report from the time found: 45-028
+- no report from the time found: 45-029
+- no report from the time found: 45-030
+- no report from the time found: 45-031
+- no report from the time found: 45-032
+- no report from the time found: 45-033
+- no report from the time found: 45-034
+- no report from the time found: 45-035
+- no report from the time found: 45-036
+- https://www.bpb.de and bundesregierung.de pages on the Prague refugee trains (Dresden, 4 October 1989) found by search: strong record still to add.
+
+- 45-037: "last week" in an issue dated 21 August 1964: mid-August, so month precision. The paper is a weekly news magazine.
