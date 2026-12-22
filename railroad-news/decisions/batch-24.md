@@ -44,3 +44,9 @@
 - Commons file pages would not open, so there are few or no picture rows.
 - Not checked by a second person or session.
 - Blocked or failing: chroniclingamerica.loc.gov and loc.gov, idnc.library.illinois.edu, newspapers.library.in.gov, d.lib.msu.edu (access limited).
+
+## Second-session check, 2026-12-22
+- Pages reopened with WebFetch. 24-021: dateline probably Loup City, Nebraska (garbled); check on the scan. 24-042, 24-044, 24-045, 24-046 (michiganrailroads.com) still to reopen: shared web-fetch budget ran out.
+
+## Second-session check, 2026-12-22
+- 24-042, 24-044, 24-045, 24-046 removed as duplicates of 169-018, 169-021, 169-022, 169-023. Every remaining record was rechecked.

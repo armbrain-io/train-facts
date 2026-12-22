@@ -27,3 +27,20 @@ id,field,old value,new value,reason
 02-017,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 2 of 3 fact rows have no quote (place, railroad); no report from the time found."
 02-018,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); 1 of 7 fact rows have no quote (railroad); no report from the time found."
 02-019,record,,partial,"offline check only, source not reopened: no fact row for: country (left filled, could not check offline); no report from the time found."
+02-005,facts.event_date.exact_quote,,"for valuable services on Feb. 1, 1861.",Fact row had no quote; copied from the reopened page.
+02-006,facts.money.exact_quote,,valued at $200,Fact row had no quote; copied from the reopened page.
+02-008,facts.event_date.exact_quote,,Our city was yesterday visited by one of the severest storms,Fact row had no quote; copied from the reopened page.
+02-009,facts.place.exact_quote,,their care of the packages ends at Niblet's Bluff,Fact row had no quote; copied from the reopened page.
+02-010,facts.people_named.exact_quote,,had his foot mashed,Fact row had no quote; copied from the reopened page.
+02-010,facts.injured.exact_quote,,Others were slightly injured.,Fact row had no quote; copied from the reopened page.
+02-010,facts.event_date.exact_quote,,on Friday last,Fact row had no quote; copied from the reopened page.
+02-012,facts.place.exact_quote,,"three miles below Alleyton, on Friday night, the 21st",Fact row had no quote; copied from the reopened page.
+02-012,facts.event_date.exact_quote,,"three miles below Alleyton, on Friday night, the 21st",Fact row had no quote; copied from the reopened page.
+02-005,record,partial,ok,"All three pages reopened; names, death, four freight cars, cause and quotes match. Galveston transcription carries impossible dispatch dates (Feb. 24 and 21), already logged in decisions."
+02-006,record,partial,fixed,"Page reopened; watch valued at $200, James Terry and both quotes match. Missing quote added."
+02-007,record,partial,ok,Page reopened; the one-sentence report matches in full.
+02-008,record,partial,fixed,"Both pages reopened; dates (15 Oct), damage and quotes match. Missing quote added."
+02-009,record,partial,fixed,Page reopened; free carriage and limit at the bluff match (paper spells it Niblet's). Missing quote added.
+02-010,record,partial,fixed,"Page reopened; cow, wrecked cars, injured and quotes match. Missing quotes added."
+02-011,record,partial,ok,Page reopened; five roads and the quote match.
+02-012,record,partial,fixed,"Page reopened; 21 Nov, three horses killed, engineer bruised and quotes match. Missing quotes added."
