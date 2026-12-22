@@ -1,1 +1,61 @@
 batch,country or region
+01,England: London
+02,England: South East and East
+03,England: South West
+04,England: Midlands
+05,England: North West
+06,England: Yorkshire and North East
+07,Scotland
+08,Wales
+09,Ireland (whole island)
+10,France: Paris and north
+11,"France: west, south and east"
+12,Germany: north and east
+13,Germany: south and west
+14,Italy: north
+15,"Italy: centre, south and islands"
+16,Spain
+17,Portugal
+18,"Netherlands, Belgium and Luxembourg"
+19,"Argentina, Uruguay and Paraguay"
+20,Switzerland
+21,Austria
+22,Czechia and Slovakia
+23,Poland
+24,"Hungary, Slovenia and Croatia"
+25,Romania and Bulgaria
+26,"Serbia, Bosnia and Herzegovina, Montenegro, Kosovo, North Macedonia, Albania and Greece"
+27,"Denmark, Norway and Iceland"
+28,Sweden and Finland
+29,Russia
+30,"Ukraine, Belarus, Moldova, Estonia, Latvia and Lithuania"
+31,Turkey
+32,Caucasus and Central Asia
+33,"Middle East (Israel, Palestine, Lebanon, Jordan, Syria, Iraq, Iran and the Arabian peninsula)"
+34,India: north and west
+35,India: south and east
+36,"Pakistan, Bangladesh, Sri Lanka, Nepal and Afghanistan"
+37,China (mainland)
+38,Japan
+39,"Korea, Taiwan, Hong Kong and Mongolia"
+40,Southeast Asia
+41,Egypt and Sudan
+42,"Morocco, Algeria, Tunisia and Libya"
+43,West and Central Africa
+44,East Africa and the Horn
+45,South Africa
+46,"Namibia, Botswana, Zimbabwe, Zambia, Malawi, Mozambique, Angola, Eswatini, Lesotho, Madagascar and Mauritius"
+47,Australia: New South Wales and ACT
+48,"Australia: Victoria, Tasmania and South Australia"
+49,"Australia: Queensland, Western Australia and Northern Territory"
+50,New Zealand and Pacific islands
+51,"Canada: Ontario, Quebec and Atlantic provinces"
+52,"Canada: Prairies, British Columbia and the north"
+53,United States: New England and New York
+54,United States: Mid-Atlantic and Southeast
+55,United States: Midwest
+56,United States: Texas and South Central
+57,United States: Mountain West and Pacific
+58,"Mexico, Central America and the Caribbean"
+59,Brazil
+60,"Chile, Peru, Bolivia, Colombia, Ecuador, Venezuela and the Guianas"

@@ -2,18 +2,19 @@
 
 Real railroad towns and stations from around the world, 1830 to today: how they looked inside and out, what they lived on and how that changed.
 
-No data has been collected yet.
+Research is under way. A batch's rows are unchecked until its progress file says done.
 
 ## Files
 
 | File | Holds |
 |---|---|
 | `plan.csv` | The batches and what each covers |
-| `progress.csv` | Status of each batch: open, working, checking, done |
-| `decisions.md` | Judgment calls made along the way |
+| `progress/batch-NN.csv` | Status of each batch: open, working, checking, done |
+| `decisions/batch-NN.md` | Judgment calls made along the way |
 | `templates/batch-NN.csv` | One row per station |
 | `templates/batch-NN-facts.csv` | One row per sourced fact |
-| `templates/batch-NN-photos.csv` | One row per photo |
+| `templates/batch-NN-pictures.csv` | One row per picture |
+| `templates/batch-NN-routes.csv` | One row per route |
 | `templates/batch-NN-build-notes.csv` | One row per station per era, for 3D artists |
 | `templates/batch-NN-check.csv` | Changes made by the checking pass |
 | `templates/leads-NN.csv` | Promising sources not yet used |
@@ -28,9 +29,9 @@ To start a batch, copy the templates into this folder and replace `NN` with the 
 - `confidence`: high, medium, low
 - `color`: yes, no
 
-## Photo use_status
+## Picture use_status
 
-Every photo gets one. If in doubt, use DO NOT USE.
+Every picture gets one. If in doubt, use DO NOT USE.
 
 | `use_status` | When |
 |---|---|
@@ -38,12 +39,12 @@ Every photo gets one. If in doubt, use DO NOT USE.
 | OK, SHARE-ALIKE | CC BY-SA |
 | DO NOT USE | Everything else, including non-commercial, no-derivatives, all rights reserved and no clear license |
 
-For DO NOT USE photos, save links and details only. Never download, copy, crop, trace or edit the image.
+For DO NOT USE pictures, save links and details only. Never download, copy, crop, trace or edit the image.
 
 ## Rules
 
 - Black and white and hand-tinted pictures are not evidence of color.
-- Build notes are plain facts in our own words, from several photos where possible.
+- Build notes are plain facts in our own words, from several pictures where possible.
 - Open every page you cite. No opened page, no record.
 - Never guess a number, date or name. An empty field is fine.
 - Prefer primary sources. Use Wikipedia only when nothing better exists, and mark it in `source_type`.
