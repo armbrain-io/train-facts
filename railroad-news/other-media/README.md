@@ -1,7 +1,7 @@
 # Railroad news in other media
 
 Dated railroad events as preserved in newsreels, film, television, radio, letters, telegrams and magazines.
-**Status: unchecked** (no second-reader pass yet). Started 2026-12-22 (UTC).
+**Status: unchecked.** A second pass trimmed claims the saved quotes did not support (`other-media-check.csv`) but did not reopen the sources; the two `OM-morefiles` rows have had no pass. Started 2026-12-22 (UTC).
 
 | File | Holds |
 |---|---|
@@ -10,10 +10,12 @@ Dated railroad events as preserved in newsreels, film, television, radio, letter
 | `files/manifest.csv` | Files whose own page says public domain or CC BY / CC BY-SA, with direct links |
 | `files/CREDITS.md` | Credit line and licence wording for each file |
 | `files/download.py` | Downloads the manifest's files |
+| `other-media-check.csv` | What the second pass changed and why |
 
 ## Getting the files
 The research environment could not reach the archive sites to download, so the files are **links only** here.
 On your own machine: `python3 railroad-news/other-media/files/download.py other-media-files`
+It fetches every listed file, including one of about 500 MB. It has not been run against the live sites yet.
 
 ## Before using a file in the game
 - `rights_status` on a record is about the media item. Treat `unclear` and `in copyright` as link only.
