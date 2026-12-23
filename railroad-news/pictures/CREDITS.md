@@ -926,6 +926,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: José Demaría López, Mundo Gráfico, 20 March 1912, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gobierno_Canalejas_1912.jpg>
   - Saved as: files/48-005-P1 (stories 48-005)
+- **Hendaya - Gare d'Hendaye 1.jpg**
+  - License: CC0 1.0
+  - Rights holder: Zarateman (rights waived)
+  - Credit line: Zarateman, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hendaya_-_Gare_d%27Hendaye_1.jpg>
+  - Saved as: files/49-020-P1 (stories 49-020)
 - **Wien Nordbahnhof Hofwartesaal.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1076,6 +1082,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: © DAJF / Wikimedia Commons / CC BY-SA 3.0
   - Page: <https://commons.wikimedia.org/wiki/File:Edmund_Morel_grave_Yokohama_20061104.JPG>
   - Saved as: files/56-007-P2 (stories 56-007)
+- **Horonai Railway.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Imperial Household Ministry, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway.JPG>
+  - Saved as: files/56-012-P1 (stories 56-012)
+- **JR Maiko Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: KishujiRapid
+  - Credit line: KishujiRapid, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JR_Maiko_Station.jpg>
+  - Saved as: files/56-037-P1 (stories 56-037)
+- **Emperor Meiji Taimo1912.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Asahi Shimbun, 1912, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Emperor_Meiji_Taimo1912.jpg>
+  - Saved as: files/56-042-P1 (stories 56-042)
 - **Early GIPR Railway Timetable, Bombay Times 8-4-1853.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -1430,6 +1454,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tyrrell Photographic Collection, Powerhouse Museum, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Redfern_Station,_NSW,_1900.jpg>
   - Saved as: files/62-008-P1 (stories 62-008)
+- **Railway workers in front of the locomotive used for the 1901 royal visit ATLIB 141467.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Albert Percy Godber, Godber Collection, Alexander Turnbull Library, APG-1457-1/4-G, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_workers_in_front_of_the_locomotive_used_for_the_1901_royal_visit_ATLIB_141467.png>
+  - Saved as: files/66-001-P1 (stories 66-001)
 - **Prince of Wales lays last stone of Victoria Bridge.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1466,3 +1496,33 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: shankar s., CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ottawa%27s_old_Union_Station_(20131969953).jpg>
   - Saved as: files/69-036-P1 (stories 69-036)
+- **23Panorama de Puebla-Tomado desde El Fuerte Guadalupe.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Casimiro Castro, Album del Ferrocarril Mexicano, 1877, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:23Panorama_de_Puebla-Tomado_desde_El_Fuerte_Guadalupe.png>
+  - Saved as: files/70-010-P1 (stories 70-010)
+- **U.S. President William Taft and Mexican President Porfirio Díaz, posed in the Ciudad Juarez Customs House with Captain Archibald Butt (left) and Colonel Pablos Escandon (right) LCCN91789772.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Fred J. Feldman, Library of Congress, LCCN 91789772, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:U.S._President_William_Taft_and_Mexican_President_Porfirio_D%C3%ADaz,_posed_in_the_Ciudad_Juarez_Customs_House_with_Captain_Archibald_Butt_(left)_and_Colonel_Pablos_Escandon_(right)_LCCN91789772.jpg>
+  - Saved as: files/70-039-P1 (stories 70-039)
+- **Varshavsky Rail Terminal (Saint Petersburg) 28.jpg**
+  - License: CC BY 4.0
+  - Rights holder: MBH
+  - Credit line: MBH, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Varshavsky_Rail_Terminal_(Saint_Petersburg)_28.jpg>
+  - Saved as: files/72-003-P1 (stories 72-003)
+- **Дом начальника станции Астапово.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Glukovarenik
+  - Credit line: Glukovarenik, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B0_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%D0%90%D1%81%D1%82%D0%B0%D0%BF%D0%BE%D0%B2%D0%BE.jpg>
+  - Saved as: files/72-009-P1 (stories 72-009)
+- **Гатчина Варш. Вокзал.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Dmitry Fomin
+  - Credit line: Dmitry Fomin, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0_%D0%92%D0%B0%D1%80%D1%88._%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB.jpg>
+  - Saved as: files/72-015-P1 (stories 72-015)
