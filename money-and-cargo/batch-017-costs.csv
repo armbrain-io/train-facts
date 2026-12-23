@@ -1,0 +1,4 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-017-001,United States,The Texas Midland Railroad Company,1914,ties,"Ties, zinc treated",.56,US dollars,other: one,"Price the federal valuers used to work out what it would cost to rebuild the line as of June 30, 1914. The railroad said it was too low."
+COST-017-002,United States,The Texas Midland Railroad Company,1914,rails,"Rail, relaying",24,US dollars,other: gross ton,"Price the federal valuers used for used rail fit to lay again, as of June 30, 1914. The railroad wanted at least $29.50."
+COST-017-003,United States,,1909,everyday price,"Station storage for a piece of baggage, second day",25,US cents,other: piece of baggage,The first 24 hours were free; each day after the second cost 10 cents.
