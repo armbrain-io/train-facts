@@ -101,3 +101,14 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 205-024,country,Germany,,1956,https://www.hmb-ev.de/geschichte-haertsfeldbahn/geschichte-haertsfeldbahn,museum,wurde am 21. September 1956 mit einer Vorführfahrt gefeiert,was celebrated with a demonstration run on 21 September 1956
 205-024,railroad,Härtsfeldbahn,,1956,https://www.hmb-ev.de/geschichte-haertsfeldbahn/geschichte-haertsfeldbahn,museum,wurde am 21. September 1956 mit einer Vorführfahrt gefeiert,was celebrated with a demonstration run on 21 September 1956
 205-024,money,"950,000 marks state aid (1954)",,1956,https://www.hmb-ev.de/geschichte-haertsfeldbahn/geschichte-haertsfeldbahn,museum,genehmigte 1954 eine Finanzhilfe von 950.000 Mark für Oberbausanierung und Beschaffung neuer Triebfahrzeuge.,"in 1954 approved 950,000 marks of aid for track repair and new motive power."
+205-025,event_date,1924-06-30,,1924,https://www.rhune.com/en/heritage/the-train,museum,"On June 30, 1924, the first journey to the summit of La Rhune is inaugurated.",
+205-026,event_date,1900-11-05,,1900,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,"Construction began on November 5, 1900, between Vevey and Chamby",
+205-027,event_date,1902-10-01,,1902,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,inauguration of the Vevey – Chamby line,
+205-028,event_date,1904-04-02,,1904,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,inauguration of the St-Légier – Châtel-St-Denis line,
+205-029,event_date,1911-07-08,,1911,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,inauguration of the Blonay – Les Pléiades rack railway line,
+205-030,event_date,1966-05-22,,1966,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,Closure of the Blonay-Chamby line to traffic.,
+205-031,event_date,1966-12-05,,1966,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,"they convened a founding assembly on December 5, 1966, where the 82 attendees",
+205-031,summary,82 people,,1966,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,"they convened a founding assembly on December 5, 1966, where the 82 attendees",
+205-032,event_date,1967-01-25,,1967,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,"the first tramway was received on January 25, 1967",
+205-033,event_date,1967-06-09,,1967,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,the first steam locomotive on June 9 of the same year,
+205-034,event_date,1968-07-20,,1968,https://blonay-chamby.ch/en/histoire-du-musee-an/,museum,"The inauguration took place on July 20, 1968",

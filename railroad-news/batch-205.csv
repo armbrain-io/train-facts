@@ -23,3 +23,13 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 205-022,1901-10-31,day,Aalen to Ballmertshofen,Germany (Kingdom of Württemberg),,,Härtsfeldbahn,opening,,,,,,,"Regular trains began on the Härtsfeld upland railway on 31 October 1901, with three pairs a day in the first timetable."
 205-023,1945-04-20,day,"Härtsfeld, Württemberg",Germany,,,Härtsfeldbahn,wreck,,16,,,,,"The Härtsfeld railway stopped running on 20 April 1945, after two air attacks on it had killed 16 people."
 205-024,1956-09-21,day,"Härtsfeld, Württemberg",Germany,,,Härtsfeldbahn,business,,,,"950,000 marks state aid (1954)",,,The Härtsfeld railway showed off its new trains and mended track with a festive run on 21 September 1956. Three years earlier its owner had asked to close it.
+205-025,1924-06-30,day,"La Rhune, Basque Country",France,,,,first run,,,,,,,The first trip by rail to the summit of La Rhune was inaugurated.
+205-026,1900-11-05,day,"Vevey to Chamby, Vaud",Switzerland,,,,business,,,,,,,Work began on the line between Vevey and Chamby.
+205-027,1902-10-01,day,"Vevey to Chamby, Vaud",Switzerland,,,,opening,,,,,,,The line from Vevey up to Chamby was inaugurated.
+205-028,1904-04-02,day,St-Légier to Châtel-St-Denis,Switzerland,,,,opening,,,,,,,The line from St-Légier to Châtel-St-Denis was inaugurated.
+205-029,1911-07-08,day,Blonay to Les Pléiades,Switzerland,,,,opening,,,,,,,A rack railway from Blonay up to Les Pléiades was inaugurated.
+205-030,1966-05-22,day,Blonay to Chamby,Switzerland,,,,daily life,,,,,,,The Blonay to Chamby line was closed to traffic.
+205-031,1966-12-05,day,Vaud,Switzerland,,,,daily life,,,,,,,Eighty-two people met to found a society to run the closed line as a museum railway.
+205-032,1967-01-25,day,Blonay to Chamby,Switzerland,,,,daily life,,,,,,,The new museum railway took in its first tramcar.
+205-033,1967-06-09,day,Blonay to Chamby,Switzerland,,,,daily life,,,,,,,The new museum railway took in its first steam locomotive.
+205-034,1968-07-20,day,Blonay to Chamby,Switzerland,,,,opening,,,,,,,The Blonay-Chamby tourist railway was inaugurated.
