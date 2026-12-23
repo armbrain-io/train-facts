@@ -4,3 +4,284 @@
 
 - batch-009 (another run) holds unchecked rows. Batch 09 researches and checks those types itself under the same IDs; its rows supersede the unchecked ones. New types are numbered after them. The batch-009 files are left as they are.
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-22 18:43 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-09-check.csv. No record was removed.
+- Records 019, 029, 031, 032 and 035 have no picture; records 014, 023 and 040 have none that may be reused.
+- Pictures with unclear rights are marked DO NOT USE.
+
+## Calls and gaps by record
+
+- RS-009-001: Single engine, kept as a one-off. The 1928 replica date is left out of first_built.
+- RS-009-001: Designer sources differ: the Smithsonian bulletin names Horatio Allen as one of several responsible; a report quoted in Brown (1871) credits E. L. Miller, who held the contract. The quoted fragments do not contain the names themselves; the sentences around them do.
+- RS-009-001: Build dimensions, no row field: "The cylinders were about six inches in the bore, and sixteen inches’ stroke."; "Wheels about four and a half feet in diameter."; "The boiler was a vertical one".
+- RS-009-001: The 1956 bulletin says the replica was at Chattanooga; the museums put it in Charleston now. The museum pages are used.
+- RS-009-001: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-001: searched, none found: right side, front, rear, cab
+- RS-009-001 (pictures): A Roger Puta slide of the replica (Vancouver 1986) is tagged public domain by another person who posted it; not used.
+- RS-009-001 (pictures): Figures from the 1956 Smithsonian bulletin carry only the tag No restrictions; not used.
+- RS-009-002: Single engine, kept as a one-off.
+- RS-009-002: Speed is left as distance and time; no mph is printed there and none was calculated. The distance (two and three fourths miles, to the Five-mile House) is in the same passage.
+- RS-009-002: Boiler, no row field: "has a horizontal tubular boiler". Tube sizes differ between the two witnesses in the same chapter (about 2.5 in and about 3 in).
+- RS-009-002: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-002: searched, none found: left side, front, rear, three-quarter, cab
+- RS-009-003: Single engine, kept as a one-off. The 1893 replica date is not in first_built.
+- RS-009-003: Jervis is recorded as the man who contracted for it; no page opened names him as designer in so many words.
+- RS-009-003: Build dimensions, no row field: cylinders "had a bore of 5½ inches and a stroke of 16 inches."
+- RS-009-003: The 30 mph, 19 mph, 6-7 mph, Lackawanna coal and wood quotes come from newspaper reports of 1831 reprinted in Brown ch. 35; the passages were rechecked and all are about this engine, not the English Robert Fulton.
+- RS-009-003: Weights differ slightly: a little over 6,750 lb, or about three and a half tons without water; both kept.
+- RS-009-003: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-003: Checker: Jervis removed as designer: the sources only say he contracted for the engine.
+- RS-009-003: searched, none found: front, rear, cab, drawing
+- RS-009-003 (pictures): No free picture of the original engine; all pictures show the 1893 replica.
+- RS-009-004: British-built but ordered for and worked on a United States railroad, so country is United States. index.csv has the British Planet class (RS-001-001) but no John Bull; the museum calls this engine "a standard 0-4-0 Planet class", so the two records are related, not duplicates.
+- RS-009-004: The gauge is centre to centre of the rails, not the usual measure between the rail heads: do not read it as a 5 ft gauge.
+- RS-009-004: The two lengths measure different things: 25 ft includes the pilot; the museum figure of 36 1/4 ft does not say what it includes (possibly the tender).
+- RS-009-004: Build dimensions, no row field: "There were four driving wheels four feet six inches in diameter"; bore "recently measured and found to be 11 inches"; "The stroke of 20 inches as cited by all is correct."; "The boiler was thirteen feet long and three feet six inches in diameter."
+- RS-009-004: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-004: Checker: the bulletin also prints a gauge of 56 1/2 in, measured the usual way.
+- RS-009-004: searched, none found: left side, rear, cab, drawing
+- RS-009-004 (pictures): The replica date (early 1940, Pennsylvania Railroad shops at Altoona) is from the Smithsonian bulletin; a museum sign quoted on a Commons page gives 1939-40. P03 and P04 show the replica, P01 and P02 the original.
+- RS-009-005: Number: the museum says 18 grasshoppers in total; the Smithsonian bulletin says "about 18 more" vertical-boiler engines, after an earlier engine. Both kept.
+- RS-009-005: Builder of the surviving 1836 engines: the bulletin table gives Davis and Gartner, the museum gives Winans and Gillingham for John Hancock. Davis is one of the makers of the early ones either way.
+- RS-009-005: Weights differ widely: 8 1/2 tons (bulletin, original), 14.5 tons (museum, John Hancock), about 28,900 lb (Carillon Park). The survivors were altered in the 1890s.
+- RS-009-005: Build dimensions, no row field: "The cylinders of the newer two of the survivors have a 22-inch stroke and a 12½-inch bore"; "The wheels, modern replacements, are about 34 inches in diameter"; "originally operated on a steam pressure of 50 pounds per square inch".
+- RS-009-005: The Carillon Park booklet also says "cost probably $4,000"; not used as a price because it was unclear which engine it means.
+- RS-009-005: The museum engine shown as Atlantic is really Andrew Jackson of 1836 in altered form: picture helper take care.
+- RS-009-005: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-005: searched, none found: right side, front, rear, cab
+- RS-009-005 (pictures): The Attribution-only licence is not one of the kinds the guide allows, so that picture is marked DO NOT USE.
+- RS-009-005 (pictures): No picture searched for of John Quincy Adams alone; none came up in the search.
+- RS-009-006: Recorded as the group of eight, not as a one-off.
+- RS-009-006: The museum exhibition page at https://nationalrailroad.org/explore-learn/exhibitions/fair-of-the-iron-horse/ was opened and lists B&O No. 13 Lafayette in its Roundhouse, but no full sentence was obtained to quote.
+- RS-009-006: Original wheel sizes, no row field: "the diameters of the wheels of the original were 48 inches and 30 inches, respectively". The 29,200 lb weight and 9 x 18 in cylinders belong to the replica and are left out.
+- RS-009-006: Norris built 4-2-0s for many other railroads; this record covers only the Baltimore and Ohio group.
+- RS-009-006: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-006: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-009-006 (pictures): The 1927 press photo is tagged public domain on its page, but it is an agency photo (Agence Rol and Pacific and Atlantic) and its author and first publication are not proven, so it is marked DO NOT USE.
+- RS-009-006 (pictures): It shows the replica, not the 1837 engine.
+- RS-009-007: Single engine, kept as a one-off.
+- RS-009-007: Wheel layout is given in words because no page opened prints 2-2-0.
+- RS-009-007: Build dimensions, no row field: cylinders "nine and one-half inches in diameter by eighteen inches stroke"; "seventy-two copper flues, one and one-half inches in diameter and seven feet long."; "The wheels were made with heavy cast-iron hubs, wooden spokes and rims, and wrought-iron tires."
+- RS-009-007: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-007: searched, none found: front, rear, cab
+- RS-009-007 (pictures): The model and the catalog drawing differ in the dome and chimney top.
+- RS-009-007 (pictures): The catalog text next to the drawing prints wheel, cylinder and boiler sizes (54 in driving wheels, 45 in front wheels, 9 1/2 x 18 in cylinders, 30 in boiler) that are not in the fact file.
+- RS-009-008: One record for the type because the catalogue says Lancaster "was similar to the "Miller,"". last_built is empty: the catalogue does not say where the type ends.
+- RS-009-008: No conv on 7 tons 8 cwt: the source does not say whether long tons are meant.
+- RS-009-008: Wheel layout is given in words because the catalogue does not print 4-2-0.
+- RS-009-008: Build dimensions, no row field: "had cylinders ten inches in diameter; stroke of piston, sixteen inches"; driving wheels "were cast in solid bell-metal."
+- RS-009-008: Pioneer (RS-009-009) is a later Baldwin engine of the same general layout, kept separate.
+- RS-009-008: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-008: searched, none found: front, rear, three-quarter, cab
+- RS-009-008 (pictures): Nothing found that shows E. L. Miller itself.
+- RS-009-009: Single surviving engine, kept as a one-off. Baldwin made similar engines, but nothing opened ties a count to this one.
+- RS-009-009: Maker and date are disputed between the Smithsonian bulletin (1956) and the owning museum; both kept. The museum also says historians dispute the exact October 1848 date.
+- RS-009-009: Wheel layout in words: the bulletin does not print 4-2-0 for it.
+- RS-009-009: Cylinders, no row field: "slightly inclined cylinders 11 by 18 inches in size", enlarged by the Chicago and North Western in 1872. It has therefore been altered since it was built.
+- RS-009-009: Not the same as Pioneer of the Cumberland Valley Railroad (RS-009-023).
+- RS-009-009: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-009: searched, none found: front, rear, cab, drawing
+- RS-009-009 (pictures): Unknown-author pictures give no proof of publication date or rights, so they are marked DO NOT USE.
+- RS-009-010: Single engine, kept as a one-off.
+- RS-009-010: This corrects the earlier unchecked row, which said it was still in the Chicago museum.
+- RS-009-010: Auction price reports differ: $200,000 (DNAinfo) and $220,000 (Natchez Democrat, https://www.natchezdemocrat.com/?p=470517). This is a resale, so price_new stays empty.
+- RS-009-010: First recorded service: "Its first recorded service began in April 1837". Rebuilt: "In the spring of 1893 the locomotive was rebuilt at the McComb, Miss., shops of the Illinois Central", so its present look is not as built.
+- RS-009-010: Dimensions, no row field: "has cylinders with a bore and stroke of 9½ and 16 inches"; "wheels 43 inches in diameter". Wheel arrangement is empty: no opened page prints it.
+- RS-009-010: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-010: searched, none found: left side, front, rear, three-quarter, cab, drawing
+- RS-009-010 (pictures): Fig. 48 is marked DO NOT USE because the photographer and the rights are not stated. The image file address was not read; the link opens the page at the figure.
+- RS-009-010 (pictures): No picture of the engine as it was in the 1830s was found.
+- RS-009-011: British-built for a United States railroad, so country is United States; no Braithwaite engine is in index.csv.
+- RS-009-011: This corrects the earlier unchecked row: it left the Franklin Institute for the Railroad Museum of Pennsylvania in 2023.
+- RS-009-011: Dimensions, no row field: cylinders "have a 10½-inch bore and a 16-inch stroke"; wheels "are 49½ inches in diameter and contain 20 round metal spokes".
+- RS-009-011: Not Stephenson's Rocket of 1829.
+- RS-009-011: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-011: searched, none found: left side, front, rear, cab, drawing
+- RS-009-012: Kept as one engine; the Lowell copies are only "somewhat similar".
+- RS-009-012: Cylinder and wheel sizes were found only on a family-history site that reprints period articles; not cited, listed as leads.
+- RS-009-012: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-012: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-009-012 (pictures): Commons also has a large June 1839 lithograph of an Eastwick & Harrison 4-4-0, drawn by Harrison: File:Eastwick & Harrison 4-4-0 locomotive 1839 (grayscale, contrast stretch).jpg (public domain). It is very similar but not named Gowan and Marx, so it is only mentioned here.
+- RS-009-013: Single surviving engine, kept as a one-off.
+- RS-009-013: Present location not confirmed: no museum page opened names it, and the Franklin Institute rebuilt its train hall in 2024. The bulletin table dates it about 1842.
+- RS-009-013: Dimensions, no row field: cylinder bore "found to be 12¾ inches. The stroke is 18 inches."; "The four driving wheels of the No. 3 are 42½ inches in diameter"; "the extreme wheelbase is 178 inches".
+- RS-009-013: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-013: searched, none found: left side, rear, cab, drawing
+- RS-009-013 (pictures): Photographed at The Franklin Institute in October 2011; the fact file has only a 1956 source for its place.
+- RS-009-014: A slightly older sister, Tiger, is mentioned by the bulletin ("a similar but slightly older Hinkley locomotive, the Tiger"), so this is not tagged one-off.
+- RS-009-014: Built date: 1846 in three sources; the National Register form (OCR text) says 1840. Both kept.
+- RS-009-014: This corrects the earlier unchecked row, which said University of Maine. The museum reopened in October 2026, but no page opened says Lion is back on show yet.
+- RS-009-014: Dimensions, no row field: "The bore and stroke of its cylinders are 9¼ inches and 17 inches, respectively"; "the diameter of the four wheels is approximately 42½ inches". Wheel arrangement is empty because no opened page says how many wheels are driven.
+- RS-009-014: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-014: searched, none found: left side, front, rear, three-quarter, cab, drawing
+- RS-009-014 (pictures): Marked DO NOT USE: credited to the University of Maine. The image file address was not read; the link opens the page at the figure.
+- RS-009-014 (pictures): Fig. 58 in the same book shows the engine inside the university with a large funnel chimney; only partly viewed, so not listed.
+- RS-009-015: Museum table prints 1853 as the manufacture date, but its text calls 1853 a rebuild and gives 1848 for the purchase; 1848 used.
+- RS-009-015: Baldwin's catalogue says he filled a Baltimore and Ohio order "with four of his eight-wheels-connected machines"; the museum counts six from all outside makers.
+- RS-009-015: Related to RS-009-018 (Baldwin's 1846 eight-coupled engines for the Reading): same basic design, different railroad and order, so kept apart.
+- RS-009-015: Dimensions, no row field: "The inclined cylinders have a 17-inch bore and a 22-inch stroke"; wheels 43 in in early reports, "only 41 inches" as measured on replacements; "has blind (flangeless) center drivers."; steam pressure originally 100 psi.
+- RS-009-015: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-015: searched, none found: left side, right side, rear, cab, drawing
+- RS-009-016: Single engine, kept as a one-off.
+- RS-009-016: All bulletin quotes for this record are in the last part of the page (after about character 100,000).
+- RS-009-016: Cylinders, no row field: "the inclined 11- by 16-inch cylinders".
+- RS-009-016: No conflict in gauge: the Mad River museum gives 4 ft 10 in, which is 58 in.
+- RS-009-016: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-016: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-009-016 (pictures): Angus Sinclair's 1907 book has a similar picture on Commons; not opened.
+- RS-009-017: A real type, but the catalogue gives no total, so number_built is empty; its yearly totals ("one of fourteen engines constructed in that year") count all Baldwin engines.
+- RS-009-017: The later version with only two of the three pairs driven (first sent to the Erie and Kalamazoo in October 1843) is a variant and is left out.
+- RS-009-017: Wheel layout in words: 0-6-0 is not printed.
+- RS-009-017: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-017: searched, none found: right side, front, rear, three-quarter, cab
+- RS-009-018: Record widened from the earlier unchecked row (15 engines of 20 tons) to the whole order of 17. Others followed for other railroads; no total found.
+- RS-009-018: Memnon (RS-009-015) is of the same basic design for the Baltimore and Ohio.
+- RS-009-018: Dimensions, no row field: 20-ton engines "cylinders fifteen and a half by twenty" (inches) and "wheels forty-six inches in diameter"; 25-ton engines "with cylinders seventeen and a quarter by eighteen".
+- RS-009-018: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-018: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-009-019: Kept as this one engine (the record name in the leads was a type name, but the facts are all about the first engine). Its own name is not given. Baldwin built many later 4-4-0s; none of those numbers belong here.
+- RS-009-019: Wheel layout in words: 4-4-0 is not printed.
+- RS-009-019: Dimensions, no row field: "cylinders thirteen and three-quarters by eighteen, and drivers sixty inches in diameter"; "It had the half-crank axle, the cylinders being inside the frame but outside the smoke-box."
+- RS-009-019: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-019: Checker: one-off tag removed because the catalogue lists a duplicate and a similar lighter engine.
+- RS-009-019: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-009-019 (pictures): The Baldwin catalog that supports the facts has no figure of this engine; two Commons searches for early Baldwin engines gave none. No build note written.
+- RS-009-020: Widened from the single engine to the small type, since the catalogue describes the three Pennsylvania engines with it.
+- RS-009-020: 43 seconds is a claim by the maker in its own catalogue, not a timed record; no mph was calculated.
+- RS-009-020: Dimensions, no row field: Governor Paine cylinders "seventeen and a quarter inches diameter and twenty inches stroke"; Pennsylvania engines "cylinders fourteen by twenty, and six-feet driving-wheels".
+- RS-009-020: Smithsonian bulletin and Baldwin catalogue pages were served as stored copies (17-18 Dec 2026).
+- RS-009-020: Checker: Susquehanna (1850) added to the group.
+- RS-009-020: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-009-020 (pictures): The drawing is captioned 1848 in the maker's catalog; the record gives 1849 for the first engine finished. The drawing names no engine.
+- RS-009-021: Wheel arrangement left blank: the catalog describes the layout under the similar Governor Paine (RS-009-020), not in a sentence about these three.
+- RS-009-021: single-driver tag rests on the catalog's description of the Governor Paine plan these three followed (one large driving pair, one smaller unconnected pair, four-wheeled truck).
+- RS-009-021: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-021: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-009-021 (pictures): Same type drawing as RS-009-020; it is captioned 1848 and names no engine, so it is not proof of details of Mifflin, Blair or Indiana.
+- RS-009-022: Two similar engines, so not strictly a one-off.
+- RS-009-022: The Baldwin catalog says the rack was used until the incline was given up for easier gradients; the National Park Service says 1868 and the Reuben Wells. The Park Service version is in the row.
+- RS-009-022: The Indiana digital library caption for an 1885 photo (ISL_p4038coll5-413) says the M. G. Bright worked the incline until 1895. That conflicts with the other sources and looks like a mix-up with another engine, so it was not used.
+- RS-009-022: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-022: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-009-022 (pictures): The diagram leaves out fittings and any cab; their absence is not evidence.
+- RS-009-023: Price sources disagree; both kept.
+- RS-009-023: The bulletin speaks of a tender holding one cord of wood, while the object page says fuel and water ride on the engine's own chassis and calls it a tank engine (T).
+- RS-009-023: The object page does not name the place it is on loan to.
+- RS-009-023: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-023: Checker: designer blanked: the bulletin quotes an 1855 credit to A. F. Smith but its author believes it was confused with Smith's design of the Utility.
+- RS-009-023: searched, none found: right side, front, three-quarter, cab
+- RS-009-023 (pictures): Marked DO NOT USE: the drawings come from a 1960s Smithsonian publication. The page shows no copyright notice, but it also states no public domain release for the drawings, and the Project Gutenberg wording covers the United States only.
+- RS-009-023 (pictures): The book also has a 1964 museum photo, a cab-end photo and section drawings (i040_high, i060_high) that were not viewed.
+- RS-009-023 (pictures): Three Commons searches found no picture.
+- RS-009-024: Single preserved engine, kept as a one-off record: no sister class was found in an openable source.
+- RS-009-024: Its looks today follow the 1870s rebuild and later work, not 1855.
+- RS-009-024: Month (December) comes from the Wikipedia article; the Smithsonian bulletin gives only the year.
+- RS-009-024: The Smithsonian bulletin (older) places it at Chattanooga; the current museum is taken instead.
+- RS-009-024: exploreuk.uky.edu showed a bot check and was left alone.
+- RS-009-024: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-024: searched, none found: left side, right side, rear, cab, drawing
+- RS-009-024 (pictures): The record says oil fuel from the 1961 restoration; the wood on the tender is for display.
+- RS-009-025: Scrapping year of Jupiter: National Park Service 1906, Wikipedia 1909; both kept.
+- RS-009-025: The 4-4-0 quotation describes the pair at Golden Spike, copies of the originals.
+- RS-009-025: Fates of Storm, Whirlwind and Leviathan not checked.
+- RS-009-025: Original colors are not documented: the Park Service page says the first replica colors were chosen for appeal and the scheme was revised in 1994.
+- RS-009-025: collections.lib.utah.edu showed a bot check and was left alone; the Issuu copy of Utah Historical Quarterly 37:1 shows no text to WebFetch.
+- RS-009-025: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-025: Checker: Wikipedia weight, cylinder and driver figures removed: not labelled original or replica.
+- RS-009-025: searched, none found: left side, front, rear, cab, drawing
+- RS-009-026: Fates of Nos. 116, 117, 118 and 120 not checked.
+- RS-009-026: Quoted fuel sentence describes the pair as run at Golden Spike today; the Wikipedia article also lists coal.
+- RS-009-026: collections.lib.utah.edu showed a bot check and was left alone.
+- RS-009-026: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-026: Checker: Wikipedia weight, cylinder and driver figures removed: not labelled original or replica.
+- RS-009-026: searched, none found: left side, right side, front, drawing, rear
+- RS-009-027: Wikipedia names a sister engine, T. D. Judah (Central Pacific No. 4), so it is not tagged one-off; number built left blank because no opened page gives a count.
+- RS-009-027: The museum engine carries the 1888 boiler and 1915 look, not its 1863 form.
+- RS-009-027: Fuel left out: Wikipedia lists coal without saying for which period.
+- RS-009-027: Dimensions rest on Wikipedia; no museum page with figures was found.
+- RS-009-027: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-027: searched, none found: right side, front, rear, cab, drawing, left side
+- RS-009-028: Single engine, kept as a one-off.
+- RS-009-028: The museum engine shows the 1878 rebuild and an 1899 look, not its 1862 form.
+- RS-009-028: Dimensions rest on Wikipedia; the parks page (page_id=21607) names the engine but gives no figures.
+- RS-009-028: Track gauge as built (5 ft) is Wikipedia's figure and was not confirmed elsewhere.
+- RS-009-028: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-028: searched, none found: left side, front, rear, cab, drawing
+- RS-009-028 (pictures): Library of Congress has two free Carol M. Highsmith pictures of this engine (LCCN 2013630977 and 2013630978); on Commons they are TIFF only, which the browser does not show, so they were not used.
+- RS-009-029: Kept as the single engine; its original Utah Northern class was not identified in any openable non-hobby source, so size, weight and number built stay blank.
+- RS-009-029: Thin record: one museum roster only.
+- RS-009-029: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-029: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-009-029 (pictures): Three Commons searches found no picture of this engine. A file named Nevada Central RR No. 2 is a different engine and was not used. No build note written.
+- RS-009-030: Kept as the single engine; no openable non-hobby source with size, weight or sisters was found.
+- RS-009-030: The museum also lists a separate 15 in gauge Sonoma of 1990: a miniature, not this engine.
+- RS-009-030: Thin record: one museum roster only.
+- RS-009-030: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-030: searched, none found: right side, rear, cab, drawing, left side
+- RS-009-031: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-031: Lyon's end differs: the roster says retired 1880 and scrapped after 1900; the engine page says stored in 1879 and scrapped by the late 1890s.
+- RS-009-031: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-031: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-009-031 (pictures): 80 Commons results for Virginia and Truckee locomotives held no picture of Lyon. No build note written.
+- RS-009-032: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-032: Six is my count of roster rows with equal cylinders, drivers and weight; the engine page itself calls only No. 5 Carson nearly identical. Booth No. 3 Storey has the same cylinders and drivers but another maker and weight, so it is left out.
+- RS-009-032: Fates of Nos. 5, 7 and 8 after resale in 1887 not traced.
+- RS-009-032: The roster says scrapped after 1918, the engine page 1918.
+- RS-009-032: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-032: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-009-032 (pictures): 80 Commons results for Virginia and Truckee locomotives held no picture of this engine type. No build note written.
+- RS-009-033: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-033: The friends' page places Reno at Old Tucson; the Wikipedia article says the present Virginia & Truckee bought it in 2021 and is restoring it at Virginia City. The museum-side page is undated, so Reno's present place needs a check.
+- RS-009-033: Genoa's sale is dated 1938 in the roster and museum page, 1939 on the friends' page; not used.
+- RS-009-033: The museum shows Genoa in its 1902 look.
+- RS-009-033: seethereno.com now redirects to an unrelated shop, so its chronology could not be read.
+- RS-009-033: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-033: searched, none found: left side, rear, cab, drawing
+- RS-009-034: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-034: Pairing with No. 14 is my reading of equal roster figures; the source does not say the two were identical.
+- RS-009-034: No. 14 was sold in 1901 to Mexico; later fate not found.
+- RS-009-034: The friends' page says Empire carries tender trucks from No. 4 Virginia and a rebuilt smokestack.
+- RS-009-034: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-034: searched, none found: right side, rear, three-quarter, cab, drawing
+- RS-009-035: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-035: Service and fault statements are printed about Ophir; the page calls Aurora identical.
+- RS-009-035: Ophir is listed as scrapped; Aurora's end was not found, so survivors is blank.
+- RS-009-035: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-035: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-009-035 (pictures): 80 Commons results for Virginia and Truckee locomotives held no picture of these engines. No build note written.
+- RS-009-036: kind and country also rest on the roster title of this Nevada line.
+- RS-009-036: Dayton's location: the friends' page (older) says the Comstock History Center, Virginia City; the museum's own page says Sacramento, which is used.
+- RS-009-036: Two weights kept; the 63 ton figure may include the tender but the page does not say.
+- RS-009-036: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-036: searched, none found: right side, front, rear, cab, drawing
+- RS-009-037: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-037: Four is my count of equal roster rows; the source does not call them a class.
+- RS-009-037: Weights disagree (75,000 and 99,000 lb) and both are kept; the larger may include the tender or later changes, not stated.
+- RS-009-037: The 51 ft and 99,000 lb figures are the museum's, quoted by the Victorian Web; the museum's own old roster page no longer opens.
+- RS-009-037: Fates of Nos. 19, 23 and 24 after 1901 not traced.
+- RS-009-037: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-037: searched, none found: right side, front, cab, drawing, rear
+- RS-009-037 (pictures): The later parts seen (air brake cylinder) show it is not in pure 1875 condition.
+- RS-009-038: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-038: Single engine, kept as a one-off. No. 9 I. E. James was also a Baldwin 2-4-0 with 14 x 22 in cylinders, but the roster gives other drivers and weight.
+- RS-009-038: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-038: searched, none found: right side, front, rear, cab, drawing
+- RS-009-038 (pictures): The engraving is marked OK because the same picture was opened in an 1889 book (Project Gutenberg eBook 54383, image i_110a).
+- RS-009-039: kind and country rest on the title of the roster of this Nevada line.
+- RS-009-039: Single engine, kept as a one-off: close to Reno and Genoa but the roster gives other drivers and weight.
+- RS-009-039: The 58 ton figure probably covers engine and tender together, but the quotation does not say so.
+- RS-009-039: 60 mph is a reported figure, not a timed test; labelled record because it is not everyday speed.
+- RS-009-039: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-039: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-009-039 (pictures): The fact file says it burned oil from 1910; the wood load belongs to the restored look.
+- RS-009-040: Chosen in place of class I: no openable, non-hobby page gave class I dates, numbers or sizes. The class C run began in 1869 but lies mostly in the 1870s.
+- RS-009-040: All facts rest on one Wikipedia article, which cites the class diagram, Dredge (1879) and Warner (1924); none of those could be opened as text.
+- RS-009-040: Not tagged numerous: 67 is under 100.
+- RS-009-040: Rejected leads for class I: loco-info.com (545 built, from 1875) is a hobby site; prrths.com (Hagley chronology) could not be fetched because its robots file did not answer.
+- RS-009-040: The Denver & Rio Grande class 60 (NPS nomination for No. 278) was looked at too, but no page gave its first year.
+- RS-009-040: Pages were read with WebFetch, which returns only short quotations; several were stored copies. Extra build fields (cylinders, driver_diameter, boiler_pressure and similar) are facts only, not row columns.
+- RS-009-040: Checker: looked again for a better source (NPS Altoona shops report, web searches for Dredge and Warner) and found no openable page on class C; the National Register nomination in the leads is for a Denver & Rio Grande engine, not this class. Every value rests on Wikipedia.
+- RS-009-040: searched, none found: left side, front, rear, three-quarter, cab, drawing
+- RS-009-040 (pictures): The page tags the picture public domain and says it also appeared in a 1924 book. The scan comes from undated railroad promotional material on a fan site and the 1924 printing was not verified, so it is marked DO NOT USE. The year 1869 is the page's and was not checked elsewhere.
