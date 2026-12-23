@@ -770,6 +770,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Artist unknown, via Gallica and Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Jules_Petiet.png>
   - Saved as: files/40-008-P1 (stories 40-008)
+- **Train de plaisir - de Paris au Hâvre (sic) - quadrille à toute vapeur - pour piano - par A. Certain ; (ill. par) Chatinière - bpt6k3946314 (1 of 7).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Antonin-Marie Chatinière, Bibliothèque nationale de France, N-10672, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_de_plaisir_-_de_Paris_au_H%C3%A2vre_(sic)_-_quadrille_%C3%A0_toute_vapeur_-_pour_piano_-_par_A._Certain_;_(ill._par)_Chatini%C3%A8re_-_bpt6k3946314_(1_of_7).jpg>
+  - Saved as: files/40-018-P1 (stories 40-018)
+- **Embarcadère du Chemin de Fer de l'Est à Paris, G.52944.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (public domain)
+  - Credit line: Adolphe Maugendre, Musée Carnavalet, G.52944, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Embarcad%C3%A8re_du_Chemin_de_Fer_de_l%27Est_%C3%A0_Paris,_G.52944.jpg>
+  - Saved as: files/40-030-P1 (stories 40-030)
+- **Gare du Nord, place Napoléon III, façade principale, 10ème arrondissement, Paris. PH9183.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (public domain)
+  - Credit line: Achille Quinet, Musée Carnavalet, PH9183, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_du_Nord,_place_Napol%C3%A9on_III,_fa%C3%A7ade_principale,_10%C3%A8me_arrondissement,_Paris._PH9183.jpg>
+  - Saved as: files/41-006-P1 (stories 41-006)
+- **Orientexpress1883.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, from Jürgen Franzke (ed.), Orient-Express, König der Züge, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Orientexpress1883.JPG>
+  - Saved as: files/41-007-P1 (stories 41-007)
+- **Gare de Laguépie par Cramos.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Cramos
+  - Credit line: Cramos, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Lagu%C3%A9pie_par_Cramos.JPG>
+  - Saved as: files/41-018-P1 (stories 41-018)
+- **Amsterdam Sloterdijk Thalys PBA 4534 als THA 9352 naar Paris Nord (20821074945).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Rob Dammers
+  - Credit line: Rob Dammers, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Amsterdam_Sloterdijk_Thalys_PBA_4534_als_THA_9352_naar_Paris_Nord_(20821074945).jpg>
+  - Saved as: files/42-005-P1 (stories 42-005)
+- **Gare Montargis 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Chabe01
+  - Credit line: Chabe01, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_Montargis_1.jpg>
+  - Saved as: files/42-026-P1 (stories 42-026)
+- **Zinkographie - Ankunft des Adlers in Fürth -Lechner - 1835.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: J. J. Lechner, Nuremberg, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Zinkographie_-_Ankunft_des_Adlers_in_F%C3%BCrth_-Lechner_-_1835.jpg>
+  - Saved as: files/43-006-P1 (stories 43-006)
+- **Charte der Leipzig-Magdeburger Eisenbahn.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: O. C. Apelt, from Die Magdeburg-Leipziger Eisenbahn (J. J. Weber, 1840), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Charte_der_Leipzig-Magdeburger_Eisenbahn.jpg>
+  - Saved as: files/43-040-P1 (stories 43-040)
+- **Wuppertal, Kaiserwagen der Schwebebahn bei der Einfahrt in die Station 'Landgericht'.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Im Fokus
+  - Credit line: Im Fokus, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wuppertal,_Kaiserwagen_der_Schwebebahn_bei_der_Einfahrt_in_die_Station_%27Landgericht%27.jpg>
+  - Saved as: files/44-017-P1 (stories 44-017)
 - **Foggia - stazione ferroviaria - tettoia.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1027,7 +1087,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Royal Netherlands Institute of Southeast Asian and Caribbean Studies and Leiden University Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:KITLV_92069_-_Unknown_-_Royapuram_station_at_the_coast_at_Madras,_India_-_Around_1870.tif>
-  - Saved as: files/58-009-P1 (stories 58-009)
+  - Saved as: files/58-009-P1 (stories 58-009, 58-020)
 - **Kotri Railway Station.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Sarmad Baloch
@@ -1082,6 +1142,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hassankhan12345, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Multan_railway_station_-_1.jpg>
   - Saved as: files/58-017-P1 (stories 58-017)
+- **Prince of Wales Saloon Coach at NRM.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (public domain)
+  - Credit line: Historical Trains, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Prince_of_Wales_Saloon_Coach_at_NRM.jpg>
+  - Saved as: files/58-034-P1 (stories 58-034)
+- **Delhi Darbar, 12 Dec 1911.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Anonymous, from John Fortescue, Narrative of the Visit to India (1912), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Delhi_Darbar,_12_Dec_1911.jpg>
+  - Saved as: files/59-020-P1 (stories 59-020)
+- **Kurukshetra Junction railway station (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Anup Sadi
+  - Credit line: Anup Sadi, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kurukshetra_Junction_railway_station_(1).jpg>
+  - Saved as: files/59-038-P1 (stories 59-038)
 - **Melbourne and Hobson's Bay Railway -- train at City Terminus (Samuel Thomas Gill) ca 1854.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
