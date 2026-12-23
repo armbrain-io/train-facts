@@ -33,3 +33,6 @@
 
 - Nothing for the 1930s, 1990s and 2000s, so no game notes for those decades. The 1940s have only the 1948 law, and the 1950s only 1955.
 - No railway pay, no everyday prices, no rural third-sector line, no freight rate by named cargo.
+
+## After the check
+- All 93 records kept; 52 changed (quotes, summaries, translations). `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
