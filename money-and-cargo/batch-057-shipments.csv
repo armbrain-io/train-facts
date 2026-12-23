@@ -1,0 +1,20 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-057-001,Brazil,Estrada de Ferro D. Pedro II,1870,,coffee (café),85.698.440,kilograms,,,,,Coffee carried in the year (dots mark thousands).
+SHIP-057-002,Brazil,Estrada de Ferro D. Pedro II,1881,,coffee (café),187.593.092,kilograms,,,,,The most in any year from 1870 to 1887 in this table (dots mark thousands).
+SHIP-057-003,Brazil,Estrada de Ferro D. Pedro II,1885,,coffee (café),172.153.168,kilograms,,,,,Coffee carried in the year (dots mark thousands).
+SHIP-057-004,Brazil,Estrada de Ferro D. Pedro II,1887,,coffee (café),90.946.000,kilograms,,,,,A poor harvest cut coffee by 36.10 percent in one year (dots mark thousands).
+SHIP-057-005,Chile,Antofagasta & Bolivia Ry.,1912,,nitrate and nitrate earth,"873,212",tons,,,,,"Nitrate, the main cargo, from the desert fields."
+SHIP-057-006,Chile,Antofagasta & Bolivia Ry.,1912,,coal,"255,856",tons,,,,,Coal.
+SHIP-057-007,Chile,Antofagasta & Bolivia Ry.,1912,,borate,"43,855",tons,,,,,"Borate, a mineral."
+SHIP-057-008,Bolivia,Antofagasta & Bolivia Ry.,1912,,tin ore,"39,958",tons,Bolivia,,,,Tin ore from Bolivia.
+SHIP-057-009,Brazil,Great Western Ry. of Brazil,1912,,sugar and sugar cane,"443,416",tons,,,,,Sugar and cane in north-east Brazil.
+SHIP-057-010,Brazil,Great Western Ry. of Brazil,1912,,cotton and cotton seed,"111,552",tons,,,,,Cotton and cotton seed.
+SHIP-057-011,Brazil,Great Western Ry. of Brazil,1912,,mandioca (cassava root),"33,943",tons,,,,,"Mandioca, a root crop also called cassava."
+SHIP-057-012,Cuba,Cuban Central Ry.,1912-13,,sugar cane,"2,230,551",tons,,,,,Cane going to the mills.
+SHIP-057-013,Cuba,Cuban Central Ry.,1912-13,,sugar,"416,091",tons,,,,,Made sugar.
+SHIP-057-014,Cuba,Cuban Central Ry.,1912-13,,molasses,"82,555",tons,,,,,"Molasses, left over from making sugar."
+SHIP-057-015,Cuba,Cuban Central Ry.,1912-13,,tobacco,"20,282",tons,,,,,Tobacco.
+SHIP-057-016,Venezuela,Bolivar Ry.,1912-13,,copper ore,"17,236",tons,,,,,Copper ore on a 110-mile line.
+SHIP-057-017,Venezuela,Bolivar Ry.,1912-13,,coffee,"7,891",tons,,,,,Coffee on a 110-mile line.
+SHIP-057-018,Panama,Panama Railroad,1855 to 1867,,specie (gold and silver coin),750000000,"US dollars in value (printed as ""over"")",,,,,"Over $750 million of coin in all, over the whole period, with none lost."
+SHIP-057-019,Panama,Panama Railroad,1855 to 1867,,mail,"300,000",bags,,,,,"About 300,000 bags in all, over the whole period."

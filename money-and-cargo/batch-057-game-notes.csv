@@ -1,0 +1,11 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Panama,1850s,"Travelers, not goods, paid most of the bills: passengers brought about twice as much as freight in 1857.",,,A short line where passengers earn more than freight.,ACCT-057-007,medium
+Panama,1860s,"The charge depended on the cargo: by weight for coal, by space for merchandise, by the head for cattle.",,,"Different cargo is charged by weight, by space or by the head.",RATE-057-010 RATE-057-013 RATE-057-017,low
+Brazil,1880s,Coffee paid about twice as much per ton-kilometer as other goods.,,"A poor harvest in 1887 cut coffee by 36 percent in one year, and the railway's income fell.",A coffee line that earns well until a bad harvest.,ACCT-057-005 ACCT-057-006 RATE-057-020 RATE-057-022 SHIP-057-004,high
+Cuba,1910s,"Sugar cane was by far the biggest cargo listed on the Cuban Central in 1912-13, with sugar and molasses behind it.",,,"One crop makes three cargoes: cane, sugar and molasses.",SHIP-057-012 SHIP-057-013 SHIP-057-014 SHIP-057-015,high
+Chile,1910s,"State railway rates per kilometer fell with distance, and bagged nitrate was in the cheapest class.",,Coal reached $25 a ton during the First World War. The Arica-La Paz line lost money in 1918.,Wartime makes coal dear; long hauls pay less per kilometer.,ACCT-057-008 COST-057-002 RATE-057-005,medium
+Chile,1920s,,,The Arica-La Paz line lost 1.7 million pesos in 1921 and made 5.1 million in 1924 while carrying more tons.,A mountain line that swings from loss to profit as freight returns.,ACCT-057-009 ACCT-057-010,high
+Peru,1910s,,,,"Two mountain systems to compare: one shorter but with more freight, one longer with less.",ACCT-057-019 ACCT-057-020,medium
+Venezuela,1910s,,,,A 110-mile line whose main cargoes are copper ore and coffee.,ACCT-057-018 SHIP-057-016 SHIP-057-017,medium
+Costa Rica,1860s,,,,Skilled hands are dear: a wheelwright at $5 a day against a clerk at $500 a year.,WAGE-057-007 WAGE-057-008,low
+Brazil,2020s,Iron ore paid about a third as much per ton-kilometer as farm goods on hauls up to 500 kilometers in 2024.,,,Bulk ore pays little per ton carried; farm goods pay more.,RATE-057-023 RATE-057-024 RATE-057-025,high
