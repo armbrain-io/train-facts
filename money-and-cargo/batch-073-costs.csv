@@ -1,0 +1,10 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-073-001,United States,,1912,everyday price,"meal or lodging, Yellowstone Park hotels",1.25,US dollars,other: each,"One meal, or one night's lodging, at the Yellowstone Park hotels cost $1.25 in the 1912 season."
+COST-073-002,United States,,1912,everyday price,"shaving, Yellowstone Park hotels",.25,US dollars,other: each,A shave at the Yellowstone Park hotels cost 25 cents in the 1912 season.
+COST-073-003,United States,,1912,everyday price,"hair cutting, Yellowstone Park hotels",.50,US dollars,other: each,A haircut at the Yellowstone Park hotels cost 50 cents in the 1912 season.
+COST-073-004,United States,,1912,everyday price,"boot blacking, Yellowstone Park hotels",.10,US dollars,other: each,Having boots blacked at the Yellowstone Park hotels cost 10 cents in the 1912 season.
+COST-073-005,United States,,1912,everyday price,"bath, Yellowstone Park hotels",.50,US dollars,other: each,A bath at the Yellowstone Park hotels cost 50 cents in the 1912 season.
+COST-073-006,United States,,1920,everyday price,"lodging, Yellowstone Park hotels",2.25,US dollars,other: each,One night's lodging at the Yellowstone Park hotels cost $2.25 in the 1920 season.
+COST-073-007,United States,,1920,everyday price,"dinner, Yellowstone Park hotels",1.50,US dollars,other: each,Dinner at the Yellowstone Park hotels cost $1.50 in the 1920 season.
+COST-073-008,United States,,1920,everyday price,"board and lodging, Yellowstone Park hotels",6.50,US dollars,day,"Room and all meals at the Yellowstone Park hotels cost $6.50 a day for each person in the 1920 season, without a private bath."
+COST-073-009,United States,,1920,everyday price,"meals and lodgings, Yellowstone Park camps",4.50,US dollars,day,A bed and all meals at the Yellowstone Park camps cost $4.50 a day in the 1920 season.
