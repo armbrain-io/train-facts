@@ -1,0 +1,19 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-045-001,India,Indian Railways,1948-49,"all goods, average",,,,9.48,Indian pies,other: ton-mile,average,All goods paid 9.48 pies a ton-mile on average in 1948-49.
+RATE-045-002,India,Indian Railways,1949-50,"all goods, average",,,,10.2,Indian pies,other: ton-mile,average,All goods paid 10.2 pies a ton-mile on average in 1949-50.
+RATE-045-003,India,Indian Railways,1950-51,"all goods, average",,,,9.94,Indian pies,other: ton-mile,average,All goods paid 9.94 pies a ton-mile on average in 1950-51.
+RATE-045-004,India,Indian Railways,1951-52,"all goods, average",,,,10.2,Indian pies,other: ton-mile,average,All goods paid 10.2 pies a ton-mile on average in 1951-52.
+RATE-045-005,India,Indian Railways,1960-61,"all goods, average",,,,3.88,Indian paise,other: tonne-kilometer,average,All goods paid 3.88 paise a tonne-kilometer on average in 1960-61 (100 paise to the rupee).
+RATE-045-006,India,Indian Railways,1965-66,"all goods, average",,,,4.57,Indian paise,other: tonne-kilometer,average,All goods paid 4.57 paise a tonne-kilometer on average in 1965-66 (100 paise to the rupee).
+RATE-045-007,India,Indian Railways,1970-71,"all goods, average",,,,5.43,Indian paise,other: tonne-kilometer,average,All goods paid 5.43 paise a tonne-kilometer on average in 1970-71 (100 paise to the rupee).
+RATE-045-008,India,Indian Railways,1973-74,"all goods, average",,,,5.89,Indian paise,other: tonne-kilometer,average,All goods paid 5.89 paise a tonne-kilometer on average in 1973-74.
+RATE-045-009,India,Indian Railways,1974-75,"all goods, average",,,,7.16,Indian paise,other: tonne-kilometer,average,All goods paid 7.16 paise a tonne-kilometer on average in 1974-75.
+RATE-045-010,India,Indian Railways,1976-77,"all goods, average",,,,8.86,Indian paise,other: tonne-kilometer,average,All goods paid 8.86 paise a tonne-kilometer on average in 1976-77.
+RATE-045-011,India,Indian Railways,1980-81,"all goods, average",,,,10.5,Indian paise,other: tonne-kilometer,average,All goods paid 10.5 paise a tonne-kilometer on average in 1980-81.
+RATE-045-012,India,Indian Railways,1990-91,"all goods, average",,,,35.0,Indian paise,other: tonne-kilometer,average,All goods paid 35.0 paise a tonne-kilometer on average in 1990-91.
+RATE-045-013,India,Indian Railways,1997-98,"all goods, average",,,,68.9,Indian paise,other: tonne-kilometer,average,All goods paid 68.9 paise a tonne-kilometer on average in 1997-98.
+RATE-045-014,India,Indian Railways,2000-01,"all goods, average",,,,73.8,Indian paise,other: tonne-kilometer,average,All goods paid 73.8 paise a tonne-kilometer on average in 2000-01.
+RATE-045-015,India,Indian Railways,2005-06,"all goods, average",,,,80.9,Indian paise,other: tonne-kilometer,average,All goods paid 80.9 paise a tonne-kilometer on average in 2005-06. The source marks this year provisional.
+RATE-045-016,India,Indian Railways,2020-21,"all goods, average",,,,160.8,Indian paise,other: tonne-kilometer,average,All goods paid 160.8 paise a tonne-kilometer on average in 2020-21.
+RATE-045-017,India,Indian Railways,2024-25,"all goods, average",,,,173.3,Indian paise,other: tonne-kilometer,average,All goods paid 173.3 paise a tonne-kilometer on average in 2024-25.
+RATE-045-018,India,Indian Railways,2025-26,"all goods, average",,,,191.77,Indian paise,other: tonne-kilometer,average,"All goods paid 191.77 paise a tonne-kilometer on average in 2025-26. Provisional, and only up to November 2025; leaves out Konkan Railway."
