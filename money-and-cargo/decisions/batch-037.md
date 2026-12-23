@@ -3,7 +3,7 @@
 100 records: 26 rates, 19 fares, 12 wages, 12 costs, 17 accounts, 14 shipments, plus 9 game notes. Every figure was read from a page image in the browser.
 
 ## Sources used
-- Federal law gazette (ris.bka.gv.at): rail tariffs of 1951, 1972, 1977 and 1992, and the federal railway pay table published in December 1981.
+- Federal law gazette (ris.bka.gv.at): rail tariffs of 1951, 1972, 1977 and 1992, and the federal railway pay table for 1982 (published in December 1981).
 - Monthly reports of the Austrian economic research institute (wifo.ac.at): 1938, 1945, 1949, 1953, 1972, 1989.
 - League of Nations: report on Austria's public finances, September 1937 (railway accounts 1929-1936, wagon loadings), and a booklet on intellectual work in Austria with prices in crowns. Both scans are from the National Library of Scotland.
 - Council of ministers minutes of 19 March 1921 (Austrian State Archives edition).
@@ -19,9 +19,9 @@
 - 1948 figures sit beside a dark, spotted margin; the last digits were read in a close-up. Difference between spending and receipts: 354,440 thousand Schilling.
 - 1988 is the federal budget account, not a profit and loss account, so net result is empty.
 - ÖBB 2024 and 2025: revenue is sales (Umsatzerlöse), operating cost is total expenses, net result is profit before income tax. Passengers include buses.
-- Pay tables name groups, not jobs. No job was guessed. The 1981 rows carry the gazette's year; the page does not state the start date of the table.
-- The union pay tables run from 1 December 2025. Search results in December 2026 mention a newer pay deal; those pages were not opened.
-- The 2026 network terms and price list are the ones valid in December 2026 (the price list says to 31.12.2026).
+- Pay tables name groups, not jobs. No job was guessed. The pay rows from the December 1981 gazette carry 1982: page 3 prints a table for 1 January to 30 June 1982 and page 4 says the page 2 table starts on 1 July 1982. The four amounts used are the same in both.
+- The union pay tables run from 1 December 2025. A newer two-year deal was due to start on 1 December 2026 (orf.at/stories/3448597, read 23 December 2026); a search found no newer pay table.
+- The network terms and price list are the 2026 editions (the price list says to 31.12.2026). On 23 December 2026 the infrastructure site also listed 2027 and 2028 network terms, which were not read.
 - The words "Schilling" and "EUR" are missing from the money words in tools/build.py. They were added inside the data file for this run only; the shared tool was not changed.
 - _words is used on seven account rows with losses printed without a minus sign (1935, 1936, 1966-1970).
 
@@ -40,3 +40,6 @@
 
 ## Gaps
 - No present-day ticket prices, no private or narrow gauge line of its own (only the Vienna-Aspang route in the fare table), no salt or mail, no rates before 1949, nothing in Reichsmark. The 1954 hourly wage table prints no currency and has cost-of-living extras, so it went to the leads.
+
+## After the check
+- All 100 records kept; 23 changed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
