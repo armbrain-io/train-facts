@@ -1,0 +1,19 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-048-001,Australia,Victorian Railways,1960,,Wheat,"937,554",tons,,,"2,007,331",Australian pounds,"Carried in the year to 30 June 1960, with what it earned."
+SHIP-048-002,Australia,Victorian Railways,1960,,Briquettes,"919,624",tons,,,"1,532,701",Australian pounds,"Carried in the year to 30 June 1960, with what it earned."
+SHIP-048-003,Australia,Victorian Railways,1960,,"Coal, Brown","1,242,582",tons,,,"1,483,360",Australian pounds,"Carried in the year to 30 June 1960, with what it earned."
+SHIP-048-004,Australia,Victorian Railways,1960,,Live Stock,"406,730",tons,,,"1,396,635",Australian pounds,"Carried in the year to 30 June 1960, with what it earned."
+SHIP-048-005,Australia,Victorian Railways,1960,,Pulpwood (softwood),"44,090",tons,,Maryvale,"131,610",Australian pounds,"Carried in the year to 30 June 1960, with what it earned."
+SHIP-048-006,Australia,Victorian Railways,1970,,Wheat,"1,588,341",tons,,,,,"Carried in the year to June 1970. Overseas demand was weak, and more than 83 million bushels sat in country stores in June 1970."
+SHIP-048-007,Australia,Victorian Railways,1970,,Containers,"791,938",tons,,,,,Carried in the year to June 1970. Container tonnage doubled in two years.
+SHIP-048-008,Australia,Victorian Railways,1968,,Containers,"392,481",tons,,,,,Carried in the year to June 1968.
+SHIP-048-009,Australia,Victorian Railways,1970,,export oats,"142,609",tons,,Portland,,,"Oats sent by rail to the port of Portland in the year to June 1970, nearly double the year before."
+SHIP-048-010,Australia,Queensland Rail,1997,,export coal,25.3,million tonnes,Goonyella corridor mines,Dalrymple Bay,,,"Export coal railed in 1996-97. The average haul was 233 km, with electric engines."
+SHIP-048-011,Australia,Queensland Rail,1997,,export coal,23.6,million tonnes,Goonyella corridor mines,Hay Point,,,"Export coal railed in 1996-97. The average haul was 233 km, with electric engines."
+SHIP-048-012,Australia,Queensland Rail,1997,,export coal,19.7,million tonnes,Blackwater corridor mines,RG Tanna Terminal,,,"Export coal railed in 1996-97. The average haul was 316 km, with electric engines."
+SHIP-048-013,Australia,Queensland Rail,1997,,export coal,2.0,million tonnes,West Moreton corridor mines,,,,"Export coal railed in 1996-97. The average haul was 87.1 km, with diesel engines."
+SHIP-048-014,Australia,Queensland Rail,1992,,"coal, export and domestic",76.7,million tonnes,,,,,All coal railed in the year 1991-92.
+SHIP-048-015,Australia,Queensland Rail,1997,,"coal, export and domestic",91.1,million tonnes,,,,,All coal railed in the year 1996-97. The text above the table gives 90.6 million tonnes for the same year.
+SHIP-048-016,Australia,Aurizon,2026,,coal,192.0,million tonnes,,,,,"Coal hauled in the year to 30 June 2026, 0.2 million tonnes less than the year before."
+SHIP-048-017,Australia,Aurizon,2026,,bulk freight other than coal,58.6,million tonnes,,,,,Bulk freight hauled in the year to 30 June 2026. Coal is reported separately.
+SHIP-048-018,Australia,Mackay Sugar cane railway,,June to December,sugar cane,6000000,tonnes a year,about 280 cane rail sidings,three Mackay Sugar mills,,,"Average cane carried each year on the company's own 832 km network. The page gives no year; it was read on 23 December 2026. The fleet is 34 locomotives and about 6,600 cane bins."
