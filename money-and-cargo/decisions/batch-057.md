@@ -8,8 +8,11 @@
 - The Chilean rates are the starting rate "a" in a formula. The charge per kilometer falls with distance and is half of "a" at 1,000 kilometers.
 - 1910 is used as the year of the Chilean rates and Cuban fares because the rate books and time table print it on their own covers.
 - The Costa Rica wages page has no country name of its own. The page before (printed page 241) is headed "Costa Rica" and its customs table runs on to it.
-- The D. Pedro II report pages do not print "Brazil"; the country facts quote the report title.
+- The D. Pedro II report pages do not print "Brazil"; the country facts quote the title page (Rio de Janeiro, national press).
 - The Panama Railroad was in New Granada (Colombia) at the time. Its rows are filed under Panama.
+- The Chilean freight rates are for full carloads, before a surcharge of up to 20 percent tied to the exchange rate. The summaries say so.
+- D. Pedro II accounts before 1877 leave out property income and central administration costs (note under the table), so they do not compare exactly with later years.
+- The percent column of the D. Pedro II accounts table does not fit its own figures in many rows, so it is not used.
 - 2024 average rates are above the third quartile in some rows. That is how the report prints them.
 
 ## Totals checked
@@ -20,7 +23,7 @@
 - D. Pedro II: some years between 1870 and 1880 have digits too faint to read or did not check, so they were not used.
 - Arica-La Paz: receipts less expenses match the printed result for 1918, 1921 and 1924, and are one peso off in 1927. The printed gains for 1925 and 1926 do not match, so those years were left out.
 - Panama Railroad 1857: the parts add up to the printed $1,305,819.60.
-- 1914 manual: gross less expenses equals net for all nine companies. Antofagasta (£1,663,836 and £1,663,935) and Cuban Central (£617,603 and £617,605) each print two gross figures; the income account is used and the other is in the summary.
+- 1914 manual: gross less expenses equals net for all nine companies. Antofagasta (£1,663,836 and 1,663,935, the second misprinted with a dollar sign) and Cuban Central (£617,603 and £617,605) each print two gross figures; the income account is used and the other is in the summary.
 
 ## Sites and sources skipped
 
@@ -34,3 +37,6 @@
 - Nothing between 1928 and 2023.
 - No rows for Ecuador, Honduras or Nicaragua. No banana cargo. Uruguay, Colombia and El Salvador have one accounts row each.
 - No railroad pay by job except the Arica-La Paz line, and no fares for Brazil before 2025.
+
+## After the check
+- All 99 records kept. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
