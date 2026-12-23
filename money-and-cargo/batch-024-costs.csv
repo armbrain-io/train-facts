@@ -1,0 +1,13 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-024-001,Britain,,1960,everyday price,milk,3.3,British pence,other: pint,Mid-October price. The page does not say whether these are old or new pence.
+COST-024-002,Britain,,1970,everyday price,"milk, ordinary",4.7,British pence,other: pint,Average for the year. The page does not say whether these are old or new pence.
+COST-024-003,Britain,,1980,everyday price,"milk, ordinary",16.5,British pence,other: pint,Average for the year.
+COST-024-004,Britain,,1990,everyday price,"milk, pasteurised",30.5,British pence,other: pint,Average for the year.
+COST-024-005,Britain,,1960,everyday price,"white wheat bread, 1¾ lb",4.8,British pence,other: loaf,Mid-October price. The page does not say whether these are old or new pence.
+COST-024-006,Britain,,1970,everyday price,"white unwrapped loaf, 1¾ lb",8.8,British pence,other: loaf,Average for the year. The page does not say whether these are old or new pence.
+COST-024-007,Britain,,1980,everyday price,"white unwrapped loaf, 800 g",36.6,British pence,other: loaf,Average for the year.
+COST-024-008,Britain,,1990,everyday price,"white unwrapped loaf, 800 g",65.2,British pence,other: loaf,Average for the year.
+COST-024-009,Britain,,1960,everyday price,"beer, bottled",9.3,British pence,other: pint,Mid-October price. The page does not say whether these are old or new pence.
+COST-024-010,Britain,,1970,everyday price,"beer, bottled",14.4,British pence,other: pint,Average for the year. The page does not say whether these are old or new pence.
+COST-024-011,Britain,,1980,everyday price,"beer, bottled and canned",55.1,British pence,other: pint,Average for the year.
+COST-024-012,Britain,,1990,everyday price,draught bitter,108.7,British pence,other: pint,Average for the year.

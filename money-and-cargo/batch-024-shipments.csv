@@ -1,0 +1,25 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-024-001,Britain,British Railways,1952,,coal and coke,10.4,thousand million net ton miles,,,101.7,million British pounds,"Coal and coke moved in the year, weight times distance."
+SHIP-024-002,Britain,British Railways,1957,,coal and coke,9.9,thousand million net ton miles,,,128.0,million British pounds,"Coal and coke moved in the year, weight times distance."
+SHIP-024-003,Britain,British Railways,1960,,coal and coke,8.1,thousand million net ton miles,,,108.6,million British pounds,"Coal and coke moved in the year, weight times distance."
+SHIP-024-004,Britain,British Railways,1964,,coal and coke,7.5,thousand million net ton miles,,,102.5,million British pounds,"Coal and coke moved in the year, weight times distance."
+SHIP-024-005,Britain,British Railways,1964,,iron and steel,3.2,thousand million net ton miles,,,39.5,million British pounds,Iron and steel moved in the year. Figures for years before 1963 are not comparable: they add up with coal to the whole total.
+SHIP-024-006,Britain,British Railways,1964,,other freight,5.3,thousand million net ton miles,,,91.1,million British pounds,"Freight other than coal, coke, iron and steel moved in the year."
+SHIP-024-007,Britain,,1980,,irradiated nuclear fuel,fewer than 2,flasks per week,,,,,"Used nuclear fuel in flasks passing through East Flint, by the minister's answer. No start or end point is given."
+SHIP-024-008,Britain,English Welsh & Scottish Railway,2001,,letters,12 million,letters per day,,,,,Letters carried long distance by rail when Royal Mail announced a transport review in June 2001. Nearly 60 mail trains ran each night.
+SHIP-024-009,Britain,English Welsh & Scottish Railway,2003,,mail,44,services,,,40 million,British pounds,"Royal Mail trains still running in September 2003, by the customer's own account. It called about £40 million similar to current revenue levels. It chose to leave rail because the railway quoted £25.9 million a year more than road."
+SHIP-024-010,Britain,railways of Great Britain,2026,,intermodal non-maritime,873,million net tonne kilometres,,,,,Year from April 2025 to March 2026. Up 10% on the year before. Retailers' trains between Daventry and Coatbridge helped.
+SHIP-024-011,Britain,railways of Great Britain,2026,,industrial minerals,275,million net tonne kilometres,,,,,Year from April 2025 to March 2026. Up 3% on the year before.
+SHIP-024-012,Britain,railways of Great Britain,2026,,metals,"1,070",million net tonne kilometres,,,,,Year from April 2025 to March 2026. Up 2% on the year before.
+SHIP-024-013,Britain,railways of Great Britain,2026,,biomass,"1,171",million net tonne kilometres,,,,,Year from April 2025 to March 2026. Up 2% on the year before.
+SHIP-024-014,Britain,railways of Great Britain,2026,,domestic waste,393,million net tonne kilometres,,,,,Year from April 2025 to March 2026. Up 1% on the year before.
+SHIP-024-015,Britain,railways of Great Britain,2026,,intermodal maritime,"6,386",million net tonne kilometres,,,,,Year from April 2025 to March 2026. Up 0.8% on the year before.
+SHIP-024-016,Britain,railways of Great Britain,2026,,construction,"5,083",million net tonne kilometres,,,,,Year from April 2025 to March 2026. Down 7% on the year before. Tall-building delays and a pause at HS2 sites cut loads.
+SHIP-024-017,Britain,railways of Great Britain,2026,,international,158,million net tonne kilometres,,,,,Year from April 2025 to March 2026. Down 19% on the year before.
+SHIP-024-018,Britain,railways of Great Britain,2026,,coal,38,million net tonne kilometres,,,,,Year from April 2025 to March 2026. Down 27% on the year before.
+SHIP-024-019,Britain,railways of Great Britain,2026,,oil and petroleum,535,million net tonne kilometres,,,,,"Year from April 2025 to March 2026. Down 33% on the year before, after the Grangemouth refinery closed and Lindsey stopped."
+SHIP-024-020,Britain,railways of Great Britain,2016-17,,coal,12.0,million tonnes,,,,,"Weight carried in the year, 39% less than the year before."
+SHIP-024-021,Britain,railways of Great Britain,2016-17,,all freight,79.4,million tonnes,,,,,Weight carried in the year. The page blames the fall largely on a steep decline in the use of coal.
+SHIP-024-022,Britain,railways of Great Britain,2016-17,,construction materials,4.2,billion net kilometres,,,,,Freight moved in the year. The page prints the unit as net kilometres here; its chart of all freight uses net tonne kilometres.
+SHIP-024-023,Britain,railways of Great Britain,2016-17,,domestic intermodal,6.8,billion net kilometres,,,,,Freight moved in the year. The page prints the unit as net kilometres here; its chart of all freight uses net tonne kilometres.
+SHIP-024-024,Britain,railways of Great Britain,1984-85,,coal,14.5,million tonnes,,,,,"Coal carried in the year of the miners' strike, read from the label on the chart. All freight lifted fell 53%."
