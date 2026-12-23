@@ -1,0 +1,13 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+196-001,1895-06-03,day,"Glenties, County Donegal",Ireland,,,,first run,,,,,,,A bell ringer heralded the first steam engine into Glenties.
+196-002,1947-06-13,day,"Glenties, County Donegal",Ireland,,,,daily life,,,,,,Final closure came in 1952.,Glenties lost its passenger trains. Goods traffic carried on for a few years more.
+196-003,1903-04-04,day,"Welshpool to Llanfair Caereinion, Montgomeryshire",Wales,,,,first run,,,,,,,"The first passenger train on the little Welshpool and Llanfair line ran in pouring rain, which the railway's own history calls an ill omen."
+196-004,1956-11-03,day,"Welshpool to Llanfair Caereinion, Montgomeryshire",Wales,,,,daily life,,,,,,,British Railways ran its last train on the Welshpool and Llanfair narrow-gauge line.
+196-005,1961-07-18,day,Welshpool and Llanfair line,Wales,,,,daily life,,,,,,,The little engine The Earl came home to the Welshpool and Llanfair line after storage and overhaul at Oswestry.
+196-006,1963-04-06,day,Llanfair Caereinion to Castle Caereinion,Wales,,,,opening,,,,,,,"Passengers rode the narrow-gauge line again, between Llanfair Caereinion and Castle Caereinion."
+196-007,1964-12,month,"River Banwy bridge, Montgomeryshire",Wales,,,,storm,,,,,,,Serious floods damaged the little railway's bridge over the River Banwy.
+196-008,1974-03,month,Welshpool and Llanfair line,Wales,,,,business,,,,8000 GBP,,,"The preservers bought the Welshpool and Llanfair railway outright from British Railways for eight thousand pounds, a princely sum for them."
+196-009,1981-07-18,day,"Welshpool, Montgomeryshire",Wales,,,,opening,,,,,,,Service trains ran back into Welshpool again on the narrow-gauge line.
+196-010,1964-07,month,"East Somerset line, Somerset",England,,,,daily life,,,,,,,The East Somerset line finally closed for business.
+196-011,1974-08-01,day,"East Somerset Heritage Railway, Somerset",England,,,,opening,,,,,,,The East Somerset Heritage Railway was officially opened to the public.
+196-012,1968-05,month,"Keith to Dufftown, Banffshire",Scotland,,,,daily life,,,,,,,Regular passenger trains stopped running between Keith and Dufftown.

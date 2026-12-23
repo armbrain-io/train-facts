@@ -95,7 +95,7 @@ B-093,Southwold Railway (Steamworks),England,Southwold,https://www.southwoldrail
 B-094,"Gunpowder Railway, Royal Gunpowder Mills",England,Waltham Abbey,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-095,Yaxham Light Railway,England,Yaxham,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-096,Wells & Walsingham Light Railway,England,Wells-next-the-Sea,http://wwlr.co.uk/history.html,Wikipedia List of British heritage and private railways,blocked,0,0,Page failed with a site error; not retried,2026-12-22
-B-097,East Anglia Transport Museum,England,Lowestoft,https://www.eatransportmuseum.co.uk/our-history/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-097,East Anglia Transport Museum,England,Lowestoft,https://www.eatransportmuseum.co.uk/our-history/,Wikipedia List of British heritage and private railways,searched,1,0,History page read (moved to eatm.co.uk); trams and trolleybuses and year-only dates; no record,2026-12-23
 B-098,Battlefield Line,England,Shackerstone,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-099,Ecclesbourne Valley Railway,England,Wirksworth,https://www.e-v-r.com/history/,Wikipedia List of British heritage and private railways,searched,1,1,History page read; 1 record,2026-12-22
 B-100,Great Central Railway,England,Loughborough,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -111,7 +111,7 @@ B-109,Irchester Narrow Gauge Railway Museum,England,Irchester,,Wikipedia List of
 B-110,Lincolnshire Coast Light Railway,England,Skegness,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-111,Abbey Pumping Station Railway,England,Leicester,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-112,Steeple Grange Light Railway,England,Wirksworth,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-113,Chinnor & Princes Risborough Railway,England,Chinnor,https://www.chinnorrailway.co.uk/article.php/4/brief-history-of-the-line,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-113,Chinnor & Princes Risborough Railway,England,Chinnor,https://www.chinnorrailway.co.uk/article.php/4/brief-history-of-the-line,Wikipedia List of British heritage and private railways,blocked,0,0,Page failed with a site error; not retried,2026-12-23
 B-114,Cholsey & Wallingford Railway,England,Wallingford,https://www.cholsey-wallingford-railway.com/history-of-the-line/,Wikipedia List of British heritage and private railways,searched,1,2,History page read; 2 records,2026-12-22
 B-115,East Kent Railway,England,Shepherdswell,https://eastkentrailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,2,,2026-12-22
 B-116,Kent & East Sussex Railway,England,Tenterden,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -132,7 +132,7 @@ B-130,Avon Valley Railway,England,Bitton,,Wikipedia List of British heritage and
 B-131,Bodmin & Wenford Railway,England,Bodmin,https://bodminrailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,1,,2026-12-22
 B-132,Dartmouth Steam Railway,England,Paignton,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-133,Dean Forest Railway,England,Norchard,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-134,East Somerset Railway,England,Cranmore,https://eastsomersetrailway.com/history,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-134,East Somerset Railway,England,Cranmore,https://eastsomersetrailway.com/history,Wikipedia List of British heritage and private railways,searched,1,2,History page read; 2 records,2026-12-23
 B-135,Helston Railway,England,Prospidnick,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-136,Plym Valley Railway,England,Plympton,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-137,South Devon Railway,England,Buckfastleigh,https://southdevonrailway.co.uk/line-history,Wikipedia List of British heritage and private railways,searched,1,2,Line history read; 2 records,2026-12-22
@@ -170,7 +170,7 @@ B-168,Wisbech and March Railway,England,Wisbech,,Wikipedia List of British herit
 B-169,Anson Engine Museum,England,Poynton,,Wikipedia List of railway museums,not searched,,,,
 B-170,Monkwearmouth Station Museum,England,Sunderland,,Wikipedia List of railway museums,not searched,,,,
 B-171,Waverley Route Heritage Association,Scotland,Whitrope,https://wrha.org.uk,Wikipedia List of British heritage and private railways,searched,1,5,,2026-12-22
-B-172,Keith & Dufftown Railway,Scotland,Dufftown,https://keith-dufftown-railway.co.uk/history-of-the-line/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-172,Keith & Dufftown Railway,Scotland,Dufftown,https://keith-dufftown-railway.co.uk/history-of-the-line/,Wikipedia List of British heritage and private railways,searched,1,1,History page read; 1 record,2026-12-23
 B-173,Strathspey Railway,Scotland,Aviemore,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-174,Bo'ness and Kinneil Railway / Museum of Scottish Railways,Scotland,Bo'ness,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-175,Fife Heritage Railway,Scotland,Leven,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -191,19 +191,19 @@ B-189,Ffestiniog & Welsh Highland Railways,Wales,Porthmadog,https://www.festiped
 B-190,Llanberis Lake Railway,Wales,Llanberis,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-191,Snowdon Mountain Railway,Wales,Llanberis,https://snowdonrailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,0,No day dates beyond events already held,2026-12-22
 B-192,Welsh Highland Heritage Railway,Wales,Porthmadog,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-193,Fairbourne Railway,Wales,Fairbourne,https://fairbournerailway.com/history.html,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-193,Fairbourne Railway,Wales,Fairbourne,https://fairbournerailway.com/history.html,Wikipedia List of British heritage and private railways,searched,1,0,History page read; mostly years only; no record,2026-12-23
 B-194,Rhyl Miniature Railway and Museum,Wales,Rhyl,https://rhylminiaturerailway.co.uk,Wikipedia List of British heritage and private railways,searched,1,3,,2026-12-22
 B-195,Great Orme Tramway,Wales,Llandudno,https://greatormetramway.co.uk,Wikipedia List of British heritage and private railways,searched,1,3,,2026-12-22
 B-196,Glyn Valley Tramway Trust,Wales,Glyn Ceiriog,https://www.glynvalleytramway.org.uk,Wikipedia List of British heritage and private railways,searched,1,2,,2026-12-22
 B-197,Corris Railway and Museum,Wales,Corris,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-198,Talyllyn Railway / Narrow Gauge Railway Museum,Wales,Tywyn,https://www.talyllyn.co.uk,Wikipedia List of British heritage and private railways,partly,1,1,Eight more history parts on the site,2026-12-22
-B-199,Welshpool and Llanfair Light Railway,Wales,Llanfair Caereinion,https://wllr.org.uk/our-railway/our-history/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-199,Welshpool and Llanfair Light Railway,Wales,Llanfair Caereinion,https://wllr.org.uk/our-railway/our-history/,Wikipedia List of British heritage and private railways,searched,1,7,History page read; 7 records,2026-12-23
 B-200,Vale of Rheidol Railway,Wales,Aberystwyth,https://vor.wales,Wikipedia List of British heritage and private railways,searched,1,1,,2026-12-22
 B-201,Barry Tourist Railway,Wales,Barry,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-202,Gwili Railway,Wales,Bronwydd,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-203,Llanelli and Mynydd Mawr Railway,Wales,Cynheidre,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-204,Pontypool and Blaenavon Railway,Wales,Blaenavon,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-205,Brecon Mountain Railway,Wales,Merthyr Tydfil,https://www.bmr.wales/history/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-205,Brecon Mountain Railway,Wales,Merthyr Tydfil,https://www.bmr.wales/history/,Wikipedia List of British heritage and private railways,searched,1,0,History page gives years only; no record,2026-12-23
 B-206,Teifi Valley Railway,Wales,Henllan,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-207,Swansea Vale Railway,Wales,Swansea,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-208,Garw Valley Railway,Wales,Pontycymer,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -221,7 +221,7 @@ B-219,Manx Electric Railway and Snaefell Mountain Railway,Isle of Man,Douglas,ht
 B-220,Jurby Transport Museum,Isle of Man,Jurby,,Wikipedia List of railway museums,not searched,,,,
 B-221,Alderney Railway,Channel Islands,Alderney,https://www.alderneyrailway.gg,Wikipedia List of British heritage and private railways,searched,1,3,,2026-12-22
 B-222,Pallot Heritage Steam Museum,Channel Islands,Jersey,https://pallotmuseum.co.uk,Wikipedia List of British heritage and private railways,partly,1,0,Page read was only a file index,2026-12-22
-B-223,Fintown Railway,Ireland,Fintown,https://antraen.com/history.php,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,Site address from a search result; history page not opened yet,
+B-223,Fintown Railway,Ireland,Fintown,https://antraen.com/history.php,Wikipedia List of heritage railways in the Republic of Ireland,searched,1,2,History page read; 2 records and 1 second source,2026-12-23
 B-224,Lartigue Monorailway and Museum,Ireland,Listowel,https://www.lartiguemonorail.com,Wikipedia List of heritage railways in the Republic of Ireland,searched,1,0,Event already in 38-001,2026-12-22
 B-225,Stradbally Woodland Railway and Steam Museum,Ireland,Stradbally,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-226,Waterford Suir Valley Railway,Ireland,Kilmeaden,https://www.wsvrailway.ie,Wikipedia List of heritage railways in the Republic of Ireland,searched,1,6,,2026-12-22
