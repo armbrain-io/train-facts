@@ -35,3 +35,12 @@
 
 ## Gaps
 - Little pay by railway job, and none that is dated. No published tariffs or station-to-station fares. Nothing on fuel, water, ties or taxes. No metro or hill line on its own, no milk trains, no tea. Tonnages by cargo for the 2000s and 2010s were not taken.
+
+## Checker notes
+- The 1998 book: archive.org says 1987, but the page foot prints "Statistical Abstract, 1998" and the columns run to 1997-98. The printed page is trusted.
+- 1960-61 passengers: the classes as printed add to 1,633,886 thousand against 1,613,886 printed. The printed total is used. 1976-77 classes add to 20 thousand more than the total.
+- Narrow gauge 1953-54: the passenger rows add to 30,074 thousand against 30,075 printed.
+- 2020-21 and 2024-25 goods rates: earnings divided by paying tonne-kilometers in the same table give about 162.9 and 176.3 paise against 160.8 and 173.3 printed. The printed figures are kept and the rows say so.
+
+## After the check
+- All 97 records kept; 23 changed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
