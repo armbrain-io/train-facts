@@ -236,6 +236,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: David Rives, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_No._4014_in_Hearne,_Texas_-_October_2024_-_01.jpg>
   - Saved as: files/08-028-P1 (stories 08-028, 08-035)
+- **Lake Loppio Garda Lake of Italy.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: Photoglob Zürich, Library of Congress ppmsc.06473, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lake_Loppio_Garda_Lake_of_Italy.jpg>
+  - Saved as: files/106-004-P1 (stories 106-004)
+- **Inaugurazione della Ferrovia Trento-Malè, 1909.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, from Questotrentino, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inaugurazione_della_Ferrovia_Trento-Mal%C3%A8,_1909.jpg>
+  - Saved as: files/106-005-P1 (stories 106-005)
+- **U37 parenzana koper.jpg**
+  - License: CC BY 2.5
+  - Rights holder: Herbert Ortner
+  - Credit line: Herbert Ortner, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:U37_parenzana_koper.jpg>
+  - Saved as: files/106-006-P1 (stories 106-006)
+- **Antigua estación Bahía Blanca Sud.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, from William Rogind, Historia del Ferrocarril Sud 1861-1936, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Antigua_estaci%C3%B3n_Bah%C3%ADa_Blanca_Sud.jpg>
+  - Saved as: files/109-009-P1 (stories 109-009)
 - **Garfield assassination engraving.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -254,6 +278,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Internet Archive Book Images, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trinidad_Government_Railway_Locomotive_21.jpg>
   - Saved as: files/128-013-P1 (stories 128-013)
+- **Map of the settled districts of the Colony of British Guiana, comprising the Counties of Demerara, Essequibo and Berbice, Shewing the Line of Railway on the East Coast of Demerara, and the projected lines on the... - btv1b52517145b.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Robert Schomburgk and James Wyld, Bibliothèque nationale de France, GE ANGRAND-86, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_of_the_settled_districts_of_the_Colony_of_British_Guiana,_comprising_the_Counties_of_Demerara,_Essequibo_and_Berbice,_Shewing_the_Line_of_Railway_on_the_East_Coast_of_Demerara,_and_the_projected_lines_on_the..._-_btv1b52517145b.jpg>
+  - Saved as: files/128-020-P1 (stories 128-020, 128-021)
+- **Costruction of the Barbados Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, from Barbados Pocket Guide, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Costruction_of_the_Barbados_Railway.jpg>
+  - Saved as: files/128-025-P1 (stories 128-025)
+- **Piranhas e o Rio São Francisco.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Walter Antonio do Livramento
+  - Credit line: Walter Antonio do Livramento, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Piranhas_e_o_Rio_S%C3%A3o_Francisco.jpg>
+  - Saved as: files/129-004-P1 (stories 129-004)
+- **Estação ferroviária de Alexandria (RN).jpg**
+  - License: CC0 1.0
+  - Rights holder: Marcos Elias de Oliveira Júnior
+  - Credit line: Marcos Elias de Oliveira Júnior, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_ferrovi%C3%A1ria_de_Alexandria_(RN).jpg>
+  - Saved as: files/129-005-P1 (stories 129-005)
+- **Estação ferroviária Baturité 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: GLandovsky
+  - Credit line: GLandovsky, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_ferrovi%C3%A1ria_Baturit%C3%A9_01.jpg>
+  - Saved as: files/129-007-P1 (stories 129-007)
+- **EstaçãoPiedade.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kaktus Kid
+  - Credit line: Kaktus Kid, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3oPiedade.JPG>
+  - Saved as: files/129-008-P1 (stories 129-008)
+- **Estação Ferroviária de Cachoeira 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: leesean
+  - Credit line: leesean, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Cachoeira_01.jpg>
+  - Saved as: files/129-011-P1 (stories 129-011, 129-013)
+- **Ponte dom Pedro II – Cachoeira - São Félix – BA 3716.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: 7deAbril
+  - Credit line: 7deAbril, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ponte_dom_Pedro_II_%E2%80%93_Cachoeira_-_S%C3%A3o_F%C3%A9lix_%E2%80%93_BA_3716.jpg>
+  - Saved as: files/129-013-P1 (stories 129-013)
 - **Railway Station, Cairo. (NBY 419845).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
