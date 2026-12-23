@@ -56,3 +56,7 @@ Records rest on museum web pages unless a report is listed.
 - Directories used for the checklist: Wikipedia List of railway museums and List of heritage railroads in the United States; american-rails.com main list and nine state pages; genordell.com; allabouttrains.substack.com; Iowa DOT. Theme-park rides were left out.
 - Blocked: wwfry.org (robots). Robots file unreadable, so skipped: classic.txtransportationmuseum.org, kankakeerrmuseum.com, fostoriairontriangle.com.
 - Kansas newspaper reports in batches 183 and 184 were read as reprinted by the Kansas Historical Society.
+
+## Check, 2026-12-23 early morning CST
+- 35 of 39 records checked against their cited pages (web reader, which summarizes); 19 fixed (see batch-184-check.csv).
+- Not rechecked: 184-003, 184-004, 184-017, 184-018. The web reader's limit on kansashistory.gov stopped two pages; try again on a later wake, then mark done.

@@ -1,0 +1,77 @@
+id,field,old value,new value,reason
+184-001,killed,"deaths, number not given",3,page: two of four buried did not get out and a second slide killed a third
+184-001,fact killed,"deaths, number not given",3,page gives the deaths
+184-001,summary,"Rain and warm weather brought snow and earth down on the Great Northern in the mountains. Two slides at Highgate killed people, and there were bad ones at Paola and Highland.","Warm weather and rain sent snow and earth sliding down on the Great Northern in the mountains. Two slides at Highgate killed three men, and there were bad ones at Paola and Highland.",death count added from the page
+184-005,summary,A gang of swindlers who had been fleecing visitors to Dodge City decided the town had turned against them. They took the night train east.,A set of swindlers who had been working Dodge City found the pressure on them a little hard. They left on the night train east.,tied to the paper's own words
+184-005,record,,added quote for summary,supporting words found on recheck
+184-006,what_was_known_that_day,The horse had won and the soldier rode off pleased.,The horse had won.,soldier's mood not stated
+184-007,summary,"A freight conductor got off at Solomon City, stayed too long, and saw his own train leave without him. He got behind a team of horses, drove for Abilene in a cloud of dust and got there first.","A freight conductor got off at Solomon City, stayed too long and was left behind. He set off for Abilene behind a team of horses and got there ahead of his train.",cloud of dust not stated
+184-007,what_was_known_that_day,The conductor was back aboard and the crew were enjoying it.,The conductor had reached Abilene first.,crew's mood not stated
+184-007,headline_ideas,"Conductor Misses His Own Train (new); Beats Freight to Abilene Behind Two Horses (new); All Aboard, Except the Conductor (new)","Conductor Misses His Own Train (new); Horse Team Beats Freight to Abilene (new); All Aboard, Except the Conductor (new)",number of horses not stated
+184-008,event_type,first run,daily life,not a first run
+184-008,what_was_known_that_day,The sail car was at work and drawing stares.,The sail car was at work on the line.,onlookers not stated
+184-009,headline_ideas,"By Train to the Edge of the World (new); First Cars Reach the Canyon (new); Last Stop, One Mile Down (new)","By Train to the Edge of the World (new); First Cars Reach the Canyon (new); Last Stop, the Canyon Rim (new)",the train stopped at the rim
+184-010,summary,The last regular train to the Grand Canyon carried three passengers. Everyone else had driven.,The last regular passenger train to the Grand Canyon carried three passengers.,'everyone else had driven' is not on the page
+184-011,summary,"Trains left Williams for the Grand Canyon again, eighty-eight years to the day after the first one. Max and Thelma Biegert had bought and mended the abandoned line.","The Williams depot re-opened as the Grand Canyon Railway under Max and Thelma Biegert, eighty-eight years to the day after the first passengers reached the canyon by train.",page says the depot re-opened; mending the line not stated
+184-011,what_was_known_that_day,The line was open and the old depot had lights on.,The depot had re-opened.,lights not stated
+184-013,summary,"Sinai and Olivet, the two small cars of Angels Flight, made their last trips up Bunker Hill on a Sunday. The city started taking the railway apart the very next morning.","Sinai and Olivet, the two small cars of Angels Flight, made their last trips up Bunker Hill on a Sunday. Taking the railway apart began the very next day.",page does not name the city as doing the work
+184-013,what_came_out_later,They sat in a warehouse for 27 years and ran again from 24 February 1996.,They were stored for 27 years and ran again from 24 February 1996.,warehouse not stated
+184-019,summary,"Hunters who had flagged down a train took it badly when conductor Murphy rang to leave, and pelted it with stones and mud. The trainmen answered with coal, and then somebody fired a shotgun; passenger Jimmy Griffin got thirty-two bird shot in the leg.","Hunters who had flagged down a train took it badly when conductor Murphy signalled to go on, and pelted it with stones and mud. The trainmen answered with coal, then Tommy Plunkett fired his gun; passenger Jimmy Griffin got thirty-two bird shot in the leg.",shooter named on the page; shotgun not stated
+184-020,summary,"Some 450 to 500 jobless men calling themselves an industrial army took a switch engine and flat cars and set off for Washington. The railroad ditched an engine to block the track, and a marshal's posse stopped them at Scott City.","About 450 jobless men calling themselves an industrial army took a switch engine and flat cars and set off for Washington. The railroad ditched an engine to block the way, and a marshal's posse stopped them at Scott City.",the Scott City paper says 450 men
+184-020,record,,added quote for summary,supporting words found on recheck
+184-021,summary,Colorado papers sneered that Kansas breezes could not even push a locomotive. A Junction City editor replied that Colorado engines must be light things if a wind could shift them.,Colorado papers joked that Kansas breezes could not budge a locomotive. A Junction City paper answered that Colorado winds could lift such light things without the least effort.,matches the reply as printed
+184-021,record,,added quote for summary,supporting words found on recheck
+184-023,summary,"A band of ten or twelve Indians attacked a contractors' train about seventeen miles west of Coyote, burned freight cars, pulled down telegraph poles and tore at the track. They tried to throw a construction train off the rails as well, but it stayed on.","A band of ten or twelve Indians raided the railroad about seventeen miles west of Coyote, burned freight cars on a side track, pulled down telegraph poles and tore up track. They tried to throw a construction train off the rails as well, but it stayed on.",page does not say a contractors' train was attacked
+184-025,summary,Fire tore through the engine house at the Hesston steam grounds and ruined most of the big railroad equipment there. The loss was put at $2.5 million.,Fire tore through the engine house at the Hesston steam grounds and ruined most of the big railroad equipment there. The loss was put at two and a half million dollars.,plain wording
+184-025,how_it_ended,Trains ran again in time for the 1985 show.,"Trains, though not steam ones, ran again in time for the 1985 show.",page says not steam
+184-025,event_type,wreck,daily life,a building fire is not a wreck
+184-025,what_came_out_later,They were running trains again in time for that year's show.,"Trains, though not steam ones, ran again in time for that year's show.",page says not steam
+184-025,record,,added quote for how_it_ended,supporting words found on recheck
+184-026,what_came_out_later,"The village took the line over in 1950 to save its freight, and it is now a museum.","The village took the line over in 1950 after the operator gave it up, and it is now a museum.",freight motive not stated
+184-026,record,,added quote for summary,supporting words found on recheck
+184-031,headline_ideas,"Only One Baxter Springs in All Creation (new); Governor Dances, Guests Sleep in the Hay (new); Railroad Comes, Beds Run Out (new)","Only One Baxter Springs in All Creation (new); Dancing Beats Sleeping at Baxter Springs (new); Railroad Comes, Beds Run Out (new)",governor dancing not stated
+184-031,summary,"Baxter Springs threw a party for its new railroad with an excursion train, speeches, a war dance, a ball and a barbecue. There were so few beds that some guests did better on the dance floor.","Baxter Springs threw a party for its new railroad with an excursion train, a war dance, a ball and a barbecue. There were so few beds that some guests did better on the dance floor.",speeches not confirmed on recheck
+184-033,what_came_out_later,The depot closed on 1 May 1973 and became the museum.,The depot closed on 1 May 1973; a historical society later formed to buy it.,clearer wording from the page
+184-037,event_type,wreck,daily life,a station fire is not a wreck
+184-037,headline_ideas,Lenox Station Burned Flat (new); No Depot Left at Lenox (new); Fifty Years Old and Gone in a Night (new),Lenox Station Burned Flat (new); No Depot Left at Lenox (new); Old Station Gone in Flames (new),age is approximate and a single night not stated
+184-039,summary,The last passenger train stopped at Maywood station after ninety-four years. Freight trains went on rolling past.,"The last passenger train called at Maywood station, ninety-four years after trains began there.",freight trains rolling on not stated
+184-039,headline_ideas,"Last Train for Maywood's Commuters (new); Ninety-Four Years, Then Silence (new); Susquehanna Drops Its Passengers (new)","Last Passenger Train Calls at Maywood (new); Ninety-Four Years, Then Silence (new); Susquehanna Drops Its Passengers (new)",commuters not stated
+184-001,record,,fixed,cited page reopened 2026-12-23
+184-002,record,,ok,cited page reopened 2026-12-23
+184-003,record,,partial,page not read: web reader limit on kansashistory.gov
+184-004,record,,partial,page not read: web reader limit on kansashistory.gov
+184-005,record,,fixed,cited page reopened 2026-12-23
+184-006,record,,fixed,cited page reopened 2026-12-23
+184-007,record,,fixed,cited page reopened 2026-12-23
+184-008,record,,fixed,cited page reopened 2026-12-23
+184-009,record,,fixed,cited page reopened 2026-12-23
+184-010,record,,fixed,cited page reopened 2026-12-23
+184-011,record,,fixed,cited page reopened 2026-12-23
+184-012,record,,ok,cited page reopened 2026-12-23
+184-013,record,,fixed,cited page reopened 2026-12-23
+184-014,record,,ok,cited page reopened 2026-12-23
+184-015,record,,ok,cited page reopened 2026-12-23
+184-016,record,,ok,cited page reopened 2026-12-23
+184-017,record,,partial,page not read: web reader limit on kansashistory.gov
+184-018,record,,partial,page not read: web reader limit on kansashistory.gov
+184-019,record,,fixed,cited page reopened 2026-12-23
+184-020,record,,fixed,cited page reopened 2026-12-23
+184-021,record,,fixed,cited page reopened 2026-12-23
+184-022,record,,ok,cited page reopened 2026-12-23
+184-023,record,,fixed,cited page reopened 2026-12-23
+184-024,record,,ok,cited page reopened 2026-12-23
+184-025,record,,fixed,cited page reopened 2026-12-23
+184-026,record,,fixed,cited page reopened 2026-12-23
+184-027,record,,ok,cited page reopened 2026-12-23
+184-028,record,,ok,cited page reopened 2026-12-23
+184-029,record,,ok,cited page reopened 2026-12-23
+184-030,record,,ok,cited page reopened 2026-12-23
+184-031,record,,fixed,cited page reopened 2026-12-23
+184-032,record,,ok,cited page reopened 2026-12-23
+184-033,record,,fixed,cited page reopened 2026-12-23
+184-034,record,,ok,cited page reopened 2026-12-23
+184-035,record,,ok,cited page reopened 2026-12-23
+184-036,record,,ok,cited page reopened 2026-12-23
+184-037,record,,fixed,cited page reopened 2026-12-23
+184-038,record,,ok,cited page reopened 2026-12-23
+184-039,record,,fixed,cited page reopened 2026-12-23
