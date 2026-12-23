@@ -60,3 +60,4 @@ Records rest on museum web pages unless a report is listed.
 ## Check, 2026-12-23 early morning CST
 - 35 of 39 records checked against their cited pages (web reader, which summarizes); 19 fixed (see batch-184-check.csv).
 - Not rechecked: 184-003, 184-004, 184-017, 184-018. The web reader's limit on kansashistory.gov stopped two pages; try again on a later wake, then mark done.
+- 2026-12-23 9:30 AM CST: 184-003, 004, 017, 018 rechecked (2 fixed). All 39 checked.

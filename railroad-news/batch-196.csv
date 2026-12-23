@@ -11,3 +11,6 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 196-010,1964-07,month,"East Somerset line, Somerset",England,,,,daily life,,,,,,,The East Somerset line finally closed for business.
 196-011,1974-08-01,day,"East Somerset Heritage Railway, Somerset",England,,,,opening,,,,,,,The East Somerset Heritage Railway was officially opened to the public.
 196-012,1968-05,month,"Keith to Dufftown, Banffshire",Scotland,,,,daily life,,,,,,,Regular passenger trains stopped running between Keith and Dufftown.
+196-013,1950-05-06,day,"Bradford, Yorkshire",England,,,,daily life,,,,,,,Bradford ran its last tram.
+196-014,1940-06,month,Canada,Canada,,,,business,,,,,,,"A new Royal Hudson engine, number 2860, was finished."
+196-015,2005-07,month,"Dunaskin, Ayrshire",Scotland,,,,first run,,,,,,,Steam-hauled rides in brake vans began at Dunaskin.

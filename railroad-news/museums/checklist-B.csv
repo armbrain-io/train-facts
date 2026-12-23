@@ -73,7 +73,7 @@ B-071,South Tynedale Railway,England,Alston,,Wikipedia List of British heritage 
 B-072,Threlkeld Quarry Railway,England,Threlkeld,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-073,West Lancashire Light Railway,England,Hesketh Bank,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-074,Woodhorn Museum and Narrow Gauge Railway,England,Ashington,,Wikipedia List of British heritage and private railways,not searched,,,,
-B-075,Bradford Industrial Museum,England,Bradford,https://bradfordmuseums.org/trams/,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-075,Bradford Industrial Museum,England,Bradford,https://bradfordmuseums.org/trams/,Wikipedia List of British heritage and private railways,searched,1,1,Trams page read; 1 record,2026-12-23
 B-076,Shipley Glen Tramway,England,Shipley,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-077,Wirral Transport Museum and Heritage Tramway,England,Birkenhead,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-078,Whistlestop Valley (Kirklees Light Railway),England,Clayton West,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -176,7 +176,7 @@ B-174,Bo'ness and Kinneil Railway / Museum of Scottish Railways,Scotland,Bo'ness
 B-175,Fife Heritage Railway,Scotland,Leven,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-176,Caledonian Railway,Scotland,Brechin,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-177,Royal Deeside Railway,Scotland,Banchory,https://www.deeside-railway.co.uk,Wikipedia List of British heritage and private railways,partly,1,0,"Robots file could not be read, page not fetched",2026-12-22
-B-178,Scottish Industrial Railway Centre (Doon Valley Railway),Scotland,Dalmellington,https://doonvalleyrailway.co.uk/arpg,Wikipedia List of British heritage and private railways,not searched,,,Site address from a search result; history page not opened yet,
+B-178,Scottish Industrial Railway Centre (Doon Valley Railway),Scotland,Dalmellington,https://doonvalleyrailway.co.uk/arpg,Wikipedia List of British heritage and private railways,searched,1,1,History page read; 1 record,2026-12-23
 B-179,Riverside Museum,Scotland,Glasgow,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-180,Summerlee Museum of Scottish Industrial Life,Scotland,Coatbridge,,Wikipedia List of British heritage and private railways,not searched,,,,
 B-181,Alford Valley Railway,Scotland,Alford,,Wikipedia List of British heritage and private railways,not searched,,,,
@@ -226,7 +226,7 @@ B-224,Lartigue Monorailway and Museum,Ireland,Listowel,https://www.lartiguemonor
 B-225,Stradbally Woodland Railway and Steam Museum,Ireland,Stradbally,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-226,Waterford Suir Valley Railway,Ireland,Kilmeaden,https://www.wsvrailway.ie,Wikipedia List of heritage railways in the Republic of Ireland,searched,1,6,,2026-12-22
 B-227,Connemara Railway,Ireland,Maam Cross,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
-B-228,West Clare Railway,Ireland,Moyasta,http://www.westclarerailway.ie/about/,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,Site address from a search result; history page not opened yet,
+B-228,West Clare Railway,Ireland,Moyasta,http://www.westclarerailway.ie/about/,Wikipedia List of heritage railways in the Republic of Ireland,partly,0,0,Site rules could not be read; page not fetched,2026-12-23
 B-229,Clonmacnoise and West Offaly Railway,Ireland,Shannonbridge,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-230,Tralee and Dingle Light Railway,Ireland,Tralee,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
 B-231,Hell's Kitchen Railway Museum,Ireland,Castlerea,,Wikipedia List of heritage railways in the Republic of Ireland,not searched,,,,
@@ -252,8 +252,8 @@ B-250,Railway Coastal Museum,Canada,St. John's,http://www.railwaycoastalmuseum.c
 B-251,Railway Museum of Eastern Ontario,Canada,Smiths Falls,https://rmeo.org,Wikipedia List of railway museums,searched,1,2,,2026-12-22
 B-252,Revelstoke Railway Museum,Canada,Revelstoke,https://www.railwaymuseum.com,Wikipedia List of railway museums,searched,0,0,Site search shows no history pages,2026-12-22
 B-253,Saskatchewan Railway Museum,Canada,Saskatoon,https://saskrailmuseum.org,Wikipedia List of railway museums,searched,1,1,,2026-12-22
-B-254,Railway Museum of British Columbia (West Coast Railway Heritage Park),Canada,Squamish,https://www.wcra.org,Wikipedia List of railway museums,not searched,,,Site address from a search result; history page not opened yet,
-B-255,Winnipeg Railway Museum,Canada,Winnipeg,https://wpgrailwaymuseum.com/exhibits/history-and-social-impact/,Wikipedia List of railway museums,not searched,,,Site address from a search result; history page not opened yet,
+B-254,Railway Museum of British Columbia (West Coast Railway Heritage Park),Canada,Squamish,https://www.wcra.org,Wikipedia List of railway museums,searched,1,1,Home page read; 1 record,2026-12-23
+B-255,Winnipeg Railway Museum,Canada,Winnipeg,https://wpgrailwaymuseum.com/exhibits/history-and-social-impact/,Wikipedia List of railway museums,searched,1,0,History page gives years only; no record,2026-12-23
 B-256,Kettle River Museum,Canada,Midway,,whichmuseum Canada railway list,not searched,,,,
 B-257,McLean Mill / Alberni Pacific Railway,Canada,Port Alberni,,whichmuseum Canada railway list,not searched,,,,
 B-258,Central BC Railway and Forestry Museum,Canada,Prince George,https://pgrfm.bc.ca,whichmuseum Canada railway list,searched,1,0,Years only,2026-12-22
@@ -277,7 +277,7 @@ B-275,Rocky Mountain Rail Society,Canada,Alberta,,Wikipedia List of heritage rai
 B-276,Southern Prairie Railway,Canada,Ogema,,Wikipedia List of heritage railways in Canada,not searched,,,,
 B-277,Wheatland Express Excursion Train,Canada,Saskatchewan,,Wikipedia List of heritage railways in Canada,not searched,,,,
 B-278,Canada Science and Technology Museum,Canada,Ottawa,,RailServe Canada,not searched,,,,
-B-279,Elmira Railway Museum,Canada,"Elmira, PEI",https://www.peimuseum.ca/visit/elmira-railway-museum,RailServe Canada,not searched,,,Site address from a search result; history page not opened yet,
+B-279,Elmira Railway Museum,Canada,"Elmira, PEI",https://www.peimuseum.ca/visit/elmira-railway-museum,RailServe Canada,searched,1,0,Museum page gives only a year; no record,2026-12-23
 B-280,Fort Erie Railroad Museum,Canada,Fort Erie,,RailServe Canada,not searched,,,,
 B-281,Fort Steele Heritage Town,Canada,Fort Steele,,RailServe Canada,not searched,,,,
 B-282,Huntsville and Lake of Bays Railway / Muskoka Heritage Place,Canada,Huntsville,,RailServe Canada,not searched,,,,
@@ -286,7 +286,7 @@ B-284,Kettle Valley Steam Railway,Canada,Summerland,https://www.kettlevalleyrail
 B-285,Komoka Railway Museum,Canada,Komoka,,RailServe Canada,not searched,,,,
 B-286,Kwinitsa Railway Station Museum,Canada,Prince Rupert,,RailServe Canada,not searched,,,,
 B-287,Copperbelt Railway and Mining Museum (Miles Canyon Historic Railway Society),Canada,Whitehorse,,RailServe Canada,not searched,,,,
-B-288,Musquodoboit Harbour Railway Museum,Canada,Musquodoboit Harbour,https://novascotiarailwayheritage.com/musquodoboit/,RailServe Canada,not searched,,,Site address from a search result; history page not opened yet,
+B-288,Musquodoboit Harbour Railway Museum,Canada,Musquodoboit Harbour,https://novascotiarailwayheritage.com/musquodoboit/,RailServe Canada,searched,1,0,Page has no dated events; no record,2026-12-23
 B-289,Niagara Railway Museum,Canada,Niagara Falls / Fort Erie,,RailServe Canada,not searched,,,,
 B-290,Nova Scotia Railway Heritage Society,Canada,Nova Scotia,https://novascotiarailwayheritage.com,RailServe Canada,partly,0,0,Inverness and Hubbards pages not read,2026-12-22
 B-291,Orangedale Railway Museum,Canada,Orangedale,https://novascotiarailwayheritage.com/orangedale/,RailServe Canada,searched,1,0,Years only,2026-12-22
@@ -299,15 +299,15 @@ B-297,Sloman School on Wheels (CNR School Car),Canada,Clinton,https://schoolcar.
 B-298,South Simcoe Railway,Canada,Tottenham,,RailServe Canada,not searched,,,,
 B-299,Three Valley Gap Roundhouse,Canada,Revelstoke,,RailServe Canada,not searched,,,,
 B-300,Transit Museum Society,Canada,Vancouver,,RailServe Canada,not searched,,,,
-B-301,Waterloo Central Railway,Canada,Waterloo,https://waterloocentralrailway.com/history/,RailServe Canada,not searched,,,Site address from a search result; history page not opened yet,
+B-301,Waterloo Central Railway,Canada,Waterloo,https://waterloocentralrailway.com/history/,RailServe Canada,searched,1,0,History page gives years only; no record,2026-12-23
 B-302,White Pass & Yukon Route,Canada,Whitehorse / Skagway,https://wpyr.com,RailServe Canada,searched,1,4,,2026-12-22
 B-303,York-Durham Heritage Railway,Canada,Uxbridge,,RailServe Canada,not searched,,,,
 B-304,Craigleith Heritage Depot,Canada,Blue Mountains,,web search,not searched,,,,
 B-305,Memory Junction Museum,Canada,"Brighton, Ontario",,web search,not searched,,,,
 B-306,Myra Canyon Trestle Restoration Society,Canada,Kelowna,,web search,not searched,,,,
 B-307,Avon Railway Station / Sydney & Louisburg Railway Museum,Canada,Louisbourg,https://novascotiarailwayheritage.com/louisbourg/,web search,searched,1,0,Years only,2026-12-22
-B-308,Tatamagouche Railway Dining Car,Canada,Tatamagouche,https://novascotiarailwayheritage.com/tatamagouche/,web search,not searched,,,Site address from a search result; history page not opened yet,
-B-309,Lost Villages / Aultsville Station,Canada,Long Sault,https://lostvillages.ca/history/the-museum/train-station/,web search,not searched,,,Site address from a search result; history page not opened yet,
+B-308,Tatamagouche Railway Dining Car,Canada,Tatamagouche,https://novascotiarailwayheritage.com/tatamagouche/,web search,searched,1,0,Page has no dated events; no record,2026-12-23
+B-309,Lost Villages / Aultsville Station,Canada,Long Sault,https://lostvillages.ca/history/the-museum/train-station/,web search,searched,1,0,Station page gives years only; no record,2026-12-23
 B-310,Antigua Estación del Ferrocarril / Museo Vivencial 279,Mexico,Cuautla,,mexlist.com museums,not searched,,,,
 B-311,Casa Redonda Museo,Mexico,Chihuahua,,mexlist.com museums,not searched,,,,
 B-312,Museo del Ferrocarril de Tulancingo,Mexico,Tulancingo,https://www.tulancingocultural.cc,mexlist.com museums,searched,1,0,No dated events,2026-12-22
