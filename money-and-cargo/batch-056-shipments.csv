@@ -1,0 +1,22 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-056-001,Argentina,Buenos Aires and Pacific Railway,1912-13,,Wheat,1474631,tons,,,579364,GBP (£),Wheat carried in 1912-13. That is about £0.39 a ton.
+SHIP-056-002,Argentina,Buenos Aires and Pacific Railway,1911-12,,Wheat,1290547,tons,,,498742,GBP (£),"Wheat carried in 1911-12, the year of a drivers' and firemen's strike. That is about £0.39 a ton."
+SHIP-056-003,Argentina,Buenos Aires and Pacific Railway,1912-13,,Maize,545048,tons,,,237219,GBP (£),Maize carried in 1912-13. That is about £0.44 a ton.
+SHIP-056-004,Argentina,Buenos Aires and Pacific Railway,1911-12,,Maize,154750,tons,,,71355,GBP (£),"Maize carried in 1911-12, the year of a drivers' and firemen's strike. That is about £0.46 a ton."
+SHIP-056-005,Argentina,Buenos Aires and Pacific Railway,1912-13,,Linseed,100198,tons,,,70369,GBP (£),Linseed carried in 1912-13. That is about £0.70 a ton.
+SHIP-056-006,Argentina,Buenos Aires and Pacific Railway,1912-13,,Wine,460114,tons,,,997332,GBP (£),Wine carried in 1912-13. That is about £2.17 a ton.
+SHIP-056-007,Argentina,Buenos Aires and Pacific Railway,1911-12,,Wine,441585,tons,,,949521,GBP (£),"Wine carried in 1911-12, the year of a drivers' and firemen's strike. That is about £2.15 a ton."
+SHIP-056-008,Argentina,Buenos Aires and Pacific Railway,1912-13,,Grapes,59549,tons,,,87196,GBP (£),Grapes carried in 1912-13. That is about £1.46 a ton.
+SHIP-056-009,Argentina,Buenos Aires and Pacific Railway,1912-13,,Raisins,1366,tons,,,3917,GBP (£),Raisins carried in 1912-13. That is about £2.87 a ton.
+SHIP-056-010,Argentina,Buenos Aires and Pacific Railway,1912-13,,Live stock,2655205,head,,,338837,GBP (£),"2,655,205 head of live stock carried in 1912-13."
+SHIP-056-011,Argentina,Buenos Aires Great Southern Railway,1912-13,,Live Stock,6562931,,,,454285,GBP (£),Live Stock carried in 1912-13. The table prints a number without a unit; it is read as animals because the others say tons.
+SHIP-056-012,Argentina,Buenos Aires Great Southern Railway,1912-13,,Wheat,1744572,tons,,,501674,GBP (£),Wheat carried in 1912-13. That is about £0.29 a ton.
+SHIP-056-013,Argentina,Buenos Aires Great Southern Railway,1912-13,,Maize,997182,tons,,,246611,GBP (£),Maize carried in 1912-13. That is about £0.25 a ton.
+SHIP-056-014,Argentina,Buenos Aires Great Southern Railway,1912-13,,Oats,836856,tons,,,360009,GBP (£),Oats carried in 1912-13. That is about £0.43 a ton.
+SHIP-056-015,Argentina,Buenos Aires Great Southern Railway,1912-13,,Stone and Lime,921803,tons,,,303139,GBP (£),Stone and Lime carried in 1912-13. That is about £0.33 a ton.
+SHIP-056-016,Argentina,Central Argentine Railway,1912-13,,Maize,2746170,tons,,,,,"2,746,170 tons of maize carried in 1912-13."
+SHIP-056-017,Argentina,Central Argentine Railway,1912-13,,Cattle,1198758,head,,,,,"1,198,758 cattle out of 1,908,412 head of live stock carried in 1912-13."
+SHIP-056-018,Argentina,Buenos Aires Western Railway,1912-13,,Live stock (mostly sheep),7345845,head,,,,,"7,345,845 live stock, mostly sheep, carried in 1912-13."
+SHIP-056-019,Argentina,TAC - Línea Belgrano,2023,,all freight,2754165,tonnes,,,,,"All freight carried in 2023. Grain was 65.3 per cent, farm by-products 10.9 per cent and track material 8.7 per cent. Wood was 2.1 per cent."
+SHIP-056-020,Argentina,TAC - Línea Urquiza,2023,,all freight,486732,tonnes,,,,,All freight carried in 2023. Track material was 50.5 per cent and wood 37.0 per cent.
+SHIP-056-021,Argentina,Ferroexpreso Pampeano,2023,,all freight,2696763,tonnes,,,,,All freight carried in 2023. Grain was 91.1 per cent. Tonnage fell 32.0 per cent on 2022.
