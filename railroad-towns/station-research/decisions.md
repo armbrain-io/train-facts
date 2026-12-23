@@ -77,3 +77,30 @@ All times Central.
 
 ## Daily summary (Dec 22 2026, 8:00 AM CT)
 - Posted in the research thread: 12 batches done, 160 stations kept, 0 removed, 142 routes, 145 stations with exterior and 108 with interior photos, 943 photos (158 OK, 624 share-alike, 161 do not use). If a routine asks for today's summary again, point to that post.
+
+## Batch 13 done (Dec 22 2026, USA - Chesapeake and Capital)
+- 16 stations and 9 routes kept, 0 removed. 394 facts, 51 photos; 9 facts removed, 20 added. B13-S10-P03, S12-P03 and S12-P04 are tied to their station by Wikimedia Commons category only. Log in batch-13-check.csv.
+
+## Batch 14 done (Dec 22 2026, USA - Southeast)
+- 15 stations and 12 routes kept, 0 removed. 447 facts, 62 photos; 5 facts and 1 photo removed. B14-S13-P01 claims a Creative Commons licence that looks doubtful, so it is DO NOT USE. Log in batch-14-check.csv.
+
+## Batch 15 done (Dec 22 2026, USA - Ohio, Michigan, Indiana)
+- 13 stations and 10 routes kept, 0 removed. 460 facts, 45 photos; 10 facts and 2 photos removed. Log in batch-15-check.csv.
+
+## Pacing change (Dec 22 2026, 10:52 AM CT, coordinator's call to save usage)
+- Finish and check the batches already started (16 to 19). Claim no new batch until Thursday Dec 24 after 2 PM CT.
+- From then, at most 3 new batches a day, one at a time, so all 60 are still done by Jan 8. The daily summary and GitHub copies carry on.
+
+## Batch 16 done (Dec 22 2026, USA - Illinois and Wisconsin)
+- 13 stations and 10 routes kept, 0 removed. 385 facts, 39 photos; 14 facts and 1 photo removed. Some National Register, Metra and other quotes were matched on stored copies, not the live page. Log in batch-16-check.csv.
+
+## Batch 17 done (Dec 22 2026, USA - Upper Plains)
+- 14 stations and 10 routes kept, 0 removed. 459 facts, 49 photos; 24 fact rows and 1 photo removed. Some pages were read only as stored copies. Midway's "abandoned" status rests on Wikipedia alone. Log in batch-17-check.csv.
+
+## Batch 18 done (Dec 22 2026, USA - South Central)
+- 16 stations and 12 routes kept, 0 removed. 442 facts, 42 photos; 8 facts removed, 6 added. Five National Register PDFs, one SAH page and one trail PDF were matched on stored copies, not live. Log in batch-18-check.csv.
+
+## Batch 19 done, paused (Dec 22 2026, 5:12 PM CT)
+- Batch 19 (USA - Mountain West): 13 stations and 11 routes kept, 400 facts, 56 photos; 5 facts removed. Log in batch-19-check.csv.
+- Batches 1-19 are done: 260 stations, 216 routes, 8,314 facts, 1,287 photos (276 OK, 721 share-alike, 290 do not use); 241 stations have exterior and 169 interior photos.
+- Paused under the pacing change. Next: claim batch 20 after 2 PM CT on Dec 24, at most 3 new batches a day, one at a time.

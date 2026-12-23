@@ -114,7 +114,12 @@ The checker: change the batch files directly, log each change in batch-NN-check.
 
 - Blocked or dead, do not cite: theclio, enr, tcatrains, tamaquastation, nps.gov/nr/travel. TrainWeb pages by Nagasaki carry a home-made permission: DO NOT USE. Use #page=N on PDF links to name the page.
 
+- history.amtrak.com is dead and railfanguides refuses the browser. Use www.nps.gov, not home.nps.gov.
+
+- Do not rely on bhamwiki or schpr.sc.gov. A licence claim that looks doubtful means DO NOT USE.
+
 ## Run rules
+- PACING (from Dec 22): no new batch claims until Dec 24 2026 after 2 PM CT. From then at most 3 new batches a day, run one at a time. To save usage, helpers use snapshot find or max_chars instead of whole pages, and small screenshots.
 - Batches run from the setup thread (scheduled runs cannot see the folder). Order per batch: (1) a text helper, no browser, writes work/batch-NN/T-stations.csv, T-facts.csv, T-leads.csv, T-decisions.md; (2) a photo helper with the browser writes P-photos.csv, P-build-notes.csv, P-decisions.md; (3) tools/batch.py merge NN, delete the part CSVs; (4) a fresh checker with the browser; (5) tools/batch.py check NN, then progress NN done kept removed. Only one browser helper at a time; text helpers for later batches run alongside it. Stop if a STOP file exists in this folder.
 - Up to 40 stations. Finish and save each station before starting the next, so a partly done batch is still usable. Never pad. If usage is running short, stop adding stations and send what is saved to the check.
 - Helpers write to work/batch-NN/ (one file set per helper); merge into the batch files, then delete the part CSVs before the check. Keep their decisions notes.
