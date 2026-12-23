@@ -236,6 +236,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: David Rives, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_No._4014_in_Hearne,_Texas_-_October_2024_-_01.jpg>
   - Saved as: files/08-028-P1 (stories 08-028, 08-035)
+- **Sankt Goarshausen, Bahnhof Nassauische Kleinbahn IMG 997.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Motorpferd
+  - Credit line: Motorpferd, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sankt_Goarshausen,_Bahnhof_Nassauische_Kleinbahn_IMG_997.jpg>
+  - Saved as: files/100-013-P1 (stories 100-013)
+- **HN-sontheim-bottwartalbahn-brücke.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Peter Schmelzle
+  - Credit line: Peter Schmelzle, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HN-sontheim-bottwartalbahn-br%C3%BCcke.JPG>
+  - Saved as: files/102-015-P1 (stories 102-015)
+- **Odenheim1896 Kopie.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Stricker, from Daniel Riechers, Von der Nebenbahn zur Stadtbahn, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Odenheim1896_Kopie.jpg>
+  - Saved as: files/102-036-P1 (stories 102-036)
 - **Lake Loppio Garda Lake of Italy.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -260,18 +278,90 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, from William Rogind, Historia del Ferrocarril Sud 1861-1936, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Antigua_estaci%C3%B3n_Bah%C3%ADa_Blanca_Sud.jpg>
   - Saved as: files/109-009-P1 (stories 109-009)
+- **Paso del ferrocarril de Valparaíso a Santiago, por la ladera de un cerro pedregoso (Rowsell y Courret Hermanos, Valparaíso, Chile) HR.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Rowsell y Courret Hermanos, Biblioteca Nacional de Chile, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paso_del_ferrocarril_de_Valpara%C3%ADso_a_Santiago,_por_la_ladera_de_un_cerro_pedregoso_(Rowsell_y_Courret_Hermanos,_Valpara%C3%ADso,_Chile)_HR.png>
+  - Saved as: files/110-002-P1 (stories 110-002, 110-005)
+- **Ferrocarril Valparaíso-Santiago, San Pedro, Quillota 20240223.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Carlos Figueroa Rojas
+  - Credit line: Carlos Figueroa Rojas, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarril_Valpara%C3%ADso-Santiago,_San_Pedro,_Quillota_20240223.jpg>
+  - Saved as: files/110-005-P1 (stories 110-005)
 - **Garfield assassination engraving.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: A. Berghaus and C. Upham, Frank Leslie's Illustrated Newspaper, 16 July 1881, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Garfield_assassination_engraving.jpg>
   - Saved as: files/116-002-P1 (stories 116-002)
+- **North facade of Tongliao Railway Station (20261012154431).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: N509FZ
+  - Credit line: N509FZ, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:North_facade_of_Tongliao_Railway_Station_(20261012154431).jpg>
+  - Saved as: files/120-005-P1 (stories 120-005)
+- **Lounge at the railway station, Moron, Cuba.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Geoff Baker
+  - Credit line: Geoff Baker, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lounge_at_the_railway_station,_Moron,_Cuba.jpg>
+  - Saved as: files/121-010-P1 (stories 121-010)
 - **Old Infiernillo Viaduct. On the Callao–Lima–Oroya railroad, in the Peruvian Andes, one of most difficult pieces of railway engineering ever completed.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Unknown photographer, c. 1893, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Old_Infiernillo_Viaduct._On_the_Callao%E2%80%93Lima%E2%80%93Oroya_railroad,_in_the_Peruvian_Andes,_one_of_most_difficult_pieces_of_railway_engineering_ever_completed.jpg>
   - Saved as: files/122-001-P1 (stories 122-001)
+- **Puente del Ferrocarril de Puente Alto a El Volcán..JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Angel Labra Castillo
+  - Credit line: Angel Labra Castillo, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Puente_del_Ferrocarril_de_Puente_Alto_a_El_Volc%C3%A1n..JPG>
+  - Saved as: files/123-002-P1 (stories 123-002)
+- **Ramal Santiago-Cartagena por Cerrillos, 2018 (02).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: LuisCG11
+  - Credit line: LuisCG11, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ramal_Santiago-Cartagena_por_Cerrillos,_2018_(02).jpg>
+  - Saved as: files/123-015-P1 (stories 123-015)
+- **Amatitlán - Guatemala.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Rene Hernandez
+  - Credit line: Rene Hernandez, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Amatitl%C3%A1n_-_Guatemala.jpg>
+  - Saved as: files/127-004-P1 (stories 127-004)
+- **Vista del Volcán de Fuego desde la Antigua de Estación de Ferrocarril (Escuintla, Guatemala 1880s).png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Sanfred Robinson, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vista_del_Volc%C3%A1n_de_Fuego_desde_la_Antigua_de_Estaci%C3%B3n_de_Ferrocarril_(Escuintla,_Guatemala_1880s).png>
+  - Saved as: files/127-005-P1 (stories 127-005)
+- **Guatemala - Trencito en el Hipódromo del Norte en las celebraciones de la inauguración del Ferrocarril intereoceanico (1908).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Guatemala_-_Trencito_en_el_Hip%C3%B3dromo_del_Norte_en_las_celebraciones_de_la_inauguraci%C3%B3n_del_Ferrocarril_intereoceanico_(1908).jpg>
+  - Saved as: files/127-009-P1 (stories 127-009)
+- **Locomotoraferrocarrilcentral.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: La Locomotora, University of Florida Digital Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotoraferrocarrilcentral.jpg>
+  - Saved as: files/127-009-P2 (stories 127-009)
+- **Xela train station.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Sapfan
+  - Credit line: Sapfan, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Xela_train_station.JPG>
+  - Saved as: files/127-010-P1 (stories 127-010)
+- **Hotelzacapa1920.jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, first published 1920, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hotelzacapa1920.jpeg>
+  - Saved as: files/127-012-P1 (stories 127-012)
 - **Trinidad Government Railway Locomotive 21.jpg**
   - License: CC0
   - Rights holder: None (CC0)
