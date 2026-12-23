@@ -1,10 +1,10 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
-SHIP-072-001,Canada,All steam railways in Canada,1908,,grain,"5,270,935",tons,,,,,"Grain hauled in 1908: 5,270,935 tons. It was 5,776,731 in 1907."
-SHIP-072-002,Canada,All steam railways in Canada,1908,,lumber,"10,317,541",tons,,,,,"Lumber hauled in 1908: 10,317,541 tons. It was 7,542,475 in 1907."
+SHIP-072-001,Canada,All steam railways in Canada,1908,,grain,"5,270,935",tons,,,,,"Grain hauled in 1908: 5,270,935 tons. It was 5,776,731 in 1907. The report says the 1907 cargo returns were less complete, so compare with care."
+SHIP-072-002,Canada,All steam railways in Canada,1908,,lumber,"10,317,541",tons,,,,,"Lumber hauled in 1908: 10,317,541 tons. It was 7,542,475 in 1907. The report says the 1907 cargo returns were less complete, so compare with care."
 SHIP-072-003,Canada,All steam railways in Canada,1908,,bituminous coal,"12,320,584",tons,,,,,"Bituminous coal hauled in 1908: 12,320,584 tons."
 SHIP-072-004,Canada,All steam railways in Canada,1908,,ores,"2,953,353",tons,,,,,"Ores hauled in 1908: 2,953,353 tons."
 SHIP-072-005,Canada,All steam railways in Canada,1908,,live stock,"1,156,772",tons,,,,,"Live stock hauled in 1908: 1,156,772 tons."
-SHIP-072-006,Canada,All steam railways in Canada,1908,,iron and steel rails,"628,988",tons,,,,,"Iron and steel rails hauled in 1908: 628,988 tons. It was 190,380 in 1907."
+SHIP-072-006,Canada,All steam railways in Canada,1908,,iron and steel rails,"628,988",tons,,,,,"Iron and steel rails hauled in 1908: 628,988 tons. It was 190,380 in 1907. The report says the 1907 cargo returns were less complete, so compare with care."
 SHIP-072-007,Canada,All steam railways in Canada,1922,,bituminous coal,"17,867,111",tons,,,,,"Bituminous coal hauled in 1922: 17,867,111 tons. In 1920 it was 22,933,445."
 SHIP-072-008,Canada,All steam railways in Canada,1922,,iron ore,"355,728",tons,,,,,"Iron ore hauled in 1922: 355,728 tons. In 1920 it was 899,546."
 SHIP-072-009,Canada,All steam railways in Canada,1922,,pulp wood,"4,914,220",tons,,,,,"Pulp wood hauled in 1922: 4,914,220 tons. In 1920 it was 3,932,206."
