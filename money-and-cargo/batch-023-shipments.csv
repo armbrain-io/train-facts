@@ -1,0 +1,13 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-023-001,Britain,railways of Great Britain,1923,,"coal, coke and patent fuel","222,235",thousand tons,,,,,"All companies together, for the calendar year."
+SHIP-023-002,Britain,railways of Great Britain,1926,,"coal, coke and patent fuel","114,098",thousand tons,,,,,"All companies together, for the calendar year. Only about three fifths of the 193,662 thousand tons of 1925."
+SHIP-023-003,Britain,railways of Great Britain,1929,,"coal, coke and patent fuel","207,130",thousand tons,,,"37,478,192",British pounds,"All companies together, for the calendar year."
+SHIP-023-004,Britain,railways of Great Britain,1929,,live stock,"17,701",thousand animals,,,"1,891,155",British pounds,"All companies together, for the calendar year."
+SHIP-023-005,Britain,railways of Great Britain,1932,,"coal, coke and patent fuel","167,193",thousand tons,,,"31,189,179",British pounds,"All companies together, for the calendar year."
+SHIP-023-006,Britain,railways of Great Britain,1932,,live stock,"12,328",thousand animals,,,"1,408,343",British pounds,"All companies together, for the calendar year."
+SHIP-023-007,Britain,railways of Great Britain,1938,,merchandise and live stock,45.6,million tons,,,,,"All companies together, for the calendar year. Goods the railways carried free for themselves are left out."
+SHIP-023-008,Britain,railways of Great Britain,1944,,merchandise and live stock,87.4,million tons,,,,,"All companies together, for the calendar year. Goods the railways carried free for themselves are left out."
+SHIP-023-009,Britain,railways of Great Britain,1940,,"coal, coke and patent fuel",177.3,million tons,,,,,"All companies together, for the calendar year. Goods the railways carried free for themselves are left out."
+SHIP-023-010,Britain,railways of Great Britain,1945,,"coal, coke and patent fuel",143.1,million tons,,,,,"All companies together, for the calendar year. Goods the railways carried free for themselves are left out."
+SHIP-023-011,Britain,railways of Great Britain,1943,,minerals,62.1,million tons,,,,,"All companies together, for the calendar year. Goods the railways carried free for themselves are left out."
+SHIP-023-012,Britain,Lancashire and Yorkshire Railway,1920,,yarn,"26,139",tons,,,,,"One week, ended 29 February. The figure was quoted in Parliament from official statistics, but the company said its figures appeared to need correcting."
