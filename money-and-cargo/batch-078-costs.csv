@@ -1,7 +1,7 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
 COST-078-001,France,,1950,fuel,essence ordinaire (regular petrol),47,old French francs,other: litre,Average price of one litre of regular petrol in 1950: 47 old francs.
 COST-078-002,France,,1960,fuel,essence ordinaire (regular petrol),0.99,French francs,other: litre,Average price of one litre of regular petrol in 1960: 0.99 francs.
-COST-078-003,France,,1970,fuel,essence ordinaire (regular petrol),1.07,French francs,other: litre,Average price of one litre of regular petrol in 1970: 1.07 francs.
+COST-078-003,France,,1970,fuel,essence ordinaire (regular petrol),1.07,French francs,other: litre,Average price of one litre of regular petrol in 1970: 1.07 francs. A note says regular petrol was gradually replaced by premium.
 COST-078-004,France,,1980,fuel,essence ordinaire (regular petrol),3.20,French francs,other: litre,Average price of one litre of regular petrol in 1980: 3.20 francs.
 COST-078-005,France,,1985,fuel,essence ordinaire (regular petrol),5.51,French francs,other: litre,Average price of one litre of regular petrol in 1985: 5.51 francs.
 COST-078-006,France,,1995,fuel,essence super avec plomb (leaded premium petrol),5.93,French francs,other: litre,Average price of one litre of leaded premium petrol in 1995: 5.93 francs.

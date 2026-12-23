@@ -20,3 +20,6 @@
 - oecd.org: automated fetching not allowed.
 - ccomptes.fr: could not be read by the fetcher.
 - assemblee-nationale.fr: budget report for 1999 first opened, later fetches were limited, so not used.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
