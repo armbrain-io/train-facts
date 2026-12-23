@@ -41,7 +41,7 @@ def converted(kind, r, dunit="miles"):
     out = []
     if r.get("distance") and dunit == "miles":
         try:
-            out.append(("distance_converted", f"{float(r['distance'])*1.609344:.1f}", "kilometers"))
+            out.append(("distance_converted", f"{float(r['distance'].replace(',', ''))*1.609344:.1f}", "kilometers"))
         except ValueError:
             pass
     a, cur, per = r.get("amount"), r.get("currency"), r.get("per_unit")
