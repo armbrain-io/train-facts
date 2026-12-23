@@ -1,0 +1,11 @@
+id,field,old value,new value,reason
+ACCT-012-007,record,accounts,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+WAGE-012-011,record,wages,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+WAGE-012-012,record,wages,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+COST-012-011,record,costs,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+COST-012-012,record,costs,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+COST-012-013,record,costs,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+SHIP-012-018,record,shipments,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+SHIP-012-019,record,shipments,removed,the site refused the page fetcher; rows read from it in the browser afterwards were removed
+GAME-NOTE 1960s,what_in_a_game_this_could_become,A change-the-business level: passengers and mail fade while truck trailers and long coal trains grow. Offer volume deals that cut the price per ton. Commuter trains are packed one way in the morning and the other way in the evening. A tiny farm line can live a whole year and keep only $402.,A change-the-business level: passengers and mail fade while truck trailers and long coal trains grow. Offer volume deals that cut the price per ton. Commuter trains are packed one way in the morning and the other way in the evening.,the row it rested on was removed
+GAME-NOTE 1960s,ids_used,RATE-012-003 RATE-012-004 RATE-012-005 RATE-012-010 RATE-012-011 RATE-012-014 RATE-012-015 WAGE-012-003 WAGE-012-005 SHIP-012-007 SHIP-012-009 SHIP-012-014 SHIP-012-015 SHIP-012-017 ACCT-012-003 ACCT-012-005 ACCT-012-007 ACCT-012-016 ACCT-012-017,RATE-012-003 RATE-012-004 RATE-012-005 RATE-012-010 RATE-012-011 RATE-012-014 RATE-012-015 WAGE-012-003 WAGE-012-005 SHIP-012-007 SHIP-012-009 SHIP-012-014 SHIP-012-015 SHIP-012-017 ACCT-012-003 ACCT-012-005 ACCT-012-016 ACCT-012-017,the row it rested on was removed

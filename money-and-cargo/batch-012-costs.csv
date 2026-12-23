@@ -1,0 +1,11 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-012-001,United States,,1955,everyday price,Bread,17.7,US cents,other: pound,"Average shop price across US cities in 1955: bread, 17.7 cents a pound."
+COST-012-002,United States,,1955,everyday price,Hamburger,39.5,US cents,other: pound,"Average shop price across US cities in 1955: hamburger, 39.5 cents a pound."
+COST-012-003,United States,,1955,everyday price,"Milk, fresh (grocery)",21.9,US cents,other: quart,"Average shop price across US cities in 1955: milk, fresh (grocery), 21.9 cents a quart."
+COST-012-004,United States,,1955,everyday price,"Eggs, Grade A, large",60.6,US cents,other: dozen,"Average shop price across US cities in 1955: eggs, grade a, large, 60.6 cents a dozen."
+COST-012-005,United States,,1964,everyday price,"Bread, white",20.7,US cents,other: pound,"Average shop price across US cities in 1964: bread, white, 20.7 cents a pound."
+COST-012-006,United States,,1964,everyday price,Hamburger,49.5,US cents,other: pound,"Average shop price across US cities in 1964: hamburger, 49.5 cents a pound."
+COST-012-007,United States,,1964,everyday price,"Milk, fresh, grocery",47.7,US cents,other: half gallon,"Average shop price across US cities in 1964: milk, fresh, grocery, 47.7 cents a half gallon."
+COST-012-008,United States,,1955,everyday price,Potatoes,56.4,US cents,other: 10 pounds,Average shop price of 10 pounds of potatoes across US cities in 1955: 56.4 cents. By month it went from 52.6 cents in January to 80.9 in May and 44.7 in October.
+COST-012-009,United States,Class I railroads,1950,taxes,Tax accruals,"1,195",million US dollars,year,"Class I railroads are the bigger railroads. Together they owed 1,195 million dollars in taxes for 1950."
+COST-012-010,United States,Class I railroads,1969,taxes,Tax accruals,"1,029",million US dollars,year,"Class I railroads are the bigger railroads. Together they owed 1,029 million dollars in taxes for 1969. Preliminary figure."
