@@ -34,3 +34,6 @@
 - Nothing for 1910 to 1913, and little for 1909.
 - No ticket price between two towns, no published freight tariff, no hours of work, no Mark wages.
 - No water, rails, ties, tolls or insurance costs.
+
+## After the check
+- All 99 records kept; one 4th class fare digit corrected (1.95 to 1.96). `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the fixes.
