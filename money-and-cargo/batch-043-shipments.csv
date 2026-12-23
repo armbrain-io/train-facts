@@ -1,0 +1,18 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-043-001,India,East Indian,1855,,coal,,,Raneegunge,Calcutta,"1,949",pounds sterling,"East Indian Railway receipts from coal in the year to 30 June 1855: £1,949. The page gives no tons."
+SHIP-043-002,India,East Indian,1859,,coal,,,Raneegunge,Calcutta,"71,736",pounds sterling,"East Indian Railway receipts from coal in the year to 30 June 1859: £71,736. The page gives no tons."
+SHIP-043-003,India,Great Indian Peninsula,1868,,sheep,"343,072",head,,,,,Sheep carried by the Great Indian Peninsula line in the year to 30 June 1868.
+SHIP-043-004,India,"Bombay, Baroda, and Central India",1868,,sheep,"196,061",head,,,,,"Sheep carried by the Bombay, Baroda, and Central India line in the year to 30 June 1868."
+SHIP-043-005,India,East Indian,1868,,coal and coke,"261,533",tons,,,,,Coal and coke carried by the East Indian line in the year to 30 June 1868.
+SHIP-043-006,India,Great Indian Peninsula,1868,,coal and coke,"81,079",tons,,,,,Coal and coke carried by the Great Indian Peninsula line in the year to 30 June 1868.
+SHIP-043-007,India,East Indian,1868,,horses,"6,350",head,,,,,Horses carried by the East Indian line in the year to 30 June 1868.
+SHIP-043-008,India,,,,grain,"25,640,720",hundredweight,,,,,"Grain carried on Indian railways 'last year', against 7,460,340 hundredweight five years before. The page does not name the year; the report is for 1876-77. It says famine in Southern India had raised demand."
+SHIP-043-009,India,,,,oil seeds,"11,862,262",hundredweight,,,,,"Oil seeds carried on Indian railways 'last year', against 2,672,640 hundredweight five years before. The page does not name the year; the report is for 1876-77. It says famine in Southern India had raised demand."
+SHIP-043-010,India,All standard and metre gauge railways,1894,,Grain and pulse,"5,994,364",tons,,,"3,75,02,353",Indian rupees,Grain and pulse on Indian railways in 1894.
+SHIP-043-011,India,All standard and metre gauge railways,1894,,Oil-seeds,"2,332,434",tons,,,"1,81,31,090",Indian rupees,Oil-seeds on Indian railways in 1894.
+SHIP-043-012,India,All standard and metre gauge railways,1894,,Opium,"17,071",tons,,,"4,59,540",Indian rupees,Opium on Indian railways in 1894.
+SHIP-043-013,India,All standard and metre gauge railways,1894,,Saltpetre and the like,"82,750",tons,,,"6,56,602",Indian rupees,"Saltpetre, &c on Indian railways in 1894."
+SHIP-043-014,India,All standard and metre gauge railways,1894,,"Silk, raw","3,023",tons,,,"64,133",Indian rupees,"Silk, raw on Indian railways in 1894."
+SHIP-043-015,India,East Indian,1894,,Coal and coke carried for the public and foreign railways,"2,144,227",tons,,,"79,44,220",Indian rupees,Coal and coke carried for the public and foreign railways on the East Indian line in 1894.
+SHIP-043-016,India,East Indian,1894,,Opium,"7,386",tons,,,"1,78,023",Indian rupees,Opium on the East Indian line in 1894.
+SHIP-043-017,India,East Indian,1894,,Lac,"19,617",tons,,,"2,75,590",Indian rupees,Lac on the East Indian line in 1894.

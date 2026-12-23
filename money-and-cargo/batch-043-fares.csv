@@ -1,0 +1,21 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-043-001,India,Great Indian Peninsula,1853,1st class,,,,2,Indian annas,mile,"Great Indian Peninsula Railway, 1st class fare in the 1853 tariff: 2 annas a mile."
+FARE-043-002,India,Great Indian Peninsula,1853,3rd class,,,,3,Indian pies,mile,"Great Indian Peninsula Railway, 3rd class fare in the 1853 tariff: 3 pies a mile."
+FARE-043-003,India,East Indian,1854,1st class,,,,2,Indian annas,mile,"East Indian Railway, 1st class fare in the 1854 tariff: 2 annas a mile."
+FARE-043-004,India,East Indian,1854,3rd class,,,,3,Indian pies,mile,"East Indian Railway, 3rd class fare in the 1854 tariff: 3 pies a mile."
+FARE-043-005,India,Madras,1859,3rd class,,,,2,Indian pies,mile,"Madras Railway, 3rd class fare in the 1859 tariff: 2 pies a mile."
+FARE-043-006,India,East Indian,1869-70,1st class,,,,2.25,British pence,mile,East Indian 1st class fare then in force: 2.25d. a mile (printed as a fraction).
+FARE-043-007,India,East Indian,1869-70,3rd class,,,,0.375,British pence,mile,East Indian 3rd class fare then in force: 0.375d. a mile (printed as a fraction).
+FARE-043-008,India,East Indian,1882,lowest class,,,,2.5,Indian pies,mile,"East Indian lowest class fare cut from 3 pies to 2½ pies a mile during 1882. Passengers in this class rose by 2,877,626 between 1881 and 1884."
+FARE-043-009,India,Eastern Bengal State,1884,intermediate class,,,,4,Indian pies,mile,Eastern Bengal State Railway intermediate class cut from 4½ to 4 pies a mile from 1 July 1884.
+FARE-043-010,India,Tirhoot State,1885,third or lowest class,,,,1.75,Indian pies,mile,Tirhoot State Railway third class cut from 2½ to 1¾ pies a mile. The report calls it a 'very low rate'.
+FARE-043-011,India,All Indian railways,1885,all classes (average per passenger),,,,0.24,British pence,mile,"Average received per passenger per mile on Indian railways in 1885, all classes, converted by the report at 1 rupee = 1s. 6d."
+FARE-043-012,India,East Indian,1894,1st class,,,,18.00,Indian pies,mile,East Indian 1st class fare on 31 December 1894: 18.00 pies a mile.
+FARE-043-013,India,East Indian,1894,lowest class,,,,2.50,Indian pies,mile,"East Indian lowest class fare on 31 December 1894: 2.50 pies a mile. First class cost 18 pies, over seven times as much."
+FARE-043-014,India,Kolar Goldfields,1894,lowest class,,,,1.50,Indian pies,mile,Kolar Goldfields lowest class fare on 31 December 1894: 1.50 pies a mile.
+FARE-043-015,India,Deoghur,1894,lowest class,,,,6.00,Indian pies,mile,Deoghur lowest class fare on 31 December 1894: 6.00 pies a mile. This is more than twice the East Indian lowest class fare.
+FARE-043-016,India,Bengal Dooars,1894,1st class,,,,36.00,Indian pies,mile,Bengal Dooars 1st class fare on 31 December 1894: 36.00 pies a mile. This is twice the East Indian first class fare.
+FARE-043-017,India,Jodhpore-Bickaneer,1894,lowest class,,,,2.00,Indian pies,mile,Jodhpore-Bickaneer lowest class fare on 31 December 1894: 2.00 pies a mile. The line was owned and worked by native states.
+FARE-043-018,India,Bengal-Nágpur,1894,"first class, double journey",Asansol,Nágpur,,78-6-0,INR (Rs a p),other: double journey,"Bengal-Nagpur first class return between Asansol and Nagpur, cut from Rs 88-4-0."
+FARE-043-019,India,Bengal-Nágpur,1894,first class,Asansol,Bhusával,,39-3-0,INR (Rs a p),other: single journey,"Single fare between Asansol and Bhusaval and beyond by the Bengal-Nagpur line, cut from Rs 47-2-0 on 1 December 1894. The same page says the East Indian cut its Howrah to Bombay fares to compete with this line."
+FARE-043-020,India,Bengal-Nágpur,1894,third class (servants only),Asansol,Bhusával,,4-14-6,INR (Rs a p),other: single journey,"Single fare between Asansol and Bhusaval and beyond by the Bengal-Nagpur line, cut from Rs 6-8-0 on 1 December 1894. The same page says the East Indian cut its Howrah to Bombay fares to compete with this line."
