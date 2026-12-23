@@ -57,7 +57,7 @@ def converted(kind, r, dunit="miles"):
         elif per == "other: long ton (2,240 pounds)":
             out.append(("amount_converted", f"{usd/1.0160469088:.3f}", f"{big} per tonne"))
         elif per == "mile":
-            out.append(("amount_converted", f"{float(a)/1.609344:.4g}", f"{cur} per kilometer"))
+            out.append(("amount_converted", format(float(f"{float(a)/1.609344:.4g}"), ".12g"), f"{cur} per kilometer"))
     return out
 
 MONEY_MARKS = ("€","euro","× f","f 0,","руб","коп","rbl","ruble","kop","$","£","¥","元","yuan","rmb","thlr","thaler","sgr","silbergr","sg.","pfennig","pf.","pfg","fl.","gulden","kr.","xr.","kreuzer","mk","lire","fr.","peseta","réis","$","piastre","krone","öre","penni","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael") + ("rand","l. e.","l.e.","/-","mill","₱"," tl","øre","sek")
