@@ -15,7 +15,9 @@
 ## Total checks
 - 1859 receipts: the parts add to £382,025, the page prints £382,425. The 1860 column adds up. Only 1860 was used.
 - 1876: goods and passenger columns add up. The total receipts of the lines add to £8,360,883, the page prints £8,369,883. Total less expenses equals net for each line used.
-- 1894 cargo, all railways: the tons column adds up. For the East Indian, salt prints as 8,801 tons, which cannot be right; the total needs about 288,801, so it was not used. The East Indian earnings column as read adds to Rs 20,000 more than its printed total, so one digit in that column may be misread.
+- 1876, Great Indian Peninsula: passengers, goods and miscellaneous add to £2,236,180, the page prints £2,236,171. Kept as printed.
+- 1894 fares: the last facing page (173) is headed 31st December 1893, but the title leaf, page 171 and the chapter text all say 1894, so 1894 is used.
+- 1894 cargo, all railways: the tons column adds up. For the East Indian, salt prints as 8,801 tons, which cannot be right; the total needs about 288,801, so it was not used. The East Indian earnings column adds up to its printed total, Rs 3,33,08,368 (re-read and re-added by the checker; the first reading was Rs 20,000 out).
 - 1894 cargo, Bengal-Nagpur: the tons column adds up (rows not used in the final set).
 - The daily pay of Lahore fitters in 1893 prints as 0.0, so only the monthly figure is used.
 
@@ -24,3 +26,6 @@
 
 ## Gaps
 - Nothing between 1894 and 1899. No company accounts or cargo tonnages for the 1880s. Hill lines are missing: the Darjeeling line was not in the tables used. No rails, ties, water or tax costs. No newspaper or guide book was opened.
+
+## After the check
+- All 106 records kept; the checker changed quotes, summaries and game notes only. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.

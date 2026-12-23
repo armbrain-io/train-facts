@@ -1,6 +1,6 @@
 id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
 RATE-043-001,India,East Indian,1854,coal,,,,7,Indian pies,other: ton-mile,published,"East Indian Railway goods tariff of 1854: coal at 7 pies a ton a mile. The rate was still in force when the report was written. 1 rupee = 16 annas, 1 anna = 12 pies."
-RATE-043-002,India,East Indian,1854,1st class goods,,,,9,Indian pies,other: ton-mile,published,"East Indian Railway goods tariff of 1854: 1st class goods at 9 pies a ton a mile. The page lists which goods were in each class on a later page, not used here."
+RATE-043-002,India,East Indian,1854,1st class goods,,,,9,Indian pies,other: ton-mile,published,East Indian Railway goods tariff of 1854: 1st class goods at 9 pies a ton a mile.
 RATE-043-003,India,East Indian,1854,5th class goods,,,,2,Indian pies,other: maund-mile,published,East Indian Railway goods tariff of 1854: 5th class goods at 2 pies a maund a mile.
 RATE-043-004,India,Great Indian Peninsula,1853,1st class goods,,,,14,Indian pies,other: ton-mile,published,Great Indian Peninsula Railway goods tariff of 1853: 1st class goods at 14 pies a ton a mile.
 RATE-043-005,India,Great Indian Peninsula,1856,1st class goods,,,,10,Indian pies,other: ton-mile,published,Great Indian Peninsula Railway goods tariff of 1856: 1st class goods at 10 pies a ton a mile. Down from 14 pies in the 1853 tariff.
@@ -23,5 +23,5 @@ RATE-043-021,India,East Indian,1894,"food-grains, extra distance above 450 miles
 RATE-043-022,India,East Indian,1894,"coal, 110 tons and over, distance in excess of 400 miles",,,,2.72,Indian pies,other: ton-mile,published,Coal in lots of 110 tons or more: each mile beyond 400. In force on 31 December 1894.
 RATE-043-023,India,Bengal-Nágpur,1894,"food-grains, over 600 miles",,,,3.02,Indian pies,other: ton-mile,published,"Food grains over 600 miles, against 9.07 pies for 1 to 300 miles. In force on 31 December 1894."
 RATE-043-024,India,Bengal Dooars,1894,food-grains,,,,32.66,Indian pies,other: ton-mile,published,"Food grains on the Bengal Dooars line, against 9.07 pies for the first 100 miles on the East Indian. In force on 31 December 1894."
-RATE-043-025,India,Bhávnagar-Gondal-Junágarh-Porbandar,1894,food-grains,,,,7.00,Indian pies,other: ton-mile,published,Food grains on a line owned and worked by native states. The footnote (k) is on the next page and was not read. In force on 31 December 1894.
+RATE-043-025,India,Bhávnagar-Gondal-Junágarh-Porbandar,1894,food-grains,,,,7.00,Indian pies,other: ton-mile,published,Food grains on a line owned and worked by native states. Includes the Jetalsar-Rájkot Railway (footnote on the next page). In force on 31 December 1894.
 RATE-043-026,India,West of India Portuguese,1894,coal,,,,5.17,Indian pies,other: ton-mile,published,Coal on the line the report lists as a foreign line. In force on 31 December 1894.
