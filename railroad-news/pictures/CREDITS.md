@@ -620,6 +620,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: U.S. National Archives, 64-NA-1-87, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Photograph_of_Freedom_Train_(18898435719).jpg>
   - Saved as: files/26-003-P1 (stories 26-003, 26-004, 26-005)
+- **President Harry S. Truman standing on the rear platform of the presidential train, shaking hands with an unknown man.... - NARA - 199960.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Abbie Rowe, U.S. National Archives, NAID 199960, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:President_Harry_S._Truman_standing_on_the_rear_platform_of_the_presidential_train,_shaking_hands_with_an_unknown_man...._-_NARA_-_199960.jpg>
+  - Saved as: files/26-008-P1 (stories 26-008)
+- **American Freedom Train at Notre Dame, July 1975.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Tim_kd5urs
+  - Credit line: Tim_kd5urs, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:American_Freedom_Train_at_Notre_Dame,_July_1975.jpg>
+  - Saved as: files/26-034-P1 (stories 26-034)
+- **4014 meredith - September 2024.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Mark Loewe
+  - Credit line: Mark Loewe, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:4014_meredith_-_September_2024.jpg>
+  - Saved as: files/26-040-P1 (stories 26-040, 26-041)
+- **Officers Circle (Fort Douglas, Utah) - 23 August 2012.JPG**
+  - License: CC0 1.0
+  - Rights holder: Mangoman88 (rights waived)
+  - Credit line: Mangoman88, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Officers_Circle_(Fort_Douglas,_Utah)_-_23_August_2012.JPG>
+  - Saved as: files/28-029-P1 (stories 28-029)
 - **Fanny Kemble hand-coloured lithograph, 1830s.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -926,12 +950,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: José Demaría López, Mundo Gráfico, 20 March 1912, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gobierno_Canalejas_1912.jpg>
   - Saved as: files/48-005-P1 (stories 48-005)
+- **Estación de Chamberí (13).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Antonio Tajuelo
+  - Credit line: Antonio Tajuelo, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Chamber%C3%AD_(13).jpg>
+  - Saved as: files/49-004-P1 (stories 49-004)
 - **Hendaya - Gare d'Hendaye 1.jpg**
   - License: CC0 1.0
   - Rights holder: Zarateman (rights waived)
   - Credit line: Zarateman, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hendaya_-_Gare_d%27Hendaye_1.jpg>
   - Saved as: files/49-020-P1 (stories 49-020)
+- **Frontal antigua estación de Atocha.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Robot8A
+  - Credit line: Robot8A, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frontal_antigua_estaci%C3%B3n_de_Atocha.jpg>
+  - Saved as: files/49-027-P1 (stories 49-027)
 - **Wien Nordbahnhof Hofwartesaal.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
