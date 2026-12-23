@@ -3,3 +3,231 @@
 ## Setup (2026-12-22 23:13 CST)
 
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-23 01:57 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-16-check.csv. No record was removed.
+- RS-016-015 was not used.
+- Most cars have no picture that may be reused.
+
+## Calls and gaps by record
+
+- RS-016-001: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-001: Build-note leads from the NSRM friends page: interior of ash, oak and black walnut; restored paint light green with red, maroon and gilt; restored seats are period American seats once used in New Zealand cars, so not original to this car.
+- RS-016-001: No source found for length, weight or seats.
+- RS-016-001: Checker: the December 2023 roster failed to load again on 2026-12-23, so survivor facts for the California museum cars rest on the 2020 roster.
+- RS-016-001: searched, none found: underside, drawing, full interior
+- RS-016-002: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-002: Carter Brothers page says the shop opened in 1873 and calls the line the 'Salinas Valley Railroad'; taken as the same railroad because it names Monterey.
+- RS-016-002: The 'two passenger cars' are called coaches in one hobby source and combines in another; only the count is used.
+- RS-016-002: searched, none found: interior, underside, drawing
+- RS-016-003: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-003: Tag one-off not used: the source says only car built by this railroad, not that no similar car existed.
+- RS-016-003: No source found for length, weight or seats.
+- RS-016-003: searched, none found: interior, side, underside, drawing
+- RS-016-003 (pictures): Match rests on the CENTRAL RAILWAY lettering plus the museum roster in the record, which lists Nevada Central coach 3 there.
+- RS-016-004: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-004: Dunscomb roster gives both 57,500 and 57,600 lb as the earlier weight; the first is kept because it is called original.
+- RS-016-004: The scan has no title page; author Dunscomb and year 1980 come from the file name only.
+- RS-016-004: The 1905 rebuild was to combination car 707, renumbered 550 in 1911 (Dunscomb); the museum roster shortens this to 'rebuilt in 1905 as combine 550'.
+- RS-016-004: A second No. 812 was delivered in 1890 according to the uncited chronology; this record is the 1888 car.
+- RS-016-004: 1924 sale price of $3,300.00 is second-hand, so not in price_new. Retirement year 1962 is read from the date column and authority number.
+- RS-016-004: Coach configuration no longer exists: the surviving car is the combine.
+- RS-016-004: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-004 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-005: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-005: Length and weight may be for the car after its 1916 rebuild with steel ends and underframe; the source does not say. Build notes should not call them as-built.
+- RS-016-005: Western Pacific paid Pullman $11,731.00 for it on July 22, 1916: a used price, so not in price_new.
+- RS-016-005: Scan prints the weight as 'I 52 ,800' (poor OCR); read as 152,800.
+- RS-016-005: Museum roster says it was chartered to George Westinghouse.
+- RS-016-005: Dates of sale differ: Dunscomb has a March 15, 1971 purchase by Solano Rail Car Company and Crocker ownership in March 1972; roster says sold 3/1972 to Crocker.
+- RS-016-005: Checker: the weight quote is kept as the scan prints it, I 52 ,800; the value 152,800 lb depends on reading the I as 1.
+- RS-016-005: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-005 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-006: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-006: The present interior is a post-1948 remodel, not the 1905 officer's car.
+- RS-016-006: Adobe page not cited because no publisher is named.
+- RS-016-006: No source found for length, weight or berths.
+- RS-016-006: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-006 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-006 (pictures): The California State Railroad Museum exhibits page has a picture beside its Gold Coast text; it was not viewed closely and its licence is not stated, so it is not listed.
+- RS-016-007: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-007: THIN RECORD: only the museum roster supports it. No openable source for size, seats, weight, number built or body material was found in three searches.
+- RS-016-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-007 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-008: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-008: THIN RECORD: only the museum roster supports it. Facts for No. 2513 were not carried over, because no source opened says No. 2523 was of the same class.
+- RS-016-008: Chair car form no longer exists: converted to combine in 1926.
+- RS-016-008: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-008 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-009: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-009: Two midcontinent.org pages on No. 63 (?p=2313, ?p=2620) returned only site menus.
+- RS-016-009: The page also gives the car's age as a reason it left revenue service.
+- RS-016-009: Colonna was the builder's designer-in-chief from 1885; the source ties him to the ornament, not the whole car.
+- RS-016-009: Build-note leads: 17 movable clerestory windows a side, five double-burner oil ceiling lamps, two car stoves at opposite end corners, 36 in wheels, original 7'0" truck wheelbase, stenciled oak veneer ceiling.
+- RS-016-009: Links moved to museum.midcontinent.org on 2026-12-23: www.midcontinent.org/?p=2583 answered page not found; every quote was found again on the two new addresses in the browser.
+- RS-016-009: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-009 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-009 (pictures): The old address www.midcontinent.org/?p=2583 answered page not found; the same text is at museum.midcontinent.org and the facts now link there. That museum page for No. 63 shows color and older photographs of the car with no licence stated (the history article is marked reproduction prohibited): a lead only, not checked closely and not listed.
+- RS-016-010: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-010: Leonard Seibert (the workman) says the cars entered service in fall 1858; conductor J. L. Barnes dates his first trip to September 1, 1859. Both are recollections printed in 1917.
+- RS-016-010: Barnes's remark that he had to make passengers take off their boots is about riders, not the car, so crew_opinion is blank.
+- RS-016-010: Build-note leads: 14 single-sash windows a side, glass a little over one foot square, cherry interior, plush, box stoves, oil lamps, upper berths hung by ropes and pulleys, no carpet.
+- RS-016-010: searched, none found: front, drawing
+- RS-016-010 (pictures): Pictures from the 1917 book The Story of the Pullman Car are marked DO NOT USE: the photographers are not named, the claim rests on United States publication or a scanning-service tag, and no rights holder states a licence.
+- RS-016-010 (pictures): Project Gutenberg gives no separate address that was seen for the picture, so image_link is the place on the page.
+- RS-016-010 (pictures): The date of the photographs is not given; they may show the car as later kept or restored.
+- RS-016-010 (pictures): view is blank for a square-on side picture: the car has no marked front, so left or right cannot be told.
+- RS-016-011: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-011: Known story in dispute: Husband (1917) says the car was a foot wider and two and a half feet higher than any car then in service, and that platforms and bridges were altered to pass it. Cordery says it was only slightly larger than its companion Pullman cars and calls the platform-shaving story ridiculous. No size is given in the row.
+- RS-016-011: Lincoln's body did not ride in it: Cordery says the president's own car carried the casket all the way.
+- RS-016-011: Husband says plans were completed in 1864 and almost a year was needed to build it; NPS says manufacture was arranged in 1864.
+- RS-016-011: Pullman museum page gives a rounded $20,000.
+- RS-016-011: No opened source gives length, berth count or what became of the car.
+- RS-016-011: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-011 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-011 (pictures): The 1917 Pullman history shows no picture captioned Pioneer in its list of illustrations.
+- RS-016-012: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-012: Width 10 ft per Mid-Continent (build-note lead).
+- RS-016-012: The Pullman museum page wrongly calls it a 'sleeping car devoted to fine cuisine'; other sources say dining car.
+- RS-016-012: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-012 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-012 (pictures): The 1917 Pullman history has a picture captioned One of the first Pullman cars in which meals were served, but it does not name Delmonico, so it is not listed. The two Commons files a Delmonico search returns are an ornate car interior from the same book; no caption shows in the picture itself.
+- RS-016-013: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-013: THIN RECORD: rests on one company history. 'First parlor car' is that book's claim only.
+- RS-016-013: Whether it was built at the Detroit shops is not stated outright.
+- RS-016-013: No railroad, size or seat count found. Build-note lead: chairs 'heavily and richly upholstered and revolved on a swivel'.
+- RS-016-013: searched, none found: side, front, three-quarter, drawing
+- RS-016-013 (pictures): Pictures from the 1917 book The Story of the Pullman Car are marked DO NOT USE: the photographers are not named, the claim rests on United States publication or a scanning-service tag, and no rights holder states a licence.
+- RS-016-013 (pictures): The printed caption does not itself use the name Maritana.
+- RS-016-014: Thin or stored copy: WebFetch served stored copies of most pages with no retrieval date; present-day facts are dated by the source and by the day checked (2026-12-23).
+- RS-016-014: Length over coupler pulling faces is printed in two versions (about 78 ft 6 in and 78 ft 7 in) but the scan's fractions are unreadable, so it is not entered.
+- RS-016-014: The 87-seat figure has its own sentence: 'As built, the 70-foot coaches generally contained 87 seats of the walkover, non-reclining variety.'
+- RS-016-014: Later refits cut seats to between 43 and 68, most to 58.
+- RS-016-014: Build-note leads: 22 windows a side, the inner 20 evenly spaced; trucks 54 ft on centers; truck axle spacing 8 ft (four-wheel) and 11 ft (six-wheel).
+- RS-016-014: Article by John S. Horvath; text says written August 1979. No weight given.
+- RS-016-014: Checker: clerestory roof is supported by the article, "All 70-foot coaches were built with clerostory roofs" (spelled so in the scan).
+- RS-016-014: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-014 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-016: first_built left blank: the newspaper describes the car on 4 August 1830 but does not give a build date.
+- RS-016-016: 'Six at either end' could be read as six at each end; the printed words are kept.
+- RS-016-016: Modern reproductions exist: S. H. Oliver's Smithsonian bulletin (gutenberg.org ebook 51976, fig. 42) captions a 1935 photo 'with modern reproductions of the famous Imlay passenger coaches used on B & O in the 1830's.' Colors of those reproductions are not evidence for 1830.
+- RS-016-016: A second source (Cohen, 1892) says the Ohio had Ross Winans' anti-friction boxes.
+- RS-016-016: CHECK: the railroad rests on 'Cars similar to the above were run upon the Baltimore and Ohio'; the page never says outright that the Ohio itself did.
+- RS-016-016: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-016 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-016 (pictures): The Catskill Archive page cited in the facts has no pictures.
+- RS-016-017: THIN RECORD: no source opened gives builder, seats or dimensions.
+- RS-016-017: The Maryland Center for History page is about a 1927 model by Henry W. Miles and calls the car 'the first passenger service car in the western hemisphere' (its claim, not checked). The West Virginia University page dates its picture of the car 1829; the excursion was in May 1830.
+- RS-016-017: No replica page found on the B&O museum site.
+- RS-016-017: CHECK: kept, because a museum page and the 1830 newspaper account (in Brown) each support a separate fact; still very thin.
+- RS-016-017: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-017 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-017 (pictures): The West Virginia University page cited in the facts (onview.lib.wvu.edu, now sent on to wvhistoryonview.org) showed a security check in the browser; it was left untouched and the picture there was not seen.
+- RS-016-018: The court report and the 1833 report are read as describing the same type: Brown (chapter 19) says the Washington-style car 'resembled three coach bodies combined in one'. The 60 seats are from the 1833 plan, so treat with care.
+- RS-016-018: designer left blank in the row; Cohen credits Ross Winans with the eight-wheel car.
+- RS-016-018: CHECK: compartment tag kept: Brown (ch. 19) says the Washington car was 'divided in the interior into three separate apartments'.
+- RS-016-018: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-018 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-018 (pictures): The 1917 Pullman history (Project Gutenberg 46122, page 12) has an engraving of a bogie car used on the Baltimore & Ohio in 1835. It shows one long single body with end entrances, not three coach bodies, so it was not matched to this record.
+- RS-016-018 (pictures): Commons has a side drawing titled B&O first bogie passenger car 1834 (File:B&O_first_bogie_passenger_car_1834.jpg, from the 1917 Enzyklopaedie des Eisenbahnwesens, tagged public domain), said there to be by Ross Winans. It shows one long flat-sided body with end platforms, 17 window bays and two four-wheel trucks, which does not fit the three-body description, so it is a lead and not listed as this car.
+- RS-016-019: SUBSTITUTE: this slot was meant for another B&O horse-era car; none could be supported.
+- RS-016-019: searched, none found: front, interior, drawing
+- RS-016-019 (pictures): image_link is the page address; the picture file address was not shown.
+- RS-016-019 (pictures): A 1902 magazine picture on Commons found by the same search shows the engine Daniel Nason, not this coach.
+- RS-016-019 (pictures): view is blank for a square-on side picture: the car has no marked front, so left or right cannot be told.
+- RS-016-020: The Henry Ford page says the bodies were swell-sided and hung on leather thoroughbraces. Brown (chapter 34) describes the De Witt Clinton train's coaches but does not name Goold, so it is not used.
+- RS-016-020: The three coaches now with the De Witt Clinton replica at The Henry Ford were made in 1893 by the New York Central; they are not originals.
+- RS-016-020: No seat count or price was found.
+- RS-016-020: CHECK: the Henry Ford page is about the contract, dated 23 April 1831; it shows the cars were ordered, not when they were delivered.
+- RS-016-020: searched, none found: photograph, front, interior
+- RS-016-020 (pictures): Pictures from the 1917 book The Story of the Pullman Car are marked DO NOT USE: the photographers are not named, the claim rests on United States publication or a scanning-service tag, and no rights holder states a licence.
+- RS-016-020 (pictures): Project Gutenberg gives no separate address that was seen for the picture, so image_link is the place on the page.
+- RS-016-020 (pictures): The Henry Ford page cited in the facts shows the paper contract, not a car.
+- RS-016-021: The Pennsylvania Railroad restored the car for the 1893 Chicago exposition, so its present look is a restoration.
+- RS-016-021: 24 bench seats may mean benches, not persons; the page does not say how many people sat on each.
+- RS-016-021: searched, none found: full interior, drawing
+- RS-016-021 (pictures): The public-domain picture is the uploader's own work.
+- RS-016-022: Ringwalt describes the reported first Winans eight-wheel car (a large box with roof seats reached by a ladder) and then says the Columbus came later; Brown (chapter 19) applies the box-and-ladder description to the Columbus itself. The two disagree, so the shape is not entered as a fact.
+- RS-016-022: Richard Imlay's part in this car, suggested in the brief, was not found.
+- RS-016-022: CHECK: 'put into use ... on the 4th of July, 1831' is from the defendants' requested jury instruction, not a finding by the court; the other quotes are the reporter's summary of the evidence.
+- RS-016-022: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-022 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-022 (pictures): The 1834 bogie-car drawing on Commons credited to Winans is a later car than Columbus of 1831, so it is not listed.
+- RS-016-022 (pictures): The Catskill Archive page cited in the facts has no pictures.
+- RS-016-023: The unnamed genealogy page was replaced by a transcription that names its book: A. J. Weise, Troy's One Hundred Years 1789-1889 (1891), pp. 168-169.
+- RS-016-023: No dimensions, seats or price found. 1841 is the maker's start, not a dated car.
+- RS-016-023: 'First' is quoted and applies to that railroad only.
+- RS-016-023: CHECK: maker output for 1850 was thirty passenger-cars of all kinds (Weise); not entered as number_built. No date is given for the Schenectady & Troy cars.
+- RS-016-023: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-023 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-023 (pictures): The one Commons hit (The city of Troy and its vicinity, 1886) is a view of the Gilbert Car Manufacturing Company factory, not a coach.
+- RS-016-024: Sources disagree on the build year: Lincoln Lore gives completion in the third week of May 1864 (scan text garbled as '~lay.'); Trains says 1865. Both kept.
+- RS-016-024: Trucks: Lincoln Lore says four four-wheel trucks (16 wheels) as built, later two; the scan text around it is garbled, so wheel_arrangement is left blank.
+- RS-016-024: Color is uncertain in the source: first maroon, 'probably painted a dark olive color' as funeral coach.
+- RS-016-024: A 2012 author blog (el-hai.com) gives a sale price of $6,850 to the Union Pacific; not cited because it is a personal blog.
+- RS-016-024: searched, none found: interior, drawing
+- RS-016-024 (pictures): P03 is marked DO NOT USE because the licence was set by the editor of an old photograph, not shown to be the rights holder; the untouched original at the Library of Congress would be the one to use.
+- RS-016-024 (pictures): A Missouri History Museum printed copy of the Chicago view is also on Commons; it repeats P02.
+- RS-016-024 (pictures): view is blank for a square-on side picture: the car has no marked front, so left or right cannot be told.
+- RS-016-025: Wikipedia used because nothing better could be opened; it cites J. H. White, The American Railroad Passenger Car, part 2, pp. 471-472.
+- RS-016-025: No dimensions, builder or berth count found.
+- RS-016-025: CHECK: still Wikipedia only: a search and the Linda Hall Library page gave nothing on the Central Pacific cars. The page never prints "United States"; the country rests on the named American railways.
+- RS-016-025: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-025 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-026: This is a private car, not a regular Wagner sleeper; no Wagner sleeper with published dimensions was found.
+- RS-016-026: A partial steel underframe was added about 1915 ('a partial steel underframe was added ca. 1915'), and the galley was changed in the 1930s: the car is not as built.
+- RS-016-026: The society's page contrasts the price with $2,500 for a standard 80-foot car of the era.
+- RS-016-026: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-026 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-026 (pictures): nevadasouthern.com could not be reached by the browser (connection failed). Commons pictures of the same museum yard show other cars.
+- RS-016-027: The brochure says the 12-section, 1-drawing-room steel Jamestown 'was essentially a steel version of Pullman's most common wood car'; it does not state the wooden car's layout, so that is not entered.
+- RS-016-027: The same brochure says over 600 of the best wooden cars were later rebuilt with steel underframes.
+- RS-016-027: No plan number, length or preserved example with a citable page was found.
+- RS-016-027: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-027 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-027 (pictures): Commons has other Pullman interiors (Palmyra, three GN-numbered files, the 1917 book), none shown to be a wooden sleeper of about 1907.
+- RS-016-028: SP 2693 at Campo was built in April 1914 as one of 20 for Texas subsidiaries, after the 1909-1912 group; its length and weight are given as that car's.
+- RS-016-028: Seat plans vary: 2693 is described with 56 walkover seats plus two double seats; the page does not say if these are seats or benches.
+- RS-016-028: Niles Canyon page says some of these coaches lasted until 1968; Travel Town says many ran into the 1970s.
+- RS-016-028: RS-016-008 (SP chair car 2523, 1912) is one individual car of a similar kind; this record is the type.
+- RS-016-028: CHECK: RS-016-008 (SP 2523) is related, not a duplicate: it is a different car from 1949, 2513 and 2693, and no page opened puts it in this group. The Campo page text dates from about 1992, so the present place of 2693 is not freshly confirmed.
+- RS-016-028: searched, none found: front, confirmed interior, drawing
+- RS-016-028 (pictures): A Commons interior titled Niles Canyon Railway Passenger Car (brown) shows an arched-roof car but no number or class, so it is not listed.
+- RS-016-028 (pictures): image_link for P02 is the page address.
+- RS-016-028 (pictures): P01 was built two years after the main 1909-1912 coach order and carries later rebuild lettering.
+- RS-016-029: 'Cars built after 1936 had 76 seats' in the magazine conflicts with its own 1929 end date (perhaps rebuilt cars), so it is not entered.
+- RS-016-029: Prototype cars 1650 and 1651 at the same museum are other classes (P58 for 1651) and are not P70s.
+- RS-016-029: Overall length and weight not found on an allowed source. National Register files for 1650 and 1651 are not digitized.
+- RS-016-029: searched, none found: front, interior, drawing
+- RS-016-029 (pictures): Coach 1006 was built in 1928 (record), so it shows a late car of the class, not a 1907 one.
+- RS-016-029 (pictures): A 1968 New Haven picture on Commons shows Pennsylvania coaches, but the class was not confirmed.
+- RS-016-030: SUBSTITUTE for PRR class B60, which was DROPPED: the only dated facts found are for the B60b of 1925-1930 (Trains magazine), outside 1830-1914, and the earlier B60 has no citable build date.
+- RS-016-030: Recorded mileage printed as 1,100,000 miles. The windows did not lift; the panels between them did. Its original trucks served 28 years, so the 1883 trucks were not original.
+- RS-016-030: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-030 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-030 (pictures): A Harlan and Hollingsworth search returned factory photographs and later cars (1127, 1220, 1525), not the Tioga car.
+- RS-016-030 (pictures): The Catskill Archive page cited in the facts has no pictures.
+- RS-016-031: 1910 is the date of the two surviving cars; the first year of the whole class was not found.
+- RS-016-031: Length not entered: Trains gives 70 feet for the BM70n rebuild only ('baggage-mail, 70 feet long').
+- RS-016-031: Both survivors were rebuilt with a baggage section (1935 and 1937), so neither shows the M70 as built.
+- RS-016-031: The Danbury car is listed as 6563, earlier 5463, first 6507.
+- RS-016-031: searched, none found: as-built side, interior, drawing
+- RS-016-031 (pictures): The car was rebuilt in 1935 and 1953, so the picture does not show the 1910 arrangement.
+- RS-016-031 (pictures): image_link is the full-size address the page links from its small picture; it was opened and viewed.
+- RS-016-032: SUBSTITUTE: Boston & Maine used because no Boston & Albany or New Haven wooden coach had a citable page.
+- RS-016-032: Originally all wood; a steel underframe was added in 1926. Converted to a work-train combine in 1950, so its present form is a restoration.
+- RS-016-032: The article is undated and by the owner; the present location is not confirmed. The author gives his own 1990s costs, not a new price.
+- RS-016-032: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-032 (pictures): A Commons search for Boston & Maine wooden coaches returned other cars (No. 96 at Strasburg) and stations, not No. 1246. The article cited in the facts is a PDF and was not opened in the browser.
+- RS-016-033: Build date and maker are the nomination's estimate ('probably').
+- RS-016-033: As described on the East Broad Top: dark green with red roof, 'EAST BROAD TOP' in orange above the windows, side windows with slightly arched tops. That is not the original owner's look.
+- RS-016-033: Survival is stated as of the nomination, which is not recent.
+- RS-016-033: searched, none found: front, confirmed interior, drawing
+- RS-016-033 (pictures): Two Commons interiors by the same photographer (20060903 15 East Broad Top; 20220914 35 East Broad Top RR) name no car number. The 2006 one was taken within the same minute as P01 and may be coach 8, but that is not proved, so neither is listed.
+- RS-016-034: Shown at the 1907 Master Car Builders' Convention per the brochure. Later renamed Talisman and then Middletown.
+- RS-016-034: 'replaced_by' means the production design that followed, not a replacement in traffic; this car ran for over thirty years.
+- RS-016-034: No length found.
+- RS-016-034: searched, none found: side, front, three-quarter, interior, drawing
+- RS-016-034 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
+- RS-016-034 (pictures): A 1917 picture on Commons shows a modern Pullman steel sleeping car by day, but it does not name Jamestown and is later than this car, so it is not listed.
