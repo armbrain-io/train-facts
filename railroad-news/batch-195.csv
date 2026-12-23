@@ -22,3 +22,20 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 195-021,1965-10-02,day,"Torrington to Barnstaple, Devon",England,,,,daily life,,,,,,,The last timetabled passenger train ran from Torrington to Barnstaple.
 195-022,1982-11-06,day,"Torrington, Devon",England,,,,daily life,,,,,,,A railtour named The Last Train to Torrington made the final passenger trip to the town.
 195-023,1872-03-11,day,Bristol Floating Harbour,England,,,Bristol Harbour Railway,opening,,,,,,,"The Bristol Harbour Railway was formally opened for goods, as a single line laid for both gauges."
+195-024,1986-01-10,day,"Gateshead, County Durham",England,,,,daily life,,,,,,,The last rail traffic ran on the remaining section of the old Bowes colliery line.
+195-025,1861-12-01,day,"Llangollen, Denbighshire",Wales,,,,opening,,,,,,,The railway line to Llangollen was opened for freight.
+195-026,1862-06-02,day,"Llangollen, Denbighshire",Wales,,,,opening,,,,,,,"Passenger trains began running on the Llangollen line, half a year after the freight."
+195-027,1965-01-18,day,"Llangollen, Denbighshire",Wales,,,,daily life,,,,,,,"Passenger trains to Llangollen were withdrawn, part of the wide closures recommended by Dr Richard Beeching."
+195-028,1975-09-13,day,"Llangollen, Denbighshire",Wales,,,,daily life,,,,,,,Volunteers bringing back the Llangollen line held their first public open day.
+195-029,1867-10-01,day,"Wirksworth, Derbyshire",England,,,,opening,,,,,,,"The branch line was opened to Wirksworth, after townspeople had put forward ideas for one since 1835."
+195-030,1981-08-22,day,"Butterley, Derbyshire",England,,,,first run,,,,,,,The first passenger train run by the Butterley railway preservers left at half past eleven in the morning.
+195-031,1960-01-04,day,Northampton to Market Harborough,England,,,,daily life,,,,,,,The line between Northampton and Market Harborough was closed to passengers for the first time. It was to be opened and shut again more than once.
+195-032,1973-08-26,day,Northampton to Market Harborough,England,,,,daily life,,,,,,,The passenger service between Northampton and Market Harborough was withdrawn for good.
+195-033,1981-08-15,day,Northampton to Market Harborough and back,England,,,,daily life,,,,,,The next day the line closed to all traffic.,"A revival group ran a special train to Market Harborough and back, and people gathered at old stations, bridges and crossings to see it. The next day the line closed to all traffic."
+195-034,1995-11-19,day,"Northamptonshire, on the Northampton to Market Harborough line",England,,,,first run,,,,,,,Passengers rode again on a reopened stretch of the old Northampton to Market Harborough line.
+195-035,1981-05-31,day,Paddington to Wallingford,England,,,,daily life,,,,,,,"A special diesel trip called The Wallingford Wake ran from London to Wallingford, and the people riding it formed a society to save the branch."
+195-036,1872-05-01,day,"Buckfastleigh, Devon",England,,,,opening,,,,,,,The branch railway serving Buckfastleigh was opened.
+195-037,1958-11,month,"Buckfastleigh, Devon",England,,,,daily life,,,,,,Freight continued until 1962.,"The branch serving Buckfastleigh closed to passengers, though goods trains carried on until 1962."
+195-038,1971-01,month,"West Somerset line, Somerset",England,,,,daily life,,,,,,,The West Somerset line to Minehead closed at the start of the year.
+195-039,1959-06,month,"Wallingford, Berkshire",England,,,,daily life,,,,,,,Passenger trains to Wallingford stopped running.
+195-040,1976-04,month,"West Somerset line, Somerset",England,,,,opening,,,,,,,Trains began running again on the closed West Somerset line at Easter.
