@@ -24,3 +24,6 @@
 - No site refused the browser. The page fetcher rejected one long Internet Archive search address as too long; a shorter search was used. No human check appeared.
 - HathiTrust, dippam.ac.uk and openknowledge.worldbank.org were not opened.
 - Missing: accounts for single companies (LMS, LNER, Great Western, Southern), small and narrow gauge lines, company accounts for 1914-1918, 1936 and 1938-1947, railway pay after 1925, real ticket prices between named places, the price of locomotive coal per ton, and seasonal swings.
+
+## After the check
+- All 100 records kept; 52 had wording and quote fixes. The 1933-1935 spending lines were added up by the checker and agree. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
