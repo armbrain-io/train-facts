@@ -58,7 +58,7 @@ def converted(kind, r, dunit="miles"):
             out.append(("amount_converted", f"{float(a)/1.609344:.4g}", f"{cur} per kilometer"))
     return out
 
-MONEY_MARKS = ("€","euro","× f","f 0,","руб","коп","rbl","ruble","kop","$","£","¥","元","yuan","rmb","thlr","thaler","sgr","silbergr","sg.","pfennig","pf.","pfg","fl.","gulden","kr.","xr.","kreuzer","mk","lire","fr.","peseta","réis","$","piastre","krone","öre","penni","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael") + ("rand","l. e.","l.e.","/-","mill")
+MONEY_MARKS = ("€","euro","× f","f 0,","руб","коп","rbl","ruble","kop","$","£","¥","元","yuan","rmb","thlr","thaler","sgr","silbergr","sg.","pfennig","pf.","pfg","fl.","gulden","kr.","xr.","kreuzer","mk","lire","fr.","peseta","réis","$","piastre","krone","öre","penni","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael") + ("rand","l. e.","l.e.","/-","mill","₱"," tl")
 
 CHECKED = ("year","amount","distance","railroad","cargo","from_place","to_place","job","class","item","quantity","revenue",
            "freight_revenue","passenger_revenue","operating_cost","net_result","passengers_carried","freight_carried","route_length","hours_worked")
