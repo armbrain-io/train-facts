@@ -2,16 +2,16 @@ id,country,railroad,year,kind,item,amount,currency,per_unit,summary
 COST-022-001,Britain,British railways,1891,taxes,"rates and taxes, all companies","2,246,000",British pounds,year,"Total paid by the railways in local rates and taxes, in round thousands as printed."
 COST-022-002,Britain,British railways,1901,taxes,"rates and taxes, all companies","3,980,000",British pounds,year,"Total paid by the railways in local rates and taxes, in round thousands as printed."
 COST-022-003,Britain,British railways,1902,taxes,"rates and taxes, all companies","4,227,000",British pounds,year,"Total paid by the railways in local rates and taxes, in round thousands as printed."
-COST-022-004,Britain,British railways,1891,fuel,locomotive power,9.45,British pence,other: train-mile,"All locomotive power, not coal alone. The book blames dear coal most: it says railways spent twice as much on fuel in 1901 as in 1896."
-COST-022-005,Britain,British railways,1901,fuel,locomotive power,11.75,British pence,other: train-mile,"All locomotive power, not coal alone. The book blames dear coal most: it says railways spent twice as much on fuel in 1901 as in 1896."
-COST-022-006,Britain,Lynton and Barnstaple Railway,1899,taxes,rates and taxes,99,British pounds,year,Local rates and taxes on 19 miles of line. The passenger duty to the government is a separate column.
-COST-022-007,Britain,Mawddwy Railway,1899,taxes,rates and taxes,56,British pounds,year,Local rates and taxes on 7 miles of line. The passenger duty to the government is a separate column.
-COST-022-008,Britain,Metropolitan Railway,1899,taxes,rates and taxes,"51,354",British pounds,year,Local rates and taxes on 73 miles of line. The passenger duty to the government is a separate column.
-COST-022-009,Britain,Midland Railway,1899,taxes,rates and taxes,"344,825",British pounds,year,"Local rates and taxes on 1,431 miles of line. The passenger duty to the government is a separate column."
+COST-022-004,Britain,British railways,1891,,locomotive power,9.45,British pence,other: train-mile,"All locomotive power, not coal alone, so the kind is left empty. The book blames dear coal most: it says railways spent twice as much on fuel in 1901 as in 1896."
+COST-022-005,Britain,British railways,1901,,locomotive power,11.75,British pence,other: train-mile,"All locomotive power, not coal alone, so the kind is left empty. The book blames dear coal most: it says railways spent twice as much on fuel in 1901 as in 1896."
+COST-022-006,Britain,Lynton and Barnstaple Railway,1899,taxes,rates and taxes,99,British pounds,year,Local rates and taxes on 19 miles of line. Government duty is a separate column.
+COST-022-007,Britain,Mawddwy Railway,1899,taxes,rates and taxes,56,British pounds,year,Local rates and taxes on 7 miles of line. Government duty is a separate column.
+COST-022-008,Britain,Metropolitan Railway,1899,taxes,rates and taxes,"51,354",British pounds,year,Local rates and taxes on 73 miles of line. Government duty is a separate column.
+COST-022-009,Britain,Midland Railway,1899,taxes,rates and taxes,"344,825",British pounds,year,"Local rates and taxes on 1,431 miles of line. Government duty is a separate column."
 COST-022-010,Britain,,1892,everyday price,"household bread, London",6.23,British pence,other: 4 lb,Average shop price in London for the year.
 COST-022-011,Britain,,1895,everyday price,"household bread, London",5.08,British pence,other: 4 lb,Average shop price in London for the year.
 COST-022-012,Britain,,1898,everyday price,"household bread, London",6.02,British pence,other: 4 lb,Average shop price in London for the year.
 COST-022-013,Britain,,1905,everyday price,"household bread, Edinburgh",6.00,British pence,other: 4 lb,Average shop price in Edinburgh for the year.
 COST-022-014,Britain,,1894,everyday price,British wheat,22 10,GBP (s d),other: quarter,Average price for the year in Great Britain. Printed as shillings and pence.
 COST-022-015,Britain,,1898,everyday price,British wheat,34 0,GBP (s d),other: quarter,Average price for the year in Great Britain. Printed as shillings and pence.
-COST-022-016,Britain,,1891,everyday price,"household coal at retail, Scotland, during the railway strike",40s,GBP (s d),ton,Price reached when the strike stopped coal trains in a hard winter; before that it was under 20s. Stocks in Glasgow ran out and works closed.
+COST-022-016,Britain,,1891,everyday price,"coal at retail, Scotland, during the railway strike",40s,GBP (s d),ton,Price reached when the strike stopped coal trains in a hard winter; before that it was under 20s. Stocks in Glasgow ran out and works closed.
