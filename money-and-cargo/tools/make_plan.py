@@ -44,6 +44,40 @@ assert len(P) == 60, len(P)
 order = [1,19,39,46,44,28,51,15,42,30,7,54,2,3,4,5,6,8,9,10,25,33,35,36,38,52,49,16,41,43,56,57,58,59,60,55,14,20,31,27,50,40]
 order += [n for n in range(1,61) if n not in order]
 rank = {n: i+1 for i, n in enumerate(order)}
+# Batches 61 on (decided Dec 23): best leads and thinnest countries first. They may share years with
+# earlier batches; the rule against repeating a railway, year and item still applies.
+EXTRA = [
+    ("Russian Empire", 1837, 1917, "leads from batch 054"),
+    ("Austria-Hungary", 1837, 1918, "leads from batch 036"),
+    ("Portugal", 1856, 2026, ""),
+    ("Poland, Czechoslovakia and Hungary", 1919, 1989, ""),
+    ("Turkey, Persia and the Middle East", 1856, 2026, "leads from batch 060"),
+    ("Romania, Bulgaria, Yugoslavia and Greece", 1860, 1989, ""),
+    ("Switzerland, Denmark and Finland", 1845, 1990, "leads from batch 055"),
+    ("Spain", 1848, 1935, "thin before 1910"),
+    ("Soviet Union", 1917, 1991, "leads from batch 054"),
+    ("Taiwan, Pakistan and Bangladesh", 1890, 2026, ""),
+    ("Brazil and the rest of Latin America (not Mexico or Argentina)", 1880, 1980, "thin countries"),
+    ("Canada", 1900, 1969, "thin decades"),
+    ("United States", 1900, 1939, "missing wages and fares"),
+    ("Unusual cargo worldwide", 1830, 2026, ""),
+    ("Australia", 1900, 1989, "Bureau of Statistics yearbooks, after the site returns on 3 January 2027"),
+    ("United States", 2000, 2026, "thin decades"),
+    ("Britain", 1990, 2026, "thin decades"),
+    ("France", 1950, 2001, "thin decades"),
+    ("Japan", 1872, 1919, "leads from batches 038 and 039"),
+    ("Italy", 1950, 2020, "thin decades"),
+    ("Netherlands", 1900, 1990, "thin decades"),
+    ("Korea, Siam, Indochina, Dutch East Indies and Philippines", 1890, 1980, "thin countries"),
+    ("India and China", 1900, 1980, "missing wages"),
+]
+for r, a, b, sc in EXTRA:
+    add(r, a, b, sc)
+    order.append(len(P))
+# Australia waits for the Bureau of Statistics site, so it runs last of these
+later = [i + 1 for i, row in enumerate(P) if "3 January" in row[3]]
+order = [n for n in order if n not in later] + later
+rank = {n: i+1 for i, n in enumerate(order)}
 here = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(here, "..", "plan.csv"), "w", newline="") as f:
     w = csv.writer(f, lineterminator="\n")

@@ -1,0 +1,7 @@
+# Batches 61 and up (decided December 23, 2026)
+
+- All 60 planned batches are checked and done. There are about 470 leads in the leads files.
+- Ranking used: first the leads and countries with no rows or very few (Portugal, central and eastern Europe, the Balkans, Persia and the Middle East, Taiwan, Pakistan), then rich leads already found (Russia, Austria-Hungary, Switzerland and Finland), then thin decades, missing wages and unusual cargo.
+- Batches 61 to 83 are in `plan.csv`. They run in number order, except Australia, which waits until the Bureau of Statistics site returns (January 3, 4 pm Central).
+- These batches may cover the same years as earlier ones. The rule against repeating a railway, year and item still applies.
+- Later, if time remains: recheck the earliest batches (001 to 010), which were built before the quote rules were tightened.

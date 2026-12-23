@@ -59,3 +59,26 @@ batch,country_or_region,from_year,to_year,scope,run_order
 058,South Africa,1860,2026,,33
 059,Africa outside South Africa,1854,2026,,34
 060,"Rest of Asia (Ceylon, Southeast and West Asia, Korea)",1856,2026,,35
+061,Russian Empire,1837,1917,leads from batch 054,61
+062,Austria-Hungary,1837,1918,leads from batch 036,62
+063,Portugal,1856,2026,,63
+064,"Poland, Czechoslovakia and Hungary",1919,1989,,64
+065,"Turkey, Persia and the Middle East",1856,2026,leads from batch 060,65
+066,"Romania, Bulgaria, Yugoslavia and Greece",1860,1989,,66
+067,"Switzerland, Denmark and Finland",1845,1990,leads from batch 055,67
+068,Spain,1848,1935,thin before 1910,68
+069,Soviet Union,1917,1991,leads from batch 054,69
+070,"Taiwan, Pakistan and Bangladesh",1890,2026,,70
+071,Brazil and the rest of Latin America (not Mexico or Argentina),1880,1980,thin countries,71
+072,Canada,1900,1969,thin decades,72
+073,United States,1900,1939,missing wages and fares,73
+074,Unusual cargo worldwide,1830,2026,,74
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",83
+076,United States,2000,2026,thin decades,75
+077,Britain,1990,2026,thin decades,76
+078,France,1950,2001,thin decades,77
+079,Japan,1872,1919,leads from batches 038 and 039,78
+080,Italy,1950,2020,thin decades,79
+081,Netherlands,1900,1990,thin decades,80
+082,"Korea, Siam, Indochina, Dutch East Indies and Philippines",1890,1980,thin countries,81
+083,India and China,1900,1980,missing wages,82
