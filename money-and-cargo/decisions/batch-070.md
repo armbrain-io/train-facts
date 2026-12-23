@@ -18,7 +18,8 @@ See the CSV files for the records. Sources were opened on 2026-12-23.
 - The Pakistan Eastern Railway pay figure has no year in its own sentence, so year is empty.
 - Freight rate rows are averages earned per ton-mile, not published rates.
 - Bangladesh Railway revenue is operating income (Subtotal A); state payments for public service duties are only in the summary.
-- The 1964 Taiwan column was read from a smaller picture than the others; its revenue, expense and net income lines all add up.
+- The 1964 Taiwan column was reread zoomed by the checker and matches; its revenue, expense and net income lines all add up.
+- The Taiwan cargo table (West Line) prints no year, so its seven rows have an empty year.
 - The build ran through a small script outside the repo that adds "(Tk" to the list of currency marks. The shared tool was not changed.
 
 ## Totals that do not match
@@ -37,3 +38,7 @@ See the CSV files for the records. Sources were opened on 2026-12-23.
 ## Gaps
 - No British-era North Western or Eastern Bengal Railway rows. No fares for Pakistan or Bangladesh. No camphor. Nothing for Taiwan from 1906 to 1958 or after 1964, and nothing after 2020 for any country.
 - The Pakistan yearbook's cargo table (p. 444) prints no unit on its page, so it was not used.
+
+## After the check
+- 109 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+- documents1.worldbank.org (the Bank's own documents site) is used here: it served these reports with no block. It is a different site from openknowledge.worldbank.org, which showed a bot trap in an earlier batch and was not opened.
