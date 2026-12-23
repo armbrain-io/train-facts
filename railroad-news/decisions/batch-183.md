@@ -56,3 +56,7 @@ Records rest on museum web pages unless a report is listed.
 - no report from the time found: 183-039
 - 183-039: That the money was in the express car is not in the part read.
 - no report from the time found: 183-040
+
+## Check, 2026-12-23 just after midnight CST
+- All 40 records checked against their cited pages (17 pages reopened through the web reader, which summarizes; short quotes confirmed).
+- 21 records fixed (see batch-183-check.csv). Kansas reports are reprints; 183-030 issue date removed.

@@ -1,0 +1,82 @@
+id,field,old value,new value,reason
+183-002,headline_ideas,"Students Set Out to Buy a Railroad (new); Class Project Has 13 Miles of Track (new); Conrail, Meet the Kids (new)","Students Set Out to Buy a Railroad (new); Clinton Students Want the Line (new); Conrail, Meet the Kids (new)",class project and mileage not on the page
+183-003,headline_ideas,Dillinger Gang Takes the Train (new); Pierpont and Pals Ride East in Irons (new); Tucson Sees Off Its Worst Guests (new),Dillinger Gang Takes the Train (new); Pierpont and Pals Ride East (new); Tucson Sees Off Its Worst Guests (new),irons not stated
+183-005,headline_ideas,Pensacola to Jacksonville by Rail (new); Florida Tied Together at Last (new); No More Going by Boat (new),Pensacola to Jacksonville by Rail (new); Florida Tied Together at Last (new); Through Trains to Jacksonville (new),boats not stated
+183-006,summary,The railroad depot at Milton burned down. A new one went up on the same spot and opened in 1909; it is now the museum.,The railroad depot at Milton burned down. A new one went up on the same spot and opened in 1909.,museum use not on the cited page
+183-006,event_type,wreck,daily life,a depot fire is not a wreck
+183-006,headline_ideas,Milton Depot in Ashes (new); Nothing Left but the Platform (new); Town Waits for a New Station (new),Milton Depot in Ashes (new); Fire Takes Milton Station (new); Town Waits for a New Station (new),platform not stated
+183-007,summary,The Southern Pacific closed its little wooden depot at Goleta and nailed boards over the windows. It had stood since 1901.,The Southern Pacific closed its depot at Goleta and boarded it up. It had been built in 1901.,wood and windows not stated
+183-007,headline_ideas,"Goleta Depot Boarded Up (new); Seventy-Two Years, Then Plywood (new); Southern Pacific Shuts the Door (new)","Goleta Depot Boarded Up (new); Seventy-Two Years, Then Boards (new); Southern Pacific Shuts the Door (new)",plywood not stated
+183-008,summary,"The old Goleta depot took a ride of its own, creeping over a freeway bridge on the back of a truck. Its friends were moving it to a new home to make it a museum.","The old Goleta depot crossed the Fairview Avenue freeway overpass on its way to a new home, where it became a museum.",page does not say it rode on a truck
+183-009,summary,"Sugar plantation engine No. 6, which had been headed for the scrap heap, was hauled across Oahu on a company trailer. A new club of railroad fans was looking after her.","Sugar plantation engine No. 6, which the company had planned to scrap, was hauled across Oahu to Lualualei on a company trailer instead.","the rail fans' chapter was chartered later, in October 1971"
+183-011,summary,Floodwater ran through Johnstown again and the inclined railway hauled people up out of its reach. It was what the hill railway could do that the streets could not.,Floodwater ran through Johnstown again and the inclined railway carried people up out of its reach.,cut filler
+183-013,summary,"With freight falling off, the Arcade and Attica fired up a second-hand steam engine and took reporters for a ride. The public followed in August, 17,000 of them in 27 days.","With freight falling off, the Arcade and Attica ran an inaugural steam train for railroad officials and the press. The public followed in August, 17,000 of them in a 27-day season.",second-hand engine not on the page
+183-016,summary,"The first train reached Boyertown four hours late, to gunfire, drinking and a great crush of people. A newspaper joked that silk hats had been martyred in the welcome.","The first train reached Boyertown four hours late, to gunfire and drinking. A newspaper joked that silk hats had been martyred in the welcome.",crush of people not confirmed
+183-016,headline_ideas,Four Hours Late and Nobody Cared (new); Silk Hats Suffer at Boyertown (new); First Train Met With Guns and Whiskey (new),Four Hours Late and Nobody Cared (new); Silk Hats Suffer at Boyertown (new); First Train Met With Gunfire (new),whiskey not named
+183-018,summary,Streetcars started running on all three of Fort Collins's new lines. The town had never had electric cars before that winter.,Streetcars began running on all three of Fort Collins's new lines.,page does not say the town never had electric cars
+183-019,how_it_ended,The city bought the lines in 1919 and ran small one-man cars.,"Citizens voted to keep the system, and the city ordered new Birney cars.",page does not say one-man cars
+183-021,summary,"The first train rolled into North Platte, a town that had arrived on wheels itself. The builders and their camp settled in there for the winter.","The first train entered the end-of-track camp at North Platte, one of the places known as Hell on Wheels.",page does not say the town arrived on wheels or that builders wintered there
+183-021,what_was_known_that_day,The end of track was at North Platte and would stay until spring.,The first train had come in to the end of the track.,winter stay not quoted
+183-021,headline_ideas,First Train at North Platte (new); A Town on Wheels Stops for the Winter (new); End of Track Until Spring (new),First Train at North Platte (new); Hell on Wheels Gets a Train (new); End of Track Until Spring (new),winter stop not quoted
+183-021,headline_ideas,First Train at North Platte (new); Hell on Wheels Gets a Train (new); End of Track Until Spring (new),First Train at North Platte (new); Hell on Wheels Gets a Train (new); End of Track Reaches North Platte (new),spring not stated
+183-022,summary,A Red Cross canteen for soldiers opened at the North Platte freight house. It closed the next year; the town would do it all again in 1941.,A Red Cross canteen began working out of the North Platte freight house. It stopped the next year; the town started another in 1941.,page does not say whom it served
+183-022,what_was_known_that_day,Troops passing through now had something to eat.,A canteen was at work at the freight house.,troops not stated
+183-022,headline_ideas,Coffee for the Doughboys at North Platte (new); Red Cross Sets Up at the Freight House (new); Troop Trains Fed Here (new),Red Cross Canteen Opens at North Platte (new); Red Cross Sets Up at the Freight House (new); Freight House Turns Canteen (new),soldiers and coffee not stated
+183-023,event_type,wreck,daily life,a building fire is not a wreck
+183-025,summary,The Cedar Rapids and Missouri River became the first railroad to reach Council Bluffs from the east. The Union Pacific was already building west from the other side of the river.,The Cedar Rapids and Missouri River became the first railroad to reach Council Bluffs from the east.,Union Pacific sentence not on the cited page
+183-030,event_date,1867-10-28,1867-10-29,article says track-laying was completed on October 29
+183-030,summary,Track-layers put rails across a temporary bridge over the Kaw at Lawrence. An engine could now cross to the south side for the first time.,Track-layers finished laying rails across a temporary bridge over the Kaw at Lawrence.,'for the first time' not stated
+183-030,first_reported,"1867-10-29, Kansas Daily Tribune",,the article does not give the date of the issue quoted
+183-030,report print_date,1867-10-29,,issue date of the quoted item not given
+183-034,summary,"A brass cannon and seven boxes of army muskets turned up in the freight house at Burlington, on their way to the fight over Kansas. A paper wondered aloud whether they were the ones stolen in Ohio.","A new six-pounder cannon and seven boxes of army muskets turned up in the freight house at Burlington, on their way to the fight over Kansas. A paper wondered aloud whether they were the ones stolen in Ohio.","the brass gun was the one reported stolen, not the one seen"
+183-036,summary,"A crowd went down to Topeka's depot to gape at 76 Sioux delegates, Spotted Tail and Red Dog among them, and was let down to find them in ordinary clothes. The train was an hour late and they had their dinner at the depot.","A crowd went down to Topeka's depot to see 76 people of a Sioux delegation, Spotted Tail and Red Dog among them, expecting war costume. The train was about an hour late and the delegates had their dinner at the depot.",page does not describe what they wore
+183-036,headline_ideas,"Spotted Tail Dines at the Depot (new); Crowd Came for War Paint, Went Home Without It (new); Seventy-Six for Dinner at Topeka (new)",Spotted Tail Dines at the Depot (new); Crowd Turns Out to See the Delegation (new); Seventy-Six for Dinner at Topeka (new),what they wore is not described
+183-039,what_was_known_that_day,The train had been stopped and the express car emptied.,"The train had been robbed of $40,000.",express car not stated
+183-040,what_was_known_that_day,Gregory was badly hurt and the tramp was being sought.,Gregory was badly hurt.,search for the tramp not stated
+183-030,fact event_date,1867-10-28,1867-10-29,article date
+183-017,record,,added quote for summary,supporting words found on recheck
+183-021,record,,added quote for summary,supporting words found on recheck
+183-022,record,,added quote for how_it_ended,supporting words found on recheck
+183-027,record,,added quote for summary,supporting words found on recheck
+183-028,record,,added quote for summary,supporting words found on recheck
+183-029,record,,added quote for summary,supporting words found on recheck
+183-001,record,,ok,cited page reopened 2026-12-23
+183-002,record,,fixed,cited page reopened 2026-12-23
+183-003,record,,fixed,cited page reopened 2026-12-23
+183-004,record,,ok,cited page reopened 2026-12-23
+183-005,record,,fixed,cited page reopened 2026-12-23
+183-006,record,,fixed,cited page reopened 2026-12-23
+183-007,record,,fixed,cited page reopened 2026-12-23
+183-008,record,,fixed,cited page reopened 2026-12-23
+183-009,record,,fixed,cited page reopened 2026-12-23
+183-010,record,,ok,cited page reopened 2026-12-23
+183-011,record,,fixed,cited page reopened 2026-12-23
+183-012,record,,ok,cited page reopened 2026-12-23
+183-013,record,,fixed,cited page reopened 2026-12-23
+183-014,record,,ok,cited page reopened 2026-12-23
+183-015,record,,ok,cited page reopened 2026-12-23
+183-016,record,,fixed,cited page reopened 2026-12-23
+183-017,record,,ok,cited page reopened 2026-12-23
+183-018,record,,fixed,cited page reopened 2026-12-23
+183-019,record,,fixed,cited page reopened 2026-12-23
+183-020,record,,ok,cited page reopened 2026-12-23
+183-021,record,,fixed,cited page reopened 2026-12-23
+183-022,record,,fixed,cited page reopened 2026-12-23
+183-023,record,,fixed,cited page reopened 2026-12-23
+183-024,record,,ok,cited page reopened 2026-12-23
+183-025,record,,fixed,cited page reopened 2026-12-23
+183-026,record,,ok,cited page reopened 2026-12-23
+183-027,record,,ok,cited page reopened 2026-12-23
+183-028,record,,ok,cited page reopened 2026-12-23
+183-029,record,,ok,cited page reopened 2026-12-23
+183-030,record,,fixed,cited page reopened 2026-12-23
+183-031,record,,ok,cited page reopened 2026-12-23
+183-032,record,,ok,cited page reopened 2026-12-23
+183-033,record,,ok,cited page reopened 2026-12-23
+183-034,record,,fixed,cited page reopened 2026-12-23
+183-035,record,,ok,cited page reopened 2026-12-23
+183-036,record,,fixed,cited page reopened 2026-12-23
+183-037,record,,ok,cited page reopened 2026-12-23
+183-038,record,,ok,cited page reopened 2026-12-23
+183-039,record,,fixed,cited page reopened 2026-12-23
+183-040,record,,fixed,cited page reopened 2026-12-23
