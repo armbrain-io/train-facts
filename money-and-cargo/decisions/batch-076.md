@@ -9,7 +9,6 @@ Adds to batches 013 and 018. No railway, year and item is repeated.
 - Alaska Railroad: annual reports for 2005 and 2024, freight tariffs 3001-E and 4105-AJ (both effective January 1, 2026), and a notice of proposed fares for summer 2017.
 - South Shore Line fare table of July 1, 2025.
 - Bureau of Labor Statistics, wages of locomotive engineers, May 2023. Railroad Retirement Board, Table D5, 2013.
-- Tennessee Department of Transportation short line study, page 22, for ties and rail.
 - Amtrak ridership table for fiscal 2019.
 
 ## Choices
@@ -17,7 +16,6 @@ Adds to batches 013 and 018. No railway, year and item is repeated.
 - Income per car is an average, never a posted price. Tariff rates are published rates.
 - The 2017 Alaska fares come from a notice that proposes them. Every summary says so. Whether they were adopted was not checked.
 - The South Shore table prints no money sign, so the currency field is empty.
-- The Tennessee tie, rail and scrap prices carry no date, so the year is empty. The same page says both that tie disposal is left out of the estimate and that the bid price includes it.
 - The inside pages of tariff 3001-E are headed 3001-D. The title page says 3001-E and every page read says effective January 1, 2026.
 - Alaska rates from Seattle: the routing pages of the tariff were not read, so the summaries do not say how the cars travel.
 - Union Pacific prints no expense total in the pages read, so running cost is empty and operating income is in the summary.
@@ -38,4 +36,14 @@ All agree: Union Pacific cars and income by quarter and by cargo (2013, 2014); B
 
 ## Gaps
 
-No everyday prices, no short line income per carload after 2001, no Class I totals after 2009.
+No everyday prices, no tie or rail prices, no short line income per carload after 2001, no Class I totals after 2009.
+
+## After the independent check
+
+- Removed COST-076-008, 009 and 010 (Tennessee tie, rail and scrap prices): tn.gov refused the browser (403) on the recheck.
+- Union Pacific's coal group includes petroleum coke; the summaries now say so.
+- Neither the South Shore Line fare table nor Railroad Retirement Board Table D5 prints the name of the country. The money for South Shore stays empty.
+- All changes are in batch-076-check.csv.
+
+## After the check
+- 92 records kept, 3 removed (the source refused the checker). `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
