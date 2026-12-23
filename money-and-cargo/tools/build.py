@@ -58,6 +58,8 @@ def converted(kind, r, dunit="miles"):
             out.append(("amount_converted", f"{float(a)/1.609344:.4g}", f"{cur} per kilometer"))
     return out
 
+MONEY_MARKS = ("€","euro","× f","f 0,","руб","коп","rbl","ruble","kop","$","£","¥","元","yuan","rmb","thlr","thaler","sgr","silbergr","sg.","pfennig","pf.","pfg","fl.","gulden","kr.","xr.","kreuzer","mk","lire","fr.","peseta","réis","$","piastre","krone","öre","penni","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael") + ("rand",)
+
 CHECKED = ("year","amount","distance","railroad","cargo","from_place","to_place","job","class","item","quantity","revenue",
            "freight_revenue","passenger_revenue","operating_cost","net_result","passengers_carried","freight_carried","route_length","hours_worked")
 NUMERIC = ("year","amount","distance","quantity","revenue","freight_revenue","passenger_revenue","operating_cost","net_result",
@@ -108,14 +110,15 @@ def main():
             if c in ("id", "summary") or r[c] == "":
                 continue
             choices = [own[c]] if c in own else ([row_quote, ctx] if c in ("amount", "year", "distance") else [ctx, row_quote])
+            if c == "currency" and c not in own:
+                choices = sorted([row_quote, ctx], key=lambda q: not any(m in q.lower() for m in MONEY_MARKS))
             quote = next((q for q in choices if c not in CHECKED or holds(q, c, r[c]) or (c in own and fields.get("_words"))), None)
             if quote is None:
                 problems.append(f"{rid}: no quote holds {c}={r[c]}")
                 continue
             if len(quote.split()) >= 40:
                 problems.append(f"{rid}: {c} quote too long")
-            if c == "currency" and not any(m in (ctx + " " + row_quote + " " + quote).lower() for m in
-                    ("€","euro","× f","f 0,","руб","коп","rbl","ruble","kop","$","£","¥","元","yuan","rmb","thlr","thaler","sgr","silbergr","sg.","pfennig","pf.","pfg","fl.","gulden","kr.","xr.","kreuzer","mk","lire","fr.","peseta","réis","$","piastre","krone","öre","penni","cent","dollar","rs","rupee","anna","pie","penc","shilling","s.","d.","franc","mark","yen","sen","rin","円","銭","lira","peso","rouble","ruble","florin","crown","kreuz","gulden","real","reis","tael")):
+            if c == "currency" and not any(m in (ctx + " " + row_quote + " " + quote).lower() for m in MONEY_MARKS):
                 problems.append(f"{rid}: quotes do not show the currency {r[c]}")
             facts.append({"id": rid, "field": c, "value": r[c], "unit": unit_for.get(c, ""), "year": r["year"],
                           "source_link": fields.get("_l", {}).get(c, link), "source_type": stype, "exact_quote": quote,
