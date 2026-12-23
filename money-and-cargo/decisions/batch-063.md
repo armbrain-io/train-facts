@@ -3,7 +3,7 @@
 98 records before checking: 29 rates, 24 fares, 0 wages, 13 costs, 24 accounts, 8 shipments, plus 7 game notes.
 
 ## Sources used
-- Gazeta dos Caminhos de Ferro (Lisbon railway magazine), read page by page from the scans on cp.pt, the site of the national railway CP. Pages in the 1888 and 1900 volumes carry CP's own archive or museum stamps, so these are taken to be CP's own copies, not copies of the Lisbon newspaper library's scans. Issues 6, 8 and 10 (1888), 289, 295, 296, 298, 300, 302, 303 and 312 (1900), 774 and 778 (1920), 1094 (1933). The 1888 issues have the official tariff sheets bound in at the end.
+- Gazeta dos Caminhos de Ferro (Lisbon railway magazine), read page by page from the scans on cp.pt, the site of the national railway CP. Several 1888 and 1900 pages carry CP's own archive or museum stamps on the paper. The checker saw no mark of the Lisbon newspaper library on any cited page. No page says who made the scans, and the source type says so. Issues 6, 8 and 10 (1888), 289, 295, 296, 298, 300, 302, 303 and 312 (1900), 774 and 778 (1920), 1094 (1933). The 1888 issues have the official tariff sheets bound in at the end.
 - CP annual report for 2024 (p. 31-32) and CP fare lists valid from 1 January 2026, opened on 23 December 2026.
 
 ## Choices
@@ -18,7 +18,7 @@
 - Companhia Nacional 1919: receipts and costs are the magazine's corrected figures (with the surcharge share and staff allowances).
 
 ## Checks and mismatches
-- Added up: receipts less costs for 1883-1887, 1898, 1899 and 1919; the cost chapters of 1899 (57:222$500); the 1932 and 1931 receipts; passengers and tons by line for 1899, 1918 and 1919; the CP 2024 tables. All match, except as below.
+- Added up: receipts less costs for 1883-1887, 1898, 1899 and 1919; the cost chapters of 1899 (57:222$500); the 1932 receipts and the 1931 Tâmega receipts; passengers and tons by line for 1899, 1918 and 1919; the CP 2024 tables. All match, except as below.
 - 1931, northern lines: the fast-goods receipts look like 303.450$53 on the scan, but the total and the printed difference need 306.450$53. Fast goods are not used.
 - Companhia Real 1899: slow goods are printed as "94.9948" tons, which is misprinted, and the averages of 2$426 a ton and 16.01 réis a ton-kilometer do not divide out. None of these is used. For fast goods the average of 7$322 a ton fits the printed trip length but not the printed tons (7$646); this is said in the row. The 336 réis per passenger does not divide out either (320); also said.
 - Sea-bathing tickets: the printed counts do not subtract to the printed difference, so only the money is given.
@@ -34,3 +34,9 @@
 - The southern state lines (Sul e Sueste) are covered only by its 1888 tariffs and 1900 receipts.
 
 To rebuild: run tools/build.py, then the translation step. Do not rebuild after the checker has made fixes.
+
+## After checking
+- All 98 records kept. No row was found twice in another batch. Every change is in batch-063-check.csv.
+
+## After the check
+- All 98 records kept; wording, quote and source-type fixes. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
