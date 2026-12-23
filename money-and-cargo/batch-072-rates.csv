@@ -1,0 +1,20 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-072-001,Canada,All steam railways in Canada,1900,all freight,,,,1.269,Canadian dollars,ton,average,"Average money taken per ton carried in 1900: $1.269. Whole-country average, not a tariff."
+RATE-072-002,Canada,All steam railways in Canada,1903,all freight,,,,1.331,Canadian dollars,ton,average,"Average money taken per ton carried in 1903: $1.331. Whole-country average, not a tariff."
+RATE-072-003,Canada,All steam railways in Canada,1908,all freight,,,,1.486,Canadian dollars,ton,average,"Average money taken per ton carried in 1908: $1.486. Whole-country average, not a tariff."
+RATE-072-004,Canada,Canadian Pacific,1922,all freight,,,,0.996,Canadian cents,ton-mile,average,Canadian Pacific took an average of 0.996 cents for each ton of freight moved one mile in 1922.
+RATE-072-005,Canada,British Yukon,1922,all freight,,,,16.564,Canadian cents,ton-mile,average,British Yukon took an average of 16.564 cents for each ton of freight moved one mile in 1922.
+RATE-072-006,Canada,Quebec Central,1922,all freight,,,,2.676,Canadian cents,ton-mile,average,Quebec Central took an average of 2.676 cents for each ton of freight moved one mile in 1922.
+RATE-072-007,Canada,"Edmonton, Dunvegan and British Columbia",1922,all freight,,,,1.882,Canadian cents,ton-mile,average,"Edmonton, Dunvegan and British Columbia took an average of 1.882 cents for each ton of freight moved one mile in 1922."
+RATE-072-008,Canada,Kent Northern,1922,all freight,,,,7.083,Canadian cents,ton-mile,average,Kent Northern took an average of 7.083 cents for each ton of freight moved one mile in 1922.
+RATE-072-009,Canada,Pacific Great Eastern,1922,all freight,,,,4.678,Canadian cents,ton-mile,average,Pacific Great Eastern took an average of 4.678 cents for each ton of freight moved one mile in 1922.
+RATE-072-010,Canada,All steam railways in Canada,1922,all freight,,,,1.039,Canadian cents,ton-mile,average,All steam railways together took an average of 1.039 cents for each ton of freight moved one mile in 1922.
+RATE-072-011,Canada,All steam railways in Canada,1935,all freight,,,,0.972,Canadian cents,ton-mile,average,Average freight receipts per ton per mile in 1935: 0.972 cents.
+RATE-072-012,Canada,All steam railways in Canada,1937,all freight,,,,1.005,Canadian cents,ton-mile,average,Average freight receipts per ton per mile in 1937: 1.005 cents.
+RATE-072-013,Canada,All steam railways in Canada,1940,all freight,,,,0.882,Canadian cents,ton-mile,average,"Average freight receipts per ton per mile in 1940: 0.882 cents, down from 0.954 in 1938."
+RATE-072-014,Canada,Canadian National,1965,all freight,,,,1.40,Canadian cents,ton-mile,average,Canadian National took an average of 1.40 cents for each ton of freight moved one mile in 1965.
+RATE-072-015,Canada,Canadian Pacific,1965,all freight,,,,1.37,Canadian cents,ton-mile,average,Canadian Pacific took an average of 1.37 cents for each ton of freight moved one mile in 1965.
+RATE-072-016,Canada,Quebec North Shore and Labrador,1965,all freight,,,,0.86,Canadian cents,ton-mile,average,Quebec North Shore and Labrador took an average of 0.86 cents for each ton of freight moved one mile in 1965.
+RATE-072-017,Canada,Pacific Great Eastern,1965,all freight,,,,2.20,Canadian cents,ton-mile,average,Pacific Great Eastern took an average of 2.20 cents for each ton of freight moved one mile in 1965.
+RATE-072-018,Canada,White Pass and Yukon Route (lines in Canada),1965,all freight,,,,8.39,Canadian cents,ton-mile,average,White Pass and Yukon Route (lines in Canada) took an average of 8.39 cents for each ton of freight moved one mile in 1965.
+RATE-072-019,Canada,All railways in Canada,1965,all freight,,,,1.39,Canadian cents,ton-mile,average,All railways in Canada took an average of 1.39 cents for each ton of freight moved one mile in 1965.

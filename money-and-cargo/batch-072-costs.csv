@@ -1,0 +1,22 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-072-001,Canada,All steam railways in Canada,1908,fuel,"locomotive fuel, average",3.19,Canadian dollars,ton,"The report says engine fuel averaged $3.19 a ton in 1908. Its own totals on the same page ($17,718,468.24 for 5,970,791 tons) divide to about $2.97, so treat it with care."
+COST-072-002,Canada,All steam railways in Canada,1908,fuel,fuel for locomotives,17718468.24,Canadian dollars,year,"All fuel burned by engines in 1908 cost $17,718,468.24."
+COST-072-003,Canada,All steam railways in Canada,1908,water,water supply for locomotives,764790.58,Canadian dollars,year,"Water for engines cost $764,790.58 in 1908."
+COST-072-004,Canada,All steam railways in Canada,1908,ties,renewals of ties,2204083.47,Canadian dollars,year,"Replacing worn ties cost $2,204,083.47 in 1908."
+COST-072-005,Canada,All steam railways in Canada,1908,rails,renewals of rails,1604594.76,Canadian dollars,year,"Replacing rails cost $1,604,594.76 in 1908."
+COST-072-006,Canada,All steam railways in Canada,1907-8,repairs,"handling snow, winter of 1907-8",993694.55,Canadian dollars,other: winter,"Clearing snow cost $993,694.55 in the winter of 1907-8, which the report calls comparatively free from severe storms. Filed under repairs because no closer kind exists."
+COST-072-007,Canada,All steam railways in Canada,1908,taxes,all railway taxes,1309399.70,Canadian dollars,year,"Railways paid $1,309,399.70 in taxes in 1908."
+COST-072-008,Canada,,1908,taxes,Ontario tax on one track in an organized county,60,Canadian dollars,mile,"Ontario's yearly tax on railways, quoted in the 1908 report: $60 for each mile of single track in an organized county and $40 a mile in territory without county organization."
+COST-072-009,Canada,All steam railways in Canada,1918,fuel,"locomotive fuel, average",5.17,Canadian dollars,ton,"Engine fuel averaged $5.17 a ton in the year ended June 30, 1918."
+COST-072-010,Canada,All steam railways in Canada,1922,fuel,"locomotive fuel, average",6.40,Canadian dollars,ton,"Engine fuel averaged $6.40 a ton in 1922, against $6.47 in 1920."
+COST-072-011,Canada,All steam railways in Canada,1922,fuel,fuel for freight locomotives,52.80,Canadian dollars,other: 100 locomotive miles,Fuel to run a freight engine 100 miles cost $52.80 in 1922.
+COST-072-012,Canada,All steam railways in Canada,1917,ties,"ties, average of all kinds",49.3,Canadian cents,other: tie,"A tie cost 49.3 cents on average in the year ended June 30, 1917. Two years later it was 79.0 cents."
+COST-072-013,Canada,All steam railways in Canada,1922,ties,"ties, average of all kinds",93.2,Canadian cents,other: tie,"A tie cost 93.2 cents on average in 1922; 14,011,092 were counted."
+COST-072-014,Canada,All steam railways in Canada,1922,ties,"treated hardwood ties, No. 1",1.79,Canadian dollars,other: tie,"The best hardwood ties, treated against rot, cost $1.79 each in 1922. Untreated softwood No. 3 ties cost 46.9 cents."
+COST-072-015,Canada,All steam railways in Canada,1922,rails,"all rails laid, new and relaid",7524780.64,Canadian dollars,year,"Railways laid 196,749.306 tons of rail in 1922 at a cost of $7,524,780.64, of which $6,214,126.89 was for new rail."
+COST-072-016,Canada,All steam railways in Canada,1935,fuel,"locomotive fuel, average",4.29,Canadian dollars,ton,Engine fuel averaged $4.29 a ton in 1935.
+COST-072-017,Canada,All steam railways in Canada,1940,fuel,"locomotive fuel, average",4.30,Canadian dollars,ton,Engine fuel averaged $4.30 a ton in 1940.
+COST-072-018,Canada,All steam railways in Canada,1940,ties,treated cross ties,1.27,Canadian dollars,other: tie,A treated tie cost $1.27 on average in 1940.
+COST-072-019,Canada,All steam railways in Canada,1940,ties,untreated cross ties,59.5,Canadian cents,other: tie,"An untreated tie cost 59.5 cents on average in 1940, under half the price of a treated one ($1.27)."
+COST-072-020,Canada,All steam railways in Canada,1940,rails,steel rails used,7374038,Canadian dollars,year,"Railways used 216,450 tons of steel rail in 1940, costing $7,374,038."
+COST-072-021,Canada,All railways in Canada,1965,taxes,railway tax accruals,85.7 million,Canadian dollars,year,Railway taxes came to $85.7 million in 1965.
