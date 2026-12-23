@@ -3,3 +3,265 @@
 ## Setup (2026-12-22 19:49 CST)
 
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-22 23:13 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-13-check.csv. No record was removed.
+- RS-013-017 and RS-013-018 were not used.
+- RS-013-029 (battery-electric) has no picture that may be reused.
+
+## Calls and gaps by record
+
+- RS-013-001: Weight differs by source and ballasting: 398,000 lb on a lease sheet, 360,000 lb at the Illinois Railway Museum. Both kept; length likewise differs by 2 in.
+- RS-013-001: The lease sheet prints build dates 1972-1979, which appear to describe the lessor's own units; trains.com gives 1972-1988 including derivative models.
+- RS-013-001: The museum prints engine 16-645E and the lease sheet 16-645E3.
+- RS-013-001: searched, none found: front, rear, cab, drawing
+- RS-013-001 (pictures): Commons search limited to one query; plain lease-company and later-owner paint, not as-delivered paint
+- RS-013-002: Main source is the maker's Specification 8090 (3 Jan 1972, revised July 1975); it is a scan, so quotes carry scanning marks such as "Ibs".
+- RS-013-002: The specification lists 65, 70 and 76 mph top speeds for three gear ratios; only the lease-sheet figure is used as the 65 mph fact.
+- RS-013-002: GATX gives 55,000 lb at 10.7 mph, First Citizens 50,000 lb continuous; not reconciled.
+- RS-013-002: searched, none found: left side, front, cab, drawing
+- RS-013-002 (pictures): Conrail 8152 is tagged CC0 but its page only calls it a digital copy of a print and does not name the photographer, so it is marked DO NOT USE
+- RS-013-002 (pictures): File CP GP20C-ECO and GP38-2 at Wilkie v2.jpg (CC BY-SA 4.0) opened and left out: the GP38-2s are small and dark in the middle of the row
+- RS-013-003: The two totals look like a transposed digit in one source; both kept.
+- RS-013-003: Length and weight left empty: GATX's GP40 page covers the older GP40 (59 ft 2 in, 257,000 lb) and only mentions "-2" variants, so its figures were not used.
+- RS-013-003: No opened page confirmed a museum GP40-2, so survivors_today is empty.
+- RS-013-003: "Burlingtbn" in the quote is the scan's own misreading of Burlington.
+- RS-013-003: The trains.com review of the Atlas GP40-2 would not load.
+- RS-013-003: searched, none found: front, rear, cab, drawing
+- RS-013-003 (pictures): Public-domain files from the Flickr account railfan 44 (photographs by Roger Puta) skipped: the tag was put on by someone other than the photographer
+- RS-013-004: first_built left empty: a Model Railroader review says the SD50 was introduced in November 1984, but Conrail's roster shows units built 11-1983, so the 1984 date cannot be right. The type is after 1970 either way.
+- RS-013-004: Power differs: 3,500 hp (Conrail, trains.com) and 3,600 hp (1985 museum engine).
+- RS-013-004: Weight differs by owner: 389,500 and 368,000 lb.
+- RS-013-004: crew_opinion is Dave Allenson, described in the article body as "a former Chicago & North Western engineer"; he also said the dynamic brakes were great but the engines were loud.
+- RS-013-004: The museum's own news page says other SD50s still work on regional and short lines.
+- RS-013-004: Checker: first_built now carries only the Conrail build year (its roster starts 11-1983); the start of production for all buyers was not found.
+- RS-013-004: searched, none found: cab, rear, drawing
+- RS-013-004 (pictures): UP 9859 page gives only an upload date (January 2008), so year_taken is empty
+- RS-013-004 (pictures): KCS 7016 EMD SD50.jpg (CC BY-SA 2.0) also opened and used to compare 7002
+- RS-013-005: The total and dates appear to cover the variants (SD60M, SD60I) as well as the standard SD60.
+- RS-013-005: Weight differs: 389,500 lb (First Citizens, Conrail) and 368,000 lb (GATX).
+- RS-013-005: Conrail continuous tractive effort is 96,320 lb against 100,100 lb on both lease sheets.
+- RS-013-005: The Conrail page's "Built in 1989" line conflicts with its own table, which starts at 5-1984; not used.
+- RS-013-005: searched, none found: cab, rear, drawing
+- RS-013-005 (pictures): Commons search also returned Minnesota political events (district SD60): ignored
+- RS-013-006: Record covers the SD70MAC only; trains.com counts "5,587+" for the whole SD70 family (SD70, SD70M, SD70MAC, SD70ACe and others) to the end of 2017, so that total was not put in number_built.
+- RS-013-006: Railway Age says the Burlington Northern order was later expanded to 450; Railfan & Railroad says 350.
+- RS-013-006: The museum calls 9400 "the first production locomotive used in freight service in America to be built with AC traction motors".
+- RS-013-006: The Alaska Railroad quote says "SD70s"; the article is about its SD70MACs.
+- RS-013-006: searched, none found: front, rear, cab, drawing
+- RS-013-006 (pictures): A BNSF engine in dark green and cream shows the older Burlington Northern paint style with BNSF letters; the maker colors for 1993 were not checked in a period color photo
+- RS-013-007: California Air Resources Board table prints two columns, GE first and EMD SD70ACe second; the second number in each quote is the SD70ACe.
+- RS-013-007: Texas A&M gives 315,000 lb for No. 4141, which does not fit the other weights; not used.
+- RS-013-007: The later SD70ACe-T4 is a different design and is not covered.
+- RS-013-007: Checker: Railway Age (2012) says the type was introduced in 2005; the June 2003 unveiling is dated by a June 2003 article. The first four units were built in Canada; the type is kept under United States as a US maker's design for US railroads.
+- RS-013-007: searched, none found: cab, drawing
+- RS-013-008: Number built disagrees: Railway Gazette International says 27; the Conrail Historical Society roster lists 30 numbers (4100-4129), of which 4128-4129 were EMD demonstrators added in May 1997; trains.com counts 29 left after one was scrapped, which agrees with 30.
+- RS-013-008: The Conrail page prints wheel diameter 45 in and a 20-cylinder 710 engine; no wheel arrangement is printed, so that field is empty.
+- RS-013-008: Survivor count is from January 2022, not re-confirmed for 2026.
+- RS-013-008: searched, none found: cab, drawing
+- RS-013-008 (pictures): Conrail SD80MAC 4100.jpg names only the original uploader, not a photographer: DO NOT USE
+- RS-013-008 (pictures): The ConRail 4100's file is a print scan with no statement of who took it: DO NOT USE
+- RS-013-009: The engineering survey's text layer prints the model as "SDSOMAC" (a scanning error). It is taken as the SD90MAC because the passage describes a 6,000 hp locomotive with the GM16V265H engine; the SD80MAC had 5,000 hp and a 710 engine. Checker please confirm on the page image.
+- RS-013-009: That length, weight and fuel match Conrail's SD80MAC figures exactly; the survey may have used shared data.
+- RS-013-009: The metric starting pull is as printed in Railway Gazette International; no conversion added.
+- RS-013-009: Survivors not confirmed: the opened pages describe rebuilding, storage and scrapping but no museum example.
+- RS-013-009: Checker: the ASME survey passage describes "This 6000 hp locomotive" with the new GM16V265H engine and names no 5,000 hp type, so "SDSOMAC" there is the SD90MAC. Sizes kept.
+- RS-013-009: searched, none found: cab, rear, drawing
+- RS-013-009 (pictures): Union Pacific SD90 8543.jpg is mislabelled: the engine shown is 8548
+- RS-013-009 (pictures): UP EMD SD9043AC Joso Bridge, USA.jpg (CC BY-SA 3.0) opened and left out: engines are tiny in a landscape view
+- RS-013-009 (pictures): Union Pacific later reused some 8500-series numbers for SD70ACe engines (another Commons file calls 8548 an SD70ACe), so number alone is not proof
+- RS-013-010: Length and weight come from the museum's F40PHR, Amtrak 231, built 1977; the museum prints the weight with no unit, taken as pounds.
+- RS-013-010: The bare quotes "486" and "1976-1988" are the QUANTITY and YEARS BUILT lines of the trains.com profile.
+- RS-013-010: Top speed left empty: no opened source printed one.
+- RS-013-010: searched, none found: left side, rear, cab, drawing
+- RS-013-010 (pictures): 406 wears special 1971-2011 anniversary lettering, and the pictures do not show whether it is still a powered engine or a cab-control conversion
+- RS-013-010 (pictures): Amtrak F40PH 283.jpg (CC BY 2.0) opened: it is a toy/model train on a carpet, rejected
+- RS-013-010 (pictures): Tri-Rail 802 (F40PHL-2) is a different maker and version, not used
+- RS-013-011: Single source: the prototype notes in a Model Railroader review.
+- RS-013-011: No length, weight or museum survivor found on an opened page that meets the source rules.
+- RS-013-011: searched, none found: cab, rear, drawing
+- RS-013-011 (pictures): BN 3157 page gives only an upload date (2005), so year_taken is empty; Burlington Northern paint suggests an older photo
+- RS-013-012: The Rio Grande society page prints weight 287000* and tractive effort 100000* with no units and a borrowed-source note; the weight is well above similar four-axle engines, so neither was used.
+- RS-013-012: Some wording on that page resembles an encyclopedia entry; the checker may want a second source for length and fuel.
+- RS-013-012: trains.com calls it "the last of a series of four-axle locomotives built with ever-increasing horsepower".
+- RS-013-012: Checker: length, fuel and exact years 1985-1994 rest on wording shared with Wikipedia; trains.com independently gives only the mid-1980s to mid-1990s, 3,800 hp and EMD.
+- RS-013-012: searched, none found: cab, rear, drawing
+- RS-013-012 (pictures): 1073 and 127 carry later railroad sub-model labels (GP60-2, GP60M-3), so small details may differ from as-built engines
+- RS-013-012 (pictures): BNSF GP60 No. 200.jpg skipped: its caption says it is a cabless unit rebuilt with a second-hand cab
+- RS-013-013: Checker: the review states the designation "was changed to MP15DC in 1975", so its MP15 dates and total of 351 are for this type.
+- RS-013-013: No museum example was confirmed on an opened page.
+- RS-013-013: searched, none found: cab, rear, drawing
+- RS-013-013 (pictures): MP15DC.jpg (licence tag Attribution, no author shown in the data) not used: author missing
+- RS-013-014: trains.com says "More than 130 F59s" were ordered, but that mixes the F59PH and F59PHI, so it is not in number_built.
+- RS-013-014: The 15 for California is the count of road numbers 2001-2015.
+- RS-013-014: The 3,200 hp and 110 mph figures come from a Classic Toy Trains review describing the full-size engine; length and weight not found on an acceptable page.
+- RS-013-014: "oftests" is the scan's own spelling.
+- RS-013-014: searched, none found: rear, cab
+- RS-013-014 (pictures): F59PHI Repower.jpg: public-domain tag was added by an uploader; the page does not show who drew it for Caltrans, so DO NOT USE
+- RS-013-015: trains.com (December 2024) places No. 6976 at the Nevada State Railroad Museum in Boulder City; the Illinois Railway Museum lists it as arrived in 2025, so the newer location is used.
+- RS-013-015: trains.com says the derailments were possibly track-caused; the 1979 federal test report was made to study the question.
+- RS-013-015: In the accident-report quote "generally 3 or greater" means degrees; the scan dropped the degree sign.
+- RS-013-015: The preserved engine wears later rebuild features and is not in Amtrak as-built form.
+- RS-013-015: searched, none found: rear, cab, drawing
+- RS-013-015 (pictures): Slides from Drew Jacksich with xRP in the file name appear to be slides by Roger Puta, and one page says the owner is guessing the date: marked DO NOT USE
+- RS-013-015 (pictures): TrainWeb public-domain files (Hikki Nagasaki) and Roger Puta files not used: the tag was put on by others
+- RS-013-015 (pictures): Amtrak 599 night photo (CC BY 2.0) opened and left out: too dark
+- RS-013-016: The ASME survey prints "geared for 200 mph", probably a scanning error for 100 mph; top_speed left empty.
+- RS-013-016: The 2007 article counts 23 diesels and 22 dual-modes, one short of 46; it also says one dual-mode was destroyed by fire several years earlier.
+- RS-013-016: The Newsday article was read on the Brotherhood of Locomotive Engineers and Trainmen site, which reposted it.
+- RS-013-016: The MTA December 2024 paper does not use the names DE30AC or DM30AC; it refers to the existing Long Island passenger diesels.
+- RS-013-016: Assembly by Super Steel was only seen on Wikipedia search listings and is not stated.
+- RS-013-016: The MTA 20-year needs assessment for the Long Island Rail Road would not load.
+- RS-013-016: searched, none found: rear, cab, drawing
+- RS-013-016 (pictures): DM30AC and DE30AC look alike in the pictures; told apart here by number series and captions only
+- RS-013-019: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-019: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-019: Dimensions, weight and fuel left blank: the Conrail Historical Society page covers only the C30-7A (389,000 lb, 4,000 gal), so those figures were not used here.
+- RS-013-019: Wikipedia starting tractive effort (91,600 lbf) is almost equal to the continuous figure and looks doubtful, so it was left out.
+- RS-013-019: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-019: Checker: Wikipedia's separate list of GE locomotives gives 1976-1985 for the C30-7; its own article, used here, says May 1986.
+- RS-013-019: searched, none found: cab, drawing
+- RS-013-019 (pictures): The two slides uploaded under the name sodai gomi are own-account Flickr posts; the page does not say who took them beyond that name
+- RS-013-019 (pictures): Checker: the slides credited to sodai gomi (P01, P02) name that account as author on the page; nothing on the pages suggests another photographer, so OK was kept
+- RS-013-020: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-020: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-020: Totals disagree: Trains 546, Wikipedia 412 + 124 = 536. Both kept.
+- RS-013-020: Conrail Historical Society page also gives width 10 ft 2 1/4 in, bolster centres 36 ft 8 in, wheel diameter 40 in: useful for modellers.
+- RS-013-020: Southern units had high short hoods; Family Lines BQ23-7 had an enlarged cab; some rode on EMD Blomberg trucks from trade-ins (Trains).
+- RS-013-020: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-020: searched, none found: cab, drawing
+- RS-013-020 (pictures): Calling the 4051 blue former Conrail-type is a reading of the color only, not from its page
+- RS-013-020 (pictures): Checker: the slide credited to sodai gomi (P01) names that account as author on the page; OK was kept
+- RS-013-021: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-021: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-021: Railroad counts from Trains add to 555; Wikipedia total is 607, which includes other buyers.
+- RS-013-021: The maker page covers the 40C and 40CW together; its 410,000 lb is a maximum.
+- RS-013-021: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-021: searched, none found: cab, drawing
+- RS-013-021 (pictures): UP 9214 page names only the original uploader, not a photographer: DO NOT USE
+- RS-013-021 (pictures): First Commons query for this type used brackets with quotes and returned nothing; repeated with one quoted term
+- RS-013-022: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-022: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-022: Fuel tank size differs: Conrail Historical Society 3,900 gal, maker page 3,250 gal. Both kept.
+- RS-013-022: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-022: Checker: Trains gives 234 in all and 151 with the standard cab; the difference is presumably the wide-nose B40-8W, but no opened page says so and Wikipedia's list of GE locomotives gives 84 B40-8W built 1988 and 1990-1992.
+- RS-013-022: searched, none found: cab, drawing
+- RS-013-022 (pictures): UP 1813 page gives only an upload date (2008), so year_taken is empty
+- RS-013-023: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-023: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-023: Totals: Trains almost 3,600 for North America, Wikipedia 3,682 overall.
+- RS-013-023: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-023: Checker: The maker's used-locomotive page prints the same length, height, width, weight, fuel and pulling force for the Dash 9-44CW as for the Dash 8-40C/CW, so those figures may be carried over by mistake. Wikipedia gives 73 ft 8 in, 425,000 lb and 5,300 gal. Both kept; length still doubtful, find a GE drawing before modelling.
+- RS-013-023: searched, none found: cab, drawing
+- RS-013-024: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-024: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-024: The Canadian Pacific data come from the railway's own employee magazine (Spring 2005), reprinted with permission on a hobby site; cited as the railway's document.
+- RS-013-024: Three different totals kept. The "conv" for weight covers the lower figure of the range.
+- RS-013-024: A Transportation Safety Board of Canada report (R97C0147) discusses a brake-recovery and display design issue on AC 4400s after a 1997 derailment; not entered because no literal quote was captured.
+- RS-013-024: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-024: searched, none found: left side, rear, cab, drawing
+- RS-013-024 (pictures): CSX AC4400CW at Framingham North Yard May 2025 (CC BY 4.0) opened and left out: headlight glare
+- RS-013-025: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-025: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-025: Trains 208 and Wikipedia 317 disagree; the larger figure probably counts the "convertibles" delivered with the smaller engine, but no source opened says so.
+- RS-013-025: Some units were later given GEVO-16 engines by CSX (Trains).
+- RS-013-025: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-025: searched, none found: cab, drawing
+- RS-013-025 (pictures): CSXT627.jpg (public-domain tag, transferred from Wikipedia, watermarked) skipped in favor of clearer licences
+- RS-013-026: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-026: One record for the whole series: figures for weight, power, pulling force, speed and fuel are for the ES44AC from GE's 2016 catalog; the start year and total are for all Evolution models.
+- RS-013-026: Length left blank: not in the catalog or on the maker page.
+- RS-013-026: The "conv" for pulling force covers the lower of the two options.
+- RS-013-026: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-026: searched, none found: cab, drawing
+- RS-013-026 (pictures): NS 8111 (CC0, Gary Todd) not opened: enough other pictures
+- RS-013-027: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-027: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-027: One Trains article gives the P42 as 4,200 hp; Amtrak and VIA give 4,250, which was used.
+- RS-013-027: VIA Rail gives its own P42s a top speed of 100 mph in service.
+- RS-013-027: No present-day survivor count was found, so survivors_today is blank. The brief's sibling type P32AC-DM is RS-013-028.
+- RS-013-027: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-027: Checker: Wikipedia dates the Genesis family 1992-2001; Trains and Amtrak put the P40 at 1993 (another Trains article: 1993-1994).
+- RS-013-027: searched, none found: rear, cab, drawing
+- RS-013-027 (pictures): No P40DC picture was separately looked for; the record covers both
+- RS-013-027 (pictures): Amtrak 203 file (CC BY 4.0) opened but only a gray area had loaded, so it is not listed
+- RS-013-028: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-028: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-028: number_built 49 is the sum of the two fleets in a 2015 state-rail equipment committee presentation, matching Wikipedia's table.
+- RS-013-028: Current survivor count not found; left blank.
+- RS-013-028: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-028: searched, none found: rear, cab, drawing
+- RS-013-028 (pictures): Reading the red labeled boxes on 222 as third-rail shoe covers is a judgment from the record (third-rail engine) and the warning labels
+- RS-013-028 (pictures): First Commons query mostly returned P42DC engines; repeated once with P32AC in the title
+- RS-013-029: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-029: This is a real locomotive type but it has no diesel engine, so kind is "battery-electric", not "diesel". The batch owner should decide whether it stays in a diesel batch.
+- RS-013-029: first_built left blank: sources opened date the trial (January to March 2021), not the building.
+- RS-013-029: Freightwaves prints the trial distance as 13,320 miles; Railway Age as 13,000.
+- RS-013-029: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-029: Checker: kind stays "battery-electric": no opened page calls it a diesel; Railway Age only compares it with one.
+- RS-013-029: Checker: maker's table prints weight in thousands of pounds (461 / 209 klbs / tons) and battery size as 7.0 under a MWh heading; the page does not say this version is in production.
+- RS-013-029: searched, none found: openly licensed pictures of any view, front, rear, cab, drawing
+- RS-013-029 (pictures): Wikimedia Commons search for FLXdrive returned nothing
+- RS-013-029 (pictures): No direct picture address was recorded for the maker picture
+- RS-013-029 (pictures): Cookie bar on the maker page left unanswered; nothing accepted
+- RS-013-030: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-030: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-030: The Metra price is from the January 2001 order report, which does not print the model name and describes 26 units; 27 were delivered.
+- RS-013-030: Wikipedia gives 82-102 mph for the MP36PH-3C against 108 mph in Trains for the Metra units; the Trains figure is entered.
+- RS-013-030: Metra's units began as MP36PH-3S (static inverter for train power) and later had a Caterpillar engine fitted instead (Trains).
+- RS-013-030: Present status not found.
+- RS-013-030: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-030: Checker: The Metra order report also says horsepower would rise from 3,200 to 3,800; not entered because the model is not named. Wikipedia dates the MPXpress line from 2003, Trains the Metra units from October 2002. The conv for ranges covers the lower figure.
+- RS-013-030: searched, none found: cab, drawing
+- RS-013-030 (pictures): Two versions exist (3S and 3C); captions call Metra engines 3C while the record gives 3S for the 27 Metra units
+- RS-013-031: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-031: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-031: Built in the United States but its main user is Canadian; country field says so.
+- RS-013-031: Trade reports of the order do not print the model name; matched by buyer, maker, dates and quantity (27).
+- RS-013-031: Later option order: 20 more, reported by Railway Age at $85 million.
+- RS-013-031: A hobby site (Transit Toronto) has the fleet in detail; lead only.
+- RS-013-031: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-031: Checker: Progressive Railroading reports the 27-engine contract in October 2005; Wikipedia dates the order 2006.
+- RS-013-031: searched, none found: rear, cab, drawing
+- RS-013-031 (pictures): GOT-646 file (CC BY-SA 4.0) opened and left out: the engine is far off behind the cars
+- RS-013-032: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-032: Dimensions are for the Midwest (IDOT) version; the MARC version has its own data sheet.
+- RS-013-032: Full total for all SC-44 buyers not found in a citable page.
+- RS-013-032: Trains gives revenue service from 2017 ("revenue service began in 2017").
+- RS-013-032: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-032: searched, none found: rear, cab, drawing
+- RS-013-032 (pictures): Commons also holds side and front views of CDTX 2116 (CC0), found later and not opened
+- RS-013-033: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-033: first_built left blank: the pages opened give entry into service (2022), not the building date.
+- RS-013-033: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-033: searched, none found: front (straight on), rear, cab, drawing
+- RS-013-033 (pictures): A caption on another Commons file gives an A1A-A1A wheel arrangement; the record says B-B. Two axles per truck are visible in these pictures.
+- RS-013-033 (pictures): File ALC-42 301 Amtrak Goes East, 7-17-21.png not used: taken from a video channel
+- RS-013-034: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-034: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-034: Dimensions, weight and fuel are from Wikipedia: the maker's product listing gives none.
+- RS-013-034: Wikipedia prints 3,620 hp; the trade report of the order prints 3,600.
+- RS-013-034: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-034: searched, none found: rear, cab, drawing
+- RS-013-034 (pictures): A 2026 picture of 828 (CC BY-SA 4.0, Phil Richards) shows the same engine look and was opened but not listed
+- RS-013-035: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-035: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-035: The maker is Canadian (North Vancouver, British Columbia). Kept in the US batch because Union Pacific tested, bought and used it; country field says both.
+- RS-013-035: first_built: Wikipedia dates GG20B production from September 2004; the prototype was running in 2002. The prototype was built on an old GP9 frame (Assembly magazine).
+- RS-013-035: Summary "all 59 of the series" follows Railway Gazette/Progressive Railroading, which say 59 GG-series units were recalled.
+- RS-013-035: A donated example at the Oklahoma Railroad Museum is an ex-hydrogen conversion (Wikipedia); not entered as a Green Goat survivor.
+- RS-013-035: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-035: searched, none found: front (straight on), cab, drawing
+- RS-013-035 (pictures): Fort McCoy picture marked DO NOT USE: credited to post newspaper staff, and nothing seen shows the writer was a federal employee
+- RS-013-035 (pictures): Record gives no length, so no dimension is stated
+- RS-013-035 (pictures): US Army is not named as an owner in the record; it is visible in the pictures
+- RS-013-036: WebFetch returns text through a summarising model; only strings it gave inside quotation marks or as copied table cells were used. Table cells are quoted as value text without the label.
+- RS-013-036: Wikipedia used only for build dates, totals, gauge, wheel arrangement or figures no better opened page gave.
+- RS-013-036: Cited dimensions from the California Air Resources Board report table; the maker's own spec sheet (a copy on a hobby host) agrees: 62 ft 6 in long, 10 ft 6 in wide, 16 ft 3 in high, 268,000 lb fully serviced, 40 in wheels.
+- RS-013-036: Fuel saving claims differ: 40 percent in the 2006 announcement, 16 percent in the 2007 report. Not entered.
+- RS-013-036: Some other_names are general knowledge added for the duplicate check, not taken from a cited page.
+- RS-013-036: searched, none found: rear, cab, drawing
+- RS-013-036 (pictures): MBTA 3248 (CC BY 3.0, Thunderpenguin, 2009) opened: night picture, purple, silver and yellow, lettered 3GS21B; not listed because most of it is dark
+- RS-013-036 (pictures): Six-axle 3GS21C is another version and is not shown here
+- RS-013-036 (pictures): Fort Campbell picture marked DO NOT USE: credited to post newspaper staff, and nothing seen shows the writer was a federal employee
