@@ -13,7 +13,7 @@
 ## Choices
 
 - Grain rates change by date within a year, so several rows share one year; the date is in the row quote and summary. A small wrapper outside the repo lets the build script accept them.
-- Grain rates are marked `published`. The table says rates "charged" and does not say whether discounts were given.
+- Grain rates have an empty `rate_kind`. The table says rates "charged" and does not say whether they are published rates or what was paid after discounts. The independent check removed the earlier `published`; every change is in batch-014-check.csv. Rerunning the script would undo the check.
 - The wages table hides the railroad's name (Establishment No. 76, Massachusetts), so the railroad field is empty. Fractions are written as decimals (1.16 1/2 as 1.165). Where men in one job had two rates, the printed average is used.
 - Pennsylvania returns print no year end. The Pennsylvania Railroad's accident table runs November 1860 to October 1861. Year is given as 1861 and `fiscal_year_end` is empty.
 - Fuel and tax totals for a whole year are kept as costs with `year` as the unit. They are bills, not unit prices, and the summaries say so.
@@ -37,3 +37,6 @@
 ## Gaps
 
 - No fares after 1861, no petroleum figures, no tie prices, no lodging price, and no agreed national troop tariff. The only troop fare is the Philadelphia and Erie's 2 cents a mile in 1861.
+
+## After the check
+- All 99 records kept; 15 corrected. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
