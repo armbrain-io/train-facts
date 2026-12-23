@@ -64,7 +64,7 @@ NUMERIC = ("year","amount","distance","quantity","revenue","freight_revenue","pa
            "passengers_carried","freight_carried","route_length","hours_worked")
 
 def holds(quote, field, value):
-    q, v = quote.lower().replace("\u00b7", "."), value.lower()
+    q, v = (x.lower().replace("\u2013", "-").replace("\u2014", "-").replace("\u00b7", ".") for x in (quote, value))
     if field in NUMERIC:
         first = v.split()[0].replace(",", "") if field != "amount" else v.replace(",", "")
         return re.sub(r"[\s,.]", "", first) in re.sub(r"[\s,.]", "", q) or v in q or first in q.replace(",", "") or first in q.replace(",", ".") or first.replace(".", "") in q.replace(" ", "").replace(".", "")
