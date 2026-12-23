@@ -1,0 +1,5 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-070-001,Taiwan,Formosan railway,1905,third class,Kelung,Hakukoko,,2.87,Japanese yen,trip,"Third class, Kelung to Hakukoko: 2.87 yen in 1905."
+FARE-070-002,Taiwan,Formosan railway,1905,third class,Hakukoko,Toroku,,1.92,Japanese yen,trip,"Third class, Hakukoko to Toroku: 1.92 yen in 1905."
+FARE-070-003,Taiwan,Formosan railway,1905,third class,Toroku,Takow,,2.22,Japanese yen,trip,"Third class, Toroku to Takow: 2.22 yen in 1905."
+FARE-070-004,Taiwan,Formosan railway,1905,third class,Kelung,Takow,259,7.01,Japanese yen,trip,"Third class, Kelung to Takow: 7.01 yen in 1905 for the whole north to south trip of 259 miles. The page says the train took 15 hours 7 minutes."

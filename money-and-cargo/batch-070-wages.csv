@@ -1,0 +1,4 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-070-001,Pakistan,Pakistan Western Railway,1959-60,"all employees, average",1180,Pakistani rupees,year,,,all employees,"Average pay on the Pakistan Western Railway in 1959-60: Rs 1,180 a year, which the report calls US$248."
+WAGE-070-002,Pakistan,Pakistan Eastern Railway,,"all employees, average",1488,Pakistani rupees,year,,,all employees,"Average pay on the Pakistan Eastern Railway: Rs 1,488 a year, about 25% above the Western Railway. The sentence gives no year; the Western figure it is compared with is for 1959-60."
+WAGE-070-003,Taiwan,Taiwan Railway Administration,1963,"all employees, average",1477,New Taiwan dollars,month,,,"21,776 employees on December 31, 1963: 7,734 staff members and 14,042 workmen","Average pay on the Taiwan Railway Administration in 1963: NT$1,477 a month, which the report calls US$37. NT$ is the New Taiwan dollar."

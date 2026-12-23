@@ -1,0 +1,26 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-070-001,Pakistan,Pakistan Western Railway,1955/56,,Food Grains,"1,179",thousand tons,,,,,"Pakistan Western Railway carried 1,179 thousand tons of food grains in 1955/56."
+SHIP-070-002,Pakistan,Pakistan Western Railway,1964/65,,Food Grains,"2,205",thousand tons,,,,,"Pakistan Western Railway carried 2,205 thousand tons of food grains in 1964/65."
+SHIP-070-003,Pakistan,Pakistan Western Railway,1955/56,,Coal and Coke (public),692,thousand tons,,,,,Pakistan Western Railway carried 692 thousand tons of coal and coke (public) in 1955/56.
+SHIP-070-004,Pakistan,Pakistan Western Railway,1964/65,,Coal and Coke (public),"1,104",thousand tons,,,,,"Pakistan Western Railway carried 1,104 thousand tons of coal and coke (public) in 1964/65."
+SHIP-070-005,Pakistan,Pakistan Western Railway,1955/56,,Cement,624,thousand tons,,,,,Pakistan Western Railway carried 624 thousand tons of cement in 1955/56.
+SHIP-070-006,Pakistan,Pakistan Western Railway,1964/65,,Cement,"1,400",thousand tons,,,,,"Pakistan Western Railway carried 1,400 thousand tons of cement in 1964/65."
+SHIP-070-007,Pakistan,Pakistan Western Railway,1955/56,,Petroleum Products,496,thousand tons,,,,,Pakistan Western Railway carried 496 thousand tons of petroleum products in 1955/56.
+SHIP-070-008,Pakistan,Pakistan Western Railway,1964/65,,Petroleum Products,849,thousand tons,,,,,Pakistan Western Railway carried 849 thousand tons of petroleum products in 1964/65.
+SHIP-070-009,Pakistan,Pakistan Western Railway,1955/56,,Salt,231,thousand tons,,,,,Pakistan Western Railway carried 231 thousand tons of salt in 1955/56.
+SHIP-070-010,Pakistan,Pakistan Western Railway,1964/65,,Salt,276,thousand tons,,,,,Pakistan Western Railway carried 276 thousand tons of salt in 1964/65.
+SHIP-070-011,Taiwan,Taiwan Railway Administration,1963,,Coal,"2,576",thousand tons,,,,,"Coal on the West Line of the Taiwan Railway Administration: 2,576 thousand tons, 21.2 percent of that line's traffic. The table itself has no year; the text just above it covers 1963."
+SHIP-070-012,Taiwan,Taiwan Railway Administration,1963,,Cement,"1,262",thousand tons,,,,,"Cement on the West Line of the Taiwan Railway Administration: 1,262 thousand tons, 10.4 percent of that line's traffic. The table itself has no year; the text just above it covers 1963."
+SHIP-070-013,Taiwan,Taiwan Railway Administration,1963,,Fertilizer,864,thousand tons,,,,,"Fertilizer on the West Line of the Taiwan Railway Administration: 864 thousand tons, 7.1 percent of that line's traffic. The table itself has no year; the text just above it covers 1963."
+SHIP-070-014,Taiwan,Taiwan Railway Administration,1963,,Rice,736,thousand tons,,,,,"Rice on the West Line of the Taiwan Railway Administration: 736 thousand tons, 6.0 percent of that line's traffic. The table itself has no year; the text just above it covers 1963."
+SHIP-070-015,Taiwan,Taiwan Railway Administration,1963,,Sugar,560,thousand tons,,,,,"Sugar on the West Line of the Taiwan Railway Administration: 560 thousand tons, 4.6 percent of that line's traffic. The table itself has no year; the text just above it covers 1963."
+SHIP-070-016,Taiwan,Taiwan Railway Administration,1963,,Salt,481,thousand tons,,,,,"Salt on the West Line of the Taiwan Railway Administration: 481 thousand tons, 4.0 percent of that line's traffic. The table itself has no year; the text just above it covers 1963."
+SHIP-070-017,Taiwan,Taiwan Railway Administration,1963,,Timber,386,thousand tons,,,,,"Timber on the West Line of the Taiwan Railway Administration: 386 thousand tons, 3.2 percent of that line's traffic. The table itself has no year; the text just above it covers 1963."
+SHIP-070-018,Bangladesh,Bangladesh Railway,2000,,Cement,639.00,thousand tons,,,,,Bangladesh Railway carried 639.00 thousand tons of cement in fiscal year 2000.
+SHIP-070-019,Bangladesh,Bangladesh Railway,2000,,Wheat,384.00,thousand tons,,,,,Bangladesh Railway carried 384.00 thousand tons of wheat in fiscal year 2000.
+SHIP-070-020,Bangladesh,Bangladesh Railway,2000,,Rice,314.00,thousand tons,,,,,Bangladesh Railway carried 314.00 thousand tons of rice in fiscal year 2000.
+SHIP-070-021,Bangladesh,Bangladesh Railway,2000,,Fertilizer,177.00,thousand tons,,,,,Bangladesh Railway carried 177.00 thousand tons of fertilizer in fiscal year 2000.
+SHIP-070-022,Bangladesh,Bangladesh Railway,2000,,Jute raw,55.00,thousand tons,,,,,Bangladesh Railway carried 55.00 thousand tons of jute raw in fiscal year 2000.
+SHIP-070-023,Bangladesh,Bangladesh Railway,2000,,Tea,0.25,thousand tons,,,,,Bangladesh Railway carried 0.25 thousand tons of tea in fiscal year 2000.
+SHIP-070-024,Bangladesh,Bangladesh Railway,2000,,Jute manufactured,0.24,thousand tons,,,,,Bangladesh Railway carried 0.24 thousand tons of jute manufactured in fiscal year 2000.
+SHIP-070-025,Bangladesh,Bangladesh Railway,2000,,Container,355.00,thousand tons,,,,,Bangladesh Railway carried 355.00 thousand tons of container in fiscal year 2000.

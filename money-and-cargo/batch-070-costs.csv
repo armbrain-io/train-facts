@@ -1,0 +1,21 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-070-001,Pakistan,Pakistan Western Railway,1960/61,fuel,Fuel,68.5,million Pakistani rupees,year,Fuel cost the Pakistan Western Railway Rs 68.5 million in 1960/61.
+COST-070-002,Pakistan,Pakistan Western Railway,1964/65,fuel,Fuel,97.2,million Pakistani rupees,year,Fuel cost the Pakistan Western Railway Rs 97.2 million in 1964/65.
+COST-070-003,Pakistan,Pakistan Western Railway,1960/61,repairs,Repairs and Maintenance,110.8,million Pakistani rupees,year,Repairs and Maintenance cost the Pakistan Western Railway Rs 110.8 million in 1960/61.
+COST-070-004,Pakistan,Pakistan Western Railway,1964/65,repairs,Repairs and Maintenance,152.9,million Pakistani rupees,year,Repairs and Maintenance cost the Pakistan Western Railway Rs 152.9 million in 1964/65.
+COST-070-005,Pakistan,Pakistan Railways,2010-11,fuel,Operation fuel,9924363,thousand Pakistani rupees,year,"Operation fuel: 9,924,363 thousand rupees for Pakistan Railways in 2010-11."
+COST-070-006,Pakistan,Pakistan Railways,2010-11,repairs,Repairs and maintenance,11843344,thousand Pakistani rupees,year,"Repairs and maintenance: 11,843,344 thousand rupees for Pakistan Railways in 2010-11."
+COST-070-007,Pakistan,Pakistan Railways,2019-20,fuel,Operation fuel,18641727,thousand Pakistani rupees,year,"Operation fuel: 18,641,727 thousand rupees for Pakistan Railways in 2019-20."
+COST-070-008,Pakistan,Pakistan Railways,2019-20,repairs,Repairs and maintenance,20446548,thousand Pakistani rupees,year,"Repairs and maintenance: 20,446,548 thousand rupees for Pakistan Railways in 2019-20."
+COST-070-009,Taiwan,Taiwan Railway Administration,1959,repairs,Maintenance-of-way and structures,138.8,million New Taiwan dollars,year,Maintenance-of-way and structures cost the Taiwan Railway Administration NT$138.8 million in 1959.
+COST-070-010,Taiwan,Taiwan Railway Administration,1963,repairs,Maintenance-of-way and structures,186.3,million New Taiwan dollars,year,Maintenance-of-way and structures cost the Taiwan Railway Administration NT$186.3 million in 1963.
+COST-070-011,Taiwan,Taiwan Railway Administration,1959,repairs,Maintenance of equipment,131.8,million New Taiwan dollars,year,Maintenance of equipment cost the Taiwan Railway Administration NT$131.8 million in 1959.
+COST-070-012,Taiwan,Taiwan Railway Administration,1963,repairs,Maintenance of equipment,168.0,million New Taiwan dollars,year,Maintenance of equipment cost the Taiwan Railway Administration NT$168.0 million in 1963.
+COST-070-013,Bangladesh,Bangladesh Railway,1995,repairs,Repair and Maintenance,"1,275,799",thousand Bangladeshi taka,year,"Repair and maintenance cost Bangladesh Railway Tk 1,275,799 thousand in fiscal year 1995."
+COST-070-014,Bangladesh,Bangladesh Railway,2001,repairs,Repair and Maintenance,"1,678,295",thousand Bangladeshi taka,year,"Repair and maintenance cost Bangladesh Railway Tk 1,678,295 thousand in fiscal year 2001."
+COST-070-015,Pakistan,,2016-17,everyday price,"Wheat Flour (Fine/Superior Quality), Karachi",47.85,Pakistani rupees,other: 1 kg,Wheat Flour in Karachi: average shop price 47.85 rupees a kilogram in 2016-17.
+COST-070-016,Pakistan,,2019-20,everyday price,"Wheat Flour (Fine/Superior Quality), Karachi",58.23,Pakistani rupees,other: 1 kg,Wheat Flour in Karachi: average shop price 58.23 rupees a kilogram in 2019-20.
+COST-070-017,Pakistan,,2016-17,everyday price,"Rice Basmati Broken (Average Quality), Karachi",68.60,Pakistani rupees,other: 1 kg,Rice Basmati Broken in Karachi: average shop price 68.60 rupees a kilogram in 2016-17.
+COST-070-018,Pakistan,,2019-20,everyday price,"Rice Basmati Broken (Average Quality), Karachi",91.25,Pakistani rupees,other: 1 kg,Rice Basmati Broken in Karachi: average shop price 91.25 rupees a kilogram in 2019-20.
+COST-070-019,Pakistan,,2016-17,everyday price,"Mutton (Average Quality), Karachi",696.01,Pakistani rupees,other: 1 kg,Mutton in Karachi: average shop price 696.01 rupees a kilogram in 2016-17.
+COST-070-020,Pakistan,,2019-20,everyday price,"Mutton (Average Quality), Karachi",958.21,Pakistani rupees,other: 1 kg,Mutton in Karachi: average shop price 958.21 rupees a kilogram in 2019-20.
