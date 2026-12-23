@@ -2,42 +2,228 @@
 
 Every picture here is usable in the game. Show the credit line with CC BY and CC BY-SA pictures. Pictures marked **SHARE-ALIKE** also require that changed versions be shared under the same license.
 
+- **Young-DeSilver Map of the State of Texas from the Latest Authorities 1856 (1859) UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: James Hamilton Young and Charles DeSilver, The University of Texas at Arlington Libraries Special Collections, Gift of Virginia Garrett, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Young-DeSilver_Map_of_the_State_of_Texas_from_the_Latest_Authorities_1856_(1859)_UTA.jpg>
+  - Saved as: files/01-004-P1 (stories 01-004, 01-005, 01-010, 01-025, 01-037, 02-007)
+- **Houston tap road.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Galveston Weekly News, 27 January 1857, The Portal to Texas History, crediting The Dolph Briscoe Center for American History, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Houston_tap_road.png>
+  - Saved as: files/01-010-P1 (stories 01-010)
 - **BBB&C 1856 complete.png**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Richmond Reporter, 12 July 1856, The Portal to Texas History, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:BBB%26C_1856_complete.png>
-  - Saved as: files/01-024-P1 (stories 01-024)
+  - Saved as: files/01-024-P1 (stories 01-024, 01-025)
+- **Map shewing the route of the Galveston, Houston and Henderson rail-road. Texas - btv1b8440012c.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Day & Son, London, Bibliothèque nationale de France, GED-1111, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_shewing_the_route_of_the_Galveston,_Houston_and_Henderson_rail-road._Texas_-_btv1b8440012c.jpg>
+  - Saved as: files/01-037-P1 (stories 01-037)
+- **Asher & Adams' Texas (Eastern Half) 1871 UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Asher & Adams, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Asher_%26_Adams%27_Texas_(Eastern_Half)_1871_UTA.jpg>
+  - Saved as: files/02-018-P1 (stories 02-018, 02-023)
+- **Rand, McNally and Co. Map of the Houston and Texas Central Railway 1880 UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Rand, McNally & Company, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rand,_McNally_and_Co._Map_of_the_Houston_and_Texas_Central_Railway_1880_UTA.jpg>
+  - Saved as: files/02-018-P2 (stories 02-018, 02-025)
 - **Rand, McNally and Co. Map of the Houston and Texas Central Railway 1880 UTA (Court House, Austin).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Rand, McNally and Company, University of Texas at Arlington Libraries, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rand,_McNally_and_Co._Map_of_the_Houston_and_Texas_Central_Railway_1880_UTA_(Court_House,_Austin).jpg>
-  - Saved as: files/02-022-P1 (stories 02-022)
+  - Saved as: files/02-022-P1 (stories 02-022, 02-023)
+- **North-South Railway Connection, Denison, Texas.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (public domain)
+  - Credit line: HominyGrits007, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:North-South_Railway_Connection,_Denison,_Texas.jpg>
+  - Saved as: files/02-024-P1 (stories 02-024, 03-001, 03-019)
+- **Missouri-Kansas-Texas Railroad bridge over Red River.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: S. H. Kress & Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Missouri-Kansas-Texas_Railroad_bridge_over_Red_River.jpg>
+  - Saved as: files/02-024-P2 (stories 02-024)
+- **(Texas County Map with Route of the G.H.& S.A. Railway) 1876 UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: M. Whilldin, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:(Texas_County_Map_with_Route_of_the_G.H.%26_S.A._Railway)_1876_UTA.jpg>
+  - Saved as: files/03-008-P1 (stories 03-008)
+- **G. W. & C. B. Colton & Co. True Southern Pacific Railway c. 1881 UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: G. W. & C. B. Colton, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:G._W._%26_C._B._Colton_%26_Co._True_Southern_Pacific_Railway_c._1881_UTA.jpg>
+  - Saved as: files/03-011-P1 (stories 03-011, 03-013, 03-014)
+- **SP 6053 E9A with Train 1, the Sunset, El Paso, TX on March 21, 1967 (32168106063).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Roger Puta, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SP_6053_E9A_with_Train_1,_the_Sunset,_El_Paso,_TX_on_March_21,_1967_(32168106063).jpg>
+  - Saved as: files/03-011-P2 (stories 03-011, 03-016)
+- **201, Fort Worth (20106804).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:201,_Fort_Worth_(20106804).jpg>
+  - Saved as: files/04-013-P1 (stories 04-013)
+- **Welfare-tx2016-35(nicolaus-zink).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Darrylpearson
+  - Credit line: Darrylpearson, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Welfare-tx2016-35(nicolaus-zink).jpg>
+  - Saved as: files/04-015-P1 (stories 04-015)
+- **Pecos river bridge.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Joseph E. B. Elliott, Historic American Engineering Record, Library of Congress, HAER TX,233-LANG.V,1-4, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pecos_river_bridge.jpg>
+  - Saved as: files/04-020-P1 (stories 04-020)
 - **Theodore Roosevelt greeting "the boys" who fought in Cuba - "Rough Rider" reunion at San Antonio, Texas LCCN2009633750.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_greeting_%22the_boys%22_who_fought_in_Cuba_-_%22Rough_Rider%22_reunion_at_San_Antonio,_Texas_LCCN2009633750.jpg>
   - Saved as: files/05-005-P1 (stories 05-005, 05-006)
+- **Historic Downtown McKinney.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Mistermckinney
+  - Credit line: Mistermckinney, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Historic_Downtown_McKinney.jpg>
+  - Saved as: files/05-008-P1 (stories 05-008)
+- **Rusk Avenue looking north, Denison, Texas.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Union News Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rusk_Avenue_looking_north,_Denison,_Texas.jpg>
+  - Saved as: files/05-009-P1 (stories 05-009)
+- **Fort Worth and Denver South Plains Railway Depot 2013.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fredlyfish4
+  - Credit line: Fredlyfish4, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fort_Worth_and_Denver_South_Plains_Railway_Depot_2013.JPG>
+  - Saved as: files/06-012-P1 (stories 06-012)
+- **TP Station 2004 02.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Patrick Pelletier
+  - Credit line: Patrick Pelletier, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TP_Station_2004_02.JPG>
+  - Saved as: files/06-013-P1 (stories 06-013)
+- **Texas and Pacific Passenger Station (10002148).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Elite Post Card Co., The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Passenger_Station_(10002148).jpg>
+  - Saved as: files/06-013-P2 (stories 06-013)
+- **Downtown Terrell (1 of 1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Renelibrary
+  - Credit line: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Downtown_Terrell_(1_of_1).jpg>
+  - Saved as: files/06-015-P1 (stories 06-015)
+- **Historic American Buildings Survey, Bill Engdahl for Hedrich-Blessing, Photographers, February, 1979 VIEW OF FRONT SOUTHEAST. - Southern Pacific Railroad Passenger Station, 601 HABS TEX,31-BROWN,15-4.tif**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Bill Engdahl for Hedrich-Blessing, Historic American Buildings Survey, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey,_Bill_Engdahl_for_Hedrich-Blessing,_Photographers,_February,_1979_VIEW_OF_FRONT_SOUTHEAST._-_Southern_Pacific_Railroad_Passenger_Station,_601_HABS_TEX,31-BROWN,15-4.tif>
+  - Saved as: files/06-026-P1 (stories 06-026)
+- **Southern Pacific Railroad Passenger Depot Brownsville Texas.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: 25or6to4
+  - Credit line: 25or6to4, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_Pacific_Railroad_Passenger_Depot_Brownsville_Texas.jpg>
+  - Saved as: files/06-026-P2 (stories 06-026)
 - **Truman with wife and daughter.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Abbie Rowe, National Park Service, Harry S. Truman Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Truman_with_wife_and_daughter.jpg>
   - Saved as: files/07-007-P1 (stories 07-007, 07-008, 07-009, 07-010, 07-036, 07-037, 07-038, 26-006, 26-007)
+- **ATSF 326 with Train 116, the Dallas section of the Texas Chief, departing Dallas, Texas Union Terminal (a wiil join the Ft. Worth Houston main section of Train 16 at Gainesville) on March 25, 1967 (30834359224).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Roger Puta, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ATSF_326_with_Train_116,_the_Dallas_section_of_the_Texas_Chief,_departing_Dallas,_Texas_Union_Terminal_(a_wiil_join_the_Ft._Worth_Houston_main_section_of_Train_16_at_Gainesville)_on_March_25,_1967_(30834359224).jpg>
+  - Saved as: files/07-039-P1 (stories 07-039)
+- **Leonard's M&O Subway PCC at Station 4, Fort Worth, TX on March 25, 1967 02 (22566670956).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Roger Puta, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leonard%27s_M%26O_Subway_PCC_at_Station_4,_Fort_Worth,_TX_on_March_25,_1967_02_(22566670956).jpg>
+  - Saved as: files/07-049-P1 (stories 07-049)
+- **Leonard's M&O Subway hearld on a PCC Fort Worth, TX on March 25, 1967 (22603931441).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Roger Puta, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leonard%27s_M%26O_Subway_hearld_on_a_PCC_Fort_Worth,_TX_on_March_25,_1967_(22603931441).jpg>
+  - Saved as: files/07-049-P2 (stories 07-049)
 - **Texas and Pacific Locomotive.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Renelibrary
   - Credit line: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Locomotive.jpg>
   - Saved as: files/08-001-P1 (stories 08-001)
+- **Southern Pine Lumber Co. No. 28 at Rusk station on the Texas State Rail Road - October 2004.jpg**
+  - License: CC BY 2.0
+  - Rights holder: gnomonic
+  - Credit line: gnomonic, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_Pine_Lumber_Co._No._28_at_Rusk_station_on_the_Texas_State_Rail_Road_-_October_2004.jpg>
+  - Saved as: files/08-002-P1 (stories 08-002)
+- **Palestine Tx Texas State Railroad 20161207.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Steve Groom
+  - Credit line: Steve Groom, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Palestine_Tx_Texas_State_Railroad_20161207.jpg>
+  - Saved as: files/08-002-P2 (stories 08-002)
+- **19971018 05 DART LRV Union Station, Dallas, Texas.jpg**
+  - License: CC BY 2.0
+  - Rights holder: David Wilson
+  - Credit line: David Wilson, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:19971018_05_DART_LRV_Union_Station,_Dallas,_Texas.jpg>
+  - Saved as: files/08-009-P1 (stories 08-009)
+- **METRORail.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: judson (Flickr)
+  - Credit line: judson (Flickr), CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:METRORail.jpg>
+  - Saved as: files/08-015-P1 (stories 08-015)
+- **Houston Metro (40172983).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Katherine Johnson
+  - Credit line: Katherine Johnson, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Houston_Metro_(40172983).jpg>
+  - Saved as: files/08-015-P2 (stories 08-015)
 - **UP844 - Flickr - pinemikey.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Michael Martin
   - Credit line: Michael Martin, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:UP844_-_Flickr_-_pinemikey.jpg>
   - Saved as: files/08-020-P1 (stories 08-020)
+- **Austin Metrorail.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Michlaovic, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Austin_Metrorail.jpg>
+  - Saved as: files/08-021-P1 (stories 08-021)
+- **A Long Wait for the Train (4292403288).jpg**
+  - License: CC BY 2.0
+  - Rights holder: cogdogblog (Alan Levine)
+  - Credit line: cogdogblog (Alan Levine), CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_Long_Wait_for_the_Train_(4292403288).jpg>
+  - Saved as: files/08-021-P2 (stories 08-021)
 - **State Funeral for 41st President George H. W. Bush Train Departure Ceremony 181206-A-EV635-500.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
