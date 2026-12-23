@@ -433,7 +433,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Canadian Museum of History
   - Credit line: Edwin Lester Brittain, Canadian Museum of History, PR2004-010.16.1-46, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Duke_and_Duchess_of_Cornwall%27s_train,_Ottawa_(PR2004-010.16.1-46).jpg>
-  - Saved as: files/168-005-P1 (stories 168-005, 168-008, 168-009)
+  - Saved as: files/168-005-P1 (stories 168-005, 168-008, 168-009, 68-037)
 - **Falls "Des Chats." Ottawa River, Canada LCCN95503142.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -529,7 +529,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
-  - Saved as: files/201-037-P1 (stories 201-037)
+  - Saved as: files/201-037-P1 (stories 201-037, 50-022)
 - **Sosnowiec - Dworzec W. W. 1921 (71432491).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -710,6 +710,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Photo by DAVID ILIFF. License: CC BY-SA 3.0
   - Page: <https://commons.wikimedia.org/wiki/File:Clayton_Tunnel,_West_Sussex,_England_-_May_2012.jpg>
   - Saved as: files/33-001-P1 (stories 33-001)
+- **People in open Railway Carriages c.1870's (10468243435).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Archives New Zealand
+  - Credit line: Archives New Zealand, ABIN W3337 Box 252, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:People_in_open_Railway_Carriages_c.1870%27s_(10468243435).jpg>
+  - Saved as: files/33-022-P1 (stories 33-022)
 - **Freight train at site of Straffan station (geograph 2436124).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: TheTurfBurner
@@ -806,6 +812,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: José Demaría López, Mundo Gráfico, 20 March 1912, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gobierno_Canalejas_1912.jpg>
   - Saved as: files/48-005-P1 (stories 48-005)
+- **Wien Nordbahnhof Hofwartesaal.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, from Alfred Horn, Die Kaiser Ferdinands-Nordbahn (1971), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wien_Nordbahnhof_Hofwartesaal.jpg>
+  - Saved as: files/50-029-P1 (stories 50-029)
+- **Kopfstetten-Eckartsau alter Bahnhof 2016-08-18.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Herbert Ortner
+  - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kopfstetten-Eckartsau_alter_Bahnhof_2016-08-18.jpg>
+  - Saved as: files/51-001-P1 (stories 51-001)
 - **Gezicht op spoorbrug over de Leede, Objectnr PV PV89526.1.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0); Historische Vereniging Oud Leiden
@@ -902,6 +920,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Associated Press, The New York Times, 7 May 1923, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:May_7,_1923_NYT_map_of_the_Lincheng_Incident.png>
   - Saved as: files/54-012-P1 (stories 54-012)
+- **Huanggutun Incident02.PNG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Asahi Graph, 13 June 1928, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Huanggutun_Incident02.PNG>
+  - Saved as: files/55-006-P1 (stories 55-006)
 - **Steam-Locomotive-on-the-coast-in-Yokohama-1874-Utagawa-Hiroshige-III.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1274,3 +1298,39 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tyrrell Photographic Collection, Powerhouse Museum, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Redfern_Station,_NSW,_1900.jpg>
   - Saved as: files/62-008-P1 (stories 62-008)
+- **Prince of Wales lays last stone of Victoria Bridge.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: George Henry Andrews, McCord Stewart Museum, M990X.374.1, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Prince_of_Wales_lays_last_stone_of_Victoria_Bridge.jpg>
+  - Saved as: files/67-013-P1 (stories 67-013)
+- **Ontario, Simcoe and Huron Railway Collingwood Stn.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, from the Toronto Railway Historical Association, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ontario,_Simcoe_and_Huron_Railway_Collingwood_Stn.jpg>
+  - Saved as: files/67-014-P1 (stories 67-014)
+- **Johnamacdonaldfuneraltrain.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Dominion Illustrated, Library and Archives Canada, C-007127, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Johnamacdonaldfuneraltrain.jpg>
+  - Saved as: files/68-010-P1 (stories 68-010)
+- **Ottawa Electric Railway Car Britannia on the Bay 1900.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Andrew Merrilees, Library and Archives Canada, PA-136683, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ottawa_Electric_Railway_Car_Britannia_on_the_Bay_1900.JPG>
+  - Saved as: files/68-024-P1 (stories 68-024)
+- **Locomotive Parade, Rainhill 1980 , 4472 Flying Scotsman - geograph.org.uk - 6874430.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, Geograph Britain and Ireland, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_Parade,_Rainhill_1980_,_4472_Flying_Scotsman_-_geograph.org.uk_-_6874430.jpg>
+  - Saved as: files/69-024-P1 (stories 69-024)
+- **Ottawa's old Union Station (20131969953).jpg**
+  - License: CC BY 2.0
+  - Rights holder: shankar s.
+  - Credit line: shankar s., CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ottawa%27s_old_Union_Station_(20131969953).jpg>
+  - Saved as: files/69-036-P1 (stories 69-036)
