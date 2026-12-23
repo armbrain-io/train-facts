@@ -1,0 +1,15 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-022-001,Britain,,1895,1894-1895 season,broccoli,"8,700",tons,West Cornwall,"London, Birmingham, Manchester and other centres",,,The page does not name the railway.
+SHIP-022-002,Britain,,1900,1899-1900 season,broccoli,"14,770",tons,West Cornwall,"London, Birmingham, Manchester and other centres",,,The page does not name the railway.
+SHIP-022-003,Britain,,1903,1902-1903 season,broccoli,"17,000",tons,West Cornwall,"London, Birmingham, Manchester and other centres",,,The page does not name the railway.
+SHIP-022-004,Britain,,1904,1903-1904 season,broccoli,"14,373",tons,West Cornwall,"London, Birmingham, Manchester and other centres",,,A bad season. The page does not name the railway.
+SHIP-022-005,Britain,Great Central Railway,1904,,fish,"164,000",tons,Grimsby,,,,"All fish sent away from Grimsby. Busy days sent 700 or 800 tons by rail, and the book calls 1,200 tons a record for one day."
+SHIP-022-006,Britain,London and North-Western Railway,1904,,American meat,"45,000",tons,Liverpool,London,,,"Printed as ""close on 45,000 tons"". Special meat trains ran almost daily, most on Mondays and Thursdays, averaging fifteen trucks."
+SHIP-022-007,Britain,Great Eastern Railway,1904,"one day, 4 July",fruit and vegetables,104 tons 16 cwt. 2 qrs,"tons, cwt and quarters",Wisbech,,,,"One heavy day at the height of the season: 20,737 packages in 341 consignments from 282 senders."
+SHIP-022-008,Britain,Great Central Railway,,average day,small parcels of fish,"1,200",parcels a day,Grimsby,all parts of the country,,,"Busy days ran to 1,700 or 1,800, and in Lent as many as 4,000 were handled in a day. The book is dated 1905 and gives no year for the figure, so the year is empty."
+SHIP-022-009,Britain,Midland Railway,1899,,"excess luggage, parcels, carriages, horses, dogs, etc.",,,,,"626,686",British pounds,Money taken on passenger trains for things other than ordinary travellers and mails. The table gives no quantity.
+SHIP-022-010,Britain,Lynton and Barnstaple Railway,1899,,"excess luggage, parcels, carriages, horses, dogs, etc.",,,,,434,British pounds,Money taken on passenger trains for things other than ordinary travellers and mails. The table gives no quantity.
+SHIP-022-011,Britain,Midland Railway,1899,,live stock,,,,,"93,923",British pounds,Receipts only; the table gives no number of animals.
+SHIP-022-012,Britain,North-Eastern Railway,1912,,minerals,"47,713,503",tons,,,"3,328,694",British pounds,"The company's 1912 general merchandise was 15,966,963 tons."
+SHIP-022-013,Britain,Neath and Brecon Railway,1912,,minerals,"1,346,912",tons,,,"54,659",British pounds,On a line 40 miles long.
+SHIP-022-014,Britain,"London Corporation (Foreign Cattle Market, Deptford Railway)",1912,,general merchandise,62,tons,,,3,British pounds,"A year's whole traffic on a market siding run as a railway. A footnote gives it as a single line of 2 furlongs 2 chains, and the trains ran 22 miles."
