@@ -9,7 +9,7 @@
 - In accounts, revenue is traffic receipts only. Sundry receipts and balances brought forward are left out. Route length is given only where the source shows the same mileage for both half-years.
 - National figures cover the United Kingdom, so they include Ireland.
 - The magazine article gives its railway a made-up name, so the railroad is empty in the pay rows.
-- Names are spelled without a hyphen ("London and North Western", "South Eastern") because the sources print both ways. Batch 019 uses "London and North-Western". Same company.
+- The sources print railway names with and without a hyphen. "London and North-Western Railway" follows batch 019; the others ("South Eastern", "South Western") are written without one.
 - Raised decimal points are written as ordinary points in values and kept as printed in quotes.
 - Farm wages for 1850 come from a table of counties. The same table gives bread, meat and butter prices but prints no weight, so they are not recorded. The per-week cottage rent is printed beside the yearly figure.
 
@@ -21,7 +21,8 @@
 - United Kingdom, 1860: the two receipts add to £100 more than the printed total.
 - United Kingdom, 1863: they add to £29,000 more. The 1865 book gives goods receipts of £16,634,689, which brings the sum within £180 of the total. Both figures are noted.
 - United Kingdom, 1865: they add to £547 less than the printed total.
-- United Kingdom, 1859: merchandise is 22,005,737 tons on one page and 27,005,737 on another page of the same book. The second fits the book's later sums. The row keeps the first and says so.
+- United Kingdom, 1859: merchandise is 22,005,737 tons on one page and 27,005,737 on another page of the same book. The second fits the book's later sums. The row keeps the first, and the second is a separate fact (amount_conflicting).
+- Imported cattle, 1866: the value per animal times the number does not give the printed total; the row says so.
 - Edinburgh and Glasgow fare war: the table heads the fares as return tickets, but the distance is one way and the text only says "regular fare".
 
 ## Sites skipped and gaps
@@ -30,3 +31,6 @@
 - The Internet Archive's search inside a book failed with a server error, so later parts of long books were found by turning pages.
 - One page image on Dickens Journals Online (an 1851 piece on the excursion train tax) was not found at the address tried.
 - Missing: beer, prices of rails and sleepers, coke prices, insurance, lodging, company accounts between 1856 and 1865 and after 1866, parcels rates, and rates between named places.
+
+## After the check
+- All 99 records kept; 53 had quote, name or summary fixes. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
