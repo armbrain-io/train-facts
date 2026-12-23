@@ -1,0 +1,13 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-066-001,Greece,,1951,track worker (Streckenarbeiter),2950,old drachmas,hour,,,,"Agreed minimum pay in October. In old drachmas: the page says 1 new drachma was 1,000 old ones, so this is 2.95 new drachmas."
+WAGE-066-002,Greece,,1957,track worker (Streckenarbeiter),4.23,drachmas,hour,,,,Agreed minimum pay in October. The hourly figure was worked out from monthly pay on an 8-hour day. It covers Athens only. 
+WAGE-066-003,Greece,,1959,track worker (Streckenarbeiter),4.53,drachmas,hour,,,,Agreed minimum pay in October. The hourly figure was worked out from monthly pay on an 8-hour day. It covers Athens only. The same rate is printed for 1958.
+WAGE-066-004,Greece,,1957,freight loader (Verladearbeiter),5.29,drachmas,hour,,,,Agreed minimum pay in October. The hourly figure was worked out from monthly pay on an 8-hour day. It covers Athens only. The same rate is printed for 1958 and 1959.
+WAGE-066-005,Greece,,1959,"driver (Fahrer), trams and buses",8.17,drachmas,hour,,,,Agreed minimum pay in October. The hourly figure was worked out from monthly pay on an 8-hour day. It covers Athens only. Road pay for comparison.
+WAGE-066-006,Greece,,1959,"truck driver (truck under 2 tons) (Lastwagenfahrer (Lkw unter 2 t)), city goods haulage",6.72,drachmas,hour,,,,Agreed minimum pay in October. The hourly figure was worked out from monthly pay on an 8-hour day. It covers Athens only. Road pay for comparison.
+WAGE-066-007,Yugoslavia,,1956,"wage workers, all branches (Arbeiter)",9230,dinars,month,,,"workers outside transport, crafts and municipal services","Average regular pay of workers. Transport is left out, so railway staff are not in it."
+WAGE-066-008,Yugoslavia,,1960,"wage workers, all branches (Arbeiter)",14820,dinars,month,,,"workers outside transport, crafts and municipal services","Average regular pay of workers. Transport is left out, so railway staff are not in it."
+WAGE-066-009,Yugoslavia,,1960,"farm estate worker (Landwirtschaftliche Güter, Arbeiter)",63.0,dinars,hour,,,,Average hourly pay on farm estates. The same table gives 73.4 for all branches.
+WAGE-066-010,Bulgaria,,1952,transport workers and staff (Transport),61,leva,month,,,,"Average monthly pay. All transport, not railways alone."
+WAGE-066-011,Bulgaria,,1965,transport workers and staff (Transport),103,leva,month,,,,"Average monthly pay. All transport, not railways alone."
+WAGE-066-012,Bulgaria,,1965,farm workers and staff (Landwirtschaft),82,leva,month,,,,Average monthly pay. Collective farms (LPG) are left out.

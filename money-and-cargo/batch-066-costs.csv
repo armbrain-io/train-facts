@@ -1,0 +1,18 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-066-001,Greece,,,everyday price,horse hire in the Peloponnese,8,drachmas,day,"8 to 10 drachmas a day; the low end is given. It includes the keep of the horse and its driver. From the 1909 guide, not dated."
+COST-066-002,Greece,,,everyday price,a bed for the night at Phersala,2,drachmas,other: bed,"A bed in the small railway town of Phersala, on the line from Volo to Trikkala. From the 1909 guide, not dated."
+COST-066-003,Greece,,1955,everyday price,bread (Brot),2.95,drachmas,kilogram,Average Athens shop price of bread over the year.
+COST-066-004,Greece,,1959,everyday price,bread (Brot),3.34,drachmas,kilogram,Average Athens shop price of bread over the year.
+COST-066-005,Greece,,1959,everyday price,olives (Oliven),14.27,drachmas,kilogram,Average Athens shop price of olives over the year.
+COST-066-006,Greece,,1959,everyday price,olive oil (Olivenöl),19.64,drachmas,kilogram,Average Athens shop price of olive oil over the year.
+COST-066-007,Yugoslavia,,1955,everyday price,mixed bread (Brot Misch),39.4,dinars,kilogram,"Average shop price of mixed bread. The 1955 figure is an average over several towns, not one city."
+COST-066-008,Yugoslavia,,1960,everyday price,mixed bread (Brot Misch),50.0,dinars,kilogram,Average shop price of mixed bread. From January 1958 the prices are for Belgrade.
+COST-066-009,Yugoslavia,,1955,everyday price,plum brandy over 40 percent (Schnaps Pflaumen über 40 %),286.0,dinars,liter,"Average shop price of plum brandy over 40 percent. The 1955 figure is an average over several towns, not one city."
+COST-066-010,Yugoslavia,,1960,everyday price,plum brandy over 40 percent (Schnaps Pflaumen über 40 %),468.2,dinars,liter,Average shop price of plum brandy over 40 percent. From January 1958 the prices are for Belgrade.
+COST-066-011,Yugoslavia,,1955,everyday price,brown coal (Braunkohle),2012,dinars,"other: 1,000 kilograms","Average shop price of brown coal. The 1955 figure is an average over several towns, not one city. This is the price in the shops, not what a railway paid."
+COST-066-012,Yugoslavia,,1960,everyday price,brown coal (Braunkohle),3290,dinars,"other: 1,000 kilograms","Average shop price of brown coal. From January 1958 the prices are for Belgrade. This is the price in the shops, not what a railway paid."
+COST-066-013,Romania,,1960,everyday price,white bread (Weißbrot),4.00,lei,kilogram,Shop price of white bread.
+COST-066-014,Romania,,1964,everyday price,white bread (Weißbrot),4.40,lei,kilogram,Shop price of white bread.
+COST-066-015,Romania,,1964,everyday price,pork (Schweinefleisch),26.00,lei,kilogram,Shop price of pork. It was 15 lei in 1960.
+COST-066-016,Bulgaria,,1952,everyday price,mixed bread (Mischbrot),0.22,leva,kilogram,Shop price of bread.
+COST-066-017,Bulgaria,,1965,everyday price,mixed bread (Mischbrot),0.15,leva,kilogram,Shop price of bread. It is 0.15 in every column from 1960 to 1965.
