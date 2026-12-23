@@ -15,3 +15,6 @@
 - Skipped: the Internet Archive copies of the South Manchuria Railway progress reports and of the 1930s China Year Books. The one item page read (progress report 1907-1928) names no source for the scan, so it could not be shown where it came from. The rest share that style of upload; they are listed as leads. Manchuria, land of opportunities (manchurialand00soutuoft) returned an error. A 1911 US report on the railway situation in China and Kent's 1907 book were looked at through text summaries only and not used. No site showed a CAPTCHA or refused the browser.
 - No Chinese or Japanese page was used. Chinese titles were included in one Internet Archive search and only gave leads.
 - Gaps: nothing before 1905 or after 1921 with a firm year; no railway workers' pay; no freight rate for a named trip; no water, rail, tax or insurance rows; no season for any cargo.
+
+## After the check
+- All 107 records kept; the checker changed wording, quotes and links only. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
