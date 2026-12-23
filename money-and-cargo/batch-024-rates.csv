@@ -1,10 +1,10 @@
 id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
-RATE-024-001,Britain,British Railways,1952,coal and coke,,,,2.35,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 56.3 miles.
-RATE-024-002,Britain,British Railways,1954,coal and coke,,,,2.65,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 56.3 miles.
-RATE-024-003,Britain,British Railways,1956,coal and coke,,,,2.91,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 56.8 miles.
-RATE-024-004,Britain,British Railways,1958,coal and coke,,,,3.28,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 54.6 miles.
-RATE-024-005,Britain,British Railways,1960,coal and coke,,,,3.22,British pence,other: net ton mile,average,Average money received for moving one ton one mile.
-RATE-024-006,Britain,British Railways,1962,coal and coke,,,,3.39,British pence,other: net ton mile,average,Average money received for moving one ton one mile.
+RATE-024-001,Britain,British Railways,1952,coal and coke,,,,2.35,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 56.3 miles. The ton-miles include some traffic carried free.
+RATE-024-002,Britain,British Railways,1954,coal and coke,,,,2.65,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 56.3 miles. The ton-miles include some traffic carried free.
+RATE-024-003,Britain,British Railways,1956,coal and coke,,,,2.91,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 56.8 miles. The ton-miles include some traffic carried free.
+RATE-024-004,Britain,British Railways,1958,coal and coke,,,,3.28,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average coal haul was 54.6 miles. The ton-miles include some traffic carried free.
+RATE-024-005,Britain,British Railways,1960,coal and coke,,,,3.22,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The ton-miles include some traffic carried free.
+RATE-024-006,Britain,British Railways,1962,coal and coke,,,,3.39,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The ton-miles include some traffic carried free.
 RATE-024-007,Britain,British Railways,1964,coal and coke,,,,3.29,British pence,other: net ton mile,average,Average money received for moving one ton one mile. From 1963 the ton-miles leave out traffic carried free.
 RATE-024-008,Britain,British Railways,1963,iron and steel,,,,3.15,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average iron and steel haul was 66.6 miles.
 RATE-024-009,Britain,British Railways,1964,iron and steel,,,,2.93,British pence,other: net ton mile,average,Average money received for moving one ton one mile. The average iron and steel haul was 70.3 miles.
