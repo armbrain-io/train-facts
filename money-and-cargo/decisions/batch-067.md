@@ -7,7 +7,7 @@
 - Finnish 1889 accounts are split by line. The six lines add up to the state total in every row used. Kouvola-Kuopio opened on 1 October 1889, so its row covers about three months.
 - Finnish 1873 and 1882 accounts are in thousands of marks.
 - Finnish prices of 1870 to 1890 are official prices for taxes and public labour duty, set each November. They are not shop prices, and the day's work is not a wage paid. They are filed as everyday prices.
-- Finnish pine cone rates have no year on the page read. The page speaks of "the railways", so no company name is given.
+- Finnish tree cone rates (pine or spruce, the page before says) have no year on the page read. The page speaks of "the railways", so no company name is given.
 - Frauenfeld-Wil was a narrow street railway of about 18 km. Its report was written by its own operating manager. Fares and the baggage rate have no year.
 - Frauenfeld-Wil freight income covers baggage, animals and goods.
 - Swiss accounts of 1868 give receipts only.
@@ -40,3 +40,6 @@
 - Nothing after 1917, and nothing from before 1866.
 - No mountain lines, no Swiss federal railways, no Danish private lines.
 - No Danish fares and no cheese rates.
+
+## After the check
+- 77 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
