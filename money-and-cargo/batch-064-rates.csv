@@ -1,0 +1,4 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-064-001,Czechoslovakia,Československé státní dráhy,1919,all goods (nákladní),,,,100,,other: percent rise in rates,published,"Goods rates taken over from the old Austrian and Hungarian state railways went up by 100 percent on 1 July 1919. This is a rise, not a price."
+RATE-064-002,Czechoslovakia,Československé státní dráhy,1920,goods other than coal (nákladní),,,,100,,other: percent rise in rates,published,"Second rise in Czechoslovak goods rates, 16 May 1920: 100 percent for everything except coal. This is a rise, not a price."
+RATE-064-003,Czechoslovakia,Československé státní dráhy,1920,coal (uhlí),,,,150,,other: percent rise in rates,published,"On 16 May 1920 coal rates rose by 150 percent while other goods rose by 100 percent. This is a rise, not a price."
