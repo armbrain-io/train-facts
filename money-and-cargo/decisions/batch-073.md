@@ -7,10 +7,10 @@
 - 1917, 1928: some jobs sit in an hourly table but a footnote says the figure is a day's pay. Those rows are per day.
 - 1928 and 1934 pay is the plain rate without overtime. The monthly figure in extras is all pay.
 - Average fares per mile are income divided by miles travelled, not printed fares.
-- The 1909 travel handbook prints fares with no date and, on the pages read, no class. Year and class are left empty (class is filled only for parlor car, chair car and sleeper prices).
+- The 1909 travel handbook prints fares with no date and, on the pages read, no class. The scan has no title page: the date comes from the publisher's list bound in front ("Fourth edition. 1909", scan n6) and the foot of page 379 ("4th Edit.", scan n578). Year and class are left empty (class is filled only for parlor car, chair car and sleeper prices).
 - Denver to Salt Lake City and Ogden: one fare, two end points. The end point is kept as printed and the distance left empty.
-- The 1939 Chicago & North Western pages carry no name or date themselves. Both come from the page that hosts the scan, as in batch 010. The table calls the fares approximate. Fares with a letter mark were not used. The dot beside some towns (Duluth here) means that summer round trip fares were also available.
-- No page of the 1939 fare table or the 1920 park leaflet states the country in one sentence next to the prices. The country quotes there are the nearest wording printed.
+- The 1939 Chicago & North Western fare pages print no date and no railroad title. Both come from the page that hosts the scan, as in batch 010. A note on the third page speaks of "C. & N. W." parlor car rooms, which fits the railroad. The table calls the fares approximate. Fares with a letter mark were not used. The dot beside some towns (Duluth here) means that summer round trip fares were also available.
+- The 1939 fare pages do not state the country. The country quotes there name the starting city and state. The Yellowstone country quotes name the states.
 - The Yellowstone board rate for 1912 says "not exceeding", so it is an upper limit and was not used. The 1920 rates are headed as authorized by the Government.
 - Everyday prices are resort prices, not town prices.
 - Freight ton-miles by month include the railroads' own (nonrevenue) freight, so money divided by ton-miles is not a rate.
@@ -33,3 +33,6 @@
 ## Gaps
 
 - No fares between named places dated 1900 to 1938 (the handbook fares are undated). No pay by job on one named railroad; see leads.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
