@@ -284,6 +284,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Achille Mauri, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_Terni-Rieti-L%27Aquila_(1883)_-_stazione_di_Rieti.jpg>
   - Saved as: files/104-001-P2 (stories 104-001)
+- **SBB Historic - F 111 00006 048 - Eroeffnungszug am 23 Mai 1882 in Bellinzona cropped.webp**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: Unknown author, SBB Historic F 111 00006 048, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_111_00006_048_-_Eroeffnungszug_am_23_Mai_1882_in_Bellinzona_cropped.webp>
+  - Saved as: files/106-003-P1 (stories 106-003)
+- **SBB Historic - F 111 00006 026 - Gotthardtunnel Nordportal mit Dampflok E 2 2 11 oder E 2 2 12 cropped.webp**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: Unknown author, SBB Historic F 111 00006 026, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_111_00006_026_-_Gotthardtunnel_Nordportal_mit_Dampflok_E_2_2_11_oder_E_2_2_12_cropped.webp>
+  - Saved as: files/106-003-P2 (stories 106-003)
 - **Lake Loppio Garda Lake of Italy.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -302,6 +314,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Herbert Ortner, CC BY 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:U37_parenzana_koper.jpg>
   - Saved as: files/106-006-P1 (stories 106-006)
+- **Redondela, entrada del pueblo, Hauser y Menet, 1893.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Hauser y Menet, Biblioteca Nacional de España, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Redondela,_entrada_del_pueblo,_Hauser_y_Menet,_1893.jpg>
+  - Saved as: files/107-002-P1 (stories 107-002)
+- **Vilagarcia, Museo ferrocarril 23032010 02-01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Lameiro
+  - Credit line: Lameiro, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vilagarcia,_Museo_ferrocarril_23032010_02-01.jpg>
+  - Saved as: files/107-004-P1 (stories 107-004, 107-017)
+- **Estación de Guillarei.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bene Riobó
+  - Credit line: Bene Riobó, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Guillarei.jpg>
+  - Saved as: files/107-009-P1 (stories 107-009)
+- **Ourense 30-07-2008 06 estacion.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: JT Curses
+  - Credit line: JT Curses, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ourense_30-07-2008_06_estacion.jpg>
+  - Saved as: files/107-013-P1 (stories 107-013)
+- **Litrografia da Ponte Vella Internacional do Miño.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: After a photo by D.M. Fernandez Soler, Colección Seoane Prado, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Litrografia_da_Ponte_Vella_Internacional_do_Mi%C3%B1o.jpg>
+  - Saved as: files/107-015-P1 (stories 107-015)
+- **Hotel Avelino, Mondariz, 1910.png**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: Vida Gallega, Biblioteca Dixital de Galicia (Galiciana), CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hotel_Avelino,_Mondariz,_1910.png>
+  - Saved as: files/107-018-P1 (stories 107-018)
+- **València. Estació del Grau.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Enrique Íñiguez Rodríguez (Qoan)
+  - Credit line: Enrique Íñiguez Rodríguez (Qoan), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Val%C3%A8ncia._Estaci%C3%B3_del_Grau.JPG>
+  - Saved as: files/107-021-P1 (stories 107-021)
+- **Portada principal de la Estacion del Norte de Valencia.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 ES
+  - Rights holder: Tadeo Crespi
+  - Credit line: Tadeo Crespi, CC BY-SA 3.0 ES, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Portada_principal_de_la_Estacion_del_Norte_de_Valencia.jpg>
+  - Saved as: files/107-030-P1 (stories 107-030)
 - **Una vista de la Plaza Mayor en 1885.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
