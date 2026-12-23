@@ -1,0 +1,20 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-018-001,United States,,1998,,"total tons, all cargo",3225996,tons,Mexico,Laredo,,,"Northbound rail freight through Laredo: 124,412 cars. Worked out from a sample of railroad waybills."
+SHIP-018-002,United States,,1998,,"total tons, all cargo",10569139,tons,Laredo,Mexico,,,"Southbound rail freight through Laredo: 179,731 cars. Worked out from a sample of railroad waybills."
+SHIP-018-003,United States,,1998,,"total tons, all cargo",5295794,tons,Eagle Pass,Mexico,,,"Southbound rail freight through Eagle Pass: 87,943 cars. Worked out from a sample of railroad waybills."
+SHIP-018-004,United States,,1998,,"total tons, all cargo",3052486,tons,El Paso,Mexico,,,"Southbound rail freight through El Paso: 72,913 cars. Worked out from a sample of railroad waybills."
+SHIP-018-005,United States,,1998,,"total tons, all cargo",2019688,tons,Brownsville,Mexico,,,"Southbound rail freight through Brownsville: 22,828 cars. Worked out from a sample of railroad waybills."
+SHIP-018-006,United States,,1998,,"total tons, all cargo",3120,tons,Mexico,Presidio,,,Northbound rail freight through Presidio: 40 cars. Worked out from a sample of railroad waybills.
+SHIP-018-007,United States,,1998,,"total tons, all cargo",3640,tons,Presidio,Mexico,,,Southbound rail freight through Presidio: 40 cars. Worked out from a sample of railroad waybills.
+SHIP-018-008,United States,,1998,,farm products,6837995,tons,,Mexico,,,"Southbound rail freight through the Texas-Mexico crossings: 73,241 cars. Worked out from a sample of railroad waybills."
+SHIP-018-009,United States,,1998,,chemicals or allied products,1802124,tons,,Mexico,,,"Southbound rail freight through the Texas-Mexico crossings: 20,788 cars. Worked out from a sample of railroad waybills."
+SHIP-018-010,United States,,1998,,waste or scrap materials not identified by producing industry,1465668,tons,,Mexico,,,"Southbound rail freight through the Texas-Mexico crossings: 23,936 cars. Worked out from a sample of railroad waybills."
+SHIP-018-011,United States,,1998,,transportation equipment,1640328,tons,Mexico,,,,"Northbound rail freight through the Texas-Mexico crossings: 87,400 cars. Worked out from a sample of railroad waybills."
+SHIP-018-012,United States,,2025,,Chemicals,47.2,other: million tons,Texas,,,,"Rail freight starting in Texas in 2025: 498,100 units. An estimate by the railroad trade association."
+SHIP-018-013,United States,,2025,,Nonmetallic minerals,31.0,other: million tons,Texas,,,,"Rail freight starting in Texas in 2025: 283,200 units. An estimate by the railroad trade association."
+SHIP-018-014,United States,,2025,,Petroleum products,13.9,other: million tons,Texas,,,,"Rail freight starting in Texas in 2025: 161,900 units. An estimate by the railroad trade association."
+SHIP-018-015,United States,,2025,,Intermodal,15.0,other: million tons,Texas,,,,"Rail freight starting in Texas in 2025: 1,049,400 units. An estimate by the railroad trade association. Intermodal means containers and truck trailers."
+SHIP-018-016,United States,,2025,,Coal,34.0,other: million tons,,Texas,,,"Rail freight ending in Texas in 2025: 281,100 units. An estimate by the railroad trade association."
+SHIP-018-017,United States,,2025,,Farm products,19.1,other: million tons,,Texas,,,"Rail freight ending in Texas in 2025: 179,900 units. An estimate by the railroad trade association."
+SHIP-018-018,United States,Texas Pacifico,2023,Through April,all carloads,3757,carloads,,,,,"Traffic on the state-owned South Orient line, about 391 miles from San Angelo Junction to Presidio on the border. The report says demand for sand fell as Permian Basin oil business changed."
+SHIP-018-019,United States,Texas & Pacific Railway Co.,,,all station business during the oil boom,,,Ranger,,1000000,US dollars,"One oil town's station took up to $1,000,000 in a month, against about $1,000 before. This is a railroad witness's round figure, and the page gives no year for it."

@@ -1,0 +1,14 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-018-001,United States,,1924,everyday price,"Bread, Dallas",8.7,US cents,other: pound,Average shop price in Dallas for 1924. It was 5.4 cents in 1913.
+COST-018-002,United States,,1924,everyday price,"Milk, fresh, Dallas",15.0,US cents,other: quart,Average shop price in Dallas for 1924. It was 10.3 cents in 1913.
+COST-018-003,United States,,1924,everyday price,"Eggs, strictly fresh, Dallas",40.8,US cents,other: dozen,Average shop price in Dallas for 1924. It was 28.4 cents in 1913. Prices went from 25.8 cents in April to 64.7 in December.
+COST-018-004,United States,,1928,everyday price,"an hour's pay for a city street laborer, Houston",54.5,US cents,other: hour,"Pay for unskilled street work hired by the city, for a 44-hour week. Not railroad pay; it shows what plain labor cost."
+COST-018-005,United States,,1928,everyday price,"an hour's pay for a city street laborer, Dallas",40.0,US cents,other: hour,"Pay for unskilled street work hired by the city, for a 48-hour week. Not railroad pay; it shows what plain labor cost."
+COST-018-006,United States,,1928,everyday price,"an hour's pay for a city street laborer, Laredo",18.8,US cents,other: hour,"Pay for unskilled street work hired by the city, for a 48-hour week. Not railroad pay; it shows what plain labor cost."
+COST-018-007,United States,,1928,everyday price,"an hour's pay for a city street laborer, McAllen",15.0,US cents,other: hour,"Pay for unskilled street work hired by the city, for a 58-hour week. Not railroad pay; it shows what plain labor cost."
+COST-018-008,United States,,1955,taxes,Property Taxes Levied,587,US dollars,mile,"State and local property tax per mile of track on all railroads in Texas: $9,020,697 on 15,379 miles."
+COST-018-009,United States,,1960,taxes,Property Taxes Levied,692,US dollars,mile,"State and local property tax per mile of track on all railroads in Texas: $10,157,071 on 14,678 miles."
+COST-018-010,United States,,1965,taxes,Property Taxes Levied,718,US dollars,mile,"State and local property tax per mile of track on all railroads in Texas: $10,274,107 on 14,308 miles."
+COST-018-011,United States,,1970,taxes,Property Taxes Levied,973,US dollars,mile,"State and local property tax per mile of track on all railroads in Texas: $13,179,225 on 13,545 miles. From 1966 the totals include switching and terminal companies."
+COST-018-012,United States,,1974,taxes,Property Taxes Levied,1074,US dollars,mile,"State and local property tax per mile of track on all railroads in Texas: $14,281,653 on 13,301 miles. From 1966 the totals include switching and terminal companies."
+COST-018-013,United States,Class I railroads,2026,fuel,fuel surcharge on grain cars,0.76,US dollars,mile,Average fuel charge per car per mile that the big railroads added to grain shipments nationwide in November 2026. A year before it was $0.19.
