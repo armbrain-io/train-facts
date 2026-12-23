@@ -1,0 +1,19 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-078-001,France,,1950,fuel,essence ordinaire (regular petrol),47,old French francs,other: litre,Average price of one litre of regular petrol in 1950: 47 old francs.
+COST-078-002,France,,1960,fuel,essence ordinaire (regular petrol),0.99,French francs,other: litre,Average price of one litre of regular petrol in 1960: 0.99 francs.
+COST-078-003,France,,1970,fuel,essence ordinaire (regular petrol),1.07,French francs,other: litre,Average price of one litre of regular petrol in 1970: 1.07 francs.
+COST-078-004,France,,1980,fuel,essence ordinaire (regular petrol),3.20,French francs,other: litre,Average price of one litre of regular petrol in 1980: 3.20 francs.
+COST-078-005,France,,1985,fuel,essence ordinaire (regular petrol),5.51,French francs,other: litre,Average price of one litre of regular petrol in 1985: 5.51 francs.
+COST-078-006,France,,1995,fuel,essence super avec plomb (leaded premium petrol),5.93,French francs,other: litre,Average price of one litre of leaded premium petrol in 1995: 5.93 francs.
+COST-078-007,France,,1954,everyday price,baguette de pain (baguette bread),26,old French francs,other: kilogram,Average price of a kilogram of baguette bread in 1954: 26 old francs. The source prints it in its 1950 column but a note says it is the price of this year.
+COST-078-008,France,,1960,everyday price,baguette de pain (baguette bread),1.20,French francs,other: kilogram,Average price of a kilogram of baguette bread in 1960: 1.20 francs.
+COST-078-009,France,,1970,everyday price,baguette de pain (baguette bread),2.28,French francs,other: kilogram,Average price of a kilogram of baguette bread in 1970: 2.28 francs.
+COST-078-010,France,,1980,everyday price,baguette de pain (baguette bread),6.68,French francs,other: kilogram,Average price of a kilogram of baguette bread in 1980: 6.68 francs.
+COST-078-011,France,,1985,everyday price,baguette de pain (baguette bread),10.40,French francs,other: kilogram,Average price of a kilogram of baguette bread in 1985: 10.40 francs.
+COST-078-012,France,,1995,everyday price,baguette de pain (baguette bread),15.32,French francs,other: kilogram,Average price of a kilogram of baguette bread in 1995: 15.32 francs.
+COST-078-013,France,,1954,everyday price,beefsteak bavette (flank steak),685,old French francs,other: kilogram,Average price of a kilogram of flank steak in 1954: 685 old francs. The source prints it in its 1950 column but a note says it is the price of this year.
+COST-078-014,France,,1970,everyday price,beefsteak bavette (flank steak),18.27,French francs,other: kilogram,Average price of a kilogram of flank steak in 1970: 18.27 francs.
+COST-078-015,France,,1995,everyday price,beefsteak bavette (flank steak),83.58,French francs,other: kilogram,Average price of a kilogram of flank steak in 1995: 83.58 francs.
+COST-078-016,France,,1950,everyday price,place de cinéma à Paris (cinema seat in Paris),70,old French francs,other: seat,Average price of a cinema seat in Paris in 1950: 70 old francs.
+COST-078-017,France,,1970,everyday price,place de cinéma à Paris (cinema seat in Paris),6.23,French francs,other: seat,Average price of a cinema seat in Paris in 1970: 6.23 francs.
+COST-078-018,France,,1995,everyday price,place de cinéma à Paris (cinema seat in Paris),40.85,French francs,other: seat,Average price of a cinema seat in Paris in 1995: 40.85 francs.

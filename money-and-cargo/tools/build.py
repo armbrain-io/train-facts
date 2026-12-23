@@ -122,8 +122,12 @@ def main():
                 problems.append(f"{rid}: {c} quote too long")
             if c == "currency" and not any(m in (ctx + " " + row_quote + " " + quote).lower() for m in MONEY_MARKS):
                 problems.append(f"{rid}: quotes do not show the currency {r[c]}")
+            flink = fields.get("_l", {}).get(c, link)
+            # a borrowed quote takes the label of the document its link names, not the table's main source
+            ftype = stype if flink == link else next((t for l, t in d["SOURCES"].values() if l == flink),
+                next((t for l, t in d["SOURCES"].values() if l.split("#")[0] == flink.split("#")[0]), stype))
             facts.append({"id": rid, "field": c, "value": r[c], "unit": unit_for.get(c, ""), "year": r["year"],
-                          "source_link": fields.get("_l", {}).get(c, link), "source_type": stype, "exact_quote": quote,
+                          "source_link": flink, "source_type": ftype, "exact_quote": quote,
                           "english_translation": own.get("english_" + c, own.get("english", ""))})
         for field, value, unit in converted(kind, r, fields.get("_dunit", "miles")):
             facts.append({"id": rid, "field": field, "value": value, "unit": unit, "year": r["year"],
