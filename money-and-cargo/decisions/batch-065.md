@@ -49,3 +49,11 @@ See the CSV files for the records.
 ## Gaps
 - No rows for Lebanon after 1914, Arabia, or for any railway in Persia before 1959. No railway staff pay was found. No cargo rows for figs, raisins, chrome ore or pilgrims by rail.
 - Nothing before 1900 and nothing after 1978.
+
+## Independent check
+- All 124 records were compared with their source pages. No amount, year or money had to change and no record was removed. Quotes, page links, labels, summaries and game notes were corrected; see batch-065-check.csv.
+- The 1911 fares were checked against the typed transcription only, not a scan of the book.
+- The 1901 total for all Ottoman railways is headed "Betriebsergebnisse" (operating results). It is kept as revenue because the kilometre receipts on the next page fit it; the page does not say so outright.
+
+## After the check
+- `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
