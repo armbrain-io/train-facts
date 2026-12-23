@@ -1,0 +1,7 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-079-001,Japan,Government railroads,1891,,goods (all kinds),"671,561",tons,,,"778,798",Japanese yen,"All goods hauled by government lines in Japan in fiscal year 1891, and what they earned from it."
+SHIP-079-002,Japan,Private railroads,1891,,goods (all kinds),"1,088,645",tons,,,"998,742",Japanese yen,"All goods hauled by private lines in Japan in fiscal year 1891, and what they earned from it."
+SHIP-079-003,Japan,Government railroads,1898,,goods (all kinds),"1,793,896",tons,,,"2,810,033",Japanese yen,"All goods hauled by government lines in Japan in fiscal year 1898, and what they earned from it."
+SHIP-079-004,Japan,Private railroads,1898,,goods (all kinds),"8,122,230",tons,,,"7,499,787",Japanese yen,"All goods hauled by private lines in Japan in fiscal year 1898, and what they earned from it."
+SHIP-079-005,Japan,Government railroads,1901,,goods (all kinds),"2,659,602",tons,,,"4,404,917",Japanese yen,"All goods hauled by government lines in Japan in fiscal year 1901, and what they earned from it. Charges for receiving and sending goods, 535,784 yen, are printed as a separate line and not included."
+SHIP-079-006,Japan,Private railroads,1901,,goods (all kinds),"11,750,150",tons,,,"11,431,032",Japanese yen,"All goods hauled by private lines in Japan in fiscal year 1901, and what they earned from it. Charges for receiving and sending goods, 1,199,167 yen, are printed as a separate line and not included."

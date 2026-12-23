@@ -29,3 +29,6 @@
 - The Sanyo Railway fare study (a PDF) only downloads in the browser, so it was not used. No site showed a human check.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Later recheck (Dec 23 2026 17:49 CST)
+- 11 records from the 1915 railway guide (COST-039-012 to 015, FARE-039-010 to 012 and 014 to 017) were removed: the scan is a Google-scanned university copy from HathiTrust, which refuses this project's browser.
