@@ -1,0 +1,16 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-067-001,Finland,Finnish State Railways (Suomen valtion rautatiet),1889,,forest products except firewood (Metsäntuotteita),306576,thousands of kilograms,,,,,"Timber and other forest products were 35.90 percent of all goods weight. In 1884 they weighed 138,615 thousand kg."
+SHIP-067-002,Finland,Finnish State Railways (Suomen valtion rautatiet),1889,,firewood (Halkoja),152856,thousands of kilograms,,,,,Firewood was 17.90 percent of all goods weight.
+SHIP-067-003,Finland,Finnish State Railways (Suomen valtion rautatiet),1889,,paper (Paperia),23523,thousands of kilograms,,,,,"Paper traffic, up from 14,773 thousand kg in 1884."
+SHIP-067-004,Finland,Finnish State Railways (Suomen valtion rautatiet),1889,,bricks (Tiiliä),82649,thousands of kilograms,,,,,Bricks were 9.68 percent of all goods weight.
+SHIP-067-005,Finland,Finnish State Railways (Suomen valtion rautatiet),1889,,"grain, flour, groats and bread (Jyviä, jauhoja)",65367,thousands of kilograms,,,,,"Grain, flour and bread carried by the state lines."
+SHIP-067-006,Finland,Finnish State Railways (Suomen valtion rautatiet),1889,,products of farm animals (Karjantuotteita),16562,thousands of kilograms,,,,,"Animal farm products, up from 9,725 thousand kg in 1884."
+SHIP-067-007,Finland,Finnish State Railways (Suomen valtion rautatiet),1889,,"fish, crayfish and lobster (Kaloja, krapuja ja hummeria)",5803,thousands of kilograms,,,,,An unusual cargo with its own line in the state railway table.
+SHIP-067-008,Finland,Finnish State Railways (Suomen valtion rautatiet),1884,,rags (Lumppuja),5936,thousands of kilograms,,,,,"Rag traffic fell from 5,936 thousand kg in 1884 to 2,480 in 1889."
+SHIP-067-009,Denmark,State railways of Denmark,,,meat and bacon,90800,tons,,,,,Carried in a single year on all the state lines. The book of 1905 does not say which year or which kind of ton.
+SHIP-067-010,Denmark,State railways of Denmark,,,meat and bacon,50600,tons,,Esbjerg,,,"Part of one year's traffic that went to the port of Esbjerg, then by sea to England. The book of 1905 does not say which year or which kind of ton."
+SHIP-067-011,Denmark,State railways of Denmark,,,butter,85300,tons,,,,,Carried in a single year on all the state lines. The book of 1905 does not say which year or which kind of ton.
+SHIP-067-012,Denmark,State railways of Denmark,,,butter,27700,tons,,Esbjerg,,,"Part of one year's traffic that went to the port of Esbjerg, then by sea to England. The book of 1905 does not say which year or which kind of ton."
+SHIP-067-013,Denmark,State railways of Denmark,,,eggs,28800,tons,,,,,Carried in a single year on all the state lines. The book of 1905 does not say which year or which kind of ton.
+SHIP-067-014,Denmark,State railways of Denmark,,,eggs,10000,tons,,Esbjerg,,,"Part of one year's traffic that went to the port of Esbjerg, then by sea to England. The book of 1905 does not say which year or which kind of ton."
+SHIP-067-015,Switzerland,Strassenbahn Frauenfeld-Wil,1903,,live animals (Tiere),4107,head,,,3699,Swiss francs,Animals carried on the small Frauenfeld-Wil line and the income from them in the year of the agricultural exhibition in Frauenfeld.
