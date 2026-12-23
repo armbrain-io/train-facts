@@ -35,3 +35,6 @@ See the CSV files for the records. Two rich sources give most rows: the Polish y
 
 ## Tool note
 - tools/build.py does not know the money marks "zł", "Kč" and "P" (pengő), so the batch was built with a private copy that adds "zł", "kč" and "p-ben" to its list. Nothing else was changed.
+
+## After the check
+- All 87 records kept; 39 had quote and source-type fixes. The lines with the 1919-20 percent rises and the two 1925 footnotes were confirmed with the page reader only. `tools/build.py` must not be rerun for this batch from the old data file.
