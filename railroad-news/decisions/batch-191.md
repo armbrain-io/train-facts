@@ -61,3 +61,8 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 103 of 187 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
 - Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
 - Latitude and longitude left blank.
+
+## Check, 2026-12-23 midday CST
+- All 40 records checked against their cited pages (15 pages, web reader, which summarizes).
+- 18 fixed (see batch-191-check.csv). Company names not on the Toronto timeline were removed.
+- 191-040: the site gives 15 March 1891, a Sunday.
