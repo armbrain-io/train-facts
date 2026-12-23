@@ -6,7 +6,7 @@
 - Average fares by class (Est and Ouest): the text before the table says 1865, but the table heading is lost in the fold and ends in 6. The year is left empty. The amounts were checked by dividing receipts by distance travelled. The Est figures include the ten per cent tax, the Ouest ones do not.
 - Wine tonnage by company: the table prints no unit, so the unit is empty. Gray station's figures on another page are in tonnes.
 - Coal prices in Paris are printed for groups of years (1835 to 1840 and so on) and kept that way.
-- Branch lines in Alsace and Lorraine: the table does not say "per kilometre". Two tables together show it: adding the yearly track-renewal sum per kilometre (710 francs for the Strasbourg-Barr line) to the first expense figure gives the second one exactly.
+- Branch lines in Alsace and Lorraine: the table does not say "per kilometre". Two tables together show it: adding the yearly track-renewal sum per kilometre (710 francs for the Strasbourg-Barr line) to the first expense figure gives the second one exactly. The checker confirmed this for the three lines used (Lunéville 920, Avricourt 560, Schlestadt 550 francs) and now cites the page with those sums.
 - Saint-Étienne and Roanne costs: centimes per tonne moved one kilometre. The unit comes from the paragraph just before the table. The Roanne figures have no year.
 - Rates given as a range use the first figure printed; the summary gives the range.
 - Old-style digits: 3 and 5 look alike in the 1868 book. Doubtful ones were enlarged or checked by adding up. The machine text reads the lowest pay of ticket clerks as 500; the page shows 300.
@@ -30,3 +30,11 @@
 
 ## Gaps
 - The 1830s rest on one coal price. No company freight receipts, no fares between far-apart towns, no pay for drivers, firemen or track workers, no water or insurance costs, nothing on mail, and no seasonal figures.
+
+## Changes made by the checker
+- Paris-Senlis fares: the class is now empty because the page does not name the classes.
+- Minimum pay of station accounting staff: the period is now empty because the page does not print one.
+- Full list in batch-027-check.csv.
+
+## After the check
+- All 100 records kept; 36 changed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
