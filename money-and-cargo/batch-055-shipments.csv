@@ -1,0 +1,19 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-055-001,Norway,Ofotbanen,1902-03,,"ore (Malme, Erts og Kis)",168553,tonnes,,,,,Tonnes of ore carried by Ofotbanen in the operating year 1902-03.
+SHIP-055-002,Norway,Ofotbanen,1904-05,,"ore (Malme, Erts og Kis)",1248987,tonnes,,,,,Tonnes of ore carried by Ofotbanen in the operating year 1904-05.
+SHIP-055-003,Norway,Bergen-Vossbanen,1904-05,,milk (Melk),1779,tonnes,,,,,Tonnes of milk carried by Bergen-Vossbanen in the operating year 1904-05.
+SHIP-055-004,Norway,Hovedbanen,1904-05,,spirits in barrels (Brændevin paa Træer),2591,tonnes,,,,,Tonnes of spirits in barrels carried by Hovedbanen in the operating year 1904-05.
+SHIP-055-005,Norway,Merakerbanen,1902-03,,herring and fish (Sild og Fisk),20631,tonnes,,,,,Tonnes of herring and fish carried by Merakerbanen in the operating year 1902-03.
+SHIP-055-006,Norway,Merakerbanen,1904-05,,herring and fish (Sild og Fisk),10326,tonnes,,,,,Tonnes of herring and fish carried by Merakerbanen in the operating year 1904-05.
+SHIP-055-007,Norway,Merakerbanen,1904-05,,wood pulp (Træmasse),35841,tonnes,,,,,Tonnes of wood pulp carried by Merakerbanen in the operating year 1904-05.
+SHIP-055-008,Norway,Jæderbanen,1904-05,,butter and cheese (Smør og Ost),724,tonnes,,,,,Tonnes of butter and cheese carried by Jæderbanen in the operating year 1904-05.
+SHIP-055-009,Norway,Rørosbanen,1904-05,,butter and cheese (Smør og Ost),2128,tonnes,,,,,Tonnes of butter and cheese carried by Rørosbanen in the operating year 1904-05.
+SHIP-055-010,Norway,Hovedbanen,1904-05,,"planks, boards, battens and staves (Planker, Bord, Lægter og Stav)",196071,tonnes,,,,,"Tonnes of planks, boards, battens and staves carried by Hovedbanen in the operating year 1904-05."
+SHIP-055-011,Norway,Ofotbanen,1904,,iron ore company's traffic (Luossavaara—Kiirunavaara),,,,,788897.52,Norwegian kroner,"What the ore mining company owed the Ofoten line for 1904 under its contract. Of this, 386,783.20 kroner went to cover the company's share of running costs."
+SHIP-055-012,Norway,Norwegian State Railways and Hovedbanen (Statsbanerne og Hovedbanen),1905,,timber and firewood (Trælast og Brænde),,,Storlien border crossing (either direction),,136633,Norwegian kroner,"Receipts from timber and firewood in through traffic with Sweden over the Storlien crossing, in the operating year ending 31 March 1905."
+SHIP-055-013,Norway,Norwegian State Railways (Statsbanene),1950-51,,"sawn timber (Trelast, skåren)",406.4,thousand tonnes,,,,,Wagonload traffic in sawn timber on the State Railways in 1950-51.
+SHIP-055-014,Norway,Norwegian State Railways (Statsbanene),1950-51,,artificial fertilizer (Kunstgjødning),397.5,thousand tonnes,,,,,Wagonload traffic in artificial fertilizer on the State Railways in 1950-51.
+SHIP-055-015,Norway,Norwegian State Railways (Statsbanene),1950-51,,herring and fish sent express (Sild og fisk),31.5,thousand tonnes,,,,,Wagonload traffic in herring and fish sent express on the State Railways in 1950-51.
+SHIP-055-016,Denmark,Danish State Railways (Statsdrift),1899/1900,,livestock (Kreaturer),2809494,Ctnr. of 50 kg,,,1178063,Danish kroner,Weight of livestock carried and what it earned from 1 April 1899 to 31 March 1900.
+SHIP-055-017,Switzerland,all Swiss railways together (schweizerischen Eisenbahnstatistik),1881,,animals (Thiere),661112,head,,,,,Animals carried on all Swiss railways in 1881.
+SHIP-055-018,Sweden,Swedish State Railways,1913,,iron ore from Lapland (Lappland-ore),,,,,13.8,millions of Swedish kronor,"What the State Railways earned from carrying ore from the mines in Lapland in 1913, out of 56.6 million kronor for all goods. The quantity is not given."
