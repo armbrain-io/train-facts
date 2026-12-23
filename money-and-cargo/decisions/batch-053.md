@@ -6,7 +6,7 @@
 - "Industrial Mexico" gives no date for its automobile freight rates, so year is empty. The special train rates of 1917 are printed with $ only; the currency field keeps $.
 - The Tren Maya fare sheet has no date on the page (its file name says 2026), so year is empty. Checked December 2026.
 - Averages were divided out from income and traffic where the page allows. All used rows agree.
-- 1948 shipments cover the National Railways and the Interoceanic only, full carloads only. Pesos per tonne in the summaries are our own division.
+- 1948 shipments cover the National Railways, the Interoceanic and (by the same footnote) the Tehuantepec and Veracruz to Alvarado lines, full carloads only. The year from which those two lines were added is blurred in the scan (it looks like 1938). Pesos per tonne in the summaries are our own division.
 - Accounts: traffic counts and income stand on different pages; each has its own link. Income less expenses is not printed, so net result is empty for the national rows.
 - Summaries by year: the US report "for the year ended June 30, 1918" is entered as 1918.
 - tools/build.py was not changed.
@@ -35,3 +35,6 @@
 - No 1950s or 1960s rows. No figures for single companies between 1911 and 1949.
 - No bread or lodging prices, no rail, tie or toll costs. The daily farm wage stands in for everyday prices.
 - No fares for the Insurgente, Suburbano or Chepe lines.
+
+## After the check
+- All 100 records kept; 38 changed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.

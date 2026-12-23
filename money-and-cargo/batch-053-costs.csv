@@ -1,8 +1,8 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-053-001,Mexico,,1911,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.4369,Mexican pesos,day,"Lowest daily farm pay, national figure: 0.4369 pesos. It ran from 0.3299 in the centre to 0.7500 on the Gulf. Money of the day."
-COST-053-002,Mexico,,1920,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.9700,Mexican pesos,day,"Lowest daily farm pay, national figure: 0.9700 pesos. Money of the day."
-COST-053-003,Mexico,,1930,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.8400,Mexican pesos,day,"Lowest daily farm pay, national figure: 0.8400 pesos. Money of the day."
-COST-053-004,Mexico,,1933,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.6800,Mexican pesos,day,"Lowest daily farm pay, national figure: 0.6800 pesos. Money of the day."
+COST-053-001,Mexico,,1911,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.4369,Mexican pesos,day,"Minimum daily farm wage, national figure: 0.4369 pesos. It ran from 0.3299 in the centre to 0.7500 on the Gulf. Money of the day."
+COST-053-002,Mexico,,1920,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.9700,Mexican pesos,day,"Minimum daily farm wage, national figure: 0.9700 pesos. Money of the day."
+COST-053-003,Mexico,,1930,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.8400,Mexican pesos,day,"Minimum daily farm wage, national figure: 0.8400 pesos. Money of the day."
+COST-053-004,Mexico,,1933,everyday price,"Salario mínimo diario, agricultura (a day's farm pay)",0.6800,Mexican pesos,day,"Minimum daily farm wage, national figure: 0.6800 pesos. Money of the day."
 COST-053-005,Mexico,,1918,fuel,"heavy Panuco crude oil, loaded on ship at Tampico",25,cents,other: barrel,"Heavy Panuco oil sold for 25 cents a barrel at Tampico on July 1, 1918. The sentence does not say which cents; the same page counts oil values in United States currency. This is a port price, not what a railway paid."
 COST-053-006,Mexico,Kansas City Southern de México,2012,fuel,"diesel fuel, average price",2.59,US dollars,other: gallon,Average diesel price paid by the railway in 2012: $2.59 US a gallon.
 COST-053-007,Mexico,Kansas City Southern de México,2013,fuel,"diesel fuel, average price",2.98,US dollars,other: gallon,Average diesel price paid by the railway in 2013: $2.98 US a gallon.
