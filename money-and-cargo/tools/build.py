@@ -47,13 +47,15 @@ def converted(kind, r, dunit="miles"):
     a, cur, per = r.get("amount"), r.get("currency"), r.get("per_unit")
     if a:
         try:
-            usd = float(a.replace(",", ""))/100 if cur == "US cents" else float(a.replace(",", ""))
+            c100 = cur in ("US cents", "Canadian cents")
+            usd = float(a.replace(",", ""))/100 if c100 else float(a.replace(",", ""))
+            big = cur.replace("cents", "dollars") if c100 else cur
         except ValueError:
             return out
         if per == "other: 100 pounds":
-            out.append(("amount_converted", f"{usd*1000/45.359237:.2f}", "US dollars per tonne"))
+            out.append(("amount_converted", f"{usd*1000/45.359237:.2f}", f"{big} per tonne"))
         elif per == "other: long ton (2,240 pounds)":
-            out.append(("amount_converted", f"{usd/1.0160469088:.3f}", "US dollars per tonne"))
+            out.append(("amount_converted", f"{usd/1.0160469088:.3f}", f"{big} per tonne"))
         elif per == "mile":
             out.append(("amount_converted", f"{float(a)/1.609344:.4g}", f"{cur} per kilometer"))
     return out

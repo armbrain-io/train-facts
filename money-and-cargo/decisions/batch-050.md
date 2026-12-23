@@ -2,7 +2,7 @@
 
 - Main sources, all read from page images: New Brunswick Railway Commissioners' report for the year ended 31 October 1862; Midland Railway of Canada tariff book in force from 1 January 1882; Statistical Year-book of Canada for 1890 and 1897; Canada Company emigrant guide dated 2 May 1855; a government settlers' guide with wage tables for November 1882; Grand Trunk excursion fares for 1880; American Railroad Journal of 6 March 1845.
 - The archive.org scans with ids starting cihm_ are contributed by Canadiana.org (checked on the item record of the Midland book; the others carry the same id style and were not checked one by one).
-- Money: the 1862 report prints a $ sign for New Brunswick money, so the currency says "dollars", not "Canadian dollars". The 1855 guide says its travel prices are Halifax currency (5s. to the dollar, or 4s. sterling). Its wage and food pages do not name the money, so those rows say "local" and the summary explains. The 1880 excursion list does not say whose dollars.
+- Money: the 1862 report prints a $ sign for New Brunswick money, so the currency says "dollars", not "Canadian dollars". The 1855 guide says its travel prices are Halifax currency (5s. to the dollar, or 4s. sterling). Its wage and food pages do not name the money, so those rows say only "shillings and pence" and the summary explains. The 1880 excursion list does not say whose dollars.
 - The 1845 journal prints no money sign, so the Champlain and St. Lawrence row has no currency.
 - Railway years: the 1862 report year ends 31 October. The yearbooks do not print a year end on the pages used, so fiscal_year_end is empty for them.
 - The 1862 staff list has no date of its own; it is filed under the report year. Employees' names were left out of the quotes.
@@ -35,3 +35,12 @@
 - No Canadian Pacific freight rate or fare, and no Great Western or Northern accounts of their own.
 - No sterling company accounts. No immigrant rail fare; the 1852 steamer deck fare is there for comparison.
 - No French-language source was used; time went to the sources above.
+
+## Independent check
+
+- All 100 records were reopened on the page scans. No amount or total was wrong and none was removed; changes are in batch-050-check.csv.
+- The metric facts for rates per 100 pounds were 100 times too big (cents labelled as US dollars) and are now in Canadian dollars per tonne.
+- The key to the 1882 classes is on printed pages 37 to 39 of the Midland book. "Smalls" is a minimum charge for a small consignment.
+
+## After the check
+- All 100 records kept; 41 changed, including seven metric conversions that were 100 times too big. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
