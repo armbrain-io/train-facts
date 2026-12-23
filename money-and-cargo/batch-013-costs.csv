@@ -1,0 +1,13 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-013-001,United States,Amtrak,1977,fuel,Train fuel and power,"42,999,810",US dollars,year,"Amtrak spent $42,999,810 on train fuel and electric power in fiscal 1977, 5.2 percent of all its costs."
+COST-013-002,United States,Amtrak,1977,taxes,Taxes,"9,706,315",US dollars,year,"Amtrak paid $9,706,315 in taxes in fiscal 1977."
+COST-013-003,United States,Amtrak,1977,insurance,Insurance,"9,163,337",US dollars,year,"Amtrak booked $9,163,337 for insurance in fiscal 1977. It mostly insured itself, except for some car and disaster cover."
+COST-013-004,United States,Class I railroads,1980,taxes,Total taxes,"2,585",million US dollars,year,"Class I railroads are the bigger railroads. Together they booked 2,585 million dollars in taxes for 1980: payroll, income and other taxes."
+COST-013-005,United States,Class I railroads,2009,taxes,Total taxes,"6,519",million US dollars,year,"Class I railroads are the bigger railroads. Together they booked 6,519 million dollars in taxes for 2009: payroll, income and other taxes."
+COST-013-006,United States,,2026,fuel,diesel at roadside pumps,5.937,US dollars,other: gallon,"Average US price of diesel fuel at roadside pumps in the week ending November 16, 2026: $5.937 a gallon, taxes included. That was $2.069 more than a year before. This is what trucks pay, not railroads."
+COST-013-007,United States,,1990,everyday price,white bread,0.70,US dollars,pound,A pound of white bread cost $0.70 in US shops in December 1990.
+COST-013-008,United States,,1990,everyday price,fresh whole milk,1.39,US dollars,other: half gallon,Half a gallon of whole milk cost $1.39 in US shops in December 1990.
+COST-013-009,United States,,2000,everyday price,white bread,0.99,US dollars,pound,A pound of white bread cost $0.99 in US shops in December 2000.
+COST-013-010,United States,,2010,everyday price,white bread,1.39,US dollars,pound,A pound of white bread cost $1.39 in US shops in December 2010.
+COST-013-011,United States,,2010,everyday price,fresh whole milk,3.32,US dollars,other: gallon,A gallon of whole milk cost $3.32 in US shops in December 2010.
+COST-013-012,United States,,1995,everyday price,"gasoline, all types",1.16,US dollars,other: gallon,A gallon of gasoline for a car cost $1.16 on average in US cities in January 1995.
