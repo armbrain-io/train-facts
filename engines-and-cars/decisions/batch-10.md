@@ -4,3 +4,223 @@
 
 - batch-010 (another run) holds unchecked rows. Batch 10 researches and checks those types itself under the same IDs; its rows supersede the unchecked ones. New types are numbered after them. The batch-010 files are left as they are.
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-22 19:49 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-10-check.csv. No record was removed after checking.
+- RS-010-017 (New York elevated Forney) was dropped before checking; the ID is not reused.
+- Records 018, 026, 029 and 034 have no picture that may be reused.
+- To follow up: a 2024 Commons picture titled "ACL 1504 in pieces" (RS-010-012 survivors); the Cowley County museum 1911 train page for Santa Fe 3000 (RS-010-015).
+
+## Calls and gaps by record
+
+- RS-010-001: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-001: The '24.54 x 12.25' figure on the form is a nomination boundary, not an engine length, so length is empty.
+- RS-010-001: The preserved engine is No. 1187 of 1888; the form gives no count of survivors for the class, only a claim about Juniata-built engines, so survivors_today is empty.
+- RS-010-001: The form's 2,289 engines of 1885-1898 was removed: a trains.com review quoting a 1946 article gives 'upwards of 870 H3s (in all sub-classes)' from Altoona, Juniata, Fort Wayne and Baldwin. That page is a hobby product review, so it is a lead, not a source. 'Chops' in the maker quote is the scan's misreading of Shops.
+- RS-010-001: searched, none found: cab, interior, drawing
+- RS-010-002: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-002: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-002: The build years and count come from the class table on Wikipedia; the quoted cells are short, so check them in the E2 row.
+- RS-010-002: The 127.2 mph figure is a claim repeated by the 1978 form, not a measured record; the form also says the preserved engine is not the record engine.
+- RS-010-002: Weight, power and pull are for the E2a (Belpaire firebox) sub-class, tested in 1910, not the first E2 engines.
+- RS-010-002: As stated on the 1978 form; not rechecked for today.
+- RS-010-002: Wikipedia's text calls No. 8063 an E2a built in 1905; the 1978 form says class E2, built 1902. The form is used.
+- RS-010-002: searched, none found: cab, interior, drawing
+- RS-010-002 (pictures): Commons titles call it E2a, while the plate on the smokebox side reads E2, which agrees with the 1978 form used in the record.
+- RS-010-002 (pictures): A 1949 picture (File:Penna. R. R. locomotive 7002 of 127 m. p. h. fame in 1905 (4109851213).jpg) was listed but not used: a repository account set the license and nothing shows it held the rights.
+- RS-010-003: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-003: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-003: Superheating came later than building, so first_built is the H6b year.
+- RS-010-003: The 93 tons and the 178,700 lb on the drivers on the same form are close in value, so 93 tons may be a rounded driver or engine weight. Not converted.
+- RS-010-003: Railroad fact rests on the page title of Wikipedia's H6 article.
+- RS-010-003: As stated on the 1978 form; not rechecked for today.
+- RS-010-003: The form's 42,170 lb goes with 22 in cylinders, the size before superheating (Wikipedia gives 42,168 lb for H6a/H6b), so 43,841 lb is likelier for H6sb.
+- RS-010-003: searched, none found: drawing
+- RS-010-004: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-004: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-004: The scan prints the length as 62' 53/8"; read as 62 ft 5 3/8 in, which matches the form's own boundary figure of 62.43 ft.
+- RS-010-004: The 23,900 lb pull and 141,100 lb weight are for the superheated engine.
+- RS-010-004: searched, none found: cab, interior, drawing
+- RS-010-004 (pictures): Two more pictures by JGHowes (1989) carry an "Attribution" license label; left out because pictures with a clear standard license exist.
+- RS-010-005: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-005: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-005: 80 engines (form, 1914 only) and 83 (Wikipedia, 1910-1914) are different counts, both kept.
+- RS-010-005: searched, none found: exact side view, cab, interior, drawing
+- RS-010-005 (pictures): The date printed for P01 (2011) is later than the restoration it predates, so year_taken is blank.
+- RS-010-006: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-006: The form names Juniata for the group and Lima for No. 7688.
+- RS-010-006: As stated on the 1978 form; not rechecked for today.
+- RS-010-006: The form's 'more than 1,200' from 1907 to 1915 was replaced: it fits the H8, H9 and H10 together. first_built is empty because no opened page gives the first H10s year.
+- RS-010-006: searched, none found: cab, interior, drawing
+- RS-010-007: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-007: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-007: Sources disagree on the end of building: 1926 (form) and 1920 (Wikipedia).
+- RS-010-007: As stated on the 1978 form; not rechecked for today.
+- RS-010-007: The country and railroad quotes are the form's general sentence on the railroad's switchers, printed in its A5 entry.
+- RS-010-007: searched, none found: exact front view, cab, interior, drawing
+- RS-010-007 (pictures): Seven of the ten search results were close-ups of parts and were not opened.
+- RS-010-008: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-008: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-008: Designer left empty: Wikipedia's L1 and K4 pages spell the first designer's name differently (Wallace, Wallis).
+- RS-010-008: The form says the L1 boiler was identical to the K4s boiler.
+- RS-010-008: Wikipedia says retirements ran 1948-1960; Classic Trains gives the end of steam as 1957. Both kept.
+- RS-010-008: searched, none found: exact front view, cab, interior, drawing
+- RS-010-008 (pictures): The headlamp in front of the chimney with the generator below it differs from the older PRR layout seen on No. 1670 (generator behind the lamp).
+- RS-010-009: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-009: The form also prints 'Weight: 30, 192 Ibs.' for this engine. That is almost the same as its tractive force and far too low for a weight, so weight is left empty.
+- RS-010-009: As stated on the 1978 form; not rechecked for today.
+- RS-010-009: searched, none found: side view, rear, cab, interior, drawing
+- RS-010-009 (pictures): The one Commons search for this class returned a single file.
+- RS-010-010: The 1978 form is a machine-read scan: 'Ib.' is lb, and other letters are garbled. Quotes keep the garbling.
+- RS-010-010: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-010: The Altoona museum page says the class ran until 1956; Classic Trains says 1957.
+- RS-010-010: Weights from the 1978 form and Wikipedia differ; both kept. The with-tender figures may be for different tenders.
+- RS-010-010: searched, none found: cab, interior, exact front view
+- RS-010-010 (pictures): A 1931 picture (CC BY 2.0) was opened but is only 222 x 150 pixels, so it was left out.
+- RS-010-010 (pictures): No. 1361 was not searched separately.
+- RS-010-010 (pictures): Drawing P03 comes from the 1922 Locomotive Cyclopedia, as its file page states; changed from DO NOT USE to OK.
+- RS-010-011: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-011: Counts of original engines disagree: 625 (ASME table) and 614 (Wikipedia). Both kept.
+- RS-010-011: The specification quotes are single table cells in the 2-8-2A column headed Baldwin, 1918; the coal cell stands beside the label 'Coal'.
+- RS-010-011: The brochure says B&O enginemen thought well of the class ('free steaming, powerful, easy riding and comfortable engines') but names no crew member, so crew_opinion is empty.
+- RS-010-011: No purchase price was found.
+- RS-010-011: searched, none found: cab, interior, drawing
+- RS-010-011 (pictures): P01 is now DO NOT USE: its photographer is unknown and nothing shows it was published before 1931. P04 shows the same engine and was published in 1922.
+- RS-010-012: Counts disagree: 81 (ASME) and 80 (National Register form). Both kept.
+- RS-010-012: The conversion on top_speed uses the upper figure, 80 mph.
+- RS-010-012: The specification quotes are single table cells in the 4-6-2A column.
+- RS-010-012: The survivor count is from 2017 and was not rechecked.
+- RS-010-012: searched, none found: exact front view, cab, interior, drawing
+- RS-010-012 (pictures): File:ACL 1504 in pieces.jpg was opened: its page says the frame and tender stood outside a repair firm in Chattanooga, Tennessee, on 3 November 2024, with a new tender tank planned. The engine is no longer on display as pictured; survivors_today should say so once a citable page is found.
+- RS-010-013: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-013: One class per record, so this covers only MC-2, the first class ordered as cab-forwards. MC-4 (12 engines, 1912), MC-6 (20, 1912-13) and the 12 passenger 2-6-6-2s need their own records.
+- RS-010-013: The ASME brochure explains the layout: crews could hardly breathe in long tunnels and 30 miles of snowsheds.
+- RS-010-013: The two 1909 MC-1 engines had ordinary cabs when new.
+- RS-010-013: The page gives retirement as 1946-1948 but the last scrapping as 1949.
+- RS-010-013: Weight is the as-built figure: the page says the rebuilt engines weighed the same as the MC-2 as built. The page also says Nos. 4011 and 4013 were scrapped by 1936, before its own 1946-1948 retirement span.
+- RS-010-013: searched, none found: rear, cab interior, drawing
+- RS-010-013 (pictures): P04 is a postcard scan from an auction page with no known maker or firm date: DO NOT USE.
+- RS-010-013 (pictures): P03 prints 94,880 pounds tractive effort and the lengths above; the lead helper may want them as facts in the record.
+- RS-010-013 (pictures): Commons file names say 1893 because the scan covers a long journal run; the page heading itself reads January, 1910.
+- RS-010-014: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-014: The 1904 handbook's 30 ft 8 in and 64 ft 7 in are wheelbases (listed under 'Wheel Base'; the 1905 newspaper also calls 30 ft 8 in the wheelbase), so length is empty.
+- RS-010-014: Quotes with a bar show table label | value.
+- RS-010-014: Number built left empty: no opened page states that it stayed a one-off. No retirement date found on a citable page.
+- RS-010-014: The newspaper's engine weight is garbled in the scan and was not used.
+- RS-010-014: searched, none found: exact front view, rear, cab, interior, drawing
+- RS-010-014 (pictures): P03 is labelled "No restrictions" by a library scan account; treated as OK because the book was published in 1906.
+- RS-010-014 (pictures): The card prints "largest locomotive in the world"; not repeated as a fact.
+- RS-010-015: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-015: 'Unsuccessful' tag rests on 'The 3000 class performed poorly.'
+- RS-010-015: The speed conversion uses the upper figure, 15 mph.
+- RS-010-015: Nearly every fact rests on Wikipedia. The Troup County Archives record was added for the wheel arrangement, but its text closely follows Wikipedia's, so it is not independent.
+- RS-010-015: The same page prints a tractive force of 11,600 lbs., which is probably a misprint of 111,600, so it was not used as a pulling_force fact.
+- RS-010-015: The archive page dates all ten to 1911; Wikipedia says 1911 and 1912. Both kept.
+- RS-010-015: The archive says two 2-10-2s were joined; Wikipedia says one 2-10-2 plus a kit.
+- RS-010-015: Length: archives/61529 prints 120 ft "without tender"; archives/285 prints 121 ft 6 in and the Cowley County museum 120 ft 7 in, neither mentioning the tender. In picture P01 the tender takes up about a quarter of the whole, so 120 ft is probably engine with tender, but no page opened says so.
+- RS-010-015: The Cowley County museum page also prints weight 850,000 lb, tractive power 110,000 lb, cost $43,883.00 and oil burner for this class; not added here (picture check), worth adding to price_new and fuel.
+- RS-010-015: searched, none found: exact front view, rear, cab, interior, drawing
+- RS-010-015 (pictures): File:ATSF 3000.jpg is a small copy of P01 marked unknown source and author; left out.
+- RS-010-016: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-016: Sources disagree on the first engine: the Michigan marker says Lima production ran from 1880, while Trains says the first Shay appeared in 1878 (an earlier home-made engine). 1880 is used, as the start of the maker's production.
+- RS-010-016: Track gauge varied by customer and is left empty.
+- RS-010-016: This is a family of engines, so one weight does not stand for all.
+- RS-010-016: searched, none found: exact front view, cab, interior, two-truck Class A or B, drawing
+- RS-010-016 (pictures): Only three-truck engines were pictured; Class A and B engines (two trucks) are not covered.
+- RS-010-016 (pictures): One picture opened was a close-up of the 1928 Lima builder plate of No. 2 (File:Cass Scenic Railroad State Park - Shay 2 - 01.jpg, CC BY 4.0); not listed as a view.
+- RS-010-016 (pictures): The first Commons search used OR and returned unrelated Baltimore pictures; a second was needed.
+- RS-010-017: dropped. Forney tank engines of the New York elevated railways: no opened page gave a builder, date, count, weight or size for these engines, and no page placed their first building inside 1880-1919 (they are generally said to date from the late 1870s). The period street-railway journal (failed), Scientific American (not allowed) and the Edison papers page (browser check) could not be read.
+- RS-010-018: Wikipedia infobox quotes are label plus value as shown; the page is used only where no better page could be opened.
+- RS-010-018: Weights disagree: over 850,000 lb (Trains), nearly 380 tons (1915 newspaper, likely long tons, about the same) and over 476 tons (stereograph caption). The caption also claims a 54,000-ton train, so treat its figures with care; its 105 ft length is backed by the newspaper's 'over 100 ft. long.'
+- RS-010-018: Wikipedia contradicts itself on scrapping: 1929-1933 in one place, by 1930 in another.
+- RS-010-018: George R. Henderson is often named as designer, but the patent opened (US1100563) describes a different engine with two boilers, so designer is empty.
+- RS-010-018: 'Unsuccessful' tag rests on Wikipedia's 'not considered highly successful'.
+- RS-010-018: searched, none found: front, rear, left side, cab, interior, drawing
+- RS-010-018 (pictures): No OK picture yet. P01 is a modern photo of an old print; the CC BY tag does not show rights in the print, so DO NOT USE. P02 is an auction-page card with no known maker or date.
+- RS-010-018 (pictures): A 1916 journal scan (File:Image from page 462 of "Railway mechanical engineer" (1916).jpg, CC0) was opened, but the engine is a distant smoke plume and cannot be confirmed.
+- RS-010-019: 112.5 mph kept as a record claim; sources disagree on whether it is reliable.
+- RS-010-019: Driving wheels: 86-inch per Genesee County, 86.5 in per Wikipedia, later rebuilt with 70 inch; no row field for this.
+- RS-010-019: searched, none found: exact side view, exact front view, cab interior, drawing
+- RS-010-019 (pictures): The drivers look smaller on the preserved engine than in 1893; a source for rewheeling should be checked before it is stated as fact.
+- RS-010-019 (pictures): File:NYC 999.jpg and File:NYC 999 in Syracuse.jpg carry public-domain tags without a named author; not used.
+- RS-010-020: Maker's town printed 'Cory' on the lumber museum page; it is Corry.
+- RS-010-020: Weights differ by class; no acceptable source with a class weight table was opened, so left empty.
+- RS-010-020: No single railroad: used by many logging companies.
+- RS-010-020: searched, none found: exact front view, rear, three-truck Class C
+- RS-010-020 (pictures): Patent drawings show the idea, not a dimensioned production engine.
+- RS-010-021: Museum gives production from 1892, the patent year; no page opened confirms an engine delivered in 1892.
+- RS-010-021: ASME wording about the Tuolumne may date from the 1988 landmark.
+- RS-010-021: first_built kept: the museum quote says "produced between 1892 and 1941"; it is labelled as the start of a production period.
+- RS-010-021: searched, none found: exact side view, cab, interior, drawing
+- RS-010-021 (pictures): P03 is small (493 x 290 pixels).
+- RS-010-021 (pictures): Neither preserved engine pictured here is one of the two named in the record (Pickering No. 2, Tuolumne).
+- RS-010-022: The museum says over 90 mph and mentions unverified higher speeds; the latter left out.
+- RS-010-022: Museum gives camelback production ending 1918; that is the whole type, so not in last_built.
+- RS-010-022: The same page also reports runs over 100 mph and 120-127 mph; left out as unverified.
+- RS-010-022: searched, none found: exact right side, cab, interior, drawing
+- RS-010-023: A system applied to many wheel arrangements, so no wheel arrangement or weight.
+- RS-010-023: Patent describes the cylinders as side by side; production practice was one above the other.
+- RS-010-023: searched, none found: front, rear, cab, interior
+- RS-010-023 (pictures): The record is a cylinder system, not one class, so three different railroads are shown.
+- RS-010-023 (pictures): Tandem compounds from the same book (cylinders one behind the other) were left out: a different layout.
+- RS-010-024: The nomination prints the C-16 name as meaning 16,000 lb of tractive effort but lists 15,000 lb for No. 278; listed figure used.
+- RS-010-024: Gallons are US gallons (no conversion kind available).
+- RS-010-024: The kind quote is the picture description for No. 278 on the National Park Service page; the nomination itself never prints "steam locomotive".
+- RS-010-024: searched, none found: exact side view, cab, interior, drawing
+- RS-010-024 (pictures): Whether No. 268 is one of the class (C-16) rests on its number and shape, not on a line in the record; check before publishing.
+- RS-010-024 (pictures): P03 is a film-company press photo taken from an auction page; the public-domain tag does not show who held the rights, so DO NOT USE.
+- RS-010-024 (pictures): P01 is now DO NOT USE: someone other than the photographer uploaded it, with no permission record on the page.
+- RS-010-025: Weights do not agree closely: 90 tons with tender loaded (nomination) against 136,650 lb engine alone (Wikipedia); both kept, not reconciled.
+- RS-010-025: searched, none found: exact front view, cab, interior, drawing
+- RS-010-025 (pictures): The small capacity lettering on the tender back could not be read with certainty, so it is not a fact.
+- RS-010-026: ASME table count of 255 (first of twelve types, first of twelve counts) agrees with Wikipedia.
+- RS-010-026: searched, none found: front, rear, cab, interior, drawing
+- RS-010-026 (pictures): No OK picture found. The one match is a scan of a printed halftone; the scanner set the license and nothing shows rights in the print.
+- RS-010-026 (pictures): File:Louisville and Nashville No. 2152 USRA ... was opened and rejected: it has four driver pairs (0-8-0), not three.
+- RS-010-026 (pictures): Two Railway Mechanical Engineer scans returned by the search show other types (a 4-6-2 and a 2-8-2).
+- RS-010-027: Mostly Wikipedia: no better openly readable source found for the class figures.
+- RS-010-027: The weight field holds axle load only; total weight not found.
+- RS-010-027: ASME table (fourth type, fourth count) also gives 233.
+- RS-010-027: searched, none found: front, three-quarter, rear, cab, interior
+- RS-010-027 (pictures): The journal scan is filed under 1901 because the scan covers a long run; the engine is lettered for the wartime government agency, so about 1918 is given.
+- RS-010-027 (pictures): P02 and P03 come from the 1922 Locomotive Cyclopedia, as their file pages state; changed from DO NOT USE to OK.
+- RS-010-028: 106 confirmed: the ASME text lists 12 types then 12 counts in the same order, the counts add up to the printed total of 1856, and the 0-6-0 (255) and 2-8-2B (233) counts match Wikipedia. The number is in a separate column, so no single quote shows it beside the type.
+- RS-010-028: Tractive effort figures are for the later higher boiler pressure, not as built.
+- RS-010-028: The Illinois Railway Museum prints the same two tractive effort figures the other way round (114,154 S / 136,985 C); Wikipedia order kept.
+- RS-010-028: searched, none found: exact side view, rear, cab, interior, drawing
+- RS-010-028 (pictures): P01 carries a library "No restrictions" label; the journal volume is dated 1921, so it is treated as OK.
+- RS-010-028 (pictures): P02 shows a 1923 copy, not one of the original engines.
+- RS-010-029: Naming differs: one Wikipedia page calls the first 15 class Z and the rest Z-1; the other calls them Z1 and Z1a. The society's archive labels No. 1308 Z-1, so Z-1 / Z-1a used.
+- RS-010-029: The N&W list prints quantity 10 for numbers 1300-1314, which is 15 numbers; 15 used.
+- RS-010-029: No weight or tractive effort found in an acceptable source.
+- RS-010-029: searched, none found: side view, rear, cab, interior, drawing
+- RS-010-029 (pictures): No OK picture found. P01 is an old print posted by an account that does not say it holds the rights; P02 is a published postcard tagged public domain by its buyer.
+- RS-010-029 (pictures): The 1915 journal scan returned by the search shows a Norfolk & Western electric engine, No. 2501, and was rejected.
+- RS-010-029 (pictures): P01: the file title says Norfolk & Western Z1a but the text on its page says Pennsylvania CC1s. The number fits the Z1a list, which also says Nos. 1331-1489 were rebuilt to Z1b, so P01 may show the rebuilt form.
+- RS-010-030: Chosen instead of H-4 or O-1 because a full public nomination exists; the Pacific form dates only from 1924, stated throughout.
+- RS-010-030: The nomination gives several H-5 weights (260,000-265,000, 271,800 and 282,800 lb); the 265,000 figure used and the rest noted.
+- RS-010-030: Its E-14 number ranges contain a misprint, so the E-14 total was left out.
+- RS-010-030: It says crews liked the E-14, but names nobody, so crew_opinion is empty.
+- RS-010-030: 1955 for the last scrapping: the August 28 sentence has no year, but it closes a paragraph that opens "By 1955" and follows the July gift of No. 1355, dated July 14, 1955 elsewhere in the form.
+- RS-010-030: searched, none found: exact side, rear, drawing
+- RS-010-030 (pictures): The two flags on the smokebox are display items and are left out of the build note.
+- RS-010-031: The museum's pages differ: one calls it a Harriman Standard design, the other says the design formed the basis of the Harriman Standard engines. Figures are No. 428's as listed, not as built.
+- RS-010-031: searched, none found: complete engine, exact side, front, rear, cab, drawing
+- RS-010-031 (pictures): Both pictures show the engine in pieces, so there is no picture here of its finished outline, chimney, domes, cab or tender.
+- RS-010-031 (pictures): P01 is a part view of the left side, not a usable whole side view. The photographer's own titles name No. 428; no number is visible in either picture.
+- RS-010-032: Drivers: 80 in per the museum, 81 in per Wikipedia.
+- RS-010-032: The museum says one of six built (likely the first order) against 92 for the class; 92 used.
+- RS-010-032: searched, none found: exact side, front, rear, cab interior, drawing
+- RS-010-032 (pictures): One Commons picture found in one search.
+- RS-010-033: The nomination prints Mikado, not 2-8-2; the 2-8-2 comes from the Wikipedia page on the same engines.
+- RS-010-033: The trains.com page is undated in the fetch and predates completion of No. 16, so its operating status was not used.
+- RS-010-033: Wikipedia also gives No. 12 a "total weight" of 172,000 lb without saying whether the tender is included; the 56 tons may be engine only. Not reconciled.
+- RS-010-033: searched, none found: exact side, exact front, cab interior, drawing
+- RS-010-033 (pictures): Nos. 16-18, the larger engines, are not pictured; the notes fit Nos. 12 and 15 only.
+- RS-010-033 (pictures): P02 changed from DO NOT USE to OK: its page names Roger Puta as photographer and carries the heir's public-domain release with a permission record.
+- RS-010-034: Sources differ on 1920 or 1921 for the split.
+- RS-010-034: Guinness calls it the most powerful by tractive effort; not repeated in the row.
+- RS-010-034: The 377 tons are long tons (they match 383 tonnes).
+- RS-010-034: searched, none found: front, rear, right side, cab, interior, drawing
+- RS-010-034 (pictures): No OK picture found: the only one is tagged public domain with no author, source or date.
