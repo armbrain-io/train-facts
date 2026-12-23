@@ -1,0 +1,19 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-047-001,Australia,Victorian Railways,1908,,Wheat,"272,205",tons,,,"115,699",British pounds,"Wheat carried in the year to 30 June 1908. The next year it was 628,415 tons."
+SHIP-047-002,Australia,Victorian Railways,1909,,Wheat,"628,415",tons,,,"303,029",British pounds,"Wheat carried in the year to 30 June 1909, more than double the year before (272,205 tons)."
+SHIP-047-003,Australia,Victorian Railways,1909,,Firewood,"589,455",tons,,,"138,448",British pounds,"All firewood carried in the year to 30 June 1909, with what it earned."
+SHIP-047-004,Australia,Victorian Railways,1909,,Wool,"61,082",tons,,,"94,803",British pounds,"All wool carried in the year to 30 June 1909, with what it earned."
+SHIP-047-005,Australia,Victorian Railways,1909,,Live Stock,"383,087",tons,,,"252,356",British pounds,"All live stock carried in the year to 30 June 1909, with what it earned."
+SHIP-047-006,Australia,Victorian Railways,1929,,Wheat,"1,153,538",tons,,,"750,102",Australian pounds,"Wheat carried in the year to 30 June 1929. The next year it fell to 546,652 tons."
+SHIP-047-007,Australia,Victorian Railways,1930,,Wheat,"546,652",tons,,,"304,183",Australian pounds,"Wheat carried in the year to 30 June 1930, less than half the year before (1,153,538 tons)."
+SHIP-047-008,Australia,Victorian Railways,1930,,Firewood,"711,351",tons,,,"303,948",Australian pounds,"All firewood carried in the year to 30 June 1930, with what it earned."
+SHIP-047-009,Australia,Victorian Railways,1930,,Fruit,"146,407",tons,,,"154,709",Australian pounds,"All fruit carried in the year to 30 June 1930, with what it earned."
+SHIP-047-010,Australia,Victorian Railways,1930,,Fish,"4,743",tons,,,"8,116",Australian pounds,"All fish carried in the year to 30 June 1930, with what it earned."
+SHIP-047-011,Australia,Victorian Railways,1930,,Sheep,"11,196,289",head,,,,,"Sheep carried in the year to 30 June 1930, against 9,043,285 the year before."
+SHIP-047-012,Australia,Victorian Railways,1948,,Wheat,"1,386,421",tons,,,"764,925",Australian pounds,"All wheat carried in the year to 30 June 1948, with what it earned."
+SHIP-047-013,Australia,Victorian Railways,1948,,Coal and Coke,"487,827",tons,,,"212,001",Australian pounds,"All coal and coke carried in the year to 30 June 1948, with what it earned."
+SHIP-047-014,Australia,Victorian Railways,1925,,Wheat,"16,055,186",bags,,,,,Bags of wheat loaded at all stations in the year to 30 June 1925.
+SHIP-047-015,Australia,Victorian Railways,1926,,Wheat,"7,636,133",bags,,,,,"Bags of wheat loaded at all stations in the year to 30 June 1926, less than half the year before."
+SHIP-047-016,Australia,Victorian Railways,1925,,Wheat,"359,643",bags,Yarrawonga,,,,"Bags of wheat loaded at Yarrawonga station in the year to 30 June 1925. The next year it was 118,835."
+SHIP-047-017,Australia,Victorian Railways,1930,,coal,"524,579",tons,Wonthaggi,,,,Coal the Victorian Railways took from the State Coal Mine at Wonthaggi in the year to June 1930. Output was raised because coal mines in the Maitland area of New South Wales were stopped for a long time.
+SHIP-047-018,Australia,Victorian Railways,1948,,coal,"353,923",tons,New South Wales,,,,"Coal the railway received from New South Wales in the year to June 1948. More than half had to come overland by rail from the Lithgow fields, which raised working costs by about £230,000."

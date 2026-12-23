@@ -1,0 +1,4 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-047-001,Australia,Victorian Railways,1937,Basic Wage,11/6,Australian pounds (£ s d),day,,,,"Basic wage a day on 1 July 1937, quoted by the railway to explain its rising costs."
+WAGE-047-002,Australia,Victorian Railways,1948,Basic Wage,19/8,Australian pounds (£ s d),day,,,,"Basic wage a day on 1 July 1948, quoted by the railway to explain its rising costs."
+WAGE-047-003,Australia,Victorian Railways,1930,coal miners,27s. 0.73d.,Australian pounds (£ s d),day,,,miners,"Average daily earnings of miners at the State Coal Mine, Wonthaggi, in the year to June 1930, after paying for explosives. The mine is covered in the railway's own report and sold most of its coal to the railway."
