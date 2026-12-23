@@ -254,6 +254,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stricker, from Daniel Riechers, Von der Nebenbahn zur Stadtbahn, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Odenheim1896_Kopie.jpg>
   - Saved as: files/102-036-P1 (stories 102-036)
+- **Bv-gare-limone-piemonte1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Remontees
+  - Credit line: Remontees, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bv-gare-limone-piemonte1.jpg>
+  - Saved as: files/103-002-P1 (stories 103-002)
+- **Eisenbahn-tunnel-mont-cenis-1871.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Illustrirte Zeitung, volume 57, page 265, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eisenbahn-tunnel-mont-cenis-1871.jpg>
+  - Saved as: files/103-003-P1 (stories 103-003)
+- **Ferrovia milano saronno.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fiore dod - Fiorenzo
+  - Credit line: Fiore dod - Fiorenzo, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_milano_saronno.jpg>
+  - Saved as: files/103-005-P1 (stories 103-005)
+- **Ferrovia Terni-Rieti-L'Aquila (1883) - 13 - Arrivo della prima locomotiva ad Antrodoco.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Achille Mauri, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_Terni-Rieti-L%27Aquila_(1883)_-_13_-_Arrivo_della_prima_locomotiva_ad_Antrodoco.jpg>
+  - Saved as: files/104-001-P1 (stories 104-001)
+- **Ferrovia Terni-Rieti-L'Aquila (1883) - stazione di Rieti.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Achille Mauri, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_Terni-Rieti-L%27Aquila_(1883)_-_stazione_di_Rieti.jpg>
+  - Saved as: files/104-001-P2 (stories 104-001)
 - **Lake Loppio Garda Lake of Italy.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -272,6 +302,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Herbert Ortner, CC BY 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:U37_parenzana_koper.jpg>
   - Saved as: files/106-006-P1 (stories 106-006)
+- **Una vista de la Plaza Mayor en 1885.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, from mexicomaxico.org, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Una_vista_de_la_Plaza_Mayor_en_1885.jpg>
+  - Saved as: files/108-005-P1 (stories 108-005)
 - **Antigua estación Bahía Blanca Sud.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -296,6 +332,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: A. Berghaus and C. Upham, Frank Leslie's Illustrated Newspaper, 16 July 1881, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Garfield_assassination_engraving.jpg>
   - Saved as: files/116-002-P1 (stories 116-002)
+- **Gyeongui line imjingang cheolgyo.jpg**
+  - License: Public domain
+  - Rights holder: None (released to the public domain by Rbtjd0201)
+  - Credit line: Rbtjd0201, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gyeongui_line_imjingang_cheolgyo.jpg>
+  - Saved as: files/116-008-P1 (stories 116-008)
 - **North facade of Tongliao Railway Station (20261012154431).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: N509FZ
@@ -326,6 +368,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: LuisCG11, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ramal_Santiago-Cartagena_por_Cerrillos,_2018_(02).jpg>
   - Saved as: files/123-015-P1 (stories 123-015)
+- **Ferrocarril Paraguay.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dawson093
+  - Credit line: Dawson093, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarril_Paraguay.JPG>
+  - Saved as: files/125-003-P1 (stories 125-003)
 - **Amatitlán - Guatemala.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Rene Hernandez
@@ -362,6 +410,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, first published 1920, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hotelzacapa1920.jpeg>
   - Saved as: files/127-012-P1 (stories 127-012)
+- **Santa Ana church - Chinandega, Nicaragua.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Tobias Eder
+  - Credit line: Tobias Eder, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Santa_Ana_church_-_Chinandega,_Nicaragua.jpg>
+  - Saved as: files/127-014-P1 (stories 127-014)
 - **Trinidad Government Railway Locomotive 21.jpg**
   - License: CC0
   - Rights holder: None (CC0)
@@ -374,6 +428,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Robert Schomburgk and James Wyld, Bibliothèque nationale de France, GE ANGRAND-86, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Map_of_the_settled_districts_of_the_Colony_of_British_Guiana,_comprising_the_Counties_of_Demerara,_Essequibo_and_Berbice,_Shewing_the_Line_of_Railway_on_the_East_Coast_of_Demerara,_and_the_projected_lines_on_the..._-_btv1b52517145b.jpg>
   - Saved as: files/128-020-P1 (stories 128-020, 128-021)
+- **Haïti - portail Levgane à Port au Prince - cette photo est faite à la limite de la ville, à l'endroit appelé communément Portail Levgane ; c'est le commencement de la campagne. Déjà elle donne une idée de la... - btv1b9051802k.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Agence Mondial, Bibliothèque nationale de France, EI-13 (2947), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ha%C3%AFti_-_portail_Levgane_%C3%A0_Port_au_Prince_-_cette_photo_est_faite_%C3%A0_la_limite_de_la_ville,_%C3%A0_l%27endroit_appel%C3%A9_commun%C3%A9ment_Portail_Levgane_;_c%27est_le_commencement_de_la_campagne._D%C3%A9j%C3%A0_elle_donne_une_id%C3%A9e_de_la..._-_btv1b9051802k.jpg>
+  - Saved as: files/128-023-P1 (stories 128-023)
 - **Costruction of the Barbados Railway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
