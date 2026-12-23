@@ -1,0 +1,4 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-074-001,Australia,West Australian Government Railways,1895,First Class Return,Perth,Subiaco Cemetery,,6d,"pounds, shillings and pence",other: return journey,"Return fare to the cemetery, listed with the funeral charges."
+FARE-074-002,Australia,West Australian Government Railways,1895,Second Class Return,Perth,Subiaco Cemetery,,4d,"pounds, shillings and pence",other: return journey,"Return fare to the cemetery, listed with the funeral charges."
+FARE-074-003,United States,,,coach (guards riding with spent nuclear fuel),,,,0.08,US dollars,mile,"What railroads charged, about, for each guard riding with a spent fuel shipment. The railroad supplied a car or caboose for the guards. The report is from June 1986; the figure has no date of its own."
