@@ -3,7 +3,7 @@
 - Every number was read from page images on the Internet Archive. Six books were used: one on railway economics (1887), one on railway rates by a railway general manager (1886), two scans of one 1889 book by another general manager, one on English railways (1889) and one on Scottish railways (1890). Machine text was used only to find pages.
 - The year is left empty where the page does not date the figure. That covers the food, fish, export and local rates (1886 book), the fish, flower, milk and coal passages (1889 book) and the seaside fares and cattle (1890 book). The summaries say so.
 - `published` is used for rates that the books state as the companies' charges. One 1889 page calls the railway charges "fixed and published"; the 1886 book does not use the word.
-- Fares per mile for the North-Western in 1871 and 1888 are averages the manager assumed, not ticket prices.
+- Fares per mile for the North-Western in 1871 and 1888 were removed at checking: the book calls them assumed averages, so they are not fares anyone was charged.
 - National figures cover the United Kingdom, so they include Ireland, except where a row says England and Wales. They are printed in thousands of pounds and kept that way.
 - "Last year" and "last spring" in the 1889 book are not turned into a year.
 - Raised decimal points are written as ordinary points in values.
@@ -25,3 +25,6 @@
 - The Internet Archive's search inside a book failed for the 1886 rates book, one 1889 scan and the 1889 English railways book, so their later pages were only sampled.
 - One page image of the 1900 edition of the English railways book did not load; it was not needed or used.
 - Missing: beer, excursion fares, prices of rails and sleepers, insurance, lodging, bread, weekly pay of guards, porters and signalmen, and full accounts of small companies.
+
+## After the check
+- 93 records kept, 6 removed (assumed average fares nobody was charged). `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
