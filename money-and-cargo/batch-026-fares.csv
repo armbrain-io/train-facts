@@ -1,0 +1,12 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-026-001,Ireland,,1904,3rd class,,,,1,British pence,mile,"The lowest usual rate, as stated in the House of Commons by an Irish member."
+FARE-026-002,Ireland,Iarnród Éireann,1987,average over all passengers,,,,3.4,Irish pence,other: passenger-kilometer,"Average the railway earned from one passenger for one kilometer, over all services. It is not a fare on sale."
+FARE-026-003,Ireland,Iarnród Éireann,1992,average over all passengers,,,,4.5,Irish pence,other: passenger-kilometer,"Average the railway earned from one passenger for one kilometer, over all services. It is not a fare on sale."
+FARE-026-004,Northern Ireland,NI Railways,1997,first class return,Belfast,Dublin,,33.00,GBP (£),other: return trip,"Fare in August 1997, just before the service was relaunched in September 1997 with new trains."
+FARE-026-005,Northern Ireland,NI Railways,2000,first class return,Belfast,Dublin,,50.00,GBP (£),other: return trip,Fare in July 2000. The operator said the better service could carry rises far above inflation.
+FARE-026-006,Northern Ireland,NI Railways,1997,Enterprise Class day return,Belfast,Dublin,,14.00,GBP (£),other: return trip,"Fare in August 1997, just before the service was relaunched in September 1997 with new trains."
+FARE-026-007,Northern Ireland,NI Railways,2000,Enterprise Class day return,Belfast,Dublin,,19.00,GBP (£),other: return trip,Fare in July 2000. The operator said the better service could carry rises far above inflation.
+FARE-026-008,Ireland,Iarnród Éireann (Irish Rail),2026,adult single,Cork,Portlaoise,,34.10,EUR,trip,"Price for a ticket bought at a station, checked on 23 December 2026. The page itself prints no date. It says web fares can be lower."
+FARE-026-009,Ireland,Iarnród Éireann (Irish Rail),2026,adult day return,Cork,Portlaoise,,47.30,EUR,other: return trip,"Price for a ticket bought at a station, checked on 23 December 2026. The page itself prints no date. It says web fares can be lower."
+FARE-026-010,Ireland,Iarnród Éireann (Irish Rail),2026,adult weekly ticket,Cork,Portlaoise,,161.20,EUR,week,"Price for a ticket bought at a station, checked on 23 December 2026. The page itself prints no date. It says web fares can be lower."
+FARE-026-011,Ireland,Iarnród Éireann (Irish Rail),2026,young adult or student single,Cork,Portlaoise,,16.00,EUR,trip,"Price for a ticket bought at a station, checked on 23 December 2026. The page itself prints no date. It says web fares can be lower."

@@ -1,0 +1,14 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-026-001,Ireland,,1900,everyday price,"household bread, Dublin",5.25,British pence,other: 4 pounds,Average shop price in Dublin for the year.
+COST-026-002,Ireland,,1904,everyday price,"household bread, Dublin",5.75,British pence,other: 4 pounds,Average shop price in Dublin for the year.
+COST-026-003,Ireland,,1906,everyday price,"household bread, Dublin",5.50,British pence,other: 4 pounds,Average shop price in Dublin for the year.
+COST-026-004,Ireland,Great Northern of Ireland,1912,repairs,"track and works upkeep, whole line","168,455",GBP (£),year,Whole-year bill for the company.
+COST-026-005,Ireland,Great Northern of Ireland,1912,taxes,"rates and taxes, whole line","37,756",GBP (£),year,Whole-year bill for the company. Rates are local property taxes.
+COST-026-006,Ireland,Great Southern and Western of Ireland,1912,repairs,"track and works upkeep, whole line","201,847",GBP (£),year,Whole-year bill for the company.
+COST-026-007,Ireland,Great Southern and Western of Ireland,1912,taxes,"rates and taxes, whole line","51,310",GBP (£),year,Whole-year bill for the company. Rates are local property taxes.
+COST-026-008,Ireland,County Donegal Railways Joint Committee,1912,repairs,"track and works upkeep, whole line","7,536",GBP (£),year,Whole-year bill for the company.
+COST-026-009,Ireland,County Donegal Railways Joint Committee,1912,taxes,"rates and taxes, whole line",782,GBP (£),year,Whole-year bill for the company. Rates are local property taxes.
+COST-026-010,Ireland,Iarnród Éireann (mainline sector),1987,fuel,"fuel, mainline trains","5,819",thousand Irish pounds (£’000),year,"Whole-year bill, printed in thousands of Irish pounds. It leaves out the Bray to Howth suburban line."
+COST-026-011,Ireland,Iarnród Éireann (mainline sector),1991,fuel,"fuel, mainline trains","6,811",thousand Irish pounds (£’000),year,"Whole-year bill, printed in thousands of Irish pounds. It leaves out the Bray to Howth suburban line."
+COST-026-012,Ireland,Iarnród Éireann (mainline sector),1992,repairs,maintenance of lines and works,"20,947",thousand Irish pounds (£’000),year,"Whole-year bill, printed in thousands of Irish pounds. It leaves out the Bray to Howth suburban line."
+COST-026-013,Ireland,Iarnród Éireann (mainline sector),1992,insurance,insurance,"3,630",thousand Irish pounds (£’000),year,"Whole-year bill, printed in thousands of Irish pounds."

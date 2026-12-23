@@ -1,0 +1,22 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-026-001,Ireland,Great Southern and Western of Ireland,1912,,general merchandise,"1,483,371",tons,,,"546,210",GBP (£),"Carried over the whole line in the year. Live stock is not in the tonnage; it earned another £139,189."
+SHIP-026-002,Ireland,Great Northern of Ireland,1912,,general merchandise,"1,012,166",tons,,,"387,616",GBP (£),"Carried over the whole line in the year. Live stock is not in the tonnage; it earned another £53,283."
+SHIP-026-003,Ireland,Midland Great Western of Ireland,1912,,general merchandise,"535,844",tons,,,"232,117",GBP (£),"Carried over the whole line in the year. Live stock is not in the tonnage; it earned another £70,735."
+SHIP-026-004,Ireland,County Donegal Railways Joint Committee,1912,,minerals,"22,283",tons,,,"1,957",GBP (£),Carried over the whole line in the year.
+SHIP-026-005,Ireland,Iarnród Éireann,1990,,ammonia,"196,000",tonnes,Marino Point,Arklow,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-006,Ireland,Iarnród Éireann,1990,,lead and zinc,"379,000",tonnes,Tara Mines,North Wall,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-007,Ireland,Iarnród Éireann,1990,,beet,"147,000",tonnes,Wellington Bridge,Mallow,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-008,Ireland,Iarnród Éireann,1990,,shale,"188,000",tonnes,Kilmastulla,Limerick,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-009,Ireland,Iarnród Éireann,1990,,barytes,"105,000",tonnes,Silvermines,Foynes,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-010,Ireland,Iarnród Éireann,1990,,gypsum,"109,000",tonnes,Kingscourt,Drogheda and Limerick,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-011,Ireland,Iarnród Éireann,1990,,cement,"671,000",tonnes,Limerick and Drogheda,various,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-012,Ireland,Iarnród Éireann,1987,,ale and porter,169,thousand tonnes,,,,,Whole-year weight over the whole railway.
+SHIP-026-013,Ireland,Iarnród Éireann,1991,,ale and porter,215,thousand tonnes,,,,,Whole-year weight over the whole railway.
+SHIP-026-014,Ireland,Iarnród Éireann,1987,,beet,149,thousand tonnes,,,,,Whole-year weight over the whole railway.
+SHIP-026-015,Ireland,Iarnród Éireann,1992,,beet,181,thousand tonnes,,,,,Whole-year weight over the whole railway.
+SHIP-026-016,Northern Ireland,main railway companies in Northern Ireland,1938,,livestock,750,thousand animals,,,,,"Whole-year total. The Great Northern crossed the border, and its figures cover both sides."
+SHIP-026-017,Northern Ireland,main railway companies in Northern Ireland,1940,,livestock,"1,211",thousand animals,,,,,"Whole-year total. The Great Northern crossed the border, and its figures cover both sides."
+SHIP-026-018,Northern Ireland,main railway companies in Northern Ireland,1938,,timber,16,thousand tons,,,,,"Whole-year total. The Great Northern crossed the border, and its figures cover both sides."
+SHIP-026-019,Northern Ireland,main railway companies in Northern Ireland,1942,,timber,54,thousand tons,,,,,"Whole-year total. The Great Northern crossed the border, and its figures cover both sides."
+SHIP-026-020,Northern Ireland,main railway companies in Northern Ireland,1938,,potatoes,53,thousand tons,,,,,"Whole-year total. The Great Northern crossed the border, and its figures cover both sides."
+SHIP-026-021,Northern Ireland,main railway companies in Northern Ireland,1947,,potatoes,171,thousand tons,,,,,"Whole-year total. The Great Northern crossed the border, and its figures cover both sides."
