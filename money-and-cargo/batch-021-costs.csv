@@ -1,0 +1,23 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-021-001,Britain,London and North-Western Railway,1883,fuel,locomotive fuel,6 8,GBP (s d),ton,Average for the half-year ending 31 December 1883. The line burned 38.78 lb of fuel per engine mile.
+COST-021-002,Britain,Great Eastern Railway,1883,fuel,locomotive fuel,11 8½,GBP (s d),ton,Average for the half-year ending 31 December 1883. The line burned 36.21 lb of fuel per engine mile.
+COST-021-003,Britain,Caledonian Railway,1883,fuel,locomotive fuel,4 9,GBP (s d),ton,Average for the half-year ending 31 December 1883. The line burned 50.05 lb of fuel per engine mile.
+COST-021-004,Britain,"London, Brighton, and South Coast Railway",1883,fuel,locomotive fuel,17 2,GBP (s d),ton,Average for the half-year ending 31 December 1883. The line burned 30.47 lb of fuel per engine mile.
+COST-021-005,Britain,Metropolitan Railway,1883,fuel,locomotive fuel,16 6,GBP (s d),ton,Average for the half-year ending 31 December 1883. The line burned 29.52 lb of fuel per engine mile.
+COST-021-006,Britain,London and North-Western Railway,1885,fuel,locomotive fuel,6 8¾,GBP (s d),ton,Average for the half-year ending 30 June 1885. The line burned 36.53 lb of fuel per engine mile.
+COST-021-007,Britain,Great Eastern Railway,1885,fuel,locomotive fuel,10 9,GBP (s d),ton,Average for the half-year ending 30 June 1885. The line burned 37.20 lb of fuel per engine mile.
+COST-021-008,Britain,Caledonian Railway,1885,fuel,locomotive fuel,4 2¼,GBP (s d),ton,Average for the half-year ending 30 June 1885. The line burned 47.48 lb of fuel per engine mile.
+COST-021-009,Britain,"London, Brighton, and South Coast Railway",1885,fuel,locomotive fuel,16 9¾,GBP (s d),ton,Average for the half-year ending 30 June 1885. The line burned 28.92 lb of fuel per engine mile.
+COST-021-010,Britain,Metropolitan Railway,1885,fuel,locomotive fuel,16 7,GBP (s d),ton,Average for the half-year ending 30 June 1885. The line burned 34.41 lb of fuel per engine mile.
+COST-021-011,Britain,South-Eastern Railway,1874,taxes,"rates, taxes, &c.",5.75,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
+COST-021-012,Britain,South-Eastern Railway,1884,taxes,"rates, taxes, &c.",4.22,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
+COST-021-013,Britain,Caledonian Railway,1874,taxes,"rates, taxes, &c.",1.52,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
+COST-021-014,Britain,Caledonian Railway,1884,taxes,"rates, taxes, &c.",1.65,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
+COST-021-015,Britain,Midland Railway,1874,taxes,"rates, taxes, &c.",1.65,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
+COST-021-016,Britain,Midland Railway,1884,taxes,"rates, taxes, &c.",1.50,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
+COST-021-017,Britain,London and North-Western Railway,1885,water,water for engines,"8,485",British pounds,year,"Printed as 1.0 per cent of the company's spending on engine power (wages, fuel, water, oil and stores)."
+COST-021-018,Britain,Great Western Railway,1885,water,water for engines,"26,426",British pounds,year,"Printed as 4.6 per cent of the company's spending on engine power (wages, fuel, water, oil and stores)."
+COST-021-019,Britain,Great Western Railway,1876,repairs,wages for maintenance of way,"254,208",British pounds,year,"Wages only, for 2,004 miles maintained. The printed average of £122 a mile does not match: total divided by miles gives about £127."
+COST-021-020,Britain,Great Western Railway,1885,repairs,wages for maintenance of way,"237,455",British pounds,year,"Wages only, for 2,327 miles maintained."
+COST-021-021,Britain,,1884,taxes,government passenger duty,"398,577",British pounds,year,Raised from the railways of Great Britain together; Ireland was exempt. Cheap Government fares were not taxed.
+COST-021-022,Britain,,,everyday price,"mackerel, London fishmonger",6,British pence,other: lb.,"A Cornish mackerel of about 1 lb. The book is dated 1889 and gives no year for the figure, so the year is empty."

@@ -1,0 +1,10 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-021-001,Britain,,1875,fitters,5 1¾,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-002,Britain,,1875,turners,5 3¾,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-003,Britain,,1875,machinemen,3 0,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-004,Britain,,1875,fitters' labourers,2 4¾,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-005,Britain,,1875,boilersmiths,5 7,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-006,Britain,,1875,boilersmiths' labourers,2 11,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-007,Britain,,1875,smiths,5 2,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-008,Britain,,1875,smiths' strikers,2 7½,GBP (s d),day,,,average of railway artisans,"Average wage, quoted by the author from an engineers' paper. No railway is named."
+WAGE-021-009,Britain,,,engine-driver,9,British pence,hour,,occasional tips,drivers after a few years' service,"Printed in words as ninepence. The author says this was more liberal than the pay of any other workmen who had not served an apprenticeship. The book is dated 1889 and gives no year for the figure, so the year is empty."

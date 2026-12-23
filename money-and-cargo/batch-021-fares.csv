@@ -1,0 +1,20 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-021-001,Britain,railways of England and Wales,1871,average of all passengers,,,,0 10¾,GBP (s d),trip,"Average fare per head, whatever the class or distance."
+FARE-021-002,Britain,railways of England and Wales,1873,average of all passengers,,,,0 10¼,GBP (s d),trip,"Average fare per head, whatever the class or distance."
+FARE-021-003,Britain,railways of England and Wales,1878,average of all passengers,,,,0 9¾,GBP (s d),trip,"Average fare per head, whatever the class or distance."
+FARE-021-004,Britain,railways of England and Wales,1883,average of all passengers,,,,0 8½,GBP (s d),trip,"Average fare per head, whatever the class or distance."
+FARE-021-005,Britain,railways of England and Wales,1885,average of all passengers,,,,0 8¾,GBP (s d),trip,"Average fare per head, whatever the class or distance."
+FARE-021-006,Britain,London and North-Western Railway,1871,first class,,,,1.80,British pence,mile,"Average fare the company's general manager assumed when working out passenger miles, not a printed ticket price."
+FARE-021-007,Britain,London and North-Western Railway,1871,second class,,,,1.35,British pence,mile,"Average fare the company's general manager assumed when working out passenger miles, not a printed ticket price."
+FARE-021-008,Britain,London and North-Western Railway,1871,third class,,,,.90,British pence,mile,"Average fare the company's general manager assumed when working out passenger miles, not a printed ticket price."
+FARE-021-009,Britain,London and North-Western Railway,1888,first class,,,,1.50,British pence,mile,"Average fare the company's general manager assumed when working out passenger miles, not a printed ticket price."
+FARE-021-010,Britain,London and North-Western Railway,1888,second class,,,,1.25,British pence,mile,"Average fare the company's general manager assumed when working out passenger miles, not a printed ticket price."
+FARE-021-011,Britain,London and North-Western Railway,1888,third class,,,,.90,British pence,mile,"Average fare the company's general manager assumed when working out passenger miles, not a printed ticket price."
+FARE-021-012,Britain,Midland Railway,1875,first class,,,,1½,British pence,mile,"From 1 January 1875, when the Midland abolished second class. The source says ""about"". Rival companies then cut their fares to match."
+FARE-021-013,Britain,,1872,first class,,,,2,British pence,mile,Average fares charged by English railway companies at that period. Third class passengers were mostly kept to slow trains.
+FARE-021-014,Britain,,1872,second class,,,,1½,British pence,mile,Average fares charged by English railway companies at that period. Third class passengers were mostly kept to slow trains.
+FARE-021-015,Britain,,1872,"third class, Parliamentary train",,,,1,British pence,mile,Average fares charged by English railway companies at that period. Third class passengers were mostly kept to slow trains.
+FARE-021-016,Britain,,,first class return,Wemyss Bay,Glasgow,60,3s. 6d.,GBP (s d),other: return trip,"The 60 miles is there and back. The book is dated 1890 and gives no year for the fare, so the year is empty."
+FARE-021-017,Britain,,,season ticket,Wemyss Bay,Glasgow,,25,British pounds,year,"The author says it paid only if you travelled more than three times a week all year. The book is dated 1890 and gives no year for the fare, so the year is empty."
+FARE-021-018,Britain,,,season ticket,,Brighton,,30,British pounds,year,"The author's other end is ""town"". The book is dated 1890 and gives no year for the fare, so the year is empty."
+FARE-021-019,Britain,,,journey up and down,,Brighton,,15s.,GBP (s d),other: return trip,"One journey up to town and back down; the class is not printed beside it. The book is dated 1890 and gives no year for the fare, so the year is empty."
