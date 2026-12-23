@@ -33,3 +33,11 @@
 ## Gaps
 - Nothing between 1951 and 2001. No new-franc rows, no early TGV prices.
 - No pay for railway jobs before 2024, no accounts for single companies between the wars, no rates for named goods or routes, nothing on mail or cars, no fares by class before 2026, and no seasonal figures.
+
+## Checker notes (December 2026)
+- All 99 records were compared with their pages. No figure was wrong; fixes are to quotes, units and footnotes (batch-029-check.csv).
+- The audit office report (ACCT-029-021 to 024) was read at www.vie-publique.fr, the government's own public report library, and it opened there. The audit office's own site had timed out; it did not refuse.
+- The 1932 and 1936 gap was worked out again: average rates times traffic give 12,811 and 10,729 million, against printed receipts of 12,488 and 10,391 million. All three figures are as printed; the yearbook does not explain it.
+
+## After the check
+- All 99 records kept; 50 changed. The audit office report was read on vie-publique.fr, the government's own public report library; the audit office site had only timed out, not refused, so those rows stay. `tools/build.py` must not be rerun for this batch from the old data file.
