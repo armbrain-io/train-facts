@@ -26,5 +26,8 @@
 
 ## Gaps
 
-- Nothing for 1909 onwards: the clean scans found stop at 1908.
+- Nothing for 1909 onwards. The 1915 study does run on, but its 1909 row is 100 yen out, its 1910 result is already in batch 039, and its last row has a misprinted year.
 - No railway staff pay, water or rail prices, and no tonnage by commodity.
+
+## After the check
+- 107 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
