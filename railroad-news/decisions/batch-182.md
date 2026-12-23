@@ -75,3 +75,7 @@ Records rest on museum web pages unless a report is listed.
 - no report from the time found: 182-038
 - no report from the time found: 182-039
 - no report from the time found: 182-040
+
+## Check, 2026-12-22 evening CST
+- All 40 records checked against their cited pages (7 pages reopened through the web reader, which summarizes; short quotes confirmed).
+- 17 records fixed (see batch-182-check.csv). No newspaper of the time was opened.

@@ -1,0 +1,69 @@
+id,field,old value,new value,reason
+182-001,summary,Someone laid planks and timbers across the track in a cut south of Ashland to wreck a train. The engineer saw them and stopped in time; a section hand who had just been fired ran away.,"Someone laid planks and timbers across the track in a cut south of Ashland to wreck a train. The engineer stopped in time. Suspicion fell on a section hand the railroad had let go, who was missing from his boarding house.",page does not say he had just been fired or ran from the scene
+182-001,headline_ideas,Timbers on the Track (new); Sharp-Eyed Engineer Saves His Train (new); Fired Section Hand Has Fled (new),Timbers on the Track (new); Sharp-Eyed Engineer Saves His Train (new); Suspicion Falls on a Former Section Hand (new),headline stated more than the page
+182-005,summary,"Leroy Heath, drunk, went to sleep on the railroad track. The engineer spotted him and stopped six feet short.",Leroy Heath got drunk and lay down on the railroad track. The engineer saw him just in time and stopped within six feet.,"page says he lay down, not that he slept"
+182-005,headline_ideas,Six Feet From the Next World (new); Engineer Stops for a Sleeper (new); Not That Kind of Sleeping Car (new),Six Feet From the Next World (new); A Bed of Rails and a Near Miss (new); Engineer Stops Just in Time (new),page does not say he was asleep
+182-009,what_came_out_later,The next year two boys were caught stealing cookies from a freight car.,Not stated on the page.,the later cookie case is a separate event
+182-011,what_was_known_that_day,The two had been paraded and let go.,The two boys had been paraded through the streets.,page does not say they were let go
+182-012,event_type,storm,daily life,a lumber fire from engine sparks is not a storm
+182-014,summary,A burglar got $375 out of the Ashland railroad station. It was one of a long run of depot break-ins there.,A burglar stole $375 from the Ashland railroad station.,long run of break-ins was not on this entry
+182-016,summary,Freight cars jumped the track about a mile north of Ashland station and eight of them piled up. A broken wheel or axle was thought to blame.,Freight cars jumped the track about a mile north of Ashland station and eight of them piled up. A broken wheel or journal was thought to be the cause.,page words are wheel or journal
+182-018,headline_ideas,"Head-On, in Miniature (new); Motor Cars Meet on Single Track (new); Engineer Hurt in Track Car Smash (new)","Head-On, in Miniature (new); Motor Cars Meet Head-On (new); Engineer Hurt in Track Car Smash (new)",single track not stated
+182-020,summary,Thieves broke into both Ashland stations. They emptied the gum machine at one and the candy and fruit machines at the other.,Thieves broke into both Ashland stations. They took the money from a gum machine at one and from candy and fruit machines at the other.,"clearer: money was taken, not sweets"
+182-024,summary,"The first train went the whole way from Michigan City to New Albany, nine days after the last spike. It arrived in time for the Fourth of July.","The first train went from Michigan City to New Albany, nine days after the last spike.",arrival by July 4 not stated
+182-026,headline_ideas,Monon Quits Indianapolis (new); No More Trains on the Branch (new); Another Timetable for the Attic (new),Monon Quits Indianapolis (new); No More Passengers on the Branch (new); Another Timetable for the Attic (new),only passenger service ended
+182-027,summary,Train No. 6 rolled into Chicago as the Monon's last passenger train. The railroad itself had four more years to live.,Train No. 6 arrived in Chicago with the last Monon passenger train. The railroad itself lasted nearly four more years.,merger date was 1971-07-30
+182-033,summary,"Trolley cars began regular trips down the Fox River to Geneva. The fine new cars ordered from St. Louis were not ready to use, so the line opened without them.","Trolley cars began regular trips down the Fox River to Geneva, without the new cars the company had ordered.",page gives no firm reason the new cars were not used
+182-034,summary,"The mayor and council of Laurel dressed up and had their picture taken before trying the new trolley line to Washington. It was an inspection, and an outing.",The mayor and city council posed for a picture before inspecting the new trolley line from Laurel to Washington.,dressed up and outing not on the page
+182-034,event_type,famous passenger,daily life,a town mayor is not a famous passenger
+182-035,summary,Washington's streetcar company lost its right to run the cars after a long strike the summer before had angered Congress. The next morning the same cars ran under a new name.,Washington's streetcar company lost its franchise after a strike in the summer of 1955 prompted Congress to act. The next day service ran on under the name D.C. Transit.,long strike and angry Congress not stated
+182-036,summary,The last streetcar ran in Washington and buses took over every route. The capital would not see another in service for 54 years.,By this day every streetcar route in Washington had been changed to buses. The capital would not see streetcars in public service again for 54 years.,"page says converted by January 28, not last car ran that day"
+182-038,summary,Ogden dedicated its new Union Station. It still stands as the home of the state railroad museum.,Ogden dedicated its new Union Station.,state railroad museum not on the cited page
+182-008,record,,added quote for money,supporting words found on recheck
+182-022,record,,added quote for summary,supporting words found on recheck
+182-022,record,,added quote for summary,supporting words found on recheck
+182-031,record,,added quote for summary,supporting words found on recheck
+182-001,record,,fixed,cited page reopened 2026-12-22
+182-002,record,,ok,cited page reopened 2026-12-22
+182-003,record,,ok,cited page reopened 2026-12-22
+182-004,record,,ok,cited page reopened 2026-12-22
+182-005,record,,fixed,cited page reopened 2026-12-22
+182-006,record,,ok,cited page reopened 2026-12-22
+182-007,record,,ok,cited page reopened 2026-12-22
+182-008,record,,ok,cited page reopened 2026-12-22
+182-009,record,,fixed,cited page reopened 2026-12-22
+182-010,record,,ok,cited page reopened 2026-12-22
+182-011,record,,fixed,cited page reopened 2026-12-22
+182-012,record,,fixed,cited page reopened 2026-12-22
+182-013,record,,ok,cited page reopened 2026-12-22
+182-014,record,,fixed,cited page reopened 2026-12-22
+182-015,record,,ok,cited page reopened 2026-12-22
+182-016,record,,fixed,cited page reopened 2026-12-22
+182-017,record,,ok,cited page reopened 2026-12-22
+182-018,record,,fixed,cited page reopened 2026-12-22
+182-019,record,,ok,cited page reopened 2026-12-22
+182-020,record,,fixed,cited page reopened 2026-12-22
+182-021,record,,ok,cited page reopened 2026-12-22
+182-022,record,,ok,cited page reopened 2026-12-22
+182-023,record,,ok,cited page reopened 2026-12-22
+182-024,record,,fixed,cited page reopened 2026-12-22
+182-025,record,,ok,cited page reopened 2026-12-22
+182-026,record,,fixed,cited page reopened 2026-12-22
+182-027,record,,fixed,cited page reopened 2026-12-22
+182-028,record,,ok,cited page reopened 2026-12-22
+182-029,record,,ok,cited page reopened 2026-12-22
+182-030,record,,ok,cited page reopened 2026-12-22
+182-031,record,,ok,cited page reopened 2026-12-22
+182-032,record,,ok,cited page reopened 2026-12-22
+182-033,record,,fixed,cited page reopened 2026-12-22
+182-034,record,,fixed,cited page reopened 2026-12-22
+182-035,record,,fixed,cited page reopened 2026-12-22
+182-036,record,,fixed,cited page reopened 2026-12-22
+182-037,record,,ok,cited page reopened 2026-12-22
+182-038,record,,fixed,cited page reopened 2026-12-22
+182-039,record,,ok,cited page reopened 2026-12-22
+182-040,record,,ok,cited page reopened 2026-12-22
+182-034,what_was_known_that_day,The town fathers had approved the ride.,The mayor and council had posed before inspecting the line.,approval not on the page
+182-034,headline_ideas,Mayor Goes for a Ride (new); Laurel Council Inspects the Trolley (new); Town Fathers in Their Sunday Best (new),Mayor Goes for a Ride (new); Laurel Council Inspects the Trolley (new); Town Fathers Look Over the New Line (new),dress not stated
+182-016,what_was_known_that_day,The line was blocked by a heap of eight cars.,Eight freight cars lay piled up north of the station.,blocked line not stated
+182-016,headline_ideas,Eight Cars in a Heap (new); Broken Wheel Blocks the Mountain Line (new); Freight Piles Up at Ashland (new),Eight Cars in a Heap (new); Eight Cars Pile Up North of Town (new); Freight Piles Up at Ashland (new),cause was only probable

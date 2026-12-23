@@ -172,3 +172,7 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 182-040,country,United States,,1910,http://southernmichiganrailroad.com/trackage.html,museum,,
 182-040,railroad,Lake Shore and Michigan Southern Railway,,1910,http://southernmichiganrailroad.com/trackage.html,museum,,
 182-040,people_named,President William Howard Taft,,1910,http://southernmichiganrailroad.com/trackage.html,museum,,
+182-008,money,$250 to $300,,1892,https://ashlandnhhistory.org/incidents-in-the-news,museum,$250 to $300 were taken,
+182-022,summary,first train,,1849,https://www.tvrail.com/2024/12/06/chattanooga-rail-history-1849/,museum,Chattanooga welcomed its first train,
+182-022,summary,tunnel unfinished,,1849,https://www.tvrail.com/2024/12/06/chattanooga-rail-history-1849/,museum,until the completion of the Chetoogeta Tunnel in 1850,
+182-031,summary,both engines damaged,,1896,https://foxtrolley.org/wp-content/uploads/2024/03/frtm-frl-2000-04.pdf,museum,did damage to both engines,
