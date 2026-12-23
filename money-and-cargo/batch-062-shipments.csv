@@ -1,0 +1,9 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-062-001,Austria-Hungary,Aussig-Teplitzer Bahn,1867,,coal (Kohlen),13490600,Centner,,,,,"Aussig-Teplitzer Bahn, 1867: 13,490,600 Centner of coal carried."
+SHIP-062-002,Austria-Hungary,Aussig-Teplitzer Bahn,1867,,other goods (andere Güter),1302733,Centner,,,,,"Aussig-Teplitzer Bahn, 1867: 1,302,733 Centner of all goods other than coal carried."
+SHIP-062-003,Austria-Hungary,Mohacs-Fünfkirchner Bahn,1867,,coal for private customers (Kohle für Private),232105,Zoll-Centner,,,,,"Mohacs-Fünfkirchner Bahn, 1867: 232,105 Zoll-Centner of coal for private customers carried."
+SHIP-062-004,Austria-Hungary,Mohacs-Fünfkirchner Bahn,1867,,coal on the company's own account (Kohle in Regie),3423400,Zoll-Centner,,,,,"Mohacs-Fünfkirchner Bahn, 1867: 3,423,400 Zoll-Centner of coal on the company's own account carried."
+SHIP-062-005,Austria-Hungary,Mohacs-Fünfkirchner Bahn,1867,,"other freight (Frachtgüter, diverse)",449326,Zoll-Centner,,,,,"Mohacs-Fünfkirchner Bahn, 1867: 449,326 Zoll-Centner of freight other than coal carried."
+SHIP-062-006,Austria-Hungary,Kaiser Ferdinands-Nordbahn,1867,,express goods (Eilgut),274337,Zoll-Centner,,,,,"Kaiser Ferdinands-Nordbahn, 1867: 274,337 Zoll-Centner of express goods carried."
+SHIP-062-007,Austria-Hungary,Kaiser Ferdinands-Nordbahn,1867,,passengers' baggage (Gepäck),254152,Zoll-Centner,,,,,"Kaiser Ferdinands-Nordbahn, 1867: 254,152 Zoll-Centner of baggage carried."
+SHIP-062-008,Austria-Hungary,Kaiser Ferdinands-Nordbahn,1867,,the railway's own freight (Regiefrachten),2421537,Zoll-Centner,,,,,"Kaiser Ferdinands-Nordbahn, 1867: 2,421,537 Zoll-Centner of freight for the railway itself carried."
