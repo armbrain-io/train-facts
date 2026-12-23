@@ -4,3 +4,210 @@
 
 - batch-012 (another run) holds unchecked rows. Batch 12 researches and checks those types itself under the same IDs; its rows supersede the unchecked ones. New types are numbered after them. The batch-012 files are left as they are.
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-22 22:01 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-12-check.csv. No record was removed.
+- Records 002, 022, 026 and 036 have no picture that may be reused.
+- RS-012-036: the main source article moved on the same site; the links now point to the new address. Older notes below about a 404 and no picture are superseded.
+
+## Calls and gaps by record
+
+- RS-012-001: Price is the museum's figure for one unit; what it covers is not stated.
+- RS-012-001: Burlington society page gives GP20C tractive effort (54,500 / '541,500' lb, inconsistent), which is a later rebuild, so not used.
+- RS-012-001: US gallons have no conv kind in the guide.
+- RS-012-001: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-001: searched, none found: cab interior, square front, dimensioned drawing
+- RS-012-001 (pictures): The Milwaukee Road units carry a large squared box over the middle of the hood that Western Pacific 2009 does not show in the same form; whether it is a later change was not found in a record.
+- RS-012-002: The 33 total is the museum's count for the Alco-GE-IR boxcab and may include larger versions; the page does not split it.
+- RS-012-002: Trains pages differ on the date for No. 1000: finished October 23, 1925, or put to work October 22, 1925. Only the month is used.
+- RS-012-002: The Bronx yard is CNJ 1000's; Brooklyn is Lackawanna 3001's.
+- RS-012-002: Museum page says Ingersoll-Rand 91 served until 1977 and also that it was retired in the early 1980s.
+- RS-012-002: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-002: searched, none found: square side, cab interior, dimensioned drawing, free-licensed picture
+- RS-012-002 (pictures): The Commons public-domain tag rests on a print sold on eBay and does not show that the tagger held the rights, so it is marked do not use.
+- RS-012-002 (pictures): The Commons caption says these were built 1928-1929 and first bought by the B&O; that does not match the record and was not used.
+- RS-012-003: Kept: the type was built in Germany, but its first six units (1961) were an order by two American railroads, so it was first built for the United States. Country is worded to show this.
+- RS-012-003: 21 is a sum: 18 new to Southern Pacific plus 3 to Rio Grande.
+- RS-012-003: Retirement sources disagree: Trains says the six prototypes were scrapped September 1967 and the rest retired November 1968; the Niles Canyon roster has individual dates from 1967 to 1968.
+- RS-012-003: 344,000 lb and 179 tons do not agree; both kept.
+- RS-012-003: Later units for other countries, reported built through 1969, were not researched; last_built left empty.
+- RS-012-003: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-003: searched, none found: square side, cab interior, dimensioned drawing
+- RS-012-004: The Western Pacific museum's 608 is a rebuilt NW2u (1,200 hp), so its figures are not used.
+- RS-012-004: Totals and top speeds disagree; both kept.
+- RS-012-004: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-004: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-005: Trains says the S1 and S2 were introduced in 1939; Wikipedia gives S-2 building from August 1940. The build date is used.
+- RS-012-005: The Alco-GE manual (TP 107A) names the '1000-HP Switcher', not S-2; matched on power, tons and builder.
+- RS-012-005: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-005: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-006: Weak record: the main figures rest on Wikipedia; no museum or maker page with E6 figures was found.
+- RS-012-006: Atlantic Coast Line 501 is an E3 later upgraded, per Trains, so it is not counted.
+- RS-012-006: 117 is the sum of 91 and 26.
+- RS-012-006: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-006: searched, none found: square front, cab interior, dimensioned drawing, E6B booster
+- RS-012-006 (pictures): Pictures by Roger Puta on Commons are tagged public domain by another Flickr user, so they were not used.
+- RS-012-007: 510 is the sum of 428 and 82.
+- RS-012-007: The 1951 book scan reads 'ES model' because of a scanning error for E8; quoted as the scan reads.
+- RS-012-007: The leftover rows' Union Pacific trade-in dates come from a hobby-run history site and were not used.
+- RS-012-007: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-007: searched, none found: square front, cab interior, dimensioned drawing, E7B booster
+- RS-012-008: Length and weight are for the four-unit set, not one unit.
+- RS-012-008: Broken couplers in the 1939-40 test were blamed on inexperienced handling, so not listed as a fault.
+- RS-012-008: A scan of a Railfan article on the FT (utahrails.net) would not open.
+- RS-012-008: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-008: searched, none found: square front, cab interior, dimensioned drawing, free-licensed picture of demonstrator 103
+- RS-012-008 (pictures): The 1940 picture of 103 carries a public-domain tag based on a non-renewal search by the uploader, not a statement by the owner, so it is marked do not use. Someone could check it further.
+- RS-012-008 (pictures): The free picture is of a former US-built unit in Mexico in later paint.
+- RS-012-009: A-unit totals differ (1,111 and 1,106); both kept.
+- RS-012-009: The 1951 book scan gives the F3's 102 mph and 42,500 lb continuous tractive force, but no literal quote was returned, so left out.
+- RS-012-009: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-009: searched, none found: square side, cab interior, dimensioned drawing
+- RS-012-009 (pictures): The number 56D is restoration paint on a preserved engine; its earlier number was not checked.
+- RS-012-010: Trains and Wikipedia totals differ; both kept.
+- RS-012-010: The 52,400 lb figure is from a 1951 book, which gives it as the maximum continuous figure; top speed depended on gearing and the book mentions 102 mph.
+- RS-012-010: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-010: Checker: Museum page for No. 411 calls it a passenger locomotive; it was built for freight.
+- RS-012-010: searched, none found: square side, cab interior, dimensioned drawing, F7B booster
+- RS-012-010 (pictures): The Santa Fe number and paint on 315 are museum paint; whether the engine ever worked for Santa Fe was not checked (it also carries RPCX marks).
+- RS-012-011: Totals and end dates disagree between sources; both kept.
+- RS-012-011: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-011: searched, none found: cab interior, dimensioned drawing, E8B booster
+- RS-012-012: Union Pacific's pages say 2,000 hp and 335,770 lb for its heritage units, against 2,400 hp and 316,500 lb in the maker's manual; the pages do not explain it. Both kept, manual first.
+- RS-012-012: Union Pacific gives 2,400 gallons of fuel on the same table; the manual's 1,200 gal per unit is used in the row.
+- RS-012-012: 144 is the sum of 100 and 44.
+- RS-012-012: The manual is a scan hosted on an Alaska railroad enthusiast site; the document itself is the maker's.
+- RS-012-012: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-012: searched, none found: whole-engine side, square front, cab interior, dimensioned drawing, E9B booster
+- RS-012-013: The manual lists six gear ratios with maximum speeds of 55 to 89 mph, but the scanned table is too jumbled to quote, so only the 65 mph figure is in the row.
+- RS-012-013: Totals and weights differ between sources; weights varied by options.
+- RS-012-013: Museum says 1518 was donated in 1986 but its ownership list starts 1987.
+- RS-012-013: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-013: searched, none found: as-built high short hood under a free license, square front, cab interior, dimensioned drawing
+- RS-012-013 (pictures): Both engines have the short hood cut down, so they do not show the GP7 as first built.
+- RS-012-014: Gearing table in the manual gives 55-89 mph for six ratios; scan too jumbled to quote.
+- RS-012-014: 4,092 plus 165 B units equals 4,257, so the two totals agree if the first counts cab units only.
+- RS-012-014: The 248,000 lb metric conversion is for the top of the printed range.
+- RS-012-014: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-014: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-014 (pictures): Two pictures carry public-domain tags set by the named photographer for his own picture, so they are marked OK.
+- RS-012-015: Two models in one record, as assigned; every value says which model it belongs to. Split it if one record must be one model.
+- RS-012-015: Trains says production began in 1952, but the SD7 demonstrator (Southern Pacific 1518) was built in 1951, so 1951 is used.
+- RS-012-015: The 471 figure is worded as U.S. railroads only in one source.
+- RS-012-015: The Rio Grande society roster's 367020 and 89844 have no units printed, so were not used.
+- RS-012-015: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-015: Checker: Nickname Cadillac removed; not on any cited page.
+- RS-012-015: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-015 (pictures): The Commons caption for No. 25 says it was made at Mare Island shipyard; that is where it was photographed, and the claim was not used.
+- RS-012-015 (pictures): The full name behind TCRY is not stated on the picture page.
+- RS-012-016: Start of building differs by a month between sources.
+- RS-012-016: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-016: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-017: Illinois Railway Museum prints 1500 hp for No. 1951; its own 6-539 engine line and the other sources point to 1,000 hp, so 1,000 is in the row.
+- RS-012-017: The Alco-GE manual names the '1000-HP Road Switcher', not RS-1; matched on power, builder and type.
+- RS-012-017: Wikipedia gives 40,425 lbf tractive effort; the manual's figure is preferred.
+- RS-012-017: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-017: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-017 (pictures): Commons files titled RS1 for Tennessee Valley 8677 and US Army 8011 show three-axle trucks, so they are a six-axle relative and were left out.
+- RS-012-017 (pictures): No. 7038 worked in Brazil; its track gauge was not checked and may differ from the US engines.
+- RS-012-018: The 244 engine fault: the RS-3's engine is a 12-244H per Illinois Railway Museum; the Trains sentence is about the engine, not this model alone.
+- RS-012-018: Wikipedia total includes Canadian, Brazilian and Mexican railroads; Trains reviews give 1,265 for American, 98 Canadian and 7 Mexican (1,370), so totals disagree.
+- RS-012-018: Three RS-3 manual listings on manualslib show no figures.
+- RS-012-018: Trains.com pages were served as stored copies with no retrieval date; survivor facts were checked 2026-12-23.
+- RS-012-018: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-018 (pictures): A 1952 Boston & Maine picture returned by the search was too blurred to confirm the model and was left out.
+- RS-012-019: Unit totals disagree (208 against 297); both kept, not resolved.
+- RS-012-019: Weight and length left empty: only found on fan sites and Wikipedia. Wheel arrangement and geared speeds added at checking from trains.com ?p=38641.
+- RS-012-019: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-019: searched, none found: square side, cab interior, dimensioned drawing, PB booster
+- RS-012-019 (pictures): The exact sub-model of the Freedom Train engine and of DH-19 is not stated on the picture pages; both show the PA body.
+- RS-012-020: Page 38861 gives 1,600 hp for the FA-1 engine and page 11775 gives 1,500 hp for the FA-1; both kept.
+- RS-012-020: Page 38861 also gives 1945 as the start; both dates kept.
+- RS-012-020: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-020: searched, none found: square front, cab interior, dimensioned drawing, FB booster under a free license
+- RS-012-020 (pictures): Three of the pictures show engines altered by the Long Island Rail Road, not original freight equipment.
+- RS-012-020 (pictures): The 1950 demonstrator picture has a public-domain tag that rests on a print sold on eBay, so it is marked do not use.
+- RS-012-021: C630 chosen over C628 because better sources exist.
+- RS-012-021: Marker text is the Virginia Museum of Transportation's, read on HMdb.
+- RS-012-021: The profile page says it had the first AC transmission sold by an American manufacturer; left out as a 'first' claim not checked elsewhere.
+- RS-012-021: design_note is an extra field with no row column.
+- RS-012-021: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-021: searched, none found: square side, square front, cab interior, dimensioned drawing
+- RS-012-022: One Bridge Line page calls the engine 308A, its data page and Trains call it 608A; engine model left out of the summary.
+- RS-012-022: Length not found on an acceptable source.
+- RS-012-022: design_note is an extra field with no row column.
+- RS-012-022: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-022: searched, none found: free-licensed picture, square front, cab interior, dimensioned drawing
+- RS-012-022 (pictures): A postcard of New York Central 3807 on Commons is tagged public domain from an eBay copy; not opened and not listed.
+- RS-012-022 (pictures): No free picture was found in two searches.
+- RS-012-023: Length disagrees (74 ft 3 in museum, nearly 71 ft magazine); both kept.
+- RS-012-023: The article names both 608NA and turbocharged 606SC engines; the museum engine has two 606SC.
+- RS-012-023: Wheel arrangement not stated on an opened page, left empty.
+- RS-012-023: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-023: The Trains article speaks of "2,000 hp 608NA prime movers" in a pair, which would double the power; the museum gives 2,000 hp for the whole engine, which is used.
+- RS-012-023: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-023 (pictures): The 1948 in one file title is the building year, not the date of the picture.
+- RS-012-024: Tennessee page text says six-cylinder engine while its own table says 8-VO and Trains says eight cylinders; cylinder count left out.
+- RS-012-024: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-024: searched, none found: square side, square front, cab interior, dimensioned drawing
+- RS-012-025: Tag goods kept: the Trains article names freight work on Southern, Virginian and Wabash.
+- RS-012-025: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-025: searched, none found: square side, square front, cab interior, dimensioned drawing
+- RS-012-026: utahrails.net opened but not cited (private site); recorded as a lead.
+- RS-012-026: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-026: searched, none found: free-licensed picture, square front, cab interior, dimensioned drawing
+- RS-012-027: Start year disagrees (1939 or 1940) and so does the total (386, more than 370); all kept.
+- RS-012-027: Another Trains page puts the fireman threshold at 96,000 pounds; the 90,000-pound figure is on two pages and is used.
+- RS-012-027: The Henry Ford's 1942 GE engine (artifact 182802) is a 50-ton unit, not this type, so it is not used.
+- RS-012-027: ge44tonner.squarespace.com kept: checked its Organizations page, which names four nonprofits (TOYX, Tri-State Railway Historical Society, Danbury Railway Museum, Delaware & Ulster Railroad); footer copyright is TOYX, Inc.
+- RS-012-027: Page 38706 gives 350 to 410 hp; within the range already shown.
+- RS-012-027: design_note is an extra field with no row column.
+- RS-012-027: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-027: searched, none found: cab interior, rear, dimensioned drawing
+- RS-012-027 (pictures): The Ogema picture is marked do not use because the name in the watermark and the uploader do not match.
+- RS-012-028: Building years disagree (1947-1955 and 1946-1958); both kept.
+- RS-012-028: No measured weight on an opened acceptable page; the '70-ton' name alone is not entered as a weight.
+- RS-012-028: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-028: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-028 (pictures): A picture of Barre & Chelsea 14 (Vermont Granite Museum) was left out because its caption does not give the model.
+- RS-012-029: Totals (478, 476) and lengths (59 ft 10 in, 62 ft 6 in) disagree; all kept. The magazine length is coupler to coupler; the museum does not say what it measures.
+- RS-012-029: 'First road diesel' is quoted only as evidence of kind; not repeated in the summary.
+- RS-012-029: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-029: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-029 (pictures): The Commons page data for New York Central 2500 does not print the model; it was matched to 3100 by eye.
+- RS-012-030: Conrail Historical Society gives 2,200 hp, the profile 2,250 hp; both kept.
+- RS-012-030: Length not found on an acceptable page.
+- RS-012-030: design_note is an extra field with no row column.
+- RS-012-030: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-030: searched, none found: cab interior, dimensioned drawing, GP30B booster
+- RS-012-031: Thin record: weight, length, last year and speed not found on an acceptable page. The two totals (1,268 and 1,275) disagree; both kept.
+- RS-012-031: The exact last year built was not found; April 1971 is the latest dated engine found.
+- RS-012-031: CSX page failed (client error).
+- RS-012-031: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-031: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-032: The profile page's years 1966-1975 and 1,695 total mix in SDP45, SD45-2 and SD45T-2, so last_built is left empty.
+- RS-012-032: The data-sheet PDF is a scan; quotes keep its machine-reading errors letter for letter (367.200 lbs means 367,200 lb).
+- RS-012-032: US gallons; no metric conversion kind exists for them.
+- RS-012-032: design_note is an extra field with no row column.
+- RS-012-032: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-032: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-033: Two weights 70,000 lb apart; both kept, the lower one's basis is not stated.
+- RS-012-033: Union Pacific's page is inconsistent within itself: it says 6936 is retained and also that it was donated.
+- RS-012-033: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-033: searched, none found: square front, dimensioned drawing
+- RS-012-033 (pictures): The Commons caption asks for credit to yosemitephotos.net for the controls picture.
+- RS-012-033 (pictures): The words largest ever in one file title are the uploader's and were not used.
+- RS-012-034: dropped. Pioneer Zephyr (Budd/Winton, 1934) was a complete articulated train; plan.csv batch 015 (United States, 1900-today, railcar and multiple unit) covers it, so skipped here. Good source for that batch: https://www.asme.org/about-asme/engineering-history/landmarks/58-pioneer-zephyr
+- RS-012-035: SW1500 chosen over SW1200 because the maker's manual is openly readable.
+- RS-012-035: Manual is a scan read by machine: basic fuel 600 gal and special 1,100 gal appear but the line was garbled, so fuel is left out; it also lists 65 mph for 62:15 gears.
+- RS-012-035: The 1977 roster row gives unit weight, then tractive effort; the same row lists 65 mph and an 1,100 gal maximum fuel tank.
+- RS-012-035: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-035: searched, none found: square front, cab interior, dimensioned drawing
+- RS-012-036: Source is the St. Louis NRHS chapter's article on the Museum of Transportation's engine; the page does not spell out the museum name.
+- RS-012-036: Diesel-electric is implied by the DE model code only, so that tag is not used.
+- RS-012-036: Quotes are short literal fragments returned by WebFetch; several trains.com pages open by post number (?p=) and are undated stored copies.
+- RS-012-036: Checker: the article moved to a new address on the same site; the site's own list page heads the series "Treasures at The Museum of Transportation".
+- RS-012-036: searched, none found: free-licensed picture, square front, cab interior, dimensioned drawing
+- RS-012-036 (pictures): Two Wikimedia Commons searches (Whitcomb diesel; Whitcomb 65-ton) returned only other Whitcomb types (a 20-ton engine and a 50-ton center-cab engine), so no picture is listed.
+- RS-012-036 (pictures): The society page moved to a new address on the same site; its picture is listed as do not use because no license is given. The picture's own file address was not visible, so image_link is empty.
