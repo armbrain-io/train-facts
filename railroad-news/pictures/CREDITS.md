@@ -1562,3 +1562,159 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dmitry Fomin, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0_%D0%92%D0%B0%D1%80%D1%88._%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB.jpg>
   - Saved as: files/72-015-P1 (stories 72-015)
+- **Railway platforms and lines at the Tanjong Pagar Railway Station (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: EquatorialSky2
+  - Credit line: EquatorialSky2, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_platforms_and_lines_at_the_Tanjong_Pagar_Railway_Station_(1).jpg>
+  - Saved as: files/74-018-P1 (stories 74-018)
+- **Tanjong Pagar Railway Station, Singapore - 20100619-02.jpg**
+  - License: CC BY 2.0
+  - Rights holder: alicereneztay
+  - Credit line: alicereneztay, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tanjong_Pagar_Railway_Station,_Singapore_-_20100619-02.jpg>
+  - Saved as: files/74-018-P2 (stories 74-018)
+- **Tugu Station, Daerah Istimewa Jogjakarta (1953), p564.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ministry of Information, Jakarta, Daerah Istimewa Jogjakarta (1953), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tugu_Station,_Daerah_Istimewa_Jogjakarta_(1953),_p564.jpg>
+  - Saved as: files/76-020-P1 (stories 76-020)
+- **Nusantara-Explorer at Bandung Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Gyr200
+  - Credit line: Gyr200, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nusantara-Explorer_at_Bandung_Station.jpg>
+  - Saved as: files/76-035-P1 (stories 76-035)
+- **PikiWiki Israel 52010 old jerusalem railway station.jpg**
+  - License: CC BY 2.5
+  - Rights holder: Shaula Haitner Pikiwiki Israel
+  - Credit line: Shaula Haitner Pikiwiki Israel, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_52010_old_jerusalem_railway_station.jpg>
+  - Saved as: files/77-004-P1 (stories 77-004)
+- **Jerusalem Railway Station2.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: American Colony Jerusalem, Library of Congress, restored by Michel Vuijlsteke, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jerusalem_Railway_Station2.jpg>
+  - Saved as: files/77-004-P2 (stories 77-004)
+- **ETH-BIB-Zürich, Bahnhofplatz-LBS H1-010029.tif** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: ETH-Bibliothek Zürich, Bildarchiv/Stiftung Luftbild Schweiz
+  - Credit line: ETH-Bibliothek Zürich, Bildarchiv/Stiftung Luftbild Schweiz / Fotograf: Friedli, Werner / LBS_H1-010029 / CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich,_Bahnhofplatz-LBS_H1-010029.tif>
+  - Saved as: files/78-013-P1 (stories 78-013)
+- **Hk1 No 293 locomotive.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Manfred Schröter, Berga
+  - Credit line: Manfred Schröter, Berga, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hk1_No_293_locomotive.jpg>
+  - Saved as: files/79-010-P1 (stories 79-010)
+- **Volodymyr Zelenskyy met with the heads of governments of Poland, the Czech Republic and Slovenia in Kyiv. (51940875651).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: President of Ukraine (official Flickr account), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_the_heads_of_governments_of_Poland,_the_Czech_Republic_and_Slovenia_in_Kyiv._(51940875651).jpg>
+  - Saved as: files/80-021-P1 (stories 80-021)
+- **Gara Suceava Nord2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Cezar Suceveanu
+  - Credit line: Cezar Suceveanu, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gara_Suceava_Nord2.jpg>
+  - Saved as: files/80-029-P1 (stories 80-029)
+- **Gara Filaret.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Leontin l
+  - Credit line: Leontin l, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gara_Filaret.jpg>
+  - Saved as: files/80-031-P1 (stories 80-031)
+- **Plavi voz u Pirotu, 1965.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Historical Archive in Pirot
+  - Credit line: Unknown author, Historical Archive in Pirot, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Plavi_voz_u_Pirotu,_1965.jpg>
+  - Saved as: files/81-007-P1 (stories 81-007, 81-009)
+- **Plavi voz - dnevna soba.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Vlada Marinković
+  - Credit line: Vlada Marinković, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Plavi_voz_-_dnevna_soba.jpg>
+  - Saved as: files/81-007-P2 (stories 81-007)
+- **Plavi voz carriages topcider 2016-06-11.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Herbert Ortner
+  - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Plavi_voz_carriages_topcider_2016-06-11.jpg>
+  - Saved as: files/81-009-P2 (stories 81-009)
+- **Glavna železnička stanica Beograd 3.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Dungodung
+  - Credit line: Dungodung, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Glavna_%C5%BEelezni%C4%8Dka_stanica_Beograd_3.jpg>
+  - Saved as: files/81-016-P1 (stories 81-016)
+- **Trenul regal în Gara de Nord.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Strainu
+  - Credit line: Strainu, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trenul_regal_%C3%AEn_Gara_de_Nord.jpg>
+  - Saved as: files/81-031-P1 (stories 81-031, 81-032)
+- **Interiorul trenului regal.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Strainu
+  - Credit line: Strainu, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Interiorul_trenului_regal.jpg>
+  - Saved as: files/81-031-P2 (stories 81-031, 81-032)
+- **Estación ferroviaria de Trelew locomotora.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Rmolfino
+  - Credit line: Rmolfino, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_ferroviaria_de_Trelew_locomotora.jpg>
+  - Saved as: files/82-028-P1 (stories 82-028)
+- **Estación Mar del Plata - tren saliendo.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Juan Enrique Gilardi
+  - Credit line: Juan Enrique Gilardi, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Mar_del_Plata_-_tren_saliendo.jpg>
+  - Saved as: files/83-010-P1 (stories 83-010, 83-011)
+- **Álbum Fotografias de São Paulo 1900 - Alto da Serra - São Paulo Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Guilherme Gaensly, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%C3%81lbum_Fotografias_de_S%C3%A3o_Paulo_1900_-_Alto_da_Serra_-_S%C3%A3o_Paulo_Railway.jpg>
+  - Saved as: files/85-019-P1 (stories 85-019)
+- **ChurchillCapture Graves.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Martinvl
+  - Credit line: Martinvl, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ChurchillCapture_Graves.JPG>
+  - Saved as: files/88-004-P1 (stories 88-004)
+- **SAR Coach 51 (8669452966).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Bob Adams
+  - Credit line: Bob Adams, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SAR_Coach_51_(8669452966).jpg>
+  - Saved as: files/88-008-P1 (stories 88-008)
+- **Railway Station Kumasi 2005.jpg**
+  - License: CC BY 2.0
+  - Rights holder: ...some guy (Flowizm)
+  - Credit line: ...some guy (Flowizm), CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station_Kumasi_2005.jpg>
+  - Saved as: files/90-023-P1 (stories 90-023)
+- **Uganda Railways - Theodore Roosevelt.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, printed in The Pensacola Journal, 29 May 1909, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Uganda_Railways_-_Theodore_Roosevelt.jpg>
+  - Saved as: files/90-030-P1 (stories 90-030)
+- **Gare-Layrac-1900.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Photo Moulis, Agen (old postcard), via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare-Layrac-1900.jpg>
+  - Saved as: files/93-001-P1 (stories 93-001)
+- **Tonkin. Langson. Le G(énéra)l Sou visitant le chemin de fer. A la gauche du G(énéra)l Sou- d'abord M. Bons d'Anty, consul à Lang-Tcheou, ensuite le Cdt Lyautey - (photogr.) A. S(alles) - btv1b53181486t (1 of 3).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: André Salles, Bibliothèque nationale de France, Société de Géographie, SG XXCM-892, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tonkin._Langson._Le_G(%C3%A9n%C3%A9ra)l_Sou_visitant_le_chemin_de_fer._A_la_gauche_du_G(%C3%A9n%C3%A9ra)l_Sou-_d%27abord_M._Bons_d%27Anty,_consul_%C3%A0_Lang-Tcheou,_ensuite_le_Cdt_Lyautey_-_(photogr.)_A._S(alles)_-_btv1b53181486t_(1_of_3).jpg>
+  - Saved as: files/96-019-P1 (stories 96-019)
