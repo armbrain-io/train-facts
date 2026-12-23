@@ -33,3 +33,10 @@
 - No West German railway wages, and no wages after 1975. No single small railway by name.
 - No mail, rails, ties, water, tolls or insurance rows.
 - 1914 to 1919 have accounts and one repair cost, but no rates, fares or wages.
+
+## Independent check
+- The 1922 and 1923 goods tables (1924/25 yearbook p. 110) carry a warning: records from some Ruhr goods offices are missing after the occupation in early 1923. The page estimates all traffic in 1922 at 405.5 million tonnes against a printed 374.4 million. The rows say so.
+- Changes are listed in batch-032-check.csv.
+
+## After the check
+- All 100 records kept; 38 had summary, quote or translation fixes. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
