@@ -6,16 +6,18 @@
 - Railway names in the 1904 rows are kept as printed ("Midland Company", "Great Northern Company", "Great Southern Company").
 - Railway wages are the average over seven Irish companies for one December week. 1900, 1902, 1904 and 1905 were left out because the small fractions are hard to read. Farm pay is for 1902 (footnote on page 68 of the book).
 - Northern Ireland 1938 to 1949: the source covers the Great Northern Railway (Ireland) on both sides of the border plus the Ulster Transport Authority, not Northern Ireland alone.
-- NI Railways years are filed under the ending year (1992-93 is 1993).
+- NI Railways split years are filed under the ending year (1992-93 is 1993).
 - Iarnród Éireann 1993 figures were not used: the committee page is titled 8 April 1993, so they cannot be a finished year.
 - Iarnród Éireann 2025 revenue is "revenue from operations". It leaves out 424.1 million euro of contract income for passenger trains.
 - The fares page prints no date. The rows carry 2026 because that is when it was read.
 
 ## Totals checked
 - 1912: for all eleven larger companies, passenger, goods and other receipts add up to the printed total, receipts less working costs equal the printed net, and passengers by class add up for the companies used (Listowel included). The five light railways also subtract correctly. Goods receipts in the shipment rows add up.
-- 1912 cost lines: Donegal adds up to its printed total. Great Northern does too if a faint workers' compensation figure is 2,622 (it could be read as 2,822). For the Great Southern and Western the cost lines as read come to 40 less than the printed total of 908,561; some small columns on that row are too faint to settle. The upkeep and tax figures used were read from an enlarged picture.
+- 1912 cost lines: Donegal, Great Northern and Great Southern and Western all add up exactly to their printed totals (checked again on enlarged scans; an earlier note of a 40 pound gap for the Great Southern and Western was a misreading: 5,357 and 3,358 are the small columns).
 - Iarnród Éireann 1987 to 1992: revenue parts and the operating deficit agree with the printed totals.
 - Iarnród Éireann freight weight: Table A3.5 gives 3,312 and 3,333 thousand tonnes for 1991 and 1992, Table A3.6 gives 3,333 and 3,329. The weight is left empty for those two years. Petrol and oil for 1990 also differs (42,000 and 45,000 tonnes) and was not used.
+- 1912 periods: Cavan and Leitrim is for the year to 31 October 1912. For West Clare the book gives 14 months to 31 December 1912 on page 64 and the year to 31 October 1912 on page 84; the year end is left empty.
+- Donegal minerals tonnage corrected to 22,288, which fits the printed total on page 64.
 
 ## Sites skipped
 - www.oireachtas.ie debates: the page asked for a human check, so it was left alone and nothing from it is used, although page summaries had been looked at earlier to choose pages. The 1993 committee report is on a separate site, archive.oireachtas.ie, which opened normally with no check.
@@ -25,3 +27,6 @@
 ## Gaps
 - Nothing for the 1920s, 1950s, 1960s and 1970s, and no records for 1913 to 1937. The offline Statistical Abstracts would fill much of this.
 - No railway pay by job, no turf or porter freight rates, no beet rates, and no wages after 1906.
+
+## After the check
+- All 96 records kept; 45 changed, one tonnage digit corrected. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.

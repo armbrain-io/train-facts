@@ -1,5 +1,5 @@
 id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
-FARE-026-001,Ireland,,1904,3rd class,,,,1,British pence,mile,"The lowest usual rate, as stated in the House of Commons by an Irish member."
+FARE-026-001,Ireland,,1904,3rd class,,,,1,British pence,mile,Claimed by an Irish member in the House of Commons as the minimum rate in Ireland.
 FARE-026-002,Ireland,Iarnród Éireann,1987,average over all passengers,,,,3.4,Irish pence,other: passenger-kilometer,"Average the railway earned from one passenger for one kilometer, over all services. It is not a fare on sale."
 FARE-026-003,Ireland,Iarnród Éireann,1992,average over all passengers,,,,4.5,Irish pence,other: passenger-kilometer,"Average the railway earned from one passenger for one kilometer, over all services. It is not a fare on sale."
 FARE-026-004,Northern Ireland,NI Railways,1997,first class return,Belfast,Dublin,,33.00,GBP (£),other: return trip,"Fare in August 1997, just before the service was relaunched in September 1997 with new trains."

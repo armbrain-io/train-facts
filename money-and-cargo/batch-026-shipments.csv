@@ -2,14 +2,14 @@ id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,
 SHIP-026-001,Ireland,Great Southern and Western of Ireland,1912,,general merchandise,"1,483,371",tons,,,"546,210",GBP (£),"Carried over the whole line in the year. Live stock is not in the tonnage; it earned another £139,189."
 SHIP-026-002,Ireland,Great Northern of Ireland,1912,,general merchandise,"1,012,166",tons,,,"387,616",GBP (£),"Carried over the whole line in the year. Live stock is not in the tonnage; it earned another £53,283."
 SHIP-026-003,Ireland,Midland Great Western of Ireland,1912,,general merchandise,"535,844",tons,,,"232,117",GBP (£),"Carried over the whole line in the year. Live stock is not in the tonnage; it earned another £70,735."
-SHIP-026-004,Ireland,County Donegal Railways Joint Committee,1912,,minerals,"22,283",tons,,,"1,957",GBP (£),Carried over the whole line in the year.
-SHIP-026-005,Ireland,Iarnród Éireann,1990,,ammonia,"196,000",tonnes,Marino Point,Arklow,,,"Regular bulk trains on this route, whole-year weight."
-SHIP-026-006,Ireland,Iarnród Éireann,1990,,lead and zinc,"379,000",tonnes,Tara Mines,North Wall,,,"Regular bulk trains on this route, whole-year weight."
-SHIP-026-007,Ireland,Iarnród Éireann,1990,,beet,"147,000",tonnes,Wellington Bridge,Mallow,,,"Regular bulk trains on this route, whole-year weight."
-SHIP-026-008,Ireland,Iarnród Éireann,1990,,shale,"188,000",tonnes,Kilmastulla,Limerick,,,"Regular bulk trains on this route, whole-year weight."
-SHIP-026-009,Ireland,Iarnród Éireann,1990,,barytes,"105,000",tonnes,Silvermines,Foynes,,,"Regular bulk trains on this route, whole-year weight."
-SHIP-026-010,Ireland,Iarnród Éireann,1990,,gypsum,"109,000",tonnes,Kingscourt,Drogheda and Limerick,,,"Regular bulk trains on this route, whole-year weight."
-SHIP-026-011,Ireland,Iarnród Éireann,1990,,cement,"671,000",tonnes,Limerick and Drogheda,various,,,"Regular bulk trains on this route, whole-year weight."
+SHIP-026-004,Ireland,County Donegal Railways Joint Committee,1912,,minerals,"22,288",tons,,,"1,957",GBP (£),Carried over the whole line in the year.
+SHIP-026-005,Ireland,Iarnród Éireann,1990,,ammonia,"196,000",tonnes,Marino Point,Arklow,,,"Bulk traffic on this route, whole-year weight."
+SHIP-026-006,Ireland,Iarnród Éireann,1990,,lead and zinc,"379,000",tonnes,Tara Mines,North Wall,,,"Bulk traffic on this route, whole-year weight."
+SHIP-026-007,Ireland,Iarnród Éireann,1990,,beet,"147,000",tonnes,Wellington Bridge,Mallow,,,"Bulk traffic on this route, whole-year weight."
+SHIP-026-008,Ireland,Iarnród Éireann,1990,,shale,"188,000",tonnes,Kilmastulla,Limerick,,,"Bulk traffic on this route, whole-year weight."
+SHIP-026-009,Ireland,Iarnród Éireann,1990,,barytes,"105,000",tonnes,Silvermines,Foynes,,,"Bulk traffic on this route, whole-year weight."
+SHIP-026-010,Ireland,Iarnród Éireann,1990,,gypsum,"109,000",tonnes,Kingscourt,Drogheda and Limerick,,,"Bulk traffic on this route, whole-year weight."
+SHIP-026-011,Ireland,Iarnród Éireann,1990,,cement,"671,000",tonnes,Limerick and Drogheda,various,,,"Bulk traffic on this route, whole-year weight."
 SHIP-026-012,Ireland,Iarnród Éireann,1987,,ale and porter,169,thousand tonnes,,,,,Whole-year weight over the whole railway.
 SHIP-026-013,Ireland,Iarnród Éireann,1991,,ale and porter,215,thousand tonnes,,,,,Whole-year weight over the whole railway.
 SHIP-026-014,Ireland,Iarnród Éireann,1987,,beet,149,thousand tonnes,,,,,Whole-year weight over the whole railway.
