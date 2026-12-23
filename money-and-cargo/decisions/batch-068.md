@@ -10,7 +10,7 @@
 - "El problema de los ferrocarriles españoles" (library date 1933): pay bills p. 103.
 
 ## Choices
-- Money: reales de vellón in the 1866 guide, reales in the 1858 pay list, pesetas from 1867 on (table 30 prints pesetas for every year, 1867 included).
+- Money: in the 1866 guide, reales de vellón where the page prints "Rvn." and plain reales where it prints only "Rs." or "R. C.", reales in the 1858 pay list, pesetas from 1867 on (table 30 prints pesetas for every year, 1867 included).
 - The guide does not date its prices, so year is empty on its fares and rates. Only the cover price of the guide is dated 1866.
 - The fresh fruit tariff to Paris prints no money sign; its currency is empty.
 - The southern tariff to France gives one price for a whole group of stations. Alicante is used as the starting point and the summary names the group.
@@ -39,3 +39,6 @@
 - No coal, rail or sleeper prices, no bread price or farm day pay, no ore or grain tonnage. Nothing for 1890-1904 and no pay by job after 1858.
 
 If the checker makes fixes, do not rebuild this batch from the old data file.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
