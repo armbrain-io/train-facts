@@ -230,12 +230,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Spc. James Harvey, U.S. Army, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:State_Funeral_for_41st_President_George_H._W._Bush_Train_Departure_Ceremony_181206-A-EV635-500.jpg>
   - Saved as: files/08-025-P1 (stories 08-025)
+- **TEXRail Mercantile Center Feb 2019 2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Danazar
+  - Credit line: Danazar, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TEXRail_Mercantile_Center_Feb_2019_2.jpg>
+  - Saved as: files/08-027-P1 (stories 08-027)
 - **Union Pacific Big Boy No. 4014 in Hearne, Texas - October 2024 - 01.jpg**
   - License: CC BY 2.0
   - Rights holder: David Rives
   - Credit line: David Rives, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_No._4014_in_Hearne,_Texas_-_October_2024_-_01.jpg>
   - Saved as: files/08-028-P1 (stories 08-028, 08-035)
+- **Petersburg, Virginia (vicinity). Ruins of locomotive and railroad bridge across the Appomattox River LOC cwpb.01337.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Civil War Glass Negatives, Library of Congress, cwpb.01337, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Petersburg,_Virginia_(vicinity)._Ruins_of_locomotive_and_railroad_bridge_across_the_Appomattox_River_LOC_cwpb.01337.jpg>
+  - Saved as: files/09-008-P1 (stories 09-008)
 - **Sankt Goarshausen, Bahnhof Nassauische Kleinbahn IMG 997.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Motorpferd
@@ -374,6 +386,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, from William Rogind, Historia del Ferrocarril Sud 1861-1936, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Antigua_estaci%C3%B3n_Bah%C3%ADa_Blanca_Sud.jpg>
   - Saved as: files/109-009-P1 (stories 109-009)
+- **Cumberland River Swing Bridge.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Just an image guy
+  - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cumberland_River_Swing_Bridge.jpg>
+  - Saved as: files/11-008-P1 (stories 11-008)
+- **Naid 2070653020 Sketch of the Vicinity of Grenada, Mississippi 01.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Confederate States Army cartographer, National Archives 70653020, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Naid_2070653020_Sketch_of_the_Vicinity_of_Grenada,_Mississippi_01.jpg>
+  - Saved as: files/11-012-P1 (stories 11-012)
+- **Grenada Depot.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Courtesy of the Mississippi Department of Archives and History, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Grenada_Depot.jpg>
+  - Saved as: files/11-012-P2 (stories 11-012)
 - **Paso del ferrocarril de Valparaíso a Santiago, por la ladera de un cerro pedregoso (Rowsell y Courret Hermanos, Valparaíso, Chile) HR.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -398,6 +428,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rbtjd0201, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gyeongui_line_imjingang_cheolgyo.jpg>
   - Saved as: files/116-008-P1 (stories 116-008)
+- **Central London Railway 1900 Stock.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, The Electrical Engineer vol. XXVI, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Central_London_Railway_1900_Stock.jpg>
+  - Saved as: files/116-017-P1 (stories 116-017)
+- **J. Douglas Galyon Depot (Southern Railway Station), Greensboro, NC (48993208806).jpg**
+  - License: CC0 1.0
+  - Rights holder: Warren LeMay
+  - Credit line: Warren LeMay, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:J._Douglas_Galyon_Depot_(Southern_Railway_Station),_Greensboro,_NC_(48993208806).jpg>
+  - Saved as: files/12-016-P1 (stories 12-016)
 - **North facade of Tongliao Railway Station (20261012154431).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: N509FZ
@@ -434,6 +476,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dawson093, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarril_Paraguay.JPG>
   - Saved as: files/125-003-P1 (stories 125-003)
+- **Estación de Trenes Las Piedras. Ubicada en el departamento de Canelones. Vista general.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Alefer1970
+  - Credit line: Alefer1970, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Trenes_Las_Piedras._Ubicada_en_el_departamento_de_Canelones._Vista_general.JPG>
+  - Saved as: files/125-006-P1 (stories 125-006)
+- **Puente de hierro sobre el Río Yí - Durazno.tif**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Dornaleche y Reyes, Panorama Nacional, 1907, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Puente_de_hierro_sobre_el_R%C3%ADo_Y%C3%AD_-_Durazno.tif>
+  - Saved as: files/125-007-P1 (stories 125-007, 125-008)
 - **Amatitlán - Guatemala.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Rene Hernandez
@@ -477,11 +531,17 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Page: <https://commons.wikimedia.org/wiki/File:Santa_Ana_church_-_Chinandega,_Nicaragua.jpg>
   - Saved as: files/127-014-P1 (stories 127-014)
 - **Trinidad Government Railway Locomotive 21.jpg**
-  - License: CC0
+  - License: CC0 1.0
   - Rights holder: None (CC0)
-  - Credit line: Internet Archive Book Images, via Wikimedia Commons
+  - Credit line: Unknown author, Internet Archive book images, CC0 1.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trinidad_Government_Railway_Locomotive_21.jpg>
-  - Saved as: files/128-013-P1 (stories 128-013)
+  - Saved as: files/128-002-P1 (stories 128-002, 128-003, 128-006, 128-012, 128-013)
+- **Port of Spain Railway Station 1924.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, citizensforconservationtt.org, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Port_of_Spain_Railway_Station_1924.jpg>
+  - Saved as: files/128-006-P1 (stories 128-006)
 - **Map of the settled districts of the Colony of British Guiana, comprising the Counties of Demerara, Essequibo and Berbice, Shewing the Line of Railway on the East Coast of Demerara, and the projected lines on the... - btv1b52517145b.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
