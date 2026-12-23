@@ -38,3 +38,13 @@ Adds to batch 024. No operator, year and item is repeated.
 
 - No freight price paid by a shipper was found, and no freight by cargo for the 1990s and 2000s.
 - Few wages after 2001. No season ticket prices for other years.
+
+## Changes made by the independent check
+
+- 91 records were compared with their sources again; 90 are kept. SHIP-077-006 was removed because batch 024 already has 2026 freight moved (ACCT-024-021). No printed number was wrong.
+- The Library paper heads its total "Total franchised revenue"; the summaries now say so.
+- The 2005 return fares are printed amounts, not worked out. The page's later table of return fares lists the same amounts.
+- All changes are in batch-077-check.csv.
+
+## After the check
+- 90 records kept, 1 removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
