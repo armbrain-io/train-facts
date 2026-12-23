@@ -6,9 +6,9 @@
 - Split financial years use the ending year (1959-60 is 1960). Year end is filled only where the page prints it for that year.
 - Money before 1966 is called Australian pounds, shillings or pence. The pages print only £ s d; the label "Australian" is ours.
 - "_words" (looser quote check) is used only where the page prints a split year, a loss with no minus sign, shillings and pence in columns, or a short railway name with a footnote mark.
-- Railway names in the 1989 fuel tax table and the Productivity Commission table are kept as printed (AN, SRA, QR, PTC, WR, AN-NRC). The tables do not spell them out on those pages.
+- Railway names in the 1989 fuel tax table and the Productivity Commission table are spelled out from the lists in the same two reports (printed pages ix and 12). QR in the 1989 table stays as printed, because that report does not explain it.
 - The Productivity Commission rates are in 1996-97 dollars. Only the 1996-97 column was used, because that is the one year where they equal the money of the day.
-- Sydney-Perth fares come from a 1989 report that gives no date for them, so the year is empty. The table says only "Rail"; we name the Indian Pacific because the same report lists it as the train with three trips a week and discusses its Sydney-Perth fares.
+- Sydney-Perth fares come from a 1989 report that gives no date for them, so the year is empty. The table says only "Rail", so the railway field is empty.
 - Indian Pacific, Trans Australian and Overland rows in the accounts are single train services, not whole railways.
 - The Ghan prices are for 2027 trips, sold from a brochure on the operator's site in 2026. Puffing Billy fares run from 1 April 2026 to 31 March 2027 and were checked on 23 December 2026.
 - Mackay Sugar's page gives no year for its average of six million tonnes, so the year is empty.
@@ -37,3 +37,11 @@
 
 - Nothing for 1971 to 1980 or the 2010s, and little for New South Wales, South Australia and Tasmania.
 - No pay rate after 1970, no cattle train flow, and no actual tonnage for a Pilbara ore railway.
+
+## Independent check, 23 December 2026
+
+- Every source page was reopened and all 100 records compared with it. No amount, year or unit was wrong, and no record was removed. 50 changes are listed in batch-048-check.csv.
+- The three 1987-88 train results stay in the accounts: the report prints them as the yearly results of three running services, and each summary says it is one train.
+
+## After the check
+- All 100 records kept; 25 changed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
