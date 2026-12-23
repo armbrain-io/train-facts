@@ -722,6 +722,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: TheTurfBurner / Freight train at site of Straffan station / CC BY-SA 2.0
   - Page: <https://commons.wikimedia.org/wiki/File:Freight_train_at_site_of_Straffan_station_(geograph_2436124).jpg>
   - Saved as: files/37-001-P1 (stories 37-001)
+- **Dalkey Atmospheric Railway.jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Illustrated London News, 6 January 1844, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dalkey_Atmospheric_Railway.jpeg>
+  - Saved as: files/37-013-P1 (stories 37-013)
+- **WCR Slieve Callan at Moyasta.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Herbert Ortner
+  - Credit line: Herbert Ortner, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:WCR_Slieve_Callan_at_Moyasta.jpg>
+  - Saved as: files/38-004-P1 (stories 38-004, 38-009)
+- **Waterford Station, Ireland.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Sarah777 at English Wikipedia, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Waterford_Station,_Ireland.jpg>
+  - Saved as: files/38-030-P1 (stories 38-030)
+- **Castletown Railway Station from The Quiet Man (geograph 4746096).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Declan Maher
+  - Credit line: Declan Maher, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Castletown_Railway_Station_from_The_Quiet_Man_(geograph_4746096).jpg>
+  - Saved as: files/39-020-P1 (stories 39-020)
+- **DART test train, Howth - geograph.org.uk - 1606089.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Albert Bridge
+  - Credit line: Albert Bridge, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DART_test_train,_Howth_-_geograph.org.uk_-_1606089.jpg>
+  - Saved as: files/39-038-P1 (stories 39-038)
 - **Inauguration du chemin de fer de Paris à Orléans - estampe - btv1b6945235d.jpg**
   - License: Public domain
   - Rights holder: None (public domain); held by Bibliothèque nationale de France
@@ -842,6 +872,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Salvatore Fergola, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fergola,_Salvatore_The_Inauguration_of_the_Naples_-_Portici_Railway,_1840.JPG>
   - Saved as: files/46-002-P1 (stories 46-002)
+- **Pio IX affacciato dal treno papale.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Michele Danesi, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pio_IX_affacciato_dal_treno_papale.jpg>
+  - Saved as: files/46-019-P1 (stories 46-019)
+- **Italienischer Königswagen 2.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Reinhard Dietrich, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Italienischer_K%C3%B6nigswagen_2.jpg>
+  - Saved as: files/47-006-P1 (stories 47-006, 47-007, 47-009, 47-010, 47-011)
+- **D.341.1017 trenopresidenziale.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Centro Documentazione Fiat, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:D.341.1017_trenopresidenziale.jpg>
+  - Saved as: files/47-009-P1 (stories 47-009, 47-010)
+- **Illustrazione Italiana 1922 - Sul ponte Salario.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: L'Illustrazione Italiana, 1922, no. 45, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Illustrazione_Italiana_1922_-_Sul_ponte_Salario.jpg>
+  - Saved as: files/47-021-P1 (stories 47-021)
 - **La Mataró por Garbayo.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
