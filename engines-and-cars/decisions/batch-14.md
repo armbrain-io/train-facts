@@ -4,3 +4,234 @@
 
 - Fan and shop sites are not cited.
 - Electric locomotives only here; electric multiple units and railcars belong to the railcar batches.
+
+## Checking (2026-12-22 23:57 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-14-check.csv.
+- RS-014-028 was removed: the same locomotives as RS-014-004. RS-014-023 was dropped before checking. Neither ID is reused.
+- Records 006, 007, 013, 016, 021 and 026 have no picture that may be reused.
+
+## Calls and gaps by record
+
+- RS-014-001: first_built left blank: the book gives regular service from Aug. 4, 1895 and the IEEE page gives a demonstration on 27 June 1895, but neither gives a construction date.
+- RS-014-001: The 1897 book page does not name the railroad; the preceding page (275) in the same chapter names the Baltimore & Ohio tunnel.
+- RS-014-001: The library page for the HAER record of the Howard Street Tunnel (md0909) held no locomotive facts.
+- RS-014-001: Motor rating disagreement (360 / 400 hp) kept as two facts.
+- RS-014-001: searched, none found: left side, right side, rear, cab, drawing
+- RS-014-001 (pictures): The two Scientific American scans on Commons are the same engraving; the one with a named issue was used
+- RS-014-001 (pictures): Commons marks the journal photo "no known copyright restrictions" and the journal is from 1895, so counted as OK
+- RS-014-001 (pictures): The engraving is an artist's picture, the photograph is the better evidence
+- RS-014-002: Wikipedia used only for fields where no better page could be opened.
+- RS-014-002: The 1904 maker's handbook gives the planned locomotive as 85 tons and about 75 mph; not used as built figures. A magazine gives 113 tons for No. 6000.
+- RS-014-002: Wikipedia's infobox gives 60 mph and a magazine 75 mph running alone; the kind of speed is unclear, so top_speed left blank.
+- RS-014-002: searched, none found: cab, drawing, rear
+- RS-014-002 (pictures): No. 100 carries no readable number in its picture; kept because title and body details agree
+- RS-014-002 (pictures): 1904 test photographs on Commons (No. 6000 type) have no named author or book, so not used
+- RS-014-003: Paper or journal cited as the original publication; the scan is hosted by milwaukeeroadarchives.com, a private document archive.
+- RS-014-003: Wikipedia used only for fields where no better page could be opened.
+- RS-014-003: Weights and ratings differ by sub-class and are labelled.
+- RS-014-003: searched, none found: side view (square), front, cab, drawing
+- RS-014-004: Paper or journal cited as the original publication; the scan is hosted by milwaukeeroadarchives.com, a private document archive.
+- RS-014-004: Wikipedia used only for fields where no better page could be opened.
+- RS-014-004: The horsepower quotes are table lines in the machine-read scan; dots are printed leaders.
+- RS-014-004: The number of units after the P-2 rebuild (4,243 hp per Wikipedia) not entered: source trail is weak.
+- RS-014-004: Checker: merged with RS-014-028 (Cleveland Union Terminal class P-1a), the same 22 locomotives.
+- RS-014-004: Weight (204, 207, 210 tons) and top speed (70, 90 mph) differ by source; all kept.
+- RS-014-004: Road numbers in other_names come from photo captions listed in search results; the number ranges were not checked.
+- RS-014-004: trains.com ?p=38709 is a model review; only its statements about the real locomotive are used.
+- RS-014-004: searched, none found: left side, right side, front, cab, drawing, color picture, third-rail (P-2) version after rebuild
+- RS-014-004 (pictures): Licence rests on a renewal search described on the Commons page (press photo with author and source given); counted as OK, but a cautious user may want to re-check
+- RS-014-004 (pictures): Only one free picture of the class was found on Commons
+- RS-014-005: Paper or journal cited as the original publication; the scan is hosted by milwaukeeroadarchives.com, a private document archive.
+- RS-014-005: Wikipedia used only for fields where no better page could be opened.
+- RS-014-005: Wikipedia's 80 mph not entered: the page does not say what kind of speed it is.
+- RS-014-005: The IEEE and ASME landmark pages confirm the electrification dates but give no locomotive data; the Library of Congress Cos Cob report covers the power plant only (first 100,000 characters read).
+- RS-014-005: searched, none found: side view (square), front, cab, drawing, color picture
+- RS-014-005 (pictures): P01: the library calls the date about 1915, so year_taken is blank
+- RS-014-005 (pictures): P02: the 1908 in the Commons title may be the year the journal series began, so the year is left blank
+- RS-014-006: Wikipedia used only for fields where no better page could be opened.
+- RS-014-006: Thin record: no opened page gives length, weight, number built or maker for this class specifically, so those stay blank.
+- RS-014-006: The 1920 Electric Railway Journal gives the standard freight type as 2-4-4-2, which is the same layout as 1-B+B-1.
+- RS-014-006: Wikipedia says the EF-1 had no train-heating boiler or third-rail equipment; it is a negative statement and has no row field.
+- RS-014-006: Class EF-1 of the Milwaukee Road is a different type.
+- RS-014-006: Checker: Wikipedia says four experimental locomotives were built in 1910 to 1911 and that the EF-1 among them was for freight; the archive caption gives 1912 for Nos. 082, 0108 and 0110. Both kept.
+- RS-014-006: searched, none found: side view (square), front, cab, drawing, color picture, free picture of a 1912 production engine, any freely usable picture
+- RS-014-006 (pictures): P03 shows the real class in service but the licence is not safe
+- RS-014-006 (pictures): Checker: P01 and P02 (No. 071 and an unnumbered geared engine) removed: no opened source calls them EF-1. No picture free to use is left; P03 is a link only
+- RS-014-007: Wikipedia used only for fields where no better page could be opened.
+- RS-014-007: The magazine page is a model review with a paragraph on the real engine; it says the Pennsylvania adopted the motor and drive system for its GG1, and the ASME GG1 brochure says a locomotive borrowed from the New Haven had this wheel arrangement (without naming the class).
+- RS-014-007: No opened professional page gives length, weight or power; left blank.
+- RS-014-007: searched, none found: any picture on Wikimedia Commons, left side, right side, front, three-quarter, cab, drawing
+- RS-014-007 (pictures): No Commons picture of the class was found: the whole New Haven electric category (21 files) was listed and a class-name search was run
+- RS-014-007 (pictures): No build notes written because nothing could be seen
+- RS-014-008: Wikipedia used only for fields where no better page could be opened.
+- RS-014-008: Quotes from the magazine PDF run some words together ('productionmodel') because line-end hyphens were lost in the text.
+- RS-014-008: Wikipedia's infobox gives a build date of 1954 but its text and the magazine say 1955; 1955 used.
+- RS-014-008: searched, none found: side view (square), rear, cab, drawing
+- RS-014-008 (pictures): Checker: P02 set to DO NOT USE (no-notice claim for a 1955 advertisement not proven); P03 set to OK (heir release with permission on file)
+- RS-014-009: Wikipedia used only for fields where no better page could be opened.
+- RS-014-009: One record covers the type under all owners (EL-C, EF-4, E33); do not make a separate Virginian EL-C record.
+- RS-014-009: The 1963 resale price ($300,000 for all twelve, per Wikipedia) is not a new price, so price_new is blank.
+- RS-014-009: The museum lists 'silicon diode rectifier' on No. 4601 while magazines describe ignitron rectifiers as built; probably a later change, not stated by either.
+- RS-014-009: Retirement: a 2015 magazine article says Conrail ended electric freight in 1979; Wikipedia (and a 2023 article on the E44) says 1981.
+- RS-014-009: searched, none found: side view (square), rear, cab, drawing
+- RS-014-009 (pictures): P03 kept as link only: postcard with a public-domain tag whose basis was not checked
+- RS-014-009 (pictures): Roger Puta (railfan 44) picture of No. 309 as Penn Central not used: tag not placed by the photographer
+- RS-014-010: 'Ib.' in the National Register quotes is the machine-read 'lb.'.
+- RS-014-010: The National Register text gives 600 volts in the description and 650 in the specification; 650 used.
+- RS-014-010: A page quoting the museum gives 328,400 lb for the preserved pair; the National Register figure was used.
+- RS-014-010: Number 33 includes two 'Odd class DD' pairs according to the magazine roster.
+- RS-014-010: Wikipedia's 85 mph and 55,500 lbf not entered; the National Register gives 66,000 lb.
+- RS-014-010: searched, none found: front, rear, cab, three-quarter in service
+- RS-014-010 (pictures): The museum pair carries 3936/3937 on the sides while the headlight box reads 4781 (the record lists 4780 and 4781 as other numbers)
+- RS-014-010 (pictures): Checker: P03 set to OK: the page carries a tag naming the 1922 Locomotive Cyclopedia of American Practice
+- RS-014-011: Wikipedia used only for fields where no better page could be opened.
+- RS-014-011: The Trains page is a model review with a paragraph on the real engine.
+- RS-014-011: Not tagged 'unsuccessful': no source uses that word.
+- RS-014-011: searched, none found: side view (square), front, cab, drawing, color picture
+- RS-014-011 (pictures): Axle groups were counted from one angled view
+- RS-014-011 (pictures): Checker: P01 set to OK: the page carries a tag naming the 1922 Locomotive Cyclopedia of American Practice
+- RS-014-012: Wikipedia used only for fields where no better page could be opened.
+- RS-014-012: Number built disagrees: 23 third-rail units in the magazine roster, 25 of all variants (24 third-rail plus one overhead) in Wikipedia. Both kept.
+- RS-014-012: No page on the class's trains was found; what_it_pulled left blank.
+- RS-014-012: Power disagrees: 3,040 hp (magazine) and 3,340 hp (Wikipedia); both kept.
+- RS-014-012: Checker: Wikipedia lists 408,600 lb total and 308,600 lb adhesive as separate rows.
+- RS-014-012: searched, none found: side view (square), front, cab, drawing, color picture
+- RS-014-012 (pictures): A color picture titled PRR L5 electric locomotive (CC BY-SA, 2012) was not opened: the class did not survive, so it is probably a model or drawing
+- RS-014-012 (pictures): Checker: P02 and P03 set to DO NOT USE: the non-renewal claim has no search behind it
+- RS-014-013: Top speed as built disagrees: 95 mph (museum, prototype No. 4700) and 90 mph (Wikipedia); both kept.
+- RS-014-013: The museum page once prints "#2700" for the length sentence; it is about No. 4700.
+- RS-014-013: Government report table columns are GG-1, R-1, P-5a, O-1; the P-5a value is the third in each quoted line.
+- RS-014-013: The ASME and museum facts are about the P5 prototypes, which the class followed; the records are kept together.
+- RS-014-013: Checker: facts taken from an unsigned reader comment on trains.com were removed and replaced.
+- RS-014-013: searched, none found: front, cab, drawing, color picture, preserved No. 4700, any freely usable picture
+- RS-014-013 (pictures): Checker: both pictures set to DO NOT USE: the no-notice and non-renewal claims have no proof on the page. No picture free to use is left
+- RS-014-014: A 1981 government report gives 477,000 lb and says figures vary with gearing and production lot; the ASME figure for No. 4800 was used.
+- RS-014-014: Dohner and Loewy: sources divide the styling credit between them; both named.
+- RS-014-014: searched, none found: side view (square), rear, cab, drawing
+- RS-014-014 (pictures): P03 number comes from the caption, none is visible on the engine in that picture
+- RS-014-015: Wikipedia used only for fields where no better page could be opened.
+- RS-014-015: One magazine article calls all 66 '5,000-hp'; the roster and another article give 4,400 hp, with 5,000 for the E44a version.
+- RS-014-015: The E44 replaced older P5a freight locomotives.
+- RS-014-015: searched, none found: side view (square), front, cab, drawing
+- RS-014-015 (pictures): P02: the title says 1978 and the date field 1 December 1977 although trees are in leaf, so the year is left blank
+- RS-014-016: Wikipedia used only for fields where no better page could be opened.
+- RS-014-016: Wikipedia's infobox says all were scrapped by 1959 while its text says shortly after the 1959 merger; a magazine says the electric operation itself ended in 1962. The text wording was used.
+- RS-014-016: Country rests on the maker's Erie (Pennsylvania) works.
+- RS-014-016: 'Articulated' not tagged: no source used that word.
+- RS-014-016: searched, none found: any freely usable picture, side view (square), front, cab, drawing, color picture
+- RS-014-016 (pictures): Only one picture found on Commons and its author is unknown, so there is no usable picture
+- RS-014-017: Paper or journal cited as the original publication; the scan is hosted by milwaukeeroadarchives.com, a private document archive.
+- RS-014-017: Wikipedia used only for fields where no better page could be opened.
+- RS-014-017: Wheel arrangement: the 1928 French journal calls each unit 2-8-2 (side rods joining the drivers), Wikipedia 2-4-4-2; Wikipedia's wording used, check against a drawing.
+- RS-014-017: Wikipedia's unit count (36 = 10 three-unit plus 6 single) adds up. Its weight (643 short tons) is close to the 1928 figure.
+- RS-014-017: The 1928 report's phrase 'larger than any others in existence' is only quoted, not repeated in the row.
+- RS-014-017: The Ohio State Engineer article (Jan 1926) and a 1925 Electric Railway Journal would not open.
+- RS-014-017: searched, none found: side view (square), rear, cab, drawing, color picture
+- RS-014-017 (pictures): A 1931 British book picture of No. 100 was skipped: photographer unknown and its US copyright term was not clear
+- RS-014-017 (pictures): The exact axle count per unit is not settled in the record (two sources disagree); do not count from these pictures
+- RS-014-018: Paper or journal cited as the original publication; the scan is hosted by milwaukeeroadarchives.com, a private document archive.
+- RS-014-018: Wikipedia used only for fields where no better page could be opened.
+- RS-014-018: A university thesis says '135-tons each' for twelve locomotives; that matches one unit of the two-unit, 270-ton locomotive, so the 270-ton figure was used.
+- RS-014-018: '114.000 lb.' in the journal quote is the scan's rendering of 114,000.
+- RS-014-018: Wikipedia's 133,000 lb tractive effort not entered: starting or continuous not stated.
+- RS-014-018: The 1915 Railway Age Gazette and Electric Journal articles on Google Books are closed to WebFetch.
+- RS-014-018: searched, none found: side view (square), rear, cab, drawing, color picture
+- RS-014-018 (pictures): P01 and P02 are the same photograph or two frames of one shoot; only P01 adds the full scene
+- RS-014-019: Source is a scanned page: small OCR slips in the quote are kept as the text layer gives them.
+- RS-014-019: 1941 table quotes are whole rows; its columns are EF-1, EF-3, EP-2, EP-3 in that order.
+- RS-014-019: The 1941 table prints 112,750 lb maximum tractive effort for EF-1 against 132,500 lb in the 1916 GE article; both are kept.
+- RS-014-019: Later EF-2, EF-3 and EF-5 were re-groupings of the same units, not separate records.
+- RS-014-019: The present location of the two survivors comes from an undated magazine page (centenary of 1915).
+- RS-014-019: searched, none found: side view (square), cab, drawing, color picture
+- RS-014-019 (pictures): P02: the number is read from a small picture and may be off by a digit
+- RS-014-019 (pictures): The shop is not named in the listing I read; treat the place as not stated
+- RS-014-019 (pictures): Older Commons files of No. 10203 have public-domain tags with no author or source and were not used
+- RS-014-020: Source is a scanned page: small OCR slips in the quote are kept as the text layer gives them.
+- RS-014-020: 1941 table quotes are whole rows; its columns are EF-1, EF-3, EP-2, EP-3 in that order.
+- RS-014-020: Length differs (museum 76 ft, Scientific American 78 ft) and weight differs (260, 265 tons, 521,200 lb): all kept.
+- RS-014-020: Original road numbers were not found in an opened source.
+- RS-014-020: searched, none found: side view (square), front (square), cab, drawing with a usable licence
+- RS-014-020 (pictures): P01: 1901 in the Commons title is not the picture year (the record dates the engine to 1919), so the year is blank
+- RS-014-020 (pictures): Commons drawing of the engine has no author or source and was not used
+- RS-014-020 (pictures): Checker: P04 set to DO NOT USE: public domain tag and "All Rights Reserved" credit line conflict
+- RS-014-021: Source is a scanned page: small OCR slips in the quote are kept as the text layer gives them.
+- RS-014-021: 1941 table quotes are whole rows; its columns are EF-1, EF-3, EP-2, EP-3 in that order.
+- RS-014-021: Weight rose or was printed differently: 275 tons (1920), 600,000 lb (1927), 620,000 lb (1941); all kept.
+- RS-014-021: The 1927 Westinghouse sheet prints 4,680 hp one-hour against 4,200 hp in the 1920 paper and the 1941 table; both kept. It also prints 153,000 lb maximum starting tractive effort.
+- RS-014-021: Wikipedia used for scrapping, faults and build date: no better readable source found.
+- RS-014-021: Wikipedia also says the engines were well liked by engineers; left out because no named crew member or railway report is behind it.
+- RS-014-021: searched, none found: any freely usable picture, side view (square), front, cab, drawing with a usable licence, color picture
+- RS-014-021 (pictures): Two other old Commons files (photo and drawing of the Quill type) have the same problem and were not used
+- RS-014-021 (pictures): Checker: the page gives a hobby site as source, about 1925 as date and a PD-old tag; publication not shown, so link only
+- RS-014-022: Source is a scanned page: small OCR slips in the quote are kept as the text layer gives them.
+- RS-014-022: Weight: the Avery marker page prints "586,00 pound" (a digit is missing), so it is not used as a figure.
+- RS-014-022: Power is printed as 5,110, 5,500 and 5,530 hp in different sources; two kept.
+- RS-014-022: The memoir says GE wanted $1 million (printed '$l million') for the 12 remaining units and that the Milwaukee bought them; the sum actually paid is not stated.
+- RS-014-022: searched, none found: side view (square), rear, cab, drawing, South Shore version
+- RS-014-023: dropped. No separate type left: E70 is itself a Milwaukee Road Little Joe (EF-4), covered by RS-014-022; the GE E33 and other GE classes belong to the other researcher's list, as the brief said to skip.
+- RS-014-024: Source is a scanned page: small OCR slips in the quote are kept as the text layer gives them.
+- RS-014-024: Horsepower: 1909 paper gives four motors of 375 hp continuous (475 hp one-hour) each; the 1925 article prints 1,300 hp and Wikipedia 1,500 hp for the engine. Only the per-motor figure is used.
+- RS-014-024: Trolley pressure is 6,000 V at the locomotive in the 1909 paper; the 1913 article prints 10,000 V for the line, which conflicts and was not used.
+- RS-014-024: Wikipedia used only for build month and end of service.
+- RS-014-024: searched, none found: cab, rear, color picture
+- RS-014-025: Weight and tractive effort left blank: no opened acceptable source prints them.
+- RS-014-025: Builder credit differs (Museums Victoria: Alco with GE parts; Classic Toy Trains: GE); both kept.
+- RS-014-025: End date with PRR differs between sources (1960-65, 1966, and "late 1960s" in Classic Toy Trains). Trains says PRR had seven of them, Classic Toy Trains and the museum speak of the class as a whole.
+- RS-014-025: Classic Toy Trains says PRR resold No. 5018 to Union Pacific, but 5018 was a W-1 on other pages; not used.
+- RS-014-025: searched, none found: side view (square), cab, drawing, color picture, Y-1a rebuild, Pennsylvania FF2 version
+- RS-014-025 (pictures): A 1927 Commons picture filed with these shows No. 5006, a two-unit engine of another class; not used
+- RS-014-025 (pictures): Checker: P03 set to DO NOT USE: publication before 1931 is not shown; P01 and P02 are press prints and stay OK
+- RS-014-026: Wikipedia used for power, speed, current, count and scrapping: no better readable source found.
+- RS-014-026: searched, none found: any freely usable picture, side view (square), front, cab, drawing, color picture
+- RS-014-026 (pictures): Only this picture was found on Commons for the class
+- RS-014-027: The weight comes from a 1911 paper in the British Institution of Civil Engineers' proceedings, so its 90 tons are probably long tons (about 100 short tons); the paper does not say.
+- RS-014-027: Year built left blank: sources opened give only the 1910 opening of the tunnel.
+- RS-014-027: 1953 is the end of electric working, not proof that the first six engines ran until then.
+- RS-014-027: canadasouthern.com refuses automated reading (robots rule); loc.gov page failed. Both skipped.
+- RS-014-027: The 1911 paper also mentions an option for two more engines; how many were finally built was not found.
+- RS-014-027: searched, none found: side view (square), front, cab, drawing, color picture
+- RS-014-027 (pictures): The photograph is undated on the Commons listing, so year_taken is blank
+- RS-014-028: dropped. same locomotives as RS-014-004
+- RS-014-029: Source is a scanned page: small OCR slips in the quote are kept as the text layer gives them.
+- RS-014-029: The 1914 scan reads "free running speed of 85 m.p.h." for freight units, which looks like a misread digit; not used.
+- RS-014-029: Later additional units were not counted: only the first seventeen are sourced.
+- RS-014-029: Horsepower is printed only for the two-unit freight locomotive.
+- RS-014-029: searched, none found: front, three-quarter, cab, drawing
+- RS-014-029 (pictures): Left and right are given as seen; the two sides look alike, so the side names are not certain
+- RS-014-030: Pacific Electric freight motors were not researched: Sacramento Northern was chosen from the two offered.
+- RS-014-030: The two museum pages give slightly different length and weight for sister engines; both kept.
+- RS-014-030: No. 652's page was last changed in 2005, so its condition may be out of date.
+- RS-014-030: Checker: No. 653 rests on the caption of a 2024 photo page; the page category spells out SCRM as Southern California Railway Museum.
+- RS-014-030: searched, none found: side view (square), cab, drawing
+- RS-014-030 (pictures): The record lists only 652 and 654 as survivors; the 2024 picture shows that No. 653 also exists in preservation (place not stated in what I read) - worth a check by a researcher
+- RS-014-031: Number: Amtrak's history site (and Wikipedia) says 26; URHS says Amtrak ordered 37 passenger units. Both kept; 26 is the better supported.
+- RS-014-031: GE's freight E60C engines for the Black Mesa line and later export or mine versions are not counted.
+- RS-014-031: The date of the 1970s Elkton derailment differs between pages, so it was left out.
+- RS-014-031: Current left blank: only a family-wide infobox was found, not Amtrak's own supply.
+- RS-014-031: searched, none found: side view (square), rear, cab, drawing, NJ Transit version
+- RS-014-031 (pictures): Several Commons files by Hikki Nagasaki, Marty Bernard and an unknown author carry public-domain tags not clearly placed by the photographer; not used
+- RS-014-031 (pictures): Rights for the HAER shop picture were clear but it was not opened
+- RS-014-032: Number: Amtrak's own count is 54. The Railroad Museum of Pennsylvania says Amtrak had 54 of 65 purchased, which fits Wikipedia (4 more for MARC, 7 for SEPTA). The Illinois Railway Museum's statement that Amtrak owned 65 is therefore not used.
+- RS-014-032: No. 915's build year differs (Railway Age 1981, museum 1979).
+- RS-014-032: No. 945's museum page says it was retired in 2018, later than the end of regular service in June 2016.
+- RS-014-032: FRA report also prints a 200,000 lb nominal weight; the museum and Amtrak figures are used.
+- RS-014-032: searched, none found: side view (square), rear, cab, drawing, original paint
+- RS-014-033: Wikipedia used for dimensions, current and present status; its article body gives 220,000 pounds against 222,000 lb in the table.
+- RS-014-033: MARC status rests on Wikipedia only and should be rechecked with MTA Maryland.
+- RS-014-033: searched, none found: front (square), cab, drawing
+- RS-014-033 (pictures): P01 is called left side as seen; both sides look alike
+- RS-014-034: First built left blank: the maker's paper gives only entry into service (February 2014).
+- RS-014-034: SEPTA's engines are not counted.
+- RS-014-034: searched, none found: side view (square), front (square), cab, drawing
+- RS-014-035: The ALP-46A is treated as a later version in the same record.
+- RS-014-035: Prices are for different things: per engine in 2002, whole order with spares in 2009.
+- RS-014-035: NJ Transit's 2014 fleet PDF is closed to automated reading and was skipped; present status left blank.
+- RS-014-035: searched, none found: rear, cab, drawing
+- RS-014-035 (pictures): Heritage-painted engines exist on Commons (Pennsylvania and Disco stripe schemes, 2026, CC BY 4.0); not opened
+- RS-014-036: The 25 kV supply is printed as 50 Hz in Railway Gazette, though the American supply is 60 Hz; the row leaves the frequency out.
+- RS-014-036: Fuel gallons are US gallons; the guide has no conversion for them.
+- RS-014-036: The 17 ALP-45A approved in December 2017 are quoted from the 2020 release.
+- RS-014-036: Number actually delivered and present status were not checked.
+- RS-014-036: searched, none found: side view (square), rear, drawing
+- RS-014-036 (pictures): P03: the licence is a quoted statement by the photographer on a forum, recorded on the Commons page; counted as OK
