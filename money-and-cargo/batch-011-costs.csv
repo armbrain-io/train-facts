@@ -1,0 +1,13 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-011-001,United States,,1942,rails,"rails laid, total charges","76,937",thousand US dollars,year,"The bigger US railroads spent 76,937 thousand dollars on rails in 1942, for 2,250 thousand long tons (2,240 pounds each). Labor to lay them and track on new lines are not included."
+COST-011-002,United States,,1944,rails,"rails laid, total charges","100,263",thousand US dollars,year,"The bigger US railroads spent 100,263 thousand dollars on rails in 1944, for 2,878 thousand long tons (2,240 pounds each). Labor to lay them and track on new lines are not included."
+COST-011-003,United States,,1944,ties,"ties laid, total charges","101,749",thousand US dollars,year,"The bigger US railroads spent 101,749 thousand dollars on ties in 1944, for 48,033 thousand crossties plus switch and bridge ties. Labor to lay them and track on new lines are not included."
+COST-011-004,United States,,1944,taxes,"railroad taxes, New Jersey",20254,US dollars,mile,"The bigger railroads were charged an average of $20,254 in New Jersey taxes for each mile of line there in 1944. Federal taxes are listed apart and not included."
+COST-011-005,United States,,1944,taxes,"railroad taxes, Iowa",384,US dollars,mile,The bigger railroads were charged an average of $384 in Iowa taxes for each mile of line there in 1944. Federal taxes are listed apart and not included.
+COST-011-006,United States,,1944,taxes,"railroad taxes, South Dakota",269,US dollars,mile,The bigger railroads were charged an average of $269 in South Dakota taxes for each mile of line there in 1944. Federal taxes are listed apart and not included.
+COST-011-007,United States,,1948,everyday price,"bread, white",13.9,US cents,pound,"Bread, white cost an average of 13.9 cents per pound in shops in big US cities in 1948."
+COST-011-008,United States,,1948,everyday price,"flour, wheat",49.0,US cents,other: 5 pounds,"Flour, wheat cost an average of 49.0 cents per 5 pounds in shops in big US cities in 1948."
+COST-011-009,United States,,1948,everyday price,round steak,90.5,US cents,pound,Round steak cost an average of 90.5 cents per pound in shops in big US cities in 1948.
+COST-011-010,United States,,1948,everyday price,"eggs, fresh",72.3,US cents,dozen,"Eggs, fresh cost an average of 72.3 cents per dozen in shops in big US cities in 1948."
+COST-011-011,United States,,1948,everyday price,coffee,51.4,US cents,pound,Coffee cost an average of 51.4 cents per pound in shops in big US cities in 1948.
+COST-011-012,United States,,1948,everyday price,potatoes,83.8,US cents,other: 15 pounds,Potatoes cost an average of 83.8 cents per 15 pounds in shops in big US cities in 1948.
