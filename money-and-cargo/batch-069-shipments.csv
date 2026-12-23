@@ -1,0 +1,38 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-069-001,Soviet Union,Soviet railway network (сети СССР),1928,,peat (Торф),893,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1928.
+SHIP-069-002,Soviet Union,Soviet railway network (сети СССР),1934,,peat (Торф),4914,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1934.
+SHIP-069-003,Soviet Union,Soviet railway network (сети СССР),1928,,salt (Соль),2336,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1928.
+SHIP-069-004,Soviet Union,Soviet railway network (сети СССР),1928,,sugar (Сахар),1826,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1928.
+SHIP-069-005,Soviet Union,Soviet railway network (сети СССР),1933,,sugar (Сахар),1278,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1933.
+SHIP-069-006,Soviet Union,Soviet railway network (сети СССР),1932,,cement (Цемент),3011,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1932.
+SHIP-069-007,Soviet Union,Soviet railway network (сети СССР),1932,,bricks of all kinds (Кирпич всякий),6421,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1932.
+SHIP-069-008,Soviet Union,Soviet railway network (сети СССР),1932,,"machines, tractors, motor vehicles (Машины, тракторы, автомобили)",2273,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1932. The table's 1928 figure leaves out tractors and farm machines.
+SHIP-069-009,Soviet Union,Soviet railway network (сети СССР),1933,,potatoes (Картофель),3247,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1933.
+SHIP-069-010,Soviet Union,Soviet railway network (сети СССР),1934,,beet (Свекла),4762,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1934.
+SHIP-069-011,Soviet Union,Soviet railway network (сети СССР),1928,,cotton (Хлопок),827,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1928.
+SHIP-069-012,Soviet Union,Soviet railway network (сети СССР),1934,,cotton (Хлопок),893,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1934.
+SHIP-069-013,Soviet Union,Soviet railway network (сети СССР),1928,,cattle (Крупный рогатый скот),626,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1928.
+SHIP-069-014,Soviet Union,Soviet railway network (сети СССР),1933,,cattle (Крупный рогатый скот),489,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1933.
+SHIP-069-015,Soviet Union,Soviet railway network (сети СССР),1934,,butter (Масло животное),147,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1934.
+SHIP-069-016,Soviet Union,Soviet railway network (сети СССР),1934,,fish products (Рыбные продукты),1046,thousand tonnes,,,,,Carried in commercial trains on the whole Soviet network in 1934.
+SHIP-069-017,Soviet Union,Soviet railway network (сети СССР),1935,,coal and coke (Каменный уголь и кокс),94679,thousand tonnes,,,,,Carried in commercial trains in 1935; the average trip was 644 km. An overview table in the same book calls its 1935 figures preliminary.
+SHIP-069-018,Soviet Union,Soviet railway network (сети СССР),1935,,oil products (Нефтепродукты),22385,thousand tonnes,,,,,Carried in commercial trains in 1935; the average trip was 1020 km. An overview table in the same book calls its 1935 figures preliminary.
+SHIP-069-019,Soviet Union,Soviet railway network (сети СССР),1935,,building timber (Лесные строительные материалы),42196,thousand tonnes,,,,,Carried in commercial trains in 1935; the average trip was 802 km. An overview table in the same book calls its 1935 figures preliminary.
+SHIP-069-020,Soviet Union,Soviet railway network (сети СССР),1935,,firewood (Дрова),18251,thousand tonnes,,,,,Carried in commercial trains in 1935; the average trip was 255 km. An overview table in the same book calls its 1935 figures preliminary.
+SHIP-069-021,Soviet Union,Soviet railway network (сети СССР),1935,,ore of all kinds (Руда всякая),25972,thousand tonnes,,,,,Carried in commercial trains in 1935; the average trip was 616 km. An overview table in the same book calls its 1935 figures preliminary.
+SHIP-069-022,Soviet Union,Soviet railway network (сети СССР),1935,,grain (Хлебные грузы),30024,thousand tonnes,,,,,Carried in commercial trains in 1935; the average trip was 687 km. An overview table in the same book calls its 1935 figures preliminary.
+SHIP-069-023,Soviet Union,Soviet railways (железнодорожным транспортом),1965,,coal (Каменный уголь),552.6,million tonnes,,,,,Carried on the whole Soviet network in 1965.
+SHIP-069-024,Soviet Union,Soviet railways (железнодорожным транспортом),1975,,coal (Каменный уголь),716.9,million tonnes,,,,,Carried on the whole Soviet network in 1975.
+SHIP-069-025,Soviet Union,Soviet railways (железнодорожным транспортом),1965,,oil (Нефтяные грузы),222.2,million tonnes,,,,,Carried on the whole Soviet network in 1965.
+SHIP-069-026,Soviet Union,Soviet railways (железнодорожным транспортом),1975,,oil (Нефтяные грузы),389.0,million tonnes,,,,,Carried on the whole Soviet network in 1975.
+SHIP-069-027,Soviet Union,Soviet railways (железнодорожным транспортом),1965,,mineral fertilizer (Минеральные удобрения),42.9,million tonnes,,,,,Carried on the whole Soviet network in 1965.
+SHIP-069-028,Soviet Union,Soviet railways (железнодорожным транспортом),1975,,mineral fertilizer (Минеральные удобрения),106.1,million tonnes,,,,,Carried on the whole Soviet network in 1975.
+SHIP-069-029,Soviet Union,Soviet railways (железнодорожным транспортом),1965,,"firewood, part of timber (в том числе дрова)",22.1,million tonnes,,,,,Carried on the whole Soviet network in 1965.
+SHIP-069-030,Soviet Union,Soviet railways (железнодорожным транспортом),1975,,"firewood, part of timber (в том числе дрова)",12.3,million tonnes,,,,,Carried on the whole Soviet network in 1975.
+SHIP-069-031,Soviet Union,Soviet railways (железнодорожным транспортом),1975,,mineral building materials (Минеральные строительные материалы),946.8,million tonnes,,,,,Carried on the whole Soviet network in 1975.
+SHIP-069-032,Soviet Union,Soviet public railways (железнодорожным),1988,,coal (Каменный уголь),802.9,million tonnes,,,,,Sent out by public railways in 1988. The same table lists other kinds of transport separately.
+SHIP-069-033,Soviet Union,Soviet public railways (железнодорожным),1988,,oil (Нефтяные грузы),419.8,million tonnes,,,,,Sent out by public railways in 1988. The same table lists other kinds of transport separately.
+SHIP-069-034,Soviet Union,Soviet public railways (железнодорожным),1988,,chemical and mineral fertilizer (Химические и минеральные удобрения),163.5,million tonnes,,,,,Sent out by public railways in 1988. The same table lists other kinds of transport separately.
+SHIP-069-035,Soviet Union,Soviet public railways (железнодорожным),1988,,cement (Цемент),110.8,million tonnes,,,,,Sent out by public railways in 1988. The same table lists other kinds of transport separately.
+SHIP-069-036,Soviet Union,Soviet public railways (железнодорожным),1980,,perishable food (Скоропортящиеся продовольственные грузы),10.4,million tonnes,,,,,Sent out by public railways in 1980. The same table lists other kinds of transport separately.
+SHIP-069-037,Soviet Union,Soviet public railways (железнодорожным),1988,,perishable food (Скоропортящиеся продовольственные грузы),11.9,million tonnes,,,,,Sent out by public railways in 1988. The same table lists other kinds of transport separately.
