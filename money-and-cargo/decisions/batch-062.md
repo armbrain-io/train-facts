@@ -1,6 +1,6 @@
 # Batch 062 - Austria-Hungary, 1837 to 1918 (extra batch)
 
-88 records: 23 rates, 23 fares, 0 wages, 11 costs, 23 accounts, 8 shipments, plus 3 game notes. All figures were read from page images on archive.org (scans marked "Digitized by Google" or catalogued as such), none from machine text.
+87 records after checking: 22 rates, 23 fares, 0 wages, 11 costs, 23 accounts, 8 shipments, plus 3 game notes. All figures were read from page images on archive.org (scans marked "Digitized by Google" or catalogued as such), none from machine text.
 
 ## Sources used
 - Railway yearbook of the monarchy for 1868 (archive.org item bub_gb_qG7XAAAAMAAJ): one page of 1867 results per company, plus the 1867 account of the Böhmische Westbahn (p. 171).
@@ -15,11 +15,11 @@
 - The cost table on p. 61 prints no money sign; p. 50 of the same book gives running costs in fl.
 - Repeated marks (ditto) are left out of quotes with "...".
 - Three rows are parts of a company also listed whole or separately: the south-eastern line of the State Railway Company, the Linz-Budweiser Bahn, and the Austrian network of the Südbahn. Do not add them to the company totals.
-- "Year" is the year in the table's title. No financial year end is printed on the pages used, so that field is empty.
+- "Year" is the year in the table's title. A financial year end is given only for Pressburg-Tyrnau, whose balance sheet date is on the page used.
 
 ## Checks and mismatches
-- Income and cost parts were added up for all 18 company rows of 1867: they match the printed totals to within 2 Gulden. Averages were divided out again.
-- Not used because the division does not match: Süd-norddeutsche Verbindungsbahn freight (20.9 and 2.3 Kreuzer), Turnau-Kralup-Prager freight and fare, Theissbahn fare (2.82 printed, 2.88 worked out), Brünn-Rossitz fare per Meile (14.03 printed, 14.83 worked out), Nordbahn fare per Meile (20.2).
+- Income and cost parts were added up for all 18 company rows of 1867: they match the printed totals to within 2 Gulden. Averages were divided out again. Buschtěhrad freight is kept although 6.55 is worked out and 6.6 printed; its row says so.
+- Not used because the division does not match: Süd-norddeutsche Verbindungsbahn freight (20.9 and 2.3 Kreuzer), Turnau-Kralup-Prager freight and fare, Theissbahn fare (2.82 printed, 2.88 worked out), Brünn-Rossitz fare per Meile (14.03 printed, 14.83 worked out) and freight (3.41 printed, 3.45 worked out; removed by the checker), Nordbahn fare per Meile (20.2).
 - Nordbahn (1.72 Gulden) and Graz-Köflach (51 Kreuzer) fares divide only if military travellers are counted; this is said in the rows.
 - Nördliche Staatsbahn, goods wagon repairs 1862: the sum and the figure per Bahnmeile do not agree, so only the passenger figure was used.
 - 1899: steam tramway income parts add up to 2,123,866 but 2,323,866 is printed, so only the total is given. The printed net of local lines run for their owners does not equal income less expenses; that line was not used and the grand total has no net result.
@@ -35,3 +35,6 @@
 - Title pages of the 1868 yearbook and the 1901 handbook were not opened; names come from the library catalogue, the contents list and the foreword.
 
 To rebuild: run tools/build.py, then the translation step. Do not rebuild after the checker has made fixes.
+
+## After the check
+- 87 records kept, 1 removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
