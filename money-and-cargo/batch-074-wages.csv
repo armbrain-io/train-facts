@@ -1,2 +1,2 @@
 id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
-WAGE-074-001,United States,,,security escort on spent nuclear fuel trains,250,US dollars,day,,,trained security personnel hired by the shipper,"The report's assumed cost for each guard, not a pay record. It assumes at least two guards a trip, because trains run around the clock."
+WAGE-074-001,United States,,,security escort on spent nuclear fuel trains,250,US dollars,day,,,trained security personnel provided by the shipper,"The report's assumed cost for each guard, not a pay record. It assumes at least two guards a trip, because trains run around the clock."

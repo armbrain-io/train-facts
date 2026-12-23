@@ -12,7 +12,7 @@
 
 ## Totals
 
-- Russia, coal, peat and dung group for 1910: the five printed parts add to 1,121,399 thousand poods, about 86 more than the printed total as read (small, blurred digits). For 1906 the parts add to 997,359 against 997,440 printed. The group name also covers dung fuel, which has no line of its own.
+- Russia, coal, peat and dung group for 1910: the five printed parts add to 1,121,399 thousand poods, 114 less than the printed total of 1,121,513. For 1906 the parts add to 997,359 against 997,440 printed. The group name also covers dung fuel, which has no line of its own.
 - Russia, dairy, meat and fruit groups: the listed parts are only some of the group ("including"), so they do not add to the total.
 - The rate books have no totals.
 
@@ -26,3 +26,12 @@
 ## Gaps
 
 - Not found with a price: bees, pigeons, circus trains, guano, ivory, silk, relics, aircraft parts, snow and mail. Newspapers went free on the Western Australian railways in 1895 (rate book page 69), so there is no rate row.
+
+## Check
+
+- Ireland (RATE-074-042 to 051) was not checked again. The site refused the page fetcher at the print address, at the normal address without "print" and at a cited picture, so it was not opened in the browser. Country, railway, year, rate kind and most cargo facts rest only on the print address.
+- All other rows were read again on the scans. See batch-074-check.csv.
+
+## After the check
+- RATE-074-042 to 051 (Ireland 1930) and the Ireland game note were removed: the source could not be reopened by the checker, and an unchecked row is not kept. 71 records remain.
+- `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
