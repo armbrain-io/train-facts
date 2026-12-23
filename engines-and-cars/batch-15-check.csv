@@ -1,0 +1,322 @@
+id,field,old value,new value,reason
+RS-015-001,survivors_today fact.exact_quote,"On May 9, 2010, the restored car made its debut at NSRM",A diesel-hydraulic drive was used in place of the original gasoline-mechanical system.,quote did not show the value; replaced with literal text from the reopened page
+RS-015-001,survivors_today fact,,"V&T No. 22 made its debut after restoration on May 9, 2010",debut kept as its own fact
+RS-015-001,power fact.exact_quote,200 horsepower gasoline engine manufactured by McKeen,six-cylinder water-cooled 200 horsepower gasoline engine manufactured by McKeen,quote did not show the value; replaced with literal text from the reopened page
+RS-015-001,survivors_today,four McKeen cars identified in the 2005 National Register study,four McKeen cars identified in the 2005 National Register form,"the list is in the form dated May 2, 2005"
+RS-015-001,survivors_today,"checked 23 Dec 2026: V&T No. 22 at the Nevada State Railroad Museum, restored with a diesel-hydraulic drive; four McKeen cars identified in the 2005 National Register study","checked 23 Dec 2026: V&T No. 22 at the Nevada State Railroad Museum, restored with a diesel-hydraulic drive; four McKeen cars identified in the 2005 National Register form",wording
+RS-015-002,railroad fact.exact_quote,The immediate and gratifying success of the larger type of gas-electric motor car manufactured by the General Electric,the larger type of gas-electric motor car manufactured by the General Electric Company for steam railroads.,quote now includes the words steam railroads
+RS-015-002,country fact.source_link,https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who We Are/Engineering History/Landmarks/229-Great-Northern-2313-Montana-Western-31-Gas.pdf,https://worldradiohistory.com/Archive-Company-Publications/GE-Review/1910/General-Electric-Review-1910-01.pdf,old quote did not show the country
+RS-015-002,country fact.source_type,ASME landmark brochure,maker's journal,old quote did not show the country
+RS-015-002,country fact.exact_quote,previous gas-electric railcars had not been widely used because the railroads,"PUBLISHED BY GENERAL ELECTRIC COMPANY SCHENECTADY, N. Y.",old quote did not show the country
+RS-015-002,known_faults fact,earlier gas-electric cars in general (maker not named): considered unreliable by railroads and hard to run,,"remark is about gas-electric cars in general before EMC, not a GE fault"
+RS-015-002,known_faults,earlier gas-electric cars in general (maker not named): considered unreliable by railroads and hard to run,,"remark is about gas-electric cars in general before EMC, not a GE fault"
+RS-015-002,why_replaced,"GE left the business: the war, expected gasoline cost and the need for new engines",GE left the business: the war (WWI) and an expected rise in gasoline cost,need for new engines not in a quote that could be confirmed whole; wording cut to what is quoted
+RS-015-002,why_replaced,"GE left the business: the war, expected gasoline cost and the need for new engines",GE left the business: mainly due to the war (WWI),need for new engines not in a quote that could be confirmed whole; wording cut to what is quoted
+RS-015-002,why_replaced fact.exact_quote,The main reason for [General Electric] discontinuing the gas-electric car business was due to the war,The main reason for [General Electric] discontinuing the gas-electric car business was due to the war [WWI],need for new engines not in a quote that could be confirmed whole; wording cut to what is quoted
+RS-015-002,why_replaced fact,,GE left the business: expected rise in gasoline cost also cited,second half of the row value had no quote
+RS-015-002,capacity,26 seats (medium-size car of 1910 only); two 35-gallon tanks (medium-size car),26 seats (medium-size car of 1910 only); two 35-gallon gasoline tanks (medium-size car),tanks are for gasoline
+RS-015-002,capacity,two 35-gallon tanks (medium-size car),two 35-gallon gasoline tanks (medium-size car),tank count and content
+RS-015-002,capacity fact.exact_quote,each of 35 gallons capacity.,Two of these tanks are provided,tank count and content
+RS-015-003,number_built,GN 2313 of 1925 was the 30th production car; total not found,total not found; GN 2313 of 1925 was the 30th production car (ASME) or the 13th railcar built by the company (trains.com),sources disagree; both kept
+RS-015-003,number_built,GN 2313 of 1925 was the 30th production car; total not found,total not found; GN 2313 of 1925 was the 30th production car (ASME),split by source
+RS-015-003,number_built fact,,GN 2313 was the 13th railcar built by the company (trains.com),sources disagree; both kept
+RS-015-003,maker fact,,St. Louis Car Company (body of GN 2313),row names the body builder; quote added
+RS-015-003,survivors_today,"checked 23 Dec 2026: GN 2313 / Montana Western 31, given to the Mid-Continent Railway Museum in 1966","checked 23 Dec 2026: GN 2313 / Montana Western 31, given to the Mid-Continent Railway Museum in 1966; restoration project announced December 2023",newer source added
+RS-015-003,survivors_today fact,,restoration project announced December 2023 by the Mid-Continent Railway Museum,newer source added
+RS-015-003,summary,"Electro-Motive designed gas-electric cars from 1923 and had the bodies made by passenger car builders. Great Northern 2313 of 1925 cost $35,338.24 and is kept by the Mid-Continent Railway Museum; Union Pacific M-35 was a longer, heavier 1927 car.","Electro-Motive began its first gas-electric car by October 1923 and had the bodies made by passenger car builders; Union Pacific M-35 was a longer, heavier car than Great Northern 2313. No. 2313 of 1925 cost $35,338.24 and is kept by the Mid-Continent Railway Museum; sources call it either the 13th or the 30th car built.",summary must mention the disagreement
+RS-015-004,name fact.exact_quote,"Built in 1927 by the J.G. Brill Company of Philadelphia, PA",Frankfort and Cincinnati Model 55 Rail Car,old quote did not show the model name
+RS-015-004,known_faults fact,early mechanically driven railcars tended to shake apart,,"statement is about mechanically driven railcars in general, not this Brill model"
+RS-015-004,known_faults,early mechanically driven railcars tended to shake apart,,"statement is about mechanically driven railcars in general, not this Brill model"
+RS-015-004,weight fact.exact_quote,"its particularly low weight, 29,000 Ibs","its particularly low weight, 29,000 lbs",scan text error Ibs = lbs
+RS-015-004,power fact,,four-cylinder engine,cylinders had no quote
+RS-015-004,survivors_today,checked 23 Dec 2026: The Cardinal at the Kentucky Railway Museum (as stated in the National Register form),"checked 23 Dec 2026: The Cardinal at the Kentucky Railway Museum, New Haven, Kentucky (National Register form of July 1997; Wikipedia copy of December 2026 says the same)",old form alone does not show today; age of source stated
+RS-015-004,survivors_today,checked 23 Dec 2026: The Cardinal at the Kentucky Railway Museum (as stated in the National Register form),checked 23 Dec 2026: The Cardinal at the Kentucky Railway Museum (National Register form of July 1997),age of source stated
+RS-015-004,survivors_today fact.year,,1997,age of source stated
+RS-015-004,survivors_today fact,,"checked 23 Dec 2026: at the Kentucky Railway Museum, New Haven (Wikipedia copy of 21 December 2026)",recent source added
+RS-015-004,summary,"The Brill Model 55 was a light gasoline car with mechanical drive; this record describes The Cardinal, built in 1927 for service on the Frankfort and Cincinnati. It ran until passenger service ended in 1952 and was at the Kentucky Railway Museum when listed.","The Brill Model 55 was a light gasoline car with mechanical drive; this record describes The Cardinal, built in 1927 and used on the Frankfort and Cincinnati. It ran until passenger service ended in 1952 and is at the Kentucky Railway Museum.",form does not say it was built for that railroad
+RS-015-005,designer,"Miller, Forest White and Jack Odenbaugh","Victor A. Miller (receiver), Forest White and Jack Odenbaugh",full name is in the same form
+RS-015-005,designer,"Miller, Forest White and Jack Odenbaugh","Victor A. Miller (receiver), Forest White and Jack Odenbaugh",full name is in the same form
+RS-015-005,designer fact,,"Miller is Victor A. Miller, receiver of the railroad",full name had no quote
+RS-015-005,retired,railroad shut down December 1952; No. 1 scrapped 1933,railroad shut down December 1952,split
+RS-015-005,retired fact,,No. 1 scrapped 1933,value had no quote
+RS-015-005,weight fact.exact_quote,"weighs 16,500 pounds.","weighs 16,500 pounds",tidy
+RS-015-005,survivors_today,checked 23 Dec 2026: six original Geese were rescued (news report),checked 23 Dec 2026: six original Geese were rescued (2012 news report),age of source stated
+RS-015-005,survivors_today,checked 23 Dec 2026: six original Geese were rescued (news report),checked 23 Dec 2026: six original Geese were rescued (2012 news report),age of source stated
+RS-015-005,survivors_today fact.year,,2012,age of source stated
+RS-015-005,summary,"The Rio Grande Southern had seven gasoline motor cars made between 1931 and 1936. No. 2 cost $1,740.24, and six of the seven were saved.","The Rio Grande Southern had seven gasoline motor cars called Galloping Geese, built from June 1931 to October 1936. No. 2 cost $1,740.24 in parts and labor, and six of the seven were saved.",clearer
+RS-015-006,power fact.exact_quote,producing 600 horsepower.,powered by a distillate-burning Winton V-12 producing 600 horsepower,quote did not show the value; replaced with literal text from the reopened page
+RS-015-006,retired,withdrawn December 1941; scrapped 1942 (Union Pacific),withdrawn December 1941; scrapped 1942 (Union Pacific) or 1940 (PBS),sources disagree; both kept
+RS-015-006,retired fact,,scrapped 1940 (PBS),sources disagree; both kept
+RS-015-006,known_faults,aluminum sheathing proved problematic,aluminum sheathing proved problematic; aluminum underbody deteriorated,second source added
+RS-015-006,known_faults fact,,aluminum underbody deteriorated,second source added
+RS-015-007,railroad,"Chicago, Burlington & Quincy Railroad (Burlington)","Burlington Railroad (Chicago, Burlington and Quincy)",wording follows the sources
+RS-015-007,railroad,"Chicago, Burlington & Quincy Railroad (Burlington)","Burlington Railroad (Chicago, Burlington and Quincy)",old quote did not give the full name
+RS-015-007,railroad fact.source_link,https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who We Are/Engineering History/Landmarks/58-Pioneer-Zephyr-1934.pdf,https://www.dot.nh.gov/sites/g/files/ehbemt811/files/inline-documents/flying-yankee-individual-inventory-form-part-1-pp-1-19.pdf,old quote did not give the full name
+RS-015-007,railroad fact.source_type,ASME landmark brochure,state historic inventory form,old quote did not give the full name
+RS-015-007,railroad fact.exact_quote,reduced the Burlington's cost of passenger train operation.,"The Chicago, Burlington and Quincy Railroad Company (CB&Q) provided the leadership and vision for the original zephyr.",old quote did not give the full name
+RS-015-007,country fact.exact_quote,"a record-setting 1,000-mile dawn-to-dusk run from Denver to Chicago in 13 hours",from Denver to Chicago in 13 hours,shorter literal text
+RS-015-007,capacity,16-ft smoking section with 20 seats (part of the train; total not found),72 passengers in the original three-car set,"total found in the New Hampshire form; agrees with the 20, 40 and 12 seats in the ASME brochure"
+RS-015-007,capacity,16-ft smoking section with 20 seats (part of the train; total not found),part of the 72: 20 seats in the smoking section,part of the total
+RS-015-007,capacity fact,,72 passengers in the original three-car set,total seats found
+RS-015-007,retired,"May 26, 1960, after some 3.2 million miles","May 26, 1960",date had no quote
+RS-015-007,retired fact.exact_quote,an unparalleled career that had spanned 26 years and some 3.2-million miles,"Finally on May 26, 1960, the Pioneer Zephyr pulled up to its final destination",date had no quote
+RS-015-007,retired fact,,after some 3.2 million miles,mileage kept as its own fact
+RS-015-007,survivors_today,"checked 23 Dec 2026: preserved at the Museum of Science and Industry, Chicago (ASME brochure)","checked 23 Dec 2026: on exhibit at the Museum of Science and Industry, Chicago (undated ASME brochure)",age of source stated
+RS-015-007,survivors_today,"checked 23 Dec 2026: preserved at the Museum of Science and Industry, Chicago (ASME brochure)","checked 23 Dec 2026: on exhibit at the Museum of Science and Industry, Chicago (undated ASME brochure)",age of source stated
+RS-015-007,tags,express,,no fact supports it
+RS-015-008,survivors_today fact.exact_quote,It was scrapped in 1950.,scrapped in 1950,literal part only
+RS-015-008,top_speed fact.exact_quote,well over 100 mph.,reaching speeds well over 100 mph,fuller quote
+RS-015-008,price_new fact.exact_quote,"$425,000 to construct.","cost $425,000 to construct",fuller quote
+RS-015-008,maker fact,,"Electro-Motive power, Winton diesel engine",power supplier had no quote
+RS-015-009,railroad fact.exact_quote,"the railroads purchased the Flying Yankee with a $225,000 loan from the New Deal's Public Works Administration",the Boston and Maine Railroad and Maine Central Railroad placed an order with the Budd company,old quote did not name the railroads
+RS-015-009,kind fact.exact_quote,The Flying Yankee had 132 seats in its three-car set.,"The Flying Yankee is a diesel-electric powered, streamlined, stainless-steel body, articulated, three-car train",quote did not show the value; replaced with literal text from the reopened page
+RS-015-009,designer,"Budd, with the Deans and architects Paul Philippe Cret and John Harbeson","Budd, with architects Paul Philippe Cret and John Harbeson","the sentence about the Deans concerns the zephyr trains in general, not this train"
+RS-015-009,designer,"Budd, with the Deans and architects Paul Philippe Cret and John Harbeson","Budd, with architects Paul Philippe Cret and John Harbeson","the sentence about the Deans concerns the zephyr trains in general, not this train"
+RS-015-009,designer fact.exact_quote,"The Deans teamed with two Philadelphia architects, Paul Philippe Cret and John Harbeson","The Budd company, once again working with architects Paul Philippe Cret and John Harbeson","the sentence about the Deans concerns the zephyr trains in general, not this train"
+RS-015-009,number_built,,one three-car trainset ordered,found in the form
+RS-015-009,number_built fact,,one three-car trainset ordered,found in the form
+RS-015-009,tags,,articulated,form says articulated
+RS-015-009,survivors_today,"checked 23 Dec 2026: the train itself, owned by the Flying Yankee Association since 2024; not restored as of a 2025 report","checked 23 Dec 2026: the train itself, owned by the Flying Yankee Association since 2024; not yet running as of a February 2025 report",wording follows the article
+RS-015-009,survivors_today,"checked 23 Dec 2026: the train itself, owned by the Flying Yankee Association since 2024; not restored as of a 2025 report","checked 23 Dec 2026: the train itself, owned by the Flying Yankee Association since 2024; not yet running as of a February 2025 report",fuller quote
+RS-015-009,survivors_today fact.exact_quote,became owner of the Budd Co. streamliner,last year became owner of the Budd Co. streamliner built for the Boston & Maine in 1935,fuller quote
+RS-015-010,railroad fact.exact_quote,Year Built: 1950,This car was purchased by the C&NW for use in Chicago commuter service,old quote did not name a railroad
+RS-015-010,railroad,many; example: Chicago & North Western No. 9933,example: Chicago & North Western No. 9933,'many' not quoted
+RS-015-010,railroad,many; example: Chicago & North Western No. 9933,example: Chicago & North Western No. 9933,'many' not quoted
+RS-015-010,length,"85 ft, or 73 ft 10 in for the short model; 73 ft 10 in (short model)","85 ft, or 73 ft 10 in for the short model",duplicate wording removed
+RS-015-010,length,"85 ft, or 73 ft 10 in for the short model",85 ft (standard body),one length per fact
+RS-015-010,capacity,90 seats per car (RDC-1),"90 seats (C&NW No. 9933, RDC-1)",applies to the example car
+RS-015-010,capacity,90 seats per car (RDC-1),"90 seats (C&NW No. 9933, RDC-1)",applies to the example car
+RS-015-010,power,engines: two Detroit Diesel 110 series at 275 hp,engines: two Detroit Diesel 110 series at 275 hp each,each
+RS-015-010,power,engines: two Detroit Diesel 110 series at 275 hp,engines: two Detroit Diesel 110 series at 275 hp each,each; Tennessee museum page says 275 h.p. each
+RS-015-011,country fact.exact_quote,It was shipped east in early 1978 for testing and public unveiling in Philadelphia.,"the prototype took shape at the company's Troy, Mich. plant.",quote did not show the value; replaced with literal text from the reopened page
+RS-015-011,railroad,"Connecticut DOT (13, leased to Amtrak); New York MTA (10); FRA (1); Morocco (6)","Connecticut DOT (13, leased to Amtrak); Morocco (6)",one buyer list per quote
+RS-015-011,railroad fact.exact_quote,"The Kingdom of Morocco (6), the Connecticut Department of Transportation (all 13 leased to Amtrak),",the Connecticut Department of Transportation (all 13 leased to Amtrak),one buyer list per quote
+RS-015-011,railroad fact,,New York MTA (10),buyer had no quote
+RS-015-011,railroad fact,,FRA (1); Morocco (6),buyer had no quote
+RS-015-011,railroad,"Connecticut DOT (13, leased to Amtrak); Morocco (6)","Connecticut DOT (13, leased to Amtrak)",Morocco has its own quote
+RS-015-011,top_speed fact.exact_quote,to reach top speeds of 120 mph.,the aerodynamic low-drag nose to reach top speeds of 120 mph,fuller quote shows which nose
+RS-015-011,survivors_today,checked 23 Dec 2026: some remain as unpowered coaches,checked 23 Dec 2026: some in service as unpowered coaches (undated trains.com article),age of source stated
+RS-015-011,survivors_today,checked 23 Dec 2026: some remain as unpowered coaches,checked 23 Dec 2026: some in service as unpowered coaches (undated trains.com article),age of source stated
+RS-015-012,number_built,for TriMet: three powered cars and one trailer; 9 in all (Wikipedia),"for TriMet: three powered cars and one trailer; 9 in all, including double-deck and trailer cars (Wikipedia)",total covers other versions too
+RS-015-012,number_built,9 in all (Wikipedia),"9 in all, including double-deck and trailer cars (Wikipedia)",total covers other versions too
+RS-015-012,length,85 ft or 89 ft over coupler pulling faces (single level),"85 ft over coupler pulling faces (single level, shorter option)",one length per fact
+RS-015-012,length fact,,"89 ft over coupler pulling faces (single level, longer option)",second length had no metric value
+RS-015-012,first_built fact.exact_quote,"On February 26, 2002, the single level DMU was tested and shown to be the","On February 26, 2002, the single level DMU was tested",quote continued to a full thought
+RS-015-012,first_built fact,,demonstrator built in 2002 (Wikipedia),supports the year
+RS-015-012,first_built,"single level car tested February 26, 2002","2002 (demonstrator; tested February 26, 2002)",build year confirmed
+RS-015-012,survivors_today fact.exact_quote,currently in service.,"Double ended units, all Currently in service",fuller quote
+RS-015-013,price_new,about $57 million for 18 DMUs (2010 SMART contract); $6.7 million for two cars (2015 report),"about $57 million for 18 DMUs (Metro) or 18 two-car DMUs (Railway Journal), 2010 SMART contract; $6.7 million for two cars (2015 report)",sources disagree on what 18 counts; both kept
+RS-015-013,price_new,about $57 million for 18 DMUs (2010 SMART contract),"about $57 million for 18 DMUs (2010 SMART contract, Metro Magazine)",source named
+RS-015-013,price_new fact,,"$57 million contract for 18 two-car DMUs (2010, Railway Journal)",sources disagree on what 18 counts; both kept
+RS-015-013,price_new fact.exact_quote,cost $6.7 million,"The two cars, which cost $6.7 million,",fuller quote
+RS-015-013,number_built,"32 cars in the first contracts (18 Toronto, 14 SMART)",32 cars in the first contracts,split
+RS-015-013,number_built fact,,18 cars for Toronto,split had no quote
+RS-015-013,number_built fact,,14 cars for SMART,split had no quote
+RS-015-013,number_built,"32 cars in the first contracts (18 Toronto, 14 SMART)","32 cars in the contracts with the Cummins engine (18 Toronto, 14 SMART)",'first' not quoted
+RS-015-013,number_built,32 cars in the first contracts,32 cars in the contracts with the Cummins engine,'first' not quoted
+RS-015-013,first_built,"first SMART cars shown April 7, 2015","2015 (first SMART cars shown April 7, 2015; Toronto cars not dated)",limits stated
+RS-015-013,summary,"Nippon Sharyo diesel cars assembled in Rochelle, Illinois went to SMART in California and the airport line in Toronto. The first contracts covered 32 cars with 760 hp Cummins engines, and SMART's run at up to 79 mph.","Nippon Sharyo diesel cars with 760 hp Cummins engines went to SMART in California, whose cars were assembled in Rochelle, Illinois, and to the airport line in Toronto: 32 cars in all. Reports disagree on whether SMART's 2010 contract of about $57 million was for 18 vehicles or 18 two-car trains.",Toronto assembly place not sourced; disagreement must be mentioned
+RS-015-014,top_speed,maximum: 79 mph,"maximum: 79 mph (maker); design: 81 mph (Metro Magazine, 2017)",sources disagree; both kept
+RS-015-014,top_speed,maximum: 79 mph,maximum: 79 mph (maker),source named
+RS-015-014,top_speed fact,,"design: 81 mph (Metro Magazine, 2017)",sources disagree; both kept
+RS-015-014,first_built fact.exact_quote,"October 11, 2017",introduced the first FLIRT,quote did not show the value; replaced with literal text from the reopened page
+RS-015-014,summary,Trinity Metro ordered eight diesel-electric Stadler FLIRT trains for TEXRail in 2015 and four more in 2024. Each trainset is 266 feet long with 224 seats and runs at up to 79 mph.,"Trinity Metro ordered eight diesel-electric Stadler FLIRT trains for TEXRail in 2015 and four more in 2024. Each is 266 feet long with 224 seats; the maker gives 79 mph as the maximum speed, a 2017 trade report 81 mph.",disagreement must be mentioned
+RS-015-015,kind fact.exact_quote,The bi-level power dome cars housed six turbines.,"an articulated, lightweight trainset with a gas-turbine propulsion system",quote did not show the value; replaced with literal text from the reopened page
+RS-015-015,number_built,"two three-car trainsets for the US; 7 trainsets, US and Canada (Wikipedia)",two three-car trainsets for the US; five seven-car trains ordered by Canadian National; 7 trainsets in all (Wikipedia),better source added for Canada
+RS-015-015,number_built fact,,"five seven-car trains ordered by Canadian National, 1966",better source added
+RS-015-015,power,gas turbine: 400 hp each,"gas turbines: 400 hp each, up to seven per train",number of turbines found
+RS-015-015,power,gas turbine: 400 hp each,gas turbines: 400 hp each,wording
+RS-015-015,power fact,,up to seven turbines per train,number of turbines found
+RS-015-015,top_speed,test: 170.8 mph; service: limited to 125 mph,test: 170.8 mph; service: limited to 125 mph (Amtrak); operated at about 100 mph (GAO),second service figure kept
+RS-015-015,top_speed,service: limited to 125 mph,service: limited to 125 mph (Amtrak),source named
+RS-015-015,top_speed fact,,service: about 100 mph (GAO),second service figure kept
+RS-015-015,summary,"United Aircraft designed these gas-turbine trains, and Pullman-Standard built the two US sets, which reached 170.8 mph in tests. They ran between New York and Boston until 1976, with gear box trouble reported by government auditors.","United Aircraft designed these gas-turbine trains, and Pullman-Standard built the two US sets, which reached 170.8 mph in tests and ran between New York and Boston until 1976. Sources date the start of US service to 1968 or April 1969, and government auditors reported gear box trouble.",disagreement must be mentioned
+RS-015-016,maker,"Budd Company, with Westinghouse and General Electric equipment","Budd Company, working with Westinghouse and General Electric",wording follows the sources
+RS-015-016,maker,"Budd Company, with Westinghouse and General Electric equipment",Budd Company,split
+RS-015-016,maker fact,,General Electric and Westinghouse worked with the railroad on the order,suppliers had no quote
+RS-015-016,number_built,50 cars in the first order; 61 cars in all (Wikipedia),"50 cars in the first order; 61 cars in all (Wikipedia; 61 leased by Amtrak in 1973, GAO)",better source added
+RS-015-016,number_built fact,,"61 cars leased by Amtrak (GAO report, about April 1973)",better source added
+RS-015-016,top_speed,"service: 120 mph at first, soon lowered to 110",service: 120 mph at first,one speed per fact
+RS-015-016,top_speed fact,,service: soon lowered to 110 mph,one speed per fact
+RS-015-016,known_faults,notoriously unreliable; more than a third could be out of service on a day,notoriously unreliable,split
+RS-015-016,known_faults fact,,more than a third of the fleet could be unavailable on a day,value had no quote
+RS-015-016,known_faults,notoriously unreliable; more than a third could be out of service on a day; low availability from electrical problems,notoriously unreliable; more than a third of the fleet could be unavailable on a day; low availability from electrical problems in the first years,wording follows the sources
+RS-015-016,survivors_today,checked 23 Dec 2026: one original car at the Railroad Museum of Pennsylvania (Wikipedia),checked 23 Dec 2026: one original car at the Railroad Museum of Pennsylvania; some rebuilt as cab cars still in use (Wikipedia copy of 14 December 2026),cab cars added
+RS-015-016,survivors_today fact,,checked 23 Dec 2026: some cab cars still in use (Wikipedia),cab cars added
+RS-015-017,name fact.source_link,https://en.wikipedia.org/wiki/Turboliner,https://history.amtrak.com/archives/rtg-turboliner-alongside-a-body-of-water-1970s,better source than Wikipedia
+RS-015-017,name fact.source_type,Wikipedia,railroad company history page,better source than Wikipedia
+RS-015-017,name fact.exact_quote,"Power output: 2,280 hp (1,700.2 kW) (RTG)","The RTG Turboliner trainsets were based on the French ANF gas-turbine T 2000 RTG ""Turbotrain"" trainsets.",better source than Wikipedia
+RS-015-017,kind fact.source_link,https://en.wikipedia.org/wiki/Turboliner,https://history.amtrak.com/archives/rtg-turboliner-alongside-a-body-of-water-1970s,better source than Wikipedia
+RS-015-017,kind fact.source_type,Wikipedia,railroad company history page,better source than Wikipedia
+RS-015-017,kind fact.exact_quote,Number built: 6 trainsets,"The RTG Turboliner trainsets were based on the French ANF gas-turbine T 2000 RTG ""Turbotrain"" trainsets.",better source than Wikipedia
+RS-015-017,country fact.source_link,https://history.amtrak.com/blogs/blog/a-journey-into-the-future,https://history.amtrak.com/archives/rtg-turboliner-alongside-a-body-of-water-1970s,old quote mixes in the later RTL sets
+RS-015-017,country fact.exact_quote,Turboliners ran in New York state from 1973 to 2002.,initially introduced on the Chicago-St. Louis route in late 1973.,old quote mixes in the later RTL sets
+RS-015-017,maker fact.exact_quote,Manufacturer: ANF,built by the French firm ANF,fuller quote
+RS-015-017,first_built,in service 1973,introduced late 1973 (Chicago-St. Louis),better source than Wikipedia
+RS-015-017,first_built,in service 1973,introduced late 1973 (Chicago-St. Louis),better source than Wikipedia
+RS-015-017,first_built fact.source_link,https://en.wikipedia.org/wiki/Turboliner,https://history.amtrak.com/archives/rtg-turboliner-alongside-a-body-of-water-1970s,better source than Wikipedia
+RS-015-017,first_built fact.source_type,Wikipedia,railroad company history page,better source than Wikipedia
+RS-015-017,first_built fact.exact_quote,In service: 1973–1994,initially introduced on the Chicago-St. Louis route in late 1973.,better source than Wikipedia
+RS-015-017,top_speed fact.source_link,https://en.wikipedia.org/wiki/Turboliner,https://history.amtrak.com/archives/rtg-turboliner-alongside-a-body-of-water-1970s,better source than Wikipedia
+RS-015-017,top_speed fact.source_type,Wikipedia,railroad company history page,better source than Wikipedia
+RS-015-017,top_speed fact.exact_quote,Maximum speed: 125 mph,Capable of reaching speeds up to 125 mph,better source than Wikipedia
+RS-015-017,retired,1994; withdrawn from the Midwest in 1981,"withdrawn from the Midwest in 1981; last rebuilt sets (RTG-II) retired after a fire of September 11, 1994",1994 applies to the rebuilt sets
+RS-015-017,retired,1994; withdrawn from the Midwest in 1981,"last rebuilt sets (RTG-II) retired after a fire of September 11, 1994",1994 applies to the rebuilt sets
+RS-015-017,retired fact.exact_quote,In service: 1973–1994,"Amtrak retired the RTG-IIs after one caught fire in Pennsylvania Station in New York on September 11, 1994.",1994 applies to the rebuilt sets
+RS-015-017,retired fact,,withdrawn from the Midwest in 1981,value had no quote of its own
+RS-015-017,survivors_today,checked 23 Dec 2026: none (Wikipedia),checked 23 Dec 2026: none (Wikipedia copy of September 2026),age of source stated
+RS-015-017,survivors_today,checked 23 Dec 2026: none (Wikipedia),checked 23 Dec 2026: none (Wikipedia copy of September 2026),age of source stated
+RS-015-017,why_replaced,high operating cost,"high operating cost (Midwest withdrawal, 1981)",limits stated
+RS-015-017,why_replaced,high operating cost,"high operating cost (Midwest withdrawal, 1981)",limits stated
+RS-015-017,summary,"Amtrak's six French-built RTG Turboliners entered service in 1973 with two 1,140 hp gas turbines each. Track limited them to 79 mph on Midwest routes, and high running costs led to their withdrawal there in 1981.","Amtrak introduced the French-designed RTG Turboliners between Chicago and St. Louis in late 1973; six trainsets were built, each with two 1,140 hp gas turbines. They could reach 125 mph but track held them to 79 mph, and high running costs led to their withdrawal from the Midwest in 1981.",matches the corrected facts
+RS-015-019,retired (fact),,"Pennsylvania cars 1980-81, in SEPTA service (Wikipedia)",literal sentence confirmed
+RS-015-019,retired,Long Island cars 1971,"Long Island cars 1971; last Pennsylvania cars 1980-81, in SEPTA service (Wikipedia)",added confirmed end date
+RS-015-019,summary,"The MP54 was a steel commuter car used by the Pennsylvania and Long Island railroads, built from 1908 to 1937 and run from third rail or overhead wire. The Long Island's last cars ran in 1971, and its car 4137 is kept at Seashore Trolley Museum.","The MP54 was a steel commuter car used by the Pennsylvania and Long Island railroads, built from 1908 to 1937 and run from third rail or overhead wire. Sources count the Pennsylvania's cars differently (487, or 524 by 1947); the Long Island's last ran in 1971, and its car 4137 is kept at Seashore Trolley Museum.",summary updated to checked facts and source disagreements
+RS-015-020,country (fact exact_quote),restoring and returning DL&W 2628 to New Jersey.,restoring and returning DL&W 2628 to New Jersey,quote made literal: page wording or punctuation differs
+RS-015-020,survivors_today (fact),156 cars preserved: 97 trailers and 59 motor cars (Wikipedia page dated 2026-11-16) | https://en.wikipedia.org/wiki/Erie_Lackawanna_MU_Cars,,"Wikipedia marks this count ""citation needed"""
+RS-015-020,survivors_today (fact),,motor car 2505 in the Steamtown collection (page dated 2026-11-01),replacement from the Park Service page
+RS-015-020,what_it_pulled (fact),,electric trailer coaches,stronger source
+RS-015-020,survivors_today,156 cars preserved: 97 trailers and 59 motor cars (Wikipedia page dated 2026-11-16),"several in museums, including motor car 2505 at Steamtown (National Park Service page dated 2026-11-01)","count was marked ""citation needed"" on Wikipedia"
+RS-015-020,survivors_today (fact),,several preserved,"supports ""several"""
+RS-015-020,top_speed (fact),,"test, level track: 63 mph (Wikipedia)",disagreeing source kept
+RS-015-020,top_speed (fact),,downgrade: 75 mph (Wikipedia),disagreeing source kept
+RS-015-020,top_speed,70 mph (kind of speed not stated),"70 mph (museum; kind of speed not stated); Wikipedia: 63 mph on level track in tests, 75 mph downhill",sources disagree; both kept
+RS-015-020,summary,"The Lackawanna's Pullman-built motor cars of 1929-1930 worked its New Jersey commuter lines from 3,000-volt overhead wire. The 141 motor cars ran with trailers until August 24, 1984, and cars survive at Steamtown and other museums.","The Lackawanna's 141 Pullman-built motor cars of 1929-1930 worked its New Jersey commuter lines from 3,000-volt overhead wire until August 24, 1984, each with a trailer. Sources disagree on their weight (148,200 or 134,000 lb) and top speed, and motor car 2505 is in the Steamtown collection.",summary updated to checked facts and source disagreements
+RS-015-021,retired,1972 (preserved pair),1972 (preserved pair left the Illinois Central),"the page gives ownership years, not a fleet retirement date"
+RS-015-021,retired (fact value),1972 (preserved pair),1972 (preserved pair left the Illinois Central),ownership years only
+RS-015-022,other_names,MP75,,separate Long Island cars that this record does not count
+RS-015-022,retired (fact),,4500 series 1970,first series left earlier
+RS-015-022,retired,2004 (last cars),1970 (4500 series); 2004 (last cars),first series left earlier
+RS-015-022,replaced_by (fact),,M1A (4500 series),successor differs by series
+RS-015-022,replaced_by,M7,M1A (4500 series); M7 (last cars),successor differs by series
+RS-015-022,fuel_or_current (fact value),660 V DC third rail,third rail,museum does not give the voltage
+RS-015-022,survivors_today (fact value),"4 preserved, two of them at Danbury Railway Museum (Wikipedia page dated 2026-10-12)",cars 4701 and 4768 at Danbury Railway Museum,fact limited to what the museum page says
+RS-015-022,summary,"The New York Central's ACMU cars came from St. Louis Car in 1950-1951 and Pullman-Standard from 1962 to 1965. They drew current from third rail on the Harlem and Hudson lines, and the last ran until 2004, when M7 cars replaced them.","The New York Central's ACMU cars came from St. Louis Car in 1950-1951 and Pullman-Standard from 1962 to 1965, and drew current from third rail on the Harlem and Hudson lines. The first 100 were retired in 1970, and the last ran until 2004, when M7 cars replaced them.",summary updated to checked facts and source disagreements
+RS-015-023,name (fact exact_quote),"Operating personnel were quick to dub these 'mutts' or Washboard M.U.s, because of the corrugated stainless steel sides.","Operating personnel were quick to dub these ‘mutts’ or Washboard M.U.s, because of the corrugated stainless steel sides.",quote made literal: page wording or punctuation differs
+RS-015-024,replaced_by (fact exact_quote),"The South Shore's heavyweight steel cars remained in service until replacement by new, state-financed cars in 1983.","The South Shore’s heavyweight steel cars remained in service until replacement by new, state-financed cars in 1983.",quote made literal: page wording or punctuation differs
+RS-015-024,survivors_today (fact exact_quote),Twelve historic South Shore Cars have been conveyed to the museums which had the cars on loan.,Twelve historic South Shore Cars have been conveyed to the museums which had the cars on loan,quote made literal: page wording or punctuation differs
+RS-015-024,number_built (fact),,52 steel passenger cars bought 1926-1929,fleet total found on the cited museum page
+RS-015-024,number_built,15 coaches in the 1929 order (whole fleet not found),"52 steel passenger cars bought 1926-1929, 15 of them coaches from Standard Steel Car in 1929",fleet total found on the cited museum page
+RS-015-024,number_built (fact value),15 coaches in the 1929 order (whole fleet not found),15 coaches in the 1929 order,fleet total now known
+RS-015-024,capacity (fact),,48 seats (car 30),seat figure on the cited museum page
+RS-015-024,length (fact),,about half the fleet lengthened between 1943 and 1951,supports the lengthening in the row and summary
+RS-015-024,length,"60 ft (car 8, 1926, not lengthened); 78 ft 6 in (car 19 after lengthening); 62 ft 8 in (car 30, 1929)","60 ft (car 8, 1926, not lengthened); 78 ft 6 in (car 19 after lengthening); 62 ft 8 in (car 30, 1929); about half the fleet lengthened between 1943 and 1951",supporting fact added
+RS-015-024,capacity,"56 seats (car 8); 80 seats (car 19, lengthened)","56 seats (car 8); 80 seats (car 19, lengthened); 48 seats (car 30)",seat figure added
+RS-015-024,other_names,CSS&SB 1-39,,no cited page gives this number range
+RS-015-024,summary,"The South Shore Line's steel interurban cars were built by Pullman from 1926 and Standard Steel Car in 1929 for service between Chicago and South Bend. Some were later lengthened, and new state-financed cars took over in 1983.","The South Shore Line bought 52 steel interurban cars from 1926 to 1929, from Pullman and Standard Steel Car, for service between Chicago and South Bend. About half were later lengthened; the Park Service says the cars ran through 1982, and Seashore Trolley Museum says new state-financed cars replaced them in 1983.",summary updated to checked facts and source disagreements
+RS-015-024,retired (fact),,ran through 1982,disagreeing source kept
+RS-015-024,retired,early 1980s,early 1980s (museum); ran through 1982 (National Park Service),both sources kept
+RS-015-025,known_faults,"sped up by field shunts, which the railroad then removed to slow the train","field shunts tried in the early 1950s made it reach road crossings before the gates came down, so they were removed",reworded to say what the museum page says
+RS-015-025,known_faults (fact value),"sped up by field shunts, which the railroad then removed to slow the train","field shunts tried in the early 1950s made it reach road crossings before the gates came down, so they were removed",reworded to say what the museum page says
+RS-015-025,known_faults (fact),,"field shunts tried in the early 1950s made it reach road crossings before the gates came down, so they were removed",supports the reason
+RS-015-026,tags,express,,no source calls it an express car
+RS-015-026,top_speed (fact conv),"{""kind"": ""mph"", ""v"": 80}",,converted value would show only the top of the range
+RS-015-026,top_speed (fact year),1930,,page gives no year for the race
+RS-015-026,top_speed (fact),,design: 90 mph (Wikipedia),design figure on the cited page
+RS-015-026,top_speed,service: 60 to 80 mph; record: 97 mph (reputed),service: 60 to 80 mph; design: 90 mph (Wikipedia); record: 97 mph (reputed),design figure added
+RS-015-026,survivors_today (fact value),No. 118 at Seashore Trolley Museum (page read 2026-12-23); others also preserved,No. 118 at Seashore Trolley Museum (page read 2026-12-23),fact limited to what this page says
+RS-015-026,survivors_today (fact value),No. 118 at Seashore Trolley Museum (page read 2026-12-23); others also preserved,several preserved,fact limited to what this page says
+RS-015-026,summary,"The Cincinnati & Lake Erie's 20 'Red Devils' were interurban cars from the Cincinnati Car Company in 1930. One reputedly reached 97 mph in a race with an airplane, and car 118 is kept at Seashore Trolley Museum.","The Cincinnati & Lake Erie's 20 'Red Devils' were interurban cars from the Cincinnati Car Company in 1930; sources give the length as 44 ft 3 in or 44 ft 9 in. One reputedly reached 97 mph in a race with an airplane, and car 118 is kept at Seashore Trolley Museum.",summary updated to checked facts and source disagreements
+RS-015-027,country (fact exact_quote),built by the Budd Co. in Northeast Philadelphia.,built by the Budd Co. in Northeast Philadelphia,quote made literal: page wording or punctuation differs
+RS-015-027,maker (fact exact_quote),St. Louis Car Company built 20 Silverliner III cars for the Pennsylvania Railroad.,"St. Louis Car Company built 20 Silverliner III cars for the Pennsylvania Railroad, which entered service in 1967.",quote made literal: page wording or punctuation differs
+RS-015-027,number_built (fact exact_quote),St. Louis Car Company built 20 Silverliner III cars for the Pennsylvania Railroad.,"St. Louis Car Company built 20 Silverliner III cars for the Pennsylvania Railroad, which entered service in 1967.",quote made literal: page wording or punctuation differs
+RS-015-027,railroad (fact exact_quote),St. Louis Car Company built 20 Silverliner III cars for the Pennsylvania Railroad.,St. Louis Car Company built 20 Silverliner III cars for the Pennsylvania Railroad,quote made literal: page wording or punctuation differs
+RS-015-027,retired (fact exact_quote),"Retirement finally came with the spring timetable change on April 1, 1990.","Retirement finally came with the spring timetable change on April 1, 1990",quote made literal: page wording or punctuation differs
+RS-015-027,why_replaced (fact exact_quote),"will expire Saturday, forcing the cars' retirement.","The waivers will expire Saturday, forcing the cars' retirement.",quote made literal: page wording or punctuation differs
+RS-015-027,why_replaced (fact),,handicap-access waivers expired,says what the waivers were
+RS-015-027,crew_opinion,engineer Jim Conway praised the heaters of the Silverliner II,engineer Jim Conway praised the heaters of the old Silverliners being retired,"he speaks of the retiring cars, not only the Silverliner II"
+RS-015-027,crew_opinion (fact value),engineer Jim Conway praised the heaters of the Silverliner II,engineer Jim Conway praised the heaters of the old Silverliners being retired,"he speaks of the retiring cars, not only the Silverliner II"
+RS-015-028,name (fact exact_quote),The Silverliner IV's maximum design speed is 100 mph,The Silverliner IV’s maximum design speed is 100 mph,quote made literal: page wording or punctuation differs
+RS-015-028,top_speed (fact exact_quote),The Silverliner IV's maximum design speed is 100 mph,The Silverliner IV’s maximum design speed is 100 mph,quote made literal: page wording or punctuation differs
+RS-015-028,survivors_today (fact exact_quote),"As of 2025, Silverliner IVs represent 225 of the 390 passenger-carrying railcars.","As of 2025, Silverliner IVs represent 225 of the 390 passenger-carrying railcars",quote made literal: page wording or punctuation differs
+RS-015-028,known_faults (fact),,NTSB recommended speeding up replacement of the fleet,supports the summary
+RS-015-028,known_faults,electrical fires in 2025; NTSB called the outdated design with SEPTA's practices a safety risk,electrical fires in 2025; NTSB called the outdated design with SEPTA's practices a safety risk and recommended speeding up replacement of the fleet,supports the summary
+RS-015-028,summary,"General Electric and Avco built 232 Silverliner IV cars for Philadelphia commuter service between 1974 and 1976. After fires in 2025 the NTSB called the outdated design a safety risk and urged SEPTA to replace the cars, of which 225 were in the fleet that year.","General Electric and Avco built 232 Silverliner IV cars for Philadelphia commuter service between 1974 and 1976. After electrical fires in 2025 the NTSB called the outdated design, together with SEPTA's practices, a safety risk and recommended faster replacement of the fleet, which then had 225 cars.",summary updated to checked facts and source disagreements
+RS-015-029,maker (fact exact_quote),a consortium Hyundai-Rotem and Sojitz Corporation America.,a consortium Hyundai-Rotem and Sojitz Corporation America,quote made literal: page wording or punctuation differs
+RS-015-030,capacity (fact exact_quote),"The ""A"" car has a seating capacity of 117 passengers, the ""B"" car has capacity for 113 passengers, and the Single car has capacity for 117 passengers.","The “A” car has a seating capacity of 117 passengers, the “B” car has capacity for 113 passengers,",quote made literal: page wording or punctuation differs
+RS-015-030,capacity (fact value),"seats: 117 (A car), 113 (B car), 117 (single car)","seats: 117 (A car), 113 (B car)",quote covers the paired cars
+RS-015-030,capacity (fact),,seats: 117 (single car),rest of the sentence
+RS-015-030,power (fact),,"750 hp (single car, as rebuilt)",single-car figure on the cited page
+RS-015-030,power,"1,125 hp per pair, as rebuilt","as rebuilt: 1,125 hp per pair, 750 hp per single car",single-car figure added
+RS-015-030,summary,"General Electric built 230 Arrow III electric cars for New Jersey commuter lines in the late 1970s. Their top speed was later cut from 100 to 80 mph, and new Multilevel III cars are to replace them.","General Electric built 230 Arrow III electric cars for New Jersey commuter lines, in 1976-1977 according to NJ Transit or 1977-1978 according to Wikipedia. Their top speed was later cut from 100 to 80 mph, and new Multilevel III cars are to replace them.",summary updated to checked facts and source disagreements
+RS-015-032,name (fact exact_quote),the 405 M8 cars already in use on the New Haven Line.,the 405 M8 cars already in use on the New Haven Line and New Canaan Branch.,quote made literal: page wording or punctuation differs
+RS-015-032,number_built (fact exact_quote),the 405 M8 cars already in use on the New Haven Line.,the 405 M8 cars already in use on the New Haven Line and New Canaan Branch.,quote made literal: page wording or punctuation differs
+RS-015-032,country (fact exact_quote),"manufactured in Lincoln, Nebraska.","manufactured in Lincoln, Nebraska",quote made literal: page wording or punctuation differs
+RS-015-032,capacity (fact exact_quote),"each ""A"" car has 110 seats and each ""B"" car has 101 seats",each pair’s “A” car has 110 seats and each “B” car has 101 seats,quote made literal: page wording or punctuation differs
+RS-015-032,maker (fact exact_quote),"placed with Kawasaki Rail Car, Inc.","The initial 300-car order was placed with Kawasaki Rail Car, Inc. in August 2006","fuller literal quote, also shows the 300 cars"
+RS-015-032,price_new (fact exact_quote),at a cost of $761 million,"The initial 300-car order was placed with Kawasaki Rail Car, Inc. in August 2006, at a cost of $761 million","fuller literal quote, ties the price to 300 cars"
+RS-015-032,number_built (fact),,471 cars (Wikipedia text),same page contradicts itself; both kept
+RS-015-032,number_built,"465 cars in use (Wikipedia); 405 cars in use in 2016, before a further order","465 cars in use (Wikipedia table) or 471 (its text); 405 cars in use in 2016, before a further order",same page contradicts itself; both kept
+RS-015-032,top_speed (fact),,service on Metro-North: 80 mph,service speed on the cited page
+RS-015-032,top_speed,design: 100 mph,design: 100 mph; service on Metro-North: 80 mph,service speed added
+RS-015-032,capacity (fact),,"seats: 111 (A car), 101 (B car), 114 (single car), Wikipedia",disagreeing source kept
+RS-015-032,capacity,"seats: 110 (A car), 101 (B car)","seats: 110 (A car), 101 (B car); Wikipedia: 111, 101 and 114 (single car)",disagreeing source kept
+RS-015-032,summary,"Kawasaki built the M8 for Metro-North's New Haven Line, where it runs from third rail or overhead wire. The first set entered service on March 1, 2011, and an original order of 300 cars cost $761 million.","Kawasaki built the M8 for Metro-North's New Haven Line, where it runs from third rail or overhead wire; an initial order of 300 cars cost $761 million. The first set entered service on March 1, 2011, and Wikipedia gives the fleet as both 465 and 471 cars.",summary updated to checked facts and source disagreements
+RS-015-033,power (fact exact_quote),"6,200 hp (4,600 kW)","The sets use identical 6,200 horsepower (4,600 kW) power cars at each end","the figure is for each power car, not the train"
+RS-015-033,power (fact value),"6,200 hp","6,200 hp per power car, one at each end","the figure is for each power car, not the train"
+RS-015-033,power,"6,200 hp","6,200 hp per power car, one at each end","the figure is for each power car, not the train"
+RS-015-033,top_speed (fact),,design: 165 mph,design figure on the cited page
+RS-015-033,top_speed,service: 150 mph,service: 150 mph; design: 165 mph,design figure added
+RS-015-034,tags,express,,no source calls it an express train
+RS-015-034,name (fact exact_quote),"Starting Thursday, Aug. 28, customers can travel on Amtrak's NextGen Acela","Starting Thursday, Aug. 28, customers can travel on Amtrak’s NextGen Acela",quote made literal: page wording or punctuation differs
+RS-015-034,railroad (fact exact_quote),"Starting Thursday, Aug. 28, customers can travel on Amtrak's NextGen Acela","Starting Thursday, Aug. 28, customers can travel on Amtrak’s NextGen Acela",quote made literal: page wording or punctuation differs
+RS-015-034,maker (fact exact_quote),"assembled at Alstom's facility in Hornell, NY","assembled at Alstom’s facility in Hornell, NY",quote made literal: page wording or punctuation differs
+RS-015-034,number_built (fact value),28 trainsets ordered; 16 in service by August 2026,28 trainsets planned by 2027,"the page says planned, not ordered"
+RS-015-034,number_built (fact value),28 trainsets ordered; 16 in service by August 2026,16 in service by August 2026,fact limited to what this page says
+RS-015-034,number_built,28 trainsets ordered; 16 in service by August 2026,28 trainsets planned by 2027; 16 in service by August 2026,"the cited page says planned, not ordered"
+RS-015-034,summary,"The Avelia Liberty is Alstom's high-speed trainset for Amtrak, assembled at Hornell, New York. Each of the 28 ordered sets has two power cars and nine articulated cars, and by August 2026 16 were in service.","The Avelia Liberty is Alstom's high-speed trainset for Amtrak, assembled at Hornell, New York, with two power cars and nine articulated cars. Amtrak plans to have 28 in service by 2027, and 16 were running by August 2026.",summary updated to checked facts and source disagreements
+RS-015-035,source_type (all magazine facts),magazine article (1992 reprint),"magazine article, scan on a hobby site",as instructed
+RS-015-035,name (fact),Brill 'Bullet' interurban car | https://utahrails.net/pdf/Bamberger-Bullets_Railfan-magazine_Jan-1992.pdf,,museum source gives it
+RS-015-035,kind (fact),railcar and multiple unit | https://utahrails.net/pdf/Bamberger-Bullets_Railfan-magazine_Jan-1992.pdf,,museum source gives it
+RS-015-035,name (fact),,Brill 'Bullet' interurban car,museum source in place of the magazine
+RS-015-035,kind (fact),,railcar and multiple unit,museum source in place of the magazine
+RS-015-035,number_built (fact),,10 for the P&W,museum source supports the ten
+RS-015-035,number_built (fact),cars: 10 for the P&W and 5 for the FJ&G | https://utahrails.net/pdf/Bamberger-Bullets_Railfan-magazine_Jan-1992.pdf,,museum source gives the ten; the quote is kept under length
+RS-015-035,number_built (fact value),cars: 10 for the P&W and 5 for the FJ&G,5 for the FJ&G,fact limited to what the quote says
+RS-015-035,length (fact value),55 ft 2 in (P&W car 209); FJ&G cars 9 ft 3 in shorter,55 ft 2 in (P&W car 209),fact limited to what this page says
+RS-015-035,length (fact),,FJ&G cars 9 ft 3 in shorter than the P&W cars,the magazine is the source of this difference
+RS-015-035,fuel_or_current (fact),,third rail (P&W),P&W current collection was missing
+RS-015-035,fuel_or_current (fact value),600 V DC trolley wire (FJ&G); 750 V DC overhead (Bamberger),600 V DC trolley wire (FJ&G),fact limited to what the quote says
+RS-015-035,fuel_or_current (fact value),600 V DC trolley wire (FJ&G); 750 V DC overhead (Bamberger),750 V DC overhead (Bamberger),fact limited to what the quote says
+RS-015-035,fuel_or_current,600 V DC trolley wire (FJ&G); 750 V DC overhead (Bamberger),third rail (P&W); 600 V DC trolley wire (FJ&G); 750 V DC overhead (Bamberger),P&W current collection was missing
+RS-015-035,top_speed (fact conv),"{""kind"": ""mph"", ""v"": 75}",,page says speeds exceeded this figure; a converted value would lose that
+RS-015-035,top_speed (fact),,over 70 mph (P&W cars),second museum gives a different figure
+RS-015-035,top_speed,service: over 75 mph (P&W cars),service: over 75 mph (Pennsylvania Trolley Museum); capable of over 70 mph (Rockhill Trolley Museum); both for P&W cars,two museums differ; both kept
+RS-015-035,capacity (fact exact_quote),Seats: 56,56,quote made literal: page wording or punctuation differs
+RS-015-035,capacity (fact exact_quote),56,Seats 56,"""Seats"" and ""56"" are on separate lines of the page"
+RS-015-035,retired (fact),,Bamberger: passenger service ended 1952,gives the year for the September 6 quote
+RS-015-035,survivors_today (fact),,Bamberger 127 on the Southern California Railway Museum roster (page read 2026-12-23),supports survival of a car from the second group
+RS-015-035,survivors_today (fact value),P&W 209 at the Pennsylvania Trolley Museum and P&W 205 at Rockhill Trolley Museum (pages read 2026-12-23),P&W 209 at the Pennsylvania Trolley Museum (page read 2026-12-23),fact limited to what this page says
+RS-015-035,survivors_today (fact value),P&W 209 at the Pennsylvania Trolley Museum and P&W 205 at Rockhill Trolley Museum (pages read 2026-12-23),P&W 205 at Rockhill Trolley Museum (page read 2026-12-23),fact limited to what this page says
+RS-015-035,survivors_today,P&W 209 at the Pennsylvania Trolley Museum and P&W 205 at Rockhill Trolley Museum (pages read 2026-12-23),"P&W 209 at the Pennsylvania Trolley Museum, P&W 205 at Rockhill Trolley Museum and Bamberger 127 on the Southern California Railway Museum roster (pages read 2026-12-23)","supports ""both groups"" in the summary"
+RS-015-035,summary,"J.G. Brill of Philadelphia built the 'Bullet' interurban cars from 1931: ten for the Philadelphia & Western and five shorter ones for the Fonda, Johnstown & Gloversville. The Bamberger Railroad in Utah bought the five in 1939, and cars of both groups are preserved.","J.G. Brill of Philadelphia built the 'Bullet' interurban cars from 1931: ten for the Philadelphia & Western and five shorter ones for the Fonda, Johnstown & Gloversville. The Bamberger Railroad bought the five in 1939; museums differ on the P&W cars' speed (over 70 or over 75 mph), and cars of both groups are preserved.",summary updated to checked facts and source disagreements
+RS-015-006-P02,how_confirmed,"plan prints ""total length of train 204 feet"", matching the record; three cars, 60 + 56 seats","plan prints ""total length of train 204 feet"", matching the record; three cars, 60 + 56 seats; checked 23 Dec 2026: linked scans of both sides of the brochure show no copyright notice",licence check recorded
+RS-015-006-P03,how_confirmed,Union Pacific brochure describing the three-car train; same train as P02,Union Pacific brochure describing the three-car train; same train as P02; checked 23 Dec 2026: linked scans of both sides of the brochure show no copyright notice,licence check recorded
+RS-015-007-P02,how_confirmed,"page title and date; nose, headlight and three-car set match No. 9900","page title and date; nose, headlight and three-car set match No. 9900; checked 23 Dec 2026: earlier Commons version shows front and back of the card; studio name only, no copyright notice",licence check recorded
+RS-015-009-P02,how_confirmed,"""Boston and Maine"" nameplate and Minuteman emblem; page names it as the former Flying Yankee; nose and window layout match P01","""Boston and Maine"" nameplate and Minuteman emblem; page names it as the former Flying Yankee; nose and window layout match P01; checked 23 Dec 2026: earlier Commons version shows front and back of the card; publisher and photographer names only, no copyright notice",licence check recorded
+RS-015-025-P02,how_confirmed,"card prints ""One of the North Shore Line Electroliners""; same nose as P01","card prints ""One of the North Shore Line Electroliners""; same nose as P01; checked 23 Dec 2026: earlier Commons version shows front and back of the card; maker name only, no copyright notice",licence check recorded
+RS-015-025-P02,rights_holder,Chicago North Shore and Milwaukee Railroad (postcard),"Chicago North Shore and Milwaukee Railroad (postcard; printed by E. C. Kropp Co., Milwaukee)",printer named on the back
+RS-015-015-P02,use_status,OK,DO NOT USE,"tag is ""published without copyright notice"" but a caption slip pasted on the back hides part of the print, so absence of a notice is not shown"
+RS-015-015-P02,how_confirmed,"number 50 and ""TURBO"" on the side; three-body set","number 50 and ""TURBO"" on the side; three-body set; checked 23 Dec 2026: caption slip hides part of the back, so no-notice claim not proven",licence check recorded
+RS-015-015-P02,license,Public domain,Public domain (page tag: published without copyright notice),wording of the tag made clear
+RS-015-010-P01,description,Ex Chicago & North Western No. 9934 on the North Shore Scenic Railroad: one end and one long side,"Ex Chicago & North Western No. 9934, repainted as North Shore Scenic Railroad No. 9169 (page), on the North Shore Scenic Railroad: one end and one long side",page gives the present number
+RS-015-010-P03,description,Baltimore & Ohio RDC-2 No. 1960: one end and one side,RDC-2 shown as Baltimore & Ohio No. 1960 (built as B&O 6505; the page calls the number and paint a 2006 scheme not based on history): one end and one side,page says so
+RS-015-010,look 1 colors_and_lettering,"Mostly bare metal. No. 9934: green letter board with gold ""North Shore Scenic Railroad"", black and white striped ends (tourist railroad livery). No. 32: small black lettering. No. 1960: dark blue window band with gold lines and B&O dome emblem.","Mostly bare metal. No. 9934: green letter board with gold ""North Shore Scenic Railroad"", black and white striped ends (tourist railroad livery). No. 32: small black lettering. No. 1960 (2006 museum paint that the picture page calls not historically based; car was B&O 6505): dark blue window band with gold lines and B&O dome emblem.",museum paint never worn in service
+RS-015-011-P02,description,"Metro-North style car 1001 stored at Danbury, one end and one long side","Car 1001 (page: Metro-North and Connecticut DOT) stored at Danbury, one end and one long side",wording follows the page
+RS-015-012-P02,description,"Unlettered control trailer 2001 before service, cab end and side, behind a fence","Car 2001 (taken as the trailer from its number) without lettering before service, cab end and side, behind a fence","trailer identity is inferred, not on the page"
+RS-015-019-P01,how_confirmed,"""PENNSYLVANIA"" and 39 on the side; round end windows and window row of the type; found by a search for MP54","""PENNSYLVANIA"" and 39 on the side; round end windows and window row of the type; page description names it a PRR MP54 trailer",better proof on the page
+RS-015-020-P01,description,"Motor car end leaving the old Erie-Lackawanna tunnel near Hoboken, front with a little of the side","MU car end leaving the old Erie-Lackawanna tunnel near Hoboken, front with a little of the side",no number or pantograph visible; trailers in the pictures have the same kind of end
+RS-015-020-P02,how_confirmed,"""LACKAWANNA"" 2617 and ""ERIE LACKAWANNA"" on the letter boards; 2500-2600 numbers fit the motor car series","""LACKAWANNA"" 2617 and ""ERIE LACKAWANNA"" on the letter boards; the record gives No. 2505 as a motor car; number of the nearer car not readable",number series claim not in the record
+RS-015-027-P01,how_confirmed,number 201 on the end; page names it Silverliner II,number 201 on the end; page title names it Silverliner II; page text says the train mixes Silverliner II and III cars,page text
+RS-015-028-P02,how_confirmed,"number 421 on the side; found under Silverliner IV; same fluting, windows and roof box as P01","number 421 on the side; page names only SEPTA 421, class judged from same fluting, windows and roof box as P01",page does not name the class
+RS-015-035-P02,how_confirmed,"page names it Brill ""Bullet"" 203; route number 3 on the roof; third rail beside the track as in the record","page names it Brill ""Bullet"" 203; 3 on the roof is the last digit of 203 (car 208 shows 8); third rail beside the track as in the record","P03 shows 8 on No. 208, so it is not a route number"
+RS-015-001,look 2 wheel_sizes_and_spacing,drawing: front truck wheelbase 9 ft 5 in with one 42 in driving wheelset and one 33 in; rear truck 7 ft 0 in with 33 in wheels; 29 ft 4 in between truck centers,drawing: front truck wheelbase 9 ft 5 in with one 42 in wheelset and one 33 in; rear truck 7 ft 0 in with 33 in wheels; 29 ft 4 in between truck centers,drawing does not label the driving wheels
+RS-015-001,look 2 moving_parts,Engine sits on the front truck and drives the larger wheelset.,,drive not shown in the pictures and not in the record
+RS-015-001,look 2 load_carried,passengers; some cars had a baggage section,passengers,baggage section not visible and not in the record
+RS-015-003,look 1 colors_and_lettering,"Grey-green body, road name in a long pointed panel above the windows, number in a small diamond; black and white chevron stripes on the front. Late-life paint, faded film: not evidence for the Great Northern colors.","Grey-green body, road name in a long pointed panel above the windows, number in a small six-sided panel; black and white chevron stripes on the front. Late-life paint, faded film: not evidence for the Great Northern colors.",shape seen
+RS-015-009,look 1 lights_and_couplers,Round headlight low between the two intakes.,Round headlight at the top between the two intakes.,position seen
+RS-015-015,look 1 windows_and_doors,Four plus three slanted dome windows each side; small narrow upright windows with rounded corners along the low passenger bodies; one oval window; mesh air grilles and large flush hatches beside the engines.,"Slanted dome windows in two groups: four plus three on the left side, five plus three on the right side of No. 50; small narrow upright windows with rounded corners along the low passenger bodies; one oval window; mesh air grilles and large flush hatches beside the engines.",counted in P01 and P02
+RS-015-019,look 1 windows_and_doors,Row of about fifteen closely spaced upright windows; one door opening at each corner.,Row of about fifteen to seventeen closely spaced upright windows; one door opening at each corner.,counted again
+RS-015-024,look 2 colors_and_lettering,"Flaking orange over red-brown rust, trace of ""Chicago South Shore"" on the letter board.","Flaking orange over red-brown rust, traces of old lettering (Chicago...) on the letter board.",only part is readable
+RS-015-026,look 1 cab_shape,"Three wide curved-set windscreen panes across the front, steering-type control wheel visible inside.","Three wide curved-set windscreen panes across the front, a hand wheel visible inside.",purpose of the wheel not known
+RS-015-034,look 1 chimney_domes_or_roof_gear,Slatted grilles across the power car roof; smooth blue roof panels on the cars; pantograph folded and not visible.,Slatted grilles across the power car roof; smooth blue roof panels on the cars; pantograph not visible.,position cannot be seen

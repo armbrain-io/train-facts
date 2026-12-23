@@ -4,3 +4,217 @@
 
 - Fan and shop sites are not cited.
 - Self-propelled cars and multiple units, including electric ones and complete power-car trainsets such as the early streamliners, belong here.
+
+## Checking (2026-12-23 00:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-15-check.csv. No record was removed.
+- RS-015-018 was not used; RS-015-036 was dropped before checking.
+- Records 002, 004, 021 and 022 have no picture; 008 and 026 have none that may be reused.
+
+## Calls and gaps by record
+
+- RS-015-001: Dimensions are for the 70-ft V&T car only; a 55-ft size was also sold.
+- RS-015-001: Museum car's drive is now diesel-hydraulic, not original.
+- RS-015-001: National Register form and museum page disagree on the last run (Oct 31 / September 1945); both kept.
+- RS-015-001: searched, none found: front, rear, cab
+- RS-015-001 (pictures): The PD photo of Southern Pacific McKeen by Trainiac (Commons, 2018) is a scale model and was not used.
+- RS-015-001 (pictures): Side stated for P01 and P02 from the wedge front end.
+- RS-015-002: THIN RECORD: no openly readable source gave dimensions of the larger railroad type; the 1911-1913 Electric Railway Journal scans (libraryarchives.metro.net) failed to load.
+- RS-015-002: The 28-ft car was described as useful to trolley lines; its figures are labelled so.
+- RS-015-002: The scan's text layer is poor (e.g. 'in.' read as 'M.', 'H.P.' as 'M.P.'); wheel and wheelbase figures were unreadable and left out. Checker should view the page image.
+- RS-015-002: The reliability remark is about gas-electric cars before EMC in general, not GE by name.
+- RS-015-002: Checker: passage reads 'Two of these tanks are provided. each of 35 gallons capacity.'; quote cut before the odd full stop, 35 gallons is in the next words.
+- RS-015-002: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-015-002 (pictures): Three Wikimedia Commons searches gave no confirmed General Electric gas-electric car. The nearest find, a 1906 Electric Railway Review cut, shows a Strang car (another maker) and was not used.
+- RS-015-002 (pictures): No build note: nothing was seen that could support one.
+- RS-015-003: Two example cars given because the type came in many sizes; each value is labelled.
+- RS-015-003: M-35's listed engine is 'Roiline', a possible later engine, so no power taken from it.
+- RS-015-003: trains.com calls GN 2313 the 13th car, ASME the 30th production car; ASME kept.
+- RS-015-003: searched, none found: front, rear, cab, interior, drawing
+- RS-015-003 (pictures): License template on the page says the Roger Puta collection passed to a named heir who released it to the public domain, with a permission ticket held by Wikimedia (read 23 Dec 2026), so the picture is OK.
+- RS-015-003 (pictures): Side read from the front end: front at the viewer's right.
+- RS-015-003 (pictures): Santa Fe M-160 (SMU pictures, no restrictions) turned up but its maker is not stated as Electro-Motive, so it was left out.
+- RS-015-004: Narrowed from 'Brill gas/gas-electric car' to the Model 55, the only Brill type with a good open source; Brill's gas-electric cars are different vehicles.
+- RS-015-004: 1927 is this car's build date; the model's first year was not found and the field says so.
+- RS-015-004: Survivor location is from the 1997 nomination, not rechecked.
+- RS-015-004: The form's text layer reads '29,000 Ibs' for 'lbs'.
+- RS-015-004: The second NPS file is photographs (no readable text).
+- RS-015-004: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-015-004 (pictures): Two Wikimedia Commons searches found no picture of The Cardinal or another US Model 55. The one hit, South Australian Railways Brill 55 class cars in Adelaide in 1962 (CC BY 3.0), was not opened: it is not the car or railroad in the record. No build note: nothing seen.
+- RS-015-005: Each Goose differs; dimensions are labelled by number.
+- RS-015-005: The National Register file says No. 1 of June 1931 was the second car to bear the number.
+- RS-015-005: The No. 2 form refers to 'Motor Number 6' in places; an error in the form.
+- RS-015-005: searched, none found: rear, cab, interior, drawing
+- RS-015-005 (pictures): Sides stated from the bonnet end.
+- RS-015-006: PBS says scrapped 1940; Union Pacific and trains.com point to 1941-42; UP kept in the row.
+- RS-015-006: Price and exact length found only on Wikipedia; trains.com prints '204 long' with no unit.
+- RS-015-006: The UP sheet's main subject is a later coach named City of Salina; the quoted lines are its history of the 1934 set.
+- RS-015-006: 'articulated' tag rests on Wikipedia's Jacobs-truck note.
+- RS-015-006: searched, none found: rear, cab
+- RS-015-006 (pictures): Brochure pictures are tagged public domain as published without notice; both sides are shown on the page.
+- RS-015-006 (pictures): Left side stated from the front end at the viewer's left.
+- RS-015-007: No total seat count or price in the source opened.
+- RS-015-007: ASME brochure is old; the museum is now named Griffin Museum of Science and Industry and its page was not opened.
+- RS-015-007: searched, none found: rear, cab, interior, drawing
+- RS-015-007 (pictures): Several public-domain railroad postcards and brochures of 1934-1937 also exist on Commons; not opened.
+- RS-015-007 (pictures): Sides stated from the front end at the viewer's left.
+- RS-015-008: Retirement date, fuel and fixed-set drawback found only on Wikipedia.
+- RS-015-008: Renamed Miss Lou in 1947 and moved to the New Orleans-Jackson run (Living New Deal).
+- RS-015-008: The Coach Yard model flyer has seat counts by car but is a shop source: lead only.
+- RS-015-008: searched, none found: rear, cab, interior, drawing
+- RS-015-008 (pictures): Both pictures carry a "copyright not renewed" tag; the uploader names a renewal search but could not see the back of the print, name the photographer firmly or show it was published, so DO NOT USE.
+- RS-015-008 (pictures): Two CC BY-SA files posted by "In Memory of Jim Pate II" (one dated March 1936) do not show that the poster held the rights; not used, not opened.
+- RS-015-008 (pictures): Sides stated from the nose end.
+- RS-015-009: Railroad names are from the train's joint ownership; the quote says 'the railroads'. Checker may want a fuller quote from the same form.
+- RS-015-009: The 120 mph figure is a speedometer dial range, not a speed, so left out.
+- RS-015-009: The form puts the train at Lincoln, New Hampshire; a later move to Conway was planned, present place not confirmed.
+- RS-015-009: Checker: the architects sentence is about the interior color scheme; the state form still lists New Hampshire DOT as owner, the 2025 article is newer.
+- RS-015-009: searched, none found: rear, cab, interior, drawing
+- RS-015-009 (pictures): P01: the tag gives no author or source, so DO NOT USE.
+- RS-015-009 (pictures): Sides stated from the front end.
+- RS-015-010: Railroad quote is weak: the C&NW identity is the page's heading, not in the quoted spec line; checker should confirm the title.
+- RS-015-010: The two sources disagree on top speed; both kept.
+- RS-015-010: Count of 398 matches in trains.com and the Tennessee museum page.
+- RS-015-010: searched, none found: cab, interior, drawing
+- RS-015-010 (pictures): The cars run either way, so sides are not named.
+- RS-015-010 (pictures): Interior sign and brake gauge close-ups of No. 32 by DanTD (CC BY-SA 4.0) also exist; one was opened and shows only a stenciled warning, so it was not listed.
+- RS-015-011: trains.com article is undated, so 'still in service today' may be old.
+- RS-015-011: Length and weight not found in an opened source.
+- RS-015-011: The 1979 FRA system review for the SPV2000 (trid.trb.org/view/155955) could not be opened: robots file unreachable.
+- RS-015-011: searched, none found: cab, interior, drawing
+- RS-015-011 (pictures): P03 gives a public-domain tag but the search result does not show who released it, so it is marked DO NOT USE.
+- RS-015-011 (pictures): Sides not named: the cars run either way.
+- RS-015-012: A bilevel version (188 seats, 89 ft, 19 ft 9 1/2 in high) is in the same brochure; it is a different vehicle and not entered.
+- RS-015-012: Brochure copy is hosted on a private Alaska Railroad history site, but the document is the maker's own.
+- RS-015-012: Total built rests on Wikipedia.
+- RS-015-012: A Wikipedia price of $4 million per car was left out: context unclear.
+- RS-015-012: searched, none found: cab, drawing
+- RS-015-012 (pictures): Car 2001 is taken as the trailer from its number series; the record says three powered cars and one trailer.
+- RS-015-013: 2010 contract: Metro says '18 DMUs', Railway Journal '18 two-car dmus'; later reports say SMART took 14 cars at first. Only Metro's wording kept.
+- RS-015-013: The first Toronto car was due earlier than SMART's; its delivery date was not found.
+- RS-015-013: First_built quote names only the place and day; the page is dated April 7, 2015.
+- RS-015-013: SMART later bought four more cars (Metro article 732195, not opened).
+- RS-015-013: searched, none found: cab, interior, drawing
+- RS-015-013 (pictures): Only SMART cars were looked at; the Toronto cars have a different livery and nose and were not searched.
+- RS-015-014: Metro in 2017 said 81 mph maximum; the maker's sheet says 79 mph (130 kph); maker's figure kept.
+- RS-015-014: Stadler's sheet gives service start as December 2019, other reports January 2019; not entered in the row.
+- RS-015-014: The $106 million contract may include items beyond the trains.
+- RS-015-014: Checker: article dated October 11, 2017 gives the year; its body says 'introduced', its headline 'unveil'.
+- RS-015-014: searched, none found: cab, drawing
+- RS-015-014 (pictures): Sides not named: cab at both ends.
+- RS-015-015: Length and weight are only for the Canadian seven-car sets (Wikipedia).
+- RS-015-015: Sikorsky archive says US service began 1968; Amtrak and GAO say April 1969.
+- RS-015-015: GAO says trains ran at about 100 mph in service; Amtrak says the limit was 125 mph; the limit is kept.
+- RS-015-015: 'articulated' tag from single-axle guided trucks shared by cars; checker may drop.
+- RS-015-015: searched, none found: cab, interior, drawing
+- RS-015-015 (pictures): P02: 1971 press print tagged as published without copyright notice; the page links front and back scans.
+- RS-015-015 (pictures): P03: a 1969 publicity print posted under CC BY-SA by a Commons user who does not show ownership, so DO NOT USE.
+- RS-015-015 (pictures): Sides stated from the nose of the leading car.
+- RS-015-016: Dimensions, weight, power, seats and total built rest on Wikipedia; no federal report opened gave them.
+- RS-015-016: A 1977 federal report gives 157 mph reached by Budd's four separate test cars, which are different vehicles; not entered.
+- RS-015-016: searched, none found: cab, interior, drawing
+- RS-015-016 (pictures): Museum car at Strasburg (Klaus Nahr, CC BY-SA 2.0) is mostly hidden behind a caboose in the picture opened, so it was left out.
+- RS-015-016 (pictures): P03: the page license template says the collection passed to a named heir who released it, with a Wikimedia permission ticket.
+- RS-015-017: WEAKEST SOURCING: almost every figure is from Wikipedia. Amtrak's history pages confirm the French ANF origin, October 1, 1973 introduction and 125 mph in summary, but gave no literal sentences.
+- RS-015-017: The later RTL sets by Rohr are a separate US-built type, not mixed in.
+- RS-015-017: A govinfo.gov 1974 hearing print and other scans failed to load.
+- RS-015-017: Checker: name, type, date and top speed now rest on Amtrak history pages; numbers built, price, power, length, seats, faults and retirement still rest on Wikipedia, whose text also gives 308 as the maximum capacity (296 in its fact box).
+- RS-015-017: searched, none found: interior, drawing
+- RS-015-017 (pictures): A public-domain National Archives picture of passengers in the car (NARA 556062, Charles O'Rear, 1974) also exists; not opened.
+- RS-015-017 (pictures): Right side stated because the car is marked F at the front end shown.
+- RS-015-019: Wikipedia and Seashore give slightly different lengths for different sub-classes; both kept.
+- RS-015-019: Wikipedia counts 487 PRR cars; the Tredyffrin Easttown Historical Society says the fleet reached 524 units by 1947. Both kept.
+- RS-015-019: The last-car date of 1980-81 comes from a literal Wikipedia sentence; its infobox gives 1981 for the Pennsylvania and 1972 for the Long Island, where the museum says 1971.
+- RS-015-019: Survivor date: the fetch tool served a stored copy with no date, so the date read (2026-12-23) is given.
+- RS-015-019: searched, none found: cab, drawing
+- RS-015-019 (pictures): Third-rail Long Island cars were not found with a confirmed free picture in this search.
+- RS-015-019 (pictures): Sides not named: cars run either way.
+- RS-015-020: Weights and top speeds differ between the Pacific Southwest Railway Museum and Wikipedia; both kept.
+- RS-015-020: The motor-car fleet is the record; trailers rebuilt from older cars are only counted.
+- RS-015-020: Wikipedia's count of 156 preserved cars is marked "citation needed" there, so it is not used.
+- RS-015-020: searched, none found: cab, interior, drawing
+- RS-015-020 (pictures): P02: License template on the page says the Roger Puta collection passed to a named heir who released it to the public domain, with a permission ticket held by Wikimedia (read 23 Dec 2026).
+- RS-015-021: Fleet size and voltage left blank: no acceptable opened page gives them for the 1926 cars. Wikipedia's 1,500 V DC figure is printed for the later Highliner cars only.
+- RS-015-021: Service began July 21, 1926 per Railway Age (not a row field).
+- RS-015-021: Survivor date: the fetch tool served a stored copy with no date, so the date read (2026-12-23) is given.
+- RS-015-021: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-015-021 (pictures): Two Wikimedia Commons searches (Illinois Central electric; Illinois Railway Museum) returned only the later double-deck cars and stations, not the 1926 cars. No build note: nothing seen.
+- RS-015-022: Chose the postwar ACMU fleet rather than the older New York Central MU cars, which would be a separate record.
+- RS-015-022: The 30 MP75 cars listed with them on Wikipedia are left out of the count here.
+- RS-015-022: Most dimensions rest on Wikipedia; no museum or railroad page with them was found.
+- RS-015-022: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-015-022 (pictures): Three Wikimedia Commons searches for ACMU cars and a partial listing (60 of 118 files) of the Danbury Railway Museum category showed no title naming an ACMU car. No build note: nothing seen.
+- RS-015-023: Number built, length, weight and speed left blank: only hobby pages were found for them.
+- RS-015-023: Survivor date: the fetch tool served a stored copy with no date, so the date read (2026-12-23) is given.
+- RS-015-023: searched, none found: front, cab, interior, drawing
+- RS-015-023 (pictures): Only one free picture was found, taken from a distance.
+- RS-015-024: Current and voltage left blank: no opened page printed them.
+- RS-015-024: The Park Service says the cars ran through 1982; Seashore says replacement came in 1983. The row says early 1980s and 1983.
+- RS-015-024: Survivor date: the fetch tool served a stored copy with no date, so the date read (2026-12-23) is given.
+- RS-015-024: searched, none found: cab, interior, drawing
+- RS-015-024 (pictures): Sides not named: cars run either way.
+- RS-015-025: The museum lists Westinghouse (WH) 1443B motors and Wikipedia lists GE 1443B; the row gives only the model number.
+- RS-015-025: Survivor date: the fetch tool served a stored copy with no date, so the date read (2026-12-23) is given.
+- RS-015-025: searched, none found: cab, interior, drawing
+- RS-015-025 (pictures): Postcard tagged public domain; the rights holder is the railroad named on the card.
+- RS-015-025 (pictures): Left side stated from the end nearest the viewer; the train is double-ended.
+- RS-015-026: Wikipedia says built 1929-1930; Seashore says 1930. The museum date is used.
+- RS-015-026: The 97 mph run is marked reputed, as the museum words it.
+- RS-015-026: The two lengths differ by 6 in; both kept.
+- RS-015-026: Survivor date: the fetch tool served a stored copy with no date, so the date read (2026-12-23) is given.
+- RS-015-026: searched, none found: rear, cab, interior, drawing
+- RS-015-026 (pictures): Both pictures carry a library statement of "no known copyright restrictions", which is not a public-domain statement, so DO NOT USE.
+- RS-015-026 (pictures): Right side stated from the front end at the viewer's right.
+- RS-015-027: One record covers three related builds as assigned; each value says which build it belongs to.
+- RS-015-027: A society journal says the Pennsylvania Railroad acquired 38 Budd-built Silverliners; the 59 is the count for both railroads.
+- RS-015-027: searched, none found: cab, interior, drawing
+- RS-015-027 (pictures): Only the Silverliner II was found and described; Silverliner I and III are not shown.
+- RS-015-027 (pictures): A 1974 National Archives picture of a SEPTA engineer at the controls (NARA 556771, public domain) was opened but the car type could not be confirmed, so it was left out.
+- RS-015-027 (pictures): P02: license template read 23 Dec 2026 (heir release, permission ticket).
+- RS-015-027 (pictures): Sides not named: cars run either way.
+- RS-015-028: Wikipedia prints 550 hp per car and a capacity of 155; the NTSB figures are used instead.
+- RS-015-028: Wikipedia dates delivery 1973-1976; FRA and NTSB say 1974-1976.
+- RS-015-028: The NTSB counts 229 at the February 2025 accident and 225 later in 2025.
+- RS-015-028: searched, none found: cab, interior, drawing
+- RS-015-028 (pictures): Sides not named: cars run either way.
+- RS-015-029: WHYY gives 109 seats for every SEPTA car; Wikipedia splits 107 and 109.
+- RS-015-029: No dated current fleet count was opened, so survivors_today is blank.
+- RS-015-029: Power left blank: not stated on any opened page.
+- RS-015-029: searched, none found: cab, interior, drawing
+- RS-015-029 (pictures): Sides not named: cars run either way; P01 description leaves open which end of the train is leading.
+- RS-015-030: Build years disagree: NJ Transit's fleet plan says 1976-1977, Wikipedia and Passenger Train Journal say 1977-1978.
+- RS-015-030: Passenger Train Journal prints 200 married pairs, but its own car numbers cover 200 cars; 200 cars in pairs is used.
+- RS-015-030: Wikipedia prints 124,500 lb for A and B cars; the operator's figures are used.
+- RS-015-030: searched, none found: cab, interior, drawing
+- RS-015-030 (pictures): Sides not named: cars run either way.
+- RS-015-031: Dimensions and speeds rest on Wikipedia; no MTA data sheet was found.
+- RS-015-031: The Engineer's page prints the order value without a clear date, so no year is given.
+- RS-015-031: searched, none found: cab, interior, drawing
+- RS-015-031 (pictures): Metro-North M7A cars wear other colors and were not looked at.
+- RS-015-031 (pictures): A CC0 picture of No. 7625 (Commons, Sept 2025, user Awesomerailfanning) was opened; it looks like a video frame and was left out.
+- RS-015-031 (pictures): Sides not named: cars run in pairs either way.
+- RS-015-032: Build years left blank: no opened page prints them; only the service start (March 1, 2011) and completion of the 405-car order (July 13, 2015, Wikipedia) are known.
+- RS-015-032: Wikipedia contradicts itself on fleet size (465 in the table, 471 in the text); both kept.
+- RS-015-032: Wikipedia prints 111 seats for the A car; Connecticut DOT prints 110. Both kept.
+- RS-015-032: The power line does not say whether eight motors is per car or per pair.
+- RS-015-032: searched, none found: cab, interior, drawing
+- RS-015-032 (pictures): Sides not named: cars run either way.
+- RS-015-033: Kept as a fixed trainset with a power car at each end, per the railcar notes.
+- RS-015-033: The $730 million covers more than the trainsets; the value says so.
+- RS-015-033: searched, none found: cab, interior, drawing
+- RS-015-033 (pictures): P01 side: the train runs toward the camera and its long side is at the viewer's left, so it is the train's right side.
+- RS-015-034: Railway Gazette gives service speed as up to 255 km/h; Railfan & Railroad gives 160 mph.
+- RS-015-034: Length is printed as decimal feet and converted as such.
+- RS-015-034: Order price left blank: no opened page prints it for the trainsets.
+- RS-015-034: searched, none found: cab, drawing
+- RS-015-034 (pictures): Left side stated from the nose at the viewer's left.
+- RS-015-035: The brief called this the 'Indian Valley / Bamberger Bullet'. No source ties the cars to an Indian Valley line, so the record is named for Brill and covers both groups.
+- RS-015-035: The January 1992 Railfan & Railroad article (John Smatlak) was read as a scan on utahrails.net, a hobby site; only facts no museum page gives rest on it.
+- RS-015-035: Wikipedia's 'number built: 11' conflicts with the ten plus five in the magazine; not used.
+- RS-015-035: The hobby roster gives the FJ&G cars as 46 ft 11 in, while 55 ft 2 in less 9 ft 3 in is 45 ft 11 in; no FJ&G length is asserted beyond the magazine's difference.
+- RS-015-035: Survivor date: the fetch tool served a stored copy with no date, so the date read (2026-12-23) is given.
+- RS-015-035: searched, none found: cab, interior, drawing
+- RS-015-035 (pictures): The FJ&G and Bamberger cars were not found in this search.
+- RS-015-035 (pictures): P03: license template read 23 Dec 2026 (heir release, permission ticket).
+- RS-015-035 (pictures): Sides not named: cars run either way.
+- RS-015-036: dropped. Brightline Siemens Venture trainset: made up of two separate Charger locomotives, one on each end, and four coaches (https://www.trains.com/trn/news-reviews/brightline-siemens-mobility-showcase-newest-trainsets-for-orlando-expansion), so it is not a railcar or multiple unit; skipped as instructed.
