@@ -3,3 +3,174 @@
 ## Setup (2026-12-23 23:52 CST)
 
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-24 02:09 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-20-check.csv. No record was removed.
+- Many of these types have no picture that may be reused.
+
+## Calls and gaps by record
+
+- RS-020-001: first_built is the 1835 given by The Canadian Encyclopedia; the railway opened in July 1836.
+- RS-020-001: The Canadian Encyclopedia gives 5 1/2 t against Canadian Rail's 12,563 lb; the two are close and only the printed pounds figure is used.
+- RS-020-001: The replica at the Railway Centenary is not used for any dimension.
+- RS-020-001: Track gauge, retirement and final fate were not found.
+- RS-020-001: searched, none found: right side, front, cab, drawing
+- RS-020-002: Wheel arrangement, gauge, weight and speed come from the Wikipedia infobox because no museum or archive page found gave them.
+- RS-020-002: Wikipedia says retired 1885; the museum says 1883, which is used.
+- RS-020-002: Two other Hackworth engines, Hercules and John Buddle, came with it; number_built left empty.
+- RS-020-002: searched, none found: left side, right side, front, cab, drawing
+- RS-020-003: The two articles are by the same society: one gives 29 tons without tender and scrapping in 1881, the other almost 30 tons and scrapping around 1880.
+- RS-020-003: The works built 23 locomotives in all; that is the maker's total, not a class, so number_built is empty.
+- RS-020-003: Dictionary of Canadian Biography page returned a database error.
+- RS-020-003: searched, none found: left side, right side, front, cab, drawing
+- RS-020-003 (pictures): Only picture found has no known author.
+- RS-020-004: Birkenhead chosen over Kingston because the source material covers it; no dimensions for Kingston-built engines were found.
+- RS-020-004: Canadian Rail 141 (1963) says about sixty were built and that the design began as 2-4-0; Canadian Rail 514 (2006) says fifty and 2-2-2. Both are kept.
+- RS-020-004: The last-one-built statement (No. 70, May 1856) clashes with service entry to late 1857, so last_built is empty.
+- RS-020-004: Engine weights in the 1858 roster are garbled in the scan text and were not used.
+- RS-020-004: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-020-004 (pictures): Commons title searches (24 Dec 2026) found no picture of this type.
+- RS-020-005: Second-hand prices ($5,800 to the CPR in 1882, $1,000 to the lumber company in 1897) are not a price new, so price_new is empty.
+- RS-020-005: survivors_today left empty: the engine was returned to Winnipeg, but the Manitoba Historical Society says the Winnipeg Railway Museum closed on 31 December 2021 and no current page confirming its location was found.
+- RS-020-005: Wikipedia gives 57 in drivers and 15 x 24 in cylinders; no row field, not cited.
+- RS-020-005: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-020-005 (pictures): Two other old views on Commons also have unknown authors.
+- RS-020-006: D10 chosen over D4 because it has more sources.
+- RS-020-006: First and last building years were not found on a citable page, so those fields are empty. The class total is the museum figure of over 500.
+- RS-020-006: Ingenium holds a D-10g of 1911 (object 1967.0009.001) and No. 1095 stands in Kingston; no page with a literal survivor statement was found, so survivors_today is empty.
+- RS-020-006: searched, none found: right side, front, cab, drawing
+- RS-020-007: Weight, pulling force and tender figures are for No. 2317, subclass G-3-c, not the whole class.
+- RS-020-007: The nps.gov copy of this study now opens a general programme page, so the npshistory.com copy is cited.
+- RS-020-007: last_built is the latest dated engine found, not proof that no later one was built.
+- RS-020-007: Total engine weight was not found; the figure given is on the driving wheels only.
+- RS-020-007: survivors_today empty: the study shows No. 2317 at Steamtown, but no page with a current date was opened.
+- RS-020-007: searched, none found: left side, right side, front, cab, drawing
+- RS-020-008: The class total of 102 is the museum figure; the study text is damaged for the G-5-d count.
+- RS-020-008: Weight, force and tender figures are for No. 1293, subclass G-5-d.
+- RS-020-008: The source text varies between Bower and Bowen; Canadian Rail and other sources use H.B. Bowen.
+- RS-020-008: Total engine weight was not found.
+- RS-020-008: searched, none found: left side, right side, front, cab, drawing
+- RS-020-008 (pictures): A view of 1246 was left out: no number readable.
+- RS-020-009: The record covers the whole H1 class; the Royal Hudsons proper are Nos. 2820-2864 (Ingenium) while the Park Service study applies the name to H-1-d. Both noted.
+- RS-020-009: The society page misprints the metric pulling force and the oil capacity; the oil figure is not used.
+- RS-020-009: Pulling force differs by subclass; both kept.
+- RS-020-009: searched, none found: left side, front, cab, drawing
+- RS-020-010: F1a and F2a share one record as assigned; every size figure says which class it is.
+- RS-020-010: Sources differ on F1a dates: 1937-1938 (Canadian Rail) or 1937 for the series and March 1938 for No. 2929 (Park Service study).
+- RS-020-010: Canadian Rail 594 also prints 3000-3005 once; 3000-3004 is used because it matches the count of five.
+- RS-020-010: All F2a were scrapped (Canadian Rail 594); the date was not given. F1a No. 2929 was bought by Steamtown's founder in 1959.
+- RS-020-010: searched, none found: left side, right side, front, cab, drawing
+- RS-020-011: Weight, gauge, pulling force and the 1959 date come from Wikipedia; the Canadian Rail table with the weight is garbled in its scan text.
+- RS-020-011: Heritage Park's own retirement line has a printing slip (1050s), so it is not quoted.
+- RS-020-011: searched, none found: left side, right side, front, cab, drawing
+- RS-020-012: First and last building years and the class total were not found on a citable page, so they are empty; dated examples found are 1943 (P-2-h) and 1944 (P-2-j No. 5439).
+- RS-020-012: The 339 comes from Table I of Canadian Rail 306, Engine weight column in thousands of pounds; the scan text is ragged but the row reads clearly.
+- RS-020-012: A stored No. 5361 at Toronto is mentioned in a 1974 issue; its present place was not checked.
+- RS-020-012: searched, none found: left side, right side, rear, cab, drawing
+- RS-020-013: Most sizes come from Wikipedia because the railway's own 1947 class list could not be opened.
+- RS-020-013: Wikipedia also says the engines began as class N3 in 1909 and dates No. 3651 to 1910, which conflicts with 1912-1914.
+- RS-020-013: The page prints the length with no statement of whether the tender is included.
+- RS-020-013: searched, none found: left side, right side, front, cab, drawing
+- RS-020-014: V5 chosen over V4 because an archive record exists for it; no citable page on V4 was found.
+- RS-020-014: Thin record: weight, number built and retirement were found only on hobby sites, which this batch does not cite. Cylinders are 25 x 30 in the archive record.
+- RS-020-014: first_built is the date of No. 6600; it is taken as the first of the class only from its number, which no source states.
+- RS-020-014: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-020-014 (pictures): Commons title searches (24 Dec 2026) found no picture of this type.
+- RS-020-019: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-019: The figure of 203 covers all CN and Grand Trunk Western Northerns (U-2, U-3 and U-4), not U-2 alone.
+- RS-020-019: Weights differ by sub-class: 385,590 lb (U-2-a, Canadian Rail table) and 399,600 lb (6218, U-2-g, marker). The Canadian Rail table is poor OCR; check against the page image.
+- RS-020-019: Tender figures: 20 tons and 11,300 gal are from the 1927 order, 18 tons and 11,600 gal are 6218.
+- RS-020-019: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-019: searched, none found: left side, front, cab, drawing
+- RS-020-020: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-020: Two museum pages by the same museum call the engine semi-streamlined and fully streamlined; both kept out of the name.
+- RS-020-020: The museum's length of 28.5 m is marked by the museum as a storage size, so it is not used.
+- RS-020-020: Canadian Rail table is OCR; the driver figure is garbled there and was left out.
+- RS-020-020: Not the same as the filed Grand Trunk Western U-4-b.
+- RS-020-020: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-020: searched, none found: left side, front, cab, drawing
+- RS-020-021: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-021: The St. Thomas museum's engine is really 5703, renumbered 5700 in 1960.
+- RS-020-021: Weight given is engine and tender loaded together.
+- RS-020-021: The museum does not say which gallon the 14,000 gallons are, so no metric conversion.
+- RS-020-021: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-021: searched, none found: left side, right side, front, cab, drawing
+- RS-020-022: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-022: Wikipedia used only because no better openable page was found for these facts.
+- RS-020-022: The City of Windsor says 5588 was built by Montreal Locomotive Works in 1911; the Wikipedia table lists 5578-5596 as Grand Trunk shops engines. Both makers are in the row.
+- RS-020-022: Wikipedia text says all 70 were built for the Grand Trunk, its own table marks 15 (MLW, 1911) as built for the Grand Trunk Pacific.
+- RS-020-022: searched, none found: left side, front, cab, drawing
+- RS-020-023: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-023: The Steamtown study was opened at npshistory.com, a separate public library of park documents, because the old nps.gov address now shows only a general programme page (moved, not blocked).
+- RS-020-023: The Steamtown study gives 1918 in its table and 1919 in its text for 5288; the museum in Tennessee and the guide say 1919.
+- RS-020-023: The study prints 268,000 lb as weight on drivers, 'also reported as 174,000'; the guide prints 268,000 simply as weight. Treated as unresolved.
+- RS-020-023: The study does not say which gallon; no metric conversion.
+- RS-020-023: No total for the whole J-7 class was found; 15 is the J-7-b group.
+- RS-020-023: searched, none found: right side, three-quarter, cab, drawing
+- RS-020-024: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-024: Wikipedia used only because no better openable page was found for these facts.
+- RS-020-024: The 53,000 lbf tractive effort is Wikipedia's figure for the whole S group, not S-2 alone.
+- RS-020-024: Table rows were returned by the fetch tool with cell dividers; compare cell by cell.
+- RS-020-024: No total for S-2 is printed; the three sub-class counts are kept separate and not added up.
+- RS-020-024: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-020-024 (pictures): Commons title searches (24 Dec 2026) found no picture of this type.
+- RS-020-025: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-025: The issue's specification table was past the end of the text the tool returned; weight and power left empty.
+- RS-020-025: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-020-025 (pictures): Commons title searches (24 Dec 2026) found no picture of this type.
+- RS-020-026: Wikipedia used only because no better openable page was found for these facts. Every fact in this record rests on Wikipedia, so treat it as weaker than the others.
+- RS-020-026: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-026: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-020-026 (pictures): A file titled CN 2601 shows a modern diesel and was left out.
+- RS-020-027: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-027: Wikipedia used only because no better openable page was found for these facts. (Used for the class dates, total and survivor list.)
+- RS-020-027: The railway's page prints the class as '0-18-a' with a zero.
+- RS-020-027: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-027: searched, none found: left side, right side, three-quarter, cab, drawing
+- RS-020-028: No openable, citable source was found for an Intercolonial 4-6-0 or 2-8-0 class (searched Ingenium and Canadian Rail 211, 464, 482, 483, 486), so the documented Intercolonial 0-6-0 No. 7260 is recorded instead.
+- RS-020-028: CTV gives a weight of 104 tons but without a clean literal quote, so it was left out.
+- RS-020-028: CTV says it switched at Middleton; Railfan says most of its career was at Bridgewater. Both kept.
+- RS-020-028: The record covers one surviving engine; class size was not found.
+- RS-020-028: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-028: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-028: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-020-028 (pictures): Commons title searches (24 Dec 2026) found no picture of this type.
+- RS-020-029: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-029: The town page's 70 ft figure has no clear meaning (engine or total), so length was left empty.
+- RS-020-029: Gallon type not stated; no metric conversion.
+- RS-020-029: Class size not found; facts are for engine 158/758/701.
+- RS-020-029: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-029: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-020-029 (pictures): Commons title searches (24 Dec 2026) found no picture of this type.
+- RS-020-030: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-030: The railway's older 2-8-2s (57-59) are not included; the same issue gives two dates for No. 58 (1920 and 1927).
+- RS-020-030: No weight, power or size figures were found on a citable page.
+- RS-020-030: The caption text reads 'one the last new' (word missing in the original).
+- RS-020-030: searched, none found: left side, right side, front, cab, drawing
+- RS-020-030 (pictures): A second delivery view, of No. 160, has an unknown author and was not listed.
+- RS-020-031: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-031: Newfoundland was outside Canada until 1949; filed under Canada because the engines became Canadian National.
+- RS-020-031: The Canadian Rail 1985 roster is poor OCR; only clear lines are used.
+- RS-020-031: Class size not printed as a number on the pages opened; left empty.
+- RS-020-031: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-031: searched, none found: left side, right side, front, cab, drawing
+- RS-020-031 (pictures): Only a model was found, so no build notes were written.
+- RS-020-032: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-032: Wikipedia used only because no better openable page was found for these facts.
+- RS-020-032: The railway runs through Alaska, British Columbia and Yukon; engines were built in the United States. Filed under Canada as asked.
+- RS-020-032: Hobby sites on the White Pass (wpyphotos.com, whitepassfan.net) were not cited.
+- RS-020-032: Tractive effort is 25,200 lbf for No. 73 and 25,179 lbf for No. 70.
+- RS-020-032: searched, none found: right side, front, cab, drawing
+- RS-020-033: Thin record: the museum photo record is the only citable page found.
+- RS-020-033: The caption calls it '#1250' and the title 'no. 2'; 1250 is probably the builder's number, but the page does not say so.
+- RS-020-033: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-033: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-020-033 (pictures): Commons title searches (24 Dec 2026) found no picture of this type.
+- RS-020-034: Climax and Shay are both already filed (batch 10), so this Canadian-built British Columbia logging engine was chosen instead.
+- RS-020-034: WebFetch returned quotes in pieces of under 125 characters; long sentences are quoted in part.
+- RS-020-034: Wikipedia used only because no better openable page was found for these facts.
+- RS-020-034: Wikipedia's builder number 65377 differs from 65337 in Turner's 1981 article; number left out.
+- RS-020-034: CBC says it was built wood-fired and still ran in 2023; Wikipedia lists later 2024 news of a halt for a safety review and also marks it 'Operational'. Present status needs a fresh check.
+- RS-020-034: Page was served as a stored copy with no retrieval date; survivor facts are as read on 2026-12-24.
+- RS-020-034: searched, none found: left side, right side, front, cab, drawing
