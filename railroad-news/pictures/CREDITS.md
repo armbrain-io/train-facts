@@ -1340,6 +1340,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: S. A. Howland, Steamboat Disasters and Railroad Accidents in the United States, 1840, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Suffolk_accident.jpg>
   - Saved as: files/19-002-P1 (stories 19-002)
+- **Toronto's first Union Station.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William Armstrong, 1859, Toronto Public Library, JRR 291, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Toronto%27s_first_Union_Station.jpg>
+  - Saved as: files/191-004-P1 (stories 191-004)
+- **Original Union Station in Toronto.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, City of Toronto Archives, Fonds 2008, Series 79, Item 236, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Original_Union_Station_in_Toronto.jpg>
+  - Saved as: files/191-005-P1 (stories 191-005, 191-007)
+- **North Toronto station, July 7 2025 (01).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dillan Payne
+  - Credit line: Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:North_Toronto_station,_July_7_2025_(01).jpg>
+  - Saved as: files/191-008-P1 (stories 191-008)
+- **Prince of Wales at the official opening of Union Station.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, City of Toronto Archives, Fonds 1266, Item 11128, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Prince_of_Wales_at_the_official_opening_of_Union_Station.jpg>
+  - Saved as: files/191-009-P1 (stories 191-009)
+- **John Street Roundhouse (Canadian Pacific) National Historic Site of Canada -turntable.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Oaktree b
+  - Credit line: Oaktree b, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:John_Street_Roundhouse_(Canadian_Pacific)_National_Historic_Site_of_Canada_-turntable.jpg>
+  - Saved as: files/191-010-P1 (stories 191-010)
+- **Lakeshore West GO Train Westbound.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: GTD Aquitaine, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lakeshore_West_GO_Train_Westbound.jpg>
+  - Saved as: files/191-011-P1 (stories 191-011)
+- **Southwold Railway Luggage Van (geograph 2989797).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Roger Jones
+  - Credit line: Roger Jones / Southwold Railway Luggage Van / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southwold_Railway_Luggage_Van_(geograph_2989797).jpg>
+  - Saved as: files/191-015-P1 (stories 191-015)
 - **Daddylonglegs poster.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1412,12 +1454,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stephen Craven / Cheddleton station, south end / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cheddleton_station,_south_end_geograph-2761119-by-Stephen-Craven.jpg>
   - Saved as: files/192-036-P1 (stories 192-036)
+- **Mount Pleasant Eastbound.jpg**
+  - License: CC BY 2.0
+  - Rights holder: kitmasterbloke
+  - Credit line: kitmasterbloke, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mount_Pleasant_Eastbound.jpg>
+  - Saved as: files/192-039-P1 (stories 192-039)
+- **Romney, Hythe and Dymchurch Railway No. 5 "Hercules" at Hythe station - October 2023.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Alan King, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Romney,_Hythe_and_Dymchurch_Railway_No._5_%22Hercules%22_at_Hythe_station_-_October_2023.jpg>
+  - Saved as: files/193-006-P1 (stories 193-006)
 - **Typhoon departs Dungeness on The Romney, Hythe and Dymchurch Railway in April 1996.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: The Basingstoker
   - Credit line: The Basingstoker (slide by Terry Foulger), CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Typhoon_departs_Dungeness_on_The_Romney,_Hythe_and_Dymchurch_Railway_in_April_1996.jpg>
   - Saved as: files/193-007-P1 (stories 193-007)
+- **'River Mite' at Dalegarth (25177997772).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Peter Trimming
+  - Credit line: Peter Trimming, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%27River_Mite%27_at_Dalegarth_(25177997772).jpg>
+  - Saved as: files/193-008-P1 (stories 193-008)
 - **Haverthwaite Steam Railway loco arriving at Lakeside Windermere - geograph.org.uk - 290826.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Alan Pennington
