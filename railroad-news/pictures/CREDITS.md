@@ -7094,6 +7094,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: EquatorialSky2, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_platforms_and_lines_at_the_Tanjong_Pagar_Railway_Station_(1).jpg>
   - Saved as: files/74-018-P1 (stories 74-018)
+- **Trein op de houten spoorbrug bij km. 155 tussen Tampi en Hintoku in de Birma-Siamspoorweg in Siam, KITLV 25518.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Unknown photographer, Leiden University Libraries (KITLV)
+  - Credit line: Unknown photographer, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trein_op_de_houten_spoorbrug_bij_km._155_tussen_Tampi_en_Hintoku_in_de_Birma-Siamspoorweg_in_Siam,_KITLV_25518.tiff>
+  - Saved as: files/75-002-P1 (stories 75-002)
+- **Tamils aan het werk bij de aanleg van de Birma-Siam-spoorweg, KITLV 34853.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Unknown photographer, Leiden University Libraries (KITLV)
+  - Credit line: Unknown photographer, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tamils_aan_het_werk_bij_de_aanleg_van_de_Birma-Siam-spoorweg,_KITLV_34853.tiff>
+  - Saved as: files/75-002-P2 (stories 75-002)
+- **Nam Tok Sai Yok Noi Railway Station.JPG**
+  - License: Public domain
+  - Rights holder: Ananda
+  - Credit line: Ananda, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nam_Tok_Sai_Yok_Noi_Railway_Station.JPG>
+  - Saved as: files/75-005-P1 (stories 75-005)
+- **THAI RAILWAYS KRUPPS BUILT LOCO HAULED NAM TOK BOUND TRAIN AT KANCHANABURI THAILAND JAN 2013 (8515939684).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: calflier001
+  - Credit line: calflier001, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:THAI_RAILWAYS_KRUPPS_BUILT_LOCO_HAULED_NAM_TOK_BOUND_TRAIN_AT_KANCHANABURI_THAILAND_JAN_2013_(8515939684).jpg>
+  - Saved as: files/75-005-P2 (stories 75-005)
+- **Vinh Railway Station 2012 - panoramio.jpg**
+  - License: CC BY 3.0
+  - Rights holder: 黃逸樂 (Panoramio)
+  - Credit line: 黃逸樂 (Panoramio), CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vinh_Railway_Station_2012_-_panoramio.jpg>
+  - Saved as: files/75-006-P1 (stories 75-006, 75-009)
+- **Ga Nha Trang, Khánh Hòa.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Nguyễn Đông Sơn
+  - Credit line: Nguyễn Đông Sơn, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ga_Nha_Trang,_Khánh_Hòa.JPG>
+  - Saved as: files/75-008-P1 (stories 75-008)
+- **Ga Đông Hà (08h56 - 02.09.2026).jpg**
+  - License: CC BY 4.0
+  - Rights holder: Nguyenbaotrung725
+  - Credit line: Nguyenbaotrung725, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ga_Đông_Hà_(08h56_-_02.09.2026).jpg>
+  - Saved as: files/75-009-P2 (stories 75-009)
+- **Hảo Sơn railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bún bòa
+  - Credit line: Bún bòa, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hảo_Sơn_railway_station.jpg>
+  - Saved as: files/75-012-P1 (stories 75-012)
 - **1877-05-01 Ragoon.jpg**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -7394,6 +7442,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Die_7_km_lange_Eisenbahn_zwischen_Kabul_und_Darul-Aman_war_stark_überfüllt_CR.jpg>
   - Saved as: files/77-029-P2 (stories 77-029)
+- **HızlıtrenEsk.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Aycan
+  - Credit line: Aycan, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HızlıtrenEsk.jpg>
+  - Saved as: files/77-034-P1 (stories 77-034)
 - **Alsancak Railway Station 2015.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Michael ksk
