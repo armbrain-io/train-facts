@@ -1,0 +1,4 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-094-001,United States,"Chicago, Burlington & Quincy Railroad",1909,fuel,fuel for passenger engines,132709,US dollars,month,"Burlington fuel bill for passenger engines in November 1909: 132,709 dollars."
+COST-094-002,United States,"Chicago, Burlington & Quincy Railroad",1909,repairs,repairs of passenger cars,67650,US dollars,month,"Burlington spent 67,650 dollars on passenger car repairs in November 1909."
+COST-094-003,United States,"Chicago, Burlington & Quincy Railroad",1909,insurance,insurance,2478,US dollars,month,"Burlington insurance charged directly to passenger trains in November 1909: 2,478 dollars."
