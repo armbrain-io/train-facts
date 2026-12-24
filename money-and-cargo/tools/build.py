@@ -120,7 +120,7 @@ def main():
                 continue
             if len(quote.split()) >= 40:
                 problems.append(f"{rid}: {c} quote too long")
-            if c == "currency" and not any(m in (ctx + " " + row_quote + " " + quote).lower() for m in MONEY_MARKS):
+            if c == "currency" and not re.search(r"\d\s?p\b", ctx + " " + row_quote + " " + quote) and not any(m in (ctx + " " + row_quote + " " + quote).lower() for m in MONEY_MARKS):
                 problems.append(f"{rid}: quotes do not show the currency {r[c]}")
             flink = fields.get("_l", {}).get(c, link)
             # a borrowed quote takes the label of the document its link names, not the table's main source
