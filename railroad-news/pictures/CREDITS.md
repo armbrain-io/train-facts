@@ -1712,6 +1712,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Mathein, CC0 1.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Greater_Winnipeg_Water_District_Railway.jpg>
   - Saved as: files/193-038-P2 (stories 193-038)
+- **The Great Exhibition Hall - Century of Trams Exhibition - National Tramway Museum - Crich - Hill of Howth 10 (15207535540).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Elliott Brown
+  - Credit line: Elliott Brown, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Great_Exhibition_Hall_-_Century_of_Trams_Exhibition_-_National_Tramway_Museum_-_Crich_-_Hill_of_Howth_10_(15207535540).jpg>
+  - Saved as: files/194-003-P1 (stories 194-003)
 - **Shankend Farm and Viaduct - geograph.org.uk - 1429632.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Oliver Dixon
@@ -1898,6 +1904,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ernest C. Smartt, Huntsville-Madison County Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Memphis_and_Charleston_Railroad_Depot_1890.JPG>
   - Saved as: files/196-017-P1 (stories 196-017, 196-018)
+- **Elverum1stasjon.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Probably Carl Abraham Pihl, about 1870, Norwegian Railway Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Elverum1stasjon.jpg>
+  - Saved as: files/201-001-P1 (stories 201-001)
+- **Hamar-Grundsetbanen.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Norges Geografiske Opmaaling, 1902, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hamar-Grundsetbanen.jpg>
+  - Saved as: files/201-001-P2 (stories 201-001)
+- **Randsfjordbanen 1868.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Carl Abraham Pihl, 1868, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Randsfjordbanen_1868.jpg>
+  - Saved as: files/201-003-P1 (stories 201-003)
+- **127. Ringerike, Tyrifjorden med Randsfjordbanen - NB bldsa AL0127.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Axel Lindahl, National Library of Norway, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:127._Ringerike,_Tyrifjorden_med_Randsfjordbanen_-_NB_bldsa_AL0127.jpg>
+  - Saved as: files/201-003-P2 (stories 201-003)
+- **Kjelsaas stasjon rk 165294 IMG 6169.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 NO
+  - Rights holder: Bjoertvedt
+  - Credit line: Bjoertvedt, CC BY-SA 3.0 NO, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kjelsaas_stasjon_rk_165294_IMG_6169.JPG>
+  - Saved as: files/201-008-P1 (stories 201-008)
+- **10.06.86 Bodø 4.652 (5845559462).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Phil Richards
+  - Credit line: Phil Richards, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:10.06.86_Bod%C3%B8_4.652_(5845559462).jpg>
+  - Saved as: files/201-015-P1 (stories 201-015)
+- **Bodø jernbanestasjon.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Røed
+  - Credit line: Røed, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bod%C3%B8_jernbanestasjon.jpg>
+  - Saved as: files/201-015-P2 (stories 201-015)
+- **Oslotunnelen Oslo S.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Gerd Magerhans
+  - Credit line: Gerd Magerhans, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oslotunnelen_Oslo_S.jpg>
+  - Saved as: files/201-016-P1 (stories 201-016)
+- **Flytoget Oslotunnelen - 2010-08-22 at 12-22-46.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Kjetil Ree
+  - Credit line: Kjetil Ree, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flytoget_Oslotunnelen_-_2010-08-22_at_12-22-46.jpg>
+  - Saved as: files/201-016-P2 (stories 201-016)
 - **Regional train on Storstrøm Bridge.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: kallerna
@@ -1910,6 +1970,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: kallerna, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Storstr%C3%B8m_Bridge.jpg>
   - Saved as: files/201-019-P2 (stories 201-019)
+- **Hyvinkaanrautatiesemai870-1890.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, old postcard, about 1870-1890, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hyvinkaanrautatiesemai870-1890.jpg>
+  - Saved as: files/201-025-P1 (stories 201-025)
+- **Salvatore Fergola - Inaugurazione della ferrovia Napoli-Caserta.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Salvatore Fergola, 1845, Royal Palace of Caserta, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Salvatore_Fergola_-_Inaugurazione_della_ferrovia_Napoli-Caserta.jpg>
+  - Saved as: files/201-028-P1 (stories 201-028)
+- **Regolamento FerroviaLeopolda.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, 1841, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Regolamento_FerroviaLeopolda.jpg>
+  - Saved as: files/201-031-P1 (stories 201-031)
+- **Stazione di Livorno San Marco.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Etienne (Li)
+  - Credit line: Etienne (Li), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Livorno_San_Marco.JPG>
+  - Saved as: files/201-031-P2 (stories 201-031)
+- **Fermata capolinea di Siena disposizione cerimonia inaugurale 1849.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown artist, about 1849-1850, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fermata_capolinea_di_Siena_disposizione_cerimonia_inaugurale_1849.jpg>
+  - Saved as: files/201-032-P1 (stories 201-032)
 - **Napoli Castel Nuovo museo civico - ingresso di Garibaldi a Napoli - Wenzel bis.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Lalupa; F l a n k e r
