@@ -1682,6 +1682,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: David Ingham, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:London_County_Council_car_number_106.jpg>
   - Saved as: files/193-029-P1 (stories 193-029)
+- **CPKC Toronto Yard.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: DevvyDog
+  - Credit line: DevvyDog, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CPKC_Toronto_Yard.jpg>
+  - Saved as: files/193-032-P1 (stories 193-032)
+- **Building the OAPS through Algonquin.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Algonquin Park Archives APMA 128, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Building_the_OAPS_through_Algonquin.jpg>
+  - Saved as: files/193-034-P1 (stories 193-034)
+- **Former train station (Kingston, Ontario).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Doug Kerr
+  - Credit line: Doug Kerr, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Former_train_station_(Kingston,_Ontario).jpg>
+  - Saved as: files/193-037-P1 (stories 193-037)
+- **Greater Winnipeg Water District Railway depot.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: NellieBly
+  - Credit line: NellieBly, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Greater_Winnipeg_Water_District_Railway_depot.jpg>
+  - Saved as: files/193-038-P1 (stories 193-038)
+- **Greater Winnipeg Water District Railway.jpg**
+  - License: CC0 1.0
+  - Rights holder: Mathein
+  - Credit line: Mathein, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Greater_Winnipeg_Water_District_Railway.jpg>
+  - Saved as: files/193-038-P2 (stories 193-038)
 - **Shankend Farm and Viaduct - geograph.org.uk - 1429632.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Oliver Dixon
@@ -1747,7 +1777,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Helmut Seger
   - Credit line: Helmut Seger, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Alderney_Railway_1993_1b.jpg>
-  - Saved as: files/194-035-P1 (stories 194-035)
+  - Saved as: files/194-035-P1 (stories 194-035, 194-037)
 - **Middleton Colliery 1814.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1760,6 +1790,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank / Sir Winston Churchill's Funeral Train passing Clapham Junction / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Clapham_Junction_Sir_Winston_Churchill%27s_Funeral_Train_geograph-2675150-by-Ben-Brooksbank.jpg>
   - Saved as: files/194-039-P1 (stories 194-039)
+- **Prairie Dog Central Railway, Winnipeg (470729) (9444532101).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Robert Linsdell
+  - Credit line: Robert Linsdell, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Prairie_Dog_Central_Railway,_Winnipeg_(470729)_(9444532101).jpg>
+  - Saved as: files/195-001-P1 (stories 195-001)
+- **PrairieDogCentral01LB.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Lesbardd
+  - Credit line: Lesbardd, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PrairieDogCentral01LB.jpg>
+  - Saved as: files/195-001-P2 (stories 195-001)
 - **Leyburn railway station MMB 02.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: mattbuck
@@ -1808,12 +1850,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank / Tunbridge Wells West: former Station, in 1991 a restaurant / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tunbridge_Wells_West_former_Station_geograph-4043382-by-Ben-Brooksbank.jpg>
   - Saved as: files/195-012-P1 (stories 195-012)
+- **Marylebone Station, London - geograph.org.uk - 1493874.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Richard Rogerson
+  - Credit line: Richard Rogerson / Marylebone Station, London / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Marylebone_Station,_London_-_geograph.org.uk_-_1493874.jpg>
+  - Saved as: files/195-018-P1 (stories 195-018)
+- **Princes Wharf - IW&D 34 first train of the day.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Geof Sheppard
+  - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Princes_Wharf_-_IW%26D_34_first_train_of_the_day.JPG>
+  - Saved as: files/195-023-P1 (stories 195-023)
+- **Wirksworth railway station MMB 07.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: mattbuck
+  - Credit line: mattbuck, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wirksworth_railway_station_MMB_07.jpg>
+  - Saved as: files/195-029-P1 (stories 195-029)
+- **Buckfastleigh station geograph-3270940-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Buckfastleigh station, Dart Valley Railway 1973 / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Buckfastleigh_station_geograph-3270940-by-Ben-Brooksbank.jpg>
+  - Saved as: files/195-036-P1 (stories 195-036)
+- **Blue Anchor 4160 arriving from Minehead.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Geof Sheppard
+  - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Blue_Anchor_4160_arriving_from_Minehead.jpg>
+  - Saved as: files/195-040-P1 (stories 195-040)
+- **Minehead - LBSCR 72 leaving for Blue Anchor (2025).JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Geof Sheppard
+  - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Minehead_-_LBSCR_72_leaving_for_Blue_Anchor_(2025).JPG>
+  - Saved as: files/195-040-P2 (stories 195-040)
+- **Cranmore - Moorbarrow taking water.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Geof Sheppard
+  - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cranmore_-_Moorbarrow_taking_water.JPG>
+  - Saved as: files/196-011-P1 (stories 196-011)
 - **Memphis and Charleston Railroad Depot 1890.JPG**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Ernest C. Smartt, Huntsville-Madison County Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Memphis_and_Charleston_Railroad_Depot_1890.JPG>
   - Saved as: files/196-017-P1 (stories 196-017, 196-018)
+- **Regional train on Storstrøm Bridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: kallerna
+  - Credit line: kallerna, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Regional_train_on_Storstr%C3%B8m_Bridge.jpg>
+  - Saved as: files/201-019-P1 (stories 201-019)
+- **Storstrøm Bridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: kallerna
+  - Credit line: kallerna, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Storstr%C3%B8m_Bridge.jpg>
+  - Saved as: files/201-019-P2 (stories 201-019)
 - **Napoli Castel Nuovo museo civico - ingresso di Garibaldi a Napoli - Wenzel bis.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Lalupa; F l a n k e r
