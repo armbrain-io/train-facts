@@ -3398,12 +3398,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Walter Dendy, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Maryport_station_with_train,_1974_(geograph_5395303).jpg>
   - Saved as: files/32-003-P1 (stories 32-003)
+- **Kirkham railway station (site), Lancashire, 2010 (geograph 3267377).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kirkham_railway_station_(site),_Lancashire,_2010_(geograph_3267377).jpg>
+  - Saved as: files/32-004-P1 (stories 32-004)
+- **Fleetwood 1st railway station (site), Lancashire (geograph 6444092).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fleetwood_1st_railway_station_(site),_Lancashire_(geograph_6444092).jpg>
+  - Saved as: files/32-004-P2 (stories 32-004)
+- **Broxbourne Station, with Down Diesel-hauled express geograph-2397396-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Broxbourne_Station,_with_Down_Diesel-hauled_express_geograph-2397396-by-Ben-Brooksbank.jpg>
+  - Saved as: files/32-007-P1 (stories 32-007)
+- **Waltham railway station (site), Hertfordshire (geograph 3951569).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Waltham_railway_station_(site),_Hertfordshire_(geograph_3951569).jpg>
+  - Saved as: files/32-007-P2 (stories 32-007)
 - **Sonning Cutting - geograph.org.uk - 763808.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Andrew Smith
   - Credit line: Andrew Smith / Sonning Cutting / CC BY-SA 2.0
   - Page: <https://commons.wikimedia.org/wiki/File:Sonning_Cutting_-_geograph.org.uk_-_763808.jpg>
   - Saved as: files/32-013-P9 (stories 32-013)
+- **Tamworth West Coast Main Line geograph-4034363-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tamworth_West_Coast_Main_Line_geograph-4034363-by-Ben-Brooksbank.jpg>
+  - Saved as: files/32-024-P1 (stories 32-024)
+- **Bedford St. Johns railway station, 1981 (geograph 3386010).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bedford_St._Johns_railway_station,_1981_(geograph_3386010).jpg>
+  - Saved as: files/32-036-P1 (stories 32-036)
 - **The Britannia Tubular Bridge over the Menai Straits. Robert Stephenson engineer.jpeg**
   - License: Public domain
   - Rights holder: George Hawkins (National Library of Wales)
@@ -3428,6 +3464,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (Illustrated London News, 1854), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Station_in_1854_–_Illustrated_London_News.jpg>
   - Saved as: files/33-005-P1 (stories 33-005)
+- **Crumlin viaduct on the Newport, Abergavenny & Hereford railway extension to Taff vale.jpeg**
+  - License: Public domain
+  - Rights holder: J. Newman & Co. (National Library of Wales)
+  - Credit line: J. Newman & Co. (National Library of Wales), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Crumlin_viaduct_on_the_Newport,_Abergavenny_&_Hereford_railway_extension_to_Taff_vale.jpeg>
+  - Saved as: files/33-011-P1 (stories 33-011)
+- **Crumlin (Low Level) station and Crumlin Viaduct geograph-2986824-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Crumlin_(Low_Level)_station_and_Crumlin_Viaduct_geograph-2986824-by-Ben-Brooksbank.jpg>
+  - Saved as: files/33-011-P2 (stories 33-011)
 - **London Victoria Station (8103884565).jpg**
   - License: CC BY 2.0
   - Rights holder: Elliott Brown
@@ -3464,6 +3512,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (The Illustrated London News, 27 December 1862), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Baker_Street_tube_station,_1862.jpg>
   - Saved as: files/33-025-P2 (stories 33-025)
+- **The great Gantry (Charing Cross Station) 1906, RP-P-1979-118.jpg**
+  - License: CC0
+  - Rights holder: Muirhead Bone; Rijksmuseum
+  - Credit line: Muirhead Bone; Rijksmuseum, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_great_Gantry_(Charing_Cross_Station)_1906,_RP-P-1979-118.jpg>
+  - Saved as: files/33-028-P1 (stories 33-028)
+- **The city terminus of the south-eastern railway. Wellcome L0028496.jpg**
+  - License: CC BY 4.0
+  - Rights holder: L. H. Michael; Wellcome Collection
+  - Credit line: L. H. Michael; Wellcome Collection, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_city_terminus_of_the_south-eastern_railway._Wellcome_L0028496.jpg>
+  - Saved as: files/33-035-P1 (stories 33-035)
+- **No 6 Douglas Dolgoch Viaduct Talyllyn Rly '76 (31744010426).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Rob Hodgkins
+  - Credit line: Rob Hodgkins, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:No_6_Douglas_Dolgoch_Viaduct_Talyllyn_Rly_'76_(31744010426).jpg>
+  - Saved as: files/33-036-P1 (stories 33-036)
+- **St Pancras station train shed under construction in 1868 full page.jpg**
+  - License: Public domain
+  - Rights holder: R. C. Hulme (The Illustrated London News, 15 February 1868)
+  - Credit line: R. C. Hulme (The Illustrated London News, 15 February 1868), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:St_Pancras_station_train_shed_under_construction_in_1868_full_page.jpg>
+  - Saved as: files/33-039-P1 (stories 33-039)
+- **Rly Ribblehead Viaduct 2 12.03.14R edited-2.jpg**
+  - License: CC BY 3.0
+  - Rights holder: RuthAS
+  - Credit line: RuthAS, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rly_Ribblehead_Viaduct_2_12.03.14R_edited-2.jpg>
+  - Saved as: files/34-005-P1 (stories 34-005)
 - **St Blazey station circa 1877.jpg**
   - License: Public domain
   - Rights holder: Unknown author (Geof Sheppard Collection)
@@ -3488,6 +3566,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Garry Cornes, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_railway_tracks_at_the_approach_to_Glasgow_Central_Train_Station_(geograph_4936583).jpg>
   - Saved as: files/34-007-P1 (stories 34-007)
+- **Volk's Electric Railway, Brighton - geograph.org.uk - 570377.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dr Neil Clifton
+  - Credit line: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Volk's_Electric_Railway,_Brighton_-_geograph.org.uk_-_570377.jpg>
+  - Saved as: files/34-010-P1 (stories 34-010)
+- **Volks Railway, Brighton, East Sussex - geograph.org.uk - 1042555.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Christine Matthews
+  - Credit line: Christine Matthews, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Volks_Railway,_Brighton,_East_Sussex_-_geograph.org.uk_-_1042555.jpg>
+  - Saved as: files/34-010-P2 (stories 34-010)
 - **Mersey Railway opening illustration.jpg**
   - License: Public domain
   - Rights holder: The Illustrated London News, 30 January 1886
@@ -3554,6 +3644,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (The Electrical Review, 29 December 1899), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Waterloo_and_City_Railway_Shunting_Locomotive_(1899).jpg>
   - Saved as: files/34-026-P2 (stories 34-026)
+- **Blue Anchor railway station , eastbound platform looking east - geograph.org.uk - 1765230.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: John Grayson
+  - Credit line: John Grayson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Blue_Anchor_railway_station_,_eastbound_platform_looking_east_-_geograph.org.uk_-_1765230.jpg>
+  - Saved as: files/34-029-P1 (stories 34-029)
+- **Thurso railway station (geograph 6173895).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Andrew Abbott
+  - Credit line: Andrew Abbott, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thurso_railway_station_(geograph_6173895).jpg>
+  - Saved as: files/34-030-P1 (stories 34-030)
 - **George's Dock 1897.jpg**
   - License: Public domain
   - Rights holder: Unknown author (Liverpool Record Office)
