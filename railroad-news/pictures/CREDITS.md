@@ -1676,6 +1676,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy Titus, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SNAHR-train-view.jpg>
   - Saved as: files/193-021-P1 (stories 193-021)
+- **View over London from Highgate Hill - geograph.org.uk - 4478506.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Robert Lamb
+  - Credit line: Robert Lamb / View over London from Highgate Hill / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_over_London_from_Highgate_Hill_-_geograph.org.uk_-_4478506.jpg>
+  - Saved as: files/193-026-P1 (stories 193-026)
 - **London County Council car number 106.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: David Ingham
@@ -1868,6 +1874,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Princes_Wharf_-_IW%26D_34_first_train_of_the_day.JPG>
   - Saved as: files/195-023-P1 (stories 195-023)
+- **Llangollen railway station from the River Dee bridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: DeFacto
+  - Credit line: DeFacto, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Llangollen_railway_station_from_the_River_Dee_bridge.jpg>
+  - Saved as: files/195-025-P1 (stories 195-025, 195-026)
+- **80072 at Llangollen Station.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Tony Hisgett
+  - Credit line: Tony Hisgett, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:80072_at_Llangollen_Station.jpg>
+  - Saved as: files/195-026-P1 (stories 195-026)
 - **Wirksworth railway station MMB 07.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: mattbuck
@@ -1892,6 +1910,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Minehead_-_LBSCR_72_leaving_for_Blue_Anchor_(2025).JPG>
   - Saved as: files/195-040-P2 (stories 195-040)
+- **Welshpool and Llanfair Railway, Castle Caereinion Station – 1969 - geograph.org.uk - 6957404.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Alan Murray-Rust
+  - Credit line: Alan Murray-Rust / Welshpool and Llanfair Railway, Castle Caereinion Station – 1969 / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Welshpool_and_Llanfair_Railway,_Castle_Caereinion_Station_%E2%80%93_1969_-_geograph.org.uk_-_6957404.jpg>
+  - Saved as: files/196-006-P1 (stories 196-006)
+- **The Earl approaches Castle Caereinion with a train from Welshpool (geograph 2610632).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Roger Cornfoot
+  - Credit line: Roger Cornfoot / The 'Earl' approaches Castle Caereinion with a train from Welshpool / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Earl_approaches_Castle_Caereinion_with_a_train_from_Welshpool_(geograph_2610632).jpg>
+  - Saved as: files/196-006-P2 (stories 196-006)
+- **The Earl runs round its train at Welshpool - geograph.org.uk - 1560245.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: John Firth
+  - Credit line: John Firth / The Earl runs round its train at Welshpool / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Earl_runs_round_its_train_at_Welshpool_-_geograph.org.uk_-_1560245.jpg>
+  - Saved as: files/196-009-P1 (stories 196-009)
 - **Cranmore - Moorbarrow taking water.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Geof Sheppard
@@ -1904,12 +1940,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ernest C. Smartt, Huntsville-Madison County Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Memphis_and_Charleston_Railroad_Depot_1890.JPG>
   - Saved as: files/196-017-P1 (stories 196-017, 196-018)
+- **Copper Smelter, Jerome, AZ, 1904.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Bisbee Daily Review, 1904, Columbia University via HathiTrust, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Copper_Smelter,_Jerome,_AZ,_1904.png>
+  - Saved as: files/196-021-P1 (stories 196-021)
+- **Jerome, Arizona panorama (1909) full size.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: West Coast Art Co., about 1909, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jerome,_Arizona_panorama_(1909)_full_size.png>
+  - Saved as: files/196-021-P2 (stories 196-021)
+- **Verde Canyon Railroad engines.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Finetooth
+  - Credit line: Finetooth, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Verde_Canyon_Railroad_engines.jpg>
+  - Saved as: files/196-022-P1 (stories 196-022)
+- **Abandoned train station (Perkinsville, Arizona).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Finetooth
+  - Credit line: Finetooth, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Abandoned_train_station_(Perkinsville,_Arizona).jpg>
+  - Saved as: files/196-022-P2 (stories 196-022)
+- **OldMain UofA 1889.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, 1889, University of Arizona, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:OldMain_UofA_1889.jpg>
+  - Saved as: files/196-024-P1 (stories 196-024)
 - **Bird's eye view of the city of Little Rock, the capitol of Arkansas 1871. LOC 73693338.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: A. Ruger, 1871, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_city_of_Little_Rock,_the_capitol_of_Arkansas_1871._LOC_73693338.jpg>
   - Saved as: files/20-001-P1 (stories 20-001, 20-003, 20-005)
+- **Hempstead County Arkansas Courthouse.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Calvin Beale, US Department of Agriculture, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hempstead_County_Arkansas_Courthouse.jpg>
+  - Saved as: files/20-008-P1 (stories 20-008)
+- **Bird's eye view of Hot Springs, Ark. LOC 75693081.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Henry Wellge; Beck & Pauli, 1888, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Hot_Springs,_Ark._LOC_75693081.jpg>
+  - Saved as: files/20-009-P1 (stories 20-009)
+- **Centennial Caboose in Rogers Arkansas.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Traveler7
+  - Credit line: Traveler7, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Centennial_Caboose_in_Rogers_Arkansas.JPG>
+  - Saved as: files/20-011-P1 (stories 20-011)
+- **SSW 819 at the Arkansas Railroad Museum - May 30, 2025.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Trainsfan13
+  - Credit line: Trainsfan13, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SSW_819_at_the_Arkansas_Railroad_Museum_-_May_30,_2025.jpg>
+  - Saved as: files/20-012-P1 (stories 20-012)
 - **Elverum1stasjon.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
