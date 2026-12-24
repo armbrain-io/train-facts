@@ -9,9 +9,9 @@ RS-025-001,first_built,production deliveries 1931,,1931,https://en.wikipedia.org
 RS-025-001,last_built,1938,,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,1936–38,
 RS-025-001,wheel_arrangement,B,,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,B,
 RS-025-001,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
-RS-025-001,length,"5,475 mm",mm,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,"5,475 mm (17 ft 11.6 in)",
-RS-025-001,weight,about 8 t,t,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,ca. 8 t (7.9 long tons; 8.8 short tons),
-RS-025-001,power,18–22 kW,kW,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,18–22 kW (24–30 hp),
+RS-025-001,length,"5,475 mm over buffers (1934 class)",mm,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,"5,475 mm (17 ft 11.6 in)",
+RS-025-001,weight,about 8 t service weight (1934 class),t,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,ca. 8 t (7.9 long tons; 8.8 short tons),
+RS-025-001,power,18–22 kW (1934 class),kW,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,18–22 kW (24–30 hp),
 RS-025-001,power,up to 39 hp (limit of Power Group I),hp,,https://bahnwelt.de/en/das-museum/fahrzeuge/koef-4290/,museum,Power group I: Locomotives up to 39 hp and max. 30 km/h speed.,
 RS-025-001,top_speed,18 or 23 km/h (kind of speed not stated),km/h,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,18 km/h (11 mph) / 23 km/h (14 mph),
 RS-025-001,fuel_or_current,diesel or petrol,,,https://en.wikipedia.org/wiki/DRG_Kleinlokomotive_Class_I,Wikipedia,The power source for these locomotives was either a diesel or petrol engine.,
@@ -142,7 +142,7 @@ RS-025-008,kind,diesel,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,
 RS-025-008,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,diesel-hydraulic express locomotive of the German Deutsche Bundesbahn,
 RS-025-008,railroad,Deutsche Bundesbahn,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,diesel-hydraulic express locomotive of the German Deutsche Bundesbahn,
 RS-025-008,maker,Krauss-Maffei (prototypes),,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,Five prototypes of the V 200 were built by Krauss-Maffei in 1953/1954.,
-RS-025-008,maker,Krauss-Maffei 61 and a second builder 20 (series),,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,with 61 engines being built by Krauss-Maffei and 20 by,
+RS-025-008,maker,Krauss-Maffei 61 and MaK 20 (series),,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,with 61 engines being built by Krauss-Maffei and 20 by MaK,
 RS-025-008,first_built,1953,,1953,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,Five prototypes of the V 200 were built by Krauss-Maffei in 1953/1954.,
 RS-025-008,last_built,1958,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,1953; 1956–1958,
 RS-025-008,number_built,86,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,86,
@@ -160,13 +160,11 @@ RS-025-008,what_it_pulled,express trains,,,https://en.wikipedia.org/wiki/DB_Clas
 RS-025-008,known_faults,steam train heating,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,A further disadvantage was its steam heating system for carriages,
 RS-025-008,known_faults,cost more to run than single-engine types,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,These two-engine locomotives were more expensive to operate than single-engine locomotives like,
 RS-025-008,retired,1984,,1984,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,The last V 200 went out of service with the DB in 1984.,
-RS-025-008,replaced_by,V 200.1 (followed it),,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,"From 1962, the V 200.0 was followed by the more powerful DB Class V 200.1, later Class 221.",
-RS-025-008,why_replaced,higher operating cost,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,These two-engine locomotives were more expensive to operate than single-engine locomotives like,
 RS-025-008,survivors_today,V 200 001,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,The sole surviving prototype V 200 001 is owned by the,
 RS-025-008,survivors_today,V 200 007,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,V 200 007 is not operational as it is waiting for funds to be made available for new tyres.,
 RS-025-008,survivors_today,V 200 033,,,https://en.wikipedia.org/wiki/DB_Class_V_200,Wikipedia,"It is the only authentic example of a V 200.0 still operational, retaining all the important original features,",
 RS-025-009,name,V 60,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,Zwischen 1955 und 1964 wurden 942 Stück Lokomotiven vom Typ V 60 hergestellt.,"Between 1955 and 1964, 942 locomotives of type V 60 were made."
-RS-025-009,kind,diesel,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,diesel-hydraulic drive,
+RS-025-009,kind,diesel,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,Diesel-hydraulic locomotive,
 RS-025-009,country,Germany,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,Rangierlokomotive der Deutschen Bundesbahn in Verkehrs-Rot.,Shunting locomotive of the Deutsche Bundesbahn in traffic red.
 RS-025-009,railroad,Deutsche Bundesbahn,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,Rangierlokomotive der Deutschen Bundesbahn in Verkehrs-Rot.,Shunting locomotive of the Deutsche Bundesbahn in traffic red.
 RS-025-009,maker,MaK (382),,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,MaK: 382,
@@ -183,17 +181,20 @@ RS-025-009,wheel_arrangement,C,,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wik
 RS-025-009,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-025-009,length,"10,450 mm over buffers",mm,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"10,450 mm (34 ft 3+3⁄8 in)",
 RS-025-009,length,10.45 m (with width 3.10 m and height 4.54 m),m,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,10.45 x 3.10 x 4.54 m,
-RS-025-009,weight,48.3–49.5 t in service,t,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,48.3–49.5 t (47.5–48.7 long tons; 53.2–54.6 short tons),
+RS-025-009,weight,48.3–49.5 t in service (light version),t,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,48.3–49.5 t (47.5–48.7 long tons; 53.2–54.6 short tons),
 RS-025-009,weight,53.00 t (museum engine of 1960; basis not stated),t,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,53.00 t,
 RS-025-009,power,650 PS (478 kW),PS,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,650 PS (478 kW; 641 hp),
-RS-025-009,pulling_force,118 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"traction effort 118 kN (27,000 lbf)",
+RS-025-009,pulling_force,117.6 kN starting (light version),kN,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"117.6 kN (26,400",
 RS-025-009,top_speed,60 km/h line (maximum),km/h,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,60 km/h (37 mph),
 RS-025-009,top_speed,30 km/h shunting gear (maximum),km/h,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,30 km/h (19 mph),
-RS-025-009,fuel_or_current,diesel,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,diesel-hydraulic drive,
+RS-025-009,fuel_or_current,diesel,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,Diesel-hydraulic locomotive,
 RS-025-009,capacity,"1,500 or 1,800 litres fuel",litres,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"1,500 or 1,800 litres (330 or 400 imp gal; 400 or 480 US gal)",
 RS-025-009,what_it_pulled,sorting passenger and goods trains,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,Diente zum Rangieren und Zusammenstellen von Reise- und Güterzügen,Used for shunting and making up passenger and goods trains
 RS-025-009,what_it_pulled,light goods trains,,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"used particularly for shunting duties, but also for hauling light goods trains",
 RS-025-009,survivors_today,one engine at TECHNOSEUM Mannheim,,,https://bawue.museum-digital.de/pdf/object/940.pdf?lang=en,museum,Museum: TECHNOSEUM -,
+RS-025-009,pulling_force,132.3 kN starting (heavy version),kN,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"132.3 kN (29,700",
+RS-025-009,weight,53.0 t in service (heavy version),t,,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,53.0 t,
+RS-025-009,first_built,1955 (first prototypes),,1955,https://en.wikipedia.org/wiki/DB_Class_V_60,Wikipedia,"In 1955 the first prototype locomotives, V 60 001–004, were delivered by",
 RS-025-010,name,DB Class V 65,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,"The DB Class V 65 locomotives (from 1968: Class 265) were German, eight-wheeled, rod-coupled diesel locomotives",
 RS-025-010,kind,diesel,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,"The DB Class V 65 locomotives (from 1968: Class 265) were German, eight-wheeled, rod-coupled diesel locomotives",
 RS-025-010,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,"The DB Class V 65 locomotives (from 1968: Class 265) were German, eight-wheeled, rod-coupled diesel locomotives",
@@ -212,7 +213,6 @@ RS-025-010,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/DB_Class_V_65,
 RS-025-010,what_it_pulled,light passenger trains,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,"The locomotives were initially deployed in the area of Marburg/Lahn ahead of light passenger trains,",
 RS-025-010,what_it_pulled,ferry-port shunting,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,"After that, five examples were used for shunting duties at Puttgarden ferryboat station until 1980,",
 RS-025-010,what_it_pulled,harbour railway work,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,The remainder were employed at Hamburg-Altona where their duties included working on the Hamburg Harbour railway.,
-RS-025-010,known_faults,engine had to be pre-heated,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,The engine itself had to be pre-heated with a Dofa coke oven.,
 RS-025-010,retired,1980,,1980,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,"After that, five examples were used for shunting duties at Puttgarden ferryboat station until 1980,",
 RS-025-010,replaced_by,V 100,,1964,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,but in 1964 they were replaced by the more powerful V 100.,
 RS-025-010,survivors_today,V 65 001,,,https://en.wikipedia.org/wiki/DB_Class_V_65,Wikipedia,"Locomotive V65001 has been preserved and, after a term with the Meppen-Haselünne Railway is now looked after",
@@ -264,9 +264,8 @@ RS-025-012,fuel_or_current,diesel,,,https://dbmuseum.de/en/nuremberg/vehicles/21
 RS-025-012,capacity,"2,700 L fuel (V 160 010 to 224)",L,,https://en.wikipedia.org/wiki/DH_1504,Wikipedia,"2,700 L (590 imp gal; 710 US gal)",
 RS-025-012,what_it_pulled,passenger and freight,,,https://dbmuseum.de/en/nuremberg/vehicles/216-067-en,museum,passenger and freight train services,
 RS-025-012,what_it_pulled,double-deck push-pull trains,,,https://en.wikipedia.org/wiki/DH_1504,Wikipedia,working push-pull double decked passenger trains,
-RS-025-012,known_faults,steam train heating,,,https://en.wikipedia.org/wiki/DH_1504,Wikipedia,Due to them having steam heating,
+RS-025-012,known_faults,"steam train heating, one reason for early withdrawal",,,https://en.wikipedia.org/wiki/DH_1504,Wikipedia,Due to them having steam heating,
 RS-025-012,retired,2004,,2004,https://en.wikipedia.org/wiki/DH_1504,Wikipedia,with the last locomotive being decommissioned in 2004.,
-RS-025-012,survivors_today,"216 067, DB Museum",,,https://dbmuseum.de/en/nuremberg/vehicles/216-067-en,museum,Proven passenger and goods locomotive,
 RS-025-012,survivors_today,216 221,,,https://en.wikipedia.org/wiki/DH_1504,Wikipedia,The museum locomotive 216 221 still bears the 'altrot' livery.,
 RS-025-012,survivors_today,round-front prototype,,,https://en.wikipedia.org/wiki/DH_1504,Wikipedia,Preserved prototype locomotive with the original rounded front.,
 RS-025-013,name,DR Class V 15 / V 23,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000027,other site,Die dieselhydraulischen Rangierlokomotiven der Baureihe V15/ V23/ 102,The diesel-hydraulic shunting locomotives of class V15/ V23/ 102
@@ -274,9 +273,9 @@ RS-025-013,kind,diesel,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-310000
 RS-025-013,country,Germany,,,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,Die Kleindiesellokomotive 102 172-4 gehört zur Baureihe 1021 der Deutschen Reichsbahn,The small diesel locomotive 102 172-4 belongs to class 102.1 of the Deutsche Reichsbahn
 RS-025-013,railroad,Deutsche Reichsbahn,,,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,Die Kleindiesellokomotive 102 172-4 gehört zur Baureihe 1021 der Deutschen Reichsbahn,The small diesel locomotive 102 172-4 belongs to class 102.1 of the Deutsche Reichsbahn
 RS-025-013,maker,LKM Babelsberg,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000027,other site,Lokomotivbau »Karl Marx« Babelsberg,
-RS-025-013,first_built,1960,,,https://en.wikipedia.org/wiki/DR_Class_V_15,Wikipedia,1960–1966,
+RS-025-013,first_built,1960 (V 15 and V 18 B table dates),,,https://en.wikipedia.org/wiki/DR_Class_V_15,Wikipedia,1960–1966,
 RS-025-013,last_built,1976 (V 22 B),,1976,https://brandenburg.museum-digital.de/pdf/object/38255.pdf?lang=de,museum,Erst 1976 endete mit der V 22 B der Schienenfahrzeugbau.,"Only in 1976 did rail vehicle building end, with the V 22 B."
-RS-025-013,number_built,350,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000027,other site,in großer Zahl (350 Stück) in zwei Baulosen,in large numbers (350 units) in two production lots
+RS-025-013,number_built,350 (V 15/V 23/102 together),,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000027,other site,in großer Zahl (350 Stück) in zwei Baulosen,in large numbers (350 units) in two production lots
 RS-025-013,number_built,157 of the DR 102.1 version by January 1971,,,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,Bis zum Januar 1971 lieferte der LKM Babelsberg insgesamt 157,By January 1971 LKM Babelsberg delivered a total of 157
 RS-025-013,number_built,about 670 V 22 B,,,https://brandenburg.museum-digital.de/pdf/object/38255.pdf?lang=de,museum,Rund 670 Exemplare der 220 PS starken Stangendiesellok hatten,Around 670 examples of the 220 PS rod-driven diesel had
 RS-025-013,wheel_arrangement,B,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000027,other site,Achsformel: B dh,"Axle formula: B, diesel-hydraulic"
@@ -296,7 +295,8 @@ RS-025-013,what_it_pulled,light shunting,,,https://en.wikipedia.org/wiki/DR_Clas
 RS-025-013,what_it_pulled,light shunting,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000027,other site,im leichten Rangierdienst eingesetzt,used in light shunting service
 RS-025-013,retired,from 1992,,,https://en.wikipedia.org/wiki/DR_Class_V_15,Wikipedia,from 1992,
 RS-025-013,survivors_today,two V 22 B at Wittenberge,,,https://brandenburg.museum-digital.de/pdf/object/38255.pdf?lang=de,museum,Seit Juli 2014 bereichern zwei Rangierlokomotiven des Typs V 22 B die Fahrzeugsammlung,Since July 2014 two shunting locomotives of type V 22 B have enriched the vehicle collection
-RS-025-013,survivors_today,102 172-4 at Wittenberge,,,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,Die Diesellok 102 172 wurde 1970 mit der Fabrik-Nummer 265.072 in Babelsberg gebaut.,The diesel locomotive 102 172 was built in Babelsberg in 1970 with works number 265.072.
+RS-025-013,survivors_today,"102 172-4, collection of Historischer Lokschuppen Wittenberge",,,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,Museum: Historischer Lokschuppen,Museum: Historischer Lokschuppen (historic engine shed)
+RS-025-013,first_built,1959/1960 (pilot series and first 15),,,https://en.wikipedia.org/wiki/DR_Class_V_15,Wikipedia,In 1959/1960 a pilot series of five locomotives and a first production run of 15 locomotives were built,
 RS-025-014,name,DR Class V 60 (105/106),,,https://brandenburg.museum-digital.de/pdf/object/38232.pdf?lang=en,museum,Ab Mitte der 1970er Jahre wurden sie als Baureihe 105 bzw. 106 bezeichnet.,From the mid-1970s they were designated class 105 or 106.
 RS-025-014,name,V 60,,,https://brandenburg.museum-digital.de/pdf/object/38232.pdf?lang=en,museum,Die Lokomotiven wurden zunächst als V60 bezeichnet.,The locomotives were at first designated V60.
 RS-025-014,kind,diesel,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000026,other site,Dieselhydraulische Rangierlokomotiven der Baureihe V60/ 106,Diesel-hydraulic shunting locomotives of class V60/ 106
@@ -329,10 +329,10 @@ RS-025-015,kind,diesel,,,https://brandenburg.museum-digital.de/pdf/object/38247.
 RS-025-015,country,Germany,,,https://sachsen.museum-digital.de/pdf/object/113456.pdf?lang=de,museum,Sie waren die größten Diesellokomotiven in der,They were the largest diesel locomotives in the [GDR]
 RS-025-015,railroad,Deutsche Reichsbahn,,,https://brandenburg.museum-digital.de/pdf/object/38247.pdf?lang=en,museum,zur zweiten Generation der Großdieselloks der ehemaligen Deutschen Reichsbahn,to the second generation of large diesel locomotives of the former Deutsche Reichsbahn
 RS-025-015,maker,LKM Babelsberg,,,https://sachsen.museum-digital.de/pdf/object/113456.pdf?lang=de,museum,Lokomotivbau Karl Marx in Babelsberg.,
-RS-025-015,first_built,1960,,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,1960–1966,
+RS-025-015,first_built,1960 (four-axle table dates),,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,1960–1966,
 RS-025-015,first_built,series from 1963,,1963,https://sachsen.museum-digital.de/pdf/object/113456.pdf?lang=de,museum,wurden ab 1963 in Serie gebaut.,were built in series from 1963.
 RS-025-015,last_built,1966 (four-axle version),,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,1960–1966,
-RS-025-015,last_built,six-axle V 180 292 delivered February 1968,,1968,https://brandenburg.museum-digital.de/pdf/object/38247.pdf?lang=en,museum,Die Lok wurde im Februar 1968 unter der Betriebsnummer V180 292 abgeliefert,The locomotive was delivered in February 1968 under running number V180 292
+RS-025-015,last_built,V 180 292 delivered February 1968,,1968,https://brandenburg.museum-digital.de/pdf/object/38247.pdf?lang=en,museum,Die Lok wurde im Februar 1968 unter der Betriebsnummer V180 292 abgeliefert,The locomotive was delivered in February 1968 under running number V180 292
 RS-025-015,number_built,169 four-axle,,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,169,
 RS-025-015,number_built,206 six-axle,,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,206,
 RS-025-015,wheel_arrangement,B'B' (four-axle version),,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,B′B′,
@@ -346,10 +346,12 @@ RS-025-015,top_speed,120 km/h (maximum),km/h,,https://brandenburg.museum-digital
 RS-025-015,fuel_or_current,diesel,,,https://brandenburg.museum-digital.de/pdf/object/38247.pdf?lang=en,museum,zur zweiten Generation der Großdieselloks der ehemaligen Deutschen Reichsbahn,to the second generation of large diesel locomotives of the former Deutsche Reichsbahn
 RS-025-015,what_it_pulled,express trains,,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,the V 180 were mainly used in Schnellzugverkehr service,
 RS-025-015,what_it_pulled,"freight and special trains (118 748, to 2015)",,,https://brandenburg.museum-digital.de/pdf/object/38248.pdf?lang=de,museum,welche die Lok bis Anfang 2015 im Güterzug- und Sonderzugeinsatz betrieb.,which ran the locomotive on freight and special trains until early 2015.
-RS-025-015,known_faults,engines unreliable in tests,,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,Since the engines in the test phase were unreliable,
 RS-025-015,retired,1995,,1995,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,In 1995 the last examples of the 228.2–4 were withdrawn from service by DB AG,
 RS-025-015,survivors_today,118 748-3 at Wittenberge,,,https://brandenburg.museum-digital.de/pdf/object/38248.pdf?lang=de,museum,Am 18.4.2015 wurde die Lok dem Historischen Lokschuppen Wittenberge übergeben.,On 18 April 2015 the locomotive was handed over to the Historischer Lokschuppen Wittenberge.
 RS-025-015,survivors_today,118 692-3 at Wittenberge,,,https://brandenburg.museum-digital.de/pdf/object/38247.pdf?lang=en,museum,haben wir sie von einem Abstellplatz in Wittenberg geborgen,we recovered it from a storage siding in Wittenberg
+RS-025-015,first_built,1959 (two prototypes),,1959,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,"In 1959, LKM completed the two prototypes locomotives V 180 001 and V 180 002",
+RS-025-015,last_built,1970 (six-axle version),,,https://en.wikipedia.org/wiki/DR_Class_V_180,Wikipedia,1966–1970,
+RS-025-015,retired,118 748 at DB AG until 1998,,1998,https://brandenburg.museum-digital.de/pdf/object/38248.pdf?lang=de,museum,"bis 1998 zunächst bei der Deutschen Reichsbahn, später bei der Deutschen Bahn AG in Thüringen","until 1998, first with the Deutsche Reichsbahn, later with Deutsche Bahn AG in Thuringia"
 RS-025-016,name,DR Class V 100,,,https://dbmuseum.de/en/nuremberg/vehicles/112-457-en,museum,placed an order with state-owned VEB Lokomotivbau Babelsberg to develop the new class V 100,
 RS-025-016,kind,diesel,,,https://dbmuseum.de/en/nuremberg/vehicles/112-457-en,museum,A four-axle diesel locomotive with centre driver's cab,
 RS-025-016,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_V_100,Wikipedia,"hauled all types of train, working all over East Germany",
@@ -378,6 +380,7 @@ RS-025-016,known_faults,rocked at high speed,,,https://en.wikipedia.org/wiki/DR_
 RS-025-016,known_faults,speed limit cut to 80 km/h,,,https://en.wikipedia.org/wiki/DR_Class_V_100,Wikipedia,The Deutsche Bahn finally reduced its permitted maximum speed to 80 km/h (50 mph),
 RS-025-016,retired,from 1992,,,https://en.wikipedia.org/wiki/DR_Class_V_100,Wikipedia,from 1992,
 RS-025-016,survivors_today,"112 457, DB Museum Nuremberg",,,https://dbmuseum.de/en/nuremberg/vehicles/112-457-en,museum,Vehicle Hall II,
+RS-025-016,first_built,1964 (first prototype),,1964,https://en.wikipedia.org/wiki/DR_Class_V_100,Wikipedia,The first prototype (in blue livery) of 1964,
 RS-025-017,name,DR Class 130 (V 300),,,https://sachsen.museum-digital.de/pdf/object/113263.pdf?lang=en,museum,Diesellokomotive 130 002-9 (V 300 002),Diesel locomotive 130 002-9 (V 300 002)
 RS-025-017,kind,diesel,,,https://sachsen.museum-digital.de/pdf/object/113263.pdf?lang=en,museum,Diesellokomotive 130 002-9 (V 300 002),Diesel locomotive 130 002-9 (V 300 002)
 RS-025-017,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,"They were produced in the Soviet Union in Luhansk, Ukraine, from the 1970s onwards, and were imported into the GDR.",
@@ -401,8 +404,8 @@ RS-025-018,kind,diesel,,,https://nachhaltigkeit.deutschebahn.com/08_Dokumente/hv
 RS-025-018,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,"They were produced in the Soviet Union in Luhansk, Ukraine, from the 1970s onwards, and were imported into the GDR.",
 RS-025-018,railroad,Deutsche Reichsbahn (East Germany),,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,DR 132: 709,
 RS-025-018,maker,"Luhansk locomotive works, Soviet Union",,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,"They were produced in the Soviet Union in Luhansk, Ukraine, from the 1970s onwards, and were imported into the GDR.",
-RS-025-018,first_built,1973 (entered service 1974),,1973,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,1973–1982,
-RS-025-018,last_built,1982,,1982,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,1973–1982,
+RS-025-018,first_built,1974 (entered service),,1974,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,"The Class 132s entered service in 1974, 709 locomotives of this class were built.",
+RS-025-018,last_built,1982 (last bought),,1982,https://de.wikipedia.org/wiki/DR-Baureihe_130,Wikipedia,Sie kaufte davon bis 1982 insgesamt 709 Stück.,It bought 709 of them in all by 1982.
 RS-025-018,number_built,709 (DR class 132),,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,"The Class 132s entered service in 1974, 709 locomotives of this class were built.",
 RS-025-018,wheel_arrangement,Co′Co′,,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,Co′Co′,
 RS-025-018,length,20.820 m,m,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,20.820 m (68 ft 3.7 in),
@@ -411,9 +414,9 @@ RS-025-018,power,"2,208 kW (rated)",kW,,https://en.wikipedia.org/wiki/DR_Class_1
 RS-025-018,top_speed,design: 120 km/h,km/h,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,120 km/h (75 mph),
 RS-025-018,fuel_or_current,diesel,,,https://www1.deutschebahn.com/resource/blob/12724130/f9bd821ce6b0a64a23595c04f0fe159b/DB-232_241__05-2008-data.pdf,railway company,Kraftstoffbehälter Dieselkraftstoff max. 5400 l,"Fuel tank, diesel fuel, max. 5400 l"
 RS-025-018,capacity,"max. 5400 l of fuel (classes 232/233/234/241, 2008)",l,2008,https://www1.deutschebahn.com/resource/blob/12724130/f9bd821ce6b0a64a23595c04f0fe159b/DB-232_241__05-2008-data.pdf,railway company,Kraftstoffbehälter Dieselkraftstoff max. 5400 l,"Fuel tank, diesel fuel, max. 5400 l"
-RS-025-018,what_it_pulled,"Fast and heavy trains, including express trains on lines without overhead wire",,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,the class 132 pulled everything that was fast or heavy such as express trains on non-electrified lines,
-RS-025-018,known_faults,Axle load keeps it to main lines,,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,the axle load of 20.3 t allows usage only on main lines.,
-RS-025-018,survivors_today,"Some with private companies, others in museums (checked Dec 24, 2026 on a stored copy retrieved Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,"A few of these classes were acquired by private companies including EBW, others are in museums.",
+RS-025-018,what_it_pulled,"Fast or heavy trains, such as express trains on lines without overhead wire",,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,the class 132 pulled everything that was fast or heavy such as express trains on non-electrified lines,
+RS-025-018,known_faults,Axle load keeps it to main lines,,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,The axle load of 20.3 t allows usage only on main lines.,
+RS-025-018,capacity,"6000 litres of fuel (family, unmodified classes)",litres,,https://en.wikipedia.org/wiki/DR_Class_130_family,Wikipedia,The fuel capacity is 6000 litres,
 RS-025-019,name,DR Class 119 (later 219),,,https://en.wikipedia.org/wiki/DR_Class_119,Wikipedia,The DR Class 119 was an East German Deutsche Reichsbahn diesel locomotive that was built in Romania,
 RS-025-019,kind,diesel,,,https://en.wikipedia.org/wiki/DR_Class_119,Wikipedia,The DR Class 119 was an East German Deutsche Reichsbahn diesel locomotive that was built in Romania,
 RS-025-019,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_119,Wikipedia,The DR Class 119 was an East German Deutsche Reichsbahn diesel locomotive that was built in Romania,
@@ -435,6 +438,7 @@ RS-025-019,what_it_pulled,Express passenger trains (the rebuilt class 229),,,htt
 RS-025-019,known_faults,"High failure rates, with half the fleet in the workshops at any one time",,,https://en.wikipedia.org/wiki/DR_Class_119,Wikipedia,High failure rates meant that 50% of the locomotives were in the workshops at any one time.,
 RS-025-019,retired,Out of front-line service by 2002,,2002,https://en.wikipedia.org/wiki/DR_Class_119,Wikipedia,by 2002 trains from both classes had been removed from front-line service.,
 RS-025-019,why_replaced,New trains were judged less expensive,,,https://en.wikipedia.org/wiki/DR_Class_119,Wikipedia,It was decided that it was less expensive to purchase new trains,
+RS-025-019,retired,By 2006,,2006,https://en.wikipedia.org/wiki/DR_Class_119,Wikipedia,by 2006,
 RS-025-020,name,DB Class 210,,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,"The Class 210 of the Deutsche Bundesbahn (abbreviation DB) consisted of a series of eight diesel locomotives,",
 RS-025-020,kind,diesel,,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,"consisted of a series of eight diesel locomotives,",
 RS-025-020,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,"The additional turbine made it, at the time, the strongest four-axle German diesel locomotive.",
@@ -442,7 +446,6 @@ RS-025-020,railroad,Deutsche Bundesbahn,,,https://en.wikipedia.org/wiki/DB_Class
 RS-025-020,maker,Krupp,,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,Krupp,
 RS-025-020,first_built,1970,,1970,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,Thus from 1970 onwards the Class 210 was born.,
 RS-025-020,number_built,8 (all built),,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,"consisted of a series of eight diesel locomotives,",
-RS-025-020,wheel_arrangement,Bo′Bo′ as printed (see decisions),,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,Bo′Bo′,
 RS-025-020,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,"1,435 mm",
 RS-025-020,length,16.4 m,m,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,16.4 m (53 ft 9.7 in),
 RS-025-020,weight,82 t (engine; loaded or empty not stated),t,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,82 t (81 long tons; 90 short tons),
@@ -452,13 +455,14 @@ RS-025-020,top_speed,design: 140 km/h after rebuilding as class 218.9,km/h,1981,
 RS-025-020,fuel_or_current,"diesel, with an extra gas turbine",,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,The locomotives were peculiar in that an additional gas turbine engine was able to provide extra power when needed.,
 RS-025-020,what_it_pulled,Heavy express trains between Munich and Lindau,,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,heavy express trains on the segment from Munich to Lindau,
 RS-025-020,known_faults,Turbine failures: a turbine impeller broke in March 1978,,1978,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,a turbine impeller broke,
-RS-025-020,known_faults,A compressor impeller broke and cut a fuel line on 31 December 1978,,1978,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,"a compressor impeller broke and cut a fuel line,",
+RS-025-020,known_faults,A compressor impeller broke and cut a fuel line on 31 December 1978,,1978,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,a compressor impeller broke and cut a fuel line,
 RS-025-020,retired,Turbines removed and all eight rebuilt as class 218.9,,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,"as a consequence, the DB decide to remove the gas turbines and converted the entire class",
 RS-025-020,survivors_today,"None listed: all scrapped as class 218.9 (checked Dec 24, 2026 on a stored copy retrieved Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,all locomotives of the series 218.9 were decommissioned and later scrapped,
-RS-025-021,name,Henschel-BBC DE 2500 (DB class 202),,,https://berlin.museum-digital.de/pdf/object/111003.pdf?lang=de,museum,Versuchsdiesellok 'DB 202 003-0' (DE 2500 UmAn),Experimental diesel locomotive 'DB 202 003-0' (DE 2500 UmAn)
+RS-025-020,pulling_force,235 kN (starting),kN,,https://en.wikipedia.org/wiki/DB_Class_210,Wikipedia,235 kN,
+RS-025-021,name,Henschel-BBC DE 2500 (DB class 202),,,https://berlin.museum-digital.de/pdf/object/111003.pdf?lang=de,museum,"Versuchsdiesellok ""DB 202 003-0"" (DE 2500 UmAn)",Experimental diesel locomotive 'DB 202 003-0' (DE 2500 UmAn)
 RS-025-021,kind,diesel,,,https://bawue.museum-digital.de/pdf/object/896.pdf?lang=en,museum,Diesellokomotive,Diesel locomotive
 RS-025-021,country,Germany,,,https://bawue.museum-digital.de/pdf/object/896.pdf?lang=en,museum,schufen 1971 die Unternehmen Rheinstahl-Henschel in Kassel,created in 1971 by the companies Rheinstahl-Henschel in Kassel
-RS-025-021,railroad,Deutsche Bundesbahn (trials),,,https://berlin.museum-digital.de/pdf/object/111003.pdf?lang=de,museum,Versuchsdiesellok 'DB 202 003-0' (DE 2500 UmAn),Experimental diesel locomotive 'DB 202 003-0' (DE 2500 UmAn)
+RS-025-021,railroad,Deutsche Bundesbahn (trials),,,https://berlin.museum-digital.de/pdf/object/111003.pdf?lang=de,museum,"Versuchsdiesellok ""DB 202 003-0"" (DE 2500 UmAn)",Experimental diesel locomotive 'DB 202 003-0' (DE 2500 UmAn)
 RS-025-021,maker,"Rheinstahl-Henschel, Kassel",,,https://bawue.museum-digital.de/pdf/object/896.pdf?lang=en,museum,schufen 1971 die Unternehmen Rheinstahl-Henschel in Kassel,created in 1971 by the companies Rheinstahl-Henschel in Kassel
 RS-025-021,maker,"Brown, Boveri & Cie (BBC), Mannheim",,,https://bawue.museum-digital.de/pdf/object/896.pdf?lang=en,museum,BBC in Mannheim,
 RS-025-021,first_built,1971,,1971,https://bawue.museum-digital.de/pdf/object/896.pdf?lang=en,museum,Mit der DE2500 schufen 1971 die Unternehmen,"With the DE2500, in 1971 the companies created"
@@ -485,14 +489,15 @@ RS-025-022,fuel_or_current,diesel,,,https://brandenburg.museum-digital.de/pdf/ob
 RS-025-022,what_it_pulled,Light shunting and works trains (at Wittenberge depot),,,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,Die kleinen Dieselloks wurden hier nicht nur im leichten Rangier- und Bauzugdienst eingesetzt,The small diesels were used here not only for light shunting and works trains
 RS-025-022,retired,102 172 withdrawn on 30 October 1997,,1997,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,musterte sie schließlich am 30. Oktober 1997 aus.,finally withdrew it on 30 October 1997.
 RS-025-022,survivors_today,"102 172-4 at Historischer Lokschuppen Wittenberge (checked Dec 24, 2026; stored copy, its date not given)",,2026,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,Historischer Lokschuppen Wittenberge,"Historic engine shed, Wittenberge"
-RS-025-023,name,DB Class 240 (MaK DE 1024),,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,Construction of three diesel locomotives and proof of its technical reliability,
+RS-025-022,what_it_pulled,Passenger and goods trains on the Perleberg-Karstädt-Berge line,,,https://brandenburg.museum-digital.de/pdf/object/38240.pdf?lang=de,museum,sondern bespannten auch Personen- und Güterzüge,but also hauled passenger and goods trains
+RS-025-023,name,DB Class 240 (MaK DE 1024),,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,DEMONSTRATION PROJECT AND OPERATION TEST DIESEL LOCOMOTIVE: TYPE DE 1024,
 RS-025-023,kind,diesel,,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,Construction of three diesel locomotives and proof of its technical reliability,
 RS-025-023,country,Germany,,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,Test operation of the locomotive in Schleswig-Holstein in the passenger and goods traffic of the Federal Rail.,
 RS-025-023,railroad,Deutsche Bundesbahn (trials),,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,Test operation of the locomotive in Schleswig-Holstein in the passenger and goods traffic of the Federal Rail.,
 RS-025-023,railroad,"Häfen und Güterverkehr Köln (HGK), later",,,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,"were withdrawn from DB service in 1996, and were subsequently leased to Häfen und Güterverkehr Köln",
 RS-025-023,maker,"MaK, Krupp and ABB",,,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,"MaK, Krupp, and ABB",
-RS-025-023,first_built,1989,,1989,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,In October 1989 the machines were ready for use.,
-RS-025-023,number_built,3 (all built),,,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,"Three units were made, but no orders arose.",
+RS-025-023,first_built,1989,,1989,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,In October 1989 the machines were ready for use,
+RS-025-023,number_built,3 (all built),,,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,"Three units were made, but no orders arose",
 RS-025-023,wheel_arrangement,Co′Co′,,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,Axle sequence Co Co,
 RS-025-023,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,"1,435 mm",
 RS-025-023,length,20.960 m,m,,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,20.960 m (68 ft 9 in),
@@ -504,6 +509,7 @@ RS-025-023,fuel_or_current,diesel,,,https://cordis.europa.eu/project/id/EE.-0036
 RS-025-023,capacity,"5,000 L of fuel",L,,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,"5,000 L (1,100 imp gal; 1,300 US gal)",
 RS-025-023,what_it_pulled,Passenger and freight trains on test in Schleswig-Holstein,,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,Test operation of the locomotive in Schleswig-Holstein in the passenger and goods traffic of the Federal Rail.,
 RS-025-023,retired,Left DB service in 1996,,1996,https://en.wikipedia.org/wiki/DB_Class_240,Wikipedia,"were withdrawn from DB service in 1996, and were subsequently leased to Häfen und Güterverkehr Köln",
+RS-025-023,pulling_force,"360 kN (starting, EU project page)",kN,,https://cordis.europa.eu/project/id/EE.-00363-87/es,other site,Starting tractive force 360 kN,
 RS-025-024,name,MaK DE 1002,,,https://en.wikipedia.org/wiki/MaK_DE_1002,Wikipedia,The MaK DE 1002 is a class of 4 axle Bo′Bo′ diesel-electric locomotives,
 RS-025-024,kind,diesel,,,https://en.wikipedia.org/wiki/MaK_DE_1002,Wikipedia,The MaK DE 1002 is a class of 4 axle Bo′Bo′ diesel-electric locomotives,
 RS-025-024,country,Germany,,,https://en.wikipedia.org/wiki/MaK_DE_1002,Wikipedia,for a variety of German private railway operators.,
@@ -542,6 +548,8 @@ RS-025-025,pulling_force,517 kN (starting),kN,,https://en.wikipedia.org/wiki/ADt
 RS-025-025,top_speed,design: 120 km/h,km/h,,https://railwaygazette.com/news/blue-tiger-stalks-world-market/25526.article,magazine,120 (up to 200),
 RS-025-025,fuel_or_current,diesel,,,https://railwaygazette.com/news/blue-tiger-stalks-world-market/25526.article,magazine,Adtranz and GE Transportation Systems unveiled a prototype lightweight diesel,
 RS-025-025,capacity,"6,000 L of fuel (German engines)",L,,https://en.wikipedia.org/wiki/ADtranz_DE-AC33C,Wikipedia,"6,000 L (1,300 imp gal; 1,600 US gal)",
+RS-025-025,number_built,10 standard-gauge engines (page text),,,https://en.wikipedia.org/wiki/ADtranz_DE-AC33C,Wikipedia,"10 Locomotives were built to 1,435 mm",
+RS-025-025,power,"2,430 kW (German engines, page text)",kW,,https://en.wikipedia.org/wiki/ADtranz_DE-AC33C,Wikipedia,"an engine power of 2,430 kW (3,260 hp)",
 RS-025-026,name,MaK / Vossloh G 1206,,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,The G 1206 series locomotive is a diesel-hydraulic multi-purpose locomotive for line and shunting service.,
 RS-025-026,kind,diesel,,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,The G 1206 series locomotive is a diesel-hydraulic multi-purpose locomotive for line and shunting service.,
 RS-025-026,country,Germany,,,https://en.wikipedia.org/wiki/MaK_/_Vossloh_G1206,Wikipedia,The design was created in the mid-1990s by Maschinenbau Kiel (MaK) for German coal supplier RAG Aktiengesellschaft.,
@@ -552,9 +560,9 @@ RS-025-026,last_built,2016,,2016,https://en.wikipedia.org/wiki/MaK_/_Vossloh_G12
 RS-025-026,number_built,343 (all G 1206),,,https://en.wikipedia.org/wiki/MaK_/_Vossloh_G1206,Wikipedia,343,
 RS-025-026,wheel_arrangement,B′B′,,,https://en.wikipedia.org/wiki/MaK_/_Vossloh_G1206,Wikipedia,B′B′,
 RS-025-026,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/MaK_/_Vossloh_G1206,Wikipedia,"1,435 mm",
-RS-025-026,length,"14,700 mm over buffers",mm,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,"14,700 mm",
-RS-025-026,weight,"87.3 t (engine, service weight, Spitzke's)",t,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,87.3 t,
-RS-025-026,power,"1,500 kW (rated)",kW,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,"1,500 kW",
+RS-025-026,length,"14,700 mm over buffers",mm,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,14.700 mm,
+RS-025-026,weight,"87.3 t (engine, service weight, Spitzke's)",t,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,"87,3 t",
+RS-025-026,power,"1,500 kW (rated)",kW,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,1.500 kW,
 RS-025-026,pulling_force,"282 kN (starting, 87.3 t engine)",kN,,https://en.wikipedia.org/wiki/MaK_/_Vossloh_G1206,Wikipedia,282 kN,
 RS-025-026,top_speed,design: 100 km/h,km/h,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,100 km/h,
 RS-025-026,fuel_or_current,diesel,,,https://www.spitzke.com/en/machines/locomotives-railway-wagons/diesel-locomotives/g-1206-series/,railway company,The G 1206 series locomotive is a diesel-hydraulic multi-purpose locomotive for line and shunting service.,
@@ -578,6 +586,8 @@ RS-025-027,top_speed,design: 120 km/h,km/h,2006,https://www.railwaygazette.com/i
 RS-025-027,fuel_or_current,diesel,,,https://www.voith.com/corp-en/twogether-article-22-en-78-konzern.pdf,maker,The Maxima 40 CC 6-axle diesel-hydraulic mainline locomotive,
 RS-025-027,capacity,"8000 litres of fuel, maximum (2006 figure)",litres,2006,https://www.railwaygazette.com/in-depth/2006/07/01/european-diesel-rivals-revive-electric-versus-hydraulic-contest/,magazine,8000,
 RS-025-027,what_it_pulled,Container trains between North Sea ports and Poland (HVLE's plan),,2008,https://railwaygazette.com/news/hydraulic-locomotive-orders-roll-in/32683.article,magazine,they will be used mainly to haul container traffic between North Sea ports and Poland,
+RS-025-027,pulling_force,"519 kN (starting) and 408 kN (continuous), Wikipedia",kN,,https://en.wikipedia.org/wiki/Voith_Maxima,Wikipedia,"519 kN (117,000 lbf)",
+RS-025-027,capacity,"up to 9,000 L of fuel (Wikipedia)",L,,https://en.wikipedia.org/wiki/Voith_Maxima,Wikipedia,"up to 9,000 L (2,000 imp gal; 2,400 US gal)",
 RS-025-028,name,Voith Gravita 10 BB (DB Class 261),,,https://en.wikipedia.org/wiki/Voith_Gravita,Wikipedia,vehicles fitted with a diesel particulate filter received the class number 261.,
 RS-025-028,kind,diesel,,,https://www1.deutschebahn.com/resource/blob/12724072/92c5a5ac26fe199f2be86857f47cdfe2/DB-260_261_05-2017-data.pdf,railway company,Diesellokomotive Baureihe 260/261,Diesel locomotive class 260/261
 RS-025-028,country,Germany,,,https://www.verkehrsrundschau.de/nachrichten/recht-geld/db-schenker-rail-praesentiert-neue-rangier-diesel-loks-3011485,magazine,ein Hightech-Produkt aus dem Hause Voith Turbo Lokomotivtechnik aus Kiel,a high-tech product from Voith Turbo Lokomotivtechnik of Kiel
@@ -596,10 +606,11 @@ RS-025-028,top_speed,design: 100 km/h,km/h,2011,https://www.verkehrsrundschau.de
 RS-025-028,fuel_or_current,diesel,,,https://www1.deutschebahn.com/resource/blob/12724072/92c5a5ac26fe199f2be86857f47cdfe2/DB-260_261_05-2017-data.pdf,railway company,Kraftstofftanks Dieselkraftstoff max. 3300 l,"Fuel tanks, diesel fuel, max. 3300 l"
 RS-025-028,capacity,max. 3300 l of fuel,l,2017,https://www1.deutschebahn.com/resource/blob/12724072/92c5a5ac26fe199f2be86857f47cdfe2/DB-260_261_05-2017-data.pdf,railway company,Kraftstofftanks Dieselkraftstoff max. 3300 l,"Fuel tanks, diesel fuel, max. 3300 l"
 RS-025-028,what_it_pulled,Shunting and light main-line work,,2011,https://www.verkehrsrundschau.de/nachrichten/recht-geld/db-schenker-rail-praesentiert-neue-rangier-diesel-loks-3011485,magazine,für den Rangier- und leichten Streckendienst,for shunting and light main-line work
+RS-025-028,power,"1,200 kW (type, Wikipedia infobox)",kW,,https://en.wikipedia.org/wiki/Voith_Gravita,Wikipedia,"1,200 kW (1,600 hp)",
 RS-025-029,name,DB Class 245 (Bombardier TRAXX DE Multi-Engine),,,https://www.deutschebahn.com/resource/blob/12724132/64bf83d0a0673d48f3da7048d0cc42ea/BR-245-DB-AG-data.pdf,railway company,Diesellokomotive Baureihe 245,Diesel locomotive class 245
 RS-025-029,kind,diesel,,,https://www.deutschebahn.com/resource/blob/12724132/64bf83d0a0673d48f3da7048d0cc42ea/BR-245-DB-AG-data.pdf,railway company,Diesellokomotive Baureihe 245,Diesel locomotive class 245
 RS-025-029,country,Germany,,,https://www.railwaygazette.com/freight/db-regio-orders-multi-engine-traxx-diesel-locomotives/35859.article,magazine,Assembly of the 160 km/h locomotives will take place at Bombardier’s Kassel plant,
-RS-025-029,railroad,DB Regio,,,https://www.railwaygazette.com/traction-and-rolling-stock/traxx-me-handed-over-in-bayern/39553.article,magazine,"for up to 200 locos placed by DB Regio in April 2011,",
+RS-025-029,railroad,DB Regio,,,https://www.railwaygazette.com/traction-and-rolling-stock/traxx-me-handed-over-in-bayern/39553.article,magazine,for up to 200 locos placed by DB Regio in April 2011,
 RS-025-029,maker,"Bombardier, Kassel",,,https://www.railwaygazette.com/freight/db-regio-orders-multi-engine-traxx-diesel-locomotives/35859.article,magazine,Assembly of the 160 km/h locomotives will take place at Bombardier’s Kassel plant,
 RS-025-029,price_new,€62m for the first 20,EUR,2011,https://www.railwaygazette.com/freight/db-regio-orders-multi-engine-traxx-diesel-locomotives/35859.article,magazine,includes a €62m firm order for an initial 20 locomotives to be delivered from mid-2013,
 RS-025-029,wheel_arrangement,Bo'Bo',,,https://www.allianz-pro-schiene.de/wp-content/uploads/2015/11/120913-InnovationIII_Multi-Engine-Lokomotive.pdf,history society,Bo‘Bo‘,
@@ -611,8 +622,9 @@ RS-025-029,top_speed,design: 140 / 160 km/h,km/h,2012,https://www.allianz-pro-sc
 RS-025-029,fuel_or_current,diesel,,,https://www.deutschebahn.com/resource/blob/12724132/64bf83d0a0673d48f3da7048d0cc42ea/BR-245-DB-AG-data.pdf,railway company,Dieselkraftstoff 2700-4000 l,Diesel fuel 2700-4000 l
 RS-025-029,capacity,2700-4000 l of fuel,l,2025,https://www.deutschebahn.com/resource/blob/12724132/64bf83d0a0673d48f3da7048d0cc42ea/BR-245-DB-AG-data.pdf,railway company,Dieselkraftstoff 2700-4000 l,Diesel fuel 2700-4000 l
 RS-025-029,what_it_pulled,Double-deck passenger trains between Munich and Simbach,,,https://www.railwaygazette.com/traction-and-rolling-stock/traxx-me-handed-over-in-bayern/39553.article,magazine,They will be used to haul double-deck trainsets on the München – Simbach route,
+RS-025-029,power,four diesel engines of 540 kW each (at the 2011 order),kW,2011,https://www.railwaygazette.com/freight/db-regio-orders-multi-engine-traxx-diesel-locomotives/35859.article,magazine,the four 540 kW,
 RS-025-030,name,Alstom Prima H3,,,https://www.alstom.com/press-releases-news/2016/10/alstom-hands-over-five-prima-h3-locomotives-to-deutsche-bahn,maker,Alstom handed over five Prima H3 hybrid shunting locomotives to Deutsche Bahn,
-RS-025-030,kind,diesel (hybrid with battery),,,https://www.alstom.com/press-releases-news/2016/10/alstom-hands-over-five-prima-h3-locomotives-to-deutsche-bahn,maker,The 350 kW diesel generator meets the requirements of exhaust gas standard stage IIIB,
+RS-025-030,kind,diesel,,,https://www.alstom.com/press-releases-news/2016/10/alstom-hands-over-five-prima-h3-locomotives-to-deutsche-bahn,maker,The 350 kW diesel generator meets the requirements of exhaust gas standard stage IIIB,
 RS-025-030,country,Germany,,,https://www.railway-technology.com/projects/h3-hybrid-shunting-locomotive-project/,magazine,"manufactured at Alstom’s Stendal site in Scaxony-Anhalt, Germany",
 RS-025-030,railroad,Deutsche Bahn,,,https://www.alstom.com/press-releases-news/2016/10/alstom-hands-over-five-prima-h3-locomotives-to-deutsche-bahn,maker,Alstom handed over five Prima H3 hybrid shunting locomotives to Deutsche Bahn,
 RS-025-030,railroad,Volkswagen and Audi,,,https://www.railway-technology.com/projects/h3-hybrid-shunting-locomotive-project/,magazine,"Alstom has delivered five H3 locomotives to Deutsche Bahn (DB), and one locomotive each to Volkswagen and Audi",
@@ -638,10 +650,10 @@ RS-025-031,maker,"Vossloh, Kiel",,,https://en.wikipedia.org/wiki/Vossloh_G6,Wiki
 RS-025-031,first_built,2008,,2008,https://en.wikipedia.org/wiki/Vossloh_G6,Wikipedia,The first locomotive of the class was shown on InnoTrans 2008.,
 RS-025-031,last_built,2017,,2017,https://en.wikipedia.org/wiki/Vossloh_G6,Wikipedia,2008–2017,
 RS-025-031,number_built,133 (plus 1 G6 ME),,,https://en.wikipedia.org/wiki/Vossloh_G6,Wikipedia,G6: 133 G6 ME: 1,
-RS-025-031,price_new,€25m for 18,EUR,2010,https://railwaygazette.com/news/vps-orders-18-vossloh-shunting-locomotives/34911.article,magazine,awarded Vossloh Locomotives a €25m contract to supply 18 G6 diesel shunting locomotives from early 2011.,
+RS-025-031,price_new,€25m for 18,EUR,,https://railwaygazette.com/news/vps-orders-18-vossloh-shunting-locomotives/34911.article,magazine,awarded Vossloh Locomotives a €25m contract to supply 18 G6 diesel shunting locomotives from early 2011.,
 RS-025-031,wheel_arrangement,C,,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Achsanordnung C,Wheel arrangement C
 RS-025-031,track_gauge,"1.435 mm (1,435 mm)",mm,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Spurweite 1.435 mm,"Track gauge 1,435 mm"
-RS-025-031,length,"10.350 mm / 10.790 mm (over buffers, without / with crash elements)",mm,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Länge über Puffer ohne / mit Stoßverzehrelementen 10.350 mm / 10.790 mm,"Length over buffers without / with crash elements 10,350 mm / 10,790 mm"
+RS-025-031,length,"10.350 mm / 10.790 mm (10,350 / 10,790 mm over buffers, without / with crash elements)",mm,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Länge über Puffer ohne / mit Stoßverzehrelementen 10.350 mm / 10.790 mm,"Length over buffers without / with crash elements 10,350 mm / 10,790 mm"
 RS-025-031,weight,"60 t to 67,5 t (engine)",t,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,"Masse 60 t bis 67,5 t",Mass 60 t to 67.5 t
 RS-025-031,power,ca. 650 kW (rated),kW,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Dieselmotorleistung / Motordrehzahl ca. 650 kW / 1.800 min-1,"Diesel engine power / speed about 650 kW / 1,800 rpm"
 RS-025-031,pulling_force,194 kN to 219 kN (starting),kN,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Anfahrzugkraft 194 kN bis 219 kN,Starting pull 194 kN to 219 kN
@@ -649,6 +661,7 @@ RS-025-031,top_speed,design: 35 km/h (up to 80 km/h as an option),km/h,,https://
 RS-025-031,fuel_or_current,diesel,,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Dieselkraftstoffvorrat ca. 1.800 l,"Diesel fuel supply about 1,800 l"
 RS-025-031,capacity,"ca. 1.800 l of fuel (1,800 l)",l,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,Dieselkraftstoffvorrat ca. 1.800 l,"Diesel fuel supply about 1,800 l"
 RS-025-031,what_it_pulled,Shunting on local networks,,,https://www.eisenbahn-kurier.de/images/stories/hersteller-pfds/g_6_de.pdf,maker,optimiert für den Rangiereinsatz in lokalen Netzen,optimized for shunting on local networks
+RS-025-031,top_speed,40 or 80 km/h (Wikipedia),km/h,,https://en.wikipedia.org/wiki/Vossloh_G6,Wikipedia,40 or 80 km/h (25 or 50 mph),
 RS-025-032,name,Vossloh DE 18,,,https://www.railwaygazette.com/traction-and-rolling-stock/akiem-orders-44-locomotives/42905.article,magazine,44 Type DE18 diesel-electric locomotives,
 RS-025-032,kind,diesel,,,https://www.railwaygazette.com/traction-and-rolling-stock/akiem-orders-44-locomotives/42905.article,magazine,44 Type DE18 diesel-electric locomotives,
 RS-025-032,country,Germany,,,https://www.railwaygazette.com/traction-and-rolling-stock/akiem-orders-44-locomotives/42905.article,magazine,manufactured at Vossloh’s new €40m factory which is nearing completion in Kiel.,
@@ -668,3 +681,5 @@ RS-025-032,pulling_force,300 kN (starting),kN,,https://www.vl-rs.com/cms/upload/
 RS-025-032,top_speed,design: 120 km/h,km/h,,https://www.vl-rs.com/cms/upload/factsheets/VR-Factsheet-DE18-EN-screen.pdf,maker,Top speed 120 km/h,
 RS-025-032,fuel_or_current,diesel,,,https://www.vl-rs.com/cms/upload/factsheets/VR-Factsheet-DE18-EN-screen.pdf,maker,Diesel engine MTU 12V 4000,
 RS-025-032,capacity,"3.700 l / 2.700 l of fuel (3,700 / 2,700 l)",l,,https://www.vl-rs.com/cms/upload/factsheets/VR-Factsheet-DE18-EN-screen.pdf,maker,Fuel tank capacity 3.700 l / 2.700 l,
+RS-025-032,pulling_force,291 kN (Wikipedia),kN,,https://en.wikipedia.org/wiki/Vossloh_DE_18,Wikipedia,291 kN,
+RS-025-032,capacity,"4,100 L of fuel (Wikipedia)",L,,https://en.wikipedia.org/wiki/Vossloh_DE_18,Wikipedia,"4,100 L (900 imp gal; 1,100 US gal)",

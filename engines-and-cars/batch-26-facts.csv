@@ -1,0 +1,672 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-026-001,name,Siemens & Halske electric exhibition locomotive (1879),,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,"Elektrische Lokomotive, Siemens & Halske","Electric locomotive, Siemens & Halske"
+RS-026-001,kind,electric,,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,Die von Siemens & Halske entwickelte Lok ist die erste betriebstaugliche elektrische Eisenbahn der Welt.,The locomotive developed by Siemens & Halske is the world's first serviceable electric railway.
+RS-026-001,country,Germany,,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,Die von Siemens & Halske entwickelte Lok ist die erste betriebstaugliche elektrische Eisenbahn der Welt.,The locomotive developed by Siemens & Halske is the world's first serviceable electric railway.
+RS-026-001,railroad,Berlin trade exhibition (Berliner Gewerbeausstellung) demonstration line,,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,Die Maschine entstand als Demonstrationsobjekt für die Berliner Gewerbeausstellung 1879.,The machine was made as a demonstration piece for the 1879 Berlin trade exhibition.
+RS-026-001,maker,"Siemens & Halske, Berlin",,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,"Schild: Siemens & Halske, Berlin","Plate: Siemens & Halske, Berlin"
+RS-026-001,first_built,1879,,1879,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,Herstellung: 1879,Made: 1879
+RS-026-001,track_gauge,480 mm,mm,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,480 mm Spurweite,480 mm gauge
+RS-026-001,length,"1470 mm (height 900 mm, width 850 mm)",mm,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,900 x 850 x 1470 mm,
+RS-026-001,weight,954 kg,kg,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,Masse: 954 kg,Mass: 954 kg
+RS-026-001,power,2.2 kW (3 PS) (service or design not stated),kW,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,"2,2 kW (3 PS)",
+RS-026-001,top_speed,7 km/h (service or design not stated),km/h,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,7 km/h,
+RS-026-001,fuel_or_current,150 V direct current,V,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,"Gleisstrommotor, 150 V Betriebsspannung","Direct-current motor, 150 V operating voltage"
+RS-026-001,fuel_or_current,conductor rail,,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,"das Konzept von Werner Siemens, zur Energieversorgung Stromschiene und Stromabnehmer zu nutzen",Werner Siemens's concept of using a conductor rail and current collector for the power supply
+RS-026-001,what_it_pulled,"about 90,000 exhibition visitors on a 300 m oval",,,https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/3720/,museum,transportierte sie auf einem Gleisoval von 300 m Streckenlänge rund 90.000 Ausstellungsgäste,"it carried around 90,000 exhibition visitors on a 300 m oval of track"
+RS-026-002,name,"Siemens & Halske mine locomotive ""Dorothea""",,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,"auf den Namen Dorothea (griechisch, „Gabe Gottes“) getaufte Lok","locomotive christened Dorothea (Greek, 'gift of God')"
+RS-026-002,maker,Siemens & Halske,,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,Die von Siemens & Halske gelieferte Grubenlokomotive,The mine locomotive supplied by Siemens & Halske
+RS-026-002,weight,1550 kg,kg,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,ein Gewicht von 1550 kg,a weight of 1550 kg
+RS-026-002,length,2430 mm,mm,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,eine Länge von 2430 mm,a length of 2430 mm
+RS-026-002,track_gauge,566 mm,mm,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,eine Spurweite von 566 mm,a gauge of 566 mm
+RS-026-002,top_speed,service: 7 km/h with 15 loaded tubs,km/h,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,mit einer Geschwindigkeit von 7 km/h,at a speed of 7 km/h
+RS-026-002,what_it_pulled,15 loaded mine tubs,,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,15 volle Hunte,15 full mine tubs
+RS-026-002,retired,after the pit closed (returned to the maker),,,https://de.wikipedia.org/wiki/Oppelschacht,Wikipedia,Nach der Stilllegung des Schachtes gab man die Dorothea an den Hersteller zurück.,After the shaft was closed the Dorothea was given back to the maker.
+RS-026-002,kind,electric,,,https://www.visit-dresden-elbland.de/en/poi/former-oppelschacht-mine-out-of-operation/,other site,"Christened Dorothea, the locomotive was the world's first electric locomotive in continuous operation",
+RS-026-002,country,Germany,,,https://www.visit-dresden-elbland.de/en/poi/former-oppelschacht-mine-out-of-operation/,other site,"Christened Dorothea, the locomotive was the world's first electric locomotive in continuous operation",
+RS-026-002,railroad,"Oppelschacht colliery (Zauckerode, Freital, Saxony)",,,https://www.visit-dresden-elbland.de/en/poi/former-oppelschacht-mine-out-of-operation/,other site,"Here, on 25 August 1882, the mine locomotive supplied by Siemens & Halske completed its first test run.",
+RS-026-002,first_built,1882,,1882,https://www.visit-dresden-elbland.de/en/poi/former-oppelschacht-mine-out-of-operation/,other site,"Here, on 25 August 1882, the mine locomotive supplied by Siemens & Halske completed its first test run.",
+RS-026-002,survivors_today,"At Burgk Castle, Freital (checked 24 December 2026)",,,https://www.visit-dresden-elbland.de/en/poi/former-oppelschacht-mine-out-of-operation/,other site,can be seen today at Burgk Castle.,
+RS-026-002,survivors_today,on loan from the Siemens Forum in Munich (checked 24 December 2026),,,https://www.visit-dresden-elbland.de/en/poi/staedtische-sammlungen-freital/,other site,"which was in service in the region from 1882, on loan from the Siemens Forum in Munich.",
+RS-026-003,name,AEG / UEG overhead-wire mine locomotive for main haulage roads (Bo-el),,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,Fahrdrahtlokomotive für Hauptstrecken der AEG und UEG,Overhead-wire locomotive for main haulage roads by AEG and UEG
+RS-026-003,kind,electric,,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,"Schwarze Fahrdrahtlokomotive mit einseitigen, überdachten Steuerstand und zwei Bügelstromabnehmern aus Kupfer",Black overhead-wire locomotive with a roofed control stand at one end and two copper bow collectors
+RS-026-003,country,Germany,,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,Union-Elektricitäts-Gesellschaft [Berlin],
+RS-026-003,maker,AEG,,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,AEG AG,
+RS-026-003,maker,"Union-Elektricitäts-Gesellschaft, Berlin",,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,Union-Elektricitäts-Gesellschaft [Berlin],
+RS-026-003,first_built,1897-1907 (date range of manufacture for the museum's example),,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,1897-1907,
+RS-026-003,wheel_arrangement,Bo (printed Bo-el),,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,Bo-el,
+RS-026-003,wheel_arrangement,"two driven axles, each with its own nose-suspended motor",,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,"Zwei Triebachsen, jeweils mit einen Tatzlagermotor angetrieben.","Two driven axles, each driven by a nose-suspended motor."
+RS-026-003,track_gauge,600 mm,mm,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,Spurweite 600 mm,Gauge 600 mm
+RS-026-003,length,"3300 mm (height 2000 mm, width 980 mm)",mm,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,Höhe: 2000 mm; Breite: 980 mm; Länge: 3300 mm,Height 2000 mm; width 980 mm; length 3300 mm
+RS-026-003,weight,5.4 t,t,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,"Gewicht: 5,4 t",Weight: 5.4 t
+RS-026-003,fuel_or_current,overhead wire (voltage not stated),,,https://westfalen.museum-digital.de/pdf/object/14131.pdf?lang=de,museum,Fahrdrahtlokomotive für Hauptstrecken der AEG und UEG,Overhead-wire locomotive for main haulage roads by AEG and UEG
+RS-026-004,name,LAG Nos. 1-5 (Class E 69),,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,Only five of these class E 69 locomotives were built for the Munich-based privately owned railway company LAG.,
+RS-026-004,railroad,"Lokalbahn AG (LAG), Munich",,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,Only five of these class E 69 locomotives were built for the Munich-based privately owned railway company LAG.,
+RS-026-004,country,Germany,,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,Only five of these class E 69 locomotives were built for the Munich-based privately owned railway company LAG.,
+RS-026-004,number_built,5 (whole class),,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,Only five of these class E 69 locomotives were built for the Munich-based privately owned railway company LAG.,
+RS-026-004,maker,Krauss / Siemens-Schuckertwerke (E 69 02),,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,Krauss/Siemens-Schuckertwerke (SSW),
+RS-026-004,length,"7,350 mm (E 69 02)",mm,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,"7,350 mm",
+RS-026-004,power,416 HP / 306 kW (E 69 02; rating not stated),kW,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,416 HP / 306 kW,
+RS-026-004,top_speed,50 km/h (E 69 02; service or design not stated),km/h,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,50 km/h,
+RS-026-004,fuel_or_current,"5.5 kV, 16 Hz single-phase alternating current",,1904,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,"In 1904, the LAG therefore chose 5.5 kV, 16 Hz single-phase alternating current",
+RS-026-004,fuel_or_current,"15 kV, 16 2/3 Hz from 1954",,1954,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,the line switched to Deutsche Bundesbahn's 15 kV 16 2/3 Hz electrification system,
+RS-026-004,retired,1997 (DB Museum: end of regular service),,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,were in regular service until 1997,
+RS-026-004,survivors_today,"E 69 03 at DB Museum Koblenz, working (checked 24 December 2026)",,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-e6902,museum,E 69 03 is still in use today at the DB Museum in Koblenz as a working museum locomotive.,
+RS-026-004,kind,electric,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,Als LAG 1 bis 5 wurden die fünf weitgehend ähnlichen Elektrolokomotiven der Lokalbahn,The five largely similar electric locomotives of the Lokalbahn were known as LAG 1 to 5
+RS-026-004,maker,"Katharinahütte, Rohrbach (vehicle part of LAG 1)",,,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,Der Fahrzeugteil stammte von der Maschinenfabrik Katharinahütte in Rohrbach (Saar),The vehicle part came from the Katharinahütte engineering works in Rohrbach (Saar)
+RS-026-004,maker,Maffei and SSW (LAG 5),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,im Jahre 1930 die Nr. 5 von Maffei und SSW,in 1930 No. 5 from Maffei and SSW
+RS-026-004,first_built,1905,,1905,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,Im Jahr 1905 beschaffte die LAG für 30.000 Mark eine Elektrolokomotive,"In 1905 the LAG bought an electric locomotive for 30,000 marks"
+RS-026-004,price_new,"30,000 marks (LAG 1, 1905)",Mark,1905,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,Im Jahr 1905 beschaffte die LAG für 30.000 Mark eine Elektrolokomotive,"In 1905 the LAG bought an electric locomotive for 30,000 marks"
+RS-026-004,last_built,1930,,1930,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,im Jahre 1930 die Nr. 5 von Maffei und SSW,in 1930 No. 5 from Maffei and SSW
+RS-026-004,known_faults,LAG 4 had a transformer flashover with a cable fire in 1929,,1929,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,Die Lokomotive erhielt 1929 einen Transformator-Überschlag mit Kabelbrand,In 1929 the locomotive suffered a transformer flashover with cable fire
+RS-026-004,retired,E 69 01 on 25 November 1954,,1954,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,So wurde die E 69 01 am 25. November 1954 ausgemustert.,E 69 01 was withdrawn on 25 November 1954.
+RS-026-004,retired,E 69 02 and 03 on 29 June 1982 (Wikipedia),,1982,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,"blieben für Sonderzugeinsätze noch bis zum 29. Juni 1982 im Einsatzbestand, dann erfolgte die Ausmusterung.","remained on the books for special trains until 29 June 1982, then were withdrawn."
+RS-026-004,survivors_today,E 69 02 at DB Museum Nuremberg (page copy of 9 April 2025),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,befindet sich in Fahrzeughalle 1 des DB-Museums Nürnberg,is in vehicle hall 1 of the DB Museum Nuremberg
+RS-026-004,survivors_today,E 69 05 owned by the Bayerischer Localbahnverein (page copy of 9 April 2025),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_69,Wikipedia,im Besitz des Bayerischen Localbahnvereins,owned by the Bavarian Localbahn Association
+RS-026-005,name,Prussian EG 511 to EG 537 (DRG Class E 71),,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Die zweimotorigen Elektrolokomotiven EG 511 bis EG 537 der Preußischen Staatsbahn waren,The two-motor electric locomotives EG 511 to EG 537 of the Prussian State Railways were
+RS-026-005,kind,electric,,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Die zweimotorigen Elektrolokomotiven EG 511 bis EG 537 der Preußischen Staatsbahn waren,The two-motor electric locomotives EG 511 to EG 537 of the Prussian State Railways were
+RS-026-005,country,Germany,,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Die zweimotorigen Elektrolokomotiven EG 511 bis EG 537 der Preußischen Staatsbahn waren,The two-motor electric locomotives EG 511 to EG 537 of the Prussian State Railways were
+RS-026-005,railroad,Prussian State Railways,,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Mit Beginn der Elektrifizierung bestellte die Preußische Staatsbahn 1913 zunächst 18 Lokomotiven,"When electrification began, the Prussian State Railways ordered an initial 18 locomotives in 1913"
+RS-026-005,maker,"AEG, Hennigsdorf (E 71 28)",,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,die 1922 bei der AEG in Hennigsdorf gebaute Lok,the locomotive built in 1922 by AEG in Hennigsdorf
+RS-026-005,first_built,1914,,1914,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Die erste Lok (EG 511) wurde im Jahr 1914 ausgeliefert.,The first locomotive (EG 511) was delivered in 1914.
+RS-026-005,last_built,1922,,1922,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Die restlichen Lokomotiven wurden 1921 und 22 ausgeliefert,The remaining locomotives were delivered in 1921 and 22
+RS-026-005,number_built,27 (whole class),,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,27 als EG 511 – EG 537 gebaut,27 built as EG 511 to EG 537
+RS-026-005,wheel_arrangement,two powered bogies,,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Die Lokomotiven bestanden grundlegend aus zwei Triebdrehgestellen mit halbhoch gelagerten Fahrmotoren,The locomotives basically consisted of two powered bogies with half-high mounted traction motors
+RS-026-005,top_speed,65 km/h after a gearing change (service or design not stated),km/h,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,so dass die Höchstgeschwindigkeit nun 65 km/h betrug,so that the top speed was now 65 km/h
+RS-026-005,what_it_pulled,"up to 1,000 t",t,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,bis zu 1.000 t Last auf den elektrifizierten Netzen,"loads of up to 1,000 t on the electrified networks"
+RS-026-005,known_faults,low speed and rather weak pulling power,,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,die geringe Geschwindigkeit von 65 km/h und die eher schwache Zugkraft,the low speed of 65 km/h and the rather weak pulling power
+RS-026-005,retired,"4 August 1958 (last, E 71 28)",,1958,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Mit der E 71 28 wurde am 4. August 1958 die letzte Lokomotive ausgemustert.,"The last locomotive, E 71 28, was withdrawn on 4 August 1958."
+RS-026-005,survivors_today,3 (page copy of 9 April 2025),,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Von den einst 27 gebauten Loks blieben drei der Nachwelt erhalten:,"Of the 27 locomotives once built, three were kept for posterity:"
+RS-026-005,survivors_today,E 71 19 at DB Museum Koblenz,,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Danach kam die E 71 19 in das Freigelände der Außenstelle Koblenz des DB-Museums.,After that E 71 19 came to the open-air area of the DB Museum's Koblenz branch.
+RS-026-005,survivors_today,E 71 28 at Deutsches Technikmuseum Berlin,,,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,Seitdem steht sie in der Dauerausstellung Schienenverkehr des Deutschen Technikmuseums Berlin.,Since then it has stood in the permanent rail exhibition of the Deutsches Technikmuseum Berlin.
+RS-026-005,survivors_today,E 71 30 at Verkehrsmuseum Dresden,,1962,https://de.wikipedia.org/wiki/Preußische_EG_511_bis_EG_537,Wikipedia,kam 1962 ins Verkehrsmuseum Dresden,came to the Dresden Transport Museum in 1962
+RS-026-006,name,DRG Class E 77,,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,"Of the 56 exemplaries built in total, one unit has been preserved.",
+RS-026-006,maker,"BMAG, BMS, Krauss, LHW",,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,"BMAG, BMS, Krauss, LHW",
+RS-026-006,first_built,1924,,1924,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,1924–1926,
+RS-026-006,last_built,1926,,1926,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,1924–1926,
+RS-026-006,number_built,56 (whole class),,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,"Of the 56 exemplaries built in total, one unit has been preserved.",
+RS-026-006,power,"1-hour: 1,880 kW",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,"1,880 kW (2,520 hp)",
+RS-026-006,pulling_force,starting: 235 kN,kN,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,"235 kN (53,000 lbf)",
+RS-026-006,what_it_pulled,"freight trains of 1,800 tonnes on a 3 permille slope at 30 km/h",t,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,"Freight trains with 1,800 tonnes at a 3 permille slope with 30 km/h",
+RS-026-006,known_faults,unsatisfactory running,,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,One was never really satisfied with its running abilities.,
+RS-026-006,known_faults,problems with flexible electric cables,,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,there were often problems due to the many flexible electric cables.,
+RS-026-006,retired,1968,,1968,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,1968,
+RS-026-006,replaced_by,newer electric locomotives,,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,"When sufficient numbers of new electric locomotives were available, Class E 77 was retired",
+RS-026-006,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRG_Class_E_77,Wikipedia,DRG Class E 77,
+RS-026-006,kind,electric,,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,Manufacturer of the electrical part,
+RS-026-006,country,Germany,,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,DB museum Nürnberg,
+RS-026-006,maker,Krauss with Bergmann (BEW) electrical part (E 77 10),,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,"Krauss: Lokomotivfabrik Krauss & Comp., München",
+RS-026-006,wheel_arrangement,(1'B)'(B1')' (E 77 10),,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,(1´B)'(B1´)',
+RS-026-006,track_gauge,1435 mm,mm,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,1 435 mm,
+RS-026-006,length,16250 mm over buffers,mm,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,16 250 mm,
+RS-026-006,weight,"113 t, operating weight",t,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,113 t,
+RS-026-006,power,"continuous: 1600 or 1180 kW, depending on the reference",kW,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,1 600 or 1 180 kW (depending on the reference literature),
+RS-026-006,pulling_force,"starting: 24000 or 19700 kp, depending on the reference",kp,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,24 000 or 19 700 kp (depending on the reference literature),
+RS-026-006,top_speed,65 km/h; 55 km/h for E 77 10 since April 2014 (service),km/h,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,"65 km/h, since April 2014: 55 km/h",
+RS-026-006,fuel_or_current,"15 kV, 16 2/3 Hz AC, overhead",,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,"overhead catenary, 15 kV, 16 2/3 Hz AC",
+RS-026-006,survivors_today,"1: E 77 10, owned by the DB Museum, in the care of IG Bw Dresden-Altstadt (checked 24 December 2026)",,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/electrical-locomotives/e77-10,history society,DB museum Nürnberg,
+RS-026-007,name,DRG Class E 91,,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,Three different types of German electric goods train locomotive belonged to the Deutsche Reichsbahn's DRG Class E 91.,
+RS-026-007,kind,electric,,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,Three different types of German electric goods train locomotive belonged to the Deutsche Reichsbahn's DRG Class E 91.,
+RS-026-007,country,Germany,,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,Three different types of German electric goods train locomotive belonged to the Deutsche Reichsbahn's DRG Class E 91.,
+RS-026-007,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,the first order was placed by the Deutsche Reichsbahn for 30 heavy goods train electric locomotives,
+RS-026-007,maker,Krauss (mechanical) and WASSEG (electrical),,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,They were delivered by Krauss (mechanical elements) and WASSEG (electrical equipment) in 1925 and 1926.,
+RS-026-007,first_built,1925,,1925,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,1925–1927,
+RS-026-007,last_built,1927 (E 91.0 and E 91.8),,1927,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,1925–1927,
+RS-026-007,number_built,34 (E 91 01-20 and 81-94),,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,34,
+RS-026-007,number_built,12 numbers more in the E 91.9 series (E 91 95-106),,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,DRG E 91 95–106,
+RS-026-007,wheel_arrangement,C+C,,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,C+C,
+RS-026-007,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,"1,435 mm",
+RS-026-007,length,"16,700 mm over beams",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,"16,700 mm",
+RS-026-007,weight,"123.7 t, service weight",t,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,123.7 t,
+RS-026-007,power,"1-hour: 2,200 kW",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,"2,200 kW (3,000 hp)",
+RS-026-007,power,"continuous: 1,660 kW",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,"1,660 kW (2,230 hp)",
+RS-026-007,pulling_force,starting: 294 kN,kN,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,294 kN,
+RS-026-007,top_speed,55 km/h (service or design not stated),km/h,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,55 km/h (34 mph),
+RS-026-007,fuel_or_current,"15 kV 16.7 Hz AC, overhead",,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,15 kV 16.7 Hz AC Catenary,
+RS-026-007,what_it_pulled,"goods trains of 1,200 tonnes at 35 km/h on a 10 permille incline",t,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,"haul goods trains of 1,200 tonnes at 35 km/h on a 10 ‰ incline",
+RS-026-007,known_faults,low top speed kept them mainly on shunting,,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,"Due to their low top speed, they were mainly used on shunting duties.",
+RS-026-007,retired,1969 to 1975,,1975,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,They were retired between 1969 and 1975.,
+RS-026-007,survivors_today,E 91 099 at Augsburg Railway Park (page copy of 21 December 2026),,,https://en.wikipedia.org/wiki/DRG_Class_E_91,Wikipedia,She is at present in the Augsburg Railway Park,
+RS-026-008,name,DRG Class E 16,,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,DRG Class E 16,
+RS-026-008,kind,electric,,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-026-008,country,Germany,,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,K.Bay.Sts.E: 21 001 – 21 010,
+RS-026-008,railroad,Deutsche Reichsbahn (Bavarian numbers first),,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,DRG E 16 01 – E 16 21,
+RS-026-008,maker,"Krauss & Comp. / Krauss-Maffei (mechanical); Brown, Boveri & Cie (electrical)",,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"Electrical: Brown, Boveri & Cie",
+RS-026-008,maker,"Krauss & Comp. / Krauss-Maffei (mechanical); Brown, Boveri & Cie (electrical)",,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,& Comp./Krauss-Maffei,
+RS-026-008,first_built,1926,,1926,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,The first series (E 16 01 to E 16 10) was delivered in 1926,
+RS-026-008,last_built,1933,,1933,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,1932–1933,
+RS-026-008,number_built,21 (whole class),,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,21,
+RS-026-008,wheel_arrangement,1'Do1',,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,1′Do1′,
+RS-026-008,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"1,435 mm",
+RS-026-008,length,"16,300 mm over buffers",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"16,300 mm",
+RS-026-008,weight,"110.8 t, service weight",t,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,110.8 t,
+RS-026-008,power,"1-hour: 2,340 kW (E 16 01-10)",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"2,340 kW (3,140 hp)",
+RS-026-008,power,"1-hour: 2,944 kW (E 16 18-21)",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"2,944 kW (3,948 hp)",
+RS-026-008,pulling_force,"starting: 14,500 kp (E 16 01-10)",kp,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"14,500 kp",
+RS-026-008,pulling_force,"starting: 20,000 kp (E 16 11-21)",kp,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"20,000 kp",
+RS-026-008,top_speed,120 km/h (service or design not stated),km/h,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,120 km/h (75 mph),
+RS-026-008,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-026-008,retired,"31 January 1980 (last, 116 009)",,1980,https://en.wikipedia.org/wiki/DRG_Class_E_16,Wikipedia,"On 31 January 1980, the last Class 116 locomotive, number 116 009, was finally retired.",
+RS-026-008,what_it_pulled,express trains from 1926,,,https://bahnwelt.de/en/?p=6574,museum,express train services from 1926,
+RS-026-008,survivors_today,"E 16 08 at Bahnwelt Darmstadt-Kranichstein, on permanent loan (checked 24 December 2026)",,,https://bahnwelt.de/en/?p=6574,museum,"In 1988, we received the locomotive as a permanent lending to look after it and to supplement our own collection.",
+RS-026-008,retired,1978 (E 16 08),,1978,https://bahnwelt.de/en/?p=6574,museum,In 1968 it was renumbered 116 008-4 and was withdrawn from service in 1978.,
+RS-026-009,name,Bavarian EP 5 (DRG Class E 52),,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,Electric locomotive EP 5,
+RS-026-009,kind,electric,,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,a new electric locomotive design for heavy passenger services,
+RS-026-009,country,Germany,,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,could haul heavy passenger trains on the electrified Bavarian lines,
+RS-026-009,maker,Maffei / Siemens-Schuckert / AEG,,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,Maffei/ Siemens-Schuckert/ AEG,
+RS-026-009,length,"17,210 mm",mm,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,"17,210 mm",
+RS-026-009,weight,"140 t, service weight",t,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,140 t,
+RS-026-009,power,"2,991 HP / 2,200 kW (rating not stated)",kW,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,2.991 HP/ 2.200 kW,
+RS-026-009,top_speed,90 km/h (service or design not stated),km/h,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,90 km/h,
+RS-026-009,what_it_pulled,heavy passenger trains on electrified Bavarian lines,,,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,could haul heavy passenger trains on the electrified Bavarian lines,
+RS-026-009,retired,1970 (museum engine E 52 34),,1970,https://dbmuseum.de/en/nuremberg/vehicles/electric-locomotive-ep-5,museum,It was only withdrawn in 1970.,
+RS-026-009,railroad,"Deutsche Reichsbahn, Bavarian group administration",,,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,Die Hersteller lieferten die Lokomotiven in den Jahren 1924 und 1925 an die Gruppenverwaltung Bayern der DR,The makers delivered the locomotives in 1924 and 1925 to the Bavarian group administration of the DR
+RS-026-009,first_built,1924,,1924,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,Die Hersteller lieferten die Lokomotiven in den Jahren 1924 und 1925 an die Gruppenverwaltung Bayern der DR,The makers delivered the locomotives in 1924 and 1925 to the Bavarian group administration of the DR
+RS-026-009,last_built,1925,,1925,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,Die Hersteller lieferten die Lokomotiven in den Jahren 1924 und 1925 an die Gruppenverwaltung Bayern der DR,The makers delivered the locomotives in 1924 and 1925 to the Bavarian group administration of the DR
+RS-026-009,number_built,35 (whole class),,,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,Von den 35 gebauten Loks der Baureihe E 52 blieb nur eine Maschine erhalten.,"Of the 35 class E 52 locomotives built, only one machine survived."
+RS-026-009,wheel_arrangement,2'BB2',,,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,eine 2’BB2’-Lokomotive,a 2'BB2' locomotive
+RS-026-009,retired,"1973 (last, 152 014)",,1973,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,mit 152 014 die letzte Maschine dieser Baureihe ausgemustert,with 152 014 the last machine of this class was withdrawn
+RS-026-009,replaced_by,new electric locomotives,,,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,"neue, leistungsfähige Elektrolokomotiven in ausreichender Zahl","new, powerful electric locomotives in sufficient numbers"
+RS-026-009,survivors_today,"1: E 52 34, DB Museum Nuremberg (page copy of 8 April 2025)",,,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,Von den 35 gebauten Loks der Baureihe E 52 blieb nur eine Maschine erhalten.,"Of the 35 class E 52 locomotives built, only one machine survived."
+RS-026-009,survivors_today,"1: E 52 34, DB Museum Nuremberg (page copy of 8 April 2025)",,,https://de.wikipedia.org/wiki/Bayerische_EP_5,Wikipedia,im Besitz des DB-Museum Nürnberg,owned by the DB Museum Nuremberg
+RS-026-010,name,DRG Class E 95,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Die Baureihe E 95 sind schwere elektrische Güterzuglokomotiven der Deutschen Reichsbahn-Gesellschaft,Class E 95 are heavy electric goods locomotives of the Deutsche Reichsbahn-Gesellschaft
+RS-026-010,kind,electric,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Die Baureihe E 95 sind schwere elektrische Güterzuglokomotiven der Deutschen Reichsbahn-Gesellschaft,Class E 95 are heavy electric goods locomotives of the Deutsche Reichsbahn-Gesellschaft
+RS-026-010,country,Germany,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Die Baureihe E 95 sind schwere elektrische Güterzuglokomotiven der Deutschen Reichsbahn-Gesellschaft,Class E 95 are heavy electric goods locomotives of the Deutsche Reichsbahn-Gesellschaft
+RS-026-010,railroad,Deutsche Reichsbahn-Gesellschaft,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Die Baureihe E 95 sind schwere elektrische Güterzuglokomotiven der Deutschen Reichsbahn-Gesellschaft,Class E 95 are heavy electric goods locomotives of the Deutsche Reichsbahn-Gesellschaft
+RS-026-010,maker,AEG (mechanical part),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,beauftragte die AEG mit der Lieferung des mechanischen Teiles von sechs Lokomotiven,commissioned AEG to supply the mechanical part of six locomotives
+RS-026-010,maker,Siemens-Schuckertwerke (electrical equipment),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,die Siemens-Schuckertwerke die elektrische Ausrüstung übernehmen,Siemens-Schuckertwerke to take on the electrical equipment
+RS-026-010,first_built,1927,,1927,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Von Dezember 1927 bis Juni 1928 wurden sechs Lokomotiven geliefert,From December 1927 to June 1928 six locomotives were delivered
+RS-026-010,last_built,1928,,1928,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Von Dezember 1927 bis Juni 1928 wurden sechs Lokomotiven geliefert,From December 1927 to June 1928 six locomotives were delivered
+RS-026-010,number_built,6 (whole class),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Von Dezember 1927 bis Juni 1928 wurden sechs Lokomotiven geliefert,From December 1927 to June 1928 six locomotives were delivered
+RS-026-010,wheel_arrangement,1'Co+Co1',,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,1’Co+Co1’-Lokomotive mit Tatzlagerantrieb,1'Co+Co1' locomotive with nose-suspended drive
+RS-026-010,power,2760 kW developed in a starting test,kW,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,eine Leistung von 2760 kW entwickelte,developed an output of 2760 kW
+RS-026-010,top_speed,"70 km/h (set limit, service)",km/h,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Die Höchstgeschwindigkeit war auf 70 km/h festgesetzt worden.,The top speed had been set at 70 km/h.
+RS-026-010,what_it_pulled,"coal trains of 2,200 t and passenger trains of 530 t (planned loads)",t,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Kohlezüge mit 2200 t und Reisezüge mit 530 t Zugmasse,coal trains of 2200 t and passenger trains of 530 t train mass
+RS-026-010,known_faults,complicated control gear became troublesome with age,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Problematisch erwies sich mit zunehmendem Alter die komplizierte Steuerung bei den Lokomotiven,With increasing age the complicated control gear of the locomotives proved problematic
+RS-026-010,retired,last one laid aside 5 October 1970,,1970,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,am 5. Oktober 1970 abgestellt wurde,was laid aside on 5 October 1970
+RS-026-010,survivors_today,1: DB Museum Halle (page copy of 9 April 2025),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_95,Wikipedia,Eine Lokomotive befindet sich im DB Museum Halle (Saale),One locomotive is in the DB Museum Halle (Saale)
+RS-026-011,name,DRG Class E 17,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Die Lokomotiven der Baureihe E 17 (ab 1968 als DB-Baureihe 117 bezeichnet) waren Elektrolokomotiven,The locomotives of class E 17 (from 1968 called DB class 117) were electric locomotives
+RS-026-011,kind,electric,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Die Lokomotiven der Baureihe E 17 (ab 1968 als DB-Baureihe 117 bezeichnet) waren Elektrolokomotiven,The locomotives of class E 17 (from 1968 called DB class 117) were electric locomotives
+RS-026-011,country,Germany,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Die Lokomotiven der Baureihe E 17 (ab 1968 als DB-Baureihe 117 bezeichnet) waren Elektrolokomotiven,The locomotives of class E 17 (from 1968 called DB class 117) were electric locomotives
+RS-026-011,railroad,Deutsche Reichsbahn,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,DR-Baureihe E 17,DR class E 17
+RS-026-011,maker,"AEG and SSW (WASSEG consortium), electrical equipment",,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,lieferten die elektrische Ausrüstung der Fahrzeuge,supplied the electrical equipment of the vehicles
+RS-026-011,first_built,1928,,1928,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,die 1928 und 1929 ausgeliefert wurden,which were delivered in 1928 and 1929
+RS-026-011,last_built,1929,,1929,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,die 1928 und 1929 ausgeliefert wurden,which were delivered in 1928 and 1929
+RS-026-011,number_built,38 (whole class),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Ein Jahr später wurde die Bestellung auf 38 Fahrzeuge erhöht.,A year later the order was raised to 38 vehicles.
+RS-026-011,wheel_arrangement,1'Do1',,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,"Die Lokomotiven mit der Achsfolge 1’Do1’ wogen 111,7 t und waren 15.950 mm lang.","The locomotives with the 1'Do1' wheel arrangement weighed 111.7 t and were 15,950 mm long."
+RS-026-011,weight,111.7 t,t,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,"Die Lokomotiven mit der Achsfolge 1’Do1’ wogen 111,7 t und waren 15.950 mm lang.","The locomotives with the 1'Do1' wheel arrangement weighed 111.7 t and were 15,950 mm long."
+RS-026-011,length,"15,950 mm",mm,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,"Die Lokomotiven mit der Achsfolge 1’Do1’ wogen 111,7 t und waren 15.950 mm lang.","The locomotives with the 1'Do1' wheel arrangement weighed 111.7 t and were 15,950 mm long."
+RS-026-011,power,1-hour: 2800 kW,kW,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Die Anfahrzugkraft betrug 235 kN bei einer Stundenleistung von 2800 kW.,The starting tractive effort was 235 kN with a one-hour output of 2800 kW.
+RS-026-011,pulling_force,starting: 235 kN,kN,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Die Anfahrzugkraft betrug 235 kN bei einer Stundenleistung von 2800 kW.,The starting tractive effort was 235 kN with a one-hour output of 2800 kW.
+RS-026-011,top_speed,120 km/h (service or design not stated),km/h,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,mit einer Höchstgeschwindigkeit von 120 km/h,with a top speed of 120 km/h
+RS-026-011,what_it_pulled,630 t trains at 95 km/h on the level,t,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Die Maschinen konnten 630-t-Züge in der Ebene mit 95 km/h,The machines could take 630 t trains on the level at 95 km/h
+RS-026-011,retired,"24 April 1980 (last, 117 106)",,1980,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Die letzte 117 (117 106) wurde am 24. April 1980 ausgemustert.,The last 117 (117 106) was withdrawn on 24 April 1980.
+RS-026-011,replaced_by,E 04 on part of its duties,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,durch neugelieferte Lokomotiven der Baureihe E 04 ersetzt,replaced by newly delivered class E 04 locomotives
+RS-026-011,survivors_today,"1: E 17 113, DGEG museum, Neustadt/Weinstrasse (page copy of 8 April 2025)",,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Erhalten geblieben ist die ehemals schlesische E 17 113.,The former Silesian E 17 113 has been preserved.
+RS-026-011,survivors_today,"1: E 17 113, DGEG museum, Neustadt/Weinstrasse (page copy of 8 April 2025)",,,https://de.wikipedia.org/wiki/DR-Baureihe_E_17,Wikipedia,Sie gehört der DGEG und ist im Eisenbahnmuseum Neustadt/Weinstraße zu besichtigen.,It belongs to the DGEG and can be seen at the Neustadt/Weinstrasse railway museum.
+RS-026-012,name,DRG Class E 04,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,DR-Baureihe E 04,DR class E 04
+RS-026-012,kind,electric,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,war eine für den Einsatz im Schnellzugverkehr entwickelte und ab 1933 eingesetzte Elektrolokomotive,was an electric locomotive developed for express service and used from 1933
+RS-026-012,country,Germany,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Die ersten zehn Maschinen E 04 01 bis 10 lieferte AEG im Jahr 1933 an die Reichsbahn aus.,"AEG delivered the first ten machines, E 04 01 to 10, to the Reichsbahn in 1933."
+RS-026-012,railroad,Deutsche Reichsbahn,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Die ersten zehn Maschinen E 04 01 bis 10 lieferte AEG im Jahr 1933 an die Reichsbahn aus.,"AEG delivered the first ten machines, E 04 01 to 10, to the Reichsbahn in 1933."
+RS-026-012,maker,AEG (E 04 01-10),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Die ersten zehn Maschinen E 04 01 bis 10 lieferte AEG im Jahr 1933 an die Reichsbahn aus.,"AEG delivered the first ten machines, E 04 01 to 10, to the Reichsbahn in 1933."
+RS-026-012,first_built,1933,,1933,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Die ersten zehn Maschinen E 04 01 bis 10 lieferte AEG im Jahr 1933 an die Reichsbahn aus.,"AEG delivered the first ten machines, E 04 01 to 10, to the Reichsbahn in 1933."
+RS-026-012,last_built,1936,,1936,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,"Zwei weitere Exemplare, die E 04 22 und 23, wurden 1936 in Dienst gestellt.","Two more, E 04 22 and 23, entered service in 1936."
+RS-026-012,number_built,23 (whole class),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Von den 23 gebauten Maschinen sind vier Exemplare erhalten geblieben,"Of the 23 machines built, four examples have survived"
+RS-026-012,wheel_arrangement,three driving axles,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Die Lokomotive stützte sich in vier Punkten auf die drei Treibachsen ab.,The locomotive rested at four points on the three driving axles.
+RS-026-012,top_speed,service: 110 km/h (first 1933 batch),km/h,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Die erste Lieferserie von 1933 war noch für 110 km/h zugelassen.,The first delivery batch of 1933 was still approved for 110 km/h.
+RS-026-012,top_speed,service: 130 km/h (E 04 09 and 10 after trials),km/h,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,wurde die Höchstgeschwindigkeit der E 04 09 und E 04 10 auf 130 km/h erhöht,the top speed of E 04 09 and E 04 10 was raised to 130 km/h
+RS-026-012,top_speed,"trial run: 151.5 km/h with a 309 t train (E 04 09, 1933)",km/h,1933,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,"mit einem 309-t-Zug 151,5 km/h erreicht hatte",had reached 151.5 km/h with a 309 t train
+RS-026-012,what_it_pulled,"600 t express trains, Magdeburg-Halle-Leipzig",t,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Beförderung von 600-t-Schnellzügen auf der neu elektrifizierten Strecke von Magdeburg über Halle bis Leipzig,hauling of 600 t express trains on the newly electrified line from Magdeburg via Halle to Leipzig
+RS-026-012,known_faults,hollow box spokes led to more wheel-centre fractures,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Die Hohlkastenspeichen der Radsterne führten zu vermehrten Radsternbrüchen,The hollow box spokes of the wheel centres led to increased wheel-centre fractures
+RS-026-012,retired,"28 January 1982 (last in DB service, 104 018)",,1982,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,am 28. Januar 1982 ausgemustert,withdrawn on 28 January 1982
+RS-026-012,survivors_today,4 (page copy of 9 April 2025),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,Von den 23 gebauten Maschinen sind vier Exemplare erhalten geblieben,"Of the 23 machines built, four examples have survived"
+RS-026-012,survivors_today,E 04 01 at Leipzig Hbf,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,ist heute auf dem Museumsgleis des Leipziger Hauptbahnhofes abgestellt,is today parked on the museum track of Leipzig main station
+RS-026-012,survivors_today,E 04 07 at Stassfurt,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,gehört den Eisenbahnfreunden im Traditionsbetriebswerk Staßfurt,belongs to the railway friends at the Stassfurt heritage depot
+RS-026-012,survivors_today,E 04 11 at Weimar,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,heute im Eisenbahnmuseum Weimar beheimatet,today based at the Weimar railway museum
+RS-026-012,survivors_today,E 04 20 at DB Museum Koblenz,,2020,https://de.wikipedia.org/wiki/DR-Baureihe_E_04,Wikipedia,ins DB-Museum nach Koblenz überführt,moved to the DB Museum in Koblenz
+RS-026-013,name,DRG Class E 44,,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,DRG Class E 44,
+RS-026-013,kind,electric,,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,Electric,
+RS-026-013,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,DRG Class E 44,
+RS-026-013,country,Germany,,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"Henschel & Son, Krauss-Maffei, Lokomotivfabrik Floridsdorf, SSW (E 44.0), AEG, BMAG (E 44.5)",
+RS-026-013,maker,"Henschel, Krauss-Maffei, Lokomotivfabrik Floridsdorf, SSW",,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"Henschel & Son, Krauss-Maffei, Lokomotivfabrik Floridsdorf, SSW (E 44.0), AEG, BMAG (E 44.5)",
+RS-026-013,first_built,1930,,1930,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,One prototype numbered as E 44 001 was built in 1930 and further 175 units,
+RS-026-013,last_built,1945 (originals),,1945,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"1930–1945 (E 44.0 originals), 1950–1965 (E 44.0 replicas and rebuilds), 1931–1935 (E 44.5)",
+RS-026-013,number_built,176 E 44.0 originals (prototype plus 175),,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"176 (E 44.0 originals), 13 (E 44.0 replicas and rebuilds), 9 (E 44.5)",
+RS-026-013,number_built,13 later replicas and rebuilds,,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"176 (E 44.0 originals), 13 (E 44.0 replicas and rebuilds), 9 (E 44.5)",
+RS-026-013,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,Bo′Bo′,
+RS-026-013,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"1,435 mm",
+RS-026-013,length,"15,290 mm over buffers",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"15,290 mm",
+RS-026-013,weight,"78.0 t, service weight",t,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,78.0 t,
+RS-026-013,power,"1-hour: 2,200 kW",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"2,200 kW (2,950 hp)",
+RS-026-013,power,"continuous: 1,860 kW",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"1,860 kW (2,490 hp)",
+RS-026-013,pulling_force,starting: 196 kN,kN,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,196 kN,
+RS-026-013,top_speed,90 km/h (service or design not stated),km/h,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,90 km/h (56 mph),
+RS-026-013,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-026-013,retired,DB 1983/1984; DR 1991,,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,DB: 1983/1984; DR: 1991,
+RS-026-013,retired,DB 1983/1984; DR 1991,,1991,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,The last locomotives were retired by DR in 1991.,
+RS-026-013,survivors_today,"21 preserved, E 44.5 included (page copy of 21 December 2026)",,,https://en.wikipedia.org/wiki/DRG_Class_E_44,Wikipedia,"21 preserved, remainder scrapped",
+RS-026-013,designer,Walter Reichel,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_44,Wikipedia,wurden ab 1930 von Walter Reichel entworfen,were designed by Walter Reichel from 1930
+RS-026-013,maker,prototype: Krauss-Maffei and Siemens-Schuckertwerke,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_44,Wikipedia,Vorserienlok (E 44 001) von Krauss-Maffei und den Siemens-Schuckertwerken,pre-series locomotive (E 44 001) by Krauss-Maffei and Siemens-Schuckertwerke
+RS-026-013,number_built,174 (German Wikipedia),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_44,Wikipedia,Insgesamt wurden 174 Maschinen gebaut,In all 174 machines were built
+RS-026-014,name,DRG Class E 18,,,https://berlin.museum-digital.de/pdf/object/9125.pdf?lang=de,museum,Elektrische Schnellzuglok E 18,Electric express locomotive E 18
+RS-026-014,kind,electric,,,https://berlin.museum-digital.de/pdf/object/9125.pdf?lang=de,museum,Elektrische Schnellzuglok E 18,Electric express locomotive E 18
+RS-026-014,number_built,53 by 1939 (whole class),,,https://berlin.museum-digital.de/pdf/object/9125.pdf?lang=de,museum,Von den bis 1939 bestellten 92 Stück wurden kriegsbedingt nur 53 gebaut.,Of the 92 ordered up to 1939 only 53 were built because of the war.
+RS-026-014,what_it_pulled,700 tonnes at 140 km/h,t,,https://berlin.museum-digital.de/pdf/object/9125.pdf?lang=de,museum,Die E 18 konnte eine Last von 700 Tonnen mit 140 km/h ziehen.,The E 18 could pull a load of 700 tonnes at 140 km/h.
+RS-026-014,railroad,Deutsche Reichsbahn,,,https://berlin.museum-digital.de/pdf/object/9125.pdf?lang=de,museum,1938 überließ die AEG der Deutschen Reichsbahn drei gleichartige Modelle.,In 1938 AEG gave the Deutsche Reichsbahn three identical models.
+RS-026-014,country,Germany,,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,Hersteller: AEG in Berlin,Maker: AEG in Berlin
+RS-026-014,maker,"AEG, Berlin",,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,Hersteller: AEG in Berlin,Maker: AEG in Berlin
+RS-026-014,wheel_arrangement,1'Do1',,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,Bauart: 1ʼDo1ʼ,Type: 1'Do1'
+RS-026-014,track_gauge,1435 mm,mm,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,Spurweite: 1435 mm,Gauge: 1435 mm
+RS-026-014,length,"16,920 mm over buffers",mm,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,Länge über Puffer: 16.920 mm,"Length over buffers: 16,920 mm"
+RS-026-014,weight,108.5 t,t,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,"Gewicht: 108,5 t",Weight: 108.5 t
+RS-026-014,power,continuous: 2840 kW,kW,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,Dauerleistung: 2840 kW,Continuous output: 2840 kW
+RS-026-014,fuel_or_current,"15 kV, 16 2/3 Hz",,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,"Stromsystem 16 2/3 Hz, 15 kV","Current system 16 2/3 Hz, 15 kV"
+RS-026-014,survivors_today,"E 18 08 owned by DB Museum, at Bahnpark Augsburg (checked 24 December 2026)",,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_DB_E_18_08.pdf,museum,"Eigentümer und Leihgeber: DB-Museum, Nürnberg","Owner and lender: DB Museum, Nuremberg"
+RS-026-014,top_speed,design: 150 km/h,km/h,,https://dbmuseum.de/en/koblenz/vehicles/ice-copy-1-1-1-1-1-1-1-1-1-1-1,museum,Als erste deutsche Ellok war sie aerodynamisch gestaltet und für Tempo 150 ausgelegt.,It was the first German electric locomotive to be aerodynamically shaped and was designed for 150 km/h.
+RS-026-014,number_built,53 by 1939 (whole class),,,https://dbmuseum.de/en/koblenz/vehicles/ice-copy-1-1-1-1-1-1-1-1-1-1-1,museum,Insgesamt wurden bis 1939 53 Lokomotiven in Dienst gestellt.,In all 53 locomotives had been put into service by 1939.
+RS-026-014,retired,1984 (DB),,1984,https://dbmuseum.de/en/koblenz/vehicles/ice-copy-1-1-1-1-1-1-1-1-1-1-1,museum,Der Einsatz der DB-Loks endete 1984.,Use of the DB locomotives ended in 1984.
+RS-026-014,first_built,1935,,1935,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,1935−1939 (61 locomotives) 1954−1955 (2 locomotives),
+RS-026-014,last_built,1939 (two more in 1954-55),,1939,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,1935−1939 (61 locomotives) 1954−1955 (2 locomotives),
+RS-026-014,number_built,63 including Austrian engines and two of 1954-55 (Wikipedia),,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,63,
+RS-026-014,power,"1-hour: 3,040 kW",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,"3,040 kW (4,080 hp)",
+RS-026-014,pulling_force,starting: 206 kN,kN,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,206 kN,
+RS-026-014,top_speed,trial run: 165 km/h (1935-36),km/h,1935,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,trial runs with Class E 18 in 1935 and 1936 on which a top speed of 165 km/h (103 mph) was achieved.,
+RS-026-014,what_it_pulled,935 t at 140 km/h on level track (Wikipedia),t,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,"capable of operating a 935-tonne (920-long-ton; 1,031-short-ton) train at 140 km/h (87 mph) on level track",
+RS-026-014,retired,1991 (DR),,1991,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,1984 (DB)/1991 (DR),
+RS-026-014,survivors_today,six preserved of the 55 German engines (page copy of 21 December 2026),,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,"Of the 55 Class E 18 locomotives built, six have been preserved.",
+RS-026-015,name,DRG Class E 19,,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,DRG Class E 19,
+RS-026-015,kind,electric,,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,Electric,
+RS-026-015,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,Deutsche Reichsbahn,
+RS-026-015,country,Germany,,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,Deutsche Reichsbahn,
+RS-026-015,maker,AEG (2); Siemens and Henschel (2),,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,"AEG (2), Siemens and Henschel (2)",
+RS-026-015,maker,AEG (2); Siemens and Henschel (2),,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,AEG built locomotives with serial numbers E 19 01 and E 19 02,
+RS-026-015,first_built,1938,,1938,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,1938,
+RS-026-015,number_built,4 (whole class),,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,4,
+RS-026-015,wheel_arrangement,1'Do1',,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,1′Do1′,
+RS-026-015,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,"1,435 mm",
+RS-026-015,length,16.92 m,m,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,16.92 m (55 ft 6 in),
+RS-026-015,weight,110.7 tonnes,t,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,110.7 tonnes,
+RS-026-015,power,"continuous: 3,720 kW (E 19.0)",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,"3,720 kW (4,989 hp)",
+RS-026-015,power,"continuous: 3,460 kW (E 19.1)",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,"3,460 kW (4,640 hp)",
+RS-026-015,power,"1-hour: 4,000 kW (E 19.0)",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,"4,000 kW (5,364 hp)",
+RS-026-015,power,"1-hour: 4,080 kW (E 19.1)",kW,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,"4,080 kW (5,471 hp)",
+RS-026-015,top_speed,design: 225 km/h,km/h,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,the locomotives were designed for travel speeds of up to 225 km/h,
+RS-026-015,top_speed,"service: 180 km/h, later 140 km/h",km/h,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,180 km/h (112 mph) later 140 km/h (87 mph),
+RS-026-015,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-026-015,known_faults,could not stop within the standard 1000 m braking distance,,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,could not adhere to the standard braking distance of 1000 meters,
+RS-026-015,survivors_today,2: E 19 01 and E 19 12 (page copy of 21 December 2026),,,https://en.wikipedia.org/wiki/DRG_Class_E_19,Wikipedia,E 19 01 and 12 have been preserved.,
+RS-026-015,power,5700 kW reached at 162 km/h in test runs (E 19 11),kW,,https://de.wikipedia.org/wiki/DR-Baureihe_E_19,Wikipedia,Die E 19 11 hat bei Messfahrten sogar eine Leistung von 5700 kW bei 162 km/h erreicht.,On measuring runs E 19 11 even reached an output of 5700 kW at 162 km/h.
+RS-026-015,known_faults,E 19.1 transformers became very prone to damage,,,https://de.wikipedia.org/wiki/DR-Baureihe_E_19,Wikipedia,Die Transformatoren der E 19.1 wurden dadurch sehr schadanfällig,This made the transformers of the E 19.1 very prone to damage
+RS-026-015,retired,"26 January 1978 (last, 119 002)",,1978,https://de.wikipedia.org/wiki/DR-Baureihe_E_19,Wikipedia,Die letzte E 19 (119 002) wurde am 26. Januar 1978 ausgemustert,The last E 19 (119 002) was withdrawn on 26 January 1978
+RS-026-015,survivors_today,E 19 12 at DB Museum Koblenz since 2021 (page copy of 9 April 2025),,2021,https://de.wikipedia.org/wiki/DR-Baureihe_E_19,Wikipedia,Seit 2021 steht die E 19 012 im DB Museum Koblenz.,E 19 012 has stood in the DB Museum Koblenz since 2021.
+RS-026-016,name,DRG Class E 94,,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,The class E94 was procured by the Deutsche Reichsbahn for electrified medium mountain lines in southern Germany.,
+RS-026-016,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,The class E94 was procured by the Deutsche Reichsbahn for electrified medium mountain lines in southern Germany.,
+RS-026-016,railroad,Deutsche Reichsbahn,,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,The class E94 was procured by the Deutsche Reichsbahn for electrified medium mountain lines in southern Germany.,
+RS-026-016,first_built,1940,,1940,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,The first locomotive was delivered by AEG in 1940.,
+RS-026-016,number_built,145 by the end of the war,,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,"By the end of the war, 145 locomotives of this series had been built.",
+RS-026-016,number_built,43 more for DB after the war,,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,"Due to the lack of locomotives, the DB ordered 43 more locomotives after the war.",
+RS-026-016,wheel_arrangement,Co'Co',,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,Co'Co',
+RS-026-016,weight,119 t (E 94 051),t,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,119 t,
+RS-026-016,power,3300 kW (E 94 051; rating not stated),kW,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,3300 kW (4425 PS),
+RS-026-016,top_speed,90 km/h (E 94 051; service or design not stated),km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,90 km/h,
+RS-026-016,survivors_today,"E 94 051 at Bahnwelt Darmstadt-Kranichstein, on loan (checked 24 December 2026)",,,https://bahnwelt.de/en/das-museum/fahrzeuge/e94/,museum,"Since mid-2021, the locomotive has been on loan to our collection as a rolling exhibit.",
+RS-026-016,maker,Siemens-Schuckert / Krauss-Maffei / AEG (museum's 1956 engine),,,https://dbmuseum.de/en/nuremberg/vehicles/e-94-281,museum,Siemens-Schuckert/Krauss-Maffei/AEG,
+RS-026-016,length,"18,600 mm",mm,,https://dbmuseum.de/en/nuremberg/vehicles/e-94-281,museum,18.600 mm,
+RS-026-016,top_speed,100 km/h (museum's 1956 engine),km/h,,https://dbmuseum.de/en/nuremberg/vehicles/e-94-281,museum,100 km/h,
+RS-026-016,power,"4,680 kW (museum's 1956 engine; rating not stated)",kW,,https://dbmuseum.de/en/nuremberg/vehicles/e-94-281,museum,4.680 kW,
+RS-026-016,number_built,nearly 200 in total,,,https://dbmuseum.de/en/nuremberg/vehicles/e-94-281,museum,a total of nearly 200 units were built,
+RS-026-016,kind,electric,,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,Electric,
+RS-026-016,maker,"AEG, Krauss-Maffei, Lokomotivfabrik Floridsdorf, Henschel, Krupp",,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,AEG (104),
+RS-026-016,last_built,1956,,1956,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,1940–1956,
+RS-026-016,number_built,200 in total (Wikipedia),,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,200,
+RS-026-016,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,"1,435 mm",
+RS-026-016,pulling_force,starting: 370 kN,kN,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,370 kN,
+RS-026-016,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-026-016,retired,DB 1988; DR 1991; ÖBB 1995,,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,DB: 1988; DR: 1991; ÖBB: 1995;,
+RS-026-016,survivors_today,15 in Germany and 18 in Austria (page copy of 21 December 2026),,,https://en.wikipedia.org/wiki/DRG_Class_E_94,Wikipedia,15 (Germany) 18 (Austria),
+RS-026-016,price_new,"470,500 Reichsmark each (1940)",Reichsmark,1940,https://de.wikipedia.org/wiki/DR-Baureihe_E_94,Wikipedia,Im Jahr 1940 betrug der Kaufpreis pro Lokomotive 470.500 Reichsmark,"In 1940 the purchase price per locomotive was 470,500 Reichsmark"
+RS-026-016,what_it_pulled,"1,600 t up a 10 permille gradient at 40 km/h",t,,https://de.wikipedia.org/wiki/DR-Baureihe_E_94,Wikipedia,1.600 Tonnen über 10 Promille Steigung mit 40 km/h,"1,600 tonnes over a 10 permille gradient at 40 km/h"
+RS-026-016,number_built,146 by the end of the war (Wikipedia),,,https://de.wikipedia.org/wiki/DR-Baureihe_E_94,Wikipedia,lieferten bis zum Ende des Zweiten Weltkrieges 146 dieser,delivered 146 of these by the end of the Second World War
+RS-026-017,name,DB Class E 10 (later 110),,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,In 1968 the series was redesignated as class 110 (E10).,
+RS-026-017,kind,electric,,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,15 kV 16.7 Hz AC Catenary,
+RS-026-017,country,Germany,,,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,im Schnellzugdienst auf der Strecke Passau - Frankfurt am Main,in express service on the Passau - Frankfurt am Main line
+RS-026-017,railroad,Deutsche Bundesbahn (DB),,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,All locomotives of this series have now been retired from regular service by DB.,
+RS-026-017,maker,"Krupp, Henschel, Krauss-Maffei (mechanical); Siemens, AEG, BBC (electrical)",,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,"Krupp, Henschel, Krauss-Maffei (mechanical parts) Siemens, AEG, BBC (electrical parts)",
+RS-026-017,first_built,1956 (series),,1956,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,1956–1969,
+RS-026-017,first_built,trial engine E 10 005 built 1953,,1953,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,1953,
+RS-026-017,last_built,1969,,1969,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,1956–1969,
+RS-026-017,number_built,"416 for DB (5 trial engines, 379 E 10, 31 E 10.12, 1 converted from class 139)",,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,416 (5 E10.0 (pre-series); 379 E10; 31 E10.12; 1 conversion from series 139),
+RS-026-017,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,Bo′Bo′,
+RS-026-017,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-026-017,length,16.49 m (series),m,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,16.49 m (54 ft 1 in),
+RS-026-017,length,"15,900 mm (trial engine E 10 005)",mm,1953,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,15.900 mm,
+RS-026-017,weight,85 tonnes (series),t,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,85 tonnes (84 long tons; 94 short tons),
+RS-026-017,weight,81.00 t in working order (trial engine E 10 005),t,1953,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,"81,00 t",
+RS-026-017,power,"3,700 kW (series; rating type not stated)",kW,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,"3,700 kW (5,000 hp)",
+RS-026-017,power,"3,440 kW (trial engine E 10 005)",kW,1953,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,3.440 kW,
+RS-026-017,pulling_force,275 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,"275 kN (62,000 lbf)",
+RS-026-017,top_speed,"service: 150 km/h, later 140 km/h (class 110)",km/h,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,series 110: 150 km/h (93 mph) (later 140 km/h (87 mph)),
+RS-026-017,top_speed,130 km/h (trial engine E 10 005),km/h,1953,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,130 km/h,
+RS-026-017,fuel_or_current,15 kV 16.7 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,15 kV 16.7 Hz AC Catenary,
+RS-026-017,what_it_pulled,express passenger trains,,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,built for express passenger service,
+RS-026-017,what_it_pulled,increasingly local and regional trains by the 1990s,,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,shifted more and more to local/regional service by the 1990s.,
+RS-026-017,known_faults,"bumpy ride at higher speeds, bogies reworked repeatedly",,,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,"Originally a bumpy ride at higher speeds was noticeable, which required repeated rework of the bogies.",
+RS-026-017,known_faults,trial engines were prone to breakdowns,,,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,Die Maschinen erwiesen sich als störanfällig,The machines proved prone to breakdowns
+RS-026-017,retired,from 2000,,2000,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,"Commenced in 2000 (mainly series 110.1, and 110.3 that were unable to be used in push/pull service)",
+RS-026-017,retired,trial engine E 10 005 withdrawn 30 Aug 1979,,1979,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,Die E 10 005 wurde am 30.08.1979 als letzte Vorserienlok ausgemustert.,E 10 005 was withdrawn on 30 August 1979 as the last pre-series engine.
+RS-026-017,survivors_today,E 10 005 belongs to the DB Museum (checked 2026-12-24),,2026,https://dbmuseum.de/koblenz/fahrzeuge/e-10-005,museum,Heute gehört sie zum Bestand des DB Museums.,Today it belongs to the DB Museum collection.
+RS-026-017,survivors_today,E 10 003 also preserved (source copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/DB_Class_E_10,Wikipedia,Of these E 10 003 and E 10 005 were preserved as museum locomotives.,
+RS-026-018,name,DB Class E 40 (later 140),,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,Mit 879 gebauten Lokomotiven ist die Baureihe E40 die meistgebaute Einheitslokomotive der Deutschen Bundesbahn.,
+RS-026-018,kind,electric,,,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,15 kV 16.7 Hz Catenary,
+RS-026-018,country,Germany,,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,Einheitslokomotive der Deutschen Bundesbahn,standard locomotive of the German Federal Railway
+RS-026-018,railroad,Deutsche Bundesbahn (DB),,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,Einheitslokomotive der Deutschen Bundesbahn,standard locomotive of the German Federal Railway
+RS-026-018,maker,"Krupp, Henschel, Krauss-Maffei, Siemens, AEG, BBC",,,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,"Krupp, Henschel, Krauss-Maffei, Siemens, AEG, BBC",
+RS-026-018,first_built,1957,,1957,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,"21 March 1957–17 August 1973 (E40.11/139: 1959,1965)",
+RS-026-018,last_built,1973,,1973,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,"21 March 1957–17 August 1973 (E40.11/139: 1959,1965)",
+RS-026-018,number_built,879 for Deutsche Bundesbahn (whole class),,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,Mit 879 gebauten Lokomotiven ist die Baureihe E40 die meistgebaute Einheitslokomotive der Deutschen Bundesbahn.,"With 879 locomotives built, class E 40 is the most-built standard locomotive of the Deutsche Bundesbahn."
+RS-026-018,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,Bo′Bo′,
+RS-026-018,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-026-018,length,"16,490 mm",mm,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,16.490 mm,
+RS-026-018,weight,83.00 t in working order,t,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,"83,00 t",
+RS-026-018,power,"2,828 kW (museum figure for E 40 128; rating type not stated)",kW,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,2.828 kW,
+RS-026-018,power,"3,700 kW (Wikipedia; rating type not stated)",kW,,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,"3,700 kW (5,000 hp)",
+RS-026-018,pulling_force,275 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,"275 kN (62,000 lbf)",
+RS-026-018,top_speed,"service: 100 km/h, later 110 km/h",km/h,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,"100 km/h, später auf 110 km/h","100 km/h, later to 110 km/h"
+RS-026-018,fuel_or_current,15 kV 16.7 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DB_Class_E_40,Wikipedia,15 kV 16.7 Hz Catenary,
+RS-026-018,what_it_pulled,"mainly goods trains, also local passenger trains",,,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,"Die Lokomotiven wurden vorwiegend im Güterzugdienst, daneben auch im Personen-Nahverkehr eingesetzt.","The locomotives were used mainly in goods service, and also on local passenger trains."
+RS-026-018,survivors_today,"E 40 128 preserved in green by the DB Museum, Koblenz (checked 2026-12-24)",,2026,https://dbmuseum.de/koblenz/fahrzeuge/e-40-128,museum,Das Fahrzeug E 40 128 ist in der ehemaligen grünen Farbgebung erhalten,Vehicle E 40 128 is preserved in its former green paint
+RS-026-019,name,DB Class E 41 (later 141),,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,Class E 41 was designed for local traffic and branch lines.,
+RS-026-019,kind,electric,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,15 kV 16.7 Hz Catenary,
+RS-026-019,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/141-228/,museum,It is on loan to us from the DB Museum Nuremberg.,
+RS-026-019,railroad,Deutsche Bundesbahn (DB),,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,DB Class E 41,
+RS-026-019,maker,"AEG, BBC, Henschel, Krauss-Maffei, Siemens",,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,"AEG, BBC, Henschel, Krauss-Maffei, Siemens",
+RS-026-019,first_built,1956,,1956,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,1956-1971,
+RS-026-019,last_built,1971,,1971,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,1956-1971,
+RS-026-019,number_built,451 (whole class),,,https://bahnwelt.de/en/das-museum/fahrzeuge/141-228/,museum,a total of 451 locomotives of the E 41 series were procured,
+RS-026-019,wheel_arrangement,Bo'Bo',,,https://bahnwelt.de/en/das-museum/fahrzeuge/141-228/,museum,Bo’Bo’,
+RS-026-019,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-026-019,length,15.62 m,m,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,15.62 m (51 ft 3 in),
+RS-026-019,weight,68 t (museum engine 141 228),t,,https://bahnwelt.de/en/das-museum/fahrzeuge/141-228/,museum,68 t,
+RS-026-019,weight,67 t (Wikipedia),t,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,67 t (66 long tons; 74 short tons),
+RS-026-019,power,"2,310 kW (3,140 PS), rating type not stated",kW,,https://bahnwelt.de/en/das-museum/fahrzeuge/141-228/,museum,2310 kW (3140 PS),
+RS-026-019,power,"2,400 kW (Wikipedia)",kW,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,"2,400 kW (3,200 hp)",
+RS-026-019,pulling_force,206 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,"206 kN (46,000 lbf)",
+RS-026-019,top_speed,service: 120 km/h,km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/141-228/,museum,120 km/h,
+RS-026-019,fuel_or_current,15 kV 16.7 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,15 kV 16.7 Hz Catenary,
+RS-026-019,what_it_pulled,local and branch-line trains,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,Class E 41 was designed for local traffic and branch lines.,
+RS-026-019,what_it_pulled,push-pull trains,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,"proved both reliable and efficient, especially with push-pull trains.",
+RS-026-019,known_faults,no regenerative braking to reduce wear,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,"class E 41 was not equipped with regenerative braking, which would have helped to reduce abrasion.",
+RS-026-019,known_faults,tap changer cracked loudly,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,"Its nickname is Knallfrosch (firecracker), as the tap changer makes loud cracking noises when changing notches.",
+RS-026-019,retired,1987-2006,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,1987–2006,
+RS-026-019,replaced_by,class 143,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,many units have been replaced by former Deutsche Reichsbahn units of class 143 especially in S-Bahn service.,
+RS-026-019,replaced_by,multiple units and class 146,,,https://en.wikipedia.org/wiki/DB_Class_E_41,Wikipedia,since mid-1990s EMUs and newer locomotives as class 146 replaced even more class 141 units.,
+RS-026-019,survivors_today,"141 228 at Bahnwelt Darmstadt-Kranichstein, on loan from the DB Museum (checked 2026-12-24)",,2026,https://bahnwelt.de/en/das-museum/fahrzeuge/141-228/,museum,It is on loan to us from the DB Museum Nuremberg.,
+RS-026-020,name,DB Class E 50 (later 150),,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,DB Class E 50,
+RS-026-020,kind,electric,,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,15 kV 16.7 Hz Catenary,
+RS-026-020,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,DB Class E 50,
+RS-026-020,railroad,Deutsche Bundesbahn (DB),,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,built as a heavy freight mover to be used on the increasingly electrified main lines of the DB,
+RS-026-020,maker,"Krupp, AEG, BBC, Henschel, Krauss-Maffei, SSW",,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,"Krupp, AEG, BBC, Henschel, Krauss-Maffei, SSW",
+RS-026-020,first_built,1957,,1957,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,1957–73,
+RS-026-020,last_built,1973,,1973,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,1957–73,
+RS-026-020,number_built,194 (whole class),,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,"Altogether, 194 locomotives were ordered and delivered.",
+RS-026-020,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,Co′Co′,
+RS-026-020,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-026-020,length,"19,490 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,"19,490 mm (63 ft 11+3⁄8 in)",
+RS-026-020,weight,128 t,t,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,128 t (126 long tons; 141 short tons),
+RS-026-020,power,"4,500 kW (rating type not stated)",kW,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,"4,500 kW (6,000 hp)",
+RS-026-020,pulling_force,starting 450 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,Starting: 450 kN,
+RS-026-020,pulling_force,continuous 210 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,Continuous: 210 kN,
+RS-026-020,top_speed,service: 100 km/h,km/h,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,100 km/h (62 mph),
+RS-026-020,fuel_or_current,15 kV 16.7 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,15 kV 16.7 Hz Catenary,
+RS-026-020,what_it_pulled,heavy goods trains,,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,built as a heavy freight mover to be used on the increasingly electrified main lines of the DB,
+RS-026-020,known_faults,no heating supply for passenger coaches,,,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,did not have any steam or electric heating capability for the passenger coaches.,
+RS-026-020,retired,2003,,2003,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,2003,
+RS-026-020,replaced_by,class 151,,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,They were built as a replacement for the ageing Class 150,
+RS-026-020,survivors_today,150 091 and 150 186 not scrapped (source copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/DB_Class_E_50,Wikipedia,By 2004 all class 150 locomotives except 150 091 and 150 186 were scrapped.,
+RS-026-021,name,DB Class 103 (trial engines E 03),,,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,the Deutsche Bundesbahn procured 145 production units of the Class 103 series,
+RS-026-021,kind,electric,,,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,heavy six-axle electric locomotives for fast passenger service,
+RS-026-021,country,Germany,,,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,"In the 1960s, the Deutsche Bundesbahn planned to develop a new electric locomotive for high-speed passenger service.",
+RS-026-021,railroad,Deutsche Bundesbahn (DB),,,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,the Deutsche Bundesbahn procured 145 production units of the Class 103 series,
+RS-026-021,maker,"Krauss-Maffei (mechanical), Siemens (electrical)",,1970,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,"Krauss-Maffei AG, München (mech.), Siemens AG, Berlin (el.)",
+RS-026-021,maker,Henschel & Sohn (trial engines),,1965,https://dbmuseum.de/koblenz/fahrzeuge/e-03-001,museum,Henschel & Sohn GmbH,
+RS-026-021,first_built,1965 (trial engines),,1965,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,"the four pre-production locomotives of the E 03 class, which were completed in 1965",
+RS-026-021,number_built,145 series engines for DB,,,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,the Deutsche Bundesbahn procured 145 production units of the Class 103 series,
+RS-026-021,number_built,4 trial engines (E 03),,1965,https://dbmuseum.de/koblenz/fahrzeuge/e-03-001,museum,Vier Prototypen der neuen Ellok wurden 1965 in Dienst gestellt,Four prototypes of the new electric engine entered service in 1965
+RS-026-021,wheel_arrangement,Co'Co',,,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,Co’Co’,
+RS-026-021,length,"20,200 mm (103 220)",mm,1973,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,20.200 mm,
+RS-026-021,length,"19,500 mm (trial engine E 03 001)",mm,1965,https://dbmuseum.de/koblenz/fahrzeuge/e-03-001,museum,19.500 mm,
+RS-026-021,weight,114 t (103 101),t,,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,114 t,
+RS-026-021,weight,112.00 t in working order (trial engine E 03 001),t,1965,https://dbmuseum.de/koblenz/fahrzeuge/e-03-001,museum,"112,00 t",
+RS-026-021,power,"7,440 kW (series; rating type not stated)",kW,,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,7440 kW (10115 PS),
+RS-026-021,power,"5,940 kW (trial engine E 03 001)",kW,1965,https://dbmuseum.de/koblenz/fahrzeuge/e-03-001,museum,5.940 kW,
+RS-026-021,top_speed,service: 200 km/h,km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,200 km/h,
+RS-026-021,fuel_or_current,15 kV overhead line,kV,2025,https://deutschebahn.com/resource/blob/13298274/0760fc74b95f233c26188e01875c8523/DB103-data.pdf,railway company,15kV Oberleitungsspannung,15 kV overhead line voltage
+RS-026-021,what_it_pulled,most TEE and InterCity trains,,,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,which carried the bulk of TEE and IC traffic for decades,
+RS-026-021,retired,replaced from 1997,,1997,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,From 1997 it was replaced by the 101 series.,
+RS-026-021,retired,trial engine E 03 001 withdrawn 1997,,1997,https://dbmuseum.de/koblenz/fahrzeuge/e-03-001,museum,Die E 03 001 wurde 1997 ausgemustert,E 03 001 was withdrawn in 1997
+RS-026-021,replaced_by,class 101,,1997,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,From 1997 it was replaced by the 101 series.,
+RS-026-021,survivors_today,"103 220 at the DB Museum, Nuremberg (checked 2026-12-24)",,2026,https://dbmuseum.de/en/nuremberg/vehicles/103-220-0,museum,Vehicle Hall II,
+RS-026-021,survivors_today,103 101 at Bahnwelt Darmstadt-Kranichstein (checked 2026-12-24),,2026,https://bahnwelt.de/en/das-museum/fahrzeuge/103-101/,museum,It has been on display in our museum since 2001 as a loan from the DB Museum Nuremberg.,
+RS-026-021,survivors_today,E 03 001 in use with the DB Museum historic Rheingold train (checked 2026-12-24),,2026,https://dbmuseum.de/koblenz/fahrzeuge/e-03-001,museum,beim DB Museum ist die Lokomotive derzeit mit dem historischen Rheingoldzug im Einsatz,at the DB Museum the locomotive is currently in use with the historic Rheingold train
+RS-026-022,name,"DR Class E 11 (later 211, DB 109)",,,https://dbmuseum.de/en/nuremberg/vehicles/e-11-001-en,museum,Electric locomotive E 11 001,
+RS-026-022,kind,electric,,,https://dbmuseum.de/en/nuremberg/vehicles/e-11-001-en,museum,the first electric locomotive built from the ground up by Deutsche Reichsbahn,
+RS-026-022,country,Germany,,,https://dbmuseum.de/en/nuremberg/vehicles/e-11-001-en,museum,Hans Beimler VEB Lokomotivbau Elektrotechnische Werke in Hennigsdorf,
+RS-026-022,railroad,"Deutsche Reichsbahn (DR), East Germany",,,https://dbmuseum.de/en/nuremberg/vehicles/e-11-001-en,museum,the first electric locomotive built from the ground up by Deutsche Reichsbahn,
+RS-026-022,maker,"VEB LEW ""Hans Beimler"", Hennigsdorf",,,https://dbmuseum.de/en/nuremberg/vehicles/e-11-001-en,museum,Hans Beimler VEB Lokomotivbau Elektrotechnische Werke in Hennigsdorf,
+RS-026-022,first_built,1961,,1961,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,"1961–1963, 1970–1976",
+RS-026-022,last_built,1976,,1976,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,"1961–1963, 1970–1976",
+RS-026-022,number_built,"96 (whole class, including one rebuilt after an accident)",,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,96,
+RS-026-022,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,Bo′Bo′,
+RS-026-022,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-026-022,length,"16,260 mm over buffers",mm,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,"16,260 mm (53 ft 4 in) over buffers",
+RS-026-022,weight,82.5 tonnes,t,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,82.5 tonnes (81.2 long tons; 90.9 short tons),
+RS-026-022,power,"one hour: 2,920 kW at 98 km/h",kW,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,"2,920 kW (3,920 hp) at 98 km/h (61 mph)",
+RS-026-022,power,"continuous: 2,740 kW at 104 km/h (from E 11 008)",kW,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,"2,740 kW (3,670 hp) at 104 km/h (65 mph)",
+RS-026-022,pulling_force,starting 216 kN,kN,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,"216 kN (49,000 lbf)",
+RS-026-022,top_speed,service: 120 km/h,km/h,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,120 km/h (75 mph),
+RS-026-022,fuel_or_current,15 kV 16 2/3 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,15 kV 16+2⁄3 Hz AC overhead catenary,
+RS-026-022,what_it_pulled,passenger trains and medium goods trains,,,https://st.museum-digital.de/pdf/object/3322.pdf?lang=de,museum,Sie war im Personenzugverkehr ebenso eingesetzt wie für den mittleren Güterzugdienst.,It was used on passenger trains as well as medium goods service.
+RS-026-022,what_it_pulled,S-Bahn trains,,,https://st.museum-digital.de/pdf/object/3322.pdf?lang=de,museum,Auch vor den S-Bahn-Zügen war diese Lok gespannt.,This engine was also put at the head of S-Bahn trains.
+RS-026-022,retired,1990s,,,https://en.wikipedia.org/wiki/DR_Class_E_11,Wikipedia,1990s,
+RS-026-022,survivors_today,E 11 001 listed among the DB Museum vehicles (checked 2026-12-24),,2026,https://dbmuseum.de/en/nuremberg/vehicles/e-11-001-en,museum,Electric locomotive E 11 001,
+RS-026-023,name,"DR Class E 42 (later 242, DB 142)",,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,DR Class E 42,
+RS-026-023,kind,electric,,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,15 kV 16+2⁄3 Hz AC overhead catenary,
+RS-026-023,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,LEW Hennigsdorf,
+RS-026-023,railroad,"Deutsche Reichsbahn (DR), East Germany",,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,DR Class E 42,
+RS-026-023,maker,LEW Hennigsdorf,,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,LEW Hennigsdorf,
+RS-026-023,first_built,1963,,1963,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,1963–1976,
+RS-026-023,last_built,1976,,1976,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,1963–1976,
+RS-026-023,number_built,292 (whole class),,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,292,
+RS-026-023,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,Bo′Bo′,
+RS-026-023,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-026-023,length,"16,260 mm over buffers",mm,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,"16,260 mm (53 ft 4+1⁄4 in) over buffers",
+RS-026-023,weight,82.5 tonnes,t,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,82.5 tonnes (81.2 long tons; 90.9 short tons),
+RS-026-023,power,"one hour: 2,920 kW at 72 km/h",kW,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,"2,920 kW (3,920 hp) at 72 km/h (45 mph)",
+RS-026-023,power,"continuous: 2,740 kW at 76 km/h",kW,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,"2,740 kW (3,670 hp) at 76 km/h (47 mph)",
+RS-026-023,pulling_force,starting 245 kN,kN,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,"245 kN (55,000 lbf)",
+RS-026-023,top_speed,service: 100 km/h,km/h,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,100 km/h (60 mph),
+RS-026-023,fuel_or_current,15 kV 16 2/3 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,15 kV 16+2⁄3 Hz AC overhead catenary,
+RS-026-023,retired,from 1992,,1992,https://en.wikipedia.org/wiki/DR_Class_E_42,Wikipedia,from 1992,
+RS-026-024,name,DB Class 151,,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,The Class 151 is an electric heavy freight locomotive built for,
+RS-026-024,kind,electric,,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,The Class 151 is an electric heavy freight locomotive built for,
+RS-026-024,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,DB Class 151,
+RS-026-024,railroad,Deutsche Bundesbahn (DB),,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,DB Class 151,
+RS-026-024,maker,"AEG, BBC, Henschel, Krauss-Maffei, Krupp, Siemens",,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,"AEG, BBC, Henschel, Krauss-Maffei, Krupp, Siemens",
+RS-026-024,first_built,1972,,1972,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,"On 21 November 1972 the first locomotive, 151 001, was delivered by",
+RS-026-024,last_built,1978,,1978,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,1972–1978,
+RS-026-024,number_built,170 (whole class),,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,170,
+RS-026-024,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,Co′Co′,
+RS-026-024,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-026-024,length,"19,490 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,"19,490 mm (63 ft 11+3⁄8 in)",
+RS-026-024,weight,118 t,t,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,118 t (116 long tons; 130 short tons),
+RS-026-024,power,"6,288 kW (rating type not stated)",kW,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,"6,288 kW (8,432 hp)",
+RS-026-024,pulling_force,starting 395 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,Starting: 395 kN,
+RS-026-024,pulling_force,continuous 250 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,Continuous: 250 kN,
+RS-026-024,top_speed,service: 120 km/h,km/h,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,120 km/h (75 mph),
+RS-026-024,fuel_or_current,15 kV 16.7 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,15 kV 16.7 Hz Catenary,
+RS-026-024,what_it_pulled,heavy goods trains,,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,The Class 151 is an electric heavy freight locomotive built for,
+RS-026-024,what_it_pulled,originally also suitable for passenger trains,,,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,Originally the Class 151 locomotives were also suitable for passenger service,
+RS-026-024,retired,DB fleet sold to Railpool in 2017,,2017,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,sold to leasing company Railpool in 2017,
+RS-026-024,survivors_today,34 in service with private railways as of 2020 (source copy dated 2026-12-21),,2020,https://en.wikipedia.org/wiki/DB_Class_151,Wikipedia,"As of 2020, 34 locomotives are in service with private railway companies.",
+RS-026-025,name,DB Class 120,,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,die fünf Vorserienloks 120 001 bis 120 005,
+RS-026-025,kind,electric,,,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,one of the first electric locomotives with three-phase motors,
+RS-026-025,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,"In November 2023, the last locomotives of this series were decommissioned by Deutsche Bahn.",
+RS-026-025,railroad,Deutsche Bundesbahn (DB),,,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,"In November 2023, the last locomotives of this series were decommissioned by Deutsche Bahn.",
+RS-026-025,maker,"BBC, Henschel, Krauss-Maffei, Krupp",,,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,"BBC, Henschel, Krauss-Maffei, Krupp",
+RS-026-025,maker,120 003 by Krupp and BBC,,1979,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,Hersteller: Krupp und BBC,Maker: Krupp and BBC
+RS-026-025,first_built,1979 (trial engines),,1979,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,wurden in den Jahren 1979 und 1980 gebaut,were built in the years 1979 and 1980
+RS-026-025,last_built,1989,,1989,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,1987–1989 (120.1),
+RS-026-025,number_built,5 trial engines (120 001-005),,1979,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,die fünf Vorserienloks 120 001 bis 120 005,the five pre-series engines 120 001 to 120 005
+RS-026-025,number_built,"60 series engines (120.1), ordered 1984",,1984,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,a series of 60 locomotives (Mark 120.1) were ordered in 1984,
+RS-026-025,wheel_arrangement,Bo'Bo',,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,BoʼBoʼ,
+RS-026-025,track_gauge,1435 mm,mm,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,Spurweite: 1435 mm,Gauge: 1435 mm
+RS-026-025,length,"19,200 mm over buffers",mm,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,Länge über Puffer: 19.200 mm,"Length over buffers: 19,200 mm"
+RS-026-025,weight,84.0 t,t,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,"Gewicht: 84,0 t",Weight: 84.0 t
+RS-026-025,power,"continuous: 5,600 kW",kW,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,Dauerleistung: 5600 kW,Continuous power: 5600 kW
+RS-026-025,pulling_force,340 kN maximum,kN,,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,"340 kN (76,000 lbf) Max",
+RS-026-025,top_speed,service: 200 km/h,km/h,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,Höchstgeschwindigkeit: 200 km/h,Top speed: 200 km/h
+RS-026-025,fuel_or_current,15 kV 16 2/3 Hz AC overhead line,,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,"Stromsystem 16 2/3 Hz, 15 kV","Current system 16 2/3 Hz, 15 kV"
+RS-026-025,what_it_pulled,regular express trains (trial engines),,,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,wurden aber auch im regulären Schnellzugdienst eingesetzt,but were also used in regular express service
+RS-026-025,known_faults,mechanical part suffered from light construction,,,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,the mechanical part suffered from its lightweight construction,
+RS-026-025,retired,last ones November 2023,,2023,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,"In November 2023, the last locomotives of this series were decommissioned by Deutsche Bahn.",
+RS-026-025,retired,120 003 withdrawn 31 Dec 2000,,2000,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,wurde dann aber schon am 31. Dezember 2000 ausgemustert und abgestellt,but was then withdrawn and stored on 31 December 2000
+RS-026-025,survivors_today,120 003 is an exhibit at Bahnpark Augsburg (checked 2026-12-24),,2026,https://bahnpark-augsburg.de/fileadmin/user_upload/Bilder/02_Erlebnis/05_Legendaere_Loks/18_Exponat_DB_120_003.pdf,museum,als rollfähiges Exponat im Bahnpark Ausgburg,as an exhibit able to roll at Bahnpark Augsburg
+RS-026-025,survivors_today,a few sold to private railways (source copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/DB_Class_120,Wikipedia,A few were sold to private railway companies,
+RS-026-026,name,DB Class 101,,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,The first Class 101 loco (101001) was handed over for preservation,
+RS-026-026,kind,electric,,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,15 kV 16.7 Hz AC Catenary,
+RS-026-026,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,DB Class 101,
+RS-026-026,railroad,Deutsche Bahn (DB),,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,DB Class 101,
+RS-026-026,maker,Adtranz,,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,Adtranz,
+RS-026-026,designer,ABB Henschel (won the tender),,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,the tender was awarded to ABB Henschel,
+RS-026-026,first_built,1996,,1996,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,"1996–99, 2002",
+RS-026-026,last_built,1999 (one more dated 2002),,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,"1996–99, 2002",
+RS-026-026,number_built,145 for DB (1 rebuilt),,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,145 (1 rebuilt),
+RS-026-026,price_new,DM 5.6 million each,DM,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,at the cost of DM 5.6 million,
+RS-026-026,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,Bo′Bo′,
+RS-026-026,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-026-026,length,"19,100 mm",mm,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,"19,100 mm (62 ft 8 in)",
+RS-026-026,weight,83 t,t,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,83 t (82 long tons; 91 short tons),
+RS-026-026,power,"6,400 kW (rating type not stated)",kW,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,"6,400 kW (8,583 hp)",
+RS-026-026,pulling_force,300 kN,kN,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,300 kN,
+RS-026-026,top_speed,service: 200 km/h,km/h,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,200 km/h (125 mph),
+RS-026-026,fuel_or_current,15 kV 16.7 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,15 kV 16.7 Hz AC Catenary,
+RS-026-026,what_it_pulled,mainly InterCity trains,,,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,primarily hauling Intercity services,
+RS-026-026,known_faults,body damage reported in limited 2006 trials,,2006,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,reports of bodywork damages when conducting limited trials in 2006,
+RS-026-026,retired,being withdrawn; 80 scrapped as of September 2026 (source copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,"As of September 2026, 80 locomotives have already been scrapped.",
+RS-026-026,replaced_by,ICE trains on EuroCity routes to Austria and Switzerland,,2025,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,Cross-border EuroCity trains to Austria and Switzerland were replaced by ICE services in December 2025,
+RS-026-026,survivors_today,101 001 handed over for preservation (source copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/DB_Class_101,Wikipedia,The first Class 101 loco (101001) was handed over for preservation,
+RS-026-027,name,DR Class 250 (later DB 155),,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,The locomotives were renumbered as class 155,
+RS-026-027,kind,electric,,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,15 kV 16.67 Hz AC overhead,
+RS-026-027,country,Germany,,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,LEW Lokomotivbau Elektrotechnische Werke „Hans Beimler“ Hennigsdorf,
+RS-026-027,railroad,"Deutsche Reichsbahn (DR), East Germany",,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,DR Class 250,
+RS-026-027,maker,"LEW ""Hans Beimler"", Hennigsdorf",,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,LEW Lokomotivbau Elektrotechnische Werke „Hans Beimler“ Hennigsdorf,
+RS-026-027,first_built,1974 (pre-series),,1974,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,Im Jahr 1974 wurden die Lokomotiven der Vorserie,In 1974 the locomotives of the pre-series were
+RS-026-027,last_built,1984,,1984,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,Im Jahr 1984 endeten die Lieferungen der Baureihe 250.,In 1984 the deliveries of class 250 ended.
+RS-026-027,number_built,273 (whole class),,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,273,
+RS-026-027,wheel_arrangement,Co'Co',,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,"Bei einer Achsfolge Co´Co´, einer Anfahrzugkraft von 380 kN und einer Stundenleistung von 5.400 kW bei 90 km/h","With a Co'Co' wheel arrangement, a starting pull of 380 kN and a one-hour power of 5,400 kW at 90 km/h"
+RS-026-027,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-026-027,length,19.6 m,m,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,19.6 m (64 ft 4 in),
+RS-026-027,weight,123.0 t,t,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,123.0 t (121.1 long tons; 135.6 short tons),
+RS-026-027,power,"one hour: 5,400 kW at 90 km/h",kW,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,einer Stundenleistung von 5.400 kW bei 90 km/h,"a one-hour power of 5,400 kW at 90 km/h"
+RS-026-027,pulling_force,starting 380 kN,kN,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,einer Anfahrzugkraft von 380 kN,a starting pull of 380 kN
+RS-026-027,top_speed,service: 120 km/h,km/h,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,Höchstgeschwindigkeit von „nur“ 120 km/h,"top speed of ""only"" 120 km/h"
+RS-026-027,fuel_or_current,15 kV 16.67 Hz AC overhead line,,,https://en.wikipedia.org/wiki/DR_Class_250,Wikipedia,15 kV 16.67 Hz AC overhead,
+RS-026-027,what_it_pulled,heavy goods trains and also high-grade passenger trains,,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,im schweren Güterzugdienst als auch im hochwertigen Reisezugdienst eingesetzt,used in heavy goods service as well as high-grade passenger service
+RS-026-027,retired,40 already gone by 2002,,2002,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,bereits 40 Exemplare ausgeschieden waren,40 examples had already left
+RS-026-027,retired,97 sold by DB Cargo to Railpool and Toshiba,,,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,verkaufte DB Cargo insgesamt 97 Exemplare an ein Konsortium von Railpool und Toshiba,DB Cargo sold 97 examples in all to a consortium of Railpool and Toshiba
+RS-026-027,replaced_by,class 145 from 2018 (at the operator MEG),,2018,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,ab dem Jahr 2018 durch Lokomotiven der Baureihe 145 abgelöst,replaced from 2018 by class 145 locomotives
+RS-026-027,survivors_today,"155 219 kept by Maik Ampft Eisenbahngesellschaft (article of 2025, checked 2026-12-24)",,2025,https://www.bahn-report.de/storage/app/readingsamples/7jI1zvqqYB3JF08Sm8UOSobnQQi9Uh0dJwRQYniL.pdf,magazine,155 219 durch die Maik Ampft Eisenbahngesellschaft (MAED) erhalten bleiben,155 219 to be kept by the Maik Ampft Eisenbahngesellschaft (MAED)
+RS-026-028,name,DR Class 243 (later DB 143),,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,resulting in Deutsche Reichsbahn having a fleet of 636 Class 243 locomotives at their disposal.,
+RS-026-028,kind,electric,,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,"a modern lightweight, eight-wheel electric locomotive for both passenger and medium freight services",
+RS-026-028,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,LEW Hennigsdorf,
+RS-026-028,railroad,"Deutsche Reichsbahn (DR), East Germany",,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,resulting in Deutsche Reichsbahn having a fleet of 636 Class 243 locomotives at their disposal.,
+RS-026-028,maker,LEW Hennigsdorf,,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,LEW Hennigsdorf,
+RS-026-028,first_built,1982 (prototype),,1982,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,1982 (prototype); 1984-1991,
+RS-026-028,last_built,1991,,1991,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,"243 659 was the very last Class 243 locomotive to be commissioned, entering service on 2 January 1991.",
+RS-026-028,number_built,646 (whole class),,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,646,
+RS-026-028,number_built,636 in the Deutsche Reichsbahn fleet,,1991,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,resulting in Deutsche Reichsbahn having a fleet of 636 Class 243 locomotives at their disposal.,
+RS-026-028,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,Bo′Bo′,
+RS-026-028,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-026-028,length,16.640 m over buffers,m,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,16.640 m (54 ft 7.1 in),
+RS-026-028,length,15.440 m over body,m,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,15.440 m (50 ft 7.9 in),
+RS-026-028,weight,82.5 t,t,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,82.5 t (81.2 LT; 90.9 ST),
+RS-026-028,power,"3,720 kW (rating type not stated)",kW,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,"3,720 kW (4,990 hp)",
+RS-026-028,pulling_force,starting 248 kN,kN,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,Starting: 248 kN,
+RS-026-028,pulling_force,one hour 128 kN,kN,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,1 hour: 128 kN,
+RS-026-028,top_speed,service: 120 km/h,km/h,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,120 km/h (75 mph),
+RS-026-028,fuel_or_current,15 kV 16.7 Hz overhead line,,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,15 kV 16.7 Hz overhead line,
+RS-026-028,what_it_pulled,passenger and medium goods trains,,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,"a modern lightweight, eight-wheel electric locomotive for both passenger and medium freight services",
+RS-026-028,what_it_pulled,Rhein-Ruhr S-Bahn trains and goods trains from Dortmund,,,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,the Rhein-Ruhr S-Bahn and goods trains from Dortmund,
+RS-026-028,retired,first 11 withdrawn in 2008; others still active (source copy dated 2026-12-21),,2008,https://en.wikipedia.org/wiki/DR_Class_243,Wikipedia,Still in active service - first 11 withdrawn in 2008,
+RS-026-029,name,LEW EL 2 opencast-mine locomotive,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,Mit einer Spurbreite von 1435 mm fuhren die EL2 in Normalspur,
+RS-026-029,kind,electric,,,https://www.lmbv.de/wp-content/uploads/2021/04/doku-20_Werkbahnen-Mideu.pdf,railway company,"Speziell für den Einsatz im Tagebau gefertigte Schienenfahrzeuge, wie die Elektroloks EL 2 oder EL 3","Rail vehicles made specially for opencast mining, such as the electric engines EL 2 or EL 3"
+RS-026-029,country,Germany,,,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,von denen heute nur noch drei in Deutschland aktiv betrieben werden,of which only three are still in active use in Germany today
+RS-026-029,railroad,opencast mine railways (industrial),,,https://www.lmbv.de/wp-content/uploads/2021/04/doku-20_Werkbahnen-Mideu.pdf,railway company,"Speziell für den Einsatz im Tagebau gefertigte Schienenfahrzeuge, wie die Elektroloks EL 2 oder EL 3","Rail vehicles made specially for opencast mining, such as the electric engines EL 2 or EL 3"
+RS-026-029,maker,"LEW ""Hans Beimler"", Hennigsdorf",,,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,im Lokomotivenbau Elektrotechnische Werke “Hans Beimler (LEW) in Hennigsdorf hergestellt,"made at Lokomotivbau Elektrotechnische Werke ""Hans Beimler"" (LEW) in Hennigsdorf"
+RS-026-029,first_built,1952,,1952,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,dieser produzierte von 1952 bis 1988 insgesamt 1384 Exemplare,"it produced 1,384 examples in all from 1952 to 1988"
+RS-026-029,last_built,1988,,1988,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,dieser produzierte von 1952 bis 1988 insgesamt 1384 Exemplare,"it produced 1,384 examples in all from 1952 to 1988"
+RS-026-029,number_built,"1,384 (all EL 2 by this maker, home and export)",,,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,dieser produzierte von 1952 bis 1988 insgesamt 1384 Exemplare,"it produced 1,384 examples in all from 1952 to 1988"
+RS-026-029,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/LEW_EL2,Wikipedia,Bo'Bo',
+RS-026-029,track_gauge,1435 mm,mm,,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,Mit einer Spurbreite von 1435 mm fuhren die EL2 in Normalspur,With a gauge of 1435 mm the EL 2 ran on standard gauge
+RS-026-029,length,"13,700 mm",mm,,https://en.wikipedia.org/wiki/LEW_EL2,Wikipedia,"13,700 mm (540 in)",
+RS-026-029,weight,100 t,t,,https://en.wikipedia.org/wiki/LEW_EL2,Wikipedia,100 t (98 long tons; 110 short tons),
+RS-026-029,power,"one hour: 1,320 kW (4 x 330 kW)",kW,,https://en.wikipedia.org/wiki/LEW_EL2,Wikipedia,"1,320 kW (1,790 PS) (4×330 kW (449 PS))",
+RS-026-029,power,"continuous: 1,120 kW (4 x 280 kW)",kW,,https://en.wikipedia.org/wiki/LEW_EL2,Wikipedia,"1,120 kW (1,520 PS) (4×280 kW (381 PS))",
+RS-026-029,top_speed,service: 65 km/h,km/h,,https://en.wikipedia.org/wiki/LEW_EL2,Wikipedia,65 km/h (40 mph),
+RS-026-029,fuel_or_current,direct current (voltage not stated),,,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,mit Gleichstrom betrieben wurde,was run on direct current
+RS-026-029,what_it_pulled,"brown coal, overburden, material and workers",,,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,"Für den Transport von Braunkohle und Abraum, Material und Belegschaft","For carrying brown coal and overburden, material and workers"
+RS-026-029,survivors_today,"one displayed by Bergbau-Technik-Park e.V., Großpösna (checked 2026-12-24)",,2026,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,Eigentümer: Bergbau-Technik-Park e.V.,Owner: Bergbau-Technik-Park e.V.
+RS-026-029,survivors_today,"three still at work in Germany (undated heritage page, checked 2026-12-24)",,2026,https://www.kuladig.de/Objektansicht/Drucken/BKM-30600110,other site,von denen heute nur noch drei in Deutschland aktiv betrieben werden,of which only three are still in active use in Germany today
+RS-026-030,name,DB Class 185 (Bombardier TRAXX F140 AC),,,https://en.wikipedia.org/wiki/Alstom_Traxx,Wikipedia,The 200 units built between 2001 and 2003 for Deutsche Bahn were classified as DBAG Class 185,
+RS-026-030,kind,electric,,,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Electric power supply 15 kV 16.7 Hz,
+RS-026-030,country,Germany,,,https://en.wikipedia.org/wiki/Alstom_Traxx,Wikipedia,The 200 units built between 2001 and 2003 for Deutsche Bahn were classified as DBAG Class 185,
+RS-026-030,railroad,Deutsche Bahn (DB Cargo / DB Schenker Rail),,,https://www.globalrailwayreview.com/news/7093/bombardier-hands-over-the-399th-class-185-locomotive-to-db-schenker-rail,magazine,Bombardier Transportation handed over the 399th BOMBARDIER TRAXX AC locomotive to DB Schenker Rail,
+RS-026-030,maker,Bombardier Transportation,,,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Manufacturer Bombardier,
+RS-026-030,first_built,2001,,2001,https://en.wikipedia.org/wiki/Alstom_Traxx,Wikipedia,The 200 units built between 2001 and 2003 for Deutsche Bahn were classified as DBAG Class 185,
+RS-026-030,number_built,400 ordered for DB in 1998 (399 handed over by September 2010),,2010,https://www.globalrailwayreview.com/news/7093/bombardier-hands-over-the-399th-class-185-locomotive-to-db-schenker-rail,magazine,The locomotive is part of an order from 1998 for the delivery of a total of 400 dual frequency AC locomotives.,
+RS-026-030,number_built,"200 of the first version (185.1), 2001-2003",,2003,https://en.wikipedia.org/wiki/Alstom_Traxx,Wikipedia,The 200 units built between 2001 and 2003 for Deutsche Bahn were classified as DBAG Class 185,
+RS-026-030,wheel_arrangement,Bo'Bo',,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Wheel arrangement Bo'Bo',
+RS-026-030,length,18.900 m (leased engines built 2009),m,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Length 18.900 m,
+RS-026-030,weight,84 t in working order (leased engines built 2009),t,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Weight in working order 84 t,
+RS-026-030,power,"continuous: 5,600 kW",kW,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,"Continuous rated power 5,600 kW",
+RS-026-030,pulling_force,starting 300 kN,kN,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Starting tractive effort 300 kN,
+RS-026-030,pulling_force,continuous 252 kN at 80 km/h,kN,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Continuous tractive effort 252 kN at 80 km/h,
+RS-026-030,top_speed,service: 140 km/h,km/h,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Maximum speed 140 km/h,
+RS-026-030,fuel_or_current,15 kV 16.7 Hz AC overhead line (leased engines built 2009),,2009,https://www.akiem.com/wp-content/uploads/2018/07/BR-185-EN-1.pdf,railway company,Electric power supply 15 kV 16.7 Hz,
+RS-026-030,fuel_or_current,DB order: two-frequency AC,,,https://www.globalrailwayreview.com/news/7093/bombardier-hands-over-the-399th-class-185-locomotive-to-db-schenker-rail,magazine,a total of 400 dual frequency AC locomotives,
+RS-026-030,what_it_pulled,goods trains,,,https://en.wikipedia.org/wiki/Alstom_Traxx,Wikipedia,The remaining 200 of the 400 Class 185 freight locomotives ordered for DB Cargo,
+RS-026-030,what_it_pulled,cross-border rail traffic,,2010,https://www.globalrailwayreview.com/news/7093/bombardier-hands-over-the-399th-class-185-locomotive-to-db-schenker-rail,magazine,The class 185 and 186 are modern locomotives that play a vital role in our development of cross-border rail traffic.,
+RS-026-031,name,Stadler EURODUAL for HVLE (class 159),,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,The contract signed on March 2017 includes the supply of ten EURODUAL locomotives,
+RS-026-031,kind,electric,,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,25 kV 50 Hz and 15 kV 16.7 Hz,
+RS-026-031,country,Germany,,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,to be used in freight transport services in Germany with a speed up to 120 km/h,
+RS-026-031,railroad,Havelländische Eisenbahn AG (HVLE),,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,HVLE,
+RS-026-031,maker,Stadler,,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,the supply of ten EURODUAL locomotives,
+RS-026-031,number_built,10 in the first HVLE contract (March 2017),,2017,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,The contract signed on March 2017 includes the supply of ten EURODUAL locomotives,
+RS-026-031,wheel_arrangement,Co'Co',,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,Co'Co',
+RS-026-031,track_gauge,1435 mm,mm,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,1435 mm,
+RS-026-031,power,"electric: 6,150 kW at the wheel rim",kW,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,6150 kW,
+RS-026-031,power,"diesel engine: 2,800 kW (CAT C175-16)",kW,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,2800 kW,
+RS-026-031,pulling_force,starting 500 kN,kN,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,500 kN,
+RS-026-031,top_speed,service: 120 km/h,km/h,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,to be used in freight transport services in Germany with a speed up to 120 km/h,
+RS-026-031,fuel_or_current,"25 kV 50 Hz and 15 kV 16.7 Hz AC overhead line, plus diesel",,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,25 kV 50 Hz and 15 kV 16.7 Hz,
+RS-026-031,capacity,"3,500 l fuel tank",l,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,3500 l,
+RS-026-031,what_it_pulled,goods trains in Germany,,,https://stadlerrail.com/api/docs/x/0ae05d00e0/leurodualhvle0520_en.pdf,maker,to be used in freight transport services in Germany with a speed up to 120 km/h,
+RS-026-032,name,Siemens Vectron Dual Mode,,,https://assets.new.siemens.com/siemens/assets/api/uuid:d41e37ed-ba86-4821-8b3f-b6de8d03bd9c/HQMOPR202011046050EN.pdf,maker,Siemens Mobility receives authorization for Vectron Dual Mode,
+RS-026-032,kind,electric,,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,With powerful diesel traction as well as equipment for using the overhead wire,
+RS-026-032,country,Germany,,,https://assets.new.siemens.com/siemens/assets/api/uuid:d41e37ed-ba86-4821-8b3f-b6de8d03bd9c/HQMOPR202011046050EN.pdf,maker,Sustainable and cost-effective solution for freight transport in Germany,
+RS-026-032,railroad,Deutsche Bahn (DB Cargo),,,https://assets.new.siemens.com/siemens/assets/api/uuid:462865b8-65b8-443f-8e41-524be98930cf/HQMOPR202403146891EN.pdf,maker,DB has ordered 150 locomotives from Siemens Mobility in an initial order.,
+RS-026-032,railroad,"Railsystems RP, Mindener Kreisbahnen, Stern & Hafferl",,,https://assets.new.siemens.com/siemens/assets/api/uuid:d41e37ed-ba86-4821-8b3f-b6de8d03bd9c/HQMOPR202011046050EN.pdf,maker,"Railsystems RP, Mindener Kreisbahnen GmbH, and Stern & Hafferl have ordered the Vectron Dual Mode.",
+RS-026-032,maker,Siemens Mobility,,,https://assets.new.siemens.com/siemens/assets/api/uuid:462865b8-65b8-443f-8e41-524be98930cf/HQMOPR202403146891EN.pdf,maker,DB has ordered 150 locomotives from Siemens Mobility in an initial order.,
+RS-026-032,number_built,"over 100 ordered by November 2020 (all customers; ordered, not built)",,2020,https://assets.new.siemens.com/siemens/assets/api/uuid:d41e37ed-ba86-4821-8b3f-b6de8d03bd9c/HQMOPR202011046050EN.pdf,maker,Over 100 combined diesel and electric locomotives already ordered,
+RS-026-032,number_built,"150 ordered by DB by March 2024 (ordered, not built)",,2024,https://assets.new.siemens.com/siemens/assets/api/uuid:462865b8-65b8-443f-8e41-524be98930cf/HQMOPR202403146891EN.pdf,maker,DB has ordered 150 locomotives from Siemens Mobility in an initial order.,
+RS-026-032,wheel_arrangement,Bo'Bo',,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,Wheelset arrangement Bo'Bo',
+RS-026-032,track_gauge,"1,435 mm",mm,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,"Track gauge 1,435mm",
+RS-026-032,length,"19,975 mm over buffers",mm,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,"Vehicle length (length over buffers) 19,975mm",
+RS-026-032,weight,"90 t maximum, fully loaded",t,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,Weight (max.) 90t when fully loaded,
+RS-026-032,power,"at the wheel rim: electric up to 2,400 kW, diesel 2,000 kW (brochure)",kW,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,"Electric mode: max. 2,400kW; Diesel mode: 2,000kW",
+RS-026-032,power,"2,000 kW at the wheel rim in either mode (2020 press release)",kW,2020,https://assets.new.siemens.com/siemens/assets/api/uuid:d41e37ed-ba86-4821-8b3f-b6de8d03bd9c/HQMOPR202011046050EN.pdf,maker,"Regardless of its operating mode, the locomotive has 2,000 kW traction power at the wheel rim.",
+RS-026-032,power,"diesel engine 2,400 kW at the crankshaft",kW,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,"Diesel engine power (at the crankshaft) 2,400 kW",
+RS-026-032,pulling_force,starting 300 kN,kN,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,Starting tractive effort 300kN,
+RS-026-032,top_speed,service: 160 km/h,km/h,2020,https://assets.new.siemens.com/siemens/assets/api/uuid:d41e37ed-ba86-4821-8b3f-b6de8d03bd9c/HQMOPR202011046050EN.pdf,maker,The locomotive has a top speed of 160 km/h.,
+RS-026-032,fuel_or_current,"15 kV 16.7 Hz AC overhead line, plus diesel",,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,Voltage system 15kV/16.7Hz,
+RS-026-032,capacity,"2,600 l usable fuel tank",l,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,"Fuel tank volume (usable) 2,600l",
+RS-026-032,what_it_pulled,goods trains,,,https://assets.new.siemens.com/siemens/assets/api/uuid:55e54e20-f253-4d2e-8777-ac99a7376d03/vectron-dual-mode-brochure-en.pdf,maker,Area of application Freight transport,

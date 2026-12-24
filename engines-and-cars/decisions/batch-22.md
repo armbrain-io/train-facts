@@ -1,0 +1,158 @@
+
+## Checking (2026-12-24 14:33 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-22-check.csv. No record was removed.
+- Only 4 of these car types have a picture.
+- RS-022-003 to 012 and 016 rest on two Canadian Rail issues.
+
+## Calls and gaps by record
+
+- RS-022-001: Number built disagrees: 150 (Cobourg district society article) and 100 (same society's replica page). Another page of the society says 'several dozen'.
+- RS-022-001: The article calls the cars bottom-unloading; Ingenium calls them side-loaded and the replica page calls them tipping. Left as a disagreement, not stated in the row.
+- RS-022-001: Wheel diameter: replica page says 'original 3ft diameter cast iron wheels made in 1865 at the Montreal Wheel Works in Quebec'.
+- RS-022-001: Ingenium shows weight 523.0 without a unit: not used.
+- RS-022-001: The Blairton article PDF is OCR text; its quotes keep the scan's wording ('In all').
+- RS-022-001: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-001 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-002: last_built left empty: the magazine gives 1909-1915 but the museum's own car is dated 1917.
+- RS-022-002: Retirement: the magazine says 'a few made it to the late 1970s'; the museum says 1981. The museum date is used.
+- RS-022-002: 80,000 lb capacity found only on a personal page, so not used.
+- RS-022-002: Body: museum page quotes 'one layer of wood sheathing on the inside and exposed steel bracing on the outside'.
+- RS-022-002: searched, none found: front, interior, drawing
+- RS-022-002 (pictures): Number 188625 could not be read on the car in the picture.
+- RS-022-003: Canadian Rail 524 (2008), 'History of the Eastern Car Company', is the only opened source; the PDF text is OCR.
+- RS-022-003: Length, tare weight and capacity not stated in the source: left empty. The design looks close to the Canadian Pacific Fowler car, but the opened text does not say so.
+- RS-022-003: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-003 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-004: Canadian Rail 524 (2008), 'History of the Eastern Car Company', is the only opened source; the PDF text is OCR.
+- RS-022-004: first_built left empty: the article says Russia was in the market in early 1915 but gives no completion date.
+- RS-022-004: Built in Canada, used abroad: country is the building country. Cars were shipped knocked down from Pictou Landing and assembled at Vladivostok; one ship with 175 cars was torpedoed.
+- RS-022-004: Roof: 'consisting of sheet steel on pine boards' (p. 93).
+- RS-022-004: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-004 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-005: Canadian Rail 524 (2008), 'History of the Eastern Car Company', is the only opened source; the PDF text is OCR.
+- RS-022-005: No year, size or capacity is printed for these cars, so those fields are empty; 'late in war' is all the source gives.
+- RS-022-005: The article says the order was under 'the Allied Lend-Lease Plan'; that name belongs to the Second World War, so it is not repeated in the row.
+- RS-022-005: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-005 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-006: Canadian Rail 524 (2008), 'History of the Eastern Car Company', is the only opened source; the PDF text is OCR.
+- RS-022-006: first_built left empty: the 1916 date is for the factory, not the first car.
+- RS-022-006: A caption shows a 'Four wheel 20 [ton] export box car' in production in 1917, but does not say it was for France, so wheel arrangement is left empty.
+- RS-022-006: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-006 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-007: Canadian Rail 524 (2008), 'History of the Eastern Car Company', is the only opened source; the PDF text is OCR.
+- RS-022-007: capacity left empty: a separate passage (p. 99, quoting a 1916 booklet) mentions 'coal cars of 100,000 lbs. capacity for the Canadian Government Railway', which is probably this car, but the article does not link the two.
+- RS-022-007: Date: Ingenium dates a photo of an Intercolonial steel dump car 'ca.1916'; not used as first_built.
+- RS-022-007: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-007 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-008: Canadian Rail 608 (2022), Ted Rafuse, 'Rhodes, Curry & Co.' is the only opened source; it draws on trade-paper order notices. Tare weight and price are not given.
+- RS-022-008: 'One of two' may mean two survive, not two built, so number_built is empty.
+- RS-022-008: The cover caption of the same issue dates the two museum cars 'circa 1900'.
+- RS-022-008: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-008 (pictures): No picture confirmed. Looked at: Commons search for the Stellarton museum coal car.
+- RS-022-009: Canadian Rail 608 (2022), Ted Rafuse, 'Rhodes, Curry & Co.' is the only opened source; it draws on trade-paper order notices. Tare weight and price are not given.
+- RS-022-009: The three orders are grouped as one type because railway, builder and capacity match; the dimensions are printed only for the 1,000-car order. Width of those cars: 9 ft 0¾ in.
+- RS-022-009: Numbers are cars ordered, as reported in the trade press; delivery is not confirmed by the source.
+- RS-022-009: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-009 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-010: Canadian Rail 608 (2022), Ted Rafuse, 'Rhodes, Curry & Co.' is the only opened source; it draws on trade-paper order notices. Tare weight and price are not given.
+- RS-022-010: Same passage gives '8 ft 6 in inside width, height 7 ft. 8 in at centre', Westinghouse air brakes and St. Thomas brasses.
+- RS-022-010: The railway is taken from the paragraph on Canadian Pacific orders on p. 143.
+- RS-022-010: Year: the table 'Orders received by Rhodes, Curry & Co by car type in 1902' lists 1,100 box cars for Canadian Pacific.
+- RS-022-010: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-010 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-011: Canadian Rail 608 (2022), Ted Rafuse, 'Rhodes, Curry & Co.' is the only opened source; it draws on trade-paper order notices. Tare weight and price are not given.
+- RS-022-011: No year is printed for these cars, so first_built is empty. Cargo is not stated and is left empty.
+- RS-022-011: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-011 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-012: Canadian Rail 608 (2022), Ted Rafuse, 'Rhodes, Curry & Co.' is the only opened source; it draws on trade-paper order notices. Tare weight and price are not given.
+- RS-022-012: No year is printed ('during the decade', the 1900s), so first_built is empty.
+- RS-022-012: Build details from the same passage: 'steel underframes, Simplex bolsters and 33-inch cast iron wheels'; width 8 ft 6 in, height 9 ft 2 in. The railway name comes from the paragraph on p. 145.
+- RS-022-012: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-012 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-013: 1912 is the date of this one car, not proven to be the first of its type.
+- RS-022-013: May share a design with No. 435269 (RS-022-014); no source opened says so, so they are kept apart. The checker may merge them.
+- RS-022-013: The 1990s retirement line is about cabooses in general, so 'retired' is left empty.
+- RS-022-013: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-013 (pictures): No picture confirmed. Looked at: Commons caboose listing and Heritage Park search.
+- RS-022-014: Museum sizes are 'general storage size', not certain to be true dimensions: length 11.7 m, width 3.0 m, height 4.8 m. The metric figures are as printed.
+- RS-022-014: Finish as recorded: 'PAINTED RED-BROWN AND RED', with white lettering; this is the car as held, not proven as built.
+- RS-022-014: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-014 (pictures): No picture confirmed. Looked at: Commons caboose listing.
+- RS-022-015: The record rests on a museum entry for the maker's drawing (serial 10101). The museum hedges the customer and date ('appears to be'), so both are marked that way.
+- RS-022-015: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-015 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-016: Canadian Rail 608 (2022), Ted Rafuse, 'Rhodes, Curry & Co.' is the only opened source; it draws on trade-paper order notices. Tare weight and price are not given.
+- RS-022-016: Railway: the flat-car paragraph names none, but it follows the Canadian Pacific orders, and the 1902 order table row for Canadian Pacific reads 1,100 / 100 / 100 / 500 / 10 (box, stock, refrigerator, flat, coaches), matching the text. Table layout is scrambled in the extracted text.
+- RS-022-016: Width 8 ft 10 in.
+- RS-022-016: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-016 (pictures): No picture confirmed. Looked at: part of the Commons listing of Canadian freight cars (393 titles read, not all of it); no separate search for this car.
+- RS-022-017: Trains gives the Wheat Board as buyer; the Ingenium title says built for the Government of Canada. Both kept.
+- RS-022-017: The 13,000 total covers steel and aluminum cars; aluminum cars are RS-022-018.
+- RS-022-017: 1970 and 1990 are acquisition years, not stated build dates.
+- RS-022-017: Transport Canada evaluation (Library and Archives Canada web archive) gave a rate-limit notice twice; not used.
+- RS-022-017: searched, none found: front, interior, drawing
+- RS-022-017 (pictures): The record covers steel cars; neither page states the material.
+- RS-022-018: Builder split and build years for the aluminum cars alone are not given in the source; left blank.
+- RS-022-018: Retirement date not captured in the quote; field gives the outcome only.
+- RS-022-018: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-018 (pictures): No picture confirmed. Looked at: Commons Canadian freight car listing; no picture could be tied to an aluminum car.
+- RS-022-019: Museum heading gives ALBX 628006, built 1980; other pages use the ALPX mark.
+- RS-022-019: 1,000 is the sum of the two orders quoted in the legislature committee transcript.
+- RS-022-019: Museum notes eight roof hatches; useful for modelling.
+- RS-022-019: searched, none found: front, interior, drawing
+- RS-022-020: Original number built, builder and price left blank: the only page found with figures contradicts itself.
+- RS-022-020: The 900 figure is the 2010 fleet, not the number built.
+- RS-022-020: searched, none found: front, interior, drawing
+- RS-022-021: Orders and plans, not confirmed totals built.
+- RS-022-021: First build date not stated on the pages opened; left blank.
+- RS-022-021: WebFetch copy of the CN page is dated 2026-12-23.
+- RS-022-021: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-021 (pictures): No picture confirmed. Looked at: Commons Canadian freight car listing; no picture could be tied to this design.
+- RS-022-022: The report's table gave axle and truck figures that look inconsistent (20 axles, 'Trucks 6 X 11'); left out.
+- RS-022-022: Table figures quoted as cell text only; March 1991 is the build date of the one car.
+- RS-022-022: After inspection CN reported no other cars with weld defects.
+- RS-022-022: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-022 (pictures): No picture confirmed. Looked at: Commons title search for CN 677 numbers.
+- RS-022-023: About 620 is the fleet at the time of the report, not the number built, so number_built is blank.
+- RS-022-023: Builder of the car body not named. Trucks are Dofasco-made Barber S-2 on 33-inch wheels.
+- RS-022-023: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-023 (pictures): No picture confirmed. Looked at: Commons search for wood chip gondolas and for the car numbers.
+- RS-022-024: First built year is for this one car; the centrebeam type itself may be older.
+- RS-022-024: GTW fleet of 489 not used as number built because its builder is not stated.
+- RS-022-024: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-024 (pictures): No picture confirmed. Looked at: Commons centerbeam search.
+- RS-022-024 (pictures): BCOL 730700 and BCOL 730820 on Commons (CC BY-SA 2.0) are green centrebeam cars with near numbers, but no builder could be read, so they are left out.
+- RS-022-025: Length, weight and volume are from the museum's data lines for 509893; 512719 is listed as built 1931.
+- RS-022-025: Museum gives journals of 5.5 x 10, Symington double truss trucks and AB brakes.
+- RS-022-025: Museum does not say if the weight is empty weight.
+- RS-022-025: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-025 (pictures): No picture confirmed. Looked at: Commons Alberta Railway Museum search.
+- RS-022-026: 1939 is the build date of the one car; the series may have started earlier.
+- RS-022-026: Inside length is printed as 40.6 ft.; it could mean 40 ft 6 in, so no metric value was added.
+- RS-022-026: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-026 (pictures): No picture confirmed. Looked at: Commons Alberta Railway Museum search.
+- RS-022-027: Museum calls it the first series of slab-side covered hoppers with six hatches.
+- RS-022-027: Builder, size and capacity not given on the museum page; left blank.
+- RS-022-027: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-027 (pictures): No picture confirmed. Looked at: Commons Alberta Railway Museum search.
+- RS-022-028: The museum says it was built as 'box car 201286' but describes an insulated ice car; it does not say when or whether it was converted.
+- RS-022-028: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-028 (pictures): No picture confirmed. Looked at: Commons Alberta Railway Museum search.
+- RS-022-029: 'Candian' is the page's own spelling.
+- RS-022-029: The page does not say if the gallons are imperial or U.S.; no metric value added.
+- RS-022-029: Several quotes are short pieces of longer sentences because of the fetch limit; checker should reread the No. 6010 sentence.
+- RS-022-029: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-029 (pictures): No picture confirmed. Looked at: Commons Heritage Park search.
+- RS-022-030: No dimensions, weight or total number found on an allowed source; left blank.
+- RS-022-030: A model maker's page has more detail but may not be cited.
+- RS-022-030: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-030 (pictures): No picture confirmed. Looked at: Commons caboose listing.
+- RS-022-031: Museum adds that a generator powered lights and a hotplate.
+- RS-022-031: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-031 (pictures): No picture confirmed. Looked at: Commons caboose listing and Alberta Railway Museum search.
+- RS-022-032: Builder not named in the article.
+- RS-022-032: 263,000 lb is taken as loaded weight on rail because the article defines 100-ton cars that way.
+- RS-022-032: CN's equipment table was scrambled in the text copy, so no dimensions were taken.
+- RS-022-032: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-022-032 (pictures): No picture confirmed. Looked at: Commons title search for CN 199 numbers.

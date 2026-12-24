@@ -1,0 +1,139 @@
+id,field,old value,new value,reason
+RS-025-001,length,"5,475 mm","5,475 mm over buffers (1934 class)",table column is for the 1934 standard class only; later classes differ
+RS-025-001,length,"5,475 mm","5,475 mm over buffers (1934 class)",table column is for the 1934 standard class only; later classes differ
+RS-025-001,weight,about 8 t,about 8 t service weight (1934 class),table column is for the 1934 standard class only; later classes differ
+RS-025-001,weight,about 8 t (source does not say loaded or empty),about 8 t in service (1934 class),table column is for the 1934 standard class only; later classes differ
+RS-025-001,power,18–22 kW,18–22 kW (1934 class),table column is for the 1934 standard class only; later classes differ
+RS-025-001,power,18–22 kW (24–30 hp),18–22 kW (24–30 hp) (1934 class),table column is for the 1934 standard class only; later classes differ
+RS-025-001,summary,"The Kö I was a very light two-axle shunter of the Deutsche Reichsbahn for small stations, following trials in 1930. Engines of about 8 t and 18–22 kW were pushed out by the larger classes II and III.","The Kö I was a very light two-axle shunter of the Deutsche Reichsbahn for small stations, following trials in 1930. The 1934 class weighed about 8 t with 18–22 kW, and the engines were pushed out by the larger classes II and III.",table column is for the 1934 standard class only; later classes differ
+RS-025-003,summary,"The Deutz OMZ 122 R was a small diesel-mechanical works shunter, 176 of which were built between 1932 and 1942. Its two-cylinder two-stroke engine drove one axle by chain, with a coupling rod to the other.","The Deutz OMZ 122 R was a small diesel-mechanical works shunter, 176 of which were built between 1932 and 1942. Its one source gives two power figures, 29.5 kW (39.6 hp) and 42 horsepower.",summary restated something not in the facts or missed a source disagreement
+RS-025-004,summary,"V 140 001 was a one-off 1'C1' diesel locomotive of 1935, first numbered V 16 101. It had a 1030 kW engine and a Voith hydraulic transmission driving the wheels through a jackshaft and rods.","V 140 001 was a one-off 1'C1' diesel locomotive of 1935, first numbered V 16 101. It had 1030 kW installed and a Voith transmission.",summary restated something not in the facts or missed a source disagreement
+RS-025-005,maker,"Berliner Maschinenbau AG (V 36 108); Maschinenbau Kiel (1950 engines), among others",Berliner Maschinenbau AG (V 36 108); Maschinenbau Kiel (1950 engines),"""among others"" not sourced"
+RS-025-005,survivors_today,"V 36 108 at DB Museum Nuremberg; V 36 401 and V 36 411 at the Bahnwelt museum (checked Dec 24, 2026)","V 36 108 at DB Museum Nuremberg; V 36 411 at the Bahnwelt museum (checked Dec 24, 2026)",page says only V 36 411 came to the museum
+RS-025-005,weight,41 t in service (V 36 108),41 t in service (V 36 108); 42 t (1950 engines),both sourced figures kept
+RS-025-005,summary,"The WR 360 C 14 was a three-axle, 360 HP diesel shunter made for the Wehrmacht from the late 1930s, attractive to the army because it gave off no smoke plume. After the war it ran in both German states as the V 36.","The WR 360 C 14 was a three-axle, 360 HP diesel shunter made for the Wehrmacht from the late 1930s. After the war it ran in both German states as the V 36.",summary restated something not in the facts or missed a source disagreement
+RS-025-006,summary,"The HF 130 C was a three-axle, 130 PS diesel built during the Second World War for the army field railways. One, begun at Gmeinder in 1944 and dated 1946, is kept by a club at Bertsdorf station.","The HF 130 C was a three-axle, 130 PS diesel built during the Second World War for the army field railways. One, begun at Gmeinder in 1944, is kept by a club at Bertsdorf station.",1946 date had no fact
+RS-025-007,summary,"The V 80 was a class of ten four-axle diesel-hydraulic locomotives built for the Deutsche Bundesbahn by Maschinenbau Kiel and Krauss-Maffei. They worked branch-line passenger and goods trains and left DB between 1976 and 1978, many going to Italy.",The V 80 was a class of ten four-axle diesel-hydraulic locomotives built for the Deutsche Bundesbahn by Maschinenbau Kiel and Krauss-Maffei. They worked branch-line passenger and goods trains and left DB between 1976 and 1978.,summary restated something not in the facts or missed a source disagreement
+RS-025-008,maker,Krauss-Maffei 61 and a second builder 20 (series),Krauss-Maffei 61 and MaK 20 (series),builder name is on the page
+RS-025-008,maker,Krauss-Maffei (5 prototypes and 61 series engines) and a second builder (20),Krauss-Maffei (5 prototypes and 61 series engines); MaK (20),builder name is on the page
+RS-025-008,replaced_by,V 200.1 (followed it),,"V 200.1 is a later, stronger class, not stated as a replacement; cost sentence compares with V 160"
+RS-025-008,replaced_by,followed by the more powerful V 200.1 (Class 221),,"V 200.1 is a later, stronger class, not stated as a replacement; cost sentence compares with V 160"
+RS-025-008,why_replaced,higher operating cost,,"V 200.1 is a later, stronger class, not stated as a replacement; cost sentence compares with V 160"
+RS-025-008,why_replaced,two-engine design cost more to operate than single-engine locomotives,,"V 200.1 is a later, stronger class, not stated as a replacement; cost sentence compares with V 160"
+RS-025-009,kind,diesel,diesel,quote was not on the page
+RS-025-009,fuel_or_current,diesel,diesel,quote was not on the page
+RS-025-009,pulling_force,118 kN,117.6 kN starting (light version),quoted 118 kN belongs to a foreign sub-class (2133-0); infobox figures for the DB class used
+RS-025-009,pulling_force,,132.3 kN starting (heavy version),quoted 118 kN belongs to a foreign sub-class (2133-0); infobox figures for the DB class used
+RS-025-009,pulling_force,118 kN,117.6 kN starting; 132.3 kN (heavy version),quoted 118 kN belongs to a foreign sub-class (2133-0); infobox figures for the DB class used
+RS-025-009,weight,48.3–49.5 t in service,48.3–49.5 t in service (light version),"same page gives 53.0 t service weight for the heavy version, so no conflict with the museum engine"
+RS-025-009,weight,,53.0 t in service (heavy version),"same page gives 53.0 t service weight for the heavy version, so no conflict with the museum engine"
+RS-025-009,weight,48.3–49.5 t in service; one museum engine listed at 53.00 t,48.3–49.5 t in service; 53.0 t (heavy version),"same page gives 53.0 t service weight for the heavy version, so no conflict with the museum engine"
+RS-025-009,first_built,,1955 (first prototypes),page text gives 1955 prototypes; infobox 1956 on
+RS-025-009,first_built,1955,1955 (prototypes),page text gives 1955 prototypes; infobox 1956 on
+RS-025-009,survivors_today,"one engine of 1960 at TECHNOSEUM Mannheim (undated page, opened Dec 24, 2026)","one engine at TECHNOSEUM Mannheim (undated page, opened Dec 24, 2026)",1960 build year had no fact
+RS-025-009,summary,"The V 60 was the Deutsche Bundesbahn three-axle, rod-coupled diesel-hydraulic shunter, with 942 built between 1955 and 1964. It sorted passenger and goods trains and also hauled light goods trains.","The V 60 was the Deutsche Bundesbahn three-axle diesel-hydraulic shunter, with 942 built between 1955 and 1964 (one source table starts in 1956). It sorted passenger and goods trains and also hauled light goods trains.",summary restated something not in the facts or missed a source disagreement
+RS-025-010,known_faults,engine had to be pre-heated,,"page describes pre-heating as practice, not as a fault"
+RS-025-010,known_faults,engine had to be pre-heated with a coke oven,,"page describes pre-heating as practice, not as a fault"
+RS-025-010,summary,"The V 65 was a class of 15 four-axle, rod-coupled diesels delivered by MaK in 1956, a slight change of the 600 D built for private railways. They began on light passenger trains near Marburg and ended on harbour and ferry-port shunting.","The V 65 was a class of 15 four-axle, rod-coupled diesels delivered by MaK in 1956. They began on light passenger trains near Marburg and ended on harbour and ferry-port shunting.",summary restated something not in the facts or missed a source disagreement
+RS-025-011,survivors_today,"Class 212 of 1963 at the Bahnwelt museum, on loan from DB Museum (checked Dec 24, 2026); several others preserved","a Class 212 at the Bahnwelt museum, on loan from DB Museum (checked Dec 24, 2026); several others preserved",1963 build year had no fact
+RS-025-011,summary,"The V 100 was the Deutsche Bundesbahn four-axle diesel-hydraulic for branch lines, first built in 1958 to take over from steam. It came as the 1,100 PS V 100.10 and the stronger V 100.20.","The V 100 was a Deutsche Bundesbahn four-axle diesel-hydraulic for light main and branch lines, first built in 1958. It came as the 1,100 PS V 100.10 and the stronger V 100.20.",summary restated something not in the facts or missed a source disagreement
+RS-025-012,survivors_today,"216 067, DB Museum",,quote does not show where the engine is today and the page does not say
+RS-025-012,survivors_today,"216 067 at DB Museum Nuremberg; 216 221 and a round-front prototype (undated page and page copy of Dec 21, 2026)","museum locomotive 216 221 and a round-front prototype (page copy of Dec 21, 2026)",quote does not show where the engine is today and the page does not say
+RS-025-012,known_faults,steam train heating,"steam train heating, one reason for early withdrawal",source only says steam heating made them among the first of the family withdrawn
+RS-025-012,known_faults,steam train heating limited later passenger use,"steam train heating, one reason for early withdrawal",source only says steam heating made them among the first of the family withdrawn
+RS-025-012,summary,"The V 160 was a diesel-hydraulic locomotive of the Deutsche Bundesbahn for passenger and freight trains, developed by Krupp and first delivered in 1960. The first nine had a rounded nose that earned the nickname Lollo, and from the tenth engine an angled front was used.","The V 160 was a diesel-hydraulic locomotive of the Deutsche Bundesbahn for passenger and freight trains, developed by Krupp and first produced in 1960. There were 224, and the last was decommissioned in 2004.",nose and nickname had no fact
+RS-025-013,first_built,,1959/1960 (pilot series and first 15),page: pilot series of five and first 15 engines in 1959/1960
+RS-025-013,first_built,1960,1960 (V 15 and V 18 B table dates),page: pilot series of five and first 15 engines in 1959/1960
+RS-025-013,first_built,1960,1959/1960 (pilot series),page: pilot series of five and first 15 engines in 1959/1960
+RS-025-013,number_built,350,350 (V 15/V 23/102 together),"register counts V15/V23/102 together, not V 15 alone"
+RS-025-013,number_built,350 (as given for V 15; other versions counted separately),350 (V 15/V 23/102 together); about 670 V 22 B,"register counts V15/V23/102 together, not V 15 alone"
+RS-025-013,survivors_today,102 172-4 at Wittenberge,"102 172-4, collection of Historischer Lokschuppen Wittenberge",quote only gave build date; museum line used
+RS-025-013,summary,"The V 15 and its stronger follow-on V 23 were two-axle diesel-hydraulic shunters from LKM Babelsberg for the East German Reichsbahn and for industry. They handled light shunting at small stations and works, and withdrawals from the railway began in 1992.","The V 15 and its stronger follow-on V 23 were two-axle diesel-hydraulic light shunters from LKM Babelsberg for the East German Reichsbahn and for industry. Sources disagree on length (6,490 mm or 6940 mm), and withdrawals began in 1992.",summary restated something not in the facts or missed a source disagreement
+RS-025-014,summary,"The East German V 60 was a four-axle, rod-coupled 650 PS diesel-hydraulic shunter, with a prototype in 1959 and production to 1982. More than two thousand were made for the Reichsbahn, industry and export.","The East German V 60 was a four-axle 650 PS diesel-hydraulic shunter, with a prototype in 1959 and production to 1982. More than two thousand were made, including industrial engines.",export and rod drive had no fact
+RS-025-015,known_faults,engines unreliable in tests,,"sentence is about experimental 1,500 PS engines fitted in the 1980s, not the class as built"
+RS-025-015,known_faults,engines unreliable in the test phase,,"sentence is about experimental 1,500 PS engines fitted in the 1980s, not the class as built"
+RS-025-015,first_built,,1959 (two prototypes),page text: two prototypes completed in 1959
+RS-025-015,first_built,1960,1960 (four-axle table dates),page text: two prototypes completed in 1959
+RS-025-015,first_built,1960 (first engines); series from 1963,1959 (two prototypes); series from 1963,page text: two prototypes completed in 1959
+RS-025-015,last_built,six-axle V 180 292 delivered February 1968,V 180 292 delivered February 1968,museum page does not say V180 292 is six-axle; Wikipedia table gives 1966–1970 for the six-axle version
+RS-025-015,last_built,,1970 (six-axle version),museum page does not say V180 292 is six-axle; Wikipedia table gives 1966–1970 for the six-axle version
+RS-025-015,last_built,1966 (four-axle version; six-axle engines delivered at least until 1968),1966 (four-axle); 1970 (six-axle),museum page does not say V180 292 is six-axle; Wikipedia table gives 1966–1970 for the six-axle version
+RS-025-015,power,"two engines of 900 or 1,000 PS each","two engines of 900 or 1,000 PS each (four-axle version)",table column is for the four-axle version
+RS-025-015,pulling_force,228 or 255 kN starting,228 or 255 kN starting (four-axle version),table column is for the four-axle version
+RS-025-015,what_it_pulled,express trains; later freight and special trains,express trains; 118 748 later freight and special trains,later work is sourced for one engine only
+RS-025-015,retired,,118 748 at DB AG until 1998,museum page conflicts with Wikipedia on last use at DB AG
+RS-025-015,retired,1995 (last at DB AG),"1995 (last at DB AG, Wikipedia); 1998 for 118 748 (museum)",museum page conflicts with Wikipedia on last use at DB AG
+RS-025-015,summary,"The V 180 was a twin-engined main-line diesel developed by LKM Babelsberg for the East German Reichsbahn, in series production from 1963. It was built in four-axle and six-axle versions and mainly worked express trains.","The V 180 was a twin-engined diesel developed by LKM Babelsberg for the East German Reichsbahn, built in four-axle and six-axle versions and mainly used on express trains. Sources disagree on the end at Deutsche Bahn, 1995 or 1998.",summary restated something not in the facts or missed a source disagreement
+RS-025-016,first_built,,1964 (first prototype),page mentions first prototype of 1964
+RS-025-016,first_built,1966 (Wikipedia); series production from 1967 (DB Museum),1964 (first prototype); 1966 (Wikipedia table); series from 1967 (DB Museum),page mentions first prototype of 1964
+RS-025-016,summary,"The East German V 100 was a four-axle centre-cab diesel for light and medium passenger and freight trains, built in series at Hennigsdorf from 1967. More than 1,100 were made, and withdrawals began in 1992.","The East German V 100 was a four-axle centre-cab diesel for passenger and freight trains, built in series at Hennigsdorf from 1967. Sources give 1,145 or more than 1,150 built, and withdrawals began in 1992.",summary restated something not in the facts or missed a source disagreement
+RS-025-018,survivors_today (fact),"Some with private companies, others in museums (checked Dec 24, 2026 on a stored copy retrieved Dec 21, 2026)",,"'These' on the page means classes 230 and 231, not class 132"
+RS-025-018,survivors_today,"Some with private companies, others in museums (checked Dec 24, 2026 on a stored copy retrieved Dec 21, 2026)",,quote is about classes 230/231
+RS-025-018,tags,preserved,,no fact supports it
+RS-025-018,first_built.value,1973 (entered service 1974),1974 (entered service),infobox range 1973-1982 is for the whole family (class 130 dates from 1970); text says entered service 1974
+RS-025-018,first_built.exact_quote,1973–1982,"The Class 132s entered service in 1974, 709 locomotives of this class were built.",infobox range 1973-1982 is for the whole family (class 130 dates from 1970); text says entered service 1974
+RS-025-018,first_built.year,1973,1974,infobox range 1973-1982 is for the whole family (class 130 dates from 1970); text says entered service 1974
+RS-025-018,first_built,1973 (entered service 1974),1974 (entered service),infobox range 1973-1982 is for the whole family (class 130 dates from 1970); text says entered service 1974
+RS-025-018,last_built.value,1982,1982 (last bought),class-specific source instead of family range
+RS-025-018,last_built.source_link,https://en.wikipedia.org/wiki/DR_Class_130_family,https://de.wikipedia.org/wiki/DR-Baureihe_130,class-specific source instead of family range
+RS-025-018,last_built.exact_quote,1973–1982,Sie kaufte davon bis 1982 insgesamt 709 Stück.,class-specific source instead of family range
+RS-025-018,last_built.english_translation,,It bought 709 of them in all by 1982.,class-specific source instead of family range
+RS-025-018,last_built,1982,1982 (last bought),matches source
+RS-025-018,known_faults.exact_quote,the axle load of 20.3 t allows usage only on main lines.,The axle load of 20.3 t allows usage only on main lines.,capital letter on page
+RS-025-018,what_it_pulled.value,"Fast and heavy trains, including express trains on lines without overhead wire","Fast or heavy trains, such as express trains on lines without overhead wire",page says fast or heavy
+RS-025-018,what_it_pulled,"Fast and heavy trains, including express trains on lines without overhead wire","Fast or heavy trains, such as express trains on lines without overhead wire",page says fast or heavy
+RS-025-018,capacity (added fact),,"6000 litres of fuel (family, unmodified classes)",second source disagrees
+RS-025-018,summary,"A six-axle diesel-electric from Luhansk that entered East German service in 1974, with 709 built. It pulled fast and heavy trains, including expresses on lines without overhead wire.","A six-axle diesel-electric from Luhansk that entered East German service in 1974, with 709 built, and pulled trains that were fast or heavy. Its fuel tank is given as 5400 litres by Deutsche Bahn and 6000 litres by Wikipedia.",restated from checked facts
+RS-025-019,retired (added fact),,By 2006,infobox row Retired
+RS-025-019,retired,Out of front-line service by 2002,Out of front-line service by 2002; retired by 2006,infobox adds the date
+RS-025-020,wheel_arrangement (fact),Bo′Bo′ as printed (see decisions),,"page prints Bo'Bo' yet gives hydraulic transmission; contradictory, no better page found"
+RS-025-020,wheel_arrangement,Bo′Bo′ as printed (see decisions),,not provable
+RS-025-020,known_faults.exact_quote,"a compressor impeller broke and cut a fuel line,",a compressor impeller broke and cut a fuel line,"page has a dash after fuel line, not a comma"
+RS-025-020,pulling_force (added fact),,235 kN (starting),infobox row Starting
+RS-025-020,pulling_force,,235 kN (starting),on the page
+RS-025-020,other_names,V 160 family,,"a family, not a name of this class"
+RS-025-021,name.exact_quote,Versuchsdiesellok 'DB 202 003-0' (DE 2500 UmAn),"Versuchsdiesellok ""DB 202 003-0"" (DE 2500 UmAn)",page uses double quotation marks
+RS-025-021,railroad.exact_quote,Versuchsdiesellok 'DB 202 003-0' (DE 2500 UmAn),"Versuchsdiesellok ""DB 202 003-0"" (DE 2500 UmAn)",page uses double quotation marks
+RS-025-022,what_it_pulled (added fact),,Passenger and goods trains on the Perleberg-Karstädt-Berge line,"sentence says ""not only"" shunting; rest added"
+RS-025-022,what_it_pulled,Light shunting and works trains (at Wittenberge depot),"Light shunting and works trains, plus passenger and goods trains on a local line (at Wittenberge depot)",full sentence
+RS-025-023,name.exact_quote,Construction of three diesel locomotives and proof of its technical reliability,DEMONSTRATION PROJECT AND OPERATION TEST DIESEL LOCOMOTIVE: TYPE DE 1024,page title names the type
+RS-025-023,first_built.exact_quote,In October 1989 the machines were ready for use.,In October 1989 the machines were ready for use,sentence goes on after a comma
+RS-025-023,number_built.exact_quote,"Three units were made, but no orders arose.","Three units were made, but no orders arose",sentence goes on after a comma
+RS-025-023,pulling_force (added fact),,"360 kN (starting, EU project page)",government page disagrees with Wikipedia
+RS-025-023,pulling_force,405 kN (starting),"360 kN (starting, EU project page); 405 kN (starting, Wikipedia)",sources disagree
+RS-025-023,summary,"Three 160 km/h diesel-electric prototypes from MaK, Krupp and ABB, ready in October 1989 and tested in Schleswig-Holstein. No orders followed, and they left DB service in 1996.","Three 160 km/h diesel-electric prototypes from MaK, Krupp and ABB, ready in October 1989 and tested in Schleswig-Holstein; no orders followed, and they left DB service in 1996. Starting pull is given as 360 kN by the EU project page and 405 kN by Wikipedia.",restated from checked facts
+RS-025-023,other_names,"HGK DE 11, DE 12, DE 13","HGK EN 11, EN 12, EN 13",as the cited page prints it
+RS-025-025,number_built (added fact),,10 standard-gauge engines (page text),text disagrees with infobox (11)
+RS-025-025,power (added fact),,"2,430 kW (German engines, page text)",text disagrees with infobox
+RS-025-025,number_built,"61 in all: 11 Germany, 30 Pakistan, 20 Malaysia","61 in all: 11 Germany (10 in the page text), 30 Pakistan, 20 Malaysia",page disagrees with itself
+RS-025-025,power,"2,460 kW (German engines, rated); 3300hp (prototype)","2,460 kW or 2,430 kW (German engines, rated; the page gives both); 3300hp (prototype)",page disagrees with itself
+RS-025-025,summary,"A six-axle diesel by Adtranz and General Electric, built from 1996 to 2004, with 11 of the 61 made for Germany. The German engines weigh 126 tonnes, and the design speed is 120 km/h.","A six-axle diesel by Adtranz and General Electric, built from 1996 to 2004, 61 in all. Wikipedia gives both 11 and 10 engines for Germany, and both 2,460 kW and 2,430 kW for their power.",restated from checked facts
+RS-025-026,length.exact_quote,"14,700 mm",14.700 mm,punctuation as printed
+RS-025-026,weight.exact_quote,87.3 t,"87,3 t",punctuation as printed
+RS-025-026,power.exact_quote,"1,500 kW",1.500 kW,punctuation as printed
+RS-025-027,pulling_force (added fact),,"519 kN (starting) and 408 kN (continuous), Wikipedia",second source disagrees
+RS-025-027,capacity (added fact),,"up to 9,000 L of fuel (Wikipedia)",second source disagrees
+RS-025-027,pulling_force,"408 kN (starting, 2006 figure)","408 kN (starting, 2006 figure); 519 kN (starting, Wikipedia)",sources disagree
+RS-025-027,capacity,"8000 litres of fuel, maximum (2006 figure)","8000 litres of fuel, maximum (2006 figure); up to 9,000 L (Wikipedia)",sources disagree
+RS-025-027,summary,"A six-axle diesel-hydraulic main-line engine of 3600 kW built by Voith in Kiel from 2006 to 2010. Thirteen of this version were made, and HVLE planned to use its two on container trains.","A six-axle diesel-hydraulic main-line engine of 3600 kW built by Voith in Kiel from 2006 to 2010, 13 of this version. Starting pull is given as 408 kN in a 2006 magazine and 519 kN by Wikipedia, and the fuel tank as 8000 or 9,000 litres.",restated from checked facts
+RS-025-028,power (added fact),,"1,200 kW (type, Wikipedia infobox)",second source disagrees
+RS-025-028,power,"1000 kW (rated, DB engines)","1000 kW (rated, DB engines); 1,200 kW (type, Wikipedia)",sources disagree
+RS-025-028,tags,numerous,,130 were ordered; no page states how many were built
+RS-025-028,summary,"A four-axle diesel-hydraulic shunter by Voith of Kiel, first readied for show in 2008 and ordered by Deutsche Bahn in a batch of 130. It weighs 80 tonnes, has a 1000 kW engine and was priced at 1.8 million euros in 2011.","A four-axle, 80-tonne diesel-hydraulic shunter by Voith of Kiel, first readied for show in 2008; Deutsche Bahn ordered 130, and one was priced at 1.8 million euros in 2011. Trade magazines give the DB engines 1000 kW, while Wikipedia gives 1,200 kW for the type.",restated from checked facts
+RS-025-029,railroad.exact_quote,"for up to 200 locos placed by DB Regio in April 2011,",for up to 200 locos placed by DB Regio in April 2011,"full stop, not comma, on page"
+RS-025-029,power (added fact),,four diesel engines of 540 kW each (at the 2011 order),earlier figure differs
+RS-025-029,power,2 252 kW (rated); four diesel engines of 563 kW each,2 252 kW (rated); four diesel engines of 563 kW each (540 kW each at the 2011 order),sources disagree
+RS-025-029,summary,A Bombardier diesel for DB Regio with four 563 kW engines in place of one large one. One planned job was pulling double-deck trains between Munich and Simbach.,"A Bombardier diesel for DB Regio with four engines, given as 540 kW each at the 2011 order and 563 kW each later. One planned job was pulling double-deck trains between Munich and Simbach.","""in place of one large one"" had no quote; disagreement added"
+RS-025-030,kind,diesel (hybrid with battery),diesel,guide fixes kind = diesel; hybrid is in fuel_or_current
+RS-025-030,kind.value,diesel (hybrid with battery),diesel,same
+RS-025-031,top_speed (added fact),,40 or 80 km/h (Wikipedia),second source disagrees
+RS-025-031,top_speed,design: 35 km/h (up to 80 km/h as an option),"design: 35 km/h, up to 80 km/h as an option (maker); 40 or 80 km/h (Wikipedia)",sources disagree
+RS-025-031,length.value,"10.350 mm / 10.790 mm (over buffers, without / with crash elements)","10.350 mm / 10.790 mm (10,350 / 10,790 mm over buffers, without / with crash elements)",thousands mark made clear
+RS-025-031,length,"10.350 mm / 10.790 mm (over buffers, without / with crash elements)","10.350 mm / 10.790 mm (10,350 / 10,790 mm over buffers, without / with crash elements)",thousands mark made clear
+RS-025-031,price_new.year,2010,,article date not shown on page
+RS-025-031,summary,"A three-axle shunter by Vossloh of Kiel, first shown in 2008 and built until 2017, 133 in all. The steelworks railway at Peine and Salzgitter was the first customer, ordering 18 for €25m.","A three-axle shunter by Vossloh of Kiel, first shown in 2008 and built until 2017, 133 in all; the railway at Peine and Salzgitter was the first customer and ordered 18 for €25m. Its lower top speed is given as 35 km/h by the maker and 40 km/h by Wikipedia.",restated from checked facts
+RS-025-032,pulling_force (added fact),,291 kN (Wikipedia),second source disagrees
+RS-025-032,capacity (added fact),,"4,100 L of fuel (Wikipedia)",second source disagrees
+RS-025-032,pulling_force,300 kN (starting),"300 kN (starting, maker); 291 kN (Wikipedia)",sources disagree
+RS-025-032,capacity,"3.700 l / 2.700 l of fuel (3,700 / 2,700 l)","3.700 l / 2.700 l of fuel (3,700 / 2,700 l, maker); 4,100 L (Wikipedia)",sources disagree
+RS-025-032,summary,"A four-axle diesel-electric by Vossloh of Kiel, first shown in 2010, with 191 made by September 2024. The chemical company BASF was the first customer, and leasing company Akiem ordered 44 in 2016 for €140m.","A four-axle diesel-electric by Vossloh of Kiel, first shown in 2010, with 191 made by September 2024; BASF was the first customer, and leasing company Akiem ordered 44 in 2016 for €140m. The maker and Wikipedia disagree on starting pull (300 or 291 kN) and on fuel (up to 3,700 or 4,100 litres).",restated from checked facts
