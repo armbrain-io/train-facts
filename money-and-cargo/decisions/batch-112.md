@@ -37,3 +37,12 @@
 
 ## Gaps
 - No railway rate book, and nothing for 1890-1913, for the Sudan between the wars, or for either country after 1980.
+
+## Independent check
+- Every source page was reopened and every figure compared; no figure was wrong and no record was removed. Changes are in batch-112-check.csv.
+- The Sudan transport annex says its tons are short tons of 2,000 lbs. unless otherwise stated, so the pipeline rail charge (RATE-112-014) is per short ton. Its cargo table is headed metric tons and is unchanged.
+- The Cairo - Luxor fares "£ E 2.6, £ E 1.3, 51½ pias." may mean 206, 103 and 51½ piastres; the printed form is kept.
+- The Sudan completion report's yearly tons (accounts 1973-1978) include service traffic, as its traffic table shows.
+
+## After the check
+- 108 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
