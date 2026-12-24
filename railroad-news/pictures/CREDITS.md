@@ -7004,6 +7004,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dmitry Fomin, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0_%D0%92%D0%B0%D1%80%D1%88._%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB.jpg>
   - Saved as: files/72-015-P1 (stories 72-015)
+- **Demonstration of the opening of Moscow Metro.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Boris Vdovenko, Main Archive of Moscow
+  - Credit line: Boris Vdovenko, Main Archive of Moscow, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Demonstration_of_the_opening_of_Moscow_Metro.jpg>
+  - Saved as: files/73-001-P1 (stories 73-001)
 - **Kuala Sepetang 14.jpg**
   - License: CC0
   - Rights holder: Slleong
@@ -7406,6 +7412,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Valentin Maurice Borrel (medal); Ghent University Library, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Penning_voor_de_Inhuldiging_van_de_spoorlijn_Brussel-Mechelen._1835_barcode_800000088112_(2).jpg>
   - Saved as: files/78-001-P2 (stories 78-001)
+- **Isenring Bahnhof Zürich 1847.jpg**
+  - License: Public domain
+  - Rights holder: Johann Baptist Isenring
+  - Credit line: Johann Baptist Isenring, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Isenring_Bahnhof_Zürich_1847.jpg>
+  - Saved as: files/78-002-P1 (stories 78-002)
+- **SBB Historic - F VARIA 00002 016 Fahrplan Spanisch-Brötli-Bahn 1847.tiff**
+  - License: CC0
+  - Rights holder: SBB Historic
+  - Credit line: SBB Historic, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_016_Fahrplan_Spanisch-Brötli-Bahn_1847.tiff>
+  - Saved as: files/78-002-P2 (stories 78-002)
+- **HigiBahn, RP-F-F80465-B.jpg**
+  - License: CC0
+  - Rights holder: Giorgio Sommer, Rijksmuseum
+  - Credit line: Giorgio Sommer, Rijksmuseum, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HigiBahn,_RP-F-F80465-B.jpg>
+  - Saved as: files/78-004-P1 (stories 78-004)
+- **Göschenen Tunnel CH-NB Photoglob-Wehrli EAD-WEHR-14767-B (cropped).webp**
+  - License: Public domain
+  - Rights holder: Artur Wehrli, Swiss National Library
+  - Credit line: Artur Wehrli, Swiss National Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Göschenen_Tunnel_CH-NB_Photoglob-Wehrli_EAD-WEHR-14767-B_(cropped).webp>
+  - Saved as: files/78-007-P1 (stories 78-007)
+- **SBB Historic - F VARIA 00002 032 Gotthardtunnel Nordportal mit Expresszug.tiff**
+  - License: CC0
+  - Rights holder: SBB Historic
+  - Credit line: SBB Historic, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff>
+  - Saved as: files/78-007-P2 (stories 78-007)
+- **Trein, spoorweg Jungfraubahn en de berg Eiger, Berner Alpen, Zwitserland, RP-F-00-6197.jpg**
+  - License: CC0
+  - Rights holder: Gebrüder Wehrli, Rijksmuseum
+  - Credit line: Gebrüder Wehrli, Rijksmuseum, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trein,_spoorweg_Jungfraubahn_en_de_berg_Eiger,_Berner_Alpen,_Zwitserland,_RP-F-00-6197.jpg>
+  - Saved as: files/78-012-P1 (stories 78-012)
+- **20240904.Jungfaubahn.-015.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Bybbisch94
+  - Credit line: Bybbisch94, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20240904.Jungfaubahn.-015.jpg>
+  - Saved as: files/78-012-P2 (stories 78-012)
 - **ETH-BIB-Zürich, Bahnhofplatz-LBS H1-010029.tif** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: ETH-Bibliothek Zürich, Bildarchiv/Stiftung Luftbild Schweiz
@@ -7424,6 +7472,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stratoswift, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Jonction_Nord-Midi_vu_depuis_l'arrière_d'un_train_-_17_mai_2019_-_01.jpg>
   - Saved as: files/78-018-P2 (stories 78-018)
+- **Gotthard 2016.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Zacharie Grossen
+  - Credit line: Zacharie Grossen, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gotthard_2016.jpg>
+  - Saved as: files/78-022-P1 (stories 78-022)
+- **Gottardo 2016.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Zacharie Grossen
+  - Credit line: Zacharie Grossen, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gottardo_2016.jpg>
+  - Saved as: files/78-022-P2 (stories 78-022)
 - **Roskilde Station 2015-03-30-4761.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Slaunger
@@ -7442,6 +7502,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Mahlum, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Boen_stasjon_Eidsvoll.jpg>
   - Saved as: files/79-002-P2 (stories 79-002)
+- **Ånglok SJ B 3, Prins August. Jvm00001-1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Järnvägsmuseet, Sweden
+  - Credit line: Järnvägsmuseet, Sweden, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ånglok_SJ_B_3,_Prins_August._Jvm00001-1.jpg>
+  - Saved as: files/79-003-P1 (stories 79-003)
+- **Jonsereds station oktober 2013.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mangan02
+  - Credit line: Mangan02, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jonsereds_station_oktober_2013.jpg>
+  - Saved as: files/79-003-P2 (stories 79-003)
+- **Illustration bygget av första järnvägsbron över Södertälje kanal 1860.jpg**
+  - License: Public domain
+  - Rights holder: Illustrerad Tidning, Järnvägsmuseet
+  - Credit line: Illustrerad Tidning, Järnvägsmuseet, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Illustration_bygget_av_första_järnvägsbron_över_Södertälje_kanal_1860.jpg>
+  - Saved as: files/79-004-P1 (stories 79-004)
 - **Dovrebanens Opning (1921).jpg**
   - License: Public domain
   - Rights holder: Narve Skarpmoen
