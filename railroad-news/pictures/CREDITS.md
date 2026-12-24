@@ -704,6 +704,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L. Gérard, contemporary postcard, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dire_Dawa_railway_station_under_construction_1902.jpg>
   - Saved as: files/134-011-P1 (stories 134-011)
+- **1899railroad salisbury.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Beira railroad, via rhodesia1890-1980.com, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1899railroad_salisbury.jpg>
+  - Saved as: files/135-010-P1 (stories 135-010)
+- **Victoria West, South Africa - panoramio (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: fading
+  - Credit line: fading, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Victoria_West,_South_Africa_-_panoramio_(1).jpg>
+  - Saved as: files/136-003-P1 (stories 136-003)
+- **Kaaimans River Railway Bridge with Passenger train and Diesel locomotive 32-042, 2005.jpg**
+  - License: CC0 1.0
+  - Rights holder: Nils Öberg
+  - Credit line: Nils Öberg, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kaaimans_River_Railway_Bridge_with_Passenger_train_and_Diesel_locomotive_32-042,_2005.jpg>
+  - Saved as: files/136-004-P1 (stories 136-004)
+- **Grahamstown Railway Station. 1879. Now vandalised. 19.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: A3alb
+  - Credit line: A3alb, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Grahamstown_Railway_Station._1879._Now_vandalised._19.JPG>
+  - Saved as: files/136-005-P1 (stories 136-005, 136-008)
+- **Kowie Railway 4-4-0T on Blaauwkrantz Bridge.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Heritage Portal Newsletter 43, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kowie_Railway_4-4-0T_on_Blaauwkrantz_Bridge.jpg>
+  - Saved as: files/136-008-P1 (stories 136-008, 136-012)
 - **PikiWiki Israel 52010 old jerusalem railway station.jpg**
   - License: CC BY 2.5
   - Rights holder: Shaula Haitner, Pikiwiki Israel
@@ -740,6 +770,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Lincoln Home National Historic Site, National Park Service, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:President_Abraham_Lincoln%27s_funeral_train,_Lincoln_Home_National_Historic_Site,_1865._(6128074fb49b4391b748376b38cb8c3f).jpg>
   - Saved as: files/14-003-P2 (stories 14-003, 14-004)
+- **Loudoun Heights - 1862 LCCN2004661247.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William Waud, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Loudoun_Heights_-_1862_LCCN2004661247.jpg>
+  - Saved as: files/14-010-P1 (stories 14-010)
 - **Station te Tjiandjoer, KITLV 40312.tiff**
   - License: CC BY 4.0
   - Rights holder: Leiden University Libraries, KITLV
@@ -884,6 +920,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, presumably Japanese press, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Opening_ceremony_of_Gyeongin_Line,_1899.jpg>
   - Saved as: files/150-014-P1 (stories 150-014)
+- **Steam locomotive No.353 in Ciaotou Sugar Factory.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dquai
+  - Credit line: Dquai, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_No.353_in_Ciaotou_Sugar_Factory.jpg>
+  - Saved as: files/150-016-P1 (stories 150-016)
 - **1882 Spuyten Duyvil train wreck contemporary illustration.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -914,6 +956,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: C. Bunnell, Frank Leslie's Illustrated Newspaper, 8 February 1890, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nellie_Bly_Reception_1890.jpg>
   - Saved as: files/16-008-P1 (stories 16-008)
+- **US-PA(1891) p718 KINZUA VIADUCT.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: King's Hand-book of the United States, 1891, British Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:US-PA(1891)_p718_KINZUA_VIADUCT.jpg>
+  - Saved as: files/16-010-P1 (stories 16-010)
+- **General view of the central shaft, by Moulton, John S., b. 1820 or 1.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: John S. Moulton, New York Public Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:General_view_of_the_central_shaft,_by_Moulton,_John_S.,_b._1820_or_1.jpg>
+  - Saved as: files/16-011-P1 (stories 16-011)
 - **Appalling calamity at Johnstown, Pa., on Friday, Sept. 14th, caused by the falling of a railroad bridge crowded with the citizens of the town, during the visit of President Johnson and suite LCCN98510867.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1154,12 +1208,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: NZASM collection, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:North-eastern_view_of_the_covered_platform_of_Park_Station_1897_-_NZASM_100.jpg>
   - Saved as: files/168-012-P1 (stories 168-012)
+- **Johnstown 357 crossing trestle at sunset, August 2016.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kathyradziunas
+  - Credit line: Kathyradziunas, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Johnstown_357_crossing_trestle_at_sunset,_August_2016.jpg>
+  - Saved as: files/181-016-P1 (stories 181-016)
 - **Main Street looking west, Laurel, Md (73471).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Main_Street_looking_west,_Laurel,_Md_(73471).jpg>
   - Saved as: files/182-034-P1 (stories 182-034)
+- **Ogden Utah Union Station - December 2005.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Richard Bauer
+  - Credit line: Richard Bauer, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ogden_Utah_Union_Station_-_December_2005.jpg>
+  - Saved as: files/182-038-P1 (stories 182-038)
 - **Michigan Central Passenger Station, with train nearby, Jackson, MI, ca. 1910 - HS18411.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
