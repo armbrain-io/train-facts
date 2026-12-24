@@ -35,3 +35,11 @@
 
 ## Gaps
 - Nothing before 2005 with a year. No interwar yearbooks were found in the searches made. No passenger fares, no food prices, no flax. No Lithuanian cargo by kind.
+
+## Independent check
+- All 64 records were reopened at their source pages; every number, unit and year matched. None removed. Changes are in batch-125-check.csv.
+- The rate summaries now say that the undated table does not state whether it shows basic or discounted tariffs.
+- LTG Link: the note under the key figures sends readers to page 41 for definitions, but page 41 of the file holds other text, so the definitions of the figures were not checked.
+
+## After the check
+- 64 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
