@@ -58,3 +58,8 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 95 of 187 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
 - Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
 - Latitude and longitude left blank.
+
+## Check, 2026-12-23 evening CST
+- All 40 records checked against their cited pages (16 pages, web reader, which summarizes).
+- 19 fixed (see batch-192-check.csv).
+- 192-028: the date doubt stands; the museum page gives 13 August 1943.
