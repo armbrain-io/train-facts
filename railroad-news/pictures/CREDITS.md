@@ -2330,6 +2330,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: National Library of Poland (Polona), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sosnowiec_-_Dworzec_W._W._1921_(71432491).jpg>
   - Saved as: files/202-024-P1 (stories 202-024)
+- **Steam locomotive no. 3 of the BFD (Brig Furka Disentis) later FO (Furka Oberalp Bahn).jpg**
+  - License: CC BY 4.0
+  - Rights holder: hrs51
+  - Credit line: hrs51, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_no._3_of_the_BFD_(Brig_Furka_Disentis)_later_FO_(Furka_Oberalp_Bahn).jpg>
+  - Saved as: files/202-027-P1 (stories 202-027)
+- **SBB Historic - F 122 00427 001 - Gletsch FO Stationsgebaeude Bahnseite.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Hans-Rudolf Berner
+  - Credit line: Hans-Rudolf Berner, SBB Historic, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_122_00427_001_-_Gletsch_FO_Stationsgebaeude_Bahnseite.jpg>
+  - Saved as: files/202-027-P2 (stories 202-027)
+- **Trains du Furka Oberalp (Suisse).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Alain Gavillet (trams aux fils)
+  - Credit line: Alain Gavillet (trams aux fils), CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trains_du_Furka_Oberalp_(Suisse).jpg>
+  - Saved as: files/202-028-P1 (stories 202-028)
+- **Mh fo91 in disentis.jpeg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Martin Hawlisch
+  - Credit line: Martin Hawlisch, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mh_fo91_in_disentis.jpeg>
+  - Saved as: files/202-028-P2 (stories 202-028)
+- **DFB 704 Gletsch 2021-08-20.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Herbert Ortner
+  - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DFB_704_Gletsch_2021-08-20.jpg>
+  - Saved as: files/202-031-P1 (stories 202-031)
+- **Bahnhof Gletsch Rhônegletscher.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Whgler
+  - Credit line: Whgler, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Gletsch_Rh%C3%B4negletscher.jpg>
+  - Saved as: files/202-031-P2 (stories 202-031)
 - **Moresnet viaduct from the northwest August 2016.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Charles01
@@ -2420,6 +2456,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ajznponar, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Zidani_Most,_a_view_of_railway_bridges_01.JPG>
   - Saved as: files/203-025-P2 (stories 203-025)
+- **Old Railway Bridge over river Sava in Belgrade 02.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Miomir Magdevski
+  - Credit line: Miomir Magdevski, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Railway_Bridge_over_river_Sava_in_Belgrade_02.jpg>
+  - Saved as: files/203-030-P1 (stories 203-030)
+- **Serbia, Belgrade, Old railway bridge, 10.04.2011.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Михајло Анђелковић
+  - Credit line: Михајло Анђелковић, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Serbia,_Belgrade,_Old_railway_bridge,_10.04.2011.jpg>
+  - Saved as: files/203-030-P2 (stories 203-030)
+- **The first train on the narrow gauge railway line Belgrade-Obrenovac on 30 September 1928.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, zeleznice.in.rs; public domain in Serbia per its page, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_first_train_on_the_narrow_gauge_railway_line_Belgrade-Obrenovac_on_30_September_1928.jpg>
+  - Saved as: files/203-033-P1 (stories 203-033)
+- **Former railway station Obrenovac.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Vojael
+  - Credit line: Vojael, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Former_railway_station_Obrenovac.jpg>
+  - Saved as: files/203-033-P2 (stories 203-033)
 - **Map of narrow gauge railway Mladenovac-Lajkovac with stations.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: OpenStreetMap contributors
@@ -2768,6 +2828,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frank Nowotny, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Verein_H%C3%A4rtsfeld-Museumsbahn_e.V._Neresheim.jpg>
   - Saved as: files/205-022-P2 (stories 205-022)
+- **Blonay-Chamby Blonay - 03.jpg**
+  - License: Public domain
+  - Rights holder: BCFeh
+  - Credit line: BCFeh, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Blonay-Chamby_Blonay_-_03.jpg>
+  - Saved as: files/205-027-P1 (stories 205-027, 205-034)
+- **StatioCastelli-20130717i.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Abderitestatos
+  - Credit line: Abderitestatos, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StatioCastelli-20130717i.jpg>
+  - Saved as: files/205-028-P1 (stories 205-028)
+- **Trains Vevey-Blonay-Les Pléiades (Suisse) (6611298593).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Alain Gavillet
+  - Credit line: Alain Gavillet, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trains_Vevey-Blonay-Les_Pl%C3%A9iades_(Suisse)_(6611298593).jpg>
+  - Saved as: files/205-029-P1 (stories 205-029)
+- **Bahnhof Les Pléiades.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Beat Strasser
+  - Credit line: Beat Strasser, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Les_Pl%C3%A9iades.jpg>
+  - Saved as: files/205-029-P2 (stories 205-029)
+- **Les Pléiades - crémaillère.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Ludovic Péron
+  - Credit line: Ludovic Péron, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Les_Pl%C3%A9iades_-_cr%C3%A9maill%C3%A8re.jpg>
+  - Saved as: files/205-029-P3 (stories 205-029)
+- **Blonay-Chamby Bière-Apples-Morges-Bahn - 6 - 01.jpg**
+  - License: Public domain
+  - Rights holder: BCFeh
+  - Credit line: BCFeh, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Blonay-Chamby_Bi%C3%A8re-Apples-Morges-Bahn_-_6_-_01.jpg>
+  - Saved as: files/205-034-P1 (stories 205-034)
 - **Wolsztyn dworzec WK13.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Travelarz
