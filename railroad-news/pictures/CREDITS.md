@@ -4562,12 +4562,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Chabe01, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_Montargis_1.jpg>
   - Saved as: files/42-026-P1 (stories 42-026)
+- **Adler Originalfoto.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Adler_Originalfoto.jpg>
+  - Saved as: files/43-004-P1 (stories 43-004)
 - **Zinkographie - Ankunft des Adlers in Fürth -Lechner - 1835.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: J. J. Lechner, Nuremberg, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Zinkographie_-_Ankunft_des_Adlers_in_F%C3%BCrth_-Lechner_-_1835.jpg>
   - Saved as: files/43-006-P1 (stories 43-006)
+- **Eröffnung Leipzig Dresdner Bahn.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eröffnung_Leipzig_Dresdner_Bahn.jpg>
+  - Saved as: files/43-011-P1 (stories 43-011)
 - **Adolph Menzel - Die Berlin-Potsdamer Bahn - Google Art Project.jpg**
   - License: Public domain
   - Rights holder: Adolph von Menzel
@@ -4580,6 +4592,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Emil Henning, engraved by Carl Schulin, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_station_Berlin_Potsdamer_Bahnhof.jpg>
   - Saved as: files/43-013-P2 (stories 43-013)
+- **Burtscheider-Viadukt-2.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Peter Tritthart
+  - Credit line: Peter Tritthart, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Burtscheider-Viadukt-2.jpg>
+  - Saved as: files/43-023-P1 (stories 43-023)
+- **Geislingen, Baden-Württemberg - Geislinger Steige (Zeno Ansichtskarten).jpg**
+  - License: Public domain
+  - Rights holder: Gebr. Metz, Tübingen
+  - Credit line: Gebr. Metz, Tübingen, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Geislingen,_Baden-Württemberg_-_Geislinger_Steige_(Zeno_Ansichtskarten).jpg>
+  - Saved as: files/43-024-P1 (stories 43-024)
+- **Friedrichshafen Stadt - Bahnhofsgebäude.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Flummi-2011
+  - Credit line: Flummi-2011, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Friedrichshafen_Stadt_-_Bahnhofsgebäude.JPG>
+  - Saved as: files/43-024-P2 (stories 43-024)
+- **Hp-Radebeul-Weintraube-view-towards-Dresden.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kleeblatt187
+  - Credit line: Kleeblatt187, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hp-Radebeul-Weintraube-view-towards-Dresden.JPG>
+  - Saved as: files/43-025-P1 (stories 43-025)
+- **19857-Niederau-1915-Eisenbahntunnel-Brück & Sohn Kunstverlag.jpg**
+  - License: CC0
+  - Rights holder: Brück & Sohn Kunstverlag Meißen
+  - Credit line: Brück & Sohn Kunstverlag Meißen, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:19857-Niederau-1915-Eisenbahntunnel-Brück_&_Sohn_Kunstverlag.jpg>
+  - Saved as: files/43-028-P1 (stories 43-028)
+- **Althen Stationsrestaurant.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Althen_Stationsrestaurant.jpg>
+  - Saved as: files/43-030-P1 (stories 43-030)
 - **S Bahnhof Zehlendorf 2.jpg**
   - License: Public domain
   - Rights holder: ZFM
@@ -4598,6 +4646,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Eltharion (magdewiki.de), CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hauptbahnhof_MD.jpg>
   - Saved as: files/43-034-P2 (stories 43-034)
+- **Netzschkau - Göltzschtalbrücke 2009 1 (aka).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: André Karwath
+  - Credit line: André Karwath, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Netzschkau_-_Göltzschtalbrücke_2009_1_(aka).jpg>
+  - Saved as: files/43-036-P1 (stories 43-036)
+- **Göltzschtalbrücke 2012.jpg**
+  - License: CC BY 3.0
+  - Rights holder: UlrichAAB
+  - Credit line: UlrichAAB, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Göltzschtalbrücke_2012.jpg>
+  - Saved as: files/43-036-P2 (stories 43-036)
+- **Schiefe Ebene Pacifics.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: 8474tim
+  - Credit line: 8474tim, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Schiefe_Ebene_Pacifics.jpg>
+  - Saved as: files/43-037-P1 (stories 43-037)
+- **HGG-SchiefeEbene-Dampfzug1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: H.G.Graser
+  - Credit line: H.G.Graser, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HGG-SchiefeEbene-Dampfzug1.jpg>
+  - Saved as: files/43-037-P2 (stories 43-037)
+- **Bf Neuenmarkt-Wirsberg IMG 4291.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Roehrensee
+  - Credit line: Roehrensee, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bf_Neuenmarkt-Wirsberg_IMG_4291.JPG>
+  - Saved as: files/43-037-P3 (stories 43-037)
 - **Charte der Leipzig-Magdeburger Eisenbahn.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4634,6 +4712,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Roehrensee, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:19921202a_Lehrter_Stadtbhf.jpg>
   - Saved as: files/44-006-P2 (stories 44-006)
+- **Frankfurt Hptbhf 1888a.jpg**
+  - License: Public domain
+  - Rights holder: Probably Carl Hertel
+  - Credit line: Probably Carl Hertel, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frankfurt_Hptbhf_1888a.jpg>
+  - Saved as: files/44-012-P1 (stories 44-012)
+- **Sourbrodt, Gare.jpg**
+  - License: CC BY 3.0
+  - Rights holder: G. Friedrich
+  - Credit line: G. Friedrich, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sourbrodt,_Gare.jpg>
+  - Saved as: files/44-013-P1 (stories 44-013)
+- **Fahrplan 1890 auf der Vennbahn Aachen-Ulflingen.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fahrplan_1890_auf_der_Vennbahn_Aachen-Ulflingen.jpg>
+  - Saved as: files/44-013-P2 (stories 44-013)
+- **Wutachtalbahn bei Epfenhofen.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Schmidti
+  - Credit line: Schmidti, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wutachtalbahn_bei_Epfenhofen.JPG>
+  - Saved as: files/44-014-P1 (stories 44-014)
+- **Sauschwänzlebahn 2020-07aLok262.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Mussklprozz
+  - Credit line: Mussklprozz, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sauschwänzlebahn_2020-07aLok262.jpg>
+  - Saved as: files/44-014-P2 (stories 44-014)
 - **Wuppertal, Kaiserwagen der Schwebebahn bei der Einfahrt in die Station 'Landgericht'.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Im Fokus
@@ -4658,12 +4766,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Harald Rossa, CC BY-SA 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:S-Bhf_Messe_Nord_Südzugang.jpg>
   - Saved as: files/44-029-P1 (stories 44-029)
+- **Gare de Zell im Wiesental.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Pehaha
+  - Credit line: Pehaha, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Zell_im_Wiesental.jpg>
+  - Saved as: files/44-033-P1 (stories 44-033)
 - **First electric tram- Siemens 1881 in Lichterfelde.jpg**
   - License: Public domain
   - Rights holder: Unknown author
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:First_electric_tram-_Siemens_1881_in_Lichterfelde.jpg>
   - Saved as: files/44-035-P1 (stories 44-035)
+- **Empfangsgebäude Kirchberg.jpg**
+  - License: CC0
+  - Rights holder: Knergy
+  - Credit line: Knergy, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Empfangsgebäude_Kirchberg.jpg>
+  - Saved as: files/44-036-P1 (stories 44-036)
+- **Paulinenaue-Bahnhof-2003.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Joachim Scholz
+  - Credit line: Joachim Scholz, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paulinenaue-Bahnhof-2003.jpg>
+  - Saved as: files/44-038-P1 (stories 44-038)
 - **Butzbach-Licher Eisenbahn mit GTW 2-6 der HLB zum Rosenfest Steinfurth.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0 de
   - Rights holder: MdE
