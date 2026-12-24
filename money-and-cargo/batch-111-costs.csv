@@ -1,0 +1,5 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-111-001,Argentina,FA (Ferrocarriles Argentinos),1974,fuel,"Fuel and lubricants, whole system",419,million pesos,year,"Fuel and lubricants for the year, out of working expenses of 6,127 million pesos."
+COST-111-002,Argentina,FA (Ferrocarriles Argentinos),1975,fuel,"Fuel and lubricants, whole system","1,035",million pesos,year,"Fuel and lubricants for the year, out of working expenses of 19,856 million pesos."
+COST-111-003,Argentina,FA (Ferrocarriles Argentinos),1976,fuel,"Fuel and lubricants, whole system","7,665",million pesos,year,"Fuel and lubricants for the year, out of working expenses of 84,153 million pesos."
+COST-111-004,Argentina,FA (Ferrocarriles Argentinos),1977,fuel,"Fuel and lubricants, whole system","19,501",million pesos,year,"Fuel and lubricants for the year, out of working expenses of 214,942 million pesos."
