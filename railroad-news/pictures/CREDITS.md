@@ -1208,24 +1208,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: NZASM collection, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:North-eastern_view_of_the_covered_platform_of_Park_Station_1897_-_NZASM_100.jpg>
   - Saved as: files/168-012-P1 (stories 168-012)
+- **PATH junction.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Harry M. Pettit, Scribner's Magazine, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PATH_junction.jpg>
+  - Saved as: files/17-029-P1 (stories 17-029, 17-030, 17-031)
+- **Nevada Northern No. 93 passing Ely Station.jpg**
+  - License: CC BY 2.0
+  - Rights holder: NOYB #1
+  - Credit line: NOYB #1, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nevada_Northern_No._93_passing_Ely_Station.jpg>
+  - Saved as: files/181-003-P1 (stories 181-003)
 - **Johnstown 357 crossing trestle at sunset, August 2016.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Kathyradziunas
   - Credit line: Kathyradziunas, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Johnstown_357_crossing_trestle_at_sunset,_August_2016.jpg>
   - Saved as: files/181-016-P1 (stories 181-016)
+- **Sanborn Fire Insurance Map from Lebanon, Wilson County, Tennessee, 1902, Plate 0002.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Sanborn map, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Lebanon,_Wilson_County,_Tennessee,_1902,_Plate_0002.jpg>
+  - Saved as: files/181-028-P1 (stories 181-028, 181-030)
+- **Rochester Erie Depot.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Souvenir Post Card Co., via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rochester_Erie_Depot.jpg>
+  - Saved as: files/181-035-P1 (stories 181-035)
+- **North Geneva HD.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Smallbones, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:North_Geneva_HD.JPG>
+  - Saved as: files/182-033-P1 (stories 182-033)
 - **Main Street looking west, Laurel, Md (73471).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Main_Street_looking_west,_Laurel,_Md_(73471).jpg>
   - Saved as: files/182-034-P1 (stories 182-034)
+- **DC Streetcar car 203 westbound on H Street at 5th Street, March 2016.jpg**
+  - License: CC BY 2.0
+  - Rights holder: airbus777
+  - Credit line: airbus777, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DC_Streetcar_car_203_westbound_on_H_Street_at_5th_Street,_March_2016.jpg>
+  - Saved as: files/182-037-P1 (stories 182-037)
 - **Ogden Utah Union Station - December 2005.jpg**
   - License: CC BY 2.0
   - Rights holder: Richard Bauer
   - Credit line: Richard Bauer, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ogden_Utah_Union_Station_-_December_2005.jpg>
   - Saved as: files/182-038-P1 (stories 182-038)
+- **Sanborn Fire Insurance Map from Clinton, Lenawee County, Michigan, 1895, Plate 0001.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Sanborn map, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Clinton,_Lenawee_County,_Michigan,_1895,_Plate_0001.jpg>
+  - Saved as: files/182-039-P1 (stories 182-039)
 - **Michigan Central Passenger Station, with train nearby, Jackson, MI, ca. 1910 - HS18411.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1238,6 +1280,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Beautiful_Southern_Pacific_Depot,_Tucson,_Arizona_(65322).jpg>
   - Saved as: files/183-003-P1 (stories 183-003)
+- **Johnstown Inclined Plane.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Niagara
+  - Credit line: Niagara, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Johnstown_Inclined_Plane.jpg>
+  - Saved as: files/183-010-P1 (stories 183-010)
 - **Depot ca1867 Topeka Kansas USA 5096005535.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
