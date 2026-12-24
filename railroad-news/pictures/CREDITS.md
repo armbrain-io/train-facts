@@ -1904,6 +1904,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ernest C. Smartt, Huntsville-Madison County Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Memphis_and_Charleston_Railroad_Depot_1890.JPG>
   - Saved as: files/196-017-P1 (stories 196-017, 196-018)
+- **Bird's eye view of the city of Little Rock, the capitol of Arkansas 1871. LOC 73693338.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. Ruger, 1871, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_city_of_Little_Rock,_the_capitol_of_Arkansas_1871._LOC_73693338.jpg>
+  - Saved as: files/20-001-P1 (stories 20-001, 20-003, 20-005)
 - **Elverum1stasjon.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1916,6 +1922,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Norges Geografiske Opmaaling, 1902, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hamar-Grundsetbanen.jpg>
   - Saved as: files/201-001-P2 (stories 201-001)
+- **Elgeseter bridge between 1864 and 1884.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Hans Krum / NTNU Universitetsbiblioteket
+  - Credit line: Hans Krum / NTNU Universitetsbiblioteket, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Elgeseter_bridge_between_1864_and_1884.jpg>
+  - Saved as: files/201-002-P1 (stories 201-002)
+- **Sluppen stasjon UBT-TO-074236.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Knud Knudsen / NTNU Universitetsbiblioteket
+  - Credit line: Knud Knudsen / NTNU Universitetsbiblioteket, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sluppen_stasjon_UBT-TO-074236.jpg>
+  - Saved as: files/201-002-P2 (stories 201-002)
+- **Jernbanebru over Gaula UBT-TO-075269 01 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Hans Krum / NTNU UB
+  - Credit line: Hans Krum / NTNU UB, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jernbanebru_over_Gaula_UBT-TO-075269_01_1.jpg>
+  - Saved as: files/201-002-P3 (stories 201-002)
 - **Randsfjordbanen 1868.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1928,12 +1952,90 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Axel Lindahl, National Library of Norway, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:127._Ringerike,_Tyrifjorden_med_Randsfjordbanen_-_NB_bldsa_AL0127.jpg>
   - Saved as: files/201-003-P2 (stories 201-003)
+- **Roeros railway station.jpg**
+  - License: Public domain (released by the author)
+  - Rights holder: None (public domain)
+  - Credit line: Mahlum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Roeros_railway_station.jpg>
+  - Saved as: files/201-004-P1 (stories 201-004)
+- **518. Vossebanen, Stanghelle Station - no-nb digifoto 20151106 00099 bldsa AL0518.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Axel Lindahl, National Library of Norway, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:518._Vossebanen,_Stanghelle_Station_-_no-nb_digifoto_20151106_00099_bldsa_AL0518.jpg>
+  - Saved as: files/201-005-P1 (stories 201-005)
+- **512. Vossebanen, Fjeldtunnel ved Vaksdal - no-nb digifoto 20151106 00095 bldsa AL0512.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Axel Lindahl, National Library of Norway, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:512._Vossebanen,_Fjeldtunnel_ved_Vaksdal_-_no-nb_digifoto_20151106_00095_bldsa_AL0512.jpg>
+  - Saved as: files/201-005-P2 (stories 201-005)
+- **Dampende gjennom skogen. Setesdalsbanen. Foto T. Lunde (8632976573).jpg**
+  - License: CC BY 2.0
+  - Rights holder: T. Lunde / Vest-Agder-museet
+  - Credit line: T. Lunde / Vest-Agder-museet, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dampende_gjennom_skogen._Setesdalsbanen._Foto_T._Lunde_(8632976573).jpg>
+  - Saved as: files/201-006-P1 (stories 201-006)
+- **Setesdalsbanen 9mai2004.JPG**
+  - License: CC BY 2.5
+  - Rights holder: Karl Ragnar Gjertsen
+  - Credit line: Karl Ragnar Gjertsen, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Setesdalsbanen_9mai2004.JPG>
+  - Saved as: files/201-006-P2 (stories 201-006)
 - **Kjelsaas stasjon rk 165294 IMG 6169.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0 NO
   - Rights holder: Bjoertvedt
   - Credit line: Bjoertvedt, CC BY-SA 3.0 NO, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kjelsaas_stasjon_rk_165294_IMG_6169.JPG>
   - Saved as: files/201-008-P1 (stories 201-008)
+- **Narvik i 1902 (cropped).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Thorstein Eliasson Brændmo, National Library of Norway, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Narvik_i_1902_(cropped).jpg>
+  - Saved as: files/201-009-P1 (stories 201-009)
+- **Malmtog i Narvik 1906.jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Anders Beer Wilse, 1906, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Malmtog_i_Narvik_1906.jpeg>
+  - Saved as: files/201-009-P2 (stories 201-009)
+- **Narvik havn og malmutskipningsanlegg i 1903 (cropped).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Thorstein Eliasson Brændmo, National Library of Norway, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Narvik_havn_og_malmutskipningsanlegg_i_1903_(cropped).jpg>
+  - Saved as: files/201-009-P3 (stories 201-009)
+- **Rjukanbanen 100-årsjubileum, Miland, Gaustatoppen.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Øyvind Berg
+  - Credit line: Øyvind Berg, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rjukanbanen_100-%C3%A5rsjubileum,_Miland,_Gaustatoppen.jpg>
+  - Saved as: files/201-011-P1 (stories 201-011)
+- **DS-Ammonia Mæl 2004 SRS.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: SRS scandiline
+  - Credit line: SRS scandiline, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DS-Ammonia_M%C3%A6l_2004_SRS.jpg>
+  - Saved as: files/201-011-P2 (stories 201-011)
+- **Thamshavnbanen UBT-TO-084953 01 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Unknown photographer / NTNU UB
+  - Credit line: Unknown photographer / NTNU UB, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thamshavnbanen_UBT-TO-084953_01_1.jpg>
+  - Saved as: files/201-012-P1 (stories 201-012)
+- **Thamshavn stasjon UBT-TO-001334-24 01 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: L. Marienborg / NTNU UB
+  - Credit line: L. Marienborg / NTNU UB, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thamshavn_stasjon_UBT-TO-001334-24_01_1.jpg>
+  - Saved as: files/201-012-P2 (stories 201-012)
+- **LarvikStasjon.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Arnstein Rønning
+  - Credit line: Arnstein Rønning, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LarvikStasjon.JPG>
+  - Saved as: files/201-014-P1 (stories 201-014)
 - **10.06.86 Bodø 4.652 (5845559462).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Phil Richards
