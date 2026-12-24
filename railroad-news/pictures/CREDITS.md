@@ -2276,6 +2276,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Sheba_Also, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bendigo_Railway_Station-01%2B_(544805641).jpg>
   - Saved as: files/211-006-P1 (stories 211-006)
+- **SLNSW 796648 Tram Terminus Mosman.jpg**
+  - License: Public domain
+  - Rights holder: William Henry Broadhurst
+  - Credit line: William Henry Broadhurst, State Library of New South Wales, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SLNSW_796648_Tram_Terminus_Mosman.jpg>
+  - Saved as: files/211-011-P1 (stories 211-011)
+- **Spitt junction mosman 1900.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, State Records NSW, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Spitt_junction_mosman_1900.jpg>
+  - Saved as: files/211-011-P2 (stories 211-011)
+- **Horse drawn trolley at Toronto, NSW, (n.d.) (Photographerː Ralph Snowball).jpg**
+  - License: Public domain
+  - Rights holder: Ralph Snowball
+  - Credit line: Ralph Snowball, Norm Barney Photographic Collection, University of Newcastle (Australia), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Horse_drawn_trolley_at_Toronto,_NSW,_(n.d.)_(Photographer%CB%90_Ralph_Snowball).jpg>
+  - Saved as: files/211-016-P1 (stories 211-016)
+- **TorontoNSWRailwayStation.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Athol Mullen
+  - Credit line: Athol Mullen, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TorontoNSWRailwayStation.JPG>
+  - Saved as: files/211-016-P2 (stories 211-016)
+- **NSWGR Stream Goods Tram Engine.jpg**
+  - License: Public domain
+  - Rights holder: NSWGR Archives
+  - Credit line: NSWGR Archives, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NSWGR_Stream_Goods_Tram_Engine.jpg>
+  - Saved as: files/211-017-P1 (stories 211-017)
+- **Harbord Beach (3126974314).jpg**
+  - License: CC BY 2.0
+  - Rights holder: State Records NSW
+  - Credit line: State Records NSW, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Harbord_Beach_(3126974314).jpg>
+  - Saved as: files/211-021-P1 (stories 211-021)
 - **Fort Macquarie Tram Depot.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2324,6 +2360,72 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
   - Saved as: files/212-018-P2 (stories 212-018)
+- **Leonora, Western Australia, Electric Tram in Leonora, W.A. - circa 1910 (Photographer, Roy Millar).jpg**
+  - License: Public domain
+  - Rights holder: Roy Millar (photographer); Aussie~mobs
+  - Credit line: Roy Millar (photographer); Aussie~mobs, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leonora,_Western_Australia,_Electric_Tram_in_Leonora,_W.A._-_circa_1910_(Photographer,_Roy_Millar).jpg>
+  - Saved as: files/212-030-P1 (stories 212-030)
+- **Leonora WA - Leonora-Gwalia steam tram (Photo. A.Matheson, Western Mail (Perth), 28 Dec 1907, Page 30).jpg**
+  - License: Public domain
+  - Rights holder: A. Matheson
+  - Credit line: A. Matheson, Western Mail, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leonora_WA_-_Leonora-Gwalia_steam_tram_(Photo._A.Matheson,_Western_Mail_(Perth),_28_Dec_1907,_Page_30).jpg>
+  - Saved as: files/212-030-P2 (stories 212-030)
+- **Heritage administration building at Essendon Tram Depot, Travancore.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Philip Mallis
+  - Credit line: Philip Mallis, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Heritage_administration_building_at_Essendon_Tram_Depot,_Travancore.jpg>
+  - Saved as: files/212-031-P1 (stories 212-031)
+- **B2-class tram running a down route 59 service, Essendon (31177339678).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Philip Mallis
+  - Credit line: Philip Mallis, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:B2-class_tram_running_a_down_route_59_service,_Essendon_(31177339678).jpg>
+  - Saved as: files/212-031-P2 (stories 212-031)
+- **Essendon Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Bidgee
+  - Credit line: Bidgee, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Essendon_Railway_Station.jpg>
+  - Saved as: files/212-034-P1 (stories 212-034)
+- **Essendon station platforms 2018.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Orderinchaos
+  - Credit line: Orderinchaos, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Essendon_station_platforms_2018.jpg>
+  - Saved as: files/212-034-P2 (stories 212-034)
+- **Mr Noel Webb speaking to a crowd at Port Elliot railway station(GN00748).jpg**
+  - License: CC0
+  - Rights holder: State Government Photographer
+  - Credit line: State Government Photographer, History Trust of South Australia, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mr_Noel_Webb_speaking_to_a_crowd_at_Port_Elliot_railway_station(GN00748).jpg>
+  - Saved as: files/213-012-P1 (stories 213-012)
+- **Victor Harbor SA Horse Tram.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Adam Jenkins
+  - Credit line: Adam Jenkins, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Victor_Harbor_SA_Horse_Tram.jpg>
+  - Saved as: files/213-012-P2 (stories 213-012, 213-013)
+- **Australia victor harbor granite island tram.jpg**
+  - License: Public domain
+  - Rights holder: Inas (Wikivoyage)
+  - Credit line: Inas (Wikivoyage), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Australia_victor_harbor_granite_island_tram.jpg>
+  - Saved as: files/213-013-P2 (stories 213-013)
+- **Fairfield railway station Platform 2 building (20 September 2024).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: PEPSI697
+  - Credit line: PEPSI697, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fairfield_railway_station_Platform_2_building_(20_September_2024).jpg>
+  - Saved as: files/213-022-P1 (stories 213-022)
+- **Fairfield-station-from-footbridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Marcus Wong (Wongm)
+  - Credit line: Marcus Wong (Wongm), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fairfield-station-from-footbridge.jpg>
+  - Saved as: files/213-022-P2 (stories 213-022)
 - **Parramatta-NSW-RailwayStation.jpg**
   - License: Public domain
   - Rights holder: OAlexander
