@@ -1,0 +1,157 @@
+
+## Checking (2026-12-24 14:07 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-24-check.csv. No record was removed.
+- RS-024-001 and 002 keep the IDs another unchecked run gave the same classes (batch-024.csv).
+
+## Calls and gaps by record
+
+- RS-024-001: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-001: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-001: The Dresden page lists 114.7 t empty 'engine + tender' and 139.3 t operating weight. The same 114.7 t is printed for tank engine 62 015, so the empty weight was left out.
+- RS-024-001: Tenders held 30, 32 or 34 m³ of water depending on type (Wikipedia); the value given is for 01 137.
+- RS-024-001: The other run's file counts 10 further engines rebuilt from class 02; not opened, so not stated here.
+- RS-024-001 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-001 (pictures): A 1973 picture of 001 111 was left out: the engine is mostly hidden by smoke.
+- RS-024-002: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-002: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-002: Wikipedia's data box gives 1,987 built and 1926-1946; its text and the Neuenmarkt museum give 1,989 and 1926-1949.
+- RS-024-002: Water quote: the page sets the 3 of m3 as a superscript.
+- RS-024-002: A simplified wartime version (44ÜK) without wind deflectors was bought from 1942 (Darmstadt-Kranichstein museum).
+- RS-024-002: Survivor total left empty: no source gave one clear count.
+- RS-024-002 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-003: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-003: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-003: End of building: the museum text says 260 had been built by 1924; Wikipedia's data box says 1922-1927. Both kept.
+- RS-024-003: Fuel left empty: no opened page states it.
+- RS-024-003: East Germany rebuilt 85 of the class as DR class 22 (Wikipedia).
+- RS-024-003 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-004: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-004: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-004: Top speed: the museum gives 65 km/h and Wikipedia 70 km/h; both kept.
+- RS-024-004: The East German retirement date is unclear on Wikipedia (data box 1978, text 1981), so it was left out.
+- RS-024-004: It was meant to replace rack working on steep grades (museum); that is a system it replaced, so it is not in replaced_by.
+- RS-024-004: Survivors: Wikipedia names 95 009, 016, 020, 027 and 028 but gives no count.
+- RS-024-004 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-005: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-005: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-005: Other makers in Wikipedia's data box (Hohenzollern 22, Union 7, Wolf 5, Jung 5) were not returned as an exact line, so only the quoted maker is given.
+- RS-024-005: 80 013 became colliery engine Königsborn 3/4 No. 2 and later RAG 722 (museum table).
+- RS-024-005 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-006: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-006: Both museums give 74.9 for the weight; Neuenmarkt calls it the service load.
+- RS-024-006: Fifteen makers are listed on Wikipedia; only the two quoted from museums are given.
+- RS-024-006 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-007: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-007: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-007: Maker left empty: the museum page contradicts itself for 86 283 (text Berliner Maschinenbau, table Orenstein & Koppel), and no class-wide maker line was quoted.
+- RS-024-007: The misspelling 'betweem' is the museum's.
+- RS-024-007: The tags goods and mixed-traffic follow the type code Gt and the museum's title 'The mixed-traffic locomotive'.
+- RS-024-007 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-008: The Dresden page says 'tender steam engine' but means a tank engine: its type code is Pt and its arrangement ends in t.
+- RS-024-008: The misspelling 'pessenger' is the page's.
+- RS-024-008: 62 015 was built in 1929, left with Henschel, and taken over by the Reichsbahn on 28 July 1932 (Dresden page).
+- RS-024-008: The page's empty weight of 114.7 t is also printed for 01 137, so it was left out.
+- RS-024-008 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-009: The museum page names this engine as an ELNA 6 (corrected by the fact checker).
+- RS-024-009: 184 DME is an exhibit of the Darmstadt-Kranichstein museum; survivors left empty because no quoted line or total was found.
+- RS-024-009: Building years cover all six types; number built, length, gauge and water and coal are not on the page.
+- RS-024-009: Six-coupled ELNA types would need their own records if a museum source turns up.
+- RS-024-009 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-010: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-010: Wikipedia's data box gives 1930-1937; its text and the museum give 1938.
+- RS-024-010: Figures differ between 03 131 and the earlier 03 001; both are given with the engine they belong to.
+- RS-024-010: No total of survivors was found.
+- RS-024-010 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-011: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-011: The record is credited to 05 002 by the DB Museum: 'Its sister locomotive, 05 002, set a world steam record in 1936.'
+- RS-024-011: The museum prints 2.360 HP with a German thousands point.
+- RS-024-011: The third engine was built in 1937 according to Wikipedia, but no exact line was returned, so last_built is empty.
+- RS-024-011: Tender water and coal were not returned as clean lines for all three engines, so capacity is empty.
+- RS-024-011 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-012: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-012: The Wutachtalbahn page says 3,164 were built by 1943; the museum gives the same total for 1939-1948; Wikipedia's data box gives 3,160.
+- RS-024-012: The survivor count is dated August 2010 on the page and may be out of date.
+- RS-024-012: The 86.9 t is the engine's service weight; the museum prints the same figure as service load.
+- RS-024-012 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-013: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-013: The exhibit sheet prints the arrangement as 1'D1 without the final mark.
+- RS-024-013: Wikipedia says construction cost under 10,000 Reichsmarks. That looks far too low for a complete locomotive, so it was not used as a price.
+- RS-024-013: Wikipedia's data box gives 1986 as the retirement year; its text gives May 1988.
+- RS-024-013 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-014: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-014: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-014: The streamlined casings were removed after the war (Neuenmarkt museum); 01 1056 lost its casing in 1949 (Darmstadt-Kranichstein museum).
+- RS-024-014: The museum notes 204 engines were first ordered and 55 built by 1939 'due to the war'; 01 1061 itself was accepted on 2 March 1940.
+- RS-024-014 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-015: The museum table prints weights in Mp (tonnes-force) as 'service load' and does not mention the tender.
+- RS-024-015: Wikipedia is used only for fields that no opened museum page gave.
+- RS-024-015: Totals differ: the museum says more than 7,000 in text and about 7,000 in its table; Wikipedia gives 6,719 and 7,794 on the same page.
+- RS-024-015: The museum gives both 1943 (text) and 1944 (table) for 52 5804.
+- RS-024-015: The museum page notes simplification because materials were scarce, and a design life that was meant to be short.
+- RS-024-015: The Sinsheim museum's engine was regauged in the Soviet Union.
+- RS-024-015 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-016: Three totals exist: 1,061 (journal), 859 (Wikipedia text) and 935 (Wikipedia data box).
+- RS-024-016: The journal article is from Katonai Logisztika (Military Logistics), 2020 no. 3, by Horváth Balázs Zsigmond.
+- RS-024-016: The article gives August 1943 for the first two prototypes (line found by the fact checker).
+- RS-024-016: The gradient is printed as 7%; a freight train on that slope suggests 7 per mille was meant. Kept as printed.
+- RS-024-016: The East German end date differs: 1966 in the article, 1968 on Wikipedia.
+- RS-024-016 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-016 (pictures): A second Nördlingen picture was left out: it is offered only under the GFDL.
+- RS-024-017: Service weight of 131.8 t (Bahnpark Augsburg) differs from 144.8 t with tender (Aalen); the basis of the lower figure is not stated.
+- RS-024-017: Maker field covers only the engines whose pages were read; other makers were not confirmed.
+- RS-024-017: The 5 t / 78.2 t / 127.9 t figures in the Aalen quotes are the P 8 comparison column.
+- RS-024-017 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-018: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-018: Beugniot levers on the first and last axles are mentioned on the same page (useful for build notes).
+- RS-024-018 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-019: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-019: The page disagrees with itself on the last retirement: 1973 in the table, 1972 in the text.
+- RS-024-019 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-020: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-020: The source says no more were built because of competition from diesel locomotives; that is not a replacement, so replaced_by stays empty.
+- RS-024-020 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-021: The museum page is English; it writes Deutsche Bahn, entered here as Deutsche Bundesbahn.
+- RS-024-021: The page dates 10 001 to 1956 in its table, says it was accepted on 6 March 1958, and says both engines were completed in 1957/58.
+- RS-024-021: Track gauge and fuel are left empty because the page read does not state them.
+- RS-024-021 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-022: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-022: Retirement dates disagree on one page: 1977 and 1985 in the text, 1991 in the table.
+- RS-024-022: The archive title prints 'n2' (saturated steam) in its type code; kept only inside the quote.
+- RS-024-022: Survivors left empty: the copy read had an empty list.
+- RS-024-022 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-023: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-023: The archive title prints 'n2' (saturated steam) in its type code; kept only inside the quote.
+- RS-024-023: 'Replaced by' follows the source's wording that the picture changed when Class 118 diesels spread.
+- RS-024-023 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-024: Counted as a type of its own because the railway gave the rebuilds new boilers and a new class number.
+- RS-024-024: first_built and last_built are the rebuilding years, not the years of the original engines.
+- RS-024-024: 'goods' tag rests on the type code G 56.15 (Güterzug).
+- RS-024-024 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-025: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-025: Dates are rebuilding years.
+- RS-024-025 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-026: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-026: The source calls it 'the fastest operational steam locomotive in the world'; this is kept only in a quote.
+- RS-024-026 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-027: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-027: The number series 99 771-99 794 covers 24 engines while the table says 26 produced; the page read does not explain the other two.
+- RS-024-027 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-028: Count: 17 in the trade magazine and for the DR; Wikipedia totals 21 and lists 4 with Soviet Railways.
+- RS-024-028: 'mountain' tag rests on use on the Brocken line.
+- RS-024-028 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-029: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-029: 'retired' covers only the two engines sent to Norway.
+- RS-024-029 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-030: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-030: The source calls the class, with its follow-on, the most powerful German 750 mm gauge engines; noted here only.
+- RS-024-030 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-031: All or most facts rest on Wikipedia, read as a stored copy dated 2026-12-21; no better page was opened. 
+- RS-024-031: The same page notes a tapered driver's cab because of the tight loading gauge (useful for build notes).
+- RS-024-031 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.
+- RS-024-032: Start year disagrees: 1953 in the heritage register, 1951 for the Werdau engine.
+- RS-024-032: Empty weight disagrees: 34 t at Werdau, 49.7 t at Knappenrode; the latter is close to Werdau's 50 t service weight.
+- RS-024-032: The register calls the maker of its own engine probable, not certain.
+- RS-024-032: The three museum engines are treated as one design because length, height and type match (9.84 m and 4.18 m at Werdau and Merseburg); no source says so outright.
+- RS-024-032: The misspelling 'waschsenndem' is in the original.
+- RS-024-032 (pictures): Search kept to Wikimedia Commons and two pictures per type; no separate search was made for cab views or drawings.

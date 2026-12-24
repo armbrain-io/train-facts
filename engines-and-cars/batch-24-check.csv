@@ -73,3 +73,35 @@ RS-024-028,summary,"Metre-gauge ten-coupled tank engines built at Babelsberg fro
 RS-024-029,summary,"Three metre-gauge ten-coupled tank engines built in Berlin in 1931 for the Eisfeld-Schönbrunn line. Two went to Norway and were scrapped, while 99 222 still runs in the Harz.","Three metre-gauge ten-coupled tank engines built by Berliner Maschinenbau in 1931 for the Eisfeld-Schönbrunn line. Two went to Norway and were later scrapped, while 99 222 still runs in the Harz.",place of building not sourced
 RS-024-032,capacity,17.8 m³ water (21 m³ vessel); carries no fuel,17.8 m³ water (21 m³ vessel),"""carries no fuel"" has no quote"
 RS-024-032,summary,"An East German six-wheel fireless shunting engine that ran on steam stored from a works supply: 198 built at Babelsberg from 1953 to 1969 and 202 more at Meiningen from 1983 to 1988. Refilling took over an hour after three to four hours of work, so diesels took over in the big chemical works.","An East German six-wheel fireless shunting engine charged with steam at a filling station: 198 were built at Babelsberg from 1953 to 1969 and 202 at Meiningen from 1983 to 1988, though one museum dates its engine to 1951 and museums differ on empty weight (34 t or 49.7 t). Refilling took over an hour after three to four hours of work, and diesels took over in the big chemical works.",mention disagreements
+RS-024-004,looks.lights_and_couplers,Two low lamps; two large buffers,Two low lamps and one high; two large buffers,high lamp seen on P02
+RS-024-004,looks.colors_and_lettering,"2022: black body, red frame and wheels, white numbers. 1979: dirty black all over, pale number","2022: black body, red frame and wheels, white numbers. 1979: dirty black with a dull red front beam and one red wheel rim, pale number",red seen on P02
+RS-024-005,looks.windows_and_doors,Side window,Two side windows and a round front window,seen on P01
+RS-024-009,looks.body_shape,Long low side tanks with the boiler above them; smokebox projecting forward,"Side tanks from mid-boiler back to the cab, with the boiler above them; smokebox projecting forward",tanks do not reach the front in P01
+RS-024-009,P02.view,front,three-quarter,front and left side both seen
+RS-024-010,looks.body_shape,Long round boiler; sloping plate below the smokebox. No large side plates on 03 2155,Long round boiler; sloping plate below the smokebox; smoke plates high beside the smokebox,both pictures show high smoke plates; old note said none on 03 2155
+RS-024-013,looks.look,late service and as preserved,as preserved,"1980s picture shows the engine as an exhibit, not in service"
+RS-024-013,looks.lights_and_couplers,Two low lamps; two buffers,Two low lamps and one high; two white-ringed buffers,seen on both pictures
+RS-024-013,looks.load_carried,1980s: passenger coach behind,1980s: standing with a passenger coach behind,not shown hauling a train
+RS-024-014,looks.wheel_sizes_and_spacing,"Two small leading axles, three very large spoked coupled axles, one trailing axle; long tender on two four-wheel groups","Two small leading axles, three very large spoked coupled axles, one trailing axle; long tender on five small axles",five tender axles counted on P01
+RS-024-020,looks.colors_and_lettering,"1982 and 1985: black body, bright red frame, wheels and beam, white number; 1982 wheels have white rims","1982 and 1985: black body, bright red frame, wheels and beam, white number, white wheel rims",white rims also on P01 (1985)
+RS-024-020,looks.lights_and_couplers,Two buffers,Two low lamps and one high; two buffers,seen on P01
+RS-024-028,looks.chimney_domes_or_roof_gear,"Short chimney; pipes, domes and boxes on the boiler","Chimney hidden between two tall plates or boxes on the smokebox top; pipes, domes and boxes on the boiler",no chimney visible in either picture
+RS-024-031,looks.lights_and_couplers,Two low lamps; two buffers,"One high lamp and two low; central coupler on 99 2323, no side buffers seen",P02 shows a central coupler; steam hides the coupler on P01
+RS-024-031,looks.colors_and_lettering,"2011: black body, red frame and wheels, white number. 1985: black all over","2011: black body, red frame and wheels, white number. 1985: black body, dull red on the frame and wheels, yellow-edged number plate",red seen on P02
+RS-024-004,P01.how_confirmed,Caption 95 1027; five coupled axles with a small axle at each end seen,95 1027-2 on the cab; five coupled axles with a small axle at each end seen,number read at 960 px
+RS-024-009,P01.how_confirmed,"Caption DME 184, the engine in the record; four coupled axles seen",184 plate on the cab; four coupled axles seen,number read
+RS-024-009,P02.how_confirmed,"Caption DME 184, the engine in the record",184 plate on the smokebox door,number read
+RS-024-012,P01.how_confirmed,Caption 051 724; the record gives 050-053 as later class 50 numbers,051 724-3 on the smokebox door; the record gives 050-053 as later class 50 numbers,number read
+RS-024-013,P01.how_confirmed,Caption 41 241; four coupled axles seen,41 241 on the smokebox door,number read
+RS-024-014,P01.how_confirmed,"Caption 01 1061, within the 01.10 numbers","01 1061 on the smokebox door and cab, within the 01.10 numbers",number read
+RS-024-017,P01.how_confirmed,Caption 23 105; listed in the record,23 105 on the cab; listed in the record,number read
+RS-024-018,P01.how_confirmed,"Caption 82 008, named in the record; five coupled axles seen","82 008 on the smokebox door, named in the record; five coupled axles seen",number read
+RS-024-020,P02.how_confirmed,Caption 66 002; same engine as P01,66 002 on the cab; same engine as P01,number read
+RS-024-021,P01.how_confirmed,"Caption 10 001, the survivor in the record; streamlined shape","10 001 on the cab, the survivor in the record",number read
+RS-024-021,P02.how_confirmed,Caption 10 001; same engine as P01,10 001 on the cab; same engine as P01,number read
+RS-024-022,P01.how_confirmed,Caption 35 1019; the record gives 35.10 as the class from 1970,35 1019-5 on the cab; the record gives 35.10 as the class from 1970,number read
+RS-024-022,P02.how_confirmed,"Caption 35 1019; plate reads as 23 1019, the earlier number","23 1019 on the smokebox door, the earlier number of 35 1019",number read
+RS-024-023,P01.how_confirmed,Caption 65 1049; listed in the record,65 1049-9 on the smokebox door; listed in the record,number read
+RS-024-025,P01.how_confirmed,Caption 01.533; listed in the record,01 533 on the smokebox door; listed in the record,number read
+RS-024-026,P01.how_confirmed,Caption 18 201; one-off shape,18 201 on the smokebox door,number read
+RS-024-028,P02.how_confirmed,"Caption 99 7237, within the class numbers","99 7237-3 on the smokebox door, within the class numbers",number read
