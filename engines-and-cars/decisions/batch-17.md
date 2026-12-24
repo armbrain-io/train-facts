@@ -3,3 +3,173 @@
 ## Setup (2026-12-22 23:57 CST)
 
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-23 23:52 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-17-check.csv.
+- RS-017-033 was removed: the same car type as RS-017-016. RS-017-017 and RS-017-018 were not used.
+- Records 001, 002, 003, 006, 007, 008, 011 and 014 have no picture; 009, 010 and 016 have none that may be reused.
+
+## Calls and gaps by record
+
+- RS-017-001: Not a repeat of RS-016-034: that record is the one 1907 prototype Jamestown; this is the 1920s production Plan 3410 type.
+- RS-017-001: The two batch counts (63 and 71) come from different sources and may or may not overlap; no total for the type was found, so none is given.
+- RS-017-001: No weight was found for a 12-1 car. The 180,600 lb figure on museum pages belongs to a different layout (6 compartments, 3 drawing rooms).
+- RS-017-001: The six-wheel truck quote is for McPhail, a Plan 3410 car rebuilt in 1942.
+- RS-017-001: The McQuaig photo caption on the museum page prints Lot 3867 while its car list prints Lot 4845; the list is quoted.
+- RS-017-001: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-001 (pictures): Four Commons searches (more than the one-per-type limit). Heavyweight Pullmans found were other plans: Dover Strait (six-bedroom buffet lounge) and Red River (built as a 14-section car, later 6-6). Not used.
+- RS-017-002: The brief asked for the ordinary heavyweight parlor car. No allowed source with measurements was found for a 1920s swivel-chair parlor car, so this documented 1915 parlor-observation car stands in for it.
+- RS-017-002: This car also had sleeping sections, so it is not a pure day parlor car.
+- RS-017-002: Width 10 ft 1 in is on the museum page; there is no width field.
+- RS-017-002: Height and weight are not given on the museum page.
+- RS-017-002: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-002 (pictures): One Commons title search made; nothing usable came back. Other sites not searched for pictures.
+- RS-017-003: Weight is not converted: the page prints only 78 Tons.
+- RS-017-003: The crew-of-11 quote and the 36 seats are for car 369.
+- RS-017-003: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-003 (pictures): One picture found of a heavyweight car at Travel Town (File:Los Angeles - 54526764469.jpg), but no number shows and the caption does not name the car. Not used.
+- RS-017-004: 2,400 is used as the main number because two museums give it; the 1,200 figure is kept as a disagreement.
+- RS-017-004: last_built 1945 follows the Western Pacific Railroad Museum; an uncited research site says deliveries ran to May 1946.
+- RS-017-004: Height 13 ft 2 in (both museums) and width 10 ft (Illinois Railway Museum) have no field.
+- RS-017-004: searched, none found: front, interior, drawing
+- RS-017-005: No length, weight or drawing was found on an allowed page, so those fields are blank; the troop sleeper's sizes were not carried over.
+- RS-017-005: Pullman Virtual Museum text credits kitchen cars to both Pullman and ACF; the numbered car and the count both say ACF.
+- RS-017-005: The first_built quote speaks of the troop cars in general.
+- RS-017-005: K-325's trucks were replaced with freight trucks and its interior rebuilt.
+- RS-017-005: searched, none found: front, interior, drawing
+- RS-017-005 (pictures): 8762: public-domain tag without author; the caption credits a wartime agency collection but dates the picture April 1947. Source not traceable, so DO NOT USE.
+- RS-017-005 (pictures): 8762 is lettered for the Medical Department and may be a different version from the troop kitchen car.
+- RS-017-006: No length or weight for these coaches was found on an allowed page; the San Miguel's sizes were not carried over.
+- RS-017-006: Car 3074's history is used as the example; numbers 3074 to 3101 on the page are later commuter numbers.
+- RS-017-006: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-006 (pictures): One Commons title search made; nothing usable came back. Other sites not searched for pictures.
+- RS-017-007: The brief said Pullman; the documented 44-seat coaches are by American Car & Foundry, so the record follows the sources. The Pullman-Standard 1950 coach is a lead, not mixed in.
+- RS-017-007: The City of Salina sheet mixes the 1934 streamliner with this coach; only the sentences about coach 5486 are used for the car.
+- RS-017-007: The railroad now rests on Union Pacific's own donation page (heritage-donation-special), which lists the same two cars.
+- RS-017-007: Portland Rose was named in 1989 (donation page) or 1990 (fleet sheet). The page does not spell out RRHMA.
+- RS-017-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-007 (pictures): One Commons title search made; nothing usable came back. Other sites not searched for pictures.
+- RS-017-008: Wikipedia is used because no museum or maker page with these facts was found.
+- RS-017-008: Trains.com (a model review quoting the real car's history) and Wikipedia disagree on 1935 or late 1934 for the first deliveries and on 160 or 100 for the larger-capacity coaches; both are kept.
+- RS-017-008: No length found.
+- RS-017-008: Wikipedia also lists Seaboard Air Line, St. Louis Southwestern, Lehigh Valley and Kansas City Southern orders; not quoted, so not in the row.
+- RS-017-008: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-008 (pictures): One Commons title search made. It returned New Haven locomotive and train pictures; none names a coach of this type in its title or the captions read. Not opened or used.
+- RS-017-009: Mostly Wikipedia: no museum, maker or journal page giving Beaver Tail measurements was open to read. Length and weight are blank.
+- RS-017-009: The article's wording 'introduction of the Hiawatha in 1934' conflicts with its own and Trains.com's 1935 start; first_built follows its 1934-1938 building dates.
+- RS-017-009: The coaches of the same trains were left out: a record is one type.
+- RS-017-009: searched, none found: side, drawing
+- RS-017-009 (pictures): Public-domain tag on a scan taken from an eBay listing; no proof that the tagger held the rights and no search shown, so DO NOT USE.
+- RS-017-010: No length or weight found on an allowed page.
+- RS-017-010: The solarium-glass fact is filed under name because no field fits; it supports the summary.
+- RS-017-010: searched, none found: interior, drawing
+- RS-017-010 (pictures): Public-domain tag on a scan taken from an eBay listing; no proof that the tagger held the rights and no search shown, so DO NOT USE.
+- RS-017-011: Seats disagree: 46 plus 24 (Western Pacific Railroad Museum) against 93 (Illinois Railway Museum). The first is worded for the train as built.
+- RS-017-011: The record is limited to the California Zephyr dome coach; no count of this type was found.
+- RS-017-011: The Portola page still calls Silver Rifle a loan; the Colorado museum's 2026 notice is newer.
+- RS-017-011: Silver Pony is 15 ft 10 in high and 10 ft 5 in wide on the museum page; there are no fields for these.
+- RS-017-011: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-011 (pictures): One Commons title search, on the names Silver Pony and Silver Rifle only; nothing found. A search on other Vista-Dome car names may still find pictures.
+- RS-017-012: Weight is not converted: 'over 90 tons' without the kind of ton.
+- RS-017-012: Upper-deck seats: the society's booklet says 57 + 21 in one place and 75 in another; Wikipedia says 57 + 18, which matches 75.
+- RS-017-012: The Santa Fe Big Dome is a separate type and was left out.
+- RS-017-012: searched, none found: front, interior, drawing
+- RS-017-012 (pictures): Tagged public domain by the Flickr account that posted Roger Puta's slides; the page data does not show that account held the rights, so DO NOT USE.
+- RS-017-013: Ten New York Central 'Sleepercoaches' were rebuilt in 1961 from other Budd sleepers with 16 single and 10 double rooms; they are not counted in the 18.
+- RS-017-013: The B&O museum says most were out of service by 1970, while other sources describe long Amtrak use; the Amtrak dates are used.
+- RS-017-013: No weight found.
+- RS-017-013: searched, none found: interior, drawing
+- RS-017-014: 10-6 is a room layout built by several makers; this record is only the Budd Pacific series.
+- RS-017-014: No weight or roof height found.
+- RS-017-014: The museum page calls the roomettes two-person rooms, which does not fit its own total of 22; no occupancy per roomette is given in the row.
+- RS-017-014: searched, none found: side, front, three-quarter, interior, drawing
+- RS-017-014 (pictures): One Commons title search, on the name Pacific Peak only; nothing found. Other car names in the series were not searched.
+- RS-017-015: A family record: coach, step-down coach, diner and lounge share one body design and one count.
+- RS-017-015: The Railroad Museum of New England's sale notice says its lounges entered service in 1954, but its own car page says 1956; 1956 is used for lounge 575.
+- RS-017-015: Short tons are converted at exactly 2,000 lb.
+- RS-017-015: Coach 736 is dated 1964 on https://www.rmne.org/atsf736.
+- RS-017-015: Height 15 ft 6 in (https://rmne.org/hilevel, "Height15 feet 6 inches") has no field.
+- RS-017-015: Wikipedia's table gives the two prototype coaches 67 seats, not 68 or 72.
+- RS-017-015: searched, none found: front, interior, drawing
+- RS-017-015 (pictures): A 1974 National Archives picture of a chair car on the Southwest Limited was looked at but its caption does not say the car is a Hi-Level, so it was left out.
+- RS-017-016: The Trains.com page is a model review that also gives the real cars' history.
+- RS-017-016: Width 10 ft 6 in and height 15 ft 10 in (cars 6 and 83, Illinois Railway Museum) have no field.
+- RS-017-016: RS-017-033 (C&NW 1961 order, same car No. 83) was merged here. Metra 7658, a 1956 sister, has its own museum page per that researcher.
+- RS-017-016: searched, none found: interior, drawing
+- RS-017-016 (pictures): Tagged public domain by the Flickr account that posted Roger Puta's slides; the page data does not show that account held the rights, so DO NOT USE.
+- RS-017-016 (pictures): Maker of the cars seen is not proved: the record covers St. Louis Car and Pullman cars.
+- RS-017-019: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-019: Seat numbers were changed in later refits; only the original layouts are given.
+- RS-017-019: searched, none found: front, drawing
+- RS-017-020: Seat counts disagree (59 on Wikipedia, 60 on the Amtrak archive page); both kept.
+- RS-017-020: Wikipedia says the cars were completed between 1980 and 1983, but also that the first four were delivered on October 28, 1981 and the last on June 11, 1983; that fits the Amtrak plan (1981 to 1983), which is used.
+- RS-017-020: The Amtrak archive page address says No. 20004 but its text says 25004.
+- RS-017-020: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-020: searched, none found: front, drawing
+- RS-017-021: Build years: Railway Age 1988 to 1990, Amtrak plan 1989 to 1990.
+- RS-017-021: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-021: searched, none found: front, interior, drawing
+- RS-017-022: The Amtrak plan's "266" appears to be the number then left, not the number built; every other source says 284.
+- RS-017-022: The 1980 accident report calls the cars bilevel, built 1979 to Amtrak specifications; it does not use the name Superliner, so the match is a judgment from the Empire Builder train and date.
+- RS-017-022: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-022: searched, none found: side, front, three-quarter, drawing
+- RS-017-022 (pictures): Outside pictures found (car 33035 and others) do not say Superliner I or II, so none was used.
+- RS-017-023: Wikipedia also gives 1991 to 1996 as the building years; 1991 is the order year, so 1993 was kept.
+- RS-017-023: Service speed for Superliner cars in general is given as 100 mph on Wikipedia, not split by type, so it is not entered here.
+- RS-017-023: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-023: searched, none found: side, front, three-quarter, drawing
+- RS-017-023 (pictures): Outside pictures found do not say Superliner I or II, so none was used.
+- RS-017-024: The 1985-86 prototypes had Budd shells finished by Amtrak at Beech Grove; the row covers the 50 production cars.
+- RS-017-024: The auditor's count of 51 is one above the 50 built; Wikipedia says the prototype sleeper was renumbered 62091 and named Eastern View, which would account for it, but the report does not say so.
+- RS-017-024: The capacity of 30 is the Wikipedia infobox cell for the Viewliner I sleeper.
+- RS-017-024: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-024: searched, none found: front, interior, drawing
+- RS-017-024 (pictures): Roomette pictures from June 2022 do not say Viewliner I or II, so none was used.
+- RS-017-025: The type split is as ordered; the final split may differ and was not confirmed.
+- RS-017-025: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-025: searched, none found: front, drawing
+- RS-017-026: Chosen over the Heritage baggage car because one design and one maker are documented.
+- RS-017-026: It carries no passengers, but it ran in passenger trains, so kind is kept as passenger car.
+- RS-017-026: The museum says Amtrak retired the cars by 2004; a hobby roster says some 1500-series cars stayed longer. Not cited.
+- RS-017-026: The FRA test report says the 1400 series was first fitted with Buckeye BX trucks.
+- RS-017-026: searched, none found: front, interior, drawing
+- RS-017-027: A Canadian-built design; country is United States because the row covers its American operators.
+- RS-017-027: Start of the design: Wikipedia 1976, Railway Gazette 1978; only 1978 is in the row.
+- RS-017-027: "61 tons" on the Sound Transit page is printed without saying which ton, so it is not converted.
+- RS-017-027: Price quote covers coach and cab cars together.
+- RS-017-027: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-027: searched, none found: side, front, three-quarter, drawing
+- RS-017-028: Row covers Comet I only; Comet II to V are later designs by Bombardier and Alstom.
+- RS-017-028: Seats, length, weight and price were not found on an allowed page.
+- RS-017-028: The museum gives two donation accounts for car numbers 1740 and 1803 (same car, renumbered).
+- RS-017-028: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-028: searched, none found: interior, drawing
+- RS-017-028 (pictures): Maker drawings titled PS COMET were listed by the search but not opened: two pictures per type limit.
+- RS-017-029: Building years 1997 to 1999 are the Wikipedia infobox figure. The same page gives entry into service as both 1997 and fall 1998, so no service date is entered.
+- RS-017-029: The New York Times article of January 3, 1999 was blocked by the fetch tool and skipped.
+- RS-017-029: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-029: searched, none found: side, front, drawing
+- RS-017-029 (pictures): The cars are only the left part of the outside picture.
+- RS-017-030: The length on Wikipedia covers all MBTA bilevel cars, including the older Kawasaki cars.
+- RS-017-030: The 2019 order is valued at $278.6 million by Railway Age and $305 million by the MBTA release; the first is in the row.
+- RS-017-030: The row covers the MBTA cars only.
+- RS-017-030: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-030: searched, none found: front, three-quarter, drawing
+- RS-017-030 (pictures): Only car 854 (right) is the type in this record; car 749 (left) is not.
+- RS-017-031: Row is for the state-owned coaches; Brightline, VIA and Amtrak Airo trainsets of the same family are not counted.
+- RS-017-031: First building year is for the 137-car state order; Wikipedia gives 2015 for the wider Venture family.
+- RS-017-031: Wikipedia gives 97 Midwest cars after a later addition of nine.
+- RS-017-031: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-031: searched, none found: side, front, drawing
+- RS-017-031 (pictures): The cars are small in the outside picture. San Joaquins cars were not seen.
+- RS-017-032: The Alstom Surfliner cars (40 for Amtrak ordered 1998, $100m) are a later, separate design and are left as a lead.
+- RS-017-032: Contract price: state auditor $153.7 million for 88 cars, Wikipedia $155 million; the auditor was preferred. The full purchase of 113 cars was 66 intercity and 47 commuter cars.
+- RS-017-032: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-032: searched, none found: side, interior, drawing
+- RS-017-033: dropped. same cars as RS-017-016
+- RS-017-034: Later powered MultiLevel III cars belong to the railcar batch and are not counted.
+- RS-017-034: "68-ton" is printed without saying which ton, so it is not converted.
+- RS-017-034: The $243 million order year is the date of the trade article, December 13, 2002.
+- RS-017-034: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
+- RS-017-034: searched, none found: side, front, drawing
