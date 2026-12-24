@@ -10,13 +10,14 @@
 - Table 6 years are crop years beginning in July.
 - Kansas City wheat shipments: the table prints no unit, so unit is empty.
 - 1962 seat charges: two lists print no date; the year comes from the host site's index of the timetable.
-- The country for the 1939 abstract and the Kansas tables is cited to the grain report's footnote naming "United States, Interstate Commerce Commission".
+- The country for the Kansas tables is cited to the grain report's footnote naming "United States, Interstate Commerce Commission"; for the 1939 abstract it is cited to the abstract's own page naming the Commission and the U. S. Government Printing Office.
+- The 1939 abstract calls itself preliminary; its summaries say so.
 
 ## Totals checked
 - 1939, Northwestern region: miles, three income columns, total income, three cost columns and total cost add exactly to the printed region totals.
 - 1939, Central Western region: all money columns add exactly. Miles add to 56,577 against 56,368 printed; the gap of 209 is a third of the 627 miles of a leased railroad that reported for eight months only.
 - 1939 income per ton-mile was recomputed for every road read (31). All agree to the last digit except Great Northern (printed figure read as .00,918, computed .00919); that figure was not used.
-- 1939 tons and passengers were not added up, because the region totals on another page come from a different return.
+- 1939 passengers and net income add exactly to the printed totals of both regions. Tons add to 184,500,959 against 184,500,180 printed (Northwestern) and 176,653,613 against 176,649,017 (Central Western); footnote 9 on page 19 says the printed tonnage totals come from a separate publication, Freight Commodity Statistics.
 - Machinists' monthly pay in the table matches the text on the page before it.
 - Rail share of Kansas City wheat recomputes within half a point in all eight years.
 
@@ -31,3 +32,6 @@
 ## Gaps
 - No rows for the 1850s to 1890s or the 1980s and 1990s.
 - No distances for the 1959 to 1971 fares; the pages print none.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
