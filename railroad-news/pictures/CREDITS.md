@@ -2276,6 +2276,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Sheba_Also, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bendigo_Railway_Station-01%2B_(544805641).jpg>
   - Saved as: files/211-006-P1 (stories 211-006)
+- **Randwick racecourse 1920.jpg**
+  - License: Public domain
+  - Rights holder: State Records NSW
+  - Credit line: State Records NSW, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Randwick_racecourse_1920.jpg>
+  - Saved as: files/211-009-P1 (stories 211-009)
 - **SLNSW 796648 Tram Terminus Mosman.jpg**
   - License: Public domain
   - Rights holder: William Henry Broadhurst
@@ -2288,6 +2294,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, State Records NSW, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Spitt_junction_mosman_1900.jpg>
   - Saved as: files/211-011-P2 (stories 211-011)
+- **Perth tram 3, opening day -1899.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Perth_tram_3,_opening_day_-1899.jpg>
+  - Saved as: files/211-012-P1 (stories 211-012)
 - **Horse drawn trolley at Toronto, NSW, (n.d.) (Photographerː Ralph Snowball).jpg**
   - License: Public domain
   - Rights holder: Ralph Snowball
@@ -2324,6 +2336,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: A. P. Godber, Godber Collection, Alexander Turnbull Library, APG-0158-1/2-G, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_on_a_bend,_descending_the_Rimutaka_Incline_ATLIB_274576.png>
   - Saved as: files/211-028-P1 (stories 211-028)
+- **Kalgoorlie railway station, 20 November 1930.jpg**
+  - License: CC BY 2.0
+  - Rights holder: William Edward Fretwell
+  - Credit line: William Edward Fretwell, W.E. Fretwell Collection, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kalgoorlie_railway_station,_20_November_1930.jpg>
+  - Saved as: files/211-039-P1 (stories 211-039)
+- **Kalgoorlie railway station, 2016 (01).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bahnfrend
+  - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kalgoorlie_railway_station,_2016_(01).jpg>
+  - Saved as: files/211-039-P2 (stories 211-039)
+- **Walhalla 1910 first train.jpg**
+  - License: Public domain
+  - Rights holder: W. Lee
+  - Credit line: W. Lee, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Walhalla_1910_first_train.jpg>
+  - Saved as: files/212-003-P1 (stories 212-003)
+- **Walhalla 1910 Railway.jpg**
+  - License: Public domain
+  - Rights holder: W. Lee
+  - Credit line: W. Lee, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Walhalla_1910_Railway.jpg>
+  - Saved as: files/212-003-P2 (stories 212-003)
+- **Historic photo of Walhalla railway station ~1910.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Historic_photo_of_Walhalla_railway_station_~1910.jpg>
+  - Saved as: files/212-003-P3 (stories 212-003)
 - **General Douglas MacArthur monument at Terowie railway station, South Australia.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Peterdownunder
@@ -2360,6 +2402,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
   - Saved as: files/212-018-P2 (stories 212-018)
+- **West Wallsend Colliery, 1888 (6104773722).jpg**
+  - License: CC BY 2.0
+  - Rights holder: State Records NSW
+  - Credit line: State Records NSW, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:West_Wallsend_Colliery,_1888_(6104773722).jpg>
+  - Saved as: files/212-024-P1 (stories 212-024)
 - **Leonora, Western Australia, Electric Tram in Leonora, W.A. - circa 1910 (Photographer, Roy Millar).jpg**
   - License: Public domain
   - Rights holder: Roy Millar (photographer); Aussie~mobs
@@ -2396,6 +2444,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Orderinchaos, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Essendon_station_platforms_2018.jpg>
   - Saved as: files/212-034-P2 (stories 212-034)
+- **Milang Railway Station building, South Australia - May 2021.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Philip Mallis
+  - Credit line: Philip Mallis, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Milang_Railway_Station_building,_South_Australia_-_May_2021.jpg>
+  - Saved as: files/213-009-P1 (stories 213-009)
+- **Strathalbyn Railway Station heritage buildings, South Australia - 51396577331.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Philip Mallis
+  - Credit line: Philip Mallis, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strathalbyn_Railway_Station_heritage_buildings,_South_Australia_-_51396577331.jpg>
+  - Saved as: files/213-011-P1 (stories 213-011)
+- **Strathalbyn railway station turntable, water tank and yard, 2014.jpg**
+  - License: CC BY 2.0
+  - Rights holder: shipley43
+  - Credit line: shipley43, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strathalbyn_railway_station_turntable,_water_tank_and_yard,_2014.jpg>
+  - Saved as: files/213-011-P2 (stories 213-011)
 - **Mr Noel Webb speaking to a crowd at Port Elliot railway station(GN00748).jpg**
   - License: CC0
   - Rights holder: State Government Photographer
@@ -2414,6 +2480,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Inas (Wikivoyage), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Australia_victor_harbor_granite_island_tram.jpg>
   - Saved as: files/213-013-P2 (stories 213-013)
+- **StateLibQld 2 290839 Launching of tramway system, Rockhampton, 1909.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, John Oxley Library, State Library of Queensland, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_2_290839_Launching_of_tramway_system,_Rockhampton,_1909.jpg>
+  - Saved as: files/213-015-P1 (stories 213-015)
+- **Purrey steam tram 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: RegionalQueenslander
+  - Credit line: RegionalQueenslander, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Purrey_steam_tram_1.jpg>
+  - Saved as: files/213-015-P2 (stories 213-015)
+- **StateLibQld 2 187307 Trams and other vehicles on East Street, Rockhampton, 1923.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, John Oxley Library, State Library of Queensland, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_2_187307_Trams_and_other_vehicles_on_East_Street,_Rockhampton,_1923.jpg>
+  - Saved as: files/213-015-P3 (stories 213-015)
+- **Archer Park Rail Museum 2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: RegionalQueenslander
+  - Credit line: RegionalQueenslander, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Archer_Park_Rail_Museum_2.jpg>
+  - Saved as: files/213-017-P1 (stories 213-017)
+- **Archer Park Rail Museum 4.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: RegionalQueenslander
+  - Credit line: RegionalQueenslander, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Archer_Park_Rail_Museum_4.jpg>
+  - Saved as: files/213-017-P2 (stories 213-017)
 - **Fairfield railway station Platform 2 building (20 September 2024).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: PEPSI697
