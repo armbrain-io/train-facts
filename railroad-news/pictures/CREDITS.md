@@ -1322,12 +1322,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy H. O'Sullivan, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Culpeper_Court_House,_Va._Freight_train_on_Orange_and_Alexandria_Railroad_LOC_cwpb.01079.jpg>
   - Saved as: files/183-014-P1 (stories 183-014)
+- **FortCollinsBirney streetcar MountainAve.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Steve Morgan
+  - Credit line: Steve Morgan, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:FortCollinsBirney_streetcar_MountainAve.jpg>
+  - Saved as: files/183-018-P1 (stories 183-018)
 - **Depot ca1867 Topeka Kansas USA 5096005535.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Alexander Gardner, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Depot_ca1867_Topeka_Kansas_USA_5096005535.jpg>
   - Saved as: files/183-036-P1 (stories 183-036)
+- **03951-Los Angeles-1903-Third street and Angels Flight-Brück & Sohn Kunstverlag.jpg**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: Brück & Sohn Kunstverlag Meißen, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:03951-Los_Angeles-1903-Third_street_and_Angels_Flight-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg>
+  - Saved as: files/184-012-P1 (stories 184-012)
+- **Angels Flight 2019.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Espandero
+  - Credit line: Espandero, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Angels_Flight_2019.jpg>
+  - Saved as: files/184-014-P1 (stories 184-014)
+- **Birds eye view of the city of Baxter Springs, Kansas, 1871 LOC 2001620090.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: E. S. Glover, 1871, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Birds_eye_view_of_the_city_of_Baxter_Springs,_Kansas,_1871_LOC_2001620090.jpg>
+  - Saved as: files/184-031-P1 (stories 184-031)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1466,6 +1490,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_of_Glyn_Valley_Tramway.jpg>
   - Saved as: files/191-040-P1 (stories 191-040)
+- **County Waterford - Tramore Railway Station - 20220823162055.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: MonikaLisa2
+  - Credit line: MonikaLisa2, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:County_Waterford_-_Tramore_Railway_Station_-_20220823162055.jpg>
+  - Saved as: files/192-002-P1 (stories 192-002)
+- **Railway viaduct at Ballyvoyle - geograph.org.uk - 1366024.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: John M
+  - Credit line: John M / Railway viaduct at Ballyvoyle / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_viaduct_at_Ballyvoyle_-_geograph.org.uk_-_1366024.jpg>
+  - Saved as: files/192-003-P1 (stories 192-003)
 - **Island Line 483008 at Shanklin Station.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Andrew Bowden
@@ -1586,6 +1622,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank / Sir Winston Churchill's Funeral Train passing Clapham Junction / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Clapham_Junction_Sir_Winston_Churchill%27s_Funeral_Train_geograph-2675150-by-Ben-Brooksbank.jpg>
   - Saved as: files/194-039-P1 (stories 194-039)
+- **Memphis and Charleston Railroad Depot 1890.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ernest C. Smartt, Huntsville-Madison County Public Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Memphis_and_Charleston_Railroad_Depot_1890.JPG>
+  - Saved as: files/196-017-P1 (stories 196-017, 196-018)
 - **Napoli Castel Nuovo museo civico - ingresso di Garibaldi a Napoli - Wenzel bis.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Lalupa; F l a n k e r
