@@ -4592,6 +4592,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Emil Henning, engraved by Carl Schulin, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_station_Berlin_Potsdamer_Bahnhof.jpg>
   - Saved as: files/43-013-P2 (stories 43-013)
+- **Charte der Leipzig-Magdeburger Eisenbahn.jpg**
+  - License: Public domain
+  - Rights holder: O. C. Apelt
+  - Credit line: O. C. Apelt, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Charte_der_Leipzig-Magdeburger_Eisenbahn.jpg>
+  - Saved as: files/43-022-P1 (stories 43-022, 43-040)
+- **I20 334 Bf Köthen, Stammgleise Strecke 6403.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Falk2
+  - Credit line: Falk2, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:I20_334_Bf_Köthen,_Stammgleise_Strecke_6403.jpg>
+  - Saved as: files/43-022-P2 (stories 43-022)
 - **Burtscheider-Viadukt-2.jpg**
   - License: CC BY 3.0
   - Rights holder: Peter Tritthart
@@ -4676,24 +4688,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Roehrensee, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bf_Neuenmarkt-Wirsberg_IMG_4291.JPG>
   - Saved as: files/43-037-P3 (stories 43-037)
-- **Charte der Leipzig-Magdeburger Eisenbahn.jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: O. C. Apelt, from Die Magdeburg-Leipziger Eisenbahn (J. J. Weber, 1840), via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Charte_der_Leipzig-Magdeburger_Eisenbahn.jpg>
-  - Saved as: files/43-040-P1 (stories 43-040)
+- **Militärbahnhof Marienfelde Empfangsgebäude 1893 von Nordwesten.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Lutz Röhrig
+  - Credit line: Lutz Röhrig, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Militärbahnhof_Marienfelde_Empfangsgebäude_1893_von_Nordwesten.jpg>
+  - Saved as: files/44-001-P1 (stories 44-001)
 - **Neuer und alter Bahnhof Berlin-Westend.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: L'engoulevent
   - Credit line: L'engoulevent, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Neuer_und_alter_Bahnhof_Berlin-Westend.JPG>
   - Saved as: files/44-002-P1 (stories 44-002)
+- **S-Bahn Berlin Grunewald.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Jcornelius
+  - Credit line: Jcornelius, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:S-Bahn_Berlin_Grunewald.JPG>
+  - Saved as: files/44-004-P1 (stories 44-004)
 - **Holzstich G. Heuer, Am Bahnhof Zoologischer Garten, 1882.jpg**
   - License: Public domain
   - Rights holder: G. Heuer & Kirmse
   - Credit line: G. Heuer & Kirmse, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Holzstich_G._Heuer,_Am_Bahnhof_Zoologischer_Garten,_1882.jpg>
-  - Saved as: files/44-005-P1 (stories 44-005)
+  - Saved as: files/44-005-P1 (stories 44-005, 44-009)
 - **Berlin Zoo Station at night 2.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Arne Hückelheim
@@ -4790,6 +4808,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Joachim Scholz, CC BY-SA 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Paulinenaue-Bahnhof-2003.jpg>
   - Saved as: files/44-038-P1 (stories 44-038)
+- **FS Prins Christian 1903 Einweihung.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:FS_Prins_Christian_1903_Einweihung.jpg>
+  - Saved as: files/44-039-P1 (stories 44-039)
 - **Butzbach-Licher Eisenbahn mit GTW 2-6 der HLB zum Rosenfest Steinfurth.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0 de
   - Rights holder: MdE
@@ -4826,12 +4850,96 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Salvatore Fergola, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fergola,_Salvatore_The_Inauguration_of_the_Naples_-_Portici_Railway,_1840.JPG>
   - Saved as: files/46-002-P1 (stories 46-002)
+- **Stazione Milano Porta Nuova (I).JPG**
+  - License: Public domain
+  - Rights holder: Arbalete
+  - Credit line: Arbalete, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_Milano_Porta_Nuova_(I).JPG>
+  - Saved as: files/46-011-P1 (stories 46-011)
+- **Stazione di Monza, veduta generale.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Paolobon140
+  - Credit line: Paolobon140, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Monza,_veduta_generale.jpg>
+  - Saved as: files/46-011-P2 (stories 46-011)
+- **Genova Stazione di Genova Piazza Principe Esterno 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Zairon
+  - Credit line: Zairon, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Genova_Stazione_di_Genova_Piazza_Principe_Esterno_01.jpg>
+  - Saved as: files/46-013-P1 (stories 46-013)
+- **Lagoon railway bridge in Venice (c. 1846, E. Pendl).jpg**
+  - License: Public domain
+  - Rights holder: Erwin Pendl
+  - Credit line: Erwin Pendl, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lagoon_railway_bridge_in_Venice_(c._1846,_E._Pendl).jpg>
+  - Saved as: files/46-014-P1 (stories 46-014)
+- **Stazione di Bagheria.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Conca d' Oro
+  - Credit line: Conca d' Oro, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Bagheria.jpg>
+  - Saved as: files/46-015-P1 (stories 46-015)
 - **Pio IX affacciato dal treno papale.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Michele Danesi, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pio_IX_affacciato_dal_treno_papale.jpg>
   - Saved as: files/46-019-P1 (stories 46-019)
+- **Chemin de fer du Mont-Cenis.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chemin_de_fer_du_Mont-Cenis.jpg>
+  - Saved as: files/46-023-P1 (stories 46-023)
+- **Veduta della ferrovia Fell.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Veduta_della_ferrovia_Fell.jpg>
+  - Saved as: files/46-023-P2 (stories 46-023)
+- **Inaugurazione del Traforo del Sempione.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inaugurazione_del_Traforo_del_Sempione.jpg>
+  - Saved as: files/46-028-P1 (stories 46-028)
+- **Leopoldo Metlicovitz 's Expo's poster with railwaymen watching Milan from the Simplon Tunnel's portal.jpg**
+  - License: Public domain
+  - Rights holder: Leopoldo Metlicovitz
+  - Credit line: Leopoldo Metlicovitz, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leopoldo_Metlicovitz_'s_Expo's_poster_with_railwaymen_watching_Milan_from_the_Simplon_Tunnel's_portal.jpg>
+  - Saved as: files/46-028-P2 (stories 46-028)
+- **Porretta-Ponte ferroviario della porrettana.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Tuscanycalling
+  - Credit line: Tuscanycalling, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Porretta-Ponte_ferroviario_della_porrettana.jpg>
+  - Saved as: files/46-033-P1 (stories 46-033)
+- **Ferrovia Porrettana Viadotto di Piteccio prima del 1900 Alinari.jpg**
+  - License: Public domain
+  - Rights holder: Studio Fratelli Alinari
+  - Credit line: Studio Fratelli Alinari, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_Porrettana_Viadotto_di_Piteccio_prima_del_1900_Alinari.jpg>
+  - Saved as: files/46-034-P1 (stories 46-034)
+- **Viadotto Porrettana la Cugna.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Tuscanycalling
+  - Credit line: Tuscanycalling, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viadotto_Porrettana_la_Cugna.jpg>
+  - Saved as: files/46-034-P2 (stories 46-034)
+- **La ferrovia funicolare sul colle di Superga.jpg**
+  - License: Public domain
+  - Rights holder: Antonio Bonamore
+  - Credit line: Antonio Bonamore, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_ferrovia_funicolare_sul_colle_di_Superga.jpg>
+  - Saved as: files/46-035-P1 (stories 46-035)
+- **Ferrovia funicolare di Superga.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_funicolare_di_Superga.jpg>
+  - Saved as: files/46-035-P2 (stories 46-035)
 - **Italienischer Königswagen 2.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4850,6 +4958,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L'Illustrazione Italiana, 1922, no. 45, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Illustrazione_Italiana_1922_-_Sul_ponte_Salario.jpg>
   - Saved as: files/47-021-P1 (stories 47-021)
+- **Milan CentralStation 016 4294.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ludvig14
+  - Credit line: Ludvig14, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Milan_CentralStation_016_4294.jpg>
+  - Saved as: files/47-030-P1 (stories 47-030)
+- **Tunnelappennino.jpg**
+  - License: Public domain
+  - Rights holder: Lavori pubblici
+  - Credit line: Lavori pubblici, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tunnelappennino.jpg>
+  - Saved as: files/47-035-P1 (stories 47-035)
+- **ZRBSuperga.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mfaist
+  - Credit line: Mfaist, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ZRBSuperga.jpg>
+  - Saved as: files/47-037-P1 (stories 47-037)
 - **La Mataró por Garbayo.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
