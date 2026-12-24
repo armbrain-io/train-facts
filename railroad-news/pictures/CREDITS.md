@@ -1418,6 +1418,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Eric A. Hegg, University of Washington, HEGG 233, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:First_passenger_train_of_the_White_Pass_%26_Yukon_Railroad_to_leave_Bennett_Lake,_British_Columbia,_July_6,_1899_(HEGG_233).jpeg>
   - Saved as: files/191-028-P1 (stories 191-028)
+- **Last spike for the White Pass and Yukon Railroad driven at Caribou Crossing (now Carcross), northern end of Bennett Lake, July (AL+CA 1413).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Harry C. Barley, University of Washington, AL+CA 1413, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Last_spike_for_the_White_Pass_and_Yukon_Railroad_driven_at_Caribou_Crossing_(now_Carcross),_northern_end_of_Bennett_Lake,_July_(AL%2BCA_1413).jpg>
+  - Saved as: files/191-029-P1 (stories 191-029)
+- **Holywood railway station, County Down - geograph.org.uk - 5699793.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Holywood railway station, County Down by Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Holywood_railway_station,_County_Down_-_geograph.org.uk_-_5699793.jpg>
+  - Saved as: files/191-032-P1 (stories 191-032)
+- **Course of old railway, Comber-Newtownards - geograph.org.uk - 3766543.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Albert Bridge
+  - Credit line: Course of old railway, Comber/Newtownards by Albert Bridge, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Course_of_old_railway,_Comber-Newtownards_-_geograph.org.uk_-_3766543.jpg>
+  - Saved as: files/191-033-P1 (stories 191-033)
+- **Downpatrick station, March 2011.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Ardfern
+  - Credit line: Ardfern, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Downpatrick_station,_March_2011.JPG>
+  - Saved as: files/191-034-P1 (stories 191-034)
+- **Former railway station, Newcastle - geograph.org.uk - 1000456.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Albert Bridge
+  - Credit line: Albert Bridge / Former railway station, Newcastle / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Former_railway_station,_Newcastle_-_geograph.org.uk_-_1000456.jpg>
+  - Saved as: files/191-035-P1 (stories 191-035)
+- **Demolition of Larne (Town) station - 1974 (1) (geograph 3793756).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: The Carlisle Kid
+  - Credit line: The Carlisle Kid / Demolition of Larne (Town) station - 1974 (1) / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Demolition_of_Larne_(Town)_station_-_1974_(1)_(geograph_3793756).jpg>
+  - Saved as: files/191-038-P1 (stories 191-038)
+- **Canopy, Whitehead Excursion Station - geograph.org.uk - 4883717.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Kenneth Allen
+  - Credit line: Canopy, Whitehead Excursion Station by Kenneth Allen, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Canopy,_Whitehead_Excursion_Station_-_geograph.org.uk_-_4883717.jpg>
+  - Saved as: files/191-039-P1 (stories 191-039)
 - **Steam locomotive of Glyn Valley Tramway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
