@@ -16,16 +16,18 @@ RS-030-001,weight,50 t (one version),t,,https://en.wikipedia.org/wiki/SNCF_BB_12
 RS-030-001,weight,54.6 t (another version),t,,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,54.6 t (53.7 long tons; 60.2 short tons),
 RS-030-001,power,680 kW hourly / 500 kW continuous,kW,,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,680 kW (910 hp) / 500 kW (670 hp) (hourly / continuous),
 RS-030-001,top_speed,70 km/h (type of speed not stated),km/h,,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,70 km/h (43 mph),
+RS-030-001,top_speed,later 100 km/h,km/h,,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,later 100 km/h (62 mph),
 RS-030-001,fuel_or_current,"600 V DC third rail, with overhead collection in the Orsay tunnel",V,,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,"The line was electrified by 600 V DC, supplied by a third rail, with overhead collection via a mini-pantograph in the Orsay tunnel.",
 RS-030-001,fuel_or_current,converted for 1500 V DC in the 1930s,V,1930s,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,"The locomotives were converted for 1500 V DC use in the 1930s, and renumbered PO E.281 to E.293.",
 RS-030-001,retired,1965 to 1967,,,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,The class were withdrawn between 1965-7.,
 RS-030-001,survivors_today,"E 1 on show at the Cité du Train, Mulhouse (page as of 2026-12-04)",,2026,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB E 1 Boîte à sel, Compagnie du Paris-Orléans, 1900","Electric locomotive BB E 1 'Salt box', Compagnie du Paris-Orléans, 1900"
+RS-030-001,survivors_today,the museum engine is reported to be the former PO E.2 (BB 1283),,,https://en.wikipedia.org/wiki/SNCF_BB_1280,Wikipedia,"The locomotive preserved was formerly BB1283, ex- PO E.2.",
 RS-030-002,name,Midi E 4001 to E 4050 (SNCF BB 1600),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,"E 4001–4050, Midi; BB 4501–4550, SNCF; BB 1601–1650, SNCF;",
 RS-030-002,kind,electric,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB E 4002 1,5 kw cc, Compagnie du Midi, 1922","Electric locomotive BB E 4002 1.5 kV DC [printed 'kw'], Compagnie du Midi, 1922"
 RS-030-002,country,France,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB E 4002 1,5 kw cc, Compagnie du Midi, 1922","Electric locomotive BB E 4002 1.5 kV DC [printed 'kw'], Compagnie du Midi, 1922"
 RS-030-002,railroad,"Compagnie du Midi, later SNCF",,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB E 4002 1,5 kw cc, Compagnie du Midi, 1922","Electric locomotive BB E 4002 1.5 kV DC [printed 'kw'], Compagnie du Midi, 1922"
 RS-030-002,railroad,"Compagnie du Midi, later SNCF",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,Chemin de fer du Midi; SNCF;,
-RS-030-002,maker,CEF (Constructions électriques de France),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,CEF,
+RS-030-002,maker,CEF (as printed),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,CEF,
 RS-030-002,first_built,1922,,1922,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB E 4002 1,5 kw cc, Compagnie du Midi, 1922","Electric locomotive BB E 4002 1.5 kV DC [printed 'kw'], Compagnie du Midi, 1922"
 RS-030-002,last_built,1926,,1926,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,1922–1926,
 RS-030-002,number_built,50 (whole class),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,"The BB 1600 were a series of fifty electric locomotives from the Chemins de fer du Midi,",
@@ -38,11 +40,11 @@ RS-030-002,weight,75 tonnes (text),tonnes,,https://en.wikipedia.org/wiki/SNCF_Cl
 RS-030-002,power,735 kW continuous,kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,They are equipped with four Dick Kerr DK 80 motors giving them a continuous power of 735 kW (986 hp).,
 RS-030-002,top_speed,"maximum 60 km/h freight, 90 km/h passenger, 50 km/h shunting",km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,60 km/h (37 mph) freight; 90 km/h (56 mph) passenger; 50 km/h (31 mph) shunting,
 RS-030-002,fuel_or_current,"1,500 V DC",V,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,operating under direct current at a voltage of 1.5 kV.,
-RS-030-002,what_it_pulled,freight trains (intended work of the E 4000s),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,"The E 4000s were intended, when they entered service, to haul freight trains and the E 4500s to haul passenger services.",
-RS-030-002,known_faults,electrical equipment sometimes deficient; long development,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,"As no prototype was built before the production machines and the electrical equipment was sometimes deficient,",
+RS-030-002,what_it_pulled,E 4000s: freight trains; E 4500s: passenger trains (intended work),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,"The E 4000s were intended, when they entered service, to haul freight trains and the E 4500s to haul passenger services.",
+RS-030-002,known_faults,electrical equipment sometimes deficient; long development,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,"As no prototype was built before the production machines and the electrical equipment was sometimes deficient, development was long and laborious.",
 RS-030-002,retired,1979 to 1984,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,Withdrawals began in 1979 and the class disappeared from SNCF inventories in 1984.,
 RS-030-002,survivors_today,"one shown as E 4002 at the Cité du Train, Mulhouse (page as of 2026-12-04)",,2026,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB E 4002 1,5 kw cc, Compagnie du Midi, 1922","Electric locomotive BB E 4002 1.5 kV DC [printed 'kw'], Compagnie du Midi, 1922"
-RS-030-002,survivors_today,that exhibit is made up from BB 1501 and BB 1632,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,Elements of BB 1501 and BB 1632 have been used to reconstruct a locomotive exhibited under the original Midi registration E 4002.,
+RS-030-002,survivors_today,that exhibit is made up from elements of BB 1501 and BB 1632,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_1600,Wikipedia,Elements of BB 1501 and BB 1632 have been used to reconstruct a locomotive exhibited under the original Midi registration E 4002.,
 RS-030-003,name,PLM 262 AE (SNCF 2CC2 3400),,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0766.pdf,other site,"Commandée par le PLM, cette série était désignée 262AE au début de sa carrière.","Ordered by the PLM, this series was designated 262AE at the start of its career."
 RS-030-003,kind,electric,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0766.pdf,other site,électricien : MFO,electrical builder: MFO
 RS-030-003,country,France,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0766.pdf,other site,"Commandée par le PLM, cette série était désignée 262AE au début de sa carrière.","Ordered by the PLM, this series was designated 262AE at the start of its career."
@@ -70,6 +72,7 @@ RS-030-004,railroad,"Compagnie du chemin de fer de Paris à Orléans, then SNCF"
 RS-030-004,maker,CEM - Fives-Lille,,,https://en.wikipedia.org/wiki/SNCF_2D2_5500,Wikipedia,CEM - Fives-Lille,
 RS-030-004,first_built,"1926 (data table, build date)",,1926,https://en.wikipedia.org/wiki/SNCF_2D2_5500,Wikipedia,1926-1943,
 RS-030-004,first_built,1925 (forerunners E 501 and 502),,1925,https://en.wikipedia.org/wiki/SNCF_2D2_5500,Wikipedia,This class originated on the PO with the two E 501–2 class locomotives of 1925.,
+RS-030-004,first_built,"1933 (main series, first deliveries)",,1933,https://en.wikipedia.org/wiki/SNCF_2D2_5500,Wikipedia,"numbers 503 to 537, delivered between 1933 and 1935.",
 RS-030-004,last_built,1943,,1943,https://en.wikipedia.org/wiki/SNCF_2D2_5500,Wikipedia,1926-1943,
 RS-030-004,number_built,50 (total given for the class),,,https://en.wikipedia.org/wiki/SNCF_2D2_5500,Wikipedia,50,
 RS-030-004,wheel_arrangement,2'Do2',,,https://en.wikipedia.org/wiki/SNCF_2D2_5500,Wikipedia,2′Do2′,
@@ -89,7 +92,8 @@ RS-030-005,railroad,Chemin de fer de Saint-Georges-de-Commiers à La Mure (SGLM)
 RS-030-005,maker,ANF (mechanical part),,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,mécanicien : ANF,mechanical builder: ANF
 RS-030-005,maker,SAAS (electrical part),,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,électricien : SAAS,electrical builder: SAAS
 RS-030-005,first_built,1933 (entry into service),,1933,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,Locomotive de montagne mise en service : 1933,Mountain locomotive put in service: 1933
-RS-030-005,number_built,"5 (this railway's series, T6 to T10)",,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,Immatriculation : T6 – T10,Numbers: T6 – T10
+RS-030-005,first_built,"1932 (date built, Wikipedia)",,1932,https://en.wikipedia.org/wiki/Chemin_de_fer_de_La_Mure,Wikipedia,1932,
+RS-030-005,number_built,"5 (this railway's series, T6 to T10)",,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,Nombre : 5,Number: 5
 RS-030-005,wheel_arrangement,Bo-Bo,,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,BoBo SGLM T6,BoBo SGLM T6
 RS-030-005,track_gauge,1000 mm,mm,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,Ecartement : 1000 mm,Gauge: 1000 mm
 RS-030-005,weight,60 t (empty or working not stated),t,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0848.pdf,other site,Masse: 60 t,Mass: 60 t
@@ -162,6 +166,7 @@ RS-030-008,top_speed,maximum: 140 km/h (data table),km/h,,https://en.wikipedia.o
 RS-030-008,top_speed,maximum as delivered: 150 km/h,km/h,,https://en.wikipedia.org/wiki/SNCF_Class_CC_7100,Wikipedia,As delivered their top speed was 150 kilometres per hour (93.2 mph).,
 RS-030-008,top_speed,"record: 331 km/h, CC 7107, 28/29 March 1955",km/h,1955,https://en.wikipedia.org/wiki/SNCF_Class_CC_7100,Wikipedia,CC 7107 reaching 331 kilometres per hour (206 mph) on 28/29 March 1955.,
 RS-030-008,top_speed,"record: 331 km/h, CC 7107, 28/29 March 1955",km/h,1955,https://www.j3ea.org/articles/j3ea/pdf/2008/01/j3ea08040.pdf,engineering journal,les BB 9004 et CC 7107 sont créditées de 331 km/h,BB 9004 and CC 7107 are credited with 331 km/h
+RS-030-008,top_speed,record run disputed: CC 7107 did not exceed 325 km/h (another Wikipedia page),km/h,1955,https://en.wikipedia.org/wiki/SNCF_BB_9003-9004,Wikipedia,did not exceed 325 km/h (202 mph),
 RS-030-008,fuel_or_current,1.5 kV DC overhead,kV,,https://en.wikipedia.org/wiki/SNCF_Class_CC_7100,Wikipedia,1.5 kV DC Catenary,
 RS-030-008,what_it_pulled,passenger trains (took over from the 2D2 9100),,,https://en.wikipedia.org/wiki/SNCF_Class_CC_7100,Wikipedia,They replaced the 2D2 9100 in their last passenger service.,
 RS-030-008,retired,1985 to 2001,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_7100,Wikipedia,1985–2001,
@@ -193,7 +198,7 @@ RS-030-009,retired,1973,,1973,https://en.wikipedia.org/wiki/SNCF_BB_9003-9004,Wi
 RS-030-009,survivors_today,"one shown as BB 9004 at the Cité du Train, Mulhouse (page as of 2026-12-04)",,2026,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB 9004 1,5 kw cc, SNCF, 1952","Electric locomotive BB 9004 1.5 kV DC [printed 'kw'], SNCF, 1952"
 RS-030-009,survivors_today,that exhibit is reported to be BB 9003 renumbered,,,https://en.wikipedia.org/wiki/SNCF_BB_9003-9004,Wikipedia,"In 1979, BB 9003 was sent to the workshops at Arles and was restored and falsely numbered BB 9004",
 RS-030-010,name,SNCF BB 12000,,,https://www.j3ea.org/articles/j3ea/pdf/2008/01/j3ea08040.pdf,engineering journal,Cinq BB 12000 mono-continu avec des redresseurs ignitron,Five AC/DC BB 12000 with ignitron rectifiers
-RS-030-010,kind,electric,,,http://www.cmcf-oignies.com/locoelectrique.htm,history society,4 (à courant continu),4 (direct current) [motors]
+RS-030-010,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_12000,Wikipedia,Electric,
 RS-030-010,country,France,,,https://www.j3ea.org/articles/j3ea/pdf/2008/01/j3ea08040.pdf,engineering journal,Les débuts du courant « industriel » à la SNCF,The beginnings of 'industrial' current on the SNCF
 RS-030-010,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_12000,Wikipedia,SNCF would own 148 of this type of locomotive,
 RS-030-010,maker,"MTE-SW-AT (as printed, for BB 12068)",,,http://www.cmcf-oignies.com/locoelectrique.htm,history society,MTE-SW-AT,MTE-SW-AT
@@ -214,8 +219,10 @@ RS-030-010,what_it_pulled,passenger and freight trains,,,http://www.cmcf-oignies
 RS-030-010,what_it_pulled,load limits 1756 tonnes up 10 per mille and 2885 tonnes up 5 per mille,tonnes,,https://www.j3ea.org/articles/j3ea/pdf/2008/01/j3ea08040.pdf,engineering journal,Les charges remorquables sont fixées à 1756 tonnes en rampe de 10 ‰ et 2885 tonnes en 5 ‰.,Haulable loads are set at 1756 tonnes on a 10 per mille climb and 2885 tonnes on 5 per mille.
 RS-030-010,known_faults,poor braking and an uncomfortable cab,,,https://www.j3ea.org/articles/j3ea/pdf/2008/01/j3ea08040.pdf,engineering journal,"un mauvais freinage, une cabine inconfortable","poor braking, an uncomfortable cab"
 RS-030-010,retired,last units stopped 31 December 1999,,1999,https://www.j3ea.org/articles/j3ea/pdf/2008/01/j3ea08040.pdf,engineering journal,Les dernières unités sont arrêtées le 31 décembre 1999.,The last units were stopped on 31 December 1999.
-RS-030-010,retired,last withdrawn March 2005 (Wikipedia),,2005,https://en.wikipedia.org/wiki/SNCF_Class_BB_12000,Wikipedia,the last examples of this class were withdrawn in March 2005,
-RS-030-010,survivors_today,"BB 12068 owned by the CMCF museum, Oignies (checked 2026-12-24)",,2006,http://www.cmcf-oignies.com/locoelectrique.htm,history society,La BB 12068 a été remise en état de fonctionnement en 2006,BB 12068 was put back in working order in 2006
+RS-030-010,retired,Luxembourg (CFL) engines: last withdrawn March 2005,,2005,https://en.wikipedia.org/wiki/SNCF_Class_BB_12000,Wikipedia,the last examples of this class were withdrawn in March 2005,
+RS-030-010,survivors_today,"BB 12068 kept by the CMCF, Oignies, put back in working order in 2006 (checked 2026-12-24)",,2006,http://www.cmcf-oignies.com/locoelectrique.htm,history society,La BB 12068 a été remise en état de fonctionnement en 2006,BB 12068 was put back in working order in 2006
+RS-030-010,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/SNCF_Class_BB_12000,Wikipedia,Bo′Bo′,
+RS-030-010,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_BB_12000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-030-011,name,SNCF BB 13000,,,https://en.wikipedia.org/wiki/SNCF_BB_13000,Wikipedia,The BB 13000 class were electric locomotives operated by SNCF in France.,
 RS-030-011,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_BB_13000,Wikipedia,The BB 13000 class were electric locomotives operated by SNCF in France.,
 RS-030-011,country,France,,,https://en.wikipedia.org/wiki/SNCF_BB_13000,Wikipedia,The BB 13000 class were electric locomotives operated by SNCF in France.,
@@ -240,7 +247,7 @@ RS-030-011,known_faults,motors aged very badly,,,https://www.j3ea.org/articles/j
 RS-030-011,known_faults,cramped cabs and relatively poor braking,,,https://en.wikipedia.org/wiki/SNCF_BB_13000,Wikipedia,Both the BB 12000 and BB 13000 classes had cramped cabins and relatively poor braking.,
 RS-030-011,retired,last run January 1994,,1994,https://www.j3ea.org/articles/j3ea/pdf/2008/01/j3ea08040.pdf,engineering journal,Le dernier mouvement a lieu en janvier 1994.,The last movement took place in January 1994.
 RS-030-011,survivors_today,"BB 13044 at the CMCF museum, Oignies, awaiting outside restoration (checked 2026-12-24)",,2026,http://www.cmcf-oignies.com/locoelectrique.htm,history society,la BB 13044 est en attente de restauration extérieure dans les emprises du musée,BB 13044 is awaiting exterior restoration on the museum's grounds
-RS-030-011,survivors_today,two preserved in all (page as of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SNCF_BB_13000,Wikipedia,Two are preserved as static exhibits.,
+RS-030-011,survivors_today,two preserved in all (page as of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SNCF_BB_13000,Wikipedia,Two are preserved as static exhibits,
 RS-030-012,name,SNCF CC 14000,,,https://en.wikipedia.org/wiki/SNCF_CC_14000,Wikipedia,The Class CC 14000 were electric locomotives operated by SNCF in France.,
 RS-030-012,kind,electric,,,https://www.citedutrain.com/quais-de-l-histoire,museum,Locomotive électrique CC 14018 25 kv-50hz,Electric locomotive CC 14018 25 kV-50 Hz
 RS-030-012,country,France,,,https://en.wikipedia.org/wiki/SNCF_CC_14000,Wikipedia,The Class CC 14000 were electric locomotives operated by SNCF in France.,
@@ -308,7 +315,8 @@ RS-030-014,top_speed,service: 200 km/h for a small converted group,km/h,,https:/
 RS-030-014,fuel_or_current,1500 V DC,V,,https://en.wikipedia.org/wiki/SNCF_Class_BB_9200,Wikipedia,The SNCF Class BB 9200 1500 V DC electric locomotives were built by Schneider-Jeumont/ CEM between 1957-1964.,
 RS-030-014,what_it_pulled,inter-regional passenger trains,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_9200,Wikipedia,"The regular services of the BB 9200 locomotives were inter-regional trains between Paris Montparnasse and Le Mans,",
 RS-030-014,retired,last withdrawn 2014,,2014,https://en.wikipedia.org/wiki/SNCF_Class_BB_9200,Wikipedia,"92 of them were built, the last being withdrawn in 2014.",
-RS-030-014,replaced_by,CC 6500,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_9200,Wikipedia,These types were later superseded by the CC 6500 locomotives.,
+RS-030-014,retired,2003 to 2015 (data table),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_9200,Wikipedia,2003–2015,
+RS-030-014,replaced_by,CC 6500 (printed in the passage on the 160 km/h and 200 km/h versions),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_9200,Wikipedia,These types were later superseded by the CC 6500 locomotives.,
 RS-030-014,survivors_today,"BB 9291 at the Cité du Train, Mulhouse (page as of 2026-12-04)",,2026,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive électrique BB 9291 Capitole 1,5 kw cc, SNCF, 1964","Electric locomotive BB 9291 Capitole 1.5 kV DC [printed 'kw'], SNCF, 1964"
 RS-030-015,name,SNCF BB 16500,,,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,c’est une locomotive de la série des BB 16500 qui fût choisie,it was a locomotive of the BB 16500 series that was chosen
 RS-030-015,kind,electric,,,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,Tension d’alimentation : 25 000 volts 50 Hz,"Supply voltage: 25,000 volts 50 Hz"
@@ -325,15 +333,20 @@ RS-030-015,weight,73 tonnes (BB 16506),tonnes,,http://www.cmcf-oignies.com/locoe
 RS-030-015,power,2650 kW (BB 16678),kW,,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,Puissance : 2650 kW (3604 Cv),Power: 2650 kW (3604 metric horsepower)
 RS-030-015,power,2580 kW (BB 16506),kW,,http://www.cmcf-oignies.com/locoelectrique.htm,history society,2580 kW (3507 chevaux),2580 kW (3507 metric horsepower)
 RS-030-015,pulling_force,324 kN,kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,324 kN,
+RS-030-015,pulling_force,192 kN (second figure in the same cell),kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,192 kN,
 RS-030-015,top_speed,maximum: 100 / 140 km/h,km/h,,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,Vitesse Maximale : 100 / 140 km/h,Maximum speed: 100 / 140 km/h
 RS-030-015,fuel_or_current,25 000 V 50 Hz AC overhead,V,,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,Tension d’alimentation : 25 000 volts 50 Hz,"Supply voltage: 25,000 volts 50 Hz"
 RS-030-015,what_it_pulled,passenger and freight trains,,,http://www.cmcf-oignies.com/locoelectrique.htm,history society,Voyageur-Fret,Passenger-Freight
 RS-030-015,known_faults,"uncomfortable ride from very soft suspension, disliked by drivers",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,little appreciated by drivers because of the uncomfortable ride linked to their overly flexible suspension,
 RS-030-015,retired,BB 16506 withdrawn 17 June 2005,,2005,http://www.cmcf-oignies.com/locoelectrique.htm,history society,17-06-05,17-06-05
 RS-030-015,retired,BB 16678 withdrawn 9 May 2010,,2010,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,Radiation : 9 mai 2010,Struck off: 9 May 2010
+RS-030-015,retired,most of the series withdrawn 2002 to 2011,,,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,Le retrait massif de la série des BB 16500 a eu lieu entre 2002 et 2011,The mass withdrawal of the BB 16500 series took place between 2002 and 2011
 RS-030-015,replaced_by,BB 27000 (freight work),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,which were taken over by the BB 27000s,
 RS-030-015,survivors_today,"BB 16506, kept in running order by the CMCF, Oignies (checked 2026-12-24)",,2026,http://www.cmcf-oignies.com/locoelectrique.htm,history society,La BB 16506 est maintenue par le CMCF en parfait état de marche depuis sa radiation,BB 16506 has been kept by the CMCF in perfect running order since its withdrawal
-RS-030-015,survivors_today,BB 16678 at Magenta (brochure of August 2025),,2025,https://www.ville-magenta.fr/wp-content/uploads/2025/08/Brochure-loco-musee.pdf,museum,c’est une locomotive de la série des BB 16500 qui fût choisie,it was a locomotive of the BB 16500 series that was chosen
+RS-030-015,survivors_today,BB 16678 at Magenta (page as of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,"BB 16678 is preserved by the municipality of Magenta, Marne,",
+RS-030-015,survivors_today,BB 16745 at the Mohon roundhouse (page as of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,"BB 16745 is parked under the Mohon rotunda, annex of the Mulhouse train museum.",
+RS-030-015,wheel_arrangement,B'B',,,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,B′B′,
+RS-030-015,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_BB_16500,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-030-017,name,SNCF CC 40100,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive électrique CC 40101 quadricourant TEE, SNCF, 1964","Electric locomotive CC 40101, four-system, TEE, SNCF, 1964"
 RS-030-017,kind,electric,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive électrique CC 40101 quadricourant TEE, SNCF, 1964","Electric locomotive CC 40101, four-system, TEE, SNCF, 1964"
 RS-030-017,country,France,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive électrique CC 40101 quadricourant TEE, SNCF, 1964","Electric locomotive CC 40101, four-system, TEE, SNCF, 1964"
@@ -373,13 +386,15 @@ RS-030-018,weight,"78.3 t, 79.5 t or 79.7 t by batch (loading state not given)",
 RS-030-018,weight,79.5 t,t,,https://fr.wikipedia.org/wiki/BB_8500,Wikipedia,"79,5 t",79.5 t
 RS-030-018,weight,79.7 t,t,,https://fr.wikipedia.org/wiki/BB_8500,Wikipedia,"79,7 t",79.7 t
 RS-030-018,power,"2,610 kW (8501-8536); 2,940 kW (8537-8646)",kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_8500,Wikipedia,"2,610 kW (3,500 hp) (8501-8536) 2,940 kW (3,940 hp) (8537-8646)",
-RS-030-018,pulling_force,323 or 197 kN by gear ratio,kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_8500,Wikipedia,323 or 197 kN,
+RS-030-018,pulling_force,323 or 197 kN,kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_8500,Wikipedia,323 or 197 kN,
 RS-030-018,top_speed,maximum: 100 or 140 km/h by gear ratio; source does not say design or service,km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_8500,Wikipedia,100 or 140 km/h (62 or 87 mph),
 RS-030-018,fuel_or_current,"overhead, 1.5 kV DC",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_8500,Wikipedia,1.5 kV DC Catenary,
 RS-030-018,what_it_pulled,freight for a large part of the class; also regional passenger trains,,,https://fr.wikipedia.org/wiki/BB_8500,Wikipedia,Une part importante de la série était utilisée pour la traction des trains de fret.,A large part of the series was used to haul freight trains.
 RS-030-018,known_faults,poorly performing suspension,,,https://fr.wikipedia.org/wiki/BB_8500,Wikipedia,suspension peu performante,poorly performing suspension
 RS-030-018,replaced_by,BB 27000,,,https://fr.wikipedia.org/wiki/BB_8500,Wikipedia,Elles ont été remplacées par des BB 27000,They were replaced by BB 27000s
-RS-030-018,survivors_today,BB 8616 preserved at Mohon (checked on copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SNCF_Class_BB_8500,Wikipedia,"A single locomotive, BB 8616, is preserved at Mohon.",
+RS-030-018,survivors_today,"BB 8616 preserved: at Mohon (English page, copy of 2026-12-21) or moved to Vierzon (French page, copy of 2025-04-09)",,2026,https://en.wikipedia.org/wiki/SNCF_Class_BB_8500,Wikipedia,"A single locomotive, BB 8616, is preserved at Mohon.",
+RS-030-018,survivors_today,BB 8616 moved to Vierzon for preservation by CFTST,,2025,https://fr.wikipedia.org/wiki/BB_8500,Wikipedia,Récemment transféré a Vierzon pour y etre preservé par le CFTST,Recently moved to Vierzon to be preserved there by the CFTST
+RS-030-018,what_it_pulled,regional passenger trains,,,https://fr.wikipedia.org/wiki/BB_8500,Wikipedia,ont circulé en tête des trains de voyageurs sur plusieurs réseaux TER,ran at the head of passenger trains on several regional (TER) networks
 RS-030-019,name,SNCF BB 17000,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,The SNCF Class BB 17000 B-B was a class of AC electric locomotives built between 1965 and 1968.,
 RS-030-019,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,The SNCF Class BB 17000 B-B was a class of AC electric locomotives built between 1965 and 1968.,
 RS-030-019,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,The SNCF Class BB 17000 B-B was a class of AC electric locomotives built between 1965 and 1968.,
@@ -393,8 +408,8 @@ RS-030-019,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_B
 RS-030-019,length,14.7 to 15.57 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,14.7–15.57 m,
 RS-030-019,weight,78 to 79 t (loading state not given),t,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,78–79 tonnes (77–78 long tons; 86–87 short tons),
 RS-030-019,power,"2,940 kW continuous",kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,"2,940 kW (3,940 hp)",
-RS-030-019,top_speed,service: 140 km/h (high gear); 90 km/h in low gear,km/h,,https://fr.wikipedia.org/wiki/BB_17000,Wikipedia,Elles peuvent rouler à 140 km/h,They can run at 140 km/h
-RS-030-019,top_speed,90 km/h in low gear,km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,90 or 140 km/h (56 or 87 mph),
+RS-030-019,top_speed,maximum: 140 or 90 km/h; source does not say design or service,km/h,,https://fr.wikipedia.org/wiki/BB_17000,Wikipedia,Elles peuvent rouler à 140 km/h,They can run at 140 km/h
+RS-030-019,top_speed,90 or 140 km/h,km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,90 or 140 km/h (56 or 87 mph),
 RS-030-019,fuel_or_current,"overhead, 25 kV 50 Hz AC",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,25 kV 50 Hz AC,
 RS-030-019,what_it_pulled,"fast and express passenger trains, suburban trains and goods trains",,,https://fr.wikipedia.org/wiki/BB_17000,Wikipedia,trains rapides et express sur des relations comme Paris – Le Havre ou Paris – Lille,fast and express trains on routes such as Paris - Le Havre or Paris - Lille
 RS-030-019,what_it_pulled,goods trains,,,https://fr.wikipedia.org/wiki/BB_17000,Wikipedia,trains de marchandises,goods trains
@@ -402,6 +417,8 @@ RS-030-019,known_faults,poor stability,,,https://fr.wikipedia.org/wiki/BB_17000,
 RS-030-019,retired,withdrawals began November 2007,,2007,https://fr.wikipedia.org/wiki/BB_17000,Wikipedia,les premières machines radiées ont été les BB 17099 et BB 17101 en novembre 2007,the first engines withdrawn were BB 17099 and BB 17101 in November 2007
 RS-030-019,replaced_by,BB 27300 (Paris Saint-Lazare network),,,https://fr.wikipedia.org/wiki/BB_17000,Wikipedia,L'arrivée des BB 27300 sur le réseau de Paris Saint-Lazare a entraîné progressivement la radiation,The arrival of the BB 27300s on the Paris Saint-Lazare network gradually led to the withdrawal
 RS-030-019,survivors_today,"BB 17013, held by the Mulhouse railway museum association (page copy of 2025-04-09)",,2025,https://fr.wikipedia.org/wiki/BB_17000,Wikipedia,BB 17013 : association du musée français du chemin de fer (cité du train),BB 17013: association of the French railway museum (Cité du Train)
+RS-030-019,what_it_pulled,suburban trains,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,"The class was used for suburban duties on railway lines around Paris, notably powering VB2N push-pull sets.",
+RS-030-019,retired,all withdrawn by 2020,,2020,https://en.wikipedia.org/wiki/SNCF_Class_BB_17000,Wikipedia,By 2020 the 105-strong class of locomotives had all been withdrawn.,
 RS-030-020,name,SNCF BB 25500,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_25500,Wikipedia,SNCF's BB 25500 class are part of a series of electric locomotives built by Alsthom.,
 RS-030-020,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_25500,Wikipedia,SNCF's BB 25500 class are part of a series of electric locomotives built by Alsthom.,
 RS-030-020,country,France,,,https://www.helloasso.com/associations/association-de-sauvegarde-d-une-locomotive-de-type-bb-25500,history society,Préserver en état de fonctionnement une locomotive électrique appartenant à la Société Nationale des Chemins de Fer Français,Preserve in working order an electric locomotive belonging to the French national railway company
@@ -422,8 +439,12 @@ RS-030-020,fuel_or_current,"1,500 V DC",,,https://en.wikipedia.org/wiki/SNCF_Cla
 RS-030-020,what_it_pulled,all types of train,,,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,Tous les types des trains sont concernés,All types of train are concerned
 RS-030-020,why_replaced,"age, and competition from newer locomotives",,,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,du fait de leur âge et de la concurrence des nouvelles,because of their age and competition from the new
 RS-030-020,retired,last run 13 January 2021 (Wikipedia infobox),,2021,https://en.wikipedia.org/wiki/SNCF_Class_BB_25500,Wikipedia,13 January 2021,
-RS-030-020,survivors_today,"at least 25609 (page copy of 2025-04-09), plus one kept by its own society (society page read 2026-12-24)",,2025,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,BB 25609 préservée à la,BB 25609 preserved at the
-RS-030-020,survivors_today,one kept by its own society,,2026,https://www.helloasso.com/associations/association-de-sauvegarde-d-une-locomotive-de-type-bb-25500,history society,Ce partenariat contribuera à financer des travaux sur la machine réelle que nous préservons,This partnership will help pay for work on the real engine that we preserve
+RS-030-020,survivors_today,"25609 (Cité du train) and 25673 (Dijon Perrigny, own society) among those preserved (page copy of 2025-04-09)",,2025,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,BB 25609 préservée à la,BB 25609 preserved at the
+RS-030-020,survivors_today,one kept by its own society (society page read 2026-12-24),,2026,https://www.helloasso.com/associations/association-de-sauvegarde-d-une-locomotive-de-type-bb-25500,history society,Ce partenariat contribuera à financer des travaux sur la machine réelle que nous préservons,This partnership will help pay for work on the real engine that we preserve
+RS-030-020,survivors_today,25673 preserved at Dijon Perrigny,,2025,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,BB 25673 préservée au dépôt de Dijon Perrigny par l'AS BB 25500,BB 25673 preserved at the Dijon Perrigny depot by AS BB 25500
+RS-030-020,weight,"77 t (French page, one batch figure)",t,,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,77 t,77 t
+RS-030-020,weight,"78 t (French page, one batch figure)",t,,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,78 t,78 t
+RS-030-020,weight,"80 t (French page, one batch figure)",t,,https://fr.wikipedia.org/wiki/BB_25500,Wikipedia,80 t,80 t
 RS-030-021,name,SNCF BB 25200,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_25200,Wikipedia,The BB 25200 is a class of electric locomotives in service with the French railways SNCF,
 RS-030-021,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_25200,Wikipedia,The BB 25200 is a class of electric locomotives in service with the French railways SNCF,
 RS-030-021,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_25200,Wikipedia,The BB 25200 is a class of electric locomotives in service with the French railways SNCF,
@@ -447,6 +468,8 @@ RS-030-021,known_faults,"faster wear in later life, bringing more frequent break
 RS-030-021,replaced_by,BB 22200 R,,,https://fr.wikipedia.org/wiki/BB_25200,Wikipedia,reprennent le flambeau des 25200 R,take up the torch from the 25200 R
 RS-030-021,why_replaced,wear and more frequent breakdowns,,,https://fr.wikipedia.org/wiki/BB_25200,Wikipedia,"une usure accélérée, amenant à des avaries plus fréquentes","accelerated wear, leading to more frequent breakdowns"
 RS-030-021,survivors_today,BB 25236 stored for later preservation (page copy of 2025-04-09),,2025,https://fr.wikipedia.org/wiki/BB_25200,Wikipedia,en vue d'une préservation ultérieure,with a view to later preservation
+RS-030-021,number_built,50 (English page),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_25200,Wikipedia,50,
+RS-030-021,retired,2012,,2012,https://en.wikipedia.org/wiki/SNCF_Class_BB_25200,Wikipedia,The class had all been withdrawn by 2012.,
 RS-030-022,name,SNCF CC 6500,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0765.pdf,other site,CC SNCF CC6500,
 RS-030-022,kind,electric,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive électrique CC 6572 1,5 kv cc, SNCF, 1975","Electric locomotive CC 6572, 1.5 kV DC, SNCF, 1975"
 RS-030-022,country,France,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive électrique CC 6572 1,5 kv cc, SNCF, 1975","Electric locomotive CC 6572, 1.5 kV DC, SNCF, 1975"
@@ -487,17 +510,20 @@ RS-030-023,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_C
 RS-030-023,length,20.19 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_CC_21000,Wikipedia,20.19 m (66.2 ft),
 RS-030-023,weight,"124 t and 128 t, two figures printed (loading state not given)",t,,https://en.wikipedia.org/wiki/SNCF_Class_CC_21000,Wikipedia,124 t (122 long tons; 137 short tons); 128 t (126 long tons; 141 short tons),
 RS-030-023,power,"5,900 kW (one hour)",kW,,https://en.wikipedia.org/wiki/SNCF_Class_CC_21000,Wikipedia,"5,900 kW (7,900 hp)",
-RS-030-023,pulling_force,288 kN or 131 kN by gear ratio,kN,,https://en.wikipedia.org/wiki/SNCF_Class_CC_21000,Wikipedia,"288 kN (65,000 lb_f); 131 kN (29,000 lb_f)",
+RS-030-023,pulling_force,288 kN,kN,,https://en.wikipedia.org/wiki/SNCF_Class_CC_21000,Wikipedia,288 kN,
 RS-030-023,top_speed,maximum: 220 km/h; record: 285 km/h by CC 21001,km/h,,https://fr.wikipedia.org/wiki/CC_21000,Wikipedia,vitesse maximale de 220 km/h,maximum speed of 220 km/h
 RS-030-023,top_speed,record: 285 km/h by CC 21001,km/h,1975,https://fr.wikipedia.org/wiki/CC_21000,Wikipedia,"la vitesse de 285 km/h, établissant alors un record mondial sous 25 kV 50 Hz.","the speed of 285 km/h, then setting a world record under 25 kV 50 Hz."
-RS-030-023,fuel_or_current,1.5 kV DC and 25 kV single-phase AC,,,https://fr.wikipedia.org/wiki/CC_21000,Wikipedia,"Les CC 21000 sont une série de locomotives électriques bicourant, extrapolées des CC 6500",The CC 21000 are a series of dual-voltage electric locomotives derived from the CC 6500
+RS-030-023,fuel_or_current,dual-voltage,,,https://fr.wikipedia.org/wiki/CC_21000,Wikipedia,"Les CC 21000 sont une série de locomotives électriques bicourant, extrapolées des CC 6500",The CC 21000 are a series of dual-voltage electric locomotives derived from the CC 6500
 RS-030-023,fuel_or_current,25 kV single-phase AC,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0765.pdf,other site,sous monophasé 25 kV,on 25 kV single phase
 RS-030-023,what_it_pulled,"the TEE Cisalpin, among others",,,https://fr.wikipedia.org/wiki/CC_21000,Wikipedia,avec traction du TEE Cisalpin entre autres.,hauling the TEE Cisalpin among others.
 RS-030-023,retired,"June 2007 (CC 6575, ex-CC 21001)",,2007,https://fr.wikipedia.org/wiki/CC_21000,Wikipedia,Elle a été réformée en juin 2007.,It was withdrawn in June 2007.
+RS-030-023,pulling_force,131 kN,kN,,https://en.wikipedia.org/wiki/SNCF_Class_CC_21000,Wikipedia,131 kN,
+RS-030-023,survivors_today,CC 6575 (ex-CC 21001) preserved at the railway museum in Nîmes (page copy of 2025-04-09),,2025,https://fr.wikipedia.org/wiki/CC_21000,Wikipedia,Elle est désormais conservée au Musée du Chemin de Fer de Nîmes,It is now kept at the Nîmes railway museum
+RS-030-023,retired,all withdrawn by 2005 (English page),,2005,https://en.wikipedia.org/wiki/SNCF_Class_CC_21000,Wikipedia,All were withdrawn by 2005.,
 RS-030-024,name,SNCF BB 15000,,,https://fr.wikipedia.org/wiki/BB_15000,Wikipedia,une série de 65 locomotives électriques,a series of 65 electric locomotives
 RS-030-024,kind,electric,,,https://fr.wikipedia.org/wiki/BB_15000,Wikipedia,une série de 65 locomotives électriques,a series of 65 electric locomotives
 RS-030-024,country,France,,,https://fr.wikipedia.org/wiki/BB_15000,Wikipedia,affectées principalement sur le réseau Est à la traction de divers trains de voyageurs,assigned mainly on the Est network to hauling various passenger trains
-RS-030-024,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,They are a dual voltage version (1500 V DC and 25 kV 50 Hz AC) of the BB 7200 and BB 15000 Nez Cassé classes.,
+RS-030-024,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_15000,Wikipedia,The SNCF class BB 15000 is a class of 25 kV 50 Hz electric locomotives built by Alstom and MTE between 1971 and 1978.,
 RS-030-024,maker,Alsthom and MTE,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_15000,Wikipedia,Alstom & MTE,
 RS-030-024,designer,Paul Arzens (nose styling),,,https://fr.wikipedia.org/wiki/BB_15000,Wikipedia,dû à Paul Arzens,due to Paul Arzens
 RS-030-024,first_built,1971,,1971,https://en.wikipedia.org/wiki/SNCF_Class_BB_15000,Wikipedia,1971 – 1978,
@@ -515,9 +541,9 @@ RS-030-024,fuel_or_current,"overhead, 25 kV 50 Hz AC",,,https://en.wikipedia.org
 RS-030-024,what_it_pulled,"various passenger trains, mainly on the Est network",,,https://fr.wikipedia.org/wiki/BB_15000,Wikipedia,affectées principalement sur le réseau Est à la traction de divers trains de voyageurs,assigned mainly on the Est network to hauling various passenger trains
 RS-030-024,survivors_today,"BB 15001 held by a preservation society, APPFE (page copy of 2025-04-09)",,2025,https://fr.wikipedia.org/wiki/BB_15000,Wikipedia,Association de Préservation du Patrimoine Ferroviaire de l'Est (APPFE),Association for the Preservation of the Railway Heritage of the East (APPFE)
 RS-030-025,name,SNCF BB 7200,,,https://fr.wikipedia.org/wiki/BB_7200,Wikipedia,BB 7200,BB 7200
-RS-030-025,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"The BB 22200 is a class of electric locomotives in service with the French railways SNCF, built by Alstom between 1976 and 1986.",
-RS-030-025,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"The BB 22200 is a class of electric locomotives in service with the French railways SNCF, built by Alstom between 1976 and 1986.",
-RS-030-025,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,They are a dual voltage version (1500 V DC and 25 kV 50 Hz AC) of the BB 7200 and BB 15000 Nez Cassé classes.,
+RS-030-025,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,The SNCF Class BB 7200 is a 1.5 kV DC electric locomotive operated by the SNCF in France.,
+RS-030-025,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,The SNCF Class BB 7200 is a 1.5 kV DC electric locomotive operated by the SNCF in France.,
+RS-030-025,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,The SNCF Class BB 7200 is a 1.5 kV DC electric locomotive operated by the SNCF in France.,
 RS-030-025,maker,Alsthom and MTE,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,Alsthom MTE,
 RS-030-025,first_built,1976,,1976,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,1976-1985,
 RS-030-025,last_built,1985,,1985,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,1976-1985,
@@ -535,9 +561,10 @@ RS-030-025,top_speed,200 km/h for BB 7261-7263,km/h,,https://fr.wikipedia.org/wi
 RS-030-025,top_speed,100 km/h for low-geared engines,km/h,,https://fr.wikipedia.org/wiki/BB_7200,Wikipedia,limitées à 100 km/h,limited to 100 km/h
 RS-030-025,fuel_or_current,"overhead, 1.5 kV DC",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,1.5 kV DC Catenary,
 RS-030-025,what_it_pulled,passenger trains and heavy freight trains,,,https://fr.wikipedia.org/wiki/BB_7200,Wikipedia,de lourds trains de fret,heavy freight trains
-RS-030-025,why_replaced,part of the class shed as freight traffic fell,,2015,https://fr.wikipedia.org/wiki/BB_7200,Wikipedia,du fait de la baisse du trafic marchandises,because of the fall in freight traffic
+RS-030-025,why_replaced,19 engines shed in 2015 as freight traffic fell,,2015,https://fr.wikipedia.org/wiki/BB_7200,Wikipedia,"du fait de la baisse du trafic marchandises, l'activité Fret de la SNCF s'est séparée de 19 locomotives","because of the fall in goods traffic, the freight arm of SNCF parted with 19 locomotives"
 RS-030-025,survivors_today,examples preserved include BB 7315 (Mohon annexe of Cité du Train) and BB 7321 (AFCL) (page copy of 2025-04-09),,2025,https://fr.wikipedia.org/wiki/BB_7200,Wikipedia,Préservée à l'annexe de la Cité du Train,Preserved at the annexe of the Cité du Train
 RS-030-025,survivors_today,BB 7321 (AFCL),,2025,https://fr.wikipedia.org/wiki/BB_7200,Wikipedia,Préservée par l'AFCL,Preserved by the AFCL
+RS-030-025,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_7200,Wikipedia,Intended primarily for passenger service,
 RS-030-026,name,SNCF BB 22200,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"The BB 22200 is a class of electric locomotives in service with the French railways SNCF, built by Alstom between 1976 and 1986.",
 RS-030-026,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"The BB 22200 is a class of electric locomotives in service with the French railways SNCF, built by Alstom between 1976 and 1986.",
 RS-030-026,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"The BB 22200 is a class of electric locomotives in service with the French railways SNCF, built by Alstom between 1976 and 1986.",
@@ -550,22 +577,24 @@ RS-030-026,wheel_arrangement,B′B′,,,https://en.wikipedia.org/wiki/SNCF_Class
 RS-030-026,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-030-026,length,17.48 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,17.48 m (57 ft 4 in),
 RS-030-026,weight,90 t (loading state not given),t,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,90 tonnes (89 long tons; 99 short tons),
-RS-030-026,power,"4,360 or 5,600 kW as printed",kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"4,360 or 5,600 kW (5,850 or 7,510 hp)",
+RS-030-026,power,"4,360 or 5,600 kW (English page)",kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,"4,360 or 5,600 kW (5,850 or 7,510 hp)",
 RS-030-026,pulling_force,294 kN maximum,kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,294 kN,
 RS-030-026,top_speed,maximum: 160 km/h; 200 km/h for 8 engines,km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,160 or 200 km/h (99 or 124 mph),
-RS-030-026,top_speed,200 km/h for 8 engines,km/h,,https://fr.wikipedia.org/wiki/BB_22200,Wikipedia,Il y a 8 machines aptes à 200 km/h.,There are 8 engines fit for 200 km/h.
+RS-030-026,top_speed,200 km/h for 8 engines,km/h,,https://fr.wikipedia.org/wiki/BB_22200,Wikipedia,Il y a 8 machines aptes à 200 km/h,There are 8 engines fit for 200 km/h.
 RS-030-026,fuel_or_current,"overhead, 25 kV 50 Hz AC and 1500 V DC",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,They are a dual voltage version (1500 V DC and 25 kV 50 Hz AC) of the BB 7200 and BB 15000 Nez Cassé classes.,
 RS-030-026,what_it_pulled,TEE Jules Verne between Paris and Nantes; Channel Tunnel freight trains from 1994,,,https://fr.wikipedia.org/wiki/BB_22200,Wikipedia,assurer les TEE Jules Verne entre Paris et Nantes,work the TEE Jules Verne between Paris and Nantes
 RS-030-026,what_it_pulled,Channel Tunnel freight trains from 1994,,1994,https://en.wikipedia.org/wiki/SNCF_Class_BB_22200,Wikipedia,From 1994 nine of the class were used for hauling freight trains through the Channel Tunnel as the Class 92 locomotives were not yet delivered.,
-RS-030-027,name,SNCF BB 26000 (Sybic),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"264 of the class were ordered by SNCF, only 234 were built.",
-RS-030-027,name,Sybic,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"From Synchronous Bicurrent, referring to synchronous motor drive, and dual voltage operation.",
+RS-030-026,power,"4,600 kW at 25 kV (French page text)",kW,,https://fr.wikipedia.org/wiki/BB_22200,Wikipedia,4 600 kW en 25 kV 50 Hz pour les BB 22200,"4,600 kW at 25 kV 50 Hz for the BB 22200"
+RS-030-026,power,"4,040 kW (French page table)",kW,,https://fr.wikipedia.org/wiki/BB_22200,Wikipedia,4 040 kW,"4,040 kW"
+RS-030-027,name,SNCF BB 26000 (Sybic),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"264 of the class were ordered by SNCF, only 234 were built",
+RS-030-027,name,Sybic,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"From Synchronous Bicurrent, referring to synchronous motor drive, and dual voltage operation",
 RS-030-027,kind,electric,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,Catenary 25 kV AC or 1500 V DC,
 RS-030-027,country,France,,,https://fr.wikipedia.org/wiki/BB_26000,Wikipedia,l'usine Alstom de Belfort,the Alstom works at Belfort
-RS-030-027,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"264 of the class were ordered by SNCF, only 234 were built.",
+RS-030-027,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"264 of the class were ordered by SNCF, only 234 were built",
 RS-030-027,maker,GEC Alsthom / MTE,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,GEC Alsthom / MTE,
 RS-030-027,first_built,1988,,1988,https://fr.wikipedia.org/wiki/BB_26000,Wikipedia,La 26001 sort d'usine début 1988,26001 left the works at the start of 1988
 RS-030-027,last_built,1998,,1998,https://fr.wikipedia.org/wiki/BB_26000,Wikipedia,Les cinq dernières 26000 seront livrées en 1998,The last five 26000s would be delivered in 1998
-RS-030-027,number_built,234 (whole SNCF class; 264 ordered),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"264 of the class were ordered by SNCF, only 234 were built.",
+RS-030-027,number_built,234 (whole SNCF class; 264 ordered),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,"264 of the class were ordered by SNCF, only 234 were built",
 RS-030-027,wheel_arrangement,B'B',,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,B'B',
 RS-030-027,length,17.71 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,17.71 m,
 RS-030-027,weight,88.825 t (loading state not given),t,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,88.825 tonnes (87.422 long tons; 97.913 short tons),
@@ -573,8 +602,9 @@ RS-030-027,power,"5,600 kW",kW,,https://fr.wikipedia.org/wiki/BB_26000,Wikipedia
 RS-030-027,pulling_force,320 kN starting,kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,starting 320 kN,
 RS-030-027,top_speed,maximum: 200 km/h; source does not say design or service,km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,200 km/h (124 mph),
 RS-030-027,fuel_or_current,"overhead, 25 kV AC or 1500 V DC",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,Catenary 25 kV AC or 1500 V DC,
-RS-030-027,what_it_pulled,both freight and passenger trains,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,The class were built to fulfil both freight and passenger roles.,
+RS-030-027,what_it_pulled,both freight and passenger trains,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_26000,Wikipedia,The class were built to fulfil both freight and passenger roles,
 RS-030-027,known_faults,no air conditioning in the driving cabs,,,https://fr.wikipedia.org/wiki/BB_26000,Wikipedia,l'absence de climatisation des cabines de conduites,the lack of air conditioning in the driving cabs
+RS-030-027,known_faults,cab air conditioning fitted in a 2009 programme,,2009,https://fr.wikipedia.org/wiki/BB_26000,Wikipedia,elles seront équipées en 2009 en chaîne spéciale,they were to be equipped in 2009 on a special line
 RS-030-028,name,SNCF BB 36000 (Astride),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_36000,Wikipedia,"The locomotives were given the name Astride, derived from Asynchrone Tri-system Drive Engine",
 RS-030-028,kind,electric,,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Electric power supply 1.5/3 kV DC – 25 kV 50 Hz,
 RS-030-028,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_36000,Wikipedia,built by GEC-Alsthom (later Alstom) between 1996 and 2001 for SNCF,
@@ -584,7 +614,7 @@ RS-030-028,maker,"GEC-Alsthom, later Alstom",,,https://en.wikipedia.org/wiki/SNC
 RS-030-028,first_built,1996,,1996,https://www.alstom.com/press-centre/2017/06/alstom-wins-contract-for-the-mid-life-overhaul-of-23-locomotives-for-akiem/,maker,The BB 36 000 locomotives were designed and manufactured at the Belfort site and entered service in 1996.,
 RS-030-028,last_built,2002 (end of entry into service),,2002,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0515.pdf,other site,Mise en service : 1996 - 2002,In service: 1996 - 2002
 RS-030-028,number_built,60 (whole class),,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0515.pdf,other site,Nombre : 60,Number: 60
-RS-030-028,wheel_arrangement,Bo'Bo',,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Wheel arrangement Bo'Bo',
+RS-030-028,wheel_arrangement,Bo'Bo',,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Wheel arrangement Bo’Bo’,
 RS-030-028,track_gauge,1435 mm,mm,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0515.pdf,other site,Ecartement : 1435 mm,Gauge: 1435 mm
 RS-030-028,length,19.110 m,m,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Length 19.110 m,
 RS-030-028,weight,90 t in working order,t,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Weight in working order 90 t,
@@ -594,10 +624,12 @@ RS-030-028,pulling_force,285 kN continuous at 70 km/h,kN,,https://www.akiem.com/
 RS-030-028,top_speed,maximum: 200 km/h (owner) or 220 km/h (university sheet); sources do not say design or service,km/h,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Maximum speed 200 km/h,
 RS-030-028,top_speed,220 km/h (university sheet),km/h,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0515.pdf,other site,Vitesse maximale : 220 km/h,Maximum speed: 220 km/h
 RS-030-028,fuel_or_current,"1.5 kV and 3 kV DC, 25 kV 50 Hz AC",,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Electric power supply 1.5/3 kV DC – 25 kV 50 Hz,
-RS-030-028,what_it_pulled,freight and passenger trains; the 36300 sub-class was kept for freight between northern France and Piedmont,,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Freight and passengers,
+RS-030-028,what_it_pulled,freight and passenger trains,,,https://www.akiem.com/wp-content/uploads/2018/07/BB-36000-EN-1.pdf,other site,Freight and passengers,
 RS-030-028,what_it_pulled,freight between northern France and Piedmont (36300 sub-class),,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0515.pdf,other site,Elles sont réservées au trafic marchandises entre le Nord de le France et le Piémont (Italie).,They are reserved for freight traffic between the north of France and Piedmont (Italy).
 RS-030-028,survivors_today,30 engines (36001-36030) passed to a leasing company in 2010; 23 chosen in 2017 for mid-life overhaul (page read 2026-12-24),,2010,https://en.wikipedia.org/wiki/SNCF_Class_BB_36000,Wikipedia,In July 2010 the locomotives numbered 36001 to 36030 were transferred to SNCF's rolling stock leasing subsidiary,
 RS-030-028,survivors_today,23 chosen in 2017 for mid-life overhaul,,2017,https://www.alstom.com/press-centre/2017/06/alstom-wins-contract-for-the-mid-life-overhaul-of-23-locomotives-for-akiem/,maker,Alstom has been chosen by Akiem to carry out the mid-life overhaul [1] of 23 BB 36000 locomotives.,
+RS-030-028,weight,88 t (university sheet),t,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0515.pdf,other site,88 t,88 t
+RS-030-028,power,6120 kW continuous at motor shafts (university sheet),kW,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0515.pdf,other site,Puissance continue aux arbres des moteurs: 6120 kW,Continuous power at the motor shafts: 6120 kW
 RS-030-029,name,SNCF BB 27000,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_27000,Wikipedia,"One hundred and eighty of the locomotives, numbered 27001–27180, were built for Fret SNCF",
 RS-030-029,kind,electric,,,https://alstom.com/press-releases-news/2001/9/sncf-orders-300-electric-freight-locomotives-from-alstom,maker,SNCF orders 300 electric freight locomotives from ALSTOM,
 RS-030-029,country,France,,,https://alstom.com/press-releases-news/2001/9/sncf-orders-300-electric-freight-locomotives-from-alstom,maker,"These PRIMA locomotives will be assembled in ALSTOM's facility in Belfort, eastern France.",
@@ -607,7 +639,7 @@ RS-030-029,maker,Belfort,,,https://alstom.com/press-releases-news/2001/9/sncf-or
 RS-030-029,first_built,"2002 (planned first deliveries, late 2002)",,2002,https://alstom.com/press-releases-news/2001/9/sncf-orders-300-electric-freight-locomotives-from-alstom,maker,Delivery of the first 180 units will begin in late 2002.,
 RS-030-029,last_built,2006,,2006,https://www.akiem.com/wp-content/uploads/2018/07/BB-27000-EN-1.pdf,other site,Year of construction 2000-2006,
 RS-030-029,number_built,180 (built for Fret SNCF),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_27000,Wikipedia,"One hundred and eighty of the locomotives, numbered 27001–27180, were built for Fret SNCF",
-RS-030-029,price_new,737 million euros for the whole 2001 order of 300 locomotives (not only this class),euros,2001,https://alstom.com/press-releases-news/2001/9/sncf-orders-300-electric-freight-locomotives-from-alstom,maker,The total value of this order is 737 million euros.,
+RS-030-029,price_new,737 million euros for the whole 2001 order of 300 locomotives (not only this class),euros,2001,https://alstom.com/press-releases-news/2001/9/sncf-orders-300-electric-freight-locomotives-from-alstom,maker,The total value of this order is 737 million euros,
 RS-030-029,wheel_arrangement,Bo′Bo′,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_27000,Wikipedia,Bo′Bo′,
 RS-030-029,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_BB_27000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-030-029,length,19.720 m,m,,https://www.akiem.com/wp-content/uploads/2018/07/BB-27000-EN-1.pdf,other site,Length 19.720 m,
@@ -637,6 +669,7 @@ RS-030-030,pulling_force,250 kN continuous at 57 km/h,kN,,https://www.akiem.com/
 RS-030-030,top_speed,maximum: 140 km/h; source does not say design or service,km/h,,https://www.akiem.com/wp-content/uploads/2018/07/BB-37000-37500-EN.pdf,other site,Maximum speed 140 km/h,
 RS-030-030,fuel_or_current,"1.5 kV DC, 15 kV 16.7 Hz AC and 25 kV 50 Hz AC",,,https://www.akiem.com/wp-content/uploads/2018/07/BB-37000-37500-EN.pdf,other site,Electric power supply 1.5 kV DC – 15 kV 16.7 Hz – 25 kV 50 Hz,
 RS-030-030,what_it_pulled,international freight trains,,2005,https://www.alstom.com/press-releases-news/2005/8/SNCF-orders-30-electric-locomotives-from-ALSTOM-for-78-million-euros-20050822,maker,SNCF plans to use these new 3-voltage locomotives for international freight service,
+RS-030-030,weight,90 t total (maker),t,,https://www.alstom.com/press-releases-news/2005/8/SNCF-orders-30-electric-locomotives-from-ALSTOM-for-78-million-euros-20050822,maker,Total weight: 90 tonnes,
 RS-030-031,name,SNCF BB 47000,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0518.pdf,other site,Bo’Bo’ SNCF 447000,
 RS-030-031,kind,electric,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0518.pdf,other site,Puissance continue aux arbres des moteurs: 5724 kW,Continuous power at the motor shafts: 5724 kW
 RS-030-031,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_47000,Wikipedia,The locomotive is now stored outside Alstom's Belfort plant.,
@@ -653,6 +686,9 @@ RS-030-031,pulling_force,258 kN continuous at 78 km/h,kN,,https://documents.epfl
 RS-030-031,top_speed,maximum: 140 km/h; source does not say design or service,km/h,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0518.pdf,other site,Vitesse maximale : 140 km/h,Maximum speed: 140 km/h
 RS-030-031,what_it_pulled,test work: kept as a test bed for Alstom equipment,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_47000,Wikipedia,a permanent test bed locomotive for testing different Alstom technologies,
 RS-030-031,survivors_today,stored outside Alstom's Belfort works (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SNCF_Class_BB_47000,Wikipedia,The locomotive is now stored outside Alstom's Belfort plant.,
+RS-030-031,fuel_or_current,"25 kV 50 Hz AC, 15 kV 16.7 Hz AC, 3 kV DC, 1.5 kV DC",,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0518.pdf,other site,"25 kV 50 Hz/15 kV 16,7 Hz/3 kV=/1,5 kV=",25 kV 50 Hz / 15 kV 16.7 Hz / 3 kV DC / 1.5 kV DC
+RS-030-031,railroad,tested by Fret SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_47000,Wikipedia,was tested by Fret SNCF with a view for further orders,
+RS-030-031,name,derived from the Prima family,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich0518.pdf,other site,Locomotive extrapolée de la famille Prima,Locomotive derived from the Prima family
 RS-030-032,name,SNCF BB 27300,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_27300,Wikipedia,"There are 67 BB 27300 locomotives, built as part of the Prima range by Alstom.",
 RS-030-032,kind,electric,,,https://alstom.com/press-releases-news/2004/2/SNCF-awards-ALSTOM-twocontracts-worth207millioneuros-20040209,maker,"In a contract worth 170 million euros, ALSTOM will supply the SNCF with 60 electric locomotives.",
 RS-030-032,country,France,,,https://alstom.com/press-releases-news/2004/2/SNCF-awards-ALSTOM-twocontracts-worth207millioneuros-20040209,maker,"ALSTOM will assemble the locomotives at its site in Belfort, France",
@@ -671,3 +707,5 @@ RS-030-032,power,"4,200 kW at the wheel rim",kW,,https://alstom.com/press-releas
 RS-030-032,top_speed,maximum: 140 km/h; source does not say design or service,km/h,,https://alstom.com/press-releases-news/2004/2/SNCF-awards-ALSTOM-twocontracts-worth207millioneuros-20040209,maker,Maximum speed: 140 kph,
 RS-030-032,fuel_or_current,"1,500 V DC and 25 kV 50 Hz AC",,,https://alstom.com/press-releases-news/2004/2/SNCF-awards-ALSTOM-twocontracts-worth207millioneuros-20040209,maker,"Supply voltage: 1,500 V DC; 25 kV 50 Hz",
 RS-030-032,what_it_pulled,double-deck suburban trains around Paris,,2004,https://alstom.com/press-releases-news/2004/2/SNCF-awards-ALSTOM-twocontracts-worth207millioneuros-20040209,maker,"will be used predominantly to haul double-deck suburban trains, currently being renovated.",
+RS-030-032,what_it_pulled,in the Paris region,,2004,https://alstom.com/press-releases-news/2004/2/SNCF-awards-ALSTOM-twocontracts-worth207millioneuros-20040209,maker,scheduled to begin passenger service in the Ile de France region around Paris in the spring of 2006,
+RS-030-032,weight,89 t (Wikipedia),t,,https://en.wikipedia.org/wiki/SNCF_Class_BB_27300,Wikipedia,"89 tonnes (196,000 lb)",

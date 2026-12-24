@@ -926,7 +926,7 @@ RS-029-010,Nord 3.101 (Sauvage three-cylinder Mogul),130 Nord 3.101; Mogul 3101;
 RS-029-011,PLM C 1 and C 2 (121 prototypes),121 PLM C 1 et C 2; PLM C1 and C2,29,steam,France,Paris-Lyon-Méditerranée (PLM),1880s,2-4-2 (French 121),,express; compound,0,no,no
 RS-029-012,Nord 2.121 to 2.180 (compound 4-4-0),Nord 2.121; 220.A (SNCF); Chocolat; Nord 4-4-0 de Glehn-du Bousquet,29,steam,France,Chemins de fer du Nord,1890s,4-4-0,"1,435 mm",express; compound; standard-gauge,0,no,no
 RS-029-013,Nord 2.311 to 2.380 (4-4-0T Ravachol),220 T Nord 2.311 à 2.380; Ravachol; 220 TA (SNCF),29,steam,France,Chemins de fer du Nord,1890s,4-4-0T,"1,435 mm",suburban; passenger; tank; standard-gauge,0,no,no
-RS-029-014,Heilmann locomotive La Fusée Électrique,La Fusée Électrique; Heilmann steam-electric locomotive,29,steam,France,Chemins de fer de l'Ouest,1890s,Do-Do,,one-off,1,yes,no
+RS-029-014,Heilmann locomotive La Fusée Électrique,La Fusée Électrique; Heilmann steam-electric locomotive,29,steam,France,Chemins de fer de l'Ouest,1890s,Do-Do,,one-off,0,no,no
 RS-029-015,Nord 3.078 to 3.354 (compound 4-6-0),"230 Nord 3.078 à 3.354; 230 A 1 to 174 (SNCF, the Nord list says 1 to 247)",29,steam,France,Chemins de fer du Nord,1890s,4-6-0 (French 230),,mixed-traffic; compound; numerous,0,no,no
 RS-029-016,PLM C 61 to C 180 (Coupe-vent 4-4-0),Coupe-vent; les grosses C; 220 A 1 to 120 (SNCF 5-220 A),29,steam,France,Compagnie des chemins de fer de Paris à Lyon et à la Méditerranée (PLM),1890s,4-4-0 (French 220),,express; preserved; compound,2,no,no
 RS-029-017,Nord Atlantic Nos. 2.641 to 2.675,221 Nord 2.641 à 2.675; Nord Atlantic; 2-221 A 1 à 35 (SNCF),29,steam,France,Chemins de fer du Nord,1900s,"4-4-2 (221, Atlantic)",,express; passenger; preserved; compound,2,no,no
@@ -945,34 +945,66 @@ RS-029-029,SNCF 141 R,141 R; Mikado 141 R; 30 R (tender),29,steam,France,SNCF,19
 RS-029-030,SNCF 241 P,241 P; 241.P; Mountain 241 P,29,steam,France,SNCF,1940s,"4-8-2 (241, Mountain)",,express; passenger; compound; preserved,1,no,no
 RS-029-031,SNCF 242 A 1,242 A 1; 3-242 A 1; ex 241-101 État; 242.A.1,29,steam,France,SNCF,1940s,4-8-4 (242),,compound; one-off,0,no,no
 RS-029-032,SNCF 232 U 1,232 U 1; 232.U.1; Hudson 232 U 1,29,steam,France,SNCF,1940s,4-6-4 (232),"1,435 mm",compound; one-off; standard-gauge; preserved,2,no,no
-RS-030-001,PO E.1 to E.13 'Boîte à sel' (SNCF BB 1280),E 1; PO E.281-293; SNCF BB 280-293; SNCF BB 1280-1293; Salt cellar; Boîte à sel,30,electric,France,"Compagnie du chemin de fer de Paris à Orléans, later SNCF",1900s,Bo'Bo',"1,435 mm",standard-gauge; preserved,0,no,no
-RS-030-002,Midi E 4001 to E 4050 (SNCF BB 1600),E 4000; BB 4501-4550; SNCF BB 1601-1650; BB Midi,30,electric,France,"Compagnie du Midi, later SNCF",1920s,Bo'Bo',"1,435 mm",standard-gauge; goods; preserved,0,no,no
-RS-030-003,PLM 262 AE (SNCF 2CC2 3400),262 AE; 2CoCo2 3400; 2CC2 3401-3404,30,electric,France,"PLM, later SNCF",1920s,2-Co-Co-2,1435 mm,standard-gauge; passenger,0,no,no
-RS-030-004,PO E 500 / SNCF 2D2 5500,E 503; 2D2 500; 2D2 5503-5550; Nez de cochon; Femme enceinte; Waterman,30,electric,France,"Compagnie du chemin de fer de Paris à Orléans, then SNCF",1920s,2'Do2',"1,435 mm",standard-gauge; preserved,0,no,no
-RS-030-005,SGLM T6 to T10,La Mure T6; SGLM T 6-10; Tracteur T6,30,electric,France,Chemin de fer de Saint-Georges-de-Commiers à La Mure (SGLM),1930s,Bo-Bo,1000 mm,narrow-gauge; mountain,0,no,no
-RS-030-006,SNCF BB 8100,BB 8100,30,electric,France,SNCF; NS (Netherlands) for a further batch,1940s,B'B' (as printed),"1,435 mm",standard-gauge; mixed-traffic; numerous; preserved,0,no,no
-RS-030-007,SNCF 2D2 9100,2D2 9101-9135,30,electric,France,SNCF,1950s,2'Do2',"1,435 mm",standard-gauge; express; preserved,0,no,no
-RS-030-008,SNCF CC 7100,CC 7101-7158; CC 7000 (prototypes),30,electric,France,SNCF,1950s,Co'Co',"1,435 mm",standard-gauge; passenger; preserved,0,no,no
-RS-030-009,SNCF BB 9003 and BB 9004,BB Jacquemin; BB 9003; BB 9004,30,electric,France,SNCF,1950s,Bo'Bo',"1,435 mm",standard-gauge; preserved,0,no,no
-RS-030-010,SNCF BB 12000,BB 12001-12148,30,electric,France,SNCF,1950s,,,mixed-traffic; numerous; preserved,0,no,no
-RS-030-011,SNCF BB 13000,BB 13001-13053,30,electric,France,SNCF,1950s,B'B',"1,435 mm",standard-gauge; mixed-traffic; preserved,0,no,no
-RS-030-012,SNCF CC 14000,CC 14001-14020; Fer à repasser,30,electric,France,SNCF,1950s,Co'Co',"1,435 mm",standard-gauge; goods; preserved,0,no,no
-RS-030-013,SNCF CC 14100,CC 14101-14202; Fer à repasser,30,electric,France,SNCF,1950s,Co-Co,"1,435 mm",standard-gauge; goods; numerous; preserved,0,no,no
-RS-030-014,SNCF BB 9200,BB 9201-9292; BB Jacquemin; BB 9200 Capitole (200 km/h version),30,electric,France,SNCF,1950s,Bo'Bo',"1,435 mm",standard-gauge; passenger; preserved,0,no,no
-RS-030-015,SNCF BB 16500,BB 16501-16794,30,electric,France,SNCF,1950s,,,mixed-traffic; numerous; preserved,0,no,no
-RS-030-017,SNCF CC 40100,CC40100; CC 40101 to CC 40110; TEE quadricourant,30,electric,France,SNCF,1960s,C′C′,,passenger; express; preserved; standard-gauge,0,no,no
-RS-030-018,SNCF BB 8500,BB8500; BB 8501 to BB 8646; Danseuses; BB Alsthom; BB 88500 (renumbered); BB 8700 (rebuilt),30,electric,France,SNCF,1960s,B'B',"1,435 mm",mixed-traffic; numerous; preserved; standard-gauge,0,no,no
-RS-030-019,SNCF BB 17000,BB17000; BB 17001 to BB 17105; Danseuses; BB Alsthom,30,electric,France,SNCF,1960s,B′B′,"1,435 mm",suburban; mixed-traffic; numerous; standard-gauge,0,no,no
-RS-030-020,SNCF BB 25500,BB25500; BB 25501 to BB 25694; Danseuses; BB Alsthom,30,electric,France,SNCF,1960s,B′B′,"1,435 mm",mixed-traffic; numerous; preserved; standard-gauge,0,no,no
-RS-030-021,SNCF BB 25200,BB25200; BB 25201 to BB 25251; BB 25200 R (push-pull),30,electric,France,SNCF,1960s,,"1,435 mm",express; passenger; standard-gauge,0,no,no
-RS-030-022,SNCF CC 6500,CC6500; CC 6501 to CC 6574; Nez cassé,30,electric,France,SNCF,1960s,C'C',1435 mm,express; mixed-traffic; goods; preserved; standard-gauge,0,no,no
-RS-030-023,SNCF CC 21000,CC21000; CC 21001 to CC 21004; CC 6575 to CC 6578 (after conversion),30,electric,France,SNCF,1960s,Co-Co as printed (Commonwealth style); C–C (AAR),"1,435 mm",express; passenger; preserved; standard-gauge,0,no,no
-RS-030-024,SNCF BB 15000,BB15000; BB 15001 to BB 15065; Nez cassé,30,electric,France,SNCF,1970s,B'B',"1,435 mm",express; passenger; preserved; standard-gauge,0,no,no
-RS-030-025,SNCF BB 7200,BB7200; BB 7201 to BB 7440; BB 7600 (push-pull conversion); Nez cassé,30,electric,France,SNCF,1970s,B'B',"1,435 mm",passenger; mixed-traffic; numerous; preserved; standard-gauge,0,no,no
-RS-030-026,SNCF BB 22200,BB22200; BB 22201 to BB 22405; Class 22 (UK TOPS); Nez cassé,30,electric,France,SNCF,1970s,B′B′,"1,435 mm",mixed-traffic; numerous; standard-gauge,0,no,no
-RS-030-027,SNCF BB 26000 (Sybic),BB26000; Sybic; BB 26001 to BB 26234,30,electric,France,SNCF,1980s,B'B',,mixed-traffic; numerous; standard-gauge,0,no,no
-RS-030-028,SNCF BB 36000 (Astride),BB36000; Astride; BB 436000; BB 36200 / BB 36300 (sub-classes),30,electric,France,SNCF,1990s,Bo'Bo',1435 mm,mixed-traffic; goods; standard-gauge,0,no,no
-RS-030-029,SNCF BB 27000,BB27000; BB 427000; Prima 2U,30,electric,France,SNCF (Fret SNCF),2000s,Bo′Bo′,"1,435 mm",goods; numerous; standard-gauge,0,no,yes
-RS-030-030,SNCF BB 37000,BB37000; BB 437000; BB 37500; Prima 3U15,30,electric,France,SNCF (Fret SNCF),2000s,Bo′Bo′,"1,435 mm",goods; standard-gauge,0,no,yes
-RS-030-031,SNCF BB 47000,BB47000; BB 47001; BB 447000,30,electric,France,SNCF (tests); kept by Alstom,2000s,Bo′Bo′,1435 mm,one-off; standard-gauge,0,no,no
-RS-030-032,SNCF BB 27300,BB27300; BB 827300; Prima (Transilien),30,electric,France,SNCF (Transilien),2000s,Bo′Bo′,"1,435 mm",suburban; passenger; standard-gauge,0,no,yes
+RS-030-001,PO E.1 to E.13 'Boîte à sel' (SNCF BB 1280),E 1; PO E.281-293; SNCF BB 280-293; SNCF BB 1280-1293; Salt cellar; Boîte à sel,30,electric,France,"Compagnie du chemin de fer de Paris à Orléans, later SNCF",1900s,Bo'Bo',"1,435 mm",standard-gauge; preserved,1,no,no
+RS-030-002,Midi E 4001 to E 4050 (SNCF BB 1600),E 4000; BB 4501-4550; SNCF BB 1601-1650; BB Midi,30,electric,France,"Compagnie du Midi, later SNCF",1920s,Bo'Bo',"1,435 mm",standard-gauge; goods; preserved; passenger,2,no,no
+RS-030-003,PLM 262 AE (SNCF 2CC2 3400),262 AE; 2CoCo2 3400; 2CC2 3401-3404,30,electric,France,"PLM, later SNCF",1920s,2-Co-Co-2,1435 mm,standard-gauge; passenger,1,no,no
+RS-030-004,PO E 500 / SNCF 2D2 5500,E 503; 2D2 500; 2D2 5503-5550; Nez de cochon; Femme enceinte; Waterman,30,electric,France,"Compagnie du chemin de fer de Paris à Orléans, then SNCF",1920s,2'Do2',"1,435 mm",standard-gauge; preserved,2,no,no
+RS-030-005,SGLM T6 to T10,La Mure T6; SGLM T 6-10; Tracteur T6,30,electric,France,Chemin de fer de Saint-Georges-de-Commiers à La Mure (SGLM),1930s,Bo-Bo,1000 mm,narrow-gauge; mountain,2,no,no
+RS-030-006,SNCF BB 8100,BB 8100,30,electric,France,SNCF; NS (Netherlands) for a further batch,1940s,B'B' (as printed),"1,435 mm",standard-gauge; mixed-traffic; numerous; preserved,2,no,no
+RS-030-007,SNCF 2D2 9100,2D2 9101-9135,30,electric,France,SNCF,1950s,2'Do2',"1,435 mm",standard-gauge; express; preserved,2,no,no
+RS-030-008,SNCF CC 7100,CC 7101-7158; CC 7000 (prototypes),30,electric,France,SNCF,1950s,Co'Co',"1,435 mm",standard-gauge; passenger; preserved,2,no,no
+RS-030-009,SNCF BB 9003 and BB 9004,BB 9003; BB 9004,30,electric,France,SNCF,1950s,Bo'Bo',"1,435 mm",standard-gauge; preserved,2,no,no
+RS-030-010,SNCF BB 12000,BB 12001-12148,30,electric,France,SNCF,1950s,Bo'Bo',"1,435 mm",standard-gauge; mixed-traffic; numerous; preserved,2,no,no
+RS-030-011,SNCF BB 13000,BB 13001-13053,30,electric,France,SNCF,1950s,B'B',"1,435 mm",standard-gauge; mixed-traffic; preserved,2,no,no
+RS-030-012,SNCF CC 14000,CC 14001-14020; Fer à repasser,30,electric,France,SNCF,1950s,Co'Co',"1,435 mm",standard-gauge; goods; preserved,2,no,no
+RS-030-013,SNCF CC 14100,CC 14101-14202; Fer à repasser,30,electric,France,SNCF,1950s,Co-Co,"1,435 mm",standard-gauge; goods; numerous; preserved,2,no,no
+RS-030-014,SNCF BB 9200,BB 9201-9292; BB 9200 Capitole (200 km/h version),30,electric,France,SNCF,1950s,Bo'Bo',"1,435 mm",standard-gauge; passenger; preserved,2,no,no
+RS-030-015,SNCF BB 16500,BB 16501-16794,30,electric,France,SNCF,1950s,B'B',"1,435 mm",standard-gauge; mixed-traffic; numerous; preserved,2,no,no
+RS-030-017,SNCF CC 40100,CC40100; CC 40101 to CC 40110; TEE quadricourant,30,electric,France,SNCF,1960s,C′C′,,passenger; express; preserved; standard-gauge,2,no,no
+RS-030-018,SNCF BB 8500,BB8500; BB 8501 to BB 8646; Danseuses; BB Alsthom; BB 88500 (renumbered); BB 8700 (rebuilt),30,electric,France,SNCF,1960s,B'B',"1,435 mm",mixed-traffic; numerous; preserved; standard-gauge,2,no,no
+RS-030-019,SNCF BB 17000,BB17000; BB 17001 to BB 17105; Danseuses; BB Alsthom,30,electric,France,SNCF,1960s,B′B′,"1,435 mm",suburban; mixed-traffic; numerous; standard-gauge,2,no,no
+RS-030-020,SNCF BB 25500,BB25500; BB 25501 to BB 25694; Danseuses; BB Alsthom,30,electric,France,SNCF,1960s,B′B′,"1,435 mm",mixed-traffic; numerous; preserved; standard-gauge,2,no,no
+RS-030-021,SNCF BB 25200,BB25200; BB 25201 to BB 25251; BB 25200 R (push-pull),30,electric,France,SNCF,1960s,,"1,435 mm",express; passenger; standard-gauge,1,no,no
+RS-030-022,SNCF CC 6500,CC6500; CC 6501 to CC 6574; Nez cassé,30,electric,France,SNCF,1960s,C'C',1435 mm,express; mixed-traffic; goods; preserved; standard-gauge,2,no,no
+RS-030-023,SNCF CC 21000,CC21000; CC 21001 to CC 21004; CC 6575 to CC 6578 (after conversion),30,electric,France,SNCF,1960s,Co-Co as printed (Commonwealth style); C–C (AAR),"1,435 mm",express; passenger; preserved; standard-gauge,1,no,no
+RS-030-024,SNCF BB 15000,BB15000; BB 15001 to BB 15065; Nez cassé,30,electric,France,SNCF,1970s,B'B',"1,435 mm",express; passenger; preserved; standard-gauge,2,no,no
+RS-030-025,SNCF BB 7200,BB7200; BB 7201 to BB 7440; BB 7600 (push-pull conversion); Nez cassé,30,electric,France,SNCF,1970s,B'B',"1,435 mm",passenger; mixed-traffic; numerous; preserved; standard-gauge,2,no,no
+RS-030-026,SNCF BB 22200,BB22200; BB 22201 to BB 22405; Class 22 (UK TOPS); Nez cassé,30,electric,France,SNCF,1970s,B′B′,"1,435 mm",mixed-traffic; numerous; standard-gauge,2,no,no
+RS-030-027,SNCF BB 26000 (Sybic),BB26000; Sybic; BB 26001 to BB 26234,30,electric,France,SNCF,1980s,B'B',,mixed-traffic; numerous; standard-gauge,2,no,no
+RS-030-028,SNCF BB 36000 (Astride),BB36000; Astride; BB 436000; BB 36200 / BB 36300 (sub-classes),30,electric,France,SNCF,1990s,Bo'Bo',1435 mm,mixed-traffic; goods; standard-gauge,2,no,no
+RS-030-029,SNCF BB 27000,BB27000; BB 427000; Prima 2U,30,electric,France,SNCF (Fret SNCF),2000s,Bo′Bo′,"1,435 mm",goods; numerous; standard-gauge,2,no,yes
+RS-030-030,SNCF BB 37000,BB37000; BB 437000; BB 37500; Prima 3U15,30,electric,France,SNCF (Fret SNCF),2000s,Bo′Bo′,"1,435 mm",goods; standard-gauge,2,no,yes
+RS-030-031,SNCF BB 47000,BB47000; BB 47001; BB 447000,30,electric,France,SNCF (tests); kept by Alstom,2000s,Bo′Bo′,1435 mm,one-off; standard-gauge,1,no,no
+RS-030-032,SNCF BB 27300,BB27300; BB 827300; Prima (Transilien),30,electric,France,SNCF (Transilien),2000s,Bo′Bo′,"1,435 mm",suburban; passenger; standard-gauge,2,no,yes
+RS-031-001,Imperial train aides-de-camp saloon No. 6,Voiture-salon des aides de camp n° 6; wagon salle à manger et salon des aides de camp,31,passenger car,France,Compagnie du Paris-Orléans,1850s,,,carriage; saloon; royal; dining; preserved; one-off,0,no,no
+RS-031-002,Est two-storey carriage (1867 exhibition),voiture à deux étages de l'Est; voiture de l'Est à impériale,31,passenger car,France,Compagnie de l'Est,,four-wheel (two axles),,carriage; four-wheel; suburban; first-class; second-class; third-class,0,no,no
+RS-031-003,Midi first-class carriage type AAz (1880 series),Midi AAz (1880),31,passenger car,France,Compagnie des chemins de fer du Midi,1880s,four-wheel (2 axles),,carriage; four-wheel; first-class; express; compartment,0,no,no
+RS-031-004,Midi first-class carriage type AAL,Midi AAL; voiture à coupés-lits,31,passenger car,France,Compagnie des chemins de fer du Midi,1880s,,,carriage; first-class; express; compartment,0,no,no
+RS-031-005,Midi second-class carriage type BB,Midi BB,31,passenger car,France,Compagnie des chemins de fer du Midi,1880s,four-wheel (2 axles),,carriage; four-wheel; second-class; express; compartment,0,no,no
+RS-031-006,Midi third-class carriage type CC,Midi CC,31,passenger car,France,Compagnie des chemins de fer du Midi,1880s,four-wheel (2 axles),,carriage; four-wheel; third-class; compartment; numerous,0,no,no
+RS-031-007,Double-deck (impériale) carriage B9 20303,voiture à impériale de banlieue; B9 20303,31,passenger car,France,Réseau de l'État,1890s,,,carriage; second-class; preserved,0,no,no
+RS-031-008,"Montpellier-Palavas two-axle carriage (Hérault railways, 1892)","voiture de Palavas; voitures à 2 essieux des Chemins de fer de l'Hérault; HBf 103, HBf 104, HBf 105, HBf 108",31,passenger car,France,Chemins de fer de l'Hérault,1890s,four-wheel (two axles),,carriage; four-wheel; preserved,0,no,no
+RS-031-009,Midi first-class carriage AAz 602 (1900 exhibition),AAz 602,31,passenger car,France,Compagnie des chemins de fer du Midi,,,,carriage; first-class; express; compartment,0,no,no
+RS-031-010,Ouest A7 first-class corridor carriage,voiture du Titanic; A7 Ouest,31,passenger car,France,Compagnie des Chemins de fer de l'Ouest,1890s,bogie; Pennsylvania-type bogies,standard gauge,carriage; bogie; first-class; corridor; compartment; express; standard-gauge; preserved,0,no,no
+RS-031-011,PLM second-class bogie carriage No. B-2.001,PLM B-2.001,31,passenger car,France,Paris-Lyon-Méditerranée (PLM),,bogie (8 wheels),,carriage; bogie; second-class; corridor; compartment,0,no,no
+RS-031-012,PLM third-class bogie carriage No. C-2.501,PLM C-2.501,31,passenger car,France,Paris-Lyon-Méditerranée (PLM),,bogie (8 wheels),,carriage; bogie; third-class; corridor; compartment,0,no,no
+RS-031-013,PLM first-class tourist carriage No. Af-981,PLM Af-981; voiture pour touristes,31,passenger car,France,Paris-Lyon-Méditerranée (PLM),,four-wheel (two axles),,carriage; four-wheel; first-class; compartment,0,no,no
+RS-031-014,"PLM first-class carriage with luxury and sleeping-saloon compartments, No. A4LSi-73",PLM A4LSi-73,31,passenger car,France,Paris-Lyon-Méditerranée (PLM),1900s,bogie (8 wheels),,carriage; bogie; first-class; sleeping; compartment,0,no,no
+RS-031-015,PLM sleeping-saloon No. 10,voiture lits-salon n° 10; salon n° 35 (SNCF); Ssmyfi 51; 80 87 97-90 794-2 Uas,31,passenger car,France,Paris-Lyon-Méditerranée (PLM),1900s,bogie (8 wheels),,carriage; bogie; saloon; sleeping; preserved,0,no,no
+RS-031-016,"Wagons-Lits dining car No. 2419 D (series 2403-2424), the Armistice carriage",wagon de l'Armistice; wagon de Rethondes; voiture-restaurant 2419 D; Compiègne Wagon,31,passenger car,France,Compagnie Internationale des Wagons-Lits,1910s,,,carriage; dining; preserved,0,no,no
+RS-031-017,"OCEM riveted all-steel carriage (OCEM RA, PLM first series)",OCEM RA; voiture OCEM à rivets apparents; B9 54645; C9 MYFI 54645,31,passenger car,France,PLM (Paris-Lyon-Méditerranée),1920s,bogie,standard gauge,carriage; bogie; express; preserved; standard-gauge; numerous,0,no,no
+RS-031-018,Nord all-steel express first-class carriage A8 (GL28 series),A8 130; Nord Rapide; série NORD GL28,31,passenger car,France,Compagnie du chemin de fer du Nord,1920s,"bogie (Pennsylvania type, 900 mm wheels)",,carriage; bogie; express; first-class; compartment; corridor; preserved,0,no,no
+RS-031-019,"Pullman saloon car, Flèche d'Or type",voiture-salon Pullman type Flèche d'Or; CIWL Pullman 4024; CIWL Pullman 4030; CIWL Pullman 4038,31,passenger car,France,Compagnie Internationale des Wagons-Lits (CIWL),1920s,bogie,standard gauge,carriage; bogie; saloon; preserved; standard-gauge,0,no,no
+RS-031-020,"Pullman saloon car, Côte d'Azur type",voiture-salon Pullman type Côte d'Azur; CIWL Pullman 4150; CIWL Pullman 4151; CIWL Pullman 4155; CIWL Pullman 4159; voiture du chef de corps,31,passenger car,France,Compagnie Internationale des Wagons-Lits (CIWL),1920s,bogie,standard gauge,carriage; bogie; saloon; preserved; standard-gauge,0,no,no
+RS-031-021,PLM 'Bacalan' third-class carriage (B11 37533),voiture Bacalan; B11 37533,31,passenger car,France,PLM (Paris-Lyon-Méditerranée),1930s,,,carriage; bogie; third-class; preserved; standard-gauge,0,no,no
+RS-031-022,État double-deck suburban carriage (Voiture État à 2 étages),voiture à étages État; Voiture État à 2 étages,31,passenger car,France,Chemins de fer de l'État,1930s,,,carriage; suburban; preserved,0,no,no
+RS-031-023,OCEM-FL carriage A8 of the État railway,OCEM FL; A8 myfi 50 87 1837 271-9,31,passenger car,France,Chemins de fer de l'État,1930s,bogie,standard gauge,carriage; bogie; preserved; standard-gauge,0,no,no
+RS-031-024,Est main-line mixed carriage with luggage space A3B4D (GL36 series),GL36; A3B4D; A3B4D Est,31,passenger car,France,Compagnie des Chemins de fer de l'Est,1930s,bogie (S2c type),,carriage; bogie; compartment; corridor; first-class; second-class; preserved,0,no,no
+RS-031-025,DEV AO steel main-line carriage,voiture DEV acier ordinaire; DEV 46; DEV courte; DEV longue,31,passenger car,France,SNCF,1940s,bogie,standard gauge,carriage; bogie; express; preserved; numerous; standard-gauge,0,no,no
+RS-031-026,Wagons-Lits sleeping car type YTb,voiture-lits type Y; CIWL YTb 3941,31,passenger car,France,Compagnie Internationale des Wagons-Lits (CIWL),1940s,"bogie (PP type, roller bearings, 960 mm wheels)",,carriage; bogie; sleeping; compartment; preserved,0,no,no
+RS-031-027,DEV Inox stainless-steel carriage,DEV Inox courte; DEV Inox longue; voiture inox SNCF,31,passenger car,France,SNCF,,,,carriage; express; compartment; numerous,0,no,no
+RS-031-028,SNCF air-conditioned restaurant car VRU DEV 62,VRU DEV 62; voiture-restaurant unifiée,31,passenger car,France,SNCF,1960s,,,carriage; dining; express; preserved,0,no,no
+RS-031-029,SNCF USI carriage (voiture unifiée de service intérieur),Unifiée de service intérieur; B10t USI; A4t4 USI; B4t5½,31,passenger car,France,SNCF,1960s,,,carriage; compartment; first-class; second-class; preserved; numerous,0,no,no
+RS-031-030,"SNCF Grand Confort carriage (A8u, A8tu)",Grand Confort; TEE Grand Confort; A8u; A8tu,31,passenger car,France,SNCF,1960s,,,carriage; express; first-class; compartment; open-saloon; preserved; numerous,0,no,no
+RS-031-031,SNCF Corail carriage,voiture VTU; voiture VU 75; VSE; Corail,31,passenger car,France,SNCF,1970s,,,carriage; express; compartment; open-saloon; first-class; second-class; numerous,0,no,no
+RS-031-032,VB2N double-deck suburban carriage (Voiture de banlieue à 2 niveaux),VB2N; VB 2N,31,passenger car,France,SNCF (Transilien),1970s,,,carriage; suburban; numerous,0,no,no

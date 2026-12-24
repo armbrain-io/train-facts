@@ -1,0 +1,171 @@
+
+## Checking (2026-12-24 16:57 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-29-check.csv. No record was removed.
+- Many of these figures come from Wikipedia; museum pages are used where found.
+
+## Calls and gaps by record
+
+- RS-029-001: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-001: The museum dates No. 33 to 1844, a year after the 1841-1843 span given for the 40 engines, so last_built is left empty.
+- RS-029-001: The 40 may include engines of other arrangements; the source does not split them.
+- RS-029-001: 17 ton: which ton is not stated, so no conversion.
+- RS-029-001: searched, none found: left or right side, front, cab, drawing
+- RS-029-001 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-002: The Science Museum page prints the maker as 'Derosne et Ciel' (a misspelling of Cail).
+- RS-029-002: The Musée des arts et métiers page dates its own object 1858 and says the Nord ordered engines in 1848; delivery year taken from the Science Museum.
+- RS-029-002: Later Nord Cramptons (134 to 163, 1853-1856) were by Cail and are not counted here.
+- RS-029-002: searched, none found: front, cab, drawing
+- RS-029-002 (pictures): No picture with clear reuse rights was found.
+- RS-029-002 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-003: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-003: Twelve more Cramptons bought second-hand from the PLM in 1869 are not counted.
+- RS-029-003: Wikipedia says No. 80 is still in working order; not repeated because no museum page confirming it was opened.
+- RS-029-003: searched, none found: left or right side, front, cab, drawing
+- RS-029-003 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-004: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-004: Wikipedia's Nord locomotive list gives 1855-57 instead of 1856-57 for this class; the class page's dates are used.
+- RS-029-004: searched, none found: side, front, three-quarter, cab, drawing
+- RS-029-004 (pictures): Commons search for Nord Engerth engines gave only two pages of a 1901 journal, whose class was not confirmed.
+- RS-029-005: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-005: The Nord locomotive list splits the class as 370-399 (1855, Schneider) and 360-369 (1857, Graffenstaden); the class page's dates are used.
+- RS-029-005: searched, none found: side, front, three-quarter, cab, drawing
+- RS-029-005 (pictures): Commons search for Nord Engerth engines gave only two pages of a 1901 journal, whose class was not confirmed.
+- RS-029-006: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-006: The first 25 were built as 0-8-4 Engerths; the class arrangement given is the 0-8-0 form.
+- RS-029-006: The infobox weight (46 t) is lower than its adhesive weight (about 52 t); the source does not explain it.
+- RS-029-006: searched, none found: front, cab, drawing
+- RS-029-006 (pictures): No picture with clear reuse rights was found.
+- RS-029-006 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-007: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-007: Retirement left empty: the page's date of the last withdrawal could not be copied as a literal quote (1967 indicated).
+- RS-029-007: No maker is named on the page.
+- RS-029-007: searched, none found: left or right side, front, cab, drawing
+- RS-029-007 (pictures): No picture with clear reuse rights was found.
+- RS-029-007 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-008: Filed under France: French maker, built for a railway on the French island of Réunion.
+- RS-029-008: The page prints weights as '11 t 600' (11 tonnes 600 kg).
+- RS-029-008: 'Charcoal briquettes' may be a translation of coal briquettes; kept as printed.
+- RS-029-008: searched, none found: left or right side, front, drawing
+- RS-029-008 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-009: The museum lists it as 211 and Wikipedia as 120 (UIC 1AA); it is shown in its 1899 state, so the leading wheels differ from the engine as built.
+- RS-029-009: English Wikipedia's page on the later Nord compounds dates No. 701 to 1884; the museum's 1885 is used.
+- RS-029-009: searched, none found: left or right side, front, cab, drawing
+- RS-029-009 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-010: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-010: The Nord locomotive list on English Wikipedia dates it 1887; the French class page says 1886.
+- RS-029-010: searched, none found: side, front, three-quarter, cab, drawing
+- RS-029-010 (pictures): No Commons picture found that names this type.
+- RS-029-011: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-011: No builder is named on the page.
+- RS-029-011: searched, none found: side, front, three-quarter, cab, drawing
+- RS-029-011 (pictures): No Commons picture found that names this type.
+- RS-029-012: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-012: The page contradicts itself: one sentence says placed in service in 1898, while the build dates run 1891 to 1898.
+- RS-029-012: searched, none found: left or right side, front, cab, drawing
+- RS-029-012 (pictures): No picture with clear reuse rights was found.
+- RS-029-012 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-013: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-013: Class page text and infobox say 1892-1893, but its own order table and the Nord list run to 1895.
+- RS-029-013: searched, none found: front, cab, drawing
+- RS-029-013 (pictures): No picture with clear reuse rights was found.
+- RS-029-013 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-014: It is steam-powered with electric drive; filed as steam.
+- RS-029-014: Two larger 1897 engines (8001, 8002) are a different design and are not included.
+- RS-029-014: The 600/750 HP figure is given for the dynamo, not power at the wheels; Wikipedia also gives 600 to 800 metric hp for the engine.
+- RS-029-014: searched, none found: front, cab, drawing
+- RS-029-014 (pictures): A second Commons drawing (1907 book) shows a different, later Heilmann engine and was left out.
+- RS-029-014 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-015: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-015: Page says SNCF numbers ran 230A 1 to 174 yet names 230 A 227 as the last in service; not resolved.
+- RS-029-015: A later tender variant held 15 m3 and 3 t.
+- RS-029-015: searched, none found: front, cab, drawing
+- RS-029-015 (pictures): No picture with clear reuse rights was found.
+- RS-029-015 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-016: Compiled mainly from Wikipedia where no museum, archive or journal page with the figures could be opened; specialist books it cites were not seen.
+- RS-029-016: number_built left empty: the running numbers C 61 to C 180 imply 120 but no source sentence says so.
+- RS-029-016: Page says these are four-cylinder compounds.
+- RS-029-016: searched, none found: left or right side, front, cab, drawing
+- RS-029-016 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-017: French Wikipedia read as a stored copy of 2025-04-09.
+- RS-029-017: The 880 ch figure is given in the source as a pulling effort in trials, an unclear use of units, so power is left empty.
+- RS-029-017: searched, none found: left or right side, front, cab, drawing
+- RS-029-017 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-018: The CFD page is a machine-like translation with scanning errors: '45.71' is read as 45.7 t ('1601' and '1551' are likewise loads of 160 t and 155 t); axle load 7.6 t times 6 agrees.
+- RS-029-018: 14 is counted from the running numbers 401-414.
+- RS-029-018: The page gives 1905 in one place and 1906 in another for Nos. 406-408.
+- RS-029-018: Checker: the delivery table gives 1901 as the construction year of No. 401, delivered in February 1902.
+- RS-029-018: searched, none found: left or right side, front, cab, drawing
+- RS-029-018 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-019: The number built of this type was not found, so the field is empty. Driving wheels 1 m and pressure 12.5 kg/cm2 are also on the owner's page.
+- RS-029-019: The owner notes that the boiler was replaced by a newly built one.
+- RS-029-019: searched, none found: front, cab, drawing
+- RS-029-019 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-020: The number originally built is not quoted by the source; only the 1938 count is given.
+- RS-029-020: The same notice gives 1.75 m driving wheels, a four-cylinder compound engine and a restored chocolate-brown livery.
+- RS-029-020: searched, none found: left or right side, front, drawing
+- RS-029-020 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-021: Power: the 1911 report and Wikipedia differ (about 2,000 hp against 2,160 CV); both kept.
+- RS-029-021: The Scientific American page has no printed date; its DOI shows the issue of 16 December 1911.
+- RS-029-021: The magazine's scanned text shows '6 feet 81;.4 inches' for the driving wheels, which is garbled, so it is not used.
+- RS-029-021: Water: the magazine gives 1,886 gallons, which conflicts with Wikipedia's tender figure and has no clear meaning, so it is not used.
+- RS-029-021: searched, none found: left or right side, front, cab, drawing
+- RS-029-021 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-022: French Wikipedia read as a stored copy of 2025-04-09.
+- RS-029-022: No sizes, weights or power were found on an allowed page, so those fields are empty.
+- RS-029-022: Checker: Wikipedia text dates the prototypes 1911 but its table gives 1913; the text is followed.
+- RS-029-022: searched, none found: left or right side, front, cab, drawing
+- RS-029-022 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-023: Top speed: Wikipedia does not say whether 70 km/h was a design or a service limit; labelled service.
+- RS-029-023: The length does not say engine only on the page; 11.75 m is read as the engine alone.
+- RS-029-023: Wikipedia is used because no better source with sizes was opened.
+- RS-029-023: searched, none found: front, cab, drawing
+- RS-029-023 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-024: Sources disagree on the number built: 289, 284, and 283 by the running numbers. The first two are kept.
+- RS-029-024: Wikipedia's box says built 1914–1921, but its text says deliveries ran to 1923, and the preserved engine is dated 1922 by the heritage register; the text is followed.
+- RS-029-024: Its '152 tons total' weight does not say whether the tender is included, so weight is left empty.
+- RS-029-024: The heritage register says 231 G 558 was modified in 1936 to raise its power; other pages place such changes later.
+- RS-029-024: searched, none found: left or right side, front, cab, drawing
+- RS-029-024 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-025: 18 is No. 51 plus the 17 copies. The notice also says at least 166 similar engines existed in France in the 1950s; that is not this railway's class.
+- RS-029-025: The notice gives 1.20 m wheels, 3 m wheelbase and 12 bar boiler pressure.
+- RS-029-025: The track gauge is not stated for the type itself, so the field is empty.
+- RS-029-025: searched, none found: left or right side, front, cab, drawing
+- RS-029-025 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-026: The heritage register gives weights as 9900 (engine) and 7600 (tender) in working order with no unit, so weight is left empty.
+- RS-029-026: The register's sizes are in centimetres (page heading 'Dimensions normalisées (en cm)').
+- RS-029-026: 90 is counted from the running numbers.
+- RS-029-026: Wikipedia names de Caso as designer of the whole class; the register names him for No. 3.1280.
+- RS-029-026: searched, none found: front, cab, drawing
+- RS-029-026 (pictures): No picture with clear reuse rights was found.
+- RS-029-026 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-027: French Wikipedia read as a stored copy of 2025-04-09.
+- RS-029-027: The words 'steam locomotive' are not in the short name quote; the page describes boiler, cylinders and coal.
+- RS-029-027: The page mentions 115 t without saying what it covers, so weight is empty.
+- RS-029-027: More engines of the type were built for the État railway; they are not in the count.
+- RS-029-027: searched, none found: front, cab, drawing
+- RS-029-027 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-028: French Wikipedia read as a stored copy of 2025-04-09.
+- RS-029-028: searched, none found: left or right side, front, cab, drawing
+- RS-029-028 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-029: The class is filed under France because it was built for the SNCF, though the makers were American and Canadian.
+- RS-029-029: Wikipedia's opening gives 1945 to 1974, but its text dates the last SNCF run to 19 October 1975; the text is followed.
+- RS-029-029: Praise for easy driving on the page has no named crew member, so crew_opinion is empty.
+- RS-029-029: searched, none found: left or right side, front, cab, drawing
+- RS-029-029 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-030: The length is read as engine and tender together; the page's cell does not say so.
+- RS-029-030: The museum list dates 241 P 16 to 1947, Wikipedia dates the class from May 1948; the class date is kept.
+- RS-029-030: The 241 P 17 owners' site (train35.fr) could not be opened.
+- RS-029-030: searched, none found: left or right side, front, cab, drawing
+- RS-029-030 (pictures): A 2008 photo of 241 P 9 between cranes was left out because the engine is hidden.
+- RS-029-030 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
+- RS-029-031: French Wikipedia read as a stored copy of 2025-04-09.
+- RS-029-031: The page's text gives 11.5 t of coal and its table 11.4 t; the table is used.
+- RS-029-031: The page also reports more than 4,000 ch at the drawbar in April 1946 trials.
+- RS-029-031: The scrapping year was missing from the stored page, so it is not given.
+- RS-029-031: searched, none found: side, front, three-quarter, cab, drawing
+- RS-029-031 (pictures): Commons has a drawing of a planned 242 and photos of 241-101 before its rebuilding; neither shows 242 A 1 as rebuilt.
+- RS-029-032: The Queensland Museum text says the engine was built by SACM in 1935 and altered by Corpet-Louvet after the war; Wikipedia gives a May 1949 build date and SACM as the starter. The 1949 date, which the Mulhouse museum list also gives, is used.
+- RS-029-032: The number built is 1, read from the single running number.
+- RS-029-032: searched, none found: left or right side, front, cab, drawing
+- RS-029-032 (pictures): Not every Commons file was looked at; at most two pictures kept per type.
