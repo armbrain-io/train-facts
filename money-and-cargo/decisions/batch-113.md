@@ -11,8 +11,8 @@
 - The World Bank prints dollars. The rows keep "$ (as printed)". Operating cost is its "Total Expenditures"; cost of living bonus, other charges and interest come on top. Net result is the deficit in Table 3. Table 1 prints slightly different railway deficits (2,011; 1,793; 4,560; 17,064; 12,370 thousand); both are given in each summary.
 - "_words" is set on the World Bank account rows because deficits are printed as "(d)" with no minus sign, and on the station foreman row because twelve hours is printed in words.
 - The Reserve Bank's 1938 and coal figures are averages per month and are labelled that way. Its 1961 bulletin prints year totals in rand for every year back to 1946, and the rows keep that. Its 1946 to 1950 rows were not used, to avoid two account rows for the same year.
-- The 1948 wages are quoted in rand by the 1963 speaker.
-- The 1963 railworker figure (R180) is higher than an artisan's R172 and may be a slip; it is kept and flagged.
+- The 1948 wages are quoted in R by the 1963 speaker. Currency is kept as "R (as printed)", and as "R'000 (as printed)" for the 1961 bulletin.
+- The 1963 railworker figure: one member says R180, another in the same debate says R69 a month before the rise and R80 after it. A third gives railworkers a 16 per cent rise, which fits R69 to R80. The check made R80 the amount and kept R180 as a conflicting figure.
 - The month is printed for drivers and shunters only; the same list goes on without repeating it. Summaries say so.
 - In the 1930 debate the speaker says "ton" for the Johannesburg coal rate; the Minister gives 81 pence per short ton of 2,000 pounds, which is the same 6s 9d.
 - A 1963 rate for "a 51b. tin of food" was left out: the weight is a typing slip. A 1963 rise in coal rates to Cape Town and Bloemfontein was left out because only the increase is printed.
@@ -32,3 +32,6 @@
 
 ## Gaps
 - One fare only, two rows for the 1970s, and no rates for maize, wool or fruit. No Afrikaans source with figures was found: the Reserve Bank tables are bilingual, and one search used Afrikaans words.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
