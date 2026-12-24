@@ -2192,6 +2192,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown artist, about 1849-1850, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fermata_capolinea_di_Siena_disposizione_cerimonia_inaugurale_1849.jpg>
   - Saved as: files/201-032-P1 (stories 201-032)
+- **Genova, facciata della stazione di Piazza Principe in giugno 2023.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Angelo G. Valle
+  - Credit line: Angelo G. Valle, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Genova,_facciata_della_stazione_di_Piazza_Principe_in_giugno_2023.jpg>
+  - Saved as: files/201-033-P1 (stories 201-033)
 - **Modane - une des perforatrices qui servit au percement du tunnel du Mont Cenis - btv1b9054162c.jpg**
   - License: Public domain
   - Rights holder: Agence Meurisse
@@ -2216,6 +2222,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Print by Franz Wenzel Schwarz, photo by Lalupa, edited by F l a n k e r, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Napoli_Castel_Nuovo_museo_civico_-_ingresso_di_Garibaldi_a_Napoli_-_Wenzel_bis.jpg>
   - Saved as: files/201-035-P1 (stories 201-035)
+- **Piacenza staz ferr facciata.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Arbalete
+  - Credit line: Arbalete, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Piacenza_staz_ferr_facciata.JPG>
+  - Saved as: files/201-036-P1 (stories 201-036)
 - **Semmeringbahn Bauzeit.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2398,10 +2410,22 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Saved as: files/203-025-P2 (stories 203-025)
 - **König Franz Joseph I. eröffnet die Földalatti - 1896.jpg**
   - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Unknown author, 1896, Hungarian Electronic Library, via Wikimedia Commons
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:K%C3%B6nig_Franz_Joseph_I._er%C3%B6ffnet_die_F%C3%B6ldalatti_-_1896.jpg>
-  - Saved as: files/203-041-P1 (stories 203-041)
+  - Saved as: files/203-040-P1 (stories 203-040, 203-041)
+- **Vasút Gizella tér Vörösmarty 1896-17 Klösz György.JPG**
+  - License: Public domain
+  - Rights holder: György Klösz
+  - Credit line: György Klösz, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vas%C3%BAt_Gizella_t%C3%A9r_V%C3%B6r%C3%B6smarty_1896-17_Kl%C3%B6sz_Gy%C3%B6rgy.JPG>
+  - Saved as: files/203-040-P2 (stories 203-040)
+- **1896-17 vasút Aréna út Klösz György 2.JPG**
+  - License: Public domain
+  - Rights holder: György Klösz
+  - Credit line: György Klösz, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1896-17_vas%C3%BAt_Ar%C3%A9na_%C3%BAt_Kl%C3%B6sz_Gy%C3%B6rgy_2.JPG>
+  - Saved as: files/203-040-P3 (stories 203-040)
 - **https://www.rijksmuseum.nl/en/collection/RP-F-F12052**
   - License: Public domain (Public Domain Mark 1.0)
   - Rights holder: None (public domain)
@@ -2432,6 +2456,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tangopaso, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:CFBS_130T_plaque-tournante_le_Crotoy.jpg>
   - Saved as: files/204-014-P2 (stories 204-014)
+- **Plan der projectirten eisenbahn zwischen Düsseldorf und Elberfeld - von Pickel - btv1b53102982s.jpg**
+  - License: Public domain
+  - Rights holder: Pickel (cartographer)
+  - Credit line: Pickel (cartographer), BnF/Gallica, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Plan_der_projectirten_eisenbahn_zwischen_D%C3%BCsseldorf_und_Elberfeld_-_von_Pickel_-_btv1b53102982s.jpg>
+  - Saved as: files/204-019-P1 (stories 204-019)
+- **Bahnhof Wuppertal-Elberfeld (24929571022).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: onnola
+  - Credit line: onnola, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Wuppertal-Elberfeld_(24929571022).jpg>
+  - Saved as: files/204-019-P2 (stories 204-019)
+- **Bahnhof-Duesseldorf-Gerresheim-06.jpg**
+  - License: Public domain
+  - Rights holder: wnwtal
+  - Credit line: wnwtal, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof-Duesseldorf-Gerresheim-06.jpg>
+  - Saved as: files/204-019-P3 (stories 204-019)
 - **Konec ozubnice před zastávkou Kořenov.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Lukáš Kalista
@@ -2486,6 +2528,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Isiwal, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Waldneukirchen_Steyrtalbahn_Bahnhof_Gr%C3%BCnburg_2015.jpg>
   - Saved as: files/204-040-P1 (stories 204-040)
+- **Stazione di Roma Termini - Interno atrio FV Bianchi.jpg**
+  - License: Public domain
+  - Rights holder: Ferrovie dello Stato
+  - Credit line: Ferrovie dello Stato, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Roma_Termini_-_Interno_atrio_FV_Bianchi.jpg>
+  - Saved as: files/205-001-P1 (stories 205-001, 205-002)
+- **Stazione di Roma Termini - FV Bianchi - Planimetria.jpg**
+  - License: Public domain
+  - Rights holder: Ferrovie dello Stato
+  - Credit line: Ferrovie dello Stato, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Roma_Termini_-_FV_Bianchi_-_Planimetria.jpg>
+  - Saved as: files/205-002-P2 (stories 205-002)
 - **Milite Ignoto 1921 - Treno.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2504,6 +2558,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Leif Jørgensen, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:KS_587_at_Remise_3_01.jpg>
   - Saved as: files/205-008-P2 (stories 205-008)
+- **Panevėžys Narrow-gauge Railway Station, 1916.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Panev%C4%97%C5%BEys_Narrow-gauge_Railway_Station,_1916.jpg>
+  - Saved as: files/205-010-P1 (stories 205-010)
+- **Panevėžys, siauruko stotelė.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Vilensija
+  - Credit line: Vilensija, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Panev%C4%97%C5%BEys,_siauruko_stotel%C4%97.JPG>
+  - Saved as: files/205-010-P2 (stories 205-010)
 - **Gare de Walcourt 1.JPG**
   - License: CC0
   - Rights holder: Mini1300
@@ -2558,6 +2624,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: simon tunstall, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:P8_2455_at_Weizen_on_the_Wutachtalbahn_-_panoramio.jpg>
   - Saved as: files/205-020-P2 (stories 205-020)
+- **Triebwagen Härtsfeldbahn.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ulrich Klumpp
+  - Credit line: Ulrich Klumpp, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Triebwagen_H%C3%A4rtsfeldbahn.jpg>
+  - Saved as: files/205-022-P1 (stories 205-022)
+- **Verein Härtsfeld-Museumsbahn e.V. Neresheim.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Frank Nowotny
+  - Credit line: Frank Nowotny, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Verein_H%C3%A4rtsfeld-Museumsbahn_e.V._Neresheim.jpg>
+  - Saved as: files/205-022-P2 (stories 205-022)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -2828,6 +2906,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: RegionalQueenslander, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Archer_Park_Rail_Museum_4.jpg>
   - Saved as: files/213-017-P2 (stories 213-017)
+- **Horonai Railway.JPG**
+  - License: Public domain
+  - Rights holder: Imperial Household Ministry (Japan)
+  - Credit line: Imperial Household Ministry (Japan), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway.JPG>
+  - Saved as: files/213-019-P1 (stories 213-019, 56-012)
+- **Sapporo Station of Horonai Railway.JPG**
+  - License: Public domain
+  - Rights holder: Imperial Household Ministry (Japan)
+  - Credit line: Imperial Household Ministry (Japan), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sapporo_Station_of_Horonai_Railway.JPG>
+  - Saved as: files/213-019-P2 (stories 213-019)
+- **Horonai Railway Class 7101 steam locomotive 'Benkei' at the Railway Museum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: 掬茶
+  - Credit line: 掬茶, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway_Class_7101_steam_locomotive_'Benkei'_at_the_Railway_Museum.jpg>
+  - Saved as: files/213-019-P3 (stories 213-019)
 - **Fairfield railway station Platform 2 building (20 September 2024).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: PEPSI697
@@ -3428,12 +3524,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: © DAJF / Wikimedia Commons / CC BY-SA 3.0
   - Page: <https://commons.wikimedia.org/wiki/File:Edmund_Morel_grave_Yokohama_20061104.JPG>
   - Saved as: files/56-007-P2 (stories 56-007)
-- **Horonai Railway.JPG**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Imperial Household Ministry, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway.JPG>
-  - Saved as: files/56-012-P1 (stories 56-012)
 - **JR Maiko Station.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: KishujiRapid
