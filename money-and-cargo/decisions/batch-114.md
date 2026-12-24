@@ -11,14 +11,13 @@
 - Kazakhstan: the report prints 1992 results in tenge although tenge began in November 1993; kept as printed. The 1990 and 1991 columns are outside this batch's years.
 - Almaty corridor rates: the table gives no load size and no year, so both are empty. A cotton wagon to Moscow at up to US$5,000 was left out: one page calls it an upper level, the other names no country. A container from Tajikistan at US$400 or US$3,000 was left out: the page does not name the mode.
 - Armenia 1995: the account row uses the column marked actual. Later columns are projections and are not used. Transport wages cover the whole sector, so the railroad is empty.
-- Armenia 2005: tons come from Table B-3, revenue from Table B-7. Both are forecast tables that open with past years. Revenue is used only for cargo lines with the same name in both tables; the "other goods" lines are grouped differently. Fertilizer is printed "chemical and mine fertilizer".
-- Uzbekistan: only oil and oil products are used from the results table. Fertilizer and car baselines include road haulage. The baseline, taxi fare and minimum wage have no year.
+- Armenia 2000 and 2005: the checker removed every row taken from Tables B-3, B-4 and B-7, because their titles say forecast and the pages do not mark a year as actual. One row stays (ore, 2005), now taken from the report's text on PDF page 29.
+- Uzbekistan: the oil tank cost was removed by the checker; it is the calculated baseline of a project target table. The taxi fare and minimum wage have no year; the taxi fare is an everyday road price, not a rail fare.
 - Russia: currency is kept as "Rb billion (as printed)". The build script's list of money words knows neither "Rb" nor "dram", so the checker line for these tables is a sentence from page 37 (rouble bonds) or page 102 (Drams). The currency facts themselves quote "Rb billion" and "dram".
 - Everyday prices are few: no source here lists food prices.
 
 ## Totals checked
 - Kazakhstan 1993 cargo adds to 218.4. Revenue less expenses equals profit in 1992 and 1993.
-- Armenia: 2000 and 2005 tons add up in every group. 2005 revenue: imports add to 4,054 against 4,053 printed; everything else adds up.
 - Ukraine: all five years add up exactly (350, 343, 339, 322, 313).
 - Russia: revenue less operating expenses does not equal net income because the table leaves out other items. The page reader gave the 2013 net income as 9; the page prints 94.
 
@@ -29,3 +28,6 @@
 
 ## Gaps
 - No Russian rates, fares or wages; nothing for Georgia, Azerbaijan, the Baltic states, Moldova, Kyrgyzstan or Turkmenistan. No seasonal figures.
+
+## After the check
+- 76 records kept, 16 removed (forecast and baseline figures are not real records). `tools/build.py` must not be rerun for this batch from the old data file.
