@@ -1,0 +1,12 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-116-001,Cameroon,,1960,fuel,diesel oil (Gasöl),16,CFA francs,other: litre,"Diesel oil cost 16 CFA francs a litre wholesale in Douala, Cameroon, in 1960 (average)."
+COST-116-002,Cameroon,,1965,fuel,diesel oil (Gasöl),22.59,CFA francs,other: litre,"Diesel oil cost 22.59 CFA francs a litre wholesale in Douala, Cameroon, in 1965 (average)."
+COST-116-003,Cameroon,,1969,fuel,diesel oil (Gasöl),24.00,CFA francs,other: litre,"Diesel oil cost 24.00 CFA francs a litre wholesale in Douala, Cameroon, in February 1969."
+COST-116-004,Cameroon,,1969,everyday price,"bread (Brot, Baguette)",100,CFA francs,other: kilogram,"Bread, baguette cost 100 CFA francs a kilogram in shops in Yaounde, Cameroon, in June 1969."
+COST-116-005,Cameroon,,1969,everyday price,"beef fillet (Rindfleisch, Filet)",660,CFA francs,other: kilogram,"Beef, fillet cost 660 CFA francs a kilogram in shops in Yaounde, Cameroon, in June 1969."
+COST-116-006,Cameroon,,1969,everyday price,"local egg (Eier, inländisch)",25.0,CFA francs,other: piece,"Eggs, domestic cost 25.0 CFA francs a piece in shops in Yaounde, Cameroon, in June 1969."
+COST-116-007,Togo,,1959,everyday price,white bread (Weißbrot),50,CFA francs,other: kilogram,"White bread cost 50 CFA francs a kilogram in shops in Lome, Togo, in 1959."
+COST-116-008,Togo,,1967,everyday price,white bread (Weißbrot),75,CFA francs,other: kilogram,"White bread cost 75 CFA francs a kilogram in shops in Lome, Togo, in 1967 (average of January to October)."
+COST-116-009,Togo,,1967,everyday price,rice (Reis),53,CFA francs,other: 500 grams,"Rice cost 53 CFA francs for 500 grams in shops in Lome, Togo, in 1967 (average of January to October)."
+COST-116-010,Togo,,1959,everyday price,lamp oil (Petroleum),26,CFA francs,other: litre,"Kerosene cost 26 CFA francs a litre in shops in Lome, Togo, in 1959."
+COST-116-011,Togo,,1967,everyday price,lamp oil (Petroleum),21,CFA francs,other: litre,"Kerosene cost 21 CFA francs a litre in shops in Lome, Togo, in 1967 (average of January to October)."
