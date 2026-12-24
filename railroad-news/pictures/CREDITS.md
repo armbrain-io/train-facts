@@ -3079,7 +3079,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: State Government Photographer
   - Credit line: State Government Photographer, History Trust of South Australia, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Mr_Noel_Webb_speaking_to_a_crowd_at_Port_Elliot_railway_station(GN00748).jpg>
-  - Saved as: files/213-012-P1 (stories 213-012)
+  - Saved as: files/213-012-P1 (stories 213-012, 64-002)
 - **Victor Harbor SA Horse Tram.jpg**
   - License: CC BY 2.0
   - Rights holder: Adam Jenkins
@@ -5696,6 +5696,102 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tyrrell Photographic Collection, Powerhouse Museum, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Redfern_Station,_NSW,_1900.jpg>
   - Saved as: files/62-008-P1 (stories 62-008)
+- **Arhs campbelltown camden.jpg**
+  - License: Public domain
+  - Rights holder: Commissioner Geoff
+  - Credit line: Commissioner Geoff, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arhs_campbelltown_camden.jpg>
+  - Saved as: files/62-013-P1 (stories 62-013)
+- **Albert Bridge, Brisbane 4.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Chris Olszewski
+  - Credit line: Chris Olszewski, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Albert_Bridge,_Brisbane_4.jpg>
+  - Saved as: files/63-006-P1 (stories 63-006)
+- **Queensland State Archives 3384 Building Stoney Creek Bridge for the Cairns to Kuranda Railway 1890.png**
+  - License: Public domain
+  - Rights holder: Queensland State Public Relations Bureau, Photographic Unit (Queensland State Archives)
+  - Credit line: Queensland State Public Relations Bureau, Photographic Unit (Queensland State Archives), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_3384_Building_Stoney_Creek_Bridge_for_the_Cairns_to_Kuranda_Railway_1890.png>
+  - Saved as: files/63-009-P1 (stories 63-009, 63-014)
+- **Queensland State Archives 2216 Surprise Creek Bridge CairnsHerberton Railway 1897.png**
+  - License: Public domain
+  - Rights holder: Queensland Lands Department, Photographic Branch (Queensland State Archives)
+  - Credit line: Queensland Lands Department, Photographic Branch (Queensland State Archives), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_2216_Surprise_Creek_Bridge_CairnsHerberton_Railway_1897.png>
+  - Saved as: files/63-009-P2 (stories 63-009, 63-014)
+- **Kuranda railway station, 2015 (02).JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bahnfrend
+  - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kuranda_railway_station,_2015_(02).JPG>
+  - Saved as: files/63-014-P3 (stories 63-014)
+- **StateLibQld 1 138039 Stanley Street, Brisbane, 1904.jpg**
+  - License: Public domain
+  - Rights holder: Poul C. Poulsen (State Library of Queensland)
+  - Credit line: Poul C. Poulsen (State Library of Queensland), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_138039_Stanley_Street,_Brisbane,_1904.jpg>
+  - Saved as: files/63-017-P1 (stories 63-017)
+- **First train crossing the River Torrens, Adelaide (H Glover sketch, 1856).jpg**
+  - License: Public domain
+  - Rights holder: H. Glover
+  - Credit line: H. Glover, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_train_crossing_the_River_Torrens,_Adelaide_(H_Glover_sketch,_1856).jpg>
+  - Saved as: files/64-001-P1 (stories 64-001)
+- **New Port Adelaide Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Thebusofdoom
+  - Credit line: Thebusofdoom, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:New_Port_Adelaide_Station.jpg>
+  - Saved as: files/64-001-P2 (stories 64-001)
+- **Kapunda railway station ca 1907 (SLSA B-37733).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (State Library of South Australia B-37733)
+  - Credit line: Unknown author (State Library of South Australia B-37733), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kapunda_railway_station_ca_1907_(SLSA_B-37733).jpg>
+  - Saved as: files/64-003-P1 (stories 64-003)
+- **Former railway station, Nairne.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Marionlad
+  - Credit line: Marionlad, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Former_railway_station,_Nairne.JPG>
+  - Saved as: files/64-005-P1 (stories 64-005)
+- **Blackwood Station.jpeg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Trainadelaide2000
+  - Credit line: Trainadelaide2000, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Blackwood_Station.jpeg>
+  - Saved as: files/64-005-P2 (stories 64-005)
+- **Bordertown Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Radz boy
+  - Credit line: Radz boy, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bordertown_Railway_Station.jpg>
+  - Saved as: files/64-006-P1 (stories 64-006)
+- **Tram in Victoria Square, Adelaide in 1911.jpg**
+  - License: CC0
+  - Rights holder: State Library of South Australia
+  - Credit line: State Library of South Australia, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tram_in_Victoria_Square,_Adelaide_in_1911.jpg>
+  - Saved as: files/64-009-P1 (stories 64-009)
+- **Arrival of first train at Alice Springs, 6 August 1929.tiff** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Stan Cawood
+  - Credit line: Stan Cawood, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arrival_of_first_train_at_Alice_Springs,_6_August_1929.tiff>
+  - Saved as: files/64-019-P1 (stories 64-019)
+- **The Ghan, Alice Springs, 2015 (09).JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bahnfrend
+  - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Ghan,_Alice_Springs,_2015_(09).JPG>
+  - Saved as: files/64-019-P2 (stories 64-019)
+- **Don Rhodes Goldsworthy Mining 2, 2012 (2).JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Bahnfrend
+  - Credit line: Bahnfrend, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Don_Rhodes_Goldsworthy_Mining_2,_2012_(2).JPG>
+  - Saved as: files/64-024-P1 (stories 64-024)
 - **Railway workers in front of the locomotive used for the 1901 royal visit ATLIB 141467.png**
   - License: Public domain
   - Rights holder: None (public domain)
