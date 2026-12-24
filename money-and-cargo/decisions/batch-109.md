@@ -37,3 +37,11 @@
 
 - Nothing was found for the 1850s, and only one cotton figure for 1860.
 - No cattle rate or cattle shipment was found in the pages read.
+
+## Independent check
+
+- The other figures were read again on the scans and all numbers matched. The changes are in batch-109-check.csv.
+- The 1892 railroad commission report (archive.org, `annualreport00texagoog`) is a Google scan hosted openly on archive.org, with Google's usage notice on its first leaf. It is used: the dataset bars only HathiTrust copies (marked "Original from" a library), because HathiTrust refuses this browser. The checker first removed its 17 rows; they were restored and checked again.
+
+## After the check
+- 90 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
