@@ -1,0 +1,7 @@
+link,place,what it may hold,why it matters
+https://www.data.gouv.fr/datasets/remuneration-annuelle-brute-des-agents-sncf-par-metier,France,"SNCF gross yearly pay by job at start, middle and end of career, 2012-2015 (small CSV and JSON files)",Pay by job for a whole national railway; the values are not shown on the page itself
+https://www.data.gouv.fr/datasets/remuneration-mensuelle-moyenne-brute-des-agents-sncf-par-qualification,France,SNCF average gross monthly pay by grade,Companion file to the one above; not opened
+https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/adhocs/14711annualsurveyofhoursandearningsestimatesofmedianannualearningsforoccupationsintherailsector2011,Britain,"Spreadsheet of median yearly pay in 2011 for train and tram drivers, rail travel assistants, track workers and other rail jobs",Fills the 2010s for Britain; needs a spreadsheet reader
+https://nmb.gov/NMB_Application/wp-content/uploads/2025/05/PEB-219-Report.pdf,United States,"1991 emergency board report; wage findings start about page 61, not read",Pay by craft around 1990
+https://www150.statcan.gc.ca/n1/pub/52-216-x/52-216-x1997000-eng.pdf,Canada,Same employment chapter as the 1998 book for 1997 (also 1995 and 1996 in French),Yearly run of pay by job group in the 1990s
+https://stat.gov.pl/cps/rde/xbcr/gus/ls_structure_of_wages_10_2010.pdf,Poland,"National pay survey for October 2010, tables by occupation in the later pages",May list train drivers and conductors
