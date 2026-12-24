@@ -1,0 +1,20 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-108-001,Canada,All steam railways in Canada,1914,ties,cedar ties,43.9,Canadian cents,other: tie,A cedar tie cost 43.9 cents on average in 1914. Ties laid in new lines are not counted.
+COST-108-002,Canada,All steam railways in Canada,1907,ties,oak ties,51.8,Canadian cents,other: tie,An oak tie cost 51.8 cents on average in 1907.
+COST-108-003,Canada,All steam railways in Canada,1914,ties,oak ties,71.3,Canadian cents,other: tie,An oak tie cost 71.3 cents on average in 1914. Ties laid in new lines are not counted.
+COST-108-004,Canada,All steam railways in Canada,1914,ties,hemlock ties,39.6,Canadian cents,other: tie,A hemlock tie cost 39.6 cents on average in 1914. Ties laid in new lines are not counted.
+COST-108-005,Canada,All steam railways in Canada,1914,ties,chestnut ties,65.6,Canadian cents,other: tie,A chestnut tie cost 65.6 cents on average in 1914. Ties laid in new lines are not counted.
+COST-108-006,Canada,All steam railways in Canada,1914,ties,tamarack ties,55.3,Canadian cents,other: tie,A tamarack tie cost 55.3 cents on average in 1914. Ties laid in new lines are not counted.
+COST-108-007,Canada,All steam railways in Canada,1914,ties,treated ties,47.6,Canadian cents,other: tie,A treated tie cost 47.6 cents on average in 1914. Ties laid in new lines are not counted. The same table gives 85.6 cents for 1913.
+COST-108-008,Canada,All steam railways in Canada,1907,ties,"ties, average of all kinds",36.7,Canadian cents,other: tie,A tie of any kind cost 36.7 cents on average in 1907.
+COST-108-009,Canada,All steam railways in Canada,1914,ties,"ties, average of all kinds",49.7,Canadian cents,other: tie,A tie of any kind cost 49.7 cents on average in 1914. Ties laid in new lines are not counted.
+COST-108-010,Canada,All steam railways in Canada,1914,fuel,"fuel for locomotives, average",3.12,Canadian dollars,ton,"Engine fuel cost $3.12 a ton on average in 1914. Coal, wood, oil and charcoal are counted together as tons."
+COST-108-011,Canada,All steam railways in Canada,1913,fuel,"fuel for locomotives, average",3.07,Canadian dollars,ton,Engine fuel cost $3.07 a ton on average in 1913.
+COST-108-012,Canada,All steam railways in Canada,1914,fuel,fuel for freight locomotives,25.64,Canadian dollars,other: 100 miles,"Fuel for a freight locomotive cost $25.64 for every 100 miles in 1914, against $19.61 in 1907."
+COST-108-013,Canada,All steam railways in Canada,1914,fuel,fuel for passenger locomotives,14.96,Canadian dollars,other: 100 miles,"Fuel for a passenger locomotive cost $14.96 for every 100 miles in 1914, against $12.29 in 1907."
+COST-108-014,Canada,All steam railways in Canada,1914,water,water for road locomotives,1311156,Canadian dollars,year,"Water for road engines cost $1,311,156 in the year to June 30, 1914. Yard engines are a separate line."
+COST-108-015,Canada,All steam railways in Canada,1914,taxes,railway taxes in Ontario,1017667.23,Canadian dollars,year,"Railways paid $1,017,667.23 in provincial and municipal taxes in Ontario in 1914."
+COST-108-016,Canada,All steam railways in Canada,1914,taxes,railway taxes in Quebec,633346.56,Canadian dollars,year,"Railways paid $633,346.56 in provincial and municipal taxes in Quebec in 1914."
+COST-108-017,Canada,All steam railways in Canada,1914,taxes,railway taxes in British Columbia,310588.22,Canadian dollars,year,"Railways paid $310,588.22 in provincial and municipal taxes in British Columbia in 1914."
+COST-108-018,Canada,All steam railways in Canada,1914,taxes,railway taxes in Prince Edward Island,100.00,Canadian dollars,year,"Railways paid $100.00 in provincial tax on Prince Edward Island in 1914, and the municipal column is blank."
+COST-108-019,Canada,All steam railways in Canada,1914,taxes,all railway taxes,2822774.35,Canadian dollars,year,"Railways operating in Canada paid $2,822,774.35 in taxes during 1914. The total includes $355,525.89 listed as outside Canada. The income account on page xxiii prints $2,786,331.76 for taxes."
