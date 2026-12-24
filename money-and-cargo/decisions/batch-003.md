@@ -33,3 +33,11 @@
 `tools/build.py` must not be rerun for this batch from the old data file once the checker has made fixes.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Recheck under the tightened quote rules
+- Every cited page was opened again. No printed amount, year or quantity had to change.
+- Fares on the Michigan Central table: currency and per_unit are now empty, because the fare columns print neither.
+- Michigan Central table rates: rate_kind is now empty, because the page does not say published, paid or average.
+- Pennsylvania Railroad wood: kind is now empty, because the page does not say the wood was fuel.
+- Animals are counted as "other: number", because the page prints "No."
+- The Michigan Central and Tennessee pages never print the country in the pages read, so those country quotes name an American state.
