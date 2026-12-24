@@ -1340,18 +1340,96 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: S. A. Howland, Steamboat Disasters and Railroad Accidents in the United States, 1840, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Suffolk_accident.jpg>
   - Saved as: files/19-002-P1 (stories 19-002)
+- **Daddylonglegs poster.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Daddylonglegs_poster.jpg>
+  - Saved as: files/191-018-P1 (stories 191-018, 191-020)
+- **Pier for daddylonglegs.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pier_for_daddylonglegs.jpg>
+  - Saved as: files/191-018-P2 (stories 191-018, 191-020)
+- **Steam locomotive of Glyn Valley Tramway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_of_Glyn_Valley_Tramway.jpg>
+  - Saved as: files/191-040-P1 (stories 191-040)
+- **Island Line 483008 at Shanklin Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Andrew Bowden
+  - Credit line: Andrew Bowden, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Island_Line_483008_at_Shanklin_Station.jpg>
+  - Saved as: files/192-015-P1 (stories 192-015)
+- **Brading station geograph-3269034-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Brading station, 1985 / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Brading_station_geograph-3269034-by-Ben-Brooksbank.jpg>
+  - Saved as: files/192-015-P2 (stories 192-015, 192-017)
+- **Watchingwellhalt old station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Peter Facey
+  - Credit line: Peter Facey / Private house named Watchingwell Station / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Watchingwellhalt_old_station.jpg>
+  - Saved as: files/192-018-P1 (stories 192-018)
 - **McAdam New Brunswick Train Station07.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: WayneRay, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:McAdam_New_Brunswick_Train_Station07.jpg>
   - Saved as: files/192-028-P1 (stories 192-028)
+- **Oxenhope Midland Railway No. 43924, September 2019.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Richard Szwejkowski
+  - Credit line: Richard Szwejkowski, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oxenhope_Midland_Railway_No._43924,_September_2019.jpg>
+  - Saved as: files/192-030-P1 (stories 192-030, 192-031)
+- **Railbus at Haworth Station – 1968 - geograph.org.uk - 6836448.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Alan Murray-Rust
+  - Credit line: Railbus at Haworth Station – 1968 by Alan Murray-Rust, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railbus_at_Haworth_Station_%E2%80%93_1968_-_geograph.org.uk_-_6836448.jpg>
+  - Saved as: files/192-031-P1 (stories 192-031)
+- **Great Orme Tramway No 5 (9497847042).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Peter Broster
+  - Credit line: Peter Broster, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Great_Orme_Tramway_No_5_(9497847042).jpg>
+  - Saved as: files/192-032-P1 (stories 192-032)
+- **Boscarne Junction Well Tanks 30587 and 30585.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Geof Sheppard
+  - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Boscarne_Junction_Well_Tanks_30587_and_30585.jpg>
+  - Saved as: files/192-035-P1 (stories 192-035)
+- **Cheddleton station, south end geograph-2761119-by-Stephen-Craven.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Stephen Craven
+  - Credit line: Stephen Craven / Cheddleton station, south end / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cheddleton_station,_south_end_geograph-2761119-by-Stephen-Craven.jpg>
+  - Saved as: files/192-036-P1 (stories 192-036)
 - **Typhoon departs Dungeness on The Romney, Hythe and Dymchurch Railway in April 1996.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: The Basingstoker
   - Credit line: The Basingstoker (slide by Terry Foulger), CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Typhoon_departs_Dungeness_on_The_Romney,_Hythe_and_Dymchurch_Railway_in_April_1996.jpg>
   - Saved as: files/193-007-P1 (stories 193-007)
+- **Haverthwaite Steam Railway loco arriving at Lakeside Windermere - geograph.org.uk - 290826.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Alan Pennington
+  - Credit line: Alan Pennington / Haverthwaite Steam Railway loco arriving at Lakeside Windermere / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Haverthwaite_Steam_Railway_loco_arriving_at_Lakeside_Windermere_-_geograph.org.uk_-_290826.jpg>
+  - Saved as: files/193-012-P1 (stories 193-012, 193-014)
+- **SNAHR-train-view.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Timothy Titus
+  - Credit line: Timothy Titus, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SNAHR-train-view.jpg>
+  - Saved as: files/193-021-P1 (stories 193-021)
 - **London County Council car number 106.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: David Ingham
