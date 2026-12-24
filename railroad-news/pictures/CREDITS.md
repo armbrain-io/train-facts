@@ -6986,6 +6986,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: MBH, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Varshavsky_Rail_Terminal_(Saint_Petersburg)_28.jpg>
   - Saved as: files/72-003-P1 (stories 72-003)
+- **Icebreaker Baikal 1911.jpg**
+  - License: Public domain
+  - Rights holder: Michael Myers Shoemaker
+  - Credit line: Michael Myers Shoemaker, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Icebreaker_Baikal_1911.jpg>
+  - Saved as: files/72-007-P1 (stories 72-007)
 - **Дом начальника станции Астапово.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Glukovarenik
@@ -7052,6 +7058,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rowe & Co., Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Old_Rangoon_Central_Railways.JPG>
   - Saved as: files/75-015-P2 (stories 75-015)
+- **Manila Railway 1909 postcard.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Manila_Railway_1909_postcard.jpg>
+  - Saved as: files/75-025-P1 (stories 75-025)
+- **Manila Dagupan Railway Borrecon.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: J. Stuart, ETH Zurich
+  - Credit line: J. Stuart, ETH Zurich, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Manila_Dagupan_Railway_Borrecon.jpg>
+  - Saved as: files/75-025-P2 (stories 75-025)
 - **Opening van Halte Tanggoeng bij Semarang, KITLV 3224.tiff**
   - License: CC BY 4.0
   - Rights holder: Woodbury & Page, Leiden University Libraries (KITLV)
@@ -7172,6 +7190,96 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Nizzan Cohen, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tel_Aviv_Light_Rail_01.jpg>
   - Saved as: files/77-006-P3 (stories 77-006)
+- **Jerusalem (El-Kouds), approach to the city. Railway station of Jerusalem LOC matpc.00844.jpg**
+  - License: Public domain
+  - Rights holder: Matson Collection, Library of Congress
+  - Credit line: Matson Collection, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jerusalem_(El-Kouds),_approach_to_the_city._Railway_station_of_Jerusalem_LOC_matpc.00844.jpg>
+  - Saved as: files/77-007-P1 (stories 77-007)
+- **Sur la ligne de Jérusalem. — Train de voyageurs. D'après une photographie de M. Jules Calas.jpg**
+  - License: Public domain
+  - Rights holder: Théophile Calas (author), Jules Calas (photograph)
+  - Credit line: Théophile Calas (author), Jules Calas (photograph), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sur_la_ligne_de_Jérusalem._—_Train_de_voyageurs._D'après_une_photographie_de_M._Jules_Calas.jpg>
+  - Saved as: files/77-007-P2 (stories 77-007)
+- **Historic Sirkeci train station (15767554907).jpg**
+  - License: CC BY 2.0
+  - Rights holder: shankar s.
+  - Credit line: shankar s., CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Historic_Sirkeci_train_station_(15767554907).jpg>
+  - Saved as: files/77-009-P1 (stories 77-009)
+- **Sirkeci-station Orient Express.JPG**
+  - License: Public domain
+  - Rights holder: Briain
+  - Credit line: Briain, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sirkeci-station_Orient_Express.JPG>
+  - Saved as: files/77-009-P2 (stories 77-009)
+- **Bahnhofsfront-Istanbul-Sirkeci retouched.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Martin Dürrschnabel and Dha
+  - Credit line: Martin Dürrschnabel and Dha, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhofsfront-Istanbul-Sirkeci_retouched.jpg>
+  - Saved as: files/77-009-P3 (stories 77-009)
+- **Bursa-Mudanya Rail Map.GIF** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Central Data Bank
+  - Credit line: Central Data Bank, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bursa-Mudanya_Rail_Map.GIF>
+  - Saved as: files/77-010-P1 (stories 77-010)
+- **1886 station of Mersin.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Nedim Ardoğa
+  - Credit line: Nedim Ardoğa, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1886_station_of_Mersin.jpg>
+  - Saved as: files/77-011-P1 (stories 77-011)
+- **Konya Gar.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Ex13
+  - Credit line: Ex13, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Konya_Gar.JPG>
+  - Saved as: files/77-012-P1 (stories 77-012)
+- **Medina. Hauptbahnhof vor dem Westtor. 1914. LCCN2002714726.jpg**
+  - License: Public domain
+  - Rights holder: Library of Congress
+  - Credit line: Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Medina._Hauptbahnhof_vor_dem_Westtor._1914._LCCN2002714726.jpg>
+  - Saved as: files/77-016-P1 (stories 77-016)
+- **Medina Güterbahnhof und Werkstätten. LCCN2002714727.jpg**
+  - License: Public domain
+  - Rights holder: Bernhard Moritz, Library of Congress
+  - Credit line: Bernhard Moritz, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Medina_Güterbahnhof_und_Werkstätten._LCCN2002714727.jpg>
+  - Saved as: files/77-016-P2 (stories 77-016)
+- **Varda Railway Viaduct, Karaisalı 01.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Zeynel Cebeci
+  - Credit line: Zeynel Cebeci, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Varda_Railway_Viaduct,_Karaisalı_01.JPG>
+  - Saved as: files/77-017-P1 (stories 77-017)
+- **Varda Demiryolu Koprusu.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Mustafa Tor
+  - Credit line: Mustafa Tor, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Varda_Demiryolu_Koprusu.jpg>
+  - Saved as: files/77-017-P2 (stories 77-017)
+- **Damascus-Hejaz station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Heretiq
+  - Credit line: Heretiq, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Damascus-Hejaz_station.jpg>
+  - Saved as: files/77-018-P1 (stories 77-018)
+- **Damascus Hejaz railway station 7616.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dosseman
+  - Credit line: Dosseman, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Damascus_Hejaz_railway_station_7616.jpg>
+  - Saved as: files/77-018-P2 (stories 77-018)
+- **Medina Railway Station 2016.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: الدبوني
+  - Credit line: الدبوني, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Medina_Railway_Station_2016.jpg>
+  - Saved as: files/77-021-P1 (stories 77-021)
 - **תחנת עפולה.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Vladislav22
@@ -7208,6 +7316,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Die_7_km_lange_Eisenbahn_zwischen_Kabul_und_Darul-Aman_war_stark_überfüllt_CR.jpg>
   - Saved as: files/77-029-P2 (stories 77-029)
+- **Alsancak Railway Station 2015.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Michael ksk
+  - Credit line: Michael ksk, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Alsancak_Railway_Station_2015.jpg>
+  - Saved as: files/77-035-P1 (stories 77-035)
 - **Penning voor de Inhuldiging van de spoorlijn Brussel-Mechelen. 1835 barcode 800000088112.jpg**
   - License: CC0
   - Rights holder: Valentin Maurice Borrel (medal); Ghent University Library
