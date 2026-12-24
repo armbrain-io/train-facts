@@ -1,0 +1,164 @@
+
+## Checking (2026-12-24 13:35 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-23-check.csv. No record was removed.
+- RS-023-001 to 004 keep the IDs another unchecked run gave the same classes (batch-023.csv).
+
+## Calls and gaps by record
+
+- RS-023-001: Same ID as the unchecked file from the other run; researched again.
+- RS-023-001: Length disagrees (6,700 mm DB Museum, 7,620 mm Wikipedia) and so does service speed (35 and 28 km/h); both kept.
+- RS-023-001: DB Museum does not say whether 14 t includes the tender; Wikipedia's 14.3 t is for the engine alone.
+- RS-023-001: The 'n2' in the kind quote is the German code for a two-cylinder saturated-steam engine.
+- RS-023-001: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-001: searched, none found: cab, drawing
+- RS-023-001 (pictures): Both pictures show replicas. The original is lost, so colors are not evidence for 1835.
+- RS-023-001 (pictures): The captions do not say which of the two replicas is shown.
+- RS-023-002: Sources disagree on the load of the 1907 record run (one car or four cars); both kept.
+- RS-023-002: Power differs between the DB Museum (1,770 HP) and Wikipedia (about 2,200 PS indicated); both kept.
+- RS-023-002: searched, none found: cab, drawing
+- RS-023-002 (pictures): P02: the tag names no photographer and does not show that the tagger held the rights, so it is not usable.
+- RS-023-003: Series differ: figures are for series a-c unless marked. No. 18 612 is a 1950s reboilered engine (18.6).
+- RS-023-003: Series d and e had 2,000 mm driving wheels (Wikipedia).
+- RS-023-003: The survivor list may not be complete.
+- RS-023-003: The Deutsches Museum magazine (Kultur & Technik 4/1985) also gives 159 engines and names Hammel and Leppla.
+- RS-023-003: Wikipedia also names No. 18 528 as kept in a shelter at the Allach factory, not open to the public.
+- RS-023-003: searched, none found: cab, drawing
+- RS-023-004: Start of building differs: Wikipedia 1892, Neuenmarkt museum 1900; both kept.
+- RS-023-004: The museum gives No. 99 562 as 330 PS (RBD Dresden) or 200 PS (VES-M Halle); its engine was largely renewed 1950-1964.
+- RS-023-004: searched, none found: cab, drawing
+- RS-023-004 (pictures): Chalked words on the side tank mark a 2004 station opening and are not normal lettering.
+- RS-023-005: The museum text says it was shown at the Berlin Industrial Exhibition in 1844; the build year 1843 is from Wikipedia.
+- RS-023-005: Museum: 71 of the type. Wikipedia's infobox gives 1 (this engine) and its text also gives 71.
+- RS-023-005: The Deutsche Digitale Bibliothek entry gives 1841, which the museum text uses for Borsig's first engine, not the Beuth, so it was not used.
+- RS-023-005: Replica dimensions are for the 1912 replica, which may differ from the original.
+- RS-023-005: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-005: searched, none found: cab, drawing
+- RS-023-005 (pictures): Shows the 1912 replica; the original was scrapped.
+- RS-023-006: The museum dates its object 1892; Wikipedia gives 1893-1904. Both kept.
+- RS-023-006: Water capacity depends on the tender (several sizes listed); left out because no coal figure was found.
+- RS-023-006: The museum's own dimensions are of a 1:5 model and were not used.
+- RS-023-006: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-006: searched, none found: cab, drawing
+- RS-023-006 (pictures): No usable picture: the three class pictures checked (this one, Stettin 9, and the 1903 Nord-Express view) all have an unknown author.
+- RS-023-007: The museum's dimensions are of a 1:5 model and were not used.
+- RS-023-007: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-007: searched, none found: cab, drawing
+- RS-023-007 (pictures): The paint is the Polish display paint of 2005, not evidence for Prussian service.
+- RS-023-008: No open museum page for 17 1055 was found, so all facts rest on Wikipedia (stored copy of 2026-12-21).
+- RS-023-008: Wheel arrangement is given on the page for the whole S 10 family.
+- RS-023-008: Wikipedia gives 1964 for the last 1914-variant engine in a table and 1963 in the text; the text was used.
+- RS-023-008: The number of 1914-variant engines and the last build year are not stated, so last_built is blank.
+- RS-023-008: searched, none found: cab, drawing
+- RS-023-009: Totals for all buyers disagree (3 850 museum, 3,948 Wikipedia text); all kept with what they count.
+- RS-023-009: The museum gives service load in Mp (megapond), kept as printed.
+- RS-023-009: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-009: searched, none found: cab, drawing
+- RS-023-009 (pictures): 38 3999 lacks rods, dome covers and other parts in P02.
+- RS-023-010: Reverse speed on the museum page is printed as a second 'vw' figure (50 km/h) and was left out as unclear.
+- RS-023-010: 92 t and 58.5 t probably differ by the tender, but neither page says so; both kept.
+- RS-023-010: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-010: searched, none found: cab, drawing
+- RS-023-010 (pictures): USA numbers and lettering were added after the engine was handed over.
+- RS-023-011: No museum page with figures for this class was found, so all facts rest on Wikipedia (stored copy of 2026-12-21).
+- RS-023-011: The page gives no wheel arrangement in the text read, so that field is blank.
+- RS-023-011: Water capacity depends on the tender and no coal figure was found, so capacity is blank.
+- RS-023-011: searched, none found: cab, drawing
+- RS-023-011 (pictures): USA and other painted marks were added after the engines were handed over.
+- RS-023-011 (pictures): The last digit of the plate in P02 is hard to read.
+- RS-023-012: The page's 'Nachbau' for 57 3297 means a later-built example of the class, not a museum replica.
+- RS-023-012: 18910 mm is the size on the museum record for engine 57 3297; it is filed under 'Objektmaß' and seems to be the real engine.
+- RS-023-012: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-012: searched, none found: cab, drawing
+- RS-023-013: No museum or owner page with figures was found, so all facts rest on Wikipedia (stored copy of 2026-12-21).
+- RS-023-013: The text read does not print the word steam; the water-capacity cell is used as evidence for kind.
+- RS-023-013: Water capacity depends on the tender and no coal figure was found, so capacity is blank.
+- RS-023-013: searched, none found: cab, drawing
+- RS-023-014: The figures are for the preserved gasworks engine of 1901, a T 3-type engine that never belonged to the state railway.
+- RS-023-014: The type code C n2t is the evidence for steam and for the wheel arrangement.
+- RS-023-014: Spaces inside the coal and water table rows were reduced to one in the quotes.
+- RS-023-014: The DDM Bismarck-type engine is only based on the T 3 and was not mixed in.
+- RS-023-014: searched, none found: cab, drawing
+- RS-023-014 (pictures): This engine belonged to a gasworks, so the plate and paint are not state railway ones.
+- RS-023-015: Museum and Wikipedia disagree on number built (1,236 and 1,242) and maximum speed (60 and 50 km/h); all kept.
+- RS-023-015: The type code E h2 (two-cylinder superheated) is the evidence for steam.
+- RS-023-015: The museum text says 94 1730 was retired at Hamm in 1974.
+- RS-023-015: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-015: searched, none found: cab, drawing
+- RS-023-015 (pictures): P02: an old undated slide put online in 2017; nothing shows who took it, so it is treated as not usable.
+- RS-023-015 (pictures): P02 has a strong blue cast and is no evidence of color.
+- RS-023-016: The Neuenmarkt museum gives 534 in its text and 528 in its table; both kept. DB Museum gives 458 from Vulcan, while Wikipedia gives 458 as the Prussian share.
+- RS-023-016: The type code h2 (two-cylinder superheated) is the evidence for steam.
+- RS-023-016: Wikipedia is used only for facts not found on a museum page; it was read as a stored copy of 2026-12-21.
+- RS-023-016: searched, none found: cab, drawing
+- RS-023-016 (pictures): P01 shows a weathered engine out of use with parts missing.
+- RS-023-017: The outside cylinders drove the coupled axles and the inside cylinders drove the rack gear, without compound working (museum text).
+- RS-023-017: No source with full-size dimensions was opened; the museum's sizes are of a 1:5 model.
+- RS-023-017: The page breaks some lines; quotes were joined across line breaks.
+- RS-023-017: 97 210 at Bahnwelt Darmstadt is an Austrian engine, not a T 26.
+- RS-023-017: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-023-017 (pictures): No picture could be confirmed as this type in three Commons searches (class name, class number, rack locomotive).
+- RS-023-018: Almost all facts rest on Wikipedia; the museum record is a photo entry with only the name and type.
+- RS-023-018: The page gives no wheel arrangement, length or weight in the T 9.3 section, so those fields are blank.
+- RS-023-018: The odd wording 'were of this type were built' is as printed.
+- RS-023-018: searched, none found: front, cab, drawing
+- RS-023-018 (pictures): Polish plates and paint; not evidence for Prussian service.
+- RS-023-018 (pictures): HBE 42 (Commons, unknown author) was not used: class not confirmed.
+- RS-023-019: No operator page with figures was found, so all facts rest on Wikipedia (stored copy of 2026-12-21).
+- RS-023-019: The page does not print a wheel arrangement or the word steam; the boiler certificate clause is the evidence for kind.
+- RS-023-019: Page text on the war: 'six had to be handed over to the military railways'.
+- RS-023-019: searched, none found: cab, drawing
+- RS-023-020: Building start disagrees (1881 against 1888); both kept.
+- RS-023-020: Retirement year disagrees (1928 against 1929); both kept.
+- RS-023-020: Tagged replica because of the 2009 No. 54.
+- RS-023-020: The regional page's 1888 conflicts with its own text, which says some I K engines were being replaced from 1885; 1888 looks like a slip.
+- RS-023-020: searched, none found: cab, drawing
+- RS-023-020 (pictures): Shows the new-built engine of 2009, not an original.
+- RS-023-021: Power and last-service year differ between the society page and Wikipedia; both kept.
+- RS-023-021: Many figures on the society page are bare numbers in a table with the unit in the row label; quotes are the cell text.
+- RS-023-021: Wikipedia calls it "the first and only German express locomotives with a 2-8-2 wheel arrangement".
+- RS-023-021: Wikipedia's table has 1923 as the last year but its text says 1925; it also prints 100 and 120 km/h and 31.5 m³ of water.
+- RS-023-021: searched, none found: cab, drawing
+- RS-023-022: The museum writes XIV H; XIV HT is the class name used by Wikipedia.
+- RS-023-022: searched, none found: cab, drawing
+- RS-023-023: No total is printed on the pages opened, so number_built lists the batches.
+- RS-023-023: The museum prints "TOTAL PRODUCED (WITH JACKSHAFT)" 9, one variant only.
+- RS-023-023: Summary details on the cab and firing: museum quotes "The all-round glazed cab provided better vision" and "Initially, this meant that no stoker was needed."
+- RS-023-023: Maffei's similar ML 2/2 is a separate class.
+- RS-023-023: searched, none found: cab, drawing
+- RS-023-024: The museum gives the sale to Südzucker as 1942, Wikipedia as 1943.
+- RS-023-024: Compound tag: the Wikipedia table gives the cylinders as "4, compound".
+- RS-023-024: searched, none found: cab, drawing
+- RS-023-025: The page's "tender locomotives" is a translation of Tenderlokomotive (tank engine).
+- RS-023-025: 17 is my sum of the page's seven and ten.
+- RS-023-025: T 1005's own withdrawal is 1971 in the table and "mid-1970s" in the text, from industrial use; the class retirement date was not found.
+- RS-023-025: searched, none found: cab, drawing
+- RS-023-025 (pictures): The Commons picture TUEBINGEN shows another, older class T and was not used.
+- RS-023-026: Not the Prussian T 3, which is a different class.
+- RS-023-026: searched, none found: cab, drawing
+- RS-023-027: Wikipedia's table gives a maximum speed of 162 km/h, which its own text (155 km/h on test, 140 km/h permitted) does not support; left out.
+- RS-023-027: The crew remark is Wikipedia's, not from a named crew member, so it is under known_faults.
+- RS-023-027: searched, none found: cab, drawing
+- RS-023-028: The page gives 1863 for Phoenix itself, not for the start of the class, so first_built is left empty.
+- RS-023-028: No wheel arrangement or class total on the page opened.
+- RS-023-028: The page spells the designer "Russel".
+- RS-023-028: searched, none found: cab, drawing
+- RS-023-029: The DB Museum says Nordgau worked for 50 years; Wikipedia says until 1907.
+- RS-023-029: Sectioning quote (DB Museum): "the locomotive was cut in half lengthways at the Munich railway repair shop".
+- RS-023-029: Wikipedia prints 6.5 or 7.0 m³ in a cell labelled tender weight; left out as unclear.
+- RS-023-029: searched, none found: cab, drawing
+- RS-023-029 (pictures): One side is cut open for display.
+- RS-023-030: Only Wikipedia could be opened for this class.
+- RS-023-030: Top speed differs between two Wikipedia pages; both kept.
+- RS-023-030: Whether any engine survives was not stated.
+- RS-023-030: searched, none found: cab, drawing
+- RS-023-030 (pictures): Both files come from the Kittel family, who name him as author; Commons volunteers reviewed an e-mail from the rights holder (ticket on both pages).
+- RS-023-031: The Deutsches Museum magazine (Kultur & Technik 4/1985) says "Sie galt als die schwerste Güterzuglokomotive Europas" and gives the same 15 and 10; the wording is a reputation, not a measured fact.
+- RS-023-031: Four engines did poorly as banking engines between Liège and Ans (Wikipedia).
+- RS-023-031: Compound tag: Wikipedia says "equipped with two sets of compound-configured running gear".
+- RS-023-031: searched, none found: cab, drawing
+- RS-023-031 (pictures): No usable picture. Both show scale models, and the photo licences do not show that the model makers agreed.
+- RS-023-031 (pictures): Not evidence of real colors or details.
+- RS-023-032: No class total on the page opened.
+- RS-023-032: Museum pages with technical data for Landwührden were not found; the magazine article only names it.
+- RS-023-032: searched, none found: cab, drawing
