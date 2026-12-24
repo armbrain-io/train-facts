@@ -32,7 +32,8 @@
 - Serbia 1903: passenger receipts plus "nearly 4,700,000" from goods is more than the printed total.
 - Serbia: the page says receipts grow every year, but 1908 is below 1907. Both kept.
 - Romania 1914 passengers: "more than double" 1904, but the figures are a little under double.
-- Bulgarian grain to Dedeagach: 130.40 francs over 290 km is 0.045 per tonne-kilometer; 0.046 is printed.
+- Bulgarian grain to Dedeagach: 130.40 francs over 290 km is 0.045 per tonne-kilometer; 0.046 is printed. The memorandum also says the Burgas direction is 70 per cent dearer per unit; its own figures make about 54.
+- Kronstadt-Predeal (29.8 km): 1.20, 0.80 and 0.50 crowns on p. 562, but the zone table on p. 438 gives 2.40, 1.60 and 1.00 for 28-40 km. Both kept.
 
 ## Sites and sources skipped
 - nsi.bg, pretraziva.rs, restitutio.bcub.ro: client error in an earlier batch; not opened. The archive.org copy of the book "Rumania in 1900" was left alone for the same reason.
@@ -42,3 +43,12 @@
 
 ## Gaps
 - No railway staff pay, no fuel, tie or rail prices, no goods by kind, no Serbian or Bulgarian fares. Nothing before 1870 or for 1915-1918. No consular report with rates was found.
+
+
+## Check
+- All 106 records were reopened on the page images; see batch-093-check.csv. None removed. No amount changed.
+- The money of the Bulgarian receipts (francs) is taken from the page before, not from the sentence itself.
+- Lodging prices: the guide prints no time unit, so per_unit is empty.
+
+## After the check
+- 106 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
