@@ -2426,12 +2426,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: György Klösz, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:1896-17_vas%C3%BAt_Ar%C3%A9na_%C3%BAt_Kl%C3%B6sz_Gy%C3%B6rgy_2.JPG>
   - Saved as: files/203-040-P3 (stories 203-040)
+- **De Badhuisweg te Scheveningen met een stoomtram van de NRS.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Elsevier Binnenland
+  - Credit line: Elsevier Binnenland, Nationaal Archief, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:De_Badhuisweg_te_Scheveningen_met_een_stoomtram_van_de_NRS.jpg>
+  - Saved as: files/204-002-P1 (stories 204-002)
+- **125 jaar tram in Den Haag 1989 2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Smiley.toerist
+  - Credit line: Smiley.toerist, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:125_jaar_tram_in_Den_Haag_1989_2.jpg>
+  - Saved as: files/204-002-P2 (stories 204-002)
+- **Ex WSM kantoor in Loosduinen.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Smiley.toerist
+  - Credit line: Smiley.toerist, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ex_WSM_kantoor_in_Loosduinen.JPG>
+  - Saved as: files/204-003-P1 (stories 204-003)
+- **Blauwe Tram - NZH A 327, NZH B 412 en NZH A 106 en Gele Tram HTM 57.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Erik Swierstra (Eriksw)
+  - Credit line: Erik Swierstra (Eriksw), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Blauwe_Tram_-_NZH_A_327,_NZH_B_412_en_NZH_A_106_en_Gele_Tram_HTM_57.JPG>
+  - Saved as: files/204-004-P1 (stories 204-004)
+- **Leiden, blauwe tram, 1960.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Olavtenbroek
+  - Credit line: Olavtenbroek, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leiden,_blauwe_tram,_1960.jpg>
+  - Saved as: files/204-004-P2 (stories 204-004)
 - **https://www.rijksmuseum.nl/en/collection/RP-F-F12052**
   - License: Public domain (Public Domain Mark 1.0)
   - Rights holder: None (public domain)
   - Credit line: Possibly Andries Jager or Francis Frith, Rijksmuseum (RP-F-F12052)
   - Page: <https://www.rijksmuseum.nl/en/collection/RP-F-F12052>
   - Saved as: files/204-008-P1 (stories 204-008)
+- **HTM 150 jaar (14599999913).jpg**
+  - License: CC BY 2.0
+  - Rights holder: FaceMePLS
+  - Credit line: FaceMePLS, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HTM_150_jaar_(14599999913).jpg>
+  - Saved as: files/204-009-P1 (stories 204-009)
+- **Medemblik - Dam - Oude Haven - View East on Train Station 1887, nowadays Endstation of a touristic Steam Railway.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Txllxt TxllxT
+  - Credit line: Txllxt TxllxT, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Medemblik_-_Dam_-_Oude_Haven_-_View_East_on_Train_Station_1887,_nowadays_Endstation_of_a_touristic_Steam_Railway.jpg>
+  - Saved as: files/204-011-P1 (stories 204-011)
+- **Locomotief met waterdamp bij station Medemblik (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Sneeuwvlakte
+  - Credit line: Sneeuwvlakte, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotief_met_waterdamp_bij_station_Medemblik_(1).jpg>
+  - Saved as: files/204-011-P2 (stories 204-011)
+- **Station Wognum-Nibbixwoud.jpg**
+  - License: Public domain
+  - Rights holder: Mauritsvink
+  - Credit line: Mauritsvink, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Wognum-Nibbixwoud.jpg>
+  - Saved as: files/204-012-P1 (stories 204-012)
 - **Saint-Valery-sur-Somme - Chemin de fer de la Baie de la Somme - 05.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Christophe.Finot
@@ -2636,6 +2690,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frank Nowotny, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Verein_H%C3%A4rtsfeld-Museumsbahn_e.V._Neresheim.jpg>
   - Saved as: files/205-022-P2 (stories 205-022)
+- **Wolsztyn dworzec WK13.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Travelarz
+  - Credit line: Travelarz, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wolsztyn_dworzec_WK13.jpg>
+  - Saved as: files/205-035-P1 (stories 205-035)
+- **Dworzec Kolejowy, Wolsztyn, Ok1-359, May 1991 (4136992816).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Felix O
+  - Credit line: Felix O, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dworzec_Kolejowy,_Wolsztyn,_Ok1-359,_May_1991_(4136992816).jpg>
+  - Saved as: files/205-035-P2 (stories 205-035)
+- **Wolsztyn train station at dusk.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Jacek Rużyczka
+  - Credit line: Jacek Rużyczka, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wolsztyn_train_station_at_dusk.jpg>
+  - Saved as: files/205-036-P1 (stories 205-036)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -2708,6 +2780,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: A. P. Godber, Godber Collection, Alexander Turnbull Library, APG-0158-1/2-G, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_on_a_bend,_descending_the_Rimutaka_Incline_ATLIB_274576.png>
   - Saved as: files/211-028-P1 (stories 211-028)
+- **Kelburn cable car and power house, Wellington ATLIB 197001.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kelburn_cable_car_and_power_house,_Wellington_ATLIB_197001.png>
+  - Saved as: files/211-029-P1 (stories 211-029)
 - **Kalgoorlie railway station, 20 November 1930.jpg**
   - License: CC BY 2.0
   - Rights holder: William Edward Fretwell
@@ -2786,6 +2864,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
   - Saved as: files/212-018-P2 (stories 212-018)
+- **Steam locomotive Victoria and tram in Lambton Quay 1879.jpg**
+  - License: Public domain
+  - Rights holder: James Bragge
+  - Credit line: James Bragge, Museum of New Zealand Te Papa Tongarewa, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_Victoria_and_tram_in_Lambton_Quay_1879.jpg>
+  - Saved as: files/212-020-P1 (stories 212-020)
 - **West Wallsend Colliery, 1888 (6104773722).jpg**
   - License: CC BY 2.0
   - Rights holder: State Records NSW
