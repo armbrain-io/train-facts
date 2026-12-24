@@ -10,3 +10,7 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 196-028: the railroad park page says the agreement is 'now known as NORAD'; left out, since the legion article names the Permanent Joint Board on Defence.
 - Tucson Halloween streetcar prank (1920s) not added: no year.
 - Unchecked.
+
+## Added 2026-12-24 (UTC): 196-029 to 196-037
+- 196-036: the run date is not given on the page; year only. The engine number is from the same page's 2027 rerun listing.
+- Unchecked.
