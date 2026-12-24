@@ -2342,6 +2342,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frans Berkelaar, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Traxx_2839_-_B-Logistics_-_Viaduct_Moresnet_-_Belgi%C3%AB_(30207921376).jpg>
   - Saved as: files/202-032-P2 (stories 202-032)
+- **Gara de Nord 1872.jpg**
+  - License: Public domain
+  - Rights holder: Carol Szathmari
+  - Credit line: Carol Szathmari, CFR Museum, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gara_de_Nord_1872.jpg>
+  - Saved as: files/202-039-P1 (stories 202-039)
+- **Bucharest - Gara de Nord (2023) - img 02.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Chainwit.
+  - Credit line: Chainwit., CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bucharest_-_Gara_de_Nord_(2023)_-_img_02.jpg>
+  - Saved as: files/202-039-P2 (stories 202-039)
 - **Bahnhof Neuenmarkt-Wirsberg.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Mef.ellingen
@@ -2408,6 +2420,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ajznponar, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Zidani_Most,_a_view_of_railway_bridges_01.JPG>
   - Saved as: files/203-025-P2 (stories 203-025)
+- **Map of narrow gauge railway Mladenovac-Lajkovac with stations.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: OpenStreetMap contributors
+  - Credit line: OpenStreetMap contributors, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_of_narrow_gauge_railway_Mladenovac-Lajkovac_with_stations.jpg>
+  - Saved as: files/203-034-P1 (stories 203-034)
+- **View of the railroad, city of Vladimir, Kliazma River, and water-meadows.jpg**
+  - License: Public domain
+  - Rights holder: Sergei Mikhailovich Prokudin-Gorskii
+  - Credit line: Sergei Mikhailovich Prokudin-Gorskii, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_the_railroad,_city_of_Vladimir,_Kliazma_River,_and_water-meadows.jpg>
+  - Saved as: files/203-035-P1 (stories 203-035)
+- **2018-03-21 Vladimir, RUS - Railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Voltmetro
+  - Credit line: Voltmetro, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2018-03-21_Vladimir,_RUS_-_Railway_station.jpg>
+  - Saved as: files/203-035-P2 (stories 203-035)
+- **Вокзал Серпухов.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Vilgun
+  - Credit line: Vilgun, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2.JPG>
+  - Saved as: files/203-037-P1 (stories 203-037)
+- **Вокзал Серпухов 2016.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: HenryKot
+  - Credit line: HenryKot, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A1%D0%B5%D1%80%D0%BF%D1%83%D1%85%D0%BE%D0%B2_2016.jpg>
+  - Saved as: files/203-037-P2 (stories 203-037)
+- **Вокзал станции Брест. Открытка до 1915 г..jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%D0%91%D1%80%D0%B5%D1%81%D1%82._%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BA%D0%B0_%D0%B4%D0%BE_1915_%D0%B3..jpg>
+  - Saved as: files/203-038-P1 (stories 203-038)
+- **Московско-Брестская жел. дорога. Сердечный Привѣтъ съ дороги!.jpg**
+  - License: Public domain
+  - Rights holder: A.S. Suvorin (publisher)
+  - Credit line: A.S. Suvorin (publisher), Baranavičy Homeland Museum, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE-%D0%91%D1%80%D0%B5%D1%81%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%B6%D0%B5%D0%BB._%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0._%D0%A1%D0%B5%D1%80%D0%B4%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D0%9F%D1%80%D0%B8%D0%B2%D1%A3%D1%82%D1%8A_%D1%81%D1%8A_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B8!.jpg>
+  - Saved as: files/203-038-P2 (stories 203-038)
 - **König Franz Joseph I. eröffnet die Földalatti - 1896.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -2558,12 +2612,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Järnvägsmuseet, via DigitaltMuseum (JvmKDAJ05120)
   - Page: <https://digitaltmuseum.se/021018122304/nora-ervalla-jarnvag-nej-forstlingen>
   - Saved as: files/204-026-P3 (stories 204-026)
+- **201 Estació de Vilanova i la Geltrú, façana que dóna a les vies.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Enric
+  - Credit line: Enric, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:201_Estaci%C3%B3_de_Vilanova_i_la_Geltr%C3%BA,_fa%C3%A7ana_que_d%C3%B3na_a_les_vies.jpg>
+  - Saved as: files/204-031-P1 (stories 204-031)
+- **Estació Vilanova i la Geltrú 2024.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: 9pm
+  - Credit line: 9pm, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3_Vilanova_i_la_Geltr%C3%BA_2024.jpg>
+  - Saved as: files/204-031-P2 (stories 204-031)
 - **Inauguración de la Estación definitiva del ferrocarril de Madrid a Ciudad Real y Badajoz (Comba).jpg**
   - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Juan Comba, La Ilustración Española y Americana, 8 April 1880, Biblioteca Nacional de España, via Wikimedia Commons
+  - Rights holder: Juan Comba García
+  - Credit line: Juan Comba García, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Inauguraci%C3%B3n_de_la_Estaci%C3%B3n_definitiva_del_ferrocarril_de_Madrid_a_Ciudad_Real_y_Badajoz_(Comba).jpg>
-  - Saved as: files/204-036-P1 (stories 204-036)
+  - Saved as: files/204-032-P1 (stories 204-032, 204-033, 204-036)
+- **Estación Madrid-Delicias, Museo del Ferrocarril, Madrid, España, Spain.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Carlos Teixidor Cadenas
+  - Credit line: Carlos Teixidor Cadenas, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Madrid-Delicias,_Museo_del_Ferrocarril,_Madrid,_Espa%C3%B1a,_Spain.jpg>
+  - Saved as: files/204-033-P2 (stories 204-033, 204-035)
+- **Madrid Delicias Railway Station interior.JPG**
+  - License: Public domain
+  - Rights holder: Apfel51
+  - Credit line: Apfel51, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Madrid_Delicias_Railway_Station_interior.JPG>
+  - Saved as: files/204-035-P1 (stories 204-035)
 - **Bahnhof Klaus an der Pyhrnbahn.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0 at
   - Rights holder: Christoph Waghubinger (Lewenstein)
