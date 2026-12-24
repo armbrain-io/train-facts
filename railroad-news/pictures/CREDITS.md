@@ -7022,6 +7022,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Riddle, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:KTMB_Class_92_SCS_14_KL_Sentral_Junction.jpg>
   - Saved as: files/74-002-P1 (stories 74-002)
+- **Tank Road Station, Singapore, approx 1903.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tank_Road_Station,_Singapore,_approx_1903.jpg>
+  - Saved as: files/74-004-P1 (stories 74-004)
+- **Tank Road Station, Singapore, with a Hunslet 4-4-0T steam locomotive.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tank_Road_Station,_Singapore,_with_a_Hunslet_4-4-0T_steam_locomotive.jpg>
+  - Saved as: files/74-004-P2 (stories 74-004)
+- **Woodlands Station c1910.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Woodlands_Station_c1910.jpg>
+  - Saved as: files/74-005-P1 (stories 74-005)
+- **Train crossing Orchard Road railway bridge in Singapore.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_crossing_Orchard_Road_railway_bridge_in_Singapore.jpg>
+  - Saved as: files/74-006-P1 (stories 74-006)
 - **Railway.JPG**
   - License: Public domain
   - Rights holder: Wikivoyage user (WT-shared) Traveller
@@ -7034,18 +7058,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Johan Jönsson (Julle), CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Johor_Bahrus_gamla_järnvägsstation_med_Princess_Cove_i_bakgrunden.jpg>
   - Saved as: files/74-007-P2 (stories 74-007)
+- **Tanjong Pagar Railway Station, Singapore - 20100619-02.jpg**
+  - License: CC BY 2.0
+  - Rights holder: alicereneztay
+  - Credit line: alicereneztay, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tanjong_Pagar_Railway_Station,_Singapore_-_20100619-02.jpg>
+  - Saved as: files/74-015-P1 (stories 74-015, 74-018)
+- **Tanjong Pagar railway station in Singapore - four marble statues by Angiolo Vannetti.png** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: EquatorialSky2
+  - Credit line: EquatorialSky2, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tanjong_Pagar_railway_station_in_Singapore_-_four_marble_statues_by_Angiolo_Vannetti.png>
+  - Saved as: files/74-015-P2 (stories 74-015)
+- **Jurong KTMB railway line bridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Calvin Teo
+  - Credit line: Calvin Teo, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jurong_KTMB_railway_line_bridge.jpg>
+  - Saved as: files/74-016-P1 (stories 74-016)
+- **Old Jurong Line Railway Bridge, March 2026.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: GoAheadFan95
+  - Credit line: GoAheadFan95, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Jurong_Line_Railway_Bridge,_March_2026.jpg>
+  - Saved as: files/74-016-P2 (stories 74-016)
 - **Railway platforms and lines at the Tanjong Pagar Railway Station (1).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: EquatorialSky2
   - Credit line: EquatorialSky2, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_platforms_and_lines_at_the_Tanjong_Pagar_Railway_Station_(1).jpg>
   - Saved as: files/74-018-P1 (stories 74-018)
-- **Tanjong Pagar Railway Station, Singapore - 20100619-02.jpg**
-  - License: CC BY 2.0
-  - Rights holder: alicereneztay
-  - Credit line: alicereneztay, CC BY 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Tanjong_Pagar_Railway_Station,_Singapore_-_20100619-02.jpg>
-  - Saved as: files/74-018-P2 (stories 74-018)
 - **1877-05-01 Ragoon.jpg**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -7058,6 +7100,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rowe & Co., Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Old_Rangoon_Central_Railways.JPG>
   - Saved as: files/75-015-P2 (stories 75-015)
+- **Thai Map of Bangkok Phaenthi Krung Thep 1896.jpg**
+  - License: Public domain
+  - Rights holder: Royal Thai Survey Department
+  - Credit line: Royal Thai Survey Department, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thai_Map_of_Bangkok_Phaenthi_Krung_Thep_1896.jpg>
+  - Saved as: files/75-018-P1 (stories 75-018, 75-019)
+- **Ayutthaya Railway Station.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: シャムネコ
+  - Credit line: シャムネコ, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ayutthaya_Railway_Station.JPG>
+  - Saved as: files/75-022-P1 (stories 75-022)
+- **AYUTTHAYA RAILWAY STATION THAILAND JAN 2012 (6817821620).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: calflier001
+  - Credit line: calflier001, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:AYUTTHAYA_RAILWAY_STATION_THAILAND_JAN_2012_(6817821620).jpg>
+  - Saved as: files/75-022-P2 (stories 75-022)
+- **2019 0211 Nakhon Ratchasima train station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Takeaway
+  - Credit line: Takeaway, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2019_0211_Nakhon_Ratchasima_train_station.jpg>
+  - Saved as: files/75-023-P1 (stories 75-023)
+- **Bahnhof Nakhon Ratchasima1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Johann Stöckle
+  - Credit line: Johann Stöckle, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Nakhon_Ratchasima1.jpg>
+  - Saved as: files/75-023-P2 (stories 75-023)
 - **Manila Railway 1909 postcard.jpg**
   - License: Public domain
   - Rights holder: Unknown author
