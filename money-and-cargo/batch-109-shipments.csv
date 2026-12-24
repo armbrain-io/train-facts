@@ -1,0 +1,7 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-109-001,United States,,1880,,all articles of commerce,6378,car loads,,San Antonio,,,"Goods arriving by rail in the city in the year. The next year brought 16,397."
+SHIP-109-002,United States,,1881,,all articles of commerce,16397,car loads,,San Antonio,,,"Goods arriving by rail in the city in the year. It was 6,378 the year before."
+SHIP-109-003,United States,,1860,"year ending August 31, 1860",cotton,193666,bales,,Galveston,,,Cotton reaching the port in the year. The table does not say how much came by rail.
+SHIP-109-004,United States,,1871,"year ending August 31, 1871",cotton,294718,bales,,Galveston,,,Cotton reaching the port in the year. The table does not say how much came by rail.
+SHIP-109-005,United States,,1881,"year ending August 31, 1881",cotton,694661,bales,,Galveston,,,Cotton reaching the port in the year. The table does not say how much came by rail.
+SHIP-109-006,United States,,1882,"year ending August 31, 1882",cotton,442860,bales,,Galveston,,,"A bad year: the report blames an unprecedented drought elsewhere in the cotton states, and the Texas crop was short too. The page does not say how much came by rail."
