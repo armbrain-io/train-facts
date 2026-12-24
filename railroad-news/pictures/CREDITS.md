@@ -1682,18 +1682,132 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: David Ingham, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:London_County_Council_car_number_106.jpg>
   - Saved as: files/193-029-P1 (stories 193-029)
+- **Shankend Farm and Viaduct - geograph.org.uk - 1429632.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Oliver Dixon
+  - Credit line: Oliver Dixon / Shankend Farm and Viaduct / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Shankend_Farm_and_Viaduct_-_geograph.org.uk_-_1429632.jpg>
+  - Saved as: files/194-007-P1 (stories 194-007)
+- **Hawick station site geograph-3622586-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Site of Hawick station, now Teviot Leisure Centre, 1998 / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hawick_station_site_geograph-3622586-by-Ben-Brooksbank.jpg>
+  - Saved as: files/194-007-P2 (stories 194-007)
+- **Joan, a miniature railway locomotive (geograph 4037893).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Richard Hoare
+  - Credit line: Richard Hoare / Joan, a miniature railway locomotive / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Joan,_a_miniature_railway_locomotive_(geograph_4037893).jpg>
+  - Saved as: files/194-010-P1 (stories 194-010)
+- **Halstead station geograph-3592926-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Site of Halstead station / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Halstead_station_geograph-3592926-by-Ben-Brooksbank.jpg>
+  - Saved as: files/194-015-P1 (stories 194-015)
+- **Southend Pier electric trains.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Murgatroyd49
+  - Credit line: Murgatroyd49, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southend_Pier_electric_trains.jpg>
+  - Saved as: files/194-019-P1 (stories 194-019)
+- **Southend Pier Railway, Essex UK.jpg**
+  - License: CC BY 2.0
+  - Rights holder: kitmasterbloke
+  - Credit line: kitmasterbloke, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southend_Pier_Railway,_Essex_UK.jpg>
+  - Saved as: files/194-019-P2 (stories 194-019)
+- **Swindon 3 Locomotive Works geograph-2534283-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / A BR Standard Class 4 4-6-0 outside Swindon Works / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Swindon_3_Locomotive_Works_geograph-2534283-by-Ben-Brooksbank.jpg>
+  - Saved as: files/194-030-P1 (stories 194-030)
+- **Fletching Bluebell Railway at Sheffield Park geograph-2982948-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Ex-SE&CR 'Bluebell' on Bluebell Railway at Sheffield Park / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fletching_Bluebell_Railway_at_Sheffield_Park_geograph-2982948-by-Ben-Brooksbank.jpg>
+  - Saved as: files/194-031-P1 (stories 194-031)
+- **Aberystwyth Devil's Bridge narrow-gauge train geograph-2935602-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Devil's Bridge narrow-gauge train at Aberystwyth / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Aberystwyth_Devil%27s_Bridge_narrow-gauge_train_geograph-2935602-by-Ben-Brooksbank.jpg>
+  - Saved as: files/194-033-P1 (stories 194-033)
+- **Locomotive No.7 awaits departure time with the afternoon train to Devils Bridge (geograph 6063983).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: John Lucas
+  - Credit line: John Lucas / Locomotive No.7 awaits departure time with the afternoon train to Devil's Bridge / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_No.7_awaits_departure_time_with_the_afternoon_train_to_Devils_Bridge_(geograph_6063983).jpg>
+  - Saved as: files/194-033-P2 (stories 194-033)
 - **Alderney Railway 1993 1b.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Helmut Seger
   - Credit line: Helmut Seger, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Alderney_Railway_1993_1b.jpg>
   - Saved as: files/194-035-P1 (stories 194-035)
+- **Middleton Colliery 1814.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: George Walker, The Costume of Yorkshire, 1813, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Middleton_Colliery_1814.jpg>
+  - Saved as: files/194-038-P1 (stories 194-038)
 - **Clapham Junction Sir Winston Churchill's Funeral Train geograph-2675150-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
   - Credit line: Ben Brooksbank / Sir Winston Churchill's Funeral Train passing Clapham Junction / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Clapham_Junction_Sir_Winston_Churchill%27s_Funeral_Train_geograph-2675150-by-Ben-Brooksbank.jpg>
   - Saved as: files/194-039-P1 (stories 194-039)
+- **Leyburn railway station MMB 02.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: mattbuck
+  - Credit line: mattbuck, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leyburn_railway_station_MMB_02.jpg>
+  - Saved as: files/195-004-P1 (stories 195-004)
+- **Leeming Bar Railway Station - geograph.org.uk - 2536813.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ashley Dace
+  - Credit line: Ashley Dace / Leeming Bar Railway Station / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leeming_Bar_Railway_Station_-_geograph.org.uk_-_2536813.jpg>
+  - Saved as: files/195-004-P2 (stories 195-004)
+- **Cheltenham (Malvern Road) station geograph-2602456-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Down freight on the ex-GWR main line from Birmingham at Cheltenham (Malvern Road) station / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cheltenham_(Malvern_Road)_station_geograph-2602456-by-Ben-Brooksbank.jpg>
+  - Saved as: files/195-005-P1 (stories 195-005)
+- **Frosterley railway station, County Durham (geograph 3736801).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson / Frosterley railway station, County Durham / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frosterley_railway_station,_County_Durham_(geograph_3736801).jpg>
+  - Saved as: files/195-007-P1 (stories 195-007)
+- **Wearhead station geograph-2354909-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Last Train waiting to leave Wearhead for Bishop Auckland / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wearhead_station_geograph-2354909-by-Ben-Brooksbank.jpg>
+  - Saved as: files/195-008-P1 (stories 195-008)
+- **Former Appleby East Station - geograph.org.uk - 1872529.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: David Hillas
+  - Credit line: David Hillas / Former Appleby East Station / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Former_Appleby_East_Station_-_geograph.org.uk_-_1872529.jpg>
+  - Saved as: files/195-010-P1 (stories 195-010)
+- **Warcop Station, Eden Valley Railway (geograph 5011929).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Christine Johnstone
+  - Credit line: Christine Johnstone / Warcop Station, Eden Valley Railway / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Warcop_Station,_Eden_Valley_Railway_(geograph_5011929).jpg>
+  - Saved as: files/195-010-P2 (stories 195-010)
+- **Tunbridge Wells West former Station geograph-4043382-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank / Tunbridge Wells West: former Station, in 1991 a restaurant / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tunbridge_Wells_West_former_Station_geograph-4043382-by-Ben-Brooksbank.jpg>
+  - Saved as: files/195-012-P1 (stories 195-012)
 - **Memphis and Charleston Railroad Depot 1890.JPG**
   - License: Public domain
   - Rights holder: None (public domain)
