@@ -602,12 +602,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Raphael Tuck & Sons postcard, Newberry Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station,_Cairo._(NBY_419845).jpg>
   - Saved as: files/130-008-P1 (stories 130-008)
+- **Helwan railway station in Egypt.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Egyptian State Railway Magazine, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Helwan_railway_station_in_Egypt.jpg>
+  - Saved as: files/130-015-P1 (stories 130-015, 130-017)
+- **French colonists waiting for a train at the railway station in Sidi Bel Abbes, Algeria. postcard 1908.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: J. Geiser, 1908 postcard, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:French_colonists_waiting_for_a_train_at_the_railway_station_in_Sidi_Bel_Abbes,_Algeria._postcard_1908.jpg>
+  - Saved as: files/131-001-P1 (stories 131-001)
+- **Ligne de Tabia à Akid Abbes, Bab Wahren, Tlemcen.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Meriemaaa99
+  - Credit line: Meriemaaa99, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ligne_de_Tabia_%C3%A0_Akid_Abbes,_Bab_Wahren,_Tlemcen.jpg>
+  - Saved as: files/131-004-P1 (stories 131-004)
+- **Algerie.Lamoricière.Eglise.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, private collection, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Algerie.Lamorici%C3%A8re.Eglise.jpg>
+  - Saved as: files/131-006-P1 (stories 131-006, 131-007)
+- **Tlemcen - Pont du Chemin de fer des Cascade de Aïn Fezza.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Neurdein, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tlemcen_-_Pont_du_Chemin_de_fer_des_Cascade_de_A%C3%AFn_Fezza.jpg>
+  - Saved as: files/131-007-P1 (stories 131-007)
 - **Train traversant le Pont des Cascades à Tlemcen, 1905.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Serehen, 1905, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_traversant_le_Pont_des_Cascades_%C3%A0_Tlemcen,_1905.jpg>
   - Saved as: files/131-008-P2 (stories 131-008, 131-012)
+- **قطار 1091 بمحطة قطار غليزان (خط غليزان - وهران).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: محمد عبد الله العربي
+  - Credit line: محمد عبد الله العربي, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%D9%82%D8%B7%D8%A7%D8%B1_1091_%D8%A8%D9%85%D8%AD%D8%B7%D8%A9_%D9%82%D8%B7%D8%A7%D8%B1_%D8%BA%D9%84%D9%8A%D8%B2%D8%A7%D9%86_(%D8%AE%D8%B7_%D8%BA%D9%84%D9%8A%D8%B2%D8%A7%D9%86_-_%D9%88%D9%87%D8%B1%D8%A7%D9%86).jpg>
+  - Saved as: files/131-013-P1 (stories 131-013)
 - **Freetown Railway Museum.jpg**
   - License: Public domain
   - Rights holder: Davidbstanley (released to the public domain)
@@ -620,6 +656,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ji-Elle, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dakar-Gare.JPG>
   - Saved as: files/133-005-P1 (stories 133-005)
+- **Le chemin de fer du Congo (Matadi-Stanley-Pool). Kilometre 3.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Louis Goffin, Le chemin de fer du Congo, 1907, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Le_chemin_de_fer_du_Congo_(Matadi-Stanley-Pool)._Kilometre_3.jpg>
+  - Saved as: files/133-010-P1 (stories 133-010)
+- **Le chemin de fer du Congo (Matadi-Stanley-Pool) (1907). La ligne entre Dolo et Leopoldville.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Louis Goffin, Le chemin de fer du Congo, 1907, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Le_chemin_de_fer_du_Congo_(Matadi-Stanley-Pool)_(1907)._La_ligne_entre_Dolo_et_Leopoldville.jpg>
+  - Saved as: files/133-011-P1 (stories 133-011)
+- **Congo Railways - Matadi - the train station staff with native workers.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Historical Railway Images, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Congo_Railways_-_Matadi_-_the_train_station_staff_with_native_workers.jpg>
+  - Saved as: files/133-012-P1 (stories 133-012)
+- **République de Djibouti - gare ferroviaire de Djibouti (MédiHAL 617651).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Stéphane Pouyllau
+  - Credit line: Stéphane Pouyllau, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:R%C3%A9publique_de_Djibouti_-_gare_ferroviaire_de_Djibouti_(M%C3%A9diHAL_617651).jpg>
+  - Saved as: files/134-010-P1 (stories 134-010)
+- **Dire Dawa railway station under construction 1902.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: L. Gérard, contemporary postcard, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dire_Dawa_railway_station_under_construction_1902.jpg>
+  - Saved as: files/134-011-P1 (stories 134-011)
+- **Polgahawela Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Lanil T Marasinghe
+  - Credit line: Lanil T Marasinghe, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Polgahawela_Railway_Station.jpg>
+  - Saved as: files/139-002-P1 (stories 139-002)
+- **Hugh chunk of rock on the Kandy Railway, Ceylon (c. 1875).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hugh_chunk_of_rock_on_the_Kandy_Railway,_Ceylon_(c._1875).jpg>
+  - Saved as: files/139-003-P1 (stories 139-003)
 - **Engine Nashville of the Lincoln funeral train.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -650,6 +728,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: O. B. Schulin, 1860, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bernstorff_Slot_set_fra_Fortunen_1860.jpg>
   - Saved as: files/147-004-P1 (stories 147-004)
+- **Lillebæltsbroen Sven Türck.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Sven Türck, The Royal Library, Denmark, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lilleb%C3%A6ltsbroen_Sven_T%C3%BCrck.jpg>
+  - Saved as: files/147-006-P1 (stories 147-006)
+- **Lillebæltsbroen fra 1935 med tog 2022.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Hjart
+  - Credit line: Hjart, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lilleb%C3%A6ltsbroen_fra_1935_med_tog_2022.jpg>
+  - Saved as: files/147-006-P2 (stories 147-006)
 - **De Witt Clinton (Howden, Boys' Book of Locomotives, 1907).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
