@@ -33,6 +33,7 @@ RS-024-002,maker,"Krauss-Maffei, Munich (44 276)",,1940,https://www.dampflokmuse
 RS-024-002,first_built,1926,,1926,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,"A total of 1,989 units were built between 1926 and 1949.",
 RS-024-002,last_built,1949,,1949,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,"A total of 1,989 units were built between 1926 and 1949.",
 RS-024-002,number_built,"1,989 (whole class, all makers)",locomotives,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,"A total of 1,989 units were built between 1926 and 1949.",
+RS-024-002,number_built,"1,987 (Wikipedia data box)",,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"1,987",
 RS-024-002,wheel_arrangement,1'E h3,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,1´E h3 G 56.20,
 RS-024-002,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-024-002,length,"22,620 mm over buffers",mm,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,22 620 mm,
@@ -41,7 +42,7 @@ RS-024-002,weight,171 t (44 404; what is included is not stated),t,,https://bahn
 RS-024-002,power,"1,910 PS indicated",PS,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,1 910 PS,
 RS-024-002,top_speed,"maximum: 80 km/h forward, 50 km/h in reverse",km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/44-404/,museum,"80 km/h (vw), 50 km/h (rw)",
 RS-024-002,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,The Class 44 used a lot of steam and correspondingly large amounts of coal.,
-RS-024-002,fuel_or_current,some converted to oil,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,some locomotives were converted to oil main firing.,
+RS-024-002,fuel_or_current,some converted to oil,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-powerful-triplet,museum,some locomotives were converted to oil main firing,
 RS-024-002,capacity,32.0 or 34.0 m³ water,m³,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"32.0 or 34.0 m3 (7,000 or 7,500 imp gal; 8,500 or 9,000 US gal)",
 RS-024-002,capacity,10.0 t coal,t,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,10.0 t (9.8 long tons; 11.0 short tons),
 RS-024-002,what_it_pulled,"goods trains of up to 1,200 tonnes",tonnes,,https://en.wikipedia.org/wiki/DRG_Class_44,Wikipedia,"It was intended for hauling goods trains of up to 1,200 tonnes",
@@ -87,7 +88,7 @@ RS-024-004,top_speed,maximum: 70 km/h (Wikipedia),km/h,,https://en.wikipedia.org
 RS-024-004,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/Prussian_T_20,Wikipedia,4 t (3.9 long tons; 4.4 short tons) coal,
 RS-024-004,capacity,4 t coal,t,,https://en.wikipedia.org/wiki/Prussian_T_20,Wikipedia,4 t (3.9 long tons; 4.4 short tons) coal,
 RS-024-004,capacity,12.0 m³ water,m³,,https://en.wikipedia.org/wiki/Prussian_T_20,Wikipedia,"12.0 m3 (2,600 imp gal; 3,200 US gal)",
-RS-024-004,what_it_pulled,heavy freight trains on steep main lines,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-queen-of-the-mountains,museum,to be used in front of heavy freight trains on steep main lines.,
+RS-024-004,what_it_pulled,heavy freight trains on steep main lines,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-queen-of-the-mountains,museum,to be used in front of heavy freight trains on steep main lines,
 RS-024-004,retired,1958 (Deutsche Bundesbahn engines),,1958,https://en.wikipedia.org/wiki/Prussian_T_20,Wikipedia,They were retired in 1958.,
 RS-024-005,name,German class 80,,,https://www.dampflokmuseum.de/en/the-museum/exponate/hot-steam-shunter,museum,"the 80 013 was taken out of service on May 20, 1959",
 RS-024-005,kind,steam,,,https://www.dampflokmuseum.de/en/the-museum/exponate/hot-steam-shunter,museum,SUPERHEATER HEATING SURFACE,
@@ -107,7 +108,7 @@ RS-024-005,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DRG_Class_80,Wik
 RS-024-005,capacity,2.0 t coal,t,,https://en.wikipedia.org/wiki/DRG_Class_80,Wikipedia,2.0 t (2.0 long tons; 2.2 short tons),
 RS-024-005,capacity,5 m³ water,m³,,https://en.wikipedia.org/wiki/DRG_Class_80,Wikipedia,"5 m3 (1,100 imp gal; 1,320 US gal)",
 RS-024-005,what_it_pulled,shunting at large passenger stations,,,https://www.dampflokmuseum.de/en/the-museum/exponate/hot-steam-shunter,museum,as a shunter for large passenger stations,
-RS-024-005,retired,"1977 (last engines, per Wikipedia)",,1977,https://en.wikipedia.org/wiki/DRG_Class_80,Wikipedia,1977,
+RS-024-005,retired,"1977 (last engines, in industrial use in the Ruhr, per Wikipedia)",,1977,https://en.wikipedia.org/wiki/DRG_Class_80,Wikipedia,Several examples survived in the Ruhrgebiet until 1977 as industrial locomotives with the Ruhrkohle AG.,
 RS-024-005,survivors_today,"7 preserved, per Wikipedia (page copy dated 2026-12-21)",locomotives,2026,https://en.wikipedia.org/wiki/DRG_Class_80,Wikipedia,"Seven preserved, remainder scrapped.",
 RS-024-006,name,German class 64,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-pixie-cut,museum,"Because of their stocky design, the class 64 locomotives were given the nickname ""Bubikopf"" (""pixie cut"")",
 RS-024-006,kind,steam,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-pixie-cut,museum,SUPERHEATER HEATING SURFACE,
@@ -151,6 +152,7 @@ RS-024-007,capacity,4.0 t coal,t,,https://en.wikipedia.org/wiki/DRG_Class_86,Wik
 RS-024-007,what_it_pulled,"trains on branch lines, after the war mainly in the Central Uplands",,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-mixed-traffic-locomotive,museum,after the Second World War they mainly operated on lines in the Central Uplands.,
 RS-024-007,retired,"1974 (86 283, at Schwandorf)",,1974,https://www.dampflokmuseum.de/en/the-museum/exponate/the-mixed-traffic-locomotive,museum,"it was withdrawn from service on July 1, 1974 in Schwandorf depot.",
 RS-024-007,survivors_today,"over 12, of which 9 in Germany, per Wikipedia (page copy dated 2026-12-21)",locomotives,2026,https://en.wikipedia.org/wiki/DRG_Class_86,Wikipedia,"In all over 12 locomotives remain (excluding memorial ones), of which 9 are in Germany.",
+RS-024-007,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DRG_Class_86,Wikipedia,Coal,
 RS-024-008,name,German class 62,,,https://en.wikipedia.org/wiki/DRG_Class_62,Wikipedia,"The only surviving locomotive, no. 62 015",
 RS-024-008,kind,steam,,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/steam-locomotives/62-015,history society,tender steam engine for pessenger trains,
 RS-024-008,country,Germany,,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/steam-locomotives/62-015,history society,Henschel & Sohn (Kassel),
@@ -170,7 +172,7 @@ RS-024-008,capacity,14 m³ water,m³,,https://igbwdresdenaltstadt.de/index.php/e
 RS-024-008,what_it_pulled,passenger trains,,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/steam-locomotives/62-015,history society,tender steam engine for pessenger trains,
 RS-024-008,retired,1973 (per Wikipedia),,1973,https://en.wikipedia.org/wiki/DRG_Class_62,Wikipedia,1973,
 RS-024-008,survivors_today,1 (62 015) (page copy dated 2026-12-21),locomotives,2026,https://en.wikipedia.org/wiki/DRG_Class_62,Wikipedia,"The only surviving locomotive, no. 62 015",
-RS-024-009,name,"ELNA standard locomotive, eight-coupled type (184 DME)",,,https://bahnwelt.de/en/?p=6584,museum,“Engeren Lokomotiv-Normen-Ausschuss (ELNA)”,Narrower Locomotive Standards Committee (ELNA)
+RS-024-009,name,"ELNA 6 standard locomotive, eight-coupled type (184 DME)",,,https://bahnwelt.de/en/?p=6584,museum,"The ELNA 6, one of which we have in our home, is one of the heaviest locomotives in the ELNA range",Narrower Locomotive Standards Committee (ELNA)
 RS-024-009,kind,steam,,,https://bahnwelt.de/en/?p=6584,museum,2 Heißdampfzylinder,2 superheated-steam cylinders
 RS-024-009,country,Germany,,,https://bahnwelt.de/en/?p=6584,museum,"Henschel & Sohn, Kassel",
 RS-024-009,railroad,Farge-Vegesacker Railway (No. 203),,,https://bahnwelt.de/en/?p=6584,museum,came to the Farge-Vegesacker Railway as No. 203,
@@ -187,7 +189,8 @@ RS-024-009,retired,1972 (184 DME),,1972,https://bahnwelt.de/en/?p=6584,museum,"I
 RS-024-010,name,German class 03,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-light-01,museum,"between 1930 and 1938, the class 03 was built with an axle load of 18 tonnes",
 RS-024-010,kind,steam,,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/steam-locomotives/03-001,history society,steam engine for fast trains,
 RS-024-010,country,Germany,,,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/steam-locomotives/03-001,history society,Borsig (Berlin),
-RS-024-010,railroad,Deutsche Reichsbahn and Deutsche Bundesbahn (03 131 at Ulm to 1972),,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-light-01,museum,Its active service ended in 1972 at the Ulm depot.,
+RS-024-010,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRG_Class_03,Wikipedia,standard express train locomotives (Einheitslokomotiven) in service with the Deutsche Reichsbahn.,
+RS-024-010,railroad,later Deutsche Bundesbahn,,,https://en.wikipedia.org/wiki/DRG_Class_03,Wikipedia,Deutsche Bundesbahn's operating fleet,
 RS-024-010,maker,"Henschel & Sohn, Kassel (03 131)",,1933,https://www.dampflokmuseum.de/en/the-museum/exponate/the-light-01,museum,"HENSCHEL & SOHN GMBH, KASSEL",
 RS-024-010,maker,"Borsig, Berlin (03 001)",,1930,https://igbwdresdenaltstadt.de/index.php/en/vehicle-presentation/steam-locomotives/03-001,history society,Borsig (Berlin),
 RS-024-010,first_built,1930,,1930,https://www.dampflokmuseum.de/en/the-museum/exponate/the-light-01,museum,"between 1930 and 1938, the class 03 was built with an axle load of 18 tonnes",
@@ -226,7 +229,7 @@ RS-024-011,what_it_pulled,"long-distance express trains, mostly Hanseat and Doms
 RS-024-011,known_faults,the streamlined casing was not very effective and was removed,,,https://dbmuseum.de/en/nuremberg/vehicles/express-locomotive-05-001,museum,the streamlining did not prove very effective and was removed from all the locomotives,
 RS-024-011,retired,1958,,1958,https://en.wikipedia.org/wiki/DRG_Class_05,Wikipedia,In July 1958 the 05 were replaced by the diesel-hydraulic DB Class V 200,
 RS-024-011,replaced_by,class V 200 diesel-hydraulic locomotives,,1958,https://en.wikipedia.org/wiki/DRG_Class_05,Wikipedia,In July 1958 the 05 were replaced by the diesel-hydraulic DB Class V 200,
-RS-024-011,survivors_today,"1 (05 001, DB Museum, Nuremberg) (checked 2026-12-24)",locomotives,2026,https://en.wikipedia.org/wiki/DRG_Class_05,Wikipedia,05 001 went to the Verkehrsmuseum Nürnberg,
+RS-024-011,survivors_today,"1 (05 001, DB Museum, Nuremberg) (checked 2026-12-24)",locomotives,2026,https://en.wikipedia.org/wiki/DRG_Class_05,Wikipedia,"One preserved, remainder scrapped",
 RS-024-012,name,German class 50,,,https://www.wutachtalbahn.de/fahrzeuge/502988/br50-infos,preserved railway,Bis 1943 wurden 3164 Maschinen der Baureihe 50 von nahezu allen europäischen Lokomotivfabriken gebaut.,"By 1943, 3164 engines of class 50 had been built by almost all European locomotive works."
 RS-024-012,kind,steam,,,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,SUPERHEATER HEATING SURFACE,
 RS-024-012,country,Germany,,,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,among the most successful designs of the Deutsche Reichsbahn,
@@ -236,6 +239,7 @@ RS-024-012,maker,Henschel & Sohn (650) and Berliner Maschinenbau (370) among the
 RS-024-012,first_built,1939,,1939,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,Between 1939 and 1948,
 RS-024-012,last_built,1948,,1948,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,Between 1939 and 1948,
 RS-024-012,number_built,"3,164 (whole class, all makers)",locomotives,,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,"3,164 machines were built in almost all European locomotive factories.",
+RS-024-012,number_built,"3,160 (Wikipedia data box)",,,https://en.wikipedia.org/wiki/DRB_Class_50,Wikipedia,3160,
 RS-024-012,wheel_arrangement,1'E h2,,,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,1´E h2 G 56.15,
 RS-024-012,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRB_Class_50,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-024-012,length,"22,940 mm over buffers",mm,,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,22 940 mm,
@@ -245,7 +249,8 @@ RS-024-012,top_speed,maximum: 80 km/h forward and backward,km/h,,https://www.wut
 RS-024-012,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DRB_Class_50,Wikipedia,Coal,
 RS-024-012,capacity,8 t coal,t,,https://en.wikipedia.org/wiki/DRB_Class_50,Wikipedia,8 t (7.9 long tons; 8.8 short tons),
 RS-024-012,capacity,26 m³ water,m³,,https://en.wikipedia.org/wiki/DRB_Class_50,Wikipedia,"26 m3 (5,720 imp gal; 6,870 US gal)",
-RS-024-012,what_it_pulled,freight trains; also used on branch lines with light track,,,https://www.wutachtalbahn.de/fahrzeuge/502988/br50-infos,preserved railway,Die Güterzuglokomotiven der Baureihe 50 zählen zu den bewährtesten Konstruktionen der Deutschen Reichsbahn.,The class 50 freight locomotives are among the most proven designs of the Deutsche Reichsbahn.
+RS-024-012,what_it_pulled,freight trains; also used on branch lines thanks to the low axle load,,,https://www.wutachtalbahn.de/fahrzeuge/502988/br50-infos,preserved railway,"Universalgattung geworden, die Dank der niedrigen Achslast auch auf Nebenbahnen eingesetzt werden konnten.","became a universal type which, thanks to the low axle load, could also be used on branch lines."
+RS-024-012,what_it_pulled,freight trains,,,https://www.wutachtalbahn.de/fahrzeuge/502988/br50-infos,preserved railway,Die Güterzuglokomotiven der Baureihe 50 zählen zu den bewährtesten Konstruktionen der Deutschen Reichsbahn.,The class 50 freight locomotives are among the most proven designs of the Deutsche Reichsbahn.
 RS-024-012,known_faults,too long for many branch-line turntables,,,https://www.dampflokmuseum.de/en/the-museum/exponate/built-for-all-tasks,museum,turntables within the branch line network were often not made for such long machines,
 RS-024-012,retired,1977 (Deutsche Bundesbahn),,1977,https://en.wikipedia.org/wiki/DRB_Class_50,Wikipedia,The last DB locomotives were retired from Duisburg-Wedau in 1977.,
 RS-024-012,retired,"1987 (East Germany, with the rebuilds)",,1987,https://en.wikipedia.org/wiki/DRB_Class_50,Wikipedia,the last ones ended their active duties in 1987 together with the rebuilds (Rekoloks).,
@@ -278,7 +283,7 @@ RS-024-013,survivors_today,"21 preserved, per Wikipedia (page copy dated 2026-12
 RS-024-014,name,German class 01.10,,,https://bahnwelt.de/en/?p=6497,museum,The class 01.10 was an express locomotive that was a further development of the class 01.,
 RS-024-014,kind,steam,,,https://bahnwelt.de/en/?p=6497,museum,3 Heißdampfzylinder,3 superheated-steam cylinders
 RS-024-014,country,Germany,,,https://bahnwelt.de/en/?p=6497,museum,"Berliner Maschinenbau-Actien-Gesellschaft vormals L. Schwartzkopff, Wildau",
-RS-024-014,railroad,"Deutsche Reichsbahn, later Deutsche Bundesbahn (as 011 and 012)",,1971,https://bahnwelt.de/en/?p=6497,museum,In 1971 the locomotive was taken out of service as 011 056-9.,
+RS-024-014,railroad,"Deutsche Reichsbahn, later Deutsche Bundesbahn (as 011 and 012)",,1971,https://bahnwelt.de/en/?p=6497,museum,In 1971 the locomotive was taken out of service as 011 056-9,
 RS-024-014,maker,"Berliner Maschinenbau (formerly L. Schwartzkopff), Wildau",,,https://bahnwelt.de/en/?p=6497,museum,"Berliner Maschinenbau-Actien-Gesellschaft vormals L. Schwartzkopff, Wildau",
 RS-024-014,first_built,1939,,1939,https://en.wikipedia.org/wiki/DRB_Class_01.10,Wikipedia,1939–1940,
 RS-024-014,last_built,1940,,1940,https://en.wikipedia.org/wiki/DRB_Class_01.10,Wikipedia,1939–1940,
@@ -299,15 +304,18 @@ RS-024-014,known_faults,boilers made of non-durable St 47 K steel,,,https://en.w
 RS-024-014,retired,"1975 (last scheduled services, Rheine)",,1975,https://en.wikipedia.org/wiki/DRB_Class_01.10,Wikipedia,"On 31 May 1975, the remaining engines from Rheine shed ran the last scheduled services",
 RS-024-014,survivors_today,"10 preserved, per Wikipedia (page copy dated 2026-12-21)",locomotives,2026,https://en.wikipedia.org/wiki/DRB_Class_01.10,Wikipedia,"Thanks to their relatively recent withdrawal from service, ten of these locomotives have been preserved.",
 RS-024-015,name,German class 52 war locomotive (Kriegslok),,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-war-locomotive,museum,"More than 7,000 exemplars of the class 52 war locomotives (""Kriegsloks"") were built from 1942.",
+RS-024-015,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,The Deutsche Reichsbahn's Class 52 is a German coal-fired steam locomotive,
 RS-024-015,kind,steam,,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,is a German coal-fired steam locomotive built in large numbers after 1941,
-RS-024-015,country,Germany,,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,is a German coal-fired steam locomotive built in large numbers after 1941,
+RS-024-015,country,Germany,,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,The Deutsche Reichsbahn's Class 52 is a German coal-fired steam locomotive,
 RS-024-015,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,is a German coal-fired steam locomotive built in large numbers after 1941,
 RS-024-015,railroad,later Deutsche Bundesbahn (to 1962),,1962,https://www.dampflokmuseum.de/en/the-museum/exponate/the-war-locomotive,museum,The DB retired its last 52 back in 1962.,
 RS-024-015,maker,"F. Schichau, Elbing (52 5804)",,1944,https://www.dampflokmuseum.de/en/the-museum/exponate/the-war-locomotive,museum,"F. SCHICHAU GMBH, ELBING",
-RS-024-015,maker,"Maschinenbau und Bahnbedarf (MBA), formerly Orenstein & Koppel (Sinsheim engine)",,1944,https://www.technik-museum.de/en/discover/exhibits/german-class-52-war-locomotive/,museum,"The locomotive was built in 1944 by Berliner Maschinenbau- und Bahnbedarfs AG (MBA), formerly Orenstein & Koppel.",
+RS-024-015,maker,"Berliner Maschinenbau- und Bahnbedarfs AG (MBA), formerly Orenstein & Koppel (Sinsheim engine)",,1944,https://www.technik-museum.de/en/discover/exhibits/german-class-52-war-locomotive/,museum,"The locomotive was built in 1944 by Berliner Maschinenbau- und Bahnbedarfs AG (MBA), formerly Orenstein & Koppel.",
 RS-024-015,designer,Richard Wagner,,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,They were designed by Richard Wagner,
 RS-024-015,first_built,1942,,1942,https://www.dampflokmuseum.de/en/the-museum/exponate/the-war-locomotive,museum,"More than 7,000 exemplars of the class 52 war locomotives (""Kriegsloks"") were built from 1942.",
 RS-024-015,number_built,"more than 7,000 (whole class, all makers)",locomotives,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-war-locomotive,museum,"More than 7,000 exemplars of the class 52 war locomotives (""Kriegsloks"") were built from 1942.",
+RS-024-015,number_built,"7,794 (Wikipedia data box)",,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,"7,794",
+RS-024-015,number_built,"probably 6,719 (Wikipedia text)",,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,giving a class total of probably 6719 units,
 RS-024-015,wheel_arrangement,1'E h2,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-war-locomotive,museum,1´E h2 G 56.15,
 RS-024-015,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-024-015,length,"22,975 mm over buffers",mm,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-war-locomotive,museum,22 975 mm,
@@ -323,12 +331,14 @@ RS-024-015,replaced_by,more modern locomotives (Western Europe),,,https://en.wik
 RS-024-015,survivors_today,"20 preserved in Germany, per Wikipedia (page copy dated 2026-12-21)",locomotives,2026,https://en.wikipedia.org/wiki/DRB_Class_52,Wikipedia,A total of 20 are preserved in Germany.,
 RS-024-016,name,German class 42 war locomotive,,,https://real.mtak.hu/196065/1/KatLog%2016%20doc%20A%20BR%2042%20mozdony.pdf,engineering journal,A BR 42-ES HADIMOZDONY-SOROZAT,The BR 42 war locomotive series
 RS-024-016,kind,steam,,,https://real.mtak.hu/196065/1/KatLog%2016%20doc%20A%20BR%2042%20mozdony.pdf,engineering journal,gőznyomás: 16 bar.,steam pressure: 16 bar.
+RS-024-016,first_built,"1943 (first two prototypes, completed in August)",,1943,https://real.mtak.hu/196065/1/KatLog%2016%20doc%20A%20BR%2042%20mozdony.pdf,engineering journal,"A Henschel gyárában 1943 augusztusában elkészült két prototípus mozdony, a 42 001-es és a 42 002-es.","In August 1943 two prototype locomotives, 42 001 and 42 002, were completed at the Henschel works."
 RS-024-016,country,Germany,,,https://en.wikipedia.org/wiki/DRB_Class_42,Wikipedia,"DRG 42 001 ... 42 2810, 42 0001 + 42 0002.",
 RS-024-016,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRB_Class_42,Wikipedia,"DRG 42 001 ... 42 2810, 42 0001 + 42 0002.",
 RS-024-016,maker,"Henschel & Sohn (2), Berliner Maschinenbau (308) and others",,,https://en.wikipedia.org/wiki/DRB_Class_42,Wikipedia,Henschel & Sohn (2); Berliner Maschinenbau (308),
 RS-024-016,last_built,1949,,1949,https://real.mtak.hu/196065/1/KatLog%2016%20doc%20A%20BR%2042%20mozdony.pdf,engineering journal,1949-ig folytatódott.,continued until 1949.
 RS-024-016,number_built,"1,061 (all makers, per the 2020 article)",locomotives,,https://real.mtak.hu/196065/1/KatLog%2016%20doc%20A%20BR%2042%20mozdony.pdf,engineering journal,összesen 1061 volt a teljes legyártott mennyiség.,the full quantity made was 1061 in all.
 RS-024-016,number_built,859 (Wikipedia text),locomotives,,https://en.wikipedia.org/wiki/DRB_Class_42,Wikipedia,"The total of 859 units,",
+RS-024-016,number_built,935 (Wikipedia data box),,,https://en.wikipedia.org/wiki/DRB_Class_42,Wikipedia,935,
 RS-024-016,wheel_arrangement,2-10-0,,,https://en.wikipedia.org/wiki/DRB_Class_42,Wikipedia,2-10-0,
 RS-024-016,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DRB_Class_42,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-024-016,length,"23,000 mm between buffers",mm,,https://real.mtak.hu/196065/1/KatLog%2016%20doc%20A%20BR%2042%20mozdony.pdf,engineering journal,ütközők közötti hossz: 23 000 mm;,"length between buffers: 23,000 mm;"
@@ -347,7 +357,7 @@ RS-024-017,kind,steam,,,https://stoomtrein.org/en/collectie/baureihe-23/,preserv
 RS-024-017,country,Germany,,,https://www.bahnpark-augsburg.de/fileadmin/user_upload/pdf/DB_23_105_Infoblatt.pdf,museum,1949 entstand in Westdeutschland aus den Trümmern der alten Reichsbahn,"In 1949, out of the ruins of the old Reichsbahn, there arose in West Germany"
 RS-024-017,railroad,Deutsche Bundesbahn (DB),,,https://stoomtrein.org/en/collectie/baureihe-23/,preserved railway,were passenger train locomotives of the Deutsche Bundesbahn,
 RS-024-017,maker,"Arnold Jung, Kirchen/Sieg (maker of 23 019)",,1952,https://www.dampflokmuseum.de/en/the-museum/exponate/the-new-mixed-traffic-locomotive,museum,ARNOLD JUNG GMBH JUNGENTHAL NEAR KIRCHEN/SIEG,
-RS-024-017,designer,Vereinigung Deutscher Lokomotivfabriken (named as originating firm),,,https://www.aalen.de/sixcms.php/media.php/166/Die%20Personenzugdampflokomotive%2023%20029.pdf,other site,Urheberfirma: Vereinigung Deutscher Lokomotivfabriken,Originating firm: Association of German Locomotive Works
+RS-024-017,designer,Vereinigung Deutscher Lokomotivfabriken (named as originating firm),,,https://www.aalen.de/sixcms.php/media.php/166/Die%20Personenzugdampflokomotive%2023%20029.pdf,other site,Vereinigung Deutscher Lokomotivfabriken,Originating firm: Association of German Locomotive Works
 RS-024-017,first_built,1950,,1950,https://www.bahnpark-augsburg.de/fileadmin/user_upload/pdf/DB_23_105_Infoblatt.pdf,museum,Im Dezember 1950 wurden die ersten fünf Loks der Baureihe 23 fabrikneu an das Bahnbetriebswerk Kempten,In December 1950 the first five class 23 engines were [delivered] factory-new to the Kempten depot
 RS-024-017,last_built,1959,,1959,https://stoomtrein.org/en/collectie/baureihe-23/,preserved railway,the 23 105 is the last DB steam locomotive built (1959).,
 RS-024-017,number_built,105 (whole class),,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-new-mixed-traffic-locomotive,museum,"With 105 units made, it was the Deutsche Bahn's most commonly built",
@@ -372,6 +382,8 @@ RS-024-017,retired,1972 (23 105),,1972,https://www.bahnpark-augsburg.de/fileadmi
 RS-024-017,survivors_today,"at least five: 23 019 (Neuenmarkt), 23 029 (Aalen monument), 23 071 and 23 076 (VSM, Netherlands), 23 105 (Augsburg); checked 24 Dec 2026",,2026,https://stoomtrein.org/en/collectie/baureihe-23/,preserved railway,"23 076 was the first 23-er to join the VSM in 1976, followed by 23 071 in 1978.",
 RS-024-017,survivors_today,23 029 stands as a monument in Aalen,,1980,https://www.aalen.de/sixcms.php/media.php/166/Die%20Personenzugdampflokomotive%2023%20029.pdf,other site,als Denkmallokomotive im Jahre 1980 beim Berufsschulzentrum Aalen aufgestellt,set up as a monument locomotive at the Aalen vocational school centre in 1980
 RS-024-017,survivors_today,23 105 on loan to Bahnpark Augsburg since 2023,,2023,https://www.bahnpark-augsburg.de/fileadmin/user_upload/pdf/DB_23_105_Infoblatt.pdf,museum,2023 ging die Lok als langfristige Leihgabe an den Bahnpark Augsburg über.,In 2023 the engine passed to Bahnpark Augsburg as a long-term loan.
+RS-024-017,weight,132 t in working order (basis not stated),t,,https://stoomtrein.org/en/collectie/baureihe-23/,preserved railway,132 ton,
+RS-024-017,survivors_today,23 019 is an exhibit at Neuenmarkt,,2026,https://www.dampflokmuseum.de/en/the-museum/exponate/the-new-mixed-traffic-locomotive,museum,"The 23 019, built by Jung (Jungenthal) in 1952, was initially assigned to the Mainz depot.",
 RS-024-018,name,DB Class 82 (Baureihe 82),,,https://en.wikipedia.org/wiki/DB_Class_82,Wikipedia,The DB Class 82 was a goods train tank locomotive with the Deutsche Bundesbahn in Germany,
 RS-024-018,kind,steam,,,https://en.wikipedia.org/wiki/DB_Class_82,Wikipedia,Steam,
 RS-024-018,country,Germany,,,https://en.wikipedia.org/wiki/DB_Class_82,Wikipedia,The DB Class 82 was a goods train tank locomotive with the Deutsche Bundesbahn in Germany,
@@ -443,7 +455,7 @@ RS-024-021,kind,steam,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the
 RS-024-021,country,Germany,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,"FRIEDRICH KRUPP GMBH, ESSEN",
 RS-024-021,railroad,Deutsche Bundesbahn (DB),,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,The class 10 was the last new steam locomotive developed for the Deutsche Bahn.,
 RS-024-021,maker,"Friedrich Krupp GmbH, Essen (maker of 10 001)",,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,"FRIEDRICH KRUPP GMBH, ESSEN",
-RS-024-021,first_built,1956 (10 001),,1956,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,1956,
+RS-024-021,first_built,1956 (10 001; the same page says both engines were completed in 1957/58),,1956,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,1956,
 RS-024-021,number_built,2 (whole class),,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,Only two units were built.,
 RS-024-021,wheel_arrangement,"2'C1' h3 (4-6-2, three cylinders)",,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,2´C1´ h3 S 36.22,
 RS-024-021,length,"26,503 mm over buffers, with tender",mm,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,26 503 mm,
@@ -454,7 +466,8 @@ RS-024-021,what_it_pulled,express trains,,,https://www.dampflokmuseum.de/en/the-
 RS-024-021,retired,just under 10 years after they were built,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,"Just under 10 years later, the beautiful engines were taken out of service.",
 RS-024-021,why_replaced,no specific need for them any longer as electric and diesel traction arrived,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,there was no longer any specific need for them.,
 RS-024-021,why_replaced,change to electric and diesel engines was near,,,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,"The switch to electric and diesel locomotives was imminent, but not yet foreseeable.",
-RS-024-021,survivors_today,"1: 10 001, German Steam Locomotive Museum, Neuenmarkt; checked 23 Dec 2026",,2026,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,The 10 001 is the last remaining exemplar and today's trademark of this museum.,
+RS-024-021,survivors_today,"1: 10 001, German Steam Locomotive Museum, Neuenmarkt; checked 23 Dec 2026",,2026,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,The 10 001 is the last remaining exemplar and today’s trademark of this museum.,
+RS-024-021,first_built,1957/58 (completion of both engines),,1957,https://www.dampflokmuseum.de/en/the-museum/exponate/the-final-culmination,museum,When the two class 10 units were completed in 1957/58,
 RS-024-022,name,DR Class 23.10 (from 1970 Class 35.10),,,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,"The steam locomotives of DR Class 23.10, (from 1 June 1970 Class 35.10) were passenger train engines",
 RS-024-022,kind,steam,,,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,"The steam locomotives of DR Class 23.10, (from 1 June 1970 Class 35.10) were passenger train engines",
 RS-024-022,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,were passenger train engines built for the Deutsche Reichsbahn,
@@ -474,7 +487,7 @@ RS-024-022,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DR_Class_23.10,W
 RS-024-022,capacity,28 m³ water; 10 t coal,m3,,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,"28 m3 (6,160 imp gal; 7,400 US gal)",
 RS-024-022,capacity,10 t coal,t,,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,10 t (9.8 long tons; 11 short tons),
 RS-024-022,what_it_pulled,light to medium express trains; passenger trains,,,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,they were used for light to medium express train services,
-RS-024-022,retired,"May 1977 (last regular engines, Nossen); 35 1113 ran until 1985",,1977,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,The last engines were retired from Nossen in May 1977,
+RS-024-022,retired,"May 1977 (last regular engines, Nossen); 35 1113 ran until 1985; the page table says 1991",,1977,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,The last engines were retired from Nossen in May 1977,
 RS-024-022,retired,1985 (35 1113),,1985,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,number 35 1113 however had to be reactivated due to the energy crisis and continued in service until 1985.,
 RS-024-022,retired,1991 (table on the same page),,1991,https://en.wikipedia.org/wiki/DR_Class_23.10,Wikipedia,1991,
 RS-024-023,name,DR Class 65.10 (Baureihe 65.10),,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,The DR Class 65.10 was a class of 2-8-4 passenger train tank engine operated by the East German Deutsche Reichsbahn (DR),
@@ -488,12 +501,12 @@ RS-024-023,last_built,1957,,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipe
 RS-024-023,number_built,"95 (all; 88 for the DR, 7 for the Leuna works)",,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,"Of the total of 95 examples produced, just three engines remain:",
 RS-024-023,number_built,88 for the DR,,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,DR: 88,
 RS-024-023,number_built,7 for the Leuna works,,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,Leuna: 7,
-RS-024-023,wheel_arrangement,1D2 (2-8-4T),,1956,https://www.deutsche-digitale-bibliothek.de/item/42Q5LWJZ6VIACVFK5CCR5BAQ4HZ3UHSG,archive,"Betriebsbuch Dampflokomotive 1500 PS 1D2 n2, 1435 mm Spur, Baureihe 65/10, Fabriknummer: 121041.","Operating book, steam locomotive 1500 PS 1D2 n2, 1435 mm gauge, class 65/10, works number 121041."
-RS-024-023,track_gauge,1435 mm,mm,1956,https://www.deutsche-digitale-bibliothek.de/item/42Q5LWJZ6VIACVFK5CCR5BAQ4HZ3UHSG,archive,"Betriebsbuch Dampflokomotive 1500 PS 1D2 n2, 1435 mm Spur, Baureihe 65/10, Fabriknummer: 121041.","Operating book, steam locomotive 1500 PS 1D2 n2, 1435 mm gauge, class 65/10, works number 121041."
+RS-024-023,wheel_arrangement,1D2 (2-8-4T),,1956,https://www.deutsche-digitale-bibliothek.de/item/42Q5LWJZ6VIACVFK5CCR5BAQ4HZ3UHSG,archive,"Betriebsbuch Dampflokomotive 1500 PS 1D2 n2, 1435 mm Spur, Baureihe 65/10, Fabriknummer: 121041","Operating book, steam locomotive 1500 PS 1D2 n2, 1435 mm gauge, class 65/10, works number 121041."
+RS-024-023,track_gauge,1435 mm,mm,1956,https://www.deutsche-digitale-bibliothek.de/item/42Q5LWJZ6VIACVFK5CCR5BAQ4HZ3UHSG,archive,"Betriebsbuch Dampflokomotive 1500 PS 1D2 n2, 1435 mm Spur, Baureihe 65/10, Fabriknummer: 121041","Operating book, steam locomotive 1500 PS 1D2 n2, 1435 mm gauge, class 65/10, works number 121041."
 RS-024-023,length,"17,500 mm over buffers",mm,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,"17,500 mm (57 ft 5 in)",
 RS-024-023,weight,"121.7 t (tank engine, service weight)",t,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,121.7 t (119.8 long tons; 134.2 short tons),
-RS-024-023,power,"1,500 PS (indicated, per Wikipedia; maker's operating book prints 1500 PS)",PS,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,"1,500 PS (1,100 kW; 1,480 hp)",
-RS-024-023,power,"1500 PS (maker's operating book, basis not stated)",PS,1956,https://www.deutsche-digitale-bibliothek.de/item/42Q5LWJZ6VIACVFK5CCR5BAQ4HZ3UHSG,archive,"Betriebsbuch Dampflokomotive 1500 PS 1D2 n2, 1435 mm Spur, Baureihe 65/10, Fabriknummer: 121041.","Operating book, steam locomotive 1500 PS 1D2 n2, 1435 mm gauge, class 65/10, works number 121041."
+RS-024-023,power,"1,500 PS (indicated, per Wikipedia; an archived operating book also prints 1500 PS)",PS,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,"1,500 PS (1,100 kW; 1,480 hp)",
+RS-024-023,power,"1500 PS (archived operating book, basis not stated)",PS,1956,https://www.deutsche-digitale-bibliothek.de/item/42Q5LWJZ6VIACVFK5CCR5BAQ4HZ3UHSG,archive,"Betriebsbuch Dampflokomotive 1500 PS 1D2 n2, 1435 mm Spur, Baureihe 65/10, Fabriknummer: 121041","Operating book, steam locomotive 1500 PS 1D2 n2, 1435 mm gauge, class 65/10, works number 121041."
 RS-024-023,top_speed,90 km/h in both directions (maximum),km/h,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,90 km/h (56 mph) both directions,
 RS-024-023,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,Coal,
 RS-024-023,capacity,16 m³ water; 9 t coal,m3,,https://en.wikipedia.org/wiki/DR_Class_65.10,Wikipedia,"16 m3 (3,520 imp gal; 4,230 US gal)",
@@ -540,7 +553,7 @@ RS-024-025,top_speed,50 km/h backward (maximum),km/h,,https://en.wikipedia.org/w
 RS-024-025,fuel_or_current,coal; oil firing from 01 519 onward,,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,"From locomotive number 01 519, all the locomotives were given oil-firing systems when rebuilt",
 RS-024-025,capacity,34 m³ water; 10 t coal or 13.5 m³ fuel oil,m3,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,"34 m3 (7,500 imp gal; 9,000 US gal)",
 RS-024-025,capacity,10 t coal,t,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,10 tonnes (9.8 long tons; 11 short tons),
-RS-024-025,what_it_pulled,"express trains, including cross-border traffic to Bebra and Hamburg-Altona",,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,The latter was required for the border-crossing traffic to Bebra and Hamburg-Altona,
+RS-024-025,what_it_pulled,express trains; also cross-border traffic to Bebra and Hamburg-Altona,,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,The latter was required for the border-crossing traffic to Bebra and Hamburg-Altona,
 RS-024-025,known_faults,Boxpok wheels had manufacturing defects; fractured spokes,,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,"These did not prove themselves, however, due to manufacturing defects",
 RS-024-025,known_faults,fractured spokes on coupled wheels,,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,the coupled wheelsets on many engines had to be replaced due to fractured spokes,
 RS-024-025,retired,oil-fired engines in the early 1980s; last engine 1991,,,https://en.wikipedia.org/wiki/DR_Class_01.5,Wikipedia,During the course of the oil crisis in the early 1980s all the oil-fired locomotives were withdrawn.,
@@ -589,6 +602,7 @@ RS-024-027,known_faults,serious frame and boiler damage by the late 1980s,,,http
 RS-024-027,retired,from 1976 (some; others still work),,,https://en.wikipedia.org/wiki/DR_Class_99.77-79,Wikipedia,from 1976,
 RS-024-027,survivors_today,several still work in Saxony and on Rügen; 99 788 at the Warthausen-Ochsenhausen line; checked 21 Dec 2026,,2026,https://en.wikipedia.org/wiki/DR_Class_99.77-79,Wikipedia,Today the engines continue to work a lot of the traffic on their original routes.,
 RS-024-027,survivors_today,99 788 at the Warthausen-Ochsenhausen museum railway,,,https://en.wikipedia.org/wiki/DR_Class_99.77-79,Wikipedia,"One locomotive, no. 99 788, was sold to the museum railway from Warthausen to Ochsenhausen",
+RS-024-027,survivors_today,engines on the island of Rügen,,2026,https://en.wikipedia.org/wiki/DR_Class_99.77-79,Wikipedia,on the island of Rügen in the Baltic Sea,
 RS-024-028,name,DR Class 99.23-24 (99 7231 to 99 7247),,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Auf der Brockenbahn kommen vor allem Lokomotiven der Baureihe 99 7231 bis 99 7247 zum Einsatz.,On the Brocken line mainly locomotives of class 99 7231 to 99 7247 are used.
 RS-024-028,kind,steam,,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,"Die HSB beziffert die Leistung ihrer Dampflokomotiven mit rund 700 PS, umgerechnet etwa 515 kW.","The HSB puts the power of its steam locomotives at around 700 PS, about 515 kW."
 RS-024-028,country,Germany,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,metre gauge tank locomotives built by the Deutsche Reichsbahn (DR) in East Germany from 1954 to 1956.,
@@ -596,8 +610,8 @@ RS-024-028,railroad,Deutsche Reichsbahn (East Germany); now Harzer Schmalspurbah
 RS-024-028,maker,"VEB Lokomotivbau ""Karl Marx"" Babelsberg",,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,"VEB Lokomotivbau ""Karl Marx"" Babelsberg",
 RS-024-028,first_built,1954,,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Die 17 Maschinen wurden zwischen 1954 und 1956 gebaut.,The 17 machines were built between 1954 and 1956.
 RS-024-028,last_built,1956,,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Die 17 Maschinen wurden zwischen 1954 und 1956 gebaut.,The 17 machines were built between 1954 and 1956.
-RS-024-028,number_built,17 (engines 99 231 to 99 247),,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Die 17 Maschinen wurden zwischen 1954 und 1956 gebaut.,The 17 machines were built between 1954 and 1956.
-RS-024-028,number_built,"21 (Wikipedia table, total produced)",,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,21,
+RS-024-028,number_built,"17 for the Deutsche Reichsbahn (99 231 to 99 247); Wikipedia counts 21 in all, listing 4 for Soviet Railways",,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Die 17 Maschinen wurden zwischen 1954 und 1956 gebaut.,The 17 machines were built between 1954 and 1956.
+RS-024-028,number_built,"21 (Wikipedia, total produced for all owners)",,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,21,
 RS-024-028,wheel_arrangement,1'E1' (2-10-2T),,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,"Die Achsfolge 1’E1’ steht für eine vorauslaufende Laufachse, fünf Kuppelachsen und eine nachlaufende Laufachse.","The wheel arrangement 1'E1' means one leading axle, five coupled axles and one trailing axle."
 RS-024-028,track_gauge,1000 mm,mm,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Die Strecke besitzt eine Spurweite von 1000 mm und ist als reine Adhäsionsbahn ausgeführt.,The line has a gauge of 1000 mm and is laid out as a pure adhesion railway.
 RS-024-028,length,"11,730 mm over couplers",mm,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,"11,730 mm",
@@ -605,14 +619,18 @@ RS-024-028,weight,"64.5 t (tank engine, full supplies)",t,,https://www.ingenieur
 RS-024-028,power,"about 700 PS (operator's figure, basis not stated)",PS,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,"Die HSB beziffert die Leistung ihrer Dampflokomotiven mit rund 700 PS, umgerechnet etwa 515 kW.","The HSB puts the power of its steam locomotives at around 700 PS, about 515 kW."
 RS-024-028,pulling_force,102.9 kN,kN,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,"102.9 kN (23,100 lbf)",
 RS-024-028,top_speed,40 km/h in both directions (permitted),km/h,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Ihre Höchstgeschwindigkeit beträgt vorwärts wie rückwärts 40 km/h.,Their top speed is 40 km/h forward and backward.
-RS-024-028,fuel_or_current,coal (some burned oil after 1977),,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Eine Lok kann bis zu 4 t Kohle und 8 m³ Wasser mitführen.,An engine can carry up to 4 t of coal and 8 m³ of water.
-RS-024-028,fuel_or_current,oil for a time on converted engines,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,converted to primary oil-firing between 1977 and 1983,
+RS-024-028,fuel_or_current,coal (the 17 German engines were converted to oil firing between 1977 and 1983 and later back to coal),,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Eine Lok kann bis zu 4 t Kohle und 8 m³ Wasser mitführen.,An engine can carry up to 4 t of coal and 8 m³ of water.
+RS-024-028,fuel_or_current,oil for a time on converted engines,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,The 17 German engines were converted to primary oil-firing between 1977 and 1983,
 RS-024-028,capacity,8 m³ water; 4 t coal,m³; t,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Eine Lok kann bis zu 4 t Kohle und 8 m³ Wasser mitführen.,An engine can carry up to 4 t of coal and 8 m³ of water.
 RS-024-028,what_it_pulled,trains on the Brocken line,,,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Auf der Brockenbahn kommen vor allem Lokomotiven der Baureihe 99 7231 bis 99 7247 zum Einsatz.,On the Brocken line mainly locomotives of class 99 7231 to 99 7247 are used.
 RS-024-028,known_faults,plate frames cracked and distorted; trouble with curve running,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,caused maintenance difficulties from the outset due to cracks and distortion,
 RS-024-028,known_faults,trouble with curve running,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,Due to problems with curve running,
 RS-024-028,survivors_today,"all 17 exist in the Harz; about ten in regular service; article of July 2026, checked 24 Dec 2026",,2026,https://www.ingenieur.de/technik/fachbereiche/verkehr/700-ps-gegen-33-promille-so-bezwingt-die-brockenbahn-den-berg/,magazine,Rund zehn der 17 übernommenen Lokomotiven stehen planmäßig in Wernigerode und Nordhausen Nord im Einsatz.,Around ten of the 17 engines taken over are in scheduled service at Wernigerode and Nordhausen Nord.
 RS-024-028,survivors_today,"all still exist, some not working",,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,all extant and based in the Harz; some however are no longer working,
+RS-024-028,number_built,17 bought by the DR,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,A total of 17 locomotives were bought by the DR between 1954 and 1956,
+RS-024-028,number_built,4 with Soviet Railways,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,Soviet Railways (4),
+RS-024-028,power,700-750 PS indicated,PS,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,700–750 PS,
+RS-024-028,fuel_or_current,converted back to coal,,,https://en.wikipedia.org/wiki/DR_Class_99.23-24,Wikipedia,They were later converted back to coal-firing.,
 RS-024-029,name,DRG Class 99.22 (99 221 to 99 223),,,https://en.wikipedia.org/wiki/DRG_Class_99.22,Wikipedia,"The three engines of DRG Class 99.22 were standard, narrow gauge locomotives (Einheitsloks)",
 RS-024-029,kind,steam,,,https://en.wikipedia.org/wiki/DRG_Class_99.22,Wikipedia,Steam,
 RS-024-029,country,Germany,,,https://en.wikipedia.org/wiki/DRG_Class_99.22,Wikipedia,in service with the German Reichsbahn.,
@@ -702,7 +720,7 @@ RS-024-032,weight,34 t empty (Werdau engine),t,,https://sachsen.museum-digital.d
 RS-024-032,weight,49.7 t given as empty mass (Knappenrode engine),t,,https://www.kuladig.de/Objektansicht/Drucken/BKM-31000024,other site,"Leermasse: 49,7 t",Empty mass: 49.7 t
 RS-024-032,power,300 PS maximum,PS,,https://sachsen.museum-digital.de/pdf/object/113104.pdf?lang=de,museum,Maximale Leistung: 300 PS,Maximum output: 300 PS
 RS-024-032,fuel_or_current,"stored steam, charged at a filling station to about 20 bar",bar,,https://st.museum-digital.de/pdf/object/2200.pdf?lang=en,museum,wurde an einer Füllstation mit Dampf bis ca. 20 bar,was [charged] at a filling station with steam up to about 20 bar
-RS-024-032,capacity,17.8 m³ water (21 m³ vessel); carries no fuel,m³,,https://sachsen.museum-digital.de/pdf/object/113104.pdf?lang=de,museum,"Wasserinhalt: 17,8 m³",Water content: 17.8 m³
+RS-024-032,capacity,17.8 m³ water (21 m³ vessel),m³,,https://sachsen.museum-digital.de/pdf/object/113104.pdf?lang=de,museum,"Wasserinhalt: 17,8 m³",Water content: 17.8 m³
 RS-024-032,capacity,21 m³ pressure vessel,m³,,https://sachsen.museum-digital.de/pdf/object/113104.pdf?lang=de,museum,Kesselinhalt: 21 m³,Boiler volume: 21 m³
 RS-024-032,what_it_pulled,"works shunting, including in areas at risk of fire or explosion",,,https://sachsen.museum-digital.de/pdf/object/113104.pdf?lang=de,museum,Rangierarbeiten im Werksgelände,shunting work within the works grounds
 RS-024-032,what_it_pulled,usable in areas at risk of fire and explosion,,,https://st.museum-digital.de/pdf/object/2200.pdf?lang=en,museum,Einsatzmöglichkeit in feuer- und explosionsgefährdeten Anlagenbereichen,can be used in plant areas at risk of fire and explosion
