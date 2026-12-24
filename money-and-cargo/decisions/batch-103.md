@@ -14,6 +14,7 @@
 - Lines already in batch 041 for the same year (for example Peking-Mukden 1915 and 1916, Chinese Eastern 1912) were not repeated.
 - Quotes in the China Year Book rows leave out dot leaders and set small capitals as capitals. Table rows for Shanghai-Nanking and the national railways are quoted whole, across all years.
 - The build tool's checks do not know the word fen or match Chinese cargo names to English ones. A wrapper outside the repo adds those; the tool is unchanged.
+- Dust coal at $6.40 is left undated: it is the price before the war that started in January 1911.
 - "_words" is set on one row only, the Tientsin-Pukow deficit of 1913, because the page prints the loss without a minus sign.
 
 ## Totals checked
@@ -26,6 +27,7 @@
 - Canton-Kowloon British section: the net is one dollar less than the subtraction gives in every year except 1916.
 - Shanghai-Nanking: net revenue agrees each year; the faint last digit of 1915 revenue was settled that way.
 - National railways 1990 to 2005: revenue and cost lines add up to the totals within 0.1. The profit line cannot be worked out from the others and the pages have no note.
+- Shanghai-Nanking 1915 and 1917: spending divided by revenue gives the ratio that the table labels as including depreciation.
 - Tonnage by cargo 1998 and 1999: all cargoes, including those not used, add up to the totals.
 
 ## Left out
@@ -45,3 +47,6 @@
 - No fares: the pages read had none.
 - Pay is thin: only the total salaries of the Peking-Hankow line in 1910.
 - Nothing new for the 1920s to the 1980s.
+
+## After the check
+- 99 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
