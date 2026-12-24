@@ -32,3 +32,15 @@
 ## Gaps
 - No wages, costs or everyday prices in this batch.
 - China proper in the 1920s and 1930s is still thin; see leads-119.csv.
+
+## Check (second reader)
+- All 87 records were compared with the scans: 87 kept, none removed. No amount already in the files was wrong. Changes are in batch-119-check.csv.
+- Passenger receipts for each of the three lines in 1945 and 1944 were added from page 32 of the yearbook (PDF page 47). The columns add up to the printed totals.
+- The yearbook's 1944 average fare of 1.04 yuan does not match its own totals (967,992,849.16 yuan and 880,455,157 passenger-kilometers give about 1.10). The printed figure is kept and the summaries say so.
+- The note under the monthly freight table on page 39 (October to December) is now in the summaries.
+- Only fiscal 1933 has a printed closing date (31 March 1934). The other year ends are worked out from it and worded that way.
+- The 1945 goods, line and month tables print no year on their own pages; the year comes from the title page.
+- The South Manchuria report does not say which kind of ton it uses.
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
