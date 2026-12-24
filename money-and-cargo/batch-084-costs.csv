@@ -1,5 +1,5 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-084-001,Algeria,,1868,everyday price,"road haulage (transport), Aumale to Alger",40,French francs,tonne,"What it cost to move goods by road before the railway: at least 40 francs a tonne over 123 km, sometimes 80 francs. Not a railway price."
+COST-084-001,Algeria,,1868,everyday price,"road haulage (transport), Aumale to Alger",40,French francs,tonne,"What it cost to move goods by road in 1868: at least 40 francs a tonne over 123 km, sometimes 80 francs. Not a railway price."
 COST-084-002,Tunisia,Société Nationale des Chemins de Fer Tunisiens (SNCFT),1962,taxes,taxes on gross revenue,208,Tunisian dinars (thousands),year,"Tax the railway paid on its gross income in 1962, in thousands of dinars."
 COST-084-003,Tunisia,Société Nationale des Chemins de Fer Tunisiens (SNCFT),1966,taxes,taxes on gross revenue,407,Tunisian dinars (thousands),year,"Tax the railway paid on its gross income in 1966, in thousands of dinars."
 COST-084-004,Tunisia,Société Nationale des Chemins de Fer Tunisiens (SNCFT),1967,taxes,taxes on gross revenue,482,Tunisian dinars (thousands),year,"Tax the railway paid on its gross income in 1967, in thousands of dinars. Of this, 193 thousand came from the southern network. The last figure is smudged; it was checked by adding the parts."

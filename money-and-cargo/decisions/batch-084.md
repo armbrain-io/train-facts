@@ -41,3 +41,6 @@
 - tpsalomonreinach.mom.fr: the fetcher showed a stored text of a 1921 paper on phosphate rail costs, but the page is now "not found" in the browser. Not used.
 - bibliotheques-numeriques.defense.gouv.fr: only library cards came up, no book pages.
 - cia.gov reading room: not opened; earlier batches got only a general page.
+
+## After the check
+- 122 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
