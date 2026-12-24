@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",125
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",150
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -124,3 +124,28 @@ batch,country_or_region,from_year,to_year,scope,run_order
 123,"Vietnam, Cambodia, Thailand and South Korea",1950,2026,thin countries and decades,122
 124,"Central Asia, Mongolia, Libya and Eritrea",1890,2026,countries with no rows yet,123
 125,Latvia and Lithuania,1860,2026,countries with no rows yet,124
+126,United States,1830,2000,"unused leads, railway pay and everyday prices",125
+127,Britain,1830,2000,second round of unused leads,126
+128,France,1830,2000,second round of unused leads,127
+129,Japan,1872,2026,second round of unused leads,128
+130,India,1853,2026,second round of unused leads,129
+131,"Worldwide, the First World War",1914,1918,"wartime rates, pay, prices and cargo",130
+132,"Worldwide, the Second World War",1939,1945,"wartime rates, pay, prices and cargo",131
+133,Brazil and Argentina,1857,2000,railway pay and everyday prices,132
+134,"Austria-Hungary, Austria and Hungary",1850,1980,railway pay and everyday prices,133
+135,Italy,1900,1969,"unused leads, the 1950s above all",134
+136,Canada,1836,2000,second round of unused leads,135
+137,China,1911,1937,lines outside Manchuria,136
+138,"Worldwide, panics and depressions",1873,1934,"1873 to 1879, 1893 to 1897 and 1930 to 1934",137
+139,Soviet Union and Poland,1918,1991,railway pay and fares,138
+140,Pakistan and Bangladesh,1947,2026,"thin decades, pay and fares",139
+141,"Portugal, the Netherlands and West Germany",1850,2000,railway pay and everyday prices,140
+142,"Albania, Nepal, Afghanistan, Laos, Suriname, Reunion, Guinea, Liberia and Djibouti",1860,2026,countries with no rows yet,141
+143,"Dominican Republic, Haiti, Barbados and Martinique",1845,1980,countries with no rows yet,142
+144,"Algeria, Tunisia and Morocco",1860,1980,railway pay and everyday prices,143
+145,Mexico,1870,2026,second round of unused leads,144
+146,Korea and Taiwan,1900,2026,thin decades,145
+147,Worldwide since 2010,2010,2026,"railway pay, fares and freight rates",146
+148,"Sweden, Norway, Denmark and Finland",1854,2026,thin decades,147
+149,Switzerland and Belgium,1835,2026,thin decades,148
+150,Australia and New Zealand,1850,1899,everyday prices and railway pay before 1900,149
