@@ -31,3 +31,6 @@
 
 ## Gaps
 - Nothing for the 1840s to 1890s, the 1940s, or West German railway pay. Dutch rows are few and have no wages or freight rates.
+
+## After the check
+- 108 records kept, none removed. The lignite notes have since been read to the end. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
