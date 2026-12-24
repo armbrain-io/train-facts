@@ -5696,12 +5696,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tyrrell Photographic Collection, Powerhouse Museum, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Redfern_Station,_NSW,_1900.jpg>
   - Saved as: files/62-008-P1 (stories 62-008)
+- **Zig zag railway at Lithgow.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Maksym Kozlenko
+  - Credit line: Maksym Kozlenko, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Zig_zag_railway_at_Lithgow.jpg>
+  - Saved as: files/62-012-P1 (stories 62-012, 62-018)
 - **Arhs campbelltown camden.jpg**
   - License: Public domain
   - Rights holder: Commissioner Geoff
   - Credit line: Commissioner Geoff, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Arhs_campbelltown_camden.jpg>
   - Saved as: files/62-013-P1 (stories 62-013)
+- **Albury railway station, Australia.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kabelleger / David Gubler
+  - Credit line: Kabelleger / David Gubler, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Albury_railway_station,_Australia.jpg>
+  - Saved as: files/62-014-P1 (stories 62-014)
+- **AlburyRailwayStation2.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mattinbgn
+  - Credit line: Mattinbgn, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:AlburyRailwayStation2.JPG>
+  - Saved as: files/62-014-P2 (stories 62-014)
+- **Hawkesbury River rail bridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Tim Stewart
+  - Credit line: Tim Stewart, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hawkesbury_River_rail_bridge.jpg>
+  - Saved as: files/62-016-P1 (stories 62-016)
+- **Central Station, 1924 (4010230424).jpg**
+  - License: CC BY 2.0
+  - Rights holder: State Records NSW
+  - Credit line: State Records NSW, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Central_Station,_1924_(4010230424).jpg>
+  - Saved as: files/62-017-P1 (stories 62-017, 62-021)
+- **Central railway station, Sydney, 2018 (01).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bahnfrend
+  - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Central_railway_station,_Sydney,_2018_(01).jpg>
+  - Saved as: files/62-017-P2 (stories 62-017)
+- **(1)Central Railway clock tower.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Sardaka
+  - Credit line: Sardaka, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:(1)Central_Railway_clock_tower.jpg>
+  - Saved as: files/62-021-P1 (stories 62-021)
+- **Bondi Junction railway station 20180603.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Gareth Edwards
+  - Credit line: Gareth Edwards, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bondi_Junction_railway_station_20180603.jpg>
+  - Saved as: files/62-032-P1 (stories 62-032)
 - **Albert Bridge, Brisbane 4.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Chris Olszewski
@@ -5726,12 +5774,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kuranda_railway_station,_2015_(02).JPG>
   - Saved as: files/63-014-P3 (stories 63-014)
+- **Wallangarra railway station, 2015 03.JPG**
+  - License: CC BY 4.0
+  - Rights holder: Kerry Raymond
+  - Credit line: Kerry Raymond, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wallangarra_railway_station,_2015_03.JPG>
+  - Saved as: files/63-015-P1 (stories 63-015)
+- **Wallangarra Railway Station and Complex (2008).jpg**
+  - License: CC BY 3.0
+  - Rights holder: Queensland Heritage Branch staff
+  - Credit line: Queensland Heritage Branch staff, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wallangarra_Railway_Station_and_Complex_(2008).jpg>
+  - Saved as: files/63-015-P2 (stories 63-015)
+- **Queensland State Archives 476 Longreach Railway Station Capricorn Highway Longreach March 1938.png**
+  - License: Public domain
+  - Rights holder: Queensland Agriculture and Stock Department, Publicity Branch (Queensland State Archives)
+  - Credit line: Queensland Agriculture and Stock Department, Publicity Branch (Queensland State Archives), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_476_Longreach_Railway_Station_Capricorn_Highway_Longreach_March_1938.png>
+  - Saved as: files/63-016-P1 (stories 63-016)
+- **Longreach Railway Station (2013).jpg**
+  - License: CC BY 3.0
+  - Rights holder: Vic Bushing, Queensland Heritage Branch
+  - Credit line: Vic Bushing, Queensland Heritage Branch, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Longreach_Railway_Station_(2013).jpg>
+  - Saved as: files/63-016-P2 (stories 63-016)
 - **StateLibQld 1 138039 Stanley Street, Brisbane, 1904.jpg**
   - License: Public domain
   - Rights holder: Poul C. Poulsen (State Library of Queensland)
   - Credit line: Poul C. Poulsen (State Library of Queensland), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_138039_Stanley_Street,_Brisbane,_1904.jpg>
   - Saved as: files/63-017-P1 (stories 63-017)
+- **StateLibQld 2 47712 Opening of the Daradgee Bridge over the Johnstone River for the railway link between Townsville and Cairns, 1924.jpg**
+  - License: Public domain
+  - Rights holder: The Queenslander (State Library of Queensland)
+  - Credit line: The Queenslander (State Library of Queensland), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_2_47712_Opening_of_the_Daradgee_Bridge_over_the_Johnstone_River_for_the_railway_link_between_Townsville_and_Cairns,_1924.jpg>
+  - Saved as: files/63-023-P1 (stories 63-023)
+- **Construction of the Merivale Railway Bridge, Brisbane, 1979.jpg**
+  - License: CC BY 4.0
+  - Rights holder: John Doyle
+  - Credit line: John Doyle, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Construction_of_the_Merivale_Railway_Bridge,_Brisbane,_1979.jpg>
+  - Saved as: files/63-034-P1 (stories 63-034)
+- **Kippa-Ring railway station, Brisbane, Jan 2017.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: TravellerQLD
+  - Credit line: TravellerQLD, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kippa-Ring_railway_station,_Brisbane,_Jan_2017.jpg>
+  - Saved as: files/63-038-P1 (stories 63-038)
+- **Darwin (Palmerston) to Pine Creek railway.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Bidgee
+  - Credit line: Bidgee, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Darwin_(Palmerston)_to_Pine_Creek_railway.jpg>
+  - Saved as: files/63-039-P1 (stories 63-039)
 - **First train crossing the River Torrens, Adelaide (H Glover sketch, 1856).jpg**
   - License: Public domain
   - Rights holder: H. Glover
@@ -5792,6 +5888,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bahnfrend, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Don_Rhodes_Goldsworthy_Mining_2,_2012_(2).JPG>
   - Saved as: files/64-024-P1 (stories 64-024)
+- **Pichi Richi Railway diesel locomotive NSU52 crosses Saltia Bridge, near Quorn, South Australia, with passenger train on 26 Oct 2019 (Caleb Jenkins).jpg**
+  - License: CC BY 4.0
+  - Rights holder: Caleb Jenkins
+  - Credit line: Caleb Jenkins, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pichi_Richi_Railway_diesel_locomotive_NSU52_crosses_Saltia_Bridge,_near_Quorn,_South_Australia,_with_passenger_train_on_26_Oct_2019_(Caleb_Jenkins).jpg>
+  - Saved as: files/64-030-P1 (stories 64-030)
+- **Quorn-Railway-Station.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Kerry Raymond
+  - Credit line: Kerry Raymond, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Quorn-Railway-Station.JPG>
+  - Saved as: files/64-030-P2 (stories 64-030)
 - **Railway workers in front of the locomotive used for the 1901 royal visit ATLIB 141467.png**
   - License: Public domain
   - Rights holder: None (public domain)
