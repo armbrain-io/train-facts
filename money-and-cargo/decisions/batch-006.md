@@ -34,3 +34,14 @@
 - Rock Island coal: the article's text prints 1,117,774 and the table appears to print 1,111,774. The grand total includes unlisted items, so it cannot settle it.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Third check (current rules)
+
+- Every source page was reopened and every amount, year and name matched. No record was removed.
+- Country quotes now name the United States. Quotes for job, railroad, kind and hotel item now show the value.
+- rate_kind was emptied for the Rock Island freight schedule and the Norfolk & Western ton-mile rates, because the pages do not say published, paid or average.
+- Rock Island coal: the table's 1,111,774 is legible and conflicts with the text's 1,117,774. Both are kept as facts.
+- Norfolk & Western 1887 freight tonnage was added (2,208,688, equal to local plus through). Its 1888 length of 594 miles is the year-end figure; the average operated was 542.
+- Mineral tonnage for 1888 adds to the printed 1,960,415 when "other minerals" is read as 38,892.
+- The Pacific Tourist's title page is dated 1881 but the book also carries an 1879 copyright, so its undated prices may be older.
+- Game notes now list only the rows that support them.
