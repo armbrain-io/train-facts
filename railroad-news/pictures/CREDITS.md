@@ -6632,6 +6632,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Albert Percy Godber, Godber Collection, Alexander Turnbull Library, APG-1457-1/4-G, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_workers_in_front_of_the_locomotive_used_for_the_1901_royal_visit_ATLIB_141467.png>
   - Saved as: files/66-001-P1 (stories 66-001)
+- **DSC00574 - Dorchester (48167688372).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dennis G. Jarvis
+  - Credit line: Dennis G. Jarvis, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DSC00574_-_Dorchester_(48167688372).jpg>
+  - Saved as: files/67-001-P1 (stories 67-001)
 - **The Samson on the Albion Mines Railway, designed by Peter Crerar.jpg**
   - License: Public domain
   - Rights holder: Amos Ingraham Rice
@@ -6644,12 +6650,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dennis G. Jarvis, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Samson_(23864695025).jpg>
   - Saved as: files/67-002-P2 (stories 67-002)
+- **24 William England - Clifton Depot, Canada.jpg**
+  - License: Public domain
+  - Rights holder: William England
+  - Credit line: William England, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:24_William_England_-_Clifton_Depot,_Canada.jpg>
+  - Saved as: files/67-005-P1 (stories 67-005)
+- **Flickr - …trialsanderrors - The only Route via Niagara Falls ^ Suspension Bridge, advertising poster, 1876.jpg**
+  - License: CC BY 2.0
+  - Rights holder: trialsanderrors (Flickr), from a Library of Congress print
+  - Credit line: trialsanderrors (Flickr), from a Library of Congress print, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flickr_-_…trialsanderrors_-_The_only_Route_via_Niagara_Falls_^_Suspension_Bridge,_advertising_poster,_1876.jpg>
+  - Saved as: files/67-005-P2 (stories 67-005)
 - **Railway map of Canada West.jpg**
   - License: Public domain
   - Rights holder: Maclear & Co., Toronto
   - Credit line: Maclear & Co., Toronto, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_map_of_Canada_West.jpg>
   - Saved as: files/67-006-P1 (stories 67-006)
+- **Belleville VIA Station.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Robert Taylor
+  - Credit line: Robert Taylor, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Belleville_VIA_Station.jpg>
+  - Saved as: files/67-008-P1 (stories 67-008)
 - **Prince of Wales lays last stone of Victoria Bridge.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6674,6 +6698,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Wladyslaw (Taxiarchos228), CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Brockville_-_ON_-_Railway_Tunnel.jpg>
   - Saved as: files/67-015-P2 (stories 67-015)
+- **Nanaimo 1891.jpg**
+  - License: Public domain
+  - Rights holder: J.L. Honeyman and H.R. Hyland
+  - Credit line: J.L. Honeyman and H.R. Hyland, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nanaimo_1891.jpg>
+  - Saved as: files/67-016-P1 (stories 67-016)
+- **The Bastion, Nanaimo, circa 1896 (AL+CA 803).jpg**
+  - License: Public domain
+  - Rights holder: The Elite Studio
+  - Credit line: The Elite Studio, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Bastion,_Nanaimo,_circa_1896_(AL+CA_803).jpg>
+  - Saved as: files/67-016-P2 (stories 67-016)
+- **Toronto and Nipissing Railway - Fairlie-patent double-boilered locomotive.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Toronto_and_Nipissing_Railway_-_Fairlie-patent_double-boilered_locomotive.jpg>
+  - Saved as: files/67-019-P1 (stories 67-019)
+- **Turning the First Sod on the Toronto and Nipissing Railway.gif**
+  - License: Public domain
+  - Rights holder: Canadian Illustrated News
+  - Credit line: Canadian Illustrated News, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Turning_the_First_Sod_on_the_Toronto_and_Nipissing_Railway.gif>
+  - Saved as: files/67-019-P2 (stories 67-019)
+- **1875, Intercolonial Railway, Southwest Miramichi Bridge.png**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1875,_Intercolonial_Railway,_Southwest_Miramichi_Bridge.png>
+  - Saved as: files/67-024-P1 (stories 67-024)
+- **Canada, Winnipeg, La 1ère locomotive arrivée à Winnipeg C.P.R. - A48864.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Frédéric Gadmer, Musée Albert-Kahn
+  - Credit line: Frédéric Gadmer, Musée Albert-Kahn, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Canada,_Winnipeg,_La_1ère_locomotive_arrivée_à_Winnipeg_C.P.R._-_A48864.jpg>
+  - Saved as: files/67-027-P1 (stories 67-027)
+- **QMO&OR 1880 Pont de glace photo W. Notman (cropped).jpg**
+  - License: Public domain
+  - Rights holder: William Notman
+  - Credit line: William Notman, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:QMO&OR_1880_Pont_de_glace_photo_W._Notman_(cropped).jpg>
+  - Saved as: files/67-029-P1 (stories 67-029)
+- **QMO&OR 1880 Pont de glace Gravure & photo W. Notman.jpg**
+  - License: Public domain
+  - Rights holder: William Notman
+  - Credit line: William Notman, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:QMO&OR_1880_Pont_de_glace_Gravure_&_photo_W._Notman.jpg>
+  - Saved as: files/67-029-P2 (stories 67-029)
+- **HarbourGraceNL RailwayStation.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Magicpiano
+  - Credit line: Magicpiano, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HarbourGraceNL_RailwayStation.jpg>
+  - Saved as: files/67-035-P1 (stories 67-035)
 - **LastSpike Craigellachie BC Canada.jpg**
   - License: Public domain
   - Rights holder: Alexander Ross, Best & Co., Winnipeg
@@ -6770,12 +6848,84 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rowe & Co., Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Old_Rangoon_Central_Railways.JPG>
   - Saved as: files/75-015-P2 (stories 75-015)
+- **Opening van Halte Tanggoeng bij Semarang, KITLV 3224.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Woodbury & Page, Leiden University Libraries (KITLV)
+  - Credit line: Woodbury & Page, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Opening_van_Halte_Tanggoeng_bij_Semarang,_KITLV_3224.tiff>
+  - Saved as: files/76-003-P1 (stories 76-003)
+- **Treinstation bij Fort Willem I te Ambarawa, ten zuiden van Semarang in Midden-Java, KITLV 1400018.tiff**
+  - License: CC BY 4.0
+  - Rights holder: A. van Staveren, Leiden University Libraries (KITLV)
+  - Credit line: A. van Staveren, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Treinstation_bij_Fort_Willem_I_te_Ambarawa,_ten_zuiden_van_Semarang_in_Midden-Java,_KITLV_1400018.tiff>
+  - Saved as: files/76-004-P1 (stories 76-004)
+- **KITLV A1107 - Station in het fort Willem 1 te Ambarawa ten zuiden van Semarang, KITLV 118994.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Unknown photographer, Leiden University Libraries (KITLV)
+  - Credit line: Unknown photographer, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KITLV_A1107_-_Station_in_het_fort_Willem_1_te_Ambarawa_ten_zuiden_van_Semarang,_KITLV_118994.tiff>
+  - Saved as: files/76-004-P2 (stories 76-004)
+- **Station te Soerabaja Kota, het eerste station van de Staatsspoorwegen, geopend in 1878, KITLV 19223.tiff**
+  - License: CC BY 4.0
+  - Rights holder: H. Salzwedel, Leiden University Libraries (KITLV)
+  - Credit line: H. Salzwedel, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_te_Soerabaja_Kota,_het_eerste_station_van_de_Staatsspoorwegen,_geopend_in_1878,_KITLV_19223.tiff>
+  - Saved as: files/76-006-P1 (stories 76-006)
+- **Gezicht op het station van de Staatsspoorwegen in Soerabaja met wachtende koetsen en voorbijgangers Station S.S. (titel op object), RP-F-F01094-M.jpg**
+  - License: CC0
+  - Rights holder: Rijksmuseum
+  - Credit line: Rijksmuseum, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gezicht_op_het_station_van_de_Staatsspoorwegen_in_Soerabaja_met_wachtende_koetsen_en_voorbijgangers_Station_S.S._(titel_op_object),_RP-F-F01094-M.jpg>
+  - Saved as: files/76-006-P2 (stories 76-006)
+- **KITLV A1188 - Station te Sawahloento van de Staatsspoorwegen ter Sumatra 's Westkust, KITLV 48594.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Unknown photographer (probably C. Nieuwenhuis), Leiden University Libraries (KITLV)
+  - Credit line: Unknown photographer (probably C. Nieuwenhuis), Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KITLV_A1188_-_Station_te_Sawahloento_van_de_Staatsspoorwegen_ter_Sumatra_'s_Westkust,_KITLV_48594.tiff>
+  - Saved as: files/76-007-P1 (stories 76-007)
+- **Ombilin steenkolenmijn te Sawahloento, KITLV 179173.tiff**
+  - License: CC BY 4.0
+  - Rights holder: Unknown photographer, Leiden University Libraries (KITLV)
+  - Credit line: Unknown photographer, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ombilin_steenkolenmijn_te_Sawahloento,_KITLV_179173.tiff>
+  - Saved as: files/76-007-P2 (stories 76-007)
 - **Tugu Station, Daerah Istimewa Jogjakarta (1953), p564.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Ministry of Information, Jakarta, Daerah Istimewa Jogjakarta (1953), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tugu_Station,_Daerah_Istimewa_Jogjakarta_(1953),_p564.jpg>
   - Saved as: files/76-020-P1 (stories 76-020)
+- **B2502 Locomotive - Amabarawa - Indonesia.jpg**
+  - License: Public domain
+  - Rights holder: Hullie
+  - Credit line: Hullie, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:B2502_Locomotive_-_Amabarawa_-_Indonesia.jpg>
+  - Saved as: files/76-022-P1 (stories 76-022)
+- **B2503 Steam Locomotive at Ambarawa Railway Museum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Sri Wahyuni Nur Indah Sari
+  - Credit line: Sri Wahyuni Nur Indah Sari, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:B2503_Steam_Locomotive_at_Ambarawa_Railway_Museum.jpg>
+  - Saved as: files/76-022-P2 (stories 76-022)
+- **Museum Kereta Api Sawahlunto 2018.jpg**
+  - License: Public domain
+  - Rights holder: Indonesian Ministry of Education and Culture
+  - Credit line: Indonesian Ministry of Education and Culture, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Museum_Kereta_Api_Sawahlunto_2018.jpg>
+  - Saved as: files/76-025-P1 (stories 76-025)
+- **Kereta Api Mak Itam Sawahlunto.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Syurida
+  - Credit line: Syurida, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kereta_Api_Mak_Itam_Sawahlunto.jpg>
+  - Saved as: files/76-025-P2 (stories 76-025)
+- **KCIC400AF High-speed Train, Arriving in Padalarang.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: NFarras for Transport for Bandung
+  - Credit line: NFarras for Transport for Bandung, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KCIC400AF_High-speed_Train,_Arriving_in_Padalarang.jpg>
+  - Saved as: files/76-031-P1 (stories 76-031)
 - **Nusantara-Explorer at Bandung Station.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Gyr200
@@ -6830,12 +6980,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stratoswift, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Jonction_Nord-Midi_vu_depuis_l'arrière_d'un_train_-_17_mai_2019_-_01.jpg>
   - Saved as: files/78-018-P2 (stories 78-018)
+- **Roskilde Station 2015-03-30-4761.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Slaunger
+  - Credit line: Slaunger, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Roskilde_Station_2015-03-30-4761.jpg>
+  - Saved as: files/79-001-P1 (stories 79-001)
 - **Hk1 No 293 locomotive.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Manfred Schröter, Berga
   - Credit line: Manfred Schröter, Berga, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hk1_No_293_locomotive.jpg>
   - Saved as: files/79-010-P1 (stories 79-010)
+- **Haparanda-Tornio rail bridge Sep2008.jpg**
+  - License: Public domain
+  - Rights holder: Methem
+  - Credit line: Methem, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Haparanda-Tornio_rail_bridge_Sep2008.jpg>
+  - Saved as: files/79-024-P1 (stories 79-024)
+- **Torne River railway bridge 20241012 001.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Mikko J. Putkonen (Methem)
+  - Credit line: Mikko J. Putkonen (Methem), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Torne_River_railway_bridge_20241012_001.jpg>
+  - Saved as: files/79-024-P2 (stories 79-024)
+- **"Minor" 0-4-0T Borsig 1913, Reykjavik Harbour Railway.jpg**
+  - License: CC BY 2.0
+  - Rights holder: kitmasterbloke
+  - Credit line: kitmasterbloke, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:"Minor"_0-4-0T_Borsig_1913,_Reykjavik_Harbour_Railway.jpg>
+  - Saved as: files/79-025-P1 (stories 79-025)
+- **RHR-Pioner.JPG**
+  - License: CC BY 3.0
+  - Rights holder: Timothy Titus
+  - Credit line: Timothy Titus, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:RHR-Pioner.JPG>
+  - Saved as: files/79-025-P2 (stories 79-025)
 - **Volodymyr Zelenskyy met with the heads of governments of Poland, the Czech Republic and Slovenia in Kyiv. (51940875651).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
