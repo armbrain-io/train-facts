@@ -7754,6 +7754,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Archivo Histórico de San Luis, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:El_Ferrocarril_Buenos_Aires_al_Pacífico_-_Un_tren_mientras_traslada_a_paso_de_hombre,_no_mas_de_10_o_20_kph,_a_un_numeroso_grupo_de_personas,_en_las_afueras_de_San_Luis_hacia_1920.jpg>
   - Saved as: files/82-013-P2 (stories 82-013)
+- **Fc andino locomot.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fc_andino_locomot.jpg>
+  - Saved as: files/82-019-P1 (stories 82-019)
+- **Narrow gauge train, Mendoza, Argentinian Andes (Howden, Boys' Book of Locomotives, 1907).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author, from J. R. Howden, Boys' Book of Locomotives
+  - Credit line: Unknown author, from J. R. Howden, Boys' Book of Locomotives, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Narrow_gauge_train,_Mendoza,_Argentinian_Andes_(Howden,_Boys'_Book_of_Locomotives,_1907).jpg>
+  - Saved as: files/82-019-P2 (stories 82-019)
+- **J24 759 Z 3349, Adhäsionsdrehgestellseite.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Falk2
+  - Credit line: Falk2, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:J24_759_Z_3349,_Adhäsionsdrehgestellseite.jpg>
+  - Saved as: files/82-019-P3 (stories 82-019)
 - **Mar del plata sud fachada.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -7814,12 +7832,102 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Gastón Cuello, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ex_Estación_Trelew_en_2015.JPG>
   - Saved as: files/82-030-P2 (stories 82-030)
+- **Ushuaia prison (8089452172).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Jorge Láscar
+  - Credit line: Jorge Láscar, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ushuaia_prison_(8089452172).jpg>
+  - Saved as: files/82-032-P1 (stories 82-032)
+- **FCAF locomotora 2.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Jorge Gobbi
+  - Credit line: Jorge Gobbi, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:FCAF_locomotora_2.jpg>
+  - Saved as: files/82-032-P2 (stories 82-032)
 - **Estación Mar del Plata - tren saliendo.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Juan Enrique Gilardi
   - Credit line: Juan Enrique Gilardi, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Mar_del_Plata_-_tren_saliendo.jpg>
   - Saved as: files/83-010-P1 (stories 83-010, 83-011)
+- **Tren de las Nubes.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kinkojim
+  - Credit line: Kinkojim, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_de_las_Nubes.jpg>
+  - Saved as: files/83-021-P1 (stories 83-021, 83-022)
+- **Bandera Argentina frente al Viaducto La Polvorilla • 2.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Geogast
+  - Credit line: Geogast, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bandera_Argentina_frente_al_Viaducto_La_Polvorilla_•_2.jpg>
+  - Saved as: files/83-021-P2 (stories 83-021)
+- **Tren nubes map.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Fernando Martello
+  - Credit line: Fernando Martello, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_nubes_map.jpg>
+  - Saved as: files/83-022-P1 (stories 83-022)
+- **LaTrochita20EnEstacionEsquel1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: PatagoniaArgentina
+  - Credit line: PatagoniaArgentina, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LaTrochita20EnEstacionEsquel1.jpg>
+  - Saved as: files/83-029-P1 (stories 83-029)
+- **LaTrochita01EnEstacionEsquelRetrocediendo.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: PatagoniaArgentina
+  - Credit line: PatagoniaArgentina, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LaTrochita01EnEstacionEsquelRetrocediendo.jpg>
+  - Saved as: files/83-029-P2 (stories 83-029)
+- **Inauguração da Estrada de Ferro Dom Pedro II.png**
+  - License: Public domain
+  - Rights holder: François-René Moreaux
+  - Credit line: François-René Moreaux, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inauguração_da_Estrada_de_Ferro_Dom_Pedro_II.png>
+  - Saved as: files/84-003-P1 (stories 84-003)
+- **Sébastien Auguste Sisson - Estação da Estrada de Ferro D. Pedro II.jpg**
+  - License: Public domain
+  - Rights holder: Sébastien Auguste Sisson, Museu do Primeiro Reinado
+  - Credit line: Sébastien Auguste Sisson, Museu do Primeiro Reinado, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sébastien_Auguste_Sisson_-_Estação_da_Estrada_de_Ferro_D._Pedro_II.jpg>
+  - Saved as: files/84-003-P2 (stories 84-003)
+- **Estacao calcada-10097.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Paul R. Burley
+  - Credit line: Paul R. Burley, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacao_calcada-10097.jpg>
+  - Saved as: files/84-005-P1 (stories 84-005)
+- **Estação ferroviária João Felipe 02.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: GLandovsky
+  - Credit line: GLandovsky, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estação_ferroviária_João_Felipe_02.jpg>
+  - Saved as: files/84-007-P1 (stories 84-007)
+- **Estação ferroviária Baturité 05.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: GLandovsky
+  - Credit line: GLandovsky, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estação_ferroviária_Baturité_05.jpg>
+  - Saved as: files/84-007-P2 (stories 84-007)
+- **Trensurb - Estação São Leopoldo - 01.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Alexandre Giesbrecht
+  - Credit line: Alexandre Giesbrecht, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trensurb_-_Estação_São_Leopoldo_-_01.jpg>
+  - Saved as: files/84-008-P1 (stories 84-008)
+- **Construção da Estrada de Ferro Corcovado.jpg**
+  - License: Public domain
+  - Rights holder: Marc Ferrez, Instituto Moreira Salles
+  - Credit line: Marc Ferrez, Instituto Moreira Salles, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Construção_da_Estrada_de_Ferro_Corcovado.jpg>
+  - Saved as: files/84-014-P1 (stories 84-014)
+- **Viaduto do Silvestre, Estrada de Ferro do Corcovado, Km 1 (aproximadamente) - 1.jpg**
+  - License: Public domain
+  - Rights holder: Marc Ferrez, Instituto Moreira Salles
+  - Credit line: Marc Ferrez, Instituto Moreira Salles, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viaduto_do_Silvestre,_Estrada_de_Ferro_do_Corcovado,_Km_1_(aproximadamente)_-_1.jpg>
+  - Saved as: files/84-014-P2 (stories 84-014)
 - **Álbum Fotografias de São Paulo 1900 - Alto da Serra - São Paulo Railway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
