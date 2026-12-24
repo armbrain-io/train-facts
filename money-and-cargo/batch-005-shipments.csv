@@ -1,7 +1,7 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
 SHIP-005-001,United States,Union Pacific Railroad,1873,,silver ore,18062,tons,,,,,Total silver ore carried by the Union Pacific in 1873. Start and end points are not given.
 SHIP-005-002,United States,Union Pacific Railroad,1873,,bullion,17781,tons,,,,,Total bullion carried by the Union Pacific in 1873. Start and end points are not given.
-SHIP-005-003,United States,Union Pacific Railroad,1873,,coal,192028,tons,,,,,"Total coal carried by the Union Pacific in 1873. Start and end points are not given. Coal for the company's own use, 134,636 tons, is counted separately."
+SHIP-005-003,United States,Union Pacific Railroad,1873,,coal,192028,tons,,,,,"Commercial coal carried by the Union Pacific in 1873. Start and end points are not given. Coal for the company's own use, 134,636 tons, is counted separately; the two make 326,664 tons (page 19)."
 SHIP-005-004,United States,Union Pacific Railroad,1873,,tea,12658386,pounds,,,,,Total tea carried by the Union Pacific in 1873. Start and end points are not given.
 SHIP-005-005,United States,Union Pacific Railroad,1873,,silk,885395,pounds,,,,,Total silk carried by the Union Pacific in 1873. Start and end points are not given.
 SHIP-005-006,United States,Union Pacific Railroad,1873,,cattle,16025,head,,,,,Total cattle carried by the Union Pacific in 1873. Start and end points are not given.
