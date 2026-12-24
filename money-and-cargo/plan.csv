@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",83
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",94
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -82,3 +82,14 @@ batch,country_or_region,from_year,to_year,scope,run_order
 081,Netherlands,1900,1990,thin decades,80
 082,"Korea, Siam, Indochina, Dutch East Indies and Philippines",1890,1980,thin countries,81
 083,India and China,1900,1980,missing wages,82
+084,"Algeria, Tunisia and Morocco",1855,1980,countries with no rows yet,83
+085,"Ghana, the Congo, Angola and French West Africa",1890,1980,countries with no or few rows,84
+086,"Peru, Bolivia, Ecuador and Venezuela",1850,1980,thin countries,85
+087,"Uruguay, Paraguay, Central America and Jamaica",1855,1980,thin countries,86
+088,"Ceylon, Burma, Malaya and Hong Kong",1865,1980,thin countries,87
+089,"East Africa, Sudan, Rhodesia, Mozambique, Madagascar and Ethiopia",1896,1980,thin countries,88
+090,"Syria, Lebanon, Iraq, Iran, Jordan and Arabia",1890,1990,thin countries,89
+091,"Newfoundland, Trinidad and other islands",1850,1990,countries with no rows yet,90
+092,"Europe and the Americas, earliest railway years",1830,1859,missing wages and everyday prices,91
+093,"Hungary, Romania, Bulgaria and Serbia before 1919",1850,1918,thin countries and decades,92
+094,"Unusual cargo worldwide, second pass",1830,2026,"animals, ice, mail, newspapers and other odd loads",93

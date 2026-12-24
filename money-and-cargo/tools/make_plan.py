@@ -70,6 +70,17 @@ EXTRA = [
     ("Netherlands", 1900, 1990, "thin decades"),
     ("Korea, Siam, Indochina, Dutch East Indies and Philippines", 1890, 1980, "thin countries"),
     ("India and China", 1900, 1980, "missing wages"),
+    ("Algeria, Tunisia and Morocco", 1855, 1980, "countries with no rows yet"),
+    ("Ghana, the Congo, Angola and French West Africa", 1890, 1980, "countries with no or few rows"),
+    ("Peru, Bolivia, Ecuador and Venezuela", 1850, 1980, "thin countries"),
+    ("Uruguay, Paraguay, Central America and Jamaica", 1855, 1980, "thin countries"),
+    ("Ceylon, Burma, Malaya and Hong Kong", 1865, 1980, "thin countries"),
+    ("East Africa, Sudan, Rhodesia, Mozambique, Madagascar and Ethiopia", 1896, 1980, "thin countries"),
+    ("Syria, Lebanon, Iraq, Iran, Jordan and Arabia", 1890, 1990, "thin countries"),
+    ("Newfoundland, Trinidad and other islands", 1850, 1990, "countries with no rows yet"),
+    ("Europe and the Americas, earliest railway years", 1830, 1859, "missing wages and everyday prices"),
+    ("Hungary, Romania, Bulgaria and Serbia before 1919", 1850, 1918, "thin countries and decades"),
+    ("Unusual cargo worldwide, second pass", 1830, 2026, "animals, ice, mail, newspapers and other odd loads"),
 ]
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)
