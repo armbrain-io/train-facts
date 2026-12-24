@@ -446,6 +446,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: N509FZ, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:North_facade_of_Tongliao_Railway_Station_(20261012154431).jpg>
   - Saved as: files/120-005-P1 (stories 120-005)
+- **Cuba - The Cuba Railroad.jpg**
+  - License: Public domain
+  - Rights holder: The Cuba Railroad
+  - Credit line: The Cuba Railroad, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cuba_-_The_Cuba_Railroad.jpg>
+  - Saved as: files/121-009-P1 (stories 121-009)
+- **Santiago de Cuba - Railroad Station.jpg**
+  - License: Public domain
+  - Rights holder: Santiago Post Card Co.
+  - Credit line: Santiago Post Card Co., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Santiago_de_Cuba_-_Railroad_Station.jpg>
+  - Saved as: files/121-009-P2 (stories 121-009)
 - **Lounge at the railway station, Moron, Cuba.jpg**
   - License: CC BY 2.0
   - Rights holder: Geoff Baker
@@ -464,6 +476,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Angel Labra Castillo, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Puente_del_Ferrocarril_de_Puente_Alto_a_El_Volc%C3%A1n..JPG>
   - Saved as: files/123-002-P1 (stories 123-002)
+- **Primer tranvia electrico de Santiago en pruebas (1900).jpg**
+  - License: Public domain
+  - Rights holder: The Chilian Times
+  - Credit line: The Chilian Times, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Primer_tranvia_electrico_de_Santiago_en_pruebas_(1900).jpg>
+  - Saved as: files/123-009-P1 (stories 123-009)
+- **Llegada primer tranvia electrico de Santiago (1900).jpg**
+  - License: Public domain
+  - Rights holder: The Chilian Times
+  - Credit line: The Chilian Times, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Llegada_primer_tranvia_electrico_de_Santiago_(1900).jpg>
+  - Saved as: files/123-009-P2 (stories 123-009)
+- **Ex estación de Ferrocarriles de San Bernardo (fachada).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Maria Vargas Vilches
+  - Credit line: Maria Vargas Vilches, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ex_estación_de_Ferrocarriles_de_San_Bernardo_(fachada).jpg>
+  - Saved as: files/123-013-P1 (stories 123-013)
+- **San Bernardo antes de... (18656720284).jpg**
+  - License: CC BY 2.0
+  - Rights holder: EL GUILLE!
+  - Credit line: EL GUILLE!, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:San_Bernardo_antes_de..._(18656720284).jpg>
+  - Saved as: files/123-013-P2 (stories 123-013)
+- **Estación puerto montt 2008.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Jackripper11
+  - Credit line: Jackripper11, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_puerto_montt_2008.jpg>
+  - Saved as: files/123-014-P1 (stories 123-014)
 - **Ramal Santiago-Cartagena por Cerrillos, 2018 (02).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: LuisCG11
@@ -553,7 +595,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Unknown photographer, from Barbados Pocket Guide, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Costruction_of_the_Barbados_Railway.jpg>
-  - Saved as: files/128-025-P1 (stories 128-025)
+  - Saved as: files/128-025-P1 (stories 128-025, 128-027)
+- **Sugar train locomotive No 3 of the Barbados Railway Company.png**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sugar_train_locomotive_No_3_of_the_Barbados_Railway_Company.png>
+  - Saved as: files/128-027-P1 (stories 128-027, 87-013)
 - **Piranhas e o Rio São Francisco.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Walter Antonio do Livramento
@@ -578,6 +626,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Kaktus Kid, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3oPiedade.JPG>
   - Saved as: files/129-008-P1 (stories 129-008)
+- **Locomotiva Baldwin Deixada em Santo Antonio Pela Empresa P.& T. Collins em 1879 - 300, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Dana Merrill collection, Museu Paulista da USP
+  - Credit line: Dana Merrill collection, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotiva_Baldwin_Deixada_em_Santo_Antonio_Pela_Empresa_P.&_T._Collins_em_1879_-_300,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/129-010-P1 (stories 129-010)
+- **Maquinista Junto a Locomotiva Baldwin Deixada na Vila Santo Antonio por P.& T. Collins em 1879 - 1378, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Dana Merrill collection, Museu Paulista da USP
+  - Credit line: Dana Merrill collection, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maquinista_Junto_a_Locomotiva_Baldwin_Deixada_na_Vila_Santo_Antonio_por_P.&_T._Collins_em_1879_-_1378,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/129-010-P2 (stories 129-010)
 - **Estação Ferroviária de Cachoeira 01.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: leesean
@@ -590,6 +650,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: 7deAbril, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ponte_dom_Pedro_II_%E2%80%93_Cachoeira_-_S%C3%A3o_F%C3%A9lix_%E2%80%93_BA_3716.jpg>
   - Saved as: files/129-013-P1 (stories 129-013)
+- **MouraAlves EstacaoFerroviaria Teresina PI (26083396457).jpg**
+  - License: Public domain
+  - Rights holder: Moura Alves/MTur
+  - Credit line: Moura Alves/MTur, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:MouraAlves_EstacaoFerroviaria_Teresina_PI_(26083396457).jpg>
+  - Saved as: files/129-014-P1 (stories 129-014)
+- **Teresina Estacao Ferroviaria.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fernando Santos Cunha Filho (Nando1462)
+  - Credit line: Fernando Santos Cunha Filho (Nando1462), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Teresina_Estacao_Ferroviaria.jpg>
+  - Saved as: files/129-014-P2 (stories 129-014)
+- **Estado da Bahia 1913 (Estrada de Ferro Bahia e Minas).jpg**
+  - License: Public domain
+  - Rights holder: Arquivo Nacional
+  - Credit line: Arquivo Nacional, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estado_da_Bahia_1913_(Estrada_de_Ferro_Bahia_e_Minas).jpg>
+  - Saved as: files/129-016-P1 (stories 129-016)
 - **Sanborn Fire Insurance Map from Sedalia, Pettis County, Missouri, 1908, Plate 0002.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1148,6 +1226,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Passengers_walking_through_hallway_at_Pennsylvania_Station,_New_York,_New_York_LCCN2004670837.jpg>
   - Saved as: files/17-033-P1 (stories 17-033)
+- **Le nouveau pont interprovincial entre Hull et Ottawa.jpg**
+  - License: Public domain
+  - Rights holder: Le Monde illustré
+  - Credit line: Le Monde illustré, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Le_nouveau_pont_interprovincial_entre_Hull_et_Ottawa.jpg>
+  - Saved as: files/174-011-P1 (stories 174-011)
+- **Interprovincial Bridge - 1901.jpg**
+  - License: Public domain
+  - Rights holder: James Ballantyne
+  - Credit line: James Ballantyne, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Interprovincial_Bridge_-_1901.jpg>
+  - Saved as: files/174-011-P2 (stories 174-011)
+- **Rideau Canal and Interprovincial Bridge, Ottawa, ON, 1901.jpg**
+  - License: Public domain
+  - Rights holder: Wm. Notman & Son
+  - Credit line: Wm. Notman & Son, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rideau_Canal_and_Interprovincial_Bridge,_Ottawa,_ON,_1901.jpg>
+  - Saved as: files/174-011-P3 (stories 174-011)
 - **2014-08-09 09 28 12 Panorama of Cherry Creek, Nevada from the east looking west from former Nevada State Route 489 (Cherry Creek Road, now part of White Pine County Route 21)-cropped.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Famartin
@@ -8288,6 +8384,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: W. Rodney Long, US Department of Commerce, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trinidad_rail_map_1925.jpg>
   - Saved as: files/87-010-P1 (stories 87-010)
+- **Inaugural run or a trial run prior to the official opening of the Barbados Railway.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inaugural_run_or_a_trial_run_prior_to_the_official_opening_of_the_Barbados_Railway.jpg>
+  - Saved as: files/87-013-P1 (stories 87-013)
 - **ChurchillCapture Graves.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Martinvl
@@ -8300,6 +8402,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bob Adams, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SAR_Coach_51_(8669452966).jpg>
   - Saved as: files/88-008-P1 (stories 88-008)
+- **Oujda gare 002.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Moonik
+  - Credit line: Moonik, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oujda_gare_002.JPG>
+  - Saved as: files/89-031-P1 (stories 89-031)
+- **Oujda gare 001.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Moonik
+  - Credit line: Moonik, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oujda_gare_001.JPG>
+  - Saved as: files/89-031-P2 (stories 89-031)
 - **Railway Station Kumasi 2005.jpg**
   - License: CC BY 2.0
   - Rights holder: ...some guy (Flowizm)
@@ -8312,15 +8426,57 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, printed in The Pensacola Journal, 29 May 1909, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Uganda_Railways_-_Theodore_Roosevelt.jpg>
   - Saved as: files/90-030-P1 (stories 90-030)
+- **Ngaoundéré camrail railway station 3.jpg**
+  - License: CC0
+  - Rights holder: Bmnda
+  - Credit line: Bmnda, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ngaoundéré_camrail_railway_station_3.jpg>
+  - Saved as: files/90-037-P1 (stories 90-037)
+- **Ngaoundéré camrail railway station 1.jpg**
+  - License: CC0
+  - Rights holder: Bmnda
+  - Credit line: Bmnda, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ngaoundéré_camrail_railway_station_1.jpg>
+  - Saved as: files/90-037-P2 (stories 90-037)
 - **Gare-Layrac-1900.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Photo Moulis, Agen (old postcard), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare-Layrac-1900.jpg>
   - Saved as: files/93-001-P1 (stories 93-001)
+- **Trumelet - La Gare (1921).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trumelet_-_La_Gare_(1921).jpg>
+  - Saved as: files/96-007-P1 (stories 96-007)
 - **Tonkin. Langson. Le G(énéra)l Sou visitant le chemin de fer. A la gauche du G(énéra)l Sou- d'abord M. Bons d'Anty, consul à Lang-Tcheou, ensuite le Cdt Lyautey - (photogr.) A. S(alles) - btv1b53181486t (1 of 3).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: André Salles, Bibliothèque nationale de France, Société de Géographie, SG XXCM-892, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tonkin._Langson._Le_G(%C3%A9n%C3%A9ra)l_Sou_visitant_le_chemin_de_fer._A_la_gauche_du_G(%C3%A9n%C3%A9ra)l_Sou-_d%27abord_M._Bons_d%27Anty,_consul_%C3%A0_Lang-Tcheou,_ensuite_le_Cdt_Lyautey_-_(photogr.)_A._S(alles)_-_btv1b53181486t_(1_of_3).jpg>
   - Saved as: files/96-019-P1 (stories 96-019)
+- **Arlbergbahn km122p6 BauSchmiedtobevia Arlbergbahn05 01 cropped.jpg**
+  - License: CC BY 4.0
+  - Rights holder: German Wolf
+  - Credit line: German Wolf, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arlbergbahn_km122p6_BauSchmiedtobevia_Arlbergbahn05_01_cropped.jpg>
+  - Saved as: files/98-004-P1 (stories 98-004)
+- **Arlbergbahn km121p6 BauHoelltobel Kronberger Arlbergbahn04 01 cropped.jpg**
+  - License: CC BY 4.0
+  - Rights holder: German Wolf
+  - Credit line: German Wolf, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arlbergbahn_km121p6_BauHoelltobel_Kronberger_Arlbergbahn04_01_cropped.jpg>
+  - Saved as: files/98-004-P2 (stories 98-004)
+- **T-Jenbach-Achenseebahn-3.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: SchiDD
+  - Credit line: SchiDD, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:T-Jenbach-Achenseebahn-3.jpg>
+  - Saved as: files/98-008-P1 (stories 98-008)
+- **JenbachAchenseebahnAlterLokschuppenS.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Global Fish
+  - Credit line: Global Fish, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JenbachAchenseebahnAlterLokschuppenS.jpg>
+  - Saved as: files/98-008-P2 (stories 98-008)
