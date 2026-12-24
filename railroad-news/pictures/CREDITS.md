@@ -2266,10 +2266,16 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Saved as: files/205-004-P1 (stories 205-004)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: State Library of Victoria, via Wikimedia Commons
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, State Library Victoria, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Box_Hill_to_Doncaster_tram.jpg>
-  - Saved as: files/211-005-P1 (stories 211-005)
+  - Saved as: files/211-004-P1 (stories 211-004, 211-005)
+- **Bendigo Railway Station-01+ (544805641).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Sheba_Also
+  - Credit line: Sheba_Also, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bendigo_Railway_Station-01%2B_(544805641).jpg>
+  - Saved as: files/211-006-P1 (stories 211-006)
 - **Fort Macquarie Tram Depot.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2294,6 +2300,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: State Library of South Australia, B 8717, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Station_buildings,_Terowie,_South_Australian_Railways_1933_(SLSA_B_8717).jpg>
   - Saved as: files/212-004-P2 (stories 212-004)
+- **Bendigo Birney tram 30 westbound on Pall Mall, passing the Beehive Building (2016).jpg**
+  - License: CC BY 2.0
+  - Rights holder: nzsteam
+  - Credit line: nzsteam, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bendigo_Birney_tram_30_westbound_on_Pall_Mall,_passing_the_Beehive_Building_(2016).jpg>
+  - Saved as: files/212-007-P1 (stories 212-007, 212-008)
+- **Birney30-Bendigo.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: William Adams
+  - Credit line: William Adams, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Birney30-Bendigo.jpg>
+  - Saved as: files/212-007-P2 (stories 212-007)
 - **StateLibQld 1 48944 - Rolls-Royce Eagle from Ross and Keith Smith's Vickers Vimy, 1920.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2306,6 +2324,72 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
   - Saved as: files/212-018-P2 (stories 212-018)
+- **Parramatta-NSW-RailwayStation.jpg**
+  - License: Public domain
+  - Rights holder: OAlexander
+  - Credit line: OAlexander, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Parramatta-NSW-RailwayStation.jpg>
+  - Saved as: files/213-033-P1 (stories 213-033)
+- **Parramatta Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: JustARandomEditor123
+  - Credit line: JustARandomEditor123, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Parramatta_Railway_Station.jpg>
+  - Saved as: files/213-033-P2 (stories 213-033)
+- **Lismore Railway Station early 1900s.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lismore_Railway_Station_early_1900s.jpg>
+  - Saved as: files/213-035-P1 (stories 213-035)
+- **Lismore Railway Station postcard 2.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, The Crown Studios, Sydney, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lismore_Railway_Station_postcard_2.jpg>
+  - Saved as: files/213-035-P2 (stories 213-035)
+- **Queanbeyan Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 au
+  - Rights holder: Bidgee
+  - Credit line: Bidgee, CC BY-SA 3.0 au, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Queanbeyan_Railway_Station.jpg>
+  - Saved as: files/213-039-P1 (stories 213-039)
+- **Cooma railway station building 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ymblanter
+  - Credit line: Ymblanter, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cooma_railway_station_building_01.jpg>
+  - Saved as: files/213-040-P1 (stories 213-040)
+- **Cooma Railway Station-1 (8547142830).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Sheba_Also
+  - Credit line: Sheba_Also, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cooma_Railway_Station-1_(8547142830).jpg>
+  - Saved as: files/213-040-P2 (stories 213-040)
+- **Michelago Railway Station 002.JPG**
+  - License: CC BY 3.0
+  - Rights holder: Mattinbgn
+  - Credit line: Mattinbgn, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Michelago_Railway_Station_002.JPG>
+  - Saved as: files/214-001-P1 (stories 214-001)
+- **Michelago railway station, street side.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Grahamec
+  - Credit line: Grahamec, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Michelago_railway_station,_street_side.jpg>
+  - Saved as: files/214-001-P2 (stories 214-001)
+- **Bombala Railway Station from bridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Peterdownunder
+  - Credit line: Peterdownunder, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bombala_Railway_Station_from_bridge.jpg>
+  - Saved as: files/214-002-P1 (stories 214-002)
+- **Bombala railway station seen from the southeast.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ymblanter
+  - Credit line: Ymblanter, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bombala_railway_station_seen_from_the_southeast.jpg>
+  - Saved as: files/214-002-P2 (stories 214-002)
 - **Birmingham Terminal Station (1909).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
