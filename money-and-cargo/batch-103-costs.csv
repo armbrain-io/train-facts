@@ -1,0 +1,9 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-103-001,China,Peking-Hankow Railway,1910,repairs,repairs to railway,"959,477.69",dollars ($),year,"The Peking-Hankow line spent $959,477.69 on repairs to the railway in 1910. The book prints $ without naming the kind of dollar."
+COST-103-002,China,,1911,fuel,"dust coal, before the price war",6.40,dollars ($),other: ton,"Dust coal from two rival collieries, the Chinese Engineering and Mining Company and the Lanchow Mining Company, cost $6.40 a ton before the price war that began in January 1911. The book prints $ without naming the kind of dollar."
+COST-103-003,China,,1911,fuel,"dust coal, after the price cuts",3,dollars ($),other: ton,The price war between two rival collieries that began in January 1911 cut dust coal from $6.40 to $3 a ton. The two agreed to merge on 27 January 1912. The book prints $ without naming the kind of dollar.
+COST-103-004,China,national railways (国家铁路),1990,fuel,fuel,38.5,hundred million Chinese yuan,year,China's national railways had a fuel bill of 38.5 hundred million yuan in 1990.
+COST-103-005,China,national railways (国家铁路),2000,fuel,fuel,140.8,hundred million Chinese yuan,year,China's national railways had a fuel bill of 140.8 hundred million yuan in 2000.
+COST-103-006,China,national railways (国家铁路),1990,taxes,taxes payable,21.6,hundred million Chinese yuan,year,China's national railways had taxes payable of 21.6 hundred million yuan in 1990.
+COST-103-007,China,national railways (国家铁路),2005,fuel,fuel,238.8,hundred million Chinese yuan,year,China's national railways had a fuel bill of 238.8 hundred million yuan in 2005.
+COST-103-008,China,national railways (国家铁路),2005,taxes,taxes payable,93.7,hundred million Chinese yuan,year,China's national railways had taxes payable of 93.7 hundred million yuan in 2005.
