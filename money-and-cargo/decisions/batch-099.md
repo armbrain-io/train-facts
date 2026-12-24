@@ -36,3 +36,12 @@
 - No railway pay found for the 1960s to 2010s; factory pay is given as a yardstick for 1961 to 1975.
 - No new passenger fares, and no rail freight rates; the two rate rows are sea freight on railway goods.
 - Nothing for the 1930s to 1940s or the 1980s to 2000s.
+
+## Independent check
+
+- All 85 records were reopened on their source pages and kept. No printed figure changed; see batch-099-check.csv for the notes added.
+- South Indian Railway pay: the table has no money sign. Rupees comes from the table just before it in the same appendix.
+- The name Indian Railways is now quoted from the Economic Survey, Statistical Appendix, table 1.26. Its 2021-22 cargo total (1,415.9 million tonnes) matches the budget page, and it says loading on the Konkan Railways Corporation is left out.
+
+## After the check
+- 85 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
