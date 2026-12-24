@@ -39,3 +39,6 @@
 
 ## After the check
 - All 98 records kept; wording and source-type fixes. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## About archivio.unita.news
+- The l'Unità page scans come from a site that names no publisher, library or licence, so it looks like an unofficial copy of the newspaper's archive. It showed no block. Rows are kept because they use only figures and short quotes from the printed page, and each fact's source_type says the copy is unofficial. Drop the rows citing that site if unofficial copies should not be used.
