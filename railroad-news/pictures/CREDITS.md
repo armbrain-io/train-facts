@@ -433,7 +433,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Unknown author, The Electrical Engineer vol. XXVI, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Central_London_Railway_1900_Stock.jpg>
-  - Saved as: files/116-017-P1 (stories 116-017)
+  - Saved as: files/116-017-P1 (stories 116-017, 35-002)
 - **J. Douglas Galyon Depot (Southern Railway Station), Greensboro, NC (48993208806).jpg**
   - License: CC0 1.0
   - Rights holder: Warren LeMay
@@ -3362,6 +3362,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Andrew Smith / Sonning Cutting / CC BY-SA 2.0
   - Page: <https://commons.wikimedia.org/wiki/File:Sonning_Cutting_-_geograph.org.uk_-_763808.jpg>
   - Saved as: files/32-013-P9 (stories 32-013)
+- **The Britannia Tubular Bridge over the Menai Straits. Robert Stephenson engineer.jpeg**
+  - License: Public domain
+  - Rights holder: George Hawkins (National Library of Wales)
+  - Credit line: George Hawkins (National Library of Wales), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Britannia_Tubular_Bridge_over_the_Menai_Straits._Robert_Stephenson_engineer.jpeg>
+  - Saved as: files/33-001-P1 (stories 33-001)
+- **Great Tubular Bridge across the Menai Strait- Chester & Holyhead railway.jpeg**
+  - License: Public domain
+  - Rights holder: J. F. Burell; A. Ashley, engraver (National Library of Wales)
+  - Credit line: J. F. Burell; A. Ashley, engraver (National Library of Wales), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Great_Tubular_Bridge_across_the_Menai_Strait-_Chester_&_Holyhead_railway.jpeg>
+  - Saved as: files/33-001-P2 (stories 33-001)
 - **Clayton Tunnel, West Sussex, England - May 2012.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: David Iliff
@@ -3374,6 +3386,120 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Archives New Zealand, ABIN W3337 Box 252, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:People_in_open_Railway_Carriages_c.1870%27s_(10468243435).jpg>
   - Saved as: files/33-022-P1 (stories 33-022)
+- **The railway tracks at the approach to Glasgow Central Train Station (geograph 4936583).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Garry Cornes
+  - Credit line: Garry Cornes, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_railway_tracks_at_the_approach_to_Glasgow_Central_Train_Station_(geograph_4936583).jpg>
+  - Saved as: files/34-007-P1 (stories 34-007)
+- **Aberlady station site geograph-3224214-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Aberlady_station_site_geograph-3224214-by-Ben-Brooksbank.jpg>
+  - Saved as: files/34-024-P1 (stories 34-024)
+- **Early Morning Mist at Luffness Mains - geograph.org.uk - 199940.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: DD (geograph.org.uk)
+  - Credit line: DD (geograph.org.uk), CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Early_Morning_Mist_at_Luffness_Mains_-_geograph.org.uk_-_199940.jpg>
+  - Saved as: files/34-024-P2 (stories 34-024)
+- **Nottingham Victoria Station 2.jpg**
+  - License: Public domain
+  - Rights holder: Valentines Series
+  - Credit line: Valentines Series, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nottingham_Victoria_Station_2.jpg>
+  - Saved as: files/35-001-P1 (stories 35-001)
+- **Nottingham 7 Victoria Station geograph-2344350-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nottingham_7_Victoria_Station_geograph-2344350-by-Ben-Brooksbank.jpg>
+  - Saved as: files/35-001-P2 (stories 35-001)
+- **Central London Railway 1900 Stock (interior).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (The Electrical Engineer, 5 October 1900)
+  - Credit line: Unknown author (The Electrical Engineer, 5 October 1900), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Central_London_Railway_1900_Stock_(interior).jpg>
+  - Saved as: files/35-002-P2 (stories 35-002)
+- **Baker Street Waterloo Railway platform March 1906.png**
+  - License: Public domain
+  - Rights holder: Frederick Charles Dickinson (The Graphic)
+  - Credit line: Frederick Charles Dickinson (The Graphic), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Baker_Street_Waterloo_Railway_platform_March_1906.png>
+  - Saved as: files/35-014-P1 (stories 35-014)
+- **Trafalgar Square (18921514185).jpg**
+  - License: Public domain
+  - Rights holder: Raphael Tuck & Sons; scan by Leonard Bentley
+  - Credit line: Raphael Tuck & Sons; scan by Leonard Bentley, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trafalgar_Square_(18921514185).jpg>
+  - Saved as: files/35-014-P2 (stories 35-014)
+- **Crystal Palace Low Level station (6453227257).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Hugh Llewelyn
+  - Credit line: Hugh Llewelyn, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Crystal_Palace_Low_Level_station_(6453227257).jpg>
+  - Saved as: files/35-024-P1 (stories 35-024)
+- **Exterior of Crystal Palace (low level) station - geograph.org.uk - 840954.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Stephen Craven
+  - Credit line: Stephen Craven, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Exterior_of_Crystal_Palace_(low_level)_station_-_geograph.org.uk_-_840954.jpg>
+  - Saved as: files/35-024-P2 (stories 35-024)
+- **Sheffield Park Station Bluebell Railway 22-10-2010.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Karen Roe
+  - Credit line: Karen Roe, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sheffield_Park_Station_Bluebell_Railway_22-10-2010.jpg>
+  - Saved as: files/36-010-P1 (stories 36-010)
+- **Sheffield Park Station on the Bluebell Line, BN8 - geograph.org.uk - 61510.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Philip Talmage
+  - Credit line: Philip Talmage, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sheffield_Park_Station_on_the_Bluebell_Line,_BN8_-_geograph.org.uk_-_61510.jpg>
+  - Saved as: files/36-010-P2 (stories 36-010)
+- **Euston Station London - geograph.org.uk - 1309275.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Richard Rogerson
+  - Credit line: Richard Rogerson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Euston_Station_London_-_geograph.org.uk_-_1309275.jpg>
+  - Saved as: files/36-025-P1 (stories 36-025)
+- **Euston station reconstruction 1 geograph-2992461-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Euston_station_reconstruction_1_geograph-2992461-by-Ben-Brooksbank.jpg>
+  - Saved as: files/36-025-P2 (stories 36-025)
+- **Sinfin Central railway station, Derby, 1986 - geograph.org.uk - 3621107.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sinfin_Central_railway_station,_Derby,_1986_-_geograph.org.uk_-_3621107.jpg>
+  - Saved as: files/36-027-P1 (stories 36-027)
+- **Rolls Royce Railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Tyw7
+  - Credit line: Tyw7, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rolls_Royce_Railway_station.jpg>
+  - Saved as: files/36-027-P2 (stories 36-027)
+- **Speech of Queen Elizabeth II for the opening of the Channel Tunnel - 1994.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Thierry Dauwe / European Communities, 1994 / EC - Audiovisual Service
+  - Credit line: Thierry Dauwe / European Communities, 1994 / EC - Audiovisual Service, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Speech_of_Queen_Elizabeth_II_for_the_opening_of_the_Channel_Tunnel_-_1994.jpg>
+  - Saved as: files/36-036-P1 (stories 36-036)
+- **François Mitterrand & Elizabeth II - Eurotunnel - 1994.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Thierry Dauwe / European Communities, 1994 / EC - Audiovisual Service
+  - Credit line: Thierry Dauwe / European Communities, 1994 / EC - Audiovisual Service, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:François_Mitterrand_&_Elizabeth_II_-_Eurotunnel_-_1994.jpg>
+  - Saved as: files/36-036-P2 (stories 36-036)
+- **TGV TMST 3011-2 - Sortie Tunnel sous la Manche à Coquelles.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Billy69150
+  - Credit line: Billy69150, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_à_Coquelles.jpg>
+  - Saved as: files/36-036-P3 (stories 36-036)
 - **Freight train at site of Straffan station (geograph 2436124).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: TheTurfBurner
