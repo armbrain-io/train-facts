@@ -6632,6 +6632,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Albert Percy Godber, Godber Collection, Alexander Turnbull Library, APG-1457-1/4-G, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_workers_in_front_of_the_locomotive_used_for_the_1901_royal_visit_ATLIB_141467.png>
   - Saved as: files/66-001-P1 (stories 66-001)
+- **The Samson on the Albion Mines Railway, designed by Peter Crerar.jpg**
+  - License: Public domain
+  - Rights holder: Amos Ingraham Rice
+  - Credit line: Amos Ingraham Rice, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Samson_on_the_Albion_Mines_Railway,_designed_by_Peter_Crerar.jpg>
+  - Saved as: files/67-002-P1 (stories 67-002)
+- **Samson (23864695025).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dennis G. Jarvis
+  - Credit line: Dennis G. Jarvis, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Samson_(23864695025).jpg>
+  - Saved as: files/67-002-P2 (stories 67-002)
+- **Railway map of Canada West.jpg**
+  - License: Public domain
+  - Rights holder: Maclear & Co., Toronto
+  - Credit line: Maclear & Co., Toronto, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_map_of_Canada_West.jpg>
+  - Saved as: files/67-006-P1 (stories 67-006)
 - **Prince of Wales lays last stone of Victoria Bridge.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6644,6 +6662,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, from the Toronto Railway Historical Association, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ontario,_Simcoe_and_Huron_Railway_Collingwood_Stn.jpg>
   - Saved as: files/67-014-P1 (stories 67-014)
+- **Brockville Tunnel South Portal.jpg**
+  - License: CC0
+  - Rights holder: Cornflower123
+  - Credit line: Cornflower123, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Brockville_Tunnel_South_Portal.jpg>
+  - Saved as: files/67-015-P1 (stories 67-015)
+- **Brockville - ON - Railway Tunnel.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Wladyslaw (Taxiarchos228)
+  - Credit line: Wladyslaw (Taxiarchos228), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Brockville_-_ON_-_Railway_Tunnel.jpg>
+  - Saved as: files/67-015-P2 (stories 67-015)
+- **LastSpike Craigellachie BC Canada.jpg**
+  - License: Public domain
+  - Rights holder: Alexander Ross, Best & Co., Winnipeg
+  - Credit line: Alexander Ross, Best & Co., Winnipeg, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LastSpike_Craigellachie_BC_Canada.jpg>
+  - Saved as: files/67-041-P1 (stories 67-041)
+- **Craigellachie (BC, Canada), The Last Spike, Denkmal -- 2022 -- 105434.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dietmar Rabich
+  - Credit line: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Craigellachie_(BC,_Canada),_The_Last_Spike,_Denkmal_--_2022_--_105434.jpg>
+  - Saved as: files/67-041-P2 (stories 67-041)
+- **Duke and Duchess of Cornwall's train, Ottawa (PR2004-010.16.1-46).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Edwin Lester Brittain, Canadian Museum of History
+  - Credit line: Edwin Lester Brittain, Canadian Museum of History, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Duke_and_Duchess_of_Cornwall's_train,_Ottawa_(PR2004-010.16.1-46).jpg>
+  - Saved as: files/68-001-P1 (stories 68-001)
 - **Johnamacdonaldfuneraltrain.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6710,6 +6758,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: alicereneztay, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tanjong_Pagar_Railway_Station,_Singapore_-_20100619-02.jpg>
   - Saved as: files/74-018-P2 (stories 74-018)
+- **1877-05-01 Ragoon.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1877-05-01_Ragoon.jpg>
+  - Saved as: files/75-015-P1 (stories 75-015)
+- **Old Rangoon Central Railways.JPG**
+  - License: Public domain
+  - Rights holder: Rowe & Co.
+  - Credit line: Rowe & Co., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Rangoon_Central_Railways.JPG>
+  - Saved as: files/75-015-P2 (stories 75-015)
 - **Tugu Station, Daerah Istimewa Jogjakarta (1953), p564.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6728,12 +6788,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: American Colony Jerusalem, Library of Congress, restored by Michel Vuijlsteke, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Jerusalem_Railway_Station2.jpg>
   - Saved as: files/77-004-P2 (stories 77-004)
+- **First railway from Darulaman to Kabul.jpg**
+  - License: Public domain
+  - Rights holder: Wilhelm Rieck
+  - Credit line: Wilhelm Rieck, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_railway_from_Darulaman_to_Kabul.jpg>
+  - Saved as: files/77-029-P1 (stories 77-029)
+- **Die 7 km lange Eisenbahn zwischen Kabul und Darul-Aman war stark überfüllt CR.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Die_7_km_lange_Eisenbahn_zwischen_Kabul_und_Darul-Aman_war_stark_überfüllt_CR.jpg>
+  - Saved as: files/77-029-P2 (stories 77-029)
+- **Penning voor de Inhuldiging van de spoorlijn Brussel-Mechelen. 1835 barcode 800000088112.jpg**
+  - License: CC0
+  - Rights holder: Valentin Maurice Borrel (medal); Ghent University Library
+  - Credit line: Valentin Maurice Borrel (medal); Ghent University Library, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Penning_voor_de_Inhuldiging_van_de_spoorlijn_Brussel-Mechelen._1835_barcode_800000088112.jpg>
+  - Saved as: files/78-001-P1 (stories 78-001)
+- **Penning voor de Inhuldiging van de spoorlijn Brussel-Mechelen. 1835 barcode 800000088112 (2).jpg**
+  - License: CC0
+  - Rights holder: Valentin Maurice Borrel (medal); Ghent University Library
+  - Credit line: Valentin Maurice Borrel (medal); Ghent University Library, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Penning_voor_de_Inhuldiging_van_de_spoorlijn_Brussel-Mechelen._1835_barcode_800000088112_(2).jpg>
+  - Saved as: files/78-001-P2 (stories 78-001)
 - **ETH-BIB-Zürich, Bahnhofplatz-LBS H1-010029.tif** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: ETH-Bibliothek Zürich, Bildarchiv/Stiftung Luftbild Schweiz
   - Credit line: ETH-Bibliothek Zürich, Bildarchiv/Stiftung Luftbild Schweiz / Fotograf: Friedli, Werner / LBS_H1-010029 / CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich,_Bahnhofplatz-LBS_H1-010029.tif>
   - Saved as: files/78-013-P1 (stories 78-013)
+- **Station Brussel-Kapellekerk Noord-Zuidverbinding.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fabian318
+  - Credit line: Fabian318, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Brussel-Kapellekerk_Noord-Zuidverbinding.JPG>
+  - Saved as: files/78-018-P1 (stories 78-018)
+- **Jonction Nord-Midi vu depuis l'arrière d'un train - 17 mai 2019 - 01.jpg**
+  - License: CC0
+  - Rights holder: Stratoswift
+  - Credit line: Stratoswift, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jonction_Nord-Midi_vu_depuis_l'arrière_d'un_train_-_17_mai_2019_-_01.jpg>
+  - Saved as: files/78-018-P2 (stories 78-018)
 - **Hk1 No 293 locomotive.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Manfred Schröter, Berga
