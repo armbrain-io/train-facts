@@ -1,0 +1,151 @@
+
+## Checking (2026-12-24 02:11 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-21-check.csv. No record was removed.
+- RS-021-015 to 018 were not used.
+- Many of these cars have no picture that may be reused.
+
+## Calls and gaps by record
+
+- RS-021-001: The seat count is not stated anywhere opened; the 32 is an opening-day load.
+- RS-021-001: Wikipedia used for the opening date and guest count because no better open page was found.
+- RS-021-001: For build notes: Exporail bulletin no. 3 quotes an August 1836 journal: 'The cars are of rather elegant construction and tastefully painted:' with British and US arms on each.
+- RS-021-001: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-001: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-001 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-002: One preserved car, not a class.
+- RS-021-002: The museum gives metres, so no feet conversion was added.
+- RS-021-002: For build notes, museum text: width '3.0 m'; 'EXTERIOR PAINTED YELLOW/ BLACK UNDERCARRIAGE AND ROOF'; 'RED PAINTED INTERIOR WITH RED PLUSH COVERED SEATS AND CARPETED FLOOR.' It does not say whether these are original.
+- RS-021-002: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-002 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-003: Replaces the suggested Great Western of Canada car: no openable source supported one, and this 1860 royal car was built by the Buffalo & Lake Huron.
+- RS-021-003: The railway name is printed as 'Buffalo, Lake Huron Railway Company' in the library document.
+- RS-021-003: No dimensions found.
+- RS-021-003: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-003 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-004: Heritage Park says it has had the car since 1964; CBC quotes 1965. Not used as a fact.
+- RS-021-004: For build notes, Canadian Rail 588: 'The cars were built with wide vestibules at each end, standard since 1897'; 'A small kitchen with stove and oven is located at one end of the car.'; 'The sides are stained a mahogany colour, rather than the CPR standard Tuscan red.' No. 1202 was renumbered 2502 in December 1910.
+- RS-021-004: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-004: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-004 (pictures): A painting of a CPR colonist car interior exists on Commons but its source is a print seller; not used.
+- RS-021-005: first_built left blank: the source gives the 1893 exhibition, not the building date.
+- RS-021-005: For build notes, Canadian Rail 503: 'The outside sheathing of all the cars is mahogany, finished in natural color'; 'striped with gold leaf'; 'It is lighted by electricity, can be heated by steam from the locomotive'; seats 'of the Forney pattern', upholstery 'plush copper-red in color'; wheels '36 inches in diameter'.
+- RS-021-005: Same article gives sleeper Satsuma (77 ft 2 in, 94,000 lb), diner Savoy (70 ft 10 in, 85,000 lb), second class 940 and baggage 1750, which could be separate records.
+- RS-021-005: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-005: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-005 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-006: Chosen as the government car: no openable source was found for a car named 'Jubilee'; Sir John A. Macdonald's 'Jamaica' is covered only thinly in Canadian Rail 375.
+- RS-021-006: The museum says 'Said to be heaviest private car on Canadian railways.' That is hearsay, so it is not a fact row and no weight is given.
+- RS-021-006: For build notes: width '3.2 m'; 'Painted green.'; steel; royal crest on each side; undercarriage numbers 663 and 664.
+- RS-021-006: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-006 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-007: Survival rests on a 1983 article; no current museum page for the car was opened.
+- RS-021-007: The car 'underwent a considerable modernization' later and the end platforms were lengthened, so its present length may differ.
+- RS-021-007: For build notes, Canadian Rail 375: 'It is constructed entirely of mahogany' and 'except for the much-later application of tuscan red paint.'
+- RS-021-007: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-007: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-007 (pictures): One 2003 Commons photo of a wooden open-platform car at the museum names no car; not used.
+- RS-021-008: Seat counts are as preserved today, not as built.
+- RS-021-008: No open source was found for the total built, length or weight.
+- RS-021-008: No. 5114 is by another maker and four years later; it is grouped here because the museum describes the three alike.
+- RS-021-008: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-008 (pictures): A Commons photo of Canadian National coach 2737 is not one of the recorded numbers; not used.
+- RS-021-009: This is a fitting-out programme across several car types, not one building class, so maker, length and number are blank.
+- RS-021-009: The 1927 Radio Record says 76 trains were equipped; broadcasting-history.ca says 16 of the railway's trains soon had such cars. The figures count trains, not cars, so number_built is blank.
+- RS-021-009: Wikipedia used for the end of the service; the sentence runs over two quoted pieces.
+- RS-021-009: For build notes, Radio Record 1927: 'The aerial is supported on glass insulators above the roof of the car' and 'on top of the cabinet is the cone loudspeaker'.
+- RS-021-009: Papers Past page NZTIM19260604.2.13 showed a bot-protection page, skipped.
+- RS-021-009: searched, none found: three-quarter, left side, right side, front, rear, drawing
+- RS-021-010: The brief suggested the 2200 series; only blogs and hobby pages described it, so this record is the 1936 design (2100-2107) from which the source gives facts.
+- RS-021-010: Tons are not stated as short or long, so no conversion was added.
+- RS-021-010: A 110 mph figure in the article is not clearly about the cars, so it was left out.
+- RS-021-010: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-010: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-010 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-011: The fleet count of 14 is a table cell on VIA's page ('14').
+- RS-021-011: Wikipedia gives 54 passengers as built; the article gives 58.
+- RS-021-011: Weights are printed with loaded weight in brackets.
+- RS-021-011: Exterior for build notes, Canadian Rail 503: 'a Tuscan red stripe on the belt rail moulding below the windows'; width 10 ft 3/8 in.
+- RS-021-011: VIA names the maker as 'Budd Car Company and AMF'; the maker field follows the 1954-55 article.
+- RS-021-011: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-011: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-021-012: The fleet count of 16 is a table cell on VIA's page ('16').
+- RS-021-012: Wikipedia prints 146,100 lb; the article prints 146,400.
+- RS-021-012: Exterior for build notes, Canadian Rail 503: 'a Tuscan red stripe on the belt rail moulding below the windows'; width 10 ft 3/8 in.
+- RS-021-012: VIA names the maker as 'Budd Car Company and AMF'; the maker field follows the 1954-55 article.
+- RS-021-012: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-012: The article also gives 163,700 lb loaded, but the fetched quote was cut before that figure, so it is not a fact.
+- RS-021-012: searched, none found: left side, right side, front, rear, drawing
+- RS-021-013: The fleet count of 40 is a table cell on VIA's page ('40').
+- RS-021-013: As built the article counts four open sections, a compartment, five double bedrooms and four roomettes; VIA now lists three sets of berths.
+- RS-021-013: The scan prints the weight as '134, I 00'; Wikipedia also prints 134,100 lb.
+- RS-021-013: Exterior for build notes, Canadian Rail 503: 'a Tuscan red stripe on the belt rail moulding below the windows'; width 10 ft 3/8 in.
+- RS-021-013: VIA names the maker as 'Budd Car Company and AMF'; the maker field follows the 1954-55 article.
+- RS-021-013: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-013: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-013 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-014: The fleet count of 29 is a table cell on VIA's page ('29').
+- RS-021-014: Wikipedia prints 134,100 lb, the same as the Manor cars; the article prints 135,400.
+- RS-021-014: Exterior for build notes, Canadian Rail 503: 'a Tuscan red stripe on the belt rail moulding below the windows'; width 10 ft 3/8 in.
+- RS-021-014: VIA names the maker as 'Budd Car Company and AMF'; the maker field follows the 1954-55 article.
+- RS-021-014: Exporail PDF is an OCR scan read through WebFetch; quotes keep its spelling.
+- RS-021-014: searched, none found: three-quarter, left side, right side, front, interior, drawing
+- RS-021-019: Canadian Rail 504 prints the numbers as 5437 to 5652 in one place and 5437-5654 in another; only the second makes 218 cars.
+- RS-021-019: The scan reads '10% inches', a misread of 10 1/2 inches.
+- RS-021-019: Museum and 1954 lengths differ; both kept.
+- RS-021-019: number range in the source is inconsistent: 5437 to 5652 is 216 numbers, but it says 218 coaches
+- RS-021-019: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-019 (pictures): A Commons photo of Canadian National coach 2737 shows an older car with a raised roof; not used.
+- RS-021-020: Asked for as a Canadian Car & Foundry sleeper, but Canadian Rail 504 and the museum both give Pullman-Standard for the 1954 sleepers.
+- RS-021-020: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-021-021: Build year left blank: the article is about 1954 deliveries but no dated line for the dinettes was found.
+- RS-021-021: Quotes keep the scan's misread letters.
+- RS-021-021: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-021 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-022: Replaces the Ontario Northland / Newfoundland coach: no allowed source gave a coach's maker, date and size.
+- RS-021-022: Museum page says its dimensions may be storage sizes.
+- RS-021-022: One preserved car, not a whole class.
+- RS-021-022: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-022 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-023: Number of sleepers not stated: the source counts only 'two dozen' cars of all kinds, so number_built is blank.
+- RS-021-023: '8-1' is the source's room code (eight sections and one enclosed room by its other uses); berths not stated, so capacity is blank.
+- RS-021-023: Narrow-gauge tag: the source calls the line narrow gauge but gives no figure.
+- RS-021-023: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-023 (pictures): Museum photos in St. John's show mail car 1805 and mock-up interiors, not this sleeper; not used.
+- RS-021-024: Wikipedia used for car data because the railway's own pages give no per-car detail.
+- RS-021-024: That Nos. 218-224 were parlor cars comes from an enthusiast site (lead only); Wikipedia's table does not use the word.
+- RS-021-024: 1912 Whitehorse Star text on the first parlor car (21 chairs) is only on the enthusiast site, so it is a lead, not a fact.
+- RS-021-024: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-024 (pictures): Commons photos of White Pass cars show other car names (Lake Goat, Lake Drury) or none; not used.
+- RS-021-025: BiLevel already filed as RS-017-027, so the earlier GO coach was used.
+- RS-021-025: Seats: Metrolinx 94, Wikipedia 92; both kept.
+- RS-021-025: Wikipedia's 117 built appears to cover the self-propelled version too, so it is not used.
+- RS-021-025: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-021-026: VIA's page may lag behind withdrawals; Wikipedia says the cars are being withdrawn as new Siemens trains arrive.
+- RS-021-026: searched, none found: left side, right side, front, rear, drawing
+- RS-021-027: Built in Britain; filed under Canada because VIA is the operator on record.
+- RS-021-027: 'Nightstar cars' in other_names comes from general knowledge, not a page opened here; a search aid only.
+- RS-021-027: VIA's page says acquired December 2000 and put into service summer 2002.
+- RS-021-027: searched, none found: three-quarter, left side, right side, front, rear, drawing
+- RS-021-028: VIA lists 'Budd Car Company, Septa, and AMF' together under 'Built by'; read here as Budd as builder and the others as later rebuilders (Wikipedia names AMF as rebuilder).
+- RS-021-028: VIA says cars 8130 to 8147 are second-hand and entered service in the early 1990s.
+- RS-021-028: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-021-029: One preserved car, not a class.
+- RS-021-029: Canadian Pacific's Royal Canadian Pacific fleet page gives only fleet-wide dates (1916 to 1931), so it is a lead.
+- RS-021-029: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-029 (pictures): Wikimedia Commons title searches found no picture that could be tied to this car.
+- RS-021-030: The page says both 'Built in 1949' and that the ten cars were rebuilt from the 3600 series; it does not say which event 1949 refers to.
+- RS-021-030: searched, none found: three-quarter, left side, right side, front, rear, interior, drawing
+- RS-021-030 (pictures): Commons has mail car CP 3618, not one of the rebuilt cars; not used.
+- RS-021-031: Also 3.05 m wide and 5.3 m high above the rail, from the same sentence.
+- RS-021-031: Built in the USA; filed under Canada because the operator is Canadian.
+- RS-021-031: The article's Stadler-built GoldLeaf 3.0 cars (ten, 2018 to 2019) are a different type.
+- RS-021-031: searched, none found: three-quarter, left side, right side, front, rear, drawing
+- RS-021-031 (pictures): An outside view exists (File:RockyMountaineerRailCoach3998.jpg, tagged CC SA 1.0); left out because that license is not one of the allowed kinds.
+- RS-021-032: Cost differs: exo 204 million, Railway Gazette C$196m, Railway Age about C$206 million (not quoted).
+- RS-021-032: Railway Age says the first six were due in service June 25, 2024; no build year given, so first_built is blank.
+- RS-021-032: searched, none found: left side, right side, front, rear, interior, drawing
+
+## Stop for the day (2026-12-24 02:11 CST)
+
+- Work pauses here and starts again after the daily credit reset at 11:01 PM Central.

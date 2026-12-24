@@ -65,7 +65,18 @@ Classes are `RS-BBB-NNN` (batch, then record). Pictures add `-P01`. An ID is nev
 
 Search `index.csv` first, then open the batch files for the `id` you want. `other_names` and `tags` are separated by `; `.
 
-Tags: express, passenger, mixed-traffic, goods, tank, shunting, dock, industrial, quarry, suburban, narrow-gauge, standard-gauge, broad-gauge, mountain, rack, articulated, single-driver, compound, preserved, replica, one-off, unsuccessful, numerous (100 or more built). Tags are a sorting aid added by the researcher, not sourced facts.
+Tags:
+
+- Use: express, passenger, mixed-traffic, goods, mail, mineral, shunting, switcher, road-switcher, suburban, commuter, interurban, high-speed, dock, industrial, quarry, royal
+- Engines: tank, single-driver, compound, articulated, rack, mountain, diesel-electric, diesel-hydraulic, electro-diesel, gas-electric, ac, dc, third-rail, overhead, box-cab, steeple-cab, cab-unit
+- Multiple units: railcar, multiple-unit, diesel-multiple-unit, electric-multiple-unit, streamliner
+- Passenger cars: carriage, first-class, second-class, third-class, sleeping, dining, saloon, open-saloon, compartment, corridor, clerestory
+- Freight cars: wagon, boxcar, covered-van, open, flat, well-wagon, gondola, hopper, ore-car, tank, reefer, stock-car, container, caboose, brake-van, private-owner
+- Running gear: four-wheel, six-wheel, bogie
+- Gauge: narrow-gauge, standard-gauge, broad-gauge
+- History: preserved, replica, one-off, unsuccessful, numerous (100 or more built)
+
+Tags are a sorting aid added by the researcher, not sourced facts.
 
 ## source_type values
 

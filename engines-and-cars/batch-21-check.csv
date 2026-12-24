@@ -1,0 +1,72 @@
+id,field,old value,new value,reason
+RS-021-001,name.exact_quote,it was deemed advisable to attach it to only two of the covered passenger cars.,it was deemed advisable to attach it to only two of the covered passenger,"scan reads ""cara,lt"" for the last word; quote cut to literal part"
+RS-021-004,row.maker,Canadian Pacific (part of the order by Pullman),"Canadian Pacific, Angus Shops, Montreal (No. 1202); 20 cars (1229 to 1248) by Pullman",source names the shops and the Pullman cars
+RS-021-004,maker.value,Canadian Pacific (part of the order by Pullman),20 cars (1229 to 1248) by Pullman,quote says who built it
+RS-021-004,maker.fact,,"Canadian Pacific, Angus Shops, Montreal (No. 1202)",literal quote for No. 1202
+RS-021-004,row.what_it_pulled,carried settlers west,carried travellers seeking the most economical transport,quote does not mention settlers
+RS-021-004,what_it_pulled.value,carried settlers west,carried travellers seeking the most economical transport,quote does not mention settlers
+RS-021-007,price_new.value,"$13,500.00 construction (currency not stated); over $17,500.00 with 30 percent import duty","over $17,500.00 with 30 percent import duty (currency not stated)",split to match its quote
+RS-021-007,price_new.fact,,"$13,500.00 construction (currency not stated)",printed figure had no quote
+RS-021-008,first_built.value,1923 (Nos. 5046 and 5084); 1927 (No. 5114),1923 (Nos. 5046 and 5084),split: quote covers 1923 only
+RS-021-008,first_built.fact,,1927 (No. 5114),1927 had no fact
+RS-021-009,row.first_built,"radio first fitted by July 1923 (conversion date, not building date)","radio in use by July 23, 1923 (fitting date, not building date)","""first fitted"" not in quote"
+RS-021-009,first_built.value,"radio first fitted by July 1923 (conversion date, not building date)","radio in use by July 23, 1923 (fitting date, not building date)","""first fitted"" not in quote"
+RS-021-009,row.summary,"From 1923 Canadian National fitted lounge, parlour and observation cars with radio receivers and headphones, looked after by an operator. The service ended in November 1931.","This was a programme of fitting radio to existing Canadian National lounge, parlour and observation cars, not a single class of car. Radio was in use by July 1923, and the on-train service ended in November 1931.","say it is a radio-fitting programme; ""headphones"" is not in the source for these cars"
+RS-021-011,row.survivors_today,14 in VIA's fleet; Sibley Park at Exporail (checked 2026-12-24),"14 in VIA's fleet; one more, the Sibley car, donated to Exporail (checked 2026-12-24)","page says ""Sibley car"""
+RS-021-011,survivors_today.value,14 in VIA's fleet; Sibley Park at Exporail (checked 2026-12-24),"the Sibley car, donated to Exporail (checked 2026-12-24)",split to match quote
+RS-021-011,survivors_today.fact,,14 in VIA's fleet (checked 2026-12-24),fleet count had no fact
+RS-021-012,tags,preserved,,cars are in service; no source calls them preserved
+RS-021-013,tags,preserved,,cars are in service; no source calls them preserved
+RS-021-014,tags,preserved,,cars are in service; no source calls them preserved
+RS-021-014,capacity.exact_quote,8 single bedrooms,"3 sets of upper/lower berths, 8 single bedrooms, 1 triple bedroom, 3 double bedrooms, 2 common washrooms and a common shower",quote now covers the whole value
+RS-021-019,row.length,"85 ft 4 in (museum figure, measuring points not stated); 84 ft 10 1/2 in over the couplers (1954 figure)","85 ft 4 in (museum figure, measuring points not stated); 84 ft 10 in and an unreadable fraction over the couplers (1954 figure)","scan prints ""10%""; 1/2 was a guess"
+RS-021-019,length.value,84 ft 10 1/2 in over the couplers (1954 figure),84 ft 10 in and an unreadable fraction over the couplers (1954 figure),"scan prints ""10%""; 1/2 was a guess"
+RS-021-019,length.conv,"{""kind"": ""ft_in"", ""ft"": 84, ""in"": 10.5}","{""kind"": ""ft_in"", ""ft"": 84, ""in"": 10}","scan prints ""10%""; 1/2 was a guess"
+RS-021-019,row.summary,Canadian Car & Foundry built 218 of these 80-seat coaches for Canadian National in an order that began arriving in 1954. Two of them went to the Oklahoma Railway Museum in 2020 after work for VIA Rail and Farmrail.,"Canadian Car & Foundry built 218 of these 80-seat coaches for Canadian National; two built in 1954 are at the Oklahoma Railway Museum. The sources disagree slightly on length, one giving 85 ft 4 in and the other under 84 ft 11 in.","""began arriving in 1954"" not quoted; length disagreement added"
+RS-021-020,other_names,,Edenwold,museum page names No. 1112 Edenwold; Eastport is a different car
+RS-021-021,row.maker,,"Pullman-Standard, Chicago",same article names the maker of the dinettes
+RS-021-021,maker.fact,,"Pullman-Standard, Chicago",same article names the maker of the dinettes
+RS-021-021,row.summary,"Canadian National ordered six dinette cars, numbered 425 to 430. Each was 82 ft 10 in long with 26 lunch counter seats.","Pullman-Standard built six dinette cars for Canadian National, numbered 425 to 430. Each was 82 ft 10 in long with 26 lunch counter seats.",maker added
+RS-021-022,row.weight,"light weight 134,600 as lettered on the car (unit not printed)","light weight 134,600 as cast on a tank under the car (unit not printed)",lettering is on the tank
+RS-021-022,weight.value,"light weight 134,600 as lettered on the car (unit not printed)","light weight 134,600 as cast on a tank under the car (unit not printed)",lettering is on the tank
+RS-021-022,row.length,19.6 m (museum storage size),"19.6 m (museum storage size, may not be the true length)",museum caveat
+RS-021-022,length.value,19.6 m (museum storage size),"19.6 m (museum storage size, may not be the true length)",museum caveat
+RS-021-024,row.name,White Pass & Yukon parlor cars 218-224 (Lake Atlin type),White Pass & Yukon passenger cars 218-224 (Lake Atlin type),"""parlor"" only on a fan site"
+RS-021-024,name.value,White Pass & Yukon parlor cars 218-224 (Lake Atlin type),White Pass & Yukon passenger cars 218-224 (Lake Atlin type),"""parlor"" only on a fan site"
+RS-021-025,length.exact_quote,85 ft,approximately 85 ft,literal page wording
+RS-021-025,what_it_pulled.exact_quote,"On May 23, 1967, Ontario's first interregional train went full steam ahead","On May 23, 1967, Ontario’s first interregional train went full steam ahead",page uses a curly apostrophe
+RS-021-026,row.top_speed,record: as high as 130 mph on test runs (LRC trains),test runs: as high as 130 mph (LRC trains),"""record"" not in source"
+RS-021-026,top_speed.value,record: as high as 130 mph on test runs (LRC trains),test runs: as high as 130 mph (LRC trains),"""record"" not in source"
+RS-021-026,tags,express,,no source
+RS-021-028,tags,express,,no source
+RS-021-027,row.maker,Metropolitan-Cammell; 75 cars of the fleet finished in Canada,Metropolitan-Cammell; 75 cars of the fleet assembled in Canada,source says assembled
+RS-021-027,maker.value,Metropolitan-Cammell; 75 cars of the fleet finished in Canada,Metropolitan-Cammell,matches quote
+RS-021-027,maker.value,75 cars of the fleet finished in Canada,75 cars of the fleet assembled in Canada,source says assembled
+RS-021-027,row.summary,"Metropolitan-Cammell built these cars in 1995-96 and VIA Rail bought 139 of all types, 75 of them finished in Canada. The economy coach has 48 seats and VIA lists 33 of them.","Metropolitan-Cammell built these cars in 1995-96; VIA Rail bought 139 of all types, 75 of them assembled in Canada. The economy coach has 48 seats and VIA lists 33 of them.",source says assembled
+RS-021-027,other_names,Nightstar cars,,unsourced
+RS-021-028,row.maker,Budd Car Company; later work by Septa and AMF,"Budd Car Company, Septa and AMF (as VIA lists them)","""later work by"" is an interpretation"
+RS-021-028,maker.value,Budd Car Company; later work by Septa and AMF,"Budd Car Company, Septa and AMF (as VIA lists them)","""later work by"" is an interpretation"
+RS-021-028,row.number_built,43 in VIA's fleet,,"fleet count today, not number built"
+RS-021-028,number_built.fact,43 in VIA's fleet,,"fleet count today, not number built"
+RS-021-029,survivors_today.exact_quote,the general ambience of the car's interior has been preserved,the general ambience of the car’s interior has been preserved,page uses a curly apostrophe
+RS-021-029,maker.value,"National Steel Car (body); Canadian Pacific Angus Shops, Montreal (interior)",National Steel Car (body),fuller literal quote
+RS-021-029,maker.exact_quote,National Steel Car,National Steel car built the car body,fuller literal quote
+RS-021-029,maker.exact_quote,Angus Shops,CPR completed the interior finishing at Angus Shops in Montreal.,fuller literal quote
+RS-021-030,row.first_built,1949,1949 (source does not say whether this is the building or the rebuilding),ambiguous in source
+RS-021-030,first_built.value,1949,1949 (source does not say whether this is the building or the rebuilding),ambiguous in source
+RS-021-030,row.summary,This 1949 Canadian Pacific car joins a 50 ft baggage space to a 30 ft mail room and was one of ten rebuilt from 3600-series cars. Canada Post volunteers restored it to show a working mail car.,"This Canadian Pacific car, dated 1949, joins a 50 ft baggage space to a 30 ft mail room; the museum also says it was one of ten rebuilt from 3600-series cars, without a date for that. Canada Post volunteers restored it to show a working mail car.",ambiguity stated
+RS-021-031,country.exact_quote,New Carriages For Rocky Mountaineer Delivered,runs luxury train services in western Canada,stronger quote
+RS-021-012,tags,open-saloon,,interior layout type not stated by any source
+RS-021-019,tags,open-saloon,,interior layout type not stated by any source
+RS-021-025,tags,open-saloon,,interior layout type not stated by any source
+RS-021-026,tags,open-saloon,,interior layout type not stated by any source
+RS-021-027,tags,open-saloon,,interior layout type not stated by any source
+RS-021-028,tags,open-saloon,,interior layout type not stated by any source
+RS-021-032,tags,open-saloon,,interior layout type not stated by any source
+RS-021-011-P01,how_confirmed,"68710 read on the end, which fits VIA 8710 in the record series; caption calls it a Park car","88710 read on the end (close-up), which fits VIA 8710 in the record series; caption calls it a Park car",Number misread as 68710; close-up shows 88710
+RS-021-012-P01,how_confirmed,"Caption gives Skyline dome car 8510, inside VIA 8500-8517 in the record; dome near one end seen","8510 read on the side with the name Skyline, inside VIA 8500-8517 in the record; dome near one end seen",Number is readable
+RS-021-012-P02,how_confirmed,Caption says interior of a VIA Skyline dome car; dome glass seen; no number shown,"Caption says interior of a VIA Skyline dome car; dome glass and stair seen; no number shown, and Park cars also have a dome, so the class rests on the caption",States what the class rests on
+RS-021-026-P01,how_confirmed,"Caption gives LRC coach 3333, inside 3300-3349 in the record; number not readable at the size viewed","3333 read on the car end, inside 3300-3349 in the record; caption agrees",Number is readable
+RS-021-028-P01,how_confirmed,"Caption gives coach 8118, inside 8100-8147 in the record; number not readable at the size viewed","8118 read on the side plate (close-up), inside 8100-8147 in the record; caption agrees",Number is readable
+RS-021-032-P02,how_confirmed,Caption says CRRC cars in exo paint; same window pattern as the cars in P01,2124 read on the nearest car; caption says CRRC cars in exo paint; same window pattern as the cars in P01. The record gives no number list for the intermediate cars,Number is readable; record has no number list
+RS-021-027,looks: interior_layout,Rows of seats along a side aisle; high winged headrests; angled overhead racks; dark carpet. No outside view found,"Rows of seats on both sides of the aisle, in pairs on one side; high winged headrests; angled overhead racks; dark carpet. No outside view found",P02 shows seats on both sides of the aisle
