@@ -32,3 +32,12 @@ See the CSV files for the records.
 
 ## Gaps
 No rows for Puerto Rico, Barbados, Fiji, Isle of Man, Malta, Corsica, Sardinia, Reunion. No rate book for any island. No railway fares or accounts for Trinidad. Nothing after 1960.
+
+## Check
+- All 87 records were reopened on their source pages; all numbers match. Changes are in batch-091-check.csv.
+- The 1941 (1 dollar) and 1946 (4 dollars) mismatches are really printed that way.
+- 1923-24 loss: 11,662 dollars in the 1949 bulletin, 6,500 in the 1947 debate. Both kept.
+- The Trinidad guide of 1888 is a Cornell scan paid for by MSN, not a Google scan.
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
