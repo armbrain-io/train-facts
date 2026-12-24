@@ -1,0 +1,22 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-088-001,Malaya (Federated Malay States),Federated Malay States Railways,1923,fuel,fuel for locomotives,1497768.66,"dollars ($, as printed)",year,The whole year's locomotive fuel bill. Page 2 of the report says fuel cost more than in 1922 mainly because the reserve stock of high-priced Indian coal was used.
+COST-088-002,Malaya (Federated Malay States),Federated Malay States Railways,1923,water,water for locomotives,97432.51,"dollars ($, as printed)",year,The whole year's bill for locomotive water.
+COST-088-003,Malaya (Federated Malay States),Federated Malay States Railways,1922,fuel,fuel,29,cents (of the $ printed),other: engine mile,Fuel cost for each mile an engine ran in 1922.
+COST-088-004,Malaya (Federated Malay States),Federated Malay States Railways,1923,fuel,fuel,30,cents (of the $ printed),other: engine mile,Fuel cost for each mile an engine ran in 1923.
+COST-088-005,Malaya (Federated Malay States),Federated Malay States Railways,1923,repairs,running line and sidings,151.82,"dollars ($, as printed)",other: mile per month,"Average cost of looking after one mile of track, sidings included, for one month in 1923."
+COST-088-006,Malaya (Federated Malay States),Federated Malay States Railways,1922,repairs,running line and sidings,140.58,"dollars ($, as printed)",other: mile per month,"Average cost of looking after one mile of track, sidings included, for one month in 1922."
+COST-088-007,Malaysia (West Malaysia),,1969,everyday price,"Reis, poliert (polished rice)",0.50,Malaysian dollars (M$),kilogram,"Shop price in Kuala Lumpur, October 1969."
+COST-088-008,Malaysia (West Malaysia),,1969,everyday price,Weißbrot (white bread),0.57,Malaysian dollars (M$),kilogram,"Shop price in Kuala Lumpur, October 1969."
+COST-088-009,Malaysia (West Malaysia),,1960,everyday price,"Rohkautschuk (raw rubber, free on board)",1.08,Malaysian dollars (M$),other: 454 grams,"Wholesale price of raw rubber, average for 1960."
+COST-088-010,Malaysia (West Malaysia),,1968,everyday price,"Rohkautschuk (raw rubber, free on board)",0.53,Malaysian dollars (M$),other: 454 grams,"Wholesale price of raw rubber, average for 1968."
+COST-088-011,Malaysia (West Malaysia),,1968,everyday price,"Zinn, ab Schmelze (tin, at the smelter)",566,Malaysian dollars (M$),other: 60.5 kilograms,"Wholesale price of tin at the smelter, average for 1968."
+COST-088-012,Ceylon,,1968,everyday price,Weißbrot (white bread),0.77,Ceylon rupees,kilogram,"Shop price in Colombo, October 1968."
+COST-088-013,Ceylon,,1968,everyday price,"Reis, ganzkörnig, poliert (whole-grain polished rice)",1.23,Ceylon rupees,kilogram,"Shop price in Colombo, October 1968."
+COST-088-014,Burma,,1974,everyday price,"Reis, poliert (polished rice)",1.83,kyats (K),kilogram,"Free-market price in Rangoon, October."
+COST-088-015,Burma,,1977,everyday price,"Reis, poliert (polished rice)",1.57,kyats (K),kilogram,"Free-market price in Rangoon, October."
+COST-088-016,Burma,,1974,everyday price,Brennholz (firewood),6.01,kyats (K),other: 1.63 kilograms,"Free-market price in Rangoon, October 1973 to March 1974. The unit is as printed; the footnote says 1.63 kilograms is one viss."
+COST-088-017,Burma,,1977,everyday price,Brennholz (firewood),13.38,kyats (K),other: 1.63 kilograms,"Free-market price in Rangoon, April 1976 to March 1977. The unit is as printed; the footnote says 1.63 kilograms is one viss."
+COST-088-018,Hong Kong,,1979,everyday price,"Reis, poliert (polished rice)",2.96,Hong Kong dollars,kilogram,"Shop price, October 1979."
+COST-088-019,Hong Kong,,1979,everyday price,Weißbrot (white bread),3.53,Hong Kong dollars,kilogram,"Shop price, October 1979."
+COST-088-020,Hong Kong,,1978,everyday price,Haushaltskohle (household coal),63.86,Hong Kong dollars,other: 100 kilograms,"Shop price, October 1978."
+COST-088-021,Hong Kong,,1979,everyday price,Haushaltskohle (household coal),87.86,Hong Kong dollars,other: 100 kilograms,"Shop price, October 1979."
