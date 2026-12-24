@@ -5630,6 +5630,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Abdulbarisif, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Koilwarbridge.png>
   - Saved as: files/58-023-P1 (stories 58-023)
+- **Nalhati Jn Railway Station (2).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Indrajit Swarnakar
+  - Credit line: Indrajit Swarnakar, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nalhati_Jn_Railway_Station_(2).jpg>
+  - Saved as: files/58-025-P1 (stories 58-025)
 - **A old GIPR bridge on the Thal Ghat.jpg**
   - License: CC0
   - Rights holder: Historical Trains
@@ -5666,6 +5672,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Earthshine.., Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Malviya_Bridge_2.JPG>
   - Saved as: files/58-035-P1 (stories 58-035)
+- **Tunnel at Kojack Pass - western end LCCN2004707700.jpg**
+  - License: Public domain
+  - Rights holder: William Henry Jackson (Library of Congress)
+  - Credit line: William Henry Jackson (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tunnel_at_Kojack_Pass_-_western_end_LCCN2004707700.jpg>
+  - Saved as: files/59-001-P1 (stories 59-001)
+- **Gulistan Station on the Great Military Railway, at entrance to Kojak Tunnel LCCN2004707355.jpg**
+  - License: Public domain
+  - Rights holder: William Henry Jackson (Library of Congress)
+  - Credit line: William Henry Jackson (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gulistan_Station_on_the_Great_Military_Railway,_at_entrance_to_Kojak_Tunnel_LCCN2004707355.jpg>
+  - Saved as: files/59-001-P2 (stories 59-001)
 - **Barsi Light Railway - Saloon Car by Leeds Forge Co (1897).jpg**
   - License: Public domain
   - Rights holder: Unknown photographer (Leeds Forge Company)
@@ -5684,6 +5702,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: MyVijayawada, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:VijayawadaRailwayStation.jpg>
   - Saved as: files/59-009-P1 (stories 59-009)
+- **Narrow Gauge train at Shimla Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Chinchu.c
+  - Credit line: Chinchu.c, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Narrow_Gauge_train_at_Shimla_Railway_Station.jpg>
+  - Saved as: files/59-012-P1 (stories 59-012)
+- **Kalka Railway Station in Haryana, photographed by Yogabrata Chakraborty, on June 4, 2023.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Yogabrata Chakraborty (Billjones94)
+  - Credit line: Yogabrata Chakraborty (Billjones94), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kalka_Railway_Station_in_Haryana,_photographed_by_Yogabrata_Chakraborty,_on_June_4,_2023.jpg>
+  - Saved as: files/59-012-P2 (stories 59-012)
 - **Gaya Junction platform.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Anup Sadi
@@ -5702,12 +5732,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: AviSonkar, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pandharpur_railway_station.jpg>
   - Saved as: files/59-015-P1 (stories 59-015)
+- **MNR-Delhi-Orenstein-Koppel-MLR-739.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Bruno Corpet
+  - Credit line: Bruno Corpet, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:MNR-Delhi-Orenstein-Koppel-MLR-739.JPG>
+  - Saved as: files/59-016-P1 (stories 59-016, 60-027)
+- **A 1907 Bell at Matheran Station.jpg**
+  - License: CC0
+  - Rights holder: Historical Trains
+  - Credit line: Historical Trains, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_1907_Bell_at_Matheran_Station.jpg>
+  - Saved as: files/59-016-P2 (stories 59-016)
+- **A MHR Train halted at Platform no.2 of Matheran Station.jpg**
+  - License: CC0
+  - Rights holder: Historical Trains
+  - Credit line: Historical Trains, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_MHR_Train_halted_at_Platform_no.2_of_Matheran_Station.jpg>
+  - Saved as: files/59-016-P3 (stories 59-016)
 - **Delhi Darbar, 12 Dec 1911.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Anonymous, from John Fortescue, Narrative of the Visit to India (1912), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Delhi_Darbar,_12_Dec_1911.jpg>
   - Saved as: files/59-020-P1 (stories 59-020)
+- **KhyberRailway 02.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: MaltaGC
+  - Credit line: MaltaGC, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KhyberRailway_02.jpg>
+  - Saved as: files/59-025-P1 (stories 59-025)
+- **CH-NB - Britisch-Indien, Landi Kotal (Landikotal)- Landschaft - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-22-015.jpg**
+  - License: Public domain
+  - Rights holder: Annemarie Schwarzenbach (Swiss National Library)
+  - Credit line: Annemarie Schwarzenbach (Swiss National Library), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CH-NB_-_Britisch-Indien,_Landi_Kotal_(Landikotal)-_Landschaft_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-22-015.jpg>
+  - Saved as: files/59-025-P2 (stories 59-025)
 - **Kurukshetra Junction railway station (1).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Anup Sadi
@@ -5720,6 +5780,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Manzooralam.www, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Barsoi_Junction_railway_station_Katihar.jpg>
   - Saved as: files/60-004-P1 (stories 60-004)
+- **Kirandul Railway Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Jithin.hill
+  - Credit line: Jithin.hill, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kirandul_Railway_Station.jpg>
+  - Saved as: files/60-014-P1 (stories 60-014)
+- **A bridge of the KK line near Araku 02.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Drashokk
+  - Credit line: Drashokk, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_bridge_of_the_KK_line_near_Araku_02.jpg>
+  - Saved as: files/60-014-P2 (stories 60-014)
+- **Howrah Rajdhani Express at New Delhi.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Pratik12951
+  - Credit line: Pratik12951, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Howrah_Rajdhani_Express_at_New_Delhi.jpg>
+  - Saved as: files/60-026-P1 (stories 60-026)
+- **National-Rail-Museum-Entrée.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Bruno Corpet
+  - Credit line: Bruno Corpet, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:National-Rail-Museum-Entrée.JPG>
+  - Saved as: files/60-027-P1 (stories 60-027)
 - **Esplanade metro station pics 10.jpg**
   - License: CC0
   - Rights holder: Chinakpradhan
