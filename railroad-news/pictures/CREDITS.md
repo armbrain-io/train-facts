@@ -1394,6 +1394,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pier_for_daddylonglegs.jpg>
   - Saved as: files/191-018-P2 (stories 191-018, 191-020)
+- **BPL2003811732f.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: International Stationery Co., Brantford Public Library Digital Archive, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BPL2003811732f.jpg>
+  - Saved as: files/191-021-P1 (stories 191-021)
+- **B&H interurban in Ancaster, 1907-8.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, photo postcard, 1908, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:B%26H_interurban_in_Ancaster,_1907-8.jpg>
+  - Saved as: files/191-022-P1 (stories 191-022)
+- **Arrival of the first passenger train of the White Pass & Yukon Railroad on the summit of White Pass, Alaska, February 20, 1899 (HEGG 703).jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Eric A. Hegg, University of Washington, HEGG 703, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arrival_of_the_first_passenger_train_of_the_White_Pass_%26_Yukon_Railroad_on_the_summit_of_White_Pass,_Alaska,_February_20,_1899_(HEGG_703).jpeg>
+  - Saved as: files/191-027-P1 (stories 191-027)
+- **First passenger train of the White Pass & Yukon Railroad to leave Bennett Lake, British Columbia, July 6, 1899 (HEGG 233).jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Eric A. Hegg, University of Washington, HEGG 233, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_passenger_train_of_the_White_Pass_%26_Yukon_Railroad_to_leave_Bennett_Lake,_British_Columbia,_July_6,_1899_(HEGG_233).jpeg>
+  - Saved as: files/191-028-P1 (stories 191-028)
 - **Steam locomotive of Glyn Valley Tramway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1484,6 +1508,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Alan Pennington / Haverthwaite Steam Railway loco arriving at Lakeside Windermere / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Haverthwaite_Steam_Railway_loco_arriving_at_Lakeside_Windermere_-_geograph.org.uk_-_290826.jpg>
   - Saved as: files/193-012-P1 (stories 193-012, 193-014)
+- **A streetcar, horse and wagons, and automobiles in front of the Canadian Pacific Railway (CPR) station on 1 Avenue South Lethbridge in 1915..jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, from the Galt Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_streetcar,_horse_and_wagons,_and_automobiles_in_front_of_the_Canadian_Pacific_Railway_(CPR)_station_on_1_Avenue_South_Lethbridge_in_1915..jpg>
+  - Saved as: files/193-016-P1 (stories 193-016, 193-017)
+- **Port Stanley Panorama 2.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Haljackey
+  - Credit line: Haljackey, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Port_Stanley_Panorama_2.JPG>
+  - Saved as: files/193-018-P1 (stories 193-018)
 - **SNAHR-train-view.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Timothy Titus
