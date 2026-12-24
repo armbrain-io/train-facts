@@ -4298,6 +4298,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: kaiivin, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pc_20eme.JPG>
   - Saved as: files/40-031-P1 (stories 40-031)
+- **Ligne d'Auteuil 3.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Smiley.toerist
+  - Credit line: Smiley.toerist, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ligne_d'Auteuil_3.jpg>
+  - Saved as: files/40-032-P1 (stories 40-032)
+- **Vue officielle a vol d'oiseau de l'exposition universelle de 1867.jpg**
+  - License: Public domain
+  - Rights holder: Eugène Ciceri and Philippe Benoist
+  - Credit line: Eugène Ciceri and Philippe Benoist, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vue_officielle_a_vol_d'oiseau_de_l'exposition_universelle_de_1867.jpg>
+  - Saved as: files/40-034-P1 (stories 40-034)
 - **CPA-Gare de Courcelles-Ceinture.jpg**
   - License: Public domain
   - Rights holder: Cadot, Paris
@@ -4322,6 +4334,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Façade_de_la_gare_de_Marseille-Saint-Charles-7689.jpg>
   - Saved as: files/40-037-P2 (stories 40-037)
+- **Viaduc de la Quarantaine.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: S23725
+  - Credit line: S23725, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viaduc_de_la_Quarantaine.jpg>
+  - Saved as: files/40-038-P1 (stories 40-038)
+- **Tunnel de Saint Irénée tête Saône.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: TouN
+  - Credit line: TouN, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tunnel_de_Saint_Irénée_tête_Saône.jpg>
+  - Saved as: files/40-038-P2 (stories 40-038)
 - **Aff ciwl orient express4 jw.jpg**
   - License: Public domain
   - Rights holder: Jules Chéret
@@ -4340,6 +4364,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, from Jürgen Franzke (ed.), Orient-Express, König der Züge, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Orientexpress1883.JPG>
   - Saved as: files/41-007-P1 (stories 41-007)
+- **Viaduc de Garabit 3.jpeg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: JohanDel
+  - Credit line: JohanDel, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viaduc_de_Garabit_3.jpeg>
+  - Saved as: files/41-010-P1 (stories 41-010)
+- **Garabit Viadukt (15).jpg**
+  - License: CC BY 4.0
+  - Rights holder: Johannes Reimer
+  - Credit line: Johannes Reimer, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Garabit_Viadukt_(15).jpg>
+  - Saved as: files/41-010-P2 (stories 41-010)
 - **Mallet-404 Tournon 21 sept 1975.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Didier Duforest
@@ -4364,12 +4400,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Cramos, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Lagu%C3%A9pie_par_Cramos.JPG>
   - Saved as: files/41-018-P1 (stories 41-018)
+- **P1140266 Carnavalet Victor Marec travaux gare d'Orléans rwk.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Victor Marec, photo by the Commons uploader
+  - Credit line: Victor Marec, photo by the Commons uploader, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:P1140266_Carnavalet_Victor_Marec_travaux_gare_d'Orléans_rwk.jpg>
+  - Saved as: files/41-023-P1 (stories 41-023)
+- **Gare d'Orsay vue générale du hall.jpg**
+  - License: Public domain
+  - Rights holder: Agence Meurisse
+  - Credit line: Agence Meurisse, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_d'Orsay_vue_générale_du_hall.jpg>
+  - Saved as: files/41-023-P2 (stories 41-023)
 - **Funiculaire de Montmartre, Paris 23 May 2014.jpg**
   - License: CC BY 2.0
   - Rights holder: Roel Hemkes
   - Credit line: Roel Hemkes, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Funiculaire_de_Montmartre,_Paris_23_May_2014.jpg>
   - Saved as: files/41-024-P1 (stories 41-024)
+- **Touquet-1.jpg**
+  - License: Public domain
+  - Rights holder: Lévy et Lévy, Paris
+  - Credit line: Lévy et Lévy, Paris, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Touquet-1.jpg>
+  - Saved as: files/41-025-P1 (stories 41-025)
 - **Station Porte Vincennes Métro Paris Ligne 1 - Paris XII (FR75) - 2022-06-28 - 4.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Chabe01
@@ -4400,6 +4454,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Minuellou, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Villefranche_Vernet_Les_Bains.JPG>
   - Saved as: files/41-030-P2 (stories 41-030)
+- **Viaduc du Caramel2.jpg**
+  - License: Public domain
+  - Rights holder: Jean Gilletta
+  - Credit line: Jean Gilletta, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viaduc_du_Caramel2.jpg>
+  - Saved as: files/41-031-P1 (stories 41-031)
 - **Grand-Vallat-pont-11.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Fr.Latreille
@@ -4412,6 +4472,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Fr.Latreille, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ancienne_voie_du_Central-Var-12.JPG>
   - Saved as: files/41-034-P2 (stories 41-034)
+- **TPT au départ.JPG**
+  - License: Public domain
+  - Rights holder: Burenunoie
+  - Credit line: Burenunoie, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TPT_au_départ.JPG>
+  - Saved as: files/41-035-P1 (stories 41-035)
 - **Ligne de Plaisir - Grignon à Épône - Mézières - Beynes (78).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Parisdreux
@@ -4430,12 +4496,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Aristoi, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Montérolier-Buchy_-_2017.jpg>
   - Saved as: files/41-038-P1 (stories 41-038)
+- **Station Cité.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Arthur Weidmann
+  - Credit line: Arthur Weidmann, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Cité.jpg>
+  - Saved as: files/41-039-P1 (stories 41-039)
+- **MP 14 CA 51 à Cité (Ligne 4).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: S.G En Mobilité !
+  - Credit line: S.G En Mobilité !, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:MP_14_CA_51_à_Cité_(Ligne_4).jpg>
+  - Saved as: files/41-039-P2 (stories 41-039)
+- **Bouche de métro Raspail, Paris 14e.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Celette
+  - Credit line: Celette, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bouche_de_métro_Raspail,_Paris_14e.jpg>
+  - Saved as: files/41-039-P3 (stories 41-039)
+- **Station Métro Porte Villette Ligne 7 - Paris XIX (FR75) - 2022-06-18 - 3.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Chabe01
+  - Credit line: Chabe01, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Métro_Porte_Villette_Ligne_7_-_Paris_XIX_(FR75)_-_2022-06-18_-_3.jpg>
+  - Saved as: files/41-040-P1 (stories 41-040)
 - **Amsterdam Sloterdijk Thalys PBA 4534 als THA 9352 naar Paris Nord (20821074945).jpg**
   - License: CC BY 2.0
   - Rights holder: Rob Dammers
   - Credit line: Rob Dammers, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Amsterdam_Sloterdijk_Thalys_PBA_4534_als_THA_9352_naar_Paris_Nord_(20821074945).jpg>
   - Saved as: files/42-005-P1 (stories 42-005)
+- **La rame TGV Sud-est 16 en gare de Lyon Vaise.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Neimedia_
+  - Credit line: Neimedia_, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_rame_TGV_Sud-est_16_en_gare_de_Lyon_Vaise.jpg>
+  - Saved as: files/42-009-P1 (stories 42-009)
+- **TGV 59 ET B 82717 (28761289350).jpg**
+  - License: CC BY 2.0
+  - Rights holder: patrick janicek
+  - Credit line: patrick janicek, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TGV_59_ET_B_82717_(28761289350).jpg>
+  - Saved as: files/42-009-P2 (stories 42-009)
+- **Eurotunnel Class 9705 - Sortie Tunnel sous la Manche à Coquelles.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Florian Fèvre
+  - Credit line: Florian Fèvre, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eurotunnel_Class_9705_-_Sortie_Tunnel_sous_la_Manche_à_Coquelles.jpg>
+  - Saved as: files/42-010-P1 (stories 42-010)
+- **Gare de Boissy-St-Leger - parvis.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bmazerolles
+  - Credit line: Bmazerolles, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Boissy-St-Leger_-_parvis.jpg>
+  - Saved as: files/42-021-P1 (stories 42-021)
+- **Gare de la Nation vide.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Remontees
+  - Credit line: Remontees, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_la_Nation_vide.jpg>
+  - Saved as: files/42-021-P2 (stories 42-021)
 - **Gare Montargis 1.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Chabe01
