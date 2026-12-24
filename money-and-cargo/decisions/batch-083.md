@@ -5,7 +5,7 @@
 - Main sources: Prices and Wages in India (25th issue, 1908), the Indian Labour Year Books for 1948-49 and 1958, US Bureau of Labor Statistics bulletin 755 (1943) on India, and the US Commercial Handbook of China (1926).
 - Where the scans come from: the handbook is a University of Illinois scan and says public domain. The Labour Year Books are Digital Library of India scans. Bulletin 755 is on FRASER (Federal Reserve Bank of St. Louis). The archive.org record of Prices and Wages names no source library; the title page carries an old library stamp. No page used has a Google or HathiTrust mark.
 - The page fetcher opened the archive.org records or text for these books, but got a server error on the two single page images it was tried on. The page images were read in the browser. A checker may need the browser too. The fetcher also read the text of bulletin 755.
-- Money: India in rupees (decimals of a rupee in 1908 and 1943, annas and pies for the 1947 running allowance). China in several kinds: copper cash, silver cents in "big money", Mexican dollars, Chinese (yuan) dollars, local Mukden dollars, Japanese yen on the South Manchuria Railway, and US dollars in the Canton table. Each row says which.
+- Money: India in rupees (decimals of a rupee in 1908 and 1943, annas and pies for the 1947 running allowance). China in several kinds: cash, cents in "big money", Mexican dollars, Chinese (yuan) dollars, local Mukden dollars, Japanese yen on the South Manchuria Railway, and US dollars in the Canton table. Each row says which.
 - The build tool's money check does not know "cash"; it was added in a wrapper outside the repo. The tool itself is unchanged.
 - The 1926 handbook dates only some figures. Rows with no printed year have an empty year and say so. That covers Canton, Mukden, Tientsin, the Hankow prices, the transport costs, the South Manchuria rates and the Canton-Kowloon rates and fares.
 - Mukden: the table does not say per day, so the unit is empty.
@@ -42,3 +42,6 @@
 
 - China: no pay by railway job was found, and nothing after 1926. The pay rows for China are town and factory wages.
 - India: nothing for the 1960s and 1970s. No railway accounts were added.
+
+## After the check
+- 108 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
