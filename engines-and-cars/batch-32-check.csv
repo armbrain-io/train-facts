@@ -1,0 +1,118 @@
+id,field,old value,new value,reason
+RS-032-001,first_built (quote),Exposition universelle de 1867 à Paris,EXPOSITION UNIVERSELLE DE 1867,title page wording
+RS-032-002,first_built (quote),Exposition universelle de 1867 à Paris,EXPOSITION UNIVERSELLE DE 1867,title page wording
+RS-032-003,first_built (quote),Exposition universelle de 1867 à Paris,EXPOSITION UNIVERSELLE DE 1867,title page wording
+RS-032-001,kind (quote),3° le wagon à houille ou wagon à bord de 0m80 de hauteur.,le wagon à houille du chemin de fer de Paris-Lyon,"old quote described a general wagon type, not this wagon"
+RS-032-001,what_it_pulled (quote),3° le wagon à houille ou wagon à bord de 0m80 de hauteur.,le wagon à houille du chemin de fer de Paris-Lyon,"old quote described a general wagon type, not this wagon"
+RS-032-001,other_names,wagon à bord de 0m80,,"name of a general standard type, not given to this wagon"
+RS-032-003,what_it_pulled (added fact),,"dans l'un, le plus petit, se place le garde-frein",supports the brakeman compartment
+RS-032-004,country (quote),were types of French boxcars (voiture) used by the French Army and Wehrmacht.,were French 4-wheel covered goods wagons designed to hold 40 men or eight horses,museum source preferred to Wikipedia
+RS-032-004,country (source_link),https://en.wikipedia.org/wiki/40&8s,https://vt.public.ng.mil/Museum/Displays/Forty-and-Eight-Boxcar/,museum source preferred to Wikipedia
+RS-032-004,country (source_type),Wikipedia,museum,museum source preferred to Wikipedia
+RS-032-004,what_it_pulled (quote),drafted into military service by the French Army in both World Wars.,they were drafted into military service by the French Army in both World Wars,fuller literal quote
+RS-032-004,what_it_pulled (added fact),,4-wheel covered goods wagons designed to hold 40 men or eight horses,"supports goods, troops and horses"
+RS-032-004,survivors_today,"At least one, at the Vermont Military Museum & Library (page checked 2026-12-24)","At least one, at the Vermont Military Museum & Library (page read 2026-12-24 as a stored copy, copy date unknown)",fetch tool served a stored copy
+RS-032-005,country (quote),"Matériel conçu en 1917 aux USA, ayant servi à l'armée française et très utilisé pendant la guerre de 1914-1918.",lieu de provenance : Armée française.,old quote speaks of 1917 US-designed stock and conflicts with the record
+RS-032-005,railroad (quote),"Matériel conçu en 1917 aux USA, ayant servi à l'armée française et très utilisé pendant la guerre de 1914-1918.",lieu de provenance : Armée française.,old quote speaks of 1917 US-designed stock and conflicts with the record
+RS-032-006,country (quote),"Matériel conçu en 1917 aux USA, ayant servi à l'armée française et très utilisé pendant la guerre de 1914-1918.",lieu de provenance : Armée française.,old quote speaks of 1917 US-designed stock and conflicts with the record
+RS-032-006,railroad (quote),"Matériel conçu en 1917 aux USA, ayant servi à l'armée française et très utilisé pendant la guerre de 1914-1918.",lieu de provenance : Armée française.,old quote speaks of 1917 US-designed stock and conflicts with the record
+RS-032-005,summary,"A Decauville-built French Army wagon with pivoting gear, of the Péchot system type Artillerie 1888; the heritage register dates it to 1886. Four are listed at Grez-sur-Loing.","A Decauville-built French Army wagon with pivoting gear, of the Péchot system type Artillerie 1888; four are listed at Grez-sur-Loing. The heritage register dates it to 1886, but its history text says the equipment was designed in the USA in 1917.",disagreement inside the source must be mentioned
+RS-032-006,summary,"A Decauville-built platform wagon of the French Army's Péchot system, dated 1888 in the heritage register. Nos. 2839 and 3331 are listed at Grez-sur-Loing.","A Decauville-built platform wagon of the French Army's Péchot system, with nos. 2839 and 3331 listed at Grez-sur-Loing. The heritage register dates it to 1888, but its history text says the equipment was designed in the USA in 1917.",disagreement inside the source must be mentioned
+RS-032-005,first_built (added fact),,"Matériel conçu en 1917 aux USA, ayant servi à l'armée française",conflicting statement in the same register entry kept as a fact
+RS-032-006,first_built (added fact),,"Matériel conçu en 1917 aux USA, ayant servi à l'armée française",conflicting statement in the same register entry kept as a fact
+RS-032-006,survivors_today (added fact),,"wagon système Péchot, type Artillerie 1888 : wagon plate-formes, n° 3331",no. 3331 had no source
+RS-032-006,survivors_today,"No. 2839 at Grez-sur-Loing (register checked 2026-12-24); no. 3331 has its own entry, PM77002253",Nos. 2839 and 3331 at Grez-sur-Loing (register checked 2026-12-24),both entries opened
+RS-032-007,country (quote),chemins de fer du Midi et du Canal latéral à la Garonne,Compagnie des chemins de fer du midi et du Canal latéral à la Garonne,wording as printed
+RS-032-007,railroad (quote),chemins de fer du Midi et du Canal latéral à la Garonne,Compagnie des chemins de fer du midi et du Canal latéral à la Garonne,wording as printed
+RS-032-007,length (quote),Longueur de dehors en dehors des tampons,"7m,120","label-only quote replaced by the printed table cell, read on the page"
+RS-032-007,length (quote),Longueur intérieure de la caisse,"5m,940","label-only quote replaced by the printed table cell, read on the page"
+RS-032-007,wheel_arrangement (quote),Écartement des essieux,"3 ,400","label-only quote replaced by the printed table cell, read on the page"
+RS-032-007,wheel_arrangement (added fact),,2,four wheels rest on the axle count
+RS-032-007,weight (quote),Poids vide,"8,200","label-only quote replaced by the printed table cell, read on the page"
+RS-032-007,capacity (quote),Maximum de chargement,"6,000","label-only quote replaced by the printed table cell, read on the page"
+RS-032-008,country (quote),chemins de fer du Midi et du Canal latéral à la Garonne,Compagnie des chemins de fer du midi et du Canal latéral à la Garonne,wording as printed
+RS-032-008,railroad (quote),chemins de fer du Midi et du Canal latéral à la Garonne,Compagnie des chemins de fer du midi et du Canal latéral à la Garonne,wording as printed
+RS-032-008,length (quote),Longueur de dehors en dehors des tampons,"7,630","label-only quote replaced by the printed table cell, read on the page"
+RS-032-008,length (quote),Longueur intérieure de la caisse,"6"",260","label-only quote replaced by the printed table cell, read on the page"
+RS-032-008,wheel_arrangement (quote),Écartement des essieux,"3,400","label-only quote replaced by the printed table cell, read on the page"
+RS-032-008,wheel_arrangement (added fact),,2,four wheels rest on the axle count
+RS-032-008,weight (quote),Poids vide,6.350,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-008,capacity (quote),Maximum de chargement,10.000,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-010,wheel_arrangement (quote),Nombre d’essieux,2,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-010,length (quote),Longueur intérieure de la caisse,"6"",330","label-only quote replaced by the printed table cell, read on the page"
+RS-032-010,weight (quote),Poids du wagon à vide,7.940,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-010,capacity (quote),il a été construit de façon à pouvoir contenir 15 tonnes de houille,15.000k,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-010,capacity (unit),tonnes,kg,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-010,capacity (added fact),,construit de façon à pouvoir contenir 15 tonnes de houille,second statement of the load
+RS-032-011,name,"PO-Corrèze metre-gauge covered wagon, series K (K 102)",PO-Corrèze metre-gauge covered wagon K 102,"the source names no ""series K"""
+RS-032-013,name (quote),Wagon-tombereau UUf1,Wagon-tombereau U U f 1,literal text as scanned
+RS-032-013,number_built,"10 (first order of the series, for the Midi)",10 (trial order for the Midi),"source says trial order, not ""first order of the series"""
+RS-032-013,number_built (quote),10 wagons tombereaux (série UUf) pouvant transporter 30 tonnes de houille ou 50 tonnes de minerais,"à commander, à titre d'essai, 10 wagons tombereaux (série UUf)",supports the trial order
+RS-032-013,length (quote),Longueur totale hors des tampons,"11"",930","label-only quote replaced by the printed table cell, read on the page"
+RS-032-013,length (quote),Longueur du châssis en dehors des traverses de tête,"10m,680","label-only quote replaced by the printed table cell, read on the page"
+RS-032-013,capacity (quote),Charge maxima,50t.,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-013,summary,"Ten of these steel bogie open wagons were built by the Douai forges for the Midi railway, by 1905. Each could take 30 tonnes of coal or 50 tonnes of ore, on a tare of 15.4 t.","Ten of these bogie open wagons were ordered on trial by the Midi railway and built by the Douai forges, by 1905. Each could take 30 tonnes of coal or 50 tonnes of ore, on a tare of 15.4 t.","trial order added; ""steel"" had no fact"
+RS-032-014,name (quote),VAGON A PRIMEURS,Vagon à primeurs HPf-2301,quote now gives the number
+RS-032-014,maker (quote),ateliers de Villeneuve-Saint-Georges de la Compagnie P.L.M.,Ce vagon a été construit dans les ateliers de Villeneuve-Saint-Georges de la Compagnie P.L.M.,quote now says it was built there
+RS-032-014,weight (quote),Poids total à vide,10.100,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-014,capacity (quote),Grande vitesse,10.000kg,"label-only quote replaced by the printed table cell, read on the page"
+RS-032-015,maker,"Dyle et Bacalan, Bordeaux (register prints ""Dyle"" and ""Bataclan"")","Dyle and ""Bataclan"" (as printed in the register), Bordeaux","""Dyle et Bacalan"" is an inference, not in the source"
+RS-032-015,maker (added fact),,"Aquitaine, 33, Bordeaux",supports Bordeaux
+RS-032-015,railroad (added fact),,lieu de provenance : P.O. de Corrèze.,conflicting origin kept as a fact
+RS-032-015,summary,"One of seven metre-gauge open wagons of the Blanc-Argent line, built in Bordeaux between 1908 and 1925 for 10-tonne loads. TK 355 is listed at Butry-sur-Oise in poor condition.","One of seven metre-gauge open wagons for 10-tonne loads, built in Bordeaux between 1908 and 1925; TK 355 is listed at Butry-sur-Oise in poor condition. The register calls it a former Blanc-Argent vehicle but also gives PO-Corrèze as its place of origin.",disagreement inside the source must be mentioned
+RS-032-016,wheel_arrangement (quote),Écartement d’axe en axe des essieux,"3,700","label-only quote replaced by the printed table cell, read on the page"
+RS-032-016,wheel_arrangement (added fact),,un châssis ordinaire monté sur deux essieux,four wheels rest on two axles
+RS-032-016,length (quote),Longueur hors tampons,"7,670","label-only quote replaced by the printed table cell, read on the page"
+RS-032-016,name (quote),"AVEC ENTRÉE PAR BOUTS, POUR LE TRANSPORT DE VOITURES AUTOMOBILES",N° FH-3772,quote now gives the number
+RS-032-016,what_it_pulled (quote),"AVEC ENTRÉE PAR BOUTS, POUR LE TRANSPORT DE VOITURES AUTOMOBILES",spécialement destiné au transport des automobiles,clearer literal sentence
+RS-032-018,fact:what_it_pulled.value,"Train manager's compartment with desk, bench and stove","Train manager, in a compartment with desk, bench and stove","wording: crew compartment, not goods"
+RS-032-018,fact:what_it_pulled,,"Parcels, in a goods compartment with wide sliding doors",goods carried were missing; literal on page
+RS-032-018,what_it_pulled,"Train manager's compartment with desk, bench and stove","Parcels, in a goods compartment with wide sliding doors; train manager, in a compartment with desk, bench and stove",goods carried were missing
+RS-032-018,fact:retired,,32 still on the roster in 1991 (same record),internal disagreement of the source kept
+RS-032-018,summary,"SNCF ordered 1,600 of these two-axle goods-train vans after the Second World War, and they were delivered from 1949 to 1955 by three builders. They had a train manager's compartment with a desk, bench and stove, and the last SNCF examples were withdrawn in 1985.","SNCF ordered 1,600 of these two-axle goods-train vans after the Second World War, and three builders delivered them from 1949 to 1955, with a goods compartment for parcels and a train manager's compartment with a desk, bench and stove. The heritage record says SNCF withdrew the last ones in 1985, but also that 32 were still on the roster in 1991.",mention the disagreement
+RS-032-020,summary,"The KE was the first Kangourou piggyback wagon, a two-axle type of which 246 were built in four orders from 1958 to 1963. It was 12.02 m long, weighed 11 t empty and carried 20 t, but shorter lorry cabs and new road and railway rules soon made it outdated.","The KE was the first type of Kangourou piggyback wagon, a two-axle design 12.02 m long that weighed 11 t empty and carried 20 t, with 246 built from 1958 to 1963 according to Wikipedia, while a 1964 magazine dates the system in France from 1959. New highway rules, short-cab tractors and SNCF measures from 1962 made it outdated.",mention date disagreement
+RS-032-021,fact:first_built,,1967 (deliveries),literal quote obtained
+RS-032-021,first_built,,1967 (deliveries),literal quote obtained
+RS-032-021,fact:last_built,,1968 (deliveries),literal quote obtained
+RS-032-021,last_built,,1968 (deliveries),literal quote obtained
+RS-032-021,fact:number_built,,"80 (SK type, two series)",literal quote obtained
+RS-032-021,number_built,,"80 (SK type, two series)",literal quote obtained
+RS-032-021,summary,"The Super Kangourou was the first bogie type of the Kangourou piggyback family, designed from 1965 to meet new road and railway standards. It was 15 m long on Y 29 bogies, weighed 18.5 t empty, carried 33 t and was allowed up to 120 km/h.","The Super Kangourou was a bogie wagon of the Kangourou piggyback family, and 80 were delivered in two series from 1967 to 1968. It was 15 m long on Y 29 bogies, weighed 18.5 t empty, carried 33 t and was allowed up to 120 km/h, but could not pass a marshalling hump.","""first"" and 1965 design not backed by a fact here; deliveries added"
+RS-032-022,fact:retired.exact_quote,in 1984 giving the series 'K9'.,transformed into container wagons in 1984 giving the series 'K9',fuller literal wording
+RS-032-023,fact:name,,Two hoppers in the body,"supports ""two-hopper"" in the name"
+RS-032-024,fact:name.exact_quote,Les trois véhicules déraillés sont des trémies à bogies de type Uas D12-6 appartenant à la SNCF.,des trémies à bogies de type Uas D12-6 appartenant à la SNCF,trimmed to confirmed literal text
+RS-032-024,fact:name.english_translation,The three derailed vehicles are bogie hoppers of type Uas D12-6 belonging to SNCF.,bogie hoppers of type Uas D12-6 belonging to SNCF,matches trimmed quote
+RS-032-024,fact:capacity.exact_quote,présentent un volume utile de 39 ou 48 m3 selon les sous-séries.,un volume utile de 39 ou 48 m3 selon les sous-séries,trimmed to confirmed literal text
+RS-032-024,fact:capacity.english_translation,have a usable volume of 39 or 48 m3 depending on the sub-series.,a usable volume of 39 or 48 m3 depending on the sub-series,matches trimmed quote
+RS-032-025,fact:wheel_arrangement,"bogie, articulated structure",,"source says nothing about Q70 bogies, only that its articulated structure is like the Q76"
+RS-032-025,wheel_arrangement,"bogie, articulated structure",,no source
+RS-032-025,tags,wagon;goods;well-wagon;bogie;industrial,wagon;goods;industrial;articulated,bogie and well-wagon unsupported; articulated structure stated
+RS-032-026,fact:known_faults.value,Wheel broke after cracking in service in the wheel web (cause not explained in this interim report),Wheel probably broke after cracking in service in the wheel web (interim report),"report says ""probablement la rupture de sa roue"""
+RS-032-026,known_faults,Wheel broke after cracking in service in the wheel web (cause not explained in this interim report),Wheel probably broke after cracking in service in the wheel web (interim report),same
+RS-032-026,fact:known_faults,,Wheel break was the probable immediate cause of the derailment,adds the report's own caution
+RS-032-026,summary,"This was a 70 cubic metre tank wagon for phenol, built in 1995 by Arbel-Fauvet-Rail for Rhône-Poulenc Industrie as part of an order for 150 tank wagons of several types. An accident report describes one, later owned by NACCO, whose wheel broke after cracking in service.","This was a 70 cubic metre tank wagon for phenol, built in 1995 by Arbel-Fauvet-Rail for Rhône-Poulenc Industrie as part of an order for 150 tank wagons of several types. An interim accident report on one, by then owned by NACCO, says it probably derailed because a wheel broke after cracking in service.",hedged as in the report
+RS-032-027,fact:known_faults.value,Bogie turning resistance tended to rise with distance run,"Bogie turning resistance tended to rise with distance run, then stabilised","page goes on ""puis se sont stabilisés"""
+RS-032-027,fact:known_faults.exact_quote,les couples de rotation des bogies ont montré une tendance à augmenter avec le parcours,"les couples de rotation des bogies ont montré une tendance à augmenter avec le parcours, puis se sont stabilisés.",full wording
+RS-032-027,fact:known_faults.english_translation,the turning torques of the bogies showed a tendency to increase with distance run,"the turning torques of the bogies showed a tendency to increase with distance run, then stabilised.",full wording
+RS-032-027,known_faults,Bogie turning resistance tended to rise with distance run,"Bogie turning resistance tended to rise with distance run, then stabilised",full wording
+RS-032-027,tags,wagon;goods;well-wagon;bogie;industrial,wagon;goods;bogie;industrial;articulated,well-wagon unsupported; articulated structure stated
+RS-032-027,fact:wheel_arrangement,,articulated structure,supports the summary
+RS-032-028,summary,"The Modalohr is Lohr's double wagon for carrying ordinary road semi-trailers, in commercial service since 2003. In the maker's brochure the 100W-1 version is 33.87 m long with a tare of 41.1 t and a payload of 75.9 t.","The Modalohr is Lohr's double wagon for carrying standard road semi-trailers; the maker says it has been in commercial service since 2003, while a government answer calls the November 2003 Bourgneuf-Aiton to Orbassano service experimental. In the maker's brochure the 100W-1 version is 33.87 m long with a tare of 41.1 t and a payload of 75.9 t.",mention the disagreement
+RS-032-029,fact:maker.exact_quote,"En juillet 2010, l'actionnaire indien Titagarh investissait 20 millions d'euros à Douai",AFR Titagarh : Une commande de 400 wagons pour Roquette !,"old quote was about a 2010 investment, not the builder"
+RS-032-029,fact:maker.english_translation,In July 2010 the Indian shareholder Titagarh invested 20 million euros in Douai,AFR Titagarh: an order for 400 wagons for Roquette!,same
+RS-032-029,fact:maker.year,2010,2013,same
+RS-032-029,fact:maker.value,"AFR Titagarh, Douai",AFR Titagarh,headline does not name Douai
+RS-032-029,fact:maker,,Douai works,place kept as its own fact
+RS-032-029,fact:number_built.value,400 (ordered),400 (ordered; delivery not confirmed),no proof of delivery
+RS-032-029,number_built,400 (ordered),400 (ordered; delivery not confirmed),no proof of delivery
+RS-032-029,fact:price_new.value,40 million for the contract (currency not printed),"Contract given as 40 million (article subheading only, currency not printed)",amount appears only in a subheading
+RS-032-029,fact:price_new,,"Euro 39 million (Rs 275 crore) for the order of 400 wagons, 2013",second source with currency
+RS-032-029,price_new,40 million for the contract (currency not printed),"Euro 39 million (Rs 275 crore) for the order of 400 wagons, 2013; a French article subheading says 40 million",second source with currency found
+RS-032-029,fact:kind,,grain hopper wagons,hopper type stated
+RS-032-029,tags,wagon;goods;industrial,wagon;goods;industrial;hopper,hopper stated
+RS-032-029,summary,"In 2013 AFR Titagarh of Douai received an order for 400 grain wagons to supply Roquette's four French plants. The wagons were to be made for Ermewa, an SNCF subsidiary that leases wagons, under a contract printed as 40 million.","In 2013 AFR Titagarh received an order for 400 grain hopper wagons for Ermewa, an SNCF wagon-leasing subsidiary, to supply Roquette's four French plants. One report values the order at 39 million euros and another heads its text 40 million, and no source found confirms delivery.",price disagreement and delivery doubt stated
+RS-032-031,fact:what_it_pulled,,Active ventilation to prevent ethylene build-up,summary claim had no fact
+RS-032-032,fact:what_it_pulled,,Trailers driven onto and secured to a liftable frame,summary claim had no fact
+RS-032-032,fact:what_it_pulled,,The frame forms part of the wagon floor,summary claim had no fact
+RS-032-032,summary,"Arbel Fauvet Rail demonstrated the prototype of this combi-wagon in 2005, meant for standard road trailers that cannot be lifted by crane. Trailers were driven onto and secured to a liftable frame that formed part of the wagon floor.","Arbel Fauvet Rail was reported in 2005 to have demonstrated the prototype of this combi-wagon, meant among other things for standard road trailers that cannot be lifted. Trailers were driven onto and secured to a liftable frame that formed part of the wagon floor.","""by crane"" not in source"
+RS-032-017,name,"OCEM unified open wagon, type E23 (TW 754290); type unifié E23","OCEM unified open wagon, type E23 (TW 754290)",repeated type name dropped

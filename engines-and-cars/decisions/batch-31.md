@@ -1,0 +1,166 @@
+
+## Checking (2026-12-24 17:47 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-31-check.csv. No record was removed.
+- Many of these car types have no picture.
+
+## Calls and gaps by record
+
+- RS-031-001: One car of the train is recorded, since only it is shown to survive in the sources opened.
+- RS-031-001: The teaching document says the train had six connected vehicles but its list is longer, so no count is given.
+- RS-031-001: Check date is the stored-copy date given by the fetch tool.
+- RS-031-001: searched, none found: interior, drawing
+- RS-031-001 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-002: Henry Mathieu's jury report gives no building year, so first_built says 'by 1867'.
+- RS-031-002: The report also says there was 'un double escalier placé en saillie à chaque extrémité de la caisse' (a double staircase projecting at each end of the body): useful for the build note.
+- RS-031-002: The report's dimension table is garbled in the text layer; no size taken from it. It also lists Vidard as exhibitor of a different two-storey carriage.
+- RS-031-002: searched, none found: three-quarter, interior
+- RS-031-002 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-003: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-003: Axle-count and seat-total quotes are the table's row labels; the figure stands in the value column.
+- RS-031-003: Body of teak with double floor and an all-iron underframe with solid-center wheels per the same notice: 'La caisse est en bois de teack, elle a un double plancher.' and 'Le châssis est entièrement en fer; les roues sont à centre plein'.
+- RS-031-003: The table's seat total reads 20 (7+7+6). Printed 530 kg per passenger x 20 = 10,600 kg, which confirms the weight reading.
+- RS-031-003: searched, none found: three-quarter, interior, drawing
+- RS-031-003 (pictures): Only a different, later Midi type (AAz 702) was found
+- RS-031-003 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-004: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-004: Axle-count and seat-total quotes are the table's row labels; the figure stands in the value column.
+- RS-031-004: Length and number of axles are misread in the text layer (body '90,000', axles '4'), so both are left blank. Check the page image.
+- RS-031-004: 24 is the table's 'Nombre total de places disponibles'.
+- RS-031-004: The notice says a bed can be formed by pulling the seat inward: 'en le tirant vers l'intérieur du compartiment, on peut former un lit'. Teak body with double floor, oak underframe.
+- RS-031-004: searched, none found: three-quarter, interior, drawing
+- RS-031-004 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-005: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-005: Axle-count and seat-total quotes are the table's row labels; the figure stands in the value column.
+- RS-031-005: 50 is the table's 'Nombre total de places disponibles'.
+- RS-031-005: Teak body with double floor, oak underframe, navy-blue cloth ('drap bleu marine') per the same notice.
+- RS-031-005: searched, none found: three-quarter, interior, drawing
+- RS-031-005 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-006: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-006: Axle-count and seat-total quotes are the table's row labels; the figure stands in the value column.
+- RS-031-006: 50 is the table's 'Nombre total de places disponibles'.
+- RS-031-006: Oak underframe; seats in black horsehair cloth ('étoffe de crin noir') per the same notice.
+- RS-031-006: searched, none found: three-quarter, interior, drawing
+- RS-031-006 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-007: Short record: no opened source gave seats, size or maker. Kept because a dated example survives.
+- RS-031-007: searched, none found: three-quarter, interior, drawing
+- RS-031-007 (pictures): Museum double-deck pictures found show Est No. 20076 and an Ouest open-top car whose number is not 20303, so neither is used
+- RS-031-007 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-008: Maker's name is kept as the sheet prints it; it may be the Compagnie Française de Matériel de Chemin de Fer of Ivry.
+- RS-031-008: The sheet also mentions older round-roof type Fcx cars of 1872; those are not this record.
+- RS-031-008: searched, none found: interior, drawing
+- RS-031-008 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-009: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-009: No building year is given, so first_built says 'by 1900'. The notice states two axles.
+- RS-031-009: The weight leaves out the batteries and dynamo. The notice also gives body width 2.960 m, a central washroom with toilet, 12 incandescent lamps fed by an axle dynamo, and steam heating from the locomotive.
+- RS-031-009: Printed 505 kg per passenger x 38 = about 19,200 kg, which confirms the weight.
+- RS-031-009: searched, none found: three-quarter, interior, drawing
+- RS-031-009 (pictures): Fig. 112 on Commons shows AAz 702, a different car
+- RS-031-009 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-010: Maker left blank: the record prints 'CGC (?, constructeur)', with a question mark.
+- RS-031-010: The surviving car is dated 1907. The record gives six compartments of six seats and one of five ('six compartiments de six places et un compartiment de cinq places'), a side corridor, a washroom, steam heating and electric light.
+- RS-031-010: The nickname comes from the boat train link; the record says it became an SNCF service car in the late 1940s and that restoration at Rochefort began in autumn 2022.
+- RS-031-010: searched, none found: interior, drawing
+- RS-031-010 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-011: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-011: The table prints one line for four cars in the order A-181, B-2.001, C-2.501, Af-981; the figure used is this car's place in that line. Buffer length minus body length is about 1.25 m for each car, which supports the order and the decimal points.
+- RS-031-011: No building year is given, so first_built says 'by 1906'.
+- RS-031-011: The seat row for second class reads 64 but the total row reads '61', taken as a misreading.
+- RS-031-011: Entry only from the end platforms; seats in blue cloth; oil-gas incandescent light; steam heating; wooden body with sheet-steel panels, all per the same notice.
+- RS-031-011: searched, none found: three-quarter, interior, drawing
+- RS-031-011 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-012: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-012: The table prints one line for four cars in the order A-181, B-2.001, C-2.501, Af-981; the figure used is this car's place in that line. Buffer length minus body length is about 1.25 m for each car, which supports the order and the decimal points.
+- RS-031-012: No building year is given, so first_built says 'by 1906'.
+- RS-031-012: The seat total reads 80 in the table.
+- RS-031-012: It has an entrance in the middle as well as end platforms; seats covered in leathercloth ('toile-cuir'); wooden body with sheet-steel panels, per the same notice.
+- RS-031-012: searched, none found: three-quarter, interior, drawing
+- RS-031-012 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-013: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-013: The table prints one line for four cars in the order A-181, B-2.001, C-2.501, Af-981; the figure used is this car's place in that line. Buffer length minus body length is about 1.25 m for each car, which supports the order and the decimal points.
+- RS-031-013: No building year is given, so first_built says 'by 1906'.
+- RS-031-013: 36 is the table's seat total for this car.
+- RS-031-013: Each compartment has a very large window on each side; seats in hazel-grey cloth ('drap gris noisette'), per the same notice.
+- RS-031-013: searched, none found: three-quarter, interior, drawing
+- RS-031-013 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-014: Source is a scanned book with noisy machine text; quotes keep the misreadings as they appear and values are the plain reading. Check the page image if possible.
+- RS-031-014: The table prints this car first and No. A2B4Lfi-1123 second; the first figure is used.
+- RS-031-014: Wooden body with tinned sheet-steel panels, oil-gas incandescent light and PLM steam heating, per the same notice.
+- RS-031-014: searched, none found: three-quarter, interior
+- RS-031-014 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-015: The car was refitted and partly metal-clad between 1928 and 1933 ('réaménagée et partiellement métallisée entre 1928 et 1933'), so length, mass and layout may not be as built.
+- RS-031-015: The saloon has a table for six ('Compartiment salon équipé d'une table pour 6 convives').
+- RS-031-015: searched, none found: three-quarter, interior, drawing
+- RS-031-015 (pictures): A 1911 plan of a PLM bogie saloon was found, but it has no car number and no author, so it is not used
+- RS-031-015 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-016: Sources differ on the date: the Musée de l'Armée says No. 2419 D was built in 1914, the Chemins de mémoire site speaks of a 'series of 1913'. Both are kept.
+- RS-031-016: Wikipedia says about 22 similar cars were in the series and that the sister car is No. 2439D; that number falls outside 2403-2424, so number_built is left blank.
+- RS-031-016: Wikipedia is used only for the series numbers, Saint-Denis as the place built, and Foch's use.
+- RS-031-016: Seats, length and weight were not in any opened source.
+- RS-031-016: searched, none found: interior, drawing
+- RS-031-016 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-017: Height 3.946 m above rail is printed in the notice; there is no row field for it.
+- RS-031-017: The notice prints the length as 'hors tampons', which could be read as over or excluding buffers, so the French words are kept.
+- RS-031-017: Smooth-sided OCEM-FL cars are filed separately as RS-031-023. OCEM production overall is said to start in 1924; first_built here is only the PLM pair.
+- RS-031-017: Wikipedia was used for some fields because no better opened page gave them; the French pages were read as stored copies retrieved 2025-04-09.
+- RS-031-017: searched, none found: interior, drawing
+- RS-031-017 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-018: The Palissy notice PM93000068 covers 1933 Nord 'type rapide' cars; the link to GL28 is not stated, so it is only a lead.
+- RS-031-018: The sheet says the present interior was altered by the SNCF.
+- RS-031-018: searched, none found: three-quarter, interior, drawing
+- RS-031-018 (pictures): The pictures found show a model, and an older Nord car A 151, not the A8 type
+- RS-031-018 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-019: Filed under France because the type is named for the Flèche d'Or and served by CIWL in France; CIWL was an international company and some cars were built in England.
+- RS-031-019: No opened page gave seats, length, maker or total built, so these stay blank. A Historic England page says Metropolitan of Birmingham built CIWL Pullman 4030 (1926 photograph), but does not say it is of the Flèche d'Or type, so it is only a lead.
+- RS-031-019: The survivors' location is the one recorded in the heritage notices and may be older than the notice date.
+- RS-031-019: searched, none found: drawing
+- RS-031-019 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-020: Sources disagree on the maker: notices for 4151 and 4159 name 'Pullman (constructeur)', while the detailed notice for 4150 names the EIC works. The EIC is used in the row.
+- RS-031-020: The printed length 2345 has no unit; 23.45 m is likely but not stated.
+- RS-031-020: The notice for 4150 says the car was slightly altered with a bar for army use; it does not say whether 26 seats is the original figure.
+- RS-031-020: searched, none found: three-quarter, interior, drawing
+- RS-031-020 (pictures): Pictures of car 4160 exist, but nothing in the record or the captions ties it to this type
+- RS-031-020 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-021: Thin record: the notice gives no dimensions, seats or numbers built. The location is that recorded in the notice.
+- RS-031-021: searched, none found: three-quarter, interior, drawing
+- RS-031-021 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-022: Only an opened Wikipedia page was found, which itself says it needs more citations.
+- RS-031-022: Seats per car are not given (only five-across upstairs, four-across downstairs).
+- RS-031-022: searched, none found: three-quarter, interior, drawing
+- RS-031-022 (pictures): No picture of the double-deck type found
+- RS-031-022 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-023: Kept apart from the riveted OCEM cars (RS-031-017) because the heritage record names the FL type separately.
+- RS-031-023: searched, none found: three-quarter, interior, drawing
+- RS-031-023 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-024: The split of 18 and 32 seats is the arithmetic of the compartments printed. The sheet, not a railway document, is the source.
+- RS-031-024: searched, none found: interior, drawing
+- RS-031-024 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-025: Wikipedia was used for some fields because no better opened page gave them; the French pages were read as stored copies retrieved 2025-04-09.
+- RS-031-025: A heritage notice (PM93000299) covers a 1946 SNCF second-class sleeping car of "type DEV 46"; no opened page ties that type to the DEV AO family, so it is only a lead.
+- RS-031-025: searched, none found: interior, drawing
+- RS-031-025 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-026: The sheet says the Y concept dates from 1930; this record covers only the post-war cars it describes. It says thirty cars but gives the numbers 3932 to 3962, which is 31.
+- RS-031-026: It also mentions an order for 20 cars from De Dietrich; whether they are part of the same batch is unclear, so it is not in the row.
+- RS-031-026: searched, none found: interior, drawing
+- RS-031-026 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-027: The page dates the SNCF order to 1950 and first service to June 1952. It treats Carel Fouché as joint developer; maker is left blank because no quote names the maker of the SNCF cars.
+- RS-031-027: Wikipedia was used for some fields because no better opened page gave them; the French pages were read as stored copies retrieved 2025-04-09.
+- RS-031-027: searched, none found: interior, drawing
+- RS-031-027 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-028: searched, none found: three-quarter, interior, drawing
+- RS-031-028 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-029: The society's page is a translated page, so odd wording such as 'rooms of 22 squares' is as printed.
+- RS-031-029: Wikipedia was used for some fields because no better opened page gave them; the French pages were read as stored copies retrieved 2025-04-09.
+- RS-031-029: searched, none found: drawing
+- RS-031-029 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-030: Tilt equipment planned for the type is described only on hobby pages and is left out. A hobby database says a 90-car order was delivered December 1969 to July 1971; not cited.
+- RS-031-030: Wikipedia was used for some fields because no better opened page gave them; the French pages were read as stored copies retrieved 2025-04-09.
+- RS-031-030: searched, none found: interior, drawing
+- RS-031-030 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-031: lemonde.fr (1975 article on Corail) was blocked and skipped.
+- RS-031-031: Wikipedia was used for some fields because no better opened page gave them; the French pages were read as stored copies retrieved 2025-04-09.
+- RS-031-031: searched, none found: drawing
+- RS-031-031 (pictures): Commons was searched by category and title; other sites were not searched
+- RS-031-032: Wikipedia is used for build facts because no better opened page gave them (stored copy retrieved 2026-09-04).
+- RS-031-032: searched, none found: drawing
+- RS-031-032 (pictures): Commons was searched by category and title; other sites were not searched

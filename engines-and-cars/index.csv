@@ -1008,35 +1008,67 @@ RS-031-029,SNCF USI carriage (voiture unifiée de service intérieur),Unifiée d
 RS-031-030,"SNCF Grand Confort carriage (A8u, A8tu)",Grand Confort; TEE Grand Confort; A8u; A8tu,31,passenger car,France,SNCF,1960s,,,carriage; express; first-class; compartment; open-saloon; preserved; numerous,2,no,no
 RS-031-031,SNCF Corail carriage,voiture VTU; voiture VU 75; VSE; Corail,31,passenger car,France,SNCF,1970s,,,carriage; express; compartment; open-saloon; first-class; second-class; numerous,2,no,no
 RS-031-032,VB2N double-deck suburban carriage (Voiture de banlieue à 2 niveaux),VB2N; VB 2N,31,passenger car,France,SNCF (Transilien),1970s,,,carriage; suburban; numerous,2,no,no
-RS-032-001,"Chemin de fer de Lyon 10-tonne coal wagon (iron frame, wooden body)",wagon à houille du chemin de fer de Lyon; wagon à bord de 0m80,32,freight car,France,Chemin de fer de Lyon,,,,wagon; open; mineral,0,no,no
+RS-032-001,"Chemin de fer de Lyon 10-tonne coal wagon (iron frame, wooden body)",wagon à houille du chemin de fer de Lyon,32,freight car,France,Chemin de fer de Lyon,,,,wagon; open; mineral,0,no,no
 RS-032-002,Chevalier et Cheylus coal wagon (1867),wagon à houille Chevalier et Cheylus,32,freight car,France,,,,,wagon; open; mineral,0,no,yes
 RS-032-003,Compagnie de l'Est goods brake van (1867),fourgon à marchandises de l'Est,32,freight car,France,Compagnie de l'Est,,,,wagon; covered-van; brake-van,0,no,no
-RS-032-004,"French ""40 and 8"" covered goods wagon","Hommes 40, Chevaux 8; forty-and-eight; quarante et huit; 40/8",32,freight car,France,,1870s,four-wheel,,wagon; covered-van; four-wheel; preserved,0,no,no
+RS-032-004,"French ""40 and 8"" covered goods wagon","Hommes 40, Chevaux 8; forty-and-eight; quarante et huit; 40/8",32,freight car,France,,1870s,four-wheel,,wagon; covered-van; four-wheel; preserved,2,no,no
 RS-032-005,"Péchot system wagon with pivoting gear, type Artillerie 1888",wagon Péchot; matériel Artillerie 1888,32,freight car,France,French Army,1880s,,,wagon; preserved,0,no,no
-RS-032-006,"Péchot system platform wagon, type Artillerie 1888",wagon Péchot; matériel Artillerie 1888,32,freight car,France,French Army,1880s,,,wagon; flat; preserved,0,no,no
+RS-032-006,"Péchot system platform wagon, type Artillerie 1888",wagon Péchot; matériel Artillerie 1888,32,freight car,France,French Army,1880s,,,wagon; flat; preserved,2,no,no
 RS-032-007,"Midi express goods and cattle van (wagon à messageries), 1889",wagon à messageries du Midi,32,freight car,France,Compagnie des chemins de fer du Midi,,"four-wheel, wheelbase 3.40 m",,wagon; covered-van; four-wheel,0,no,no
 RS-032-008,"Midi flat wagon (wagon plate-forme), 1889",wagon plate-forme fs du Midi,32,freight car,France,Compagnie des chemins de fer du Midi,,"four-wheel, wheelbase 3.40 m",,wagon; flat; four-wheel,0,no,no
 RS-032-009,"PLM fresh-produce van (vagon à primeurs), 1898-1900 type",vagon à primeurs PLM,32,freight car,France,Compagnie PLM (Paris-Lyon-Méditerranée),1890s,,,wagon; covered-van; numerous,0,no,no
 RS-032-010,Midi open wagon series Ufr (15 tonnes),wagon-tombereau Ufr; Midi 15-tonne coal wagon,32,freight car,France,Compagnie des chemins de fer du Midi,,four-wheel,,wagon; open; mineral; four-wheel,0,no,no
-RS-032-011,"PO-Corrèze metre-gauge covered wagon, series K (K 102)",K 102; PO-Corrèze K 102,32,freight car,France,PO-Corrèze,1900s,four-wheel,metre gauge,wagon; covered-van; narrow-gauge; four-wheel; preserved,0,no,no
+RS-032-011,PO-Corrèze metre-gauge covered wagon K 102,K 102; PO-Corrèze K 102,32,freight car,France,PO-Corrèze,1900s,four-wheel,metre gauge,wagon; covered-van; narrow-gauge; four-wheel; preserved,0,no,no
 RS-032-012,PO-Corrèze metre-gauge van DF 51,DF 51; PO-Corrèze DF 51,32,freight car,France,PO-Corrèze,1900s,,metre gauge,wagon; covered-van; narrow-gauge; preserved,0,no,no
 RS-032-013,Midi 50-tonne bogie open wagon series UUf,wagon-tombereau UUf1; Midi UUf,32,freight car,France,Compagnie des chemins de fer du Midi,,bogie (8 wheels),,wagon; open; mineral; bogie,0,no,no
 RS-032-014,PLM fresh-produce van HPf-2301 (1906),vagon à primeurs HPf-2301; HP1-2301,32,freight car,France,Compagnie PLM (Paris-Lyon-Méditerranée),,four-wheel,,wagon; covered-van; four-wheel,0,no,no
 RS-032-015,Blanc-Argent metre-gauge open wagon TK 355 (series I 351-367),TK 355; I 355; I 351 à I 367,32,freight car,France,Blanc-Argent (metre-gauge line),,four-wheel,metre gauge,wagon; open; narrow-gauge; four-wheel; preserved,0,no,no
 RS-032-016,"PLM end-loading covered motor-car wagon, type FH-3772",vagon FH-3772; wagon porte-automobiles PLM,32,freight car,France,Compagnie PLM (Paris-Lyon-Méditerranée),,"four-wheel, wheelbase 3.700 m",,wagon; covered-van; four-wheel,0,no,no
-RS-032-017,"OCEM unified open wagon, type E23 (TW 754290); type unifié E23",type unifié E23; TW 754290; tombereau OCEM,32,freight car,France,Réseau de l'Est,1930s,four-wheel,standard gauge,wagon; goods; open; four-wheel; standard-gauge; preserved,0,no,no
-RS-032-018,SNCF Standard D goods-train van (fourgon),fourgon Standard D; fourgon à marchandises type Standard D; 40 87 949 1866-9,32,freight car,France,SNCF,1940s,"four-wheel, 4.50 m wheelbase",,wagon; goods; brake-van; four-wheel; numerous; preserved,0,no,no
-RS-032-019,SNCF Standard C covered wagon,couvert Standard C; wagon couvert standard C,32,freight car,France,SNCF,1940s,,,wagon; goods; covered-van; preserved,0,no,no
+RS-032-017,"OCEM unified open wagon, type E23 (TW 754290)",type unifié E23; TW 754290; tombereau OCEM,32,freight car,France,Réseau de l'Est,1930s,four-wheel,standard gauge,wagon; goods; open; four-wheel; standard-gauge; preserved,0,no,no
+RS-032-018,SNCF Standard D goods-train van (fourgon),fourgon Standard D; fourgon à marchandises type Standard D; 40 87 949 1866-9,32,freight car,France,SNCF,1940s,"four-wheel, 4.50 m wheelbase",,wagon; goods; brake-van; four-wheel; numerous; preserved,1,no,no
+RS-032-019,SNCF Standard C covered wagon,couvert Standard C; wagon couvert standard C,32,freight car,France,SNCF,1940s,,,wagon; goods; covered-van; preserved,1,no,no
 RS-032-020,Kangourou KE piggyback wagon,KE; Kangourou à Axieux; Kangaroo wagon; wagon kangourou,32,freight car,France,"Owned by S.E.G.I., a private company",1950s,four-wheel,,wagon; goods; flat; four-wheel; numerous,0,no,no
-RS-032-021,Kangourou SK (Super Kangourou) piggyback wagon,SK; Super Kangourou,32,freight car,France,Owned by SEGI,,bogie (Y 29 bogies),,wagon; goods; flat; bogie,0,no,no
+RS-032-021,Kangourou SK (Super Kangourou) piggyback wagon,SK; Super Kangourou,32,freight car,France,Owned by SEGI,1960s,bogie (Y 29 bogies),,wagon; goods; flat; bogie,0,no,no
 RS-032-022,Kangourou KB (Kangourou à Bogies) piggyback wagon,KB; Kangourou à Bogies; UIC Sss; K9 (converted container wagons),32,freight car,France,SNCF owned series 8 only,,bogie (Y 31 C bogies),,wagon; goods; flat; bogie; numerous,0,no,no
 RS-032-023,DMH 60 two-hopper ore wagon,DMH 60; 84 87 65 51 318-1; wagon tombereau à bogies à deux trémies,32,freight car,France,Registered to ARCELOR (at the time of the report),1970s,bogie,,wagon; goods; hopper; mineral; bogie; industrial,0,no,no
-RS-032-024,SNCF Uas D12-6 ballast hopper,Uas D12-6; trémie à ballast,32,freight car,France,SNCF,1970s,bogie (Y27 bogies),,wagon; goods; hopper; bogie,0,no,no
-RS-032-025,Q70 spent nuclear fuel wagon,Q70,32,freight car,France,COGEMA (owner),,"bogie, articulated structure",,wagon; goods; well-wagon; bogie; industrial,0,no,no
+RS-032-024,SNCF Uas D12-6 ballast hopper,Uas D12-6; trémie à ballast,32,freight car,France,SNCF,1970s,bogie (Y27 bogies),,wagon; goods; hopper; bogie,2,yes,no
+RS-032-025,Q70 spent nuclear fuel wagon,Q70,32,freight car,France,COGEMA (owner),,,,wagon; goods; industrial; articulated,0,no,no
 RS-032-026,AFR 70 m3 phenol tank wagon,wagon-citerne à phénol; 33 87 779 2 9543-9,32,freight car,France,Built for Rhône-Poulenc Industrie; later owner NACCO,1990s,,,wagon; goods; tank; industrial,0,no,no
-RS-032-027,Q76 spent nuclear fuel wagon,Q76; 83 87 994 5110-2,32,freight car,France,"COGEMA (owner, 2001); Trans-Nucléaire International, AREVA group (2013 accident report)",2000s,"bogie, four bogies: main frame on two intermediate frames with two bogies each",,wagon; goods; well-wagon; bogie; industrial,0,no,no
-RS-032-028,Lohr Modalohr double wagon for semi-trailers,Modalohr; Lohr UIC wagon; MODALOHR 100W; autoroute ferroviaire,32,freight car,France,Bourgneuf-Aiton to Orbassano experimental service,,,,wagon; goods; well-wagon,0,no,no
-RS-032-029,AFR Titagarh grain wagon for Ermewa and Roquette,wagon céréalier Ermewa / Roquette; AFR Titagarh wagon céréalier,32,freight car,France,Ermewa (SNCF leasing subsidiary),,,,wagon; goods; industrial,0,no,yes
+RS-032-027,Q76 spent nuclear fuel wagon,Q76; 83 87 994 5110-2,32,freight car,France,"COGEMA (owner, 2001); Trans-Nucléaire International, AREVA group (2013 accident report)",2000s,"bogie, four bogies: main frame on two intermediate frames with two bogies each",,wagon; goods; bogie; industrial; articulated,0,no,no
+RS-032-028,Lohr Modalohr double wagon for semi-trailers,Modalohr; Lohr UIC wagon; MODALOHR 100W; autoroute ferroviaire,32,freight car,France,Bourgneuf-Aiton to Orbassano experimental service,,,,wagon; goods; well-wagon,2,no,no
+RS-032-029,AFR Titagarh grain wagon for Ermewa and Roquette,wagon céréalier Ermewa / Roquette; AFR Titagarh wagon céréalier,32,freight car,France,Ermewa (SNCF leasing subsidiary),,,,wagon; goods; industrial; hopper,0,no,yes
 RS-032-030,Eurotunnel Arbel freight shuttle carrier wagon (second generation),Eurotunnel HGV carrier wagon; Arbel carrier wagon; second generation freight shuttle wagon; wagon porteur Arbel,32,freight car,France,Eurotunnel,,,,wagon; goods,0,no,no
 RS-032-031,SNCF 38-pallet refrigerated fruit wagon,SNCF reefer wagon 2001; wagon réfrigérant 38 palettes,32,freight car,France,SNCF,,,,wagon; goods; covered-van,0,no,no
 RS-032-032,Arbel Fauvet Rail combi-wagon prototype,AFR combi-wagon,32,freight car,France,,,,,wagon; goods,0,no,no
+RS-033-001,BTB De 2/2 (No. 2),BTB E 2e; BTB E2E; Burgdorf-Thun-Bahn Nr. 2,33,electric,Switzerland,Burgdorf-Thun-Bahn (BTB),1890s,B,standard gauge,standard-gauge; goods; preserved,0,no,no
+RS-033-002,StEB HGe 2/2 (No. 1),Stansstad-Engelberg-Bahn Nr. 1,33,electric,Switzerland,Stansstad-Engelberg-Bahn (StEB),1890s,"B, with Riggenbach rack drive",metre gauge,rack; narrow-gauge; mountain; preserved,0,no,no
+RS-033-003,BLS Be 5/7,BLS Fb 5/7; BLS 151-163,33,electric,Switzerland,Bern-Lötschberg-Simplon-Bahn (BLS),1910s,1'E1',,standard-gauge; mountain; preserved,0,no,no
+RS-033-004,RhB Ge 2/4,RhB 201-207; Rhaetian Railway Ge 2/4; RhB Ge 2/4 211-213 and 222 (rebuilds),33,electric,Switzerland,Rhätische Bahn (RhB),1910s,1B1,"1,000 mm",narrow-gauge; mountain; preserved,0,no,no
+RS-033-005,RhB Ge 4/6,"RhB 301-302, 351-355, 391; Rhaetian Railway Ge 4/6",33,electric,Switzerland,Rhätische Bahn (RhB),1910s,,"1,000 mm",narrow-gauge; mountain; preserved,0,no,no
+RS-033-006,SBB Ce 6/8 I (No. 14201),Köfferlilok; SBB 14201,33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1910s,(1′C)+(C1′),"1,435 mm",standard-gauge; articulated; mountain; one-off; preserved,0,no,no
+RS-033-007,SBB Be 4/6 (Nos. 12303-12342),SBB 12303-12342,33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1920s,(1'B)(B1'),"1,435 mm",standard-gauge; express; passenger; mountain; preserved,0,no,no
+RS-033-008,"SBB Ce 6/8 II ""Crocodile""",Krokodil; Crocodile; SBB 14251-14283; SBB Be 6/8 II (rebuilds),33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1910s,1′C+C1′,"1,435 mm",standard-gauge; goods; articulated; mountain; preserved,0,no,no
+RS-033-009,"RhB Ge 6/6 I ""Crocodile""",Rhätisches Krokodil; Rhaetian Crocodile; RhB 401-415,33,electric,Switzerland,Rhätische Bahn (RhB),1920s,C'C',metre gauge,narrow-gauge; articulated; mountain; mixed-traffic; preserved,0,no,no
+RS-033-010,SBB Be 4/7,SBB 12501-12506,33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1920s,(1'Bo1')(Bo') (ABB); (1'B1')(B1') (Wikipedia),,standard-gauge; express; passenger; mountain; preserved,0,no,no
+RS-033-011,SBB Ae 3/6 I,Buchli-Lok,33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1920s,2C1,,standard-gauge; express; passenger; preserved; numerous,0,no,no
+RS-033-012,SBB Ae 3/5,Petite Sécheron; SBB 10201-10226,33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1920s,,,standard-gauge; express; mixed-traffic; preserved,0,no,no
+RS-033-013,SBB Ae 3/6 II,SBB 10439 (one of the class),33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1920s,2C1,,standard-gauge; express; passenger; preserved,0,no,no
+RS-033-014,SBB Ae 4/7,SBB 10901-11027,33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1920s,2'Do1',"1,435 mm",standard-gauge; express; mixed-traffic; preserved; numerous,0,no,no
+RS-033-015,BLS Ae 6/8,BLS Be 6/8 (before 1939); BLS 201-208; Ae 015 205; Breda-Lok,33,electric,Switzerland,Bern-Lötschberg-Simplon (BLS),1920s,,,standard-gauge; express; mountain; preserved,0,no,no
+RS-033-016,"SBB Ae 8/14 (Nos. 11801, 11851, 11852)",Landi-Lok (11852); SBB 11801; SBB 11851; SBB 11852,33,electric,Switzerland,Schweizerische Bundesbahnen (SBB),1930s,,"1,435 mm",standard-gauge; express; mixed-traffic; mountain; preserved,0,no,no
+RS-033-017,SBB Ae 4/6,,33,electric,Switzerland,"Swiss Federal Railways (SBB), Gotthard line",1940s,(1A)Bo(A1),"1,435 mm",mountain; standard-gauge,0,no,no
+RS-033-018,FO HGe 4/4 I (Nos. 31-37),FO HGe 4/4 31-37; HGe 4/4 I,33,electric,Switzerland,Furka-Oberalp Railway (FO),1940s,,metre gauge,narrow-gauge; mountain; shunting; preserved,0,no,no
+RS-033-019,BLS Ae 4/4 (Nos. 251-258),Ae 415; Ae 4/4 251-258,33,electric,Switzerland,Bern-Lötschberg-Simplon Railway (BLS),1940s,BB,1435 mm,express; mountain; standard-gauge; preserved,0,no,no
+RS-033-020,SBB Re 4/4 I,Re 410; Re 4/4 401-426,33,electric,Switzerland,Swiss Federal Railways (SBB),1940s,Bo'Bo',"1,435 mm",express; standard-gauge; preserved,0,no,no
+RS-033-021,RhB Ge 4/4 I (Nos. 601-610),Ge 4/4 601-610,33,electric,Switzerland,Rhaetian Railway (RhB),1940s,Bo'Bo',"1,000 mm",express; narrow-gauge; mountain,0,no,no
+RS-033-022,SBB Ae 6/6,Ae 610; Kantonslokomotive; Schienenwolf; Ae 6/6 11401-11520,33,electric,Switzerland,Swiss Federal Railways (SBB),1950s,Co'Co',"1,435 mm",mixed-traffic; mountain; standard-gauge; numerous; preserved,0,no,no
+RS-033-023,RhB Ge 6/6 II (Nos. 701-707),Ge 6/6 701-707,33,electric,Switzerland,Rhaetian Railway (RhB),1950s,Bo'Bo'Bo',"1,000 mm",goods; narrow-gauge; mountain; preserved,0,no,yes
+RS-033-024,BLS Ae 8/8,Ae 485; Ae 8/8 271-275; Muni,33,electric,Switzerland,Bern-Lötschberg-Simplon Railway (BLS),1950s,,,goods; mountain; preserved,0,no,no
+RS-033-025,SBB Re 4/4 II (Re 420),Re 420; Re 4/4II; Re 4/4²,33,electric,Switzerland,Swiss Federal Railways (SBB),1960s,Bo'Bo',"1,435 mm",mixed-traffic; passenger; standard-gauge; numerous,0,no,no
+RS-033-026,"BLS Re 4/4 (Re 425, Nos. 161-195)",Re 425; Ae 4/4 II 261-265; Re 4/4 161-195,33,electric,Switzerland,Bern-Lötschberg-Simplon Railway (BLS),1960s,,,mixed-traffic; express; goods; mountain; preserved,0,no,no
+RS-033-027,SBB Re 6/6 (Re 620),Re 620,33,electric,Switzerland,Swiss Federal Railways (SBB),1970s,Bo'Bo'Bo',"1,435 mm",mixed-traffic; goods; mountain; standard-gauge,0,no,no
+RS-033-028,RhB Ge 4/4 II (Nos. 611-633),Ge 4/4 611-633,33,electric,Switzerland,Rhaetian Railway (RhB),1970s,Bo'Bo',"1,000 mm",mixed-traffic; narrow-gauge; mountain,0,no,no
+RS-033-029,HGe 4/4 II,HGe 101 (SBB/zb),33,electric,Switzerland,SBB Brünig line; Furka-Oberalp Railway (FO); Brig-Visp-Zermatt Railway (BVZ),1980s,Bo'Bo',"1,000 mm",rack; narrow-gauge; mountain,0,no,no
+RS-033-030,SBB Re 450,Re 4/4 V; DPZ,33,electric,Switzerland,"Swiss Federal Railways (SBB), Zürich S-Bahn",1980s,Bo'Bo',"1,435 mm",suburban; passenger; standard-gauge; numerous,0,no,no
+RS-033-031,SBB Re 460 (Lok 2000),Lok 2000; Re 4/4 IV (as named on the museum page),33,electric,Switzerland,Swiss Federal Railways (SBB),1990s,Bo'Bo',"1,435 mm",express; passenger; standard-gauge; numerous,0,no,no
+RS-033-032,RhB Ge 4/4 III,,33,electric,Switzerland,Rhaetian Railway (RhB),1990s,Bo'Bo',"1,000 mm",passenger; narrow-gauge; mountain,0,no,no

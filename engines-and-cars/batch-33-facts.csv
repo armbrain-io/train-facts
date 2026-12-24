@@ -1,0 +1,676 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-033-001,name,BTB De 2/2 (No. 2),,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"Elektrolokomotive De 2/2 (B), Nr. 2, der BTB Burgdorf-Thun-Bahn","Electric locomotive De 2/2 (B), No. 2, of the BTB Burgdorf-Thun-Bahn"
+RS-033-001,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"Elektrolokomotive De 2/2 (B), Nr. 2, der BTB Burgdorf-Thun-Bahn","Electric locomotive De 2/2 (B), No. 2, of the BTB Burgdorf-Thun-Bahn"
+RS-033-001,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"BTB Burgdorf-Thun-Bahn (1899 - 1942), Betreiber/in, archivalisch belegt","BTB Burgdorf-Thun-Bahn (1899-1942), operator, documented in archives"
+RS-033-001,railroad,Burgdorf-Thun-Bahn (BTB),,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"BTB Burgdorf-Thun-Bahn (1899 - 1942), Betreiber/in, archivalisch belegt","BTB Burgdorf-Thun-Bahn (1899-1942), operator, documented in archives"
+RS-033-001,maker,"Brown, Boveri & Cie. (BBC)",,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"BBC Brown, Boveri & Cie. (1891 - 1988), Hersteller/in, archivalisch belegt","BBC Brown, Boveri & Cie. (1891 - 1988), manufacturer, documented in archives"
+RS-033-001,maker,Schweizerische Lokomotiv- und Maschinenfabrik (SLM),,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in, archivalisch belegt","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer, documented in archives"
+RS-033-001,first_built,1899,,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,1899; in Betrieb 1899-1932,1899; in service 1899-1932
+RS-033-001,wheel_arrangement,B,,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"Elektrolokomotive De 2/2 (B), Nr. 2, der BTB Burgdorf-Thun-Bahn","Electric locomotive De 2/2 (B), No. 2, of the BTB Burgdorf-Thun-Bahn"
+RS-033-001,track_gauge,standard gauge,,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,erste elektrische normalspurige Lokomotive in Europa.,first electric standard-gauge locomotive in Europe.
+RS-033-001,weight,30000 kg (engine),kg,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,30000 kg,"30,000 kg"
+RS-033-001,power,300 PS at 18 or 36 km/h,PS,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,Leistung: 300 PS bei 18 bzw. 36 km/h.,Output: 300 PS at 18 or 36 km/h.
+RS-033-001,top_speed,service: 18 or 36 km/h (museum),km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,Leistung: 300 PS bei 18 bzw. 36 km/h.,Output: 300 PS at 18 or 36 km/h.
+RS-033-001,top_speed,"service: two fixed speeds, 17.5 and 35 km/h (ABB)",km/h,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,This was a freight locomotive with two fixed speeds (17.5 and 35 km/h) powered by 40 Hz,
+RS-033-001,fuel_or_current,"three-phase, 750 V, 40 Hz, two overhead contact wires",,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,Der Strom musste in zwei voneinander isolierten Fahrdrähten zugeführt werden.,The current had to be supplied through two contact wires insulated from each other.
+RS-033-001,fuel_or_current,"three-phase, 750 V, 40 Hz, two overhead contact wires",V,,https://library.e.abb.com/public/629326ee2cdd977dc125777500346148/88-94%202m022_ENG_72dpi.pdf,maker,The overhead line voltage was limited to a maximum of 750 V by law.,
+RS-033-001,fuel_or_current,"three-phase, 750 V, 40 Hz, two overhead contact wires",Hz,,https://library.e.abb.com/public/629326ee2cdd977dc125777500346148/88-94%202m022_ENG_72dpi.pdf,maker,This was a freight locomotive with two fixed speeds (17.5 and 35 km/h) powered by 40 Hz three-phase AC.,
+RS-033-001,what_it_pulled,freight,,,https://library.e.abb.com/public/629326ee2cdd977dc125777500346148/88-94%202m022_ENG_72dpi.pdf,maker,This was a freight locomotive with two fixed speeds (17.5 and 35 km/h) powered by 40 Hz three-phase AC.,
+RS-033-001,retired,1932 (No. 2),,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,In Betrieb von 1899 bis 1932.,In service from 1899 to 1932.
+RS-033-001,survivors_today,"No. 2 in the Swiss Museum of Transport collection, Lucerne (checked 2026-12-24)",,,https://sammlung.verkehrshaus.ch/de/collection/item/115381,museum,"Donation der Dr. Ernst Dübi-Stiftung, Gerlafingen","Donation of the Dr. Ernst Dübi Foundation, Gerlafingen"
+RS-033-002,name,StEB HGe 2/2 (No. 1),,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"Elektrische Zahnrad-/Adhäsionslok HGe 2/2 (B), Nr. 1, der StEB Stansstad-Engelberg-Bahn","Electric rack/adhesion locomotive HGe 2/2 (B), No. 1, of the StEB Stansstad-Engelberg-Bahn"
+RS-033-002,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"Elektrische Zahnrad-/Adhäsionslok HGe 2/2 (B), Nr. 1, der StEB Stansstad-Engelberg-Bahn","Electric rack/adhesion locomotive HGe 2/2 (B), No. 1, of the StEB Stansstad-Engelberg-Bahn"
+RS-033-002,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"StEB Stansstad-Engelberg-Bahn (1893 - 1964), Betreiber/in","StEB Stansstad-Engelberg-Bahn (1893-1964), operator"
+RS-033-002,railroad,Stansstad-Engelberg-Bahn (StEB),,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"StEB Stansstad-Engelberg-Bahn (1893 - 1964), Betreiber/in","StEB Stansstad-Engelberg-Bahn (1893-1964), operator"
+RS-033-002,maker,Schweizerische Industrie-Gesellschaft (SIG),,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"SIG Schweizerische Industrie-Gesellschaft (1853), Hersteller/in","SIG Schweizerische Industrie-Gesellschaft (1853), manufacturer"
+RS-033-002,maker,"Brown, Boveri & Cie. (BBC)",,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"BBC Brown, Boveri & Cie. (1891 - 1988), Hersteller/in","BBC Brown, Boveri & Cie. (1891 - 1988), manufacturer"
+RS-033-002,maker,Schweizerische Lokomotiv- und Maschinenfabrik (SLM),,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer"
+RS-033-002,first_built,1898,,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,Baujahr 1898; in Betrieb 1898-1964,Built 1898; in service 1898-1964
+RS-033-002,wheel_arrangement,"B, with Riggenbach rack drive",,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"Elektrische Zahnrad-/Adhäsionslok HGe 2/2 (B), Nr. 1, der StEB Stansstad-Engelberg-Bahn","Electric rack/adhesion locomotive HGe 2/2 (B), No. 1, of the StEB Stansstad-Engelberg-Bahn"
+RS-033-002,wheel_arrangement,"B, with Riggenbach rack drive",,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,Zahnstangensystem Riggenbach,Riggenbach rack system
+RS-033-002,track_gauge,metre gauge,,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,Meterspur.,Metre gauge.
+RS-033-002,length,425 cm over buffers,cm,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,Länge über Puffer 425 cm,Length over buffers 425 cm
+RS-033-002,weight,12730 kg (engine),kg,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,12730 kg,"12,730 kg"
+RS-033-002,power,"hourly rating at wheel: 2x55,2 kW (2x75 PS) at 650 rpm",kW,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"Stundenleistung am Rad: 2x55,2 kW (2x75 PS) bei 650 U/min.",Hourly output at the wheel: 2x55.2 kW (2x75 PS) at 650 rpm.
+RS-033-002,top_speed,5 km/h / 11 km/h (two figures as printed),km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,Höchstgeschwindigkeit: 5 km/h / 11 km/h.,Top speed: 5 km/h / 11 km/h.
+RS-033-002,fuel_or_current,"750 V, 32 Hz",V,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,750,750 (voltage field)
+RS-033-002,fuel_or_current,"750 V, 32 Hz",Hz,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,32,32 (frequency field)
+RS-033-002,retired,1964,,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,Baujahr 1898; in Betrieb 1898-1964,Built 1898; in service 1898-1964
+RS-033-002,survivors_today,"No. 1 in the Swiss Museum of Transport collection, Lucerne (checked 2026-12-24)",,,https://sammlung.verkehrshaus.ch/de/collection/item/115386,museum,"Quellennachweis: Verkehrshaus der Schweiz, Luzern","Source credit: Swiss Museum of Transport, Lucerne"
+RS-033-003,name,BLS Be 5/7,,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"Elektrolokomotive Be 5/7, Nr. 151 (ehemals Fb 5/7, Nr. 161), der BLS, Einphasenwechselstromlok","Electric locomotive Be 5/7, No. 151 (formerly Fb 5/7, No. 161), of the BLS, single-phase AC locomotive"
+RS-033-003,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"Elektrolokomotive Be 5/7, Nr. 151 (ehemals Fb 5/7, Nr. 161), der BLS, Einphasenwechselstromlok","Electric locomotive Be 5/7, No. 151 (formerly Fb 5/7, No. 161), of the BLS, single-phase AC locomotive"
+RS-033-003,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"BLS Bern-Lötschberg-Simplon-Bahn (1907 - 2006), Betreiber/in, archivalisch belegt","BLS Bern-Lötschberg-Simplon railway (1907-2006), operator, documented in archives"
+RS-033-003,railroad,Bern-Lötschberg-Simplon-Bahn (BLS),,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"BLS Bern-Lötschberg-Simplon-Bahn (1907 - 2006), Betreiber/in, archivalisch belegt","BLS Bern-Lötschberg-Simplon railway (1907-2006), operator, documented in archives"
+RS-033-003,maker,Maschinenfabrik Oerlikon (MFO),,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"MFO Maschinenfabrik Oerlikon (1876 - 1967), Hersteller/in, archivalisch belegt","MFO Maschinenfabrik Oerlikon (1876 - 1967), manufacturer, documented in archives"
+RS-033-003,maker,Schweizerische Lokomotiv- und Maschinenfabrik (SLM),,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer"
+RS-033-003,maker,"BBC (six engines, to MFO plans)",,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,Wegen den kurzen Lieferfristen liess die MFO sechs Lokomotiven nach ihren Plänen bei der BBC bauen.,Because of the short delivery times MFO had six locomotives built to its plans at BBC.
+RS-033-003,first_built,1913,,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,"BLS ordered several Be 5/7 (1'E1') 1,800 kW locomotives, the first of which was delivered in 1913.",
+RS-033-003,number_built,13 (BLS class),,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"erste Serie der BLS-Elektrolokomotiven à 13 Stück, Nr. 151 - 163","first series of BLS electric locomotives, 13 units, Nos. 151-163"
+RS-033-003,wheel_arrangement,1'E1',,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,"BLS ordered several Be 5/7 (1'E1') 1,800 kW locomotives, the first of which was delivered in 1913.",
+RS-033-003,length,1600 cm over buffers,cm,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,Länge über Puffer 1600 x 300 x 500 cm (B und H ca.),Length over buffers 1600 x 300 x 500 cm (width and height approx.)
+RS-033-003,weight,105000 kg (engine),kg,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,105000 kg,"105,000 kg"
+RS-033-003,power,2 motors of 1250 PS each at 50 km/h (museum),PS,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,2 Motoren à 1250 PS bei 50 km/h,2 motors of 1250 PS at 50 km/h
+RS-033-003,power,"1,800 kW (ABB)",kW,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,"BLS ordered several Be 5/7 (1'E1') 1,800 kW locomotives, the first of which was delivered in 1913.",
+RS-033-003,top_speed,maximum: 75 km/h,km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,75,75 (top speed field)
+RS-033-003,fuel_or_current,"single-phase AC, 15000 V, 16.6 Hz",V,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,15000,15000 (voltage field)
+RS-033-003,fuel_or_current,"single-phase AC, 15000 V, 16.6 Hz",Hz,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,16.6,16.6 (frequency field)
+RS-033-003,known_faults,vibration (Schüttelschwingung); No. 161 was rebuilt in 1943 to avoid it,,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,"1913 Inbetriebnahme mit Nr. 161, 1943 umgebaut (Vermeidung Schüttelschwingung) und umnummeriert in Nr. 151","1913 entered service as No. 161, rebuilt 1943 (to avoid shaking vibration) and renumbered No. 151"
+RS-033-003,retired,last two withdrawn 1964,,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,1964 die beiden letzten Maschinen der Srie ausrangiert.,1964 the last two machines of the series withdrawn.
+RS-033-003,survivors_today,"No. 151 (ex 161) in the Swiss Museum of Transport collection, Lucerne (checked 2026-12-24)",,,https://sammlung.verkehrshaus.ch/de/collection/item/115382,museum,in Ausstellung mit dem Firmenschild der urspr. Lok Nr. 151 versehen,"on display, fitted with the maker's plate of the original locomotive No. 151"
+RS-033-004,name,RhB Ge 2/4,,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,"Elektrolok Ge 2/4 (1B1), Nr. 222, der RhB Rhätischen Bahn, Spur 0","Electric locomotive Ge 2/4 (1B1), No. 222, of the RhB Rhaetian Railway, 0 gauge (model)"
+RS-033-004,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,"Elektrolok Ge 2/4 (1B1), Nr. 222, der RhB Rhätischen Bahn, Spur 0","Electric locomotive Ge 2/4 (1B1), No. 222, of the RhB Rhaetian Railway, 0 gauge (model)"
+RS-033-004,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,"RhB Rhätische Bahn (1889), Betreiber/in Vorbild","RhB Rhaetian Railway (1889), operator of the prototype"
+RS-033-004,railroad,Rhätische Bahn (RhB),,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,"RhB Rhätische Bahn (1889), Betreiber/in Vorbild","RhB Rhaetian Railway (1889), operator of the prototype"
+RS-033-004,maker,SLM,,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in Vorbild","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer of the prototype"
+RS-033-004,maker,BBC,,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,"BBC Brown, Boveri & Cie. (1891 - 1988), Hersteller/in Vorbild","BBC Brown, Boveri & Cie. (1891 - 1988), manufacturer of the prototype"
+RS-033-004,first_built,1912,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,1912–1913,
+RS-033-004,last_built,1913,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,1912–1913,
+RS-033-004,number_built,7 (RhB class),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,"purchased seven examples of the Ge 2/4, numbered 201 to 207",
+RS-033-004,number_built,7 (RhB class),,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,Ge 2/4 RhB 7 ex 1913 220 kW 45 km/h,Ge 2/4 RhB 7 units 1913 220 kW 45 km/h
+RS-033-004,wheel_arrangement,1B1,,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,"Elektrolok Ge 2/4 (1B1), Nr. 222, der RhB Rhätischen Bahn, Spur 0","Electric locomotive Ge 2/4 (1B1), No. 222, of the RhB Rhaetian Railway, 0 gauge (model)"
+RS-033-004,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in)",
+RS-033-004,length,"8,700 mm; 9,448 mm with snowplough",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,"8,700 mm (28 ft 7 in) With snowplough: 9,448 mm (31 ft 0 in)",
+RS-033-004,weight,36.7 tonnes as built (engine),tonnes,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,Originally: 36.7 tonnes (36.1 long tons; 40.5 short tons),
+RS-033-004,power,220 kW (museum),kW,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,Ge 2/4 RhB 7 ex 1913 220 kW 45 km/h,Ge 2/4 RhB 7 units 1913 220 kW 45 km/h
+RS-033-004,power,228 kW as built (Wikipedia),kW,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,Originally: 228 kW (306 hp),
+RS-033-004,pulling_force,26 kN,kN,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,"26 kN (5,850 lbf)",
+RS-033-004,top_speed,maximum: 45 km/h (museum),km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/114416,museum,Ge 2/4 RhB 7 ex 1913 220 kW 45 km/h,Ge 2/4 RhB 7 units 1913 220 kW 45 km/h
+RS-033-004,top_speed,maximum: 50 km/h as built (Wikipedia data box),km/h,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,Originally: 50 km/h (31 mph),
+RS-033-004,fuel_or_current,"11 kV, 16.7 Hz AC, overhead",kV,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,11 kV 16.7 Hz Overhead,
+RS-033-004,retired,1974–2006,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,1974–2006,
+RS-033-004,survivors_today,No. 222 kept as a heritage locomotive; No. 207 in the Swiss Museum of Transport; Nos. 205 and 206 kept as monuments (checked 2026-12-21),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,it is based in Landquart as a heritage locomotive,
+RS-033-004,survivors_today,No. 222 kept as a heritage locomotive; No. 207 in the Swiss Museum of Transport; Nos. 205 and 206 kept as monuments (checked 2026-12-21),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,On display since 1982 in the Swiss Transport Museum in Lucerne.,
+RS-033-004,survivors_today,No. 222 kept as a heritage locomotive; No. 207 in the Swiss Museum of Transport; Nos. 205 and 206 kept as monuments (checked 2026-12-21),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,Functional monument since 1974 (static display) in Winterthur.,
+RS-033-004,survivors_today,No. 222 kept as a heritage locomotive; No. 207 in the Swiss Museum of Transport; Nos. 205 and 206 kept as monuments (checked 2026-12-21),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_2/4,Wikipedia,Monument since 2007 in Fribourg,
+RS-033-005,name,RhB Ge 4/6,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,The Rhaetian Railway Ge 4/6 was an eight member class of,
+RS-033-005,kind,electric,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,11 kV 16.7 Hz AC Overhead,
+RS-033-005,country,Switzerland,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,"The first Ge 4/6 locomotive, no. 351, arrived in Graubünden in December 1912",
+RS-033-005,railroad,Rhätische Bahn (RhB),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,The Rhaetian Railway Ge 4/6 was an eight member class of,
+RS-033-005,maker,"SLM, with electrical equipment by MFO, BBC or AEG",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,Swiss Locomotive and Machine Works,
+RS-033-005,maker,"SLM, with electrical equipment by MFO, BBC or AEG",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,SLM/MFO,
+RS-033-005,maker,"SLM, with electrical equipment by MFO, BBC or AEG",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,SLM/BBC,
+RS-033-005,maker,"SLM, with electrical equipment by MFO, BBC or AEG",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,SLM/AEG,
+RS-033-005,first_built,1912,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,"The first Ge 4/6 locomotive, no. 351, arrived in Graubünden in December 1912",
+RS-033-005,last_built,1918,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,1912–1918,
+RS-033-005,number_built,8 (RhB class),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,The Rhaetian Railway Ge 4/6 was an eight member class of,
+RS-033-005,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in)",
+RS-033-005,power,440 or 588 kW,kW,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,440 or 588 kW (590 or 790 hp),
+RS-033-005,top_speed,maximum: 50 km/h,km/h,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,50 km/h (31 mph),
+RS-033-005,fuel_or_current,"11 kV, 16.7 Hz AC, overhead",kV,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,11 kV 16.7 Hz AC Overhead,
+RS-033-005,retired,1966–1984,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,1966–1984,
+RS-033-005,replaced_by,RhB Ge 4/4 II (for Nos. 351 and 352),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,The delivery of the first Ge 4/4 II in 1973 meant the end for nos. 351 and 352.,
+RS-033-005,survivors_today,No. 353 kept as a heritage locomotive; No. 391 kept as a museum engine (checked 2026-12-21),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,while no. 353 was retained as a preserved locomotive.,
+RS-033-005,survivors_today,No. 353 kept as a heritage locomotive; No. 391 kept as a museum engine (checked 2026-12-21),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/6,Wikipedia,"1980 to AEG, heritage loco DTMB",
+RS-033-006,name,SBB Ce 6/8 I (No. 14201),,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,"Elektrolok Ce 6/8 I (1CC1), Nr. 14201, der SBB, Spur 0","Electric locomotive Ce 6/8 I (1CC1), No. 14201, of the SBB, 0 gauge (model)"
+RS-033-006,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,"Elektrolok Ce 6/8 I (1CC1), Nr. 14201, der SBB, Spur 0","Electric locomotive Ce 6/8 I (1CC1), No. 14201, of the SBB, 0 gauge (model)"
+RS-033-006,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-006,railroad,Schweizerische Bundesbahnen (SBB),,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-006,maker,BBC,,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,"BBC Brown, Boveri & Cie. (1891 - 1988), Hersteller/in Vorbild","BBC Brown, Boveri & Cie. (1891 - 1988), manufacturer of the prototype"
+RS-033-006,maker,SLM,,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in Vorbild","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer of the prototype"
+RS-033-006,first_built,1919,,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,7 July 1919,
+RS-033-006,number_built,1 (single prototype),,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,"einzelner Prototyp für spätere Krokodil-Lokomotive, Baujahr 1920.","single prototype for the later Crocodile locomotive, built 1920."
+RS-033-006,wheel_arrangement,(1′C)+(C1′),,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,(1′C)+(C1′),
+RS-033-006,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-033-006,length,"19,240 mm over buffers",mm,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,"19,240 mm (63 ft 1 in) buffers",
+RS-033-006,weight,118 tonnes (engine),tonnes,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,118 tonnes (116 long tons; 130 short tons),
+RS-033-006,power,"one-hour: 1,750 kW at 41 km/h; continuous: 1,440 kW at 44 km/h",kW,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,"1,750 kW (2,350 hp) at 41 km/h (25 mph)",
+RS-033-006,power,"one-hour: 1,750 kW at 41 km/h; continuous: 1,440 kW at 44 km/h",kW,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,"1,440 kW (1,930 hp) at 44 km/h (27 mph)",
+RS-033-006,top_speed,maximum: 65 km/h,km/h,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,65 km/h (40 mph),
+RS-033-006,top_speed,maximum: 65 km/h,km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/114129,museum,65,65 (top speed field)
+RS-033-006,fuel_or_current,"15 kV, 16 2/3 Hz AC, overhead",kV,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,15 kV 16+2⁄3 Hz AC catenary,
+RS-033-006,what_it_pulled,freight and commuter trains,,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,"The Ce 6/8I started with scheduled services at December 1919, running freight and commuter trains between",
+RS-033-006,known_faults,explosions in the main switch; complicated electric brake; two motors badly damaged in 1961,,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,Several explosions in the main switch occurred too.,
+RS-033-006,known_faults,explosions in the main switch; complicated electric brake; two motors badly damaged in 1961,,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,But the design was complicated and the operation was difficult.,
+RS-033-006,known_faults,explosions in the main switch; complicated electric brake; two motors badly damaged in 1961,,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,In 1961 two motors were damaged heavily.,
+RS-033-006,retired,1982,,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,At the end of its career the locomotive was used up to 1982 test locomotive for brake tests.,
+RS-033-006,survivors_today,"No. 14201 preserved, owned by the Swiss Museum of Transport (checked 2026-12-21)",,,https://en.wikipedia.org/wiki/SBB-CFF-FFS_Ce_6/8_I,Wikipedia,Verkehrshaus der Schweiz,Swiss Museum of Transport
+RS-033-007,name,SBB Be 4/6 (Nos. 12303-12342),,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,"Elektrolok Be 4/6 (1BB1), Nr. 12336, der SBB, Spur 0","Electric locomotive Be 4/6 (1BB1), No. 12336, of the SBB, 0 gauge (model)"
+RS-033-007,kind,electric,,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,"Elektrolok Be 4/6 (1BB1), Nr. 12336, der SBB, Spur 0","Electric locomotive Be 4/6 (1BB1), No. 12336, of the SBB, 0 gauge (model)"
+RS-033-007,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-007,railroad,Schweizerische Bundesbahnen (SBB),,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-007,maker,SLM,,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in Vorbild","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer of the prototype"
+RS-033-007,maker,BBC,,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,"BBC Brown, Boveri & Cie. (1891 - 1988), Hersteller/in Vorbild","BBC Brown, Boveri & Cie. (1891 - 1988), manufacturer of the prototype"
+RS-033-007,first_built,1920,,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,1 February 1920 to 9 April 1923,
+RS-033-007,last_built,1923,,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,1 February 1920 to 9 April 1923,
+RS-033-007,number_built,40 (SBB class),,,https://library.e.abb.com/public/629326ee2cdd977dc125777500346148/88-94%202m022_ENG_72dpi.pdf,maker,BBC/SLM supplied 40 passenger train locomotives (1’B)(B1’).,
+RS-033-007,wheel_arrangement,(1'B)(B1'),,,https://library.e.abb.com/public/629326ee2cdd977dc125777500346148/88-94%202m022_ENG_72dpi.pdf,maker,BBC/SLM supplied 40 passenger train locomotives (1’B)(B1’).,
+RS-033-007,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-033-007,length,"16,500 mm over buffers",mm,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,"16,500 mm (54 ft 2 in) over buffers",
+RS-033-007,weight,"107 tonnes (12303-12312), 110 tonnes (12313-12342), engine",tonnes,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,"107 tonnes (12303-12312), 110 tonnes (12313-12342)",
+RS-033-007,power,"one-hour: 1,230 kW (12303-12312) or 1,500 kW (12313-12342) at 52 km/h",kW,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,"1,230 kW (1,650 hp) (12303-12312) or 1,500 kW (2,000 hp) (12313-12342) at 52 km/h (32 mph)",
+RS-033-007,power,museum: 1300/1500 kW,kW,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,1300/1500 kW,
+RS-033-007,top_speed,maximum: 75 km/h,km/h,,https://library.e.abb.com/public/629326ee2cdd977dc125777500346148/88-94%202m022_ENG_72dpi.pdf,maker,"With an hourly rating of 1,500 and 1,800 kW and top speeds of 75 and 65 km/h respectively",
+RS-033-007,top_speed,maximum: 75 km/h,km/h,,https://sammlung.verkehrshaus.ch/en/collection/item/114108,museum,75 km/h,
+RS-033-007,fuel_or_current,"15 kV, 16.7 Hz AC, overhead",kV,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,15 kV 16.7 Hz AC Catenary,
+RS-033-007,what_it_pulled,"express trains, also freight",,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,pulled all major express trains on the lines they served,
+RS-033-007,what_it_pulled,"express trains, also freight",,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,"Freight was also pulled, particularly from the depot at Olten",
+RS-033-007,known_faults,weak electric brake; growing repair needs,,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,the electric brake was comparatively weak.,
+RS-033-007,known_faults,weak electric brake; growing repair needs,,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,they required an ever-increasing amount of repair and maintenance,
+RS-033-007,retired,1965 to 1976,,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,"retirement started in April 1965 with 12312, with the last locomotive number 12339 discarded in February 1976.",
+RS-033-007,survivors_today,"three preserved: 12320 (restored 1975), 12332 (to the Swiss Museum of Transport in 1982) and 12339 (to Italy in 1976) (checked 2026-12-21)",,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,Be 4/6 12332 was moved to the Swiss Museum of Transport in Lucerne in 1982.,
+RS-033-007,survivors_today,"three preserved: 12320 (restored 1975), 12332 (to the Swiss Museum of Transport in 1982) and 12339 (to Italy in 1976) (checked 2026-12-21)",,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,Be 4/6 12339 was presented to Italy in February 1976 in exchange for a three-phase locomotive,
+RS-033-007,survivors_today,"three preserved: 12320 (restored 1975), 12332 (to the Swiss Museum of Transport in 1982) and 12339 (to Italy in 1976) (checked 2026-12-21)",,,https://en.wikipedia.org/wiki/SBB_Be_4/6_12303-12342,Wikipedia,Be 4/6 12320 was restored on 25 July 1975 to its original external state,
+RS-033-008,name,"SBB Ce 6/8 II ""Crocodile""",,,https://sammlung.verkehrshaus.ch/de/collection/item/114112,museum,"Elektrolok Ce 6/8 II (1CC1), Nr. 14253","Electric locomotive Ce 6/8 II (1CC1), No. 14253"
+RS-033-008,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/114112,museum,"Elektrolok Ce 6/8 II (1CC1), Nr. 14253","Electric locomotive Ce 6/8 II (1CC1), No. 14253"
+RS-033-008,country,Switzerland,,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,SBB ordered ten Ce 6/8 II electric locomotives to serve this particularly difficult stretch,
+RS-033-008,railroad,Schweizerische Bundesbahnen (SBB),,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,SBB ordered ten Ce 6/8 II electric locomotives to serve this particularly difficult stretch,
+RS-033-008,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/114112,museum,"Territorium: Schweiz, insbes. Gotthard","Territory: Switzerland, especially Gotthard"
+RS-033-008,maker,"SLM (mechanical part), MFO (electrical part)",,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,SLM (mechanical part) MFO (electrical part),
+RS-033-008,designer,not identified with certainty,,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,The principal mechanical designer can no longer be identified with certainty.,
+RS-033-008,first_built,1919,,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,1919–1922,
+RS-033-008,last_built,1922,,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,1919–1922,
+RS-033-008,number_built,33 (SBB class: ten plus twenty-three),,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,SBB ordered ten Ce 6/8 II electric locomotives to serve this particularly difficult stretch,
+RS-033-008,number_built,33 (SBB class: ten plus twenty-three),,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,SBB put in a follow-up order for twenty-three units to be delivered in 1921 and 1922.,
+RS-033-008,wheel_arrangement,1′C+C1′,,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,1′C+C1′,
+RS-033-008,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-033-008,length,"19,400 mm or 19,460 mm over buffers",mm,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,"19,400 mm (63 ft 8 in)",
+RS-033-008,length,"19,400 mm or 19,460 mm over buffers",mm,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,"19,460 mm (63 ft 10 in)",
+RS-033-008,weight,128 t in service as built (Wikipedia),t,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,128 t (126 long tons; 141 short tons),
+RS-033-008,weight,"126 tons (ASME, for preserved 14253)",tons,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,Weight: 126 tons,
+RS-033-008,power,"Ce 6/8 II one-hour: 1,650 kW at 36 km/h; Be 6/8 II rebuild one-hour: 2,700 kW at 45 km/h",kW,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,"1,650 kW (2,210 hp) at 36 km/h (22 mph)",
+RS-033-008,power,"Ce 6/8 II one-hour: 1,650 kW at 36 km/h; Be 6/8 II rebuild one-hour: 2,700 kW at 45 km/h",kW,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,"2,700 kW (3,600 hp) at 45 km/h (28 mph)",
+RS-033-008,pulling_force,"30 tons at start (ASME, for preserved 14253)",tons,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,Pull force at start: 30 tons,
+RS-033-008,top_speed,"maximum: 65 km/h, later 75 km/h",km/h,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,SBB increased their maximum operative speed from 65 to 75 km/h,
+RS-033-008,fuel_or_current,"15 kV, 16 2/3 Hz AC, overhead (at first 7,500 V)",V,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,"Initially operated at 7,500 V because of the mixed operation with steam locomotives",
+RS-033-008,fuel_or_current,"15 kV, 16 2/3 Hz AC, overhead (at first 7,500 V)",kV,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,"7.5 & 15 kV, 16+2⁄3 Hz",
+RS-033-008,what_it_pulled,freight trains on the Gotthard line,,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,primarily used on the Gotthard Railway in front of freight trains.,
+RS-033-008,known_faults,noisy crew workplace; cumbersome roller switch,,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,The locomotive crew therefore did not exactly have the quietest workplace.,
+RS-033-008,known_faults,noisy crew workplace; cumbersome roller switch,,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,The roller switch was cumbersome.,
+RS-033-008,retired,between 1965 and 1982 (ASME); Basel port shunters until 1986 (Wikipedia),,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,"phased out of SBB operations between 1965 and 1982, after sixty-three years of service.",
+RS-033-008,retired,between 1965 and 1982 (ASME); Basel port shunters until 1986 (Wikipedia),,,https://en.wikipedia.org/wiki/SBB_Ce_6/8_II,Wikipedia,operated until 1986.,
+RS-033-008,survivors_today,14253 preserved and still in operation (checked 2026-12-21),,,https://www.asme.org/getmedia/3d1324d1-2b71-4d41-9e5d-c84b8279d6c8/279-Crocodile-Locomotive-Ce-68-II.pdf,history society,The vehicle is now the oldest “Crocodile” still in operation,
+RS-033-009,name,"RhB Ge 6/6 I ""Crocodile""",,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"Elektrolok Ge 6/6 I (C'C'), Nr. 402, der RhB, sog. Rhätisches Krokodil, Universallok Meterspur","Electric locomotive Ge 6/6 I (C'C'), No. 402, of the RhB, so-called Rhaetian Crocodile, metre-gauge general-purpose locomotive"
+RS-033-009,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"Elektrolok Ge 6/6 I (C'C'), Nr. 402, der RhB, sog. Rhätisches Krokodil, Universallok Meterspur","Electric locomotive Ge 6/6 I (C'C'), No. 402, of the RhB, so-called Rhaetian Crocodile, metre-gauge general-purpose locomotive"
+RS-033-009,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"RhB Rhätische Bahn (1889), Betreiber/in","RhB Rhaetian Railway (1889), operator"
+RS-033-009,railroad,Rhätische Bahn (RhB),,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"RhB Rhätische Bahn (1889), Betreiber/in","RhB Rhaetian Railway (1889), operator"
+RS-033-009,maker,SLM,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer"
+RS-033-009,maker,BBC,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"BBC Brown, Boveri & Cie. (1891 - 1988), Hersteller/in","BBC Brown, Boveri & Cie. (1891 - 1988), manufacturer"
+RS-033-009,maker,MFO,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"MFO Maschinenfabrik Oerlikon (1876 - 1967), Hersteller/in","MFO Maschinenfabrik Oerlikon (1876 - 1967), manufacturer"
+RS-033-009,first_built,1921,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,Mit der Elektrifizierung beschaffte die RhB 1921 bis 1929 15 Lokomotiven.,With electrification the RhB acquired 15 locomotives from 1921 to 1929.
+RS-033-009,last_built,1929,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,Mit der Elektrifizierung beschaffte die RhB 1921 bis 1929 15 Lokomotiven.,With electrification the RhB acquired 15 locomotives from 1921 to 1929.
+RS-033-009,number_built,15 (RhB class),,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,Mit der Elektrifizierung beschaffte die RhB 1921 bis 1929 15 Lokomotiven.,With electrification the RhB acquired 15 locomotives from 1921 to 1929.
+RS-033-009,wheel_arrangement,C'C',,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"Elektrolok Ge 6/6 I (C'C'), Nr. 402, der RhB, sog. Rhätisches Krokodil, Universallok Meterspur","Electric locomotive Ge 6/6 I (C'C'), No. 402, of the RhB, so-called Rhaetian Crocodile, metre-gauge general-purpose locomotive"
+RS-033-009,track_gauge,metre gauge,,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,"Elektrolok Ge 6/6 I (C'C'), Nr. 402, der RhB, sog. Rhätisches Krokodil, Universallok Meterspur","Electric locomotive Ge 6/6 I (C'C'), No. 402, of the RhB, so-called Rhaetian Crocodile, metre-gauge general-purpose locomotive"
+RS-033-009,length,1330 cm over buffers,cm,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,Länge über Puffer: 1330 x 270 x 397 cm,Length over buffers: 1330 x 270 x 397 cm
+RS-033-009,weight,66000 kg (engine),kg,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,66000 kg,"66,000 kg"
+RS-033-009,power,hourly rating at wheel: 792 kW (1076 PS) at 30 km/h,kW,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,Stundenleistung am Rad: 792 kW (1076 PS) bei 30 km/h.,Hourly output at the wheel: 792 kW (1076 PS) at 30 km/h.
+RS-033-009,pulling_force,195 kN,kN,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,"195 kN (43,840 lbf)",
+RS-033-009,top_speed,maximum: 55 km/h,km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,55,55 (top speed field)
+RS-033-009,fuel_or_current,"AC, 11000 V, 16.67 Hz",V,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,11000,11000 (voltage field)
+RS-033-009,fuel_or_current,"AC, 11000 V, 16.67 Hz",Hz,,https://sammlung.verkehrshaus.ch/de/collection/item/115387,museum,16.67,16.67 (frequency field)
+RS-033-009,what_it_pulled,the heavy and headline trains,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,"Henceforth, the Ge 6/6s hauled the heavy and headline trains",
+RS-033-009,known_faults,gearbox failure ended the service of Nos. 412 and 413,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,Withdrawn after gearbox failure; scrapped in 2008.,
+RS-033-009,known_faults,gearbox failure ended the service of Nos. 412 and 413,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,Withdrawn after gearbox failure; scrapped in 1996.,
+RS-033-009,retired,1974–2008,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,1974–2008,
+RS-033-009,replaced_by,RhB Ge 6/6 II and Ge 4/4 II,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,began slowly to force the Crocodiles into less demanding services,
+RS-033-009,replaced_by,RhB Ge 6/6 II and Ge 4/4 II,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,"The Ge 4/4 II class, delivered from 1973, considerably accelerated this process",
+RS-033-009,survivors_today,"six still exist, two of them operational with the RhB; No. 402 in the Swiss Museum of Transport (checked 2026-12-21)",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,Six locomotives of the Ge 6/6 I class are still in existence.,
+RS-033-009,survivors_today,"six still exist, two of them operational with the RhB; No. 402 in the Swiss Museum of Transport (checked 2026-12-21)",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,Two of them are still in service with the Rhaetian Railway as operational locomotives.,
+RS-033-009,survivors_today,"six still exist, two of them operational with the RhB; No. 402 in the Swiss Museum of Transport (checked 2026-12-21)",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_I,Wikipedia,Locomotive no. 402 is on display in the Swiss Transport Museum in Lucerne,
+RS-033-010,name,SBB Be 4/7,,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,"In 1921/22 ABB's predecessor company, Sécheron, supplied six Be 4/7 locomotives (1'Bo 1') (Bo')",
+RS-033-010,kind,electric,,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,They were equipped with four individually driven axles with Westinghouse quill drives.,
+RS-033-010,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,all locomotives were stationed at the Bern depot.,
+RS-033-010,railroad,Schweizerische Bundesbahnen (SBB),,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,SBB took delivery of the units on October 18 1921 for operations between,
+RS-033-010,maker,Sécheron,,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,"In 1921/22 ABB's predecessor company, Sécheron, supplied six Be 4/7 locomotives (1'Bo 1') (Bo')",
+RS-033-010,maker,SLM,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,offered a locomotive together with the Swiss Locomotive and Machine Works,
+RS-033-010,first_built,1921,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,1921 and 1922,
+RS-033-010,last_built,1922,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,Delivery of all six locomotives was completed in mid-1922.,
+RS-033-010,number_built,6 (SBB class),,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,"In 1921/22 ABB's predecessor company, Sécheron, supplied six Be 4/7 locomotives (1'Bo 1') (Bo')",
+RS-033-010,wheel_arrangement,(1'Bo1')(Bo') (ABB),,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,"In 1921/22 ABB's predecessor company, Sécheron, supplied six Be 4/7 locomotives (1'Bo 1') (Bo')",
+RS-033-010,wheel_arrangement,(1'B1')(B1') (Wikipedia),,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,asymmetrical wheel arrangement (1'B1')(B1'),
+RS-033-010,length,"16,240 mm",mm,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,"16,240 mm",
+RS-033-010,weight,111 t in service (engine),t,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,111 t,
+RS-033-010,power,"one-hour: 1,770 kW at 56 km/h; continuous: 1,530 kW at 60 km/h",kW,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,"1,770 kW at 56 km/h",
+RS-033-010,power,"one-hour: 1,770 kW at 56 km/h; continuous: 1,530 kW at 60 km/h",kW,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,"1,530 kW at 60 km/h",
+RS-033-010,top_speed,"maximum: 75 km/h, also given as 80 km/h",km/h,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,75 km/h / 80 km/h,
+RS-033-010,known_faults,quill drive coil springs often broke; later replaced with rubber bushings,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,"the greatest weakness of the locomotives was the quill drive coil springs, which frequently broke.",
+RS-033-010,known_faults,quill drive coil springs often broke; later replaced with rubber bushings,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,the quill drive springs on all locomotives were replaced with rubber bushings,
+RS-033-010,retired,1966 to 1976,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,Be 4/7 12503 was the first of its series to be retired in March 1966 due to serious traction motor damage.,
+RS-033-010,retired,1966 to 1976,,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,The remaining three Be 4/7s were taken out of service in the spring of 1976.,
+RS-033-010,survivors_today,No. 12504 kept in running order by SBB Historic (checked 2026-12-21),,,https://en.wikipedia.org/wiki/SBB_Be_4/7,Wikipedia,number 12504 remained in service at SBB Historic as a largely restored example.,
+RS-033-011,name,SBB Ae 3/6 I,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"Elektrolok Ae 3/6 I (2C1), Nr. 10704, der SBB, Spur 0","Electric locomotive Ae 3/6 I (2C1), No. 10704, of the SBB, 0 gauge (model)"
+RS-033-011,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"Elektrolok Ae 3/6 I (2C1), Nr. 10704, der SBB, Spur 0","Electric locomotive Ae 3/6 I (2C1), No. 10704, of the SBB, 0 gauge (model)"
+RS-033-011,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-011,railroad,Schweizerische Bundesbahnen (SBB),,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-011,maker,SLM,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in Vorbild","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer of the prototype"
+RS-033-011,maker,MFO,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"MFO Maschinenfabrik Oerlikon (1876 - 1967), Hersteller/in Vorbild","MFO Maschinenfabrik Oerlikon (1876 - 1967), manufacturer of the prototype"
+RS-033-011,maker,BBC,,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,BBC: Ae 3/6I,
+RS-033-011,designer,Jakob Buchli (drive),,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"Jakob Buchli (1876 - 1945), Patent/System","Jakob Buchli (1876-1945), patent/system"
+RS-033-011,first_built,1921,,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,1921-1994,
+RS-033-011,last_built,1929,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"Serie Ae 3/6 I, Nrn. 10677-10714, Baujahre 1927-1929.","Ae 3/6 I series, Nos. 10677-10714, built 1927-1929."
+RS-033-011,number_built,114 (SBB class),,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,114 locomotives of this type entered service on SBB.,
+RS-033-011,number_built,114 (SBB class),,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,114,
+RS-033-011,wheel_arrangement,2C1,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"Elektrolok Ae 3/6 I (2C1), Nr. 10704, der SBB, Spur 0","Electric locomotive Ae 3/6 I (2C1), No. 10704, of the SBB, 0 gauge (model)"
+RS-033-011,weight,"93t (Nos. 10677-10714, engine)",t,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"93t, 1560 kW, 110 km/h, Antrieb BBC-Buchli.","93 t, 1560 kW, 110 km/h, BBC-Buchli drive."
+RS-033-011,power,1560 kW (Nos. 10677-10714),kW,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"93t, 1560 kW, 110 km/h, Antrieb BBC-Buchli.","93 t, 1560 kW, 110 km/h, BBC-Buchli drive."
+RS-033-011,top_speed,"maximum: 110 km/h, raised from 90 km/h",km/h,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,the initial speed limit of 90 km/h could be raised to 110 km/h.,
+RS-033-011,top_speed,"maximum: 110 km/h, raised from 90 km/h",km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,"93t, 1560 kW, 110 km/h, Antrieb BBC-Buchli.","93 t, 1560 kW, 110 km/h, BBC-Buchli drive."
+RS-033-011,fuel_or_current,"15 kV, 16 2/3 Hz single-phase AC",kV,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,single-phase 15 kV 16⅔ Hz AC technology,
+RS-033-011,what_it_pulled,passenger and freight trains on lowland lines,,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,designed for both freight and passenger service on Swiss lowland railways,
+RS-033-011,retired,1975 to 1994 (Nos. 10677-10714),,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,Alle der Serie zwischen 1975 und 1994 ausrangiert,All of the series withdrawn between 1975 and 1994
+RS-033-011,survivors_today,No. 10700 with SBB Historic (checked 2026-12-24); there may be others,,,https://sammlung.verkehrshaus.ch/de/collection/item/114117,museum,Nr. 10700 heute SBB Historic.,No. 10700 today SBB Historic.
+RS-033-012,name,SBB Ae 3/5,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,The Ae 3/5 proved to be reliable locomotives in both freight and express passenger service.,
+RS-033-012,kind,electric,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,electrical 3x2,
+RS-033-012,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,"operating out of Lausanne from 1926 to 1957, then out of Berne from 1957 to 1982.",
+RS-033-012,railroad,Schweizerische Bundesbahnen (SBB),,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,The Ae 3/6III was built to remedy running defects of the Ae 3/5 locomotives.,
+RS-033-012,maker,SLM and Ateliers de Sécheron,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,Swiss Locomotive and Machine Works and Société Anonyme des Ateliers de Sécheron,
+RS-033-012,first_built,1923,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,1923-1925,
+RS-033-012,last_built,1925,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,1923-1925,
+RS-033-012,number_built,26 (SBB class),,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,26,
+RS-033-012,length,"12,300 mm",mm,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,"12,300 mm (40 ft 4+1⁄4 in)",
+RS-033-012,weight,"82 t (printed 81 long tons, engine)",t,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,81 long tons (82 t; 91 short tons),
+RS-033-012,power,one-hour: 972 kW,kW,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,"972 kW (1,303 hp)",
+RS-033-012,top_speed,"maximum: 90 km/h, for a time 75 km/h",km/h,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,the maximum speed was reduced to 75km/h.,
+RS-033-012,top_speed,"maximum: 90 km/h, for a time 75 km/h",km/h,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,they were again allowed proceed at speeds of 90km/h.,
+RS-033-012,what_it_pulled,"freight, express passenger and car-carrying trains",,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,The Ae 3/5 proved to be reliable locomotives in both freight and express passenger service.,
+RS-033-012,what_it_pulled,"freight, express passenger and car-carrying trains",,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,the locomotives hauled automobile trains along the Gotthard railway and the Simplon Railway.,
+RS-033-012,known_faults,poor cornering that damaged track at high speeds,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,"poor cornering characteristics, leading to track damage at high speeds",
+RS-033-012,retired,from 1977,,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,The examples were withdrawn from service starting in 1977,
+RS-033-012,survivors_today,one classified as a historic vehicle (checked 2026-12-21),,,https://en.wikipedia.org/wiki/SBB_Ae_3/5,Wikipedia,one since classified as an historic vehicle.,
+RS-033-013,name,SBB Ae 3/6 II,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,"Elektrolok Ae 3/6 II (2C1), Nr. 10439, der SBB, Spur 0","Electric locomotive Ae 3/6 II (2C1), No. 10439, of the SBB, 0 gauge (model)"
+RS-033-013,kind,electric,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,"Elektrolok Ae 3/6 II (2C1), Nr. 10439, der SBB, Spur 0","Electric locomotive Ae 3/6 II (2C1), No. 10439, of the SBB, 0 gauge (model)"
+RS-033-013,country,Switzerland,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,"Elektrolok Ae 3/6 II (2C1), Nr. 10439, der SBB, Spur 0","Electric locomotive Ae 3/6 II (2C1), No. 10439, of the SBB, 0 gauge (model)"
+RS-033-013,railroad,Schweizerische Bundesbahnen (SBB),,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,"Elektrolok Ae 3/6 II (2C1), Nr. 10439, der SBB, Spur 0","Electric locomotive Ae 3/6 II (2C1), No. 10439, of the SBB, 0 gauge (model)"
+RS-033-013,maker,MFO,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,"MFO Maschinenfabrik Oerlikon (1876 - 1967), Hersteller/in Vorbild","MFO Maschinenfabrik Oerlikon (1876 - 1967), manufacturer of the prototype"
+RS-033-013,maker,SLM,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998),SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998)
+RS-033-013,first_built,1924,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,Ae 3/6 II SBB 60 ex 1924 1500 kW 100 km/h,Ae 3/6 II SBB 60 units 1924 1500 kW 100 km/h
+RS-033-013,number_built,60 (SBB class),,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,Ae 3/6 II SBB 60 ex 1924 1500 kW 100 km/h,Ae 3/6 II SBB 60 units 1924 1500 kW 100 km/h
+RS-033-013,number_built,60 (SBB class),,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,60,
+RS-033-013,wheel_arrangement,2C1,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,"Elektrolok Ae 3/6 II (2C1), Nr. 10439, der SBB, Spur 0","Electric locomotive Ae 3/6 II (2C1), No. 10439, of the SBB, 0 gauge (model)"
+RS-033-013,power,1500 kW,kW,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,Ae 3/6 II SBB 60 ex 1924 1500 kW 100 km/h,Ae 3/6 II SBB 60 units 1924 1500 kW 100 km/h
+RS-033-013,top_speed,maximum: 100 km/h,km/h,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,Ae 3/6 II SBB 60 ex 1924 1500 kW 100 km/h,Ae 3/6 II SBB 60 units 1924 1500 kW 100 km/h
+RS-033-013,fuel_or_current,"15 kV, 16 2/3 Hz single-phase AC",kV,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,single-phase 15 kV 16⅔ Hz AC technology,
+RS-033-013,what_it_pulled,express trains; designed for freight and passenger work on lowland lines,,,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,museum,Braune Schnellzuglokomotive,Brown express locomotive
+RS-033-013,what_it_pulled,express trains; designed for freight and passenger work on lowland lines,,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,designed for both freight and passenger service on Swiss lowland railways,
+RS-033-013,retired,1977 (end of the years of operation),,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,1925-1977,
+RS-033-013,survivors_today,preserved engines are held by the club Swisstrain (checked 2026-09-04),,,https://en.wikipedia.org/wiki/SBB_Ae_3/6_series,Wikipedia,Ae 3/6I and Ae 3/6II locomotives are preserved and managed by the club Swisstrain.,
+RS-033-014,name,SBB Ae 4/7,,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"Elektrolok Ae 4/7 (2D1), Nr. 10957, der SBB, Spur 0","Electric locomotive Ae 4/7 (2D1), No. 10957, of the SBB, 0 gauge (model)"
+RS-033-014,kind,electric,,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"Elektrolok Ae 4/7 (2D1), Nr. 10957, der SBB, Spur 0","Electric locomotive Ae 4/7 (2D1), No. 10957, of the SBB, 0 gauge (model)"
+RS-033-014,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-014,railroad,Schweizerische Bundesbahnen (SBB),,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype"
+RS-033-014,maker,SLM,,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in Vorbild","SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), manufacturer of the prototype"
+RS-033-014,maker,BBC,,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"BBC Brown, Boveri & Cie. (1891 - 1988), Hersteller/in Vorbild","BBC Brown, Boveri & Cie. (1891 - 1988), manufacturer of the prototype"
+RS-033-014,maker,MFO,,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"MFO Maschinenfabrik Oerlikon (1876 - 1967), Hersteller/in Vorbild","MFO Maschinenfabrik Oerlikon (1876 - 1967), manufacturer of the prototype"
+RS-033-014,maker,Sécheron (SAAS),,,https://sammlung.verkehrshaus.ch/en/collection/item/114102,museum,"SAAS Société Anonyme des Ateliers de Sécheron (1918 - 1969), Hersteller/in Vorbild","SAAS Société Anonyme des Ateliers de Sécheron (1918 - 1969), manufacturer of the prototype"
+RS-033-014,first_built,1927,,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,127 Ae 4/7 (2'Do1') locomotives were built between 1927 and 1934.,
+RS-033-014,last_built,1934,,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,127 Ae 4/7 (2'Do1') locomotives were built between 1927 and 1934.,
+RS-033-014,number_built,127 (SBB class),,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,127 Ae 4/7 (2'Do1') locomotives were built between 1927 and 1934.,
+RS-033-014,wheel_arrangement,2'Do1',,,https://library.e.abb.com/public/f01fce2f2dad4b238ea3b3ca998c7a3e/16-23%204m6035_EN_72dpi.pdf,maker,127 Ae 4/7 (2'Do1') locomotives were built between 1927 and 1934.,
+RS-033-014,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-033-014,length,"16,760 mm over buffers",mm,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,"16,760 mm (55 ft 0 in) over buffers",
+RS-033-014,weight,118 to 123 tonnes (engine),tonnes,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,118 to 123 tonnes (116 to 121 long tons; 130 to 136 short tons),
+RS-033-014,power,"2,300 kW",kW,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,"2,300 kW (3,080 hp)",
+RS-033-014,pulling_force,continuous: 127 kN at 65 km/h,kN,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,"127 kN (29,000 lbf) at 65 km/h (40 mph)",
+RS-033-014,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,100 km/h (62 mph),
+RS-033-014,fuel_or_current,"15 kV, 16 2/3 Hz AC, overhead",kV,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-033-014,what_it_pulled,"fast trains, later heavy freight and commuter trains",,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,"When they were delivered, the Ae 4/7 were used for fast trains all over Switzerland.",
+RS-033-014,what_it_pulled,"fast trains, later heavy freight and commuter trains",,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,they could now be used for heavy freight trains.,
+RS-033-014,what_it_pulled,"fast trains, later heavy freight and commuter trains",,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,"In 1993, 66 years after their first delivery, they were still used for commuter trains",
+RS-033-014,known_faults,on Sécheron-equipped engines the controller could not be switched arbitrarily fast,,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,The SAAS type hopper controller could not be switched arbitrarily fast,
+RS-033-014,retired,first 1983; last regular SBB train 1996,,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,The first Ae 4/7 was withdrawn due to its bad condition in 1983.,
+RS-033-014,retired,first 1983; last regular SBB train 1996,,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,The last regular train run by an Ae 4/7 for the Swiss Federal Railways was a freight train in 1996.,
+RS-033-014,replaced_by,SBB Re 460 (new deliveries made the class surplus),,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,due to the delivery of the new Re 460 the SBB had more locomotives than needed,
+RS-033-014,why_replaced,the SBB had more locomotives than it needed once the Re 460 arrived,,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,due to the delivery of the new Re 460 the SBB had more locomotives than needed,
+RS-033-014,survivors_today,10905 and 10976 kept as historic stock; about 18 passed to private owners (checked 2026-12-21),,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,The two locomotives 10905 (Depot Rorschach) and 10976 (Depot Lausanne) remained operational as historic stock,
+RS-033-014,survivors_today,10905 and 10976 kept as historic stock; about 18 passed to private owners (checked 2026-12-21),,,https://en.wikipedia.org/wiki/SBB_Ae_4/7,Wikipedia,About 18 locomotives with all three types of electrical equipment made it to private owners,
+RS-033-015,name,BLS Ae 6/8,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,Ae 6/8 – Historische Lokomotive,Ae 6/8 - historic locomotive
+RS-033-015,kind,electric,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,Der elektrische Teil wurde von der Firma «Societé Anonyme des Atéliers de Sécheron» (SAAS) geliefert.,The electrical part was supplied by the firm Société Anonyme des Ateliers de Sécheron (SAAS).
+RS-033-015,country,Switzerland,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,der ehemaligen Berner Alpenbahngesellschaft Bern–Lötschberg–Simplon,of the former Bernese Alpine Railway Company Bern-Lötschberg-Simplon
+RS-033-015,railroad,Bern-Lötschberg-Simplon (BLS),,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,der ehemaligen Berner Alpenbahngesellschaft Bern–Lötschberg–Simplon,of the former Bernese Alpine Railway Company Bern-Lötschberg-Simplon
+RS-033-015,maker,"Sécheron (SAAS), electrical part",,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,Der elektrische Teil wurde von der Firma «Societé Anonyme des Atéliers de Sécheron» (SAAS) geliefert.,The electrical part was supplied by the firm Société Anonyme des Ateliers de Sécheron (SAAS).
+RS-033-015,maker,"Ernesto Breda, mechanical part of Nos. 201-204",,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,Der mechanische Teil der Nr.20–204 lieferte die italienische Firma «SA Ernesto Breda»,The mechanical part of Nos. 20[1]-204 was supplied by the Italian firm SA Ernesto Breda
+RS-033-015,maker,"SLM, Nos. 205-208",,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,die Nr.205–208 wurden von der «Schweizerischen Lokomotiv- und Maschinenfabrik Winterthur» (SLM) geliefert.,Nos. 205-208 were supplied by the Swiss Locomotive and Machine Works Winterthur (SLM).
+RS-033-015,first_built,1926,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,wurde in den Jahren 1926–1943 gebaut,was built in the years 1926-1943
+RS-033-015,last_built,1943,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,wurde in den Jahren 1926–1943 gebaut,was built in the years 1926-1943
+RS-033-015,number_built,"8 (BLS class, Nos. 201-208)",,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,Die Nr. 201–204 1926–1931 und die Nr.205–208 1939 1943.,Nos. 201-204 1926-1931 and Nos. 205-208 1939-1943.
+RS-033-015,length,"20,2 m",m,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,"20,2 m Länge",20.2 m length
+RS-033-015,weight,"120,0 t (engine)",t,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,"120,0 t Gewicht",120.0 t weight
+RS-033-015,power,4415 kW,kW,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,4415 kW Leistung,4415 kW output
+RS-033-015,top_speed,maximum: 100 km/h,km/h,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,100 km/h Höchsttempo,100 km/h top speed
+RS-033-015,survivors_today,No. 205 in the BLS historic fleet (checked 2026-12-24),,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-ae015-ae68-lokomotive,railway company,1 Stückzahl,1 unit
+RS-033-016,name,"SBB Ae 8/14 (Nos. 11801, 11851, 11852)",,,https://sammlung.verkehrshaus.ch/de/collection/item/114485,museum,"Lokomotivausstellung im Bahnhof Wollishofen der Landi 39, Landi-Lok Ae 8/14, Nr. 11852, der SBB","Locomotive exhibition at Wollishofen station for the Landi 39, Landi-Lok Ae 8/14, No. 11852, of the SBB"
+RS-033-016,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/114485,museum,"Lokomotivausstellung im Bahnhof Wollishofen der Landi 39, Landi-Lok Ae 8/14, Nr. 11852, der SBB","Locomotive exhibition at Wollishofen station for the Landi 39, Landi-Lok Ae 8/14, No. 11852, of the SBB"
+RS-033-016,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/114485,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild, archivalisch belegt","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype, documented in archives"
+RS-033-016,railroad,Schweizerische Bundesbahnen (SBB),,,https://sammlung.verkehrshaus.ch/de/collection/item/114485,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild, archivalisch belegt","SBB CFF FFS Swiss Federal Railways (1902), operator of the prototype, documented in archives"
+RS-033-016,maker,MFO (No. 11852),,,https://sammlung.verkehrshaus.ch/de/collection/item/114485,museum,"MFO Maschinenfabrik Oerlikon (1876 - 1967), Hersteller/in Vorbild, archivalisch belegt","MFO Maschinenfabrik Oerlikon (1876 - 1967), manufacturer of the prototype, documented in archives"
+RS-033-016,first_built,1931,,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"Only three prototype engines were built between 1931 and 1938, each of them in a different design.",
+RS-033-016,last_built,1938,,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"Only three prototype engines were built between 1931 and 1938, each of them in a different design.",
+RS-033-016,number_built,3 (one of each design),,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"Only three prototype engines were built between 1931 and 1938, each of them in a different design.",
+RS-033-016,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-033-016,power,"11801: 5,514 kW, later 5,408 kW; 11851: 6,070 kW after increase; 11852: 8,170 kW",kW,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"The locomotive had a traction power of 5,514 kW",
+RS-033-016,power,"11801: 5,514 kW, later 5,408 kW; 11851: 6,070 kW after increase; 11852: 8,170 kW",kW,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"The traction power was reduced to 5,408 kW to avoid damages to the equipment.",
+RS-033-016,power,"11801: 5,514 kW, later 5,408 kW; 11851: 6,070 kW after increase; 11852: 8,170 kW",kW,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"The power was increased to 6,070 kW.",
+RS-033-016,power,"11801: 5,514 kW, later 5,408 kW; 11851: 6,070 kW after increase; 11852: 8,170 kW",kW,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"The 11852 had 8,170 kW traction power",
+RS-033-016,top_speed,design: 100 km/h,km/h,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,The running gear was built for 100 km/h so that the locomotives could be used for passenger trains.,
+RS-033-016,fuel_or_current,"15 kV, 16 2/3 Hz AC",kV,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,15 kV 16+2⁄3 Hz AC,
+RS-033-016,known_faults,full pull of 11852 unusable because couplers of the day were too weak; 11852 damaged by an electric fire in 1971,,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,the traction force could not be used completely since the couplers of the rail cars were at that time too weak.,
+RS-033-016,known_faults,full pull of 11852 unusable because couplers of the day were too weak; 11852 damaged by an electric fire in 1971,,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"In 1971, the locomotive was damaged in an electric fire while driving through the Gotthard tunnel.",
+RS-033-016,retired,"11801 in 1975, 11851 in 1976, 11852 after the 1971 fire",,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,was used in revenue service till 1975.,
+RS-033-016,retired,"11801 in 1975, 11851 in 1976, 11852 after the 1971 fire",,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,The locomotive was withdrawn from revenue service in 1976 and later scrapped in Biasca.,
+RS-033-016,retired,"11801 in 1975, 11851 in 1976, 11852 after the 1971 fire",,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,The damages were so severe that a repair would not have been economic.,
+RS-033-016,survivors_today,11801 preserved in working order; 11852 in a museum; 11851 scrapped (checked 2026-12-21),,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,"It is now a preserved, fully functional historic engine in the SBB-fleet.",
+RS-033-016,survivors_today,11801 preserved in working order; 11852 in a museum; 11851 scrapped (checked 2026-12-21),,,https://en.wikipedia.org/wiki/SBB_Ae_8/14,Wikipedia,is now shown inside the museum.,
+RS-033-016,survivors_today,11801 preserved in working order; 11852 in a museum; 11851 scrapped (checked 2026-12-21),,,https://sbbhistoric.ch/standorte/sbb-historic-depot-erstfeld/,railway company,"die Ae 8/14 11852, «Landi-Lok»","the Ae 8/14 11852, the 'Landi-Lok'"
+RS-033-017,name,SBB Ae 4/6,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,The Swiss locomotive class Ae 4/6 was a class of electric locomotives.,
+RS-033-017,kind,electric,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,The Swiss locomotive class Ae 4/6 was a class of electric locomotives.,
+RS-033-017,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,The Swiss locomotive class Ae 4/6 was a class of electric locomotives.,
+RS-033-017,railroad,Gotthard line (SBB),,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,They were intended as a powerful locomotive for the steep gradients of the Gotthard Railway,
+RS-033-017,maker,SLM,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,Swiss Locomotive and Machine Works (SLM),
+RS-033-017,maker,BBC,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"Brown, Boveri & Cie (BBC)",
+RS-033-017,first_built,1941,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"They were built in two batches, the first six being delivered in 1941–1942, the second six in 1944–1945.",
+RS-033-017,last_built,1945,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"They were built in two batches, the first six being delivered in 1941–1942, the second six in 1944–1945.",
+RS-033-017,number_built,12 (whole class: six plus six),,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"They were built in two batches, the first six being delivered in 1941–1942, the second six in 1944–1945.",
+RS-033-017,wheel_arrangement,(1A)Bo(A1),,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,(1A)Bo(A1),
+RS-033-017,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-033-017,length,17.26 m over couplers,m,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,17.26 metres (56 ft 8 in),
+RS-033-017,weight,105 t (engine),t,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,105 tonnes (103 long tons; 116 short tons),
+RS-033-017,power,"3,848 kW continuous",kW,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"3,848 kilowatts (5,160 hp)",
+RS-033-017,pulling_force,218 kN starting,kN,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,218 kilonewtons,
+RS-033-017,top_speed,125 km/h maximum,km/h,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,125 kilometres per hour (78 mph),
+RS-033-017,fuel_or_current,15 kV 16 2/3 Hz AC overhead,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-033-017,known_faults,broken drive axles,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,Drive axle breakage was common with the series.,
+RS-033-017,known_faults,weak battery charging,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,Weak battery charging capacity thwarted multiple-unit operation,
+RS-033-017,retired,withdrawals began 1977,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,The first out of service withdrawals begin in 1977.,
+RS-033-017,replaced_by,Ae 6/6,,,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"In the mid-1960s, the Ae 4/6s began to be replaced in first-line service by their successors, the Ae 6/6.",
+RS-033-017,survivors_today,no complete engine preserved (copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/SBB_Ae_4/6,Wikipedia,"None were preserved, although one side of a driving cab is preserved in the",
+RS-033-018,name,FO HGe 4/4 I Nos. 31-37,,,https://www.mgbahn-historic.ch/historische-elektrofahrzeuge-bvz-fo-schb-und-ggb/fo-hge-44-i-nr-36/,history society,FO HGe 4/4 I Nr. 31-37,
+RS-033-018,kind,electric,,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,Die VZ HGe 4/4 16 und die FO HGe 4/4 31–37 sind Meterspur-Elektrolokomotiven,VZ HGe 4/4 16 and FO HGe 4/4 31-37 are metre-gauge electric locomotives
+RS-033-018,country,Switzerland,,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,wurden in den Jahren 1941 bis 1956 anlässlich der Elektrifizierung der Strecke von Brig nach,were [delivered] in the years 1941 to 1956 on the electrification of the line from Brig to
+RS-033-018,railroad,Furka-Oberalp Railway (FO),,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,Die VZ HGe 4/4 16 und die FO HGe 4/4 31–37 sind Meterspur-Elektrolokomotiven,VZ HGe 4/4 16 and FO HGe 4/4 31-37 are metre-gauge electric locomotives
+RS-033-018,maker,SLM and MFO,,,https://www.mgbahn-historic.ch/historische-elektrofahrzeuge-bvz-fo-schb-und-ggb/fo-hge-44-i-nr-36/,history society,SLM / MFO,
+RS-033-018,first_built,1941,,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,wurden in den Jahren 1941 bis 1956 anlässlich der Elektrifizierung der Strecke von Brig nach,were [delivered] in the years 1941 to 1956 on the electrification of the line from Brig to
+RS-033-018,last_built,1956,,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,wurden in den Jahren 1941 bis 1956 anlässlich der Elektrifizierung der Strecke von Brig nach,were [delivered] in the years 1941 to 1956 on the electrification of the line from Brig to
+RS-033-018,track_gauge,metre gauge,,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,Die VZ HGe 4/4 16 und die FO HGe 4/4 31–37 sind Meterspur-Elektrolokomotiven,VZ HGe 4/4 16 and FO HGe 4/4 31-37 are metre-gauge electric locomotives
+RS-033-018,length,14.1 m over buffers (No. 36),m,,https://www.mgbahn-historic.ch/historische-elektrofahrzeuge-bvz-fo-schb-und-ggb/fo-hge-44-i-nr-36/,history society,"14,1 m ü.Puffer",14.1 m over buffers
+RS-033-018,weight,"46.6 t (No. 36, engine)",t,,https://www.mgbahn-historic.ch/historische-elektrofahrzeuge-bvz-fo-schb-und-ggb/fo-hge-44-i-nr-36/,history society,"46,6 t",
+RS-033-018,power,911 kW (No. 36),kW,,https://www.mgbahn-historic.ch/historische-elektrofahrzeuge-bvz-fo-schb-und-ggb/fo-hge-44-i-nr-36/,history society,911 kW,
+RS-033-018,fuel_or_current,"11,000 V 16.7 Hz AC",,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,"mit 11'000 Volt 16,7 Hertz Wechselstrom","with 11,000 volt 16.7 hertz alternating current"
+RS-033-018,what_it_pulled,No. 36: shunting for many years,,,https://www.mgbahn-historic.ch/historische-elektrofahrzeuge-bvz-fo-schb-und-ggb/fo-hge-44-i-nr-36/,history society,HGe 4/4 I Nr. 36 leistete während vielen Jahren ebenfalls Rangierdienst.,HGe 4/4 I No. 36 likewise did shunting work for many years.
+RS-033-018,retired,some scrapped from 1992,,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,"nach Ablieferung der HGe 4/4II wurden ab 1992 die Lokomotiven Nummer 31, 34","after delivery of the HGe 4/4 II, from 1992 locomotives number 31, 34 ... were"
+RS-033-018,replaced_by,HGe 4/4 II,,,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,"nach Ablieferung der HGe 4/4II wurden ab 1992 die Lokomotiven Nummer 31, 34","after delivery of the HGe 4/4 II, from 1992 locomotives number 31, 34 ... were"
+RS-033-018,survivors_today,Nos. 32 and 36 survive (copy dated 2025-04-08),,2025,https://de.wikipedia.org/wiki/FO_HGe_4/4,Wikipedia,Von den ehemaligen Lokomotiven der FO HGe 4/4 31–37 sind noch die Nr. 32 und Nr. 36 erhalten.,"Of the former FO HGe 4/4 31-37 locomotives, No. 32 and No. 36 still survive."
+RS-033-018,survivors_today,No. 36 in working order (checked 2026-12-24),,2026,https://www.mgbahn-historic.ch/historische-elektrofahrzeuge-bvz-fo-schb-und-ggb/fo-hge-44-i-nr-36/,history society,Betriebsfähig im Bestand der Matterhorn Gotthard Bahn (MGB) / MGBahn-Historic.,In working order in the stock of the Matterhorn Gotthard Railway / MGBahn-Historic.
+RS-033-019,name,BLS Ae 4/4,,,https://sammlung.verkehrshaus.ch/en/collection/item/123408,museum,"Elektrolokomotive Ae 4/4 (BB), Nr. 258, der BLS","Electric locomotive Ae 4/4 (BB), No. 258, of the BLS"
+RS-033-019,kind,electric,,,https://sammlung.verkehrshaus.ch/en/collection/item/123408,museum,"Elektrolokomotive Ae 4/4 (BB), Nr. 258, der BLS","Electric locomotive Ae 4/4 (BB), No. 258, of the BLS"
+RS-033-019,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/123408,museum,Territorium: Bern - Lötschberg - Simplon,Territory: Bern - Lötschberg - Simplon
+RS-033-019,railroad,Bern-Lötschberg-Simplon Railway,,,https://sammlung.verkehrshaus.ch/en/collection/item/111828,museum,"Elektrolok Ae 4/4 (BB), Nr. 251, der BLS Bern-Lötschberg-Simplon Bahn.","Electric locomotive Ae 4/4 (BB), No. 251, of the BLS Bern-Lötschberg-Simplon Railway."
+RS-033-019,maker,SLM and BBC,,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,von SLM und BBC gelieferten,supplied by SLM and BBC
+RS-033-019,first_built,1944,,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,1944 Inbetriebsetzung,1944 put into service
+RS-033-019,last_built,1954,,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,Die in den Jahren 1944–1954,The [engines supplied] in the years 1944-1954
+RS-033-019,last_built,1955,,,https://de.wikipedia.org/wiki/BLS_Ae_4/4,Wikipedia,von der in den Jahren 1944/45 zunächst zwei Prototypen und bis 1955 sechs weitere Exemplare beschafft wurden,of which first two prototypes were acquired in 1944/45 and six more by 1955
+RS-033-019,number_built,"8 (two prototypes and six more, whole class)",,,https://de.wikipedia.org/wiki/BLS_Ae_4/4,Wikipedia,von der in den Jahren 1944/45 zunächst zwei Prototypen und bis 1955 sechs weitere Exemplare beschafft wurden,of which first two prototypes were acquired in 1944/45 and six more by 1955
+RS-033-019,wheel_arrangement,BB,,,https://sammlung.verkehrshaus.ch/en/collection/item/123408,museum,"Elektrolokomotive Ae 4/4 (BB), Nr. 258, der BLS","Electric locomotive Ae 4/4 (BB), No. 258, of the BLS"
+RS-033-019,track_gauge,1435 mm,mm,,https://sammlung.verkehrshaus.ch/en/collection/item/123408,museum,Spurweite 1435mm,Gauge 1435 mm
+RS-033-019,length,15.6 m,m,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,"15,6 m Länge",15.6 m length
+RS-033-019,weight,80 t (engine),t,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,80 t Gewicht,80 t weight
+RS-033-019,power,2945 kW,kW,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,2945 kW Leistung,2945 kW power
+RS-033-019,top_speed,125 km/h maximum,km/h,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,125 km/h Höchsttempo,125 km/h top speed
+RS-033-019,what_it_pulled,built for express trains,,,https://sammlung.verkehrshaus.ch/en/collection/item/123408,museum,built for express train services,
+RS-033-019,what_it_pulled,later car trains through the Lötschberg,,,https://sammlung.verkehrshaus.ch/en/collection/item/123408,museum,subordinate services such as car transport by train through the Lötschberg,
+RS-033-019,retired,surplus from around 2000,,,https://de.wikipedia.org/wiki/BLS_Ae_4/4,Wikipedia,Ab der Jahrtausendwende wurden die Maschinen überflüssig,From the turn of the millennium the machines became surplus
+RS-033-019,survivors_today,No. 251 kept as a historic engine (copy dated 2025-04-09),,2025,https://de.wikipedia.org/wiki/BLS_Ae_4/4,Wikipedia,Von den drei verbleibenden Einheiten steht Nr. 251 heute als historische Lokomotive zur Verfügung.,"Of the three remaining units, No. 251 is available today as a historic locomotive."
+RS-033-019,survivors_today,one engine in the BLS fleet list (copy dated 2026-12-05),,2026,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae415-ae44-lokomotive,railway company,1 Stückzahl,1 in number
+RS-033-020,name,SBB Re 4/4 I,,,https://sammlung.verkehrshaus.ch/en/collection/item/111799,museum,Electric locomotive Re 4/4 I (BB) No 410,
+RS-033-020,kind,electric,,,https://sammlung.verkehrshaus.ch/en/collection/item/111799,museum,Electric locomotive Re 4/4 I (BB) No 410,
+RS-033-020,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,Their main remit was to run express trains on the east–west rail axis of Switzerland.,
+RS-033-020,railroad,Swiss Federal Railways (SBB),,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,"SBB took possession of two locomotives, 10001",
+RS-033-020,maker,"SLM, BBC, MFO, SAAS",,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,"SLM, BBC, MFO, SAAS",
+RS-033-020,first_built,1946,,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,1946–1948 (1st series),
+RS-033-020,last_built,1951,,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,1949–1951 (2nd Series),
+RS-033-020,number_built,50 (both series),,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,50,
+RS-033-020,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,Bo’Bo’,
+RS-033-020,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,"1,435 mm",
+RS-033-020,length,"14,700 mm (1st series); 14,900 mm (2nd series)",mm,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,"14,700 mm (1st series) 14,900 mm (2nd Series)",
+RS-033-020,weight,"57 t in service, originally 56 t",t,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,57 t 1st series originally 56 t,
+RS-033-020,power,"one-hour: 1,850 kW (1st), 1,900 kW (2nd)",kW,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,"1,850 kW (2,480 PS) (1st series) 1,900 kW (2'520 PS) (2nd Series)",
+RS-033-020,pulling_force,135 kN starting,kN,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,135 kN,
+RS-033-020,top_speed,125 km/h maximum,km/h,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,125 km/h,
+RS-033-020,fuel_or_current,15 kV 16 2/3 Hz AC,,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,"15 kV, 16⅔ Hz",
+RS-033-020,what_it_pulled,express trains on the east-west line,,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,Their main remit was to run express trains on the east–west rail axis of Switzerland.,
+RS-033-020,known_faults,first-series motors prone to failure,,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,"failure-prone until driven by the robust, but slightly slower motors of the 2nd series",
+RS-033-020,retired,1996-1998,,,https://en.wikipedia.org/wiki/SBB_Re_4/4_I,Wikipedia,1996–1998,
+RS-033-020,survivors_today,"No. 10001 repaired and tested (2024 report, copy dated 2026-12-22)",,2024,https://api.sbbhistoric.ch/assets/file/Stiftung/Medien/Gesch%C3%A4ftsberichte/Gesch%C3%A4ftsbericht-2024-SBB-Historic.pdf,museum,Die Re 4/4 I 10001 wurde erfolgreich getestet,Re 4/4 I 10001 was tested successfully
+RS-033-021,name,RhB Ge 4/4 I 601-610,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zehn elektrischen Schnellzugslokomotiven Ge 4/4 601-610,ten electric express locomotives Ge 4/4 601-610
+RS-033-021,kind,electric,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zehn elektrischen Schnellzugslokomotiven Ge 4/4 601-610,ten electric express locomotives Ge 4/4 601-610
+RS-033-021,country,Switzerland,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,"commemorate the names of certain valleys, mountains and mountain ranges in Graubünden.",
+RS-033-021,railroad,Rhaetian Railway (RhB),,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zehn elektrischen Schnellzugslokomotiven Ge 4/4 601-610,ten electric express locomotives Ge 4/4 601-610 (on the Rhaetian Railway's own page)
+RS-033-021,maker,"SLM, BBC and MFO",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,"SLM, BBC and MFO",
+RS-033-021,first_built,1947,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,ab 1947 erfolgten Ablieferung der zehn elektrischen Schnellzugslokomotiven Ge 4/4 601-610,"delivery, from 1947, of the ten electric express locomotives Ge 4/4 601-610"
+RS-033-021,last_built,1953,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,"1947, 1953",
+RS-033-021,number_built,10 (whole class),,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zehn elektrischen Schnellzugslokomotiven Ge 4/4 601-610,ten electric express locomotives Ge 4/4 601-610
+RS-033-021,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,Bo′Bo′,
+RS-033-021,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in)",
+RS-033-021,length,"12,100 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,"12,100 mm (39 ft 8 in)",
+RS-033-021,weight,48 t after rebuilding,t,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,48 tonnes (47.2 long tons; 52.9 short tons),
+RS-033-021,power,"1,180 kW",kW,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,"1,180 kW (1,580 hp)",
+RS-033-021,pulling_force,142 kN,kN,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,"142 kN (31,920 lbf)",
+RS-033-021,top_speed,80 km/h maximum after rebuilding,km/h,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,80 km/h (50 mph),
+RS-033-021,fuel_or_current,11 kV 16.7 Hz AC overhead,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,11 kV 16.7 Hz AC Overhead,
+RS-033-021,what_it_pulled,mainly fast trains,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,primarily in the haulage of fast trains,
+RS-033-021,replaced_by,Ge 6/6 II and Ge 4/4 II,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_I,Wikipedia,The later entry into service of the Ge 6/6 II and the Ge 4/4 II class locomotives led to the cascading of the Ge 4/4 I class into lesser responsibilities.,
+RS-033-022,name,SBB Ae 6/6,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,The Ae 6/6 is a class of heavy electric locomotive used by the Swiss Federal Railways (SBB).,
+RS-033-022,kind,electric,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,The Ae 6/6 is a class of heavy electric locomotive used by the Swiss Federal Railways (SBB).,
+RS-033-022,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,The Ae 6/6 is a class of heavy electric locomotive used by the Swiss Federal Railways (SBB).,
+RS-033-022,railroad,Swiss Federal Railways (SBB),,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,The Ae 6/6 is a class of heavy electric locomotive used by the Swiss Federal Railways (SBB).,
+RS-033-022,maker,"SLM, BBC, MFO",,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,SLM Winterthur BBC Baden MFO Zürich,
+RS-033-022,first_built,1952,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"1952, 1955–1966",
+RS-033-022,last_built,1966,,,https://www.olten.ch/newsarchiv/165816,other site,1955- 1966 (Serienlokomotiven 11403-11520),1955-1966 (series locomotives 11403-11520)
+RS-033-022,number_built,120 (whole class),,,https://www.olten.ch/newsarchiv/165816,other site,eine Serie von ursprünglich 120 Lokomotiven,a series of originally 120 locomotives
+RS-033-022,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,Co′Co′,
+RS-033-022,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-033-022,length,"18,400 mm",mm,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"18,400 mm (60 ft 4+3⁄8 in)",
+RS-033-022,weight,120 t (production engines),t,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,120 tonnes (118.1 long tons; 132.3 short tons),
+RS-033-022,power,"4,300 kW",kW,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"4,300 kW (5,770 hp)",
+RS-033-022,pulling_force,392 kN starting,kN,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"392 kN (88,130 lbf)",
+RS-033-022,pulling_force,221 kN continuous,kN,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"221 kN (49,680 lbf)",
+RS-033-022,top_speed,"125 km/h maximum, later 120 km/h",km/h,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"125 km/h (78 mph), later 120 km/h (75 mph)",
+RS-033-022,fuel_or_current,15 kV 16 2/3 Hz AC overhead,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-033-022,what_it_pulled,heavy freight and passenger trains on the Gotthard line,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,practically all heavy freight and passenger trains on the Gotthard route were hauled by this locomotive,
+RS-033-022,known_faults,prototype bogies: heavy wear,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,heavy rail and wheel flange abrasion,
+RS-033-022,known_faults,no multiple-unit control,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,the lack of multiple unit train control,
+RS-033-022,retired,regular service ended 2013,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,Revenue service stopped in 2013.,
+RS-033-022,replaced_by,Re 6/6,,,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"After the introduction of the Re 6/6 locomotives, most Ae 6/6 were reallocated to services in the Swiss Plateau.",
+RS-033-022,survivors_today,No. 11401 (copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"Ae 6/6 11401 ""Ticino"" is preserved in the Eisenbahn Erlebniswelt in",
+RS-033-022,survivors_today,No. 11402 (copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/SBB_Ae_6/6,Wikipedia,"Ae 6/6 11402 ""Uri"" stationed in",
+RS-033-023,name,RhB Ge 6/6 II,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,The Rhaetian Railway Ge 6/6 II is a class of heavy metre gauge electric locomotives operated by the Rhaetian Railway,
+RS-033-023,kind,electric,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,The Rhaetian Railway Ge 6/6 II is a class of heavy metre gauge electric locomotives operated by the Rhaetian Railway,
+RS-033-023,country,Switzerland,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"(RhB), which is the main railway network in the Canton of Graubünden, Switzerland.",
+RS-033-023,railroad,Rhaetian Railway (RhB),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,The Rhaetian Railway Ge 6/6 II is a class of heavy metre gauge electric locomotives operated by the Rhaetian Railway,
+RS-033-023,maker,"SLM, BBC and MFO",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"SLM, BBC and MFO",
+RS-033-023,first_built,1958,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"1958, 1965",
+RS-033-023,last_built,1965,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"1958, 1965",
+RS-033-023,number_built,7 (whole class),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,7,
+RS-033-023,price_new,"230,000 Swiss francs each (Nos. 701-702)",CHF,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"at a price of 230,000 Swiss francs each",
+RS-033-023,wheel_arrangement,Bo'Bo'Bo',,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,Bo′Bo′Bo′,
+RS-033-023,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in)",
+RS-033-023,length,"14,500 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"14,500 mm (47 ft 7 in)",
+RS-033-023,weight,65 t (engine),t,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,65 tonnes (64.0 long tons; 71.7 short tons),
+RS-033-023,power,"1,764 kW",kW,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"1,764 kW (2,370 hp)",
+RS-033-023,pulling_force,213.9 kN,kN,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"213.9 kN (48,090 lbf)",
+RS-033-023,top_speed,80 km/h maximum,km/h,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,80 km/h (50 mph),
+RS-033-023,fuel_or_current,11 kV 16.7 Hz AC overhead,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,11 kV 16.7 Hz AC Overhead,
+RS-033-023,what_it_pulled,heavy cement trains for power station building,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,Kraftpakete für schwere Zementzüge für den Kraftwerksbau,powerhouses for heavy cement trains for power station building
+RS-033-023,what_it_pulled,mainly goods trains,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,used mainly to haul goods trains,
+RS-033-023,survivors_today,No. 702 on show in Lucerne (copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"exhibited in Verkehrshaus Luzern since March 2023, to be brought back to RhB and restored in original condition",
+RS-033-023,survivors_today,No. 705 stored (copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"out of service, stored at Landquart",
+RS-033-023,survivors_today,No. 707 stored (copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"out of service, stored at Samedan, preserved as future historic locomotive",
+RS-033-023,survivors_today,No. 701 scrapped,,2021,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"scrapped in Chur on February 10, 2021",
+RS-033-023,survivors_today,No. 703 scrapped,,2022,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,scrapped in Chur on June 14. 2022,
+RS-033-023,survivors_today,No. 704 scrapped,,2022,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"scrapped in Chur on July 10, 2022",
+RS-033-023,survivors_today,No. 706 scrapped,,2023,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_6/6_II,Wikipedia,"scrapped in Chur on December 14, 2023",
+RS-033-024,name,BLS Ae 8/8,,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,So erfolgte 1956 die erste Bestellung einer Ae 8/8.,So in 1956 the first order for an Ae 8/8 was placed.
+RS-033-024,kind,electric (model of No. 274),,,https://sammlung.verkehrshaus.ch/en/collection/item/114205,museum,Elektrolokomotive,Electric locomotive
+RS-033-024,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/111828,museum,"Elektrolok Ae 4/4 (BB), Nr. 251, der BLS Bern-Lötschberg-Simplon Bahn.","Electric locomotive Ae 4/4 (BB), No. 251, of the BLS Bern-Lötschberg-Simplon Railway (same railway)"
+RS-033-024,railroad,BLS,,,https://de.wikipedia.org/wiki/BLS_Ae_4/4,Wikipedia,und 1959 als Doppellokomotive BLS Ae 8/8 271,and in 1959 as double locomotive BLS Ae 8/8 271
+RS-033-024,first_built,1959,,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,zwischen 1959 und 1966 in Dienst gestellt,put into service between 1959 and 1966
+RS-033-024,last_built,1966,,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,zwischen 1959 und 1966 in Dienst gestellt,put into service between 1959 and 1966
+RS-033-024,length,30.2 m,m,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,30.2 m Länge,30.2 m length
+RS-033-024,weight,160 t,t,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,160 t Gewicht,160 t weight
+RS-033-024,power,6475 kW,kW,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,6475 kW Leistung,6475 kW power
+RS-033-024,top_speed,125 km/h maximum,km/h,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,125 km/h Höchsttempo,125 km/h top speed
+RS-033-024,what_it_pulled,mainly heavy freight trains,,,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,Das Haupteinsatzgebiet waren schwere Güterzüge,The main use was heavy freight trains
+RS-033-024,survivors_today,two in the BLS list (copy dated 2026-11-01),,2026,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,2 Stückzahl,2 in number
+RS-033-024,survivors_today,No. 273 is meant to run again (copy dated 2026-11-01),,2026,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,Die Nummer 273 soll wieder fahren.,Number 273 is to run again.
+RS-033-024,survivors_today,No. 275 uncertain (copy dated 2026-11-01),,2026,https://www.bls.ch/de/unternehmen/ueber-uns/flotte/flotte-ae485-ae88-lokomotive,railway company,Die Zukunft Nummer 275 ist aufgrund ihres schlechten Zustands ungewiss.,The future of number 275 is uncertain because of its poor condition.
+RS-033-025,name,SBB Re 4/4 II (Re 420),,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,originally and still widely called Re 4/4II,
+RS-033-025,kind,electric,,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,a series of versatile standard gauge electric locomotives of Swiss Federal Railways,
+RS-033-025,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,a series of versatile standard gauge electric locomotives of Swiss Federal Railways,
+RS-033-025,railroad,Swiss Federal Railways (SBB),,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,a series of versatile standard gauge electric locomotives of Swiss Federal Railways,
+RS-033-025,maker,"SLM, BBC, MFO, SAAS",,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,SLM Winterthur BBC Baden MFO Zürich SAAS Geneva,
+RS-033-025,first_built,1964,,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,"They were produced over a period of 21 years, from 1964 to 1985",
+RS-033-025,last_built,1985,,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,"They were produced over a period of 21 years, from 1964 to 1985",
+RS-033-025,number_built,"267 (Re 4/4 II, article text)",,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,The 267 Re 4/4II locomotives were delivered in seven series,
+RS-033-025,number_built,"277 (Re 4/4 II, article table)",,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,277 Re 4/4,
+RS-033-025,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,Bo′Bo′,
+RS-033-025,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,"1,435 mm / 4 ft 8+1⁄2 in standard gauge",
+RS-033-025,length,"15,410 mm over buffers",mm,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,"15,410 mm (50 ft 6+3⁄4 in) over buffers",
+RS-033-025,weight,80-85 t,t,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,80–85 tonnes (79–84 long tons; 88–94 short tons),
+RS-033-025,power,"4,700 kW",kW,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,"4,700 kW (6,300 hp)",
+RS-033-025,pulling_force,255 kN maximum,kN,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,"255 kN (57,000 lbf)",
+RS-033-025,top_speed,140 km/h maximum,km/h,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,140 km/h (87 mph),
+RS-033-025,fuel_or_current,15 kV 16 2/3 Hz AC overhead,,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-033-025,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,the Re 420 was frequently used for passenger services,
+RS-033-025,what_it_pulled,paired with the Re 620,,,https://en.wikipedia.org/wiki/SBB_Re_420,Wikipedia,they are sometimes paired with the six-axle Re 620.,
+RS-033-025,retired,SBB Cargo engines by 2030 (plan of 2025),,2025,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,stellt ihre Altbaulokomotiven Re 620 und Re 420 beschleunigt bis 2030 ausser Dienst,"is retiring its old-type locomotives Re 620 and Re 420 faster, by 2030"
+RS-033-025,replaced_by,Re 494 (planned),,,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,auf die moderne Streckenlokomotive Re 494 (EuroDuFour) von Stadler,to the modern line locomotive Re 494 (EuroDuFour) from Stadler
+RS-033-025,why_replaced,fewer line engines needed from 2027,,,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,deutlich geringeren Bedarf an Streckenloks ab 2027,clearly lower need for line locomotives from 2027
+RS-033-025,why_replaced,end of working life,,,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,das Ende ihrer Lebensdauer erreicht haben,have reached the end of their working life
+RS-033-025,survivors_today,in use at SBB Cargo (copy dated 2026-12-22),,2026,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,"konzentriert sich das Unternehmen auf die Lokomotivtypen Re 420, Re 620 und Vectron Br 193","the company is concentrating on the locomotive types Re 420, Re 620 and Vectron Br 193"
+RS-033-026,name,BLS Re 4/4 (No. 165),,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,Seit 2017 befindet sich die Re 4/4 165 im Bestand der historischen Fahrzeuge der BLS-Stiftung.,Since 2017 Re 4/4 165 has been in the historic vehicle collection of the BLS foundation.
+RS-033-026,kind,electric,,,https://de.wikipedia.org/wiki/BLS_Re_4/4,Wikipedia,ist eine elektrische Universallokomotive der ehemaligen Bern-Lötschberg-Simplon-Bahn (BLS),is an electric all-purpose locomotive of the former Bern-Lötschberg-Simplon Railway (BLS)
+RS-033-026,country,Switzerland,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,Schnellzüge zwischen Bern und Brig,express trains between Bern and Brig
+RS-033-026,railroad,Bern-Lötschberg-Simplon Railway,,,https://de.wikipedia.org/wiki/BLS_Re_4/4,Wikipedia,ist eine elektrische Universallokomotive der ehemaligen Bern-Lötschberg-Simplon-Bahn (BLS),is an electric all-purpose locomotive of the former Bern-Lötschberg-Simplon Railway (BLS)
+RS-033-026,maker,"SLM, developed with BLS",,,https://de.wikipedia.org/wiki/BLS_Re_4/4,Wikipedia,leiteten die BLS und SLM die Neuentwicklung von dieser Reihe ab,BLS and SLM derived the new design from this class
+RS-033-026,first_built,1964,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,zwischen 1964 und 1983 in 35 Exemplaren gebaut wurde,"was built between 1964 and 1983, 35 in all"
+RS-033-026,last_built,1983,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,zwischen 1964 und 1983 in 35 Exemplaren gebaut wurde,"was built between 1964 and 1983, 35 in all"
+RS-033-026,number_built,35 (whole class),,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,zwischen 1964 und 1983 in 35 Exemplaren gebaut wurde,"was built between 1964 and 1983, 35 in all"
+RS-033-026,length,15.47 m from No. 174,m,,https://www.bls.ch/en/unternehmen/ueber-uns/flotte/flotte-re425-lokomotive,railway company,from No. 174: 15.47 m,
+RS-033-026,weight,80.0 t,t,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,"80,0 t Gewicht",80.0 t weight
+RS-033-026,power,4980 kW,kW,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,4980 kW Leistung,4980 kW power
+RS-033-026,pulling_force,226 kN one-hour at 77.5 km/h,kN,,https://de.wikipedia.org/wiki/BLS_Re_4/4,Wikipedia,"226 kN bei 77,5 km/h",226 kN at 77.5 km/h
+RS-033-026,top_speed,140 km/h maximum,km/h,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,140 km/h Höchsttempo,140 km/h top speed
+RS-033-026,what_it_pulled,express trains Bern-Brig,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,Schnellzüge zwischen Bern und Brig,express trains between Bern and Brig
+RS-033-026,what_it_pulled,freight Basel-Domodossola,,,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,Güterzüge von Basel nach Domodossola,freight trains from Basel to Domodossola
+RS-033-026,what_it_pulled,car trains Kandersteg-Goppenstein,,,https://www.bls.ch/en/unternehmen/ueber-uns/flotte/flotte-re425-lokomotive,railway company,pull the BLS car loading trains between Kandersteg and Goppenstein,
+RS-033-026,retired,passenger work ended December 2013,,,https://de.wikipedia.org/wiki/BLS_Re_4/4,Wikipedia,Die Einsätze im Personenverkehr endeten im Dezember 2013.,Use on passenger trains ended in December 2013.
+RS-033-026,survivors_today,No. 165 kept by the BLS foundation (checked 2026-12-24),,2026,https://www.bls.ch/de/historic/historische-fahrzeuge/flotte-re425-165-moutier,railway company,Seit 2017 befindet sich die Re 4/4 165 im Bestand der historischen Fahrzeuge der BLS-Stiftung.,Since 2017 Re 4/4 165 has been in the historic vehicle collection of the BLS foundation.
+RS-033-027,name,SBB Re 6/6 (Re 620),,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"The Re 620, Re 6/6 in the old numbering scheme, are six- axle, electric locomotives of Swiss Federal Railways",
+RS-033-027,kind,electric,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"The Re 620, Re 6/6 in the old numbering scheme, are six- axle, electric locomotives of Swiss Federal Railways",
+RS-033-027,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"The Re 620, Re 6/6 in the old numbering scheme, are six- axle, electric locomotives of Swiss Federal Railways",
+RS-033-027,railroad,Swiss Federal Railways (SBB),,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"The Re 620, Re 6/6 in the old numbering scheme, are six- axle, electric locomotives of Swiss Federal Railways",
+RS-033-027,maker,SLM,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,SLM Winterthur,
+RS-033-027,maker,BBC,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,BBC Baden,
+RS-033-027,maker,SAAS,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,SAAS Geneva,
+RS-033-027,first_built,1972,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"1972, 1975–1980",
+RS-033-027,last_built,1980,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"1972, 1975–1980",
+RS-033-027,number_built,89 (whole class),,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,89,
+RS-033-027,wheel_arrangement,Bo'Bo'Bo',,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,Bo'Bo'Bo',
+RS-033-027,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-033-027,length,"19,310 mm",mm,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"19,310 mm (63 ft 4+1⁄4 in)",
+RS-033-027,weight,120 t,t,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,120 t (118.1 long tons; 132.3 short tons),
+RS-033-027,power,"8,000 kW",kW,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,"10,700 hp (8,000 kW)",
+RS-033-027,pulling_force,395 kN starting,kN,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,395 kN,
+RS-033-027,top_speed,140 km/h maximum,km/h,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,140 km/h (87 mph),
+RS-033-027,fuel_or_current,15 kV 16.7 Hz AC overhead,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,15 kV 16.7 Hz AC Catenary,
+RS-033-027,what_it_pulled,heavy passenger trains over the Gotthard,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,they pull heavy passenger trains over the Gotthard route,
+RS-033-027,what_it_pulled,heavy trains across Switzerland,,,https://en.wikipedia.org/wiki/SBB_Re_620,Wikipedia,they are used all over Switzerland for heavy trains,
+RS-033-027,retired,SBB Cargo by 2030 (plan of 2025),,2025,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,stellt ihre Altbaulokomotiven Re 620 und Re 420 beschleunigt bis 2030 ausser Dienst,"is retiring its old-type locomotives Re 620 and Re 420 faster, by 2030"
+RS-033-027,replaced_by,Re 494 (planned),,,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,auf die moderne Streckenlokomotive Re 494 (EuroDuFour) von Stadler,to the modern line locomotive Re 494 (EuroDuFour) from Stadler
+RS-033-027,why_replaced,fewer line engines needed from 2027,,,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,deutlich geringeren Bedarf an Streckenloks ab 2027,clearly lower need for line locomotives from 2027
+RS-033-027,why_replaced,end of working life,,,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,das Ende ihrer Lebensdauer erreicht haben,have reached the end of their working life
+RS-033-027,survivors_today,in use at SBB Cargo (copy dated 2026-12-22),,2026,https://news.sbb.ch/de/019d7b77-ad1b-767d-a926-f76dd865a92b/rollmaterialstrategie-von-sbb-cargo-schweiz-im-ueberblick,railway company,"konzentriert sich das Unternehmen auf die Lokomotivtypen Re 420, Re 620 und Vectron Br 193","the company is concentrating on the locomotive types Re 420, Re 620 and Vectron Br 193"
+RS-033-028,name,RhB Ge 4/4 II,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,The Rhaetian Railway Ge 4/4 II is a class of metre gauge Bo′Bo′ electric locomotives operated by the Rhaetian Railway,
+RS-033-028,kind,electric,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,The Rhaetian Railway Ge 4/4 II is a class of metre gauge Bo′Bo′ electric locomotives operated by the Rhaetian Railway,
+RS-033-028,country,Switzerland,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"(RhB), which is the main railway network in the Canton of Graubünden, Switzerland.",
+RS-033-028,railroad,Rhaetian Railway (RhB),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,The Rhaetian Railway Ge 4/4 II is a class of metre gauge Bo′Bo′ electric locomotives operated by the Rhaetian Railway,
+RS-033-028,maker,SLM and BBC,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"supplied by Swiss Locomotive and Machine Works (SLM) and Brown, Boveri & Cie (BBC)",
+RS-033-028,first_built,1973,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zwischen 1973 und 1985 (Ablieferung Ge 4/4 II),between 1973 and 1985 (delivery of Ge 4/4 II)
+RS-033-028,last_built,1985,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zwischen 1973 und 1985 (Ablieferung Ge 4/4 II),between 1973 and 1985 (delivery of Ge 4/4 II)
+RS-033-028,number_built,23 (whole class),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"The 23 Ge 4/4 II locomotives, numbered 611 to 633, were placed in service in 1973 (first series) and 1984",
+RS-033-028,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,Bo′Bo′,
+RS-033-028,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in)",
+RS-033-028,length,"12,960 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"12,960 mm (42 ft 6 in)",
+RS-033-028,weight,50 t,t,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,weigh 50 tonnes (49 long tons; 55 short tons),
+RS-033-028,power,"1,700 kW at 52 km/h",kW,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"Their power output is 1,700 kilowatts (2,300 hp) at 52 kilometres per hour (32 mph)",
+RS-033-028,pulling_force,179 kN,kN,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"179 kN (40,240 lbf)",
+RS-033-028,top_speed,90 km/h maximum,km/h,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,90 km/h (56 mph),
+RS-033-028,fuel_or_current,11 kV 16.7 Hz AC overhead,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,11 kV 16.7 Hz AC Overhead,
+RS-033-028,what_it_pulled,passenger and freight trains,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,at the head of both passenger trains and freight trains,
+RS-033-029,name,HGe 4/4 II,,,https://sammlung.verkehrshaus.ch/en/collection/item/133235,museum,"Präzisionsmodell der Elektrolok HGe 4/4 II, Nr. 103, der FO Furka-Oberalp Bahn.","Precision model of the electric locomotive HGe 4/4 II, No. 103, of the Furka-Oberalp Railway."
+RS-033-029,kind,electric,,,https://sammlung.verkehrshaus.ch/en/collection/item/133235,museum,"Präzisionsmodell der Elektrolok HGe 4/4 II, Nr. 103, der FO Furka-Oberalp Bahn.","Precision model of the electric locomotive HGe 4/4 II, No. 103, of the Furka-Oberalp Railway."
+RS-033-029,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/133235,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the original"
+RS-033-029,railroad,SBB,,,https://sammlung.verkehrshaus.ch/en/collection/item/133235,museum,"SBB CFF FFS Schweizerische Bundesbahnen (1902), Betreiber/in Vorbild","SBB CFF FFS Swiss Federal Railways (1902), operator of the original"
+RS-033-029,railroad,FO,,,https://sammlung.verkehrshaus.ch/en/collection/item/133235,museum,"FO Furka-Oberalp-Bahn (1925 - 2002), Betreiber/in Vorbild","FO Furka-Oberalp Railway (1925-2002), operator of the original"
+RS-033-029,railroad,BVZ,,,https://sammlung.verkehrshaus.ch/en/collection/item/133235,museum,"BVZ Brig-Visp-Zermatt-Bahn (BVZ Zermatt-Bahn) (1961 - 2003), Betreiber/in Vorbild","BVZ Brig-Visp-Zermatt Railway (1961-2003), operator of the original"
+RS-033-029,maker,"SLM, BBC / ABB",,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,"SLM, BBC / ABB",
+RS-033-029,first_built,1985 (first run),,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,1985,
+RS-033-029,number_built,21 (5 prototypes and 16 series engines),,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,Prototype: 5 Series production: 16,
+RS-033-029,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,Bo′Bo′,
+RS-033-029,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in)",
+RS-033-029,length,"14,800 mm (SBB version)",mm,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,"14,800 mm (48 ft 7 in)",
+RS-033-029,weight,63 t (SBB version),t,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,"63 tonnes (138,900 lb)",
+RS-033-029,power,"1,932 kW",kW,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,"1,932 kW (2,590 hp)",
+RS-033-029,pulling_force,230 kN by adhesion,kN,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,"230 kN (51,710 lbf)",
+RS-033-029,pulling_force,280 kN on the rack,kN,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,"280 kN (62,950 lbf)",
+RS-033-029,top_speed,100 km/h by adhesion,km/h,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,100 km/h (62 mph),
+RS-033-029,top_speed,40 km/h on the rack,km/h,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,40 km/h (25 mph),
+RS-033-029,fuel_or_current,15 kV 16.7 Hz AC (SBB version),,,https://en.wikipedia.org/wiki/HGe_4/4_II,Wikipedia,15 kV 16.7 Hz AC,
+RS-033-030,name,SBB Re 450,,,https://railcolornews.com/2017/07/15/ch-the-lion-project-modernization-sbb-re450-locomotives-completed/,magazine,the very last of 115 Re450 series locomotives,
+RS-033-030,kind,electric,,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,15 kV 16+2⁄3 Hz AC (nominal) from overhead catenary,
+RS-033-030,country,Switzerland,,,https://railcolornews.com/2017/07/15/ch-the-lion-project-modernization-sbb-re450-locomotives-completed/,magazine,used for S-Bahn services in and around Zurich,
+RS-033-030,railroad,SBB,,,https://railcolornews.com/2017/07/15/ch-the-lion-project-modernization-sbb-re450-locomotives-completed/,magazine,"After seven years, SBB's Yverdon-les-Bains works have completed the modernization",
+RS-033-030,maker,"SLM, ABB, SIG",,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,"SLM, ABB, SIG",
+RS-033-030,first_built,1989,,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,1989–1997,
+RS-033-030,last_built,1997,,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,1989–1997,
+RS-033-030,number_built,115 (whole class),,,https://railcolornews.com/2017/07/15/ch-the-lion-project-modernization-sbb-re450-locomotives-completed/,magazine,the very last of 115 Re450 series locomotives,
+RS-033-030,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,Bo′Bo′,
+RS-033-030,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,"1,435 mm / 4 ft 8+1⁄2 in standard gauge",
+RS-033-030,length,18.4 m,m,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,18.4 m (60 ft 4 in),
+RS-033-030,weight,74 t,t,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,74 tonnes (72.8 long tons; 81.6 short tons),
+RS-033-030,top_speed,130 km/h maximum,km/h,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,130 km/h (81 mph),
+RS-033-030,fuel_or_current,15 kV 16 2/3 Hz AC overhead,,,https://en.wikipedia.org/wiki/SBB_Re_450,Wikipedia,15 kV 16+2⁄3 Hz AC (nominal) from overhead catenary,
+RS-033-030,what_it_pulled,Zürich S-Bahn trains,,,https://railcolornews.com/2017/07/15/ch-the-lion-project-modernization-sbb-re450-locomotives-completed/,magazine,used for S-Bahn services in and around Zurich,
+RS-033-030,survivors_today,all 115 modernised (July 2017),,2017,https://railcolornews.com/2017/07/15/ch-the-lion-project-modernization-sbb-re450-locomotives-completed/,magazine,the very last of 115 Re450 series locomotives,
+RS-033-031,name,SBB Re 460 (Lok 2000),,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,popularly known as the Lok 2000,
+RS-033-031,kind,electric,,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,Elektrolokomotive,Electric locomotive
+RS-033-031,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,SBB CFF FFS Schweizerische Bundesbahnen (1902),SBB CFF FFS Swiss Federal Railways (1902)
+RS-033-031,railroad,Swiss Federal Railways (SBB),,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,SBB CFF FFS Schweizerische Bundesbahnen (1902),SBB CFF FFS Swiss Federal Railways (1902)
+RS-033-031,maker,SLM,,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998),SLM Swiss Locomotive and Machine Works (1871-1998)
+RS-033-031,maker,ABB,,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,ABB Asea Brown Boveri AG (1988),
+RS-033-031,designer,Pininfarina (styling),,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,Pininfarina,
+RS-033-031,first_built,1991,,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,zwischen 1991 und 1995 in Verkehr gesetzt,put into service between 1991 and 1995
+RS-033-031,last_built,1996,,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,1991–1996,
+RS-033-031,last_built,1995,,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,zwischen 1991 und 1995 in Verkehr gesetzt,put into service between 1991 and 1995
+RS-033-031,number_built,119 (SBB class),,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,All 119 Re 460 locomotives had been converted by November 2022.,
+RS-033-031,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,Bo′Bo′,
+RS-033-031,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-033-031,length,18.5 m over buffers,m,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,Länge über Puffer 18.5 m,length over buffers 18.5 m
+RS-033-031,weight,84 t (empty),t,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,Gewicht Tara 84 t,tare weight 84 t
+RS-033-031,power,"6,100 kW maximum at the wheel",kW,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,maximale Leistung am Rad von 6'100kW,"maximum power at the wheel of 6,100 kW"
+RS-033-031,pulling_force,275 kN,kN,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,Zugkraft 275 kN,tractive force 275 kN
+RS-033-031,top_speed,230 km/h maximum,km/h,,https://sammlung.verkehrshaus.ch/de/collection/item/115641/,museum,Höchstgeschwindigkeit von 230 km/h,top speed of 230 km/h
+RS-033-031,top_speed,200 km/h maximum,km/h,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,200 km/h (124 mph),
+RS-033-031,fuel_or_current,15 kV 16 2/3 Hz AC overhead,,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
+RS-033-031,what_it_pulled,long-distance passenger trains,,,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,used only for hauling long-distance passenger trains,
+RS-033-031,survivors_today,all 119 modernised (November 2022; copy dated 2026-12-21),,2022,https://en.wikipedia.org/wiki/SBB_Re_460,Wikipedia,All 119 Re 460 locomotives had been converted by November 2022.,
+RS-033-032,name,RhB Ge 4/4 III,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"The Rhaetian Railway Ge 4/4 III is a class of metre gauge Bo′Bo′ electric locomotives of the Rhaetian Railway (RhB),",
+RS-033-032,kind,electric,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"The Rhaetian Railway Ge 4/4 III is a class of metre gauge Bo′Bo′ electric locomotives of the Rhaetian Railway (RhB),",
+RS-033-032,country,Switzerland,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_II,Wikipedia,"(RhB), which is the main railway network in the Canton of Graubünden, Switzerland.",
+RS-033-032,railroad,Rhaetian Railway (RhB),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"The Rhaetian Railway Ge 4/4 III is a class of metre gauge Bo′Bo′ electric locomotives of the Rhaetian Railway (RhB),",
+RS-033-032,maker,"SLM / ABB, Adtranz",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"SLM / ABB, Adtranz",
+RS-033-032,first_built,1993,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zwischen 1993 und 1999 (Ablieferung Ge 4/4 III),between 1993 and 1999 (delivery of Ge 4/4 III)
+RS-033-032,last_built,1999,,,https://www.rhb.ch/en/aktuelles/blog/namensgebung-lokomotiven/,railway company,zwischen 1993 und 1999 (Ablieferung Ge 4/4 III),between 1993 and 1999 (delivery of Ge 4/4 III)
+RS-033-032,number_built,12 (Rhaetian Railway engines),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,12,
+RS-033-032,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,Bo′Bo′,
+RS-033-032,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in) metre gauge",
+RS-033-032,length,"16,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"16,000 mm (52 ft 6 in)",
+RS-033-032,weight,60 t (table),t,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,60 tonnes (59.1 long tons; 66.1 short tons),
+RS-033-032,weight,62 t (text),t,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,62 tonnes (61 long tons; 68 short tons),
+RS-033-032,power,"3,100 kW",kW,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"3,100 kW (4,160 hp)",
+RS-033-032,power,"2,400 kW at 80 km/h",kW,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"2,400 kilowatts (3,200 hp) at 80 kilometres per hour",
+RS-033-032,pulling_force,200 kN,kN,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"200 kN (44,960 lbf)",
+RS-033-032,top_speed,100 km/h maximum,km/h,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,100 km/h (62 mph),
+RS-033-032,fuel_or_current,11 kV 16.7 Hz AC overhead,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,11 kV 16.7 Hz AC Overhead,
+RS-033-032,what_it_pulled,Albula line trains,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,"The Ge 4/4 IIIs are now found at the head of almost all of the train sets on the Albula Railway,",
+RS-033-032,what_it_pulled,car trains through the Vereina Tunnel,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,they are the only locomotives used to haul car trains through the Vereina Tunnel.,
+RS-033-032,survivors_today,all still in service (copy dated 2026-12-21),,2026,https://en.wikipedia.org/wiki/Rhaetian_Railway_Ge_4/4_III,Wikipedia,All still in service,
