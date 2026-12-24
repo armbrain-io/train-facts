@@ -1892,6 +1892,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, 1889, University of Arizona, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:OldMain_UofA_1889.jpg>
   - Saved as: files/196-024-P1 (stories 196-024)
+- **Crewe Heritage Centre - geograph.org.uk - 4570696.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: N Chadwick
+  - Credit line: N Chadwick, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Crewe_Heritage_Centre_-_geograph.org.uk_-_4570696.jpg>
+  - Saved as: files/196-029-P1 (stories 196-029)
+- **C4 Amberley Working Museum Mid Summer Steam 10I06I2017.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: PeterSkuce
+  - Credit line: PeterSkuce, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:C4_Amberley_Working_Museum_Mid_Summer_Steam_10I06I2017.jpg>
+  - Saved as: files/196-037-P1 (stories 196-037)
 - **Bird's eye view of the city of Little Rock, the capitol of Arkansas 1871. LOC 73693338.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4280,6 +4292,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Adolphe Maugendre, Musée Carnavalet, G.52944, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Embarcad%C3%A8re_du_Chemin_de_Fer_de_l%27Est_%C3%A0_Paris,_G.52944.jpg>
   - Saved as: files/40-030-P1 (stories 40-030)
+- **Caillebotte-PontdeL'Europe-Geneva.jpg**
+  - License: Public domain
+  - Rights holder: Gustave Caillebotte
+  - Credit line: Gustave Caillebotte, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Caillebotte-PontdeL'Europe-Geneva.jpg>
+  - Saved as: files/40-036-P1 (stories 40-036)
 - **Gare du Nord, place Napoléon III, façade principale, 10ème arrondissement, Paris. PH9183.jpg**
   - License: CC0 1.0
   - Rights holder: None (public domain)
@@ -4298,6 +4316,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Cramos, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Lagu%C3%A9pie_par_Cramos.JPG>
   - Saved as: files/41-018-P1 (stories 41-018)
+- **Ligne de Plaisir - Grignon à Épône - Mézières - Beynes (78).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Parisdreux
+  - Credit line: Parisdreux, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ligne_de_Plaisir_-_Grignon_à_Épône_-_Mézières_-_Beynes_(78).jpg>
+  - Saved as: files/41-037-P1 (stories 41-037)
+- **Gare de Plaisir - Grignon 07.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Geralix
+  - Credit line: Geralix, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Plaisir_-_Grignon_07.jpg>
+  - Saved as: files/41-037-P2 (stories 41-037)
 - **Amsterdam Sloterdijk Thalys PBA 4534 als THA 9352 naar Paris Nord (20821074945).jpg**
   - License: CC BY 2.0
   - Rights holder: Rob Dammers
@@ -4400,6 +4430,78 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Robot8A, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Frontal_antigua_estaci%C3%B3n_de_Atocha.jpg>
   - Saved as: files/49-027-P1 (stories 49-027)
+- **Pferdeeisenbahn Budweis Linz Waechterhaus 39.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dralon
+  - Credit line: Dralon, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pferdeeisenbahn_Budweis_Linz_Waechterhaus_39.jpg>
+  - Saved as: files/50-001-P1 (stories 50-001)
+- **Linz Suedbahnhof der Pferdeeisenbahn 2003-05-08 3406.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Dralon
+  - Credit line: Dralon, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Linz_Suedbahnhof_der_Pferdeeisenbahn_2003-05-08_3406.jpg>
+  - Saved as: files/50-001-P2 (stories 50-001, 50-002)
+- **Gänserndorf-Bf-01.jpg**
+  - License: Public domain
+  - Rights holder: Priwo
+  - Credit line: Priwo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gänserndorf-Bf-01.jpg>
+  - Saved as: files/50-008-P1 (stories 50-008)
+- **Bf Gänserndorf 13.jpg**
+  - License: Public domain
+  - Rights holder: Priwo
+  - Credit line: Priwo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bf_Gänserndorf_13.jpg>
+  - Saved as: files/50-008-P2 (stories 50-008)
+- **Dürnkrut-Bahnhof-10.JPG**
+  - License: Public domain
+  - Rights holder: Priwo
+  - Credit line: Priwo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dürnkrut-Bahnhof-10.JPG>
+  - Saved as: files/50-010-P1 (stories 50-010)
+- **Hohenau-Bf-09.jpg**
+  - License: Public domain
+  - Rights holder: Priwo
+  - Credit line: Priwo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hohenau-Bf-09.jpg>
+  - Saved as: files/50-011-P1 (stories 50-011)
+- **Gloggnitz-Bf-02.jpg**
+  - License: Public domain
+  - Rights holder: Priwo
+  - Credit line: Priwo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gloggnitz-Bf-02.jpg>
+  - Saved as: files/50-013-P1 (stories 50-013)
+- **21 05 19 Graz RalfR DJI 0003.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 1.0 fi
+  - Rights holder: Ralf Roletschek
+  - Credit line: Ralf Roletschek, CC BY-SA 1.0 fi, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:21_05_19_Graz_RalfR_DJI_0003.jpg>
+  - Saved as: files/50-014-P1 (stories 50-014)
+- **Breitenstein - Semmeringbahn, Viadukt Kalte Rinne.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: C.Stadler/Bwag
+  - Credit line: C.Stadler/Bwag, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Breitenstein_-_Semmeringbahn,_Viadukt_Kalte_Rinne.JPG>
+  - Saved as: files/50-023-P1 (stories 50-023)
+- **Bahnhof der Kaiserin-Elisabeth-Bahn - Linz.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_der_Kaiserin-Elisabeth-Bahn_-_Linz.jpg>
+  - Saved as: files/50-024-P1 (stories 50-024)
+- **Rottmann nach Pezolt Salzburg Bahnhof 1860.jpg**
+  - License: Public domain
+  - Rights holder: Leopold Rottmann after Georg Pezolt
+  - Credit line: Leopold Rottmann after Georg Pezolt, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rottmann_nach_Pezolt_Salzburg_Bahnhof_1860.jpg>
+  - Saved as: files/50-025-P1 (stories 50-025)
+- **Salzburg Hauptbahnhof (20190623 170409).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Simon Legner
+  - Credit line: Simon Legner, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Salzburg_Hauptbahnhof_(20190623_170409).jpg>
+  - Saved as: files/50-025-P2 (stories 50-025)
 - **Wien Nordbahnhof Hofwartesaal.jpg**
   - License: Public domain
   - Rights holder: None (public domain)

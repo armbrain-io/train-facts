@@ -360,6 +360,8 @@ id,result,searched,checked_on
 196-022,found,Wikimedia Commons: Clarkdale Arizona Verde Canyon Railroad,2026-12-24
 196-024,found,Wikimedia Commons: Tucson street railway; University of Arizona Old Main,2026-12-24
 196-028,"searched, none found",Wikimedia Commons: Roosevelt Mackenzie King Ogdensburg 1940; Ogdensburg New York railroad station; Ogdensburg New York postcard (Ogdensburg Station.jpg is in New Jersey),2026-12-24
+196-029,found,Commons: Crewe Heritage Centre,2026-12-24
+196-037,found,en.wikipedia Amberley Museum Railway; Commons file page,2026-12-24
 20-001,found,Wikimedia Commons: Little Rock 1871 view,2026-12-24
 20-003,found,Wikimedia Commons: Little Rock 1871 view,2026-12-24
 20-005,found,Wikimedia Commons: Baring Cross bridge; Little Rock 1871 view,2026-12-24
@@ -645,9 +647,11 @@ id,result,searched,checked_on
 40-023,found,Commons: Gare du Nord Paris Hittorff 1864; nouvelle gare du Nord 1865,2026-12-24
 40-029,found,Commons: Paris embarcadère chemin de fer de Strasbourg,2026-12-24
 40-030,found,Wikimedia Commons: embarcadère Strasbourg Paris gare de l'Est 1850,2026-12-23
+40-036,found,fr.wikipedia Pont de l'Europe; Commons file page,2026-12-24
 41-006,found,Wikimedia Commons: Paris Gare du Nord façade,2026-12-23
 41-007,found,Wikimedia Commons: Orient Express 1883,2026-12-23
 41-018,found,Wikimedia Commons: Laguépie gare,2026-12-23
+41-037,found,fr.wikipedia line article; Commons file pages,2026-12-24
 42-005,found,Wikimedia Commons: Skarlatos Stone Sadler Thalys; Thalys train 2015,2026-12-23
 42-026,found,Wikimedia Commons: Deschanel 1920 train Montargis; Deschanel train présidentiel; gare Montargis,2026-12-23
 43-001,found,Wikimedia Commons: Avenwedde; Kronprinz Friedrich Wilhelm Avenwedde 1851,2026-12-22
@@ -672,7 +676,17 @@ id,result,searched,checked_on
 49-016,"searched, none found",Wikimedia Commons: reina Victoria Eugenia 1931 exilio tren Escorial; estación ferrocarril El Escorial; El Escorial estación tren,2026-12-23
 49-020,found,Wikimedia Commons: Hendaye Franco Hitler 1940; gare d'Hendaye,2026-12-23
 49-027,found,Wikimedia Commons: estación Atocha Madrid antigua,2026-12-23
+50-001,found,Commons: Pferdeeisenbahn Linz,2026-12-24
+50-002,found,Commons: Pferdeeisenbahn Linz,2026-12-24
+50-008,found,Commons: Bahnhof Gänserndorf Nordbahn,2026-12-24
+50-010,found,Commons: Bahnhof Dürnkrut,2026-12-24
+50-011,found,Commons: Hohenau an der March Bahnhof,2026-12-24
+50-013,found,de.wikipedia Bahnhof Gloggnitz; Commons file page,2026-12-24
+50-014,found,de.wikipedia Graz Hauptbahnhof; Commons file page,2026-12-24
 50-022,found,Wikimedia Commons: Semmeringbahn 1854,2026-12-23
+50-023,found,Commons: Semmeringbahn 1854; de.wikipedia Semmeringbahn,2026-12-24
+50-024,found,Commons: Kaiserin Elisabeth-Bahn Bahnhof,2026-12-24
+50-025,found,Commons: Kaiserin Elisabeth-Bahn Bahnhof,2026-12-24
 50-029,found,Wikimedia Commons: Nordbahnhof Wien Nordbahn,2026-12-23
 51-001,found,Wikimedia Commons: Kopfstetten Bahnhof,2026-12-23
 52-001,found,Wikimedia Commons: Warmond spoorbrug; station Warmond,2026-12-22
