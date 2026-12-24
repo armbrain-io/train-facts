@@ -20,7 +20,7 @@
 - Madrid pay: day pay divided by eight gives the printed hourly pay in the rows used that print both, within the printed cents.
 - Coal, charcoal and wheat: the printed percentage rises follow from the first and last months. Food prices: the printed indexes follow from the 1909-1914 averages.
 - Gazeta: the printed difference equals 1918 less 1917 for the seven lines used. It does not for Companhia Nacional, Madrid-Caceres-Portugal and Lorca a Baza, so they are left out.
-- Gazeta: the averages per kilometer of Sul e Sueste do not follow from its totals and length; not used. The closing day of Porto a Povoa is printed as "31 Setembro".
+- Gazeta: the averages per kilometer of Sul e Sueste do not follow from its totals and length; not used. The closing day of Porto a Povoa is printed as "31 Setembro". The 1918 average of Norte is printed as 49.001; the total and length give about 49.011.
 
 ## Not used or not reached
 - Yearbook 1972 railway tables: the numbers tried (183649, 183654) opened other chapters. Yearbook 1980 and the 1858-1867 yearbooks: the menus did not give the table numbers. All in leads-106.csv.
@@ -30,3 +30,6 @@
 
 ## Gaps
 - Nothing for 1855-1867 or 1960-1997, no fares or freight rates, and only part-year receipts for Portugal.
+
+## After the check
+- 66 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
