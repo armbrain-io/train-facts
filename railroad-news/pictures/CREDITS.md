@@ -644,12 +644,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: محمد عبد الله العربي, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:%D9%82%D8%B7%D8%A7%D8%B1_1091_%D8%A8%D9%85%D8%AD%D8%B7%D8%A9_%D9%82%D8%B7%D8%A7%D8%B1_%D8%BA%D9%84%D9%8A%D8%B2%D8%A7%D9%86_(%D8%AE%D8%B7_%D8%BA%D9%84%D9%8A%D8%B2%D8%A7%D9%86_-_%D9%88%D9%87%D8%B1%D8%A7%D9%86).jpg>
   - Saved as: files/131-013-P1 (stories 131-013)
+- **Tarkwa Railway, Ghana.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Enock4seth
+  - Credit line: Enock4seth, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tarkwa_Railway,_Ghana.jpg>
+  - Saved as: files/132-012-P1 (stories 132-012)
+- **Cargo Ships at Sekondi-Takoradi Harbour (Takoradi Harbour).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Kees Torn
+  - Credit line: Kees Torn, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cargo_Ships_at_Sekondi-Takoradi_Harbour_(Takoradi_Harbour).jpg>
+  - Saved as: files/132-013-P1 (stories 132-013)
 - **Freetown Railway Museum.jpg**
   - License: Public domain
   - Rights holder: Davidbstanley (released to the public domain)
   - Credit line: Davidbstanley, Wikivoyage, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Freetown_Railway_Museum.jpg>
   - Saved as: files/132-015-P1 (stories 132-015)
+- **Chemin de fer Dakar-Saint-Louis-1889.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Edouard Riou, New York Public Library, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chemin_de_fer_Dakar-Saint-Louis-1889.jpg>
+  - Saved as: files/133-002-P1 (stories 133-002)
 - **Dakar-Gare.JPG**
   - License: Public domain
   - Rights holder: Ji-Elle (released to the public domain)
@@ -686,6 +704,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L. Gérard, contemporary postcard, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dire_Dawa_railway_station_under_construction_1902.jpg>
   - Saved as: files/134-011-P1 (stories 134-011)
+- **PikiWiki Israel 52010 old jerusalem railway station.jpg**
+  - License: CC BY 2.5
+  - Rights holder: Shaula Haitner, Pikiwiki Israel
+  - Credit line: Shaula Haitner, Pikiwiki Israel, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_52010_old_jerusalem_railway_station.jpg>
+  - Saved as: files/137-015-P1 (stories 137-015, 77-004)
+- **Reza Shah train.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, printed in Iran Today, 1960, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Reza_Shah_train.jpg>
+  - Saved as: files/138-002-P1 (stories 138-002)
 - **Polgahawela Railway Station.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Lanil T Marasinghe
@@ -722,6 +752,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: KITLV 19391, Leiden University Libraries, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Spoortunnel_van_de_Staatsspoorwegen_bij_halte_Lampegan_tussen_Soekaboemi_en_Tjiandjoer,_KITLV_19391.tiff>
   - Saved as: files/143-009-P2 (stories 143-009)
+- **1888 Russians Asia Tekke Geok Tepe Dushak Railway War.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: The Graphic, 22 September 1888, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1888_Russians_Asia_Tekke_Geok_Tepe_Dushak_Railway_War.jpg>
+  - Saved as: files/144-003-P1 (stories 144-003)
+- **Vladivostok-Csesarevich-Nicholas-Triumphal-Arch.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown Russian photographer, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vladivostok-Csesarevich-Nicholas-Triumphal-Arch.jpg>
+  - Saved as: files/144-004-P1 (stories 144-004)
+- **Gare de Tachkent, photographiée en 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Emile Muller, Société de Géographie, BnF/Gallica, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Tachkent,_photographi%C3%A9e_en_1899.jpg>
+  - Saved as: files/144-005-P1 (stories 144-005)
+- **Turkmen-Rail-employees-new-Turkmenabat-Amu-Darya-railroad-bridge.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Allan Mustard
+  - Credit line: Allan Mustard, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Turkmen-Rail-employees-new-Turkmenabat-Amu-Darya-railroad-bridge.jpg>
+  - Saved as: files/144-006-P1 (stories 144-006)
+- **The Ceremonial Opening of the Tzarskoye Selo Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: F. Martens, Russian Museum, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Ceremonial_Opening_of_the_Tzarskoye_Selo_Railway.jpg>
+  - Saved as: files/145-002-P1 (stories 145-002)
 - **Bernstorff Slot set fra Fortunen 1860.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -740,6 +800,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hjart, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Lilleb%C3%A6ltsbroen_fra_1935_med_tog_2022.jpg>
   - Saved as: files/147-006-P2 (stories 147-006)
+- **Invercargill - Bluff mixed approaching Clifton (possibly leaving Greenhills).jpg**
+  - License: CC BY 2.0
+  - Rights holder: J.G. Duncan, Archives New Zealand
+  - Credit line: J.G. Duncan, Archives New Zealand, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Invercargill_-_Bluff_mixed_approaching_Clifton_(possibly_leaving_Greenhills).jpg>
+  - Saved as: files/148-002-P1 (stories 148-002)
 - **De Witt Clinton (Howden, Boys' Book of Locomotives, 1907).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -800,6 +866,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Illustrated News (New York), 27 August 1853, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Scene_of_the_late_disaster_on_the_Providence_and_Worcester_R.R._-_IN_(NY)_1853.jpg>
   - Saved as: files/15-010-P2 (stories 15-010)
+- **Keifu Railways routemap (1903).webp**
+  - License: CC0 1.0
+  - Rights holder: None (CC0)
+  - Credit line: 木下立安, 帝国鉄道要鑑, 1903, CC0 1.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Keifu_Railways_routemap_(1903).webp>
+  - Saved as: files/150-010-P1 (stories 150-010)
+- **Chinnampo 1900s.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chinnampo_1900s.jpg>
+  - Saved as: files/150-013-P1 (stories 150-013)
+- **Opening ceremony of Gyeongin Line, 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, presumably Japanese press, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Opening_ceremony_of_Gyeongin_Line,_1899.jpg>
+  - Saved as: files/150-014-P1 (stories 150-014)
 - **1882 Spuyten Duyvil train wreck contemporary illustration.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2204,12 +2288,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Gyr200, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nusantara-Explorer_at_Bandung_Station.jpg>
   - Saved as: files/76-035-P1 (stories 76-035)
-- **PikiWiki Israel 52010 old jerusalem railway station.jpg**
-  - License: CC BY 2.5
-  - Rights holder: Shaula Haitner Pikiwiki Israel
-  - Credit line: Shaula Haitner Pikiwiki Israel, CC BY 2.5, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_52010_old_jerusalem_railway_station.jpg>
-  - Saved as: files/77-004-P1 (stories 77-004)
 - **Jerusalem Railway Station2.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
