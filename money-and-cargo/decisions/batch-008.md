@@ -31,3 +31,10 @@
 - The 1918 St. Louis to New York figure is a rate in force from June 25, 1918, in a table titled average rates. It stays `average` because this edition does not call it published.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Third check (tighter quote rules)
+
+- Every cited page was opened again and every amount matched. No row was removed.
+- `rate_kind` is now empty for the three revenue-per-ton-mile rows: the page does not call them published, paid or average.
+- The 1917 national account counts only roads earning $1,000,000 or more, so it is no longer named "all US railroads". The 1916 one leaves out switching and terminal companies.
+- The Burlington, Quincy Omaha and New Haven tables print no $ sign. Their currency rests on the front page, which says cents were dropped and results may vary "a dollar".
