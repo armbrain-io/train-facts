@@ -22,6 +22,6 @@
 
 - No full Union Pacific or Central Pacific accounts, no Crofutt fare table, no hotel or board prices, no bread, no rails or ties by unit price.
 - mass.gov "1868 annual report" is the state auditor's, not the railroad returns. The Union Pacific report found covers 1870 only. Two 1869 issues of the Commercial and Financial Chronicle did not load in WebFetch and were not opened in the browser. University of Wisconsin pages refused the reader.
-- The Pennsylvania Railroad's 1869 passengers and tons are readable lower on the 1870 newspaper page (add ?n=4#page=1&zoom=200,50,1000 to the link). They are not in the records yet; see leads.
+- The Pennsylvania Railroad's 1869 passengers and tons were added in the recheck. They are lower on the same 1870 newspaper page (add ?n=4#page=1&zoom=200,50,1000 to the link).
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
