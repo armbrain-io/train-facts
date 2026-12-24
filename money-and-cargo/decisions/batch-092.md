@@ -11,3 +11,6 @@
 - Skipped: zobodat.at (article on Cuban railways with receipts for 1850 and 1851) showed a bot check in the browser; it was left alone and nothing from it was used.
 - One word search on archive.org was turned away by the page fetcher's own limit, not by the site; it was not repeated.
 - Gaps: no new pay by job for British or Irish railway drivers, guards and porters, and nothing new for the Netherlands, Austria, Italy or Canada. No new rail prices.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
