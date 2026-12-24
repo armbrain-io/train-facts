@@ -16,3 +16,6 @@
 - The money check in tools/build.py did not know "libra" and "sucre". The files were built with those two words added in a wrapper outside the repo; the tool itself is unchanged.
 - Skipped: no site refused the browser. The page fetcher could not reach one archive.org server (Bolivia book) and the word search failed for the 1894 Ecuador handbook; both are in the leads file. HathiTrust links found in catalogs were not opened.
 - Gaps: nothing before 1890, nothing after 1971, no Peru after 1931, no Ecuador after 1917, no train crew or laborer wages, and no cocoa, nitrate or tin rows. The two wage rows are senior posts paid by the government.
+
+## After the check
+- 100 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
