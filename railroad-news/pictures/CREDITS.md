@@ -3356,6 +3356,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Nigel Thompson / The former Sheffield & Rotherham Railway / CC BY-SA 2.0
   - Page: <https://commons.wikimedia.org/wiki/File:The_former_Sheffield_%5E_Rotherham_Railway_-_geograph.org.uk_-_4820162.jpg>
   - Saved as: files/31-010-P1 (stories 31-010)
+- **View through the arches of the Wharncliffe Viaduct - geograph.org.uk - 1230957.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: J Taylor
+  - Credit line: J Taylor, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_through_the_arches_of_the_Wharncliffe_Viaduct_-_geograph.org.uk_-_1230957.jpg>
+  - Saved as: files/31-012-P1 (stories 31-012)
+- **Hanwell 1st railway station, Greater London (geograph 6940197).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hanwell_1st_railway_station,_Greater_London_(geograph_6940197).jpg>
+  - Saved as: files/31-012-P2 (stories 31-012)
+- **John Cooke Bourne - Watford Tunnel - Pic 1990 7214.jpg**
+  - License: Public domain
+  - Rights holder: John Cooke Bourne (Science Museum Group)
+  - Credit line: John Cooke Bourne (Science Museum Group), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:John_Cooke_Bourne_-_Watford_Tunnel_-_Pic_1990_7214.jpg>
+  - Saved as: files/31-016-P1 (stories 31-016)
+- **View of the Birmingham Station, 1837.jpg**
+  - License: Public domain
+  - Rights holder: John Cooke Bourne
+  - Credit line: John Cooke Bourne, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_the_Birmingham_Station,_1837.jpg>
+  - Saved as: files/31-019-P1 (stories 31-019)
+- **Interior of the Kilsby Tunnel, 1837.jpg**
+  - License: Public domain
+  - Rights holder: John Cooke Bourne
+  - Credit line: John Cooke Bourne, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Interior_of_the_Kilsby_Tunnel,_1837.jpg>
+  - Saved as: files/31-019-P2 (stories 31-019)
+- **Steventon railway station (postcard).jpg**
+  - License: Public domain
+  - Rights holder: K Ltd (postcard)
+  - Credit line: K Ltd (postcard), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steventon_railway_station_(postcard).jpg>
+  - Saved as: files/32-002-P1 (stories 32-002)
 - **Sonning Cutting - geograph.org.uk - 763808.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Andrew Smith
@@ -3374,6 +3410,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: J. F. Burell; A. Ashley, engraver (National Library of Wales), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Great_Tubular_Bridge_across_the_Menai_Strait-_Chester_&_Holyhead_railway.jpeg>
   - Saved as: files/33-001-P2 (stories 33-001)
+- **Kings Cross ILN 1852.jpg**
+  - License: Public domain
+  - Rights holder: Illustrated London News, 1852; uploaded by Honbicot
+  - Credit line: Illustrated London News, 1852; uploaded by Honbicot, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kings_Cross_ILN_1852.jpg>
+  - Saved as: files/33-003-P1 (stories 33-003)
+- **Paddington Station in 1854 – Illustrated London News.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Illustrated London News, 1854)
+  - Credit line: Unknown author (Illustrated London News, 1854), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Station_in_1854_–_Illustrated_London_News.jpg>
+  - Saved as: files/33-005-P1 (stories 33-005)
 - **Clayton Tunnel, West Sussex, England - May 2012.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: David Iliff
@@ -3386,12 +3434,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Archives New Zealand, ABIN W3337 Box 252, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:People_in_open_Railway_Carriages_c.1870%27s_(10468243435).jpg>
   - Saved as: files/33-022-P1 (stories 33-022)
+- **St Blazey station circa 1877.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Geof Sheppard Collection)
+  - Credit line: Unknown author (Geof Sheppard Collection), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:St_Blazey_station_circa_1877.jpg>
+  - Saved as: files/34-006-P1 (stories 34-006)
+- **Cornwall Minerals Railway 060T Treffrey.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Geof Sheppard Collection)
+  - Credit line: Unknown author (Geof Sheppard Collection), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cornwall_Minerals_Railway_060T_Treffrey.jpg>
+  - Saved as: files/34-006-P2 (stories 34-006)
+- **Fowey station.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Geof Sheppard Collection)
+  - Credit line: Unknown author (Geof Sheppard Collection), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fowey_station.jpg>
+  - Saved as: files/34-006-P3 (stories 34-006)
 - **The railway tracks at the approach to Glasgow Central Train Station (geograph 4936583).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Garry Cornes
   - Credit line: Garry Cornes, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_railway_tracks_at_the_approach_to_Glasgow_Central_Train_Station_(geograph_4936583).jpg>
   - Saved as: files/34-007-P1 (stories 34-007)
+- **Pembroke Dock - Paddington express pounding up out of the Severn Tunnel at Pilning (High Level) - geograph.org.uk - 2444752.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pembroke_Dock_-_Paddington_express_pounding_up_out_of_the_Severn_Tunnel_at_Pilning_(High_Level)_-_geograph.org.uk_-_2444752.jpg>
+  - Saved as: files/34-013-P1 (stories 34-013)
+- **Caldicot MMB 04 South Wales Main Line - Severn Tunnel.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: mattbuck
+  - Credit line: mattbuck, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Caldicot_MMB_04_South_Wales_Main_Line_-_Severn_Tunnel.jpg>
+  - Saved as: files/34-013-P2 (stories 34-013)
+- **Borough station, 1890.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (The Illustrated London News, 8 November 1890)
+  - Credit line: Unknown author (The Illustrated London News, 8 November 1890), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Borough_station,_1890.jpg>
+  - Saved as: files/34-017-P1 (stories 34-017)
 - **Aberlady station site geograph-3224214-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
@@ -3422,6 +3506,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (The Electrical Engineer, 5 October 1900), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Central_London_Railway_1900_Stock_(interior).jpg>
   - Saved as: files/35-002-P2 (stories 35-002)
+- **Southport (Chapel Street) station - geograph.org.uk - 1215793.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dr Neil Clifton
+  - Credit line: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southport_(Chapel_Street)_station_-_geograph.org.uk_-_1215793.jpg>
+  - Saved as: files/35-008-P1 (stories 35-008)
 - **Baker Street Waterloo Railway platform March 1906.png**
   - License: Public domain
   - Rights holder: Frederick Charles Dickinson (The Graphic)
@@ -3446,6 +3536,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stephen Craven, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Exterior_of_Crystal_Palace_(low_level)_station_-_geograph.org.uk_-_840954.jpg>
   - Saved as: files/35-024-P2 (stories 35-024)
+- **Festiniog Railway – Portmadoc Harbour station – 1965 - geograph.org.uk - 6512151.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Alan Murray-Rust
+  - Credit line: Alan Murray-Rust, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Festiniog_Railway_–_Portmadoc_Harbour_station_–_1965_-_geograph.org.uk_-_6512151.jpg>
+  - Saved as: files/36-005-P1 (stories 36-005)
 - **Sheffield Park Station Bluebell Railway 22-10-2010.jpg**
   - License: CC BY 2.0
   - Rights holder: Karen Roe
@@ -3482,6 +3578,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tyw7, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rolls_Royce_Railway_station.jpg>
   - Saved as: files/36-027-P2 (stories 36-027)
+- **DLR at Poplar, 1987 - geograph.org.uk - 3107202.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Malc McDonald
+  - Credit line: Malc McDonald, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DLR_at_Poplar,_1987_-_geograph.org.uk_-_3107202.jpg>
+  - Saved as: files/36-032-P1 (stories 36-032)
+- **Triangular junction, West India Quay, late 1987 - geograph.org.uk - 1653129.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Robin Webster
+  - Credit line: Robin Webster, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Triangular_junction,_West_India_Quay,_late_1987_-_geograph.org.uk_-_1653129.jpg>
+  - Saved as: files/36-032-P2 (stories 36-032)
 - **Speech of Queen Elizabeth II for the opening of the Channel Tunnel - 1994.jpg**
   - License: CC BY 4.0
   - Rights holder: Thierry Dauwe / European Communities, 1994 / EC - Audiovisual Service
@@ -3500,6 +3608,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Billy69150, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_à_Coquelles.jpg>
   - Saved as: files/36-036-P3 (stories 36-036)
+- **Eurostar at St Pancras railway station.jpg**
+  - License: CC BY 2.5
+  - Rights holder: Oxyman
+  - Credit line: Oxyman, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eurostar_at_St_Pancras_railway_station.jpg>
+  - Saved as: files/36-042-P1 (stories 36-042)
+- **The Elizabeth Line on opening day (52095937786).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: James Petts
+  - Credit line: James Petts, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Elizabeth_Line_on_opening_day_(52095937786).jpg>
+  - Saved as: files/36-043-P1 (stories 36-043)
+- **The Elizabeth Line on opening day (52095937651).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: James Petts
+  - Credit line: James Petts, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Elizabeth_Line_on_opening_day_(52095937651).jpg>
+  - Saved as: files/36-043-P2 (stories 36-043)
 - **Freight train at site of Straffan station (geograph 2436124).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: TheTurfBurner
