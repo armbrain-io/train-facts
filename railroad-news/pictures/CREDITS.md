@@ -1328,12 +1328,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Steve Morgan, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:FortCollinsBirney_streetcar_MountainAve.jpg>
   - Saved as: files/183-018-P1 (stories 183-018)
+- **Union Pacific Railroad's Bailey Yard (North Platte, NE).jpg**
+  - License: CC BY 4.0
+  - Rights holder: Quintin Soloviev
+  - Credit line: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad%27s_Bailey_Yard_(North_Platte,_NE).jpg>
+  - Saved as: files/183-024-P1 (stories 183-024)
+- **Bird's eye view of the city of Council Bluffs, Pottawattamie Co., Iowa 1868. LOC 73693392.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. Ruger, Merchant's Lithographing Company, 1868, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_city_of_Council_Bluffs,_Pottawattamie_Co.,_Iowa_1868._LOC_73693392.jpg>
+  - Saved as: files/183-025-P1 (stories 183-025, 183-026)
+- **Bird's eye view of the city of Topeka, the capital of Kansas 1869. LOC 73693411.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. Ruger, Chicago Lithographing Co., 1869, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_city_of_Topeka,_the_capital_of_Kansas_1869._LOC_73693411.jpg>
+  - Saved as: files/183-027-P1 (stories 183-027)
 - **Depot ca1867 Topeka Kansas USA 5096005535.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Alexander Gardner, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Depot_ca1867_Topeka_Kansas_USA_5096005535.jpg>
   - Saved as: files/183-036-P1 (stories 183-036)
+- **Grand Canyon Railway train in Williams, Arizona.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Quintin Soloviev
+  - Credit line: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Grand_Canyon_Railway_train_in_Williams,_Arizona.jpg>
+  - Saved as: files/184-011-P1 (stories 184-011)
 - **03951-Los Angeles-1903-Third street and Angels Flight-Brück & Sohn Kunstverlag.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -1346,12 +1370,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Espandero, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Angels_Flight_2019.jpg>
   - Saved as: files/184-014-P1 (stories 184-014)
+- **Durango & Silverton Narrow Gauge Railroad Station - July 2010 - 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ken Lund
+  - Credit line: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Durango_%26_Silverton_Narrow_Gauge_Railroad_Station_-_July_2010_-_01.jpg>
+  - Saved as: files/184-015-P1 (stories 184-015)
+- **East Troy Electric Railroad no. 846 - 2021.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: The ed17
+  - Credit line: The ed17, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:East_Troy_Electric_Railroad_no._846_-_2021.jpg>
+  - Saved as: files/184-026-P1 (stories 184-026)
 - **Birds eye view of the city of Baxter Springs, Kansas, 1871 LOC 2001620090.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: E. S. Glover, 1871, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Birds_eye_view_of_the_city_of_Baxter_Springs,_Kansas,_1871_LOC_2001620090.jpg>
   - Saved as: files/184-031-P1 (stories 184-031)
+- **Bird's-eye-view of the city of Sandusky, Erie County, Ohio 1870. LOC 73694516.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. Ruger, Chicago Lithographing Co., 1870, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s-eye-view_of_the_city_of_Sandusky,_Erie_County,_Ohio_1870._LOC_73694516.jpg>
+  - Saved as: files/184-034-P1 (stories 184-034)
+- **Maywood Station April 2014.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Adam Moss
+  - Credit line: Adam Moss, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maywood_Station_April_2014.jpg>
+  - Saved as: files/184-038-P1 (stories 184-038)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1364,6 +1412,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: S. A. Howland, Steamboat Disasters and Railroad Accidents in the United States, 1840, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Suffolk_accident.jpg>
   - Saved as: files/19-002-P1 (stories 19-002)
+- **L&N Depot Clarksville.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Just an image guy
+  - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:L%26N_Depot_Clarksville.jpg>
+  - Saved as: files/19-003-P1 (stories 19-003)
+- **Raleigh-and-Gaston-Seaboard-Coast-Line-Building-20080321.jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Jmturner, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Raleigh-and-Gaston-Seaboard-Coast-Line-Building-20080321.jpeg>
+  - Saved as: files/19-004-P1 (stories 19-004)
+- **Cedar Creek Bridge, Raleigh & Gaston R.R. LCCN2014647487.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: J. D. Heywood, 1865, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cedar_Creek_Bridge,_Raleigh_%26_Gaston_R.R._LCCN2014647487.jpg>
+  - Saved as: files/19-004-P2 (stories 19-004)
+- **Chattanooga, Tenn. U.S. military train at depot; Lookout Mountain in background LOC cwpb.02118.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Civil War Glass Negatives, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chattanooga,_Tenn._U.S._military_train_at_depot;_Lookout_Mountain_in_background_LOC_cwpb.02118.jpg>
+  - Saved as: files/19-006-P1 (stories 19-006)
 - **Toronto's first Union Station.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
