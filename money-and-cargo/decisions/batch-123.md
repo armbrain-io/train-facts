@@ -13,7 +13,7 @@
 - Money: Thai figures are in baht (the 1955 report prints "bahts"), Korean ones in won. The 1955 report gives its Thai freight and fare yields only in US cents, so they stay in US cents.
 - "Yield" figures and average receipts are not printed tariffs. rate_kind is "average" only where the page says average.
 - The 1955 report never says which ton it uses, so the unit is "tons". The Korean report's equivalents page lists a metric ton (2,205 lb), but its tables print only "tons", so the unit is "million tons".
-- Forecast and budget columns (Korea "Appraisal Forecast", Thailand 1973 to 1977) are left out. Thailand 1972 is used because the table heads it "Actual".
+- Forecast and budget columns (Korea "Appraisal Forecast", Thailand 1973 to 1977) are left out. Thailand 1972 is used because the table heads it "Actual". The notes to that table (page image 95) call the 1972 figures provisional; the summary says so.
 - The three Korean class fares have no year on the page; the year is left empty.
 - Korean figures are printed to one decimal of a million tons, so small cargo is coarse.
 - `tools/build.py` was not changed, but its list of money words has no baht, won, riel or dong. The data file adds those words for this run only, so that the check "the quote shows the money" can pass on real quotes. The other checks ran as they are.
@@ -30,7 +30,7 @@
 
 ## Sources to know about
 
-- The Korean and Cambodian World Bank covers say "prepared for use within the Bank" and "may not be published". Both are stamped "Public Disclosure Authorized", and the Bank itself has them on its open documents site, so they are used here. The other World Bank covers were not opened in the browser; their dates come from the page fetcher.
+- The Korean and Cambodian World Bank covers say "prepared for use within the Bank" and "may not be published". Both are stamped "Public Disclosure Authorized", and the Bank itself has them on its open documents site, so they are used here. The checker opened all four World Bank covers: each carries that disclosure stamp, and the dates match. The cover of the Vietnam report was not opened.
 
 ## Skipped
 
@@ -41,3 +41,6 @@
 ## Gaps
 
 - No wages by job and no everyday prices were found. Nothing after 2006, and nothing for South Korea after 1967; see leads-123.csv.
+
+## After the check
+- 92 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
