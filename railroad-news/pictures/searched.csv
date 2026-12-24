@@ -16,12 +16,12 @@ id,result,searched,checked_on
 03-011,found,Wikimedia Commons: El Paso Texas Southern Pacific railroad 1880s; El Paso Texas railroad depot,2026-12-23
 03-013,found,"Wikimedia Commons: Sierra Blanca Texas railroad; Galveston, Harrisburg San Antonio",2026-12-23
 03-014,found,"Wikimedia Commons: Galveston, Harrisburg San Antonio; El Paso Texas Southern Pacific railroad 1880s",2026-12-23
-03-016,found,Wikimedia Commons: Texas and Pacific railway; El Paso Texas railroad depot,2026-12-23
+03-016,none usable,Wikimedia Commons: Texas and Pacific railway; El Paso Texas railroad depot,2026-12-23
 03-019,found,Wikimedia Commons: Denison Texas railroad,2026-12-23
 04-013,found,Wikimedia Commons: Fort Worth and Denver City,2026-12-23
 04-015,found,Wikimedia Commons: Kerrville Texas railroad; Aransas Pass railway San Antonio depot,2026-12-23
 04-020,found,Wikimedia Commons: Pecos River High Bridge railroad,2026-12-23
-05-005,found,Wikimedia Commons: Theodore Roosevelt 1905 Texas,2026-12-22
+05-005,none usable,Wikimedia Commons: Theodore Roosevelt 1905 Texas,2026-12-22
 05-006,found,Wikimedia Commons: Theodore Roosevelt 1905 Texas,2026-12-22
 05-008,found,"Wikimedia Commons: interurban Texas Sherman Dallas McKinney; interurban Texas electric railway; Texas Traction; McKinney, Texas",2026-12-23
 05-009,found,"Wikimedia Commons: interurban Texas Sherman Dallas McKinney; interurban Texas electric railway; Postcards of Denison, Texas",2026-12-23
@@ -142,7 +142,7 @@ id,result,searched,checked_on
 136-008,found,Wikimedia Commons: Grahamstown railway; Blaauwkrantz bridge railway,2026-12-24
 136-012,found,Wikimedia Commons: Blaauwkrantz bridge railway,2026-12-24
 137-015,found,Wikimedia Commons: first train Jerusalem 1949; the same in Hebrew,2026-12-24
-138-002,found,Wikimedia Commons: Trans-Iranian Railway 1938,2026-12-24
+138-002,none usable,Wikimedia Commons: Trans-Iranian Railway 1938,2026-12-24
 139-002,found,Wikimedia Commons: Polgahawela railway,2026-12-24
 139-003,found,Wikimedia Commons: Ceylon railway,2026-12-24
 14-003,found,Wikimedia Commons: Lincoln funeral train 1865,2026-12-22
@@ -174,7 +174,7 @@ id,result,searched,checked_on
 150-014,found,Wikimedia Commons: 경인선 1899,2026-12-24
 150-016,found,Wikimedia Commons: 橋頭糖廠 鐵路,2026-12-24
 16-001,found,Wikimedia Commons: Spuyten Duyvil 1882,2026-12-22
-16-002,found,Wikimedia Commons: Oliver Curtis Perry,2026-12-22
+16-002,none usable,Wikimedia Commons: Oliver Curtis Perry,2026-12-22
 16-007,found,Wikimedia Commons: Garfield 1881 railroad,2026-12-22
 16-008,found,Wikimedia Commons: Nellie Bly 1890,2026-12-22
 16-010,found,Wikimedia Commons: Kinzua Viaduct 1882,2026-12-24
@@ -183,15 +183,15 @@ id,result,searched,checked_on
 163-001,found,Wikimedia Commons: Andrew Johnson 1866,2026-12-22
 163-002,found,Wikimedia Commons: Eastern Railroad Lynn Massachusetts station,2026-12-22
 163-003,found,Wikimedia Commons: Boston and Lowell Railroad depot,2026-12-22
-163-004,found,Wikimedia Commons: Oscar Wilde 1882,2026-12-22
+163-004,none usable,Wikimedia Commons: Oscar Wilde 1882,2026-12-22
 163-005,found,Wikimedia Commons: Camden Amboy Railroad 1833,2026-12-22
-163-006,found,Wikimedia Commons: Grace Bedell Lincoln,2026-12-22
-163-007,found,Wikimedia Commons: Andover 1853 train Pierce; Jane Pierce,2026-12-22
-164-001,found,Wikimedia Commons: Khrushchev 1959 California train; Khrushchev visit 1959,2026-12-22
-164-002,found,Wikimedia Commons: Thomas Dewey 1948 campaign train; Dewey governor 1948,2026-12-22
+163-006,none usable,Wikimedia Commons: Grace Bedell Lincoln,2026-12-22
+163-007,none usable,Wikimedia Commons: Andover 1853 train Pierce; Jane Pierce,2026-12-22
+164-001,none usable,Wikimedia Commons: Khrushchev 1959 California train; Khrushchev visit 1959,2026-12-22
+164-002,none usable,Wikimedia Commons: Thomas Dewey 1948 campaign train; Dewey governor 1948,2026-12-22
 164-003,found,Wikimedia Commons: Queen Marie Romania 1926,2026-12-22
-164-004,found,Wikimedia Commons: Queen Marie Romania 1926,2026-12-22
-164-005,found,Wikimedia Commons: Eisenhower 1952 campaign,2026-12-22
+164-004,none usable,Wikimedia Commons: Queen Marie Romania 1926,2026-12-22
+164-005,none usable,Wikimedia Commons: Eisenhower 1952 campaign,2026-12-22
 164-006,found,Wikimedia Commons: Truman train 1948,2026-12-22
 164-007,found,Wikimedia Commons: Truman Independence train 1952; Independence Missouri railroad depot,2026-12-22
 164-008,found,Wikimedia Commons: Theodore Roosevelt 1903 train tour,2026-12-22
@@ -200,9 +200,9 @@ id,result,searched,checked_on
 164-011,found,Wikimedia Commons: King George VI 1939 Union Station; royal train 1939,2026-12-22
 164-012,found,Wikimedia Commons: King George VI 1939 Union Station; royal train 1939,2026-12-22
 164-013,found,Wikimedia Commons: King George VI 1939 Union Station; royal train 1939,2026-12-22
-164-014,found,Wikimedia Commons: Beatles Washington Coliseum 1964,2026-12-22
+164-014,none usable,Wikimedia Commons: Beatles Washington Coliseum 1964,2026-12-22
 164-015,found,Wikimedia Commons: Robert Kennedy funeral train 1968; Elizabeth New Jersey station,2026-12-22
-164-016,found,Wikimedia Commons: Thomas Dewey 1948 campaign train; Dewey governor 1948,2026-12-22
+164-016,none usable,Wikimedia Commons: Thomas Dewey 1948 campaign train; Dewey governor 1948,2026-12-22
 164-017,found,Wikimedia Commons: Truman train 1948,2026-12-22
 164-018,none usable,Wikimedia Commons: George W. Bush 2000 campaign,2026-12-22
 164-019,found,Wikimedia Commons: Gerald Ford Honest Abe train 1976,2026-12-22
@@ -310,10 +310,9 @@ id,result,searched,checked_on
 192-035,found,Wikimedia Commons: Boscarne Junction railway,2026-12-24
 192-036,found,Wikimedia Commons: Churnet Valley line North Staffordshire Railway station 1849,2026-12-24
 192-039,found,Wikimedia Commons: Post Office Railway London Mount Pleasant Mail Rail train,2026-12-24
-193-002,found,Wikimedia Commons: Paddington station old engraving; Paddington station Brunel,2026-12-22
 193-006,found,Wikimedia Commons: Romney Hythe Dymchurch Railway Hercules,2026-12-24
 193-007,found,Wikimedia Commons: Romney Hythe Dymchurch Railway Dungeness station,2026-12-22
-193-008,found,Wikimedia Commons: Ravenglass Eskdale Railway Boot station,2026-12-24
+193-008,none usable,Wikimedia Commons: Ravenglass Eskdale Railway Boot station,2026-12-24
 193-012,found,Wikimedia Commons: Lakeside Haverthwaite Railway station steam Windermere,2026-12-24
 193-014,found,Wikimedia Commons: Lakeside Haverthwaite Railway station steam Windermere,2026-12-24
 193-016,found,Wikimedia Commons: Lethbridge railway coal Galt narrow gauge; Lethbridge Alberta railway station,2026-12-24
@@ -526,11 +525,6 @@ id,result,searched,checked_on
 31-009,found,Wikimedia Commons: Tring London Birmingham Railway Bourne,2026-12-22
 31-010,found,Wikimedia Commons: Sheffield Rotherham Railway,2026-12-22
 31-011,found,Wikimedia Commons: Liverpool Manchester Railway 1831,2026-12-22
-32-001,found,Wikimedia Commons: Howden railway station,2026-12-22
-32-002,found,"Wikimedia Commons: Faringdon Road, Challow station",2026-12-22
-32-003,found,Wikimedia Commons: Bromsgrove Scaife Rutherford,2026-12-22
-32-004,found,Wikimedia Commons: Sonning Cutting,2026-12-22
-33-001,found,Wikimedia Commons: Clayton Tunnel,2026-12-22
 33-022,found,Wikimedia Commons: Metropolitan Railway Gladstone 1862,2026-12-23
 37-001,found,Wikimedia Commons: Straffan railway 1853; Straffan station,2026-12-22
 37-013,found,Wikimedia Commons: Dalkey Atmospheric Railway,2026-12-23
@@ -573,7 +567,7 @@ id,result,searched,checked_on
 48-002,found,Wikimedia Commons: Aranjuez ferrocarril estación; José de Salamanca,2026-12-22
 48-003,found,Wikimedia Commons: Manzanares and Valdepeñas estación ferrocarril,2026-12-22
 48-004,"searched, none found",Wikimedia Commons: puente Alcudia 1884 ferrocarril; Alamillo Ciudad Real ferrocarril; Ilustración Española 1884 Alcudia. Library of Congress: Alcudia railroad,2026-12-22
-48-005,found,Wikimedia Commons: huelga ferroviaria 1912; Canalejas 1912,2026-12-22
+48-005,none usable,Wikimedia Commons: huelga ferroviaria 1912; Canalejas 1912,2026-12-22
 49-004,found,Wikimedia Commons: Alfonso XIII inauguración Metro Madrid 1919; Cuatro Caminos metro Madrid 1919,2026-12-23
 49-016,"searched, none found",Wikimedia Commons: reina Victoria Eugenia 1931 exilio tren Escorial; estación ferrocarril El Escorial; El Escorial estación tren,2026-12-23
 49-020,found,Wikimedia Commons: Hendaye Franco Hitler 1940; gare d'Hendaye,2026-12-23
@@ -588,7 +582,7 @@ id,result,searched,checked_on
 52-005,found,Wikimedia Commons: treinongeluk Vlissingen 1899; station Vlissingen,2026-12-22
 52-006,found,Wikimedia Commons: spoorwegongeluk 1899; Capelle aan den IJssel,2026-12-22
 52-007,found,Wikimedia Commons: station Twello,2026-12-22
-54-001,found,Wikimedia Commons: Li Hongzhang portrait,2026-12-22
+54-001,none usable,Wikimedia Commons: Li Hongzhang portrait,2026-12-22
 54-002,found,Wikimedia Commons: Woosung railway; 吴淞铁路; Shanghai railway 1876,2026-12-22
 54-003,found,Wikimedia Commons: Woosung railway; 吴淞铁路; Shanghai railway 1876,2026-12-22
 54-004,found,Wikimedia Commons: Woosung railway; 吴淞铁路; Shanghai railway 1876,2026-12-22
@@ -634,7 +628,7 @@ id,result,searched,checked_on
 59-038,found,Wikimedia Commons: Gandhi train third class compartment; Mahatma Gandhi train 1946; Kurukshetra junction railway station,2026-12-23
 61-001,found,Wikimedia Commons: Hobson's Bay Railway Sandridge,2026-12-22
 61-002,found,Wikimedia Commons: Launceston Western Railway; Tasmania railway; Longford,2026-12-22
-61-003,found,Wikimedia Commons: Launceston Western Railway; Duke of Edinburgh 1868,2026-12-22
+61-003,none usable,Wikimedia Commons: Launceston Western Railway; Duke of Edinburgh 1868,2026-12-22
 61-004,found,Wikimedia Commons: Launceston Western Railway; Tasmania railway; Inveresk,2026-12-22
 61-005,found,Wikimedia Commons: Launceston Western Railway; Deloraine,2026-12-22
 61-006,found,Wikimedia Commons: Tasmania railway; Latrobe; Mersey Deloraine,2026-12-22
@@ -656,7 +650,7 @@ id,result,searched,checked_on
 61-022,found,Wikimedia Commons: K1 Garratt Tasmanian,2026-12-22
 61-023,found,Wikimedia Commons: Richmond railway station Melbourne; railway accident Victoria,2026-12-22
 61-024,"searched, none found",Wikimedia Commons: Campania Tasmania; Tasmania railway,2026-12-22
-61-025,found,Wikimedia Commons: Bellerive Sorell railway; Tasmania railway,2026-12-22
+61-025,none usable,Wikimedia Commons: Bellerive Sorell railway; Tasmania railway,2026-12-22
 61-026,found,Wikimedia Commons: Tasmania railway; X class,2026-12-22
 61-027,found,Wikimedia Commons: Tasmania railway; M class,2026-12-22
 61-028,found,Wikimedia Commons: Tasmania railway; Mount Lyell; Regatta Point,2026-12-22
@@ -667,7 +661,6 @@ id,result,searched,checked_on
 61-033,found,Wikimedia Commons: Tasmania railway; TasRail,2026-12-22
 61-034,found,Wikimedia Commons: Tasmania railway; Brighton,2026-12-22
 62-001,found,Wikimedia Commons: railway Sydney Parramatta 1855; Redfern station,2026-12-22
-62-002,found,Wikimedia Commons: St James station Sydney 1926; underground,2026-12-22
 62-003,found,Wikimedia Commons: 1917 strike Sydney,2026-12-22
 62-004,found,Wikimedia Commons: Homebush railway station,2026-12-22
 62-005,found,Wikimedia Commons: Harden railway New South Wales,2026-12-22
