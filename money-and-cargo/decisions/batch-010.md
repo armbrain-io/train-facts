@@ -45,3 +45,8 @@ All 74 records were compared with the scans again. The 1932 automobiles (2,317) 
 `tools/build.py` must not be rerun for this batch from the old data file once it has been checked.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+
+## Third check (tighter quote rules)
+
+All 74 records were compared with the scans again and every number matched. The six freight figures no longer say "average": the page prints freight revenue per ton-mile, so rate_kind is empty. Country quotes now come from the section headings, title pages or a printed state name. The Chronicle rows no longer explain "Net from railway" and "Net after rents", because the page does not. per_unit is empty for the yearly rail, tie and repair totals. Changes are in batch-010-check.csv.
