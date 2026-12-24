@@ -7124,6 +7124,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: 黃逸樂 (Panoramio), CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Vinh_Railway_Station_2012_-_panoramio.jpg>
   - Saved as: files/75-006-P1 (stories 75-006, 75-009)
+- **Da Nang Railway Station (48895892423).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Nick (Flickr 34517490@N00)
+  - Credit line: Nick (Flickr 34517490@N00), CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Da_Nang_Railway_Station_(48895892423).jpg>
+  - Saved as: files/75-007-P1 (stories 75-007)
+- **Da Nang Railway Station 20130721.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Alancrh
+  - Credit line: Alancrh, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Da_Nang_Railway_Station_20130721.jpg>
+  - Saved as: files/75-007-P2 (stories 75-007)
 - **Ga Nha Trang, Khánh Hòa.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Nguyễn Đông Sơn
