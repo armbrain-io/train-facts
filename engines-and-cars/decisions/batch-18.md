@@ -4,3 +4,234 @@
 
 - batch-018 (another run) holds unchecked rows. Batch 18 researches and checks those types itself under the same IDs; its rows supersede the unchecked ones. New types are numbered after them. The batch-018 files are left as they are.
 - Fan and shop sites are not cited.
+
+## Checking (2026-12-24 00:18 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-18-check.csv. No record was removed.
+- RS-018-020 (anthracite coal car) was dropped before checking; the ID is not reused.
+- Many early cars have no picture.
+
+## Calls and gaps by record
+
+- RS-018-001: The page shows the sheet metal roof and steel angle end braces were later additions, not as built.
+- RS-018-001: last_built left blank: the source gives one year for the whole series.
+- RS-018-001: Page is a stored copy with no retrieval date.
+- RS-018-001: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-001 (pictures): No file titled with Mid-Continent or Minneapolis & St. Louis boxcars turned up.
+- RS-018-001 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-001 (pictures): No build note: nothing seen.
+- RS-018-002: Rebuilding date differs: the society says 1926, the National Register form says rebuilding began in 1924 and car 3132 was converted in 1925.
+- RS-018-002: The capacity in tons is the society's figure ('capacity of 25 tons').
+- RS-018-002: Both pages are stored copies; the National Register copy was retrieved 2026-10-12.
+- RS-018-002: searched, none found: front, rear, interior, drawing
+- RS-018-002 (pictures): Which side of the car is shown cannot be told; 'left side' on P02 only means a side view.
+- RS-018-002 (pictures): Both cars show the look after the 1920s rebuilding, not the 1904 look.
+- RS-018-003: The 1926 rebuild changed the doors and structure and, per the society, the paint 'from a shade of red to black', so preserved cars do not show the 1904 look.
+- RS-018-003: Weight and cubic capacity are for the rebuilt car, not as built.
+- RS-018-003: searched, none found: side, front, interior, drawing
+- RS-018-003 (pictures): Added at the picture check from one Commons search. Date taken is given as unknown. Both files are small (432 pixels wide).
+- RS-018-003 (pictures): Public domain because the file pages credit the National Park Service, a US government agency.
+- RS-018-004: One record covers Classes 1 to 3 (five building groups) because both sources describe them together as 26-foot cars; the single 15-ton Class 4 prototype of 1883 is left out.
+- RS-018-004: track_gauge left blank: neither source ties a gauge to these particular cars, but the tag narrow-gauge follows the railroad's lines as described in the nomination.
+- RS-018-004: The two sources were combined for numbers: the society gives five groups, the nomination gives counts by class.
+- RS-018-004: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-004 (pictures): No file titled as a Rio Grande stock car turned up.
+- RS-018-004 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-004 (pictures): No build note: nothing seen.
+- RS-018-005: The page is the Boston & Maine Railroad Historical Society's (footer: 'Copyright 2022, B&MRRHS').
+- RS-018-005: WSC&F is not expanded: the page does not spell it out in the text returned.
+- RS-018-005: Some cars got steel ends or steel centre sills later ('Some cars received composite underframes (steel center sills) beginning before 1914').
+- RS-018-005: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-005 (pictures): One file titled 'Boston and Maine boxcar' exists; not opened, series not confirmed.
+- RS-018-005 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-005 (pictures): No build note: nothing seen.
+- RS-018-006: Quotes come from the Internet Archive's scanned-text search of the journal, because the page fetcher cannot read past the first part of the full text. The scan has small letter errors, kept as they are. To see the page itself open https://archive.org/details/sim_railway-locomotives-and-cars_1905-04_79_4 at scan pages 43 and 44.
+- RS-018-006: The page 44 table also has 32 ft 2 in and 30 ft 5 in (row labels unreadable in the scan) and 'Length between truck centers' 22 ft 3 in; length left blank because the labels could not be read.
+- RS-018-006: The weight's label is also unreadable, but it fits the text: the older car's weight '39,150 lbs.' less 'The weight is 550 lbs. less than that of its predecessor' gives 38,600.
+- RS-018-006: The often-quoted year 1904 and total of 30,000 were found only on model makers' pages, so they are leads, not facts. The search text also says 'This is the first Hopper coal car of 50 tons' capacity on this road, built in large numbers'; in the scan it is not certain which class (GL or GLa) that sentence means.
+- RS-018-006: CHECK: weight kept: 39,150 lb (text, sentence after the one on the GL) less 550 lb equals the 38,600 lb in the table. Cubic capacity removed: 1,683.4 and 1,900 cu ft are printed with unreadable labels; the GL is given as 1,897 cu ft.
+- RS-018-006: CHECK: Drawing is on p. 148; facing p. 147 is headed MAY, 1905 (scan filed under April 1905); dates changed from April to May 1905.
+- RS-018-006: searched, none found: three-quarter, interior
+- RS-018-006 (pictures): CHECK: Drawing is on p. 148; facing p. 147 is headed MAY, 1905 (scan filed under April 1905); the record now says May 1905.
+- RS-018-006 (pictures): OK because the journal pages show 1905 (published before 1931).
+- RS-018-007: Scanned text has letter and spacing errors, kept as they are in the quotes. The first part of the April 1918 text opens at the archive.org stream link; deeper pages were read through the Internet Archive's own scanned-text search, whose address is given as the source link.
+- RS-018-007: Prices are contract prices as of 31 December 1918, from a table headed 'Contractual Obligations Dec.- 31 1918, covering 100,000 Standard Cars.' The type labels are broken up by the scan; each price was matched by quantity and by checking that price times quantity equals the printed total.
+- RS-018-007: Type, builder and 1918 delivery come from scan page 35 of the January 1919 journal: it holds the heading of Table X (deliveries to 21 December 1918) and one list of railroads, car types and builders. The search tool shows them as separate pieces, so matching the list to that heading is our reading; a checker with the page image should confirm it.
+- RS-018-007: Railway Mechanical Engineer says the 40- and 50-ton versions had identical bodies; only the 50-ton version was ordered.
+- RS-018-007: Two Pennsylvania Railroad class X26c cars built in 1919 stand at Steamtown (https://www.nps.gov/stea/planyourvisit/freight-cars.htm); the Park Service page does not say they are this design and they were rebuilt with steel sides, so they are not entered as survivors.
+- RS-018-007: The printed cubic capacity could not be read reliably in the scan and is left out.
+- RS-018-007: CHECK: page 36 of the January 1919 journal says a table headed Standard Car Deliveries to December 21, 1918 shows where the cars had gone (11,815 by then), which supports the reading of the type and builder list; its columns were not seen as an image.
+- RS-018-007: CHECK: inside length accepted. In the April 1918 table the next rows are width inside, "ht, inside" and length over striking plates (42 ft 1 5/8 in for the box cars). For the composite gondola 41 ft 6 in x 9 ft 4 3/4 in x 4 ft 8 in gives the printed 1,820 cu ft. Column order is confirmed by the weight row, which matches the weights in the text. Price types confirmed by quantity; the S S box and D S box labels are readable.
+- RS-018-007: searched, none found: three-quarter, front, interior
+- RS-018-007 (pictures): OK because the journal page itself shows Vol. 92, No. 4 / April, 1918 (published before 1931).
+- RS-018-007 (pictures): Commons not searched for this type; no photo looked for.
+- RS-018-007 (pictures): The same drawing covers the 40-ton and 50-ton cars; the journal says their bodies are identical.
+- RS-018-008: Scanned text has letter and spacing errors, kept as they are in the quotes. The first part of the April 1918 text opens at the archive.org stream link; deeper pages were read through the Internet Archive's own scanned-text search, whose address is given as the source link.
+- RS-018-008: Prices are contract prices as of 31 December 1918, from a table headed 'Contractual Obligations Dec.- 31 1918, covering 100,000 Standard Cars.' The type labels are broken up by the scan; each price was matched by quantity and by checking that price times quantity equals the printed total.
+- RS-018-008: Type, builder and 1918 delivery come from scan page 35 of the January 1919 journal: it holds the heading of Table X (deliveries to 21 December 1918) and one list of railroads, car types and builders. The search tool shows them as separate pieces, so matching the list to that heading is our reading; a checker with the page image should confirm it.
+- RS-018-008: Centre sill detail for modellers: 'The underframe has a center sill of the fish-belly type, which is 2 ft. 2 in. deep at the center.' (April 1918 article).
+- RS-018-008: The printed cubic capacity could not be read reliably in the scan and is left out.
+- RS-018-008: CHECK: page 36 of the January 1919 journal says a table headed Standard Car Deliveries to December 21, 1918 shows where the cars had gone (11,815 by then), which supports the reading of the type and builder list; its columns were not seen as an image.
+- RS-018-008: CHECK: inside length accepted. In the April 1918 table the next rows are width inside, "ht, inside" and length over striking plates (42 ft 1 5/8 in for the box cars). For the composite gondola 41 ft 6 in x 9 ft 4 3/4 in x 4 ft 8 in gives the printed 1,820 cu ft. Column order is confirmed by the weight row, which matches the weights in the text. Price types confirmed by quantity; the S S box and D S box labels are readable.
+- RS-018-008: searched, none found: three-quarter, front, interior
+- RS-018-008 (pictures): OK because the journal page itself shows Vol. 92, No. 4 / April, 1918 (published before 1931).
+- RS-018-008 (pictures): Commons not searched for this type; no photo looked for.
+- RS-018-009: Scanned text has letter and spacing errors, kept as they are in the quotes. The first part of the April 1918 text opens at the archive.org stream link; deeper pages were read through the Internet Archive's own scanned-text search, whose address is given as the source link.
+- RS-018-009: Prices are contract prices as of 31 December 1918, from a table headed 'Contractual Obligations Dec.- 31 1918, covering 100,000 Standard Cars.' The type labels are broken up by the scan; each price was matched by quantity and by checking that price times quantity equals the printed total.
+- RS-018-009: Type, builder and 1918 delivery come from scan page 35 of the January 1919 journal: it holds the heading of Table X (deliveries to 21 December 1918) and one list of railroads, car types and builders. The search tool shows them as separate pieces, so matching the list to that heading is our reading; a checker with the page image should confirm it.
+- RS-018-009: The length row's own label is lost in the scan. Its five figures run in the order of the column heads (50-ton steel, 50-ton composite, 70-ton steel gondolas, 55-ton and 70-ton hoppers); read as inside length because a separate longer row (42 ft 10 5/8 in for this car) follows for the overall length.
+- RS-018-009: Doors: 'It has eight drop doors swinging from the center sill'; siding: 'long leaf yellow pine or fir' (April 1918 article).
+- RS-018-009: An all-steel 50-ton version was designed too but is not in the list of cars ordered.
+- RS-018-009: CHECK: page 36 of the January 1919 journal says a table headed Standard Car Deliveries to December 21, 1918 shows where the cars had gone (11,815 by then), which supports the reading of the type and builder list; its columns were not seen as an image.
+- RS-018-009: CHECK: inside length accepted. In the April 1918 table the next rows are width inside, "ht, inside" and length over striking plates (42 ft 1 5/8 in for the box cars). For the composite gondola 41 ft 6 in x 9 ft 4 3/4 in x 4 ft 8 in gives the printed 1,820 cu ft. Column order is confirmed by the weight row, which matches the weights in the text. Price types confirmed by quantity; the S S box and D S box labels are readable.
+- RS-018-009: searched, none found: three-quarter, front, interior
+- RS-018-009 (pictures): OK because the journal page itself shows Vol. 92, No. 4 / April, 1918 (published before 1931).
+- RS-018-009 (pictures): Commons not searched for this type; no photo looked for.
+- RS-018-010: Scanned text has letter and spacing errors, kept as they are in the quotes. The first part of the April 1918 text opens at the archive.org stream link; deeper pages were read through the Internet Archive's own scanned-text search, whose address is given as the source link.
+- RS-018-010: Prices are contract prices as of 31 December 1918, from a table headed 'Contractual Obligations Dec.- 31 1918, covering 100,000 Standard Cars.' The type labels are broken up by the scan; each price was matched by quantity and by checking that price times quantity equals the printed total.
+- RS-018-010: Type, builder and 1918 delivery come from scan page 35 of the January 1919 journal: it holds the heading of Table X (deliveries to 21 December 1918) and one list of railroads, car types and builders. The search tool shows them as separate pieces, so matching the list to that heading is our reading; a checker with the page image should confirm it.
+- RS-018-010: DISAGREEMENT: Wikipedia's 'USRA standard' table (and american-rails.com) give 5,000 hoppers. The January 1919 journal says 25,000, and so does the arithmetic of the 1919 price table and the 100,000 total, so 25,000 is used.
+- RS-018-010: The unit price prints as '2,916 67' in the scan, but the printed total divided by 25,000 is $2,816.67, so only the total is entered.
+- RS-018-010: The length row's label is lost in the scan; read by column order as in RS-018-009.
+- RS-018-010: Body: 'The hopper cars are of all-steel construction, the 55-ton car having double hoppers and the 70-ton, triple hoppers.'
+- RS-018-010: CHECK: page 36 of the January 1919 journal says a table headed Standard Car Deliveries to December 21, 1918 shows where the cars had gone (11,815 by then), which supports the reading of the type and builder list; its columns were not seen as an image.
+- RS-018-010: CHECK: inside length accepted. In the April 1918 table the next rows are width inside, "ht, inside" and length over striking plates (42 ft 1 5/8 in for the box cars). For the composite gondola 41 ft 6 in x 9 ft 4 3/4 in x 4 ft 8 in gives the printed 1,820 cu ft. Column order is confirmed by the weight row, which matches the weights in the text. Price types confirmed by quantity; the S S box and D S box labels are readable.
+- RS-018-010: searched, none found: three-quarter, front, interior
+- RS-018-010 (pictures): OK because the journal page itself shows Vol. 92, No. 4 / April, 1918 (published before 1931).
+- RS-018-010 (pictures): Commons not searched for this type; no photo looked for.
+- RS-018-011: Scanned text has letter and spacing errors, kept as they are in the quotes. The first part of the April 1918 text opens at the archive.org stream link; deeper pages were read through the Internet Archive's own scanned-text search, whose address is given as the source link.
+- RS-018-011: Prices are contract prices as of 31 December 1918, from a table headed 'Contractual Obligations Dec.- 31 1918, covering 100,000 Standard Cars.' The type labels are broken up by the scan; each price was matched by quantity and by checking that price times quantity equals the printed total.
+- RS-018-011: first_built left blank: the design (April 1918), the order (1918) and the price are sourced, but this type was not seen in the 1918 delivery table and no page opened gives its first delivery. The group quote '26,000 of the 100,000 standard cars ordered had been accepted by the roads to March 31' (1919) does not name the type.
+- RS-018-011: maker left blank for the same reason.
+- RS-018-011: The unit price is not readable; the total divided by 5,000 is $3,173.89.
+- RS-018-011: The length row's label is lost in the scan; read by column order as in RS-018-009.
+- RS-018-011: Centre sill: 'being 2 ft. 6 in. deep at the center.' (April 1918 article).
+- RS-018-011: CHECK: inside length accepted. In the April 1918 table the next rows are width inside, "ht, inside" and length over striking plates (42 ft 1 5/8 in for the box cars). For the composite gondola 41 ft 6 in x 9 ft 4 3/4 in x 4 ft 8 in gives the printed 1,820 cu ft. Column order is confirmed by the weight row, which matches the weights in the text. Price types confirmed by quantity; the S S box and D S box labels are readable.
+- RS-018-011: searched, none found: three-quarter, front, interior
+- RS-018-011 (pictures): OK because the journal page itself shows Vol. 92, No. 4 / April, 1918 (published before 1931).
+- RS-018-011 (pictures): Commons not searched for this type; no photo looked for.
+- RS-018-011 (pictures): Fig. 16 on the next page (p. 203) gives the underframe of the same car with more dimensions.
+- RS-018-012: The same museum page also opens at https://nationalrailroad.org/explore-learn/historic-site/roof-collapse/iron-boxcar/ (the museum has changed its name and site).
+- RS-018-012: The museum page's title says 17000 but its text says 1700; 17000 is used.
+- RS-018-012: The year 1863 and the Mt. Clare shops appear only on a hobby site, so first_built and maker are not filled from it.
+- RS-018-012: The museum page shows the cars are in its story of the 2003 collapse but does not say where 17001 stands now.
+- RS-018-012: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-012 (pictures): No iron boxcar file turned up, also not in the B&O museum category.
+- RS-018-012 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-012 (pictures): No build note: nothing seen.
+- RS-018-019: Source tons are US (short) tons by context, so no conversion entry was added (the guide has only a long-ton kind).
+- RS-018-019: Checker: ASCE's Bryant page credits him with the cars and dates their first run to October 7, 1826; the double-truck car ASCE also mentions is a different, later pattern not covered here.
+- RS-018-019: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-019 (pictures): A 1934 Historic American Buildings Survey photo of an 'old quarry wagon' at the Granite Railway was viewed (Commons page 34127658, Arthur C. Haskell, public domain). It shows the wreck of a two-wheel wooden wagon with spoked wheels, not shown to be the 1826 rail car, so it is not listed.
+- RS-018-019 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-019 (pictures): No build note: nothing seen.
+- RS-018-020: dropped. Pennsylvania anthracite 'jimmy' coal car: no allowed source could be opened that gives a date, railroad, size, load or builder. The only readable page with detail (american-rails.com, 1.5 tons of coal, in use to about 1900) is an enthusiast site. New York Railroad Law section 78 (https://newyork.public.law/laws/n.y._railroad_law_section_78) proves the name 'coal jimmies' but nothing else.
+- RS-018-021: First-built year left blank: the patent is dated June 26, 1847 ('Specification of Letters Patent No. 5,175, dated June 26, 1847.'), and the court report speaks of a model car of 1849-50, but no page states when the first car was built.
+- RS-018-021: Railroad left blank: the sources name mining roads near Cumberland and the haul to Baltimore, but the passages opened do not name the Baltimore & Ohio.
+- RS-018-021: The court report also gives a lighter model car; its weight and load read 2 1/2 and 9 1/2 tons in the Cornell text and 2 1/4 and 9 1/4 tons in the government scan, so neither was used.
+- RS-018-021: WebFetch text of a scanned document; spacing or misprints in the quote are the page's own.
+- RS-018-021: searched, none found: left side, three-quarter, interior
+- RS-018-021 (pictures): The sheet shows the patent's two-cone, six-wheel variant; the patent text says the first form has one cone and four wheels. Google Patents holds only this drawing sheet of three.
+- RS-018-021 (pictures): OK because published 1847, date shown on the sheet.
+- RS-018-021 (pictures): Commons has photos of B&O pot hoppers 23001 and 23002 (page IDs 176358526, 176358525); similar round iron coal cars, but no link to the Winans patent was confirmed, so not used.
+- RS-018-022: Capacity: marker says 40-45 barrels per tank, petroleumhistory.org says 40. ETHW (https://www.ethw.org/Petroleum_Transportation_Tanks) says the patented car held 3,400 gallons. The barrel figures are kept.
+- RS-018-022: Number: the marker's 'hundreds' by 1866 kept; petroleumhistory.org's 'built by the thousands' was not used.
+- RS-018-022: The patent (April 10, 1866) says the tanks could be iron or wood; this record is the wooden form.
+- RS-018-022: Replacement timing differs: AOGHS says within a year, petroleumhistory.org says the wooden cars gradually disappeared in the 1870s, so no retired date is given.
+- RS-018-022: Checker: Pees credits Amos Densmore alone as inventor; the state marker and the patent name both brothers.
+- RS-018-022: searched, none found: three-quarter, interior
+- RS-018-022 (pictures): OK because published 1866, date shown on the sheet.
+- RS-018-022 (pictures): A photo of a replica is only a lead in the record; not opened.
+- RS-018-023: AOGHS puts the change to horizontal iron tanks 'within a year' of the Densmore car (about 1866-67); petroleumhistory.org gives 1868 for the first and February 1869 for the Empire Line. 1868 kept.
+- RS-018-023: ETHW gives no source for its 1888 count.
+- RS-018-023: US gallons: no conversion entry added because the guide only has imperial gallons.
+- RS-018-023: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-023 (pictures): No 1860s or 1870s tank car file turned up.
+- RS-018-023 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-023 (pictures): No build note: nothing seen.
+- RS-018-024: Thin record: no source opened gives size, number built or railroad users, so those are blank.
+- RS-018-024: Wickes cars were not covered: no source found. Wikipedia used only for the car's name and roof tank.
+- RS-018-024: Checker: First-built year blank: 1877 is the date of the patent (July 24, 1877) and no opened source dates a finished car.
+- RS-018-024: searched, none found: left side, interior, drawing
+- RS-018-024 (pictures): OK because the file page names the publication and year (Car-Builders Dictionary, 1st edition, 1879); its date field says 1897, which looks like swapped digits, and both are before 1931. The scan came from a hobby site, so the book itself was not seen.
+- RS-018-024 (pictures): The picture is only 467 x 272 pixels.
+- RS-018-024 (pictures): CHECK: file name and description both say 1879, date field alone says 1897; year kept as 1879, status OK under either date.
+- RS-018-025: Where the ice sat is disputed: Pacyga says 'boxes filled with ice and brine at both ends of the car', the Harding paper says a bunker 'at one end of the car', Wikipedia says a compartment at the top. Not put in the row; the artist should be told.
+- RS-018-025: First builder is disputed too: both named makers are kept.
+- RS-018-025: Wikipedia used for 1880 deliveries and the fleet size because nothing better could be opened.
+- RS-018-025: 'Two carloads of dressed beef' in the Pacyga quote was a trial before Chase's car; it is used only to show the goods.
+- RS-018-025: Chase's U.S. patent 263,285 (1882) turned out to be a refrigerator wagon for roads, not this car, and was not used.
+- RS-018-025: Checker: Encyclopedia.com puts Chase's design in 1877; Wikipedia says 1878, and Pacyga says the year after a trial of 1877.
+- RS-018-025: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-025 (pictures): No Swift refrigerator car file turned up.
+- RS-018-025 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-025 (pictures): No build note: nothing seen.
+- RS-018-026: The museum labels the car GG and calls it a pioneer hopper, so 'gondola' in the name is the source's own prototype name.
+- RS-018-026: Capacity and length are not on the museum page and are left blank.
+- RS-018-026: Checker: the museum page does not say what No. 1818 is made of; it only says early coal hoppers were mostly of wood.
+- RS-018-026: searched, none found: left side, interior, drawing
+- RS-018-026 (pictures): No separate Commons search was made; the file came from the record's lead.
+- RS-018-027: SUBSTITUTION: assigned type was class XL. No allowed source gave any fact on XL except one archive drawing number, so class X23, the next standard type with museum sources, is recorded under this ID.
+- RS-018-027: The two museums give different lengths; one may be over couplers, neither says. Both kept.
+- RS-018-027: Northern Ohio car was rebuilt as a work car in 1944, so its size and look may differ from as built.
+- RS-018-027: Capacity not given by either museum.
+- RS-018-027: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-027 (pictures): Files titled Pennsylvania Railroad box car (No. 19103, and one at Ralston Steel Car Company) exist; class X23 not confirmed, not opened.
+- RS-018-027 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-027 (pictures): No build note: nothing seen.
+- RS-018-028: SUBSTITUTION: assigned type was the Harriman common-standard B-50 boxcar. No allowed source with facts on the pre-1920 B-50 cars could be opened (only later B-50-14 and B-50-18 museum cars, and fan pages), so this other Union Pacific boxcar of the same years is recorded instead. It is not a Common Standard car.
+- RS-018-028: The museum calls it a prototype; the page does not say how many McKeen boxcars were made.
+- RS-018-028: Utah Digital Newspapers showed a bot check and was skipped.
+- RS-018-028: The museum's 'oldest' and 'only preserved' claims appear only in quotes, not in the row.
+- RS-018-028: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-028 (pictures): Several Union Pacific box car files exist; none is titled as the McKeen car, not opened.
+- RS-018-028 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-028 (pictures): No build note: nothing seen.
+- RS-018-029: All table facts come from the U3 row (road numbers 8405-9954) of the society's ore car roster; quotes are single cell texts. The builder cell is blank.
+- RS-018-029: The page's text says steel cars came 'by the 1910s' but its own table lists steel cars from 1899 (class U, 5 cars); the table is followed.
+- RS-018-029: The page speaks of a 24-foot standard for ore cars in general, not of U3, so length is blank.
+- RS-018-029: Chose U3 because it is the largest DM&N steel class in the table; Great Northern cars had no citable source.
+- RS-018-029: Checker: The society's table prints no units; pounds follow from its text, which calls the first steel cars 50-ton cars.
+- RS-018-029: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-029 (pictures): No Missabe ore car file turned up. Files titled United States Steel ore car, Virginia, Minnesota, exist; class U3 not confirmed, not opened.
+- RS-018-029 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-029 (pictures): No build note: nothing seen.
+- RS-018-030: The brief says Pressed Steel Car Co.; the 1897 builder was Schoen Pressed Steel Company, which merged into Pressed Steel Car Company in 1899 (Wikipedia, not cited).
+- RS-018-030: Source tons are US (short) tons by context, so no conversion entry was added (the guide has only a long-ton kind).
+- RS-018-030: Checker: First-built year blank: 1897 is the contract year. The page gives two award dates, 26 March 1897 and April 1897.
+- RS-018-030: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-030 (pictures): Files of Pennsylvania Railroad 33164 (class GL, 1898, also by Schoen per the record's lead) exist; a different class, so not used.
+- RS-018-030 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-030 (pictures): No build note: nothing seen.
+- RS-018-031: The museum's quick facts call 1907 a 'Rebuild Date' while its text says the car was built in 1907; the text is followed.
+- RS-018-031: Chosen over older bobbers because it has the fullest sourced facts; the type dates from the 1870s per the same page.
+- RS-018-031: Checker: The museum page calls its display hall the National Museum of Railroad History & Innovation.
+- RS-018-031: searched, none found: front, interior, drawing
+- RS-018-031 (pictures): Which side of the car is shown cannot be told; 'left side' only means a side view.
+- RS-018-031 (pictures): The paint is the later Baltimore & Ohio look, not the 1907 Buffalo & Susquehanna look.
+- RS-018-032: The 700 series was a sister series; this record is the 800 series only.
+- RS-018-032: Source tons are US (short) tons by context, so no conversion entry was added (the guide has only a long-ton kind).
+- RS-018-032: Page is a stored copy with no retrieval date given; survivor checked date is the day of reading.
+- RS-018-032: Checker: No page says in so many words that 871 is an 800 series car; it follows from the number and from its place on the 800 series page. As built the cars had slatted coke racks, removed in 1918 when 6-inch side boards were added, so the restored late-1920s look is not the 1904 look.
+- RS-018-032: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-032 (pictures): No file titled as a Rio Grande gondola or drop-bottom car turned up.
+- RS-018-032 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-032 (pictures): No build note: nothing seen.
+- RS-018-032 (pictures): CHECK: one more Commons search. The Pagosa Junction gondola photo shows No. 1530, not an 800 series car, so not used.
+- RS-018-033: Total steel hoppers: Trains says 275 commissioned; the Friends give 10 plus about 250.
+- RS-018-033: No. 802 now is a side-discharge car, not as built.
+- RS-018-033: Capacity and length are on neither page and are blank (the brief's 70,000 lb was not confirmed).
+- RS-018-033: 'Hopper' No. 802's year of return: the Friends say spring 2008, Trains says June 2008.
+- RS-018-033: Checker: The 3-foot gauge quote comes from a Trains caption about the railroad's engine No. 15; it gives the railroad's gauge.
+- RS-018-033: searched, none found: side, three-quarter, front, interior, drawing
+- RS-018-033 (pictures): Commons search found a three-bay East Broad Top hopper (No. 853) and two general views; none shown to be the 1913 two-bay car, so not used.
+- RS-018-033 (pictures): Only a grouped search of Wikimedia Commons file titles was made; pictures with other titles may exist.
+- RS-018-033 (pictures): No build note: nothing seen.
+- RS-018-034: Chosen over the Russel car: no allowed source with Russel car figures was found (michiganrailroads.com only says Russel made an 8-wheel logging car).
+- RS-018-034: Catalog's $78.50 is a car cost per thousand feet of logs, not a price for a car, so price is blank.
+- RS-018-034: Railroad is blank: the catalog text does not name a buyer in the part read. Project Gutenberg's own title gives 1912; the title page says December 1913.
+- RS-018-034: Source tons are US (short) tons by context, so no conversion entry was added (the guide has only a long-ton kind).
+- RS-018-034: searched, none found: left side, front, drawing
+- RS-018-034 (pictures): Direct image address not shown by the browser, so left blank; the picture is on the page just above the 'Red River' heading.
+- RS-018-034 (pictures): OK because the catalog title page shows December, 1913.
+- RS-018-034 (pictures): CHECK: picture seen on the page; title page prints December, 1913 although the web page title says December, 1912; printed date kept.
