@@ -2,7 +2,7 @@
 
 - 87 records. Sources: the 1868 commission report on Irish railways (page images), the farm labourers report for 1914 (page images), a 2019 University College Cork thesis that quotes company minutes, pay awards and newspapers for 1922 to 1924, and two papers of the Irish economic research institute (1962 and 1985) that quote CIE reports.
 - Split years are filed under the ending year: 1961/62 is 1962.
-- Money: British pounds, shillings and pence up to 1924. The 1962 and 1985 papers print only "£" and "pence". They are about the Irish state, so the currency is written as Irish pounds and Irish pence. That is our reading, not printed words.
+- Money: British pounds, shillings and pence up to 1924. The 1962 and 1985 papers print only "£" and "pence" and never say Irish pounds, so the currency is written "£ (as printed)" and "pence (as printed)". Both papers are about Ireland.
 - Freight income per ton-mile: rate_kind is empty because the tables do not say "average" for it. The cattle table does.
 - Distances beside CIE rates are average hauls. Distances in the 1868 rows are bands.
 - Yearly CIE tables leave out traffic taken over from the Great Northern Railway in 1958. The 1962 tables 12, 13 and 15 are not marked that way, and their figures are higher, so 1962 rows are not fully comparable with 1960.
@@ -33,3 +33,10 @@
 - Nothing new for 1834 to 1867, the 1930s or 1940s, or after 1980.
 
 - archive.oireachtas.ie was not opened in this batch and is not to be opened in later ones: it is part of oireachtas.ie, which showed a human check.
+
+## Independent check
+- All 87 records kept. All cited pages were reopened and every number matched. Changes were to money labels, 1962 comparability notes, second-hand pay labels and a few quotes: see batch-107-check.csv.
+- The 1868 charges include terminal charges (Table LL). Cleaners' pay in 1922 rests partly on a strike committee's demands, though the columns used are headed "award".
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
