@@ -5378,6 +5378,90 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Photographer unknown, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Twello_train_station_(1900).jpg>
   - Saved as: files/52-007-P1 (stories 52-007)
+- **Vertrek van de eerste trein van Amsterdam naar Haarlem, Inventarisnummer NL-HlmNHA 53005227 (cropped).JPG**
+  - License: CC0
+  - Rights holder: Michel Mourot and Desguerrois & Co. (Noord-Hollands Archief)
+  - Credit line: Michel Mourot and Desguerrois & Co. (Noord-Hollands Archief), CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vertrek_van_de_eerste_trein_van_Amsterdam_naar_Haarlem,_Inventarisnummer_NL-HlmNHA_53005227_(cropped).JPG>
+  - Saved as: files/52-008-P1 (stories 52-008)
+- **Inwijding van de spoorweg tussen Amsterdam en Haarlem, 19 september 1839, RP-P-OB-76.770.jpg**
+  - License: CC0
+  - Rights holder: Rijksmuseum
+  - Credit line: Rijksmuseum, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inwijding_van_de_spoorweg_tussen_Amsterdam_en_Haarlem,_19_september_1839,_RP-P-OB-76.770.jpg>
+  - Saved as: files/52-008-P2 (stories 52-008)
+- **Station d'Eenhonderd Roe.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Marion Golsteijn
+  - Credit line: Marion Golsteijn, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_d'Eenhonderd_Roe.JPG>
+  - Saved as: files/52-008-P3 (stories 52-008)
+- **Voormalig station te Leiden.jpg**
+  - License: Public domain
+  - Rights holder: Hollandsche IJzeren Spoorweg-Maatschappij
+  - Credit line: Hollandsche IJzeren Spoorweg-Maatschappij, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Voormalig_station_te_Leiden.jpg>
+  - Saved as: files/52-014-P1 (stories 52-014)
+- **Gegevens cataloguskaartje (oude) (2de) Spoorwegstation (Stationsplein, zuidwestzijde, Inventarisnummer NL-HlmNHA 1100 KNA006001230.JPG**
+  - License: CC0
+  - Rights holder: Unknown author (Noord-Hollands Archief)
+  - Credit line: Unknown author (Noord-Hollands Archief), CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gegevens_cataloguskaartje_(oude)_(2de)_Spoorwegstation_(Stationsplein,_zuidwestzijde,_Inventarisnummer_NL-HlmNHA_1100_KNA006001230.JPG>
+  - Saved as: files/52-014-P2 (stories 52-014)
+- **ErfgoedLeiden LEI001013299 Station Leiden, Stationsplein 1.jpg**
+  - License: Public domain
+  - Rights holder: Jan Goedeljee (Erfgoed Leiden)
+  - Credit line: Jan Goedeljee (Erfgoed Leiden), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ErfgoedLeiden_LEI001013299_Station_Leiden,_Stationsplein_1.jpg>
+  - Saved as: files/52-014-P3 (stories 52-014)
+- **HUA-38181-Gezicht op het station van de Nederlandsche Rhijnspoorweg Maatschappij NRS aan het Stationsplein te Utrecht.jpg**
+  - License: Public domain
+  - Rights holder: H. J. Backer and Michel Mourot (Het Utrechts Archief)
+  - Credit line: H. J. Backer and Michel Mourot (Het Utrechts Archief), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HUA-38181-Gezicht_op_het_station_van_de_Nederlandsche_Rhijnspoorweg_Maatschappij_NRS_aan_het_Stationsplein_te_Utrecht.jpg>
+  - Saved as: files/52-015-P1 (stories 52-015, 52-016)
+- **HUA-38183-Gezicht op het Stationsplein met het gebouw van de Nederlandsche Rhijnspoorweg maatschappij NRS te Utrecht uit het noorden.jpg**
+  - License: Public domain
+  - Rights holder: A. Wouters (Het Utrechts Archief)
+  - Credit line: A. Wouters (Het Utrechts Archief), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HUA-38183-Gezicht_op_het_Stationsplein_met_het_gebouw_van_de_Nederlandsche_Rhijnspoorweg_maatschappij_NRS_te_Utrecht_uit_het_noorden.jpg>
+  - Saved as: files/52-015-P2 (stories 52-015)
+- **Arnhem station 2017 3.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Steven Lek
+  - Credit line: Steven Lek, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arnhem_station_2017_3.jpg>
+  - Saved as: files/52-016-P2 (stories 52-016)
+- **Station Dronten 1.JPG**
+  - License: Public domain
+  - Rights holder: Maurits90
+  - Credit line: Maurits90, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Dronten_1.JPG>
+  - Saved as: files/53-007-P1 (stories 53-007)
+- **Nieuwe spoorbrug Zwolle Hattem.jpg**
+  - License: CC0
+  - Rights holder: Berend Jan Stijf
+  - Credit line: Berend Jan Stijf, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nieuwe_spoorbrug_Zwolle_Hattem.jpg>
+  - Saved as: files/53-007-P2 (stories 53-007)
+- **Tunnel Drontermeer 2.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Mauritsvink
+  - Credit line: Mauritsvink, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tunnel_Drontermeer_2.jpg>
+  - Saved as: files/53-007-P3 (stories 53-007)
+- **Panorama Station Rotterdam Centraal 2014.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: WKZH4B
+  - Credit line: WKZH4B, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Panorama_Station_Rotterdam_Centraal_2014.JPG>
+  - Saved as: files/53-009-P1 (stories 53-009)
+- **Rotterdam Hauptbahnhof 4.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Zairon
+  - Credit line: Zairon, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rotterdam_Hauptbahnhof_4.jpg>
+  - Saved as: files/53-009-P2 (stories 53-009)
 - **The 'Woosung Road' in June 1876 shortly before the opening of the line in Shanghai. On the left is construction engine 'PIONEER' and centre is 'CELESTIAL EMPIRE' hauling the passenger carriages. Photograph by L. F. Fisler.webp**
   - License: Public domain
   - Rights holder: None (public domain)
