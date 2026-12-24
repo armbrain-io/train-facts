@@ -1,0 +1,171 @@
+
+## Checking (2026-12-24 15:13 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-25-check.csv. No record was removed.
+
+## Calls and gaps by record
+
+- RS-025-001: Wikipedia used where no better page was found or opened; infobox quotes are the bare cell text.
+- RS-025-001: The page lists number ranges only, so number_built is empty.
+- RS-025-001: "Numerous defects" concerns the early maker-designed trial engines; table figures are for the standard design.
+- RS-025-001: searched, none found: left side, front, cab, drawing
+- RS-025-001 (pictures): Caption of P01 gives the builder as Jung, 1939; the plate on the engine reads Maschinenfabrik Esslingen. Not settled.
+- RS-025-001 (pictures): P02: Commons assumes own work; the uploader names himself as photographer in the text.
+- RS-025-001 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-002: Wikipedia used where no better page was found or opened; infobox quotes are the bare cell text.
+- RS-025-002: Kö 4290 was rebuilt in 1955 with a fluid gearbox and the museum figures may be for its later state.
+- RS-025-002: searched, none found: left side, front, cab, drawing
+- RS-025-002 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-003: Wikipedia used where no better page was found or opened; infobox quotes are the bare cell text. This record rests on Wikipedia alone.
+- RS-025-003: The page gives two power figures; both kept.
+- RS-025-003: searched, none found: left side, front, cab, drawing
+- RS-025-003 (pictures): P02: released by its photographer (self-photographed, PD-user tag).
+- RS-025-003 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-004: The locomotive builder is not named on any page opened that the source rules allow, so maker is empty.
+- RS-025-004: country rests on the DRG (German Reichsbahn) listing.
+- RS-025-004: Same slide also gives driving wheel diameter 1400 mm ("DT = 1400 mm") and jackshaft drive ("Blindwelle + Stangenantrieb").
+- RS-025-004: Model-maker pages describe this engine but are not allowed as sources.
+- RS-025-004: searched, none found: left side, front, cab, drawing
+- RS-025-004 (pictures): P01: own work released by its photographer.
+- RS-025-004 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-005: The two museums differ on weight and speed because they describe engines of different batches; both kept.
+- RS-025-005: It is not clear whether the 292 includes postwar engines.
+- RS-025-005: searched, none found: left side, front, cab, drawing
+- RS-025-005 (pictures): Both pictures show V 36.4 numbers, the postwar MaK version, not a wartime engine.
+- RS-025-005 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-006: Source is the owning club; its English page is a rough translation, quoted as printed.
+- RS-025-006: Gauge, length and number built are not on the page, so those fields and the narrow-gauge tag are left out.
+- RS-025-006: A Neuwied town PDF on this type is reachable only as a web-archive copy, so it was not opened.
+- RS-025-006: searched, none found: left side, front, cab, drawing
+- RS-025-006 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-007: Wikipedia used where no better page was found or opened; infobox quotes are the bare cell text. This record rests on Wikipedia alone.
+- RS-025-007: V 80 002, the first museum engine, was in the Nuremberg depot fire of Oct 17, 2005.
+- RS-025-007: searched, none found: front, cab, drawing
+- RS-025-007 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-008: Wikipedia used where no better page was found or opened; infobox quotes are the bare cell text. This record rests on Wikipedia alone.
+- RS-025-008: V 200.1 (Class 221) is a separate class and not covered here.
+- RS-025-008: searched, none found: left side, front, cab, drawing
+- RS-025-008 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-009: Retirement left empty: the source only gives dates for some sub-groups.
+- RS-025-009: First year: 1955 prototypes in both sources; the Wikipedia table starts at 1956. The 53 t figure is the heavy version.
+- RS-025-009: searched, none found: front, cab, drawing
+- RS-025-009 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-010: Wikipedia used where no better page was found or opened; infobox quotes are the bare cell text. This record rests on Wikipedia alone.
+- RS-025-010: searched, none found: left side, front, cab, drawing
+- RS-025-010 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-011: V 100.10, V 100.20 and the 213 are kept in one record because they are one design family.
+- RS-025-011: Retirement left empty: the page gives 2001 without a clear sub-class.
+- RS-025-011: searched, none found: left side, cab, drawing
+- RS-025-011 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-012: Rounded "16 m" kept as printed.
+- RS-025-012: The later members of the V 160 family (V 162, 210, 215, 218, 219) are separate classes.
+- RS-025-012: Replacement by converted Class 218s is mentioned in the article but its scope was unclear, so replaced_by is empty.
+- RS-025-012: searched, none found: left side, front, cab, drawing
+- RS-025-012 (pictures): P01: own work released by its photographer. The red second engine is not identified.
+- RS-025-012 (pictures): 216 224 shows a private owner emblem.
+- RS-025-012 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-013: V 15, V 18, V 22/V 23 and 102.1 are kept in one record because they are one line of development; the counts overlap in unclear ways and are not added up.
+- RS-025-013: Length differs: 6,490 mm (Wikipedia) and 6940 mm (KuLaDig); one may be a digit swap. Both kept.
+- RS-025-013: The register engine (V 18 B, about 1962) is listed with 162 kW and 55 km/h, which match the V 23.
+- RS-025-013: searched, none found: left side, cab, drawing
+- RS-025-013 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-014: Engine in the register entry carries a 1987 replacement motor of the same power class.
+- RS-025-014: searched, none found: left side, front, cab, drawing
+- RS-025-014 (pictures): P01: photographer and uploader differ and the source is the uploader's collection, with no permission seen, so DO NOT USE.
+- RS-025-014 (pictures): File:DR-Baureihe V 60 346 001 2024-05-20 JM 5D412105.jpg on Commons is GFDL 1.2 only, outside the allowed licenses, so left out.
+- RS-025-014 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-015: The Dresden transport museum entry is for a 1:10 model but also describes the real class; only class facts are quoted.
+- RS-025-015: That museum says "die größten Diesellokomotiven in der DDR"; not repeated in the summary.
+- RS-025-015: Wikipedia says DB AG withdrew the last in 1995, but the Wittenberge museum says 118 748 stayed at DB AG until 1998; both noted.
+- RS-025-015: searched, none found: left side, front, cab, drawing
+- RS-025-015 (pictures): P02: credited to LVT but uploaded by another user with no permission seen, so DO NOT USE.
+- RS-025-015 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-016: Sources differ on number built (over 1,150 and 1,145), first year (1966, 1967) and length (two versions); all kept.
+- RS-025-016: The museum sentence on light to medium traffic describes the role first meant for Soviet engines, which the V 100 was developed to replace.
+- RS-025-016: brandenburg.museum-digital.de object 38241 (a V 100) twice returned a 502 error.
+- RS-025-016: searched, none found: left side, front, cab, drawing
+- RS-025-016 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-017: Class 131 (76 built, geared for 100 km/h) is a separate class and has no record here.
+- RS-025-017: Weight and power are from Wikipedia only.
+- RS-025-017: The capacity sentence is given for the unmodified classes of the family.
+- RS-025-017: searched, none found: left side, front, cab, drawing
+- RS-025-017 (pictures): Year of P01 is uncertain: the page says 2000 but its category says 2016.
+- RS-025-017 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-018: Wikipedia's infobox build range 1973-1982 covers the whole family, so it is not used for class 132.
+- RS-025-018: Fuel: Wikipedia 6000 litres (unmodified classes) and DB sheet 5400 l are both kept as facts.
+- RS-025-018: searched, none found: front, cab, drawing
+- RS-025-018 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-019: Wikipedia only: no museum or operator page with usable text was found.
+- RS-025-019: The infobox marks the power figures (×2), read here as two engines per locomotive; which version had which is not stated.
+- RS-025-019: Survivors left blank: the page says nothing on preserved engines.
+- RS-025-019: searched, none found: left side, cab, drawing
+- RS-025-019 (pictures): The year is from the file titles; the page date fields show 2010.
+- RS-025-019 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-020: Wikipedia only.
+- RS-025-020: The page's words 'at the time, the strongest four-axle German diesel locomotive' are kept only as a quote.
+- RS-025-020: Dates of the failures are from the same page, reported by the fetch outside the quoted words.
+- RS-025-020: Wheel arrangement left blank: Wikipedia prints Bo'Bo' but also a hydraulic transmission, which does not fit.
+- RS-025-020: searched, none found: left side, front, cab, drawing
+- RS-025-020 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-021: The infobox gives build dates 1971 and 1974; the museum gives 1971-1972 for 202 004. last_built left blank because of this.
+- RS-025-021: The museum text on 202 004-8 (Technoseum, Mannheim) is in German even on the English page.
+- RS-025-021: Museum-digital's German page returned an error (502), so the English address is cited.
+- RS-025-021: searched, none found: left side, front, cab, drawing
+- RS-025-021 (pictures): Only 202 003 is shown; the other two prototypes are not.
+- RS-025-021 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-022: The earlier V 23 (102.0), built from 1968, is a different class.
+- RS-025-022: Length, weight and speed left blank: Wikipedia's figures are for V 15 and V 23, not 102.1.
+- RS-025-022: The museum gives a wheelbase of 3.560 mm (3,560 mm), lengthened from the V 23; there is no field for it.
+- RS-025-022: searched, none found: left side, front, cab, drawing
+- RS-025-022 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-023: The EU project page gives a total cost of €2,922,853 and an EU share of €876,856 for the whole test project; not used as a price.
+- RS-025-023: Survivors left blank: the page's 'remains in service' line has no date.
+- RS-025-023: HGK numbers: the page prints EN 11, 12 and 13; other listings say DE 11, 12 and 13.
+- RS-025-023: searched, none found: left side, front, cab, drawing
+- RS-025-023 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-024: Wikipedia only; HGK's own data sheet is cited there but is offline.
+- RS-025-024: The off-centre cab and the total of sixteen (5+5+6) come from the same page.
+- RS-025-024: searched, none found: left side, three-quarter, cab, drawing
+- RS-025-024 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-025: Filed under Germany for the prototype shown in Kassel and the 11 German engines; the Pakistani and Malaysian engines differ in length, gauge and tank.
+- RS-025-025: The Wikipedia page gives 2,460 kW in its infobox and 2,430 kW in its text.
+- RS-025-025: searched, none found: left side, front, cab, drawing
+- RS-025-025 (pictures): P01: photographer and uploader have different names and no permission was seen, so DO NOT USE.
+- RS-025-025 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-026: The G 1206-2 (11 built, 920 kW) is a different version and not counted.
+- RS-025-026: Spitzke's figures are for its own engine; Wikipedia gives 80-90 t for the type.
+- RS-025-026: searched, none found: front, three-quarter, cab, drawing
+- RS-025-026 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-027: Wikipedia and the 2006 magazine disagree on starting pull and fuel; both are kept.
+- RS-025-027: Magazine figures were printed before the first engine ran.
+- RS-025-027: The year 2008 for the HVLE plan is inferred from the article's mention of InnoTrans 2008.
+- RS-025-027: searched, none found: left side, front, cab, drawing
+- RS-025-027 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-028: Two totals are printed: €250m (Railway Gazette, at the order) and 240 million euros to be invested by 2015 (VerkehrsRundschau, 2011).
+- RS-025-028: Wikipedia's infobox gives 1,200 kW for the type; the DB engines are given as 1000 kW in both magazines.
+- RS-025-028: It was bought to replace DB classes 291 and 295 (Railway Gazette).
+- RS-025-028: searched, none found: left side, front, cab, drawing
+- RS-025-028 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-029: first_built and number_built left blank: the pages give orders and delivery plans (up to 200 under the framework, first 20 firm, eight for Südostbayernbahn), not build counts.
+- RS-025-029: The four engines are quoted at 540 kW each at the order in 2011 and 563 kW each later.
+- RS-025-029: On the Munich-Simbach line it was bought to replace class 218.
+- RS-025-029: Bombardier's own news page showed only a bot-check resource; skipped.
+- RS-025-029: Fault reports were found only on an enthusiast blog, so known_faults is blank.
+- RS-025-029: searched, none found: left side, front, cab, drawing
+- RS-025-029 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-030: One of its four versions (H3 Battery) has no diesel engine.
+- RS-025-030: 'Scaxony-Anhalt' is the source's own misspelling.
+- RS-025-030: Count is of orders, not engines built.
+- RS-025-030: The DB sustainability page was a stored copy retrieved Nov 10, 2026.
+- RS-025-030: searched, none found: front, cab, drawing
+- RS-025-030 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-031: German brochure uses a full stop for thousands: 10.350 mm is 10,350 mm.
+- RS-025-031: Wikipedia gives top speeds of 40 or 80 km/h, the maker's brochure 35 (optionally up to 80). The maker's figure is used.
+- RS-025-031: The brochure is hosted by the magazine Eisenbahn-Kurier.
+- RS-025-031: VPS planned to replace 43 LHB 530C shunters of the 1960s with modern designs (Railway Gazette).
+- RS-025-031: searched, none found: left side, front, cab, drawing
+- RS-025-031 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
+- RS-025-032: The maker's sheet uses a full stop for thousands: 17.000 mm is 17,000 mm.
+- RS-025-032: last_built left blank: the page says it is still in production.
+- RS-025-032: searched, none found: left side, front, cab, drawing
+- RS-025-032 (pictures): Search was short: Commons title searches only, at most 2 pictures kept. Missing views may exist.
