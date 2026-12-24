@@ -4850,6 +4850,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Salvatore Fergola, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fergola,_Salvatore_The_Inauguration_of_the_Naples_-_Portici_Railway,_1840.JPG>
   - Saved as: files/46-002-P1 (stories 46-002)
+- **La ferrovia funicolare sul Vesuvio. La corsa d’inaugurazione.jpg**
+  - License: CC0
+  - Rights holder: Cosenza, L'Illustrazione Italiana
+  - Credit line: Cosenza, L'Illustrazione Italiana, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_ferrovia_funicolare_sul_Vesuvio._La_corsa_d’inaugurazione.jpg>
+  - Saved as: files/46-003-P1 (stories 46-003)
+- **L’inaugurazione della ferrovia funicolare del Vesuvio.jpg**
+  - License: CC0
+  - Rights holder: Cosenza, L'Illustrazione Italiana
+  - Credit line: Cosenza, L'Illustrazione Italiana, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:L’inaugurazione_della_ferrovia_funicolare_del_Vesuvio.jpg>
+  - Saved as: files/46-003-P2 (stories 46-003)
 - **Stazione Milano Porta Nuova (I).JPG**
   - License: Public domain
   - Rights holder: Arbalete
@@ -4880,12 +4892,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Conca d' Oro, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Bagheria.jpg>
   - Saved as: files/46-015-P1 (stories 46-015)
+- **Frascati rail.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Renato Clementi
+  - Credit line: Renato Clementi, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frascati_rail.jpg>
+  - Saved as: files/46-018-P1 (stories 46-018)
 - **Pio IX affacciato dal treno papale.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Michele Danesi, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pio_IX_affacciato_dal_treno_papale.jpg>
   - Saved as: files/46-019-P1 (stories 46-019)
+- **Stazione di Portese.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Portese.jpg>
+  - Saved as: files/46-020-P1 (stories 46-020)
+- **Ferrovia Tirrenica Maccarese.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Manny Mannheimer
+  - Credit line: Manny Mannheimer, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_Tirrenica_Maccarese.jpg>
+  - Saved as: files/46-020-P2 (stories 46-020)
+- **Stazione Civitavecchia.jpg**
+  - License: Public domain
+  - Rights holder: Shapiro1983
+  - Credit line: Shapiro1983, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stazione_Civitavecchia.jpg>
+  - Saved as: files/46-020-P3 (stories 46-020, 46-022)
+- **Tevere - ponte Industria 1030875.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Lalupa
+  - Credit line: Lalupa, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tevere_-_ponte_Industria_1030875.JPG>
+  - Saved as: files/46-021-P1 (stories 46-021)
+- **MontaltoDiCastroStazione1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: LigaDue
+  - Credit line: LigaDue, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:MontaltoDiCastroStazione1.jpg>
+  - Saved as: files/46-022-P1 (stories 46-022)
 - **Chemin de fer du Mont-Cenis.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -4910,6 +4958,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Leopoldo Metlicovitz, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Leopoldo_Metlicovitz_'s_Expo's_poster_with_railwaymen_watching_Milan_from_the_Simplon_Tunnel's_portal.jpg>
   - Saved as: files/46-028-P2 (stories 46-028)
+- **Bellano - stazione ferroviaria .jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Arbalete
+  - Credit line: Arbalete, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bellano_-_stazione_ferroviaria_.jpg>
+  - Saved as: files/46-032-P1 (stories 46-032)
+- **Colico - stazione ferroviaria - fabbricato viaggiatori lato strada.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Halina Frederiksen
+  - Credit line: Halina Frederiksen, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Colico_-_stazione_ferroviaria_-_fabbricato_viaggiatori_lato_strada.jpg>
+  - Saved as: files/46-032-P2 (stories 46-032)
 - **Porretta-Ponte ferroviario della porrettana.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Tuscanycalling
@@ -4940,6 +5000,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_funicolare_di_Superga.jpg>
   - Saved as: files/46-035-P2 (stories 46-035)
+- **Viadotto del Paglia - ETR.500.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kabelleger / David Gubler
+  - Credit line: Kabelleger / David Gubler, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viadotto_del_Paglia_-_ETR.500.jpg>
+  - Saved as: files/47-004-P1 (stories 47-004)
 - **Italienischer Königswagen 2.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4976,6 +5042,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Mfaist, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:ZRBSuperga.jpg>
   - Saved as: files/47-037-P1 (stories 47-037)
+- **Inaugurazione Metropolitana di Roma - 1955.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inaugurazione_Metropolitana_di_Roma_-_1955.jpg>
+  - Saved as: files/47-039-P1 (stories 47-039)
+- **L06 861 Hp Colosseo.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Falk2
+  - Credit line: Falk2, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:L06_861_Hp_Colosseo.jpg>
+  - Saved as: files/47-039-P2 (stories 47-039)
 - **La Mataró por Garbayo.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4994,12 +5072,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: GsusLopez / Wikimedia Commons / CC BY-SA 3.0
   - Page: <https://commons.wikimedia.org/wiki/File:Estacion_de_ferrocarril.jpg>
   - Saved as: files/48-003-P1 (stories 48-003)
+- **Alvia S-130 passing through station Busdongo.jpg**
+  - License: CC BY 2.0
+  - Rights holder: VivirElTren.es
+  - Credit line: VivirElTren.es, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Alvia_S-130_passing_through_station_Busdongo.jpg>
+  - Saved as: files/48-006-P1 (stories 48-006)
+- **Busdongo estación.jpg**
+  - License: CC BY 2.0
+  - Rights holder: José Antonio Gil Martínez
+  - Credit line: José Antonio Gil Martínez, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Busdongo_estación.jpg>
+  - Saved as: files/48-006-P2 (stories 48-006)
 - **Estación de Chamberí (13).jpg**
   - License: CC BY 2.0
   - Rights holder: Antonio Tajuelo
   - Credit line: Antonio Tajuelo, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Chamber%C3%AD_(13).jpg>
   - Saved as: files/49-004-P1 (stories 49-004)
+- **Toledo station June 2016 panorama.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: King of Hearts
+  - Credit line: King of Hearts, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Toledo_station_June_2016_panorama.jpg>
+  - Saved as: files/49-006-P1 (stories 49-006)
+- **Arnedillo - 003 (30083251824).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Luis Rogelio HM
+  - Credit line: Luis Rogelio HM, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arnedillo_-_003_(30083251824).jpg>
+  - Saved as: files/49-009-P1 (stories 49-009)
+- **Estació de metro de Lesseps 04.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Nicholas Gemini
+  - Credit line: Nicholas Gemini, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estació_de_metro_de_Lesseps_04.jpg>
+  - Saved as: files/49-010-P1 (stories 49-010)
+- **Puertollano - Estación de Adif 1.jpg**
+  - License: CC0
+  - Rights holder: Zarateman
+  - Credit line: Zarateman, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Puertollano_-_Estación_de_Adif_1.jpg>
+  - Saved as: files/49-012-P1 (stories 49-012)
+- **Canfranc Estación. Puerta de acceso.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Lozano Manzanedo
+  - Credit line: Lozano Manzanedo, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Canfranc_Estación._Puerta_de_acceso.jpg>
+  - Saved as: files/49-013-P1 (stories 49-013)
+- **Vall de nuria-ripolles-2009 (8).JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Alberto-g-rovi
+  - Credit line: Alberto-g-rovi, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vall_de_nuria-ripolles-2009_(8).JPG>
+  - Saved as: files/49-015-P1 (stories 49-015)
+- **Estació vall de Núria.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Chixoy
+  - Credit line: Chixoy, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estació_vall_de_Núria.JPG>
+  - Saved as: files/49-015-P2 (stories 49-015)
 - **Hendaya - Gare d'Hendaye 1.jpg**
   - License: CC0 1.0
   - Rights holder: Zarateman (rights waived)
@@ -5012,6 +5144,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Robot8A, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Frontal_antigua_estaci%C3%B3n_de_Atocha.jpg>
   - Saved as: files/49-027-P1 (stories 49-027)
+- **AVE en Sevilla, en la estación de Santa Justa, tren Serie 100 de Renfe.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Carlos Teixidor Cadenas
+  - Credit line: Carlos Teixidor Cadenas, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:AVE_en_Sevilla,_en_la_estación_de_Santa_Justa,_tren_Serie_100_de_Renfe.JPG>
+  - Saved as: files/49-039-P1 (stories 49-039)
+- **J29 337 Bf Puertollano, 9 100 210.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Falk2
+  - Credit line: Falk2, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:J29_337_Bf_Puertollano,_9_100_210.jpg>
+  - Saved as: files/49-039-P2 (stories 49-039)
 - **Pferdeeisenbahn Budweis Linz Waechterhaus 39.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Dralon
