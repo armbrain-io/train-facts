@@ -7,7 +7,7 @@
 - Canada 1998 figures come from the running text, which gives round hundreds of dollars.
 - Canada 2008 was read in the French edition, so job names are French with English in brackets.
 - Hungary: figures are for an occupation across the whole economy, from a May survey, and are not limited to one railway. Conductors include sleeping-car conductors.
-- Britain 1993: the July 1994 answer prints the same percentiles without a money sign; the October 1994 answer heads them "Average gross weekly pay (£)", so that one is cited. Hansard pages from 1981 and 1994 name no country in the tables, so the country rests on the page's own "UK Parliament" line.
+- Britain 1993: the July 1994 answer prints the same percentiles without a money sign; the October 1994 answer heads them "Average gross weekly pay (£)", so that one is cited. Hansard pages from 1981 and 1994 name no country in the tables; they cite the New Earnings Survey, and the October 1989 answer says those surveys were made in Great Britain and Northern Ireland, so the country fact cites that answer.
 - Comparison pay for non-railway jobs is in the costs file, kind "everyday price", and each row says it is not railway pay.
 - South Africa 1988: one figure from a labour journal article, not a pay table. It covers most of the strikers, not a named job.
 
@@ -26,3 +26,6 @@
 
 ## Gaps
 - No rows for Germany, Japan, India, Brazil, Poland or France: the pages found either had no railway figures or could not be read. German civil service pay books were opened but name no railway jobs.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
