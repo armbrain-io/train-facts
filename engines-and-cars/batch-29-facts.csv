@@ -20,13 +20,12 @@ RS-029-002,designer,Thomas Russell Crampton,,,https://artsandculture.google.com/
 RS-029-002,first_built,1849,,1849,https://collection.sciencemuseumgroup.org.uk/objects/co26728/working-model-of-express-locomotive-engine-crampton,museum,built by Derosne et Ciel of Paris in 1849.,
 RS-029-002,number_built,12 (this first Nord batch only),,,https://en.wikipedia.org/wiki/Crampton_locomotive,Wikipedia,139–150 (12),
 RS-029-002,wheel_arrangement,4-2-0,,,https://en.wikipedia.org/wiki/Crampton_locomotive,Wikipedia,All were of the 4-2-0 wheel arrangement.,
-RS-029-002,top_speed,reached 100 km/h (speed reached; service or record not stated),km/h,,https://artsandculture.google.com/asset/type-210-locomotive-thomas-russell-crampton/XwGj_69ohoBdNQ?hl=en,museum,reached speeds of 100 km/h,
 RS-029-002,what_it_pulled,express trains,,,https://collection.sciencemuseumgroup.org.uk/objects/co26728/working-model-of-express-locomotive-engine-crampton,museum,"Locomotives of this design worked French express services from 1849 until about 1876,",
 RS-029-002,retired,about 1876 (end of express service for the design in France),,1876,https://collection.sciencemuseumgroup.org.uk/objects/co26728/working-model-of-express-locomotive-engine-crampton,museum,"Locomotives of this design worked French express services from 1849 until about 1876,",
 RS-029-003,name,Est (Paris-Strasbourg) Crampton 4-2-0,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 210 Crampton n°80, Compagnie de Paris à Strasbourg, 1852","Steam locomotive 4-2-0 Crampton no. 80, Paris to Strasbourg Company, 1852"
 RS-029-003,kind,steam,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 210 Crampton n°80, Compagnie de Paris à Strasbourg, 1852","Steam locomotive 4-2-0 Crampton no. 80, Paris to Strasbourg Company, 1852"
 RS-029-003,country,France,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 210 Crampton n°80, Compagnie de Paris à Strasbourg, 1852","Steam locomotive 4-2-0 Crampton no. 80, Paris to Strasbourg Company, 1852"
-RS-029-003,railroad,"Compagnie de Paris à Strasbourg, later Chemins de fer de l'Est",,,https://en.wikipedia.org/wiki/Crampton_locomotive,Wikipedia,"This is number 80 of the Chemin de Fer de l'Est, the Paris- Strasbourg line, which is named ""Le Continent"".",
+RS-029-003,railroad,Compagnie de Paris à Strasbourg; Chemins de fer de l'Est,,,https://en.wikipedia.org/wiki/Crampton_locomotive,Wikipedia,"This is number 80 of the Chemin de Fer de l'Est, the Paris- Strasbourg line, which is named ""Le Continent"".",
 RS-029-003,maker,J. F. Cail & Cie (1852 batch),,,https://en.wikipedia.org/wiki/Crampton_locomotive,Wikipedia,Société J. F. Cail & Cie,
 RS-029-003,maker,Schneider et Cie (1856 batch),,,https://en.wikipedia.org/wiki/Crampton_locomotive,Wikipedia,Schneider et Cie,
 RS-029-003,first_built,1852,,1852,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 210 Crampton n°80, Compagnie de Paris à Strasbourg, 1852","Steam locomotive 4-2-0 Crampton no. 80, Paris to Strasbourg Company, 1852"
@@ -54,6 +53,7 @@ RS-029-004,capacity,"coal 1,500 to 1,600 kg",kg,,https://en.wikipedia.org/wiki/N
 RS-029-004,what_it_pulled,mixed service on main and secondary lines,,,https://en.wikipedia.org/wiki/Nord_401_to_436,Wikipedia,The machines were used for mixed service on many of the main and secondary lines,
 RS-029-004,retired,early 1900s; 15 still in service in 1904,,1904,https://en.wikipedia.org/wiki/Nord_401_to_436,Wikipedia,In 1904 there were still 15 machines remaining in service,
 RS-029-004,retired,early 1900s,,,https://en.wikipedia.org/wiki/Nord_401_to_436,Wikipedia,retired from service in the early 1900s,
+RS-029-004,first_built,1855 (order table),,1855,https://en.wikipedia.org/wiki/Nord_401_to_436,Wikipedia,1855,
 RS-029-005,name,Nord 360 to 399 (modified Engerth 0-8-4T),,,https://en.wikipedia.org/wiki/Nord_360_to_399,Wikipedia,of a modified Engerth design,
 RS-029-005,kind,steam,,,https://en.wikipedia.org/wiki/Nord_360_to_399,Wikipedia,Steam,
 RS-029-005,country,France,,,https://en.wikipedia.org/wiki/Nord_360_to_399,Wikipedia,Dix décennies de locomotives sur le réseau du Nord : 1845-1948,
@@ -69,8 +69,9 @@ RS-029-005,weight,62 to 67 t (locomotive; empty or loaded not stated),t,,https:/
 RS-029-005,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/Nord_360_to_399,Wikipedia,Coal,
 RS-029-005,what_it_pulled,heavy coal trains and freight,,,https://en.wikipedia.org/wiki/Nord_360_to_399,Wikipedia,The machines were used for heavy coal trains and freight service.,
 RS-029-005,retired,1907 to 1910,,1910,https://en.wikipedia.org/wiki/Nord_360_to_399,Wikipedia,The machines were built in 1856–1857 and retired from service in 1907–1910.,
+RS-029-005,first_built,1855 (order table),,1855,https://en.wikipedia.org/wiki/Nord_360_to_399,Wikipedia,1855,
 RS-029-006,name,Est 0.501 to 0.691 (0-8-0),,,https://en.wikipedia.org/wiki/Est_0.501_to_0.691,Wikipedia,Est 0.501 to 0.691,
-RS-029-006,kind,steam,,,https://en.wikipedia.org/wiki/Est_0.501_to_0.691,Wikipedia,Les Locomotives à Vapeur de la S.N.C.F. Région Est,The steam locomotives of the SNCF Eastern Region
+RS-029-006,kind,steam,,,https://en.wikipedia.org/wiki/Est_0.501_to_0.691,Wikipedia,Les Locomotives a Vapeur de la S.N.C.F. Région Est,The steam locomotives of the SNCF Eastern Region
 RS-029-006,country,France,,,https://en.wikipedia.org/wiki/Est_0.501_to_0.691,Wikipedia,Chemins de fer de l'Est,
 RS-029-006,railroad,Chemins de fer de l'Est,,,https://en.wikipedia.org/wiki/Est_0.501_to_0.691,Wikipedia,Chemins de fer de l'Est,
 RS-029-006,maker,"Le Creusot (84), Graffenstaden (16), Fives-Lille (16)",,,https://en.wikipedia.org/wiki/Est_0.501_to_0.691,Wikipedia,Le Creusot (84); Graffenstaden (16); Fives-Lille (16);,
@@ -126,7 +127,7 @@ RS-029-009,designer,de Glehn and du Bousquet system,,,https://fr.wikipedia.org/w
 RS-029-009,first_built,1885,,1885,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 211 Compound 4 cylindres De Glehn n°701, Compagnie des Chemins de Fer du Nord, 1885","Steam locomotive 4-2-2 four-cylinder compound De Glehn no. 701, Northern Railway Company, 1885"
 RS-029-009,number_built,1 (one-off),,,https://en.wikipedia.org/wiki/List_of_Chemins_de_Fer_du_Nord_locomotives,Wikipedia,1,
 RS-029-009,wheel_arrangement,2-2-2-0 when built (UIC 1AA),,,https://en.wikipedia.org/wiki/List_of_Chemins_de_Fer_du_Nord_locomotives,Wikipedia,1AA n4v,
-RS-029-009,wheel_arrangement,French 211 as preserved,,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 211 Compound 4 cylindres De Glehn n°701, Compagnie des Chemins de Fer du Nord, 1885","Steam locomotive 4-2-2 four-cylinder compound De Glehn no. 701, Northern Railway Company, 1885"
+RS-029-009,wheel_arrangement,French 211 (museum listing),,,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 211 Compound 4 cylindres De Glehn n°701, Compagnie des Chemins de Fer du Nord, 1885","Steam locomotive 4-2-2 four-cylinder compound De Glehn no. 701, Northern Railway Company, 1885"
 RS-029-009,weight,41.5 t in service,t,,https://fr.wikipedia.org/wiki/120_Nord_701,Wikipedia,"En service sa masse était de 41,5 t",In service its weight was 41.5 t
 RS-029-009,top_speed,ran at 95 km/h,km/h,,https://fr.wikipedia.org/wiki/120_Nord_701,Wikipedia,circulait à 95 km/h,ran at 95 km/h
 RS-029-009,capacity,water 10 m3,m3,,https://fr.wikipedia.org/wiki/120_Nord_701,Wikipedia,une capacité de 10 m3 d'eau,a capacity of 10 m3 of water
@@ -135,6 +136,9 @@ RS-029-009,known_faults,wheel slip,,,https://fr.wikipedia.org/wiki/120_Nord_701,
 RS-029-009,retired,before 1938,,,https://fr.wikipedia.org/wiki/120_Nord_701,Wikipedia,"Réformée bien avant 1938, elle fut cependant conservée","Withdrawn well before 1938, it was nevertheless kept"
 RS-029-009,survivors_today,"at the Cité du Train, Mulhouse, in its 1899 condition (checked 2026-12-24)",,2026,https://www.citedutrain.com/quais-de-l-histoire?lang=en,museum,"Locomotive à vapeur 211 Compound 4 cylindres De Glehn n°701, Compagnie des Chemins de Fer du Nord, 1885","Steam locomotive 4-2-2 four-cylinder compound De Glehn no. 701, Northern Railway Company, 1885"
 RS-029-009,survivors_today,in its 1899 condition,,,https://fr.wikipedia.org/wiki/120_Nord_701,Wikipedia,La 701 est préservée à la Cité du train de Mulhouse dans son état de 1899.,No. 701 is preserved at the Cité du train in Mulhouse in its 1899 condition.
+RS-029-009,retired,1928 (Nord list),,1928,https://en.wikipedia.org/wiki/List_of_Chemins_de_Fer_du_Nord_locomotives,Wikipedia,1928,
+RS-029-009,wheel_arrangement,French 120 when built,,,https://fr.wikipedia.org/wiki/120_Nord_701,Wikipedia,"A l'origine, la machine était de disposition d'essieux Porter 120","Originally the engine had the 120 ""Porter"" axle arrangement"
+RS-029-009,wheel_arrangement,French 220 from 1892,,1892,https://fr.wikipedia.org/wiki/120_Nord_701,Wikipedia,"En 1892, elle est transformée par adjonction d'un bogie en Outrance 220","In 1892 it was converted into a 220 ""Outrance"" by adding a bogie"
 RS-029-010,name,Nord 3.101 (Sauvage three-cylinder Mogul),,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,La Mogul 3.101 était une locomotive à vapeur construite pour la Compagnie des chemins de fer du Nord en 1886.,Mogul 3.101 was a steam locomotive built for the Northern Railway Company in 1886.
 RS-029-010,kind,steam,,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,La Mogul 3.101 était une locomotive à vapeur construite pour la Compagnie des chemins de fer du Nord en 1886.,Mogul 3.101 was a steam locomotive built for the Northern Railway Company in 1886.
 RS-029-010,country,France,,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,La Mogul 3.101 était une locomotive à vapeur construite pour la Compagnie des chemins de fer du Nord en 1886.,Mogul 3.101 was a steam locomotive built for the Northern Railway Company in 1886.
@@ -145,8 +149,9 @@ RS-029-010,first_built,1886,,1886,https://fr.wikipedia.org/wiki/130_Nord_3.101,W
 RS-029-010,number_built,1 (one-off),,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,elle resta seule de son espèce,it remained the only one of its kind
 RS-029-010,wheel_arrangement,2-6-0 (French 130),,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,Elle était la première expression du type 130 sur le réseau de la Compagnie.,It was the first expression of the 2-6-0 type on the Company's network.
 RS-029-010,capacity,"water 10 m3, coal 3.5 t (tender)",m3; t,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,"10 m³ d'eau et 3,5 t de charbon",10 m³ of water and 3.5 t of coal
-RS-029-010,what_it_pulled,mainly parcels trains,,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,presque exclusivement employée en tête de trains de messageries,almost exclusively used at the head of parcels trains
+RS-029-010,what_it_pulled,almost exclusively parcels trains,,,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,presque exclusivement employée en tête de trains de messageries,almost exclusively used at the head of parcels trains
 RS-029-010,retired,1929,,1929,https://fr.wikipedia.org/wiki/130_Nord_3.101,Wikipedia,Sa réforme intervient en 1929,Its withdrawal came in 1929
+RS-029-010,first_built,1887 (Nord list),,1887,https://en.wikipedia.org/wiki/List_of_Chemins_de_Fer_du_Nord_locomotives,Wikipedia,1887,
 RS-029-011,name,PLM C 1 and C 2 (121 prototypes),,,https://fr.wikipedia.org/wiki/121_PLM_C_1_et_C_2,Wikipedia,Les 121 PLM C 1 et C 2 étaient des locomotives à vapeur de vitesse prototypes,PLM 121 C 1 and C 2 were prototype fast steam locomotives
 RS-029-011,kind,steam,,,https://fr.wikipedia.org/wiki/121_PLM_C_1_et_C_2,Wikipedia,Les 121 PLM C 1 et C 2 étaient des locomotives à vapeur de vitesse prototypes,PLM 121 C 1 and C 2 were prototype fast steam locomotives
 RS-029-011,country,France,,,https://fr.wikipedia.org/wiki/121_PLM_C_1_et_C_2,Wikipedia,construites pour la Compagnie du chemin de fer Paris-Lyon-Méditerranée.,built for the Paris-Lyon-Mediterranean Railway Company.
@@ -167,7 +172,7 @@ RS-029-012,kind,steam,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipe
 RS-029-012,country,France,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,Chemin de fer du Nord,
 RS-029-012,railroad,Chemins de fer du Nord,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,Chemin de fer du Nord,
 RS-029-012,maker,SACM,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,SACM,
-RS-029-012,designer,Alfred de Glehn and Gaston du Bousquet,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,Alfred de Glehn and; Gaston du Bousquet;,
+RS-029-012,designer,Alfred de Glehn and Gaston du Bousquet,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,"Alfred de Glehn, of SACM and Gaston du Bousquet of the Nord",
 RS-029-012,first_built,1891,,1891,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,1891–1898,
 RS-029-012,last_built,1898,,1898,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,1891–1898,
 RS-029-012,number_built,60 (whole class),,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,60,
@@ -176,7 +181,7 @@ RS-029-012,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Nord_2.121_t
 RS-029-012,length,9 m,m,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,9 m (29 ft 6+1⁄4 in),
 RS-029-012,weight,49 tonnes (locomotive; empty or loaded not stated),t,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,49 tonnes (48 long tons; 54 short tons),
 RS-029-012,top_speed,110 km/h (maximum speed),km/h,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,110 km/h (68 mph),
-RS-029-012,known_faults,one engine first ran without coupling rods and slipped,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,"One of them initially lacked a coupling rod, making it a 4-2-2-0, but wheelslip issues quickly ended the experiment.",
+RS-029-012,known_faults,one engine first ran without a coupling rod and slipped,,,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,"One of them initially lacked a coupling rod, making it a 4-2-2-0, but wheelslip issues quickly ended the experiment.",
 RS-029-012,retired,all but four by 1933,,1933,https://en.wikipedia.org/wiki/Nord_2.121_to_2.180,Wikipedia,They were placed in service in 1898 and all but four had been retired by 1933.,
 RS-029-013,name,Nord 2.311 to 2.380 (4-4-0T Ravachol),,,https://en.wikipedia.org/wiki/Nord_2.311_to_2.380,Wikipedia,2.311 – 2.380,
 RS-029-013,kind,steam,,,https://en.wikipedia.org/wiki/Nord_2.311_to_2.380,Wikipedia,Steam,
@@ -208,11 +213,13 @@ RS-029-014,number_built,1 (this first engine; two larger ones followed in 1897),
 RS-029-014,wheel_arrangement,Do-Do,,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,giving a Do-Do wheel arrangement.,
 RS-029-014,length,16.5 m (frame),m,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,16.5 m (54 ft 1+5⁄8 in) (frame),
 RS-029-014,weight,"100 t (locomotive, empty)",t,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,100 t (98 long tons; 110 short tons) (empty),
-RS-029-014,power,"600 HP normal output, 750 HP maximum",HP,,https://www.gracesguide.co.uk/Heilmann_Locomotives,archive,"Its normal output was 600 HP at 400 rpm, and the maximum was 750 HP.",
-RS-029-014,top_speed,record: 107 km/h (reported),km/h,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,A speed of 107 kilometres per hour (66 mph) was reported to have been achieved.,
-RS-029-014,capacity,fuel 6 t (water not given),t,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,6 t (5.9 long tons; 6.6 short tons),
+RS-029-014,power,"dynamo: 600 HP normal output, 750 HP maximum",HP,,https://www.gracesguide.co.uk/Heilmann_Locomotives,archive,"Its normal output was 600 HP at 400 rpm, and the maximum was 750 HP.",
+RS-029-014,top_speed,trial: 107 km/h (reported),km/h,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,A speed of 107 kilometres per hour (66 mph) was reported to have been achieved.,
+RS-029-014,capacity,fuel 6 t,t,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,6 t (5.9 long tons; 6.6 short tons),
 RS-029-014,known_faults,"criticised as too complicated, too costly and too heavy",,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,"Criticisms of the locomotive were that it was ""too complicated, too costly, too heavy"".",
 RS-029-014,retired,dismantled by 1897,,1897,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,"La Fusée Electrique had been dismantled by 1897, with the bogies being used for two",
+RS-029-014,capacity,"water 12,000 L",L,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,"12,000 L (2,600 imp gal; 3,200 US gal)",
+RS-029-014,railroad,Chemins de fer de l'Ouest,,,https://en.wikipedia.org/wiki/Heilmann_locomotive,Wikipedia,for the French Chemins de fer de l'Ouest,
 RS-029-015,name,Nord 3.078 to 3.354 (compound 4-6-0),,,https://fr.wikipedia.org/wiki/230_Nord_3.078_%C3%A0_3.354,Wikipedia,Les 230 Nord 3.078 à 3.354 puis 230A 1 à 174 sont des locomotives à vapeur,"The Nord 4-6-0s 3.078 to 3.354, later 230A 1 to 174, are steam locomotives"
 RS-029-015,kind,steam,,,https://fr.wikipedia.org/wiki/230_Nord_3.078_%C3%A0_3.354,Wikipedia,Les 230 Nord 3.078 à 3.354 puis 230A 1 à 174 sont des locomotives à vapeur,"The Nord 4-6-0s 3.078 to 3.354, later 230A 1 to 174, are steam locomotives"
 RS-029-015,country,France,,,https://fr.wikipedia.org/wiki/230_Nord_3.078_%C3%A0_3.354,Wikipedia,Les 230 Nord 3.078 à 3.354 puis 230A 1 à 174 sont des locomotives à vapeur,"The Nord 4-6-0s 3.078 to 3.354, later 230A 1 to 174, are steam locomotives"
@@ -248,7 +255,7 @@ RS-029-017,country,France,,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_
 RS-029-017,railroad,Chemins de fer du Nord,,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,Les Atlantic 221 2.641 à 2.675 sont des locomotives à vapeur à tender séparé de la Compagnie des chemins de fer du Nord.,The Atlantic 221 Nos. 2.641 to 2.675 are steam locomotives with separate tender of the Nord railway company.
 RS-029-017,wheel_arrangement,"4-4-2 (221, Atlantic)",,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,Les Atlantic 221 2.641 à 2.675 sont des locomotives à vapeur à tender séparé de la Compagnie des chemins de fer du Nord.,The Atlantic 221 Nos. 2.641 to 2.675 are steam locomotives with separate tender of the Nord railway company.
 RS-029-017,maker,SACM (Nos. 2.641 and 2.642),,1900,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,La compagnie du Nord commande alors 2 locomotives à la SACM : les 2.641 et 2.642.,The Nord company then ordered 2 locomotives from SACM: Nos. 2.641 and 2.642.
-RS-029-017,maker,"SACM (2.643-2.660), SFCM (2.661-2.670), Fives-Lille (2.671-2.675)",,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,2.671 à 2.675 | 2-221 A 31 à 35 | 5 | Fives-Lille | 3237 à 3241 | 1904,"Table row: Nos. 2.671 to 2.675, 5 engines, Fives-Lille, 1904"
+RS-029-017,maker,Fives-Lille (2.671-2.675),,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,2.671 à 2.675 | 2-221 A 31 à 35 | 5 | Fives-Lille | 3237 à 3241 | 1904,"Table row: Nos. 2.671 to 2.675, 5 engines, Fives-Lille, 1904"
 RS-029-017,designer,Alfred de Glehn (direction),,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,sous la direction d'Alfred de Glehn,under the direction of Alfred de Glehn
 RS-029-017,first_built,1900,,1900,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,2.641 et 2.642 | 2-221 A 1 et 2 | 2 | SACM | 4999 et 5000 | 1900 | prototypes,"Table row: Nos. 2.641 and 2.642, 2 engines, SACM, 1900, prototypes"
 RS-029-017,last_built,1904,,1904,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,2.671 à 2.675 | 2-221 A 31 à 35 | 5 | Fives-Lille | 3237 à 3241 | 1904,"Table row: Nos. 2.671 to 2.675, 5 engines, Fives-Lille, 1904"
@@ -258,29 +265,33 @@ RS-029-017,capacity,"water 20 m3, coal 5 t (original tender of Nos. 2.641 and 2.
 RS-029-017,what_it_pulled,"passenger trains, including L'Oiseau Bleu",,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,Les 221 commencent leur carrière en tête de prestigieux trains comme L'Oiseau Bleu,The 221s began their career at the head of prestigious trains such as L'Oiseau Bleu
 RS-029-017,replaced_by,Super Pacific and Chapelon 231 classes,,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,Les 231 SuperPacific et Chapelon les détrôneront peu à peu.,The 231 SuperPacific and Chapelon engines gradually dethroned them.
 RS-029-017,survivors_today,"1: No. 2.670 (221 A 30), Cité du Train, Mulhouse (page copy of 2025-04-09)",,2025,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,Seule la 221 A 30 (ex 2.670) est exposée à la Cité du train de Mulhouse,Only 221 A 30 (ex 2.670) is on display at the Cité du train in Mulhouse
+RS-029-017,maker,SACM (2.643-2.660),,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,2.643 à 2.660 | 2-221 A 3 à 20 | 18 | SACM | 5138 à 5155 | 1902,"Table row: Nos. 2.643 to 2.660, 18 engines, SACM, 1902"
+RS-029-017,maker,SFCM (2.661-2.670),,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,2.661 à 2.670 | 2-221 A 21 à 30 | 10 | SFCM | 2603 à 2612 | 1903,"Table row: Nos. 2.661 to 2.670, 10 engines, SFCM, 1903"
+RS-029-017,what_it_pulled,passenger trains,,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,Elles sont affectées aux trains de voyageurs.,They are allocated to passenger trains.
+RS-029-017,what_it_pulled,Nord-Express and Peninsular Express among others,,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,le Nord-Express ou encore le Peninsular Express,the Nord-Express or the Peninsular Express
+RS-029-017,kind,steam,,,https://fr.wikipedia.org/wiki/221_Nord_2.641_%C3%A0_2.675,Wikipedia,Les Atlantic Nord étaient des locomotives compound de Glehn à 4 cylindres à foyer Belpaire.,The Nord Atlantics were de Glehn four-cylinder compound locomotives with Belpaire fireboxes.
 RS-029-018,name,CFD Mallet type 400 (Vivarais),,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,"locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403","steam locomotive: tank locomotive, Mallet type, metre gauge, 030 030 T 403"
 RS-029-018,kind,steam,,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,"locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403","steam locomotive: tank locomotive, Mallet type, metre gauge, 030 030 T 403"
-RS-029-018,country,France,,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,"locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403","steam locomotive: tank locomotive, Mallet type, metre gauge, 030 030 T 403"
-RS-029-018,railroad,"Chemins de fer départementaux (CFD), Vivarais network",,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,"locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403","steam locomotive: tank locomotive, Mallet type, metre gauge, 030 030 T 403"
+RS-029-018,country,France,,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,lieu de provenance : Chemin de fer départemental du Vivarais.,place of origin: Vivarais departmental railway.
 RS-029-018,railroad,"Chemins de fer départementaux (CFD), Vivarais network",,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,lieu de provenance : Chemin de fer départemental du Vivarais.,place of origin: Vivarais departmental railway.
 RS-029-018,wheel_arrangement,"0-6-6-0T (030+030 T, Mallet)",,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,"locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403","steam locomotive: tank locomotive, Mallet type, metre gauge, 030 030 T 403"
 RS-029-018,track_gauge,metre gauge,,,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,"locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403","steam locomotive: tank locomotive, Mallet type, metre gauge, 030 030 T 403"
-RS-029-018,maker,SLM Winterthur (first engines),,1903,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,S. L. M. Wintherthur (constructeur),SLM Winterthur (builder)
+RS-029-018,maker,SLM Winterthur (No. 403),,1903,https://www.pop.culture.gouv.fr/notice/palissy/PM07000323,other site,S. L. M. Wintherthur (constructeur),SLM Winterthur (builder)
 RS-029-018,first_built,1902 (No. 401 delivered),,1902,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,"The prototype n° 401 was delivered to La Voûte- sur-Loire on February 6, 1902",
-RS-029-018,last_built,1932,,1932,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,Machines 411 and 414 were received at La Voulte-sur-Rhône in April 1932,
-RS-029-018,number_built,14 (CFD numbers 401 to 414),,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,The 409-414 series of the M.C.A.S.,
+RS-029-018,last_built,1932 (last deliveries; table gives 1931 as construction year),,1932,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,Machines 411 and 414 were received at La Voulte-sur-Rhône in April 1932,
+RS-029-018,number_built,14 (CFD numbers 401 to 414),,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,414 | 7629 | d° | 1931,"Last row of the delivery table: No. 414, works No. 7629, 1931"
 RS-029-018,length,10.9 m,m,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,"Despite its considerable length of 10,900 m, this machine fitted perfectly into the small radius curves.",
-RS-029-018,weight,"45.7 t laden, engine",t,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,This very heavy model reached a laden weight of 45.71 evenly distributed over the 6 axles,
+RS-029-018,weight,"45.7 t laden, engine (Nos. 401-408; printed as ""45.71"")",t,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,This very heavy model reached a laden weight of 45.71 evenly distributed over the 6 axles,
 RS-029-018,pulling_force,8060 kg,kg,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,The tractive effort of 8060 kg allowed this locomotive to tow large loads on all the lines,
-RS-029-018,top_speed,reached with a train (not stated as a maximum): 35 km/h,km/h,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,It towed a 1551 train at a speed of 35 km/hour.,
-RS-029-018,known_faults,"fireboxes worn out (some engines, late in life)",,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,their fireplaces being worn out,
+RS-029-018,known_faults,"fireboxes worn out (Nos. 409 and 410, late in life)",,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,their fireplaces being worn out,
 RS-029-018,retired,No. 411: 1953,,1953,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,At that time the 411 was parked for hearth wear and was reformed in 1953.,
 RS-029-018,survivors_today,Nos. 403 and 404 (page checked 2026-12-24),,2026,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,Two units have survived and are used for the tourist line from Tournon to Lamastre: they are n° 403 and 404.,
 RS-029-018,survivors_today,Nos. 413 and 414 also saved,,2026,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,"Happier than their sisters, they were recovered by the Chemin de Fer Touristique du Vivarais",
+RS-029-018,maker,SLM Winterthur (Nos. 401-408),,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,408 | 1673 | d° | 1905,"Table row: No. 408, works No. 1673, same builder (SLM Winterthur), 1905"
+RS-029-018,maker,SACM Graffenstaden (Nos. 409-414),,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,"The S.A.C.M., the company's usual supplier",
+RS-029-018,what_it_pulled,heavy mixed trains,,,https://www.cfd.group/documents/compound-locomotives-with-2-groups-of-3-axles-type-400,railway company,Used to run heavy mixed trains,
 RS-029-019,name,Corpet-Louvet 130 T (CDA No. 1),,,https://pop.culture.gouv.fr/notice/palissy/PM80001294,other site,"locomotive à vapeur : locomotive-tender, à voie métrique, 130 T 1 Corpet-Louvet","steam locomotive: tank locomotive, metre gauge, 130 T 1 Corpet-Louvet"
 RS-029-019,kind,steam,,,https://pop.culture.gouv.fr/notice/palissy/PM80001294,other site,"locomotive à vapeur : locomotive-tender, à voie métrique, 130 T 1 Corpet-Louvet","steam locomotive: tank locomotive, metre gauge, 130 T 1 Corpet-Louvet"
-RS-029-019,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM80001294,other site,"locomotive à vapeur : locomotive-tender, à voie métrique, 130 T 1 Corpet-Louvet","steam locomotive: tank locomotive, metre gauge, 130 T 1 Corpet-Louvet"
-RS-029-019,railroad,Chemins de fer départementaux de l'Aisne (CDA),,,https://pop.culture.gouv.fr/notice/palissy/PM80001294,other site,"locomotive à vapeur : locomotive-tender, à voie métrique, 130 T 1 Corpet-Louvet","steam locomotive: tank locomotive, metre gauge, 130 T 1 Corpet-Louvet"
 RS-029-019,railroad,Chemins de fer départementaux de l'Aisne (CDA),,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-vapeurs/locomotive-130-corpet-louvet-n-1?lng=en,preserved railway,It was supplied to the Chemins de Fer Départementaux de l'Aisne (CDA) network,
 RS-029-019,country,France,,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-vapeurs/locomotive-130-corpet-louvet-n-1?lng=en,preserved railway,"was built in 1906 in La Courneuve, near Paris, by the Corpet-Louvet company",
 RS-029-019,maker,"Corpet-Louvet, La Courneuve",,1906,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-vapeurs/locomotive-130-corpet-louvet-n-1?lng=en,preserved railway,"was built in 1906 in La Courneuve, near Paris, by the Corpet-Louvet company",
@@ -294,23 +305,24 @@ RS-029-019,survivors_today,"No. 1, Chemin de fer de la Baie de Somme (page check
 RS-029-019,survivors_today,at the Saint-Valery-sur-Somme depot,,,https://pop.culture.gouv.fr/notice/palissy/PM80001294,other site,Hauts-de-France ; Somme (80) ; Saint-Valery-sur-Somme ; dépôt du Chemin de Fer de la Baie de Somme,"Saint-Valery-sur-Somme, depot of the Baie de Somme railway"
 RS-029-020,name,Nord 3500 series (SNCF 230 D),,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,locomotive à vapeur 3.628 Nord (2-230 D 116) et son tender,steam locomotive Nord 3.628 (2-230 D 116) and its tender
 RS-029-020,kind,steam,,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,locomotive à vapeur 3.628 Nord (2-230 D 116) et son tender,steam locomotive Nord 3.628 (2-230 D 116) and its tender
-RS-029-020,country,France,,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,locomotive à vapeur 3.628 Nord (2-230 D 116) et son tender,steam locomotive Nord 3.628 (2-230 D 116) and its tender
+RS-029-020,country,France,,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,pratiquement assuré tous les types de services sur la totalité des lignes du réseau Nord,handled practically every type of service on all lines of the Nord network
 RS-029-020,railroad,Chemins de fer du Nord,,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,locomotive à vapeur 3.628 Nord (2-230 D 116) et son tender,steam locomotive Nord 3.628 (2-230 D 116) and its tender
 RS-029-020,wheel_arrangement,4-6-0 (230),,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,locomotive à vapeur 3.628 Nord (2-230 D 116) et son tender,steam locomotive Nord 3.628 (2-230 D 116) and its tender
 RS-029-020,maker,"Henschel, Kassel (No. 3.628)",,1911,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,"une firme étrangère, Henschel à Kassel en Allemagne","a foreign firm, Henschel at Kassel in Germany"
 RS-029-020,designer,Gaston du Bousquet (direction),,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,sous la direction de l’ingénieur en chef Gaston Du Bousquet,under the direction of chief engineer Gaston Du Bousquet
 RS-029-020,first_built,1908,,1908,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,mises en service entre 1908 et 1913,put into service between 1908 and 1913
 RS-029-020,last_built,1913,,1913,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,mises en service entre 1908 et 1913,put into service between 1908 and 1913
-RS-029-020,number_built,149 still in service in 1938 (this counts engines then running),,1938,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,Les 149 machines encore en service en 1938,The 149 engines still in service in 1938
+RS-029-020,number_built,at least 149 (149 were still in service in 1938),,1938,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,Les 149 machines encore en service en 1938,The 149 engines still in service in 1938
 RS-029-020,length,19.52 m with tender,m,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,"l = 19,52 m (tender compris)",length = 19.52 m (tender included)
 RS-029-020,what_it_pulled,almost all types of train on the whole Nord network,,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,pratiquement assuré tous les types de services sur la totalité des lignes du réseau Nord,handled practically every type of service on all lines of the Nord network
 RS-029-020,retired,No. 3.628: 21 January 1964,,1964,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,Sa réforme intervient le 21 janvier 1964 au dépôt de Boulogne,It was withdrawn on 21 January 1964 at Boulogne depot
 RS-029-020,survivors_today,"2 preserved, one being No. 3.628 at Longueville (checked 2026-12-24)",,2026,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,Deux exemplaires de ces 149 machines ont été préservés,Two of these 149 engines have been preserved
 RS-029-020,kind,steam,,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,"Locomotive compound 4 cylindres, 2 HP extérieures (essieu moteur n°2) et 2 BP intérieures (essieu moteur n°1).","Four-cylinder compound locomotive, 2 outside high-pressure (driving axle 2) and 2 inside low-pressure (driving axle 1)."
+RS-029-020,maker,"Nord workshops, Hellemmes and La Chapelle (first 25)",,,https://www.pop.culture.gouv.fr/notice/palissy/PM77005019,other site,Les 25 premières machines furent construites dans les ateliers du réseau à Hellemmes et Paris la Chapelle.,The first 25 engines were built in the network's workshops at Hellemmes and Paris La Chapelle.
 RS-029-021,name,Nord Baltic Nos. 3.1101 and 3.1102,,,https://www.citedutrain.com/quais-de-l-histoire,museum,Locomotive à vapeur 232 Baltic n°3.1102 Nord,Steam locomotive 232 Baltic No. 3.1102 Nord
 RS-029-021,kind,steam,,,https://www.citedutrain.com/quais-de-l-histoire,museum,Locomotive à vapeur 232 Baltic n°3.1102 Nord,Steam locomotive 232 Baltic No. 3.1102 Nord
-RS-029-021,country,France,,,https://www.citedutrain.com/quais-de-l-histoire,museum,Locomotive à vapeur 232 Baltic n°3.1102 Nord,Steam locomotive 232 Baltic No. 3.1102 Nord
-RS-029-021,railroad,Chemins de fer du Nord,,,https://www.citedutrain.com/quais-de-l-histoire,museum,Locomotive à vapeur 232 Baltic n°3.1102 Nord,Steam locomotive 232 Baltic No. 3.1102 Nord
+RS-029-021,country,France,,,https://www.scientificamerican.com/article/the-most-powerful-european-express/,engineering journal,"connecting Paris with Brussels, Berlin, the Baltic seaboard and St. Petersburg",
+RS-029-021,railroad,Chemins de fer du Nord,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 232 Baltic n°3.1102 Nord, Compagnie des Chemins de Fer du Nord, 1911","Steam locomotive 232 Baltic No. 3.1102 Nord, Nord railway company, 1911"
 RS-029-021,wheel_arrangement,"4-6-4 (232, Baltic)",,,https://www.citedutrain.com/quais-de-l-histoire,museum,Locomotive à vapeur 232 Baltic n°3.1102 Nord,Steam locomotive 232 Baltic No. 3.1102 Nord
 RS-029-021,maker,La Chapelle workshops,,1911,https://en.wikipedia.org/wiki/Nord_3.1101_and_3.1102,Wikipedia,La Chapelle Workshops,
 RS-029-021,designer,Gaston du Bousquet,,,https://en.wikipedia.org/wiki/Nord_3.1101_and_3.1102,Wikipedia,Gaston du Bousquet,
@@ -330,16 +342,16 @@ RS-029-021,what_it_pulled,heavy international expresses,,1911,https://www.scient
 RS-029-021,retired,No. 3.1102: November 1936,,1936,https://en.wikipedia.org/wiki/Nord_3.1101_and_3.1102,Wikipedia,"In November 1936, 3.1102 was withdrawn and then sectioned",
 RS-029-021,survivors_today,"1: No. 3.1102, Cité du Train, Mulhouse (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/Nord_3.1101_and_3.1102,Wikipedia,The 3.1102 is preserved at the Cité du Train in Mulhouse,
 RS-029-021,kind,steam,,,https://www.scientificamerican.com/article/the-most-powerful-european-express/,engineering journal,"huge “Baltic” type, four-cylinder compound superheater locomotives",
-RS-029-022,name,Est 141 T Nos. 4401 to 4512 (SNCF 141 TB),,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","Steam locomotive, tank locomotive, standard gauge, 141 TB 407"
-RS-029-022,kind,steam,,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","Steam locomotive, tank locomotive, standard gauge, 141 TB 407"
-RS-029-022,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","Steam locomotive, tank locomotive, standard gauge, 141 TB 407"
-RS-029-022,railroad,Chemins de fer de l'Est,,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","Steam locomotive, tank locomotive, standard gauge, 141 TB 407"
+RS-029-021,fuel_or_current,"coal, later fuel oil",,,https://en.wikipedia.org/wiki/Nord_3.1101_and_3.1102,Wikipedia,"Coal, later fuel oil",
+RS-029-022,name,Est 141 T Nos. 4401 to 4512 (SNCF 141 TB),,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"locomotive à vapeur : locomotive-tender, à voie normale, 141 TB 407","steam locomotive: tank locomotive, standard gauge, 141 TB 407"
+RS-029-022,kind,steam,,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"locomotive à vapeur : locomotive-tender, à voie normale, 141 TB 407","steam locomotive: tank locomotive, standard gauge, 141 TB 407"
+RS-029-022,country,France,,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,ont assuré le service de banlieue de Paris-Est jusqu'à l'électrification,provided the Paris-Est suburban service until electrification
 RS-029-022,name,Est 141 T Nos. 4401 to 4512 (SNCF 141 TB),,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,Les Mikado série 11s numéro 4401 à 4512 étaient des locomotives-tender,The Mikado series 11s Nos. 4401 to 4512 were tank locomotives
 RS-029-022,railroad,Chemins de fer de l'Est,,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,Compagnie de l'Est,Est company
 RS-029-022,wheel_arrangement,"2-8-2T (141 T, Mikado)",,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,Les Mikado série 11s numéro 4401 à 4512 étaient des locomotives-tender,The Mikado series 11s Nos. 4401 to 4512 were tank locomotives
-RS-029-022,track_gauge,standard gauge,,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","Steam locomotive, tank locomotive, standard gauge, 141 TB 407"
-RS-029-022,maker,"Est company workshops, Épernay (prototypes; four builders for the series)",,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,"numérotés 4401 et 4402 mais série 11, dans les ateliers de la Compagnie à Épernay","numbered 4401 and 4402 but series 11, in the company's workshops at Épernay"
-RS-029-022,first_built,1911,,1911,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,Les 141 T Est 4401 à 4512 série 11s ont vu le jour en 1911,The 141 T Est Nos. 4401 to 4512 series 11s first appeared in 1911
+RS-029-022,track_gauge,standard gauge,,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,"locomotive à vapeur : locomotive-tender, à voie normale, 141 TB 407","steam locomotive: tank locomotive, standard gauge, 141 TB 407"
+RS-029-022,maker,"Est company workshops, Épernay (prototypes)",,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,"numérotés 4401 et 4402 mais série 11, dans les ateliers de la Compagnie à Épernay","numbered 4401 and 4402 but series 11, in the company's workshops at Épernay"
+RS-029-022,first_built,1911 (prototypes; the same page's table gives 1913),,1911,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,Les 141 T Est 4401 à 4512 série 11s ont vu le jour en 1911,The 141 T Est Nos. 4401 to 4512 series 11s first appeared in 1911
 RS-029-022,last_built,1917,,1917,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,livrées entre 1913 et 1917,delivered between 1913 and 1917
 RS-029-022,number_built,"110 (series, not counting prototypes 4401 and 4402)",,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,une série de 110 locomotives,a series of 110 locomotives
 RS-029-022,what_it_pulled,Paris Est suburban trains,,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,ont assuré le service de banlieue de Paris-Est jusqu'à l'électrification,provided the Paris-Est suburban service until electrification
@@ -347,10 +359,13 @@ RS-029-022,why_replaced,electrification of the Paris-Est suburban service,,,http
 RS-029-022,retired,some lasted until 1972,,1972,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,de ce fait survécurent jusqu'en 1972,for this reason survived until 1972
 RS-029-022,survivors_today,2 named: 141 TB 407 (No. 4407) and No. 4424 (page copy of 2025-04-09),,2025,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,"La 4407, devenue 1-141 TB 407 à la","No. 4407, which became 1-141 TB 407 at the [SNCF]"
 RS-029-022,survivors_today,No. 4424 lent out since summer 2013,,2025,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,"Depuis l'été 2013, elle est prêtée à",Since summer 2013 it has been lent to [another line]
+RS-029-022,maker,four builders for the series,,,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,La construction de la série fut effectuée par quatre constructeurs en six marchés :,The series was built by four builders under six contracts:
+RS-029-022,maker,"Est workshops, Épernay (No. 141 TB 407)",,,https://pop.culture.gouv.fr/notice/palissy/PM77000978,other site,Locomotive construite par les ateliers d'Epernay.,Locomotive built by the Épernay workshops.
+RS-029-022,first_built,1913 (table),,1913,https://fr.wikipedia.org/wiki/141_T_Est_4401_%C3%A0_4512,Wikipedia,4401-4402 | Ateliers de la Compagnie à Épernay | 1913 | 141 TB 401-402,"Table row: Nos. 4401-4402, company workshops at Épernay, 1913"
 RS-029-023,name,État 140-101 class (SNCF 140 C),,,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231","steam locomotive, with separate tender, standard gauge, 140 C 231"
 RS-029-023,kind,steam,,,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231","steam locomotive, with separate tender, standard gauge, 140 C 231"
-RS-029-023,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231","steam locomotive, with separate tender, standard gauge, 140 C 231"
-RS-029-023,railroad,Chemins de fer de l'État,,,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231","steam locomotive, with separate tender, standard gauge, 140 C 231"
+RS-029-023,country,France,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 140 C 344 Consolidation, Réseau de l'Etat, 1917","Steam locomotive 140 C 344 Consolidation, State network, 1917"
+RS-029-023,railroad,Chemins de fer de l'État,,,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,lieu de provenance : réseau de l'Etat.,place of origin: State network
 RS-029-023,railroad,Chemins de fer de l'État,,1917,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 140 C 344 Consolidation, Réseau de l'Etat, 1917","Steam locomotive 140 C 344 Consolidation, State network, 1917"
 RS-029-023,wheel_arrangement,"2-8-0 (140, Consolidation)",,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 140 C 344 Consolidation, Réseau de l'Etat, 1917","Steam locomotive 140 C 344 Consolidation, State network, 1917"
 RS-029-023,track_gauge,standard gauge,,,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231","steam locomotive, with separate tender, standard gauge, 140 C 231"
@@ -363,21 +378,22 @@ RS-029-023,maker,"Nasmyth, Wilson (20)",,,https://en.wikipedia.org/wiki/140_C_Ou
 RS-029-023,first_built,1913,,1913,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,1913–1920,
 RS-029-023,last_built,1920,,1920,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,1913–1920,
 RS-029-023,number_built,340 (whole class),,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,The 340 locomotives were ordered in three series.,
-RS-029-023,length,11.75 m (engine),m,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,11.75 m (38 ft 7 in),
+RS-029-023,length,11.75 m (page does not say whether the tender is included),m,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,11.75 m (38 ft 7 in),
 RS-029-023,weight,engine 73.2–77.4 tonnes,tonnes,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,73.2–77.4 tonnes (72.0–76.2 long tons; 80.7–85.3 short tons),
 RS-029-023,weight,tender 45–49.5 tonnes,tonnes,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,45–49.5 tonnes (44.3–48.7 long tons; 49.6–54.6 short tons),
 RS-029-023,power,"900 kW (1,210 hp)",kW,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,"The engines had an output of 900 kW (1,210 hp) and capable of a speed of up 70 km/h (43 mph).",
-RS-029-023,top_speed,service: up to 70 km/h,km/h,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,"The engines had an output of 900 kW (1,210 hp) and capable of a speed of up 70 km/h (43 mph).",
+RS-029-023,top_speed,up to 70 km/h (type of limit not stated),km/h,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,"The engines had an output of 900 kW (1,210 hp) and capable of a speed of up 70 km/h (43 mph).",
 RS-029-023,pulling_force,157.8–184.1 kN,kN,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,"157.8–184.1 kN (35,470–41,390 lbf)",
 RS-029-023,capacity,"water 18,000 litres, coal 5 tonnes",litres; tonnes,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,"18,000 litres (4,000 imp gal; 4,800 US gal)",
 RS-029-023,capacity,"water 18,000 litres, coal 5 tonnes",tonnes,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,5 tonnes (4.9 long tons; 5.5 short tons),
 RS-029-023,what_it_pulled,passenger and goods trains,,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,hauling both passenger and goods trains,
 RS-029-023,survivors_today,8 preserved (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,"8 preserved, remainder scrapped",
-RS-029-023,survivors_today,140 C 231 at Longueville (protected 2003),,2026,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231","steam locomotive, with separate tender, standard gauge, 140 C 231"
+RS-029-023,survivors_today,140 C 231 at Longueville,,2026,https://pop.culture.gouv.fr/notice/palissy/PM77002220,other site,Île-de-France ; Seine-et-Marne (77) ; Longueville,Île-de-France; Seine-et-Marne (77); Longueville
+RS-029-023,railroad,"French railway heavy artillery (ALVF, 70 engines)",,,https://en.wikipedia.org/wiki/140_C_Ouest,Wikipedia,The third series of 70 locomotives was ordered by the French rail-mounted heavy artillery,
 RS-029-024,name,État Pacific Nos. 231-501 to 231-783,,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,"locomotive à vapeur Pacific, à tender séparé, à voie normale, 231 G 558","Pacific steam locomotive, with separate tender, standard gauge, 231 G 558"
 RS-029-024,kind,steam,,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,"locomotive à vapeur Pacific, à tender séparé, à voie normale, 231 G 558","Pacific steam locomotive, with separate tender, standard gauge, 231 G 558"
-RS-029-024,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,"locomotive à vapeur Pacific, à tender séparé, à voie normale, 231 G 558","Pacific steam locomotive, with separate tender, standard gauge, 231 G 558"
-RS-029-024,railroad,Chemins de fer de l'État,,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,"locomotive à vapeur Pacific, à tender séparé, à voie normale, 231 G 558","Pacific steam locomotive, with separate tender, standard gauge, 231 G 558"
+RS-029-024,country,France,,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,État 231-500 to 231-783 was a series of 4-6-2 steam locomotives of the Chemin de fer de l'État,
+RS-029-024,railroad,Chemins de fer de l'État,,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,réseau de l'Etat,State network
 RS-029-024,name,État Pacific Nos. 231-501 to 231-783,,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,État 231-500 to 231-783 was a series of 4-6-2 steam locomotives of the Chemin de fer de l'État,
 RS-029-024,railroad,Chemins de fer de l'État,,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,État 231-500 to 231-783 was a series of 4-6-2 steam locomotives of the Chemin de fer de l'État,
 RS-029-024,wheel_arrangement,"4-6-2 (231, Pacific)",,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,État 231-500 to 231-783 was a series of 4-6-2 steam locomotives of the Chemin de fer de l'État,
@@ -387,16 +403,18 @@ RS-029-024,first_built,1914 (building began),,1914,https://en.wikipedia.org/wiki
 RS-029-024,last_built,1923 (last deliveries),,1923,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,"289 engines of this series were built starting in 1914, with deliveries from 1916 through 1923.",
 RS-029-024,number_built,289 (Wikipedia),,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,"289 engines of this series were built starting in 1914, with deliveries from 1916 through 1923.",
 RS-029-024,number_built,284 (heritage register),,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,Elle appartient à une série de 284 locomotives.,It belongs to a series of 284 locomotives.
-RS-029-024,length,13.66 m (engine),m,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,13.66 m (44 ft 10 in),
+RS-029-024,length,13.66 m (page does not say whether the tender is included),m,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,13.66 m (44 ft 10 in),
 RS-029-024,power,"2,200 hp (231 G rebuilds)",hp,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,"The 231 G was rated at 2,200 hp (1,600 kW).",
 RS-029-024,top_speed,130 km/h (type of limit not stated),km/h,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,130 km/h (81 mph),
 RS-029-024,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,"The engines were famous for their service on passenger trains, notably on the",
 RS-029-024,retired,231 G 558 pulled its last train on 29 September 1968,,1968,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,pulled its last train on 29 September 1968 when it was moved to Angers,
 RS-029-024,survivors_today,"1: 231 G 558, Sotteville-lès-Rouen (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,"One preserved, remainder scrapped",
+RS-029-024,power,"about 2,500 CH (No. 231 G 558)",CH,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,puissance 2500 CH environ,"power about 2,500 CH"
+RS-029-024,weight,104 tonnes (No. 231 G 558; loaded or empty not stated),tonnes,,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,Masse : 104 tonnes,Mass: 104 tonnes
+RS-029-024,survivors_today,231 G 558 at Sotteville-lès-Rouen,,2026,https://pop.culture.gouv.fr/notice/palissy/PM76001891,other site,Normandie ; Seine-Maritime (76) ; Sotteville-lès-Rouen ; hangar,Normandy; Seine-Maritime (76); Sotteville-lès-Rouen; shed
+RS-029-024,last_built,1914–1921 (build dates in the page's table),,1921,https://en.wikipedia.org/wiki/%C3%89tat_231-501_to_231-783,Wikipedia,1914–1921,
 RS-029-025,name,CFS Nord-Est 030 T Nos. 51 to 68 (La Meuse type),,,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,locomotive à vapeur Meuse N° 51 ex CFS-NE,"steam locomotive Meuse No. 51, ex CFS-NE"
 RS-029-025,kind,steam,,,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,locomotive à vapeur Meuse N° 51 ex CFS-NE,"steam locomotive Meuse No. 51, ex CFS-NE"
-RS-029-025,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,locomotive à vapeur Meuse N° 51 ex CFS-NE,"steam locomotive Meuse No. 51, ex CFS-NE"
-RS-029-025,railroad,Chemins de fer secondaires du Nord-Est,,,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,locomotive à vapeur Meuse N° 51 ex CFS-NE,"steam locomotive Meuse No. 51, ex CFS-NE"
 RS-029-025,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,lieu de provenance : Chemins de Fer Secondaires du Nord-Est,place of origin: Nord-Est secondary railways
 RS-029-025,railroad,Chemins de fer secondaires du Nord-Est,,,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,lieu de provenance : Chemins de Fer Secondaires du Nord-Est,place of origin: Nord-Est secondary railways
 RS-029-025,maker,"La Meuse, Liège (No. 51)",,1914,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,La Meuse (constructeur),La Meuse (builder)
@@ -412,7 +430,7 @@ RS-029-025,retired,No. 51: 31 December 1971,,1971,https://pop.culture.gouv.fr/no
 RS-029-025,survivors_today,"No. 51 at Cernay, Doller railway (checked 2026-12-24)",,2026,https://pop.culture.gouv.fr/notice/palissy/PM68000976,other site,Grand Est ; Haut-Rhin (68) ; Cernay ; gare de chemin de fer de la Doller,"Cernay, Doller railway station"
 RS-029-026,name,Nord Super Pacific Nos. 3.1201 to 3.1290,,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,locomotive à vapeur et son tender accouplé Super Pacific 3. 1280 – Nord et 23C78 – SNCF,"steam locomotive and its coupled tender, Super Pacific 3.1280 Nord and 23C78 SNCF"
 RS-029-026,kind,steam,,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,locomotive à vapeur et son tender accouplé Super Pacific 3. 1280 – Nord et 23C78 – SNCF,"steam locomotive and its coupled tender, Super Pacific 3.1280 Nord and 23C78 SNCF"
-RS-029-026,country,France,,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,locomotive à vapeur et son tender accouplé Super Pacific 3. 1280 – Nord et 23C78 – SNCF,"steam locomotive and its coupled tender, Super Pacific 3.1280 Nord and 23C78 SNCF"
+RS-029-026,country,France,,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,construite en 1931 par les établissements Cail à Denain (Nord) sur les plans de l'ingénieur Marc de Caso,built in 1931 by the Cail works at Denain (Nord) to the plans of engineer Marc de Caso
 RS-029-026,railroad,Chemins de fer du Nord,,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,locomotive à vapeur et son tender accouplé Super Pacific 3. 1280 – Nord et 23C78 – SNCF,"steam locomotive and its coupled tender, Super Pacific 3.1280 Nord and 23C78 SNCF"
 RS-029-026,wheel_arrangement,"4-6-2 (231, Pacific)",,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,locomotive à vapeur et son tender accouplé Super Pacific 3. 1280 – Nord et 23C78 – SNCF,"steam locomotive and its coupled tender, Super Pacific 3.1280 Nord and 23C78 SNCF"
 RS-029-026,maker,ANF and SFCM,,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,ANF; SFCM;,
@@ -424,20 +442,23 @@ RS-029-026,number_built,90 (Nord numbers 3.1201 to 3.1290),,,https://en.wikipedi
 RS-029-026,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-029-026,length,"1250 cm, engine only (No. 3.1280)",cm,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,"locomotive : h = 425, l = 1250, la = 322, d = 190 (roues motrices)","locomotive: height 425, length 1250, width 322, driving wheel diameter 190"
 RS-029-026,length,tender 990 cm,cm,,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,"tender : h = 400, l = 990, la = 295","tender: height 400, length 990, width 295"
-RS-029-026,power,"2,800 hp",hp,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"2,800 hp (2,090 kW)",
+RS-029-026,power,"2,800 hp (fact box)",hp,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"2,800 hp (2,090 kW)",
 RS-029-026,pulling_force,201.26 kN,kN,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"201.26 kN (45,250 lbf)",
 RS-029-026,top_speed,service: 120 km/h with a 300-ton train,km/h,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,pulling a 300-ton passenger train at 120 km/h (75 mph),
 RS-029-026,capacity,"water 37,000 L, coal 8 t",L; t,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"37,000 L (8,100 imp gal; 9,800 US gal)",
 RS-029-026,capacity,"water 37,000 L, coal 8 t",t,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"8 t (17,600 lb)",
-RS-029-026,what_it_pulled,express passenger trains,,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,pulling a 300-ton passenger train at 120 km/h (75 mph),
+RS-029-026,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,pulling a 300-ton passenger train at 120 km/h (75 mph),
 RS-029-026,retired,last ones in the 1960s,,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,The last few examples were withdrawn from service during the 1960s.,
 RS-029-026,survivors_today,No. 3.1280 at Oignies (checked 2026-12-24),,2026,https://www.pop.culture.gouv.fr/notice/palissy/PM62008680,other site,Hauts-de-France ; Pas-de-Calais (62) ; Oignies ; centre de la mine et du chemin de fer (CMCF),"Oignies, mining and railway centre"
 RS-029-026,kind,steam,,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"Four (Compound: 2 HP inside, 2 LP outside)",
-RS-029-027,name,Est Mountain No. 41001 class (SNCF 241 A),,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,La 241 Est 41001,The 241 Est 41001
-RS-029-027,kind,steam,,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,contenant 35 m³ d'eau et 7 t de charbon,holding 35 m³ of water and 7 t of coal
+RS-029-026,power,"2,700 hp (text)",hp,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"capable of output of 2,700 hp (2,000 kW)",
+RS-029-026,designer,Marc de Caso,,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,Marc de Caso designed the four cylinder compound pacific locomotive.,
+RS-029-026,kind,steam,,,https://en.wikipedia.org/wiki/Nord_3.1201_to_3.1290,Wikipedia,"Two locomotives, 3.1249 and 3.1250 were rebuilt by Nord's La Chapelle Works in 1934 as 2-cylinder simple locomotives.",
+RS-029-027,name,Est Mountain No. 41001 class (SNCF 241 A),,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,La 41001 était une locomotive à vapeur prototype de type 241,No. 41001 was a prototype steam locomotive of the 241 type
+RS-029-027,kind,steam,,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,La 41001 était une locomotive à vapeur prototype de type 241,No. 41001 was a prototype steam locomotive of the 241 type
 RS-029-027,country,France,,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,livrée au dépôt de Paris-la Villette le 1925,delivered to the Paris-la Villette depot in 1925
-RS-029-027,railroad,Chemins de fer de l'Est,,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,La 241 Est 41001,The 241 Est 41001
-RS-029-027,wheel_arrangement,"4-8-2 (241, Mountain)",,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,Elle fut la première Mountain d'Europe,It was the first Mountain in Europe
+RS-029-027,railroad,Chemins de fer de l'Est,,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,conçue par la Compagnie des chemins de fer de l'Est,designed by the Est railway company
+RS-029-027,wheel_arrangement,"4-8-2 (241, Mountain)",,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,La 41001 était une locomotive à vapeur prototype de type 241,No. 41001 was a prototype steam locomotive of the 241 type
 RS-029-027,maker,"Est company workshops, Épernay (prototype)",,1925,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,"Elle est construite à Épernay, siège des ateliers","It was built at Épernay, home of the workshops"
 RS-029-027,designer,Émile Duchâtel (chief engineer),,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,sous l'impulsion de son ingénieur en chef M. Émile Duchâtel,at the prompting of its chief engineer Mr Émile Duchâtel
 RS-029-027,first_built,1925,,1925,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,livrée au dépôt de Paris-la Villette le 1925,delivered to the Paris-la Villette depot in 1925
@@ -446,6 +467,7 @@ RS-029-027,power,"1,870 ch after modification (prototype)",ch,,https://fr.wikipe
 RS-029-027,top_speed,design: 115 km/h with 700 t,km/h,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,Cette dernière a été conçue pour tirer 700 t à 115 km/h.,The latter was designed to haul 700 t at 115 km/h.
 RS-029-027,capacity,"water 35 m³, coal 7 t",m3; t,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,contenant 35 m³ d'eau et 7 t de charbon,holding 35 m³ of water and 7 t of coal
 RS-029-027,survivors_today,"No. 41001, Cité du Train, Mulhouse (page copy of 2025-04-09)",,2025,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,sont conservés à la Cité du train de Mulhouse,are kept at the Cité du train in Mulhouse
+RS-029-027,kind,steam,,,https://fr.wikipedia.org/wiki/241_Est_41001,Wikipedia,Son moteur était compound à quatre cylindres du type Du Bousquet.,Its engine was a four-cylinder compound of the Du Bousquet type.
 RS-029-028,name,PLM 242 AT Nos. 1 to 120,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 242 AT 6 Pocono, Compagnie du P.L.M, 1927","Steam locomotive 242 AT 6 Pocono, P.L.M. company, 1927"
 RS-029-028,kind,steam,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 242 AT 6 Pocono, Compagnie du P.L.M, 1927","Steam locomotive 242 AT 6 Pocono, P.L.M. company, 1927"
 RS-029-028,country,France,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 242 AT 6 Pocono, Compagnie du P.L.M, 1927","Steam locomotive 242 AT 6 Pocono, P.L.M. company, 1927"
@@ -468,9 +490,8 @@ RS-029-028,survivors_today,"1: 242 AT 6, Cité du Train, Mulhouse (page copy of 
 RS-029-028,kind,steam,,,https://fr.wikipedia.org/wiki/242_AT_PLM_1_%C3%A0_120,Wikipedia,Ces machines disposaient d'un moteur compound à quatre cylindres,These engines had a four-cylinder compound engine
 RS-029-029,name,SNCF 141 R,,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,The SNCF 141 R is a class of 2-8-2 steam locomotives,
 RS-029-029,kind,steam,,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,The SNCF 141 R is a class of 2-8-2 steam locomotives,
-RS-029-029,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,The SNCF 141 R is a class of 2-8-2 steam locomotives,
-RS-029-029,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,The SNCF 141 R is a class of 2-8-2 steam locomotives,
 RS-029-029,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,used all over the French rail network from 1945 to 1974,
+RS-029-029,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,The SNCF 141 R is a class of 2-8-2 steam locomotives,
 RS-029-029,wheel_arrangement,"2-8-2 (141, Mikado)",,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,The SNCF 141 R is a class of 2-8-2 steam locomotives,
 RS-029-029,maker,"ALCO, Baldwin, Lima, Canadian Locomotive Company (CLC), Montreal Locomotive Works",,,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,ALCO Baldwin Locomotive Works Lima Locomotive Works CLC Montreal Locomotive Works,
 RS-029-029,first_built,1945,,1945,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,1945-1947,
@@ -489,7 +510,6 @@ RS-029-029,retired,last SNCF use 19 October 1975,,1975,https://en.wikipedia.org/
 RS-029-029,survivors_today,12 preserved (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SNCF_Class_141R,Wikipedia,Twelve 141.R locomotives have been preserved.,
 RS-029-030,name,SNCF 241 P,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,The SNCF 241.P is a 4-8-2 'Mountain' type express passenger steam locomotive,
 RS-029-030,kind,steam,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,The SNCF 241.P is a 4-8-2 'Mountain' type express passenger steam locomotive,
-RS-029-030,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,The SNCF 241.P is a 4-8-2 'Mountain' type express passenger steam locomotive,
 RS-029-030,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,The SNCF 241.P is a 4-8-2 'Mountain' type express passenger steam locomotive,
 RS-029-030,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,"35 locomotives were built by Schneider et Cie., of Le Creusot between 1948 and 1952.",
 RS-029-030,wheel_arrangement,"4-8-2 (241, Mountain)",,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,The SNCF 241.P is a 4-8-2 'Mountain' type express passenger steam locomotive,
@@ -497,7 +517,7 @@ RS-029-030,maker,"Schneider et Cie, Le Creusot",,,https://en.wikipedia.org/wiki/
 RS-029-030,first_built,1948,,1948,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,May 1948 – June 1952,
 RS-029-030,last_built,1952,,1952,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,May 1948 – June 1952,
 RS-029-030,number_built,35 (whole class),,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,"35 locomotives were built by Schneider et Cie., of Le Creusot between 1948 and 1952.",
-RS-029-030,length,27.117 m (with tender),m,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,27.117 m (89 ft 0 in),
+RS-029-030,length,27.117 m (page does not say what is included; read as engine and tender),m,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,27.117 m (89 ft 0 in),
 RS-029-030,weight,engine 131.4 t,t,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,131.4 t (129.3 long tons; 144.8 short tons),
 RS-029-030,weight,tender 81.6 t,t,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,81.6 t (80.3 long tons; 89.9 short tons),
 RS-029-030,power,"4,000 hp",hp,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,"4,000 hp (3,000 kW)",
@@ -513,7 +533,7 @@ RS-029-030,retired,1965 to 1973,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,
 RS-029-030,why_replaced,electrification,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,within a few years they were displaced by electrification,
 RS-029-030,survivors_today,"4: 241 P 9, 16, 17 and 30 (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,Four 241.Ps have been preserved:,
 RS-029-030,survivors_today,241 P 17 restored to working order in 2006,,2006,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,"241.P.17, preserved at Le Creusot and restored to working operation in April 2006",
-RS-029-030,kind,steam,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,"A prototype 4-8-2 four cylinder compound locomotive, the 241.C.1, had been built by Schneider et Cie.",
+RS-029-030,kind,steam,,,https://en.wikipedia.org/wiki/SNCF_Class_241P,Wikipedia,"4 (2 H.P., 2 L.P.)",
 RS-029-031,name,SNCF 242 A 1,,,https://fr.wikipedia.org/wiki/242_A_1,Wikipedia,La 3-242 A 1 est une locomotive à vapeur prototype de la SNCF qui fut mise en service en 1946,3-242 A 1 is a prototype steam locomotive of the SNCF that entered service in 1946
 RS-029-031,kind,steam,,,https://fr.wikipedia.org/wiki/242_A_1,Wikipedia,La 3-242 A 1 est une locomotive à vapeur prototype de la SNCF qui fut mise en service en 1946,3-242 A 1 is a prototype steam locomotive of the SNCF that entered service in 1946
 RS-029-031,country,France,,,https://fr.wikipedia.org/wiki/242_A_1,Wikipedia,La 3-242 A 1 est une locomotive à vapeur prototype de la SNCF qui fut mise en service en 1946,3-242 A 1 is a prototype steam locomotive of the SNCF that entered service in 1946
@@ -539,8 +559,8 @@ RS-029-031,survivors_today,"0, broken up",,,https://fr.wikipedia.org/wiki/242_A_
 RS-029-031,kind,steam,,,https://fr.wikipedia.org/wiki/242_A_1,Wikipedia,Il installa donc un moteur à trois cylindres compound (1 HP intérieur et 2 BP extérieurs),He therefore fitted a three-cylinder compound engine (1 inside high-pressure and 2 outside low-pressure)
 RS-029-032,name,SNCF 232 U 1,,,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,232 U1 is currently housed at the Cité du train de Mulhouse (French Railway Museum).,
 RS-029-032,kind,steam,,,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,232 U1 is currently housed at the Cité du train de Mulhouse (French Railway Museum).,
-RS-029-032,country,France,,,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,232 U1 is currently housed at the Cité du train de Mulhouse (French Railway Museum).,
-RS-029-032,railroad,SNCF,,,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,232 U1 is currently housed at the Cité du train de Mulhouse (French Railway Museum).,
+RS-029-032,country,France,,,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,232 U1 worked the mainline between Paris and Lille from 1949 - 1961.,
+RS-029-032,railroad,SNCF,,,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 232 U 1 Hudson Marc de Caso, SNCF, 1949","Steam locomotive 232 U 1 Hudson Marc de Caso, SNCF, 1949"
 RS-029-032,kind,steam,,,https://www.citedutrain.com/quais-de-l-histoire,museum,moderne et témoin des ultimes perfectionnements appliqués à la traction vapeur,"modern, and witness to the last refinements applied to steam traction"
 RS-029-032,railroad,SNCF,,1949,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,232 U1 worked the mainline between Paris and Lille from 1949 - 1961.,
 RS-029-032,maker,"SACM (begun), Corpet-Louvet (finished)",,1949,https://en.wikipedia.org/wiki/SNCF_232.U.1,Wikipedia,Société Alsacienne de Constructions Mécaniques (start); Corpet-Louvet (finish);,
@@ -562,3 +582,5 @@ RS-029-032,what_it_pulled,main line trains Paris to Lille,,,https://collections.
 RS-029-032,retired,October 1961,,1961,https://en.wikipedia.org/wiki/SNCF_232.U.1,Wikipedia,October 1961,
 RS-029-032,survivors_today,"1: Cité du Train, Mulhouse (checked 2026-12-24)",,2026,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,232 U1 is currently housed at the Cité du train de Mulhouse (French Railway Museum).,
 RS-029-032,kind,steam,,,https://en.wikipedia.org/wiki/SNCF_232.U.1,Wikipedia,Four (compound),
+RS-029-032,first_built,1949,,1949,https://www.citedutrain.com/quais-de-l-histoire,museum,"Locomotive à vapeur 232 U 1 Hudson Marc de Caso, SNCF, 1949","Steam locomotive 232 U 1 Hudson Marc de Caso, SNCF, 1949"
+RS-029-032,first_built,1935 (Queensland Museum),,1935,https://collections.qm.qld.gov.au/objects/264754/model-sncf-232-class-steam-locomotive,museum,Built by the Alsatian Society of Mechanical Engineering (SACM) in 1935,

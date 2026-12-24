@@ -1,0 +1,153 @@
+id,field,old value,new value,reason
+RS-029-001,tags,passenger,,no source on the record says so
+RS-029-002,top_speed,reached 100 km/h (speed reached; service or record not stated),,"the page gives 100 km/h for the Namur and Liege engines in 1846 trials, not the Nord engines"
+RS-029-002,top_speed fact,reached 100 km/h (speed reached; service or record not stated),,same
+RS-029-003,railroad,"Compagnie de Paris à Strasbourg, later Chemins de fer de l'Est",Compagnie de Paris à Strasbourg; Chemins de fer de l'Est,"'later' not in the source, which names both for the same line"
+RS-029-003,railroad fact value,"Compagnie de Paris à Strasbourg, later Chemins de fer de l'Est",Compagnie de Paris à Strasbourg; Chemins de fer de l'Est,same
+RS-029-003,summary,"The Paris to Strasbourg line and its successor, the Est, had 12 Cail-built Cramptons from 1852 and 15 from Schneider in 1856. No. 80 Le Continent survives in the museum at Mulhouse.",The Paris to Strasbourg line of the Est had 12 Cail-built Cramptons from 1852 and 15 from Schneider in 1856. No. 80 Le Continent survives in the museum at Mulhouse.,successor claim not sourced
+RS-029-004,first_built,1856,1856 (text; the order table says 1855),order table on the same page dates the first 15 to 1855
+RS-029-004,first_built fact,,1855 (order table),disagreement on the page
+RS-029-004,summary,The Nord's 36 Engerth 0-4-6 engines of 1856 and 1857 did mixed work on main and secondary lines. Fifteen were still in service in 1904.,"The Nord's 36 Engerth 0-4-6 engines did mixed work on main and secondary lines, and 15 were still in service in 1904. The source's text dates them 1856 to 1857, but its order table starts in 1855.",mention disagreement
+RS-029-005,first_built,1856,1856 (text; the order table says 1855),order table on the same page dates the Schneider engines 1855
+RS-029-005,first_built fact,,1855 (order table),disagreement on the page
+RS-029-005,summary,Schneider and Graffenstaden built 40 of these 0-8-4 modified Engerth engines for the Nord in 1856 and 1857. They hauled heavy coal and freight trains until 1907 to 1910.,"Schneider and Graffenstaden built 40 of these 0-8-4 modified Engerth engines for the Nord, dated 1856 to 1857 in the source's text but from 1855 in its order table. They hauled heavy coal and freight trains until 1907 to 1910.",mention disagreement
+RS-029-006,kind fact exact_quote,Les Locomotives à Vapeur de la S.N.C.F. Région Est,Les Locomotives a Vapeur de la S.N.C.F. Région Est,page prints no accent on a
+RS-029-007,other_names,Boër,,"only in link addresses on the page, not in its text"
+RS-029-009,retired,before 1938,1928 (Nord list); well before 1938 (class page),the cited Nord list gives a withdrawal year
+RS-029-009,retired fact,,1928 (Nord list),withdrawn column of the 701 row
+RS-029-009,summary,Nord 701 was a single four-cylinder compound built by SACM at Belfort in 1885. It was prone to wheel slip and is preserved at Mulhouse in its 1899 condition.,"Nord 701 was a single four-cylinder compound built by SACM at Belfort in 1885, and was prone to wheel slip. The museum at Mulhouse, which keeps it in its 1899 condition, lists it as a 211, while other sources give the original as a 120 or 1AA.",mention disagreement on wheel arrangement
+RS-029-009,wheel_arrangement fact,,French 120 when built,supports as-built arrangement
+RS-029-009,wheel_arrangement fact,,French 220 from 1892,rebuild with a bogie
+RS-029-009,wheel_arrangement,2-2-2-0 when built (UIC 1AA); French 211 as preserved,"2-2-2-0 when built (French 120, UIC 1AA); rebuilt with a leading bogie in 1892; listed by the museum as French 211",clearer and sourced
+RS-029-009,wheel_arrangement fact value,French 211 as preserved,French 211 (museum listing),the page lists it so; as-preserved state not stated
+RS-029-010,first_built,1886,1886 (class page; the Nord list says 1887),sources disagree
+RS-029-010,first_built fact,,1887 (Nord list),sources disagree
+RS-029-010,what_it_pulled,mainly parcels trains,almost exclusively parcels trains,matches quote
+RS-029-010,what_it_pulled fact value,mainly parcels trains,almost exclusively parcels trains,matches quote
+RS-029-010,summary,Nord 3.101 was a one-off three-cylinder compound 2-6-0 designed under E. Sauvage and dated 1886. It worked mostly parcels trains and was withdrawn in 1929.,"Nord 3.101 was a one-off three-cylinder compound 2-6-0 designed under E. Sauvage, dated 1886 by one source and 1887 by another. It worked almost only parcels trains and was withdrawn in 1929.",mention disagreement
+RS-029-012,designer fact exact_quote,Alfred de Glehn and; Gaston du Bousquet;,"Alfred de Glehn, of SACM and Gaston du Bousquet of the Nord",old text was joined table lines
+RS-029-012,known_faults,one engine first ran without coupling rods and slipped,one engine first ran without a coupling rod and slipped,page has the singular
+RS-029-012,known_faults fact value,one engine first ran without coupling rods and slipped,one engine first ran without a coupling rod and slipped,same
+RS-029-012,summary,"SACM built these 60 four-cylinder compound 4-4-0s for the Nord between 1891 and 1898, to designs by de Glehn and du Bousquet. All but four were retired by 1933.","SACM built these 60 four-cylinder compound 4-4-0s for the Nord, to designs by de Glehn and du Bousquet; the source dates the building 1891 to 1898 but also says they entered service in 1898. All but four were retired by 1933.",mention disagreement
+RS-029-014,power,"600 HP normal output, 750 HP maximum","dynamo: 600 HP normal output, 750 HP maximum",the page gives these figures for the dynamo
+RS-029-014,power fact value,"600 HP normal output, 750 HP maximum","dynamo: 600 HP normal output, 750 HP maximum",same
+RS-029-014,top_speed,record: 107 km/h (reported),trial: 107 km/h (reported),"page describes a trial run, not a record"
+RS-029-014,top_speed fact value,record: 107 km/h (reported),trial: 107 km/h (reported),same
+RS-029-014,capacity,fuel 6 t (water not given),"water 12,000 L; fuel 6 t",page gives water
+RS-029-014,capacity fact value,fuel 6 t (water not given),fuel 6 t,water now sourced
+RS-029-014,capacity fact,,"water 12,000 L",infobox water capacity
+RS-029-014,railroad,,Chemins de fer de l'Ouest,page names the railway
+RS-029-014,railroad fact,,Chemins de fer de l'Ouest,page names the railway
+RS-029-015,other_names,230 A 1 to 174 (SNCF),230 A 1 to 174 (SNCF; the Nord list says 1 to 247),Nord list gives 230.A.1-247; 230 A 227 existed
+RS-029-016,tags,,compound,page: locomotives compound a 4 cylindres
+RS-029-017,maker (fact),"SACM (2.643-2.660), SFCM (2.661-2.670), Fives-Lille (2.671-2.675)",Fives-Lille (2.671-2.675),quote covers only this maker; others split out
+RS-029-017,maker (fact),,SACM (2.643-2.660),missing support
+RS-029-017,maker (fact),,SFCM (2.661-2.670),missing support
+RS-029-017,what_it_pulled (fact),,passenger trains,missing support
+RS-029-017,what_it_pulled (fact),,Nord-Express and Peninsular Express among others,supports express tag
+RS-029-017,kind (fact),,steam,supports compound tag
+RS-029-017,tags,,compound,page calls them de Glehn compounds
+RS-029-018,railroad (fact),"Chemins de fer départementaux (CFD), Vivarais network | locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403",,quote does not show the railway; next fact does
+RS-029-018,country (quote),"locomotive à vapeur : locomotive-tender, type Mallet, à voie métrique, 030 030 T 403",lieu de provenance : Chemin de fer départemental du Vivarais.,quote did not show the value; literal quote from the same record's source that does
+RS-029-018,maker,SLM Winterthur (first engines),SLM Winterthur (Nos. 401-408); SACM Graffenstaden (Nos. 409-414),second builder was missing; page table and text
+RS-029-018,maker (fact),SLM Winterthur (first engines),SLM Winterthur (No. 403),register covers No. 403 only
+RS-029-018,maker (fact),,SLM Winterthur (Nos. 401-408),delivery table (d° = SLM Winterthur)
+RS-029-018,maker (fact),,SACM Graffenstaden (Nos. 409-414),"second builder; table prints ""3ACM Graffenstaden"""
+RS-029-018,last_built,1932,1932 (last deliveries; table gives 1931 as construction year),April 1932 is the delivery date
+RS-029-018,last_built (fact),1932,1932 (last deliveries; table gives 1931 as construction year),same
+RS-029-018,number_built (quote),The 409-414 series of the M.C.A.S.,414 | 7629 | d° | 1931,old quote did not show the count
+RS-029-018,weight,"45.7 t laden, engine","45.7 t laden, engine (Nos. 401-408; printed as ""45.71"")",scope and garbled print made plain
+RS-029-018,weight (fact),"45.7 t laden, engine","45.7 t laden, engine (Nos. 401-408; printed as ""45.71"")",same
+RS-029-018,top_speed,reached with a train (not stated as a maximum): 35 km/h,,"35 km/h is one run with a loaded train, not a top speed"
+RS-029-018,top_speed (fact),reached with a train (not stated as a maximum): 35 km/h | It towed a 1551 train at a speed of 35 km/hour.,,not a top speed
+RS-029-018,known_faults,"fireboxes worn out (some engines, late in life)","fireboxes worn out (Nos. 409 and 410, late in life)",page names the engines
+RS-029-018,known_faults (fact),"fireboxes worn out (some engines, late in life)","fireboxes worn out (Nos. 409 and 410, late in life)",same
+RS-029-018,what_it_pulled (fact),,heavy mixed trains,supports mixed-traffic tag
+RS-029-018,what_it_pulled,,heavy mixed trains,sourced on page
+RS-029-018,summary,"A metre-gauge compound Mallet tank type of the CFD, used on the Vivarais lines in the Ardèche, with the prototype delivered in 1902 and the last ones in 1932. Four engines are listed as surviving.","A metre-gauge compound Mallet tank type of the CFD Vivarais lines, with the prototype delivered in 1902 and the last engines in 1932. Eight came from SLM in Winterthur and six from SACM, and four engines are listed as surviving.",Ardèche not on the page; second builder added
+RS-029-019,country (fact),"France | locomotive à vapeur : locomotive-tender, à voie métrique, 130 T 1 Corpet-Louvet",,quote does not show France; other fact does
+RS-029-019,railroad (fact),"Chemins de fer départementaux de l'Aisne (CDA) | locomotive à vapeur : locomotive-tender, à voie métrique, 130 T 1 Corpet-Louvet",,quote does not show the railway; other fact does
+RS-029-020,number_built,149 still in service in 1938 (this counts engines then running),at least 149 (149 were still in service in 1938),1938 count is not the number built
+RS-029-020,number_built (fact),149 still in service in 1938 (this counts engines then running),at least 149 (149 were still in service in 1938),same
+RS-029-020,maker,"Henschel, Kassel (No. 3.628)","Nord workshops, Hellemmes and La Chapelle (first 25); Henschel, Kassel (No. 3.628)",first builder was missing
+RS-029-020,maker (fact),,"Nord workshops, Hellemmes and La Chapelle (first 25)",sourced on page
+RS-029-020,country (quote),locomotive à vapeur 3.628 Nord (2-230 D 116) et son tender,pratiquement assuré tous les types de services sur la totalité des lignes du réseau Nord,quote did not show the value; literal quote from the same record's source that does
+RS-029-021,railroad (quote),Locomotive à vapeur 232 Baltic n°3.1102 Nord,"Locomotive à vapeur 232 Baltic n°3.1102 Nord, Compagnie des Chemins de Fer du Nord, 1911",quote did not show the value; literal quote from the same record's source that does
+RS-029-021,country (quote),Locomotive à vapeur 232 Baltic n°3.1102 Nord,"connecting Paris with Brussels, Berlin, the Baltic seaboard and St. Petersburg",quote did not show the value; literal quote from the same record's source that does
+RS-029-021,fuel_or_current,,"coal, later fuel oil",sourced on page
+RS-029-021,fuel_or_current (fact),,"coal, later fuel oil",sourced on page
+RS-029-021,summary,Two large four-cylinder compound 4-6-4 express engines built for the Nord railway in 1911 for comparative testing. No. 3.1102 was sectioned after withdrawal and is in the Mulhouse museum.,"Two large four-cylinder compound 4-6-4 express engines built for the Nord railway in 1911, with cylinder power given as about 2,000 horse-power in a 1911 report and 2,160 CV on Wikipedia. No. 3.1102 was sectioned after withdrawal and is in the Mulhouse museum.","""for comparative testing"" is on no cited page; power disagreement added"
+RS-029-022,name (quote),"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","locomotive à vapeur : locomotive-tender, à voie normale, 141 TB 407",quote not literal on page
+RS-029-022,kind (quote),"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","locomotive à vapeur : locomotive-tender, à voie normale, 141 TB 407",quote not literal on page
+RS-029-022,track_gauge (quote),"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407","locomotive à vapeur : locomotive-tender, à voie normale, 141 TB 407",quote not literal on page
+RS-029-022,country (quote),"Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407",ont assuré le service de banlieue de Paris-Est jusqu'à l'électrification,quote did not show the value; literal quote from the same record's source that does
+RS-029-022,railroad (fact),"Chemins de fer de l'Est | Locomotive à vapeur, locomotive-tender, à voie normale, 141 TB 407",,quote not literal and does not show the railway; other fact does
+RS-029-022,maker (fact),"Est company workshops, Épernay (prototypes; four builders for the series)","Est company workshops, Épernay (prototypes)",quote covers prototypes only
+RS-029-022,maker (fact),,four builders for the series,missing support
+RS-029-022,maker (fact),,"Est workshops, Épernay (No. 141 TB 407)",register names the builder of No. 407
+RS-029-022,first_built,1911,1911 (prototypes; the same page's table gives 1913),page contradicts itself
+RS-029-022,first_built (fact),1911,1911 (prototypes; the same page's table gives 1913),same
+RS-029-022,first_built (fact),,1913 (table),disagreement kept
+RS-029-022,summary,"A 2-8-2 tank type of the Est railway that first appeared in 1911 and worked suburban trains out of Paris. The series engines were delivered between 1913 and 1917, and two engines are named as preserved.","A 2-8-2 tank type of the Est railway that worked suburban trains out of Paris; Wikipedia's text dates its two prototypes to 1911 and its table to 1913. The series engines were delivered between 1913 and 1917, and two engines are named as preserved.",date disagreement added
+RS-029-023,country (quote),"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231","Locomotive à vapeur 140 C 344 Consolidation, Réseau de l'Etat, 1917",quote did not show the value; literal quote from the same record's source that does
+RS-029-023,railroad (quote),"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231",lieu de provenance : réseau de l'Etat.,quote did not show the value; literal quote from the same record's source that does
+RS-029-023,railroad,Chemins de fer de l'État,"Chemins de fer de l'État; French railway heavy artillery (ALVF, 70 engines)",70 of the 340 were not ordered by the État
+RS-029-023,railroad (fact),,"French railway heavy artillery (ALVF, 70 engines)",missing support
+RS-029-023,length,11.75 m (engine),11.75 m (page does not say whether the tender is included),"label ""engine"" not on page"
+RS-029-023,length (fact),11.75 m (engine),11.75 m (page does not say whether the tender is included),same
+RS-029-023,top_speed,service: up to 70 km/h,up to 70 km/h (type of limit not stated),"""service"" not on page"
+RS-029-023,top_speed (fact),service: up to 70 km/h,up to 70 km/h (type of limit not stated),same
+RS-029-023,survivors_today,8 preserved (page copy of 2026-12-21); 140 C 231 at Longueville (protected 2003),8 preserved (page copy of 2026-12-21); one is 140 C 231 at Longueville,protection date not in quote
+RS-029-023,survivors_today (fact),140 C 231 at Longueville (protected 2003),140 C 231 at Longueville,protection date not in quote
+RS-029-023,survivors_today (quote),"locomotive à vapeur, à tender séparé, à voie normale, 140 C 231",Île-de-France ; Seine-et-Marne (77) ; Longueville,quote did not show the value; literal quote from the same record's source that does
+RS-029-023,summary,"A 2-8-0 class of 340 engines built for the French State railway between 1913 and 1920, mostly by British makers. Eight engines are listed as preserved.","A 2-8-0 class of 340 engines built between 1913 and 1920, of which 270 were for the French State railway and 70 for the railway heavy artillery. Most came from British makers, and eight engines are listed as preserved.",not all were built for the État
+RS-029-024,country (quote),"locomotive à vapeur Pacific, à tender séparé, à voie normale, 231 G 558",État 231-500 to 231-783 was a series of 4-6-2 steam locomotives of the Chemin de fer de l'État,quote did not show the value; literal quote from the same record's source that does
+RS-029-024,railroad (quote),"locomotive à vapeur Pacific, à tender séparé, à voie normale, 231 G 558",réseau de l'Etat,quote did not show the value; literal quote from the same record's source that does
+RS-029-024,length,13.66 m (engine),13.66 m (page does not say whether the tender is included),"label ""engine"" not on page"
+RS-029-024,length (fact),13.66 m (engine),13.66 m (page does not say whether the tender is included),same
+RS-029-024,power,"2,200 hp (231 G rebuilds)","2,200 hp (231 G rebuilds, Wikipedia); about 2,500 CH (No. 231 G 558, heritage register)",second figure on cited register
+RS-029-024,power (fact),,"about 2,500 CH (No. 231 G 558)",disagreement kept
+RS-029-024,weight,,104 tonnes (No. 231 G 558; loaded or empty not stated),on cited register
+RS-029-024,weight (fact),,104 tonnes (No. 231 G 558; loaded or empty not stated),on cited register
+RS-029-024,survivors_today (fact),,231 G 558 at Sotteville-lès-Rouen,place not in old quote
+RS-029-024,last_built (fact),,1914–1921 (build dates in the page's table),disagreement kept
+RS-029-024,last_built,1923 (last deliveries),1923 (last deliveries); 1921 in the same page's fact box,page contradicts itself
+RS-029-024,summary,"A Pacific express type of the French State railway, known for passenger trains and built from 1914 on. One engine, 231 G 558 of 1922, is preserved at Sotteville-lès-Rouen.","A Pacific type of the French State railway, known for passenger trains and built from 1914 on; Wikipedia counts 289 engines and the heritage register 284. One engine, 231 G 558, is preserved at Sotteville-lès-Rouen.",disagreement added; 1922 had no fact
+RS-029-025,country (fact),France | locomotive à vapeur Meuse N° 51 ex CFS-NE,,quote does not show France; other fact does
+RS-029-025,railroad (fact),Chemins de fer secondaires du Nord-Est | locomotive à vapeur Meuse N° 51 ex CFS-NE,,quote shows only initials; other fact does
+RS-029-026,country (quote),locomotive à vapeur et son tender accouplé Super Pacific 3. 1280 – Nord et 23C78 – SNCF,construite en 1931 par les établissements Cail à Denain (Nord) sur les plans de l'ingénieur Marc de Caso,quote did not show the value; literal quote from the same record's source that does
+RS-029-026,power,"2,800 hp","2,800 hp (fact box); 2,700 hp (text of the same page)",page contradicts itself
+RS-029-026,power (fact),"2,800 hp","2,800 hp (fact box)",same
+RS-029-026,power (fact),,"2,700 hp (text)",disagreement kept
+RS-029-026,what_it_pulled,express passenger trains,passenger trains,"""express"" not in the quote"
+RS-029-026,what_it_pulled (fact),express passenger trains,passenger trains,same
+RS-029-026,tags,express,,not stated on the cited pages
+RS-029-026,designer (fact),,Marc de Caso,covers whole class
+RS-029-026,kind (fact),,steam,exception to compound
+RS-029-026,summary,"The Nord railway's four-cylinder compound Super Pacific express type, built between 1923 and 1931. No. 3.1280 is kept at Oignies in northern France.","The Nord railway's four-cylinder compound Super Pacific type, built between 1923 and 1931, with two engines rebuilt as two-cylinder simples in 1934. One page gives both 2,800 hp and 2,700 hp, and No. 3.1280 is kept at Oignies in northern France.","""express"" unsupported; disagreement added"
+RS-029-027,name (quote),La 241 Est 41001,La 41001 était une locomotive à vapeur prototype de type 241,quote not literal on page
+RS-029-027,kind (quote),contenant 35 m³ d'eau et 7 t de charbon,La 41001 était une locomotive à vapeur prototype de type 241,quote did not show the value; literal quote from the same record's source that does
+RS-029-027,wheel_arrangement (quote),Elle fut la première Mountain d'Europe,La 41001 était une locomotive à vapeur prototype de type 241,quote did not show the value; literal quote from the same record's source that does
+RS-029-027,railroad (quote),La 241 Est 41001,conçue par la Compagnie des chemins de fer de l'Est,quote not literal on page
+RS-029-027,kind (fact),,steam,supports compound tag
+RS-029-027,tags,express,,express/passenger not on the page; compound is
+RS-029-027,tags,passenger,,express/passenger not on the page; compound is
+RS-029-027,tags,,compound,express/passenger not on the page; compound is
+RS-029-027,summary,"The Est railway's 4-8-2 express type, whose prototype No. 41001 was built at Épernay and delivered in 1925. The prototype is kept in the Mulhouse museum.","The Est railway's four-cylinder compound 4-8-2 type, whose prototype No. 41001 was built at Épernay and delivered in 1925. The prototype is kept in the Mulhouse museum.","""express"" unsupported"
+RS-029-029,country (quote),The SNCF 141 R is a class of 2-8-2 steam locomotives,used all over the French rail network from 1945 to 1974,quote did not show the value; literal quote from the same record's source that does
+RS-029-029,country (fact),France | used all over the French rail network from 1945 to 1974,,now a repeat of the other country fact
+RS-029-029,tags,mixed-traffic,,page does not mention mixed traffic
+RS-029-029,summary,"A class of 1340 American and Canadian built 2-8-2 engines supplied to the SNCF from 1945 to 1947. Seventeen were lost at sea, and twelve are listed as preserved.","A class of 1340 2-8-2 engines supplied to the SNCF from 1945 to 1947 by American and Canadian makers. Seventeen were lost at sea, and twelve are listed as preserved.",wording only
+RS-029-030,country (fact),France | The SNCF 241.P is a 4-8-2 'Mountain' type express passenger steam locomotive,,quote does not show France; other fact does
+RS-029-030,kind (quote),"A prototype 4-8-2 four cylinder compound locomotive, the 241.C.1, had been built by Schneider et Cie.","4 (2 H.P., 2 L.P.)","old quote was about the prototype 241 C 1, not this class"
+RS-029-030,length,27.117 m (with tender),27.117 m (page does not say what is included; read as engine and tender),"""with tender"" not on page"
+RS-029-030,length (fact),27.117 m (with tender),27.117 m (page does not say what is included; read as engine and tender),same
+RS-029-030,summary,"A class of 35 express 4-8-2 engines built by Schneider at Le Creusot for the SNCF between 1948 and 1952. Weak frames caused hot axle boxes, and four engines are preserved.","A class of 35 express 4-8-2 engines built by Schneider at Le Creusot for the SNCF between 1948 and 1952. The lightly built frames flexed under load and caused hot axle boxes, and four engines are preserved.",kept to source wording
+RS-029-031,tags,express,,page does not mention express service
+RS-029-032,country (quote),232 U1 is currently housed at the Cité du train de Mulhouse (French Railway Museum).,232 U1 worked the mainline between Paris and Lille from 1949 - 1961.,quote did not show the value; literal quote from the same record's source that does
+RS-029-032,railroad (quote),232 U1 is currently housed at the Cité du train de Mulhouse (French Railway Museum).,"Locomotive à vapeur 232 U 1 Hudson Marc de Caso, SNCF, 1949",quote did not show the value; literal quote from the same record's source that does
+RS-029-032,first_built (fact),,1949,museum support
+RS-029-032,first_built (fact),,1935 (Queensland Museum),disagreement kept
+RS-029-032,first_built,1949,1949 (Mulhouse museum list and Wikipedia); 1935 (Queensland Museum),disagreement shown
+RS-029-032,tags,express,,no cited page says express
+RS-029-032,summary,A single four-cylinder compound 4-6-4 designed under Marc de Caso and finished by Corpet-Louvet in 1949. It worked between Paris and Lille until 1961 and is in the Mulhouse museum.,"A single four-cylinder compound 4-6-4 designed by Marc de Caso, dated 1949 by the Mulhouse museum and Wikipedia but said by Queensland Museum to have been built by SACM in 1935 and altered after the war. It worked between Paris and Lille until 1961 and is in the Mulhouse museum.",date disagreement added

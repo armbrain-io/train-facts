@@ -1,0 +1,140 @@
+
+## Checking (2026-12-24 16:42 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-28-check.csv. No record was removed.
+- Many of these wagon types have no picture.
+
+## Calls and gaps by record
+
+- RS-028-001: The 9700 kg tare and 12,000 kg load in Röll belong to a later wagon in the same article (Fig. 131), not the 1867 wagons, so weight and capacity are blank.
+- RS-028-001: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-001 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-002: Wikipedia used because no museum, maker or journal page with this type's dimensions was found by search.
+- RS-028-002: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-002 (pictures): Omk Magdeburg 67 280 (Kopka, 1985) seen: wheelbase, load and floor area fit, but the painted length seems to read 8.10 m, not 8.80 m; left out.
+- RS-028-003: Number built differs by a factor of ten between Wikipedia (120,000) and the museum page (more than 12,000); the museum figure may be a misprint. Both kept.
+- RS-028-003: The museum page describes the converted wagon but does not state in words that it is on display.
+- RS-028-003: searched, none found: side, front, interior, drawing
+- RS-028-004: Wikipedia used because no museum, maker or journal page with this type's dimensions was found by search.
+- RS-028-004: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-004 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-005: Wikipedia used because no museum, maker or journal page with this type's dimensions was found by search.
+- RS-028-005: The article prints the loading area as 27,000 m2, an obvious slip, so it was left out.
+- RS-028-005: Also for the picture helper: the article says they had 18 wooden stanchions.
+- RS-028-005: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-005 (pictures): Stake wagon Berlin 34652 (1985) seen but left out: its painted wheelbase reads 6.00 m, not 6.50 m.
+- RS-028-006: Wikipedia used because no museum, maker or journal page with this type's dimensions was found by search.
+- RS-028-006: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-006 (pictures): K Wuppertal 80848 is longer than an A7 (painted about 8.10 m), Km 17400 carries a 1905 date and the Pressnitztal wagon is narrow gauge; all left out.
+- RS-028-007: Wikipedia used because no museum, maker or journal page with this type's dimensions was found by search.
+- RS-028-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-007 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-008: Wikipedia used because no museum, maker or journal page with this type's dimensions was found by search.
+- RS-028-008: searched, none found: front, interior, drawing
+- RS-028-009: Wikipedia used because no museum, maker or journal page with this type's dimensions was found by search.
+- RS-028-009: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-009 (pictures): Open wagon at Zittau (15 t, 9.30 m) seen; its load does not fit the 20 t A10, left out.
+- RS-028-010: First year not stated, so blank; the encyclopedia edition is of 1912-1923, which puts the type within the period.
+- RS-028-010: Barrel 6244 mm long and 1962 mm mean inside diameter are on the page but have no row field; see lead.
+- RS-028-010: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-010 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-011: First year not stated, so blank; the page's volume is dated 1914.
+- RS-028-011: The page does not say bogies for this wagon, so none are claimed.
+- RS-028-011: The page says the large volume called for four ventilation openings on the van.
+- RS-028-011: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-011 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-012: 1909 is the date of the works photograph and its archive entry (12 January 1909); the building year of the wagon or design is not stated.
+- RS-028-012: The museum's text is CC BY-NC-SA, so check the photo licence before use.
+- RS-028-012: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-012 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-013: Removable equipment quote for build notes: "Man konnte sie wahlweise mit abnehmbaren Drehschemeln und/oder mit abnehmbaren Seiten- und Stirnwänden bestücken."
+- RS-028-013: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-013 (pictures): The Commons category of this society's wagons has no picture of No. 109.
+- RS-028-014: The same page gives 1904 in the text and 1906 in the table; both kept.
+- RS-028-014: The bogies were almost entirely rebuilt in 1987/1988 according to the page, so the museum wagon's bogies are not original.
+- RS-028-014: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-014 (pictures): The Commons category of this society's wagons has no picture of No. 152.
+- RS-028-015: searched, none found: side, front, interior, drawing
+- RS-028-016: Filed as a freight car because the maker's order was for covered goods wagons with passenger equipment.
+- RS-028-016: The page names maker's drawing B & C Kl 1000 G 1009, approved 5 Feb 1906 (possible drawing lead).
+- RS-028-016: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-016 (pictures): The Commons category of this society's wagons has no picture of No. 137.
+- RS-028-017: The museum record is of a works photograph, but it lists 'Hergestellt' (made) 1934 by WUMAG; the photograph entered the works archive on 28.03.1934.
+- RS-028-017: The wagon lettering reads 'Versuchswagen, geschweißt' (test wagon, welded). Number built is not stated, so it is not tagged one-off.
+- RS-028-017: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-017 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-018: The museum record is of a works photograph, but it lists 'Hergestellt' (made) 1935 by WUMAG; the photograph entered the works archive on 28.11.1935.
+- RS-028-018: Number built is not stated.
+- RS-028-018: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-018 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-019: First built is blank: the museum dates the works photograph 1939 (works archive 17.02.1939) but gives no manufacture date.
+- RS-028-019: The page does not name the maker outright (the photograph comes from the Goerlitz works archive), so maker is blank.
+- RS-028-019: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-019 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-020: Dates, number and load come from a Wikipedia table; no better opened source gave them.
+- RS-028-020: The load figure is for the Omm design in general. Loading length 8.72 m is given for the same design; overall length was not found.
+- RS-028-020: Side height quote from the same table: '1.55 m (5 ft 1 in) high and fixed'.
+- RS-028-020: Wikipedia page was a stored copy retrieved 2026-09-04.
+- RS-028-020: searched, none found: side, front, interior, drawing
+- RS-028-021: The museum also records that Reichsbahn goods wagons in general were used for deportations to ghettos and extermination camps, and later for refugees.
+- RS-028-021: what_it_pulled is blank: the page's wartime uses describe Reichsbahn goods wagons in general, some of them before 1943.
+- RS-028-021: Production counts come from a Wikipedia table (stored copy 2026-09-04).
+- RS-028-021: Bahnwelt gives 11,000 mm for the later rebuild of this type (see RS-028-023); 10,000 mm is kept here as printed.
+- RS-028-021: Axle count is not stated in the text read, so wheel_arrangement is blank.
+- RS-028-021: searched, none found: side, front, interior, drawing
+- RS-028-022: The museum gives 1940 as year of construction, but its text says the class had the earlier type name Trier until 1935, so 1940 is not the first year; first_built is blank.
+- RS-028-022: The data table says withdrawal 1958, the text says 1968; the text is used.
+- RS-028-022: Data cells on the page are bare numbers under headings (length, weight, loading weight, axles); the quote is the cell text. Weight is read as the empty weight because loading weight is separate.
+- RS-028-022: The page is in the museum's vehicle list (freight wagons section), checked 2026-12-24; it does not say how many survive.
+- RS-028-022: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-022 (pictures): A ferry wagon Hfs 312 (formerly Gbmhs 51) exists on Commons, a different class; left out.
+- RS-028-023: The page spells the class both Glms 207 (heading) and Gmls 207 (text).
+- RS-028-023: The data table gives construction 1969 and withdrawal 'bis 1987'; the text gives 1967 and 'most by 1985'.
+- RS-028-023: Data cells on the page are bare numbers under headings (length, weight, loading weight, axles); the quote is the cell text. Weight is read as the empty weight because loading weight is separate.
+- RS-028-023: Rebuilt from the Bremen type, RS-028-021.
+- RS-028-023: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-023 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-024: The data table gives withdrawal 'bis 2002/2005'; the text says turn of the millennium.
+- RS-028-024: Data cells on the page are bare numbers under headings (length, weight, loading weight, axles); the quote is the cell text. Weight is read as the empty weight because loading weight is separate.
+- RS-028-024: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-024 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-025: Data cells on the page are bare numbers under headings (length, weight, loading weight, axles); the quote is the cell text. Weight is read as the empty weight because loading weight is separate.
+- RS-028-025: Build detail quote for the notes: 'The walls of the wagon are made of 2 mm and the end walls of 2.5 mm sheet steel.'
+- RS-028-025: The page cited is the museum's short address for its Gbs 256 page; the same page is in its vehicle list as /das-museum/fahrzeuge/gbs-256/.
+- RS-028-025: searched, none found: side, front, interior, drawing
+- RS-028-026: Data cells on the page are bare numbers under headings (length, weight, loading weight, axles); the quote is the cell text. Weight is read as the empty weight because loading weight is separate.
+- RS-028-026: 'They were prepared for the installation of an automatic coupling.'
+- RS-028-026: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-026 (pictures): No picture found on Wikimedia Commons that names this type or wagon.
+- RS-028-027: Data describe the wagon as modified in 2003. The sheet's points are thousands separators.
+- RS-028-027: 'Length above dome level' looks like a translation slip, probably for length over buffers; kept as printed.
+- RS-028-027: No fleet count is given.
+- RS-028-027: searched, none found: side, front, interior, drawing
+- RS-028-028: Catalogue table cells are bare numbers under headings such as 'Average tare weight (kg)' and 'First year of delivery or year of construction of the oldest wagons at this time'; the quote is the cell text.
+- RS-028-028: The catalogue names DB Cargo as operator; the maker is not given in the text read. It says its data carry no guarantee of correctness.
+- RS-028-028: The page says it unloads by gravity through four hydraulically worked side flaps (paraphrase of the fetched summary, not a quote).
+- RS-028-028: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-028 (pictures): Falns pictures found belong to other owners (one captioned PKP); none names type 184.
+- RS-028-029: Catalogue table cells are bare numbers under headings such as 'Average tare weight (kg)' and 'First year of delivery or year of construction of the oldest wagons at this time'; the quote is the cell text.
+- RS-028-029: The catalogue names DB Cargo as operator; the maker is not given in the text read. It says its data carry no guarantee of correctness.
+- RS-028-029: Loading length is printed as 22,640 mm; overall length was not found, so length is blank.
+- RS-028-029: A newer version, Habbiins 352 (first year 2010), is in the same catalogue.
+- RS-028-029: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-029 (pictures): Habbiins pictures found name other owners or no type; none proved as type 344.
+- RS-028-030: Catalogue table cells are bare numbers under headings such as 'Average tare weight (kg)' and 'First year of delivery or year of construction of the oldest wagons at this time'; the quote is the cell text.
+- RS-028-030: The catalogue names DB Cargo as operator; the maker is not given in the text read. It says its data carry no guarantee of correctness.
+- RS-028-030: Loading length between end walls is printed as 15,000 mm; overall length was not found, so length is blank.
+- RS-028-030: The load limit applies to wagons of 29.0 to 29.5 t tare without parking brake; the page also lists other limits, up to 90.5 t in its DB/CE table.
+- RS-028-030: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-030 (pictures): Only a Slovak army Samms was found.
+- RS-028-031: Catalogue table cells are bare numbers under headings such as 'Average tare weight (kg)' and 'First year of delivery or year of construction of the oldest wagons at this time'; the quote is the cell text.
+- RS-028-031: The catalogue names DB Cargo as operator; the maker is not given in the text read. It says its data carry no guarantee of correctness.
+- RS-028-031: Loading lengths are printed as 30,550 mm (upper) and 30,070 mm (lower); overall length, axles and speed were not found.
+- RS-028-031: 'These wagons have two loading decks and are suitable for Europe-wide transport.'
+- RS-028-031: Page was a stored copy retrieved 2026-11-30.
+- RS-028-031: searched, none found: side, front, three-quarter, interior, drawing
+- RS-028-031 (pictures): Laaers pictures found belong to other owners or name another type.
+- RS-028-032: A prototype was shown at InnoTrans before 2019, and the operator says work 'began in 2018'; prototype building date was not found.
+- RS-028-032: No tare weight, payload or wagon builder is given on the pages read. The sources say only that the underframe is 20 percent lighter and that up to four tonnes more can be loaded per wagon.
+- RS-028-032: Total built to date is unknown; 30 double units is one order.
+- RS-028-032: searched, none found: front, interior, drawing
