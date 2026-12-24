@@ -1,0 +1,11 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-097-001,United States,,1913,fuel,bituminous coal,5.43,US dollars,"other: ton of 2,000 pounds","Average retail price of soft (bituminous) coal in the United States in 1913: $5.43 for a ton of 2,000 pounds."
+COST-097-002,United States,,1919,fuel,"bituminous coal, July 15",8.10,US dollars,"other: ton of 2,000 pounds","Average retail price of soft (bituminous) coal in the United States on July 15, 1919: $8.10 for a ton of 2,000 pounds."
+COST-097-003,United States,,1913,everyday price,sirloin steak,0.254,US dollars,pound,Average shop price of a pound of sirloin steak in the United States in 1913: $0.254.
+COST-097-004,United States,,1917,everyday price,sirloin steak,.315,US dollars,pound,Average shop price of a pound of sirloin steak in the United States in 1917: $0.315.
+COST-097-005,United States,,1915,everyday price,"bread, baked weight",0.070,US dollars,pound,"Average shop price of a pound of bread, by weight after baking, in the United States in 1915: $0.070."
+COST-097-006,United States,,1919,everyday price,"bread, baked weight",.100,US dollars,pound,"Average shop price of a pound of bread, by weight after baking, in the United States in 1919: $0.100."
+COST-097-007,United States,,1915,everyday price,"milk, fresh",0.088,US dollars,quart,Average shop price of a quart of fresh milk in the United States in 1915: $0.088.
+COST-097-008,United States,,1919,everyday price,"milk, fresh",.155,US dollars,quart,Average shop price of a quart of fresh milk in the United States in 1919: $0.155.
+COST-097-009,United States,,1931,everyday price,"wheat, Kansas City",47,US cents,bushel,"Average price of a bushel of wheat at Kansas City in the year beginning July 1931: 47 cents. Rail freight from Brewster, Kansas was 12.1 cents a bushel, so the wheat was worth 3.9 times its freight."
+COST-097-010,United States,,1945,everyday price,"wheat, Kansas City",160,US cents,bushel,"Average price of a bushel of wheat at Kansas City in the year beginning July 1945: 160 cents. Rail freight from Brewster, Kansas was 13.2 cents a bushel, so the wheat was worth 12.1 times its freight."
