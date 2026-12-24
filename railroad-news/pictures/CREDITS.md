@@ -2192,6 +2192,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown artist, about 1849-1850, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fermata_capolinea_di_Siena_disposizione_cerimonia_inaugurale_1849.jpg>
   - Saved as: files/201-032-P1 (stories 201-032)
+- **Modane - une des perforatrices qui servit au percement du tunnel du Mont Cenis - btv1b9054162c.jpg**
+  - License: Public domain
+  - Rights holder: Agence Meurisse
+  - Credit line: Agence Meurisse, BnF/Gallica, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Modane_-_une_des_perforatrices_qui_servit_au_percement_du_tunnel_du_Mont_Cenis_-_btv1b9054162c.jpg>
+  - Saved as: files/201-034-P1 (stories 201-034)
+- **Eisenbahn-Tunnel-bei-Modane-1871.jpg**
+  - License: Public domain
+  - Rights holder: Illustrirte Zeitung
+  - Credit line: Illustrirte Zeitung, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eisenbahn-Tunnel-bei-Modane-1871.jpg>
+  - Saved as: files/201-034-P2 (stories 201-034)
+- **Tunnelportal Mont-Cenis-Tunnel 1881.png**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, B. F. Paris, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tunnelportal_Mont-Cenis-Tunnel_1881.png>
+  - Saved as: files/201-034-P3 (stories 201-034)
 - **Napoli Castel Nuovo museo civico - ingresso di Garibaldi a Napoli - Wenzel bis.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Lalupa; F l a n k e r
@@ -2204,6 +2222,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
   - Saved as: files/201-037-P1 (stories 201-037, 50-022)
+- **Francq étoile-courbevoie TPDS.jpg**
+  - License: Public domain
+  - Rights holder: L.J. et Cie, Angoulême-Paris; scan by ABACA
+  - Credit line: L.J. et Cie, Angoulême-Paris; scan by ABACA, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Francq_%C3%A9toile-courbevoie_TPDS.jpg>
+  - Saved as: files/202-007-P1 (stories 202-007)
+- **Courbevoie tramway Francq TPDS Courbevoie-Etoile 1905.JPG**
+  - License: Public domain
+  - Rights holder: Unknown author; scan by ABACA
+  - Credit line: Unknown author; scan by ABACA, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Courbevoie_tramway_Francq_TPDS_Courbevoie-Etoile_1905.JPG>
+  - Saved as: files/202-007-P2 (stories 202-007)
+- **Paris Av Grande-armée tramway Francq 1905.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author; scan by ABACA
+  - Credit line: Unknown author; scan by ABACA, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paris_Av_Grande-arm%C3%A9e_tramway_Francq_1905.jpg>
+  - Saved as: files/202-007-P3 (stories 202-007)
+- **JH 253 - Gare Montparnasse.JPG**
+  - License: Public domain
+  - Rights holder: JH (publisher); scan by Claude Shoshany
+  - Credit line: JH (publisher); scan by Claude Shoshany, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JH_253_-_Gare_Montparnasse.JPG>
+  - Saved as: files/202-009-P1 (stories 202-009)
+- **3-12-32, la gare Montparnasse - btv1b53263805x.jpg**
+  - License: Public domain
+  - Rights holder: Agence Rol
+  - Credit line: Agence Rol, BnF/Gallica, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:3-12-32,_la_gare_Montparnasse_-_btv1b53263805x.jpg>
+  - Saved as: files/202-009-P2 (stories 202-009)
 - **https://digitaltmuseum.se/021018122147/visby-station-med-gotlands-jarnvag-gj-nc-44-narmast-i-bild-denna-benamns**
   - License: Public domain mark (CC pdm)
   - Rights holder: None (public domain)
@@ -2234,6 +2282,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frans Berkelaar, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Traxx_2839_-_B-Logistics_-_Viaduct_Moresnet_-_Belgi%C3%AB_(30207921376).jpg>
   - Saved as: files/202-032-P2 (stories 202-032)
+- **Borkum, Dampflok -- 2020 -- 3131.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dietmar Rabich
+  - Credit line: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Borkum,_Dampflok_--_2020_--_3131.jpg>
+  - Saved as: files/203-014-P1 (stories 203-014)
+- **Borkum, Bahnhof, Dampflok -- 2020 -- 3096.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dietmar Rabich
+  - Credit line: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Borkum,_Bahnhof,_Dampflok_--_2020_--_3096.jpg>
+  - Saved as: files/203-014-P2 (stories 203-014)
 - **Zidani most ob južni železnici 1897.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -2258,6 +2318,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Possibly Andries Jager or Francis Frith, Rijksmuseum (RP-F-F12052)
   - Page: <https://www.rijksmuseum.nl/en/collection/RP-F-F12052>
   - Saved as: files/204-008-P1 (stories 204-008)
+- **Saint-Valery-sur-Somme - Chemin de fer de la Baie de la Somme - 05.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Christophe.Finot
+  - Credit line: Christophe.Finot, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Saint-Valery-sur-Somme_-_Chemin_de_fer_de_la_Baie_de_la_Somme_-_05.JPG>
+  - Saved as: files/204-013-P1 (stories 204-013)
+- **Saint-Valery-sur-Somme - Chemin de fer de la Baie de la Somme - 08.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Christophe.Finot
+  - Credit line: Christophe.Finot, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Saint-Valery-sur-Somme_-_Chemin_de_fer_de_la_Baie_de_la_Somme_-_08.JPG>
+  - Saved as: files/204-013-P2 (stories 204-013)
+- **Le Crotoy-Gare.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: APictche
+  - Credit line: APictche, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Le_Crotoy-Gare.JPG>
+  - Saved as: files/204-014-P1 (stories 204-014)
+- **CFBS 130T plaque-tournante le Crotoy.jpg**
+  - License: Public domain
+  - Rights holder: Tangopaso
+  - Credit line: Tangopaso, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CFBS_130T_plaque-tournante_le_Crotoy.jpg>
+  - Saved as: files/204-014-P2 (stories 204-014)
 - **Konec ozubnice před zastávkou Kořenov.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Lukáš Kalista
@@ -2318,6 +2402,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L'Illustrazione Italiana, 1921, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Milite_Ignoto_1921_-_Treno.jpg>
   - Saved as: files/205-004-P1 (stories 205-004)
+- **Trevognstog på Sporvejsmuseet 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Leif Jørgensen
+  - Credit line: Leif Jørgensen, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trevognstog_p%C3%A5_Sporvejsmuseet_01.jpg>
+  - Saved as: files/205-008-P1 (stories 205-008)
+- **KS 587 at Remise 3 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Leif Jørgensen
+  - Credit line: Leif Jørgensen, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KS_587_at_Remise_3_01.jpg>
+  - Saved as: files/205-008-P2 (stories 205-008)
 - **Gare de Walcourt 1.JPG**
   - License: CC0
   - Rights holder: Mini1300
@@ -2342,6 +2438,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Nenea hartia, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Mariembourg_(CFV3V)_16.07.2022._06.jpg>
   - Saved as: files/205-013-P2 (stories 205-013)
+- **Train Thur Doller Alsace.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Jérôme IBY
+  - Credit line: Jérôme IBY, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_Thur_Doller_Alsace.JPG>
+  - Saved as: files/205-015-P1 (stories 205-015)
+- **Voiture « Rosselle » C72 – Sentheim.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Projet 154
+  - Credit line: Projet 154, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Voiture_%C2%AB_Rosselle_%C2%BB_C72_%E2%80%93_Sentheim.jpg>
+  - Saved as: files/205-015-P2 (stories 205-015)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
