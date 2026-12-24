@@ -30,3 +30,6 @@
 
 ## Gaps
 - Uganda on its own, Eritrea, Mozambique after 1918, Malawi after 1915 and all railway accounts after 1968 are still missing. No fares for Sudan, Ethiopia or Madagascar were found. Nothing before 1902.
+
+## After the check
+- 99 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
