@@ -5216,18 +5216,120 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Simon Legner, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Salzburg_Hauptbahnhof_(20190623_170409).jpg>
   - Saved as: files/50-025-P2 (stories 50-025)
+- **Bahnhof Brenner 20130830 EC.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Simon Legner
+  - Credit line: Simon Legner, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Brenner_20130830_EC.jpg>
+  - Saved as: files/50-026-P1 (stories 50-026)
+- **Bf Bernhardsthal 3.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: My Friend
+  - Credit line: My Friend, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bf_Bernhardsthal_3.JPG>
+  - Saved as: files/50-027-P1 (stories 50-027)
+- **Viadukt 13135 in A-2275 Bernhardsthal.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Robert Heilinger
+  - Credit line: Robert Heilinger, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viadukt_13135_in_A-2275_Bernhardsthal.jpg>
+  - Saved as: files/50-027-P2 (stories 50-027)
+- **Rotunde Weltausstellung 1873.jpg**
+  - License: Public domain
+  - Rights holder: Wiener Photographen-Association
+  - Credit line: Wiener Photographen-Association, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rotunde_Weltausstellung_1873.jpg>
+  - Saved as: files/50-028-P1 (stories 50-028)
+- **Eroeffnung der Wiener Weltausstellung.png**
+  - License: Public domain
+  - Rights holder: Vinzenz Katzler
+  - Credit line: Vinzenz Katzler, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eroeffnung_der_Wiener_Weltausstellung.png>
+  - Saved as: files/50-028-P2 (stories 50-028)
 - **Wien Nordbahnhof Hofwartesaal.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Unknown author, from Alfred Horn, Die Kaiser Ferdinands-Nordbahn (1971), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Wien_Nordbahnhof_Hofwartesaal.jpg>
   - Saved as: files/50-029-P1 (stories 50-029)
+- **Mödling 5904.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 at
+  - Rights holder: Karl Gruber
+  - Credit line: Karl Gruber, CC BY-SA 3.0 at, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mödling_5904.JPG>
+  - Saved as: files/50-030-P1 (stories 50-030)
+- **Hinterbrühl 3903.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Karl Gruber
+  - Credit line: Karl Gruber, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hinterbrühl_3903.JPG>
+  - Saved as: files/50-030-P2 (stories 50-030)
+- **Mariazellerbahn saugrabenviadukt 1908.jpg**
+  - License: Public domain
+  - Rights holder: Nikolaus Johann Kuss (Albertina)
+  - Credit line: Nikolaus Johann Kuss (Albertina), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mariazellerbahn_saugrabenviadukt_1908.jpg>
+  - Saved as: files/50-032-P1 (stories 50-032)
+- **Mariazeller Bahnhof.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Linzer
+  - Credit line: Linzer, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mariazeller_Bahnhof.jpg>
+  - Saved as: files/50-032-P2 (stories 50-032)
+- **Railjet 793 bei Bad Hofgastein.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Liberaler Humanist
+  - Credit line: Liberaler Humanist, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railjet_793_bei_Bad_Hofgastein.jpg>
+  - Saved as: files/50-036-P1 (stories 50-036)
 - **Kopfstetten-Eckartsau alter Bahnhof 2016-08-18.jpg**
   - License: CC BY 4.0
   - Rights holder: Herbert Ortner
   - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kopfstetten-Eckartsau_alter_Bahnhof_2016-08-18.jpg>
   - Saved as: files/51-001-P1 (stories 51-001)
+- **Prämierenfahrt.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Karl Heinz Ferk
+  - Credit line: Karl Heinz Ferk, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Prämierenfahrt.jpg>
+  - Saved as: files/51-021-P1 (stories 51-021)
+- **Einer der ersten Güterzüge auf der Koralmbahn.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Karl Heinz Ferk
+  - Credit line: Karl Heinz Ferk, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Einer_der_ersten_Güterzüge_auf_der_Koralmbahn.jpg>
+  - Saved as: files/51-021-P2 (stories 51-021)
+- **Jauntalbruecke 2024.jpg**
+  - License: CC0
+  - Rights holder: Luxamman
+  - Credit line: Luxamman, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jauntalbruecke_2024.jpg>
+  - Saved as: files/51-021-P3 (stories 51-021)
+- **BfStAntonArlbergBstg.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Global Fish
+  - Credit line: Global Fish, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BfStAntonArlbergBstg.JPG>
+  - Saved as: files/51-030-P1 (stories 51-030)
+- **St. Anton am Arlberg, alter Bf 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 at
+  - Rights holder: Siegele Roland
+  - Credit line: Siegele Roland, CC BY-SA 3.0 at, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:St._Anton_am_Arlberg,_alter_Bf_01.jpg>
+  - Saved as: files/51-030-P2 (stories 51-030)
+- **Halle Wien Hauptbahnhof Eröffnung.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Werckmeister
+  - Credit line: Werckmeister, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Halle_Wien_Hauptbahnhof_Eröffnung.jpg>
+  - Saved as: files/51-034-P1 (stories 51-034)
+- **Wien Hauptbahnhof, 2014-10-14 (11).jpg**
+  - License: CC0
+  - Rights holder: Tokfo
+  - Credit line: Tokfo, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wien_Hauptbahnhof,_2014-10-14_(11).jpg>
+  - Saved as: files/51-034-P2 (stories 51-034)
 - **Gezicht op spoorbrug over de Leede, Objectnr PV PV89526.1.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0); Historische Vereniging Oud Leiden
