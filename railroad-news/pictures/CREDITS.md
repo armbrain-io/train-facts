@@ -2222,6 +2222,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
   - Saved as: files/201-037-P1 (stories 201-037, 50-022)
+- **Leipziger Pferdebahn.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Stadtgeschichtliches Museum Leipzig, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leipziger_Pferdebahn.jpg>
+  - Saved as: files/201-038-P1 (stories 201-038)
+- **Anger-Crottendorf Pferdebahn.jpg**
+  - License: Public domain
+  - Rights holder: Hermann Walter
+  - Credit line: Hermann Walter, Stadtgeschichtliches Museum Leipzig, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Anger-Crottendorf_Pferdebahn.jpg>
+  - Saved as: files/201-038-P2 (stories 201-038)
+- **J36 219 Bw Wittenberger Straße, EB 308.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 de
+  - Rights holder: Falk2
+  - Credit line: Falk2, CC BY-SA 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:J36_219_Bw_Wittenberger_Stra%C3%9Fe,_EB_308.jpg>
+  - Saved as: files/201-040-P1 (stories 201-040)
+- **S1361 Bw Möckern, ET 500 GLSt.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Falk2
+  - Credit line: Falk2, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:S1361_Bw_M%C3%B6ckern,_ET_500_GLSt.jpg>
+  - Saved as: files/201-040-P2 (stories 201-040)
+- **Geilenkirchener Kreisbahn Wagen "2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Maxim Philipp
+  - Credit line: Maxim Philipp, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Geilenkirchener_Kreisbahn_Wagen_%222.jpg>
+  - Saved as: files/202-004-P1 (stories 202-004)
+- **Selfkantbahn-Haltepunkt Stahe in Gillrath 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Wolfgang Busch
+  - Credit line: Wolfgang Busch, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Selfkantbahn-Haltepunkt_Stahe_in_Gillrath_1.jpg>
+  - Saved as: files/202-004-P2 (stories 202-004)
 - **Francq étoile-courbevoie TPDS.jpg**
   - License: Public domain
   - Rights holder: L.J. et Cie, Angoulême-Paris; scan by ABACA
@@ -2252,6 +2288,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Agence Rol, BnF/Gallica, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:3-12-32,_la_gare_Montparnasse_-_btv1b53263805x.jpg>
   - Saved as: files/202-009-P2 (stories 202-009)
+- **Zittau - Oybin - Jonsdorf Schmalspurbahn. 99 1762-6 takes on water at Bahnhof Oybin, 10 November 1989.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Felix O
+  - Credit line: Felix O, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Zittau_-_Oybin_-_Jonsdorf_Schmalspurbahn._99_1762-6_takes_on_water_at_Bahnhof_Oybin,_10_November_1989.jpg>
+  - Saved as: files/202-014-P1 (stories 202-014)
+- **99 749 im Bahnhof Oybin am 5. April 2015.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dan Kollmann
+  - Credit line: Dan Kollmann, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:99_749_im_Bahnhof_Oybin_am_5._April_2015.jpg>
+  - Saved as: files/202-014-P2 (stories 202-014)
 - **https://digitaltmuseum.se/021018122147/visby-station-med-gotlands-jarnvag-gj-nc-44-narmast-i-bild-denna-benamns**
   - License: Public domain mark (CC pdm)
   - Rights holder: None (public domain)
@@ -2282,6 +2330,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frans Berkelaar, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Traxx_2839_-_B-Logistics_-_Viaduct_Moresnet_-_Belgi%C3%AB_(30207921376).jpg>
   - Saved as: files/202-032-P2 (stories 202-032)
+- **Bahnhof Neuenmarkt-Wirsberg.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mef.ellingen
+  - Credit line: Mef.ellingen, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Neuenmarkt-Wirsberg.jpg>
+  - Saved as: files/203-008-P1 (stories 203-008)
+- **Neuenmarkt, 52 8079 im Bahnhof Neuenmarkt Wirsberg 17.50 20170603 005.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Tilman2007
+  - Credit line: Tilman2007, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Neuenmarkt,_52_8079_im_Bahnhof_Neuenmarkt_Wirsberg_17.50_20170603_005.jpg>
+  - Saved as: files/203-008-P2 (stories 203-008)
+- **Kleinbahnhof Wohldorf 2023-1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Uwe Rohwedder
+  - Credit line: Uwe Rohwedder, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kleinbahnhof_Wohldorf_2023-1.jpg>
+  - Saved as: files/203-011-P1 (stories 203-011)
+- **Triebwagen Ohlstedt Wohldorf im Betriebshof K.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Stefan K-50678
+  - Credit line: Stefan K-50678, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Triebwagen_Ohlstedt_Wohldorf_im_Betriebshof_K.jpg>
+  - Saved as: files/203-011-P2 (stories 203-011)
 - **Borkum, Dampflok -- 2020 -- 3131.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Dietmar Rabich
@@ -2294,6 +2366,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Borkum,_Bahnhof,_Dampflok_--_2020_--_3096.jpg>
   - Saved as: files/203-014-P2 (stories 203-014)
+- **Bahnstrecke Riesa–Chemnitz, City-Bahn Chemnitz bei Mittweida (2).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Aagnverglaser
+  - Credit line: Aagnverglaser, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnstrecke_Riesa%E2%80%93Chemnitz,_City-Bahn_Chemnitz_bei_Mittweida_(2).jpg>
+  - Saved as: files/203-017-P1 (stories 203-017)
+- **Saechsisches Eisenbahnmuseum - gravitat-OFF - Lokschuppen Bahnhof Hilbersdorf (SEM).jpg**
+  - License: CC BY 2.0
+  - Rights holder: gravitat-OFF
+  - Credit line: gravitat-OFF, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Saechsisches_Eisenbahnmuseum_-_gravitat-OFF_-_Lokschuppen_Bahnhof_Hilbersdorf_(SEM).jpg>
+  - Saved as: files/203-018-P1 (stories 203-018)
+- **Sächsisches Eisenbahnmuseum, Chemnitz-Hilbersdorf. Bild 195.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: (dwt).
+  - Credit line: (dwt)., CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:S%C3%A4chsisches_Eisenbahnmuseum,_Chemnitz-Hilbersdorf._Bild_195.JPG>
+  - Saved as: files/203-018-P2 (stories 203-018)
 - **Zidani most ob južni železnici 1897.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -2450,6 +2540,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Projet 154, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Voiture_%C2%AB_Rosselle_%C2%BB_C72_%E2%80%93_Sentheim.jpg>
   - Saved as: files/205-015-P2 (stories 205-015)
+- **BhfOberlauchringen Abzweigung Wutachtalbahn II.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Schermuuser
+  - Credit line: Schermuuser, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BhfOberlauchringen_Abzweigung_Wutachtalbahn_II.JPG>
+  - Saved as: files/205-018-P1 (stories 205-018)
+- **93 1360 Wutachtalbahn 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: H. Zell
+  - Credit line: H. Zell, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:93_1360_Wutachtalbahn_01.jpg>
+  - Saved as: files/205-020-P1 (stories 205-020)
+- **P8 2455 at Weizen on the Wutachtalbahn - panoramio.jpg**
+  - License: CC BY 3.0
+  - Rights holder: simon tunstall
+  - Credit line: simon tunstall, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:P8_2455_at_Weizen_on_the_Wutachtalbahn_-_panoramio.jpg>
+  - Saved as: files/205-020-P2 (stories 205-020)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
