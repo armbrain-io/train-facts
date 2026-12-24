@@ -2222,6 +2222,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: National Library of Poland (Polona), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sosnowiec_-_Dworzec_W._W._1921_(71432491).jpg>
   - Saved as: files/202-024-P1 (stories 202-024)
+- **Moresnet viaduct from the northwest August 2016.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Charles01
+  - Credit line: Charles01, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Moresnet_viaduct_from_the_northwest_August_2016.jpg>
+  - Saved as: files/202-032-P1 (stories 202-032)
+- **Traxx 2839 - B-Logistics - Viaduct Moresnet - België (30207921376).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Frans Berkelaar
+  - Credit line: Frans Berkelaar, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Traxx_2839_-_B-Logistics_-_Viaduct_Moresnet_-_Belgi%C3%AB_(30207921376).jpg>
+  - Saved as: files/202-032-P2 (stories 202-032)
+- **Zidani most ob južni železnici 1897.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Digital Library of Slovenia, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Zidani_most_ob_ju%C5%BEni_%C5%BEeleznici_1897.jpg>
+  - Saved as: files/203-025-P1 (stories 203-025)
+- **Zidani Most, a view of railway bridges 01.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ajznponar
+  - Credit line: Ajznponar, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Zidani_Most,_a_view_of_railway_bridges_01.JPG>
+  - Saved as: files/203-025-P2 (stories 203-025)
 - **König Franz Joseph I. eröffnet die Földalatti - 1896.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2234,6 +2258,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Possibly Andries Jager or Francis Frith, Rijksmuseum (RP-F-F12052)
   - Page: <https://www.rijksmuseum.nl/en/collection/RP-F-F12052>
   - Saved as: files/204-008-P1 (stories 204-008)
+- **Konec ozubnice před zastávkou Kořenov.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Lukáš Kalista
+  - Credit line: Lukáš Kalista, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Konec_ozubnice_p%C5%99ed_zast%C3%A1vkou_Ko%C5%99enov.jpg>
+  - Saved as: files/204-020-P1 (stories 204-020)
+- **Motorová ozubnicová lokomotiva T426.0.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Lukáš Kalista
+  - Credit line: Lukáš Kalista, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Motorov%C3%A1_ozubnicov%C3%A1_lokomotiva_T426.0.jpg>
+  - Saved as: files/204-020-P2 (stories 204-020)
 - **https://digitaltmuseum.se/021018131226/ervalla-station-foreningsstation-med-nora-ervalla-jarnvag-nora-bergslags**
   - License: Public domain mark (CC pdm)
   - Rights holder: None (public domain)
@@ -2258,12 +2294,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Juan Comba, La Ilustración Española y Americana, 8 April 1880, Biblioteca Nacional de España, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Inauguraci%C3%B3n_de_la_Estaci%C3%B3n_definitiva_del_ferrocarril_de_Madrid_a_Ciudad_Real_y_Badajoz_(Comba).jpg>
   - Saved as: files/204-036-P1 (stories 204-036)
+- **Bahnhof Klaus an der Pyhrnbahn.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 at
+  - Rights holder: Christoph Waghubinger (Lewenstein)
+  - Credit line: Christoph Waghubinger (Lewenstein), CC BY-SA 3.0 at, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Klaus_an_der_Pyhrnbahn.jpg>
+  - Saved as: files/204-038-P1 (stories 204-038)
+- **Grünburg Bahnhof Dampflokomotive Kraus-0681.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Isiwal
+  - Credit line: Isiwal, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gr%C3%BCnburg_Bahnhof_Dampflokomotive_Kraus-0681.jpg>
+  - Saved as: files/204-038-P2 (stories 204-038, 204-040)
+- **Waldneukirchen Steyrtalbahn Bahnhof Grünburg 2015.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Isiwal
+  - Credit line: Isiwal, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Waldneukirchen_Steyrtalbahn_Bahnhof_Gr%C3%BCnburg_2015.jpg>
+  - Saved as: files/204-040-P1 (stories 204-040)
 - **Milite Ignoto 1921 - Treno.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: L'Illustrazione Italiana, 1921, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Milite_Ignoto_1921_-_Treno.jpg>
   - Saved as: files/205-004-P1 (stories 205-004)
+- **Gare de Walcourt 1.JPG**
+  - License: CC0
+  - Rights holder: Mini1300
+  - Credit line: Mini1300, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Walcourt_1.JPG>
+  - Saved as: files/205-012-P1 (stories 205-012)
+- **Train-special-en-gare-de-Walcourt 8129.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Mini1300
+  - Credit line: Mini1300, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train-special-en-gare-de-Walcourt_8129.JPG>
+  - Saved as: files/205-012-P2 (stories 205-012)
+- **Mariembourg station 2007.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Smiley.toerist
+  - Credit line: Smiley.toerist, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mariembourg_station_2007.jpg>
+  - Saved as: files/205-013-P1 (stories 205-013)
+- **Mariembourg (CFV3V) 16.07.2022. 06.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Nenea hartia
+  - Credit line: Nenea hartia, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mariembourg_(CFV3V)_16.07.2022._06.jpg>
+  - Saved as: files/205-013-P2 (stories 205-013)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -2390,6 +2468,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: William Adams, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Birney30-Bendigo.jpg>
   - Saved as: files/212-007-P2 (stories 212-007)
+- **Estação Carlos Gomes • desde Sul • 2.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Geogast
+  - Credit line: Geogast, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Carlos_Gomes_%E2%80%A2_desde_Sul_%E2%80%A2_2.jpg>
+  - Saved as: files/212-014-P1 (stories 212-014)
+- **Estação Carlos Gomes • plataforma.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Geogast
+  - Credit line: Geogast, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Carlos_Gomes_%E2%80%A2_plataforma.jpg>
+  - Saved as: files/212-014-P2 (stories 212-014)
 - **StateLibQld 1 48944 - Rolls-Royce Eagle from Ross and Keith Smith's Vickers Vimy, 1920.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2444,6 +2534,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Orderinchaos, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Essendon_station_platforms_2018.jpg>
   - Saved as: files/212-034-P2 (stories 212-034)
+- **Station building, Semarang Tawang Station, 2025 (01).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bahnfrend
+  - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_building,_Semarang_Tawang_Station,_2025_(01).jpg>
+  - Saved as: files/213-002-P1 (stories 213-002)
+- **Semarang Tawang 2019.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Rizal Febri Ardiansyah
+  - Credit line: Rizal Febri Ardiansyah, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Semarang_Tawang_2019.jpg>
+  - Saved as: files/213-002-P2 (stories 213-002)
 - **Milang Railway Station building, South Australia - May 2021.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Philip Mallis
