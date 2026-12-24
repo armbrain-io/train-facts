@@ -7741,7 +7741,19 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Leontin l
   - Credit line: Leontin l, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gara_Filaret.jpg>
-  - Saved as: files/80-031-P1 (stories 80-031)
+  - Saved as: files/80-031-P1 (stories 80-031, 81-001)
+- **Train crossing Romanian-Bulgarian border.jpg**
+  - License: Public domain
+  - Rights holder: TwoWings
+  - Credit line: TwoWings, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_crossing_Romanian-Bulgarian_border.jpg>
+  - Saved as: files/80-032-P1 (stories 80-032)
+- **Gara Filaret (25522544285).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Ștefan Jurcă
+  - Credit line: Ștefan Jurcă, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gara_Filaret_(25522544285).jpg>
+  - Saved as: files/81-001-P2 (stories 81-001)
 - **OSE ΔΚ 8002 Diakopto 1993-07-06.jpg**
   - License: CC BY 4.0
   - Rights holder: Herbert Ortner
@@ -7766,12 +7778,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Vlada Marinković, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Plavi_voz_-_dnevna_soba.jpg>
   - Saved as: files/81-007-P2 (stories 81-007)
+- **Wiadukt kolejowy Mala Rijeka w Czarnogórze.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Marcin Konsek
+  - Credit line: Marcin Konsek, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wiadukt_kolejowy_Mala_Rijeka_w_Czarnogórze.JPG>
+  - Saved as: files/81-008-P1 (stories 81-008)
+- **Belgrade-Bar railway Mala rijeka vijadukt.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Pavle Cikovac
+  - Credit line: Pavle Cikovac, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Belgrade-Bar_railway_Mala_rijeka_vijadukt.jpg>
+  - Saved as: files/81-008-P2 (stories 81-008)
 - **Plavi voz carriages topcider 2016-06-11.jpg**
   - License: CC BY 4.0
   - Rights holder: Herbert Ortner
   - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Plavi_voz_carriages_topcider_2016-06-11.jpg>
   - Saved as: files/81-009-P2 (stories 81-009)
+- **Железничка станица Београд главна и споменик Стефана Немање (closed Belgrade Main Railway station, 2023).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Petar Milošević
+  - Credit line: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Железничка_станица_Београд_главна_и_споменик_Стефана_Немање_(closed_Belgrade_Main_Railway_station,_2023).jpg>
+  - Saved as: files/81-014-P1 (stories 81-014)
+- **Glavna železnička stanica Beograd 3.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Dungodung
+  - Credit line: Dungodung, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Glavna_železnička_stanica_Beograd_3.jpg>
+  - Saved as: files/81-014-P2 (stories 81-014)
+- **Niš railway station 2.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Simo Räsänen (Ximonic)
+  - Credit line: Simo Räsänen (Ximonic), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Niš_railway_station_2.JPG>
+  - Saved as: files/81-015-P1 (stories 81-015)
+- **Belgrade main railway station, July 2019 11.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Jcornelius
+  - Credit line: Jcornelius, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Belgrade_main_railway_station,_July_2019_11.jpg>
+  - Saved as: files/81-015-P2 (stories 81-015)
 - **Glavna železnička stanica Beograd 3.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Dungodung
@@ -7790,6 +7838,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bettsy1970, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Piraeus_Underground_Station_1981.jpg>
   - Saved as: files/81-025-P1 (stories 81-025)
+- **Estação Ferroviária de Carregado, plataformas. 11-19.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Rúdisicyon
+  - Credit line: Rúdisicyon, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estação_Ferroviária_de_Carregado,_plataformas._11-19.jpg>
+  - Saved as: files/81-027-P1 (stories 81-027)
+- **Nehoiașu station 2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Smiley.toerist
+  - Credit line: Smiley.toerist, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nehoiașu_station_2.jpg>
+  - Saved as: files/81-029-P1 (stories 81-029)
+- **10.09.21 Nehoiașu 761422 (51490548898).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Phil Richards
+  - Credit line: Phil Richards, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:10.09.21_Nehoiașu_761422_(51490548898).jpg>
+  - Saved as: files/81-029-P2 (stories 81-029)
 - **Trenul regal în Gara de Nord.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Strainu
@@ -8216,6 +8282,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Alabrada, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferroc_Bejucal2.jpg>
   - Saved as: files/87-008-P1 (stories 87-008)
+- **Trinidad rail map 1925.jpg**
+  - License: Public domain
+  - Rights holder: W. Rodney Long, US Department of Commerce
+  - Credit line: W. Rodney Long, US Department of Commerce, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trinidad_rail_map_1925.jpg>
+  - Saved as: files/87-010-P1 (stories 87-010)
 - **ChurchillCapture Graves.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Martinvl
