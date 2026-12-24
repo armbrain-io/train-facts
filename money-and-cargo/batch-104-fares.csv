@@ -1,0 +1,4 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-104-001,Mexico,Mexican Railway,1877,first class,Vera Cruz,city of Mexico,263.25,16,$ (as printed),trip,"One passenger, first class, Vera Cruz to Mexico City, 263¼ miles, as reported in August 1877: $16. Each passenger could take 32 pounds of baggage free."
+FARE-104-002,Mexico,Mexican Railway,1877,second class,Vera Cruz,city of Mexico,263.25,12.50,$ (as printed),trip,"One passenger, second class, Vera Cruz to Mexico City, 263¼ miles, as reported in August 1877: $12.50. Each passenger could take 32 pounds of baggage free."
+FARE-104-003,Mexico,Mexican Railway,1877,third class,Vera Cruz,city of Mexico,263.25,7.25,$ (as printed),trip,"One passenger, third class, Vera Cruz to Mexico City, 263¼ miles, as reported in August 1877: $7.25. Each passenger could take 32 pounds of baggage free."
