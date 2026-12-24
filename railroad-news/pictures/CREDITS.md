@@ -3836,24 +3836,72 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: TheTurfBurner / Freight train at site of Straffan station / CC BY-SA 2.0
   - Page: <https://commons.wikimedia.org/wiki/File:Freight_train_at_site_of_Straffan_station_(geograph_2436124).jpg>
   - Saved as: files/37-001-P1 (stories 37-001)
+- **Dublin and Kingstown Railway locomotive Vauxhall (built George Forrester and co. 1834).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (The Engineer, 23 February 1883)
+  - Credit line: Unknown author (The Engineer, 23 February 1883), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dublin_and_Kingstown_Railway_locomotive_Vauxhall_(built_George_Forrester_and_co._1834).jpg>
+  - Saved as: files/37-004-P1 (stories 37-004)
 - **Dalkey Atmospheric Railway.jpeg**
   - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Illustrated London News, 6 January 1844, via Wikimedia Commons
+  - Rights holder: Illustrated London News, 6 January 1844
+  - Credit line: Illustrated London News, 6 January 1844, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dalkey_Atmospheric_Railway.jpeg>
-  - Saved as: files/37-013-P1 (stories 37-013)
+  - Saved as: files/37-012-P1 (stories 37-012, 37-013)
+- **Malahide Railway Station (6902203440).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: William Murphy
+  - Credit line: William Murphy, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Malahide_Railway_Station_(6902203440).jpg>
+  - Saved as: files/37-018-P1 (stories 37-018)
+- **Balbriggan - Railway Station (5061683024).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: William Murphy
+  - Credit line: William Murphy, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Balbriggan_-_Railway_Station_(5061683024).jpg>
+  - Saved as: files/37-018-P2 (stories 37-018)
+- **Sutton railway station, County Dublin (geograph 5965452).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sutton_railway_station,_County_Dublin_(geograph_5965452).jpg>
+  - Saved as: files/37-020-P1 (stories 37-020)
+- **Carrickmines railway station, site (geograph 3207977).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Carrickmines_railway_station,_site_(geograph_3207977).jpg>
+  - Saved as: files/37-030-P1 (stories 37-030)
 - **WCR Slieve Callan at Moyasta.jpg**
   - License: CC BY 3.0
   - Rights holder: Herbert Ortner
   - Credit line: Herbert Ortner, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:WCR_Slieve_Callan_at_Moyasta.jpg>
   - Saved as: files/38-004-P1 (stories 38-004, 38-009)
+- **Cavan ^ Leitrim Railway Station (1), Dromod-Dromad - geograph.org.uk - 2069992.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: P L Chadwick
+  - Credit line: P L Chadwick, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cavan_^_Leitrim_Railway_Station_(1),_Dromod-Dromad_-_geograph.org.uk_-_2069992.jpg>
+  - Saved as: files/38-016-P1 (stories 38-016)
 - **Waterford Station, Ireland.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Sarah777 at English Wikipedia, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Waterford_Station,_Ireland.jpg>
   - Saved as: files/38-030-P1 (stories 38-030)
+- **The Loop Line, Dublin - geograph.org.uk - 1093425.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Albert Bridge
+  - Credit line: Albert Bridge, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Loop_Line,_Dublin_-_geograph.org.uk_-_1093425.jpg>
+  - Saved as: files/38-037-P1 (stories 38-037)
+- **Liberty Hall and the Loop Line Railway Bridge - geograph.org.uk - 1743222.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Eric Jones
+  - Credit line: Eric Jones, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Liberty_Hall_and_the_Loop_Line_Railway_Bridge_-_geograph.org.uk_-_1743222.jpg>
+  - Saved as: files/38-037-P2 (stories 38-037)
 - **Castletown Railway Station from The Quiet Man (geograph 4746096).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Declan Maher
@@ -3908,12 +3956,66 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Félix Robaut, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Catastrophe_de_Fampoux.jpg>
   - Saved as: files/40-007-P1 (stories 40-007, 40-008)
+- **Victor Hubert - Paris-Saint Germain Railway 1837.jpg**
+  - License: Public domain
+  - Rights holder: Victor Hubert
+  - Credit line: Victor Hubert, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Victor_Hubert_-_Paris-Saint_Germain_Railway_1837.jpg>
+  - Saved as: files/40-013-P1 (stories 40-013)
+- **CFParisSaintGermainPointdeDépartPlacedeEurope.jpg**
+  - License: Public domain
+  - Rights holder: Jean-Baptiste Arnout; BnF/Gallica
+  - Credit line: Jean-Baptiste Arnout; BnF/Gallica, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CFParisSaintGermainPointdeDépartPlacedeEurope.jpg>
+  - Saved as: files/40-013-P2 (stories 40-013)
+- **Paris-chemin de fer vers St Germain 1837-08.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (in Jean Valmy-Baysse, 1950)
+  - Credit line: Unknown author (in Jean Valmy-Baysse, 1950), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paris-chemin_de_fer_vers_St_Germain_1837-08.jpg>
+  - Saved as: files/40-013-P3 (stories 40-013)
+- **Train à Chevaux StÉtienne–Lyon.png**
+  - License: Public domain
+  - Rights holder: T. de Jolimont
+  - Credit line: T. de Jolimont, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_à_Chevaux_StÉtienne–Lyon.png>
+  - Saved as: files/40-014-P1 (stories 40-014)
+- **SEt-Lyon Loco Seguin2.jpg**
+  - License: Public domain
+  - Rights holder: W. Grosseteste (Société industrielle de Mulhouse, 1890)
+  - Credit line: W. Grosseteste (Société industrielle de Mulhouse, 1890), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SEt-Lyon_Loco_Seguin2.jpg>
+  - Saved as: files/40-014-P2 (stories 40-014)
+- **Strasbourg-Bâle gare de Mulhouse.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Neantvide; from W. Grosseteste, 1890
+  - Credit line: Neantvide; from W. Grosseteste, 1890, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strasbourg-Bâle_gare_de_Mulhouse.jpg>
+  - Saved as: files/40-016-P1 (stories 40-016)
+- **Embarcadère du chemin de fer - btv1b10202326j.jpg**
+  - License: Public domain
+  - Rights holder: Léon Auguste Asselineau; BnF/Gallica
+  - Credit line: Léon Auguste Asselineau; BnF/Gallica, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Embarcadère_du_chemin_de_fer_-_btv1b10202326j.jpg>
+  - Saved as: files/40-016-P2 (stories 40-016)
 - **Train de plaisir - de Paris au Hâvre (sic) - quadrille à toute vapeur - pour piano - par A. Certain ; (ill. par) Chatinière - bpt6k3946314 (1 of 7).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Antonin-Marie Chatinière, Bibliothèque nationale de France, N-10672, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_de_plaisir_-_de_Paris_au_H%C3%A2vre_(sic)_-_quadrille_%C3%A0_toute_vapeur_-_pour_piano_-_par_A._Certain_;_(ill._par)_Chatini%C3%A8re_-_bpt6k3946314_(1_of_7).jpg>
   - Saved as: files/40-018-P1 (stories 40-018)
+- **Gare du Nord, one of the busiest train stations of the world (22474953045).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Jorge Láscar
+  - Credit line: Jorge Láscar, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_du_Nord,_one_of_the_busiest_train_stations_of_the_world_(22474953045).jpg>
+  - Saved as: files/40-023-P1 (stories 40-023)
+- **Embarcadère du Chemin de Fer de l'Est à Paris, G.52944.jpg**
+  - License: CC0
+  - Rights holder: Adolphe Maugendre; Musée Carnavalet, Paris Musées
+  - Credit line: Adolphe Maugendre; Musée Carnavalet, Paris Musées, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Embarcadère_du_Chemin_de_Fer_de_l'Est_à_Paris,_G.52944.jpg>
+  - Saved as: files/40-029-P1 (stories 40-029)
 - **Embarcadère du Chemin de Fer de l'Est à Paris, G.52944.jpg**
   - License: CC0 1.0
   - Rights holder: None (public domain)
