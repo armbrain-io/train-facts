@@ -7880,6 +7880,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: PatagoniaArgentina, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:LaTrochita01EnEstacionEsquelRetrocediendo.jpg>
   - Saved as: files/83-029-P2 (stories 83-029)
+- **Locomotiva mauá 1856.jpg**
+  - License: Public domain
+  - Rights holder: Revert Henrique Klumb
+  - Credit line: Revert Henrique Klumb, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotiva_mauá_1856.jpg>
+  - Saved as: files/84-001-P1 (stories 84-001)
+- **1852WilliamFairbairn&SonsJenny Lind2-2-2N°1BaronezaExEstradaDeFerroMauáExE.F.Petropólis-03.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: HenryBorden
+  - Credit line: HenryBorden, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1852WilliamFairbairn&SonsJenny_Lind2-2-2N°1BaronezaExEstradaDeFerroMauáExE.F.Petropólis-03.jpg>
+  - Saved as: files/84-001-P2 (stories 84-001)
 - **Inauguração da Estrada de Ferro Dom Pedro II.png**
   - License: Public domain
   - Rights holder: François-René Moreaux
@@ -7898,6 +7910,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Paul R. Burley, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estacao_calcada-10097.jpg>
   - Saved as: files/84-005-P1 (stories 84-005)
+- **Estação de Trem da São Paulo Railway Co. - 2, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Militão Augusto de Azevedo, Museu Paulista da USP
+  - Credit line: Militão Augusto de Azevedo, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estação_de_Trem_da_São_Paulo_Railway_Co._-_2,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/84-006-P1 (stories 84-006)
 - **Estação ferroviária João Felipe 02.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: GLandovsky
@@ -7916,6 +7934,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Alexandre Giesbrecht, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trensurb_-_Estação_São_Leopoldo_-_01.jpg>
   - Saved as: files/84-008-P1 (stories 84-008)
+- **Baldwin steam locomotive of Estrada de Ferro Oeste de Minas (20611758563).jpg**
+  - License: CC BY 2.0
+  - Rights holder: M. H. Mathias
+  - Credit line: M. H. Mathias, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Baldwin_steam_locomotive_of_Estrada_de_Ferro_Oeste_de_Minas_(20611758563).jpg>
+  - Saved as: files/84-009-P1 (stories 84-009)
+- **Trecho da antiga Estrada de Ferro Oeste de Minas.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dimas E. Soares Ferreira
+  - Credit line: Dimas E. Soares Ferreira, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trecho_da_antiga_Estrada_de_Ferro_Oeste_de_Minas.jpg>
+  - Saved as: files/84-009-P2 (stories 84-009)
+- **Autoridades em Visita ao Trecho Concluído da Ferrovia Madeira-Mamoré - 582, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Dana B. Merrill, Museu Paulista da USP
+  - Credit line: Dana B. Merrill, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Autoridades_em_Visita_ao_Trecho_Concluído_da_Ferrovia_Madeira-Mamoré_-_582,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/84-012-P1 (stories 84-012)
+- **Trabalhadores em Obras de Construção da Ferrovia Madeira-Mamoré - 1902, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Dana B. Merrill, Museu Paulista da USP
+  - Credit line: Dana B. Merrill, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trabalhadores_em_Obras_de_Construção_da_Ferrovia_Madeira-Mamoré_-_1902,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/84-012-P2 (stories 84-012)
+- **O Trem em Trecho da Ferrovia Madeira-Mamoré - 1106, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Dana B. Merrill, Museu Paulista da USP
+  - Credit line: Dana B. Merrill, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:O_Trem_em_Trecho_da_Ferrovia_Madeira-Mamoré_-_1106,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/84-012-P3 (stories 84-012)
 - **Construção da Estrada de Ferro Corcovado.jpg**
   - License: Public domain
   - Rights holder: Marc Ferrez, Instituto Moreira Salles
@@ -7928,6 +7976,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Marc Ferrez, Instituto Moreira Salles, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Viaduto_do_Silvestre,_Estrada_de_Ferro_do_Corcovado,_Km_1_(aproximadamente)_-_1.jpg>
   - Saved as: files/84-014-P2 (stories 84-014)
+- **Militão Augusto de Azevedo - Rua da Estação, c. 1887 (MIS-SP).jpg**
+  - License: Public domain
+  - Rights holder: Militão Augusto de Azevedo
+  - Credit line: Militão Augusto de Azevedo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Militão_Augusto_de_Azevedo_-_Rua_da_Estação,_c._1887_(MIS-SP).jpg>
+  - Saved as: files/84-016-P1 (stories 84-016)
+- **Guilherme Gaensly - São Paulo, Estação da Luz, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Guilherme Gaensly, Museu Paulista da USP
+  - Credit line: Guilherme Gaensly, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Guilherme_Gaensly_-_São_Paulo,_Estação_da_Luz,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/84-017-P1 (stories 84-017)
+- **Guilherme Gaensly - São Paulo - Estação da Luz S.P.R. III, Acervo do Museu Paulista da USP.jpg**
+  - License: Public domain
+  - Rights holder: Guilherme Gaensly, Museu Paulista da USP
+  - Credit line: Guilherme Gaensly, Museu Paulista da USP, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Guilherme_Gaensly_-_São_Paulo_-_Estação_da_Luz_S.P.R._III,_Acervo_do_Museu_Paulista_da_USP.jpg>
+  - Saved as: files/84-017-P2 (stories 84-017)
+- **Trem parado no tempo no Museu Ferroviário Regional de Bauru.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Fábio Yoshimitsu Nakamura
+  - Credit line: Fábio Yoshimitsu Nakamura, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trem_parado_no_tempo_no_Museu_Ferroviário_Regional_de_Bauru.jpg>
+  - Saved as: files/84-018-P1 (stories 84-018)
+- **Praça do Relógio em Araçatuba.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Barão de Itararé
+  - Credit line: Barão de Itararé, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Praça_do_Relógio_em_Araçatuba.jpg>
+  - Saved as: files/84-019-P1 (stories 84-019)
+- **Museu Histórico e Arqueológico de Lins - Vagão de passageiros da Estrada de Ferro Noroeste do Brasil. A linha da Noroeste foi inaugurada em 1914, chegando a Corumbá em 1952. Os passageiros chamavam a lin - panoramio.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Marco Aurélio Esparz…
+  - Credit line: Marco Aurélio Esparz…, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Museu_Histórico_e_Arqueológico_de_Lins_-_Vagão_de_passageiros_da_Estrada_de_Ferro_Noroeste_do_Brasil._A_linha_da_Noroeste_foi_inaugurada_em_1914,_chegando_a_Corumbá_em_1952._Os_passageiros_chamavam_a_lin_-_panoramio.jpg>
+  - Saved as: files/84-019-P2 (stories 84-019, 85-011)
+- **O Malho 25 de abril de 1908.jpg**
+  - License: Public domain
+  - Rights holder: O Malho
+  - Credit line: O Malho, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:O_Malho_25_de_abril_de_1908.jpg>
+  - Saved as: files/84-020-P1 (stories 84-020)
+- **Complexo Ferroviário da Rede Noroeste do Brasil - Corumbá - 20111011170037.jpeg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Guilhermepantanal
+  - Credit line: Guilhermepantanal, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Complexo_Ferroviário_da_Rede_Noroeste_do_Brasil_-_Corumbá_-_20111011170037.jpeg>
+  - Saved as: files/84-020-P2 (stories 84-020)
+- **JUPIÁ - TRÊS LAGOAS-MS 1.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Rafael Deminicis
+  - Credit line: Rafael Deminicis, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JUPIÁ_-_TRÊS_LAGOAS-MS_1.jpg>
+  - Saved as: files/85-008-P1 (stories 85-008)
 - **Álbum Fotografias de São Paulo 1900 - Alto da Serra - São Paulo Railway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
