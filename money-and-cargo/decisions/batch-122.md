@@ -10,7 +10,7 @@
 
 - Money: pages print "pesos", so the currency is "pesos". The 1866 letter and the 1867 decree translation print dollars and cents; the field says "as printed".
 - Carload figures are credited to Ferrocarriles Nacionales de México. The footnote adds the Interoceanic, Tehuantepec and Veracruz to Alvarado lines.
-- Averages per passenger and per tonne are income divided by traffic, not printed fares or tariffs.
+- Averages per passenger and per tonne are printed in the tables as average income; they are not fares or tariffs.
 - The minimum wage table does not say "per day" in its heading, so the pay period is left empty. The wages are legal minimums for one state, not railway pay. Two-year periods are kept as printed.
 - The accounts rows cover all railways together. No total income or operating cost was found for them.
 - `tools/build.py` was not changed.
@@ -34,4 +34,13 @@
 
 - 1860s: no railway fares, freight rates, income or railway wages were found; only taxes, a rent and a servant's pay.
 - 1950s and 1960s: no published tariffs, fares by class, railway wages or operating costs.
-- The last pages of the minimum wage table, where general notes may sit, were not opened; the page used carries no note marks.
+- The general note to the minimum wage table (PDF page 45) was read by the checker: simple averages of municipal minimums up to 1963, weighted averages of wage zones from 1964. It does not say what period of work the wage pays for.
+
+## Independent check
+
+- All 83 records were compared with their source pages again. No number changed and no record was removed. Summaries, source notes and game notes were corrected; see batch-122-check.csv.
+- The printed average freight haul does not fit the printed tonne-kilometers for 1950 and 1952; both summaries now say so.
+- No later law changing the 1867 road tax decree was searched for.
+
+## After the check
+- 83 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
