@@ -81,6 +81,21 @@ EXTRA = [
     ("Europe and the Americas, earliest railway years", 1830, 1859, "missing wages and everyday prices"),
     ("Hungary, Romania, Bulgaria and Serbia before 1919", 1850, 1918, "thin countries and decades"),
     ("Unusual cargo worldwide, second pass", 1830, 2026, "animals, ice, mail, newspapers and other odd loads"),
+    ("Railway pay worldwide since 1970", 1970, 2019, "wages are thinnest from the 1970s to the 2010s"),
+    ("Worldwide, the 1980s", 1980, 1989, "thinnest recent decade"),
+    ("United States", 1840, 2000, "best unused leads"),
+    ("Britain", 1830, 1990, "best unused leads"),
+    ("India", 1853, 2026, "best unused leads"),
+    ("France", 1830, 1950, "best unused leads"),
+    ("Japan", 1872, 2026, "best unused leads"),
+    ("Italy", 1860, 1960, "best unused leads"),
+    ("China", 1900, 2026, "best unused leads"),
+    ("Mexico", 1870, 2026, "best unused leads"),
+    ("Germany and the Netherlands", 1840, 2026, "best unused leads"),
+    ("Spain and Portugal", 1855, 1997, "best unused leads"),
+    ("Ireland", 1834, 2026, "best unused leads"),
+    ("Canada", 1850, 2026, "best unused leads"),
+    ("Texas", 1854, 2026, "best unused leads"),
 ]
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)
