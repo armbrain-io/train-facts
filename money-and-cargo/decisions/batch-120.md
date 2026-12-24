@@ -2,7 +2,7 @@
 
 ## Sources
 - Companhia Paulista reports of June 1902 and June 1909, and the Sorocabana Railway report for 1908, all scans on the UNESP railway memory site. Title pages were opened to fix the dates.
-- World Bank completion report on the Second Railway Project (RFFSA, 1974-1978 columns marked Actual). The page fetcher reads the file as audit report 6295 of June 20, 1986; the title page was not opened in the browser.
+- World Bank completion report on the Second Railway Project (RFFSA, 1974-1978 columns marked Actual). The title page, opened by the checker, prints audit report no. 6295, June 20, 1986. It is stamped both "For official use only" and "Public Disclosure Authorized", so it is a released document.
 - ANTT yearly report for 2008, chapter on the Vitória a Minas railway.
 - All five files were also opened with the page fetcher, with no refusal.
 
@@ -10,7 +10,7 @@
 - Money as printed: réis and milréis (contos:milréis$réis), 1975 Cr$ for RFFSA, R$ thousand for Vitória a Minas. Nothing was converted.
 - The RFFSA table is in constant 1975 cruzeiros, worked out by the World Bank. Those rows say so and are not the money of the day. The forecast columns, and 1982, which is marked Estimate, were not used.
 - The two Paulista distance scales for coffee have no year, because the pages read give no starting date.
-- The covers name São Paulo, not Brazil. The Vitória a Minas report names the line, not the country. The country quotes show those names.
+- The covers name São Paulo, not Brazil. The 1902 Paulista report names Brazil on printed page 10, and its country quotes use that line. The Vitória a Minas report names the line, not the country. The country quotes show those names.
 - Handwritten corrections in red ink and pencil on the Sorocabana scan were ignored; only printed figures were used.
 - The Sorocabana timber rate is printed "per ton". The page does not say whether it is per kilometer, and the summary says so.
 
@@ -31,3 +31,12 @@
 
 ## Gaps
 - No wages were found. The 1990s, 2010s, 1889-1897 and 1902-1903 accounts are still missing. See leads-120.csv.
+
+## Independent check
+- All 94 records were reopened on their sources; all are kept. Changes are in batch-120-check.csv.
+- Sorocabana: the income and expense table disagrees with the other two tables on the sheet for 1903 (costs) and 1904 (receipts and costs). Both versions are kept.
+- Paulista new coffee scale: a movable surcharge (taxa movel) seems to come on top. The scale gives 47$055 for the 467 km example that the report prices at 54$120.
+- RFFSA money now reads "constant 1975 cruzeiros" in the currency field.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
