@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",109
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",124
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -108,3 +108,18 @@ batch,country_or_region,from_year,to_year,scope,run_order
 107,Ireland,1834,2026,best unused leads,106
 108,Canada,1850,2026,best unused leads,107
 109,Texas,1854,2026,best unused leads,108
+110,Japan,1930,2009,thin decades: 1930s to 1945 and 1990 to 2009,109
+111,Argentina,1880,1999,"thin decades: 1880s, 1930s to 1950s, 1970s to 1990s",110
+112,Egypt and Sudan,1890,2026,thin decades since 1890,111
+113,South Africa,1930,1979,thin decades,112
+114,Russia and other former Soviet states,1992,2026,thin countries and decades,113
+115,"Estonia, Latvia, Lithuania and Luxembourg",1860,2026,countries with no rows yet,114
+116,"South-West Africa (Namibia), Cameroon, Togo and other colonial African lines",1890,1970,countries with no rows yet,115
+117,"British Guiana, Puerto Rico, the Dominican Republic, Haiti and Fiji",1850,1980,countries with no rows yet,116
+118,Germany,1950,2019,thin decades,117
+119,China,1911,1949,"thin decades, the 1930s above all",118
+120,Brazil,1889,2019,"thin decades: 1890s, 1900s, 1970s and 1990s to 2010s",119
+121,Italy,1870,1959,"thin decades: 1870s, 1880s and 1950s",120
+122,Mexico,1860,1969,"thin decades: 1860s, 1950s and 1960s",121
+123,"Vietnam, Cambodia, Thailand and South Korea",1950,2026,thin countries and decades,122
+124,"Central Asia, Mongolia, Libya and Eritrea",1890,2026,countries with no rows yet,123

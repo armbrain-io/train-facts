@@ -96,6 +96,21 @@ EXTRA = [
     ("Ireland", 1834, 2026, "best unused leads"),
     ("Canada", 1850, 2026, "best unused leads"),
     ("Texas", 1854, 2026, "best unused leads"),
+    ("Japan", 1930, 2009, "thin decades: 1930s to 1945 and 1990 to 2009"),
+    ("Argentina", 1880, 1999, "thin decades: 1880s, 1930s to 1950s, 1970s to 1990s"),
+    ("Egypt and Sudan", 1890, 2026, "thin decades since 1890"),
+    ("South Africa", 1930, 1979, "thin decades"),
+    ("Russia and other former Soviet states", 1992, 2026, "thin countries and decades"),
+    ("Estonia, Latvia, Lithuania and Luxembourg", 1860, 2026, "countries with no rows yet"),
+    ("South-West Africa (Namibia), Cameroon, Togo and other colonial African lines", 1890, 1970, "countries with no rows yet"),
+    ("British Guiana, Puerto Rico, the Dominican Republic, Haiti and Fiji", 1850, 1980, "countries with no rows yet"),
+    ("Germany", 1950, 2019, "thin decades"),
+    ("China", 1911, 1949, "thin decades, the 1930s above all"),
+    ("Brazil", 1889, 2019, "thin decades: 1890s, 1900s, 1970s and 1990s to 2010s"),
+    ("Italy", 1870, 1959, "thin decades: 1870s, 1880s and 1950s"),
+    ("Mexico", 1860, 1969, "thin decades: 1860s, 1950s and 1960s"),
+    ("Vietnam, Cambodia, Thailand and South Korea", 1950, 2026, "thin countries and decades"),
+    ("Central Asia, Mongolia, Libya and Eritrea", 1890, 2026, "countries with no rows yet"),
 ]
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)

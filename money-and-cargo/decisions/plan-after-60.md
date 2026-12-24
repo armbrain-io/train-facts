@@ -5,3 +5,4 @@
 - Batches 61 to 83 are in `plan.csv`. They run in number order, except Australia, which waits until the Bureau of Statistics site returns (January 3, 4 pm Central).
 - These batches may cover the same years as earlier ones. The rule against repeating a railway, year and item still applies.
 - Later, if time remains: recheck the earliest batches (001 to 010), which were built before the quote rules were tightened.
+- December 24: batches 110 to 124 added for thin countries and decades. Batches 001 to 010 are rechecked between them.
