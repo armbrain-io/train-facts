@@ -7640,12 +7640,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy Titus, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:RHR-Pioner.JPG>
   - Saved as: files/79-025-P2 (stories 79-025)
+- **Příjezd prvního vlaku z Vídně do Prahy 1845.gif**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Příjezd_prvního_vlaku_z_Vídně_do_Prahy_1845.gif>
+  - Saved as: files/80-001-P1 (stories 80-001)
+- **Příjezd prvního vlaku z Vídně do Prahy 1845 - 2.gif**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Příjezd_prvního_vlaku_z_Vídně_do_Prahy_1845_-_2.gif>
+  - Saved as: files/80-001-P2 (stories 80-001)
 - **Volodymyr Zelenskyy met with the heads of governments of Poland, the Czech Republic and Slovenia in Kyiv. (51940875651).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: President of Ukraine (official Flickr account), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Volodymyr_Zelenskyy_met_with_the_heads_of_governments_of_Poland,_the_Czech_Republic_and_Slovenia_in_Kyiv._(51940875651).jpg>
   - Saved as: files/80-021-P1 (stories 80-021)
+- **Парен локомотив в музея на транспорта.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Batr41
+  - Credit line: Batr41, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Парен_локомотив_в_музея_на_транспорта.JPG>
+  - Saved as: files/80-023-P1 (stories 80-023)
+- **Варна-Русе.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Litev
+  - Credit line: Litev, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Варна-Русе.jpg>
+  - Saved as: files/80-023-P2 (stories 80-023)
+- **Varna railway station 2017-08-17.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Спасимир
+  - Credit line: Спасимир, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Varna_railway_station_2017-08-17.jpg>
+  - Saved as: files/80-028-P1 (stories 80-028)
 - **Gara Suceava Nord2.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Cezar Suceveanu
@@ -7682,6 +7712,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dungodung, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Glavna_%C5%BEelezni%C4%8Dka_stanica_Beograd_3.jpg>
   - Saved as: files/81-016-P1 (stories 81-016)
+- **Starata-gara-grad-Belovo.jpg**
+  - License: Public domain
+  - Rights holder: Rejanowski
+  - Credit line: Rejanowski, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Starata-gara-grad-Belovo.jpg>
+  - Saved as: files/81-022-P1 (stories 81-022)
 - **Trenul regal în Gara de Nord.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Strainu
@@ -8036,6 +8072,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Guilherme Gaensly, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:%C3%81lbum_Fotografias_de_S%C3%A3o_Paulo_1900_-_Alto_da_Serra_-_S%C3%A3o_Paulo_Railway.jpg>
   - Saved as: files/85-019-P1 (stories 85-019)
+- **Antigua locomotora "Copiapó", del año 1850. En la ciudad de Copiapó, Región de Atacama, Chile.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Carlos Teixidor Cadenas
+  - Credit line: Carlos Teixidor Cadenas, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Antigua_locomotora_"Copiapó",_del_año_1850._En_la_ciudad_de_Copiapó,_Región_de_Atacama,_Chile.jpg>
+  - Saved as: files/86-001-P1 (stories 86-001)
+- **Estacion de Chañarcillo 1862 de Rafael Castro y Ordoñez.jpg**
+  - License: Public domain
+  - Rights holder: Rafael Castro y Ordóñez
+  - Credit line: Rafael Castro y Ordóñez, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_de_Chañarcillo_1862_de_Rafael_Castro_y_Ordoñez.jpg>
+  - Saved as: files/86-001-P2 (stories 86-001)
+- **Estación Llay Llay 20211009 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Carlos Figueroa Rojas
+  - Credit line: Carlos Figueroa Rojas, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_Llay_Llay_20211009_01.jpg>
+  - Saved as: files/86-002-P1 (stories 86-002)
+- **Estación de Tren de Chimbacalle, Quito.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Anidaat
+  - Credit line: Anidaat, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_de_Tren_de_Chimbacalle,_Quito.jpg>
+  - Saved as: files/86-005-P1 (stories 86-005)
+- **Estación de Tren de Chimbacalle, Quito Locomotora de vapor número 17.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Anidaat
+  - Credit line: Anidaat, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_de_Tren_de_Chimbacalle,_Quito_Locomotora_de_vapor_número_17.jpg>
+  - Saved as: files/86-005-P2 (stories 86-005)
+- **1891 01 10 Scientific American - The viaduct of Malleco.jpg**
+  - License: Public domain
+  - Rights holder: Scientific American
+  - Credit line: Scientific American, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1891_01_10_Scientific_American_-_The_viaduct_of_Malleco.jpg>
+  - Saved as: files/86-011-P1 (stories 86-011)
+- **Viaducto del Malleco (Puente Ferroviario).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Marcelo Reston
+  - Credit line: Marcelo Reston, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Viaducto_del_Malleco_(Puente_Ferroviario).jpg>
+  - Saved as: files/86-011-P2 (stories 86-011)
+- **Ferroc Bejucal2.jpg**
+  - License: Public domain
+  - Rights holder: Alabrada
+  - Credit line: Alabrada, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferroc_Bejucal2.jpg>
+  - Saved as: files/87-008-P1 (stories 87-008)
 - **ChurchillCapture Graves.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Martinvl
