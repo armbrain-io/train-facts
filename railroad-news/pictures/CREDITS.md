@@ -6626,12 +6626,96 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: T. Hann / Archives New Zealand, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Looking_south_west_at_Invercargill_Railway_Station.jpg>
   - Saved as: files/65-028-P2 (stories 65-028)
+- **Three Wellington and Manawatu Railway locomotives outside railway sheds ATLIB 333408.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber, Alexander Turnbull Library
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Three_Wellington_and_Manawatu_Railway_locomotives_outside_railway_sheds_ATLIB_333408.png>
+  - Saved as: files/65-034-P1 (stories 65-034)
+- **Wellington and Manawatu Railway Co goods train leaving Wellington; class Ob & Wa locomotives. ATLIB 272899.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber, Alexander Turnbull Library
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wellington_and_Manawatu_Railway_Co_goods_train_leaving_Wellington;_class_Ob_&_Wa_locomotives._ATLIB_272899.png>
+  - Saved as: files/65-034-P2 (stories 65-034)
+- **Woodville railway station 01.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Matthew25187
+  - Credit line: Matthew25187, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Woodville_railway_station_01.JPG>
+  - Saved as: files/65-035-P1 (stories 65-035)
+- **View of the Manawatu Gorge, showing a railway tunnel ca 1903. ATLIB 273144.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber, Alexander Turnbull Library
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_the_Manawatu_Gorge,_showing_a_railway_tunnel_ca_1903._ATLIB_273144.png>
+  - Saved as: files/65-037-P1 (stories 65-037)
+- **View of the railway line with retaining walls, running along the side of the Manawatu River in the Manawatu Gorge, at the Woodville end ATLIB 311384.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber, Alexander Turnbull Library
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_the_railway_line_with_retaining_walls,_running_along_the_side_of_the_Manawatu_River_in_the_Manawatu_Gorge,_at_the_Woodville_end_ATLIB_311384.png>
+  - Saved as: files/65-037-P2 (stories 65-037)
 - **Railway workers in front of the locomotive used for the 1901 royal visit ATLIB 141467.png**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Albert Percy Godber, Godber Collection, Alexander Turnbull Library, APG-1457-1/4-G, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_workers_in_front_of_the_locomotive_used_for_the_1901_royal_visit_ATLIB_141467.png>
   - Saved as: files/66-001-P1 (stories 66-001)
+- **Dunedin Railway Station. NZ (23151333804).jpg**
+  - License: CC0
+  - Rights holder: Bernard Spragg
+  - Credit line: Bernard Spragg, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dunedin_Railway_Station._NZ_(23151333804).jpg>
+  - Saved as: files/66-002-P1 (stories 66-002)
+- **Obelisk to mark the position of the last spike driven on the North Island Main Trunk Line, at Manganui a te Ao, in November 1908. ATLIB 288494.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber, Alexander Turnbull Library
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Obelisk_to_mark_the_position_of_the_last_spike_driven_on_the_North_Island_Main_Trunk_Line,_at_Manganui_a_te_Ao,_in_November_1908._ATLIB_288494.png>
+  - Saved as: files/66-006-P1 (stories 66-006)
+- **Otira Tunnel entrance ATLIB 299399.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber, Alexander Turnbull Library
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Otira_Tunnel_entrance_ATLIB_299399.png>
+  - Saved as: files/66-014-P1 (stories 66-014)
+- **The entrance to the Otira Tunnel at the Arthur's Pass end, under construction, circa 1916. ATLIB 288016.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber, Alexander Turnbull Library
+  - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_entrance_to_the_Otira_Tunnel_at_the_Arthur's_Pass_end,_under_construction,_circa_1916._ATLIB_288016.png>
+  - Saved as: files/66-014-P2 (stories 66-014)
+- **The Aramoana leaves Wellington for Picton, 1965 (36433511405).jpg**
+  - License: CC BY 2.0
+  - Rights holder: B. Clark, Archives New Zealand
+  - Credit line: B. Clark, Archives New Zealand, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Aramoana_leaves_Wellington_for_Picton,_1965_(36433511405).jpg>
+  - Saved as: files/66-027-P1 (stories 66-027)
+- **Aramoana passing Mabel Island, Queen Charlotte Sounds, Marlborough, 1969 (36264229342).jpg**
+  - License: CC BY 2.0
+  - Rights holder: R. Silcock, Archives New Zealand
+  - Credit line: R. Silcock, Archives New Zealand, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Aramoana_passing_Mabel_Island,_Queen_Charlotte_Sounds,_Marlborough,_1969_(36264229342).jpg>
+  - Saved as: files/66-027-P2 (stories 66-027)
+- **Te Waihorotiu station platform.jpg**
+  - License: CC0
+  - Rights holder: Jaakko.kulta
+  - Credit line: Jaakko.kulta, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Te_Waihorotiu_station_platform.jpg>
+  - Saved as: files/66-039-P1 (stories 66-039)
+- **Maungawhau station Auckland.jpg**
+  - License: CC0
+  - Rights holder: Jaakko.kulta
+  - Credit line: Jaakko.kulta, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maungawhau_station_Auckland.jpg>
+  - Saved as: files/66-039-P2 (stories 66-039)
+- **Te Waihorotiu Station (north) PA08.jpg**
+  - License: CC0
+  - Rights holder: Paora
+  - Credit line: Paora, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Te_Waihorotiu_Station_(north)_PA08.jpg>
+  - Saved as: files/66-039-P3 (stories 66-039)
 - **DSC00574 - Dorchester (48167688372).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Dennis G. Jarvis
@@ -7160,12 +7244,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Slaunger, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Roskilde_Station_2015-03-30-4761.jpg>
   - Saved as: files/79-001-P1 (stories 79-001)
+- **Bøn stasjon URN NBN no-nb foto NF W 11108.jpg**
+  - License: Public domain
+  - Rights holder: Anders Beer Wilse, National Library of Norway
+  - Credit line: Anders Beer Wilse, National Library of Norway, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bøn_stasjon_URN_NBN_no-nb_foto_NF_W_11108.jpg>
+  - Saved as: files/79-002-P1 (stories 79-002)
+- **Boen stasjon Eidsvoll.jpg**
+  - License: Public domain
+  - Rights holder: Mahlum
+  - Credit line: Mahlum, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Boen_stasjon_Eidsvoll.jpg>
+  - Saved as: files/79-002-P2 (stories 79-002)
+- **Dovrebanens Opning (1921).jpg**
+  - License: Public domain
+  - Rights holder: Narve Skarpmoen
+  - Credit line: Narve Skarpmoen, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dovrebanens_Opning_(1921).jpg>
+  - Saved as: files/79-008-P1 (stories 79-008)
+- **Dovrebanen km552 Trondhjem 1921 UBT-TO-084801.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Schrøder, Trondheim (Jernbaneverket)
+  - Credit line: Schrøder, Trondheim (Jernbaneverket), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dovrebanen_km552_Trondhjem_1921_UBT-TO-084801.jpg>
+  - Saved as: files/79-008-P2 (stories 79-008)
 - **Hk1 No 293 locomotive.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Manfred Schröter, Berga
   - Credit line: Manfred Schröter, Berga, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hk1_No_293_locomotive.jpg>
   - Saved as: files/79-010-P1 (stories 79-010)
+- **Dovrebanen km429p5 Oppdal 1954c no-nb digifoto 20170112 00052 NB MIT FNR 13717 B.jpg**
+  - License: CC0
+  - Rights holder: Jac Brun, National Library of Norway
+  - Credit line: Jac Brun, National Library of Norway, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dovrebanen_km429p5_Oppdal_1954c_no-nb_digifoto_20170112_00052_NB_MIT_FNR_13717_B.jpg>
+  - Saved as: files/79-012-P1 (stories 79-012)
+- **Dovrebanen km549p5 Trondheim Marienborg 1935 FA-0006-RR-II-00063 (cropped).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Røske & Røstad A/S, Trondheim
+  - Credit line: Røske & Røstad A/S, Trondheim, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dovrebanen_km549p5_Trondheim_Marienborg_1935_FA-0006-RR-II-00063_(cropped).jpg>
+  - Saved as: files/79-012-P2 (stories 79-012)
+- **Bergensbanen 1909 km000 Oslo Østbanenomu.y8882 (cropped).jpg**
+  - License: CC0
+  - Rights holder: Narve Skarpmoen, Oslo Museum
+  - Credit line: Narve Skarpmoen, Oslo Museum, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bergensbanen_1909_km000_Oslo_Østbanenomu.y8882_(cropped).jpg>
+  - Saved as: files/79-015-P1 (stories 79-015)
 - **Järvenpää Railway Station in June 2024 01.jpg**
   - License: CC BY 4.0
   - Rights holder: Sinikka Halme
