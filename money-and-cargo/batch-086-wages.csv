@@ -1,0 +1,3 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-086-001,Peru,North Western Railway of Peru (Lima-Huacho),1908,Ingeniero Inspector (government inspecting engineer),40,Peruvian pounds (libras),month,,none; salary and extra salary included,one engineer appointed by the government for the building works,"A senior post paid by the state, not a train worker's wage."
+WAGE-086-002,Peru,North Western Railway of Peru (Lima-Huacho),1912,mecánico (mechanic inspecting rolling stock),40,Peruvian pounds (Lp.),month,,none; salary and extra salary included,one mechanic hired by the government to inspect cars and engines,A mechanic hired by the state to check rolling stock and watch over repairs. Paid from the general budget.

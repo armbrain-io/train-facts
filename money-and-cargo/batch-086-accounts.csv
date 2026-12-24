@@ -1,0 +1,28 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-086-001,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1966,December 31,96.8,75.9,16.0,109.0,-12.2,million Bolivian pesos ($b),,,,"The western network, run at a loss. The account shows no depreciation that year."
+ACCT-086-002,Bolivia,"National Railway Enterprise of Bolivia (ENFE), East Line",1966,December 31,8.8,5.0,3.2,11.8,-3.0,million Bolivian pesos ($b),,,,"The eastern network, run at a loss. The account shows no depreciation that year."
+ACCT-086-003,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1969,December 31,111.6,88.2,17.9,115.8,-4.2,million Bolivian pesos ($b),,,,Costs include depreciation. Without it the West Line covered its working costs that year.
+ACCT-086-004,Bolivia,"National Railway Enterprise of Bolivia (ENFE), East Line",1969,December 31,36.1,25.0,7.2,28.7,7.4,million Bolivian pesos ($b),,,,The East Line made money that year; freight income was five times that of 1966.
+ACCT-086-005,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1971,December 31,106.6,82.4,20.3,135.1,-28.5,million Bolivian pesos ($b),,,,Costs include depreciation. The loss was far larger than in 1969.
+ACCT-086-006,Bolivia,"National Railway Enterprise of Bolivia (ENFE), East Line",1971,December 31,32.4,22.1,7.3,34.5,-2.1,million Bolivian pesos ($b),,,,The East Line fell back to a small loss.
+ACCT-086-007,Ecuador,Guayaquil & Quito Railway,1906-7,,468969,,,,,US dollars,,,,"Gross earnings, which the manual calls approximate. The line from the coast reached Quito in 1908."
+ACCT-086-008,Ecuador,Guayaquil & Quito Railway,1908-9,,759493,,,,,US dollars,,,,"Gross earnings, which the manual calls approximate. The line from the coast reached Quito in 1908."
+ACCT-086-009,Ecuador,Guayaquil & Quito Railway,1911-12,,1200844,,,,,US dollars,,,,"Gross earnings, which the manual calls approximate."
+ACCT-086-010,Ecuador,Guayaquil & Quito Railway,1912-13,,1002181,,,,,US dollars,,,,"Gross earnings, which the manual calls approximate."
+ACCT-086-011,Venezuela,La Guaira & Caracas Ry.,1912,"December 31, 1912",101457,,,44581,56876,British pounds,,,23 miles (average operated),The line from the port to the capital. The manual calls it one of the most important lines in the Republic.
+ACCT-086-012,Venezuela,La Guaira & Caracas Ry.,1913,,106500,,,,,British pounds,,,,"Gross receipts only, up from £101,457 in 1912."
+ACCT-086-013,Venezuela,Puerto Cabello & Valencia Ry.,1912,"December 31, 1912",41617,,,25661,15956,British pounds,,,34 miles (average operated),The manual prints the name as Puerto Cabellos.
+ACCT-086-014,Venezuela,Venezuela Central Ry.,1906,,6372,,,,,British pounds,,,,Gross receipts only.
+ACCT-086-015,Venezuela,Venezuela Central Ry.,1909,,11629,,,,,British pounds,,,,Gross receipts only.
+ACCT-086-016,Venezuela,Venezuela Central Ry.,1912,,25196,,,15963,9233,British pounds,,,34 miles (approximate average operated),"Receipts had grown about four times since 1906. The page lists these receipts under 1912 but heads the matching income account as the year ending June 30, 1913."
+ACCT-086-017,Peru,Pacasmayo & Guadalupe Ry.,1912-13,,20898,,,15446,5452,British pounds,,,84 miles (about),"A line from the port of Pacasmayo. Cotton, rice and sugar were its main goods."
+ACCT-086-018,Peru,Payta to Piura Ry.,1911-12,,33033,,,17396,15637,British pounds,,,62 miles (about),Cotton was the main traffic of this port line.
+ACCT-086-019,Peru,Payta to Piura Ry.,1912-13,,36503,,,21475,15028,British pounds,,,62 miles (about),Income rose from the year before but costs rose more. Cotton was the main traffic of this port line.
+ACCT-086-020,Peru,Pisco to Ica Ry.,1912-13,,20240,,,,,British pounds,,,46 miles,Approximate. The line was leased out for 30 percent of its gross receipts. Grapes and grape products were its main goods.
+ACCT-086-021,Peru,North Western Railway of Peru (Lima-Huacho),1912,,16548.872,,,15163.398,1385.474,Peruvian pounds (Lp),75765,,212.5 kilometers,"First seven months only: June 1 to December 31, 1912. The report says Lp 897.447 of the costs were wrongly charged and the balance should be Lp 2,282.921."
+ACCT-086-022,Venezuela,The La Guaira-Caracas Railroad,1919,,,,,,,,73305,,35.5 kilometers,"Passengers only. The report prints the same freight figure, 76,335 tons, for this line and for the Grand Railroad, so one may be a slip and it is left out."
+ACCT-086-023,Venezuela,The Grand Railroad of Venezuela,1919,,,,,,,,211442,,179 kilometers,Passengers only. The report says nearly half the revenue came from passengers. Its freight figure is left out because the same one is printed for the La Guaira line.
+ACCT-086-024,Venezuela,The Maiquetia-Macuto Railroad,1919,,,,,,,,430668,"2,563 tons",7 kilometers,"A tiny line that lived on riders, not freight."
+ACCT-086-025,Venezuela,The Central Railroad of Venezuela,1919,,,,,,,,326945,"22,971 tons",60 kilometers,The line from Caracas toward Santa Teresa.
+ACCT-086-026,Venezuela,The La Ceiba Railroad,1919,,,,,,,,9649,"21,706 tons",81.5 kilometers,Few riders and more than two tons of freight for each one.
+ACCT-086-027,Venezuela,The Bolivar Railroad Company,1919,,,,,,,,24408,"38,820 tons",,Freight and passengers on the line from Tucacas to Aroa.

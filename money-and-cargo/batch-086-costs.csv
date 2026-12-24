@@ -1,0 +1,9 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-086-001,Ecuador,Guayaquil & Quito Railway,1917,fuel,coal,66.00,Ecuadoran sucres,ton,A shipload landed at Guayaquil in September 1917. Prices before the war averaged about 20 sucres. The railroad later turned to local firewood.
+COST-086-002,Ecuador,Guayaquil & Quito Railway,,fuel,"coal, average before the war",20.00,Ecuadoran sucres,ton,About what coal averaged before the war. No year is given.
+COST-086-003,Ecuador,Guayaquil & Quito Railway,1917,fuel,coal bill for the whole railroad,120000.00,Ecuadoran sucres,month,What a month would cost if the line burned only coal at the 1917 price.
+COST-086-004,Ecuador,Guayaquil & Quito Railway,1915,fuel,fuel for the whole railroad,40000.00,Ecuadoran sucres,month,A third of the 1917 coal bill. The letter gives the same figure for the years before the war.
+COST-086-005,Peru,North Western Railway of Peru (Lima-Huacho),,fuel,carbón (coal) in the locomotive's tender,22.00,Peruvian soles (S.),ton,"Price used in an engineer's estimate before the line opened, delivered into the tender. The page prints no date for it."
+COST-086-006,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1966,repairs,maintenance of way,22.3,million Bolivian pesos ($b),year,"A year's track upkeep on the West Line, out of 109.0 million of working expenses."
+COST-086-007,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1966,repairs,maintenance of equipment,15.7,million Bolivian pesos ($b),year,"A year's upkeep of engines and cars on the West Line, out of 109.0 million of working expenses."
+COST-086-008,Venezuela,,,everyday price,a day's living costs for an American commercial traveler,7.00,US dollars,day,Travel costs for a visiting salesman; Europeans managed on $3.50 to $4.00. The report was printed in April 1921 and gives no year.

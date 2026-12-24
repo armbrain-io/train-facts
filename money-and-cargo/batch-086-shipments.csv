@@ -1,0 +1,21 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-086-001,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,sugar,5959,tons,,,,,Sugar. The table's rows add up to more than its printed total.
+SHIP-086-002,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,rice,2047,tons,,,,,Rice. The table's rows add up to more than its printed total.
+SHIP-086-003,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,coca,1702,tons,,,,,Coca. The table's rows add up to more than its printed total.
+SHIP-086-004,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,coffee,422,tons,,,,,"Coffee, a very small cargo here. The table's rows add up to more than its printed total."
+SHIP-086-005,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,wool,4572,tons,,,,,Wool. The table's rows add up to more than its printed total.
+SHIP-086-006,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,guano,4236,tons,,,,,Guano. The article says the railroad carried it for the region's farms. The table's rows add up to more than its printed total.
+SHIP-086-007,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,minerals,5765,tons,,,,,Minerals. The table's rows add up to more than its printed total.
+SHIP-086-008,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,oil and derivatives,2955,tons,,,,,Oil and oil products. The table's rows add up to more than its printed total.
+SHIP-086-009,Peru,Southern Railway of Peru (Ferrocarril del Sur),1931,,freight from and to Bolivia,22154,tons,,,,,"Goods passing to and from Bolivia, a fifth of the printed total. The table's rows add up to more than its printed total."
+SHIP-086-010,Peru,North Western Railway of Peru (Lima-Huacho),1912,last 176 days of the year,mercaderías generales (general merchandise),11762.033,metric tons,,,,,"Carried after the first five weeks of the new line, from July 8 on. The report notes that income stayed almost the same from month to month."
+SHIP-086-011,Peru,North Western Railway of Peru (Lima-Huacho),1912,last 176 days of the year,ganado (livestock),511.990,metric tons,,,,,"Carried after the first five weeks of the new line, from July 8 on. The report notes that income stayed almost the same from month to month."
+SHIP-086-012,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1969,,ores,177.3,thousand tons,,,,,Mine ores.
+SHIP-086-013,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1971,,ores,157.4,thousand tons,,,,,"Mine ores, hauled 296.6 km on average. The 1971 column is marked tentative and adds up to its printed totals."
+SHIP-086-014,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1971,,flour,140.9,thousand tons,,,,,"Flour, hauled 419.4 km on average. The 1971 column is marked tentative and adds up to its printed totals."
+SHIP-086-015,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1971,,petroleum products,68.7,thousand tons,,,,,"Fuel and oil products, hauled 286.7 km on average. The 1971 column is marked tentative and adds up to its printed totals."
+SHIP-086-016,Bolivia,"National Railway Enterprise of Bolivia (ENFE), West Line",1971,,coffee,1.8,thousand tons,,,,,"Coffee, a small cargo. The 1971 column is marked tentative and adds up to its printed totals."
+SHIP-086-017,Bolivia,"National Railway Enterprise of Bolivia (ENFE), East Line",1969,,tubing,58.3,thousand tons,,,,,Pipe. It swung from 58.3 thousand tons in 1969 to 3.6 in 1970 and 55.4 in 1971.
+SHIP-086-018,Bolivia,"National Railway Enterprise of Bolivia (ENFE), East Line",1969,,cattle,16.7,thousand tons,,,,,"Cattle, given by weight."
+SHIP-086-019,Bolivia,"National Railway Enterprise of Bolivia (ENFE), East Line",1971,,timber,31.3,thousand tons,,,,,"Timber, up from 16.8 thousand tons in 1969."
+SHIP-086-020,Bolivia,"National Railway Enterprise of Bolivia (ENFE), East Line",1971,,cotton,7.1,thousand tons,,,,,"Cotton, up from half a thousand tons in 1969."
