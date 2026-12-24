@@ -3866,24 +3866,120 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sutton_railway_station,_County_Dublin_(geograph_5965452).jpg>
   - Saved as: files/37-020-P1 (stories 37-020)
+- **Carlow railway station (geograph 3207947).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Carlow_railway_station_(geograph_3207947).jpg>
+  - Saved as: files/37-021-P1 (stories 37-021)
+- **Mullingar Station & signal box (geograph 4276319).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Colin Park
+  - Credit line: Colin Park, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mullingar_Station_&_signal_box_(geograph_4276319).jpg>
+  - Saved as: files/37-024-P1 (stories 37-024)
+- **Mullingar Station - geograph.org.uk - 628505.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Wilson Adams
+  - Credit line: Wilson Adams, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mullingar_Station_-_geograph.org.uk_-_628505.jpg>
+  - Saved as: files/37-024-P2 (stories 37-024)
+- **Cork Railway Tunnel Ventilation Shaft (Arderin Way, The Glen).png** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: PlinyThePlank
+  - Credit line: PlinyThePlank, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cork_Railway_Tunnel_Ventilation_Shaft_(Arderin_Way,_The_Glen).png>
+  - Saved as: files/37-025-P1 (stories 37-025, 37-036)
+- **Galway Station - geograph.org.uk - 2238702.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Galway_Station_-_geograph.org.uk_-_2238702.jpg>
+  - Saved as: files/37-027-P1 (stories 37-027, 38-027)
+- **Ballinasloe railway station (geograph 3359965).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ballinasloe_railway_station_(geograph_3359965).jpg>
+  - Saved as: files/37-027-P2 (stories 37-027)
 - **Carrickmines railway station, site (geograph 3207977).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Nigel Thompson
   - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Carrickmines_railway_station,_site_(geograph_3207977).jpg>
   - Saved as: files/37-030-P1 (stories 37-030)
+- **Longford Railway Station, Ireland. March 1991 (4050444885).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Sludge G
+  - Credit line: Sludge G, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Longford_Railway_Station,_Ireland._March_1991_(4050444885).jpg>
+  - Saved as: files/37-035-P1 (stories 37-035)
+- **Vent for Railway tunnel to Kent Station, Cork City - geograph.org.uk - 3145761.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: MunsterFan
+  - Credit line: MunsterFan, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vent_for_Railway_tunnel_to_Kent_Station,_Cork_City_-_geograph.org.uk_-_3145761.jpg>
+  - Saved as: files/37-036-P2 (stories 37-036)
+- **Lartigue Monorail old 002.jpg**
+  - License: Public domain
+  - Rights holder: T. Moore, Ballybunion (National Library of Ireland)
+  - Credit line: T. Moore, Ballybunion (National Library of Ireland), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lartigue_Monorail_old_002.jpg>
+  - Saved as: files/38-001-P1 (stories 38-001)
+- **Lartigue, Ballybunion, 1900.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (postcard)
+  - Credit line: Unknown author (postcard), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lartigue,_Ballybunion,_1900.jpg>
+  - Saved as: files/38-001-P2 (stories 38-001)
 - **WCR Slieve Callan at Moyasta.jpg**
   - License: CC BY 3.0
   - Rights holder: Herbert Ortner
   - Credit line: Herbert Ortner, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:WCR_Slieve_Callan_at_Moyasta.jpg>
   - Saved as: files/38-004-P1 (stories 38-004, 38-009)
+- **Remains of railway viaduct over the Owencarrow River - geograph.org.uk - 513087.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ian Mitchell
+  - Credit line: Ian Mitchell, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Remains_of_railway_viaduct_over_the_Owencarrow_River_-_geograph.org.uk_-_513087.jpg>
+  - Saved as: files/38-007-P1 (stories 38-007)
+- **Railway bridge - geograph.org.uk - 1437713.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Steve Edge
+  - Credit line: Steve Edge, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_bridge_-_geograph.org.uk_-_1437713.jpg>
+  - Saved as: files/38-007-P2 (stories 38-007)
+- **Dunluce Castle & Giant's Causeway Tram.jpg**
+  - License: Public domain
+  - Rights holder: W. Lawrence (National Library of Ireland)
+  - Credit line: W. Lawrence (National Library of Ireland), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dunluce_Castle_&_Giant's_Causeway_Tram.jpg>
+  - Saved as: files/38-014-P1 (stories 38-014)
 - **Cavan ^ Leitrim Railway Station (1), Dromod-Dromad - geograph.org.uk - 2069992.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: P L Chadwick
   - Credit line: P L Chadwick, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cavan_^_Leitrim_Railway_Station_(1),_Dromod-Dromad_-_geograph.org.uk_-_2069992.jpg>
   - Saved as: files/38-016-P1 (stories 38-016)
+- **Railway bridge, part of the former Galway to Clifden Railway - geograph.org.uk - 1919133.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Rhiannon Kavanagh
+  - Credit line: Rhiannon Kavanagh, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_bridge,_part_of_the_former_Galway_to_Clifden_Railway_-_geograph.org.uk_-_1919133.jpg>
+  - Saved as: files/38-027-P1 (stories 38-027)
+- **Recess-Hotel-Platform-1906-connemaraneighbo00stoniala 0135.jpg**
+  - License: Public domain
+  - Rights holder: J. Harris Stone
+  - Credit line: J. Harris Stone, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Recess-Hotel-Platform-1906-connemaraneighbo00stoniala_0135.jpg>
+  - Saved as: files/38-028-P1 (stories 38-028)
+- **Clifden railway station (site), County Galway (geograph 4635117).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Clifden_railway_station_(site),_County_Galway_(geograph_4635117).jpg>
+  - Saved as: files/38-028-P2 (stories 38-028)
 - **Waterford Station, Ireland.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3914,6 +4010,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Albert Bridge, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:DART_test_train,_Howth_-_geograph.org.uk_-_1606089.jpg>
   - Saved as: files/39-038-P1 (stories 39-038)
+- **Mallow Station, Co Cork, 1973 - steam loco 90 on a plinth - geograph.org.uk - 366312.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: John Martin
+  - Credit line: John Martin, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mallow_Station,_Co_Cork,_1973_-_steam_loco_90_on_a_plinth_-_geograph.org.uk_-_366312.jpg>
+  - Saved as: files/39-043-P1 (stories 39-043)
 - **Inauguration du chemin de fer de Paris à Orléans - estampe - btv1b6945235d.jpg**
   - License: Public domain
   - Rights holder: None (public domain); held by Bibliothèque nationale de France
