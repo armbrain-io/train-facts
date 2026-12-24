@@ -1,0 +1,17 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-107-001,Ireland,Coras Iompair Eireann (CIE),1962,,beet and beet pulp,418,thousand tons,,,,,Irish railways carried 418 thousand tons of beet and beet pulp in the year ending March 1962.
+SHIP-107-002,Ireland,Coras Iompair Eireann (CIE),1962,,cement,365,thousand tons,,,,,Irish railways carried 365 thousand tons of cement in the year ending March 1962.
+SHIP-107-003,Ireland,Coras Iompair Eireann (CIE),1962,,fertilisers,204,thousand tons,,,,,Irish railways carried 204 thousand tons of fertilisers in the year ending March 1962.
+SHIP-107-004,Ireland,Coras Iompair Eireann (CIE),1962,,ale and porter,201,thousand tons,,,,,Irish railways carried 201 thousand tons of ale and porter in the year ending March 1962.
+SHIP-107-005,Ireland,Coras Iompair Eireann (CIE),1962,,sugar,125,thousand tons,,,,,Irish railways carried 125 thousand tons of sugar in the year ending March 1962.
+SHIP-107-006,Ireland,Coras Iompair Eireann (CIE),1962,,"groceries, bacon, butter etc.",115,thousand tons,,,,,"Irish railways carried 115 thousand tons of groceries, bacon, butter in the year ending March 1962."
+SHIP-107-007,Ireland,Coras Iompair Eireann (CIE),1962,,livestock,"541,992",animals,,,343 thousand,Irish pounds,"Irish railways carried 541,992 animals an average of 93.2 miles for 343 thousand pounds in the year ending March 1962."
+SHIP-107-008,Ireland,CIE,1968,,mineral ores,94,thousand tons,,,,,CIE's railway carried 94 thousand tons of mineral ores in the year ending 31 March 1968.
+SHIP-107-009,Ireland,CIE,1980,,mineral ores,999,thousand tons,,,,,CIE's railway carried 999 thousand tons of mineral ores in the year ending 31 December 1980.
+SHIP-107-010,Ireland,CIE,1973,,cement,"1,006",thousand tons,,,,,"CIE's railway carried 1,006 thousand tons of cement in the year ending 31 March 1973."
+SHIP-107-011,Ireland,CIE,1980,,cement,654,thousand tons,,,,,CIE's railway carried 654 thousand tons of cement in the year ending 31 December 1980.
+SHIP-107-012,Ireland,CIE,1968,,beet and beet pulp,310,thousand tons,,,,,CIE's railway carried 310 thousand tons of beet and beet pulp in the year ending 31 March 1968.
+SHIP-107-013,Ireland,CIE,1980,,beet and beet pulp,223,thousand tons,,,,,CIE's railway carried 223 thousand tons of beet and beet pulp in the year ending 31 December 1980.
+SHIP-107-014,Ireland,CIE,1968,,petrol and oil,205,thousand tons,,,,,CIE's railway carried 205 thousand tons of petrol and oil in the year ending 31 March 1968.
+SHIP-107-015,Ireland,CIE,1980,,petrol and oil,293,thousand tons,,,,,CIE's railway carried 293 thousand tons of petrol and oil in the year ending 31 December 1980.
+SHIP-107-016,Ireland,CIE,1973,,"ale, beer, stout",211,thousand tons,,,,,"CIE's railway carried 211 thousand tons of ale, beer, stout in the year ending 31 March 1973."
