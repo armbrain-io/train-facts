@@ -1,0 +1,28 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-091-001,Newfoundland (now part of Canada),Newfoundland Railway,1947,fuel,coal,18.50,dollars ($),ton,"Coal for the railway, 70,000 tons at 18.50 dollars, as told to the Convention by the spokesman of its transport committee. Another member said 18 dollars a ton. Both came up in talk of coal having doubled in price and of a change to oil."
+COST-091-002,Newfoundland (now part of Canada),Newfoundland Railway,,taxes,customs duty paid by the railway,213915,dollars ($),year,"Customs duty the railway paid to its own government in one year; in another year it was 167,636 dollars. The speaker does not name the years, so the year is empty."
+COST-091-003,Newfoundland (now part of Canada),,1938,everyday price,flour,.50,dollars ($),other: stone,Average shop price in St. John's on 1 October 1938.
+COST-091-004,Newfoundland (now part of Canada),,1948,everyday price,flour,1.44,dollars ($),other: stone,Average shop price in St. John's on 2 October 1948.
+COST-091-005,Newfoundland (now part of Canada),,1938,everyday price,sugar,.06,dollars ($),pound,Average shop price in St. John's on 1 October 1938.
+COST-091-006,Newfoundland (now part of Canada),,1948,everyday price,sugar,.135,dollars ($),pound,Average shop price in St. John's on 2 October 1948.
+COST-091-007,Newfoundland (now part of Canada),,1938,everyday price,salt fish,.06,dollars ($),pound,Average shop price in St. John's on 1 October 1938.
+COST-091-008,Newfoundland (now part of Canada),,1948,everyday price,salt fish,.19,dollars ($),pound,Average shop price in St. John's on 2 October 1948.
+COST-091-009,Newfoundland (now part of Canada),,1938,everyday price,tea,.55,dollars ($),pound,Average shop price in St. John's on 1 October 1938.
+COST-091-010,Newfoundland (now part of Canada),,1948,everyday price,tea,1.07,dollars ($),pound,Average shop price in St. John's on 2 October 1948.
+COST-091-011,Newfoundland (now part of Canada),,1938,everyday price,eggs,.54,dollars ($),dozen,Average shop price in St. John's on 1 October 1938.
+COST-091-012,Newfoundland (now part of Canada),,1948,everyday price,eggs,.97,dollars ($),dozen,Average shop price in St. John's on 2 October 1948.
+COST-091-013,Newfoundland (now part of Canada),,1938,everyday price,"coal, bituminous",.55,dollars ($),other: 1/8 ton (280 lbs.),"Average shop price in St. John's on 1 October 1938. Coal as sold to homes, not the railway's coal."
+COST-091-014,Newfoundland (now part of Canada),,1948,everyday price,"coal, bituminous",1.025,dollars ($),other: 1/8 ton (280 lbs.),"Average shop price in St. John's on 2 October 1948. Coal as sold to homes, not the railway's coal."
+COST-091-015,Newfoundland (now part of Canada),,1938,everyday price,kerosene,.33,dollars ($),gallon,Average shop price in St. John's on 1 October 1938.
+COST-091-016,Newfoundland (now part of Canada),,1948,everyday price,kerosene,.40,dollars ($),gallon,Average shop price in St. John's on 2 October 1948.
+COST-091-017,Mauritius,,1927,everyday price,"rice, the cheaper kind",0.13,Mauritian rupees (Rs.),pound,Average price of the cheaper rice in 1927. Rice was the staple food.
+COST-091-018,Mauritius,,1928,everyday price,"rice, the cheaper kind",0.10,Mauritian rupees (Rs.),pound,Average price of the cheaper rice in 1928. Rice was the staple food.
+COST-091-019,Mauritius,,1929,everyday price,"rice, the cheaper kind",0.10,Mauritian rupees (Rs.),pound,Average price of the cheaper rice in 1929. Rice was the staple food.
+COST-091-020,Mauritius,,1930,everyday price,"rice, the cheaper kind",0.09,Mauritian rupees (Rs.),pound,Average price of the cheaper rice in 1930. Rice was the staple food.
+COST-091-021,Mauritius,,1931,everyday price,"rice, the cheaper kind",0.08,Mauritian rupees (Rs.),pound,Average price of the cheaper rice in 1931. Rice was the staple food.
+COST-091-022,Cyprus,,,everyday price,"carriage hire, Nicosia to Famagusta",20,shillings (s.),,Road rival of the railway: the ordinary charge between the two towns that the first line joined. From a handbook of 1907; the charge itself is not dated.
+COST-091-023,Cyprus,,,everyday price,"mule hire, Nicosia to Famagusta",5,shillings (s.),,Road rival of the railway: the ordinary charge between the two towns that the first line joined. From a handbook of 1907; the charge itself is not dated.
+COST-091-024,Cyprus,,1904,everyday price,wheat,3 5,shillings and copper piastres (s. c.p.),"other: kilo (8 gallons, or about 1 bushel)","Average price at Nicosia in January 1904. The kilo here is a local grain measure of 8 gallons, not a kilogram. The price is 3 shillings 5 copper piastres."
+COST-091-025,Cyprus,,1904,everyday price,beef,1 2¼,shillings and copper piastres (s. c.p.),other: oke,Average price at Nicosia in January 1904. 1 shilling 2¼ copper piastres.
+COST-091-026,Trinidad,,,everyday price,rent of a six-roomed house in town,30,dollars,month,"About 30 dollars a month, from a guide of 1888 that does not date the price. English coins were used but prices were counted in dollars, at 4s. 2d. to the dollar."
+COST-091-027,Trinidad,,,everyday price,cab from Arima railway station into the town,1,shilling,,"The cab ride at the end of the train trip, from a guide of 1888 that does not date the price."

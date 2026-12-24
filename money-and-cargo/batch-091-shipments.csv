@@ -1,0 +1,5 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-091-001,Newfoundland (now part of Canada),Newfoundland Railway,1939-40,,freight on the railway's steamships,83529,tons,,,,,Tons of freight carried by the Newfoundland Railway's own steamships in 1939-40. The kind of ton is not stated.
+SHIP-091-002,Newfoundland (now part of Canada),Newfoundland Railway,1944-45,,freight on the railway's steamships,138182,tons,,,,,Tons of freight carried by the Newfoundland Railway's own steamships in 1944-45. The kind of ton is not stated.
+SHIP-091-003,Newfoundland (now part of Canada),Newfoundland Railway,1947-48,,freight on the railway's steamships,113238,tons,,,,,Tons of freight carried by the Newfoundland Railway's own steamships in 1947-48. The kind of ton is not stated.
+SHIP-091-004,Mauritius,Mauritius Government Railways,1936,,"sugar carried by road or sea, not by rail",17895,tons,,,,,"Sugar the railway missed: 17,895 tons, 5.95 per cent of the 1936 crop of 300,340 tons. A law of 24 April 1937 was expected to bring about 98 per cent of all sugar on to the rails."
