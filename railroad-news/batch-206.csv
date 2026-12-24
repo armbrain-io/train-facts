@@ -1,0 +1,4 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+206-001,1974,year,Enschede to Boekelo,Netherlands,,,Museum Buurtspoorweg,business,,,,,,,The track between Enschede and Boekelo closed to make way for national road 35.
+206-002,1958,year,Galicia,Spain,,,,business,,,,,,,"The 1800 series locomotives, 24 in all and built in North America, were all assigned to Galicia to replace steam engines step by step."
+206-003,1991,year,Spain,Spain,,,,first run,,,,,,,"Electric locomotive 269.601 reached 241 kilometres an hour in tests, a forerunner of high speed rail in Spain."

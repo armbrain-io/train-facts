@@ -3,7 +3,7 @@ C-001,Austrian Railway Museum (Technisches Museum Wien),Austria,Vienna,https://w
 C-002,Eisenbahn- und Bergbaumuseum Ampflwang (Lokpark),Austria,Ampflwang,,Wikipedia: List of railway museums,not searched,0,0,,
 C-003,Eisenbahnmuseum Sigmundsherberg,Austria,Sigmundsherberg,,Wikipedia: List of railway museums,not searched,0,0,,
 C-004,SÜDBAHN Museum,Austria,Mürzzuschlag,https://www.suedbahnmuseum.at,Wikipedia: List of railway museums,searched,1,1,blog; other blog posts in leads,2026-12-22
-C-005,Eisenbahnmuseum Strasshof (Das Heizhaus),Austria,Strasshof,https://eisenbahnmuseum-heizhaus.com,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-005,Eisenbahnmuseum Strasshof (Das Heizhaus),Austria,Strasshof,https://eisenbahnmuseum-heizhaus.com,Wikipedia: List of railway museums,searched,association history; 3 collection pages,1,collection pages give years of service only,2026-12-23
 C-006,Brest Railway Technology Museum,Belarus,Brest,,Wikipedia: List of railway museums,not searched,0,0,,
 C-007,Stoomtrein Dendermonde-Puurs,Belgium,Baasrode,,Wikipedia: List of railway museums,not searched,0,0,,
 C-008,PFT-TSP (Musée du rail / Chemin de fer du Bocq),Belgium,Saint-Ghislain,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -14,7 +14,7 @@ C-012,Hrvatski željeznički muzej,Croatia,Zagreb,https://muzej.hzinfra.hr,Wikip
 C-013,Locomotive roundhouse Karlovac,Croatia,Karlovac,,Wikipedia: List of railway museums,not searched,0,0,,
 C-014,Locomotive roundhouse Rijeka,Croatia,Rijeka,,Wikipedia: List of railway museums,not searched,0,0,,
 C-015,Muzeum Českých drah,Czech Republic,Lužná u Rakovníka,,Wikipedia: List of railway museums,not searched,0,0,,
-C-016,Národní technické muzeum,Czech Republic,Prague,https://www.ntm.cz,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-016,Národní technické muzeum,Czech Republic,Prague,https://www.ntm.cz,Wikipedia: List of railway museums,partly,locomotive move article,0,"old site robots rules unreadable, not fetched",2026-12-23
 C-017,Železniční muzeum KHKD,Czech Republic,Kněževes,,Wikipedia: List of railway museums,not searched,0,0,,
 C-018,Železniční muzeum výtopna Jaroměř,Czech Republic,Jaroměř,https://www.vytopnajaromer.cz,Wikipedia: List of railway museums,partly,2,7,"13-part town railway history: parts III and XIII read, eleven parts left (see leads)",2026-12-22
 C-019,Muzeum ozubnicové dráhy,Czech Republic,Kořenov,https://www.zubacka.cz,Wikipedia: List of railway museums,searched,1,4,,2026-12-22
@@ -22,7 +22,7 @@ C-020,Danmarks Jernbanemuseum,Denmark,Odense,https://www.jernbanemuseet.dk,Wikip
 C-021,Djurslands Jernbanemuseum,Denmark,Ryomgård,https://djurslandsjernbanemuseum.dk,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
 C-022,Magyar Vasúttörténeti Park,Hungary,Budapest,,Wikipedia: List of railway museums,not searched,0,0,,
 C-023,Földalatti Vasúti Múzeum,Hungary,Budapest,https://www.bkv.hu,Wikipedia: List of railway museums,searched,1,2,,2026-12-22
-C-024,Magyar Műszaki és Közlekedési Múzeum,Hungary,Budapest,https://virtualiskiallitas.kozlekedesimuzeum.hu,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-024,Magyar Műszaki és Közlekedési Múzeum,Hungary,Budapest,https://virtualiskiallitas.kozlekedesimuzeum.hu,Wikipedia: List of railway museums,partly,one biography page,0,"most pages: robots rules unreadable, not fetched",2026-12-23
 C-025,Museo Ferroviario di Primolano,Italy,Primolano,,Wikipedia: List of railway museums,not searched,0,0,,
 C-026,Museo delle Industrie e del Lavoro del Saronnese,Italy,Saronno,,Wikipedia: List of railway museums,not searched,0,0,,
 C-027,Museo Europeo dei Trasporti Ogliari (Volandia),Italy,Ranco / Somma Lombardo,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -32,7 +32,7 @@ C-030,Museo Nazionale dei Trasporti,Italy,La Spezia,,Wikipedia: List of railway 
 C-031,Museo Nazionale Ferroviario di Pietrarsa,Italy,Naples,https://www.fondazionefs.it,Wikipedia: List of railway museums,searched,2,15,"museum now part of Fondazione FS, whose site was searched",2026-12-22
 C-032,Museo Nazionale Scienza e Tecnologia Leonardo da Vinci,Italy,Milan,https://www.museoscienza.org,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
 C-033,Museo Ferroviario della Puglia,Italy,Lecce,,Wikipedia: List of railway museums,not searched,0,0,,
-C-034,Latvijas dzelzceļa vēstures muzejs,Latvia,Riga,https://www.railwaymuseum.lv,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-034,Latvijas dzelzceļa vēstures muzejs,Latvia,Riga,https://www.railwaymuseum.lv,Wikipedia: List of railway museums,searched,railway lines; history cycles,0,no day or month dates on pages opened,2026-12-23
 C-035,Geležinkelių muziejus,Lithuania,Vilnius,,Wikipedia: List of railway museums,not searched,0,0,,
 C-036,Aukštaitijos siaurasis geležinkelis,Lithuania,Panevėžys and Anykščiai,https://siaurukas.eu,Wikipedia: List of railway museums,searched,1,2,,2026-12-22
 C-037,Train 1900,Luxembourg,Fond-de-Gras,https://minettpark.lu,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
@@ -45,16 +45,16 @@ C-043,Stoomtrein Katwijk Leiden (Valkenburgse Meer),Netherlands,Katwijk,,Wikiped
 C-044,Veluwsche Stoomtrein Maatschappij,Netherlands,Beekbergen,,Wikipedia: List of railway museums,not searched,0,0,,
 C-045,Zuid-Limburgse Stoomtrein Maatschappij,Netherlands,Simpelveld,,Wikipedia: List of railway museums,not searched,0,0,,
 C-046,Stichting Stadskanaal Rail,Netherlands,Stadskanaal,,Wikipedia: List of railway museums,not searched,0,0,,
-C-047,Museum Buurtspoorweg,Netherlands,Haaksbergen,https://www.museumbuurtspoorweg.nl,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-047,Museum Buurtspoorweg,Netherlands,Haaksbergen,https://www.museumbuurtspoorweg.nl,Wikipedia: List of railway museums,searched,key years page,2,,2026-12-23
 C-048,Norsk Jernbanemuseum,Norway,Hamar,https://jernbanemuseet.no,Wikipedia: List of railway museums,searched,3,18,history timeline and picture-of-the-month pages; searches limited to the domain,2026-12-22
 C-049,Muzeum Kolei Wąskotorowej,Poland,Sochaczew,,Wikipedia: List of railway museums,not searched,0,0,,
 C-050,Muzeum Kolei Wąskotorowej w Wenecji,Poland,Wenecja,http://muzeumznin.pl,Wikipedia: List of railway museums,partly,0,0,history page failed to load,2026-12-22
 C-051,Skansen Taboru Kolejowego,Poland,Chabówka,https://www.parowozy.pl,Wikipedia: List of railway museums,searched,1,0,only year-level dates,2026-12-22
 C-052,Muzeum Kolejnictwa Kościerzyna,Poland,Kościerzyna,,Wikipedia: List of railway museums,not searched,0,0,,
 C-053,Parowozownia Skierniewice,Poland,Skierniewice,,Wikipedia: List of railway museums,not searched,0,0,,
-C-054,Muzeum Kolejnictwa na Śląsku,Poland,Jaworzyna Śląska,https://muzeumkolejnictwa.pl,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-054,Muzeum Kolejnictwa na Śląsku,Poland,Jaworzyna Śląska,https://muzeumkolejnictwa.pl,Wikipedia: List of railway museums,searched,museum page,0,exhibit build years only,2026-12-23
 C-055,Stacja Muzeum,Poland,Warsaw,https://stacjamuzeum.pl,Wikipedia: List of railway museums,searched,4,7,includes cyfrowa.stacjamuzeum.pl and its partner society psmk.org.pl,2026-12-22
-C-056,Parowozownia Wolsztyn,Poland,Wolsztyn,https://parowozowniawolsztyn.pl,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-056,Parowozownia Wolsztyn,Poland,Wolsztyn,https://parowozowniawolsztyn.pl,Wikipedia: List of railway museums,searched,history page; 140-year article,4,,2026-12-23
 C-057,Núcleo Museológico de Arco de Baúlhe,Portugal,Arco de Baúlhe,,Wikipedia: List of railway museums,not searched,0,0,,
 C-058,Núcleo Museológico de Bragança,Portugal,Bragança,,Wikipedia: List of railway museums,not searched,0,0,,
 C-059,Núcleo Museológico de Chaves,Portugal,Chaves,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -77,7 +77,7 @@ C-075,Museo del Ferrocarril de Asturias,Spain,Gijón,,Wikipedia: List of railway
 C-076,Museu del Ferrocarril Móra la Nova,Spain,Móra la Nova,,Wikipedia: List of railway museums,not searched,0,0,,
 C-077,Museo del Ferrocarril de Ponferrada,Spain,Ponferrada,,Wikipedia: List of railway museums,not searched,0,0,,
 C-078,Museo del Ferrocarril de Madrid,Spain,Madrid,https://www.museodelferrocarril.org,Wikipedia: List of railway museums,searched,1,6,museum working paper on its own station,2026-12-22
-C-079,Museo del Ferrocarril de Galicia (MUFERGA),Spain,Monforte de Lemos,https://muferga.es,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-079,Museo del Ferrocarril de Galicia (MUFERGA),Spain,Monforte de Lemos,https://muferga.es,Wikipedia: List of railway museums,searched,museum page,2,other rolling stock pages not opened,2026-12-23
 C-080,Museu del Ferrocarril de Catalunya,Spain,Vilanova i la Geltrú,https://museudelferrocarril.org,Wikipedia: List of railway museums,searched,1,1,,2026-12-22
 C-081,Museo del Ferrocarril de Mallorca,Spain,Son Carrió,,Wikipedia: List of railway museums,not searched,0,0,,
 C-082,Åmål-Årjängs Järnvägssällskap,Sweden,Åmål,,Wikipedia: List of railway museums,not searched,0,0,,
@@ -96,7 +96,7 @@ C-094,Nässjö Järnvägsmuseum,Sweden,Nässjö,,Wikipedia: List of railway muse
 C-095,Nora Bergslags Veteran-Jernväg,Sweden,Nora,https://www.nbvj.se,Wikipedia: List of railway museums,searched,1,7,,2026-12-22
 C-096,Norrbottens Järnvägsmuseum,Sweden,Luleå,,Wikipedia: List of railway museums,not searched,0,0,,
 C-097,Nynäshamns Järnvägsmuseum,Sweden,Nynäshamn,,Wikipedia: List of railway museums,not searched,0,0,,
-C-098,Järnvägens Museum,Sweden,Ängelholm,https://jarnvagsmuseum.engelholm.se,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
+C-098,Järnvägens Museum,Sweden,Ängelholm,https://jarnvagsmuseum.engelholm.se,Wikipedia: List of railway museums,searched,history; Getå exhibit; school workshop,0,second source for 79-006,2026-12-23
 C-099,Skara-Lundsbrunns Järnvägar,Sweden,Skara,,Wikipedia: List of railway museums,not searched,0,0,,
 C-100,Spårvägsmuseet,Sweden,Stockholm,http://media.sparvagsmuseet.se,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
 C-101,Sveriges Järnvägsmuseum,Sweden,Gävle,https://www.jarnvagsmuseet.se,Wikipedia: List of railway museums,partly,1,0,timeline front page opened (event list not readable); event pages still to read,2026-12-22
