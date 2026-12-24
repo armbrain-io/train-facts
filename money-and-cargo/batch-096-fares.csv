@@ -1,2 +1,2 @@
 id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
-FARE-096-001,Algeria,SNTF,1986,,,,,0.163,DA,other: traffic unit,"Passenger revenue of 0.163 Algerian dinars (DA) per traffic unit against a cost of 0.231; all classes together, not a ticket price. A worked-out figure that counts the 1986 tariff increase for a full year. Intercity fares went up 22% in 1986 and 35% in 1983."
+FARE-096-001,Algeria,SNTF,1986,,,,,0.163,DA,other: traffic unit,"Passenger revenue of 0.163 Algerian dinars (DA) per traffic unit against a cost of 0.231; all classes together, not a ticket price. A worked-out figure that counts the 1986 tariff increase for a full year. Intercity fares went up 22% in 1986; passenger fares had gone up 35% in 1983."

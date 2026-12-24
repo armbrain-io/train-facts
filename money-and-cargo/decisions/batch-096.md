@@ -28,3 +28,6 @@
 
 ## Gaps
 - Only one passenger revenue row and no ticket prices. No 1980s rows added for Canada, Japan, China, Argentina or most of western Europe. See leads-096.csv.
+
+## After the check
+- 86 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
