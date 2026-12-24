@@ -20,8 +20,8 @@ RS-028-003,name,Verbandsbauart A2 covered van (G 10),,,https://en.wikipedia.org/
 RS-028-003,kind,freight car,,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"In order to standardise the goods wagons classes of the various German state railways (Länderbahnen),",
 RS-028-003,country,Germany,,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"In order to standardise the goods wagons classes of the various German state railways (Länderbahnen),",
 RS-028-003,railroad,"German state railways (Länderbahnen), to the designs of the German State Railway Wagon Association",,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,the German State Railway Wagon Association (Deutscher Staatsbahnwagenverband or DWV) issued regulations,
-RS-028-003,maker,"WUMAG, Görlitz (one of the makers; wagon of 1924)",,1924,https://sachsen.museum-digital.de/pdf/object/12173.pdf?lang=de,museum,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz (WUMAG),"Wagon and Mechanical Engineering Company, Görlitz (WUMAG)"
-RS-028-003,maker,"WUMAG, Görlitz (A2 wagon photographed 1924)",,1924,https://sachsen.museum-digital.de/pdf/object/12173.pdf?lang=de,museum,Auf dem Werksfoto ist ein Bedeckter Güterwagen nach Musterblatt A2 abgebildet.,The works photograph shows a covered goods wagon to standard sheet A2.
+RS-028-003,maker,"WUMAG, Görlitz (one of the makers; wagon of 1924)",,1924,https://sachsen.museum-digital.de/object/12173,museum,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz (WUMAG),"Wagon and Mechanical Engineering Company, Görlitz (WUMAG)"
+RS-028-003,maker,"WUMAG, Görlitz (A2 wagon photographed 1924)",,1924,https://sachsen.museum-digital.de/object/12173,museum,Auf dem Werksfoto ist ein Bedeckter Güterwagen nach Musterblatt A2 abgebildet.,The works photograph shows a covered goods wagon to standard sheet A2.
 RS-028-003,first_built,1910,,1910,https://bahnwelt.de/en/das-museum/fahrzeuge/bauzugwagen-umbau-g10/,museum,"More than 12,000 of them were built in Germany in the period from 1910 to 1924",
 RS-028-003,last_built,1927 (Wikipedia),,1927,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"The DWV built 120,000 Class A2 goods wagons from 1910 to 1927.",
 RS-028-003,last_built,1924 (museum),,1924,https://bahnwelt.de/en/das-museum/fahrzeuge/bauzugwagen-umbau-g10/,museum,"More than 12,000 of them were built in Germany in the period from 1910 to 1924",
@@ -36,7 +36,7 @@ RS-028-003,top_speed,65 km/h (museum's data table; kind of speed not stated),km/
 RS-028-003,capacity,15 tonnes payload; 45.7 m³,t,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"These twin-axle wagons had at a loading volume of 45.7 m³, a payload of 15 tonnes and a carrying capacity of 15.75 tonnes.",
 RS-028-003,what_it_pulled,fruit and vegetables (vans with two ventilators),,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,Vans with two ventilators were mainly used for transporting fruit and vegetables.,
 RS-028-003,retired,gradually until the mid-1970s,,,https://bahnwelt.de/en/das-museum/fahrzeuge/bauzugwagen-umbau-g10/,museum,"Until the mid-1970s, the wagons were gradually taken out of service.",
-RS-028-003,survivors_today,a converted works-train example listed by Bahnwelt Darmstadt-Kranichstein (checked 2026-12-24),,2026,https://bahnwelt.de/en/das-museum/fahrzeuge/bauzugwagen-umbau-g10/,museum,Some of the wagons were converted by the DB into work train wagons.,
+RS-028-003,survivors_today,a converted works-train example listed by Bahnwelt Darmstadt-Kranichstein (checked 2026-12-24),,2026,https://bahnwelt.de/en/das-museum/fahrzeuge/bauzugwagen-umbau-g10/,museum,Bauzugwagen (Umbau G10),Works train wagon (converted G10)
 RS-028-004,name,Verbandsbauart A3 bogie rail wagon (SS Köln),,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"About 3,900 Class A3 rail wagons (Schienenwagen or Plattformwagen) were built from 1913 to 1925.",
 RS-028-004,kind,freight car,,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"In order to standardise the goods wagons classes of the various German state railways (Länderbahnen),",
 RS-028-004,country,Germany,,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"In order to standardise the goods wagons classes of the various German state railways (Länderbahnen),",
@@ -78,9 +78,9 @@ RS-028-007,railroad,"German state railways (Länderbahnen), to the designs of th
 RS-028-007,first_built,about 1913,,1913,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"Roughly 2,000 Verbandsbauart livestock vans (Verschlagwagen) were built from about 1913 to 1927.",
 RS-028-007,last_built,1927,,1927,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"Roughly 2,000 Verbandsbauart livestock vans (Verschlagwagen) were built from about 1913 to 1927.",
 RS-028-007,number_built,"roughly 2,000 (all A8 vans)",,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"Roughly 2,000 Verbandsbauart livestock vans (Verschlagwagen) were built from about 1913 to 1927.",
-RS-028-007,wheel_arrangement,"wheelbase 4,000 mm",mm,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"They had a wheelbase of 4,000 mm, a length over buffers of 8,550 mm, a loading area of twice 18.2 m2,",
-RS-028-007,length,"8,550 mm over buffers",mm,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"They had a wheelbase of 4,000 mm, a length over buffers of 8,550 mm, a loading area of twice 18.2 m2,",
-RS-028-007,length,"8,250 mm over buffers (other version)",mm,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"These wagons had a length over buffers of 8,250 mm, a payload of 15 tonnes and a carrying capacity of 15.75 tonnes.",
+RS-028-007,wheel_arrangement,"wheelbase 4,000 mm (Saxon version)",mm,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"They had a wheelbase of 4,000 mm, a length over buffers of 8,550 mm, a loading area of twice 18.2 m2,",
+RS-028-007,length,"8,550 mm over buffers (Saxon version)",mm,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"They had a wheelbase of 4,000 mm, a length over buffers of 8,550 mm, a loading area of twice 18.2 m2,",
+RS-028-007,length,"8,250 mm over buffers (Prussian version)",mm,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"These wagons had a length over buffers of 8,250 mm, a payload of 15 tonnes and a carrying capacity of 15.75 tonnes.",
 RS-028-007,capacity,15 tonnes payload,t,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"These wagons had a length over buffers of 8,250 mm, a payload of 15 tonnes and a carrying capacity of 15.75 tonnes.",
 RS-028-007,what_it_pulled,livestock,,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"Roughly 2,000 Verbandsbauart livestock vans (Verschlagwagen) were built from about 1913 to 1927.",
 RS-028-008,name,Verbandsbauart A9 large-volume covered van (Gl Dresden),,,https://en.wikipedia.org/wiki/Verbandsbauart,Wikipedia,"The Class A9 covered wagons were designed for the transportation of weather-sensitive, light, large-volume",
@@ -128,7 +128,7 @@ RS-028-012,kind,freight car,,,https://sachsen.museum-digital.de/object/55149,mus
 RS-028-012,country,Germany,,,https://sachsen.museum-digital.de/object/55149,museum,Auftraggeber waren die Königlich Sächsischen Staatseisenbahnen (K.Sächs.Sts.E.B.) Dresden.,"The customer was the Royal Saxon State Railways, Dresden."
 RS-028-012,railroad,Royal Saxon State Railways,,,https://sachsen.museum-digital.de/object/55149,museum,Auftraggeber waren die Königlich Sächsischen Staatseisenbahnen (K.Sächs.Sts.E.B.) Dresden.,"The customer was the Royal Saxon State Railways, Dresden."
 RS-028-012,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz,,,https://sachsen.museum-digital.de/object/55149,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
-RS-028-012,first_built,1909 (the wagon photographed),,1909,https://sachsen.museum-digital.de/object/55149,museum,Inventarisierung im Werksarchiv: 12.01.1909,Entered in the works archive: 12 January 1909
+RS-028-012,first_built,by January 1909 (works photograph of No. 4613),,1909,https://sachsen.museum-digital.de/object/55149,museum,Inventarisierung im Werksarchiv: 12.01.1909,Entered in the works archive: 12 January 1909
 RS-028-012,wheel_arrangement,four-axle (8 wheels),,,https://sachsen.museum-digital.de/object/55149,museum,Auf dem Werksfoto ist ein vierachsiger offener Güterwagen mit Bremse in Längsansicht abgebildet.,The works photograph shows a four-axle open goods wagon with brake in side view.
 RS-028-012,track_gauge,750 mm,mm,,https://sachsen.museum-digital.de/object/55149,museum,Spurweite: 750 mm,Track gauge: 750 mm
 RS-028-012,weight,5930 kg tare,kg,,https://sachsen.museum-digital.de/object/55149,museum,Eigengewicht: 5930 kg,Tare weight: 5930 kg
@@ -141,7 +141,8 @@ RS-028-013,maker,Waggonfabrik Ludwigshafen,,,https://www.museumseisenbahn.de/jfa
 RS-028-013,first_built,1893-1894 (delivery of the batch),,1893,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,"Die Wagen wurden zwischen dem 01.04.1893 und dem 31.03.1894 an die MWHME geliefert,","The wagons were delivered to the MWHME between 1 April 1893 and 31 March 1894,"
 RS-028-013,number_built,4 (this order),,,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,Der heutige Wagen DEV 109 wurde zusammen mit drei baugleichen Schwesterfahrzeugen 1893 von der SEG,Today's wagon DEV 109 was [ordered] together with three identical sister vehicles in 1893 by the SEG
 RS-028-013,price_new,1667.50 marks each (1893),Mark,1893,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,"Der Stückpreis pro Wagen betrug damals 1667,50 Mark.",The unit price per wagon was then 1667.50 marks.
-RS-028-013,retired,"No. 794 (later 709): last main inspection 3 Sept 1964, used until it expired",,,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,Er wurde dann noch bis zum Fristablauf sporadisch zum Schienentransport eingesetzt und dann abgestellt.,"It was then used occasionally for carrying rails until its inspection ran out, and then laid aside."
+RS-028-013,retired,No. 794 (later 709): last main inspection 3 Sept 1964,,,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,Hauptuntersuchung bei der OEG am 03.09.1964.,main inspection at the OEG on 3 September 1964.
+RS-028-013,retired,"used occasionally until the inspection period ran out, then laid up",,,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,Er wurde dann noch bis zum Fristablauf sporadisch zum Schienentransport eingesetzt und dann abgestellt.,"It was then used occasionally for carrying rails until its inspection ran out, and then laid aside."
 RS-028-013,what_it_pulled,rails (late in its working life),,,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,Er wurde dann noch bis zum Fristablauf sporadisch zum Schienentransport eingesetzt und dann abgestellt.,"It was then used occasionally for carrying rails until its inspection ran out, and then laid aside."
 RS-028-013,survivors_today,"No. 109 of the Deutscher Eisenbahn-Verein, Bruchhausen-Vilsen, with an identical sister No. 110 (checked 2026-12-24)",,2026,https://www.museumseisenbahn.de/jfahrzeug/109.htm,history society,Güterwagen 109 & 110 als Schemelwagenpaar bei einer Holzverladevorführung,Goods wagons 109 and 110 as a pair of bolster wagons at a timber-loading demonstration
 RS-028-014,name,Emden-Pewsum-Greetsiel light railway water tank wagon No. 32,,,https://museumseisenbahn.de/jfahrzeug/152.htm,history society,geliefert an Kreisbahn Emden-Pewsum-Greetsiel Nr. 32.,"delivered to the Emden-Pewsum-Greetsiel district railway, No. 32."
@@ -177,36 +178,35 @@ RS-028-016,number_built,4 (this delivery),,,https://www.museumseisenbahn.de/jfah
 RS-028-016,price_new,5550 marks each (1906),Mark,1906,https://www.museumseisenbahn.de/jfahrzeug/137.htm,history society,Der Stückpreis lag bei 5550 Mark.,The unit price was 5550 marks.
 RS-028-016,what_it_pulled,goods or passengers,,,https://www.museumseisenbahn.de/jfahrzeug/137.htm,history society,"Es waren Wagen, die sowohl als Personenwagen als auch als Güterwagen einsetzbar waren.",They were wagons that could be used both as passenger carriages and as goods wagons.
 RS-028-016,survivors_today,"No. 137 of the Deutscher Eisenbahn-Verein, Bruchhausen-Vilsen (checked 2026-12-24)",,2026,https://www.museumseisenbahn.de/jfahrzeug/137.htm,history society,1990 am 14. September nach Restaurierung durch Bw Bruchhausen-Vilsen in Dienst gestellt.,put into service on 14 September 1990 after restoration by the Bruchhausen-Vilsen depot.
-RS-028-017,name,GGlh welded test wagon Dresden 20002,,,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,Dresden 20002,
-RS-028-017,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,"vierachsiger gedeckter Güterwagen, Gattung GGlh, für Schnellzüge","four-axle covered goods wagon, class GGlh, for express trains"
-RS-028-017,country,Germany,,,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,Auftraggeber war das Reichsbahn-Zentralamt für Maschinenbau Berlin,"The client was the Reichsbahn central office for mechanical engineering, Berlin"
-RS-028-017,railroad,Deutsche Reichsbahn,,,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,Auftraggeber war das Reichsbahn-Zentralamt für Maschinenbau Berlin,"The client was the Reichsbahn central office for mechanical engineering, Berlin"
-RS-028-017,maker,Waggon- und Maschinenbau AG Görlitz (WUMAG),,,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz,"Wagon and machine building company, Goerlitz"
-RS-028-017,first_built,1934 (works photograph),,1934,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,1934,
-RS-028-017,wheel_arrangement,four axles,,,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,"vierachsiger gedeckter Güterwagen, Gattung GGlh, für Schnellzüge","four-axle covered goods wagon, class GGlh, for express trains"
-RS-028-017,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,Spurweite: 1435 mm (Normalspur),Gauge: 1435 mm (standard gauge)
-RS-028-017,weight,"22,700 kg empty",kg,1934,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,Eigengewicht: 22700 kg,Tare weight: 22700 kg
-RS-028-017,capacity,"15,000 kg",kg,1934,https://sachsen.museum-digital.de/pdf/object/12855.pdf?lang=de,museum,Ladegew 15000 kg,Load weight 15000 kg
+RS-028-017,name,GGlh welded test wagon Dresden 20002,,,https://sachsen.museum-digital.de/object/12855,museum,Dresden 20002,
+RS-028-017,kind,freight car,,,https://sachsen.museum-digital.de/object/12855,museum,"vierachsiger gedeckter Güterwagen, Gattung GGlh, für Schnellzüge","four-axle covered goods wagon, class GGlh, for express trains"
+RS-028-017,country,Germany,,,https://sachsen.museum-digital.de/object/12855,museum,Auftraggeber war das Reichsbahn-Zentralamt für Maschinenbau Berlin,"The client was the Reichsbahn central office for mechanical engineering, Berlin"
+RS-028-017,railroad,Deutsche Reichsbahn,,,https://sachsen.museum-digital.de/object/12855,museum,Deutsche Reichsbahn,
+RS-028-017,maker,Waggon- und Maschinenbau AG Görlitz (WUMAG),,,https://sachsen.museum-digital.de/object/12855,museum,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz,"Wagon and machine building company, Goerlitz"
+RS-028-017,first_built,1934 (museum's manufacture date),,1934,https://sachsen.museum-digital.de/object/12855,museum,1934,
+RS-028-017,wheel_arrangement,four axles,,,https://sachsen.museum-digital.de/object/12855,museum,"vierachsiger gedeckter Güterwagen, Gattung GGlh, für Schnellzüge","four-axle covered goods wagon, class GGlh, for express trains"
+RS-028-017,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/object/12855,museum,Spurweite: 1435 mm (Normalspur),Gauge: 1435 mm (standard gauge)
+RS-028-017,weight,"22,700 kg empty",kg,1934,https://sachsen.museum-digital.de/object/12855,museum,Eigengewicht: 22700 kg,Tare weight: 22700 kg
+RS-028-017,capacity,"15,000 kg",kg,1934,https://sachsen.museum-digital.de/object/12855,museum,Ladegew 15000 kg,Load weight 15000 kg
 RS-028-018,name,Air ministry tank wagon Hannover 900348 (1935),,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,zweiachsiger Kesselwagen,two-axle tank wagon
 RS-028-018,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,zweiachsiger Kesselwagen,two-axle tank wagon
 RS-028-018,country,Germany,,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,Auftraggeber war das Reichsluftfahrtministerium (RLM).,The client was the Reich air ministry (RLM).
 RS-028-018,railroad,"Reichsluftfahrtministerium (client, not a railway)",,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,Auftraggeber war das Reichsluftfahrtministerium (RLM).,The client was the Reich air ministry (RLM).
 RS-028-018,maker,Waggon- und Maschinenbau AG Görlitz (WUMAG),,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz,"Wagon and machine building company, Goerlitz"
-RS-028-018,first_built,1935 (works photograph),,1935,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,"Fotografie: zweiachsiger Kesselwagen (Längsansicht, Spurweite: 1435 mm), 1935.","Photograph: two-axle tank wagon (side view, gauge 1435 mm), 1935."
+RS-028-018,first_built,1935 (museum's manufacture date),,1935,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,"Fotografie: zweiachsiger Kesselwagen (Längsansicht, Spurweite: 1435 mm), 1935.","Photograph: two-axle tank wagon (side view, gauge 1435 mm), 1935."
 RS-028-018,wheel_arrangement,four-wheel (two axles),,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,zweiachsiger Kesselwagen,two-axle tank wagon
 RS-028-018,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,Spurweite: 1435 mm (Normalspur),Gauge: 1435 mm (standard gauge)
 RS-028-018,weight,"12,530 kg empty",kg,1935,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,"Eigengewicht: 12530 kg (Wagenanschrift, Bild)","Tare weight: 12530 kg (wagon lettering, picture)"
 RS-028-018,capacity,200 hl,hl,1935,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,Rauminhalt 200 hl,Volume 200 hl
 RS-028-018,what_it_pulled,flammable liquids,,,https://sachsen.museum-digital.de/pdf/object/14061.pdf?lang=de,museum,Ladegut: Brennbare Flüssigkeiten,Load: flammable liquids
-RS-028-019,name,Sulfuric acid tank wagon Halle 906275 (1939),,,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,Halle 906275,
-RS-028-019,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,zweiachsiger Kesselwagen mit Bremserhaus,two-axle tank wagon with brakeman's cabin
-RS-028-019,country,Germany,,,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,Wirtschaftliche Forschungsgesellschaft mbH Berlin,"Economic research company, Berlin"
-RS-028-019,railroad,"Wirtschaftliche Forschungsgesellschaft mbH Berlin (client, not a railway)",,,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,Wirtschaftliche Forschungsgesellschaft mbH Berlin,"Economic research company, Berlin"
-RS-028-019,first_built,1939 (works archive date),,1939,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,Inventarisierung im Werksarchiv: 17.02.1939,Entered in the works archive: 17 February 1939
-RS-028-019,wheel_arrangement,four-wheel (two axles),,,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,zweiachsiger Kesselwagen mit Bremserhaus,two-axle tank wagon with brakeman's cabin
-RS-028-019,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,Spurweite: 1435 mm (Normalspur),Gauge: 1435 mm (standard gauge)
-RS-028-019,weight,"13,580 kg empty",kg,1939,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,Eigengewicht: 13580 kg,Tare weight: 13580 kg
-RS-028-019,what_it_pulled,sulfuric acid,,,https://sachsen.museum-digital.de/pdf/object/14319.pdf?lang=de,museum,Ladegut: Schwefelsäure,Load: sulfuric acid
+RS-028-019,name,Sulfuric acid tank wagon Halle 906275,,,https://sachsen.museum-digital.de/object/14319,museum,Halle 906275,
+RS-028-019,kind,freight car,,,https://sachsen.museum-digital.de/object/14319,museum,zweiachsiger Kesselwagen mit Bremserhaus,two-axle tank wagon with brakeman's cabin
+RS-028-019,country,Germany,,,https://sachsen.museum-digital.de/object/14319,museum,Wirtschaftliche Forschungsgesellschaft mbH Berlin,"Economic research company, Berlin"
+RS-028-019,railroad,"Wirtschaftliche Forschungsgesellschaft mbH Berlin (client, not a railway)",,,https://sachsen.museum-digital.de/object/14319,museum,Wirtschaftliche Forschungsgesellschaft mbH Berlin,"Economic research company, Berlin"
+RS-028-019,wheel_arrangement,four-wheel (two axles),,,https://sachsen.museum-digital.de/object/14319,museum,zweiachsiger Kesselwagen mit Bremserhaus,two-axle tank wagon with brakeman's cabin
+RS-028-019,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/object/14319,museum,Spurweite: 1435 mm (Normalspur),Gauge: 1435 mm (standard gauge)
+RS-028-019,weight,"13,580 kg empty",kg,1939,https://sachsen.museum-digital.de/object/14319,museum,Eigengewicht: 13580 kg,Tare weight: 13580 kg
+RS-028-019,what_it_pulled,sulfuric acid,,,https://sachsen.museum-digital.de/object/14319,museum,Ladegut: Schwefelsäure,Load: sulfuric acid
 RS-028-020,name,Ommru Villach open wagon,,,https://sachsen.museum-digital.de/pdf/object/14530.pdf?lang=de,museum,"Fotografie: zweiachsiger offener Güterwagen der Deutschen Reichsbahn, Gattung Ommru","Photograph: two-axle open goods wagon of the Deutsche Reichsbahn, class Ommru"
 RS-028-020,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/14530.pdf?lang=de,museum,"Fotografie: zweiachsiger offener Güterwagen der Deutschen Reichsbahn, Gattung Ommru","Photograph: two-axle open goods wagon of the Deutsche Reichsbahn, class Ommru"
 RS-028-020,country,Germany,,,https://sachsen.museum-digital.de/pdf/object/14530.pdf?lang=de,museum,Auftraggeber war das Reichsbahn-Zentralamt (RZA) Berlin.,"The client was the Reichsbahn central office (RZA), Berlin."
@@ -218,6 +218,7 @@ RS-028-020,wheel_arrangement,four-wheel (two axles),,,https://sachsen.museum-dig
 RS-028-020,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/14530.pdf?lang=de,museum,Spurweite: 1435 mm (Normalspur),Gauge: 1435 mm (standard gauge)
 RS-028-020,capacity,24.5 tons maximum load (Omm design in general),tons,,https://en.wikipedia.org/wiki/Kriegsbauart,Wikipedia,a maximum load of 24.5 tons and a loading length of 8.72 metres,
 RS-028-021,name,Bremen covered wagon (Gmhs),,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Gedeckter Güterwagen der Bauart „Bremen“,Covered goods wagon of the Bremen type
+RS-028-021,name,Bremen covered wagon (Gmhs),,,https://en.wikipedia.org/wiki/Kriegsbauart,Wikipedia,Gmhs,
 RS-028-021,kind,freight car,,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Gedeckter Güterwagen der Bauart „Bremen“,Covered goods wagon of the Bremen type
 RS-028-021,country,Germany,,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Die Deutsche Reichsbahn stellte in den 1930er- und 1940-Jahren zehntausende von Güterwagen in Dienst,The Deutsche Reichsbahn put tens of thousands of goods wagons into service in the 1930s and 1940s
 RS-028-021,railroad,Deutsche Reichsbahn,,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Die Deutsche Reichsbahn stellte in den 1930er- und 1940-Jahren zehntausende von Güterwagen in Dienst,The Deutsche Reichsbahn put tens of thousands of goods wagons into service in the 1930s and 1940s
@@ -226,9 +227,9 @@ RS-028-021,number_built,"7,200 from 1943 to the end of the war",,,https://en.wik
 RS-028-021,number_built,"6,190 from the end of the war to 1950",,,https://en.wikipedia.org/wiki/Kriegsbauart,Wikipedia,6190,
 RS-028-021,length,"10,000 mm over buffers",mm,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Länge über Puffer: 10.000 mm,"Length over buffers: 10,000 mm"
 RS-028-021,top_speed,90 km/h (maximum),km/h,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Höchstgeschwindigkeit: 90 km/h,Maximum speed: 90 km/h
+RS-028-021,top_speed,65 km/h before its axles were moved outward (Bahnwelt museum),km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,This allowed the maximum speed to be increased from 65 km/h to 90 km/h.,
 RS-028-021,capacity,20 tonnes,t,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Ladegewicht: 20 Tonnen,Load weight: 20 tonnes
 RS-028-021,capacity,23.6 m² floor area,m²,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,"Ladefläche: 23,6 qm",Loading area: 23.6 sq m
-RS-028-021,what_it_pulled,supplies for the army to the front,,,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,mit den Wagen der Nachschub für die Wehrmacht an die Front,with the wagons the supplies for the Wehrmacht to the front
 RS-028-021,survivors_today,"at least 1, owned by Bahnpark Augsburg (page checked 2026-12-24)",,2026,https://bahnpark-augsburg.de/fileadmin/user_upload/pdf/Exponat_Bremen.pdf,museum,Eigentümer: Bahnpark Augsburg gGmbH,Owner: Bahnpark Augsburg gGmbH
 RS-028-022,name,Gbh ferry wagon (Fährbootwagen),,,https://bahnwelt.de/en/das-museum/fahrzeuge/gbh-faehrbootwagen/,museum,The designation of the wagon was Gfh (from 1943: Gbh),
 RS-028-022,kind,freight car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gbh-faehrbootwagen/,museum,the Reichsbahn built its own freight wagons for ferry traffic.,
@@ -240,12 +241,14 @@ RS-028-022,weight,13.5 t empty,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/gb
 RS-028-022,top_speed,90 km/h (maximum),km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/gbh-faehrbootwagen/,museum,90 km/h,
 RS-028-022,capacity,15 t,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/gbh-faehrbootwagen/,museum,15 t,
 RS-028-022,retired,by 1968 (DB),,1968,https://bahnwelt.de/en/das-museum/fahrzeuge/gbh-faehrbootwagen/,museum,The wagons were taken out of service with the DB by 1968.,
+RS-028-022,retired,1958 (museum's data table),,1958,https://bahnwelt.de/en/das-museum/fahrzeuge/gbh-faehrbootwagen/,museum,1958,
 RS-028-023,name,Glms 207 covered wagon,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,Glms 207,
 RS-028-023,kind,freight car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,"Before and during the Second World War, the Reichsbahn developed 2 closed freight wagons",
 RS-028-023,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,"At the DB, the wagons were designated as Gms 35 or Gmhs 35.",
 RS-028-023,railroad,Deutsche Bundesbahn (DB),,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,"At the DB, the wagons were designated as Gms 35 or Gmhs 35.",
 RS-028-023,maker,several (diverse),,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,diverse,
 RS-028-023,first_built,1967 (conversion programme),,1967,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,"As part of a conversion programme in 1967, the Gmls 207 was created from still usable wagons of this type.",
+RS-028-023,first_built,1969 (museum's data table),,1969,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,1969,
 RS-028-023,wheel_arrangement,four-wheel (two axles),,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,2,
 RS-028-023,length,"11,000 mm",mm,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,11000 mm,
 RS-028-023,weight,11.1 t empty,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,"11,1 t",
@@ -254,12 +257,13 @@ RS-028-023,capacity,20 t,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207
 RS-028-023,what_it_pulled,palletised goods,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,"The wagon was not suitable for the transport of perishable goods and animals, but was well suited for palletised goods.",
 RS-028-023,known_faults,not suitable for perishable goods or animals,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,"The wagon was not suitable for the transport of perishable goods and animals, but was well suited for palletised goods.",
 RS-028-023,retired,most by 1985,,1985,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,Most of the wagons were taken out of service by 1985.,
+RS-028-023,retired,until 1987 (museum's data table),,1987,https://bahnwelt.de/en/das-museum/fahrzeuge/gmls-207/,museum,bis 1987,until 1987
 RS-028-024,name,Gs 213 covered wagon,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,Our wagon was given the designation Gs 213.,
 RS-028-024,kind,freight car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,New freight wagons were built from the individual parts according to the UIC standard.,
 RS-028-024,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,The wagons were still in use by DB AG until the turn of the millennium.,
-RS-028-024,railroad,"Deutsche Bundesbahn, later DB AG",,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,The wagons were still in use by DB AG until the turn of the millennium.,
+RS-028-024,railroad,DB AG,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,The wagons were still in use by DB AG until the turn of the millennium.,
 RS-028-024,maker,several (diverse),,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,diverse,
-RS-028-024,first_built,from 1959,,1959,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,The G10 type freight wagons were dismantled in the years from 1959 to 1965.,
+RS-028-024,first_built,from 1959,,1959,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,ab 1959,from 1959
 RS-028-024,number_built,"about 9,800 (several designs, all Gmm(eh)s 60)",,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,"In this way, about 9800 wagons were built in several designs.",
 RS-028-024,wheel_arrangement,four-wheel (two axles),,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,2,
 RS-028-024,length,"10,580 mm",mm,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,10580 mm,
@@ -267,6 +271,7 @@ RS-028-024,weight,11.9 t empty,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs
 RS-028-024,top_speed,100 km/h (maximum),km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,100 km/h,
 RS-028-024,capacity,28 t,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,28 t,
 RS-028-024,retired,in use until the turn of the millennium,,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,The wagons were still in use by DB AG until the turn of the millennium.,
+RS-028-024,retired,until 2002/2005 (museum's data table),,,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,bis 2002/2005,until 2002/2005
 RS-028-024,survivors_today,"at least 1, in the museum's collection (stored page copy of 2026-10-14)",,2026,https://bahnwelt.de/en/das-museum/fahrzeuge/gs-213/,museum,Our wagon was given the designation Gs 213.,
 RS-028-025,name,Gbs 256 covered wagon (Glmms 64),,,https://bahnwelt.de/en/?p=11058,museum,Gbs 256,
 RS-028-025,kind,freight car,,,https://bahnwelt.de/en/?p=11058,museum,"In 1963/64, Waggonfabrik Uerdingen built a series of 300 Gl wagons for the DB,",
@@ -274,6 +279,7 @@ RS-028-025,country,Germany,,,https://bahnwelt.de/en/?p=11058,museum,"Waggonfabri
 RS-028-025,railroad,Deutsche Bundesbahn (DB),,,https://bahnwelt.de/en/?p=11058,museum,"In 1963/64, Waggonfabrik Uerdingen built a series of 300 Gl wagons for the DB,",
 RS-028-025,maker,Waggonfabrik Uerdingen,,,https://bahnwelt.de/en/?p=11058,museum,"Waggonfabrik Uerdingen, Uerdingen",
 RS-028-025,first_built,1963,,1963,https://bahnwelt.de/en/?p=11058,museum,"In 1963/64, Waggonfabrik Uerdingen built a series of 300 Gl wagons for the DB,",
+RS-028-025,first_built,1964 (museum's data table),,1964,https://bahnwelt.de/en/?p=11058,museum,1964,
 RS-028-025,last_built,1964,,1964,https://bahnwelt.de/en/?p=11058,museum,"In 1963/64, Waggonfabrik Uerdingen built a series of 300 Gl wagons for the DB,",
 RS-028-025,number_built,300 (this DB series),,,https://bahnwelt.de/en/?p=11058,museum,"In 1963/64, Waggonfabrik Uerdingen built a series of 300 Gl wagons for the DB,",
 RS-028-025,wheel_arrangement,four-wheel (two axles),,,https://bahnwelt.de/en/?p=11058,museum,2,
@@ -338,7 +344,7 @@ RS-028-030,first_built,2007 (first delivery or oldest wagons),,2007,https://guet
 RS-028-030,weight,"29,400 kg empty (average)",kg,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/s-bogie-flat-wagons-with-6-wheelsets/Samms-489-9121070,railway company,"29,400",
 RS-028-030,wheel_arrangement,"bogie, six wheelsets",,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/s-bogie-flat-wagons-with-6-wheelsets/Samms-489-9121070,railway company,"Bogie flat wagon with six wheelsets, with stanchions, drop ends and folding bolsters, but without drop sides.",
 RS-028-030,top_speed,120 km/h (maximum),km/h,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/s-bogie-flat-wagons-with-6-wheelsets/Samms-489-9121070,railway company,120,
-RS-028-030,capacity,"75.5 t (highest load limit listed, load category S, line class D)",t,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/s-bogie-flat-wagons-with-6-wheelsets/Samms-489-9121070,railway company,75.5,
+RS-028-030,capacity,"75.5 t (load limit S, line class D, tare over 29.0 to 29.5 t, no parking brake)",t,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/s-bogie-flat-wagons-with-6-wheelsets/Samms-489-9121070,railway company,75.5,
 RS-028-030,what_it_pulled,slabs,,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/s-bogie-flat-wagons-with-6-wheelsets/Samms-489-9121070,railway company,The wagon is mainly intended for transporting slabs.,
 RS-028-031,name,Laaers 560,,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/l-car-carrier-wagons/Laaers-560-9120744,railway company,Laaers 560,
 RS-028-031,kind,freight car,,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/l-car-carrier-wagons/Laaers-560-9120744,railway company,Wagon category L: Car carrier wagons,
@@ -347,13 +353,13 @@ RS-028-031,railroad,DB Cargo,,,https://gueterwagenkatalog.dbcargo.com/catalogue/
 RS-028-031,first_built,2007 (first delivery or oldest wagons),,2007,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/l-car-carrier-wagons/Laaers-560-9120744,railway company,2007,
 RS-028-031,weight,"29,600 kg empty (average)",kg,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/l-car-carrier-wagons/Laaers-560-9120744,railway company,"29,600",
 RS-028-031,capacity,34 t load limit,t,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/l-car-carrier-wagons/Laaers-560-9120744,railway company,"With a high load limit of 34 t, they are capable of carrying particularly heavy vehicles of the types mentioned.",
-RS-028-031,what_it_pulled,"passenger cars, SUVs and vans",,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/l-car-carrier-wagons/Laaers-560-9120744,railway company,"the international transportation of passenger cars, SUVs and vans.",
+RS-028-031,what_it_pulled,"passenger cars, SUVs and vans",,,https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/l-car-carrier-wagons/Laaers-560-9120744,railway company,"the international transportation of passenger cars, SUVs and vans",
 RS-028-032,name,TransANT lightweight platform wagon,,,https://www.railcargo.com/en/services/wagonload/equipment/freight-wagon/transant/faq,railway company,we have jointly developed TransANT,
 RS-028-032,kind,freight car,,,https://www.railcargo.com/en/services/wagonload/equipment/freight-wagon/transant,railway company,"open-top wagons, flat wagons for the timber industry, bulk goods wagons, intermodal wagons",
 RS-028-032,country,Austria,,2019,https://transport-online.de/news/oebb-rail-cargo-group-uebergabe-von-leichtbauwaggon-transant-logistik-service-25186.html,magazine,Am gestrigen Donnerstag hatte ÖBB Rail Cargo die erste Garnitur an 13 Doppeleinheiten,"Yesterday, Thursday, OeBB Rail Cargo had [handed over] the first set of 13 double units"
 RS-028-032,railroad,ÖBB Rail Cargo Group,,2019,https://transport-online.de/news/oebb-rail-cargo-group-uebergabe-von-leichtbauwaggon-transant-logistik-service-25186.html,magazine,Am gestrigen Donnerstag hatte ÖBB Rail Cargo die erste Garnitur an 13 Doppeleinheiten,"Yesterday, Thursday, OeBB Rail Cargo had [handed over] the first set of 13 double units"
-RS-028-032,designer,Rail Cargo Group with Voestalpine,,,https://www.railcargo.com/en/services/wagonload/equipment/freight-wagon/transant/faq,railway company,we have jointly developed TransANT,
+RS-028-032,designer,Rail Cargo Group with Voestalpine,,,https://www.railcargo.com/en/services/wagonload/equipment/freight-wagon/transant,railway company,TransANT was developed by us in collaboration with voestalpine Stahl.,
 RS-028-032,first_built,2019 (first customer wagons handed over),,2019,https://transport-online.de/news/oebb-rail-cargo-group-uebergabe-von-leichtbauwaggon-transant-logistik-service-25186.html,magazine,"22. November 2019, 10:50 Uhr","22 November 2019, 10:50 (article date; the handover was the day before)"
-RS-028-032,number_built,"30 double units (first order, for LogServ only)",,2019,https://transport-online.de/news/oebb-rail-cargo-group-uebergabe-von-leichtbauwaggon-transant-logistik-service-25186.html,magazine,Der Gesamtauftrag für die LogServ umfasst 30 Doppeleinheiten.,The whole order for LogServ covers 30 double units.
+RS-028-032,number_built,30 double units (LogServ order only),,2019,https://transport-online.de/news/oebb-rail-cargo-group-uebergabe-von-leichtbauwaggon-transant-logistik-service-25186.html,magazine,Der Gesamtauftrag für die LogServ umfasst 30 Doppeleinheiten.,The whole order for LogServ covers 30 double units.
 RS-028-032,length,platforms from 33 to 70 feet,ft,,https://www.railcargo.com/en/services/wagonload/equipment/freight-wagon/transant,railway company,many different lengths from 33 to 70 feet,
-RS-028-032,what_it_pulled,ore (first customer),,2019,https://www.railcargo.com/en/news/first-transant-wagons-handed-over,railway company,ore transportation,
+RS-028-032,what_it_pulled,ore (debut use),,2019,https://www.railcargo.com/en/news/first-transant-wagons-handed-over,railway company,ore transportation,

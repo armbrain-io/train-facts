@@ -1,0 +1,136 @@
+
+## Checking (2026-12-24 16:24 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-27-check.csv. No record was removed.
+- Many of these car types have no picture.
+
+## Calls and gaps by record
+
+- RS-027-001: Seats, gauge and size left blank: neither opened source gives them for this coach.
+- RS-027-001: Filed under Austria: horse railway of the Austrian Empire, today partly in the Czech Republic.
+- RS-027-001: searched, none found: interior, front, drawing
+- RS-027-001 (pictures): Released by the photographer, who is named on the page.
+- RS-027-001 (pictures): Rejected a picture captioned as a model.
+- RS-027-002: The museum's data block covers two coaches together and does not label which length or weight belongs to which.
+- RS-027-002: searched, none found: side, front, drawing, interior
+- RS-027-002 (pictures): Rejected Salonwagen des Hofzugs König Ludwigs II. von Bayern.jpg: public-domain tag, author unknown, copied from a postcard shop.
+- RS-027-002 (pictures): P01 removed at check: caption names only the royal train, and that train has two coaches in the museum; nothing shows which one this room is in.
+- RS-027-003: The museum's data block covers two coaches together and does not label which length or weight belongs to which.
+- RS-027-003: Maker left blank: the page names Klett for the 1860 coach only.
+- RS-027-003: The page's data-table weight and speed were left out here because they stand under the year 1860.
+- RS-027-003: searched, none found: full side, front, interior, drawing
+- RS-027-004: Railway left blank: the page speaks of the Kingdom of Württemberg but the text read does not name the owner of no. 161.
+- RS-027-004: Idea credited to Württemberg official Ludwig Klein; he is not named as this coach's designer, so designer is blank.
+- RS-027-004: The page did not say what the length is measured over.
+- RS-027-004: searched, none found: side, front, interior, drawing
+- RS-027-004 (pictures): No picture found captioned as coach 161 AB.
+- RS-027-005: Railroad blank: a personal coach; the page names no owning railway.
+- RS-027-005: Tagged one-off because it was a personal gift coach.
+- RS-027-005: searched, none found: drawing
+- RS-027-006: Maker blank: the photo is from the Görlitz works archive but the text read does not state the builder outright.
+- RS-027-006: First-built year is the photograph's year.
+- RS-027-006: searched, none found: side, front, interior, drawing
+- RS-027-006 (pictures): Rejected Hofzug 5 WR.jpg and its set: they show Märklin models.
+- RS-027-007: Filed under Austria: built for the Austrian emperor's court train, now in Prague.
+- RS-027-007: Maker comes from a news site; the museum page says only that its saloon cars were mostly by Ringhoffer.
+- RS-027-007: A newspaper says Czechoslovak presidents 'reportedly' travelled in it; left out as hearsay.
+- RS-027-007: searched, none found: color picture, front
+- RS-027-007 (pictures): Public-domain tag with unknown author, so DO NOT USE. The page does name the source (Organ für die Fortschritte des Eisenbahnwesens, 1893, plates III and XIII).
+- RS-027-008: Kept as one record: one published design family with three class layouts.
+- RS-027-008: The source text is a machine reading of a 1902 journal; quotes keep its misread letters ('Durcligangswagen'). Numbers are table cells; seat quotes show the row label, whose cells read '8-j-17 = 35', '18 4-40 = 58' and '4 18 -j- 32 — 54'. Check against the scan.
+- RS-027-008: The split of the ABi's 35 seats is unclear in the text (8 or 18 first class) and is left out.
+- RS-027-008: Buffer-to-buffer length left out: 18714 mm in the table but 18,717 and 18,790 m seem to stand in the text. Overall wheelbase about 14.5 m and bogie wheelbase 2.5 m as read; no field for them.
+- RS-027-008: searched, none found: side, front, interior, drawing
+- RS-027-009: Source describes the full-size car through a 1:5 museum model (Deutsches Technikmuseum Berlin); model sizes were not used.
+- RS-027-009: Museum's event data name the Norddeutsche Wagenbau-Vereinigung as maker; its text names Düsseldorfer Eisenbahnbedarf for the car.
+- RS-027-009: searched, none found: side, front, interior, drawing
+- RS-027-010: De Dietrich & Cie. gave the 1:5 model in 1906; the source does not say it built the full-size cars, so maker is blank.
+- RS-027-010: The museum model got its sick compartment later (Tempelhof main workshop), so it is not proof of the usual layout.
+- RS-027-010: searched, none found: side, front, interior, drawing
+- RS-027-010 (pictures): Not used: Preuss Abteilwagen C3 P9030016.JPG, a three-axle car.
+- RS-027-011: Described by the museum through a 1:5 model given by the maker in 1906; model sizes not used.
+- RS-027-011: Museum's event data name the Norddeutsche Wagenbau-Vereinigung and 1902; its text names the Breslau firm and 1904 for the car. The text was followed.
+- RS-027-011: searched, none found: side, front, interior, drawing
+- RS-027-012: Described by the museum through a 1:5 model; model sizes not used.
+- RS-027-012: Railroad blank: the text read does not name the railway, though the Musterblatt numbering and the Berlin car name are Prussian.
+- RS-027-012: The Norddeutsche Wagenbau-Vereinigung is listed as maker of the model, not clearly of the car, so maker is blank.
+- RS-027-012: searched, none found: side, front, interior, drawing
+- RS-027-012 (pictures): Not used: Mus KO Abteilwagen 4 Kl.JPG, a fourth-class compartment car at Koblenz with no link to Berlin 1466 or sheet M Ib11.
+- RS-027-013: The museum's German text reads as if Gastell built three kitchen cars of 1893 in 1904; its English text on Google Arts & Culture says the dining area was put into three 1893 kitchen cars, so 1904 is a conversion.
+- RS-027-013: Model sizes not used.
+- RS-027-013: searched, none found: side, front, interior, drawing
+- RS-027-014: First built left blank: 1907 and the Potsdam main workshop are the date and maker of the museum's 1:5 body-frame model, not of the cars. The model date puts the type at 1907 or earlier.
+- RS-027-014: Faults such as high weight are said of wooden express cars in general, not this type, so known_faults is blank.
+- RS-027-014: searched, none found: side, front, interior, drawing
+- RS-027-014 (pictures): Not used: WLAB Bromberg.jpg, a sleeping car of 1881, not the WL6ü.
+- RS-027-015: Filed under Austria: built for the Austrian heir and numbered by the kkStB.
+- RS-027-015: Axles, length and weight not found.
+- RS-027-015: searched, none found: side, front, interior, drawing
+- RS-027-016: The page does not say when the first of the type was built, only that buying ran until 1912, so first_built is the museum coach's year.
+- RS-027-016: 72 seats is the page's figure; it does not say whether standing places are included.
+- RS-027-016: The page does not say what the length is measured over or whether the weight is empty.
+- RS-027-016: searched, none found: side, front, interior, drawing
+- RS-027-016 (pictures): Not used: KWStE Plattformwagen Cid E 177.jpg, a third-class platform car with 44 seats, not the Di wü 12.
+- RS-027-017: The Strasshof page prints 20 300 mm as length of the two-axle Bi 37 446, which looks like a mix-up with its 20,3 t weight; not used.
+- RS-027-017: Kranichstein page groups cars with wooden and steel bodies; the family total covers both.
+- RS-027-017: Survivor list is only what the two museum pages show, not a full count.
+- RS-027-017: searched, none found: interior, drawing
+- RS-027-018: Weights, speed and seating are for cars rebuilt after the war and restored by the owner; as-built figures may differ.
+- RS-027-018: The owner's page gives 29 and 33 seats for 24 517 in different places; 29 used.
+- RS-027-018: Wikipedia copies used were stored April 9, 2025; its list of other owners' cars was not used because it may be out of date.
+- RS-027-018: The matching baggage cars are not part of this record.
+- RS-027-018: searched, none found: side, front, interior, drawing
+- RS-027-018 (pictures): Seen, not used: two 1980 and 1982 pictures (Staatsarchiv Freiburg W 134 Nr. 116401c and 115519a) captioned Rheingold-Salonwagen; no car number, so the 1928 type is not proved.
+- RS-027-019: Weight and seats are for a car rebuilt by the ÖBB in 1956, not as built.
+- RS-027-019: Two Dresden cars were rebuilt by the DB in the 1950s.
+- RS-027-019: Survivors: only the cars on the opened pages are named; more exist.
+- RS-027-019: searched, none found: side, front, interior, drawing
+- RS-027-019 (pictures): Seen, not used: Eilzugwagen ÖBB nördlinngen.JPG and Ehem. D-Zugwagen (8655351536).jpg; captions say only semi-fast coach, not design E 30.
+- RS-027-020: eisenbahn-kurier.de (page on the car's move to the DB Museum) refused the fetch; skipped, so Wikipedia had to be used.
+- RS-027-020: Verkehrsmuseum Dresden photo records confirm WUMAG order 10245 of 1936 for the LBE, but were not quoted.
+- RS-027-020: Railroad left blank because no literal quote naming the owner was captured; it was the Lübeck-Büchener Eisenbahn.
+- RS-027-020: searched, none found: interior, drawing
+- RS-027-021: Builder, length and weight are not on the museum page; left blank.
+- RS-027-021: searched, none found: side, front, interior, drawing
+- RS-027-022: The museum page does not state ownership of the car in words; it is in the museum's vehicle section.
+- RS-027-022: Number built not on the page; left blank.
+- RS-027-022: searched, none found: photo of the outside, interior
+- RS-027-022 (pictures): The drawing is a modern one by the uploader, not a railway drawing; its 12300 over buffers differs from the 12,500 mm of the 1944 car in the record.
+- RS-027-023: These are rebuilds: body new, running gear from older cars. Dates are rebuild dates.
+- RS-027-023: Survivors: only the two cars whose pages were opened are named.
+- RS-027-023: searched, none found: side, front, interior, drawing
+- RS-027-023 (pictures): Seen, not used: Schlierenwagen Spantenwagen Uebergang.jpg, which shows mainly the end of the other coach type.
+- RS-027-024: Seats, weight and speed are from the museum's data table for the car, which was rebuilt in 1958 and 1979; not proven as-built values.
+- RS-027-024: searched, none found: side, front, interior, drawing
+- RS-027-025: The Heide-Express page is for car 0003, which it has since sold.
+- RS-027-025: Rebuilds: frames came from two- and three-axle donor cars, bodies were new.
+- RS-027-025: 6,500 covers the whole programme including four-axle cars; 4,737 is the B3yg share.
+- RS-027-025: searched, none found: drawing
+- RS-027-025 (pictures): The page names the society as author but does not show that the uploader acted for it, so DO NOT USE.
+- RS-027-026: One record for the whole UIC-X family, using two museum cars as examples; total built not on the opened pages.
+- RS-027-026: Bodies built from 1960 were changed to meet new strength rules.
+- RS-027-026: searched, none found: front, drawing
+- RS-027-026 (pictures): Bm 234 is taken as a later second-class car of the m-Wagen family; not proved by the record, so confidence is medium.
+- RS-027-027: Data table is for a car modernised in 1977.
+- RS-027-027: The museum lists further cars of the 20-04 number group (021-9, 215-7) whose pages were not opened.
+- RS-027-027: searched, none found: side, front, interior, drawing
+- RS-027-028: The two weights are for different versions, both kept.
+- RS-027-028: The Rendsburg page says about 5,000 (rund 5000), the Vulkan-Eifel page over 5,000.
+- RS-027-028: searched, none found: interior, drawing
+- RS-027-028 (pictures): Not used: Silberling Innenraum2.JPG, because the first upload text and the present tag name different licenses.
+- RS-027-029: Number built is not on the opened pages; left blank.
+- RS-027-029: Current layout of 10 552 may differ from 1962.
+- RS-027-029: 22 dome places is a sum of the printed tables.
+- RS-027-029: searched, none found: interior, drawing
+- RS-027-030: searched, none found: interior, drawing
+- RS-027-030 (pictures): The page data gives no author, date or source, so DO NOT USE.
+- RS-027-031: In the Siemens table each value is followed by a footnote number with a bracket (54.1 then 1), and so on); values were read with those numbers removed.
+- RS-027-031: Wikipedia's infobox says 60 seven-car sets (420 cars) while its text says 469 ordered; the order figure is used and labelled as ordered.
+- RS-027-031: The new-generation railjet (nine-car, in service since 2024) is a different design and is not included; ÖBB lists 8 sets in December 2025.
+- RS-027-031: Data sheet read from a copy stored December 11, 2026.
+- RS-027-031: searched, none found: front, drawing
+- RS-027-031 (pictures): P01 wears advertising, not the usual paint.
+- RS-027-032: Year 2023 is from the article's date; its sentence prints only December 10.
+- RS-027-032: Order total differs between sources (33 in 2022-2023, 24 in the later ÖBB sheet); both kept.
+- RS-027-032: The ÖBB sheet's 206 m may include coupling details that are not explained; it is a train length, not a car length.
+- RS-027-032: searched, none found: front, full side, drawing
