@@ -7694,12 +7694,126 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Strainu, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Interiorul_trenului_regal.jpg>
   - Saved as: files/81-031-P2 (stories 81-031, 81-032)
+- **Ferrocarril Oeste de Buenos Aires Estación del Parque Christiano Junior.jpg**
+  - License: Public domain
+  - Rights holder: Christiano Junior
+  - Credit line: Christiano Junior, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarril_Oeste_de_Buenos_Aires_Estación_del_Parque_Christiano_Junior.jpg>
+  - Saved as: files/82-003-P1 (stories 82-003)
+- **Ferrocarriles Argentinos, La Porteña, Museo Enrique Udaondo.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Roberto Fiadone
+  - Credit line: Roberto Fiadone, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarriles_Argentinos,_La_Porteña,_Museo_Enrique_Udaondo.jpg>
+  - Saved as: files/82-003-P2 (stories 82-003)
+- **Estacion jeppener antigua.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_jeppener_antigua.jpg>
+  - Saved as: files/82-007-P1 (stories 82-007)
+- **Estación de Jeppener - Abril 2023 (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Hurfer
+  - Credit line: Hurfer, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_de_Jeppener_-_Abril_2023_(1).jpg>
+  - Saved as: files/82-007-P2 (stories 82-007)
+- **Estacion tandil locomotora 1915.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_tandil_locomotora_1915.jpg>
+  - Saved as: files/82-010-P1 (stories 82-010)
+- **Edificio de la estación de Tandil desde el sudoeste.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Dario Alpern
+  - Credit line: Dario Alpern, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Edificio_de_la_estación_de_Tandil_desde_el_sudoeste.jpg>
+  - Saved as: files/82-010-P2 (stories 82-010)
+- **Antigua estación Bahía Blanca Sud.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author, from William Rögind, Historia del Ferrocarril Sud
+  - Credit line: Unknown author, from William Rögind, Historia del Ferrocarril Sud, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Antigua_estación_Bahía_Blanca_Sud.jpg>
+  - Saved as: files/82-011-P1 (stories 82-011)
+- **Estacion mar del plata sud AGN.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author, Archivo General de la Nación Argentina
+  - Credit line: Unknown author, Archivo General de la Nación Argentina, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_mar_del_plata_sud_AGN.jpg>
+  - Saved as: files/82-012-P1 (stories 82-012)
+- **Estacion y laguna la picasa.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_y_laguna_la_picasa.jpg>
+  - Saved as: files/82-013-P1 (stories 82-013)
+- **El Ferrocarril Buenos Aires al Pacífico - Un tren mientras traslada a paso de hombre, no mas de 10 o 20 kph, a un numeroso grupo de personas, en las afueras de San Luis hacia 1920.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author, Archivo Histórico de San Luis
+  - Credit line: Unknown author, Archivo Histórico de San Luis, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:El_Ferrocarril_Buenos_Aires_al_Pacífico_-_Un_tren_mientras_traslada_a_paso_de_hombre,_no_mas_de_10_o_20_kph,_a_un_numeroso_grupo_de_personas,_en_las_afueras_de_San_Luis_hacia_1920.jpg>
+  - Saved as: files/82-013-P2 (stories 82-013)
+- **Mar del plata sud fachada.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mar_del_plata_sud_fachada.jpg>
+  - Saved as: files/82-020-P1 (stories 82-020)
+- **Mardelplata sud construccion.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mardelplata_sud_construccion.jpg>
+  - Saved as: files/82-020-P2 (stories 82-020)
+- **Mardelplata sud 1915.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mardelplata_sud_1915.jpg>
+  - Saved as: files/82-020-P3 (stories 82-020)
+- **20060128 - Estación de Retiro (Buenos Aires).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mr. Tickle
+  - Credit line: Mr. Tickle, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20060128_-_Estación_de_Retiro_(Buenos_Aires).jpg>
+  - Saved as: files/82-022-P1 (stories 82-022)
+- **Retiro Mitre Railway Station, Buenos Aires, Argentina (30917087295).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Los Paseos
+  - Credit line: Los Paseos, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Retiro_Mitre_Railway_Station,_Buenos_Aires,_Argentina_(30917087295).jpg>
+  - Saved as: files/82-022-P2 (stories 82-022)
+- **Estacion cordoba fcca 1890s.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_cordoba_fcca_1890s.jpg>
+  - Saved as: files/82-026-P1 (stories 82-026)
+- **Estacion cordoba fcca postal.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_cordoba_fcca_postal.jpg>
+  - Saved as: files/82-026-P2 (stories 82-026)
 - **Estación ferroviaria de Trelew locomotora.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Rmolfino
   - Credit line: Rmolfino, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_ferroviaria_de_Trelew_locomotora.jpg>
   - Saved as: files/82-028-P1 (stories 82-028)
+- **Ex Estaciòn Ferroviaria Trelew - Chubut.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Ivalú Henriquez
+  - Credit line: Ivalú Henriquez, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ex_Estaciòn_Ferroviaria_Trelew_-_Chubut.JPG>
+  - Saved as: files/82-030-P1 (stories 82-030)
+- **Ex Estación Trelew en 2015.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Gastón Cuello
+  - Credit line: Gastón Cuello, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ex_Estación_Trelew_en_2015.JPG>
+  - Saved as: files/82-030-P2 (stories 82-030)
 - **Estación Mar del Plata - tren saliendo.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Juan Enrique Gilardi
