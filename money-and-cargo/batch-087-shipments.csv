@@ -1,0 +1,14 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-087-001,Guatemala,,1946/47,,bananas for export (Bananos),389.9,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office."
+SHIP-087-002,Guatemala,,1950/51,,bananas for export (Bananos),206.6,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office. Another table (page 11) gives the same 206.6 for the IRCA line in 1951, but in thousands of short tons. The report blames hurricanes at the Tiquisate plantations for much of the fall in 1951."
+SHIP-087-003,Guatemala,,1946/47,,coffee for export (Café),59.6,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office."
+SHIP-087-004,Guatemala,,1950/51,,coffee for export (Café),68.4,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office."
+SHIP-087-005,Honduras,Tela Railroad Company,1947,,bananas (Banano),475,thousand tonnes,,,,,"United Fruit's railway, built mainly to take bananas from its plantations to the ports."
+SHIP-087-006,Honduras,Tela Railroad Company,1951,,bananas (Banano),403,thousand tonnes,,,,,"United Fruit's railway, built mainly to take bananas from its plantations to the ports."
+SHIP-087-007,Honduras,Standard Fruit and Steamship Company railway,1949,,coconuts (Cocos),3472,other: thousand coconuts,,,,,Coconuts hauled on the banana company's own line.
+SHIP-087-008,Honduras,Standard Fruit and Steamship Company railway,1949,,timber (Madera),1719,other: carloads,,,,,"Timber counted in carloads, not weight."
+SHIP-087-009,Nicaragua,Pacific Railway of Nicaragua (Ferrocarril del Pacifico),1948-49,,coffee (Café),7,other: thousand tons (as printed),,,,,Coffee is listed apart from other exports. The yearly column adds up to the printed total.
+SHIP-087-010,Nicaragua,Pacific Railway of Nicaragua (Ferrocarril del Pacifico),1949-50,,coffee (Café),20,other: thousand tons (as printed),,,,,Coffee is listed apart from other exports. The yearly column adds up to the printed total.
+SHIP-087-011,Panama,Panama Railroad,1947,,all freight (Carga),386,other: thousand short tons,,,,,All freight together. The report blames the fall on the good road beside the railroad between Panama City and Colón.
+SHIP-087-012,Panama,Panama Railroad,1951,,all freight (Carga),234,other: thousand short tons,,,,,All freight together. The report blames the fall on the good road beside the railroad between Panama City and Colón.
+SHIP-087-013,Panama,National Railway of Chiriquí (Ferrocarril Nacional de Chiriquí),1951,,all freight (carga),19800,other: tons (as printed),,,,,"Down from 48,000 tons in 1946. The line depended on the banana company it served."
