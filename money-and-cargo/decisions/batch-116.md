@@ -30,3 +30,9 @@
 
 ## Gaps
 - Nothing before 1905. No rows for Gambia, Somaliland or Eritrea. No fuel, rail or tie prices for the colonial years.
+
+## Check
+- All 96 records were read again on the scan. No figure changed and no record was removed. Quotes, one series name and three game notes were corrected; see batch-116-check.csv.
+
+## After the check
+- 96 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
