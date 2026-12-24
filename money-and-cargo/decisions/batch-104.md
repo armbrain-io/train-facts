@@ -10,8 +10,8 @@
 
 ## Choices
 
-- Money: the 1877 report and the 1898 book print only $ on the pages used, so the currency field says "$ (as printed)". The 1877 income table is in British pounds.
-- The 1898 book lumps freight with other income as "miscellaneous receipts" for the Central and the National, so freight income is left empty.
+- Money: the 1877 report and the 1898 book print only $ in the tables used (the other Central table, on page 196, is headed "Mexican currency"), so the currency field says "$ (as printed)". The 1877 income table is in British pounds.
+- The 1898 book lumps freight with other income as "miscellaneous receipts" for the Central and the National, so freight income is left empty. For the Central, the page before (196) prints another table with freight income and slightly different totals; the 1895 totals are 100,000 apart. Both totals are kept as facts and named in the summaries.
 - The wage tables move in very smooth steps between a few years with round figures, which looks like filled-in estimates. Only years with round figures were used. They are not railway wages. The second half of each table (pesos of 1900) was not used.
 - Station figures cover four railways together and full carloads only.
 - Railway charters printed in the US diplomatic report of January 1879 were read but not used: the maximum rates belong to contracts that Congress had not approved.
@@ -22,7 +22,7 @@
 - Mexican Central 1881 to 1895: every column and every row adds up.
 - Mexican Southern 1893 and 1894: every column adds up. Passenger and freight income are less than total income; the page does not explain the rest.
 - Mexican National 1873 to 1895: passengers, passenger income and tons add up. Miscellaneous and total receipts add up to 11,000 more than the printed totals. The 1890 row and the bottom line are each 10,000 out across. 1890 is not used.
-- Mexican Railway 1874: passengers plus freight give £460,515 10s 3d against a printed total of £469,515 10s 3d. The printed cost share (52.18 per cent) fits the printed total. The other two years add up. Passenger, mileage and tonnage tables add up. The fares by class add up to more than the passenger income printed above them; the class figures were not used.
+- Mexican Railway 1874: passengers plus freight give £460,515 10s 3d against a printed total of £469,515 10s 3d. The printed cost share (52.18 per cent) fits the printed total. The other two years add up. Passenger, mileage and tonnage tables add up. The fares by class add up to more than the passenger income printed above them; the class totals are kept as conflicting facts for 1875 and 1876.
 - 1941 yearbook: the 1941 station figures add up to the printed state figure for the maize, wheat, beans, sugar, coffee and ore rows used. For wheat to Monterrey, the printed Nuevo León stations add up.
 - Kansas City Southern de México: products add up to the printed totals in both years.
 
@@ -38,3 +38,6 @@
 ## Gaps
 
 - No fuel, tie, rail or repair costs, and no railway wages. No rows for the 1910s, 1920s or 1970s to 1990s.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
