@@ -1,12 +1,12 @@
 # Batch 111 - Argentina, thin decades (1880s, 1930s to 1950s, 1970s to 1999)
 
-- Main sources: three World Bank reports (August 30, 1957; March 14, 1979; April 11, 1997), a UN study by CEPAL (November 4, 1983), a working paper by the institute FIEL (December 2002), the fare annex of the 1999 Belgrano Norte contract, and one magazine note of 1931.
-- The World Bank covers carry old "restricted" or "official use" stamps and also the stamp "Public Disclosure Authorized". The CEPAL cover says "Distr. RESTRINGIDA" and has no release stamp, but CEPAL itself publishes it in its open library. The checker may want to look at that choice.
-- Money: "pesos ($)" where the FIEL tables print $; "pesos" for the 1974 to 1977 accounts, headed "Millions of Pesos" with no law named; US cents or dollars where the report prints them. The 1998 fare table prints no money sign, so currency is empty.
+- Main sources: three World Bank reports (August 30, 1957; March 14, 1979; April 11, 1997), a UN study by CEPAL (November 4, 1983), a working paper by the institute FIEL (December 2002), the fare annex of the 1999 Belgrano Norte contract. A magazine note of 1931 was removed in the check.
+- The World Bank covers carry old "restricted" or "official use" stamps and also the stamp "Public Disclosure Authorized". The CEPAL cover says "Distr. RESTRINGIDA" and has no release stamp, but CEPAL itself publishes it in its open library. Kept after the check; the cover marking is now written in source_type.
+- Money: "$ (as printed)" where the FIEL tables print only the $ sign; "pesos" for the 1974 to 1977 accounts, headed "Millions of Pesos" with no law named; US cents or dollars where the report prints them. The 1998 fare table prints no money sign, so currency is empty.
 - FA means Ferrocarriles Argentinos, the state railway. The quote for the full name comes from the CEPAL study, because the 1979 pages used print only "FA".
 - Net losses are printed without a sign; they are entered with a minus. "_words" was used only for those rows, the 1957 estimate and the 1998 fares (whose date is printed "16/01/98").
 - FARE-111-013 to 015: the build script does not know the sign ¢, so the table's context line was changed to one it accepts. The currency quotes themselves print US¢.
-- The country quote for the 1931 Great Southern row is a map headed "ARGENTINA RAILROADS" in the 1957 report, because the short note names only Buenos Aires. Its figures come from the archive's typed text, not from a zoomed scan. No closing date is printed, so year is empty.
+- Removed in the check: ACCT-111-037 (Buenos Aires Great Southern, 1931) and the 1930s game note. The magazine archive shows a "subscribers only" wall over the scan, so the figures could only be seen as typed machine text.
 
 ## Totals checked
 - 1999: six freight railways add up to 17,487,356 tons and 200,588,663 $. Every average rate was checked by division. The same ton-km figure (1,220,121,225) is printed for two railways; both fit.
@@ -31,4 +31,7 @@
 - archive.org advanced search with a long query: client error; no item was opened there.
 
 ## Gaps
-- Nothing for the 1880s, no wages by job and no everyday prices. The two sources that hold them would not open. The 1930s have one row.
+- Nothing for the 1880s, no wages by job and no everyday prices. The two sources that hold them would not open. The 1930s have no row after the check.
+
+## After the check
+- 104 records kept, 1 removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
