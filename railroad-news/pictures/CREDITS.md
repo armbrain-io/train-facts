@@ -5792,6 +5792,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hassankhan12345, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Multan_railway_station_-_1.jpg>
   - Saved as: files/58-017-P1 (stories 58-017)
+- **Kotri junction railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Fahads1982
+  - Credit line: Fahads1982, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kotri_junction_railway_station.jpg>
+  - Saved as: files/58-021-P1 (stories 58-021)
 - **Prayagraj Jn Railway Station.jpg**
   - License: CC0
   - Rights holder: Apurv013
@@ -5996,6 +6002,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: WillaMissionary, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:KolkataMetroOldCoaches.jpg>
   - Saved as: files/60-029-P2 (stories 60-029)
+- **Lahore Subway Train.jpg**
+  - License: Public domain
+  - Rights holder: Voice of America
+  - Credit line: Voice of America, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lahore_Subway_Train.jpg>
+  - Saved as: files/60-036-P1 (stories 60-036)
+- **Orangeline train Lahore.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: King Eliot
+  - Credit line: King Eliot, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Orangeline_train_Lahore.jpg>
+  - Saved as: files/60-036-P2 (stories 60-036)
+- **Orangeline Wahdat Road Station Lahore.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: King Eliot
+  - Credit line: King Eliot, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Orangeline_Wahdat_Road_Station_Lahore.jpg>
+  - Saved as: files/60-036-P3 (stories 60-036)
 - **Melbourne and Hobson's Bay Railway -- train at City Terminus (Samuel Thomas Gill) ca 1854.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6512,6 +6536,102 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Peter Bell, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tarcoola_South_Australia_2012.jpg>
   - Saved as: files/64-032-P2 (stories 64-032)
+- **NZR F Class No. 13 150th Anniversary on the Ferrymead Railway - October 2023 - 06.jpg**
+  - License: CC BY 2.0
+  - Rights holder: nzsteam
+  - Credit line: nzsteam, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NZR_F_Class_No._13_150th_Anniversary_on_the_Ferrymead_Railway_-_October_2023_-_06.jpg>
+  - Saved as: files/65-002-P1 (stories 65-002)
+- **Invercargill railway station 959.jpg**
+  - License: CC BY 2.0
+  - Rights holder: itravelNZ
+  - Credit line: itravelNZ, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Invercargill_railway_station_959.jpg>
+  - Saved as: files/65-004-P1 (stories 65-004)
+- **Lyttelton rail tunnel 01.JPG**
+  - License: CC BY 3.0
+  - Rights holder: Matthew25187
+  - Credit line: Matthew25187, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lyttelton_rail_tunnel_01.JPG>
+  - Saved as: files/65-008-P1 (stories 65-008)
+- **Port Chalmers railway station.jpg**
+  - License: Public domain
+  - Rights holder: Dunedin District Railway Engineer
+  - Credit line: Dunedin District Railway Engineer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Port_Chalmers_railway_station.jpg>
+  - Saved as: files/65-015-P1 (stories 65-015)
+- **Port Chalmers 1890s SLNSW FL1051480.jpg**
+  - License: Public domain
+  - Rights holder: Frank Arnold Coxhead (State Library of New South Wales)
+  - Credit line: Frank Arnold Coxhead (State Library of New South Wales), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Port_Chalmers_1890s_SLNSW_FL1051480.jpg>
+  - Saved as: files/65-015-P2 (stories 65-015)
+- **Onehunga Train Station 19th Century.jpg**
+  - License: Public domain
+  - Rights holder: F. C. Winzenberg
+  - Credit line: F. C. Winzenberg, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Onehunga_Train_Station_19th_Century.jpg>
+  - Saved as: files/65-018-P1 (stories 65-018)
+- **ADL 810 at Onehunga.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Alex Burgess
+  - Credit line: Alex Burgess, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ADL_810_at_Onehunga.jpg>
+  - Saved as: files/65-018-P2 (stories 65-018)
+- **Napier railway station before 1880.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Napier_railway_station_before_1880.jpg>
+  - Saved as: files/65-019-P1 (stories 65-019)
+- **NZ & Aus Railways 20.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: XPinger (Chris Sutton)
+  - Credit line: XPinger (Chris Sutton), CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NZ_&_Aus_Railways_20.jpg>
+  - Saved as: files/65-019-P2 (stories 65-019)
+- **Waipukurau railway station in 1909.jpg**
+  - License: Public domain
+  - Rights holder: Muir and Moodie
+  - Credit line: Muir and Moodie, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Waipukurau_railway_station_in_1909.jpg>
+  - Saved as: files/65-021-P1 (stories 65-021)
+- **Kopua viaduct 1910.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kopua_viaduct_1910.jpg>
+  - Saved as: files/65-024-P1 (stories 65-024)
+- **Siberia Rimutaka Incline 712366.jpg**
+  - License: Public domain
+  - Rights holder: Burton Brothers studio, Dunedin
+  - Credit line: Burton Brothers studio, Dunedin, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Siberia_Rimutaka_Incline_712366.jpg>
+  - Saved as: files/65-026-P1 (stories 65-026)
+- **Fell engine, Rimutaka Incline 195854.jpg**
+  - License: Public domain
+  - Rights holder: Burton Brothers studio, Dunedin
+  - Credit line: Burton Brothers studio, Dunedin, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fell_engine,_Rimutaka_Incline_195854.jpg>
+  - Saved as: files/65-026-P2 (stories 65-026)
+- **Fell Engine Museum - 2002-03-20.jpg**
+  - License: Public domain
+  - Rights holder: Voice of Clam
+  - Credit line: Voice of Clam, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fell_Engine_Museum_-_2002-03-20.jpg>
+  - Saved as: files/65-026-P3 (stories 65-026)
+- **The square outside the Invercargill Railway Station, 1925 ATLIB 315033.png**
+  - License: Public domain
+  - Rights holder: Albert Percy Godber (Alexander Turnbull Library)
+  - Credit line: Albert Percy Godber (Alexander Turnbull Library), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_square_outside_the_Invercargill_Railway_Station,_1925_ATLIB_315033.png>
+  - Saved as: files/65-028-P1 (stories 65-028)
+- **Looking south west at Invercargill Railway Station.jpg**
+  - License: CC BY 2.0
+  - Rights holder: T. Hann / Archives New Zealand
+  - Credit line: T. Hann / Archives New Zealand, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Looking_south_west_at_Invercargill_Railway_Station.jpg>
+  - Saved as: files/65-028-P2 (stories 65-028)
 - **Railway workers in front of the locomotive used for the 1901 royal visit ATLIB 141467.png**
   - License: Public domain
   - Rights holder: None (public domain)
