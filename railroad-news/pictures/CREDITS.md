@@ -3284,18 +3284,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Michael Hicks, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Borealis_at_St._Paul_Union_Depot,_May_2024.jpg>
   - Saved as: files/26-038-P3 (stories 26-038)
+- **MichiganCentral2024.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Coreyfein01
+  - Credit line: Coreyfein01, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:MichiganCentral2024.jpg>
+  - Saved as: files/26-039-P1 (stories 26-039)
 - **4014 meredith - September 2024.jpg**
   - License: CC BY 2.0
   - Rights holder: Mark Loewe
   - Credit line: Mark Loewe, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:4014_meredith_-_September_2024.jpg>
   - Saved as: files/26-040-P1 (stories 26-040, 26-041)
+- **East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg**
+  - License: Public domain
+  - Rights holder: Andrew J. Russell; restoration by Adam Cuerden (Yale University Libraries)
+  - Credit line: Andrew J. Russell; restoration by Adam Cuerden (Yale University Libraries), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg>
+  - Saved as: files/27-001-P1 (stories 27-001)
+- **60-lb Welsh Pear Rail SVRR 1856.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Centpacrr (The Cooper Collection of U.S. Railroadiana)
+  - Credit line: Centpacrr (The Cooper Collection of U.S. Railroadiana), CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:60-lb_Welsh_Pear_Rail_SVRR_1856.jpg>
+  - Saved as: files/27-007-P1 (stories 27-007)
+- **Cascades portage railway, Tooth Rock Bridge, 1867 (Watkins stereograph 1297).JPG**
+  - License: Public domain
+  - Rights holder: Carleton Watkins
+  - Credit line: Carleton Watkins, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cascades_portage_railway,_Tooth_Rock_Bridge,_1867_(Watkins_stereograph_1297).JPG>
+  - Saved as: files/27-013-P1 (stories 27-013)
+- **The Levee and Central Pacific Railroad, Freight Trains, Sacramento - People resting LCCN2002723145.tif**
+  - License: Public domain
+  - Rights holder: Lawrence & Houseworth, publisher (Library of Congress)
+  - Credit line: Lawrence & Houseworth, publisher (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Levee_and_Central_Pacific_Railroad,_Freight_Trains,_Sacramento_-_People_resting_LCCN2002723145.tif>
+  - Saved as: files/27-030-P1 (stories 27-030, 27-056)
 - **Officers Circle (Fort Douglas, Utah) - 23 August 2012.JPG**
   - License: CC0 1.0
   - Rights holder: Mangoman88 (rights waived)
   - Credit line: Mangoman88, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Officers_Circle_(Fort_Douglas,_Utah)_-_23_August_2012.JPG>
   - Saved as: files/28-029-P1 (stories 28-029)
+- **Flickr - …trialsanderrors - Saltair Pavilion, Great Salt Lake, Utah, 1901.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Detroit Photographic Co.; scan by trialsanderrors (Library of Congress)
+  - Credit line: Detroit Photographic Co.; scan by trialsanderrors (Library of Congress), CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flickr_-_…trialsanderrors_-_Saltair_Pavilion,_Great_Salt_Lake,_Utah,_1901.jpg>
+  - Saved as: files/28-038-P1 (stories 28-038)
 - **S G Hughes - Travelling on the Liverpool - Manchester Railway, A Train of the First Class Carriages, with the Ma - B1993.30.129 - Yale Center for British Art.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0); held by Yale Center for British Art
@@ -3848,6 +3884,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Illustrated London News, 6 January 1844, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dalkey_Atmospheric_Railway.jpeg>
   - Saved as: files/37-012-P1 (stories 37-012, 37-013)
+- **Lisburn Railway Station - geograph.org.uk - 53988.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Brian Shaw
+  - Credit line: Brian Shaw, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lisburn_Railway_Station_-_geograph.org.uk_-_53988.jpg>
+  - Saved as: files/37-017-P1 (stories 37-017)
 - **Malahide Railway Station (6902203440).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: William Murphy
@@ -3937,7 +3979,19 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Herbert Ortner
   - Credit line: Herbert Ortner, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:WCR_Slieve_Callan_at_Moyasta.jpg>
-  - Saved as: files/38-004-P1 (stories 38-004, 38-009)
+  - Saved as: files/38-004-P1 (stories 38-004, 38-006, 38-009)
+- **West Clare steam engine on plinth in Ennis.jpg**
+  - License: CC BY 2.0
+  - Rights holder: desomurchu archive gallery
+  - Credit line: desomurchu archive gallery, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:West_Clare_steam_engine_on_plinth_in_Ennis.jpg>
+  - Saved as: files/38-005-P1 (stories 38-005)
+- **WCR Moyasta station.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Herbert Ortner
+  - Credit line: Herbert Ortner, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:WCR_Moyasta_station.jpg>
+  - Saved as: files/38-006-P1 (stories 38-006)
 - **Remains of railway viaduct over the Owencarrow River - geograph.org.uk - 513087.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ian Mitchell
@@ -3986,6 +4040,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Sarah777 at English Wikipedia, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Waterford_Station,_Ireland.jpg>
   - Saved as: files/38-030-P1 (stories 38-030)
+- **Tralee and Dingle Light Railway 5 at Blennerville - May 1994 - geograph.org.uk - 6745779.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Jeff Buck
+  - Credit line: Jeff Buck, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tralee_and_Dingle_Light_Railway_5_at_Blennerville_-_May_1994_-_geograph.org.uk_-_6745779.jpg>
+  - Saved as: files/38-036-P1 (stories 38-036)
+- **TDLR 5.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Manfred Kopka
+  - Credit line: Manfred Kopka, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TDLR_5.jpg>
+  - Saved as: files/38-036-P2 (stories 38-036)
 - **The Loop Line, Dublin - geograph.org.uk - 1093425.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Albert Bridge
