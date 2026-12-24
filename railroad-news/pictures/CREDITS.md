@@ -3392,6 +3392,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: K Ltd (postcard), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Steventon_railway_station_(postcard).jpg>
   - Saved as: files/32-002-P1 (stories 32-002)
+- **Maryport station with train, 1974 (geograph 5395303).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Walter Dendy
+  - Credit line: Walter Dendy, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maryport_station_with_train,_1974_(geograph_5395303).jpg>
+  - Saved as: files/32-003-P1 (stories 32-003)
 - **Sonning Cutting - geograph.org.uk - 763808.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Andrew Smith
@@ -3422,6 +3428,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (Illustrated London News, 1854), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Station_in_1854_–_Illustrated_London_News.jpg>
   - Saved as: files/33-005-P1 (stories 33-005)
+- **London Victoria Station (8103884565).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Elliott Brown
+  - Credit line: Elliott Brown, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:London_Victoria_Station_(8103884565).jpg>
+  - Saved as: files/33-018-P1 (stories 33-018)
 - **Clayton Tunnel, West Sussex, England - May 2012.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: David Iliff
@@ -3434,6 +3446,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Archives New Zealand, ABIN W3337 Box 252, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:People_in_open_Railway_Carriages_c.1870%27s_(10468243435).jpg>
   - Saved as: files/33-022-P1 (stories 33-022)
+- **London Victoria Station (8103910262).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Elliott Brown
+  - Credit line: Elliott Brown, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:London_Victoria_Station_(8103910262).jpg>
+  - Saved as: files/33-023-P1 (stories 33-023)
+- **King's Cross Metropolitan Railway Station, Interior, 1862.png**
+  - License: Public domain
+  - Rights holder: Unknown author (The Illustrated London News, 27 December 1862)
+  - Credit line: Unknown author (The Illustrated London News, 27 December 1862), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:King's_Cross_Metropolitan_Railway_Station,_Interior,_1862.png>
+  - Saved as: files/33-025-P1 (stories 33-025)
+- **Baker Street tube station, 1862.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (The Illustrated London News, 27 December 1862)
+  - Credit line: Unknown author (The Illustrated London News, 27 December 1862), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Baker_Street_tube_station,_1862.jpg>
+  - Saved as: files/33-025-P2 (stories 33-025)
 - **St Blazey station circa 1877.jpg**
   - License: Public domain
   - Rights holder: Unknown author (Geof Sheppard Collection)
@@ -3458,6 +3488,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Garry Cornes, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_railway_tracks_at_the_approach_to_Glasgow_Central_Train_Station_(geograph_4936583).jpg>
   - Saved as: files/34-007-P1 (stories 34-007)
+- **Mersey Railway opening illustration.jpg**
+  - License: Public domain
+  - Rights holder: The Illustrated London News, 30 January 1886
+  - Credit line: The Illustrated London News, 30 January 1886, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mersey_Railway_opening_illustration.jpg>
+  - Saved as: files/34-012-P1 (stories 34-012)
+- **Mersey Railway Tunnel - James Street station.png**
+  - License: Public domain
+  - Rights holder: Thomas Raffles Davison
+  - Credit line: Thomas Raffles Davison, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mersey_Railway_Tunnel_-_James_Street_station.png>
+  - Saved as: files/34-012-P2 (stories 34-012)
 - **Pembroke Dock - Paddington express pounding up out of the Severn Tunnel at Pilning (High Level) - geograph.org.uk - 2444752.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
@@ -3488,6 +3530,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: DD (geograph.org.uk), CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Early_Morning_Mist_at_Luffness_Mains_-_geograph.org.uk_-_199940.jpg>
   - Saved as: files/34-024-P2 (stories 34-024)
+- **BaldwinLocomotiveLyn.jpg**
+  - License: Public domain
+  - Rights holder: Baldwin Locomotive Works
+  - Credit line: Baldwin Locomotive Works, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BaldwinLocomotiveLyn.jpg>
+  - Saved as: files/34-025-P1 (stories 34-025)
+- **Woody Bay - Devon (46806854732).jpg**
+  - License: CC BY 2.0
+  - Rights holder: James Johnstone
+  - Credit line: James Johnstone, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Woody_Bay_-_Devon_(46806854732).jpg>
+  - Saved as: files/34-025-P2 (stories 34-025)
+- **W&C Shield work.jpg**
+  - License: Public domain
+  - Rights holder: James C. Cole (The Engineer, 26 July 1895)
+  - Credit line: James C. Cole (The Engineer, 26 July 1895), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:W&C_Shield_work.jpg>
+  - Saved as: files/34-026-P1 (stories 34-026)
+- **Waterloo and City Railway Shunting Locomotive (1899).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (The Electrical Review, 29 December 1899)
+  - Credit line: Unknown author (The Electrical Review, 29 December 1899), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Waterloo_and_City_Railway_Shunting_Locomotive_(1899).jpg>
+  - Saved as: files/34-026-P2 (stories 34-026)
+- **George's Dock 1897.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Liverpool Record Office)
+  - Credit line: Unknown author (Liverpool Record Office), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:George's_Dock_1897.jpg>
+  - Saved as: files/34-037-P1 (stories 34-037)
+- **Seaforth Sands railway station 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dr Neil Clifton
+  - Credit line: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Seaforth_Sands_railway_station_1.jpg>
+  - Saved as: files/34-037-P2 (stories 34-037)
 - **Nottingham Victoria Station 2.jpg**
   - License: Public domain
   - Rights holder: Valentines Series
@@ -3542,6 +3620,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Alan Murray-Rust, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Festiniog_Railway_–_Portmadoc_Harbour_station_–_1965_-_geograph.org.uk_-_6512151.jpg>
   - Saved as: files/36-005-P1 (stories 36-005)
+- **Leeds Middleton railway - geograph.org.uk - 1018389.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: philld
+  - Credit line: philld, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Leeds_Middleton_railway_-_geograph.org.uk_-_1018389.jpg>
+  - Saved as: files/36-009-P1 (stories 36-009)
 - **Sheffield Park Station Bluebell Railway 22-10-2010.jpg**
   - License: CC BY 2.0
   - Rights holder: Karen Roe
@@ -3554,6 +3638,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Philip Talmage, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sheffield_Park_Station_on_the_Bluebell_Line,_BN8_-_geograph.org.uk_-_61510.jpg>
   - Saved as: files/36-010-P2 (stories 36-010)
+- **Walthamstow Central stn Victoria line look north.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Sunil060902
+  - Credit line: Sunil060902, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Walthamstow_Central_stn_Victoria_line_look_north.JPG>
+  - Saved as: files/36-024-P1 (stories 36-024)
 - **Euston Station London - geograph.org.uk - 1309275.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Richard Rogerson
@@ -3578,6 +3668,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tyw7, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rolls_Royce_Railway_station.jpg>
   - Saved as: files/36-027-P2 (stories 36-027)
+- **A change of name at Trafalgar Square - geograph.org.uk - 1538982.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dr Neil Clifton
+  - Credit line: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_change_of_name_at_Trafalgar_Square_-_geograph.org.uk_-_1538982.jpg>
+  - Saved as: files/36-030-P1 (stories 36-030)
+- **Hidden London- Jubilee Line, Platform 3.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Jon Curnow
+  - Credit line: Jon Curnow, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hidden_London-_Jubilee_Line,_Platform_3.jpg>
+  - Saved as: files/36-030-P2 (stories 36-030)
 - **DLR at Poplar, 1987 - geograph.org.uk - 3107202.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Malc McDonald
