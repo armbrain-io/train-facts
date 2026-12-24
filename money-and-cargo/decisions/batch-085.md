@@ -44,3 +44,6 @@
 - The page fetcher opens the World Bank, German and Parliament pages, and the archive.org records and searches. It got a server error on the one single archive.org page image tried; those images were read in the browser.
 - The German PDFs load slowly in the browser: open the page, then take a second screenshot.
 - Run the wrapper, not `tools/build.py` alone, if the batch has to be rebuilt before the check.
+
+## After the check
+- 115 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
