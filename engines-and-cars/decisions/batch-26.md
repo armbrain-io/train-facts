@@ -1,0 +1,144 @@
+
+## Checking (2026-12-24 15:49 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-26-check.csv. No record was removed.
+
+## Calls and gaps by record
+
+- RS-026-001: Museum page prints 'Gleisstrommotor', a misprint for Gleichstrommotor (direct-current motor); its text elsewhere says Gleichstrommotor.
+- RS-026-001: survivors_today left blank: the page is the museum's object record (inventory no. 3720) but no current-display sentence was captured.
+- RS-026-001: Fare (10 pfennig) comes from the museum page: 'zum Fahrtpreis von 10 Pfennig.'
+- RS-026-001: The de.wikisource.org page of a period article on the line could not be fetched (not found).
+- RS-026-001: searched, none found: front, cab, drawing
+- RS-026-001 (pictures): Rejected Siemens electro locomotive (1879).jpg: page dates it 2018 but it looks like an old slide with a uniformed man in front, so authorship is not clear.
+- RS-026-002: first_built is the year of the first trial run (25 August 1882); no separate building date found.
+- RS-026-002: Supply voltage is left blank: a mirror of the Wikipedia article gives 80-90 V at the contact carriage, but the cited Wikipedia copy did not show it.
+- RS-026-002: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-002: Checker: a second, more powerful electric locomotive joined the mine in 1891 (same Wikipedia article); this record is the 1882 engine only.
+- RS-026-002: searched, none found: front, cab, drawing
+- RS-026-002 (pictures): The page says very little of the 1882 engine was left after the 1892 rebuild; do not treat this as the 1882 look.
+- RS-026-003: The museum also lists Siemens-Schuckertwerke (Berlin) among the makers without explaining its part; left out of the maker field.
+- RS-026-003: railroad left blank: the record names no mine.
+- RS-026-003: Holding museum's name was not captured from the record; checker may add it.
+- RS-026-003: Checker: the holder is the Deutsches Bergbau-Museum Bochum (inv. 030090191001). The record also lists Zeche Marianne (Wattenscheid) and Zeche Vereinigte Engelsburg (Bochum) as places and 1902-1930 as a time reference, without saying what they mean, so railroad stays blank.
+- RS-026-003: searched, none found: side, front, cab, drawing
+- RS-026-003 (pictures): No Commons picture found that is captioned as this AEG/UEG overhead-wire type; other mine engines were not used.
+- RS-026-004: Sources disagree on the end of service: the DB Museum page says regular service until 1997; Wikipedia says E 69 02 and 03 were withdrawn 29 June 1982. Both kept.
+- RS-026-004: The five differ in detail: length, power and speed are for E 69 02 only.
+- RS-026-004: mixed-traffic tag: Wikipedia says LAG 5 was bought for heavy goods trains and the class later worked specials.
+- RS-026-004: searched, none found: side, cab, drawing
+- RS-026-005: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-005: Museum records (berlin.museum-digital 111855) confirm E 71 28 in the Berlin museum in 1989 but give no figures; the Dresden record 113465 returned an error.
+- RS-026-005: The article gives no original top speed, only the one after regearing.
+- RS-026-005: searched, none found: side, front, cab, drawing
+- RS-026-006: The society's own page says that references disagree on continuous power and starting effort; all values kept.
+- RS-026-006: Shapes of table cells on the society page are quoted as cell text only.
+- RS-026-006: searched, none found: side, front, cab, drawing
+- RS-026-006 (pictures): The page credits the photo to Steffen Mokosch, uploaded first by Steffen M.; it does not state that they are the same person, so DO NOT USE (same rule as Weimar 242 151.JPG).
+- RS-026-007: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-007: The three sub-types are filed together as one class because the railway numbered them in one class; figures shown are those printed for the E 91.0/E 91.8, and the page prints the same speed and power for E 91.9.
+- RS-026-007: searched, none found: side, front, cab, drawing
+- RS-026-007 (pictures): Black-and-white picture, so no color given.
+- RS-026-008: The drive (Buchli) in the summary is from the Transmission cell on Wikipedia: 'Buchli drive'.
+- RS-026-008: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-008: searched, none found: side, front, cab, drawing
+- RS-026-008 (pictures): File name of P02 says 08.05.1985, the page date 8 October 1985; only the year is used.
+- RS-026-009: The museum page describes one engine (21534, 1925); class counts come from Wikipedia.
+- RS-026-009: The museum page prints power in German style (2.991 HP / 2.200 kW), read as thousands.
+- RS-026-009: searched, none found: front, cab, drawing
+- RS-026-010: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-010: Length, weight and gauge left blank: not in the text the article copy returned.
+- RS-026-010: 2760 kW is a test figure, not a rating.
+- RS-026-010: Return to work in the summary is from: 'wurden 1959 die drei Lokomotiven E 95 01 bis 03 aufgearbeitet' (same article).
+- RS-026-010: searched, none found: side, front, cab, drawing
+- RS-026-011: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-011: Makers of the mechanical part were not in the text returned.
+- RS-026-011: Drive detail in the summary is from: 'Die Kraftübertragung erfolgte durch AEG-Kleinow-Federtopfantriebe.' (same article).
+- RS-026-011: searched, none found: side, front, cab, drawing
+- RS-026-012: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-012: Weight, length, power and wheel code left blank: not in the text the article copy returned.
+- RS-026-012: replaced_by left blank: the article only says that one engine (E 04 23) gave way to an E 11 in 1966.
+- RS-026-012: searched, none found: side, front, cab, drawing
+- RS-026-013: Counts disagree: English Wikipedia 176 originals plus 13 replicas and rebuilds; German Wikipedia says 174 in its text and 187 in its box. All but the 187 kept as facts.
+- RS-026-013: E 44.5 (nine shorter engines, 1931-35, AEG/BMAG) is a separate type and is not described here; the preserved total of 21 includes two of them.
+- RS-026-013: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-013: searched, none found: side, front, cab, drawing
+- RS-026-014: Load figures disagree: 700 t at 140 km/h (Deutsches Technikmuseum) and 935 t at 140 km/h on the level (Wikipedia). Both kept.
+- RS-026-014: The DB Museum Koblenz page has placeholder text in some cells (maker 'Lorem Ipsum', travel speed 35 km/h): only its German running text was used.
+- RS-026-014: The 63 total: 53 to 1939, 8 for Austria (E 18 201-208) and 2 in 1954-55.
+- RS-026-014: searched, none found: side, front, cab, drawing
+- RS-026-015: last_built left blank: English Wikipedia gives 1938 for all four, while German Wikipedia says the second pair was ordered in 1939 ('Sie bestellte 1937 bei der AEG und 1939 bei Siemens-Schuckert (SSW)/Henschel').
+- RS-026-015: Museum record berlin.museum-digital 112076 returned an error page.
+- RS-026-015: Wikipedia used where no maker, museum or operator page with the figure was found.
+- RS-026-015: searched, none found: side, front, cab, drawing
+- RS-026-016: Wartime count differs by one: 145 (Bahnwelt museum) and 146 (Wikipedia). Both kept.
+- RS-026-016: The DB Museum page is titled 194 581 though its address says e-94-281; its data are for the engine on show, built 1956.
+- RS-026-016: The later 194.5 engines are faster and more powerful, so figures are labelled by engine.
+- RS-026-016: searched, none found: side, front, cab, drawing
+- RS-026-017: Trial engines (E 10.0) and series engines kept in one record; figures are marked as trial or series.
+- RS-026-017: The E 10.12, 113, 114 and 115 variants are not separate records.
+- RS-026-017: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-017: searched, none found: side, front, cab, drawing
+- RS-026-018: Power figures disagree (2,828 kW museum, 3,700 kW Wikipedia); both kept, neither page states the rating basis.
+- RS-026-018: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-018: searched, none found: side, cab, drawing
+- RS-026-019: Weight and power differ slightly between museum and Wikipedia; both kept.
+- RS-026-019: The museum English page translates the nickname as "squib"; Wikipedia gives Knallfrosch (firecracker).
+- RS-026-019: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-019: searched, none found: side, front, cab, drawing
+- RS-026-020: Only Wikipedia was opened for this class; no museum page with its data was found in searches.
+- RS-026-020: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-020: searched, none found: side, front, cab, drawing
+- RS-026-021: Trial engines (E 03) and series engines (103.1) kept in one record, figures marked.
+- RS-026-021: The Bahnwelt page contradicts itself on when 103 101 retired (2002 in the table, 2012 in the text), so that date is not used.
+- RS-026-021: The DB emergency sheet for class 103 (status 02/2025) gives an aluminium alloy body with 4 mm side walls and roof, useful for build notes.
+- RS-026-021: Speed runs above 200 km/h left out: no page giving them was opened.
+- RS-026-021: searched, none found: side, front, cab, drawing
+- RS-026-022: The Staßfurt museum page describes a TT model of an E 11; only its sentences on the real class are used.
+- RS-026-022: The DB Museum page lists E 11 001 under Nuremberg; Wikipedia shows it at Halle in 2019. Site not stated in the record.
+- RS-026-022: The museum page says the livery was dark green, and later Bordeaux red with cream stripes.
+- RS-026-022: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-022: searched, none found: side, front, cab, drawing
+- RS-026-023: Only Wikipedia was opened for this class. Its train duties are left blank because the page read did not state them.
+- RS-026-023: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-023: searched, none found: side, front, cab, drawing
+- RS-026-023 (pictures): Weimar 242 151.JPG: the page does not show that the uploader is the photographer, so DO NOT USE.
+- RS-026-023 (pictures): Rejected DR 242 002.jpg: it shows a six-axle diesel that carried the same class number later.
+- RS-026-024: Only Wikipedia was opened for this class; the Railpool fleet page redirected and was not read.
+- RS-026-024: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-024: searched, none found: side, front, cab, drawing
+- RS-026-025: Technical figures are those of trial engine 120 003 as printed by its museum; Wikipedia gives the same length, weight, power and speed for the class.
+- RS-026-025: "Ausgburg" is a misprint on the page and is kept in the quote.
+- RS-026-025: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-025: searched, none found: front, cab, drawing
+- RS-026-026: Only Wikipedia was opened for this class. Its infobox also shows a design speed of 220 km/h, left out because the wording could not be confirmed as literal.
+- RS-026-026: The year the DM 5.6 million price applies to is not stated in the text read.
+- RS-026-026: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-026: searched, none found: side, front, cab, drawing
+- RS-026-027: Wikipedia gives a build start of 1977 and a text figure of 270; Bahn-Report gives a pre-series from 1974, first series from 1976 and numbers up to 250 273. Bahn-Report dates used.
+- RS-026-027: The 2002 date for the 40 withdrawals and the MEG link come from the text around the quoted words in the Bahn-Report sample.
+- RS-026-027: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-027: searched, none found: side, cab, drawing
+- RS-026-028: Only Wikipedia was opened for this class. It gives both 646 (total) and 636 (DR fleet) without explaining the gap; both kept.
+- RS-026-028: The faster DR 212 / DB 112 is treated as a separate type and not covered.
+- RS-026-028: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-028: searched, none found: side, front, cab, drawing
+- RS-026-029: Wikipedia says some were built for broad gauge for export; the German engines were standard gauge.
+- RS-026-029: The LMBV report mentions 1,500 V for standard-gauge engines at one site without naming the type, so voltage is left out.
+- RS-026-029: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-029: searched, none found: front, cab, drawing
+- RS-026-030: Dimensions, weight and power are from the leasing company Akiem for engines built in 2009, not a DB sheet; marked so.
+- RS-026-030: The Akiem sheet gives a clearance gauge, not a track gauge, so track gauge is left blank.
+- RS-026-030: Engines built for other owners are not counted.
+- RS-026-030: Wikipedia used only for facts not found on museum, maker or operator pages; the copies read were stored on 2026-12-21.
+- RS-026-030: searched, none found: front, cab, drawing
+- RS-026-031: An electro-diesel; kind set to electric because it is filed with electrics.
+- RS-026-031: First-built year left blank: the maker's sheet gives 2020 as commissioning year (confirmed by the checker), which is not a build date.
+- RS-026-031: Class number 159 is supported by Railvolution (engines 159 001 and 159 002).
+- RS-026-031: Weight and length are not on the HVLE sheet; the general EURODUAL sheet is a lead.
+- RS-026-031: searched, none found: front, cab, drawing
+- RS-026-032: An electro-diesel; kind set to electric because it is filed with electrics.
+- RS-026-032: Electric power differs between the brochure (up to 2,400 kW) and the 2020 press release (2,000 kW); both kept.
+- RS-026-032: First-built year left blank: the pages opened give the approval date (29 October 2020), not the build date.
+- RS-026-032: Figures are for the standard Vectron Dual Mode unless marked light version (Siemens light data sheet, opened by the checker). Railcolor News ties number series 249 to the light version for DB Cargo; 248 comes from search listings only.
+- RS-026-032: searched, none found: side, front, cab, drawing
