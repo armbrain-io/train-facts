@@ -17,7 +17,7 @@
 - 1925 and 1926 income by kind adds up to the printed totals (162,668,000 and 163,389,000).
 - Income and costs per kilometer for 1921 to 1926 divide out to the same route length in all three tables.
 - 1967: both tables add up.
-- 1925 to 1926 coal: the price drop (2.44) times 731,000 tons is 1,783,640, but 1,711,000 is printed. The price of 12.17 for 1925 may be a misprint. Kept as printed and said in the summary.
+- 1925 to 1926 coal: the price drop (2.44) times 731,000 tons is 1,783,640, but 1,711,000 is printed. The price of 12.17 for 1925 may be a misprint. Kept as printed and said in the summary. The same journal printed 11.33 for 1925 on 1 September 1926, for coal used to pull trains; both figures are kept.
 
 ## Sites skipped
 
@@ -28,3 +28,6 @@
 
 - 1900s: only total tons for 1906. 1940s: nothing. 1930s: one fare.
 - No shipments by product in tons, no named jobs with pay outside 1922, no everyday prices.
+
+## After the check
+- 102 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
