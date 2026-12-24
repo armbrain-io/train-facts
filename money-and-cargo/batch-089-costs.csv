@@ -1,0 +1,13 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-089-001,Ethiopia,,1958,fuel,Heizöl und Dieselkraftstoff (fuel oil and diesel fuel),2.10,Ethiopian dollars (äth$),other: 5 liters,"Wholesale price of imported fuel in Addis Ababa, 1958."
+COST-089-002,Ethiopia,,1964,fuel,Heizöl und Dieselkraftstoff (fuel oil and diesel fuel),1.95,Ethiopian dollars (äth$),other: 5 liters,"Wholesale price of imported fuel in Addis Ababa, 1964."
+COST-089-003,Ethiopia,,1958,fuel,Motorenbenzin (motor petrol),2.45,Ethiopian dollars (äth$),other: 5 liters,"Wholesale price of imported fuel in Addis Ababa, 1958."
+COST-089-004,Ethiopia,,1957,everyday price,Weizenmehl (wheat flour),0.50,Ethiopian dollars (äth$),kilogram,"Shop price in Addis Ababa, 1957."
+COST-089-005,Ethiopia,,1957,everyday price,Rindfleisch ohne Knochen (beef without bone),1.15,Ethiopian dollars (äth$),kilogram,"Shop price in Addis Ababa, 1957."
+COST-089-006,Madagascar,,1965,fuel,Benzin (petrol),47.43,FMG,liter,"Shop price in the capital, Tananarive, 1965."
+COST-089-007,Madagascar,,1971,fuel,Benzin (petrol),51.44,FMG,liter,"Shop price in the capital, Tananarive, 1971."
+COST-089-008,Madagascar,,1965,everyday price,Leuchtöl (lamp oil),31,FMG,liter,"Shop price in the capital, Tananarive, 1965."
+COST-089-009,Madagascar,,1965,everyday price,Zucker (sugar),65,FMG,kilogram,"Shop price in the capital, Tananarive, 1965."
+COST-089-010,Kenya,,1954,everyday price,"bread, white",0.60,shillings and cents (Sh. cts.),pound,Average shop price in Nairobi at the end of December 1954. It went up to 65 cents in January 1955.
+COST-089-011,Kenya,,1954,everyday price,sugar,0.58,shillings and cents (Sh. cts.),pound,Average shop price in Nairobi at the end of December 1954. A year before it was 53 cents.
+COST-089-012,Kenya,,1954,fuel,petrol,3.23,shillings and cents (Sh. cts.),gallon,Average shop price in Nairobi at the end of December 1954. A year before it was 3 shillings 18 cents.
