@@ -1,0 +1,113 @@
+id,field,old value,new value,reason
+194-036,record,kept,removed,"page gives only 'winter of 1911/1912', so the year would be a guess"
+194-001,headline_ideas,"Mountain Cars Make Way for Buses (new); Rail Fans Ride the Hill Once More (new); Good Night, Route 65 (new)",Mountain Cars Make Way for Buses (new); Rail Fans Ride the Hill Once More (new); Buses Take Over at Dawn (new),65 is the bus that replaced the cars
+194-001,record,,added quote for event_date,supporting words found on recheck
+194-002,summary,"The last electric interurban cars in the province ran at Quebec City, and a big Canadian Pacific steam engine brought enthusiasts down for the day.","The electric interurban at Quebec ran its last day of service, and enthusiasts came from Montreal by a Canadian Pacific steam train to ride the last trip.",'last in the province' not on the page
+194-002,railroad,Canadian National Railways,,operator not on the page
+194-002,fact railroad,Canadian National Railways,,operator not on the page
+194-002,headline_ideas,Quebec Loses Its Last Interurban (new); Steam Comes to the Trolley's Funeral (new); Engine 2816 Pays Its Respects (new),Quebec Loses Its Electric Interurban (new); Steam Comes to the Trolley's Funeral (new); Engine 2816 Pays Its Respects (new),'last' claim unclear
+194-003,summary,"The Great Northern Railway built an electric tram line over the Hill of Howth to join its stations on either side, with eight big open-topped cars.","The Great Northern Railway built a tram line over the Hill of Howth to join its stations on either side, with eight big open-topped cars.",'electric' not on the page
+194-003,headline_ideas,"Over the Hill by Electric Car (new); Trams Climb the Head of Howth (new); Best View in Dublin, Open Top (new)","Over the Hill by Tram (new); Trams Climb the Head of Howth (new); Best View in Dublin, Open Top (new)",'electric' not on the page
+194-005,summary,"After beating the Caledonian Railway in Parliament, the North British began its line through the empty Border hills. The chairman's wife, Mrs. Hodgson, cut the first sod at Hawick with a silver-plated spade.","After winning in Parliament, the North British began its new line through the Border hills. Mrs. Hodgson, wife of the company's chairman, cut the first sod at Hawick with a silver-plated spade.",Caledonian not on the page
+194-005,record,,added quote for people_named,supporting words found on recheck
+194-007,record,,added quote for what happened,supporting words found on recheck
+194-007,headline_ideas,"Over the Border by Rail (new); First Train an Hour Late, Nobody Minds (new); Hawick Meets Carlisle (new)",Over the Border by Rail (new); First Train an Hour Late (new); Hawick Meets Carlisle (new),'nobody minds' invented
+194-008,summary,"Villagers led by their minister, the Reverend Brydon Maybon, sat down on the level crossing at Newcastleton and stopped the last night sleeper from Edinburgh for hours. It was the final train on the Waverley line, and the Borders would be left without a railway.","Villagers led by their minister, the Reverend Brydon Maybon, sat down on the level crossing at Newcastleton and held up the night sleeper from Edinburgh, the final train on the line, which ran several hours late.",'Borders without a railway' not on the page
+194-008,how_it_ended,The train got through some hours late and the line closed.,The train ran several hours late.,wording of the page
+194-008,what_was_known_that_day,The government approved the closing in July 1968.,,July 1968 approval not confirmed
+194-008,what_came_out_later,Two days later British Rail lifted a piece of track for the cameras. Part of the line to Galashiels and Tweedbank reopened in 2015.,Two days later British Rail lifted a piece of track for the media.,2015 reopening not on the page
+194-008,record,,added quote for what happened,supporting words found on recheck
+194-010,what_came_out_later,The same engine went to Margate in 1920 and came home to Rhyl in 2014.,"The same engine went to Margate in 1920, and the railway got it back in 2014.",wording of the page
+194-010,summary,"A tiny passenger railway opened around the Marine Lake at Rhyl, with an engine called Prince Edward of Wales and six open coaches.","A tiny passenger railway opened around the Marine Lake at Rhyl, with an engine called Prince Edward of Wales and six four-wheeled coaches.",'open' not on the page
+194-011,summary,"Belle Vue Zoo in Manchester shut its gates, and a small steam engine named Joan pulled the last train.","Belle Vue Zoo in Manchester closed, and a small engine named Joan pulled the last train on its railway.",'steam' not quoted
+194-011,what_came_out_later,"Joan went back to Rhyl, where she was built in 1920.","Joan went back into store and returned to Rhyl, where she was built, in 1980.",added the year
+194-011,headline_ideas,Joan Pulls the Last Train at the Zoo (new); Belle Vue Says Good-Bye (new); No More Rides Past the Lions (new),Joan Pulls the Last Train at the Zoo (new); Belle Vue Says Good-Bye (new); Last Ride at the Zoo (new),lions not stated
+194-012,summary,"A miniature steam engine named Billy went under the hammer at Sotheby's. The town council at Rhyl later bought him for £9,000 and took him home.","A miniature steam engine named Billy went under the hammer at Sotheby's. The town council at Rhyl bought him at the auction for £9,000.","bought at the auction, not later"
+194-012,money,"£9,000 (later sale to the town council)","£9,000 (paid by the town council at the auction)",page wording
+194-012,how_it_ended,Rhyl Town Council later bought the engine.,Rhyl Town Council bought the engine at the auction.,page wording
+194-013,summary,"London Transport shut Blake Hall for good, a country station with a tube train and hardly any passengers. It had already lost its Sunday trains in 1966.","London Transport closed Blake Hall, a country tube station where passenger numbers had been falling. It had already lost its Sunday trains in 1966.",'hardly any passengers' not on the page
+194-013,headline_ideas,"Tube Station in a Field Closes (new); Loneliest Stop on the Underground (new); Blake Hall's Last Passenger, If There Was One (new)","Country Tube Station Closes (new); Loneliest Stop on the Underground (new); Blake Hall's Last Passenger, If There Was One (new)",field not stated
+194-013,headline_ideas,"Country Tube Station Closes (new); Loneliest Stop on the Underground (new); Blake Hall's Last Passenger, If There Was One (new)","Country Tube Station Closes (new); Blake Hall Closes Its Doors (new); Blake Hall's Last Passenger, If There Was One (new)",'loneliest' not on the page
+194-013,headline_ideas,"Country Tube Station Closes (new); Blake Hall Closes Its Doors (new); Blake Hall's Last Passenger, If There Was One (new)",Country Tube Station Closes (new); Blake Hall Closes Its Doors (new); No More Trains Stop at Blake Hall (new),joke implied no passengers
+194-014,headline_ideas,End of the Line for the End of the Line (new); Ongar Loses Its Tube (new); No More Trains Through the Buttercups (new),End of the Line for the End of the Line (new); Ongar Loses Its Tube (new); Country End of the Central Line Shut (new),buttercups invented
+194-015,summary,"A little six-mile railway opened to the mill town of Halstead, and the town went off to Colchester by excursion train to celebrate.","A little six-mile railway opened to Halstead, and the town went off to Colchester by excursion train to celebrate.",'mill town' not on the page
+194-017,summary,"The coal railway of East Kent gave up its trains to Sandwich Road, a line begun for a grand port at Richborough that never came to much.",The East Kent Light Railway withdrew its passenger trains between Eastry and Sandwich Road halts.,'never came to much' contradicts the page
+194-017,headline_ideas,Railway to Nowhere Turns Back (new); Sandwich Road Loses Its Train (new); Coal Port Dream Fades (new),No More Trains to Sandwich Road (new); Sandwich Road Loses Its Train (new); Coal Port Dream Fades (new),not supported
+194-017,headline_ideas,No More Trains to Sandwich Road (new); Sandwich Road Loses Its Train (new); Coal Port Dream Fades (new),No More Trains to Sandwich Road (new); Sandwich Road Loses Its Train (new); Eastry Trains Withdrawn (new),not supported
+194-018,summary,"Ten months after the state took it over, the East Kent line lost its last passenger trains and kept only its coal.","After nationalisation, the East Kent line lost its last passenger trains and kept only its coal.",nationalisation date not on the page
+194-018,headline_ideas,"Coal Stays, People Go (new); East Kent Passengers Left on the Platform (new); Colonel's Railway Shut to Travellers (new)","Coal Stays, People Go (new); East Kent Passengers Left on the Platform (new); East Kent Shut to Travellers (new)",Colonel not on the page
+194-020,event_type,storm,daily life,building fires are filed daily life
+194-021,railroad,Córas Iompair Éireann (Cavan and Leitrim line),Cavan and Leitrim,CIE not named on the page
+194-021,what_came_out_later,Volunteers later brought trains back at Dromod.,,Dromod volunteers not on the page
+194-021,headline_ideas,Leitrim Lets Its Fires Go Out (new); Last of the Little Steam Lines (new); Arigna Coal Must Find a Lorry (new),Leitrim Lets Its Fires Go Out (new); Last of the Little Steam Lines (new); Arigna Coal Line Shut (new),lorry invented
+194-022,summary,Crowds of enthusiasts rode special trains on the last day of the much-loved Somerset and Dorset line. The final one was pulled by the engines Bude and Biggin Hill.,Enthusiasts rode special trains on the last day of the much-loved Somerset and Dorset line. The final one was pulled by the engines Bude and Biggin Hill.,'crowds' not on the page
+194-023,summary,"A small seaside light railway that had spent years in the hands of a receiver ran its last train in 1940. The Great Western wanted the line in a hurry for national defense after the fall of France, so the scrap men were told to stop.","A small seaside light railway that had spent years in the hands of a receiver ran its last train in 1940. It was about to be dismantled when the Great Western, after the fall of France, asked for the line for national defence.",no order to scrap men on the page
+194-023,how_it_ended,The Great Western took the line over; it never carried passengers again.,"The Great Western sought the line for national defence, not to carry passengers or goods.",page wording
+194-023,record,,added quote for how_it_ended,supporting words found on recheck
+194-023,headline_ideas,Bankrupt Line Runs Its Last Train (new); France Falls and a Dead Railway Is Wanted (new); Scrap Men Told to Down Tools (new),Bankrupt Line Runs Its Last Train (new); France Falls and a Dead Railway Is Wanted (new); War Need Saves the Rails (new),not on the page
+194-025,summary,"Women conductors at Willesden garage walked out when men got a war bonus and they did not. The strike spread to seventeen thousand women on buses and trams, who asked for equal pay.","Women at Willesden bus garage walked out when men got a war bonus and they did not. The strike spread to seventeen thousand women on buses and trams, who asked for equal pay.",'conductors' not on the page
+194-025,what_came_out_later,,"After a week of strikes the women won the war bonus, but not equal pay.",outcome on the page
+194-025,headline_ideas,"Women Stop the Buses (new); Same Work, Same Bonus, Say Conductresses (new); Seventeen Thousand Leave Their Cars (new)","Women Stop the Buses (new); Same Work, Same Bonus, Say Women (new); Seventeen Thousand Leave Their Cars (new)",conductresses not stated
+194-026,summary,"Engine No. 374, decked out for the day, brought the first passenger train into Vancouver and joined the young city to Montreal by rail.","Engine No. 374 pulled the first transcontinental passenger train into Vancouver, joining the young city to Montreal by rail.",decoration of the engine not on the page
+194-026,record,,added quote for event_date,supporting words found on recheck
+194-027,how_it_ended,Two steam cranes lifted the bus out; the tunnel was given a new lining.,Two steam cranes lifted the bus out of the crater.,tunnel lining not on the page
+194-027,what_came_out_later,The government had eight deep shelters built along the Northern line.,The government had eight deep-level shelters built.,'along the Northern line' not on the page
+194-028,summary,"An American inventor, Jesse Reno, put a spiral moving walkway into the new tube station at Holloway Road, one track winding up inside another winding down. It seems never to have carried a paying passenger.","The inventor Jesse Reno put a spiral moving walkway into the new tube station at Holloway Road, one spiral going up inside another going down. It seems never to have carried a passenger in service.",'American' not on the page
+194-030,headline_ideas,Engine Hospital Opens at Swindon (new); Hill Town Gets a Railway Town (new); Hammers Ring at Swindon (new),Engine Hospital Opens at Swindon (new); Railway Works Comes to Swindon (new); Hammers Ring at Swindon (new),unclear headline
+194-031,what_came_out_later,Parliament changed the law and the line closed for good on 17 March 1958. Volunteers opened part of it as the Bluebell Railway in 1960.,Parliament repealed the clause and the line closed on 17 March 1958. It was later taken over by the Bluebell Railway Preservation Society.,1960 not on the page
+194-031,headline_ideas,"Lady Reads the Small Print, Railway Runs Again (new); Miss Bessemer 1, British Railways 0 (new); Closed Line Forced to Open (new)","Lady Reads the Small Print, Railway Runs Again (new); Miss Bessemer Wins Her Trains Back (new); Closed Line Forced to Open (new)",modern phrasing
+194-032,summary,"It took an inquiry and an act of Parliament, but British Railways finally got permission to close Miss Bessemer's branch line.","It took another act of Parliament, but British Railways finally got permission to close Miss Bessemer's branch line.",inquiry not on the page
+194-033,summary,"Three days before Christmas, a narrow-gauge line opened to the public from the seaside at Aberystwyth up to the waterfalls at Devil's Bridge.","Three days before Christmas, a narrow-gauge line opened to the public from the seaside at Aberystwyth up to Devil's Bridge.",waterfalls not on the page
+194-033,headline_ideas,To Devil's Bridge by Christmas (new); Little Train Climbs the Rheidol (new); From the Pier to the Falls (new),To Devil's Bridge by Christmas (new); Little Train Climbs the Rheidol (new); From the Sea to Devil's Bridge (new),pier and falls not stated
+194-033,what_came_out_later,In 1989 it became the last steam railway to be sold by British Rail.,It stayed British Rail's last steam railway until it was privatised in 1989.,page wording
+194-035,event_date,1854-04,1854-08-10,an Industrial Railway Record article dates the royal ride; the island page said April
+194-035,date_precision,month,day,exact day now sourced
+194-035,summary,"The first passengers on Alderney's stone-quarry railway were Queen Victoria and Prince Albert, pulled along by horses in the back of an engine's tender.","Queen Victoria and Prince Albert rode Alderney's railway to the Mannez quarries in a locomotive tender made into a carriage, drawn by two black horses.",rewritten from the dated account
+194-035,headline_ideas,Queen Rides in a Coal Tender (new); Royal Pair Take the Quarry Train (new); Alderney's First Passengers Are Its Grandest (new),Queen Rides in a Coal Tender (new); Royal Pair Take the Quarry Train (new); Black Horses Draw the Queen (new),'first passengers' dropped
+194-035,headline_ideas,Queen Rides in a Coal Tender (new); Royal Pair Take the Quarry Train (new); Black Horses Draw the Queen (new),Queen Rides in a Tender (new); Royal Pair Take the Quarry Train (new); Black Horses Draw the Queen (new),coal not stated
+194-037,event_date,1980-03-05,1980,"page says 5 March but also Easter Saturday, which was 5 April"
+194-037,date_precision,day,year,day is in doubt
+194-038,summary,Horses began hauling wagons of coal along wooden rails from the pits at Middleton down to Leeds. The line is still in use today.,Horses began hauling wagons of coal down the waggonway from Middleton to Leeds.,wooden rails and 'still in use' not on the page
+194-038,headline_ideas,Coal Comes to Leeds on Rails (new); One Horse Does the Work of Many (new); Wooden Way From Middleton Pits (new),Coal Comes to Leeds on Rails (new); One Horse Does the Work of Many (new); Waggonway Opens From Middleton Pits (new),wood not stated
+194-040,railroad,Canadian Northern Railway,,company not on the page
+194-040,fact railroad,Canadian Northern Railway,,company not on the page
+194-040,summary,"Sixty-five men held as enemy aliens were moved to a lonely Saskatchewan siding to work on the railway, four months after the war had ended. They refused so stubbornly that the camp was shut.","Sixty-five men held as alien prisoners were moved to Eaton siding in Saskatchewan to work on the railway, four months after the war had ended. They resisted the work, and the authorities shut the camp.",'lonely' and 'refused' not on the page
+194-001,record,,fixed,cited page reopened 2026-12-24
+194-002,record,,fixed,cited page reopened 2026-12-24
+194-003,record,,fixed,cited page reopened 2026-12-24
+194-004,record,,ok,cited page reopened 2026-12-24
+194-005,record,,fixed,cited page reopened 2026-12-24
+194-006,record,,ok,cited page reopened 2026-12-24
+194-007,record,,fixed,cited page reopened 2026-12-24
+194-008,record,,fixed,cited page reopened 2026-12-24
+194-009,record,,ok,cited page reopened 2026-12-24
+194-010,record,,fixed,cited page reopened 2026-12-24
+194-011,record,,fixed,cited page reopened 2026-12-24
+194-012,record,,fixed,cited page reopened 2026-12-24
+194-013,record,,fixed,cited page reopened 2026-12-24
+194-014,record,,fixed,cited page reopened 2026-12-24
+194-015,record,,fixed,cited page reopened 2026-12-24
+194-016,record,,ok,cited page reopened 2026-12-24
+194-017,record,,fixed,cited page reopened 2026-12-24
+194-018,record,,fixed,cited page reopened 2026-12-24
+194-019,record,,ok,cited page reopened 2026-12-24
+194-020,record,,fixed,cited page reopened 2026-12-24
+194-021,record,,fixed,cited page reopened 2026-12-24
+194-022,record,,fixed,cited page reopened 2026-12-24
+194-023,record,,fixed,cited page reopened 2026-12-24
+194-024,record,,ok,cited page reopened 2026-12-24
+194-025,record,,fixed,cited page reopened 2026-12-24
+194-026,record,,fixed,cited page reopened 2026-12-24
+194-027,record,,fixed,cited page reopened 2026-12-24
+194-028,record,,fixed,cited page reopened 2026-12-24
+194-029,record,,ok,cited page reopened 2026-12-24
+194-030,record,,fixed,cited page reopened 2026-12-24
+194-031,record,,fixed,cited page reopened 2026-12-24
+194-032,record,,fixed,cited page reopened 2026-12-24
+194-033,record,,fixed,cited page reopened 2026-12-24
+194-034,record,,ok,cited page reopened 2026-12-24
+194-035,record,,fixed,cited page reopened 2026-12-24
+194-037,record,,fixed,cited page reopened 2026-12-24
+194-038,record,,fixed,cited page reopened 2026-12-24
+194-039,record,,ok,cited page reopened 2026-12-24
+194-040,record,,fixed,cited page reopened 2026-12-24

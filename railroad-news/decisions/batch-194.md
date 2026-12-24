@@ -61,3 +61,9 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 97 of 186 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
 - Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
 - Latitude and longitude left blank.
+
+## Check, 2026-12-24 (UTC)
+- Every record checked against its cited pages (web reader, which summarizes).
+- 30 fixed; 194-036 removed (winter 1911/1912, no single year). See batch-194-check.csv.
+- 194-035 now dated 10 August 1854 from an Industrial Railway Record article.
+- 194-021 date conflict stands (31 March vs May 1959). 194-023 day conflict stands; year only. 194-024: the page also gives 1967 for the society.
