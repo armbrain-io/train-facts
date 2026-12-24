@@ -16,3 +16,13 @@
 - RATE-001-035: the source prints "Clarendon, Kans.", likely a slip since the other towns are in Pennsylvania and New York. It is recorded as printed.
 - `tools/build.py` must not be rerun for batch 001 from the old data file, because that would overwrite the checker's fixes.
 - Method for later batches: each field's quote contains that field's value (row or column heading), titles and footnotes are copied word for word, and nothing printed is silently corrected.
+
+## After the second check (current quote rules)
+
+- All 105 records were read again on their scans. No amount or year was wrong and none was removed.
+- The passenger tables print only "Rate(s)", not a ticket or a one-way basis, so `per_unit` is empty for FARE-001-005 to 022.
+- RATE-001-037 and 038 now use the printed "gross ton"; the metric figures take it as 2,240 pounds.
+- The wage bulletin warns that most trainmen's day was counted in miles run and that averages are a rough estimate. Wage summaries now say so.
+- The 1903 price bulletin does not print the country beside its tables; the country quote names the New York market instead.
+- Table I of that bulletin describes each price series. Only its coal and coke page was read, not the entries for rails, eggs, coffee, cheese and milk.
+- Country quotes for the 14 cost rows name the New York market, which is accepted as naming the country.
