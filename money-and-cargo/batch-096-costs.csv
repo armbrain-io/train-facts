@@ -1,0 +1,25 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-096-001,Czechoslovakia,,1986,everyday price,mixed-flour bread (Mischbrot),2.60,Kčs,other: kilogram,Shop price of bread; the table shows the same 2.60 in every year listed from 1980 to 1986. October price in crowns (Kčs).
+COST-096-002,Czechoslovakia,,1986,fuel,hard coal (Steinkohle),39.40,Kčs,other: dt,"Shop price of hard coal, the same in every year listed from 1980 to 1986. The unit is printed as dt. October price in crowns (Kčs)."
+COST-096-003,Czechoslovakia,,1980,fuel,premium petrol (Superbenzin),7.50,Kčs,other: liter,Shop price of premium petrol; it was 9.00 a year later. October price in crowns (Kčs).
+COST-096-004,Czechoslovakia,,1986,fuel,premium petrol (Superbenzin),9.00,Kčs,other: liter,"Shop price of premium petrol, unchanged since 1981. October price in crowns (Kčs)."
+COST-096-005,Czechoslovakia,,1980,everyday price,beef without bone (Rindfleisch ohne Knochen),29.00,Kčs,other: kilogram,Shop price of boneless beef. October price in crowns (Kčs).
+COST-096-006,Czechoslovakia,,1986,everyday price,beef without bone (Rindfleisch ohne Knochen),46.00,Kčs,other: kilogram,"Shop price of boneless beef, up from 29.00 in 1980. October price in crowns (Kčs)."
+COST-096-007,Pakistan,,1980/81,everyday price,"tandoori bread (Brot ""Tandoori"")",0.28,pR (Pakistani rupees),other: piece,"Average shop price of one tandoori bread, July to June."
+COST-096-008,Pakistan,,1984/85,everyday price,"tandoori bread (Brot ""Tandoori"")",0.51,pR (Pakistani rupees),other: piece,"Average shop price of one tandoori bread, July to March only."
+COST-096-009,Pakistan,,1984/85,everyday price,taxi ride (Taxifahrt),3.81,pR (Pakistani rupees),other: kilometer,"Average taxi price per kilometer, July to March only, up from 1.25 in 1980/81."
+COST-096-010,Pakistan,,1984/85,everyday price,rickshaw ride (Rikschafahrt),3.62,pR (Pakistani rupees),other: kilometer,"Average rickshaw price per kilometer, July to March only, up from 1.00 in 1980/81."
+COST-096-011,Pakistan,,1981,fuel,"diesel ""High-speed"" (Dieselkraftstoff)",3.05,pR (Pakistani rupees),other: liter,"Shop price on 25 June 1981, not a railway contract price."
+COST-096-012,Pakistan,,1985,fuel,"diesel ""High-speed"" (Dieselkraftstoff)",4.25,pR (Pakistani rupees),other: liter,"Shop price on 5 June 1985, not a railway contract price."
+COST-096-013,Pakistan,,1985,fuel,kerosene (Petroleum (Kerosin)),3.30,pR (Pakistani rupees),other: liter,"Shop price on 5 June 1985, not a railway contract price."
+COST-096-014,Pakistan,,1985,fuel,lubricants (Schmierstoffe),8.41,pR (Pakistani rupees),other: liter,"Shop price on 5 June 1985, not a railway contract price."
+COST-096-015,Turkey,,1984,fuel,lignite (Braunkohle),9400,TL.,other: tonne,"Wholesale free-market price in Istanbul, July 1984, in Turkish lira (TL.); not a railway contract price."
+COST-096-016,Turkey,,1988,fuel,lignite (Braunkohle),50400,TL.,other: tonne,"Wholesale free-market price in Istanbul, July 1988, in Turkish lira (TL.); not a railway contract price."
+COST-096-017,Turkey,,1984,fuel,coke (Koks),36600,TL.,other: tonne,"Wholesale free-market price in Istanbul, July 1984, in Turkish lira (TL.); not a railway contract price."
+COST-096-018,Turkey,,1988,fuel,coke (Koks),135440,TL.,other: tonne,"Wholesale free-market price in Istanbul, July 1988, in Turkish lira (TL.); not a railway contract price."
+COST-096-019,Turkey,,1984,fuel,petrol (Benzin),157,TL.,other: liter,"Wholesale free-market price in Istanbul, July 1984, in Turkish lira (TL.); not a railway contract price."
+COST-096-020,Turkey,,1988,fuel,petrol (Benzin),551,TL.,other: liter,"Wholesale free-market price in Istanbul, July 1988, in Turkish lira (TL.); not a railway contract price."
+COST-096-021,India,,1985,everyday price,"rice, medium, Bombay (Reis, mittel)",7.03,iR (Indian rupees),other: kilogram,"Average shop price in Bombay, November 1985."
+COST-096-022,India,,1985,everyday price,"wheat, Bombay (Weizen)",4.25,iR (Indian rupees),other: kilogram,"Average shop price in Bombay, November 1985."
+COST-096-023,India,,1985,everyday price,"lamp oil, Calcutta (Leuchtöl)",2.12,iR (Indian rupees),other: liter,"Average shop price in Calcutta, November 1985."
+COST-096-024,India,,1985,everyday price,"firewood, Calcutta (Feuerholz)",36.43,iR (Indian rupees),other: 40 kilograms,"Average shop price in Calcutta, November 1985, up from 28.01 a year before."
