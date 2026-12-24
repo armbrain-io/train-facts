@@ -10,11 +10,13 @@
 - Brakemen and conductors on the Baltimore and Ohio: the page gives no date for the rates, so the year is empty. The report answers an order of January 1843.
 - Clerk and depot agent pay is the rate for the number of men named in who_it_covers; the table lists several rates for each job.
 - Year for a May to May or June to May year is the year it ends.
+- Second check: rate_kind is now empty on the 1835 Charleston and Hamburg rates too, because the page does not say published.
 
 ## Total check
 - Raleigh and Gaston 1841-42: the printed cotton total is 749, the same as the flour total. The nine depots add to 5,146 bales. The total is not used; one depot is. All other column totals used add up.
 - Baltimore and Ohio 1842, Baltimore and Susquehanna 1841, Boston and Worcester 1843 and Raleigh and Gaston 1842: receipts and expenses add to the printed totals.
 - Raleigh and Gaston 1842: net is receipts less payments less $3,441.24 still owed.
+- Baltimore and Ohio Washington Branch 1842: page 29 prints $206,548.53 received, page 30 prints $56,174.93 freight and $199,339.27 passengers, which add to $255,514.20. The total is left empty and the conflict is kept as a fact.
 - Boston and Worcester tons are 88,324 on the scan; the machine text reads 88,824.
 
 ## Gaps
