@@ -4,7 +4,7 @@ See the CSV files for the records.
 
 ## Sources used
 - Statistical handbook of Middle Eastern countries, 1945 (archive.org, scan from the UCLA Library): railway accounts of Iraq and of Syria with Lebanon, prices and pay. It copies figures from other statistics; it is not a railway report.
-- Baedeker's Palestine and Syria, fifth English edition (archive.org, scan from the Boston Public Library): fares. The archive's own record says 1906 and fourth edition, but the preface says fifth edition and the text mentions a line opened in 1911.
+- Baedeker's Palestine and Syria, fifth English edition (archive.org, scan from the Boston Public Library): fares. The archive's own record says 1906 and fourth edition, but the title page prints fifth edition, 1912.
 - Syria: an economic survey, 1918 (archive.org, scan from the University of California): Hejaz and Jaffa-Jerusalem traffic, camel loads.
 - The economic position of Persia, 1926 (archive.org, Digital Library of India scan): coal price before and after pack-animal carriage.
 - West German Federal Statistical Office country reports: Iraq 1959, Lebanon 1959 and 1975, Iran 1959 and 1970, Saudi Arabia 1973 (German statistical offices' shared library).
@@ -15,7 +15,7 @@ See the CSV files for the records.
 
 ## Choices
 - Split financial years stay as printed (such as 1930/31), as in batch 065.
-- The guide's fares and the 1926 coal prices are not dated by their pages, so year is empty.
+- The 1912 guide's fares and the coal prices are not dated by their pages, so year is empty.
 - Fares keep the printed piastre and para form. Where the guide prints two fares without naming the class, the class field says so.
 - The lower Beirut to Damascus fare and the Haifa to Damascus fares are already in batch 065 and are not repeated. This guide clears up batch 065's unexplained higher fare: it is 110 piastres 10 para.
 - Pay ranges: the amount is the low end and the summary gives the range.
@@ -43,3 +43,6 @@ See the CSV files for the records.
 ## Gaps
 - No freight rates at all: no page read prints a railway freight tariff for these countries.
 - No cargo by type. No Jordan rows (batch 065 has some). Nothing before the 1910s and nothing after 1973.
+
+## After the check
+- 95 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
