@@ -2882,6 +2882,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Jacek Rużyczka, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Wolsztyn_train_station_at_dusk.jpg>
   - Saved as: files/205-036-P1 (stories 205-036)
+- **Arrival of first train at Key West, Fla., over sea, Florida East Coast R. R., Jan. 22, (19)12 LCCN2007660721.tif**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arrival_of_first_train_at_Key_West,_Fla.,_over_sea,_Florida_East_Coast_R._R.,_Jan._22,_(19)12_LCCN2007660721.tif>
+  - Saved as: files/21-031-P1 (stories 21-031)
+- **Mr. H. M. Flagler and party leaving first train to arrive at Key West, Fla. Oversea Florida East Coast R. R LCCN2007660733.tif**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mr._H._M._Flagler_and_party_leaving_first_train_to_arrive_at_Key_West,_Fla._Oversea_Florida_East_Coast_R._R_LCCN2007660733.tif>
+  - Saved as: files/21-031-P2 (stories 21-031)
+- **First Train to Key West.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, State Archives of Florida, Florida Memory, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_Train_to_Key_West.jpg>
+  - Saved as: files/21-031-P3 (stories 21-031)
+- **Clinch River.jpg**
+  - License: Public domain
+  - Rights holder: NOAA (US government)
+  - Credit line: NOAA (US government), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Clinch_River.jpg>
+  - Saved as: files/21-032-P1 (stories 21-032)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -3266,12 +3290,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Postcard, 1909 or 1910, unknown author, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Birmingham_Terminal_Station_(1909).jpg>
   - Saved as: files/22-005-P1 (stories 22-005)
+- **Loading vehicles at Lorton station, December 1983.jpg**
+  - License: Public domain
+  - Rights holder: Hikki Nagasaki
+  - Credit line: Hikki Nagasaki, TrainWeb, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Loading_vehicles_at_Lorton_station,_December_1983.jpg>
+  - Saved as: files/22-010-P1 (stories 22-010)
+- **Auto Train leaving Lorton, October 1993.jpg**
+  - License: Public domain
+  - Rights holder: Hikki Nagasaki
+  - Credit line: Hikki Nagasaki, TrainWeb, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Auto_Train_leaving_Lorton,_October_1993.jpg>
+  - Saved as: files/22-010-P2 (stories 22-010)
 - **CSX ES44AH 1902 On Santa Train.png**
   - License: CC BY 4.0
   - Rights holder: Just an image guy
   - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:CSX_ES44AH_1902_On_Santa_Train.png>
   - Saved as: files/22-024-P1 (stories 22-024)
+- **Big four depot.jpg**
+  - License: CC BY 2.5
+  - Rights holder: Rwcwalter
+  - Credit line: Rwcwalter, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Big_four_depot.jpg>
+  - Saved as: files/23-022-P1 (stories 23-022)
+- **Winterset, Iowa - 1907.jpg**
+  - License: Public domain
+  - Rights holder: F. J. Bandholts
+  - Credit line: F. J. Bandholts, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Winterset,_Iowa_-_1907.jpg>
+  - Saved as: files/24-001-P1 (stories 24-001)
 - **Union Depot, Omaha, Nebraska (66662).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3296,6 +3344,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tim_kd5urs, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:American_Freedom_Train_at_Notre_Dame,_July_1975.jpg>
   - Saved as: files/26-034-P1 (stories 26-034)
+- **Inaugural Borealis Run.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Trainsfan
+  - Credit line: Trainsfan, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inaugural_Borealis_Run.jpg>
+  - Saved as: files/26-038-P1 (stories 26-038)
+- **Amtrak Borealis Ribbon Cutting Legislators.jpg**
+  - License: Public domain
+  - Rights holder: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan
+  - Credit line: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Amtrak_Borealis_Ribbon_Cutting_Legislators.jpg>
+  - Saved as: files/26-038-P2 (stories 26-038)
+- **Borealis at St. Paul Union Depot, May 2024.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Michael Hicks
+  - Credit line: Michael Hicks, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Borealis_at_St._Paul_Union_Depot,_May_2024.jpg>
+  - Saved as: files/26-038-P3 (stories 26-038)
 - **4014 meredith - September 2024.jpg**
   - License: CC BY 2.0
   - Rights holder: Mark Loewe
