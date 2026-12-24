@@ -1,0 +1,20 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-112-001,Sudan,Sudan Railways Corporation,1975/76,fuel,Diesel oil,88,Sudanese pounds (£S),ton,Fuel price used to work out what the railway saved by switching from steam to diesel engines. The table heading calls these 1975/76 prices.
+COST-112-002,Sudan,Sudan Railways Corporation,1975/76,fuel,furnace oil,29,Sudanese pounds (£S),ton,Fuel price used to work out what the railway saved by switching from steam to diesel engines. The table heading calls these 1975/76 prices.
+COST-112-003,Egypt,Egyptian Railways,1964/65,repairs,Maintenance - Way & Works,3.6,£E Millions (Egyptian pounds),year,"Upkeep of the track and other works for the whole financial year, including wages, materials and administration."
+COST-112-004,Egypt,Egyptian Railways,1969/70,repairs,Maintenance - Way & Works,4.7,£E Millions (Egyptian pounds),year,"Upkeep of the track and other works for the whole financial year, including wages, materials and administration. The report marks the 1969/70 column as unaudited."
+COST-112-005,Egypt,Egyptian Railways,1964/65,repairs,Maintenance - Equipment,3.7,£E Millions (Egyptian pounds),year,"Upkeep of locomotives, cars and other equipment for the whole financial year, including wages, materials and administration."
+COST-112-006,Egypt,Egyptian Railways,1969/70,repairs,Maintenance - Equipment,5.2,£E Millions (Egyptian pounds),year,"Upkeep of locomotives, cars and other equipment for the whole financial year, including wages, materials and administration. The report marks the 1969/70 column as unaudited."
+COST-112-007,Egypt,,,taxes,ginned cotton,35,Egyptian piastres (P.T.),other: cantar,"Government tax on each cantar (a local weight) of ginned cotton. The report, which reviews 1921 and early 1922, says it brought in about 2,000,000 Egyptian pounds a year and that growers wanted it dropped. The page gives no start date, so the year is empty."
+COST-112-008,Egypt,,1922,everyday price,"Egyptian sugar, 12 months ending 31st January, 1922",56,Egyptian pounds (£E.),ton,Government-controlled sugar price during the 12 months that ended on 31 January 1922.
+COST-112-009,Egypt,,1922,everyday price,"Egyptian sugar, after the control was extended from 1st February, 1922",44,Egyptian pounds (£E.),ton,Government-controlled sugar price after control was extended for six months from 1 February 1922. It fell because cheaper sugar was mixed in.
+COST-112-010,Egypt,,1935,everyday price,Eggs,1.9,Egyptian piastres,dozen,Average shop price in Cairo over the whole year.
+COST-112-011,Egypt,,1935,everyday price,"Flour, wheat",1.4,Egyptian piastres,kilogram,Average shop price in Cairo over the whole year.
+COST-112-012,Egypt,,1935,everyday price,"Sugar, granulated",2.2,Egyptian piastres,kilogram,Average shop price in Cairo over the whole year.
+COST-112-013,Egypt,,1935,everyday price,"Meat, mutton",9.6,Egyptian piastres,kilogram,Average shop price in Cairo over the whole year.
+COST-112-014,Egypt,,1935,everyday price,Kerosene,10.8,Egyptian piastres,other: 4 gal.,Average shop price in Cairo over the whole year.
+COST-112-015,Egypt,,1941,everyday price,Eggs,2.7,Egyptian piastres,dozen,Average shop price in Cairo over the whole year.
+COST-112-016,Egypt,,1941,everyday price,"Flour, wheat",1.8,Egyptian piastres,kilogram,Average shop price in Cairo over the whole year.
+COST-112-017,Egypt,,1941,everyday price,"Sugar, granulated",3.7,Egyptian piastres,kilogram,Average shop price in Cairo over the whole year.
+COST-112-018,Egypt,,1941,everyday price,"Meat, mutton",12.2,Egyptian piastres,kilogram,Average shop price in Cairo over the whole year.
+COST-112-019,Egypt,,1941,everyday price,Kerosene,17.4,Egyptian piastres,other: 4 gal.,Average shop price in Cairo over the whole year.
