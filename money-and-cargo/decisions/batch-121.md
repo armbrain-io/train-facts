@@ -12,7 +12,7 @@
 
 ## Total checks
 - Match: Roman railways goods by kind 1877 and 1876, goods by class both years, receipts and expenses both years. Average receipts per passenger, per tonne, per tonne-kilometre and per train-kilometre were divided again and agree to the last digit or within one unit of it. 1881 coal, cereals, building stone, timber, drinks and firewood columns match their printed totals.
-- Traction costs 1877: the ten lines as first read were 8.80 lire below the printed total. The per-kilometre column points to a misread digit in engine cleaning (212,069.61, not 212,060.61) and to a small one in shed tools. Neither line is used. The 1876 column matches.
+- Traction costs 1877: on recheck the ten lines add up to the printed total exactly. The first reading was 8.80 lire short because of two misread digits: engine cleaning is 212,069.61 and crew pay is 630,287.32. The 1876 column matches.
 
 ## Sites
 - ebiblio.istat.it: refused earlier batches (403), not tried.
@@ -24,3 +24,6 @@
 
 ## Gaps
 - Nothing for the 1950s. No pay by job, everyday prices, rails, ties, tolls, taxes or insurance. No goods movement with start and end stations or by season. In the 1870s only the Roman railways are covered.
+
+## After the check
+- 75 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
