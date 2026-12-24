@@ -3,7 +3,7 @@
 ## Choices
 
 - Main sources: the Railway Bureau of Chosen report for the 1916 financial year, the Statistical Bulletin of the Philippine Islands 1922, the statistical yearbook of the Netherlands East Indies 1926, the Statistical Pocket Book of Indonesia 1961, and a 2023 article on Thai and Burmese railways in the journal Southeast Asian Studies.
-- Where the scans come from: the yearbooks are on SEADELT, a research library of the French CNRS and ENS Lyon. Its pages do not say who scanned them. No Google or HathiTrust mark is on any page used. The Korean report is a private upload to archive.org, with no such mark on the pages opened.
+- Where the scans come from: the yearbooks are on SEADELT, a research library of the French CNRS and ENS Lyon. Its pages do not say who scanned them. The Philippine bulletin carries an old library stamp of a Bureau of International Relations at a university, so that scan was made from a library copy by someone unnamed. No Google or HathiTrust mark is on any page used. The Korean report is a private upload to archive.org, with no such mark on the pages opened.
 - Financial years in Korea: the table prints single years (1907 to 1916) and only the cover of the 1916 report gives an end date, March 31, 1917. So the printed label is used as the year. Batch 060 used the ending year: its 1914 is the financial year 1913. No row here uses the financial years 1913 or 1914, so nothing is repeated.
 - Money: Korea in Japanese yen and rin (a thousandth of a yen; the key is under the first table). Philippines in pesos, printed with the peso sign on the first line of each column. Dutch East Indies in thousands of guilders, printed "1 000 g.". Indonesia in rupiahs. Siam in baht, as the article writes.
 - The money check in the shared build tool does not know "rupiah", "baht" or "1 000 g."; they were added in a wrapper outside the repo. The tool itself is unchanged.
@@ -16,7 +16,7 @@
 
 ## Totals checked
 
-- Korea: tons by cargo for 1907 and 1916, and stores bought for 1907 and 1910, add up to the printed totals. Stores bought in 1916 come out 3 yen different from the printed 4,895,539; said in the rows.
+- Korea: tons by cargo for 1907 and 1916, and stores bought for 1907 and 1910, add up to the printed totals. Stores bought in 1916 come out at 4,895,536, 3 yen less than the printed 4,895,539; said in the rows.
 - Korea: freight and fare averages were divided out and agree for every year used. The 1909 freight average (23.4) does not agree with the freight money and ton-miles beside it, so it was left out. Workshop pay for 1914, 1915 and 1916 does not agree with wages divided by man-days, so those years were left out.
 - Philippines: income parts, tons by cargo and rice by month all add up.
 - Dutch East Indies: income parts, and income less costs, add up in every row used. Two years were left out: Java 1925 (the parts and the cost and surplus figures give 63,831, the total is printed 63,731) and Palembang 1924 (the parts give 2,245, the total is printed 2,242).
@@ -42,3 +42,11 @@
 - French Indochina: no rows; batch 060 has 1929 and 1930. See the leads file.
 - Korea after 1917, Siam after 1935, the Philippines after 1922 and Indonesia after 1960: no rows. No records for the 1890s, or for the 1960s after 1960 and the 1970s.
 - No published freight tariff or ticket prices by class, apart from one teak charge in Siam.
+
+## Check
+
+- A second reader reopened every cited page. No number changed and no row was removed. Labels, summaries and game notes were tightened; see batch-082-check.csv.
+
+## After the check
+- 82 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+- seadelt.net is run by economic historians with French CNRS backing; it does not say where its scans come from. No Google or HathiTrust mark was seen, so its rows are kept.
