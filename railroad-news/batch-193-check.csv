@@ -1,0 +1,90 @@
+id,field,old value,new value,reason
+193-002,record,kept,removed,"1900 is the date of the painting on the page, not of the meeting with the Queen; no date for the event"
+193-003,summary,"The North Eastern Railway hired its first police dogs, three Airedales called Jim, Mick and Ben, to scare thieves away from the goods yards at Hull Docks.","The North Eastern Railway recruited three Airedale terriers, Jim, Mick and Ben, to deter thieves from its goods warehouses and docks at Hull.",'police dogs' and 'goods yards' not on the page
+193-005,summary,"A signalman broke the rule about keeping the line clear, and a train slid past his red signal into the back of a coal train at Penistone. Nobody was hurt.","A signalman broke the rule about keeping the line clear, and a train passed a signal at danger and struck the back of a coal train at Penistone. Nobody was hurt.",plain wording of the page
+193-005,what_came_out_later,The inquiry pointed to the trouble of working coal trains on such steep grades.,The museum notes the difficulty of working coal trains over the gradients on this line.,page does not mention an inquiry
+193-011,record,,added quote for what happened,supporting words found on recheck
+193-012,summary,"A branch of nearly eight miles opened with great ceremony to Lakeside, where trains met the Windermere steamers.","A branch of nearly eight miles opened with great ceremony to Lakeside, on Windermere.",steamer connection at opening not on the page
+193-012,headline_ideas,Step Off the Train and Onto the Steamer (new); Windermere Line Opens (new); Eight Miles to the Lake (new),Trains Reach the Lake at Lakeside (new); Windermere Line Opens (new); Eight Miles to the Lake (new),steamer not stated
+193-015,summary,"The Samson, a coal engine built in England in 1838 and still shunting in a Nova Scotia yard, was sent to a railway fair in Chicago and shown as an antique.","The Samson, a coal engine built in England in 1838, was sent to a railway fair in Chicago and shown as an antique.",'still shunting' not on the page
+193-015,period_words,antique; exposition; shunter,antique; exposition,shunting not stated
+193-017,event_date,1890,1890-10-24,museum page only gave the plan to meet; timeline page gives the last spike
+193-017,date_precision,year,day,exact day now sourced
+193-017,place,"Coutts, Alberta, and Sweetgrass, Montana","Lethbridge to Coutts, Alberta",meeting of the two gangs not confirmed
+193-017,country,Canada and United States,Canada,record now covers the Canadian section
+193-017,people_named,,Father Van Tighem,named on the timeline page
+193-017,summary,Track gangs from Canada and from Montana met at the border on a narrow-gauge coal line in the summer of 1890.,"Father Van Tighem drove the last spike on the Alberta Railway and Coal Company's line from Lethbridge to Coutts, on the international border.",meeting of the gangs was only planned on the museum page
+193-017,headline_ideas,Two Gangs Shake Hands at the Border (new); Coal Rolls South to Montana (new); Rails Cross the Line at Sweetgrass (new),Last Spike Driven on the Coutts Line (new); Rails Reach the Border (new); Father Van Tighem Swings the Hammer (new),old headlines claimed a handshake
+193-019,summary,"Gas was no longer rationed and everyone had a car, so the electric line from London to the beach stopped carrying passengers. Only fourteen years before it had carried 1.1 million of them in a year.","Gas was no longer rationed and more people were driving, so the line from London to the beach stopped carrying passengers. Only fourteen years before it had carried 1.1 million of them in a year.",'everyone' and 'electric' not on the page
+193-020,summary,"A washout at Union cut the neglected line to Port Stanley, and Canadian National gave it up. Volunteers cleared the weeds and rebuilt the washout themselves for a fraction of the railway's price.",A washout at Union in 1982 ended Canadian National's use of the line between St. Thomas and Port Stanley. Volunteers rebuilt the washout themselves for a fraction of the railway's estimate.,'neglected' and weeds not on the page
+193-020,headline_ideas,"Washout Ends the Port Stanley Line, or Does It? (new); Volunteers Mend What the Railway Would Not (new); A Shovel, a Hand Car and a Bargain (new)","Washout Ends the Port Stanley Line, or Does It? (new); Volunteers Mend What the Railway Would Not (new); Washout Rebuilt for a Fraction (new)",tools not stated
+193-021,summary,"Eighty-one years after Barbados lost its only train, a sugar estate finished a new little railway for visitors.","Eighty-one years after Barbados lost its train in 1937, St. Nicholas Abbey finished a new little railway for visitors.",'only train' not on the page
+193-021,headline_ideas,"Barbados Gets Its Train Back (new); Eighty-One Years Late, Right on Time (new); Steam Among the Sugar Cane (new)","Barbados Gets Its Train Back (new); Eighty-One Years Late, Right on Time (new); Rails Return to Barbados (new)",steam and cane not stated
+193-022,record,,added quote for summary,supporting words found on recheck
+193-022,record,,added quote for summary,supporting words found on recheck
+193-023,headline_ideas,"Tram Fills Up, Dinner Goes Cold (new); Morecambe Runs Its Cars on Kitchen Gas (new); Who Took the Gas? The Quarter Past Six (new)","Tram Fills Up, Dinner Goes Cold (new); Morecambe Runs Its Cars on Kitchen Gas (new); Who Took the Gas? The Tram Did (new)",time of day invented
+193-028,summary,"London County Council paid £13,000 for the worn-out cable line on Highgate Hill, stopped it and scrapped its eleven cars to make way for electric trams.","London County Council paid £13,000 for the cable line on Highgate Hill, stopped it and scrapped its eleven cars to make way for electric trams.",'worn-out' not on the page
+193-028,headline_ideas,"County Pulls the Plug on Cable Cars (new); £13,000 for Eleven Old Trams (new); Electricity to Climb Highgate Hill (new)","County Pulls the Plug on Cable Cars (new); £13,000 for the Cable Line (new); Electricity to Climb Highgate Hill (new)",price was for the line
+193-029,summary,"The Prince and Princess of Wales opened London County Council's electric trams by riding tram number 86 to Tooting. They paid the halfpenny fare like everyone else, though their coins and tickets had been specially made.",The Prince and Princess of Wales opened London County Council's electric trams by riding tram number 86 to Tooting. The privileged first passengers paid their halfpenny fares with specially minted coins.,page does not say the royal couple paid
+193-029,headline_ideas,"Prince Pays His Halfpenny (new); Royal Family Takes the Tram to Tooting (new); Any More Fares, Your Highness? (new)","Specially Minted Halfpence for the First Fares (new); Royal Family Takes the Tram to Tooting (new); Any More Fares, Your Highness? (new)",royal payment not stated
+193-029,headline_ideas,"Specially Minted Halfpence for the First Fares (new); Royal Family Takes the Tram to Tooting (new); Any More Fares, Your Highness? (new)",Specially Minted Halfpence for the First Fares (new); Royal Family Takes the Tram to Tooting (new); Electric Trams Open With Royal Riders (new),royal payment not stated
+193-030,summary,"Five weeks after the great wreck at Beloeil, a man leaned out of a passing train to look at the spot and was struck dead by an upright of the bridge. He was called the hundredth victim.","Five weeks after the great wreck at Beloeil, a spectator leaned from a passing train, struck an upright bar of the bridge, and was counted the hundredth victim.",motive not on the page
+193-030,what_was_known_that_day,The coroner's jury has finished hearing how ninety-nine people died there in June.,,coroner's jury not on the page
+193-030,headline_ideas,The Hundredth Victim of Beloeil (new); Killed by His Own Curiosity (new); Fatal Look at a Fatal Bridge (new),The Hundredth Victim of Beloeil (new); Spectator Strikes the Bridge (new); Fatal Look at a Fatal Bridge (new),motive not stated
+193-031,summary,"A washout blamed on a beaver dam cut the old Ottawa line through Algonquin Park. The railway decided not to mend it, and through trains never ran there again.","A washout, said to have been caused by a beaver dam, cut the Ottawa to Depot Harbour line between Two Rivers and Algonquin Park, and service between the two stations ended.",a decision not to repair is not on the page
+193-031,how_it_ended,The gap was never repaired.,The rails between the two stations were taken up in 1940-42.,page gives the track removal
+193-031,record,,added quote for how_it_ended,supporting words found on recheck
+193-032,record,,added quote for summary,supporting words found on recheck
+193-034,headline_ideas,Booth's Line Comes Out of the Woods (new); Ottawa Meets the Grand Trunk at Scotia (new); Rails Through the Moose Country (new),Booth's Line Comes Out of the Woods (new); Ottawa Meets the Grand Trunk at Scotia (new); Booth Road Joins the Grand Trunk (new),moose not on the page
+193-036,summary,"On St. Patrick's Day a steam train ran for the first time on the new railway out of Saint John, for about three and a half miles.","On St. Patrick's Day a steam engine ran for the first time on the new railway out of Saint John, for about three and a half miles.",page says engine
+193-037,headline_ideas,Kingston Rides Behind Horses (new); Winter Start for the Street Cars (new); Clip-Clop on Princess Street (new),Kingston Rides Behind Horses (new); Winter Start for the Street Cars (new); Horse Cars in the February Streets (new),street not on the page
+193-038,summary,The last spike went into a railway built by the city of Winnipeg so that it could build a pipe to bring in drinking water.,"The last spike went into the Greater Winnipeg Water District Railway, built along with the city's new water supply system.",pipe wording not on the page
+193-038,record,,added quote for summary,supporting words found on recheck
+193-039,summary,"Inspectors condemned a wooden trestle just outside Victoria, and the last through freight ran on Canadian National's line up the island.","Inspectors condemned a trestle just outside Victoria, and the last through freight ran on Canadian National's line up the island.",'wooden' not on the page
+193-035,event_date,1893-02-07,1893-02,7 February is the day the Herald printed it; ride day not given
+193-035,date_precision,day,month,ride day not given
+193-035,summary,A reporter from the Montreal Herald rode one of the city's new electric snow sweepers through a blizzard. After about five hours the trip ended in a ditch near Mount Royal.,A reporter from the Montreal Herald rode one of the city's electric snow sweepers through a blizzard. After nearly five hours the sweeper was stuck in a hole beyond the exhibition grounds.,ditch near Mount Royal not confirmed
+193-035,how_it_ended,The sweeper finished in a ditch near Mount Royal.,The sweeper stuck in a hole at the far side of the exhibition grounds.,wording of the page
+193-035,headline_ideas,Our Man on the Snow Sweeper (new); Five Hours Out and Into the Ditch (new); Electricity Fights the Blizzard (new),Our Man on the Snow Sweeper (new); Five Hours Out and Stuck in a Hole (new); Electricity Fights the Blizzard (new),ditch not confirmed
+193-040,event_date,1898-09-16,1898-09,page only says the fire was a few hours before work began on the morning of 16 September
+193-040,date_precision,day,month,could be the night of the 15th
+193-040,summary,Fire tore through the Hochelaga car barn in Montreal and burned seventy-two streetcars. The same company began building a new line on Guy street only hours later.,"Fire at the Hochelaga car barn in Montreal destroyed 72 of the street railway's cars. A few hours later, on the morning of 16 September, work began on a new line on Guy Street.",fire day not stated
+193-001,record,,ok,cited page reopened 2026-12-23
+193-003,record,,fixed,cited page reopened 2026-12-23
+193-004,record,,ok,cited page reopened 2026-12-23
+193-005,record,,fixed,cited page reopened 2026-12-23
+193-006,record,,ok,cited page reopened 2026-12-23
+193-007,record,,ok,cited page reopened 2026-12-23
+193-008,record,,ok,cited page reopened 2026-12-23
+193-009,record,,ok,cited page reopened 2026-12-23
+193-010,record,,ok,cited page reopened 2026-12-23
+193-011,record,,ok,cited page reopened 2026-12-23
+193-012,record,,fixed,cited page reopened 2026-12-23
+193-013,record,,ok,cited page reopened 2026-12-23
+193-014,record,,ok,cited page reopened 2026-12-23
+193-015,record,,fixed,cited page reopened 2026-12-23
+193-016,record,,ok,cited page reopened 2026-12-23
+193-017,record,,fixed,cited page reopened 2026-12-23
+193-018,record,,ok,cited page reopened 2026-12-23
+193-019,record,,fixed,cited page reopened 2026-12-23
+193-020,record,,fixed,cited page reopened 2026-12-23
+193-021,record,,fixed,cited page reopened 2026-12-23
+193-022,record,,ok,cited page reopened 2026-12-23
+193-023,record,,fixed,cited page reopened 2026-12-23
+193-024,record,,ok,cited page reopened 2026-12-23
+193-025,record,,ok,cited page reopened 2026-12-23
+193-026,record,,ok,cited page reopened 2026-12-23
+193-027,record,,ok,cited page reopened 2026-12-23
+193-028,record,,fixed,cited page reopened 2026-12-23
+193-029,record,,fixed,cited page reopened 2026-12-23
+193-030,record,,fixed,cited page reopened 2026-12-23
+193-031,record,,fixed,cited page reopened 2026-12-23
+193-032,record,,ok,cited page reopened 2026-12-23
+193-033,record,,ok,cited page reopened 2026-12-23
+193-034,record,,fixed,cited page reopened 2026-12-23
+193-036,record,,fixed,cited page reopened 2026-12-23
+193-037,record,,fixed,cited page reopened 2026-12-23
+193-038,record,,fixed,cited page reopened 2026-12-23
+193-039,record,,fixed,cited page reopened 2026-12-23
+193-035,record,,fixed,cited page reopened 2026-12-23
+193-040,record,,fixed,cited page reopened 2026-12-23

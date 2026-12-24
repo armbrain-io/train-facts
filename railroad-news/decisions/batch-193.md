@@ -57,3 +57,8 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 101 of 192 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
 - Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
 - Latitude and longitude left blank.
+
+## Check, 2026-12-24 (UTC)
+- Every record checked against its cited pages (web reader, which summarizes).
+- 20 fixed, 193-002 removed (no date for the event). See batch-193-check.csv.
+- 193-017 now rests on a timeline page at crowsnest-highway.ca for the last spike date.
