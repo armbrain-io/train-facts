@@ -4292,12 +4292,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Adolphe Maugendre, Musée Carnavalet, G.52944, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Embarcad%C3%A8re_du_Chemin_de_Fer_de_l%27Est_%C3%A0_Paris,_G.52944.jpg>
   - Saved as: files/40-030-P1 (stories 40-030)
+- **Pc 20eme.JPG**
+  - License: Public domain
+  - Rights holder: kaiivin
+  - Credit line: kaiivin, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pc_20eme.JPG>
+  - Saved as: files/40-031-P1 (stories 40-031)
+- **CPA-Gare de Courcelles-Ceinture.jpg**
+  - License: Public domain
+  - Rights holder: Cadot, Paris
+  - Credit line: Cadot, Paris, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CPA-Gare_de_Courcelles-Ceinture.jpg>
+  - Saved as: files/40-035-P1 (stories 40-035)
 - **Caillebotte-PontdeL'Europe-Geneva.jpg**
   - License: Public domain
   - Rights holder: Gustave Caillebotte
   - Credit line: Gustave Caillebotte, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Caillebotte-PontdeL'Europe-Geneva.jpg>
   - Saved as: files/40-036-P1 (stories 40-036)
+- **Pas-des-Lanciers74.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fr.Latreille
+  - Credit line: Fr.Latreille, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pas-des-Lanciers74.JPG>
+  - Saved as: files/40-037-P1 (stories 40-037)
+- **Façade de la gare de Marseille-Saint-Charles-7689.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Raimond Spekking
+  - Credit line: Raimond Spekking, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Façade_de_la_gare_de_Marseille-Saint-Charles-7689.jpg>
+  - Saved as: files/40-037-P2 (stories 40-037)
+- **Aff ciwl orient express4 jw.jpg**
+  - License: Public domain
+  - Rights holder: Jules Chéret
+  - Credit line: Jules Chéret, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Aff_ciwl_orient_express4_jw.jpg>
+  - Saved as: files/41-005-P1 (stories 41-005)
 - **Gare du Nord, place Napoléon III, façade principale, 10ème arrondissement, Paris. PH9183.jpg**
   - License: CC0 1.0
   - Rights holder: None (public domain)
@@ -4310,12 +4340,78 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, from Jürgen Franzke (ed.), Orient-Express, König der Züge, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Orientexpress1883.JPG>
   - Saved as: files/41-007-P1 (stories 41-007)
+- **Mallet-404 Tournon 21 sept 1975.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Didier Duforest
+  - Credit line: Didier Duforest, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mallet-404_Tournon_21_sept_1975.jpg>
+  - Saved as: files/41-013-P1 (stories 41-013)
+- **Le Mastrou, locomotive-tender de type Mallet. Chemin de fer du Vivarais en Ardèche 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Celeda
+  - Credit line: Celeda, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Le_Mastrou,_locomotive-tender_de_type_Mallet._Chemin_de_fer_du_Vivarais_en_Ardèche_01.jpg>
+  - Saved as: files/41-013-P2 (stories 41-013)
+- **05.02.93 Calais-Maritime BB67619 (6287389446).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Phil Richards
+  - Credit line: Phil Richards, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:05.02.93_Calais-Maritime_BB67619_(6287389446).jpg>
+  - Saved as: files/41-014-P1 (stories 41-014)
 - **Gare de Laguépie par Cramos.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Cramos
   - Credit line: Cramos, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Lagu%C3%A9pie_par_Cramos.JPG>
   - Saved as: files/41-018-P1 (stories 41-018)
+- **Funiculaire de Montmartre, Paris 23 May 2014.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Roel Hemkes
+  - Credit line: Roel Hemkes, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Funiculaire_de_Montmartre,_Paris_23_May_2014.jpg>
+  - Saved as: files/41-024-P1 (stories 41-024)
+- **Station Porte Vincennes Métro Paris Ligne 1 - Paris XII (FR75) - 2022-06-28 - 4.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Chabe01
+  - Credit line: Chabe01, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Porte_Vincennes_Métro_Paris_Ligne_1_-_Paris_XII_(FR75)_-_2022-06-28_-_4.jpg>
+  - Saved as: files/41-026-P1 (stories 41-026)
+- **Metro de Paris - Ligne 1 - Porte Maillot 15.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Clicsouris
+  - Credit line: Clicsouris, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Metro_de_Paris_-_Ligne_1_-_Porte_Maillot_15.jpg>
+  - Saved as: files/41-026-P2 (stories 41-026)
+- **Paris Metro 2 Porte Dauphine Libellule.JPG**
+  - License: CC0
+  - Rights holder: Bellomonte
+  - Credit line: Bellomonte, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paris_Metro_2_Porte_Dauphine_Libellule.JPG>
+  - Saved as: files/41-027-P1 (stories 41-027)
+- **BV de Mont-Louis - La Cabanasse (2) par Cramos.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Cramos
+  - Credit line: Cramos, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BV_de_Mont-Louis_-_La_Cabanasse_(2)_par_Cramos.JPG>
+  - Saved as: files/41-030-P1 (stories 41-030)
+- **Gare de Villefranche Vernet Les Bains.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Minuellou
+  - Credit line: Minuellou, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Villefranche_Vernet_Les_Bains.JPG>
+  - Saved as: files/41-030-P2 (stories 41-030)
+- **Grand-Vallat-pont-11.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fr.Latreille
+  - Credit line: Fr.Latreille, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Grand-Vallat-pont-11.JPG>
+  - Saved as: files/41-034-P1 (stories 41-034)
+- **Ancienne voie du Central-Var-12.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fr.Latreille
+  - Credit line: Fr.Latreille, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ancienne_voie_du_Central-Var-12.JPG>
+  - Saved as: files/41-034-P2 (stories 41-034)
 - **Ligne de Plaisir - Grignon à Épône - Mézières - Beynes (78).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Parisdreux
@@ -4328,6 +4424,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Geralix, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Plaisir_-_Grignon_07.jpg>
   - Saved as: files/41-037-P2 (stories 41-037)
+- **Gare de Montérolier-Buchy - 2017.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Aristoi
+  - Credit line: Aristoi, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Montérolier-Buchy_-_2017.jpg>
+  - Saved as: files/41-038-P1 (stories 41-038)
 - **Amsterdam Sloterdijk Thalys PBA 4534 als THA 9352 naar Paris Nord (20821074945).jpg**
   - License: CC BY 2.0
   - Rights holder: Rob Dammers
