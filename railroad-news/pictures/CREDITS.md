@@ -596,6 +596,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: 7deAbril, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ponte_dom_Pedro_II_%E2%80%93_Cachoeira_-_S%C3%A3o_F%C3%A9lix_%E2%80%93_BA_3716.jpg>
   - Saved as: files/129-013-P1 (stories 129-013)
+- **Sanborn Fire Insurance Map from Sedalia, Pettis County, Missouri, 1908, Plate 0002.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Sanborn map, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Sedalia,_Pettis_County,_Missouri,_1908,_Plate_0002.jpg>
+  - Saved as: files/13-001-P1 (stories 13-001)
+- **Knobnoster 1-62,500 1915 - PCL Map Collection - pclmaps-topo-mo-knobnoster-1915.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: US Geological Survey, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Knobnoster_1-62,500_1915_-_PCL_Map_Collection_-_pclmaps-topo-mo-knobnoster-1915.jpg>
+  - Saved as: files/13-020-P1 (stories 13-020)
 - **Railway Station, Cairo. (NBY 419845).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1214,12 +1226,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Harry M. Pettit, Scribner's Magazine, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:PATH_junction.jpg>
   - Saved as: files/17-029-P1 (stories 17-029, 17-030, 17-031)
+- **Passengers walking through hallway at Pennsylvania Station, New York, New York LCCN2004670837.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Passengers_walking_through_hallway_at_Pennsylvania_Station,_New_York,_New_York_LCCN2004670837.jpg>
+  - Saved as: files/17-033-P1 (stories 17-033)
+- **2014-08-09 09 28 12 Panorama of Cherry Creek, Nevada from the east looking west from former Nevada State Route 489 (Cherry Creek Road, now part of White Pine County Route 21)-cropped.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Famartin
+  - Credit line: Famartin, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2014-08-09_09_28_12_Panorama_of_Cherry_Creek,_Nevada_from_the_east_looking_west_from_former_Nevada_State_Route_489_(Cherry_Creek_Road,_now_part_of_White_Pine_County_Route_21)-cropped.jpg>
+  - Saved as: files/181-002-P1 (stories 181-002)
 - **Nevada Northern No. 93 passing Ely Station.jpg**
   - License: CC BY 2.0
   - Rights holder: NOYB #1
   - Credit line: NOYB #1, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nevada_Northern_No._93_passing_Ely_Station.jpg>
-  - Saved as: files/181-003-P1 (stories 181-003)
+  - Saved as: files/181-002-P2 (stories 181-002, 181-003)
 - **Johnstown 357 crossing trestle at sunset, August 2016.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Kathyradziunas
@@ -1238,6 +1262,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Souvenir Post Card Co., via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rochester_Erie_Depot.jpg>
   - Saved as: files/181-035-P1 (stories 181-035)
+- **Putnamville United Methodist Church.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Nyttend, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Putnamville_United_Methodist_Church.jpg>
+  - Saved as: files/182-023-P1 (stories 182-023)
 - **North Geneva HD.JPG**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1280,12 +1310,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Beautiful_Southern_Pacific_Depot,_Tucson,_Arizona_(65322).jpg>
   - Saved as: files/183-003-P1 (stories 183-003)
+- **P&A passenger station Pensacola.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: State Library and Archives of Florida, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:P%26A_passenger_station_Pensacola.jpg>
+  - Saved as: files/183-005-P1 (stories 183-005)
+- **Pensacola and Atlantic RR map 1885.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Poole Brothers, State Library and Archives of Florida, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pensacola_and_Atlantic_RR_map_1885.jpg>
+  - Saved as: files/183-005-P2 (stories 183-005)
 - **Johnstown Inclined Plane.jpg**
   - License: CC BY 3.0
   - Rights holder: Niagara
   - Credit line: Niagara, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Johnstown_Inclined_Plane.jpg>
   - Saved as: files/183-010-P1 (stories 183-010)
+- **Culpeper Court House, Va. Freight train on Orange and Alexandria Railroad LOC cwpb.01079.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Timothy H. O'Sullivan, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Culpeper_Court_House,_Va._Freight_train_on_Orange_and_Alexandria_Railroad_LOC_cwpb.01079.jpg>
+  - Saved as: files/183-014-P1 (stories 183-014)
 - **Depot ca1867 Topeka Kansas USA 5096005535.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
