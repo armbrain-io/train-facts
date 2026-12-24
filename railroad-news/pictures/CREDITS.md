@@ -3127,7 +3127,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Imperial Household Ministry (Japan)
   - Credit line: Imperial Household Ministry (Japan), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway.JPG>
-  - Saved as: files/213-019-P1 (stories 213-019, 56-012)
+  - Saved as: files/213-019-P1 (stories 213-019, 56-011, 56-012)
 - **Sapporo Station of Horonai Railway.JPG**
   - License: Public domain
   - Rights holder: Imperial Household Ministry (Japan)
@@ -5467,7 +5467,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: From James Stafford Ransome, Japan in Transition, 1899; British Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Shimbashi_Station_1899.jpg>
-  - Saved as: files/56-003-P1 (stories 56-003)
+  - Saved as: files/56-003-P1 (stories 56-003, 56-018)
 - **No.199 steam locomotive of Nippon Railway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -5480,6 +5480,90 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: © DAJF / Wikimedia Commons / CC BY-SA 3.0
   - Page: <https://commons.wikimedia.org/wiki/File:Edmund_Morel_grave_Yokohama_20061104.JPG>
   - Saved as: files/56-007-P2 (stories 56-007)
+- **JR West Kobe Station 150th anniversary ceremony for Kobe-Osaka railway connection 2024-05-11.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Masahiko OHKUBO
+  - Credit line: Masahiko OHKUBO, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JR_West_Kobe_Station_150th_anniversary_ceremony_for_Kobe-Osaka_railway_connection_2024-05-11.jpg>
+  - Saved as: files/56-009-P1 (stories 56-009)
+- **Kobe station north side.JPG**
+  - License: CC BY 2.5
+  - Rights holder: Tomomarusan
+  - Credit line: Tomomarusan, CC BY 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kobe_station_north_side.JPG>
+  - Saved as: files/56-009-P2 (stories 56-009, 56-018)
+- **JRW osaka-station 201104.jpg**
+  - License: CC BY 3.0
+  - Rights holder: w0746203-1
+  - Credit line: w0746203-1, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JRW_osaka-station_201104.jpg>
+  - Saved as: files/56-009-P3 (stories 56-009)
+- **Temiya station in HokkaidoTankoTetsudo era.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (uploaded by Nisanyongo)
+  - Credit line: Unknown author (uploaded by Nisanyongo), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Temiya_station_in_HokkaidoTankoTetsudo_era.jpg>
+  - Saved as: files/56-011-P2 (stories 56-011)
+- **Horsecar between Nihonbashi and Kyobashi in Tokyo.jpg**
+  - License: Public domain
+  - Rights holder: Koeisai (紅栄斎)
+  - Credit line: Koeisai (紅栄斎), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Horsecar_between_Nihonbashi_and_Kyobashi_in_Tokyo.jpg>
+  - Saved as: files/56-013-P1 (stories 56-013)
+- **BotchanTrainNo.1Original.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Kone
+  - Credit line: Kone, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BotchanTrainNo.1Original.jpg>
+  - Saved as: files/56-016-P1 (stories 56-016)
+- **BOCCAN1930.JPG**
+  - License: Public domain
+  - Rights holder: Iyo Railway and Electric Company
+  - Credit line: Iyo Railway and Electric Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BOCCAN1930.JPG>
+  - Saved as: files/56-016-P2 (stories 56-016)
+- **Shimbashi Station Hiroshige III.jpg**
+  - License: Public domain
+  - Rights holder: Hiroshige III
+  - Credit line: Hiroshige III, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Shimbashi_Station_Hiroshige_III.jpg>
+  - Saved as: files/56-018-P2 (stories 56-018)
+- **Train entering the Usui Pass tunnel 1950s.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Project Kei
+  - Credit line: Project Kei, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_entering_the_Usui_Pass_tunnel_1950s.jpg>
+  - Saved as: files/56-020-P1 (stories 56-020)
+- **Usui-Bridge-3.jpg**
+  - License: Public domain
+  - Rights holder: Cassiopeia sweet
+  - Credit line: Cassiopeia sweet, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Usui-Bridge-3.jpg>
+  - Saved as: files/56-020-P2 (stories 56-020)
+- **糸崎駅01.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Taisyo
+  - Credit line: Taisyo, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:糸崎駅01.jpg>
+  - Saved as: files/56-021-P1 (stories 56-021)
+- **The Street railway journal (Jun. 1897) pp. 340 Kioto Water Power and Electric Railway.jpg**
+  - License: Public domain
+  - Rights holder: McGraw Publishing Company
+  - Credit line: McGraw Publishing Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Street_railway_journal_(Jun._1897)_pp._340_Kioto_Water_Power_and_Electric_Railway.jpg>
+  - Saved as: files/56-022-P1 (stories 56-022)
+- **電車発祥記念碑.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: ＋－ (Japanese Wikipedia)
+  - Credit line: ＋－ (Japanese Wikipedia), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:電車発祥記念碑.jpg>
+  - Saved as: files/56-022-P2 (stories 56-022)
+- **Aomori Hakkodamaru.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: MaedaAkihiko
+  - Credit line: MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Aomori_Hakkodamaru.jpg>
+  - Saved as: files/56-036-P1 (stories 56-036)
 - **JR Maiko Station.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: KishujiRapid
@@ -5492,6 +5576,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Asahi Shimbun, 1912, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Emperor_Meiji_Taimo1912.jpg>
   - Saved as: files/56-042-P1 (stories 56-042)
+- **Shinkansen type 0 Hikari 19890506a.jpg**
+  - License: Public domain
+  - Rights holder: Cassiopeia sweet
+  - Credit line: Cassiopeia sweet, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Shinkansen_type_0_Hikari_19890506a.jpg>
+  - Saved as: files/57-003-P1 (stories 57-003)
+- **清流みはらし駅 ホーム.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: JobanATOS
+  - Credit line: JobanATOS, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:清流みはらし駅_ホーム.jpg>
+  - Saved as: files/57-007-P1 (stories 57-007)
 - **Early GIPR Railway Timetable, Bombay Times 8-4-1853.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0)
