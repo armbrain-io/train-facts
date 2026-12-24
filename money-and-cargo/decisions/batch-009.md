@@ -32,3 +32,6 @@
 - Missing: published freight rates by route and cargo (all seven rates are averages), fares by class and sleeping-car prices, 1929 figures, farm day pay, water, repairs and insurance, from-and-to shipments, and which shops struck in 1922. No source read here names the cause of any change.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Recheck (December 24)
+- This replaces two lines above: net figures are not labelled "before interest", and only RATE-009-007 is marked average, because the other six rate tables do not say average, published or paid.
