@@ -6794,18 +6794,108 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: shankar s., CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ottawa%27s_old_Union_Station_(20131969953).jpg>
   - Saved as: files/69-036-P1 (stories 69-036)
+- **Cartelón anunciando el primer ferrocarril de México (14-9-1850).png**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cartelón_anunciando_el_primer_ferrocarril_de_México_(14-9-1850).png>
+  - Saved as: files/70-001-P1 (stories 70-001)
+- **Casimiro Castro - The Villa de Guadalupe Seen from a Hot-air Ballon - Google Art Project.jpg**
+  - License: Public domain
+  - Rights holder: Casimiro Castro
+  - Credit line: Casimiro Castro, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Casimiro_Castro_-_The_Villa_de_Guadalupe_Seen_from_a_Hot-air_Ballon_-_Google_Art_Project.jpg>
+  - Saved as: files/70-003-P1 (stories 70-003)
 - **23Panorama de Puebla-Tomado desde El Fuerte Guadalupe.png**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Casimiro Castro, Album del Ferrocarril Mexicano, 1877, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:23Panorama_de_Puebla-Tomado_desde_El_Fuerte_Guadalupe.png>
   - Saved as: files/70-010-P1 (stories 70-010)
+- **13Puente de Metlac.png**
+  - License: Public domain
+  - Rights holder: Casimiro Castro
+  - Credit line: Casimiro Castro, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:13Puente_de_Metlac.png>
+  - Saved as: files/70-012-P1 (stories 70-012)
+- **Recuerdo de Mexico, Puente de Metlac (Ferrocarril Mexicano), asset e1FFQcEaJZWkcOrWmYAHnjaR.jpg**
+  - License: CC0
+  - Rights holder: MAS museum, Antwerp
+  - Credit line: MAS museum, Antwerp, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Recuerdo_de_Mexico,_Puente_de_Metlac_(Ferrocarril_Mexicano),_asset_e1FFQcEaJZWkcOrWmYAHnjaR.jpg>
+  - Saved as: files/70-012-P2 (stories 70-012)
+- **Ex Convento Franciscano San Diego de Alcalá,Cuautla,Morelos,México. (5907197630).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Catedrales e Iglesias
+  - Credit line: Catedrales e Iglesias, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ex_Convento_Franciscano_San_Diego_de_Alcalá,Cuautla,Morelos,México._(5907197630).jpg>
+  - Saved as: files/70-016-P1 (stories 70-016)
+- **Vagón y parte de la estación de Tren en Cuautla y del Museo Vivencial Ferrocarril 279.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Logue 0019
+  - Credit line: Logue 0019, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vagón_y_parte_de_la_estación_de_Tren_en_Cuautla_y_del_Museo_Vivencial_Ferrocarril_279.jpg>
+  - Saved as: files/70-016-P2 (stories 70-016)
+- **Map of the Mexican National Railway showing the lines granted by the Mexican government to the Mexican National Construction Company (Palmer-Sullivan concession) LOC 2006635259.tif**
+  - License: Public domain
+  - Rights holder: Gustave Niox; Mexican National Construction Company
+  - Credit line: Gustave Niox; Mexican National Construction Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_of_the_Mexican_National_Railway_showing_the_lines_granted_by_the_Mexican_government_to_the_Mexican_National_Construction_Company_(Palmer-Sullivan_concession)_LOC_2006635259.tif>
+  - Saved as: files/70-018-P1 (stories 70-018, 70-023)
+- **Estación del Golfo Monterrey 1899.jpg**
+  - License: Public domain
+  - Rights holder: Reau Campbell, Sonora News Company
+  - Credit line: Reau Campbell, Sonora News Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_del_Golfo_Monterrey_1899.jpg>
+  - Saved as: files/70-018-P2 (stories 70-018)
+- **Nogales, Arizona near the International Border.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ken Lund
+  - Credit line: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nogales,_Arizona_near_the_International_Border.jpg>
+  - Saved as: files/70-019-P1 (stories 70-019)
+- **Mexican Central Railway train.jpg**
+  - License: Public domain
+  - Rights holder: William Henry Jackson
+  - Credit line: William Henry Jackson, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mexican_Central_Railway_train.jpg>
+  - Saved as: files/70-021-P1 (stories 70-021)
+- **Station on Mexican National railway LCCN2014688842.jpg**
+  - License: Public domain
+  - Rights holder: Bain News Service
+  - Credit line: Bain News Service, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_on_Mexican_National_railway_LCCN2014688842.jpg>
+  - Saved as: files/70-023-P1 (stories 70-023)
+- **Toma aérea de la estación Salina Cruz 04.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: ProtoplasmaKid
+  - Credit line: ProtoplasmaKid, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Toma_aérea_de_la_estación_Salina_Cruz_04.jpg>
+  - Saved as: files/70-034-P1 (stories 70-034)
+- **Ferrocarril del Istmo de Tehuantepec (FIT) 2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: ProtoplasmaKid
+  - Credit line: ProtoplasmaKid, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarril_del_Istmo_de_Tehuantepec_(FIT)_2.jpg>
+  - Saved as: files/70-034-P2 (stories 70-034)
 - **U.S. President William Taft and Mexican President Porfirio Díaz, posed in the Ciudad Juarez Customs House with Captain Archibald Butt (left) and Colonel Pablos Escandon (right) LCCN91789772.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Fred J. Feldman, Library of Congress, LCCN 91789772, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:U.S._President_William_Taft_and_Mexican_President_Porfirio_D%C3%ADaz,_posed_in_the_Ciudad_Juarez_Customs_House_with_Captain_Archibald_Butt_(left)_and_Colonel_Pablos_Escandon_(right)_LCCN91789772.jpg>
   - Saved as: files/70-039-P1 (stories 70-039)
+- **Tren Maya Estación S. F. Campeche Piso Superior.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Park1996
+  - Credit line: Park1996, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_Maya_Estación_S._F._Campeche_Piso_Superior.jpg>
+  - Saved as: files/71-017-P1 (stories 71-017)
+- **Tren Maya Estación S. F. Campeche Piso Inferior.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Park1996
+  - Credit line: Park1996, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_Maya_Estación_S._F._Campeche_Piso_Inferior.jpg>
+  - Saved as: files/71-017-P2 (stories 71-017)
 - **Varshavsky Rail Terminal (Saint Petersburg) 28.jpg**
   - License: CC BY 4.0
   - Rights holder: MBH
@@ -6824,6 +6914,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dmitry Fomin, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0_%D0%92%D0%B0%D1%80%D1%88._%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB.jpg>
   - Saved as: files/72-015-P1 (stories 72-015)
+- **Kuala Sepetang 14.jpg**
+  - License: CC0
+  - Rights holder: Slleong
+  - Credit line: Slleong, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kuala_Sepetang_14.jpg>
+  - Saved as: files/74-001-P1 (stories 74-001)
+- **Kuala Sepetang 15.jpg**
+  - License: CC0
+  - Rights holder: Slleong
+  - Credit line: Slleong, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kuala_Sepetang_15.jpg>
+  - Saved as: files/74-001-P2 (stories 74-001)
+- **KTMB Class 92 SCS 14 KL Sentral Junction.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Riddle
+  - Credit line: Riddle, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KTMB_Class_92_SCS_14_KL_Sentral_Junction.jpg>
+  - Saved as: files/74-002-P1 (stories 74-002)
+- **Railway.JPG**
+  - License: Public domain
+  - Rights holder: Wikivoyage user (WT-shared) Traveller
+  - Credit line: Wikivoyage user (WT-shared) Traveller, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway.JPG>
+  - Saved as: files/74-007-P1 (stories 74-007)
+- **Johor Bahrus gamla järnvägsstation med Princess Cove i bakgrunden.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Johan Jönsson (Julle)
+  - Credit line: Johan Jönsson (Julle), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Johor_Bahrus_gamla_järnvägsstation_med_Princess_Cove_i_bakgrunden.jpg>
+  - Saved as: files/74-007-P2 (stories 74-007)
 - **Railway platforms and lines at the Tanjong Pagar Railway Station (1).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: EquatorialSky2
@@ -6890,6 +7010,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Leiden University Libraries (KITLV), CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ombilin_steenkolenmijn_te_Sawahloento,_KITLV_179173.tiff>
   - Saved as: files/76-007-P2 (stories 76-007)
+- **Locomotive Remains on the Pekanbaru Death Railway.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Osiris09 (photo by Amanda Farrell)
+  - Credit line: Osiris09 (photo by Amanda Farrell), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_Remains_on_the_Pekanbaru_Death_Railway.jpg>
+  - Saved as: files/76-018-P1 (stories 76-018)
 - **Tugu Station, Daerah Istimewa Jogjakarta (1953), p564.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6932,12 +7058,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Gyr200, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nusantara-Explorer_at_Bandung_Station.jpg>
   - Saved as: files/76-035-P1 (stories 76-035)
+- **Be'ersheva Tzafon Train Station 6.jpg**
+  - License: CC BY 2.0
+  - Rights holder: heatkernel
+  - Credit line: heatkernel, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Be'ersheva_Tzafon_Train_Station_6.jpg>
+  - Saved as: files/77-003-P1 (stories 77-003)
 - **Jerusalem Railway Station2.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: American Colony Jerusalem, Library of Congress, restored by Michel Vuijlsteke, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Jerusalem_Railway_Station2.jpg>
   - Saved as: files/77-004-P2 (stories 77-004)
+- **Tel Aviv Light Rail Red line passangers 01.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Nizzan Cohen
+  - Credit line: Nizzan Cohen, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tel_Aviv_Light_Rail_Red_line_passangers_01.jpg>
+  - Saved as: files/77-006-P1 (stories 77-006)
+- **Tel Aviv Light Rail Miri Regev.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Nizzan Cohen
+  - Credit line: Nizzan Cohen, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tel_Aviv_Light_Rail_Miri_Regev.jpg>
+  - Saved as: files/77-006-P2 (stories 77-006)
+- **Tel Aviv Light Rail 01.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Nizzan Cohen
+  - Credit line: Nizzan Cohen, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tel_Aviv_Light_Rail_01.jpg>
+  - Saved as: files/77-006-P3 (stories 77-006)
+- **תחנת עפולה.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Vladislav22
+  - Credit line: Vladislav22, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:תחנת_עפולה.jpg>
+  - Saved as: files/77-023-P1 (stories 77-023)
+- **תחנת רכבת עפולה.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Nir Vadel (ניר ודל)
+  - Credit line: Nir Vadel (ניר ודל), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:תחנת_רכבת_עפולה.jpg>
+  - Saved as: files/77-023-P2 (stories 77-023)
+- **Israel Tel Aviv Savidor station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Eurovaran
+  - Credit line: Eurovaran, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Israel_Tel_Aviv_Savidor_station.jpg>
+  - Saved as: files/77-028-P1 (stories 77-028)
+- **Tel Aviv Central Railway Station Northern Entrance 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ynhockey
+  - Credit line: Ynhockey, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tel_Aviv_Central_Railway_Station_Northern_Entrance_01.jpg>
+  - Saved as: files/77-028-P2 (stories 77-028)
 - **First railway from Darulaman to Kabul.jpg**
   - License: Public domain
   - Rights holder: Wilhelm Rieck
@@ -6992,6 +7166,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Manfred Schröter, Berga, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hk1_No_293_locomotive.jpg>
   - Saved as: files/79-010-P1 (stories 79-010)
+- **Järvenpää Railway Station in June 2024 01.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Sinikka Halme
+  - Credit line: Sinikka Halme, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Järvenpää_Railway_Station_in_June_2024_01.jpg>
+  - Saved as: files/79-021-P1 (stories 79-021)
+- **Helsinki - Hämeenlinna 1862 - 1962.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: JIP
+  - Credit line: JIP, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Helsinki_-_Hämeenlinna_1862_-_1962.jpg>
+  - Saved as: files/79-021-P2 (stories 79-021)
 - **Haparanda-Tornio rail bridge Sep2008.jpg**
   - License: Public domain
   - Rights holder: Methem
