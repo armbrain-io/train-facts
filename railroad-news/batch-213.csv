@@ -31,3 +31,11 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 213-030,1907-06,month,"Coburg, Melbourne, Victoria",Australia,,,Northern Tramway Company,daily life,William Ewins,,,£1 12s claimed; 18s costs,,,"William Ewins, who ran the horse trams, went to court over £1 12s in unpaid tickets. He won, and got 18 shillings for his costs."
 213-031,1915-12-05,day,"Coburg, Melbourne, Victoria",Australia,,,"Melbourne, Brunswick and Coburg Tramways Trust",daily life,,,,cars sold for £4 10s to £7 10s,,Electric trams opened on the route on 27 April 1916.,"The last horse tram on the Coburg line left Moreland Road at five past eleven on a Sunday night. The cars and horses were sold off in May, some of the cars for under £6."
 213-032,1927-09-16,day,"Batman Avenue, Melbourne, Victoria",Australia,,,Melbourne & Metropolitan Tramways Board,first run,,,,1s fare,,It stopped in 1936 when all-night trams began.,"Melbourne sent out its first tourist tram, a round trip through the leafy suburbs for a shilling. Nearly 25,000 people rode it in nine months."
+213-033,1860-07-04,day,"Parramatta, New South Wales",Australia,,,,opening,,,,,,,"The railway reached Parramatta, and mail began going there by train before continuing by road."
+213-034,1988-11-25,day,"Tenterfield, New South Wales",Australia,,,,daily life,,,,,,,The last mail train departed from Tenterfield.
+213-035,1894,year,"Lismore, New South Wales",Australia,,,,opening,,,,,,,"A crowd estimated at 9,000 turned out for the official opening of the first section of the Casino to Murwillumbah line, with a triumphal arch over Woodlark Street in Lismore."
+213-036,1951-12-11,day,"Coonabarabran, New South Wales",Australia,,,,wreck,,,,,,,A train was derailed at Coonabarabran.
+213-037,1948,year,"Booyong to Ballina, New South Wales",Australia,,,,storm,,,,,,,Landslips stopped the trains between Booyong and Ballina.
+213-038,2004-05-15,day,"Casino to Murwillumbah, New South Wales",Australia,,,,business,,,,,,,Services on the Casino to Murwillumbah line were suspended.
+213-039,1887-09,month,"Queanbeyan, New South Wales",Australia,,,,opening,,,,,,,The railway was opened to Queanbeyan.
+213-040,1889-05,month,"Cooma, New South Wales",Australia,,,,opening,,,,,,,Cooma station officially opened.

@@ -1,17 +1,17 @@
 museum_id,name,country,city,website,listed_from,status,pages_searched,records_added,note,checked_date
-D-001,Transport Heritage NSW,Australia,Sydney,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-002,Byron Bay Train,Australia,Byron Bay,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-001,Transport Heritage NSW,Australia,Sydney,https://www.thnsw.com.au,Wikipedia List of heritage railways in Australia,searched,history and mail train posts,2,,2026-12-24
+D-002,Byron Bay Train,Australia,Byron Bay,https://byronbaytrain.com.au,Wikipedia List of heritage railways in Australia,searched,history page,4,,2026-12-24
 D-003,Campbelltown Narrow Gauge Railway,Australia,Campbelltown NSW,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-004,Cooma Monaro Railway,Australia,Cooma,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-004,Cooma Monaro Railway,Australia,Cooma,https://cmrailway.org.au,Wikipedia List of heritage railways in Australia,searched,history page,5,,2026-12-24
 D-005,Crookwell Heritage Railway,Australia,Crookwell,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-006,Dorrigo Steam Railway and Museum,Australia,Dorrigo,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-006,Dorrigo Steam Railway and Museum,Australia,Dorrigo,,Wikipedia List of heritage railways in Australia,partly,web search,0,own website not found by search,2026-12-24
 D-007,Glenreagh Mountain Railway,Australia,Glenreagh,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-008,Illawarra Light Railway Museum,Australia,Albion Park Rail,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-008,Illawarra Light Railway Museum,Australia,Albion Park Rail,https://ilrms.com.au,Wikipedia List of heritage railways in Australia,searched,museum history page,1,,2026-12-24
 D-009,Kandos-Rylstone Heritage Railway,Australia,Kandos,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-010,Katoomba Scenic Railway,Australia,Katoomba,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-011,Lachlan Valley Railway,Australia,Cowra,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-010,Katoomba Scenic Railway,Australia,Katoomba,https://www.scenicworld.com.au,Wikipedia List of heritage railways in Australia,searched,about page,1,,2026-12-24
+D-011,Lachlan Valley Railway,Australia,Cowra,,Wikipedia List of heritage railways in Australia,partly,web search,0,own website not found by search,2026-12-24
 D-012,Ladysmith Tourist Railway,Australia,Ladysmith,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-013,Lake Macquarie Light Rail,Australia,Toronto NSW,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-013,Lake Macquarie Light Rail,Australia,Toronto NSW,,Wikipedia List of heritage railways in Australia,partly,web search,0,own website not found by search,2026-12-24
 D-014,Lithgow State Mine Railway,Australia,Lithgow,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-015,Michelago Tourist Railway,Australia,Michelago,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-016,Newington Armory Railway,Australia,Sydney Olympic Park,,Wikipedia List of heritage railways in Australia,not searched,,0,,
