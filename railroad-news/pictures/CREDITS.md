@@ -680,6 +680,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: US Geological Survey, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Knobnoster_1-62,500_1915_-_PCL_Map_Collection_-_pclmaps-topo-mo-knobnoster-1915.jpg>
   - Saved as: files/13-020-P1 (stories 13-020)
+- **010 1941 - Mustafa Adela at El Kantara station, Egypt (by Dvr Tom Beazley).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Tom Beazley, published by aussiejeff
+  - Credit line: Tom Beazley, published by aussiejeff, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:010_1941_-_Mustafa_Adela_at_El_Kantara_station,_Egypt_(by_Dvr_Tom_Beazley).jpg>
+  - Saved as: files/130-003-P1 (stories 130-003)
+- **Kantara East. the Officers' Train Art.IWMART1701.jpg**
+  - License: Public domain
+  - Rights holder: James McBey
+  - Credit line: James McBey, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kantara_East._the_Officers'_Train_Art.IWMART1701.jpg>
+  - Saved as: files/130-003-P2 (stories 130-003, 89-024)
+- **Boot in het Suez kanaal op hoogte van Kantara Suez kanaal, Kantara (titel op object) No 61. Station de Kantara (titel op object), RP-F-00-5018-10.jpg**
+  - License: CC0
+  - Rights holder: Hippolyte Arnoux, Rijksmuseum
+  - Credit line: Hippolyte Arnoux, Rijksmuseum, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Boot_in_het_Suez_kanaal_op_hoogte_van_Kantara_Suez_kanaal,_Kantara_(titel_op_object)_No_61._Station_de_Kantara_(titel_op_object),_RP-F-00-5018-10.jpg>
+  - Saved as: files/130-003-P3 (stories 130-003)
 - **Railway Station, Cairo. (NBY 419845).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -8402,6 +8420,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bob Adams, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SAR_Coach_51_(8669452966).jpg>
   - Saved as: files/88-008-P1 (stories 88-008)
+- **Misr Station, Alexandria, Egypt.jpeg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: E. E. Blum
+  - Credit line: E. E. Blum, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Misr_Station,_Alexandria,_Egypt.jpeg>
+  - Saved as: files/89-017-P1 (stories 89-017)
+- **Misr Train Station, Alexandria.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Abdelrhman 1990
+  - Credit line: Abdelrhman 1990, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Misr_Train_Station,_Alexandria.jpg>
+  - Saved as: files/89-017-P2 (stories 89-017)
+- **Station de Chemin de Fer a Serrephaum (vintage Zangaki Brothers albumine photo) - 2-4-0 steam locomotive and a passenger train in 1875.jpg**
+  - License: Public domain
+  - Rights holder: Zangaki Brothers
+  - Credit line: Zangaki Brothers, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_de_Chemin_de_Fer_a_Serrephaum_(vintage_Zangaki_Brothers_albumine_photo)_-_2-4-0_steam_locomotive_and_a_passenger_train_in_1875.jpg>
+  - Saved as: files/89-019-P1 (stories 89-019)
+- **Assuan The Railway Station, asset Z2LfLgUaVIVEZdOWTLsid9ll.jpg**
+  - License: CC0
+  - Rights holder: Unknown author, MAS Antwerp collection
+  - Credit line: Unknown author, MAS Antwerp collection, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Assuan_The_Railway_Station,_asset_Z2LfLgUaVIVEZdOWTLsid9ll.jpg>
+  - Saved as: files/89-023-P1 (stories 89-023)
+- **Assuan The Gardens and Railway Station, asset r1WHjXRUkmFtSXjvHL5Xy3P1.jpg**
+  - License: CC0
+  - Rights holder: Unknown author, MAS Antwerp collection
+  - Credit line: Unknown author, MAS Antwerp collection, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Assuan_The_Gardens_and_Railway_Station,_asset_r1WHjXRUkmFtSXjvHL5Xy3P1.jpg>
+  - Saved as: files/89-023-P2 (stories 89-023)
+- **El Ferdan Railway Bridge.jpg**
+  - License: Public domain
+  - Rights holder: H Nawara
+  - Credit line: H Nawara, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:El_Ferdan_Railway_Bridge.jpg>
+  - Saved as: files/89-024-P2 (stories 89-024, 89-027)
+- **USS James E. Williams passes the El Ferdan Swing Bridge.jpg**
+  - License: CC BY 2.0
+  - Rights holder: U.S. Navy photo by Daniel Meshel
+  - Credit line: U.S. Navy photo by Daniel Meshel, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:USS_James_E._Williams_passes_the_El_Ferdan_Swing_Bridge.jpg>
+  - Saved as: files/89-027-P2 (stories 89-027)
 - **Oujda gare 002.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Moonik
@@ -8438,6 +8498,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bmnda, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ngaoundéré_camrail_railway_station_1.jpg>
   - Saved as: files/90-037-P2 (stories 90-037)
+- **La gare de Lorient - btv1b90342588.jpg**
+  - License: Public domain
+  - Rights holder: Agence de presse Meurisse
+  - Credit line: Agence de presse Meurisse, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_gare_de_Lorient_-_btv1b90342588.jpg>
+  - Saved as: files/91-001-P1 (stories 91-001)
+- **ES 11934 - LORIENT - La Gare.jpg**
+  - License: Public domain
+  - Rights holder: ES (publisher), scan by Claude villetaneuse
+  - Credit line: ES (publisher), scan by Claude villetaneuse, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ES_11934_-_LORIENT_-_La_Gare.jpg>
+  - Saved as: files/91-001-P2 (stories 91-001)
 - **Gare-Layrac-1900.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -8456,6 +8528,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: André Salles, Bibliothèque nationale de France, Société de Géographie, SG XXCM-892, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tonkin._Langson._Le_G(%C3%A9n%C3%A9ra)l_Sou_visitant_le_chemin_de_fer._A_la_gauche_du_G(%C3%A9n%C3%A9ra)l_Sou-_d%27abord_M._Bons_d%27Anty,_consul_%C3%A0_Lang-Tcheou,_ensuite_le_Cdt_Lyautey_-_(photogr.)_A._S(alles)_-_btv1b53181486t_(1_of_3).jpg>
   - Saved as: files/96-019-P1 (stories 96-019)
+- **Der Eisenbahnhof in Carlsruhe - LABW - Generallandesarchiv Karlsruhe J-B Karlsruhe 175.jpeg**
+  - License: CC BY 4.0
+  - Rights holder: Ludwig Hoffmeister, Landesarchiv Baden-Württemberg
+  - Credit line: Ludwig Hoffmeister, Landesarchiv Baden-Württemberg, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Der_Eisenbahnhof_in_Carlsruhe_-_LABW_-_Generallandesarchiv_Karlsruhe_J-B_Karlsruhe_175.jpeg>
+  - Saved as: files/97-003-P1 (stories 97-003)
+- **Bahnhof in Karlsruhe - LABW - Generallandesarchiv Karlsruhe S Thomas Kellner K 5, 42.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Landesarchiv Baden-Württemberg
+  - Credit line: Landesarchiv Baden-Württemberg, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_in_Karlsruhe_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_5,_42.jpg>
+  - Saved as: files/97-003-P2 (stories 97-003)
+- **Höllental, Hirschsprung- Ausblick durchs Fenster des fahrenden Salonwagens vom Führerstand - LABW - Staatsarchiv Freiburg W 134 Nr. 037023b.jpeg**
+  - License: CC BY 4.0
+  - Rights holder: Willy Pragher, Landesarchiv Baden-Württemberg
+  - Credit line: Willy Pragher, Landesarchiv Baden-Württemberg, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Höllental,_Hirschsprung-_Ausblick_durchs_Fenster_des_fahrenden_Salonwagens_vom_Führerstand_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._037023b.jpeg>
+  - Saved as: files/97-008-P1 (stories 97-008)
+- **Alstom Coradia Continental auf der Höllentalbahn in Falkensteig bei der Ausfahrt aus dem Unteren Hirschsprungtunnel.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Andreas Schwarzkopf
+  - Credit line: Andreas Schwarzkopf, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Alstom_Coradia_Continental_auf_der_Höllentalbahn_in_Falkensteig_bei_der_Ausfahrt_aus_dem_Unteren_Hirschsprungtunnel.jpg>
+  - Saved as: files/97-008-P2 (stories 97-008)
 - **Arlbergbahn km122p6 BauSchmiedtobevia Arlbergbahn05 01 cropped.jpg**
   - License: CC BY 4.0
   - Rights holder: German Wolf
