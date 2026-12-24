@@ -22,7 +22,7 @@
 ## Left out on purpose
 - 1852: printed net 99,890 does not fit receipts less expenses (79,890).
 - Orléans milk tariff "0 fr. 17" and "0 fr. 25" a litre: receipts divided by litres give about 0.018, so the decimals look misprinted.
-- Mantes milk receipts: first digit badly printed.
+- Mantes milk receipts: first digit badly printed (the total less the other stations gives 80,322.50).
 - Underground miners 1934, whole of France: 35.37 does not fit the four quarters (35.55 to 35.58).
 - Rail contracts dated 1863 or 1865 and the Est contracts of 1846: the 3 and the 5 look alike there.
 
@@ -33,3 +33,6 @@
 
 ## Gaps
 - Nothing for the 1880s to 1900s except yearly totals, no railway pay by job, nothing for the 1940s, and no company accounts between 1906 and 1932.
+
+## After the check
+- 99 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
