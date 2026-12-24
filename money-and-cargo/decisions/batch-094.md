@@ -33,3 +33,12 @@
 ## Gaps
 - No price found for bees, pigeons, race horses, flowers, corpses, fireworks, paintings, snow, silk or live fish.
 - Countries covered are only the United States, Belgium, Britain and Ireland.
+
+## Check
+- All 76 records were reopened at their source. No figure was wrong and none was removed. The log is batch-094-check.csv.
+- Burlington route weights are official averages from a set weighing period and are the basis of pay, not November traffic. The summaries now say so.
+- The Burlington booklet was checked only on the Project Gutenberg typed copy, not on a scan. Its tables add up.
+- The Belgian report's cited pages do not name Belgium: the country quote names Brussels.
+
+## After the check
+- 76 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
