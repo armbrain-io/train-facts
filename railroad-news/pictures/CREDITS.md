@@ -1712,6 +1712,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
   - Saved as: files/201-037-P1 (stories 201-037, 50-022)
+- **https://digitaltmuseum.se/021018122147/visby-station-med-gotlands-jarnvag-gj-nc-44-narmast-i-bild-denna-benamns**
+  - License: Public domain mark (CC pdm)
+  - Rights holder: None (public domain)
+  - Credit line: Järnvägsmuseet, via DigitaltMuseum (JvmKDAJ04960)
+  - Page: <https://digitaltmuseum.se/021018122147/visby-station-med-gotlands-jarnvag-gj-nc-44-narmast-i-bild-denna-benamns>
+  - Saved as: files/202-019-P1 (stories 202-019)
+- **https://digitaltmuseum.se/021018138282/tag-vid-visby-station-cirka-ar-1910**
+  - License: Public domain mark (CC pdm)
+  - Rights holder: None (public domain)
+  - Credit line: Järnvägsmuseet, via DigitaltMuseum (JvmKDAA08995)
+  - Page: <https://digitaltmuseum.se/021018138282/tag-vid-visby-station-cirka-ar-1910>
+  - Saved as: files/202-019-P2 (stories 202-019)
 - **Sosnowiec - Dworzec W. W. 1921 (71432491).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1724,6 +1736,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, 1896, Hungarian Electronic Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:K%C3%B6nig_Franz_Joseph_I._er%C3%B6ffnet_die_F%C3%B6ldalatti_-_1896.jpg>
   - Saved as: files/203-041-P1 (stories 203-041)
+- **https://www.rijksmuseum.nl/en/collection/RP-F-F12052**
+  - License: Public domain (Public Domain Mark 1.0)
+  - Rights holder: None (public domain)
+  - Credit line: Possibly Andries Jager or Francis Frith, Rijksmuseum (RP-F-F12052)
+  - Page: <https://www.rijksmuseum.nl/en/collection/RP-F-F12052>
+  - Saved as: files/204-008-P1 (stories 204-008)
+- **https://digitaltmuseum.se/021018131226/ervalla-station-foreningsstation-med-nora-ervalla-jarnvag-nora-bergslags**
+  - License: Public domain mark (CC pdm)
+  - Rights holder: None (public domain)
+  - Credit line: Järnvägsmuseet, via DigitaltMuseum (JvmKDAA01564)
+  - Page: <https://digitaltmuseum.se/021018131226/ervalla-station-foreningsstation-med-nora-ervalla-jarnvag-nora-bergslags>
+  - Saved as: files/204-026-P1 (stories 204-026)
+- **https://digitaltmuseum.se/021018133436/nora-ervalla-jarnvag-nej-sveriges-forsta-jarnvagsstation-byggd-1854**
+  - License: Public domain mark (CC pdm)
+  - Rights holder: None (public domain)
+  - Credit line: Sam Lindskog, Järnvägsmuseet, via DigitaltMuseum (JvmKDAA03612)
+  - Page: <https://digitaltmuseum.se/021018133436/nora-ervalla-jarnvag-nej-sveriges-forsta-jarnvagsstation-byggd-1854>
+  - Saved as: files/204-026-P2 (stories 204-026)
+- **https://digitaltmuseum.se/021018122304/nora-ervalla-jarnvag-nej-forstlingen**
+  - License: Public domain mark (CC pdm)
+  - Rights holder: None (public domain)
+  - Credit line: Järnvägsmuseet, via DigitaltMuseum (JvmKDAJ05120)
+  - Page: <https://digitaltmuseum.se/021018122304/nora-ervalla-jarnvag-nej-forstlingen>
+  - Saved as: files/204-026-P3 (stories 204-026)
 - **Inauguración de la Estación definitiva del ferrocarril de Madrid a Ciudad Real y Badajoz (Comba).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
