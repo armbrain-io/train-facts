@@ -23,3 +23,9 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 - 27 of 55 facts rows have a blank exact_quote: the page supports the field but its wording was not captured (railroad names, how it ended). A checker should fill or confirm them.
 - Unchecked. Quotes are as returned by the fetch tool, some are clauses of longer sentences.
 - Latitude and longitude left blank.
+
+## Check, 2026-12-24 (UTC)
+- All 40 records checked against their cited pages (web reader, which summarizes).
+- 16 fixed (see batch-195-check.csv).
+- 195-007 and 195-009: the page gives a second date for each; kept the main one.
+- 195-040: page says Easter 1976; Easter fell in April that year.

@@ -1,21 +1,21 @@
 id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,player_link,confidence
 195-001,,,,"Prairie Dog Pops Up in Winnipeg (new); Old Train, New Tricks (new); All Aboard the Prairie Dog (new)",jaunty,volunteers; steam; prairies,high
 195-002,,,,"Last Run, and One More for Luck (new); Nobody Told the Driver About Diesels (new); Electric Engine Refuses to Retire (new)",comic,interurbans; diesels; rail fans,high
-195-003,,,,Upper Dale Loses Its Rails (new); Hawes Off the Railway Map (new); Cheese Country Must Go by Road (new),plain,closures; valleys,high
-195-004,,,,"Trains Return to the Dale (new); Leyburn Opens Its Station Again (new); Fifty Years Late, the Next Train (new)",happy,volunteers; closures,medium
+195-003,,,,Upper Dale Loses Its Rails (new); Hawes Off the Railway Map (new); Redmire to Hawes Shut (new),plain,closures; valleys,high
+195-004,,,,"Trains Return to the Dale (new); Leyburn Opens Its Station Again (new); Nearly Fifty Years On, a Train (new)",happy,volunteers; closures,medium
 195-005,,,,Last Link Forged at Cheltenham (new); Great Western Cuts Its Own Corner (new); New Road to the West (new),brisk,main lines; rivals,medium
 195-006,,Volunteers later rebuilt the line as the Gloucestershire Warwickshire Railway.,,"One Derailment, One Railway Gone (new); British Rail Looks at the Bill and Walks Away (new); Line Closed by Its Last Accident (new)",wry,track; money; closures,high
 195-007,,,,Up the Wear by Rail (new); Frosterley Stone Takes the Train (new); Dale Opened to the World (new),plain,quarries; valleys,medium
 195-008,,Passenger trains stopped in June 1953.,,Forty-Eight Years to the Top of the Dale (new); Rails Reach Wearhead (new); No Further to Go (new),wry,valleys; mines,high
-195-009,,,,"Weardale Waves Off Its Last Train (new); Bus From Now On, Says British Railways (new); Dale Left to the Quarrymen (new)",wistful,closures; valleys,medium
+195-009,,,,Weardale Waves Off Its Last Train (new); Weardale Passenger Trains End (new); Dale Left to the Quarrymen (new),wistful,closures; valleys,medium
 195-010,,"Coke traffic passed 200,000 tons a year in the late 1880s. Passenger trains ended on 22 January 1962.",,"Eden Opens Its Gates to Passengers (new); Coke Came First, People Second (new); New Line Below the Pennines (new)",plain,coke and iron; valleys,high
-195-011,,"Volunteers reopened it by stages, with a Santa train on 21 December 1996 and a return to Eridge on 25 March 2011.",,Back and Forth Until the End (new); Last Day at Tunbridge Wells West (new); Spa Town Loses Its Second Station (new),wistful,closures,high
+195-011,,"Volunteers reopened it by stages, with a Santa train on 21 December 1996 and a return to Eridge on 25 March 2011.",,Back and Forth Until the End (new); Last Day at Tunbridge Wells West (new); Tunbridge Wells West Closes (new),wistful,closures,high
 195-012,,,,Santa Reopens a Railway (new); As Far as Cold Bath Bridge and No Farther (new); Tunbridge Wells Unwraps a Train (new),merry,volunteers; Christmas trains,high
 195-013,,The council bought the roundhouse in 1996 and it is now a working museum.,,Last Engines Leave the Roundhouse (new); Barrow Hill Signs Off (new); Ten Past Twelve and All Out (new),wistful,engine sheds; closures,high
 195-014,,,,Sixteen Set Out to Save the Railways (new); Men and Lads Mean Business (new); Old Engines Find New Friends (new),hopeful,preservation; volunteers,medium
 195-015,,,,"Flying Scotsman Full of Glory, Till Empty (new); A Grand Day Out, A Poor Balance Sheet (new); Enthusiasts Pay Dear for Their Hero (new)",wry,excursion; Flying Scotsman,medium
 195-016,,,,"Asbestos Gets Up Steam (new); Little Engine, Big Day at Chasewater (new); Volunteers Raise Steam at Last (new)",cheerful,steam; open day,medium
-195-017,,,,"Two Aboard for the Last Train (new); Rain, Two Tickets and Goodbye (new); Little Line Falls Silent (new)",touching,closure; volunteers,medium
+195-017,,,,Two Aboard for the Last Train (new); Two Tickets and Goodbye (new); Little Line Falls Silent (new),touching,closure; volunteers,medium
 195-018,,,,A New Road to London (new); Great Central Comes to Town (new); London Extension Opens (new),proud,new line; London,medium
 195-019,,,,Ruddington Loses Its Trains (new); Last Ticket Sold at Ruddington (new); Village Station Shuts (new),sad,closure; village,medium
 195-020,,,,Liverpool Road Closes Its Gates (new); Old Terminus Falls Quiet (new); End of the Line at Liverpool Road (new),reflective,closure; history,medium
@@ -32,7 +32,7 @@ id,what_was_known_that_day,what_came_out_later,period_words,headline_ideas,tone,
 195-031,,,,Harborough Line Shut to Riders (new); Northampton Loses a Way North (new); Passengers Turned Off the Line (new),sad,closure,medium
 195-032,,,,This Time It Is Final (new); Harborough Trains Stop Again (new); No Reprieve for the Line (new),resigned,closure,medium
 195-033,,,,Crowds Wave Off the Last Train (new); One Last Run to Harborough (new); Bridges Lined for a Farewell (new),touching,farewell; crowds,medium
-195-034,,,,Riders Return to the Old Line (new); Steam Back in Northamptonshire (new); Closed Line Carries Again (new),hopeful,reopening; volunteers,medium
+195-034,,,,Riders Return to the Old Line (new); Trains Back in Northamptonshire (new); Closed Line Carries Again (new),hopeful,reopening; volunteers,medium
 195-035,,,,Mourners Turn Into Rescuers (new); A Wake That Would Not Bury the Line (new); Riders on the Last Trip Form a Society (new),wry,preservation; branch line,medium
 195-036,,,,Buckfastleigh Has Its Branch (new); May Day Brings the Train (new); New Line Up the Valley (new),cheerful,branch line; new line,medium
 195-037,,,,No More Riders on the Branch (new); Goods Only for Buckfastleigh (new); Passengers Lose Their Valley Train (new),sad,closure,medium

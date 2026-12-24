@@ -1,18 +1,18 @@
 id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
-195-001,1970-07-11,day,"Charleswood, Winnipeg, Manitoba",Canada,,,Prairie Dog Central Railway,opening,,,,,,,Steam fans in Winnipeg began selling tickets to the public for rides on a vintage train they called the Prairie Dog Central.
+195-001,1970-07-11,day,"Charleswood, Winnipeg, Manitoba",Canada,,,Prairie Dog Central Railway,opening,,,,,,,"The Prairie Dog Central, a vintage train, began regular public service from Charleswood in Winnipeg."
 195-002,1961-09-30,day,"Simcoe, Ontario",Canada,,,Canadian Pacific Electric Lines,daily life,,,,,,An electric engine made one more trip on 1 October 1961.,"Fans rode an official last run to mark the end of electric freight trains at Simcoe. The very next day an electric engine had to go out again, because the operator had not yet been taught to drive a diesel."
 195-003,1964-04-27,day,"Redmire to Hawes, Yorkshire",Britain,,,British Railways,business,,,,,,,The railway through the upper end of Wensleydale was closed for good between Redmire and Hawes.
-195-004,2003-07-04,day,"Leeming Bar to Leyburn, Yorkshire",Britain,,,Wensleydale Railway,opening,,,,,,,"Passenger trains came back to Wensleydale after half a century, run by a company of local people."
-195-005,1906-08-01,day,"Cheltenham, Gloucestershire",Britain,,,Great Western Railway,opening,,,,,,,"The Great Western joined up its new route into Cheltenham at Malvern Road, the last link in a line meant to give it a road of its own from Birmingham to the west."
-195-006,1976-08,month,"Near Winchcombe, Gloucestershire",Britain,,,British Rail,wreck,,,,,,,A freight train came off near Winchcombe and tore up so much track that British Rail decided it was cheaper to shut the line than to mend it.
+195-004,2003-07-04,day,"Leeming Bar to Leyburn, Yorkshire",Britain,,,Wensleydale Railway,opening,,,,,,,"Passenger trains came back to Wensleydale, nearly fifty years after the full-length service ended in 1954. Leeming Bar and Leyburn stations reopened."
+195-005,1906-08-01,day,"Cheltenham, Gloucestershire",Britain,,,Great Western Railway,opening,,,,,,,"The Great Western joined up its new route into Cheltenham at Malvern Road, the last link in a new route meant to break the Midland Railway's hold between the Midlands and the South West."
+195-006,1976-08,month,"Near Winchcombe, Gloucestershire",Britain,,,British Rail,wreck,,,,,,,A freight train derailment near Winchcombe did so much damage that British Rail shut the line for good rather than repair a route it already thought redundant.
 195-007,1847-08-03,day,"Witton Junction to Frosterley, County Durham",Britain,,,Wear Valley Railway,opening,,,,,,,"A line opened up the Wear valley to Frosterley, where limestone was quarried."
-195-008,1895-10-21,day,"Wearhead, County Durham",Britain,,,North Eastern Railway,opening,,,,,,,"The railway finally reached the top of Weardale at Wearhead, forty-eight years after it started up the valley."
+195-008,1895-10-21,day,"Wearhead, County Durham",Britain,,,,opening,,,,,,,"The railway finally reached the top of Weardale at Wearhead, forty-eight years after it started up the valley."
 195-009,1953-06-29,day,"Bishop Auckland to Wearhead, County Durham",Britain,,,British Railways,business,,,,,,,Passenger trains stopped running up Weardale to Wearhead.
-195-010,1862-06-07,day,"Kirkby Stephen to Clifton, Westmorland",Britain,,,Eden Valley Railway,opening,,,,,,,Passenger trains began on a line through the Eden valley built to carry coke one way and iron the other.
-195-011,1985-07-06,day,"Tunbridge Wells to Eridge, Kent and Sussex",Britain,,,British Rail,daily life,,,,,,The Spa Valley Railway ran into Eridge again on 25 March 2011.,British Rail shut the old route from Tunbridge Wells to Eridge with a day of non-stop shuttle trains.
+195-010,1862-06-07,day,"Kirkby Stephen to Clifton, Westmorland",Britain,,,Eden Valley Railway,opening,,,,,,,"Passenger trains began on the Eden Valley Railway, two months after the goods trains."
+195-011,1985-07-06,day,"Tunbridge Wells to Eridge, Kent and Sussex",Britain,,,British Rail,daily life,,,,,,The Spa Valley Railway ran into Eridge again on 25 March 2011.,British Rail shut the old route from Tunbridge Wells to Eridge with a last day of all-day shuttle trains.
 195-012,1996-12-21,day,"Tunbridge Wells West, Kent",Britain,,,Spa Valley Railway,opening,,,,,,,"A closed railway at Tunbridge Wells came back to life with Father Christmas aboard, running just as far as Cold Bath Bridge."
-195-013,1991-02-09,day,"Barrow Hill, near Chesterfield, Derbyshire",Britain,,,British Rail,daily life,Pete Hodges (shed foreman); Joe Denston; Bob Hill (driver),,,,,,The old engine roundhouse at Barrow Hill shut after a hundred and twenty years. Its last two engines rolled away to Worksop just after noon with Bob Hill at the controls.
-195-014,1959-11-21,day,Stafford,England,,,,daily life,,,,,,,Sixteen men and lads met at a hotel in Stafford to form a West Midlands branch of a society that wanted to save old railways.
+195-013,1991-02-09,day,"Barrow Hill, near Chesterfield, Derbyshire",Britain,,,British Rail,daily life,Bob Hill (driver),,,,,,The old engine roundhouse at Barrow Hill shut after 121 years. Its last two engines rolled away to Worksop just after noon with Bob Hill at the controls.
+195-014,1959-11-21,day,Stafford,England,,,,daily life,,,,,,,Sixteen men and lads met at a hotel in Stafford to form a West Midlands district of the Railway Preservation Society.
 195-015,1963-06-15,day,Sheffield to London Marylebone,England,,,,business,,,,over 100 GBP lost,,,A small band of railway preservers hired the Flying Scotsman for a day trip from Sheffield to London and lost more than a hundred pounds on it.
 195-016,1968-06-29,day,"Chasewater, near Brownhills",England,,,Chasewater Railway,first run,,,,,,,"The Chasewater preservers held their first steam open day, with a small engine named Asbestos pulling an old brake van."
 195-017,1982-10,month,"Chasewater, near Brownhills",England,,,Chasewater Railway,daily life,,,,,,,"On a poor last day only two paying passengers rode the last train, and the little Chasewater line in effect shut."
@@ -23,8 +23,8 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 195-022,1982-11-06,day,"Torrington, Devon",England,,,,daily life,,,,,,,A railtour named The Last Train to Torrington made the final passenger trip to the town.
 195-023,1872-03-11,day,Bristol Floating Harbour,England,,,Bristol Harbour Railway,opening,,,,,,,"The Bristol Harbour Railway was formally opened for goods, as a single line laid for both gauges."
 195-024,1986-01-10,day,"Gateshead, County Durham",England,,,,daily life,,,,,,,The last rail traffic ran on the remaining section of the old Bowes colliery line.
-195-025,1861-12-01,day,"Llangollen, Denbighshire",Wales,,,,opening,,,,,,,The railway line to Llangollen was opened for freight.
-195-026,1862-06-02,day,"Llangollen, Denbighshire",Wales,,,,opening,,,,,,,"Passenger trains began running on the Llangollen line, half a year after the freight."
+195-025,1861-12-01,day,"Llangollen, Denbighshire",Wales,,,Vale of Llangollen Railway,opening,,,,,,,The railway line to Llangollen was opened for freight.
+195-026,1862-06-02,day,"Llangollen, Denbighshire",Wales,,,Vale of Llangollen Railway,opening,,,,,,,"Passenger trains began running on the Llangollen line, half a year after the freight."
 195-027,1965-01-18,day,"Llangollen, Denbighshire",Wales,,,,daily life,,,,,,,"Passenger trains to Llangollen were withdrawn, part of the wide closures recommended by Dr Richard Beeching."
 195-028,1975-09-13,day,"Llangollen, Denbighshire",Wales,,,,daily life,,,,,,,Volunteers bringing back the Llangollen line held their first public open day.
 195-029,1867-10-01,day,"Wirksworth, Derbyshire",England,,,,opening,,,,,,,"The branch line was opened to Wirksworth, after townspeople had put forward ideas for one since 1835."
@@ -38,4 +38,4 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 195-037,1958-11,month,"Buckfastleigh, Devon",England,,,,daily life,,,,,,Freight continued until 1962.,"The branch serving Buckfastleigh closed to passengers, though goods trains carried on until 1962."
 195-038,1971-01,month,"West Somerset line, Somerset",England,,,,daily life,,,,,,,The West Somerset line to Minehead closed at the start of the year.
 195-039,1959-06,month,"Wallingford, Berkshire",England,,,,daily life,,,,,,,Passenger trains to Wallingford stopped running.
-195-040,1976-04,month,"West Somerset line, Somerset",England,,,,opening,,,,,,,Trains began running again on the closed West Somerset line at Easter.
+195-040,1976-04,month,"West Somerset line, Somerset",England,,,,opening,,,,,,,Trains began running again at Easter between Minehead and Blue Anchor on the closed West Somerset line.
