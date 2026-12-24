@@ -4568,18 +4568,126 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: J. J. Lechner, Nuremberg, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Zinkographie_-_Ankunft_des_Adlers_in_F%C3%BCrth_-Lechner_-_1835.jpg>
   - Saved as: files/43-006-P1 (stories 43-006)
+- **Adolph Menzel - Die Berlin-Potsdamer Bahn - Google Art Project.jpg**
+  - License: Public domain
+  - Rights holder: Adolph von Menzel
+  - Credit line: Adolph von Menzel, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Die_Berlin-Potsdamer_Bahn_-_Google_Art_Project.jpg>
+  - Saved as: files/43-013-P1 (stories 43-013, 43-031)
+- **Train station Berlin Potsdamer Bahnhof.jpg**
+  - License: Public domain
+  - Rights holder: Emil Henning, engraved by Carl Schulin
+  - Credit line: Emil Henning, engraved by Carl Schulin, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_station_Berlin_Potsdamer_Bahnhof.jpg>
+  - Saved as: files/43-013-P2 (stories 43-013)
+- **S Bahnhof Zehlendorf 2.jpg**
+  - License: Public domain
+  - Rights holder: ZFM
+  - Credit line: ZFM, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:S_Bahnhof_Zehlendorf_2.jpg>
+  - Saved as: files/43-031-P2 (stories 43-031)
+- **Potsdam Hbf 2009-08-10 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Michael F. Mehnert
+  - Credit line: Michael F. Mehnert, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Potsdam_Hbf_2009-08-10_1.jpg>
+  - Saved as: files/43-034-P1 (stories 43-034)
+- **Hauptbahnhof MD.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Eltharion (magdewiki.de)
+  - Credit line: Eltharion (magdewiki.de), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hauptbahnhof_MD.jpg>
+  - Saved as: files/43-034-P2 (stories 43-034)
 - **Charte der Leipzig-Magdeburger Eisenbahn.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: O. C. Apelt, from Die Magdeburg-Leipziger Eisenbahn (J. J. Weber, 1840), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Charte_der_Leipzig-Magdeburger_Eisenbahn.jpg>
   - Saved as: files/43-040-P1 (stories 43-040)
+- **Neuer und alter Bahnhof Berlin-Westend.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: L'engoulevent
+  - Credit line: L'engoulevent, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Neuer_und_alter_Bahnhof_Berlin-Westend.JPG>
+  - Saved as: files/44-002-P1 (stories 44-002)
+- **Holzstich G. Heuer, Am Bahnhof Zoologischer Garten, 1882.jpg**
+  - License: Public domain
+  - Rights holder: G. Heuer & Kirmse
+  - Credit line: G. Heuer & Kirmse, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Holzstich_G._Heuer,_Am_Bahnhof_Zoologischer_Garten,_1882.jpg>
+  - Saved as: files/44-005-P1 (stories 44-005)
+- **Berlin Zoo Station at night 2.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Arne Hückelheim
+  - Credit line: Arne Hückelheim, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Berlin_Zoo_Station_at_night_2.JPG>
+  - Saved as: files/44-005-P2 (stories 44-005)
+- **19861001a Lehrter Stadtbhf.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Roehrensee
+  - Credit line: Roehrensee, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:19861001a_Lehrter_Stadtbhf.jpg>
+  - Saved as: files/44-006-P1 (stories 44-006)
+- **19921202a Lehrter Stadtbhf.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Roehrensee
+  - Credit line: Roehrensee, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:19921202a_Lehrter_Stadtbhf.jpg>
+  - Saved as: files/44-006-P2 (stories 44-006)
 - **Wuppertal, Kaiserwagen der Schwebebahn bei der Einfahrt in die Station 'Landgericht'.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Im Fokus
   - Credit line: Im Fokus, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Wuppertal,_Kaiserwagen_der_Schwebebahn_bei_der_Einfahrt_in_die_Station_%27Landgericht%27.jpg>
   - Saved as: files/44-017-P1 (stories 44-017)
+- **1902 Hochbahnhof Oranienstraße.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1902_Hochbahnhof_Oranienstraße.jpg>
+  - Saved as: files/44-020-P1 (stories 44-020)
+- **U-Bahnhof Oranienstraße 1902.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:U-Bahnhof_Oranienstraße_1902.jpg>
+  - Saved as: files/44-020-P2 (stories 44-020)
+- **S-Bhf Messe Nord Südzugang.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Harald Rossa
+  - Credit line: Harald Rossa, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:S-Bhf_Messe_Nord_Südzugang.jpg>
+  - Saved as: files/44-029-P1 (stories 44-029)
+- **First electric tram- Siemens 1881 in Lichterfelde.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_electric_tram-_Siemens_1881_in_Lichterfelde.jpg>
+  - Saved as: files/44-035-P1 (stories 44-035)
+- **Butzbach-Licher Eisenbahn mit GTW 2-6 der HLB zum Rosenfest Steinfurth.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 de
+  - Rights holder: MdE
+  - Credit line: MdE, CC BY-SA 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Butzbach-Licher_Eisenbahn_mit_GTW_2-6_der_HLB_zum_Rosenfest_Steinfurth.jpg>
+  - Saved as: files/44-040-P1 (stories 44-040)
+- **LE Hauptbahnhof-4.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Appaloosa
+  - Credit line: Appaloosa, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LE_Hauptbahnhof-4.jpg>
+  - Saved as: files/45-017-P1 (stories 45-017)
+- **Bahnhof Flughafen Köln-Bonn.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0 de
+  - Rights holder: PeterBonn
+  - Credit line: PeterBonn, CC BY-SA 2.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Flughafen_Köln-Bonn.jpg>
+  - Saved as: files/45-021-P1 (stories 45-021)
+- **Berlin Hauptbahnhof Ostseite HDR.jpg**
+  - License: CC BY 3.0 de
+  - Rights holder: Ansgar Koreng
+  - Credit line: Ansgar Koreng, CC BY 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Berlin_Hauptbahnhof_Ostseite_HDR.jpg>
+  - Saved as: files/45-032-P1 (stories 45-032)
 - **Foggia - stazione ferroviaria - tettoia.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
