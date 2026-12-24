@@ -1,0 +1,11 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-123-001,Thailand,State Railway of Thailand,1967,fuel,Fuel,92.5,million baht,year,The State Railway of Thailand spent 92.5 million baht on fuel in 1967.
+COST-123-002,Thailand,State Railway of Thailand,1971,fuel,Fuel,104.2,million baht,year,The State Railway of Thailand spent 104.2 million baht on fuel in 1971.
+COST-123-003,Thailand,State Railway of Thailand,1967,repairs,Maintenance of Way & Structures,150.6,million baht,year,The State Railway of Thailand spent 150.6 million baht on keeping up track and structures in 1967. A note says this includes 16 million baht set aside for rail renewals.
+COST-123-004,Thailand,State Railway of Thailand,1971,repairs,Maintenance of Way & Structures,215.0,million baht,year,The State Railway of Thailand spent 215.0 million baht on keeping up track and structures in 1971. A note says this includes 16 million baht set aside for rail renewals.
+COST-123-005,Thailand,State Railway of Thailand,1971,repairs,Maintenance of Equipment,149.8,million baht,year,The State Railway of Thailand spent 149.8 million baht on keeping up its equipment in 1971.
+COST-123-006,Vietnam,Vietnam Railways,1996,fuel,Fuel,105.2,billion VND,,The transport division of Vietnam Railways spent 105.2 billion dong on fuel in 1996.
+COST-123-007,Vietnam,Vietnam Railways,2002,fuel,Fuel,196.2,billion VND,,The transport division of Vietnam Railways spent 196.2 billion dong on fuel in 2002.
+COST-123-008,Vietnam,Vietnam Railways,2006,fuel,Fuel,488.0,billion VND,,The transport division of Vietnam Railways spent 488.0 billion dong on fuel in 2006.
+COST-123-009,Vietnam,Vietnam Railways,2006,taxes,Infrastructure Tax,219.6,billion VND,,"The transport division of Vietnam Railways paid 219.6 billion dong in 2006 for the use of railway infrastructure. A note puts this charge at 8% of transport revenue, while the text on page 2-29 says about 9% of income."
+COST-123-010,Cambodia,Royal Cambodian Railways,1968,fuel,Fuel and materials,31.0,million riels,,The Royal Cambodian Railways spent 31.0 million riels on fuel and materials together in 1968. The table does not split the two.
