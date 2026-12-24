@@ -5414,6 +5414,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Associated Press, The New York Times, 7 May 1923, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:May_7,_1923_NYT_map_of_the_Lincheng_Incident.png>
   - Saved as: files/54-012-P1 (stories 54-012)
+- **Qingzang railway Train 01.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Jan Reurink
+  - Credit line: Jan Reurink, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Qingzang_railway_Train_01.jpg>
+  - Saved as: files/55-003-P1 (stories 55-003)
+- **20060730225824 - 格尔木站.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Yaohua2000
+  - Credit line: Yaohua2000, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20060730225824_-_格尔木站.jpg>
+  - Saved as: files/55-003-P2 (stories 55-003)
+- **Lhasatrainstation shu.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: -shu- (Flickr)
+  - Credit line: -shu- (Flickr), CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lhasatrainstation_shu.jpg>
+  - Saved as: files/55-003-P3 (stories 55-003)
+- **Longyang Road Station Maglev Rail End.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mike Gonzalez
+  - Credit line: Mike Gonzalez, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Longyang_Road_Station_Maglev_Rail_End.jpg>
+  - Saved as: files/55-005-P1 (stories 55-005)
+- **A maglev train coming out, Pudong International Airport, Shanghai.jpg**
+  - License: Public domain
+  - Rights holder: Alex Needham
+  - Credit line: Alex Needham, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg>
+  - Saved as: files/55-005-P2 (stories 55-005)
 - **Huanggutun Incident02.PNG**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -5582,12 +5612,96 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hassankhan12345, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Multan_railway_station_-_1.jpg>
   - Saved as: files/58-017-P1 (stories 58-017)
+- **Prayagraj Jn Railway Station.jpg**
+  - License: CC0
+  - Rights holder: Apurv013
+  - Credit line: Apurv013, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Prayagraj_Jn_Railway_Station.jpg>
+  - Saved as: files/58-022-P1 (stories 58-022)
+- **Kanpur-Central-Railway-Station-Uttar-Pradesh-India.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: KpinfomediaIndia
+  - Credit line: KpinfomediaIndia, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kanpur-Central-Railway-Station-Uttar-Pradesh-India.jpg>
+  - Saved as: files/58-022-P2 (stories 58-022)
+- **Koilwarbridge.png** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Abdulbarisif
+  - Credit line: Abdulbarisif, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Koilwarbridge.png>
+  - Saved as: files/58-023-P1 (stories 58-023)
+- **A old GIPR bridge on the Thal Ghat.jpg**
+  - License: CC0
+  - Rights holder: Historical Trains
+  - Credit line: Historical Trains, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_old_GIPR_bridge_on_the_Thal_Ghat.jpg>
+  - Saved as: files/58-026-P1 (stories 58-026)
+- **Meerut-city-railway-station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ravi Dwivedi
+  - Credit line: Ravi Dwivedi, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Meerut-city-railway-station.jpg>
+  - Saved as: files/58-029-P1 (stories 58-029)
+- **Jabalpur Station.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Swapnil.David
+  - Credit line: Swapnil.David, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jabalpur_Station.jpg>
+  - Saved as: files/58-030-P1 (stories 58-030)
+- **Colaba Terminus Remodelling Scheme Diagrams.png**
+  - License: CC0
+  - Rights holder: Historical Trains
+  - Credit line: Historical Trains, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Colaba_Terminus_Remodelling_Scheme_Diagrams.png>
+  - Saved as: files/58-032-P1 (stories 58-032)
 - **Prince of Wales Saloon Coach at NRM.jpg**
   - License: CC0 1.0
   - Rights holder: None (public domain)
   - Credit line: Historical Trains, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Prince_of_Wales_Saloon_Coach_at_NRM.jpg>
   - Saved as: files/58-034-P1 (stories 58-034)
+- **Malviya Bridge 2.JPG**
+  - License: Public domain
+  - Rights holder: Earthshine..
+  - Credit line: Earthshine.., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Malviya_Bridge_2.JPG>
+  - Saved as: files/58-035-P1 (stories 58-035)
+- **Barsi Light Railway - Saloon Car by Leeds Forge Co (1897).jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer (Leeds Forge Company)
+  - Credit line: Unknown photographer (Leeds Forge Company), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Barsi_Light_Railway_-_Saloon_Car_by_Leeds_Forge_Co_(1897).jpg>
+  - Saved as: files/59-005-P1 (stories 59-005, 59-015)
+- **Barsi Light Railway - Low Sided Truck by Leeds Forge Co (1897) 01.jpg**
+  - License: Public domain
+  - Rights holder: Unknown photographer (Leeds Forge Company)
+  - Credit line: Unknown photographer (Leeds Forge Company), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Barsi_Light_Railway_-_Low_Sided_Truck_by_Leeds_Forge_Co_(1897)_01.jpg>
+  - Saved as: files/59-005-P2 (stories 59-005)
+- **VijayawadaRailwayStation.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: MyVijayawada
+  - Credit line: MyVijayawada, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:VijayawadaRailwayStation.jpg>
+  - Saved as: files/59-009-P1 (stories 59-009)
+- **Gaya Junction platform.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Anup Sadi
+  - Credit line: Anup Sadi, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gaya_Junction_platform.JPG>
+  - Saved as: files/59-014-P1 (stories 59-014)
+- **Gaya Junction railway station in Gaya 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Pinakpani
+  - Credit line: Pinakpani, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gaya_Junction_railway_station_in_Gaya_01.jpg>
+  - Saved as: files/59-014-P2 (stories 59-014)
+- **Pandharpur railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: AviSonkar
+  - Credit line: AviSonkar, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pandharpur_railway_station.jpg>
+  - Saved as: files/59-015-P1 (stories 59-015)
 - **Delhi Darbar, 12 Dec 1911.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -5600,6 +5714,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Anup Sadi, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kurukshetra_Junction_railway_station_(1).jpg>
   - Saved as: files/59-038-P1 (stories 59-038)
+- **Barsoi Junction railway station Katihar.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Manzooralam.www
+  - Credit line: Manzooralam.www, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Barsoi_Junction_railway_station_Katihar.jpg>
+  - Saved as: files/60-004-P1 (stories 60-004)
+- **Esplanade metro station pics 10.jpg**
+  - License: CC0
+  - Rights holder: Chinakpradhan
+  - Credit line: Chinakpradhan, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esplanade_metro_station_pics_10.jpg>
+  - Saved as: files/60-029-P1 (stories 60-029)
+- **KolkataMetroOldCoaches.jpg**
+  - License: CC0
+  - Rights holder: WillaMissionary
+  - Credit line: WillaMissionary, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KolkataMetroOldCoaches.jpg>
+  - Saved as: files/60-029-P2 (stories 60-029)
 - **Melbourne and Hobson's Bay Railway -- train at City Terminus (Samuel Thomas Gill) ca 1854.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
