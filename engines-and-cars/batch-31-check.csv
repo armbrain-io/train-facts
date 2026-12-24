@@ -1,0 +1,87 @@
+id,field,old value,new value,reason
+RS-031-001,facts[6].what_it_pulled.value,"Napoleon III's imperial train, as dining room and aides-de-camp saloon","the Imperial train (Train impérial), as dining room and aides-de-camp saloon",no opened source names Napoleon III
+RS-031-001,what_it_pulled,"Napoleon III's imperial train, as dining room and aides-de-camp saloon","the Imperial train (Train impérial), as dining room and aides-de-camp saloon",no opened source names Napoleon III
+RS-031-001,tags,one-off,,no source says it was a one-off
+RS-031-003,capacity (new fact),,20 seats in all,"table total 20 (7+7+6); 530 kg per passenger x 20 = 10,600 kg confirms"
+RS-031-003,decisions,The two readings of the seat table gave 19 and 20 in total; the compartments listed (7+7+6) make 20. No total is stated.,total reads 20,total now confirmed
+RS-031-007,tags,second-class,,rested only on the letter B in the number
+RS-031-009,facts[5].length.exact_quote,Longueur totale mesurée entre les faces extrêmes des tampons,"15"",100","use the value cell, not the row label"
+RS-031-009,facts[6].length.exact_quote,Longueur maxima de la caisse,"14,010","use the value cell, not the row label"
+RS-031-009,facts[7].weight.value,"19,200 kg total","19,200 kg total, without batteries and dynamo",source excludes them
+RS-031-009,weight,"19,200 kg total","19,200 kg total, without batteries and dynamo",source excludes them
+RS-031-009,wheel_arrangement,,four-wheel (two axles),stated in the notice
+RS-031-009,wheel_arrangement (new fact),,four-wheel (two axles),stated in the notice
+RS-031-009,tags,,four-wheel,two axles stated
+RS-031-009,capacity (new fact),,38 seats in all,table total 38
+RS-031-009,summary,"The Midi company showed this first-class express carriage at the 1900 exhibition. It was 15.1 m long over buffers, weighed 19,200 kg and had 38 seats in six compartments.","The Midi company showed this two-axle first-class express carriage at the 1900 exhibition. It was 15.1 m long over buffers, weighed 19,200 kg without batteries and dynamo, and had 38 seats in six compartments.",match facts
+RS-031-010,facts[10].what_it_pulled.value,boat trains such as the New York Express to Cherbourg,New York Express to Cherbourg,quote names only this train
+RS-031-010,what_it_pulled,boat trains such as the New York Express to Cherbourg,New York Express to Cherbourg,quote names only this train
+RS-031-010,summary,"The Ouest company had 49 of these first-class bogie carriages built between 1899 and 1908, each with 41 seats. They ran in trains such as the New York Express to Cherbourg, and one car survives.","The Ouest company had 49 of these first-class bogie carriages built between 1899 and 1908, each with 41 seats. Some ran in the New York Express to Cherbourg, and one car survives.",source says some of the cars
+RS-031-011,capacity (new fact),,8 seats per compartment (64 in all),seat count had no supporting quote; 8 x 8 = 64
+RS-031-012,capacity (new fact),,80 seats in all,seat count had no supporting quote
+RS-031-013,capacity (new fact),,36 seats in all,seat count had no supporting quote
+RS-031-013,maker,,"PLM workshops, Villeneuve-Saint-Georges",stated in the notice
+RS-031-013,maker (new fact),,"PLM workshops, Villeneuve-Saint-Georges",stated in the notice
+RS-031-014,facts[0].name.exact_quote,VOITURE A BOGIES DE 1re CLASSE AVEC COMPARTIMENT DE LUXE ET COMPARTIMENT DE LITS-SALON,Voiture à bogies de ire classe avec compartiment de luxe et compartiment de lits-salon,old quote not literal; plate caption used
+RS-031-014,facts[1].kind.exact_quote,VOITURE A BOGIES DE 1re CLASSE AVEC COMPARTIMENT DE LUXE ET COMPARTIMENT DE LITS-SALON,Voiture à bogies de ire classe avec compartiment de luxe et compartiment de lits-salon,old quote not literal; plate caption used
+RS-031-014,facts[6].length.exact_quote,Longueur de la caisse.......... 20*640 199010,20*640 199010,value cells only
+RS-031-014,facts[7].weight.exact_quote,Poids total à vide.......... 37.810*5 36.790%,37.810*5 36.790%,value cells only
+RS-031-014,facts[8].capacity.exact_quote,ToTAT.......... 29 47,29 47,value cells only
+RS-031-014,capacity (new fact),,four first-class compartments,compartment count had no quote
+RS-031-015,facts[6].wheel_arrangement.value,bogie (8 wheels),bogie,wheel count not printed
+RS-031-015,wheel_arrangement,bogie (8 wheels),bogie,wheel count not printed
+RS-031-015,facts[13].survivors_today.year,2011,,record gives no clear date for the condition
+RS-031-016,facts[11].retired.exact_quote,it was placed in the north-east corner of the main courtyard of the Hôtel des Invalides,It was then placed in the north-east corner of the main courtyard of the Hôtel des Invalides,old quote not literal
+RS-031-016,retired (new fact),,on display from 28 April 1921 to 8 April 1927,1921 had no quote
+RS-031-016,summary,"Wagons-Lits dining car No. 2419 D entered service in June 1914 and was turned into an office for Marshal Foch's train in 1918. It was destroyed in Germany in April 1945, and a sister car of the same series stands in the Armistice museum.","Wagons-Lits dining car No. 2419 D entered service in June 1914 (another source dates the series to 1913), became an office for Marshal Foch's train in 1918 and went on museum display in 1921. It was destroyed in Germany in April 1945, and another car of the same series stands in the Armistice museum.",mention source disagreement
+RS-031-018,name fact,,Nord all-steel express first-class carriage A8 (GL28 series),added fact from re-read page: La compagnie du Nord a fait construire ces voitures entièrem
+RS-031-018,what_it_pulled fact,,Nord fast express trains; after the war also the Flèche d'Or,added fact from re-read page: La Flèche d'or est un train mythique créé en septembre 1926
+RS-031-019,maker,"Metropolitan Carriage, Wagon and Finance Company, Birmingham (car 4030)",,page on car 4030 does not say it is of the Flèche d'Or type (inferred)
+RS-031-019,first_built,1926 (cars 4024 and 4030),1926 (car 4024),"car 4030 removed, type inferred"
+RS-031-019,other_names,voiture-salon Pullman type Flèche d'Or;CIWL Pullman 4024;CIWL Pullman 4030;CIWL Pullman 4038,voiture-salon Pullman type Flèche d'Or;CIWL Pullman 4024;CIWL Pullman 4038,type of 4030 inferred
+RS-031-019,summary,"The Wagons-Lits company had these Pullman saloon cars on bogies, and dated cars come from 1926 and 1927. Metropolitan of Birmingham built car 4030, and cars 4024 (no kitchen) and 4038 (with kitchen) are protected at Longueville.","The Wagons-Lits company had these Pullman saloon cars on bogies, and the dated cars found are from 1926 and 1927. Cars 4024 (no kitchen) and 4038 (with kitchen) are protected heritage objects recorded at Longueville.",restated without car 4030
+RS-031-020,maker fact,,'Pullman' named as constructor (car 4159),added fact from re-read page: Pullman (constructeur)
+RS-031-020,maker,"Entreprises Industrielles Charentaises (EIC), Aytré (car 4150)","Entreprises Industrielles Charentaises (EIC), Aytré (car 4150); 'Pullman' named for car 4159",source disagreement shown
+RS-031-020,summary,"These 1929 Pullman saloon cars of the Wagons-Lits company had interiors with marquetry by René Prou or glasswork by René Lalique. Car 4150 was built by the EIC and seats 26, and cars 4150, 4151, 4155 and 4159 have French heritage protection.","These 1929 Pullman saloon cars of the Wagons-Lits company had interiors with marquetry by René Prou or decoration by René Lalique, and four of them are protected in France. The heritage notices disagree on the maker: car 4150, with 26 seats, is credited to the EIC works, while car 4159 is credited to Pullman.","maker disagreement stated; ""glasswork"" replaced by the page wording"
+RS-031-021,wheel_arrangement fact,,bogie,added fact from re-read page: voiture à voyageurs à bogies
+RS-031-021,track_gauge fact,,standard gauge,added fact from re-read page: à voie normale
+RS-031-022,name quote,Several Voiture État à 2 étages have been preserved.,Several Voiture État à 2 étages have been preserved,quote made literal/better support
+RS-031-022,survivors_today quote,Several Voiture État à 2 étages have been preserved.,Several Voiture État à 2 étages have been preserved,quote made literal/better support
+RS-031-022,what_it_pulled quote,"They often operated once in the morning, taking commuters to work, and once in the evening.","They often operated once in the morning, taking commuters to work, and once in the evening",quote made literal/better support
+RS-031-022,maker fact,,Brissonneau et Lotz (ten cars),added fact from re-read page: The first ten carriages were delivered
+RS-031-024,name fact,,Est main-line mixed carriage with luggage space A3B4D (GL36 series),added fact from re-read page: série grandes lignes GL36
+RS-031-024,survivors_today quote,ajoutée à l’inventaire supplémentaire des objets mobiliers historiques le 11 septembre 1987,où elle a « pris roue » sur les rails de Cernay-Sentheim,old quote did not show the location
+RS-031-024,survivors_today fact,,"At least one car, on the TTDA line at Cernay-Sentheim (page read 2026-12-24)",added fact from re-read page: C’est cette association qui la rétrocèdera au TTDA le 26 fév
+RS-031-025,facts from PM93000299,8+ facts,,no source says DEV 46 (sleeping car 5937031) is a DEV AO batch
+RS-031-025,track_gauge,standard gauge,,notice PM93000299 not shown to be DEV AO
+RS-031-025,survivors_today,"At least car B9C9 5937031, owned by an association (notice read 2026-12-24)",,notice PM93000299 not shown to be DEV AO
+RS-031-025,first_built,1946,1946 (the project led to the unified carriage),replaced with Wikipedia wording
+RS-031-025,what_it_pulled,Express and long-distance trains,Express trains,"""long-distance"" not quoted"
+RS-031-025,name fact,,DEV AO steel main-line carriage,added fact from re-read page: Les voitures DEV en acier ordinaire (DEV AO) sont des voitur
+RS-031-025,kind fact,,passenger car,added fact from re-read page: Les voitures DEV en acier ordinaire (DEV AO) sont des voitur
+RS-031-025,country fact,,France,added fact from re-read page: Les voitures DEV en acier ordinaire (DEV AO) sont des voitur
+RS-031-025,railroad fact,,SNCF,"added fact from re-read page: Prévues pour les trains express, après que la SNCF eut décid"
+RS-031-025,wheel_arrangement fact,,bogie,added fact from re-read page: déposé au droit des bogies
+RS-031-025,first_built fact,,1946 (the project led to the unified carriage),added fact from re-read page: reprend le projet qui aboutit en 1946 à une voiture unifiée 
+RS-031-025,other_names,voiture DEV acier ordinaire;DEV 46;DEV courte;DEV longue,voiture DEV acier ordinaire;DEV courte;DEV longue,notice PM93000299 not shown to be DEV AO
+RS-031-025,tags,carriage;bogie;express;preserved;numerous;standard-gauge,carriage;bogie;express;numerous,notice PM93000299 not shown to be DEV AO
+RS-031-025,summary,"The SNCF's own carriage design division drew up these post-war steel carriages for express trains, and 1,595 were built in a shorter and a longer length. They were withdrawn by 1998, and one car dated 1946 is a protected heritage object.","The SNCF's carriage design division drew up these ordinary-steel carriages for express trains, and the project led to a unified main-line carriage in 1946. In all 1,595 were built, in a shorter and a longer length, and they left service in 1998.",restated without the notice
+RS-031-026,survivors_today quote,La voiture lits 3941 a été acquise par l'association en 1980 auprès de la CIWL,La voiture lits 3941 a été acquise par l’association en 1980 auprès de la CIWL,quote made literal/better support
+RS-031-027,designer quote,étudie la construction de ces voitures conjointement avec la société Carel Fouché.,étudie la construction de ces voitures conjointement avec la société Carel Fouché,quote made literal/better support
+RS-031-027,what_it_pulled quote,Elles ont commencé leur carrière en entrant dans la composition de La Flèche d'or.,Elles ont commencé leur carrière en entrant dans la composition de La Flèche d'or,quote made literal/better support
+RS-031-027,first_built fact,,"1952 (entered service, June)",added fact from re-read page: et du Train-Bleu en juin 1952
+RS-031-027,what_it_pulled,"Express trains, starting with the Flèche d'Or","Flagship trains, starting with the Flèche d'Or and the Train Bleu",page wording
+RS-031-027,what_it_pulled fact,,"Flagship trains, starting with the Flèche d'Or and the Train Bleu",added fact from re-read page: destinées à moderniser les trains drapeaux
+RS-031-027,summary,"The SNCF worked with Carel Fouché on these stainless-steel carriages, and 406 were built in a short and a long version. They began on the Flèche d'Or and left French service in 1998.","The SNCF worked with Carel Fouché on these stainless-steel carriages, and 406 were built in a short and a long version. They began on the Flèche d'Or and the Train Bleu in June 1952 and left French service in 1998.",date added
+RS-031-028,tags,carriage;dining;express;preserved,carriage;dining;preserved,"page says ""best trains"", not express"
+RS-031-029,survivors_today fact,,At least one car at Arques with the CFTVA (page read 2026-12-24),"added fact from re-read page: it comes from the transformation, in the 1980s, of the initi"
+RS-031-030,capacity fact,,first class: A8u 48 seats in 8 compartments; A8tu 46 seats in an open saloon,added fact from re-read page: l'inexorable déclin des trains de première classe
+RS-031-031,what_it_pulled,Main-line trains hauled by locomotives,Main-line trains; several cars later on TER regional services,"""hauled by locomotives"" not in quote"
+RS-031-031,what_it_pulled quote,À l'origine destinées aux trains des grandes lignes,"À l'origine destinées aux trains des grandes lignes, plusieurs exemplaires ont également été affectés aux services de TER.",quote made literal/better support
+RS-031-031,number_built,"3,892 (all Corail types, one source); nearly 4,000 (another)","3,892 (all Corail types, one source); nearly 4,000 (another); more than 4,000 (SNCF)",SNCF figure added
+RS-031-031,number_built fact,,"more than 4,000 (SNCF)","added fact from re-read page: More than 4,000 of these cars, designed by Roger Tallon, wer"
+RS-031-031,capacity,58 first-class or 80 to 88 second-class seats per car,"58 first-class, or 80 or 88 second-class seats per car","page says 80 and 88, not a range"
+RS-031-031,summary,"Roger Tallon designed the Corail carriages, which entered SNCF main-line service between 1975 and 1989 and number close to 4,000. SNCF said in August 2025 that Oxygène trains should replace them on Intercités lines in 2027.","Roger Tallon designed the Corail carriages, which entered SNCF service between 1975 and 1989; sources disagree on the total, giving 3,892, nearly 4,000 or more than 4,000. SNCF said in August 2025 that Oxygène trains were expected to replace them on Intercités lines in 2027.",disagreement stated
+RS-031-032,what_it_pulled,"Paris suburban trains, now Transilien line J, hauled by BB 27300 locomotives","Paris suburban trains, now on Transilien line J, whose fleet lists BB 27300 locomotives",hauling not stated in quote
+RS-031-032,railroad quote,They are currently in use on Line J of the Transilien network.,SNCF,old quote did not name SNCF; infobox operator
+RS-031-032,summary,"CIMT and ANF built 589 of these double-deck carriages between 1974 and 1984 for Paris suburban trains. In June 2026 the transport authority still listed 17 sets on Transilien line J, which used BB 27300 locomotives.","CIMT and ANF built 589 of these double-deck carriages between 1974 and 1984 for suburban trains. In June 2026 the Paris region transport authority still listed 17 sets and 25 BB 27300 locomotives for Transilien line J, where the Z 50000 is gradually replacing them.",only quoted facts

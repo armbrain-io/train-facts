@@ -1,0 +1,184 @@
+
+## Checking (2026-12-24 17:20 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-30-check.csv. No record was removed.
+- RS-030-016 was not used.
+
+## Calls and gaps by record
+
+- RS-030-001: Wikipedia prints two or more sets of length, weight, power and speed for the versions; the page's marks are not explained, so values are given only as 'one version' and 'another version'. It also prints 100 km/h as a later speed.
+- RS-030-001: A Wikipedia footnote says the preserved engine is ex-PO E.2, while the museum labels it E 1.
+- RS-030-001: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-001: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-001 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-002: Wikipedia gives two lengths (11.85 m and 10.850 m) and two weights (76 t and 75 t); both kept.
+- RS-030-002: The museum page prints '1,5 kw cc', read as a slip for 1.5 kV DC.
+- RS-030-002: CEF spelled out from a search result listing Constructions électriques de France and the POP record of the related BB 4162 (PM13001069).
+- RS-030-002: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-002: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-002 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-003: Survivor not entered: only a photo-site search listing was seen.
+- RS-030-003: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-003: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-003 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-003 (pictures): The page gives 2013-11-06 as the date; the file name gives 3 November 2013. Year only is recorded.
+- RS-030-003 (pictures): Postcard PLM 262 AE 1 on Commons left out: tagger not shown to hold the rights.
+- RS-030-004: Wikipedia dates building 1926-1943 but deliveries of the main series 1933-1942, and dates the two forerunners 1925; all as printed.
+- RS-030-004: Museum page prints '1,5 kw cc', read as 1.5 kV DC.
+- RS-030-004: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-004: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-004 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-005: The Wikipedia locomotive table dates T6-T10 to 1932; the university sheet says in service 1933, which is used.
+- RS-030-005: Sheet is from the EPFL traction teaching collection and cites Werz, Bulletin Sécheron no. 8, 1935.
+- RS-030-005: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-005: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-005 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-005 (pictures): Commons picture Locomotive T7 (2021) left out: it carries a printed name that differs from the uploader, and the engine is tiny in it.
+- RS-030-006: Number built differs inside Wikipedia (171 and 172); both kept.
+- RS-030-006: Wheel arrangement kept as Wikipedia prints it (B'B'); not checked against an operator source. Wikipedia only: no better source could be opened.
+- RS-030-006: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-006: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-006 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-007: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-007: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-007 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-008: Another Wikipedia page (BB 9003-9004) says CC 7107 did not exceed 325 km/h; the 2008 J3eA article credits both engines with 331 km/h.
+- RS-030-008: Wikipedia writes the maker as Alstom; the period spelling Alsthom was not sourced here.
+- RS-030-008: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-008: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-008 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-009: Museum dates BB 9004 to 1952; Wikipedia says 1952 for BB 9003 and 1954 for BB 9004.
+- RS-030-009: Wikipedia says the museum exhibit is really BB 9003 renumbered; not confirmed by the museum page.
+- RS-030-009: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-009: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-009 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-010: Weight, power and last withdrawal date differ between sources; all kept.
+- RS-030-010: Museum page gives the series as 'BB 12001 à BB 12125' beside a total of 148; the 2008 article says 12134-12148 had silicon rectifiers.
+- RS-030-010: Wheel arrangement and gauge left blank: no literal quote was collected.
+- RS-030-010: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-010: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-010 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-011: Wikipedia places the other survivor, BB 13052, at Longueau in one spot and Mulhouse in another; not entered.
+- RS-030-011: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-011: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-011 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-012: The 2008 article gives '123 et 127 tonnes' for the CC 14000 and CC 14100 together; 123 is taken as the CC 14000 because it comes first.
+- RS-030-012: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-012: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-012 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-012 (pictures): The date on the 14018 page reads 12 December 2013, 00:26, which may be an upload time.
+- RS-030-013: Total differs: 102 (2008 article, and the number range 14101-14202) against 101 (Wikipedia).
+- RS-030-013: The 2008 article gives '123 et 127 tonnes' for the two CC classes together; 127 is taken as the CC 14100 because it comes second.
+- RS-030-013: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-013: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-013 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-013 (pictures): The page date for 14161 (2 August 2006, 22:06) may be a scan time; the picture looks older.
+- RS-030-014: Wikipedia's data table says retired 2003-2015, its text says the last went in 2014.
+- RS-030-014: 'Superseded by the CC 6500' may refer mainly to the fast 200 km/h trains.
+- RS-030-014: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-014: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-014 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-015: Wikipedia prints a second tractive effort, 192 kN, without the reason being captured; not entered.
+- RS-030-015: Weight and power differ between the two museums' engines; both kept.
+- RS-030-015: Wheel arrangement and gauge left blank: no literal quote was collected.
+- RS-030-015: openarchives.sncf.com could not be read by the fetch tool (robots.txt unreachable); books/journals.openedition.org showed a bot check and was left alone.
+- RS-030-015: WebFetch quotes are the literal strings it returned; Wikipedia pages were stored copies (retrieved 2026-12-21).
+- RS-030-015 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-017: The Belgian SNCB copies are not counted.
+- RS-030-017: Mass left blank: the only figure found (97 t, English Wikipedia) was judged too weak to use without a second source.
+- RS-030-017: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-017: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-017: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-017 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-018: English Wikipedia says the class remains in use; the French page says it is withdrawn except BB 8553 and 8556. Retirement left blank.
+- RS-030-018: The French page says BB 8616 was moved to Vierzon for preservation; the English page says Mohon.
+- RS-030-018: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-018: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-018: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-018 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-019: 'suburban' comes from the English Wikipedia text on Paris suburban push-pull work, paraphrased by the fetch tool and so not quoted as a fact.
+- RS-030-019: Lengths and speeds are the page's ranges; batch detail is on the French page.
+- RS-030-019: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-019: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-019: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-019: Checker: the 'suburban' tag now rests on a quoted sentence.
+- RS-030-019 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-020: French and English Wikipedia give the batch weights in a different order (77, 78, 80 t against 79, 80, 77 t); the English ranges are used.
+- RS-030-020: English Wikipedia text says the class remains in service while its infobox gives a last run in January 2021; the infobox date is used.
+- RS-030-020: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-020: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-020: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-020 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-021: English Wikipedia gives 50 in class and build years that differ inside the page (1965-1967 and 1974, or 1967-1976); the French page's 51 and 1965 are used.
+- RS-030-021: The related BB 25100 and BB 25150 are separate classes and were left out of this batch for lack of room.
+- RS-030-021: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-021: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-021: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-021 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-021 (pictures): Commons cab picture BB25200 Cabine left out: taken from a forum, tagger not shown to hold the rights.
+- RS-030-022: The data sheet prints maximum goods-gear effort (235 kN) lower than its continuous figure (263 kN at 74 km/h); copied as printed, possible misprint.
+- RS-030-022: The four CC 21000 converted to CC 6575-6578 are not counted here.
+- RS-030-022: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-022: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-022: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-022 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-023: Retirement: English Wikipedia says all were withdrawn by 2005; the French page says CC 6575 went in June 2007.
+- RS-030-023: The French page gives empty mass 125 to 126.6 t and 126 to 127.8 t; English figures are used in the row.
+- RS-030-023: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-023: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-023: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-023 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-024: The two Wikipedia pages disagree on weight (90 t against 82 t); both kept.
+- RS-030-024: The French page says the class was meant to replace the BB 16000.
+- RS-030-024: A 1977 trial at 210 km/h is mentioned on the French page but not entered, since it may concern a modified engine.
+- RS-030-024: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-024: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-024: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-024 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-025: The two Wikipedia pages disagree on weight (84 t against 89 t); both kept.
+- RS-030-025: kind and country are quoted from the page of the sister class BB 22200, which names BB 7200 as its single-voltage relative.
+- RS-030-025: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-025: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-025: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-025 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-026: Power: English page prints 4,360 or 5,600 kW, French page 4,040 kW and 4,600 kW; not reconciled.
+- RS-030-026: The French page stored on 2025-04-09 says the class was still in service.
+- RS-030-026: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-026: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-026: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-026 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-027: The English page prints the 320 kN starting effort 'at 80 km/h'; only the force is used.
+- RS-030-027: Present status left blank: no page opened gives a current fleet figure.
+- RS-030-027: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-027: French Wikipedia pages were served as stored copies retrieved 2025-04-09; present-day facts from them carry that date.
+- RS-030-027: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-027 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-028: Mass 88 t and continuous power 6120 kW at the motor shafts are printed on the university sheet; the owner's figures are used in the row.
+- RS-030-028: End dates differ: 2000 (owner), 2001 (Wikipedia), 2002 (university sheet).
+- RS-030-028: Overhaul price (20 million euros for 23 engines) is not a new price, so price_new is blank.
+- RS-030-028: The BB 36000s sent to Morocco are a separate type and not counted.
+- RS-030-028: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-028: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-028 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-029: The 2001 order combined two firm lots and options; how it maps to BB 27000 and BB 37000 numbers was not verified.
+- RS-030-029: Build years differ: 2000-2006 (owner's sheet; not used for first_built because the order dates from September 2001), 2001-2005 and 2002-2006 (Wikipedia).
+- RS-030-029: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-029: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-029 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-029 (pictures): Public-domain picture accepted: the named photographer is given as taking and releasing it.
+- RS-030-030: Similar engines built for leasing companies and private operators (BB 37500) are not counted.
+- RS-030-030: Alstom's 2005 notice gives total weight 90 tonnes; the owner's 89 t is used.
+- RS-030-030: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-030: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-030 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-031: The university sheet gives entry into service in 2004; Wikipedia gives build date 2003.
+- RS-030-031: The sheet says no series order was known when it was written.
+- RS-030-031: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-031: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-031 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
+- RS-030-031 (pictures): Public-domain picture accepted: the named photographer is given as taking and releasing it.
+- RS-030-032: English Wikipedia gives build years 2004-2009; Alstom's own 2006 notice gives deliveries from June 2006, so 2006 is used for first_built.
+- RS-030-032: Length 19.52 m differs from the 19.720 m given for the related BB 27000; copied as printed.
+- RS-030-032: SNCF is the French national railway, so an SNCF class is filed under France.
+- RS-030-032: openarchives.sncf.com could not be fetched (robots.txt unreachable) and journals.openedition.org showed a bot check; both left alone.
+- RS-030-032 (pictures): Files chosen from the class article list on French Wikipedia or a Commons search; not every Commons file was looked at. At most two pictures kept per type.
