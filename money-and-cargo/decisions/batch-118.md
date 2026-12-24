@@ -34,3 +34,10 @@
 
 ## Gaps
 - Little for the 1990s beyond 1994-1995, no fares or freight rates between 1990 and 2011, no West German railway pay, no accounts for the East German railway.
+
+## Independent check
+- All 117 records were compared with their source pages again; every number, year, unit and currency matched. No record was removed. All page links into longer PDFs open at the cited page.
+- Changes are in batch-118-check.csv: missing footnotes added to summaries, a footnote mark restored in eight year quotes, and four game notes tightened.
+
+## After the check
+- 117 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
