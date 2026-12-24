@@ -7,3 +7,201 @@
 ## Pace (2026-12-23 23:05 CST)
 
 - Work now stops each day after about one day of free credit, and starts again when the day resets.
+
+## Checking (2026-12-24 01:44 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-19-check.csv. No record was removed.
+- Many types have no picture that may be reused.
+- RS-019-006 and 021 are pre-1920 designs kept here because this batch files their later form.
+
+## Calls and gaps by record
+
+- RS-019-001: Body, adopted in 1932, was the ARA; it became the AAR later, so the record name says ARA.
+- RS-019-001: The main source is a Trains/Classic Trains model review that gives prototype facts.
+- RS-019-001: No open non-hobby page found for dimensions, light weight or capacity; left blank.
+- RS-019-001: No first_built year: the source gives the adoption year only.
+- RS-019-001: searched, none found: all views
+- RS-019-001 (pictures): One search with the steel boxcar types; nothing named as a 1932 design
+- RS-019-001 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-002: The Hoosier Valley page says only 'AAR standard design' for car 15797; taken as the 1937 design from its build year.
+- RS-019-002: A model maker's page says 1936 start and nearly 94,000 cars; not cited, so first_built is left blank.
+- RS-019-002: The B&M page prints 'Length 40'-5"' without saying inside or outside; not used.
+- RS-019-002: The Boston & Maine page does not print a unit beside the light weight; pounds taken from the sister page for the 74000 series.
+- RS-019-002: searched, none found: all views
+- RS-019-002 (pictures): Nothing named as the 1937 design or as Nickel Plate 15797; the search text was cut at an & sign, so Boston & Maine cars were not fully covered
+- RS-019-002 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-003: No total PS-1 production figure on an openable non-hobby page; number_built gives railroad lots only.
+- RS-019-003: The two railroads' cars differ (door width, cubic capacity), so each value names its car.
+- RS-019-003: Extra dimensions on the museum page for the 3D artist: 9 ft 5 1/2 in over eaves, 14 ft 4 7/8 in to eaves, doors 6 ft 0 in by 9 ft 11 in.
+- RS-019-003: searched, none found: all views
+- RS-019-003 (pictures): Search for PS-1 found no matching car
+- RS-019-003 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-004: Main source for the introduction date is a Trains model review giving prototype facts.
+- RS-019-004: The later 4,427 and 4,750 cu ft cars are left as leads because their pages do not call them PS-2.
+- RS-019-004: searched, none found: front, interior, drawing, three-bay version
+- RS-019-004 (pictures): Matched to the type by the 2,003 cu ft lettering plus the record, not by a caption or builder plate; view called left side only because one side is shown, the brake end was not checked
+- RS-019-004 (pictures): P01 (Penn Central 32367) removed at check: maker and PS-2 type not shown by car or caption
+- RS-019-005: Number built: three sources disagree, all kept.
+- RS-019-005: Age of Steam text says over 300,000 copies of the ARA design were built; not used, looks doubtful and is not about the X29.
+- RS-019-005: Car number 2136 comes from the marker's title, not from its quoted sentence.
+- RS-019-005: All but the 1932 and 1934 cars had two-piece flat ends (Trains, quoting The Keystone): useful for the 3D artist.
+- RS-019-005: searched, none found: all views
+- RS-019-005 (pictures): No picture named X29. Pennsylvania steel boxcar views dated January 1916 are older than the X29; a wooden Union Lines boxcar is not the type
+- RS-019-005 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-006: H21 production started by 1909, before this batch's 1920 start; H21a dates from the 1922 re-trucking, so the record is kept.
+- RS-019-006: One source only (museum page). first_built left blank: the page dates its own car (1909), not the class.
+- RS-019-006: The museum page says each car was designed for 'four and a half tons of coke'; that looks like an error, not used. Capacity blank.
+- RS-019-006: No citable page found for class H25; not covered.
+- RS-019-006: searched, none found: interior, drawing
+- RS-019-006 (pictures): Pennsylvania/Conrail hopper 228964 (Railroad Museum of Pennsylvania) was looked at and left out: a longer, later three-bay-looking car, not an H21a
+- RS-019-006 (pictures): A second view of 194796 exists on Commons (hopper car 2) but was not opened, so it is not listed
+- RS-019-007: Record covers the whole Center Flow family; each value names its version.
+- RS-019-007: Weight and length left blank: the 1974 inspection sheet's scanned text does not tie numbers to labels reliably.
+- RS-019-007: No total for all versions found.
+- RS-019-007: searched, none found: all views
+- RS-019-007 (pictures): No caption names Center Flow. Texas & Pacific 8513 is dated about 1946, before this type; Illinois Terminal 2055 and Soo 75057 viewed and are flat-sided cars, not this type
+- RS-019-007 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-008: This is a federal specification built by many makers, not one maker's design; maker, railroad, length and first year left blank.
+- RS-019-008: The 30,000-gallon quote is about the unit train cars in the NTSB letter, not a limit for every DOT-111.
+- RS-019-008: Legal end dates differ by cargo; only the last FAST Act date is given.
+- RS-019-008: searched, none found: interior, drawing
+- RS-019-008 (pictures): The second picture was taken in Canada; the cars carry an American-style private owner mark
+- RS-019-009: DOT-112 is a different, pressure tank car; nothing citable tied enough facts to it, so this record is DOT-117 only.
+- RS-019-009: Greenbrier's January 2021 sheet says 92,000 lb and its May 2019 sheet 93,000 lb; the newer is used.
+- RS-019-009: Both light weights are makers' estimates.
+- RS-019-009: Build details: 9/16-inch shell and head; Trinity lists an 11 gauge jacket and 10 ft 8 in extreme width by 15 ft 6 in extreme height.
+- RS-019-009: searched, none found: side, front, three-quarter, interior
+- RS-019-009 (pictures): No date on the Commons page; the file name contains 043015
+- RS-019-009 (pictures): No free photograph confirmed as a DOT-117 car found
+- RS-019-010: first_built and last_built are for the Missouri Pacific cars only.
+- RS-019-010: The Boston & Maine page prints the light weight without a unit; pounds is the usual reporting unit.
+- RS-019-010: No preserved car confirmed on an openable museum page.
+- RS-019-010: searched, none found: all views
+- RS-019-010 (pictures): Search for offset hoppers found nothing
+- RS-019-010 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-011: The annual report says 'late 1970s', the maker's web page says 1978; they agree.
+- RS-019-011: The 70,000 figure sits on the BethGon II page; it may count all BethGon versions.
+- RS-019-011: The annual report's drop from about 60,000 to 42,000 lb is about the company's aluminum cars in general, so it is not used.
+- RS-019-011: No length on the opened pages. Maker's trade name 'Coalporter' was not on them, so it is only in other_names.
+- RS-019-011: searched, none found: all views
+- RS-019-011 (pictures): Searches for BethGon and Coalporter found nothing
+- RS-019-011 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-012: SUBSTITUTE: the assigned ACF Type 27 8,000-gallon car had no citable page, only hobby shops and blogs. This is a different maker's 8,000-gallon car.
+- RS-019-012: The museum prints the maker as 'Great American Transportation'; probably General American Transportation, kept as printed.
+- RS-019-012: One source only.
+- RS-019-012: searched, none found: front, interior, drawing
+- RS-019-012 (pictures): The Commons caption calls the car UTLX 7682 built by Union Tank Company; the lettering on the car itself (SP 60157) and the museum record are followed instead
+- RS-019-013: 'R-40' covers many classes; R-40-27 was chosen because two museums document cars of it.
+- RS-019-013: Museum page also gives inside size 33 ft 2 in by 8 ft 3 in by 7 ft 4 in, and doors with sliding plug and hinged parts.
+- RS-019-013: Load limits differ between the two museum cars; both kept.
+- RS-019-013: searched, none found: all views
+- RS-019-013 (pictures): The yellow PFE car at Sebastopol is lettered Mechanical Refrigerator, so it is not the ice-cooled R-40-27
+- RS-019-013 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-014: One source only.
+- RS-019-014: The museum page prints the car number two ways: 459579 in the heading and 45979 in the page title; the heading is used in other_names.
+- RS-019-014: No class total, weight or cubic capacity on an openable citable page.
+- RS-019-014: searched, none found: all views
+- RS-019-014 (pictures): PFE cars SPFE 454187 (lettered R-70-16), SPFE 456466 and UPFE 458698 viewed; none could be confirmed as R-70-24
+- RS-019-014 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-015: Class Sk-T picked from the many Santa Fe Sk- classes because a museum car and a class table both exist.
+- RS-019-015: The class total and number range are cells of one table row on the historical society page (single deck, 500, 1929).
+- RS-019-015: The society page is written for modelers but is the Santa Fe Railway Historical & Modeling Society's own.
+- RS-019-015: It says all cars were painted Mineral Brown, including roofs and trucks. Museum size: 9 ft 8 in wide, 13 ft 3 in high.
+- RS-019-015: searched, none found: all views
+- RS-019-015 (pictures): A 1943 Library of Congress view by Jack Delano shows a Santa Fe stock car train, but no car class or number can be read, so it is not listed
+- RS-019-015 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-016: Maker of Frisco 3000: Railway Age says Pullman-Standard designed and built it for the Frisco; the St. Louis NRHS page says the Frisco built it. Only the 130 production cars are credited to Pullman in the maker field.
+- RS-019-016: Early open and modern enclosed cars are in one record; every value says which.
+- RS-019-016: Norfolk Southern calls its figures sample representative values: outside width 10 ft 8 in, height 19 ft 0 in.
+- RS-019-016: Checker: sources differ on who built Frisco 3000: Railway Age says Pullman-Standard was contracted, the St. Louis society page says the Frisco built it.
+- RS-019-016: searched, none found: front, interior, drawing, free picture of a confirmed tri-level
+- RS-019-016 (pictures): 1961 press photo came from an eBay sale page; nothing seen shows the rights were cleared, so DO NOT USE
+- RS-019-016 (pictures): Enclosed Southern Pacific auto rack (Commons, 2010, CC BY-SA 2.0) viewed and left out: number of decks cannot be seen
+- RS-019-019: The SP 4049 page gives extra sizes for looks: width over side plates 8 ft 7 5/8 in, width over bay sides 10 ft 6 1/4 in, rail to roof top 12 ft 3 11/16 in.
+- RS-019-019: The SP 4049 page does not name its class; it is included as a member of the same 1400-1599 series.
+- RS-019-019: searched, none found: all views
+- RS-019-019 (pictures): Southern Pacific bay window cabooses 1886 and 4604 were listed by title, but neither number is tied to the 1400-1599 series; not opened
+- RS-019-019 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-020: Sources disagree on the 1650-1874 cars: the society journal says 1928, both museums say their cars from that number range (1756, 1782) were built in 1929. last_built left blank.
+- RS-019-020: The journal PDF is a scan; its OCR text has small errors, so the checker should compare spacing in its quotes.
+- RS-019-020: searched, none found: drawing
+- RS-019-020 (pictures): Commons also has a red caboose titled ATSF No. 1618 (CC BY 4.0, 2025); viewed, but its number cannot be read in the picture, so it is not listed
+- RS-019-021: The TLE&W page gives only rough sizes (approximately 30-32 feet, 50,000-55,000 lbs), so length and weight are blank.
+- RS-019-021: First built before 1920, but built into the batch period (the Altoona car is from 1929). The Northeastern caboose was not covered here; it is a different design.
+- RS-019-021: searched, none found: all views
+- RS-019-021 (pictures): A caboose at Olde Mistick Village (2025, CC BY-SA 4.0) is captioned only as apparently a Pennsylvania N5; no number or class seen, so not listed
+- RS-019-021 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-022: 1952 (Lake Superior Railroad Museum) and 1953 (article quoted by utahrails.net) disagree for the first cars.
+- RS-019-022: Museum pages name different International Car towns: Buffalo, NY (1963) and Kenton, Ohio (1968).
+- RS-019-022: The C-3161 page gives conflicting dates for when its cabooses were phased out, so retired is blank.
+- RS-019-022: searched, none found: interior, drawing
+- RS-019-022 (pictures): Cotton Belt 1968 International caboose (Fillmore) left out: its caption describes a bay window car
+- RS-019-023: Source is a Model Railroader / hobby-magazine article used only for its statements about the full-size car; no maker, museum or government page with the same facts was found.
+- RS-019-023: TTX's own history says 89-ft cars entered service in 1961 but entered piggyback and autorack service in 1966; the magazine says introduced 1961.
+- RS-019-023: The 89-foot cars later modified for auto racks and other uses are not covered.
+- RS-019-023: searched, none found: all views
+- RS-019-023 (pictures): Trailer Train cars found carry machinery; HTTX 92845 viewed is a wood-decked load flat, not an 89-foot piggyback car
+- RS-019-023 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-024: The maker's page gives no build dates or numbers built.
+- RS-019-024: Row's weight is the empty (light) weight; the gross rail load is recorded as a separate fact.
+- RS-019-024: searched, none found: all views
+- RS-019-024 (pictures): Search for Gunderson double-stack cars found nothing
+- RS-019-024 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-025: The museum page shows 'United American' beside its builder label but the layout is unclear, so maker is blank.
+- RS-019-025: Country rests on the museum's address and the American operator; no page says it in words.
+- RS-019-025: searched, none found: all views
+- RS-019-025 (pictures): Search for the mark TTOX found nothing
+- RS-019-025 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-026: Source is a Model Railroader / hobby-magazine article used only for its statements about the full-size car; no maker, museum or government page with the same facts was found.
+- RS-019-026: The 64 ft 2 in length comes from a review saying the model matches published drawings (Mainline Modeler, May 1983) at that size.
+- RS-019-026: searched, none found: all views
+- RS-019-026 (pictures): Center-beam cars viewed have open truss beams and no maker named; none tied to the 1977 Thrall design
+- RS-019-026 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-027: No page gives build dates, numbers or named buyers for this model.
+- RS-019-027: Country is supported by the maker's Dallas, Texas, address on the page.
+- RS-019-027: searched, none found: all views
+- RS-019-027 (pictures): Coil cars on Commons are 1980s Conrail, P&LE, EJ&E and Illinois Central Gulf cars by title, not named as TrinityRail; not opened
+- RS-019-027 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-028: Sources disagree on introduction: 1960 (Trains) or 1961 (Financial History).
+- RS-019-028: The larger 'Super Big Johns' of 1965 (500 cars, 130 tons, 61 ft long, nearly $12 million, per Trains) are a separate type and are not in this row.
+- RS-019-028: tons are printed without saying short or long, so no conversion.
+- RS-019-028: searched, none found: front, interior, drawing
+- RS-019-028 (pictures): Car is lettered NEW 02-65, later than the 1960-62 orders in the record, so details may differ from the first cars; its builder was not read
+- RS-019-029: Source is a Model Railroader / hobby-magazine article used only for its statements about the full-size car; no maker, museum or government page with the same facts was found.
+- RS-019-029: Sources disagree on Greenville's total: more than 4,400 or a bit more than 4,800.
+- RS-019-029: One article says Ford plants used four-door cars and General Motors eight-door cars, but its author could not confirm it, so it is left out of the row.
+- RS-019-029: searched, none found: front, interior, drawing
+- RS-019-029 (pictures): View is listed as left side only because one side is shown; which side was not checked
+- RS-019-029 (pictures): Year is from the caption; the Commons date field holds a later scan date
+- RS-019-029 (pictures): Maker of either car not known
+- RS-019-030: The museum prints the weight of No. 97054 as 58500 with no unit shown in the text returned, so weight is blank.
+- RS-019-030: The museum names American Car & Foundry as builder of its 1958 Airslide car, although Airslide was a General American product; kept as the museum states it.
+- RS-019-030: How it unloads, from the museum page: 'It was built with fabric membranes lining its interior that allowed compressed air to aerate the car's contents'.
+- RS-019-030: Source is a Model Railroader / hobby-magazine article used only for its statements about the full-size car; no maker, museum or government page with the same facts was found.
+- RS-019-030: searched, none found: front, interior, drawing
+- RS-019-030 (pictures): View is listed as left side only because one side is shown; which side was not checked
+- RS-019-030 (pictures): Cubic capacity lettering was not readable, so neither car is tied to the 4,180 cubic foot version
+- RS-019-031: This is a hopper, not a gondola; the assignment allowed AutoFlood III by name.
+- RS-019-031: The trade press mentions an aluminum automated-door system; no citable page says the body is aluminum, so that is not claimed.
+- RS-019-031: A model maker's sheet says production began in 2004, which conflicts with the July 2002 trade report; the trade report is used.
+- RS-019-031: searched, none found: all views
+- RS-019-031 (pictures): Search for AutoFlood and rapid discharge cars found nothing
+- RS-019-031 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-032: Magor chosen over Difco: Difco facts were found only on hobby and model pages.
+- RS-019-032: first_built is the build year of the two known cars, not a stated start of production.
+- RS-019-032: It is not confirmed that Army car B-75 is the same A-3050 model.
+- RS-019-032: searched, none found: all views
+- RS-019-032 (pictures): Search for Magor dump cars found nothing
+- RS-019-032 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-033: Wikipedia is used only for the completion year, owner, exact weights and speed limits, which the Railway Age article does not give for WECX 801.
+- RS-019-033: Railway Age spells the town Newcastle; written New Castle in the row.
+- RS-019-033: A sister car, WECX 800, is mentioned by Railway Age, so this may not be a true one-off; not tagged as one.
+- RS-019-033: searched, none found: all views
+- RS-019-033 (pictures): Search for WECX Schnabel cars found nothing
+- RS-019-033 (pictures): Commons only was searched, once or twice; no build note written because no confirmed picture was seen
+- RS-019-034: Sources differ on the weight penalty: about 600 lb (maker, 1993) or 800 to 1,000 lb (Trains).
+- RS-019-034: 1955 rests on Wikipedia and refers to an earlier version, not the Mark V.
+- RS-019-034: searched, none found: front, interior, drawing
+- RS-019-034 (pictures): 2007 is the upload year of the first picture, not a stated photo date
+- RS-019-034 (pictures): Mark V is not named in either caption; the first matches the Triple Crown separate-truck arrangement, the second is shown only as an earlier version
+- RS-019-034 (pictures): A 1998 Oregon RoadRailer picture exists on Commons and was not opened
