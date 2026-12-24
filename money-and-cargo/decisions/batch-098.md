@@ -19,3 +19,12 @@
 
 ## Gaps
 - Nothing before 1874. No accounts rows. Rates cover the 1880s only.
+
+## Independent check
+- All 94 records were reopened at their source and kept; no number changed. Changes to summaries, quotes and game notes are in batch-098-check.csv.
+- Table 219 was added up again for 1937 to 1947: only 1938 differs, by 0.1 million tons.
+- The page fetcher gave the same server error on one archive.org page image on 24 December 2026, not a refusal; the scans were read in the browser. None carries a Google or HathiTrust mark on the pages read.
+- The driver pay conflict with batch 023 is now also in the summary of WAGE-098-005.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
