@@ -5,11 +5,11 @@
 - Years: Japanese era years are turned into the matching western year (Reiwa 4 is 2022, Showa 25 is 1950). Financial years are named by the year they start in, as the sources do. The year-end date is left empty because the pages do not print it.
 - Net result: for JR, private railways and the Tsukuba Express it is the railway operating result, not the profit of the whole company. For Sanriku it is ordinary income less ordinary cost.
 - Fares from the two application papers are the fares in force when each paper was written, dated 2024 and 2025. The higher fares asked for are only named in the summary.
-- The 1973 law gives 31 March 1974 as its start date, so its rows are dated 1974. A 1975 transport white paper (page summary only) speaks of a fare change in October 1974, so the start may have been moved. The summaries say the page does not settle this.
+- The 1973 law gives 31 March 1974 as its start date. Law No. 12 of 30 March 1974, opened by the checker, moved the start to 1 October 1974. The year stays 1974.
 - rate_kind is empty for the 1973 freight table, because the page does not say published or paid.
 - Seibu starting pay and short fares have no per_unit, because the pages print no pay period or "per trip".
 - Because names, era years and loss marks are in Japanese, all rows use the "words" setting, against the general rule, as batch 040 did. To make up for it the data file runs its own check that every Arabic number stands in its own quote and that income less cost equals the printed result. Kanji fares were checked by eye.
-- Weak country quotes: the Tsukuba Express, Sanriku and 1950 labour quotes name Tokyo, Iwate, the National Railways or a nationwide survey, not Japan by name. The JR, Seibu and private railway rows cite the ministry list that prints "East Japan" and "West Japan".
+- Country quotes: the checker replaced the weak ones for JR Hokkaido, Seibu and the 1950 labour rows. The Tsukuba Express and Sanriku quotes name Tokyo and Iwate Prefecture. The private railway rows cite the ministry list that prints "East Japan" and "West Japan".
 
 ## Totals checked
 
@@ -30,3 +30,6 @@
 ## Gaps
 
 - Nothing new before 1949, and nothing for the 1980s to 2000s. No shipments. Pay by railway job (driver, conductor) is still missing for the postwar years.
+
+## After the check
+- 108 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
