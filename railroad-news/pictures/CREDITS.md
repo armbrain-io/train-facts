@@ -7652,6 +7652,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Příjezd_prvního_vlaku_z_Vídně_do_Prahy_1845_-_2.gif>
   - Saved as: files/80-001-P2 (stories 80-001)
+- **Breslau, Schlesien - Oberschlesischer Bahnhof (Zeno Ansichtskarten).jpg**
+  - License: Public domain
+  - Rights holder: Dr. Trenkler & Co., Leipzig
+  - Credit line: Dr. Trenkler & Co., Leipzig, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Breslau,_Schlesien_-_Oberschlesischer_Bahnhof_(Zeno_Ansichtskarten).jpg>
+  - Saved as: files/80-004-P1 (stories 80-004)
+- **DworzecGornoslaski.jpg**
+  - License: Public domain
+  - Rights holder: Julo
+  - Credit line: Julo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DworzecGornoslaski.jpg>
+  - Saved as: files/80-004-P2 (stories 80-004)
+- **Dworzec Wiedeński w Warszawie ok. 1890.jpg**
+  - License: Public domain
+  - Rights holder: Konrad Brandel
+  - Credit line: Konrad Brandel, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dworzec_Wiedeński_w_Warszawie_ok._1890.jpg>
+  - Saved as: files/80-005-P1 (stories 80-005)
+- **Wyjazd na kolonie Dworzec Wiedeński w Warszawie 1892.jpg**
+  - License: Public domain
+  - Rights holder: Konrad Brandel
+  - Credit line: Konrad Brandel, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wyjazd_na_kolonie_Dworzec_Wiedeński_w_Warszawie_1892.jpg>
+  - Saved as: files/80-005-P2 (stories 80-005)
+- **2019 Warszawa most kolejowy przy Cytadeli, pociąg.jpg**
+  - License: CC0
+  - Rights holder: Cybularny
+  - Credit line: Cybularny, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2019_Warszawa_most_kolejowy_przy_Cytadeli,_pociąg.jpg>
+  - Saved as: files/80-006-P1 (stories 80-006)
+- **Stacja początkowa EKD przy ul. Nowogrodzkiej w Warszawie.jpg**
+  - License: Public domain
+  - Rights holder: Zdzisław Marcinkowski
+  - Credit line: Zdzisław Marcinkowski, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stacja_początkowa_EKD_przy_ul._Nowogrodzkiej_w_Warszawie.jpg>
+  - Saved as: files/80-009-P1 (stories 80-009)
+- **Úttörővasút Hűvösvölgy végállomás (1950) Fortepan 91553.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: FOTO:FORTEPAN / UVATERV
+  - Credit line: FOTO:FORTEPAN / UVATERV, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Úttörővasút_Hűvösvölgy_végállomás_(1950)_Fortepan_91553.jpg>
+  - Saved as: files/80-014-P1 (stories 80-014)
+- **A Gyermekvasút (Úttörővasút) gőzmozdonya. Fortepan 70334.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: FOTO:FORTEPAN / Hegyvidéki Helytörténeti Gyűjtemény
+  - Credit line: FOTO:FORTEPAN / Hegyvidéki Helytörténeti Gyűjtemény, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_Gyermekvasút_(Úttörővasút)_gőzmozdonya._Fortepan_70334.jpg>
+  - Saved as: files/80-014-P2 (stories 80-014)
+- **Gyermekvasút (Úttörővasút). Fortepan 1862.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: FOTO:FORTEPAN / Gyöngyi
+  - Credit line: FOTO:FORTEPAN / Gyöngyi, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gyermekvasút_(Úttörővasút)._Fortepan_1862.jpg>
+  - Saved as: files/80-015-P1 (stories 80-015)
 - **Volodymyr Zelenskyy met with the heads of governments of Poland, the Czech Republic and Slovenia in Kyiv. (51940875651).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -7688,6 +7742,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Leontin l, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gara_Filaret.jpg>
   - Saved as: files/80-031-P1 (stories 80-031)
+- **OSE ΔΚ 8002 Diakopto 1993-07-06.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Herbert Ortner
+  - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:OSE_ΔΚ_8002_Diakopto_1993-07-06.jpg>
+  - Saved as: files/81-003-P1 (stories 81-003)
+- **Diakopto–Kalavryta, Οδοντωτός σιδηρόδρομος Διακοπτού – Καλαβρύτων - panoramio.jpg**
+  - License: CC BY 3.0
+  - Rights holder: qwesy qwesy
+  - Credit line: qwesy qwesy, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Diakopto–Kalavryta,_Οδοντωτός_σιδηρόδρομος_Διακοπτού_–_Καλαβρύτων_-_panoramio.jpg>
+  - Saved as: files/81-003-P2 (stories 81-003)
 - **Plavi voz u Pirotu, 1965.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Historical Archive in Pirot
@@ -7718,6 +7784,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rejanowski, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Starata-gara-grad-Belovo.jpg>
   - Saved as: files/81-022-P1 (stories 81-022)
+- **Piraeus Underground Station 1981.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Bettsy1970
+  - Credit line: Bettsy1970, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Piraeus_Underground_Station_1981.jpg>
+  - Saved as: files/81-025-P1 (stories 81-025)
 - **Trenul regal în Gara de Nord.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Strainu
@@ -8102,6 +8174,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Anidaat, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estación_de_Tren_de_Chimbacalle,_Quito_Locomotora_de_vapor_número_17.jpg>
   - Saved as: files/86-005-P2 (stories 86-005)
+- **Estación San Juan de Dios - Ferrocarril Lima-Callao.jpg**
+  - License: Public domain
+  - Rights holder: Eugène Courret archive, Biblioteca Nacional del Perú
+  - Credit line: Eugène Courret archive, Biblioteca Nacional del Perú, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_San_Juan_de_Dios_-_Ferrocarril_Lima-Callao.jpg>
+  - Saved as: files/86-010-P1 (stories 86-010)
 - **1891 01 10 Scientific American - The viaduct of Malleco.jpg**
   - License: Public domain
   - Rights holder: Scientific American
@@ -8114,6 +8192,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Marcelo Reston, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Viaducto_del_Malleco_(Puente_Ferroviario).jpg>
   - Saved as: files/86-011-P2 (stories 86-011)
+- **Antigua Estación Central de Ferrocarril de Asunción.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Arthuro SantaCruz
+  - Credit line: Arthuro SantaCruz, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Antigua_Estación_Central_de_Ferrocarril_de_Asunción.jpg>
+  - Saved as: files/86-012-P1 (stories 86-012)
+- **Estación Central del Ferrocarril en Asunción by Felipe Méndez.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: FF MM
+  - Credit line: FF MM, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_Central_del_Ferrocarril_en_Asunción_by_Felipe_Méndez.jpg>
+  - Saved as: files/86-012-P2 (stories 86-012)
+- **Kingston Railway Station 2007.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Christopher Davis
+  - Credit line: Christopher Davis, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kingston_Railway_Station_2007.jpg>
+  - Saved as: files/87-001-P1 (stories 87-001)
 - **Ferroc Bejucal2.jpg**
   - License: Public domain
   - Rights holder: Alabrada
