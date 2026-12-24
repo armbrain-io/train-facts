@@ -3314,24 +3314,108 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Carleton Watkins, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cascades_portage_railway,_Tooth_Rock_Bridge,_1867_(Watkins_stereograph_1297).JPG>
   - Saved as: files/27-013-P1 (stories 27-013)
+- **SP 4-4-0 San Jose.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (via CPRR Discussion Blog)
+  - Credit line: Unknown author (via CPRR Discussion Blog), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SP_4-4-0_San_Jose.jpg>
+  - Saved as: files/27-018-P1 (stories 27-018)
+- **NORTHEAST (TRACK) SIDE - San Francisco and San Jose Railroad Station, 1100 Merrill Street, Menlo Park, San Mateo County, CA HABS CAL,41-MENPA,4-1.tif**
+  - License: Public domain
+  - Rights holder: Historic American Buildings Survey (Library of Congress)
+  - Credit line: Historic American Buildings Survey (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NORTHEAST_(TRACK)_SIDE_-_San_Francisco_and_San_Jose_Railroad_Station,_1100_Merrill_Street,_Menlo_Park,_San_Mateo_County,_CA_HABS_CAL,41-MENPA,4-1.tif>
+  - Saved as: files/27-018-P2 (stories 27-018)
+- **1864-0118 SF&SJ RR schedule.jpg**
+  - License: Public domain
+  - Rights holder: Daily Alta California, 19 January 1864
+  - Credit line: Daily Alta California, 19 January 1864, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1864-0118_SF&SJ_RR_schedule.jpg>
+  - Saved as: files/27-019-P1 (stories 27-019)
+- **H1529 Big Cut above third bridge Alameda Canyon Getty Museum high res mono.jpg**
+  - License: Public domain
+  - Rights holder: Thomas Houseworth (Getty Museum)
+  - Credit line: Thomas Houseworth (Getty Museum), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:H1529_Big_Cut_above_third_bridge_Alameda_Canyon_Getty_Museum_high_res_mono.jpg>
+  - Saved as: files/27-023-P1 (stories 27-023)
+- **Alameda Terminal.jpg**
+  - License: Public domain
+  - Rights holder: Southern Pacific Railroad (Calisphere)
+  - Credit line: Southern Pacific Railroad (Calisphere), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Alameda_Terminal.jpg>
+  - Saved as: files/27-027-P1 (stories 27-027)
+- **Western Pacific Railroad Pier, San Francisco Bay, looking from the ferry landing towards Oakland, by Thomas Houseworth & Co..jpg**
+  - License: Public domain
+  - Rights holder: Thomas Houseworth & Co. (New York Public Library)
+  - Credit line: Thomas Houseworth & Co. (New York Public Library), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Western_Pacific_Railroad_Pier,_San_Francisco_Bay,_looking_from_the_ferry_landing_towards_Oakland,_by_Thomas_Houseworth_&_Co..jpg>
+  - Saved as: files/27-028-P1 (stories 27-028)
 - **The Levee and Central Pacific Railroad, Freight Trains, Sacramento - People resting LCCN2002723145.tif**
   - License: Public domain
   - Rights holder: Lawrence & Houseworth, publisher (Library of Congress)
   - Credit line: Lawrence & Houseworth, publisher (Library of Congress), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_Levee_and_Central_Pacific_Railroad,_Freight_Trains,_Sacramento_-_People_resting_LCCN2002723145.tif>
   - Saved as: files/27-030-P1 (stories 27-030, 27-056)
+- **Temporary and permanent bridges and Citadel Rock Green River by Andrew J Russell.jpg**
+  - License: Public domain
+  - Rights holder: Andrew J. Russell (Beinecke Library, Yale University)
+  - Credit line: Andrew J. Russell (Beinecke Library, Yale University), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Temporary_and_permanent_bridges_and_Citadel_Rock_Green_River_by_Andrew_J_Russell.jpg>
+  - Saved as: files/27-051-P1 (stories 27-051)
+- **Dead Man Falls.jpg**
+  - License: Public domain
+  - Rights holder: Charles Roscoe Savage (Brigham Young University)
+  - Credit line: Charles Roscoe Savage (Brigham Young University), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dead_Man_Falls.jpg>
+  - Saved as: files/28-001-P1 (stories 28-001)
+- **View of Snake River Bridge, Eagle Rock, Idaho.jpg**
+  - License: Public domain
+  - Rights holder: Charles Roscoe Savage (Brigham Young University)
+  - Credit line: Charles Roscoe Savage (Brigham Young University), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_Snake_River_Bridge,_Eagle_Rock,_Idaho.jpg>
+  - Saved as: files/28-009-P1 (stories 28-009)
+- **Salt Lake City, Utah. 1891 LCCN2003677845.jpg**
+  - License: Public domain
+  - Rights holder: H. Wellge; Popular Graphic Arts (Library of Congress)
+  - Credit line: H. Wellge; Popular Graphic Arts (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Salt_Lake_City,_Utah._1891_LCCN2003677845.jpg>
+  - Saved as: files/28-022-P1 (stories 28-022, 28-024, 28-036)
+- **View of Camp Douglas from residence of commanding officer, looking south, by Savage, C. R. (Charles Roscoe), 1832-1909.jpg**
+  - License: Public domain
+  - Rights holder: Charles Roscoe Savage (New York Public Library)
+  - Credit line: Charles Roscoe Savage (New York Public Library), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:View_of_Camp_Douglas_from_residence_of_commanding_officer,_looking_south,_by_Savage,_C._R._(Charles_Roscoe),_1832-1909.jpg>
+  - Saved as: files/28-028-P1 (stories 28-028)
+- **Salt Lake City from Camp Douglas, by Savage, C. R. (Charles Roscoe), 1832-1909.jpg**
+  - License: Public domain
+  - Rights holder: Charles Roscoe Savage (New York Public Library)
+  - Credit line: Charles Roscoe Savage (New York Public Library), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Salt_Lake_City_from_Camp_Douglas,_by_Savage,_C._R._(Charles_Roscoe),_1832-1909.jpg>
+  - Saved as: files/28-028-P2 (stories 28-028)
 - **Officers Circle (Fort Douglas, Utah) - 23 August 2012.JPG**
   - License: CC0 1.0
   - Rights holder: Mangoman88 (rights waived)
   - Credit line: Mangoman88, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Officers_Circle_(Fort_Douglas,_Utah)_-_23_August_2012.JPG>
   - Saved as: files/28-029-P1 (stories 28-029)
+- **Park City UP Depot 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Farragutful
+  - Credit line: Farragutful, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Park_City_UP_Depot_01.jpg>
+  - Saved as: files/28-033-P1 (stories 28-033)
 - **Flickr - …trialsanderrors - Saltair Pavilion, Great Salt Lake, Utah, 1901.jpg**
   - License: CC BY 2.0
   - Rights holder: Detroit Photographic Co.; scan by trialsanderrors (Library of Congress)
   - Credit line: Detroit Photographic Co.; scan by trialsanderrors (Library of Congress), CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Flickr_-_…trialsanderrors_-_Saltair_Pavilion,_Great_Salt_Lake,_Utah,_1901.jpg>
   - Saved as: files/28-038-P1 (stories 28-038)
+- **Scene during the cakewalk on Old Folks Day- July 6th, 1895 at the Lagoon, Farmington, Utah.jpg**
+  - License: Public domain
+  - Rights holder: Charles Roscoe Savage (Brigham Young University)
+  - Credit line: Charles Roscoe Savage (Brigham Young University), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Scene_during_the_cakewalk_on_Old_Folks_Day-_July_6th,_1895_at_the_Lagoon,_Farmington,_Utah.jpg>
+  - Saved as: files/29-005-P1 (stories 29-005)
 - **S G Hughes - Travelling on the Liverpool - Manchester Railway, A Train of the First Class Carriages, with the Ma - B1993.30.129 - Yale Center for British Art.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0); held by Yale Center for British Art
@@ -3644,6 +3728,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (The Illustrated London News, 8 November 1890), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Borough_station,_1890.jpg>
   - Saved as: files/34-017-P1 (stories 34-017)
+- **Electric railway train.jpg**
+  - License: Public domain
+  - Rights holder: Illustrated London News, 8 November 1890
+  - Credit line: Illustrated London News, 8 November 1890, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Electric_railway_train.jpg>
+  - Saved as: files/34-017-P2 (stories 34-017)
 - **Aberlady station site geograph-3224214-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
@@ -3878,6 +3968,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (The Engineer, 23 February 1883), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dublin_and_Kingstown_Railway_locomotive_Vauxhall_(built_George_Forrester_and_co._1834).jpg>
   - Saved as: files/37-004-P1 (stories 37-004)
+- **A train of carriages quitting the Station House at Westland Row, 1834 (IA jstor-30004086) (page 1 crop).jpg**
+  - License: Public domain
+  - Rights holder: The Dublin Penny Journal, 25 October 1834
+  - Credit line: The Dublin Penny Journal, 25 October 1834, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_train_of_carriages_quitting_the_Station_House_at_Westland_Row,_1834_(IA_jstor-30004086)_(page_1_crop).jpg>
+  - Saved as: files/37-004-P2 (stories 37-004)
 - **Dalkey Atmospheric Railway.jpeg**
   - License: Public domain
   - Rights holder: Illustrated London News, 6 January 1844
