@@ -111,6 +111,7 @@ EXTRA = [
     ("Mexico", 1860, 1969, "thin decades: 1860s, 1950s and 1960s"),
     ("Vietnam, Cambodia, Thailand and South Korea", 1950, 2026, "thin countries and decades"),
     ("Central Asia, Mongolia, Libya and Eritrea", 1890, 2026, "countries with no rows yet"),
+    ("Latvia and Lithuania", 1860, 2026, "countries with no rows yet"),
 ]
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)

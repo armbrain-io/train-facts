@@ -29,3 +29,11 @@
 
 ## Gaps
 - Nothing for Latvia or Lithuania. No published freight rates or ticket prices, no food prices, no railway pay by job, no cargo by kind (timber, flax, oil shale, iron ore). Nothing before 1920. Luxembourg only from 2019.
+
+## Check (independent recheck)
+- All 76 records reopened on the page and compared; all numbers, years and units match, none removed. The Estonian averages are printed in table 202, not computed by the researcher.
+- Changed: Luxembourg chart quotes now separate labels with "..."; Estonian passenger and tonne quotes now show the thousands; railway name quotes show the table heading; rows before 1928/29 warn that the 1937 book gives them in kr or snt; wage rows state the firm sizes from the footnotes; two game notes narrowed. See batch-115-check.csv.
+- The yearbook's preface was not opened, so how early years were put into kr stays open.
+
+## After the check
+- 76 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
