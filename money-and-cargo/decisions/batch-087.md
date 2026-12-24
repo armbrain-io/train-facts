@@ -31,3 +31,10 @@
 
 ## Gaps
 - Nothing before 1907 and nothing after 1958. No Uruguay or Paraguay freight rates, fares or wages, no Uruguay after 1913, only one Jamaica row, no quebracho, wool, sugar or bauxite rows, and no everyday prices such as bread or lodging.
+
+## Added by the checker
+- Northern Railway of Costa Rica fares (page 92): 0.028 and 0.018 gold colones a mile, at the printed 2 to the dollar, do not give the 1.7 and 1.1 US cents per kilometer printed beside them. The printed fares are kept and the clash is noted in the rows.
+- Pacific line of Costa Rica: the tariff table prints 116 km, the text 115 km.
+
+## After the check
+- 110 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.

@@ -1,8 +1,8 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
-SHIP-087-001,Guatemala,,1946/47,,bananas for export (Bananos),389.9,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office."
-SHIP-087-002,Guatemala,,1950/51,,bananas for export (Bananos),206.6,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office. Another table (page 11) gives the same 206.6 for the IRCA line in 1951, but in thousands of short tons. The report blames hurricanes at the Tiquisate plantations for much of the fall in 1951."
-SHIP-087-003,Guatemala,,1946/47,,coffee for export (Café),59.6,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office."
-SHIP-087-004,Guatemala,,1950/51,,coffee for export (Café),68.4,thousand tonnes,,,,,"All public rail traffic in the country, from the national statistics office."
+SHIP-087-001,Guatemala,,1946/47,,bananas for export (Bananos),389.9,thousand tonnes,,,,,"Rail traffic for the whole country, from the national statistics office."
+SHIP-087-002,Guatemala,,1950/51,,bananas for export (Bananos),206.6,thousand tonnes,,,,,"Rail traffic for the whole country, from the national statistics office. Another table (page 11) gives the same 206.6 for the IRCA line in 1951, but in thousands of short tons. The report blames hurricanes at the Tiquisate plantations for much of the fall in 1951."
+SHIP-087-003,Guatemala,,1946/47,,coffee for export (Café),59.6,thousand tonnes,,,,,"Rail traffic for the whole country, from the national statistics office."
+SHIP-087-004,Guatemala,,1950/51,,coffee for export (Café),68.4,thousand tonnes,,,,,"Rail traffic for the whole country, from the national statistics office."
 SHIP-087-005,Honduras,Tela Railroad Company,1947,,bananas (Banano),475,thousand tonnes,,,,,"United Fruit's railway, built mainly to take bananas from its plantations to the ports."
 SHIP-087-006,Honduras,Tela Railroad Company,1951,,bananas (Banano),403,thousand tonnes,,,,,"United Fruit's railway, built mainly to take bananas from its plantations to the ports."
 SHIP-087-007,Honduras,Standard Fruit and Steamship Company railway,1949,,coconuts (Cocos),3472,other: thousand coconuts,,,,,Coconuts hauled on the banana company's own line.
