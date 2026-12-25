@@ -4996,22 +4996,22 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Saved as: files/37-001-P1 (stories 37-001)
 - **Dublin and Kingstown Railway locomotive Vauxhall (built George Forrester and co. 1834).jpg**
   - License: Public domain
-  - Rights holder: Unknown author (The Engineer, 23 February 1883)
-  - Credit line: Unknown author (The Engineer, 23 February 1883), Public domain, via Wikimedia Commons
+  - Rights holder: None (public domain)
+  - Credit line: The Engineer, 23 February 1883, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dublin_and_Kingstown_Railway_locomotive_Vauxhall_(built_George_Forrester_and_co._1834).jpg>
-  - Saved as: files/37-004-P1 (stories 37-004)
+  - Saved as: files/37-002-P1 (stories 37-002, 37-004)
 - **A train of carriages quitting the Station House at Westland Row, 1834 (IA jstor-30004086) (page 1 crop).jpg**
   - License: Public domain
-  - Rights holder: The Dublin Penny Journal, 25 October 1834
+  - Rights holder: None (public domain)
   - Credit line: The Dublin Penny Journal, 25 October 1834, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:A_train_of_carriages_quitting_the_Station_House_at_Westland_Row,_1834_(IA_jstor-30004086)_(page_1_crop).jpg>
-  - Saved as: files/37-004-P2 (stories 37-004)
+  - Saved as: files/37-002-P2 (stories 37-002, 37-004)
 - **Dalkey Atmospheric Railway.jpeg**
   - License: Public domain
-  - Rights holder: Illustrated London News, 6 January 1844
+  - Rights holder: None (public domain)
   - Credit line: Illustrated London News, 6 January 1844, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dalkey_Atmospheric_Railway.jpeg>
-  - Saved as: files/37-012-P1 (stories 37-012, 37-013)
+  - Saved as: files/37-009-P1 (stories 37-009, 37-011, 37-012, 37-013)
 - **Lisburn Railway Station - geograph.org.uk - 53988.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Brian Shaw
@@ -5078,6 +5078,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Carrickmines_railway_station,_site_(geograph_3207977).jpg>
   - Saved as: files/37-030-P1 (stories 37-030)
+- **Drogheda The Boyne Viaduct by Laurence Fagan 1858 2024 08 23.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Andreas F. Borchert (photo); Laurence Fagan (engraving)
+  - Credit line: Andreas F. Borchert (photo); Laurence Fagan (engraving), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Drogheda_The_Boyne_Viaduct_by_Laurence_Fagan_1858_2024_08_23.jpg>
+  - Saved as: files/37-033-P1 (stories 37-033)
 - **Longford Railway Station, Ireland. March 1991 (4050444885).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Sludge G
@@ -5192,6 +5198,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Eric Jones, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Liberty_Hall_and_the_Loop_Line_Railway_Bridge_-_geograph.org.uk_-_1743222.jpg>
   - Saved as: files/38-037-P2 (stories 38-037)
+- **The Belfast to Dublin Enterprise - geograph.org.uk - 376229.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Wilson Adams
+  - Credit line: Wilson Adams, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Belfast_to_Dublin_Enterprise_-_geograph.org.uk_-_376229.jpg>
+  - Saved as: files/39-018-P1 (stories 39-018)
+- **Stradbally Woodland Railway No. 2 Andrew Barclay 0-4-0WT locomotive.PNG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: IrishRails1995
+  - Credit line: IrishRails1995, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stradbally_Woodland_Railway_No._2_Andrew_Barclay_0-4-0WT_locomotive.PNG>
+  - Saved as: files/39-019-P1 (stories 39-019)
 - **Castletown Railway Station from The Quiet Man (geograph 4746096).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Declan Maher
@@ -5203,7 +5221,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Albert Bridge
   - Credit line: Albert Bridge, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:DART_test_train,_Howth_-_geograph.org.uk_-_1606089.jpg>
-  - Saved as: files/39-038-P1 (stories 39-038)
+  - Saved as: files/39-037-P1 (stories 39-037, 39-038)
 - **Mallow Station, Co Cork, 1973 - steam loco 90 on a plinth - geograph.org.uk - 366312.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: John Martin
@@ -6847,7 +6865,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Royal Netherlands Institute of Southeast Asian and Caribbean Studies and Leiden University Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:KITLV_92069_-_Unknown_-_Royapuram_station_at_the_coast_at_Madras,_India_-_Around_1870.tif>
-  - Saved as: files/58-009-P1 (stories 58-009, 58-020)
+  - Saved as: files/58-009-P1 (stories 58-009, 58-020, 58-024)
 - **Kotri Railway Station.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Sarmad Baloch
@@ -6974,6 +6992,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: William Henry Jackson (Library of Congress), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gulistan_Station_on_the_Great_Military_Railway,_at_entrance_to_Kojak_Tunnel_LCCN2004707355.jpg>
   - Saved as: files/59-001-P2 (stories 59-001)
+- **694 IndiaDelhiMuseum 19931226.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Nigel Tout (MaltaGC)
+  - Credit line: Nigel Tout (MaltaGC), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:694_IndiaDelhiMuseum_19931226.jpg>
+  - Saved as: files/59-002-P1 (stories 59-002)
 - **Barsi Light Railway - Saloon Car by Leeds Forge Co (1897).jpg**
   - License: Public domain
   - Rights holder: Unknown photographer (Leeds Forge Company)
@@ -6992,6 +7016,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Elgin Collection, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Types_of_Engines_-_First_1854_-_Latest_1897_(c._1897).jpg>
   - Saved as: files/59-007-P1 (stories 59-007)
+- **PEARL CITY SF EXPRESS.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Vigneshwaran Ponnusamy
+  - Credit line: Vigneshwaran Ponnusamy, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PEARL_CITY_SF_EXPRESS.jpg>
+  - Saved as: files/59-008-P1 (stories 59-008)
 - **VijayawadaRailwayStation.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: MyVijayawada
@@ -7058,6 +7088,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Anonymous, from John Fortescue, Narrative of the Visit to India (1912), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Delhi_Darbar,_12_Dec_1911.jpg>
   - Saved as: files/59-020-P1 (stories 59-020)
+- **Old Railway Station at Dhanushkodi (10567468304).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Mike Prince
+  - Credit line: Mike Prince, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Railway_Station_at_Dhanushkodi_(10567468304).jpg>
+  - Saved as: files/59-021-P1 (stories 59-021)
 - **KhyberRailway 02.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: MaltaGC
@@ -7082,6 +7118,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Superfast1111, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:12124_Deccan_Queen_Express.jpg>
   - Saved as: files/59-031-P1 (stories 59-031)
+- **Tambaram railway station in Chennai city, Tamil Nadu 04.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Pinakpani
+  - Credit line: Pinakpani, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tambaram_railway_station_in_Chennai_city,_Tamil_Nadu_04.jpg>
+  - Saved as: files/59-032-P1 (stories 59-032)
 - **Flying Ranee at Vangaon railway station.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Superfast1111
@@ -7136,18 +7178,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Drashokk, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:A_bridge_of_the_KK_line_near_Araku_02.jpg>
   - Saved as: files/60-014-P2 (stories 60-014)
+- **Howrah Rajdhani Express at New Delhi.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Pratik12951
+  - Credit line: Pratik12951, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Howrah_Rajdhani_Express_at_New_Delhi.jpg>
+  - Saved as: files/60-016-P1 (stories 60-016, 60-026)
 - **12952 Mumbai Rajdhani Express with a WAP 7 engine at New Delhi.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Superfast1111
   - Credit line: Superfast1111, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:12952_Mumbai_Rajdhani_Express_with_a_WAP_7_engine_at_New_Delhi.jpg>
   - Saved as: files/60-022-P1 (stories 60-022)
-- **Howrah Rajdhani Express at New Delhi.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 3.0
-  - Rights holder: Pratik12951
-  - Credit line: Pratik12951, CC BY-SA 3.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Howrah_Rajdhani_Express_at_New_Delhi.jpg>
-  - Saved as: files/60-026-P1 (stories 60-026)
 - **National-Rail-Museum-Entrée.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Bruno Corpet
