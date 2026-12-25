@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+New Zealand,1870s,Coal in Canterbury in 1873 cost 50s. to 75s. a ton. Most of it was shipped from Newcastle in Australia.,"Harvest hands in Canterbury got 30s. to 35s. a week, and harvest pay in the 1873-4 season was somewhat higher.",,Coal is dear until the player opens a local mine; the handbook expected new Canterbury mines to cut the price.,COST-160-011 COST-160-019,medium
+New Zealand,1910s,"The 1919 schedule paid railway staff by job and grade: 17s a day for a special-grade engine-driver, 12s for a porter.",,,"Staff rise through grades with a cap on the top grade, as with guards and engine-drivers in 1919.",WAGE-160-001 WAGE-160-011 WAGE-160-015,high
+New Zealand,1960s,,,,"Logs from Murupara alone are 1.13 million tons a year against 1.71 million tons of coal, so one forest line can rival a whole coal trade.",SHIP-160-003 SHIP-160-010,high

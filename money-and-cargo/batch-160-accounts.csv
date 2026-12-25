@@ -1,0 +1,3 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-160-001,New Zealand,New Zealand Government Railways,1939,,,,,,,,"23,265,768","7,539,012 tons",,"Rail passengers (23,265,768) and goods (7,539,012 tons) in 1939, from a table comparing 1939 with 1964. The table does not say whether these are financial or calendar years and prints no money."
+ACCT-160-002,New Zealand,New Zealand Government Railways,1964,,,,,,,,"25,734,513","11,090,174 tons",,"Rail passengers (25,734,513) and goods (11,090,174 tons) in 1964, from a table comparing 1939 with 1964. The table does not say whether these are financial or calendar years and prints no money."
