@@ -1,0 +1,180 @@
+
+## Checking (2026-12-25 06:25 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-57-check.csv. No record was removed.
+- No usable picture: 002, 019, 020, 022, 023, 027, 028, 029, 030, 031, 032, 033, 034 (Commons only was searched).
+- RS-057-019: its one picture showed engine 6006, not 5930, and was moved to 021 (use_status: DO NOT USE, OK).
+
+## Calls and gaps by record
+
+- RS-057-001: The two sources differ on present location; the 2015 plan predates any return, so both are given.
+- RS-057-001: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-001: searched, none found: right side, front, rear, cab, drawing
+- RS-057-001 (pictures): Searched Wikimedia Commons only
+- RS-057-002: Tractive effort differs: Eskom gives 11,080 lb for the 4-6-0T No. 13, Wikipedia gives that figure for the 2-6-0T form and 13,850 lbf for the 4-6-0T. Eskom kept in the row.
+- RS-057-002: Eskom (owner) preferred over Wikipedia on survival.
+- RS-057-002: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-002: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-002 (pictures): Title and text searches found no picture of Class K&S; Commons Class K 0-4-0ST and CSAR Class C are other types
+- RS-057-003: The page hedges its claim of a first 4-8-2 with "As far as is known"; not repeated in the row.
+- RS-057-003: Wikipedia also lists South African Railways as a builder; the main maker is given in the row.
+- RS-057-003: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-003: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-003 (pictures): Searched Wikimedia Commons only
+- RS-057-004: Weights differ: 12.7 tonnes (SA History) and 14 long tons (Wikipedia); the first may be empty weight, but neither page says.
+- RS-057-004: The "Steam" quote is the infobox power-type cell.
+- RS-057-004: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-004: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-004 (pictures): Searched Wikimedia Commons only
+- RS-057-005: Maschinenfabrik Esslingen was Emil Kessler's firm; the two sources use the two names for the same maker.
+- RS-057-005: Eskom's paper is dated 2014-8 in its file name, so its "currently" is about that time.
+- RS-057-005: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-005: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-005 (pictures): Searched Wikimedia Commons only
+- RS-057-006: The article's opening dates the type 1898, its build-date cell 1899-1905; the build cell is used.
+- RS-057-006: 182 pairs is the total produced; the page fetch did not show how many went to Africa.
+- RS-057-006: The page does not say whether 8,500 kg is one unit or the pair in the text fetched.
+- RS-057-006: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-006: Checker: the page says 182 is total production and lists "50+ pairs" in the class for South West Africa.
+- RS-057-006: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-006 (pictures): Searched Wikimedia Commons only
+- RS-057-007: Sandstone says built 1927-1929, Wikipedia 1927-1928; both kept.
+- RS-057-007: 1,825 imp gal is the sum of the two tank figures.
+- RS-057-007: Fetch tool returned a stored copy of unknown retrieval date for some pages; survivors dated by the day checked (2026-12-25).
+- RS-057-007: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-007: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-007 (pictures): Searched Wikimedia Commons only
+- RS-057-008: The museum's 214 tons matches Wikipedia's 214,400 kg, so it is probably metric; no metric conversion given for it.
+- RS-057-008: 7,000 imp gal is the sum of the two tanks.
+- RS-057-008: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-008: Checker: Wikipedia's body text gives 214 long tons 2 cwt, so the museum's 214 tons may be long tons, not metric.
+- RS-057-008: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-008 (pictures): Searched Wikimedia Commons only
+- RS-057-009: Filed under Namibia because the early batches were built for the Otavi system in South West Africa, though the owner was SAR.
+- RS-057-009: The society's page is undated, so "three operational" may be old: another of its pages lists No. 119 back in steam and No. 123 in service in Australia, and Festipedia says No. 134 is in service.
+- RS-057-009: Gauge printed as 60 cm; no conversion needed.
+- RS-057-009: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-009 (pictures): Searched Wikimedia Commons only
+- RS-057-010: Festipedia (Festiniog Railway Heritage Group) used as a preserved-railway society page: its railway runs five of these engines. It also prints 21,364 lb in a second table.
+- RS-057-010: The two tractive efforts are for different boiler-pressure percentages (85% and 75%).
+- RS-057-010: Fetch tool returned a stored copy of unknown retrieval date for some pages; survivors dated by the day checked (2026-12-25).
+- RS-057-010: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-010: searched, none found: right side, front, rear, cab, drawing
+- RS-057-010 (pictures): Searched Wikimedia Commons only
+- RS-057-011: Only Wikipedia was found with class data; better pages (sa-transport.co.za, hobby sites) are barred as hobby sources.
+- RS-057-011: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-011: searched, none found: left side, right side, rear, cab, drawing
+- RS-057-011 (pictures): Searched Wikimedia Commons only
+- RS-057-012: The museum's 180 t and 22.5 m agree with the engine-and-tender figures, so they are read as including the tender.
+- RS-057-012: Built 1938-47, in service 1938-48 on the same page.
+- RS-057-012: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-012: searched, none found: right side, front, rear, cab, drawing
+- RS-057-012 (pictures): Searched Wikimedia Commons only
+- RS-057-013: Tractive effort is given by the society at 80% boiler pressure.
+- RS-057-013: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-013: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-013 (pictures): Searched Wikimedia Commons only
+- RS-057-014: last_built left empty: Wikipedia's class cell says 1953, Sandstone says condensers were delivered in 1953 and 1954.
+- RS-057-014: Water saving quoted on the page: "reduced water consumption by as much as 90% by using the same water up to eight times over."
+- RS-057-014: The page's infobox says three preserved but its text names 3451 and 3511.
+- RS-057-014: Fetch tool returned a stored copy of unknown retrieval date for some pages; survivors dated by the day checked (2026-12-25).
+- RS-057-014: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-014: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-014 (pictures): Searched Wikimedia Commons only
+- RS-057-015: Engines converted from Class 25 have a longer tender, so two lengths are kept.
+- RS-057-015: The count of 87 conversions is 90 less three (Wikipedia) and also 137 less 50.
+- RS-057-015: No single withdrawal date was found.
+- RS-057-015: Fetch tool returned a stored copy of unknown retrieval date for some pages; survivors dated by the day checked (2026-12-25).
+- RS-057-015: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-015: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-015 (pictures): Searched Wikimedia Commons only
+- RS-057-016: Start of building: Heritage Portal says 1952, Wikipedia 1953; Wikipedia's build-date cell used in the row, both kept.
+- RS-057-016: GMA and GMAM are the same engine set for branch or main line loads.
+- RS-057-016: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-016: searched, none found: right side, front, rear, cab, drawing
+- RS-057-016 (pictures): Searched Wikimedia Commons only
+- RS-057-017: No allowed source with weight, length or tractive effort was found; left empty.
+- RS-057-017: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-017: Checker: the page says the coal work and 1,600-ton rating describe engines kept in Southern Rhodesia after the 1964 split.
+- RS-057-017: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-017 (pictures): Searched Wikimedia Commons only
+- RS-057-018: A rebuild counted as its own class because SAR gave it a class of its own.
+- RS-057-018: The 80 km/h for the 2,870 kW figure comes from the page's comparison with the Class 25NC; the quoted text says only "at the same speed".
+- RS-057-018: Wikipedia text read from a stored copy retrieved 2026-12-21; used only where no better page was found.
+- RS-057-018: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-018 (pictures): Searched Wikimedia Commons only
+- RS-057-019: Only Wikipedia was found and opened for most facts of this class; no maker or railway page could be reached. The Wikipedia page was served as a stored copy.
+- RS-057-019: East African Railways served Kenya, Uganda and Tanganyika; filed under Kenya.
+- RS-057-019: Wikipedia's class page places 5930 at the Nairobi museum in one passage and at Uhuru Gardens in another; the museum page says Uhuru Gardens, which was used.
+- RS-057-019: First built taken as 1955, the infobox build date.
+- RS-057-019: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-019 (pictures): Searched Wikimedia Commons only
+- RS-057-019 (pictures): Removed P01: titled 5930 on Commons, but the plate on the front tank reads 6006, a 60 class engine
+- RS-057-020: East African Railways served Kenya, Uganda and Tanganyika; filed under Kenya.
+- RS-057-020: The maker sheet's scanned text gives the oil capacity as '74 tons', probably a misread fraction, so it was not used.
+- RS-057-020: Weight table on the sheet shows ditto marks for the unit; tons taken from the axleload row.
+- RS-057-020: Wikipedia gives water 4,108 imp gal and tractive effort 26,600 lbf; the maker's figures were used.
+- RS-057-020: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-020 (pictures): Searched Wikimedia Commons only
+- RS-057-021: Only Wikipedia was found and opened for most facts of this class; no maker or railway page could be reached. The Wikipedia page was served as a stored copy.
+- RS-057-021: East African Railways served Kenya, Uganda and Tanganyika; filed under Kenya.
+- RS-057-021: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-021 (pictures): Searched Wikimedia Commons only
+- RS-057-022: Only Wikipedia was found and opened for most facts of this class; no maker or railway page could be reached. The Wikipedia page was served as a stored copy.
+- RS-057-022: Filed under Kenya; the railway also served Uganda.
+- RS-057-022: The page says the last two engines, built in 1930, differed in some respects from the first twenty.
+- RS-057-022: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-022 (pictures): Searched Wikimedia Commons only
+- RS-057-023: Only Wikipedia was found and opened for most facts of this class; no maker or railway page could be reached. The Wikipedia page was served as a stored copy.
+- RS-057-023: Filed under Kenya; the railway also served Uganda.
+- RS-057-023: An enthusiast dimension list gives 43,300 lb tractive effort against Wikipedia's 47,200 lbf; the difference is unresolved (list not cited, kept as a lead).
+- RS-057-023: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-023 (pictures): Searched Wikimedia Commons only
+- RS-057-024: Weight cells on the maker sheet use ditto marks for the unit; tons taken from the axleload row (13 tons).
+- RS-057-024: Other makers also built River class engines (Wikipedia); no total was found.
+- RS-057-024: Some engines of this design were built for East Africa and Nyasaland (maker sheet); not counted here.
+- RS-057-024: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-024 (pictures): Searched Wikimedia Commons only
+- RS-057-025: The Gold Coast is now Ghana.
+- RS-057-025: The sheet's scanned text prints the coal capacity as '7,1 tons', probably 7 1/2, so it was not used.
+- RS-057-025: The 1951 engines followed an earlier similar 1939 Vulcan series for the same railway; the archive record cited for country, railroad and maker is for that c. 1939 series' drawings by Vulcan Foundry Ltd.
+- RS-057-025: The maker sheet is the maker's own publicity document.
+- RS-057-025: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-025 (pictures): Searched Wikimedia Commons only
+- RS-057-026: The design was enlarged over time (bigger boiler from No. 28, more water); treated as one type because the source does.
+- RS-057-026: The museum says the railway closed in 1975.
+- RS-057-026: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-026 (pictures): Searched Wikimedia Commons only
+- RS-057-027: Tons taken as long tons (British maker). An enthusiast table gives 66.3 t as the total weight, so 66 tons may be a working-order figure; the museum's wording is kept.
+- RS-057-027: Museum claim quoted, not adopted: 'heaviest, most powerful engines to operate on the 2' 6" gauge anywhere in the world'.
+- RS-057-027: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-027 (pictures): Commons SLGR No 50 is a 1926 Garratt, not the 1955 batch
+- RS-057-028: Only source opened with class data is a postal-history society article (Egypt Study Circle) about the 1933 railway stamps, not a railway source.
+- RS-057-028: Different from the 1906-08 North British express engines for Egypt.
+- RS-057-028: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-028 (pictures): Egypt listing holds no engine numbered 760-794
+- RS-057-029: It is not proven that the 1859 drawing and the 1862 engine are the same machine; they are treated as one design with the doubt stated.
+- RS-057-029: Wheel arrangement (2-2-4T) appears only in a photo-sharing title, so it is left blank.
+- RS-057-029: searched, none found: left side, front, rear, cab, drawing
+- RS-057-029 (pictures): Searched Wikimedia Commons only
+- RS-057-030: Known only from the museum's record of the model (object 1870-6). The museum's newer text calls the model a sales tool for British exports, which sits oddly with an engine built at Alexandria; both statements are the museum's.
+- RS-057-030: Whether more than one engine was built is not stated.
+- RS-057-030: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-030 (pictures): Nothing found in the Egypt listing
+- RS-057-031: Eight is counted from the running and works number range (53-60, 1363-70), not a printed total.
+- RS-057-031: Far Wheels is a published book whose appendix is reproduced on a Trainweb page with scanning errors; no museum or railway list was found.
+- RS-057-031: The present state of the engines is not verified beyond the undated Wikipedia text.
+- RS-057-031: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-031 (pictures): One Commons picture has a caption on the 1938 Ansaldo type but the engine is a speck behind trees; others do not name the series or name series 440
+- RS-057-032: Only Wikipedia was found and opened for most facts of this class; no maker or railway page could be reached. The Wikipedia page was served as a stored copy.
+- RS-057-032: An enthusiast dimension list gives 38,400 lb tractive effort against Wikipedia's 43,510 lbf; that may be a different percentage of boiler pressure. Not cited.
+- RS-057-032: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-057-032 (pictures): Nothing found on Commons
+- RS-057-033: Only Wikipedia found; French trade journals were searched for without an openable result.
+- RS-057-033: The page blames the independence war for a 1951 withdrawal, but that war began in 1954, so the stated reason was left out of why_replaced.
+- RS-057-033: A separate prototype, 231-132 AT of 1932, is not counted.
+- RS-057-033: searched, none found: left side, front, rear, cab, drawing
+- RS-057-033 (pictures): Searched Wikimedia Commons only
+- RS-057-034: Only Wikipedia was found and opened for most facts of this class; no maker or railway page could be reached. The Wikipedia page was served as a stored copy.
+- RS-057-034: searched, none found: right side, front, rear, cab, drawing
+- RS-057-034 (pictures): Searched Wikimedia Commons only

@@ -1807,7 +1807,7 @@ RS-057-003,"SAR Class A 4-8-2T (Natal Government Railways, Dübs)",Dübs A; SAR 
 RS-057-004,NZASM 14 Tonner 0-4-0T,Emil Kessler; Randtram locomotive; ZASM 14 tonner,57,steam,South Africa,"NZASM (Netherlands-South African Railway Company), Rand Tram",1880s,0-4-0T,3 ft 6 in,tank; preserved,2,no,no
 RS-057-005,NZASM 46 Tonner / SAR Class B 0-6-4T,SAR Class B; ZASM 46 tonner; Roos (No. 61),57,steam,South Africa,NZASM (Netherlands-South African Railway Company),1890s,0-6-4T,3 ft 6 in,tank; numerous; preserved; industrial,2,no,no
 RS-057-006,South West African Zwillinge (twin 0-6-0T),Zwillinge 0-6-0T,57,steam,Namibia,"Swakopmund–Windhoek narrow gauge railway, German South West Africa",1890s,0-6-0T + 0-6-0T (coupled back to back),600 mm,tank; narrow-gauge; numerous; preserved,1,no,no
-RS-057-007,SAR Class NG G13 2-6-2+2-6-2 Garratt,SAR Class NG G13; NGG13,57,steam,South Africa,South African Railways,1920s,2-6-2+2-6-2,2 ft,narrow-gauge; articulated; preserved,2,no,no
+RS-057-007,SAR Class NG G13 2-6-2+2-6-2 Garratt,SAR Class NG G13; NGG13,57,steam,South Africa,South African Railways,1920s,2-6-2+2-6-2,2 ft,narrow-gauge; articulated; preserved,1,no,no
 RS-057-008,SAR Class GL 4-8-2+2-8-4 Garratt,SAR Class GL; No. 2352,57,steam,South Africa,South African Railways,1920s,4-8-2+2-8-4,3 ft 6 in,goods; articulated; preserved,2,no,no
 RS-057-009,SAR Class NG15 2-8-2,SAR Class NG15; Kalahari; Kalaharis,57,steam,Namibia,"South African Railways, Otavi system in South West Africa",1930s,2-8-2,60 cm,narrow-gauge; goods; preserved,2,no,no
 RS-057-010,SAR Class NG G16 2-6-2+2-6-2 Garratt,SAR Class NG G16; NGG16,57,steam,South Africa,South African Railways,1930s,2-6-2+2-6-2,2 ft,narrow-gauge; articulated; preserved,2,yes,no
@@ -1819,9 +1819,9 @@ RS-057-015,SAR Class 25NC 4-8-4,SAR Class 25NC; Worshond (converted engines),57,
 RS-057-016,SAR Class GMA / GMAM 4-8-2+2-8-4 Garratt,SAR Class GMAM; GMA/M; Lindi Lou (No. 4079),57,steam,South Africa,South African Railways,1950s,4-8-2+2-8-4,3 ft 6 in,articulated; numerous; preserved,2,yes,no
 RS-057-017,Rhodesia Railways 20th / 20A class 4-8-2+2-8-4 Garratt,Rhodesia Railways 20th class; 20A class,57,steam,Zimbabwe,Rhodesia Railways,1950s,4-8-2+2-8-4,3 ft 6 in,goods; articulated; preserved,2,no,no
 RS-057-018,"SAR Class 26 4-8-4 ""Red Devil""",The Red Devil; No. 3450,57,steam,South Africa,South African Railways,1980s,4-8-4,3 ft 6 in,one-off; passenger; preserved,1,no,no
-RS-057-019,East African Railways 59 class (Mountain class),EAR 59 class; Mountain class; EAR&H 59 class,57,steam,Kenya,East African Railways,1950s,4-8-2+2-8-4 (Garratt),"1,000 mm (3 ft 3+3⁄8 in)",goods; articulated; narrow-gauge; preserved,1,no,no
+RS-057-019,East African Railways 59 class (Mountain class),EAR 59 class; Mountain class; EAR&H 59 class,57,steam,Kenya,East African Railways,1950s,4-8-2+2-8-4 (Garratt),"1,000 mm (3 ft 3+3⁄8 in)",goods; articulated; narrow-gauge; preserved,0,no,no
 RS-057-020,East African Railways 31 class,EAR 31 class; Tribal class (31); EAR&H 31 class,57,steam,Kenya,East African Railways and Harbours,1950s,2-8-4,"metre gauge, convertible to 3 ft 6 in",narrow-gauge; mixed-traffic; preserved,0,no,no
-RS-057-021,East African Railways 60 class (Governor class),EAR 60 class; Governor class; EAR&H 60 class,57,steam,Kenya,East African Railways,1950s,4-8-2+2-8-4 (Garratt),"1,000 mm (3 ft 3+3⁄8 in)",articulated; narrow-gauge; preserved,0,no,no
+RS-057-021,East African Railways 60 class (Governor class),EAR 60 class; Governor class; EAR&H 60 class,57,steam,Kenya,East African Railways,1950s,4-8-2+2-8-4 (Garratt),"1,000 mm (3 ft 3+3⁄8 in)",articulated; narrow-gauge; preserved,1,no,no
 RS-057-022,Kenya-Uganda Railway EC1 class,EAR 50 class; EAR 51 class; EC1 class,57,steam,Kenya,Kenya-Uganda Railway,1920s,4-8-2+2-8-4 (Garratt),"1,000 mm (3 ft 3+3⁄8 in)",articulated; narrow-gauge,0,no,no
 RS-057-023,Kenya-Uganda Railway EC3 class,EAR 57 class; EC3 class,57,steam,Kenya,Kenya-Uganda Railway,1930s,4-8-4+4-8-4 (Garratt),"1,000 mm (3 ft 3+3⁄8 in)",articulated; narrow-gauge; preserved,0,no,no
 RS-057-024,Nigerian Railway River class,Nigerian Railways River class; Nigerian Railway 2-8-2 River class,57,steam,Nigeria,Nigerian Railway,1940s,2-8-2,3 ft 6 in,goods; narrow-gauge,1,no,no
@@ -1835,33 +1835,65 @@ RS-057-031,Eritrean Railway 442 series,R442; 442 series; Ansaldo 442,57,steam,Er
 RS-057-032,Sudan Railways 250 class,SR 250 class; Sudan Garratt; Rhodesia Railways 17th class; CFM 921-930,57,steam,Sudan,Sudan Railways,1930s,4-6-4+4-6-4 (Garratt),3 ft 6 in,articulated; narrow-gauge,0,no,no
 RS-057-033,Algerian Railways class 231-132 BT,231-132.BT; PLM Algérie Garratt; CFA 231-132 BT; Algerian Garratt,57,steam,Algeria,Chemins de fer algériens (C.F.Algeria),1930s,4-6-2+2-6-4 (Garratt),4 ft 8 1/2 in,articulated; standard-gauge,0,no,no
 RS-057-034,Egyptian State Railways 545 class,ESR 545 class; Egyptian State Railways 2-6-0 of 1928; Israel Railways ex-ESR 545 class,57,steam,Egypt,Egyptian State Railways,1920s,2-6-0,4 ft 8 1/2 in,mixed-traffic; standard-gauge,0,no,no
-RS-058-001,Transnet CR-13/14 iron ore wagon,CR-13/14; CR13/14; CR14 gondola,58,freight car,South Africa,"Transnet Freight Rail (Iron Ore Line, Sishen-Saldanha)",,,,wagon; open; mineral; numerous,0,no,no
-RS-058-002,Transnet Coal Line jumbo wagon (CCL type),CCL; Coaline wagon; Coal Line jumbo,58,freight car,South Africa,Transnet Freight Rail (Coal Line to Richards Bay),,,,wagon; open; mineral,0,no,no
-RS-058-003,"Swaziland Railway fuel tanker wagon (Transnet Engineering, 2016)",Transnet Engineering fuel tanker,58,freight car,Eswatini (then Swaziland),Swaziland Railway,2010s,bogie (three-piece bogies),"1000mm, 1067mm and 1435mm",wagon; tank; bogie,0,no,no
-RS-058-004,Transnet Engineering Bulk Gondola Wagon,Transnet Engineering gondola wagon,58,freight car,South Africa,,2010s,bogie (three-piece bogies),"1000mm, 1067mm, and 1435mm",wagon; open; bogie; mineral,0,no,no
-RS-058-005,"Swaziland Railway skeletal container wagon (Transnet Engineering, 2016)",Skeletal Flatbed Container Wagon,58,freight car,Eswatini (then Swaziland),Swaziland Railway,2010s,bogie (three-piece bogies),1067mm,wagon; container; flat; bogie,0,no,no
-RS-058-006,Transnet STLJ 18 New Generation Timber wagon,STLJ 18; New Generation Timber wagon,58,freight car,South Africa,,2010s,bogie (self-steering bogies),1067mm,wagon; flat; bogie,0,no,no
+RS-058-001,Transnet CR-13/14 iron ore wagon,CR-13/14; CR13/14; CR14 gondola,58,freight car,South Africa,"Transnet Freight Rail (Iron Ore Line, Sishen-Saldanha)",,,,wagon; open; mineral; numerous,2,no,no
+RS-058-002,Transnet Coal Line CCL gondola wagon,CCL,58,freight car,South Africa,Transnet Freight Rail (Coal Line to Richards Bay),,,,wagon; open; mineral,0,no,no
+RS-058-003,"Swaziland Railway fuel tanker wagon (Transnet Engineering, 2016)",Transnet Engineering fuel tanker,58,freight car,Eswatini (then Swaziland),Swaziland Railway,2010s,,1 067 mm,wagon; tank,0,no,no
+RS-058-005,"Swaziland Railway skeletal container wagon (Transnet Engineering, 2016)",,58,freight car,Eswatini (then Swaziland),Swaziland Railway,2010s,,1 067 mm,wagon; container,0,no,no
 RS-058-007,Transnet automotive wagon (2013),Transnet automotive wagon; car-carrying wagon,58,freight car,South Africa,Transnet,,,,wagon; numerous,0,no,no
-RS-058-008,Galison lightweight dual-purpose wagon (DRC-Zambia),Galison dual-purpose wagon,58,freight car,Democratic Republic of the Congo and Zambia,,2020s,bogie,,wagon; container; flat; bogie,0,no,no
+RS-058-008,Galison lightweight dual-purpose wagon (DRC-Zambia),Galison dual-purpose wagon,58,freight car,Democratic Republic of the Congo and Zambia,,2020s,bogie,,wagon; container; bogie,0,no,no
 RS-058-009,South African Railways NG-Y narrow gauge ballast hopper wagon,NG-Y; NG.Y,58,freight car,South Africa,South African Railways,,,,wagon; hopper; narrow-gauge; preserved,0,no,no
-RS-058-010,Natal Government Railways narrow gauge bogie cattle wagon (Weenen line),SAR type NG 8-G-1; SAR type NG.GH-1; Weenen branch cattle wagon,58,freight car,South Africa (then Natal),Natal Government Railways,,bogie,,wagon; narrow-gauge; bogie,0,no,no
-RS-058-011,Natal Government Railways 28 ft cane wagon,SAR type G-5 (converted); SAR type O-4 (converted),58,freight car,South Africa (then Natal),Natal Government Railways,1900s,,,wagon,0,no,no
-RS-058-012,Natal Government Railways 28 ft six-wheeled tank wagon,SAR type 6-X-1,58,freight car,South Africa (then Natal),Natal Government Railways,1900s,six-wheel,,wagon; tank; six-wheel,0,no,no
-RS-058-013,Natal Government Railways 36 ft insulated wagon,SAR type L-2,58,freight car,South Africa (then Natal),Natal Government Railways,1900s,,,wagon; covered-van,0,no,no
-RS-058-014,Natal Government Railways 37 ft bogie high-sided steel wagon,SAR type B-6,58,freight car,South Africa (then Natal),Natal Government Railways,1900s,bogie,,wagon; open; bogie,0,no,no
-RS-058-015,Natal Government Railways 12 ft covered goods wagon,SAR type 4Q-7 (converted),58,freight car,South Africa (then Natal),Natal Government Railways,1880s,,,wagon; covered-van; goods,0,no,no
+RS-058-010,Natal Government Railways narrow gauge cattle wagon (Weenen line),,58,freight car,South Africa (then Natal),Natal Government Railways,,,,wagon; narrow-gauge,0,no,no
+RS-058-011,Natal Government Railways 28 ft cane wagon,SAR type G-5 (converted); SAR type O-4 (converted),58,freight car,South Africa (then Natal),Natal Government Railways,,,,wagon,0,no,no
+RS-058-012,Natal Government Railways 28 ft six-wheeled tank wagon,SAR type 6-X-1,58,freight car,South Africa (then Natal),Natal Government Railways,,six-wheel,,wagon; tank; six-wheel,0,no,no
+RS-058-013,Natal Government Railways 36 ft insulated wagon,SAR type L-2,58,freight car,South Africa (then Natal),Natal Government Railways,,,,wagon,0,no,no
+RS-058-014,Natal Government Railways 37 ft bogie high-sided steel wagon,SAR type B-6,58,freight car,South Africa (then Natal),Natal Government Railways,,bogie,,wagon; open; bogie,0,no,no
+RS-058-015,Natal Government Railways 12 ft covered goods wagon,SAR type 4Q-7 (converted),58,freight car,South Africa (then Natal),Natal Government Railways,,,,wagon; covered-van; goods,0,no,no
 RS-058-016,Natal Government Railways 25 ft six-wheeled wooden cattle truck,NGR cattle truck No 335A,58,freight car,South Africa (then Natal),Natal Government Railways,,six-wheel,,wagon; six-wheel,0,no,no
-RS-058-017,Miferma 100-tonne iron ore wagon,Iron ore cars for Mauretania; wagon à minerai Miferma; Mauritania iron ore wagon,58,freight car,Mauritania,Miferma mining railway,,bogie,1435 mm,wagon; mineral; bogie; standard-gauge; industrial; numerous,0,no,no
+RS-058-017,Mauritania 100-metric-ton (loaded) iron ore car,Iron ore cars for Mauretania,58,freight car,Mauritania,,,bogie,1435 mm,wagon; mineral; bogie; standard-gauge,0,no,no
 RS-058-018,Miferma 700-hectolitre tank wagon,wagon-citerne Miferma; Miferma water and diesel tank wagon,58,freight car,Mauritania,Miferma mining railway,,,,wagon; tank; industrial,0,no,no
-RS-058-019,Compagnie des Bauxites de Guinée 75-ton ore car,Cie. de Bauxite de Guinee ore car; CBG bauxite wagon; Boké railway bauxite wagon,58,freight car,Guinea,Compagnie des Bauxites de Guinée,,bogie,1435 mm,wagon; mineral; bogie; standard-gauge; industrial,0,no,no
+RS-058-019,Compagnie des Bauxites de Guinée 75-ton ore car,Ore cars for Cie. de Bauxite de Guinee,58,freight car,Guinea,Compagnie des Bauxites de Guinée,,bogie,1435 mm,wagon; mineral; bogie; standard-gauge; industrial,0,no,no
 RS-058-020,"Guinea 50,000-kilo flat car with drop stakes",Flat cars with drop stakes for Guinea,58,freight car,Guinea,,,bogie,1435 mm,wagon; flat; bogie; standard-gauge,0,no,no
 RS-058-021,"Togo Railway 33,500-kilo box car",Box cars for Togo Railway; Togo covered wagon,58,freight car,Togo,Togo Railway,,bogie,1 meter,wagon; covered-van; bogie; narrow-gauge,0,no,no
-RS-058-022,Cameroon Railways 45-ton center-discharge ballast car,Central controlled discharging ballast cars; Cameroun Railways ballast hopper,58,freight car,Cameroon,Cameroun Railways,,,1 meter,wagon; narrow-gauge,0,no,no
+RS-058-022,Cameroon Railways 45-ton center-discharge ballast car,Central controlled discharging ballast cars for Cameroun Railways,58,freight car,Cameroon,Cameroun Railways,,,1 meter,wagon; narrow-gauge,0,no,no
 RS-058-023,"Ghana 9,200-gallon tank car",Tank cars for Ghana,58,freight car,Ghana,,,bogie,3 ft 6 in,wagon; tank; bogie; narrow-gauge,0,no,no
 RS-058-024,"Sudan Railways 10,500-gallon tank car",Tank cars for Sudan Railways,58,freight car,Sudan,Sudan Railways,,bogie,42 in,wagon; tank; bogie; narrow-gauge,0,no,no
 RS-058-025,Liberia 50-ton twin-hopper iron ore car,Twin-hopper iron ore cars for Liberia,58,freight car,Liberia,,,bogie,3 ft 6 in,wagon; hopper; mineral; bogie; narrow-gauge,0,no,no
 RS-058-026,Uganda 4-ton sugar cane car,Cane cars for Uganda; sugar cane wagon,58,freight car,Uganda,,,,610 mm (24 in),wagon; narrow-gauge; industrial,0,no,no
-RS-058-027,Magadi Soda 66-tonne covered hopper wagon,Magadi soda ash hopper,58,freight car,Kenya,Magadi Soda Company,2000s,bogie,metre gauge,wagon; hopper; bogie; narrow-gauge; private-owner; numerous,0,no,no
-RS-058-028,Magadi Soda 66-tonne fuel oil tank wagon,Magadi fuel tank wagon,58,freight car,Kenya,Magadi Soda Company,2000s,bogie,metre gauge,wagon; tank; bogie; narrow-gauge; private-owner,0,no,no
+RS-058-027,Magadi Soda 66-tonne covered hopper wagon,Magadi soda ash hopper,58,freight car,Kenya,Magadi Soda Company,,bogie,metre gauge,wagon; hopper; bogie; narrow-gauge; private-owner; numerous,0,no,no
+RS-058-028,Magadi Soda 66-tonne fuel oil tank wagon,Magadi fuel tank wagon,58,freight car,Kenya,Magadi Soda Company,,bogie,metre gauge,wagon; tank; bogie; narrow-gauge; private-owner,0,no,no
 RS-058-029,Rusal Dian-Dian 101.5-tonne bauxite hopper wagon,UWC Guinea hopper car; Dian-Dian bauxite hopper,58,freight car,Guinea,Rusal (Dian-Dian bauxite traffic),,bogie,1 435 mm,wagon; hopper; mineral; bogie; standard-gauge; private-owner; numerous,0,no,no
 RS-058-030,Lobito Atlantic Railway 60.5-tonne container wagon,LAR container wagon; Galison Lobito container wagon,58,freight car,Angola,Lobito Atlantic Railway,2020s,,1 067 mm,wagon; container; narrow-gauge; numerous,0,no,no
+RS-059-001,La Porteña,La Portena,59,steam,Argentina,,1850s,,,preserved,0,no,no
+RS-059-002,Class 15B 4-8-0,15B; Class 15B; Clase 15B,59,steam,Argentina,,1940s,4-8-0,5 ft 6 in,mixed-traffic; broad-gauge,0,no,no
+RS-059-003,Class PS11 4-6-2,PS11; PS.11; Central Argentine Railway PS11,59,steam,Argentina,"Central Argentine Railway; later batch: Roca, Bartolome Mitre and San Martin railways",1930s,4-6-2,5 ft 6 in,express; passenger; broad-gauge,0,no,no
+RS-059-004,"Class PS10 (La Emperatriz, No. 191)",PS10; La Emperatriz; No. 191,59,steam,Argentina,Central Argentine Railway,,,,passenger; preserved,0,no,no
+RS-059-005,Argentina (first named Presidente Perón),Presidente Perón; La Argentina; Porta 4-8-0,59,steam,Argentina,,,4-8-0,metre gauge,one-off; compound; goods; narrow-gauge,0,no,no
+RS-059-006,Rio Turbio Railway Santa Fe type 2-10-2,Santa Fe; RFIRT 2-10-2; Mitsubishi 2-10-2,59,steam,Argentina,Ramal Ferro Industrial Río Turbio (RFIRT),1950s,2-10-2,750 mm,goods; industrial; narrow-gauge; preserved,0,no,no
+RS-059-007,La Trochita Henschel 2-8-2,75H; Old Patagonian Express Henschel; Viejo Expreso Patagónico,59,steam,Argentina,La Trochita (Old Patagonian Express),1920s,2-8-2 (Mikado),750 mm,narrow-gauge; preserved,0,no,no
+RS-059-008,La Trochita Baldwin 2-8-2,75B; Old Patagonian Express Baldwin; Viejo Expreso Patagónico,59,steam,Argentina,La Trochita (Old Patagonian Express),,2-8-2 (Mikado),750 mm,narrow-gauge; preserved,0,no,no
+RS-059-009,Antofagasta Bolivia Railway 4-8-2 of 1954,FCAB 4-8-2; Antofagasta (Chili) and Bolivia Railway 4-8-2,59,steam,Bolivia,Antofagasta Bolivia Railway,1950s,4-8-2,metre gauge,narrow-gauge; mountain,0,no,no
+RS-059-010,EFE Tipo 57,Type 57; Tipo 57 EFE,59,steam,Chile,Empresa de los Ferrocarriles del Estado (EFE),1910s,,,preserved,0,no,no
+RS-059-011,EFE Tipo 80,Type 80; Tipo 80; Montaña,59,steam,Chile,Chilean State Railways,1920s,4-8-2,"1,676 mm (5 ft 6 in)",express; passenger; broad-gauge; preserved,0,no,no
+RS-059-012,Taltal Railway Kitson-Meyer 0-6-6-0T,Kitson Meyer N°59; Taltal Kitson-Meyer,59,steam,Chile,Taltal Railway,1900s,0-6-6-0T,3 ft 6 in,articulated; tank; industrial; narrow-gauge; preserved,0,no,no
+RS-059-013,Anglo-Chilean Nitrate Railway Meyer 0-6-6-0T,Anglo-Chilian Nitrate Railway Meyer; Kerr Stuart Meyer 0-6-6-0T,59,steam,Chile,Anglo-Chilean Nitrate Railway,1900s,0-6-6-0T,,articulated; tank; industrial,0,no,no
+RS-059-014,Transandine Railway Kitson-Meyer rack locomotive,Kitson-Meyer Trasandino; FCTC Kitson-Meyer; Z-3348,59,steam,Chile,Transandine Railway (Ferrocarril Trasandino),,,1 metre,rack; articulated; mountain; narrow-gauge; preserved,0,no,no
+RS-059-015,Central Uruguay Railway No. 88 type,Class N No. 88; Locomotora N° 88,59,steam,Uruguay,Central Uruguay Railway,1900s,,,preserved,0,no,no
+RS-059-016,Uruguay class 3 No. 120 type,Class N No. 120; Class 3 No. 120; Locomotora 120,59,steam,Uruguay,later Administración de Ferrocarriles del Estado (AFE),1910s,,,preserved,0,no,no
+RS-059-017,Buenos Aires Great Southern Railway Class 12E,12E; BAGS 12E; La 39 Grande; General Rondeau,59,steam,Argentina,Buenos Aires Great Southern Railway,1920s,4-6-2,,express; passenger; preserved,0,no,no
+RS-059-018,Baroneza,Baronesa; Baroness,59,steam,Brazil,Porto de Mauá to Fragoso line,1850s,,,preserved; one-off,0,no,no
+RS-059-019,Leopoldina Railway Friburgo Serra locomotive (North British),Leopoldina Railway Friburgo Serra locomotive; Cantagalo line North British engines,59,steam,Brazil,"Leopoldina Railway, Friburgo Serra (former Cantagalo line)",1920s,,,mountain,0,no,no
+RS-059-020,Coronel Church,Colonel Church; Madeira-Mamoré 4-4-0,59,steam,Brazil,Madeira-Mamoré Railroad,1870s,4-4-0,"1,000 mm (3 ft 3 3/8 in)",narrow-gauge; preserved; one-off,0,no,no
+RS-059-021,Locobreque,Loco-breque; locomotive brake-van; Serra Nova brake locomotive,59,steam,Brazil,"São Paulo Railway, Serra do Mar incline",1900s,0-4-0,,mountain; preserved,0,no,no
+RS-059-022,São Paulo Railway 4-6-2+2-6-4 Garratt,São Paulo Railway Double Pacific Garratt; San Paulo Railway Garratt,59,steam,Brazil,São Paulo Railway,,4-6-2+2-6-4,5 ft 3 in,express; articulated; broad-gauge,0,no,no
+RS-059-023,Leopoldina Railway 4-6-2+2-6-4 Beyer-Garratt,Leopoldina Beyer-Garratt; Leopoldina Double Pacific,59,steam,Brazil,Leopoldina Railway,1920s,4-6-2+2-6-4,"1,000 mm",passenger; articulated; narrow-gauge,0,no,no
+RS-059-024,Central Railway of Brazil Henschel 2-8-8-4,Central do Brasil 2-8-8-4 Mallet; 1'D-D'2,59,steam,Brazil,Central Railway in Brazil (Estrada de Ferro Central do Brasil),1930s,2-8-8-4,metre gauge,articulated; narrow-gauge,0,no,no
+RS-059-025,Class 242F Niágara,GELSA Niágara; 242F; DNEF 4-8-4,59,steam,Brazil,"ordered by DNEF, Brazil's national railway department",,4-8-4,,narrow-gauge,0,no,no
+RS-059-026,GELSA 2-8-4 Berkshire,GELSA Berkshire; GELSA 2-8-4,59,steam,Brazil,,,2-8-4,"1,000 mm (3 ft 3 3/8 in)",narrow-gauge,0,no,no
+RS-059-027,Ferrocarril Central 2-8-2 No 218 type,FCC No 218; Peruvian Corporation 2-8-2; Central Railway of Peru Mikado,59,steam,Peru,"Ferrocarril Central (FCC), Peruvian Corporation",,2-8-2,,,0,no,no
+RS-059-028,Docerruedas (Colombian standard 4-8-0),Docerruedas; Twelve-wheeler; Dewhurst standard 4-8-0,59,steam,Colombia,Ferrocarriles Nacionales,1920s,4-8-0,,numerous; preserved,0,no,no
+RS-059-029,Girardot Railway 2-6-0+0-6-2 Kitson-Meyer,Girardot Kitson-Meyer; Ferrocarril de Girardot 2-6-0+0-6-2,59,steam,Colombia,Girardot Railway (Ferrocarril de Girardot),,2-6-0+0-6-2,3 ft,articulated; narrow-gauge; mountain; tank,0,no,no
+RS-059-030,Colombian 2-8-0+0-8-2 Kitson-Meyer,2-8-0+0-8-2 Kitson-Meyer; Kitson-Stephenson 1935 Meyer,59,steam,Colombia,,1930s,2-8-0+0-8-2,,articulated,0,no,no
+RS-059-031,Las Reinas,Las Reinas; Dewhurst three-cylinder Pacific,59,steam,Colombia,Ferrocarril del Pacífico,,4-6-2,,passenger,0,no,no
+RS-059-032,Montaña (Dewhurst three-cylinder 4-8-2),Montaña Dewhurst; Dewhurst three-cylinder Mountain,59,steam,Colombia,"Ferrocarril del Norte, Section 2",1920s,4-8-2,one metre,narrow-gauge,0,no,no
+RS-059-033,Locomotora 14 (Baldwin 2-6-0),Locomotora 14; Locomotora 14 de Cuenca,59,steam,Ecuador,Sibambe-Cuenca line,1900s,2-6-0,,preserved,0,no,no
+RS-059-034,Gege and Dam,Dam; Gege; Lawaspoorweg Krauss locomotives,59,steam,Suriname,Lawa Railway,1900s,,"1,000 mm (3 ft 3 3/8 in)",preserved; narrow-gauge,0,no,no
