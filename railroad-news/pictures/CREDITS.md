@@ -194,6 +194,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: David Wilson, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:19971018_05_DART_LRV_Union_Station,_Dallas,_Texas.jpg>
   - Saved as: files/08-009-P1 (stories 08-009)
+- **Heartland Flyer at Ardmore, January 2003.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Photog (Panoramio)
+  - Credit line: Photog (Panoramio), CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Heartland_Flyer_at_Ardmore,_January_2003.jpg>
+  - Saved as: files/08-012-P1 (stories 08-012)
 - **METRORail.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: judson (Flickr)
@@ -307,7 +313,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (CC0)
   - Credit line: Unknown author, SBB Historic F 111 00006 026, CC0 1.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_111_00006_026_-_Gotthardtunnel_Nordportal_mit_Dampflok_E_2_2_11_oder_E_2_2_12_cropped.webp>
-  - Saved as: files/106-003-P2 (stories 106-003)
+  - Saved as: files/106-003-P2 (stories 106-003, 99-009)
 - **Lake Loppio Garda Lake of Italy.jpg**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -464,6 +470,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rbtjd0201, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gyeongui_line_imjingang_cheolgyo.jpg>
   - Saved as: files/116-008-P1 (stories 116-008)
+- **Brennan gyroscopic monorail.jpg**
+  - License: Public domain
+  - Rights holder: Bain News Service, Library of Congress
+  - Credit line: Bain News Service, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Brennan_gyroscopic_monorail.jpg>
+  - Saved as: files/116-013-P1 (stories 116-013)
+- **Men and officers on Brennan gyroscope car LCCN2014684362.jpg**
+  - License: Public domain
+  - Rights holder: Bain News Service, Library of Congress
+  - Credit line: Bain News Service, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Men_and_officers_on_Brennan_gyroscope_car_LCCN2014684362.jpg>
+  - Saved as: files/116-013-P2 (stories 116-013)
+- **Brennan gyroscope R.R. LCCN2014682970.jpg**
+  - License: Public domain
+  - Rights holder: Bain News Service, Library of Congress
+  - Credit line: Bain News Service, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Brennan_gyroscope_R.R._LCCN2014682970.jpg>
+  - Saved as: files/116-013-P3 (stories 116-013)
 - **Central London Railway 1900 Stock.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -476,6 +500,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Warren LeMay, CC0 1.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:J._Douglas_Galyon_Depot_(Southern_Railway_Station),_Greensboro,_NC_(48993208806).jpg>
   - Saved as: files/12-016-P1 (stories 12-016)
+- **Bridges over the Kiirun River near Haccho.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bridges_over_the_Kiirun_River_near_Haccho.jpg>
+  - Saved as: files/120-003-P1 (stories 120-003)
 - **North facade of Tongliao Railway Station (20261012154431).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: N509FZ
@@ -613,13 +643,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (CC0)
   - Credit line: Unknown author, Internet Archive book images, CC0 1.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trinidad_Government_Railway_Locomotive_21.jpg>
-  - Saved as: files/128-002-P1 (stories 128-002, 128-003, 128-006, 128-012, 128-013)
+  - Saved as: files/128-002-P1 (stories 128-002, 128-003, 128-006, 128-012, 128-013, 128-014)
 - **Port of Spain Railway Station 1924.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Unknown author, citizensforconservationtt.org, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Port_of_Spain_Railway_Station_1924.jpg>
-  - Saved as: files/128-006-P1 (stories 128-006)
+  - Saved as: files/128-006-P1 (stories 128-006, 128-014)
 - **Map of the settled districts of the Colony of British Guiana, comprising the Counties of Demerara, Essequibo and Berbice, Shewing the Line of Railway on the East Coast of Demerara, and the projected lines on the... - btv1b52517145b.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1076,6 +1106,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dquai, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_No.353_in_Ciaotou_Sugar_Factory.jpg>
   - Saved as: files/150-016-P1 (stories 150-016)
+- **TSC HR-30G locomotive No. 13 Xinying Taiwan 2026 03 28.jpg**
+  - License: CC0
+  - Rights holder: The Nature Box
+  - Credit line: The Nature Box, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TSC_HR-30G_locomotive_No._13_Xinying_Taiwan_2026_03_28.jpg>
+  - Saved as: files/150-017-P1 (stories 150-017)
 - **1882 Spuyten Duyvil train wreck contemporary illustration.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1111,7 +1147,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: John S. Moulton, New York Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:General_view_of_the_central_shaft,_by_Moulton,_John_S.,_b._1820_or_1.jpg>
-  - Saved as: files/16-011-P1 (stories 16-011)
+  - Saved as: files/16-011-P1 (stories 16-011, 16-012)
+- **East portal and abandoned portal of Hoosac Tunnel, circa 1908.jpg**
+  - License: Public domain
+  - Rights holder: Detroit Publishing Company, Library of Congress
+  - Credit line: Detroit Publishing Company, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:East_portal_and_abandoned_portal_of_Hoosac_Tunnel,_circa_1908.jpg>
+  - Saved as: files/16-012-P2 (stories 16-012)
 - **Appalling calamity at Johnstown, Pa., on Friday, Sept. 14th, caused by the falling of a railroad bridge crowded with the citizens of the town, during the visit of President Johnson and suite LCCN98510867.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1436,6 +1478,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Niagara, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Johnstown_Inclined_Plane.jpg>
   - Saved as: files/183-010-P1 (stories 183-010)
+- **Arcade & Attica 14 1983.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Marty Peters
+  - Credit line: Marty Peters, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arcade_&_Attica_14_1983.jpg>
+  - Saved as: files/183-013-P1 (stories 183-013)
+- **Arcade and Attica Railroad No. 18 - July 2010 - 01.jpg**
+  - License: CC BY 2.0
+  - Rights holder: NOYB #1
+  - Credit line: NOYB #1, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Arcade_and_Attica_Railroad_No._18_-_July_2010_-_01.jpg>
+  - Saved as: files/183-013-P2 (stories 183-013)
 - **Culpeper Court House, Va. Freight train on Orange and Alexandria Railroad LOC cwpb.01079.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -7681,13 +7735,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: SBB Historic
   - Credit line: SBB Historic, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_VARIA_00002_032_Gotthardtunnel_Nordportal_mit_Expresszug.tiff>
-  - Saved as: files/78-007-P2 (stories 78-007)
+  - Saved as: files/78-007-P2 (stories 78-007, 99-009)
 - **Trein, spoorweg Jungfraubahn en de berg Eiger, Berner Alpen, Zwitserland, RP-F-00-6197.jpg**
   - License: CC0
   - Rights holder: Gebrüder Wehrli, Rijksmuseum
   - Credit line: Gebrüder Wehrli, Rijksmuseum, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trein,_spoorweg_Jungfraubahn_en_de_berg_Eiger,_Berner_Alpen,_Zwitserland,_RP-F-00-6197.jpg>
-  - Saved as: files/78-012-P1 (stories 78-012)
+  - Saved as: files/78-012-P1 (stories 78-012, 99-004)
 - **20240904.Jungfaubahn.-015.jpg**
   - License: CC BY 4.0
   - Rights holder: Bybbisch94
@@ -8528,6 +8582,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: NicholasNCE, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg>
   - Saved as: files/89-008-P1 (stories 89-008)
+- **Tunis station (45724056315).jpg**
+  - License: Public domain
+  - Rights holder: Trainiac
+  - Credit line: Trainiac, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tunis_station_(45724056315).jpg>
+  - Saved as: files/89-016-P1 (stories 89-016)
 - **Misr Station, Alexandria, Egypt.jpeg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: E. E. Blum
@@ -8708,18 +8768,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Photo Moulis, Agen (old postcard), via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare-Layrac-1900.jpg>
   - Saved as: files/93-001-P1 (stories 93-001)
+- **LesAvants-gare-1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: MHM55
+  - Credit line: MHM55, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LesAvants-gare-1.jpg>
+  - Saved as: files/95-005-P1 (stories 95-005)
+- **2012-08-16 13-47-47 Switzerland Canton de Vaud Les Avants.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Hansueli Krapf
+  - Credit line: Hansueli Krapf, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2012-08-16_13-47-47_Switzerland_Canton_de_Vaud_Les_Avants.JPG>
+  - Saved as: files/95-005-P2 (stories 95-005)
 - **Trumelet - La Gare (1921).jpg**
   - License: Public domain
   - Rights holder: Unknown author
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trumelet_-_La_Gare_(1921).jpg>
   - Saved as: files/96-007-P1 (stories 96-007)
+- **Pont jeté sur le Sui-Sideo, Le premier chemin de fer du Tonkin, l'Illustration, 4-2-1893, Vol 101, No 2606 (Flickr 50125417717).jpg**
+  - License: Public domain
+  - Rights holder: L'Illustration
+  - Credit line: L'Illustration, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pont_jeté_sur_le_Sui-Sideo,_Le_premier_chemin_de_fer_du_Tonkin,_l'Illustration,_4-2-1893,_Vol_101,_No_2606_(Flickr_50125417717).jpg>
+  - Saved as: files/96-011-P1 (stories 96-011)
+- **Tonkin, 1890s – Vue d’un train chargé de passagers, œuvre de François-Henri Schneider, showing a 0.6m gauge Decauville 0-4-4-0 (0220) 'Mallet'.jpg**
+  - License: Public domain
+  - Rights holder: François-Henri Schneider
+  - Credit line: François-Henri Schneider, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tonkin,_1890s_–_Vue_d’un_train_chargé_de_passagers,_œuvre_de_François-Henri_Schneider,_showing_a_0.6m_gauge_Decauville_0-4-4-0_(0220)_'Mallet'.jpg>
+  - Saved as: files/96-011-P2 (stories 96-011)
 - **Tonkin. Langson. Le G(énéra)l Sou visitant le chemin de fer. A la gauche du G(énéra)l Sou- d'abord M. Bons d'Anty, consul à Lang-Tcheou, ensuite le Cdt Lyautey - (photogr.) A. S(alles) - btv1b53181486t (1 of 3).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: André Salles, Bibliothèque nationale de France, Société de Géographie, SG XXCM-892, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tonkin._Langson._Le_G(%C3%A9n%C3%A9ra)l_Sou_visitant_le_chemin_de_fer._A_la_gauche_du_G(%C3%A9n%C3%A9ra)l_Sou-_d%27abord_M._Bons_d%27Anty,_consul_%C3%A0_Lang-Tcheou,_ensuite_le_Cdt_Lyautey_-_(photogr.)_A._S(alles)_-_btv1b53181486t_(1_of_3).jpg>
-  - Saved as: files/96-019-P1 (stories 96-019)
+  - Saved as: files/96-011-P3 (stories 96-011, 96-019)
 - **Der Eisenbahnhof in Carlsruhe - LABW - Generallandesarchiv Karlsruhe J-B Karlsruhe 175.jpeg**
   - License: CC BY 4.0
   - Rights holder: Ludwig Hoffmeister, Landesarchiv Baden-Württemberg
@@ -8780,3 +8864,9 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Global Fish, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:JenbachAchenseebahnAlterLokschuppenS.jpg>
   - Saved as: files/98-008-P2 (stories 98-008)
+- **Wengernalpbahn, Bernese Oberland, Switzerland-LCCN2001701274.jpg**
+  - License: Public domain
+  - Rights holder: Photochrom Print Collection, Library of Congress
+  - Credit line: Photochrom Print Collection, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wengernalpbahn,_Bernese_Oberland,_Switzerland-LCCN2001701274.jpg>
+  - Saved as: files/99-011-P1 (stories 99-011)
