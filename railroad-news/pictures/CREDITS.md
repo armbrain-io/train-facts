@@ -2,6 +2,12 @@
 
 Every picture here is usable in the game. Show the credit line with CC BY and CC BY-SA pictures. Pictures marked **SHARE-ALIKE** also require that changed versions be shared under the same license.
 
+- **BBB&C 1856 complete.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Richmond Reporter, 12 July 1856, The Portal to Texas History, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BBB%26C_1856_complete.png>
+  - Saved as: files/01-001-P1 (stories 01-001, 01-024, 01-025)
 - **Young-DeSilver Map of the State of Texas from the Latest Authorities 1856 (1859) UTA.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -14,18 +20,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Galveston Weekly News, 27 January 1857, The Portal to Texas History, crediting The Dolph Briscoe Center for American History, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Houston_tap_road.png>
   - Saved as: files/01-010-P1 (stories 01-010)
-- **BBB&C 1856 complete.png**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Richmond Reporter, 12 July 1856, The Portal to Texas History, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:BBB%26C_1856_complete.png>
-  - Saved as: files/01-024-P1 (stories 01-024, 01-025)
 - **Map shewing the route of the Galveston, Houston and Henderson rail-road. Texas - btv1b8440012c.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Day & Son, London, Bibliothèque nationale de France, GED-1111, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Map_shewing_the_route_of_the_Galveston,_Houston_and_Henderson_rail-road._Texas_-_btv1b8440012c.jpg>
-  - Saved as: files/01-037-P1 (stories 01-037)
+  - Saved as: files/01-028-P1 (stories 01-028, 01-037)
 - **Asher & Adams' Texas (Eastern Half) 1871 UTA.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -56,6 +56,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: S. H. Kress & Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Missouri-Kansas-Texas_Railroad_bridge_over_Red_River.jpg>
   - Saved as: files/02-024-P2 (stories 02-024)
+- **Texas and Pacific Passenger Station (10002148).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Elite Post Card Co., The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Passenger_Station_(10002148).jpg>
+  - Saved as: files/03-006-P1 (stories 03-006, 06-013)
 - **(Texas County Map with Route of the G.H.& S.A. Railway) 1876 UTA.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -92,6 +98,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:201,_Fort_Worth_(20106804).jpg>
   - Saved as: files/04-013-P1 (stories 04-013)
+- **Old No 9 Trail Boerne Texas 2026.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Larry D. Moore
+  - Credit line: Larry D. Moore, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_No_9_Trail_Boerne_Texas_2026.jpg>
+  - Saved as: files/04-014-P1 (stories 04-014, 04-016)
 - **Welfare-tx2016-35(nicolaus-zink).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Darrylpearson
@@ -110,6 +122,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Underwood & Underwood, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_greeting_%22the_boys%22_who_fought_in_Cuba_-_%22Rough_Rider%22_reunion_at_San_Antonio,_Texas_LCCN2009633750.jpg>
   - Saved as: files/05-006-P1 (stories 05-006)
+- **Fort Worth and Denver South Plains Railway Depot 2013.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fredlyfish4
+  - Credit line: Fredlyfish4, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fort_Worth_and_Denver_South_Plains_Railway_Depot_2013.JPG>
+  - Saved as: files/05-007-P1 (stories 05-007, 06-012)
 - **Historic Downtown McKinney.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Mistermckinney
@@ -134,30 +152,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: General Specialty Company, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sam_Houston_Zephyr_Chicago_Burlington_and_Quincy_Railroad_1939.JPG>
   - Saved as: files/06-004-P2 (stories 06-004)
-- **Fort Worth and Denver South Plains Railway Depot 2013.JPG** **SHARE-ALIKE**
-  - License: CC BY-SA 3.0
-  - Rights holder: Fredlyfish4
-  - Credit line: Fredlyfish4, CC BY-SA 3.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Fort_Worth_and_Denver_South_Plains_Railway_Depot_2013.JPG>
-  - Saved as: files/06-012-P1 (stories 06-012)
 - **TP Station 2004 02.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Patrick Pelletier
   - Credit line: Patrick Pelletier, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:TP_Station_2004_02.JPG>
   - Saved as: files/06-013-P1 (stories 06-013)
-- **Texas and Pacific Passenger Station (10002148).jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Elite Post Card Co., The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Passenger_Station_(10002148).jpg>
-  - Saved as: files/06-013-P2 (stories 06-013)
 - **Downtown Terrell (1 of 1).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Renelibrary
   - Credit line: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Downtown_Terrell_(1_of_1).jpg>
   - Saved as: files/06-015-P1 (stories 06-015)
+- **Interurban Building, Dallas, Texas (Postcard).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Interurban_Building,_Dallas,_Texas_(Postcard).jpg>
+  - Saved as: files/06-016-P1 (stories 06-016)
+- **The Sunbeam Southern Pacific.JPG**
+  - License: Public domain
+  - Rights holder: Southern Pacific Railroad
+  - Credit line: Southern Pacific Railroad, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Sunbeam_Southern_Pacific.JPG>
+  - Saved as: files/06-023-P1 (stories 06-023)
+- **Southern Pacific Sunbeam.JPG**
+  - License: Public domain
+  - Rights holder: Colourpicture Publications, Boston
+  - Credit line: Colourpicture Publications, Boston, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_Pacific_Sunbeam.JPG>
+  - Saved as: files/06-023-P2 (stories 06-023)
 - **Historic American Buildings Survey, Bill Engdahl for Hedrich-Blessing, Photographers, February, 1979 VIEW OF FRONT SOUTHEAST. - Southern Pacific Railroad Passenger Station, 601 HABS TEX,31-BROWN,15-4.tif**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -265,7 +289,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Danazar
   - Credit line: Danazar, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:TEXRail_Mercantile_Center_Feb_2019_2.jpg>
-  - Saved as: files/08-027-P1 (stories 08-027)
+  - Saved as: files/08-026-P1 (stories 08-026, 08-027)
 - **Union Pacific Big Boy No. 4014 in Hearne, Texas - October 2024 - 01.jpg**
   - License: CC BY 2.0
   - Rights holder: David Rives
@@ -782,6 +806,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: US Geological Survey, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Knobnoster_1-62,500_1915_-_PCL_Map_Collection_-_pclmaps-topo-mo-knobnoster-1915.jpg>
   - Saved as: files/13-020-P1 (stories 13-020)
+- **Map showing the Pacific Railroad of Missouri. LOC 2006626880.jpg**
+  - License: Public domain
+  - Rights holder: G.W. & C.B. Colton & Co., Library of Congress
+  - Credit line: G.W. & C.B. Colton & Co., Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_showing_the_Pacific_Railroad_of_Missouri._LOC_2006626880.jpg>
+  - Saved as: files/13-026-P1 (stories 13-026)
+- **Pacific Railroad General Office, Louis, Missouri, by Union View Co..jpg**
+  - License: Public domain
+  - Rights holder: Union View Co., New York Public Library
+  - Credit line: Union View Co., New York Public Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pacific_Railroad_General_Office,_Louis,_Missouri,_by_Union_View_Co..jpg>
+  - Saved as: files/13-026-P2 (stories 13-026)
 - **010 1941 - Mustafa Adela at El Kantara station, Egypt (by Dvr Tom Beazley).jpg**
   - License: CC BY 2.0
   - Rights holder: Tom Beazley, published by aussiejeff
@@ -908,6 +944,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L. Gérard, contemporary postcard, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dire_Dawa_railway_station_under_construction_1902.jpg>
   - Saved as: files/134-011-P1 (stories 134-011)
+- **1231 BulawayoRailwayMuseumZimbabwe 19920807.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Nigel Tout (MaltaGC)
+  - Credit line: Nigel Tout (MaltaGC), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1231_BulawayoRailwayMuseumZimbabwe_19920807.jpg>
+  - Saved as: files/135-009-P1 (stories 135-009)
 - **Victoria West, South Africa - panoramio (1).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: fading
@@ -1448,6 +1490,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Roger Puta, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:EL_E8A_831_with_Train_1,_The_Phoebe_Snow_at_130th_St._And_Torrence_Ave.,_Chicago,_Illinois_on_November_25,_1966_(23749456109).jpg>
   - Saved as: files/18-020-P3 (stories 18-020)
+- **Penn Central Train 2000, The Metroliner Inaugural Run waiting to depart Washington Union Station on January 16, 1969 (23603026310).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta
+  - Credit line: Roger Puta, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Penn_Central_Train_2000,_The_Metroliner_Inaugural_Run_waiting_to_depart_Washington_Union_Station_on_January_16,_1969_(23603026310).jpg>
+  - Saved as: files/18-029-P1 (stories 18-029)
+- **Penn Central Train 2000, The Metroliner on the Inaugural Run of Metroliners passing Ivy City Terminal, Washington DC on January 16, 1969 (23271943613).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta
+  - Credit line: Roger Puta, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Penn_Central_Train_2000,_The_Metroliner_on_the_Inaugural_Run_of_Metroliners_passing_Ivy_City_Terminal,_Washington_DC_on_January_16,_1969_(23271943613).jpg>
+  - Saved as: files/18-029-P2 (stories 18-029)
+- **Penn Cenral train indicator for the Inaugual Run the Metroliners at Washgington DC Union Station on January 16, 1969 (23603027630).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta
+  - Credit line: Roger Puta, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Penn_Cenral_train_indicator_for_the_Inaugual_Run_the_Metroliners_at_Washgington_DC_Union_Station_on_January_16,_1969_(23603027630).jpg>
+  - Saved as: files/18-029-P3 (stories 18-029)
 - **2014-08-09 09 28 12 Panorama of Cherry Creek, Nevada from the east looking west from former Nevada State Route 489 (Cherry Creek Road, now part of White Pine County Route 21)-cropped.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Famartin
@@ -1472,6 +1532,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ian Poellet, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:McGill_Depot_2_-_McGill_Nevada.jpg>
   - Saved as: files/181-005-P1 (stories 181-005)
+- **Opening of Seattle, Lake Shore & Eastern Railway, Seattle, ca 1887 (MOHAI 1694).jpg**
+  - License: Public domain
+  - Rights holder: Asahel Curtis, Museum of History and Industry
+  - Credit line: Asahel Curtis, Museum of History and Industry, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Opening_of_Seattle,_Lake_Shore_&_Eastern_Railway,_Seattle,_ca_1887_(MOHAI_1694).jpg>
+  - Saved as: files/181-011-P1 (stories 181-011)
+- **Seattle, Lake Shore and Eastern Railway steam engine, the JR McDonald, on 34th Ave N and Stone Way trestle, 1888 (SEATTLE 5146).jpg**
+  - License: Public domain
+  - Rights holder: David R. Judkins, University of Washington
+  - Credit line: David R. Judkins, University of Washington, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Seattle,_Lake_Shore_and_Eastern_Railway_steam_engine,_the_JR_McDonald,_on_34th_Ave_N_and_Stone_Way_trestle,_1888_(SEATTLE_5146).jpg>
+  - Saved as: files/181-011-P2 (stories 181-011)
+- **Seattle, Lake Shore & Eastern Railway depot, Seattle, ca 1886 (MOHAI 2908).jpg**
+  - License: Public domain
+  - Rights holder: Theodore E. Peiser, Museum of History and Industry
+  - Credit line: Theodore E. Peiser, Museum of History and Industry, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Seattle,_Lake_Shore_&_Eastern_Railway_depot,_Seattle,_ca_1886_(MOHAI_2908).jpg>
+  - Saved as: files/181-011-P3 (stories 181-011)
+- **Railroad tracks at Snoqualmie Falls, 1889 (MOHAI 6998).jpg**
+  - License: Public domain
+  - Rights holder: Judkins, Museum of History and Industry
+  - Credit line: Judkins, Museum of History and Industry, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railroad_tracks_at_Snoqualmie_Falls,_1889_(MOHAI_6998).jpg>
+  - Saved as: files/181-013-P1 (stories 181-013)
+- **Seattle, Lake Shore and Eastern Railway Company stop at Snoqualmie Falls, 1888-1890 (WASTATE 3088).jpeg**
+  - License: Public domain
+  - Rights holder: David R. Judkins, University of Washington
+  - Credit line: David R. Judkins, University of Washington, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Seattle,_Lake_Shore_and_Eastern_Railway_Company_stop_at_Snoqualmie_Falls,_1888-1890_(WASTATE_3088).jpeg>
+  - Saved as: files/181-013-P2 (stories 181-013)
 - **Johnstown 357 crossing trestle at sunset, August 2016.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Kathyradziunas
@@ -1484,12 +1574,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Sanborn map, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Lebanon,_Wilson_County,_Tennessee,_1902,_Plate_0002.jpg>
   - Saved as: files/181-028-P1 (stories 181-028, 181-030)
+- **Former Tennessee Central Bridge Over Creek.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Just an image guy
+  - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Former_Tennessee_Central_Bridge_Over_Creek.jpg>
+  - Saved as: files/181-032-P1 (stories 181-032)
 - **Rochester Erie Depot.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Souvenir Post Card Co., via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rochester_Erie_Depot.jpg>
   - Saved as: files/181-035-P1 (stories 181-035)
+- **Chattanooga, Tenn. U.S. military train at depot; Lookout Mountain in background LOC cwpb.02118.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Civil War Glass Negatives, Library of Congress, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chattanooga,_Tenn._U.S._military_train_at_depot;_Lookout_Mountain_in_background_LOC_cwpb.02118.jpg>
+  - Saved as: files/182-022-P1 (stories 182-022, 19-006)
+- **General locomotive c 1907.jpg**
+  - License: Public domain
+  - Rights holder: Detroit Publishing Company, Library of Congress
+  - Credit line: Detroit Publishing Company, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:General_locomotive_c_1907.jpg>
+  - Saved as: files/182-022-P2 (stories 182-022)
+- **Birds-eye map of the Western and Atlantic R.R., the great Kennesaw route; Army operations, Atlanta campaign, 1864. LOC 98688854.jpg**
+  - License: Public domain
+  - Rights holder: Western and Atlantic Railroad Company, Library of Congress
+  - Credit line: Western and Atlantic Railroad Company, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Birds-eye_map_of_the_Western_and_Atlantic_R.R.,_the_great_Kennesaw_route;_Army_operations,_Atlanta_campaign,_1864._LOC_98688854.jpg>
+  - Saved as: files/182-022-P3 (stories 182-022)
 - **Putnamville United Methodist Church.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1700,12 +1814,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: J. D. Heywood, 1865, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cedar_Creek_Bridge,_Raleigh_%26_Gaston_R.R._LCCN2014647487.jpg>
   - Saved as: files/19-004-P2 (stories 19-004)
-- **Chattanooga, Tenn. U.S. military train at depot; Lookout Mountain in background LOC cwpb.02118.jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Civil War Glass Negatives, Library of Congress, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Chattanooga,_Tenn._U.S._military_train_at_depot;_Lookout_Mountain_in_background_LOC_cwpb.02118.jpg>
-  - Saved as: files/19-006-P1 (stories 19-006)
 - **Toronto's first Union Station.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -8660,6 +8768,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Martinvl, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:ChurchillCapture_Graves.JPG>
   - Saved as: files/88-004-P1 (stories 88-004)
+- **Victoria Falls Bridge 1905.jpg**
+  - License: Public domain
+  - Rights holder: Stead's Review
+  - Credit line: Stead's Review, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Victoria_Falls_Bridge_1905.jpg>
+  - Saved as: files/88-005-P1 (stories 88-005)
+- **COLLECTIE TROPENMUSEUM Brug over de Zambezi bij Livingstone die Zambia en Zimbabwe verbindt TMnr 20014764.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: H.W. van Rinsum, Tropenmuseum
+  - Credit line: H.W. van Rinsum, Tropenmuseum, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Brug_over_de_Zambezi_bij_Livingstone_die_Zambia_en_Zimbabwe_verbindt_TMnr_20014764.jpg>
+  - Saved as: files/88-005-P2 (stories 88-005)
 - **SAR Coach 51 (8669452966).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Bob Adams

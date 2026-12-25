@@ -1,9 +1,11 @@
 id,result,searched,checked_on
+01-001,found,Commons: Buffalo Bayou Brazos Colorado railroad; reused a picture found earlier,2026-12-24
 01-004,found,"Wikimedia Commons: Hempstead Texas railroad; Texas railroads Buffalo Bayou, Brazos",2026-12-23
 01-005,found,"Wikimedia Commons: Texas railroads Buffalo Bayou, Brazos",2026-12-23
 01-010,found,Wikimedia Commons: Houston Tap,2026-12-23
 01-024,found,Wikimedia Commons: Sidney Sherman; Buffalo Bayou Brazos Colorado railroad,2026-12-22
 01-025,found,"Wikimedia Commons: Texas railroads Buffalo Bayou, Brazos",2026-12-23
+01-028,found,Commons: Galveston Bay railroad bridge; reused a picture found earlier,2026-12-24
 01-037,found,"Wikimedia Commons: Galveston, Houston and Henderson",2026-12-23
 02-007,found,"Wikimedia Commons: Hempstead Texas railroad; Texas railroads Buffalo Bayou, Brazos",2026-12-23
 02-018,found,Wikimedia Commons: Houston and Texas Central; Dallas Texas 1872 railroad,2026-12-23
@@ -13,6 +15,7 @@ id,result,searched,checked_on
 02-024,found,Wikimedia Commons: Denison Texas railroad,2026-12-23
 02-025,found,Wikimedia Commons: Houston and Texas Central,2026-12-23
 03-001,found,Wikimedia Commons: Denison Texas railroad; Houston and Texas Central,2026-12-23
+03-006,found,Commons: Fort Worth 1876 Texas and Pacific; reused a picture found earlier,2026-12-24
 03-008,found,"Wikimedia Commons: Galveston, Harrisburg San Antonio",2026-12-23
 03-010,found,Reused pictures found earlier,2026-12-24
 03-011,found,Wikimedia Commons: El Paso Texas Southern Pacific railroad 1880s; El Paso Texas railroad depot,2026-12-23
@@ -23,16 +26,21 @@ id,result,searched,checked_on
 03-017,found,Commons: El Paso union depot; reused a picture found earlier,2026-12-24
 03-019,found,Wikimedia Commons: Denison Texas railroad,2026-12-23
 04-013,found,Wikimedia Commons: Fort Worth and Denver City,2026-12-23
+04-014,found,Commons: San Antonio and Aransas Pass,2026-12-24
 04-015,found,Wikimedia Commons: Kerrville Texas railroad; Aransas Pass railway San Antonio depot,2026-12-23
+04-016,found,Commons: San Antonio and Aransas Pass,2026-12-24
 04-020,found,Wikimedia Commons: Pecos River High Bridge railroad,2026-12-23
 05-005,none usable,Wikimedia Commons: Theodore Roosevelt 1905 Texas,2026-12-22
 05-006,found,Wikimedia Commons: Theodore Roosevelt 1905 Texas,2026-12-22
+05-007,found,Commons: Lubbock Santa Fe railroad; reused a picture found earlier,2026-12-24
 05-008,found,"Wikimedia Commons: interurban Texas Sherman Dallas McKinney; interurban Texas electric railway; Texas Traction; McKinney, Texas",2026-12-23
 05-009,found,"Wikimedia Commons: interurban Texas Sherman Dallas McKinney; interurban Texas electric railway; Postcards of Denison, Texas",2026-12-23
 06-004,found,Commons: Sam Houston Zephyr,2026-12-24
 06-012,found,Wikimedia Commons: Lubbock depot Fort Worth Denver railway,2026-12-23
 06-013,found,Wikimedia Commons: Fort Worth T&P Station,2026-12-23
 06-015,found,"Wikimedia Commons: interurban Texas Sherman Dallas McKinney; interurban Texas electric railway; Terrell, Texas downtown",2026-12-23
+06-016,found,Commons: Dallas interurban 1924; Interurban Building Dallas,2026-12-24
+06-023,found,Commons: Sunbeam Southern Pacific Houston train,2026-12-24
 06-025,none usable,"Wikimedia Commons: McAllen Texas Southern Pacific depot; Aransas Pass railway San Antonio depot; McAllen, Texas downtown",2026-12-23
 06-026,found,Wikimedia Commons: Brownsville Texas Southern Pacific,2026-12-23
 07-007,found,Wikimedia Commons: Truman train 1948,2026-12-22
@@ -54,6 +62,7 @@ id,result,searched,checked_on
 08-020,found,Wikimedia Commons: Union Pacific 844 steam Texas,2026-12-22
 08-021,found,Wikimedia Commons: Capital MetroRail Austin 2010,2026-12-23
 08-025,found,Wikimedia Commons: Bush 4141 Union Pacific,2026-12-22
+08-026,found,Reused a picture found earlier,2026-12-24
 08-027,found,Wikimedia Commons: TEXRail Fort Worth 2019,2026-12-23
 08-028,found,Wikimedia Commons: Union Pacific 4014 Big Boy Texas,2026-12-22
 08-035,found,Wikimedia Commons: Union Pacific 4014 Big Boy Texas,2026-12-22
@@ -141,6 +150,7 @@ id,result,searched,checked_on
 13-017,found,Commons: Hannibal St. Joseph Railroad mail car,2026-12-24
 13-020,found,Wikimedia Commons: Knob Noster Missouri,2026-12-24
 13-025,"searched, none found",Wikimedia Commons: Little Blue River Missouri Jackson County; Pacific Railroad Missouri Kansas City 1865,2026-12-24
+13-026,found,Commons: Pacific Railroad Missouri 1865,2026-12-24
 130-003,found,Commons: Kantara Suez Canal railway; Kantara station Egypt,2026-12-24
 130-008,found,Wikimedia Commons: Cairo railway station postcard,2026-12-22
 130-015,found,Wikimedia Commons: Helwan station,2026-12-24
@@ -163,6 +173,7 @@ id,result,searched,checked_on
 133-012,found,Wikimedia Commons: Matadi chemin de fer Congo; Matadi station railway,2026-12-24
 134-010,found,Wikimedia Commons: chemin de fer Djibouti gare,2026-12-24
 134-011,found,Wikimedia Commons: chemin de fer Djibouti gare,2026-12-24
+135-009,found,Commons: Beira Railway,2026-12-24
 135-010,none usable,Wikimedia Commons: Salisbury Rhodesia railway,2026-12-24
 136-003,found,Wikimedia Commons: Victoria West railway Hutchinson; Victoria West Northern Cape,2026-12-24
 136-004,found,Wikimedia Commons: Knysna George railway train,2026-12-24
@@ -279,15 +290,21 @@ id,result,searched,checked_on
 17-037,found,Commons: Flying Yankee train,2026-12-24
 174-011,found,Commons: Interprovincial Bridge Ottawa 1901,2026-12-24
 18-020,found,Commons: Phoebe Snow Lackawanna train,2026-12-24
+18-029,found,Commons: Metroliner Penn Central 1969,2026-12-24
+18-033,"searched, none found",Commons: Pennsylvania Railroad TrucTrain; Pennsylvania Railroad piggyback trailer,2026-12-24
 18-034,"searched, none found",Commons: Flexi-Van New York Central; Flexi-Van railroad,2026-12-24
 181-002,found,Wikimedia Commons: Nevada Northern Railway Ely depot; Cherry Creek Nevada White Pine County,2026-12-24
 181-003,found,Wikimedia Commons: Nevada Northern Railway Ely depot,2026-12-24
 181-004,found,Commons: Nevada Northern McGill,2026-12-24
 181-005,found,Commons: Nevada Northern McGill,2026-12-24
+181-011,found,"Commons: Seattle, Lake Shore and Eastern",2026-12-24
+181-013,found,"Commons: Seattle, Lake Shore and Eastern",2026-12-24
 181-016,found,Wikimedia Commons: Shore Line Trolley Museum Branford line,2026-12-24
 181-028,found,Wikimedia Commons: Tennessee Central Railway; Lebanon Tennessee Wilson County,2026-12-24
 181-030,found,Wikimedia Commons: Tennessee Central Railway; Lebanon Tennessee Wilson County,2026-12-24
+181-032,found,Commons: Tennessee Central railway Ashland City,2026-12-24
 181-035,found,Wikimedia Commons: Erie Railroad electric Rochester Mount Morris; Erie Railroad station Rochester Avon postcard,2026-12-24
+182-022,found,Commons: Western and Atlantic Railroad Chattanooga,2026-12-24
 182-023,found,Wikimedia Commons: Putnamville Indiana,2026-12-24
 182-024,found,Commons: New Albany and Salem railroad,2026-12-24
 182-030,found,Commons: Aurora Elgin Fox River Electric Coleman; Fox River Trolley Museum Elgin,2026-12-24
@@ -1212,6 +1229,7 @@ id,result,searched,checked_on
 87-020,found,Commons: Port-au-Prince tramway,2026-12-24
 88-001,found,Commons: Durban Point railway 1860,2026-12-24
 88-004,found,Wikimedia Commons: armoured train Churchill Chieveley 1899; armoured train Estcourt Boer War,2026-12-23
+88-005,found,Commons: Victoria Falls Bridge 1905,2026-12-24
 88-008,found,Wikimedia Commons: 1947 royal train South Africa,2026-12-23
 89-008,found,Commons: Al Boraq Tanger 2018,2026-12-24
 89-016,found,Commons: Tunis gare chemins de fer,2026-12-24
