@@ -1,0 +1,8 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-195-001,Canada,All railways in Canada,2021,fuel,"fuel, all railways together",1.9 billion,$ (as printed),year,Fuel spending by all railways in 2021.
+COST-195-002,Canada,All railways in Canada,2022,fuel,"fuel, all railways together",2.9 billion,$ (as printed),year,"Fuel spending by all railways in 2022, up 50.8% in a year. The release points to more freight and higher world oil prices."
+COST-195-003,Canada,All railways in Canada,2023,fuel,"fuel, all railways together",2.6 billion,$ (as printed),year,"Fuel spending by all railways in 2023, down 12.0% in a year. The release points to lower world oil prices."
+COST-195-004,Canada,VIA Rail Canada,2023,fuel,train operations and fuel,181.6 million,Canadian dollars,year,"One line of VIA's costs that joins train operations and fuel; the table does not split them, so this is not fuel alone. VIA Rail, 2023, year ended December 31."
+COST-195-005,Canada,VIA Rail Canada,2023,repairs,maintenance material,40.0 million,Canadian dollars,year,"Material used for maintenance; pay is a separate line. VIA Rail, 2023, year ended December 31."
+COST-195-006,Canada,VIA Rail Canada,2022,fuel,train operations and fuel,162.0 million,Canadian dollars,year,"One line of VIA's costs that joins train operations and fuel; the table does not split them, so this is not fuel alone. VIA Rail, 2022, year ended December 31."
+COST-195-007,Canada,VIA Rail Canada,2022,repairs,maintenance material,35.5 million,Canadian dollars,year,"Material used for maintenance; pay is a separate line. VIA Rail, 2022, year ended December 31."
