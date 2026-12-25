@@ -11,7 +11,7 @@
 - Money: US cents and dollars as printed. The sources do not say paper or gold.
 - Massachusetts years are printed as 1872-3 and kept that way.
 - The first Massachusetts table (page 10) does not say "per ton" beside its freight columns, so freight rates were taken from page 11, where it does. Fares come from page 10.
-- The page 11 table for goods passed between railroads has no money heading. The currency quote is from the rate table under it.
+- The page 11 table for goods passed between railroads prints no money unit, so its currency reads "US cents (not named on the table)". The cents quote is from the rate table under it.
 - Baltimore and Ohio "Main Stem" rows are named for the company; the summary says Main Stem. Its divisions are separate rows.
 - Workers' train fares: the page prints no year, so year is empty.
 - Canada: net result for 1933 is net operating revenue. The final loss is in the summary. The 1932 freight average was already in batch 051. French row names on the facing page are translated; row numbers match the English page.
@@ -32,3 +32,6 @@
 ## Problems and gaps
 - publications.gc.ca shows a notice page before each PDF. After "Continue to publication" the file opens at page 1, so the page number in the link must be used by hand.
 - Nothing for 1907, and nothing new for Britain, Germany, Argentina or Australia. No crop or coal prices and no receivership accounts.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
