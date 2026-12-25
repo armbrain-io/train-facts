@@ -1,0 +1,5 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Canada,1980s,,,,"A cargo mix built on bulk goods: in 1983 rail moved 30.4 million tonnes of iron ore, 25.8 million of coal and 25.2 million of wheat inside Canada.",SHIP-154-001 SHIP-154-002 SHIP-154-003,medium
+Canada,1990s,,,,A passenger line that needs public money: VIA Rail earned 220.6 million dollars in 1999 against 390.6 million in cash running costs.,ACCT-154-005,medium
+Canada,2000s,,,"Potash carried by rail fell from 16.6 million tonnes in 2008 to 6.8 million in 2009. The railways' fuel bill went from 1,300 million dollars in 2006 to 1,973 million in 2008 and 1,126 million in 2009.","Events that cut one cargo by more than half in a year, and a fuel price that jumps and drops.",SHIP-154-019 SHIP-154-028 COST-154-001 COST-154-003 COST-154-008,medium
+Canada,2010s,,,,A block discount: from 2013 handing over a car in zone 1 cost 229 dollars in small lots and 46 dollars a car in blocks of 60 or more.,RATE-154-009 RATE-154-013,medium

@@ -1,0 +1,9 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-154-001,Canada,All railways in Canada,2006,fuel,diesel fuel,"1,299,572",thousand dollars (as printed),year,"What all railways in Canada paid for 2,119,082 thousand litres of diesel fuel in 2006."
+COST-154-002,Canada,All railways in Canada,2007,fuel,diesel fuel,"1,486,001",thousand dollars (as printed),year,"What all railways in Canada paid for 2,193,684 thousand litres of diesel fuel in 2007."
+COST-154-003,Canada,All railways in Canada,2008,fuel,diesel fuel,"1,973,052",thousand dollars (as printed),year,"What all railways in Canada paid for 2,078,060 thousand litres of diesel fuel in 2008."
+COST-154-004,Canada,Canadian National,2009,fuel,diesel fuel,"560,297,775",$ (as printed),year,"Paid for 911,825 thousand litres of diesel fuel in 2009, for all kinds of trains and yard work."
+COST-154-005,Canada,Canadian Pacific,2009,fuel,diesel fuel,"461,678,454",$ (as printed),year,"Paid for 722,448 thousand litres of diesel fuel in 2009, for all kinds of trains and yard work."
+COST-154-006,Canada,VIA Rail,2009,fuel,diesel fuel,"53,968,213",$ (as printed),year,"Paid for 57,000 thousand litres of diesel fuel in 2009, for all kinds of trains and yard work."
+COST-154-007,Canada,"Regional railways, including short-haul carriers",2009,fuel,diesel fuel,"49,769,040",$ (as printed),year,"Paid for 78,787 thousand litres of diesel fuel in 2009, for all kinds of trains and yard work."
+COST-154-008,Canada,All railways in Canada,2009,fuel,diesel fuel,"1,125,713,482",$ (as printed),year,"Paid for 1,770,060 thousand litres of diesel fuel in 2009, for all kinds of trains and yard work."
