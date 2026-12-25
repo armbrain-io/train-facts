@@ -1,0 +1,155 @@
+
+## Checking (2026-12-25 02:31 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-51-check.csv. No record was removed.
+- No usable picture: 001, 003, 009, 013, 016, 022, 024-028, 030 and 032.
+- RS-051-010-P01 and 012-P01 are DO NOT USE: the page only assumes they are the uploader's own work.
+- RS-051-012: the museum weight of 40 tons looks too high; kept as printed.
+
+## Calls and gaps by record
+
+- RS-051-001: Wikipedia only: nothing better was opened for the dimensions.
+- RS-051-001: The article gives two different water figures (600 and 800 gallons); both kept.
+- RS-051-001: Quoted single values such as 2-4-0 are infobox cells.
+- RS-051-001: The article converts gallons to litres at the US rate, but the maker was British; the metric conversion here uses imperial gallons.
+- RS-051-001: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-051-001 (pictures): Commons has only two digital renders of GIP-1 (own drawing work, 2023); a render is not a picture of the engine, so none used.
+- RS-051-002: Number built left empty: sources opened show twins 21 and 22 but not the size of the order.
+- RS-051-002: Power, speed and weight are Wikipedia figures, not from a test report.
+- RS-051-002 (pictures): File 'Fairy Queen.JPG' on Commons shows a different, much larger engine and was rejected.
+- RS-051-002 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-003: Maker disagreement: Indian Railways credits the design to Sharp Stewart; Wikipedia splits building 4/4 with Hunslet. Kept both.
+- RS-051-003: First year: Wikipedia first run 1881, Indian Railways 1882.
+- RS-051-003: Built as a well tank; Indian Railways notes a saddle tank and coal bunker were added soon after.
+- RS-051-003: Fact check: Wikipedia has all but Nos. 9 and 10 withdrawn by 1911; Indian Railways says by 1910.
+- RS-051-003: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-051-003 (pictures): Nothing for this type turned up in the Commons searches made.
+- RS-051-004: The 2017 magazine counts 'some dozen' on the DHR; Indian Railways' page says 14.
+- RS-051-004: The magazine says No. 01, built 2007, is not in the count of 34.
+- RS-051-004: The 15 mph figure comes from the passage on streamlined No. 28.
+- RS-051-004: No. 19 has moved since 2017: the DHR Society page places it at Statfold.
+- RS-051-004 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-005: Total built left empty: only an article on an enthusiast site gave it.
+- RS-051-005: The museum page calls Ajmer a workshop of the North Western Railway, which is today's zone name.
+- RS-051-005: Tons of the 1875 Glasgow-built engines taken as long tons for the metric figure; no metric figure for F-734 (ton not stated).
+- RS-051-005: Tagged narrow-gauge because metre gauge is narrower than standard.
+- RS-051-005: Fact check: 19 + 13 tons does not add up to the 38.25 ton given for F-734; the page does not explain it.
+- RS-051-005 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-006: Class total left as two part counts: no source opened gave all copies.
+- RS-051-006: The museum gives length over three measurements; the longest is taken as length with tender.
+- RS-051-006: The museum blog says the 1911 batch was delivered in 1912.
+- RS-051-006 (pictures): A 1905 committee drawing of the SP type (File:BESA Standard Passenger Locomotive SP 1905.png, public-domain tag) was seen in the listing; tag not read in full, so not listed.
+- RS-051-006 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-007: Wikipedia only: no better page opened covers this class.
+- RS-051-007: Speeds are listed as maximum for freight and for troop trains, so they are filed as service speeds.
+- RS-051-007: Variant totals kept apart, not added up.
+- RS-051-007 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-008: Wikipedia only for this class.
+- RS-051-008: The metric water fact converts only the smallest (3,000 gallon) tender.
+- RS-051-008: The long build range includes later superheated HPS engines.
+- RS-051-008 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-009: The museum page does not call this the HG or HGS class; those names are listed as search terms only.
+- RS-051-009: Preserved HGS 26761 came from another maker and year, so it is a lead, not a survivor of this batch.
+- RS-051-009: The museum text prints '1b.' for 'lb.'; quoted as printed.
+- RS-051-009: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-051-009 (pictures): Commons has standards-committee drawings of the HG type and photos of Pakistani HGS engines by Kitson; the record does not tie this 1923 NBL batch to HG or HGS, so none used.
+- RS-051-010: Wheel arrangement left empty: no usable source opened stated it for this engine; 2-6-2T is a search term only.
+- RS-051-010: UNESCO's evaluation names 'Stewart & Co of Glasgow' as maker of the line's early engines; newspapers name North British for KC 520.
+- RS-051-010: Delivery is 1905 in the UNESCO paper; newspapers say commissioned 1906.
+- RS-051-010: The price comes from a 2020 newspaper, not a period record.
+- RS-051-010 (pictures): Licence: the page names A.M. Hurrell as photographer; Commons marks the upload as assumed own work from the uploader's copyright claim. A checker may want to reread the page.
+- RS-051-010 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-011: Wikipedia's tractive effort (81,101 lbf) is impossible for a 17 ton engine and was left out.
+- RS-051-011: Not tagged articulated: Wikipedia says 'fitted with an articulated wheel design', but the engines are 0-6-0.
+- RS-051-011: Ton type not stated, so no metric weight.
+- RS-051-011 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-012: The museum page gives 40 ton, which looks heavy for a small three-wheeled engine; kept as printed, treat with care.
+- RS-051-012: Ton type not stated, so no metric weight.
+- RS-051-012: A lead: one source type is a cultural encyclopedia (Sahapedia), not a railway record.
+- RS-051-012 (pictures): P01 licence: the page names A.M. Hurrell as photographer; Commons marks the upload as assumed own work from the uploader's copyright claim. A checker may want to reread the page.
+- RS-051-012 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-013: Wikipedia dates building to 1910 and first run to 1911; the operator page gives delivery in 1911.
+- RS-051-013: The operator page writes the wheels as 0-4-4-0; the museum page as 0-4-0+0-4-0, used here.
+- RS-051-013: No page opened gives weight, water or what became of the engine.
+- RS-051-013: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-051-013 (pictures): Nothing for this type turned up in the Commons searches made.
+- RS-051-014: UNESCO paper says introduced 1920 and built from 1913; trade magazine and Wikipedia say first delivered 1914. All kept.
+- RS-051-014: Two rack speeds: 15 km/h (Wikipedia) and 13 km/h (UNESCO line limit).
+- RS-051-014: The museum page says twelve engines are housed at Coonoor; the UNESCO paper counts eight. The UNESCO figure is used.
+- RS-051-014: Compound: the museum page says 'four cylinders instead of the conventional two'.
+- RS-051-014 (pictures): Commons also has a 1925 maker's picture of X11 with a public-domain tag, no author and only 'flickr' as source; not used.
+- RS-051-014 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-015: Weight and capacity are taken as the rebuilt 0-6-2 form; the page does not say.
+- RS-051-015: Gallons taken as imperial for the metric figure (British-built engine).
+- RS-051-015 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-016: Magazine is a web reprint of a period part-work.
+- RS-051-016: Subclass counts, not a total, are given; built past 1924 but first built in 1924.
+- RS-051-016: Fact check: The magazine's 100-ton, 41,000 lb engine is not named as the Garratt, so those figures were removed.
+- RS-051-016 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-017: Tractive effort is stated by the Rewari page at 75% of boiler pressure.
+- RS-051-017: Last-built year: the Heritage Directorate says 1967; the society story says Chittaranjan built until 1966 and production was discontinued in 1967.
+- RS-051-017: rewaristeamloco.com is the Rewari Loco Shed (preserving shed) site.
+- RS-051-017: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-017 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-018: Maker's brochure text is hosted on the vulcan.newton-le-willows.com archive site; cited as the maker's document.
+- RS-051-018: rewaristeamloco.com is the Rewari Loco Shed (preserving shed) site.
+- RS-051-018: Total built appears only in Wikipedia among allowed sources.
+- RS-051-018: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-018 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-019: Tagged narrow-gauge because metre gauge has no tag of its own.
+- RS-051-019: Rewari says about 870 built 1952-72 while its table also has 1949; the 1949-1970 dates are used because two other sources give them.
+- RS-051-019: Wikipedia's 99 t service weight does not say engine only or with tender and its infobox length equals the YG page's, so weight is left out.
+- RS-051-019: rewaristeamloco.com is the Rewari Loco Shed (preserving shed) site.
+- RS-051-019: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-019 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-020: Tagged narrow-gauge because metre gauge has no tag of its own.
+- RS-051-020: Rewari says about a thousand built; the exact count is Wikipedia's.
+- RS-051-020: rewaristeamloco.com is the Rewari Loco Shed (preserving shed) site.
+- RS-051-020: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-020: Checker: Wikipedia gives the same length (19,088 mm) for YG and YP; matches the page but one may be a copying error.
+- RS-051-020 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-021: An earlier, separate WL class of four engines (1939-40, North Western Railway) existed; it is not this record.
+- RS-051-021: rewaristeamloco.com is the Rewari Loco Shed (preserving shed) site.
+- RS-051-021 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-022: Only Wikipedia was found among allowed sources; low source strength.
+- RS-051-022: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-022 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-023: Maker's brochure text is hosted on the vulcan.newton-le-willows.com archive site; cited as the maker's document.
+- RS-051-023: Vulcan's own count is 51; Wikipedia credits Vulcan with 49 of 93. Both kept.
+- RS-051-023: The Rewari story calls No. 3634 the only surviving X class engine; Wikipedia lists five XEs preserved.
+- RS-051-023: rewaristeamloco.com is the Rewari Loco Shed (preserving shed) site.
+- RS-051-023: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-023 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-024: Most figures rest on Wikipedia; the maker and committee papers were not found online.
+- RS-051-024: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-024 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-025: Most figures rest on Wikipedia.
+- RS-051-025: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-025 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-026: 1929 is the build year of the preserved engine; the first year of the class was not found.
+- RS-051-026: Misspelling 'Naitonal' is in the source.
+- RS-051-026: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-051-026 (pictures): Nothing for this type turned up in the Commons searches made.
+- RS-051-027: Rewari's table gives manufacture years 1945-46, 1947 and 1949, which conflicts with its own text and Northern Railway (No. 22907 built 1943); only the dated engine is used.
+- RS-051-027: rewaristeamloco.com is the Rewari Loco Shed (preserving shed) site.
+- RS-051-027: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-051-027 (pictures): Nothing for this type turned up in the Commons searches made.
+- RS-051-028: Maker's brochure text is hosted on the vulcan.newton-le-willows.com archive site; cited as the maker's document.
+- RS-051-028: First-built year of the Indian YBs was not found on an allowed page, so first_built is empty.
+- RS-051-028: Filed under India because the brochure says the type was long standard there before Burma's order.
+- RS-051-028: Tagged narrow-gauge because metre gauge has no tag of its own.
+- RS-051-028 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-029: First and last building years, total and wheel arrangement of the class were not found on an allowed page.
+- RS-051-029: The operator's '25 years from March 1966' does not match a 1954 build; quoted as printed.
+- RS-051-029 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-030: Sources disagree on survivors, on the C1's weight (122 or 123 tons), its year (arrived 1927, or built 1928) and tractive effort (Wikipedia: 40,078 lbf C1, 41,200 lbf C1A).
+- RS-051-030: Science Museum Group records date the drawings for the second order of eight to 1945.
+- RS-051-030: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-030 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-031: The museum gives 1930 as the build year of No. 815; Wikipedia gives 1929 for the class. Museum weight is 235 tons.
+- RS-051-031: Present-day survivor facts: page read 25 Dec 2026; Wikipedia text was a stored copy retrieved 21 Dec 2026.
+- RS-051-031 (pictures): At most two pictures kept; other views were not searched for one by one.
+- RS-051-032: The kind quote is a water-column caption in the museum's story on this engine.
+- RS-051-032: North Western Railway's main territory later became part of Pakistan; filed under India as pre-independence.
+- RS-051-032: 161 ton: kind of ton not stated, so no conversion.
+- RS-051-032 (pictures): At most two pictures kept; other views were not searched for one by one.
