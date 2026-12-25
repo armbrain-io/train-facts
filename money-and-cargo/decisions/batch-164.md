@@ -9,8 +9,8 @@ Read on December 25, 2026. Every cited page was opened in the browser.
 - The page fetcher opened the item pages of all three books. Page images were not tried in the fetcher; all figures come from the scans in the browser.
 
 ## Choices
-- The 1843 book says (page IX) that it shows the European railways as they were at the end of 1842. Its fares are therefore given the year 1842. The fares themselves carry no date.
-- That book counts the lines round Vienna, Linz and Brünn as German railways. They are filed under Austria; the country quote is the preface sentence that names Austria. This is the weakest quote in the batch.
+- The 1843 book says (page IX) that it shows the European railways as they existed at the end of 1842, and its preface is dated March 1843. That dates the lines, not the fares, so the fares have an empty year (as in batch 030).
+- That book counts the lines round Vienna, Linz and Brünn as German railways. The Nordbahn and Wien-Gloggnitz rows are filed under Austria on page 2 ("50 Meilen in Oesterreich, zu 2 Bahnen gehörig"): the two railways are not named there, but their lengths on pages 25 to 27 add up to 50 Meilen. Linz-Gmunden and Linz-Budweis have an empty country, because no page read puts them in Austria.
 - The book lists fares as three prices without class names. The class column says lowest, middle or highest of the prices listed.
 - The Thaler sign is typed as "Thlr." in quotes, and letter-spaced print is typed normally.
 - The 1842 table turns Austrian money into Thaler at 21 Silbergroschen for a Convention gulden, so receipts of Austrian lines were converted by the book itself. The summaries say so.
@@ -30,3 +30,9 @@ Read on December 25, 2026. Every cited page was opened in the browser.
 ## Skipped
 - No site refused. The search inside large books on archive.org kept breaking off, and the page fetcher once hit its own limit there, so Petitti (Italy), Pichardo (Cuba) and Lardner were not searched. Images n23 and n24 of the London guide did not load fully.
 - Gaps: no dated freight rates, no Dutch, Russian, Cuban, Indian or Irish rows.
+
+## Independent check
+- Every cited page was reopened on December 25, 2026. All amounts and counts matched the scans. No record was removed. Changes are in batch-164-check.csv.
+
+## After the check
+- 89 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
