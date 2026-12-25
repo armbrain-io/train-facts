@@ -9,7 +9,7 @@
 - Unskilled weekly pay for 1927 and 1928 was only seen at small size and was left out.
 - Batch 032 has three 1924 rows for workers of one place class; the 1924 rows here are averages of 20 service places, so they are not repeats.
 - The country is Germany before 1949 and West Germany after. The brief asked for West Germany, but no public table of Bundesbahn pay by job with amounts was found; Reichsbahn pay by skill level is the nearest.
-- The 1956 table heads its money "RM bzw. DM" (Reichsmark or Deutsche Mark) without saying which year uses which. 1938 was left out. 1949 and 1951 are recorded as Deutsche Mark, as batch 105 did for 1950 from the same series.
+- The 1956 table heads its money "RM bzw. DM" (Reichsmark or Deutsche Mark) without saying which year uses which. 1938 was left out. 1949 and 1951 are recorded as "RM bzw. DM (as printed)"; the checker found no page saying which year uses which.
 - Of the 1952 double column and the curved 1953 column nothing was used. Butter, margarine, tobacco and suits have footnotes that were not fully read, so they were left out. The sugar footnote says "Amtliche Preise" (official prices).
 - The Portuguese lists print only the $ sign and never the word escudos, so the currency is "$ (as printed)" and amounts are kept as printed (2$70).
 - Ditto marks for kg and liter are kept in quotes; the per_unit quote shows the line the mark refers to.
@@ -25,3 +25,6 @@
 
 ## Gaps
 - No rows for the Netherlands, no Portuguese railway pay, no pay by driver, stoker or guard.
+
+## After the check
+- 73 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
