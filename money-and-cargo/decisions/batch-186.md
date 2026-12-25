@@ -35,3 +35,6 @@ All pages were read on December 25, 2026.
 ## Gaps
 
 - The 1863 returns were not opened. The remaining 1860 roads, from Danvers onward, were not read.
+
+## After the check
+- 82 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
