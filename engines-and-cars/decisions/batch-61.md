@@ -1,0 +1,136 @@
+
+## Checking (2026-12-25 09:08 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-61-check.csv. No record was removed.
+- No usable picture: 010, 014, 015, 017, 022, 027, 028, 029, 030, 031 (Commons only was searched).
+- Korean dimensions and RS-061-032 rest on Wikipedia only.
+
+## Calls and gaps by record
+
+- RS-061-001: Printed quote 'Weight: 110.700 KG' uses the Dutch thousands point: 110,700 kg.
+- RS-061-001: The two weight sources are on different bases; both kept.
+- RS-061-001: CC5030 front-end remains at Cibatu depot (IRPS article) are not counted as a survivor.
+- RS-061-001: SLM count is 16 and Werkspoor 14 in the IRPS article.
+- RS-061-001: searched, none found: right side, cab, drawing
+- RS-061-002: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-002: Build dates differ within the page (1917-1922 in the table, 1918-1922 in the text); both kept.
+- RS-061-002: The period journal article 'Four-Cylinder Compound Locomotive of the Java State Railways' (The Locomotive, vol. 26, 1920) is cited by the page but was not opened.
+- RS-061-002: searched, none found: left side, right side, cab, drawing
+- RS-061-003: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-003: The page's printed tractive effort (140,000 kgf) is not believable for a 74.6 t engine, so pulling_force is left empty.
+- RS-061-003: Wikipedia's list of Indonesian locomotives gives 1912-1922; the class page's 1912-1920 was used.
+- RS-061-003: The page says all Indonesian steam went in the 1970s, but the CC50 record has 1984; both kept.
+- RS-061-003: searched, none found: front, cab, drawing
+- RS-061-004: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-004: The table's build date starts in 1922 while the text has deliveries from 1921; the text was used for first_built.
+- RS-061-004: E1060 later moved between Ambarawa and Sawahlunto; its present place was not confirmed.
+- RS-061-004: searched, none found: left side, cab, drawing
+- RS-061-005: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-005: Speed and power figures differ between the English and Indonesian pages; both kept.
+- RS-061-005: The 'fastest' claims are quoted only as kind/gauge evidence and not entered as facts: the 1920 date is earlier than the 1921 build date.
+- RS-061-005: The 4-6-4 page says 'The C28s were one of the most popular in Indonesia especially for the drivers', but names no driver, so crew_opinion is empty.
+- RS-061-005: searched, none found: right side, cab, drawing
+- RS-061-006: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-006: Wikipedia's list of Indonesian locomotives numbers them CC10 01-34; the class page's 33 was used.
+- RS-061-006: The 520-class numbers 521-543 cover only 23 engines; the earlier numbers were 312-387.
+- RS-061-006: A length of 12,700 mm appears only on a Wikipedia copy (p2k.stekom.ac.id), so it was left out.
+- RS-061-006: searched, none found: left side, front, cab, drawing
+- RS-061-007: The government page prints the gradient as 65%; the Wikipedia page says 6.5%. The gradient is not entered as a fact.
+- RS-061-007: The government page's 'power' in kg/cm3 is a pressure, not power: left out.
+- RS-061-007: B25 01 is also shown as a monument at Palagan Ambarawa (id.wikipedia). English Wikipedia's museum table says B25 02 was withdrawn in 2020; working state not confirmed.
+- RS-061-007: B25 05 was used for spare parts (id.wikipedia).
+- RS-061-007: searched, none found: left side, front, cab, drawing
+- RS-061-008: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-008: Start of building differs (1950 or 1951); both kept.
+- RS-061-008: Not the Japanese JNR class D52.
+- RS-061-008: searched, none found: right side, cab, drawing
+- RS-061-009: The end of steam in Thailand is given as 1977 (Bangkok Post) and 1982 (Wikipedia); both kept.
+- RS-061-009: The Thai number series 283-292 and 821-850 may overlap through renumbering, so no single class total is given.
+- RS-061-009: The page has no weight, power or speed.
+- RS-061-009: searched, none found: right side, cab, drawing
+- RS-061-010: Survivor counts differ (3 or 4); both kept.
+- RS-061-010: The number lists in Wikipedia do not add up cleanly to 66 and an enthusiast page's tables add to 68; the stated total of 66 was used.
+- RS-061-010: The APHTRO file is a slide presentation by one author, hosted by a heritage-rail organisation.
+- RS-061-010: Three cylinders comes from Wikipedia's notation '2C1-h3'.
+- RS-061-010: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-061-010 (pictures): Commons searches for Malaysian steam engines, the number plates 561 to 564 and "Malayan Railway" found no picture of this class.
+- RS-061-011: The page gives two cylinder sizes (17 in and 15 1/2 in bore); not entered.
+- RS-061-011: No conversion on the weight: the kind of ton is not stated.
+- RS-061-011: Five engines were taken to the Thailand-Burma Railway in the war and all came back (Wikipedia).
+- RS-061-011: searched, none found: right side, cab, drawing
+- RS-061-012: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-012: The page's length is not labelled; 'with tender' follows the sister 200 class page, which has the same 80 ft.
+- RS-061-012: searched, none found: front, cab, drawing
+- RS-061-013: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-013: The page's table gives 343,000 lb with tender and its text 343,500 lb; the text was used.
+- RS-061-013: Fuel capacity is printed two ways in the table and was left out.
+- RS-061-013: searched, none found: left side, front, cab, drawing
+- RS-061-013 (pictures): A second picture, in Tutuban yard, has no author and a deleted sale page as source: left out.
+- RS-061-014: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-014: The table gives 10 mph as maximum speed and the text as average speed; the text was used.
+- RS-061-014: The 1916 Philippine Supreme Court case on these imports (G.R. No. L-10624) was not opened.
+- RS-061-014: searched, none found: front, cab, drawing
+- RS-061-015: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-015: The page's cylinder data (3 cylinders, 130.9 cu ft) look copied from the 200 class and were left out.
+- RS-061-015: Speed (53 mph), water (5,000 US gal) and fuel (5.5 t) repeat the 200 class table and were removed by the checker.
+- RS-061-015: A photo caption dates no. 65 c. 1922, against 1932 in the table.
+- RS-061-015: searched, none found: right side, front, cab, drawing
+- RS-061-016: Mostly Wikipedia: no better open page was found; source_type says so.
+- RS-061-016: One record covers both types because the source treats them as one class.
+- RS-061-016: The 32 short tons is not split between the two types.
+- RS-061-016: searched, none found: front, cab, drawing
+- RS-061-017: The page gives purchase years 1910-1913, not building years.
+- RS-061-017: A single 13-ton Shay came before this class; it is not counted here.
+- RS-061-017: searched, none found: left side, front, cab, drawing
+- RS-061-018: The pages are undated; the survivor list is as published on the day checked.
+- RS-061-018: searched, none found: left side, front, drawing
+- RS-061-018 (pictures): A 2020 picture of No. 21 has no named author: left out.
+- RS-061-019: Year: the sign says built 1887; the journal's table gives arrival in 1888.
+- RS-061-019: The museum name comes from the journal article citing another author.
+- RS-061-019: searched, none found: left side, right side, three-quarter, cab, drawing
+- RS-061-019 (pictures): A picture named Teng Yun from 2013 shows only window reflections, and a 1999 side view has "own work assumed" as its license basis: both left out. A model was also left out.
+- RS-061-020: The magazine says 4 engines numbered 100-104, which would be five numbers: both kept as printed.
+- RS-061-020: Maker's name is kept as printed; it was not identified with a known builder.
+- RS-061-020: The article also calls LDT103 the only 762 mm steam engine left in Taiwan; not used, as LDK and sugar engines survive.
+- RS-061-020: The class name LDT100 was seen only on a hobby site, so it stays in other_names.
+- RS-061-020: searched, none found: left side, cab, drawing
+- RS-061-021: A hobby page (okthepk.ca) gives 5 built 1923, 2 in 1929, 2 in 1930, length 8,950 mm and 40 km/h adhesion / 15 km/h rack: not cited under the source rule.
+- RS-061-021: SRF's wording 'most powerful narrow-gauge steam locomotive in Europe' was not used as a class fact.
+- RS-061-021: searched, none found: front, cab, drawing
+- RS-061-022: One photo caption in the article calls No. 1008 a 2-8-2 'Pacific': taken as a slip, since the class is 231.
+- RS-061-022: The later Fives-Lille 231-A engines for CIY are not counted here.
+- RS-061-022: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-061-022 (pictures): Commons searches for steam engines of Vietnam and Cambodia found no picture named as this 1933 class.
+- RS-061-023: Weights disagree: 60,200 kg (1939 article) and 54,250 'tonnes' (later article, read as kg).
+- RS-061-023: Both articles use a point or comma as the thousands mark.
+- RS-061-023: The Cambodian engines were renumbered, so 231-501 in Cambodia is not the first 231-501.
+- RS-061-023: searched, none found: right side, cab, drawing
+- RS-061-024: The article prints 10% and 17% inclines; per mille is almost certainly meant, so the grade is not in the row.
+- RS-061-024: Total weight of 57 t with tender comes from Wikipedia and looks low for a tender engine: kept as listed.
+- RS-061-024: searched, none found: right side, cab, drawing
+- RS-061-025: First engines had smaller tenders (11.0 t coal, 22.7 m³ water); the row gives the later figure.
+- RS-061-025: KRIC says ordered 1926, Wikipedia lists building from 1927.
+- RS-061-025: searched, none found: right side, front, drawing
+- RS-061-025 (pictures): A museum picture of Mika 3-161 has a broken author field: left out.
+- RS-061-026: Wikipedia's infobox total says 40, but its build list adds up to 42.
+- RS-061-026: The museum dates No. 23 to 1942, made in Japan and put together at the Gyeongseong works.
+- RS-061-026: searched, none found: right side, cab, drawing
+- RS-061-027: No. 700: a news report on its heritage listing says it was made in 1914 and ran 1919-1935; the museum says ALCO-built and altered at Gyeongseong in 1935; Wikipedia dates the class 1917-1919.
+- RS-061-027: Wikipedia gives 36 built, but also numbers up to 38.
+- RS-061-027: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-061-027 (pictures): Commons searches for Tehoko, Teou and the South Korean steam engine group found no picture named as this class.
+- RS-061-028: Weights, coal and water are ranges across batches.
+- RS-061-028: searched, none found: right side, front, cab, drawing
+- RS-061-029: The preserved engine is the war-damaged one at Imjingak, per the Wikipedia text.
+- RS-061-029: searched, none found: right side, front, cab, drawing
+- RS-061-030: Wikipedia also gives 34 built, counting one finished in 1946; KRIC says 33.
+- RS-061-030: Water capacity appears as 28.0 and as 24 m³ on the same page.
+- RS-061-030: KRIC prints the wheel arrangement as 4-8-1, taken as a misprint.
+- RS-061-030: One was seen out of use at Sinuiju in 2003; whether it survives is unknown, so survivors_today is empty.
+- RS-061-030: searched, none found: right side, front, cab, drawing
+- RS-061-031: KRIC's sentence on 1939 says building stopped after 24.
+- RS-061-031: searched, none found: left side, front, cab, drawing
+- RS-061-032: Built 1923 on 2 ft gauge according to gwulo.com, a local-history hobby site: not cited, so both fields are left open.
+- RS-061-032: A gwulo comment says the sister engine went to the UK; Wikipedia says it came back to Hong Kong.
+- RS-061-032: searched, none found: left side, cab, drawing
+- RS-061-032 (pictures): A 2024 picture of a freshly painted engine at Sha Tau Kok was left out: nothing shows whether it is the second engine or a copy.

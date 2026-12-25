@@ -1,0 +1,151 @@
+id,field,old value,new value,reason
+RS-062-001,tags,numerous,,ordered figure only; no source confirms 100 of this class built
+RS-062-002,tags,numerous,,ordered figure only; no source confirms 100 of this class built
+RS-062-003,tags,numerous,,ordered figure only; no source confirms 100 of this class built
+RS-062-004,maker fact exact_quote,Economic Premium Coaches,The Premium Economy train manufactured by PT INKA (Persero) is designed to provide comfort with optimal passenger capacity.,quote now names the maker
+RS-062-005,maker fact exact_quote,Economic New Image Coaches,The Economy train manufactured by PT INKA (Persero) is designed to provide comfort and reliability for passengers.,quote now names the maker
+RS-062-003,summary,"This stainless steel executive coach from INKA seats 50 and has a maximum speed of 120 km/h. KAI's 438-car stainless steel order included 210 executive cars, due from February 2018 to March 2019.",This stainless steel executive coach from INKA seats 50 and has a maximum speed of 120 km/h. KAI's 438-car stainless steel order included 210 executive cars.,delivery dates had no fact entry
+RS-062-004,summary,INKA lists this economy premium coach at 20.920 mm (its thousands mark is a point) with a 120 km/h maximum speed. It is one of KAI's economy class types.,This INKA economy premium coach has a listed maximum speed of 120 km/h. It is one of KAI's economy class types.,reworded to sourced facts
+RS-062-006,name fact value,KAI luxury sleeper car (first generation),KAI luxury sleeper car,"""first generation"" not supported by the source"
+RS-062-006,name,KAI luxury sleeper car (first generation),KAI luxury sleeper car,"""first generation"" not supported"
+RS-062-006,kind fact exact_quote,"operates the luxury car, which consists of 18 seats.",Passengers enjoy the luxury sleeper car of a train in Jakarta,quote names the car
+RS-062-006,maker fact exact_quote,state train manufacturer PT INKA.,The sleeper car is part of KAI's ongoing purchase from state train manufacturer PT INKA,fuller quote
+RS-062-006,what_it_pulled fact value,"Argo Bromo Anggrek, Jakarta to Surabaya","Argo Bromo Anggrek, Jakarta to Surabaya; four cars allocated in June 2018",quote confirmed on the page
+RS-062-006,what_it_pulled fact exact_quote,"on the Argo Bromo Anggrek train traveling to and from Jakarta and Surabaya, East Java.",It is part of the train that plies the Argo Bromo Anggrek Jakarta-Surabaya route.,quote confirmed on the page
+RS-062-006,number_built,four cars allocated to the service in June 2018 (not a build total),,"cars allocated to a service, not a number built; moved to what_it_pulled"
+RS-062-006,what_it_pulled,"Argo Bromo Anggrek, Jakarta to Surabaya","Argo Bromo Anggrek, Jakarta to Surabaya; four cars allocated in June 2018",allocation moved here
+RS-062-006,what_it_pulled fact value,"Argo Bromo Anggrek, Jakarta to Surabaya; four cars allocated in June 2018","Argo Bromo Anggrek, Jakarta to Surabaya",one value per quote
+RS-062-006,tags,express,,no source quote
+RS-062-007,country fact value,Indonesia (then the Dutch East Indies),Indonesia,"quote now shows the places; ""Dutch East Indies"" not in source"
+RS-062-007,country fact exact_quote,untuk melayani kereta mewah Nacht Express,untuk melayani kereta mewah Nacht Express relasi Surabaya-Yogyakarta-Purwokerto-Jakarta.,"quote now shows the places; ""Dutch East Indies"" not in source"
+RS-062-007,country fact english_translation,to serve the luxury Nacht Express train,to serve the luxury Nacht Express train on the Surabaya-Yogyakarta-Purwokerto-Jakarta route.,"quote now shows the places; ""Dutch East Indies"" not in source"
+RS-062-007,country,Indonesia (then the Dutch East Indies),Indonesia,"""Dutch East Indies"" not in source"
+RS-062-007,what_it_pulled fact value,Nacht Express luxury train,"Nacht Express luxury train, Surabaya-Yogyakarta-Purwokerto-Jakarta",route added from the page
+RS-062-007,what_it_pulled fact exact_quote,untuk melayani kereta mewah Nacht Express,untuk melayani kereta mewah Nacht Express relasi Surabaya-Yogyakarta-Purwokerto-Jakarta.,route added from the page
+RS-062-007,what_it_pulled fact english_translation,to serve the luxury Nacht Express train,to serve the luxury Nacht Express train on the Surabaya-Yogyakarta-Purwokerto-Jakarta route.,route added from the page
+RS-062-007,first_built,1938 (first operated),,first year in service is not a build year; moved to what_it_pulled
+RS-062-007,what_it_pulled,Nacht Express luxury train,"Nacht Express luxury train, Surabaya-Yogyakarta-Purwokerto-Jakarta; first operated in 1938",route and service year added
+RS-062-007,summary,"These Beynes carriages from the Netherlands first ran in 1938 on the Nacht Express. KAI has restored two of them, with 41 seats between them as of August 2022.","These Beynes carriages from the Netherlands first ran in 1938 on the Nacht Express. KAI has restored two of them, with 41 seats in total as reported in August 2022.",reworded to sourced facts
+RS-062-008,name fact exact_quote,15 vehicles (3 sets),"The PNR 8300 class, also referred to as INKA coaches, is a class of locomotive-hauled passenger coaches",quote names the class
+RS-062-008,country fact source_link,https://en.wikipedia.org/wiki/PNR_8300_class,https://newsinfo.inquirer.net/1389535/pnr-rolls-out-new-indonesian-made-train-coaches/amp,moved off Wikipedia; quote names the railway
+RS-062-008,country fact source_type,Wikipedia,news report,moved off Wikipedia; quote names the railway
+RS-062-008,country fact exact_quote,PNR 8300 class,The Metro Commuter Rail Line of the Philippine National Railways (PNR) launched a new fleet of trains,moved off Wikipedia; quote names the railway
+RS-062-008,railroad fact source_link,https://en.wikipedia.org/wiki/PNR_8300_class,https://newsinfo.inquirer.net/1389535/pnr-rolls-out-new-indonesian-made-train-coaches/amp,moved off Wikipedia; quote names the railway
+RS-062-008,railroad fact source_type,Wikipedia,news report,moved off Wikipedia; quote names the railway
+RS-062-008,railroad fact exact_quote,PNR 8300 class,The Metro Commuter Rail Line of the Philippine National Railways (PNR) launched a new fleet of trains,moved off Wikipedia; quote names the railway
+RS-062-008,maker fact value,"PT INKA (Industri Kereta Api), Madiun, Indonesia","PT INKA (Industri Kereta Api), Indonesia",moved off Wikipedia
+RS-062-008,maker fact source_link,https://en.wikipedia.org/wiki/PNR_8300_class,https://newsinfo.inquirer.net/1389535/pnr-rolls-out-new-indonesian-made-train-coaches/amp,moved off Wikipedia
+RS-062-008,maker fact source_type,Wikipedia,news report,moved off Wikipedia
+RS-062-008,maker fact exact_quote,Industri Kereta Api,from Indonesian manufacturer PT Inka,moved off Wikipedia
+RS-062-008,maker,"PT INKA (Industri Kereta Api), Madiun, Indonesia","PT INKA (Industri Kereta Api), Indonesia",works town dropped with the Wikipedia citation
+RS-062-008,capacity fact value,"1,330 passengers per train","planned: 1,330 passengers per train",the source gives this as an aim
+RS-062-008,capacity fact exact_quote,"1,330 passengers per train on a single trip.","capacity to 1,330 passengers per train on a single trip.",the source gives this as an aim
+RS-062-008,capacity,"1,330 passengers per train; 266 passengers per car","planned: 1,330 passengers per train; 266 passengers per car (Wikipedia)","the source gives 1,330 as an aim"
+RS-062-008,summary,"Philippine National Railways put 15 INKA passenger coaches into service with three diesel-hydraulic locomotives. The trains are reported to carry up to 1,330 passengers.","Philippine National Railways put 15 INKA passenger coaches into service with three diesel-hydraulic locomotives. The project aimed for 1,330 passengers per train.",reworded to sourced facts
+RS-062-009,what_it_pulled,long-haul overnight trains; first two routes due 11 November 2016,two long-haul routes from 11 November 2016,"""overnight"" not on the page"
+RS-062-009,what_it_pulled fact value,long-haul overnight trains; first two routes due 11 November 2016,two long-haul routes from 11 November 2016,"""overnight"" not on the page"
+RS-062-009,name fact,,air-conditioned,supports the name
+RS-062-009,tags,express,,no fact in the record supports it
+RS-062-009,tags,,dining,order includes dining cars
+RS-062-010,name fact year,2023,,no printed date on the page
+RS-062-010,kind fact year,2023,,no printed date on the page
+RS-062-010,maker fact value,Sinogen-Pin Petch Joint Venture with the State Railway of Thailand,"Sinogen-Pin Petch Joint Venture, with KMITL and the State Railway of Thailand",single literal quote from the dated page
+RS-062-010,maker fact source_link,https://www.bangkokpost.com/thailand/general/2620207/,https://www.nationthailand.com/thailand/general/40029802,single literal quote from the dated page
+RS-062-010,maker fact exact_quote,Sinogen-Pin Petch Joint Venture and the State Railway of Thailand (SRT),collaborated with Sinogen-Pinpetch Joint Venture and the SRT.,single literal quote from the dated page
+RS-062-010,maker,Sinogen-Pin Petch Joint Venture with the State Railway of Thailand,"Sinogen-Pin Petch Joint Venture, with KMITL and the State Railway of Thailand",matches the page
+RS-062-010,tags,open-saloon,,no source
+RS-062-011,name fact exact_quote,"procurement of 24 second-class cars was originally planned, whereas 21 cars were actually procured.",BNS1101~1121,quote shows the car numbers
+RS-062-011,length fact exact_quote,"21 cars BNS1101~1121 22,800 2,808 3,765 12 100","22,800",table cell text (Total length (mm))
+RS-062-011,top_speed fact exact_quote,"21 cars BNS1101~1121 22,800 2,808 3,765 12 100",100,table cell text (Highest speed (km/h))
+RS-062-011,top_speed fact value,100 km/h (table of specifications),highest speed: 100 km/h (table of specifications),table cell text (Highest speed (km/h))
+RS-062-011,top_speed,100 km/h (table of specifications),highest speed: 100 km/h (table of specifications),column head is Highest speed
+RS-062-011,survivors_today fact exact_quote,only one has been scrapped as unrecoverable following a collision accident in 1990,"Of the 21 second-class sleepers procured through the ProjectⅠ, only one has been scrapped",fuller quote
+RS-062-011,what_it_pulled fact exact_quote,the No. 5 and No. 6 limited express trains were assigned to the Bangkok-Chiang Mai segment of the Northern Line.,"from March 1987, the No. 5 and No. 6 limited express trains were assigned to the Bangkok-Chiang Mai segment of the Northern Line.",quote carries the date
+RS-062-011,summary,Japan's aid loan paid for 21 of these 36-berth second-class sleeping cars for Thailand. From March 1987 the trains they were bought for ran between Bangkok and Chiang Mai.,"Thailand received 21 of these 36-berth second-class sleeping cars, against 24 planned. The No. 5 and No. 6 limited expresses ran between Bangkok and Chiang Mai from March 1987.",aid loan had no fact entry
+RS-062-012,name fact exact_quote,Second-class sleeping car with an air conditioner 36 cars Every car is new,ANS1001~1036,table wording was not continuous
+RS-062-012,kind fact exact_quote,Second-class sleeping car with an air conditioner 36 cars Every car is new,four Japanese railway car makers were subcontracted to manufacture a total of 36 cars.,table wording was not continuous
+RS-062-012,name fact,,"stainless steel, air-conditioned",supports name and summary
+RS-062-012,length fact exact_quote,"36 cars ANS1001~1036 23,170 2,810 3,765 12.0 120","23,170",table cell text (Total length (mm))
+RS-062-012,top_speed fact exact_quote,"36 cars ANS1001~1036 23,170 2,810 3,765 12.0 120",120,table cell text (Highest speed (km/h))
+RS-062-012,top_speed fact value,120 km/h (table of specifications),highest speed: 120 km/h (table of specifications),table cell text (Highest speed (km/h))
+RS-062-012,top_speed,120 km/h (table of specifications),highest speed: 120 km/h (table of specifications),column head is Highest speed
+RS-062-013,name fact exact_quote,"31 cars ANS1037~1067 23,170 2,810 3,765 12.0 120",ANS1037~1067,table cell text
+RS-062-013,kind fact exact_quote,"31 cars ANS1037~1067 23,170 2,810 3,765 12.0 120",the 31 cars that were procured entered commercial operation between February and March 1990.,literal sentence
+RS-062-013,name fact,,air-conditioned second-class sleeper,supports the name
+RS-062-013,length fact exact_quote,"31 cars ANS1037~1067 23,170 2,810 3,765 12.0 120","23,170",table cell text (Total length (mm))
+RS-062-013,top_speed fact exact_quote,"31 cars ANS1037~1067 23,170 2,810 3,765 12.0 120",120,table cell text (Highest speed (km/h))
+RS-062-013,top_speed fact value,120 km/h (table of specifications),highest speed: 120 km/h (table of specifications),table cell text (Highest speed (km/h))
+RS-062-013,top_speed,120 km/h (table of specifications),highest speed: 120 km/h (table of specifications),column head is Highest speed
+RS-062-013,last_built,1990 (delivery completed 31 January 1990),,"delivery date, not a build date"
+RS-062-014,country fact year,2015,,quote names the country
+RS-062-014,country fact exact_quote,One rake is in operation for the Ekspres Rakyat between JB Sentral and Butterworth via Sentral Kuala Lumpur.,Kereta Tanah Melayu (KTM) buatan PT Indutri Kereta Api (Persero) disambut baik oleh masyarakat Malaysia.,quote names the country
+RS-062-014,country fact english_translation,,The Kereta Tanah Melayu (KTM) trains made by PT Industri Kereta Api (Persero) were well received by the people of Malaysia.,quote names the country
+RS-062-014,railroad,,Kereta Tanah Melayu (KTM),named in the article body
+RS-062-014,what_it_pulled fact value,"Ekspres Rakyat, JB Sentral-Butterworth; six ASC and one buffet car per set","Ekspres Rakyat, JB Sentral-Butterworth",one value per quote
+RS-062-014,what_it_pulled fact,,six ASC and one buffet car per set,rake make-up needs its own quote
+RS-062-014,name fact,,launched on 5 July 2015,page gives two launch dates
+RS-062-014,summary,"INKA of Indonesia built these second-class seat coaches for Malaysia, launched on 6 July 2015. One set worked the Ekspres Rakyat between JB Sentral and Butterworth.",INKA of Indonesia built these second-class seat coaches for Malaysia; its page gives the launch as both 5 and 6 July 2015. One set worked the Ekspres Rakyat between JB Sentral and Butterworth.,page gives two launch dates
+RS-062-015,railroad fact value,Malaysian Railway (KTM),Malaysian Railway,KTM not named in source
+RS-062-015,railroad,Malaysian Railway (KTM),Malaysian Railway,KTM not named in source
+RS-062-016,kind fact exact_quote,A vessel carrying 10 new air-conditioned train carriages and spare parts,10 new air-conditioned train cars made in South Korea,full literal phrase
+RS-062-016,kind fact source_link,https://elevenmyanmar.com/node/153372,https://myanmarmix.com/en/node/2019,source of the new quote
+RS-062-016,country fact exact_quote,The remaining ordinary class train carriages will be built in Myitnge train carriage factory in Myanmar.,10 air-conditioned train carriages arrive in Myanmar,quote names the country directly
+RS-062-016,railroad fact source_link,https://myanmarmix.com/en/node/2019,https://elevenmyanmar.com/node/153372,quote names the railway
+RS-062-016,railroad fact exact_quote,up and running on the Mandalay-Myitkyina line.,Myanma Railways (MR) signed a contract agreement with the Dawonsys Company to buy 100 new modernized train carriages,quote names the railway
+RS-062-016,what_it_pulled fact value,planned for the Mandalay-Myitkyina line,planned for the Mandalay-Myitkyina line (Myanmar Mix),one of two reported lines
+RS-062-016,number_built fact,,first ten arrived 7 January 2020,supports the summary
+RS-062-016,maker fact,,contract signed 5 December 2018,supports the summary
+RS-062-016,what_it_pulled,planned for the Mandalay-Myitkyina line,planned for the Mandalay-Myitkyina line (Myanmar Mix) or the Yangon-Mandalay line (Eleven Myanmar),sources disagree
+RS-062-016,summary,"Dawonsys of South Korea was contracted in December 2018 for 100 carriages for Myanmar, 40 of them upper-class cars built in Korea. The first ten were shipped to Yangon and planned for the Mandalay-Myitkyina line.","Dawonsys of South Korea was contracted in December 2018 for 100 carriages for Myanmar, 40 of them upper-class cars built in Korea. The first ten reached Yangon in January 2020, and reports disagree on whether they were meant for the Mandalay-Myitkyina or the Yangon-Mandalay line.",sources disagree; arrival date printed
+RS-062-017,name (fact),,Korean presidential car (Registered Cultural Heritage No. 419),added from an opened page
+RS-062-018,name,United Nations Command commander's car (Registered Cultural Heritage No. 420),United Nations Command commander's car (Korea),No. 420 is not printed on the opened page
+RS-062-018,name (quote),국가등록문화재 주한 유엔군사령관 전용 객차 (駐韓 유엔軍司令官 專用 客車),국가등록문화유산 주한 유엔군사령관 전용 객차 (駐韓 유엔軍司令官 專用 客車),page wording
+RS-062-018,survivors_today,"1, owned by Korea Railroad (checked 2026-12-25)","1, at the railway museum in Uiwang, owned by Korea Railroad (checked 2026-12-25)",location is printed on the page
+RS-062-018,survivors_today (quote),한국철도공사,"경기도 의왕시 철도박물관로 142 (월암동, 철도박물관)",quote now shows the place
+RS-062-018,survivors_today (fact),,owned by Korea Railroad,added from an opened page
+RS-062-020,railroad,,Korean National Railroad (철도청),operator is named on the page
+RS-062-020,railroad (fact),,Korean National Railroad (철도청),added from an opened page
+RS-062-020,price_new,243.68 million won in total; special first-class car 22.5 million won; generator car 35.98 million won (1969),243.68 million won in total for the 11 cars; special first-class car 22.5 million won; first-class car 20 million won; generator car 35.98 million won (1969),made clear the total is the sum for the 11-car train; first-class price added
+RS-062-020,price_new (fact),,first-class car 20 million won,added from an opened page
+RS-062-020,first_built (fact),,1969 (date of the original article),added from an opened page
+RS-062-021,kind,passenger car (sleeping cars of a tourist train),passenger car,kind must be exact
+RS-062-021,railroad,,Korail,operator is named on the page
+RS-062-021,railroad (fact),,Korail,added from an opened page
+RS-062-021,what_it_pulled,rail cruises of one or more nights around South Korea,overnight tourist trips around South Korea,"""one or more nights"" was not in the quote"
+RS-062-021,what_it_pulled (quote),the nation's first tourist train with sleeping accommodations,is a domestic overnight tourist train equipped with sleeping accommodations and lounge spaces,quote that supports the value
+RS-062-021,survivors_today,in service: a full train of 18 cabins was reserved in November 2026 (article of 2026-11-09),in service: a full train of 18 cabins was reserved for a trip reported on 9 November 2026,"reservation date is not given, only the article date"
+RS-062-021,summary,"Haerang is a South Korean sleeping-car cruise train that began running in November 2008. One report says it carries up to 54 people, and a 2026 report counts 18 cabins in a train.","Haerang is a South Korean sleeping-car tourist train that Korail began running in November 2008. A newspaper said it carries up to 54 people, and a 2026 report counts 18 cabins in a train.",matched to facts
+RS-062-022,railroad,,Taiwan Railway Corp,operator is named on the page
+RS-062-022,railroad (fact),,Taiwan Railway Corp,added from an opened page
+RS-062-022,tags,one-off,,no source says only one was built
+RS-062-023,what_it_pulled (quote),是繼觀光號後的新一代優等客車代表,寬敞座椅加上視野良好的大窗，提供旅客全新等級的乘車體驗，是繼觀光號後的新一代優等客車代表,full clause; also supports seats and windows in the summary
+RS-062-023,summary,"The first Chu-Kuang Express cars came to Taiwan from Japan in 1970, with roomy seats and large windows. Car SP32865 is in the national railway museum's collection, repainted in its 1970 white and light blue.","Chu-Kuang Express cars came to Taiwan from Japan in 1970, with roomy seats and large windows. Car SP32865 is in the national railway museum's collection, repainted in its 1970 white and light blue.","""first"" not in a quote"
+RS-062-024,name,Taiwan Railway 40TP(K)32200 type coach (Indian-built),ICF-built coaches exported to Taiwan (1971-72),no source links the 113 coaches to the 40TP(K)32200 type
+RS-062-024,name (fact),trafficnews.jp quote on 40TP(K)32200,,"inference: page gives no maker, year or number"
+RS-062-024,name (fact),,ICF-built coaches exported to Taiwan (1971-72),added from an opened page
+RS-062-024,number_built (fact),,113 coaches exported to Taiwan by ICF,added from an opened page
+RS-062-024,maker (quote),EXPORT DETAILS  of  ICF,Integral Coach Factory - Perambur (I.C.F.),names the factory in full
+RS-062-024,other_names,40TP(K)32200;40TPK32200;藍皮普快車 (Indian-built),,belong to the unproven type match
+RS-062-024,summary,India's Integral Coach Factory exported 113 coaches of 1067 gauge to Taiwan in 1971-72. A Japanese rail magazine describes the Indian-made 40TP(K)32200 type in Taiwan as having automatic doors.,India's Integral Coach Factory exported 113 coaches of 1067 gauge to Taiwan in 1971-72. An Indian parliamentary paper puts their value at 398.96 lakh rupees.,type claim removed
+RS-062-025,first_built,2023 (completed; trials from March 2023),2023 (handed over after 2 years 9 months; trials planned from March 2023),page says trials will start; completion year is not stated outright
+RS-062-025,designer (quote),煜翔機械股份有限公司,委託煜翔機械股份有限公司設計車體,quote now shows the role
+RS-062-025,designer (fact),,好立設計顧問有限公司 (outside and interior),added from an opened page
+RS-062-025,name (fact),,Formosensis (福森號) cypress cars,added from an opened page
+RS-062-025,summary,"Six new cypress-clad cars named Formosensis were built for Taiwan's Alishan Forest Railway, with steel frames and home-grown cypress. They were finished after two years and nine months and began trials in March 2023.","Six new cypress cars named Formosensis were made for Taiwan's Alishan Forest Railway. They were handed over after two years and nine months, with trials planned from March 2023.",steel frame and timber origin had no fact; trials were only planned
+RS-062-026,kind,passenger car (dining cars and a kitchen car),passenger car,kind must be exact
+RS-062-027,country (quote),1911 third-class coach No. 302 - the oldest surviving piece of rolling stock in the region,"The Hong Kong Railway Museum (HKRM) is a railway museum in Tai Po, Hong Kong.",quote names Hong Kong
+RS-062-027,survivors_today (quote),There are seven historic coaches on the tracks for public viewing,1911 third-class coach No. 302 - the oldest surviving piece of rolling stock in the region,quote names No. 302
+RS-062-027,summary,"Third-class coach No. 302 dates from 1911. It stands on the tracks of the Hong Kong Railway Museum, and Wikipedia calls it ""the oldest surviving piece of rolling stock in the region"".","Third-class coach No. 302 dates from 1911. It is kept at the Hong Kong Railway Museum, and Wikipedia calls it ""the oldest surviving piece of rolling stock in the region"".",matched to facts
+RS-062-028,capacity (fact),,"Wikipedia: 112 seats first class car, 72 premium class car",added from an opened page
+RS-062-028,retired (fact),,then stored,added from an opened page
+RS-062-028,survivors_today,,"2 coaches shown at the ""Station Rail Voyage"" exhibition (page copy of 2026-09-04)",stated on the page
+RS-062-028,survivors_today (fact),,"2 coaches shown at the ""Station Rail Voyage"" exhibition (page copy of 2026-09-04)",added from an opened page
+RS-062-028,summary,"Kinki Sharyo built 12 double-deck coaches with stainless steel bodies for the Kowloon to Guangzhou KTT train, ordered by KCRC. Railway Gazette gave 74 and 112 seats for the two classes, while Wikipedia gives 72 and 112.","Kinki Sharyo built 12 double-deck coaches for the Kowloon to Guangzhou KTT train, ordered by KCRC. Railway Gazette gave 74 and 112 seats for the two classes, while Wikipedia gives 72 and 112.",stainless steel had no fact
+RS-062-029,name (quote),Ulaanbaatar Railway has awarded Transmashholding's Tver Carriage Works a contract,Ulaanbaatar Railway has awarded Transmashholding’s Tver Carriage Works a contract,apostrophe as printed
+RS-062-029,country (quote),Ulaanbaatar Railway has awarded Transmashholding's Tver Carriage Works a contract,Ulaanbaatar Railway has awarded Transmashholding’s Tver Carriage Works a contract,apostrophe as printed
+RS-062-029,railroad (quote),Ulaanbaatar Railway has awarded Transmashholding's Tver Carriage Works a contract,Ulaanbaatar Railway has awarded Transmashholding’s Tver Carriage Works a contract,apostrophe as printed
+RS-062-029,maker (quote),Ulaanbaatar Railway has awarded Transmashholding's Tver Carriage Works a contract,Ulaanbaatar Railway has awarded Transmashholding’s Tver Carriage Works a contract,apostrophe as printed
+RS-062-029,number_built (fact),,plus a staff car,added from an opened page
+RS-062-029,other_names,UBTZ;УБТЗ,,"names of the railway, not the coach"
+RS-062-029,summary,"Ulaanbaatar Railway ordered these compartment coaches from Tver Carriage Works, with 12 of second class and two of first class. They were to have stainless steel bodies, retention toilets and a speed of up to 160 km/h.","In 2014 Ulaanbaatar Railway ordered these compartment coaches from Tver Carriage Works, 12 of second class and two of first class, for speeds up to 160 km/h. The source reports the order and planned delivery only, so delivery is not confirmed.",unsourced details removed; order status made plain
+RS-062-027,other_names,KCR third-class coach No. 302;九廣鐵路 302號三等客車,,railway (KCR) not named on any opened page
