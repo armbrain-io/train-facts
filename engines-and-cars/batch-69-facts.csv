@@ -1,0 +1,566 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-069-001,name,SJ class B,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive B 1429,
+RS-069-001,kind,steam,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive B 1429,
+RS-069-001,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,until the end of steam operations in Sweden,
+RS-069-001,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,part of a series of 96 locomotives that SJ purchased over the years,
+RS-069-001,maker,Motala Verkstad; NOHAB; Vagn och Maskinfabriken Falun,,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,"96 locomotives were built for SJ by Motala Verkstad, NOHAB and Vagn och Maskinfabriken Falun between 1909 and 1919",
+RS-069-001,first_built,1909,,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,"was a type of steam locomotive for mixed traffic, introduced in 1909.",
+RS-069-001,last_built,1944 (SJ engines: 1919),,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,"1909–1919, 1943–1944",
+RS-069-001,number_built,96 for SJ,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,part of a series of 96 locomotives that SJ purchased over the years,
+RS-069-001,number_built,3 more later for a private railway (99 in all),,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,three more were built later for a private railway company.,
+RS-069-001,wheel_arrangement,4-6-0,,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,4-6-0,
+RS-069-001,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-069-001,length,"19.5 metres (B 1429, four-axle tender)",metres,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,19.5 metres,
+RS-069-001,length,"17.6 metres (B 1108, three-axle tender)",metres,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1108,museum,17.6 metres (C-tender),
+RS-069-001,weight,117 tonnes (B 1429),tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,117 tonnes,
+RS-069-001,weight,"104 tonnes (B 1108, three-axle tender)",tonnes,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1108,museum,104 tonnes,
+RS-069-001,weight,70.2 tonnes engine only,tonnes,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,70.2 tonnes (69.1 long tons; 77.4 short tons),
+RS-069-001,power,"about 1,180 hp",hp,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,"9.6 tonnes or about 1,180 hp",
+RS-069-001,pulling_force,9.6 tonnes,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,"9.6 tonnes or about 1,180 hp",
+RS-069-001,top_speed,"service (maximum permitted): 90 km/h forward, 60 km/h reverse (B 1429)",km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,90 km/h forward and 60 km/h reverse,
+RS-069-001,fuel_or_current,coal; fuel oil,,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,Coal; Fuel oil;,
+RS-069-001,capacity,coal 6.0 tonnes,tonnes,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,6.0 tonnes (5.9 long tons; 6.6 short tons),
+RS-069-001,capacity,water 20.0 m3,m3,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,"20.0 m^{3} (4,400 imp gal; 5,300 US gal)",
+RS-069-001,what_it_pulled,heavy express trains and fast freight trains,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,was intended for use in heavy express trains and fast freight trains,
+RS-069-001,retired,late 1960s,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/b-1429,museum,They were taken out of service in the late 1960s.,
+RS-069-001,survivors_today,38 allocated to museums and heritage groups (page as retrieved 2026-12-21),,,https://en.wikipedia.org/wiki/SJ_B,Wikipedia,38 locomotives were allocated to the Swedish Railway Museum and various heritage railways and preservation societies,
+RS-069-002,name,SJ class F,,,https://digitaltmuseum.org/021027847621/None,museum,SJ lät tillverka 11 stora snälltågslok av litt F mellan 1914-1916.,SJ had 11 large express locomotives of class F made between 1914 and 1916.
+RS-069-002,kind,steam,,,https://digitaltmuseum.org/021027847621/None,museum,längsta och tyngsta ånglok genom tiderna,longest and heaviest steam locomotives of all time
+RS-069-002,country,Sweden,,,https://digitaltmuseum.org/021027847621/None,museum,snabba och tunga snäll- och expresståg på Stockholm-Malmö,fast and heavy express trains on Stockholm-Malmö
+RS-069-002,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://digitaltmuseum.org/021027847621/None,museum,SJ lät tillverka 11 stora snälltågslok av litt F mellan 1914-1916.,SJ had 11 large express locomotives of class F made between 1914 and 1916.
+RS-069-002,maker,"NOHAB, Trollhättan",,,https://digitaltmuseum.org/021027847621/None,museum,tillverkare var NOHAB i Trollhättan.,the maker was NOHAB in Trollhättan.
+RS-069-002,first_built,1914,,,https://digitaltmuseum.org/021027847621/None,museum,SJ lät tillverka 11 stora snälltågslok av litt F mellan 1914-1916.,
+RS-069-002,last_built,1916,,,https://digitaltmuseum.org/021027847621/None,museum,SJ lät tillverka 11 stora snälltågslok av litt F mellan 1914-1916.,
+RS-069-002,number_built,11 (for SJ),,,https://digitaltmuseum.org/021027847621/None,museum,SJ lät tillverka 11 stora snälltågslok av litt F mellan 1914-1916.,
+RS-069-002,wheel_arrangement,4-6-2,,,https://digitaltmuseum.org/021027847621/None,museum,"löpboggi fram, tre drivaxlar och löphjul under hytten","leading bogie, three driving axles and carrying wheels under the cab"
+RS-069-002,length,"21,3 m",m,,https://digitaltmuseum.org/021027847621/None,museum,"Längd: 21,3 m",Length: 21.3 m
+RS-069-002,weight,142 ton,ton,,https://digitaltmuseum.org/021027847621/None,museum,Vikt: 142 ton,Weight: 142 tonnes
+RS-069-002,power,1550 hk,hk,,https://digitaltmuseum.org/021027847621/None,museum,Effekt: 1550 hk,"Power: 1,550 hp"
+RS-069-002,top_speed,"service (maximum permitted): 90 km/h forward, 60 km/h reverse",km/h,,https://digitaltmuseum.org/021027847621/None,museum,Högsta tillåtna hastighet: 90 km/h framåt och 60 km/h bakåt,Maximum permitted speed: 90 km/h forward and 60 km/h backward
+RS-069-002,fuel_or_current,coal,,,https://digitaltmuseum.org/021027847621/None,museum,"Kolförråd: 6,5 ton",Coal capacity: 6.5 tonnes
+RS-069-002,capacity,"coal 6,5 ton",ton,,https://digitaltmuseum.org/021027847621/None,museum,"Kolförråd: 6,5 ton",Coal capacity: 6.5 tonnes
+RS-069-002,capacity,water 25 kbm,kbm,,https://digitaltmuseum.org/021027847621/None,museum,Vattenförråd: 25 kbm,Water capacity: 25 cubic metres
+RS-069-002,what_it_pulled,fast and heavy express trains between Stockholm and Malmö,,,https://digitaltmuseum.org/021027847621/None,museum,snabba och tunga snäll- och expresståg på Stockholm-Malmö,fast and heavy express trains on Stockholm-Malmö
+RS-069-002,retired,"1937 (from SJ, sold to DSB in Denmark)",,,https://digitaltmuseum.org/021027847621/None,museum,innan de såldes till DSB i Danmark 1937.,before they were sold to DSB in Denmark in 1937.
+RS-069-002,survivors_today,F 1200 in the Swedish Railway Museum collection (page as retrieved 2026-12-24),,,https://digitaltmuseum.org/021027847621/None,museum,F 1200 som kom tillbaka 1963 i utbyte mot ett R-lok.,"F 1200, which came back in 1963 in exchange for an R locomotive."
+RS-069-003,name,SJ class E10,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,SJ ordered ten model E10 locomotives,
+RS-069-003,kind,steam,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive E10 1746,
+RS-069-003,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,was used in freight traffic mainly on the Inland Line (Inlandsbanan),
+RS-069-003,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,SJ ordered ten model E10 locomotives,
+RS-069-003,maker,"Nydqvist & Holm AB, Trollhättan (engine); Vagn och Maskinfabriken, Falun (tender)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,"Locomotive by Nydqvist & Holm AB in Trollhättan, 1947; tender by Vagn och Maskinfabriken in Falun, 1946",
+RS-069-003,first_built,1947,,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,Ten locomotives were built in 1947 as a slightly modified version of the older E9 class.,
+RS-069-003,last_built,1947,,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,Ten locomotives were built in 1947 as a slightly modified version of the older E9 class.,
+RS-069-003,number_built,10 (whole class),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,SJ ordered ten model E10 locomotives,
+RS-069-003,wheel_arrangement,4-8-0,,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,4-8-0,
+RS-069-003,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-069-003,length,18.1 metres,metres,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,18.1 metres,
+RS-069-003,weight,116.2 tonnes total,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,116.2 tonnes,
+RS-069-003,weight,74.2 tonnes engine only,tonnes,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,74.2 tonnes (73.0 long tons; 81.8 short tons),
+RS-069-003,power,"about 1,350 hp",hp,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,"12.1 tonnes or about 1,350 hp",
+RS-069-003,pulling_force,12.1 tonnes,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,"12.1 tonnes or about 1,350 hp",
+RS-069-003,top_speed,"service (maximum permitted): 70 km/h forward, 40 km/h reverse",km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,70 km/h forward and 40 km/h reverse,
+RS-069-003,fuel_or_current,oil (converted in the 1950s),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,"The locomotive has three cylinders, four axles and oil firing.",
+RS-069-003,what_it_pulled,heavy freight trains on lines with low axle load,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,was built for heavy freight trains on tracks with low axle load.,
+RS-069-003,known_faults,oil firing not very successful; fires damaged some engines,,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,"They were converted to oil firing in the 1950s, but this was not very successful",
+RS-069-003,known_faults,fires linked to oil firing,,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,some locomotives were damaged in fires related to it.,
+RS-069-003,retired,to the strategic reserve in the 1960s; four withdrawn in 1973,,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,The E10 class was allocated to the strategic reserve in the 1960s.,
+RS-069-003,retired,1973 (four engines),,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,four of the machines were withdrawn in 1973 and scrapped thereafter.,
+RS-069-003,survivors_today,E10 1746 is a museum locomotive of the Swedish Railway Museum (page opened 2026-12-25),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/e10-1746,museum,It eventually became a museum locomotive.,
+RS-069-003,survivors_today,"five preserved, per Wikipedia (as retrieved 2026-12-21)",,,https://en.wikipedia.org/wiki/SJ_E10,Wikipedia,five of them have been preserved.,
+RS-069-004,name,SJ class S1,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive S1 1923,
+RS-069-004,kind,steam,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive S1 1923,
+RS-069-004,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,"S1 locomotives were used, for example, on the Ystad Line (Ystadbanan),",
+RS-069-004,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,SJ purchased 20 of this model.,
+RS-069-004,maker,Nydqvist & Holm AB (No. 1923),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,"Nydqvist & Holm AB, 1952",
+RS-069-004,first_built,No. 1923 built 1952 (class start date not found),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,"Nydqvist & Holm AB, 1952",
+RS-069-004,number_built,20 (bought by SJ),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,SJ purchased 20 of this model.,
+RS-069-004,length,14 metres,metres,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,14 metres,
+RS-069-004,weight,78.2 tonnes,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,78.2 tonnes,
+RS-069-004,power,about 830 hp,hp,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,8.1 tonnes or about 830 hp,
+RS-069-004,pulling_force,8.1 tonnes,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,8.1 tonnes or about 830 hp,
+RS-069-004,top_speed,service (maximum permitted): 80 km/h forward and reverse,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,80 km/h forward and in reverse,
+RS-069-004,what_it_pulled,passenger and freight trains,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,The locomotive is intended for both passenger and freight traffic,
+RS-069-004,retired,No. 1923: last train 1966,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,pulled its last train between Sveg and Hede in 1966.,
+RS-069-004,survivors_today,No. 1923 at the Swedish Railway Museum (page opened 2026-12-25),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/s1-1923,museum,It then became a museum locomotive and was parked next to the station in Sveg for many years.,
+RS-069-005,name,SJ class N,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive N 576,
+RS-069-005,kind,steam,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive N 576,
+RS-069-005,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,designed for heavy shunting and pushing on the Iron Ore Line (Malmbanan),
+RS-069-005,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,They met SJ's expectations and a total of 64 locomotives of this model were purchased.,
+RS-069-005,maker,Motala Verkstad (No. 576),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,"Motala Verkstad, 1900",
+RS-069-005,first_built,No. 576 built 1900 (class start date not found),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,"Motala Verkstad, 1900",
+RS-069-005,number_built,64 (whole class),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,a total of 64 locomotives of this model were purchased,
+RS-069-005,length,9.9 metres,metres,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,9.9 metres,
+RS-069-005,weight,56.4 tonnes,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,56.4 tonnes,
+RS-069-005,power,about 560 hp,hp,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,9 tonnes or about 560 hp,
+RS-069-005,pulling_force,9 tonnes,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,9 tonnes or about 560 hp,
+RS-069-005,top_speed,service (maximum permitted): 45 km/h,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,45 km/h,
+RS-069-005,what_it_pulled,heavy shunting; pushing ore trains,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,designed for heavy shunting and pushing on the Iron Ore Line (Malmbanan),
+RS-069-005,retired,No. 576: 1970,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,shunted in Borås when it was retired as late as 1970,
+RS-069-005,survivors_today,N 576 at the Swedish Railway Museum (page opened 2026-12-25),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/n-576,museum,The N 576 was taken over by the Swedish Railway Museum in the 1970s.,
+RS-069-006,name,"SJ class K (Ka, Kd)",,,https://digitaltmuseum.org/021027846604/anglok,museum,"Ånglok för godståg, SJ Kd nr 390.","Steam locomotive for freight trains, SJ Kd No. 390."
+RS-069-006,kind,steam,,,https://digitaltmuseum.org/021027846604/anglok,museum,"Ånglok för godståg, SJ Kd nr 390.","Steam locomotive for freight trains, SJ Kd No. 390."
+RS-069-006,country,Sweden,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,on most of SJ’s lines at the time,
+RS-069-006,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,on most of SJ’s lines at the time,
+RS-069-006,maker,"Nydqvist & Holm (Nohab), Trollhättan (No. 390)",,,https://digitaltmuseum.org/021027846604/anglok,museum,"Tillverkare: Nohab, Trollhättan","Maker: Nohab, Trollhättan"
+RS-069-006,maker,"Vagn & Maskinfabriken, Falun (No. 692)",,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,built back in 1901 at Vagn & Maskinfabriken in Falun,
+RS-069-006,first_built,No. 390 in use from 1890 (class start date not found),,,https://digitaltmuseum.org/021027846604/anglok,museum,Användning: 1890 - 1911,Use: 1890 - 1911
+RS-069-006,number_built,139 (whole class),,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,a total of 139 locomotives of this model were built,
+RS-069-006,length,14100.0 mm (Kd 390 with tender),mm,,https://digitaltmuseum.org/021027846604/anglok,museum,14100.0 mm,
+RS-069-006,length,"14.6 metres (Ka 692, later three-axle tender)",metres,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,14.6 metres,
+RS-069-006,weight,54 ton in working order (Kd 390),ton,,https://digitaltmuseum.org/021027846604/anglok,museum,Vikt i tjänst: 54 ton,Weight in service: 54 tonnes
+RS-069-006,weight,70 tonnes (Ka 692),tonnes,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,70 tonnes,
+RS-069-006,pulling_force,"5,9 Mp",Mp,,https://digitaltmuseum.org/021027846604/anglok,museum,"Dragkraft: 5,9 Mp",Tractive effort: 5.9 Mp (tonnes-force)
+RS-069-006,top_speed,service (maximum permitted): 60 km/h,km/h,,https://digitaltmuseum.org/021027846604/anglok,museum,Största tillåtna hastighet: 60 km/h,Maximum permitted speed: 60 km/h
+RS-069-006,top_speed,40 km/h in reverse (Ka 692),km/h,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,60 km/h forward and 40 km/h reverse,
+RS-069-006,what_it_pulled,freight trains,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,built to pull freight trains,
+RS-069-006,retired,No. 390: 1929,,,https://digitaltmuseum.org/021027846604/anglok,museum,slopades 1929,withdrawn 1929
+RS-069-006,survivors_today,Ka 692 with the Swedish Railway Museum (stored copy opened 2026-12-25),,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2/ka-692,museum,was taken over by the Swedish Railway Museum in 2000,
+RS-069-006,survivors_today,Kd 390 in the same collection (page as retrieved 2026-11-14),,,https://digitaltmuseum.org/021027846604/anglok,museum,"Ånglok för godståg, SJ Kd nr 390.","Steam locomotive for freight trains, SJ Kd No. 390."
+RS-069-007,name,SJ classes Ta and Tb,,,https://digitaltmuseum.se/021027846616/anglok,museum,Det byggdes 53 Ta och 48 Tb mellan 1899 och 1908.,53 Ta and 48 Tb were built between 1899 and 1908.
+RS-069-007,kind,steam,,,https://digitaltmuseum.se/021027846616/anglok,museum,Ånglok,Steam locomotive
+RS-069-007,country,Sweden,,,https://digitaltmuseum.se/021027846616/anglok,museum,användes i persontåg och godståg på stambanorna i södra Sverige,used in passenger and freight trains on the main lines in southern Sweden
+RS-069-007,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://digitaltmuseum.se/021027846616/anglok,museum,användes i persontåg och godståg på stambanorna i södra Sverige,used in passenger and freight trains on the main lines in southern Sweden
+RS-069-007,maker,"NOHAB, Trollhättan (Tb 864)",,,https://digitaltmuseum.se/021027846616/anglok,museum,Museets Tb 864 är tillverkat av NOHAB i Trollhättan,The museum's Tb 864 was made by NOHAB in Trollhättan
+RS-069-007,first_built,1899,,,https://digitaltmuseum.se/021027846616/anglok,museum,Det byggdes 53 Ta och 48 Tb mellan 1899 och 1908.,
+RS-069-007,last_built,1908,,,https://digitaltmuseum.se/021027846616/anglok,museum,Det byggdes 53 Ta och 48 Tb mellan 1899 och 1908.,
+RS-069-007,number_built,101 (53 Ta and 48 Tb),,,https://digitaltmuseum.se/021027846616/anglok,museum,Det byggdes 53 Ta och 48 Tb mellan 1899 och 1908.,
+RS-069-007,length,16405.0 mm (Tb 864 with tender),mm,,https://digitaltmuseum.se/021027846616/anglok,museum,16405.0 mm,
+RS-069-007,weight,91.7 ton (Tb 864),ton,,https://digitaltmuseum.se/021027846616/anglok,museum,91.7 ton,
+RS-069-007,fuel_or_current,"peat powder (Tb 864, converted during the First World War trials)",,,https://digitaltmuseum.se/021027846616/anglok,museum,ombyggt för torvpulvereldning,converted for peat-powder firing
+RS-069-007,what_it_pulled,passenger and freight trains on the main lines of southern Sweden,,,https://digitaltmuseum.se/021027846616/anglok,museum,användes i persontåg och godståg på stambanorna i södra Sverige,
+RS-069-007,retired,Tb 864: 1932,,,https://digitaltmuseum.se/021027846616/anglok,museum,Det slopades 1932,It was withdrawn in 1932
+RS-069-007,survivors_today,Tb 864 in the Swedish Railway Museum collection (page opened 2026-12-25),,,https://digitaltmuseum.se/021027846616/anglok,museum,Museets Tb 864 är tillverkat av NOHAB i Trollhättan,
+RS-069-008,name,Bergslagernas Järnvägar class H3 (later SJ A6),,,https://digitaltmuseum.se/021027847500/anglok,museum,Bergslagernas Järnvägar (BJ) H3 nr 84 (1916-1948),
+RS-069-008,kind,steam,,,https://digitaltmuseum.se/021027847500/anglok,museum,Ångloket användes för snälltåg vid Bergslagsbanan,The steam locomotive was used for express trains on the Bergslag railway
+RS-069-008,country,Sweden,,,https://digitaltmuseum.se/021027847500/anglok,museum,tillverkades i 32 exemplar för flera privatbanor,made in 32 copies for several private railways
+RS-069-008,railroad,Bergslagernas Järnvägar (BJ),,,https://digitaltmuseum.se/021027847500/anglok,museum,Bergslagernas Järnvägar (BJ) H3 nr 84 (1916-1948),
+RS-069-008,maker,"Vagn & Maskinfabriken, Falun (No. 84)",,,https://digitaltmuseum.se/021027847500/anglok,museum,"Tillverkad vid Vagn & Maskinfabriken, Falun, 1916.","Made at Vagn & Maskinfabriken, Falun, 1916."
+RS-069-008,first_built,No. 84 built 1916 (type start date not found),,,https://digitaltmuseum.se/021027847500/anglok,museum,"Tillverkad vid Vagn & Maskinfabriken, Falun, 1916.","Made at Vagn & Maskinfabriken, Falun, 1916."
+RS-069-008,number_built,32 (for several private railways),,,https://digitaltmuseum.se/021027847500/anglok,museum,tillverkades i 32 exemplar för flera privatbanor,made in 32 copies for several private railways
+RS-069-008,length,17400.0 mm,mm,,https://digitaltmuseum.se/021027847500/anglok,museum,17400.0 mm,
+RS-069-008,what_it_pulled,express trains on the Bergslag railway,,,https://digitaltmuseum.se/021027847500/anglok,museum,Ångloket användes för snälltåg vid Bergslagsbanan,The steam locomotive was used for express trains on the Bergslag railway
+RS-069-008,retired,"No. 84: in traffic to 1959, struck off 1973",,,https://digitaltmuseum.se/021027847500/anglok,museum,"Detta lok gick i trafik till 1959, men slopades först 1973",This engine ran in traffic until 1959 but was not struck off until 1973
+RS-069-008,survivors_today,No. 84 (SJ A6 1793) in the Swedish Railway Museum collection (page opened 2026-12-25),,,https://digitaltmuseum.se/021027847500/anglok,museum,Statens Järnvägar (SJ) A6 nr 1793 (1948-1973),
+RS-069-009,name,SJ class G (later Gc),,,https://digitaltmuseum.org/021027846596/anglok,museum,Sedan staten övertagit och färdigställt Malmbanan mellan Gällivare och Luleå 1888 användes G-loken här.,"After the state took over and finished the ore line between Gällivare and Luleå in 1888, the G engines were used here."
+RS-069-009,kind,steam,,,https://digitaltmuseum.org/021027846596/anglok,museum,"Ånglok för godståg, senare växellok för malmtåg.","Steam locomotive for freight trains, later a shunter for ore trains."
+RS-069-009,country,Sweden,,,https://digitaltmuseum.org/021027846596/anglok,museum,Sedan staten övertagit och färdigställt Malmbanan mellan Gällivare och Luleå 1888 användes G-loken här.,
+RS-069-009,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://digitaltmuseum.org/021027846596/anglok,museum,Firman byggde även godstågslok och ”Jernsida” är av en andra förbättrad typ för statsbanorna.,"The firm also built freight engines, and 'Jernsida' is of a second, improved type for the state railways."
+RS-069-009,maker,"Beyer, Peacock & Co, Manchester",,,https://digitaltmuseum.org/021027846596/anglok,museum,"BEYER, PEACOCK & Co MANCHESTER. 1867.",
+RS-069-009,first_built,No. 93 built 1867 (class start date not found),,,https://digitaltmuseum.org/021027846596/anglok,museum,"BEYER, PEACOCK & Co MANCHESTER. 1867.",
+RS-069-009,number_built,51 (whole class),,,https://digitaltmuseum.org/021027846596/anglok,museum,Tillverkat antal: 51,Number made: 51
+RS-069-009,length,13458.0 mm,mm,,https://digitaltmuseum.org/021027846596/anglok,museum,13458.0 mm,
+RS-069-009,pulling_force,"4,8 Mp",Mp,,https://digitaltmuseum.org/021027846596/anglok,museum,"Dragkraft: 4,8 Mp",Tractive effort: 4.8 Mp (tonnes-force)
+RS-069-009,top_speed,service (maximum permitted): 60 km/h,km/h,,https://digitaltmuseum.org/021027846596/anglok,museum,Största tillåtna hastighet: 60 km/h,Maximum permitted speed: 60 km/h
+RS-069-009,what_it_pulled,freight trains; later shunting ore trains,,,https://digitaltmuseum.org/021027846596/anglok,museum,"Ånglok för godståg, senare växellok för malmtåg.",
+RS-069-009,retired,No. 93 used until 1937,,,https://digitaltmuseum.org/021027846596/anglok,museum,Användning: 1875 - 1937,Use: 1875 - 1937
+RS-069-009,survivors_today,No. 93 Jernsida in the Swedish Railway Museum collection (page as retrieved 2026-11-14),,,https://digitaltmuseum.org/021027846596/anglok,museum,Båda sparades för Järnvägsmuseum,Both were saved for the Railway Museum
+RS-069-010,name,Uddevalla-Vänersborg-Herrljunga Järnväg No. 1 Trollhättan,,,https://digitaltmuseum.org/021027846605/anglok,museum,Loket Trollhättan är det första lok som byggdes hos de kända lokomotivverkstäderna Nydqvist & Holm,The engine Trollhättan is the first locomotive built at the well-known locomotive works Nydqvist & Holm
+RS-069-010,kind,steam,,,https://digitaltmuseum.org/021027846605/anglok,museum,Ångloket användes för blandade tåg vid smalspårig privatbana.,The steam locomotive was used for mixed trains on a narrow-gauge private railway.
+RS-069-010,country,Sweden,,,https://digitaltmuseum.org/021027846605/anglok,museum,"tillverkades för Uddevalla-Vänersborg-Herrljunga Järnväg, UWHJ.","made for the Uddevalla-Vänersborg-Herrljunga railway, UWHJ."
+RS-069-010,railroad,Uddevalla-Vänersborg-Herrljunga Järnväg (UWHJ),,,https://digitaltmuseum.org/021027846605/anglok,museum,"tillverkades för Uddevalla-Vänersborg-Herrljunga Järnväg, UWHJ.","made for the Uddevalla-Vänersborg-Herrljunga railway, UWHJ."
+RS-069-010,maker,"Nydqvist & Holm, Trollhättan",,,https://digitaltmuseum.org/021027846605/anglok,museum,Loket Trollhättan är det första lok som byggdes hos de kända lokomotivverkstäderna Nydqvist & Holm,
+RS-069-010,first_built,1865,,,https://digitaltmuseum.org/021027846605/anglok,museum,Produktion: 1865,Production: 1865
+RS-069-010,track_gauge,1219 mm,mm,,https://digitaltmuseum.org/021027846605/anglok,museum,Spårvidd 1219 mm,Track gauge 1219 mm
+RS-069-010,length,6950.0 mm,mm,,https://digitaltmuseum.org/021027846605/anglok,museum,6950.0 mm,
+RS-069-010,what_it_pulled,mixed trains,,,https://digitaltmuseum.org/021027846605/anglok,museum,Ångloket användes för blandade tåg vid smalspårig privatbana.,The steam locomotive was used for mixed trains on a narrow-gauge private railway.
+RS-069-010,retired,1890,,,https://digitaltmuseum.org/021027846605/anglok,museum,Loket togs ur trafik 1890 och är Sveriges första museilok.,The engine was taken out of traffic in 1890 and is Sweden's first museum locomotive.
+RS-069-010,why_replaced,the line was widened,,,https://digitaltmuseum.org/021027846605/anglok,museum,När banan breddades återköptes loket av tillverkaren för 3.500:-.,"When the line was widened, the maker bought the engine back for 3,500 kronor."
+RS-069-010,survivors_today,"Preserved in the Swedish Railway Museum collection, not run since withdrawal (page as retrieved 2026-12-07)",,,https://digitaltmuseum.org/021027846605/anglok,museum,Det är i samma skick som vid avställningen1899 och har inte körts sedan dess.,It is in the same condition as when it was set aside in 1899 and has not run since.
+RS-069-011,name,Bergslagernas Järnvägar class A/C/C3 (SJ C7),,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,their locomotive model A/C/C3 from 1901 was a fast train engine,
+RS-069-011,kind,steam,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives2,museum,Steam locomotive C7 1774,
+RS-069-011,country,Sweden,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,Bergslagarnes Järnvägar (BJ) from Falun to Gothenburg was the largest company,
+RS-069-011,railroad,Bergslagernas Järnvägar (BJ),,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,Bergslagarnes Järnvägar (BJ) from Falun to Gothenburg was the largest company,
+RS-069-011,maker,"Nydqvist & Holm, Trollhättan (No. 51)",,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,"Nydqvist & Holm, Trollhättan, 1904",
+RS-069-011,first_built,1901,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,their locomotive model A/C/C3 from 1901 was a fast train engine,
+RS-069-011,length,14.5 metres,metres,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,14.5 metres,
+RS-069-011,weight,61.9 tonnes,tonnes,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,61.9 tonnes,
+RS-069-011,power,about 650 hp,hp,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,5.7 tonnes or about 650 hp,
+RS-069-011,pulling_force,5.7 tonnes,tonnes,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,5.7 tonnes or about 650 hp,
+RS-069-011,top_speed,service (maximum permitted): 90 km/h,km/h,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,90 km/h,
+RS-069-011,what_it_pulled,light and fast trains,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,a fast train engine for light and fast trains,
+RS-069-011,what_it_pulled,later passenger trains and banking between Eksjö and Nässjö,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,used in passenger trains and also for pushing heavy trains on inclines from Eksjö to Nässjö,
+RS-069-011,retired,No. 51 (C7 1774): 1953,,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,It was taken out of service as early as 1953,
+RS-069-011,survivors_today,C7 1774 restored to running condition (stored copy opened 2026-12-25),,,https://jarnvagsmuseet.se/en/explore/our-trains/steam-locomotives/c7-1774,museum,has been restored to running condition by the Friends of Swedish Railway Museum association,
+RS-069-012,name,NSB type 49 Dovregubben,,,https://digitaltmuseum.org/011012933620/modell-av-nsb-damplokomotiv-type-49b-lok-nr-465-med-sakalt-booster-pa-lopeboggien,museum,Dette er av de såkalte Dovregubbene.,This is one of the so-called Dovregubber.
+RS-069-012,kind,steam,,,https://jernbanemuseet.no/wp-content/uploads/2022/01/Jernbane-i-fjell-og-sno-1.pdf,museum,Damplokomotiv type 49a med sørgående hurtigtog ved Kongsvoll på Dovrebanen i 1935.,Steam locomotive type 49a with a southbound express at Kongsvoll on the Dovre line in 1935.
+RS-069-012,country,Norway,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,It is the largest type of steam locomotive in the history of the Norwegian State Railways,
+RS-069-012,railroad,"Norges Statsbaner (NSB, Norwegian State Railways)",,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,It is the largest type of steam locomotive in the history of the Norwegian State Railways,
+RS-069-012,maker,Thune and Hamar; Krupp,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,"Hamar & Thune (3), Krupp, (2) Thune (2)",
+RS-069-012,designer,NSB engineers with Thunes Mekaniske Verksted,,,https://jernbanemuseet.no/wp-content/uploads/2022/01/Jernbane-i-fjell-og-sno-1.pdf,museum,Konstruksjonsarbeidet var et samarbeid mellom ingeniører i NSB og ved Thunes Mekaniske Verksted,The design work was a joint effort by engineers at NSB and at Thunes Mekaniske Verksted
+RS-069-012,first_built,1935,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,1935–1941,
+RS-069-012,last_built,1941,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,1935–1941,
+RS-069-012,number_built,7 (whole type),,,https://tidsskrift.dk/jernbanehistorie/article/download/26909/23665/62117,engineering journal,Ved krigens slutning stod NSB så med kun syv leverede lokomotiver af type 49,At the end of the war NSB had only seven delivered locomotives of type 49
+RS-069-012,wheel_arrangement,2-8-4,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,2-8-4,
+RS-069-012,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-069-012,length,"22.0 m (49a, 49b)",m,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,22.0 m (72 ft 2+1⁄8 in),
+RS-069-012,length,22.3 m (49c),m,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,22.3 m (73 ft 2 in),
+RS-069-012,weight,engine only: 87.2 t (49a),t,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,87.2 t (85.8 long tons; 96.1 short tons),
+RS-069-012,weight,92.7 t (49b),t,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,92.7 t (91.2 long tons; 102.2 short tons),
+RS-069-012,weight,88.6 t (49c),t,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,88.6 t (87.2 long tons; 97.7 short tons),
+RS-069-012,power,design: about 2400 hp,hestekræfter,,https://tidsskrift.dk/jernbanehistorie/article/download/26909/23665/62117,engineering journal,effekten svarede til ca. 2400 hestekræfter,"the output corresponded to about 2,400 horsepower"
+RS-069-012,power,"2,600 bhp (Wikipedia)",bhp,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,"2,600 bhp (1,900 kW)",
+RS-069-012,top_speed,service: 90 km/h,km/t,,https://jernbanemuseet.no/wp-content/uploads/2022/01/Jernbane-i-fjell-og-sno-1.pdf,museum,farten var 90 km/t.,the speed was 90 km/h.
+RS-069-012,top_speed,design: at least 60 km/h with the target train on the climbs,km/t,,https://tidsskrift.dk/jernbanehistorie/article/download/26909/23665/62117,engineering journal,med en hastighed på mindst 60 km/t,with a speed of at least 60 km/h
+RS-069-012,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,Coal,
+RS-069-012,capacity,coal 8.4 t,t,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,8.4 t (8.3 long tons; 9.3 short tons),
+RS-069-012,capacity,water 27.2 t,t,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,27.2 t (26.8 long tons; 30.0 short tons),
+RS-069-012,what_it_pulled,heavy trains and expresses on the Dovre line,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,used to pull heavy trains on the Dovre Line,
+RS-069-012,known_faults,the first three had very many defects and early troubles,,,https://tidsskrift.dk/jernbanehistorie/article/download/26909/23665/62117,engineering journal,De tre første lokomotiver led af en meget stor mængde fejl og børnesygdomme,The first three locomotives suffered from a very large number of defects and teething troubles
+RS-069-012,retired,"1957, written off 1958",,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,"The engines were retired from service during 1957, stored and finally written off on December 16, 1958,",
+RS-069-012,why_replaced,diesel traction on the Dovre line,,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,due to dieselization of the Dovre Line.,
+RS-069-012,survivors_today,"No. 470 at the Norwegian Railway Museum, Hamar (page as retrieved 2026-12-21)",,,https://en.wikipedia.org/wiki/NSB_Class_49,Wikipedia,Engine no. 470 is on display at the Norwegian Railway Museum in Hamar.,
+RS-069-012,survivors_today,No. 470 (journal review),,,https://tidsskrift.dk/jernbanehistorie/article/download/26909/23665/62117,engineering journal,den tyskbyggede nr. 470,the German-built No. 470
+RS-069-013,name,NSB type 21,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,The Type 21 became the last steam locomotive type used by NSB for ordinary train operation.,
+RS-069-013,kind,steam,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,The Type 21 became the last steam locomotive type used by NSB for ordinary train operation.,
+RS-069-013,country,Norway,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,Norwegian State Railways,
+RS-069-013,railroad,"Norges Statsbaner (NSB, Norwegian State Railways)",,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,Norwegian State Railways,
+RS-069-013,maker,Thune; Hamar Jernstøberi; NOHAB,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"NOHAB, Hamar, Thune",
+RS-069-013,first_built,1904,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"The first five locomotives No. 174-178 were ordered in 1902 from Thune, and delivered in July 1904.",
+RS-069-013,last_built,1919,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,A total of 14 locomotives of type 21b were delivered between 1908 and 1919.,
+RS-069-013,number_built,42 (whole type),,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,42,
+RS-069-013,wheel_arrangement,2-6-0,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,2-6-0,
+RS-069-013,track_gauge,"1,435 mm",ft in,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"4 ft 8+1⁄2 in (1,435 mm) standard gauge",
+RS-069-013,track_gauge,1.435,m,,https://en.wikipedia.org/wiki/NSB_Class_21,converted,"4 ft 8+1⁄2 in (1,435 mm) standard gauge",
+RS-069-013,length,"14,432 mm",mm,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"14,432 mm (47 ft 4.2 in)",
+RS-069-013,weight,almost 60 tonnes ready to run (No. 225),tonn,,https://wiki.njk.no/images/stories/Kroderbanen/PDF/Velkommen_til_Kroderbanen_2022.pdf,preserved railway,lokomotiv 225 veier nesten 60 tonn i driftsklar stand,locomotive 225 weighs almost 60 tonnes in running order
+RS-069-013,pulling_force,"18,560 lbf",lbf,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"18,560 lbf (82.56 kN)",
+RS-069-013,pulling_force,82.6,kN,,https://en.wikipedia.org/wiki/NSB_Class_21,converted,"18,560 lbf (82.56 kN)",
+RS-069-013,top_speed,"service: 60 km/h forward, 45 km/h reverse",km/h,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,Forward: 60 km/h (37 mph) Reverse: 45 km/h (28 mph),
+RS-069-013,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,Coal,
+RS-069-013,capacity,coal 3 t,t,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,3 t (3.3 short tons; 3.0 long tons),
+RS-069-013,capacity,"water 1,700 imp gal",imp gal,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"1,700 imp gal",
+RS-069-013,capacity,7728,L,,https://en.wikipedia.org/wiki/NSB_Class_21,converted,"1,700 imp gal",
+RS-069-013,what_it_pulled,light or short trains on weak track,,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"the type 21 was a locomotive type for light or short trains, used in particular on tracks that could not withstand heavier locomotives.",
+RS-069-013,retired,No. 207: 1971,,,https://wiki.njk.no/images/stories/Kroderbanen/PDF/Velkommen_til_Kroderbanen_2022.pdf,preserved railway,I ordinær drift til 1971.,In ordinary service until 1971.
+RS-069-013,survivors_today,No. 225 back in use on the Krøderen line (2022),,,https://wiki.njk.no/images/stories/Kroderbanen/PDF/Velkommen_til_Kroderbanen_2022.pdf,preserved railway,ble lokomotiv 225 tatt i bruk på Krøderbanen igjen i 2022.,locomotive 225 was put to use on the Krøder line again in 2022.
+RS-069-013,survivors_today,"5 preserved: 207, 225, 252, 376, 377 (page as retrieved 2026-12-21)",,,https://en.wikipedia.org/wiki/NSB_Class_21,Wikipedia,"5 (207, 225, 252, 376 and 377)",
+RS-069-014,name,"Urskog-Høland Railway type XXIX (Setskogen, Høland, Prydz)",,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,Damplokomotiv NSB type XXIXb nr. 7,Steam locomotive NSB type XXIXb No. 7
+RS-069-014,kind,steam,,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,Damplokomotiv NSB type XXIXb nr. 7,Steam locomotive NSB type XXIXb No. 7
+RS-069-014,country,Norway,,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,Prydz was the last steam locomotive delivered to any Norwegian railway,
+RS-069-014,railroad,Urskog-Hølandsbanen,,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,Bygget for bruk på Aurskog-Hølandbanen,Built for use on the Aurskog-Høland line
+RS-069-014,maker,"Hartmann (Setskogen, Høland)",,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,"The new locomotive was delivered by Hartmann, and received the number 4 and name Setskogen.",
+RS-069-014,maker,"Henschel & Sohn, Kassel (Prydz)",,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,"Henschel & Sohn, Kassel",
+RS-069-014,first_built,1909,,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,delivered by Hartmann in 1909.,
+RS-069-014,last_built,1950,,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,was delivered in 1950.,
+RS-069-014,number_built,3,,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,Bygget antall: 3,Number built: 3
+RS-069-014,wheel_arrangement,2-6-2 (printed 1'C 1'),,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,1’C 1’,
+RS-069-014,track_gauge,750 mm,mm,,https://mia.no/tertitten/en/history,museum,with a track width of 750mm.,
+RS-069-014,length,7988 mm over couplings (Prydz),mm,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,7988 mm,
+RS-069-014,weight,in service: 19.6 tonnes (Setskogen),tonnes,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,19.6 tonnes,
+RS-069-014,weight,"20,5 tonn (Prydz)",tonn,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,"20,5 tonn",20.5 tonnes
+RS-069-014,weight,empty: 15.3 tonnes (Setskogen),tonnes,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,15.3 tonnes,
+RS-069-014,weight,"16.2 tonnes (Høland, Prydz)",tonnes,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,16.2 tonnes,
+RS-069-014,pulling_force,2400 kp (Setskogen),kp,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,2400kp,
+RS-069-014,pulling_force,3200 kp (Høland),kp,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,3200kp,
+RS-069-014,pulling_force,2700 kp (Prydz),kp,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,2700kp,
+RS-069-014,top_speed,service (highest speed): 35 km/h (Prydz),km/t,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,35 km/t,35 km/h
+RS-069-014,fuel_or_current,coal,,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,"Forråd vann/kull: 2,1 + 0,5 tonn",Supplies water/coal: 2.1 + 0.5 tonnes
+RS-069-014,capacity,"water 2,1 tonn, coal 0,5 tonn (Prydz)",tonn,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,"Forråd vann/kull: 2,1 + 0,5 tonn",Supplies water/coal: 2.1 + 0.5 tonnes
+RS-069-014,what_it_pulled,goods and passenger trains; mostly forestry and farm products,,,https://mia.no/tertitten/en/history,museum,mostly forestry and agricultural products.,
+RS-069-014,retired,"1960, when the line closed",,,https://mia.no/tertitten/en/locomotives-and-carriages,museum,Setskogen was in use until the Urskog-Hølandsbanen was shut down in 1960.,
+RS-069-014,retired,Prydz struck off 23.8.1961,,,https://digitaltmuseum.no/011023071143/damplokomotiv,museum,utrangert 23.8.1961 etter at banen var nedlagt i 1960.,withdrawn 23.8.1961 after the line had closed in 1960.
+RS-069-014,survivors_today,All three with the museum railway (page opened 2026-12-25),,,https://mia.no/tertitten/en/history,museum,the only railway in Norway with three working steam locomotives.,
+RS-069-015,name,NSB type XXI (Setesdal line),,,https://www.vestagdermuseet.no/wp-content/uploads/2022/08/Stal-i-Lok-1-og-2-pa-Setesdalsbanen16082022.pdf,museum,Lokene av type XXI ble bestilt i mars 1894 hos Dübs & Co i Glasgow i Skottland.,"The type XXI engines were ordered in March 1894 from Dübs & Co in Glasgow, Scotland."
+RS-069-015,kind,steam,,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,Steam,
+RS-069-015,country,Norway,,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,exclusively for use on the Setesdal Line.,
+RS-069-015,railroad,Setesdalsbanen (Norges Statsbaner),,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,Norwegian State Railways,
+RS-069-015,maker,Dübs & Co (2); Thune (1); Hamar Jernstøberi (1),,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,"Dübs & Co. (2) Thunes Mekaniske Værksted (1), Hamar Jernstøberi (1)",
+RS-069-015,first_built,1894,,,https://www.vestagdermuseet.no/wp-content/uploads/2022/08/Stal-i-Lok-1-og-2-pa-Setesdalsbanen16082022.pdf,museum,Allerede i juli 1894 ble de levert på kaia i Kristiansand,Already in July 1894 they were delivered on the quay in Kristiansand
+RS-069-015,last_built,1912,,,https://www.vestagdermuseet.no/wp-content/uploads/2013/11/45-12-Vedlegg-1-Forvaltningsplan.pdf,museum,Så sent som i 1912 anskaffet NSB nok et lokomotiv av type XXI,As late as 1912 NSB acquired one more locomotive of type XXI
+RS-069-015,number_built,4 (whole type),,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,"1894 (2), 1901 (1) 1912 (1)",
+RS-069-015,wheel_arrangement,2-6-2T,,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,2-6-2T,
+RS-069-015,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,"1,067 mm (3 ft 6 in)",
+RS-069-015,length,"8,300 mm",mm,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,"8,300 mm (27.2 ft)",
+RS-069-015,weight,18.7 t (loaded or empty not stated),t,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,18.7 t,
+RS-069-015,top_speed,design: 40 km/h,km/t,,https://www.vestagdermuseet.no/wp-content/uploads/2013/11/45-12-Vedlegg-1-Forvaltningsplan.pdf,museum,40 km/t er denne lokomotivtypens maksimale konstruksjonshastighet,40 km/h is this locomotive type's maximum design speed
+RS-069-015,top_speed,design: 30 km/h (2022 museum article),km/h,,https://www.vestagdermuseet.no/wp-content/uploads/2022/08/Stal-i-Lok-1-og-2-pa-Setesdalsbanen16082022.pdf,museum,lokomotivene er konstruert for 30 km/h!,the locomotives are designed for 30 km/h!
+RS-069-015,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,Coal,
+RS-069-015,capacity,coal 800 kg,kg,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,"800 kg (1,800 lb)",
+RS-069-015,capacity,water 2.1 t,t,,https://en.wikipedia.org/wiki/NSB_Class_XXI,Wikipedia,2.1 t,
+RS-069-015,what_it_pulled,freight trains,,,https://www.vestagdermuseet.no/wp-content/uploads/2013/11/45-12-Vedlegg-1-Forvaltningsplan.pdf,museum,Godstogene ble normalt fremført med lokomotiv av type XXI,The freight trains were normally hauled by a type XXI locomotive
+RS-069-015,known_faults,boiler and boiler-tube trouble on No. 1 when nearly new,,,https://www.vestagdermuseet.no/wp-content/uploads/2022/08/Stal-i-Lok-1-og-2-pa-Setesdalsbanen16082022.pdf,museum,"Lok 2 gikk upåklagelig, men for Lok 1 ble det problemer med kjelerørene og kjelen.","Engine 2 ran without complaint, but engine 1 had problems with its boiler tubes and boiler."
+RS-069-015,survivors_today,No. 2 under major overhaul (museum article of August 2022),,,https://www.vestagdermuseet.no/wp-content/uploads/2022/08/Stal-i-Lok-1-og-2-pa-Setesdalsbanen16082022.pdf,museum,Lok 2 får hovedrevisjon.,Engine 2 is getting a major overhaul.
+RS-069-016,name,SJ class E,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,"Both E and E2 class locomotives remained in daily service until 31 March 1972,",
+RS-069-016,kind,steam,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,Steam,
+RS-069-016,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,they were intended for mixed traffic in Norrland and heavy freight trains in southern Sweden.,
+RS-069-016,railroad,"Statens Järnvägar (SJ, Swedish State Railways)",,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,Statens Järnvägar,
+RS-069-016,first_built,1907,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,1907–1920,
+RS-069-016,last_built,1920,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,1907–1920,
+RS-069-016,number_built,133 (listed as number in class),,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,133,
+RS-069-016,wheel_arrangement,0-8-0,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,0-8-0,
+RS-069-016,wheel_arrangement,class E2: two leading wheels added,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,"90 locomotives were rebuilt between 1935 and 1951 with two leading wheels,",
+RS-069-016,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-069-016,length,"16,650 mm",mm,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,"16,650 mm (54 ft 8 in)",
+RS-069-016,weight,50.0 tonnes engine only,tonnes,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,50.0 tonnes (49.2 long tons; 55.1 short tons),
+RS-069-016,weight,83.6 tonnes total,tonnes,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,83.6 tonnes (82.3 long tons; 92.2 short tons),
+RS-069-016,pulling_force,9.0 Mp,Mp,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,"9.0 Mp (88 kN; 20,000 lbf)",
+RS-069-016,top_speed,service: 65 km/h,km/h,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,65 km/h (40 mph),
+RS-069-016,top_speed,70 km/h (E2),km/h,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,70 km/h (43 mph),
+RS-069-016,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,Coal,
+RS-069-016,capacity,coal 5.2 tonnes,tonnes,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,5.2 tonnes (5.1 long tons; 5.7 short tons),
+RS-069-016,capacity,water 14.0 m3,m3,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,"14.0 m^{3} (3,100 imp gal; 3,700 US gal)",
+RS-069-016,what_it_pulled,mixed traffic in Norrland; heavy freight in southern Sweden,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,they were intended for mixed traffic in Norrland and heavy freight trains in southern Sweden.,
+RS-069-016,retired,31 March 1972,,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,"Both E and E2 class locomotives remained in daily service until 31 March 1972,",
+RS-069-016,survivors_today,Several preserved in Sweden; count not captured (page as retrieved 2026-12-21),,,https://en.wikipedia.org/wiki/SJ_E,Wikipedia,have been preserved in Sweden.,
+RS-069-017,name,Odin class,,,https://core.ac.uk/download/233677058.pdf,engineering journal,Odin-klassen havde en ydeevne på ca. 120 indikerede hk,The Odin class had an output of about 120 indicated hp
+RS-069-017,kind,steam,,,https://www.railwaymagazine.co.uk/8076/danish-museum-show-off-working-replica-of-odin/,magazine,"The original was a 2-2-2, built in 1846",
+RS-069-017,country,Denmark,,,https://www.railwaymagazine.co.uk/8076/danish-museum-show-off-working-replica-of-odin/,magazine,"ODIN was built for the opening of the line between Copenhagen and Roskilde on June 26, 1847.",
+RS-069-017,railroad,Copenhagen-Roskilde line (SJS),,,https://www.railwaymagazine.co.uk/8076/danish-museum-show-off-working-replica-of-odin/,magazine,"ODIN was built for the opening of the line between Copenhagen and Roskilde on June 26, 1847.",
+RS-069-017,railroad,Copenhagen-Roskilde line (SJS),,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,"SJS 1, Odin* Oprindelig Sharp Brothers (1846) SJS Replika","SJS 1, Odin, originally Sharp Brothers (1846), SJS, replica"
+RS-069-017,maker,"Sharp Brothers, Manchester",,,https://core.ac.uk/download/233677058.pdf,engineering journal,Odin og fire tilsvarende lokomotiver fra Sharp Brothers i Manchester,Odin and four similar locomotives from Sharp Brothers in Manchester
+RS-069-017,first_built,1846,,1846,https://www.railwaymagazine.co.uk/8076/danish-museum-show-off-working-replica-of-odin/,magazine,"built in 1846 by Sharp Brothers and Company in Manchester, and named after the Norse God.",
+RS-069-017,number_built,5 (Odin and four similar engines),,,https://core.ac.uk/download/233677058.pdf,engineering journal,Odin og fire tilsvarende lokomotiver fra Sharp Brothers i Manchester,Odin and four similar locomotives from Sharp Brothers in Manchester
+RS-069-017,wheel_arrangement,2-2-2,,,https://www.railwaymagazine.co.uk/8076/danish-museum-show-off-working-replica-of-odin/,magazine,"The original was a 2-2-2, built in 1846",
+RS-069-017,wheel_arrangement,2-2-2,,,https://core.ac.uk/download/233677058.pdf,engineering journal,havde kun ét drivhjul placeret på midten af lokomotivet,"had only one driving wheel, placed at the middle of the locomotive"
+RS-069-017,weight,"about 36 tons, working order, with tender",tons,,https://core.ac.uk/download/233677058.pdf,engineering journal,med en driftsvægt inkl. tender på ca. 36 tons,with a working weight including tender of about 36 tons
+RS-069-017,power,about 120 indicated hp,hp,,https://core.ac.uk/download/233677058.pdf,engineering journal,Odin-klassen havde en ydeevne på ca. 120 indikerede hk,The Odin class had an output of about 120 indicated hp
+RS-069-017,pulling_force,1572 kg at the hook,kg,,https://core.ac.uk/download/233677058.pdf,engineering journal,en trækevne i krogen på 1572 kg,a pulling capacity at the hook of 1572 kg
+RS-069-017,what_it_pulled,about 120 tons at 50 km/h,tons,,https://core.ac.uk/download/233677058.pdf,engineering journal,en trækevne på ca. 120 tons ved 50 km/t,a hauling capacity of about 120 tons at 50 km/h
+RS-069-017,retired,1862 (Odin itself),,1862,https://www.railwaymagazine.co.uk/8076/danish-museum-show-off-working-replica-of-odin/,magazine,The loco was withdrawn 15 years later in 1862.,
+RS-069-017,survivors_today,"replica only, held by the Danish Railway Museum (list dated 4 April 2022, checked 25 December 2026)",,2022,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,"SJS 1, Odin* Oprindelig Sharp Brothers (1846) SJS Replika","SJS 1, Odin, originally Sharp Brothers (1846), SJS, replica"
+RS-069-018,name,Canada engines (later litra A),,1879,https://core.ac.uk/download/233677058.pdf,engineering journal,blev canada-lokomotiverne tildelt litra A,the canada locomotives were given class letter A
+RS-069-018,kind,steam,,,https://core.ac.uk/download/233677058.pdf,engineering journal,Canada-lokomotivernes hovedtype var oprindelig konstrueret nogle år tidligere af Alexander Allen,The canada locomotives' main type was originally designed some years earlier by Alexander Allen
+RS-069-018,country,Denmark,,,https://core.ac.uk/download/233677058.pdf,engineering journal,"I alt nåede Canada Works at levere 20 canada-maskiner til de jysk-fynske baner i årene 1862-1868,",In all Canada Works delivered 20 canada engines to the Jutland-Funen railways in 1862-1868
+RS-069-018,railroad,Jutland-Funen railways,,,https://core.ac.uk/download/233677058.pdf,engineering journal,"I alt nåede Canada Works at levere 20 canada-maskiner til de jysk-fynske baner i årene 1862-1868,",In all Canada Works delivered 20 canada engines to the Jutland-Funen railways in 1862-1868
+RS-069-018,maker,"Canada Works, Birkenhead",,,https://core.ac.uk/download/233677058.pdf,engineering journal,"Lokomotiverne til Jylland og Fyn skulle fremstilles af Canada Works i Birkenhead, en stor lokomotiv- og brofabrik,","The locomotives for Jutland and Funen were to be made by Canada Works in Birkenhead, a large locomotive and bridge factory"
+RS-069-018,designer,basic type by Alexander Allen,,,https://core.ac.uk/download/233677058.pdf,engineering journal,Canada-lokomotivernes hovedtype var oprindelig konstrueret nogle år tidligere af Alexander Allen,The canada locomotives' main type was originally designed some years earlier by Alexander Allen
+RS-069-018,first_built,1862 (first deliveries),,1862,https://core.ac.uk/download/233677058.pdf,engineering journal,"I alt nåede Canada Works at levere 20 canada-maskiner til de jysk-fynske baner i årene 1862-1868,",In all Canada Works delivered 20 canada engines to the Jutland-Funen railways in 1862-1868
+RS-069-018,last_built,1868 (last deliveries),,1868,https://core.ac.uk/download/233677058.pdf,engineering journal,"I alt nåede Canada Works at levere 20 canada-maskiner til de jysk-fynske baner i årene 1862-1868,",In all Canada Works delivered 20 canada engines to the Jutland-Funen railways in 1862-1868
+RS-069-018,number_built,20 (all engines delivered to the Jutland-Funen railways),,,https://core.ac.uk/download/233677058.pdf,engineering journal,"I alt nåede Canada Works at levere 20 canada-maskiner til de jysk-fynske baner i årene 1862-1868,",In all Canada Works delivered 20 canada engines to the Jutland-Funen railways in 1862-1868
+RS-069-018,wheel_arrangement,1-B-0 (2-4-0),,,https://core.ac.uk/download/233677058.pdf,engineering journal,"Bemærk, at tegningen viser et 0-B-1-type lokomotiv og ikke som de leverede en 1-B-0-type","Note that the drawing shows a 0-B-1 type locomotive and not, like those delivered, a 1-B-0 type"
+RS-069-018,known_faults,"weak traction, a problem mainly in winter",,,https://core.ac.uk/download/233677058.pdf,engineering journal,"de led under en relativt svag trækevne, som indimellem voldte problemer – især om vinteren.","they suffered from relatively weak traction, which now and then caused problems, especially in winter"
+RS-069-018,retired,1883-84,,1884,https://core.ac.uk/download/233677058.pdf,engineering journal,I årene 1883-84 blev de udrangeret,In 1883-84 they were withdrawn
+RS-069-018,survivors_today,none; all were cut up,,,https://core.ac.uk/download/233677058.pdf,engineering journal,Alle lokomotiver blev hugget op,All the locomotives were cut up
+RS-069-019,name,DSB class P,,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,"Two of the class P locomotives have been preserved, as well as one unit of class PR.",
+RS-069-019,kind,steam,,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,were the first steam locomotives in Denmark heavier than 100 tons.,
+RS-069-019,country,Denmark,,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,They saw service on most DSB main lines,
+RS-069-019,railroad,Danish State Railways (DSB),,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,They saw service on most DSB main lines,
+RS-069-019,maker,"Hanomag (19), Schwartzkopff (14)",,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,Hanomag (19) Schwartzkopff (14),
+RS-069-019,first_built,1907,,1907,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,1907–1910,
+RS-069-019,last_built,1910,,1910,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,1907–1910,
+RS-069-019,number_built,"33 (whole class, P901-P933)",,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,P901–P933,
+RS-069-019,wheel_arrangement,4-4-2,,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,4-4-2,
+RS-069-019,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,"1,435 mm",
+RS-069-019,length,18.515 m over buffers,m,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,18.515 m (60 ft 9 in) over buffers,
+RS-069-019,weight,117.4 tonnes total,tonnes,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,117.4 tonnes,
+RS-069-019,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,Coal,
+RS-069-019,capacity,6 tonnes coal,tonnes,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,6 tonnes,
+RS-069-019,what_it_pulled,express trains,,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,they were well suited to express trains,
+RS-069-019,survivors_today,"P 917 (Hanomag 1909) and P 931 (BMAG 1910), plus rebuilt Pr 908, held by the Danish Railway Museum (list published 2018, checked 25 December 2026)",,2018,https://tidsskrift.dk/jernbanehistorie/article/download/112204/161110/229705,engineering journal,P 917 Hanomag 1909 DSB Kørsel,"P 917 Hanomag 1909 DSB, for running"
+RS-069-019,survivors_today,"P 917 (Hanomag 1909) and P 931 (BMAG 1910), plus rebuilt Pr 908, held by the Danish Railway Museum (list published 2018, checked 25 December 2026)",,,https://en.wikipedia.org/wiki/DSB_class_P,Wikipedia,"Two of the class P locomotives have been preserved, as well as one unit of class PR.",
+RS-069-020,name,Finnish class A1,,,https://www.srhs.fi/portfolio/a1/,history society,A1 class 4–4–0 no. 2 LEMMINKÄINEN,
+RS-069-020,kind,steam,,,https://www.srhs.fi/portfolio/a1/,history society,These engines were built as wood burners.,
+RS-069-020,country,Finland,,,https://www.srhs.fi/portfolio/a1/,history society,"In the autumn of 1860, four locomotives were shipped to Finland in dismantled form",
+RS-069-020,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/a1/,history society,LEMMINKÄINEN had the distinction of hauling the inauguration train to Hämeenlinna on 31 January 1862.,
+RS-069-020,maker,"Canada Works, England",,,https://www.srhs.fi/portfolio/a1/,history society,"an order was placed with the Canada Works in England, at that time owned by Peto, Brassey & Betts.",
+RS-069-020,first_built,1860 (first four shipped),,1860,https://www.srhs.fi/portfolio/a1/,history society,"In the autumn of 1860, four locomotives were shipped to Finland in dismantled form",
+RS-069-020,last_built,1863,,1863,https://www.srhs.fi/portfolio/a1/,history society,followed by two additional sister locomotives built in 1862 and 1863: VOIMA and POHJA.,
+RS-069-020,number_built,6 (whole class),,,https://www.srhs.fi/portfolio/a1/,history society,These six engines were numbered 1 to 6 respectively,
+RS-069-020,wheel_arrangement,4-4-0,,,https://www.srhs.fi/portfolio/a1/,history society,A1 class 4–4–0 no. 2 LEMMINKÄINEN,
+RS-069-020,fuel_or_current,wood,,,https://www.srhs.fi/portfolio/a1/,history society,These engines were built as wood burners.,
+RS-069-020,what_it_pulled,mainly mixed traffic trains; later engineering trains,,,https://www.srhs.fi/portfolio/a1/,history society,"to concentrate on main line duties, mainly on mixed traffic trains",
+RS-069-020,what_it_pulled,mainly mixed traffic trains; later engineering trains,,,https://www.srhs.fi/portfolio/a1/,history society,Their later years were spent as standby engines or as motive power for engineering trains.,
+RS-069-020,retired,1910-12,,1912,https://www.srhs.fi/portfolio/a1/,history society,"These locomotives were placed in store in 1909–11, withdrawn in 1910–12",
+RS-069-020,survivors_today,no engine; only a few relics such as a name plate (page checked 25 December 2026),,,https://www.srhs.fi/portfolio/a1/,history society,"Regrettably only a few relics of these first locomotives survive, such as a name plate,",
+RS-069-021,name,Finnish class B1,,,https://www.srhs.fi/portfolio/b1/,history society,"Built in 1868, they were numbered 9 and 10, and became the B1 class in 1885.",
+RS-069-021,kind,steam,,,https://www.srhs.fi/portfolio/b1/,history society,A mechanical brake was initially the only means of braking but a steam brake was later fitted.,
+RS-069-021,country,Finland,,,https://www.srhs.fi/portfolio/b1/,history society,is the oldest surviving locomotive in Finland.,
+RS-069-021,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/b1/,history society,The first tank engines for the SVR were ordered by the board of the Riihimäki–Pietari railway for construction work.,
+RS-069-021,maker,"Beyer, Peacock & Co.",,,https://www.srhs.fi/portfolio/b1/,history society,"They were built by Beyer, Peacock & Co., which designated them class 2258.",
+RS-069-021,first_built,1868,,1868,https://www.srhs.fi/portfolio/b1/,history society,"Built in 1868, they were numbered 9 and 10, and became the B1 class in 1885.",
+RS-069-021,last_built,1890,,1890,https://www.srhs.fi/portfolio/b1/,history society,"nos. 150–151 in 1890 (one to Helsinki and the other to Karjaa, probably subshedded at Hanko).",
+RS-069-021,wheel_arrangement,0-4-2ST,,,https://www.srhs.fi/portfolio/b1/,history society,Beyer Peacock B1 class 0–4–2ST no. 54 at Helsinki South Harbour in early 20th century,
+RS-069-021,fuel_or_current,wood,,,https://www.srhs.fi/portfolio/b1/,history society,These engines were originally constructed as wood burners and fuel was stored in the rear of the cab.,
+RS-069-021,what_it_pulled,"construction trains, then shunting",,,https://www.srhs.fi/portfolio/b1/,history society,These engines proved their worth in shunting duties,
+RS-069-021,known_faults,underpowered by the First World War,,,https://www.srhs.fi/portfolio/b1/,history society,by the time of the First World War they were proving underpowered for their duties,
+RS-069-021,retired,1920s,,,https://www.srhs.fi/portfolio/b1/,history society,The entire class was withdrawn in the 1920s.,
+RS-069-021,replaced_by,L1/Vr1 class 0-6-0T,,,https://www.srhs.fi/portfolio/b1/,history society,ousted from the larger marshalling yards by L1/Vr1 class 0–6–0Ts.,
+RS-069-021,why_replaced,underpowered for their duties,,,https://www.srhs.fi/portfolio/b1/,history society,by the time of the First World War they were proving underpowered for their duties,
+RS-069-021,survivors_today,No. 9 in the Finnish Railway Museum (page checked 25 December 2026),,,https://www.srhs.fi/portfolio/b1/,history society,No. 9 is now part of the Finnish Railway Museum collection and is the oldest surviving locomotive in Finland.,
+RS-069-022,name,Finnish class C1,,,https://www.srhs.fi/portfolio/c1-2/,history society,"These were completed the following year, numbered 21–30 and classified C1 in 1885.",
+RS-069-022,kind,steam,,,https://www.srhs.fi/portfolio/c1-2/,history society,"Originally, a mechanical screw brake was the only means of engine braking",
+RS-069-022,country,Finland,,,https://www.srhs.fi/portfolio/c1-2/,history society,These were the first purpose-built freight engines in Finland,
+RS-069-022,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/c1-2/,history society,"they found immediate employment on the Riihimäki–St Petersburg line,",
+RS-069-022,maker,"Neilson, Scotland",,,https://www.srhs.fi/portfolio/c1-2/,history society,ordered ten freight locomotives from Neilson in Scotland in 1868.,
+RS-069-022,first_built,1869,,1869,https://www.srhs.fi/portfolio/c1-2/,history society,constructed by Neilson in 1869.,
+RS-069-022,last_built,1869,,1869,https://www.srhs.fi/portfolio/c1-2/,history society,constructed by Neilson in 1869.,
+RS-069-022,number_built,10 (whole class),,,https://www.srhs.fi/portfolio/c1-2/,history society,ordered ten freight locomotives from Neilson in Scotland in 1868.,
+RS-069-022,wheel_arrangement,six-coupled,,,https://www.srhs.fi/portfolio/c1-2/,history society,This typically British six-coupled design was chosen for maximum tractive effort.,
+RS-069-022,what_it_pulled,freight trains,,,https://www.srhs.fi/portfolio/c1-2/,history society,These were the first purpose-built freight engines in Finland,
+RS-069-022,retired,1922-29 (one was struck off in 1921),,1929,https://www.srhs.fi/portfolio/c1-2/,history society,"eventually, Helsinki became their final shed before withdrawal in 1922–29.",
+RS-069-022,retired,1922-29 (one was struck off in 1921),,1921,https://www.srhs.fi/portfolio/c1-2/,history society,It was taken off the books in 1921 as it was located outside Finland.,
+RS-069-022,why_replaced,outclassed by main line demands,,,https://www.srhs.fi/portfolio/c1-2/,history society,Gradually main line demands outclassed these engines.,
+RS-069-022,survivors_today,"No. 21 in the Finnish Railway Museum, Hyvinkää (page checked 25 December 2026)",,,https://www.srhs.fi/portfolio/c1-2/,history society,No. 21 is preserved in the Finnish Railway museum in Hyvinkää.,
+RS-069-023,name,Finnish class F1,,,https://www.srhs.fi/portfolio/f1-vk6/,history society,Five of the locomotives were to an older design (all F1s),
+RS-069-023,kind,steam,,,https://www.srhs.fi/portfolio/f1-vk6/,history society,These simple expansion engines had Stephenson inside valve gear with slide valves,
+RS-069-023,country,Finland,,,https://www.srhs.fi/portfolio/f1-vk6/,history society,The first suburban tank locomotives in Finland were of the Forney type.,
+RS-069-023,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/f1-vk6/,history society,The first two were intended for local trains in Turku and Helsinki.,
+RS-069-023,maker,"SLM, Winterthur",,,https://www.srhs.fi/portfolio/f1-vk6/,history society,All were built by SLM in Winterthur in Switzerland.,
+RS-069-023,first_built,1885 (introduced),,1885,https://www.srhs.fi/portfolio/f1-vk6/,history society,"When introduced in 1885, they were numbered 71 and 72",
+RS-069-023,last_built,1898,,1898,https://www.srhs.fi/portfolio/f1-vk6/,history society,"An additional two F1 class 0–4–4Ts, built in 1888 and 1898,",
+RS-069-023,wheel_arrangement,0-4-4T,,,https://www.srhs.fi/portfolio/f1-vk6/,history society,The suburban 0–4–4Ts are an unusual case in Finland,
+RS-069-023,fuel_or_current,"wood (nos. 115, 116, 132 and 133 as built)",,,https://www.srhs.fi/portfolio/f1-vk6/,history society,"Nos. 115, 116, 132 and 133 were built as wood burners",
+RS-069-023,what_it_pulled,"suburban trains, later short mixed trains and shunting",,,https://www.srhs.fi/portfolio/f1-vk6/,history society,The first two were intended for local trains in Turku and Helsinki.,
+RS-069-023,what_it_pulled,"suburban trains, later short mixed trains and shunting",,,https://www.srhs.fi/portfolio/f1-vk6/,history society,The F1s were now relegated to short mixed train workings and shunting duties,
+RS-069-023,known_faults,light and underpowered,,,https://www.srhs.fi/portfolio/f1-vk6/,history society,the light and under-powered F1 0–4–4Ts were no longer able to cope,
+RS-069-023,retired,last duties 1934-35,,1935,https://www.srhs.fi/portfolio/f1-vk6/,history society,The latter witnessed the final duties of the F1 class in 1934–35.,
+RS-069-023,replaced_by,class I1-3 (later Vk1-Vk3) 2-6-4T,,,https://www.srhs.fi/portfolio/f1-vk6/,history society,"the larger, more powerful I1–3 (later Vk1–Vk3) 2–6–4Ts.",
+RS-069-023,why_replaced,could no longer cope with the traffic,,,https://www.srhs.fi/portfolio/f1-vk6/,history society,the light and under-powered F1 0–4–4Ts were no longer able to cope,
+RS-069-023,survivors_today,"No. 132 in the Finnish Railway Museum, Hyvinkää (page checked 25 December 2026)",,,https://www.srhs.fi/portfolio/f1-vk6/,history society,Veturi 132 on Hyvinkäällä Suomen Rautatiemuseossa.,Locomotive 132 is at the Finnish Railway Museum in Hyvinkää.
+RS-069-024,name,Finnish class H3 (Hk2),,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,"These were numbered 437 to 446, classified H3 and re-classified Hk2 in 1942.",
+RS-069-024,kind,steam,,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,Stephenson inside valve gear with piston valves and plate frames.,
+RS-069-024,country,Finland,,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,"The H3 engines were first allocated to Helsinki but were soon moved on to St Petersburg, Tampere and Turku",
+RS-069-024,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,In 1902 the SVR and Tampella signed a contract for the construction of ten passenger locomotives.,
+RS-069-024,maker,"Tampella, Tampere",,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,In 1902 the SVR and Tampella signed a contract for the construction of ten passenger locomotives.,
+RS-069-024,first_built,1903,,1903,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,No. 446 was the first to be completed in late 1903 and no. 437 the last in late 1904,
+RS-069-024,last_built,1906,,1906,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,A second batch of seven was ordered in the autumn of 1905 and completed in 1905–06.,
+RS-069-024,number_built,17 (first order of ten plus second batch of seven),,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,In 1902 the SVR and Tampella signed a contract for the construction of ten passenger locomotives.,
+RS-069-024,number_built,17 (first order of ten plus second batch of seven),,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,A second batch of seven was ordered in the autumn of 1905 and completed in 1905–06.,
+RS-069-024,wheel_arrangement,4-6-0,,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,"H3 4–6–0 no. 442, built by Tampella in 1904.",
+RS-069-024,replaced_by,diesel railcars,,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,They worked on secondary lines until the 1950s when diesel railcars proved more economical.,
+RS-069-024,why_replaced,diesel railcars were more economical,,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,They worked on secondary lines until the 1950s when diesel railcars proved more economical.,
+RS-069-024,top_speed,"maximum permitted: 85 km/h (from 1934, after rebuilding)",km/h,1934,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,in 1934 the maximum permitted speed could be raised to 85km/h.,
+RS-069-024,fuel_or_current,wood (as delivered),,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,These locomotives were delivered as wood burners and equipped with gas lighting.,
+RS-069-024,what_it_pulled,passenger trains,,,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,In 1902 the SVR and Tampella signed a contract for the construction of ten passenger locomotives.,
+RS-069-024,retired,October 1962,,1962,https://www.srhs.fi/portfolio/h3%E2%86%92hk2/,history society,all were withdrawn in October 1962.,
+RS-069-025,name,Finnish class L1 (Vr1),,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,The L1s were reclassified Vr1 in 1942.,
+RS-069-025,kind,steam,,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,The six-coupled L1s were simple expansion engines using Walschaerts valve gear,
+RS-069-025,country,Finland,,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,Nos. 787–799 worked in Helsinki as station pilots and dock shunters,
+RS-069-025,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,The SVR ordered fifteen shunting engines of a completely new design from Tampella in 1912.,
+RS-069-025,maker,Tampella; Hanomag,,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,were constructed by the German company of Hanomag and Tampella between 1921 and 1927.,
+RS-069-025,first_built,1913,,1913,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,"Completed between 1913 and 1914, they were classified L1 and numbered 530–544.",
+RS-069-025,last_built,1927,,1927,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,were constructed by the German company of Hanomag and Tampella between 1921 and 1927.,
+RS-069-025,number_built,15 in the first order plus 28 more,,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,The SVR ordered fifteen shunting engines of a completely new design from Tampella in 1912.,
+RS-069-025,number_built,15 in the first order plus 28 more,,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,"An additional twenty-eight L1s, numbered 656–670 and 781–793",
+RS-069-025,wheel_arrangement,0-6-0T,,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,"L1 class 0–6–0T no. 530, the first of the class to be constructed",
+RS-069-025,top_speed,"maximum permitted: 15 km/h, raised to 25 km/h in 1934",km/h,1934,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,The maximum permitted speed for the class was raised in 1934 from 15 to 25km/h,
+RS-069-025,fuel_or_current,coal or wood,,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,nos. 787–793 and 796–799 (coal) and nos. 794–795 (wood).,
+RS-069-025,what_it_pulled,"shunting, station pilot and dock work",,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,Nos. 787–799 worked in Helsinki as station pilots and dock shunters,
+RS-069-025,replaced_by,"Vr11, Vv15 and Vv16 class diesels",,,https://www.srhs.fi/portfolio/l1%E2%86%92vr1/,history society,"before their replacement by Vr11, Vv15 and Vv16 class diesels",
+RS-069-025,survivors_today,"No. 669 (Hanomag, 1923) in the Finnish Railway Museum (page copy dated 14 September 2026)",,2026,https://en.wikipedia.org/wiki/Finnish_Railway_Museum,Wikipedia,Hannoversche Maschinenbau,
+RS-069-026,name,Finnish class N1 (Pr1),,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,In 1942 they were reclassified Pr1.,
+RS-069-026,kind,steam,,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,an entirely new type of tank engine was designed.,
+RS-069-026,country,Finland,,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,All sixteen engines were allocated to the suburban services in the Helsinki area,
+RS-069-026,railroad,"Finnish State Railways (SVR, later VR)",,,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,All of the locomotives were withdrawn by 1972.,
+RS-069-026,maker,"Hanomag (8), Tampella (2), Lokomo (6)",,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,"eight from Hanomag, two from Tampella and six from Lokomo",
+RS-069-026,first_built,1924,,1924,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,The Hanomag engines entered service in the autumn of 1924 and the Finnish-built ones mainly in the winter of 1925–26.,
+RS-069-026,last_built,1926,,1926,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,1924–1926,
+RS-069-026,number_built,16 (whole class),,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,"Orders were placed in 1923 and 1924 for the purchase of 16 2–8–2Ts,",
+RS-069-026,wheel_arrangement,2-8-2T,,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,following discussions with Hanomag the decision fell on a 2–8–2T for suburban traffic.,
+RS-069-026,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,"1,524 mm (5 ft)",
+RS-069-026,length,13.25 m,m,,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,13.25 m (43 ft 6 in),
+RS-069-026,weight,88.2 tonnes,tonnes,,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,88.2 tonnes,
+RS-069-026,top_speed,maximum permitted: 80 km/h in both directions,km/h,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,Their maximum permitted speed was 80km/h in both directions.,
+RS-069-026,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,coal,
+RS-069-026,capacity,4 tonnes coal,tonnes,,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,4 tonnes,
+RS-069-026,what_it_pulled,suburban passenger trains around Helsinki,,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,All sixteen engines were allocated to the suburban services in the Helsinki area,
+RS-069-026,known_faults,limited water capacity ruled out longer turns,,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,longer turns being prevented by their limited water capacity,
+RS-069-026,retired,all by 1972,,1972,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,All of the locomotives were withdrawn by 1972.,
+RS-069-026,replaced_by,diesel railcars and Sr12 class diesels,,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,"Diesel railcars took over the majority of the Pr1-worked Helsinki suburban services in the late 1950s,",
+RS-069-026,replaced_by,diesel railcars and Sr12 class diesels,,,https://www.srhs.fi/portfolio/n1-%E2%86%92-pr1/,history society,after Sr12 class diesel-hydraulics nos. 2701–2712 were allocated to Helsinki.,
+RS-069-026,survivors_today,"No. 776, on display at the Finnish Railway Museum, not in running condition (page copy dated 21 December 2026)",,2026,https://en.wikipedia.org/wiki/VR_Class_Pr1,Wikipedia,Only one member of the class was preserved.,
+RS-069-027,name,Finnish class K5 (Tk3),,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,the oldest batch of the K5 class 2–8–0s built in 1928 by Tampella,
+RS-069-027,name,Finnish class K5 (Tk3),,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,The Tk3s were constructed as wood burners.,
+RS-069-027,kind,steam,,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,It was the most numerous steam locomotive class in Finland with 161 built.,
+RS-069-027,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,It was the most numerous steam locomotive class in Finland with 161 built.,
+RS-069-027,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,thereby providing the VR with a much improved motive power fleet for its secondary lines laid with K22–K25 rails.,
+RS-069-027,maker,"Lokomo, Tampella and Frichs",,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,Between 1927 and 1930 Lokomo and Tampella built a total of one hundred such locomotives,
+RS-069-027,maker,"Lokomo, Tampella and Frichs",,1949,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,"The following batch, nos. 1147–1166, was manufactured by Frichs in Århus, Denmark in 1949",
+RS-069-027,first_built,1927,,1927,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,Between 1927 and 1930 Lokomo and Tampella built a total of one hundred such locomotives,
+RS-069-027,last_built,1953,,1953,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,"numbered 1167–1170, which entered service between 1952 and 1953",
+RS-069-027,number_built,161 (whole class),,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,It was the most numerous steam locomotive class in Finland with 161 built.,
+RS-069-027,number_built,100 (pre-war engines 800-899 only),,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,Between 1927 and 1930 Lokomo and Tampella built a total of one hundred such locomotives,
+RS-069-027,wheel_arrangement,2-8-0,,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,the oldest batch of the K5 class 2–8–0s built in 1928 by Tampella,
+RS-069-027,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,"1,524 mm (5 ft)",
+RS-069-027,length,16 m,m,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,16 m (52 ft 6 in),
+RS-069-027,weight,"51.8 tonnes, locomotive",tonnes,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,51.8 tonnes,
+RS-069-027,pulling_force,94 kN,kN,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,"94 kN (21,130 lbf)",
+RS-069-027,top_speed,maximum: 60 km/h,km/h,,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,60 km/h (37 mph),
+RS-069-027,fuel_or_current,wood,,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,The Tk3s were constructed as wood burners.,
+RS-069-027,what_it_pulled,pick-up freight trains,,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,were engaged on main line pick-up freight workings,
+RS-069-027,known_faults,underpowered late in their lives,,,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,They were increasingly underpowered towards the end of their working lives,
+RS-069-027,retired,1975,,1975,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,1975,
+RS-069-027,retired,pre-war 800 series: 1965-69,,1969,https://www.srhs.fi/portfolio/k5-%E2%86%92-tk3/,history society,"Withdrawals of the pre-war 800 series, as well nos. 1117 and 1118, took place between 1965 and 1969.",
+RS-069-027,survivors_today,38 preserved (page copy dated 21 December 2026),,2026,https://en.wikipedia.org/wiki/VR_Class_Tk3,Wikipedia,Thirty-eight members of the class have been preserved:,
+RS-069-028,name,Finnish class P1 (Hr1),,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,The Hr1 class (original classification P1) was the largest passenger express steam locomotive built in Finland.,
+RS-069-028,kind,steam,,,https://yle.fi/a/3-5508302,magazine,Suomen rautateiden voimakkain henkilöliikenteen höyryveturi.,The most powerful passenger steam locomotive of Finland's railways.
+RS-069-028,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,The Hr1 class (original classification P1) was the largest passenger express steam locomotive built in Finland.,
+RS-069-028,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/p1-%E2%86%92-hr1/,history society,The Hr1 Pacifics were the premier express motive power on the VR between 1949 and 1963,
+RS-069-028,maker,Tampella and Lokomo,,,https://www.srhs.fi/portfolio/p1-%E2%86%92-hr1/,history society,"Tampella erected nos. 1000–1011 and 1020–1021, and Lokomo nos. 1012–1019.",
+RS-069-028,maker,Lokomo and Tampella (Wikipedia credits Lokomo with the first two),,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,"Lokomo Oy in Tampere built first two prototypes, and after successful trials 20 more were built.",
+RS-069-028,first_built,1937,,1937,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,Twenty-two were built between the years 1937–1957.,
+RS-069-028,first_built,1939 (Yle),,1939,https://yle.fi/a/3-5508302,magazine,Tyyppiä rakennettiin kaiken kaikkiaan 22 kappaletta Lokomon ja Tampellan konepajoilla vuosina 1939-1957.,In all 22 of the type were built at the Lokomo and Tampella works in 1939-1957.
+RS-069-028,last_built,1957,,1957,https://yle.fi/a/3-5508302,magazine,Tyyppiä rakennettiin kaiken kaikkiaan 22 kappaletta Lokomon ja Tampellan konepajoilla vuosina 1939-1957.,In all 22 of the type were built at the Lokomo and Tampella works in 1939-1957.
+RS-069-028,number_built,22 (whole class),,,https://yle.fi/a/3-5508302,magazine,Tyyppiä rakennettiin kaiken kaikkiaan 22 kappaletta Lokomon ja Tampellan konepajoilla vuosina 1939-1957.,In all 22 of the type were built at the Lokomo and Tampella works in 1939-1957.
+RS-069-028,wheel_arrangement,4-6-2,,,https://www.srhs.fi/portfolio/p1-%E2%86%92-hr1/,history society,"Class Hr1 4–6–2 no. 1021, built by Lokomo, at Kuopio on 7 June 1959.",
+RS-069-028,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,"1,524 mm (5 ft)",
+RS-069-028,length,22.2 m,m,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,22.2 m (72 ft 10 in),
+RS-069-028,weight,155 tonnes with tender,tonnes,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,155 tonnes (153 long tons; 171 short tons) with tender,
+RS-069-028,pulling_force,114 kN,kN,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,"114 kN (25,630 lbf)",
+RS-069-028,top_speed,maximum: 110 km/h,km/h,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,110 km/h (68 mph),
+RS-069-028,fuel_or_current,coal; birch wood during the 1945 coal shortage,,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,"The Hr1 was built for coal firing, but during the coal shortage after the war in 1945, birch wood was used as fuel.",
+RS-069-028,what_it_pulled,express passenger trains,,,https://www.srhs.fi/portfolio/p1-%E2%86%92-hr1/,history society,The Hr1 Pacifics were the premier express motive power on the VR between 1949 and 1963,
+RS-069-028,known_faults,plain bearings of the tenders gave constant trouble,,,https://www.srhs.fi/portfolio/p1-%E2%86%92-hr1/,history society,The plain bearings used by Hr1 class tenders were a source of constant problems,
+RS-069-028,retired,1968-74,,1974,https://www.srhs.fi/portfolio/p1-%E2%86%92-hr1/,history society,The Hr1s were withdrawn from service between 1968 and 1974,
+RS-069-028,replaced_by,diesel locomotives,,,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,"until 1963, when diesel locomotives started to replace steam.",
+RS-069-028,survivors_today,"16 listed as preserved, including no. 1001 at Hyvinkää (page copy dated 21 December 2026)",,2026,https://en.wikipedia.org/wiki/VR_Class_Hr1,Wikipedia,"six scrapped, remainder preserved",
+RS-069-029,name,Finnish class R1 (Tr1),,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,Before 1942 VR Class Tr1s originally had the class name R1.,
+RS-069-029,kind,steam,,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,Tr1 1096 was the last steam locomotive manufactured for VR in 1957.,
+RS-069-029,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,The VR Class Tr1 is a class of heavy freight locomotive built in Finland and Germany.,
+RS-069-029,railroad,"Finnish State Railways (SVR, later VR)",,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,Tr1 1096 was the last steam locomotive manufactured for VR in 1957.,
+RS-069-029,maker,"Tampella, Lokomo and Arnold Jung",,,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,nos. 1055–1060 and 1081–1088 from Lokomo,
+RS-069-029,maker,"Tampella, Lokomo and Arnold Jung",,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,"Tampella, Lokomo and Arnold Jung Lokomotivfabrik",
+RS-069-029,first_built,1940,,1940,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,The first was constructed by Tampella workshops in 1940,
+RS-069-029,last_built,1957,,1957,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,"built by Tampella in 1957, was the last member of the class",
+RS-069-029,number_built,67 (whole class),,,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,bringing the class total to sixty-seven,
+RS-069-029,wheel_arrangement,2-8-2,,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,2-8-2,
+RS-069-029,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,"1,524 mm (5 ft)",
+RS-069-029,length,22.25 m,m,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,22.25 m (73 ft 0 in),
+RS-069-029,weight,157 tonnes,tonnes,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,157 tonnes (155 long tons; 173 short tons),
+RS-069-029,power,"1,600 hp",hp,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,"1,600 hp (1,200 kW)",
+RS-069-029,top_speed,maximum: 80 km/h,km/h,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,80 km/h (50 mph),
+RS-069-029,fuel_or_current,coal or firewood,,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,Coal or firewood,
+RS-069-029,capacity,27 m³ water,m³,,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,27 m³ (950 cu ft),
+RS-069-029,what_it_pulled,"heavy goods trains, sometimes express passenger trains",,,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,dominated the heavy goods traffic in southern and central Finland between 1950 and 1965,
+RS-069-029,what_it_pulled,"heavy goods trains, sometimes express passenger trains",,,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,Their relatively high speed was used to good advantage on express passenger turns,
+RS-069-029,known_faults,barred from lines with light rail until the 1960s,,,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,Lines constructed with light rail restricted the route availability of the class until the 1960s,
+RS-069-029,retired,1971-75,,1975,https://www.srhs.fi/portfolio/r1-%E2%86%92-tr1/,history society,The Tr1s were taken out of traffic between 1971 and 1975.,
+RS-069-029,survivors_today,"20 listed as preserved, including nos. 1033 and 1096 at the Finnish Railway Museum (page copy dated 21 December 2026)",,2026,https://en.wikipedia.org/wiki/VR_Class_Tr1,Wikipedia,1088 Toijala; 1092–1095 Haapamäki; 1096 Finnish Railway Museum,
+RS-069-030,name,Finnish class O1 (Vr3),,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,The last member of the O1 class 0–10–0Ts was no. 756.,
+RS-069-030,kind,steam,,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,"The very last to move under its own steam was no. 752, which ran from Kuopio works to Pieksämäki in November 1975,",
+RS-069-030,country,Finland,,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,This was the first time a five-coupled locomotive was employed in Finland.,
+RS-069-030,railroad,"Finnish State Railways (SVR, later VR)",,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,VR had Hanomag design a similar heavy shunting engine with as many common parts as possible.,
+RS-069-030,maker,"Hanomag (1), Tampella (4)",,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,four similar locos were ordered from Tampella in 1925.,
+RS-069-030,designer,Hanomag,,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,VR had Hanomag design a similar heavy shunting engine with as many common parts as possible.,
+RS-069-030,wheel_arrangement,0-10-0T,,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,The last member of the O1 class 0–10–0Ts was no. 756.,
+RS-069-030,what_it_pulled,heavy shunting,,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,these engines were not used in line service.,
+RS-069-030,known_faults,side play of the axles weakened its running,,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,This feature weakened its running qualities,
+RS-069-030,last_built,1926,,1926,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,four similar locos were ordered from Tampella in 1925; these were numbered 753–756 when delivered in 1926.,
+RS-069-030,number_built,"5 (one from Hanomag, four from Tampella)",,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,One locomotive was ordered on 22 November 1923 for delivery to either Hanko or Helsinki by 30 June 1924.,
+RS-069-030,number_built,"5 (one from Hanomag, four from Tampella)",,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,four similar locos were ordered from Tampella in 1925; these were numbered 753–756 when delivered in 1926.,
+RS-069-030,retired,no. 755: 21 August 1975,,1975,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,"No. 755 worked its final turn at Kontiomäki on 21 August 1975, after which it went to Iisalmi to be stored.",
+RS-069-030,replaced_by,Vr12 (Dr14) diesels,,,https://www.srhs.fi/portfolio/o1-%E2%86%92-vr3/,history society,"When the heavy shunting class Vr12 (Dr14) diesels arrived from 1969 onwards, Vr3s were drafted for short periods to other yards.",
+RS-069-031,name,Latvian class Tk (PKP OKa1),,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,"After 1945, there were two Tk locomotives on the Polish State Railways.",
+RS-069-031,kind,steam,,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,The locomotives had bogies with an 1A1 axle system for use with superheated steam.,
+RS-069-031,country,Latvia,,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,"In 1928, management of the Latvian State Railways placed an order",
+RS-069-031,railroad,Latvian State Railways,,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,"In 1928, management of the Latvian State Railways placed an order",
+RS-069-031,maker,"Hohenzollern, Düsseldorf (first three); last 11 by Latvian railway workshops",,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,the first three were built in Germany (Nos. 231–233) at the Hohenzollern plant in Düsseldorf,
+RS-069-031,maker,"Hohenzollern, Düsseldorf (first three); last 11 by Latvian railway workshops",,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,the last 11 locomotives were built in Latvian railway workshops: 6 at TFD in Daugavpils,
+RS-069-031,first_built,1928,,1928,https://en.wikipedia.org/wiki/OKa1,Wikipedia,"Built in 1928–1934, the units were of German and Latvian production.",
+RS-069-031,last_built,1934,,1934,https://en.wikipedia.org/wiki/OKa1,Wikipedia,"Built in 1928–1934, the units were of German and Latvian production.",
+RS-069-031,number_built,20 (whole class),,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,A total of 20 were purchased.,
+RS-069-031,what_it_pulled,suburban trains,,,https://en.wikipedia.org/wiki/OKa1,Wikipedia,light and economical locomotives to support suburban traffic.,
+RS-069-031,survivors_today,OKa1-1 in the railway museum in Warsaw (page copy dated 21 December 2026),,2026,https://en.wikipedia.org/wiki/OKa1,Wikipedia,The OKa1-1 locomotive was selected for museum preservation and is now housed in the Railway Museum in Warsaw.,
+RS-069-032,name,Franz Krull Sk class,,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,"The last Sk, Sk-156, was scrapped in 1980 in Beloretsk, Russia.",
+RS-069-032,kind,steam,,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,"The Franz Krull Sk-class is a class of steam locomotive built by the Franz Krull metal works of Tallinn, Estonia",
+RS-069-032,wheel_arrangement,2-8-0,,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,2-8-0,
+RS-069-032,country,Estonia,,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,"The Franz Krull Sk-class is a class of steam locomotive built by the Franz Krull metal works of Tallinn, Estonia",
+RS-069-032,railroad,Estonian Railways,,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,Estonian Railways,
+RS-069-032,maker,"Franz Krull, Tallinn",,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,"AS Franz Krull, Tallinn, Estonia",
+RS-069-032,first_built,1931,,1931,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,1931-1940,
+RS-069-032,last_built,1940,,1940,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,1931-1940,
+RS-069-032,number_built,16 (whole class),,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,"A total of 16 units were produced, of which none has survived.",
+RS-069-032,track_gauge,750 mm,mm,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,750 mm,
+RS-069-032,fuel_or_current,oil shale,,,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,Oil shale,
+RS-069-032,retired,last engine scrapped 1980,,1980,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,"The last Sk, Sk-156, was scrapped in 1980 in Beloretsk, Russia.",
+RS-069-032,survivors_today,none (page copy dated 21 December 2026),,2026,https://en.wikipedia.org/wiki/Franz_Krull_Sk_class,Wikipedia,"All scrapped, none preserved",

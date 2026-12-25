@@ -1,0 +1,139 @@
+id,field,old value,new value,reason
+RS-068-001,retired.value,"1842, Hibernia withdrawn after its boiler blew up at Kingstown","1842, Hibernia withdrawn after blowing up at Kingstown",page does not say boiler
+RS-068-001,retired,"1842, Hibernia withdrawn after its boiler blew up at Kingstown","1842, Hibernia withdrawn after blowing up at Kingstown",page does not say boiler
+RS-068-002,country.exact_quote,The class was to form the basis for later locomotives built by the D&KR for itself,he also went to Dublin late in 1834 with the three locomotives for the Dublin and Kingstown Railway,old quote does not show the country
+RS-068-002,railroad.exact_quote,The class was to form the basis for later locomotives built by the D&KR for itself,he also went to Dublin late in 1834 with the three locomotives for the Dublin and Kingstown Railway,names the railway in full
+RS-068-003,maker.source_link,https://en.wikipedia.org/wiki/GS%26WR_Class_21,https://www.victorianweb.org/technology/railways/locomotives/30.html,"Liverpool is on this page, not on the Wikipedia page"
+RS-068-003,maker.source_type,Wikipedia,academic reference site,"Liverpool is on this page, not on the Wikipedia page"
+RS-068-003,maker.exact_quote,"Bury, Curtis and Kennedy","Bury, Curtis & Kennedy of Liverpool","Liverpool is on this page, not on the Wikipedia page"
+RS-068-003,price_new.exact_quote,"it weighed 19 tons 10 cwt, and cost £1,955","19 tons 10 cwt, and cost £1,955",quote not confirmed literal; replaced by text read on the page
+RS-068-003,weight.exact_quote,"it weighed 19 tons 10 cwt, and cost £1,955","19 tons 10 cwt, and cost £1,955",quote not confirmed literal; replaced by text read on the page
+RS-068-004,country.exact_quote,to assist Dublin expresses out the steep gradients for the first few miles,assist Dublin expresses out the steep gradients,quote not confirmed literal; replaced by text read on the page
+RS-068-004,what_it_pulled.value,sugar beet specials and pilgrimage trains,sugar beet trains,"""specials"" not confirmed; each cargo given its own quote"
+RS-068-004,what_it_pulled.exact_quote,sugar beet specials,hauling sugar beet trains,"""specials"" not confirmed; each cargo given its own quote"
+RS-068-004,what_it_pulled,,pilgrimage trains,fact added with its own quote
+RS-068-004,what_it_pulled,mainly goods trains; sugar beet specials and pilgrimage trains,mainly goods trains; sugar beet trains; pilgrimage trains,matches the quotes
+RS-068-005,summary,"Inchicore Works built these small 0-6-0 tank engines for the Great Southern and Western Railway, starting in 1875. No. 90 survives and was listed as under restoration when checked.","Inchicore Works built these small 0-6-0 tank engines for the Great Southern and Western Railway, starting in 1875. No. 90 survives and was listed as under restoration, though sources end the class's service in 1959 or 1961.",summary must mention disagreement
+RS-068-006,summary,"The Great Northern Railway (Ireland) had 13 of these 4-4-0 passenger engines, built from 1899 to 1904 to Charles Clifford's design. No. 131 is preserved.","The Great Northern Railway (Ireland) had 13 of these 4-4-0 passenger engines, built from 1899 to 1904 to Charles Clifford's design. No. 131 is preserved, and sources differ on whether they mainly worked Dublin to Belfast or the lines from Belfast to Clones and Londonderry.",summary must mention disagreement
+RS-068-007,survivors_today.value,1: No. 171 Slieve Gullion (page read 2026-12-25),1: No. 171 Slieve Gullion (page copy of 2026-12-21),date of the stored copy
+RS-068-007,survivors_today,1: No. 171 Slieve Gullion (page read 2026-12-25),1: No. 171 Slieve Gullion (page copy of 2026-12-21),date of the stored copy
+RS-068-007,survivors_today.exact_quote,"One preserved, remainder scrapped","One member of the class, No. 171 Slieve Gullion, is preserved.",names the engine
+RS-068-008,name.exact_quote,The 400s proved far more reliable and economical after their rebuilding,The reliability of No. 400 proved disappointing,quote not confirmed literal; replaced by text read on the page
+RS-068-008,what_it_pulled.exact_quote,"They mainly worked on the Dublin-Cork mainline, pulling expresses and heavy goods traffic","mainly worked on the Dublin-Cork mainline, pulling expresses and heavy goods traffic",quote not confirmed literal; replaced by text read on the page
+RS-068-012,survivors_today.value,"1: No. 85 Merlin, withdrawn pending overhaul (page read 2026-12-25)","1: No. 85 Merlin, withdrawn pending overhaul (page copy of 2026-12-24)",date of the stored copy
+RS-068-012,survivors_today,"1: No. 85 Merlin, withdrawn pending overhaul (page read 2026-12-25)","1: No. 85 Merlin, withdrawn pending overhaul (page copy of 2026-12-24)",date of the stored copy
+RS-068-012,maker.exact_quote,"Beyer Peacock & Co., Manchester, 1932, works number 6733","Beyer Peacock & Co., Manchester, 1932, works number 6733",quote not confirmed literal; replaced by text read on the page
+RS-068-014,known_faults.value,21-ton axle load; wartime fuel crisis kept them from full use,21-ton axle load kept them to the Dublin-Cork main line,duplicated text split; fault stated by the page
+RS-068-014,known_faults.exact_quote,Their axle load was 21 tons,Their axle load was 21 tons which meant that the Dublin-Cork mainline was the only route available to them.,duplicated text split; fault stated by the page
+RS-068-014,known_faults.value,21-ton axle load; wartime fuel crisis kept them from full use,wartime fuel crisis kept them from full use,duplicated text split
+RS-068-014,known_faults,21-ton axle load; wartime fuel crisis kept them from full use; 21-ton axle load; wartime fuel crisis kept them from full use,21-ton axle load kept them to the Dublin-Cork main line; wartime fuel crisis kept them from full use,duplicated text
+RS-068-014,country.exact_quote,They were the largest and most powerful engines ever to run in Ireland,the largest and most powerful engines ever to run in Ireland by quite a large margin,quote not confirmed literal; replaced by text read on the page
+RS-068-014,survivors_today.value,"1: No. 800 Maedhbh, Ulster Transport Museum, Cultra (page read 2026-12-25)","1: No. 800 Maedhbh, Ulster Transport Museum (stored copy, date unknown; read 2026-12-25)",Cultra not on the page; copy has no date
+RS-068-014,survivors_today,"1: No. 800 Maedhbh, Ulster Transport Museum, Cultra (page read 2026-12-25)","1: No. 800 Maedhbh, Ulster Transport Museum (stored copy, date unknown; read 2026-12-25)",Cultra not on the page; copy has no date
+RS-068-015,top_speed.exact_quote,The locomotives were capable of over 70 miles per hour (110 km/h),were capable of over 70 miles per hour (110 km/h),quote not confirmed literal; replaced by text read on the page
+RS-068-015,what_it_pulled.exact_quote,Their original duties included commuter services on the branch to Larne,commuter services on the branch to Larne,quote not confirmed literal; replaced by text read on the page
+RS-068-015,summary,"Derby Works built 18 of these 2-6-4 tank engines between 1946 and 1950 for the Northern Counties Committee. The last were withdrawn in 1971, and No. 4 is preserved.","Derby Works built 18 of these 2-6-4 tank engines between 1946 and 1950 for the Northern Counties Committee; No. 4 is preserved. Sources differ on their speed, giving over 70 mph or well over 80 mph.",summary must mention disagreement
+RS-068-016,what_it_pulled.exact_quote,They were procured in order to operate the Enterprise train service between Dublin and Belfast,procured in order to operate the Enterprise train service between Dublin and Belfast,quote not confirmed literal; replaced by text read on the page
+RS-068-017,price_new,"£22,000 loan to pay for the two engines",,"a loan to the railway, not a price for the engines"
+RS-068-017,price_new,"£22,000 loan to pay for the two engines",,"a loan, not a price"
+RS-068-017,survivors_today.value,"1: Lough Erne, on display (page read 2026-12-25)","1: Lough Erne, on display (page copy of 2026-10-14)",date of the stored copy
+RS-068-017,survivors_today,"1: Lough Erne, on display (page read 2026-12-25)","1: Lough Erne, on display (page copy of 2026-10-14)",date of the stored copy
+RS-068-018,what_it_pulled,never a fare-paying passenger,,page speaks of the converted 1903 engine and never names CC1
+RS-068-018,known_faults,sparks set a test-train coach on fire in 1957,,page speaks of the converted 1903 engine and never names CC1
+RS-068-018,what_it_pulled,a few transfer goods trains in the Dublin area; never a fare-paying passenger,a few transfer goods trains in the Dublin area,page speaks of the converted 1903 engine and never names CC1
+RS-068-018,known_faults,high water use and boiler difficulties; sparks set a test-train coach on fire in 1957,high water use and boiler difficulties,page speaks of the converted 1903 engine and never names CC1
+RS-068-018,survivors_today.source_link,https://www.bordnamonalivinghistory.ie/blog-detail/turf-fired-steam-locomotive/,https://en.wikipedia.org/wiki/CI%C3%89_No._CC1,re-sourced to a page that names CC1
+RS-068-018,survivors_today.source_type,company history archive,Wikipedia,re-sourced to a page that names CC1
+RS-068-018,survivors_today.exact_quote,the locomotive was scrapped in 1965 when Todd Andrews was Chairman of CIE.,Several sources describe CC1 as having been broken up in 1965.,re-sourced to a page that names CC1
+RS-068-018,survivors_today.value,none: scrapped 1965 (page read 2026-12-25),none: scrapped 1965 (page copy of 2026-12-21),date of the stored copy
+RS-068-018,survivors_today,none: scrapped 1965 (page read 2026-12-25),none: scrapped 1965 (page copy of 2026-12-21),date of the stored copy
+RS-068-018,top_speed.exact_quote,70 mph (113 km/h),at speeds up to 70 mph (113 km/h),text ties the speed to running
+RS-068-018,known_faults.exact_quote,The locomotive's water consumption was high and the boiler's double-ended nature and sectional construction gave rise to various difficulties.,The locomotive's water consumption was high and the boiler's double-ended nature and sectional construction gave rise to various difficulties,quote not confirmed literal; replaced by text read on the page
+RS-068-018,retired.exact_quote,The locomotive was officially withdrawn in 1963.,The locomotive was officially withdrawn in 1963,quote not confirmed literal; replaced by text read on the page
+RS-068-019,country,exact_quote: A 3ft gauge line from Carrowen to Letterkenny was opened in 1883,exact_quote: operated a broad gauge line in north-west Ireland,quote did not show the country
+RS-068-021,kind,exact_quote: This was also the last of Guinness's narrow gauge steam locomotives to be built in England,exact_quote: the last of Guinness’s narrow gauge steam locomotives to be built in England,apostrophe as printed
+RS-068-021,number_built,"15 by Spence, plus the first by Avonside (Grace's Guide count)","19 (1 by Avonside, 18 by Spence, Nos. 6 to 24; counted from the 1968 article's stock list); Grace's Guide says 15 by Spence",sources disagree; both counts now given
+RS-068-021,number_built,"value: 15 by Spence, plus the first by Avonside (Grace's Guide count)",value: Grace's Guide says 15 by Spence,clearer value
+RS-068-021,number_built,,"19 (1 by Avonside, 18 by Spence, Nos. 6 to 24; counted from the 1968 article's stock list)","second count, from stock list"
+RS-068-021,what_it_pulled,exact_quote: They were permitted to work loads of as many as thirteen broad gauge wagons fully laden,exact_quote: from 1888 broad gauge hauling and shunting was undertaken by narrow gauge locomotives,quote now also shows 1888
+RS-068-021,what_it_pulled,"value: from 1888 also broad gauge wagons, up to 13 laden, when mounted in haulage wagons",value: from 1888 also broad gauge wagons,quote now also shows 1888
+RS-068-021,what_it_pulled,,"up to 13 laden broad gauge wagons, when mounted in haulage wagons",split from the 1888 fact
+RS-068-021,what_it_pulled,"up to 75 tons on level track; 18 tons on 1 in 40; from 1888 also broad gauge wagons, up to 13 laden, when mounted in haulage wagons","up to 75 tons on level track; 18 tons on 1 in 40; from 1888 also broad gauge wagons; up to 13 laden broad gauge wagons, when mounted in haulage wagons",matches split facts
+RS-068-021,survivors_today,,No. 15 withdrawn 1957 and preserved,missing from survivor list
+RS-068-021,survivors_today,,No. 23 now shown at Amberley Working Museum (Grace's Guide page read 25 Dec 2026),later location of No. 23
+RS-068-021,survivors_today,as listed in December 1968: No. 13 at Towyn museum; No. 17 preserved on site; No. 20 at Belfast museum; No. 23 at Brockham museum; No. 24 kept for preservation,as listed in December 1968: No. 13 at Towyn museum; No. 15 preserved; No. 17 preserved on site; No. 20 at Belfast museum; No. 23 at Brockham museum; No. 24 kept for preservation. No. 23 now shown at Amberley Working Museum (Grace's Guide page read 25 Dec 2026),"No. 15 added, No. 23 updated"
+RS-068-021,summary,Samuel Geoghegan's Guinness brewery engines carried their cylinders above the boiler to keep the machinery clear of the ground and weighed 7 tons 8 cwt. The first was built by Avonside in 1882 for £848 and the last two by William Spence of Dublin in 1921; one could take 75 tons on level track.,"Samuel Geoghegan's Guinness brewery engines carried their cylinders above the boiler and weighed 7 tons 8 cwt; the first was built by Avonside in 1882 for £848 and the last two by William Spence of Dublin in 1921. Sources disagree on the number: a 1968 stock list shows 18 by Spence, while Grace's Guide says 15.",unsupported purpose of the layout removed; disagreement added
+RS-068-022,survivors_today,"value: No. 3 with the Railway Preservation Society of Ireland, status 'In Traffic' (checked 25 Dec 2026)","value: No. 3 with the Railway Preservation Society of Ireland, status 'In Traffic' (page copy of 20 Nov 2026)",page copy date
+RS-068-022,survivors_today,"No. 3 with the Railway Preservation Society of Ireland, status 'In Traffic' (checked 25 Dec 2026); No. 2 scrapped 1965","No. 3 with the Railway Preservation Society of Ireland, status 'In Traffic' (page copy of 20 Nov 2026); No. 2 scrapped 1965",page copy date
+RS-068-022,summary,"Hudswell Clarke of Leeds built two 0-4-0 saddle tanks, in 1914 and 1919, to shunt the Guinness brewery's 5 ft 3 in gauge line in Dublin. No. 2 hauled the last train in May 1965 and was scrapped; No. 3 went to the Railway Preservation Society of Ireland, which listed it as in traffic when checked on 25 December 2026.","Hudswell Clarke of Leeds built two 0-4-0 saddle tanks, in 1914 and 1919, to shunt the Guinness brewery's 5 ft 3 in gauge line in Dublin. No. 2 hauled the last train in May 1965 and was scrapped; No. 3 went to the Railway Preservation Society of Ireland, which listed it as in traffic on a page copy of 20 November 2026.",page copy date
+RS-068-023,known_faults,value: burned peat poorly,value: designed to burn peat but did not perform well,quote not literal at its end; wording follows source
+RS-068-023,known_faults,"exact_quote: designed to burn peat, but they did not perform well.","exact_quote: The locomotives were designed to burn peat, but they did not perform well",quote not literal at its end; wording follows source
+RS-068-023,known_faults,too heavy for most of the light track; damaged the track; burned peat poorly,too heavy for most of the light track; damaged the track; designed to burn peat but did not perform well,follows source
+RS-068-023,survivors_today,value: No. 2 at Stradbally Woodland Railway (page copy of 20 Nov 2026),value: No. 2 at Stradbally Woodland Railway (as of April 2019),article is of 16 Apr 2019
+RS-068-023,survivors_today,year: 2026,year: 2019,article is of 16 Apr 2019
+RS-068-023,survivors_today,value: No. 3 out of use at Giant's Causeway and Bushmills Railway,value: No. 3 out of use at Giant's Causeway and Bushmills Railway (as of April 2019),article is of 16 Apr 2019
+RS-068-023,survivors_today,year: 2026,year: 2019,article is of 16 Apr 2019
+RS-068-023,survivors_today,museum page read 25 Dec 2026: No. 1's parts used in Talyllyn Railway No. 7 Tom Rolt; No. 2 at Stradbally Woodland Railway (page copy of 20 Nov 2026); No. 3 out of use at Giant's Causeway and Bushmills Railway,museum page read 25 Dec 2026: No. 1's parts used in Talyllyn Railway No. 7 Tom Rolt; No. 2 at Stradbally Woodland Railway (as of April 2019); No. 3 out of use at Giant's Causeway and Bushmills Railway (as of April 2019),dated by article
+RS-068-024,price_new,value: 1934 batch paid for in cattle; no money price found,value: 1934 batch paid for in cattle,search remark is not a fact
+RS-068-024,price_new,1934 batch paid for in cattle; no money price found,1934 batch paid for in cattle,search remark removed
+RS-068-024,retired,value: Nos. 1 and 3 withdrawn 1962; most others in the 1960s,value: No. 3 withdrawn 1962,split value
+RS-068-024,retired,value: Nos. 1 and 3 withdrawn 1962; most others in the 1960s,value: No. 1 withdrawn 1962,split value
+RS-068-024,retired,value: Nos. 1 and 3 withdrawn 1962; most others in the 1960s,value: most withdrawn in the 1960s,split value
+RS-068-024,retired,Nos. 1 and 3 withdrawn 1962; most others in the 1960s; Nos. 1 and 3 withdrawn 1962; most others in the 1960s; Nos. 1 and 3 withdrawn 1962; most others in the 1960s,Nos. 1 and 3 withdrawn 1962; most withdrawn in the 1960s,text was repeated three times
+RS-068-025,track_gauge,exact_quote: a gauge of 5 feet 3 inches.,exact_quote: a gauge of 5 feet 3 inches,full stop is outside the quotation
+RS-068-025,retired,"exact_quote: LP&HC, 1959.","exact_quote: LP&HC, 1959",no full stop on page
+RS-068-027,weight,"23 tons 16 cwt (engine; loaded or empty not stated) | 23 long tons 16 cwt (53,300 lb or 24.2 t)",,"23 tons 16 cwt is the ADHESIVE weight on the page, not the engine weight"
+RS-068-027,weight,23 tons 16 cwt (engine; loaded or empty not stated),,source figure is adhesive weight
+RS-068-027,maker,"source_link: https://en.wikipedia.org/wiki/TDLR_1_to_3,_6,_and_8",source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-027,maker,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-027,maker,"exact_quote: manufactured by the Hunslet Engine Company of Leeds, England between 1889 and 1910.",exact_quote: Hunslet Engine Company No.477 of 1889,re-sourced to museum
+RS-068-027,first_built,"source_link: https://en.wikipedia.org/wiki/TDLR_1_to_3,_6,_and_8",source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-027,first_built,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-027,first_built,exact_quote: The first three locomotives arrived from Hunslet Engine Company in 1889 and were used in the construction work.,exact_quote: Hunslet Engine Company No.477 of 1889,re-sourced to museum
+RS-068-027,last_built,"source_link: https://en.wikipedia.org/wiki/TDLR_1_to_3,_6,_and_8",source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-027,last_built,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-027,last_built,"exact_quote: manufactured by the Hunslet Engine Company of Leeds, England between 1889 and 1910.",exact_quote: Hunslet Engine Company No.1051 of 1910,re-sourced to museum
+RS-068-027,wheel_arrangement,"source_link: https://en.wikipedia.org/wiki/TDLR_1_to_3,_6,_and_8",source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-027,wheel_arrangement,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-027,track_gauge,"source_link: https://en.wikipedia.org/wiki/TDLR_1_to_3,_6,_and_8",source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-027,track_gauge,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-027,track_gauge,exact_quote: 3 ft (914 mm),exact_quote: Gauge: 3ft (914 mm),re-sourced to museum
+RS-068-027,country,"source_link: https://en.wikipedia.org/wiki/TDLR_1_to_3,_6,_and_8",source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,quote now shows the country
+RS-068-027,country,source_type: Wikipedia,source_type: museum,quote now shows the country
+RS-068-027,country,exact_quote: The rail head on Dingle pier was claimed to be the most westerly point reached by a railway in Europe.,exact_quote: in County Kerry on the west coast of Ireland,quote now shows the country
+RS-068-027,maker,,"Hunslet Engine Company, Leeds",supports Leeds
+RS-068-028,maker,source_link: https://www.railwaymagazine.co.uk/?p=5705,source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-028,maker,source_type: trade magazine,source_type: museum,re-sourced to museum
+RS-068-028,maker,exact_quote: original Tralee & Dingle Railway Hunslet 2-6-2T No. 5T – left to decay at Blennerville.,exact_quote: Hunslet Engine Company No.555 of 1892,re-sourced to museum
+RS-068-028,first_built,source_link: https://en.wikipedia.org/wiki/TDLR_5,source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-028,first_built,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-028,first_built,exact_quote: Tralee and Dingle Light Railway 5 is a 2-6-2 T locomotive manufactured by the Hunslet Engine Company in 1892,exact_quote: Hunslet Engine Company No.555 of 1892,re-sourced to museum
+RS-068-028,last_built,source_link: https://en.wikipedia.org/wiki/TDLR_5,source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-028,last_built,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-028,last_built,exact_quote: Tralee and Dingle Light Railway 5 is a 2-6-2 T locomotive manufactured by the Hunslet Engine Company in 1892,exact_quote: Hunslet Engine Company No.555 of 1892,re-sourced to museum
+RS-068-028,track_gauge,source_link: https://en.wikipedia.org/wiki/TDLR_5,source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,re-sourced to museum
+RS-068-028,track_gauge,source_type: Wikipedia,source_type: museum,re-sourced to museum
+RS-068-028,track_gauge,exact_quote: 3 ft (914 mm),exact_quote: Gauge: 3ft (914 mm),re-sourced to museum
+RS-068-028,country,source_link: https://en.wikipedia.org/wiki/TDLR_5,source_link: https://collection.narrowgaugerailwaymuseum.org.uk/tralee-and-dingle-railway/,quote now shows the country
+RS-068-028,country,source_type: Wikipedia,source_type: museum,quote now shows the country
+RS-068-028,country,"exact_quote: In 1988, No. 5 returned to Tralee where, after 5 years, it was restored to working order",exact_quote: in County Kerry on the west coast of Ireland,quote now shows the country
+RS-068-028,kind,exact_quote: Tralee and Dingle Light Railway 5 is a 2-6-2 T locomotive manufactured by the Hunslet Engine Company in 1892,exact_quote: Steam,quote now shows the word
+RS-068-028,number_built,,1 (the sole engine of its Great Southern Railways class),supports one-off tag and summary
+RS-068-028,number_built,,1 (the sole engine of its Great Southern Railways class),sourced
+RS-068-029,weight,,over 43 tons (engine; loaded or empty not stated),"on the museum page, had been missed"
+RS-068-029,weight,,over 43 tons (engine; loaded or empty not stated),sourced
+RS-068-030,kind,exact_quote: Steam,exact_quote: two-cylinder compound steam locomotives,supports kind and compound tag
+RS-068-030,maker,"value: Beyer, Peacock & Co., Manchester (first two); NCC York Road works, Belfast","value: Beyer, Peacock & Co., Manchester (first two)",supports first two
+RS-068-030,maker,"exact_quote: Beyer, Peacock & Company, Manchester & MR (NCC), York Road works, Belfast","exact_quote: Two engines were ordered from Beyer, Peacock & Company",supports first two
+RS-068-030,maker,,"NCC York Road works, Belfast",split
+RS-068-030,retired,value: 1938 to 1955,value: scrapped 1938 to 1955,"page says scrapped, not withdrawn"
+RS-068-030,retired,1938 to 1955,scrapped 1938 to 1955,page says scrapped
+RS-068-030,designer,,S. Rendall,sourced
+RS-068-030,designer,,under the supervision of Bowman Malcolm,sourced
+RS-068-030,designer,,"S. Rendall, under the supervision of Bowman Malcolm",sourced
+RS-068-030,summary,"Six two-cylinder compound 2-4-2 tank engines were built between 1892 and 1920 for the 3 ft gauge lines of the Belfast and Northern Counties Railway and its successor, the first two by Beyer, Peacock and the rest at the railway's York Road works in Belfast. They were withdrawn between 1938 and 1955.","Six two-cylinder compound 2-4-2 tank engines were built between 1892 and 1920 for the 3 ft gauge lines of the Belfast and Northern Counties Railway and its successor, the first two by Beyer, Peacock and the rest at the railway's York Road works in Belfast. They were scrapped between 1938 and 1955.",page says scrapped
+RS-068-031,track_gauge,"value: monorail (single raised rail, no gauge)",value: monorail,"""single raised rail"" not in quote"
+RS-068-031,track_gauge,"monorail (single raised rail, no gauge)",monorail,not in quote
+RS-068-031,tags,narrow-gauge,,the line was a monorail; no fact supports the tag
+RS-068-031,summary,Hunslet built three twin-boiler steam locomotives in 1887 to straddle the single raised rail of the Listowel and Ballybunion Railway. The line closed in 1924 and everything but a short piece of track was scrapped; a diesel-powered copy runs at Listowel.,"Hunslet built three 0-3-0 steam locomotives with powered tenders in 1887 for the Listowel and Ballybunion Railway, an Irish monorail. The line closed in 1924 and everything but a short piece of track was scrapped; a diesel locomotive built to resemble the originals works the line at Listowel.",twin boilers and raised rail had no fact
+RS-068-032,summary,"Dübs of Glasgow delivered three 0-6-2 tank engines to the 3 ft gauge West Clare Railway in 1892, Nos. 5 to 7. No. 5 Slieve Callan ran until 1952 and is the sole survivor of the railway's 19 steam locomotives.","Dübs of Glasgow delivered three 0-6-2 tank engines, Nos. 5 to 7, to the 3 ft gauge West Clare Railway in 1892; newspapers disagree on the price, giving £1,750 each or £1,900. No. 5 Slieve Callan ran until 1952 and is the sole survivor of the railway's 19 steam locomotives.",price disagreement added

@@ -1,0 +1,171 @@
+
+## Checking (2026-12-25 11:40 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-67-check.csv. No record was removed.
+- 13 records have a usable picture (Commons only was searched).
+- South Manchuria Railway cars (004-010) rest mainly on Wikipedia.
+
+## Calls and gaps by record
+
+- RS-067-001: The article says this car began the works' history of building passenger cars.
+- RS-067-001: The same article also calls the 1889 Cixi car the works' first passenger car in a list of firsts; the 1883 date is kept because the article dates it separately.
+- RS-067-001: searched, none found: all views
+- RS-067-001 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists.
+- RS-067-002: For the build notes, the source describes gilded carved dragons on both sides (车身两侧饰有镀金雕龙), a floor of tiles and foreign carpets (地板铺以瓷砖及洋毯) and satin curtains on both sides (两边以缎帘为屏障).
+- RS-067-002: The source names no railway, so railroad is blank.
+- RS-067-002: searched, none found: all views
+- RS-067-002 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists.
+- RS-067-003: first_built left blank: the source dates the railway (1886 to 1888) but not the cars.
+- RS-067-003: The source's price of 6,000 yuan is worded as the price of the locomotive, so it is not used.
+- RS-067-003: The source says six riding cars but its list adds up to six carriages plus a locomotive.
+- RS-067-003: The maker's French name is not given in the source.
+- RS-067-003: searched, none found: front, color photo
+- RS-067-003 (pictures): Both pictures are engravings and the pages give no author, so they are links only.
+- RS-067-003 (pictures): Which grade of car is shown is not stated on the pages.
+- RS-067-004: Six were planned, but three were finished as TenI1 observation cars instead (RS-067-005); the source does not state how many INe7 were completed, so number_built is blank.
+- RS-067-004: Berths were open, Pullman style (寝台は開放型(プルマン式)).
+- RS-067-004: Only Wikipedia was found.
+- RS-067-004: searched, none found: all views
+- RS-067-004 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists.
+- RS-067-005: Only Wikipedia was found.
+- RS-067-005: searched, none found: all views
+- RS-067-005 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists.
+- RS-067-006: Width 3.056 m and height 4.178 m above rail are in the length quote.
+- RS-067-006: first_built: the Asia began running on 1 November 1934; English Wikipedia's page on SMR rolling stock dates this class to 1934.
+- RS-067-006: Only Wikipedia gives the technical data.
+- RS-067-006: It was the one car type in the train without air conditioning (唯一冷房装置が設置されていない).
+- RS-067-006: The two Japanese Wikipedia pages disagree on weight; both figures are kept.
+- RS-067-006: searched, none found: all views
+- RS-067-006 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists. Period Asia express photos there show the engine with the cars small behind it, do not name a car type, and give no author.
+- RS-067-007: Width 3.056 m and height 4.178 m above rail are in the length quote.
+- RS-067-007: first_built: the Asia began running on 1 November 1934; English Wikipedia's page on SMR rolling stock dates this class to 1934.
+- RS-067-007: Only Wikipedia gives the technical data.
+- RS-067-007: Seats were in facing bays, two on each side of the aisle (座席は横2+2列の対向式).
+- RS-067-007: The two Japanese Wikipedia pages disagree on weight; both figures are kept.
+- RS-067-007: searched, none found: all views
+- RS-067-007 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists. Period Asia express photos there show the engine with the cars small behind it, do not name a car type, and give no author.
+- RS-067-008: Width 3.056 m and height 4.178 m above rail are in the length quote.
+- RS-067-008: first_built: the Asia began running on 1 November 1934; English Wikipedia's page on SMR rolling stock dates this class to 1934.
+- RS-067-008: Only Wikipedia gives the technical data.
+- RS-067-008: The kitchen stove burned heavy oil (コンロは重油式).
+- RS-067-008: The two Japanese Wikipedia pages disagree on weight; both figures are kept.
+- RS-067-008: searched, none found: all views
+- RS-067-008 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists. Period Asia express photos there show the engine with the cars small behind it, do not name a car type, and give no author.
+- RS-067-009: Width 3.056 m and height 4.178 m above rail are in the length quote.
+- RS-067-009: first_built: the Asia began running on 1 November 1934; English Wikipedia's page on SMR rolling stock dates this class to 1934.
+- RS-067-009: Only Wikipedia gives the technical data.
+- RS-067-009: Japanese Wikipedia warns that the Guzhen car was restored with poor research (杜撰な考証で復元されている), so its present look is weak evidence for the original.
+- RS-067-009: A 2018 Hangzhou news report (news.hangzhou.com.cn) said experts had not yet settled whether the car found at Hangzhou came from the Asia; the county page now states that it did.
+- RS-067-009: The Japanese page is a stored copy dated 2025-04-09; the county page's copy date is unknown.
+- RS-067-009: Seats could be turned, two on each side of the aisle, 1,080 mm apart.
+- RS-067-009: The two Japanese Wikipedia pages disagree on weight; both figures are kept.
+- RS-067-009: searched, none found: all views
+- RS-067-009 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists. Period Asia express photos there show the engine with the cars small behind it, do not name a car type, and give no author.
+- RS-067-010: Width 3.056 m and height 4.178 m above rail are in the length quote.
+- RS-067-010: English Wikipedia's page on SMR rolling stock gives a different weight for this class; the Japanese train page's figure is used.
+- RS-067-010: first_built is taken from the class entry or from the start of service; see facts.
+- RS-067-010: Only Wikipedia gives the technical data.
+- RS-067-010: The two Japanese pages disagree on weight: 53.92 t and 57.0 t. Both are kept.
+- RS-067-010: The SMR page gives a capacity of 35, which matches 30 plus 5 without the observation room.
+- RS-067-010: searched, none found: all views
+- RS-067-010 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists. Period Asia express photos there show the engine with the cars small behind it, do not name a car type, and give no author. A 2023 aerial photo of the Yimianpo museum site was not opened.
+- RS-067-011: The museum panel, as quoted in the article, describes the car only as Teng Daiyuan's official car; the class name comes from the article.
+- RS-067-011: railroad left blank: the source names the builder but not the owner of the car.
+- RS-067-011: The inside was rebuilt as the minister's office with bedroom and bathroom (執務室、寝室のほかにバスルーム), so the present interior is not the 1936 one.
+- RS-067-011: A similar car is reported at the Shenyang Railway Exhibition Hall by a hobby page, which gives 1935; not used.
+- RS-067-011: searched, none found: interior, whole side, as-built picture
+- RS-067-011 (pictures): The page calls it an Asia express observation car; the record, from its source, gives the Tairiku express.
+- RS-067-012: The caption gives no build date or number, so both are blank.
+- RS-067-012: The British section lay in Hong Kong, then under British rule; the source files it under Chinese railways.
+- RS-067-012: searched, none found: all views
+- RS-067-012 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists.
+- RS-067-013: The Gwulo page reproduces a photo from The Locomotive, Railway Carriage and Wagon Review, January 1937; the magazine itself was not found online.
+- RS-067-013: A Science Museum Group record (CANT/1/14) lists a 1937 Birmingham Railway Carriage & Wagon diagram for steel cars of this railway.
+- RS-067-013: searched, none found: all views
+- RS-067-013 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists.
+- RS-067-014: Treated as one record because the museum describes the 15 cars as one train; the car types are listed in number_built.
+- RS-067-014: The museum dates the works photographs 1957 and says they were entered in the works archive in 1957.
+- RS-067-014: The museum page does not say who used the train, so no link to any leader is made. A museum-hall article on The Paper (m.thepaper.cn/baijiahao_13167784) says Mao Zedong's train had 15 cars, but does not name a maker.
+- RS-067-014: bogie tag left off: the source gives axle counts only.
+- RS-067-014: searched, none found: all views
+- RS-067-014 (pictures): No picture found on Wikimedia Commons in English, Chinese or Japanese title searches or category lists.
+- RS-067-015: The source is a CRRC Sifang article but does not say which works built the 1953 car, so maker is blank.
+- RS-067-015: The article says hard-seat rows changed from 2+2 to 2+3 in the same year (同年，硬座客车的座椅形式从2-2改为2-3).
+- RS-067-015: The Chinese Wikipedia page for this type and kepu.net.cn could not be opened; baidu refuses automated reading.
+- RS-067-015: searched, none found: all views
+- RS-067-015 (pictures): Two color photos captioned Type 21 were opened (21train.JPG and 21 hard seat train.JPG), but one car shows no type and the other reads BD 16246, so Type 21 is not confirmed. A 1953 magazine photo of new Sifang cars does not name the type and is not used.
+- RS-067-016: Sources disagree on length: the CRRC Sifang article gives 23,600 mm, while the Science China article says the type is about 22 m long.
+- RS-067-016: The CRRC Sifang article says the usual finish was grass green with yellow bands (草绿色底色和黄色丝带形象).
+- RS-067-016: The Science China article says real average speed was under 40 km/h because of line conditions.
+- RS-067-016: Sub-types (22A, 22B and others) are left to the helper covering 1970 to today.
+- RS-067-016: searched, none found: front, bogie
+- RS-067-017: Wikipedia used for dates/numbers because no better open page was found.
+- RS-067-017: The 1987 funding is given by the source as a yen loan balance; the tender date is not used as the build date.
+- RS-067-017: searched, none found: front
+- RS-067-017 (pictures): The seat cloths and notices are later fittings.
+- RS-067-018: Wikipedia used for dates/numbers because no better open page was found.
+- RS-067-018: The same Wikipedia article also calls these cars 1989-built in another sentence; 1987 is given for the trial batch.
+- RS-067-018: Many were later re-marked SYZ25B or SRZ25B, so they may overlap with RS-067-020.
+- RS-067-018: searched, none found: all views
+- RS-067-018 (pictures): No picture named as the 1987 trial batch was found.
+- RS-067-019: Wikipedia used for dates/numbers because no better open page was found.
+- RS-067-019: The Puzhen page also prints a body design speed of 120 km/h (车体构造速度120km/h) in another sentence; 140 km/h is on both maker pages.
+- RS-067-019: Hard-seat, hard-sleeper and soft-seat 25B cars left out air conditioning, per the Puzhen page.
+- RS-067-019: searched, none found: front, interior
+- RS-067-019 (pictures): Cars have no fixed left or right; "left side" here only means a whole side seen square on.
+- RS-067-020: Maker page prints body width 3104 mm, height 4750 mm, lowest floor point 250 mm above rail, 209PK bogies, coupler height 880 mm.
+- RS-067-020: Wikipedia gives about 170 to 186 seats, varying with fittings.
+- RS-067-020: Build year of the Jinan cars is not stated; 25B double-deck design was fixed in 1992 per Wikipedia, so left blank.
+- RS-067-020: searched, none found: front, bogie, interior
+- RS-067-020 (pictures): The platform hides the running gear.
+- RS-067-020 (pictures): Cars have no fixed left or right; "left side" here only means a whole side seen square on.
+- RS-067-021: Maker page also prints: width 3104 mm, height 4750 mm, seven 2-person compartments on the upper deck (上层设有7个2人的高级包间).
+- RS-067-021: searched, none found: all views
+- RS-067-021 (pictures): Only double-deck seat cars of the 25B family were found, no SRW25B sleeper.
+- RS-067-022: Distinct from the ordinary 25B soft sleeper. Maker page gives no build year, size or number, so those are blank.
+- RS-067-022: The page prints compartments with sofa and desk, 48 V DC supply and coal-fired hot-water heating with electric backup.
+- RS-067-022: searched, none found: all views
+- RS-067-022 (pictures): Commons has ordinary RW25B soft sleepers, but nothing shows any of them to be the VIP version in the record.
+- RS-067-023: Maker page prints width 3,105 mm, height 4,433 mm and axle load up to 17 t. It also prints 1,800 mm between truck centers, an apparent misprint (another CRRC page gives 18000 mm for the 25T), so not used.
+- RS-067-023: searched, none found: interior, front
+- RS-067-023 (pictures): Another candidate, RW25G 552945, was left out because its page says it is a 25BG.
+- RS-067-024: Wikipedia used for dates/numbers because no better open page was found.
+- RS-067-024: The article gives both 22 and 23 December 1994 for the first Guangzhou-Shenzhen service.
+- RS-067-024: searched, none found: front, bogie, interior
+- RS-067-024 (pictures): The bridge hides the running gear.
+- RS-067-024 (pictures): Cars have no fixed left or right; "left side" here only means a whole side seen square on.
+- RS-067-025: Wikipedia places the first double-deck cars, SCA25Z included, in the 1993-94 batch; the maker page says the SCA25Z was developed in 1996. The maker's date is used.
+- RS-067-025: The page may be read as Guangzhou cars only; Beijing's double-deck cars are not covered.
+- RS-067-025: searched, none found: front, interior
+- RS-067-026: Counts are for all 25K cars, double-deck included.
+- RS-067-026: Maker page prints width 3,105 mm and height 4,433 mm.
+- RS-067-026: searched, none found: front
+- RS-067-026 (pictures): The interior photo shows recognizable passengers.
+- RS-067-026 (pictures): Cars have no fixed left or right; "left side" here only means a whole side seen square on.
+- RS-067-027: Maker page prints double-deck height 4,750 mm against 4,433 mm single-deck.
+- RS-067-027: The article identifies K1002 as a 25K double-deck train; the sentence on ten overhauled cars does not itself print 25K.
+- RS-067-027: 2024 information was read on 2026-12-25 and not rechecked for today.
+- RS-067-027: searched, none found: front, bogie
+- RS-067-028: Wikipedia used for dates/numbers because no better open page was found.
+- RS-067-028: The page does not name the body maker, so maker is blank.
+- RS-067-028: searched, none found: front, bogie
+- RS-067-029: Puzhen's RW25T soft sleeper page prints 170 km/h design speed; three other CRRC pages print 180 km/h.
+- RS-067-029: The RW19T deluxe sleeper is kept in this record because too few facts were found for its own.
+- RS-067-029: Plateau cars are RS-067-030.
+- RS-067-029: searched, none found: front
+- RS-067-029 (pictures): Cars have no fixed left or right; "left side" here only means a whole side seen square on.
+- RS-067-030: Oxygen: spread through air outlets to reach 23.5% to 25% in the saloon, plus individual outlets (Sina 2006; China News says close to 25%).
+- RS-067-030: Order size and value disagree: Railway Gazette 361 cars and €213m; China Daily (25 Feb 2005) 367 cars and US$329 million; Chinese Wikipedia 361 cars and US$281 million.
+- RS-067-030: Another CRRC page gives the general 25T design speed as 180 km/h; the plateau page prints 160.
+- RS-067-030: The Changchun page also says the plateau version adds airtight and oxygen equipment.
+- RS-067-030: searched, none found: whole side, front, bogie
+- RS-067-031: First built year and later use were not found in opened pages, so left blank; 53 is an order, not a confirmed output.
+- RS-067-031: Railway Gazette describes luxury sleeping rooms with individual showers.
+- RS-067-031: searched, none found: all views
+- RS-067-031 (pictures): Only ordinary cars of the Lhasa line were found, none named as the tourist train.
+- RS-067-032: Filed as a rebuilt type, not newly built cars.
+- RS-067-032: The Jiemian page describes an 11-car train with 6 sleeping cars launched in 2022; it is not stated whether these are the same 16 cars. Its publication date was not captured.
+- RS-067-032: searched, none found: interior, close view, front
+- RS-067-032 (pictures): Small in the frame and dim. The page does not say whether this is the 2019 set or a later one.
+- RS-067-032 (pictures): Cars have no fixed left or right; "left side" here only means a whole side seen square on.
+- RS-067-032 (pictures): P01 removed at check: the page names the Hulunbuir train, but nothing ties the cars seen to the rebuilt 25G set.
