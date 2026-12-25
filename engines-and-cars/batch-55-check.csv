@@ -48,3 +48,7 @@ RS-055-011,name,New South Wales Government Railways TAM class sleeping car,New S
 RS-055-011,railroad,New South Wales Government Railways,New South Wales Government Railways,Re-sourced from Transport Heritage NSW: the first source showed a browser check
 RS-055-011,survivors_today,"TAM 1888 on static display with the Canberra society (checked 25 December 2026, page read as a stored copy of unknown date)","TAM 907, later MAM 907, restored at the NSW Rail Museum (checked 25 December 2026)",Re-sourced from Transport Heritage NSW: the first source showed a browser check
 RS-055-011,wheel_arrangement,two six-wheel bogies (12 wheels),,"Removed: the only source showed a browser check, so it could not be confirmed"
+RS-055-011,P02 how_confirmed,No car number in view; same basin as P01; file page says Tam 504 sleeping car,"No car number in view; same type of basin as P01, in another compartment (berth numbers 4 and 3); file page says Tam 504 sleeping car","berth numbers differ from P01 (2 and 1), so not the same basin"
+RS-055-011,looks wheel_sizes_and_spacing,"two six-wheel bogies, by the record","twelve wheels, by the record","the checked record says twelve-wheel, not how the bogies are arranged"
+RS-055-033,P01,https://commons.wikimedia.org/wiki/File:Inside_TranzAlpine_train_carriage.jpg,,nothing on the page or in the picture names the class
+RS-055-033,looks,build note from P01 only,,based only on the removed picture

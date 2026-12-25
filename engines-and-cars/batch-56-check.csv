@@ -1,0 +1,92 @@
+id,field,old value,new value,reason
+RS-056-002,last_built,1914 (Victorian Railways series),"1914 (page text); 1915 (same page, data list)",page also prints 1898 - 1915 in its data list
+RS-056-002,last_built fact added,,"1915 (same page, data list) | 1898 - 1915 (1992)",page also prints 1898 - 1915 in its data list
+RS-056-002,summary,"The NQR was the standard medium open wagon of the Victorian 2 ft 6 in gauge lines, with 218 built from 1898 to 1914. It is recorded as 25 ft 2 in long, weighing 5 tons and carrying 11 tons.","The NQR was the standard medium open wagon of the Victorian 2 ft 6 in gauge lines, with 218 built from 1898 to 1914, though the same record also prints 1915 as the end date. It is recorded as 25 ft 2 in long, weighing 5 tons and carrying 11 tons.",disagreement now mentioned
+RS-056-002,last_built fact.value,1914 (Victorian Railways series),1914 (page text),clearer value
+RS-056-002,length fact.exact_quote,Vehicle Length 25 feet 2 inches ( 7671 mm),25 feet 2 inches ( 7671 mm),quote cut to the cell text only
+RS-056-002,length fact.exact_quote,Coupled Length 27 feet 4 inches (8330 mm),27 feet 4 inches (8330 mm),quote cut to the cell text only
+RS-056-002,weight fact.exact_quote,Weight 5 tons,5 tons,quote cut to the cell text only
+RS-056-002,capacity fact.exact_quote,Capacity 11 tons,11 tons,quote cut to the cell text only
+RS-056-003,tags,narrow-gauge,,page says nothing about track gauge
+RS-056-006,price_new,about A$150 million for the order of 100 (order signed June 2023),"about A$150 million for the order of 100, including ongoing bearing refurbishment (order signed June 2023)",source says the amount includes bearing refurbishment
+RS-056-006,price_new fact.value,about A$150 million for the order of 100 (order signed June 2023),"about A$150 million for the order of 100, including ongoing bearing refurbishment (order signed June 2023)",source says the amount includes bearing refurbishment
+RS-056-006,price_new fact.exact_quote,The order signed in June 2023 is worth about A$150m.,"The order signed in June 2023 is worth about A$150m, including ongoing bearing refurbishment.",source says the amount includes bearing refurbishment
+RS-056-006,number_built fact.value,100 ordered; 40 Perth-built cars complete by December 2025,40 Perth-built cars complete by December 2025,number ordered had no quote of its own
+RS-056-006,number_built fact added,,100 ordered | have delivered the first of 100 iron order wagons,number ordered had no quote of its own
+RS-056-007,number_built fact.value,650 (200 standard gauge and 450 narrow gauge ordered),650 (all delivered),gauge split had no quote of its own
+RS-056-007,number_built fact added,,200 standard gauge ordered | agreed to buy 200 standard-gauge grain hopper wagons,gauge split had no quote of its own
+RS-056-007,number_built fact added,,450 narrow gauge ordered | 450 narrow-gauge grain hopper wagons from CRRC Meishan,gauge split had no quote of its own
+RS-056-007,railroad,CBH Group (Co-operative Bulk Handling),CBH Group,expansion 'Co-operative Bulk Handling' is not on the cited page
+RS-056-007,railroad fact.value,CBH Group (Co-operative Bulk Handling),CBH Group,same
+RS-056-007,first_built fact.exact_quote,Ninety-six standard gauge wagons arrived,Ninety-six standard gauge wagons arrived aboard the Eckert Oldendorff at Henderson on Friday 13 December.,quote extended to hold the date
+RS-056-008,name fact.exact_quote,Class CQYY Type Container Flat,CQYY,quote cut to the cell text only
+RS-056-008,kind fact.exact_quote,Class CQYY Type Container Flat,Container Flat,quote cut to the cell text only
+RS-056-008,what_it_pulled fact.exact_quote,Class CQYY Type Container Flat,Container Flat,quote cut to the cell text only
+RS-056-008,maker fact.exact_quote,Manufacturer Bradken,Bradken,quote cut to the cell text only
+RS-056-008,first_built fact.exact_quote,Manufacture Year 2011,2011,quote cut to the cell text only
+RS-056-008,track_gauge fact.exact_quote,"Track Gauge 1,435 mm","1,435 mm",quote cut to the cell text only
+RS-056-008,length fact.exact_quote,"Length over Couplers 13,281 mm","13,281 mm",quote cut to the cell text only
+RS-056-008,weight fact.exact_quote,Tare Mass 15.6 tonnes,15.6 tonnes,quote cut to the cell text only
+RS-056-008,weight fact.exact_quote,Gross Mass 92.0 tonnes,92.0 tonnes,quote cut to the cell text only
+RS-056-008,top_speed fact.exact_quote,Maximum Speed 115 km/h,115 km/h,quote cut to the cell text only
+RS-056-008,capacity fact.exact_quote,Capacity 76.4 tonnes,76.4 tonnes,quote cut to the cell text only
+RS-056-008,weight fact.value,15.6 tonnes tare; 92.0 tonnes gross,15.6 tonnes tare,one value per fact
+RS-056-008,capacity fact.value,76.4 tonnes; 2 TEU,76.4 tonnes,one value per fact
+RS-056-009,last_built,1928,"1928 (page text); 1927 (same page, number list)","same page lists the last cars, Nos. 63 to 86, as built in 1927"
+RS-056-009,last_built fact.value,1928,1928 (page text),"same page lists the last cars, Nos. 63 to 86, as built in 1927"
+RS-056-009,last_built fact added,,"1927 (same page, number list) | Nos. 63 to 86 inc. were built in 1927.","same page lists the last cars, Nos. 63 to 86, as built in 1927"
+RS-056-009,retired,"1959/60 (scrapping, as the source believes)","1959/60 (most scrapped, as the source believes)","page says two cars survive, so not all were scrapped"
+RS-056-009,retired fact.value,"1959/60 (scrapping, as the source believes)","1959/60 (most scrapped, as the source believes)","page says two cars survive, so not all were scrapped"
+RS-056-009,survivors_today,"one at Valley Heights Rail Museum, partly restored (checked 2026-12-25)","two known: one at Valley Heights Rail Museum, partly restored, and one at a council depot in Orange (checked 2026-12-25)","page says two cars survive, so not all were scrapped"
+RS-056-009,survivors_today fact.exact_quote,"Since aquisition from Corrimal Coal and Coke, this car has been partially restored.","Since aquisition from Corrimal Coal and Coke, this car has been partially restored","page says two cars survive, so not all were scrapped"
+RS-056-009,survivors_today fact added,,only survivors: Valley Heights and Orange (checked 2026-12-25) | the only ones to survive are the one at Valley Heights ex. Corrimal Coal & Coke,"page says two cars survive, so not all were scrapped"
+RS-056-009,summary,"Clyde Engineering built 60 four-wheel tank cars with 5,000 gallon oval tanks for Shell between 1925 and 1928. They worked in New South Wales carrying light fuels, and one is at the Valley Heights Rail Museum.","Clyde Engineering built 60 four-wheel tank cars with 5,000 gallon oval tanks for Shell from 1925, with the museum page giving both 1927 and 1928 for the last. They worked in New South Wales carrying light fuels, and two survive, one of them at the Valley Heights Rail Museum.",disagreement and second survivor now mentioned
+RS-056-011,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-012,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-013,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-014,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-015,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-016,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-017,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-018,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-019,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-020,survivors_today fact added,,National Railway Museum is at Port Adelaide | 76 Lipson Street Port Adelaide South Australia 5015,museum location was not on the cited page
+RS-056-017,survivors_today fact.exact_quote,V-class Narrow Gauge Louvre Van No. 1990,No. 1990 was one of the first ordered,old quote not on the page
+RS-056-019,survivors_today fact.exact_quote,Silverton Tramway Bogie Ore Wagon (ON929),Below is a list of freight wagons that are housed at the National Railway Museum,old quote not on the page
+RS-056-012,name fact.exact_quote,DA-class Covered Van No. 4346,DA-class van No.4346,old quote not on the page
+RS-056-014,capacity fact added,,40 sheep per deck | ship smaller numbers of sheep - 40 per deck,deck figure had no quote of its own
+RS-056-015,what_it_pulled,cattle and other livestock in small numbers,livestock in small numbers,page does not mention cattle
+RS-056-015,what_it_pulled fact.value,cattle and other livestock in small numbers,livestock in small numbers,page does not mention cattle
+RS-056-015,maker fact.value,"Islington Workshops (wooden parts) and Perry Engineering Co., Mile End (steel underframes)","Perry Engineering Co., Mile End (steel underframes)",one maker per fact
+RS-056-015,maker fact added,,Islington Workshops (wooden parts) | all wooden components were produced by the Islington Workshops,Islington had no quote of its own
+RS-056-017,maker,"Islington Workshops (first nine); J. Martin and Co., Gawler (15 in 1911); Perry Engineering Co., Gawler (final 15 in 1923)","Islington Workshops (9 in 1899-1900, then 11 and 10 between 1906 and 1908); J. Martin and Co., Gawler (15 in 1911); Perry Engineering Co., Gawler (final 15 in 1923)",page names Islington for two more batches; batches now add up to 60
+RS-056-017,maker fact added,,"Islington Workshops (11 and 10, between 1906 and 1908) | to be followed by 11 and 10 in two orders from Islington between 1906 and 1908.",page names Islington for two more batches; batches now add up to 60
+RS-056-017,capacity fact added,,raised in 1905 with larger axles | An early alteration was in 1905 when axles of larger capacity were provided,1905 had no quote of its own
+RS-056-021,maker fact.value,"1945-1958 replacements: underframes by Commonwealth Engineering, bodies from Clyde Workshops",1945-1958 replacements: underframes by Commonwealth Engineering,body maker and S 4360 date had no quotes of their own
+RS-056-021,maker fact added,,1945-1958 replacements: bodies from Clyde Workshops | with the bodies from Clyde Workshops,body maker and S 4360 date had no quotes of their own
+RS-056-021,maker fact added,,replacements delivered 1945-1958 | They were delivered 1945-1958 and were allocated various numbers.,body maker and S 4360 date had no quotes of their own
+RS-056-021,survivors_today fact added,,S 4360 built 1921 | S 4360 was built in 1921.,body maker and S 4360 date had no quotes of their own
+RS-056-021,country fact.exact_quote,Railway freight wagons in New South Wales 1982,"S 6542 - Open Wagon, NSW Heritage Register",closer quote
+RS-056-022,first_built,by 2015 (first order delivered by November 2015; contract 2012),by 2015 (first delivery completed November 2015),"page dates 'the contract' 2012 for 8,000 wagons to Australia, not for this type"
+RS-056-022,first_built fact.value,by 2015 (first order delivered by November 2015; contract 2012),by 2015 (first delivery completed November 2015),"page dates 'the contract' 2012 for 8,000 wagons to Australia, not for this type"
+RS-056-022,number_built,"1,196 in the first order (delivered by November 2015); 166 more shipped May 2024","1,196 delivered by November 2015; 166 more shipped May 2024 (no total stated)",'first order' is not the page's wording
+RS-056-022,number_built fact.value,"1,196 in the first order (delivered by November 2015); 166 more shipped May 2024","1,196 delivered by November 2015",'first order' is not the page's wording
+RS-056-022,number_built fact added,,"166 more shipped May 2024 | At the end of May 2024, a shipment of 166",166 had no quote of its own
+RS-056-022,last_built fact.exact_quote,At the end of May 2024,"At the end of May 2024, a shipment of 166",quote extended
+RS-056-022,name fact.exact_quote,"In November 2015, CRRC Yangtze completed the delivery of 1,196 ore wagons.",This delivery adds to the substantial history of CRRC Yangtze's engagement with Roy Hill.,quote ties the type to Roy Hill
+RS-056-022,what_it_pulled fact.exact_quote,"In November 2015, CRRC Yangtze completed the delivery of 1,196 ore wagons.",designed for the transportation of mineral powder and ore,old quote did not show the cargo
+RS-056-022,summary,"CRRC Yangtze built these ore wagons for Roy Hill, completing the first 1,196 by November 2015 and shipping 166 more in May 2024. The latest wagons weigh 21.8 tonnes empty, carry 138.2 tonnes and are painted pink.","CRRC Yangtze completed 1,196 ore wagons by November 2015, reported as part of its work for Roy Hill, and shipped 166 more in May 2024. The 2024 article gives a tare of 21.8 tonnes and a load of 138.2 tonnes, and says the newest wagons are painted pink.","removed 'first'; page only implies the 1,196 were for Roy Hill"
+RS-056-022,what_it_pulled fact,designed for the transportation of mineral powder and ore,"Roy Hill now operates between 2,500 and 3,000 iron ore wagons on its rail system.",government note says iron ore outright
+RS-056-031,weight,11 tons fully laden on the Incline,,"page gives it for Incline wagons in general, not the Q class"
+RS-056-031,top_speed,service: up to 50 km/h on the Incline,,"page gives it for Incline wagons in general, not the Q class"
+RS-056-031,capacity,"8 tons of coal, 7 tons loaded on the Incline",,"page gives it for Incline wagons in general, not the Q class"
+RS-056-031,known_faults,coal spilled on the steep slope unless loaded short and trimmed to the rear,,"page gives it for Incline wagons in general, not the Q class"
+RS-056-031,why_replaced,"closure of the Incline, August 16, 1967",,"source gives only the closing date, not a reason for replacing the class; moved to retired"
+RS-056-031,retired,write-offs began 1965,"write-offs began 1965; Denniston Incline closed August 16, 1967",closing date moved here from why_replaced
+RS-056-031,summary,"The Q was a coal wagon with a hopper that could be lifted off, first used on the Denniston Incline in 1897. It loaded 7 tons there instead of the 8 it could hold, because of the slope, and two are kept at Conns Creek.","The Q was a coal wagon with a removable hopper, first used on the Denniston Incline in 1897. Write-offs began in 1965, two years before the Incline closed, and two are kept at Conns Creek by the Department of Conservation.",load sentence removed with its facts
+RS-056-023,wheel_arrangement,,four-wheel,added; supports the four-wheel tag
+RS-056-032,country (source),Our VS is number 863 (TMS: VS898),"VB, Vs, and VR wagons","old quote did not show the country; now the New Zealand Gazette, May 12, 1965, p. 709, railway tariffs"
+RS-056-032,maker (quote),"was built by Commonwealth Engineering, Australia.",due to the type of steel Commonwealth Engineering had constructed the wagons from.,"this sentence is about the class, not only VS 863"
+RS-056-033,railroad,,New Zealand Railways,added; page says spare modules were purchased by NZR
+RS-056-033,designer,,New Zealand Railways,added from the specification table
+RS-056-033,survivors_today,"Fm 1254 with Steam Incorporated, awaiting overhaul (page read December 25, 2026)","Fm 1254 with Steam Incorporated, withdrawn from main line service for overhaul (page read December 25, 2026)",page does not say awaiting

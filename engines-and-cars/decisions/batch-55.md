@@ -1,0 +1,173 @@
+
+## Checking (2026-12-25 05:06 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-55-check.csv. No record was removed.
+- Twenty-six records or more have no usable picture (Commons only was searched).
+- RS-055-011: the Canberra society page showed a browser check, so its facts were removed or re-sourced from Transport Heritage NSW.
+
+## Calls and gaps by record
+
+- RS-055-001: Maker is not named on the page, only England, so maker is blank.
+- RS-055-001: Number built is not stated.
+- RS-055-001: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-001 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-002: Axle centres are also given on the page: 11 ft 6 in (3.51 m).
+- RS-055-002: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-002 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-002 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-003: Seat count, gauge and size are not on the page and are left blank.
+- RS-055-003: searched, none found: side, front, three-quarter, drawing
+- RS-055-003 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-004: The Powerhouse collection site refuses automated fetches of its object pages, so the museum's Google Arts & Culture page was used.
+- RS-055-004: The page shows Eveleigh Carriage Workshops as a location, not clearly as the builder, so maker is blank.
+- RS-055-004: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-004 (pictures): File:Powerhouse Museum, Sydney - 2016-02-13 - Andy Mabbett - 35.jpg shows second class car No. 9 in the same museum, not the Governor's carriage; left out.
+- RS-055-004 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-005: Bogie centres are given on the page as 7.34 m (24 ft 1 in), which supports the bogie tag.
+- RS-055-005: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-005 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-005 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-006: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-006 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-006 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-007: Builder is not stated on the page.
+- RS-055-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-007 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-007 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-008: The page also gives vehicle length 25 ft 2 in, width 6 ft 3 in and height 9 ft 5 in.
+- RS-055-008: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-008 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-009: The page gives two condemning dates for Onkaparinga, 19 October 1972 and 1969; both are noted.
+- RS-055-009: 18 berths is nine compartments times two.
+- RS-055-009: The same programme's page for car BE42 (RS-055-010) calls these cars first class: '14 first class sleeping cars'.
+- RS-055-009: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-009 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-009 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-010: Width 9 ft 6 in, height 13 ft 8 in and bogie centres 53 ft 10 in are also on the page.
+- RS-055-010: Steel protection panels were later fixed over the timber outside.
+- RS-055-010: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-010 (pictures): Pictures of Victorian Railways car 25BE were left out: nothing seen ties that car to the joint stock in the record.
+- RS-055-010 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-010 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-011: Berths and size are not on the pages.
+- RS-055-011: canberrarail.org.au showed a browser check at the fact check, so its quotes could not be re-read then; Transport Heritage NSW was added as a second source.
+- RS-055-011: searched, none found: side, front, three-quarter, drawing
+- RS-055-011 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-012: The page gives order years, not build years, for the class.
+- RS-055-012: searched, none found: side, front, interior, drawing
+- RS-055-012 (pictures): P01 DO NOT USE: photographer given as unknown, so nothing shows who granted the license.
+- RS-055-012 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-012 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-013: Berths, length and class size are not on the page.
+- RS-055-013: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-013 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-013 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-014: Charles Evans recommended the design; the page does not call him the designer, so designer is blank.
+- RS-055-014: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-014 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-015: The page gives 76 tons in its data line and 75 tons in its text; both are kept.
+- RS-055-015: Uneconomical is the page's own word: 'proved uneconomical'.
+- RS-055-015: Seats are not stated.
+- RS-055-015: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-015 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-015 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-016: The page's data line turns 76 ft 7 in into 21.81 m, its text into 23.42 m; the feet and inches agree in both places.
+- RS-055-016: Width 10 ft 6 in and height 14 ft 6 in are also on the page.
+- RS-055-016: searched, none found: side, front, three-quarter, drawing
+- RS-055-016 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-016 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-017: The page prints the 1934 cost in dollars, though Australia used pounds then; it is kept as printed and may be a conversion.
+- RS-055-017: searched, none found: side, front, three-quarter, drawing
+- RS-055-017 (pictures): P01 DO NOT USE: CC0 tag on an archive photograph; the details read do not show who applied it.
+- RS-055-017 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-017 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-018: The page numbers the class 600-607 in its data line and 600-608 in its text; both say 8 cars.
+- RS-055-018: The matching first class cars were 500-503 (4 cars).
+- RS-055-018: Width 9 ft 6 in and height 13 ft 2 in are also on the page.
+- RS-055-018: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-018 (pictures): A picture of steel car No. 700 was left out: another number series.
+- RS-055-018 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-018 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-019: searched, none found: front, three-quarter, interior, drawing
+- RS-055-019 (pictures): File:Ex Overland sleeping carriage Dorai.jpg (CC0) was left out: neither the file page nor the record says Dorai is one of the ten roomette cars.
+- RS-055-019 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-019 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-020: The page says two train sets but three cars in the class; the third is not explained in the text read.
+- RS-055-020: The country is Australia by the railway it was built for; the maker was German.
+- RS-055-020: searched, none found: side, front, three-quarter, drawing
+- RS-055-020 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-020 (pictures): A Commons set of about 135 pictures titled National Railway Museum, Port Adelaide in April 2026 has no car names in its titles and was not opened; it may show this car.
+- RS-055-021: Metric figures are as printed on the page, so no conversion was added.
+- RS-055-021: 14 berths is seven compartments times two.
+- RS-055-021: The page does not say how many were built.
+- RS-055-021: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-021 (pictures): File:Sunlander sleeping car Roma St Platform 10 Brisbane P1290110.jpg shows car 1536; its class is not stated, so it was left out.
+- RS-055-021 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-022: Only Wikipedia was found for this type apart from enthusiast sites, so it is the source; page read as a stored copy of 4 September 2026.
+- RS-055-022: Survivors of the ARL type alone are not stated, so survivors_today is blank.
+- RS-055-022: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-022 (pictures): Pictures of Indian Pacific cars were left out: no class code is readable or stated.
+- RS-055-022 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-023: The society's list gives 'NZR rebuild 1874' for D 26, so 1874 is not entered as first_built.
+- RS-055-023: No opened source gives length, seats or number built.
+- RS-055-023: Papers Past shows a bot check to the fetch tool, so newspaper reports there were skipped.
+- RS-055-023: searched, none found: front, three-quarter, interior, drawing
+- RS-055-023 (pictures): P01 DO NOT USE: public-domain tag on a scan from a 1980 book with no photographer named.
+- RS-055-023 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-024: Petone's 44 ft car and Addington's 43 ft 9 in car are treated as one type because date, roof and size match; no source says they share a drawing.
+- RS-055-024: The MOTAT page gives drawing numbers X 1703 and 2275 for bodies.
+- RS-055-024: Papers Past shows a bot check to the fetch tool, so newspaper reports there were skipped.
+- RS-055-024: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-024 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-025: The Merrifield paper gives Jackson & Sharp, 1902, for the earlier American-built batch (its caption is of WMR 36) and 'built 1904' for No. 42; the Thorndon cars are the subject here.
+- RS-055-025: The Merrifield paper gives a build range starting 1904, the society report gives 1906-07 as the second batch.
+- RS-055-025: The paper gives 14 main lifting windows and 14 clerestory windows a side, useful for build notes.
+- RS-055-025: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-025 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-026: Tagged bogie because the other Af car (863) is listed as bogie; the Af 941 page does not state wheels, so wheel_arrangement is blank.
+- RS-055-026: The page also says NZR used the car to check tunnel clearances for the Silver Star cars.
+- RS-055-026: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-026 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-027: Main-line and suburban versions share the length but not the interior; both are kept in one record and labelled.
+- RS-055-027: The sources spell the seat maker 'Scarret'.
+- RS-055-027: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-027 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-028: Aa 1024 originally had compartments of 19 ft 7 in each (Plains Railway page).
+- RS-055-028: Aa 1265 was built with two compartments and a centre toilet; the single 51-seat room is a later form.
+- RS-055-028: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-028 (pictures): File:Steam Inc passenger carriages.jpg shows three red wooden cars with no readable number; left out.
+- RS-055-028 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-029: The source page contradicts itself on the workshop: Petone in the history, Addington in the table. Both kept.
+- RS-055-029: 'vitron enamel' is the page's wording.
+- RS-055-029: Papers Past shows a bot check to the fetch tool, so newspaper reports there were skipped.
+- RS-055-029: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-029 (pictures): Hillside sleeping car pictures dated 1925 and 1926 were left out: older than the 1927 type in the record.
+- RS-055-029 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-030: The A 1859 page gives an overall length of 52 ft 6 in, which does not fit its own 56 ft description, so that figure is left out.
+- RS-055-030: Panorama rebuilds have their own record, RS-055-033.
+- RS-055-030: The Maymorn page counts 'six carriages' but one is guard's van F 605.
+- RS-055-030: searched, none found: front, three-quarter, interior, drawing
+- RS-055-030 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-031: The cars worked together as sets, so they share one record; figures from A 2011 are labelled.
+- RS-055-031: Papers Past shows a bot check to the fetch tool, so newspaper reports there were skipped.
+- RS-055-031: The Railways Magazine page (nzetc) led to a page with only a bot-check script, so it was skipped.
+- RS-055-031: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-031 (pictures): File:Queen Elizabeth II standing on platform of her railway carriage at Masterton (15 January 1954, Archives New Zealand) was left out: AJ is painted on the end, and the record ties no car with those letters to this type.
+- RS-055-031 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-032: Wikipedia is the only readable source found. The same article gives 8 June and 10 June 1979 as the last date, so only the month is entered.
+- RS-055-032: The article says the fleet was sold in 1990 and rebuilt for an Asian luxury train; survivors_today is blank because no current page was opened.
+- RS-055-032: Gauge is New Zealand's, as built; the cars were later regauged to metre gauge.
+- RS-055-032: Papers Past shows a bot check to the fetch tool, so newspaper reports there were skipped.
+- RS-055-032: searched, none found: side, front, three-quarter, interior, drawing
+- RS-055-032 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-033: A rebuilt type, given its own record because body sides and windows are new and it is in service terms a separate class; original cars are in RS-055-030.
+- RS-055-033: AO 83 has large windows and a rear observation window (Steam Incorporated page), useful for build notes.
+- RS-055-033: No opened source gives the seats or the number converted.
+- RS-055-033: searched, none found: side, front, three-quarter, drawing
+- RS-055-033 (pictures): P01 (Inside TranzAlpine train carriage.jpg) removed at the check: the page names only the train, not the carriage class, and no number is visible.
+- RS-055-033 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
+- RS-055-034: Three sources give three totals (17, 16 and 18). Each count is kept with its source.
+- RS-055-034: The project abstract says 'First passenger car to be designed & built in NZ for 73 years'; the newspaper says since 1941. Not entered in the row.
+- RS-055-034: The newspaper gives 52 sq m of glass in side and roof windows, useful for build notes.
+- RS-055-034: searched, none found: side, front, drawing
+- RS-055-034 (pictures): Commons searched by category, name and number in grouped searches; at most two pictures taken per type, so other files may exist.
