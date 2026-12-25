@@ -1,0 +1,6 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-181-001,South Korea,Korean National Railroad,1985,Saemaul,,,,28.98,won,other: passenger-km,"Revenue per passenger-km in 1985: 28.98 won, against a cost of 25.78 won. This is average income, not a ticket price."
+FARE-181-002,South Korea,Korean National Railroad,1985,Mugunghwa,,,,18.90,won,other: passenger-km,"Revenue per passenger-km in 1985: 18.90 won, against a cost of 11.91 won. This is average income, not a ticket price."
+FARE-181-003,South Korea,Korean National Railroad,1985,Tongil,,,,13.94,won,other: passenger-km,"Revenue per passenger-km in 1985: 13.94 won, against a cost of 11.69 won. This is average income, not a ticket price."
+FARE-181-004,South Korea,Korean National Railroad,1985,Pidulgi,,,,7.82,won,other: passenger-km,"Revenue per passenger-km in 1985: 7.82 won, against a cost of 30.67 won. This is average income, not a ticket price."
+FARE-181-005,South Korea,Korean National Railroad,1985,SMESRS,,,,11.16,won,other: passenger-km,"Revenue per passenger-km in 1985: 11.16 won, against a cost of 10.58 won. This is average income, not a ticket price. SMESRS is the Seoul Metropolitan Electric Suburban Railway System."
