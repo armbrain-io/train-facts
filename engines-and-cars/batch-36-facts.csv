@@ -3,7 +3,9 @@ RS-036-001,name,FS Class E.430,,,https://lombardiabeniculturali.it/scienza-tecno
 RS-036-001,kind,electric,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00380,other site,Ogni asse dispone di un motore di trazione a 14 poli,Each axle has a 14-pole traction motor
 RS-036-001,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00380,other site,per il servizio sulle linee valtellinesi,for service on the Valtellina lines
 RS-036-001,railroad,"Ferrovia della Valtellina, later Ferrovie dello Stato (FS)",,,https://en.wikipedia.org/wiki/FS_Class_E.430,Wikipedia,Ferrovia della Valtellina,
+RS-036-001,railroad,later Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00380,other site,Gr. E 430-001 FS,
 RS-036-001,maker,"Ganz, Budapest",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00380,other site,Ganz,
+RS-036-001,maker,Ganz with MÁVAG,,1901,https://en.wikipedia.org/wiki/FS_Class_E.430,Wikipedia,They were built for Ferrovia della Valtellina by Ganz and MÁVAG in 1901,
 RS-036-001,designer,Kálmán Kandó,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00380,other site,Kandò Kàlmàn,
 RS-036-001,first_built,1901,,1901,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00380,other site,1901,
 RS-036-001,number_built,2 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00380,other site,"è l'unico, dei soli due costruiti, ad essere sopravvissuto",it is the only one of just two built to have survived
@@ -21,13 +23,13 @@ RS-036-002,kind,electric,,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedi
 RS-036-002,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,used in Italy,
 RS-036-002,maker,Ganz,,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,Ganz,
 RS-036-002,first_built,1905,,1905,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,1905,
-RS-036-002,number_built,4 (whole class),,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,entered in service in a small batch of 4 units.,
+RS-036-002,number_built,4 (whole class),,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,entered in service in a small batch of 4 units,
 RS-036-002,wheel_arrangement,1'C1',,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,1′C1′,
 RS-036-002,weight,64.6 t (engine),t,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,64.6 t (63.6 long tons; 71.2 short tons),
 RS-036-002,power,"1,250 kW (rating basis not stated)",kW,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,"1,250 kW (1,680 hp)",
 RS-036-002,top_speed,maximum: 71.2 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,71.2 km/h (44.2 mph),
 RS-036-002,fuel_or_current,"three-phase AC, 3.6 kV, 16.7 Hz, overhead",kV; Hz,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,Three-phase 3.6 kV 16.7 Hz Catenary,
-RS-036-002,known_faults,a series of problems (not itemised here),,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,The E.380s showed a series of problems,
+RS-036-002,known_faults,a series of problems (not itemised here); two were rebuilt as Class E.390,,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,"The E.380s showed a series of problems, so that two were refurbished as E.390.",
 RS-036-002,retired,after a short service period (date unknown),,,https://en.wikipedia.org/wiki/FS_Class_E.380,Wikipedia,led both classes to be retired after a short service period.,
 RS-036-003,name,FS Class E.550,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,"I locomotori del Gr. E 550, apparsi nel 1908","The Gr. E 550 locomotives, which appeared in 1908"
 RS-036-003,kind,electric,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,due motori ad alta tensione,two high-voltage motors
@@ -42,25 +44,31 @@ RS-036-003,wheel_arrangement,E (0-10-0),,,https://lombardiabeniculturali.it/scie
 RS-036-003,track_gauge,1435 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,"scartamento, 1435 mm","gauge, 1435 mm"
 RS-036-003,length,9520 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,9520,
 RS-036-003,weight,about 60.1 t (engine),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,60.1,
+RS-036-003,weight,63 t (Wikipedia),t,,https://en.wikipedia.org/wiki/FS_Class_E.550,Wikipedia,63 t (62 long tons; 69 short tons),
 RS-036-003,power,about 1570 kW (rating basis not stated),kW,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,1570,
+RS-036-003,power,"1,500 kW (Wikipedia, rating basis not stated)",kW,,https://en.wikipedia.org/wiki/FS_Class_E.550,Wikipedia,"1,500 kW (2,000 hp)",
 RS-036-003,pulling_force,maximum: about 135 kN,kN,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,"sforza massimo di trazione, 135 kN","maximum tractive effort, 135 kN"
 RS-036-003,top_speed,maximum: 50 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,"velocità massima, 50 km/h","maximum speed, 50 km/h"
 RS-036-003,fuel_or_current,"three-phase AC, 3,400 V, 15.8 Hz, overhead",V; Hz,,https://en.wikipedia.org/wiki/FS_Class_E.550,Wikipedia,"Three-phase 3,400 V 15.8 Hz Catenary",
 RS-036-003,what_it_pulled,heavy goods trains of up to 380 tonnes on steep mountain lines,t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,erano in grado di trainare sulle ripide linee montane treni merci pesanti fino a 380 tonnellate,they could haul heavy goods trains of up to 380 tonnes on the steep mountain lines
 RS-036-003,retired,in service until 1965,,1965,https://en.wikipedia.org/wiki/FS_Class_E.550,Wikipedia,remained in service until 1965,
+RS-036-003,retired,some in service for almost 70 years,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,alcuni dei quali rimasti in servizio per quasi 70 anni,some of which stayed in service for almost 70 years
 RS-036-003,survivors_today,"No. E.550.030 at the national science and technology museum, Milan (checked 2026-12-25)",,2026,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00381,other site,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Leonardo da Vinci Museum of Science and Technology - Rail Transport Pavilion
 RS-036-004,name,FS Class E.330,,,https://en.wikipedia.org/wiki/FS_Class_E.330,Wikipedia,All the E.330s were phased out during the 1960s.,
 RS-036-004,kind,electric,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,due motori asincroni trifasi,two three-phase asynchronous motors
 RS-036-004,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,"tra la linea Monza-Lecco, Genova-Savona e successivamente Genova-Livorno","between the Monza-Lecco, Genoa-Savona and later Genoa-Livorno lines"
 RS-036-004,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,Gr. E 330-008 FS,
-RS-036-004,maker,Società Italiana Westinghouse (electrical part) and Breda (mechanical part) for Nos. 001-008,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,Società Italiana Westinghouse; Breda,
+RS-036-004,maker,"Società Italiana Westinghouse, Vado Ligure (electrical part), for Nos. 001-008",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,le unità con numeri da 001 a 008 vennero costruite dalla Società Italiana Westinghouse di Vado Ligure,the units numbered 001 to 008 were built by Società Italiana Westinghouse of Vado Ligure
+RS-036-004,maker,Breda (mechanical part) for Nos. 001-008,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,la parte meccanica venne realizzata dalla Breda,the mechanical part was made by Breda
 RS-036-004,first_built,1914,,1914,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,Questo modello di locomotiva venne prodotto nel 1914 in 16 esemplari,This type of locomotive was produced in 1914 in 16 examples
 RS-036-004,last_built,1914,,1914,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,Questo modello di locomotiva venne prodotto nel 1914 in 16 esemplari,This type of locomotive was produced in 1914 in 16 examples
 RS-036-004,number_built,16 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,"in 16 esemplari, numerati da 001 a 016","in 16 examples, numbered 001 to 016"
 RS-036-004,wheel_arrangement,1'C1',,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,un rodiggio 1'C1' a scartamento universale,a 1'C1' wheel arrangement of standard gauge
 RS-036-004,track_gauge,1435 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,1435,
 RS-036-004,length,about 11110 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,11110,
+RS-036-004,length,11.008 m (Wikipedia),m,,https://en.wikipedia.org/wiki/FS_Class_E.330,Wikipedia,11.008 m (36 ft 1+3⁄8 in),
 RS-036-004,weight,about 74 t (engine),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,74,
+RS-036-004,weight,73 t (Wikipedia),t,,https://en.wikipedia.org/wiki/FS_Class_E.330,Wikipedia,73 t (72 long tons; 80 short tons),
 RS-036-004,power,2000 kW (rating basis not stated),kW,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,2000,
 RS-036-004,top_speed,maximum: 100 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00382,other site,"velocità massima, km/h, 100","maximum speed, km/h, 100"
 RS-036-004,fuel_or_current,"three-phase AC, 3.6 kV, 16.7 Hz, overhead",kV; Hz,,https://en.wikipedia.org/wiki/FS_Class_E.330,Wikipedia,Three-phase 3.6 kV 16.7 Hz Catenary,
@@ -93,10 +101,11 @@ RS-036-006,weight,91 tonnes (engine),t,,https://en.wikipedia.org/wiki/FS_Class_E
 RS-036-006,power,"2,000 kW (rating basis not stated)",kW,,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,"2,000 kW (2,700 hp)",
 RS-036-006,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,100 km/h (62 mph),
 RS-036-006,fuel_or_current,"three-phase AC, 3.6 kV, 16.7 Hz, overhead",kV; Hz,,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,"Three-phase overhead line 3.6 kV, 16.7 Hz",
-RS-036-006,what_it_pulled,"fast, heavy international trains",,,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,These lines were used by fast and important international trains with heavy loads,
+RS-036-006,what_it_pulled,designed for heavy trains at 100 km/h,,,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,suitable for hauling heavy trains at 100 km/h (62 mph),
 RS-036-006,known_faults,"weak pull in cascade connection, when starting and uphill",,,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,"gave insufficient tractive effort, affecting performance during starting and uphill travel",
 RS-036-006,survivors_today,"No. E.431.027 at the Piedmont Railway Museum, Savigliano (checked 2026-12-21)",,2026,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,E.431.027 is exhibited at the Savigliano site of the Piedmont Railway Museum,
 RS-036-006,survivors_today,"No. E.431.027 at the Piedmont Railway Museum, Savigliano",,2006,https://www.ferrovie.it/portale/articoli/3088/pdf,magazine,presso il Museo Ferroviario Piemontese di Savigliano (CN),at the Piedmont Railway Museum in Savigliano (CN)
+RS-036-006,survivors_today,"No. E.431.037 at the Technical Museum of Speyer, Germany",,2026,https://en.wikipedia.org/wiki/FS_Class_E.431,Wikipedia,E.431.037 is in the Technical Museum of Speyer,
 RS-036-007,name,FS Class E.333,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,La locomotiva E.333.026 è stata restaurata nei primi mesi del 1987,Locomotive E.333.026 was restored in the first months of 1987
 RS-036-007,kind,electric,,,https://en.wikipedia.org/wiki/FS_Class_E.333,Wikipedia,"Three-phase overhead line 3.6 kV, 16.7 Hz",
 RS-036-007,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.333,Wikipedia,It is now exhibited at the National Railway Museum of Pietrarsa.,
@@ -104,6 +113,7 @@ RS-036-007,railroad,Ferrovie dello Stato (FS),,,https://www.ferrovie.it/portale/
 RS-036-007,maker,Nicola Romeo (CEMSA),,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Fabbrica Nicola Romeo (CEMSA),Maker Nicola Romeo (CEMSA)
 RS-036-007,designer,Kálmán Kandó,,,https://en.wikipedia.org/wiki/FS_Class_E.333,Wikipedia,They were designed by Kálmán Kandó for hauling fast passenger trains.,
 RS-036-007,first_built,1923,,1923,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,La fornitura si concluse nell'arco di poco più di un anno fra il settembre1923 ed il dicembre 1924.,"Delivery was completed in little more than a year, between September 1923 and December 1924."
+RS-036-007,first_built,1922 (Wikipedia),,1922,https://en.wikipedia.org/wiki/FS_Class_E.333,Wikipedia,1922-1924,
 RS-036-007,last_built,1924,,1924,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,La fornitura si concluse nell'arco di poco più di un anno fra il settembre1923 ed il dicembre 1924.,"Delivery was completed in little more than a year, between September 1923 and December 1924."
 RS-036-007,number_built,40 (whole class),,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,"L'intero gruppo, costitito da 40 unità","The whole class, made up of 40 units"
 RS-036-007,wheel_arrangement,1'C1',,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Rodiggio UIC 1'C1',UIC wheel arrangement 1'C1'
@@ -122,6 +132,8 @@ RS-036-008,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/
 RS-036-008,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00383,other site,Gr. E 321-012 FS,
 RS-036-008,maker,"Tecnomasio Italiano Brown Boveri, Vado Ligure (No. 012)",,1927,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00383,other site,TECNOMASIO ITALIANO / BROWN-BOVERI / OFFICINE DI VADO LIGURE / N. 2631 1927,Tecnomasio Italiano Brown-Boveri / Vado Ligure works / No. 2631 1927
 RS-036-008,first_built,1923 (first appeared),,1923,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00383,other site,"I locomotori del Gruppo 321, apparsi nel 1923","The Class 321 locomotives, which appeared in 1923"
+RS-036-008,first_built,1921 (ferrovie.it),,1921,https://www.ferrovie.it/portale/articoli/90/pdf,magazine,"le locomotive gruppo E.320/321, rispettivamente realizzate il 1913 e il 1921","the Class E.320/321 locomotives, made in 1913 and 1921 respectively"
+RS-036-008,first_built,second series ordered in 1927,,1927,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00383,other site,nel 1927 venne commissionata una seconda serie di locomotori Gr. 321,in 1927 a second series of Class 321 locomotives was ordered
 RS-036-008,wheel_arrangement,1'C1',,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00383,other site,con rodiggio 1'C1',with 1'C1' wheel arrangement
 RS-036-008,track_gauge,1435 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00383,other site,1435,
 RS-036-008,length,about 12770 mm (second series),mm,1927,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00383,other site,12770,
@@ -145,6 +157,8 @@ RS-036-009,length,"14,950 mm",mm,,https://www.fondazionefs.it/content/dam/fondaz
 RS-036-009,weight,"93,000 kg in service (engine)",kg,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,Massa in servizio 93.000,"Mass in service 93,000"
 RS-036-009,power,"hourly: 2,100 kW",kW,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,Potenza oraria 2.100 kW,"Hourly power 2,100 kW"
 RS-036-009,power,"continuous: 1,890 kW",kW,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,Potenza continua 1.890 kW,"Continuous power 1,890 kW"
+RS-036-009,power,"hourly: from 1,650 to 2,100 kW across the class",kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,other site,da 1650 kW a 2100 kW,from 1650 kW to 2100 kW
+RS-036-009,power,"continuous: from 1,350 to 1,890 kW across the class",kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,other site,da 1350 kW a 1890 kW,from 1350 kW to 1890 kW
 RS-036-009,top_speed,maximum: 95 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,other site,95 km/h,
 RS-036-009,fuel_or_current,"DC, 3,000 V",V,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,other site,a 3000 V c/c,at 3000 V DC
 RS-036-009,what_it_pulled,heavy goods trains and fast passenger trains,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,other site,al traino sia di pesanti treni merci che di veloci convogli passeggeri,hauling both heavy goods trains and fast passenger trains
@@ -197,13 +211,17 @@ RS-036-012,designer,Giuseppe Bianchi,,,https://en.wikipedia.org/wiki/FS_Class_E.
 RS-036-012,designer,Giuseppe Bianchi,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,dell'ing. Bianchi,of the engineer Bianchi
 RS-036-012,first_built,1930,,1930,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,la prima di due locomotive costruite nel 1930,the first of two locomotives built in 1930
 RS-036-012,last_built,1932,,1932,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,la seconda comprendente le successive 10 realizzate tutte nel 1932.,"the second comprising the following 10, all made in 1932."
+RS-036-012,last_built,January 1933 (Wikipedia),,1933,https://en.wikipedia.org/wiki/FS_Class_E.326,Wikipedia,outshopped from November 1932 to January 1933,
 RS-036-012,number_built,12 (whole class),,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Le dodici macchine costituenti il gruppo E.326,The twelve engines making up class E.326
 RS-036-012,wheel_arrangement,2'Co2',,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Rodiggio UIC 2'Co2',UIC wheel arrangement 2'Co2'
 RS-036-012,length,16.300 m (Nos. 1 and 2: 16 m),m,,https://en.wikipedia.org/wiki/FS_Class_E.326,Wikipedia,16.300 m (53 ft 6 in) Units 1 and 2 were 16 m (52 ft 6 in) long,
 RS-036-012,weight,"112,000 kg in service (engine)",kg,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Massa in servizio 112.000,"Mass in service 112,000"
+RS-036-012,weight,114.4 tonnes (Wikipedia),t,,https://en.wikipedia.org/wiki/FS_Class_E.326,Wikipedia,114.4 tonnes (112.6 long tons; 126.1 short tons),
 RS-036-012,power,"hourly: 1,880 kW",kW,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Potenza oraria 1.880 kW,"Hourly power 1,880 kW"
+RS-036-012,power,"2,100 kW (Wikipedia, rating basis not stated)",kW,,https://en.wikipedia.org/wiki/FS_Class_E.326,Wikipedia,"2,100 kW (2,800 hp)",
 RS-036-012,top_speed,maximum: 140 km/h,km/h,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Velocità max. 140 km/h,Maximum speed 140 km/h
 RS-036-012,top_speed,"service: later cut to 130, then 105, then 95 km/h",km/h,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,prima a 130 e successivamente a 105 ed infine a 95 km/h.,"first to 130, then to 105 and finally to 95 km/h."
+RS-036-012,top_speed,certified maximum: 130 km/h; later limited to 90 km/h (Wikipedia),km/h,,https://en.wikipedia.org/wiki/FS_Class_E.326,Wikipedia,"130 km/h (81 mph), later limited to 90 km/h (56 mph)",
 RS-036-012,fuel_or_current,"DC, 3000 V, overhead",V,,https://en.wikipedia.org/wiki/FS_Class_E.326,Wikipedia,3000 V DC overhead line,
 RS-036-012,what_it_pulled,prestige fast trains; local trains at the end,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,per il servizio alla testa di treni di prestigio sulla Direttissima verso Firenze,for service at the head of prestige trains on the Direttissima towards Florence
 RS-036-012,what_it_pulled,local trains at the end,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,fino agli anni '80 che la videro miseramente alla trazione di treni locali,"until the 1980s, which saw it sadly hauling local trains"
@@ -214,6 +232,7 @@ RS-036-013,name,FAV Class E.440,,,https://www.fsitaliane.it/content/dam/fsitalia
 RS-036-013,kind,electric,,,https://en.wikipedia.org/wiki/FAV_Class_E.440,Wikipedia,"Three-phase AC 3,600V, 16.7 Hz",
 RS-036-013,country,Italy,,,https://en.wikipedia.org/wiki/FAV_Class_E.440,Wikipedia,the operation between Sondrio and Tirano,
 RS-036-013,railroad,FAV (Sondrio-Tirano line),,,https://en.wikipedia.org/wiki/FAV_Class_E.440,Wikipedia,the operation between Sondrio and Tirano,
+RS-036-013,railroad,Ferrovia Alta Valtellina (FAV),,,https://en.wikipedia.org/wiki/FAV_Class_E.440,Wikipedia,Ferrovia Alta Valtellina,
 RS-036-013,maker,"CEMSA, Saronno (Nos. 1-3); OM and TIBB (No. 4)",,,https://en.wikipedia.org/wiki/FAV_Class_E.440,Wikipedia,"1-3, CEMSA 4, OM and TIBB",
 RS-036-013,maker,"CEMSA, Saronno",,1932,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. FAV E 440.003, costr. CEMSA-Saronno, 1932,","Loco FAV E 440.003, built by CEMSA, Saronno, 1932,"
 RS-036-013,first_built,1932,,1932,https://en.wikipedia.org/wiki/FAV_Class_E.440,Wikipedia,1932,
@@ -247,6 +266,7 @@ RS-036-014,what_it_pulled,about 500 tonnes on the level,t,,https://www.ferrovie.
 RS-036-014,replaced_by,E.646,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,fino a quando non furono sostituite dalle più potenti e versatili E.646,until they were replaced by the more powerful and versatile E.646
 RS-036-014,why_replaced,the E.646 was more powerful and versatile,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,fino a quando non furono sostituite dalle più potenti e versatili E.646,until they were replaced by the more powerful and versatile E.646
 RS-036-014,survivors_today,"No. E.428.209 at the national railway museum, Pietrarsa, among others (checked 2026-12-22)",,2026,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. E 428.209, costr. Tecnomasio-BB, 1934","Loco E 428.209, built by Tecnomasio-BB, 1934"
+RS-036-014,survivors_today,"Nos. E.428.014 and 058, fit to run historic trains",,,https://www.ferrovie.it/portale/articoli/3418/pdf,magazine,"della prima serie restano solo due esemplari entrambi atti all'esercizio per treni storici, la E.428.014 e 058","of the first series only two examples remain, both fit to run historic trains, E.428.014 and 058"
 RS-036-015,name,FS Class E.636,,,https://trasporti-italia.com/?p=3988,magazine,Le prime locomotive E636 furono consegnate alle Fs nel 1940,The first E636 locomotives were delivered to the FS in 1940
 RS-036-015,kind,electric,,,https://trasporti-italia.com/?p=3988,magazine,dotate di sei motori di trazione della potenza complessiva di 2.100 kW,"fitted with six traction motors with a total power of 2,100 kW"
 RS-036-015,country,Italy,,,https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW5w1-0001531,other site,Locomotiva elettrica E.636.050 per le Ferrovie dello Stato costruita dalla Breda,"Electric locomotive E.636.050 for the Ferrovie dello Stato, built by Breda"
@@ -256,6 +276,7 @@ RS-036-015,first_built,1940,,1940,https://www.ferrovie.it/portale/articoli/248/p
 RS-036-015,last_built,1962,,1962,https://www.ferrovie.it/portale/articoli/248/pdf,magazine,furono costruiti tra il 1940 ed il 1962,were built between 1940 and 1962
 RS-036-015,number_built,469 (whole class),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,other site,costruite in 469 esemplari,built in 469 examples
 RS-036-015,wheel_arrangement,Bo'Bo'Bo',,,https://www.ferrovie.it/portale/articoli/248/pdf,magazine,Caratterizzati dal rodiggio B0'B0'B0',Marked by the B0'B0'B0' wheel arrangement
+RS-036-015,wheel_arrangement,"Bo'Bo'Bo', with a two-part articulated body",,,https://en.wikipedia.org/wiki/FS_Class_E.636,Wikipedia,"The locomotive is formed by two half carbodies, pivoting over the central bogie.",
 RS-036-015,length,"18,250 mm",mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,other site,18.250 mm,
 RS-036-015,power,"hourly: 2,100 kW",kW,,https://en.wikipedia.org/wiki/FS_Class_E.636,Wikipedia,"2,100 kW (2,800 hp)",
 RS-036-015,power,"continuous: 1,890 kW",kW,,https://www.ferrovie.it/portale/articoli/248/pdf,magazine,sviluppare una potenza continua di 1.890 kW,"develop a continuous power of 1,890 kW"
@@ -268,7 +289,7 @@ RS-036-015,what_it_pulled,triple-headed work on the Fréjus line,,,https://trasp
 RS-036-015,known_faults,mechanical weaknesses in the first 108 engines,,,https://en.wikipedia.org/wiki/FS_Class_E.636,Wikipedia,the first 108 units showed some mechanical weaknesses in those points,
 RS-036-015,retired,2006,,2006,https://trasporti-italia.com/?p=3988,magazine,le E636 non circolano più sulle reti dell’infrastruttura nazionale dal 2006,the E636 have not run on the national network since 2006
 RS-036-015,why_replaced,more modern and powerful engines arrived,,,https://trasporti-italia.com/?p=3988,magazine,con l’avvento di mezzi più moderni e potenti,with the arrival of more modern and powerful vehicles
-RS-036-015,survivors_today,"No. E.636.002 at the FerAlp Team museum, Bussoleno, among others (checked 2026-12-21)",,2026,https://en.wikipedia.org/wiki/FS_Class_E.636,Wikipedia,"E.636.002 in its original livery, property of FerAlp Team museum in Bussoleno",
+RS-036-015,survivors_today,"No. E.636.002, owned by the FerAlp Team museum, Bussoleno (checked 2026-12-21)",,2026,https://en.wikipedia.org/wiki/FS_Class_E.636,Wikipedia,"E.636.002 in its original livery, property of FerAlp Team museum in Bussoleno",
 RS-036-016,name,FS Class E.424,,,https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW5w1-0001528,other site,Locomotiva elettrica E.424.002 per le Ferrovie dello Stato costruita dalla Breda,"Electric locomotive E.424.002 for the Ferrovie dello Stato, built by Breda"
 RS-036-016,kind,electric,,,https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW5w1-0001528,other site,Locomotiva elettrica E.424.002 per le Ferrovie dello Stato costruita dalla Breda,"Electric locomotive E.424.002 for the Ferrovie dello Stato, built by Breda"
 RS-036-016,country,Italy,,,https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-5w060-0004090,other site,per le Ferrovie Italiane dello Stato,for the Italian State Railways
@@ -276,18 +297,21 @@ RS-036-016,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.i
 RS-036-016,maker,Breda and others,,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,"Breda, Off. Savigliano, Off. Reggiane/Ercole Marelli, OM/CGE, Ansaldo, TIBB",
 RS-036-016,designer,Giuseppe Bianchi (original design),,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,had been devised by Giuseppe Bianchi,
 RS-036-016,first_built,1943,,1943,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,The locomotives have been built in four series starting from 1943,
+RS-036-016,first_built,1939 (Lombardy heritage register),,1939,https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW5w1-0001528,other site,costruite tra il 1939 e il 1951 per le Ferrovie dello Stato,built between 1939 and 1951 for the Italian State Railways
 RS-036-016,last_built,1951,,1951,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,1943-1951,
 RS-036-016,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,Bo′Bo′,
 RS-036-016,length,15.540 m,m,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,15.540 m (50 ft 11+3⁄4 in),
 RS-036-016,power,hourly: 2000 CV,CV,,https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-5w060-0004090,other site,Potenza oraria complessiva 2000 CV./ per le Ferrovie Italiane dello Stato,Total hourly power 2000 metric horsepower / for the Italian State Railways
 RS-036-016,pulling_force,168 kN,kN,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,"168 kN (38,000 lb_{f})",
-RS-036-016,top_speed,maximum: 120 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,120 km/h (75 mph),
+RS-036-016,top_speed,maximum: 120 km/h (some units),km/h,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,120 km/h (75 mph),
+RS-036-016,top_speed,maximum: 100 km/h (Nos. 004-013),km/h,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,"max speed 100 km/h (62 mph), 19/65 gear ratio",
+RS-036-016,top_speed,maximum: 100 km/h (Nos. 039-056 and 079-158),km/h,,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,"039-056 and 079-158: units with 92-250 motors, 16/65 gear ratio for a max speed of 100 km/h (62 mph)",
 RS-036-016,fuel_or_current,"DC, 3000 V",V,,https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-5w060-0004090,other site,Gruppo E 424 - Equipaggiamento elettrico per c.c.a 3000 V/ con 4 motori,Class E 424 - Electrical equipment for 3000 V DC / with 4 motors
 RS-036-016,what_it_pulled,local trains with many stops,,,https://www.ferrovie.it/portale/articoli/90/pdf,magazine,"le ""piccole"" E.424 dal 1943 specializzate nei servizi locali con molte fermate","the ""small"" E.424, from 1943, specialised in local services with many stops"
 RS-036-016,retired,2008,,2008,https://en.wikipedia.org/wiki/FS_Class_E.424,Wikipedia,decommissioned in 2008,
 RS-036-017,name,FS E.645,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,"di cui le prime unità divennero il nuovo gruppo E 645,",of which the first units became the new group E 645
 RS-036-017,kind,electric,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,"Le FS, a partire dalla seconda metà del 1950, progettarono una locomotiva elettrica","From the second half of 1950, FS designed an electric locomotive"
-RS-036-017,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.646,Wikipedia,They were replaced by E.464 engines on regional services.,
+RS-036-017,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.646,Wikipedia,The FS E.645 and E.646 are two classes of similar electric locomotives used on Italian railways.,
 RS-036-017,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,"Le FS, a partire dalla seconda metà del 1950, progettarono una locomotiva elettrica","From the second half of 1950, FS designed an electric locomotive"
 RS-036-017,maker,TIBB (production and industrialization entrusted to it),,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.645,Wikipedia,affidò la produzione e l'industrializzazione a TIBB,entrusted production and industrialization to TIBB
 RS-036-017,first_built,1958,,1958,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Anni di costruzione: 1958 -1965,Years of construction: 1958-1965
@@ -300,11 +324,12 @@ RS-036-017,power,continuous: 3780 kW,kW,,https://www.fondazionefs.it/content/dam
 RS-036-017,pulling_force,286 kN,kN,,https://en.wikipedia.org/wiki/FS_Class_E.646,Wikipedia,"286 kN (64,000 lbf)",
 RS-036-017,top_speed,service: 120 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Velocità: 120 km/h,Speed: 120 km/h
 RS-036-017,what_it_pulled,900-tonne trains on level track at 120 km/h,t,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,in grado di trainare convogli di 900 tonnellate in piano a 120 km/h.,able to haul 900-tonne trains on the level at 120 km/h
-RS-036-017,retired,almost all in 2008,,2008,https://it.wikipedia.org/wiki/Locomotiva_FS_E.645,Wikipedia,quasi tutte le macchine E.645 sono state dismesse nel 2008,almost all the E.645 machines were withdrawn in 2008
+RS-036-017,retired,almost all in 2008 (Italian Wikipedia),,2008,https://it.wikipedia.org/wiki/Locomotiva_FS_E.645,Wikipedia,quasi tutte le macchine E.645 sono state dismesse nel 2008,almost all the E.645 machines were withdrawn in 2008
 RS-036-017,survivors_today,some kept in the FS group's historic fleet (Wikipedia copy retrieved 8 Apr 2025),,2025,https://it.wikipedia.org/wiki/Locomotiva_FS_E.645,Wikipedia,alcune di loro sono state inserite nel parco rotabili storici del Gruppo FS,some of them were placed in the FS Group's historic rolling stock
+RS-036-017,retired,2009 (English Wikipedia),,2009,https://en.wikipedia.org/wiki/FS_Class_E.646,Wikipedia,They were introduced during the 1950s and they were retired in 2009.,
 RS-036-018,name,FS E.646,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Le locomotive del gruppo E 646 furono progettate a partire dal 1953:,The locomotives of group E 646 were designed from 1953
 RS-036-018,kind,electric,,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.645,Wikipedia,Le E.646/E.645 sono un gruppo di locomotive elettriche articolate per treni viaggiatori (E.646),The E.646/E.645 are a group of articulated electric locomotives for passenger trains (E.646)
-RS-036-018,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.646,Wikipedia,They were replaced by E.464 engines on regional services.,
+RS-036-018,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.646,Wikipedia,The FS E.645 and E.646 are two classes of similar electric locomotives used on Italian railways.,
 RS-036-018,railroad,Ferrovie dello Stato (FS),,1958,https://it.wikipedia.org/wiki/Locomotiva_FS_E.645,Wikipedia,Nell'ottobre 1958 i primi esemplari di preserie (E.646.001/005) furono consegnati alle FS,In October 1958 the first pre-series engines (E.646.001/005) were delivered to FS
 RS-036-018,maker,TIBB,,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.645,Wikipedia,affidò la produzione e l'industrializzazione a TIBB,entrusted production and industrialization to TIBB
 RS-036-018,first_built,1958,,1958,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Anni di costruzione: 1958 -1967,Years of construction: 1958-1967
@@ -333,14 +358,16 @@ RS-036-019,wheel_arrangement,Bo'Bo'Bo',,,https://www.fondazionefs.it/content/dam
 RS-036-019,length,"18,290 mm",mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Lunghezza: 18.290 mm,"Length: 18,290 mm"
 RS-036-019,weight,120 t,t,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,la sua possente massa di 120 tonnellate permette il traino di convogli pesanti anche su linee a forte pendenza.,its mighty mass of 120 tonnes lets it haul heavy trains even on steep lines
 RS-036-019,power,one-hour: 4800 kW,kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Potenza oraria: 4800 kW,One-hour power: 4800 kW
-RS-036-019,power,continuous: 3780 kW,kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Potenza continuativa: 3780 kW,Continuous power: 3780 kW
+RS-036-019,power,continuous: 3780 kW (Fondazione FS),kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Potenza continuativa: 3780 kW,Continuous power: 3780 kW
 RS-036-019,pulling_force,249 kN,kN,,https://en.wikipedia.org/wiki/FS_Class_E.656,Wikipedia,"249 kN (56,000 lbf)",
 RS-036-019,top_speed,service: 150 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,Velocità: 150 km/h,Speed: 150 km/h
 RS-036-019,top_speed,"design: 160 km/h, later reduced to 150 km/h",km/h,,https://en.wikipedia.org/wiki/FS_Class_E.656,Wikipedia,"The initial project speed was 160 km/h (99 mph), but later it was reduced to 150 due to stability problems",
 RS-036-019,what_it_pulled,passenger and goods trains,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/05_locomotive_elettriche.pdf,museum,sono destinate al traino di treni passeggeri e merci,are intended to haul passenger and goods trains
 RS-036-019,known_faults,stability problems at the planned 160 km/h,,,https://en.wikipedia.org/wiki/FS_Class_E.656,Wikipedia,later it was reduced to 150 due to stability problems,
 RS-036-019,retired,"2025, apart from historic trains",,2025,https://en.wikipedia.org/wiki/FS_Class_E.656,Wikipedia,Decommissioned in 2025 (except historic trains),
-RS-036-019,survivors_today,E.656.023 restored by Fondazione FS and assigned to FS Treni Turistici Italiani (article of 13 Nov 2025),,2025,https://www.ferrovie.it/portale/articoli/17242/pdf,magazine,è stato restaurato dalla Fondazione FS e assegnato all'esercizio di FS Treni Turistici Italiani.,has been restored by Fondazione FS and assigned to operation by FS Treni Turistici Italiani
+RS-036-019,survivors_today,a significant number restored by Fondazione FS and run by FS Treni Turistici Italiani (article of 13 Nov 2025),,2025,https://www.ferrovie.it/portale/articoli/17242/pdf,magazine,un numero significativo di esemplari è stato restaurato dalla Fondazione FS e assegnato all'esercizio di FS Treni Turistici Italiani.,a significant number of engines has been restored by Fondazione FS and assigned to operation by FS Treni Turistici Italiani
+RS-036-019,power,"continuous: 4,200 kW (Wikipedia)",kW,,https://en.wikipedia.org/wiki/FS_Class_E.656,Wikipedia,"Continuous: 4,200 kW (5,630 hp)",
+RS-036-019,survivors_today,E.656.023 among those still running (article of 13 Nov 2025),,2025,https://www.ferrovie.it/portale/articoli/17242/pdf,magazine,come la stessa E.656.023 continuano quindi a circolare,like E.656.023 itself therefore keep running
 RS-036-020,name,"FS E.444 ""Tartaruga""",,,https://en.wikipedia.org/wiki/FS_Class_E.444,Wikipedia,The locomotives are nicknamed Tartaruga (tortoise).,
 RS-036-020,kind,electric,,,https://en.wikipedia.org/wiki/FS_Class_E.444,Wikipedia,The FS E.444 is a class of Italian railways electric locomotives.,
 RS-036-020,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.444,Wikipedia,The FS E.444 is a class of Italian railways electric locomotives.,
@@ -358,11 +385,12 @@ RS-036-020,known_faults,cab always noisy at high speed (before the E.444R rebuil
 RS-036-020,retired,out of revenue service by June 2020,,2020,https://en.wikipedia.org/wiki/FS_Class_E.444,Wikipedia,"By June 2020, they are no longer used in revenue services",
 RS-036-020,why_replaced,lack of newer safety features,,,https://en.wikipedia.org/wiki/FS_Class_E.444,Wikipedia,the E.444Rs are now undergoing final retirement due to lack of newer safety features.,
 RS-036-020,survivors_today,E.444.001 was the only one of the four prototypes left (article of 26 June 2009),,2009,https://www.ferrovie.it/portale/articoli/1146/pdf,magazine,fino ai giorni nostri è arrivata solo la E.444.001,only E.444.001 has come down to our day
+RS-036-020,power,"4,272 kW (Wikipedia, rating not stated)",kW,,https://en.wikipedia.org/wiki/FS_Class_E.444,Wikipedia,"4,272 kW (5,729 hp)",
 RS-036-021,name,"FS E.633 ""Tigre""",,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,The FS E.632 and E.633 are two classes of Italian railways electric locomotives.,
 RS-036-021,kind,electric,,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,The FS E.632 and E.633 are two classes of Italian railways electric locomotives.,
 RS-036-021,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,The FS E.632 and E.633 are two classes of Italian railways electric locomotives.,
-RS-036-021,railroad,"Ferrovie dello Stato (FS), later Trenitalia",,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,The FS E.632 and E.633 are two classes of Italian railways electric locomotives.,
-RS-036-021,maker,"Fiat, TIBB, Ansaldo, Marelli (first series)",,,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,"I serie Fiat - TIBB, Fiat - Ansaldo, Fiat - Marelli, TIBB,","First series Fiat-TIBB, Fiat-Ansaldo, Fiat-Marelli, TIBB"
+RS-036-021,railroad,Ferrovie dello Stato (FS),,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,The FS E.632 and E.633 are two classes of Italian railways electric locomotives.,
+RS-036-021,maker,"Fiat, TIBB, Ansaldo, Marelli, Sofer (first series)",,,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,"I serie Fiat - TIBB, Fiat - Ansaldo, Fiat - Marelli, TIBB, TIBB - Ansaldo, Sofer - Ansaldo","First series Fiat-TIBB, Fiat-Ansaldo, Fiat-Marelli, TIBB, TIBB-Ansaldo, Sofer-Ansaldo"
 RS-036-021,first_built,1979,,1979,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,"The first unit ran on October 11, 1979.",
 RS-036-021,last_built,1987,,1987,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,1979-1987,
 RS-036-021,number_built,151 (whole FS class as built),,,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,un gruppo costituito in origine rispettivamente da 66 e 151 esemplari.,a group originally made up of 66 and 151 engines respectively
@@ -378,7 +406,7 @@ RS-036-022,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedi
 RS-036-022,railroad,"Ferrovie dello Stato (FS), later Trenitalia",,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,FS Trenitalia,
 RS-036-022,first_built,1982,,1982,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,1982-1987,
 RS-036-022,last_built,1987,,1987,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,1982-1987,
-RS-036-022,number_built,66 (whole FS class as built),,,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,un gruppo costituito in origine rispettivamente da 66 e 151 esemplari.,a group originally made up of 66 and 151 engines respectively
+RS-036-022,number_built,66 as built (Italian Wikipedia),,,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,un gruppo costituito in origine rispettivamente da 66 e 151 esemplari.,a group originally made up of 66 and 151 engines respectively
 RS-036-022,wheel_arrangement,B'B'B',,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,B′B′B′,
 RS-036-022,length,17.800 m,m,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,17.800 m (58 ft 4+3⁄4 in),
 RS-036-022,weight,103 t,t,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,103 t (101 long tons; 114 short tons),
@@ -387,15 +415,19 @@ RS-036-022,power,"4,900 kW (Italian Wikipedia)",kW,,https://it.wikipedia.org/wik
 RS-036-022,top_speed,service: 160 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,160 km/h (99 mph),
 RS-036-022,what_it_pulled,medium-weight passenger trains,,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,to be used with medium-weight passenger trains and a similar one for cargo services on steep lines.,
 RS-036-022,known_faults,a run of early failures,,,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,furono soggette ad una serie di guasti mai vista prima,they suffered a series of failures never seen before
-RS-036-022,retired,the E.632 era closed for good (dated 1 April 2022 by the article),,2022,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,si è chiusa definitivamente l'era delle E.632,the era of the E.632 closed for good
+RS-036-022,retired,end of the E.632 era,,2022,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,si è chiusa definitivamente l'era delle E.632,the era of the E.632 closed for good
+RS-036-022,number_built,65 (English Wikipedia),,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,65,
+RS-036-022,retired,1 April 2022,,2022,https://it.wikipedia.org/wiki/Locomotive_FS_E.632_ed_E.633,Wikipedia,mentre col 1º aprile 2022,while on 1 April 2022
 RS-036-023,name,FS E.652,,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.652,Wikipedia,Le E.652 sono un gruppo di locomotive elettriche costruite verso la fine degli anni ottanta,The E.652 are a group of electric locomotives built towards the end of the 1980s
 RS-036-023,kind,electric,,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.652,Wikipedia,Le E.652 sono un gruppo di locomotive elettriche costruite verso la fine degli anni ottanta,The E.652 are a group of electric locomotives built towards the end of the 1980s
 RS-036-023,country,Italy,,2020,https://www.ferrovie.it/portale/articoli/9448/pdf,magazine,Da lunedì 6 aprile Rete Ferroviaria Italiana ha preso in carico a noleggio da Mercitalia,From Monday 6 April Rete Ferroviaria Italiana (the Italian rail network company) has taken on hire from Mercitalia
-RS-036-023,railroad,Trenitalia / Mercitalia Rail (FS group),,2020,https://www.ferrovie.it/portale/articoli/9448/pdf,magazine,Da lunedì 6 aprile Rete Ferroviaria Italiana ha preso in carico a noleggio da Mercitalia,From Monday 6 April Rete Ferroviaria Italiana has taken on hire from Mercitalia
+RS-036-023,railroad,later Mercitalia,,2020,https://www.ferrovie.it/portale/articoli/9448/pdf,magazine,Da lunedì 6 aprile Rete Ferroviaria Italiana ha preso in carico a noleggio da Mercitalia,From Monday 6 April Rete Ferroviaria Italiana has taken on hire from Mercitalia
 RS-036-023,maker,"Tecnomasio Italiano-Brown-Boveri, Ansaldo and Fiat Ferroviaria",,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.652,Wikipedia,"costituito essenzialmente da Tecnomasio Italiano-Brown-Boveri, Ansaldo e Fiat Ferroviaria","made up essentially of Tecnomasio Italiano-Brown-Boveri, Ansaldo and Fiat Ferroviaria"
 RS-036-023,first_built,1989,,1989,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,The first unit was built in 1989,
 RS-036-023,top_speed,service: 160 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_E.632,Wikipedia,They unite the acceleration and hauling capacities of E.633 with the speed of E.632 (160 km/h or 99 mph).,
 RS-036-023,what_it_pulled,goods and passenger trains,,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.652,Wikipedia,"Realizzate come macchine multiruolo, adatte al traino di treni merci e passeggeri",Made as multi-role machines suited to hauling goods and passenger trains
+RS-036-023,railroad,Ferrovie dello Stato (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_E.652,Wikipedia,costruite verso la fine degli anni ottanta per le Ferrovie dello Stato italiane,built towards the end of the 1980s for the Italian State Railways
+RS-036-023,top_speed,service: lowered from 160 to 120 km/h from April 2014 with a shorter gear ratio,km/h,2014,https://it.wikipedia.org/wiki/Locomotiva_FS_E.652,Wikipedia,abbassando la velocità massima delle E.652 da 160 km/h a 120 km/h,lowering the top speed of the E.652 from 160 km/h to 120 km/h
 RS-036-024,name,FS E.491 and E.492,,,https://www.ferrovie.it/portale/articoli/4306/pdf,magazine,25 locomotive elettriche monofase E.491-492 per la Sardegna,25 single-phase electric locomotives E.491-492 for Sardinia
 RS-036-024,kind,electric,,,https://www.ferrovie.it/portale/articoli/4306/pdf,magazine,25 locomotive elettriche monofase E.491-492 per la Sardegna,25 single-phase electric locomotives E.491-492 for Sardinia
 RS-036-024,country,Italy,,,https://www.ferrovie.it/portale/articoli/4306/pdf,magazine,25 locomotive elettriche monofase E.491-492 per la Sardegna,25 single-phase electric locomotives E.491-492 for Sardinia
@@ -409,13 +441,14 @@ RS-036-024,top_speed,design: 140 km/h (E.491),km/h,,https://en.wikipedia.org/wik
 RS-036-024,top_speed,design: 160 km/h (E.492),km/h,,https://en.wikipedia.org/wiki/FS_Class_E.491_and_E.492,Wikipedia,E.492 was designed for fast passenger trains (max speed 160 km/h or 99 mph).,
 RS-036-024,fuel_or_current,single-phase alternating current only,,,https://www.ferrovie.it/portale/articoli/3565/pdf,magazine,alimentabili solo in corrente alternata monofase,can be fed only with single-phase alternating current
 RS-036-024,retired,stored straight after delivery,,,https://www.ferrovie.it/portale/articoli/3565/pdf,magazine,accantonate subito dopo la consegna,stored immediately after delivery
+RS-036-024,fuel_or_current,25 kV 50 Hz AC overhead line,kV,,https://en.wikipedia.org/wiki/FS_Class_E.491_and_E.492,Wikipedia,25 kV 50 Hz AC Catenary,
 RS-036-025,name,FNM E.620,,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,for the supply of 6 Full-Chopper traction locomotives which were to be registered as class E 620,
 RS-036-025,kind,electric,,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,Voltage: 3 kV CC,
-RS-036-025,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,Builder: Ansaldo - CGE,
+RS-036-025,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/fnm-electric-traction-first-generation/,museum,especially on the Milano-Saronno and Milano-Meda line,
 RS-036-025,railroad,Ferrovie Nord Milano (FNM),,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/,museum,6 E 620 locomotives with electronic traction,
 RS-036-025,maker,Ansaldo - CGE,,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,Builder: Ansaldo - CGE,
 RS-036-025,first_built,1984,,1984,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,Build date: 1984,
-RS-036-025,number_built,6 (whole FNM class ordered),,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,for the supply of 6 Full-Chopper traction locomotives which were to be registered as class E 620,
+RS-036-025,number_built,6 (whole FNM class ordered),,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,6 Full-Chopper traction locomotives which were to be registered as class E 620,
 RS-036-025,number_built,5 in service,,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,The actual number of class 620 locomotives in service was only 5,
 RS-036-025,wheel_arrangement,Bo-Bo,,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,Wheel arrangement: Bo-Bo,
 RS-036-025,length,"14,750 mm overall",mm,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,"Overall length: 14,750 mm",
@@ -425,7 +458,7 @@ RS-036-025,pulling_force,starting: 160 kN,kN,,https://museo.ferrovienord.it/en/h
 RS-036-025,top_speed,design: 130 km/h,km/h,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,Maximum speed: 130 Km/h,
 RS-036-025,fuel_or_current,"3 kV DC (printed CC, corrente continua)",kV,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,Voltage: 3 kV CC,
 RS-036-025,what_it_pulled,shuttle trains of double-decker or SOCIMI cars,,,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,They circulated with shuttle trains consisting of double-decker or SOCIMI cars,
-RS-036-025,survivors_today,E 620-03 preserved for display (museum page opened 25 Dec 2026),,2026,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,"From this class, the E 620-03 locomotive has been preserved for display purposes",
+RS-036-025,survivors_today,"E 620-03 preserved for display (museum page, copy retrieved 11 Oct 2026)",,2026,https://museo.ferrovienord.it/en/header/railway-vehicles/electronic-traction-1980s/e-620/,museum,"From this class, the E 620-03 locomotive has been preserved for display purposes",
 RS-036-026,name,FS E.402A,,,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,E.402A/B is a class of electric locomotives mainly used on medium speed passenger trains,
 RS-036-026,kind,electric,,,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,E.402A/B is a class of electric locomotives mainly used on medium speed passenger trains,
 RS-036-026,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,by the Italian railway company FS Trenitalia.,
@@ -441,6 +474,7 @@ RS-036-026,top_speed,service: 220 km/h,km/h,,https://www.ferrovie.it/portale/art
 RS-036-026,what_it_pulled,medium-speed passenger trains,,,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,E.402A/B is a class of electric locomotives mainly used on medium speed passenger trains,
 RS-036-026,known_faults,poor reliability of the whole group,,2014,https://www.ferrovie.it/portale/articoli/3301/pdf,magazine,la poca affidabilità dell'intero gruppo,the poor reliability of the whole group
 RS-036-026,retired,2019,,2019,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,Decommissioned in 2019,
+RS-036-026,power,"6,000 kW (Wikipedia, rating not stated)",kW,,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,"6,000 kW (8,000 hp)",
 RS-036-027,name,FS E.402B,,2026,https://ferrovie.info/treni-reali/addio-alle-prime-e-402b-avviate-alla-demolizione-le-storiche-103-e-106.html,magazine,le prime due locomotive E.402B dell'intero Gruppo,the first two E.402B locomotives of the whole group
 RS-036-027,kind,electric,,,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,E.402A/B is a class of electric locomotives mainly used on medium speed passenger trains,
 RS-036-027,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_E.402,Wikipedia,by the Italian railway company FS Trenitalia.,
@@ -503,12 +537,15 @@ RS-036-030,last_built,2010,,2010,https://en.wikipedia.org/wiki/FS_Class_E.403,Wi
 RS-036-030,number_built,24 (whole class),,,https://www.trasporti-italia.com/?p=1224,magazine,comprende una fornitura di 24 locomotive da destinare al trasporto merci,includes the supply of 24 locomotives for goods transport
 RS-036-030,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/FS_Class_E.403,Wikipedia,Bo′Bo′,
 RS-036-030,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_E.403,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
-RS-036-030,length,"19,800 mm",mm,,https://www.trasporti-italia.com/?p=1224,magazine,è lunga 19.800 mm,"is 19,800 mm long"
+RS-036-030,length,"19,800 mm (trade article)",mm,,https://www.trasporti-italia.com/?p=1224,magazine,è lunga 19.800 mm,"is 19,800 mm long"
 RS-036-030,weight,88 t,t,,https://en.wikipedia.org/wiki/FS_Class_E.403,Wikipedia,88 t (87 long tons; 97 short tons),
 RS-036-030,power,"5,600 kW",kW,,https://en.wikipedia.org/wiki/FS_Class_E.403,Wikipedia,"5,600 kW (7,500 hp)",
 RS-036-030,top_speed,design: 180 km/h,km/h,,https://www.trasporti-italia.com/?p=1224,magazine,una velocità massima di 180 km/h,a top speed of 180 km/h
 RS-036-030,fuel_or_current,as announced: 3 kV or 1.5 kV DC and 15 kV or 25 kV AC,kV,,https://www.trasporti-italia.com/?p=1224,magazine,"alimentabile a 3 kV o a 1,5 kV in corrente continua e a 15 kV o 25 kV in corrente alternata",can be fed at 3 kV or 1.5 kV DC and at 15 kV or 25 kV AC
 RS-036-030,what_it_pulled,regular InterCity trains (2018),,2018,https://www.ferrovie.it/portale/articoli/7868/pdf,magazine,sulle quali le E.403 prestano regolarmente servizio con i treni Intercity,on which the E.403s regularly work Intercity trains
+RS-036-030,length,19.90 m (Wikipedia),m,,https://en.wikipedia.org/wiki/FS_Class_E.403,Wikipedia,19.90 m (65 ft 3 in),
+RS-036-030,fuel_or_current,"3,000 V DC (Wikipedia)",V,,https://en.wikipedia.org/wiki/FS_Class_E.403,Wikipedia,"3,000 V DC",
+RS-036-030,fuel_or_current,25 kV AC (Wikipedia),kV,,https://en.wikipedia.org/wiki/FS_Class_E.403,Wikipedia,25 kV AC,
 RS-036-031,name,E.494 (TRAXX DC3),,2019,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/anno-2019/marzo/2019_03_08_CS_Presentazione_nuove_locomotive_Mercitalia_Rail.pdf,railway company,La prima delle 40 nuove locomotive elettriche TRAXX E494,The first of the 40 new TRAXX E494 electric locomotives
 RS-036-031,kind,electric,,2019,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/anno-2019/marzo/2019_03_08_CS_Presentazione_nuove_locomotive_Mercitalia_Rail.pdf,railway company,iniziata la fornitura di 40 locomotive elettriche di ultima generazione,supply has begun of 40 latest-generation electric locomotives
 RS-036-031,country,Italy,,,https://www.alstom.com/it/press-releases-news/2022/9/alstom-e-polo-mercitalia-gruppo-fs-firmano-un-accordo-la-fornitura-di,maker,Tutte le locomotive Traxx DC3 progettate per il mercato italiano verranno prodotte nella sede Alstom di Vado Ligure.,All Traxx DC3 locomotives designed for the Italian market will be made at Alstom's Vado Ligure site

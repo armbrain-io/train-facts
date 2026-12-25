@@ -1,0 +1,138 @@
+
+## Checking (2026-12-24 19:53 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-35-check.csv. No record was removed.
+- Pictures with no stated release from the holding museum are marked DO NOT USE.
+
+## Calls and gaps by record
+
+- RS-035-001: first_built left blank: no opened source gives a build year, only the 3 October 1839 opening.
+- RS-035-001: The museum guide credits the design to Armand Bayard de la Vingtrie after a George Stephenson prototype, while the trade magazine says Longridge built the engine; designer left blank.
+- RS-035-001: The replica does not prove the look of the original: ferrovie.it says the Vesuvio's factory drawings were never found.
+- RS-035-001: searched, none found: side view, front, cab, drawing
+- RS-035-002: The 1868 Turin paper says one driver and two firemen worked a pair; Wikipedia says one driver and one stoker.
+- RS-035-002: The 1868 paper's table gives 54 tonnes in service for the pair, but its text layer is garbled there, so it is not cited; Wikipedia gives 56 tonnes.
+- RS-035-002: The 1868 paper says the later Stephenson engines brought the pair to twelve wheels, which conflicts with Wikipedia's 0-4-0 layout for all pairs.
+- RS-035-002: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-002: searched, none found: front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-003: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-003: The numbers RM 2733-2773 would be 41, not 40; the page's stated total of 40 is kept.
+- RS-035-003: searched, none found: side view, front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-003 (pictures): Commons title searches for this class found no picture that could be tied to it
+- RS-035-004: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-004: The Victor Emmanuel Railway began in the Kingdom of Sardinia and part of its lines later lay in France; filed under Italy because the engines passed to SFAI and FS.
+- RS-035-004: searched, none found: side view, front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-004 (pictures): Commons title searches for this class found no picture that could be tied to it
+- RS-035-005: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-005: Checker: maker Cockerill and total 1 confirmed literally and added to the row.
+- RS-035-005: searched, none found: side view, front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-005 (pictures): Commons title searches for this class found no picture that could be tied to it
+- RS-035-006: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-006: searched, none found: front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-006 (pictures): A Commons photo of RM 4001 is captioned as later FS Class 410 and was not used
+- RS-035-007: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-007: searched, none found: side view, front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-007 (pictures): Commons title searches for this class found no picture that could be tied to it
+- RS-035-007 (pictures): A Commons file titled "Locomotiva SFM gruppo 170" shows another class (later FS Class 540) and was not used
+- RS-035-008: first_built left blank: the October 1881 article gives no build year, only a year of service by then.
+- RS-035-008: Quotes follow the scan's text layer, including its errors ('Scabilimenti', 'traiti').
+- RS-035-008: 0-6-0 not stated as such; the row keeps the printed wording.
+- RS-035-008: searched, none found: side view, front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-008 (pictures): Commons title searches for this class found no picture that could be tied to it
+- RS-035-009: Totals disagree: 55 (Wikipedia) and 54 (Piedmont museum booklet). Power disagrees: 630 CV and 650 cavalli. All kept.
+- RS-035-009: searched, none found: side view, front, cab
+- RS-035-010: The record's date field says 1915 but its history text says 1917; 1917 used.
+- RS-035-010: Checker: counts four (1887) and two (Saronno) confirmed literally; number_built set to 6.
+- RS-035-010: The page's own copy date is unknown, so the present-day survivor is dated by the 2009 check.
+- RS-035-010: searched, none found: side view, cab, drawing
+- RS-035-011: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-011: The page says it 'was not a thoroughly successful design'; not tagged unsuccessful.
+- RS-035-011: Class 320 is described as a development, not a replacement, so replaced_by is blank.
+- RS-035-011: searched, none found: front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-012: Wikipedia's maker counts (Ansaldo 25, Breda 32, Maffei 16, Saronno 79, OM 58) add to 210, not its stated 207; the counts are left out of the row.
+- RS-035-012: Not every survivor was checked.
+- RS-035-012: searched, none found: side view, front, cab, drawing
+- RS-035-013: Start dates disagree: Wikipedia says 1899, the Pietrarsa guide dates the prototype to 1889. Both kept; the guide may mean the earlier Class 270 (not confirmed).
+- RS-035-013: Checker: Italian Wikipedia says the RA 350 bis group was created in 1898 with first deliveries in 1899-1900, so 1889 in the guide may be a slip; not proven, both kept.
+- RS-035-013: searched, none found: front, cab, drawing
+- RS-035-014: The 1890 start comes from Wikipedia. The museum record also has the class on the mail train from 1890, but the preserved engine's plate is dated 1900. A period source should confirm the first series date.
+- RS-035-014: The two lengths differ, probably with and without tender, but neither page says so.
+- RS-035-014: Checker: 1899 is more likely than 1890 (deliveries described in detail; the preserved engine is dated 1900), but the museum record also puts the class on the mail train from 1890. Not settled.
+- RS-035-014: searched, none found: side view, front, cab, drawing
+- RS-035-015: The 1901 article describes the Rete Adriatica six-coupled engine at the 1900 Paris exhibition without a class number; matched to 3701 by the same total weight, adhesive weight and grate area in the 1903 article.
+- RS-035-015: Coal disagrees: 3,600 kg (1901 journal) and 4,000 kg (Wikipedia). Wikipedia's 2,000 litres of water conflicts with the journal's 15,000 litres; the journal is used.
+- RS-035-015: Weights disagree: 66.5 t (1901) and 69.9 t (Wikipedia, perhaps later engines). Both kept.
+- RS-035-015: The scan text also estimates about 1,100 HP indicated on average; not in the row because its quote was cut in the middle.
+- RS-035-015: searched, none found: front, cab, drawing
+- RS-035-016: Wikipedia used because no better page with these figures was found and opened.
+- RS-035-016: The page's text ends building in 1908 while its table says 1910; both kept.
+- RS-035-016: Maker left blank: the page lists nine makers but no literal maker cell was captured.
+- RS-035-016: searched, none found: front, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-017: Ferrovie.it says the later lot was ordered from Ansaldo; Wikipedia splits 19 Ansaldo and 35 Breda. Both kept.
+- RS-035-017: Wikipedia also gives 66,900 kg after modification.
+- RS-035-017: Wikipedia used only for fields no better opened source gave.
+- RS-035-017: searched, none found: side view, cab, drawing
+- RS-035-018: Power disagrees: 370 CV (Ferrovie.it) against 380 CV (museum record); both kept.
+- RS-035-018: Many more engines are displayed around Italy; only the two confirmed in opened museum records are named.
+- RS-035-018: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-018: searched, none found: side view, front, cab, drawing
+- RS-035-019: The 118 km/h run is the museum guide's 'primato'; it is recorded as a record run, not service speed.
+- RS-035-019: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-019: Wikipedia used only for fields no better opened source gave.
+- RS-035-019: The 118 km/h run is credited to 680.037 by the Pietrarsa guide and to 6801 (later 680.001) by Wikipedia; both kept.
+- RS-035-019: searched, none found: side view, front, cab, drawing, any picture with usable rights
+- RS-035-020: Lombardy record says use lasted to the end of the Second World War; Wikipedia says Class 471 rebuilds ran to the early 1970s. The later date is used for the rebuilds only.
+- RS-035-020: The record calls it a tank locomotive that also has a separate water vehicle; only its axle layout is given.
+- RS-035-020: 'Compound' rests on the record's high- and low-pressure cylinders ('due interni a bassa pressione e due esterni ad alta pressione').
+- RS-035-020: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-020: Wikipedia used only for fields no better opened source gave.
+- RS-035-020: searched, none found: side view, three-quarter, cab, drawing, any picture with usable rights
+- RS-035-021: The page misspells the maker's name; the row uses the correct French spelling.
+- RS-035-021: 1908 is the build year of 240-05; the page does not say when the first of the series was built.
+- RS-035-021: searched, none found: side view, front, cab, drawing
+- RS-035-021 (pictures): A 2014 photo of 240-05 on Commons comes from another website with no shown release and was not used
+- RS-035-022: The source prints 40/15 km/h without labels; it probably means adhesion and rack speeds, but this is left unstated in the row.
+- RS-035-022: Rack system Strub is printed 'Strubb' in the source.
+- RS-035-022: searched, none found: side view, three-quarter, cab, drawing
+- RS-035-022 (pictures): A 1950s photo of 980.011 on Commons has an unknown author and was not used
+- RS-035-023: The FS Foundation catalogue gives the same length, power and capacity for Class 625 and Class 640.
+- RS-035-023: Ferrovie.it misprints Schwartzkopff as 'Schwartwkopff'.
+- RS-035-023: searched, none found: side view, three-quarter, cab, drawing
+- RS-035-024: Water capacity may disagree: the catalogue gives 12 m³, while the Ferrovie.it wheel notation for 740.115 ends in T22, which suggests a 22 m³ tender.
+- RS-035-024: Ferrovie.it says Henschel of Kassel built some as war reparations; no count is given.
+- RS-035-024: searched, none found: side view, front, drawing
+- RS-035-025: Lengths differ because 11,730 mm is probably the engine alone and 20,570 mm engine with tender; neither source says so.
+- RS-035-025: The end date differs, probably because the Lombardy record counts the 1932-1933 conversions from Class 680.
+- RS-035-025: S685.600 is a converted Class 680, so its figures are labelled separately.
+- RS-035-025: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-025: searched, none found: side view, front, cab, drawing
+- RS-035-026: Train types are not given by the source; only the networks are.
+- RS-035-026: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-026: searched, none found: front, cab, drawing
+- RS-035-027: Start year disagrees: the catalogue says 1916 but the museum's 880.159 is dated 1914 by its plate; both kept. The engine may have been built in another form and converted; no opened source says so.
+- RS-035-027: No opened source gives the number built.
+- RS-035-027: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-027: searched, none found: side view, cab, drawing
+- RS-035-028: 1922 is the plate year of 940.001 (the number suggests the first of the class, but the source does not say so).
+- RS-035-028: The record offers 'locotender' as an alternative term, which supports the tank tag.
+- RS-035-028: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-028: searched, none found: side view, front, cab, drawing
+- RS-035-029: The record dates P 7 to 1923 but its boiler plate reads 1922; both kept.
+- RS-035-029: These nine copy an older Austrian class built elsewhere; this record covers only the FS order.
+- RS-035-029: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-029: The record says the engines were meant to be converted to 950 mm gauge as Class R.402; it does not say it was done, so only 760 mm is given.
+- RS-035-029: searched, none found: three-quarter, cab, drawing, any picture with usable rights
+- RS-035-030: Wikipedia text: Breda built forty in 1922 and ten in 1926, Ansaldo ten; its table says 1923-1927.
+- RS-035-030: The museum record misspells 'viaggiatori'; the quote keeps the page's spelling.
+- RS-035-030: The recorded 95 t probably excludes the tender; the source does not say.
+- RS-035-030: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-030: Wikipedia used only for fields no better opened source gave.
+- RS-035-030: searched, none found: side view, front, cab, drawing
+- RS-035-031: The article prints years for the Borsig engines as 1926-1928; the sister article dates 353 to 1926.
+- RS-035-031: A Ferrovie.it article of 13 May 2026 reports 353 out of service.
+- RS-035-031: searched, none found: front, cab, drawing
+- RS-035-032: This is a rebuild class; the original Class 690 (built from 1911) is not filed separately.
+- RS-035-032: The Lombardy record is a stored copy with no retrieval date.
+- RS-035-032: The Lombardy heritage catalogue prints unit and value on separate lines and marks measurements as approximate ('ca.'). It does not say whether weights are empty or loaded.
+- RS-035-032: Wikipedia used only for fields no better opened source gave.
+- RS-035-032: searched, none found: side view, front, cab, drawing
