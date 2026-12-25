@@ -1,0 +1,13 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-205-001,Australia,Aurizon,2024,fuel,"energy and fuel, whole group",391,$ million (as printed),year,"Aurizon's yearly bill for energy and fuel, financial year 2024."
+COST-205-002,Australia,Aurizon,2024,tolls,external track access,146,$ million (as printed),year,"What Aurizon paid other track owners for the use of their lines, financial year 2024."
+COST-205-003,Australia,Aurizon,2023,fuel,"energy and fuel, whole group",438,$ million (as printed),year,"Aurizon's yearly bill for energy and fuel, financial year 2023."
+COST-205-004,Australia,Aurizon,2023,tolls,external track access,110,$ million (as printed),year,"What Aurizon paid other track owners for the use of their lines, financial year 2023."
+COST-205-005,Australia,Aurizon,2024,tolls,"track access, coal business",474,$ million (as printed),year,"Track charges of the coal train business, financial year 2024. The group accounts print a smaller figure for access paid to outside track owners."
+COST-205-006,Australia,Aurizon,2023,tolls,"track access, coal business",400,$ million (as printed),year,"Track charges of the coal train business, financial year 2023. The group accounts print a smaller figure for access paid to outside track owners."
+COST-205-007,Australia,Aurizon Network,2024,repairs,track maintenance,3.0,$ (as printed),"other: 1,000 net tonne-kilometres","Upkeep of the Central Queensland coal tracks for each 1,000 net tonne-kilometres, financial year 2024."
+COST-205-008,Australia,Aurizon Network,2023,repairs,track maintenance,2.8,$ (as printed),"other: 1,000 net tonne-kilometres","Upkeep of the Central Queensland coal tracks for each 1,000 net tonne-kilometres, financial year 2023."
+COST-205-009,Australia,TasRail,2024,fuel,fuel,"7,025",thousand Australian dollars,year,"TasRail's fuel bill for the year, printed under 2024."
+COST-205-010,Australia,TasRail,2024,repairs,maintenance and consumables,"7,260",thousand Australian dollars,year,"TasRail's maintenance and consumables bill for the year, printed under 2024."
+COST-205-011,Australia,TasRail,2023,fuel,fuel,"7,445",thousand Australian dollars,year,"TasRail's fuel bill for the year, printed under 2023."
+COST-205-012,Australia,TasRail,2023,repairs,maintenance and consumables,"8,767",thousand Australian dollars,year,"TasRail's maintenance and consumables bill for the year, printed under 2023."
