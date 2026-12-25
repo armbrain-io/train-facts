@@ -14,9 +14,9 @@ All pages were read on December 25, 2026.
 - 1976: supplements are those paid out in October 1976. Page 8 adds that the variable ones were earned in September.
 - 1969: supplements and overtime are one twelfth of the 1968 total.
 - Both books cover full-time staff only.
-- 1976 money is "Norwegian kroner" because page 57 prints "Kr Kroner". 1969 keeps "Kr. (as printed)", as in batch 148.
+- 1976 money is "Kroner (as printed)" because page 57 prints "Kr Kroner". 1969 keeps "Kr. (as printed)", as in batch 148.
 - Jobs found in more than one part of the railway carry the part in the job name (central administration, district administration, internal station service, track service).
-- Where the 1976 row prints no English name, the English name is our translation and the summary says so. In a few rows the job name follows batch 148 or the Norwegian word more closely than the printed English (for example "shunting inspectors" for "Point inspectors", "trackmasters" for "Track superintendants").
+- Job names use the English the book prints, with the part of the railway added where the name alone is unclear. Where a 1976 row prints no English name, the name comes from the same title elsewhere in the table (pages 57 and 63) or in the 1969 book, and the summary says so. Only the railway guard trainees (Aspiranter) carry our own translation. Batch 148 uses other English names for some of the same Norwegian titles; compare by the Norwegian title.
 - One row per year gives the average for all full-time railway staff. Averages for single departments, "other occupations" and the splits by pay class were not taken.
 - 1976 has no central administration rows for the railway: that part of Table 8 covers all state bodies together.
 - Page links were tested in the browser with an extra reload mark before the page number; they opened the pages cited.
@@ -29,3 +29,6 @@ All pages were read on December 25, 2026.
 ## Gaps
 
 - Only pay rows: no prices, freight rates or fares.
+
+## After the check
+- 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
