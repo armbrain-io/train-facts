@@ -1,0 +1,14 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+208-001,1974-01-12,day,,Austria,,,,business,,,,,,,The Austrian Society for Railway History (ÖGEG) was founded.
+208-002,1985,year,Steyr to Grünburg,Austria,,,Steyrtalbahn,business,,,,,,Weekend steam trains have run on it since.,"The ÖGEG bought 17 km of the Steyr valley narrow-gauge line, closed in 1982, and saved it from being torn up."
+208-003,1992,year,,Austria,,,,business,,,,,,,Twelve steam locomotives bought in the former East Germany were brought to Austria in what the society calls one of the most spectacular transfer trains ever.
+208-004,2006,year,Ampflwang,Austria,,,,opening,,,,,,The society kept it open as a public museum from 2007.,The railway museum at Ampflwang opened as part of the provincial exhibition.
+208-005,1928-03-01,day,Mellerud to Arvika,Sweden,,,Dal-Västra Värmland Railway,opening,,,,,,The museum says it was running at a loss from the start.,Traffic started on the Dal-Västra Värmland Railway between Mellerud and Arvika.
+208-006,1935,year,Mellerud to Arvika,Sweden,,,Dal-Västra Värmland Railway,business,,,,,,Bergslagernas railway took over.,The Dal-Västra Värmland Railway company went bankrupt and Bergslagernas railway took it over.
+208-007,1948,year,Mellerud to Arvika,Sweden,,,Dal-Västra Värmland Railway,business,,,,,,,The railway was nationalized.
+208-008,1985-06-09,day,Arvika to Bengtsfors,Sweden,,,,business,,,,,,,The last passenger train ran between Arvika and Bengtsfors.
+208-009,1986-08-31,day,Mellerud to Bengtsfors,Sweden,,,,business,,,,,,Passenger trains came back in 1987.,"Passenger traffic between Mellerud and Bengtsfors was stopped, only to resume a year later."
+208-010,1867,year,Europe,Turkey,,,,famous passenger,Sultan Abdülaziz; Napoléon III; Queen Victoria,,,,,,"The museum says Sultan Abdülaziz used his imperial coach on a European journey, where he met Napoléon III, Queen Victoria and other monarchs."
+208-011,1872-09-03,day,"Azapkapı to Ortaköy, Istanbul",Turkey,,,,first run,,,,,,Horse trams had all given way to electric ones by 1914.,"A horse tram made its first trip in Turkey, from Azapkapı to Ortaköy in Istanbul."
+208-012,1875-01-17,day,"Galata to İstiklal Street, Istanbul",Turkey,,,Tünel,opening,,,,,,,"The Tünel, a short and steep underground railway from Galata up to İstiklal Street, was opened."
+208-013,1934-10-29,day,"Kadıköy to Moda, Istanbul",Turkey,,,Kadıköy-Moda tram,first run,,,,,,The route was abandoned in 1966.,Tram number 20 was put into service on the Kadıköy to Moda route.
