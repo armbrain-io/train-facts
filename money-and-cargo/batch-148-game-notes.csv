@@ -1,0 +1,6 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Sweden,1870s,,,"A railway short of money cuts starting pay: a new locomotive driver's yearly pay fell from 1,080 to 900 kr. between the 1877 and 1879 scales, and a new track watchman's from 420 to 360 kr.",A money-trouble event that lets the player lower starting pay for new staff.,WAGE-148-035 WAGE-148-040 WAGE-148-043 WAGE-148-048,high
+Sweden,1900s,,,,"Pay that climbs with a career: a locomotive driver started at 960 kr. a year in the 1900 scale and could end at 1,800, while a station hand went from 480 to 840.",WAGE-148-054 WAGE-148-059,high
+Denmark,1890s,,,,"Job classes with fixed shares: one fourth of drivers in each of four classes, from 1,350 to 1,800 Kr. a year, plus up to 8 øre for each mil run. Stationmasters get free housing on top of pay.",WAGE-148-063 WAGE-148-064 WAGE-148-066 WAGE-148-067 WAGE-148-070 WAGE-148-071,high
+Norway,1950s,,,,"Drivers earn clearly more than firemen: on average 1,493 against 1,236 kroner a month in 1959, with a line worker's scale pay at 1,097.",WAGE-148-001 WAGE-148-002 WAGE-148-013,high
+Norway,1960s,,,,"Supplements matter for train crews: about 608 of a driver's 3,082 kr. a month in 1969 came from supplements, against 166 of a station hand's 2,226.",WAGE-148-016 WAGE-148-024,high
