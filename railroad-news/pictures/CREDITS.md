@@ -1826,6 +1826,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, City of Toronto Archives, Fonds 2008, Series 79, Item 236, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Original_Union_Station_in_Toronto.jpg>
   - Saved as: files/191-005-P1 (stories 191-005, 191-007)
+- **First CPR station in Port Moody.jpg**
+  - License: Public domain
+  - Rights holder: Oliver B. Buell
+  - Credit line: Oliver B. Buell, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_CPR_station_in_Port_Moody.jpg>
+  - Saved as: files/191-006-P1 (stories 191-006)
 - **North Toronto station, July 7 2025 (01).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Dillan Payne
@@ -1982,6 +1988,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Peter Facey / Private house named Watchingwell Station / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Watchingwellhalt_old_station.jpg>
   - Saved as: files/192-018-P1 (stories 192-018)
+- **Brockville - ON - Railway Tunnel.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Wladyslaw (Taxiarchos228)
+  - Credit line: Wladyslaw (Taxiarchos228), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Brockville_-_ON_-_Railway_Tunnel.jpg>
+  - Saved as: files/192-025-P1 (stories 192-025, 67-015)
 - **McAdam New Brunswick Train Station07.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2114,6 +2126,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Algonquin Park Archives APMA 128, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Building_the_OAPS_through_Algonquin.jpg>
   - Saved as: files/193-034-P1 (stories 193-034)
+- **Map of the European and North American Railway, showing its connection with the railways of the United States & Canada; made by direction of His Excellency John Hubbard, Governor of Maine under the LOC 98688380.jpg**
+  - License: Public domain
+  - Rights holder: A. C. Morton
+  - Credit line: A. C. Morton, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_of_the_European_and_North_American_Railway,_showing_its_connection_with_the_railways_of_the_United_States_&_Canada;_made_by_direction_of_His_Excellency_John_Hubbard,_Governor_of_Maine_under_the_LOC_98688380.jpg>
+  - Saved as: files/193-036-P1 (stories 193-036)
 - **Former train station (Kingston, Ontario).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Doug Kerr
@@ -2174,6 +2192,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: kitmasterbloke, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Southend_Pier_Railway,_Essex_UK.jpg>
   - Saved as: files/194-019-P2 (stories 194-019)
+- **First train to arrive in Vancouver.jpg**
+  - License: Public domain
+  - Rights holder: City of Vancouver Archives
+  - Credit line: City of Vancouver Archives, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:First_train_to_arrive_in_Vancouver.jpg>
+  - Saved as: files/194-026-P1 (stories 194-026)
+- **DSC02060 - Railway’s Engine No. 374 (43898941015).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dennis G. Jarvis
+  - Credit line: Dennis G. Jarvis, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DSC02060_-_Railway’s_Engine_No._374_(43898941015).jpg>
+  - Saved as: files/194-026-P2 (stories 194-026)
 - **Earls Court - site of the tube's first escalator 2024-07-03.jpg**
   - License: CC BY 2.0
   - Rights holder: Matt Brown
@@ -2282,6 +2312,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank / Tunbridge Wells West: former Station, in 1991 a restaurant / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tunbridge_Wells_West_former_Station_geograph-4043382-by-Ben-Brooksbank.jpg>
   - Saved as: files/195-012-P1 (stories 195-012)
+- **Asbestos 0-4-0ST Hawthorne Leslie.jpg**
+  - License: CC BY 2.0
+  - Rights holder: kitmasterbloke
+  - Credit line: kitmasterbloke, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Asbestos_0-4-0ST_Hawthorne_Leslie.jpg>
+  - Saved as: files/195-016-P1 (stories 195-016)
 - **Marylebone Station, London - geograph.org.uk - 1493874.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Richard Rogerson
@@ -2312,6 +2348,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: mattbuck, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Wirksworth_railway_station_MMB_07.jpg>
   - Saved as: files/195-029-P1 (stories 195-029)
+- **Butterley station 1993 geograph-3271549-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Butterley_station_1993_geograph-3271549-by-Ben-Brooksbank.jpg>
+  - Saved as: files/195-030-P1 (stories 195-030)
+- **Santa Special. Northampton & Lamport Railway - Flickr - mick - Lumix.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Mick
+  - Credit line: Mick, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Santa_Special._Northampton_&_Lamport_Railway_-_Flickr_-_mick_-_Lumix.jpg>
+  - Saved as: files/195-034-P1 (stories 195-034)
+- **27I08I2016 Northampton and Lamport Railway D1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: PeterSkuce
+  - Credit line: PeterSkuce, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:27I08I2016_Northampton_and_Lamport_Railway_D1.jpg>
+  - Saved as: files/195-034-P2 (stories 195-034)
 - **Buckfastleigh station geograph-3270940-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
@@ -2594,6 +2648,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: kallerna, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Storstr%C3%B8m_Bridge.jpg>
   - Saved as: files/201-019-P2 (stories 201-019)
+- **DSB MY 1101 at Jernbanemuseet.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Leif Jørgensen
+  - Credit line: Leif Jørgensen, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DSB_MY_1101_at_Jernbanemuseet.jpg>
+  - Saved as: files/201-022-P1 (stories 201-022)
+- **DSB MY 1101.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Leif Jørgensen
+  - Credit line: Leif Jørgensen, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DSB_MY_1101.jpg>
+  - Saved as: files/201-022-P2 (stories 201-022)
 - **Hyvinkaanrautatiesemai870-1890.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3091,7 +3157,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Lukáš Kalista
   - Credit line: Lukáš Kalista, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Motorov%C3%A1_ozubnicov%C3%A1_lokomotiva_T426.0.jpg>
-  - Saved as: files/204-020-P2 (stories 204-020)
+  - Saved as: files/204-020-P2 (stories 204-020, 204-022)
+- **Nádraží Kořenov 2015 (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Marie Čcheidzeová
+  - Credit line: Marie Čcheidzeová, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nádraží_Kořenov_2015_(1).jpg>
+  - Saved as: files/204-021-P1 (stories 204-021, 204-022)
 - **https://digitaltmuseum.se/021018131226/ervalla-station-foreningsstation-med-nora-ervalla-jarnvag-nora-bergslags**
   - License: Public domain mark (CC pdm)
   - Rights holder: None (public domain)
@@ -4148,6 +4220,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (Illustrated London News, 1854), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Station_in_1854_–_Illustrated_London_News.jpg>
   - Saved as: files/33-005-P1 (stories 33-005)
+- **London Necropolis railway station frontage 2025-06-15.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Matt Brown
+  - Credit line: Matt Brown, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:London_Necropolis_railway_station_frontage_2025-06-15.jpg>
+  - Saved as: files/33-006-P1 (stories 33-006)
 - **Crumlin viaduct on the Newport, Abergavenny & Hereford railway extension to Taff vale.jpeg**
   - License: Public domain
   - Rights holder: J. Newman & Co. (National Library of Wales)
@@ -7352,12 +7430,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Cornflower123, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Brockville_Tunnel_South_Portal.jpg>
   - Saved as: files/67-015-P1 (stories 67-015)
-- **Brockville - ON - Railway Tunnel.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 3.0
-  - Rights holder: Wladyslaw (Taxiarchos228)
-  - Credit line: Wladyslaw (Taxiarchos228), CC BY-SA 3.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Brockville_-_ON_-_Railway_Tunnel.jpg>
-  - Saved as: files/67-015-P2 (stories 67-015)
 - **Nanaimo 1891.jpg**
   - License: Public domain
   - Rights holder: J.L. Honeyman and H.R. Hyland
