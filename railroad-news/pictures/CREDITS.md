@@ -1603,7 +1603,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Western and Atlantic Railroad Company, Library of Congress
   - Credit line: Western and Atlantic Railroad Company, Library of Congress, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Birds-eye_map_of_the_Western_and_Atlantic_R.R.,_the_great_Kennesaw_route;_Army_operations,_Atlanta_campaign,_1864._LOC_98688854.jpg>
-  - Saved as: files/182-022-P3 (stories 182-022)
+  - Saved as: files/182-022-P3 (stories 182-022, 19-005)
 - **Putnamville United Methodist Church.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1717,7 +1717,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Quintin Soloviev
   - Credit line: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad%27s_Bailey_Yard_(North_Platte,_NE).jpg>
-  - Saved as: files/183-024-P1 (stories 183-024)
+  - Saved as: files/183-021-P1 (stories 183-021, 183-024)
 - **Bird's eye view of the city of Council Bluffs, Pottawattamie Co., Iowa 1868. LOC 73693392.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2467,7 +2467,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Finetooth
   - Credit line: Finetooth, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Verde_Canyon_Railroad_engines.jpg>
-  - Saved as: files/196-022-P1 (stories 196-022)
+  - Saved as: files/196-022-P1 (stories 196-022, 196-023)
 - **Abandoned train station (Perkinsville, Arizona).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Finetooth
@@ -3530,6 +3530,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Carol M. Highsmith, Library of Congress, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Norfolk_and_Western_Railroad's_coal-fired_4-8-4_Class_J_streamlined_locomotive,_built_in_Roanoke_in_1950,_is_on_display_at_the_Museum_of_Transportation,_Roanoke,_Virginia_LCCN2011633294.tif>
   - Saved as: files/21-033-P1 (stories 21-033)
+- **Seaboard Coast Line E7A 529 with RF&P Train 57, The Silver Meteor, arriving at Alexandria VA Union Station on April 29, 1969 (26138816165).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta (posted by railfan 44)
+  - Credit line: Roger Puta (posted by railfan 44), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Seaboard_Coast_Line_E7A_529_with_RF&P_Train_57,_The_Silver_Meteor,_arriving_at_Alexandria_VA_Union_Station_on_April_29,_1969_(26138816165).jpg>
+  - Saved as: files/21-034-P1 (stories 21-034)
+- **Seaboard Coast Line's Sun Lounge on RF&P Train 57, The Silver Meteor, arriving at Alexandria VA Union Station on April 29, 1969 (26097070331).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta (posted by railfan 44)
+  - Credit line: Roger Puta (posted by railfan 44), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Seaboard_Coast_Line's_Sun_Lounge_on_RF&P_Train_57,_The_Silver_Meteor,_arriving_at_Alexandria_VA_Union_Station_on_April_29,_1969_(26097070331).jpg>
+  - Saved as: files/21-034-P2 (stories 21-034)
+- **Southern R. Co., copy Cresent Limited LCCN2016826437.jpg**
+  - License: Public domain
+  - Rights holder: National Photo Company Collection, Library of Congress
+  - Credit line: National Photo Company Collection, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_R._Co.,_copy_Cresent_Limited_LCCN2016826437.jpg>
+  - Saved as: files/21-035-P1 (stories 21-035)
+- **Southern RR Locomotive LOC npcc 32807.jpg**
+  - License: Public domain
+  - Rights holder: National Photo Company, Library of Congress
+  - Credit line: National Photo Company, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_RR_Locomotive_LOC_npcc_32807.jpg>
+  - Saved as: files/21-035-P2 (stories 21-035)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -3998,6 +4022,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hikki Nagasaki, TrainWeb, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Auto_Train_leaving_Lorton,_October_1993.jpg>
   - Saved as: files/22-010-P2 (stories 22-010)
+- **SOU 4501 with the Smoky Mountain Special near Paint Rock, NC on May 30, 1970.jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta (posted by Marty Bernard)
+  - Credit line: Roger Puta (posted by Marty Bernard), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SOU_4501_with_the_Smoky_Mountain_Special_near_Paint_Rock,_NC_on_May_30,_1970.jpg>
+  - Saved as: files/22-021-P1 (stories 22-021)
+- **Southern 4501 at Tennessee Valley Railroad Museum, October 4, 2014.jpg**
+  - License: CC0
+  - Rights holder: JKlear
+  - Credit line: JKlear, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_4501_at_Tennessee_Valley_Railroad_Museum,_October_4,_2014.jpg>
+  - Saved as: files/22-021-P2 (stories 22-021)
 - **Adrian, Michigan 1866. LOC 73693418.jpg**
   - License: Public domain
   - Rights holder: A. Ruger, Chicago Lithographing Co.
@@ -4159,25 +4195,25 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Historic American Buildings Survey (Library of Congress)
   - Credit line: Historic American Buildings Survey (Library of Congress), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:NORTHEAST_(TRACK)_SIDE_-_San_Francisco_and_San_Jose_Railroad_Station,_1100_Merrill_Street,_Menlo_Park,_San_Mateo_County,_CA_HABS_CAL,41-MENPA,4-1.tif>
-  - Saved as: files/27-018-P2 (stories 27-018)
+  - Saved as: files/27-018-P2 (stories 27-018, 27-020)
 - **1864-0118 SF&SJ RR schedule.jpg**
   - License: Public domain
   - Rights holder: Daily Alta California, 19 January 1864
   - Credit line: Daily Alta California, 19 January 1864, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:1864-0118_SF&SJ_RR_schedule.jpg>
-  - Saved as: files/27-019-P1 (stories 27-019)
+  - Saved as: files/27-019-P1 (stories 27-019, 27-020)
+- **Alameda Terminal.jpg**
+  - License: Public domain
+  - Rights holder: Southern Pacific Railroad (Calisphere)
+  - Credit line: Southern Pacific Railroad (Calisphere), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Alameda_Terminal.jpg>
+  - Saved as: files/27-021-P1 (stories 27-021, 27-027)
 - **H1529 Big Cut above third bridge Alameda Canyon Getty Museum high res mono.jpg**
   - License: Public domain
   - Rights holder: Thomas Houseworth (Getty Museum)
   - Credit line: Thomas Houseworth (Getty Museum), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:H1529_Big_Cut_above_third_bridge_Alameda_Canyon_Getty_Museum_high_res_mono.jpg>
   - Saved as: files/27-023-P1 (stories 27-023)
-- **Alameda Terminal.jpg**
-  - License: Public domain
-  - Rights holder: Southern Pacific Railroad (Calisphere)
-  - Credit line: Southern Pacific Railroad (Calisphere), Public domain, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Alameda_Terminal.jpg>
-  - Saved as: files/27-027-P1 (stories 27-027)
 - **Western Pacific Railroad Pier, San Francisco Bay, looking from the ferry landing towards Oakland, by Thomas Houseworth & Co..jpg**
   - License: Public domain
   - Rights holder: Thomas Houseworth & Co. (New York Public Library)
@@ -4202,12 +4238,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Andrew J. Russell (Beinecke Library, Yale University), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Temporary_and_permanent_bridges_and_Citadel_Rock_Green_River_by_Andrew_J_Russell.jpg>
   - Saved as: files/27-051-P1 (stories 27-051)
+- **Historic American Buildings Survey, P. Kent Fairbanks, Photographer July 22, 1967 SOUTH (FRONT) ELEVATION. - Staines-Jennings Mansion, 334 West South Temple Street, Salt Lake HABS UTAH,18-SALCI,8-3.tif**
+  - License: Public domain
+  - Rights holder: P. Kent Fairbanks, Historic American Buildings Survey
+  - Credit line: P. Kent Fairbanks, Historic American Buildings Survey, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey,_P._Kent_Fairbanks,_Photographer_July_22,_1967_SOUTH_(FRONT)_ELEVATION._-_Staines-Jennings_Mansion,_334_West_South_Temple_Street,_Salt_Lake_HABS_UTAH,18-SALCI,8-3.tif>
+  - Saved as: files/28-002-P1 (stories 28-002)
+- **Quarrying granite for the Mormon Temple. Utah, 1872 - NARA - 517451.jpg**
+  - License: Public domain
+  - Rights holder: William Henry Jackson, U.S. National Archives
+  - Credit line: William Henry Jackson, U.S. National Archives, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Quarrying_granite_for_the_Mormon_Temple._Utah,_1872_-_NARA_-_517451.jpg>
+  - Saved as: files/28-003-P1 (stories 28-003)
+- **Cottonwood Granite Quarry.jpg**
+  - License: Public domain
+  - Rights holder: Charles Roscoe Savage (probably)
+  - Credit line: Charles Roscoe Savage (probably), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cottonwood_Granite_Quarry.jpg>
+  - Saved as: files/28-003-P2 (stories 28-003)
 - **View of Snake River Bridge, Eagle Rock, Idaho.jpg**
   - License: Public domain
   - Rights holder: Charles Roscoe Savage (Brigham Young University)
   - Credit line: Charles Roscoe Savage (Brigham Young University), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:View_of_Snake_River_Bridge,_Eagle_Rock,_Idaho.jpg>
   - Saved as: files/28-009-P1 (stories 28-009)
+- **Utah and Northern Railway, Logan, Utah.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Montana Memory Project)
+  - Credit line: Unknown author (Montana Memory Project), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Utah_and_Northern_Railway,_Logan,_Utah.jpg>
+  - Saved as: files/28-019-P1 (stories 28-019)
 - **Salt Lake City, Utah. 1891 LCCN2003677845.jpg**
   - License: Public domain
   - Rights holder: H. Wellge; Popular Graphic Arts (Library of Congress)
