@@ -19,3 +19,6 @@
 ## Batches 191 to 210 (added 2026-12-25 CST)
 - Chosen from a count of records by country and decade: countries with many records but decades under ten records each, plus unusual cargo, missing pay by job, and one recheck of older records.
 - Batch 075 (Australia, Bureau of Statistics) still runs last of the waiting ones, after that site may be opened again.
+
+## Batches 211 to 230 (added 2026-12-25 CST)
+- Chosen from a count of records by country and by kind: countries with under 100 records, countries still empty, and pay and fares that are missing.

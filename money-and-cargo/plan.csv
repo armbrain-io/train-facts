@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",210
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",230
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -209,3 +209,23 @@ batch,country_or_region,from_year,to_year,scope,run_order
 208,Portugal,1856,1990,thin decades: national statistical yearbooks,207
 209,United States,1861,1940,missing pay by job from labor bureau and company reports,208
 210,Older batches,1830,2026,recheck of records from an early batch against its sources,209
+211,Sweden,1856,1950,"thin types: official statistics on rates, fares, pay and accounts",210
+212,Denmark,1847,1950,thin country: official statistics and tariffs,211
+213,Switzerland,1855,1950,thin country: railway statistics and fares,212
+214,Finland and Greece,1862,1970,thin countries: statistics yearbooks,213
+215,Indonesia (Dutch East Indies),1867,1940,thin country: colonial statistics,214
+216,"Libya, Suriname, Haiti and the Dominican Republic",1870,1970,"countries still empty: search again in Italian, Dutch, French and Spanish",215
+217,"Malaya, Burma and Vietnam",1885,1960,thin countries: colonial reports,216
+218,"Uruguay, Paraguay, Ecuador, Cuba and Jamaica",1850,1960,thin countries: yearbooks and company reports,217
+219,France,1970,1995,thin decade: statistics yearbooks and fares,218
+220,Italy,1906,1914,years missing from batch 201,219
+221,East Germany,1949,1989,thin country: statistical yearbooks,220
+222,"Serbia, Yugoslavia, Bulgaria and Romania",1860,1980,thin countries: statistical yearbooks,221
+223,"Iran, Iraq, Saudi Arabia, Jordan and Israel",1900,1990,thin countries,222
+224,"Kenya, Uganda and Tanzania",1895,1975,thin countries: colonial railway reports,223
+225,"Ghana, Nigeria and Sierra Leone",1896,1970,thin countries: colonial reports,224
+226,"Angola, Mozambique, Ethiopia and Madagascar",1880,1975,thin countries,225
+227,Turkey and Chile,1860,1960,missing passenger fares and freight rates,226
+228,United States,1861,1909,missing pay by job in the 1800s and 1900s,227
+229,New Zealand,1920,1959,years and fares missing from batch 191,228
+230,Older batches,1830,2026,second recheck of records from early batches,229
