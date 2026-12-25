@@ -28,3 +28,6 @@
 
 ## Gaps
 - Few railway figures: two fares, two freight tariff limits and one undated profit. No pay for railway builders, no accounts by year, no cargo tonnage. The book on the Lyon mission is about boats and porters.
+
+## After the check
+- 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
