@@ -1,0 +1,20 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-204-001,New Zealand,NZ Railways,1980,,Primary Agricultural Prod.,539,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 4.6% of all freight.
+SHIP-204-002,New Zealand,NZ Railways,1980,,Processed Agricultural Prod.,1374,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 11.7% of all freight.
+SHIP-204-003,New Zealand,NZ Railways,1980,,"Coal, Quarry & Mine Prod.",1330,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 11.4% of all freight.
+SHIP-204-004,New Zealand,NZ Railways,1980,,Agricultural Lime & Fertiliser,1038,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 8.9% of all freight.
+SHIP-204-005,New Zealand,NZ Railways,1980,,Pulp & Paper Prod.,989,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 8.4% of all freight.
+SHIP-204-006,New Zealand,NZ Railways,1980,,Timber & Logs,2308,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 19.7% of all freight.
+SHIP-204-007,New Zealand,NZ Railways,1980,,Petroleum Prod.,622,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 5.3% of all freight.
+SHIP-204-008,New Zealand,NZ Railways,1980,,Manufactured Goods,1815,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 15.5% of all freight.
+SHIP-204-009,New Zealand,NZ Railways,1980,,Other Goods,1689,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1980; 14.4% of all freight.
+SHIP-204-010,New Zealand,NZ Railways,1990,,Primary Agricultural Prod.,363,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 4.2% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-011,New Zealand,NZ Railways,1990,,Processed Agricultural Prod.,1262,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 14.7% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-012,New Zealand,NZ Railways,1990,,"Coal, Quarry & Mine Prod.",1554,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 18.1% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-013,New Zealand,NZ Railways,1990,,Agricultural Lime & Fertiliser,362,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 4.2% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-014,New Zealand,NZ Railways,1990,,Pulp & Paper Prod.,1282,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 15.0% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-015,New Zealand,NZ Railways,1990,,Timber & Logs,1260,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 14.7% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-016,New Zealand,NZ Railways,1990,,Petroleum Prod.,149,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 1.7% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-017,New Zealand,NZ Railways,1990,,Manufactured Goods,1361,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 15.9% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-018,New Zealand,NZ Railways,1990,,Other Goods,977,000 tonnes,,,,,Printed in thousands of tonnes for the year ended March 1990; 11.4% of all freight. The paper's yearly table gives 8.3 million tonnes for the year ended June 1990.
+SHIP-204-019,New Zealand,NZ Railways Corporation,1990,,freight carried by the Cook Strait ferries,1.3,million tonnes,,,,,"Part of the 1990 freight total, not extra to it. The paper says this was about 15% of the tonnage."
