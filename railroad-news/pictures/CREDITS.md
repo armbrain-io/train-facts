@@ -2353,7 +2353,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Richard Rogerson
   - Credit line: Richard Rogerson / Marylebone Station, London / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Marylebone_Station,_London_-_geograph.org.uk_-_1493874.jpg>
-  - Saved as: files/195-018-P1 (stories 195-018)
+  - Saved as: files/195-018-P1 (stories 195-018, 36-015)
 - **Princes Wharf - IW&D 34 first train of the day.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Geof Sheppard
@@ -2797,7 +2797,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: ANNO, Austrian National Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semmeringbahn_Bauzeit.jpg>
-  - Saved as: files/201-037-P1 (stories 201-037, 50-022)
+  - Saved as: files/201-037-P1 (stories 201-037, 50-021, 50-022)
 - **Leipziger Pferdebahn.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -4796,6 +4796,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Southport_(Chapel_Street)_station_-_geograph.org.uk_-_1215793.jpg>
   - Saved as: files/35-008-P1 (stories 35-008)
+- **The Cornish Riviera Express, near Dawlish, Great Western Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Great Western Railway, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Cornish_Riviera_Express,_near_Dawlish,_Great_Western_Railway.jpg>
+  - Saved as: files/35-010-P1 (stories 35-010)
 - **Baker Street Waterloo Railway platform March 1906.png**
   - License: Public domain
   - Rights holder: Frederick Charles Dickinson (The Graphic)
@@ -4808,6 +4814,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Raphael Tuck & Sons; scan by Leonard Bentley, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trafalgar_Square_(18921514185).jpg>
   - Saved as: files/35-014-P2 (stories 35-014)
+- **London Broad Street railway station, 1982 (geograph 6866863).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:London_Broad_Street_railway_station,_1982_(geograph_6866863).jpg>
+  - Saved as: files/35-021-P1 (stories 35-021)
 - **Crystal Palace Low Level station (6453227257).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Hugh Llewelyn
@@ -4820,6 +4832,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stephen Craven, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Exterior_of_Crystal_Palace_(low_level)_station_-_geograph.org.uk_-_840954.jpg>
   - Saved as: files/35-024-P2 (stories 35-024)
+- **Locomotive Parade, Rainhill 1980 , 4472 Flying Scotsman - geograph.org.uk - 6874430.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, Geograph Britain and Ireland, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_Parade,_Rainhill_1980_,_4472_Flying_Scotsman_-_geograph.org.uk_-_6874430.jpg>
+  - Saved as: files/35-028-P1 (stories 35-028, 69-024)
+- **Train aérien qui peut marcher à 240 kms à l'heure (le Bennie railplane près de Glasgow) (CNews) - btv1b53231518x.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Central News / Agence Rol, Bibliothèque nationale de France, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_a%C3%A9rien_qui_peut_marcher_%C3%A0_240_kms_%C3%A0_l'heure_(le_Bennie_railplane_pr%C3%A8s_de_Glasgow)_(CNews)_-_btv1b53231518x.jpg>
+  - Saved as: files/35-032-P1 (stories 35-032)
+- **Les voyageurs dans le bolide qui les emmène à 240 kms à l'heure (le Bennie railplane près de Glasgow) (CNews) - btv1b532315250.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Central News / Agence Rol, Bibliothèque nationale de France, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Les_voyageurs_dans_le_bolide_qui_les_emm%C3%A8ne_%C3%A0_240_kms_%C3%A0_l'heure_(le_Bennie_railplane_pr%C3%A8s_de_Glasgow)_(CNews)_-_btv1b532315250.jpg>
+  - Saved as: files/35-032-P2 (stories 35-032)
+- **Coronation scot BNF.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Agence Meurisse, Bibliothèque nationale de France, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Coronation_scot_BNF.jpg>
+  - Saved as: files/35-039-P1 (stories 35-039)
+- **Northern Line 1938 Stock - geograph.org.uk - 199369.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Martin Addison
+  - Credit line: Martin Addison, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Northern_Line_1938_Stock_-_geograph.org.uk_-_199369.jpg>
+  - Saved as: files/35-042-P1 (stories 35-042)
 - **Festiniog Railway – Portmadoc Harbour station – 1965 - geograph.org.uk - 6512151.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Alan Murray-Rust
@@ -4862,6 +4904,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Euston_station_reconstruction_1_geograph-2992461-by-Ben-Brooksbank.jpg>
   - Saved as: files/36-025-P2 (stories 36-025)
+- **Class 52 D1023 Western Fusilier on the Capitals United and a HST set, Paddington, 5 February 1977 (2).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Barry Lewis
+  - Credit line: Barry Lewis, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Class_52_D1023_Western_Fusilier_on_the_Capitals_United_and_a_HST_set,_Paddington,_5_February_1977_(2).jpg>
+  - Saved as: files/36-026-P1 (stories 36-026)
 - **Sinfin Central railway station, Derby, 1986 - geograph.org.uk - 3621107.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Nigel Thompson
@@ -4916,6 +4964,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Billy69150, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_à_Coquelles.jpg>
   - Saved as: files/36-036-P3 (stories 36-036)
+- **Eurostar trains at Waterloo International - geograph.org.uk - 226624.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Timothy Baldwin
+  - Credit line: Timothy Baldwin, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eurostar_trains_at_Waterloo_International_-_geograph.org.uk_-_226624.jpg>
+  - Saved as: files/36-039-P1 (stories 36-039)
 - **Eurostar at St Pancras railway station.jpg**
   - License: CC BY 2.5
   - Rights holder: Oxyman
@@ -6134,6 +6188,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dralon, CC BY-SA 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Linz_Suedbahnhof_der_Pferdeeisenbahn_2003-05-08_3406.jpg>
   - Saved as: files/50-001-P2 (stories 50-001, 50-002)
+- **Wien21 Franz-Jonas-Platz Bahnhof Floridsdorf GD Nordbahn 2019-02-13 GuentherZ 4324.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: GuentherZ
+  - Credit line: GuentherZ, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wien21_Franz-Jonas-Platz_Bahnhof_Floridsdorf_GD_Nordbahn_2019-02-13_GuentherZ_4324.jpg>
+  - Saved as: files/50-005-P1 (stories 50-005, 50-006)
+- **Eisenbahndenkmal Deutsch-Wagram Leopold Grausam jun.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Luitbald der Fadenrihe
+  - Credit line: Luitbald der Fadenrihe, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eisenbahndenkmal_Deutsch-Wagram_Leopold_Grausam_jun.jpg>
+  - Saved as: files/50-005-P2 (stories 50-005, 50-006)
+- **Eisenbahndenkmal Deutsch-Wagram Leopold Grausam jun Lok.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Luitbald der Fadenrihe
+  - Credit line: Luitbald der Fadenrihe, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Eisenbahndenkmal_Deutsch-Wagram_Leopold_Grausam_jun_Lok.jpg>
+  - Saved as: files/50-007-P1 (stories 50-007)
 - **Gänserndorf-Bf-01.jpg**
   - License: Public domain
   - Rights holder: Priwo
@@ -6266,6 +6338,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kopfstetten-Eckartsau_alter_Bahnhof_2016-08-18.jpg>
   - Saved as: files/51-001-P1 (stories 51-001)
+- **Westbahnhof 04.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: My Friend
+  - Credit line: My Friend, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Westbahnhof_04.JPG>
+  - Saved as: files/51-015-P1 (stories 51-015)
 - **Prämierenfahrt.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Karl Heinz Ferk
@@ -6476,6 +6554,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Associated Press, The New York Times, 7 May 1923, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:May_7,_1923_NYT_map_of_the_Lincheng_Incident.png>
   - Saved as: files/54-012-P1 (stories 54-012)
+- **A maglev train coming out, Pudong International Airport, Shanghai.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Alex Needham, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg>
+  - Saved as: files/55-002-P1 (stories 55-002, 55-005)
+- **Longyang Road Station Maglev Rail End.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mike Gonzalez
+  - Credit line: Mike Gonzalez, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Longyang_Road_Station_Maglev_Rail_End.jpg>
+  - Saved as: files/55-002-P2 (stories 55-002, 55-005)
 - **Qingzang railway Train 01.jpg**
   - License: CC BY 2.0
   - Rights holder: Jan Reurink
@@ -6494,18 +6584,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: -shu- (Flickr), CC BY-SA 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Lhasatrainstation_shu.jpg>
   - Saved as: files/55-003-P3 (stories 55-003)
-- **Longyang Road Station Maglev Rail End.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 3.0
-  - Rights holder: Mike Gonzalez
-  - Credit line: Mike Gonzalez, CC BY-SA 3.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Longyang_Road_Station_Maglev_Rail_End.jpg>
-  - Saved as: files/55-005-P1 (stories 55-005)
-- **A maglev train coming out, Pudong International Airport, Shanghai.jpg**
-  - License: Public domain
-  - Rights holder: Alex Needham
-  - Credit line: Alex Needham, Public domain, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg>
-  - Saved as: files/55-005-P2 (stories 55-005)
 - **Huanggutun Incident02.PNG**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6920,6 +6998,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Anup Sadi, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kurukshetra_Junction_railway_station_(1).jpg>
   - Saved as: files/59-038-P1 (stories 59-038)
+- **Maitree Express, the train from Kolkata to Dhaka, Bangladesh 06.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Pinakpani
+  - Credit line: Pinakpani, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maitree_Express,_the_train_from_Kolkata_to_Dhaka,_Bangladesh_06.jpg>
+  - Saved as: files/60-001-P1 (stories 60-001)
 - **Barsoi Junction railway station Katihar.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Manzooralam.www
@@ -7892,12 +7976,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Andrew Merrilees, Library and Archives Canada, PA-136683, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ottawa_Electric_Railway_Car_Britannia_on_the_Bay_1900.JPG>
   - Saved as: files/68-024-P1 (stories 68-024)
-- **Locomotive Parade, Rainhill 1980 , 4472 Flying Scotsman - geograph.org.uk - 6874430.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 2.0
-  - Rights holder: Nigel Thompson
-  - Credit line: Nigel Thompson, Geograph Britain and Ireland, CC BY-SA 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_Parade,_Rainhill_1980_,_4472_Flying_Scotsman_-_geograph.org.uk_-_6874430.jpg>
-  - Saved as: files/69-024-P1 (stories 69-024)
 - **Ottawa's old Union Station (20131969953).jpg**
   - License: CC BY 2.0
   - Rights holder: shankar s.
