@@ -1,6 +1,6 @@
 country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
 Canada,1860s,,,,"Early lines of very different size: the Grand Trunk earned $6,665,888 in 1867-8 and the Carillon and Grenville $7,725. The Grand Trunk earned more from freight than from passengers; the St. Lawrence and Ottawa was the other way round.",ACCT-136-012 ACCT-136-020 ACCT-136-019,high
-Canada,1920s,,,Farm pay for men in summer fell from $60 a month in 1920 to $40 in 1925.,Workers can be hired cheaply from farms after a boom ends.,COST-136-027 COST-136-028,medium
+Canada,1920s,,,Farm pay for men in summer fell from $60 a month in 1920 to $40 in 1925.,Farm hands cost less to hire when farm pay falls.,COST-136-027 COST-136-028,medium
 Canada,1930s,,,Farm pay for men in summer fell from $34 a month in 1930 to $19 in 1932.,A slump event that cuts local wages.,COST-136-029 COST-136-030,high
 Canada,1940s,,,,Railway pay that climbs over time: average weekly pay went from 30.85 dollars in 1940 to 38.45 in 1945.,WAGE-136-001 WAGE-136-002,high
 Canada,1950s,,,,"Compare a railway worker's weekly pay (52.64 dollars in 1950, 66.59 in 1955) with a shop basket in October 1952: bread 11.7 cents a pound, milk 21.1 cents a quart, beef sirloin 86.7 cents a pound.",WAGE-136-003 WAGE-136-004 COST-136-026 COST-136-021 COST-136-017,high
