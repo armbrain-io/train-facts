@@ -10,13 +10,14 @@ All pages were read as page images on December 25, 2026.
 ## Choices
 
 - Money is kept as printed: Kr. and Øre.
-- Years are the operating years as printed (1883-84). The report does not say on the pages read on which day the accounts close, so fiscal_year_end is empty. The line opened on July 1, 1882.
+- Years are the operating years as printed (1883-84). The accounts' closing day is not printed on the pages read, so fiscal_year_end is empty. The line opened on July 1, 1882 and the cover gives "1. Juli 1882 - 30. Juni 1922", but page 7 calls 1883-84 the first full operating year.
 - "Antal Rejser" counts journeys, not people, so passengers_carried says "journeys".
 - The rate book has a printing year (1882) but no start date for the rates on the pages read, so year is empty on every rate and each summary says why. The post parcel price in the same book is treated the same way.
 - Distances are in Tarifmil, as printed. The book's tables give this tariff distance between stations; it was not converted to kilometers.
 - Two distances were taken, 10 and 20 Tarifmil, out of 45 in the book. Named goods were put with their class from the goods list on page 31, and hay and straw from the rules on page 7. Rates with fractions of an Øre were left out.
 - rate_kind is published, because it is a printed tariff book.
-- The rate book does not name the country on the pages read. The country quote is from the library's catalogue record of the same book.
+- The rate book does not name the country on the pages read. The country quote is its title page, which names the Zealand State Railways and Copenhagen.
+- The rate book was compiled and published by a clerk in the railways' audit office, not issued as an official tariff.
 - Pay on the North Funen Railway is printed only as totals per department, not by job, so there are no wage rows. The coal price is printed on page 9 and was checked against tons and cost.
 
 ## Sums
@@ -33,3 +34,6 @@ All pages were read as page images on December 25, 2026.
 ## Gaps
 
 - No fares, no pay, no state railway accounts, no shop prices except one post parcel, and nothing for 1847-1881 or 1923-1950.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
