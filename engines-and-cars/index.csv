@@ -1541,7 +1541,7 @@ RS-048-024,XK13 class,Fablok T3A (China export); Fablok TKh49 group,48,steam,Chi
 RS-048-025,ET7 class,,48,steam,China,China Railway,1950s,0-8-0T,"1,435 mm",tank; industrial; standard-gauge; preserved,1,no,no
 RS-048-026,XH class,,48,steam,China,China Railways,1960s,0-8-0,,,0,no,no
 RS-048-027,RJ class,,48,steam,China,China Railways,1950s,0-8-0,,narrow-gauge,0,no,no
-RS-049-001,DF (Dongfeng),"东风型; Dongfeng; ND (early designation, no. 0003)",49,diesel,China,,,Co-Co,,goods; numerous; preserved,2,no,no
+RS-049-001,DF (Dongfeng),"东风型; Dongfeng; ND (early designation, no. 0003)",49,diesel,China,,,Co-Co,,goods; numerous; preserved,1,no,no
 RS-049-002,DF3 (Dongfeng 3),东风3型; Dongfeng 3,49,diesel,China,China Railways,1970s,Co-Co,,passenger; numerous,2,no,no
 RS-049-003,DF4 (Dongfeng 4),东风4型; Dongfeng 4; DF4A (common name for the original type),49,diesel,China,China's national railways,1960s,,,goods; passenger; numerous; preserved,1,no,no
 RS-049-004,DF4B (Dongfeng 4B),东风4B型; Dongfeng 4B; Watermelon (green livery nickname),49,diesel,China,,,Co'Co',,goods; passenger; numerous; preserved,2,yes,no
@@ -1561,7 +1561,7 @@ RS-049-017,DF4D (Dongfeng 4D),Dongfeng 4D; 东风4D型; 东风4D型内燃机车;
 RS-049-018,DF7C (Dongfeng 7C),Dongfeng 7C; 东风7C型; DF7C型内燃机车,49,diesel,China,,,C0-C0,1435 mm,shunting; industrial; standard-gauge,2,no,no
 RS-049-019,DF7G (Dongfeng 7G),Dongfeng 7G; 东风7G型; DF7G型电传动调车内燃机车,49,diesel,China,"Inner Mongolia Baotou Steel Union Co. (six ordered, 2013)",,C0-C0,1435 mm,shunting; industrial; standard-gauge,2,yes,no
 RS-049-020,DF8B (Dongfeng 8B),Dongfeng 8B; 东风8B型; DF8B型大功率货运内燃机车,49,diesel,China,China Railway main lines,1990s,Co-Co,1435 mm,goods; standard-gauge; numerous,2,yes,no
-RS-049-021,DF8CJ (Dongfeng 8CJ),Dongfeng 8CJ; 东风8CJ型; DF8CJ型内燃机车,49,diesel,China,,,Co-Co,1435 mm,goods; standard-gauge,2,no,no
+RS-049-021,DF8CJ (Dongfeng 8CJ),Dongfeng 8CJ; 东风8CJ型; DF8CJ型内燃机车,49,diesel,China,,,Co-Co,1435 mm,goods; standard-gauge,1,no,no
 RS-049-022,DF11 (Dongfeng 11),Dongfeng 11; 东风11型; 东风11型准高速客运内燃机车; Lion,49,diesel,China,China Railway,,Co-Co,1435 mm,express; passenger; standard-gauge; numerous,2,no,no
 RS-049-023,DF11G (Dongfeng 11G),Dongfeng 11G; 东风11G型; DF11G型准高速客运内燃机车,49,diesel,China,China Railway,,Co-Co per unit,1435 mm,express; passenger; standard-gauge; numerous,2,no,no
 RS-049-024,DF12 (Dongfeng 12),Dongfeng 12; 东风12型; DF12型内燃机车,49,diesel,China,,,C0-C0,1435 mm,shunting; goods; standard-gauge,2,no,no
@@ -1577,15 +1577,15 @@ RS-050-002,Bengal Nagpur Railway 40 ton bogie coal hopper wagon,BNR 40 ton hoppe
 RS-050-003,Indian 22 ton standard closed steel goods wagon,22 ton standard closed steel wagon; standard covered goods wagon,50,freight car,India,Indian Railways; the model is credited to the North Western Railway of India,,,5 ft 5 in as printed,goods; wagon; covered-van; broad-gauge,0,no,no
 RS-050-004,East Indian Railway double-deck sheep van,Double-decker sheep van; EIR/PYE-97488,50,freight car,India,East Indian Railway,1920s,four-wheel,broad gauge,goods; wagon; four-wheel; preserved; broad-gauge,0,no,no
 RS-050-005,Liluah elephant cage wagon,Elephant wagon,50,freight car,India,,1920s,,,goods; wagon,0,no,no
-RS-050-006,Indian Railways BOX open wagon,BOX 'C',50,freight car,India,Indian Railways,,,,goods; wagon; open,0,no,no
-RS-050-007,Indian Railways BOXN open wagon,BOX 'N'; BOX-N,50,freight car,India,Indian Railways,,bogie (Casnub),,goods; wagon; open; mineral; bogie; numerous,0,no,yes
+RS-050-006,Indian Railways BOX open wagon,BOX 'C',50,freight car,India,Indian Railways,,bogie,,goods; wagon; open; bogie; broad-gauge,0,no,no
+RS-050-007,Indian Railways BOXN open wagon,BOX 'N'; BOX-N,50,freight car,India,Indian Railways,,bogie (Casnub),,goods; wagon; open; mineral; bogie; numerous,1,no,yes
 RS-050-008,Indian Railways BCN covered wagon,BCN,50,freight car,India,Indian Railways,,"bogie (bogie centers 10,000 mm)",,goods; wagon; covered-van; bogie,0,no,no
-RS-050-009,Indian Railways BTPN tank wagon,BTPN; Bogie POL tank wagon,50,freight car,India,Indian Railways,,bogie (Casnub 22 NLB),,goods; wagon; tank; bogie,0,no,no
+RS-050-009,Indian Railways BTPN tank wagon,BTPN; Bogie POL tank wagon,50,freight car,India,Indian Railways,,bogie (Casnub 22 NLB),,goods; wagon; tank; bogie,1,no,no
 RS-050-010,Indian Railways BOBR bottom-discharge hopper wagon,BOBR; BOB R,50,freight car,India,Indian Railways,,bogie (Casnub 22 NLB),,goods; wagon; hopper; mineral; bogie,0,no,no
-RS-050-011,Indian Railways BCNHL covered wagon,BCNHL,50,freight car,India,Indian Railways,,bogie (Casnub 22 HS),,goods; wagon; covered-van; bogie,0,no,no
-RS-050-012,Indian Railways BLC (BLCA/BLCB) low-platform container flat wagon,BLC; BLCA; BLCB,50,freight car,India,Indian Railways,,bogie (LCCF 20 (c)),,goods; wagon; flat; container; bogie,0,no,no
-RS-050-013,Indian Railways BVZI bogie brake van,BVZI,50,freight car,India,Indian Railways,,bogie (8 wheels),,goods; wagon; brake-van; bogie,0,no,no
-RS-050-014,Hindalco-Besco aluminium bottom-discharge coal wagon,BOBRNALHSM1; Hindalco aluminium freight rake,50,freight car,India,,2020s,,,goods; wagon; hopper; mineral,0,no,yes
+RS-050-011,Indian Railways BCNHL covered wagon,BCNHL,50,freight car,India,Indian Railways,,bogie (Casnub 22 HS),,goods; wagon; covered-van; bogie,1,no,no
+RS-050-012,Indian Railways BLC (BLCA/BLCB) low-platform container flat wagon,BLC; BLCA; BLCB,50,freight car,India,Indian Railways,,bogie (LCCF 20 (c)),,goods; wagon; flat; container; bogie,1,no,no
+RS-050-013,Indian Railways BVZI bogie brake van,BVZI,50,freight car,India,Indian Railways,,"bogie (8 wheels), ICF bogies",,goods; wagon; brake-van; bogie,0,no,no
+RS-050-014,Hindalco-Besco aluminium bottom-discharge coal wagon,Hindalco aluminium freight rake,50,freight car,India,,2020s,,,goods; wagon; hopper; mineral,0,no,yes
 RS-050-015,China Railway C96 coal gondola,C96型敞车; C96型运煤专用敞车,50,freight car,China,,,,,goods; wagon; open; mineral,0,no,no
 RS-050-016,CRRC Qiqihar carbon-fibre composite heavy-duty freight car,CRRC carbon fibre freight car,50,freight car,China,,2020s,,,goods; wagon,0,no,no
 RS-050-017,5-ton imported wagons of the opening Shimbashi-Yokohama goods service,明治開業時の貨車; 5トン積貨車,50,freight car,Japan,Shimbashi-Yokohama railway,,four-wheel (2 axles),,goods; wagon; covered-van; open; four-wheel,0,no,no
@@ -1593,14 +1593,46 @@ RS-050-018,"Tewa 1 (テワ1), ex Kansai Railway No. 458",テワ1; 関西鉄道45
 RS-050-019,JGR Wamu 3500 (ワム3500形),ワム3500形; ワム32000形,50,freight car,Japan,Japanese Government Railways,1910s,four-wheel (2 axles),,goods; wagon; covered-van; four-wheel; preserved; numerous,0,no,no
 RS-050-020,JGR Waki 1 (ワキ1形),ワキ1形,50,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1930s,bogie (8 wheels),,goods; express; wagon; covered-van; bogie; numerous,0,no,no
 RS-050-021,JGR Toki 900 (トキ900形),トキ900形,50,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1940s,six-wheel (3 axles),,goods; wagon; open; mineral; six-wheel; numerous; preserved,0,no,no
-RS-050-022,JNR Yo 3500 conductor's van (ヨ3500形),ヨ3500形; ヨ5000形; 車掌車,50,freight car,Japan,Japanese National Railways,1950s,,,goods; wagon; brake-van; preserved; numerous,0,no,no
-RS-050-023,JNR Seki 3000 coal wagon (セキ3000形),セキ3000形,50,freight car,Japan,Japanese National Railways,1950s,,,goods; wagon; hopper; mineral; numerous,0,no,no
-RS-050-024,Shiki 300 210 t heavy-load wagon (シキ300形),シキ300形,50,freight car,Japan,Hitachi private wagon registered with JNR,,20 axles on multi-axle bogies,,goods; wagon; well-wagon; private-owner,0,no,no
-RS-050-025,"JNR Wamu 80000 (ワム80000形, nickname Wamu-hachi)",ワム80000形; ワムハチ,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,,,goods; wagon; covered-van; numerous; preserved,0,no,no
+RS-050-022,JNR Yo 3500 conductor's van (ヨ3500形),ヨ3500形; ヨ5000形; 車掌車,50,freight car,Japan,Japanese National Railways,1950s,,,goods; wagon; brake-van; preserved; numerous,1,no,no
+RS-050-023,JNR Seki 3000 coal wagon (セキ3000形),セキ3000形,50,freight car,Japan,Japanese National Railways,1950s,,,goods; wagon; hopper; mineral; numerous,1,yes,no
+RS-050-024,Shiki 300 210 t heavy-load wagon (シキ300形),シキ300形,50,freight car,Japan,Hitachi private wagon registered with JNR,,20 axles,,goods; wagon; well-wagon; private-owner,1,yes,no
+RS-050-025,"JNR Wamu 80000 (ワム80000形, nickname Wamu-hachi)",ワム80000形; ワムハチ,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,,,goods; wagon; covered-van; numerous; preserved,2,no,no
 RS-050-026,Shiki 700 280 t heavy-load wagon (シキ700形),シキ700形,50,freight car,Japan,,,28 axles on 4-4-3-3-axle compound bogies,narrow gauge,goods; wagon; well-wagon,0,no,no
-RS-050-027,JNR Hoki 2200 grain hopper (ホキ2200形),ホキ2200形,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,bogie (8 wheels),,goods; wagon; hopper; bogie; numerous; preserved,0,no,no
-RS-050-028,JNR Ku 5000 car-carrying wagon (ク5000形),ク5000形; 車運車,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,,,goods; wagon; numerous; preserved,0,no,no
-RS-050-029,JNR Resa 10000 high-speed refrigerator wagon (レサ10000形),レサ10000形,50,freight car,Japan,Japanese National Railways,1960s,,,goods; express; wagon; covered-van,0,no,no
-RS-050-030,JNR Koki 50000 container wagon (コキ50000形),コキ50000形,50,freight car,Japan,Japanese National Railways; later JR Freight,1970s,,,goods; wagon; flat; container; numerous,0,no,no
-RS-050-031,Taki 1000 petrol tank wagon (タキ1000形),タキ1000形,50,freight car,Japan,"private wagons of Japan Oil Transportation and Japan Oil Terminal, run in JR Freight trains",1990s,bogie (8 wheels),,goods; wagon; tank; private-owner; bogie; numerous,0,no,no
-RS-050-032,JR Freight Koki 107 container wagon (コキ107形),コキ107形,50,freight car,Japan,JR Freight,2000s,,,goods; wagon; flat; container; numerous,0,no,no
+RS-050-027,JNR Hoki 2200 grain hopper (ホキ2200形),ホキ2200形,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,bogie (8 wheels),,goods; wagon; hopper; bogie; numerous; preserved,2,no,no
+RS-050-028,JNR Ku 5000 car-carrying wagon (ク5000形),ク5000形; 車運車,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,,,goods; wagon; numerous; preserved,2,yes,no
+RS-050-029,JNR Resa 10000 high-speed refrigerator wagon (レサ10000形),レサ10000形,50,freight car,Japan,Japanese National Railways,1960s,,,goods; express; wagon; covered-van,1,yes,no
+RS-050-030,JNR Koki 50000 container wagon (コキ50000形),コキ50000形,50,freight car,Japan,Japanese National Railways; later JR Freight,1970s,,,goods; wagon; flat; container; numerous,2,yes,no
+RS-050-031,Taki 1000 petrol tank wagon (タキ1000形),タキ1000形,50,freight car,Japan,"private wagons of Japan Oil Transportation and Japan Oil Terminal, registered with JR Freight",1990s,bogie (8 wheels),,goods; wagon; tank; private-owner; bogie; numerous,2,yes,no
+RS-050-032,JR Freight Koki 107 container wagon (コキ107形),コキ107形,50,freight car,Japan,JR Freight,2000s,,,goods; wagon; flat; container; numerous,2,no,no
+RS-051-001,GIPR Nos. 2-9 (first Vulcan Foundry 2-4-0 class),"GIP-1 to 8; GIP-2 to 9; Sindh, Sultan and Sahib (popular names)",51,steam,India,Great Indian Peninsula Railway,1850s,2-4-0,5 ft 6 in,passenger; broad-gauge,0,no,no
+RS-051-002,"EIR 2-2-2WT ""Fairy Queen"" type (Nos. 21 and 22)",Fairy Queen; EIR 22; EIR 21; Express,51,steam,India,East Indian Railway,1850s,2-2-2WT,5 ft 6 in,passenger; tank; single-driver; broad-gauge; preserved,0,no,no
+RS-051-003,DHR A Class,A Class; Darjeeling A Class,51,steam,India,Darjeeling Himalayan Railway,1880s,0-4-0WT,2 ft,narrow-gauge; mountain; tank,0,no,no
+RS-051-004,DHR B Class,B Class; Darjeeling Tank; DHR 778; DHR 19B,51,steam,India,Darjeeling Himalayan Railway,1880s,0-4-0ST,2 ft,narrow-gauge; mountain; tank; preserved,0,no,no
+RS-051-005,F class metre-gauge 0-6-0 (F-734 type),F-734; MTR F-734; Class F,51,steam,India,Rajputana Malwa Railway (Rajputana State Railway before 1882),1870s,0-6-0,metre gauge,mixed-traffic; narrow-gauge; preserved,0,no,no
+RS-051-006,"BESA SP class (Standard Passenger 4-4-0), later SPS",Standard Passenger; SPS; SPC; SP/S 3157; Pakistan Railways SPS,51,steam,India,"North Western Railway; Eastern Bengal, East Indian, and Oudh and Rohilkhand railways",1900s,4-4-0,5 ft 6 in,passenger; broad-gauge; preserved,0,no,no
+RS-051-007,BESA SG class (Standard Goods 0-6-0),Standard Goods; SG1; SGS; SGC; SGC2; SGC3,51,steam,India,"North Western State Railway; Eastern Bengal, East Indian, and Oudh and Rohilkhand railways",1900s,0-6-0,5 ft 6 in,goods; broad-gauge; numerous; preserved,0,no,no
+RS-051-008,"BESA HP class (Heavy Passenger 4-6-0), later HPS",Heavy Passenger; HPS; HPC,51,steam,India,East Indian; North Western; Eastern Bengal; Great Indian Peninsula railways,1900s,4-6-0,5 ft 6 in,passenger; broad-gauge; preserved,0,no,no
+RS-051-009,East Indian Railway standard 2-8-0 goods engine (1923),Heavy Goods; HG; HGS; EIR 2-8-0,51,steam,India,East Indian Railway,1920s,2-8-0,5.5 ft,goods; broad-gauge,0,no,no
+RS-051-010,Kalka-Shimla Railway KC type steam locomotive (KC 520),KC 520; KC-520; K class; KSR 2-6-2T,51,steam,India,Kalka-Shimla Railway,1900s,,,narrow-gauge; mountain; preserved,0,no,yes
+RS-051-011,Matheran Light Railway Nos. 1-4 (0-6-0T),ML class; MLR 738; MLR 739; MLR 740; MLR 741,51,steam,India,Matheran Light Railway,1900s,0-6-0T,2 ft,narrow-gauge; mountain; tank; articulated; preserved,0,no,no
+RS-051-012,Patiala State Monorail Tramway locomotive (0-3-0),PSMT; Patiala State Monorail Trainways; Ewing system monorail,51,steam,India,Patiala State Monorail Tramway,1900s,0-3-0,single rail (monorail),mixed-traffic; preserved,0,no,yes
+RS-051-013,DHR D Class Beyer-Garratt No. 31,D Class; DHR 31; Darjeeling Garratt,51,steam,India,Darjeeling Himalayan Railway,1910s,0-4-0+0-4-0,2 ft,narrow-gauge; mountain; articulated; one-off; unsuccessful,0,no,no
+RS-051-014,Nilgiri Mountain Railway X class (rack 0-8-2T),X class; X-37385; NMR X; SLM 0-8-2RT,51,steam,India,Nilgiri Mountain Railway (South Indian Railway),1910s,0-8-2T rack and adhesion,"1,000 mm (metre gauge)",mountain; rack; tank; compound; narrow-gauge; preserved,0,no,no
+RS-051-015,Ceylon Government Railway class E1 (tank),SHUNT class; E1A; E1B; E1C; E1D; E1E,51,steam,Sri Lanka,Ceylon Government Railway,1890s,"built 0-6-0T, rebuilt 0-6-2T (E1E stayed 0-6-0T)",5 ft 6 in,tank; shunting; broad-gauge; preserved,0,no,no
+RS-051-016,Burma Railways Beyer-Garratt 2-8-0+0-8-2 (GA series),GA.I; GA.II; GA.III; GA.IV; Burma Garratt,51,steam,Myanmar,Burma Railways,1920s,2-8-0+0-8-2,"1,000 mm (metre gauge)",goods; articulated; mountain; narrow-gauge,0,no,no
+RS-051-017,WP class,WP/P (prototypes); WP/1 (Chittaranjan build),51,steam,India,Indian Railways (state-owned network),1940s,4-6-2,1676 mm,express; passenger; broad-gauge; preserved; numerous,0,no,no
+RS-051-018,WG class,2-8-2 WG,51,steam,India,Indian Railways,1950s,2-8-2,5 ft 6 in,goods; broad-gauge; preserved; numerous,0,no,no
+RS-051-019,YP class,Rewari King (engine 2151),51,steam,India,Indian Railways,1940s,4-6-2,"metre gauge (1,000 mm)",passenger; narrow-gauge; preserved; numerous,0,no,no
+RS-051-020,YG class,"Sahib, Sultan and Sindh (Rewari engines)",51,steam,India,Indian Railways (Northern Railway among users),1940s,2-8-2,"metre gauge (1,000 mm)",goods; narrow-gauge; preserved; numerous,0,no,no
+RS-051-021,WL class,Sher-e-Punjab (No. 15005),51,steam,India,Indian Railways,1950s,,broad gauge,passenger; broad-gauge; preserved,0,no,no
+RS-051-022,WT class,,51,steam,India,Indian Railways (Eastern Railway zone),1950s,2-8-4T,5 ft 6 in,tank; suburban; passenger; broad-gauge,0,no,no
+RS-051-023,XE class,X Eagle; Angadh (No. 3634),51,steam,India,Indian broad-gauge railways,1920s,2-8-2,5 ft 6 in,goods; broad-gauge; preserved,0,no,no
+RS-051-024,XB class,,51,steam,India,Various Indian railways,1920s,4-6-2,5 ft 6 in,passenger; broad-gauge; preserved,0,no,no
+RS-051-025,XA class,,51,steam,India,Various Indian railways; Pakistan (37 engines later),1920s,4-6-2,5 ft 6 in,passenger; broad-gauge; preserved; numerous,0,no,no
+RS-051-026,XT class (XT1),XT/1; XT1,51,steam,India,East Indian Railway,1920s,0-4-2T,broad gauge,tank; broad-gauge; preserved,0,no,no
+RS-051-027,AWE class,AWE 22907 Virat,51,steam,India,Indian Railways (Western and Central),1940s,2-8-2,broad gauge,goods; broad-gauge; preserved,0,no,no
+RS-051-028,YB class,,51,steam,India,Metre-gauge lines of the Indian Railways; Burma Railways (1947 batch),,4-6-2,metre gauge,passenger; mixed-traffic; narrow-gauge,0,no,no
+RS-051-029,ZE class,Shaurya (ZE 53); Samrat (ZE 55),51,steam,India,Indian Railways,,,2 ft 6 in,narrow-gauge; preserved,0,no,no
+RS-051-030,C1 and C1A class Garratt,GARRATT class (before 1937); C1A,51,steam,Sri Lanka,Ceylon Government Railway,,2-6-2 + 2-6-2,5 ft 6 in,articulated; broad-gauge; mountain,0,no,no
+RS-051-031,BNR N class Garratt,BNR Garratt 815,51,steam,India,Bengal Nagpur Railway,1920s,4-8-0+0-8-4,5 ft 6 in,goods; articulated; broad-gauge; preserved,0,no,no
+RS-051-032,XG class,XG/M 911; XG/M-911,51,steam,India,North Western Railway; later Eastern Punjab Railway,,"0-8-0, later 2-8-2",broad gauge,shunting; broad-gauge; preserved,0,no,no

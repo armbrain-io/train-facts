@@ -1,0 +1,134 @@
+
+## Checking (2026-12-25 01:35 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-49-check.csv. No record was removed.
+- Two pictures were removed because only their captions named the type (001-P02, 021-P02).
+- RS-049-007 (DFH1) has no picture.
+- DF7C, DF7G, DF8CJ, DF12 and HXN3B have no first-built year. DF12 figures may describe the version exported to Libya.
+
+## Calls and gaps by record
+
+- RS-049-001: The other run's file gives 1964-1974 and about 700 built from a reference page; Wikipedia gives 1964-1972 and 704.
+- RS-049-001: The page gives 16,920 mm as distance between coupler centers, for DF and DF3 together.
+- RS-049-001: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-001: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-001: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-001 (pictures): Commons file captioned DF 1846 left out: nothing on the engine shows its type and the body is like the DF3
+- RS-049-002: The other run's file gives 1964-1974 and about 260 built; Wikipedia gives 1972-1975 plus one in 1981, and 226. The other run also gives mid-1990s withdrawal, against the late 1980s here.
+- RS-049-002: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-002: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-002: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-003: Start of batch production: second half of 1973 (People's Railway) or 1974 (Taiyuan Railway).
+- RS-049-003: Wikipedia's box says 812 for the freight type, its text 843 in all. Ziyang is said to have gone on until 1986.
+- RS-049-003: Body length 20,490 mm (Wikipedia) against overall 21.1 m (People's Railway).
+- RS-049-003: National statistics (stats.gov.cn 2001 table) count DF4 types in stock: 326 in 1978, 955 in 1985, 2351 in 1990; later figures include DF4B and others.
+- RS-049-003: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-003: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-003: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-003 (pictures): File 东风4型2001号内燃机车.jpg (captioned 1969, public-domain tag with no author or source) not used and not opened
+- RS-049-004: Length: the DF4B table says 21.1 m, the class-wide box 19,990 mm on the same page.
+- RS-049-004: Installed engine power is 2,650 kW; the Chinese page gives main generator output as 2125 kW.
+- RS-049-004: English page names preserved DF4B 1029, 9008, 1893 and 7019, but no literal sentence was captured, so survivors is left empty.
+- RS-049-004: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-004: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-004: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-005: The other run's file gives a 100 km/h maximum operating speed and a 3240 kW rated engine; Wikipedia gives 80 km/h. Not settled.
+- RS-049-005: English Wikipedia's combined table lists 1996-2018 for DF4D/DJ/DD/DF together, so it was not used for dates.
+- RS-049-005: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-005: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-005: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-006: Build years differ: 1975-1993 in Wikipedia's text, 1976-1988 in its table.
+- RS-049-006: Top speed: Wikipedia says 40 km/h, People's Railway 40 to 80 km/h.
+- RS-049-006: Later DFH5B and DFH5C are given as 920 kW.
+- RS-049-006: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-006: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-007: Number built: 106 on Chinese Wikipedia, 109 on English Wikipedia.
+- RS-049-007: Tractive effort is printed for three versions (starting 271, 250, 270 kN; continuous 137, 140, 167 kN) without clear version names in the text returned, so left out.
+- RS-049-007: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-007: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-007: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-007 (pictures): File 涧西 DFH1-0003于洛阳轴承厂 02.jpg looked at and rejected: it shows a narrow hood engine with doors at the end, not the box-bodied passenger engine of this record
+- RS-049-008: Figures are for the standard B-B passenger locomotive. A freight prototype (no. 6001), a twin-unit freight version and a border-port version also existed.
+- RS-049-008: English Wikipedia's box gives 346 standard, 12 two-unit sets and 16 port locomotives.
+- RS-049-008: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-008: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-008: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-009: Length: 12,836 mm on Chinese Wikipedia, 12.000 m on English Wikipedia. Number: 104 against '>29'.
+- RS-049-009: The total may include locomotives sent to Vietnam (class D10H); the text returned does not say.
+- RS-049-009: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-009: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-009: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-010: Maker's name: the page's Chinese wording is a literal description; 'Electroputere' is the usual Romanian name of the Craiova works.
+- RS-049-010: The total may include locomotives delivered as the shunting version ND3 from 1985; the page's text is not clear on this.
+- RS-049-010: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-010: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-010: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-011: The 1974 journal abstract does not use the name ND4; it is matched by maker, Co-Co layout, 100 km/h, date and customer.
+- RS-049-011: TRID shows the article title in capitals in search results and in mixed case in the fetched text.
+- RS-049-011: Quotes from Chinese Wikipedia came through a text converter: commas and brackets may be half- or full-width on the page.
+- RS-049-011: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-011: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-011 (pictures): A second file (68606175) shows the same engine; not added
+- RS-049-012: Everything rests on one English Wikipedia page; confidence is lower than for types with maker pages.
+- RS-049-012: The page calls it a road switcher used in yards; tagged shunting.
+- RS-049-012: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-012: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-013: Chinese Wikipedia's DFH1 page says the DFH3 was already developed in 1972, so 1976 may be the start of batch production only.
+- RS-049-013: Two power figures are printed for two engine ratings; the page text returned does not say which locomotives had which.
+- RS-049-013: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-013: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-014: The ND5 address leads to Wikipedia's GE C36-7 page. Its general dates (1978-1989), weights and tractive effort cover all customers, so they are left out.
+- RS-049-014: First delivery year and price for China were not found on a page that could be opened.
+- RS-049-014: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-014: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-015: The box starts the family at 1984, while the 141 production locomotives are dated 1989-1997; 1984 is taken as the first one built.
+- RS-049-015: The page prints the builder only as 'CRRC and its predecessors', so maker is left empty.
+- RS-049-015: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-015: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-015 (pictures): A second file (189587241) is credited to an outside photo site; not used
+- RS-049-016: Source is a Taiyuan Railway article, which describes the DF7 as a shunting type. The kind quote is its general line on diesel locomotives. It gives no build years, so first_built is empty and the type's place in this 1958-1984 list is not proven by a page.
+- RS-049-016: Later versions DF7B, 7C, 7D and 7G are separate types.
+- RS-049-016: Blocked or failing, not worked round: kepu.net.cn (robots.txt unreadable), visitbeijing.com.cn (same), news.workercn.cn and fjsen.com (site errors). Baidu not opened.
+- RS-049-016: Wikipedia used only where no maker, operator or museum page with the figure could be opened.
+- RS-049-017: Wikipedia's text says produced since 1996, its infobox says 1999 to present for DF4D/DD; 1996 kept, last_built left empty.
+- RS-049-017: Wikipedia also mentions a 170 km/h passenger version; the maker page gives 145 km/h, which is used.
+- RS-049-017: DF4DD is a separate record by another helper.
+- RS-049-017: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-018: No citable page gave the first-built year, maker or number; left empty. The figures come from the page of CRRC Ziyang, which does not itself say who built the class.
+- RS-049-018: The Beijing Feb. 7th works company page and history page could not be fetched.
+- RS-049-018: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-019: First-built year and total built not found on a citable page; left empty. A 2013 contract for six is not a class total, so it is kept only in this note.
+- RS-049-019: Plateau, Cuban and Kenyan versions exist on separate CRRC pages and are not merged here.
+- RS-049-019: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-020: Number built is from Wikipedia and has no date of count.
+- RS-049-020: The maker also gives 520 kN starting effort calculated by the motors; the adhesion-limited figure is used.
+- RS-049-020: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-021: First-built year not found on a citable page; left empty.
+- RS-049-021: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-021 (pictures): Commons file captioned DF8CJ No. 3 left out: nothing readable on the engine shows its type
+- RS-049-022: Length: the maker gives 21250 mm between coupler centres, Wikipedia 20.15 m; the maker's figure is used.
+- RS-049-022: The maker gives 180 km/h as the top speed in dynamics tests, Wikipedia 183 km/h for No. 0002.
+- RS-049-023: The Wikipedia page is a stored copy of 8 April 2025.
+- RS-049-024: The figures are on the CRRC Ziyang site, which does not itself say who built the class, so maker is empty. First-built year and number not found on a citable page.
+- RS-049-024: The maker's text mentions export to Libya; use at Chinese border stations comes from the Chinese Wikipedia page on the HXN5B, so the type is filed here. The figures may describe the export form.
+- RS-049-024: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-025: 300 is the 2005 order (Railway Gazette); 334 is Wikipedia's total produced. Both kept, 334 in the row.
+- RS-049-025: A gov.cn page on the July 2008 roll-out could not be fetched.
+- RS-049-026: First-built year and total built not found on a citable page; left empty.
+- RS-049-026: The source calls the 2022 units developed by CRRC Dalian; this is entered as designer only.
+- RS-049-026: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-027: Wikipedia speaks of an original order of 700 cut to 300; Railway Gazette and GE both give a 300 order in 2005.
+- RS-049-027: GE's own release says the contract was worth more than $450 million.
+- RS-049-027: A double-cab version, 23,500 mm long, has its own maker's page and is not merged into the row.
+- RS-049-028: The Wikipedia page is a stored copy of 9 April 2025. Total built not found.
+- RS-049-028: Another maker's page lists service weight 150 t; the wording was not confirmed literally, so weight is empty.
+- RS-049-029: Diesel-battery hybrid, filed as diesel because it carries a diesel engine.
+- RS-049-029: Top speed, weight and dimensions not found on the pages opened.
+- RS-049-030: Weight, length, tractive effort and number built not found on the pages opened.
+- RS-049-030: Qishuyan's FXN5C appeared in July 2019, a month earlier, so the maker's claim of a national first is not repeated.
+- RS-049-030: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-030 (pictures): Files credited to an outside photo site (201944057) not used
+- RS-049-031: The trade report spells the customer 'Daquin Railway'; read as Daqin Railway. It calls the locomotives two-section; not confirmed elsewhere.
+- RS-049-031: The March 2026 headline proves at least 100 built by then, not a final total.
+- RS-049-031: Chinese-language Wikipedia pages for DF4D, DF8B, DF8CJ, DF12, DF7C, DF7G, HXN3B, FXN3C and FXN5C returned not-found errors and were not used.
+- RS-049-031 (pictures): Files credited to an outside photo site (185654480) not used

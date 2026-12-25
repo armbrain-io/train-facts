@@ -1,0 +1,126 @@
+id,field,old value,new value,reason
+RS-050-004,number_built (quote),"In 1906, six sheep vans were put into service of the East Indian Railway.","In 1906, six sheep vans were put into service of the East Indian Railway",trimmed to the literal text on the page
+RS-050-004,wheel_arrangement (quote),a four wheeler wooden bodied van divided into four compartments in two tiers.,a four wheeler wooden bodied van divided into four compartments,trimmed to the literal text on the page
+RS-050-004,capacity,"44 sheep per compartment, four compartments",176 sheep (four compartments of 44),page gives the total as well
+RS-050-004,capacity (fact added),,in two tiers to carry a total of 176 sheep.,total printed on the page
+RS-050-006,replaced_by,BOXN,,sources call BOXN a modified BOX; neither says it replaced it
+RS-050-006,wheel_arrangement (fact added),,the BG bogie open wagon fleet (composed of 22% BOXN wagons and 78% BOX wagons),"page supports bogie, open and broad gauge"
+RS-050-006,wheel_arrangement,,bogie,same page
+RS-050-006,tags,,bogie,"""BG bogie open wagon fleet"" on the page"
+RS-050-006,tags,,broad-gauge,"""BG bogie open wagon fleet"" on the page"
+RS-050-006,summary,An open wagon introduced on Indian Railways in the early 1960s and the mainstay for bulk traffic until the early 1980s. A modified version called BOXN followed it.,A bogie open wagon introduced on Indian Railways in the early 1960s and the mainstay for bulk traffic until the early 1980s. Its volume is given as 68.59 cubic metres.,matches remaining facts
+RS-050-007,number_built (quote),"At present about 16,500 BOX 'N' wagons are in service.","At present, about 16500 BOXN wagons are in service.",moved to the original April 1988 report
+RS-050-007,number_built,"6,260 in service by March 1985; about 16,500 in service in 1990 (all Indian Railways)","6,260 in service by March 1985; about 16,500 in service in a report of April 1988 (all Indian Railways)",1990 was the date of a later report repeating the April 1988 text
+RS-050-007,top_speed,"75 km/h loaded, 80 km/h empty","75 km/h loaded, 80 km/h empty in one training paper; fit for 90 km/h in another",sources disagree; both kept
+RS-050-007,top_speed (fact added),,"Fit for 90 kmph, 100 kmph for HS.",sources disagree; both kept
+RS-050-007,summary,"A modified BOX open wagon on Casnub bogies, in service on Indian Railways from October 1982 and rated at 58.3 tonnes. A parliamentary committee recorded many early defects in its bogies, air brakes and wheels.","A modified BOX open wagon on Casnub bogies, in service on Indian Railways from October 1982, with many early defects in its bogies, air brakes and wheels. Sources disagree on its load (58.3 or 58.81 tonnes) and its speed (75 km/h loaded or 90 km/h).",disagreements now stated
+RS-050-007,weight (quote),1. Estimated tare weight 22.47T,Estimated tare weight 22.47T,trimmed to the literal text on the page
+RS-050-007,capacity (quote),2. Payload 58.81T,Payload 58.81T,trimmed to the literal text on the page
+RS-050-007,capacity (quote),8. Volumetric capacity 56.29 cubic m,Volumetric capacity 56.29 cubic m,trimmed to the literal text on the page
+RS-050-008,wheel_arrangement (quote),6 Bogie centers (mm) 10000,Bogie centers (mm) 10000,trimmed to the literal text on the page
+RS-050-008,length (quote),2 Length over couplers (mm) 15429,Length over couplers (mm) 15429,trimmed to the literal text on the page
+RS-050-008,weight (quote),16 Tare Weight (tonne) 27.20,Tare Weight (tonne) 27.20,trimmed to the literal text on the page
+RS-050-008,top_speed (quote),75 kmph / 80 kmph,Maximum Speed (Loaded)/ Empty 75 kmph / 80 kmph,"full line, shows loaded/empty order"
+RS-050-008,length (fact added),,Length over head stock (mm) 14500,headstock length had no fact
+RS-050-009,length (quote),2 Length over couplers (mm) 12420,Length over couplers (mm) 12420,trimmed to the literal text on the page
+RS-050-009,weight (quote),16 Tare Weight (tonne) 27.00,Tare Weight (tonne) 27.00,trimmed to the literal text on the page
+RS-050-009,top_speed (quote),26 Maximum Speed (Loaded)/ Empty 75 kmph / 80 kmph,Maximum Speed (Loaded)/ Empty 75 kmph / 80 kmph,trimmed to the literal text on the page
+RS-050-009,capacity (quote),17 Pay load (tonne) 54.28,Pay load (tonne) 54.28,trimmed to the literal text on the page
+RS-050-010,length (quote),2 Length over couplers (mm) 11600,Length over couplers (mm) 11600,trimmed to the literal text on the page
+RS-050-010,weight (quote),16 Tare Weight (tonne) 26.40,Tare Weight (tonne) 26.40,trimmed to the literal text on the page
+RS-050-010,capacity (quote),17 Pay load (tonne) 54.88,Pay load (tonne) 54.88,trimmed to the literal text on the page
+RS-050-010,top_speed (quote),80 kmph / 80 kmph,Maximum Speed (Loaded)/ Empty 80 kmph / 80 kmph,full line
+RS-050-010,name (fact added),,Designed in 1986 for coal. Bottom discharge.,supports bottom discharge
+RS-050-011,summary,"A bogie covered wagon for bagged goods, designed in 2006 with stainless steel in its body and underframe. It carries 70.8 tonnes on a tare of 20.8 tonnes; the two training papers disagree about its top speed.","A bogie covered wagon designed in 2006 for bagged goods on Indian Railways, carrying 70.8 tonnes on a tare of 20.8 tonnes. Two training papers disagree about its top speed.",stainless steel was not in any fact
+RS-050-012,capacity,61 t,61 t; the wagon lessor gives 62.1 t for the B-car,sources disagree; both kept
+RS-050-012,capacity (fact added),,62.1/69 t,B-car cell on the lessor page
+RS-050-012,summary,"A low-platform bogie flat wagon for 20 ft and 40 ft containers, made as a longer A-car and a shorter B-car. A railway training paper says the low platform makes brake repair and testing awkward.","A low-platform bogie flat wagon for 20 ft and 40 ft containers, made as a longer A-car and a shorter B-car, with a load given as 61 tonnes (62.1 tonnes for the B-car in one source). A railway training paper says the low platform makes brake repair and testing awkward.",disagreement now stated
+RS-050-013,wheel_arrangement,bogie (8 wheels),"bogie (8 wheels), ICF bogies",bogie type is in the training paper
+RS-050-013,wheel_arrangement (fact added),,BVZI 5.875 t ICF Bogie - 100 Kmph Designed in 2000 with ICF,bogie type
+RS-050-013,summary,"An eight-wheel goods brake van of Indian Railways, designed in 2000 on ICF bogies for speeds up to 100 km/h. The bogies were chosen for a comfortable ride, and it is 5 m longer than the BVZC van.","An eight-wheel goods brake van of Indian Railways on ICF bogies, designed in 2000. Its speed is given as 100 km/h.",ride and length comparison were not in any fact
+RS-050-014,other_names,BOBRNALHSM1,,"seen only in a search result, on no opened page"
+RS-050-014,capacity,5-10% more payload than steel,5-10% more payload than steel; 19% higher payload on another company page,company pages disagree; both kept
+RS-050-014,capacity (fact added),,the lightweight rake offers transporters a 19% higher payload,company pages disagree
+RS-050-014,first_built (fact added),,"16 October, 2022",the day was not shown by the other quote
+RS-050-014,summary,"An aluminium bottom-discharge wagon for coal, fabricated by Besco with Hindalco; a first train of 61 entered use in October 2022. It cost around 35% more than a steel wagon and carries 5 to 10 per cent more.","An aluminium bottom-discharge wagon for coal, made by Besco with Hindalco; a first train of 61 was flagged off on 16 October 2022. It cost around 35% more than a steel wagon, and company pages give its extra payload as 5 to 10 per cent or 19 per cent.",disagreement now stated
+RS-050-015,summary,A Chinese open wagon for coal that carries 96 tonnes on a tare of 24 tonnes. The news agency Xinhua reported it in service in November 2025.,A Chinese open wagon for coal that carries 96 tonnes on a tare of 24 tonnes. The news agency Xinhua described it as newly in use in November 2025.,closer to the page
+RS-050-016,summary,"A heavy-duty freight car with a carbon-fibre composite body, developed by CRRC Qiqihar and two partners and completed on 10 September 2024. Its maker says the body is over 20% lighter than aluminium alloy.","A heavy-duty freight car with a carbon-fibre composite body, developed by CRRC Qiqihar and two partners, that rolled off the production line on 10 September 2024. Its maker says the body is over 20% lighter than aluminium alloy.",page says rolled off the line
+RS-050-017,country exact_quote,その 1 年後に英国から輸入された貨車 75 両を使ってわが国の貨物輸送が開始された。,日本の鉄道による貨物輸送は明治 6 年（1873）9 月に開始された。,old quote not found on the page; replaced with literal text
+RS-050-017,first_built exact_quote,その 1 年後に英国から輸入された貨車 75 両を使ってわが国の貨物輸送が開始された。,日本の鉄道による貨物輸送は明治 6 年（1873）9 月に開始された。,old quote not found on the page; replaced with literal text
+RS-050-017,first_built fact,"in service 1873 (imported for the start of goods traffic, one year after the 1872 opening)","in service September 1873 (imported for the start of goods traffic, one year after the 1872 opening)",old quote not found on the page; replaced with literal text
+RS-050-017,first_built,"in service 1873 (imported for the start of goods traffic, one year after the 1872 opening)","in service September 1873 (imported for the start of goods traffic, one year after the 1872 opening)",month confirmed in source
+RS-050-017,length fact,15 ft,"15 ft (the source also prints 2,286 mm, which does not agree)",internal conflict in source made visible
+RS-050-017,length,15 ft,"15 ft (the source also prints 2,286 mm, which does not agree)",internal conflict in source made visible
+RS-050-017,summary,"Japan's rail goods traffic started with 75 small two-axle wagons imported from Britain, one year after the railway opened in 1872. They had wooden bodies about 15 ft long and carried 5 to 6 tons.","Japan's rail goods traffic started in September 1873 with 75 small two-axle wagons imported from Britain, one year after the railway opened. They had wooden bodies given as 15 ft long (the source's metric figure does not agree) and carried 5 to 6 tons.",mentions the conflict
+RS-050-018,survivors_today exact_quote,ゴールデンウィーク期間に貨物鉄道博物館で展示予定です,ゴールデンウィーク期間に貨物鉄道博物館で展示予定ですが、,quote made literal
+RS-050-019,top_speed exact_quote,最高速度は65,最高速度は65 km/hである。,quote completed
+RS-050-019,last_built,,1926,confirmed on opened page
+RS-050-019,last_built fact,,1926,row value not covered by a quote; literal quote added
+RS-050-019,maker fact,,class also by Kisha Seizo and others,row value not covered by a quote; literal quote added
+RS-050-019,maker,Nippon Sharyo (No. 7055); class also by others,Nippon Sharyo (No. 7055); class also by Kisha Seizo and others,named in source
+RS-050-019,retired fact,,withdrawals from about 1965,row value not covered by a quote; literal quote added
+RS-050-020,maker exact_quote,日本車輌製造,製造所は30両(ワキ1 - 30)が日本車輌製造、20両(ワキ31 - 50)が川崎車輛である。,old quote covered only one maker
+RS-050-020,railroad fact,,later JNR,row value not covered by a quote; literal quote added
+RS-050-020,summary,This 25-ton bogie covered wagon of 1930 ran on TR24 bogies sprung like those of a passenger carriage. From 1937 it worked express door-to-door goods trains between Shiodome and Umeda in about 15 hours.,"This 25-ton bogie covered wagon of 1930 ran on TR24 bogies sprung like those of a passenger carriage, with a top speed given as 95 km/h by the museum report and 85 km/h by Wikipedia. From 1937 it worked express door-to-door goods trains between Shiodome and Umeda in about 15 hours.",source disagreement added
+RS-050-021,known_faults fact,severe wear from minimum-material design and overwork; poor running stability on three fixed axles,severe wear from minimum-material design and overwork,stability claim not in this quote (kept in the next fact)
+RS-050-021,known_faults,severe wear from minimum-material design and overwork; poor running stability on three fixed axles; fixed three-axle layout ran unsteadily,severe wear from minimum-material design and overwork; fixed three-axle layout ran unsteadily,repeated claim removed
+RS-050-021,railroad fact,,later JNR,row value not covered by a quote; literal quote added
+RS-050-022,top_speed,75 km/h when rebuilt with two-stage links as Yo 5000 (museum report),"75 km/h (Wikipedia, as built); 75 km/h after rebuilding with two-stage links as Yo 5000 (museum report; Wikipedia says 85 km/h)",as-built speed and disagreement added
+RS-050-022,top_speed fact,,"75 km/h (as built, Wikipedia)",row value not covered by a quote; literal quote added
+RS-050-022,top_speed fact,,85 km/h when rebuilt as Yo 5000 (Wikipedia),row value not covered by a quote; literal quote added
+RS-050-022,summary,"The Yo 3500 of 1950 was a conductor's van with a coal stove, and vans built from 1951 also had electric light from an axle generator. Many were later rebuilt with two-stage link springing as class Yo 5000, and Yo 3961 is preserved.","The Yo 3500 of 1950 was a conductor's van with a coal stove, and vans built from 1951 also had electric light from an axle generator. The class was later rebuilt with two-stage link springing as Yo 5000, for 75 km/h by the museum report or 85 km/h by Wikipedia, and Yo 3961 is preserved.","""many"" unsupported; disagreement added"
+RS-050-022,number_built fact,,of which 595 new,row value not covered by a quote; literal quote added
+RS-050-022,number_built fact,,of which 750 converted or built by JNR works,row value not covered by a quote; literal quote added
+RS-050-024,name exact_quote,"Type Shiki300,20-aXles,210t Heavy Load Car(Partl)","Type Shiki300,20-aXles,210t Heavy Load Car",garbled tail trimmed
+RS-050-024,kind exact_quote,"Type Shiki300,20-aXles,210t Heavy Load Car(Partl)","Type Shiki300,20-aXles,210t Heavy Load Car",garbled tail trimmed
+RS-050-024,wheel_arrangement exact_quote,"Type Shiki300,20-aXles,210t Heavy Load Car(Partl)","Type Shiki300,20-aXles,210t Heavy Load Car",bogie wording rests on garbled text
+RS-050-024,wheel_arrangement fact,20 axles on multi-axle bogies,20 axles,bogie wording rests on garbled text
+RS-050-024,wheel_arrangement,20 axles on multi-axle bogies,20 axles,bogie wording rests on garbled text
+RS-050-024,capacity exact_quote,"Type Shiki300,20-aXles,210t Heavy Load Car(Partl)",210t積大物車を完成した,clearer literal text
+RS-050-024,length fact,"28,260 mm (37,660 mm with a longer transformer)","28,260 mm (bracketed second figure 37,660 mm, given as a maximum)","""with a longer transformer"" not in the readable text"
+RS-050-024,length,"28,260 mm (37,660 mm with a longer transformer)","28,260 mm (bracketed second figure 37,660 mm, given as a maximum)","""with a longer transformer"" not in the readable text"
+RS-050-024,what_it_pulled exact_quote,"200,000kVA変圧器第1号機の輸送に成功し,近く第2号機の輸送を実施する予定である","200,000kVA変圧器第1号機の輸送に成功し",trimmed to literal text
+RS-050-025,first_built exact_quote,"昭和 32（1957）年に試作され、昭和 35（1960）年から昭和 56（1981）年までに 26,000 両余りが製作された","昭和 35（1960）年から昭和 56（1981）年までに 26,000 両余りが製作された",literal part only
+RS-050-025,first_built fact,1960 (prototype 1957),1960,literal part only
+RS-050-025,last_built exact_quote,"昭和 32（1957）年に試作され、昭和 35（1960）年から昭和 56（1981）年までに 26,000 両余りが製作された","昭和 35（1960）年から昭和 56（1981）年までに 26,000 両余りが製作された",literal part only
+RS-050-025,first_built fact,,prototype 1957,row value not covered by a quote; literal quote added
+RS-050-025,capacity exact_quote,ワム 80000 形式 15 トン積有蓋車,ワム 80000 形式　15 トン積有蓋車,spacing made literal
+RS-050-025,what_it_pulled fact,"palletised goods; special versions for beer, fresh fish and tuna, and large sheet glass",beer on pallets (special version),quote covers beer only
+RS-050-025,what_it_pulled fact,,palletised goods of the flour-milling trade (special version),row value not covered by a quote; literal quote added
+RS-050-025,what_it_pulled fact,,fresh fish and tuna (rebuilt version),row value not covered by a quote; literal quote added
+RS-050-025,what_it_pulled fact,,large sheets of glass (rebuilt version),row value not covered by a quote; literal quote added
+RS-050-025,why_replaced exact_quote,コンテナに取って代わられ、役目を終えました。,最高速度の制約ならびに本形式の老朽化に伴うコンテナ輸送への置換,cited page (JR East media) does not name the Wamu 80000; re-sourced
+RS-050-025,why_replaced fact,containers took over the work,limited top speed and age of the class,cited page (JR East media) does not name the Wamu 80000; re-sourced
+RS-050-025,why_replaced,containers took over the work,limited top speed and age of the class,re-sourced
+RS-050-025,retired fact,,all out of use at the timetable change of 17 March 2012,filled from opened page
+RS-050-025,retired,,all out of use at the timetable change of 17 March 2012,filled from opened page
+RS-050-025,railroad fact,,later JR Freight,row value not covered by a quote; literal quote added
+RS-050-026,capacity exact_quote,"Type Shiki700,28-aXles,280tHeavy Load Car",280t積の大物車を完成したが,clearer literal text
+RS-050-026,wheel_arrangement exact_quote,4-4-3-3軸の複式特殊ボギーを採用する,4-4-3-3軸の複式特殊ボギーを採用する,quote covers bogies only
+RS-050-026,wheel_arrangement fact,28 axles on 4-4-3-3-axle compound bogies,4-4-3-3-axle compound bogies,quote covers bogies only
+RS-050-026,wheel_arrangement fact,,28 axles,row value not covered by a quote; literal quote added
+RS-050-026,top_speed exact_quote,臨時列中で45knl/11以下とし,"臨時列中で45knl/11以下とし,構内は20km/h以下とする",longer quote: the readable km/h in the second clause confirms the garbled unit
+RS-050-027,railroad fact,,Japanese National Railways,row value not covered by a quote; literal quote added
+RS-050-028,railroad fact,,later JR Freight,row value not covered by a quote; literal quote added
+RS-050-029,what_it_pulled fact,,cooled with dry ice,row value not covered by a quote; literal quote added
+RS-050-030,number_built fact,"3,418 (Koki 50000 class)","3,418 (Koki 50000 class, 1971 to 1987, museum report)",source named
+RS-050-030,number_built fact,,"3,276 built 1971 to 1974 (Koki 50000 to 53275, Wikipedia)",disagreement kept as fact
+RS-050-030,number_built,"3,418 (Koki 50000 class)","3,418 (Koki 50000 class, 1971 to 1987, museum report); 3,276 built 1971 to 1974 (Wikipedia)",disagreement shown
+RS-050-030,retired fact,,regular service ended with the timetable change of 17 March 2018,filled from opened page
+RS-050-030,retired,,regular service ended with the timetable change of 17 March 2018,filled from opened page
+RS-050-030,railroad fact,,later JR Freight,row value not covered by a quote; literal quote added
+RS-050-030,summary,"The Koki 50000 of 1971 was a 37-ton flat wagon that took five 5-ton or three 10-ton containers at up to 95 km/h. The museum report counts 3,418 built, and the Koki 107 was designed to replace it as it aged.","The Koki 50000 of 1971 was a 37-ton flat wagon that took five 5-ton or three 10-ton containers at up to 95 km/h. The museum report counts 3,418 built to 1987 while Wikipedia gives 3,276 built to 1974, and the Koki 107 was designed to replace it as it aged.",disagreement added
+RS-050-031,wheel_arrangement exact_quote,２軸ボギータンク車では最大のタンク車になった。,２軸ボギータンク車としては最大荷重を初めて実現した設計である,old quote not found on the page; replaced with literal text
+RS-050-031,railroad exact_quote,日本石油輸送または日本オイルターミナルが所有する私有貨車,日本石油輸送または日本オイルターミナルが所有する私有貨車で、日本貨物鉄道(JR貨物)に車籍編入されている。,JR Freight was not covered
+RS-050-031,railroad fact,"private wagons of Japan Oil Transportation and Japan Oil Terminal, run in JR Freight trains","private wagons of Japan Oil Transportation and Japan Oil Terminal, registered with JR Freight",JR Freight was not covered
+RS-050-031,railroad,"private wagons of Japan Oil Transportation and Japan Oil Terminal, run in JR Freight trains","private wagons of Japan Oil Transportation and Japan Oil Terminal, registered with JR Freight",wording matched to source
+RS-050-031,length fact,,"13,570 mm",filled from opened page
+RS-050-031,length,,"13,570 mm",filled from opened page
+RS-050-031,summary,"The Taki 1000 is a 45-ton petrol tank wagon developed in 1993 so that dedicated tank trains could run at 95 km/h instead of 75 km/h. The museum report calls it ""the largest tank wagon among those on two-axle bogies"".","The Taki 1000 is a 45-ton petrol tank wagon developed in 1993 so that dedicated tank trains could run at 95 km/h instead of 75 km/h. It is 13,570 mm long, and 1,008 had been built by 2021.",old summary quoted a sentence not found on the page
+RS-050-032,first_built,2006,2006 (prototype); production wagons from 2008,2006 wagon was a prototype
+RS-050-032,first_built fact,2006,2006,2006 wagon was a prototype
+RS-050-032,first_built fact,,2006 (prototype),row value not covered by a quote; literal quote added
+RS-050-032,first_built fact,,production wagons from 2008,row value not covered by a quote; literal quote added
+RS-050-032,what_it_pulled fact,"JR 12 ft, 20 ft and 30 ft containers; 20 ft and 40 ft international containers",20 ft and 40 ft international containers,quote covers international containers only
+RS-050-032,what_it_pulled fact,,"JR 12 ft, 20 ft and 30 ft containers",row value not covered by a quote; literal quote added
+RS-050-032,summary,"The Koki 107 is JR Freight's 40.7-ton container wagon, first made in 2006 to replace the ageing Koki 50000. It runs at up to 110 km/h and takes Japanese and international containers.","The Koki 107 is JR Freight's 40.7-ton container wagon, prototyped in 2006 and built in quantity from 2008 to 2017. It runs at up to 110 km/h and takes Japanese and international containers.",prototype made clear; replacement claim had no fact in this record
