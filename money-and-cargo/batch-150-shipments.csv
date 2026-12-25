@@ -1,0 +1,14 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-150-001,New Zealand,New Zealand Railways,1894-5,,grain,"388,555",tons,,,,,"Carried on the New Zealand railways in the financial year 1894-5, which ended on March 31."
+SHIP-150-002,Australia,Tasmanian Government Railways,1895,,grain,"58,168",tons,,,,,Carried on the Tasmanian railways in the financial year 1895.
+SHIP-150-003,New Zealand,New Zealand Railways,1894-5,,cattle,"35,387",head,,,,,"Carried on the New Zealand railways in the financial year 1894-5, which ended on March 31."
+SHIP-150-004,Australia,Tasmanian Government Railways,1895,,cattle,"9,523",head,,,,,Carried on the Tasmanian railways in the financial year 1895.
+SHIP-150-005,New Zealand,New Zealand Railways,1894-5,,sheep,"1,519,921",head,,,,,"Carried on the New Zealand railways in the financial year 1894-5, which ended on March 31."
+SHIP-150-006,Australia,Tasmanian Government Railways,1895,,sheep,"100,990",head,,,,,Carried on the Tasmanian railways in the financial year 1895.
+SHIP-150-007,New Zealand,New Zealand Railways,1894-5,,pigs,"43,292",head,,,,,"Carried on the New Zealand railways in the financial year 1894-5, which ended on March 31."
+SHIP-150-008,Australia,Tasmanian Government Railways,1895,,pigs,"10,725",head,,,,,Carried on the Tasmanian railways in the financial year 1895.
+SHIP-150-009,Australia,Tasmanian Government Railways,1888,,coal,"18,608",tons,Cornwall Coal Company mine,,,,"Coal carried from this company's mine in 1888. The page says several cargoes of the year's coal went to Australian ports during the strike at Newcastle, New South Wales."
+SHIP-150-010,Australia,Tasmanian Government Railways,1888,,coal,"15,156",tons,Mount Nicholas Coal Company mine,,,,"Coal carried from this company's mine in 1888. The page says several cargoes of the year's coal went to Australian ports during the strike at Newcastle, New South Wales."
+SHIP-150-011,Australia,Tasmanian Government Railways,1888,,coal,864,tons,Dulverton Coal Company mine,,,,"Coal carried from this company's mine in 1888. The page says several cargoes of the year's coal went to Australian ports during the strike at Newcastle, New South Wales."
+SHIP-150-012,Australia,Tasmanian Government Railways,1888,,coal,651,tons,Longford Coal Company mine,,,,"Coal carried from this company's mine in 1888. The page says several cargoes of the year's coal went to Australian ports during the strike at Newcastle, New South Wales."
+SHIP-150-013,Australia,Tasmanian Government Railways,1888,,coal,66,tons,Tarleton Coal Company mine,,,,"Coal carried from this company's mine in 1888. The page says several cargoes of the year's coal went to Australian ports during the strike at Newcastle, New South Wales."
