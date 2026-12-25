@@ -1,0 +1,156 @@
+
+## Checking (2026-12-25 07:05 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-58-check.csv.
+- Dropped RS-058-004 and 006: no source names a railway or country.
+- Merged facts that only matched on specifications were undone (RS-058-017 and others).
+- RS-058-017 and 019-026 rest on a maker's catalogue (Gregg, undated) scanned on a private website. Kept as a maker's catalogue and labelled; a second source would be better.
+- No record has a usable picture: the pictures found are all DO NOT USE.
+
+## Calls and gaps by record
+
+- RS-058-001: The slide lists types 'CR 17 CR 13/14 DBR FMKJ CALJ' and then 'Fleet size 504 6120 75 60 80'; the 6120 is matched to CR 13/14 by order.
+- RS-058-001: Weight removed by the checker: the only source found gives it for Iron Ore Line wagons without naming the class.
+- RS-058-001: No build date found for the first CR-13; left blank.
+- RS-058-001: searched, none found: left side, right side, front, interior, drawing
+- RS-058-001 (pictures): Class not proven: the line and load match but no CR code is readable, and other wagon types are in the operator fleet list
+- RS-058-002: The operator slides also list "Jumbo Wagons" with the same 84 tons but do not say they are the CCL type, so the names are not joined.
+- RS-058-002: The 8,012 coal line fleet (2009) and the 20-ton wagon weight in a JICA report do not name the class and were removed by the checker.
+- RS-058-002: No first build date found; left blank.
+- RS-058-002: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-002 (pictures): Left out Commons "Telemeter on a Coal Train in South Africa": the wagon is lettered CFR, not CCL
+- RS-058-002 (pictures): Left out Commons "200-wagen-zug leer": wagon type cannot be read
+- RS-058-003: A 2017 Railways Africa specification for a Transnet Engineering wagon of this kind names no customer and gives a fleet size of 1, so its sizes were removed by the checker.
+- RS-058-003: The first batch of 45 wagons of both types was handed over on April 6, 2016.
+- RS-058-003: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-003 (pictures): Commons search found no picture of this type; photos on the trade-press source pages were not opened
+- RS-058-004: dropped. no source names the railway or country it was built for; checked December 25, 2026
+- RS-058-005: A 2017 Railways Africa specification for a Transnet Engineering wagon of this kind names no customer and gives a fleet size of 1, so its sizes were removed by the checker.
+- RS-058-005: The first batch of 45 wagons of both types was handed over on April 6, 2016.
+- RS-058-005: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-005 (pictures): Commons search found no picture of this type; photos on the trade-press source pages were not opened
+- RS-058-006: dropped. no opened source names the railway or country it was built for; checked December 25, 2026
+- RS-058-007: First build year is not stated; left blank.
+- RS-058-007: Automotive Logistics prints 19,000mm internal height for the double-deck wagon, an evident misprint, so it is not used; single-deck maximum internal height is 3,130mm.
+- RS-058-007: The source calls single-deck and double-deck versions; kept as one record.
+- RS-058-007: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-007 (pictures): Only a general Transnet search of Commons was made; photos on the trade-press source pages were not opened
+- RS-058-008: The customer is not named and the gauge is not stated for the wagons.
+- RS-058-008: The end of 2023-2024 comes from the LogistAfrica article dated April 24, 2024 announcing completion.
+- RS-058-008: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-008 (pictures): Commons search found no picture of this type; photos on the trade-press source pages were not opened
+- RS-058-009: The two Welsh Highland Railway ballast hoppers may be the same type but the page gives no code, so they are not counted.
+- RS-058-009: searched, none found: left side, right side, front, interior, drawing
+- RS-058-009 (pictures): Page is all rights reserved, so DO NOT USE; no direct image address noted
+- RS-058-010: An archive title for an NGR narrow gauge bogie cattle wagon (later SAR type NG 8-G-1) may be the same type but does not name the line; its details were removed by the checker.
+- RS-058-010: The 14¾ tons is printed right after "two cattle wagons".
+- RS-058-010: Tons taken as long tons for the metric conversion.
+- RS-058-010: Build year not stated.
+- RS-058-010: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-010 (pictures): Nothing found on Commons or by one search of the DRISA archive
+- RS-058-011: NGR and SAR in the title are read as Natal Government Railways and South African Railways.
+- RS-058-011: The year is when the wagon named in the title was placed on traffic, not a stated class start date.
+- RS-058-011: searched, none found: left side, right side, front, interior, drawing
+- RS-058-011 (pictures): Archive page gives no licence, so DO NOT USE. Seen as the reference copy on the archive page
+- RS-058-012: NGR and SAR in the title are read as Natal Government Railways and South African Railways.
+- RS-058-012: The year is when the wagon named in the title was placed on traffic, not a stated class start date.
+- RS-058-012: The liquid carried is not stated.
+- RS-058-012: searched, none found: left side, right side, front, interior, drawing
+- RS-058-012 (pictures): Archive page gives no licence, so DO NOT USE. Seen as the reference copy on the archive page
+- RS-058-013: NGR and SAR in the title are read as Natal Government Railways and South African Railways.
+- RS-058-013: The year is when the wagon named in the title was placed on traffic, not a stated class start date.
+- RS-058-013: A 25ft insulated truck, No 305 of 1895, is also titled as later type L-2; it is a different size and is not included.
+- RS-058-013: searched, none found: left side, right side, front, interior, drawing
+- RS-058-013 (pictures): Archive page gives no licence, so DO NOT USE. Seen as the reference copy on the archive page
+- RS-058-014: NGR and SAR in the title are read as Natal Government Railways and South African Railways.
+- RS-058-014: The year is when the wagon named in the title was placed on traffic, not a stated class start date.
+- RS-058-014: A similar wagon, No 3459 (American, 1904), became type B-7 and is a separate type.
+- RS-058-014: The archive also titles No 3814 as later type B-6.
+- RS-058-014: searched, none found: left side, right side, front, interior, drawing
+- RS-058-014 (pictures): Archive page gives no licence, so DO NOT USE. Seen as the reference copy on the archive page
+- RS-058-015: NGR and SAR in the title are read as Natal Government Railways and South African Railways.
+- RS-058-015: The year is when the wagon named in the title was placed on traffic, not a stated class start date.
+- RS-058-015: No 53a has the same title and year on the same page.
+- RS-058-015: searched, none found: left side, right side, front, interior, drawing
+- RS-058-015 (pictures): Archive page gives no licence, so DO NOT USE. Seen as the reference copy on the archive page
+- RS-058-015 (pictures): This archive title says later type 8Q-7; another entry for the same wagon says 4Q-7, as in the record
+- RS-058-016: NGR and SAR in the title are read as Natal Government Railways and South African Railways.
+- RS-058-016: No build date found.
+- RS-058-016: Another title, "six-wheeled cattle wagon. Scrapped prior to 1910", gives no number and was not used.
+- RS-058-016: searched, none found: left side, right side, front, interior, drawing
+- RS-058-016 (pictures): Archive page gives no licence, so DO NOT USE. Seen as the reference copy on the archive page
+- RS-058-017: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-017: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-017: Checker: the 1965 Miferma ore wagon (590 in fleet, 100 t with 75 t of ore) was separated from this record because no source found says Gregg built it.
+- RS-058-017: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-017 (pictures): Left out Commons "Iron Ore Train - Choum, Mauritania": stencil shows a 100 t total as in the record, but nothing ties the wagon to Gregg
+- RS-058-017 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-018: Source page is a dossier reprinting press and journal articles; the figures come from the 1965 Annales de géographie article in it.
+- RS-058-018: 96 t is read as loaded because 700 hl of water alone is about 70 t and the same list gives ore wagons at loaded weight.
+- RS-058-018: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-018 (pictures): Commons search found no picture that names this type
+- RS-058-019: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-019: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-019: Bauxite as the load is read from the customer's name plus 'ore cars'.
+- RS-058-019: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-019 (pictures): Left out Commons "Wagon de la CBG a Kamsar" and "Kamsar 2" (2020): several body types in the train and nothing shows which are the Gregg cars
+- RS-058-019 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-020: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-020: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-020: The catalog does not name the railway, so railroad is blank.
+- RS-058-020: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-020 (pictures): Commons search found no picture of this type
+- RS-058-020 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-021: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-021: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-021: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-021 (pictures): Commons search found no picture of this type
+- RS-058-021 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-022: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-022: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-022: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-022 (pictures): Commons search found no picture of this type
+- RS-058-022 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-023: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-023: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-023: Tank diameter fraction is garbled in the scan, so left out.
+- RS-058-023: Railway not named, so railroad is blank.
+- RS-058-023: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-023 (pictures): Commons search found no picture of this type
+- RS-058-023 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-024: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-024: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-024: Tank diameter fraction is garbled in the scan, so left out.
+- RS-058-024: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-024 (pictures): Commons search found no picture of this type
+- RS-058-024 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-025: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-025: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-025: Railway not named, so railroad is blank.
+- RS-058-025: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-025 (pictures): Commons search found no picture of this type
+- RS-058-025 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-026: Source is a scanned Gregg product catalog (undated, so no build date is given), hosted on a private site (tassignon.be); cited as the maker's own printed document.
+- RS-058-026: Catalog text is OCR: tiny spacing slips are the scan's, not the maker's.
+- RS-058-026: Customer estate not named, so railroad is blank.
+- RS-058-026: Wheel diameter (12 in) is in the name quote; there is no field for it.
+- RS-058-026: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-026 (pictures): Commons search found no picture of this type
+- RS-058-026 (pictures): The Gregg catalogue site showed a "request is being verified" page, so its pictures were not seen
+- RS-058-027: first_built: the February 2007 article says the first wagons arrived in Kenya 'last summer'; it does not say whether hoppers or tanks came first.
+- RS-058-027: Order placed October 2005 (railtechnologymagazine.com).
+- RS-058-027: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-027 (pictures): Commons search found no picture of this type; photos on the trade-press source pages were not opened
+- RS-058-028: first_built: the February 2007 article says the first wagons arrived in Kenya 'last summer'; it does not say whether hoppers or tanks came first.
+- RS-058-028: Order placed October 2005 (railtechnologymagazine.com).
+- RS-058-028: 'furl oil' is the source's misprint for fuel oil.
+- RS-058-028: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-028 (pictures): Commons search found no picture of this type; photos on the trade-press source pages were not opened
+- RS-058-029: Railway Gazette says the first of 114 had shipped; railwaynews.net (5 March 2018) speaks of the delivery of 114 cars. number_built is given as the order.
+- RS-058-029: Axleload 32.5 tonnes is in the capacity quote; no tare found.
+- RS-058-029: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-029 (pictures): Commons search found no picture of this type; photos on the trade-press source pages were not opened
+- RS-058-030: Built in South Africa but first built for Angola, so filed under Angola.
+- RS-058-030: Trafigura's press release (14 Nov 2024) gives the same load and weight. Deliveries were planned to run until 2026; completion not confirmed as of 2026-12-25, so last_built is blank.
+- RS-058-030: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-058-030 (pictures): Commons search found no picture of this type; photos on the trade-press source pages were not opened

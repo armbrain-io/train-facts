@@ -1835,7 +1835,7 @@ RS-057-031,Eritrean Railway 442 series,R442; 442 series; Ansaldo 442,57,steam,Er
 RS-057-032,Sudan Railways 250 class,SR 250 class; Sudan Garratt; Rhodesia Railways 17th class; CFM 921-930,57,steam,Sudan,Sudan Railways,1930s,4-6-4+4-6-4 (Garratt),3 ft 6 in,articulated; narrow-gauge,0,no,no
 RS-057-033,Algerian Railways class 231-132 BT,231-132.BT; PLM Algérie Garratt; CFA 231-132 BT; Algerian Garratt,57,steam,Algeria,Chemins de fer algériens (C.F.Algeria),1930s,4-6-2+2-6-4 (Garratt),4 ft 8 1/2 in,articulated; standard-gauge,0,no,no
 RS-057-034,Egyptian State Railways 545 class,ESR 545 class; Egyptian State Railways 2-6-0 of 1928; Israel Railways ex-ESR 545 class,57,steam,Egypt,Egyptian State Railways,1920s,2-6-0,4 ft 8 1/2 in,mixed-traffic; standard-gauge,0,no,no
-RS-058-001,Transnet CR-13/14 iron ore wagon,CR-13/14; CR13/14; CR14 gondola,58,freight car,South Africa,"Transnet Freight Rail (Iron Ore Line, Sishen-Saldanha)",,,,wagon; open; mineral; numerous,2,no,no
+RS-058-001,Transnet CR-13/14 iron ore wagon,CR-13/14; CR13/14; CR14 gondola,58,freight car,South Africa,"Transnet Freight Rail (Iron Ore Line, Sishen-Saldanha)",,,,wagon; open; mineral; numerous,0,no,no
 RS-058-002,Transnet Coal Line CCL gondola wagon,CCL,58,freight car,South Africa,Transnet Freight Rail (Coal Line to Richards Bay),,,,wagon; open; mineral,0,no,no
 RS-058-003,"Swaziland Railway fuel tanker wagon (Transnet Engineering, 2016)",Transnet Engineering fuel tanker,58,freight car,Eswatini (then Swaziland),Swaziland Railway,2010s,,1 067 mm,wagon; tank,0,no,no
 RS-058-005,"Swaziland Railway skeletal container wagon (Transnet Engineering, 2016)",,58,freight car,Eswatini (then Swaziland),Swaziland Railway,2010s,,1 067 mm,wagon; container,0,no,no
@@ -1863,37 +1863,66 @@ RS-058-027,Magadi Soda 66-tonne covered hopper wagon,Magadi soda ash hopper,58,f
 RS-058-028,Magadi Soda 66-tonne fuel oil tank wagon,Magadi fuel tank wagon,58,freight car,Kenya,Magadi Soda Company,,bogie,metre gauge,wagon; tank; bogie; narrow-gauge; private-owner,0,no,no
 RS-058-029,Rusal Dian-Dian 101.5-tonne bauxite hopper wagon,UWC Guinea hopper car; Dian-Dian bauxite hopper,58,freight car,Guinea,Rusal (Dian-Dian bauxite traffic),,bogie,1 435 mm,wagon; hopper; mineral; bogie; standard-gauge; private-owner; numerous,0,no,no
 RS-058-030,Lobito Atlantic Railway 60.5-tonne container wagon,LAR container wagon; Galison Lobito container wagon,58,freight car,Angola,Lobito Atlantic Railway,2020s,,1 067 mm,wagon; container; narrow-gauge; numerous,0,no,no
-RS-059-001,La Porteña,La Portena,59,steam,Argentina,,1850s,,,preserved,0,no,no
-RS-059-002,Class 15B 4-8-0,15B; Class 15B; Clase 15B,59,steam,Argentina,,1940s,4-8-0,5 ft 6 in,mixed-traffic; broad-gauge,0,no,no
-RS-059-003,Class PS11 4-6-2,PS11; PS.11; Central Argentine Railway PS11,59,steam,Argentina,"Central Argentine Railway; later batch: Roca, Bartolome Mitre and San Martin railways",1930s,4-6-2,5 ft 6 in,express; passenger; broad-gauge,0,no,no
-RS-059-004,"Class PS10 (La Emperatriz, No. 191)",PS10; La Emperatriz; No. 191,59,steam,Argentina,Central Argentine Railway,,,,passenger; preserved,0,no,no
+RS-059-001,La Porteña,La Portena,59,steam,Argentina,,1850s,,,preserved,2,no,no
+RS-059-002,Class 15B 4-8-0,15B; Class 15B; Clase 15B,59,steam,Argentina,ordered by the Buenos Aires Great Southern Railway; General Roca Railway,1940s,4-8-0,5 ft 6 in,mixed-traffic; broad-gauge,0,no,no
+RS-059-003,Class PS11 4-6-2,PS11; PS.11; Central Argentine Railway PS11,59,steam,Argentina,"Central Argentine Railway; later batch: Roca, Bartolome Mitre and San Martin railways",,4-6-2,5 ft 6 in,express; passenger; broad-gauge,0,no,no
+RS-059-004,"Class PS10 (La Emperatriz, No. 191)",PS10; La Emperatriz; No. 191,59,steam,Argentina,Central Argentine Railway,1910s,,"broad gauge, 1,676 mm",passenger; preserved; broad-gauge,0,no,no
 RS-059-005,Argentina (first named Presidente Perón),Presidente Perón; La Argentina; Porta 4-8-0,59,steam,Argentina,,,4-8-0,metre gauge,one-off; compound; goods; narrow-gauge,0,no,no
-RS-059-006,Rio Turbio Railway Santa Fe type 2-10-2,Santa Fe; RFIRT 2-10-2; Mitsubishi 2-10-2,59,steam,Argentina,Ramal Ferro Industrial Río Turbio (RFIRT),1950s,2-10-2,750 mm,goods; industrial; narrow-gauge; preserved,0,no,no
-RS-059-007,La Trochita Henschel 2-8-2,75H; Old Patagonian Express Henschel; Viejo Expreso Patagónico,59,steam,Argentina,La Trochita (Old Patagonian Express),1920s,2-8-2 (Mikado),750 mm,narrow-gauge; preserved,0,no,no
-RS-059-008,La Trochita Baldwin 2-8-2,75B; Old Patagonian Express Baldwin; Viejo Expreso Patagónico,59,steam,Argentina,La Trochita (Old Patagonian Express),,2-8-2 (Mikado),750 mm,narrow-gauge; preserved,0,no,no
+RS-059-006,Rio Turbio Railway Santa Fe type 2-10-2,Santa Fe; RFIRT 2-10-2; Mitsubishi 2-10-2,59,steam,Argentina,Ramal Ferro Industrial Río Turbio (RFIRT),1950s,2-10-2,750 mm,goods; industrial; narrow-gauge; preserved,1,no,no
+RS-059-007,La Trochita Henschel 2-8-2,75H; Old Patagonian Express Henschel; Viejo Expreso Patagónico,59,steam,Argentina,La Trochita (Old Patagonian Express),1920s,2-8-2 (Mikado),750 mm,narrow-gauge; preserved,1,no,no
+RS-059-008,La Trochita Baldwin 2-8-2,75B; Old Patagonian Express Baldwin; Viejo Expreso Patagónico,59,steam,Argentina,La Trochita (Old Patagonian Express),,2-8-2 (Mikado),750 mm,narrow-gauge; preserved,2,yes,no
 RS-059-009,Antofagasta Bolivia Railway 4-8-2 of 1954,FCAB 4-8-2; Antofagasta (Chili) and Bolivia Railway 4-8-2,59,steam,Bolivia,Antofagasta Bolivia Railway,1950s,4-8-2,metre gauge,narrow-gauge; mountain,0,no,no
-RS-059-010,EFE Tipo 57,Type 57; Tipo 57 EFE,59,steam,Chile,Empresa de los Ferrocarriles del Estado (EFE),1910s,,,preserved,0,no,no
-RS-059-011,EFE Tipo 80,Type 80; Tipo 80; Montaña,59,steam,Chile,Chilean State Railways,1920s,4-8-2,"1,676 mm (5 ft 6 in)",express; passenger; broad-gauge; preserved,0,no,no
+RS-059-010,EFE Tipo 57,Type 57; Tipo 57 EFE,59,steam,Chile,Empresa de los Ferrocarriles del Estado (EFE),1910s,,,preserved,1,no,no
+RS-059-011,EFE Tipo 80,Type 80; Tipo 80; Montaña,59,steam,Chile,Chilean State Railways,1920s,4-8-2,"1,676 mm (5 ft 6 in)",express; passenger; broad-gauge; preserved,1,no,no
 RS-059-012,Taltal Railway Kitson-Meyer 0-6-6-0T,Kitson Meyer N°59; Taltal Kitson-Meyer,59,steam,Chile,Taltal Railway,1900s,0-6-6-0T,3 ft 6 in,articulated; tank; industrial; narrow-gauge; preserved,0,no,no
 RS-059-013,Anglo-Chilean Nitrate Railway Meyer 0-6-6-0T,Anglo-Chilian Nitrate Railway Meyer; Kerr Stuart Meyer 0-6-6-0T,59,steam,Chile,Anglo-Chilean Nitrate Railway,1900s,0-6-6-0T,,articulated; tank; industrial,0,no,no
-RS-059-014,Transandine Railway Kitson-Meyer rack locomotive,Kitson-Meyer Trasandino; FCTC Kitson-Meyer; Z-3348,59,steam,Chile,Transandine Railway (Ferrocarril Trasandino),,,1 metre,rack; articulated; mountain; narrow-gauge; preserved,0,no,no
-RS-059-015,Central Uruguay Railway No. 88 type,Class N No. 88; Locomotora N° 88,59,steam,Uruguay,Central Uruguay Railway,1900s,,,preserved,0,no,no
-RS-059-016,Uruguay class 3 No. 120 type,Class N No. 120; Class 3 No. 120; Locomotora 120,59,steam,Uruguay,later Administración de Ferrocarriles del Estado (AFE),1910s,,,preserved,0,no,no
-RS-059-017,Buenos Aires Great Southern Railway Class 12E,12E; BAGS 12E; La 39 Grande; General Rondeau,59,steam,Argentina,Buenos Aires Great Southern Railway,1920s,4-6-2,,express; passenger; preserved,0,no,no
-RS-059-018,Baroneza,Baronesa; Baroness,59,steam,Brazil,Porto de Mauá to Fragoso line,1850s,,,preserved; one-off,0,no,no
-RS-059-019,Leopoldina Railway Friburgo Serra locomotive (North British),Leopoldina Railway Friburgo Serra locomotive; Cantagalo line North British engines,59,steam,Brazil,"Leopoldina Railway, Friburgo Serra (former Cantagalo line)",1920s,,,mountain,0,no,no
-RS-059-020,Coronel Church,Colonel Church; Madeira-Mamoré 4-4-0,59,steam,Brazil,Madeira-Mamoré Railroad,1870s,4-4-0,"1,000 mm (3 ft 3 3/8 in)",narrow-gauge; preserved; one-off,0,no,no
-RS-059-021,Locobreque,Loco-breque; locomotive brake-van; Serra Nova brake locomotive,59,steam,Brazil,"São Paulo Railway, Serra do Mar incline",1900s,0-4-0,,mountain; preserved,0,no,no
+RS-059-014,Transandine Railway Kitson-Meyer rack locomotive,Kitson-Meyer Trasandino; FCTC Kitson-Meyer; Z-3348,59,steam,Chile,Transandine Railway (Ferrocarril Trasandino),,,1 metre,rack; articulated; mountain; narrow-gauge; preserved,2,yes,no
+RS-059-015,Central Uruguay Railway No. 88 type,Class N No. 88; Locomotora N° 88; clase Ns N° 88,59,steam,Uruguay,Central Uruguay Railway,1900s,2-6-0,,preserved,0,no,no
+RS-059-016,Uruguay class 3 No. 120 type,Class N No. 120; Class 3 No. 120; Locomotora 120,59,steam,Uruguay,later Administración de Ferrocarriles del Estado (AFE),1910s,,,preserved,2,no,no
+RS-059-017,Buenos Aires Great Southern Railway Class 12E,12E; BAGS 12E; La 39 Grande; General Rondeau,59,steam,Argentina,Buenos Aires Great Southern Railway,1920s,4-6-2,1676 mm,express; passenger; preserved; broad-gauge,0,no,no
+RS-059-018,Baroneza,Baronesa; Baroness,59,steam,Brazil,Porto de Mauá to Fragoso line,1850s,,,preserved,2,no,no
+RS-059-019,Leopoldina Railway Friburgo Serra locomotive (North British),Leopoldina Railway Friburgo Serra locomotive,59,steam,Brazil,"Leopoldina Railway, Friburgo Serra",,,,mountain,0,no,no
+RS-059-020,Coronel Church,Colonel Church; Madeira-Mamoré 4-4-0,59,steam,Brazil,Madeira-Mamoré Railroad,1870s,4-4-0,"1,000 mm (3 ft 3 3/8 in)",narrow-gauge; preserved,2,yes,no
+RS-059-021,Locobreque,Loco-breque; locomotive brake-van; Serra Nova brake locomotive,59,steam,Brazil,"São Paulo Railway, Serra do Mar incline",1900s,0-4-0,,mountain; preserved,1,no,no
 RS-059-022,São Paulo Railway 4-6-2+2-6-4 Garratt,São Paulo Railway Double Pacific Garratt; San Paulo Railway Garratt,59,steam,Brazil,São Paulo Railway,,4-6-2+2-6-4,5 ft 3 in,express; articulated; broad-gauge,0,no,no
 RS-059-023,Leopoldina Railway 4-6-2+2-6-4 Beyer-Garratt,Leopoldina Beyer-Garratt; Leopoldina Double Pacific,59,steam,Brazil,Leopoldina Railway,1920s,4-6-2+2-6-4,"1,000 mm",passenger; articulated; narrow-gauge,0,no,no
 RS-059-024,Central Railway of Brazil Henschel 2-8-8-4,Central do Brasil 2-8-8-4 Mallet; 1'D-D'2,59,steam,Brazil,Central Railway in Brazil (Estrada de Ferro Central do Brasil),1930s,2-8-8-4,metre gauge,articulated; narrow-gauge,0,no,no
-RS-059-025,Class 242F Niágara,GELSA Niágara; 242F; DNEF 4-8-4,59,steam,Brazil,"ordered by DNEF, Brazil's national railway department",,4-8-4,,narrow-gauge,0,no,no
+RS-059-025,Class 242F Niágara,GELSA Niágara; 242F; DNEF 4-8-4,59,steam,Brazil,"ordered by DNEF, Brazil's national railway department",,4-8-4,"1,000 mm (3 ft 3 3/8 in)",narrow-gauge,0,no,no
 RS-059-026,GELSA 2-8-4 Berkshire,GELSA Berkshire; GELSA 2-8-4,59,steam,Brazil,,,2-8-4,"1,000 mm (3 ft 3 3/8 in)",narrow-gauge,0,no,no
 RS-059-027,Ferrocarril Central 2-8-2 No 218 type,FCC No 218; Peruvian Corporation 2-8-2; Central Railway of Peru Mikado,59,steam,Peru,"Ferrocarril Central (FCC), Peruvian Corporation",,2-8-2,,,0,no,no
-RS-059-028,Docerruedas (Colombian standard 4-8-0),Docerruedas; Twelve-wheeler; Dewhurst standard 4-8-0,59,steam,Colombia,Ferrocarriles Nacionales,1920s,4-8-0,,numerous; preserved,0,no,no
+RS-059-028,Docerruedas (Colombian standard 4-8-0),Docerruedas; Twelve-wheeler; Dewhurst standard 4-8-0,59,steam,Colombia,Ferrocarriles Nacionales,1920s,4-8-0,,numerous; preserved,1,no,no
 RS-059-029,Girardot Railway 2-6-0+0-6-2 Kitson-Meyer,Girardot Kitson-Meyer; Ferrocarril de Girardot 2-6-0+0-6-2,59,steam,Colombia,Girardot Railway (Ferrocarril de Girardot),,2-6-0+0-6-2,3 ft,articulated; narrow-gauge; mountain; tank,0,no,no
 RS-059-030,Colombian 2-8-0+0-8-2 Kitson-Meyer,2-8-0+0-8-2 Kitson-Meyer; Kitson-Stephenson 1935 Meyer,59,steam,Colombia,,1930s,2-8-0+0-8-2,,articulated,0,no,no
 RS-059-031,Las Reinas,Las Reinas; Dewhurst three-cylinder Pacific,59,steam,Colombia,Ferrocarril del Pacífico,,4-6-2,,passenger,0,no,no
 RS-059-032,Montaña (Dewhurst three-cylinder 4-8-2),Montaña Dewhurst; Dewhurst three-cylinder Mountain,59,steam,Colombia,"Ferrocarril del Norte, Section 2",1920s,4-8-2,one metre,narrow-gauge,0,no,no
-RS-059-033,Locomotora 14 (Baldwin 2-6-0),Locomotora 14; Locomotora 14 de Cuenca,59,steam,Ecuador,Sibambe-Cuenca line,1900s,2-6-0,,preserved,0,no,no
-RS-059-034,Gege and Dam,Dam; Gege; Lawaspoorweg Krauss locomotives,59,steam,Suriname,Lawa Railway,1900s,,"1,000 mm (3 ft 3 3/8 in)",preserved; narrow-gauge,0,no,no
+RS-059-033,Locomotora 14 (Baldwin 2-6-0),Locomotora 14; Locomotora 14 de Cuenca,59,steam,Ecuador,,1900s,2-6-0,,preserved,0,no,no
+RS-059-034,Gege and Dam,Dam; Gege; Lawaspoorweg Krauss locomotives,59,steam,Suriname,Lawa Railway,1900s,,"1,000 mm (3 ft 3 3/8 in)",preserved; narrow-gauge,2,yes,no
+RS-060-001,Central Uruguay Railway type 10 first-class coach,FCU coche tipo 10; AFE No. 16,60,passenger car,Uruguay,Central Uruguay Railway (Ferrocarril Central del Uruguay),1930s,,,passenger; carriage; first-class; preserved,0,no,no
+RS-060-002,Uruguayan Eastern Railway type 40/E composite coach,Coche tipo 40/E; FTE No. 14; AFE No. 674,60,passenger car,Uruguay,Ferrocarril Uruguayo del Este,1910s,,,passenger; carriage; first-class; second-class; one-off; preserved,0,no,no
+RS-060-003,"Allan 1952 passenger cars (Nos. 401, 453 and 475)",Coches Allan 401; Allan 453 (second class); Allan 475 (passenger and mail van),60,passenger car,Uruguay,,1950s,,,passenger; carriage; first-class; second-class; mail; preserved,0,no,no
+RS-060-004,Bristol first-class coach No. 663,Coche No. 663,60,passenger car,Uruguay,,1910s,,,passenger; carriage; first-class; preserved,0,no,no
+RS-060-005,Argentine presidential car OF3 (1910),Coche presidencial OF3; Coche Oficial OF 3,60,passenger car,Argentina,Argentine state,1910s,,,passenger; carriage; saloon; one-off; preserved,0,no,no
+RS-060-006,Reserved car 502 (Puerto Deseado),Coche Reservado 502; Vagón histórico de Puerto Deseado,60,passenger car,Argentina,Ferrocarril Patagónico (from about 1910),1890s,,,passenger; carriage; saloon; sleeping; preserved,0,no,no
+RS-060-007,Reserved car No. 666,Coche Reservado 666,60,passenger car,Argentina,,1930s,,,passenger; carriage; sleeping; dining; preserved,0,no,no
+RS-060-008,Werkspoor Pullman coach (Argentina),Werkspoor PA412; Coche Pullman Werkspoor; BA400 (bar conversion),60,passenger car,Argentina,,,,,express; passenger; carriage; numerous,0,no,no
+RS-060-009,Werkspoor presidential car OF 1,Coche presidencial OF 1; Werkspoor OF 1,60,passenger car,Argentina,,,,,passenger; carriage; saloon; sleeping,0,no,no
+RS-060-010,Materfer first-class coach (P-1068 type),Materfer P-1068; Coche Primera Materfer; Fiat Concord first-class coach,60,passenger car,Argentina,EFEA (Argentine state railways),1960s,,All three gauges used in Argentina,express; passenger; carriage; first-class,0,no,no
+RS-060-011,Hitachi cinema car PAC 606,Hitachi PAC 606; Coche Cine,60,passenger car,Argentina,,1960s,,,passenger; carriage; preserved,0,no,no
+RS-060-012,São Paulo Railway presidential car (1909),Vagão Presidencial da SPR,60,passenger car,Brazil,São Paulo Railway (SPR),1900s,,,passenger; carriage; saloon; preserved,0,no,no
+RS-060-013,São Paulo Railway administrative (inspection) car,Carro Administrativo da SPR,60,passenger car,Brazil,São Paulo Railway (SPR),1910s,,,passenger; carriage; saloon; preserved,0,no,no
+RS-060-014,São Paulo Railway Buffet Pullman car,Vagão Buffet Pullman,60,passenger car,Brazil,São Paulo Railway (SPR),1920s,,,passenger; carriage; dining; preserved,0,no,no
+RS-060-015,Astra passenger cars for the Vitória a Minas railway,Carros Astra Vale; EFVM Romanian cars,60,passenger car,Brazil,Estrada de Ferro Vitória a Minas (Vale),,,1000 mm,passenger; carriage; narrow-gauge,0,no,yes
+RS-060-016,Antofagasta-Bolivia Railway passenger cars (1903-1907),FCAB coaches; Coches del Ferrocarril Antofagasta-Bolivia,60,passenger car,Chile,Ferrocarril Antofagasta-Bolivia (FCAB),1900s,,,passenger; carriage; first-class; second-class; dining; preserved,0,no,no
+RS-060-017,FNM Hawker Siddeley aluminum coach,Coche de Pasajeros FNM 4285; FNM Hawker Siddeley coaches; NdeM Hawker Siddeley coaches,60,passenger car,Mexico,Ferrocarriles Nacionales de México (FNM),,,,passenger; carriage; first-class; second-class; preserved; numerous,0,no,yes
+RS-060-018,Tren Olivo presidential train cars,Tren Olivo; Tren Presidencial Olivo; Olive Train,60,passenger car,Mexico,,,,,carriage; saloon; sleeping; dining; preserved,0,no,no
+RS-060-019,Águila Azteca train cars of the 1950s,Aztec Eagle cars; Schindler coaches of Mexico,60,passenger car,Mexico,,,,,express; passenger; carriage; first-class; sleeping; dining,0,no,yes
+RS-060-020,Coche Cuscatlán,Vagón Presidencial; Cuscatlán Car; Presidential Wagon,60,passenger car,El Salvador,International Railways of Central America (IRCA),1910s,,,carriage; saloon; preserved,0,no,no
+RS-060-021,"IRCA second-class coach, El Salvador",Coche de Segunda; Second Class Railcar,60,passenger car,El Salvador,International Railways of Central America (IRCA),,,,passenger; carriage; second-class; preserved,0,no,no
+RS-060-022,Cuba CRRC first-class coach,Chinese coaches of Cuba,60,passenger car,Cuba,,2010s,,,passenger; carriage; first-class,0,no,no
+RS-060-023,Cuba CRRC second-class coach,Chinese coaches of Cuba,60,passenger car,Cuba,,2010s,,,passenger; carriage; second-class; numerous,0,no,no
+RS-060-024,Cuba CRRC buffet car,Chinese coaches of Cuba,60,passenger car,Cuba,,,,,passenger; carriage; dining,0,no,no
+RS-060-025,Turquino and Escambray dining cars,Turquino; Escambray,60,passenger car,Cuba,Ferrocarriles Consolidados de Cuba,,,,passenger; carriage; dining,0,no,no
+RS-060-026,Primera Especial coach,Primera Especial; First Class Special,60,passenger car,Cuba,Ferrocarriles Consolidados de Cuba,,,,passenger; carriage; first-class,0,no,no
+RS-060-027,St Kitts Scenic Railway double-deck coach,SKSR Island Series rail cars; double-decker carriage,60,passenger car,Saint Kitts and Nevis,St Kitts Scenic Railway,2000s,bogie (8 wheels),762 mm,passenger; carriage; narrow-gauge; bogie; saloon,0,no,no
+RS-060-028,Barbados Railway composite coach,composite 1st and 2nd class coach,60,passenger car,Barbados,Barbados Railway,,four-wheel as supplied; bogies added locally in 1898,2 ft 6 in after narrowing in 1898,passenger; carriage; four-wheel; first-class; second-class; narrow-gauge,0,no,no
+RS-060-029,Barbados Railway third-class carriage,3rd class carriage,60,passenger car,Barbados,Barbados Railway,,four-wheel as supplied; bogies added locally in 1898,2 ft 6 in after narrowing in 1898,passenger; carriage; four-wheel; third-class; narrow-gauge,0,no,no

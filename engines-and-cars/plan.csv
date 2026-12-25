@@ -59,3 +59,23 @@ batch,country or region,period,kind
 058,Africa,1856-today,freight car
 059,South America,1854-today,steam
 060,"South America, Mexico and the Caribbean",1837-today,passenger car
+061,East and Southeast Asia (not Japan or China),1867-today,steam
+062,East and Southeast Asia (not Japan or China),1870-today,passenger car
+063,Turkey and the Middle East,1860-today,steam
+064,"Turkey, Middle East, Korea, Taiwan and Southeast Asia",1870-today,freight car
+065,Russia and Soviet Union,1837-today,passenger car
+066,Russia and Soviet Union,1926-today,electric
+067,China,1876-today,passenger car
+068,Ireland,1834-today,steam
+069,Nordic and Baltic countries,1847-today,steam
+070,"Nordic countries, Netherlands and Belgium",1835-today,passenger car
+071,"Balkans (Greece, Bulgaria, Romania and former Yugoslavia)",1854-today,steam
+072,"Italy, Spain, Portugal and Greece",1839-today,passenger car
+073,"Europe outside Britain, France, Germany, Austria and Russia",1835-today,freight car
+074,Continental Europe (not Russia),1903-today,railcar and multiple unit
+075,Africa,1856-today,passenger car
+076,Africa,1935-today,diesel
+077,"Mexico, Central America and the Caribbean",1837-today,steam
+078,"South America, Mexico and the Caribbean",1850-today,freight car
+079,"Australia, New Zealand and Pacific islands: industrial, sugar and timber lines",1870-today,steam
+080,"United States and Canada: narrow gauge, logging, mining and mountain lines",1870-1960,steam
