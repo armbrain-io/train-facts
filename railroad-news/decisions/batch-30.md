@@ -17,3 +17,5 @@
 - no report from the time found: 30-007
 - 30-007: rests on UtahRails.net, not on a newspaper
 - 30-007: page cites Trains magazine, January 1966
+
+- 2026-12-25: all 7 records rechecked against reopened sources (4 fixed, 0 removed). Batch marked done.

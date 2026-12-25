@@ -27,3 +27,5 @@
 - 29-010: quotes are UtahRails' summary wording
 - 29-011: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
 - 29-011: event date is the print date; quote is UtahRails' summary wording
+
+- 2026-12-25: all 11 records rechecked against reopened sources (7 fixed, 0 removed). Batch marked done.
