@@ -1,0 +1,5 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-163-001,Britain,"the railway companies, all together",1896-97,,parcel post,,,,,681819,British pounds,"The railways were paid £681,819 for carrying Post Office parcels in the financial year 1896-97, out of £1,445,126 of parcel postage. They got 55 percent of the postage on parcels that went by rail."
+SHIP-163-002,Britain,"the railway companies, all together",1897-8,,parcel post,,,,,673406,British pounds,"The railways' share of Post Office parcel postage was £673,406 in the financial year 1897-98, out of £1,425,293."
+SHIP-163-003,Britain,British Rail Express Parcels Service,1970,,parcels,72.0,other: million packages,,,,,British Rail's parcel service carried 72.0 million packages in 1970. The Post Office carried 193.5 million.
+SHIP-163-004,Britain,British Rail Express Parcels Service,1972,,parcels,63.5,other: million packages,,,,,"British Rail's parcel service carried 63.5 million packages in 1972. The source calls its figures estimates of the number of packages; they say nothing of weight, size or distance."
