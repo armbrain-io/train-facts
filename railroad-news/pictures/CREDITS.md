@@ -1790,12 +1790,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: A. Ruger, Chicago Lithographing Co., 1870, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s-eye-view_of_the_city_of_Sandusky,_Erie_County,_Ohio_1870._LOC_73694516.jpg>
   - Saved as: files/184-034-P1 (stories 184-034, 184-035)
-- **Nickel Plate Road No. 900 at the Mad River & NKP Railroad Museum - May 2008.jpg**
-  - License: CC BY 2.0
-  - Rights holder: NOYB #1
-  - Credit line: NOYB #1, CC BY 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Nickel_Plate_Road_No._900_at_the_Mad_River_&_NKP_Railroad_Museum_-_May_2008.jpg>
-  - Saved as: files/184-036-P1 (stories 184-036)
 - **Maywood Station April 2014.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Adam Moss
@@ -3734,12 +3728,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: William Adams, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Birney30-Bendigo.jpg>
   - Saved as: files/212-007-P2 (stories 212-007)
-- **"Railway Station in the Protectorate", Sierra Leone, c 1944 (3133798403).jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 2.0
-  - Rights holder: Sludge G
-  - Credit line: Sludge G, CC BY-SA 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:"Railway_Station_in_the_Protectorate",_Sierra_Leone,_c_1944_(3133798403).jpg>
-  - Saved as: files/212-011-P1 (stories 212-011, 90-038)
 - **Estação Carlos Gomes • desde Sul • 2.jpg**
   - License: CC BY 4.0
   - Rights holder: Geogast
@@ -4100,12 +4088,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Pittsburgh Post Card Publishing, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pennsylvania_Special_Pennsylvania_Railroad.JPG>
   - Saved as: files/25-008-P1 (stories 25-008)
-- **Pennsylvania Special observation car.jpg**
-  - License: Public domain
-  - Rights holder: Pennsylvania Railroad
-  - Credit line: Pennsylvania Railroad, Public domain, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Pennsylvania_Special_observation_car.jpg>
-  - Saved as: files/25-008-P2 (stories 25-008)
 - **Union Depot, Omaha, Nebraska (66662).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4321,7 +4303,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Mangoman88 (rights waived)
   - Credit line: Mangoman88, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Officers_Circle_(Fort_Douglas,_Utah)_-_23_August_2012.JPG>
-  - Saved as: files/28-029-P1 (stories 28-029, 28-030, 28-031)
+  - Saved as: files/28-029-P1 (stories 28-029, 28-030)
 - **Park City UP Depot 01.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Farragutful
