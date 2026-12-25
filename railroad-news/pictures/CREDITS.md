@@ -6068,6 +6068,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Leopoldo Metlicovitz, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Leopoldo_Metlicovitz_'s_Expo's_poster_with_railwaymen_watching_Milan_from_the_Simplon_Tunnel's_portal.jpg>
   - Saved as: files/46-028-P2 (stories 46-028)
+- **Rete Adriatica 362.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rete_Adriatica_362.jpg>
+  - Saved as: files/46-031-P1 (stories 46-031)
 - **Bellano - stazione ferroviaria .jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Arbalete
@@ -6110,6 +6116,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_funicolare_di_Superga.jpg>
   - Saved as: files/46-035-P2 (stories 46-035)
+- **Fiat ALb 80 Littorina v Praze (1933).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Auto magazine, January 1934, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fiat_ALb_80_Littorina_v_Praze_(1933).jpg>
+  - Saved as: files/47-003-P1 (stories 47-003)
 - **Viadotto del Paglia - ETR.500.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Kabelleger / David Gubler
@@ -6128,6 +6140,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Centro Documentazione Fiat, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:D.341.1017_trenopresidenziale.jpg>
   - Saved as: files/47-009-P1 (stories 47-009, 47-010)
+- **Milano Centrale - celebrazioni 25 anni ETR.450 - Pendolino ETR.401.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: FC-1982
+  - Credit line: FC-1982, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Milano_Centrale_-_celebrazioni_25_anni_ETR.450_-_Pendolino_ETR.401.jpg>
+  - Saved as: files/47-013-P1 (stories 47-013)
+- **AGV .italo Napoli 1.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Hoff1980
+  - Credit line: Hoff1980, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:AGV_.italo_Napoli_1.JPG>
+  - Saved as: files/47-015-P1 (stories 47-015)
 - **Illustrazione Italiana 1922 - Sul ponte Salario.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6140,6 +6164,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ludvig14, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Milan_CentralStation_016_4294.jpg>
   - Saved as: files/47-030-P1 (stories 47-030)
+- **Settebello power car.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Jollyroger
+  - Credit line: Jollyroger, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Settebello_power_car.JPG>
+  - Saved as: files/47-033-P1 (stories 47-033)
 - **Tunnelappennino.jpg**
   - License: Public domain
   - Rights holder: Lavori pubblici
@@ -6770,6 +6800,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: ＋－ (Japanese Wikipedia), CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:電車発祥記念碑.jpg>
   - Saved as: files/56-022-P2 (stories 56-022)
+- **Dining car -Sanyo Tetsudo.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dining_car_-Sanyo_Tetsudo.jpg>
+  - Saved as: files/56-025-P1 (stories 56-025)
+- **甲武鉄道御茶ノ水駅（1905年）.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%E7%94%B2%E6%AD%A6%E9%89%84%E9%81%93%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4%E9%A7%85%EF%BC%881905%E5%B9%B4%EF%BC%89.jpg>
+  - Saved as: files/56-030-P1 (stories 56-030)
 - **Aomori Hakkodamaru.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: MaedaAkihiko
@@ -6782,6 +6824,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: KishujiRapid, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:JR_Maiko_Station.jpg>
   - Saved as: files/56-037-P1 (stories 56-037)
+- **Usui-toge railway- electric 1914.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Electric Railway Journal, 1914, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Usui-toge_railway-_electric_1914.png>
+  - Saved as: files/56-041-P1 (stories 56-041)
 - **Emperor Meiji Taimo1912.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
