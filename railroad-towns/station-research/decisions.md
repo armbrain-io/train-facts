@@ -104,3 +104,17 @@ All times Central.
 - Batch 19 (USA - Mountain West): 13 stations and 11 routes kept, 400 facts, 56 photos; 5 facts removed. Log in batch-19-check.csv.
 - Batches 1-19 are done: 260 stations, 216 routes, 8,314 facts, 1,287 photos (276 OK, 721 share-alike, 290 do not use); 241 stations have exterior and 169 interior photos.
 - Paused under the pacing change. Next: claim batch 20 after 2 PM CT on Dec 24, at most 3 new batches a day, one at a time.
+
+## Restart (Dec 24 2026, 2:07 PM CT)
+- Pause over. Up to 3 new batches today (20, 21, 22), run one at a time.
+
+## Batch 20 done (Dec 24 2026, USA - California)
+- 13 stations and 8 routes kept, 0 removed. 399 facts, 33 photos; 5 facts and 6 photos removed. Three sites refused the browser; their facts were re-sourced or removed. Log in batch-20-check.csv.
+- Batch 21 check (Dec 24 2026): B21-S07 (Portland, Oregon) and B10-S02 (Portland, Maine) are different places. Text quotes were checked mainly by web fetch, which for many pages returned stored copies dated Sep-Dec 2026; no site refused. Commons descriptions and licences were read live in the page's short 'render' view and each picture was viewed at its own image address.
+
+## Batch 21 done (Dec 24 2026, USA - Northwest, Alaska, Hawaii)
+- 15 stations and 11 routes kept, 0 removed. 436 facts, 39 photos. Many text pages, including National Register PDFs, were matched on stored copies, not live. Log in batch-21-check.csv.
+
+## Batch 22 done (Dec 24 2026, Canada - East)
+- 14 stations and 10 routes kept, 0 removed. 329 facts, 25 photos; 25 facts removed, 14 added, 1 photo removed. Wikipedia facts were matched on stored copies, not live. Log in batch-22-check.csv.
+- Today's limit of 3 new batches (20, 21, 22) is used. Next: batch 23 on Dec 25. Totals: 22 batches, 302 stations, 245 routes, 9478 facts, 1384 photos (314 OK, 755 share-alike, 315 do not use); 279 stations with exterior and 195 with interior photos.
