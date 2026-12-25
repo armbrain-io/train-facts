@@ -14,3 +14,8 @@ Source: the museum or heritage railway's own website (see museums/checklist-B.cs
 ## Added 2026-12-24 (UTC): 196-029 to 196-037
 - 196-036: the run date is not given on the page; year only. The engine number is from the same page's 2027 rerun listing.
 - Unchecked.
+
+## Check, 2026-12-24 CST
+- All 37 records checked against their cited pages (web reader, which summarizes).
+- 4 fixed (see batch-196-check.csv).
+- 196-036: the engine is now quoted from the page's account of the original 1967 run.
