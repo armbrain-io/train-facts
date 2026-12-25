@@ -1,0 +1,8 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Germany,1940s,,,"Third class rose to 8.0 Reichspfennig a kilometre from 1 April 1946, twice the rate of 1932.",,FARE-152-001,high
+West Germany,1950s,,,,Small lots cost far more than full wagons: in the 1953 tariff 100 kg over 150 km cost 6.36 Deutsche Mark as part-load and 1.31 to 2.25 in a 15-tonne wagonload.,RATE-152-015 RATE-152-016 RATE-152-017,high
+West Germany,1960s,,,,"A crew career ladder: from June 1960 a single driver under 40 started at 419.00 Deutsche Mark a month as a reserve driver, 437.19 as a driver, 485.64 as a senior driver and 518.81 as a chief driver.",WAGE-152-009 WAGE-152-010 WAGE-152-011 WAGE-152-012,high
+West Germany,1970s,,,,Part-load freight gets dearer: a 250 kg shipment over 240 km went from 32.00 Deutsche Mark in 1970 to 46.70 in 1976.,RATE-152-019 RATE-152-020,high
+East Germany,1950s,,,,Two shop prices for the same good: in 1950 margarine cost 2.20 Mark a kilogram on ration and 25.40 sold freely.,COST-152-007 COST-152-008,high
+East Germany,1970s,,,,Frozen fares: a Berlin S-Bahn trip in price step 1 cost 0.20 Mark in 1955 and still 0.20 in 1975.,FARE-152-024 FARE-152-025,high
+Germany,1990s,,,The monthly 30 km ticket in the former East went from 62.63 Deutsche Mark in 1994 to 118.50 in 1995.,"One railway tariff, two price zones that close up: a 500 km 2nd class return cost 220.00 Deutsche Mark in the west and 120.00 in the east in 1991, and 249.17 and 197.33 in 1995.",FARE-152-007 FARE-152-012 FARE-152-009 FARE-152-014 FARE-152-020 FARE-152-021,high
