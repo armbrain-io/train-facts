@@ -20,3 +20,6 @@
 ## Gaps
 
 - No fares, freight rates, traffic figures or railway pay by job in this batch. Nothing for 1885-1911.
+
+## After the check
+- 76 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
