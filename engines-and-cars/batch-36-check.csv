@@ -122,3 +122,10 @@ RS-036-030,fuel_or_current,as announced: 3 kV or 1.5 kV DC and 15 kV or 25 kV AC
 RS-036-030,fuel_or_current (fact),,"3,000 V DC and 25 kV AC (Wikipedia)",sources disagree; both kept
 RS-036-030,summary,"The E.403 is a Bo'Bo' multi-voltage electric locomotive built by AnsaldoBreda for Trenitalia, 24 in all, first planned for goods trains. By 2018 it was regularly hauling InterCity trains.","The E.403 is a Bo'Bo' multi-voltage electric locomotive built by AnsaldoBreda for Trenitalia, 24 in all, planned for goods trains but regularly hauling InterCity trains by 2018. Sources disagree on its length (19,800 mm or 19.90 m) and on whether it takes four supply systems or two.",sources disagree; both kept
 RS-036-030,fuel_or_current (fact),"3,000 V DC and 25 kV AC (Wikipedia)",split into two facts,one quote per system
+RS-036-012,wheel_sizes_and_spacing,"Many axles close together; three tall gear casings along the side, large wheels behind them","Many axles close together, large spoked wheels in the middle, partly hidden by boxes hung from the body edge","Pictures show boxes of unknown purpose; ""gear casings"" and the count of three have no source"
+RS-036-012,moving_parts,Hanging gear casings below the body,,"""Gear casings"" not sourced"
+RS-036-015,picture_ids_seen,RS-036-015-P01;RS-036-015-P02,RS-036-015-P01,"P02 shows a different cab, not described in this note"
+RS-036-015,looks (second note),,"at a depot display, No. E.636.284, different cab front",Picture P02 had no note of its own
+RS-036-020,picture_ids_seen,RS-036-020-P01;RS-036-020-P02,RS-036-020-P01,"P02 shows the rebuilt type, not described in this note"
+RS-036-020,looks (second note),,"rebuilt, in service, No. E.444R.102",Picture P02 had no note of its own
+RS-036-001-P02,description,"No. E.430.001 in the Milan museum, high view of the hoods and roof gear","No. E.430.001 in the Milan museum, from the platform, collector frame raised above the hood",Photo is not a high view

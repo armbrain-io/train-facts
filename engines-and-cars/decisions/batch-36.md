@@ -1,0 +1,190 @@
+
+## Checking (2026-12-24 20:25 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-36-check.csv. No record was removed.
+
+## Calls and gaps by record
+
+- RS-036-001: Length, weight and power quotes are bare table cells from the museum record; the units are printed in separate cells.
+- RS-036-001: The Milan engine moved from the Lecco depot to Fortezza in 1929; Wikipedia says the class then did shunting. No withdrawal date found.
+- RS-036-001: searched, none found: cab, drawing
+- RS-036-001 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-002: Only Wikipedia found; thin record.
+- RS-036-002: Railroad left blank: no opened quote names the owner.
+- RS-036-002: The sister class E.360 (3 built by Ganz) was left out: only Wikipedia, with no dimensions.
+- RS-036-002: searched, none found: cab, drawing, any picture with usable rights
+- RS-036-002 (pictures): A model of the class on Commons was left out: a model is not a picture of the engine
+- RS-036-002 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-002 (pictures): Either end can lead; the side named follows the end facing left or right in the photo
+- RS-036-003: Length, weight and power quotes are bare table cells from the museum record; the units are printed in separate cells.
+- RS-036-003: End of service: Wikipedia says 1965, while the museum record says some stayed in service for almost 70 years; only the 1965 date was filed.
+- RS-036-003: Designer: Wikipedia credits a Hungarian engineer (Kandó) with the electrical part; the museum record names the design office.
+- RS-036-003: 'sforza' is copied as fetched.
+- RS-036-003: searched, none found: cab, drawing
+- RS-036-003 (pictures): E.550.025 in St Louis (USA) is a second surviving engine that the record does not list
+- RS-036-003 (pictures): Museum catalogue photo of E.550.030 left out: page does not state a release by the museum
+- RS-036-003 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-004: Length, weight and power quotes are bare table cells from the museum record; the units are printed in separate cells.
+- RS-036-004: The register says the motors came from a patent by the Hungarian engineer Milch, but names no designer of the engine; Wikipedia mentions Kandó's direction. Designer left blank.
+- RS-036-004: The opened text ties the Westinghouse and Breda split to Nos. 001-008 only.
+- RS-036-004: searched, none found: cab, drawing
+- RS-036-004 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-005: Number built left blank: no opened page gives it.
+- RS-036-005: Figures come from the specification box for No. 001.
+- RS-036-005: Voltage not stated in the opened pages.
+- RS-036-005: searched, none found: cab, drawing
+- RS-036-005 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-005 (pictures): Either end can lead; the side named follows the end facing left or right in the photo
+- RS-036-006: Most figures come from Wikipedia: the owning museum's page could not be fetched (robots.txt unreachable, four tries across the session).
+- RS-036-006: replaced_by left blank: the source says the E.432 solved the E.431's problems, not that it replaced it.
+- RS-036-006: searched, none found: cab, drawing
+- RS-036-006 (pictures): E.431.037 at Speyer (Germany) is a second surviving engine that the record does not list
+- RS-036-006 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-007: Dates disagree: Wikipedia gives 1922-1924 for the class, and the Pietrarsa museum guide gives 1926 for No. 026.
+- RS-036-007: 'costitito' and 'settembre1923' are copied as fetched.
+- RS-036-007: searched, none found: cab, drawing
+- RS-036-007 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-008: Length, weight and power quotes are bare table cells from the museum record; the units are printed in separate cells.
+- RS-036-008: First date disagrees: ferrovie.it article 90 says 1921, the museum record says 1923.
+- RS-036-008: The class number E.321 was used again for shunting locomotives in the 1960s; those are a different type.
+- RS-036-008: Number built not found.
+- RS-036-008: searched, none found: cab, drawing
+- RS-036-008 (pictures): Museum catalogue photos of E.321.012 left out: page does not state a release by the museum
+- RS-036-008 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-009: Power: the Fondazione FS catalogue gives a range across the series (hourly 1650 to 2100 kW, continuous 1350 to 1890 kW); the filed figures are the top of each range.
+- RS-036-009: The Fondazione catalogue prints the wheel arrangement as Bo' Bo' Bo'; the magazine's Bo'BoBo' was filed.
+- RS-036-009: No. 005 is dated 1927 by the museum and 1928 by the magazine.
+- RS-036-009: 'TlBB' in the quote is copied as fetched (text layer has a small L).
+- RS-036-009: searched, none found: cab, drawing
+- RS-036-009 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-010: Dimensions and performance come from Wikipedia: the owning museum's page could not be fetched (robots.txt unreachable, two tries).
+- RS-036-010: searched, none found: cab, drawing
+- RS-036-010 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-011: first_built left blank: no opened page dates the first engine of the class; the figures are for No. 174, built in 1930.
+- RS-036-011: The list of survivors may not be complete.
+- RS-036-011: crew_opinion left blank: the page says staff resistance ended a multiple-control trial, but names no crew member.
+- RS-036-011: searched, none found: cab, drawing
+- RS-036-011 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-012: Hourly power disagrees: another ferrovie.it article (1001) gives 2,100 kW installed.
+- RS-036-012: Withdrawal in December 1982 is from Wikipedia; the magazine says local trains 'until the 1980s'.
+- RS-036-012: searched, none found: cab, drawing
+- RS-036-012 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-013: The opened quotes show the railway only as 'FAV', so it is not spelled out.
+- RS-036-013: No length or weight found in opened pages.
+- RS-036-013: searched, none found: cab, drawing
+- RS-036-013 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-014: Top speed disagrees: 130 km/h (planned, and Pietrarsa guide) and 100 km/h (Fondazione FS catalogue and ferrovie.it box). A Piedmont museum guide says 150 km/h was intended, then cut to 130.
+- RS-036-014: No. 209 is dated 1934 by the museum guide and 1940 by the magazine; 1934 looks like the class date.
+- RS-036-014: The Fondazione catalogue dates the class 1932-1943 because it was ordered from 1932.
+- RS-036-014: Weight: article 1001 says total weight rose from 130 to 135 tonnes during the building of the class.
+- RS-036-014: searched, none found: cab, drawing
+- RS-036-014 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-015: Articulated: the Fondazione FS catalogue calls the locomotive 'articolato' (two-part body).
+- RS-036-015: Weight left blank: Wikipedia prints '101 short tons (90 long tons; 92 t)', which looks like a unit mix-up.
+- RS-036-015: The Lombardy register dates design and building 1937-1962; the others say 1940-1962.
+- RS-036-015: searched, none found: cab, drawing
+- RS-036-015 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-016: Start date: the Lombardy photo register says 1939 to 1951, and a Breda photo of No. 002 is dated 1942; the 1943 of Wikipedia and ferrovie.it was filed.
+- RS-036-016: Number built left blank: the opened page gives only a series range ending at 158, not a total.
+- RS-036-016: Weight left blank: Wikipedia prints '72 short tons (64 long tons; 65 t)', which looks like a unit mix-up.
+- RS-036-016: The 120 km/h may apply only to some series.
+- RS-036-016: searched, none found: cab, drawing
+- RS-036-016 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-017: Class numbers changed: first E.646 units were renumbered E.645, so no separate original build count is stated; 295 covers both classes.
+- RS-036-017: English Wikipedia gives E.645 build dates as 1957-1967 and retirement as 2009, and 97 in the class; Fondazione FS gives 1958-1965; Fondazione FS used for dates.
+- RS-036-017: Weight left blank: the Italian Wikipedia sentence (112 tonnes) could only be read with a gap.
+- RS-036-017: A 2020 news page (https://www.archivio.ferrovie.info/index.php/it/13-treni-reali/14543-ferrovie-novita-in-arrivo-per-tre-unita-di-e-645-e-646-di-fondazione-fs) names E.645.084 and E.645.104 as Fondazione FS engines.
+- RS-036-017: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-017: searched, none found: cab, drawing
+- RS-036-017 (pictures): Photos taken from the website stagniweb.it were left out: the page does not show that the uploader held the rights
+- RS-036-017 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-018: Fondazione FS lists 140 km/h, while its text says 900-tonne trains were hauled at 130 km/h on the level.
+- RS-036-018: 295 counts E.646 and E.645 together because engines moved between the two classes; English Wikipedia lists 198 as E.646.
+- RS-036-018: Preserved engines E.646.158, .028 and .196 appear in news headlines or text but no dated statement of the present was opened, so survivors_today is blank.
+- RS-036-018: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-018: searched, none found: cab, drawing
+- RS-036-018 (pictures): Photos taken from the website stagniweb.it were left out: the page does not show that the uploader held the rights
+- RS-036-018 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-019: E.655 is a conversion of E.656 engines with lower gearing, so it is noted here and has no record of its own.
+- RS-036-019: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-019: searched, none found: cab, drawing
+- RS-036-019 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-020: Wikipedia's infobox says building began in 1965, but the prototypes were delivered from June 1967; 1967 is used.
+- RS-036-020: From 1989 the class was rebuilt as E.444R with new cabs: same engines, so one record.
+- RS-036-020: The survivor statement is from 2009; no newer dated statement was opened.
+- RS-036-020: The rounded quotes for number and length are infobox cells.
+- RS-036-020: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-020: searched, none found: drawing
+- RS-036-020 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-021: The two Wikipedia editions give different power (4,200 and 4,900 kW); neither excerpt says how it was measured, so both are kept.
+- RS-036-021: The Italian article title order is E.632 then E.633, so 'respectively 66 and 151' is read as 66 E.632 and 151 E.633.
+- RS-036-021: ferrovie.it article 10744 on E.633 scrapping would not load.
+- RS-036-021: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-021: searched, none found: cab, drawing
+- RS-036-021 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-022: English Wikipedia lists 65 in the class, Italian Wikipedia 66 as built; 66 used.
+- RS-036-022: English Wikipedia still says 'In service'; the Italian article says the class finished on 1 April 2022 and is used.
+- RS-036-022: The April 2022 date and the survivors (E.632.030 and .048 at Fondazione FS) come from the Italian Wikipedia text, but the full sentences were not returned word for word, so survivors_today is blank.
+- RS-036-022: Power differs between the two editions; both kept.
+- RS-036-022: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-022: searched, none found: cab, drawing
+- RS-036-022 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-023: No count of engines built was found: 171 is a January 2017 fleet total, not a build total, so number_built is blank and the 'numerous' tag rests on that 171.
+- RS-036-023: Italian Wikipedia says the speed limit was lowered to 120 km/h from April 2014.
+- RS-036-023: Seven engines went on hire to the track company RFI in April 2020 (ferrovie.it 9448).
+- RS-036-023: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-023: searched, none found: cab, drawing
+- RS-036-023 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-024: One record for both classes: the sources treat them as one order and the two differ in use and speed.
+- RS-036-024: ferrovie.it 4306 (5 Nov 2016) says E.491.011 at Foligno was chosen for preservation by Fondazione FS for cosmetic restoration, and gives 25 kV 50 Hz supply; the full sentences were not returned word for word, so survivors_today and the voltage are blank.
+- RS-036-024: Not tagged unsuccessful: no source uses the word; Wikipedia says the Sardinian project was abandoned.
+- RS-036-024: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-024: searched, none found: cab, drawing
+- RS-036-024 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-025: Museum page gives a design date of 1980 and service from 1987, with an unfinished end year ('20XX').
+- RS-036-025: The page's speed was above what any FNM section then allowed, so it is marked design.
+- RS-036-025: The museum belongs to the operator FerrovieNord.
+- RS-036-025: Quotes are from the English version of the museum page.
+- RS-036-025: searched, none found: cab, drawing
+- RS-036-025 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-026: The retirement is a conversion: the engines were rebuilt as single-cab E.401s, in regular service from 4 December 2017 (ferrovie.it 8416). E.401 has no record of its own.
+- RS-036-026: Number blank: 40 series engines (E.402.006-045) are clear, but Wikipedia says five prototypes in one place and six in another, and 42 in the infobox.
+- RS-036-026: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-026: searched, none found: cab, drawing
+- RS-036-026 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-027: First and last building years blank: the July 2026 article dates delivery of E.402B.103 to 4 July 1997 in a sentence not returned word for word.
+- RS-036-027: Wikipedia says the class runs on 3 kV DC and 25 kV AC, and engines 139-158 also on French 1.5 kV DC; not returned word for word, so left out of the fields.
+- RS-036-027: ferrovie.it 9050 would not load.
+- RS-036-027: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-027: searched, none found: cab, drawing
+- RS-036-027 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-028: The Polish-ordered EU43 follow-on engines are only mentioned: they were ordered by PKP. The related FS E.405 (42 built for PKP, later bought by Trenitalia) has no record here because it was first built for a Polish railway.
+- RS-036-028: In July 2021 an overhaul programme was under way for Mercitalia Rail (ferrovie.it 10740); no current fleet count found.
+- RS-036-028: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-028: searched, none found: cab, drawing
+- RS-036-028 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-028 (pictures): Either end can lead; the side named follows the end facing left or right in the photo
+- RS-036-029: 717 counts Trenitalia engines only; ferrovie.it adds 10 for FER and 1 for TFT, which gives 728.
+- RS-036-029: A 2011 trade report gives 688 as Trenitalia's order total at that date.
+- RS-036-029: Bombardier's own press page returned only a bot-protection placeholder and was skipped.
+- RS-036-029: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-029: searched, none found: cab, drawing
+- RS-036-029 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-030: Voltages disagree: the trade article lists four systems, while Wikipedia says the 1.5 kV and 15 kV equipment was removed to save cost and lists 3,000 V DC and 25 kV AC. In September 2018 the 25 kV pantographs were removed too (ferrovie.it 7868).
+- RS-036-030: Length: 19,800 mm in the trade article, 19.90 m on Wikipedia; the trade article is used.
+- RS-036-030: The trade article says the first engine left the Naples works in 2008, while Wikipedia says deliveries began in 2006.
+- RS-036-030: Some basics rest on Wikipedia (stored copy; retrieval shown by the fetch tool: English pages 21 Dec 2026, Italian pages 8-9 Apr 2025) because no better opened source gave them.
+- RS-036-030: searched, none found: drawing
+- RS-036-030 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-030 (pictures): Either end can lead; the side named follows the end facing left or right in the photo
+- RS-036-031: The 40 were an order, not a total: 20 more followed in 2022 and the maker sells the type to other Italian operators, so no class total is given.
+- RS-036-031: The dimension table in the operator's sheet follows the E494 text and is read as the E494's.
+- RS-036-031: The same sheet covers the older E.483 (TRAXX F140 DC, 5.6 MW, 140 km/h, 300 kN); no record made because dimensions and first-built date were not found.
+- RS-036-031: searched, none found: cab, drawing
+- RS-036-031 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-036-032: The museum text also gives 1,400 hp, alongside 1,030 kW in its data list.
+- RS-036-032: Front platforms and doors were added in the 1960s and removed in the 2000s, according to the museum page.
+- RS-036-032: The museum belongs to the operator FerrovieNord. Quotes are from the English version of the page.
+- RS-036-032: searched, none found: cab, drawing
+- RS-036-032 (pictures): Photo taken from the website stagniweb.it left out: the page does not show that the uploader held the rights
+- RS-036-032 (pictures): Kept to two pictures per type at most; Commons may hold more

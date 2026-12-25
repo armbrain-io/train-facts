@@ -1,0 +1,448 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-038-001,name,Cherepanov steam locomotive,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,Cherepanov steam locomotive,
+RS-038-001,kind,steam,,,https://library.pgups.ru/jirbis2/images/Cherepanovy.pdf,other site,закончили постройку первого в России паровоза,finished building the first steam locomotive in Russia
+RS-038-001,country,Russia,,,https://library.pgups.ru/jirbis2/images/Cherepanovy.pdf,other site,закончили постройку первого в России паровоза,finished building the first steam locomotive in Russia
+RS-038-001,railroad,works rail line,,,https://bigenc.ru/c/parovoz-eeb09d,other site,для заводской рельсовой дороги,for a factory rail line
+RS-038-001,maker,Yefim and Miron Cherepanov,,,https://library.pgups.ru/jirbis2/images/Cherepanovy.pdf,other site,"отец и сын Черепановы, Ефим и Мирон, закончили постройку","father and son Cherepanov, Yefim and Miron, finished building"
+RS-038-001,designer,Yefim and Miron Cherepanov,,,https://library.istu.edu/hoe/personalia/cherepanovy.pdf,book of the day,"Первый паровоз в России, созданный Черепановыми, был пущен в августе 1834 г.","The first steam locomotive in Russia, created by the Cherepanovs, was started in August 1834."
+RS-038-001,first_built,1834,,1834,https://library.pgups.ru/jirbis2/images/Cherepanovy.pdf,other site,В августе 1834 г. отец и сын Черепановы,In August 1834 father and son Cherepanov
+RS-038-001,first_built,1833-1834,,,https://bigenc.ru/c/parovoz-eeb09d,other site,построили Е. А. и М. Е. Черепановы в 1833–1834 гг.,built by E. A. and M. E. Cherepanov in 1833-1834
+RS-038-001,last_built,1835 (second engine),,1835,https://library.istu.edu/hoe/personalia/cherepanovy.pdf,book of the day,Уже к марту 1835 г. второй паровоз Черепановых,Already by March 1835 the second Cherepanov locomotive
+RS-038-001,number_built,2 (second engine described),,,https://library.istu.edu/hoe/personalia/cherepanovy.pdf,book of the day,Уже к марту 1835 г. второй паровоз Черепановых,Already by March 1835 the second Cherepanov locomotive
+RS-038-001,wheel_arrangement,2-2-0,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2-2-0,
+RS-038-001,top_speed,service: 12 to 15 versts an hour with load (first engine),versts an hour,,https://library.pgups.ru/jirbis2/images/Cherepanovy.pdf,other site,"может возить более 200 пуд тяжести, со скоростью от 12 до 15 верст в час",can haul more than 200 poods of weight at a speed of 12 to 15 versts an hour
+RS-038-001,top_speed,service: 13-16 km/h with a 3.3 t load,km/h,,https://bigenc.ru/c/parovoz-eeb09d,other site,"Паровоз развивал скорость 13–16 км/ч с грузом 3,3 т.",The locomotive reached 13-16 km/h with a load of 3.3 t.
+RS-038-001,top_speed,service: up to 15 km/h,km/h,,https://library.istu.edu/hoe/personalia/cherepanovy.pdf,book of the day,со скоростью до 15 километров в час,at a speed of up to 15 kilometres an hour
+RS-038-001,fuel_or_current,charcoal,,,https://library.istu.edu/hoe/personalia/cherepanovy.pdf,book of the day,древесного угля,of charcoal
+RS-038-001,what_it_pulled,more than 200 poods (first engine),poods,,https://library.pgups.ru/jirbis2/images/Cherepanovy.pdf,other site,может возить более 200 пуд тяжести,can haul more than 200 poods of weight
+RS-038-001,what_it_pulled,about three and a half tons (first engine),tons,,https://library.istu.edu/hoe/personalia/cherepanovy.pdf,book of the day,перевозил около трёх с половиною тонн,carried about three and a half tons
+RS-038-001,what_it_pulled,up to 17 tons (second engine),tons,,https://library.istu.edu/hoe/personalia/cherepanovy.pdf,book of the day,Он мог перевозить до 17 тонн,It could haul up to 17 tons
+RS-038-001,what_it_pulled,up to 16 tons (second engine),tons,,https://library.pgups.ru/jirbis2/images/Cherepanovy.pdf,other site,мог перевозить уже до 16 тонн груза,could now haul up to 16 tons of load
+RS-038-002,name,Hackworth locomotive for Russia,,,https://collection.sciencemuseumgroup.org.uk/objects/co27570/drawing-of-hackworth-locomotive-of-1836-built-for-the-russian-government,museum,Drawing of Hackworth locomotive of 1836 built for the Russian Government,
+RS-038-002,kind,steam locomotive engine,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110118299,museum,"Locomotive Engine for St Petersburg Railway Manufactured by Timothy Hackworth Engineer, New Shildon.",
+RS-038-002,country,Russia,,,https://collection.sciencemuseumgroup.org.uk/objects/co27570/drawing-of-hackworth-locomotive-of-1836-built-for-the-russian-government,museum,"built for the Russian Government, and the first ever run in that country",
+RS-038-002,railroad,St Petersburg (Tsarskoye Selo) Railway,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110118299,museum,Locomotive Engine for St Petersburg Railway,
+RS-038-002,maker,"Timothy Hackworth, New Shildon",,,https://collection.sciencemuseumgroup.org.uk/documents/aa110118299,museum,"Manufactured by Timothy Hackworth Engineer, New Shildon.",
+RS-038-002,first_built,1836,,1836,https://collection.sciencemuseumgroup.org.uk/objects/co27570/drawing-of-hackworth-locomotive-of-1836-built-for-the-russian-government,museum,Drawing of Hackworth locomotive of 1836,
+RS-038-002,first_built,arrived at Kronstadt 3 October 1836,,1836,https://www.vokrugsveta.ru/history/lev-fon-gerstner-i-parovaya-tyaga-kak-v-rossii-poyavilas-carskoselskaya-zheleznaya-doroga-id7126240/,magazine,"Его завод в Ньюкасле создал «Слона», доставленного в Кронштадт 3 октября 1836 года.","His works in Newcastle created 'Slon' (Elephant), delivered to Kronstadt on 3 October 1836."
+RS-038-002,track_gauge,6 ft (1829 mm),ft,,https://www.vokrugsveta.ru/history/lev-fon-gerstner-i-parovaya-tyaga-kak-v-rossii-poyavilas-carskoselskaya-zheleznaya-doroga-id7126240/,magazine,Ширина колеи была выбрана в 6 футов (1829 мм).,A gauge of 6 feet (1829 mm) was chosen.
+RS-038-002,track_gauge,1.829,m,,https://www.vokrugsveta.ru/history/lev-fon-gerstner-i-parovaya-tyaga-kak-v-rossii-poyavilas-carskoselskaya-zheleznaya-doroga-id7126240/,converted,Ширина колеи была выбрана в 6 футов (1829 мм).,
+RS-038-003,name,Provorny and Strela,,,https://www.techinsider.ru/technologies/1565475-skolko-pjili-pervye-parovozy-daje-ne-pytaites-ugadat/,magazine,Первенцами стали паровозы «Проворный» и «Стрела».,The firstborn were the locomotives 'Provorny' and 'Strela'.
+RS-038-003,kind,steam,,,https://www.techinsider.ru/technologies/1565475-skolko-pjili-pervye-parovozy-daje-ne-pytaites-ugadat/,magazine,Первенцами стали паровозы «Проворный» и «Стрела».,The firstborn were the steam locomotives 'Provorny' and 'Strela'.
+RS-038-003,country,Russia,,,https://www.techinsider.ru/technologies/1565475-skolko-pjili-pervye-parovozy-daje-ne-pytaites-ugadat/,magazine,"Первая в России, она открылась 12 ноября 1837 года.","The first in Russia, it opened on 12 November 1837."
+RS-038-003,railroad,Tsarskoye Selo Railway,,,https://www.vokrugsveta.ru/history/lev-fon-gerstner-i-parovaya-tyaga-kak-v-rossii-poyavilas-carskoselskaya-zheleznaya-doroga-id7126240/,magazine,Он поставил для Царскосельской дороги «Богатыря»,He supplied 'Bogatyr' for the Tsarskoye Selo railway
+RS-038-003,maker,Stephenson works,,,https://www.techinsider.ru/technologies/1565475-skolko-pjili-pervye-parovozy-daje-ne-pytaites-ugadat/,magazine,"Два первых, названных «Проворный» и «Стрела», строил знаменитый завод Стефенсона.","The first two, named 'Provorny' and 'Strela', were built by the famous Stephenson works."
+RS-038-003,first_built,1836 (Provorny arrived 12 October 1836),,1836,https://www.vokrugsveta.ru/history/lev-fon-gerstner-i-parovaya-tyaga-kak-v-rossii-poyavilas-carskoselskaya-zheleznaya-doroga-id7126240/,magazine,"Один из них, прибывший 12 октября 1836 года, получил имя «Проворный».","One of them, which arrived on 12 October 1836, was named 'Provorny'."
+RS-038-003,number_built,2 (named engines),,,https://www.techinsider.ru/technologies/1565475-skolko-pjili-pervye-parovozy-daje-ne-pytaites-ugadat/,magazine,"Два первых, названных «Проворный» и «Стрела», строил знаменитый завод Стефенсона.","The first two, named 'Provorny' and 'Strela', were built by the famous Stephenson works."
+RS-038-003,track_gauge,6 ft (1829 mm),ft,,https://www.vokrugsveta.ru/history/lev-fon-gerstner-i-parovaya-tyaga-kak-v-rossii-poyavilas-carskoselskaya-zheleznaya-doroga-id7126240/,magazine,Ширина колеи была выбрана в 6 футов (1829 мм).,A gauge of 6 feet (1829 mm) was chosen.
+RS-038-003,track_gauge,1.829,m,,https://www.vokrugsveta.ru/history/lev-fon-gerstner-i-parovaya-tyaga-kak-v-rossii-poyavilas-carskoselskaya-zheleznaya-doroga-id7126240/,converted,Ширина колеи была выбрана в 6 футов (1829 мм).,
+RS-038-003,retired,after about 20 years,,,https://www.techinsider.ru/technologies/1565475-skolko-pjili-pervye-parovozy-daje-ne-pytaites-ugadat/,magazine,"Оба паровоза прослужили около 20 лет, но активно эксплуатировались примерно 11 или 12 лет.","Both locomotives served about 20 years, but were in active use for about 11 or 12."
+RS-038-003,survivors_today,original Provorny not preserved,,2026,https://www.techinsider.ru/technologies/1565475-skolko-pjili-pervye-parovozy-daje-ne-pytaites-ugadat/,magazine,Оригинальный паровоз «Проворный» не сохранился,The original locomotive 'Provorny' has not survived
+RS-038-004,name,Russian class O,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,The Russian locomotive class O,
+RS-038-004,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-004,country,Russia,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-004,maker,several works,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Kolomna, Bryansk, Votkinsk, Nevski, Putilov,",
+RS-038-004,first_built,1890,,1890,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"9,129 locomotives were built between 1890 and 1928",
+RS-038-004,first_built,1891 (built 1891 to 1908),,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0033.pdf,book of the day,Строился с 1891 по 1908 г. и является самым распространенным паровозом в дореволюционной России.,It was built from 1891 to 1908 and is the most widespread locomotive in pre-revolutionary Russia.
+RS-038-004,last_built,1928,,1928,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"9,129 locomotives were built between 1890 and 1928",
+RS-038-004,last_built,"1915, then 1925-1928",,,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"1890–1915, 1925–1928",
+RS-038-004,number_built,"9,129 (whole class)",,,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"9,129 locomotives were built between 1890 and 1928",
+RS-038-004,wheel_arrangement,0-8-0 (Russian 0-4-0),,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0033.pdf,book of the day,"Паровоз серии О, тип 0-4-0, с двухцилиндровой машиной двукратного расширения пара, работающей насыщенным паром.","Series O locomotive, type 0-4-0 [by axles], with a two-cylinder compound engine working on saturated steam."
+RS-038-004,weight,52 to 55 long tons (engine only),long tons,,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,52 to 55 long tons (53 to 56 t; 58 to 62 short tons),
+RS-038-004,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,Coal,
+RS-038-004,what_it_pulled,armoured trains,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,O-class locomotives were widely used as standard armoured locomotives in armoured trains,
+RS-038-004,what_it_pulled,shunting; film shoots,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,используются при маневровой работе и киностудиями при съёмках исторических фильмов.,are used in shunting work and by film studios when shooting historical films.
+RS-038-004,retired,1964 (USSR),,1964,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,USSR: 1964,
+RS-038-004,survivors_today,Ov-841,,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"Preserved steam locomotive Ov-841 at the Moscow Railway museum, Rizhsky Rail Terminal",
+RS-038-004,survivors_today,Ov 6640,,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"Ov 6640 at Varshavsky Rail Terminal, St. Petersburg",
+RS-038-004,survivors_today,Od-1080,,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"Od-1080 at the Russian Railway Museum, Saint Petersburg",
+RS-038-004,survivors_today,Ov 5067,,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_O,Wikipedia,"Armoured locomotive Ov 5067 at the Central Armed Forces Museum, Moscow",
+RS-038-005,name,Russian class N,,,https://library.pgups.ru/jirbis2/images/Shchukin_175.pdf,other site,По проекту Щукина в 1892 г. был построен пассажирский паровоз 1-3-0 Нд,To Shchukin's design the passenger locomotive 1-3-0 Nd was built in 1892
+RS-038-005,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-005,country,Russia,,,https://library.pgups.ru/jirbis2/images/Shchukin_175.pdf,other site,самое широкое распространение на русских железных дорогах,the widest distribution on Russian railways
+RS-038-005,maker,several works,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Alexandrov, Kolomna, Union, Bryansk, Luhansk,",
+RS-038-005,designer,Shchukin,,,https://library.pgups.ru/jirbis2/images/Shchukin_175.pdf,other site,По проекту Щукина в 1892 г. был построен пассажирский паровоз 1-3-0 Нд,To Shchukin's design the passenger locomotive 1-3-0 Nd was built in 1892
+RS-038-005,first_built,1892,,1892,https://library.pgups.ru/jirbis2/images/Shchukin_175.pdf,other site,По проекту Щукина в 1892 г. был построен пассажирский паровоз 1-3-0 Нд,To Shchukin's design the passenger locomotive 1-3-0 Nd was built in 1892
+RS-038-005,last_built,1914,,1914,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1892–1914,
+RS-038-005,number_built,"1,082 (whole class)",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1082,
+RS-038-005,wheel_arrangement,2-6-0,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2-6-0,
+RS-038-005,what_it_pulled,passenger trains,,,https://library.pgups.ru/jirbis2/images/Shchukin_175.pdf,other site,пассажирский паровоз 1-3-0 Нд,passenger locomotive 1-3-0 Nd
+RS-038-006,name,Russian class A,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,Russian locomotive class A,
+RS-038-006,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-006,country,Russia,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-006,maker,several works,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Kolomna, Hanomag, Henschel, Krasnoye Sormovo,",
+RS-038-006,first_built,1892,,1892,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,"1892, 1894-1907",
+RS-038-006,last_built,1907,,1907,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,"1892, 1894-1907",
+RS-038-006,number_built,533 (whole class),,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,533,
+RS-038-006,wheel_arrangement,4-6-0,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,4-6-0,
+RS-038-006,track_gauge,"1,524 mm (5 ft)",mm,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,"1,524 mm (5 ft)",
+RS-038-006,length,10.437 m,m,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,10.437 m (34 ft 2.9 in),
+RS-038-006,weight,58 t empty,t,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,58 t (57 long tons; 64 short tons),
+RS-038-006,weight,60.3 t in service (one variant),t,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,60.3 t,
+RS-038-006,weight,63.5 t in service (other variant),t,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,63.5 t,
+RS-038-006,top_speed,maximum: 115 km/h,km/h,,https://en.wikipedia.org/wiki/Russian_locomotive_class_A,Wikipedia,115 km/h (71 mph),
+RS-038-007,name,Russian class Kh,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,The Russian class Х (Kh) was an early type of Russian steam locomotive.,
+RS-038-007,kind,steam,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,The Russian class Х (Kh) was an early type of Russian steam locomotive.,
+RS-038-007,country,Russia,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,The Russian class Х (Kh) was an early type of Russian steam locomotive.,
+RS-038-007,railroad,"Russian, Chinese Eastern and Manchukuo railways",,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,Russian Railway; Chinese Eastern Railway; Manchukuo National Railway,
+RS-038-007,maker,Baldwin Locomotive Works,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"Between 1895 and 1900, 235 were built by the Baldwin Locomotive Works of the United States.",
+RS-038-007,first_built,1895,,1895,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"Between 1895 and 1900, 235 were built by the Baldwin Locomotive Works of the United States.",
+RS-038-007,last_built,1900,,1900,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"Between 1895 and 1900, 235 were built by the Baldwin Locomotive Works of the United States.",
+RS-038-007,number_built,235 (for Russia),,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"Between 1895 and 1900, 235 were built by the Baldwin Locomotive Works of the United States.",
+RS-038-007,wheel_arrangement,2-8-0,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,2-8-0,
+RS-038-007,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"1,524 mm (5 ft 0 in)",
+RS-038-007,length,"10,443 mm",mm,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"10,443 mm (34 ft 3.14 in)",
+RS-038-007,weight,"66,300 kg (locomotive)",kg,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"66,300 kg (146,200 lb)",
+RS-038-007,survivors_today,No. 180,,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"This engine, no. 180, was excavated, restored, and is on display outside the Museum",
+RS-038-007,survivors_today,"at Changchun, China",,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_Kh,Wikipedia,"Х180 at Changchun, China",
+RS-038-008,name,Russian class U,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,Russian locomotive class U,
+RS-038-008,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-008,country,Russia,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-008,maker,Putilov factory,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,Putilov factory,
+RS-038-008,designer,M. V. Gololobov,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,under the supervision of the engineer M.V. Gololobov,
+RS-038-008,first_built,1906,,1906,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,56 class U locomotives were built between 1906 and 1910,
+RS-038-008,last_built,1912,,1912,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,1906–1912,
+RS-038-008,last_built,1916,,1916,https://en.wikipedia.org/wiki/Locomotive_U-127,Wikipedia,62 class Us were built between 1906 and 1916,
+RS-038-008,number_built,62 (class and variants),,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,"In total, 62 locomotives of U class and its variants were built.",
+RS-038-008,number_built,56 (basic class U),,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,56 class U locomotives were built between 1906 and 1910,
+RS-038-008,wheel_arrangement,4-6-0,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,4-6-0,
+RS-038-008,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/Locomotive_U-127,Wikipedia,"1,524 mm (5 ft)",
+RS-038-008,length,11.032 m (U),m,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,11.032 m (36 ft 2+1⁄4 in),
+RS-038-008,length,11.369 m (Uu),m,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,11.369 m (37 ft 3.6 in),
+RS-038-008,weight,"72.1 tonnes (locomotive, U)",tonnes,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,72.1 tonnes (71.0 long tons; 79.5 short tons),
+RS-038-008,top_speed,maximum: 115 km/h,km/h,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,115 km/h (71 mph),
+RS-038-008,fuel_or_current,fuel oil or coal,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,Fuel oil or coal,
+RS-038-008,known_faults,boiler capacity,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,estimated as insufficient,
+RS-038-008,retired,1952,,1952,https://en.wikipedia.org/wiki/Locomotive_U-127,Wikipedia,The last locomotives were withdrawn in 1952.,
+RS-038-008,survivors_today,U-127,,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_U,Wikipedia,U-127 preserved at the Museum of the Moscow Railway,
+RS-038-009,name,Russian class Shch,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,"Паровоз серии Щ, тип 1-4-0, с двухцилиндровой машиной двукратного расширения пара, работающей насыщенным паром.","Series Shch locomotive, type 1-4-0 [by axles], with a two-cylinder compound engine working on saturated steam."
+RS-038-009,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-009,country,Russia,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-009,maker,several works,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Kharkiv, Bryansk, Luhansk, Nevski,",
+RS-038-009,designer,Prof. Rayevsky,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,Строили эти паровозы начиная с 1907 г. по проекту проф. Раевского.,These locomotives were built from 1907 to the design of Prof. Rayevsky.
+RS-038-009,first_built,1907,,1907,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,Строили эти паровозы начиная с 1907 г. по проекту проф. Раевского.,These locomotives were built from 1907 to the design of Prof. Rayevsky.
+RS-038-009,first_built,1906,,1906,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1906–1924,
+RS-038-009,last_built,1924,,1924,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1906–1924,
+RS-038-009,number_built,"2,028 (whole class)",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2028,
+RS-038-009,wheel_arrangement,2-8-0 (Russian 1-4-0),,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,"Паровоз серии Щ, тип 1-4-0","Series Shch locomotive, type 1-4-0 [by axles]"
+RS-038-010,name,Russian class Izhitsa,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,Russian locomotive class Izhitsa,
+RS-038-010,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-010,country,Russia,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-010,maker,"Kolomna, Bryansk",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Kolomna, Bryansk",
+RS-038-010,designer,E. E. Noltein,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,They were designed by E. E. Noltein,
+RS-038-010,first_built,1908,,1908,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,"1908—1918, 1927—1931",
+RS-038-010,last_built,1931,,1931,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,"1908—1918, 1927—1931",
+RS-038-010,number_built,56 (1908-1918),,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,56,
+RS-038-010,wheel_arrangement,0-8-0,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,0-8-0,
+RS-038-010,length,10.085-10.133 m,m,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,10.085–10.133 m (33 ft 1 in – 33 ft 3 in),
+RS-038-010,weight,64.3-65.0 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,"64.3–65.0 tonnes (141,800–143,300 lb)",
+RS-038-010,top_speed,maximum: 55 km/h,km/h,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Izhitsa,Wikipedia,55 km/h (34 mph),
+RS-038-011,name,Russian class S,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0033.pdf,book of the day,Серия С присвоена паровозам по первой букве названия завода – Сормовский.,"Series S was given to the locomotives from the first letter of the works' name, Sormovsky."
+RS-038-011,kind,steam,,,https://rzd-museum.ru/en/expositions/exhibits,museum,Passenger steam locomotive С.68,
+RS-038-011,country,Russia,,,https://library.pgups.ru/jirbis2/images/Shchukin_175.pdf,other site,"были лучшими пассажирскими паровозами, построенными в России до революции",were the best passenger locomotives built in Russia before the revolution
+RS-038-011,maker,four works,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Krasnoye Sormovo, Luhansk, Kharkiv, Nevski",
+RS-038-011,designer,Sormovo Works,,,https://library.pgups.ru/jirbis2/images/Shchukin_175.pdf,other site,по проекту Сормовского завода,to the design of the Sormovo Works
+RS-038-011,first_built,1910,,1910,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1910–1919,
+RS-038-011,last_built,1919,,1919,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1910–1919,
+RS-038-011,number_built,678 (whole class),,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,678,
+RS-038-011,wheel_arrangement,2-6-2,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2-6-2,
+RS-038-011,power,maximum: 1300 hp,hp,,https://rzd-museum.ru/en/expositions/exhibits,museum,1300 hp,
+RS-038-011,top_speed,design: 115 km/h,km/h,,https://rzd-museum.ru/en/expositions/exhibits,museum,115 km/h,
+RS-038-011,what_it_pulled,passenger trains,,,https://rzd-museum.ru/en/expositions/exhibits,museum,Passenger steam locomotive С.68,
+RS-038-011,survivors_today,S.68,,2026,https://rzd-museum.ru/en/expositions/exhibits,museum,Passenger steam locomotive С.68,
+RS-038-012,name,Russian class E,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,"Паровоз серии Э, тип 0-5-0, с двухцилиндровой машиной однократного расширения пара, работающей перегретым паром.","Series E locomotive, type 0-5-0 [by axles], with a two-cylinder simple-expansion engine working on superheated steam."
+RS-038-012,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-012,country,Russia,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-012,maker,six works,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Luhansk, Krasnoye Sormovo, Kharkiv, Kolomna, Bryansk, Newski",
+RS-038-012,designer,Lopushinsky,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,Автор проекта инж. Лопушинский.,Author of the design: engineer Lopushinsky.
+RS-038-012,first_built,1912,,1912,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,"Паровозы начали строить в 1912 г., они получили широкое распространение благодаря удачной конструкции.",Building began in 1912; they became widespread thanks to their successful design.
+RS-038-012,last_built,1925,,1925,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1912–1925,
+RS-038-012,number_built,"1,528 (1912-1925 type)",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1528,
+RS-038-012,wheel_arrangement,0-10-0 (Russian 0-5-0),,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,"Паровоз серии Э, тип 0-5-0","Series E locomotive, type 0-5-0 [by axles]"
+RS-038-012,what_it_pulled,goods trains,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0027.pdf,book of the day,Грузовой паровоз типа 0-5-0 серии Э,"Goods locomotive of type 0-5-0, series E"
+RS-038-012,replaced_by,Eu,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,Этой серии присвоен индекс Эу (усиленный).,This series was given the index Eu (strengthened).
+RS-038-012,why_replaced,built stronger from 1926,,1926,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,С 1926 г. паровозы этой серии стали строить более мощными с внедрением на них ряда конструктивных изменений.,"From 1926 locomotives of this series were built more powerful, with a number of design changes."
+RS-038-013,name,Russian class Ye,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,Russian locomotive class Ye,
+RS-038-013,name,"Series E, type 1-5-0",,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,"Паровоз серии Е, тип 1-5-0, с двухцилиндровой машиной однократного расширения пара, работающей перегретым паром.","Series Ye locomotive, type 1-5-0 [by axles], with a two-cylinder simple-expansion engine working on superheated steam."
+RS-038-013,kind,steam,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,Steam,
+RS-038-013,country,Russia,,,https://www.irm.org/player/frisco1630/,museum,"Russian Railways ordered 400 modern freight engines from Baldwin, Alco and Montreal Locomotive Works.",
+RS-038-013,railroad,Imperial Russian State Railways,,,https://tnmot.org/?p=13571,museum,Imperial Russian State Railways,
+RS-038-013,maker,"Baldwin, American, Canadian",,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,Baldwin Locomotive Works American Locomotive Company Canadian Locomotive Company,
+RS-038-013,first_built,1915,,1915,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"In 1915, the first 400 locomotives entered production.",
+RS-038-013,last_built,1947,,1947,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"1915–1918, 1943–1947",
+RS-038-013,last_built,1917 (first run),,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0034.pdf,book of the day,Годы постройки – 1915-1917.,Years built: 1915-1917.
+RS-038-013,number_built,"3,193 or more (all copies)",,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"3,193+",
+RS-038-013,number_built,about 200 undelivered to Russia,,,https://www.irm.org/player/frisco1630/,museum,About 200 locomotives had been built and were awaiting delivery,
+RS-038-013,wheel_arrangement,2-10-0,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2-10-0,
+RS-038-013,track_gauge,5 ft,ft,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"5 ft (1,524 mm)",
+RS-038-013,track_gauge,1.524,m,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,converted,"5 ft (1,524 mm)",
+RS-038-013,track_gauge,American standard gauge (undelivered engines),,,https://www.irm.org/player/frisco1630/,museum,rebuilt to American standard gauge by installing wider driver tires,
+RS-038-013,length,72 ft 9 in,ft in,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,72 ft 9 in (22.17 m),
+RS-038-013,length,22.174,m,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,converted,72 ft 9 in (22.17 m),
+RS-038-013,length,71 ft 9 in (Frisco 1630),ft in,1918,https://www.irm.org/player/frisco1630/,museum,71ft 9in,
+RS-038-013,length,21.869,m,1918,https://www.irm.org/player/frisco1630/,converted,71ft 9in,
+RS-038-013,weight,"342,500 lb total",lb,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"342,500 lb (155,400 kg)",
+RS-038-013,weight,155355,kg,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,converted,"342,500 lb (155,400 kg)",
+RS-038-013,weight,"210,000 lb (Frisco 1630; what is included is not stated)",lb,1918,https://www.irm.org/player/frisco1630/,museum,210000 lbs,
+RS-038-013,weight,95254,kg,1918,https://www.irm.org/player/frisco1630/,converted,210000 lbs,
+RS-038-013,pulling_force,"51,500 lbf",lbf,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"51,500 lbf (229.08 kN)",
+RS-038-013,pulling_force,229.1,kN,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,converted,"51,500 lbf (229.08 kN)",
+RS-038-013,pulling_force,"47,500 lb (Frisco 1630)",lbf,1918,https://www.irm.org/player/frisco1630/,museum,47500 lbs,
+RS-038-013,pulling_force,211.3,kN,1918,https://www.irm.org/player/frisco1630/,converted,47500 lbs,
+RS-038-013,top_speed,maximum: 55 mph,mph,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,55 mph (89 km/h),
+RS-038-013,top_speed,88.5,km/h,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,converted,55 mph (89 km/h),
+RS-038-013,survivors_today,39 preserved,,2026,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,39 preserved,
+RS-038-014,name,class yer,,,https://www.techinsider.ru/vehicles/1605749-mashina-bez-vremeni-chem-udivlyayut-samye-starye-deistvuyushchie-parovozy-rossii/,magazine,"в России сохранились два паровоза 19 века, оба принадлежат к серии «ерь»","two 19th-century steam locomotives survive in Russia, both belong to the 'yer' series"
+RS-038-014,kind,steam,,,https://www.techinsider.ru/vehicles/1605749-mashina-bez-vremeni-chem-udivlyayut-samye-starye-deistvuyushchie-parovozy-rossii/,magazine,в России сохранились два паровоза 19 века,two 19th-century steam locomotives survive in Russia
+RS-038-014,country,Russia,,,https://www.techinsider.ru/vehicles/1605749-mashina-bez-vremeni-chem-udivlyayut-samye-starye-deistvuyushchie-parovozy-rossii/,magazine,в России сохранились два паровоза 19 века,two 19th-century steam locomotives survive in Russia
+RS-038-014,what_it_pulled,station shunting,,,https://www.techinsider.ru/vehicles/1605749-mashina-bez-vremeni-chem-udivlyayut-samye-starye-deistvuyushchie-parovozy-rossii/,magazine,Служили они в качестве маневровых локомотивов на станциях.,They served as shunting locomotives at stations.
+RS-038-014,survivors_today,"nos. 2012 and 2021, built 1897",,2026,https://www.techinsider.ru/vehicles/1605749-mashina-bez-vremeni-chem-udivlyayut-samye-starye-deistvuyushchie-parovozy-rossii/,magazine,"Оба, Ь № 2012 и Ь № 2021, построены в 1897 году","Both, no. 2012 and no. 2021, were built in 1897"
+RS-038-014,survivors_today,both restored,,,https://www.techinsider.ru/vehicles/1605749-mashina-bez-vremeni-chem-udivlyayut-samye-starye-deistvuyushchie-parovozy-rossii/,magazine,Оба прошли бережный восстановительный ремонт по архивным чертежам,Both went through careful restoration to archive drawings
+RS-038-017,name,Class Su,,,https://qr.salm.ee/39/?lang=en,museum,The class Su locomotive (Су – сормовский усиленный) was designed in 1925 at the Kolomna Locomotive Works,
+RS-038-017,kind,steam,,,https://qr.salm.ee/39/?lang=en,museum,"The steam locomotive Su 252-94 (Су252-94), initially numbered 3698,",
+RS-038-017,country,Soviet Union,,,https://9may.rzd.ru/dorogipobedy/sostav.php,railway company,"Первый универсальный паровоз для пассажирских поездов пригородного и дальнего следования, созданный в СССР.",First universal steam locomotive for suburban and long-distance passenger trains created in the USSR.
+RS-038-017,maker,Kolomna and Sormovo works,,,https://qr.salm.ee/39/?lang=en,museum,"A total of 2,680 units were manufactured in Kolomna and Sormovo until 1951.",
+RS-038-017,designer,K. N. Sushkin (chief designer),,,https://www.techinsider.ru/design/13129-parovoz-su/,magazine,главным конструктором был К.Н. Сушкин,the chief designer was K. N. Sushkin
+RS-038-017,first_built,1925,,1925,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0027.pdf,book of the day,Уже в 1925 г. Коломенским заводом был построен новый паровоз серии,Already in 1925 the Kolomna works built the new locomotive of series [Su]
+RS-038-017,first_built,1924 in another source,,,https://www.techinsider.ru/design/13129-parovoz-su/,magazine,Паровоз Су выпускался с 1924 по 1951 год,The Su locomotive was produced from 1924 to 1951
+RS-038-017,last_built,1951,,,https://qr.salm.ee/39/?lang=en,museum,"A total of 2,680 units were manufactured in Kolomna and Sormovo until 1951.",
+RS-038-017,number_built,"2,680 (all batches, Kolomna and Sormovo)",,,https://qr.salm.ee/39/?lang=en,museum,"A total of 2,680 units were manufactured in Kolomna and Sormovo until 1951.",
+RS-038-017,number_built,"2,683 (whole class) in another source",,,https://www.techinsider.ru/design/13129-parovoz-su/,magazine,Всего было построено 2683 единицы,2683 units were built in total
+RS-038-017,wheel_arrangement,2-6-2,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2-6-2,
+RS-038-017,length,13.5 m,m,,https://www.techinsider.ru/design/13129-parovoz-su/,magazine,"Длина локомотива: 13,5 м",Length of the locomotive: 13.5 m
+RS-038-017,weight,"150 tonnes with tender, calculated operating weight (4th batch, 1947-1951)",tonnes,,https://qr.salm.ee/39/?lang=en,museum,The calculated operating weight of the 4th batch Su locomotives along with a tender was 150 tonnes.,
+RS-038-017,power,"maximum: 1,565 hp (4th batch)",hp,,https://qr.salm.ee/39/?lang=en,museum,"Its boiler could produce up to 12 tonnes of steam per hour with a maximum power of 1,565 hp and maximum speed of 120 km/h.",
+RS-038-017,top_speed,design: 115 km/h,km/h,,https://www.techinsider.ru/design/13129-parovoz-su/,magazine,Конструкционная скорость: 115 км/ч,Design speed: 115 km/h
+RS-038-017,top_speed,"maximum (as stated, 4th batch): 120 km/h",km/h,,https://qr.salm.ee/39/?lang=en,museum,"Its boiler could produce up to 12 tonnes of steam per hour with a maximum power of 1,565 hp and maximum speed of 120 km/h.",
+RS-038-017,fuel_or_current,oil on Su 252-94 from 1962,,,https://qr.salm.ee/39/?lang=en,museum,"then it was transported to the Kirov depot, and since 1962, when it became an oil-fired loco,",
+RS-038-017,capacity,27 m3 of water and 20 tonnes of fuel (1948 tender now with Su 252-94),m3; tonnes,,https://qr.salm.ee/39/?lang=en,museum,and could carry 27 m3 of water and 20 tonnes of fuel.,
+RS-038-017,what_it_pulled,in Estonia: local passenger trains and long-distance fast trains,,,https://qr.salm.ee/39/?lang=en,museum,The class Su locomotives were used in Estonia to haul local passenger trains as well as long-distance fast trains.,
+RS-038-017,retired,used on all the country's railways until the late 1960s,,,https://www.techinsider.ru/design/13129-parovoz-su/,magazine,использовалась на всех железных дорогах страны вплоть до конца 1960-х,was used on all the country's railways right up to the end of the 1960s
+RS-038-017,survivors_today,"at least Su 252-94 at the Railway Museum in Haapsalu, Estonia (checked 2026-12-25)",,,https://qr.salm.ee/39/?lang=en,museum,"It became the first outdoor exhibit of the Railway Museum in Haapsalu and stays here since June 20, 1997.",
+RS-038-018,name,Class M,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0027.pdf,book of the day,В 1927 г. Путиловский завод выпустил трёхцилиндровый пассажирский паровоз серии М,In 1927 the Putilov works turned out the three-cylinder passenger locomotive of series M
+RS-038-018,kind,steam,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0027.pdf,book of the day,В 1927 г. Путиловский завод выпустил трёхцилиндровый пассажирский паровоз серии М,In 1927 the Putilov works turned out the three-cylinder passenger locomotive of series M
+RS-038-018,country,Soviet Union,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-018,maker,Putilov works (also Luhansk according to Wikipedia),,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Luhansk, Putilov",
+RS-038-018,first_built,1927,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0027.pdf,book of the day,В 1927 г. Путиловский завод выпустил трёхцилиндровый пассажирский паровоз серии М,In 1927 the Putilov works turned out the three-cylinder passenger locomotive of series M
+RS-038-018,first_built,1926 in another source,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1926–1930,
+RS-038-018,last_built,1930,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1926–1930,
+RS-038-018,number_built,100 (whole class),,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,100,
+RS-038-018,wheel_arrangement,4-8-0,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,4-8-0,
+RS-038-019,name,Class Ya (Beyer-Garratt Ya-01),,,https://www.railwaymagazine.co.uk/?p=30755,magazine,Ya-01 was allocated BP order number 1176 and works number 6737.,
+RS-038-019,kind,steam,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-019,country,Soviet Union,,,https://www.railwaymagazine.co.uk/?p=30755,magazine,The Soviet railways’ search for greater freight capacity led to the ordering of a Beyer-Garratt locomotive from Britain.,
+RS-038-019,railroad,Soviet railways,,,https://www.railwaymagazine.co.uk/?p=30755,magazine,The Soviet railways’ search for greater freight capacity led to the ordering of a Beyer-Garratt locomotive from Britain.,
+RS-038-019,maker,"Beyer Peacock Ltd, Gorton Works, Manchester (works no. 6737)",,,https://www.railwaymagazine.co.uk/?p=30755,magazine,manufactured exclusively by Beyer Peacock Ltd (BP) in Manchester’s Gorton Works.,
+RS-038-019,designer,Herbert Garratt (patented design of the type),,,https://www.railwaymagazine.co.uk/?p=30755,magazine,a patented design of Herbert Garratt,
+RS-038-019,first_built,1932 (ordered June 1932 for delivery December 1932),,,https://www.railwaymagazine.co.uk/?p=30755,magazine,for delivery December 1932.,
+RS-038-019,number_built,1 (whole order),,,https://www.railwaymagazine.co.uk/?p=30755,magazine,"One Beyer-Garratt locomotive with drawings and spares at a price of £23,750 FOB Birkenhead",
+RS-038-019,price_new,"£23,750 with drawings and spares, FOB Birkenhead (1932)",£,1932,https://www.railwaymagazine.co.uk/?p=30755,magazine,"One Beyer-Garratt locomotive with drawings and spares at a price of £23,750 FOB Birkenhead",
+RS-038-019,wheel_arrangement,4-8-2+2-8-4,,,https://www.railwaymagazine.co.uk/?p=30755,magazine,was of the 4-8-2+2-8-4 wheel arrangement,
+RS-038-019,track_gauge,5ft 0in,ft in,,https://shop.irsociety.co.uk/Archives/47/Beyers.htm,history society,5ft 0in gauge,
+RS-038-019,track_gauge,1.524,m,,https://shop.irsociety.co.uk/Archives/47/Beyers.htm,converted,5ft 0in gauge,
+RS-038-019,length,109ft total,ft,,https://www.railwaymagazine.co.uk/?p=30755,magazine,the other principal dimensions were: total length 109ft; wheelbase 98ft 8ins; coupled wheels 4ft 11ins,
+RS-038-019,length,33.223,m,,https://www.railwaymagazine.co.uk/?p=30755,converted,the other principal dimensions were: total length 109ft; wheelbase 98ft 8ins; coupled wheels 4ft 11ins,
+RS-038-019,weight,"262.5 tons complete locomotive, full working order",tons,,https://www.railwaymagazine.co.uk/?p=30755,magazine,"In full working order, it weighed 262.5 tons",
+RS-038-019,weight,266.7,t,,https://www.railwaymagazine.co.uk/?p=30755,converted,"In full working order, it weighed 262.5 tons",
+RS-038-019,pulling_force,"89,200lb tractive effort at 85 per cent boiler pressure",lb,,https://www.railwaymagazine.co.uk/?p=30755,magazine,"The tractive effort, calculated at 85 per cent boiler pressure, was 89,200lb",
+RS-038-019,pulling_force,396.8,kN,,https://www.railwaymagazine.co.uk/?p=30755,converted,"The tractive effort, calculated at 85 per cent boiler pressure, was 89,200lb",
+RS-038-019,fuel_or_current,coal,,,https://www.railwaymagazine.co.uk/?p=30755,magazine,Coal capacity of the rear bunker was 16 tons.,
+RS-038-019,capacity,water: 856 cu ft front tank and 450 cu ft rear,cu ft,,https://www.railwaymagazine.co.uk/?p=30755,magazine,The front tank had a water capacity of 856 cu ft and the rear 450 cu ft.,
+RS-038-019,capacity,coal: 16 tons,tons,,https://www.railwaymagazine.co.uk/?p=30755,magazine,Coal capacity of the rear bunker was 16 tons.,
+RS-038-019,capacity,16.3,t,,https://www.railwaymagazine.co.uk/?p=30755,converted,Coal capacity of the rear bunker was 16 tons.,
+RS-038-019,what_it_pulled,"tests: a 2,500-ton train on a 1-in-100 gradient",,,https://www.railwaymagazine.co.uk/?p=30755,magazine,"it was found capable of hauling without difficulty a train of 2,500 tons on a 1-in-100 gradient",
+RS-038-019,known_faults,at full haulage capacity it would have pulled wagon couplings apart,,,https://www.railwaymagazine.co.uk/?p=30755,magazine,"if utilised to its full haulage capacity, Ya-01 would have pulled the wagon couplings apart.",
+RS-038-019,retired,used on an industrial railway in Eastern Siberia until as late as 1957,,,https://www.railwaymagazine.co.uk/?p=30755,magazine,it was transferred to an industrial railway in Eastern Siberia and used there until as late as 1957.,
+RS-038-020,name,Class FD,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0028.pdf,book of the day,"В 1931 г. Луганский завод построил первый мощный грузовой паровоз типа 1-5-1, которому присвоена серия ФД","In 1931 the Lugansk works built the first powerful freight locomotive of type 1-5-1, given the series FD"
+RS-038-020,kind,steam,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,Steam,
+RS-038-020,country,Soviet Union,,,https://lgz.ru/article/imya-sobstvennoe-fd,magazine,"Машин такой мощности к тому времени не было не только в СССР, но и в Европе",At that time there were no machines of such power not only in the USSR but in Europe
+RS-038-020,maker,"October Revolution Locomotive Factory, Luhansk",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,"October Revolution Locomotive Factory, Luhansk",
+RS-038-020,designer,Konstantin Nikolaevich Sushkin (led the project),,,https://lgz.ru/article/imya-sobstvennoe-fd,magazine,Руководил работами над проектом талантливый инженер Константин Николаевич Сушкин,The talented engineer Konstantin Nikolaevich Sushkin led the work on the project
+RS-038-020,first_built,1931,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0028.pdf,book of the day,"В 1931 г. Луганский завод построил первый мощный грузовой паровоз типа 1-5-1, которому присвоена серия ФД","In 1931 the Lugansk works built the first powerful freight locomotive of type 1-5-1, given the series FD"
+RS-038-020,last_built,1942,,,https://lgz.ru/article/imya-sobstvennoe-fd,magazine,Выпускали ФД до 1942 года,FDs were produced until 1942
+RS-038-020,number_built,"3,213 (whole class)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,"Between 1932 and 1942, 3,213 FD series locomotives were built.",
+RS-038-020,wheel_arrangement,2-10-2,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,2-10-2,
+RS-038-020,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,"1,524 mm (5 ft) or 1,520 mm (4 ft 11+27⁄32 in)",
+RS-038-020,length,15.974 m without tender; 28.519 m with tender,m,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,"15.974 m (52 ft 4+7⁄8 in) (w/o tender), 28.519 m (93 ft 6+3⁄4 in) (with tender)",
+RS-038-020,weight,engine only: 134.4 tonnes,tonnes,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,134.4 Tonnes,
+RS-038-020,weight,total with tender: 259.5 t,t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,259.5 t (255.4 long tons; 286.0 short tons),
+RS-038-020,power,3100 hp (one version),hp,,https://lgz.ru/article/imya-sobstvennoe-fd,magazine,Мощность локомотива одной из модификаций ФД составляла фантастические 3100 лошадиных сил,The power of one of the FD versions was a fantastic 3100 horsepower
+RS-038-020,pulling_force,287.9 kN tractive effort,kN,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,"287.9 kN (64,720 lbf)",
+RS-038-020,top_speed,maximum (as stated): 85 km/h,km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,85 km/h (53 mph),
+RS-038-020,fuel_or_current,coal; oil on some,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,"Coal, oil",
+RS-038-020,what_it_pulled,"heavy trains of coal, metal, raw materials and ore",,,https://9may.rzd.ru/dorogipobedy/sostav.php,railway company,"Эти паровозы водили тяжёлые составы с углём, металлом, сырьём и рудой.","These locomotives hauled heavy trains of coal, metal, raw materials and ore."
+RS-038-020,retired,1970-1992 as listed by Wikipedia,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_FD,Wikipedia,1970-1992,
+RS-038-020,survivors_today,"several, incl. FD21-3000 on a plinth near Novosibirsk-Glavny station (checked 2026-12-25)",,,https://lgz.ru/article/imya-sobstvennoe-fd,magazine,Неподалёку от станции Новосибирск-главный на постаменте гордо стоит ФД21 с юбилейным номером 3000,Near Novosibirsk-Glavny station FD21 with the jubilee number 3000 stands proudly on a plinth
+RS-038-020,survivors_today,FD-1979 at the Beijing Railway Museum,,,https://en.wikipedia.org/wiki/China_Railways_FD,Wikipedia,FD-1979 is preserved at the Beijing Railway Museum.,
+RS-038-021,name,Class IS,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,The IS series locomotives were manufactured between 1932 and 1942.,
+RS-038-021,kind,steam,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,Steam,
+RS-038-021,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,was a Soviet passenger steam locomotive type named after Joseph Stalin.,
+RS-038-021,maker,"October Revolution Locomotive Factory, Voroshilovgrad (Luhansk); first engine from Kolomna",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,"October Revolution Locomotive Factory, Voroshilovgrad (Luhansk)",
+RS-038-021,maker,first engine from Kolomna,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,"The first steam locomotive was released from the Kolomna factory on October 4, 1932.",
+RS-038-021,first_built,1932,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0028.pdf,book of the day,"В 1932 г. советские конструкторы и паровозостроители создали мощный быстроходный паровоз типа 1-4-2, которому присвоена серия ИС","In 1932 Soviet designers and builders created a powerful fast locomotive of type 1-4-2, given the series IS"
+RS-038-021,last_built,1942,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,The last one was built in 1942 during the Great Patriotic War against Nazi Germany.,
+RS-038-021,number_built,649 (whole class),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,"In total, 649 IS steam locomotives were constructed.",
+RS-038-021,wheel_arrangement,2-8-4,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,However the IS steam locomotive had a 2-8-4 wheel arrangement.,
+RS-038-021,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,"1,524 mm (5 ft)",
+RS-038-021,weight,engine only: 133 tonnes,tonnes,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,133 tonnes (131 long tons; 147 short tons),
+RS-038-021,pulling_force,233.5 kN tractive effort,kN,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,"233.5 kN (52,490 lbf)",
+RS-038-021,top_speed,maximum (as stated): 115 km/h,km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,115 km/h (71 mph),
+RS-038-021,top_speed,record: 155 km/h,km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,It was the Soviet steam locomotive-champion with maximum speed of 155 km/h (96 mph).,
+RS-038-021,what_it_pulled,trains on main lines with good track and fuel,,,https://9may.rzd.ru/dorogipobedy/sostav.php,railway company,Водил составы на главных магистралях с хорошим качеством путей и топлива.,It hauled trains on the principal main lines with good quality track and fuel.
+RS-038-021,retired,used until 1972,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,These locomotives were used until 1972.,
+RS-038-021,survivors_today,"one, IS20-578 (Wikipedia, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_IS,Wikipedia,The only preserved IS plinthed IS20-578 in,
+RS-038-022,name,Class SO,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,SO after Grigory (Sergo) Ordzhonikidze,
+RS-038-022,kind,steam,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0035.pdf,book of the day,Начиная с 1935 г. паровозы серии СО строили с установкой для полной конденсации отработавшего пара,Starting in 1935 locomotives of series SO were built with equipment for full condensation of exhaust steam
+RS-038-022,country,Soviet Union,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,List of Russian steam locomotive classes,
+RS-038-022,maker,"Kharkiv, Bryansk, Ulan-Ude, Krasnoyarsk and Voroshilovgrad works",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Kharkiv, Bryansk, Ulan-Ude, Krasnoyarsk, Voroshilovgrad",
+RS-038-022,first_built,1934,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0028.pdf,book of the day,С 1934 г. Харьковский паровозостроительный завод начал выпускать быстроходные грузовые паровозы типа 1-5-0,From 1934 the Kharkov locomotive works began turning out fast freight locomotives of type 1-5-0
+RS-038-022,last_built,1951,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1934–1951,
+RS-038-022,number_built,"2,523 (SO without the SO19 condensing version, all makers)",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2523,
+RS-038-022,number_built,"1,436 (SO19 condensing version)",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,1436,
+RS-038-022,wheel_arrangement,2-10-0,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2-10-0,
+RS-038-022,what_it_pulled,fast freight work; in the war mainly in the rear,,,https://9may.rzd.ru/dorogipobedy/sostav.php,railway company,Применялись в основном в тылу.,Used mainly in the rear.
+RS-038-022,survivors_today,"at least SO17-2286, listed by the Museum of Russian Railways (checked 2026-12-25)",,,https://rzd-museum.ru/expositions/exhibits,museum,Грузовой паровоз СО17-2286,Freight steam locomotive SO17-2286
+RS-038-023,name,Class AA20,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,The new locomotive received the letter designation AA (in honor of,
+RS-038-023,kind,steam,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,Steam,
+RS-038-023,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,constructed in the Soviet Union by Krupp and the Voroshilovgrad Locomotive Factory.,
+RS-038-023,maker,Krupp and Voroshilovgrad Locomotive Factory,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,constructed in the Soviet Union by Krupp and the Voroshilovgrad Locomotive Factory.,
+RS-038-023,designer,preliminary design by a group of young MIIT graduates,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,"a group of young engineers, graduates of MIIT, prepared a preliminary design of a steam locomotive.",
+RS-038-023,first_built,1934,,,https://www.techinsider.ru/technologies/1742501-8-samyh-moshchnyh-parovozov-v-istorii-i-devyatyi-rodom-iz-sssr/,magazine,Построенный в 1934 году на Ворошиловградском паровозостроительном заводе,Built in 1934 at the Voroshilovgrad locomotive works
+RS-038-023,number_built,1 (whole class),,,https://www.techinsider.ru/technologies/1742501-8-samyh-moshchnyh-parovozov-v-istorii-i-devyatyi-rodom-iz-sssr/,magazine,Построен 1 экземпляр.,1 example was built.
+RS-038-023,wheel_arrangement,4-14-4,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,4-14-4,
+RS-038-023,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,"1,524 mm (5 ft)",
+RS-038-023,length,"33,730 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,"33,730 mm (110.66 ft)",
+RS-038-023,weight,140 tons (not stated whether with tender),tons,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,The locomotive's weight was 140 tons.,
+RS-038-023,pulling_force,32 000 kgf tractive effort,kgf,,https://www.techinsider.ru/technologies/1742501-8-samyh-moshchnyh-parovozov-v-istorii-i-devyatyi-rodom-iz-sssr/,magazine,Сила тяги — 32 000 кгс,"Tractive effort: 32,000 kgf"
+RS-038-023,top_speed,maximum (as stated): 70 km/h,km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,70 km/h (43 mph),
+RS-038-023,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,Coal,
+RS-038-023,retired,scrapped 1960,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_AA20,Wikipedia,1960,
+RS-038-023,replaced_by,class FD preferred for production,,,https://www.techinsider.ru/technologies/1742501-8-samyh-moshchnyh-parovozov-v-istorii-i-devyatyi-rodom-iz-sssr/,magazine,"В серию он не пошел, уступив место более удачному проекту ФД","It did not go into series production, giving way to the more successful FD design"
+RS-038-024,name,Class 9P,,,https://kpi.ua/en/mem-locomotive,preserved railway,Maneuvering tank-locomotive 9P,
+RS-038-024,kind,steam,,,https://kpi.ua/en/mem-locomotive,preserved railway,Tank-locomotive 9P № 17485 made by Murom's Steam Locomotive Plant named after Dzerzhinsky in 1954.,
+RS-038-024,country,Soviet Union,,,https://kpi.ua/en/mem-locomotive,preserved railway,It was issued in the USSR in 1935-1957.,
+RS-038-024,maker,"Kolomna, Novocherkassk and Murom works",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,"Kolomna, Novocherkassk, Murom workshops",
+RS-038-024,first_built,1935,,,https://kpi.ua/en/mem-locomotive,preserved railway,It was issued in the USSR in 1935-1957.,
+RS-038-024,last_built,1957,,,https://kpi.ua/en/mem-locomotive,preserved railway,It was issued in the USSR in 1935-1957.,
+RS-038-024,number_built,"2,688 (class 9P; the later 9Pm, 500, is listed separately)",,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,2688,
+RS-038-024,wheel_arrangement,0-6-0,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,0-6-0,
+RS-038-024,weight,coupling (adhesive) weight: 45500-54000 kg,kg,,https://kpi.ua/en/mem-locomotive,preserved railway,"Coupling weight, kg - 45500-54000",
+RS-038-024,power,320 hp (as stated),hp,,https://kpi.ua/en/mem-locomotive,preserved railway,"Power, hp – 320",
+RS-038-024,top_speed,maximum (as stated): 35 km/h,km/h,,https://kpi.ua/en/mem-locomotive,preserved railway,"Maximum speed, km / h – 35",
+RS-038-024,survivors_today,at least No. 17485 shown on the Kyiv Polytechnic Institute (kpi.ua) page (checked 2026-12-25),,,https://kpi.ua/en/mem-locomotive,preserved railway,Tank-locomotive 9P № 17485 made by Murom's Steam Locomotive Plant named after Dzerzhinsky in 1954.,
+RS-038-025,name,Class 2-3-2K,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,The first locomotive was completed on 7 November 1937.,
+RS-038-025,kind,steam,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,Steam,
+RS-038-025,country,Soviet Union,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"Kolomna Works, Kolomna, Soviet Union",
+RS-038-025,railroad,October Railway,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"Both locomotives entered service on the October Railway, hauling fast and express passenger trains.",
+RS-038-025,maker,Kolomna Works,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"Kolomna Works, Kolomna, Soviet Union",
+RS-038-025,designer,L. Lebedyansky and M. Shchukin,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,L. Lebedyansky and M. Shchukin.,
+RS-038-025,first_built,1937,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,The first locomotive was completed on 7 November 1937.,
+RS-038-025,last_built,1938,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,1937–1938,
+RS-038-025,number_built,2 (whole class),,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,2,
+RS-038-025,wheel_arrangement,4-6-4,,,https://en.wikipedia.org/wiki/List_of_Russian_steam_locomotive_classes,Wikipedia,4-6-4,
+RS-038-025,track_gauge,"1,520 mm as printed",mm,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"1,520 mm (60 in)",
+RS-038-025,length,"15,364 mm (engine)",mm,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"15,364 mm (604.9 in)",
+RS-038-025,weight,service weight: 123.5 t (engine),t,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,123.5 t (121.5 long tons; 136.1 short tons),
+RS-038-025,power,"test: 3,070 hp at 149.2 km/h (1938, first engine)",hp,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"3,070 hp at 149.2 km/h.",
+RS-038-025,top_speed,design: 150 km/h,km/h,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,150 km/h (93 mph),
+RS-038-025,top_speed,record: 170 km/h (29 June 1938),km/h,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"On 29 June 1938, with a special four-car train, it set a Soviet steam record of 170 km/h between Likhoslavl and Kalinin.",
+RS-038-025,top_speed,service after the war: limited to 70 km/h,km/h,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,"Post-war, they were limited to 70 km/h.",
+RS-038-025,what_it_pulled,"Krasnaya Strela express, Leningrad-Moscow",,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,They operated the Krasnaya Strela (Red Arrow) express between Leningrad and Moscow,
+RS-038-025,known_faults,timetables written for slower engines raised fuel use by 10-12%,,,https://en.wikipedia.org/wiki/2-3-2K,Wikipedia,increasing fuel consumption by 10–12%.,
+RS-038-026,name,Class Ye-a and Ye-m (1944-1947 Lend-Lease Decapod),,,https://9may.rzd.ru/dorogipobedy/sostav.php,railway company,Строились в США по советским чертежам.,They were built in the USA to Soviet drawings.
+RS-038-026,kind,steam,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,Steam,
+RS-038-026,country,Soviet Union,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"no less than 2,047 Russian decapods were built for the Soviet Union between 1944 and 1947.",
+RS-038-026,railroad,"Soviet railways, rear and near the front",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"Эти паровозы работали как в тылу, так и на прифронтовых участках дорог.",These locomotives worked both in the rear and on sections of line near the front.
+RS-038-026,maker,ALCO and Baldwin,,,https://9may.rzd.ru/dorogipobedy/sostav.php,railway company,выпускался на заводах ALCO и Baldwin.,produced at the ALCO and Baldwin works.
+RS-038-026,first_built,1944,,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"Был выпущен паровозостроительным заводом Балдвин (Baldwin) в США, в 1944 году",It was turned out by the Baldwin locomotive works in the USA in 1944
+RS-038-026,last_built,1947,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"no less than 2,047 Russian decapods were built for the Soviet Union between 1944 and 1947.",
+RS-038-026,number_built,"2,047 (all makers: 1,622 Ye-a, 412 Ye-m, 13 Ye-mv)",,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"only 2,047 locomotives were built, of which 1,622 were of class Е, 412 were of class Ем, and 13 were of class Емв.",
+RS-038-026,number_built,"more than 2,000 supplied from the USA",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,из США было поставлено более 2000 паровозов этой серии.,more than 2000 locomotives of this series were supplied from the USA.
+RS-038-026,wheel_arrangement,2-10-0,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,2-10-0,
+RS-038-026,track_gauge,"1,524 mm (5ft)",mm,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"1,524mm (5ft) exactly",
+RS-038-026,weight,without tender: 100.4 t,t,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"без тендера 100,4 т",without tender 100.4 t
+RS-038-026,weight,with tender: 170 t,t,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,с тендером 170 т,with tender 170 t
+RS-038-026,power,maximum at the wheel rim: 2200 hp,hp,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,максимальная мощность на ободе колеса 2200 л.с.,maximum power at the wheel rim 2200 hp
+RS-038-026,power,"test: 1,920-1,950 hp",hp,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,"the locomotive could achieve 1,920–1,950hp (1,430–1,450kW),",
+RS-038-026,top_speed,design: 70 km/h,km/h,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,конструкционная скорость 70 км/ч,design speed 70 km/h
+RS-038-026,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/Russian_locomotive_class_Ye,Wikipedia,Coal,
+RS-038-026,survivors_today,"at least E 2201, shown by the Museum of Russian Railways (undated page, checked 2026-12-25)",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"Был выпущен паровозостроительным заводом Балдвин (Baldwin) в США, в 1944 году",It was turned out by the Baldwin locomotive works in the USA in 1944
+RS-038-027,name,Class L,,,https://qr.salm.ee/38/?lang=en,museum,"In 1947, the P32 class was renamed L after its chief designer, L. Lebedyanski, and got the nickname Lebedyanka.",
+RS-038-027,kind,steam,,,https://qr.salm.ee/38/?lang=en,museum,The steam locomotive L-1646 (Л-1646) was constructed at the Kolomna Locomotive Works in 1951,
+RS-038-027,country,Soviet Union,,,https://qr.salm.ee/38/?lang=en,museum,"In 1961, it was included in the strategic reserve of the Ministry of Transportation of the USSR",
+RS-038-027,maker,"Kolomna, Bryansk and Lugansk works",,,https://qr.salm.ee/38/?lang=en,museum,"From 1945 to 1955, a total of 4,200 locomotives of class L were produced at the Kolomna, Bryansk, and Lugansk Works.",
+RS-038-027,designer,L. Lebedyanski (chief designer),,,https://qr.salm.ee/38/?lang=en,museum,"In 1947, the P32 class was renamed L after its chief designer, L. Lebedyanski, and got the nickname Lebedyanka.",
+RS-038-027,first_built,1945,,,https://katalog.kurskonb.ru/fbd/rf/grudin/1/assets/common/downloads/page0028.pdf,book of the day,В 1945 г. Коломенский паровозостроительный завод выпустил магистральный грузовой паровоз серии Л,In 1945 the Kolomna locomotive works turned out the main-line freight locomotive of series L
+RS-038-027,last_built,1955,,,https://qr.salm.ee/38/?lang=en,museum,"From 1945 to 1955, a total of 4,200 locomotives of class L were produced at the Kolomna, Bryansk, and Lugansk Works.",
+RS-038-027,number_built,"4,200 (whole class, three makers)",,,https://qr.salm.ee/38/?lang=en,museum,"From 1945 to 1955, a total of 4,200 locomotives of class L were produced at the Kolomna, Bryansk, and Lugansk Works.",
+RS-038-027,number_built,"4,199 in another source",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_L,Wikipedia,"4,199",
+RS-038-027,wheel_arrangement,2-10-0,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_L,Wikipedia,2-10-0,
+RS-038-027,weight,"181 tonnes, working, with full tender",tonnes,,https://qr.salm.ee/38/?lang=en,museum,A functioning engine with a full tender weighed 181 tonnes.,
+RS-038-027,power,"maximum: 2,125 hp",hp,,https://qr.salm.ee/38/?lang=en,museum,"its maximum power was 2,125 hp and maximum speed 80 km/h.",
+RS-038-027,pulling_force,271.5 kN tractive effort,kN,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_L,Wikipedia,"271.5 kN (61,040 lbf)",
+RS-038-027,top_speed,maximum (as stated): 80 km/h,km/h,,https://qr.salm.ee/38/?lang=en,museum,"its maximum power was 2,125 hp and maximum speed 80 km/h.",
+RS-038-027,top_speed,maximum in another source: 85 km/h,km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_L,Wikipedia,85 km/h (53 mph),
+RS-038-027,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_L,Wikipedia,Coal,
+RS-038-027,what_it_pulled,"in Estonia: freight trains of up to 2,800 tonnes",,,https://qr.salm.ee/38/?lang=en,museum,"In Estonia, these locomotives could haul freight trains weighing up to 2,800 tonnes.",
+RS-038-027,retired,operated until 1975,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_L,Wikipedia,operated with the Soviet Railways until 1975.,
+RS-038-027,survivors_today,"over 300 in various states of repair (Wikipedia, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_L,Wikipedia,over 300 example of L class locomotives surviving in various states of repair.,
+RS-038-027,survivors_today,"L-1646 at the Railway Museum in Haapsalu, Estonia",,,https://qr.salm.ee/38/?lang=en,museum,"On May 8, 1998, the fully functioning locomotive was brought to Haapsalu to be exhibited at the Railway Museum.",
+RS-038-028,name,Class Gr,,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,С 1947 по 1956 год завод в Бабельсберге построил более 420 паровозов серии Гр — этот был 269-м.,From 1947 to 1956 the works in Babelsberg built more than 420 locomotives of series Gr; this was the 269th.
+RS-038-028,kind,steam,,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,"Паровоз Гр-269 завода им. Карла Маркса в Бабельсберге, 1950","Steam locomotive Gr-269 of the Karl Marx works in Babelsberg, 1950"
+RS-038-028,country,Soviet Union,,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,"Был доставлен из Грозного, с недостроенной Грозненской детской железной дороги","It was brought from Grozny, from the unfinished Grozny children's railway"
+RS-038-028,maker,"Karl Marx works, Babelsberg (Germany)",,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,"Паровоз Гр-269 завода им. Карла Маркса в Бабельсберге, 1950","Steam locomotive Gr-269 of the Karl Marx works in Babelsberg, 1950"
+RS-038-028,first_built,1947,,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,С 1947 по 1956 год завод в Бабельсберге построил более 420 паровозов серии Гр — этот был 269-м.,From 1947 to 1956 the works in Babelsberg built more than 420 locomotives of series Gr; this was the 269th.
+RS-038-028,last_built,1956,,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,С 1947 по 1956 год завод в Бабельсберге построил более 420 паровозов серии Гр — этот был 269-м.,From 1947 to 1956 the works in Babelsberg built more than 420 locomotives of series Gr; this was the 269th.
+RS-038-028,number_built,more than 420 (one maker),,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,С 1947 по 1956 год завод в Бабельсберге построил более 420 паровозов серии Гр — этот был 269-м.,From 1947 to 1956 the works in Babelsberg built more than 420 locomotives of series Gr; this was the 269th.
+RS-038-028,track_gauge,750 mm,mm,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"Их особенность в том, что они предназначены для так называемой узкой колеи шириной 750 мм.","Their special feature is that they are meant for the so-called narrow gauge, 750 mm wide."
+RS-038-028,known_faults,"too heavy for the museum's weak track, so seldom steamed there",,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,"Паровоз редко можно увидеть под парами, поскольку он слишком тяжел для хлипкого железнодорожного полотна",The locomotive is rarely seen in steam because it is too heavy for the flimsy track
+RS-038-028,survivors_today,"mostly used on children's railways; Gr-269 at the Pereslavl museum (undated guide, checked 2026-12-25)",,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,В основном Гр сейчас используются на детских железных дорогах,Gr engines are now mainly used on children's railways
+RS-038-029,name,Class P36,,,https://rzd-museum.ru/museum/news/eksponat-muzea-zeleznyh-dorog-rossii-poslednij-otecestvennyj-parovoz-p36-0251-vstrecaet-ubilej,museum,Свой 65-летний юбилей 27 августа 2021 года отметит паровоз П36-0251.,Locomotive P36-0251 will mark its 65th anniversary on 27 August 2021.
+RS-038-029,kind,steam,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,Steam,
+RS-038-029,country,Soviet Union,,,https://rzd-museum.ru/museum/news/eksponat-muzea-zeleznyh-dorog-rossii-poslednij-otecestvennyj-parovoz-p36-0251-vstrecaet-ubilej,museum,"Это последний пассажирский паровоз, выпущенный в СССР.",This is the last passenger steam locomotive produced in the USSR.
+RS-038-029,railroad,"Soviet railways, incl. the Oktyabrskaya",,,https://lgz.ru/article/on-byl-moguch-i-krasiv,magazine,"Паровозы новой серии в первую очередь поступали в эксплуатацию на Октябрьскую, Московско-Рязанскую","Locomotives of the new series went first into service on the Oktyabrskaya, Moscow-Ryazan"
+RS-038-029,maker,Kolomna Locomotive Works,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,Kolomna Locomotive Works,
+RS-038-029,designer,team led by L. S. Lebedyansky,,,https://lgz.ru/article/on-byl-moguch-i-krasiv,magazine,Проектирование велось под руководством классика локомотивостроения – Льва Сергеевича Лебедянского.,"Design was led by the classic of locomotive building, Lev Sergeevich Lebedyansky."
+RS-038-029,first_built,1950 (prototype P36-0001),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,"In March 1950 the prototype locomotive, P36-0001, was completed at Kolomna.",
+RS-038-029,first_built,ready by December 1949 in another source,,,https://lgz.ru/article/on-byl-moguch-i-krasiv,magazine,был готов к декабрю 1949 года.,was ready by December 1949.
+RS-038-029,last_built,1956,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,"1952, 1953–1956",
+RS-038-029,number_built,251 (whole class),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,251,
+RS-038-029,wheel_arrangement,4-8-4,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,4-8-4,
+RS-038-029,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,"1,524 mm (5 ft)",
+RS-038-029,length,16.661 m without tender,m,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,16.661 m (54 ft 8 in) (w/o tender),
+RS-038-029,top_speed,maximum (as stated): 125 km/h,km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,125 km/h (78 mph),
+RS-038-029,what_it_pulled,Krasnaya Strela and expresses to Vladivostok,,,https://lgz.ru/article/on-byl-moguch-i-krasiv,magazine,"Они, в частности, водили «Красную стрелу» и экспрессы во Владивосток.",Among others they hauled the Krasnaya Strela and expresses to Vladivostok.
+RS-038-029,retired,"1974, last on the Trans-Baikal Railway",,,https://lgz.ru/article/on-byl-moguch-i-krasiv,magazine,"Паровозы П36 тянули составы до 1974 года, их последним местом службы была Забайкальская железная дорога.",P36 locomotives hauled trains until 1974; their last place of service was the Trans-Baikal Railway.
+RS-038-029,replaced_by,electric and diesel-electric locomotives,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_P36,Wikipedia,steam power would be replaced by electric and diesel-electric locomotives,
+RS-038-029,why_replaced,February 1956 Party Congress decision to introduce electric and diesel locomotives widely,,,https://lgz.ru/article/on-byl-moguch-i-krasiv,magazine,В феврале 1956-го на XX съезде КПСС было принято решение о «широком внедрении электровозов и тепловозов»,In February 1956 the 20th Party Congress decided on the 'wide introduction of electric and diesel locomotives'
+RS-038-029,crew_opinion,"'I have never seen a better locomotive!' (driver Nikolai Aleksandrovich Oshats, October Railway, quoted in Literaturnaya Gazeta)",,,https://lgz.ru/article/on-byl-moguch-i-krasiv,magazine,Лучшего паровоза я не видал!,I have never seen a better locomotive!
+RS-038-029,survivors_today,"P36-0251 at the Museum of Russian Railways, Saint Petersburg (checked 2026-12-25)",,,https://rzd-museum.ru/museum/news/eksponat-muzea-zeleznyh-dorog-rossii-poslednij-otecestvennyj-parovoz-p36-0251-vstrecaet-ubilej,museum,Сейчас паровоз П36-0251 занимает почётное место в Музее железных дорог России.,Locomotive P36-0251 now holds a place of honour in the Museum of Russian Railways.
+RS-038-030,name,Class LV,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,the designation was later changed to class LV.,
+RS-038-030,kind,steam,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,Steam,
+RS-038-030,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,was a Soviet main freight steam locomotive type.,
+RS-038-030,maker,Voroshilovgrad (Luhansk) Locomotive Factory,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,Voroshilovgrad (Luhansk) Locomotive Factory,
+RS-038-030,first_built,1952,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"Between 1952 and 1956, 522 locomotives were built.",
+RS-038-030,last_built,1956,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"Between 1952 and 1956, 522 locomotives were built.",
+RS-038-030,number_built,522 (whole class),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"Between 1952 and 1956, 522 locomotives were built.",
+RS-038-030,wheel_arrangement,2-10-2,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,2-10-2,
+RS-038-030,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"1,524 mm (5 ft)",
+RS-038-030,length,14.789 m without tender; 24.710 m with 4-axle tender,m,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"14.789 m (48 ft 6 in) (w/o tender), 24.710 m (81 ft 1 in) (with 4-axle tender)",
+RS-038-030,weight,engine only: 123.4 t,t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,123.4 t (121.5 long tons; 136.0 short tons),
+RS-038-030,pulling_force,262.3 kN tractive effort,kN,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"262.3 kN (58,970 lbf)",
+RS-038-030,top_speed,maximum (as stated): 80 km/h,km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,80 km/h (50 mph),
+RS-038-030,fuel_or_current,"coal, oil",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"Coal, oil",
+RS-038-030,known_faults,"with the six-axle tender, too long to turn on turntables under 30 metres",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,which made it impossible to turn them at depots with turntables smaller than 30 metres (98 ft).,
+RS-038-030,replaced_by,diesel-electric and electric locomotives,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"Diesel-electric and electric locomotives were to supplant steam locomotives, on which construction would cease.",
+RS-038-030,survivors_today,"at least LV-0123, restored to working order in 2017 (Wikipedia, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_LV,Wikipedia,"LV-0123 — Sverdlovsk Region, Russia: restored to working order at Tikhoretsk in 2017",
+RS-038-031,name,Class Kp4,,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,"Паровоз Кп-4-300, 1954","Steam locomotive Kp-4-300, 1954"
+RS-038-031,kind,steam,,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,"Паровоз Кп-4-300, 1954","Steam locomotive Kp-4-300, 1954"
+RS-038-031,country,Soviet Union,,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"Первый делали в Польше по заказу СССР, второй в Германии.","The first was made in Poland to the order of the USSR, the second in Germany."
+RS-038-031,maker,"Dzerzhinsky works, Chrzanow (Poland)",,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,Произведен на заводе имени Дзержинского в Хржанове (Польша),Made at the Dzerzhinsky works in Chrzanow (Poland)
+RS-038-031,track_gauge,750 mm,mm,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"Их особенность в том, что они предназначены для так называемой узкой колеи шириной 750 мм.","Their special feature is that they are meant for the so-called narrow gauge, 750 mm wide."
+RS-038-031,wheel_arrangement,four driving axles (full arrangement not stated),,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"Маленькая паровая машина развивает мощность 180 л. с., крутя 4 пары ведущих колес.","The small steam engine develops 180 hp, turning 4 pairs of driving wheels."
+RS-038-031,length,just over 6 m (as stated),m,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"Его длина едва превышает 6 м, а сухой вес составляет всего 14 т.","Its length barely exceeds 6 m, and its dry weight is only 14 t."
+RS-038-031,weight,empty (dry): 14 t,t,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"Его длина едва превышает 6 м, а сухой вес составляет всего 14 т.","Its length barely exceeds 6 m, and its dry weight is only 14 t."
+RS-038-031,power,180 hp (as stated),hp,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"Маленькая паровая машина развивает мощность 180 л. с., крутя 4 пары ведущих колес.","The small steam engine develops 180 hp, turning 4 pairs of driving wheels."
+RS-038-031,top_speed,maximum (as stated): 35 km/h,km/h,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,Максимальная скорость составляет смешные 35 км/ч.,The maximum speed is a laughable 35 km/h.
+RS-038-031,fuel_or_current,wood,,,https://www.techinsider.ru/vehicles/1608283-samym-malenkim-raritetnym-parovozam-rossii-uje-70-let-i-oni-vse-eshche-na-hodu-no-eto-ne-samoe-udivitelnoe/,magazine,"А еще это одни из немногих паровозов, работающих на дровах.",And they are among the few steam locomotives that run on wood.
+RS-038-031,survivors_today,"at least Kp-4-300 (1954) in the Pereslavl museum guide (undated guide, checked 2026-12-25)",,,https://fondpotanin.ru/upload/literatura/MusGuide_Pereslavski_block.indd.pdf,museum,"Паровоз Кп-4-300, 1954","Steam locomotive Kp-4-300, 1954"
