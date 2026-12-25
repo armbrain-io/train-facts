@@ -1,0 +1,38 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-129-001,Japan,JR West,1988,repairs,"maintenance costs, whole company",87.9,Japanese yen (billions),year,"Maintenance costs of the railway company alone for the year ended March 1988, in billions of yen."
+COST-129-002,Japan,JR West,1988,taxes,"taxes, whole company",9.1,Japanese yen (billions),year,"Taxes counted as operating expenses of the railway company alone for the year ended March 1988, in billions of yen."
+COST-129-003,Japan,JR West,1995,repairs,"maintenance costs, whole company",124.8,Japanese yen (billions),year,"Maintenance costs of the railway company alone for the year ended March 1995, in billions of yen. The page notes that the Hanshin-Awaji (Kobe) earthquake struck in January 1995."
+COST-129-004,Japan,JR West,1995,taxes,"taxes, whole company",20.6,Japanese yen (billions),year,"Taxes counted as operating expenses of the railway company alone for the year ended March 1995, in billions of yen."
+COST-129-005,Japan,JR West,2000,repairs,"maintenance costs, whole company",112.3,Japanese yen (billions),year,"Maintenance costs of the railway company alone for the year ended March 2000, in billions of yen."
+COST-129-006,Japan,JR West,2000,taxes,"taxes, whole company",31.0,Japanese yen (billions),year,"Taxes counted as operating expenses of the railway company alone for the year ended March 2000, in billions of yen. The rules for what is counted changed in 1999 and 2005, so years are not fully alike."
+COST-129-007,Japan,JR West,2005,repairs,"maintenance costs, whole company",127.1,Japanese yen (billions),year,"Maintenance costs of the railway company alone for the year ended March 2005, in billions of yen."
+COST-129-008,Japan,JR West,2005,taxes,"taxes, whole company",29.7,Japanese yen (billions),year,"Taxes counted as operating expenses of the railway company alone for the year ended March 2005, in billions of yen. The rules for what is counted changed in 1999 and 2005, so years are not fully alike."
+COST-129-009,Japan,,1960,everyday price,"polished rice, sold outside the ration",98.70,Japanese yen,kg,Tokyo shop price in January 1960; the table prints a price for each month. It rose to 102.00 yen in July and August and was 95.20 yen in December.
+COST-129-010,Japan,,1960,everyday price,"polished rice, basic ration",87.00,Japanese yen,kg,Tokyo shop price in January 1960; the table prints a price for each month. The ration price is the same in all twelve months.
+COST-129-011,Japan,,1960,everyday price,"polished barley, medium grade",60.90,Japanese yen,kg,Tokyo shop price in January 1960; the table prints a price for each month.
+COST-129-012,Japan,,1960,everyday price,"wheat flour, white, medium grade",54.60,Japanese yen,kg,Tokyo shop price in January 1960; the table prints a price for each month.
+COST-129-013,Japan,,1960,everyday price,"bread, white, medium quality",28.60,Japanese yen,other: 400 g,Tokyo shop price in January 1960; the table prints a price for each month. It was 34.20 yen in August.
+COST-129-014,Japan,,1960,everyday price,"mackerel, whole",43.30,Japanese yen,other: 400 g,Tokyo shop price in January 1960; the table prints a price for each month. It was 25.00 yen in March and 55.10 yen in November.
+COST-129-015,Japan,,1960,everyday price,"electricity for homes, used power",10.50,Japanese yen,other: kilowatt-hour,Tokyo shop price in January 1960; the table prints a price for each month. This is on top of a basic charge of 99.00 yen for a 5 ampere contract. The rate is the one for early payment.
+COST-129-016,Japan,,1960,everyday price,"charcoal, black, high grade, in a bag",568.00,Japanese yen,other: bag of 15 kg,Tokyo shop price in January 1960; the table prints a price for each month. It was 554.00 yen in June and 626.00 yen in December.
+COST-129-017,Japan,,1960,everyday price,"briquettes with holes, 14 in a bag",281.00,Japanese yen,other: bag of 14 pieces,Tokyo shop price in January 1960; the table prints a price for each month.
+COST-129-018,Japan,,1960,everyday price,"firewood, hard wood, medium grade",67.60,Japanese yen,other: bundle,Tokyo shop price in January 1960; the table prints a price for each month.
+COST-129-019,Japan,,1960,everyday price,"lump coal for general use, in a bag",574.00,Japanese yen,other: bag of 50 kg,"Tokyo shop price in January 1960; the table prints a price for each month. This is household coal, not locomotive coal."
+COST-129-020,Japan,,1960,everyday price,"public bath, adult",16.00,Japanese yen,other: visit,Tokyo shop price in January 1960; the table prints a price for each month. It went up to 17.00 yen in July.
+COST-129-021,Japan,,1980,everyday price,"rice, high quality","4,427",Japanese yen,other: 10 kg,"Average shop price for 1980 in the 23 wards of Tokyo, in yen."
+COST-129-022,Japan,,1980,everyday price,"bread, ordinary",316,Japanese yen,kg,"Average shop price for 1980 in the 23 wards of Tokyo, in yen."
+COST-129-023,Japan,,1980,everyday price,wheat flour,175,Japanese yen,kg,"Average shop price for 1980 in the 23 wards of Tokyo, in yen."
+COST-129-024,Japan,,1980,everyday price,"mackerel, whole",51,Japanese yen,other: 100 g,"Average shop price for 1980 in the 23 wards of Tokyo, in yen."
+COST-129-025,Japan,,1980,everyday price,"sardine, whole",37,Japanese yen,other: 100 g,"Average shop price for 1980 in the 23 wards of Tokyo, in yen."
+COST-129-026,Japan,,1980,everyday price,"carpenter, one day of house repair work","12,300",Japanese yen,day,"Average charge in 1980 for one carpenter for a day of house repairs in the 23 wards of Tokyo. This is what the customer pays, not railway pay."
+COST-129-027,Japan,,1980,everyday price,"water for homes, basic charge",410,Japanese yen,month,"Basic water charge for a home in the 23 wards of Tokyo in 1980, covering up to 10 cubic meters a month."
+COST-129-028,Japan,,1980,everyday price,"lump coal, in a paper bag","1,172",Japanese yen,other: bag of 20 kg,"Average shop price for 1980 in the 23 wards of Tokyo, in yen. This is household coal, not locomotive coal."
+COST-129-029,Japan,,1980,everyday price,"briquette, 14 in a bag","1,630",Japanese yen,other: bag of 14 pieces,"Average shop price for 1980 in the 23 wards of Tokyo, in yen."
+COST-129-030,Japan,,1980,everyday price,"kerosene, delivered","1,543",Japanese yen,other: 18 liters,"Average shop price for 1980 in the 23 wards of Tokyo, in yen. It was 1,339 yen in January and 1,606 yen in June."
+COST-129-031,Japan,,1980,everyday price,"public bath, adult",189,Japanese yen,other: visit,Average charge in the 23 wards of Tokyo in 1980. It was 180 yen to May and 195 yen from June.
+COST-129-032,Japan,,1980,everyday price,"taxi, first fare, medium car",380,Japanese yen,other: basic fare,"First fare of a medium taxi in the 23 wards of Tokyo in 1980, the same all year. The page does not print the distance it covers."
+COST-129-033,Japan,,1991,everyday price,"rice, high quality","5,373",Japanese yen,other: 10 kg,"Average shop price for 1991 in the 23 wards of Tokyo, in yen. The average for 1990 was 5,364 yen."
+COST-129-034,Japan,,1991,everyday price,"bread, ordinary",396,Japanese yen,kg,"Average shop price for 1991 in the 23 wards of Tokyo, in yen. The average for 1990 was 386 yen."
+COST-129-035,Japan,,1991,everyday price,wheat flour,202,Japanese yen,kg,"Average shop price for 1991 in the 23 wards of Tokyo, in yen."
+COST-129-036,Japan,,1991,everyday price,"sardines, whole",75,Japanese yen,other: 100 g,"Average shop price for 1991 in the 23 wards of Tokyo, in yen."
+COST-129-037,Japan,,1991,everyday price,"taxi, first fare, medium car",540,Japanese yen,other: basic fare,First fare of a medium taxi in the 23 wards of Tokyo in 1991. The average for 1990 was 515 yen. The page does not print the distance it covers.

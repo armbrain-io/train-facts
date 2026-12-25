@@ -1,0 +1,8 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-129-001,Japan,Tokyo Metropolitan trams,1960,"tram, single ride",,,,13.00,Japanese yen,other: ride,"Fare on the Tokyo city trams, the same in every month of 1960."
+FARE-129-002,Japan,,1980,"streetcar, flat fare",,,,90,Japanese yen,other: ride,"Flat fare for one streetcar ride in Tokyo, the same all through 1980. The page names no tram operator."
+FARE-129-003,Japan,,1980,"private railway, ordinary ticket, one section",,,,80,Japanese yen,other: section,"Ordinary fare for one section on a private railway in Tokyo, the same all through 1980. The page names no railway and does not print the length of a section."
+FARE-129-004,Japan,Tokyo Metropolitan trams,1990,"streetcar, flat fare",,,,140,Japanese yen,other: ride,Average flat fare for one ride on the Tokyo city trams in 1990.
+FARE-129-005,Japan,Teito Rapid Transit Authority (subway),1990,"subway, ordinary ticket, one section",,,,123,Japanese yen,other: section,Average ordinary fare for one section on the Teito subway in 1990. The 1991 average was 140 yen. The table lists it under private railway fares and does not print the length of a section.
+FARE-129-006,Japan,Tokyo Metropolitan trams,1991,"streetcar, flat fare",,,,140,Japanese yen,other: ride,Average flat fare for one ride on the Tokyo city trams in 1991.
+FARE-129-007,Japan,Teito Rapid Transit Authority (subway),1991,"subway, ordinary ticket, one section",,,,140,Japanese yen,other: section,Average ordinary fare for one section on the Teito subway in 1991. The 1990 average was 123 yen. The table lists it under private railway fares and does not print the length of a section.
