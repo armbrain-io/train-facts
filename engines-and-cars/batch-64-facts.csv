@@ -1,10 +1,10 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 RS-064-001,name,"Anatolian Railway (CFOA) two-axle low-side wagon with brake, 1910",,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,zweiachsiger Niederbordwagen mit Bremse,two-axle low-side wagon with brake
 RS-064-001,kind,freight car,,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,zweiachsiger Niederbordwagen mit Bremse,two-axle low-side wagon with brake
-RS-064-001,country,Ottoman Empire (now Turkey),,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,Société du Chemin de fer Ottoman d'Anatolie (CFOA) / Anatolische Eisenbahngesellschaft.,Ottoman Anatolian Railway Company
+RS-064-001,country,Ottoman Empire (now Turkey),,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,Société du Chemin de fer Ottoman d'Anatolie (CFOA),Ottoman Anatolian Railway Company
 RS-064-001,railroad,"Anatolian Railway (CFOA), for the Baghdad Railway",,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,Bahnstrecke: Bagdadbahn,Railway line: Baghdad Railway
 RS-064-001,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz,,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,Company for the manufacture of railway material at Görlitz
-RS-064-001,first_built,1910,,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,Hergestellt wann 1910,Made when: 1910
+RS-064-001,first_built,1910 (date of the works photograph),,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,Hergestellt wann 1910,Made when: 1910
 RS-064-001,wheel_arrangement,four-wheel (two axles),,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,zweiachsiger Niederbordwagen mit Bremse,two-axle low-side wagon with brake
 RS-064-001,track_gauge,1435 mm,mm,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,Spurweite: 1435 mm,Gauge: 1435 mm
 RS-064-001,weight,7570 kg own weight (empty),kg,1910,https://sachsen.museum-digital.de/pdf/object/13434.pdf?lang=de,museum,Eigengewicht: 7570 kg,Own weight: 7570 kg
@@ -13,53 +13,53 @@ RS-064-002,kind,freight car,,1938,https://sachsen.museum-digital.de/pdf/object/1
 RS-064-002,country,Iran,,1938,https://sachsen.museum-digital.de/pdf/object/14147.pdf?lang=de,museum,Auf dem Werksfoto ist ein zweiachsiger gedeckter Güterwagen für Iran in Längsansicht abgebildet.,The works photo shows a two-axle covered goods wagon for Iran in side view.
 RS-064-002,railroad,Iranian State Railways (Chemins de Fer de l'Etat Iran),,1938,https://sachsen.museum-digital.de/pdf/object/14149.pdf?lang=de,museum,Ferrostaal Bender Shapour 70049/ III 16 Chemins de Fer de l` Etat Jran,Ferrostaal Bandar Shapur 70049/ III 16 Iranian State Railways
 RS-064-002,maker,"WUMAG (ordered through Ferrostaal AG, Essen)",,1938,https://sachsen.museum-digital.de/pdf/object/14147.pdf?lang=de,museum,undeutlich erkennbares Herstellerschild der WUMAG,indistinct WUMAG maker's plate
-RS-064-002,first_built,1938,,1938,https://sachsen.museum-digital.de/pdf/object/14147.pdf?lang=de,museum,"Fotografie: zweiachsiger gedeckter Güterwagen für Iran (Längsansicht, Spurweite: 1435 mm), 1938.","Photograph: two-axle covered goods wagon for Iran (side view, gauge: 1435 mm), 1938."
+RS-064-002,first_built,1938 (date of the works photograph),,1938,https://sachsen.museum-digital.de/pdf/object/14147.pdf?lang=de,museum,"Fotografie: zweiachsiger gedeckter Güterwagen für Iran (Längsansicht, Spurweite: 1435 mm), 1938.","Photograph: two-axle covered goods wagon for Iran (side view, gauge: 1435 mm), 1938."
 RS-064-002,wheel_arrangement,four-wheel (two axles),,1938,https://sachsen.museum-digital.de/pdf/object/14147.pdf?lang=de,museum,Auf dem Werksfoto ist ein zweiachsiger gedeckter Güterwagen für Iran in Längsansicht abgebildet.,The works photo shows a two-axle covered goods wagon for Iran in side view.
 RS-064-002,track_gauge,1435 mm,mm,1938,https://sachsen.museum-digital.de/pdf/object/14147.pdf?lang=de,museum,Spurweite: 1435 mm (Normalspur),Gauge: 1435 mm (standard gauge)
 RS-064-003,name,"TCDD refrigerator wagon, 1938",,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,Wagenzug der zwölf für die Türkei produzierten Kühlwagen,Train of the twelve refrigerator wagons produced for Turkey
 RS-064-003,kind,freight car,,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,Kühlwagen mit vollständiger Beschriftung (Schrägansicht),Refrigerator wagons with complete lettering (three-quarter view)
 RS-064-003,country,Turkey,,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,Wagenzug der zwölf für die Türkei produzierten Kühlwagen,Train of the twelve refrigerator wagons produced for Turkey
 RS-064-003,railroad,Turkish State Railways (TCDD),,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,Auftraggeber war die Türkische Staatsbahn,The customer was the Turkish State Railways
-RS-064-003,first_built,1938,,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,"Beschriftung (Schrägansicht), 1938.","Lettering (three-quarter view), 1938."
+RS-064-003,first_built,1938 (date of the works photograph),,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,"Beschriftung (Schrägansicht), 1938.","Lettering (three-quarter view), 1938."
 RS-064-003,number_built,12 for Turkey,,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,Wagenzug der zwölf für die Türkei produzierten Kühlwagen,Train of the twelve refrigerator wagons produced for Turkey
 RS-064-003,track_gauge,standard gauge,,1938,https://sachsen.museum-digital.de/pdf/object/14164.pdf?lang=de,museum,Normalspur,standard gauge
-RS-064-004,name,Iraq State Railway bogie covered goods wagon (metre gauge),,1938,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Bogie Covered Goods Wagon - Section Thro Joint,
-RS-064-004,kind,freight car,,1938,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Goods Van,
-RS-064-004,country,Iraq,,1938,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Iraq State Railway,
-RS-064-004,railroad,Iraq State Railway,,1938,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Iraq State Railway,
-RS-064-004,maker,Metropolitan Cammell Carriage & Wagon Company Limited,,1938,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Metropolitan Cammell Carriage & Wagon Company Limited,
-RS-064-004,wheel_arrangement,bogie,,1938,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Bogie Covered Goods Wagon - Section Thro Joint,
-RS-064-004,track_gauge,1 metre,m,1938,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,1 Metre,
+RS-064-004,name,Iraq State Railway bogie covered goods wagon (metre gauge),,,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Bogie Covered Goods Wagon - Section Thro Joint,
+RS-064-004,kind,freight car,,,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Goods Van,
+RS-064-004,country,Iraq,,,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Iraq State Railway,
+RS-064-004,railroad,Iraq State Railway,,,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Iraq State Railway,
+RS-064-004,maker,Metropolitan Cammell Carriage & Wagon Company Limited (named on the drawings),,,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Metropolitan Cammell Carriage & Wagon Company Limited,
+RS-064-004,wheel_arrangement,bogie,,,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,Bogie Covered Goods Wagon - Section Thro Joint,
+RS-064-004,track_gauge,1 metre,m,,https://hmrs.org.uk/hmrs-102020-bogie-covered-goods-wagon-section-thro-joint.html,museum,1 Metre,
 RS-064-005,name,Syrian Railways cement wagon (Uacs),,1978,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cement wagon (Uacs) Poland 24.5 50 14.04 3.1 4.334 1978,
 RS-064-005,kind,freight car,,1978,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cement wagon (Uacs) Poland 24.5 50 14.04 3.1 4.334 1978,
 RS-064-005,country,Syria,,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
-RS-064-005,railroad,Syrian Railways (CFS),,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
+RS-064-005,railroad,"Syrian Railways (General Establishment of Syrian Railways, GESR)",,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,
 RS-064-005,first_built,1978 (year of manufacture in the table),,1978,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cement wagon (Uacs) Poland 24.5 50 14.04 3.1 4.334 1978,
 RS-064-005,length,14.04 m (maximum),m,1978,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cement wagon (Uacs) Poland 24.5 50 14.04 3.1 4.334 1978,
-RS-064-005,weight,24.5 t empty; 'loaded car weight' 50 t,t,1978,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cement wagon (Uacs) Poland 24.5 50 14.04 3.1 4.334 1978,
+RS-064-005,weight,24.5 t empty,t,1978,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cement wagon (Uacs) Poland 24.5 50 14.04 3.1 4.334 1978,
 RS-064-005,what_it_pulled,cement,,1978,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cement wagon (Uacs) Poland 24.5 50 14.04 3.1 4.334 1978,
 RS-064-006,name,Syrian Railways phosphate wagon (Talls),,1992,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Phosphate wagon (Talls) Bulgaria 28 45 14.42 3.1 4.26 1992,
 RS-064-006,kind,freight car,,1992,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Phosphate wagon (Talls) Bulgaria 28 45 14.42 3.1 4.26 1992,
 RS-064-006,country,Syria,,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
-RS-064-006,railroad,Syrian Railways (CFS),,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
+RS-064-006,railroad,"Syrian Railways (General Establishment of Syrian Railways, GESR)",,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,
 RS-064-006,first_built,1992 (year of manufacture in the table),,1992,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Phosphate wagon (Talls) Bulgaria 28 45 14.42 3.1 4.26 1992,
 RS-064-006,length,14.42 m (maximum),m,1992,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Phosphate wagon (Talls) Bulgaria 28 45 14.42 3.1 4.26 1992,
-RS-064-006,weight,28 t empty; 'loaded car weight' 45 t,t,1992,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Phosphate wagon (Talls) Bulgaria 28 45 14.42 3.1 4.26 1992,
+RS-064-006,weight,28 t empty,t,1992,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Phosphate wagon (Talls) Bulgaria 28 45 14.42 3.1 4.26 1992,
 RS-064-006,what_it_pulled,phosphate,,1992,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Phosphate wagon (Talls) Bulgaria 28 45 14.42 3.1 4.26 1992,
 RS-064-007,name,Syrian Railways tank wagon (Zaes),,1994,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Tank wagon (Zaes) Iran 23 58 13.2 － 4.27 1994,
 RS-064-007,kind,freight car,,1994,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Tank wagon (Zaes) Iran 23 58 13.2 － 4.27 1994,
 RS-064-007,country,Syria,,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
-RS-064-007,railroad,Syrian Railways (CFS),,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
+RS-064-007,railroad,"Syrian Railways (General Establishment of Syrian Railways, GESR)",,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,
 RS-064-007,first_built,1994 (year of manufacture in the table),,1994,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Tank wagon (Zaes) Iran 23 58 13.2 － 4.27 1994,
 RS-064-007,length,13.2 m (maximum),m,1994,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Tank wagon (Zaes) Iran 23 58 13.2 － 4.27 1994,
-RS-064-007,weight,23 t empty; 'loaded car weight' 58 t,t,1994,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Tank wagon (Zaes) Iran 23 58 13.2 － 4.27 1994,
+RS-064-007,weight,23 t empty,t,1994,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Tank wagon (Zaes) Iran 23 58 13.2 － 4.27 1994,
 RS-064-008,name,Syrian Railways cereal wagon (Tagpps),,1999,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cereal wagon (Tagpps) Iran 22 58 15.44 3.06 4.265 1999,
 RS-064-008,kind,freight car,,1999,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cereal wagon (Tagpps) Iran 22 58 15.44 3.06 4.265 1999,
 RS-064-008,country,Syria,,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
-RS-064-008,railroad,Syrian Railways (CFS),,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,The Master Plan Study on the Development of Syrian Railways,
+RS-064-008,railroad,"Syrian Railways (General Establishment of Syrian Railways, GESR)",,,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,
 RS-064-008,first_built,1999 (year of manufacture in the table),,1999,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cereal wagon (Tagpps) Iran 22 58 15.44 3.06 4.265 1999,
 RS-064-008,length,15.44 m (maximum),m,1999,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cereal wagon (Tagpps) Iran 22 58 15.44 3.06 4.265 1999,
-RS-064-008,weight,22 t empty; 'loaded car weight' 58 t,t,1999,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cereal wagon (Tagpps) Iran 22 58 15.44 3.06 4.265 1999,
+RS-064-008,weight,22 t empty,t,1999,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cereal wagon (Tagpps) Iran 22 58 15.44 3.06 4.265 1999,
 RS-064-008,what_it_pulled,cereals,,1999,https://openjicareport.jica.go.jp/pdf/11661584_03.pdf,other site,Cereal wagon (Tagpps) Iran 22 58 15.44 3.06 4.265 1999,
 RS-064-009,name,Saudi Railway Company (SAR) phosphate wagon,,2010,https://www.zawya.com/en/business/saudi-arabia-first-wagons-for-mineral-railway-arrive-from-china-b5mhbc8s,magazine,524 wagons will be utilized for the transfer of phosphates.,
 RS-064-009,kind,freight car,,2010,https://www.zawya.com/en/business/saudi-arabia-first-wagons-for-mineral-railway-arrive-from-china-b5mhbc8s,magazine,524 wagons will be utilized for the transfer of phosphates.,
@@ -77,23 +77,24 @@ RS-064-010,maker,"Greenbrier, Wagony Swidnica, Poland",,2015,https://prnewswire.
 RS-064-010,number_built,"about 1,200 ordered, three types together",,2015,https://prnewswire.com/news-releases/greenbrier-announces-order-from-saudi-railway-company-for-1200-railcars-300155425.html,maker,"approximately 1,200 railroad tank cars",
 RS-064-010,number_built,"1,185 delivered, three types together (reported June 2018)",,2018,https://www.railwaygazette.com/traction-and-rolling-stock/wagons-delivered-from-poland-to-saudi-arabia/46717.article,magazine,a total of 1 185 wagons of three types,
 RS-064-010,length,14.35 m,m,2018,https://www.railwaygazette.com/traction-and-rolling-stock/wagons-delivered-from-poland-to-saudi-arabia/46717.article,magazine,14·35 m long,
-RS-064-010,weight,30 tonnes (as moved by road on delivery),t,2018,https://www.railwaygazette.com/traction-and-rolling-stock/wagons-delivered-from-poland-to-saudi-arabia/46717.article,magazine,weigh 30 tonnes,
+RS-064-010,weight,"30 tonnes (as printed, empty or loaded not stated)",t,2018,https://www.railwaygazette.com/traction-and-rolling-stock/wagons-delivered-from-poland-to-saudi-arabia/46717.article,magazine,weigh 30 tonnes,
 RS-064-010,what_it_pulled,molten sulphur and phosphoric acid,,2015,https://prnewswire.com/news-releases/greenbrier-announces-order-from-saudi-railway-company-for-1200-railcars-300155425.html,maker,"molten sulfur and phosphoric acid, products that are used in a range of industrial activities.",
 RS-064-011,name,Saudi Railways Organization hopper car (FreightCar America),,2013,https://www.old.railwayage.com/?p=6728,magazine,"cement, cereal, limestone, and ballast hoppers.",
 RS-064-011,kind,freight car,,2013,https://www.old.railwayage.com/?p=6728,magazine,"cement, cereal, limestone, and ballast hoppers.",
-RS-064-011,country,Saudi Arabia,,2013,https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,magazine,training opportunities in maintenance and operation for Saudi engineers and technicians,
-RS-064-011,railroad,Saudi Railways Organization (SRO),,2013,https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,magazine,a $67 million contract with Freight Car America Inc. USA.,
-RS-064-011,maker,FreightCar America,,2013,https://www.old.railwayage.com/?p=6728,magazine,Chicago-based FreightCar America,
-RS-064-011,price_new,$67 million for the order,USD,2013,https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,magazine,a $67 million contract with Freight Car America Inc. USA.,
+RS-064-011,country,Saudi Arabia,,2013,https://www.old.railwayage.com/?p=6728,magazine,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",
+RS-064-011,railroad,Saudi Railways Organization (SRO),,2013,https://www.old.railwayage.com/?p=6728,magazine,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",
+RS-064-011,maker,FreightCar America,,2013,https://www.old.railwayage.com/?p=6728,magazine,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",
+RS-064-011,price_new,$67 million for the order,USD,2013,https://www.old.railwayage.com/?p=6728,magazine,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",
 RS-064-011,capacity,100 tons,tons,2013,https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,magazine,capacity of each wagon is 100 tons.,
-RS-064-011,what_it_pulled,"cement, cereals, limestone and ballast",,2013,https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,magazine,"transportation of cement, cereals, limestone and ballast.",
-RS-064-012,name,Etihad Rail covered sulphur wagon (CSR),,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur.,
-RS-064-012,kind,freight car,,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur.,
+RS-064-011,what_it_pulled,"cement, cereals, limestone and ballast",,2013,https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,magazine,"to supply the SRO with 500 wagons for transportation of cement, cereals, limestone and ballast.",
+RS-064-011,number_built,"500 ordered, all hopper kinds together",,2013,https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,magazine,"to supply the SRO with 500 wagons for transportation of cement, cereals, limestone and ballast.",
+RS-064-012,name,Etihad Rail covered sulphur wagon (CSR),,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur,
+RS-064-012,kind,freight car,,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur,
 RS-064-012,country,United Arab Emirates,,2011,https://www.railwaygazette.com/freight/etihad-rail-orders-csr-sulphur-wagons/36261.article,magazine,will be used to carry granulated sulphur from Shah and Habshan,
 RS-064-012,railroad,Etihad Rail,,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,China's CSR Corporation Limited to supply 240 covered wagons for Stage One of railway network,
 RS-064-012,maker,CSR Corporation Limited (China),,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,China's CSR Corporation Limited to supply 240 covered wagons for Stage One of railway network,
-RS-064-012,number_built,240 ordered,,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur.,
-RS-064-012,what_it_pulled,granulated sulphur,,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur.,
+RS-064-012,number_built,240 ordered,,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur,
+RS-064-012,what_it_pulled,granulated sulphur,,2011,https://www.zawya.com/en/press-release/etihad-rail-awards-contract-for-railway-wagons-ge1ndjqj,railway company,to supply 240 covered wagons for the carriage of granulated sulphur,
 RS-064-013,name,Uralvagonzavod Type 12-581-01 open wagon,,2016,https://railwaygazette.com/freight/uralvagonzavod-wagons-for-iran/42055.article,magazine,has completed a Type 12-581-01 open wagon custom-designed for export to Iran,
 RS-064-013,kind,freight car,,2016,https://railwaygazette.com/freight/uralvagonzavod-wagons-for-iran/42055.article,magazine,has completed a Type 12-581-01 open wagon custom-designed for export to Iran,
 RS-064-013,country,Iran,,2016,https://railwaygazette.com/freight/uralvagonzavod-wagons-for-iran/42055.article,magazine,has completed a Type 12-581-01 open wagon custom-designed for export to Iran,
@@ -116,8 +117,9 @@ RS-064-014,top_speed,maximum: 120 km/h (maker's catalogue),km/h,,https://pdf.dir
 RS-064-014,capacity,109.5 tons on D-class track (2018 report),tons,2018,https://railturkey.org/2018/01/15/tudemsas-new-wagon-on-european-rails/,magazine,can carry 109.5 tons on D-class railway,
 RS-064-014,capacity,109 tons (maker's catalogue),tons,,https://pdf.directindustry.com/pdf/tuerasas/freight-wagons/4614429-1120022.html,maker,loading capacity of 109 tons,
 RS-064-014,what_it_pulled,containers,,2018,https://railturkey.org/2018/01/15/tudemsas-new-wagon-on-european-rails/,magazine,2×45’ containers,
+RS-064-014,maker,TÜDEMSAŞ,,2018,https://railturkey.org/2018/01/15/tudemsas-new-wagon-on-european-rails/,magazine,The 90’ Sggmrs type container wagon produced by Tudemsas has crossed Turkish border for the first time.,
 RS-064-015,name,Tüdemsaş Talns ore hopper wagon,,2016,https://railturkey.org/2016/03/22/tudemsas-unveils-another-freight-wagon,magazine,Talns type hopper wagon is the last one to unveil.,
-RS-064-015,kind,freight car,,2016,https://railturkey.org/2016/03/22/tudemsas-unveils-another-freight-wagon,magazine,the subsidiary of TCDD producing freight wagons.,
+RS-064-015,kind,freight car,,2016,https://railturkey.org/2016/03/22/tudemsas-unveils-another-freight-wagon,magazine,has started tests of Talns type hopper wagon.,
 RS-064-015,country,Turkey,,2016,https://railturkey.org/2016/03/22/tudemsas-unveils-another-freight-wagon,magazine,Tudemsas is planning to produce 300 wagons for TCDD within 2 years.,
 RS-064-015,railroad,Turkish State Railways (TCDD),,2016,https://railturkey.org/2016/03/22/tudemsas-unveils-another-freight-wagon,magazine,Tudemsas is planning to produce 300 wagons for TCDD within 2 years.,
 RS-064-015,maker,Tüdemsaş,,2016,https://railturkey.org/2016/03/22/tudemsas-unveils-another-freight-wagon,magazine,Tudemsas is planning to produce 300 wagons for TCDD within 2 years.,
@@ -140,9 +142,9 @@ RS-064-016,what_it_pulled,military vehicles,,2025,https://www.haberturk.com/tank
 RS-064-017,name,INKA 57-ton flat wagon (GD / PPCW),,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,The transportation of coal using the South Sumatra 57-ton flat carriage (Gerbong Datar or GD),
 RS-064-017,kind,freight car,,,https://www.inka.co.id/produk/gerbong-datar-ppcw?locale=en,maker,The Flat Wagon (PPCW) produced by PT INKA is a versatile rail wagon,
 RS-064-017,country,Indonesia,,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,The transportation of coal using the South Sumatra 57-ton flat carriage (Gerbong Datar or GD),
-RS-064-017,railroad,PT Kereta Api Indonesia,,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,PT Kereta Api Indonesia,
-RS-064-017,maker,"PT Industri Kereta Api (INKA), Madiun",,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,"PT. Industri Kereta Api (INKA), Madiun",
-RS-064-017,wheel_arrangement,bogie,,,https://www.inka.co.id/produk/gerbong-datar-ppcw?locale=en,maker,Barber Type - 3 piece,
+RS-064-017,railroad,PT Kereta Api Indonesia,,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,is a form of cooperation between PT Kereta Api Indonesia and PT Bukit Asam Tbk,
+RS-064-017,maker,"PT Industri Kereta Api (INKA), Madiun",,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,"This prototype or test object was a product of PT. Industri Kereta Api (INKA), Madiun",
+RS-064-017,wheel_arrangement,bogie,,,https://www.inka.co.id/produk/gerbong-datar-ppcw?locale=en,maker,This wagon is equipped with a Barber Type - 3 piece Bogie,
 RS-064-017,track_gauge,"1,067 mm",mm,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,"rail width: 1,067 mm",
 RS-064-017,length,"12,495 mm (base frame)",mm,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,"carriage base frame length: 12,495 mm",
 RS-064-017,length,"12,495 mm (wagon length)",mm,,https://www.inka.co.id/produk/gerbong-datar-ppcw?locale=en,maker,"The PPCW has a wagon length of 12,495 mm",
@@ -151,21 +153,23 @@ RS-064-017,top_speed,design: 80 km/h,km/h,,https://catalog.lib.kyushu-u.ac.jp/op
 RS-064-017,capacity,57 tons,tons,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,maximum load capacity (carrying capacity): 57 tons,
 RS-064-017,capacity,"57,000 kg",kg,,https://www.inka.co.id/produk/gerbong-datar-ppcw?locale=en,maker,"a maximum load capacity of up to 57,000 kg",
 RS-064-017,what_it_pulled,coal in two 20 ft containers,,,https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151770/p2029-2037.pdf,engineering journal,used to transport coal in a 2x20 ft container,
-RS-064-018,name,INKA KKBW coal wagon,,,https://www.hannovermesse.de/apollo/hannover_messe_2021/obs/Binary/A1090254/PT%20INKA%20Company%20Profile%20HM21_.pdf,maker,KKBW or coal freight wagon is one of the products developed by PT INKA which is used to transport mining products.,
-RS-064-018,kind,freight car,,,https://www.hannovermesse.de/apollo/hannover_messe_2021/obs/Binary/A1090254/PT%20INKA%20Company%20Profile%20HM21_.pdf,maker,KKBW or coal freight wagon is one of the products developed by PT INKA which is used to transport mining products.,
-RS-064-018,country,Indonesia,,,https://en.wikipedia.org/wiki/List_of_INKA_rolling_stock,Wikipedia,Primarily used in Sumatra for carrying coal.,
-RS-064-018,maker,PT INKA,,,https://www.hannovermesse.de/apollo/hannover_messe_2021/obs/Binary/A1090254/PT%20INKA%20Company%20Profile%20HM21_.pdf,maker,KKBW or coal freight wagon is one of the products developed by PT INKA which is used to transport mining products.,
-RS-064-018,wheel_arrangement,bogie,,,https://www.inka.co.id/produk/kkbw?locale=en,maker,"Barber type, 3 pieces",
-RS-064-018,track_gauge,"1,067 mm",mm,,https://www.inka.co.id/produk/kkbw?locale=en,maker,1.067 mm,
-RS-064-018,length,"14,062 mm",mm,,https://www.inka.co.id/produk/kkbw?locale=en,maker,14.062 mm,
+RS-064-018,name,INKA KKBW coal wagon,,,https://www.hannovermesse.de/apollo/hannover_messe_2021/obs/Binary/A1090254/PT%20INKA%20Company%20Profile%20HM21_.pdf,maker,KKBW or coal freight wagon is one of the products developed by PT INKA,
+RS-064-018,kind,freight car,,,https://www.hannovermesse.de/apollo/hannover_messe_2021/obs/Binary/A1090254/PT%20INKA%20Company%20Profile%20HM21_.pdf,maker,KKBW or coal freight wagon is one of the products developed by PT INKA,
+RS-064-018,country,Indonesia,,,https://en.wikipedia.org/wiki/List_of_Kereta_Api_Indonesia_rolling_stock_classes,Wikipedia,"With payload of 50 metric tonnes of coal, it is one of the largest capacity wagons owned by Kereta Api Indonesia.",
+RS-064-018,maker,PT INKA,,,https://www.hannovermesse.de/apollo/hannover_messe_2021/obs/Binary/A1090254/PT%20INKA%20Company%20Profile%20HM21_.pdf,maker,KKBW or coal freight wagon is one of the products developed by PT INKA,
+RS-064-018,wheel_arrangement,bogie,,,https://www.inka.co.id/produk/kkbw?locale=en,maker,Equipped with a Barber type bogie (3 pieces),
+RS-064-018,track_gauge,"1,067 mm",mm,,https://www.inka.co.id/produk/kkbw?locale=en,maker,"track gauge of 1,067 mm",
+RS-064-018,length,"14,062 mm",mm,,https://www.inka.co.id/produk/kkbw?locale=en,maker,"This car is 14,062 mm long",
 RS-064-018,top_speed,maximum: 80 km/h,km/h,,https://www.inka.co.id/produk/kkbw?locale=en,maker,80 km / jam,80 km / hour
 RS-064-018,capacity,"52,000 kg",kg,,https://www.inka.co.id/produk/kkbw?locale=en,maker,"A freight train product with a maximum load capacity of up to 52,000 kg",
 RS-064-018,what_it_pulled,coal,,,https://en.wikipedia.org/wiki/List_of_INKA_rolling_stock,Wikipedia,Primarily used in Sumatra for carrying coal.,
+RS-064-018,railroad,Kereta Api Indonesia,,,https://en.wikipedia.org/wiki/List_of_Kereta_Api_Indonesia_rolling_stock_classes,Wikipedia,"With payload of 50 metric tonnes of coal, it is one of the largest capacity wagons owned by Kereta Api Indonesia.",
+RS-064-018,capacity,50 tonnes,tonnes,,https://en.wikipedia.org/wiki/List_of_Kereta_Api_Indonesia_rolling_stock_classes,Wikipedia,"With payload of 50 metric tonnes of coal, it is one of the largest capacity wagons owned by Kereta Api Indonesia.",
 RS-064-019,name,INKA oil tank wagon (KKW),,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,40 Ton/ 50.6 cubic meter (KKW),
 RS-064-019,kind,freight car,,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,"designed to load liquid such as petrol, diesel fuel, kerosene, etc.",
 RS-064-019,country,Indonesia,,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,operated by PT Kereta Api Indonesia (Persero),
 RS-064-019,railroad,PT Kereta Api Indonesia (Persero),,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,operated by PT Kereta Api Indonesia (Persero),
-RS-064-019,maker,PT INKA,,,https://en.wikipedia.org/wiki/List_of_INKA_rolling_stock,Wikipedia,INKA produces a variety of rolling stock.,
+RS-064-019,maker,PT INKA,,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,"The Oil Tank Wagon produced by PT INKA (Persero) has a capacity of 40,000 kg or 50.6 cubic meters.",
 RS-064-019,wheel_arrangement,bogie,,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,Equipped with Barber-type bogies,
 RS-064-019,track_gauge,"1,067 mm",mm,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,"track gauge of 1,067 mm",
 RS-064-019,length,"12,800 mm",mm,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,"has a length of 12,800 mm",
@@ -173,7 +177,7 @@ RS-064-019,weight,22 tons (tare),ton,,https://www.inka.co.id/produk/gerbong-tang
 RS-064-019,top_speed,service: 80 km/h,km/h,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,operational speed of 80 km/h,
 RS-064-019,capacity,40 tons / 50.6 cubic metres,ton,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,40 Ton/ 50.6 cubic meter (KKW),
 RS-064-019,what_it_pulled,"petrol, diesel fuel, kerosene and similar liquids",,,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,maker,"designed to load liquid such as petrol, diesel fuel, kerosene, etc.",
-RS-064-020,name,"SRT container wagon, batch of 308 (CMC)",,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,The State Railway of Thailand is taking delivery of 308 new freight wagons made in China,
+RS-064-020,name,"SRT freight wagon, batch of 308 (CMC)",,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,The State Railway of Thailand is taking delivery of 308 new freight wagons made in China,
 RS-064-020,kind,freight car,,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,308 new freight wagons made in China,
 RS-064-020,country,Thailand,,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,The State Railway of Thailand is taking delivery of 308 new freight wagons made in China,
 RS-064-020,railroad,State Railway of Thailand,,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,The State Railway of Thailand is taking delivery of 308 new freight wagons made in China,
@@ -181,14 +185,12 @@ RS-064-020,maker,China National Machinery Import & Export Corporation (as report
 RS-064-020,number_built,308 (this order),,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,The State Railway of Thailand is taking delivery of 308 new freight wagons made in China,
 RS-064-020,price_new,723 million baht (whole order of 308),baht,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,The cost was 723 million baht,
 RS-064-020,capacity,20 tonnes per axle (axle load rating),tonnes per axle,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,The new cars have a weight-bearing capacity of 20 tonnes per axle,
-RS-064-020,what_it_pulled,containers,,,https://www.bangkokpost.com/thailand/general/1045845/new-freight-cars-double-srts-carrying-capacity,magazine,its container depot in Bangkok's Lat Krabang district,
 RS-064-021,name,CRRC Meishan N62-THA container flat wagon,,,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,8 diesel locomotives and 120 type N62-THA container flat wagons were handed over to TPI.,
 RS-064-021,kind,freight car,,,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,120 type N62-THA container flat wagons were handed over to TPI.,
 RS-064-021,country,Thailand,,,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,"On Feb 25, 2016, TPI Polene (TPIPL) held a cutting ceremony in saraburi HIN LAP railway station of Thailand.",
 RS-064-021,railroad,TPI Polene (TPIPL),,,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,8 diesel locomotives and 120 type N62-THA container flat wagons were handed over to TPI.,
 RS-064-021,maker,"CRRC Meishan Co., Ltd.",,,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,"The locomotives and wagons were produced by CRRC Ziyang Co., Ltd and CRRC Meishan Co., Ltd. respectively.",
-RS-064-021,first_built,by February 2016 (date handed over),,2016,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,"On Feb 25, 2016, TPI Polene (TPIPL) held a cutting ceremony in saraburi HIN LAP railway station of Thailand.",
-RS-064-021,number_built,120 (this order),,2016,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,8 diesel locomotives and 120 type N62-THA container flat wagons were handed over to TPI.,
+RS-064-021,number_built,120 (handed over February 2016),,2016,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,8 diesel locomotives and 120 type N62-THA container flat wagons were handed over to TPI.,
 RS-064-021,what_it_pulled,containers,,,https://www.crrcgc.cc/en/2016-03/16/article_B6CA9ED1719D4A378B0E5F98D66EC1D5.html,maker,120 type N62-THA container flat wagons were handed over to TPI.,
 RS-064-022,name,Thai brake van BV.15001-15100 (Taipei Railway Workshop),,,https://www.thenewslens.com/article/105366,magazine,最後得標（編號BV.15001~15100）共100輛，總價值53餘萬美元,"finally won the bid (numbers BV.15001-15100), 100 vehicles in all, total value over 530,000 US dollars"
 RS-064-022,kind,freight car,,,https://www.thenewslens.com/article/105366,magazine,守車（又稱望車），是掛在貨物列車尾部，供運轉車長及隨車人員乘座的工作車。,A brake van (also called a lookout car) is a working car attached to the tail of a freight train for the guard and train staff to ride in.
@@ -202,43 +204,45 @@ RS-064-022,what_it_pulled,"the guard and train staff, at the tail of freight tra
 RS-064-022,survivors_today,"at least BV.15092, brought back to Taiwan in October 2018 (article read 2026-12-25)",,2018,https://www.thenewslens.com/article/105366,magazine,今天順利運返台灣,today smoothly shipped back to Taiwan
 RS-064-023,name,Di An MC container wagon,,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,toa xe chở container MC,MC container-carrying wagon
 RS-064-023,kind,freight car,,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,toa xe chở container MC,MC container-carrying wagon
-RS-064-023,country,Vietnam,,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,do Công ty Cổ phần Xe lửa Dĩ An chế tạo,made by Di An Train Joint Stock Company
+RS-064-023,country,Vietnam,,,https://www.vcci.com.vn/en/news/chi-dao-moi-cua-lanh-dao-chinh-phu-ve-du-an-to-hop-cong-nghiep-duong-sat,history society,Đóng mới toa xe tại Nhà máy Xe lửa Dĩ An (tỉnh Bình Dương),Building new wagons at the Di An Train Factory (Binh Duong province)
 RS-064-023,maker,Di An Train Joint Stock Company,,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,do Công ty Cổ phần Xe lửa Dĩ An chế tạo,made by Di An Train Joint Stock Company
 RS-064-023,track_gauge,"1,000 mm",mm,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,khổ đường ray 1000 mm,track gauge 1000 mm
-RS-064-023,weight,"56,000 kg loaded (total)",kg,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,m0 = 56000 kg,
-RS-064-023,top_speed,design: 100 km/h,km/h,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,V = 100 km/h,
+RS-064-023,weight,"56,000 kg loaded (total)",kg,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,"khối lượng toàn bộ toa xe khi đầy tải, m0 = 56000 kg","total mass of the wagon when fully loaded, m0 = 56000 kg"
+RS-064-023,top_speed,design: 100 km/h,km/h,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,"vận tốc cấu tạo hay vận tốc tối đa theo thiết kế, với khổ đường ray 1000 mm, V = 100 km/h","construction speed or maximum design speed, with track gauge 1000 mm, V = 100 km/h"
 RS-064-023,what_it_pulled,containers,,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,toa xe chở container MC,MC container-carrying wagon
+RS-064-023,wheel_arrangement,bogie (two bogies),,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,"số lượng giá chuyển hướng trên một toa xe, ngc = 2","number of bogies on one wagon, ngc = 2"
+RS-064-023,wheel_arrangement,bogie (8 wheels),,,https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,engineering journal,"số lượng bộ trục bánh xe trên một giá chuyển hướng, ntr = 2","number of wheelsets on one bogie, ntr = 2"
 RS-064-024,name,Royal Railway Cambodia flat wagon (order of 221),,2024,https://en.people.cn/n3/2024/1202/c90000-20249063.html,magazine,the 60 wagons are part of a larger order of 221 flat wagons,
 RS-064-024,kind,freight car,,2024,https://en.people.cn/n3/2024/1202/c90000-20249063.html,magazine,Sixty brand-new flat wagons from China have arrived in Cambodia.,
 RS-064-024,country,Cambodia,,2024,https://en.people.cn/n3/2024/1202/c90000-20249063.html,magazine,Sixty brand-new flat wagons from China have arrived in Cambodia.,
 RS-064-024,railroad,Royal Railway,,2025,https://www.akp.gov.kh/post/detail/337212,magazine,Fifteen (15) more new wagons that the Royal Railway purchased from China have arrived in Cambodia.,
-RS-064-024,first_built,by December 2024 (first 60 delivered),,2024,https://en.people.cn/n3/2024/1202/c90000-20249063.html,magazine,arrived at the Sihanoukville Autonomous Port on Sunday evening,
 RS-064-024,number_built,221 ordered,,2024,https://en.people.cn/n3/2024/1202/c90000-20249063.html,magazine,the 60 wagons are part of a larger order of 221 flat wagons,
 RS-064-024,what_it_pulled,containers and heavy machinery,,2024,https://en.people.cn/n3/2024/1202/c90000-20249063.html,magazine,"designed to handle a diverse range of cargo, including containers, heavy machinery",
 RS-064-024,what_it_pulled,"containers, loose goods, fuel tanks, gas cylinders, sand",,2025,https://www.akp.gov.kh/post/detail/337212,magazine,"container cargo, loose goods, fuel tanks, gas cylinders, sand",
+RS-064-024,number_built,60 of the order had arrived by December 2024,,2024,https://en.people.cn/n3/2024/1202/c90000-20249063.html,magazine,Sixty brand-new flat wagons from China have arrived in Cambodia,
 RS-064-025,name,Korail full door box car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Full Door Box Car is installed with side door openings ( 12 per car ),
 RS-064-025,kind,freight car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Full Door Box Car is installed with side door openings ( 12 per car ),
-RS-064-025,country,South Korea,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
+RS-064-025,country,South Korea,,,https://info.korail.com/infoeng/contents.do?key=1228,railway company,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",
 RS-064-025,railroad,Korail,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
 RS-064-025,what_it_pulled,palletized freight,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,due to mechanization of loading and unloading of freight using standard pallets.,
 RS-064-026,name,Korail ballast hopper car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Ballast Hopper Car is for transporting gravel stones used for the roadbed of railways,
 RS-064-026,kind,freight car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Ballast Hopper Car is for transporting gravel stones used for the roadbed of railways,
-RS-064-026,country,South Korea,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
+RS-064-026,country,South Korea,,,https://info.korail.com/infoeng/contents.do?key=1228,railway company,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",
 RS-064-026,railroad,Korail,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
 RS-064-026,what_it_pulled,gravel for railway roadbeds,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Ballast Hopper Car is for transporting gravel stones used for the roadbed of railways,
 RS-064-027,name,Korail refrigerated container carrier car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Refrigerated Container Carrier Car is for transporting refrigerated containers,
 RS-064-027,kind,freight car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Refrigerated Container Carrier Car is for transporting refrigerated containers,
-RS-064-027,country,South Korea,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
+RS-064-027,country,South Korea,,,https://info.korail.com/infoeng/contents.do?key=1228,railway company,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",
 RS-064-027,railroad,Korail,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
 RS-064-027,what_it_pulled,refrigerated containers,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Refrigerated Container Carrier Car is for transporting refrigerated containers,
 RS-064-028,name,Korail depressed center flat car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Depressed Center Flat Car is for transporting outsize freight with depressed center structure.,
 RS-064-028,kind,freight car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Depressed Center Flat Car is for transporting outsize freight with depressed center structure.,
-RS-064-028,country,South Korea,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
+RS-064-028,country,South Korea,,,https://info.korail.com/infoeng/contents.do?key=1228,railway company,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",
 RS-064-028,railroad,Korail,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
 RS-064-028,what_it_pulled,"outsize freight, large transformers, military equipment",,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,It can load gigantic transformer and military equipment,
 RS-064-029,name,Korail car carrier,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Car Carrier is for transporting cars only and it can load them in two stories.,
 RS-064-029,kind,freight car,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Car Carrier is for transporting cars only and it can load them in two stories.,
-RS-064-029,country,South Korea,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
+RS-064-029,country,South Korea,,,https://info.korail.com/infoeng/contents.do?key=1228,railway company,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",
 RS-064-029,railroad,Korail,,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,welcome to Korail,
 RS-064-029,capacity,8 to 14 automobiles,automobiles,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,"Also, it can load 8 to 14 automobiles in a car.",
 RS-064-029,what_it_pulled,"automobiles, on two levels",,2005,https://info.korail.com/2005/eng/dept/dept_022.html,railway company,Car Carrier is for transporting cars only and it can load them in two stories.,

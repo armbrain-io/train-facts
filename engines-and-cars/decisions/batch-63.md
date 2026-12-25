@@ -1,0 +1,145 @@
+
+## Checking (2026-12-25 09:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-63-check.csv. RS-063-032 was dropped during research for lack of support.
+- No usable picture: 005, 006, 007, 009, 014, 015, 018, 019, 020, 022, 024, 025, 026, 027, 028, 029, 030, 031 (Commons only was searched).
+- Several Iranian, Iraqi and Palestinian records rest on Wikipedia alone (018, 020, 022, 026-028).
+
+## Calls and gaps by record
+
+- RS-063-001: Dimensions are from the Vulcan Foundry publicity sheet and apply to its 22 engines.
+- RS-063-001: The sheet's coal figure reads '74 tons' in the scanned text, clearly a misread fraction, so it was left out.
+- RS-063-001: The weights are single table cells; the sheet heads them Engine in Working Order, Tender and Total.
+- RS-063-001: The article gives the number range but not a total, so 166 is not claimed.
+- RS-063-001: Ankara museum page read as a stored copy of 2026-09-04.
+- RS-063-001: searched, none found: left side, right side, front, cab, drawing
+- RS-063-002: Wikipedia page read as a stored copy retrieved 2026-12-21; survivors dated accordingly.
+- RS-063-002: The Ankara museum list dates 57007 to 1932, a year before the class page's first date; both facts kept.
+- RS-063-002: The class page says around 14 survive but names only six.
+- RS-063-002: No better source than Wikipedia could be opened for the class data.
+- RS-063-002: searched, none found: left side, right side, front, cab, drawing
+- RS-063-003: Wikipedia page read as a stored copy retrieved 2026-12-21; survivors dated accordingly.
+- RS-063-003: The engine weight is printed with no unit.
+- RS-063-003: Several search results mix this class up with the 56701 class, which were ex-French engines built for the SNCF.
+- RS-063-003: searched, none found: left side, right side, front, cab, drawing
+- RS-063-004: Wikipedia page read as a stored copy retrieved 2026-12-21; survivors dated accordingly.
+- RS-063-004: Technical table read on Wikiwand, which republishes the German Wikipedia article; the article text was read on German Wikipedia itself (stored copy of 2025-04-08).
+- RS-063-004: The German article cites Bickel, Koch and Schmidt, Dampf unterm Halbmond (1987), and Durrant (1972).
+- RS-063-004: searched, none found: left side, right side, front, cab, drawing
+- RS-063-005: Wheel arrangement, running number and present location were not found on a citable page and are left blank.
+- RS-063-005: Bozkurt was not made a record: the only opened page naming it gave no maker or date.
+- RS-063-005: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-005 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-006: Wikipedia page read as a stored copy retrieved 2026-12-21; survivors dated accordingly.
+- RS-063-006: Filed under Turkey because the order came from the Ottoman Ministry of War, although five engines first ran in Prussia.
+- RS-063-006: The page says the Turkish state railway took the ten over in 1957 but withdrew them in the early 1950s; the 1957 date cannot be right and was not used.
+- RS-063-006: The goods tag rests on the Prussian G (goods) class letter.
+- RS-063-006: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-006 (pictures): No. 56.914 at Çamlık (Commons) is a G 12, but the record covers only TCDD 56901 to 56910, so it was not used.
+- RS-063-006 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-007: Wikipedia page read as a stored copy retrieved 2026-12-21; survivors dated accordingly.
+- RS-063-007: Kahya's article says No. 2203 entered service in 1888 and ran until 1961, which differs from the 1889 date here; no literal quotation was secured, so it is only noted.
+- RS-063-007: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-063-007 (pictures): Commons tag CC BY 2.5 names a photographer who is not the uploader; the source site did not load, so the licence is not confirmed.
+- RS-063-008: The article gives both 1906 and 1907; a photo page citing Lake's Locomotives of 1907 also says 1907, which is preferred.
+- RS-063-008: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-063-009: The maker is not named in the article and is left blank.
+- RS-063-009: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-009 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-010: Read from the scanned text of Hughes, Middle East Railways, on the American University of Beirut web archive (stored copy); the scan confuses 0 and O, so table rows are quoted as they appear.
+- RS-063-010: Country is given by present-day borders; the line was in Ottoman Syria when the engines were built.
+- RS-063-010: 13 is a count of the works numbers in the list: 841-848, 985-987 and 1585-1586.
+- RS-063-010: searched, none found: left side, front, cab, drawing
+- RS-063-011: Read from the scanned text of Hughes, Middle East Railways, on the American University of Beirut web archive (stored copy); the scan confuses 0 and O, so table rows are quoted as they appear.
+- RS-063-011: Country is given by present-day borders; the line was in Ottoman Syria when the engines were built.
+- RS-063-011: The works numbers printed for 36-37 (1744-75) are a misprint or scan error and were not used.
+- RS-063-011: Compound and rack are from the words 'an eightcoupled compound rack locomotive' in the same text.
+- RS-063-011: searched, none found: left side, front, three-quarter, cab, drawing
+- RS-063-012: Read from the scanned text of Hughes, Middle East Railways, on the American University of Beirut web archive (stored copy); the scan confuses 0 and O, so table rows are quoted as they appear.
+- RS-063-012: Country is given by present-day borders; the line was in Ottoman Syria when the engines were built.
+- RS-063-012: searched, none found: left side, front, cab, drawing
+- RS-063-013: Read from the scanned text of Hughes, Middle East Railways, on the American University of Beirut web archive (stored copy); the scan confuses 0 and O, so table rows are quoted as they appear.
+- RS-063-013: Country is given by present-day borders; the line was in Ottoman Syria when the engines were built.
+- RS-063-013: Filed under Syria because five of the six went to the Syrian State Railways (CFS); Hughes places them on the Rayak-Damascus trains.
+- RS-063-013: searched, none found: left side, front, three-quarter, cab, drawing
+- RS-063-014: Read from the scanned text of Hughes, Middle East Railways, on the American University of Beirut web archive (stored copy); the scan confuses 0 and O, so table rows are quoted as they appear.
+- RS-063-014: Country is given by present-day borders; the line was in Ottoman Syria when the engines were built.
+- RS-063-014: Hughes (1981) says both were still active when he wrote; that is too old to report as today's survivors.
+- RS-063-014: Hartm in the table is read as Hartmann of Chemnitz.
+- RS-063-014: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-014 (pictures): Commons holds no picture tied to Nos. 61 and 62.
+- RS-063-014 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-015: The line crosses Syria, Jordan and Saudi Arabia; filed under Syria, the first named and the Damascus end.
+- RS-063-015: No building year is stated for the batch, only the photo date.
+- RS-063-015: searched, none found: left side, right side, front, cab, drawing
+- RS-063-016: The British file (IOR 3142/1903) says the Krauss engines were made by Hartmann and Jung, so its maker names are unreliable; only the count and weight are used, and they match the twelve 0-6-0Ts.
+- RS-063-016: Country filed as Syria (Damascus end of the line).
+- RS-063-016: No metric weight is given because the file does not say which ton.
+- RS-063-016: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-017: Wikipedia used because no better page that could be opened was found; its text rests on Cotterell, The Railways of Palestine and Israel (1984) and Hughes, Middle East Railways (1981).
+- RS-063-017: The 4-6-2T (H2, six rebuilt by Armstrong Whitworth in 1926) and 4-6-4T (H3, five rebuilt at Qishon) conversions are kept inside this record as rebuilds, not separate types.
+- RS-063-017: The page is inconsistent on the H3 rebuild date (1933 in the box, 1937-38 in the text), so it is not a fact here.
+- RS-063-017: searched, none found: left side, right side, front, cab, drawing
+- RS-063-017 (pictures): Three 1936 pictures of wrecked or unnumbered Palestine engines (Library of Congress) were left out: no number or class shown.
+- RS-063-018: Wikipedia used because no better page that could be opened was found; its text rests on Cotterell, The Railways of Palestine and Israel (1984) and Hughes, Middle East Railways (1981).
+- RS-063-018: 'steam' and 'Palestine' are shown by the page itself; the quotations name only the maker and PR.
+- RS-063-018: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-063-019: The class letter N comes from the Palestine Railways page; the museum drawing (tracing 57053, dated 9 January 1935) gives only the type.
+- RS-063-019: Drawing matched to class N by maker, wheel arrangement and date.
+- RS-063-019: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-019 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-020: Wikipedia used because no better page that could be opened was found; its text rests on Cotterell, The Railways of Palestine and Israel (1984) and Hughes, Middle East Railways (1981).
+- RS-063-020: The page's vehicle weight in short tons and tonnes agrees with the long-ton figure used.
+- RS-063-020: searched, none found: left side, right side, front, cab, drawing
+- RS-063-021: Country set to Palestine; the line was then in the Ottoman Empire.
+- RS-063-021: The 1902 load figure predates the first Borsig engine, so it describes the Baldwins.
+- RS-063-021: The page says two Baldwins (Nos. 3 and 5) survived the First World War; no literal quotation with the numbers, so not a fact.
+- RS-063-021: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-063-022: Sources disagree: one Wikipedia page says four were delivered between 1904 and 1914, the railway's own page says the 1914 engine probably never reached Palestine. Both kept.
+- RS-063-022: Not tagged compound: no opened source states it.
+- RS-063-022: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-022 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-023: Main source is the British government handbook 'Iraq and the Persian Gulf' (Qatar Digital Library, folio 377v).
+- RS-063-023: Build year differs: 1941 completed (handbook), 1940 in the Wikipedia box.
+- RS-063-023: The Wikipedia page says 504 Kirkuk was lost on delivery and never entered service, and that 1501-1503 were disused in March 1967; noted here, not used as a survivor claim.
+- RS-063-023: Speed is a range, so no conversion entry.
+- RS-063-023: searched, none found: left side, right side, front, cab, drawing
+- RS-063-024: Source is the maker's own publicity sheet, scanned on the Vulcan Foundry history site.
+- RS-063-024: The sheet describes the design as following the Indian YD type; Iraq gave it its own class letter, so it is recorded as the Iraqi class.
+- RS-063-024: Weight units are ditto marks directly under "10 tons" (maximum axleload) in the same table; checked on the sheet, so tons is as printed. The tender oil figure is broken up in the scan and is left out.
+- RS-063-024: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-024 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-025: Source is the maker's own publicity sheet, scanned on the Vulcan Foundry history site; the maker's name is on its heading.
+- RS-063-025: A blog dates the batches 1952 (40) and 1954 (24); the maker's sheet is preferred.
+- RS-063-025: The Trans-Iranian line sections come from the same sheet, but the short quotations do not name them.
+- RS-063-025: Weight units are ditto marks directly under "16.75 tons" (maximum axleload) in the same table; checked on the sheet, so tons is as printed.
+- RS-063-025: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-025 (pictures): 1943 pictures of trains in Iran show no readable number or class; not used.
+- RS-063-025 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-026: Wikipedia used: the better sources found (Beyer Peacock order books, Railway Gazette 1945) are not readable online.
+- RS-063-026: A blog quotes one list giving ten engines and another giving four; two Wikipedia pages and a reprinted maker's catalogue quoted elsewhere say four.
+- RS-063-026: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-026 (pictures): 1943 pictures of trains in Iran show no readable number or class; not used.
+- RS-063-026 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-027: Wikipedia used: no maker, museum or journal page with details could be found or opened.
+- RS-063-027: Two sister groups on the same page, class 41.35 (16, Henschel) and class 41.51 (9, Esslingen), are left out as too thinly sourced for records of their own.
+- RS-063-027: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-027 (pictures): A March 1943 picture shows a Krupp plate on an engine in Iran, but only a small part of the engine and no class; not used.
+- RS-063-027 (pictures): A 1943 picture at Semnan station shows a German-looking tender engine with no readable number; not used.
+- RS-063-027 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-028: Wikipedia used: no maker, museum or journal page with details could be found or opened.
+- RS-063-028: Two sister groups on the same page, class 41.35 (16, Henschel) and class 41.51 (9, Esslingen), are left out as too thinly sourced for records of their own.
+- RS-063-028: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-028 (pictures): 1943 pictures of trains in Iran show no readable number or class; not used.
+- RS-063-028 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-029: The 1974 Industrial Railway Record reprints a period article and adds dispatch dates in an editor's note.
+- RS-063-029: The source gives no Whyte notation; a pony truck under the cab implies 0-6-2T, so it is described in words.
+- RS-063-029: searched, none found: left side, right side, front, three-quarter, cab, drawing
+- RS-063-029 (pictures): Searched only through grouped Commons title and category searches for the region; no search by this engine's maker or numbers alone.
+- RS-063-030: 'First' is quoted from the inscription recorded by the CVAR museum in Nicosia.
+- RS-063-030: number_built counts engines on this railway; other copies of the Hunslet design were not traced.
+- RS-063-030: searched, none found: left side, right side, front, cab, drawing
+- RS-063-031: No build year: a hobby table says 1915 and the scanned 1968 society stock list seems to show one works number of 1920, so the four were probably not all built together. Not settled, so left blank.
+- RS-063-031: The same 1968 article prints a specification panel (450 gallons, 175 lb) without saying which engine it describes; not used here.
+- RS-063-031: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-063-032: dropped. No further type in scope had enough support (Cyprus 4-4-0, 2-6-0, 2-6-2T; Iran 41.35, 41.51, Swedish 2-8-2, Tehran-Rey tanks; Iraq W, Z, TE). Leads are in 024, 027 and 031.

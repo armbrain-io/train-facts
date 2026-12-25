@@ -1987,3 +1987,34 @@ RS-062-026,Moving Kitchen (鳴日廚房) dining cars,鳴日廚房; The Moving Ki
 RS-062-027,Hong Kong third-class coach No. 302,,62,passenger car,Hong Kong,,1910s,,,passenger; carriage; third-class; preserved,2,no,no,batch-62.csv
 RS-062-028,KTT double-deck coach,KTT; Ktt; 九廣通; Kowloon-Guangzhou through train,62,passenger car,Hong Kong,Kowloon-Canton Railway Corporation (KCRC),,,,express; passenger; carriage; first-class,2,no,no,batch-62.csv
 RS-062-029,"Ulaanbaatar Railway compartment coach (Tver, 2014 order)",61-4440 and 61-4445 based coaches,62,passenger car,Mongolia,Ulaanbaatar Railway,2010s,,,passenger; carriage; compartment,0,no,no,batch-62.csv
+RS-063-001,TCDD 56001 class,TCDD Class 56; 56001 to 56166; T.C.D.D. Class 1E 2-10-0,63,steam,Turkey,Turkish State Railways (TCDD),,2-10-0,4 ft 8½ in,goods; standard-gauge; preserved,2,no,no,batch-63.csv
+RS-063-002,TCDD 57001 class,57001 to 57027,63,steam,Turkey,Turkish State Railways (TCDD),1930s,2-10-2,"1,435 mm",standard-gauge; preserved,2,no,no,batch-63.csv
+RS-063-003,TCDD 56301 class (Skyliner),Skyliner; 56301 to 56388,63,steam,Turkey,Turkish State Railways (TCDD),1940s,2-10-0,"1,435 mm",standard-gauge; preserved,1,no,no,batch-63.csv
+RS-063-004,TCDD 5701 class,57.01; 57 01-04; 5701 to 5704,63,steam,Turkey,Turkish State Railways (TCDD),1950s,2-10-2T (1'E1'),"1,435 mm",tank; mountain; standard-gauge; preserved,1,no,no,batch-63.csv
+RS-063-005,Karakurt,Karakurt,63,steam,Turkey,Turkish State Railways (TCDD),1960s,,,,0,no,no,batch-63.csv
+RS-063-006,CFOA type G 12,Prussian G 12 CFOA type; TCDD 56901 to 56910,63,steam,Turkey,Chemins de fer Ottomans d'Anatolie (CFOA),1910s,2-10-0,"1,435 mm",standard-gauge,0,no,no,batch-63.csv
+RS-063-007,TCDD 2201 class (ORC 36-39),ORC 36-39; 2201 to 2204,63,steam,Turkey,Ottoman Railway Company (ORC); later TCDD,1880s,0-4-0ST,"1,435 mm",tank; standard-gauge,0,no,no,batch-63.csv
+RS-063-008,Ottoman Railway Company 80-83,TCDD 44.111 to 44.114; TCDD 44.091 to 44.094; ORC 80–83,63,steam,Turkey,Ottoman Railway Company (ORC),1900s,0-8-0,,goods,1,yes,no,batch-63.csv
+RS-063-009,TCDD 46.101 class (ex Ottoman Railway Company),46.101 class,63,steam,Turkey,Ottoman Railway Company (ORC); later TCDD,1920s,2-8-2,,,0,no,no,batch-63.csv
+RS-063-010,DHP class B,DHP 1-12; class BA (rack gear removed),63,steam,Lebanon,"Damas, Hama et Prolongements (DHP)",1890s,0-6-2T,1.05 m,tank; rack; compound; narrow-gauge; mountain,2,yes,no,batch-63.csv
+RS-063-011,DHP class A,DHP 31-37; CEL class A,63,steam,Lebanon,"Damas, Hama et Prolongements (DHP)",1900s,0-8-2T,1.05 m,tank; rack; compound; narrow-gauge; mountain,1,yes,no,batch-63.csv
+RS-063-012,DHP class S,DHP 301-307; CEL 301-307,63,steam,Lebanon,"Damas, Hama et Prolongements (DHP)",1920s,0-10-0T,1.05 m,tank; rack; narrow-gauge; mountain,2,yes,no,batch-63.csv
+RS-063-013,DHP class D,DHP 51-56; CFS 130.751 to 130.755,63,steam,Syria,"Damas, Hama et Prolongements (DHP)",1890s,2-6-0T,1.05 m,tank; narrow-gauge,1,yes,no,batch-63.csv
+RS-063-014,DHP class C,DHP 61-62,63,steam,Syria,"Damas, Hama et Prolongements (DHP)",1900s,0-4-4-2T,1.05 m,tank; articulated; compound; narrow-gauge; mountain,0,no,no,batch-63.csv
+RS-063-015,Hejaz Railway G 4/5 (SLM 2-8-0),Hedschasbahn G 4/5 Nr. 107; Hedjaz Railway 2-8-0 (SLM),63,steam,Syria,Hejaz Railway,,2-8-0,1.05 metres,narrow-gauge,0,no,no,batch-63.csv
+RS-063-016,Hejaz Railway Krauss 0-6-0T,Hedjaz Railway small Krauss,63,steam,Syria,Hejaz Railway,,0-6-0T,1.05 metres,tank; narrow-gauge,1,no,no,batch-63.csv
+RS-063-017,Palestine Railways H class,Baldwin 4-6-0 of the Palestine Military Railway; Nos. 871-920,63,steam,Palestine,"Palestine Military Railway, then Palestine Railways",1910s,4-6-0,4 ft 8½ in,mixed-traffic; standard-gauge,1,no,no,batch-63.csv
+RS-063-018,Palestine Railways K class,Palestine Railways Kitson 2-8-4T; Class K,63,steam,Palestine,Palestine Railways (PR),1920s,2-8-4T,,tank; unsuccessful,0,no,no,batch-63.csv
+RS-063-019,Palestine Railways N class,Palestine Railways Nasmyth Wilson 0-6-0T; Class N,63,steam,Palestine,Palestine Railways,1930s,0-6-0T,4 ft 8½ in,tank; shunting; standard-gauge,0,no,no,batch-63.csv
+RS-063-020,Palestine Railways P class,Palestine Railways North British 4-6-0; Nos. 60-65,63,steam,Palestine,Palestine Railways (PR),1930s,4-6-0,4 ft 8½ in,mixed-traffic; standard-gauge,0,no,no,batch-63.csv
+RS-063-021,Jaffa-Jerusalem Railway Baldwin 2-6-0,Jaffa-Jerusalem Railway Baldwin Mogul; No. 3 Ramleh,63,steam,Palestine,Jaffa-Jerusalem Railway,1890s,2-6-0,"1,000 mm as built; converted to 1,050 mm in the First World War",narrow-gauge,1,yes,no,batch-63.csv
+RS-063-022,Jaffa-Jerusalem Railway Borsig Mallet 0-4-4-0,Jaffa-Jerusalem Railway Borsig 0-4-4-0; Nos. 6-8,63,steam,Palestine,Jaffa-Jerusalem Railway,1900s,0-4-4-0,"1,000 mm as built; converted to 1,050 mm in the First World War",narrow-gauge; articulated,0,no,no,batch-63.csv
+RS-063-023,Iraqi State Railways PC class,"Nos. 501-504; Nos. 1501-1503; Baghdad, Mosul, Basra, Kirkuk",63,steam,Iraq,Iraqi State Railways,,4-6-2,4 ft 8½ in,express; passenger; standard-gauge,1,no,no,batch-63.csv
+RS-063-024,Iraqi State Railways Y class,Iraqi State Railways Y class 2-8-2; Vulcan Foundry metre-gauge 2-8-2 for Iraq,63,steam,Iraq,Iraqi State Railways,1950s,2-8-2,metre gauge,goods; narrow-gauge,0,no,no,batch-63.csv
+RS-063-025,Iranian State Railways 2-10-2 (Vulcan Foundry),Iranian State Railways Vulcan 2-10-2,63,steam,Iran,Iranian State Railways,1950s,2-10-2,4 ft 8½ in,standard-gauge; mountain,0,no,no,batch-63.csv
+RS-063-026,Iranian State Railway class 86 Garratt,Class 86.01; Trans-Iranian Railway Garratt,63,steam,Iran,Iranian State Railway (Trans-Iranian Railway),1930s,4-8-2+2-8-4,4 ft 8½ in,standard-gauge; articulated,0,no,no,batch-63.csv
+RS-063-027,Trans-Iranian Railway class 41.11,Iranian State Railways class 41.11; Krupp 2-8-0 for Iran,63,steam,Iran,Trans-Iranian Railway,1930s,2-8-0,4 ft 8½ in,standard-gauge,0,no,no,batch-63.csv
+RS-063-028,Trans-Iranian Railway class 51.01,Iranian State Railways class 51.01; Henschel 2-10-0 for Iran,63,steam,Iran,Trans-Iranian Railway,1930s,2-10-0,4 ft 8½ in,standard-gauge,0,no,no,batch-63.csv
+RS-063-029,Anglo-Persian Oil Company Peckett six-coupled tank (class M5 Special),"Peckett M5 Special; Anglo-Iranian Oil Co. Peckett tank engine; Peckett 1750, 1816 and 1909",63,steam,Iran,Anglo-Persian Oil Co. Ltd.,1920s,six-coupled tank with a pony truck under the cab,2 ft 6 in,tank; industrial; narrow-gauge,0,no,no,batch-63.csv
+RS-063-030,Cyprus Government Railway No. 1,Cyprus Government Railway No. 1; Hunslet 846,63,steam,Cyprus,Cyprus Government Railway,1900s,0-6-0T,2 ft 6 in,tank; narrow-gauge; preserved,0,no,no,batch-63.csv
+RS-063-031,Cyprus Government Railway 4-8-4T (Nos. 41-44),Cyprus Government Railway Nos. 41-44; Kitson 4-8-4T,63,steam,Cyprus,Cyprus Government Railway,,4-8-4T,2 ft 6 in,tank; narrow-gauge,0,no,no,batch-63.csv

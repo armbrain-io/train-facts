@@ -1,0 +1,135 @@
+id,field,old value,new value,reason
+RS-064-001,country (exact_quote),Société du Chemin de fer Ottoman d'Anatolie (CFOA) / Anatolische Eisenbahngesellschaft.,Société du Chemin de fer Ottoman d'Anatolie (CFOA),trimmed to the words confirmed as literal
+RS-064-001,first_built,1910,1910 (date of the works photograph),"1910 is the date of the works photograph, not a stated build year"
+RS-064-001,first_built (value),1910,1910 (date of the works photograph),"1910 is the date of the works photograph, not a stated build year"
+RS-064-001,summary,"A two-axle, low-sided goods wagon with a brake, made at Görlitz in 1910 for the Anatolian Railway company and the Baghdad Railway. It ran on 1435 mm gauge and weighed 7570 kg empty.","A two-axle, low-sided goods wagon with a brake, made at Görlitz for the Anatolian Railway company and the Baghdad Railway, and photographed at the works in 1910. It ran on 1435 mm gauge and weighed 7570 kg empty.","1910 is the date of the works photograph, not a stated build year"
+RS-064-002,first_built,1938,1938 (date of the works photograph),1938 is the date of the works photograph
+RS-064-002,first_built (value),1938,1938 (date of the works photograph),1938 is the date of the works photograph
+RS-064-003,first_built,1938,1938 (date of the works photograph),1938 is the date of the works photograph
+RS-064-003,first_built (value),1938,1938 (date of the works photograph),1938 is the date of the works photograph
+RS-064-003,summary,A group of twelve refrigerator wagons produced for the Turkish State Railways in 1938. They were standard-gauge vehicles.,A group of twelve refrigerator wagons produced for the Turkish State Railways and photographed at the works in 1938. They were standard-gauge vehicles.,1938 is the photograph date
+RS-064-003,other_names,TCDD 70514-type refrigerator wagon,,no source uses this type name
+RS-064-004,name (year),1938,,the cited page carries no date
+RS-064-004,kind (year),1938,,the cited page carries no date
+RS-064-004,country (year),1938,,the cited page carries no date
+RS-064-004,railroad (year),1938,,the cited page carries no date
+RS-064-004,maker (year),1938,,the cited page carries no date
+RS-064-004,wheel_arrangement (year),1938,,the cited page carries no date
+RS-064-004,track_gauge (year),1938,,the cited page carries no date
+RS-064-004,maker,Metropolitan Cammell Carriage & Wagon Company Limited,Metropolitan Cammell Carriage & Wagon Company Limited (named on the drawings),"the page lists the firm as original company of a drawing, not as builder"
+RS-064-004,maker (value),Metropolitan Cammell Carriage & Wagon Company Limited,Metropolitan Cammell Carriage & Wagon Company Limited (named on the drawings),"the page lists the firm as original company of a drawing, not as builder"
+RS-064-004,summary,"A covered goods wagon on bogies for the metre-gauge lines of the Iraq State Railway, drawn by Metropolitan Cammell. The society's catalogue lists drawings of the wagon but gives no size or load.","A covered goods wagon on bogies for the metre-gauge lines of the Iraq State Railway, known here only from Metropolitan Cammell drawings. The society's catalogue gives no size or load, and does not say how many were built.",drawings only; made clear
+RS-064-005,weight,24.5 t empty; 'loaded car weight' 50 t,24.5 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-005,weight (value),24.5 t empty; 'loaded car weight' 50 t,24.5 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-005,railroad,Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-005,railroad (value),Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-005,railroad (exact_quote),The Master Plan Study on the Development of Syrian Railways,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,"the report names the operator GESR, never CFS"
+RS-064-005,other_names,CFS Uacs wagon,,"the report names the operator GESR, never CFS"
+RS-064-006,weight,28 t empty; 'loaded car weight' 45 t,28 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-006,weight (value),28 t empty; 'loaded car weight' 45 t,28 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-006,railroad,Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-006,railroad (value),Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-006,railroad (exact_quote),The Master Plan Study on the Development of Syrian Railways,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,"the report names the operator GESR, never CFS"
+RS-064-006,other_names,CFS Talls wagon,,"the report names the operator GESR, never CFS"
+RS-064-007,weight,23 t empty; 'loaded car weight' 58 t,23 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-007,weight (value),23 t empty; 'loaded car weight' 58 t,23 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-007,railroad,Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-007,railroad (value),Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-007,railroad (exact_quote),The Master Plan Study on the Development of Syrian Railways,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,"the report names the operator GESR, never CFS"
+RS-064-007,other_names,CFS Zaes wagon,,"the report names the operator GESR, never CFS"
+RS-064-008,weight,22 t empty; 'loaded car weight' 58 t,22 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-008,weight (value),22 t empty; 'loaded car weight' 58 t,22 t empty,'loaded car weight' is ambiguous (gross or load); figure removed
+RS-064-008,railroad,Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-008,railroad (value),Syrian Railways (CFS),"Syrian Railways (General Establishment of Syrian Railways, GESR)","the report names the operator GESR, never CFS"
+RS-064-008,railroad (exact_quote),The Master Plan Study on the Development of Syrian Railways,Main particulars of rolling stocks of GESR are shown in Table 3.2.1.,"the report names the operator GESR, never CFS"
+RS-064-008,other_names,CFS Tagpps wagon,,"the report names the operator GESR, never CFS"
+RS-064-010,weight,30 tonnes (as moved by road on delivery),"30 tonnes (as printed, empty or loaded not stated)",source says only 'weigh 30 tonnes'
+RS-064-010,weight (value),30 tonnes (as moved by road on delivery),"30 tonnes (as printed, empty or loaded not stated)",source says only 'weigh 30 tonnes'
+RS-064-010,summary,"Tank cars built by Greenbrier's Polish factory for the Saudi Railway Company to carry molten sulphur and phosphoric acid. Three types were ordered, and a trade magazine reported 1,185 delivered by June 2018.","Tank cars of three types built by Greenbrier's Polish factory for the Saudi Railway Company to carry molten sulphur and phosphoric acid. A trade magazine reported 1,185 delivered by June 2018 and printed one length, 14.35 m, for all of them.",one record covers three types; made clear
+RS-064-011,country (exact_quote),training opportunities in maintenance and operation for Saudi engineers and technicians,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",old quote not returned as literal; confirmed quote used
+RS-064-011,country (source_link),https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,https://www.old.railwayage.com/?p=6728,old quote not returned as literal; confirmed quote used
+RS-064-011,country (source_type),newspaper,trade magazine,old quote not returned as literal; confirmed quote used
+RS-064-011,railroad (exact_quote),a $67 million contract with Freight Car America Inc. USA.,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",old quote not returned as literal; confirmed quote used
+RS-064-011,railroad (source_link),https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,https://www.old.railwayage.com/?p=6728,old quote not returned as literal; confirmed quote used
+RS-064-011,railroad (source_type),newspaper,trade magazine,old quote not returned as literal; confirmed quote used
+RS-064-011,maker (exact_quote),Chicago-based FreightCar America,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",old quote not returned as literal; confirmed quote used
+RS-064-011,maker (source_link),https://www.old.railwayage.com/?p=6728,https://www.old.railwayage.com/?p=6728,old quote not returned as literal; confirmed quote used
+RS-064-011,maker (source_type),trade magazine,trade magazine,old quote not returned as literal; confirmed quote used
+RS-064-011,price_new (exact_quote),a $67 million contract with Freight Car America Inc. USA.,"Saudi Railways Organization (SRO) has awarded FreightCar America a $67 million contract to supply 500 freight cars,",old quote not returned as literal; confirmed quote used
+RS-064-011,price_new (source_link),https://www.arabnews.com/business/67m-saudi-railway-contract-for-new-wagons-486431,https://www.old.railwayage.com/?p=6728,old quote not returned as literal; confirmed quote used
+RS-064-011,price_new (source_type),newspaper,trade magazine,old quote not returned as literal; confirmed quote used
+RS-064-011,what_it_pulled (exact_quote),"transportation of cement, cereals, limestone and ballast.","to supply the SRO with 500 wagons for transportation of cement, cereals, limestone and ballast.",fuller literal quote
+RS-064-011,number_built,,"500 ordered, all hopper kinds together",literal quote now obtained
+RS-064-011,summary,"Hopper cars ordered from FreightCar America by the Saudi Railways Organization for cement, cereals, limestone and ballast. A 2013 newspaper report gave a capacity of 100 tons per wagon and a contract worth $67 million.","An order of 500 freight cars from FreightCar America for the Saudi Railways Organization, covering hoppers for cement, cereals, limestone and ballast. Reports in 2013 put the contract at $67 million, and a newspaper gave a capacity of 100 tons per wagon.",order covers several hopper kinds; made clear
+RS-064-012,name (exact_quote),to supply 240 covered wagons for the carriage of granulated sulphur.,to supply 240 covered wagons for the carriage of granulated sulphur,sentence goes on; full stop removed
+RS-064-012,kind (exact_quote),to supply 240 covered wagons for the carriage of granulated sulphur.,to supply 240 covered wagons for the carriage of granulated sulphur,sentence goes on; full stop removed
+RS-064-012,number_built (exact_quote),to supply 240 covered wagons for the carriage of granulated sulphur.,to supply 240 covered wagons for the carriage of granulated sulphur,sentence goes on; full stop removed
+RS-064-012,what_it_pulled (exact_quote),to supply 240 covered wagons for the carriage of granulated sulphur.,to supply 240 covered wagons for the carriage of granulated sulphur,sentence goes on; full stop removed
+RS-064-014,maker,,TÜDEMSAŞ,literal quote now obtained
+RS-064-015,kind (exact_quote),the subsidiary of TCDD producing freight wagons.,has started tests of Talns type hopper wagon.,"old quote described the company, not the wagon"
+RS-064-016,tags,flat,,no source calls it a flat wagon
+RS-064-017,railroad (exact_quote),PT Kereta Api Indonesia,is a form of cooperation between PT Kereta Api Indonesia and PT Bukit Asam Tbk,fuller literal quote
+RS-064-017,maker (exact_quote),"PT. Industri Kereta Api (INKA), Madiun","This prototype or test object was a product of PT. Industri Kereta Api (INKA), Madiun",fuller literal quote
+RS-064-017,wheel_arrangement (exact_quote),Barber Type - 3 piece,This wagon is equipped with a Barber Type - 3 piece Bogie,quote did not show bogie
+RS-064-018,name (exact_quote),KKBW or coal freight wagon is one of the products developed by PT INKA which is used to transport mining products.,KKBW or coal freight wagon is one of the products developed by PT INKA,PDF text garbled after this point; trimmed to literal part
+RS-064-018,kind (exact_quote),KKBW or coal freight wagon is one of the products developed by PT INKA which is used to transport mining products.,KKBW or coal freight wagon is one of the products developed by PT INKA,PDF text garbled after this point; trimmed to literal part
+RS-064-018,maker (exact_quote),KKBW or coal freight wagon is one of the products developed by PT INKA which is used to transport mining products.,KKBW or coal freight wagon is one of the products developed by PT INKA,PDF text garbled after this point; trimmed to literal part
+RS-064-018,country (source_link),https://en.wikipedia.org/wiki/List_of_INKA_rolling_stock,https://en.wikipedia.org/wiki/List_of_Kereta_Api_Indonesia_rolling_stock_classes,old quote named no country
+RS-064-018,country (exact_quote),Primarily used in Sumatra for carrying coal.,"With payload of 50 metric tonnes of coal, it is one of the largest capacity wagons owned by Kereta Api Indonesia.",old quote named no country
+RS-064-018,railroad,,Kereta Api Indonesia,confirmed on opened page
+RS-064-018,railroad (fact),,Kereta Api Indonesia,added from opened page
+RS-064-018,wheel_arrangement (exact_quote),"Barber type, 3 pieces",Equipped with a Barber type bogie (3 pieces),fuller literal quote
+RS-064-018,track_gauge (exact_quote),1.067 mm,"track gauge of 1,067 mm",fuller literal quote
+RS-064-018,length (exact_quote),14.062 mm,"This car is 14,062 mm long",fuller literal quote
+RS-064-018,summary,"An INKA coal wagon for 1,067 mm gauge, used mainly for coal in Sumatra. The maker lists a 52,000 kg load, 14,062 mm length and 80 km/h top speed.","An INKA coal wagon for 1,067 mm gauge, used mainly for coal in Sumatra. The maker lists a 52,000 kg load (Wikipedia's class list says 50 tonnes), 14,062 mm length and 80 km/h top speed.",disagreement mentioned
+RS-064-018,capacity (fact),,50 tonnes,disagreeing source kept
+RS-064-019,maker (source_link),https://en.wikipedia.org/wiki/List_of_INKA_rolling_stock,https://www.inka.co.id/produk/gerbong-tangki-bahan-bakar?locale=en,generic quote replaced with maker's own
+RS-064-019,maker (source_type),Wikipedia,maker,generic quote replaced with maker's own
+RS-064-019,maker (exact_quote),INKA produces a variety of rolling stock.,"The Oil Tank Wagon produced by PT INKA (Persero) has a capacity of 40,000 kg or 50.6 cubic meters.",generic quote replaced with maker's own
+RS-064-020,name,"SRT container wagon, batch of 308 (CMC)","SRT freight wagon, batch of 308 (CMC)","article never calls the new wagons container wagons, only says they run from a container depot"
+RS-064-020,name (value),"SRT container wagon, batch of 308 (CMC)","SRT freight wagon, batch of 308 (CMC)","article never calls the new wagons container wagons, only says they run from a container depot"
+RS-064-020,what_it_pulled (fact),containers,,"article never calls the new wagons container wagons, only says they run from a container depot"
+RS-064-020,what_it_pulled,containers,,"article never calls the new wagons container wagons, only says they run from a container depot"
+RS-064-020,tags,container,,"article never calls the new wagons container wagons, only says they run from a container depot"
+RS-064-020,other_names,SRT container wagons 2016,,not in source
+RS-064-020,other_names,bogie container flat wagon,,not in source
+RS-064-020,summary,"A batch of 308 container wagons made in China for the State Railway of Thailand, costing 723 million baht. They work between the Lat Krabang container depot and Laem Chabang port and are rated at 20 tonnes per axle.","A batch of 308 freight wagons made in China for the State Railway of Thailand, costing 723 million baht. They are rated at 20 tonnes per axle.","article never calls the new wagons container wagons, only says they run from a container depot"
+RS-064-021,first_built (fact),by February 2016 (date handed over),,delivery or handover date is not a build date
+RS-064-021,first_built,by February 2016 (date handed over),,delivery or handover date is not a build date
+RS-064-024,first_built (fact),by December 2024 (first 60 delivered),,delivery or handover date is not a build date
+RS-064-024,first_built,by December 2024 (first 60 delivered),,delivery or handover date is not a build date
+RS-064-024,number_built (fact),,60 of the order had arrived by December 2024,"arrival kept as a count, not a build date"
+RS-064-021,number_built,120 (this order),120 (handed over February 2016),handover date kept with the count
+RS-064-021,number_built (value),120 (this order),120 (handed over February 2016),handover date kept with the count
+RS-064-024,tags,numerous,,221 only ordered; under 100 confirmed delivered
+RS-064-022,summary,"A batch of 100 brake vans, BV.15001 to 15100, made by the Taipei Railway Workshop for Thailand after a 1963 international tender. They had lookout platforms at both ends and projecting side windows, and BV.15092 was bought back for Taiwan in 2018.","A batch of 100 brake vans, BV.15001 to 15100, made by the Taipei Railway Workshop for Thailand at over US$530,000 in all. BV.15092 carries a 1965 builder's plate and was shipped back to Taiwan in 2018.",restates filled facts only
+RS-064-023,wheel_arrangement,,bogie (8 wheels),"source gives 2 bogies, 2 wheelsets each"
+RS-064-023,wheel_arrangement (fact),,bogie (two bogies),"source gives 2 bogies, 2 wheelsets each"
+RS-064-023,wheel_arrangement (fact),,bogie (8 wheels),"source gives 2 bogies, 2 wheelsets each"
+RS-064-023,tags,,bogie,"source gives 2 bogies, 2 wheelsets each"
+RS-064-023,tags,flat,,flat body not stated
+RS-064-023,weight (exact_quote),m0 = 56000 kg,"khối lượng toàn bộ toa xe khi đầy tải, m0 = 56000 kg",fuller literal quote
+RS-064-023,weight (english_translation),,"total mass of the wagon when fully loaded, m0 = 56000 kg",fuller literal quote
+RS-064-023,top_speed (exact_quote),V = 100 km/h,"vận tốc cấu tạo hay vận tốc tối đa theo thiết kế, với khổ đường ray 1000 mm, V = 100 km/h",fuller literal quote
+RS-064-023,top_speed (english_translation),,"construction speed or maximum design speed, with track gauge 1000 mm, V = 100 km/h",fuller literal quote
+RS-064-023,country (source_link),https://tcsj.utc.edu.vn/index.php/tcgtvt/article/download/489/408,https://www.vcci.com.vn/en/news/chi-dao-moi-cua-lanh-dao-chinh-phu-ve-du-an-to-hop-cong-nghiep-duong-sat,old quote showed no place
+RS-064-023,country (source_type),journal,trade association,old quote showed no place
+RS-064-023,country (exact_quote),do Công ty Cổ phần Xe lửa Dĩ An chế tạo,Đóng mới toa xe tại Nhà máy Xe lửa Dĩ An (tỉnh Bình Dương),old quote showed no place
+RS-064-023,country (english_translation),made by Di An Train Joint Stock Company,Building new wagons at the Di An Train Factory (Binh Duong province),old quote showed no place
+RS-064-025,country (source_link),https://info.korail.com/2005/eng/dept/dept_022.html,https://info.korail.com/infoeng/contents.do?key=1228,old quote named no country; operator's own site address used
+RS-064-025,country (year),2005,,old quote named no country; operator's own site address used
+RS-064-025,country (exact_quote),welcome to Korail,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",old quote named no country; operator's own site address used
+RS-064-026,country (source_link),https://info.korail.com/2005/eng/dept/dept_022.html,https://info.korail.com/infoeng/contents.do?key=1228,old quote named no country; operator's own site address used
+RS-064-026,country (year),2005,,old quote named no country; operator's own site address used
+RS-064-026,country (exact_quote),welcome to Korail,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",old quote named no country; operator's own site address used
+RS-064-027,country (source_link),https://info.korail.com/2005/eng/dept/dept_022.html,https://info.korail.com/infoeng/contents.do?key=1228,old quote named no country; operator's own site address used
+RS-064-027,country (year),2005,,old quote named no country; operator's own site address used
+RS-064-027,country (exact_quote),welcome to Korail,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",old quote named no country; operator's own site address used
+RS-064-028,country (source_link),https://info.korail.com/2005/eng/dept/dept_022.html,https://info.korail.com/infoeng/contents.do?key=1228,old quote named no country; operator's own site address used
+RS-064-028,country (year),2005,,old quote named no country; operator's own site address used
+RS-064-028,country (exact_quote),welcome to Korail,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",old quote named no country; operator's own site address used
+RS-064-029,country (source_link),https://info.korail.com/2005/eng/dept/dept_022.html,https://info.korail.com/infoeng/contents.do?key=1228,old quote named no country; operator's own site address used
+RS-064-029,country (year),2005,,old quote named no country; operator's own site address used
+RS-064-029,country (exact_quote),welcome to Korail,"240 Jungangno, Dong-gu, Daejeon 34618, Korea",old quote named no country; operator's own site address used
+RS-064-026,other_names,자갈차,,not in source
+RS-064-027,summary,A Korail container car equipped to supply refrigerated containers. It carries refrigerated containers.,A Korail container car. It carries refrigerated containers.,restates filled facts only
