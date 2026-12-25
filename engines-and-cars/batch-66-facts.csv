@@ -119,7 +119,6 @@ RS-066-013,maker,"Skoda, Czechoslovakia",,,https://en.wikipedia.org/wiki/ChS2,Wi
 RS-066-013,first_built,1958,,1958,https://en.wikipedia.org/wiki/ChS2,Wikipedia,It was manufactured by the Škoda Works in Czechoslovakia between 1958 and 1973.,
 RS-066-013,last_built,1973 in the text,,1973,https://en.wikipedia.org/wiki/ChS2,Wikipedia,It was manufactured by the Škoda Works in Czechoslovakia between 1958 and 1973.,
 RS-066-013,number_built,1062 (including the modernised version),,,https://www.skodagroup.com/cs/stranka/historie,maker,Lokomotiv tohoto typu včetně modernizované verze bylo dodáno celkem 1062 kusů.,"In all 1062 locomotives of this type were delivered, including the modernised version."
-RS-066-013,wheel_arrangement,two three-axle bogies (Co-Co),,,https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_64.exe?C21COM=2&I21DBN=KN&P21DBN=KN&Z21ID=&Image_file_name=umm\umm_13971.pdf&IMAGE_FILE_DOWNLOAD=1,book of the day,"а у ЧС2, ЧС2Т, ЧС4, ЧС4Т – трехосные","while the ChS2, ChS2T, ChS4 and ChS4T have three-axle [bogies]"
 RS-066-013,track_gauge,"1,524 mm / 1,520 mm (Russian gauge)",mm,,https://en.wikipedia.org/wiki/ChS2,Wikipedia,"1,524 mm (5 ft)",
 RS-066-013,power,4200 kW,kW,,https://www.skodagroup.com/cs/stranka/historie,maker,Pro export pak stejnosměrná rychlíková lokomotiva s výkonem 4200 kW pro rychlost 160 km/hod.,Then for export a DC express locomotive with a power of 4200 kW for a speed of 160 km/h.
 RS-066-013,top_speed,design: 160 km/h,km/h,,https://www.skodagroup.com/cs/stranka/historie,maker,Pro export pak stejnosměrná rychlíková lokomotiva s výkonem 4200 kW pro rychlost 160 km/hod.,Then for export a DC express locomotive with a power of 4200 kW for a speed of 160 km/h.
@@ -148,7 +147,6 @@ RS-066-015,maker,"Skoda, Czechoslovakia",,,https://en.wikipedia.org/wiki/ChS4,Wi
 RS-066-015,first_built,1963,,1963,https://en.wikipedia.org/wiki/ChS4,Wikipedia,1963-1972,
 RS-066-015,last_built,1972,,1972,https://en.wikipedia.org/wiki/ChS4,Wikipedia,1963-1972,
 RS-066-015,number_built,230 delivered,,,https://www.abicko.cz/clanek/precti-si-technika/24565/masinky-v-abc-osud-ceskoslovenskych-lokomotiv-v-piko-a-sovetskem-svazu.html,magazine,konečná dodávka se zastavila na počtu 230 strojů,the final delivery stopped at 230 machines
-RS-066-015,wheel_arrangement,two three-axle bogies (Co-Co),,,https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_64.exe?C21COM=2&I21DBN=KN&P21DBN=KN&Z21ID=&Image_file_name=umm\umm_13971.pdf&IMAGE_FILE_DOWNLOAD=1,book of the day,"а у ЧС2, ЧС2Т, ЧС4, ЧС4Т – трехосные","while the ChS2, ChS2T, ChS4 and ChS4T have three-axle [bogies]"
 RS-066-015,track_gauge,"1,524 mm / 1,520 mm (Russian gauge)",mm,,https://en.wikipedia.org/wiki/ChS4,Wikipedia,"1,524 mm (5 ft)",
 RS-066-015,length,19.980 m,m,,https://en.wikipedia.org/wiki/ChS4,Wikipedia,19.980 m (65 ft 6.6 in),
 RS-066-015,weight,123 t,t,,https://en.wikipedia.org/wiki/ChS4,Wikipedia,123 t (121 long tons; 136 short tons),
@@ -158,6 +156,7 @@ RS-066-015,fuel_or_current,25 kV 50 Hz AC,,,https://en.wikipedia.org/wiki/ChS4,W
 RS-066-015,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/ChS4,Wikipedia,"is an electric mainline AC passenger locomotive used in Russia, Belarus, and Ukraine.",
 RS-066-015,survivors_today,"shown in the Moscow Railway museum, per an undated magazine article (checked 2026-12-25)",,,https://modelist-konstruktor.com/avtosalon/muzej-moskovskoj-zheleznoj-dorogi,magazine,"чехословацкие электровозы ЧС2, ЧС2к, ЧСЗ и ЧС4","the Czechoslovak electric locomotives ChS2, ChS2k, ChS3 and ChS4"
 RS-066-015,number_built,"232 (total produced, per Wikipedia)",,,https://en.wikipedia.org/wiki/ChS4,Wikipedia,232,
+RS-066-015,wheel_arrangement,six axles,,,https://www.skodagroup.com/cs/stranka/historie,maker,šestinápravová elektrická lokomotiva o výkonu 5100 kW a nasazena na trať Moskva-Kyjev,"six-axle electric locomotive with a power of 5100 kW, put on the Moscow-Kiev line"
 RS-066-016,country,Soviet Union,,,https://en.wikipedia.org/wiki/Novocherkassk_Electric_Locomotive_Plant,Wikipedia,"is based in the Russian town of Novocherkassk, Rostov Region.",
 RS-066-016,maker,Novocherkassk Electric Locomotive Works,,,https://en.wikipedia.org/wiki/Novocherkassk_Electric_Locomotive_Plant,Wikipedia,VL82 (ВЛ82) (1966–79),
 RS-066-016,first_built,1966,,1966,https://en.wikipedia.org/wiki/Novocherkassk_Electric_Locomotive_Plant,Wikipedia,VL82 (ВЛ82) (1966–79),

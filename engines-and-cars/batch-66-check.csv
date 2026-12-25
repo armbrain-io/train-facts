@@ -86,40 +86,16 @@ RS-066-033,pulling_force fact value,starting 450 / 350 kN (160 / 200 km/h versio
 RS-066-033,top_speed,design: 200 km/h (a 160 km/h version was also planned),maximum: 160 / 200 km/h (as printed),article prints '160 / 200' and '450 / 350' for one locomotive and describes no separate versions
 RS-066-033,top_speed fact value,design: 200 km/h (a 160 km/h version was also planned),maximum: 160 / 200 km/h (as printed),article prints '160 / 200' and '450 / 350' for one locomotive and describes no separate versions
 RS-066-030,what_it_pulled fact exact_quote,магистральные пассажирские электровозы ЭП2К-380 становятся основными,"магистральные пассажирские электровозы ЭП2К-380 становятся основными на участках, электрифицированных на постоянном токе",old quote did not show DC lines
-RS-066-002,first_built,1932 (6 November),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,fuel_or_current,3000 V overhead line,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,length,16018 mm,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,maker,"Dinamo works, Moscow (completed the first engine)",,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,number_built,145 (whole series),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,power,6 x 340 kW (hourly rating of traction motors),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,survivors_today,"1980 article lists VL19-01 at Khashuri, VL19-35 at Perm II, VL19-40 at Kandalaksha; present state not confirmed (checked 2026-12-25)",,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,top_speed,design: 85 km/h,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,weight,114 t (construction weight),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,what_it_pulled,"freight trains, e.g. VL19-40 from Kandalaksha",,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-002,wheel_arrangement,0-30-0+0-30-0 (Co+Co),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,first_built,1938 (September),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,fuel_or_current,3000 V overhead line,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,known_faults,in time lacked power and speed (VL22M),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,length,16480 mm,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,maker,"Dinamo works (first postwar VL22M, No. 184); Novocherkassk works (VL22M)",Novocherkassk works (VL22M),"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,number_built,VL22: 38; VL22M: 1788 built by Novocherkassk 1946-1958,VL22M: 1788 built by Novocherkassk 1946-1958,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,power,6 x 340 kW (hourly rating of traction motors); 2400 kW hourly rating (VL22M batch),2400 kW hourly rating (VL22M batch),"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,top_speed,design: 85 km/h with 1:3.74 gearing; design: 70 km/h with 1:4.45 gearing,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,weight,132 t in working order with ballast; 124 t construction weight,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,what_it_pulled,freight trains,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-004,wheel_arrangement,0-30-0+0-30-0 (Co+Co),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-005,first_built,"1953 (March, prototype N8-001)",,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-005,replaced_by,VL10,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-005,what_it_pulled,freight trains,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-006,designer,Novocherkassk works' own specialists,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-006,maker,Novocherkassk Electric Locomotive Works (NEVZ),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-006,wheel_arrangement,six axles (arrangement not printed),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-010,power,"4,880 or 6,400 kW depending on version; VL80K: 6520 kW hourly rating","4,880 or 6,400 kW depending on version","rested on a fan or shop site, which may only be used to find better sources"
-RS-066-010,what_it_pulled,VL80K: trains of 5-7 thousand tonnes,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-011,first_built,1961 (first engine),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-011,maker,"Tbilisi Electric Locomotive Works; Novocherkassk works, 1969-1976",,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-011,power,5200 kW (hourly rating),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-011,pulling_force,39 500 kgf (hourly rating),,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-011,top_speed,design: 100 km/h,,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-011,weight,"184 t (engine, with two-thirds of its sand)",,"rested on a fan or shop site, which may only be used to find better sources"
-RS-066-016,fuel_or_current,"VL82M: dual supply, 25 kV AC and 3000 V DC",,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,summary,"The VL19 was a six-axle electric locomotive whose first example left the Dinamo works on 6 November 1932. A total of 145 were built, each with six 340 kW motors and a design speed of 85 km/h.","The VL19 was a Soviet electric locomotive class. Its other details were found only on an enthusiast site, so they are left blank until a better source turns up.",Removed figures that had rested only on an enthusiast site
+RS-066-004,summary,"The VL22 was a six-axle freight electric locomotive first built in September 1938, with 38 made before the VL22M version. Novocherkassk built 1788 VL22M engines between 1946 and 1958.","The VL22M was a Soviet electric locomotive, and Novocherkassk built 1,788 of them between 1946 and 1958. A university library source gives an hourly power of 2,400 kW for one batch.",Removed figures that had rested only on an enthusiast site
+RS-066-005,summary,"The VL8 was an eight-axle, two-section freight electric locomotive whose prototype N8-001 appeared in March 1953. A total of 1,722 is given for the class, built up to 1967, and the VL10 displaced it.","The VL8 was an eight-axle Soviet electric locomotive for 3,000 volts direct current, built at Tbilisi and Novocherkassk. Wikipedia gives 1,722 for the class, with building ending in 1967.",Removed figures that had rested only on an enthusiast site
+RS-066-006,summary,The VL23 was a six-axle electric locomotive designed and built by the Novocherkassk works. One is on display in the Moscow Railway museum according to a magazine article.,The VL23 was a Soviet electric locomotive class. One is shown in the Moscow Railway museum according to an undated magazine article.,Removed figures that had rested only on an enthusiast site
+RS-066-010,summary,"The VL80 was an eight-axle electric locomotive first made in 1961 and built until 1995; the Novocherkassk works was its maker. Wikipedia counts 4,921 of all versions, and the VL80K version had an hourly power of 6520 kW.","The VL80 was a Soviet electric locomotive built at Novocherkassk from 1961 to 1995. Wikipedia counts 4,921 of all versions, with power of 4,880 or 6,400 kW depending on the version.",Removed figures that had rested only on an enthusiast site
+RS-066-011,summary,"The VL10 was an eight-axle DC freight electric locomotive, first turned out at Tbilisi in 1961 and also built at Novocherkassk in 1969-1976. It has a mass of 184 t, an hourly power of 5200 kW and a design speed of 100 km/h.","The VL10 was a Soviet electric locomotive for 3,000 volts direct current that pulled freight trains. Wikipedia counts 2,881 in all.",Removed figures that had rested only on an enthusiast site
+RS-066-016,summary,"The VL82 was a dual-supply electric locomotive built at Novocherkassk from 1966 to 1979, developed from the VL80K. The VL82M version could work on both 25 kV alternating current and 3000 V direct current.",The VL82 was a Soviet electric locomotive class built by the Novocherkassk works from 1966 to 1979. Its current system and other details are left blank until a better source turns up.,Removed figures that had rested only on an enthusiast site
+RS-066-013,wheel_arrangement,two three-axle bogies (Co-Co),,textbook address gave 502 Bad Gateway in the browser too; no other source
+RS-066-015,wheel_arrangement,two three-axle bogies (Co-Co),,textbook address gave 502 Bad Gateway in the browser too; no other source
+RS-066-015,wheel_arrangement,,six axles,kept what the already cited Czech quote states
+RS-066-019-P02,description,"VL11M three-section engine at Alexandrov, against the light","VL11M-404 (section A leading), a three-section engine at Alexandrov, against the light","number painted on the engine is 404A, not 406"
+RS-066-019-P02,how_confirmed,"Page names VL11M-406; ВЛ11М seen on the front, last figures unclear","ВЛ11М-404А read on the front in a close-up; the page and file name say VL11M-406, which does not match the paint","number painted on the engine is 404A, not 406"
+RS-066-013-P02,how_confirmed,Page names ChS2-629; faint ЧС2 number on the front,ЧС2 and a faint 629 read on the lamp bar in a close-up; page names ChS2-629,number read in close-up

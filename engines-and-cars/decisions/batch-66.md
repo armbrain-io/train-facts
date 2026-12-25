@@ -1,0 +1,140 @@
+
+## Checking (2026-12-25 11:19 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-66-check.csv. No record was removed.
+- No usable picture: 001.
+- Figures that rested only on an enthusiast site (including reprints of books and magazines hosted there) were removed from RS-066-002, 004, 005, 006, 010, 011 and 016. The links are in leads-66.csv; a library copy would restore them.
+- A university textbook returned server errors, so the wheel arrangement for 013 was removed.
+
+## Calls and gaps by record
+
+- RS-066-001: The GE page does not print the Soviet class letter S; class identity rests on the eight GE engines for the Suram Pass and was not confirmed on an opened page.
+- RS-066-001: maker and first_built left empty: the page gives an order and an arrival date, not a build date.
+- RS-066-001: The Soviet-built Ss copies are not covered: no page about them could be opened.
+- RS-066-001: searched, none found: front, side, cab, drawing
+- RS-066-001 (pictures): No picture with clear rights found; other period pictures have no named author.
+- RS-066-002: last_built left empty: only a paraphrase (1939) was returned, not a literal quote.
+- RS-066-002: Magazine article is read from a web reprint on ukrtrains.narod.ru, which names the magazine and issue; the original page was not seen.
+- RS-066-002: searched, none found: front, side, cab, drawing
+- RS-066-003: The source calls it the first domestic electric locomotive; this conflicts with the VL19 of 1932, so that claim is not used as a value.
+- RS-066-003: maker left empty: the page places it in its Kolomna works section but does not name the builder in a quotable sentence.
+- RS-066-003: searched, none found: cab, drawing
+- RS-066-004: The Moscow museum article says VL22 was produced in Novocherkassk from 1938; that disagrees with the 1946 start of VL22M production and is not used for the maker.
+- RS-066-004: Magazine article is read from a web reprint on ukrtrains.narod.ru, which names the magazine and issue; the original page was not seen.
+- RS-066-004: The same article describes a VL22M in the Moscow museum at Rizhsky station, but no literal survivor quote was returned; field left empty.
+- RS-066-004: searched, none found: side, cab, drawing
+- RS-066-005: Wikipedia gives 1953, 1955-1967 as build dates in its table but 1957-1967 for Tbilisi output in its text.
+- RS-066-005: Magazine article is read from a web reprint on ukrtrains.narod.ru, which names the magazine and issue; the original page was not seen.
+- RS-066-005: searched, none found: side, cab, drawing
+- RS-066-006: Build years, count and dimensions left empty: the detailed pages would not load.
+- RS-066-006: The 1987 article prints the works as NZVZ in places, a misprint for NEVZ.
+- RS-066-006: Magazine article is read from a web reprint on ukrtrains.narod.ru, which names the magazine and issue; the original page was not seen.
+- RS-066-006: searched, none found: side, cab, drawing
+- RS-066-007: The later class name VL61 is from search results only and is not printed on the opened page.
+- RS-066-007: Gudok calls the NO the prototype for the VL60; that is not evidence of replacement, so replaced_by is empty.
+- RS-066-007: searched, none found: side, cab, drawing
+- RS-066-008: The RGUPS review dates the VL60 loosely to the 1950-1955 plan period, against 1957 in Wikipedia; 1957 kept.
+- RS-066-008: Its 'first AC locomotive' claim conflicts with the earlier NO class (RS-066-007) and is not used as a value.
+- RS-066-008: A 2021 USURT textbook table gives VL60K figures, but the page text is scrambled, so power, weight and speed stay empty.
+- RS-066-008: searched, none found: side, cab, drawing
+- RS-066-009: first_built left empty: the source says a first unit was tested in France in April 1959, but no build date.
+- RS-066-009: The printed 790 kW is not credible for the whole engine; kept as printed with a note.
+- RS-066-009: searched, none found: front, cab, drawing
+- RS-066-010: Sources give 1961 to 1995 as '33 years'; the span wording is Wikipedia's.
+- RS-066-010: Later versions (VL80T, R, S) are kept in this record unless the 1970-onward helper files them separately.
+- RS-066-010: Magazine article is read from a web reprint on ukrtrains.narod.ru, which names the magazine and issue; the original page was not seen.
+- RS-066-010: Wikipedia's total of 4,921 does not match the sum of its own version counts (5,135); the page does not explain it.
+- RS-066-010: searched, none found: side, cab, drawing
+- RS-066-011: Modelist-Konstruktor 1987 says the VL10 began displacing the VL8 from 1961, but that is only the prototype year.
+- RS-066-011: An untitled manual scan on a simulator site gave 5360 kW, 32 840 mm and series building from 1967; not used because the publication cannot be identified.
+- RS-066-011: searched, none found: side, cab, drawing
+- RS-066-012: The Sprava zeleznic journal article on the E 499.0 (No. 8/2023) could not be opened (robots file unreachable).
+- RS-066-012: TechInsider says mass deliveries began in 1959.
+- RS-066-012: searched, none found: side, cab, drawing
+- RS-066-012 (pictures): Only one picture found under this class name.
+- RS-066-013: The USURT textbook gives a 180 km/h design speed for Skoda passenger engines as a group; Skoda's own 160 km/h is kept.
+- RS-066-013: Wikipedia splits the total into 942 ChS2/ChS2K and 120 ChS2T, which agrees with 1062.
+- RS-066-013: searched, none found: side, cab, drawing
+- RS-066-014: power left empty: Wikipedia prints 2,000 hp (1,500 kW), which is below the 2344 kW it gives for the related ChS1 and looks wrong.
+- RS-066-014: The museum article prints the name as 'ChSZ', a misprint for ChS3.
+- RS-066-014: searched, none found: side, cab, drawing
+- RS-066-015: Count: 230 (ABC magazine) against 232 (Wikipedia).
+- RS-066-015: The USURT textbook gives a design speed of 180 km/h for the ChS4 and ChS4T, against 160 km/h in Wikipedia.
+- RS-066-015: Skoda's page gives the 5100 kW, Moscow-Kiev type without printing the name ChS4; matched by the 5,100 kW and dates in Wikipedia.
+- RS-066-015: ABC prints the gauge as 1624 mm, an evident misprint, not used.
+- RS-066-015: searched, none found: side, cab, drawing
+- RS-066-016: The USURT textbook dates VL82M production to 1972-1974, while Wikipedia dates the VL82 family to 1966-1979.
+- RS-066-016: Wikipedia's Novocherkassk works page supports maker and country by listing the class among that works' products.
+- RS-066-016: searched, none found: side, cab, drawing
+- RS-066-019: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-019: Main data rest on English Wikipedia; no maker page could be opened (tevz.ru only in an archive).
+- RS-066-019: replaced_by: the same Graff article also says the 2ES6 is to replace the VL11 (see RS-066-031).
+- RS-066-019: Length and pulling force are for the late VL11M/6 version from table 4 of the Graff article, not the 1975 build.
+- RS-066-019: searched, none found: side, cab, drawing
+- RS-066-020: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-020: The textbook gives 10,000 kW; Wikipedia separates 9,360 kW continuous from 10,020 kW short term. Both kept.
+- RS-066-020: The textbook's 'most powerful in the world' wording is quoted, not restated as fact.
+- RS-066-020: searched, none found: front, cab, drawing
+- RS-066-021: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-021: Almost all data rest on English Wikipedia, which cites a 2002 crew handbook.
+- RS-066-021: The textbook confirms a VL15 body and running gear were the base of the 2007 gas turbine engine GT1-001 (held in batch 039).
+- RS-066-021: searched, none found: side, cab, drawing
+- RS-066-022: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-022: first_built left empty: the magazine dates only the series of 10 (1979-1980) and shows tests in 1975-1979; prototype count and year were not found on an allowed page.
+- RS-066-022: A 1976 journal abstract (trid.trb.org/View/67612) already lists type 66E among Skoda locomotives.
+- RS-066-022: Magazine wording about 'fastest' is quoted only.
+- RS-066-022: searched, none found: side, cab, drawing
+- RS-066-023: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-023: Wikipedia is the main source; the maker's history page confirms only the end of the last 82 E series in the 1990s.
+- RS-066-023: Power, length and weight left empty: found only on hobby sites.
+- RS-066-023: searched, none found: side, cab, drawing
+- RS-066-024: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-024: Only Wikipedia was open to us for figures; it does not say whether 7,200 kW is hourly or continuous.
+- RS-066-024: Axle arrangement and weight left empty because the page read did not give them.
+- RS-066-024: searched, none found: side, cab, drawing
+- RS-066-025: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-025: Sources disagree on the start: 1992 (Wikipedia plant list) or 1995 (university textbook). Both kept.
+- RS-066-025: Textbook: 'На базе секции электровоза ВЛ85' (on the basis of a VL85 section) supports the summary.
+- RS-066-025: Power, length and weight left empty: found only on hobby sites.
+- RS-066-025: searched, none found: side, cab, drawing
+- RS-066-026: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-026: Wikipedia ties the 450 million rubles to a 2005 order for 11 engines; its count of 12 includes the 1998 prototype.
+- RS-066-026: Graff's table shows a second, higher power figure (9500/7200); its meaning is unclear, so it was left out.
+- RS-066-026: searched, none found: side, cab, drawing
+- RS-066-027: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-027: Counts disagree: Graff's 2012 table prints 'ЭП1 – 740; ЭП1M – 381; ЭП1П – 296', which looks like the last running numbers of a shared series, so it was not used.
+- RS-066-027: Start year: 1998 (Wikipedia EP1 page) or 1999 (Wikipedia plant page, and Graff's text); both kept.
+- RS-066-027: searched, none found: cab, drawing
+- RS-066-028: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-028: Weights: the maker's 2024 brochure gives 200 ± 4 t adhesive for two sections; Graff's 2012 table gives 192.
+- RS-066-028: Brochure prints '1880+' as a separate figure beside the quoted sentence.
+- RS-066-028: The maker's 2014 journal gives 6200 kW for the 2ES5K, the 2024 brochure 6120 kW continuous and 6560 kW hourly.
+- RS-066-028: searched, none found: side, cab, drawing
+- RS-066-029: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-029: The Graff article carries a 2012 issue date but states a stock figure 'at the start of 2013'; kept as printed.
+- RS-066-029: The gauge was not stated for this type on the pages read, so track_gauge is empty.
+- RS-066-029: Maker's journal 03/2014 said series building of the three-section 3ES4K would start in 2015.
+- RS-066-029: searched, none found: front, side, cab, drawing
+- RS-066-030: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-030: A running number of 517 does not prove 517 were built; worded that way in number_built.
+- RS-066-030: searched, none found: side, three-quarter, cab, drawing
+- RS-066-030 (pictures): Many more EP2K pictures exist on Commons in per-engine categories; not searched further.
+- RS-066-031: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-031: The maker's '1570 of this series' may include three-section 3ES6 engines; the sheet does not say.
+- RS-066-031: Weight is a table cell in Graff (2012), table 2.
+- RS-066-031: Graff also says these engines are to replace the outdated VL11.
+- RS-066-031: searched, none found: front, cab, drawing
+- RS-066-032: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-032: The maker's English table prints 784 / 1176 beside 'coupling weight'; that is the starting force misplaced by translation. The Russian row on the same page gives 200 / 300 t and was used.
+- RS-066-032: The same table prints 8800 kW maximum for both the two- and three-section engine; the second figure looks like a misprint.
+- RS-066-032: searched, none found: front, side, cab, drawing
+- RS-066-033: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-033: Railway Gazette's length cell is garbled (2·5), so length is empty.
+- RS-066-033: Railway Gazette's units for tractive effort were not visible; 450 is also in Graff's table in kN.
+- RS-066-033: 200 were ordered in 2010; the textbook counts 77 built by July 2020.
+- RS-066-033: searched, none found: side, cab, drawing
+- RS-066-034: Facts read 25 Dec 2026 through a text fetch; ru.wikipedia and ru.ruwiki pages could not be opened.
+- RS-066-034: No count of engines built was found on an allowed page.
+- RS-066-034: Tests were completed in summer 2023 according to the maker's fact sheet.
+- RS-066-034: Not covered for lack of space in the ID range: 2ES5 Skif, 2ES7, EP200, VL86F, ChS6.
+- RS-066-034: searched, none found: front, side, cab, drawing

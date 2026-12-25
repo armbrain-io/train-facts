@@ -2077,3 +2077,35 @@ RS-065-029,"TVZ double-deck car, model 61-4492 (Aurora)",61-4492; 61-4492.02; в
 RS-065-030,"TVZ enlarged (gauge T) compartment car, model 61-4533",61-4533; вагон габарита Т,65,passenger car,Russia,Russian Railways (RZD),,,,passenger; compartment,0,no,no,batch-65.csv
 RS-065-031,"TVZ enlarged (gauge T) crew car, model 61-4535",61-4535; штабной вагон габарита Т,65,passenger car,Russia,,,,,passenger,0,no,no,batch-65.csv
 RS-065-032,Kambarka accessible narrow gauge coach VP750-DITS,ВП750-ДИТС; VP750,65,passenger car,Russia,,,,"750 mm (design suitable for 600 to 1,000 mm)",passenger; narrow-gauge,0,no,no,batch-65.csv
+RS-066-001,General Electric Suram Pass locomotives (class S),С; С10; Type 3000 V DC (contract wording); Suram type,66,electric,Soviet Union,Transcaucasian Railway,,,,mountain,0,no,no,batch-66.csv
+RS-066-002,VL19,ВЛ19; VL19-01; Вл19,66,electric,Soviet Union,,,,,goods; preserved; numerous,2,no,no,batch-66.csv
+RS-066-003,PB21,ПБ21; ПБ21-01; PB21-01,66,electric,Soviet Union,,1930s,2-3-2 (2-Co-2),,passenger,1,no,no,batch-66.csv
+RS-066-004,VL22 and VL22M,ВЛ22; ВЛ22М; VL22M; ВЛ22м; VL22-146,66,electric,Soviet Union,,,,,goods; numerous,2,no,no,batch-66.csv
+RS-066-005,VL8,ВЛ8; N8; Н8; Н8-001; VL8M; ВЛ8М,66,electric,Soviet Union,,,20+20+20+20 (Bo+Bo+Bo+Bo),"1,520 mm",goods; preserved; numerous,1,no,no,batch-66.csv
+RS-066-006,VL23,ВЛ23; VL-23,66,electric,Soviet Union,,,,,preserved,2,no,no,batch-66.csv
+RS-066-007,NO,НО; NO; ВЛ61; VL61; Новочеркасский однофазный,66,electric,Soviet Union,,,,,,2,no,no,batch-66.csv
+RS-066-008,VL60,ВЛ60; N6O; Н6О; VL60K; ВЛ60К,66,electric,Soviet Union,,1950s,six axles (arrangement not printed),,goods,2,no,no,batch-66.csv
+RS-066-009,Class F,Ф; Фр; Фп; T; FR; FP; Alstom F,66,electric,Soviet Union,Krasnoyarsk Railway,,3o-3o (Co-Co),1520 mm,mixed-traffic; broad-gauge; preserved,1,yes,no,batch-66.csv
+RS-066-010,VL80,ВЛ80; VL80K; VL80T; VL80R; VL80S; ВЛ80К; ВЛ80Т; ВЛ80Р; ВЛ80С,66,electric,Soviet Union,,1960s,Bo'Bo'+Bo'Bo',"1,520 mm",goods; numerous,2,no,no,batch-66.csv
+RS-066-011,VL10,ВЛ10; T8; Т8; Т8-001; VL10U; ВЛ10У,66,electric,Soviet Union,,,20-20-20-20 (Bo-Bo-Bo-Bo),1520 mm,goods; numerous,2,no,no,batch-66.csv
+RS-066-012,ChS1,ЧС1; CHS1; 24Е0 (works type as printed in Wikipedia),66,electric,Soviet Union,,1950s,20-20 (Bo-Bo),1520 mm,passenger; numerous; preserved,1,no,no,batch-66.csv
+RS-066-013,ChS2,ЧС2; CHS2; Cheburashka (nickname); Чебурашка; ChS2T (modernised version); ChS2K,66,electric,Soviet Union,,1950s,,"1,524 mm / 1,520 mm (Russian gauge)",passenger; express; numerous; preserved,2,no,no,batch-66.csv
+RS-066-014,ChS3,ЧС3; CHS3,66,electric,Soviet Union,,1960s,Bo'Bo',"1,524 mm / 1,520 mm (Russian gauge)",passenger; preserved,1,no,no,batch-66.csv
+RS-066-015,ChS4,"ЧС4; CHS4; Аквариум (nickname, Aquarium)",66,electric,Soviet Union,,1960s,six axles,"1,524 mm / 1,520 mm (Russian gauge)",passenger; numerous; preserved,1,no,no,batch-66.csv
+RS-066-016,VL82,ВЛ82; VL82M; ВЛ82М,66,electric,Soviet Union,,1960s,,,,2,no,no,batch-66.csv
+RS-066-019,VL11,ВЛ11; VL11M; ВЛ11М; VL11M/6; ВЛ11М/6,66,electric,Soviet Union,"Russian Railways (RZhD), Ukrainian Railways (UZ), Georgian Railway",1970s,Bo'Bo'+Bo'Bo' (two sections; can be built with three or four),1520 mm / 1524 mm,goods; broad-gauge; numerous,2,no,no,batch-66.csv
+RS-066-020,VL85,ВЛ85,66,electric,Soviet Union,East-Siberian Railway and Krasnoyarsk Railway (Russian Railways),1980s,"Bo'Bo'Bo'+Bo'Bo'Bo' (12 axles, two sections)",1520 mm / 1524 mm,goods; broad-gauge; numerous,1,yes,no,batch-66.csv
+RS-066-021,VL15,ВЛ15; VL15S; ВЛ15С; VL15A; ВЛ15А,66,electric,Soviet Union,Russian Railways (RZhD); Apatit company,1980s,"Bo-Bo-Bo+Bo-Bo-Bo (12 axles, two sections)",1520 mm / 1524 mm,goods; broad-gauge,2,no,no,batch-66.csv
+RS-066-022,ChS200,ЧС200; CS200; Skoda 66E,66,electric,Soviet Union,"Soviet railways, St. Petersburg (Leningrad)-Moscow line",,"eight axles, two sections",,express; passenger,1,no,no,batch-66.csv
+RS-066-023,ChS7,ЧС7; CS7; Skoda 82E,66,electric,Soviet Union,"Russian Railways (RZhD) and Ukrainian Railways (UZ), after the Soviet railways",1980s,"2(2o-2o), two sections",1520 mm / 1524 mm,passenger; broad-gauge; numerous,1,no,no,batch-66.csv
+RS-066-024,ChS8,ЧС8; CS8; Skoda 81E,66,electric,Soviet Union,Russian Railways (RZhD) and Ukrainian Railways (UZ),1980s,,1520 mm / 1524 mm,passenger; broad-gauge,1,no,no,batch-66.csv
+RS-066-025,VL65,ВЛ65,66,electric,Russia,"Russian Railways: East Siberian, Transbaikal and North Caucasian lines",1990s,,,mixed-traffic,1,no,no,batch-66.csv
+RS-066-026,EP10,ЭП10,66,electric,Russia,Russian Railways (RZD),1990s,Bo-Bo-Bo,1520 mm,passenger; express; broad-gauge,1,no,yes,batch-66.csv
+RS-066-027,EP1 (with EP1M and EP1P),ЭП1; EP1M; ЭП1М; EP1P; ЭП1П,66,electric,Russia,Russian Railways,1990s,Bo-Bo-Bo,1520 mm / 1524 mm,passenger; broad-gauge; numerous,2,yes,no,batch-66.csv
+RS-066-028,2ES5K Yermak (with 3ES5K and 4ES5K),2ЭС5К; 3ЭС5К; 4ЭС5К; Ermak; Ермак; Yermak; 2EL5,66,electric,Russia,Russian Railways (Trans-Siberian and Baikal-Amur lines); also sold to Uzbekistan and Ukraine,2000s,2 x (2o-2o); 3ES5K 3 x (2o-2o); 4ES5K 4 x (2o-2o),1520 mm,goods; broad-gauge; numerous,2,no,no,batch-66.csv
+RS-066-029,2ES4K Donchak,2ЭС4К; 3ЭС4К; Donchak; Дончак,66,electric,Russia,Russian Railways,2000s,,,goods; numerous,1,no,no,batch-66.csv
+RS-066-030,EP2K,ЭП2К,66,electric,Russia,Russian Railways,2000s,3o-3o,1520 mm,passenger; broad-gauge; numerous,1,no,no,batch-66.csv
+RS-066-031,2ES6 Sinara,2ЭС6; 3ES6; 3ЭС6; Sinara; Синара,66,electric,Russia,"Russian Railways (RZD), first the Sverdlovsk Railway",2000s,2(2o-2o); 3ES6 3(2o-2o),1520 mm,goods; broad-gauge; numerous,1,yes,no,batch-66.csv
+RS-066-032,2ES10 Granit,2ЭС10; 3ES10; 3ЭС10; Granit; Гранит; Granite,66,electric,Russia,Russian Railways,2010s,2(2o-2o); 3ES10 3(2o-2o),1520 mm,goods; broad-gauge; numerous,1,no,no,batch-66.csv
+RS-066-033,EP20,ЭП20; Olimp; Олимп,66,electric,Russia,Russian Railways (RZD),2010s,Bo-Bo-Bo,1520 mm,express; passenger; broad-gauge,1,no,yes,batch-66.csv
+RS-066-034,3ES8 Malakhit (with 2ES8),3ЭС8; 2ES8; 2ЭС8; Malakhit; Малахит; Malachite,66,electric,Russia,"Russian Railways, October Railway",2020s,3(2o-2o); 2ES8 2(2o-2o),1520 mm,goods; broad-gauge,1,no,no,batch-66.csv
