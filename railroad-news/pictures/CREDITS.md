@@ -740,6 +740,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: محمد عبد الله العربي, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:%D9%82%D8%B7%D8%A7%D8%B1_1091_%D8%A8%D9%85%D8%AD%D8%B7%D8%A9_%D9%82%D8%B7%D8%A7%D8%B1_%D8%BA%D9%84%D9%8A%D8%B2%D8%A7%D9%86_(%D8%AE%D8%B7_%D8%BA%D9%84%D9%8A%D8%B2%D8%A7%D9%86_-_%D9%88%D9%87%D8%B1%D8%A7%D9%86).jpg>
   - Saved as: files/131-013-P1 (stories 131-013)
+- **Railway Station Kumasi 2005.jpg**
+  - License: CC BY 2.0
+  - Rights holder: ...some guy (Flowizm)
+  - Credit line: ...some guy (Flowizm), CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station_Kumasi_2005.jpg>
+  - Saved as: files/132-001-P1 (stories 132-001, 90-023)
 - **Tarkwa Railway, Ghana.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Enock4seth
@@ -974,6 +980,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Illustrated News (New York), 27 August 1853, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Scene_of_the_late_disaster_on_the_Providence_and_Worcester_R.R._-_IN_(NY)_1853.jpg>
   - Saved as: files/15-010-P2 (stories 15-010)
+- **한강철교 (1900s).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:한강철교_(1900s).jpg>
+  - Saved as: files/150-008-P1 (stories 150-008)
+- **Hangang Railroad Bridge circa 1930.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hangang_Railroad_Bridge_circa_1930.jpg>
+  - Saved as: files/150-008-P2 (stories 150-008)
 - **Keifu Railways routemap (1903).webp**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -8408,6 +8426,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Inaugural_run_or_a_trial_run_prior_to_the_official_opening_of_the_Barbados_Railway.jpg>
   - Saved as: files/87-013-P1 (stories 87-013)
+- **'Rapid Transit', steam-hauled tramway in Port-au-Prince, Haiti 01.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:'Rapid_Transit',_steam-hauled_tramway_in_Port-au-Prince,_Haiti_01.jpg>
+  - Saved as: files/87-020-P1 (stories 87-020)
+- **'Rapid Transit', steam-hauled tramway in Port-au-Prince, Haiti 02.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:'Rapid_Transit',_steam-hauled_tramway_in_Port-au-Prince,_Haiti_02.jpg>
+  - Saved as: files/87-020-P2 (stories 87-020)
 - **ChurchillCapture Graves.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Martinvl
@@ -8420,6 +8450,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bob Adams, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SAR_Coach_51_(8669452966).jpg>
   - Saved as: files/88-008-P1 (stories 88-008)
+- **Al Boraq RGV2N2 at Tanger Ville.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: NicholasNCE
+  - Credit line: NicholasNCE, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg>
+  - Saved as: files/89-008-P1 (stories 89-008)
 - **Misr Station, Alexandria, Egypt.jpeg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: E. E. Blum
@@ -8474,18 +8510,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Moonik, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Oujda_gare_001.JPG>
   - Saved as: files/89-031-P2 (stories 89-031)
-- **Railway Station Kumasi 2005.jpg**
-  - License: CC BY 2.0
-  - Rights holder: ...some guy (Flowizm)
-  - Credit line: ...some guy (Flowizm), CC BY 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station_Kumasi_2005.jpg>
-  - Saved as: files/90-023-P1 (stories 90-023)
+- **Train-at-Marrakech.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Tonkie
+  - Credit line: Tonkie, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train-at-Marrakech.JPG>
+  - Saved as: files/89-033-P1 (stories 89-033)
+- **MOROCCAN RAILWAYS ELECRIC LOCO HAULED TRAIN AT MARRAKSH GARE MOROCCO APRIL 2013 (8694649027).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: calflier001
+  - Credit line: calflier001, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:MOROCCAN_RAILWAYS_ELECRIC_LOCO_HAULED_TRAIN_AT_MARRAKSH_GARE_MOROCCO_APRIL_2013_(8694649027).jpg>
+  - Saved as: files/89-033-P2 (stories 89-033)
+- **Bamako Train Station - Horizontal.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Mark Fischer
+  - Credit line: Mark Fischer, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bamako_Train_Station_-_Horizontal.jpg>
+  - Saved as: files/90-011-P1 (stories 90-011)
+- **La gare de Thiès.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Babacar Dioum
+  - Credit line: Babacar Dioum, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_gare_de_Thiès.jpg>
+  - Saved as: files/90-015-P1 (stories 90-015)
 - **Uganda Railways - Theodore Roosevelt.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Unknown author, printed in The Pensacola Journal, 29 May 1909, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Uganda_Railways_-_Theodore_Roosevelt.jpg>
-  - Saved as: files/90-030-P1 (stories 90-030)
+  - Saved as: files/90-029-P1 (stories 90-029, 90-030)
+- **Kenya Railways Nairobi to Kisumu.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Caligula
+  - Credit line: Caligula, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kenya_Railways_Nairobi_to_Kisumu.jpg>
+  - Saved as: files/90-029-P2 (stories 90-029)
+- **Passengers Alighting from the Madaraka Express Train ,Standard Gauge Railway SGR KENYA when it was first Launch.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kemuntobear
+  - Credit line: Kemuntobear, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Passengers_Alighting_from_the_Madaraka_Express_Train_,Standard_Gauge_Railway_SGR_KENYA_when_it_was_first_Launch.jpg>
+  - Saved as: files/90-035-P1 (stories 90-035)
+- **Kenya Railways DF8B locomotive on the new SGR line, 06-06-2017.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Erasmus Kamugisha
+  - Credit line: Erasmus Kamugisha, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kenya_Railways_DF8B_locomotive_on_the_new_SGR_line,_06-06-2017.jpg>
+  - Saved as: files/90-035-P2 (stories 90-035)
+- **Passengers at Nairobi Terminus SGR station, 06-06-2017.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Erasmus Kamugisha
+  - Credit line: Erasmus Kamugisha, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Passengers_at_Nairobi_Terminus_SGR_station,_06-06-2017.jpg>
+  - Saved as: files/90-035-P3 (stories 90-035)
 - **Ngaoundéré camrail railway station 3.jpg**
   - License: CC0
   - Rights holder: Bmnda
@@ -8552,6 +8630,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Andreas Schwarzkopf, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Alstom_Coradia_Continental_auf_der_Höllentalbahn_in_Falkensteig_bei_der_Ausfahrt_aus_dem_Unteren_Hirschsprungtunnel.jpg>
   - Saved as: files/97-008-P2 (stories 97-008)
+- **Bahnhof Feilnbach 1916.png**
+  - License: Public domain
+  - Rights holder: Hans A. Jooss
+  - Credit line: Hans A. Jooss, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Feilnbach_1916.png>
+  - Saved as: files/97-011-P1 (stories 97-011)
+- **Bahnhof von Bad Aibling, um 1900.png**
+  - License: Public domain
+  - Rights holder: Unknown photographer (Alleinverlag Friedrich Haack)
+  - Credit line: Unknown photographer (Alleinverlag Friedrich Haack), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_von_Bad_Aibling,_um_1900.png>
+  - Saved as: files/97-011-P2 (stories 97-011)
 - **Arlbergbahn km122p6 BauSchmiedtobevia Arlbergbahn05 01 cropped.jpg**
   - License: CC BY 4.0
   - Rights holder: German Wolf

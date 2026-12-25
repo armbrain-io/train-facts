@@ -134,6 +134,7 @@ id,result,searched,checked_on
 131-008,found,Wikimedia Commons: Tlemcen gare; Ourit Tlemcen pont,2026-12-22
 131-012,found,Wikimedia Commons: Tlemcen gare; Ourit Tlemcen pont,2026-12-22
 131-013,found,Wikimedia Commons: gare Relizane,2026-12-24
+132-001,found,Commons: Kumasi railway 1903; reused a picture found earlier,2026-12-24
 132-012,found,Wikimedia Commons: Tarkwa railway,2026-12-24
 132-013,found,Wikimedia Commons: Takoradi harbour,2026-12-24
 132-015,found,Wikimedia Commons: Sierra Leone Railway Museum,2026-12-22
@@ -178,10 +179,12 @@ id,result,searched,checked_on
 15-008,found,Wikimedia Commons: Millard Fillmore; Erie Railroad 1851,2026-12-22
 15-009,found,Wikimedia Commons: Norwalk rail disaster 1853,2026-12-22
 15-010,found,Wikimedia Commons: Providence and Worcester train wreck 1853,2026-12-22
+150-008,found,Commons: Han River railway bridge 1900; 한강철교,2026-12-24
 150-010,found,Wikimedia Commons: Seoul Fusan railway 1905; 京釜鉄道,2026-12-24
 150-013,found,Wikimedia Commons: Chinnampo,2026-12-24
 150-014,found,Wikimedia Commons: 경인선 1899,2026-12-24
 150-016,found,Wikimedia Commons: 橋頭糖廠 鐵路,2026-12-24
+150-019,"searched, none found",Commons: 해방자호; Korea train 1946,2026-12-24
 16-001,found,Wikimedia Commons: Spuyten Duyvil 1882,2026-12-22
 16-002,none usable,Wikimedia Commons: Oliver Curtis Perry,2026-12-22
 16-007,found,Wikimedia Commons: Garfield 1881 railroad,2026-12-22
@@ -1172,8 +1175,10 @@ id,result,searched,checked_on
 87-008,found,Commons: Bejucal estación ferrocarril Habana,2026-12-24
 87-010,found,Commons: Trinidad Government Railway,2026-12-24
 87-013,found,Commons: Barbados Railway train,2026-12-24
+87-020,found,Commons: Port-au-Prince tramway,2026-12-24
 88-004,found,Wikimedia Commons: armoured train Churchill Chieveley 1899; armoured train Estcourt Boer War,2026-12-23
 88-008,found,Wikimedia Commons: 1947 royal train South Africa,2026-12-23
+89-008,found,Commons: Al Boraq Tanger 2018,2026-12-24
 89-017,found,Commons: Kafr Zayat railway Nile; Egypt railway Alexandria Cairo 1858; Alexandria Egypt railway station,2026-12-24
 89-019,found,Commons: Egyptian railway Suez Cairo train,2026-12-24
 89-022,none usable,Commons: Imbaba bridge Cairo,2026-12-24
@@ -1181,8 +1186,14 @@ id,result,searched,checked_on
 89-024,found,Commons: El Ferdan railway bridge; Kantara station Egypt,2026-12-24
 89-027,found,Commons: El Ferdan railway bridge,2026-12-24
 89-031,found,Commons: gare Oujda,2026-12-24
+89-032,none usable,Commons: chemin fer Tanger Fès,2026-12-24
+89-033,found,Commons: Marrakech gare ONCF,2026-12-24
+90-011,found,Commons: gare Bamako chemin de fer; Bamako railway station,2026-12-24
+90-015,found,Commons: gare Bamako chemin de fer; Bamako railway station,2026-12-24
 90-023,found,Wikimedia Commons: Kumasi railway station,2026-12-23
+90-029,found,Commons: Uganda Railway Kisumu; Uganda Railway construction 1900,2026-12-24
 90-030,found,Wikimedia Commons: Roosevelt Uganda Railway,2026-12-23
+90-035,found,Commons: Madaraka Express 2017,2026-12-24
 90-037,found,Commons: Cameroun gare Camrail Ngaoundéré; Camrail train,2026-12-24
 91-001,found,Commons: Lorient gare chemin fer ancienne; Lorient gare (titles),2026-12-24
 93-001,found,Wikimedia Commons: Layrac gare,2026-12-23
@@ -1190,5 +1201,6 @@ id,result,searched,checked_on
 96-019,found,Wikimedia Commons: Langson chemin de fer Tonkin,2026-12-23
 97-003,found,Commons: Karlsruhe Bahnhof 1843,2026-12-24
 97-008,found,Commons: Höllentalbahn Ravennaviadukt 1887; Höllentalbahn Schwarzwald 1890; Höllentalbahn Hirschsprung,2026-12-24
+97-011,found,Commons: Aibling Feilnbach Bahn; Aibling Bahnhof,2026-12-24
 98-004,found,Commons: Arlbergbahn 1884,2026-12-24
 98-008,found,Commons: Achenseebahn Jenbach; Achenseebahn Seespitz historisch,2026-12-24
