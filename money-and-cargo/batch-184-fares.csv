@@ -1,0 +1,7 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-184-001,Mexico,Ferrocarriles (national total),1924,,,,,1.89,pesos,other: passenger,"Average income of 1.89 pesos per passenger on all Mexican railways in 1924, for an average trip of 79.47 kilometers. This is an average, not a posted fare."
+FARE-184-002,Mexico,Ferrocarriles (national total),1932,,,,,1.40,pesos,other: passenger,"Average income of 1.40 pesos per passenger on all Mexican railways in 1932, for an average trip of 61.02 kilometers. This is an average, not a posted fare."
+FARE-184-003,Mexico,Ferrocarriles (national total),1938,,,,,1.38,pesos,other: passenger,"Average income of 1.38 pesos per passenger on all Mexican railways in 1938, for an average trip of 61.19 kilometers. This is an average, not a posted fare."
+FARE-184-004,Mexico,Ferrocarriles (national total),1944,,,,,2.61,pesos,other: passenger,"Average income of 2.61 pesos per passenger on all Mexican railways in 1944, for an average trip of 97.75 kilometers. This is an average, not a posted fare."
+FARE-184-005,Mexico,Ferrocarriles (national total),1946,,,,,3.49,pesos,other: passenger,"Average income of 3.49 pesos per passenger on all Mexican railways in 1946, for an average trip of 90.79 kilometers. This is an average, not a posted fare."
+FARE-184-006,Mexico,Ferrocarriles (national total),1970,,,,,6.28,pesos,other: passenger,"Average income of 6.28 pesos per passenger on all Mexican railways in 1970, for an average trip of 121.00 kilometers. This is an average, not a posted fare."
