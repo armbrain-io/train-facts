@@ -9,11 +9,12 @@
 
 ## Totals checked (Tunisia, thousands of tons, north-central lines)
 - 1968: cargoes add to 2,788, the table prints 2794.
-- 1970: cargoes add to 3,090, which fits the grand total 7098; the subtotal looks like 3030 on a blurred scan.
+- 1970: cargoes add to 3,090, which fits the grand total 7098; the subtotal is printed as 3030 (read enlarged).
 - 1975: cargoes add to 3,039, the table prints 2989.
-- 1969: digits are blurred. The readings fit the subtotals 2521 and 3440, which add to 5,961; the printed grand total looks like 5861 or 5961.
+- 1969: some digits are blurred. The readings fit the subtotals 2521 and 3440, which add to 5,961; the printed grand total looks like 5861 or 5961.
 - All other years and both southern groups add up. All ton-km columns used add up.
 - Morocco: ton-km divided by tons gives 142 km for 1959 and 147 km for 1962; the table prints 143 and 148.
+- 1973: the printed ton-km (502 million to Sfax, 297 million to Gabes) mean about 169 km and 801 km a ton. They add to the subtotal, but the split between ports looks doubtful; the two rows say so.
 
 ## Sources skipped
 - World Bank report 15988-MOR (Moroccan railway, 1980-1995): the browser got server error 500 on five tries on December 25, 2026, with other pages opened in between. The page fetcher read it, but its answers are summaries and were not used for any number. It stays in the leads.
@@ -22,3 +23,6 @@
 
 ## Gaps
 - Nothing for Morocco after 1969 or Tunisia after 1975. No fares, staff pay, fuel or everyday prices were found in the pages read.
+
+## After the check
+- 63 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
