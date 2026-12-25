@@ -1,0 +1,166 @@
+
+## Checking (2026-12-25 10:50 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-65-check.csv.
+- Dropped RS-065-013 (its only source was a copy of a page whose original would not open) and 021 (nothing shows it is Soviet or the same type as 020).
+- Only 3 records have a usable picture (Commons only was searched).
+- Several imperial-era records rest on one journal article.
+
+## Calls and gaps by record
+
+- RS-065-001: The journal gives no year for this car, so first_built is blank.
+- RS-065-001: The source prints some words run together ('Ввагоне', 'иуборных'); kept as printed.
+- RS-065-001: The article also says six or nine windows a side, wooden underframe beams and a central coupling that doubled as a buffer.
+- RS-065-001: searched, none found: left side, right side, front, rear, three-quarter, interior
+- RS-065-001 (pictures): An 1863-64 photograph of Nikolaevskaya Railway cars does not say the class or maker; not used.
+- RS-065-001 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-002: The journal gives no year for this car, so first_built is blank.
+- RS-065-002: The shared body size is not printed, so length is blank. Bogies are stated only for the third-class car, so wheel_arrangement is blank here.
+- RS-065-002: searched, none found: left side, right side, front, rear, three-quarter, interior
+- RS-065-002 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-003: The journal gives no year for this car, so first_built is blank.
+- RS-065-003: The total of 28 seats is not printed; the sofa count is given instead.
+- RS-065-003: The article describes a side passage along one wall (hence the corridor tag).
+- RS-065-003: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-003 (pictures): An 1863-64 photograph of Nikolaevskaya Railway cars does not say the class or maker; not used.
+- RS-065-003 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-004: V. I. Troitsky's speech of 15 April 1886, reprinted in Mir Transporta 2012 no. 5: about fifty years after the event, so treat with care.
+- RS-065-004: The source gives no build year or maker for these cars. It prints the width ordered for engines and cars as 8 feet; this looks unreliable, so track_gauge is blank.
+- RS-065-004: The same speech says 4 locomotives and 55 diligences were planned; that is a fleet plan, not a count of this type.
+- RS-065-004: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-004 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-005: The article does not say how many were built or the axle count.
+- RS-065-005: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-005 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-006: The article does not name the railway for this car.
+- RS-065-006: The outside width was 3200 mm (no field for it).
+- RS-065-006: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-006 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-007: The article also says the car had a veranda for viewing the track; wheelbase 6.39 m, inside height 2.5 m, inside width 3.04 m.
+- RS-065-007: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-007 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-008: Filed as one record for the train's cars, because the museum text gives no separate data for each car.
+- RS-065-008: The museum text says the cars were blue outside with gilding, and the tsar's car had a white satin ceiling and crimson quilted walls.
+- RS-065-008: A history blog (lead) says eleven cars by the early 1910s and that most burned in the Civil War; not cited.
+- RS-065-008: searched, none found: left side, right side, front, rear, three-quarter, drawing
+- RS-065-008 (pictures): Platform pictures of the family beside an imperial train have no clear author or do not show which train it is; not used.
+- RS-065-008 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-009: The journal prints Полонсо in Russian and Polonso in its own English version; whether this is the French surname Polonceau was not confirmed.
+- RS-065-009: No build year in the source. It also says the lower body sheets were 5 mm thick and the cars had 6 windows along the length.
+- RS-065-009: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-009 (pictures): The Chinese Eastern Railway official saloon car in the St Petersburg museum came up in a search for the Polonso name, but its page describes a saloon, not the first or second class car of this record; not used.
+- RS-065-009 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-010: No build year or maker in the source.
+- RS-065-010: The source says both settler types had a flat-convex roof, outside wooden boarding, two dry stoves and two toilets.
+- RS-065-010: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-010 (pictures): A two-axle hard-class car at Shchekino is not said to be fourth class or a settler car; not used.
+- RS-065-010 (pictures): A computer model of a 14 m two-axle car was not used.
+- RS-065-010 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-011: No build year or maker in the source.
+- RS-065-011: The source says both settler types had a flat-convex roof, outside wooden boarding, two dry stoves and two toilets.
+- RS-065-011: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-011 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-012: Neither article gives a maker or year. A photo essay says Tver built double-deck settler cars; not shown to be this type.
+- RS-065-012: The source says outside end stairs led to the upper deck, doors stood mid-body on each side, and there were 12 windows a side.
+- RS-065-012: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-012 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-013: dropped. SVPS-type sleeping car No. 3: the one source was a mirror copy of a photo-gallery page; the original page did not open and no other source confirmed the car
+- RS-065-014: Length, capacity and layout are for the standard type; the article does not measure No. 142 itself.
+- RS-065-014: No. 142 reached Irkutsk on 10 February 1909 according to the article; that is not a build date for the type, so first_built is blank.
+- RS-065-014: Set price of about 40 thousand roubles in the article includes a clergy car (14) and a staff car (7.5).
+- RS-065-014: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-014 (pictures): Commons pictures show the earlier St Olga church car (1896 and 1899), not the standard type or No. 142; not used.
+- RS-065-014 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-015: TechInsider and Kommersant both give 1928-1941; Gazeta says the 20.2 m length came in the 1930s and that 14 m cars were made in the 1920s.
+- RS-065-015: The museum page gives PMS 08 and 01404 as the car's later numbers.
+- RS-065-015: It was later a track gang's living van, so little of the original interior is left.
+- RS-065-015: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-015 (pictures): Suburban car Ok 3906 has a 20.2 m body but its page does not name Yegorov or a couchette layout; not used.
+- RS-065-015 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-016: Kommersant says the first trial metal cars had 62 lying places but names no maker, so the figure is not used here.
+- RS-065-016: A photo blog gives 1935 for the first car; blogs may not be cited, so 'mid-1930s' is kept.
+- RS-065-016: Gazeta's article is on its gazeta.press address.
+- RS-065-016: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-016 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-017: Whether more were built after 1949 was not found; the 50 counts one series only.
+- RS-065-017: A first-class car numbered Jar. 926 (object 56252) is in the same photo set; its relation to this series is not stated.
+- RS-065-017: museum-digital pages were read as stored copies with no retrieval date.
+- RS-065-017: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-017 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-018: The museum caption counts dining cars delivered to the USSR and does not say that the 1951 cars had the same class code; they are treated as one type, and 51 is my sum.
+- RS-065-018: 'Waggobau' is a misprint on the museum page and is kept in the quote.
+- RS-065-018: last_built is the last delivery year the caption gives.
+- RS-065-018: museum-digital pages were read as stored copies with no retrieval date.
+- RS-065-018: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-018 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-019: The photo is dated 1949, but no build year or series size is stated, so first_built and number_built are empty.
+- RS-065-019: The page is from the Waggonbau Görlitz works archive set, but no literal maker quote was captured, so maker is empty. A checker may add it.
+- RS-065-019: museum-digital pages were read as stored copies with no retrieval date.
+- RS-065-019: Checker: maker stays empty; the page ties VEB Waggonbau Görlitz to the photograph, not in words to the car.
+- RS-065-019: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-019 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-020: The model is captioned about 1963; that dates the model, not the first car, so first_built is empty.
+- RS-065-020: The paper's figure of almost 30,000 cars by 1989 covers all Ammendorf long-distance cars, not this type.
+- RS-065-020: The Soviet link is the paper's general statement about the works' cars.
+- RS-065-020: May overlap with a 47-series type such as RS-065-021; no source linking the two names was found.
+- RS-065-020: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-020 (pictures): A 1993 Helsinki picture shows an Ammendorf four-berth car with no model named; a 1996 Engelsdorf picture shows a later prototype; neither used.
+- RS-065-020 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-021: dropped. Country not confirmed: the only source for type 47 К/К is an undated Uzbek railway register, which does not say for whom or when it was first built. No source shows it is the same type as WPW-K (RS-065-020), so it was not merged.
+- RS-065-022: Railway Gazette splits the 50-car contract as 38 four-berth, 4 two-berth, 4 crew and 4 dining cars; the 2010 Prime report gives 41, 3, 3 and 3. The later Gazette split is used.
+- RS-065-022: The Gazette says cars entered service on 1 November; the source gives no build year for the model, so first_built is empty.
+- RS-065-022: The same order had four cars with two-berth compartments, for which the source gives no model number.
+- RS-065-022: searched, none found: left side, front, rear, three-quarter, interior, drawing
+- RS-065-022 (pictures): A CC BY-SA night picture at Krasnodar shows a double-deck car but no seat count or model; not used.
+- RS-065-022 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-023: Railway Gazette splits the 50-car contract as 38 four-berth, 4 two-berth, 4 crew and 4 dining cars; the 2010 Prime report gives 41, 3, 3 and 3. The later Gazette split is used.
+- RS-065-023: Railway Gazette reported the first car in acceptance testing before the 2013 deliveries; no build year is stated, so first_built is empty.
+- RS-065-023: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-023 (pictures): Double-deck train pictures were found, but none shows the crew car for certain.
+- RS-065-023 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-024: Railway Gazette splits the 50-car contract as 38 four-berth, 4 two-berth, 4 crew and 4 dining cars; the 2010 Prime report gives 41, 3, 3 and 3. The later Gazette split is used.
+- RS-065-024: Railway Gazette prints '41-4473', taken as a misprint for 61-4473.
+- RS-065-024: The 44 seats come from a 2022 report that compares a new bistro car with 'the existing design'; the maker's journal names the previous model as 61-4473.
+- RS-065-024: An earlier Gazette report said that a dining-car prototype was nearing completion; the maker's journal gives 2013.
+- RS-065-024: searched, none found: left side, front, rear, three-quarter, interior, drawing
+- RS-065-024 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-025: 200 is the order; a delivered total was not found.
+- RS-065-025: The first car was reported complete in an article dated 30 April 2012; no source sentence states the build year, so first_built is empty.
+- RS-065-025: The makers' data sheet speed is used; the 2009 article also mentions possible upgrading for 250 km/h.
+- RS-065-025: searched, none found: left side, right side, front, rear, drawing
+- RS-065-025 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-026: Wikipedia is used only where the trade article gives nothing: length, train weight, maker and end of service. Its page also says 'since 1 June 2015', which conflicts in tense with the 2022 end date.
+- RS-065-026: Power comes from separate locomotives; the technical cars only carry generators, so the coaches count as unpowered.
+- RS-065-026: Tilt: Railway Gazette, 'The locomotive-hauled trainsets painted in the colours of the Russian flag have passive tilt'. There is no row field for it.
+- RS-065-026: searched, none found: left side, right side, front, rear, drawing
+- RS-065-026 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-027: The Sakhalin number is one customer's batch, not the class total.
+- RS-065-027: Pilot shipments were planned from September 2019; no source confirms the first car's build year, so first_built is empty.
+- RS-065-027: The 2019 article title calls these 'paired coaches'.
+- RS-065-027: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-027 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-028: The Sakhalin number is one customer's batch, not the class total.
+- RS-065-028: Railway Gazette notes: 'The seats in the Type 61-4516 car will be equipped with curtains and USB outlets.'
+- RS-065-028: first_built is empty: 2019 shipments were only planned in the source.
+- RS-065-028: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-028 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-029: Read from a news report of 2 December 2024 that describes plans; later deliveries were not checked.
+- RS-065-029: The report says the 25 cars are 5 first class and 20 second class, to form two trains of 15 with other cars.
+- RS-065-029: Seats per car are not given.
+- RS-065-029: searched, none found: left side, right side, front, interior, drawing
+- RS-065-029 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-030: 'Gauge T' is the loading gauge (body profile), not the track gauge.
+- RS-065-030: News of 13 March 2025 reports tests of the first car, but no build year is stated, so first_built is empty.
+- RS-065-030: Another March 2025 statement gives capacity as 11% more.
+- RS-065-030: Later deliveries were not checked.
+- RS-065-030: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-030 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-031: The report of 8 December 2025 is about certification; it gives no build year, weight or total length.
+- RS-065-031: It says the car has two compartments for disabled passengers and their companions, and two washrooms.
+- RS-065-031: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-031 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-065-032: The article as fetched gave no date, buyer, seats or build year; those fields are empty.
+- RS-065-032: No allowed source with usable data was found for the Soviet PV40 and PV51 narrow gauge cars.
+- RS-065-032: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-065-032 (pictures): Pictures of the ordinary VP750 coach exist on Commons, but none was tied to the accessible DITS version; not used.
+- RS-065-032 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.

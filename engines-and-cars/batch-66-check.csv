@@ -1,0 +1,125 @@
+id,field,old value,new value,reason
+RS-066-002,source_type,14 facts: web reprint,publication reprinted on an enthusiast site,reprint pages name the magazine and issue; no original copy found online
+RS-066-004,source_type,14 facts: web reprint,publication reprinted on an enthusiast site,reprint pages name the magazine and issue; no original copy found online
+RS-066-005,source_type,4 facts: web reprint,publication reprinted on an enthusiast site,reprint pages name the magazine and issue; no original copy found online
+RS-066-006,source_type,5 facts: web reprint,publication reprinted on an enthusiast site,reprint pages name the magazine and issue; no original copy found online
+RS-066-010,source_type,2 facts: web reprint,publication reprinted on an enthusiast site,reprint pages name the magazine and issue; no original copy found online
+RS-066-001,summary,They went to the Transcaucasian Railway,The first pair reached Khashuri depot,page gives June 1932 for the first pair only
+RS-066-004,country,Soviet Union | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,Soviet Union | https://en.wikipedia.org/wiki/VL8,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-006,country,Soviet Union | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,Soviet Union | https://en.wikipedia.org/wiki/Novocherkassk_Electric_Locomotive_Plant,USURT file returned server errors on every try; re-sourced to an opened page (country of the maker's works; the Soviet period follows from the 1987 article)
+RS-066-009,power,"790 kW as printed (likely per motor, not the whole engine)","790 kW as printed, basis not stated","guess about per-motor rating removed; the page says ""the power was equal to 790 kW"""
+RS-066-010,name,VL80 | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,VL80 | https://poezdvl.com/books/rakov/rakov1_3.html,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-010,kind,electric | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,electric | https://poezdvl.com/books/rakov/rakov1_3.html,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-010,first_built,1961 | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,1961 | https://en.wikipedia.org/wiki/VL80,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-010,power,VL80K: 6520 kW hourly rating | https://ukrtrains.narod.ru/int/s-bog/sem-bogat.htm,VL80K: 6520 kW hourly rating | https://ukrtrains.narod.ru/int/s-bog/sem-bogat.htm,quote trimmed to literal text
+RS-066-010,what_it_pulled,trains of 5-7 thousand tonnes | https://ukrtrains.narod.ru/int/s-bog/sem-bogat.htm,VL80K: trains of 5-7 thousand tonnes | https://ukrtrains.narod.ru/int/s-bog/sem-bogat.htm,page says this of the VL80K only
+RS-066-010,what_it_pulled (row),trains of 5-7 thousand tonnes,VL80K: trains of 5-7 thousand tonnes,page says this of the VL80K only
+RS-066-011,name,VL10 | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,VL10 | https://poezdvl.com/books/rakov/rakov1_10.html,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,kind,electric | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,electric | https://poezdvl.com/books/rakov/rakov1_10.html,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,maker,Tbilisi Electric Locomotive Works | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,Tbilisi Electric Locomotive Works | https://poezdvl.com/books/rakov/rakov1_10.html,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,maker,Novocherkassk works from 1969 (No. 501 on) | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,"Novocherkassk works, 1969-1976 | https://poezdvl.com/books/rakov/rakov1_10.html","manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,maker (row),Tbilisi Electric Locomotive Works; Novocherkassk works from 1969 (No. 501 on),"Tbilisi Electric Locomotive Works; Novocherkassk works, 1969-1976","manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,country,Soviet Union | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,Soviet Union | https://en.wikipedia.org/wiki/VL10,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,first_built,1961 (prototype); series from 1967 | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,1961 (first engine) | https://poezdvl.com/books/rakov/rakov1_10.html,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced; series start of 1967 rested on the manual only and is removed"
+RS-066-011,first_built (row),1961 (prototype); series from 1967,1961 (first engine),series start of 1967 had no other opened source
+RS-066-011,wheel_arrangement,20-20-20-20 (Bo-Bo-Bo-Bo) | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,20-20-20-20 (Bo-Bo-Bo-Bo) | https://xn----7sbjacfebyblk2cj1abkgb2b0e.xn--p1ai/upload/iblock/7ad/7ad0b861b4003d1159d63c2eaa051a78.pdf,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced (sentence names VL10)"
+RS-066-011,track_gauge,1520 mm | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,1520 mm | https://en.wikipedia.org/wiki/VL10,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,length,32 840 mm over coupler centres | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,"2 x 16,420 mm | https://en.wikipedia.org/wiki/VL10","manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,length (row),32 840 mm over coupler centres,"2 x 16,420 mm",as printed on the new source
+RS-066-011,weight,"184 t (engine, with two-thirds of its sand) | https://dl2.trainsim.ru/msts/lib/vl10book.pdf","184 t (engine, with two-thirds of its sand) | https://poezdvl.com/books/rakov/rakov1_10.html","manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,power,5360 kW at the motor shafts (hourly rating) | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,5200 kW (hourly rating) | https://poezdvl.com/books/rakov/rakov1_10.html,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced; Rakov prints 5200 kW, the unnamed manual 5360 kW"
+RS-066-011,power (row),5360 kW at the motor shafts (hourly rating),5200 kW (hourly rating),5360 kW rested on the unnamed manual only
+RS-066-011,pulling_force,39 500 kgf (hourly rating) | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,39 500 kgf (hourly rating) | https://poezdvl.com/books/rakov/rakov1_10.html,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,top_speed,design: 100 km/h | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,design: 100 km/h | https://poezdvl.com/books/rakov/rakov1_10.html,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,fuel_or_current,3000 V DC | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,3 kV DC | https://en.wikipedia.org/wiki/VL10,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,fuel_or_current (row),3000 V DC,3 kV DC,as printed on the new source
+RS-066-011,what_it_pulled,heavy trains | https://dl2.trainsim.ru/msts/lib/vl10book.pdf,freight trains | https://www.booksite.ru/tyaga/1978/1978_6.pdf,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,what_it_pulled (row),heavy trains,freight trains,"manual scan on a simulator site carries no title, author, publisher or year; re-sourced"
+RS-066-011,summary,,rewritten,to match re-sourced facts
+RS-066-012,retired (quote),К 1984 году осталось только три,к 1984 году осталось только три,capital letter was not literal
+RS-066-013,last_built,,1976 (infobox),fact added from an opened page
+RS-066-013,summary,,last-year disagreement added,sources disagree
+RS-066-014,country,Soviet Union | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,Soviet Union | https://modelist-konstruktor.com/avtosalon/muzej-moskovskoj-zheleznoj-dorogi,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-015,fuel_or_current,alternating current (voltage not printed) | https://en.wikipedia.org/wiki/ChS4,25 kV 50 Hz AC | https://en.wikipedia.org/wiki/ChS4,voltage is printed on the page
+RS-066-015,fuel_or_current (row),alternating current (voltage not printed),25 kV 50 Hz AC,voltage is printed on the page
+RS-066-015,number_built,,"232 (total produced, per Wikipedia)",fact added from an opened page
+RS-066-015,number_built (row),230 delivered,230 delivered; 232 per Wikipedia,both counts kept
+RS-066-016,name,VL82 | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,VL82 | http://railway-transport.ru/books/item/f00/s00/z0000005/st035.shtml,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-016,kind,electric | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,electric | http://railway-transport.ru/books/item/f00/s00/z0000005/st035.shtml,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-016,first_built,1966 | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,1966 | https://en.wikipedia.org/wiki/Novocherkassk_Electric_Locomotive_Plant,USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-016,country,Soviet Union | https://en.wikipedia.org/wiki/Novocherkassk_Electric_Locomot,Soviet Union | https://en.wikipedia.org/wiki/Novocherkassk_Electric_Locomotive_Plant,earlier quote did not show a country
+RS-066-016,fuel_or_current,dual supply: direct and alternating current | https://biblioserver.usurt.ru/cgi-bin/irbis64r_13/cgiirbis_6,"VL82M: dual supply, 25 kV AC and 3000 V DC | https://poezdvl.com/books/rakov/rakov1_12.html",USURT file returned server errors on every try; re-sourced to an opened page
+RS-066-016,fuel_or_current (row),dual supply: direct and alternating current,"VL82M: dual supply, 25 kV AC and 3000 V DC",page says this of the VL82M
+RS-066-016,summary,,rewritten,to match re-sourced facts
+RS-066-019,replaced_by fact added,,2ES6 (planned) «które w bliskiej przyszłości zastąpią nienowoczesne BЛ11»,row named the 2ES6 with no fact behind it
+RS-066-020,track_gauge fact exact_quote,"1,520 mm (4 ft 11+27⁄32 in)","1,524 mm (5 ft) 1,520 mm (4 ft 11+27⁄32 in) Russian gauge",quote did not show 1524 mm
+RS-066-020,power fact exact_quote,для вождения сверхтяжелых поездов мощностью 10000 кВт,для вождения сверхтяжелых поездов мощностью 10000,"a page number breaks the text before the unit kW, so the longer quote was not literal"
+RS-066-020,power fact english_translation,"for hauling extra-heavy trains, with a power of 10,000 kW","for hauling extra-heavy trains, with a power of 10000 (kW follows after a page break)","a page number breaks the text before the unit kW, so the longer quote was not literal"
+RS-066-020,summary,"The VL85 is a 12-axle, two-section AC freight electric built at Novocherkassk from 1983 to 1994, 270 in all. It weighed 288 t, measured 45 m and was meant for extra-heavy trains.","The VL85 is a 12-axle, two-section AC freight electric built at Novocherkassk from 1983 to 1994, 270 in all, for extra-heavy trains. It weighed 288 t and measured 45 m; sources rate it at 9,360 kW continuous, 10,020 kW short term or simply 10,000 kW.",summary did not mention the differing power figures
+RS-066-021,tags,preserved,,"page only lists 'VL15-004 in Scherbinka' in an undated, unlabelled list; nothing says it is preserved"
+RS-066-021,survivors_today,VL15-004 at Shcherbinka; those still running for the railway based at Volkhov depot (page copy of 21 Dec 2026),those still running for the railway based at Volkhov depot; 5 of 6 VL15A in use at Apatit (page copy of 21 Dec 2026),"page only lists 'VL15-004 in Scherbinka' in an undated, unlabelled list; nothing says it is preserved"
+RS-066-021,survivors_today fact value,VL15-004 at Shcherbinka; those still running for the railway based at Volkhov depot (page copy of 21 Dec 2026),those still running for the railway based at Volkhov depot (page copy of 21 Dec 2026),"page only lists 'VL15-004 in Scherbinka' in an undated, unlabelled list; nothing says it is preserved"
+RS-066-021,survivors_today fact added,,5 of 6 VL15A in use at Apatit (page copy of 21 Dec 2026) «5 of 6 VL15A locomotives (VL15A-001 decommissioned) are in operation at the Apatit.»,covers the Apatit engines
+RS-066-021,summary,"The VL15 is a 12-axle, two-section DC freight electric built from 1984 to 1991, with 50 made. It was 45 m long and weighed 300 t, and one stands at Shcherbinka.","The VL15 is a 12-axle, two-section DC freight electric built from 1984 to 1991, with 50 made. It was 45 m long, weighed 300 t and had a top speed of 100 km/h.","page only lists 'VL15-004 in Scherbinka' in an undated, unlabelled list; nothing says it is preserved"
+RS-066-022,survivors_today,"still working for Russian Railways when the magazine article was read, 25 Dec 2026 (article undated in our copy)",still working for Russian Railways according to an article of 13 May 2025 (checked 25 Dec 2026),"article is dated 13 May 2025, so it cannot show the state in December 2026"
+RS-066-022,survivors_today fact value,"still working for Russian Railways when the magazine article was read, 25 Dec 2026 (article undated in our copy)",still working for Russian Railways according to an article of 13 May 2025 (checked 25 Dec 2026),"article is dated 13 May 2025, so it cannot show the state in December 2026"
+RS-066-022,survivors_today fact year,2026,2025,"article is dated 13 May 2025, so it cannot show the state in December 2026"
+RS-066-022,tags,broad-gauge,,no opened page states the gauge of this type
+RS-066-025,tags,broad-gauge,,no opened page states the gauge of this type
+RS-066-029,tags,broad-gauge,,no opened page states the gauge of this type
+RS-066-025,country fact exact_quote,which was the first passenger loco to be built at Novocherkassk in 60 years (RG 4.98 p233).,There are now 35 VL65s in service on the 25 kV routes of RZD’s,old quote did not show the country
+RS-066-025,summary,"The VL65 is a 120 km/h AC electric for freight and passenger trains, built at Novocherkassk from one section of the VL85 design. Forty-eight were made, and later passenger classes grew out of it.","The VL65 is a 120 km/h AC electric for freight and passenger trains, 48 of which were made at Novocherkassk. Sources date the start to 1992 or 1995, and the later EP10 was mechanically derived from it.",dropped the VL85 claim that had no fact; added the date disagreement
+RS-066-027,track_gauge fact added,,"1524 mm «1,524 mm (5 ft)»",Wikipedia prints a different nominal gauge
+RS-066-027,track_gauge,1520 mm,1520 mm / 1524 mm,the two sources print different nominal figures
+RS-066-027,summary,"The EP1 is a six-axle AC passenger electric made at Novocherkassk from the VL65 design, first built in 1998. The later EP1M keeps the 140 km/h top speed, while the EP1P is geared for 120 km/h.","The EP1 is a six-axle AC passenger electric made at Novocherkassk from the VL65 design, dated to 1998 or 1999 by different sources. The later EP1M keeps the 140 km/h top speed, the EP1P is limited to 120 km/h, and counts of the EP1M differ (453 or 328).",sources disagree on year and count
+RS-066-028,number_built fact added,,1880+ «1880+»,count itself was not quoted
+RS-066-028,wheel_arrangement fact added,,3ES5K: 3 x (2o-2o) «3 х (2о-2о)»,row value had no quote
+RS-066-028,wheel_arrangement fact added,,4ES5K: 4 x (2o-2o) «4 х (2о-2о)»,row value had no quote
+RS-066-029,pulling_force,39 900 kgf at 53.4 km/h,39 900 kgf at 53.4 km/h; 44 300 kgf at 52 km/h (both printed as hourly),table prints two hourly force and speed pairs; only one had been kept
+RS-066-029,pulling_force fact added,,"hourly speed for 39 900 kgf: 53.4 km/h «53,4»",table prints two hourly force and speed pairs; only one had been kept
+RS-066-029,pulling_force fact added,,44 300 kgf at 52 km/h «44 300»,table prints two hourly force and speed pairs; only one had been kept
+RS-066-030,track_gauge fact added,,1520 mm «железных дорог России колеи 1520 мм»,literal wording found on the maker sheet
+RS-066-030,track_gauge,,1520 mm,literal wording found on the maker sheet
+RS-066-030,what_it_pulled fact added,,passenger trains «для вождения пассажирских поездов на электрифицированных»,old quote did not show DC lines
+RS-066-033,pulling_force,starting 450 / 350 kN (160 / 200 km/h versions),starting 450 / 350 kN (as printed),article prints '160 / 200' and '450 / 350' for one locomotive and describes no separate versions
+RS-066-033,pulling_force fact value,starting 450 / 350 kN (160 / 200 km/h versions),starting 450 / 350 kN (as printed),article prints '160 / 200' and '450 / 350' for one locomotive and describes no separate versions
+RS-066-033,top_speed,design: 200 km/h (a 160 km/h version was also planned),maximum: 160 / 200 km/h (as printed),article prints '160 / 200' and '450 / 350' for one locomotive and describes no separate versions
+RS-066-033,top_speed fact value,design: 200 km/h (a 160 km/h version was also planned),maximum: 160 / 200 km/h (as printed),article prints '160 / 200' and '450 / 350' for one locomotive and describes no separate versions
+RS-066-030,what_it_pulled fact exact_quote,магистральные пассажирские электровозы ЭП2К-380 становятся основными,"магистральные пассажирские электровозы ЭП2К-380 становятся основными на участках, электрифицированных на постоянном токе",old quote did not show DC lines
+RS-066-002,first_built,1932 (6 November),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,fuel_or_current,3000 V overhead line,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,length,16018 mm,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,maker,"Dinamo works, Moscow (completed the first engine)",,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,number_built,145 (whole series),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,power,6 x 340 kW (hourly rating of traction motors),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,survivors_today,"1980 article lists VL19-01 at Khashuri, VL19-35 at Perm II, VL19-40 at Kandalaksha; present state not confirmed (checked 2026-12-25)",,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,top_speed,design: 85 km/h,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,weight,114 t (construction weight),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,what_it_pulled,"freight trains, e.g. VL19-40 from Kandalaksha",,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-002,wheel_arrangement,0-30-0+0-30-0 (Co+Co),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,first_built,1938 (September),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,fuel_or_current,3000 V overhead line,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,known_faults,in time lacked power and speed (VL22M),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,length,16480 mm,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,maker,"Dinamo works (first postwar VL22M, No. 184); Novocherkassk works (VL22M)",Novocherkassk works (VL22M),"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,number_built,VL22: 38; VL22M: 1788 built by Novocherkassk 1946-1958,VL22M: 1788 built by Novocherkassk 1946-1958,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,power,6 x 340 kW (hourly rating of traction motors); 2400 kW hourly rating (VL22M batch),2400 kW hourly rating (VL22M batch),"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,top_speed,design: 85 km/h with 1:3.74 gearing; design: 70 km/h with 1:4.45 gearing,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,weight,132 t in working order with ballast; 124 t construction weight,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,what_it_pulled,freight trains,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-004,wheel_arrangement,0-30-0+0-30-0 (Co+Co),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-005,first_built,"1953 (March, prototype N8-001)",,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-005,replaced_by,VL10,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-005,what_it_pulled,freight trains,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-006,designer,Novocherkassk works' own specialists,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-006,maker,Novocherkassk Electric Locomotive Works (NEVZ),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-006,wheel_arrangement,six axles (arrangement not printed),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-010,power,"4,880 or 6,400 kW depending on version; VL80K: 6520 kW hourly rating","4,880 or 6,400 kW depending on version","rested on a fan or shop site, which may only be used to find better sources"
+RS-066-010,what_it_pulled,VL80K: trains of 5-7 thousand tonnes,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-011,first_built,1961 (first engine),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-011,maker,"Tbilisi Electric Locomotive Works; Novocherkassk works, 1969-1976",,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-011,power,5200 kW (hourly rating),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-011,pulling_force,39 500 kgf (hourly rating),,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-011,top_speed,design: 100 km/h,,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-011,weight,"184 t (engine, with two-thirds of its sand)",,"rested on a fan or shop site, which may only be used to find better sources"
+RS-066-016,fuel_or_current,"VL82M: dual supply, 25 kV AC and 3000 V DC",,"rested on a fan or shop site, which may only be used to find better sources"
