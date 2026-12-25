@@ -126,3 +126,11 @@ RS-072-032,survivors_today (fact),,to be presented by the railway company OSE,sh
 RS-072-032,summary,"This two-axle metre-gauge royal carriage was built in Belgium in 1883 for the Thessaly Railways, with three compartments and a balcony at each end. It carried the Greek royal family and was shown at the Thessaloniki fair in 2017.","This two-axle metre-gauge royal carriage was built in Belgium in 1883 for the Thessaly Railways, with three compartments and a balcony at each end. It carried the Greek royal family, and in September 2017 it was announced for the Thessaloniki fair.","announcement, not a record of the show"
 RS-072-029,maker (fact),,first six built at Philadelphia,supports the row value
 RS-072-029,maker (fact),,the rest came to Portugal in parts,supports the row value
+RS-072-022,picture P01,"https://commons.wikimedia.org/wiki/File:Renfe_Class_350_and_Talgo_III_coaches_at_the_Catalan_Railway_Museum,_01.08.2015,_Perspective_1.jpg",,"File title says Talgo III, description says Talgo II; no number read, so the type is inferred, not proven"
+RS-072-022,build note,note from P01 only,,The only picture was removed
+RS-072-024,picture P01,https://commons.wikimedia.org/wiki/File:Comboio_Real_(55045082124).jpg,,"Caption says only royal train; no source names this car or describes its look, so the saloon is inferred"
+RS-072-024,build note,note from P01 only,,The only picture was removed
+RS-072-025,picture P01,https://commons.wikimedia.org/wiki/File:Comboio_Real_(55044817706).jpg,,"Caption says only royal train; no source names this car or describes its look, so the saloon is inferred"
+RS-072-025,build note,note from P01 only,,The only picture was removed
+RS-072-008,looks.windows_and_doors,"Windows in pairs, small round openings above them;",Windows in pairs;,Round openings not visible in either picture
+RS-072-013,looks.windows_and_doors,Five wide windows each side of the central entrance,Five wide windows on the near side of the entrance and four seen beyond it,Only four can be counted on the far side

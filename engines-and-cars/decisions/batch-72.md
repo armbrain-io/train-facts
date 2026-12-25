@@ -1,2 +1,146 @@
 
 - Picture search for this batch is incomplete: a safety check blocked two Commons searches, which were not retried, and some records got little or no searching.
+
+## Checking (2026-12-25 14:08 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-72-check.csv. No record was removed.
+- 7 records have a usable picture. Three pictures of cars that could not be tied to the record were removed.
+- 015 rests on Wikipedia for several figures; 031 maker and country rest on Wikipedia.
+- Several first_built values are arrival or service years and say so.
+
+## Calls and gaps by record
+
+- RS-072-001: The museum says two companies, Pio Centrale and Pio Latina, ordered the train; the magazine Fogli d'arte says the company running the Rome-Civitavecchia line gave the first two cars.
+- RS-072-001: 1858 Rome was in the Papal States; country entered as Italy.
+- RS-072-001: Fogli d'arte prints the first two makers as Delettrez.
+- RS-072-001 (pictures): The Commons search for this car was blocked by the permission system and was not run, so pictures may exist
+- RS-072-002: The museum says two companies, Pio Centrale and Pio Latina, ordered the train; the magazine Fogli d'arte says the company running the Rome-Civitavecchia line gave the first two cars.
+- RS-072-002: 1858 Rome was in the Papal States; country entered as Italy.
+- RS-072-002: Fogli d'arte prints the first two makers as Delettrez.
+- RS-072-002: Magazine also mentions a small private apartment next to the throne room; left for the build notes.
+- RS-072-002 (pictures): The Commons search for this car was blocked by the permission system and was not run, so pictures may exist
+- RS-072-003: The museum says two companies, Pio Centrale and Pio Latina, ordered the train; the magazine Fogli d'arte says the company running the Rome-Civitavecchia line gave the first two cars.
+- RS-072-003: 1858 Rome was in the Papal States; country entered as Italy.
+- RS-072-003: Fogli d'arte prints the first two makers as Delettrez.
+- RS-072-003: Bogies are claimed only by an enthusiast portal, so wheel_arrangement is blank.
+- RS-072-003 (pictures): The Commons search for this car was blocked by the permission system and was not run, so pictures may exist
+- RS-072-004: The register also prints 'Peso: 15' without 'empty'; the empty weight 11 t was used.
+- RS-072-004: The FNM museum holds CD 601, an 1883 Diatto baggage and third-class car, listed as still running; a separate type, kept as a lead.
+- RS-072-004: searched, none found: left side, front, interior, drawing
+- RS-072-005: It began life as a baggage car, was a workshop coach in the 1960s and was turned back in 1973-74; the seats describe the present form. The year of the first conversion was not found.
+- RS-072-005: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-005 (pictures): No picture naming AB 011 in the Commons title searches
+- RS-072-006: The register prints the unit as cm, which would make the car 172.8 m long; it must be mm. Quote kept as printed.
+- RS-072-006: Seats are for the car's later first and second-class layout; the register says the 1922 layout was first and third class.
+- RS-072-006: Whether any of the other three survive is not stated.
+- RS-072-006: searched, none found: left side, front, interior, drawing
+- RS-072-007: The page's data table covers the 1924-27 batch; earlier batches go back almost 60 years and differ.
+- RS-072-007: Length printed with a point (11.775 mm), read as 11,775 mm.
+- RS-072-007: The open platforms were later replaced by enclosed ones (stated on the page); a change, not listed as a fault.
+- RS-072-007: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-007 (pictures): FNM B.1060 at San Zenone al Lambro found on Commons but not opened; whether it belongs to this batch is not known
+- RS-072-008: The page text speaks of 1923 to 1929; the data table says design 1923, built 1924-29.
+- RS-072-008: The table's service line reads '1924-1984-present'; too unclear to use as a retirement year, so retired is blank.
+- RS-072-008: searched, none found: left side, front, drawing
+- RS-072-009: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-009 (pictures): No picture naming Cz 1001-1006 in the Commons title searches
+- RS-072-010: Type name says 1921 but the FS foundation gives 1927 as the start of building.
+- RS-072-010: Makers, length and weight not found on an allowed source.
+- RS-072-010: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-010 (pictures): Only pictures of scale models found; left out
+- RS-072-011: The 39.000 series has the same type name, 1928R, so it is held in this record; the foundation says two more doors a side make it about 80 cm longer.
+- RS-072-011: The foundation's catalogue gives building years 1928-1950 but its text says the cars were born in 1930; both noted.
+- RS-072-011: The 66.000 series, type 1933R (1931-1935, 57 seats, three classes), is a different layout and not covered.
+- RS-072-011: The Pietrarsa museum car Abz 66546 belongs to the 66.000 series, so it is not counted as a survivor here.
+- RS-072-011: searched, none found: left side, front, interior, drawing
+- RS-072-012: The guide calls the car both Sz 10 and S10.
+- RS-072-012: The heritage trust says the train had 12 cars of the type 1921 with metal bodies, so type 1921 dimensions may apply; not stated for this car.
+- RS-072-012: 1989 is the year of the gift; the end of its service is not stated.
+- RS-072-012: The guide says the train was made for Prince Umberto's wedding; the press release says it was built for the House of Savoy between 1928 and 1933.
+- RS-072-012: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-012 (pictures): Pictures titled presidential train at Varallo found but not opened; no title names saloon 10
+- RS-072-013: The 38.000 series, type 1951 (1951-1954, bogies, 68 seats, 100 km/h), is a separate type and not given its own record.
+- RS-072-013: Makers, length and weight not found on an allowed source.
+- RS-072-013: searched, none found: left side, front, interior, drawing
+- RS-072-013 (pictures): Bz 38040 at Varallo left out: its caption gives type 1951R, not this series
+- RS-072-014: Type name says 1959 but the foundation gives 1955-1962.
+- RS-072-014: The couchette version, type 1959T, is a separate type and not covered.
+- RS-072-014: searched, none found: left side, front, interior, drawing
+- RS-072-015: Wikipedia used only for number, maker, length, weight and bogies; its copy was retrieved 2026-09-04.
+- RS-072-015: Wikipedia says a car began trials in late 1970; the foundation says building was 1971-1973.
+- RS-072-015: The saloon, dining and van cars of the same order are not covered.
+- RS-072-015: searched, none found: left side, front, interior, drawing
+- RS-072-016: The earlier Vivalto cars presented in 2005 were a separate order; not covered.
+- RS-072-016: The maker calls the driving cars 'motor cars'; Railway Gazette calls them push-pull driving cars and gives 131 driving and 575 intermediate, against the maker's 126 and 580.
+- RS-072-016: Maker's page gives about 1,300 total passengers a set, Railway Gazette more than 1,500.
+- RS-072-016: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-016 (pictures): Two Vivalto pictures left out (File:Vivalto interni.jpg, CC0; File:Carrozza Vivalto livrea Trenord.JPG, CC BY-SA 3.0): neither shows whether the car is from the 2010 contract
+- RS-072-017: Dimensions vary by car: the museum gives 18.500 mm over buffers, 32.800 kg tare and 70 seats for CCR-2470.
+- RS-072-017: Dots in Spanish numbers are thousands separators.
+- RS-072-017: The end-of-1970s withdrawal is stated for museum cars; another museum page says suburban or internal use lasted to the end of the 1960s.
+- RS-072-017: The third-class seats of all four museum cars are in one space with a central aisle ("distribuidos en un único espacio con pasillo central").
+- RS-072-017: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-017 (pictures): One Commons title search found nothing; a second, wider one was blocked by the permission system
+- RS-072-018: The build years are for the second-class BB cars, the only group the museum sheet dates.
+- RS-072-018: The sheet describes eight compartments of eight seats reached from a side corridor, 64 seats in all.
+- RS-072-018: Dots in Spanish numbers are thousands separators.
+- RS-072-018: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-018 (pictures): One Commons title search found nothing; a second, wider one was blocked by the permission system
+- RS-072-019: The first_built year is the first arrival at Águilas, not a stated building date.
+- RS-072-019: The page is a museum piece-of-the-month sheet; it later became an accident and rescue car, SA 4607.
+- RS-072-019: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-019 (pictures): One Commons title search found nothing; a second, wider one was blocked by the permission system
+- RS-072-020: The museum holds a 1:20 maker's model (piece IG 00373), not a full-size car, so survivors_today is blank.
+- RS-072-020: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-020 (pictures): One Commons title search found nothing; a second, wider one was blocked by the permission system
+- RS-072-021: The preserved car was rebuilt in 1955 with a metal body as third class, so it does not show the original first-class body.
+- RS-072-021: 1925 is stated for the preserved car; the page gives no start or end year for the series.
+- RS-072-021: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-021 (pictures): One Commons title search found nothing; a second, wider one was blocked by the permission system
+- RS-072-022: The museum dates its Talgo II to 1949 (Datación); a Madrid city booklet about the museum says it was made in 1950.
+- RS-072-022: The museum page names the line as Madrid-Irún; the Google Arts page by the same foundation says Madrid to Hendaye.
+- RS-072-022: searched, none found: left side, front, interior, drawing
+- RS-072-022 (pictures): Two museum pictures of the locomotive Virgen de Aranzazu left out: they show the locomotive, not the cars
+- RS-072-022 (pictures): P01 removed by checker: File title says Talgo III, description says Talgo II; no number read, so the type is inferred, not proven
+- RS-072-023: The article says orders ran from 1962 to 1982 but gives no clear last building year, so last_built is blank.
+- RS-072-023: It calls the cars remolques (trailers) and says the arrival of the Talgo Pendular deeply affected the Talgo III, not that it replaced them outright.
+- RS-072-023: searched, none found: left side, front, interior, drawing
+- RS-072-024: The museum's Google Arts page lists 1861 for this saloon in its details but 1858 in its text; the operator says 1858, which is used here.
+- RS-072-024: The page says King Vittorio Emanuele II of Italy gave it to his daughter.
+- RS-072-024: The museum gives only whole-train dimensions (32.78 m long with engine and both saloons), so length is blank.
+- RS-072-024: searched, none found: front, three-quarter, interior, drawing
+- RS-072-024 (pictures): P01 removed by checker: Caption says only royal train; no source names this car or describes its look, so the saloon is inferred
+- RS-072-025: 1877 is the year bought; the museum's Google Arts page also gives 1877.
+- RS-072-025: The museum gives only whole-train dimensions, so length is blank.
+- RS-072-025: searched, none found: front, three-quarter, interior, drawing
+- RS-072-025 (pictures): P01 removed by checker: Caption says only royal train; no source names this car or describes its look, so the saloon is inferred
+- RS-072-026: The three saloons were rebuilt inside and out at Barreiro in 1940, so they do not show their 1890 look.
+- RS-072-026: The train also has a 1930 Head of State saloon by Linke-Hofmann Busch, a Nicaise & Delcuve coach and a Baume & Marpent van, not covered here.
+- RS-072-026: The museum gives only the whole-train length (93.55 m).
+- RS-072-026: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-026 (pictures): Two interiors captioned Presidential Train left out (Commons files 39762301001 and 39762304561): neither says which car it shows
+- RS-072-027: Workshops at Mirandela later cut the seating to make room for a side corridor, so the coach today differs from the 1886 layout.
+- RS-072-027: The page does not state the gauge, so it is blank.
+- RS-072-027: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-027 (pictures): No picture naming A.13 in the Commons title search
+- RS-072-028: The page's words about two or three independent axles describe earlier Portuguese carriages in general, so the wheel arrangement is blank.
+- RS-072-028: It describes compartments with wooden-slat benches linked by a side corridor with windows.
+- RS-072-028: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-028 (pictures): No picture naming C8f 557 in the Commons title search
+- RS-072-029: The first six were built in Philadelphia; the rest came in parts and were put together at Barreiro in 1940-1941.
+- RS-072-029: The order was 11 first and second class cars, 2 second-class restaurant cars, 9 third class and 6 third class with luggage space.
+- RS-072-029: The page says the cars used high-strength stainless steel. It gives no dimensions or seats.
+- RS-072-029: searched, none found: left side, front, interior, drawing
+- RS-072-030: The page says they were withdrawn from commercial service in the early 2000s before the 2017 return, so retired is blank.
+- RS-072-030: The page's class names may be loose: its text implies the upper class cars were first class. The printed count is kept.
+- RS-072-030: Contract: 60 cars, plus one more after a factory fire in December 1948 (paraphrased from the page).
+- RS-072-030: First livery on the page: red and light grey with black underframe.
+- RS-072-030: searched, none found: front, three-quarter, interior, drawing
+- RS-072-031: This record covers one Sorefame type only; the family is larger.
+- RS-072-031: Maker, factory and licence rest on Wikipedia because the operator page names Sorefame only in its heading.
+- RS-072-031: Speed and year quotes are bare table cells: Velocidade máxima (km/h) and Ano de entrada em serviço.
+- RS-072-031: searched, none found: left side, front, three-quarter, interior, drawing
+- RS-072-031 (pictures): Sorefame train picture left out (Commons file 5415412647): the series is not readable or named
+- RS-072-032: The article is dated 4 September 2017; its present place was not checked further.
+- RS-072-032: A 2015 newspaper piece speaks of two royal carriages kept at Volos station.
+- RS-072-032 (pictures): Not properly searched: one broad search hid any result among unrelated ones, and the second search was blocked by the permission system
