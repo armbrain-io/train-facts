@@ -3,7 +3,7 @@
 ## Choices
 - Londonderry and Lough Swilly Railway rows come from volume 2 of a 2004 Maynooth thesis that prints the company's own figures. The line crossed the border; country is written as Ireland.
 - Turf and wood rows for 1942 to 1946: the table heads its money column "COST" without saying what it covers, so the money is only in the summary, not in the revenue field. The next page says the railway bought turf as engine fuel.
-- The 1923 fares are one-day excursion returns and say so. Station names and fares were read from the English half of the notice; the Irish half agrees where legible.
+- The 1923 fares are special excursion returns and say so; only Londonderry side tickets were limited to the one day, Burtonport line passengers could return on Sunday or Monday. Station names and fares were read from the English half of the notice; the Irish half agrees where legible.
 - 1939 and 1946 shop prices: the table prints pounds, shillings and pence in separate columns, so amounts are written as "1s 11d" and marked for the checker (_words). The table prints no unit for butter, tea, shoes and suits.
 - CIE rows 1960 to 1979 fill years that batch 107 did not use. Years ending in March are filed under the ending year.
 - The 1935-1940 coal bill is an approximate yearly figure for a run of years, as the source prints it.
@@ -27,3 +27,6 @@
 
 ## Gaps
 - No railway pay by job after 1924 and no freight rates were found in open pages. Nothing for Northern Ireland alone except the cross-border line.
+
+## After the check
+- 89 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
