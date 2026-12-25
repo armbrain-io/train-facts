@@ -1730,6 +1730,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: A. Ruger, Chicago Lithographing Co., 1869, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_city_of_Topeka,_the_capital_of_Kansas_1869._LOC_73693411.jpg>
   - Saved as: files/183-027-P1 (stories 183-027)
+- **Railroad bridge across the Kansas River, Lawrence, Kansas.jpg**
+  - License: Public domain
+  - Rights holder: Alexander Gardner
+  - Credit line: Alexander Gardner, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railroad_bridge_across_the_Kansas_River,_Lawrence,_Kansas.jpg>
+  - Saved as: files/183-031-P1 (stories 183-031)
 - **Depot ca1867 Topeka Kansas USA 5096005535.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1766,6 +1772,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Durango_%26_Silverton_Narrow_Gauge_Railroad_Station_-_July_2010_-_01.jpg>
   - Saved as: files/184-015-P1 (stories 184-015)
+- **P1971-94-18 s.jpg**
+  - License: Public domain
+  - Rights holder: William Henry Jackson, Amon Carter Museum of American Art
+  - Credit line: William Henry Jackson, Amon Carter Museum of American Art, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:P1971-94-18_s.jpg>
+  - Saved as: files/184-016-P1 (stories 184-016)
 - **East Troy Electric Railroad no. 846 - 2021.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: The ed17
@@ -1783,7 +1795,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: A. Ruger, Chicago Lithographing Co., 1870, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s-eye-view_of_the_city_of_Sandusky,_Erie_County,_Ohio_1870._LOC_73694516.jpg>
-  - Saved as: files/184-034-P1 (stories 184-034)
+  - Saved as: files/184-034-P1 (stories 184-034, 184-035)
 - **Maywood Station April 2014.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Adam Moss
@@ -3062,6 +3074,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Voltmetro, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:2018-03-21_Vladimir,_RUS_-_Railway_station.jpg>
   - Saved as: files/203-035-P2 (stories 203-035)
+- **Moscow railway station in Nizhny Novgorod, 2005.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Алексей Белобородов
+  - Credit line: Алексей Белобородов, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Moscow_railway_station_in_Nizhny_Novgorod,_2005.jpg>
+  - Saved as: files/203-036-P1 (stories 203-036)
 - **Вокзал Серпухов.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Vilgun
@@ -3470,6 +3488,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Jean-Pierre Vergez-Larrouy, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:RN269-601.JPG>
   - Saved as: files/206-003-P1 (stories 206-003)
+- **CSX ES44AH 1902 On Santa Train.png**
+  - License: CC BY 4.0
+  - Rights holder: Just an image guy
+  - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CSX_ES44AH_1902_On_Santa_Train.png>
+  - Saved as: files/21-017-P1 (stories 21-017, 22-024)
 - **Arrival of first train at Key West, Fla., over sea, Florida East Coast R. R., Jan. 22, (19)12 LCCN2007660721.tif**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -3932,6 +3956,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hpeterswald, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cairns_0-6-0_Locomotive.jpg>
   - Saved as: files/214-004-P2 (stories 214-004)
+- **3 Nancy Hanks II Photos (25193033930).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta (posted by railfan 44)
+  - Credit line: Roger Puta (posted by railfan 44), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:3_Nancy_Hanks_II_Photos_(25193033930).jpg>
+  - Saved as: files/22-001-P1 (stories 22-001)
 - **Birmingham Terminal Station (1909).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3956,12 +3986,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hikki Nagasaki, TrainWeb, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Auto_Train_leaving_Lorton,_October_1993.jpg>
   - Saved as: files/22-010-P2 (stories 22-010)
-- **CSX ES44AH 1902 On Santa Train.png**
-  - License: CC BY 4.0
-  - Rights holder: Just an image guy
-  - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:CSX_ES44AH_1902_On_Santa_Train.png>
-  - Saved as: files/22-024-P1 (stories 22-024)
+- **Pioneer CNW 4-2-0.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Library of Congress)
+  - Credit line: Unknown author (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pioneer_CNW_4-2-0.jpg>
+  - Saved as: files/23-002-P1 (stories 23-002)
+- **Pioneer 20071025.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: JeremyA
+  - Credit line: JeremyA, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pioneer_20071025.jpg>
+  - Saved as: files/23-002-P2 (stories 23-002)
 - **Big four depot.jpg**
   - License: CC BY 2.5
   - Rights holder: Rwcwalter
@@ -4052,12 +4088,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Centpacrr (The Cooper Collection of U.S. Railroadiana), CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:60-lb_Welsh_Pear_Rail_SVRR_1856.jpg>
   - Saved as: files/27-007-P1 (stories 27-007)
+- **Upper Landing at the Cascades, north bank of the Columbia River, Washington, 1867 (WASTATE 1202).jpeg**
+  - License: Public domain
+  - Rights holder: Carleton Watkins
+  - Credit line: Carleton Watkins, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Upper_Landing_at_the_Cascades,_north_bank_of_the_Columbia_River,_Washington,_1867_(WASTATE_1202).jpeg>
+  - Saved as: files/27-010-P1 (stories 27-010)
+- **Oregon Pony At Cacade Locks , Or. 12-18.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Richard Bauer
+  - Credit line: Richard Bauer, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oregon_Pony_At_Cacade_Locks_,_Or._12-18.jpg>
+  - Saved as: files/27-012-P1 (stories 27-012)
 - **Cascades portage railway, Tooth Rock Bridge, 1867 (Watkins stereograph 1297).JPG**
   - License: Public domain
   - Rights holder: Carleton Watkins
   - Credit line: Carleton Watkins, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cascades_portage_railway,_Tooth_Rock_Bridge,_1867_(Watkins_stereograph_1297).JPG>
-  - Saved as: files/27-013-P1 (stories 27-013)
+  - Saved as: files/27-012-P2 (stories 27-012, 27-013)
 - **NORTHEAST (TRACK) SIDE - San Francisco and San Jose Railroad Station, 1100 Merrill Street, Menlo Park, San Mateo County, CA HABS CAL,41-MENPA,4-1.tif**
   - License: Public domain
   - Rights holder: Historic American Buildings Survey (Library of Congress)
@@ -4094,6 +4142,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Lawrence & Houseworth, publisher (Library of Congress), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_Levee_and_Central_Pacific_Railroad,_Freight_Trains,_Sacramento_-_People_resting_LCCN2002723145.tif>
   - Saved as: files/27-030-P1 (stories 27-030, 27-031, 27-043, 27-056)
+- **Nevada Historical Marker 30 Reno.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Fleaghar
+  - Credit line: Fleaghar, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nevada_Historical_Marker_30_Reno.jpg>
+  - Saved as: files/27-045-P1 (stories 27-045)
 - **Temporary and permanent bridges and Citadel Rock Green River by Andrew J Russell.jpg**
   - License: Public domain
   - Rights holder: Andrew J. Russell (Beinecke Library, Yale University)
