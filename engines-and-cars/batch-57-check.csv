@@ -1,0 +1,152 @@
+id,field,old value,new value,reason
+RS-057-001,summary,A small tank engine built at Leith in 1859 for the Cape Town Railway & Dock and later altered from 0-4-0 to 0-4-2. It worked on the Kowie harbour scheme until 1883 and is preserved.,"A small tank engine built at Leith in 1859 for the Cape Town Railway & Dock and later altered from 0-4-0 to 0-4-2. It worked on the Kowie harbour scheme until 1883 and is preserved, though the sources differ on where: Cape Town station or storage at Firgrove.",mention disagreement
+RS-057-002,name quote,South African Class C 4-6-0T,The South African Railways Class C 4-6-0T of 1879 was a steam locomotive from the pre-Union era in the Colony of Natal.,quote not literal / page title only; replaced with body text
+RS-057-002,railroad quote,built in 1879 for the Natal Government Railways (NGR) by Kitson and Co of Leeds.,built in 1879 for the Natal Government Railways (NGR) by Kitson and Co of Leeds,trailing period not on page
+RS-057-002,maker quote,built in 1879 for the Natal Government Railways (NGR) by Kitson and Co of Leeds.,built in 1879 for the Natal Government Railways (NGR) by Kitson and Co of Leeds,trailing period not on page
+RS-057-002,survivors_today fact,,Kitty retired to Rosherville,added from opened page
+RS-057-002,wheel_arrangement fact,,first seven rebuilt to 4-6-0,added from opened page
+RS-057-002,survivors_today,"1 known: Kitson No. 13 ""Kitty"", owned by Eskom at Rosherville per Eskom's heritage paper (checked 2026-12-25); Wikipedia says its fate is unknown","1 known: Kitson No. 13 ""Kitty"", retired to Eskom's Rosherville works per Eskom's heritage paper (2014); Wikipedia says its fate is unknown (copy of 2026-12-21)",date the source; owner statement tied to quote
+RS-057-002,summary,"Thirty-seven small tank engines built by Kitson and Stephenson between 1879 and 1885 for Natal; the first seven began as 2-6-0T and were rebuilt as 4-6-0T. SAR used them mainly for harbour shunting, and the last left SAR service in 1940.","Thirty-seven small tank engines built by Kitson and Stephenson between 1879 and 1885 for Natal; the first seven began as 2-6-0T and were rebuilt as 4-6-0T. SAR used them mainly for harbour shunting until 1940, and Eskom says it kept No. 13 ""Kitty"" while Wikipedia calls its fate unknown.",mention disagreement
+RS-057-003,name quote,South African Class A 4-8-2T,The last of the Class A was withdrawn from service in 1962.,quote not literal / page title only; replaced with body text
+RS-057-003,country quote,South African Class A 4-8-2T,is a steam locomotive class from the pre-Union era in the Colony of Natal.,quote not literal / page title only; replaced with body text
+RS-057-003,maker fact,,South African Railways (two),added from opened page
+RS-057-003,maker,"Dübs & Co., Glasgow","Dübs & Co., Glasgow; South African Railways (two from spare parts)",page also lists SAR as builder
+RS-057-003,pulling_force fact,,"18,660 lbf at 75%, Belpaire",added from opened page
+RS-057-003,what_it_pulled fact,,industrial use,added from opened page
+RS-057-003,what_it_pulled,shunting around Durban and Port Elizabeth; power-station shunting in industrial use,shunting around Durban and Port Elizabeth; later industrial use,power-station shunting not in sources
+RS-057-003,summary,"A 3 ft 6 in gauge 4-8-2 tank type for Natal, 102 of which were built between 1888 and 1915. Later ones worked as shunters, and five were listed as surviving in December 2026.","A 3 ft 6 in gauge 4-8-2 tank type for Natal, 102 of which were built between 1888 and 1915. They were used as shunters around Durban and Port Elizabeth, the last left SAR service in 1962, and Wikipedia lists five as surviving.",undated page; wording
+RS-057-004,name quote,NZASM 14 Tonner 0-4-0T,The NZASM 14 Tonner 0-4-0T of 1889 was a South African steam locomotive from the pre-Union era in Transvaal.,quote not literal / page title only; replaced with body text
+RS-057-004,kind quote,Steam,The NZASM 14 Tonner 0-4-0T of 1889 was a South African steam locomotive from the pre-Union era in Transvaal.,quote not literal / page title only; replaced with body text
+RS-057-004,retired fact,,last scrapped 1916,added from opened page
+RS-057-004,survivors_today fact,,No. 1 Transvaal,added from opened page
+RS-057-004,survivors_today fact,,monument since 1936 (SA History),added from opened page
+RS-057-004,retired,1903,1903 (the preserved engine); the last others were scrapped in 1916,1903 applies to one engine only
+RS-057-004,survivors_today,"1: ""Emil Kessler"", a national monument listed at Johannesburg (checked 2026-12-25)","1: a national monument since 1936, called ""Emil Kessler"" at Johannesburg by SA History (checked 2026-12-25) and No. 1 ""Transvaal"" by Wikipedia (copy of 2026-12-21)",sources give the same monument two names
+RS-057-004,summary,"Five small well-and-side-tank engines built at Esslingen in 1889 for the Rand Tram line. One, named after Emil Kessler, came out of service in 1903 and is a national monument.","Five small well-and-side-tank engines built at Esslingen in 1889 for the Rand Tram line. One came out of service in 1903 and is a national monument; SA History calls it ""Emil Kessler"", Wikipedia No. 1 ""Transvaal"", and they also differ on weight (12.7 tonnes against 14 long tons).","""named after Emil Kessler"" unsupported; disagreement added"
+RS-057-005,name quote,South African Class B 0-6-4T,The South African Railways Class B 0-6-4T of 1893 was a steam locomotive from the pre-Union era in Transvaal.,quote not literal / page title only; replaced with body text
+RS-057-005,country quote,South African Class B 0-6-4T,The South African Railways Class B 0-6-4T of 1893 was a steam locomotive from the pre-Union era in Transvaal.,quote not literal / page title only; replaced with body text
+RS-057-005,survivors_today fact,,four known,added from opened page
+RS-057-005,survivors_today fact,,No. 197 Kracht shown as No. 61 Roos,added from opened page
+RS-057-005,what_it_pulled fact,,mines and industry,added from opened page
+RS-057-005,what_it_pulled,,some worked at mines and other industries after sale,sourced
+RS-057-005,survivors_today,"At least 1: No. 61 ""Roos"", at Waterval Boven depot per Eskom's heritage paper (checked 2026-12-25)","4 known per Wikipedia (copy of 2026-12-21), one of them No. 197 ""Kracht"" restored as No. 61 ""Roos""; Eskom's 2014 paper puts No. 61 ""Roos"" itself at Waterval Boven depot","fuller, and sources conflict on Roos"
+RS-057-005,summary,"A 0-6-4 tank type of which 195 were built by Esslingen and Werkspoor between 1893 and 1899. The last left SAR service in 1919, but No. 61 ""Roos"" went to industry and was preserved.","A 0-6-4 tank type of which 195 were built by Esslingen and Werkspoor between 1893 and 1899. The last left SAR service in 1919 and four are known to survive, though Eskom and Wikipedia disagree on whether No. 61 ""Roos"" is one of them.",sources conflict on Roos
+RS-057-006,what_it_pulled quote,They were tasked to build a narrow gauge railway across the,and could haul loads of 32 long tons,"old quote is about the troops, not the engines"
+RS-057-006,what_it_pulled,construction and traffic of the narrow gauge line from Swakopmund to Windhoek,loads of up to 32 long tons up a 1 in 25 gradient (pair),old value rested on a sentence about the building troops
+RS-057-006,what_it_pulled fact,,1 in 25 gradient,added from opened page
+RS-057-006,number_built fact,,50+ pairs for South West Africa,added from opened page
+RS-057-006,first_built fact,,"1898, delivery from",added from opened page
+RS-057-006,number_built,182 pairs (all makers),182 pairs total production (all makers and German colonies); more than 50 pairs for South West Africa,"182 is total production, not the SWA count"
+RS-057-006,weight,"8,500 kg (loco weight as listed)","8,500 kg (page does not say whether one engine or the pair)",ambiguity stated
+RS-057-006,retired,1939,1939 (No. 154A),date is for one engine
+RS-057-006,survivors_today quote,"The sole surviving Zwillinge locomotive, no. 154A, is now plinthed under a shelter outside","The sole surviving Zwillinge locomotive, no. 154A, is now plinthed under a shelter outside Windhoek Station.",quote completed
+RS-057-006,summary,"Pairs of small 600 mm gauge tank engines, coupled cab to cab, used in German South West Africa. Some 182 pairs were made by several German firms; only No. 154A is listed as surviving, at Windhoek.","Pairs of small 600 mm gauge tank engines, coupled cab to cab, used in German South West Africa, which received more than fifty of the 182 pairs made in total. The same page dates them from both 1898 and 1899; only No. 154A is listed as surviving, at Windhoek.",182 is total production; date disagreement
+RS-057-007,country quote,South African Class NG G13 2-6-2+2-6-2,"Between 1927 and 1929, the South African Railways placed twelve Class NG G13 Garratt articulated steam locomotives",quote not literal / page title only; replaced with body text
+RS-057-007,railroad quote,South African Railways,"Between 1927 and 1929, the South African Railways placed twelve Class NG G13 Garratt articulated steam locomotives",quote not literal / page title only; replaced with body text
+RS-057-007,survivors_today fact,,No. 79 scrapped 2011,added from opened page
+RS-057-007,retired fact,,1973,added from opened page
+RS-057-007,retired,,1973 (all withdrawn from SAR service),stated on page
+RS-057-007,survivors_today,11 (all but No. 59) per Sandstone Heritage Trust (checked 2026-12-25),"10: all but Nos. 59 and 79, the latter scrapped in 2011 (Wikipedia copy of 2026-12-21); Sandstone's 2006 page, written before that, says all but No. 59",2006 page outdated; No. 79 scrapped 2011
+RS-057-007,summary,Twelve 2 ft gauge Garratts built by Hanomag in the late 1920s for the Langkloof and Alfred County lines. All except No. 59 are reported to survive.,"Twelve 2 ft gauge Garratts built by Hanomag from 1927 to 1928 or 1929 (sources differ) for the Langkloof and Alfred County lines. They were withdrawn in 1973, and all except Nos. 59 and 79 are listed as surviving.",survivor count corrected; disagreement
+RS-057-008,wheel_arrangement quote,South African Class GL 4-8-2+2-8-4,a 4-8-2+2-8-4 Double Mountain type wheel arrangement,quote not literal / page title only; replaced with body text
+RS-057-008,weight fact,,"214 long tons 2 cwt, text of same page",added from opened page
+RS-057-008,summary,Eight very large 3 ft 6 in gauge Garratts built in Manchester in 1929 and 1930 to haul heavy coal trains on steep lines. They were withdrawn in 1972; No. 2352 is in Manchester and No. 2351 in George.,"Eight 3 ft 6 in gauge Garratts built in Manchester in 1929 and 1930 to haul heavy coal trains on hilly lines; their weight is given as 211 or 214 tons. They were withdrawn in 1972, and No. 2352 is in Manchester and No. 2351 in George.","""very large"" and ""steep"" unsourced; weight disagreement"
+RS-057-009,kind quote,Boiler Pressure,The South African Railways Class NG15 2-8-2 is a class of narrow-gauge steam locomotives.,quote did not show kind
+RS-057-009,other_names,Kalaharies,Kalaharis,spelling on page
+RS-057-009,name fact,,nicknamed Kalahari,added from opened page
+RS-057-009,country quote,all for use on the Otavi system in SWA.,The first four batches (totalling sixteen locos) were all for use on the Otavi system in SWA.,fuller quote
+RS-057-009,pulling_force fact,,"16,610 lbf at 75%",added from opened page
+RS-057-009,survivors_today fact,,"some in scrap condition, e.g. No. 133",added from opened page
+RS-057-009,survivors_today,"21, all in existence, with three operational, per the No. 134 owning society (checked 2026-12-25)","21, all in existence, with three operational, per the No. 134 owning society (undated page, checked 2026-12-25); some are only stored in scrap condition (Wikipedia copy of 2026-12-21)",condition added
+RS-057-010,kind quote,Boiler pressure,Number 156 has the distinction of been the last steam locomotive built for the SAR.,quote did not show kind
+RS-057-010,country quote,South African Class NG G16 2-6-2+2-6-2,South African Railways,quote not literal / page title only; replaced with body text
+RS-057-010,survivors_today fact,113 and 153 working,,page is from 2006; no longer evidence of present state
+RS-057-010,survivors_today fact,,No. 114 scrapped,added from opened page
+RS-057-010,survivors_today fact,,No. 126 scrapped,added from opened page
+RS-057-010,survivors_today fact,,No. 149 scrapped,added from opened page
+RS-057-010,survivors_today fact,,Nos. 139 and 151 scrapped,added from opened page
+RS-057-010,survivors_today fact,,No. 154 scrapped,added from opened page
+RS-057-010,survivors_today,"34, all of the class, per Sandstone Heritage Trust; Nos. 113 and 153 there in working order (checked 2026-12-25)","Most of the 34: at least seven (Nos. 114, 125, 126, 139, 149, 151, 154) were scrapped between 2011 and 2023 (Wikipedia copy of 2026-12-21); Sandstone's 2006 page, written before that, says all survived",survivor count was wrong: 2006 page is outdated
+RS-057-010,summary,"Thirty-four 2 ft gauge Garratts built between 1937 and 1968 in Belgium, England and South Africa. The final Johannesburg-built engines are described as the last Garratts built in the world, and the whole class is reported to survive.","Thirty-four 2 ft gauge Garratts built between 1937 and 1968 in Belgium, England and South Africa, the final batch described as the last Garratts built in the world. A 2006 page says all survived, but at least seven were scrapped between 2011 and 2023.",survivor claim corrected
+RS-057-011,name quote,South African Class 19D 4-8-2,The South African Railways Class 19D 4-8-2 of 1937 was a steam locomotive.,quote not literal / page title only; replaced with body text
+RS-057-011,country quote,South African Class 19D 4-8-2,The South African Railways Class 19D 4-8-2 of 1937 was a steam locomotive.,quote not literal / page title only; replaced with body text
+RS-057-011,wheel_arrangement quote,South African Class 19D 4-8-2,The South African Railways Class 19D 4-8-2 of 1937 was a steam locomotive.,quote not literal / page title only; replaced with body text
+RS-057-011,kind quote,"Between 1937 and 1949, the South African Railways placed 235 Class 19D steam locomotives with a",The South African Railways Class 19D 4-8-2 of 1937 was a steam locomotive.,quote not literal / page title only; replaced with body text
+RS-057-011,number_built fact,,33 for other operators,added from opened page
+RS-057-011,retired fact,,late 1980s,added from opened page
+RS-057-011,retired,stayed until the end of steam on SAR,late 1980s (stayed until the end of steam on SAR),date given on page
+RS-057-011,what_it_pulled fact,,secondary and branch line work,added from opened page
+RS-057-011,what_it_pulled,"mainline local and international passenger trains, among other work",mainline local and international passenger trains; secondary and branch line duties,sourced
+RS-057-011,summary,"A 4-8-2 tender class of 268 engines from six makers, 235 of them for South African Railways. It ran until SAR steam ended, and many are preserved.","A 4-8-2 tender class of 268 engines from six makers, 235 of them for South African Railways and 33 for other operators. It stayed until SAR steam ended in the late 1980s, and many are preserved.",sourced additions
+RS-057-012,name quote,South African Class 15F 4-8-2,The South African Railways Class 15F 4-8-2 of 1938 is a steam locomotive.,quote not literal / page title only; replaced with body text
+RS-057-013,country quote,Rhodesia Railways 15th class,The Rhodesia Railways 15th class (later Zambia Railways and National Railways of Zimbabwe 15th classes),quote not literal / page title only; replaced with body text
+RS-057-013,railroad quote,Rhodesia Railways 15th class,The Rhodesia Railways 15th class (later Zambia Railways and National Railways of Zimbabwe 15th classes),quote not literal / page title only; replaced with body text
+RS-057-013,weight fact,,180 long tons 18 cwt,added from opened page
+RS-057-013,pulling_force fact,,"42,740 lbf, 15th",added from opened page
+RS-057-013,pulling_force fact,,"47,490 lbf, 15A",added from opened page
+RS-057-013,retired fact,,until September 2018,added from opened page
+RS-057-013,retired,1993 (No. 398); daily colliery work on the class ended about 2018,1993 (No. 398); daily colliery work on the class ended in September 2018,date sourced
+RS-057-013,top_speed quote,"They could haul 550 ton passenger trains at 50 mph, and often faster","They could haul 550 ton passenger trains at 50 mph, and often faster, on the level","condition ""on the level"" added"
+RS-057-013,top_speed,"service: 50 mph with 550 ton passenger trains, and often faster","service: 50 mph on the level with 550 ton passenger trains, and often faster",condition added
+RS-057-013,summary,"Seventy-four Garratts built between 1940 and 1952 for Rhodesia Railways; the four prototypes cost £20,093 each. They could take 550 ton passenger trains at 50 mph, and No. 398 is now kept in New Zealand.","Seventy-four Garratts built between 1940 and 1952 for Rhodesia Railways; the four prototypes cost £20,093 each. They could take 550 ton passenger trains at 50 mph on the level; sources differ on weight (187 or about 181 tons) and tractive effort.",disagreement added
+RS-057-014,country quote,South African Class 25 4-8-4,The South African Railways Class 25 4-8-4 of 1953 was a condensing steam locomotive.,quote not literal / page title only; replaced with body text
+RS-057-014,wheel_arrangement quote,South African Class 25 4-8-4,The South African Railways Class 25 4-8-4 of 1953 was a condensing steam locomotive.,quote not literal / page title only; replaced with body text
+RS-057-014,known_faults quote,problems were experienced with failing connecting rods.,problems were experienced with failing connecting rods,trailing period not on page
+RS-057-014,known_faults quote,blade fractures occurred in both the blower and steam turbine wheels.,blade fractures occurred in both the blower and steam turbine wheels,trailing period not on page
+RS-057-014,designer fact,,Henschel & Son,added from opened page
+RS-057-014,last_built fact,,"1954, last delivered",added from opened page
+RS-057-014,last_built,,1954 (last delivered),Sandstone gives delivery years
+RS-057-014,what_it_pulled fact,,all goods and passenger traffic,added from opened page
+RS-057-014,capacity fact,,condensing cut water use by up to 90%,added from opened page
+RS-057-014,replaced_by fact,,conversion 1973-1980,added from opened page
+RS-057-014,survivors_today fact,,three per the infobox,added from opened page
+RS-057-014,survivors_today,"Nos. 3451 and 3511, owned by the Transnet Heritage Foundation (Wikipedia copy of 2026-12-21)","Nos. 3451 and 3511, owned by the Transnet Heritage Foundation; the same page also says three are preserved (Wikipedia copy of 2026-12-21)",disagreement within page
+RS-057-015,country quote,South African Class 25NC 4-8-4,The South African Railways Class 25NC 4-8-4 of 1953 was a class of steam locomotives built between 1953 and 1955,quote not literal / page title only; replaced with body text
+RS-057-015,wheel_arrangement quote,South African Class 25NC 4-8-4,The South African Railways Class 25NC 4-8-4 of 1953 was a class of steam locomotives built between 1953 and 1955,quote not literal / page title only; replaced with body text
+RS-057-015,known_faults quote,problems were experienced with failing connecting rods.,problems were experienced with failing connecting rods,trailing period not certain on page
+RS-057-015,last_built fact,,1955,added from opened page
+RS-057-015,last_built,,1955,opening sentence of page; Sandstone says the fifty were delivered in 1953
+RS-057-015,what_it_pulled fact,,Trans-Karoo relief,added from opened page
+RS-057-015,tags,goods,,no source quoted for goods work
+RS-057-015,survivors_today,"Several preserved (Wikipedia copy of 2026-12-21), including No. 3488 at Sandstone Heritage Trust (checked 2026-12-25)","Several preserved (Wikipedia copy of 2026-12-21), including No. 3488, listed by Sandstone Heritage Trust (page updated 2006)",source dated 2006
+RS-057-015,summary,The non-condensing sister of the Class 25: fifty were built new from 1953 and 87 more came from converted condensers. Early engines had trouble with connecting rods and thrown lubricant.,"The non-condensing sister of the Class 25: fifty were built new from 1953 (one source says all came that year, another that building ran to 1955) and 87 more came from converted condensers. Early engines had trouble with connecting rods and thrown lubricant.",disagreement added
+RS-057-016,tags,goods,,no source quoted for goods work
+RS-057-016,capacity fact,,separate water tender,added from opened page
+RS-057-016,survivors_today fact,,11 preserved,added from opened page
+RS-057-016,known_faults quote,frequently ran low on fuel with the result that trains often had to be dumped.,frequently ran low on fuel with the result that trains often had to be dumped,trailing period not certain
+RS-057-016,survivors_today,"No. 4126, running as 4074, in working order as of January 2024 (Wikipedia copy of 2026-12-21); No. 4079 Lindi Lou owned by Sandstone Heritage Trust (2015 article)","11 preserved, with No. 4126 (running as 4074) in working order as of January 2024 (Wikipedia copy of 2026-12-21); No. 4079 Lindi Lou owned by Sandstone Heritage Trust (2015 article)",total added
+RS-057-016,summary,"A class of 120 Garratts from three makers, run with a separate water tender because little water was carried on the engine. Nearly all were withdrawn by April 1988.","A class of 120 Garratts from three makers, built from 1952 or 1953 (sources differ) to 1958 and run with a separate water tender because the engine itself carried little water. All but three were withdrawn by April 1988.",disagreement added
+RS-057-017,survivors_today fact,,"No. 708, Livingstone",added from opened page
+RS-057-017,survivors_today fact,,"No. 741, Ndola",added from opened page
+RS-057-017,survivors_today fact,,"No. 758, Kitwe",added from opened page
+RS-057-017,survivors_today,No. 730 belongs to the Bulawayo Railway Museum (Wikipedia copy of 2026-12-21),"At least 4: No. 730 (Bulawayo Railway Museum), No. 708 (Livingstone museum), No. 741 (Ndola station), No. 758 (Kitwe station) (Wikipedia copy of 2026-12-21)",other survivors on the same page
+RS-057-017,summary,"Sixty-one large Garratts built in Manchester between 1954 and 1958, used mainly on coal trains of up to 1,600 long tons. Early engines suffered cracked frames and fireboxes, and No. 730 is at the Bulawayo museum.","Sixty-one Garratts built in Manchester between 1954 and 1958; those left in Southern Rhodesia worked mainly on coal, rated at up to 1,600 long tons. Early engines suffered cracked frames and fireboxes, and No. 730 is at the Bulawayo museum.","""large"" unsourced; coal work applies to the engines kept in Southern Rhodesia"
+RS-057-018,wheel_arrangement quote,South African Class 26 4-8-4,"popularly known as the Red Devil, is a 4-8-4 steam locomotive",quote not literal / page title only; replaced with body text
+RS-057-018,survivors_today quote,before being returned to main line operation in July 2018.,before being returned to main line operation in July 2018,trailing period not on page
+RS-057-018,power fact,,"record: 3,350 kW at 75.5 km/h",added from opened page
+RS-057-018,top_speed fact,,100 km/h maximum,added from opened page
+RS-057-018,power,"2,870 kW drawbar, at 80 km/h","2,870 kW drawbar at 80 km/h; record: 3,350 kW at 75.5 km/h",higher recorded figure on Wikipedia
+RS-057-018,top_speed,"record: 125 km/h (77.5 mph), timed downhill","100 km/h listed maximum; record: 125 km/h (77.5 mph), timed downhill",listed maximum added
+RS-057-018,summary,"The only Class 26, a 1981 rebuild of a Class 25NC by David Wardale that gave up to 2,870 kW at the drawbar at 80 km/h but was prone to slipping. It hauled tourist trains until 2004 and ran again from July 2018.","The sole Class 26, a 1981 rebuild of a Class 25NC by David Wardale; one source gives 2,870 kW at the drawbar at 80 km/h, another a recorded maximum of 3,350 kW, and it was prone to slipping. It hauled tourist trains until 2004 and ran again from July 2018.","""up to 2,870 kW"" contradicted by 3,350 kW recorded"
+RS-057-004,survivors_today,"1: a national monument since 1936, called ""Emil Kessler"" at Johannesburg by SA History (checked 2026-12-25) and No. 1 ""Transvaal"" by Wikipedia (copy of 2026-12-21)","1: a national monument since 1936, listed as ""Emil Kessler"" at Johannesburg by SA History (checked 2026-12-25) and as No. 1 ""Transvaal"" at Outeniqua Transport Museum, George, by Wikipedia (copy of 2026-12-21)",present location added from opened page
+RS-057-021,kind (quote),built for the East African Railways as a development of the EAR's existing 56 class,Steam,old quote did not show steam; infobox power type is Steam
+RS-057-023,kind (quote),"The KUR EC3 class, later known as the EAR 57 class, was a class of",Steam,old quote did not show steam; infobox power type is Steam
+RS-057-023,first_built (quote),They entered service between 1939 and 1941.,They entered service between 1939 and 1941,"page has a comma, not a full stop"
+RS-057-022,first_built (quote),First run: 1927,The first twenty members of the class were built in 1927,old quote was an invented label and value
+RS-057-022,number_built (quote),Total produced: 22,22,old quote was an invented label and value
+RS-057-022,first_built,1927,1927 (text and infobox); 1928 (class table on the same page),page disagrees with itself
+RS-057-022,first_built (added fact),,1927 (text and infobox); 1928 (class table on the same page),class table Built column gives 1928 for the first engines
+RS-057-022,summary,"Beyer, Peacock built 22 of these metre-gauge Garratts for the Kenya-Uganda Railway, the first in 1927 and the last two in 1930. All were withdrawn from East African service in the 1950s, and two were sold to Indo-China.","Beyer, Peacock built 22 of these metre-gauge Garratts for the Kenya-Uganda Railway; the page gives 1927 for the first twenty in its text but 1928 in its class table, and the last two came in 1930. All those left in East Africa were withdrawn in the 1950s, two having been sold to Indo-China.",mention date conflict
+RS-057-027,track_gauge (quote),"the Beyer-Garratts were the heaviest, most powerful engines to operate on the 2' 6"" gauge anywhere in the world.",engines to operate on the 2’ 6” gauge anywhere in the world,apostrophes as on page
+RS-057-025,country (quote),Gold Coast Railway 4-8-2 superheated tender engines mechanical parts,"4-8-2 Locomotives, Gold Coast Railway","archive record is for the c 1939 series, not the 1951 engines; re-sourced to the maker sheet"
+RS-057-025,railroad (quote),Gold Coast Railway 4-8-2 superheated tender engines mechanical parts,gauge Gold Coast Railway.,"archive record is for the c 1939 series, not the 1951 engines; re-sourced to the maker sheet"
+RS-057-025,maker (quote),Gold Coast Railway 4-8-2 superheated tender engines mechanical parts,These were similar in many ways to an earlier series also built at Vulcan Foundry in 1939.,"archive record is for the c 1939 series, not the 1951 engines; re-sourced to the maker sheet"
+RS-057-032,kind (quote),In 1964 all ten locomotive were sold to the,Steam,old quote did not show steam; infobox power type is Steam
+RS-057-032,first_built (quote),Build date: 1936–1937,1936–1937,quote carried an added label
+RS-057-032,last_built (quote),Build date: 1936–1937,1936–1937,quote carried an added label
+RS-057-032,number_built (quote),In 1964 all ten locomotive were sold to the,10,infobox total produced; old quote is a sale sentence
+RS-057-033,last_built,1941,1941 (text); 1940 (last batch in the class table on the same page),page disagrees with itself
+RS-057-033,last_built (added fact),,1941 (text); 1940 (last batch in the class table on the same page),class table dates the last 7 engines 1940
+RS-057-033,summary,"Twenty-nine streamlined standard-gauge Garratts with 1.8 m driving wheels and Cossart valve gear, built for Algeria by Société Franco-Belge between 1936 and 1941. One reached 132 km/h on a test in France, and the class was withdrawn in 1951.","Twenty-nine streamlined standard-gauge Garratts with 1.8 m driving wheels and Cossart valve gear, built for Algeria by Société Franco-Belge from 1936 to 1941, though the class table on the same page ends in 1940. One reached 132 km/h on a test in France, and the class was withdrawn in 1951.",mention date conflict
+RS-057-029,railroad,Viceroy of Egypt's private train,"Khedival train of Said Pasha, Viceroy of Egypt","""private"" is not on either page"
+RS-057-029,summary,"A richly decorated engine built by Robert Stephenson and Company for Said Pasha's private train, now in the Egyptian Railway Museum in Cairo. The newspaper source dates it to 1862, while a Science Museum Group drawing of Stephenson's combined locomotive and state carriage for the Viceroy is dated 1859.","A richly decorated engine built by Robert Stephenson and Company for Said Pasha's khedival train, now in the Egyptian Railway Museum in Cairo. The newspaper source dates it to 1862, while a Science Museum Group drawing of Stephenson's combined locomotive and state carriage for the Viceroy is dated 1859.","""private"" is not on either page"

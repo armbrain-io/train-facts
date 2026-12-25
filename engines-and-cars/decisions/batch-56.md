@@ -1,0 +1,179 @@
+
+## Checking (2026-12-25 05:49 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-56-check.csv. No record was removed.
+- Only 7 records have a usable picture (Commons only was searched).
+- RS-056-013: the vans are small in the only picture; confidence is low.
+
+## Calls and gaps by record
+
+- RS-056-001: The museum's words describe the 1908 design as a lengthened form of the all-steel louvre van introduced in 1897. Museums Victoria holds a model of the earlier type (U 242, Robinson & Co., 1896-97), not counted here.
+- RS-056-001: No dimensions, load or gauge on the page, so left blank.
+- RS-056-001: searched, none found: side, front, interior, drawing
+- RS-056-001 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-002: The page also says the three drop-down side doors, sides and ends could be removed to leave a flat truck, and the vehicle was 6 ft 3 in wide.
+- RS-056-002: Page gives the builder only as the code NWS; maker left blank.
+- RS-056-002: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-002 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-003: Tare 10 tons 7 cwt is for the platform form; the railway's page for the KWA cattle conversion gives 13 tons 16 cwt and 20 head.
+- RS-056-003: Page does not give the track gauge as a quotation. Narrow-gauge is tagged because Queensland Railways' network was 3 ft 6 in; not entered as a fact.
+- RS-056-003: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-003 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-004: The museum item is a builder's plate, not a wagon. No dimensions or load on the page.
+- RS-056-004: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-004 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-005: The museum item is a builder's plate, not a wagon. The page does not give the load or size.
+- RS-056-005: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-005 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-006: Rio Tinto describes the A$150 million as a partnership to build 100 cars, so it may cover more than the cars. It is not a unit price.
+- RS-056-006: Count is as of the company's release of 8 December 2025.
+- RS-056-006: Tare and dimensions were not given on the pages opened.
+- RS-056-006: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-006 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-007: The December 2024 page's figures (96 + 101 + 447) add up to 644, not 650. The later total is used.
+- RS-056-007: Prototypes were shown at the maker's works in July 2024.
+- RS-056-007: No load or size was given on the pages opened.
+- RS-056-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-007 (pictures): File:CBH216 at Berring Bank.jpg left out: no wagon can be seen, only locomotives.
+- RS-056-007 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-008: The data sheet lists vehicle numbers 3201 - 3300 but no count, so number_built is blank.
+- RS-056-008: Rail First is entered as the owner; the first operator is not named on the sheet.
+- RS-056-008: searched, none found: side, front, interior, drawing
+- RS-056-008 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-009: The page's number range (26 to 86) would make 61, not 60; the stated 60 is used.
+- RS-056-009: The page says all appear to have been scrapped in 1959/60, but also shows this car and mentions a second survivor at Orange.
+- RS-056-009: The page gives the tank as 8 ft 9 in by 7 ft 0 in with a 16 ft 1 in shell, and 10 ft axle centres. Gallons taken as imperial.
+- RS-056-009: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-009 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-010: The page gives both October 1902 and November 1902 for HG 10819 entering service.
+- RS-056-010: The page says HG 10819 left revenue service in 1955, after steel bogie guard's vans arrived, but does not say these replaced the class, so replaced_by is blank.
+- RS-056-010: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-010 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-011: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-011: Length is over the coupling points, as the museum states.
+- RS-056-011: The page says vans 9002 to 9004 were built with one door a side and later given two, and that 9003 received high-speed bogies in 1967 and passenger bogies in 1971. As preserved it is not as built.
+- RS-056-011: searched, none found: side, front, interior, drawing
+- RS-056-011 (pictures): P01 DO NOT USE: CC0 tag on an archive photograph; the details read do not show who applied it.
+- RS-056-011 (pictures): File:Refrigerator Car Mile End(GN07016).jpg shows 9002 RB with one door pair a side; its license was not read, so it is not listed.
+- RS-056-011 (pictures): File:Refrigerator Car Mile End(GN07012).jpg left out: it shows 9104 R, a four-wheel car of another class.
+- RS-056-011 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-012: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-012: Length is over the coupling points, as the museum states.
+- RS-056-012: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-012 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-013: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-013: Length is over the coupling points, as the museum states.
+- RS-056-013: searched, none found: side, front, interior, drawing
+- RS-056-013 (pictures): File:South Australian Railways DW class louvred boxcar (louvred van) 4776, in 1945.jpg left out: it shows the bogie DW class, not the four-wheel DWf.
+- RS-056-013 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-014: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-014: Length is over the coupling points, as the museum states.
+- RS-056-014: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-014 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-015: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-015: Length is over the coupling points, as the museum states.
+- RS-056-015: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-015 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-016: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-016: Length is over the coupling points, as the museum states.
+- RS-056-016: The page prints a load of 50 tons, which does not fit a wagon with a 6 ton 15 cwt tare and looks like a misprint, so capacity is blank.
+- RS-056-016: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-016 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-017: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-017: Length is over the coupling points, as the museum states.
+- RS-056-017: The batches quoted (9, 11, 10, 15 and 15) add up to the stated 60.
+- RS-056-017: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-017 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-018: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-018: Length is over the coupling points, as the museum states.
+- RS-056-018: The page says numbers were cut by rebuilding to other types and conversion to narrow gauge. Wheel arrangement not stated for the broad gauge wagon, so blank.
+- RS-056-018: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-018 (pictures): File:Railway Truck(GN06866).jpg left out: Y 2487 has an N on the frame and chain couplers, which may mean the narrow gauge Y, not this broad gauge class.
+- RS-056-018 (pictures): File:Water tank wagon National Railway Museum - Australia.jpg (CC BY 2.0) left out: no number in view and the page does not name the Y class.
+- RS-056-018 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-019: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-019: Length is over the coupling points, as the museum states.
+- RS-056-019: The museum prints weights in "t"; no unit conversion made because tons or tonnes is not stated.
+- RS-056-019: ON929 may have been rebuilt, so its figures may be those of the strengthened form.
+- RS-056-019: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-019 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-020: The museum page is undated and only a stored copy with no retrieval date could be read; what it says about survivors was read on 2026-12-25.
+- RS-056-020: Length is over the coupling points, as the museum states.
+- RS-056-020: The page describes unloading through doors in the bottom into bins or silos, and later use as ballast wagons.
+- RS-056-020: A smaller narrow gauge Z (25 built by James Martin & Co. in 1912, 11 tons load) is on the same page and is not counted here.
+- RS-056-020: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-020 (pictures): File:Railway Truck(GN06865).jpg left out: Z 2694 shows a tare of 7 tons 10 cwt, not this record's 9 tons 5 cwt, and an N on the frame; it is probably the narrow gauge Z.
+- RS-056-020 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-021: The page says a replacement programme in the 1940s ordered 10,000 standard underframes and components, delivered 1945-1958. It does not say how many became S wagons, so number_built is blank.
+- RS-056-021: The page does not give load or size, and names no builder for the original wagons.
+- RS-056-021: The only New South Wales wording on the page is the title of the book it cites; the railway follows from that and from the museum's other pages.
+- RS-056-021: searched, none found: side, front, interior, drawing
+- RS-056-021 (pictures): P02 DO NOT USE: public-domain tag with no photographer named and no release by a rights holder found in the details read.
+- RS-056-021 (pictures): The two wagons differ: S 21282 has a wood door and S 13259 a steel one.
+- RS-056-021 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-022: The weight and load are given for the 2024 batch, with an axle weight of 40 tonnes; whether the 2015 wagons match is not stated.
+- RS-056-022: No total for all orders is given; there were orders between 2015 and 2024, since 438 pink wagons are mentioned. "Latest" means as of the June 2024 article.
+- RS-056-022: The page implies but does not state outright that the 1,196 wagons of 2015 were for Roy Hill.
+- RS-056-022: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-022 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-023: This record is the L-1 series only; the wider L class was larger.
+- RS-056-023: MOTAT says steel sole bars; body wood. Page also gives body width 6' 10".
+- RS-056-023: The four-wheel layout is from the Denniston survey, which gives it for the L class as a whole.
+- RS-056-023: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-023 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-024: La 8 is one sub-type of the La class, which began much earlier; this record covers it alone.
+- RS-056-024: MOTAT prints 'qtl' where the tare plate unit is quarters; read as quarters (2 qr = 0.5 cwt).
+- RS-056-024: MOTAT also notes La 24481 has corrugated ends of the Lc kind.
+- RS-056-024: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-024 (pictures): File:Goods Wagons Little River.jpg (CC BY-SA 2.0) left out: it shows La 19423, but nothing says it is the La 8 type.
+- RS-056-024 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-025: The write-off date 09/11/1974 is read day first, the New Zealand order.
+- RS-056-025: The page does not say whether 15 ft is the body or the overall length.
+- RS-056-025: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-025 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-026: MOTAT dates V 126 itself to 1911; the class start date is 1891.
+- RS-056-026: V 126's painted tare is 12 19 0 (tons, cwt, qr), above the average tare of 12 tons 3 cwt; both kept.
+- RS-056-026: The lack of refrigeration is a design limit rather than a reported fault.
+- RS-056-026: No refrigeration on board, so filed as an insulated van.
+- RS-056-026: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-026 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-027: The page does not say whether 14 ft is the body or the overall length.
+- RS-056-027: MOTAT calls it 'last surviving', kept as a quote.
+- RS-056-027: The van braked on the centre rail, so what_it_pulled is blank.
+- RS-056-027: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-027 (pictures): File:Fell Engine Museum - 2002-03-20.jpg left out: it shows locomotive H 199, not the van.
+- RS-056-027 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-028: The page does not name the owning railway, the maker, the load or the size, so those are blank; the NZR in the name is the class's usual label.
+- RS-056-028: 'Last class of 4 wheel cattle wagon built' is the owner's wording.
+- RS-056-028: searched, none found: front, three-quarter, interior, drawing
+- RS-056-028 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-029: 1964 is the date of Bc 9107, not stated as the first of the class, so first_built is blank.
+- RS-056-029: The page does not name the owning railway, so railroad is blank.
+- RS-056-029: The silos were taken off the underframe during earlier preservation.
+- RS-056-029: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-029 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-030: Page also says: 'The wagons were fitted with steam heating connections to allow steam locomotives to provide steam' to stop the tallow setting.
+- RS-056-030: Maker, size, load and wheel layout are not on the page.
+- RS-056-030: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-030 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-031: The 8-ton, 7-ton, 11-ton and 50 km/h figures on the pages are for Incline wagons in general, not the Q class alone, so they were removed.
+- RS-056-031: Wikipedia gives a 12.5 ton gross laden weight and three Q wagons displayed at Brakehead; the survey counts two at Conns Creek. Both noted, not used.
+- RS-056-031: The survey says losing a wagon in 1901 would cost the company £116; not a new price, so not entered.
+- RS-056-031: searched, none found: side, front, interior, drawing
+- RS-056-031 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-032: Filed under New Zealand by the railway tariff in the New Zealand Gazette (1965), which lists Vs wagons; built in Australia. The Gazette page was read on a transcription site.
+- RS-056-032: The page says Commonwealth Engineering built "the wagons"; no number is given.
+- RS-056-032: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-032 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-033: The page says the guard's module has seats for four 'deadheading' crew; no passenger seating, so it is in scope.
+- RS-056-033: Some were later rebuilt as Ag power and luggage vans.
+- RS-056-033: The page spells the maker 'Mitisubishi'; corrected in the value.
+- RS-056-033: The railroad rests on the page naming NZR as buyer of the spare modules and New Zealand Railways as designer.
+- RS-056-033: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-033 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
+- RS-056-034: One record for the family of three lengths; the tare, payload and design facts are from the report on the first order (2023).
+- RS-056-034: The August 2026 report also says PT Inka had shipped 1,294 of 1,504 wagons UGL has ordered since 2021; not entered because UGL's orders are not all stated to be for KiwiRail.
+- RS-056-034: Lengths are the nominal container lengths named in the report, not overall lengths.
+- RS-056-034: Tempo (June 2024) calls them container flat top (CFT) wagons.
+- RS-056-034: searched, none found: side, front, three-quarter, interior, drawing
+- RS-056-034 (pictures): Commons searched in grouped category, name and number searches; at most two pictures taken per type, so other files may exist.
