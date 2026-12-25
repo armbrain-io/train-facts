@@ -1,0 +1,162 @@
+
+## Checking (2026-12-25 10:29 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-64-check.csv. No record was removed.
+- Only 3 records have a usable picture (grouped Commons searches only).
+- RS-064-004 rests on drawings: nothing shows the wagons were built. 009: the source total does not match its parts.
+
+## Calls and gaps by record
+
+- RS-064-001: The museum record describes a works photograph; the number built and load are not stated.
+- RS-064-001: The stored copy's 'Hergestellt' date is the photograph's date; the works archive entry is dated 21.09.1910.
+- RS-064-001: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-001 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-002: The first_built year is the date of the works photographs (archive entry 12.04.1938).
+- RS-064-002: Number built, tare and load are not stated.
+- RS-064-002: Museum photo licence is CC BY-NC-SA (non-commercial).
+- RS-064-002: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-002 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-003: The page does not name a builder; the photo is in the 'Bildarchiv Waggonbau Görlitz' and the order number is 11475, so Görlitz is likely but left blank.
+- RS-064-003: The page mentions wagon numbers 70514, 70515 and 70523.
+- RS-064-003: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-003 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-004: A sister drawing (HMRS 102016, vacuum brake fittings) is dated 21 Nov 1938; that is a drawing date, so first_built is blank.
+- RS-064-004: That the wagons were delivered is not stated on the pages opened.
+- RS-064-004: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-004 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-005: The quote is a table row; its header reads 'Type Country where manufactured Empty car weight (t) Loaded car weight (t) Max length (m) Max width (m) Max height (m) Manufactured year'.
+- RS-064-005: Other printed sizes: width 3.1 m, height 4.334 m.
+- RS-064-005: 'Loaded car weight' (50 t) may really be the load rather than the gross weight, so capacity is left blank.
+- RS-064-005: Country of manufacture is Poland; the maker is not named, so maker is blank.
+- RS-064-005: Checker: the ambiguous 'loaded car weight' was taken out of the weight field.
+- RS-064-005: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-005 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-006: The quote is a table row; its header reads 'Type Country where manufactured Empty car weight (t) Loaded car weight (t) Max length (m) Max width (m) Max height (m) Manufactured year'.
+- RS-064-006: Other printed sizes: width 3.1 m, height 4.26 m.
+- RS-064-006: 'Loaded car weight' (45 t) may really be the load rather than the gross weight, so capacity is left blank.
+- RS-064-006: Country of manufacture is Bulgaria; the maker is not named, so maker is blank.
+- RS-064-006: Checker: the ambiguous 'loaded car weight' was taken out of the weight field.
+- RS-064-006: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-006 (pictures): A 2026 picture of a Syrian phosphate train shows two kinds of hopper with no readable type code; not used.
+- RS-064-006 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-007: The quote is a table row; its header reads 'Type Country where manufactured Empty car weight (t) Loaded car weight (t) Max length (m) Max width (m) Max height (m) Manufactured year'.
+- RS-064-007: Other printed sizes: width not given, height 4.27 m.
+- RS-064-007: 'Loaded car weight' (58 t) may really be the load rather than the gross weight, so capacity is left blank.
+- RS-064-007: Country of manufacture is Iran; the maker is not named, so maker is blank.
+- RS-064-007: Checker: the ambiguous 'loaded car weight' was taken out of the weight field.
+- RS-064-007: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-007 (pictures): A 2026 picture of a Syrian fuel oil train is too distant to tell the wagon type; not used.
+- RS-064-007 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-008: The quote is a table row; its header reads 'Type Country where manufactured Empty car weight (t) Loaded car weight (t) Max length (m) Max width (m) Max height (m) Manufactured year'.
+- RS-064-008: Other printed sizes: width 3.06 m, height 4.265 m.
+- RS-064-008: 'Loaded car weight' (58 t) may really be the load rather than the gross weight, so capacity is left blank.
+- RS-064-008: Country of manufacture is Iran; the maker is not named, so maker is blank.
+- RS-064-008: Checker: the ambiguous 'loaded car weight' was taken out of the weight field.
+- RS-064-008: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-008 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-009: The report is dated 2 August 2010, when the first 125 wagons (type not stated) had arrived, so first_built is blank.
+- RS-064-009: The report gives 688 wagons in total, but 524 + 144 = 668, which is also the total in Railway Gazette (9 April 2009).
+- RS-064-009: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-009 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-010: No source opened splits the three types, so they are kept as one record. Length and weight may not hold for all three.
+- RS-064-010: The delivery report also prints 3 200 mm wide and 4 500 mm high.
+- RS-064-010: A new Greenbrier order of 782 cars was signed in September 2026 (tradearabia.com, 24 September 2026); checked 25 December 2026. It is not counted here.
+- RS-064-010: Checker: the article prints one length and weight for the whole group of three types, so both stay.
+- RS-064-010: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-010 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-011: The split between the four hopper kinds is not given.
+- RS-064-011: The pages opened report the order only; delivery was planned within 12 months.
+- RS-064-011: One record covers several hopper kinds under one order; no source splits them.
+- RS-064-011: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-011 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-012: Announced 12 September 2011. Build year, size and load per wagon are not stated on the pages opened.
+- RS-064-012: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-012 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-013: The quoted name sentence starts with the maker's name in the article; the piece quoted leaves it out.
+- RS-064-013: The article is dated 12 February 2016. It does not say how many were built or which Iranian operator took them, so those fields are blank.
+- RS-064-013: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-013 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-014: Sources differ slightly on tare, load and top speed; all are kept. The journal's specification asked for a tare under 27 500 kg and a load of at least 105 000 kg.
+- RS-064-014: The journal says 150 were to be built for TCDD in 2017; the number actually built is not confirmed, so number_built is blank.
+- RS-064-014: The catalogue is TÜRASAŞ's, read on directindustry.com; the maker's own PDF would not open.
+- RS-064-014: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-014 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-015: 300 were planned for TCDD within two years; the number actually built was not found, so number_built is blank.
+- RS-064-015: A Turkish journal calls the type 'Kapalı Cevher Vagonu (Talns tipi)' (closed ore wagon) at prototype stage: https://dergipark.org.tr/en/download/article-file/517134
+- RS-064-015: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-015 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-016: The newspaper rounds the maker's catalogue figures (21.8 and 68.2 tons); both are kept.
+- RS-064-016: Railway Gazette (3 September 2024) reported a finished prototype from the Sivas factory; no literal quote was obtained, so first_built is blank.
+- RS-064-016: A subheading in the newspaper says 74 vehicle types, the body says 78.
+- RS-064-016: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-016 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-017: The INKA PPCW page's Indonesian paragraph gives a different wagon (44,000 kg, 14,600 mm); the English table, which matches the journal paper, was used.
+- RS-064-017: Width in the paper is 2,438 mm; the INKA table says 2,435 mm.
+- RS-064-017: The paper studies a prototype, serial number GD 54 15 725; no build year given, so left blank.
+- RS-064-017: okezone order figures not used because the page does not state the type's load rating.
+- RS-064-017: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-064-017 (pictures): A PPCW at Cilegon (Commons) shows no load marking that ties it to this type; not used.
+- RS-064-017 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-018: Width 3,080 mm and height 3,041 mm are also in the maker's table.
+- RS-064-018: The maker's introduction gives an operating speed up to 100 km/h, but its table says 80 km/h; the table was used.
+- RS-064-018: The maker prints numbers Indonesian style: 1.067 mm means 1,067 mm.
+- RS-064-018: Country rests on Wikipedia, because INKA's page names no customer; the Wikipedia row is headed KKBW 50 tons with a 52 ton load, matching INKA.
+- RS-064-018: Wikipedia's class list credits KKBW 50-ton wagons to Hawker Siddeley (Canada), INKA and Baotou; this record covers INKA's version only. Wikipedia prints a 50 tonne payload there, against 52,000 kg from INKA.
+- RS-064-018: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-018 (pictures): Commons wagons marked KKBW carry GB 30 numbers, a different load class from this one; long coal train pictures show no readable code and the class has three makers; not used.
+- RS-064-018 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-019: The maker's page is inconsistent: its table labels the type Coal Hopper Wagon and gives a width of 3,080 mm, while the text gives 2,420 mm. No width used.
+- RS-064-019: The page also gives a tank diameter of 2.400 mm (2,400 mm) and a maximum axle load of 18 ton.
+- RS-064-019: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-019 (pictures): Pertamina tank wagon GK306595 is marked for a different load class from this 40 ton type; not used.
+- RS-064-019 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-020: Siam Bogie Co won the 2012 tender. The corporation named as builder is a trading company, so the actual works is unknown.
+- RS-064-020: The article shows no date in its text; delivery year left blank (an image path suggests July 2016).
+- RS-064-020: Number of wheels not stated, so blank.
+- RS-064-020: The article says SRT plans to use them between its Lat Krabang container depot and Laem Chabang port, which suggests container traffic but does not state the wagon type.
+- RS-064-020: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-020 (pictures): Thai container train pictures could not be tied to this batch; not used.
+- RS-064-020 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-021: The page also says CRRC Meishan shipped 800 wagons to Thailand in four batches from 1991 to 1997, including cement tank wagons and flat wagons; no types named, so no record.
+- RS-064-021: The build year itself is not stated, only the handover.
+- RS-064-021: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-021 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-022: Filed under Thailand (first built for), though built in Taiwan.
+- RS-064-022: Build notes from the article: 除車身設計前後都有瞭望台外 (lookout platforms front and rear) and 左右兩側也有突出眺望窗 (projecting lookout windows on both sides).
+- RS-064-022: Article dated 2018-10-03; the current location was not checked beyond it.
+- RS-064-022: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-064-022 (pictures): A 2015 picture of a Thai brake van on a tank train shows no readable number; not used.
+- RS-064-022 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-023: The paper gives Lth = 12,192 m as a body length; that equals a 40 ft container, so it was not used as wagon length.
+- RS-064-023: Railroad and build year are not stated in the paper.
+- RS-064-023: Country rests on where the maker is (Di An, Binh Duong); no source opened names the customer railway.
+- RS-064-023: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-023 (pictures): No picture showing an MC number was found; Vietnam freight train pictures were seen only by title, one was opened and shows covered vans.
+- RS-064-023 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-024: The maker is reported only as a leading Chinese manufacturer, so maker is blank.
+- RS-064-024: 221 is the number ordered; delivery of all of them was not confirmed. Gauge and load are not stated.
+- RS-064-024: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-024 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-025: Operator's page in its 2005 site section; it describes the type but gives no dimensions, load, builder or numbers.
+- RS-064-025: Country and railroad rest on the page being Korail's own list of its freight cars.
+- RS-064-025: The 12 side doors per car are a useful modelling fact.
+- RS-064-025: searched, none found: right side, front, rear, three-quarter, interior, drawing
+- RS-064-025 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-026: Operator's page in its 2005 site section; it describes the type but gives no dimensions, load, builder or numbers.
+- RS-064-026: Country and railroad rest on the page being Korail's own list of its freight cars.
+- RS-064-026: The page says it has slanted hoppers on the left and right.
+- RS-064-026: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-026 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-027: Operator's page in its 2005 site section; it describes the type but gives no dimensions, load, builder or numbers.
+- RS-064-027: Country and railroad rest on the page being Korail's own list of its freight cars.
+- RS-064-027: The page describes a power pack, 'power pack( consistent output voltage 400kW X 2)', and 3-phase 440 V 32 A receptacles. This powers the containers, not the car, so the power field is blank.
+- RS-064-027: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-027 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-028: Operator's page in its 2005 site section; it describes the type but gives no dimensions, load, builder or numbers.
+- RS-064-028: Country and railroad rest on the page being Korail's own list of its freight cars.
+- RS-064-028: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-028 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
+- RS-064-029: Operator's page in its 2005 site section; it describes the type but gives no dimensions, load, builder or numbers.
+- RS-064-029: Country and railroad rest on the page being Korail's own list of its freight cars.
+- RS-064-029: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-064-029 (pictures): Searched only through grouped Commons category, title and text searches; maker, museum and archive sites were not searched for pictures.
