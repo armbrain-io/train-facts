@@ -18,7 +18,7 @@
 - Old Metrorail fares are in the summaries only, because the report does not say when they began.
 
 ## Totals checked
-The twelve months add up exactly to the printed freight tons and freight income for all eight full years. The passenger months were not added up.
+The twelve months add up exactly to the printed freight tons and freight income for all eight full years. The checker added the passenger months too: journeys and income match the printed totals for all eight years.
 
 ## Checker
 - The build script does not know "R180" as a money sign. The Metrorail table context is the report's opening sentence, which does pass; each currency fact still quotes its own line with the R amount.
@@ -33,3 +33,6 @@ The twelve months add up exactly to the printed freight tons and freight income 
 - No new freight rates per ton.
 - Little before 1890: only undated Natal prices.
 - Nothing for the 1980s, 1990s or 2000s. The parliament debates in the leads file are the best next step.
+
+## After the check
+- 54 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
