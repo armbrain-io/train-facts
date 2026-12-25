@@ -6,7 +6,7 @@
 - Algerian State pay is printed by job group (V to IX), and the pages read do not say which jobs are in each group. The rows say "group" and no job was guessed.
 - The group pay table prints no money word. The francs come from page 152, about the same network. The table is not dated, so the year is empty.
 - Starting pay for drivers, firemen and station staff, and the P.-L.-M. cost-of-living money, do not say "per year". The unit is empty and the summaries say so. Where the book quotes French railways for comparison, those figures are in summaries only.
-- Page 145 says only "the company". It is taken as the P.-L.-M. because the section starting on page 142 is about that company.
+- Page 145 says only "the company". It is taken as the P.-L.-M. because the section starting on page 142 is about that company, and page 147 opens the next section with "the example given by the P.-L.-M. Company".
 - Pension examples on page 157 are worked examples, so they were not used.
 - Tunisian farm pay goes in costs as "everyday price". None of it is dated.
 - Tunisian accounts are the World Bank's reworked "actual" columns, not the forecasts. Revenue is after tax and includes state money. The railway's own loss is in each summary.
@@ -28,3 +28,6 @@
 - documents1.worldbank.org: error 500 now and then in the browser. The Moroccan railway report (15988-MOR) failed twice and is in the leads.
 - sgg.gov.ma and joradp.dz: searches gave only recent issues or nothing.
 - Gallica, HathiTrust, core.ac.uk and openknowledge.worldbank.org were not opened.
+
+## After the check
+- 67 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
