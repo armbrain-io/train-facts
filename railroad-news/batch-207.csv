@@ -1,0 +1,18 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+207-001,1887,year,Skara to Kinnekulle and Lake Vänern,Sweden,,,Skara-Kinnekulle-Vänern Railway,opening,,,,,,,The Skara-Kinnekulle-Vänern Railway was opened.
+207-002,1967,year,Skara,Sweden,,,,daily life,,,,,,"An association did take it on, and it steamed again in 1971.","Skara brought home a badly worn steam locomotive as a memorial, on condition that an association would restore and look after it."
+207-003,1971,year,Skara,Sweden,,,Skara-Lundsbrunns Järnvägar,business,,,,,,,"Young enthusiasts and experienced drivers had restored the old Skara locomotive, and it was back under steam."
+207-004,1982,year,Skara to Götene,Sweden,,,Skara-Lundsbrunns Järnvägar,first run,,,,,,Trains ran to Lundsbrunn from 1984.,Museum trains began running between Skara and Götene.
+207-005,1984,year,Skara to Götene,Sweden,,,,business,,,,,,,Freight traffic between Skara and Götene came to an end.
+207-006,1965-03,month,Skara,Sweden,,,,business,,,,,,,"A railway museum association was formed at an inn in Skara, probably in this month."
+207-007,1965-04-04,day,,Sweden,,,,daily life,,,,,,A locomotive followed in May.,Two passenger coaches arrived as a gift to the new railway museum.
+207-008,1970,year,Anten to Gräfsnäs,Sweden,,,Västgötabanan,business,,,,,,The Anten-Gräfsnäs museum railway took over the line.,"The railway through Anten and Gräfsnäs was closed, and a museum railway took it over."
+207-009,1858-05-01,day,Ciney,Belgium,,,Grande Compagnie du Luxembourg,opening,,,,,,,The railway of the Grande Compagnie du Luxembourg reached Ciney station.
+207-010,1898-05-05,day,Ciney to Spontin,Belgium,,,Line 128 (Bocq),opening,,,,,,The line reached Yvoir in 1907.,"The Ciney to Spontin section of line 128, the Bocq valley line, was opened."
+207-011,1907-06-01,day,Evrehailles to Yvoir,Belgium,,,Line 128 (Bocq),opening,,,,,,,"The last section of the Bocq line, from Evrehailles to Yvoir, was opened."
+207-012,1891-04-08,day,Móra la Nova,Spain,,,,opening,Eduard Maristany,,,,,,"The train arrived at Móra la Nova, through the project of the engineer Eduard Maristany."
+207-013,2024,year,Móra la Nova,Spain,,,,business,,,,,,,The old locomotive turntable at Móra la Nova was declared a cultural asset of national interest.
+207-014,1873,year,Frövi to Ludvika,Sweden,,,Frövi-Ludvika line,opening,,,,,,,The Frövi to Ludvika line was opened for traffic.
+207-015,1878,year,Oxelösund to Flen,Sweden,,,Oxelösund-Flen line,opening,,,,,,,The Oxelösund to Flen line was opened.
+207-016,1930,year,,Sweden,,,TGOJ,business,,,,,,"It is now shown at Grängesberg, where the museum says it still works.","A turbine steam locomotive, TGOJ No. 71, was built; its museum calls it the only working turbine locomotive left in the world."
+207-017,1953,year,,Sweden,,,TGOJ,business,,,,,,,TGOJ's three turbine locomotives finished their regular service.
