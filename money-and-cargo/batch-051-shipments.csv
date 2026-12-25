@@ -2,7 +2,7 @@ id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,
 SHIP-051-001,Canada,All steam railways in Canada,1915,,grain,"9,159,793",tons,,,,,"Grain hauled by all steam railways in 1915, about half of the next year's tonnage."
 SHIP-051-002,Canada,All steam railways in Canada,1916,,grain,"18,957,627",tons,,,,,"Grain hauled by all steam railways in 1916, about twice the 1915 tonnage."
 SHIP-051-003,Canada,All steam railways in Canada,1917,,live stock,"1,554,560",tons,,,,,Live stock hauled by all steam railways in 1917.
-SHIP-051-004,Canada,All steam railways in Canada,1917,,bituminous coal,"21,782,484",tons,,,,,Bituminous coal hauled by all steam railways in 1917.
+SHIP-051-004,Canada,All steam railways in Canada,1917,,bituminous coal,"21,782,484",tons,,,,,"Bituminous coal hauled by all steam railways in 1917. The yearbook prints 21,782,484 tons; the railway report for 1918 prints 21,782,444 for the same year."
 SHIP-051-005,Canada,All steam railways in Canada,1917,,wool,"62,456",tons,,,,,"Wool hauled by all steam railways in 1917, a small cargo beside grain and coal."
 SHIP-051-006,Canada,All steam railways in Canada,1913,,iron and steel rails,"1,304,551",tons,,,,,Rails moved as freight in 1913.
 SHIP-051-007,Canada,All steam railways in Canada,1915,,iron and steel rails,"450,764",tons,,,,,"Rails moved as freight in 1915, about a third of the 1913 tonnage."

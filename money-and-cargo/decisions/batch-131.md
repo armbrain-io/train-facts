@@ -20,7 +20,7 @@
 ## Checks
 - Canada: the commodity columns for 1915 and 1917 plus the undistributed tons add up to the printed totals. For 1918 the rows add to 500 tons more than the total; the miscellaneous row prints 3,952,872 and the summary table 3,952,372. That row is not used.
 - Canada: fuel per ton was checked against total cost and tons. Average revenue per ton for 1918 is 1.789 on page xxiii and looks like 1.780 on page xix; 1.789 agrees with revenue divided by tons and is used.
-- Canada 1917 bituminous coal reads 21,782,444 here, and the column adds up with it. Row SHIP-051-004 has 21,782,484 from the 1918 yearbook. Worth a second look.
+- Canada 1917 bituminous coal reads 21,782,444 here, and the column adds up with it. Row SHIP-051-004 has 21,782,484 from the 1918 yearbook. The yearbook page was reopened and does print 21,782,484 (it also prints coke as 1,641,448 where the report has 1,641,488, so both add up). Both figures are kept in SHIP-051-004.
 - Canada taxes: page xxxviii prints $4,011,088.38, the income account on page xvi $4,711,262.84. Both are in the summary.
 - Norway: income and expenses of all 18 state lines and 11 private lines add up to the printed totals, and income minus expenses equals the printed result on every line.
 
@@ -33,3 +33,6 @@
 
 ## Gaps
 - Nothing on Russia, Austria-Hungary, Italy, India, Japan or Germany could be added here.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
