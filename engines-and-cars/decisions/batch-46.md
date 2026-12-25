@@ -139,3 +139,38 @@
 - RS-046-032: The Tobu fetch did not state a stored-copy date, so today's date is used as the date checked.
 - RS-046-032: searched, none found: front, cab, drawing
 - RS-046-032 (pictures): Only one picture of this type was found by title on Commons.
+
+## Kinds made to match the allowed list (2026-12-25 08:29 CST)
+
+- RS-046-001: "multiple unit" is now "railcar and multiple unit".
+- RS-046-002: "multiple unit" is now "railcar and multiple unit".
+- RS-046-003: "multiple unit" is now "railcar and multiple unit".
+- RS-046-004: "multiple unit" is now "railcar and multiple unit".
+- RS-046-005: "multiple unit" is now "railcar and multiple unit".
+- RS-046-006: "multiple unit" is now "railcar and multiple unit".
+- RS-046-007: "multiple unit" is now "railcar and multiple unit".
+- RS-046-008: "multiple unit" is now "railcar and multiple unit".
+- RS-046-009: "multiple unit" is now "railcar and multiple unit".
+- RS-046-010: "multiple unit" is now "railcar and multiple unit".
+- RS-046-011: "multiple unit" is now "railcar and multiple unit".
+- RS-046-012: "multiple unit" is now "railcar and multiple unit".
+- RS-046-013: "multiple unit" is now "railcar and multiple unit".
+- RS-046-014: "multiple unit" is now "railcar and multiple unit".
+- RS-046-015: "multiple unit" is now "railcar and multiple unit".
+- RS-046-016: "multiple unit" is now "railcar and multiple unit".
+- RS-046-017: "multiple unit" is now "railcar and multiple unit".
+- RS-046-018: "multiple unit" is now "railcar and multiple unit".
+- RS-046-019: "multiple unit" is now "railcar and multiple unit".
+- RS-046-020: "multiple unit" is now "railcar and multiple unit".
+- RS-046-021: "multiple unit" is now "railcar and multiple unit".
+- RS-046-022: "multiple unit" is now "railcar and multiple unit".
+- RS-046-023: "multiple unit" is now "railcar and multiple unit".
+- RS-046-024: "multiple unit" is now "railcar and multiple unit".
+- RS-046-025: "multiple unit" is now "railcar and multiple unit".
+- RS-046-026: "multiple unit" is now "railcar and multiple unit".
+- RS-046-027: "multiple unit" is now "railcar and multiple unit".
+- RS-046-028: "multiple unit" is now "railcar and multiple unit".
+- RS-046-029: "multiple unit" is now "railcar and multiple unit".
+- RS-046-030: "multiple unit" is now "railcar and multiple unit".
+- RS-046-031: "multiple unit" is now "railcar and multiple unit".
+- RS-046-032: "multiple unit" is now "railcar and multiple unit".

@@ -235,3 +235,9 @@
 ## Second pass (2026-12-24 21:28 CST)
 
 - Quotes that no checker had confirmed were reopened. Changes are at the end of batch-16-check.csv.
+
+## Kinds made to match the allowed list (2026-12-25 08:29 CST)
+
+- RS-016-027: "passenger car (sleeper)" is now "passenger car".
+- RS-016-031: "passenger car (mail)" is now "passenger car".
+- RS-016-034: "passenger car (sleeper)" is now "passenger car".

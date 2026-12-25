@@ -195,3 +195,9 @@
 - RS-004-025: The shared WebFetch hourly limit was reached before a last round of checks; pages named in leads still need opening.
 - RS-004-025: searched, none found: full side (square-on), cab interior, drawing
 - RS-004-025 (pictures): P03 was photographed from a 1993 publication and the uploader is not the named author, so DO NOT USE.
+
+## Kinds made to match the allowed list (2026-12-25 08:29 CST)
+
+- RS-004-020: "electric (electro-diesel)" is now "electric".
+- RS-004-021: "electric (tri-mode: overhead, diesel and battery)" is now "electric".
+- RS-004-022: "electric (electro-diesel)" is now "electric".

@@ -173,3 +173,11 @@
 - RS-017-034: The $243 million order year is the date of the trade article, December 13, 2002.
 - RS-017-034: Some figures come from Wikipedia because no better open page gave them; check first if a maker's sheet turns up.
 - RS-017-034: searched, none found: side, front, drawing
+
+## Kinds made to match the allowed list (2026-12-25 08:29 CST)
+
+- RS-017-003: "passenger car (dining car)" is now "passenger car".
+- RS-017-004: "passenger car (troop sleeping car)" is now "passenger car".
+- RS-017-005: "passenger car (kitchen car)" is now "passenger car".
+- RS-017-013: "passenger car (sleeping car)" is now "passenger car".
+- RS-017-014: "passenger car (sleeping car)" is now "passenger car".

@@ -265,3 +265,7 @@
 - RS-013-036 (pictures): MBTA 3248 (CC BY 3.0, Thunderpenguin, 2009) opened: night picture, purple, silver and yellow, lettered 3GS21B; not listed because most of it is dark
 - RS-013-036 (pictures): Six-axle 3GS21C is another version and is not shown here
 - RS-013-036 (pictures): Fort Campbell picture marked DO NOT USE: credited to post newspaper staff, and nothing seen shows the writer was a federal employee
+
+## Kinds made to match the allowed list (2026-12-25 08:29 CST)
+
+- RS-013-029: "battery-electric" is now "electric".

@@ -9,7 +9,7 @@ Collection is in progress. Rows are unchecked until their batch's progress file 
 | File | Holds |
 |---|---|
 | `plan.csv` | The batches and what each covers |
-| `index.csv` | Start here: one line per class across all batches, with other names and tags |
+| `index.csv` | Start here: one line per class in checked batches, with other names, tags and the `file` to open |
 | `progress/batch-NN.csv` | Status of each batch: open, working, checking, done |
 | `decisions/batch-NN.md` | Judgment calls made along the way |
 | `templates/batch-NN.csv` | One row per class or type |
@@ -63,7 +63,7 @@ Classes are `RS-BBB-NNN` (batch, then record). Pictures add `-P01`. An ID is nev
 
 ## Searching and tags
 
-Search `index.csv` first, then open the batch files for the `id` you want. `other_names` and `tags` are separated by `; `.
+Search `index.csv` first, then open the batch files named in its `file` column (two-digit numbers, such as `batch-07.csv`). The files with three-digit numbers, such as `batch-007.csv`, come from a separate, unchecked run that reused some of the same IDs: do not use them. `other_names` and `tags` are separated by `; `.
 
 Tags:
 

@@ -1,6 +1,6 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 RS-046-001,name,0 series,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/list/,museum,東海道新幹線開業時の車両。世界初200km/hでの営業運転を実現した。,Vehicle from the opening of the Tokaido Shinkansen. Achieved the world's first commercial running at 200 km/h.
-RS-046-001,kind,multiple unit,,,https://www.hitachihyoron.com/jp/pdf/1964/05/1964_05_16.pdf,engineering journal,現在360両の電車が国内各車両メーカーで製作されつつあり,360 electric cars are now being built by the car makers in Japan
+RS-046-001,kind,railcar and multiple unit,,,https://www.hitachihyoron.com/jp/pdf/1964/05/1964_05_16.pdf,engineering journal,現在360両の電車が国内各車両メーカーで製作されつつあり,360 electric cars are now being built by the car makers in Japan
 RS-046-001,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1964/05/1964_05_16.pdf,engineering journal,現在360両の電車が国内各車両メーカーで製作されつつあり,360 electric cars are now being built by the car makers in Japan
 RS-046-001,railroad,"Japanese National Railways (Tokaido Shinkansen); later JR companies, including JR Central (which shows 0 series cars in its museum)",,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,０系（最初の新幹線）の先頭車,End car of the 0 series (the first Shinkansen)
 RS-046-001,maker,Hitachi,,,https://en.wikipedia.org/wiki/0_Series_Shinkansen,Wikipedia,Hitachi,
@@ -26,7 +26,7 @@ RS-046-001,survivors_today,car 21-1 is on show at Kyoto Railway Museum (checked 
 RS-046-001,survivors_today,"car 21-86 (built 1971) and others are at SCMaglev and Railway Park, Nagoya (checked 2026-12-24)",,2026,https://museum.jr-central.co.jp/rolling-stock/,museum,21-86 (1971年 製造),21-86 (built 1971)
 RS-046-001,top_speed,"page says maximum speed: 220 km/h, 1986-2008",km/h,,https://en.wikipedia.org/wiki/0_Series_Shinkansen,Wikipedia,220 km/h (140 mph),
 RS-046-002,name,80 series (cars MoHa 80 and KuHa 86),,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,モハ80形,MoHa 80 type
-RS-046-002,kind,multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,戦後初の長距離電車として登場、東海道本線や山陽本線で活躍した。,Appeared as the first long-distance electric train after the war and worked on the Tokaido and Sanyo main lines.
+RS-046-002,kind,railcar and multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,戦後初の長距離電車として登場、東海道本線や山陽本線で活躍した。,Appeared as the first long-distance electric train after the war and worked on the Tokaido and Sanyo main lines.
 RS-046-002,country,Japan,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,戦後初の長距離電車として登場、東海道本線や山陽本線で活躍した。,Appeared as the first long-distance electric train after the war and worked on the Tokaido and Sanyo main lines.
 RS-046-002,railroad,Japanese National Railways,,,https://en.wikipedia.org/wiki/80_series,Wikipedia,operated by Japanese National Railways (JNR) from 1950 until 1983,
 RS-046-002,maker,Hitachi (cars KuHa 86-1 and MoHa 80-1),,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,日立製作所,"Hitachi, Ltd."
@@ -39,7 +39,7 @@ RS-046-002,what_it_pulled,long-distance passenger trains on the Tokaido and Sany
 RS-046-002,retired,1983,,,https://en.wikipedia.org/wiki/80_series,Wikipedia,operated by Japanese National Railways (JNR) from 1950 until 1983,
 RS-046-002,survivors_today,"two cars, KuHa 86-1 and MoHa 80-1, at Kyoto Railway Museum (checked 2026-09-04)",,2026,https://en.wikipedia.org/wiki/80_series,Wikipedia,are preserved on display at the Kyoto Railway Museum in Kyoto,
 RS-046-003,name,103 series,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,1964年に登場した国鉄を代表する通勤型電車。,Commuter electric train that represents JNR; appeared in 1964.
-RS-046-003,kind,multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,1964年に登場した国鉄を代表する通勤型電車。,Commuter electric train that represents JNR; appeared in 1964.
+RS-046-003,kind,railcar and multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,1964年に登場した国鉄を代表する通勤型電車。,Commuter electric train that represents JNR; appeared in 1964.
 RS-046-003,country,Japan,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,1964年に登場した国鉄を代表する通勤型電車。,Commuter electric train that represents JNR; appeared in 1964.
 RS-046-003,railroad,Japanese National Railways,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/promenade/,museum,1964年に登場した国鉄を代表する通勤型電車。,Commuter electric train that represents JNR; appeared in 1964.
 RS-046-003,maker,"Hitachi, Kawasaki Heavy Industries, Kinki Sharyo, Kisha Seizo, Nippon Sharyo, Teikoku Sharyo, Tokyu Car Corporation, Toshiba",,,https://en.wikipedia.org/wiki/103_series,Wikipedia,"Hitachi, Kawasaki Heavy Industries, Kinki Sharyo, Kisha Seizo, Nippon Sharyo, Teikoku Sharyo, Tokyu Car Corporation, Toshiba",
@@ -56,7 +56,7 @@ RS-046-003,replaced_by,323 series (Osaka Loop Line),,,https://en.wikipedia.org/w
 RS-046-003,survivors_today,63 cars in service as of 2024 (page checked 2026-11-02),,2024,https://en.wikipedia.org/wiki/103_series,Wikipedia,there are 63 cars still in service,
 RS-046-003,survivors_today,car KuHa 103-1 at Kyoto Railway Museum,,,https://en.wikipedia.org/wiki/103_series,Wikipedia,KuHa 103-1: Preserved at the Kyoto Railway Museum in Kyoto since April 2016.,
 RS-046-004,name,"151 series, later 181 series",,,https://www.jreast.co.jp/press/2006_2/20061003/siryo3.html,railway company,国鉄初の特急電車151系を基に、勾配線区のために主電動機を強化。上越線で使用。,"Based on the 151 series, JNR's first limited express electric train, with stronger traction motors for steep lines. Used on the Joetsu Line."
-RS-046-004,kind,multiple unit,,,https://www.jreast.co.jp/press/2006_2/20061003/siryo3.html,railway company,国鉄初の特急電車151系を基に、勾配線区のために主電動機を強化。上越線で使用。,"Based on the 151 series, JNR's first limited express electric train, with stronger traction motors for steep lines. Used on the Joetsu Line."
+RS-046-004,kind,railcar and multiple unit,,,https://www.jreast.co.jp/press/2006_2/20061003/siryo3.html,railway company,国鉄初の特急電車151系を基に、勾配線区のために主電動機を強化。上越線で使用。,"Based on the 151 series, JNR's first limited express electric train, with stronger traction motors for steep lines. Used on the Joetsu Line."
 RS-046-004,country,Japan,,,https://www.jreast.co.jp/press/2006_2/20061003/siryo3.html,railway company,国鉄初の特急電車151系を基に、勾配線区のために主電動機を強化。上越線で使用。,"Based on the 151 series, JNR's first limited express electric train, with stronger traction motors for steep lines. Used on the Joetsu Line."
 RS-046-004,railroad,Japanese National Railways,,,https://en.wikipedia.org/wiki/151_series,Wikipedia,operated by Japanese National Railways (JNR),
 RS-046-004,maker,"Kawasaki, Hyogo works (car KuHa 26001)",,,https://www.khi.co.jp/news/detail/topic080917.html,maker,１９５８年（昭和３３年）９月１７日当工場にて製造完遂,construction completed at this works on 17 September 1958
@@ -91,7 +91,7 @@ RS-046-005,replaced_by,"583 series (Hatsukari service, 1968)",,,https://en.wikip
 RS-046-005,survivors_today,KiHa 81-3 at Kyoto Railway Museum (checked 2026-10-20),,2026,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,1960年に登場した国鉄初の特急用ディーゼルカー。,"JNR's first diesel car for limited expresses, which appeared in 1960."
 RS-046-005,survivors_today,"KiHa 82-73 (built 1965) at SCMaglev and Railway Park, Nagoya",,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,特急用の代表形式の気動車で、高山線などの特急「ひだ」として使用,"Representative diesel car type for limited expresses, used as the Hida on the Takayama line and others"
 RS-046-006,name,489 series,,,https://www.westjr.co.jp/railway-cultural-property/pages/00014.html,railway company,489系交直流電車クハ489形0番代(1番)は、489系交直流電車の奇数向き制御車で、信越本線横川-軽井沢間において、補機EF63形と協調運転できるようになっています。,"KuHa 489-1 is an odd-end control car of the 489 series AC/DC train, able to work in coordination with EF63 banking locomotives between Yokokawa and Karuizawa on the Shin'etsu Main Line."
-RS-046-006,kind,multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,国鉄を代表するボンネット型の特急用交直流電車。,Bonnet-nosed AC/DC limited express electric train that represents JNR.
+RS-046-006,kind,railcar and multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,国鉄を代表するボンネット型の特急用交直流電車。,Bonnet-nosed AC/DC limited express electric train that represents JNR.
 RS-046-006,country,Japan,,,https://en.wikipedia.org/wiki/489_series,Wikipedia,introduced in March 1972 by Japanese National Railways (JNR) in Japan,
 RS-046-006,railroad,Japanese National Railways; later JR East and JR West,,,https://en.wikipedia.org/wiki/489_series,Wikipedia,later operated by East Japan Railway Company (JR East) and West Japan Railway Company (JR-West) until 2012,
 RS-046-006,maker,Tokyu Car (car KuHa 489-1),,,https://www.westjr.co.jp/railway-cultural-property/pages/00014.html,railway company,東急車輛製造(株),Tokyu Car Corporation
@@ -105,7 +105,7 @@ RS-046-006,what_it_pulled,limited expresses Hakusan and Hakutaka (Hokuriku-Ueno)
 RS-046-006,retired,1 June 2012 (set H01 withdrawn),,,https://en.wikipedia.org/wiki/489_series,Wikipedia,Set H01 was officially withdrawn on 1 June 2012.,
 RS-046-006,survivors_today,KuHa 489-1 at Kyoto Railway Museum (checked 2026-12-04),,2026,https://www.westjr.co.jp/railway-cultural-property/pages/00014.html,railway company,現在は、京都鉄道博物館で保存・展示されています。,Now preserved and displayed at Kyoto Railway Museum.
 RS-046-007,name,581 / 583 series,,,https://en.wikipedia.org/wiki/583_series,Wikipedia,The 581 series was introduced in 1967 on the Midori,
-RS-046-007,kind,multiple unit,,,https://www.westjr.co.jp/railway-cultural-property/pages/00028.html,railway company,クハネ581形電車は、高度経済成長による輸送需要の増大に伴い運用効率を高めるため、昼間は座席車、夜間は寝台車として昼夜兼用できる電車として製造されました。,"The KuHaNe 581 was built as an electric train usable day and night, as a seated car by day and a sleeping car by night, to raise operating efficiency as transport demand grew with the economic boom."
+RS-046-007,kind,railcar and multiple unit,,,https://www.westjr.co.jp/railway-cultural-property/pages/00028.html,railway company,クハネ581形電車は、高度経済成長による輸送需要の増大に伴い運用効率を高めるため、昼間は座席車、夜間は寝台車として昼夜兼用できる電車として製造されました。,"The KuHaNe 581 was built as an electric train usable day and night, as a seated car by day and a sleeping car by night, to raise operating efficiency as transport demand grew with the economic boom."
 RS-046-007,country,Japan,,,https://www.westjr.co.jp/railway-cultural-property/pages/00028.html,railway company,当事物は、JR西日本において現存する唯一の車両となっています。,This item is the only surviving car at JR West.
 RS-046-007,railroad,"Japanese National Railways; later JR companies, including JR West",,,https://www.westjr.co.jp/railway-cultural-property/pages/00028.html,railway company,当事物は、JR西日本において現存する唯一の車両となっています。,This item is the only surviving car at JR West.
 RS-046-007,maker,"Hitachi, Kawasaki Heavy Industries, Kinki Sharyo, Nippon Sharyo, Tokyu Car Corporation",,,https://en.wikipedia.org/wiki/583_series,Wikipedia,"Hitachi, Kawasaki Heavy Industries, Kinki Sharyo, Nippon Sharyo, Tokyu Car Corporation",
@@ -122,7 +122,7 @@ RS-046-007,why_replaced,many cars were no longer needed,,,https://en.wikipedia.o
 RS-046-007,survivors_today,"KuHaNe 581-35 (Hitachi, 1968) at Kyoto Railway Museum (checked 2026-10-26)",,2026,https://www.westjr.co.jp/railway-cultural-property/pages/00028.html,railway company,当事物は現在、京都鉄道博物館で保存・展示されています。,This item is now preserved and displayed at Kyoto Railway Museum.
 RS-046-007,survivors_today,6 cars preserved in all,,,https://en.wikipedia.org/wiki/583_series,Wikipedia,6 vehicles,
 RS-046-008,name,100 series,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,0系新幹線電車の後継機として活躍した新幹線電車。,Shinkansen train that worked as the successor to the 0 series.
-RS-046-008,kind,multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,0系新幹線電車の後継機として活躍した新幹線電車。,Shinkansen train that worked as the successor to the 0 series.
+RS-046-008,kind,railcar and multiple unit,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,0系新幹線電車の後継機として活躍した新幹線電車。,Shinkansen train that worked as the successor to the 0 series.
 RS-046-008,country,Japan,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,0系新幹線電車の後継機として活躍した新幹線電車。,Shinkansen train that worked as the successor to the 0 series.
 RS-046-008,railroad,"Japanese National Railways; later JR companies, including JR Central (which shows cars in its museum)",,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,新幹線初のフルモデルチェンジとなった１００系の先頭車,"End car of the 100 series, the first full model change of the Shinkansen"
 RS-046-008,maker,Hitachi,,,https://en.wikipedia.org/wiki/100_Series_Shinkansen,Wikipedia,Hitachi,
@@ -145,7 +145,7 @@ RS-046-008,retired,16 March 2012 (last runs),,,https://en.wikipedia.org/wiki/100
 RS-046-008,survivors_today,"car 122-5003 (Hitachi, 1989) at Kyoto Railway Museum (checked 2026-10-20)",,2026,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/main-building/,museum,0系新幹線電車の後継機として活躍した新幹線電車。,Shinkansen train that worked as the successor to the 0 series.
 RS-046-008,survivors_today,"cars 123-1 and 168-9001 (double-deck dining car) at SCMaglev and Railway Park, Nagoya",,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,新幹線初の２階建車（食堂車）,the first double-deck Shinkansen car (dining car)
 RS-046-009,name,200 series,,,https://www.jreast.co.jp/press/2006_2/20061003/siryo3.html,railway company,東北・上越新幹線用に新製された200系の先頭車。,"End car of the 200 series, newly built for the Tohoku and Joetsu Shinkansen."
-RS-046-009,kind,multiple unit,,,https://www.hitachihyoron.com/jp/pdf/1981/11/1981_11_05.pdf,engineering journal,200系新幹線電車,200 series Shinkansen electric train
+RS-046-009,kind,railcar and multiple unit,,,https://www.hitachihyoron.com/jp/pdf/1981/11/1981_11_05.pdf,engineering journal,200系新幹線電車,200 series Shinkansen electric train
 RS-046-009,country,Japan,,,https://www.jreast.co.jp/press/2006_2/20061003/siryo3.html,railway company,東北・上越新幹線用に新製された200系の先頭車。,"End car of the 200 series, newly built for the Tohoku and Joetsu Shinkansen."
 RS-046-009,railroad,Japanese National Railways (Tohoku and Joetsu Shinkansen),,,https://en.wikipedia.org/wiki/200_Series_Shinkansen,Wikipedia,introduced by Japanese National Railways (JNR) in June 1982,
 RS-046-009,maker,Hitachi,,,https://en.wikipedia.org/wiki/200_Series_Shinkansen,Wikipedia,Hitachi,
@@ -168,7 +168,7 @@ RS-046-009,survivors_today,cars 221-1 and 237-1 at Sendai depot (checked 2026-11
 RS-046-009,top_speed,H sets: 245 km/h (page fact box; its text says 240 km/h),km/h,,https://en.wikipedia.org/wiki/200_Series_Shinkansen,Wikipedia,245 km/h (152 mph),
 RS-046-009,fuel_or_current,set F80: 25 kV 60 Hz AC,,,https://en.wikipedia.org/wiki/200_Series_Shinkansen,Wikipedia,25 kV 60 Hz AC (Set F80),
 RS-046-010,name,381 series,,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,クハ３８１形式 特急電車,KuHa 381 type limited express electric train
-RS-046-010,kind,multiple unit,,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,クハ３８１形式 特急電車,KuHa 381 type limited express electric train
+RS-046-010,kind,railcar and multiple unit,,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,クハ３８１形式 特急電車,KuHa 381 type limited express electric train
 RS-046-010,country,Japan,,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,日本初の振子式電車で、曲線における速度向上を実現し、中央線「しなの」で活躍,Japan's first pendulum electric train; it raised speed on curves and worked as the Shinano on the Chuo Line
 RS-046-010,railroad,Japanese National Railways; later JR companies (JR Central shows a car in its museum),,,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,railway company,日本初の振子式電車で、曲線における速度向上を実現し、中央線「しなの」で活躍,Japan's first pendulum electric train; it raised speed on curves and worked as the Shinano on the Chuo Line
 RS-046-010,maker,"Hitachi, Kawasaki Heavy Industries, Kinki Sharyo",,,https://en.wikipedia.org/wiki/381_series,Wikipedia,"Hitachi, Kawasaki Heavy Industries, Kinki Sharyo",
@@ -184,7 +184,7 @@ RS-046-010,retired,15 June 2024 (last regular Yakumo run),,,https://en.wikipedia
 RS-046-010,survivors_today,"KuHa 381-1 (1973) at SCMaglev and Railway Park, Nagoya (checked 2026-12-24)",,2026,https://museum.jr-central.co.jp/rolling-stock/,museum,クハ381-1,KuHa 381-1
 RS-046-010,survivors_today,"KuRo 381-1104 at Suita depot, Osaka",,,https://en.wikipedia.org/wiki/381_series,Wikipedia,"KuRo 381-1104: (built 1978 by Kawasaki Heavy Industries) Suita Depot, Osaka.",
 RS-046-011,name,"5000 series (first generation), ""green frog""",,,https://www.tokyu.co.jp/history/pdf/tokyu100th_data_25_reki-syaryou.pdf,railway company,「青ガエル」と呼ばれて親しまれた,"fondly known as ""green frog"""
-RS-046-011,kind,multiple unit,,,https://www.j-trec.co.jp/media/2025/09/20250825.pdf,maker,全鋼製高速度電車,all-steel high-speed electric car
+RS-046-011,kind,railcar and multiple unit,,,https://www.j-trec.co.jp/media/2025/09/20250825.pdf,maker,全鋼製高速度電車,all-steel high-speed electric car
 RS-046-011,country,Japan,,,https://www.jsme.or.jp/kikaiisan/heritage_128_jp.html,history society,東急5000系電車,Tokyu 5000 series electric train
 RS-046-011,railroad,Tokyu; some cars later to Nagano Electric Railway,,,https://www.jsme.or.jp/kikaiisan/heritage_128_jp.html,history society,東急電鉄で使用された後、長野電鉄で再利用され,after use on Tokyu it was reused on Nagano Electric Railway
 RS-046-011,maker,Tokyu Car (now J-TREC),,,https://www.j-trec.co.jp/media/2025/09/20250825.pdf,maker,東急車輛製造株式会社,Tokyu Car Corporation
@@ -200,7 +200,7 @@ RS-046-011,capacity,150 people per car,,,https://www.tokyu.co.jp/history/pdf/tok
 RS-046-011,retired,1986 (from Tokyu),,1986,https://www.tokyu.co.jp/history/pdf/tokyu100th_data_25_reki-syaryou.pdf,railway company,1986年に引退した,retired in 1986
 RS-046-011,survivors_today,"car 5015 is held by its maker J-TREC and under restoration at Yokohama (August 2025 release, opened 2026-12-25)",,2025,https://www.j-trec.co.jp/media/2025/09/20250825.pdf,maker,先頭車デハ 5015 号車を取得し,acquired end car DeHa 5015
 RS-046-012,name,7000 series (first generation),,,https://www.jsme.or.jp/kikaiisan/heritage_051_jp.html,history society,日本初のオールステンレス車両,Japan's first all-stainless car
-RS-046-012,kind,multiple unit,,,https://www.jsme.or.jp/kikaiisan/heritage_051_jp.html,history society,計134両が製造された7000系の原型最終稼働車である,"the last original-form car in service of the 7000 series, of which 134 cars were built in all"
+RS-046-012,kind,railcar and multiple unit,,,https://www.jsme.or.jp/kikaiisan/heritage_051_jp.html,history society,計134両が製造された7000系の原型最終稼働車である,"the last original-form car in service of the 7000 series, of which 134 cars were built in all"
 RS-046-012,country,Japan,,,https://www.jsme.or.jp/kikaiisan/heritage_051_jp.html,history society,日本初のオールステンレス車両,Japan's first all-stainless car
 RS-046-012,railroad,Tokyu,,,https://www.tokyu.co.jp/history/pdf/tokyu100th_data_25_reki-syaryou.pdf,railway company,デハ7052号が東急車輛産業遺産に指定され保存されている,DeHa 7052 is designated Tokyu Car industrial heritage and preserved
 RS-046-012,maker,"Tokyu Car, with technology from Budd (USA)",,,https://www.tokyu.co.jp/history/pdf/tokyu100th_data_25_reki-syaryou.pdf,railway company,アメリカのバッド社と技術提携,technical tie-up with the Budd Company of America
@@ -213,7 +213,7 @@ RS-046-012,retired,2000 (from Tokyu),,2000,https://www.tokyu.co.jp/history/pdf/t
 RS-046-012,survivors_today,"car 7052 (built 1965) at the J-TREC site, Yokohama (checked 2026-12-25)",,2026,https://www.tokyu.co.jp/history/pdf/tokyu100th_data_25_reki-syaryou.pdf,railway company,デハ7052号が東急車輛産業遺産に指定され保存されている,DeHa 7052 is designated Tokyu Car industrial heritage and preserved
 RS-046-012,survivors_today,"the preserved car is at the maker's address in Kanazawa-ku, Yokohama; not normally open to the public",,,https://www.jsme.or.jp/kikaiisan/heritage_051_jp.html,history society,神奈川県横浜市金沢区大川3-1,"3-1 Okawa, Kanazawa-ku, Yokohama, Kanagawa"
 RS-046-013,name,3000 series SE,,,https://www.odakyu.jp/romancecarmuseum/floor/romancecar-gallery/,museum,高性能特急専用車両として登場し,appeared as a high-performance train built only for limited expresses
-RS-046-013,kind,multiple unit,,,https://en.wikipedia.org/wiki/Odakyu_3000_series_SE,Wikipedia,8 cars per set (initial),
+RS-046-013,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Odakyu_3000_series_SE,Wikipedia,8 cars per set (initial),
 RS-046-013,country,Japan,,,https://www.jsme.or.jp/kikaiisan/heritage_118_jp.html,history society,ロマンスカーミュージアムに保存展示されている,preserved and displayed at the Romancecar Museum
 RS-046-013,railroad,Odakyu Electric Railway,,,https://en.wikipedia.org/wiki/Odakyu_3000_series_SE,Wikipedia,Preserved Odakyu 3000 series SE at Ebina depot (October 2007).,
 RS-046-013,maker,"Nippon Sharyo, Kawasaki Heavy Industries",,,https://en.wikipedia.org/wiki/Odakyu_3000_series_SE,Wikipedia,"Nippon Sharyo, Kawasaki Heavy Industries",
@@ -235,7 +235,7 @@ RS-046-013,retired,1992,,1992,https://www.odakyu.jp/romancecar/sp/product/,railw
 RS-046-013,survivors_today,"two end cars and one middle car at the Romancecar Museum, Ebina (checked 2026-12-25)",,2026,https://www.odakyu.jp/romancecarmuseum/floor/romancecar-gallery/,museum,先頭車2両と中間車1両が展示されています,two end cars and one middle car are on display
 RS-046-013,survivors_today,at the Romancecar Museum,,,https://www.jsme.or.jp/kikaiisan/heritage_118_jp.html,history society,ロマンスカーミュージアムに保存展示されている,preserved and displayed at the Romancecar Museum
 RS-046-014,name,3100 series NSE,,,https://www.odakyu.jp/romancecarmuseum/floor/romancecar-gallery/,museum,小田急線で初めて展望席と2階の運転席を導入した車両です。,The first train on the Odakyu Line with an observation lounge and an upstairs cab.
-RS-046-014,kind,multiple unit,,,https://en.wikipedia.org/wiki/Odakyu_3100_series_NSE,Wikipedia,11 cars per set,
+RS-046-014,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Odakyu_3100_series_NSE,Wikipedia,11 cars per set,
 RS-046-014,country,Japan,,,https://www.odakyu.jp/romancecarmuseum/floor/romancecar-gallery/,museum,小田急線で初めて展望席と2階の運転席を導入した車両です。,The first train on the Odakyu Line with an observation lounge and an upstairs cab.
 RS-046-014,railroad,Odakyu Electric Railway,,,https://en.wikipedia.org/wiki/Odakyu_3100_series_NSE,Wikipedia,Odakyu chose to order seven trainsets in total under the presumption that a single trainset could make a round trip.,
 RS-046-014,maker,"Nippon Sharyo, Kawasaki Heavy Industries",,,https://en.wikipedia.org/wiki/Odakyu_3100_series_NSE,Wikipedia,"Nippon Sharyo, Kawasaki Heavy Industries",
@@ -251,14 +251,14 @@ RS-046-014,capacity,464 passengers per set as built; 456 as refurbished,,,https:
 RS-046-014,retired,16 July 1999 (end of regular Romancecar service),,,https://en.wikipedia.org/wiki/Odakyu_3100_series_NSE,Wikipedia,"Regular Romancecar service concluded on July 16, 1999.",
 RS-046-014,survivors_today,"two end cars and one middle car on show at the Romancecar Museum, Ebina (checked 2026-12-25)",,2026,https://www.odakyu.jp/romancecarmuseum/floor/romancecar-gallery/,museum,先頭車2両と中間車1両が展示されています,two end cars and one middle car are on display
 RS-046-015,name,10000 series (Vista Car),,,https://www.kintetsu-g-hd.co.jp/corporate/topics/topics_04.html,railway company,1958年に上本町－宇治山田間で運行を開始した10000系は,"The 10000 series, which began running between Uehommachi and Ujiyamada in 1958,"
-RS-046-015,kind,multiple unit,,,https://www.kintetsu-g-hd.co.jp/corporate/topics/topics_04.html,railway company,電車として世界初の2階建て構造,the world's first double-deck structure for an electric train
+RS-046-015,kind,railcar and multiple unit,,,https://www.kintetsu-g-hd.co.jp/corporate/topics/topics_04.html,railway company,電車として世界初の2階建て構造,the world's first double-deck structure for an electric train
 RS-046-015,country,Japan,,,https://www.kinkisharyo.co.jp/about/history/,maker,近畿日本鉄道（株）殿に世界初の2階建て電車を納入,"Delivered the world's first double-deck electric train to Kinki Nippon Railway Co., Ltd."
 RS-046-015,railroad,Kintetsu (Kinki Nippon Railway),,,https://www.kinkisharyo.co.jp/about/history/,maker,近畿日本鉄道（株）殿に世界初の2階建て電車を納入,"Delivered the world's first double-deck electric train to Kinki Nippon Railway Co., Ltd."
 RS-046-015,maker,Kinki Sharyo,,,https://www.kinkisharyo.co.jp/about/history/,maker,近畿日本鉄道（株）殿に世界初の2階建て電車を納入,"Delivered the world's first double-deck electric train to Kinki Nippon Railway Co., Ltd."
 RS-046-015,first_built,1958 (delivered and in service),,1958,https://www.kintetsu-g-hd.co.jp/corporate/topics/topics_04.html,railway company,1958年に上本町－宇治山田間で運行を開始した10000系は,"The 10000 series, which began running between Uehommachi and Ujiyamada in 1958,"
 RS-046-015,what_it_pulled,limited express service between Uehommachi and Ujiyamada,,,https://www.kintetsu-g-hd.co.jp/corporate/topics/topics_04.html,railway company,1958年に上本町－宇治山田間で運行を開始した10000系は,"The 10000 series, which began running between Uehommachi and Ujiyamada in 1958,"
 RS-046-016,name,7000 series Panorama Car,,,https://www.meitetsu.co.jp/library/memorial/history/vol04.html,railway company,昭和36年には7000系パノラマカーがデビューした。,In 1961 (Showa 36) the 7000 series Panorama Car made its debut.
-RS-046-016,kind,multiple unit,,,https://en.wikipedia.org/wiki/Meitetsu_7000_series,Wikipedia,"1,500 V DC overhead catenary",
+RS-046-016,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Meitetsu_7000_series,Wikipedia,"1,500 V DC overhead catenary",
 RS-046-016,country,Japan,,,https://www.meitetsu.co.jp/library/memorial/history/vol04.html,railway company,日本初の前面展望席や空気バネ、二重合わせガラスの採用,"use of Japan's first front observation seats, air springs and double glazing"
 RS-046-016,railroad,Meitetsu (Nagoya Railroad),,,https://www.meitetsu.co.jp/library/memorial/history/vol04.html,railway company,長く当社の顔として活躍した,long worked as the face of our company
 RS-046-016,maker,Nippon Sharyo,,,https://en.wikipedia.org/wiki/Meitetsu_7000_series,Wikipedia,Nippon Sharyo,
@@ -274,7 +274,7 @@ RS-046-016,retired,Wikipedia: in service until 26 December 2009,,2009,https://en
 RS-046-016,survivors_today,cars 7001 and 7002 at Maigi inspection center,,2026,https://en.wikipedia.org/wiki/Meitetsu_7000_series,Wikipedia,Cars 7001 and 7002 are preserved at Maigi inspection center.,
 RS-046-016,survivors_today,"cars 7027, 7092 and 7028 at Chukyo Racecourse",,2026,https://en.wikipedia.org/wiki/Meitetsu_7000_series,Wikipedia,"Cars 7027, 7092 and 7028 are preserved at",
 RS-046-017,name,Tobu 100 series Spacia,,,https://www.tobu.co.jp/corporation/rail/vehicles/,railway company,1990年6月より特急スペーシアとして登場しました。,It appeared as the limited express Spacia from June 1990.
-RS-046-017,kind,multiple unit,,,https://www.tobu.co.jp/corporation/rail/vehicles/,railway company,三相かご型誘導電動機,three-phase cage induction motor (electric multiple unit)
+RS-046-017,kind,railcar and multiple unit,,,https://www.tobu.co.jp/corporation/rail/vehicles/,railway company,三相かご型誘導電動機,three-phase cage induction motor (electric multiple unit)
 RS-046-017,country,Japan,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,東武鉄道株式会社,"Tobu Railway Co., Ltd."
 RS-046-017,railroad,Tobu Railway,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,東武鉄道株式会社,"Tobu Railway Co., Ltd."
 RS-046-017,first_built,1990 (April),,1990,https://www.tobu.co.jp/corporation/rail/vehicles/,railway company,1990年4月,April 1990
@@ -285,7 +285,7 @@ RS-046-017,capacity,"persons per car: 24, 64, 56, 32, 64, 44 (cars Mc1, M1, M2, 
 RS-046-017,what_it_pulled,limited express Spacia service,,,https://www.tobu.co.jp/corporation/rail/vehicles/,railway company,1990年6月より特急スペーシアとして登場しました。,It appeared as the limited express Spacia from June 1990.
 RS-046-017,survivors_today,36 cars on Tobu's vehicle list at 31 March 2026 (checked 25 December 2026),,2026,https://www.tobu.co.jp/corporation/rail/vehicles/,railway company,（車両数は2026年3月31日現在）,(car numbers are as of 31 March 2026)
 RS-046-018,name,500 series Shinkansen,,,https://www.jr-odekake.net/navi/the_last_run/project-500k/,railway company,1997年に営業運転を開始したJR西日本の新幹線。,JR West Shinkansen that entered commercial service in 1997.
-RS-046-018,kind,multiple unit,,,https://www.jr-odekake.net/navi/the_last_run/project-500k/,railway company,16両編成（W編成）・8両編成（V編成）,16-car sets (W sets) and 8-car sets (V sets)
+RS-046-018,kind,railcar and multiple unit,,,https://www.jr-odekake.net/navi/the_last_run/project-500k/,railway company,16両編成（W編成）・8両編成（V編成）,16-car sets (W sets) and 8-car sets (V sets)
 RS-046-018,country,Japan,,,https://www.jr-odekake.net/navi/the_last_run/project-500k/,railway company,1997年に営業運転を開始したJR西日本の新幹線。,JR West Shinkansen that entered commercial service in 1997.
 RS-046-018,railroad,JR West,,,https://www.jr-odekake.net/navi/the_last_run/project-500k/,railway company,1997年に営業運転を開始したJR西日本の新幹線。,JR West Shinkansen that entered commercial service in 1997.
 RS-046-018,maker,Kawasaki Heavy Industries (car 521-1),,,https://www.westjr.co.jp/railway-cultural-property/pages/00015.html,railway company,川崎重工業,Kawasaki Heavy Industries
@@ -298,7 +298,7 @@ RS-046-018,survivors_today,"car 521-1 preserved at the Kyoto Railway Museum (che
 RS-046-018,survivors_today,regular service of the series due to end January 2027,,2026,https://www.westjr.co.jp/railway-cultural-property/pages/00015.html,railway company,2027年1月に定期運行を終了します,regular operation ends in January 2027
 RS-046-018,last_built,"1998 (October, set W9)",,1998,https://www.jr-odekake.net/navi/the_last_run/project-500k/,railway company,1998年 10月 W9編成新造。500系全9編成の増備完了,October 1998: set W9 newly built; all nine 500 series sets complete
 RS-046-019,name,300 series Shinkansen,,,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_02.pdf,engineering journal,最高速度270km/h程度で走行可能なスーパーひかり300系新幹線電車,"Super Hikari 300 series Shinkansen electric train, able to run at about 270 km/h"
-RS-046-019,kind,multiple unit,,,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_02.pdf,engineering journal,"300系電車1編成16両中,6両(11号車～16号車)の製作を担当",Responsible for building 6 (cars 11-16) of the 16 cars of one 300 series set
+RS-046-019,kind,railcar and multiple unit,,,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_02.pdf,engineering journal,"300系電車1編成16両中,6両(11号車～16号車)の製作を担当",Responsible for building 6 (cars 11-16) of the 16 cars of one 300 series set
 RS-046-019,country,Japan,,,https://toretabi.jp/train/vol57/01.html,magazine,平成24年3月改正で東海道・山陽新幹線から全車両が引退する,All cars retire from the Tokaido and San'yo Shinkansen at the March 2012 timetable change
 RS-046-019,railroad,JR Central and JR West,,,https://toretabi.jp/train/vol57/01.html,magazine,JR東海のJ編成61本、JR西日本のF編成9本の計70本が製造され,"61 J sets of JR Central and 9 F sets of JR West, 70 in all, were built"
 RS-046-019,maker,Hitachi (cars 11 to 16 of the pre-production set),,,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_02.pdf,engineering journal,"300系電車1編成16両中,6両(11号車～16号車)の製作を担当",Responsible for building 6 (cars 11-16) of the 16 cars of one 300 series set
@@ -312,7 +312,7 @@ RS-046-019,what_it_pulled,Nozomi services at first,,,https://trafficnews.jp/post
 RS-046-019,retired,2012,,2012,https://trafficnews.jp/post/89072/2,magazine,2012（平成24）年にすべての車両が引退。,All cars retired in 2012.
 RS-046-019,replaced_by,700 series and N700 series,,,https://toretabi.jp/train/vol57/01.html,magazine,順次700系やN700系への置き換えが行なわれて,replaced step by step by the 700 and N700 series
 RS-046-020,name,E5 series Shinkansen,,,https://www.jreast.co.jp/id/e/press/20101101/index.html,railway company,"The new high–speed Shinkansen E5 Series debuts March 5, 2011",
-RS-046-020,kind,multiple unit,,,https://railwaygazette.com/news/jr-east-unveils-series-e5-trainset/34156.article,magazine,The eight motor and two trailer cars have aluminium bodies.,
+RS-046-020,kind,railcar and multiple unit,,,https://railwaygazette.com/news/jr-east-unveils-series-e5-trainset/34156.article,magazine,The eight motor and two trailer cars have aluminium bodies.,
 RS-046-020,country,Japan,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-020,railroad,JR East,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-020,first_built,2009 (pre-production set completed June 2009),,2009,https://www.jreast.co.jp/development/tech/pdf_31/Tech-31-11-12.pdf,engineering journal,2009 年 6 月に量産先行車が落成し、種々の評価試験を行ってきました。,The pre-production train was completed in June 2009 and has undergone various evaluation tests.
@@ -321,7 +321,7 @@ RS-046-020,top_speed,maximum: 320 km/h,km/h,2019,https://www.jreast.co.jp/youran
 RS-046-020,top_speed,service at debut: 300 km/h,km/h,2011,https://www.jreast.co.jp/id/e/press/20101101/index.html,railway company,"at speeds of up to 300 km/h, the fastest commercial rail speed in Japan",
 RS-046-020,capacity,"731 seats per 10-car set (658 ordinary, 55 Green, 18 GranClass)",seats,2011,https://www.jreast.co.jp/id/e/press/20101101/index.html,railway company,731 seats (ordinary cars: 658 seats; Green Car: 55 seats; GranClass: 18 seats),
 RS-046-021,name,E6 series Shinkansen,,,https://www.jreast.co.jp/development/tech/pdf_31/Tech-31-11-12.pdf,engineering journal,E6 系の量産先行車は 7 月落成の予定です。,The E6 series pre-production train is due for completion in July.
-RS-046-021,kind,multiple unit,,,https://www.jreast.co.jp/development/tech/pdf_31/Tech-31-11-12.pdf,engineering journal,「こまち」と同じ定員を確保するため 1 両多い 7 両編成となっています。,"To keep the same capacity as the Komachi, the set has 7 cars, one more."
+RS-046-021,kind,railcar and multiple unit,,,https://www.jreast.co.jp/development/tech/pdf_31/Tech-31-11-12.pdf,engineering journal,「こまち」と同じ定員を確保するため 1 両多い 7 両編成となっています。,"To keep the same capacity as the Komachi, the set has 7 cars, one more."
 RS-046-021,country,Japan,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-021,railroad,JR East,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-021,number_built,"168 cars in the JR East fleet at 31 March 2019 (fleet count, not a final build total)",,2019,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,168両,168 cars
@@ -332,7 +332,7 @@ RS-046-021,capacity,"338 seats per 7-car set (23 Green, 315 ordinary; pre-produc
 RS-046-021,what_it_pulled,through trains over Shinkansen and conventional lines,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,新幹線区間と在来線区間を直通運転でき,able to run through between Shinkansen and conventional sections
 RS-046-021,first_built,2010 (pre-production set shown to the press on 9 July 2010),,2010,https://toyokeizai.net/articles/-/4814?display=b,magazine,JR東日本は7月9日、秋田新幹線の新型車両、E6系の量産先行車を報道陣に公開した。,"On 9 July JR East showed the press the E6 series pre-production set, the new Akita Shinkansen train."
 RS-046-022,name,E7 / W7 series Shinkansen,,,https://trafficnews.jp/post/89751/2,magazine,2019年4月1日時点の車両数はE7系が264両。W7系は134両です。,At 1 April 2019 there were 264 E7 cars and 134 W7 cars.
-RS-046-022,kind,multiple unit,,,https://koreascience.kr/article/JAKO201509162416407.pdf,engineering journal,12량 편성(10M 2T),"12-car set (10 motor cars, 2 trailers)"
+RS-046-022,kind,railcar and multiple unit,,,https://koreascience.kr/article/JAKO201509162416407.pdf,engineering journal,12량 편성(10M 2T),"12-car set (10 motor cars, 2 trailers)"
 RS-046-022,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/2015/01_02/2015_01_02_07.pdf,engineering journal,東日本旅客鉄道株式会社，西日本旅客鉄道株式会社に納入した。,Delivered to East Japan Railway Company and West Japan Railway Company.
 RS-046-022,railroad,JR East (E7) and JR West (W7),,,https://www.hitachihyoron.com/jp/pdf/2015/01_02/2015_01_02_07.pdf,engineering journal,東日本旅客鉄道株式会社，西日本旅客鉄道株式会社に納入した。,Delivered to East Japan Railway Company and West Japan Railway Company.
 RS-046-022,maker,"E7: Kawasaki Heavy Industries, Hitachi, Japan Transport Engineering Company (J-TREC); W7: Kawasaki Heavy Industries, Hitachi, Kinki Sharyo",,,https://koreascience.kr/article/JAKO201509162416407.pdf,engineering journal,가와사키(川崎) 중공업·히타치(日立) 제작소·종합차량제작소(E7계신칸센 고속열차만 제작)·킨키(近畿) 차량(W7계신칸센 고속열차만 제작)이 담당하였다,"Kawasaki Heavy Industries, Hitachi, J-TREC (E7 only) and Kinki Sharyo (W7 only) were in charge of building"
@@ -345,7 +345,7 @@ RS-046-022,fuel_or_current,"25,000 V AC, 50 Hz and 60 Hz, overhead",V,,https://k
 RS-046-022,capacity,"934 seats per 12-car set (18 Gran Class, 63 Green, 853 ordinary)",seats,,https://koreascience.kr/article/JAKO201509162416407.pdf,engineering journal,"그란 클래스 18명·그린 차 63명, 보통차 853명 등 934명이다.","18 Gran Class, 63 Green and 853 ordinary, 934 in all."
 RS-046-022,what_it_pulled,Hokuriku Shinkansen services,,,https://www.hitachihyoron.com/jp/pdf/2015/01_02/2015_01_02_07.pdf,engineering journal,2015年3月の北陸新幹線の金沢開業に伴って投入される,introduced with the Hokuriku Shinkansen's opening to Kanazawa in March 2015
 RS-046-023,name,EV-E301 series,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,EV-E301系,EV-E301 series
-RS-046-023,kind,multiple unit,,,https://www.jreast.co.jp/development/tech/pdf_51/tech-51-45-50.pdf,engineering journal,2両固定編成,fixed two-car set
+RS-046-023,kind,railcar and multiple unit,,,https://www.jreast.co.jp/development/tech/pdf_51/tech-51-45-50.pdf,engineering journal,2両固定編成,fixed two-car set
 RS-046-023,country,Japan,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-023,railroad,JR East,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-023,first_built,by January 2014 (delivered to the Karasuyama Line on 22 January 2014),,2014,https://www.railwaygazette.com/passenger/2014/01/23/battery-emu-ready-to-start-testing/,magazine,"delivered to the Karasuyama Line on January 22, ready for the start of test running",
@@ -360,7 +360,7 @@ RS-046-023,capacity,"133 persons per car, 48 of them seated",persons,,https://ww
 RS-046-023,capacity,Railway Gazette: 99 seated and 265 standing,persons,,https://www.railwaygazette.com/passenger/2014/01/23/battery-emu-ready-to-start-testing/,magazine,99 seated and 265 standing passengers,
 RS-046-023,what_it_pulled,Karasuyama Line local trains,,,https://www.jreast.co.jp/development/tech/pdf_51/tech-51-45-50.pdf,engineering journal,2014年3月15日から量産先行車1編成が烏山線で営業運転を開始し,One pre-production set began commercial service on the Karasuyama Line on 15 March 2014
 RS-046-024,name,E235 series,,,https://www.railwaygazette.com/passenger/2015/04/07/jr-east-unveils-yamanote-loop-series-e235-emu/,magazine,"Built by J-TREC, the 11-car Series E235 EMU",
-RS-046-024,kind,multiple unit,,,https://www.railwaygazette.com/passenger/2015/04/07/jr-east-unveils-yamanote-loop-series-e235-emu/,magazine,"Built by J-TREC, the 11-car Series E235 EMU",
+RS-046-024,kind,railcar and multiple unit,,,https://www.railwaygazette.com/passenger/2015/04/07/jr-east-unveils-yamanote-loop-series-e235-emu/,magazine,"Built by J-TREC, the 11-car Series E235 EMU",
 RS-046-024,country,Japan,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-024,railroad,JR East,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-024,maker,"Japan Transport Engineering Company (J-TREC), Niigata works for the Yamanote Line set",,,https://trafficnews.jp/post/39136/,magazine,新潟市の工場で製造される山手線の新型車両E235系,"the Yamanote Line's new E235 series, built at the factory in Niigata city"
@@ -369,7 +369,7 @@ RS-046-024,number_built,"373 cars in the JR East fleet at 31 March 2019 (fleet c
 RS-046-024,top_speed,maximum: 120 km/h,km/h,2019,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,120km/h,120 km/h
 RS-046-024,what_it_pulled,commuter services in the Tokyo area,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,首都圏の通勤・通学を主とする輸送における,in transport mainly for commuting to work and school in the capital region
 RS-046-025,name,E353 series,,,https://response.jp/article/2015/08/04/257151.html,magazine,新型特急E353系、「空気ばね式車体傾斜」採用で変化は…外観と技術を見る,New E353 series limited express: what changes with air-spring body tilting? A look at its exterior and technology
-RS-046-025,kind,multiple unit,,,https://response.jp/article/2015/08/04/257151.html,magazine,基本編成が9両編成,the basic set has nine cars
+RS-046-025,kind,railcar and multiple unit,,,https://response.jp/article/2015/08/04/257151.html,magazine,基本編成が9両編成,the basic set has nine cars
 RS-046-025,country,Japan,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本の在来線車両で初めて「空気ばね式,"for the first time on JR East conventional-line stock, an air-spring type"
 RS-046-025,railroad,JR East,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本の在来線車両で初めて「空気ばね式,"for the first time on JR East conventional-line stock, an air-spring type"
 RS-046-025,maker,Japan Transport Engineering Company (J-TREC),,,https://www.railwaygazette.com/traction-and-rolling-stock/tilting-e353-to-serve-chuo-main-line/41413.article,magazine,being built by the railway’s rolling stock subsidiary J-TREC,
@@ -381,7 +381,7 @@ RS-046-025,capacity,"686 passengers in a 12-car formation (656 standard, 30 Gree
 RS-046-025,what_it_pulled,Chuo Main Line limited expresses,,,https://response.jp/article/2015/08/04/257151.html,magazine,JR東日本の中央本線特急向け新型車両,JR East's new train for Chuo Main Line limited expresses
 RS-046-025,first_built,"2015 (pre-production set, reported complete August 2015)",,2015,https://response.jp/article/2015/08/04/257151.html,magazine,このほど完成した、JR東日本の中央本線特急向け新型車両「E353系」量産先行車,"the recently completed E353 series pre-production set, JR East's new Chuo Main Line limited express train"
 RS-046-026,name,"E001 type, Train Suite Shiki-shima",,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,E001形,E001 type
-RS-046-026,kind,multiple unit,,,https://trafficnews.jp/post/56443/2,magazine,EDC方式という新しい駆動方式を採用,uses a new drive system called EDC
+RS-046-026,kind,railcar and multiple unit,,,https://trafficnews.jp/post/56443/2,magazine,EDC方式という新しい駆動方式を採用,uses a new drive system called EDC
 RS-046-026,country,Japan,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-026,railroad,JR East,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,JR東日本,JR East
 RS-046-026,maker,Kawasaki Heavy Industries (7 cars),,,https://trafficnews.jp/post/56443/2,magazine,公開会場の川崎重工では7両が製造されます,"Seven cars are built at Kawasaki Heavy Industries, where the showing took place"
@@ -391,7 +391,7 @@ RS-046-026,top_speed,maximum: 110 km/h,km/h,2019,https://www.jreast.co.jp/youran
 RS-046-026,fuel_or_current,EDC system: runs under its own power on electrified and non-electrified lines,,,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,電化、非電化区間を問わず自力走行を可能と,able to run under its own power on electrified and non-electrified sections
 RS-046-026,what_it_pulled,cruise train; service from 1 May 2017,,2017,https://www.jreast.co.jp/youran/pdf/2019-2020/jre_youran_group_p21-26.pdf,railway company,２０17 年 5 月,May 2017
 RS-046-027,name,Odakyu 70000 type GSE,,,https://tetsudo-ch.com/27786.html,magazine,愛称：GSE＝Graceful Super Express「優雅な特急」,Nickname: GSE = Graceful Super Express
-RS-046-027,kind,multiple unit,,,https://tetsudo-ch.com/27786.html,magazine,編成：7両固定編成（ボギー車・編成長約142m）,"Formation: fixed 7-car set (bogie cars, set length about 142 m)"
+RS-046-027,kind,railcar and multiple unit,,,https://tetsudo-ch.com/27786.html,magazine,編成：7両固定編成（ボギー車・編成長約142m）,"Formation: fixed 7-car set (bogie cars, set length about 142 m)"
 RS-046-027,country,Japan,,,https://tetsudo-ch.com/27786.html,magazine,小田急ロマンスカー70000形GSE誕生,Odakyu Romancecar 70000 type GSE is born
 RS-046-027,railroad,Odakyu Electric Railway,,,https://tetsudo-ch.com/27786.html,magazine,小田急ロマンスカー70000形GSE誕生,Odakyu Romancecar 70000 type GSE is born
 RS-046-027,maker,Nippon Sharyo,,,https://tetsudo-ch.com/27786.html,magazine,製造：日本車輌製造株式会社,"Built by: Nippon Sharyo, Ltd."
@@ -405,7 +405,7 @@ RS-046-027,top_speed,maximum: 110 km/h,km/h,,https://tetsudo-ch.com/27786.html,m
 RS-046-027,capacity,"400 seats per 7-car set, all reserved",persons,,https://tetsudo-ch.com/27786.html,magazine,編成定員：400名（全席指定）,Set capacity: 400 (all seats reserved)
 RS-046-027,what_it_pulled,Shinjuku to Hakone-Yumoto limited expresses,,,https://tetsudo-ch.com/27786.html,magazine,運用：新宿～箱根湯本 土休日3～4往復／平日2～3往復,"Use: Shinjuku to Hakone-Yumoto, 3-4 round trips on weekends and holidays, 2-3 on weekdays"
 RS-046-028,name,Seibu 001 series Laview,,,https://www.hitachihyoron.com/jp/archive/2020s/2020/04/pdf/04a02.pdf,engineering journal,西武鉄道新型特急車両001系「Laview」,"Seibu Railway's new limited express train, 001 series Laview"
-RS-046-028,kind,multiple unit,,,https://www.hitachihyoron.com/jp/archive/2020s/2020/04/pdf/04a02.pdf,engineering journal,1編成8両で構成され,made up as an 8-car set
+RS-046-028,kind,railcar and multiple unit,,,https://www.hitachihyoron.com/jp/archive/2020s/2020/04/pdf/04a02.pdf,engineering journal,1編成8両で構成され,made up as an 8-car set
 RS-046-028,country,Japan,,,https://www.hitachihyoron.com/jp/archive/2020s/2020/04/pdf/04a02.pdf,engineering journal,西武鉄道株式会社の新型特急車両001系,Seibu Railway Co.'s new limited express 001 series
 RS-046-028,railroad,Seibu Railway,,,https://www.hitachihyoron.com/jp/archive/2020s/2020/04/pdf/04a02.pdf,engineering journal,西武鉄道株式会社の新型特急車両001系,Seibu Railway Co.'s new limited express 001 series
 RS-046-028,maker,Hitachi,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2018/10/1029/1029.pdf,maker,株式会社日立製作所,"Hitachi, Ltd."
@@ -418,7 +418,7 @@ RS-046-028,top_speed,design: 120 km/h,km/h,,https://www.hitachihyoron.com/jp/arc
 RS-046-028,fuel_or_current,"1,500 V DC overhead",V,,https://www.hitachihyoron.com/jp/archive/2020s/2020/04/pdf/04a02.pdf,engineering journal,"電気方式 DC1,500 V 架線方式","Electric system: DC 1,500 V overhead line"
 RS-046-028,capacity,"422 seats per 8-car set, including 2 wheelchair seats",seats,,https://www.hitachihyoron.com/jp/archive/2020s/2020/04/pdf/04a02.pdf,engineering journal,8両合計　422席（うち車椅子2席）,8 cars in total: 422 seats (including 2 wheelchair seats)
 RS-046-029,name,Kintetsu 80000 series Hinotori,,,https://toyokeizai.net/articles/-/305151,magazine,新型車両「80000系」を11編成、計72両製造し、,"11 sets, 72 cars in all, of the new 80000 series are being built"
-RS-046-029,kind,multiple unit,,,https://travel.watch.impress.co.jp/docs/news/1204632.html,magazine,6両編成の場合は両先頭車両2両がプレミアム車両で、中間車両4両がレギュラー車両。,In a 6-car set the two end cars are Premium cars and the four middle cars Regular cars.
+RS-046-029,kind,railcar and multiple unit,,,https://travel.watch.impress.co.jp/docs/news/1204632.html,magazine,6両編成の場合は両先頭車両2両がプレミアム車両で、中間車両4両がレギュラー車両。,In a 6-car set the two end cars are Premium cars and the four middle cars Regular cars.
 RS-046-029,country,Japan,,,https://travel.watch.impress.co.jp/docs/news/1204632.html,magazine,近鉄（近畿日本鉄道）は、新型名阪特急「ひのとり」（80000系）を2020年3月14日から運行すると発表した。,Kintetsu Railway announced that the new Nagoya-Osaka limited express Hinotori (80000 series) will run from 14 March 2020.
 RS-046-029,railroad,Kintetsu Railway,,,https://travel.watch.impress.co.jp/docs/news/1204632.html,magazine,近鉄（近畿日本鉄道）は、新型名阪特急「ひのとり」（80000系）を2020年3月14日から運行すると発表した。,Kintetsu Railway announced that the new Nagoya-Osaka limited express Hinotori (80000 series) will run from 14 March 2020.
 RS-046-029,number_built,"72 cars (8 sets of 6 and 3 sets of 8), as planned in 2019",,2019,https://travel.watch.impress.co.jp/docs/news/1204632.html,magazine,11編成72両（6両編成×8編成、8両編成×3編成）,"11 sets, 72 cars (8 six-car sets, 3 eight-car sets)"
@@ -428,7 +428,7 @@ RS-046-029,what_it_pulled,"Osaka-Namba to Kintetsu-Nagoya limited expresses, and
 RS-046-029,maker,Kinki Sharyo,,2019,https://tetsudo-ch.com/9851488.html,magazine,近鉄の新型名阪特急こと｢ひのとり｣80000系が近畿車輛より落成し、近鉄高安検車区まで陸送搬入されました,"Kintetsu's new Nagoya-Osaka limited express, the Hinotori 80000 series, was completed at Kinki Sharyo and brought by road to Kintetsu's Takayasu depot"
 RS-046-029,first_built,2019 (reported complete 25 October 2019),,2019,https://tetsudo-ch.com/9851488.html,magazine,近鉄の新型名阪特急こと｢ひのとり｣80000系が近畿車輛より落成し、近鉄高安検車区まで陸送搬入されました,"Kintetsu's new Nagoya-Osaka limited express, the Hinotori 80000 series, was completed at Kinki Sharyo and brought by road to Kintetsu's Takayasu depot"
 RS-046-030,name,N700S Shinkansen,,,https://railway.jr-central.co.jp/train/shinkansen/n700s/,railway company,2020年7月より13年ぶりのフルモデルチェンジ車両となるN700Sが営業運転を開始。,"From July 2020 the N700S, a full model change after 13 years, entered commercial service."
-RS-046-030,kind,multiple unit,,,https://railway.jr-central.co.jp/train/shinkansen/n700s/,railway company,東海道：285km/h,Tokaido: 285 km/h (Shinkansen train)
+RS-046-030,kind,railcar and multiple unit,,,https://railway.jr-central.co.jp/train/shinkansen/n700s/,railway company,東海道：285km/h,Tokaido: 285 km/h (Shinkansen train)
 RS-046-030,country,Japan,,,https://response.jp/article/2017/10/02/300517.html,magazine,N700Sは「新幹線の標準車両」…JR東海、完成間近の車体など公開,N700S is 'the standard Shinkansen train': JR Central shows nearly finished body
 RS-046-030,railroad,JR Central,,,https://response.jp/article/2017/10/02/300517.html,magazine,N700Sは「新幹線の標準車両」…JR東海、完成間近の車体など公開,N700S is 'the standard Shinkansen train': JR Central shows nearly finished body
 RS-046-030,maker,"Nippon Sharyo, Toyokawa works",,,https://travel.watch.impress.co.jp/docs/news/1237392.html,magazine,日本車輌製造 豊川製作所で,at Nippon Sharyo's Toyokawa works
@@ -442,7 +442,7 @@ RS-046-030,top_speed,service: 300 km/h on the San'yo,km/h,,https://travel.watch.
 RS-046-030,top_speed,service: 285 km/h on the Tokaido,km/h,,https://railway.jr-central.co.jp/train/shinkansen/n700s/,railway company,東海道：285km/h,Tokaido: 285 km/h
 RS-046-030,capacity,"1,323 seats per 16-car set (1,123 ordinary, 200 Green)",persons,,https://travel.watch.impress.co.jp/docs/news/1237392.html,magazine,普通車1123名、グリーン車200名,"1,123 in ordinary cars, 200 in Green cars"
 RS-046-031,name,HC85 series,,,https://railway.jr-central.co.jp/train/express/detail_02_08/,railway company,HC85系,HC85 series
-RS-046-031,kind,multiple unit,,,https://railwaygazette.com/traction-and-rolling-stock/jr-central-battery-hybrid-trainsets-enter-service/62652.article,magazine,The HC85 trainsets are formed of four cars,
+RS-046-031,kind,railcar and multiple unit,,,https://railwaygazette.com/traction-and-rolling-stock/jr-central-battery-hybrid-trainsets-enter-service/62652.article,magazine,The HC85 trainsets are formed of four cars,
 RS-046-031,country,Japan,,,https://www.mlit.go.jp/tetudo/content/001625386.pdf,other site,東海旅客鉄道株式会社,Central Japan Railway Company
 RS-046-031,railroad,JR Central,,,https://www.mlit.go.jp/tetudo/content/001625386.pdf,other site,東海旅客鉄道株式会社,Central Japan Railway Company
 RS-046-031,maker,Nippon Sharyo,,,https://railwaygazette.com/traction-and-rolling-stock/jr-central-battery-hybrid-trainsets-enter-service/62652.article,magazine,All 68 cars in the HC85 fleet built by Nippon Sharyo are due to be in service by the end of March 2024,
@@ -454,7 +454,7 @@ RS-046-031,top_speed,service: 120 km/h,km/h,,https://www.mlit.go.jp/tetudo/conte
 RS-046-031,fuel_or_current,diesel-electric hybrid with battery (40 kWh),kWh,,https://railwaygazette.com/traction-and-rolling-stock/jr-central-battery-hybrid-trainsets-enter-service/62652.article,magazine,incorporates a 40 kWh battery which is packaged in an underfloor module,
 RS-046-031,what_it_pulled,"Hida and Nanki limited expresses, replacing KiHa 85 units",,,https://railwaygazette.com/traction-and-rolling-stock/jr-central-battery-hybrid-trainsets-enter-service/62652.article,magazine,On both routes they replace KiHa 85 diesel multiple-units dating from the late 1980s and early 1990s,
 RS-046-032,name,Tobu N100 series Spacia X,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,車両型式名 N100 系,Vehicle type: N100 series
-RS-046-032,kind,multiple unit,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,編 成 6 両固定,Formation: fixed 6-car set
+RS-046-032,kind,railcar and multiple unit,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,編 成 6 両固定,Formation: fixed 6-car set
 RS-046-032,country,Japan,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,東武鉄道株式会社,"Tobu Railway Co., Ltd."
 RS-046-032,railroad,Tobu Railway,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,東武鉄道株式会社,"Tobu Railway Co., Ltd."
 RS-046-032,maker,Hitachi,,,https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2021/11/1111a/1111a.pdf,maker,株式会社日立製作所,"Hitachi, Ltd."

@@ -186,7 +186,7 @@ RS-062-020,what_it_pulled,"Seoul to Busan express, planned at 4 hours 45 minutes
 RS-062-020,price_new,special first-class car 22.5 million won,won,1969,https://m.seoul.co.kr/news/2005/09/27/20050927550006,magazine,"특1등 1량 2,250만원","one special first-class car, 22.5 million won"
 RS-062-020,price_new,generator car 35.98 million won,won,1969,https://m.seoul.co.kr/news/2005/09/27/20050927550006,magazine,"발전차 1량 3,598만원","one generator car, 35.98 million won"
 RS-062-021,name,Rail Cruise Haerang sleeping cars,,,https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66258,other site,Rail Cruise Haerang,
-RS-062-021,kind,passenger car (sleeping cars of a tourist train),,,https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66258,other site,the nation's first tourist train with sleeping accommodations,
+RS-062-021,kind,passenger car,,,https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66258,other site,the nation's first tourist train with sleeping accommodations,
 RS-062-021,country,South Korea,,,https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66258,other site,the nation's first tourist train with sleeping accommodations,
 RS-062-021,first_built,in service from November 2008 (build or conversion year not given),,2008,https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66258,other site,began operating in November 2008 as the nation's first tourist train with sleeping accommodations.,
 RS-062-021,capacity,up to 54 passengers per train,passengers,2010,https://www.koreajoongangdaily.com/korea/ride-the-rails-in-friendly-comfort/10124076,magazine,can accommodate up to 54 at a time,
@@ -223,7 +223,7 @@ RS-062-025,designer,煜翔機械股份有限公司 (car body); 好立設計顧�
 RS-062-025,first_built,2023 (completed; trials from March 2023),,2023,https://city.gvm.com.tw/article/100078,magazine,歷時2年9個月終於完工交車，並將於2023年3月開始試車,"After 2 years and 9 months they were finally finished and handed over, and trials will start in March 2023"
 RS-062-025,number_built,6 cars,,2023,https://city.gvm.com.tw/article/100078,magazine,全新6輛檜木車廂,six all-new cypress cars
 RS-062-026,name,Moving Kitchen (鳴日廚房) dining cars,,,https://www.cna.com.tw/news/ahel/202202220045.aspx,magazine,台鐵鳴日廚房餐車3/30上路,Taiwan Railway's Moving Kitchen dining cars start running on 30 March
-RS-062-026,kind,passenger car (dining cars and a kitchen car),,,https://www.cna.com.tw/news/ahel/202202220045.aspx,magazine,1節備餐車廂和2節用餐車廂,one food-preparation car and two dining cars
+RS-062-026,kind,passenger car,,,https://www.cna.com.tw/news/ahel/202202220045.aspx,magazine,1節備餐車廂和2節用餐車廂,one food-preparation car and two dining cars
 RS-062-026,country,Taiwan,,,https://www.cna.com.tw/news/ahel/202202220045.aspx,magazine,台鐵鳴日廚房餐車3/30上路,Taiwan Railway's Moving Kitchen dining cars start running on 30 March
 RS-062-026,railroad,Taiwan Railway Administration,,,https://www.cna.com.tw/news/ahel/202202220045.aspx,magazine,台鐵鳴日廚房餐車3/30上路,Taiwan Railway's Moving Kitchen dining cars start running on 30 March
 RS-062-026,designer,柏成設計 (interior),,,https://www.cna.com.tw/news/ahel/202202220045.aspx,magazine,內部由柏成設計操刀,The interior was handled by 柏成設計
