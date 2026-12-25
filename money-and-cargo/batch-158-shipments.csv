@@ -1,0 +1,19 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-158-001,Soviet Union,Soviet railways (железнодорожным транспортом),1950,,coal (Каменный уголь),255.0,million tonnes,,,,,Carried on the whole Soviet network in 1950.
+SHIP-158-002,Soviet Union,Soviet railways (железнодорожным транспортом),1960,,coal (Каменный уголь),468.2,million tonnes,,,,,Carried on the whole Soviet network in 1960.
+SHIP-158-003,Soviet Union,Soviet railways (железнодорожным транспортом),1970,,coal (Каменный уголь),613.9,million tonnes,,,,,Carried on the whole Soviet network in 1970.
+SHIP-158-004,Soviet Union,Soviet railways (железнодорожным транспортом),1970,,coke (Кокс),33.3,million tonnes,,,,,Carried on the whole Soviet network in 1970.
+SHIP-158-005,Soviet Union,Soviet railways (железнодорожным транспортом),1950,,oil (Нефтяные грузы),43.2,million tonnes,,,,,Carried on the whole Soviet network in 1950.
+SHIP-158-006,Soviet Union,Soviet railways (железнодорожным транспортом),1960,,oil (Нефтяные грузы),151.0,million tonnes,,,,,Carried on the whole Soviet network in 1960.
+SHIP-158-007,Soviet Union,Soviet railways (железнодорожным транспортом),1970,,oil (Нефтяные грузы),302.8,million tonnes,,,,,Carried on the whole Soviet network in 1970.
+SHIP-158-008,Soviet Union,Soviet railways (железнодорожным транспортом),1960,,iron and steel (Черные металлы),79.6,million tonnes,,,,,Carried on the whole Soviet network in 1960.
+SHIP-158-009,Soviet Union,Soviet railways (железнодорожным транспортом),1950,,timber (Лесные грузы),91.3,million tonnes,,,,,Carried on the whole Soviet network in 1950.
+SHIP-158-010,Soviet Union,Soviet railways (железнодорожным транспортом),1970,,timber (Лесные грузы),178.8,million tonnes,,,,,Carried on the whole Soviet network in 1970.
+SHIP-158-011,Soviet Union,Soviet railways (железнодорожным транспортом),1950,,"firewood, part of timber (в том числе дрова)",18.9,million tonnes,,,,,Carried on the whole Soviet network in 1950.
+SHIP-158-012,Soviet Union,Soviet railways (железнодорожным транспортом),1950,,grain (Хлебные грузы),38.8,million tonnes,,,,,Carried on the whole Soviet network in 1950.
+SHIP-158-013,Soviet Union,Soviet railways (железнодорожным транспортом),1970,,grain (Хлебные грузы),106.1,million tonnes,,,,,Carried on the whole Soviet network in 1970.
+SHIP-158-014,Soviet Union,Soviet railways (железнодорожным транспортом),1960,,"ore of all kinds, with sulfur pyrites (Руда всякая (включая серный колчедан))",126.9,million tonnes,,,,,Carried on the whole Soviet network in 1960.
+SHIP-158-015,Soviet Union,Soviet railways (железнодорожным транспортом),1970,,"ore of all kinds, with sulfur pyrites (Руда всякая (включая серный колчедан))",245.6,million tonnes,,,,,Carried on the whole Soviet network in 1970.
+SHIP-158-016,Soviet Union,Soviet railways (железнодорожным транспортом),1960,,mineral building materials (Минеральные строительные материалы),430.9,million tonnes,,,,,Carried on the whole Soviet network in 1960.
+SHIP-158-017,Soviet Union,Soviet railways (железнодорожным транспортом),1950,,mineral fertilizer (Минеральные удобрения),5.8,million tonnes,,,,,Carried on the whole Soviet network in 1950.
+SHIP-158-018,Soviet Union,Soviet railways (железнодорожным транспортом),1960,,mineral fertilizer (Минеральные удобрения),20.1,million tonnes,,,,,Carried on the whole Soviet network in 1960.
