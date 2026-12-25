@@ -42,3 +42,12 @@
 ## Gaps
 
 - No railway pay and no everyday prices were found. Korea 1926 to 2007 and Taiwan before 2014 are not covered here.
+
+## Independent check
+
+- All sources reopened; all numbers matched and no rows were removed. Changes are listed in batch-146-check.csv.
+- KRiC links now use the shorter 2008 to 2014 view of the same table.
+- Lead: the Chosen report's Table No. I (printed page 23, leaf n31) prints a monthly pay roll and a number of officials and employees for 1916. Not used here.
+
+## After the check
+- 76 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
