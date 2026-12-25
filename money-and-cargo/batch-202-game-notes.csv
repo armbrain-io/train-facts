@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Netherlands,1920s,Full trains were cheaper: coal in 650-ton trains paid 2.50 guilders per ton where the normal tariff was 3.50.,,,A bulk discount: fill a 650-ton coal train and the rate per ton drops by 1 guilder.,RATE-202-001 RATE-202-002,medium
+Netherlands,1930s,,,"Passenger income inside the country fell from 79.4 million guilders in 1930 to 47.9 million in 1936. Rail goods to Germany fell from 4,075 thousand tons in 1929 to 2,062 thousand in 1935.","A long slump that cuts both passenger income and border freight for years, with a small recovery in 1937.",ACCT-202-004 ACCT-202-010 ACCT-202-011 SHIP-202-001 SHIP-202-007 SHIP-202-009,high

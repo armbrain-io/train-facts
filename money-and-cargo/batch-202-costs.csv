@@ -1,0 +1,5 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-202-001,Netherlands,Nederlandsche Spoorwegen,1924,fuel,"fuel, whole year (Brandstoffen)",11013000,Dutch guilders,year,"Fuel cost the Netherlands Railways 11,013,000 guilders in 1924."
+COST-202-002,Netherlands,Nederlandsche Spoorwegen,1924,rails,"track materials, whole year (Mater. bovenb.)",4125000,Dutch guilders,year,"Track materials cost the Netherlands Railways 4,125,000 guilders in 1924."
+COST-202-003,Netherlands,Nederlandsche Spoorwegen,1924,repairs,"upkeep of rolling stock, whole year (Onderh. roll. mat.)",6813000,Dutch guilders,year,"Upkeep of rolling stock cost the Netherlands Railways 6,813,000 guilders in 1924."
+COST-202-004,Netherlands,Nederlandsche Spoorwegen,1924,fuel,"coal for pulling trains (steenkolen, tractiedoeleinden)",15.66,Dutch guilders,other: ton,Coal for pulling trains cost the Netherlands Railways 15.66 guilders per ton in 1924. The 26.30 and 22.40 in the same quote are Swiss prices.
