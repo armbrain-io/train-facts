@@ -32,3 +32,8 @@ All pages were read on December 25, 2026.
 
 - No Belgian railway pay by job was found: the state reports give staff numbers, not pay.
 - No everyday prices were added, and nothing between 1914 and 2013.
+- Thurbo annexes: the page footers mix the dates 1.1.2018 (pages 5 and 9) and 1.10.2018 (pages 4 and 10). Page 10 also announces a change to night time credits from January 1, 2019; it does not touch the money amounts used.
+- The checker reread every page used and found the figures correct; see batch-149-check.csv for changes to summaries, quotes and source types.
+
+## After the check
+- 89 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
