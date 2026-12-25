@@ -1,0 +1,191 @@
+
+## Checking (2026-12-25 04:43 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-54-check.csv. No record was removed.
+- No usable picture: 015, 021, 023 and 026.
+- Seven pictures are matched by caption only (006-P02, 008-P01, 018-P02, 020-P02, 024-P02, 030-P01, 032-P01).
+
+## Calls and gaps by record
+
+- RS-054-001: Museum page gives 10 September 1951 in its text and 12 September in its table for entry into service; the table date is used, the text date being a test run.
+- RS-054-001: Museum page gives 1,760 hp in the table and 1580 horsepower in the text; both kept, the page does not explain the difference.
+- RS-054-001: Page prints 126 tons as 126,000 kg, so the kind of ton is unclear; no metric conversion set.
+- RS-054-001: The page's metric figure for 47,000 lb starting effort (279 kN) does not match arithmetic; the pound figure is used.
+- RS-054-001: searched, none found: right side, front, rear, cab, drawing
+- RS-054-001 (pictures): P02: scan of the photographer's own transparency; the file page carries the permission-ticket template, so his permission for the license is on file with Wikimedia.
+- RS-054-001 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-002: One record covers both groups; dimensions are those of the first 11 (GM1-GM11).
+- RS-054-002: Rail Heritage WA prints GM1 as 107.7 tons and 18.52 m, in line with the museum's 107,696 kg and 60 ft 10 in.
+- RS-054-002: The displacement by DL and EL classes is as worded on an undated museum page.
+- RS-054-002: searched, none found: left side, right side, rear, cab, drawing
+- RS-054-002 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-003: No first-built year is filled: the page gives No. 61's service date as 20 March 1955, but the contract dates from early 1951 and no page opened states when the first was built.
+- RS-054-003: Entry sits on a page listing the whole collection.
+- RS-054-003: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-003 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-004: Page prints 104 tons as 104,000 kg, so the kind of ton is unclear; no metric conversion set.
+- RS-054-004: Withdrawal date on the page (3 July 1989) is for No. 930 alone, so 'retired' is left empty.
+- RS-054-004: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-004 (pictures): A 1988 picture at Nuriootpa (State Library of South Australia, tagged CC BY-SA 4.0) was left out: permission for the tag not seen.
+- RS-054-004 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-005: First-built year rests on the service date of No. 801, the second of the order.
+- RS-054-005: Page prints 72 tons as 72,000 kg, so the kind of ton is unclear; no metric conversion set.
+- RS-054-005: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-005 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-006: Museum page says 33 in its table and thirty-four in its text; its number series 500 – 533 covers 34 numbers.
+- RS-054-006: Page prints 56 tons as 56,000 kg, so the kind of ton is unclear; no metric conversion set.
+- RS-054-006: searched, none found: left side, right side, front, rear, drawing
+- RS-054-006 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-007: Power, weight and speed were not found on the museum page and are left empty.
+- RS-054-007: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-007 (pictures): P01: the file page carries the permission-ticket template, so the photographer's permission for the license is on file with Wikimedia.
+- RS-054-007 (pictures): SAR 702 at the same museum is a steam engine and was left out. A 1973 South Australian Railways drawing on Commons (File:South Australian Railways drawing – 700 class diesel-electric locomotive.png) is tagged public domain on Australian government age; left out as a one-country claim.
+- RS-054-007 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-008: The museum describes it as a refined version of a classic Alco model.
+- RS-054-008: Museum page gives few figures, so dimensions come from Wikipedia for want of an opened better source.
+- RS-054-008: Wikipedia pages were stored copies of December 21, 2026.
+- RS-054-008: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-008 (pictures): A picture of 4017 credited to a Flickr account was left out: its date is an upload date and the photographer was not shown.
+- RS-054-008 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-009: Power differs: museum lists 1600, Wikipedia 1,800 hp; both kept.
+- RS-054-009: Museum page gives few figures, so dimensions come from Wikipedia for want of an opened better source.
+- RS-054-009: Wikipedia pages were stored copies of December 21, 2026.
+- RS-054-009: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-009 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-010: The museum's fleet page lists 4306 under its heading DIESEL LOCOMOTIVES, which supports the kind.
+- RS-054-010: Museum page gives few figures, so dimensions come from Wikipedia for want of an opened better source.
+- RS-054-010: Wikipedia pages were stored copies of December 21, 2026.
+- RS-054-010: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-010 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-011: Sources disagree on last withdrawal: 1994 (museum) and July 1997 (Wikipedia); both kept.
+- RS-054-011: The museum's fleet page lists the class under its heading DIESEL LOCOMOTIVES, which supports the kind.
+- RS-054-011: Museum page gives few figures, so dimensions come from Wikipedia for want of an opened better source.
+- RS-054-011: Wikipedia pages were stored copies of December 21, 2026.
+- RS-054-011: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-011 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-012: Wikipedia's disposition count adds up to more than the 40 built, so it is not used; the museum's two named engines are given.
+- RS-054-012: Museum text gives a debut in 1964 but its table 1962; the 1962 build start is used.
+- RS-054-012: The museum's fleet page lists the class under its heading DIESEL LOCOMOTIVES, which supports the kind.
+- RS-054-012: Museum page gives few figures, so dimensions come from Wikipedia for want of an opened better source.
+- RS-054-012: Wikipedia pages were stored copies of December 21, 2026.
+- RS-054-012: searched, none found: left side, right side, rear, cab, drawing
+- RS-054-012 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-013: The disposition figures on Wikipedia add up to 168, not 165; quoted as printed.
+- RS-054-013: The museum's fleet page lists the class under its heading DIESEL LOCOMOTIVES, which supports the kind.
+- RS-054-013: Museum page gives few figures, so dimensions come from Wikipedia for want of an opened better source.
+- RS-054-013: Wikipedia pages were stored copies of December 21, 2026.
+- RS-054-013: searched, none found: left side, right side, rear, cab, drawing
+- RS-054-013 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-014: Museum page (Newport) gives build years 1952 to 1954 and Wikipedia 1952–1953; both kept.
+- RS-054-014: Some locomotives were rebuilt as the A class: the museum page says they were 'modified with new engines and control equipment to become the A class'.
+- RS-054-014: Figures come from Wikipedia because the museum page prints none.
+- RS-054-014: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-014 (pictures): Two B83 pictures in the naming style of the account nzsteam were left out.
+- RS-054-014 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-015: Museum record says the class was 'originally called the 1300 Class'; an enthusiast page (not cited) says the earliest was numbered 1210 before that.
+- RS-054-015: Builder's plate shows 1200 H.P. engine output and Wikipedia 1,100 hp; both kept.
+- RS-054-015: The builder's plate also shows 1100 HP for the locomotive, beside its 1200 H.P. engine output.
+- RS-054-015: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-054-015 (pictures): two Commons searches found no picture.
+- RS-054-016: Museum record prints no dimensions, power or weight; left empty.
+- RS-054-016: For modellers: the museum says 'The body of the 1250 Class was narrowed immediately behind the cab'.
+- RS-054-016: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-016 (pictures): A 1960 factory picture of No. 1255 (Queensland State Archives, tagged public domain by the owner) was left out: the photographer and the right to release it are not shown.
+- RS-054-016 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-017: Maker's sheet is read from a copy on a local-history site about the Vulcan Foundry; its table values sit apart from their labels, so quotes give one or the other (54.7; 31,000 lb.; 12,700 lb.).
+- RS-054-017: Weight differs: 54.7 tons on the maker's sheet, 57 long tons on Wikipedia; both kept. Wikipedia also gives 33,500 lbf starting effort.
+- RS-054-017: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-017 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-018: Wikipedia only: Rail Heritage WA's own locomotive page for another class failed to open, and no museum page with figures for this class was found.
+- RS-054-018: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-018 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-019: Wikipedia only: no operator or maker page with figures was found.
+- RS-054-019: Wikipedia ties the New South Wales noise ban to dynamic braking and says it was later lifted.
+- RS-054-019: searched, none found: left side, rear, three-quarter, cab, drawing
+- RS-054-019 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-020: Figures are for Rail First's CF class where marked; other operators' versions differ. Wikipedia gives 535 kN tractive effort and three weight levels up to 140 tonnes.
+- RS-054-020: Trade magazine rounds the power to 4,400 horsepower.
+- RS-054-020: searched, none found: left side, right side, front, rear, drawing
+- RS-054-020 (pictures): A picture of XRN 009 was left out: neither the record nor the file page ties the XRN class to this type.
+- RS-054-020 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-021: Maker's page gives no build dates, numbers, length or speed; left empty. It says the company makes diesel-electric locomotives and that this model uses the EMD 710 engine.
+- RS-054-021: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-054-021 (pictures): one Commons search found no picture.
+- RS-054-023: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-023: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-023: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-023: Steam Incorporated gives 49 km/h and a 1990 withdrawal for Ds 202; Wikipedia gives 40 km/h and 1978-1984 for the class. Both kept.
+- RS-054-023: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-054-023 (pictures): two Commons searches found no picture that did not come from the account nzsteam (excluded: rights not shown).
+- RS-054-024: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-024: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-024: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-024: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-024 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-025: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-025: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-025: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-025: Batch size disagreement: MOTAT says 27 built by Vulcan Foundry; Wikipedia infobox says 19 and its text implies 21. No class total was given on an opened page, so none is stated.
+- RS-054-025: MOTAT dates Dsa 223 both 1953 (maker plate) and 1954.
+- RS-054-025: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-025 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-026: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-026: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-026: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-026: DTG prints "gal" with 2,700 L, which matches imperial gallons.
+- RS-054-026: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-054-026 (pictures): two Commons searches found only the 1979 DF class.
+- RS-054-027: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-027: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-027: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-027: Weight and power disagree: Steam Incorporated 80.5 tonnes and 1425 hp; MOTAT 70 tonnes and 1335 BHP. Both noted.
+- RS-054-027: Number built, last build year and speed rest on Wikipedia.
+- RS-054-027: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-027 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-028: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-028: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-028: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-028: Track gauge is not printed on the opened pages, so it is blank and the narrow-gauge tag is not used.
+- RS-054-028: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-028 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-029: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-029: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-029: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-029: Every fact rests on Wikipedia: no opened museum or operator page gave figures.
+- RS-054-029: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-029 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-030: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-030: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-030: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-030: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-030 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-031: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-031: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-031: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-031: First-built: the Otago Daily Times says Dj 3096 was constructed in 1967 and entered service in 1968; Wikipedia gives the class build date as 1968-1969. Earlier dated engine used.
+- RS-054-031: Price is quoted on Wikipedia without saying which pound; New Zealand changed to dollars in 1967. Order year 1966.
+- RS-054-031: Retired range is for the national operator; Dj 3096 ran for freight operators later.
+- RS-054-031: searched, none found: left side, right side, front, rear, drawing
+- RS-054-031 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-032: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-032: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-032: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-032: The Wikipedia infobox says "44 in service", which is undated and does not allow for the 2026 exports, so it was left out of survivors_today.
+- RS-054-032: The class is still partly in service, so retired is blank.
+- RS-054-032: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-054-032 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-033: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-033: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-033: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-033: Every fact rests on Wikipedia: no opened operator or museum page gave figures.
+- RS-054-033: Not the same as the 1954 DF class (RS-054-026).
+- RS-054-033: Still partly in service, so retired is blank.
+- RS-054-033: searched, none found: right side, front, rear, cab, drawing
+- RS-054-033 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
+- RS-054-034: Wikipedia used only where the opened museum, society, operator or trade pages gave no figure; Wikipedia stored copies retrieved 2026-12-21, other pages opened 2026-12-25.
+- RS-054-034: Papers Past (National Library of New Zealand) showed a bot check on 2 articles; not used.
+- RS-054-034: No gauge, price or other figure was inferred: fields without an opened source are blank.
+- RS-054-034: Weight disagreement: 108 tonnes in the Wikipedia infobox, 105 t in its text. Both kept.
+- RS-054-034: RNZ article on early faults could not be opened (site error).
+- RS-054-034: searched, none found: right side, front, rear, cab, drawing
+- RS-054-034 (pictures): At most two pictures were taken per type; other Commons files may show the views listed as not found.
