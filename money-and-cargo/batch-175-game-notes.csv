@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Belgium,1840s,Coal for the state mail boats fell from 28.20 francs a ton in 1847 to 24.90 in 1849.,,,"A mail boat crew where a chief engineer earns 2,400 francs and a sailor 516.",COST-175-005 COST-175-007 COST-175-010 COST-175-015,high
+Belgium,1850s,"The railway cut its price on export coal to 20 centimes per ton and league, and coal from four coalfields then reached Antwerp for 4.40 to 4.80 francs.",,,"A choice between urgent goods on the fast service and the slow service, and a special low coal price that wins port traffic.",RATE-175-001 RATE-175-002 RATE-175-003 RATE-175-004 RATE-175-005 SHIP-175-004 SHIP-175-006 SHIP-175-007,high
