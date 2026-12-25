@@ -1,0 +1,86 @@
+id,field,old value,new value,reason
+RS-044-005,first_built (fact added),,1873,page gives build years apart from import years
+RS-044-005,last_built (fact added),,1881,page gives build years apart from import years
+RS-044-005,first_built,1875 (year imported),1873 (imported 1875),page gives build years apart from import years
+RS-044-005,last_built,"1882 (year imported, as printed)","1881 (imported 1882, as printed)",page gives build years apart from import years
+RS-044-005,summary,"Three of these small Manning Wardle tank engines were imported from Britain for railway construction. No. 1292, nicknamed Zenko, was withdrawn in 1923 and is shown at the Railway Museum in Saitama.","Three of these small Manning Wardle tank engines, built in 1873 and 1881, were imported from Britain for railway construction. No. 1292, nicknamed Zenko, was withdrawn in 1923 and is shown at the Railway Museum in Saitama.",page gives build years apart from import years
+RS-044-007,summary,"The Class 230 is described by Japan's cultural property database as the first locomotive class to be mass-produced in the country, built by Kisha Seizo and based on the British-built A8 class. Sources disagree on the total, giving 51 or 41, and two engines are preserved.","The Class 230 is described by Japan's cultural property database as the first locomotive class to be mass-produced in the country, and it was built by Kisha Seizo. Sources disagree on the total, giving 51 or 41, and two engines are preserved.",A8 basis not among the recorded facts
+RS-044-007,summary,"The Class 230 is described by Japan's cultural property database as the first locomotive class to be mass-produced in the country, and it was built by Kisha Seizo. Sources disagree on the total, giving 51 or 41, and two engines are preserved.","The Class 230 is described by Japan's cultural property database as the first locomotive class to be mass-produced in the country, and it was built by Kisha Seizo. Sources disagree on the total, giving 51 or 41, and two engines are preserved in Japan.",matches fact
+RS-044-008,survivors_today.exact_quote,2016年4月29日からは京都鉄道博物館で保存展示されている。,2016年4月29日からは京都鉄道博物館で保存展示されている,footnote mark precedes full stop
+RS-044-008,number_built (fact added),,class numbered 1800-1812,page shows class number range is wider than the first eight
+RS-044-008,number_built,8 (first Kitson batch),8 (first Kitson batch); class numbered 1800-1812,page shows class number range is wider than the first eight
+RS-044-009,capacity.exact_quote,3.64 m³ (129 cu ft),3.64 m,superscript not confirmable as literal text
+RS-044-010,retired.exact_quote,1947年（昭和22年）には再び使用が停止された,1947年(昭和22年)には再び使用が停止された,page uses half-width brackets
+RS-044-011,tags,passenger,,no recorded fact says passenger
+RS-044-011,survivors_today.value,"1 known here (No. 12, Museum Meiji-mura, kept in working order; undated museum paper, checked 2026-12-25)","1 known here (No. 12, Museum Meiji-mura, kept in working order; museum paper on a fund opened October 2020, checked 2026-12-25)",paper gives the fund opening date 14 October 2020
+RS-044-011,survivors_today,"1 known here (No. 12, Museum Meiji-mura, kept in working order; undated museum paper, checked 2026-12-25)","1 known here (No. 12, Museum Meiji-mura, kept in working order; museum paper on a fund opened October 2020, checked 2026-12-25)",same
+RS-044-011,summary,"Sharp, Stewart supplied six of these 2-4-0 tank engines, four in 1871 and two in 1874. No. 12, built in 1874, later worked for the Bisai Railway and is kept in working order at Museum Meiji-mura.","Sharp, Stewart supplied six of these 2-4-0 tank engines, four in 1871 and two in 1874. No. 12, built in 1874, later worked for the Bisai Railway and is described by Museum Meiji-mura as a working preserved engine.",present condition not confirmed
+RS-044-012,first_built.exact_quote,1892年(明治25年)および1908年(明治41年)にドイツのエスリンゲン社で計7両が製造された。,1892年(明治25年)および1908年(明治41年)に,old quote left out words inside the sentence
+RS-044-012,first_built.english_translation,Seven in all were built by Esslingen of Germany in 1892 and 1908.,In 1892 (Meiji 25) and 1908 (Meiji 41),matches new quote
+RS-044-012,last_built.exact_quote,1892年(明治25年)および1908年(明治41年)にドイツのエスリンゲン社で計7両が製造された。,1892年(明治25年)および1908年(明治41年)に,old quote left out words inside the sentence
+RS-044-012,last_built.english_translation,Seven in all were built by Esslingen of Germany in 1892 and 1908.,In 1892 (Meiji 25) and 1908 (Meiji 41),matches new quote
+RS-044-012,number_built.exact_quote,1892年(明治25年)および1908年(明治41年)にドイツのエスリンゲン社で計7両が製造された。,で計7両が製造された。,old quote left out words inside the sentence
+RS-044-012,number_built.english_translation,Seven in all were built by Esslingen of Germany in 1892 and 1908.,Seven in all were built.,matches new quote
+RS-044-012,retired.exact_quote,1922年（大正11年）までに全車廃車となった。,1922年(大正11年)までに全車廃車となった。,page uses half-width brackets
+RS-044-012,summary,"Esslingen of Germany built seven of these rack tank engines in 1892 and 1908 for the Usui Pass line. Smoke troubled crews and passengers, and all of the engines had gone by 1922.","Esslingen of Germany built seven of these rack tank engines in 1892 and 1908 for the Usui Pass line. Smoke troubled crews and passengers, and all of the engines had gone by 1922; sources give different weights.",mention disagreement
+RS-044-013,length.value,"14,217 mm (overall)","14,217 mm (body length)","page label is 車体長 (body length), not overall"
+RS-044-013,length,"14,217 mm (overall)","14,217 mm (body length)",same
+RS-044-015,capacity.exact_quote,"4.5 m³ (1,189 US gal)",4.5 m,superscript not confirmable as literal text
+RS-044-015,survivors_today (fact added),,0 (reported broken up; page copy of 2025-04-09),page states fate after withdrawal at the end of March 1929
+RS-044-015,survivors_today,,0 (reported broken up; page copy of 2025-04-09),same
+RS-044-016,survivors_today.exact_quote,"As of April 2024, 43 Class 9600 locomotives are preserved at various locations in Japan.",43 Class 9600 locomotives are preserved at various locations in Japan.,an [update] mark interrupts the old quote
+RS-044-001,maker (quote),日立製作所21両・川崎車輛（現在の川崎重工業車両カンパニー）15両・汽車製造13両,日立製作所21両・川崎車輛(現在の川崎重工業車両カンパニー)15両・汽車製造13両,page has half-width brackets
+RS-044-002,summary,"The D51 was a 2-8-2 freight engine of which 1,115 were built for Japan from 1936 to 1945. It was retired as electric and diesel traction spread.","The D51 was a 2-8-2 freight engine of which 1,115 were built for Japan from 1936 to 1945, and it was retired as electric and diesel traction spread. City pages for two preserved engines disagree on power, giving 1280 PS and 1,565 hp.",sources disagree on power
+RS-044-003,summary,"The C57 was a 4-6-2 passenger engine; 201 were built for Japan from 1937. No. 180, restored to work in Niigata, is 20,330 mm long.","The C57 was a 4-6-2 passenger engine; 201 were built for Japan from 1937. The city page for No. 180 gives its length as 20,330 mm, while Wikipedia gives 20,280 mm for the class.",sources disagree on length
+RS-044-020,weight (fact),115.50 t (printed as total weight),,"identical to the total weight on the C57 page; suspected copying slip, no second source found"
+RS-044-020,weight,115.50 t (printed as total weight),,"identical to C57 total weight; suspected copying slip, no second source found"
+RS-044-020,number_built (quote),All 97 locomotives were retired by 1950.,A total of 97 Class C53 locomotives were built.,sentence that states the number built
+RS-044-020,survivors_today (quote),Preserved: 1,One preserved (C53 45); remainder scrapped,"old quote was label: value, not literal"
+RS-044-021,railroad (fact),"railway depots in Hokkaido, for example Kushiro (No. 171)",,"depot allocation of one engine, not the railway"
+RS-044-021,railroad,"railway depots in Hokkaido, for example Kushiro (No. 171)","Railway Ministry of Japan (鉄道省), predecessor of JNR",depot allocation of one engine replaced by the railway
+RS-044-021,railroad (fact),,"Railway Ministry of Japan (鉄道省), predecessor of JNR",added from opened page
+RS-044-021,wheel_arrangement (quote),軸配置2-6-4のタンク式機関車,軸配置2-6-4のタンク式,line break inside the old quote
+RS-044-022,railroad,,"Railway Ministry of Japan (鉄道省), predecessor of JNR",found on opened page
+RS-044-022,railroad (fact),,"Railway Ministry of Japan (鉄道省), predecessor of JNR",added from opened page
+RS-044-022,number_built (fact),,160 (text of the same page),added from opened page
+RS-044-022,summary,The C56 was a small 2-6-0 tender engine built from 1935 to 1942. It handled both passenger and freight trains.,"The C56 was a small 2-6-0 tender engine for passenger and freight trains, built from 1935 to 1942. The industry association page gives the number built as 165 in its table and 160 in its text.",sources disagree on number built
+RS-044-024,maker,"JNR works, Kisha Seizo, Nippon Sharyo, Kawasaki, Hitachi, Mitsubishi","Kisha Seizo, Nippon Sharyo, Kawasaki, Hitachi, Mitsubishi","""JNR works"" not in the quote or on the page as read"
+RS-044-024,survivors_today (fact),,six preserved,added from opened page
+RS-044-025,wheel_arrangement,,4-6-2,found on opened page
+RS-044-025,wheel_arrangement (fact),,4-6-2,added from opened page
+RS-044-025,designer,,Hideo Shima,found on opened page
+RS-044-025,designer (fact),,Hideo Shima,added from opened page
+RS-044-025,what_it_pulled (quote),This one was in service on the Tokaido and Sanyo mainlines.,"The C59 was a large steam locomotive for passenger trains, and this one was in service on the Tokaido and Sanyo mainlines.",old quote not literal
+RS-044-026,maker,"Mitsubishi Heavy Industries (No. 2 and, as a rebuild, No. 20)","Mitsubishi Heavy Industries (No. 20, a rebuild)",quote covers No. 20 only
+RS-044-026,country (quote),１９７３年 ８月 廃 車,１９７１年 ９月 宮崎機関区,old quote named no place in Japan
+RS-044-027,summary,The B20 was a small 0-4-0 tank engine designed in wartime for yard shunting; 15 were built. Two are preserved.,"The B20 was a small 0-4-0 tank engine designed in wartime for yard shunting; 15 were built. JR West dates the building to 1945 and 1946, while Wikipedia says 1944 to 1947.",sources disagree on build years
+RS-044-027,first_built (fact),,1944 (Wikipedia),added from opened page
+RS-044-027,last_built (fact),,1947 (Wikipedia),added from opened page
+RS-044-027,first_built,1945,1945 (JR West); 1944 (Wikipedia),both figures kept
+RS-044-027,last_built,1946,1946 (JR West); 1947 (Wikipedia),both figures kept
+RS-044-029,railroad,,"Railway Ministry of Japan (鉄道省), predecessor of JNR",found on opened page
+RS-044-029,railroad (fact),,"Railway Ministry of Japan (鉄道省), predecessor of JNR",added from opened page
+RS-044-029,number_built,,282 (for the national railway),found on opened page
+RS-044-029,number_built (fact),,282 (for the national railway),added from opened page
+RS-044-029,wheel_arrangement,,2-6-2T,found on opened page
+RS-044-029,wheel_arrangement (fact),,2-6-2T,added from opened page
+RS-044-029,last_built,,1947,found on opened page
+RS-044-029,last_built (fact),,1947,added from opened page
+RS-044-029,maker,,"Nippon Sharyo (110), Kawasaki (56), Hitachi (55), Kisha Seizo (44), Mitsubishi (17)",found on opened page
+RS-044-029,maker (fact),,"Nippon Sharyo (110), Kawasaki (56), Hitachi (55), Kisha Seizo (44), Mitsubishi (17)",added from opened page
+RS-044-029,tags,,numerous,282 built
+RS-044-029,summary,"Building of the small C12 tank engine began in 1932. No. 66, which hauls the SL Moka train, is 11.350 m long and weighs 50.05 tonnes in working order.","The C12 was a small 2-6-2 tank engine; 282 were built for the national railway between 1932 and 1947. No. 66, which hauls the SL Moka train, is 11.350 m long and weighs 50.05 tonnes in working order.",new facts added
+RS-044-030,crew_opinion (fact),"not well liked by crews (industry association article, no crew member named)",,"no named crew member, memoir, interview or railway report"
+RS-044-030,crew_opinion,"not well liked by crews (industry association article, no crew member named)",,"no named crew member, memoir, interview or railway report"
+RS-044-030,summary,"The C50 was a 2-6-0 tender engine; five makers built 154 in 1929 and 1930. The feedwater heater gave trouble, derailments were frequent and crews did not like it.","The C50 was a 2-6-0 tender engine for passenger trains; five makers built 154 in 1929 and 1930. The feedwater heater worked badly, derailments were frequent and it was poorer on curves.",crew opinion removed
+RS-044-030,railroad,,"Railway Ministry of Japan (鉄道省), predecessor of JNR",found on opened page
+RS-044-030,railroad (fact),,"Railway Ministry of Japan (鉄道省), predecessor of JNR",added from opened page
+RS-044-030,what_it_pulled,,passenger trains,found on opened page
+RS-044-030,what_it_pulled (fact),,passenger trains,added from opened page
+RS-044-030,tags,,passenger,source says built for passenger trains
+RS-044-031,kind (quote),動態保存運転,蒸気機関車は昭和３３年１２月末日をもって,old quote was a heading for another engine
+RS-044-031,railroad,"Government forest railway at Maruseppu, Hokkaido","Murii (武利意) forest railway at Maruseppu, Hokkaido",old quote did not name the railway
+RS-044-031,railroad (fact),"Government forest railway at Maruseppu, Hokkaido",,quote did not name the railway
+RS-044-031,railroad (fact),,"Murii (武利意) forest railway at Maruseppu, Hokkaido",added from opened page
+RS-044-031,retired,end of March 1957,steam ended on the line at the end of December 1958; No. 21 was to be withdrawn at the end of March 1957,town document says steam worked until end of 1958; March 1957 was the planned withdrawal of No. 21
+RS-044-031,retired (fact),,steam ended on the line at the end of December 1958,added from opened page

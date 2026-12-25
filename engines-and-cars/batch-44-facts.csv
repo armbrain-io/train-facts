@@ -3,7 +3,7 @@ RS-044-001,name,JNR Class C62,,,https://en.wikipedia.org/wiki/JNR_Class_C62,Wiki
 RS-044-001,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,日本を代表する旅客用蒸気機関車で、本機は特急「つばめ」で活躍した。,A steam locomotive for passenger trains representing Japan; this engine worked the limited express Tsubame.
 RS-044-001,country,Japan,,,https://www.kyotorailwaymuseum.jp/en/assets/pdf/vehicles.pdf,museum,"Japan's largest steam locomotive for passenger trains, the C62 was in service on the Tokaido and Sanyo main lines.",
 RS-044-001,railroad,Japanese National Railways (JNR) and its government predecessors,,,https://en.wikipedia.org/wiki/JNR_Class_C62,Wikipedia,JNR Class C62,
-RS-044-001,maker,"Hitachi (21), Kawasaki Sharyo (15), Kisha Seizo (13)",,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3090,history society,日立製作所21両・川崎車輛（現在の川崎重工業車両カンパニー）15両・汽車製造13両,"Hitachi 21, Kawasaki Sharyo (now Kawasaki Heavy Industries Rolling Stock Company) 15, Kisha Seizo 13"
+RS-044-001,maker,"Hitachi (21), Kawasaki Sharyo (15), Kisha Seizo (13)",,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3090,history society,日立製作所21両・川崎車輛(現在の川崎重工業車両カンパニー)15両・汽車製造13両,"Hitachi 21, Kawasaki Sharyo (now Kawasaki Heavy Industries Rolling Stock Company) 15, Kisha Seizo 13"
 RS-044-001,designer,Hideo Shima,,,https://en.wikipedia.org/wiki/JNR_Class_C62,Wikipedia,Hideo Shima,
 RS-044-001,first_built,1948,,,https://www.westjr.co.jp/fan/paper/sl/,railway company,1948年から1949年の間に49両が製造された,49 were built between 1948 and 1949
 RS-044-001,last_built,1949,,,https://www.westjr.co.jp/fan/paper/sl/,railway company,1948年から1949年の間に49両が製造された,49 were built between 1948 and 1949
@@ -98,6 +98,8 @@ RS-044-005,what_it_pulled,railway construction work,,,https://ja.wikipedia.org/w
 RS-044-005,retired,No. 1292 in 1923,,1923,https://ja.wikipedia.org/wiki/国鉄1290形蒸気機関車,Wikipedia,1292は1923年に廃車となった,No. 1292 was withdrawn in 1923.
 RS-044-005,retired,Nos. 1290 and 1291 in March 1930,,1930,https://ja.wikipedia.org/wiki/国鉄1290形蒸気機関車,Wikipedia,1930年(昭和5年)3月に廃車された。,Withdrawn in March 1930.
 RS-044-005,survivors_today,"1 (No. 1292, Railway Museum, Saitama; page copy of 2025-04-09)",,,https://ja.wikipedia.org/wiki/国鉄1290形蒸気機関車,Wikipedia,さいたま市大宮区に開館した鉄道博物館に移され、展示されている。,"It was moved to the Railway Museum opened in Omiya Ward, Saitama City, and is on display."
+RS-044-005,first_built,1873,,1873,https://ja.wikipedia.org/wiki/国鉄1290形蒸気機関車,Wikipedia,"1873年(明治6年)及び1881年(明治13年)マニング・ワードル社(Manning Wardle & Co., Boyne Engine Works)製(製造番号431, 435, 815)である。","Built in 1873 and 1881 by Manning Wardle & Co., Boyne Engine Works (works numbers 431, 435, 815)."
+RS-044-005,last_built,1881,,1881,https://ja.wikipedia.org/wiki/国鉄1290形蒸気機関車,Wikipedia,"1873年(明治6年)及び1881年(明治13年)マニング・ワードル社(Manning Wardle & Co., Boyne Engine Works)製(製造番号431, 435, 815)である。","Built in 1873 and 1881 by Manning Wardle & Co., Boyne Engine Works (works numbers 431, 435, 815)."
 RS-044-006,name,JGR Class 9850,,,https://ja.wikipedia.org/wiki/国鉄9750形蒸気機関車,Wikipedia,それぞれ9750形(9750 - 9773)、9800形(9800 - 9817)、9850形(9850 - 9861)と称された。,"They were called Class 9750 (9750-9773), Class 9800 (9800-9817) and Class 9850 (9850-9861)."
 RS-044-006,kind,steam,,,https://ja.wikipedia.org/wiki/国鉄9750形蒸気機関車,Wikipedia,同時期に導入されたマレー式機関車である9800形、9850形についても合わせて記述する。,"Classes 9800 and 9850, Mallet locomotives introduced at the same time, are also described here."
 RS-044-006,country,Japan,,,https://ja.wikipedia.org/wiki/国鉄9750形蒸気機関車,Wikipedia,東海道本線山北・沼津間,Between Yamakita and Numazu on the Tokaido Main Line
@@ -149,7 +151,8 @@ RS-044-008,pulling_force,"5,550 kg (cylinder tractive effort, 0.85P)",kg,,https:
 RS-044-008,capacity,water 4.5 m3,m3,,https://ja.wikipedia.org/wiki/国鉄1800形蒸気機関車,Wikipedia,4.5m3,
 RS-044-008,capacity,fuel 1.53 t,t,,https://ja.wikipedia.org/wiki/国鉄1800形蒸気機関車,Wikipedia,1.53t,
 RS-044-008,what_it_pulled,trains on the steep Kyoto-Otsu section and between Nagahama and Tsuruga or Ogaki,,,https://ja.wikipedia.org/wiki/国鉄1800形蒸気機関車,Wikipedia,輸入された8両のうち、5両は京都 - 大津間、3両は長浜 - 敦賀・大垣間で使用された。,"Of the eight imported, five were used between Kyoto and Otsu and three between Nagahama and Tsuruga or Ogaki."
-RS-044-008,survivors_today,"1 (No. 1801, Kyoto Railway Museum; page copy of 2025-04-09)",,,https://ja.wikipedia.org/wiki/国鉄1800形蒸気機関車,Wikipedia,2016年4月29日からは京都鉄道博物館で保存展示されている。,Since 29 April 2016 it has been preserved and shown at the Kyoto Railway Museum.
+RS-044-008,survivors_today,"1 (No. 1801, Kyoto Railway Museum; page copy of 2025-04-09)",,,https://ja.wikipedia.org/wiki/国鉄1800形蒸気機関車,Wikipedia,2016年4月29日からは京都鉄道博物館で保存展示されている,Since 29 April 2016 it has been preserved and shown at the Kyoto Railway Museum.
+RS-044-008,number_built,class numbered 1800-1812,,,https://ja.wikipedia.org/wiki/国鉄1800形蒸気機関車,Wikipedia,1800形(1800 - 1812),Class 1800 (1800-1812)
 RS-044-009,name,JGR Class 7100,,,https://en.wikipedia.org/wiki/JGR_Class_7100,Wikipedia,"No.7106 ""Shizuka"" of 1884, exhibited in Otaru City General Museum",
 RS-044-009,kind,steam,,,https://www.mlit.go.jp/tagengo-db/en/R5-00006.html,other site,Shizuka was the sixth steam locomotive made for the Horonai Railway in 1884.,
 RS-044-009,country,Japan,,,https://www.mlit.go.jp/tagengo-db/en/R5-00006.html,other site,Shizuka operated in Hokkaido until 1917.,
@@ -166,7 +169,7 @@ RS-044-009,weight,23.8,t,,https://en.wikipedia.org/wiki/JGR_Class_7100,converted
 RS-044-009,pulling_force,"5,160 lbf",lbf,,https://en.wikipedia.org/wiki/JGR_Class_7100,Wikipedia,"5,160 lbf (22.95 kN)",
 RS-044-009,pulling_force,23.0,kN,,https://en.wikipedia.org/wiki/JGR_Class_7100,converted,"5,160 lbf (22.95 kN)",
 RS-044-009,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/JGR_Class_7100,Wikipedia,Coal,
-RS-044-009,capacity,water 3.64 m3,m3,,https://en.wikipedia.org/wiki/JGR_Class_7100,Wikipedia,3.64 m³ (129 cu ft),
+RS-044-009,capacity,water 3.64 m3,m3,,https://en.wikipedia.org/wiki/JGR_Class_7100,Wikipedia,3.64 m,
 RS-044-009,capacity,coal 1.5 t,t,,https://en.wikipedia.org/wiki/JGR_Class_7100,Wikipedia,1.5 t (1.5 long tons; 1.7 short tons),
 RS-044-009,retired,1915-1950,,,https://en.wikipedia.org/wiki/JGR_Class_7100,Wikipedia,1915-1950,
 RS-044-009,retired,Yoshitsune (No. 7105) sold to Umebachi Ironworks in 1923,,1923,https://www.westjr.co.jp/company/info/issue/bsignal/07_vol_113/heritage.html,railway company,1923(大正12)年に梅鉢鉄工所(現・東急車輌)に譲渡され、構内入換機として用いられた。,In 1923 it passed to Umebachi Ironworks and was used as a yard shunter.
@@ -188,7 +191,7 @@ RS-044-010,pulling_force,"2,460 kg (cylinder tractive effort)",kg,,https://ja.wi
 RS-044-010,capacity,water 3.00 m3,m3,,https://ja.wikipedia.org/wiki/国鉄7150形蒸気機関車,Wikipedia,3.00 m3,
 RS-044-010,capacity,fuel 1.52 t,t,,https://ja.wikipedia.org/wiki/国鉄7150形蒸気機関車,Wikipedia,1.52 t,
 RS-044-010,what_it_pulled,"work around Temiya (Otaru), soon moved to shunting",,,https://ja.wikipedia.org/wiki/国鉄7150形蒸気機関車,Wikipedia,本形式は終始手宮(小樽)近辺で使用され、早くに入換用となっていたようである。,It was used around Temiya (Otaru) throughout and seems to have become a shunter early on.
-RS-044-010,retired,taken out of use in 1947,,1947,https://ja.wikipedia.org/wiki/国鉄7150形蒸気機関車,Wikipedia,1947年（昭和22年）には再び使用が停止された,In 1947 its use was stopped again.
+RS-044-010,retired,taken out of use in 1947,,1947,https://ja.wikipedia.org/wiki/国鉄7150形蒸気機関車,Wikipedia,1947年(昭和22年)には再び使用が停止された,In 1947 its use was stopped again.
 RS-044-010,survivors_today,1 (Otaru; checked 2026-11-28),,,https://www.mlit.go.jp/tagengo-db/en/R5-00006.html,other site,It is the oldest extant domestic-made steam locomotive in Japan,
 RS-044-011,name,JGR Class 160,,,https://www.meijimura.com/wp/wp-content/uploads/2021/08/donation-sl-over.pdf,museum,「２３号」として新橋～横浜間を走行していた当時の１２号,No. 12 in the days when it ran between Shimbashi and Yokohama as No. 23
 RS-044-011,kind,steam,,,https://www.meijimura.com/wp/wp-content/uploads/2021/08/donation-sl-over.pdf,museum,国内最古の動態保存蒸気機関車です！！,It is the oldest working preserved steam locomotive in Japan!!
@@ -207,15 +210,15 @@ RS-044-011,capacity,water 2.27 m3,m3,,https://ja.wikipedia.org/wiki/国鉄160形
 RS-044-011,capacity,fuel 0.76 t (1909 diagram),t,,https://ja.wikipedia.org/wiki/国鉄160形蒸気機関車,Wikipedia,0.76t(1909年版形式図による),0.76 t (from the 1909 edition of the type diagrams)
 RS-044-011,what_it_pulled,main services between Tokyo and Yokohama after the line opened,,,https://ja.wikipedia.org/wiki/国鉄160形蒸気機関車,Wikipedia,鉄道開業後は、京浜間の主力として使用され、使用成績も良好であった。,"After the railway opened they were the mainstay between Tokyo and Yokohama, and they performed well."
 RS-044-011,retired,No. 12 in October 1957,,1957,https://ja.wikipedia.org/wiki/国鉄160形蒸気機関車,Wikipedia,12は太平洋戦争後まで残り、1957年(昭和32年)10月に廃車された。,No. 12 lasted until after the Pacific War and was withdrawn in October 1957.
-RS-044-011,survivors_today,"1 known here (No. 12, Museum Meiji-mura, kept in working order; undated museum paper, checked 2026-12-25)",,,https://www.meijimura.com/wp/wp-content/uploads/2021/08/donation-sl-over.pdf,museum,国内最古の動態保存蒸気機関車です！！,It is the oldest working preserved steam locomotive in Japan!!
+RS-044-011,survivors_today,"1 known here (No. 12, Museum Meiji-mura, kept in working order; museum paper on a fund opened October 2020, checked 2026-12-25)",,,https://www.meijimura.com/wp/wp-content/uploads/2021/08/donation-sl-over.pdf,museum,国内最古の動態保存蒸気機関車です！！,It is the oldest working preserved steam locomotive in Japan!!
 RS-044-012,name,JGR Class 3900,,,https://en.wikipedia.org/wiki/JGR_Class_3900,Wikipedia,The JGR Class 3900 was a type of 0-6-0,
 RS-044-012,kind,steam,,,https://en.wikipedia.org/wiki/JGR_Class_3900,Wikipedia,steam locomotive used on Japanese Government Railways.,
 RS-044-012,country,Japan,,,https://en.wikipedia.org/wiki/JGR_Class_3900,Wikipedia,steam locomotive used on Japanese Government Railways.,
 RS-044-012,railroad,"Japanese Government Railways, Usui Pass line",,,https://en.wikipedia.org/wiki/JGR_Class_3900,Wikipedia,traversed the Usui Pass on the Shin'etsu Main Line,
 RS-044-012,maker,"Maschinenfabrik Esslingen, Germany",,,https://en.wikipedia.org/wiki/JGR_Class_3900,Wikipedia,Maschinenfabrik Esslingen,
-RS-044-012,first_built,1892,,1892,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1892年(明治25年)および1908年(明治41年)にドイツのエスリンゲン社で計7両が製造された。,Seven in all were built by Esslingen of Germany in 1892 and 1908.
-RS-044-012,last_built,1908,,1908,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1892年(明治25年)および1908年(明治41年)にドイツのエスリンゲン社で計7両が製造された。,Seven in all were built by Esslingen of Germany in 1892 and 1908.
-RS-044-012,number_built,7 (whole class),,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1892年(明治25年)および1908年(明治41年)にドイツのエスリンゲン社で計7両が製造された。,Seven in all were built by Esslingen of Germany in 1892 and 1908.
+RS-044-012,first_built,1892,,1892,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1892年(明治25年)および1908年(明治41年)に,In 1892 (Meiji 25) and 1908 (Meiji 41)
+RS-044-012,last_built,1908,,1908,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1892年(明治25年)および1908年(明治41年)に,In 1892 (Meiji 25) and 1908 (Meiji 41)
+RS-044-012,number_built,7 (whole class),,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,で計7両が製造された。,Seven in all were built.
 RS-044-012,wheel_arrangement,0-6-0T (two rack pinions),,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,0-6-0(C)(ピニオンは2軸),0-6-0 (C) (pinions on two axles)
 RS-044-012,track_gauge,"1,067 mm",mm,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,"1,067mm",
 RS-044-012,length,"9,100 mm",mm,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,"9,100mm",
@@ -228,7 +231,7 @@ RS-044-012,capacity,water 3.48 m3,m3,,https://ja.wikipedia.org/wiki/国鉄3900�
 RS-044-012,capacity,fuel 1.02 t,t,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1.02t,
 RS-044-012,what_it_pulled,passenger and freight trains over the Usui rack section,,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,本形式は同区間を通過する列車に貨客問わずに使用され、その期間は20年に及んだ。,"They were used on trains over this section, freight and passenger alike, for 20 years."
 RS-044-012,known_faults,"crews and passengers suffered from smoke, in the worst cases fatally",,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,乗務員、乗客ともに煤煙に悩まされ続け、最悪の場合は死亡する場合があった。,"Crews and passengers alike went on suffering from smoke, and in the worst cases people died."
-RS-044-012,retired,all by 1922,,1922,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1922年（大正11年）までに全車廃車となった。,All had been withdrawn by 1922.
+RS-044-012,retired,all by 1922,,1922,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,1922年(大正11年)までに全車廃車となった。,All had been withdrawn by 1922.
 RS-044-012,survivors_today,0 (page copy of 2025-04-09),,,https://ja.wikipedia.org/wiki/国鉄3900形蒸気機関車,Wikipedia,全車廃車解体され、保存機はない。,All were withdrawn and broken up; none is preserved.
 RS-044-013,name,Tobu Railway Class B1,,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,東武鉄道B1形,Tobu Railway Class B1
 RS-044-013,kind,steam,,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,英国のべヤーピーコック社から購入した蒸気機関車12両のうちの2両です。,"These are two of the 12 steam locomotives bought from Beyer, Peacock of Britain."
@@ -238,7 +241,7 @@ RS-044-013,maker,"Beyer, Peacock, UK",,,https://www.tobu.co.jp/museum/facilities
 RS-044-013,first_built,1898 (Nos. 5 and 6),,1898,https://www.tobu.co.jp/museum/facilities/area/area01,museum,1898（明治31）年,1898 (Meiji 31)
 RS-044-013,number_built,12 (steam locomotives Tobu bought from this maker),,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,英国のべヤーピーコック社から購入した蒸気機関車12両のうちの2両です。,"These are two of the 12 steam locomotives bought from Beyer, Peacock of Britain."
 RS-044-013,wheel_arrangement,4-4-0,,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,アメリカ式4-4-0,4-4-0 in the American system
-RS-044-013,length,"14,217 mm (overall)",mm,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,14217×2308×3658mm,
+RS-044-013,length,"14,217 mm (body length)",mm,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,14217×2308×3658mm,
 RS-044-013,weight,31.4 t engine and 22.6 t tender (own weight),t,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,機関車31.4t　テンダー車22.6t,"Locomotive 31.4 t, tender 22.6 t"
 RS-044-013,what_it_pulled,"passenger and freight trains at first, later mainly freight",,,https://www.tobu.co.jp/museum/facilities/area/area01,museum,当初、旅客・貨物輸送の両方で活躍していた蒸気機関車は、その後は主に貨物輸送を担い、,"The steam locomotives, at first used for both passenger and freight traffic, later mainly hauled freight."
 RS-044-013,retired,October 1965 (Nos. 5 and 6),,1965,https://www.tobu.co.jp/museum/facilities/area/area01,museum,1965（昭和40）年10月,October 1965
@@ -277,9 +280,10 @@ RS-044-015,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JGR_Class_86
 RS-044-015,length,9.652 m,m,,https://en.wikipedia.org/wiki/JGR_Class_860,Wikipedia,9.652 m (31 ft 8.0 in),
 RS-044-015,pulling_force,"4,890 kgf (single), 3,390 kgf (double)",kgf,,https://en.wikipedia.org/wiki/JGR_Class_860,Wikipedia,"4,890 kgf (48.0 kN; 10,800 lbf) (single), 3,390 kgf (33.2 kN; 7,500 lbf) (double)",
 RS-044-015,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/JGR_Class_860,Wikipedia,Coal,
-RS-044-015,capacity,water 4.5 m3,m3,,https://en.wikipedia.org/wiki/JGR_Class_860,Wikipedia,"4.5 m³ (1,189 US gal)",
+RS-044-015,capacity,water 4.5 m3,m3,,https://en.wikipedia.org/wiki/JGR_Class_860,Wikipedia,4.5 m,
 RS-044-015,known_faults,difficult to handle,,,https://en.wikipedia.org/wiki/JGR_Class_860,Wikipedia,"the locomotive was difficult to handle, so no more of the type were built",
 RS-044-015,retired,"April 1918 (by the state railway, before going to Karafuto)",,1918,https://ja.wikipedia.org/wiki/国鉄860形蒸気機関車,Wikipedia,本車は1918年(大正7年)4月に廃車され,This engine was withdrawn in April 1918.
+RS-044-015,survivors_today,0 (reported broken up; page copy of 2025-04-09),,,https://ja.wikipedia.org/wiki/国鉄860形蒸気機関車,Wikipedia,その際に解体されたとされている。,It is said to have been broken up at that time.
 RS-044-016,name,JNR Class 9600,,,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,The Class 9600 were popularly known as Kyuroku (nine-six),
 RS-044-016,kind,steam,,,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,Steam,
 RS-044-016,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,were extensively used for freight service throughout Japan.,
@@ -300,7 +304,7 @@ RS-044-016,capacity,water 13 m3,m3,,https://en.wikipedia.org/wiki/JNR_Class_9600
 RS-044-016,capacity,coal 6 t,t,,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,6 t (6.6 short tons; 5.9 long tons),
 RS-044-016,what_it_pulled,freight trains throughout Japan,,,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,were extensively used for freight service throughout Japan.,
 RS-044-016,retired,2 March 1976 (end of JNR steam),,1976,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,"until the 2nd of March 1976, when all steam-hauled service on JNR's network has been phased out.",
-RS-044-016,survivors_today,43 (as of April 2024; page copy of 2026-12-21),,2024,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,"As of April 2024, 43 Class 9600 locomotives are preserved at various locations in Japan.",
+RS-044-016,survivors_today,43 (as of April 2024; page copy of 2026-12-21),,2024,https://en.wikipedia.org/wiki/JNR_Class_9600,Wikipedia,43 Class 9600 locomotives are preserved at various locations in Japan.,
 RS-044-017,name,JNR Class 8620,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3073,history society,大正時代の代表的国産 客貨両用機関車 8620形,"Class 8620, the typical home-built mixed-traffic locomotive of the Taisho era"
 RS-044-017,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,日本で最初の量産タイプの旅客用蒸気機関車。,Japan's first mass-produced type of passenger steam locomotive.
 RS-044-017,country,Japan,,,https://www.kyotorailwaymuseum.jp/en/assets/pdf/vehicles.pdf,museum,Japan's first mass-produced steam locomotive for passenger trains.,
@@ -352,23 +356,21 @@ RS-044-020,railroad,Japanese National Railways (JNR) and its government predeces
 RS-044-020,maker,"Kawasaki, Kisha Seizo, Mitsubishi, Hitachi",,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,"Kawasaki Heavy Industries Rolling Stock Company Kisha Seizō, Mitsubishi Heavy Industries Hitachi",
 RS-044-020,first_built,1928,,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,built in Japan from 1928 to 1929.,
 RS-044-020,last_built,1929,,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,built in Japan from 1928 to 1929.,
-RS-044-020,number_built,97 (whole class),,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,All 97 locomotives were retired by 1950.,
+RS-044-020,number_built,97 (whole class),,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,A total of 97 Class C53 locomotives were built.,
 RS-044-020,wheel_arrangement,4-6-2,,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,4-6-2 Pacific,
 RS-044-020,track_gauge,"1,067 mm (3 ft 6 in)",mm,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,"1,067 mm (3 ft 6 in)",
-RS-044-020,weight,115.50 t (printed as total weight),t,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,115.50 t (113.68 long tons; 127.32 short tons),
 RS-044-020,what_it_pulled,passenger trains,,,https://www.kyotorailwaymuseum.jp/en/assets/pdf/vehicles.pdf,museum,The only Japanese made large passenger train steam locomotive with three cylinders.,
 RS-044-020,known_faults,mechanical complexity led to a short service life,,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,their mechanical complexity led to a short service life.,
 RS-044-020,retired,by 1950,,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,All 97 locomotives were retired by 1950.,
-RS-044-020,survivors_today,"1 (No. 45; stored page of 2026-12-21, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,Preserved: 1,
+RS-044-020,survivors_today,"1 (No. 45; stored page of 2026-12-21, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/JNR_Class_C53,Wikipedia,One preserved (C53 45); remainder scrapped,
 RS-044-021,name,JNR Class C11,,,https://www.jreast.co.jp/hachioji/ome-railway-park/gallery/,railway company,C11形,
 RS-044-021,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,1932年から製造されたローカル線や構内入れ換え用として活躍した。,"Built from 1932, it worked on local lines and in yard shunting."
 RS-044-021,country,Japan,,,https://www.jrhokkaido.co.jp/travel/sl/story.html,railway company,C11 171号機は1940年に川崎車輛で製造。,C11 171 was built in 1940 by Kawasaki Sharyo.
-RS-044-021,railroad,"railway depots in Hokkaido, for example Kushiro (No. 171)",,,https://www.jrhokkaido.co.jp/travel/sl/story.html,railway company,釧路機関区所属（標津線で使用・廃車）,Allocated to Kushiro depot (used on the Shibetsu line; withdrawn)
 RS-044-021,maker,Kisha Seizo (No. 1),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-jokikikansha.pdf,history society,1932年 汽車製造会社製,Built by Kisha Seizo in 1932
 RS-044-021,maker,Kawasaki Sharyo (Nos. 171 and 190),,,https://www.jrhokkaido.co.jp/travel/sl/story.html,railway company,C11 171号機は1940年に川崎車輛で製造。,C11 171 was built in 1940 by Kawasaki Sharyo.
 RS-044-021,first_built,1932,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,1932年から製造されたローカル線や構内入れ換え用として活躍した。,"Built from 1932, it worked on local lines and in yard shunting."
 RS-044-021,number_built,381 (class),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-jokikikansha.pdf,history society,381両も製造された,As many as 381 were built
-RS-044-021,wheel_arrangement,2-6-4 tank (Japanese notation 1C2),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-jokikikansha.pdf,history society,軸配置2-6-4のタンク式機関車,Tank locomotive of 2-6-4 wheel arrangement
+RS-044-021,wheel_arrangement,2-6-4 tank (Japanese notation 1C2),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-jokikikansha.pdf,history society,軸配置2-6-4のタンク式,Tank locomotive of 2-6-4 wheel arrangement
 RS-044-021,length,12650 mm (maximum),mm,,https://www.jrhokkaido.co.jp/travel/sl/story.html,railway company,12650,
 RS-044-021,weight,"66.05 t working, 51.69 t empty (No. 190)",t,,https://daitetsu.jp/archives/library/%E8%92%B8%E6%B0%97%E6%A9%9F%E9%96%A2%E8%BB%8Ac11190,railway company,66.05t（空重量51.69t）,66.05 t (empty weight 51.69 t)
 RS-044-021,power,610 PS (kind not stated),PS,,https://www.jrhokkaido.co.jp/travel/sl/story.html,railway company,610,
@@ -376,6 +378,7 @@ RS-044-021,capacity,water 8.5 m3 (page misprints the unit as square metres),m3,,
 RS-044-021,capacity,coal 3.0 t,t,,https://www.jrhokkaido.co.jp/travel/sl/story.html,railway company,3.0,
 RS-044-021,fuel_or_current,coal,,,https://www.jrhokkaido.co.jp/travel/sl/story.html,railway company,釧路～標茶間往復96.2㎞―約1.5tの石炭をくべつづけなくてはならない,For the 96.2 km round trip between Kushiro and Shibecha about 1.5 t of coal must be shovelled in
 RS-044-021,what_it_pulled,suburban and local short-distance trains,,,https://www.jreast.co.jp/hachioji/ome-railway-park/gallery/,railway company,都市近郊やローカル線で幅広く活躍した、近距離用の標準型タンク式SL。,"A standard tank steam locomotive for short distances, widely used around cities and on local lines."
+RS-044-021,railroad,"Railway Ministry of Japan (鉄道省), predecessor of JNR",,,https://ja.wikipedia.org/wiki/国鉄C11形蒸気機関車,Wikipedia,日本国有鉄道(国鉄)の前身である鉄道省が1932年(昭和7年)に設計した過熱式のタンク式蒸気機関車,"a superheated tank steam locomotive designed in 1932 by the Railway Ministry, predecessor of JNR"
 RS-044-022,name,JNR Class C56,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3083,history society,C56 160,
 RS-044-022,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,1935年から製造された小型の蒸気機関車で、旅客・貨物用で活躍した。,"A small steam locomotive built from 1935, used for passenger and freight work."
 RS-044-022,country,Japan,,,https://daitetsu.jp/archives/library/c56135,railway company,1938年に製造され、九州や中国地方を中心に活躍しておりました。,"Built in 1938, it worked mainly in the Kyushu and Chugoku regions."
@@ -388,6 +391,8 @@ RS-044-022,length,14.3 m,m,,https://daitetsu.jp/archives/library/c56135,railway 
 RS-044-022,weight,"31.76 t (engine, empty)",t,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3083,history society,31.76t,
 RS-044-022,weight,"47.2 t (No. 135, empty, operator's figure)",t,,https://daitetsu.jp/archives/library/c56135,railway company,47.2t (空重量),47.2 t (empty weight)
 RS-044-022,what_it_pulled,passenger and freight trains,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,1935年から製造された小型の蒸気機関車で、旅客・貨物用で活躍した。,"A small steam locomotive built from 1935, used for passenger and freight work."
+RS-044-022,railroad,"Railway Ministry of Japan (鉄道省), predecessor of JNR",,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3083,history society,国鉄の前身である鉄道省が製造した小型軽量テンダ式蒸気機関車である。,"A small, light tender steam locomotive built by the Railway Ministry, predecessor of JNR."
+RS-044-022,number_built,160 (text of the same page),,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3083,history society,製造された160両のうち半数以上の90両,"90, more than half, of the 160 built"
 RS-044-023,name,JNR Class C58,,,https://www.chichibu-railway.co.jp/slpaleo/about.html,railway company,C58（シゴハチ）形,Class C58 (Shigohachi)
 RS-044-023,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,1938年から製造され、ローカル線の旅客・貨物用として活躍した。,"Built from 1938, it worked passenger and freight trains on local lines."
 RS-044-023,country,Japan,,,https://www.city.kitami.lg.jp/detail.php?content=9558,other site,北見地方には昭和１３年に３両配置されたのをはじめとして、多い時期には１０両以上が石北線、池北線、釧網線で活躍していました。,"In the Kitami area three were allocated in 1938 and at the busiest time over ten worked the Sekihoku, Chihoku and Senmo lines."
@@ -410,7 +415,7 @@ RS-044-024,name,JNR Class D52,,,https://en.wikipedia.org/wiki/JNR_Class_D52,Wiki
 RS-044-024,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,日本最大の貨物用蒸気機関車で、戦時中の石炭輸送に活躍した。,"Japan's largest freight steam locomotive, which carried coal traffic during the war."
 RS-044-024,country,Japan,,,https://www.kyotorailwaymuseum.jp/en/assets/pdf/vehicles.pdf,museum,"Japan's biggest freight train steam locomotives, D52s were used to transport coal during the war.",
 RS-044-024,railroad,Japanese National Railways (JNR) and its government predecessors,,,https://en.wikipedia.org/wiki/JNR_Class_D52,Wikipedia,JNR Class D52,
-RS-044-024,maker,"JNR works, Kisha Seizo, Nippon Sharyo, Kawasaki, Hitachi, Mitsubishi",,,https://en.wikipedia.org/wiki/JNR_Class_D52,Wikipedia,"Kisha Seizo, Nippon Sharyo Kawasaki Heavy Industries Rolling Stock Company, Hitachi, Mitsubishi Heavy Industries",
+RS-044-024,maker,"Kisha Seizo, Nippon Sharyo, Kawasaki, Hitachi, Mitsubishi",,,https://en.wikipedia.org/wiki/JNR_Class_D52,Wikipedia,"Kisha Seizo, Nippon Sharyo Kawasaki Heavy Industries Rolling Stock Company, Hitachi, Mitsubishi Heavy Industries",
 RS-044-024,first_built,1943,,,https://www.pref.kanagawa.jp/docs/m2g/cnt/f533448/ekimemo-d52.html,other site,昭和18年（1943年）から昭和21年（1946年）にかけて総勢285両が製造された貨物用蒸気機関車です。,A freight steam locomotive of which 285 in all were built from 1943 to 1946.
 RS-044-024,last_built,1946,,,https://www.pref.kanagawa.jp/docs/m2g/cnt/f533448/ekimemo-d52.html,other site,昭和18年（1943年）から昭和21年（1946年）にかけて総勢285両が製造された貨物用蒸気機関車です。,A freight steam locomotive of which 285 in all were built from 1943 to 1946.
 RS-044-024,number_built,285 (whole class),,,https://www.pref.kanagawa.jp/docs/m2g/cnt/f533448/ekimemo-d52.html,other site,昭和18年（1943年）から昭和21年（1946年）にかけて総勢285両が製造された貨物用蒸気機関車です。,A freight steam locomotive of which 285 in all were built from 1943 to 1946.
@@ -423,6 +428,7 @@ RS-044-024,what_it_pulled,"wartime coal traffic, mainly on the Tokaido and Sanyo
 RS-044-024,what_it_pulled,mainly on the Tokaido and Sanyo main lines,,,https://www.pref.kanagawa.jp/docs/m2g/cnt/f533448/ekimemo-d52.html,other site,おもに東海道・山陽本線で運用されました。,It was mainly used on the Tokaido and Sanyo main lines.
 RS-044-024,retired,24 December 1972,,,https://en.wikipedia.org/wiki/JNR_Class_D52,Wikipedia,24 December 1972,
 RS-044-024,survivors_today,"six preserved, but the same page says D52 1 was scrapped in March 2026 (stored page of 2026-12-21, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/JNR_Class_D52,Wikipedia,D52 1 was scrapped in early March 2026 due to severe corrosion.,
+RS-044-024,survivors_today,six preserved,,,https://en.wikipedia.org/wiki/JNR_Class_D52,Wikipedia,"However, six locomotives have been preserved.",
 RS-044-025,name,JNR Class C59,,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,JNR Class C59,
 RS-044-025,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,大型の旅客用蒸気機関車で、本機は東海道本線や山陽本線で活躍した。,A large passenger steam locomotive; this engine worked on the Tokaido and Sanyo main lines.
 RS-044-025,country,Japan,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,大型の旅客用蒸気機関車で、本機は東海道本線や山陽本線で活躍した。,A large passenger steam locomotive; this engine worked on the Tokaido and Sanyo main lines.
@@ -438,13 +444,15 @@ RS-044-025,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/JNR_C
 RS-044-025,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,Coal,
 RS-044-025,capacity,water 25 m3,m3,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,"6,604 US gal",
 RS-044-025,capacity,coal 10 t,t,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,10 t (9.8 long tons; 11 short tons),
-RS-044-025,what_it_pulled,passenger trains on the Tokaido and Sanyo main lines (No. 164),,,https://www.kyotorailwaymuseum.jp/en/assets/pdf/vehicles.pdf,museum,This one was in service on the Tokaido and Sanyo mainlines.,
+RS-044-025,what_it_pulled,passenger trains on the Tokaido and Sanyo main lines (No. 164),,,https://www.kyotorailwaymuseum.jp/en/assets/pdf/vehicles.pdf,museum,"The C59 was a large steam locomotive for passenger trains, and this one was in service on the Tokaido and Sanyo mainlines.",
 RS-044-025,retired,1970,,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,"In 1970, the locomotives were retired.",
 RS-044-025,survivors_today,"3 (Nos. 1, 161 and 164; stored page of 2026-12-21, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,"Three (C59 1, C59 161, and C59 164) preserved; remainder scrapped",
+RS-044-025,wheel_arrangement,4-6-2,,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,a type of 4-6-2 steam locomotive designed by Hideo Shima,
+RS-044-025,designer,Hideo Shima,,,https://en.wikipedia.org/wiki/JNR_Class_C59,Wikipedia,a type of 4-6-2 steam locomotive designed by Hideo Shima,
 RS-044-026,name,JNR Class C61,,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,Ｃ６１,
 RS-044-026,kind,steam,,,https://www.kyotorailwaymuseum.jp/enjoying/watching/vehicle/roundhouse-platform/,museum,自動給炭装置が初めて採用された大型の旅客用蒸気機関車。,"A large passenger steam locomotive, the first to be given an automatic stoker."
-RS-044-026,country,Japan,,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,１９７３年 ８月 廃 車,Withdrawn August 1973
-RS-044-026,maker,"Mitsubishi Heavy Industries (No. 2 and, as a rebuild, No. 20)",,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,１９４９年 ７月 三菱重工改造,"July 1949, rebuilt by Mitsubishi Heavy Industries"
+RS-044-026,country,Japan,,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,１９７１年 ９月 宮崎機関区,"September 1971, Miyazaki engine depot"
+RS-044-026,maker,"Mitsubishi Heavy Industries (No. 20, a rebuild)",,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,１９４９年 ７月 三菱重工改造,"July 1949, rebuilt by Mitsubishi Heavy Industries"
 RS-044-026,first_built,1947,,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,１９４７年（昭和２２年）から１９４９年（昭和２４年）にかけて３３両が製造されました。,33 were built from 1947 to 1949.
 RS-044-026,last_built,1949,,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,１９４７年（昭和２２年）から１９４９年（昭和２４年）にかけて３３両が製造されました。,33 were built from 1947 to 1949.
 RS-044-026,number_built,33 (whole class),,,https://www.jreast.co.jp/press/2009/20091207.pdf,railway company,１９４７年（昭和２２年）から１９４９年（昭和２４年）にかけて３３両が製造されました。,33 were built from 1947 to 1949.
@@ -468,6 +476,8 @@ RS-044-027,top_speed,maximum: 45 km/h,km/h,,https://en.wikipedia.org/wiki/JNR_Cl
 RS-044-027,what_it_pulled,yard shunting,,,https://www.kyotorailwaymuseum.jp/en/assets/pdf/vehicles.pdf,museum,"A small steam locomotive designed during the war years, it was used for shunting on station premises.",
 RS-044-027,retired,1972,,,https://en.wikipedia.org/wiki/JNR_Class_B20,Wikipedia,1972,
 RS-044-027,survivors_today,"2 (stored page of 2026-12-21, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/JNR_Class_B20,Wikipedia,"Two preserved, remainder scrapped",
+RS-044-027,first_built,1944 (Wikipedia),,,https://en.wikipedia.org/wiki/JNR_Class_B20,Wikipedia,built for the Japanese Government Railways during the period 1944–47.,
+RS-044-027,last_built,1947 (Wikipedia),,,https://en.wikipedia.org/wiki/JNR_Class_B20,Wikipedia,built for the Japanese Government Railways during the period 1944–47.,
 RS-044-028,name,JNR Class E10,,,https://www.jreast.co.jp/hachioji/ome-railway-park/gallery/,railway company,E10形,
 RS-044-028,kind,steam,,,https://www.jreast.co.jp/hachioji/ome-railway-park/gallery/,railway company,国鉄が最後に新造した、国内最大のタンク式SL。,"The last steam locomotive newly built by JNR, and the largest tank type in the country."
 RS-044-028,country,Japan,,,https://www.jreast.co.jp/hachioji/ome-railway-park/gallery/,railway company,国鉄が最後に新造した、国内最大のタンク式SL。,"The last steam locomotive newly built by JNR, and the largest tank type in the country."
@@ -490,6 +500,11 @@ RS-044-029,length,11.350 m (No. 66),m,,https://www.moka-railway.co.jp/slmoka-int
 RS-044-029,weight,"50.05 t (No. 66, working order)",t,,https://www.moka-railway.co.jp/slmoka-intro/,railway company,50.05t(運転整備時),50.05 t (working order)
 RS-044-029,power,505 PS (maximum at the driving wheels),PS,,https://www.moka-railway.co.jp/slmoka-intro/,railway company,505ps,
 RS-044-029,top_speed,maximum: 75 km/h,km/h,,https://www.moka-railway.co.jp/slmoka-intro/,railway company,75km/h,
+RS-044-029,railroad,"Railway Ministry of Japan (鉄道省), predecessor of JNR",,,https://ja.wikipedia.org/wiki/国鉄C12形蒸気機関車,Wikipedia,日本国有鉄道(国鉄)の前身である鉄道省が製造した、過熱式のタンク式蒸気機関車,"a superheated tank steam locomotive built by the Railway Ministry, predecessor of JNR"
+RS-044-029,number_built,282 (for the national railway),,,https://en.wikipedia.org/wiki/JNR_Class_C12,Wikipedia,282,
+RS-044-029,wheel_arrangement,2-6-2T,,,https://en.wikipedia.org/wiki/JNR_Class_C12,Wikipedia,2-6-2T,
+RS-044-029,last_built,1947,,,https://en.wikipedia.org/wiki/JNR_Class_C12,Wikipedia,1932–1947,
+RS-044-029,maker,"Nippon Sharyo (110), Kawasaki (56), Hitachi (55), Kisha Seizo (44), Mitsubishi (17)",,,https://en.wikipedia.org/wiki/JNR_Class_C12,Wikipedia,Nippon Sharyo (110); Kawasaki (56); Kisha Seizō (44); Mitsubishi (17); Hitachi (55);,
 RS-044-030,name,JNR Class C50,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,C50形,
 RS-044-030,kind,steam,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,1C形テンダ機関車,1C (2-6-0) tender locomotive
 RS-044-030,country,Japan,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,三菱、汽車、川車、日車、日立,"Mitsubishi, Kisha, Kawasaki Sharyo, Nippon Sharyo, Hitachi (all Japanese makers)"
@@ -502,11 +517,11 @@ RS-044-030,weight,"53 t (engine, empty)",t,,https://www.tetsushako.or.jp/cgi-bin
 RS-044-030,known_faults,feedwater heater worked badly,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,給水加熱器も不調で,The feedwater heater also worked badly
 RS-044-030,known_faults,frequent derailments,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,脱線も多かった,Derailments were also frequent
 RS-044-030,known_faults,poorer on curves,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,曲線通過性能はその分低下した,Its ability to take curves fell by that much
-RS-044-030,crew_opinion,"not well liked by crews (industry association article, no crew member named)",,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,乗務員には評判が良くなかった,It did not have a good reputation among crews
+RS-044-030,railroad,"Railway Ministry of Japan (鉄道省), predecessor of JNR",,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,国鉄の前身である鉄道省が製造した旅客列車牽引用のテンダ式蒸気機関車である。,"A tender steam locomotive for hauling passenger trains, built by the Railway Ministry, predecessor of JNR."
+RS-044-030,what_it_pulled,passenger trains,,,https://www.tetsushako.or.jp/cgi-bin/museum/list_info.cgi?n=3079,history society,国鉄の前身である鉄道省が製造した旅客列車牽引用のテンダ式蒸気機関車である。,"A tender steam locomotive for hauling passenger trains, built by the Railway Ministry, predecessor of JNR."
 RS-044-031,name,"Amemiya forest railway locomotive (No. 21, ex No. 19)",,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,雨宮１９号及び２０号は、昭和３年９月に、,"Amemiya Nos. 19 and 20, in September 1928"
-RS-044-031,kind,steam,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-jokikikansha.pdf,history society,動態保存運転,Preserved in working order (listed among steam locomotives)
+RS-044-031,kind,steam,,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,蒸気機関車は昭和３３年１２月末日をもって,"the steam locomotives, as of the last day of December 1958"
 RS-044-031,country,Japan,,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,国産の雨宮号（10ｔ車）３台を導入,Introduced three home-built Amemiya engines (10 t type)
-RS-044-031,railroad,"Government forest railway at Maruseppu, Hokkaido",,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,北海道内に導入された雨宮号はこの３台となった,These three were the Amemiya engines introduced into Hokkaido
 RS-044-031,maker,"Amemiya Works, Tokyo",,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,雨宮製作所,
 RS-044-031,first_built,1928,,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,雨宮１９号及び２０号は、昭和３年９月に、,"Amemiya Nos. 19 and 20, in September 1928"
 RS-044-031,number_built,3 (those that came to Hokkaido),,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,北海道内に導入された雨宮号はこの３台となった,These three were the Amemiya engines introduced into Hokkaido
@@ -514,8 +529,10 @@ RS-044-031,track_gauge,762 mm,mm,,https://www.engaru.jp/common/img/content/conte
 RS-044-031,weight,10 t class,t,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,国産の雨宮号（10ｔ車）３台を導入,Introduced three home-built Amemiya engines (10 t type)
 RS-044-031,fuel_or_current,"firewood, changed to coal during the war",,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,薪を使用していたが、戦時中に石炭に入れ替わった,"It burned firewood, but this was changed to coal during the war"
 RS-044-031,what_it_pulled,"timber, from 1929",,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,雨宮号が木材の輸送を開始したのは昭和４年で,The Amemiya engines began hauling timber in 1929
-RS-044-031,retired,end of March 1957,,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,機関車は昭和３２年３月末をもって廃車され,The locomotives were withdrawn at the end of March 1957
+RS-044-031,retired,No. 21 was to be withdrawn at the end of March 1957,,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,機関車は昭和３２年３月末をもって廃車され,The locomotives were withdrawn at the end of March 1957
 RS-044-031,survivors_today,"No. 21, running at Maruseppu Ikoi no Mori park since 1 May 1982 (town document, checked 2026-12-25)",,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,昭和５７年５月１日から森林公園いこいの森で運行されている,It has run at the Ikoi no Mori forest park since 1 May 1982
+RS-044-031,railroad,"Murii (武利意) forest railway at Maruseppu, Hokkaido",,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,昭和３年に丸瀬布の武利意（ムリイ）森林鉄道(林鉄)が初めて国産の雨宮号（10ｔ車）３台を導入,In 1928 the Murii forest railway at Maruseppu brought in three home-built Amemiya engines (10-ton class) for the first time
+RS-044-031,retired,steam ended on the line at the end of December 1958,,,https://www.engaru.jp/common/img/content/content_20200207_115217.pdf,other site,蒸気機関車は昭和３３年１２月末日をもって,"the steam locomotives, as of the last day of December 1958"
 RS-044-032,name,Imperial Japanese Army railway regiment Class K2,,,https://trafficnews.jp/post/94056,magazine,K2形134号は西武鉄道で使用されます。,K2 No. 134 was used by Seibu Railway.
 RS-044-032,kind,steam,,,https://www.city.narashino.lg.jp/citypromotion/shizen/walk/ekikaramap/ekimap_4.html,other site,陸軍鉄道第二連隊が使用していたK2形蒸気機関車134号が設置されています,"K2 steam locomotive No. 134, used by the Army's 2nd Railway Regiment, is installed here"
 RS-044-032,country,Japan,,,https://trafficnews.jp/post/94056,magazine,初期製作の10両以外は満州に送られず、国内で使用されました,"Apart from the first 10, they were not sent to Manchuria and were used at home"

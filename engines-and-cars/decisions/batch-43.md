@@ -1,0 +1,143 @@
+
+## Checking (2026-12-24 23:09 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-43-check.csv. No record was removed.
+
+## Calls and gaps by record
+
+- RS-043-001: Museum prints the designer's name as Gustav Brylinga; Railway Reports 202 names Gustaw Bryling as co-designer.
+- RS-043-001: Water and coal are printed with a second figure in brackets; both kept.
+- RS-043-001: searched, none found: front, three-quarter, cab, drawing
+- RS-043-002: Number built disagrees: 232 (Stacja Muzeum) against 242 (Wolsztyn catalogue); both kept.
+- RS-043-002: The Wolsztyn figures come from the depot's 2023 catalogue and describe the listed type; power is given without saying how it was measured.
+- RS-043-002: The Wolsztyn catalogue says 'Jest to najcięższy parowóz zbudowany w Polsce'; not used as a row value.
+- RS-043-002: searched, none found: front, cab, drawing
+- RS-043-003: Number built disagrees: 116 against 115; both kept.
+- RS-043-003: The museum engine was struck off in October 1993, while the regional site says the last ended service in the winter of 1992.
+- RS-043-003: Steam still runs from Wolsztyn, so 'retired' covers regular class service only.
+- RS-043-003: The Wolsztyn figures come from the depot's 2023 catalogue and describe the listed type; power is given without saying how it was measured.
+- RS-043-003: searched, none found: side, front, cab, drawing
+- RS-043-004: Museum page dates Pu29-3 to 1931 and the design work to 1929; no first-built year for the class is given, so first_built is empty.
+- RS-043-004: The museum spells the professor's name Xsiężopolskiego; Railway Reports 202 gives Xiężopolski.
+- RS-043-004: searched, none found: side, front, cab, drawing
+- RS-043-005: No source opened gives a grand total with exports; the PKP inventory figure of 191 in Zakrzewski (2016) matches 91 + 100.
+- RS-043-005: The Wolsztyn figures come from the depot's 2023 catalogue and describe the listed type; power is given without saying how it was measured.
+- RS-043-005: searched, none found: front, cab, drawing
+- RS-043-005 (pictures): P02 carries a printed "© Andrzej Majka" mark that does not match the credited uploader name (Akjam-Sen), so the rights are not clear.
+- RS-043-006: Two lengths and two water capacities are printed for engines with different tenders; both kept.
+- RS-043-006: Development from the Pt31 is stated in the museum's 2022 Pt31 notice (Kolej na cyfryzacje, komunikat 1).
+- RS-043-006: The Wolsztyn figures come from the depot's 2023 catalogue and describe the listed type; power is given without saying how it was measured.
+- RS-043-006: searched, none found: side, front, cab, drawing
+- RS-043-007: Number in service by war's outbreak disagrees: 98 (Wikipedia) against 100 (Railway Reports 202, 2024); left out of the row.
+- RS-043-007: Wikipedia also lists 32 m³ of water; the cell text could not be copied exactly, so it is left out.
+- RS-043-007: Wikipedia used for measurements because no museum page for Pt31 with figures was found.
+- RS-043-007: Stored copy of the page was read; survivor statement dated to the retrieval date.
+- RS-043-007: searched, none found: side, three-quarter, cab, drawing
+- RS-043-008: Lengths disagree (23 820 mm against 24.843 m); both kept. They may use different tenders or measuring points; no source explains it.
+- RS-043-008: Pm36-2 was used on special and tourist trains after preservation; 'retired' is its last scheduled PKP run.
+- RS-043-008: The streamlined casing of Pm36-1 won a gold medal at the 1937 Paris exhibition (Railway Reports 202).
+- RS-043-008: Stored copy of the page was read; survivor statement dated to the retrieval date.
+- RS-043-008: The Wolsztyn figures come from the depot's 2023 catalogue and describe the listed type; power is given without saying how it was measured.
+- RS-043-008: searched, none found: side, front, cab, drawing
+- RS-043-009: Three different lengths are printed; all kept.
+- RS-043-009: Wikipedia used for numbers and dates because the Wolsztyn catalogue does not give class totals.
+- RS-043-009: Stored copy of the page was read; survivor statement dated to the retrieval date.
+- RS-043-009: The Wolsztyn figures come from the depot's 2023 catalogue and describe the listed type; power is given without saying how it was measured.
+- RS-043-009: searched, none found: side, front, cab, drawing
+- RS-043-010: The 12550 mm length is far shorter than engine plus tender of similar types, so it is read as the engine alone; the source does not say so.
+- RS-043-010: Wikipedia (German) used for totals and dates because no better page with them was found; stored copy of 2025-04-09.
+- RS-043-010: Railway Reports 202 names Bryling as designer but no verbatim quote was taken, so designer is empty.
+- RS-043-010: The Wolsztyn figures come from the depot's 2023 catalogue and describe the listed type; power is given without saying how it was measured.
+- RS-043-010: searched, none found: front, three-quarter, cab, drawing
+- RS-043-011: The museum says design work began in 1946, the design was approved in 1948, and the second engine for PKP was made in 1950; no first-built year is stated, so first_built is empty.
+- RS-043-011: No citable page with length, weight or wheel arrangement was found; fields left empty.
+- RS-043-011: Checked: 'they' in the displacement quote are the Romanian 450 KM diesels named three sentences earlier in the article.
+- RS-043-011: 'numerous' not tagged: sources allow close to 120 but the PKP order was 93.
+- RS-043-011: searched, none found: side, front, drawing
+- RS-043-012: Number built and weight disagree between sources; both kept.
+- RS-043-012: The Avon Valley Railway page dates 4015 to 1947 and the trust to 1954-1957; not used.
+- RS-043-012: The trust does not say which gallon is meant; imperial assumed for the conversion because it is a British railway page.
+- RS-043-012: searched, none found: front, three-quarter, cab, drawing
+- RS-043-013: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-013: searched, none found: front, cab, drawing
+- RS-043-014: Sources disagree on the total: 60 on the class page, 63 on the list page; both kept.
+- RS-043-014: Only Wikipedia found open; its cited book sources (Czére and Vaszkó 1985; Pottyondy 1914) are not online here.
+- RS-043-014: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-014: searched, none found: side, front, cab, drawing
+- RS-043-014 (pictures): Two more 1914 pictures on Commons are credited to an unknown military photographer with a public-domain tag; rights not shown, not listed.
+- RS-043-015: The article figure captions print lengths without labels (7375 for type 709, 7465 for type 7015), so length was left empty.
+- RS-043-015: The article gives 35 km/h only for the later type 7015, so top speed was left empty.
+- RS-043-015: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-015: searched, none found: side, front, three-quarter, cab, drawing
+- RS-043-015 (pictures): The Commons category MÁV 490 holds newer electric engines with the same number; no picture of the steam class was found.
+- RS-043-016: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-016: searched, none found: side, front, cab, drawing
+- RS-043-017: A museum postcard caption says one of the type was made in 1913, which fits the 1911-1914 range.
+- RS-043-017: The museum yearbook says 301,016 was regarded as the most famous and finest-looking MÁV express engine; that is the yearbook's opinion.
+- RS-043-017: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-017: searched, none found: side, front, cab, drawing
+- RS-043-017 (pictures): The record names 301.006; the pictures show 301.016, given in the captions.
+- RS-043-018: The railroad quote comes from the same yearbook page but its sentence is about class 301; the checker may prefer another MÁV quote.
+- RS-043-018: "Largest" is the yearbook's own word.
+- RS-043-018: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-018: searched, none found: side, front, cab, drawing
+- RS-043-019: Source is a publisher's free sample of a printed book on locomotives (Svět lokomotiv); author and year are not shown in the sample.
+- RS-043-019: The type name suggests 760 mm gauge and 90 hp, but neither is stated, so those fields are empty.
+- RS-043-019: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-019: searched, none found: side, front, three-quarter, cab, drawing
+- RS-043-019 (pictures): No picture of this type found on Commons.
+- RS-043-020: Few open sources with figures were found; dimensions left empty.
+- RS-043-020: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-020: The open-air museum page says the class was popular on local railways "from the turning of the century till 1959"; the 1907 start is from the Wikipedia list.
+- RS-043-020: searched, none found: side, front, cab, drawing
+- RS-043-020 (pictures): P02 has a bare public-domain tag; the release by the photographer was not confirmed on the page.
+- RS-043-021: The book sample says deliveries began in 1922; the railway magazine says the first four were made in 1921. The magazine's date is used.
+- RS-043-021: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-021: searched, none found: side, front, cab, drawing
+- RS-043-021 (pictures): A redrawn diagram on Commons (ČSD Class 423.0.png) copies a book drawing; rights not clear, not listed.
+- RS-043-022: Source is a publisher's free sample of a printed book; author and year not shown.
+- RS-043-022: The book says the class did very well in service ("V provozu se velmi osvědčila.").
+- RS-043-022: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-022: The railroad quote is from an operator magazine article on class 423.0; the sentence before it names ČSD as the buyer of the series.
+- RS-043-022: searched, none found: side, front, cab, drawing
+- RS-043-023: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-023: The magazine calls the two prototypes "nových tendrovek řady 446.0" (new tank engines of class 446.0), hence the tank tag.
+- RS-043-023: searched, none found: side, front, three-quarter, cab, drawing
+- RS-043-023 (pictures): The Commons search found no picture of this class.
+- RS-043-024: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-024: searched, none found: front, cab, drawing
+- RS-043-025: "Last type" and "only two" are the museum's words.
+- RS-043-025: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-025: searched, none found: side, front, cab, drawing
+- RS-043-026: German Wikipedia says 172 were ordered and 25 (Nos. 1148-1172) went to North Korea, and gives 1947-1951 in its table; the operator's magazine gives 1947-1950, which is used.
+- RS-043-026: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-026: searched, none found: side, front, cab, drawing
+- RS-043-027: Wikipedia prints the service weight as "1,287 tonnes", an obvious misprint, so weight was left empty.
+- RS-043-027: The operator's magazine notes a large headlamp reflector on the smokebox door as the mark of the class.
+- RS-043-027: The thesis lead says 38 were first delivered as class 476.1.
+- RS-043-027: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-027: searched, none found: front, three-quarter, cab, drawing
+- RS-043-028: "First postwar express locomotive" is the magazine's wording.
+- RS-043-028: The newspaper E15 gives 1945-1947 for the 498.0; the operator's magazine dates are used.
+- RS-043-028: ČT24 says two of the 40 survive, but names only the class; only 498.022 is named by the sources opened.
+- RS-043-028: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-028: searched, none found: side, three-quarter, cab, drawing
+- RS-043-029: Build dates differ: the operator's magazine says 15 made in 1954, German Wikipedia says delivered 1952-1954, Wikipedia's museum list dates 498.112 to 1955. All noted.
+- RS-043-029: German Wikipedia also mentions the remains of 498.112 at Louny.
+- RS-043-029: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-029: searched, none found: side, front, cab, drawing
+- RS-043-030: ČT24 dates Škoda's start on the 387.0 to 1925; two other sources say 1926, which is used.
+- RS-043-030: Wikipedia repeats a dispatcher's claim that the class could reach 150 km/h; left out as unsupported.
+- RS-043-030: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-030: searched, none found: side, front, cab, drawing
+- RS-043-031: The trade magazine's fault sentence is about the engines of 1924 onward and it does not print a class number beside it.
+- RS-043-031: The trade magazine says the first postwar engine, 534.0301, was shown on 22 December 1945.
+- RS-043-031: Number built was not found in an open source.
+- RS-043-031: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-031: The kind quote is the title of the article that covers the class.
+- RS-043-031: searched, none found: side, front, cab, drawing
+- RS-043-032: The operator's magazine says the first finished engine passed its factory test only on 6 March 1952; ČT24 gives 1951 as the start of production.
+- RS-043-032: The magazine also says the class holds the absolute record for hauling a coal train, over 8,000 t; no full literal sentence was captured, so it is only noted here.
+- RS-043-032: The nickname Štokr comes from the mechanical stoker.
+- RS-043-032: Hungarian- and Czech-language Wikipedia pages could not be opened (fetch tool: url_not_found), so they were not used.
+- RS-043-032: searched, none found: side, three-quarter, cab, drawing
