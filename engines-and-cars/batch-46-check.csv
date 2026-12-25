@@ -130,3 +130,8 @@ RS-046-030,length,"25,000 mm (middle cars), 27,350 mm (end cars); middle car 25,
 RS-046-030,top_speed fact value,"service: 285 km/h (Tokaido), 300 km/h (San'yo)",service: 300 km/h on the San'yo,value matched to its quote
 RS-046-030,top_speed,"service: 285 km/h (Tokaido), 300 km/h (San'yo); service: 285 km/h on the Tokaido",service: 300 km/h on the San'yo; service: 285 km/h on the Tokaido,repeat removed
 RS-046-018,weight,44 t average per car,,"Removed: the figure was read only from scanned text, not the page image"
+RS-046-009-P01,view,three-quarter,left side,Picture looks square on to the side with the nose at the left
+RS-046-011-P02,how_confirmed,File name says Type 5000 Aogaeru cab; the car number is not visible.,"Caption on the page says cab of Tokyu series 5000 No. 5001 (Aogaeru), the car in P01; no number visible in the picture.",Page caption names the car
+RS-046-023-P01,how_confirmed,File name says EV-E301; no number readable; two-car train with green front as expected for the type in the record.,Page caption says EV-E301 between Taki and Karasuyama; ACCUM is on the front; no number readable.,Stronger tie seen in picture and caption
+RS-046-022-P02,description,W7 train at Kanazawa station,W7 set W9 at Kanazawa station,Page caption gives the set
+RS-046-027-P01,description,GSE train coming out of a tunnel near Haruhino,"GSE set 70051 near Haruhino, with a tunnel behind it",Page caption gives the set

@@ -1,0 +1,141 @@
+
+## Checking (2026-12-25 00:35 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-46-check.csv. No record was removed.
+- RS-046-015 has no usable picture. RS-046-018: the 44 t weight was removed because only scanned text showed it.
+
+## Calls and gaps by record
+
+- RS-046-001: Sources disagree on top speed: the May 1964 Hitachi article prints a planned maximum operating speed of 200 km/h; the JR Central museum says 210 km/h. Both kept.
+- RS-046-001: Car length: 25,150 mm is the end car (museum); 25,000 mm is the general figure in the 1964 article.
+- RS-046-001: The 3,216 total is from Wikipedia, which itself carries a clarification tag on the count.
+- RS-046-001: Maker facts: each name is one entry of the maker list on the cited page.
+- RS-046-001: searched, none found: front, cab, drawing
+- RS-046-002: Other makers may have built cars; only the Hitachi cars are sourced here.
+- RS-046-002: The museum prints heights of 3,918 mm (KuHa 86-1) and 4,124 mm (MoHa 80-1) and a width of 2,860 mm for both.
+- RS-046-002: searched, none found: front, cab, drawing
+- RS-046-003: The museum says the type appeared in 1964 (car KuHa 103-1, Nippon Sharyo); Wikipedia gives construction from 1963. Both stand: building and appearance are different events.
+- RS-046-003: The Wikipedia page dates the 63-car figure to 2024 in the text and 2019 in its fact box.
+- RS-046-003: searched, none found: cab, interior, drawing
+- RS-046-004: 151 and 181 series are kept as one record because the 181 series grew out of the 151 series and car KuHa 26001 became KuHa 181-1.
+- RS-046-004: JR East gives 1958 for its KuHa 181 car, matching the start of the type.
+- RS-046-004: The retirement date is for one car, not the whole type.
+- RS-046-004: searched, none found: front, cab, drawing
+- RS-046-004 (pictures): Both pictures show a 181 car; no 151-numbered car was searched out separately.
+- RS-046-005: Filed as multiple unit because the cars ran as fixed limited express sets.
+- RS-046-005: Total number built left out: no opened source gives one figure for the whole series.
+- RS-046-005: Kyoto Railway Museum car: height 3,910 mm, width 2,903 mm as printed.
+- RS-046-005: searched, none found: front, cab, drawing
+- RS-046-005 (pictures): No picture of the KiHa 82 end car listed; its different front is not described here.
+- RS-046-006: The 489 series is recorded on its own, not merged with the closely related 485 series.
+- RS-046-006: Built 1971 (JR West) and introduced March 1972 (Wikipedia) are different events; JR West says KuHa 489-1 was used provisionally on other trains at the start.
+- RS-046-006: Number built left out: not printed on any page opened.
+- RS-046-006: searched, none found: front, cab, drawing
+- RS-046-007: 581 and 583 series share one record because the sources count them together.
+- RS-046-007: Museum car: height 4,240 mm and width 2,950 mm as printed.
+- RS-046-007: searched, none found: front, cab, drawing
+- RS-046-008: Sources disagree on top speed: 230 km/h operating speed in the 1986 Hitachi article, 220 km/h (230 km/h for V sets) on Wikipedia. Both kept.
+- RS-046-008: Hitachi article: formation is 12 motor cars and 4 trailers, with the two end cars and two double-deck cars as trailers.
+- RS-046-008: Motor output appears as 230 kW x 48 in the Hitachi table, but the scan text is garbled, so power is left empty.
+- RS-046-008: Green seats: 132 in the 1986 Hitachi table, 124 on Wikipedia for X sets; only the Wikipedia figure is used.
+- RS-046-008: Maker facts: each name is one entry of the maker list on the cited page.
+- RS-046-008: searched, none found: cab, drawing
+- RS-046-009: The 1981 Hitachi article says the front skirt carries a snow plough shaped by model tests and that air intakes separate snow; the bodies are light alloy.
+- RS-046-009: Power and weight left empty: the table in the 1981 scan cannot be read safely.
+- RS-046-009: Set K25 derailed in 2004; that is an accident, not a design fault, so it is not under known_faults.
+- RS-046-009: The JR East list is an October 2006 press release about the planned Railway Museum.
+- RS-046-009: Maker facts: each name is one entry of the maker list on the cited page.
+- RS-046-009: searched, none found: front, cab, drawing
+- RS-046-009 (pictures): Only one clear match by car number was listed.
+- RS-046-010: The weight table in the 1973 Hitachi scan is damaged, so weight is left empty.
+- RS-046-010: searched, none found: cab, drawing
+- RS-046-011: Capacity is the total number of people printed by Tokyu, not a seat count.
+- RS-046-011: Body width differs: 2,740 mm (Tokyu) and 2,700 mm (J-TREC).
+- RS-046-011: Track gauge and power not stated on the pages opened, so left empty.
+- RS-046-011: searched, none found: front, drawing
+- RS-046-011 (pictures): Display cars have lost or changed some parts; the coupler was not visible.
+- RS-046-012: Tokyu gives 2000 as the retirement year; the engineering society says car 7052 ended service on the Kodomonokuni Line in 1999. Both can be true.
+- RS-046-012: Capacity is the total number of people printed by Tokyu, not a seat count.
+- RS-046-012: Other railways later ran some of these cars; not researched here.
+- RS-046-012: searched, none found: cab, drawing
+- RS-046-013: The five-car rebuild is dated 1967 by Odakyu and 1968 on Wikipedia.
+- RS-046-013: Retirement: 1992 by Odakyu and the engineering society; Wikipedia gives service to 1991 and scrapping in 1992. The operator is followed.
+- RS-046-013: searched, none found: front, cab, drawing
+- RS-046-013 (pictures): A second picture (3000 SE with GSE, 2019) carries a public-domain tag and shows the same place and date range; not listed.
+- RS-046-014: Wikipedia says seven cars were preserved at first; the present total was not confirmed.
+- RS-046-014: searched, none found: cab, drawing
+- RS-046-015: The maker's history does not name the 10000 series; its 1958 entry for a double-deck electric train for Kintetsu matches Kintetsu's own account of the 10000 series.
+- RS-046-015: Dimensions, number built and retirement are left empty: no allowed source was found in this session.
+- RS-046-015: Kintetsu also lists parallel cardan drive, air-spring bogies and rotating seats for this train.
+- RS-046-015: searched, none found: any view
+- RS-046-015 (pictures): Title searches in English and Japanese on Commons for the 10000 series gave only the later 10100 series, so nothing is listed.
+- RS-046-016: Sources disagree on the end of service: Meitetsu lists the end of regular service on 26 December 2008 and the last commercial run on 30 August 2009; Wikipedia gives 26 December 2009. The railway is followed.
+- RS-046-016: On the Meitetsu page the dates stand beside the event names in a timeline (Heisei 20.12.26 and 21.8.30).
+- RS-046-016: Length, weight, seats and speed left empty: not on the pages opened.
+- RS-046-016: searched, none found: cab, drawing
+- RS-046-016 (pictures): A CC BY-SA 3.0 cab picture dated 2018 (File:Meitetsu7000 cockpit-20180715.jpg) was seen but left out to keep to two pictures.
+- RS-046-017: number_built left blank: Tobu's page gives the present count (36 cars), not the number originally built.
+- RS-046-017: The 定員 cell is recorded as persons per car.
+- RS-046-017: The Tobu fetch did not state a stored-copy date, so today's date is used as the date checked.
+- RS-046-017: searched, none found: cab, drawing
+- RS-046-018: Seat numbers in the 1997 Hitachi article are damaged by text recognition (l′124 and l′3Z4), so capacity is left blank.
+- RS-046-018: The weight is a bare table cell in a scanned article and should be checked against the page image.
+- RS-046-018: searched, none found: front, cab, drawing
+- RS-046-019: Only Hitachi's share of the pre-production set is sourced; other makers were not named on the pages opened.
+- RS-046-019: A 2010 JR group article says car 322-9001 is displayed at the SCMaglev and Railway Park; no current page was opened, so survivors_today is blank.
+- RS-046-019: The March 1991 Hitachi article reports the pre-production set complete; the March 1990 date is from the JR group travel magazine.
+- RS-046-019: searched, none found: cab, drawing
+- RS-046-020: JR East car count is the fleet at 31 March 2019 (page says ２０19年３月３１日現在); later deliveries or withdrawals are not included.
+- RS-046-020: Makers were not named on the pages opened, so maker is blank.
+- RS-046-020: The H5 series of JR Hokkaido is not covered or counted here.
+- RS-046-020: searched, none found: cab, drawing
+- RS-046-021: JR East car count is the fleet at 31 March 2019 (page says ２０19年３月３１日現在); later deliveries or withdrawals are not included.
+- RS-046-021: The total of 338 seats is the sum of the two printed figures.
+- RS-046-021: The paired figures 148.65 m / 128.15 m are the E6 set and the older six-car set it is compared with.
+- RS-046-021: Makers were not named on the pages opened.
+- RS-046-021: first_built year comes from the date of the Toyo Keizai article (11 August 2010); the quote carries only the day and month.
+- RS-046-021: searched, none found: front, cab, drawing
+- RS-046-022: E7 and W7 are treated as one type because they were jointly developed.
+- RS-046-022: Several details come from a Korean journal article of February 2015 (Railway Journal vol. 18 no. 1); its transliteration of the designer's name is given here in the usual form.
+- RS-046-022: searched, none found: cab, drawing
+- RS-046-022 (pictures): E7 and W7 look the same in these pictures; only the captions tell them apart.
+- RS-046-023: JR East car count is the fleet at 31 March 2019 (page says ２０19年３月３１日現在); later deliveries or withdrawals are not included.
+- RS-046-023: Capacity differs: JR East's journal gives 133 persons (48 seats) per car, Railway Gazette 99 seated and 265 standing for the unit. Both kept.
+- RS-046-023: Maker not named on the pages opened.
+- RS-046-023: searched, none found: front, cab, drawing
+- RS-046-023 (pictures): Only one outside view of the train was listed.
+- RS-046-024: JR East car count is the fleet at 31 March 2019 (page says ２０19年３月３１日現在); later deliveries or withdrawals are not included.
+- RS-046-024: Pages opened gave no car length, weight, output or total capacity.
+- RS-046-024: searched, none found: cab, drawing
+- RS-046-025: JR East car count is the fleet at 31 March 2019 (page says ２０19年３月３１日現在); later deliveries or withdrawals are not included.
+- RS-046-025: The total of 686 is the sum of the two printed figures.
+- RS-046-025: It was developed to replace the E351 series, whose tilt was 5 degrees against 1.5 degrees here (Response, August 2015).
+- RS-046-025: Body width is 2,920 mm (Response article), for build notes.
+- RS-046-025: first_built year comes from the date of the Response article (4 August 2015).
+- RS-046-025: searched, none found: front, cab, drawing
+- RS-046-026: first_built left blank: sources give the service start, not the date the first set was built.
+- RS-046-026: The news article's 64 t body weight is not tied to a particular car in the text seen, so weight is blank.
+- RS-046-026: Only one source line of the JR East company profile gives the number of cars (as of 31 March 2019).
+- RS-046-026: searched, none found: front, cab, drawing
+- RS-046-026 (pictures): Only one clear view of the train was listed; pictures of the station platform were left out.
+- RS-046-027: The specification table in the trade article is an image and was not read; a second article's table is behind a paywall.
+- RS-046-027: first_built year comes from the article date (6 December 2017). A 2016 report had planned completion for November 2017.
+- RS-046-027: searched, none found: front, cab, drawing
+- RS-046-028: Hitachi Review says it follows the 10000 series New Red Arrow and began service in 2019.
+- RS-046-028: The number of sets is not given on the pages opened.
+- RS-046-028: searched, none found: front, cab, drawing
+- RS-046-029: first_built year comes from the date of the Tetsudo Channel article (25 October 2019). Service was announced to begin on 14 March 2020.
+- RS-046-029: Speed, dimensions and motor output were not on the open pages.
+- RS-046-029: searched, none found: front, cab, drawing
+- RS-046-030: Only Nippon Sharyo is named on the pages opened; other makers may have built cars.
+- RS-046-030: The number is the 2020 plan; the number built to date was not found.
+- RS-046-030: searched, none found: front, cab, drawing
+- RS-046-031: first_built left blank: a test train existed by December 2019, but its build date was not on an open page. Commercial service began in July 2022.
+- RS-046-031: The car width (2,918 mm) and height (4,043 mm) are on the JR Central page for build notes.
+- RS-046-031: searched, none found: front, cab, drawing
+- RS-046-031 (pictures): No close front view was found among the pictures listed.
+- RS-046-032: Tobu's per-car capacities (23, 22, 56, 56, 35, 20) add up to the same 212.
+- RS-046-032: Commercial service began in July 2023.
+- RS-046-032: The Tobu fetch did not state a stored-copy date, so today's date is used as the date checked.
+- RS-046-032: searched, none found: front, cab, drawing
+- RS-046-032 (pictures): Only one picture of this type was found by title on Commons.
