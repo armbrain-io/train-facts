@@ -30,3 +30,10 @@
 
 ## Gaps
 - Fewer records than hoped (about 60 was the aim): the debates argue about totals and percentages, and reading stopped at the usage limit. Little pay by job, one freight rate, nothing for 1983 to 1985.
+
+## Independent check
+- All 40 records were read again on the debate pages and kept. Changes are in batch-185-check.csv.
+- WAGE-185-003 and ACCT-185-004 now have no year, because the page does not date those figures.
+
+## After the check
+- 40 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
