@@ -1,0 +1,147 @@
+id,field,old value,new value,reason
+RS-053-002,first_built fact,,1925 (build date),added from opened page
+RS-053-002,first_built fact,,first run 22 May 1926,added from opened page
+RS-053-002,first_built,"entered service 1926 (No. 504, 18 October)",1925 (build date); first run 22 May 1926; No. 504 entered service 18 October 1926,No. 504 was not the first in service
+RS-053-019,retired fact,,lasted until 1971 (Rail Heritage WA),added from opened page
+RS-053-019,retired,1970-1972,1970-1972 (Wikipedia); lasted until 1971 (Rail Heritage WA),sources disagree
+RS-053-019,summary,"Thirty-five 4-6-2 engines from North British for Western Australia's 3 ft 6 in gauge lines. Poor grip on starting put them on fast goods and perishable trains, and six survive.","Thirty-five 4-6-2 engines from North British for Western Australia's 3 ft 6 in gauge lines, put on fast goods and perishable trains because of poor grip on starting. Six survive; sources put the end of service at 1971 or 1970 to 1972.",summary now covers disagreement or unsupported wording removed
+RS-053-023,summary,"A 4-6-0 class of 185 engines introduced on the Victorian Railways in 1907, in two forms with different valve gear. It ran everything from The Overland down until the B and R classes took its work.","A 4-6-0 class of 185 engines introduced on the Victorian Railways in 1907, in two forms with different valve gear. It worked The Overland to Serviceton and many other trains until the B and R classes took its work.",summary now covers disagreement or unsupported wording removed
+RS-053-024,retired fact (value),1974 (end of service of the class); R 711 withdrawn 1965,1974 (end of service of the class),value was doubled
+RS-053-024,retired fact (value),1974 (end of service of the class); R 711 withdrawn 1965,R 711 withdrawn 1965,value was doubled
+RS-053-024,retired,1974 (end of service of the class); R 711 withdrawn 1965; 1974 (end of service of the class); R 711 withdrawn 1965,1974 (end of service of the class); R 711 withdrawn 1965,text was doubled
+RS-053-024,summary,Seventy 4-6-4 express engines built in Glasgow for the Victorian Railways from 1951. They took over fast passenger work from the A2 class but were soon overtaken by diesel and electric engines.,Seventy 4-6-4 express engines built in Glasgow for the Victorian Railways from 1951. They took over fast passenger work from the A2 class and were later superseded by diesel and electric engines.,summary now covers disagreement or unsupported wording removed
+RS-053-025,price_new fact (value),"£3,742 each","£3,742 each (engines that entered service in 1892 and 1893)",article sentence ties price to the 1892-93 engines
+RS-053-025,price_new fact (year),,1892,article sentence ties price to the 1892-93 engines
+RS-053-025,price_new,"£3,742 each","£3,742 each (engines that entered service in 1892 and 1893)",article sentence ties price to the 1892-93 engines
+RS-053-025,first_built fact,,1892 (Wikipedia),added from opened page
+RS-053-025,first_built,1891,1891 (Transport Heritage NSW); 1892 (Wikipedia),sources disagree
+RS-053-025,summary,"A 4-6-0 class of 191 engines designed by William Thow and shared among four makers. It hauled passenger, mail and goods trains in New South Wales for eight decades, and four engines are preserved.","A 4-6-0 class of 191 engines designed by William Thow and shared among four makers, with 1891 or 1892 given as the first building year. It hauled passenger, mail and goods trains in New South Wales for eight decades, and four engines are preserved.",summary now covers disagreement or unsupported wording removed
+RS-053-026,what_it_pulled fact (value),mainly freight; worked over the Blue Mountains to Lithgow,worked over the Blue Mountains to Lithgow,quote does not mention freight; split
+RS-053-026,what_it_pulled fact,,primarily freight,added from opened page
+RS-053-026,what_it_pulled,mainly freight; worked over the Blue Mountains to Lithgow,primarily freight; worked over the Blue Mountains to Lithgow,matched to quote
+RS-053-026,capacity fact,,water 9000 imp gal,added from opened page
+RS-053-026,capacity,coal 14 long tons,coal 14 long tons; water 9000 imp gal,water figure found on page
+RS-053-028,maker fact (value),"five builders: Walkers Limited, Maryborough (138); Ipswich Workshops; Evans, Anderson, Phelan & Co; Armstrong Whitworth; Clyde Engineering",five builders,doubled text; each maker now matched to a quote
+RS-053-028,maker fact (value),"five builders: Walkers Limited, Maryborough (138); Ipswich Workshops; Evans, Anderson, Phelan & Co; Armstrong Whitworth; Clyde Engineering","Walkers Limited, Maryborough",doubled text; each maker now matched to a quote
+RS-053-028,maker fact,,North Ipswich Railway Workshops (16); Armstrong Whitworth (25); Clyde Engineering (20); Walkers Limited (138),added from opened page
+RS-053-028,maker fact,,"Evans, Anderson, Phelan & Co (28)",added from opened page
+RS-053-028,maker,"five builders: Walkers Limited, Maryborough (138); Ipswich Workshops; Evans, Anderson, Phelan & Co; Armstrong Whitworth; Clyde Engineering; five builders: Walkers Limited, Maryborough (138); Ipswich Workshops; Evans, Anderson, Phelan & Co; Armstrong Whitworth; Clyde Engineering","five builders: Walkers Limited, Maryborough (138); Evans, Anderson, Phelan & Co (28); Armstrong Whitworth (25); Clyde Engineering (20); North Ipswich Railway Workshops (16)",doubled text; each maker now matched to a quote
+RS-053-029,capacity fact (value),coal 10.35 (unit not printed),coal 10.3 long tons,re-sourced to a page that prints the unit
+RS-053-029,capacity fact (unit),not printed,tons cwt,re-sourced to a page that prints the unit
+RS-053-029,capacity fact (source_link),https://zigzagrailway.com.au/fleet-details/bb18%c2%bc-class-locomotives/,https://en.wikipedia.org/wiki/Queensland_BB18%C2%BC_class_locomotive,re-sourced to a page that prints the unit
+RS-053-029,capacity fact (source_type),preserved railway,Wikipedia,re-sourced to a page that prints the unit
+RS-053-029,capacity fact (exact_quote),10.35,10.3 long tons (11.5 short tons; 10.5 t),re-sourced to a page that prints the unit
+RS-053-029,capacity fact (conv),,"{""kind"": ""long_ton_cwt"", ""t"": 10.3, ""cwt"": 0}",re-sourced to a page that prints the unit
+RS-053-029,capacity,"water 3,500 imp gal; coal 10.35 (unit not printed)","water 3,500 imp gal; coal 10.3 long tons",re-sourced to a page that prints the unit
+RS-053-029,summary,"Fifty-five 4-6-2 engines for Queensland's 3 ft 6 in gauge, 35 from the Vulcan Foundry and the rest from Walkers in Maryborough. They began on long distance passenger and mail trains, and six are preserved.","Fifty-five 4-6-2 engines for Queensland's 3 ft 6 in gauge, 35 from the Vulcan Foundry and the rest from Walkers in Maryborough. One source says they began on long distance passenger and mail trains, another that they also worked goods, mixed and suburban trains from the start; six are preserved.",summary now covers disagreement or unsupported wording removed
+RS-053-030,capacity fact,water 840 imp gal,,"page gives 840 imp gal only as ""Tender cap."", not as water"
+RS-053-030,capacity,water 840 imp gal,,"page gives 840 imp gal only as ""Tender cap."", not as water"
+RS-053-030,survivors_today fact,,K1 listed as in service at Statfold Barn (page checked 2026-12-25),added from opened page
+RS-053-030,survivors_today,"1 (K1), sent to Statfold, England, in December 2019 (page checked 2026-12-25)","1 (K1), sent to Statfold, England, in December 2019 and listed as in service there (page checked 2026-12-25)",present status found on opened page
+RS-053-030,summary,"Two small compound engines built in Manchester in 1909 for a 2 ft gauge tramway in Tasmania; the Railway Magazine calls K1 the world's first Garratt locomotive. They hauled silver-lead ore until 1929, and K1 survives in England.","Two small compound engines built in Manchester in 1909 for a 2 ft gauge tramway in Tasmania; the Railway Magazine calls K1 the world's first Garratt locomotive. They hauled silver-lead ore until withdrawn by 1929, K1 survives in England, and sources give its length as 34 ft 5 in or 32 ft 2 in.",summary now covers disagreement or unsupported wording removed
+RS-053-031,kind fact (source_link),https://puffingbillyrailway.org.au/?p=2450,https://en.wikipedia.org/wiki/Victorian_Railways_NA_class,plainer quote
+RS-053-031,kind fact (source_type),preserved railway,Wikipedia,plainer quote
+RS-053-031,kind fact (exact_quote),Puffing Billy Preservation Society for its Steam Museum,"put it among the best-performing, non-superheated steam locomotives",plainer quote
+RS-053-031,what_it_pulled fact (value),"traffic on the four Victorian narrow gauge lines, Gembrook among them",could haul 90 long tons up grades of 1 in 30,old quote did not support the value
+RS-053-031,what_it_pulled fact (source_link),https://puffingbillyrailway.org.au/?p=2450,https://en.wikipedia.org/wiki/Victorian_Railways_NA_class,old quote did not support the value
+RS-053-031,what_it_pulled fact (source_type),preserved railway,Wikipedia,old quote did not support the value
+RS-053-031,what_it_pulled fact (exact_quote),the only class to have operated on the Upper Fern Tree Gully to Gembrook railway,allowing them to haul loads of 90 long tons (91 t; 100 short tons) up grades of 1 in 30,old quote did not support the value
+RS-053-031,what_it_pulled,"traffic on the four Victorian narrow gauge lines, Gembrook among them",could haul 90 long tons up grades of 1 in 30,old quote did not support the value
+RS-053-031,summary,"Seventeen 2-6-2T tank engines for Victoria's 2 ft 6 in gauge branch lines, two by Baldwin and fifteen from Newport. Six remain, and the Puffing Billy Railway lists five in service.","Seventeen 2-6-2T tank engines for Victoria's 2 ft 6 in gauge branch lines, two by Baldwin and fifteen from Newport, with the weight given as 35 t or 36.58 long tons. Six remain, and the Puffing Billy Railway lists five in service.",summary now covers disagreement or unsupported wording removed
+RS-053-033,what_it_pulled fact (value),"mainly freight, with regular passenger work","essentially freight, but regularly The Australind from Perth to Bunbury",fuller quote and exact train
+RS-053-033,what_it_pulled fact (exact_quote),"Although essentially a freight engine, the W class regularly hauled","Although essentially a freight engine, the W class regularly hauled The Australind from Perth to Bunbury.",fuller quote and exact train
+RS-053-033,what_it_pulled,"mainly freight, with regular passenger work","essentially freight, but regularly The Australind from Perth to Bunbury",fuller quote
+RS-053-033,known_faults fact (value),firebox stay failures in the early days,"stay failures in the early days, mainly around the throat plate","quote says stays, throat plate"
+RS-053-033,known_faults,firebox stay failures in the early days,"stay failures in the early days, mainly around the throat plate",matched to quote
+RS-053-033,capacity fact,,coal 5 long tons 0 cwt (Wikipedia),added from opened page
+RS-053-033,capacity fact,,"water 3,000 imp gal (Nos. 901 to 940, Wikipedia)",added from opened page
+RS-053-033,capacity,coal 7 tons; water 2500 gal (Nos. 901 to 940),"coal 7 tons, water 2500 gal (Nos. 901 to 940) per Pichi Richi Railway; coal 5 long tons 0 cwt, water 3,000 imp gal (Nos. 901 to 940) per Wikipedia",sources disagree
+RS-053-033,summary,"Sixty 4-8-2 engines built by Beyer Peacock for Western Australia and delivered in 1951 and 1952. They were mainly freight engines, were replaced by diesels, and fifteen are preserved.","Sixty 4-8-2 engines built by Beyer Peacock for Western Australia, delivered in 1951 and 1952 and mainly used on freight until diesels replaced them. Fifteen are preserved, and sources disagree on coal and water capacity and on whether service ended in 1970 or 1972.",summary now covers disagreement or unsupported wording removed
+RS-053-033,retired fact (value),1968-1972,1968-1972 (Wikipedia),state source
+RS-053-033,replaced_by fact (value),diesel locomotives,diesel locomotives (in 1970 per Pichi Richi Railway),state date
+RS-053-033,retired,1968-1972,1968-1972 (Wikipedia),state source
+RS-053-033,replaced_by,diesel locomotives,diesel locomotives (in 1970 per Pichi Richi Railway),state date
+RS-053-020,tags,express;goods;mixed-traffic;narrow-gauge;preserved,goods;mixed-traffic;narrow-gauge;preserved;passenger,match the quoted facts
+RS-053-020,summary,"The Ka was a 4-8-4 for freight and passenger trains on the North Island Main Trunk, with 35 built from 1939. The engines were built for coal, were later converted to oil, and were retired between 1965 and 1967.","The Ka was a 4-8-4 for freight and passenger trains on the North Island Main Trunk, with 35 built from 1939. The engines were later converted from coal to oil and retired between 1965 and 1967, and two owners' pages give different weights and tractive efforts.",mention disagreement / correct wording
+RS-053-021,weight (fact),136 tons (source does not say if tender is included),136 tons,note moved: Wikipedia total with tender is 135.6 long tons
+RS-053-021,weight (fact added),,135.6 long tons (locomotive and tender),explains the 136 tons figure
+RS-053-021,weight,136 tons (source does not say if tender is included); 85.6 long tons (locomotive),136 tons; 135.6 long tons (locomotive and tender); 85.6 long tons (locomotive),total weight added
+RS-053-021,pulling_force (fact added),,"30,815 lbf",sources disagree
+RS-053-021,pulling_force,"32,730 lb at 85 per cent of boiler pressure","32,730 lb at 85 per cent of boiler pressure; 30,815 lbf (Wikipedia)",sources disagree
+RS-053-021,summary,"The K class was a New Zealand-designed 4-8-4 for heavy freight and express passenger trains, with 30 built at Hutt Workshops from 1932 to 1936. Its plate frames were prone to cracking near the firebox, and diesel-electric locomotives gradually took over its work.","The K class was a New Zealand-designed 4-8-4 for heavy freight and express passenger trains, with 30 built at Hutt Workshops from 1932 to 1936. Its plate frames were prone to cracking near the firebox, and sources give its tractive effort as either 32,730 lb or 30,815 lbf.",mention disagreement / correct wording
+RS-053-041,fuel_or_current quote,Coal (J). Oil (J^{B}),Coal (J). Oil (JB),fetch markup removed
+RS-053-041,pulling_force (fact added),,"24,960 lbf",sources disagree
+RS-053-041,pulling_force,"24,920 lb at 85% boiler pressure","24,920 lb at 85% boiler pressure (J 1234); 24,960 lbf (Wikipedia)",sources disagree
+RS-053-042,top_speed,service: sustained 70 mph,,"quote is about the J class, not the Ja; moved to RS-053-041"
+RS-053-042,top_speed,service: sustained 70 mph; maximum: 75 mph (whether design or service not stated),maximum: 75 mph (whether design or service not stated),70 mph belongs to the J class
+RS-053-041,top_speed,,service: sustained 70 mph,moved from RS-053-042: page says J class
+RS-053-041,summary,"The J class was a 4-8-2 for express and goods trains, with 40 built by the North British Locomotive Company in 1939. Its streamlined casing became a maintenance burden in wartime, and the class was retired between 1964 and 1971.","The J class was a 4-8-2 for express and goods trains, with 40 built by the North British Locomotive Company in 1939, and it was recorded at sustained speeds of 70 mph. Its streamlined casing became a maintenance burden in wartime, the class was retired between 1964 and 1971, and sources differ slightly on length, weight and tractive effort.",mention disagreement / correct wording
+RS-053-042,power,"in service: over 1,200 hp at the rail on one recorded climb (Ja 1271)","over 1,200 hp at the rail on a 1997 load test in preservation (Ja 1271)","page says 1997 official load test, not railway service"
+RS-053-042,pulling_force (fact added),,"24,960 lbf",sources disagree
+RS-053-042,pulling_force,"26,520 lb at 85% boiler pressure","26,520 lb at 85% boiler pressure (Ja 1271); 24,960 lbf (Wikipedia)",sources disagree
+RS-053-042,what_it_pulled (fact added),,some freight (Ja 1271),supports mixed-traffic tag
+RS-053-042,what_it_pulled,express trains,express trains; some freight (Ja 1271),freight work sourced
+RS-053-042,summary,"The Ja was a 4-8-2 of 51 engines: 35 from Hillside Workshops in Dunedin and 16 oil-fired engines from North British. Building ran from 1946 to 1956, and nine lasted to the end of steam on 26 October 1971.","The Ja was a 4-8-2 of 51 engines, 35 from Hillside Workshops in Dunedin and 16 oil-fired engines from North British, built from 1946 to 1956. Nine lasted to the end of steam on 26 October 1971, and sources give the tractive effort as 26,520 lb or 24,960 lbf.",mention disagreement / correct wording
+RS-053-043,number_built (fact added),,143 built new,explains the 153 total
+RS-053-043,number_built (fact added),,10 rebuilt from Wab,explains the 153 total
+RS-053-043,number_built,"153 (all Ab engines, per Steam Incorporated); 141 (total from three makers, per Wikipedia)","153 in total (143 built new, 10 rebuilt from the Wab class), per Steam Incorporated; 141 (total from three makers, per Wikipedia)",153 includes rebuilt engines
+RS-053-043,pulling_force (fact added),,"20,030 lbf",sources disagree
+RS-053-043,pulling_force,"21,280 lb at 85% boiler pressure","21,280 lb at 85% boiler pressure (Ab 608); 20,030 lbf (Wikipedia)",sources disagree
+RS-053-043,summary,"The Ab was a 4-6-2 introduced in 1915 that handled New Zealand's principal express and main-line freight trains. It was built by Addington Workshops, A & G Price and North British until 1927, and the class was withdrawn between 1963 and 1969.","The Ab was a 4-6-2 introduced in 1915 that handled New Zealand's principal express and main-line freight trains, and it was withdrawn between 1963 and 1969. One source counts 153 engines, 143 new and 10 rebuilt from the Wab class, while another counts 141.",mention disagreement / correct wording
+RS-053-044,fuel_or_current (fact added),,coal,infobox fuel type
+RS-053-044,fuel_or_current,,coal,infobox fuel type
+RS-053-044,pulling_force,"12,550 lbf driving wheels, 11,000 lbf grip wheels","12,550 lbf (driving wheels) / 11,000 lbf (grip wheels)",two measured values in one fact; split so each converts
+RS-053-045,maker_detail,maker_detail,maker,field name is not in the row list
+RS-053-045,maker_detail,maker_detail,maker,field name is not in the row list
+RS-053-045,maker_detail,maker_detail,maker,field name is not in the row list
+RS-053-045,maker_detail,maker_detail,maker,field name is not in the row list
+RS-053-046,maker_detail,maker_detail,maker,field name is not in the row list
+RS-053-046,maker_detail,maker_detail,maker,field name is not in the row list
+RS-053-045,maker (fact added),,Neilson & Co. (12); Dübs & Co. (21); Vulcan Foundry (5); Avonside Engine Co. (26),whole builder cell checked; replaces fragments
+RS-053-045,maker (fact added),,"Robert Stephenson and Company (12); Yorkshire Engine Company (11); Black, Hawthorn & Co (1)",whole builder cell checked; replaces fragments
+RS-053-045,wheel_arrangement source,https://collection.motat.org.nz/objects/1975,https://railheritage.org.nz/?p=250,MOTAT quote not confirmed literally
+RS-053-045,track_gauge (fact added),,3 ft 6 in,gauge stated in article text
+RS-053-045,track_gauge,,3 ft 6 in,gauge stated in article text
+RS-053-045,fuel_or_current (fact added),,coal,infobox fuel type
+RS-053-045,fuel_or_current,,coal,infobox fuel type
+RS-053-045,retired (fact added),,1966 (last run of F 180),sources disagree
+RS-053-045,retired,last engines 1964,last engines 1964 (Te Papa); F 180 last ran in March 1966 (MOTAT),sources disagree
+RS-053-045,summary,"The F class was a small 0-6-0 saddle tank engine, and 88 were built for New Zealand by British makers between 1872 and 1888. The class hauled light passenger trains and loads of up to 800 tonnes on level track, and the last engines were withdrawn in 1964.","The F class was a small 0-6-0 saddle tank engine, and 88 were built for New Zealand by British makers between 1872 and 1888 for light passenger trains and loads of up to 800 tonnes on level track. Te Papa says the last were withdrawn in 1964, but MOTAT records a last run by F 180 in March 1966.",mention disagreement / correct wording
+RS-053-046,pulling_force (fact added),,"15,330 lbf",sources disagree
+RS-053-046,pulling_force,"16,290 lb at 85% boiler pressure","16,290 lb at 85% boiler pressure (Wf 386); 15,330 lbf (Wikipedia)",sources disagree
+RS-053-046,track_gauge (fact added),,3 ft 6 in (New Zealand national gauge),supports narrow-gauge tag; national gauge of the network
+RS-053-046,track_gauge,,3 ft 6 in (New Zealand national gauge),national gauge of the network
+RS-053-051,track_gauge (fact added),,3 ft 6 in (New Zealand national gauge),supports narrow-gauge tag; national gauge of the network
+RS-053-051,track_gauge,,3 ft 6 in (New Zealand national gauge),national gauge of the network
+RS-053-046,summary,"The Wf was a 2-6-4 tank engine designed by A. L. Beattie mainly for suburban trains, with 41 built from 1904. The class was retired between 1954 and 1968, and three engines were given for preservation.","The Wf was a 2-6-4 tank engine designed by A. L. Beattie mainly for suburban trains, with 41 built from 1904. The class was retired between 1954 and 1968, three engines were given for preservation, and sources give the tractive effort as 16,290 lb or 15,330 lbf.",mention disagreement / correct wording
+RS-053-047,number_built (fact added),,"50 built new, 14 rebuilt from Wg class (the same page also says 51 in class)",whole cell read; quote stops before the raised class letter
+RS-053-047,number_built (fact added),,"50 built new, 14 rebuilt from Wg class (the same page also says 51 in class)",number in class cell
+RS-053-047,number_built,,"50 built new, 14 rebuilt from Wg class (the same page also says 51 in class)",cell explains new and rebuilt engines
+RS-053-047,designer (fact added),,A. L. Beattie,designer cell
+RS-053-047,designer,,A. L. Beattie,designer cell
+RS-053-047,maker,"NZR Hillside Workshops, Dunedin; Hutt Workshops","NZR Hillside Workshops, Dunedin (new engines); Hutt Workshops (rebuilds from Wg)","Hutt rebuilt 14 from Wg, did not build new"
+RS-053-047,summary,"The Ww was a 4-6-4 tank engine used for many years on suburban trains at Auckland and Wellington. The Wab class took over that work, and four Ww engines are preserved.","The Ww was a 4-6-4 tank engine used for many years on suburban trains at Auckland and Wellington until the Wab class took over. One page lists 50 built new and 14 rebuilt from the Wg class but also gives 51 in the class, and four are preserved.",mention disagreement / correct wording
+RS-053-048,number_built quote,30 (16 W^{AB}+14 W^{S}),30 (16 WAB+14 WS),fetch markup removed
+RS-053-049,kind quote,Coal,Steam,infobox power type is the better proof
+RS-053-049,weight,"51 long tons (locomotive, as compound); 55 long tons (as simple)","51 long tons (locomotive, as compound) / 55 long tons (locomotive, as simple)",two measured values in one fact; split so each converts
+RS-053-049,pulling_force,"17,000 lbf (compound); 20,060 lbf (simple)","17,000 lbf (compound) / 20,060 lbf (simple)",two measured values in one fact; split so each converts
+RS-053-049,summary,"The A class was a compound 4-6-2 designed by A. L. Beattie for New Zealand's express trains, with 58 built from 1906 to 1914. The inner cylinders were difficult to maintain, and some figures are given both for the compound form and for a simple form.","The A class was a compound 4-6-2 designed by A. L. Beattie for New Zealand's express trains, with 58 built from 1906 to 1914. Maintenance of the inner cylinders was difficult, and weight and tractive effort are given for both a compound and a simple form.",mention disagreement / correct wording
+RS-053-050,kind quote,Two X class boilers...,Steam,infobox power type is the better proof
+RS-053-050,weight,"66.7 long tons (locomotive, original); 66.6 long tons (rebuilt)","66.7 long tons (locomotive, original) / 66.6 long tons (locomotive, rebuilt)",two measured values in one fact; split so each converts
+RS-053-050,pulling_force,"26,620 lbf (original); 29,500 lbf (rebuilt)","26,620 lbf (original) / 29,500 lbf (rebuilt)",two measured values in one fact; split so each converts
+RS-053-050,capacity,"coal 4.0 long tons (original), 5.0 long tons (rebuilt)",coal 4.0 long tons (original) / coal 5.0 long tons (rebuilt),two measured values in one fact; split so each converts
+RS-053-050,top_speed (fact added),,maximum: 30 mph (whether design or service not stated),infobox figure differs from text
+RS-053-050,top_speed,service: struggled above 31 mph,service: struggled above 31 mph; maximum: 30 mph (whether design or service not stated),infobox figure differs from text
+RS-053-050,name (fact added),,New Zealand Railways X class (de Glehn compound),supports compound tag
+RS-053-050,tags,goods;narrow-gauge;preserved,goods;narrow-gauge;preserved;compound,match the quoted facts
+RS-053-050,summary,"The X class was a 4-8-2 freight engine designed by A. L. Beattie, with 18 built at Addington Workshops from 1908 to 1915. It was restricted for some years to the Taumarunui to Taihape section, and it struggled to go faster than 31 mph.","The X class was a 4-8-2 compound freight engine designed by A. L. Beattie, with 18 built at Addington Workshops from 1908 to 1915. It was restricted for some years to the Taumarunui to Taihape section, and its page gives a maximum of 30 mph but also says it struggled to go faster than 31 mph.",mention disagreement / correct wording
+RS-053-051,summary,"The G class was a set of three Garratt articulated engines built by Beyer, Peacock in 1928 for the steep North Island Main Trunk. The engines were a failure on the light track, were withdrawn in 1935 and 1936, and their engine units were used to build six 4-6-2 tender engines.","The G class was a set of three Garratt articulated engines built by Beyer, Peacock in 1928 for the heavy gradients of the North Island Main Trunk. The engines proved a disaster on the light track, were withdrawn in 1935 and 1936, and their engine units were used to build six 4-6-2 tender engines.",mention disagreement / correct wording
+RS-053-052,first_built (fact added),,1910 (one engine; start of the type not stated),second source confirms the type
+RS-053-052,first_built,,1910 (one engine; start of the type not stated),dated example
+RS-053-052,railroad (fact added),,Glenham Sawmilling Company; Kaniere-Hokitika Saw Milling Company,named owner
+RS-053-052,railroad (fact added),,Glenham Sawmilling Company; Kaniere-Hokitika Saw Milling Company,named owner
+RS-053-052,railroad,,Glenham Sawmilling Company; Kaniere-Hokitika Saw Milling Company,named owners
+RS-053-052,performance,very powerful with excellent adhesion,,field name is not in the row list
+RS-053-052,known_faults (fact added),,extremely slow; had to stop to change gear,stated fault
+RS-053-052,known_faults,,extremely slow; had to stop to change gear,stated fault
+RS-053-052,summary,"The Johnston Bros ""16 wheeler"" was a steam locomotive built in Invercargill on a flat frame about 32 ft long, carried on four 4-wheeled bogies. A long cab in the middle held a two-cylinder vertical engine of the marine type.","The Johnston Bros ""16 wheeler"" was a steam sawmill locomotive built in Invercargill, one of them in 1910, on a flat frame about 32 ft long carried on four 4-wheeled bogies. A long cab in the middle held a two-cylinder vertical engine of the marine type, and the engines were extremely slow.",mention disagreement / correct wording

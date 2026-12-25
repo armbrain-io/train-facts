@@ -1,0 +1,169 @@
+
+## Checking (2026-12-25 02:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-52-check.csv. No record was removed.
+- Twenty records have no usable picture (Commons only was searched).
+- RS-052-008: the price, size and retirement rest on uncited Wikipedia text.
+
+## Calls and gaps by record
+
+- RS-052-001: 1862 is the year of the trial; the building year and maker are not given.
+- RS-052-001: The page says the engraving appeared in The Illustrated London News on March 12, 1864.
+- RS-052-001: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-001 (pictures): No matching Commons file found in the title searches.
+- RS-052-002: All facts from one article, 'The Coach Making in EIR: Early Days' by P. K. Mishra, in a Modern Coach Factory publication; period originals (e.g. The Engineer) not opened.
+- RS-052-002: The article cites The Engineer, August 9, 1867.
+- RS-052-002: Extra build facts for the notes, same page: 'wheel diameter was 3ft. 6in.'; 'Sleeping compartment was 13ft. by 8ft.'; 'Bath room dimensions were 8 ft. by 5ft.'; 'The whole was covered by an extra or double roof, with water-tight joint over platform.'; 'Varnished with copal varnish-made in the works-and picked out with gold and blue.'
+- RS-052-002: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-002 (pictures): No matching Commons file found in the title searches.
+- RS-052-003: 1871 is the design date; whether the 50 were new or refitted is not stated.
+- RS-052-003: Known from a museum model, object 1919-393; no full-size survivor is mentioned.
+- RS-052-003: Build facts, same page: air drawn over cloths 'kept constantly wet', wooden trunk under each end, roof tank, 'Fixed wooden blinds were provided over the windows, and four lamps in the roof.'
+- RS-052-003: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-003 (pictures): No matching Commons file found in the title searches.
+- RS-052-004: Railroad and maker left blank: no allowed source opened names them.
+- RS-052-004: Same page for build notes: 'it could be entered by balconies at both ends, with seats for two armed guards on each balcony.'
+- RS-052-004: nr.indianrailways.gov.in Heritage Cars handout could not be fetched (robots file unreadable).
+- RS-052-004: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-052-005: The page has interior captions (passageway, attendants' quarter) useful for build notes.
+- RS-052-005: searched, none found: left side, right side, front, rear, drawing
+- RS-052-006: Build note, same page: 'The car bears a striking white enamel finish.'
+- RS-052-006: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-052-007: The museum's other page names the underframe as Hudson and Neilson; the longer museum story says Hurst Nelson, which is used here.
+- RS-052-007: The museum inventory lists it as metre gauge only (MG).
+- RS-052-007: The story says the other two coaches of the train (Maharani's and dining-cum-kitchen) are preserved at the Mysore Rail Museum.
+- RS-052-007: searched, none found: right side, front, rear, three-quarter, interior, drawing
+- RS-052-008: Wikipedia used for size, price and retirement because no better page was found.
+- RS-052-008: Price is Rs. 1907 (an amount, not a year); year of price not stated.
+- RS-052-008: A later coach also carries the number 119 (named Khang); not this one.
+- RS-052-008: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-052-008 (pictures): The same photo is also used for engine 777 in batch 51.
+- RS-052-009: All facts from one article, 'The Coach Making in EIR: Early Days' by P. K. Mishra, in a Modern Coach Factory publication; period originals (e.g. The Engineer) not opened.
+- RS-052-009: Kind of ton not stated by the source, so no metric conversion was made.
+- RS-052-009: First-built year and designer left blank: the article dates H. K. Bamber's experimental third class carriages to 1902 but gives no year for this one.
+- RS-052-009: A footnote gives other figures for the 'new type' (tare 12.9 T, payload 2.6 T, 52 seats); the article does not explain the difference.
+- RS-052-009: The article's 72 ft length is tied to the royal train carriage, so length is blank here.
+- RS-052-009: Older four-wheelers, same page: 27 ft 6 in long, 'Tare load was 12 T, Payload 3 T with a carrying capacity for 60 persons.'
+- RS-052-009: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-009 (pictures): No matching Commons file found in the title searches.
+- RS-052-010: replaced_by: the source says new carriages were introduced, not that all four-wheelers were withdrawn.
+- RS-052-010: The survivor count is as of the ICOMOS report approved 11 March 2008; it may be out of date.
+- RS-052-010: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-010 (pictures): Commons listing for the Kalka-Shimla Railway: no caption identifies an original four-wheel carriage.
+- RS-052-011: All facts from one article, 'The Coach Making in EIR: Early Days' by P. K. Mishra, in a Modern Coach Factory publication; period originals (e.g. The Engineer) not opened.
+- RS-052-011: Kind of ton not stated by the source, so no metric conversion was made.
+- RS-052-011: The article also gives an overall length of 72 feet per coach; the over-buffers figure is used.
+- RS-052-011: Build facts, same page: 'The bodies of the coaches were constructed of Moulmein teak, and the frames and bogie trucks of steel.'; 'The train outside was painted white, and the mouldings picked out with a gold line.'; royal saloon rooms 18 ft and 16 ft by 8 ft 6 in.
+- RS-052-011: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-011 (pictures): Commons has an undated-title photo, Viceregal Train at Paksey; nothing in the title ties it to the 1905 East Indian Railway train, so it was not opened or used.
+- RS-052-012: All facts from one article, 'The Coach Making in EIR: Early Days' by P. K. Mishra, in a Modern Coach Factory publication; period originals (e.g. The Engineer) not opened.
+- RS-052-012: Kind of ton not stated by the source, so no metric conversion was made.
+- RS-052-012: No building year is given, so first_built is blank.
+- RS-052-012: Whether more than one set was built is not stated.
+- RS-052-012: Paint, same page: 'The first and second-class carriages were painted white, while those of the other grades were brown in colour.'
+- RS-052-012: The article's train length (371 ft 8 in over buffers) does not match its own car lengths, which add up to 391 ft 8 in, so it was left out.
+- RS-052-012: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-012 (pictures): No matching Commons file found in the title searches.
+- RS-052-013: A 1912 luxury saloon, RA-2, is noted in the same document as conserved and restored: too few facts for its own record.
+- RS-052-013: The survivor count is as of the ICOMOS report approved 11 March 2008; it may be out of date.
+- RS-052-013: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-013 (pictures): Commons listing for the Kalka-Shimla Railway: train photos exist but no caption identifies the 1910 carriage type, so none used.
+- RS-052-014: The museum's two pages differ: one says it belonged to the Maharaja of Jodhpur, the other that it belonged to the BB&CI Railway and was used by its agents.
+- RS-052-014: The maker is spelled both Scheffield and Sheffield on the museum page.
+- RS-052-014: Gauge is not stated.
+- RS-052-014: Rooms, same page: 'The interior layout of saloon has one master bedroom, one smaller bedroom with bunk bed,' plus living room, kitchen and bathroom.
+- RS-052-014: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-014 (pictures): No Commons file found captioned as the Jodhpur Saloon.
+- RS-052-015: The release's 1417 and 1232 seat totals and the 32-seat dining car belong to later rakes, not the 1930 coaches, so capacity is blank.
+- RS-052-015: Colors, same page: 'one of which was painted in silver with scarlet mouldings' and 'the other with royal blue with gold lines'.
+- RS-052-015: Classes, same page: 'The Deccan Queen, initially, had only first class and second class accommodation.'
+- RS-052-015: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-015 (pictures): Commons has photos of later Deccan Queen trains only; none shows the 1930 coaches.
+- RS-052-016: 31 is the stock when the document was written; the number first built is not stated.
+- RS-052-016: The survivor count is undated on the text read and may be out of date.
+- RS-052-016: Schlieren all-metal coaches (delivered by June 1953) were researched but had no free ID in this range: see leads.
+- RS-052-016: searched, none found: right side, front, rear, interior, drawing
+- RS-052-017: The printed scan reads '10 ft. 8 inches wide' for width and gives a 1 ft 9 in space between seats, four lavatories and four doors on either side. There is no width field, so it is noted here.
+- RS-052-017: 'pipsengers' is an OCR error in the archive copy, kept as printed.
+- RS-052-017: Weight is only given as seven tons less than a 42 ton coach; no 35 ton figure is entered because the source does not print one.
+- RS-052-017: Two fully furnished prototypes were imported from Switzerland between 1951-52 and 1954-55 (same report), so the design is slightly older than the 1955 factory start.
+- RS-052-017: Only the first 100,000 characters of the report were read.
+- RS-052-017: A later BEML-built II class 3 tier sleeper of the ICF type (72 berths, 21,337 mm) was found but not made a record because its tare could not be tied to one model.
+- RS-052-017: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-017 (pictures): Commons has many later ICF coaches; none is captioned or marked as the original 1955 third class design, so none used.
+- RS-052-018: first_built left empty: Railway Gazette expected the first prototype at the end of 1999, but no opened page confirms the delivery date.
+- RS-052-018: The contract covered 19 second class AC chair cars, 2 executive chair cars (56 seats) and 3 generator-cum-brake vans, according to the Lok Sabha reply.
+- RS-052-018: Central Railway notes say the first four coaches were rolled out in December 2002; a 2003 government release says RCF had turned out 52 coaches. The national auditor says the first LHB coach entered the network in December 2003. The dates measure different things and are not reconciled.
+- RS-052-018: The code LWSCZAC is matched to this car through the Wikipedia code table (CC, 78 seats).
+- RS-052-018: An RCF certificate lists 4039 as the maximum height from rail level (mm understood) for LWSCZAC.
+- RS-052-018: searched, none found: right side, front, rear, interior, drawing
+- RS-052-019: Figures come from the maker's certificate for coach 226942, type LWSCN1, dispatched 19 November 2022. That is not the date the type began, so first_built is empty.
+- RS-052-019: The certificate also prints maximum width over body 3240 and maximum height from rail level 4039 (mm understood).
+- RS-052-019: searched, none found: right side, front, rear, three-quarter, interior, drawing
+- RS-052-020: Weight and length come from the certificate for an MCF coach dispatched 19 December 2022; first_built is left empty.
+- RS-052-020: The certificate prints one tare row for several types. 45.6 is the first value and LWACCN is the first type, so it is read as this coach's.
+- RS-052-020: Width is printed as 3240. Height: an RCF certificate lists 4250 for LWACCN (mm understood), higher than the 4039 of most other LHB types.
+- RS-052-020: searched, none found: right side, front, rear, interior, drawing
+- RS-052-021: Figures come from RCF certificates for coaches 224903 and 224904, both dispatched 31 January 2023; first_built is left empty.
+- RS-052-021: LFACX is read as the AC first class coach because its 24 berths match the entry LWFAC, class 1A, in the Wikipedia code table.
+- RS-052-021: The certificate prints 4039 as the maximum height for LWFAC (mm understood).
+- RS-052-021: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-021 (pictures): Commons photos of AC first class coaches (H1 on two trains, 2018) do not say LHB and show no LFACX code, so none used.
+- RS-052-022: The code LWACCNE comes from the Wikipedia code table (3E, 83 berths).
+- RS-052-022: The government release also lists individual AC vents and reading lights for every berth, more headroom in the middle and upper berths, and a wheelchair entrance, compartment and toilet.
+- RS-052-022: The 160 km/h figure is the auditor's statement for LHB coaches as a family, not for this variant.
+- RS-052-022: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-022 (pictures): No Commons file found captioned as the AC 3 tier economy coach.
+- RS-052-023: Business Standard (1 April 2010) says it was rolled out that day; The Tribune (2020) says March 2010. Only the year is used.
+- RS-052-023: Speed: 160 km/h for the shell design in 2010 reports, 130 km/h in the 2020 report. Both are kept.
+- RS-052-023: Business Standard says overall height rose only four and a half inches, while a February 2010 news agency report said 1.5 feet. An RCF certificate lists 4366 for the double-decker type LWSCZDAC against 4250 for the AC 3 tier (mm understood), which supports the smaller figure.
+- RS-052-023: Wikipedia's code table gives 120 seats for LWSCZDAC, not 128; later cars may differ.
+- RS-052-023: The body is stainless steel, in a green-yellow scheme when new.
+- RS-052-023: The Tribune says RCF built non-AC double-deckers on the ICF type design in the 1990s; no page with enough facts for a separate record was found.
+- RS-052-023: searched, none found: left side, right side, front, rear, drawing
+- RS-052-024: The report says the coach still had to go to RDSO for oscillation trials; no opened page shows it in regular service, so what_it_pulled is empty.
+- RS-052-024: The railway is inferred from RCF and RDSO, both bodies of Indian Railways.
+- RS-052-024: Seats are transverse, 3 x 2. A UDAY double-decker of March 2019 came between this and the 2010 design.
+- RS-052-024: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-024 (pictures): Commons double-decker photos show the 2010 type or do not name the 2020 design.
+- RS-052-025: Railway Gazette also reports rotating seats, LED lighting and a GPS-based passenger information system. It gives no seat count or cost.
+- RS-052-025: The later 2020 type is a separate record because it was built on the LHB platform.
+- RS-052-025: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-025 (pictures): No Commons file found captioned as the Araku glass-roof coach.
+- RS-052-026: The News Minute says this was the first time the Vistadome was built on the LHB platform.
+- RS-052-026: The 180 km/h figure is a trial speed; no service speed was found.
+- RS-052-026: Reports also describe an observation lounge with a large end window, an electrically controlled glass roof section, automatic sliding doors and a mini pantry.
+- RS-052-026: A search restricted to government sites failed, so the reports of 31 December 2020 are cited instead.
+- RS-052-026: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-026 (pictures): A Commons photo of a Vistadome observation area (Mangalore, 2022) does not say which Vistadome type it is, so not used.
+- RS-052-027: Berths: 75 in the September 2006 report. An April 2006 plan spoke of around 82, and the September report said capacity would rise to 81 later. Only the built figure is used.
+- RS-052-027: The matching chair car had 102 seats against 72, according to the 30 September 2006 report; an earlier plan said up to 108.
+- RS-052-027: The first report prints the 3 tier price as lower than the chair car price (70 lakh against 1.8 crore). It is kept as printed and may be a reporting slip.
+- RS-052-027: The report prints 4381 mm as a proposed height against 4213 mm at present; it is not stated that this was built.
+- RS-052-027: searched, none found: right side, front, rear, three-quarter, interior, drawing
+- RS-052-028: Tagged narrow-gauge because metre gauge has no tag of its own.
+- RS-052-028: The first Palace on Wheels of 1982 used renovated older saloons (parliamentary report of 1986), so it is not a new-built type and gets no record here.
+- RS-052-028: A 2003 government release says the broad gauge train had 22 coaches including two power cars. No source opened gives cabins or dimensions of the 1991 coaches.
+- RS-052-028: The 1994 parliamentary paper calls April 1995 tentative for the broad gauge train; the actual date was not confirmed.
+- RS-052-028: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-028 (pictures): Commons shows a suite of the later Palace on Wheels train and a map; neither is confirmed as the 1991 metre gauge coaches.
+- RS-052-029: first_built left empty: the source gives a trade fair launch in March 2009 and service from March 2010, not a building date.
+- RS-052-029: One record covers the whole set because the source does not give separate dimensions by car.
+- RS-052-029: The source describes 20 deluxe suites, of which 15 are twin and five double bedded, four further suites, and a presidential suite with a cabin area printed as 448ft2.
+- RS-052-029: The source says the coaches have a pneumatic hydraulic suspension system.
+- RS-052-029: searched, none found: right side, front, rear, interior, drawing
+- RS-052-030: The batch of 46 covers economy, AC standard and AC parlour cars plus luggage and brake vans. No opened page splits the number or gives seats.
+- RS-052-030: CRRC's own page gives a 1676 mm broad gauge bogie and a contract signing date of 20 August 2021; Railway Gazette and Dawn say November 2021.
+- RS-052-030: How many of the 184 had been assembled by December 2026 was not established.
+- RS-052-030: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-030 (pictures): Commons photos of Pakistani coaches are earlier than the delivery (Tezgam, 3 November 2022) or not identified as CRRC coaches.
+- RS-052-031: The Indian High Commission release is dated 10 March 2021 and gives 9 March as the arrival date.
+- RS-052-031: Whether all 160 were delivered was not confirmed. Later news headlines mention further lots of 20 coaches.
+- RS-052-031: No opened page gives classes, seats or dimensions.
+- RS-052-031: The newspaper describes stainless steel shells with polyurethane paint and anti-graffiti coating, anti-corrosive paint for the coast, glass partitions, soundproof rubber flooring and luggage racks with a glass bottom.
+- RS-052-031: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-052-032: The order was 17 AC first class sleepers, 17 AC chair cars, 34 non-AC chair cars with pantry, 33 non-AC chair cars with prayer room and 19 power cars. The mix is one record because no opened page gives seats or dimensions by type.
+- RS-052-032: The Tribune (August 2026) says the 120 were delivered in 2015-16 and that a further order for 200 coaches in seven variants came in 2024; its first 19 coaches were rolled out in August 2026. That is a separate design with roof strengthening and is only noted here.
+- RS-052-032: The Jakarta Post page on Indonesian coaches failed to load, so the PT INKA order is left as a lead.
+- RS-052-032: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-052-032 (pictures): Commons photos of Bangladeshi trains do not identify the coaches as this RCF order.

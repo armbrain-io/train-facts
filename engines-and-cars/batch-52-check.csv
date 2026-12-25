@@ -34,3 +34,9 @@ RS-052-028,tags,saloon,,no source describes the cars as saloons
 RS-052-030,railroad (quote),Pakistan Railways has received a consignment of 46 high-speed coaches from China,Pakistan Railways (PR) has received a consignment of 46 high-speed modern coaches from China,not literal; corrected
 RS-052-030,top_speed,design: up to 160 km/h,capable of up to 160 km/h,"source says capable, not design"
 RS-052-023,summary,Kapurthala rolled out this air conditioned double-deck chair car with 128 seats in 2010. RCF had built 62 AC double-deckers by February 2013.,"Kapurthala rolled out this air conditioned double-deck chair car with 128 seats in 2010, and reports give its speed as either 160 or 130 km/h. RCF had built 62 AC double-deckers by February 2013.",mention source disagreement
+RS-052-016,pictures P02,https://commons.wikimedia.org/wiki/File:Nilgiri_Mountain_Train.jpg,removed,"Coach has two rows of windows, unlike P01; caption gives no type, and the record notes all-metal coaches also went to the line"
+RS-052-016,looks.years,"2006, 2012",2012,"Rested on the removed picture, or not visible in P01"
+RS-052-016,looks.chimney_domes_or_roof_gear,Plain roof with a narrow overhang,,"Rested on the removed picture, or not visible in P01"
+RS-052-016,looks.windows_and_doors,Many side windows; several side doors with tall yellow handrails; four windows across the end,One row of side windows; several side doors with tall yellow handrails; four windows across the end,"Rested on the removed picture, or not visible in P01"
+RS-052-016,looks.colors_and_lettering,Bright blue with a cream or white window band and stripe; red metalwork at the end; FS79 in white in 2012,Bright blue with a cream window band and a cream stripe below it; red metalwork at the end; FS79 in white,"Rested on the removed picture, or not visible in P01"
+RS-052-016,looks.picture_ids_seen,RS-052-016-P01;RS-052-016-P02,RS-052-016-P01,"Rested on the removed picture, or not visible in P01"
