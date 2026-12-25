@@ -10,12 +10,12 @@ All pages were read on December 25, 2026.
 
 ## Choices
 
-- New Zealand pay is mostly the June 23, 2024 rate. A few core jobs also have the June 25, 2023 rate. Every 2024 rate was checked as the 2023 rate plus 4 percent. The later agreement was not looked for, so these are not called today's rates.
-- The New Zealand pay tables print no money sign. The dollar sign comes from page 36 of the same agreement. It does not say which dollar, so the money is "$ (as printed)".
+- New Zealand pay is mostly the June 23, 2024 rate. A few core jobs also have the June 25, 2023 rate. Every 2024 rate was checked as the 2023 rate plus 4 percent, to within one cent. The later agreement was not looked for, so these are not called today's rates.
+- The New Zealand pay tables print no money sign. The dollar sign comes from page 64 of the same agreement, which prints hourly pay from the same schedule as "$38.12 per hour". It does not say which dollar, so the money is "$ (as printed)".
 - One page of that agreement lists staff by name. Nothing was taken from it.
-- Spanish pay is base pay, 16 payments a year, set by group. Only jobs tied to trains, loading or operations were taken. The gazette text does not name Spain, so the country field is empty.
+- Spanish pay is base pay, 16 payments a year, set by group. Only jobs tied to trains, loading or operations were taken. All four pages were read again: they have no clause on place and do not name Spain, so the country field is empty.
 - Sri Lanka operating cost is recurrent spending only. Capital spending is in the 2017 and 2018 summaries.
-- The Sri Lanka 2024 report prints two passenger incomes and two freight incomes for 2024. The income table on page 8, which adds up, was used for the accounts, and the other figures are in the summary.
+- The Sri Lanka 2024 report prints two passenger incomes and two freight incomes for 2024. The income table on page 8, which adds up, was used for the accounts, and the other figures are in the summary and kept as conflicting facts.
 - The reports say "tons" and do not say which ton.
 
 ## Totals checked
@@ -23,6 +23,7 @@ All pages were read on December 25, 2026.
 - Sri Lanka income: 2017 comes out 0.02 million under the printed total; 2018, 2023 and 2024 come out 0.01 million under.
 - Sri Lanka freight by kind in 2018 adds up to the printed 1,837,025 tons.
 - Sri Lanka lines in 2018 add up to 1,465 km. Some are measured from Colombo Fort, so shared track may be counted twice.
+- Sri Lanka lines in 2024 add up to 1,475.04 km; the printed total is 1,475.74.
 
 ## Sites skipped
 
@@ -35,3 +36,6 @@ All pages were read on December 25, 2026.
 ## Gaps
 
 - No fares and no freight rates in this batch.
+
+## After the check
+- 66 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

@@ -1,3 +1,3 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-147-001,Sri Lanka,Sri Lanka Railways,2017,fuel,"Diesel for railway engines and power sets, whole year",3592.0,Rs. Mn (million rupees),year,"Fuel bill for the whole railway in 2017, in millions of rupees. The same table gives 37.80 million liters of diesel used."
-COST-147-002,Sri Lanka,Sri Lanka Railways,2018,fuel,"Diesel for railway engines and power sets, whole year",3858.08,Rs. Mn (million rupees),year,"Fuel bill for the whole railway in 2018, in millions of rupees. The same table gives 37.57 million liters of diesel used."
+COST-147-001,Sri Lanka,Sri Lanka Railways,2017,fuel,"Fuel for railway engines and power sets, whole year",3592.0,Rs. Mn (million rupees),year,"Fuel bill for railway engines and power sets in 2017, in millions of rupees. The same table gives 37.80 million liters of diesel used."
+COST-147-002,Sri Lanka,Sri Lanka Railways,2018,fuel,"Fuel for railway engines and power sets, whole year",3858.08,Rs. Mn (million rupees),year,"Fuel bill for railway engines and power sets in 2018, in millions of rupees. The same table gives 37.57 million liters of diesel used."
