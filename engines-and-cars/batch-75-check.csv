@@ -1,0 +1,109 @@
+id,field,old value,new value,reason
+RS-075-002,maker.source_link,https://en.wikipedia.org/wiki/Outeniqua_Transport_Museum,https://sahris.sahra.org.za/sites/default/files/objectdocs/Private%201.pdf,better source names the maker
+RS-075-002,maker.source_type,Wikipedia,government heritage register (Transnet paper),better source names the maker
+RS-075-002,maker.exact_quote,"JJ Beijnes, Haarlem, Holland","built by JJ Beijnes, Haarlem, Holland",better source names the maker
+RS-075-004,railroad,Uganda Railway,,no opened page ties coach No. 12 to a named railway
+RS-075-004,railroad,Uganda Railway,,no opened page ties coach No. 12 to a named railway
+RS-075-004,track_gauge,"1,000 mm (the railway's gauge)",,no opened page ties coach No. 12 to a named railway
+RS-075-004,track_gauge,"1,000 mm (the railway's gauge)",,no opened page ties coach No. 12 to a named railway
+RS-075-004,name,Uganda Railway coach No. 12 (Ryall's coach),First-class coach No. 12 (Ryall's coach),no opened page ties coach No. 12 to a named railway
+RS-075-004,name.value,Uganda Railway coach No. 12 (Ryall's coach),First-class coach No. 12 (Ryall's coach),no opened page ties coach No. 12 to a named railway
+RS-075-004,summary,Coach No. 12 was built in 1899 as a first-class vehicle and is shown outdoors at the Nairobi Railway Museum. A lion entered it and killed Charles Ryall.,Coach No. 12 was built in 1899 as a first-class vehicle and is shown outdoors at the Nairobi Railway Museum. A lion entered the carriage where Charles Ryall was waiting and dragged him to his death.,reworded to the quotes
+RS-075-006,railroad.value,South African Railways (type letter),Central South African Railways,page names the CSAR works; the SAR did not exist in 1909
+RS-075-006,railroad.exact_quote,Four coaches of this type were placed in service during 1909 and 1910,having been built in Pretoria works of the then (Central South African Railways),page names the CSAR works; the SAR did not exist in 1909
+RS-075-006,railroad,South African Railways (type letter),Central South African Railways,see fact
+RS-075-006,country.exact_quote,Built in = Pretoria Shops,having been built in Pretoria works of the then (Central South African Railways),plainer quote
+RS-075-006,maker.exact_quote,Built in = Pretoria Shops,having been built in Pretoria works of the then (Central South African Railways),quote used an equals sign from a table
+RS-075-006,replaced_by,No. 5092 itself became a third-class coach in 1963,,a conversion of one car is not a replacement
+RS-075-006,replaced_by,No. 5092 itself became a third-class coach in 1963,,a conversion of one car is not a replacement
+RS-075-006,summary,"Four M-19 coaches came from the Pretoria shops in 1909 and 1910, each seating 20 first-class and 28 second-class passengers. No. 5092 was converted to third class in August 1963.","Four M-19 coaches entered service in 1909 and 1910, the first built at the Pretoria works of the Central South African Railways. Each seated 20 first-class and 28 second-class passengers.",conversion removed; railroad added
+RS-075-007,name.source_link,https://sahris.sahra.org.za/sites/default/files/objectdocs/A-series%20-%20Dining%20car%20210.pdf,https://en.wikipedia.org/wiki/Outeniqua_Transport_Museum,old quote did not show the types
+RS-075-007,name.source_type,government heritage register (Transnet paper),Wikipedia,old quote did not show the types
+RS-075-007,name.exact_quote,"Dining car No 210 is represented Dining car 196 and 199, identical to each other",Type = A-22/AA23,old quote did not show the types
+RS-075-007,railroad.exact_quote,A total of 93 Dining cars were built during the period 1897 to 1938 with numbers 101 to 341.,"S.A.R – Types of Main Line Saloons 3'6"" Gauge - Chief Mechanical Engineers",old quote did not name the railway
+RS-075-007,survivors_today.exact_quote,"Dining car No 210 is represented Dining car 196 and 199, identical to each other","196 Tewani A - 22 1924 Museum, George Good",old quote did not show the place
+RS-075-007,survivors_today,,"No. 199 Umfolozi at the museum in George (undated paper, read 25 Dec 2026)",second car shown
+RS-075-007,survivors_today.value,"No. 196 Tewani and No. 199 Umfolozi at the museum in George (undated paper, read 25 Dec 2026)","No. 196 Tewani at the museum in George (undated paper, read 25 Dec 2026)",one car per quote
+RS-075-007,first_built,,1923 for Nos. 200 and 201 (car list on the same page),page disagrees with itself
+RS-075-007,first_built.value,1924,1924 (type heading),type heading
+RS-075-007,first_built,1924,1924 (type heading); 1923 for Nos. 200 and 201 (car list on the same page),both dates kept
+RS-075-007,maker,,Birmingham Railway Carriage & Wagon Company (No. 211),13th set was built elsewhere
+RS-075-007,maker,Pretoria shops (195-200) and Durban shops (201-206),Pretoria shops (195-200) and Durban shops (201-206); Birmingham Railway Carriage & Wagon Company (No. 211),13 includes No. 211
+RS-075-007,retired,1980,1978 to 1980,car list shows both years
+RS-075-007,retired.value,1980,1980 (last cars),car list shows 1978 for several cars
+RS-075-007,retired,,1978 (first cars),car list
+RS-075-007,summary,"These two-car dining sets entered service in 1924: one car held a 46-seat saloon with a bar, the other the kitchen, pantry and staff quarters. Nos. 196 and 199 are listed as preserved at George.","These two-car dining sets of the South African Railways are dated 1924, though the same page gives 1923 for two of them; one car held a 46-seat saloon with a bar, the other the kitchen, pantry and staff quarters. Nos. 196 and 199 are listed as preserved at George.",disagreement stated
+RS-075-011,railroad.exact_quote,specifically ordered for use on the Governor-General's White Train,one of the most luxurious diners in service on the South African Railways (SAR),quote now names the railway
+RS-075-011,retired.value,"August 1975, when the White Train was withdrawn","1975, end of White Train service",old quote was about another car
+RS-075-011,retired.exact_quote,When the 'White Train' was withdrawn from service in August 1975,"The coach which was renumbered 49 in 1969, served on the White Train from June 1947 to 1975",old quote was about another car
+RS-075-011,retired,"August 1975, when the White Train was withdrawn","1975, end of White Train service",see fact
+RS-075-011,survivors_today.value,"listed among the coaches of the Outeniqua Transport Museum, George (stored page of 21 Dec 2026)","owned by the Transnet Heritage Foundation, Outeniqua Transport Museum (stored page of 21 Dec 2026)",old quote did not show this
+RS-075-011,survivors_today.exact_quote,The coach which was renumbered 49 in 1969,Owned by Transnet Heritage Foundation (Outeniqua Transport Museum),old quote did not show this
+RS-075-011,survivors_today,"listed among the coaches of the Outeniqua Transport Museum, George (stored page of 21 Dec 2026)","owned by the Transnet Heritage Foundation, Outeniqua Transport Museum (stored page of 21 Dec 2026)",see fact
+RS-075-012,number_built.exact_quote,each of sixteen coaches,identical trains each of sixteen coaches,fuller quote
+RS-075-012,what_it_pulled.exact_quote,The train accommodates 108 passengers,at the start of its 998-mile journey to Pretoria,quote now shows the route
+RS-075-012,summary,"Union Carriage & Wagon built two sixteen-coach Blue Train sets that entered service in September 1972, each train carrying 108 passengers. The coaches ride on air-sprung, self-levelling bogies.","Union Carriage & Wagon built two sixteen-coach Blue Train sets that entered service in September 1972, each train carrying 108 passengers. The coaches ride on air-sprung, self-levelling bogies. The price is given as about £2·7 million for both trains in one source and R4.5 million in another.",price disagreement stated
+RS-075-012,summary,"Union Carriage & Wagon built two sixteen-coach Blue Train sets that entered service in September 1972, each train carrying 108 passengers. The coaches ride on air-sprung, self-levelling bogies. The price is given as about £2·7 million for both trains in one source and R4.5 million in another.","Union Carriage & Wagon built two sixteen-coach Blue Train sets that entered service in September 1972, each train carrying 108 passengers on air-sprung bogies. One source puts the cost at about £2·7 million and another at R4.5 million.",two sentences
+RS-075-013,first_built.value,1998,1998 (first coaches due in service that October),article was written before delivery
+RS-075-013,first_built,1998,1998 (first coaches due in service that October),see fact
+RS-075-013,railroad.exact_quote,All windows are 6mm armour plated glass inscribed with the railway's monogram.,inscribed with the railway’s monogram.,quote matched the page
+RS-075-013,summary,"NRZ ordered these welded corten steel coaches from More Wear Industries and Union Carriage & Wagon for its inter-city trains, with first deliveries in 1998. Standard class cars have 68 reclining seats.","NRZ ordered 58 coaches from More Wear Industries and Union Carriage & Wagon for its main inter-city routes, with the first due in service in October 1998. Standard class cars were to have 68 reclining seats.","plan, not delivery; unsourced steel wording dropped"
+RS-075-014,price_new,,R250 million (tender for 37 coaches),found while checking new-build question
+RS-075-014,price_new,,R250 million (tender for 37 coaches),see fact
+RS-075-014,known_faults,,bogies were not new when delivered (the maker's own statement),found while checking new-build question
+RS-075-014,known_faults,,bogies were not new when delivered (the maker's own statement),see fact
+RS-075-014,summary,"Botswana Railways ordered 37 coaches from Transnet, built at the Koedoespoort and Salt River plants. The first 22 reached Gaborone in late March 2016.","Botswana Railways ordered 37 coaches from Transnet, and the first 22 reached Gaborone in late March 2016. Press reports questioned whether they were new; the maker said they were, apart from the bogies.",dispute stated
+RS-075-015,maker.value,"CRRC Qishuyan, China (as named in 2017)","CRRC Qishuyan, China (International Railway Journal, 2017)",sources disagree
+RS-075-015,maker,,"CRRC Puzhen, China (The Paper, 2017, citing the maker)",sources disagree
+RS-075-015,maker,"CRRC Qishuyan, China (as named in 2017)","CRRC Puzhen, China (The Paper, citing the maker); CRRC Qishuyan, China (International Railway Journal)",both kept
+RS-075-015,top_speed,,design: 120 km/h (coach rating),found while checking the maker
+RS-075-015,top_speed,,design: 120 km/h (coach rating),see fact
+RS-075-015,first_built.value,"2017 (first arrival, 29 January)","2017 (first arrival, January)",day differs between sources
+RS-075-015,first_built,"2017 (first arrival, 29 January)","2017 (first arrival, January)","a Kenyan newspaper implies 28 January, not 29"
+RS-075-015,summary,"The first Mombasa-Nairobi standard-gauge coaches arrived from China in January 2017, with 118 places in each second-class car and 72 seats in each first-class car. CRRC had delivered 41 coaches for the line by mid-2024.","The first Mombasa-Nairobi standard-gauge coaches arrived in January 2017, with 118 places in each second-class car and 72 seats in each first-class car. One source names CRRC Puzhen as their builder and another CRRC Qishuyan.",builder disagreement stated
+RS-075-016,first_built,,"2022 (first 14 delivered, November)",first delivery found
+RS-075-016,first_built,,"2022 (first 14 delivered, November)",first delivery found
+RS-075-016,first_built,,"2022 (first 14 delivered, November)",see facts
+RS-075-016,summary,"Sung Shin Rolling Stock Technology of South Korea built these coaches for Tanzania's new standard-gauge line, with 59 planned. Business-class cars carry 45 passengers and economy-class cars 78.","Sung Shin Rolling Stock Technology of South Korea built these coaches for Tanzania Railways Corporation, with 59 planned and the first 14 delivered in November 2022. Business-class cars carry 45 passengers and economy-class cars 78.",standard-gauge wording trimmed; first delivery added
+RS-075-020,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-020,kind (quote),formed of two power cars and eight intermediate trailers.,"formed of two power cars and eight intermediate trailers,",quote shows it is self-propelled
+RS-075-024,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-024,kind (quote),"Out of the ten sets built, 7 had been converted to coaching stock,",Sentinel-Cammell Steam Railcar No. 5208,quote shows it is self-propelled
+RS-075-026,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-026,kind (quote),"19 personnes peuvent monter à bord, installées sur des fauteuils en rotin qui glissent sur le parquet à chaque virage.",Sa gueule d'autobus roulant sur rail avec des pneus en caoutchouc fut imaginée par un certain André Michelin,quote shows it is self-propelled
+RS-075-027,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-027,kind (quote),"With a total length of 110 metres, the train has six cars and can accommodate 254 passengers.",It is a bimodal train (diesel or 25kV electric) capable of running at speeds of 160 km/h.,quote shows it is self-propelled
+RS-075-028,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-028,kind (quote),offers a maximum capacity of 531 passengers distributed through first and second class.,The Coradia Polyvalent for Senegal is a mainline dual-mode train (diesel and electric-25kV),quote shows it is self-propelled
+RS-075-029,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-029,kind (quote),The single-class units will have 136 seats and space for up to 1000 standing passengers,STADLER has begun rolling out 64 four-car Flirt EMUs ordered by SNTF for Alger suburban services at a cost of SFr600m.,quote shows it is self-propelled
+RS-075-030,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-030,kind (quote),The two-car units have 53 seats in the 'comfortable' class and 64 in 'economical' class.,TUNISIA: CSR Nanjing Puzhen has begun delivery of a fleet of diesel multiple-units ordered by state railway SNCFT.,quote shows it is self-propelled
+RS-075-031,kind,passenger car,railcar and multiple unit,self-propelled set
+RS-075-031,kind (quote),The DMU trains launched consist of 2 locomotives and 6 trailer units connected by push-pull locomotive traction.,"two DMUs developed by CRRC Ziyang Co., Ltd at its capital Khartoum",quote shows it is self-propelled
+RS-075-019,price_new,"€157m, the contract for the first order","€157m, the contract for six trainsets including eight years of maintenance",source says the sum includes maintenance
+RS-075-021,survivors_today,"Carriage 1066 listed as operating at the Welshpool & Llanfair Light Railway, Wales (page checked 2026-12-25)","Carriage 1066 listed as operating at a 27 April 2025 event on the Welshpool & Llanfair Light Railway, Wales (page checked 2026-12-25)","page is for a dated 2025 event, not a present list"
+RS-075-021,railroad (quote),SLR Carriage 1207,former Sierra Leone Government Railway bogie carriages,quote names the railway in full
+RS-075-021,wheel_arrangement (new fact),,bogie,tag bogie had no fact
+RS-075-021,summary,These 2 ft 6 in gauge carriages were built in Gloucester in 1961 to mark Sierra Leone's independence. Carriage 1066 was listed as operating on the Welshpool & Llanfair Light Railway in Wales when checked on 25 December 2026.,These 2 ft 6 in gauge bogie carriages were built in Gloucester in 1961 for Sierra Leone's independence celebrations. Carriage 1066 was listed as operating at an April 2025 event on the Welshpool & Llanfair Light Railway in Wales.,follows the dated page
+RS-075-022,name,"Queen's Coach, Sierra Leone Government Railway","Queen's Coach of 1961, Sierra Leone",no opened page names the railway for this coach
+RS-075-023,railroad,Nigerian Railway Corporation (NRC),Nigerian Railways,old quote was about 24 coaches with no link to Tangshan; re-sourced
+RS-075-023,railroad (quote),The NRC said the 24 coaches would run 16 daily trips when operations commence next month.,"NIGERIAN Railways (NR) has begun trial operation on the 156km $US 1.5bn Lagos - Ibadan railway,",re-sourced
+RS-075-023,number_built,60 coaches ordered,60 coaches ordered; a 2021 magazine says 64 supplied,second source disagrees
+RS-075-023,number_built (new fact),,64 coaches supplied,added from opened page
+RS-075-023,summary,CRRC Tangshan took an order for 60 passenger coaches for Nigeria. They were to serve the 156 km Lagos-Ibadan line.,CRRC Tangshan took an order for 60 passenger coaches for the 156 km Lagos-Ibadan line in Nigeria. A 2021 magazine says it supplied 64.,states the disagreement
+RS-075-024,fuel_or_current,steam,"steam, oil-fired boiler",quote for steam did not state the fuel
+RS-075-024,fuel_or_current (quote),"Sentinel constructed the boilers, engines and auxiliaries,",The boiler is a Woolnough 'three drum' marine type and is oil-fired.,states the fuel
+RS-075-026,first_built,,1932 for the first Micheline in Madagascar; a travel article says this group arrived in 1952,state the date conflict
+RS-075-026,first_built (new fact),,first Micheline ran in Madagascar in 1932,added from opened page
+RS-075-026,first_built (new fact),,this group arrived in Madagascar in 1952,added from opened page
+RS-075-026,summary,These Micheline railcars carried 19 passengers in rattan armchairs as renovated. Three of the seven were renovated by Madarail and returned to the rails in 2008.,"Three of seven of these 19-passenger Micheline railcars were renovated by Madarail to run again in 2008. A newspaper says the first Micheline ran in Madagascar in 1932, while a travel article says this group arrived in 1952.",states the date conflict
+RS-075-027,country (quote),"connecting Algiers to the cities of Oran, Annaba, Constantine and Bechar.","connecting Algiers to the cities of Oran, Annaba, Constantine and Bechar,",page has a comma
+RS-075-027,what_it_pulled (quote),"connecting Algiers to the cities of Oran, Annaba, Constantine and Bechar.","connecting Algiers to the cities of Oran, Annaba, Constantine and Bechar,",page has a comma
+RS-075-028,maker (quote),Alstom's site in Reichshoffen leads the manufacturing and validation of the trains.,Alstom’s site in Reichshoffen leads the manufacturing and validation of the trains.,curly apostrophe on page
+RS-075-030,name (quote),The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h.,"The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h,",page has a comma
+RS-075-030,number_built (quote),The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h.,"The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h,",page has a comma
+RS-075-030,track_gauge (quote),The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h.,"The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h,",page has a comma
+RS-075-030,top_speed (quote),The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h.,"The contract signed in March 2009 covers 12 standard gauge DMUs with a top speed of 160 km/h,",page has a comma
+RS-075-030,capacity (quote),The two-car units have 53 seats in the 'comfortable' class and 64 in 'economical' class.,The two-car units have 53 seats in the ‘comfortable’ class and 64 in ‘economical’ class.,curly quotes on page
+RS-075-025,record,Ganz streamlined diesel rail-car for the Egyptian State Railways,,whole record dropped: rests only on an enthusiast-run site; no other source found

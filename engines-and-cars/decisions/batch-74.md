@@ -1,0 +1,142 @@
+
+## Checking (2026-12-25 15:21 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-74-check.csv. No record was removed.
+- 26 records have a usable picture (Commons only was searched).
+- Several records rest mainly on Wikipedia (005-008, 010, 014, 015, Uerdingen railbus, ETA 150).
+- One picture that may show a rebuilt car of another type was removed (007).
+- No Luxembourg record: none found.
+
+## Calls and gaps by record
+
+- RS-074-001: Maker's own press release is the main source; its record claims are quoted, not checked independently.
+- RS-074-001: Caradisiac gives 1952 as the end of the 'adventure'; its wording does not say whether that is the end of service, so retired is blank.
+- RS-074-001: searched, none found: cab, interior, drawing
+- RS-074-002: The printed conversion of 95 k.p.h. to 69.023 m.p.h. is wrong arithmetic (95 km/h is about 59 mph) and was not used.
+- RS-074-002: Unladen weight and engine output (140, Hispano-Suiza six-cylinder) are garbled in the scanned text ('6i tons', '140 blip') and were left out.
+- RS-074-002: Kind of ton is not stated.
+- RS-074-002: searched, none found: any view
+- RS-074-002 (pictures): Museum car XM 5005 was not used: nothing found shows it is the 1933 36-seat type in the record
+- RS-074-002 (pictures): Commons file "Autorail micheline Nord ZZ 10 (puis ZZ 51).jpg" (page ID 174900683, about 1933) is tagged public domain with only a Flickr account as source, so not usable; it was not opened and its type is not confirmed
+- RS-074-003: Power figures differ: owning society 340 or 360 hp, Wikipedia 250 kW (335 hp). Both kept.
+- RS-074-003: CFTVA keeps X 3817 and X 3853 on its trains page; the page does not give a count of survivors, so that field is blank.
+- RS-074-003: searched, none found: cab, interior, drawing
+- RS-074-004: Heritage file is on X 2830; seats and the 54 t weight are after modernization. The file's 'usually runs' wording is undated, so it was not used as a present-day fact.
+- RS-074-004: Railroad left blank because no quoted line names SNCF.
+- RS-074-004: searched, none found: cab, interior, drawing
+- RS-074-005: The Wikipedia page contradicts itself on power (6,450 or 6,800 kW), first speed (270 or 260 km/h) and number of preserved items. Both power figures are kept.
+- RS-074-005: The page's service dates end in 2020 in the data box but December 2019 in the text.
+- RS-074-005: searched, none found: front, cab, interior, drawing
+- RS-074-005 (pictures): Original orange livery not found in the searches made
+- RS-074-006: Survivors of the class were later rebuilt with a fourth car as ETR 220, 230 and 240; figures here are for the original three-car form.
+- RS-074-006: searched, none found: front, cab, interior, drawing
+- RS-074-006 (pictures): Other files named ETR 200 or ETR 300 show newer Naples and Fortaleza trains, not these classes
+- RS-074-007: Top speed differs: 200 km/h on Wikipedia, 180 km/h in the FS Foundation release. Both kept.
+- RS-074-007: The build-end year on Wikipedia is only 'c. 1958/59', so last_built is blank.
+- RS-074-007: searched, none found: cab, interior, drawing
+- RS-074-008: Wikipedia's data box also gives 6 January 2015 as the end of service; the text says December 2014.
+- RS-074-008: Weight is not given by either source.
+- RS-074-008: searched, none found: cab, interior, drawing
+- RS-074-009: The museum page describes a scale model of No. 1001 and gives data on the real railcar; the 394 kW and dates are the prototype's. The model's size and weight were not used.
+- RS-074-009: Wikipedia counts 12 Red Arrows including the later double units, so number_built is blank.
+- RS-074-009: After a collision in 1952 No. 1001 was lengthened by 2.6 m (Wikipedia); no full length was found.
+- RS-074-009: searched, none found: exterior, drawing
+- RS-074-010: The museum's dining car count of 54 seats differs from Wikipedia's 56.
+- RS-074-010: The class later became second-class EuroCity stock with other seat numbers, not listed in the row.
+- RS-074-010: searched, none found: drawing
+- RS-074-011: Data sheet covers the RABe 521 (8.3.21) version; other SBB FLIRT versions are not separated.
+- RS-074-011: The data sheet names no publisher; it is hosted on the EPFL university site.
+- RS-074-011: The article says 42 ordered with options; the total later built for SBB was not taken, because the SBB page mixes several versions.
+- RS-074-011: searched, none found: cab, drawing
+- RS-074-012: Museum figures describe the two-car type of set No. 386. The whole Mat '54 family is larger, so 68 is not the family total.
+- RS-074-012: Power and seats are not on the museum page and were left blank.
+- RS-074-012: searched, none found: side, cab, interior, drawing
+- RS-074-013: Length, weight and seats are for the single coach, not the two-car set.
+- RS-074-013: searched, none found: cab, interior, drawing
+- RS-074-014: Only Wikipedia was found with technical data. Its data box also lists a later period of use, 1967 to 1988, not explained in the row.
+- RS-074-014: searched, none found: cab, drawing
+- RS-074-015: Only Wikipedia was opened for this train. S-112 is a follow-up version and is counted with the S-102 as the page does.
+- RS-074-015: searched, none found: cab, drawing
+- RS-074-016: Rebuilt broad gauge railcars became the CP 0350 series; the CP page says some still run on the Leste line but gives no date or count.
+- RS-074-016: searched, none found: cab, interior, drawing
+- RS-074-016 (pictures): A 2009 view of 0350 was opened but not used: the car is tiny in a landscape
+- RS-074-017: One record for both cars: they were mechanically similar and ordered together.
+- RS-074-017: Sources disagree on power (1,000 HP museum, 1,475 hp Wikipedia); both kept.
+- RS-074-017: Siemens gives 201 km/h as the first run above 200; Wikipedia gives 206 km/h for the Siemens car.
+- RS-074-017: The museum page is about a 1906 Siemens & Halske model; only its text on the real car is used.
+- RS-074-017: searched, none found: AEG car, cab, interior, drawing
+- RS-074-017 (pictures): License section read: tagged PD-old-70-expired although the photographer is unknown; traced to the 1903 magazine page. Marked DO NOT USE because the author is not shown; the coordinator may review
+- RS-074-018: Counts differ (178 ordered, 168 double railcars); both kept.
+- RS-074-018: The society prints the length as "25.650 mm", which is read here as 25.650 m.
+- RS-074-018: Technical figures are those of the preserved 1913 unit; other units may differ.
+- RS-074-018: searched, none found: cab, drawing
+- RS-074-018 (pictures): A third-class interior in a 1911 book (page ID 147874039) was found but not opened or listed: when its author died is not shown
+- RS-074-018 (pictures): Photographer unknown; traced to a 1909 magazine but the full license section was not read. Marked DO NOT USE; the coordinator may review
+- RS-074-019: The DB Museum data table (1906, 18.592 mm, 78.2 t, 1,180 PS, 100 km/h) plainly belongs to another vehicle, so none of it was used; only the running text was.
+- RS-074-019: Wikipedia gives an average of 124 km/h where the museum gives 125.6 km/h.
+- RS-074-019: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-019: searched, none found: cab, interior, drawing
+- RS-074-020: Wikipedia mentions 10,000 Reichsmarks without saying in the quoted text that it was a price when new, so price_new is blank.
+- RS-074-020: Wikipedia lists Kruckenberg as manufacturer; maker is left blank and he is given as designer.
+- RS-074-020: Wikipedia names both twin 6-cylinder engines and a V12 petrol engine; the text for the car as built is used.
+- RS-074-020: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-020: searched, none found: side, cab, interior, drawing
+- RS-074-021: Wikipedia only: other pages found were enthusiast sites, news or a general culture page.
+- RS-074-021: Wikipedia gives 1933 for the Austro-Daimler car through a cut sentence; confirm.
+- RS-074-021: First built for Austria or for PKP is not settled by the quoted text; Poland is used because the class ran for PKP.
+- RS-074-021: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-021: Checker: dzieje.pl (Polish Press Agency history site, quoting a railway museum historian) now supports the key facts; the technical table is still Wikipedia only.
+- RS-074-021: searched, none found: cab, interior, drawing
+- RS-074-022: Length, weight, seats and the total built were found only on an enthusiast page (V63 Gigant Club), so they are not used.
+- RS-074-022: Telex says one car, the Tas, was protected by the Transport Museum after 1975, but its wording was not checked closely enough to state a survivor.
+- RS-074-022: searched, none found: any view
+- RS-074-022 (pictures): Grouped Commons searches for Árpád, Ganz and MÁV railcar names found no picture of this railcar
+- RS-074-023: The heritage journal also quotes a 1960 museum report giving 1935 as the year built; 1936 is used.
+- RS-074-023: The csg.com page puts the renovation, with the depository, at 118 million crowns; that is not a price when new.
+- RS-074-023: The csg.com page was reached by a redirect from czechoslovakgroup.com.
+- RS-074-023: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-023: searched, none found: cab, drawing
+- RS-074-024: The infobox figures are taken as those of the VT 95, because they sit under that class; confirm in a DB leaflet.
+- RS-074-024: Only shop, model and Wikipedia pages were found for the technical data.
+- RS-074-024: The subject of the 2000 sentence is taken to be the last DB railbuses.
+- RS-074-024: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-024: searched, none found: cab, interior, drawing
+- RS-074-025: Wikipedia only; no museum or maker page with data was found.
+- RS-074-025: Builder counts in brackets are as printed; SSW and Wegmann have none.
+- RS-074-025: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-025: searched, none found: interior, drawing
+- RS-074-026: Wikipedia calls the preserved train operational; this was not confirmed elsewhere, so only "preserved" is stated.
+- RS-074-026: Class 602 (gas turbine rebuild) is covered here, not as a separate record.
+- RS-074-026: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-026: Checker: the Wikipedia text gives 230 t for a seven-unit train and its data box 214 t; both kept.
+- RS-074-026: searched, none found: cab, interior, drawing
+- RS-074-027: The start year, weight and power differ between the two sources; all kept.
+- RS-074-027: Single-number quotes are cells of Table 1 in Terczyński (issue 5-6/2010).
+- RS-074-027: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-027: searched, none found: cab, interior, drawing
+- RS-074-027 (pictures): Year left blank: the page says March 5, 2017 but the camera data says October 26, 2013
+- RS-074-028: Wikipedia only for data; the VR page was not opened.
+- RS-074-028: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-028: Checker: a Polish trade journal (Graff), Alstom and VR now support count, gauge, size, power and speed; the rest is Wikipedia only.
+- RS-074-028: searched, none found: cab, interior, drawing
+- RS-074-029: A newspaper of March 24, 2014 says parts of a train were being fully rebuilt at Neustrelitz; the outcome was not found.
+- RS-074-029: Only the opening of the TRID abstract was seen word for word; "series" there is read as trains, as Wikipedia also counts 3.
+- RS-074-029: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-029: searched, none found: interior, drawing
+- RS-074-030: Whether the 200 kN is per power car or per train is not stated in the quoted text.
+- RS-074-030: Seat counts differ by date and layout; both kept.
+- RS-074-030: The maker paper marks 30 years of ICE, so it is dated here as 2021; no date was read on it.
+- RS-074-030: "First ICE class" in the summary follows the first regular ICE train quote.
+- RS-074-030: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-030: Checker: the maker paper is dated Munich, 26 May 2021. Wikipedia also gives 7,600 kW for sets with newer converters.
+- RS-074-030: searched, none found: cab, interior, drawing
+- RS-074-031: The contract sum stands near the order for 20 trains (power unit plus 5 cars) in the KTH slides, but the slide does not tie them together in one sentence.
+- RS-074-031: Seat numbers are given per car only, so capacity is blank.
+- RS-074-031: KTH slides by Evert Andersson, dated November 21, 2012.
+- RS-074-031: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-031: searched, none found: cab, interior, drawing
+- RS-074-032: Wikipedia gives both 153 and 202 as the total built and 1986-2001 as construction years in its infobox; the text figure of 153 (1989-98) is used.
+- RS-074-032: Wikipedia contradicts itself on when Israel retired its sets, so that is left out.
+- RS-074-032: The date of the encyclopedia's fleet figure is not given, so survivors_today is blank.
+- RS-074-032: Wikipedia infobox figures are quoted as the cell text only.
+- RS-074-032: searched, none found: cab, interior, drawing

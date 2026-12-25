@@ -180,4 +180,5 @@ RS-074-030,row.power,"9,600 kW per trainset","9,600 kW per trainset (as built)",
 RS-074-030,row.top_speed,design: 280 km/h; test: 288 km/h,"design: 280 km/h; test: 288 km/h by a shortened train in Switzerland, 2007; test: 310 km/h between Fulda and Würzburg",row matched to facts
 RS-074-030,row.length,358 m (as now run); 410.70 m with 14 cars,358 m (2021 maker paper); 410.70 m with 14 cars,row matched to facts
 RS-074-032,summary,"Denmark's three-car diesel InterCity train runs on four bogies, two of them shared, and can run with up to five sets coupled. The design was also sold to Sweden and Israel.","Denmark's three-car diesel InterCity train runs on four bogies, two of them shared, and can run with up to five sets coupled; sources differ on its weight. The design was also sold to Sweden and Israel.",summary matched to facts / names disagreement
+RS-074-001,P02 view,front,three-quarter,The picture shows the nose and the full left-hand side at an angle
 RS-074-007,picture P02,Surviving end car at Santhia,removed,"may be a rebuilt ETR 252 car, not an original ETR 300"
