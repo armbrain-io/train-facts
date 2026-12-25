@@ -1,0 +1,15 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-214-001,Finland,Finnish State Railways,1924,January,goods of all kinds,609.0,thousand tons,,,,,"Goods carried in January 1924. Goods sent on credit are left out until the end of the year, a footnote says."
+SHIP-214-002,Finland,Finnish State Railways,1924,April,goods of all kinds,712.2,thousand tons,,,,,"Goods carried in April 1924. Goods sent on credit are left out until the end of the year, a footnote says."
+SHIP-214-003,Finland,Finnish State Railways,1924,July,goods of all kinds,868.1,thousand tons,,,,,"Goods carried in July 1924, twice as much as in December. Goods sent on credit are left out until the end of the year, a footnote says."
+SHIP-214-004,Finland,Finnish State Railways,1924,October,goods of all kinds,700.1,thousand tons,,,,,"Goods carried in October 1924. Goods sent on credit are left out until the end of the year, a footnote says."
+SHIP-214-005,Finland,Finnish State Railways,1924,December,goods of all kinds,426.8,thousand tons,,,,,"Goods carried in December 1924, about half of July. Goods sent on credit are left out until the end of the year, a footnote says."
+SHIP-214-006,Finland,Finnish State Railways,1937,January,goods of all kinds,1075.6,thousand tons,,,,,Goods carried in January 1937.
+SHIP-214-007,Finland,Finnish State Railways,1937,July,goods of all kinds,1496.4,thousand tons,,,,,Goods carried in July 1937.
+SHIP-214-008,Finland,Finnish State Railways,1937,December,goods of all kinds,1208.6,thousand tons,,,,,Goods carried in December 1937.
+SHIP-214-009,Finland,Finnish State Railways,1951,February,goods of all kinds,1285,thousand tons,,,,,Goods carried in February 1951.
+SHIP-214-010,Finland,Finnish State Railways,1951,August,goods of all kinds,1889,thousand tons,,,,,Goods carried in August 1951.
+SHIP-214-011,Finland,Finnish State Railways,1951,December,goods of all kinds,1497,thousand tons,,,,,Goods carried in December 1951.
+SHIP-214-012,Finland,Finnish State Railways,1954,January,goods of all kinds,1292,thousand tons,,,,,Goods carried in January 1954.
+SHIP-214-013,Finland,Finnish State Railways,1954,July,goods of all kinds,1581,thousand tons,,,,,Goods carried in July 1954.
+SHIP-214-014,Finland,Finnish State Railways,1954,October,goods of all kinds,1645,thousand tons,,,,,Goods carried in October 1954.

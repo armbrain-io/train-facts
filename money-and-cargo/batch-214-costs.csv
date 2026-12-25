@@ -1,0 +1,14 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-214-001,Greece,,1955,everyday price,lamp oil (Leuchtöl),3.52,drachmas,kilogram,"Average Athens shop price over the year, from monthly prices."
+COST-214-002,Greece,,1959,everyday price,lamp oil (Leuchtöl),3.51,drachmas,kilogram,"Average Athens shop price over the year, from monthly prices."
+COST-214-003,Greece,,1955,everyday price,potatoes (Kartoffeln),2.22,drachmas,kilogram,"Average Athens shop price over the year, from monthly prices."
+COST-214-004,Greece,,1959,everyday price,potatoes (Kartoffeln),2.60,drachmas,kilogram,"Average Athens shop price over the year, from monthly prices."
+COST-214-005,Greece,,1955,everyday price,coffee (Kaffee),77.55,drachmas,kilogram,"Average Athens shop price over the year, from monthly prices."
+COST-214-006,Greece,,1959,everyday price,coffee (Kaffee),69.08,drachmas,kilogram,"Average Athens shop price over the year, from monthly prices."
+COST-214-007,Greece,,1955,everyday price,sugar (Zucker),11.14,drachmas,kilogram,"Average Athens shop price over the year, from monthly prices."
+COST-214-008,Greece,,1955,everyday price,cigarettes (Zigaretten),4.70,drachmas,other: 22 cigarettes,"Average Athens shop price over the year, from monthly prices."
+COST-214-009,Finland,,,everyday price,"a day's work by a temporary labourer, summer",2.50,marks (as printed),day,"Farm day pay, printed as 2½ marks. The book gives it for the wealthier farm districts and calls it pay of 'now'; the page read has no date."
+COST-214-010,Finland,,,everyday price,"a day's work by a temporary labourer, winter",1.75,marks (as printed),day,Farm day pay in winter. The book gives it for the wealthier farm districts and calls it pay of 'now'; the page read has no date.
+COST-214-011,Finland,,,everyday price,"a day's work by a woman, summer",1.30,marks (as printed),day,Farm day pay for a woman in summer; in winter it is 1 mark. The book gives it for the wealthier farm districts and calls it pay of 'now'; the page read has no date.
+COST-214-012,Finland,,,everyday price,"a day's work by a man with a cart and horse, summer",4.60,marks (as printed),day,Day pay for a man who brings a cart and horse. The book gives it for the wealthier farm districts and calls it pay of 'now'; the page read has no date.
+COST-214-013,Finland,,,everyday price,"a day's work by a man with a cart and horse, winter",3.20,marks (as printed),day,Day pay for a man who brings a cart and horse. The book gives it for the wealthier farm districts and calls it pay of 'now'; the page read has no date.
