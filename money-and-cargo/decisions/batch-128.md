@@ -13,3 +13,8 @@
 - Skipped: the study of a Nord railway track layer (1901-1902) on ouvriersdeuxmondes.huma-num.fr. Its text page opened, but the page scans are closed by their host from 22 December to 4 January as a security measure. The typed text warns of errors, so nothing was taken; it is in the leads file.
 - Skipped: temis.documentation.developpement-durable.gouv.fr (1970s transport books) did not load in the browser. The page fetcher gave only a stored copy, used for page numbers in the leads file and for no figure.
 - Gaps: still nothing for the 1970s accounts and cargo, and little railway pay by job outside the 1860s, 1995 and 2024.
+- Check: pay in seven town trades (1911 and October 1934) was moved from wages to costs as everyday prices, COST-128-017 to COST-128-030; WAGE-128-001 to WAGE-128-014 are retired.
+- Check: the 1985 and 1991 to 1993 goods tables count some road traffic in the full-wagon total; the summaries now say so.
+
+## After the check
+- 85 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
