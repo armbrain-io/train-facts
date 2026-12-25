@@ -1,0 +1,187 @@
+id,field,old value,new value,reason
+RS-054-008,weight.exact_quote,"Loco weight: 111 long tons 0 cwt (248,600 lb or 112.8 t)","111 long tons 0 cwt (248,600 lb or 112.8 t)",table label removed; cell text only
+RS-054-008,capacity.exact_quote,"Fuel capacity: 1,200 imp gal (5,500 L; 1,400 US gal)","1,200 imp gal (5,500 L; 1,400 US gal)",table label removed; cell text only
+RS-054-008,survivors_today.exact_quote,"Disposition: 3 preserved, 17 scrapped","3 preserved, 17 scrapped",table label removed; cell text only
+RS-054-009,first_built.exact_quote,Build date: 1955–1956,1955–1956,table label removed; cell text only
+RS-054-009,last_built.exact_quote,Build date: 1955–1956,1955–1956,table label removed; cell text only
+RS-054-009,number_built.exact_quote,Total produced: 6,6,table label removed; cell text only
+RS-054-009,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-009,track_gauge.exact_quote,"Gauge: 1,435 mm (4 ft 8+1⁄2 in) standard gauge","1,435 mm (4 ft 8+1⁄2 in) standard gauge",table label removed; cell text only
+RS-054-009,weight.exact_quote,"Loco weight: 120 long tons 0 cwt (268,800 lb or 121.9 t)","120 long tons 0 cwt (268,800 lb or 121.9 t)",table label removed; cell text only
+RS-054-009,top_speed.exact_quote,Maximum speed: 71 mph (114 km/h),71 mph (114 km/h),table label removed; cell text only
+RS-054-009,capacity.exact_quote,"Fuel capacity: 1,500 imp gal (6,800 L; 1,800 US gal)","1,500 imp gal (6,800 L; 1,800 US gal)",table label removed; cell text only
+RS-054-009,retired.exact_quote,Withdrawn: 1983,1983,table label removed; cell text only
+RS-054-009,survivors_today.exact_quote,"Disposition: 3 preserved, 3 scrapped","3 preserved, 3 scrapped",table label removed; cell text only
+RS-054-010,first_built.exact_quote,Build date: 1956–1957,1956–1957,table label removed; cell text only
+RS-054-010,last_built.exact_quote,Build date: 1956–1957,1956–1957,table label removed; cell text only
+RS-054-010,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-010,track_gauge.exact_quote,"Gauge: 4 ft 8+1⁄2 in (1,435 mm) standard gauge","4 ft 8+1⁄2 in (1,435 mm) standard gauge",table label removed; cell text only
+RS-054-010,weight.exact_quote,"Loco weight: 105 long tons 10 cwt (236,300 lb or 107.2 t)","105 long tons 10 cwt (236,300 lb or 107.2 t)",table label removed; cell text only
+RS-054-010,power.exact_quote,"Power output: Gross: 1,750 hp (1,300 kW), For traction: 1,600 hp (1,190 kW)","Gross: 1,750 hp (1,300 kW), For traction: 1,600 hp (1,190 kW)",table label removed; cell text only
+RS-054-010,pulling_force.exact_quote,"Tractive effort: 42,900 lbf (190.83 kN) at 11 mph (18 km/h)","42,900 lbf (190.83 kN) at 11 mph (18 km/h)",table label removed; cell text only
+RS-054-010,top_speed.exact_quote,Maximum speed: 71 mph (114 km/h),71 mph (114 km/h),table label removed; cell text only
+RS-054-010,capacity.exact_quote,"Fuel capacity: 1,165 imp gal (5,300 L; 1,399 US gal)","1,165 imp gal (5,300 L; 1,399 US gal)",table label removed; cell text only
+RS-054-011,number_built.exact_quote,Total produced: 100,100,table label removed; cell text only
+RS-054-011,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-011,weight.exact_quote,"Loco weight: Last 40: 110 long tons 3 cwt (246,700 lb or 111.9 t)","Last 40: 110 long tons 3 cwt (246,700 lb or 111.9 t)",table label removed; cell text only
+RS-054-011,survivors_today.exact_quote,"Disposition: 9 preserved, 2 stored, 2 operational, 87 scrapped","9 preserved, 2 stored, 2 operational, 87 scrapped",table label removed; cell text only
+RS-054-012,first_built.exact_quote,Build date: 1962-1964,1962-1964,table label removed; cell text only
+RS-054-012,last_built.exact_quote,Build date: 1962-1964,1962-1964,table label removed; cell text only
+RS-054-012,number_built.exact_quote,Total produced: 40,40,table label removed; cell text only
+RS-054-012,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-012,weight.exact_quote,"Loco weight: 110 long tons 10 cwt (247,500 lb or 112.3 t)","110 long tons 10 cwt (247,500 lb or 112.3 t)",table label removed; cell text only
+RS-054-012,top_speed.exact_quote,Maximum speed: 75 mph (120 km/h),75 mph (120 km/h),table label removed; cell text only
+RS-054-012,capacity.exact_quote,"Fuel capacity: 1,200 imp gal (5,500 L; 1,400 US gal)","1,200 imp gal (5,500 L; 1,400 US gal)",table label removed; cell text only
+RS-054-013,maker.exact_quote,"Builder: AE Goodwin, Auburn","AE Goodwin, Auburn",table label removed; cell text only
+RS-054-013,first_built.exact_quote,Build date: 1959–1970,1959–1970,table label removed; cell text only
+RS-054-013,last_built.exact_quote,Build date: 1959–1970,1959–1970,table label removed; cell text only
+RS-054-013,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-013,track_gauge.exact_quote,"Gauge: 4 ft 8+1⁄2 in (1,435 mm) standard gauge","4 ft 8+1⁄2 in (1,435 mm) standard gauge",table label removed; cell text only
+RS-054-013,weight.exact_quote,"Loco weight: 4801–4885: 74 long tons 0 cwt (165,800 lb or 75.2 t)","4801–4885: 74 long tons 0 cwt (165,800 lb or 75.2 t)",table label removed; cell text only
+RS-054-013,power.exact_quote,"Power output: Gross: 1,050 hp (780 kW), For traction: 950 hp (710 kW)","Gross: 1,050 hp (780 kW), For traction: 950 hp (710 kW)",table label removed; cell text only
+RS-054-013,top_speed.exact_quote,Maximum speed: 75 mph (121 km/h) (Design speed),75 mph (121 km/h) (Design speed),table label removed; cell text only
+RS-054-013,capacity.exact_quote,"Fuel capacity: 4801–4885: 500 imp gal (2,300 L; 600 US gal)","4801–4885: 500 imp gal (2,300 L; 600 US gal)",table label removed; cell text only
+RS-054-013,survivors_today.exact_quote,"Disposition: 97 Scrapped, 53 Operational, 11 Stored, 6 Preserved, 1 Under Overhaul","97 Scrapped, 53 Operational, 11 Stored, 6 Preserved, 1 Under Overhaul",table label removed; cell text only
+RS-054-014,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-015,number_built.exact_quote,Total produced: 13,13,table label removed; cell text only
+RS-054-015,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-015,survivors_today.exact_quote,"Disposition: 2 preserved, 11 scrapped","2 preserved, 11 scrapped",table label removed; cell text only
+RS-054-017,length.exact_quote,Length: 34 ft (10.363 m) over headstocks,34 ft (10.363 m) over headstocks,table label removed; cell text only
+RS-054-017,weight.exact_quote,Loco weight: 57 long tons (57.9 t; 63.8 short tons),57 long tons (57.9 t; 63.8 short tons),table label removed; cell text only
+RS-054-017,top_speed.exact_quote,Maximum speed: 55 miles per hour (89 km/h),55 miles per hour (89 km/h),table label removed; cell text only
+RS-054-017,survivors_today.exact_quote,"Disposition: 7 preserved, 25 scrapped","7 preserved, 25 scrapped",table label removed; cell text only
+RS-054-018,first_built.exact_quote,Build date: 1954–1956,1954–1956,table label removed; cell text only
+RS-054-018,last_built.exact_quote,Build date: 1954–1956,1954–1956,table label removed; cell text only
+RS-054-018,number_built.exact_quote,Total produced: 48,48,table label removed; cell text only
+RS-054-018,wheel_arrangement.exact_quote,UIC: 2′Do2′,2′Do2′,table label removed; cell text only
+RS-054-018,track_gauge.exact_quote,"Gauge: 1,067 mm (3 ft 6 in)","1,067 mm (3 ft 6 in)",table label removed; cell text only
+RS-054-018,length.exact_quote,Length: 14.63 m (48 ft 0 in),14.63 m (48 ft 0 in),table label removed; cell text only
+RS-054-018,weight.exact_quote,Loco weight: 80 t (79 long tons; 88 short tons),80 t (79 long tons; 88 short tons),table label removed; cell text only
+RS-054-018,power.exact_quote,"Power output: 779 kW (1,045 bhp)","779 kW (1,045 bhp)",table label removed; cell text only
+RS-054-018,top_speed.exact_quote,Maximum speed: 89 km/h (55 mph),89 km/h (55 mph),table label removed; cell text only
+RS-054-018,fuel_or_current.exact_quote,Fuel type: Diesel,Diesel,table label removed; cell text only
+RS-054-018,survivors_today.exact_quote,"Disposition: 6 preserved, remainder scrapped","6 preserved, remainder scrapped",table label removed; cell text only
+RS-054-019,wheel_arrangement.exact_quote,UIC: Co-Co,Co-Co,table label removed; cell text only
+RS-054-019,length.exact_quote,Length: 22 m (72 ft 2 in),22 m (72 ft 2 in),table label removed; cell text only
+RS-054-019,weight.exact_quote,Loco weight: 132 tonnes,132 tonnes,table label removed; cell text only
+RS-054-019,power.exact_quote,"Power output: 3,000 kW (4,000 hp)","3,000 kW (4,000 hp)",table label removed; cell text only
+RS-054-019,pulling_force.exact_quote,"Tractive effort: 520 kN (116,900.65 lbf)","520 kN (116,900.65 lbf)",table label removed; cell text only
+RS-054-019,top_speed.exact_quote,Maximum speed: 115 km/h (71 mph),115 km/h (71 mph),table label removed; cell text only
+RS-054-019,capacity.exact_quote,"Fuel capacity: 12,500 litres (2,700 imp gal; 3,300 US gal)","12,500 litres (2,700 imp gal; 3,300 US gal)",table label removed; cell text only
+RS-054-019,survivors_today.exact_quote,"Disposition: 117 in service, 3 scrapped","117 in service, 3 scrapped",table label removed; cell text only
+RS-054-001,summary,"South Australian Railways built ten of these A1A-A1A diesel-electrics at its Islington Workshops, using English Electric engines. They worked goods and passenger trains from 1951, and the last five in service were condemned in 1985.","South Australian Railways built ten of these A1A-A1A diesel-electrics at its Islington Workshops, using English Electric engines; the museum gives their power as 1,760 hp in one place and 1,580 hp in another. They worked goods and passenger trains from 1951, and the last five in service were condemned in 1985.",disagreement on power now mentioned
+RS-054-003,country.exact_quote,All 14 NSU's entered service on the Central Australian Railway.,All 14 NSU’s entered service on the Central Australian Railway,apostrophe as printed
+RS-054-003,summary,"The Commonwealth Railways ordered 14 of these narrow gauge diesels in 1951 to replace steam on the Central Australian Railway. They had Sulzer engines, came from the Birmingham Railway Carriage and Wagon Company, and were condemned in September 1981.","The Commonwealth Railways ordered 14 of these narrow gauge diesels in 1951 from the Birmingham Railway Carriage and Wagon Company, and they took over most services on the Central Australian Railway. They had 925 hp Sulzer engines, and No. 61, now in a museum, was condemned in September 1981.",condemnation date is for No. 61 only
+RS-054-006,first_built,,1964,found on the cited museum page
+RS-054-006,row.first_built,,1964,row matched to facts
+RS-054-006,last_built,,1969,found on the cited museum page
+RS-054-006,row.last_built,,1969,row matched to facts
+RS-054-006,summary,"The South Australian Railways built these 500 hp Bo-Bo diesels at Islington for shunting, with English Electric engines and electrical gear. The museum counts 34 built in its text and keeps No. 515 in working order.","The South Australian Railways built these 500 hp Bo-Bo diesels at Islington from 1964 to 1969 for shunting, with English Electric engines. The museum counts 34 built in its text but 33 in its table, and keeps No. 515 in working order.",build years added; disagreement on number mentioned
+RS-054-008,kind.exact_quote,First NSW Diesel Locomotive 4001,Diesel-electric,quote not literal on the fleet page; re-sourced
+RS-054-008,kind.source_link,https://www.thnsw.com.au/collection/fleet,https://en.wikipedia.org/wiki/New_South_Wales_40_class_locomotive,quote not literal on the fleet page; re-sourced
+RS-054-008,kind.source_type,museum,Wikipedia,quote not literal on the fleet page; re-sourced
+RS-054-008,fuel_or_current.exact_quote,First NSW Diesel Locomotive 4001,Diesel,quote not literal on the fleet page; re-sourced
+RS-054-008,fuel_or_current.source_link,https://www.thnsw.com.au/collection/fleet,https://en.wikipedia.org/wiki/New_South_Wales_40_class_locomotive,quote not literal on the fleet page; re-sourced
+RS-054-008,fuel_or_current.source_type,museum,Wikipedia,quote not literal on the fleet page; re-sourced
+RS-054-008,country.exact_quote,First NSW Diesel Locomotive 4001,NSW Department of Railways,quote not literal on the fleet page; re-sourced
+RS-054-008,country.source_link,https://www.thnsw.com.au/collection/fleet,https://en.wikipedia.org/wiki/New_South_Wales_40_class_locomotive,quote not literal on the fleet page; re-sourced
+RS-054-008,country.source_type,museum,Wikipedia,quote not literal on the fleet page; re-sourced
+RS-054-008,railroad.exact_quote,First NSW Diesel Locomotive 4001,NSW Department of Railways,quote not literal on the fleet page; re-sourced
+RS-054-008,railroad.source_link,https://www.thnsw.com.au/collection/fleet,https://en.wikipedia.org/wiki/New_South_Wales_40_class_locomotive,quote not literal on the fleet page; re-sourced
+RS-054-008,railroad.source_type,museum,Wikipedia,quote not literal on the fleet page; re-sourced
+RS-054-008,power.value,"1,750 hp gross, 1,650 hp for traction","1,750 hp gross",two table lines were joined in one quote; split
+RS-054-008,power.exact_quote,"Gross: 1,750 hp (1,305 kW), For traction: 1,650 hp (1,230 kW)","Gross: 1,750 hp (1,305 kW)",two table lines were joined in one quote; split
+RS-054-008,power,,"1,650 hp for traction",two table lines were joined in one quote; split
+RS-054-008,row.power,"1,750 hp gross, 1,650 hp for traction","1,750 hp gross; 1,650 hp for traction",row matched to facts
+RS-054-010,power.value,"1,750 hp gross, 1,600 hp for traction","1,750 hp gross",two table lines were joined in one quote; split
+RS-054-010,power.exact_quote,"Gross: 1,750 hp (1,300 kW), For traction: 1,600 hp (1,190 kW)","Gross: 1,750 hp (1,300 kW)",two table lines were joined in one quote; split
+RS-054-010,power,,"1,600 hp for traction",two table lines were joined in one quote; split
+RS-054-010,row.power,"1,750 hp gross, 1,600 hp for traction","1,750 hp gross; 1,600 hp for traction",row matched to facts
+RS-054-011,power.value,"1,950 hp gross, 1,800 hp for traction","1,950 hp gross",two table lines were joined in one quote; split
+RS-054-011,power.exact_quote,"Gross: 1,950 hp (1,450 kW), For traction: 1,800 hp (1,340 kW)","Gross: 1,950 hp (1,450 kW)",two table lines were joined in one quote; split
+RS-054-011,power,,"1,800 hp for traction",two table lines were joined in one quote; split
+RS-054-011,row.power,"1,950 hp gross, 1,800 hp for traction","1,950 hp gross; 1,800 hp for traction",row matched to facts
+RS-054-012,power.value,"1,950 hp gross, 1,800 hp for traction","1,950 hp gross",two table lines were joined in one quote; split
+RS-054-012,power.exact_quote,"Gross: 1,950 hp (1,450 kW), For traction: 1,800 hp (1,340 kW)","Gross: 1,950 hp (1,450 kW)",two table lines were joined in one quote; split
+RS-054-012,power,,"1,800 hp for traction",two table lines were joined in one quote; split
+RS-054-012,row.power,"1,950 hp gross, 1,800 hp for traction","1,950 hp gross; 1,800 hp for traction",row matched to facts
+RS-054-013,power.value,"1,050 hp gross, 950 hp for traction","1,050 hp gross",two table lines were joined in one quote; split
+RS-054-013,power.exact_quote,"Gross: 1,050 hp (780 kW), For traction: 950 hp (710 kW)","Gross: 1,050 hp (780 kW)",two table lines were joined in one quote; split
+RS-054-013,power,,950 hp for traction,two table lines were joined in one quote; split
+RS-054-013,row.power,"1,050 hp gross, 950 hp for traction","1,050 hp gross; 950 hp for traction",row matched to facts
+RS-054-009,power.exact_quote,"Gross: 1,800 hp (1,342 kW), For traction: 1,800 hp (1,342 kW)","Gross: 1,800 hp (1,342 kW)",two table lines were joined
+RS-054-009,summary,"Clyde Engineering built six of these Co-Co diesels for the NSW Railways in 1955 and 1956. The museum calls them among the noisiest machines on the rails, and three survive.","Clyde Engineering built six of these Co-Co diesels for the NSW Railways in 1955 and 1956; the museum lists them at 1,600 hp and Wikipedia at 1,800 hp. The museum calls them among the most raucous machines on the rails, and three survive.",disagreement on power now mentioned
+RS-054-010,designer,machinery by American Locomotive Company (Alco),,"source says Alco made the internals, not that it designed the class"
+RS-054-010,maker,,American Locomotive Company (internals),moved from designer
+RS-054-010,row.maker,"A. Goninan & Co, Broadmeadow","A. Goninan & Co, Broadmeadow; American Locomotive Company (internals)",row matched to facts
+RS-054-010,tags,passenger,,page does not say what kind of train
+RS-054-011,summary,"A. E. Goodwin built 100 of the 44 class for the NSW Railways between 1957 and 1967, based on Alco's 'World' model. They worked every type of train, from the Southern Aurora to goods services.","A. E. Goodwin built 100 of the 44 class for the NSW Railways between 1957 and 1967, based on Alco's 'World' model. They worked every type of train, from the Southern Aurora to goods services, and the last was withdrawn in 1994 by the museum's account or July 1997 by Wikipedia's.",disagreement on withdrawal now mentioned
+RS-054-013,length.exact_quote,"Over headstocks: 44 ft 3 in (13.49 m), Over coupler pulling faces: 48 ft 5 in (14.76 m)",Over coupler pulling faces: 48 ft 5 in (14.76 m),two table lines were joined
+RS-054-013,what_it_pulled,,branch line work,supports the summary
+RS-054-013,row.what_it_pulled,South Coast passenger trains to interstate freight,South Coast passenger trains to interstate freight; branch line work,row matched to facts
+RS-054-014,kind.exact_quote,a member of the first class of mainline diesel electric locomotives to work on the Victorian Railways,member of the first class of mainline diesel electric locomotives to work on the Victorian Railways,page prints a capital A
+RS-054-014,railroad.exact_quote,a member of the first class of mainline diesel electric locomotives to work on the Victorian Railways,member of the first class of mainline diesel electric locomotives to work on the Victorian Railways,page prints a capital A
+RS-054-014,fuel_or_current.exact_quote,a member of the first class of mainline diesel electric locomotives to work on the Victorian Railways,member of the first class of mainline diesel electric locomotives to work on the Victorian Railways,page prints a capital A
+RS-054-014,retired,,some rebuilt as the A class,supports the summary
+RS-054-014,row.retired,gradually from 1982,gradually from 1982; some rebuilt as the A class,row matched to facts
+RS-054-014,summary,"Clyde Engineering built 26 of these Co-Co diesels for the Victorian Railways, which used them on fast passenger and freight trains including the Overland. Stress cracks later appeared in their underframes, and some were rebuilt as the A class.","Clyde Engineering built 26 of these Co-Co diesels for the Victorian Railways from 1952 to 1953 or 1954 (sources differ), and they ran fast passenger and freight trains including the Overland. Stress cracks later appeared in their underframes, and some were rebuilt as the A class.",disagreement on last year now mentioned
+RS-054-015,maker.exact_quote,GE Transportation A Goninan & Co,built by GE Transportation and A Goninan & Co for Queensland Railways between 1952 and 1956.,table cell ran two lines together; body text used
+RS-054-015,summary,"Queensland Railways had 13 of these Co-Co diesels, built from 1952 to 1956, and once called them the 1300 class. The first was withdrawn in 1975 and the last six in 1987.","Queensland Railways had 13 of these Co-Co diesels, built from 1952 to 1956 and once called the 1300 class; Wikipedia gives 1,100 hp, while a builder's plate shows an engine output of 1,200 hp. The first was withdrawn in 1975 and the last six in 1987.",both power figures now mentioned
+RS-054-017,weight.exact_quote,Weight in Working Order,54.7,"cell holding the value quoted, not its label"
+RS-054-017,pulling_force.exact_quote,Tractive Effort (Continuous) at 13.7 m.p.h.,"12,700 lb.","cell holding the value quoted, not its label"
+RS-054-017,designer.exact_quote,the mechanical parts were designed by,the mechanical parts were designed by The Vulcan,quote completed
+RS-054-017,kind.exact_quote,"becoming Australia's first mainline, diesel-electric locomotive",In July 1950 the first of 32 660 H.P. Bo-Bo type diesel electric locomotives,hyphen in the PDF is uncertain; re-sourced
+RS-054-017,kind.source_link,https://tasmaniantransportmuseum.com.au/wp-content/uploads/TTMS-Presentation.pdf,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/Pre%20EE%20Diesel/Tasmanian%20Government%20Railways%20X-Class%201950.pdf,hyphen in the PDF is uncertain; re-sourced
+RS-054-017,kind.source_type,museum,manufacturer document (hosted copy),hyphen in the PDF is uncertain; re-sourced
+RS-054-017,country.exact_quote,"becoming Australia's first mainline, diesel-electric locomotive",becoming Australia's first mainline,cut to the part that is certain
+RS-054-017,what_it_pulled.exact_quote,up to three being coupled together when necessary.,Built for general service on the heavily graded,quote shows the service
+RS-054-017,what_it_pulled.value,"general service on steep lines, up to three coupled together",general service on steep lines,quote shows the service
+RS-054-017,row.what_it_pulled,"general service on steep lines, up to three coupled together; the Tasman Limited passenger train",general service on steep lines; the Tasman Limited passenger train,row matched to facts
+RS-054-017,summary,"English Electric supplied 32 of these small 660 hp Bo-Bo diesels to Tasmania between 1950 and 1952, with mechanical parts designed by the Vulcan Foundry. They were built for general service on steep 3 ft 6 in gauge lines, with up to three coupled together.","English Electric supplied 32 of these 660 hp Bo-Bo diesels to Tasmania between 1950 and 1952, with mechanical parts designed by the Vulcan Foundry, for general service on steep 3 ft 6 in gauge lines. The maker gives a working weight of 54.7 tons and Wikipedia 57 tons.",disagreement on weight now mentioned
+RS-054-018,retired.value,1973 to 31 March 1988,last in service withdrawn 31 March 1988,range start not in this quote
+RS-054-018,row.retired,1973 to 31 March 1988; first withdrawn 1973,last in service withdrawn 31 March 1988; first withdrawn 1973,row matched to facts
+RS-054-019,maker.value,A. Goninan & Co (Broadmeadow and Bassendean),A. Goninan & Co,works not shown by the quote; given as own facts
+RS-054-019,maker,,Broadmeadow (NR1-NR60),split out
+RS-054-019,maker,,Bassendean (NR61-NR120),split out
+RS-054-019,row.maker,A. Goninan & Co (Broadmeadow and Bassendean),A. Goninan & Co; Broadmeadow (NR1-NR60); Bassendean (NR61-NR120),row matched to facts
+RS-054-019,railroad,,Pacific National (current operator),supports the summary
+RS-054-019,row.railroad,National Rail,National Rail; Pacific National (current operator),row matched to facts
+RS-054-019,what_it_pulled.value,freight trains,interstate freight trains,clearer quote
+RS-054-019,what_it_pulled.exact_quote,freight service 4AM3,to operate interstate freight services in Australia.,clearer quote
+RS-054-019,row.what_it_pulled,freight trains,interstate freight trains,row matched to facts
+RS-054-020,length.exact_quote,22.0 m,22.0 m (72 ft 2 in),cell has no label on the owner page; re-sourced
+RS-054-020,length.source_link,https://railfirst.com.au/?p=6831,https://en.wikipedia.org/wiki/UGL_Rail_C44aci,cell has no label on the owner page; re-sourced
+RS-054-020,length.source_type,locomotive owner (leasing company),Wikipedia,cell has no label on the owner page; re-sourced
+RS-054-020,railroad.value,"several freight operators, including CFCL Australia (now Rail First)",CFCL Australia (CFCLA),quote names only this company
+RS-054-020,row.railroad,"several freight operators, including CFCL Australia (now Rail First); Aurizon",CFCL Australia (CFCLA); Aurizon,row matched to facts
+RS-054-020,fuel_or_current.value,"diesel, AC traction",AC traction,split: this quote shows only AC traction
+RS-054-020,fuel_or_current,,diesel,split
+RS-054-020,row.fuel_or_current,"diesel, AC traction",AC traction; diesel,row matched to facts
+RS-054-020,pulling_force,,starting: 600 kN (CF class),found on the cited page
+RS-054-020,row.pulling_force,continuous: 453 kN at 21 km/h (CF class),continuous: 453 kN at 21 km/h (CF class); starting: 600 kN (CF class),row matched to facts
+RS-054-020,other_names,CF4400 class,,not on any page opened
+RS-054-021,kind.exact_quote,integrates the EMD 710 Engine,We design and manufacture diesel-electric locomotives for all commercial rail applications,page itself says diesel-electric
+RS-054-021,other_names,GT46CU-ACe Gen III (narrow gauge version),GT46CU-ACe,page does not call the narrow gauge version Gen III
+RS-054-025,power (fact),"engine: 315 hp (Caterpillar D343T, later batches)","engine: 315 hp (Caterpillar D343T, Mitsubishi batch)",page ties the quoted engine to the Mitsubishi batch as built; other batches got it only by re-engining
+RS-054-025,power (quote),315 hp Caterpillar D343T diesel engines,All were fitted with 315 hp Caterpillar D343T diesel engines,page ties the quoted engine to the Mitsubishi batch as built; other batches got it only by re-engining
+RS-054-025,power,"engine: 204 bhp at 1200 rpm (Dsa 223); engine: 315 hp (Caterpillar D343T, later batches)","engine: 204 bhp at 1200 rpm (Dsa 223); engine: 315 hp (Caterpillar D343T, Mitsubishi batch)",as above
+RS-054-025,retired (fact),,withdrawn from 1980,start year had no fact
+RS-054-025,summary,The DSA class was a family of 0-6-0 diesel shunters built by several makers for New Zealand Railways between 1953 and 1967. Engine power ranged from 204 bhp in the Vulcan Foundry engines to 315 hp in later batches.,"The DSA class was a family of 0-6-0 diesel shunters built by several makers for New Zealand Railways between 1953 and 1967. Engine power ranged from 204 bhp in the Vulcan Foundry engines to 315 hp in the Mitsubishi ones, and sources disagree on whether Vulcan Foundry built 19 or 27.",engine batch corrected; batch-size disagreement added
+RS-054-027,summary,"The DA class was a General Motors A1A-A1A diesel for New Zealand Railways, built from 1955 to 1967 with 146 in the class. It hauled freight and passenger trains, mainly in the North Island, and most had gone by 1988-1989.","The DA class was a General Motors A1A-A1A diesel for New Zealand Railways, built from 1955 to 1967 with 146 in the class. It hauled freight and passenger trains in the North Island and most had gone by 1988-1989; sources differ on its weight (70 or 80.5 tonnes).",weight disagreement added; page gives North Island only
+RS-054-028,retired,last run 16 May 1983,last run 16 May 1983 (Wikipedia table); farewell excursion 28 August 1983 (Wikipedia text),page contradicts itself on the last run
+RS-054-028,retired (fact),,farewell excursion 28 August 1983,page contradicts itself on the last run
+RS-054-028,summary,"The DG and DH classes were 42 English Electric A1A-A1A diesels built in 1955-1956 for New Zealand Railways, rated at 750 hp. They worked freight on the Main South Line, suffered regular failures, and last ran in May 1983.","The DG and DH classes were 42 English Electric A1A-A1A diesels built in 1955-1956 for New Zealand Railways, rated at 750 hp. They worked freight on the Main South Line, suffered regular failures, and ended service in 1983, with the source giving both May and August for the last run.",date disagreement
+RS-054-029,name (quote),NZR Hillside Workshops and Addington Workshops (52),The New Zealand DSC class locomotive is a heavy shunting locomotive used throughout New Zealand.,clearer quote from the same page
+RS-054-029,country (quote),"British Thomson-Houston (18), NZR Hillside Workshops and Addington Workshops (52)",The New Zealand DSC class locomotive is a heavy shunting locomotive used throughout New Zealand.,clearer quote from the same page
+RS-054-029,replaced_by (fact),,to be classified DSH class,class name had no quote
+RS-054-031,retired,1986–1991,1986–1991 (Wikipedia table); DJ 3159 withdrawn July 1992 (Wikipedia text),page text gives a later withdrawal
+RS-054-031,retired (fact),,DJ 3159 withdrawn July 1992,page text gives a later withdrawal
+RS-054-031,summary,"The DJ class was a 64-strong Bo-Bo-Bo diesel built by Mitsubishi in Japan for New Zealand. It had early trouble with overheating and turbochargers, was mostly retired from 1986 to 1991, and nine are listed as still in use.","The DJ class was a 64-strong Bo-Bo-Bo diesel built by Mitsubishi in Japan for New Zealand. It had early trouble with overheating and turbochargers, was mostly retired from 1986 to 1992, and nine are listed as still in use.",matches later withdrawal
+RS-054-032,railroad (fact),,later KiwiRail,later owner had no quote
+RS-054-033,railroad (fact),,later KiwiRail,later owner had no quote
+RS-054-033,weight,"87.6 tonnes, engine only (DFT)","86.4 tonnes (DF); 87.6 tonnes (DFT), engine only",as-built DF weight was missing
+RS-054-033,weight (fact),,"86.4 tonnes, engine only (DF as built)",as-built DF weight was missing
+RS-054-034,price_new (fact),approximately NZ$75 million for the first 20,approximately NZ$75 million (first order; number covered not stated),press release does not say how many engines the sum covers
+RS-054-034,price_new,approximately NZ$75 million for the first 20,approximately NZ$75 million (first order; number covered not stated),press release does not say how many engines the sum covers
+RS-054-034,maker (fact),,CRRC Dalian,later maker name had no quote
+RS-054-034,summary,"The DL class is KiwiRail's double-cab Co-Co freight diesel, built in Dalian, China, with a 2700 kW engine and 73 in the class. Early engines had poor reliability, and all 40 then in the country were withdrawn for asbestos tests in 2014.","The DL class is KiwiRail's double-cab Co-Co freight diesel, built in Dalian, China, with a 2700 kW engine and 73 in the class. Early engines had poor reliability, all 40 were withdrawn for asbestos tests in 2014, and the weight is given as both 108 and 105 tonnes.","weight disagreement added; ""then in the country"" not in quote"

@@ -1,0 +1,175 @@
+
+## Checking (2026-12-25 04:15 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-53-check.csv. No record was removed.
+- No usable picture: 026, 043 and 052.
+- Pictures from the uploader "nzsteam" are DO NOT USE: the account name does not match the photographer's stamp.
+
+## Calls and gaps by record
+
+- RS-053-002: Wikipedia gives 12 long tons of coal as built; the museum's 11 tons is used.
+- RS-053-002: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-002: Wikipedia gives 1925 as build date and 22 May 1926 as first run; the museum date is for No. 504 only.
+- RS-053-002: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-002 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-002 (pictures): The 1926 State Library picture of No. 502 rests on an Australian public-domain tag with no author and was left out
+- RS-053-003: The museum page prints the designer line as 'Designe:'; quoted as printed.
+- RS-053-003: Kind rests on the 'Steam' tag on the museum page.
+- RS-053-003: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-003: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-003 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-003 (pictures): A 1984 picture of 520 is credited to a third-party website with no permission shown, and was left out
+- RS-053-006: Dimensions come from the museum's page for No. 752, a North British engine; Newport-built engines may differ.
+- RS-053-006: The museum's words on crews are its own summary, not a named crew member, so they are under known_faults and not crew_opinion.
+- RS-053-006: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-006: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-006 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-006 (pictures): P02 marked DO NOT USE at the check: Flickr account nzsteam also posts pictures stamped with a named photographer's copyright; neither the file page nor the account's profile page names the account holder, so its rights are not shown (in doubt = DO NOT USE).
+- RS-053-012: The National Railway Museum page prints 'Total Weight: 3000 gallons', plainly a mix-up with water; the weight is taken from the Pichi Richi Railway instead.
+- RS-053-012: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-012 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-016: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-016 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-019: Rail Heritage WA says the class lasted until the end of steam in 1971; Wikipedia says withdrawals ran from 1970 to 1972. The range is used.
+- RS-053-019: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-019: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-019 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-019 (pictures): Caption calls 721 Pm, the record lists it as Pmr721
+- RS-053-020: Weight and tractive effort differ between two owners' pages (145 tons and 32,740 lb for Ka 945; 135.6 tons and 30,815 lbf for Ka 942); both kept.
+- RS-053-020: ID taken from the unchecked file batch-053.csv; every fact here was researched again on opened pages.
+- RS-053-020: Mainline Steam gives July 1967 and August 1967 for Ka 942's withdrawal; not used.
+- RS-053-020: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-020: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-020 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-021: 136 tons (Engineering New Zealand) and 85.6 long tons (Wikipedia, locomotive) probably count different things; both kept.
+- RS-053-021: No retired value: K 900 was written off in May 1965 (MOTAT), but the 1969 date in Engineering New Zealand is for the whole K, Ka and Kb series (71 engines).
+- RS-053-021: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-021: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-021 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-022: The state heritage register counts 3 survivors, or 4 including 3813, which matches the 4 used here.
+- RS-053-022: The heritage register gives a nominal design speed of about 110 km/h; the Transport Heritage NSW fact box gives 115 km/h. Both kept.
+- RS-053-022: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-022: searched, none found: right side, front, rear, cab, drawing
+- RS-053-022 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-023: Wikipedia's infobox lists the fuel as oil with 1,500 imp gal, which fits converted engines only, so no capacity is given.
+- RS-053-023: Tractive effort and weight on Wikipedia may be for one of the several variants; the page does not make this clear in the text read.
+- RS-053-023: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-023: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-023 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-023 (pictures): A picture of about 1916 has no known author and was left out
+- RS-053-024: The local society's record for R 711 (Victorian Collections) is preferred to Wikipedia where both give a fact.
+- RS-053-024: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-024: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-024 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-025: The four maker totals (50+56+20+45+20) add up to the 191 the article gives.
+- RS-053-025: The article says the engines were 'popular with train crews, being good steamers'; not used as crew_opinion because it names no crew member.
+- RS-053-025: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-025: The article ties the price to the engines that entered service in 1892 and 1893.
+- RS-053-025: searched, none found: right side, front, rear, three-quarter, drawing
+- RS-053-025 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-026: The NSW heritage register page for engine 5711 (item 4807235) gave a server error, so Wikipedia carries most facts.
+- RS-053-026: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-026: searched, none found: left side, right side, rear, three-quarter, cab, drawing
+- RS-053-026 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-026 (pictures): A second file shows a tender that its caption says came from the 36 class, and was left out
+- RS-053-026 (pictures): P01 marked DO NOT USE at the check: Flickr account nzsteam also posts pictures stamped with a named photographer's copyright; neither the file page nor the account's profile page names the account holder, so its rights are not shown (in doubt = DO NOT USE).
+- RS-053-027: Later (heavier) weight, tractive effort and coal figures are in the same quotes; the metric fact uses the first figure.
+- RS-053-027: Wikipedia lists 1952-1954 and 1956 as build years; last_built is left empty because it is not clear 1956 means a delivery.
+- RS-053-027: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-027: searched, none found: right side, front, rear, cab, drawing
+- RS-053-027 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-028: The Zig Zag Railway table prints weights, tractive effort and capacities with no units, so those values carry a note and no metric conversion.
+- RS-053-028: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-028: searched, none found: right side, front, rear, cab, drawing
+- RS-053-028 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-029: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-029: searched, none found: left side, front, rear, cab, drawing
+- RS-053-029 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-030: Sources disagree on length: 34 ft 5 in (Festipedia) and 32 ft 2 in (Wikipedia). Both kept; they may measure to different points.
+- RS-053-030: Festipedia is the Festiniog Railway Heritage Group's wiki, used as an owning-railway society page.
+- RS-053-030: Compound working: Wikipedia, 'they are compound locomotives, with two high-pressure cylinders on the rear engine'.
+- RS-053-030: The Railway Magazine page's weight sentence is garbled by scanning, so it is not used.
+- RS-053-030: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-030: Wikipedia's 840 imp gal is labelled only 'Tender cap.', so it is not used as water capacity.
+- RS-053-030: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-030 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-031: The railway prints water as '780 gal'; Wikipedia reads this as 780 US gal, so no metric conversion is given.
+- RS-053-031: The railway gives 35 t and Wikipedia 36.58 long tons; both kept.
+- RS-053-031: The railway's tractive effort line shows both 85% and 80%.
+- RS-053-031: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-031: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-031 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-032: The goods work on the East Perth to Merredin line on the museum page may refer to V 1220 alone, so it is left out.
+- RS-053-032: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-032: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-032 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-033: The four Silverton Tramway W engines are a separate record (RS-053-014 in the earlier list) and are not counted here.
+- RS-053-033: Wikipedia is cited only for facts not found on the museum, operator or heritage pages opened.
+- RS-053-033: searched, none found: left side, front, rear, three-quarter, cab, drawing
+- RS-053-033 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-041: The Wikipedia fuel cell carries a raised B in the class name; the quote shows it as the fetch tool gave it.
+- RS-053-041: J 1211's page prints the tractive effort as '24.960 lbf' (likely a comma error); not used as a value.
+- RS-053-041: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-041: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-041 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-042: Ja 1271's owner gives its withdrawal as 16 November 1971; Wikipedia gives the end of steam as 26 October 1971.
+- RS-053-042: North British engines entered service from 1952; built figures are from the Wikipedia range.
+- RS-053-042: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-042: searched, none found: left side, front, rear, cab, drawing
+- RS-053-042 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-043: Number built disagrees: Steam Incorporated says 153, made up of 143 new and 10 rebuilt from Wab; Wikipedia says 141 (38+83+20), and 142 in its body text.
+- RS-053-043: The page prints tractive effort as '21;280 pounds'; read as 21,280.
+- RS-053-043: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-043: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-043 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-043 (pictures): P01 marked DO NOT USE at the check: Flickr account nzsteam also posts pictures stamped with a named photographer's copyright; neither the file page nor the account's profile page names the account holder, so its rights are not shown (in doubt = DO NOT USE).
+- RS-053-044: The museum spells H 199's name Mont Cenis; Wikipedia's article title uses Mount Cenis.
+- RS-053-044: The Incline's present spelling is Remutaka; the older spelling Rimutaka is used for the railway.
+- RS-053-044: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-044: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-053-044 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-045: Not tagged numerous: 88 built.
+- RS-053-045: A retired-in-1964 class is at odds with MOTAT's note that F 180's last run was in March 1966 (ninety years in service); both noted.
+- RS-053-045: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-045: Survivors: Te Papa and Wikipedia's text say nine; Wikipedia's box says 15.
+- RS-053-045: searched, none found: right side, front, rear, cab, drawing
+- RS-053-045 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-045 (pictures): P01 marked DO NOT USE at the check: Flickr account nzsteam also posts pictures stamped with a named photographer's copyright; neither the file page nor the account's profile page names the account holder, so its rights are not shown (in doubt = DO NOT USE).
+- RS-053-046: Eight were sold to Tasmania in the 1930s and 1940s and became the DS class; filed under New Zealand because it was first built there.
+- RS-053-046: Steam Incorporated says Wf 386 was in the first batch of 10, built at Addington in 1905; Wikipedia starts building in 1904.
+- RS-053-046: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-046: track_gauge: the class page is silent; the quote gives the national gauge of the NZR network.
+- RS-053-046: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-046 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-047: number_built: the Wikipedia box gives 50 new plus 14 rebuilt, but 51 in class; both kept.
+- RS-053-047: Ww 480 is listed by Glenbrook Vintage Railway as built in 1910 and Ww 491 by MOTAT as 1912, before the class's 1913 start; probably engines first built as Wg.
+- RS-053-047: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-047: searched, none found: left side, right side, rear, cab, drawing
+- RS-053-047 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-047 (pictures): The page dates the Ww 480 picture 2012; the date was left blank because it looks like a scan of an older film picture
+- RS-053-048: Class total and maker split use the Wikipedia box, where each pair is Wab+Ws; maker totals here are the sums.
+- RS-053-048: Wikipedia's first-run range ends in 1926; Glenbrook Vintage Railway lists Wab 800 as built in 1927.
+- RS-053-048: The raised letters in the class cell are shown as the fetch tool gave them.
+- RS-053-048: Papers Past and NZETC (NZ Railways Magazine) served a bot-protection page to the fetch tool; skipped.
+- RS-053-048: searched, none found: left side, front, rear, three-quarter, cab, drawing
+- RS-053-048 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-048 (pictures): The file titled Wab795 shows a live-steam model and was left out
+- RS-053-049: Mostly Wikipedia: the 1978 Press article on A 428 and other Papers Past items were behind a bot-protection page.
+- RS-053-049: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-049 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-050: All facts are from Wikipedia: no better source could be opened. The 1909 periodical article was behind a bot-protection page.
+- RS-053-050: Popular claims about being an early or first 4-8-2 are left out because no opened source states them.
+- RS-053-050: searched, none found: left side, front, rear, three-quarter, cab, drawing
+- RS-053-050 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-051: All facts are from Wikipedia: 1928 newspaper and NZ Railways Magazine articles were behind a bot-protection page.
+- RS-053-051: The Wikipedia box gives last run 1931, but the text gives 1935-1936; the text is used.
+- RS-053-051: 'Unsuccessful' tag rests on the quoted word 'disaster'.
+- RS-053-051: track_gauge: the class page is silent; the quote gives the national gauge of the NZR network.
+- RS-053-051: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-053-051 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
+- RS-053-052: The Industrial Railway Record article gives no dates, number, weight or gauge; Te Ara dates one engine to 1910.
+- RS-053-052: A & G Price also built 16-wheelers; this record covers the Johnston Bros type only.
+- RS-053-052: The last one seen was derelict in 1955 (Kaniere); whether any survives today was not established.
+- RS-053-052: Exact quotes include a minus-like dash in '4−wheeled', copied as fetched.
+- RS-053-052: searched, none found: right side, front, rear, three-quarter, cab, drawing
+- RS-053-052 (pictures): At most two pictures were taken per type, so views under searched_none_found were not listed; other Commons files may show them.
