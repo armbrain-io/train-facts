@@ -2384,6 +2384,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Minehead_-_LBSCR_72_leaving_for_Blue_Anchor_(2025).JPG>
   - Saved as: files/195-040-P2 (stories 195-040)
+- **Glenties railway station (site), County Donegal - geograph.org.uk - 8389047.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Glenties_railway_station_(site),_County_Donegal_-_geograph.org.uk_-_8389047.jpg>
+  - Saved as: files/196-001-P1 (stories 196-001)
 - **Welshpool and Llanfair Railway, Castle Caereinion Station – 1969 - geograph.org.uk - 6957404.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Alan Murray-Rust
@@ -2582,6 +2588,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Thorstein Eliasson Brændmo, National Library of Norway, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Narvik_havn_og_malmutskipningsanlegg_i_1903_(cropped).jpg>
   - Saved as: files/201-009-P3 (stories 201-009)
+- **Sammenbindingen av Bergensbanen v og Bergensbanen ø ved Ustaoset - no-nb digifoto 20160406 00164 bldsa Ne0037.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (National Library of Norway)
+  - Credit line: Unknown author (National Library of Norway), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sammenbindingen_av_Bergensbanen_v_og_Bergensbanen_ø_ved_Ustaoset_-_no-nb_digifoto_20160406_00164_bldsa_Ne0037.jpg>
+  - Saved as: files/201-010-P1 (stories 201-010)
+- **Bergensbanen 1907 km264 Ustaoset no-nb digifoto 20160406 00165 bldsa Ne0038 (cropped).jpg**
+  - License: CC0
+  - Rights holder: Unknown author (National Library of Norway)
+  - Credit line: Unknown author (National Library of Norway), CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bergensbanen_1907_km264_Ustaoset_no-nb_digifoto_20160406_00165_bldsa_Ne0038_(cropped).jpg>
+  - Saved as: files/201-010-P2 (stories 201-010)
 - **Rjukanbanen 100-årsjubileum, Miland, Gaustatoppen.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Øyvind Berg
@@ -2737,7 +2755,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Unknown author
   - Credit line: Unknown author, Stadtgeschichtliches Museum Leipzig, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Leipziger_Pferdebahn.jpg>
-  - Saved as: files/201-038-P1 (stories 201-038)
+  - Saved as: files/201-038-P1 (stories 201-038, 201-039)
 - **Anger-Crottendorf Pferdebahn.jpg**
   - License: Public domain
   - Rights holder: Hermann Walter
@@ -2756,6 +2774,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Falk2, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:S1361_Bw_M%C3%B6ckern,_ET_500_GLSt.jpg>
   - Saved as: files/201-040-P2 (stories 201-040)
+- **Fotothek df roe-neg 0000864 004 Geschmückte Straße vor der Kongreßhalle, Passanten, Straßenbahn.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 de
+  - Rights holder: Roger Rössing and Renate Rössing, Deutsche Fotothek
+  - Credit line: Roger Rössing and Renate Rössing, Deutsche Fotothek, CC BY-SA 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fotothek_df_roe-neg_0000864_004_Geschmückte_Straße_vor_der_Kongreßhalle,_Passanten,_Straßenbahn.jpg>
+  - Saved as: files/202-003-P1 (stories 202-003)
 - **Geilenkirchener Kreisbahn Wagen "2.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Maxim Philipp
@@ -2803,13 +2827,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Felix O
   - Credit line: Felix O, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Zittau_-_Oybin_-_Jonsdorf_Schmalspurbahn._99_1762-6_takes_on_water_at_Bahnhof_Oybin,_10_November_1989.jpg>
-  - Saved as: files/202-014-P1 (stories 202-014)
+  - Saved as: files/202-014-P1 (stories 202-014, 202-017)
 - **99 749 im Bahnhof Oybin am 5. April 2015.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Dan Kollmann
   - Credit line: Dan Kollmann, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:99_749_im_Bahnhof_Oybin_am_5._April_2015.jpg>
-  - Saved as: files/202-014-P2 (stories 202-014)
+  - Saved as: files/202-014-P2 (stories 202-014, 202-017)
 - **https://digitaltmuseum.se/021018122147/visby-station-med-gotlands-jarnvag-gj-nc-44-narmast-i-bild-denna-benamns**
   - License: Public domain mark (CC pdm)
   - Rights holder: None (public domain)
@@ -2948,6 +2972,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: (dwt)., CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:S%C3%A4chsisches_Eisenbahnmuseum,_Chemnitz-Hilbersdorf._Bild_195.JPG>
   - Saved as: files/203-018-P2 (stories 203-018)
+- **Württ. Nordbahn Heilbronn Bahnhof Wolff 1848 1849.png**
+  - License: Public domain
+  - Rights holder: Fritz Wolff and Louis Wolff
+  - Credit line: Fritz Wolff and Louis Wolff, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Württ._Nordbahn_Heilbronn_Bahnhof_Wolff_1848_1849.png>
+  - Saved as: files/203-020-P1 (stories 203-020)
 - **Zidani most ob južni železnici 1897.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -3235,13 +3265,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Ferrovie dello Stato
   - Credit line: Ferrovie dello Stato, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Roma_Termini_-_Interno_atrio_FV_Bianchi.jpg>
-  - Saved as: files/205-001-P1 (stories 205-001, 205-002)
+  - Saved as: files/205-001-P1 (stories 205-001, 205-002, 205-003, 205-005)
 - **Stazione di Roma Termini - FV Bianchi - Planimetria.jpg**
   - License: Public domain
   - Rights holder: Ferrovie dello Stato
   - Credit line: Ferrovie dello Stato, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Stazione_di_Roma_Termini_-_FV_Bianchi_-_Planimetria.jpg>
-  - Saved as: files/205-002-P2 (stories 205-002)
+  - Saved as: files/205-002-P2 (stories 205-002, 205-003)
 - **Milite Ignoto 1921 - Treno.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3301,7 +3331,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Jérôme IBY
   - Credit line: Jérôme IBY, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_Thur_Doller_Alsace.JPG>
-  - Saved as: files/205-015-P1 (stories 205-015)
+  - Saved as: files/205-015-P1 (stories 205-015, 205-017)
 - **Voiture « Rosselle » C72 – Sentheim.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Projet 154
@@ -3338,6 +3368,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frank Nowotny, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Verein_H%C3%A4rtsfeld-Museumsbahn_e.V._Neresheim.jpg>
   - Saved as: files/205-022-P2 (stories 205-022)
+- **Train de la Rhune - gare sommet.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Marianne Casamance
+  - Credit line: Marianne Casamance, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_de_la_Rhune_-_gare_sommet.JPG>
+  - Saved as: files/205-025-P1 (stories 205-025)
 - **Blonay-Chamby Blonay - 03.jpg**
   - License: Public domain
   - Rights holder: BCFeh
@@ -3392,6 +3428,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Jacek Rużyczka, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Wolsztyn_train_station_at_dusk.jpg>
   - Saved as: files/205-036-P1 (stories 205-036)
+- **Najaarsstoomdag MBS Loc 16 met passagierstrein 12 (48929487557).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Rob Dammers
+  - Credit line: Rob Dammers, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Najaarsstoomdag_MBS_Loc_16_met_passagierstrein_12_(48929487557).jpg>
+  - Saved as: files/205-040-P1 (stories 205-040)
 - **Arrival of first train at Key West, Fla., over sea, Florida East Coast R. R., Jan. 22, (19)12 LCCN2007660721.tif**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -3596,6 +3638,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: James Bragge, Museum of New Zealand Te Papa Tongarewa, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_Victoria_and_tram_in_Lambton_Quay_1879.jpg>
   - Saved as: files/212-020-P1 (stories 212-020)
+- **30th June 1904, the first electric tram Wellington.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Alexander Turnbull Library)
+  - Credit line: Unknown author (Alexander Turnbull Library), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:30th_June_1904,_the_first_electric_tram_Wellington.jpg>
+  - Saved as: files/212-021-P1 (stories 212-021)
 - **West Wallsend Colliery, 1888 (6104773722).jpg**
   - License: CC BY 2.0
   - Rights holder: State Records NSW
@@ -3722,24 +3770,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: RegionalQueenslander, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Archer_Park_Rail_Museum_4.jpg>
   - Saved as: files/213-017-P2 (stories 213-017)
+- **Horonai Railway Class 7101 steam locomotive 'Benkei' at the Railway Museum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: 掬茶
+  - Credit line: 掬茶, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway_Class_7101_steam_locomotive_'Benkei'_at_the_Railway_Museum.jpg>
+  - Saved as: files/213-018-P1 (stories 213-018, 213-019)
 - **Horonai Railway.JPG**
   - License: Public domain
   - Rights holder: Imperial Household Ministry (Japan)
   - Credit line: Imperial Household Ministry (Japan), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway.JPG>
-  - Saved as: files/213-019-P1 (stories 213-019, 56-011, 56-012)
+  - Saved as: files/213-018-P2 (stories 213-018, 213-019, 56-011, 56-012)
 - **Sapporo Station of Horonai Railway.JPG**
   - License: Public domain
   - Rights holder: Imperial Household Ministry (Japan)
   - Credit line: Imperial Household Ministry (Japan), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sapporo_Station_of_Horonai_Railway.JPG>
   - Saved as: files/213-019-P2 (stories 213-019)
-- **Horonai Railway Class 7101 steam locomotive 'Benkei' at the Railway Museum.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 4.0
-  - Rights holder: 掬茶
-  - Credit line: 掬茶, CC BY-SA 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Horonai_Railway_Class_7101_steam_locomotive_'Benkei'_at_the_Railway_Museum.jpg>
-  - Saved as: files/213-019-P3 (stories 213-019)
 - **Fairfield railway station Platform 2 building (20 September 2024).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: PEPSI697
