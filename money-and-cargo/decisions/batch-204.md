@@ -20,6 +20,7 @@
 ## Totals checked
 
 - Revenue less operating costs equals the printed operating result in every year except 1989 (827 less 867 is -40, printed as 41 loss).
+- The printed lines do not lead to the printed net result in 1985 and 1989 to 1992 (and are 1 off in 1982). The net result is kept as printed and the summaries for 1985 and 1989 to 1992 say so.
 - The nine cargo groups add up to 11,704 (printed 11,705) in 1980 and 8,570 (printed 8,571) in 1990.
 - The nine lines of 1982 revenue add up to the printed 507.3.
 - The paper gives two dates for the start of NZ Rail Ltd: 28 October 1990 in the abstract and 30 October 1990 in the note to Appendix 3.
@@ -34,5 +35,8 @@
 ## Gaps
 
 - No fares, pay, freight rates or everyday prices were found. Nothing for 1970 to 1976, 1978, 1979, 1981, 1993 to 1998, 2000 to 2008 or 2010.
-- KiwiRail revenue for 2008/09 was seen only in a page summary, so it is left out.
+- KiwiRail operating revenue for 2008/09 was left out at first; the checker read it on page 241 of the APEC report and added it.
 - The batch stopped short of 60 records because of the reading limit.
+
+## After the check
+- 34 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
