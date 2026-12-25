@@ -1,0 +1,22 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-164-001,United States,Wilmington and Raleigh Rail Road,1844,finisher,2,$ (as printed),day,,,1 finisher,One finisher in the shops was paid $2 a day in 1844.
+WAGE-164-002,United States,Wilmington and Raleigh Rail Road,1844,finisher (lower rate),1.75,$ (as printed),day,,,4 finishers,"Four finishers were paid $1.75 a day each. The page prints the sum with a comma, 1,75."
+WAGE-164-003,United States,Wilmington and Raleigh Rail Road,1844,apprentice,12.50,$ (as printed),month,,,2 apprentices,Two apprentices were paid $12.50 a month each.
+WAGE-164-004,United States,Wilmington and Raleigh Rail Road,1844,pattern maker,1.66 2-3,$ (as printed),day,,,1 pattern maker,One pattern maker was paid 1.66 and two-thirds dollars a day.
+WAGE-164-005,United States,Wilmington and Raleigh Rail Road,1844,moulder,2.00,$ (as printed),day,,,1 moulder,The best paid of three moulders got $2.00 a day; the other two got $1.75 and $1.37½.
+WAGE-164-006,United States,Wilmington and Raleigh Rail Road,1844,blacksmith,1.75,$ (as printed),day,,,3 blacksmiths,Three blacksmiths were paid $1.75 a day each; a fourth got $1.50.
+WAGE-164-007,United States,Wilmington and Raleigh Rail Road,1844,boiler maker,1.37½,$ (as printed),day,,,1 boiler maker,One boiler maker was paid $1.37½ a day.
+WAGE-164-008,United States,Wilmington and Raleigh Rail Road,1844,watchman,26,$ (as printed),month,,,1 watchman,One watchman was paid $26 a month.
+WAGE-164-009,United States,Wilmington and Raleigh Rail Road,1844,engineer,60,$ (as printed),month,,,7 engineers,Seven engineers were paid $60 a month each.
+WAGE-164-010,United States,Wilmington and Raleigh Rail Road,1844,engineer (lower rate),30,$ (as printed),month,,,2 engineers,"Two more engineers were paid $30 a month each, half the pay of the other seven. The list does not say why."
+WAGE-164-011,United States,Wilmington and Raleigh Rail Road,1844,fireman (Firemen),20,$ (as printed),month,,,8 firemen,Eight firemen were paid $20 a month each.
+WAGE-164-012,United States,Wilmington and Raleigh Rail Road,1844,train hand (Train hands),18,$ (as printed),month,,,9 train hands,Nine train hands were paid $18 a month each.
+WAGE-164-013,United States,Wilmington and Raleigh Rail Road,1844,yard hand,10,$ (as printed),month,,,1 yard hand,One yard hand was paid $10 a month. Eight Black yard hands are listed without a sum because they were covered by the bonds the company gave for hired Black workers.
+WAGE-164-014,United States,Wilmington and Raleigh Rail Road,1844,carpenter in the shops (Carpenters),1.50,$ (as printed),day,,,2 carpenters,"Two carpenters were paid $1.50 a day each; others got $1.37½, $1.25 and $1.12½."
+WAGE-164-015,United States,Wilmington and Raleigh Rail Road,1844,president,"2,000.00",$ (as printed),,,,1 president,"The president's salary was $2,000. The list prints no pay period on this line."
+WAGE-164-016,United States,Wilmington and Raleigh Rail Road,1844,clerk (Clerks at Wilmington),600,$ (as printed),,,,2 clerks,Two clerks at Wilmington were paid $600 each. The list prints no pay period on this line.
+WAGE-164-017,United States,Wilmington and Raleigh Rail Road,1844,train agent (Train Agents),504,$ (as printed),,,,4 train agents,Four train agents were paid $504 each. The list prints no pay period on this line.
+WAGE-164-018,United States,Wilmington and Raleigh Rail Road,1844,water station tender (Water Station tenders),150,$ (as printed),,,,5 water station tenders,Five water station tenders were paid $150 each; six others got $250 each. The list prints no pay period on this line.
+WAGE-164-019,United States,Wilmington and Raleigh Rail Road,1844,overseer (Overseers),360,$ (as printed),,,,15 overseers,Fifteen overseers were paid $360 each. The list prints no pay period on this line.
+WAGE-164-020,United States,Wilmington and Raleigh Rail Road,1844,laborer on the road (White Laborers),120,$ (as printed),,,,2 white laborers,Two white laborers on the road were paid $120 each; others got between $50 and $180. The list prints no pay period on this line.
+WAGE-164-021,United States,Wilmington and Raleigh Rail Road,1844,carpenter on the road (Negro Carpenters),216,$ (as printed),,,,3 Black carpenters,Three Black carpenters on the road stand in the list at $216 each. The list does not say who received the money. The list prints no pay period on this line.
