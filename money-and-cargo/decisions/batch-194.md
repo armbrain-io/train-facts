@@ -30,3 +30,6 @@
 
 ## Gaps
 - Nothing found here for 1920 to 1950, and no fares or freight rates. See leads-194.csv.
+
+## After the check
+- 95 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
