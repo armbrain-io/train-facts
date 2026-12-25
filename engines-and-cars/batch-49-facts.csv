@@ -1,0 +1,522 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-049-001,name,DF (Dongfeng),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,共生产了704台东风型机车,704 Dongfeng type locomotives were built in total
+RS-049-001,kind,diesel,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,大连机车车辆厂组装出ND型0003号柴油机车,Dalian works assembled ND type diesel locomotive no. 0003
+RS-049-001,country,China,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,被广泛运用于中国西北戈壁荒漠,widely used in the Gobi desert of northwest China
+RS-049-001,maker,Dalian Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,大连机车车辆厂,Dalian Locomotive and Rolling Stock Works
+RS-049-001,maker,Qishuyan Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,戚墅堰机车车辆厂,Qishuyan Locomotive and Rolling Stock Works
+RS-049-001,maker,Chengdu Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,成都机车车辆厂,Chengdu Locomotive and Rolling Stock Works
+RS-049-001,maker,Datong Locomotive Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,大同机车厂,Datong Locomotive Works
+RS-049-001,first_built,"29 December 1963 (forerunner, ND no. 0003)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,1963年12月29日，大连机车车辆厂组装出ND型0003号柴油机车。,On 29 December 1963 Dalian works assembled ND type diesel no. 0003.
+RS-049-001,first_built,1964 (production),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,1964年—1972年,1964-1972
+RS-049-001,last_built,1972,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,直到1972年停产为止,until production stopped in 1972
+RS-049-001,number_built,"704 (DF type, all makers)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,共生产了704台东风型机车,704 Dongfeng type locomotives were built in total
+RS-049-001,wheel_arrangement,Co-Co,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,Co-Co,
+RS-049-001,length,"16,920 mm (between coupler centers)",mm,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"16,920",
+RS-049-001,weight,126 t (working order),t,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,126,
+RS-049-001,power,1800 hp (installed),hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,标定装车功率为1800马力,rated installed power is 1800 horsepower
+RS-049-001,pulling_force,"starting: 30,800 kg",kg,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"30,800",
+RS-049-001,pulling_force,"continuous: 19,400 kg",kg,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"19,400",
+RS-049-001,top_speed,design: 100 km/h,km/h,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,使机车构造速度由100公里/小时提高到120公里/小时,raising the design speed from 100 km/h to 120 km/h (DF to DF3)
+RS-049-001,capacity,5400 kg diesel fuel,kg,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,可载5400公斤柴油的大燃油箱,large fuel tank holding 5400 kg of diesel
+RS-049-001,what_it_pulled,main-line freight,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,干线货运,main-line freight
+RS-049-001,known_faults,"at high altitude: loss of engine output and tractive effort, poor combustion, black exhaust smoke",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,导致柴油机输出功率和机车牵引力下降，以及燃烧恶化、排气冒黑烟的问题,"caused loss of diesel output and tractive effort, worse combustion and black exhaust smoke"
+RS-049-001,known_faults,wheel flange wear in curves made worse by the restoring moment,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,复原力矩会加剧机车通过曲线时的轮缘磨耗,the restoring moment increases flange wear when the locomotive passes through curves
+RS-049-001,retired,2002: on a government list of outdated equipment to be phased out,,2002,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,东风型柴油机车被中国国家经贸委列入,Dongfeng diesel locomotives were listed by China's State Economic and Trade Commission (in its phase-out catalog)
+RS-049-001,survivors_today,"no. 1301, China Railway Museum, Beijing (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,无火回送至北京的中国铁道博物馆永久收藏,hauled dead to the China Railway Museum in Beijing for permanent collection
+RS-049-001,survivors_today,"no. 2058, Yunnan Railway Museum, Kunming (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,进入云南省昆明市的云南铁路博物馆保存展示,"entered the Yunnan Railway Museum in Kunming, Yunnan, for preservation and display"
+RS-049-001,survivors_today,"no. 1227, Jiangnan Park, Nanning (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,保存于南宁市江南区的江南公园,"kept in Jiangnan Park, Jiangnan District, Nanning"
+RS-049-002,name,DF3 (Dongfeng 3),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,两家工厂合共生产了226台东风3型机车,the two works together built 226 Dongfeng 3 locomotives
+RS-049-002,kind,diesel,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,开始批量生产东风3型干线客运柴油机车,began batch production of the Dongfeng 3 main-line passenger diesel locomotive
+RS-049-002,country,China,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,东风3型内燃机车已经从中国铁路的机车序列中消失,the Dongfeng 3 diesel had disappeared from the China Railways locomotive fleet
+RS-049-002,railroad,China Railways,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,东风3型内燃机车已经从中国铁路的机车序列中消失,the Dongfeng 3 diesel had disappeared from the China Railways locomotive fleet
+RS-049-002,maker,Dalian Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,大连机车车辆厂,Dalian Locomotive and Rolling Stock Works
+RS-049-002,maker,Chengdu Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,成都机车车辆厂于1981年又生产过1台,Chengdu works built one more in 1981
+RS-049-002,first_built,1972,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,1972年—1975,1972-1975
+RS-049-002,last_built,"1975, plus one more in 1981",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,成都机车车辆厂于1981年又生产过1台,Chengdu works built one more in 1981
+RS-049-002,number_built,226 (both makers),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,两家工厂合共生产了226台东风3型机车,the two works together built 226 Dongfeng 3 locomotives
+RS-049-002,wheel_arrangement,Co-Co,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,Co-Co,
+RS-049-002,length,"16,920 mm (between coupler centers)",mm,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"16,920",
+RS-049-002,weight,126 t (working order),t,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,126,
+RS-049-002,power,"1,800 hp (installed)",hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"1,800",
+RS-049-002,pulling_force,"starting: 23,500 kg",kg,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"23,500",
+RS-049-002,pulling_force,"continuous: 15,100 kg",kg,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"15,100",
+RS-049-002,top_speed,design: 120 km/h,km/h,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,使机车构造速度由100公里/小时提高到120公里/小时,raising the design speed from 100 km/h to 120 km/h
+RS-049-002,capacity,"5,400 kg diesel fuel",kg,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"5,400",
+RS-049-002,what_it_pulled,"passenger trains, including Shanghai to Nanjing and Bengbu",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,担当京沪铁路上海至南京、蚌埠间的旅客列车牵引任务,hauled passenger trains between Shanghai and Nanjing and Bengbu on the Beijing-Shanghai railway
+RS-049-002,known_faults,narrow constant-power speed range; low power at the wheel rim at high speed,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,缺点是恒功率速度范围较小，高速运行时轮周功率偏低,its drawback was a small constant-power speed range and low wheel-rim power at high speed
+RS-049-002,retired,gone from China Railways by the late 1980s,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,1980年代后期，东风3型内燃机车已经从中国铁路的机车序列中消失,by the late 1980s the Dongfeng 3 had disappeared from the China Railways fleet
+RS-049-003,name,DF4 (Dongfeng 4),,,https://crrcgc.cc/dlen/162_10665/162_10676/index.html,maker,In September 1969 the Company successfully designed and manufactured DF4 mainline diesel locomotive,
+RS-049-003,kind,diesel,,,https://crrcgc.cc/dlen/162_10665/162_10676/index.html,maker,In September 1969 the Company successfully designed and manufactured DF4 mainline diesel locomotive,
+RS-049-003,country,China,,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,并逐渐成为我国铁路主型货运机车,and gradually became the main freight locomotive type of our country's railways
+RS-049-003,railroad,China's national railways,,,https://www.stats.gov.cn/sj/ndsj/2001c/o1517c.htm,other site,东风4,Dongfeng 4 (row under national railway diesel locomotives)
+RS-049-003,maker,Dalian Locomotive and Rolling Stock Works,,,https://m.thepaper.cn/baijiahao_24248489,railway company,大连机车车辆工厂1969年开始试制,Dalian Locomotive and Rolling Stock Works began trial production in 1969
+RS-049-003,maker,Ziyang Diesel Locomotive Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,大连和资阳两家工厂共生产了843台东风4型机车,the two works at Dalian and Ziyang built 843 DF4 in total
+RS-049-003,first_built,1969 (first prototype),,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,东风4型第1台样车1969年9月就已经试制成功，正式出厂于1973年。,The first DF4 prototype was completed as early as September 1969 and formally left the works in 1973.
+RS-049-003,number_built,"843 (DF4 original type, Dalian and Ziyang)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,大连和资阳两家工厂共生产了843台东风4型机车,the two works at Dalian and Ziyang built 843 DF4 in total
+RS-049-003,last_built,end of 1984 at Dalian,,1984,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,同时大连机车车辆厂停产东风4型机车,at the same time Dalian works stopped building the DF4 (end of 1984)
+RS-049-003,length,21.1 m (no. 0001),m,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,全长21.1米，设计时速100公里,"overall length 21.1 m, design speed 100 km/h"
+RS-049-003,weight,138 t (working order),t,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,运转整备重量为138吨,weight in working order is 138 t
+RS-049-003,power,"2,580 hp (nominal)",hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"机车标称功率为2,580马力","nominal locomotive power is 2,580 horsepower"
+RS-049-003,top_speed,design: 100 km/h (freight version),km/h,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,全长21.1米，设计时速100公里,"overall length 21.1 m, design speed 100 km/h"
+RS-049-003,top_speed,design: 120 km/h (passenger version),km/h,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,客运型机车的构造速度为120公里/小时,design speed of the passenger version is 120 km/h
+RS-049-003,capacity,"9,000 L fuel tank",L,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"一个容量为9,000升的燃油箱","a fuel tank of 9,000 liters capacity"
+RS-049-003,what_it_pulled,mainly freight; a passenger version was also built,,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,东风4型内燃机车分客运和货运两种，它们除了牵引齿轮传动比不同之外，机车结构基本一样。,"The DF4 came in passenger and freight versions, basically the same apart from the traction gear ratio."
+RS-049-003,known_faults,broken connecting-rod bolts and bearing caps,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,柴油机相继出现如连杆螺栓断裂、连杆瓦盖断裂、连杆结合齿断裂,"the engines suffered broken connecting-rod bolts, bearing caps and joint teeth"
+RS-049-003,known_faults,cracked engine blocks: 143 engines by the end of 1978,,1978,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,到1978年末已有多达143台柴油机出现机体裂纹,by the end of 1978 as many as 143 engines had cracked blocks
+RS-049-003,retired,no. 0001: 2002,,2002,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,1973年诞生，2002年于临汾机务段退役,"born 1973, retired 2002 at Linfen depot"
+RS-049-003,survivors_today,"no. 0001, China Railway Museum (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,同年10月进入中国铁道博物馆永久收藏,in October of the same year it entered the permanent collection of the China Railway Museum
+RS-049-003,survivors_today,"no. 0002, Mao Zedong locomotive hall, Fengtai depot (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,机车经修复后存放于丰台机务段内的毛泽东号机车展览馆作静态展示,after restoration it is on static display in the Mao Zedong locomotive hall at Fengtai depot
+RS-049-004,name,DF4B (Dongfeng 4B),,,https://crrcgc.cc/dlen/162_10665/162_10676/index.html,maker,the DF4B diesel locomotive was designated as a national alternative to imported products,
+RS-049-004,kind,diesel,,,https://crrcgc.cc/dlen/162_10665/162_10676/index.html,maker,the DF4B diesel locomotive was designated as a national alternative to imported products,
+RS-049-004,country,China,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,东风4B型柴油机车正式投入批量生产,"the DF4B diesel locomotive formally entered batch production (at Dalian works, China)"
+RS-049-004,maker,Dalian Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,装用16V240ZJB型柴油机的0527号机车在大连机车车辆厂出厂,"no. 0527, with the 16V240ZJB engine, left Dalian works"
+RS-049-004,maker,Ziyang works,,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,CRRC Ziyang,
+RS-049-004,maker,Datong works,,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,CRRC Datong,
+RS-049-004,maker,Sifang works,,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,CRRC Sifang,
+RS-049-004,first_built,end of 1984 (batch production),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,1984年底，东风4B型柴油机车正式投入批量生产,at the end of 1984 the DF4B formally entered batch production
+RS-049-004,first_built,1982 (no. 0527),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,1982年12月，装用16V240ZJB型柴油机的0527号机车在大连机车车辆厂出厂,"In December 1982 no. 0527, with the 16V240ZJB engine, left Dalian works"
+RS-049-004,number_built,585 passenger and 4006 freight (all makers),,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,"585 (P), 4006 (F)",
+RS-049-004,wheel_arrangement,C-C,,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,C-C,
+RS-049-004,length,21.1 m,m,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,21.1 m,
+RS-049-004,weight,138 t,t,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,138 t,
+RS-049-004,power,"2,650 kW (3,550 hp)",kW,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,"2,650 kW (3,550 hp)",
+RS-049-004,pulling_force,continuous: 243 kN (passenger),kN,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,"243 kN (55,000 lbf) (P)",
+RS-049-004,pulling_force,continuous: 302 kN (freight),kN,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,"302 kN (68,000 lbf) (F)",
+RS-049-004,top_speed,maximum: 120 km/h (passenger),km/h,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,120 km/h (75 mph) (P),
+RS-049-004,top_speed,maximum: 100 km/h (freight),km/h,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,100 km/h (62 mph) (F),
+RS-049-004,capacity,"9,000 L fuel",L,,https://en.wikipedia.org/wiki/China_Railways_DF4,Wikipedia,"9,000 L (2,400 US gal; 2,000 imp gal)",
+RS-049-005,name,DF4DD (Dongfeng 4DD),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,首台东风4DD型调车机车在大连机车车辆厂落成,the first DF4DD shunting locomotive was completed at Dalian works
+RS-049-005,kind,diesel,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,以东风4D型柴油机车为基础,based on the DF4D diesel locomotive
+RS-049-005,country,China,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,首台东风4DD型调车机车在大连机车车辆厂落成,the first DF4DD shunting locomotive was completed at Dalian works (China)
+RS-049-005,maker,Dalian Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,大连机车车辆厂开始研制以东风4D型柴油机车为基础的重型调车机车,Dalian works began developing a heavy shunting locomotive based on the DF4D
+RS-049-005,first_built,June 1999,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,1999年6月，首台东风4DD型调车机车在大连机车车辆厂落成。,In June 1999 the first DF4DD shunting locomotive was completed at Dalian works.
+RS-049-005,power,"4,000 hp (engine, installed)",hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"柴油机装车功率为4,000马力","installed engine power is 4,000 horsepower"
+RS-049-005,power,"3,300 hp (locomotive, nominal)",hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"机车标称功率为3,300马力","nominal locomotive power is 3,300 horsepower"
+RS-049-005,top_speed,service maximum: 80 km/h,km/h,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,最大运用速度为80公里/小时,maximum operating speed is 80 km/h
+RS-049-005,what_it_pulled,"heavy shunting, train marshalling and short transfer runs",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E4D%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,主要用於重载调车编组以及小运转作业,"mainly used for heavy shunting, marshalling and transfer work"
+RS-049-006,name,DFH5 (Dongfanghong 5),,,https://en.wikipedia.org/wiki/China_Railways_DFH_shunting_locomotives,Wikipedia,the Ziyang Diesel Locomotive Factory redesigned the DFH2,
+RS-049-006,kind,diesel,,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,东方红5型内燃机车因可以在温度50摄氏度的条件下作业，被地方铁路和工矿企业中广泛使用。,"The DFH5 diesel, able to work at 50 degrees C, was widely used by local railways and industrial and mining firms."
+RS-049-006,country,China,,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,据原铁道部资阳内燃机车工厂档案设字（76）第26号记载,according to file She (76) no. 26 of the former Ministry of Railways' Ziyang Diesel Locomotive Works
+RS-049-006,railroad,local railways and industrial and mining companies,,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,被地方铁路和工矿企业中广泛使用,widely used by local railways and industrial and mining firms
+RS-049-006,maker,Ziyang Diesel Locomotive Works,,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,据原铁道部资阳内燃机车工厂档案设字（76）第26号记载,according to file She (76) no. 26 of the former Ministry of Railways' Ziyang Diesel Locomotive Works
+RS-049-006,first_built,"1976 (no. 0001, 27 April 1976)",,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,1976年4月27日诞生，2002年于天津北机务段退役,"born 27 April 1976, retired 2002 at Tianjin North depot"
+RS-049-006,number_built,"450 (as stated, 1975 to 1993; the same page's table says more than 500)",,,https://en.wikipedia.org/wiki/China_Railways_DFH_shunting_locomotives,Wikipedia,"Between 1975 and 1993, 450 units were manufactured.",
+RS-049-006,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railways_DFH_shunting_locomotives,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-049-006,length,13.7 m,m,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,全长13.7米，时速40至80公里,"overall length 13.7 m, speed 40 to 80 km/h"
+RS-049-006,weight,86 t,t,,https://en.wikipedia.org/wiki/China_Railways_DFH_shunting_locomotives,Wikipedia,with a mass of 86 t (84.6 long tons; 94.8 short tons),
+RS-049-006,power,"790 kW (1,060 hp)",kW,,https://en.wikipedia.org/wiki/China_Railways_DFH_shunting_locomotives,Wikipedia,"790 kW (1,060 hp)",
+RS-049-006,top_speed,40 to 80 km/h (as printed; basis not explained),km/h,,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,全长13.7米，时速40至80公里,"overall length 13.7 m, speed 40 to 80 km/h"
+RS-049-006,retired,"no. 0001: 2002, Tianjin North depot",,2002,https://www.thepaper.cn/newsDetail_forward_12727015,magazine,1976年4月27日诞生，2002年于天津北机务段退役,"born 27 April 1976, retired 2002 at Tianjin North depot"
+RS-049-007,name,DFH1 (Dongfanghong 1),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,东方红1型柴油机车亦宣告停产,production of the DFH1 diesel was also declared ended
+RS-049-007,kind,diesel,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,东方红1型内燃机车全部停运报废,all DFH1 diesel locomotives were withdrawn and scrapped
+RS-049-007,country,China,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,于2009年开始在沈阳铁路陈列馆展出,on display in the Shenyang Railway Exhibition Hall since 2009
+RS-049-007,maker,Qingdao Sifang Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,卫星型内燃机车是由青岛四方机车车辆厂于1958年开始设计、1959年试制成功的,the Weixing diesel was designed by Qingdao Sifang works from 1958 and completed as a trial engine in 1959
+RS-049-007,first_built,1959 (Weixing prototype),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,卫星型内燃机车是由青岛四方机车车辆厂于1958年开始设计、1959年试制成功的,the Weixing diesel was designed by Qingdao Sifang works from 1958 and completed as a trial engine in 1959
+RS-049-007,last_built,1972,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,至1972年停产为止共生产106台,106 were built up to the end of production in 1972
+RS-049-007,number_built,106 (another page says 109),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,至1972年停产为止共生产106台,106 were built up to the end of production in 1972
+RS-049-007,wheel_arrangement,Bo-Bo (as printed; B'B' on another page),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,Bo-Bo,
+RS-049-007,length,"18,354 mm (between coupler centers, first version)",mm,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"18,354",
+RS-049-007,length,"16,550 mm (between coupler centers, other version)",mm,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"16,550",
+RS-049-007,weight,84 t (working order),t,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,84,
+RS-049-007,power,"2 x 910 hp (installed, one version)",hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,2 × 910,
+RS-049-007,power,"2 x 1050 hp (installed, other version)",hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,2 × 1050,
+RS-049-007,top_speed,design: 140 km/h (one version),km/h,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,140,
+RS-049-007,top_speed,design: 120 km/h (other version),km/h,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,120,
+RS-049-007,what_it_pulled,"passenger trains between Beijing, Tianjin and Shenyang",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,主要牵引北京站经由津山铁路天津站至沈阳站区段的旅客列车,mainly hauled passenger trains from Beijing via Tianjin to Shenyang
+RS-049-007,known_faults,a prototype trial was halted by a cracked engine crankshaft,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,柴油机曲轴发生裂纹而中断试验,the test was interrupted when the engine crankshaft cracked
+RS-049-007,retired,1998,,1998,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"1998年,东方红1型内燃机车全部停运报废",in 1998 all DFH1 diesel locomotives were withdrawn and scrapped
+RS-049-007,survivors_today,"no. 4290, China Railway Museum (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,中国铁道博物馆的东方红1型4290号机车,DFH1 no. 4290 at the China Railway Museum
+RS-049-007,survivors_today,"no. 4222, Shenyang Railway Exhibition Hall (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A21%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,于2009年开始在沈阳铁路陈列馆展出,on display in the Shenyang Railway Exhibition Hall since 2009
+RS-049-008,name,BJ (Beijing type),,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,累计生产了各种北京型内燃机车共375台,375 Beijing type diesels of all versions were built in total
+RS-049-008,kind,diesel,,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,Diesel-hydraulic,
+RS-049-008,country,China,,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,February 7th Works China,
+RS-049-008,railroad,China Railway,,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,China Railway,
+RS-049-008,railroad,Korean State Railway (second-hand),,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,From 2002 the Korean State Railway has received a number of BJ class locomotives second-hand from China.,
+RS-049-008,maker,Beijing February 7th Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,北京二七机车车辆工厂研制成北京型6001号干线货运机车,the Beijing February 7th works developed Beijing type main-line freight locomotive no. 6001
+RS-049-008,first_built,1970,,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,1970 - 1991,
+RS-049-008,last_built,1991,,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,1970 - 1991,
+RS-049-008,number_built,375 (all versions),,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,累计生产了各种北京型内燃机车共375台,375 Beijing type diesels of all versions were built in total
+RS-049-008,wheel_arrangement,B-B (standard passenger version),,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,B-B,
+RS-049-008,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,"4 ft 8+1⁄2 in (1,435 mm)",
+RS-049-008,length,"15,045 mm",mm,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,"15,045 mm (49 ft 4.3 in)",
+RS-049-008,weight,92 t (working order),t,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,机车整备重量为92吨,locomotive weight in working order is 92 t
+RS-049-008,power,2700 hp (installed),hp,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,装车功率为2700马力,installed power is 2700 horsepower
+RS-049-008,power,3000 hp (one-hour),hp,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,小时功率为3000马力,one-hour power is 3000 horsepower
+RS-049-008,pulling_force,starting: 227 kN,kN,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,"227 kN (51,000 lb",
+RS-049-008,pulling_force,continuous: 163 kN,kN,,https://en.wikipedia.org/wiki/China_Railways_BJ,Wikipedia,"163 kN (37,000 lb",
+RS-049-008,top_speed,service maximum: 120 km/h,km/h,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,最高运行速度为120公里/小时,maximum operating speed is 120 km/h
+RS-049-008,capacity,5500 L diesel fuel,L,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,可载5500升柴油的燃油箱,fuel tank holding 5500 liters of diesel
+RS-049-008,what_it_pulled,"passenger trains between Beijing, Shijiazhuang, Anyang and Zhengzhou",,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,担当京广铁路石家庄站至北京站、安阳站、郑州站间的客运牵引,"passenger haulage on the Beijing-Guangzhou railway between Shijiazhuang and Beijing, Anyang and Zhengzhou"
+RS-049-008,known_faults,many quality problems in early locomotives,,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,早期生产的北京型机车曾经存在较多质量问题,early Beijing type locomotives had many quality problems
+RS-049-008,replaced_by,"DF4B, DF4D, DF11 and SS8 passenger locomotives",,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,其地位逐渐被功率更大、速度更高的东风4B型、东风4D型、东风11型、韶山8型客运机车所取代,"its place was gradually taken by the more powerful and faster DF4B, DF4D, DF11 and SS8 passenger locomotives"
+RS-049-008,why_replaced,the newer types were more powerful and faster,,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,其地位逐渐被功率更大、速度更高的东风4B型、东风4D型、东风11型、韶山8型客运机车所取代,"its place was gradually taken by the more powerful and faster DF4B, DF4D, DF11 and SS8 passenger locomotives"
+RS-049-008,survivors_today,"no. 3003, China Railway Museum (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,太原铁路局于2008年将其赠送给中国铁道博物馆永久收藏,Taiyuan Railway Bureau gave it to the China Railway Museum for permanent collection in 2008
+RS-049-009,name,DFH21 (Dongfanghong 21),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,至1999年后陆续有20台东方红21型机车报废,"from 1999 on, 20 DFH21 locomotives were scrapped one after another"
+RS-049-009,kind,diesel,,,https://en.wikipedia.org/wiki/China_Railways_DFH_shunting_locomotives,Wikipedia,CRRC Sifang designed and developed the DFH 21 diesel shunting locomotive in 1977.,
+RS-049-009,country,China,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,昆明铁路局最终仅接收了12台东风21型机车,Kunming Railway Bureau in the end took only 12 DF21 locomotives
+RS-049-009,railroad,Kunming Railway Bureau,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,昆明铁路局最终仅接收了12台东风21型机车,Kunming Railway Bureau in the end took only 12 DF21 locomotives
+RS-049-009,maker,Sifang Locomotive and Rolling Stock Works,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,四方机车车辆厂,Sifang Locomotive and Rolling Stock Works
+RS-049-009,first_built,1977,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,1977年 - 1984年,1977 - 1984
+RS-049-009,last_built,"1984, with more in 1988",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,1988年,1988
+RS-049-009,number_built,104 (class total as printed),,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,104台,104 units
+RS-049-009,wheel_arrangement,B-B,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,B-B,
+RS-049-009,track_gauge,"1,000 mm",mm,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,"1,000毫米","1,000 mm"
+RS-049-009,length,"12,836 mm",mm,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,"12,836毫米","12,836 mm"
+RS-049-009,weight,60 t (working order),t,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,60吨,60 t
+RS-049-009,power,1100 hp,hp,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,1100马力,1100 horsepower
+RS-049-009,pulling_force,starting: 194.2 kN,kN,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,194.2千牛,194.2 kN
+RS-049-009,pulling_force,continuous: 137.3 kN,kN,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,137.3千牛,137.3 kN
+RS-049-009,top_speed,maximum: 50 km/h,km/h,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,50公里/小时,50 km/h
+RS-049-009,capacity,2200 L fuel,L,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,2200升,2200 liters
+RS-049-009,what_it_pulled,"all passenger, freight and shunting work",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,担当所有客运、货运、调车任务,"handled all passenger, freight and shunting duties"
+RS-049-009,known_faults,heavy wheel flange wear; cavitation damage in the diesel engine,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,车轮轮缘磨耗较大、柴油机穴蚀严重等,"heavy wheel flange wear, serious cavitation in the diesel engine, etc."
+RS-049-009,retired,20 scrapped from 1999 on,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,至1999年后陆续有20台东方红21型机车报废,"from 1999 on, 20 DFH21 locomotives were scrapped one after another"
+RS-049-009,survivors_today,"one at the Yunnan Railway Museum, Kunming (delivered May 2014; checked December 2026)",,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%BA%A221%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,2014年5月交付位于云南省昆明市的云南铁路博物馆保存展示,"delivered in May 2014 to the Yunnan Railway Museum in Kunming, Yunnan, for preservation and display"
+RS-049-010,name,ND2,,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,首批ND2型机车于1972年运抵中国,the first batch of ND2 locomotives reached China in 1972
+RS-049-010,kind,diesel,,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,累计为中国生产了284台ND2型柴油机车,built 284 ND2 diesel locomotives for China in total
+RS-049-010,country,China,,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,累计为中国生产了284台ND2型柴油机车,built 284 ND2 diesel locomotives for China in total
+RS-049-010,maker,"Electroputere, Craiova, Romania",,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,ND2型机车由罗马尼亚克拉约瓦电力机车设备公司制造,the ND2 was built by the Craiova electric locomotive equipment company of Romania
+RS-049-010,first_built,1972 (first batch reached China),,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,首批ND2型机车于1972年运抵中国,the first batch of ND2 locomotives reached China in 1972
+RS-049-010,last_built,1987,,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,1972年至1987年间，罗马尼亚克拉约瓦公司累计为中国生产了284台ND2型柴油机车,between 1972 and 1987 the Craiova company of Romania built 284 ND2 diesels for China
+RS-049-010,number_built,284 (built for China),,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,累计为中国生产了284台ND2型柴油机车,built 284 ND2 diesel locomotives for China in total
+RS-049-010,wheel_arrangement,Co-Co,,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,机车轴式Co-Co,locomotive axle arrangement Co-Co
+RS-049-010,power,2300 hp (rated),hp,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,标定功率2300马力,rated power 2300 horsepower
+RS-049-010,power,2100 hp (installed),hp,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,装车功率2100马力,installed power 2100 horsepower
+RS-049-010,pulling_force,continuous: 169 kN,kN,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,169 kN,
+RS-049-010,top_speed,design: 120 km/h,km/h,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,机车构造速度为120公里/小时,locomotive design speed is 120 km/h
+RS-049-010,what_it_pulled,"passenger trains on the Beijing-Shanghai, Beijing-Guangzhou and Zhejiang-Jiangxi railways",,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,投入京沪铁路、京广铁路、浙赣铁路牵引旅客列车,"put to work hauling passenger trains on the Beijing-Shanghai, Beijing-Guangzhou and Zhejiang-Jiangxi railways"
+RS-049-010,known_faults,cooling trouble at full load in hot summers,,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,在炎热的夏季期间全负荷运行时会有散热困难的问题,had cooling difficulties when run at full load in hot summers
+RS-049-010,known_faults,short of power,,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,ND2型机车显得功率不足,the ND2 appeared short of power
+RS-049-010,survivors_today,"one at the Hainan Railway Museum, Basuo, Dongfang (page copy dated 2025-04-09)",,,https://zh.wikipedia.org/wiki/ND2,Wikipedia,海南省东方市八所镇的海南铁路博物馆,"the Hainan Railway Museum in Basuo, Dongfang, Hainan"
+RS-049-011,name,ND4,,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,现存的唯一一台ND4型柴油机车,the only surviving ND4 diesel locomotive
+RS-049-011,kind,diesel,,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,现存的唯一一台ND4型柴油机车,the only surviving ND4 diesel locomotive
+RS-049-011,country,China,,,https://trid.trb.org/View/19174,engineering journal,"FRENCH 3,650 HP DIESEL-ELECTRICS FOR CHINA TO WORK HEAVY FREIGHT SERVICES",
+RS-049-011,maker,"Alsthom, France",,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,由法国阿尔斯通公司,by the French company Alsthom
+RS-049-011,maker,"MTE, France",,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,电气牵引设备公司,MTE (electric traction equipment company)
+RS-049-011,first_built,1973 to 1974 (design and manufacture),,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,于1973年至1974年间设计及制造,designed and built between 1973 and 1974
+RS-049-011,last_built,1974,,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,于1973年至1974年间设计及制造,designed and built between 1973 and 1974
+RS-049-011,number_built,50 (whole order),,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,共计50台机车,50 locomotives in total
+RS-049-011,price_new,200 million French francs (whole contract),French francs,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,合同总值为2亿法国法郎,total contract value was 200 million French francs
+RS-049-011,wheel_arrangement,Co-Co,,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,机车轴式为Co-Co,locomotive axle arrangement is Co-Co
+RS-049-011,length,"21,652 mm (body)",mm,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,"车体长度为21,652毫米","body length is 21,652 mm"
+RS-049-011,weight,138 t (working order),t,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,整备重量138吨,weight in working order 138 t
+RS-049-011,power,"3,650 hp (as advertised in 1974)",hp,1974,https://trid.trb.org/View/19174,engineering journal,"FRENCH 3,650 HP DIESEL-ELECTRICS FOR CHINA TO WORK HEAVY FREIGHT SERVICES",
+RS-049-011,power,"2,880 hp (nominal)",hp,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,"机车标称功率为2,880马力","nominal locomotive power is 2,880 horsepower"
+RS-049-011,top_speed,design: 100 km/h,km/h,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,构造速度为100公里/小时,design speed is 100 km/h
+RS-049-011,capacity,10000 L fuel,L,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,吊挂着一个容量为10000升的燃油箱,a fuel tank of 10000 liters is slung beneath
+RS-049-011,what_it_pulled,"freight on the Beijing-Shanhaiguan, Fengtai-Shacheng and Beijing-Yuanping railways",,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,成为当时京山铁路、丰沙铁路、京原铁路的主型货运机车,"became the main freight type of the time on the Jingshan, Fengsha and Jingyuan railways"
+RS-049-011,known_faults,"cracked engine blocks, seized pistons and burnt crankshaft journals",,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,柴油机方面有机体裂纹、活塞铜顶脱落抱缸、曲轴颈烧损等,"engine faults included cracked blocks, piston crowns coming off and seizing, and burnt crankshaft journals"
+RS-049-011,retired,2000,,2000,https://zh.wikipedia.org/wiki/ND4,Wikipedia,至2000年全部停运报废,all withdrawn and scrapped by 2000
+RS-049-011,replaced_by,DF4,,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,已基本上被东风4型机车取代,had largely been replaced by the DF4
+RS-049-011,survivors_today,"one, China Railway Museum, eastern suburb hall (page copy dated 2025-04-08)",,,https://zh.wikipedia.org/wiki/ND4,Wikipedia,现存的唯一一台ND4型柴油机车被保存于中国铁道博物馆东郊馆,the only surviving ND4 diesel is kept at the eastern suburb hall of the China Railway Museum
+RS-049-012,name,DF5 (Dongfeng 5),,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,halted the production of DF5s at Tangshan,
+RS-049-012,kind,diesel,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,It is the most common road switcher locomotive,
+RS-049-012,country,China,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,China Railways DF5,
+RS-049-012,railroad,China Railways,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,China Railways DF5,
+RS-049-012,railroad,Korean State Railway (a small number),,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,A small number are also in service with the Korean State Railway,
+RS-049-012,maker,Tangshan Locomotive Works,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,Tangshan Locomotive Works,
+RS-049-012,maker,Dalian Locomotive Works,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,Dalian Locomotive Works,
+RS-049-012,maker,Sifang Locomotive Works,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,Sifang Locomotive Works,
+RS-049-012,first_built,1976,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,1976 - 2006,
+RS-049-012,last_built,2006,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,1976 - 2006,
+RS-049-012,number_built,1136 (class total as printed),,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,1136,
+RS-049-012,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,Co′Co′,
+RS-049-012,length,"18,000 mm",mm,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,"18,000 mm (59 ft 1 in)",
+RS-049-012,length,"18,400 mm (modified)",mm,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,"18,400 mm (60 ft 4 in)",
+RS-049-012,weight,138 t,t,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,"138 t (304,000 lb)",
+RS-049-012,power,"1,320 kW",kW,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,"1,320 kW (1,770 hp)",
+RS-049-012,pulling_force,starting: 392.500 kN,kN,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,"392.500 kN (88,238 lbf)",
+RS-049-012,pulling_force,continuous: 315.000 kN,kN,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,"315.000 kN (70,815 lbf)",
+RS-049-012,top_speed,maximum: 80 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,80 km/h (50 mph),
+RS-049-012,top_speed,maximum: 100 km/h (modified),km/h,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,100 km/h (62 mph),
+RS-049-012,capacity,"5,700 L fuel",L,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,"5,700 L (1,500 US gal)",
+RS-049-012,known_faults,early locomotives had poor-quality main components,,,https://en.wikipedia.org/wiki/China_Railways_DF5,Wikipedia,suffered from relatively poor quality of the main components,
+RS-049-013,name,DFH3 (Dongfanghong 3),,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,"Unlike earlier models, the DFH 3 was designed with two driving cabs.",
+RS-049-013,kind,diesel,,,https://downloads.unido.org/ot/48/32/4832882/15001-20000_17805.pdf,other site,most of which were installed in the DFH 3 diesel hydraulic locomotives,
+RS-049-013,country,China,,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,The DFH 3 was the first of China Railways second-generation passenger diesel locomotives.,
+RS-049-013,railroad,China Railways,,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,The DFH 3 was the first of China Railways second-generation passenger diesel locomotives.,
+RS-049-013,maker,"Sifang works, Qingdao",,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,DFH3: Sifang,
+RS-049-013,first_built,1976,,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,DFH3 1976-87,
+RS-049-013,last_built,1987,,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,DFH3 1976-87,
+RS-049-013,number_built,268 (class total as printed),,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,DFH3 268,
+RS-049-013,wheel_arrangement,B'B',,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,B’B’,
+RS-049-013,length,17.970 m,m,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,17.970 m (58 ft 11.5 in),
+RS-049-013,weight,92 t,t,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,DFH3 92t,
+RS-049-013,power,2 x 730 kW or 2 x 820 kW,kW,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,"2*730 kW (980 hp), 2*820 kW (1,100 hp)",
+RS-049-013,top_speed,maximum: 120 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,DFH3 120 km/h (75 mph),
+RS-049-013,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,The DFH3 class were used on passenger trains in,
+RS-049-013,retired,most displaced by 2010,,2010,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,"by 2010 most had been displaced, and some are believed to being used in industrial service.",
+RS-049-013,survivors_today,"no. 0009, China Railway Museum, Beijing (page copy dated 2026-12-21)",,,https://en.wikipedia.org/wiki/China_Railways_DFH_mainline_locomotives,Wikipedia,The Beijing museum also stores DFH3 0009.,
+RS-049-014,name,ND5,,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,China Railways ND5,
+RS-049-014,kind,diesel,,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,built for freight service by GE Transportation Systems,
+RS-049-014,country,China,,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,422 of which were exported to the People's Republic of China,
+RS-049-014,maker,GE Transportation Systems,,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,built for freight service by GE Transportation Systems,
+RS-049-014,number_built,422 (exported to China),,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,422 of which were exported to the People's Republic of China,
+RS-049-014,wheel_arrangement,C-C,,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,C-C,
+RS-049-014,power,"3,600 or 3,750 hp (C36-7 model range; the China figure is not stated)",hp,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,"C36-7 locomotives were produced with either 3,600 or 3,750 hp power ratings",
+RS-049-014,what_it_pulled,freight (what the model was built for),,,https://en.wikipedia.org/wiki/China_Railways_ND5,Wikipedia,built for freight service by GE Transportation Systems,
+RS-049-015,name,DF8 (Dongfeng 8),,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,China Railways DF8,
+RS-049-015,kind,diesel,,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,"The first generation DF8 is powered by the original 3,310 kW (4,440 hp) 16V280ZJ engine",
+RS-049-015,country,China,,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,China Railways DF8,
+RS-049-015,railroad,China Railways,,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,China Railways DF8,
+RS-049-015,first_built,1984,,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,1984-present,
+RS-049-015,last_built,1997 (original version),,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,141 locomotives are produced from 1989 to 1997.,
+RS-049-015,number_built,"141 (original DF8, not DF8B)",,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,141 locomotives are produced from 1989 to 1997.,
+RS-049-015,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,Co′Co′,
+RS-049-015,power,"3,310 kW (4,440 hp) (engine)",kW,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,"The first generation DF8 is powered by the original 3,310 kW (4,440 hp) 16V280ZJ engine",
+RS-049-015,pulling_force,starting: 441 kN,kN,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,441 kN,
+RS-049-015,pulling_force,continuous: 314 kN,kN,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,314 kN,
+RS-049-015,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,100 km/h (62 mph),
+RS-049-015,what_it_pulled,freight,,,https://en.wikipedia.org/wiki/China_Railways_DF8,Wikipedia,DF8 are almost exclusively used for freight services.,
+RS-049-016,name,DF7 (Dongfeng 7),,,https://m.thepaper.cn/baijiahao_24248489,railway company,用于替换东风7 型担当的大同经大秦线至北京东的客运任务,used to replace the DF7 on the Datong to Beijing East passenger duty via the Datong-Qinhuangdao line
+RS-049-016,kind,diesel,,,https://m.thepaper.cn/baijiahao_24248489,railway company,我国从1958年开始制造内燃机车,our country began building diesel locomotives in 1958
+RS-049-016,country,China,,,https://m.thepaper.cn/baijiahao_24248489,railway company,由北京二七车辆厂制造,built by the Beijing February 7th works
+RS-049-016,maker,Beijing February 7th works,,,https://m.thepaper.cn/baijiahao_24248489,railway company,由北京二七车辆厂制造,built by the Beijing February 7th works
+RS-049-016,power,1470 kW (installed),kW,,https://m.thepaper.cn/baijiahao_24248489,railway company,装车功率1470KW,installed power 1470 kW
+RS-049-016,top_speed,maximum: 100 km/h,km/h,,https://m.thepaper.cn/baijiahao_24248489,railway company,最大速度100km/h,maximum speed 100 km/h
+RS-049-016,what_it_pulled,passenger trains between Datong and Beijing East,,,https://m.thepaper.cn/baijiahao_24248489,railway company,用于替换东风7 型担当的大同经大秦线至北京东的客运任务,used to replace the DF7 on the Datong to Beijing East passenger duty via the Datong-Qinhuangdao line
+RS-049-016,replaced_by,"Beijing type, on the Datong to Beijing East passenger duty",,,https://m.thepaper.cn/baijiahao_24248489,railway company,用于替换东风7 型担当的大同经大秦线至北京东的客运任务,used to replace the DF7 on the Datong to Beijing East passenger duty via the Datong-Qinhuangdao line
+RS-049-017,name,DF4D (Dongfeng 4D),,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,东风4D型内燃机车,Dongfeng 4D type diesel locomotive
+RS-049-017,kind,diesel,,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,东风4D型内燃机车,Dongfeng 4D type diesel locomotive
+RS-049-017,country,China,,,https://en.wikipedia.org/wiki/DF4,Wikipedia,CRRC Dalian,
+RS-049-017,maker,CRRC Dalian (Dalian Locomotive Works),,,https://en.wikipedia.org/wiki/DF4,Wikipedia,CRRC Dalian,
+RS-049-017,first_built,1996,,1996,https://en.wikipedia.org/wiki/DF4,Wikipedia,"The DF4D, the most recent DF4 revision, has been produced since 1996 with the 16V240ZJD engine.",
+RS-049-017,number_built,"1,339 DF4D, all versions counted by the source",,,https://en.wikipedia.org/wiki/DF4,Wikipedia,DF4D: 1339,
+RS-049-017,wheel_arrangement,Co-Co,,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,轴式：Co-Co,Axle arrangement: Co-Co
+RS-049-017,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,轨距：1435 mm,Gauge: 1435 mm
+RS-049-017,length,freight version: 21100 mm,mm,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_04558615C6DB4C61AAD534B735B83CC7.html,maker,21100×3309×4755,"Length x width x height, mm"
+RS-049-017,weight,passenger version: 138 t total,t,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,总重：138 t,Total weight: 138 t
+RS-049-017,weight,freight version: 138 t ±3% in working order,t,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_04558615C6DB4C61AAD534B735B83CC7.html,maker,138±3％,Working-order weight in t
+RS-049-017,power,engine as installed: 2940 kW (passenger version),kW,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,柴油机装车功率：2940 kW,Diesel engine installed power: 2940 kW
+RS-049-017,power,nominal locomotive power: 2425 kW,kW,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,标称功率： 2425 kW,Nominal power: 2425 kW
+RS-049-017,pulling_force,passenger version: starting 302.6 kN,kN,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,起动牵引力：302.6 kN,Starting tractive effort: 302.6 kN
+RS-049-017,pulling_force,freight version: starting 480.48 kN,kN,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_04558615C6DB4C61AAD534B735B83CC7.html,maker,480.48,Starting tractive effort in kN
+RS-049-017,top_speed,service: 145 km/h (passenger version),km/h,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,最高速度：145 km/h,Maximum speed: 145 km/h
+RS-049-017,top_speed,service: 100 km/h (freight version),km/h,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_04558615C6DB4C61AAD534B735B83CC7.html,maker,100,Maximum operating speed in km/h
+RS-049-017,fuel_or_current,"diesel, AC-DC electric transmission",,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,传动方式：AC-DC,Transmission: AC-DC
+RS-049-017,capacity,fuel: 9000 L,L,,https://www.crrcgc.cc/dl/2017-03/27/article_2C24956C4D754958A6D9113D41E6C73F.html,maker,燃油储备量：9000 L,Fuel capacity: 9000 L
+RS-049-017,what_it_pulled,freight version: main-line goods trains,,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_04558615C6DB4C61AAD534B735B83CC7.html,maker,东风4D型货运内燃机车是交—直流电力传动干线货运机车,The DF4D freight diesel is an AC-DC electric-transmission main-line freight locomotive
+RS-049-017,replaced_by,planned upgrade type: FXN3C,,2020,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,后续将逐渐作为东风4D型和东风8B型机车的升级换代产品,It will gradually serve as the upgrade replacement for DF4D and DF8B locomotives
+RS-049-018,name,DF7C (Dongfeng 7C),,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,DF7C型内燃机车,DF7C type diesel locomotive
+RS-049-018,kind,diesel,,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,DF7C型内燃机车,DF7C type diesel locomotive
+RS-049-018,country,China,,,https://zh.wikipedia.org/wiki/%E5%92%8C%E8%B0%905B%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,且各口岸所配备的宽轨调车机车数量有限并且为东风7C型、东风7G型、东风12型等直流传动内燃机车,"and the broad-gauge shunters at the border ports are few and are DC-drive diesels such as DF7C, DF7G and DF12"
+RS-049-018,wheel_arrangement,C0-C0,,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,C0-C0,
+RS-049-018,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,1435mm,
+RS-049-018,length,19800 mm,mm,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,19800mm×3310mm×4763mm,
+RS-049-018,weight,138 t in working order,t,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,138t,
+RS-049-018,power,engine as installed: 1840 kW or 2000 kW,kW,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,1840 kW / 2000 kW,
+RS-049-018,pulling_force,maximum starting 435 kN,kN,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,435 kN,
+RS-049-018,top_speed,service: 100 km/h,km/h,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,100 km/h,
+RS-049-018,fuel_or_current,diesel,,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,柴油机装车功率,Diesel engine installed power
+RS-049-018,capacity,fuel: 6300 L,L,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,6300 L,
+RS-049-018,what_it_pulled,shunting and transfer work,,,https://www.crrcgc.cc/zyjcen/2021-07/15/article_C7646CE2462742819B5543366A822D7A.html,maker,DF7C diesel locomotive is used for shunting and transfer operation on standard gauge railway.,
+RS-049-018,what_it_pulled,train marshalling and shunting in large yards and large mines and factories,,,https://www.crrcgc.cc/zy/2021-07/28/article_D11D3FCCD6134AFA83EC5B7614A1A477.html,maker,机车适用于大型编组站及大型工矿企业的编组及调车作业,Suited to marshalling and shunting in large yards and large industrial and mining enterprises
+RS-049-019,name,DF7G (Dongfeng 7G),,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,中国中车 DF7G型内燃机车,CRRC DF7G type diesel locomotive
+RS-049-019,kind,diesel,,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,中国中车 DF7G型内燃机车,CRRC DF7G type diesel locomotive
+RS-049-019,country,China,,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,中国中车 DF7G型内燃机车,China's CRRC DF7G type diesel locomotive
+RS-049-019,railroad,industrial users outside the national railway (2013 order),,2013,https://www.crrcgc.cc/qsy/2013-12/11/article_8FF7D57D032B4B8FB84141011A93D32D.html,maker,这是近几年中国南车戚墅堰公司路外机车市场单笔最大合同,This is CSR Qishuyan's largest single contract in recent years in the market outside the national railway
+RS-049-019,maker,CSR Qishuyan (one maker; a 2013 batch),,2013,https://www.crrcgc.cc/qsy/2013-12/11/article_8FF7D57D032B4B8FB84141011A93D32D.html,maker,这是近几年中国南车戚墅堰公司路外机车市场单笔最大合同,This is CSR Qishuyan's largest single contract in recent years in the market outside the national railway
+RS-049-019,wheel_arrangement,C0-C0,,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,C0-C0,
+RS-049-019,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,1435mm,
+RS-049-019,length,19400 mm between coupler centres,mm,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,19400mm,
+RS-049-019,weight,138 t total,t,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,138t,
+RS-049-019,power,engine as installed: 2000 kW,kW,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,2000kW,
+RS-049-019,power,nominal: 1550 kW,kW,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,1550kW,
+RS-049-019,pulling_force,starting 435 kN,kN,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,435kN,
+RS-049-019,pulling_force,continuous 317 kN,kN,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,317kN,
+RS-049-019,top_speed,service: 100 km/h,km/h,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,100km/h,
+RS-049-019,fuel_or_current,"diesel, AC-DC electric transmission",,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,交直传动,AC-DC transmission
+RS-049-019,what_it_pulled,marshalling and shunting in large and medium yards,,,https://www.crrcgc.cc/crrcgc/2015-12/04/article_8EEA3936CA524CC8AD8B4E7F30ED963F.html,maker,适用于大、中型编组站的编组及调车作业。,Suited to marshalling and shunting in large and medium yards.
+RS-049-020,name,DF8B (Dongfeng 8B),,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,东风8B型大功率货运内燃机车,Dongfeng 8B type high-power freight diesel locomotive
+RS-049-020,kind,diesel,,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,东风8B型大功率货运内燃机车,Dongfeng 8B type high-power freight diesel locomotive
+RS-049-020,country,China,,,https://www.crrcgc.cc/qsy/2013-12/23/article_6F0076ADE83E4B849B4467CBA92C0433.html,maker,东风8、东风8b、东风11都成为中国铁路干线运输的主力牵引机型,"DF8, DF8B and DF11 all became main traction types of Chinese main-line railways"
+RS-049-020,railroad,China Railway main lines,,,https://www.crrcgc.cc/qsy/2013-12/23/article_6F0076ADE83E4B849B4467CBA92C0433.html,maker,东风8、东风8b、东风11都成为中国铁路干线运输的主力牵引机型,"DF8, DF8B and DF11 all became main traction types of Chinese main-line railways"
+RS-049-020,maker,Qishuyan (0 series) and Ziyang Locomotive Works (5000 series),,,https://en.wikipedia.org/wiki/DF8,Wikipedia,"Qishuyan manufactured 0 series, while Ziyang Locomotive Works manufactured 5000 series.",
+RS-049-020,first_built,1997,,1997,https://en.wikipedia.org/wiki/DF8,Wikipedia,whose production started in 1997,
+RS-049-020,number_built,"1200+ DF8B, all makers",,,https://en.wikipedia.org/wiki/DF8,Wikipedia,DF8B: 1200+,
+RS-049-020,wheel_arrangement,Co-Co,,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,轴式：Co-Co,Axle arrangement: Co-Co
+RS-049-020,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,轨距：1435mm,Gauge: 1435mm
+RS-049-020,length,22000 mm between coupler centres,mm,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,两车钩中心间距离：22000mm,Distance between coupler centres: 22000mm
+RS-049-020,weight,150 t in working order,t,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,整备重量：150t,Working-order weight: 150t
+RS-049-020,power,nominal: 3100 kW,kW,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,机车标称功率：3100kW,Locomotive nominal power: 3100kW
+RS-049-020,pulling_force,maximum starting 480 kN (by adhesion at 25 t axle load),kN,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,(按25吨轴重时的粘着计)：480kN,(by adhesion at 25 t axle load): 480kN
+RS-049-020,top_speed,service: 100 km/h,km/h,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,最大速度：100km/h,Maximum speed: 100km/h
+RS-049-020,fuel_or_current,"diesel, AC-DC electric transmission",,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,传动方式：交-直流电传动,Transmission: AC-DC electric
+RS-049-020,capacity,fuel: 9000 L,L,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,燃油箱储备量:9000L,Fuel tank capacity: 9000L
+RS-049-020,what_it_pulled,"heavy, faster goods trains on busy main lines",,,https://www.crrcgc.cc/qsy/2013-12/26/article_33554D93781347AF92C0209CDFB0C50F.html,maker,是繁忙干线货运重载提速的理想牵引动力,It is ideal traction for heavier and faster freight on busy main lines
+RS-049-020,replaced_by,planned upgrade type: FXN3C,,2020,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,后续将逐渐作为东风4D型和东风8B型机车的升级换代产品,It will gradually serve as the upgrade replacement for DF4D and DF8B locomotives
+RS-049-021,name,DF8CJ (Dongfeng 8CJ),,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,DF8CJ AC Transmission Freight Diesel Locomotive,
+RS-049-021,kind,diesel,,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,DF8CJ AC Transmission Freight Diesel Locomotive,
+RS-049-021,country,China,,,https://www.crrcgc.cc/qsy/2013-12/23/article_6F0076ADE83E4B849B4467CBA92C0433.html,maker,戚厂先后研制成功东风8、东风8b、东风8cj型等货运内燃机车,"The Qishuyan works successively developed the DF8, DF8B, DF8CJ and other freight diesels"
+RS-049-021,maker,Qishuyan,,,https://en.wikipedia.org/wiki/DF8,Wikipedia,The DF8CJ is produced by Qishuyan.,
+RS-049-021,designer,Qishuyan works,,,https://www.crrcgc.cc/qsy/2013-12/23/article_6F0076ADE83E4B849B4467CBA92C0433.html,maker,戚厂先后研制成功东风8、东风8b、东风8cj型等货运内燃机车,"The Qishuyan works successively developed the DF8, DF8B, DF8CJ and other freight diesels"
+RS-049-021,number_built,3 DF8CJ,,,https://en.wikipedia.org/wiki/DF8,Wikipedia,DF8CJ: 3,
+RS-049-021,wheel_arrangement,Co-Co,,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Axle arrangement: Co-Co,
+RS-049-021,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Gage: 1435mm,
+RS-049-021,length,22800 mm,mm,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Locomotive configuration (L×B×H): 22800×3306×4736mm,
+RS-049-021,weight,150 t in full working order,t,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Locomotive weight with full service: 150t,
+RS-049-021,power,engine maximum in operation: 4410 kW,kW,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Maximum operation power of the engine: 4410kW,
+RS-049-021,power,nominal: 3650 kW,kW,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Locomotive nominal power: 3650kW,
+RS-049-021,pulling_force,maximum starting 560 kN,kN,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Maximum starting tractive effort: 560kN,
+RS-049-021,pulling_force,continuous 440 kN,kN,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Continuous tractive effort: 440kN,
+RS-049-021,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Maximum speed (Worn-out driving wheel): 120km/h,
+RS-049-021,fuel_or_current,"diesel, AC-DC-AC electric transmission",,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Transmission mode: AC-DC-AC transmission,
+RS-049-021,what_it_pulled,main-line freight,,,https://www.crrcgc.cc/qsyen/2013-12/29/article_72115C31400E4E5DBDA53E2E59198151.html,maker,Purpose: mainline freight transport,
+RS-049-022,name,DF11 (Dongfeng 11),,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,东风11型准高速客运内燃机车,Dongfeng 11 type quasi-high-speed passenger diesel locomotive
+RS-049-022,kind,diesel,,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,东风11型准高速客运内燃机车,Dongfeng 11 type quasi-high-speed passenger diesel locomotive
+RS-049-022,country,China,,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,是我国铁路客运历次提速运营的主型内燃机车,It is the main diesel type of our country's successive passenger speed-ups
+RS-049-022,railroad,China Railway,,,https://en.wikipedia.org/wiki/China_Railways_DF11,Wikipedia,China Railway,
+RS-049-022,maker,Qishuyan,,,https://en.wikipedia.org/wiki/China_Railways_DF11,Wikipedia,CRRC Qishuyan,
+RS-049-022,first_built,December 1992,,1992,https://en.wikipedia.org/wiki/China_Railways_DF11,Wikipedia,"Code-named the DF11, the first DF11-0001 was completed in December 1992, with the test trials completed in August 1993.",
+RS-049-022,last_built,2005,,2005,https://en.wikipedia.org/wiki/China_Railways_DF11,Wikipedia,Production of the DF11 has stopped production as of 2005,
+RS-049-022,number_built,"459, all by Qishuyan",,,https://en.wikipedia.org/wiki/China_Railways_DF11,Wikipedia,"Qishuyan factory produced 459 units total (license number 0001-0458, 1898).",
+RS-049-022,wheel_arrangement,Co-Co,,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,1.轴式：Ｃo-Ｃo,Axle arrangement: Co-Co
+RS-049-022,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,3.轨距：1435mm,Gauge: 1435mm
+RS-049-022,length,21250 mm between coupler centres,mm,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,14.两车钩中心间距离：21250mm,Distance between coupler centres: 21250mm
+RS-049-022,weight,138 t,t,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,7.整体重量：138t,Overall weight: 138t
+RS-049-022,power,nominal: 3040 kW,kW,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,4.机车标称功率：3040kＷ,Locomotive nominal power: 3040kW
+RS-049-022,pulling_force,"maximum starting 245 kN (version A), 277 kN (version B)",kN,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,12.最大起动牵引力：Ａ:245kＮ　Ｂ:277kＮ,"Maximum starting tractive effort: A 245kN, B 277kN"
+RS-049-022,top_speed,service: 170 km/h,km/h,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,9.最大运用速度：170km/h,Maximum operating speed: 170km/h
+RS-049-022,top_speed,"test, April 1994: 183 km/h (No. 0002)",km/h,1994,https://en.wikipedia.org/wiki/China_Railways_DF11,Wikipedia,"The next locomotive, No. 0002, reached the maximum speed of 183 km/h (114 mph)",
+RS-049-022,fuel_or_current,"diesel, AC-DC electric transmission",,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,2.传动方式：交-直流电传动,Transmission: AC-DC electric
+RS-049-022,capacity,fuel: 6000 L,L,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,17.燃油箱储备量：6000Ｌ,Fuel tank capacity: 6000L
+RS-049-022,what_it_pulled,passenger trains of the railway speed-ups,,,https://www.crrcgc.cc/qsy/2013-12/26/article_E686FD7F8D7C44E6AAA1DA2B1217A1AD.html,maker,是我国铁路客运历次提速运营的主型内燃机车,It is the main diesel type of our country's successive passenger speed-ups
+RS-049-023,name,DF11G (Dongfeng 11G),,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,东风11G型准高速客运内燃机车,Dongfeng 11G type quasi-high-speed passenger diesel locomotive
+RS-049-023,kind,diesel,,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,东风11G型准高速客运内燃机车,Dongfeng 11G type quasi-high-speed passenger diesel locomotive
+RS-049-023,country,China,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E11G%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,中车戚墅堰机车有限公司为中国铁路第五次大提速而专门研制,Specially developed by CRRC Qishuyan for China Railway's fifth speed-up
+RS-049-023,railroad,China Railway,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E11G%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,中车戚墅堰机车有限公司为中国铁路第五次大提速而专门研制,Specially developed by CRRC Qishuyan for China Railway's fifth speed-up
+RS-049-023,maker,Qishuyan,,,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E11G%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,中车戚墅堰机车有限公司为中国铁路第五次大提速而专门研制,Specially developed by CRRC Qishuyan for China Railway's fifth speed-up
+RS-049-023,first_built,15 November 2003,,2003,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E11G%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,"2003年11月15日,第一组机车(0001、0002)出厂","On 15 November 2003 the first set (0001, 0002) left the works"
+RS-049-023,number_built,"184 single units (92 pairs) to October 2010, by Qishuyan",,2010,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E11G%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,"截至2010年10月,南车戚墅堰机车共累计生产了184台(92组)机车",By October 2010 CSR Qishuyan had built 184 locomotives (92 sets) in total
+RS-049-023,wheel_arrangement,Co-Co per unit,,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,轴式：Ｃo-Ｃo,Axle arrangement: Co-Co
+RS-049-023,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,轨距：1435mm,Gauge: 1435mm
+RS-049-023,length,2 × 22200 mm between coupler centres,mm,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,两车钩中心间距离：2×22200mm,Distance between coupler centres: 2×22200mm
+RS-049-023,weight,2 × 138 t,t,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,整体重量：2×138t,Overall weight: 2×138t
+RS-049-023,power,"engines, maximum in service: 2 × 3610 kW",kW,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,柴油机最大运用功率：2×3610kＷ,Diesel engine maximum service power: 2×3610kW
+RS-049-023,power,nominal: 2 × 3040 kW,kW,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,机车标称功率：2×3040kＷ,Locomotive nominal power: 2×3040kW
+RS-049-023,pulling_force,maximum starting 2 × 193 kN,kN,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,最大起动牵引力：2×193kＮ,Maximum starting tractive effort: 2×193kN
+RS-049-023,top_speed,service: 170 km/h,km/h,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,最大运用速度：170km/h,Maximum operating speed: 170km/h
+RS-049-023,fuel_or_current,"diesel, AC-DC electric transmission",,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,传动方式：交-直流电传动,Transmission: AC-DC electric
+RS-049-023,capacity,fuel: 2 × 7500 L,L,,https://www.crrcgc.cc/qsy/2013-12/26/article_22D2677B00C04D739CC034CF6D937B03.html,maker,燃油箱储备量：2×7500Ｌ,Fuel tank capacity: 2×7500L
+RS-049-023,what_it_pulled,11 of the 19 pairs of non-stop express trains of the fifth speed-up,,2004,https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%A3%8E11G%E5%9E%8B%E6%9F%B4%E6%B2%B9%E6%9C%BA%E8%BD%A6,Wikipedia,担当了19对直达特快旅客列车中的11对列车的牵引任务,It hauled 11 of the 19 pairs of non-stop express passenger trains
+RS-049-024,name,DF12 (Dongfeng 12),,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,DF12型内燃机车,DF12 type diesel locomotive
+RS-049-024,kind,diesel,,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,DF12型内燃机车,DF12 type diesel locomotive
+RS-049-024,country,China,,,https://zh.wikipedia.org/wiki/%E5%92%8C%E8%B0%905B%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,且各口岸所配备的宽轨调车机车数量有限并且为东风7C型、东风7G型、东风12型等直流传动内燃机车,"and the broad-gauge shunters at the border ports are few and are DC-drive diesels such as DF7C, DF7G and DF12"
+RS-049-024,wheel_arrangement,C0-C0,,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,C0-C0,
+RS-049-024,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,1435mm,
+RS-049-024,length,19900 mm,mm,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,19900mm×3380mm×4765mm,
+RS-049-024,weight,138 t (150 t) in working order,t,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,138t (150t),
+RS-049-024,power,engine as installed: 2430 kW,kW,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,2430 kW,
+RS-049-024,pulling_force,maximum starting 437 kN (410 motor),kN,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,437 kN (410 motor),
+RS-049-024,pulling_force,maximum starting 480 kN (530 motor),kN,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,480 kN (530 motor),
+RS-049-024,top_speed,service: 100 km/h,km/h,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,100 km/h,
+RS-049-024,fuel_or_current,"diesel, electric transmission",,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,DF12型内燃机车是准轨、电传动调车兼干线货运机车，出口利比亚。,"The DF12 is a standard-gauge, electric-transmission shunting and main-line freight locomotive, exported to Libya."
+RS-049-024,capacity,fuel: 6200 L,L,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,6200 L,
+RS-049-024,what_it_pulled,shunting and main-line freight,,,https://www.crrcgc.cc/zy/2021-07/28/article_980902A0CF394B56AB54B9AD85FCB76D.html,maker,调车、干线货运,"Shunting, main-line freight"
+RS-049-025,name,HXN3 (JT56ACe),,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,中国中车 HXN3型内燃机车,CRRC HXN3 type diesel locomotive
+RS-049-025,kind,diesel,,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,中国中车 HXN3型内燃机车,CRRC HXN3 type diesel locomotive
+RS-049-025,country,China,,2009,https://www.railwaygazette.com/news/2009/06/12/high-performance-diesels-start-to-enter-service/,magazine,entering service with Chinese Railways,
+RS-049-025,railroad,China Railway (Ministry of Railways),,2009,https://www.railwaygazette.com/news/2009/06/12/high-performance-diesels-start-to-enter-service/,magazine,EMD is supplying 300 locos to the Ministry of Railways in partnership with Dalian Locomotive Works.,
+RS-049-025,maker,EMD (USA) and Dalian Locomotive Works,,,https://en.wikipedia.org/wiki/China_Railways_HXN3,Wikipedia,"EMD (USA), Dalian Locomotive Works",
+RS-049-025,first_built,July 2008 (rolled out),,2008,https://www.railwaygazette.com/news/2009/06/12/high-performance-diesels-start-to-enter-service/,magazine,"The first HXn3 was rolled out in July 2008, and has been undergoing acceptance testing.",
+RS-049-025,last_built,2014,,2014,https://en.wikipedia.org/wiki/China_Railways_HXN3,Wikipedia,2008－2014,
+RS-049-025,number_built,"334, both makers",,,https://en.wikipedia.org/wiki/China_Railways_HXN3,Wikipedia,334,
+RS-049-025,wheel_arrangement,C0-C0,,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,C0-C0,
+RS-049-025,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,1435,Gauge in mm
+RS-049-025,length,"22,250 mm over coupler centres",mm,,https://www.crrcgc.cc/en/2015-09/24/article_4A6FAC633F064417A0D26D8FF6176271.html,maker,"22,250 mm",
+RS-049-025,weight,150 t in working order,t,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,150,Working-order mass in t
+RS-049-025,power,rated: 4400 kW,kW,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,4400,Rated power in kW
+RS-049-025,power,"engine service: 4,660 kW",kW,,https://www.crrcgc.cc/en/2015-09/24/article_4A6FAC633F064417A0D26D8FF6176271.html,maker,"4,660 kW",
+RS-049-025,pulling_force,starting 620 kN,kN,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,620,Starting tractive effort in kN
+RS-049-025,pulling_force,continuous 598 kN,kN,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,598,Continuous tractive effort in kN
+RS-049-025,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,120,Maximum speed in km/h
+RS-049-025,fuel_or_current,"diesel, AC-DC-AC electric transmission",,,https://www.crrcgc.cc/crrcgc/2016-01/19/article_741F66E9BF8340CB9560C6CC8DE14067.html,maker,交—直—交,AC-DC-AC
+RS-049-025,what_it_pulled,goods trains of up to 5 000 tonnes,,,https://www.railwaygazette.com/news/2009/06/12/high-performance-diesels-start-to-enter-service/,magazine,The JT56ACe is designed to haul trains up to 5 000 tonnes at a maximum speed of 120 km/h.,
+RS-049-026,name,HXN3B,,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,Type HXN3B Diesel-electric Locomotive,
+RS-049-026,kind,diesel,,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,Type HXN3B Diesel-electric Locomotive,
+RS-049-026,country,China,,2022,https://www.crrcgc.cc/dl/2022-07/19/article_26EC359382CD47659974E37100FF06C1.html,maker,7月13日，由中车大连公司自主研发的六台高原环境适应性HXN3B型调车内燃机车在青藏铁路公司西宁段、格尔木段正式运用,On 13 July six plateau-adapted HXN3B shunting diesels developed by CRRC Dalian entered service at the Xining and Golmud depots of the Qinghai-Tibet Railway Company
+RS-049-026,railroad,"Qinghai-Tibet Railway Company (six plateau units, 2022)",,2022,https://www.crrcgc.cc/dl/2022-07/19/article_26EC359382CD47659974E37100FF06C1.html,maker,7月13日，由中车大连公司自主研发的六台高原环境适应性HXN3B型调车内燃机车在青藏铁路公司西宁段、格尔木段正式运用,On 13 July six plateau-adapted HXN3B shunting diesels developed by CRRC Dalian entered service at the Xining and Golmud depots of the Qinghai-Tibet Railway Company
+RS-049-026,designer,CRRC Dalian,,2022,https://www.crrcgc.cc/dl/2022-07/19/article_26EC359382CD47659974E37100FF06C1.html,maker,7月13日，由中车大连公司自主研发的六台高原环境适应性HXN3B型调车内燃机车在青藏铁路公司西宁段、格尔木段正式运用,On 13 July six plateau-adapted HXN3B shunting diesels developed by CRRC Dalian entered service at the Xining and Golmud depots of the Qinghai-Tibet Railway Company
+RS-049-026,wheel_arrangement,Co-Co,,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,Co-Co,
+RS-049-026,length,"22,250 mm over coupler centres",mm,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,"22,250 mm",
+RS-049-026,power,"engine service: 3,500 kW",kW,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,"3,500 kW",
+RS-049-026,power,"plateau version, as installed: 3200 kW",kW,2022,https://www.crrcgc.cc/dl/2022-07/19/article_26EC359382CD47659974E37100FF06C1.html,maker,装车功率为3200千瓦,Installed power 3200 kW
+RS-049-026,pulling_force,starting 560 kN,kN,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,560 kN,
+RS-049-026,pulling_force,"plateau version, continuous 527 kN",kN,2022,https://www.crrcgc.cc/dl/2022-07/19/article_26EC359382CD47659974E37100FF06C1.html,maker,持续牵引力527kN,Continuous tractive effort 527kN
+RS-049-026,top_speed,design: 100 km/h,km/h,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,100 km/h,
+RS-049-026,top_speed,service: 100 km/h (plateau version),km/h,2022,https://www.crrcgc.cc/dl/2022-07/19/article_26EC359382CD47659974E37100FF06C1.html,maker,最大运用速度100km/h,Maximum operating speed 100km/h
+RS-049-026,fuel_or_current,"diesel, AC electric transmission",,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,AC/AC,
+RS-049-026,what_it_pulled,shunting in marshalling yards,,,https://www.crrcgc.cc/en/2016-02/26/article_E676E800FA19458287B8C8D3B5E9ED3E.html,maker,Shunting on marshalling,
+RS-049-027,name,HXN5 (ES59ACi),,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,HXN5 Mainline AC Transmission Diesel Locomotive,
+RS-049-027,kind,diesel,,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,HXN5 Mainline AC Transmission Diesel Locomotive,
+RS-049-027,country,China,,2008,https://www.railwaygazette.com/news/qishuyan-completes-first-locally-built-china-mainline-locomotive/33546.article,magazine,The final loco is due to be delivered to Chinese Railways in June 2010.,
+RS-049-027,railroad,China Railway (Ministry of Railways),,2005,https://www.railwaygazette.com/news/qishuyan-completes-first-locally-built-china-mainline-locomotive/33546.article,magazine,The Ministry of Railways placed a US$450m order for 300 of the CML diesel locos in October 2005.,
+RS-049-027,maker,GE Transportation (first two),,2008,https://www.railwaygazette.com/news/qishuyan-completes-first-locally-built-china-mainline-locomotive/33546.article,magazine,"The first two were built at GE’s plant in Eire, Pennsylvania, and shipped to Tianjin in August",
+RS-049-027,maker,"Qishuyan Locomotive, Changzhou (the other 298, assembly)",,2008,https://www.railwaygazette.com/news/qishuyan-completes-first-locally-built-china-mainline-locomotive/33546.article,magazine,the remaining 298 are to be assembled at the Changzhou plant,
+RS-049-027,first_built,2008,,2008,https://en.wikipedia.org/wiki/China_Railways_HXN5,Wikipedia,2008–2010,
+RS-049-027,first_built,first Chinese-assembled unit shown 25 November 2008,,2008,https://en.wikipedia.org/wiki/China_Railways_HXN5,Wikipedia,The first Chinese made loco was unveiled on 25 November 2008.,
+RS-049-027,last_built,2010,,2010,https://en.wikipedia.org/wiki/China_Railways_HXN5,Wikipedia,2008–2010,
+RS-049-027,number_built,"300, both makers",,,https://en.wikipedia.org/wiki/China_Railways_HXN5,Wikipedia,The initial order was reduced from 700 to an actual 300 units produced.,
+RS-049-027,price_new,US$450m for 300 (2005 order),US$,2005,https://www.railwaygazette.com/news/qishuyan-completes-first-locally-built-china-mainline-locomotive/33546.article,magazine,The Ministry of Railways placed a US$450m order for 300 of the CML diesel locos in October 2005.,
+RS-049-027,wheel_arrangement,Co-Co,,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,4. Axle arrangement: Co-Co,
+RS-049-027,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,3. Gage: 1435mm,
+RS-049-027,length,22295 mm,mm,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,14. Locomotive configuration (L×B×H): 22295×3119×4775mm,
+RS-049-027,weight,150 t in full working order,t,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,7. Calculating locomotive weight with full service: 150t,
+RS-049-027,power,engine maximum in operation: 4660 kW,kW,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,9. Maximum operation power of the engine: 4660kW,
+RS-049-027,power,rated: 6250 hp,hp,,https://www.railwaygazette.com/news/qishuyan-completes-first-locally-built-china-mainline-locomotive/33546.article,magazine,"Rated at 6250 hp, the six-axle locos are powered by 16-cylinder GEVO engines",
+RS-049-027,pulling_force,maximum starting 620 kN,kN,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,Maximum starting tractive effort: 620kN,
+RS-049-027,pulling_force,continuous 565 kN,kN,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,Continuous tractive effort: 565kN,
+RS-049-027,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,Maximum speed: 120km/h,
+RS-049-027,fuel_or_current,"diesel, AC-DC-AC electric transmission",,,https://www.crrcgc.cc/qsyen/2013-12/29/article_50FA862FB5A74C84803E055CA722C767.html,maker,2. Transmission mode: AC-DC-AC transmission,
+RS-049-027,capacity,fuel: 9000 L,L,,https://crrcgc.cc/qsyen/2016-05/18/article_1D49B059C91B490F9791187044570E07.html,maker,9000L,
+RS-049-027,what_it_pulled,heavy main-line freight,,,https://crrcgc.cc/qsyen/2016-05/18/article_1D49B059C91B490F9791187044570E07.html,maker,heavy-haul 6000hp class diesel locomotive for mainline freight transport.,
+RS-049-028,name,HXN5B,,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,HXN5B High-power AC Transmission Diesel Shunting Locomotive,
+RS-049-028,kind,diesel,,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,HXN5B High-power AC Transmission Diesel Shunting Locomotive,
+RS-049-028,country,China,,,https://zh.wikipedia.org/wiki/%E5%92%8C%E8%B0%905B%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"和谐5B型(HXN5B)内燃机车是中国铁路交流传动调车用内燃机车之一,由南车戚墅堰机车有限公司于2013年研制成功,2014年量产。","The HXN5B is one of China Railway's AC-drive shunting diesels, developed by CSR Qishuyan in 2013 and mass-produced from 2014."
+RS-049-028,railroad,China Railway,,,https://zh.wikipedia.org/wiki/%E5%92%8C%E8%B0%905B%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"和谐5B型(HXN5B)内燃机车是中国铁路交流传动调车用内燃机车之一,由南车戚墅堰机车有限公司于2013年研制成功,2014年量产。","The HXN5B is one of China Railway's AC-drive shunting diesels, developed by CSR Qishuyan in 2013 and mass-produced from 2014."
+RS-049-028,maker,CSR (now CRRC) Qishuyan,,,https://zh.wikipedia.org/wiki/%E5%92%8C%E8%B0%905B%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"和谐5B型(HXN5B)内燃机车是中国铁路交流传动调车用内燃机车之一,由南车戚墅堰机车有限公司于2013年研制成功,2014年量产。","The HXN5B is one of China Railway's AC-drive shunting diesels, developed by CSR Qishuyan in 2013 and mass-produced from 2014."
+RS-049-028,first_built,2013; series production from 2014,,2013,https://zh.wikipedia.org/wiki/%E5%92%8C%E8%B0%905B%E5%9E%8B%E5%86%85%E7%87%83%E6%9C%BA%E8%BD%A6,Wikipedia,"和谐5B型(HXN5B)内燃机车是中国铁路交流传动调车用内燃机车之一,由南车戚墅堰机车有限公司于2013年研制成功,2014年量产。","The HXN5B is one of China Railway's AC-drive shunting diesels, developed by CSR Qishuyan in 2013 and mass-produced from 2014."
+RS-049-028,wheel_arrangement,C0-C0,,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,C0-C0,
+RS-049-028,track_gauge,1435 mm,mm,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,1435 mm,
+RS-049-028,length,21800 mm,mm,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,21800 mm,
+RS-049-028,power,engine maximum in service: 3530 kW,kW,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,3530 kW,
+RS-049-028,pulling_force,maximum starting 560 kN,kN,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,560kN,
+RS-049-028,pulling_force,continuous 540 kN,kN,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,540 kN,
+RS-049-028,top_speed,service: 100 km/h,km/h,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,100 km/h,
+RS-049-028,fuel_or_current,"diesel, AC-DC-AC electric transmission",,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,AC-DC -AC transmission,
+RS-049-028,capacity,fuel: 8500 L,L,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,"has fuel tank capacity of 8500L, which can improve the endurance of its operation",
+RS-049-028,what_it_pulled,"marshalling, shunting and transfer work",,,https://crrcgc.cc/qsyen/2016-05/18/article_B05ADF5E75074C77B6B2A7C6E4B69FF7.html,maker,"is suitable for marshalling, shunting and transfer operations",
+RS-049-029,name,FXN3B,,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,FXN3B-0001号混合动力调车机车,Hybrid shunting locomotive No. FXN3B-0001
+RS-049-029,kind,diesel,,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,采用柴油机和动力电池作为双源动力的混合动力机车,A hybrid locomotive using a diesel engine and a traction battery as dual power sources
+RS-049-029,country,China,,2026,https://www.crrcgc.cc/en/2026-03/31/article_2026033113483294790.html,maker,the first hybrid shunting locomotive introduced into a non-China Railway operator in Beijing,
+RS-049-029,railroad,an operator in Beijing outside China Railway (delivered March 2026),,2026,https://www.crrcgc.cc/en/2026-03/31/article_2026033113483294790.html,maker,the first hybrid shunting locomotive introduced into a non-China Railway operator in Beijing,
+RS-049-029,maker,CRRC Dalian,,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,中车大连公司两款“复兴”机车家族新车型,CRRC Dalian's two new types of the Fuxing locomotive family
+RS-049-029,first_built,June 2018 (rolled out),,2018,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,该车于2018年6月下线,This locomotive was rolled out in June 2018
+RS-049-029,power,engine as installed: 2500 kW,kW,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,装车功率2500kW,Installed power 2500kW
+RS-049-029,fuel_or_current,diesel engine and traction battery (hybrid),,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,采用柴油机和动力电池作为双源动力的混合动力机车,A hybrid locomotive using a diesel engine and a traction battery as dual power sources
+RS-049-029,what_it_pulled,shunting,,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,FXN3B-0001号混合动力调车机车,Hybrid shunting locomotive No. FXN3B-0001
+RS-049-030,name,FXN3C,,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,FXN3C-0001号干线货运内燃机车,Main-line freight diesel locomotive No. FXN3C-0001
+RS-049-030,kind,diesel,,,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,FXN3C-0001号干线货运内燃机车,Main-line freight diesel locomotive No. FXN3C-0001
+RS-049-030,country,China,,2019,https://www.crrcgc.cc/crrcgc/2019-08/28/article_40032B3A1DE348BAA53D07FA969D762B.html,maker,我国首台4400马力交流传动货运内燃机车（FXN3C型）,Our country's first 4400 hp AC-drive freight diesel locomotive (FXN3C)
+RS-049-030,maker,CRRC Dalian,,2022,https://railwaygazette.com/traction-and-rolling-stock/crrc-dalian-loco-meets-tier-3-standards/61316.article,magazine,CRRC Dalian’s FXN3C main line freight diesel locomotive has passed emissions testing at Turpan in Xinjiang.,
+RS-049-030,first_built,August 2019 (rolled out),,2019,https://www.crrcgc.cc/crrcgc/2020-01/13/article_76C4BA3F828748ED95289F31759986D8.html,maker,该车于2019年8月下线,This locomotive was rolled out in August 2019
+RS-049-030,wheel_arrangement,Co-Co,,,https://railwaygazette.com/traction-and-rolling-stock/crrc-dalian-loco-meets-tier-3-standards/61316.article,magazine,the twin-cabbed Co-Co locomotive is powered by a 3·5 MW 12V265C-V engine.,
+RS-049-030,power,engine as installed: 3500 kW,kW,,https://www.crrcgc.cc/crrcgc/2019-08/28/article_40032B3A1DE348BAA53D07FA969D762B.html,maker,装车功率3500kW,Installed power 3500kW
+RS-049-030,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/crrcgc/2019-08/28/article_40032B3A1DE348BAA53D07FA969D762B.html,maker,最高运营速度120km/h,Maximum operating speed 120km/h
+RS-049-030,fuel_or_current,"diesel, AC electric transmission",,,https://www.crrcgc.cc/crrcgc/2019-08/28/article_40032B3A1DE348BAA53D07FA969D762B.html,maker,我国首台4400马力交流传动货运内燃机车（FXN3C型）,Our country's first 4400 hp AC-drive freight diesel locomotive (FXN3C)
+RS-049-030,what_it_pulled,freight trains of up to 5 000 tonnes,,,https://railwaygazette.com/traction-and-rolling-stock/crrc-dalian-loco-meets-tier-3-standards/61316.article,magazine,Designed to haul trains of up to 5 000 tonnes.,
+RS-049-031,name,FXN5C,,,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,FXN5C型4400马力交流传动货运内燃机车,FXN5C type 4400 hp AC-drive freight diesel locomotive
+RS-049-031,kind,diesel,,,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,FXN5C型4400马力交流传动货运内燃机车,FXN5C type 4400 hp AC-drive freight diesel locomotive
+RS-049-031,country,China,,2024,https://rollingstockworld.com/locomotives/crrc-now-produces-new-generation-of-mainline-locomotives/,magazine,delivered the first batch of 15 two-section Fuxing FXN5C locomotives to Daquin Railway,
+RS-049-031,railroad,"Daqin Railway (first batch of 15, 2024)",,2024,https://rollingstockworld.com/locomotives/crrc-now-produces-new-generation-of-mainline-locomotives/,magazine,delivered the first batch of 15 two-section Fuxing FXN5C locomotives to Daquin Railway,
+RS-049-031,maker,CRRC Qishuyan,,2018,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,2018年3月，中车戚墅堰公司正式开展FXN5C型4400马力交流传动货运内燃机车的研制工作。,In March 2018 CRRC Qishuyan formally began developing the FXN5C 4400 hp AC-drive freight diesel locomotive.
+RS-049-031,first_built,July 2019 (rolled out),,2019,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,2019年7月，首台机车下线。,In July 2019 the first locomotive was rolled out.
+RS-049-031,number_built,"100 completed by March 2026, by Qishuyan",,2026,https://www.crrcgc.cc/en/2026-03/16/article_2026031619193750394.html,maker,The 100th FXN5C Locomotive Rolls Off the Production Line,
+RS-049-031,weight,axle load only: 25 t on six axles,tf,,https://rollingstockworld.com/locomotives/crrc-now-produces-new-generation-of-mainline-locomotives/,magazine,"The six-axle FXN5C, with an axle load of 25 tf.",
+RS-049-031,power,4400 hp,hp,,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,机车采用主辅一体化交流传动系统，功率4400马力、轴重25吨，设计时速120公里。,"It uses an integrated main and auxiliary AC drive system, 4400 hp, 25 t axle load, design speed 120 km/h."
+RS-049-031,power,"engine: 3,530 kW",kW,,https://rollingstockworld.com/locomotives/crrc-now-produces-new-generation-of-mainline-locomotives/,magazine,"12-cylinder 3,530 kW R12V280ZJ diesel engine",
+RS-049-031,pulling_force,"starting 580 kN, continuous 540 kN",kN,,https://rollingstockworld.com/locomotives/crrc-now-produces-new-generation-of-mainline-locomotives/,magazine,starting tractive effort of 580 kN and a continuous of 540 kN.,
+RS-049-031,top_speed,design: 120 km/h,km/h,,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,机车采用主辅一体化交流传动系统，功率4400马力、轴重25吨，设计时速120公里。,"It uses an integrated main and auxiliary AC drive system, 4400 hp, 25 t axle load, design speed 120 km/h."
+RS-049-031,fuel_or_current,"diesel, AC electric transmission",,,https://rollingstockworld.com/locomotives/crrc-now-produces-new-generation-of-mainline-locomotives/,magazine,"12-cylinder 3,530 kW R12V280ZJ diesel engine",
+RS-049-031,fuel_or_current,"diesel, AC electric transmission",,,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,FXN5C型4400马力交流传动货运内燃机车,FXN5C type 4400 hp AC-drive freight diesel locomotive
+RS-049-031,what_it_pulled,freight,,,https://www.crrcgc.cc/qsy/2023-10/18/article_B006C2ABB9274FFD9F9D3B5B230788F6.html,maker,FXN5C型4400马力交流传动货运内燃机车,FXN5C type 4400 hp AC-drive freight diesel locomotive

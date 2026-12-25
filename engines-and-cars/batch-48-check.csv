@@ -1,0 +1,102 @@
+id,field,old value,new value,reason
+RS-048-002,other_names,Celestial Empire; Flowery Land (华国号),Celestial Empire; Flowery Land,Chinese name not on any cited page
+RS-048-002,first_built,in service by June 1876; building date not found,running by 12 June 1876; building date not found,"page shows a run on 12 June, not entry into service"
+RS-048-002,first_built (value),in service by June 1876; building date not found,running by 12 June 1876; building date not found,as row
+RS-048-003,first_built,winter of 1880/81,winter of 1880/81 (archive); 1882 (Wikipedia),sources disagree
+RS-048-003,first_built,,1882 (Wikipedia),"fact added: sources disagree, infobox build date"
+RS-048-003,summary,"Claude Kinder built this small 2-4-0 tank engine at the Kaiping coal mines in the winter of 1880/81. Its boiler came from a mine winding engine, and sources give its speed as 30 or 32 km/h.","Claude Kinder built this small 2-4-0 tank engine at the Kaiping coal mines in the winter of 1880/81, though Wikipedia gives 1882. Its boiler came from a mine winding engine, and sources give its speed as 30 or 32 km/h.",date disagreement mentioned
+RS-048-004,number_built,,4 (Wikipedia list),fact added: row gives both numbers
+RS-048-004,number_built (value),"3 (journal) or 4 (Wikipedia list), engines on this railway","3 (journal), engines on this railway",fact holds the journal figure only
+RS-048-004,summary,North British built these articulated compound engines for the steep Nankow Pass section of the Peking-Kalgan Railway. Each weighed 96.5 tons and pushed trains of about 180 tons up to the summit zigzag.,North British built these articulated compound engines for the steep Nankow Pass section of the Peking-Kalgan Railway; sources say three or four. Each weighed 96.5 tons and pushed trains of about 180 tons up to the summit zigzag.,number disagreement mentioned
+RS-048-006,power,"1,545 hp (at wheels, most versions)","1,545 hp (Mikai, Mikako and JF1)","""(at wheels)"" stands only after the JF1 mod figure of 1,945 hp"
+RS-048-006,power (value),"1,545 hp (at wheels, most versions)","1,545 hp (Mikai, Mikako and JF1)",same
+RS-048-006,first_built (exact_quote),1950−1960 (JF1),1918−1928 (Mikai),"quote showed 1950-1960, not 1918"
+RS-048-006,length (value),"21,906 mm (New National Mikai / JF1); 23,750 mm (Mikako)","21,906 mm (New National Mikai / JF1)",one length per fact
+RS-048-006,length,,"23,750 mm (Mikako)",fact added: row value part had no fact of its own; cell on same page
+RS-048-006,capacity (value),9.60 t coal; 24 m³ water,9.60 t coal,coal only in quote
+RS-048-006,capacity (value),9.60 t coal,9.60 t coal; 24 m³ water,fuller cell covers water
+RS-048-006,what_it_pulled (value),coal trains south of Mukden; general freight; an armoured train,coal trains south of Mukden,one use per fact
+RS-048-006,what_it_pulled,,general freight,fact added: row value part had no fact of its own; cell on same page
+RS-048-006,what_it_pulled,,an armoured train,fact added: row value part had no fact of its own; cell on same page
+RS-048-006,number_built,,70 (first Mikai class of the South Manchuria Railway),fact added: row value part had no fact of its own; cell on same page
+RS-048-006,number_built,,"2,083 (Wikipedia list of Chinese locomotives)",fact added: sources disagree
+RS-048-006,number_built,"2,095 (all makers and versions; 70 of the first Mikai)","2,095 (all makers and versions; the Wikipedia list says 2,083; 70 of the first Mikai)",sources disagree
+RS-048-006,summary,"This 2-8-2 freight engine began with ALCO engines for the South Manchuria Railway in 1918 and was built until 1960. In all 2,095 were made, and 13 are preserved.","This 2-8-2 freight engine began with ALCO engines for the South Manchuria Railway in 1918 and was built until 1960. In all 2,095 were made (another list says 2,083), and 13 are preserved.",number disagreement mentioned
+RS-048-008,weight,,"72.34 t (tender, SL6)",fact added: row value part had no fact of its own; cell on same page
+RS-048-008,capacity,,14.00 t coal (SL6),fact added: row value part had no fact of its own; cell on same page
+RS-048-008,capacity (value),14.00 t coal; 30.00 m³ water (SL6),30.00 m³ water (SL6),quote covers water only
+RS-048-008,survivors_today,,"SL6-724, Hohhot (page as of 2026-12-21)",fact added: row value part had no fact of its own; cell on same page
+RS-048-009,weight,,"57.52 t to 58.48 t (tender, by version)",fact added: row value part had no fact of its own; cell on same page
+RS-048-009,capacity,,9.60 t coal,fact added: row value part had no fact of its own; cell on same page
+RS-048-009,capacity (value),9.60 t coal; 24.00 m³ water,24.00 m³ water,quote covers water only
+RS-048-009,weight (value),"89.40 t to 91.10 t (engine only, by version); tender 57.52 t to 58.48 t","89.40 t (engine only, lightest version)",quote covers this version only
+RS-048-010,maker (value),Shahekou Works (first three); Kawasaki,Shahekou Works (first three),quote had a full stop the page does not have there
+RS-048-010,maker (exact_quote),The first three were built by Mantetsu's Shahekou Works.,The first three were built by Mantetsu's Shahekou Works in 1934,quote had a full stop the page does not have there
+RS-048-010,maker,,Kawasaki (next eight),fact added: row value part had no fact of its own; cell on same page
+RS-048-010,what_it_pulled (exact_quote),to pull the Asia Express,"was built with the specific purpose of hauling the long-distance, high-speed Asia Express limited express train between Dalian and Xinjing (Changchun)",old quote not found on page
+RS-048-010,weight,,84.11 t (tender),fact added: row value part had no fact of its own; cell on same page
+RS-048-010,weight (value),119.20 t (engine only); tender 84.11 t,119.20 t (engine only),quote covers engine only
+RS-048-010,top_speed (value),maximum: 140 km/h; service on the Asia Express: up to 120 km/h,maximum: 140 km/h,one speed per fact
+RS-048-011,survivors_today,,"JF6 3329, Shenyang (page as of 2026-12-21)",fact added: row value part had no fact of its own; cell on same page
+RS-048-012,top_speed (value),"design duty: 50 mph with 1,000 tons on the level; 100 km/h construction speed (The Paper); 120 km/h maximum (Wikipedia)","required duty: 50 mph with 1,000 tons on the level",value mixed in other sources
+RS-048-012,retired,,"1968 (The Paper, all)",fact added: third source gives another date
+RS-048-012,retired,"1977 (Wikipedia, class); 1981 (museum, No. 7)","1968 (The Paper, all); 1977 (Wikipedia, class); 1981 (museum, No. 7)",third date found in a cited source
+RS-048-012,summary,"Twenty-four large 4-8-4 engines built by Vulcan Foundry from 1935 for the Canton-Hankow Railway, meant to take 1,000-ton trains at 50 mph on the level. One is in York and one is in Beijing.","Twenty-four large 4-8-4 engines built by Vulcan Foundry from 1935 for the Canton-Hankow Railway, meant to take 1,000-ton trains at 50 mph on the level. One is in York and one is in Beijing; sources differ on the designer, top speed and retirement year.",disagreements mentioned
+RS-048-012,designer (value),Kenneth Cantlie (museum); Ying Shangcai (Wikipedia),Kenneth Cantlie (museum),one source per fact
+RS-048-012,retired (value),"1977 (Wikipedia, class); 1981 (museum, No. 7)","1981 (museum, No. 7)",one source per fact
+RS-048-013,weight,,85.00 t (tender),fact added: row value part had no fact of its own; cell on same page
+RS-048-013,weight,,211.28 t (total),fact added: row value part had no fact of its own; cell on same page
+RS-048-013,weight (value),126.28 t engine only; 85.00 t tender; 211.28 t total,126.28 t (engine only),quote covers engine only
+RS-048-013,capacity,,15.00 t coal,fact added: row value part had no fact of its own; cell on same page
+RS-048-013,capacity (value),15.00 t coal; 35.00 m³ water,35.00 m³ water,quote covers water only
+RS-048-013,maker (exact_quote),Kawasaki,A total of seven were built by Kawasaki and Hitachi in 1936.,quote now names both makers
+RS-048-014,capacity,,6.5 t fuel,fact added: row value part had no fact of its own; cell on same page
+RS-048-014,capacity (value),6.5 t fuel; 15.50 m³ water,15.50 m³ water,quote covers water only
+RS-048-015,maker (value),Shahekou Works; Hitachi,Shahekou Works,cell has no comma between makers on refetch
+RS-048-015,maker (exact_quote),"South Manchuria Ry. Shahekou Works, Hitachi",another ten of an improved design from the Shahekou Works in 1940,cell has no comma between makers on refetch
+RS-048-015,maker,,Hitachi (first six),fact added: row value part had no fact of its own; cell on same page
+RS-048-015,weight,,85.00 t (tender),fact added: row value part had no fact of its own; cell on same page
+RS-048-015,weight (value),114.91 t (engine only); tender 85.00 t,114.91 t (engine only),quote covers engine only
+RS-048-015,capacity,,15.00 t coal,fact added: row value part had no fact of its own; cell on same page
+RS-048-015,capacity (value),15.00 t coal; 35.00 m³ water,35.00 m³ water,quote covers water only
+RS-048-015,retired,after about 1980 (five still in service then),five still in service around 1980; end date not found,page gives no retirement date
+RS-048-015,retired (value),after about 1980 (five still in service then),five still in service around 1980; end date not found,as row
+RS-048-015,summary,"Seventeen 4-6-2 engines built from 1937 to 1940 to replace the Pashiko class on high-speed passenger trains in Manchuria. Five were still working around 1980, and SL8 815 is preserved in Shenyang.","Seventeen 4-6-2 engines built from 1937 to 1940 to replace the Pashiko class on high-speed passenger trains. Five were still working around 1980, and SL8 815 is preserved in Shenyang.",place not in the sourced sentence
+RS-048-016,retired,1988 (last mainline use),"last mainline use 1988 (text); last run 1990 (table), same page",page gives two dates
+RS-048-016,retired,,last run 1990 (table),fact added: page gives two dates
+RS-048-016,summary,"The relief agency UNRRA supplied these 160 American-built 2-8-0 engines to China after the war, from 1946. The last mainline use was in 1988, and at least four are thought to be preserved.","The relief agency UNRRA supplied these 160 American-built 2-8-0 engines to China after the war, from 1946. The last mainline use was in 1988 (the same page also gives 1990 as the last run), and at least four are thought to be preserved.",disagreement mentioned
+RS-048-018,name.quote,Sandaoling used a fleet of JS class 2-8-2 locomotives.,Sandaoling used a fleet of JS class 2-8-2 locomotives,sentence goes on after this point; false full stop removed
+RS-048-018,wheel_arrangement.quote,Sandaoling used a fleet of JS class 2-8-2 locomotives.,Sandaoling used a fleet of JS class 2-8-2 locomotives,sentence goes on after this point; false full stop removed
+RS-048-018,retired.quote,It was retired Jan. 15 to end steam operations.,It was retired Jan. 15 to end steam operations,sentence goes on after this point; false full stop removed
+RS-048-018,maker,,Qishuyan Locomotive and Rolling Stock Works,two makers on the cited page were left out
+RS-048-018,maker,,Beijing 7th Feb Works,maker on the cited page was left out
+RS-048-018,maker,Dalian Locomotive Works (757); Datong Locomotive Works,Dalian Locomotive Works (757); Datong Locomotive Works; Qishuyan Locomotive and Rolling Stock Works; Beijing 7th Feb Works,row matched to facts
+RS-048-019,maker,Sifang (Qingdao),Sifang,cited page gives no town
+RS-048-019,maker,Sifang (Qingdao),Sifang,cited page gives no town
+RS-048-019,capacity.quote,(883 cu ft) (water),25 m3 (883 cu ft) (water),quote now shows the figure; page prints a superscript 3
+RS-048-019,survivors_today.quote,RM-1001 is preserved at the,RM-1001 is preserved at the China Railway Museum.,full sentence
+RS-048-019,survivors_today.quote,RM-1247 is preserved at,RM-1247 is preserved at Shenyang Railway Museum.,full sentence
+RS-048-019,what_it_pulled.quote,pulled both passengers and freight trains all over the,The locomotives pulled both passengers and freight trains all over the,fuller quote
+RS-048-020,other_names,Upriver,Aim High,cited page translates the name as Aim High
+RS-048-020,what_it_pulled,industrial traffic,shunting and freight trains in industrial areas,matches page more closely
+RS-048-020,what_it_pulled.quote,the primary purpose for the locomotives was usage in industrial services,"In service, all of the SYs were assigned to shunt and haul freight trains in numerous industrial areas throughout China",shows the work done
+RS-048-020,what_it_pulled,industrial traffic,shunting and freight trains in industrial areas,matches fact
+RS-048-020,maker,,Sifang General Repair Works,maker on the cited page was left out
+RS-048-020,maker,"Tangshan (over 1,700); some by Jinan, Tongling and Changchun","Tangshan (over 1,700); some by Jinan, Tongling, Changchun and Sifang",matches facts
+RS-048-020,survivors_today,No. 1772 ran in a double-header in China in January 2026 (article dated 2026-01-29),"No. 1772 billed to double-head with a KD6 engine at the Diaobingshan steam season, 29 January to 1 February 2026",article announces an event; it does not say the run had happened
+RS-048-020,survivors_today,,Diaobingshan steam season dates: 29 January to 1 February 2026,dates for the event
+RS-048-020,survivors_today,"as of 2026-12-21: 61 preserved (58 in China, 2 in USA, 1 in South Korea); No. 1772 ran in a double-header in China in January 2026 (article dated 2026-01-29)","as of 2026-12-21: 61 preserved (58 in China, 2 in USA, 1 in South Korea); No. 1772 billed to double-head with a KD6 engine at the Diaobingshan steam season, 29 January to 1 February 2026",matches facts
+RS-048-021,tags,industrial,,cited page never calls the class industrial
+RS-048-021,capacity.quote,(671 cu ft) (water),19 m3 (671 cu ft) (water),quote now shows the figure; page prints a superscript 3
+RS-048-021,survivors_today.quote,No. 232 was last reported in service in 2002 and is now on display at the,No. 232 was last reported in service in 2002 and is now on display at the Baotou Steelworks,full place name
+RS-048-023,other_names,28-ton forest railway engine,,not found on any cited page
+RS-048-023,number_built.quote,to build 825 replicas of their own,soon prompted the Chinese to build 825 replicas of their own,fuller quote
+RS-048-023,survivors_today,"one in the United Kingdom (Dahuichang No. 4, being rebuilt by the Ffestiniog Railway)","one sent to the United Kingdom (Dahuichang No. 4, being restored for the Ffestiniog Railway)","page says it is being restored for operation on that railway, not by it"
+RS-048-023,survivors_today.quote,One locomotive has been preserved and sent to the United Kingdom,is being restored for operation on the Ffestiniog Railway,quote now supports the rebuild
+RS-048-023,survivors_today,"as of 2026-12-21: several preserved in China; one in the United Kingdom (Dahuichang No. 4, being rebuilt by the Ffestiniog Railway); Jiayang line trains worked by this type (page copy of 2026-11-16)","as of 2026-12-21: several preserved in China; one sent to the United Kingdom (Dahuichang No. 4, being restored for the Ffestiniog Railway); Jiayang line trains worked by this type (page copy of 2026-11-16)",matches fact
+RS-048-024,retired,,1984 (other Wikipedia page),sources disagree
+RS-048-024,retired,"1991 (last, Baotou steelworks)","1991 (last, Baotou steelworks); 1984 (other Wikipedia page)",sources disagree
+RS-048-024,summary,"The XK13 is an 0-6-0 tank engine built by Fablok in Poland, which delivered 82 to China between 1958 and 1960. All worked in the steel industry, the last at Baotou until 1991, and four survive.","The XK13 is an 0-6-0 tank engine built by Fablok in Poland, which delivered 82 to China between 1958 and 1960. All worked in the steel industry, the last at Baotou until 1991 (another Wikipedia page says retired 1984), and four survive.",disagreement added
+RS-048-027,kind.quote,CR Class RJ,steam locomotives (probably of the RJ type) were added,old quote did not show steam
+RS-048-027,kind,https://en.wikipedia.org/wiki/List_of_locomotives_in_China,https://en.wikipedia.org/wiki/Jiayang_Coal_Railway,source of new quote
+RS-048-003,picture RS-048-003-P01 description,"Full-size copy of the engine at the museum in the Kailuan mine park, Tangshan","Full-size copy of the engine at the museum in the Kailuan mine park, Tangshan. It shows six coupled wheels, unlike the four in the sources, so do not take the wheels from it",The replica differs from the sourced wheel arrangement

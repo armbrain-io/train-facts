@@ -129,3 +129,135 @@
 - RS-047-032: Car 1 is modelled on Maite 49, others on Oha 35 and Oha 31 (trafficnews.jp/post/72490).
 - RS-047-032: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
 - RS-047-032: searched, none found: left side, front, drawing
+
+## Checking (2026-12-25 00:57 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-47-check.csv. No record was removed.
+- RS-047-006, 009 and 024 have no picture. 001, 003, 007 and 008 have only DO NOT USE pictures.
+
+## Calls and gaps by record
+
+- RS-047-001: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-001: The page puts attendants' rooms (次室) on both sides of the Emperor's room; useful for build notes.
+- RS-047-001: searched, none found: left side, front
+- RS-047-001 (pictures): No usable picture found, only DO NOT USE ones.
+- RS-047-002: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-002: first_built left blank: the Temiya-Sapporo line opened on 28 November 1880, but no opened page gives the year the cars were built.
+- RS-047-002: 1880 is an import year, not a build year.
+- RS-047-002: searched, none found: left side, front, interior, drawing
+- RS-047-003: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-003: The page prints 1901 with the era year Meiji 33, which is 1900; the Western year is kept as printed.
+- RS-047-003: Rooms per page: 御座所 (Emperor's room), 厠 (toilet), 次室 (attendants).
+- RS-047-003: Ordered 1901; build year not stated on any opened page. Gigazine (2010) says it began as a VIP car imported from Germany and was refitted inside later.
+- RS-047-003: searched, none found: left side, front, interior
+- RS-047-003 (pictures): No usable picture found, only DO NOT USE ones.
+- RS-047-004: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-004: Roof per page: 二重屋根 (double, clerestory type). Rooms: 大膳室 kitchen, 女官室 ladies-in-waiting, 御座所, 寝室 bedroom, 厠 toilet, 供奉員室 attendants.
+- RS-047-004: searched, none found: left side, front, interior
+- RS-047-005: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-005: Asia News Network (newspaper) says the interiors of the two Meiji-mura cars 'feature lacquer, mother-of-pearl inlay, Nagoya cloisonne work, Kyoto nishijin brocade and other arts.'
+- RS-047-005: searched, none found: left side, front, interior
+- RS-047-006: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-006: One record for the set, since the five cars were one order with shared body dimensions.
+- RS-047-006: ブトク1 withdrawn first in 1932, ブオロ1 on the books until June 1956, which sits oddly with 'mid-1950s'.
+- RS-047-006: searched, none found: left side, front, interior, drawing
+- RS-047-006 (pictures): No picture of the Brill cars found under the Japanese or English names.
+- RS-047-007: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-007: Rooms per page, from the front: Emperor's toilet, dressing room, room for the regalia (剣璽奉安室), audience waiting room, 御座所, ladies-in-waiting, dressing and rest room, Empress's toilet.
+- RS-047-007: searched, none found: left side, front, interior
+- RS-047-007 (pictures): No usable picture found, only DO NOT USE ones.
+- RS-047-008: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-008: Rooms per page: 展望室 observation room (also the 御座所), rest room, dressing room, three attendants' rooms, attendants' dressing room, conductor's room.
+- RS-047-008: searched, none found: left side, front, interior
+- RS-047-008 (pictures): No usable picture found, only DO NOT USE ones.
+- RS-047-009: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-009: The page treats Naha 22000 and Naha 23800 as practically one class, so 1,790 is given for both.
+- RS-047-009: The page's lead paragraph says the series ran from 1919 to 1927.
+- RS-047-009: No survivor was confirmed on an opened page.
+- RS-047-009: searched, none found: left side, front, interior, drawing
+- RS-047-009 (pictures): No picture found under Naha 22000, Nahafu 24000 or the Japanese names.
+- RS-047-010: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-010: Seats left blank: the page gives 72 only for the brake-van version Ohafu 30.
+- RS-047-010: The 17 m body is the series rule for two-axle bogie cars; the Nagoya City Science Museum's numbering note (last digit 1-7 = two-axle bogies) ties it to Oha 31.
+- RS-047-010: searched, none found: left side, front, interior, drawing
+- RS-047-011: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-011: JR Central's list calls it 最初の鋼製荷物車 (the first steel luggage car).
+- RS-047-011: The list is undated and gives storage at Sakuma Rail Park; its title is 展示車両 (exhibit vehicles).
+- RS-047-011: searched, none found: left side, front, interior, drawing
+- RS-047-012: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-012: Suha 32600 was the earlier third-class design and is not counted here.
+- RS-047-012: Brake version Suhafu 32: the page says No. 2146 (1935) is displayed at Koganei Park, Tokyo, and No. 2357 passed to JR East in 1987; these are another class, so survivors is blank.
+- RS-047-012: searched, none found: left side, front, interior, drawing
+- RS-047-013: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-013: Tagged one-off because the record is this one preserved car.
+- RS-047-013: The museum release of 2 April 2026 confirms the original class, Suroshi 38000 (15 cars, 1933 and 1935, per Wikipedia).
+- RS-047-013: searched, none found: left side, front, interior, drawing
+- RS-047-014: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-014: Traffic News says the type was the first first-class observation car with a round roof and the last built new.
+- RS-047-014: Side windows are 1200 mm wide in the observation room and 700 mm elsewhere, per the Wikipedia page.
+- RS-047-014: Under the occupation No. 1 was named SAN DIEGO and No. 2 LITTLE ROCK (Traffic News).
+- RS-047-014: The Wikipedia page 展望車 gives only general seat ranges for this group.
+- RS-047-014: searched, none found: front, interior, drawing
+- RS-047-015: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-015: The two capacity figures agree on berths; the higher numbers look like day capacity, but the source does not say so.
+- RS-047-015: searched, none found: left side, front, interior, drawing
+- RS-047-016: Any date checked for Wikipedia pages is the retrieval date of the stored copy (2025-04-09).
+- RS-047-016: Eight cars transferred from other types brought the class to 1,309, per the Wikipedia page.
+- RS-047-016: Standard side windows were widened from 600 mm to 1,000 mm (same page); seat pitch 1,455 mm. JR Central's list also notes wide windows for a third-class car.
+- RS-047-016: searched, none found: left side, front, interior, drawing
+- RS-047-017: Rebuilt from damaged vehicles, but classed as a new series first made in 1946, so filed here.
+- RS-047-017: Oha 71 had 132 plus 22 cars according to the same page; row counts only Oha 70.
+- RS-047-017: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-017: searched, none found: left side, front, interior, drawing
+- RS-047-017 (pictures): P02 (Sue 71 17) removed: that car type is not in the record.
+- RS-047-018: Class Maine 41 (12 cars, 1950) is a separate type and is not counted.
+- RS-047-018: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-018: searched, none found: left side, front, interior, drawing
+- RS-047-019: The lighter Oha 46 (1955) and the limited-express Suha 44 (RS-047-021) are related; Suha 44 has its own record.
+- RS-047-019: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-019: searched, none found: front, interior, drawing
+- RS-047-020: Officially conversions using parts of wooden coaches, but with new steel bodies and new class numbers, so filed as first built 1949.
+- RS-047-020: Some cars with other underframes had 19,500 mm bodies according to the same page.
+- RS-047-020: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-020: searched, none found: left side, front, drawing
+- RS-047-021: Railroad JNR is taken from the article titles and the service described; the quoted sentence names the train, not JNR.
+- RS-047-021: Seat pitch 835 mm in the summary is from the trafficnews and Wikipedia pages; there is no row field for it.
+- RS-047-021: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-021: searched, none found: left side, front, interior, drawing
+- RS-047-022: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-022: searched, none found: left side, front, drawing
+- RS-047-023: The Hitachi Review 1958 article is a scan with OCR errors; its dimension table (第2表) could not be read as text.
+- RS-047-023: Year 1998 for extinction was given beside the quote, not inside it.
+- RS-047-023: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-023: searched, none found: left side, front, interior, drawing
+- RS-047-024: Bunshun article (stored copy 2026-10-28) says No. 1 and its attendant cars are no longer used.
+- RS-047-024: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-024: searched, none found: left side, front, interior, drawing
+- RS-047-024 (pictures): Only pictures of the earlier carriages and of the E655 train found; none can be tied to this carriage.
+- RS-047-025: The page also names Nippon Sharyo for part of the 1970 batch, but no literal quote was obtained, so it is not in the row.
+- RS-047-025: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-025: searched, none found: left side, front, interior, drawing
+- RS-047-026: Sleeping cars and seating cars of the 14 series are filed separately because they were different designs built in different years.
+- RS-047-026: Present-day survivors not found on an opened page; left blank.
+- RS-047-026: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-026: searched, none found: left side, front, interior, drawing
+- RS-047-027: The 95 km/h limit applies to the 500 number sub-group only, as reported from the page.
+- RS-047-027: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-027: searched, none found: left side, front, interior, drawing
+- RS-047-028: Kyoto Railway Museum dates Sushi 24-1 to 1972, before the 24 series; it was rebuilt for the Twilight Express from an earlier car.
+- RS-047-028: The JR West heritage page for Orone 24-4 was opened and confirms 1973, Nippon Sharyo, but gave no literal quote.
+- RS-047-028: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-028: searched, none found: left side, front, interior, drawing
+- RS-047-029: Infobox weights had unclear labels, so weight was left blank.
+- RS-047-029: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-029: searched, none found: left side, front, interior, drawing
+- RS-047-030: first_built is the year of entry into service; build date not found.
+- RS-047-030: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-030: searched, none found: left side, front, interior, drawing
+- RS-047-031: The page says capacity fell to 20 after a 2022 refit (paraphrase from the fetch, not quoted).
+- RS-047-031: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-031: searched, none found: left side, front, drawing
+- RS-047-032: Wikipedia gives seat counts of 23, 64, 40, 72 and 46 for cars 1 to 5, which add to 245 and agree with the trade report.
+- RS-047-032: Car 1 is modelled on Maite 49, others on Oha 35 and Oha 31 (trafficnews.jp/post/72490).
+- RS-047-032: Wikipedia used only where no opened museum, operator or trade page gave the fact. Fetched Wikipedia text was a stored copy retrieved 2025-04-09 (UTC).
+- RS-047-032: searched, none found: left side, front, drawing
