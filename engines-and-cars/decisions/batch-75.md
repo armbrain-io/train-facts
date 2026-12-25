@@ -1,2 +1,142 @@
 
 - Picture search: a safety check blocked one Commons search (for 028) and one image was refused for too many requests (006). Neither was retried. Searches were grouped by title, so pictures may be missed.
+
+## Checking (2026-12-25 16:04 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-75-check.csv. RS-075-025 was dropped (no source beyond an enthusiast-run site).
+- 9 records have a usable picture (grouped title searches on Commons only).
+- Self-propelled sets are kind "railcar and multiple unit" although this is a passenger car batch.
+- 006 and 011 rest on Wikipedia alone.
+- No Ethiopian, Zambian, Malawian, Mozambican, Angolan, Namibian or Ugandan record: none found that fit.
+
+## Calls and gaps by record
+
+- RS-075-001: The SAHRIS paper carries no date in the text read, so its survivor lists are given as 'undated paper'.
+- RS-075-001: The maker's name is as Wikipedia prints it; the 1896 form of the firm's name was not confirmed.
+- RS-075-001: searched, none found: any view
+- RS-075-001 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-002: The SAHRIS paper carries no date in the text read, so its survivor lists are given as 'undated paper'.
+- RS-075-002: The source spells the coach Middleburg and the director Middelberg; both kept.
+- RS-075-002: searched, none found: interior, drawing
+- RS-075-002 (pictures): The caption says built in 1894; the record says 1897. Not settled here
+- RS-075-002 (pictures): Year left blank: the page date of April 2013 looks like the upload date
+- RS-075-003: The archive caption gives 1897 as the gift year; the building year and maker are not stated there, so maker is blank.
+- RS-075-003: searched, none found: any view
+- RS-075-003 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-004: railscot.co.uk shows a plaque dating the attack to 6 June 1900 at Kima; used as a lead only.
+- RS-075-004: Railroad and gauge left blank: five museum and press pages were read and none names the railway that owned No. 12.
+- RS-075-004: searched, none found: any view
+- RS-075-004 (pictures): One picture from the Nairobi museum was opened (page ID 172537470): it shows a framed locomotive photo, not coach No. 12
+- RS-075-004 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-005: The number built is not stated.
+- RS-075-005: searched, none found: any view
+- RS-075-005 (pictures): A file named "CSAR dining car interior.webp" (page ID 145701202) was seen in a list but not opened; it is not tied to the 1903 coaches
+- RS-075-005 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-006: Rests on Wikipedia alone; no better source found.
+- RS-075-006: The page says the first coach, No. 5092, was built at the CSAR's Pretoria works; ownership by the CSAR is read from that.
+- RS-075-006: searched, none found: any view
+- RS-075-006 (pictures): "Coach 5092 a former CSAR coach" by Bob Adams, 2006, CC BY-SA 2.0 (page ID 36408842) fits the record by its caption, but the site refused the picture with "Too many thumbnail requests". It was not retried or looked at, so it is not listed. Worth a later look
+- RS-075-006 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-007: The SAHRIS paper carries no date in the text read, so its survivor lists are given as 'undated paper'.
+- RS-075-007: The Transnet table lists more A-22 cars dated up to 1930 (Nos. 198-220), so the type ran beyond the 13 of Series 1; last_built left blank.
+- RS-075-007: No. 211 (Wembley, 1926) is one of the 13; it came from the Birmingham firm.
+- RS-075-007: searched, none found: any view
+- RS-075-007 (pictures): Pictures of A-22 car No. 210 (page IDs 36408853 and 67873213) were left out: the caption dates it to 1930, so it is not one of the 13 Series 1 cars
+- RS-075-007 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-008: Sources differ on the building date (1927 or 1928) and on when it became a composite (1930s in the journal, 1950s in the catalogue).
+- RS-075-008: searched, none found: any view
+- RS-075-008 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-009: Dining, lounge, kitchen and baggage cars went with the set; sources differ on the list, so they are not counted in the row.
+- RS-075-009: First delivery year not stated in the opened pages; first_built is blank.
+- RS-075-009: searched, none found: any view
+- RS-075-009 (pictures): Every Blue Train picture found shows later trains
+- RS-075-009 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-010: The SAHRIS paper carries no date in the text read, so its survivor lists are given as 'undated paper'.
+- RS-075-010: searched, none found: interior, drawing
+- RS-075-011: Rests on Wikipedia alone.
+- RS-075-011: Wikipedia prints the maker's older company name for a 1947 car; by then the firm was Metropolitan-Cammell elsewhere on the same page. Kept as printed.
+- RS-075-011: searched, none found: interior, drawing
+- RS-075-012: Power car capacity of 350 kVA (generator, not traction) is stated by The Railway Magazine and left out of the power field.
+- RS-075-012: searched, none found: any view
+- RS-075-012 (pictures): Two 2005-era pictures by Bob Adams, CC BY-SA 2.0, were opened: dining car 11 (page ID 36408793) and coach 13 (page ID 36408798). They were left out because neither the captions nor the record say these are the 1972 cars. A source for that would make them usable
+- RS-075-012 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-013: The article was written just before delivery, so the totals are the order, not a confirmed count of cars built.
+- RS-075-013: searched, none found: any view
+- RS-075-013 (pictures): NRZ Economy commuter coach 4173 (page ID 57487527) was opened but left out: nothing shows it is one of the 1998 coaches
+- RS-075-013 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-014: Kept as a new type: Transnet told TimesLIVE the coaches were brand new and not refurbished, only the bogies were not; Engineering News says the bogie side frames were refurbished.
+- RS-075-014: searched, none found: side, drawing
+- RS-075-014 (pictures): The locomotive fills most of P01; the coaches are at the right edge
+- RS-075-014 (pictures): Class of the saloon in P02 is not stated
+- RS-075-015: International Railway Journal prints 'port of Nairobi'; Nairobi has no seaport, so the port is left out of the value.
+- RS-075-015: Builder: The Paper quotes a CRRC Puzhen spokesperson that all coaches on the line are theirs; IRJ credits CRRC Qishuyan with both locomotives and coaches. Both kept; Puzhen looks likelier.
+- RS-075-015: searched, none found: interior, drawing
+- RS-075-016: The year 2022 is worked out: The Citizen dates its report by Thursday 24 November, which fits 2022, and Daily News wrote of a further 45 coaches due by May 2023.
+- RS-075-016: searched, none found: any view
+- RS-075-016 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-017: The EUR 1bn price covers 1,300 coaches of five types, so price_new is blank.
+- RS-075-017: No source opened gave length, weight or speed.
+- RS-075-017: searched, none found: any view
+- RS-075-017 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-018: The source spells the works 'Dunakezsi'; the quote is kept as printed.
+- RS-075-018: The final number delivered was not found; 500 is the order.
+- RS-075-018: First-class (90), second-class (180) and buffet (30) versions belong to the same order but no opened source describes them well enough for their own records.
+- RS-075-018: searched, none found: any view
+- RS-075-018 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-019: Coaches hauled by separate diesel locomotives, so treated as passenger cars.
+- RS-075-019: A second order of seven trains for night services is reported in the same article; not part of number_built.
+- RS-075-019: searched, none found: any view
+- RS-075-019 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-020: 14 ordered versus 12 operating: both facts kept.
+- RS-075-020: first_built left blank: the source gives an arrival day (June 29) without a year in the quoted sentence.
+- RS-075-020: searched, none found: interior, cab, drawing
+- RS-075-020 (pictures): P02 carries a photographer's name in blue text on the picture
+- RS-075-020 (pictures): Second-class interior (page ID 85663451) not listed: it was taken from a Twitter post and the page data does not show the photographer's permission
+- RS-075-021: The article says 'built in Gloucester' without naming a company, so maker is blank.
+- RS-075-021: The 2021 article describes one carriage with third-class bench seats and one first-class with armchairs, as run in Wales.
+- RS-075-021: The Welshpool page advertises a 27 April 2025 event; whether 1066 runs today was not confirmed.
+- RS-075-021: searched, none found: any view
+- RS-075-021 (pictures): A Welshpool & Llanfair picture (page ID 14229789) was left out: its caption says the coaches are Pickering ones
+- RS-075-021 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-022: No opened source names the builder.
+- RS-075-022: railroad left blank in the row: no single quote names it for this coach.
+- RS-075-022: A replica was proposed at the Welshpool & Llanfair in 2021; not counted as the original.
+- RS-075-022: searched, none found: any view
+- RS-075-022 (pictures): A Freetown museum picture (page ID 22906009) was opened: it shows a diesel locomotive with part of an unnamed green coach, not shown to be the Queen's Coach
+- RS-075-022 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-023: The article splits the order into '44 cab cars and 16 trailer cars of its revamped 25T type'; this wording looks like a translation slip, so it is not in the row.
+- RS-075-023: first_built blank: the article (March 2020) says the first batch reached Lagos on Feb. 1 but prints no year.
+- RS-075-023: 60 ordered (Xinhua, Railway Journal) against 64 supplied (The Railway Magazine, July 2021): both kept.
+- RS-075-023: searched, none found: any view
+- RS-075-023 (pictures): A picture of Abeokuta station (page ID 138964797) was found but not opened
+- RS-075-023 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-024: Different from RS-005-002, which covers the 1920s Sentinel railcars for Britain.
+- RS-075-024: searched, none found: interior, cab, drawing
+- RS-075-025: dropped. All facts rested on an enthusiast-run site's transcription of a 1930s magazine; no museum, maker, journal or archive page with them could be found.
+- RS-075-026: Two dates (1932 for the first Micheline in Madagascar, 1952 for this group) are both kept in first_built.
+- RS-075-026: The 36-seat, 13.6 m Micheline in Commercial Motor (31 March 1933) was for the French State Railway, so its figures are not used.
+- RS-075-026: searched, none found: cab, drawing
+- RS-075-027: Alstom's release of March 2018 says the first train entered commercial service that day; first_built itself was not stated.
+- RS-075-027: searched, none found: side, interior, cab, drawing
+- RS-075-027 (pictures): The current file is a doubled-size, sharpened version uploaded in 2023 by another user (RiadS99); the photographer uploaded the smaller original in 2019 as own work
+- RS-075-028: searched, none found: any view
+- RS-075-028 (pictures): The last Commons search for this train was blocked by a safety check and not retried
+- RS-075-028 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-029: Top speed disagrees between two Railway Gazette articles (160 km/h at contract, 120 km/h when the first unit appeared): both facts kept.
+- RS-075-029: The 600m contract also covered spares, a simulator and maintenance, so it is not a price per train.
+- RS-075-029: searched, none found: any view
+- RS-075-029 (pictures): Pictures of blue and white trains at Caroubier station, Algiers (one opened, page ID 194398052, CC BY-SA 4.0) were left out: the caption does not name the train type and no class or number could be read
+- RS-075-029 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-030: The same contract includes metre-gauge units with a lower top speed; not counted here.
+- RS-075-030: searched, none found: any view
+- RS-075-030 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-031: The maker calls the train a DMU but describes locomotives with six trailers.
+- RS-075-031: The article is posted January 2018 and gives the launch day as January 2 without a year, so first_built is blank.
+- RS-075-031: Kind follows the maker's word DMU; the page also says each train has 2 locomotives and 6 trailers in push-pull.
+- RS-075-031: searched, none found: any view
+- RS-075-031 (pictures): Searched in grouped Commons title searches only, not one by one
+- RS-075-032: The maker and date quotes are the page heading.
+- RS-075-032: Thin record: the catalogue entry gives no dimensions or number built.
+- RS-075-032: Scientific American's 'The Khedive's State Train' refused the fetch (robots_disallowed) and was left alone.
+- RS-075-032: searched, none found: any view
+- RS-075-032 (pictures): Searched in grouped Commons title searches only, not one by one
