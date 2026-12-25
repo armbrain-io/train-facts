@@ -1,0 +1,462 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-039-001,name,Shchel1 (Щэл1),,,https://rzd-museum.ru/en/museum/news/muzej-zeleznyh-dorog-rossii-otkrylas-vystavka-k-150-letiu-izobretatela-akova-gakkela,museum,"the first domestic diesel locomotive Shchel1, built according to his project.",
+RS-039-001,kind,diesel,,,https://library.istu.edu/hoe/books/locomotive.pdf,book of the day,Тепловоз Щ-т-ЭЛ—1 представляет собой дизель-электрический локомотив.,The Shch-EL-1 is a diesel-electric locomotive.
+RS-039-001,country,Soviet Union,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"The earliest model, the Shch-EL-l, was built in 1924 in Leningrad.",
+RS-039-001,railroad,Russian railways (Soviet),,,https://paperspast.natlib.govt.nz/newspapers/EP19260324.2.119,magazine,"built in Leningrad, is now being tested on the Russian railways.",
+RS-039-001,maker,"Baltic Shipbuilding Works, Leningrad",,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Тепловоз строили на Балтийском судостроительном заводе и при постройке назвали ЯГ №1 по имени его главного создателя.,The locomotive was built at the Baltic shipbuilding works and when built was called YaG No. 1 after its main creator.
+RS-039-001,maker,Putilov Plant and Baltic Shipyard,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,Putilov Plant and Baltic Shipyard,
+RS-039-001,designer,Yakov Gakkel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,Yakov Gakkel,
+RS-039-001,first_built,1924,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"The earliest model, the Shch-EL-l, was built in 1924 in Leningrad.",
+RS-039-001,wheel_arrangement,1Co+Do+Co1,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,1Co+Do+Co1,
+RS-039-001,power,800 hp (diesel engine),hp,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,В его кузове стоял 800-сильный 10-цилиндровый двигатель от подводной лодки «Лебедь» и два лодочных же электрогенератора.,"In its body stood an 800-horsepower 10-cylinder engine from the submarine Lebed and two generators, also from a submarine."
+RS-039-001,top_speed,up to 75 km/h (source does not say design or service),km/h,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Развивал тепловоз скорость до 75 км/ч.,The locomotive reached speeds of up to 75 km/h.
+RS-039-001,what_it_pulled,"goods trains, 1925 to 1927",,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Гаккелевский Щ-ЭЛ-1 работал с 1925 по 1927 годы на грузовых линиях.,Gakkel's Shch-EL-1 worked goods lines from 1925 to 1927.
+RS-039-001,known_faults,"unreliable, long periods under repair",,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"Он оказался ненадежным и подолгу простаивал в ремонте, так что в конце концов его сняли с работы.","It proved unreliable and stood under repair for long periods, so in the end it was taken out of work."
+RS-039-001,known_faults,weight on driving wheels did not match engine power,,,https://library.istu.edu/hoe/books/locomotive.pdf,book of the day,Несоответствие между сцепным весом и мощностью первичного двигателя является недостатком этого тепловоза.,The mismatch between adhesive weight and the power of the prime mover is a shortcoming of this locomotive.
+RS-039-001,retired,1927,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,"It was withdrawn in 1927 after covering 25,000 mi (40,000 km).",
+RS-039-001,survivors_today,"1, on display at the Russian Railway Museum, Saint Petersburg (checked 25 Dec 2026)",,,https://rzd-museum.ru/en/museum/news/muzej-zeleznyh-dorog-rossii-otkrylas-vystavka-k-150-letiu-izobretatela-akova-gakkela,museum,"Today, this locomotive is on display at the Russian Railway Museum.",
+RS-039-002,name,Eel2 (Ээл2),,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"его локомотив переименовали в Ээл2, потому что по мощности он соответствовал паровозу типа Э","his locomotive was renamed Eel2, because in power it matched the class E steam locomotive"
+RS-039-002,kind,diesel,,,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"Die erste Diesel-elektrische Vollhahn-Güterzuglokomotive, erbaut 1924 unter der Leitung von Professor Georg Lomonossoff, Moskau.","The first diesel-electric main-line goods locomotive, built 1924 under the direction of Professor Georg Lomonossoff, Moscow."
+RS-039-002,country,Soviet Union,,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Оба – по заказу советского правительства и русскими инженерами.,Both to the order of the Soviet government and by Russian engineers.
+RS-039-002,railroad,Russian railways (Soviet),,,https://paperspast.natlib.govt.nz/newspapers/EP19260324.2.119,magazine,"By now this locomotive has been 30,000 miles over various Russian lines.",
+RS-039-002,maker,"Maschinenfabrik Esslingen, Germany",,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"В то время, пока на Балтийском заводе строили ЯГ №1, в Германии на заводе Esslingen строился локомотив того же типа.","While YaG No. 1 was being built at the Baltic works, a locomotive of the same type was being built in Germany at the Esslingen works."
+RS-039-002,designer,Yury Lomonosov,,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,тоже по проекту русского инженера-железнодорожника Юрия Ломоносова,also to the design of the Russian railway engineer Yury Lomonosov
+RS-039-002,first_built,1924,,,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"erbaut 1924 unter der Leitung von Professor Georg Lomonossoff, Moskau.","built 1924 under the direction of Professor Georg Lomonossoff, Moscow."
+RS-039-002,wheel_arrangement,"seven axles, five of them driven",,,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"Die Lokomotive ist siehenachsig,","The locomotive has seven axles,"
+RS-039-002,wheel_arrangement,"seven axles, five of them driven",,,https://library.istu.edu/hoe/books/locomotive.pdf,book of the day,"От генератора ток идет к пяти тяговым моторам, сидящим по одному на каждой ведущей оси","From the generator current goes to five traction motors, one on each driving axle"
+RS-039-002,track_gauge,1.524 m,m,,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"Spurweite 1,524m, Gesamtradstand 10,400m,","Gauge 1.524 m, total wheelbase 10.400 m,"
+RS-039-002,weight,"119 t in service, of which 90 t on the driving axles",t,1924,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"Dienstgewicht 119 t, Reibungsgewicht 90 t = 5 . 18 t.","Service weight 119 t, adhesive weight 90 t = 5 x 18 t."
+RS-039-002,power,1200 PS at the engine shaft,PS,1924,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,einen schnellaufenden sechszylindrigen Dieselmotor von 1200 PS Wellenleistung,a high-speed six-cylinder diesel engine of 1200 PS shaft output
+RS-039-002,pulling_force,"15 t at the wheel rim at 16 km/h, held for 1 hour 40 minutes",t,1924,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,Die fünf Motoren geben 1 Stunde 40 Minuten lang 15 t Zugkraft am Treibradumfang bei 16 km/Std. ab,The five motors give 15 t tractive effort at the driving wheel rim at 16 km/h for 1 hour 40 minutes
+RS-039-002,top_speed,design: 50 versts/h = 53.35 km/h (required),km/h,1924,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"Die verlangte Höchstgeschwindigkeit dürfte 50 Werst/Std. = 53,35 km/Std. betragen.",The required top speed is likely to be 50 versts/h = 53.35 km/h.
+RS-039-002,fuel_or_current,diesel engine driving an 800 kW direct-current generator,,,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,einen elastisch gekuppelten Gleichstromgenerator von 800 kW Stundenleistung,a flexibly coupled direct-current generator of 800 kW hourly rating
+RS-039-002,known_faults,"complicated to work and awkward in shunting, on turntables and in reverse because of its cooler tender",,,https://library.istu.edu/hoe/books/locomotive.pdf,book of the day,"Это делало тепловоз весьма сложным в работе и недостаточно гибким при маневрировании, повороте на круге и обратном ходе.","This made the locomotive very complicated to work and not flexible enough in shunting, turning on a turntable and running in reverse."
+RS-039-002,retired,1954,,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Да и сам первенец проработал до 1954 года и был списан «по моральному устареванию».,The firstborn itself worked until 1954 and was written off for obsolescence.
+RS-039-003,name,Eel (Ээл),,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"А вот Э-ЭЛ-2 стал прототипом для серийного тепловоза Ээл, который до войны в СССР построили в количестве 46 единиц.","But the E-EL-2 became the prototype for the series diesel locomotive Eel, of which 46 were built in the USSR before the war."
+RS-039-003,kind,diesel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,Class E el (Cyrillic script: Ээл) was a Soviet diesel-electric locomotive class built between 1931 and 1941.,
+RS-039-003,country,Soviet Union,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,This E-EL-12 class was the standard diesel locomotive in the USSR before World War II.,
+RS-039-003,maker,Kolomna Works (E-el-9 and E-el-12),,,https://kolomnadiesel.ru/en/about/history,maker,In 1933 Kolomensky Zavod became the first to bring production of main-line diesel locomotives in Russia to commercial level.,
+RS-039-003,maker,"Krupp, Germany (E-el-5 prototype)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,E el-5: Krupp E el-9: Kolomna Works E el-12: Kolomna Works,
+RS-039-003,first_built,1931,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,E el-5 was a prototype built in Germany in 1931.,
+RS-039-003,last_built,1941,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,was a Soviet diesel-electric locomotive class built between 1931 and 1941.,
+RS-039-003,number_built,46 (whole class),,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"серийного тепловоза Ээл, который до войны в СССР построили в количестве 46 единиц.","the series diesel locomotive Eel, of which 46 were built in the USSR before the war."
+RS-039-003,wheel_arrangement,2-Eo-1,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,the highly unusual 2-Eo-1 wheel arrangement,
+RS-039-003,weight,"138 t (E-el-12); 134 t (E-el-5, marked uncertain); 140 t (E-el-9)",t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,E el-12: 138 t (136 long tons; 152 short tons),
+RS-039-003,power,"1,050 hp at 425 rpm (E-el-12); 1,200 hp at 450 rpm (E-el-5)",hp,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,"The E el 12 had a Soviet built engine, based on the German design, giving 1,050hp (780kW) at 425 rpm.",
+RS-039-003,power,"1,050 hp at 425 rpm (E-el-12); 1,200 hp at 450 rpm (E-el-5)",hp,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,"The E el-5 had a German built MAN engine giving 1,200hp (890kW) at 450 rpm.",
+RS-039-003,retired,last ones worked until the 1960s,,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Последние из этих машин работали вплоть до 1960-х годов.,The last of these machines worked right up to the 1960s.
+RS-039-003,survivors_today,none known (stored copy of 21 Dec 2026),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,None of the class is known to have been preserved.,
+RS-039-004,name,VM-20 (ВМ20),,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,1 unit designated the VM-20 in 1934,
+RS-039-004,kind,diesel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,"The two diesel engines were of the six cylinder, four stroke type.",
+RS-039-004,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,They were Soviet-built and based on the MAN engine used in the Soviet E el-5 locomotive.,
+RS-039-004,first_built,1934,,1934,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,1 unit designated the VM-20 in 1934,
+RS-039-004,number_built,1 pair of units (whole class),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,1 pair,
+RS-039-004,wheel_arrangement,2-Do-1+1-Do-2,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,2-Do-1+1-Do-2,
+RS-039-004,weight,2 x 123 tonnes,tonnes,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,2 x 123 tonnes (121 long tons; 136 short tons),
+RS-039-004,power,"2 x 1,050 hp",hp,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,"2 x 1,050 hp (780 kW) (diesel)",
+RS-039-005,name,"Da (Да), ALCO RSD-1",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,Для поставки в Советский Союз был выбран тепловоз RSD-1.,The RSD-1 diesel locomotive was chosen for delivery to the Soviet Union.
+RS-039-005,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"DA-Class Diesel-Electric Locomotive (1,000 Brake Horsepower), Produced by the American Locomotive Company",
+RS-039-005,country,Soviet Union,,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,Для поставки в Советский Союз был выбран тепловоз RSD-1.,The RSD-1 diesel locomotive was chosen for delivery to the Soviet Union.
+RS-039-005,railroad,Ashkhabad Railway (most of them),,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"В дальнейшем основная часть тепловозов Д была направлена на Ашхабадскую железную дорогу в Среднюю Азию,","Later most of the D diesel locomotives were sent to the Ashkhabad Railway in Central Asia,"
+RS-039-005,maker,"American Locomotive Company (ALCO), United States",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"Завод «American Locomotive Company» («ALCO») построил и отправил в СССР 70 тепловозов,","The American Locomotive Company (ALCO) built and sent 70 diesel locomotives to the USSR,"
+RS-039-005,number_built,"70 built for the USSR, 68 received",,,https://www.railway.supply/zheleznodorozhnyj-lend-liz-dlya-sssr/,magazine,"из 70 заказанных тепловозов серии ДА, в СССР поступило 68","of 70 class DA locomotives ordered, 68 reached the USSR"
+RS-039-005,wheel_arrangement,six axles,,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,представляет собой шестиосный тепловоз с дизелем мощностью 1000 л. с. и электрической передачей постоянного тока.,is a six-axle diesel locomotive with a 1000 hp diesel and direct-current electric transmission.
+RS-039-005,length,55 ft 5 3/4 in (general RSD-1 figure),ft in,,https://en.wikipedia.org/wiki/ALCO_RSD-1,Wikipedia,55 ft 5+3⁄4 in (16.91 m),
+RS-039-005,length,16.910,m,,https://en.wikipedia.org/wiki/ALCO_RSD-1,converted,55 ft 5+3⁄4 in (16.91 m),
+RS-039-005,weight,121 t in working order,t,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,масса в рабочем состоянии 121 т,mass in working order 121 t
+RS-039-005,power,1000 hp (diesel engine),hp,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,мощность дизеля 1000 л.с.,diesel engine power 1000 hp
+RS-039-005,top_speed,design: 96 km/h,km/h,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,конструкционная скорость 96 км/ч,design speed 96 km/h
+RS-039-005,fuel_or_current,diesel engine with direct-current electric drive,,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,с дизелем мощностью 1000 л. с. и электрической передачей постоянного тока.,with a 1000 hp diesel and direct-current electric transmission.
+RS-039-005,what_it_pulled,"the Soviet government train to the Potsdam Conference, 1945 (one of the class)",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"Один из тепловозов серии Д в 1945 году вел состав с Советской правительственной делегацией,","One of the class D diesel locomotives in 1945 hauled the train with the Soviet government delegation,"
+RS-039-005,survivors_today,"Da20-09, in the railway museum since 1996 (checked 25 Dec 2026)",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,Грузопассажирский тепловоз Д 20-09 поступил в музей из депо Тихорецкая в 1996 году.,Goods and passenger diesel locomotive D 20-09 came to the museum from Tikhoretskaya depot in 1996.
+RS-039-006,name,"Db (Дб), Baldwin 0-6-6-0 1000",,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,as Class Дб (Class Db),
+RS-039-006,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"DB-Class Diesel-Electric Locomotive (1,000 Brake Horsepower), Produced by the Baldwin Locomotive Works",
+RS-039-006,country,Soviet Union,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,30 of these models were built for Soviet Railways,
+RS-039-006,railroad,Soviet Railways,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,30 of these models were built for Soviet Railways,
+RS-039-006,maker,"Baldwin Locomotive Works, United States",,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,built by Baldwin Locomotive Works in 1945,
+RS-039-006,first_built,June 1945,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,June-August 1945,
+RS-039-006,last_built,August 1945,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,June-August 1945,
+RS-039-006,number_built,30 (all for Soviet Railways),,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,30 of these models were built for Soviet Railways,
+RS-039-006,wheel_arrangement,0-6-6-0,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,0-6-6-0-1000/1DE,
+RS-039-006,power,"1,000 brake horsepower",hp,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"DB-Class Diesel-Electric Locomotive (1,000 Brake Horsepower), Produced by the Baldwin Locomotive Works",
+RS-039-006,retired,1981,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,1981,
+RS-039-006,survivors_today,no complete engine; the cab of one was used as a shed (stored copy of 21 Dec 2026),,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,All were scrapped except the cab of one unit that was used as a shed,
+RS-039-007,name,TE1 (ТЭ1),,,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,В июле 1947 года первый тепловоз ТЭ-1 вышел из ворот завода,In July 1947 the first TE-1 diesel locomotive left the works gates
+RS-039-007,kind,diesel,,,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,В июле 1947 года первый тепловоз ТЭ-1 вышел из ворот завода,In July 1947 the first TE-1 diesel locomotive left the works gates
+RS-039-007,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,initially entered mainline service on railways in the southern regions of the Soviet Union,
+RS-039-007,railroad,railways in the southern regions of the Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,initially entered mainline service on railways in the southern regions of the Soviet Union,
+RS-039-007,maker,"Malyshev Factory, Kharkiv",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,"Malyshev Factory, Kharkiv",
+RS-039-007,first_built,July 1947 (left the works),,1947,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,В июле 1947 года первый тепловоз ТЭ-1 вышел из ворот завода,In July 1947 the first TE-1 diesel locomotive left the works gates
+RS-039-007,last_built,1950,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,1947–1950,
+RS-039-007,number_built,298 (whole class),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,a total of 298 units were produced,
+RS-039-007,wheel_arrangement,Co-Co,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,Co′Co′,
+RS-039-007,length,"16,892 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,"16,892 mm (665.0 in)",
+RS-039-007,weight,123.9 t in service,t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,123.9 t (121.9 long tons; 136.6 short tons),
+RS-039-007,power,"1,000 hp",hp,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"was of the TE-1 class (1,000 hp)",
+RS-039-007,top_speed,"90 to 93 km/h, early and late engines (source does not say design or service)",km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,90–93 km/h (56–58 mph) (early/late),
+RS-039-007,capacity,"fuel 5,150 kg",kg,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,"5,150 kg (11,350 lb)",
+RS-039-007,survivors_today,"TE1-20-135, museum in Saint Petersburg (stored copy of 21 Dec 2026)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,TE1-20-135 in the museum in St. Petersburg,
+RS-039-008,name,TE5 (ТЭ5),,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"Diesel locomotives were to be of the TE-1, TE -2, and.TE-5 classes.",
+RS-039-008,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,is continuing its production of the TE-2 and TE-5 classes of diesel locomotives.,
+RS-039-008,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,"Initially, the TE5 locomotives worked in the Moscow passenger depot of the Moscow-Kursk railway.",
+RS-039-008,railroad,Moscow-Kursk railway; Northern Railway (testing),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,"Initially, the TE5 locomotives worked in the Moscow passenger depot of the Moscow-Kursk railway.",
+RS-039-008,railroad,Moscow-Kursk railway; Northern Railway (testing),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,They were later in 1949 sent to the depot of the Northern Railway for testing.,
+RS-039-008,maker,"Kharkov works, Ukraine",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,"Kharkov, Ukraine",
+RS-039-008,first_built,1948,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,1948,
+RS-039-008,number_built,2 (five according to some information),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,"Two TE5 (according to some information, five) were built within the TE1 series, numbers 031 and 032.",
+RS-039-008,wheel_arrangement,Co-Co,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,Co-Co,
+RS-039-008,replaced_by,TE2 (chosen for series production instead),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,The TE5 did not go into series production because of the advent of the more modern TE2 (ТЭ2) locomotive.,
+RS-039-008,why_replaced,the TE2 was more modern,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,The TE5 did not go into series production because of the advent of the more modern TE2 (ТЭ2) locomotive.,
+RS-039-008,survivors_today,"TE5-20-032, Saint Petersburg (stored copy of 21 Dec 2026)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,Diesel loco TE5-20-032 preserved in Saint Petersburg,
+RS-039-009,name,TE2 (ТЭ2),,,https://www.techinsider.ru/technologies/1652269-lokomotiv-dlya-zolotoi-ordy-pochemu-sovetskii-teplovoz-te2-s-nostalgiei-pomnyat-v-srednei-azii/,magazine,необычный для нашей страны двухсекционный ТЭ2,"the two-unit TE2, unusual for our country"
+RS-039-009,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,Cutaway View of the TE-2-Class Diesel-Electric Locomotive Currently in Production.,
+RS-039-009,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,is a class of Soviet diesel-electric locomotives built by Malyshev Factory.,
+RS-039-009,maker,"Malyshev Factory, Kharkiv",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,"Malyshev Factory, Kharkiv, Ukraine",
+RS-039-009,first_built,1948 (prototypes),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,Prototypes: 1948-1949 Series-built: 1950-1955,
+RS-039-009,last_built,1955,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,Prototypes: 1948-1949 Series-built: 1950-1955,
+RS-039-009,number_built,"528 pairs (text) or 527 (table), whole class",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,A total of 528 pairs was built.,
+RS-039-009,number_built,"528 pairs (text) or 527 (table), whole class",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,527 Numbers: 001-527,
+RS-039-009,wheel_arrangement,Bo-Bo+Bo-Bo,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,Bo-Bo+Bo-Bo,
+RS-039-009,length,"2 x 11,948 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,"2 x 11,948 mm (39 ft 2+3⁄8 in)",
+RS-039-009,weight,2 x 83.25 t,t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,2 x 83.25 t (81.94 long tons; 91.77 short tons),
+RS-039-009,power,"2 x 1,000 hp",hp,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"The locomotive consists of 2 units, each of 1,000 horsepower.",
+RS-039-009,pulling_force,2 x 246 kN,kN,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,2 x 246 kN,
+RS-039-009,top_speed,93 km/h (source does not say design or service),km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,93 km/h (58 mph),
+RS-039-009,survivors_today,"at least TE2-414 (Museum of Railway Technology, stored copy of 21 Dec 2026) and one in Ulaanbaatar, Mongolia",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,"A TE2-414 is preserved at the Museum of Railway Technology,",
+RS-039-009,survivors_today,"at least TE2-414 (Museum of Railway Technology, stored copy of 21 Dec 2026) and one in Ulaanbaatar, Mongolia",,,https://www.techinsider.ru/technologies/1652269-lokomotiv-dlya-zolotoi-ordy-pochemu-sovetskii-teplovoz-te2-s-nostalgiei-pomnyat-v-srednei-azii/,magazine,В наши дни в Улан-Баторе бережно хранят последний монгольский локомотив этого типа,Today the last Mongolian locomotive of this type is carefully kept in Ulaanbaatar
+RS-039-010,name,TE3 (ТЭ3),,,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,В 1953 году завод изготовил первую секцию нового грузового тепловоза ТЭ-З,In 1953 the works made the first unit of the new goods diesel locomotive TE-3
+RS-039-010,kind,diesel,,,https://trid.trb.org/view/6745,other site,Russian TE.3 Co-Co diesel-electric locomotives,
+RS-039-010,country,Soviet Union,,,https://trid.trb.org/view/6745,other site,Russian TE.3 Co-Co diesel-electric locomotives,
+RS-039-010,maker,"works at Kharkiv, Luhansk and Kolomna",,,https://moniacs.kh.ua/en/a-1957-te3-diesel-locomotive-on-display-at-the-ukrainian-state-university-of-railway-transport/,other site,"were produced by 1973 in Kharkiv, Luhansk, and Kolomna.",
+RS-039-010,first_built,1953 (first unit); second unit 1954,,1953,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,В 1953 году завод изготовил первую секцию нового грузового тепловоза ТЭ-З,In 1953 the works made the first unit of the new goods diesel locomotive TE-3
+RS-039-010,first_built,1953 (first unit); second unit 1954,,1954,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,В 1954 году была изготовлена и вторая секция с дизелем 2Д100,"In 1954 the second unit was also made, with a 2D100 diesel"
+RS-039-010,last_built,1973,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE3,Wikipedia,1953-1973,
+RS-039-010,number_built,"6,808 locomotives (13,617 units), all makers; another count is 6,807 pairs (13,614 units)",,,https://moniacs.kh.ua/en/a-1957-te3-diesel-locomotive-on-display-at-the-ukrainian-state-university-of-railway-transport/,other site,"A total of 6,808 units (13,617 sections) were produced by 1973 in Kharkiv, Luhansk, and Kolomna.",
+RS-039-010,number_built,"6,808 locomotives (13,617 units), all makers; another count is 6,807 pairs (13,614 units)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE3,Wikipedia,"6807 pairs or 13,614 units",
+RS-039-010,wheel_arrangement,Co-Co+Co-Co,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE3,Wikipedia,Co’Co’+Co’Co’,
+RS-039-010,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE3,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-039-010,weight,2 x 126 t,t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE3,Wikipedia,2 x 126 t (124 long tons; 139 short tons),
+RS-039-010,power,"2,000 hp per unit",hp,,https://moniacs.kh.ua/en/a-1957-te3-diesel-locomotive-on-display-at-the-ukrainian-state-university-of-railway-transport/,other site,"The engine produced 2,000 horsepower.",
+RS-039-010,top_speed,100 km/h (source does not say design or service),km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE3,Wikipedia,100 km/h (62 mph),
+RS-039-010,what_it_pulled,goods trains,,,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,первую секцию нового грузового тепловоза ТЭ-З,the first unit of the new goods diesel locomotive TE-3
+RS-039-010,known_faults,poor riding above 60 mph on road tests,mph,,https://trid.trb.org/view/6745,other site,ride quality was considered unsatisfactory above 60 mph,
+RS-039-010,survivors_today,"at least one of 1957, inside the Ukrainian State University of Railway Transport, Kharkiv (checked 25 Dec 2026); TE3-1001 was in the Saint Petersburg railway museum in 2002",,,https://moniacs.kh.ua/en/a-1957-te3-diesel-locomotive-on-display-at-the-ukrainian-state-university-of-railway-transport/,other site,This diesel locomotive was built in Kharkiv in 1957.,
+RS-039-010,survivors_today,"at least one of 1957, inside the Ukrainian State University of Railway Transport, Kharkiv (checked 25 Dec 2026); TE3-1001 was in the Saint Petersburg railway museum in 2002",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE3,Wikipedia,TE3-1001 at St Petersburg railway museum in 2002.,
+RS-039-011,name,TE7 (ТЭ7),,,https://trid.trb.org/view/6745,other site,"designated TE.7, was built for speeds up to 88 mph",
+RS-039-011,kind,diesel,,,https://trid.trb.org/view/6745,other site,Russian TE.3 Co-Co diesel-electric locomotives,
+RS-039-011,country,Soviet Union,,,https://trid.trb.org/view/6745,other site,Russian TE.3 Co-Co diesel-electric locomotives,
+RS-039-011,top_speed,design: up to 88 mph,mph,,https://trid.trb.org/view/6745,other site,"designated TE.7, was built for speeds up to 88 mph",
+RS-039-011,top_speed,141.6,km/h,,https://trid.trb.org/view/6745,converted,"designated TE.7, was built for speeds up to 88 mph",
+RS-039-012,name,TU2 (ТУ2),,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,"Длина ТУ2 — меньше 11 м, а вес всего 32 т",The TU2 is under 11 m long and weighs only 32 t
+RS-039-012,kind,diesel,,,https://en.wikipedia.org/wiki/TU2_diesel_locomotive,Wikipedia,TU2 diesel locomotives were produced till 1959; 281 locomotives were built.,
+RS-039-012,country,Soviet Union,,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,на Калужском машиностроительном заводе,at the Kaluga engineering works
+RS-039-012,maker,Kaluga engineering works,,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,на Калужском машиностроительном заводе,at the Kaluga engineering works
+RS-039-012,first_built,1955,,,https://en.wikipedia.org/wiki/TU2_diesel_locomotive,Wikipedia,The first TU2 was built in 1955.,
+RS-039-012,last_built,1959,,,https://en.wikipedia.org/wiki/TU2_diesel_locomotive,Wikipedia,TU2 diesel locomotives were produced till 1959; 281 locomotives were built.,
+RS-039-012,number_built,281 (whole class); another source says almost 300,,,https://en.wikipedia.org/wiki/TU2_diesel_locomotive,Wikipedia,TU2 diesel locomotives were produced till 1959; 281 locomotives were built.,
+RS-039-012,number_built,281 (whole class); another source says almost 300,,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,За это время было сделано почти 300 экземпляров,In that time almost 300 were made
+RS-039-012,track_gauge,750 mm,mm,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,"На обычных дорогах расстояние между рельсами равно 1520 мм, а на узкоколейных вдвое меньше, 750 мм.","On ordinary railways the distance between the rails is 1520 mm, and on narrow-gauge ones half that, 750 mm."
+RS-039-012,length,under 11 m,m,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,"Длина ТУ2 — меньше 11 м, а вес всего 32 т",The TU2 is under 11 m long and weighs only 32 t
+RS-039-012,weight,32 t,t,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,"Длина ТУ2 — меньше 11 м, а вес всего 32 т",The TU2 is under 11 m long and weighs only 32 t
+RS-039-012,power,195 kW,kW,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,с его дизелем мощностью 195 кВт,with its 195 kW diesel
+RS-039-012,top_speed,50 km/h (source does not say design or service),km/h,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,жалкой скоростью 50 км/ч,a pitiful speed of 50 km/h
+RS-039-012,what_it_pulled,"timber and peat trains, children's railways",,,https://www.techinsider.ru/technologies/1625957-choknutyi-teplovoz-iz-sssr-za-chto-selskie-jiteli-lyubili-smeshnoi-lokomotiv-tu2/,magazine,"Маленькие поезда работали на заготовках леса и торфа, а также на детских железных дорогах",The little trains worked in timber and peat extraction and also on children's railways
+RS-039-012,what_it_pulled,goods and passenger trains,,,https://en.wikipedia.org/wiki/TU2_diesel_locomotive,Wikipedia,The locomotives were used on many narrow gauge railways to haul cargo as well as passenger trains.,
+RS-039-012,replaced_by,more modern designs (not named),,,https://en.wikipedia.org/wiki/TU2_diesel_locomotive,Wikipedia,Later they were replaced by more modern designs.,
+RS-039-012,survivors_today,"some still run, for example on the Aukstaitija narrow gauge railway in Lithuania (stored copy of 28 Sep 2026)",,,https://en.wikipedia.org/wiki/TU2_diesel_locomotive,Wikipedia,The Aukštaitijos narrow gauge railway in Lithuania also still operates the TU2.,
+RS-039-013,name,VME1 (ВМЭ1),,,https://qr.salm.ee/35/?lang=en,museum,class VME1 locomotives were retired and scrapped,
+RS-039-013,kind,diesel,,,https://qr.salm.ee/35/?lang=en,museum,Diesel-electric locomotive VME1-116,
+RS-039-013,country,Soviet Union,,,https://qr.salm.ee/35/?lang=en,museum,"From 1958 to 1965, the locomotives were delivered to the Soviet Union",
+RS-039-013,maker,"Ganz-MAVAG, Hungary",,,https://qr.salm.ee/35/?lang=en,museum,produced in Hungary in 1961 at the Ganz-MAVAG Works,
+RS-039-013,first_built,1958 (first deliveries to the USSR),,,https://qr.salm.ee/35/?lang=en,museum,"From 1958 to 1965, the locomotives were delivered to the Soviet Union",
+RS-039-013,last_built,"1965 (last deliveries, VME1 and VME2 together)",,,https://qr.salm.ee/35/?lang=en,museum,"From 1958 to 1965, the locomotives were delivered to the Soviet Union",
+RS-039-013,number_built,"310 delivered to the USSR, VME1 and VME2 together",,,https://qr.salm.ee/35/?lang=en,museum,a total of 310 units,
+RS-039-013,weight,75 tonnes in working order,tonnes,,https://qr.salm.ee/35/?lang=en,museum,its operating weight is 75 tonnes,
+RS-039-013,power,600 hp,hp,,https://qr.salm.ee/35/?lang=en,museum,"produces 600 hp with the crankshaft rotating at 1,100 rpm",
+RS-039-013,top_speed,80 km/h (source does not say design or service),km/h,,https://qr.salm.ee/35/?lang=en,museum,The maximum speed of the locomotive is 80 km/h,
+RS-039-013,what_it_pulled,shunting and light commuter trains (Estonia),,,https://qr.salm.ee/35/?lang=en,museum,"They were mostly used for shunting, but also for transporting lightweight commuter trains",
+RS-039-013,retired,retired and scrapped in Estonia after stronger shunters came in the 1980s,,,https://qr.salm.ee/35/?lang=en,museum,class VME1 locomotives were retired and scrapped,
+RS-039-013,survivors_today,"VME1-116, Railway Museum, Haapsalu, Estonia (checked 25 Dec 2026)",,,https://qr.salm.ee/35/?lang=en,museum,the vehicle was transported to Haapsalu to be exhibited at the Railway Museum,
+RS-039-014,name,TEM1 (ТЭМ1),,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,Nearly 2000 TEM1 units were built,
+RS-039-014,kind,diesel,,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,the first Soviet diesel shunting locomotives with an electric transmission,
+RS-039-014,country,Soviet Union,,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,the first Soviet diesel shunting locomotives with an electric transmission,
+RS-039-014,maker,Bryansk Machinery Plant,,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,Bryansk Machinery Plant (BMZ),
+RS-039-014,first_built,19 July 1958,,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,The first unit was produced on 19 July 1958.,
+RS-039-014,last_built,1968,,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,produced between 1958 and 1968,
+RS-039-014,number_built,1946 (whole class),,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,A total of 1946 units were produced,
+RS-039-014,wheel_arrangement,Co-Co,,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,Co'Co',
+RS-039-014,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-039-014,length,"16,970 mm",mm,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,"16,970 mm",
+RS-039-014,weight,120 t,t,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,120 t,
+RS-039-014,power,"1,000 hp",hp,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,"1,000 hp (1,000 hp)",
+RS-039-014,pulling_force,"20,660 kg",kg,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,"20,660kg",
+RS-039-014,top_speed,90 to 100 km/h (source does not say design or service),km/h,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,90–100 km/h (56–62 mph),
+RS-039-014,capacity,fuel 5440 kg,kg,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,5440kg,
+RS-039-014,what_it_pulled,shunting work,,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,the first Soviet diesel shunting locomotives with an electric transmission,
+RS-039-014,survivors_today,"at least one, preserved in Mongolia as of 2017 (stored copy of 21 Dec 2026)",,,https://en.wikipedia.org/wiki/TEM1,Wikipedia,"Preserved example in Mongolia, 2017.",
+RS-039-015,name,TE10 (ТЭ10),,,https://en.wikipedia.org/wiki/TE10,Wikipedia,The TE10 (Russian: ТЭ10) is a series of diesel-electric locomotives from the Soviet Union.,
+RS-039-015,kind,diesel,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,The TE10 (Russian: ТЭ10) is a series of diesel-electric locomotives from the Soviet Union.,
+RS-039-015,country,Soviet Union,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,The TE10 (Russian: ТЭ10) is a series of diesel-electric locomotives from the Soviet Union.,
+RS-039-015,maker,"Malyshev Factory and Electrotyazhmash, Kharkiv (first design)",,,https://en.wikipedia.org/wiki/TE10,Wikipedia,"In 1957–1961, the Kharkiv plant ""Electrotyazhmash"" and Malyshev Factory designed a new single-unit locomotive",
+RS-039-015,first_built,November 1958,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,"The first locomotive of the new design, designated TE10-001 (Kharkiv), was released in November 1958.",
+RS-039-016,name,G1 (Г1-01) gas turbine locomotive,,,https://kolomnadiesel.ru/en/about/history,maker,In 1959 the plant built gas turbolocomotive G1 rated 3500 hp which was the first in the country.,
+RS-039-016,kind,diesel,,,https://en.wikipedia.org/wiki/Gas-turbine_locomotive,Wikipedia,Two gas-turbine–electric locomotive types underwent testing in the Soviet Union.,
+RS-039-016,country,Soviet Union,,,https://en.wikipedia.org/wiki/Gas-turbine_locomotive,Wikipedia,Two gas-turbine–electric locomotive types underwent testing in the Soviet Union.,
+RS-039-016,maker,Kolomna Works,,,https://kolomnadiesel.ru/en/about/history,maker,In 1959 the plant built gas turbolocomotive G1 rated 3500 hp which was the first in the country.,
+RS-039-016,first_built,1959,,1959,https://kolomnadiesel.ru/en/about/history,maker,In 1959 the plant built gas turbolocomotive G1 rated 3500 hp which was the first in the country.,
+RS-039-016,number_built,1 unit,,,https://en.wikipedia.org/wiki/Gas-turbine_locomotive,Wikipedia,but only one section was built,
+RS-039-016,weight,140 tons,tons,1960,https://trid.trb.org/view/11420,other site,The single unit weighs 140 tons,
+RS-039-016,power,3500 hp,hp,1959,https://kolomnadiesel.ru/en/about/history,maker,In 1959 the plant built gas turbolocomotive G1 rated 3500 hp which was the first in the country.,
+RS-039-016,top_speed,design: 100 km per hour,km/h,1960,https://trid.trb.org/view/11420,other site,at the maximum design speed of 100 km per hour,
+RS-039-016,fuel_or_current,heavy (Masut) oil,,,https://trid.trb.org/view/11420,other site,The gas turbine runs on heavy (Masut) oil and is an open-cycle single-shaft unit without a heat exchanger.,
+RS-039-016,what_it_pulled,"designed for 3,000 ton trains on the level",,,https://trid.trb.org/view/11420,other site,"The first Soviet gas turbine locomotive is designed to handle 3,000 ton trains on the level",
+RS-039-017,name,TEP60,,,https://www.kolomnadiesel.com/about/history/,maker,В 1960 году был построен пассажирский тепловоз ТЭП60.,In 1960 the TEP60 passenger diesel locomotive was built.
+RS-039-017,kind,diesel,,,https://www.kolomnadiesel.com/about/history/,maker,В 1960 году был построен пассажирский тепловоз ТЭП60.,In 1960 the TEP60 passenger diesel locomotive was built.
+RS-039-017,country,Soviet Union,,1980,https://qr.salm.ee/36/?lang=en,museum,"was completed at the V. Kuibyshev diesel locomotive plant in Kolomna (КТСЗ) on February 29, 1980",
+RS-039-017,maker,Kolomna diesel locomotive plant (V. Kuibyshev works),,,https://qr.salm.ee/36/?lang=en,museum,"was completed at the V. Kuibyshev diesel locomotive plant in Kolomna (КТСЗ) on February 29, 1980",
+RS-039-017,first_built,1960,,1960,https://www.kolomnadiesel.com/about/history/,maker,В 1960 году был построен пассажирский тепловоз ТЭП60.,In 1960 the TEP60 passenger diesel locomotive was built.
+RS-039-017,last_built,1987,,1987,https://qr.salm.ee/36/?lang=en,museum,"From 1960 to 1987, a total of 1,472 diesel-electric engines of the class TEP60 were built",
+RS-039-017,number_built,"1,472 (whole class, 1960 to 1987)",,,https://qr.salm.ee/36/?lang=en,museum,"From 1960 to 1987, a total of 1,472 diesel-electric engines of the class TEP60 were built",
+RS-039-017,weight,"129 tonnes (engine, operating weight)",tonnes,,https://qr.salm.ee/36/?lang=en,museum,its operating weight is 129 tonnes,
+RS-039-017,power,"3,000 hp (diesel engine)",hp,,https://qr.salm.ee/36/?lang=en,museum,"two-stroke V16 diesel engine with turbocharging making 3,000 hp",
+RS-039-017,top_speed,maximum: 160 km/h,km/h,,https://qr.salm.ee/36/?lang=en,museum,The maximum speed of the locomotive is 160 km/h,
+RS-039-017,fuel_or_current,"diesel, electric transmission",,,https://qr.salm.ee/36/?lang=en,museum,"From 1960 to 1987, a total of 1,472 diesel-electric engines of the class TEP60 were built",
+RS-039-017,what_it_pulled,"trains of 600 to 1,000 tonnes at up to 160 km/h (maker)",tonnes,,https://www.kolomnadiesel.com/about/history/,maker,весом 600-1000 тонн со скоростью до 160 км/ч,weighing 600-1000 tonnes at speeds of up to 160 km/h
+RS-039-017,what_it_pulled,"in Estonia, express trains of up to 18 cars and 1,050 tonnes",,,https://qr.salm.ee/36/?lang=en,museum,"Since 1961, the TEP60 locomotives hauled in Estonia up to 18-car and 1,050-tonne express trains",
+RS-039-017,known_faults,TEP60-0924 had frequent failures by 1997,,1997,https://qr.salm.ee/36/?lang=en,museum,the locomotive was retired in the summer of 1997 due to frequent failures,
+RS-039-017,retired,TEP60-0924 in summer 1997 (this engine only),,1997,https://qr.salm.ee/36/?lang=en,museum,the locomotive was retired in the summer of 1997 due to frequent failures,
+RS-039-017,survivors_today,"TEP60-0924 at the Railway Museum, Haapsalu, Estonia (page checked 2026-12-25)",,,https://qr.salm.ee/36/?lang=en,museum,"transported to Haapsalu on May 8, 1998 to be exhibited at the Railway Museum",
+RS-039-018,name,2TE10L,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,2ТЭ10Л: 1961—1977,
+RS-039-018,kind,diesel,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,The TE10 (Russian: ТЭ10) is a series of diesel-electric locomotives from the Soviet Union.,
+RS-039-018,country,Soviet Union,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,The TE10 (Russian: ТЭ10) is a series of diesel-electric locomotives from the Soviet Union.,
+RS-039-018,maker,Lugansk (Luhansk) locomotive works,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,work on the freight version of the design was assigned to the Lugansk works.,
+RS-039-018,first_built,1961,,1961,https://en.wikipedia.org/wiki/TE10,Wikipedia,2ТЭ10Л: 1961—1977,
+RS-039-018,last_built,1977,,1977,https://en.wikipedia.org/wiki/TE10,Wikipedia,2ТЭ10Л: 1961—1977,
+RS-039-018,number_built,"3,192 (2TE10L version only)",,,https://en.wikipedia.org/wiki/TE10,Wikipedia,"2ТЭ10Л: 3,192",
+RS-039-018,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/TE10,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-039-018,wheel_arrangement,Co'Co' (each section; given for the series),,,https://en.wikipedia.org/wiki/TE10,Wikipedia,Co'Co',
+RS-039-018,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/TE10,Wikipedia,"2ТЭ10Л, 2ТЭ10М 100 km/h (62 mph)",
+RS-039-018,fuel_or_current,"diesel, electric transmission",,,https://en.wikipedia.org/wiki/TE10,Wikipedia,The TE10 (Russian: ТЭ10) is a series of diesel-electric locomotives from the Soviet Union.,
+RS-039-018,what_it_pulled,freight trains,,,https://en.wikipedia.org/wiki/TE10,Wikipedia,work on the freight version of the design was assigned to the Lugansk works.,
+RS-039-019,name,ChME3,,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"(as class ЧМЭ3, transliteration ChME3)",
+RS-039-019,kind,diesel,,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,is a six-axle diesel–electric locomotive built by ČKD,
+RS-039-019,country,Russia,,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"Units have been operated by Russia and Belarus (as class ЧМЭ3, transliteration ChME3)",
+RS-039-019,maker,ČKD (Czechoslovakia),,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,is a six-axle diesel–electric locomotive built by ČKD,
+RS-039-019,first_built,1963,,1963,https://en.wikipedia.org/wiki/ChME3,Wikipedia,1963–1994,
+RS-039-019,last_built,1994,,1994,https://en.wikipedia.org/wiki/ChME3,Wikipedia,1963–1994,
+RS-039-019,number_built,"over 8,000 (all versions for all countries)",,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"With over 8,000 produced during a production run of 31 years",
+RS-039-019,wheel_arrangement,"Co-Co (six axles, all powered)",,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"classified as a Co-Co or C-C diesel–electric locomotive, with all six axles powered.",
+RS-039-019,track_gauge,"1,520 mm for Russia; also made for 1,435 and 1,676 mm",mm,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-039-019,length,"17,220 mm",mm,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"17,220 mm (56 ft 6 in)",
+RS-039-019,weight,126 t (engine),t,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,126 t (124 long tons; 139 short tons),
+RS-039-019,power,"1,000 kW",kW,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"1,000 kW (1,300 hp)",
+RS-039-019,top_speed,maximum: 95 km/h,km/h,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,95 km/h (59 mph),
+RS-039-019,fuel_or_current,"diesel, electric transmission",,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,is a six-axle diesel–electric locomotive built by ČKD,
+RS-039-019,what_it_pulled,"shunting and main-line work, heavy slow freight",,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,The class was used primarily for shunting and mainline duties.,
+RS-039-019,what_it_pulled,"heavy, slow freight and cargo trains",,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"particularly suited for pulling heavy, slow freight and cargo trains.",
+RS-039-019,survivors_today,"ČME3-4115 at the Tashkent Museum of Railway Techniques (page copy of 2026-12-21, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/ChME3,Wikipedia,"ČME3-4115, Tashkent Museum of Railway Techniques",
+RS-039-020,name,GP1,,,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-020,kind,diesel,,,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-020,country,Soviet Union,,1964,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-020,maker,Kolomna works,,,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-020,first_built,1964,,1964,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-020,power,"3,000 hp",hp,,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-020,fuel_or_current,gas turbine,,,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-020,what_it_pulled,passenger trains,,,https://www.kolomnadiesel.com/about/history/,maker,"В 1964 г. построен пассажирский газотурбовоз ГП1, мощностью 3000 л.с.",In 1964 the GP1 passenger gas turbine locomotive of 3000 hp was built.
+RS-039-021,name,M62,,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"M62 (Motor (Motormozdony), 6-axle, type 2) is a class of Soviet mainline freight and passenger diesel-electric",
+RS-039-021,kind,diesel,,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"M62 (Motor (Motormozdony), 6-axle, type 2) is a class of Soviet mainline freight and passenger diesel-electric",
+RS-039-021,country,Soviet Union,,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"M62 (Motor (Motormozdony), 6-axle, type 2) is a class of Soviet mainline freight and passenger diesel-electric",
+RS-039-021,railroad,Soviet Ministry of Railways,,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,A designation in the class customary for the Soviet Union was prepared for this variant (in this case TE112).,
+RS-039-021,maker,Voroshilovgrad (Luhansk) Locomotive Works,,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,Voroshilovgrad Locomotive Works (later Luhanskteplovoz),
+RS-039-021,first_built,1964 (whole class),,1964,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,between 1964 and 2001,
+RS-039-021,first_built,1970 for the Soviet railways' version,,1970,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,Production began in 1970 and ended in 1976.,
+RS-039-021,last_built,1976 (Soviet railways' single-unit version),,1976,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,Production began in 1970 and ended in 1976.,
+RS-039-021,number_built,723 (Soviet railways' single-unit version),,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"Thus, a total of 723 locomotives were built, of which 721 were serially produced.",
+RS-039-021,wheel_arrangement,Co′Co′,,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,Co′Co′,
+RS-039-021,track_gauge,"1,524 mm (Soviet version)",mm,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"The locomotives had 1,524 mm (5 ft) gauge bogies with two brake cylinders",
+RS-039-021,length,17.55 m,m,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,17.55 m (57 ft 7 in),
+RS-039-021,weight,116.5 t (engine),t,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,116.5 t (114.7 long tons; 128.4 short tons),
+RS-039-021,power,"1,472 kW",kW,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"1,472 kW (1,974 hp)",
+RS-039-021,pulling_force,314 kN,kN,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"314 kN (71,000 lb",
+RS-039-021,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,100 km/h (62 mph),
+RS-039-021,capacity,"3,900 L fuel",L,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"3,900 L (860 imp gal; 1,000 US gal)",
+RS-039-021,fuel_or_current,"diesel, electric transmission",,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"M62 (Motor (Motormozdony), 6-axle, type 2) is a class of Soviet mainline freight and passenger diesel-electric",
+RS-039-021,what_it_pulled,main-line freight and passenger trains,,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,"M62 (Motor (Motormozdony), 6-axle, type 2) is a class of Soviet mainline freight and passenger diesel-electric",
+RS-039-021,known_faults,cab noise in tests: 92.5 dB in cab A and 95.0 dB in cab B,dB,,https://en.wikipedia.org/wiki/M62_locomotive,Wikipedia,92.5 dB in Cab A and 95.0 dB in Cab B,
+RS-039-022,name,TEM2,,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,a Soviet diesel-electric shunting locomotive,
+RS-039-022,kind,diesel,,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,a Soviet diesel-electric shunting locomotive,
+RS-039-022,country,Soviet Union,,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,a Soviet diesel-electric shunting locomotive,
+RS-039-022,maker,Bryansk and Lugansk Locomotive Works,,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,Bryansk and Lugansk Locomotive Works,
+RS-039-022,first_built,1960 (prototypes),,1960,https://en.wikipedia.org/wiki/TEM2,Wikipedia,The first prototypes appeared at the Bryansk factory in 1960,
+RS-039-022,first_built,1967 (full production),,1967,https://en.wikipedia.org/wiki/TEM2,Wikipedia,1967–1987,
+RS-039-022,last_built,1987,,1987,https://en.wikipedia.org/wiki/TEM2,Wikipedia,was built in both Bryansk and Lugansk until 1987,
+RS-039-022,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,Co'Co',
+RS-039-022,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-039-022,length,17.03 m,m,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,17.03 m (55 ft 10 in),
+RS-039-022,weight,120 t (engine),t,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,120 t,
+RS-039-022,power,883 kW,kW,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,"883 kW (1,184 hp)",
+RS-039-022,pulling_force,380 kN,kN,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,"380 kN (85,427.40 lbf)",
+RS-039-022,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,100 km/h (62 mph),
+RS-039-022,fuel_or_current,"diesel, electric transmission",,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,a Soviet diesel-electric shunting locomotive,
+RS-039-022,what_it_pulled,shunting work,,,https://en.wikipedia.org/wiki/TEM2,Wikipedia,a Soviet diesel-electric shunting locomotive,
+RS-039-023,name,TU7,,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,to replace the aging locomotive classes TU4 (ТУ4) and TU2 (ТУ2),
+RS-039-023,kind,diesel,,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,"Soviet, later Russian, diesel locomotive for gauge 750 mm (2 ft 5+1⁄2 in) – 1,067 mm (3 ft 6 in).",
+RS-039-023,country,Soviet Union,,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,"Soviet, later Russian, diesel locomotive for gauge 750 mm (2 ft 5+1⁄2 in) – 1,067 mm (3 ft 6 in).",
+RS-039-023,maker,Kambarka Engineering Works,,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,Kambarka Engineering Works,
+RS-039-023,first_built,1971,,1971,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,1971 - today,
+RS-039-023,number_built,"3,361 (count as printed; date and versions not stated)",,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,"There were 3,361 locomotives constructed",
+RS-039-023,wheel_arrangement,B'B',,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,B'B',
+RS-039-023,track_gauge,"750 mm to 1,067 mm",mm,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,"Soviet, later Russian, diesel locomotive for gauge 750 mm (2 ft 5+1⁄2 in) – 1,067 mm (3 ft 6 in).",
+RS-039-023,length,"9,400 mm",mm,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,"9,400 mm (30 ft 10+1⁄8 in)",
+RS-039-023,weight,24 t (engine),t,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,24 t (24 long tons; 26 short tons),
+RS-039-023,power,400 hp,hp,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,400 hp,
+RS-039-023,top_speed,maximum: 50 km/h,km/h,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,50 km/h (31 mph),
+RS-039-023,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,"Soviet, later Russian, diesel locomotive for gauge 750 mm (2 ft 5+1⁄2 in) – 1,067 mm (3 ft 6 in).",
+RS-039-023,survivors_today,"said to be in use on Vietnamese railways (page copy of 2026-12-21, checked 2026-12-25)",,,https://en.wikipedia.org/wiki/TU7_diesel_locomotive,Wikipedia,currently used on the Vietnamese railway network,
+RS-039-024,name,2TE116,,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,The 2TE116 is a broad gauge double diesel locomotive manufactured by Luhanskteplovoz,
+RS-039-024,kind,diesel,,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,The 2TE116 is a broad gauge double diesel locomotive manufactured by Luhanskteplovoz,
+RS-039-024,country,Soviet Union,,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,"used extensively to haul heavy freight trains in the Soviet Union and its successor states, particularly by RZD",
+RS-039-024,railroad,"Russian Railways (RZD), among others",,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,"used extensively to haul heavy freight trains in the Soviet Union and its successor states, particularly by RZD",
+RS-039-024,maker,Luhanskteplovoz (Luhansk works),,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,The 2TE116 is a broad gauge double diesel locomotive manufactured by Luhanskteplovoz,
+RS-039-024,first_built,1971 (first run),,1971,https://en.wikipedia.org/wiki/2TE116,Wikipedia,1971,
+RS-039-024,number_built,"2,176 (whole class as printed; undated)",,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,2176,
+RS-039-024,wheel_arrangement,Co-Co+Co-Co (two sections),,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,Co-Co+Co-Co,
+RS-039-024,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in)",
+RS-039-024,weight,272 t (both sections),t,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,272 t (268 long tons; 300 short tons),
+RS-039-024,power,"4,500 kW (both sections)",kW,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,"4,500 kW (6,035 hp)",
+RS-039-024,top_speed,maximum: 100 km/h,km/h,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,100 km/h (62 mph),
+RS-039-024,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,The 2TE116 is a broad gauge double diesel locomotive manufactured by Luhanskteplovoz,
+RS-039-024,what_it_pulled,heavy freight trains,,,https://en.wikipedia.org/wiki/2TE116,Wikipedia,"used extensively to haul heavy freight trains in the Soviet Union and its successor states, particularly by RZD",
+RS-039-025,name,TEP70,,,https://www.kolomnadiesel.com/about/history/,maker,В начале 70-х годов был построен односекционный пассажирский тепловоз ТЭП70 мощностью 4000 л.с.,In the early 1970s the single-section TEP70 passenger diesel locomotive of 4000 hp was built.
+RS-039-025,kind,diesel,,,https://www.kolomnadiesel.com/about/history/,maker,В начале 70-х годов был построен односекционный пассажирский тепловоз ТЭП70 мощностью 4000 л.с.,In the early 1970s the single-section TEP70 passenger diesel locomotive of 4000 hp was built.
+RS-039-025,country,Soviet Union,,1973,https://en.wikipedia.org/wiki/TEP70,Wikipedia,The first diesel locomotive according to the new design was built in June 1973.,
+RS-039-025,railroad,"October Railway (largest fleet), among others",,,https://tmholding.ru/media/events/4560.html,maker,Наибольшее количество тепловозов ТЭП70 в инвентарном парке насчитывает Октябрьская железная дорога,The October Railway has the largest number of TEP70 locomotives in its fleet
+RS-039-025,maker,Kolomna Locomotive Works,,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,Kolomna Locomotive Works,
+RS-039-025,first_built,June 1973,,1973,https://en.wikipedia.org/wiki/TEP70,Wikipedia,The first diesel locomotive according to the new design was built in June 1973.,
+RS-039-025,first_built,series production from 1988,,1988,https://tmholding.ru/media/events/4560.html,maker,Серийное производство магистральных пассажирских тепловозов ТЭП70 Коломенским заводом начато с 1988 года.,Series production of TEP70 main-line passenger diesel locomotives by the Kolomna works began in 1988.
+RS-039-025,last_built,2006,,2006,https://en.wikipedia.org/wiki/TEP70,Wikipedia,1973–2006,
+RS-039-025,number_built,"576 (TEP70 only, without TEP70BS and TEP70U)",,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,576,
+RS-039-025,number_built,maker says more than 560,,,https://www.kolomnadiesel.com/about/history/,maker,Всего выпущено более 560 секций ТЭП70.,"In all, more than 560 TEP70 sections were produced."
+RS-039-025,wheel_arrangement,Co′Co′,,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,Co′Co′,
+RS-039-025,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-039-025,length,"21,700 mm (series engines)",mm,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,"21,700 mm (71 ft 2 in)",
+RS-039-025,weight,"135 t (engine, series build)",t,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,135 t (132.87 long tons; 148.81 short tons),
+RS-039-025,power,"4,000 hp (diesel engine)",hp,,https://www.kolomnadiesel.com/about/history/,maker,В начале 70-х годов был построен односекционный пассажирский тепловоз ТЭП70 мощностью 4000 л.с.,In the early 1970s the single-section TEP70 passenger diesel locomotive of 4000 hp was built.
+RS-039-025,top_speed,maximum: 160 km/h,km/h,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,160 km/h (99 mph),
+RS-039-025,fuel_or_current,diesel,,,https://www.kolomnadiesel.com/about/history/,maker,В начале 70-х годов был построен односекционный пассажирский тепловоз ТЭП70 мощностью 4000 л.с.,In the early 1970s the single-section TEP70 passenger diesel locomotive of 4000 hp was built.
+RS-039-025,capacity,"6,000 kg fuel",kg,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,6000,
+RS-039-025,what_it_pulled,passenger trains on lines without electric power,,,https://en.wikipedia.org/wiki/TEP70,Wikipedia,designed to haul passenger trains on non-electrified railway sections,
+RS-039-026,name,TEP80,,,https://www.kolomnadiesel.com/about/history/,maker,в 1988-89 годах появились опытные восьмиосные тепловозы ТЭП80 с такой же мощностью в одной секции,"in 1988-89 the experimental eight-axle TEP80 diesel locomotives appeared, with the same power in one section"
+RS-039-026,kind,diesel,,,https://www.kolomnadiesel.com/about/history/,maker,в 1988-89 годах появились опытные восьмиосные тепловозы ТЭП80 с такой же мощностью в одной секции,"in 1988-89 the experimental eight-axle TEP80 diesel locomotives appeared, with the same power in one section"
+RS-039-026,country,Soviet Union,,1988,https://www.kolomnadiesel.com/about/history/,maker,в 1988-89 годах появились опытные восьмиосные тепловозы ТЭП80 с такой же мощностью в одной секции,"in 1988-89 the experimental eight-axle TEP80 diesel locomotives appeared, with the same power in one section"
+RS-039-026,maker,Kolomna works,,,https://en.wikipedia.org/wiki/TEP80,Wikipedia,Kolomensky Zavod,
+RS-039-026,first_built,1988,,1988,https://www.kolomnadiesel.com/about/history/,maker,в 1988-89 годах появились опытные восьмиосные тепловозы ТЭП80 с такой же мощностью в одной секции,"in 1988-89 the experimental eight-axle TEP80 diesel locomotives appeared, with the same power in one section"
+RS-039-026,last_built,1989,,1989,https://www.kolomnadiesel.com/about/history/,maker,в 1988-89 годах появились опытные восьмиосные тепловозы ТЭП80 с такой же мощностью в одной секции,"in 1988-89 the experimental eight-axle TEP80 diesel locomotives appeared, with the same power in one section"
+RS-039-026,number_built,2 (prototypes),,,https://en.wikipedia.org/wiki/TEP80,Wikipedia,Only two locomotives were built.,
+RS-039-026,wheel_arrangement,"eight axles, (Bo′+Bo′)(Bo′+Bo′)",,,https://en.wikipedia.org/wiki/TEP80,Wikipedia,(Bo′+Bo′)(Bo′+Bo′),
+RS-039-026,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/TEP80,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-039-026,weight,180 t (engine),t,,https://en.wikipedia.org/wiki/TEP80,Wikipedia,180.0 t (177.2 long tons; 198.4 short tons),
+RS-039-026,power,"6,000 hp",hp,,https://www.techinsider.ru/technologies/1685769-271-beregite-stekla-kak-rossiiskii-teplovoz-nechayanno-pobil-mirovoi-rekord-skorosti/,magazine,6000-сильный дизель обеспечивал достаточный запас мощности.,The 6000 hp diesel gave a sufficient reserve of power.
+RS-039-026,top_speed,maximum as printed: 160 km/h,km/h,,https://en.wikipedia.org/wiki/TEP80,Wikipedia,160 km/h (99 mph),
+RS-039-026,top_speed,record: 271 km/h on 5 October 1993 (not officially recognised),km/h,1993,https://www.kolomnadiesel.com/about/history/,maker,установил впервые в мировой практике рекорд скорости для тепловозов – 271 км/ч.,"set, for the first time in world practice, a speed record for diesel locomotives of 271 km/h."
+RS-039-026,top_speed,record: 271 km/h on 5 October 1993 (not officially recognised),km/h,1993,https://en.wikipedia.org/wiki/TEP80,Wikipedia,reached 271 km/h (168 mph) on 5 October 1993,
+RS-039-026,top_speed,record: 271 km/h on 5 October 1993 (not officially recognised),km/h,1993,https://www.techinsider.ru/technologies/1685769-271-beregite-stekla-kak-rossiiskii-teplovoz-nechayanno-pobil-mirovoi-rekord-skorosti/,magazine,"В одиночку он в следующем году достиг 271 км/ч, поставив неофициальный мировой рекорд.","Running alone it reached 271 km/h the next year, setting an unofficial world record."
+RS-039-026,top_speed,trial: 262 km/h in 1992,km/h,1992,https://www.techinsider.ru/technologies/1685769-271-beregite-stekla-kak-rossiiskii-teplovoz-nechayanno-pobil-mirovoi-rekord-skorosti/,magazine,В 1992 году этот локомотив достиг скорости 262 км/ч.,In 1992 this locomotive reached a speed of 262 km/h.
+RS-039-026,fuel_or_current,diesel,,,https://www.techinsider.ru/technologies/1685769-271-beregite-stekla-kak-rossiiskii-teplovoz-nechayanno-pobil-mirovoi-rekord-skorosti/,magazine,6000-сильный дизель обеспечивал достаточный запас мощности.,The 6000 hp diesel gave a sufficient reserve of power.
+RS-039-026,survivors_today,"TEP80-0002 in the railway museum, Saint Petersburg (checked 2026-12-25)",,2026,https://www.techinsider.ru/technologies/1685769-271-beregite-stekla-kak-rossiiskii-teplovoz-nechayanno-pobil-mirovoi-rekord-skorosti/,magazine,Сейчас он стоит в Музее железных дорог в Санкт-Петербурге.,It now stands in the Railway Museum in Saint Petersburg.
+RS-039-026,survivors_today,"TEP80-0001 at the Museum for Railway Technology, Novosibirsk (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/TEP80,Wikipedia,TEP80-0001 exhibit at Museum for Railway Technology Novosibirsk,
+RS-039-027,name,GT1h,,,https://sinaratm.ru/en/products/mainline/gt1h,maker,GT1h was designed on a basis of the unique TEM7A locomotive underframe (manufactured by LTZ JSC),
+RS-039-027,kind,diesel,,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"GT1h-002 has a turbine power of 8,450 kW, delivering 6,650 kW (continuous rating)",
+RS-039-027,country,Russia,,2017,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"""Gazoturbovoz"" started regular work on the RZD network on 17 February 2017",
+RS-039-027,railroad,Russian Railways (RZD),,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"""Gazoturbovoz"" started regular work on the RZD network on 17 February 2017",
+RS-039-027,maker,"Lyudinovo works (LTZ), Sinara Transport Machines",,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,Then in mid-January 2013 LTZ started building the prototype designated GT1h-002.,
+RS-039-027,first_built,2013 (building of GT1h-002 began in January),,2013,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,Then in mid-January 2013 LTZ started building the prototype designated GT1h-002.,
+RS-039-027,wheel_arrangement,"(2o+2o-2o+2o)+(2o+2o-2o+2o), two sections, sixteen axles",,,https://sinaratm.ru/en/products/mainline/gt1h,maker,(2о+2о-2о+2о)+ (2о+2о-2о+2о),
+RS-039-027,weight,"368 t ± 3% (service weight, both sections)",t,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"Then this 368-tonne machine hauled 78 trains, including 56 with trailing loads of up to 8,937 t.",
+RS-039-027,weight,"368 t ± 3% (service weight, both sections)",,,https://sinaratm.ru/en/products/mainline/gt1h,maker,368 ± 3%,
+RS-039-027,power,"turbine 8,450 kW; 6,650 kW continuous at the traction motors",kW,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"GT1h-002 has a turbine power of 8,450 kW, delivering 6,650 kW (continuous rating)",
+RS-039-027,pulling_force,maximum 981 kN,kN,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,The maximum tractive force is 981 kN.,
+RS-039-027,pulling_force,775.1 kN continuous (maker),kN,,https://sinaratm.ru/en/products/mainline/gt1h,maker,775.1 (79),
+RS-039-027,top_speed,service: 100 km/h,km/h,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,The top service speed of GT1h-002 is 100 km/h,
+RS-039-027,fuel_or_current,gas turbine burning natural gas,,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"20 t of pressurised CNG being required for the locomotive to cover 1,000 km between refuelling",
+RS-039-027,capacity,"at least 20,000 kg of gas",kg,,https://sinaratm.ru/en/products/mainline/gt1h,maker,"20,000",
+RS-039-027,what_it_pulled,"freight trains; 78 trains in tests, up to 8,937 t",t,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"Then this 368-tonne machine hauled 78 trains, including 56 with trailing loads of up to 8,937 t.",
+RS-039-027,known_faults,Russian Railways questioned its cost and reliability,,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,questions arise regarding the profitability and reliability of the Class GT1h.,
+RS-039-027,retired,not working when the magazine reported (article date not captured),,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"At present, the „Gazoturbovoz“ is not operational.",
+RS-039-027,why_replaced,no production batch was ordered; the railway turned to other fuels,,,https://www.railvolution.net/news/gazoturbovoz-at-the-end-of-the-road,magazine,"RZD is currently interested in other locomotives for alternative fuels, not turbine locomotives.",
+RS-039-028,name,TEP70BS,,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,360+ тепловозов ТЭП70БС с 2002г.,360+ TEP70BS diesel locomotives since 2002
+RS-039-028,kind,diesel,,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,360+ тепловозов ТЭП70БС с 2002г.,360+ TEP70BS diesel locomotives since 2002
+RS-039-028,country,Russia,,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,Коломенский Завод – единственный в России производитель пассажирских локомотивов,"Kolomna Works, the only maker of passenger locomotives in Russia"
+RS-039-028,maker,Kolomna works (Transmashholding),,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,Коломенский Завод – единственный в России производитель пассажирских локомотивов,"Kolomna Works, the only maker of passenger locomotives in Russia"
+RS-039-028,first_built,2002,,2002,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,360+ тепловозов ТЭП70БС с 2002г.,360+ TEP70BS diesel locomotives since 2002
+RS-039-028,number_built,"more than 360 since 2002 (maker, leaflet undated)",,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,360+ тепловозов ТЭП70БС с 2002г.,360+ TEP70BS diesel locomotives since 2002
+RS-039-028,wheel_arrangement,3o-3o (six axles),,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,3о – 3о,3o-3o
+RS-039-028,track_gauge,1520 mm,mm,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,1520 мм,1520 mm
+RS-039-028,length,"22,000 mm over coupler centres",mm,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,22 000 мм,"22,000 mm"
+RS-039-028,weight,"135 t (engine, service weight)",t,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,135 т,135 t
+RS-039-028,power,"2,942 kW (diesel engine)",kW,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,2 942 кВт,"2,942 kW"
+RS-039-028,pulling_force,167 kN continuous,kN,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,167 кН,167 kN
+RS-039-028,top_speed,design: 160 km/h,km/h,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,160 км/ч,160 km/h
+RS-039-028,top_speed,design: 160 km/h,km/h,,https://tmholding.ru/media/events/4560.html,maker,мощностью 3000 кВт и конструкционной скоростью 160 км/ч,of 3000 kW and a design speed of 160 km/h
+RS-039-028,fuel_or_current,diesel; also supplies power to the train's cars,,,https://tmholding.ru/media/events/4560.html,maker,наличие системы энергоснабжения вагонов поезда (ТЭП70БС),a power supply system for the train's cars (TEP70BS)
+RS-039-028,capacity,"6,000 kg fuel",kg,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,6 000/600 кг,"6,000/600 kg (fuel/sand)"
+RS-039-028,what_it_pulled,passenger trains on main lines without electric power,,,https://tmholding.ru/upload/TMX_%D0%A2%D0%AD%D0%9F70%D0%91%D0%A1_A4.pdf,maker,Предназначен для вождения пассажирских поездов на неэлектрифицированных участках магистральных железных дорог.,Intended for hauling passenger trains on non-electrified sections of main-line railways.
+RS-039-029,name,TEM7A,,2008,https://www.sinara-group.com/media/media-about-us/181051/,maker,Опытный тепловоз ТЭМ7А был изготовлен в январе 2008 года,The prototype TEM7A diesel locomotive was made in January 2008
+RS-039-029,kind,diesel,,,https://www.sinara-group.com/media/media-about-us/181051/,maker,Опытный тепловоз ТЭМ7А был изготовлен в январе 2008 года,The prototype TEM7A diesel locomotive was made in January 2008
+RS-039-029,country,Russia,,,https://sinaratm.ru/media/news/273841/,maker,"как РЖД, так и промышленными предприятиями страны",both by Russian Railways and by the country's industrial companies
+RS-039-029,railroad,Russian Railways (RZD) and industrial railways,,,https://sinaratm.ru/media/news/273841/,maker,"как РЖД, так и промышленными предприятиями страны",both by Russian Railways and by the country's industrial companies
+RS-039-029,maker,Lyudinovo diesel locomotive works (Sinara Transport Machines),,,https://www.sinara-group.com/media/media-about-us/181051/,maker,Людиновский тепловозостроительный завод выпустил модернизированный тепловоз ТЭМ7А №300.,The Lyudinovo diesel locomotive works has turned out modernised TEM7A locomotive No. 300.
+RS-039-029,first_built,January 2008 (prototype),,2008,https://www.sinara-group.com/media/media-about-us/181051/,maker,Опытный тепловоз ТЭМ7А был изготовлен в январе 2008 года,The prototype TEM7A diesel locomotive was made in January 2008
+RS-039-029,fuel_or_current,diesel,,,https://www.sinara-group.com/media/media-about-us/181051/,maker,Опытный тепловоз ТЭМ7А был изготовлен в январе 2008 года,The prototype TEM7A diesel locomotive was made in January 2008
+RS-039-029,what_it_pulled,heavy transfer and hump-yard work,,,https://sinaratm.ru/media/news/273841/,maker,предназначен для выполнения тяжелых вывозных и горочных работ,intended for heavy transfer and hump work
+RS-039-030,name,TEM18DM,,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,2 800+ тепловозов ТЭМ18ДМ произведено с 2007 г.,"2,800+ TEM18DM diesel locomotives produced since 2007"
+RS-039-030,kind,diesel,,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,МАНЕВРОВЫЙ ТЕПЛОВОЗ ТЭМ18ДМ,TEM18DM shunting diesel locomotive
+RS-039-030,country,Russia,,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,Брянский машиностроительный завод – ведущий поставщик маневровых тепловозов,"Bryansk Engineering Works, the leading supplier of shunting diesel locomotives"
+RS-039-030,maker,Bryansk Engineering Works (Transmashholding),,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,Брянский машиностроительный завод – ведущий поставщик маневровых тепловозов,"Bryansk Engineering Works, the leading supplier of shunting diesel locomotives"
+RS-039-030,first_built,2007,,2007,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,2 800+ тепловозов ТЭМ18ДМ произведено с 2007 г.,"2,800+ TEM18DM diesel locomotives produced since 2007"
+RS-039-030,number_built,"more than 2,800 since 2007 (maker, leaflet file marked May 2026)",,2026,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,2 800+ тепловозов ТЭМ18ДМ произведено с 2007 г.,"2,800+ TEM18DM diesel locomotives produced since 2007"
+RS-039-030,wheel_arrangement,3o-3o (six axles),,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,3о – 3о,3o-3o
+RS-039-030,track_gauge,1520 or 1435 mm,mm,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,1520/1435 мм,1520/1435 mm
+RS-039-030,length,"16,900 mm over coupler centres",mm,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,16 900 мм,"16,900 mm"
+RS-039-030,weight,"126 t (engine, with two-thirds of fuel and sand)",t,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,126 т,126 t
+RS-039-030,power,"882 kW (1,200 hp), diesel engine",kW,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,882 кВт (1 200 л.с.),"882 kW (1,200 hp)"
+RS-039-030,pulling_force,319 kN starting,kN,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,"319 кН (32,5 тс)",319 kN (32.5 tonnes-force)
+RS-039-030,top_speed,design: 100 km/h,km/h,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,100 км/ч,100 km/h
+RS-039-030,fuel_or_current,diesel,,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,МАНЕВРОВЫЙ ТЕПЛОВОЗ ТЭМ18ДМ,TEM18DM shunting diesel locomotive
+RS-039-030,capacity,"5,400 kg fuel",kg,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,5 400 кг,"5,400 kg"
+RS-039-030,what_it_pulled,shunting work,,,https://tmholding.ru/upload/TEM18DM_052026.pdf,maker,МАНЕВРОВЫЙ ТЕПЛОВОЗ ТЭМ18ДМ,TEM18DM shunting diesel locomotive
+RS-039-031,name,TEM9,,2019,https://sinaratm.ru/media/news/holding-sinara-transport-machines-released-anniversary-locomotive-tem9/,maker,выпустил сотый маневровый локомотив ТЭМ9,has turned out the hundredth TEM9 shunting locomotive
+RS-039-031,kind,diesel,,,https://sinaratm.ru/media/news/holding-sinara-transport-machines-released-anniversary-locomotive-tem9/,maker,оборудован дизель-генератором ДГ-882Л мощностью 1200 л.с.,fitted with a DG-882L diesel generator of 1200 hp
+RS-039-031,country,Russia,,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,АО «Синара-Транспортные Машины»,JSC Sinara Transport Machines
+RS-039-031,maker,Sinara Transport Machines (Lyudinovo works),,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,АО «Синара-Транспортные Машины»,JSC Sinara Transport Machines
+RS-039-031,number_built,100 by December 2019,,2019,https://sinaratm.ru/media/news/holding-sinara-transport-machines-released-anniversary-locomotive-tem9/,maker,выпустил сотый маневровый локомотив ТЭМ9,has turned out the hundredth TEM9 shunting locomotive
+RS-039-031,wheel_arrangement,2o-2o (four axles),,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,2о-2о,2o-2o
+RS-039-031,track_gauge,1520 mm,mm,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,предназначен для маневровой и вывозной работы на железных дорогах колеи 1520 мм,intended for shunting and transfer work on railways of 1520 mm gauge
+RS-039-031,length,"16,074 mm over coupler centres",mm,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,16074,16074
+RS-039-031,weight,90 t (engine),t,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,90,90
+RS-039-031,power,"882 kW (1,200 hp), diesel engine",kW,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,882 (1200),882 (1200)
+RS-039-031,pulling_force,291.2 kN starting,kN,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,"291,2 (29,7)",291.2 (29.7)
+RS-039-031,pulling_force,216 kN continuous,kN,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,216 (22),216 (22)
+RS-039-031,top_speed,design: 100 km/h,km/h,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,"27,7 (100)",27.7 (100)
+RS-039-031,fuel_or_current,diesel,,,https://sinaratm.ru/media/news/holding-sinara-transport-machines-released-anniversary-locomotive-tem9/,maker,оборудован дизель-генератором ДГ-882Л мощностью 1200 л.с.,fitted with a DG-882L diesel generator of 1200 hp
+RS-039-031,capacity,"4,600 kg fuel",kg,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,4600,4600
+RS-039-031,what_it_pulled,"shunting and transfer work, much of it at large industrial companies",,,https://sinaratm.ru/products/manyevrennye/tem9/,maker,предназначен для маневровой и вывозной работы на железных дорогах колеи 1520 мм,intended for shunting and transfer work on railways of 1520 mm gauge
+RS-039-031,what_it_pulled,"shunting and transfer work, much of it at large industrial companies",,,https://sinaratm.ru/media/news/holding-sinara-transport-machines-released-anniversary-locomotive-tem9/,maker,Он успешно эксплуатируется на площадках крупнейших промышленных компаний,It is successfully used at the sites of the largest industrial companies
+RS-039-032,name,TEM14,,,https://www.sinara-group.com/media/news/906855/,maker,ТЭМ14 оснащен двумя силовыми установками общей мощностью 2400 л/с,The TEM14 has two power units with a total of 2400 hp
+RS-039-032,kind,diesel,,2012,https://www.sinara-group.com/directions/mechanical-egineering/lyudinovskiy-locomotive-plant/,maker,В 2012 году презентован двухдизельный маневровый тепловоз с электропередачей ТЭМ14 для РЖД,In 2012 the TEM14 twin-diesel shunting locomotive with electric transmission was presented for Russian Railways
+RS-039-032,country,Russia,,,https://www.sinara-group.com/directions/mechanical-egineering/lyudinovskiy-locomotive-plant/,maker,В 2012 году презентован двухдизельный маневровый тепловоз с электропередачей ТЭМ14 для РЖД,In 2012 the TEM14 twin-diesel shunting locomotive with electric transmission was presented for Russian Railways
+RS-039-032,railroad,Russian Railways (RZD),,,https://www.sinara-group.com/directions/mechanical-egineering/lyudinovskiy-locomotive-plant/,maker,В 2012 году презентован двухдизельный маневровый тепловоз с электропередачей ТЭМ14 для РЖД,In 2012 the TEM14 twin-diesel shunting locomotive with electric transmission was presented for Russian Railways
+RS-039-032,maker,"Lyudinovo diesel locomotive works, LTZ (Sinara Transport Machines)",,,https://www.sinara-group.com/media/news/906855/,maker,Опытный образец выпущен на ЛТЗ в июле 2011 года,The prototype was turned out at LTZ in July 2011
+RS-039-032,first_built,July 2011 (prototype),,2011,https://www.sinara-group.com/media/news/906855/,maker,Опытный образец выпущен на ЛТЗ в июле 2011 года,The prototype was turned out at LTZ in July 2011
+RS-039-032,number_built,"more than 100 (maker, undated page checked 2026-12-25)",,,https://www.sinara-group.com/directions/mechanical-egineering/lyudinovskiy-locomotive-plant/,maker,На данный момент изготовлено более 100 таких локомотивов,To date more than 100 such locomotives have been made
+RS-039-032,wheel_arrangement,2o+2o - 2o+2o (eight axles),,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,2о+2о - 2о+2о,2o+2o - 2o+2o
+RS-039-032,track_gauge,1520 mm,mm,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,1520,1520
+RS-039-032,length,"21,500 mm over coupler centres",mm,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,21 500,"21,500"
+RS-039-032,weight,"184 t ± 3% (engine, service weight)",t,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,184±3%,184±3%
+RS-039-032,power,"1,860 kW (2,528 hp) from two diesel engines",kW,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,1860 (2528),1860 (2528)
+RS-039-032,power,"2,400 hp in the maker's news item",hp,,https://www.sinara-group.com/media/news/906855/,maker,ТЭМ14 оснащен двумя силовыми установками общей мощностью 2400 л/с,The TEM14 has two power units with a total of 2400 hp
+RS-039-032,pulling_force,582.12 kN starting,kN,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,"582,12 (59,4)",582.12 (59.4)
+RS-039-032,top_speed,design: 100 km/h,km/h,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,"27,7 (100)",27.7 (100)
+RS-039-032,fuel_or_current,"diesel, electric transmission",,,https://www.sinara-group.com/directions/mechanical-egineering/lyudinovskiy-locomotive-plant/,maker,В 2012 году презентован двухдизельный маневровый тепловоз с электропередачей ТЭМ14 для РЖД,In 2012 the TEM14 twin-diesel shunting locomotive with electric transmission was presented for Russian Railways
+RS-039-032,capacity,"at least 6,000 kg fuel",kg,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,6 000,"6,000"
+RS-039-032,what_it_pulled,"shunting, transfer and hump work at stations",,,https://sinaratm.ru/products/manyevrennye/tem14/,maker,"предназначен для маневровой, маневрово-вывозной, горочной работы на станциях","intended for shunting, transfer and hump work at stations"

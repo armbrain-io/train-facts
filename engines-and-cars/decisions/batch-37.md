@@ -1,0 +1,163 @@
+
+## Checking (2026-12-24 20:43 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-37-check.csv. No record was removed.
+- Some types have no picture that may be reused.
+
+## Calls and gaps by record
+
+- RS-037-001: The museum's data box dates no. 2009 to 1956. first_built/last_built are delivery years; the page gives no construction years for the series.
+- RS-037-001: searched, none found: cab, drawing
+- RS-037-001 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-002: Source sheet describes a 1:10 museum model but states these facts about the full-size series.
+- RS-037-002: 120 is the sum of the three printed lots (30+65+25) and matches numbers 1101-1220.
+- RS-037-002: searched, none found: cab, drawing
+- RS-037-002 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-003: Kind: quote shows the boiler; the sheet's title calls it a steam locomotive (locomotora de vapor 130-0201).
+- RS-037-003: Tagged one-off because the page says it was the only Iberian-gauge engine of this wheel arrangement in Spain; it does not say how many Sharp, Stewart built elsewhere.
+- RS-037-003: searched, none found: cab, drawing
+- RS-037-003 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-004: The page spells the maker 'Fournaux'; row uses the usual spelling 'Fourneaux', quote left as printed.
+- RS-037-004: searched, none found: cab, drawing
+- RS-037-004 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-005: Two museum sheets disagree: 1861 vs 1863 for the build year; original arrangement 1-2-0 (2016 sheet: works no. 306 'y rodaje 1-2-0') vs 0-3-0 (permanent sheet); withdrawal 'a finales de los sesenta' vs April 1966. The permanent sheet's fuller sequence is used for wheels.
+- RS-037-005: Only one engine of the series is described; other builders of the series are not covered.
+- RS-037-005: Fact check: series disputed: the permanent-exhibition sheet puts it in Norte 301-369, the 2016 sheet says Norte entered it as no. 169 in passenger series 101-169 and gives 301-370 as a separate 0-3-0 goods series. The 2016 sheet names the works as Parent & Schaken, Oullins, and gives withdrawal as 'a finales de los sesenta'.
+- RS-037-005: searched, none found: cab, drawing
+- RS-037-005 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-006: Sheet dates El Cinca 1863 but says the 25 were supplied in 1864; both kept.
+- RS-037-006: 37 = 25 + 12 as printed.
+- RS-037-006: searched, none found: cab, drawing
+- RS-037-006 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-007: Water printed as '2 m2', evidently a misprint for m3; kept as printed.
+- RS-037-007: searched, none found: cab, drawing
+- RS-037-007 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-008: The page says the order was signed with Babcock & Wilcox in April 1929.
+- RS-037-008: The museum's web summary gives 1970 for the retirement of 231-2006; the longer sheet says RENFE withdrew the series in 1968.
+- RS-037-008: searched, none found: cab, drawing
+- RS-037-008 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-009: Price refers to the first two engines, which the sheet says arrived in 1881.
+- RS-037-009: Sheet also gives a height of 2,17 m.
+- RS-037-009: The sheet uses both 020-T and 020PT for the wheel arrangement.
+- RS-037-009: searched, none found: cab, drawing, any picture with usable rights
+- RS-037-009 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-009 (pictures): No picture with usable rights found
+- RS-037-010: Compound tag: page mentions 'el sistema de doble expansión o “compound”'.
+- RS-037-010: searched, none found: cab, drawing
+- RS-037-010 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-011: OCR of the magazine prints 'peso en servicio'; boiler pressure 15 kg/cm2 also given.
+- RS-037-011: searched, none found: cab, drawing
+- RS-037-011 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-011 (pictures): Photos of No. 141F-2111 at a war re-enactment were left out: the engine carries flags and badges that are not its own
+- RS-037-012: The paper gives 40-50 km/h for the fast train on the Escandón grade; that is a hill speed, not a top speed, so top_speed is empty.
+- RS-037-012: The wheel-arrangement quote is cut where the fetch cut it; the paper goes on to four driving axles.
+- RS-037-012: Source is a 2023 conference paper on Dialnet.
+- RS-037-012: searched, none found: cab, drawing
+- RS-037-012 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-013: Survivor quote is the article's title; the article names no. 101 as one of the two.
+- RS-037-013: searched, none found: cab, drawing
+- RS-037-013 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-014: Source is a master's thesis (UCM, 2019/2020) whose data sheet also prints 'Tara 26000kg', conflicting with 16,0 t empty; the tare was left out.
+- RS-037-014: Coal capacity printed '0,8m' with an incomplete unit: left out.
+- RS-037-014: Tractive figures (3260 kg at 0,6p; 4060 at 0,75p) are inconsistently labelled: left out. Number built not stated (a sister SAF Nº2 is mentioned).
+- RS-037-014: searched, none found: cab, drawing
+- RS-037-014 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-015: Power disagrees slightly: 3.950 (newspaper) vs 3,960 hp (museum page).
+- RS-037-015: Archive title also gives RENFE numbers 5001 to 5020 (20 numbers) against 3101 to 3122 (22).
+- RS-037-015: searched, none found: drawing
+- RS-037-015 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-016: Wikipedia used because the Basque heritage register (apps.euskadi.eus/emsime) disallows automated reading and aafg.es could not be fetched.
+- RS-037-016: searched, none found: cab, drawing
+- RS-037-016 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-017: Magazine text is an OCR scan: 'kilbmetros' and 'Balwin' left as printed.
+- RS-037-017: The article is an old Via Libre feature written while the line still used steam, so nothing is said here about present survivors.
+- RS-037-017: searched, none found: cab, drawing
+- RS-037-017 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-018: Source describes a 1957 1:28.5 model but states these facts about the real engines.
+- RS-037-018: Page prints 'Slaugther' and 'Sant Léonard'; row uses normal spellings, quotes left as printed.
+- RS-037-018: Kept as one record because the page treats the eight as one purchase, though the two makers' engines differed.
+- RS-037-018: searched, none found: any picture
+- RS-037-018 (pictures): No picture of these 1851 engines came up in the Commons searches
+- RS-037-019: CP says suburban work until 1916 and out of service seven years later; the museum says in service until 1923. Read as the same 1923 end date.
+- RS-037-019: The 80 km/h is a stated maximum, not a documented run.
+- RS-037-019: Museum page dimensions cover the whole royal train, so length is left blank.
+- RS-037-019: The CP English page prints 'Sul e Sudoeste'; the Portuguese page has 'Sul e Sueste'.
+- RS-037-019: Wikipedia puts this engine under the 1440 mm heading and says the railway was regauged to 1672 mm in 1869; whether D. Luiz itself was converted is not stated.
+- RS-037-019: searched, none found: cab, drawing
+- RS-037-019 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-020: Build year disagrees: museum text says 1856, its date field says 1857, Wikipedia's table says 1854. Museum text used.
+- RS-037-020: The page prints the width as '2.60 cm', clearly a slip for metres; width not used.
+- RS-037-020: The museum describes one engine, not how many were built, so number_built is blank.
+- RS-037-020: Wikipedia notes that this company's first line was 1440 mm gauge, so the gauge as built is uncertain; 1672 mm is the heading its later number is listed under.
+- RS-037-020: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-020: searched, none found: cab, drawing
+- RS-037-020 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-021: The museum's Roundhouse story says CP 027 was built by Fives-Lille; its own item page and Wikipedia say Beyer Peacock, which is used.
+- RS-037-021: Number built is the count of the running-number range, not a printed total.
+- RS-037-021: Wikipedia's note places engine 020 at Entroncamento, while the museum shows 027.
+- RS-037-021: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-021: Survivor date: museum page read on 2026-12-25; it shows the engine in the museum collection but does not date its own text.
+- RS-037-021: searched, none found: cab, drawing
+- RS-037-021 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-022: The museum dates CP 262 to 1898; Wikipedia gives the class as 1899-1904. The museum date is used for first_built.
+- RS-037-022: Overall length is the museum's figure for the preserved engine; the page does not say whether it includes a tender.
+- RS-037-022: Number built is the count of the running-number range, not a printed total.
+- RS-037-022: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-022: Survivor date: museum page read on 2026-12-25; it shows the engine in the museum collection but does not date its own text.
+- RS-037-022: searched, none found: any picture
+- RS-037-022 (pictures): No picture showing No. 262 came up; unlabelled museum close-ups were left out
+- RS-037-023: Wikipedia's table gives 1905 as the year made; CP says ordered 1906 and in service 1908. CP is used, and the year is entry into service, not a stated build year.
+- RS-037-023: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-023: searched, none found: any picture
+- RS-037-023 (pictures): No picture of Nos. 301-305 came up in the Commons searches
+- RS-037-024: 1908 is entry into service; no build year is stated by CP. Wikipedia also gives 1908.
+- RS-037-024: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-024: searched, none found: cab, drawing, any picture with usable rights
+- RS-037-024 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-024 (pictures): No picture with usable rights found
+- RS-037-025: Wikipedia dates the second pair 1908; CP and the museum say 1907. The museum says the whole set was acquired in 1907, CP says 1904 and 1907.
+- RS-037-025: Survivor field lists only the engine named by CP; others may exist.
+- RS-037-025: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-025: searched, none found: any picture
+- RS-037-025 (pictures): A photo of an unnamed tank engine at Braganca station was left out: no number in the picture or caption
+- RS-037-026: Length is CP 070, the 1944 Lisbon-built engine; the SLM and Henschel engines may differ.
+- RS-037-026: The museum says CP 070 reused a reserve boiler, with the other parts made locally.
+- RS-037-026: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-026: searched, none found: cab, drawing
+- RS-037-026 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-027: A 1924-1925 sister Henschel 4-6-2 series, CP 501-508, is listed separately by Wikipedia and not merged here.
+- RS-037-027: The original fuel is not stated on the cited page, so the row gives only the oil conversion.
+- RS-037-027: Number built is the count of the running-number range, not a printed total.
+- RS-037-027: Overall length is the museum's figure for the preserved engine; the page does not say whether it includes a tender.
+- RS-037-027: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-027: Survivor date: museum page read on 2026-12-25; it shows the engine in the museum collection but does not date its own text.
+- RS-037-027: searched, none found: cab, drawing
+- RS-037-027 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-028: CP spells the maker 'Henchel'; normalised to Henschel.
+- RS-037-028: Wikipedia lists further surviving engines (0184, 0190); not checked, so not in the row.
+- RS-037-028: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-028: searched, none found: cab, drawing
+- RS-037-028 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-029: Number built is the count of the running-number range, not a printed total.
+- RS-037-029: The museum gives the build place as Philadelphia, which is not an ALCO plant as far as known; not used.
+- RS-037-029: Overall length is the museum's figure for the preserved engine; the page does not say whether it includes a tender.
+- RS-037-029: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-029: Survivor date: museum page read on 2026-12-25; it shows the engine in the museum collection but does not date its own text.
+- RS-037-029: searched, none found: cab, drawing
+- RS-037-029 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-030: La Traction's data are for its own engine E164 as run in Switzerland; the Portuguese values may differ slightly.
+- RS-037-030: La Traction entered E164 in service in 1999; its status today was not confirmed, so it is not in survivors_today.
+- RS-037-030: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-030: searched, none found: cab, drawing
+- RS-037-030 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-031: Weight in service agrees: 60 t in both the French register (E211) and La Traction (E206).
+- RS-037-031: The French register's 'l = 121' (cm) is not explained and is not used as length.
+- RS-037-031: The 85 kN figure is printed over three lines in the PDF ('Effort de traction à la vitesse / de 22 km/h / 85 kN'); the quote joins the lines.
+- RS-037-031: La Traction's data are for its own engine E206 (built 1913) as run in Switzerland; its status today was not confirmed.
+- RS-037-031: searched, none found: cab, drawing
+- RS-037-031 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-032: CP says diesels of the 1970s ended commercial service but some engines stayed usable into the early 1980s; no single withdrawal year, so retired is blank.
+- RS-037-032: Wheel arrangement converted from the UIC code in the Wikipedia table (cell quoted as shown).
+- RS-037-032: searched, none found: cab, drawing, any picture with usable rights
+- RS-037-032 (pictures): Kept to two pictures per type at most; Commons may hold more
+- RS-037-032 (pictures): No picture with usable rights found

@@ -1200,32 +1200,63 @@ RS-037-029,CP 851-872 (ALCO),CP 855; Beira Alta 201-202; CP 1851-1856; CP 2851-2
 RS-037-030,CP E161-E170,Minho e Douro 401-410; MD 404 (E164); CP E161-E170,37,steam,Portugal,"Caminhos de Ferro do Estado, Minho e Douro division",1900s,0-4-4-0T Mallet compound (B'B n4vt),1000 mm (metre gauge),mixed-traffic; passenger; tank; articulated; compound; narrow-gauge; preserved,2,no,no
 RS-037-031,CP E201-E216,Minho e Douro 451-466; CP E200 series; E201-E216; MD 461 (E211),37,steam,Portugal,"Caminhos de Ferro do Estado, Minho e Douro division",1910s,2-4-6-0T Mallet compound (120-030T),1000 mm (metre gauge),mixed-traffic; tank; articulated; compound; narrow-gauge; preserved,2,no,no
 RS-037-032,CP E141-E144 (NORTE 101-104),NORTE 101-104; CP E141-E144,37,steam,Portugal,NORTE (Companhia dos Caminhos de Ferro do Norte de Portugal),1930s,2-8-2T (1′D1′ h2t),1000 mm (metre gauge),passenger; tank; narrow-gauge; preserved,0,no,no
-RS-038-001,Cherepanov steam locomotive,паровоз Черепановых; сухопутный пароход,38,steam,Russia,Factory (works) rail line ,1830s,2-2-0,,industrial,0,no,no
+RS-038-001,Cherepanov steam locomotive,паровоз Черепановых; сухопутный пароход,38,steam,Russia,Factory (works) rail line,1830s,2-2-0,,industrial,1,no,no
 RS-038-002,Hackworth locomotive for the Tsarskoye Selo Railway,Слон; Slon (Elephant); St Petersburg Railway locomotive,38,steam,Russia,Tsarskoye Selo Railway,1830s,,6 ft (1829 mm),broad-gauge,0,no,no
 RS-038-003,"Stephenson locomotives Provorny and Strela, Tsarskoye Selo Railway",Проворный; Provorny; Стрела; Strela,38,steam,Russia,Tsarskoye Selo Railway,1830s,,6 ft (1829 mm),broad-gauge,0,no,no
-RS-038-004,Russian class O (Od and Ov),О; Од (Od); Ов (Ov); Овечка (Ovechka); Основной (Osnovnoy),38,steam,Russia,,1890s,0-8-0,,shunting; compound; preserved; numerous,0,no,no
-RS-038-005,Russian class N,Н; Нд (Nd); Нв (Nv),38,steam,Russia,,1890s,2-6-0,,passenger; numerous,0,no,no
-RS-038-006,Russian class A,А; Ab,38,steam,Russia,,1890s,4-6-0,"1,524 mm (5 ft)",numerous,0,no,no
+RS-038-004,Russian class O (Od and Ov),О; Од (Od); Ов (Ov); Овечка (Ovechka); Основной (Osnovnoy),38,steam,Russia,,1890s,0-8-0,,shunting; compound; preserved; numerous,1,no,no
+RS-038-005,Russian class N,Н; Нд (Nd); Нв (Nv),38,steam,Russia,,1890s,2-6-0,,passenger; numerous,1,no,no
+RS-038-006,Russian class A,А; Ab,38,steam,Russia,,1890s,4-6-0,"1,524 mm (5 ft)",numerous,1,yes,no
 RS-038-007,Russian class Kh,Х; Kh,38,steam,Russia,Russian railways; Chinese Eastern Railway; Manchukuo National Railway,1890s,2-8-0,"1,524 mm (5 ft 0 in)",broad-gauge; numerous; preserved,0,no,no
-RS-038-008,Russian class U,У; U-127; Уу (Uu),38,steam,Russia,,1900s,4-6-0,"1,524 mm (5 ft)",broad-gauge; compound; preserved,0,no,no
+RS-038-008,Russian class U,У; U-127; Уу (Uu),38,steam,Russia,,1900s,4-6-0,"1,524 mm (5 ft)",broad-gauge; compound; preserved,1,no,no
 RS-038-009,Russian class Shch,Щ; Щч,38,steam,Russia,,1900s,2-8-0,,compound; numerous,0,no,no
 RS-038-010,Russian class Izhitsa,Ѵ; V,38,steam,Russia,,1900s,0-8-0,,,0,no,no
-RS-038-011,Russian class S,С; Сормовский (Sormovsky); С.68,38,steam,Russia,,1910s,2-6-2,,passenger; numerous; preserved,0,no,no
-RS-038-012,"Russian class E (0-10-0), original type",Э,38,steam,Russia,,1910s,0-10-0,,goods; numerous,0,no,no
-RS-038-013,Russian class Ye (Russian Decapod),Е; Еф; Ек; Ес; Ел; Russian Decapod; Decapod,38,steam,Russia,Imperial Russian State Railways,1910s,2-10-0,"5 ft (1,524 mm); undelivered engines changed to American standard gauge",goods; broad-gauge; numerous; preserved,0,no,no
-RS-038-014,Russian tank locomotive class Ь (yer),Ь; ерь (yer),38,steam,Russia,,,,,tank; shunting; preserved; broad-gauge,0,no,no
-RS-038-017,Class Su,Су; Сᵁ; S^U; Sormovo Improved; Сормовский усиленный,38,steam,Soviet Union,,1920s,2-6-2,,passenger; preserved; numerous,0,no,no
+RS-038-011,Russian class S,С; Сормовский (Sormovsky); С.68,38,steam,Russia,,1910s,2-6-2,,passenger; numerous; preserved,2,yes,no
+RS-038-012,"Russian class E (0-10-0), original type",Э,38,steam,Russia,,1910s,0-10-0,,goods; numerous,2,yes,no
+RS-038-013,Russian class Ye (Russian Decapod),Е; Еф; Ек; Ес; Ел; Russian Decapod; Decapod,38,steam,Russia,Imperial Russian State Railways,1910s,2-10-0,"5 ft (1,524 mm); undelivered engines changed to American standard gauge",goods; broad-gauge; numerous; preserved,1,no,no
+RS-038-017,Class Su,Су; Сᵁ; S^U; Sormovo Improved; Сормовский усиленный,38,steam,Soviet Union,,1920s,2-6-2,,passenger; preserved; numerous,2,yes,no
 RS-038-018,Class M,М; Mr (two-cylinder rebuild); Мр,38,steam,Soviet Union,,1920s,4-8-0,,passenger; numerous,0,no,no
 RS-038-019,Class Ya (Beyer-Garratt Ya-01),Я-01; Ya.01; Beyer Garratt works no. 6737,38,steam,Soviet Union,Soviet railways,1930s,4-8-2+2-8-4,5ft 0in,goods; articulated; broad-gauge; one-off,0,no,yes
-RS-038-020,Class FD,ФД; FD20; FD21; ФД20; ФД21; Felix Dzerzhinsky; China Railways FD,38,steam,Soviet Union,,1930s,2-10-2,"1,524 mm",goods; broad-gauge; preserved; numerous,0,no,no
+RS-038-020,Class FD,ФД; FD20; FD21; ФД20; ФД21; Felix Dzerzhinsky; China Railways FD,38,steam,Soviet Union,,1930s,2-10-2,"1,524 mm",goods; broad-gauge; preserved; numerous,2,yes,no
 RS-038-021,Class IS,ИС; IS20; IS21; Iosif Stalin; Joseph Stalin; FDp; ФДп,38,steam,Soviet Union,,1930s,2-8-4,"1,524 mm",passenger; broad-gauge; preserved; numerous,0,no,no
-RS-038-022,Class SO,СО; SO17; SO18; SO19; SOk; СО17; СОк; Sergo Ordzhonikidze,38,steam,Soviet Union,,1930s,2-10-0,,goods; preserved; numerous,0,no,no
+RS-038-022,Class SO,СО; SO17; SO18; SO19; SOk; СО17; СОк; Sergo Ordzhonikidze,38,steam,Soviet Union,,1930s,2-10-0,,goods; preserved; numerous,1,yes,no
 RS-038-023,Class AA20,АА20; AA20-1; Andrey Andreyev; Андрей Андреев; 4-14-4,38,steam,Soviet Union,,1930s,4-14-4,"1,524 mm",goods; broad-gauge; one-off,0,no,no
-RS-038-024,Class 9P,9П; 9PM; 9Пм; 9P tank locomotive,38,steam,Soviet Union,,1930s,0-6-0,,tank; shunting; industrial; preserved; numerous,0,no,no
+RS-038-024,Class 9P,9П; 9PM; 9Пм; 9P tank locomotive,38,steam,Soviet Union,,1930s,0-6-0,,tank; shunting; industrial; preserved; numerous,2,no,no
 RS-038-025,Class 2-3-2K,2-3-2К; P12; П12; Kolomna 4-6-4,38,steam,Soviet Union,October Railway,1930s,4-6-4,"1,520 mm as printed",express; passenger,0,no,no
-RS-038-026,Class Ye-a and Ye-m (1944-1947 Lend-Lease Decapod),Еа; Ем; Емв; Ea; Em; Emv; E-2201; Russian Decapod; Lend-Lease 2-10-0,38,steam,Soviet Union,"Soviet railways, rear and near the front",1940s,2-10-0,"1,524 mm (5ft)",goods; broad-gauge; preserved; numerous,0,no,no
-RS-038-027,Class L,Л; P32; П32; Pobeda; Победа; Lebedyanka,38,steam,Soviet Union,,1940s,2-10-0,,goods; preserved; numerous,0,no,no
-RS-038-028,Class Gr,Гр; GR; Babelsberg 750 mm 0-8-0,38,steam,Soviet Union,,1940s,,750 mm,narrow-gauge; preserved; numerous,0,no,no
-RS-038-029,Class P36,П36; P-36; General; Генерал,38,steam,Soviet Union,"Soviet railways, incl. the Oktyabrskaya",1950s,4-8-4,"1,524 mm",express; passenger; broad-gauge; preserved; numerous,0,no,no
-RS-038-030,Class LV,ЛВ; OR18; ОР18; OR18-01,38,steam,Soviet Union,,1950s,2-10-2,"1,524 mm",goods; broad-gauge; preserved; numerous,0,no,no
-RS-038-031,Class Kp4,Кп4; Kp-4; Кп-4; Chrzanow 750 mm,38,steam,Soviet Union,,,four driving axles (full arrangement not stated),750 mm,narrow-gauge; preserved,0,no,no
+RS-038-026,Class Ye-a and Ye-m (1944-1947 Lend-Lease Decapod),Еа; Ем; Емв; Ea; Em; Emv; E-2201; Russian Decapod; Lend-Lease 2-10-0,38,steam,Soviet Union,"Soviet railways, rear and near the front",1940s,2-10-0,"1,524 mm (5ft)",goods; broad-gauge; preserved; numerous,2,yes,no
+RS-038-027,Class L,Л; P32; П32; Pobeda; Победа; Lebedyanka,38,steam,Soviet Union,,1940s,2-10-0,,goods; preserved; numerous,2,yes,no
+RS-038-028,Class Gr,Гр; GR; Babelsberg 750 mm 0-8-0,38,steam,Soviet Union,,1940s,,750 mm,narrow-gauge; preserved; numerous,2,yes,no
+RS-038-029,Class P36,П36; P-36; General; Генерал,38,steam,Soviet Union,"Soviet railways, incl. the Oktyabrskaya",1950s,4-8-4,"1,524 mm",express; passenger; broad-gauge; preserved; numerous,2,no,no
+RS-038-030,Class LV,ЛВ; OR18; ОР18; OR18-01,38,steam,Soviet Union,,1950s,2-10-2,"1,524 mm",goods; broad-gauge; preserved; numerous,2,no,no
+RS-038-031,Class Kp4,Кп4; Kp-4; Кп-4; Chrzanow 750 mm,38,steam,Soviet Union,,,four driving axles (full arrangement not stated),750 mm,narrow-gauge; preserved,1,no,no
+RS-039-001,Shchel1 (Щэл1),Shch-el-1; Щ-ЭЛ-1; ЯГ №1; Гэ1; Gakkel (Hackel) locomotive,39,diesel,Soviet Union,Russian railways (Soviet),1920s,1Co+Do+Co1,,one-off; goods; preserved,0,no,no
+RS-039-002,Eel2 (Ээл2),E-el-2; Э-ЭЛ-2; Юэ001; Lomonosov diesel-electric locomotive; Lomonossoff-Lokomotive,39,diesel,Soviet Union,Russian railways (Soviet),1920s,"seven axles, five of them driven",1.524 m,one-off; goods,0,no,no
+RS-039-003,Eel (Ээл),E-el; E-el-5; E-el-9; E-el-12; Э-ЭЛ-12; Ээл12,39,diesel,Soviet Union,,1930s,2-Eo-1,,,0,no,no
+RS-039-004,VM-20 (ВМ20),VM; ВМ; ВМ20; VM-20,39,diesel,Soviet Union,,1930s,2-Do-1+1-Do-2,,one-off,0,no,no
+RS-039-005,"Da (Да), ALCO RSD-1",Да20; Да; Д 20; DA; ALCO RSD-1 (Soviet lend-lease),39,diesel,Soviet Union,Ashkhabad Railway (most of them),,six axles,,mixed-traffic; preserved,0,no,no
+RS-039-006,"Db (Дб), Baldwin 0-6-6-0 1000",Дб; Дб20; DB; Baldwin 0-6-6-0-1000/1DE,39,diesel,Soviet Union,Soviet Railways,,0-6-6-0,,,0,no,no
+RS-039-007,TE1 (ТЭ1),ТЭ1; ТЭ-1; TE-1; ТЭ1-20,39,diesel,Soviet Union,railways in the southern regions of the Soviet Union,,Co-Co,,numerous; preserved,0,no,no
+RS-039-008,TE5 (ТЭ5),ТЭ5; ТЭ-5; TE-5; ТЭ5-20,39,diesel,Soviet Union,Moscow-Kursk railway; Northern Railway (testing); Moscow-Kursk railway; Northern Railway (testing),1940s,Co-Co,,preserved,0,no,no
+RS-039-009,TE2 (ТЭ2),ТЭ2; ТЭ-2; TE-2; Монголка (nickname),39,diesel,Soviet Union,,1940s,Bo-Bo+Bo-Bo,,numerous; preserved,0,no,no
+RS-039-010,TE3 (ТЭ3),ТЭ3; ТЭ-3; TE-3; TE.3,39,diesel,Soviet Union,,1950s,Co-Co+Co-Co,"1,520 mm",goods; numerous; preserved,0,no,no
+RS-039-011,TE7 (ТЭ7),ТЭ7; ТЭ-7; TE-7; TE.7,39,diesel,Soviet Union,,,,,,0,no,no
+RS-039-012,TU2 (ТУ2),ТУ2; TU-2,39,diesel,Soviet Union,,1950s,,750 mm,narrow-gauge; numerous,0,no,no
+RS-039-013,VME1 (ВМЭ1),ВМЭ1; ВМЭ1-116; VME-1; Ganz-MAVAG DVM,39,diesel,Soviet Union,,1950s,,,shunting; passenger; preserved; numerous,0,no,no
+RS-039-014,TEM1 (ТЭМ1),ТЭМ1; TEM-1,39,diesel,Soviet Union,,,Co-Co,"1,520 mm",shunting; industrial; numerous; preserved,0,no,no
+RS-039-015,TE10 (ТЭ10),ТЭ10; ТЭ-10; TE-10; TE10-001,39,diesel,Soviet Union,,,,,,0,no,no
+RS-039-016,G1 (Г1-01) gas turbine locomotive,Г1-01; Г1; G1-01,39,diesel,Soviet Union,,1950s,,,goods; one-off,0,no,no
+RS-039-017,TEP60,ТЭП60; TEP-60,39,diesel,Soviet Union,,1960s,,,passenger; express; numerous; preserved,0,no,no
+RS-039-018,2TE10L,2ТЭ10Л; 2TE10L; TE10L; ТЭ10Л; 2T10L,39,diesel,Soviet Union,,1960s,Co'Co' (each section; given for the series),"1,520 mm",goods; broad-gauge; numerous,0,no,no
+RS-039-019,ChME3,ЧМЭ3; ChME3; ČME3; T669; T 669.1,39,diesel,Russia,,1960s,"Co-Co (six axles, all powered)","1,520 mm for Russia; also made for 1,435 and 1,676 mm",shunting; broad-gauge; numerous; preserved,0,no,no
+RS-039-020,GP1,ГП1; GP1; ГП1-01,39,diesel,Soviet Union,,1960s,,,passenger,0,no,no
+RS-039-021,M62,М62; M62; TE112; Taigatrommel,39,diesel,Soviet Union,Soviet Ministry of Railways,1960s,Co′Co′,"1,524 mm (Soviet version)",mixed-traffic; broad-gauge; numerous,0,no,no
+RS-039-022,TEM2,ТЭМ2; TEM2,39,diesel,Soviet Union,,1960s,Co'Co',"1,520 mm",shunting; broad-gauge,0,no,no
+RS-039-023,TU7,ТУ7; TU7; ТУ7А; TU7A,39,diesel,Soviet Union,,1970s,B'B',"750 mm to 1,067 mm",narrow-gauge; numerous,0,no,no
+RS-039-024,2TE116,2ТЭ116; 2TE116,39,diesel,Soviet Union,"Russian Railways (RZD), among others",1970s,Co-Co+Co-Co (two sections),"1,520 mm",goods; broad-gauge; numerous,0,no,no
+RS-039-025,TEP70,ТЭП70; TEP70,39,diesel,Soviet Union,"October Railway (largest fleet), among others",,Co′Co′,"1,520 mm",passenger; broad-gauge; numerous,0,no,no
+RS-039-026,TEP80,ТЭП80; TEP80,39,diesel,Soviet Union,,1980s,"eight axles, (Bo′+Bo′)(Bo′+Bo′)","1,520 mm",broad-gauge; preserved,0,no,no
+RS-039-027,GT1h,ГТ1h; GT1h-002; ГТ1h-002; Gazoturbovoz,39,diesel,Russia,Russian Railways (RZD),2010s,"(2o+2o-2o+2o)+(2o+2o-2o+2o), two sections, sixteen axles",,goods,0,no,no
+RS-039-028,TEP70BS,ТЭП70БС; TEP70BS,39,diesel,Russia,,2000s,3o-3o (six axles),1520 mm,passenger; broad-gauge; numerous,0,no,no
+RS-039-029,TEM7A,ТЭМ7А; TEM7A,39,diesel,Russia,Russian Railways (RZD) and industrial railways,,,,shunting,0,no,no
+RS-039-030,TEM18DM,ТЭМ18ДМ; TEM18DM,39,diesel,Russia,,2000s,3o-3o (six axles),1520 or 1435 mm,shunting; broad-gauge; standard-gauge; numerous,0,no,no
+RS-039-031,TEM9,ТЭМ9; TEM9,39,diesel,Russia,,,2o-2o (four axles),1520 mm,shunting; industrial; broad-gauge; numerous,0,no,no
+RS-039-032,TEM14,ТЭМ14; TEM14,39,diesel,Russia,Russian Railways (RZD),,2o+2o - 2o+2o (eight axles),1520 mm,shunting; broad-gauge; numerous,0,no,no
