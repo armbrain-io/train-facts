@@ -1,0 +1,6 @@
+id,field,old value,new value,reason
+FARE-196-001,summary,"Average income per passenger-km, not a ticket price, as printed in a report of April 1985; the page gives no year for it. Passenger rates were still at their 1967 level.","Average net revenue per passenger-km, not a ticket price, as printed in a report of April 1985; the page gives no year for it. Passenger rates were still at their 1967 level.","page 4 of the 1985 report says ""net revenue"""
+game-notes China 1980s,ids_used,RATE-196-016 FARE-196-001 ACCT-196-009 ACCT-196-010 ACCT-196-011 ACCT-196-012 SHIP-196-009 COST-196-026 COST-196-027 COST-196-028,RATE-196-016 FARE-196-001 ACCT-196-008 ACCT-196-009 ACCT-196-010 ACCT-196-011 ACCT-196-012 SHIP-196-009 COST-196-026 COST-196-027 COST-196-028,"the dip to 1981 rests on the 1980 figure, whose row was missing"
+ACCT-196-001,railroad,Railway network of China,,the table names no railway body; the label was not printed and its quote did not show it
+ACCT-196-001,railroad (fact),Railway network of China,,fact row removed with the field
+COST-196-019,currency exact_quote,Bicycle (Fly Pigeon brand) 158.00,"Table 3.7: BEIJING - RETAIL PRICES OF MAJOR COMMODITIES,/a 1980 (Yuan)",quote must show the money

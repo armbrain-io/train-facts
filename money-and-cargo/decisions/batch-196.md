@@ -32,3 +32,6 @@
 ## Gaps
 - No pay for railway jobs, no ticket prices by class, nothing for the 1960s but one wage and one fertilizer price, and no 1985 figures.
 - An openly readable China Statistical Yearbook of the 1980s was not found in one search.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

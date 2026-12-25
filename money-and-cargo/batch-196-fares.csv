@@ -1,2 +1,2 @@
 id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
-FARE-196-001,China,Ministry of Railways,,,,,,1.78,fen,other: passenger-km,"Average income per passenger-km, not a ticket price, as printed in a report of April 1985; the page gives no year for it. Passenger rates were still at their 1967 level."
+FARE-196-001,China,Ministry of Railways,,,,,,1.78,fen,other: passenger-km,"Average net revenue per passenger-km, not a ticket price, as printed in a report of April 1985; the page gives no year for it. Passenger rates were still at their 1967 level."
