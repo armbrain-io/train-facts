@@ -20,8 +20,8 @@
 - The word marks pengő, forint and korona were added inside the data file for this run only; the shared tool was not changed.
 
 ## Mismatches
-- Lowest official on the Hungarian State Railways in 1872: 800 forint on p. 45, 750 forint on p. 48 of the same article. Kept 800, with the other figure in the summary.
-- 1925 pay: table 6 prints 14 500 000 korona for the president, table 5 prints 14 500 paper korona. All four rows used differ by a thousand times; the article does not explain it.
+- Lowest official on the Hungarian State Railways in 1872: 800 forint on p. 45, 750 forint on p. 48 of the same article. Kept 800, because p. 45 prints its parts (600 + 200); 750 is kept as a conflicting fact.
+- 1925 pay: table 6 prints 14 500 000 korona for the president, table 5 prints 14 500 paper korona. All four rows used differ by a thousand times; the article does not explain it. Table 5 prints no year. The millions stay in the records: the article gives 1 pengő = 12 500 korona, and its 1938 pay in pengő only fits the millions. The smaller figures are kept as conflicting facts.
 - Class IX grade 1 before the cut: 167 korona in table 6, 166.6 in table 3, 166 in table 4.
 - The food columns for 1931, 1940 and 1943 add up to the printed totals.
 
@@ -33,3 +33,6 @@
 
 ## Gaps
 - No Hungarian railway pay after 1938, no Austrian pay before 1963, no Austrian everyday prices, nothing for the 1850s and 1860s.
+
+## After the check
+- 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
