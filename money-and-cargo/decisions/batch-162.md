@@ -25,3 +25,6 @@
 
 ## Gaps
 - No railway pay by job before 1998, no freight rates, nothing for the 1850s, 1860s, 1930s, 1940s or 1970s to 1980s.
+
+## After the check
+- 71 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
