@@ -1,0 +1,148 @@
+
+## Checking (2026-12-25 17:17 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-77-check.csv. Dropped: RS-077-023 to 025 (drawings only, no proof the engines were built) and 030, 031 (first buyer not shown).
+- 17 records have a usable picture (Commons only was searched; many untitled Cuban museum photos were not opened).
+- 029 and 032 count as first built for Cuba only on uncited enthusiast lists, a weak point.
+- 012 to 014 pictures show the later Disney rebuilds.
+- No record for Haiti, the Dominican Republic, St Kitts, El Salvador, Honduras or Nicaragua.
+
+## Calls and gaps by record
+
+- RS-077-001: The re-written Engineer article gives 23 tons per axle; the 1913 Talbot text gives 28. Six axles and 138 tons fit 23.
+- RS-077-001: The 1913 Talbot text says these engines hauled 840-ton trains; the 1911 article says 300 tons on 1 in 25. Only the 1911 figure is used.
+- RS-077-001: Pulling force differs: 62,610 lb at 90 percent and 52,176 lb at 75 percent in the 1911 article, 59,133 lb in Wikipedia's class table. Both kept.
+- RS-077-001: The article calls them the biggest yet built in Britain for standard gauge.
+- RS-077-001: The Vulcan page says it is 're-written and updated' (2012) from The Engineer of 26 May 1911, so its wording is not pure period text. The weight agrees with Wikipedia's 309,120 lb (138 long tons).
+- RS-077-001: searched, none found: front, cab, drawing
+- RS-077-001 (pictures): Page dates it about 1900-1919 while the record says built 1911, so the year is left blank
+- RS-077-001 (pictures): The page says No restrictions (no known copyright restrictions) and asks for a fee for a larger file; that is not a public-domain or CC license, so DO NOT USE
+- RS-077-002: Sizes rest on Wikipedia's class table; no better open source was found.
+- RS-077-002: Number built is the count of the road numbers in the table.
+- RS-077-002: Earlier Fairlies (1871 Avonside, 1883 Neilson) and the R-2 pair of 1907 are not counted here.
+- RS-077-002: searched, none found: front, cab
+- RS-077-002 (pictures): Page dates it about 1899; left blank as uncertain
+- RS-077-002 (pictures): No restrictions is not a public-domain or CC license, so DO NOT USE
+- RS-077-002 (pictures): A line drawing in D. K. Clark, The Steam Engine (1890), and a plate in Howden (1907) show Mexican Fairlies but name no class or readable number, so they were left out
+- RS-077-003: The museum's No. 40 is Baldwin 5769 of 1881. Newspapers and Mirada Ferroviaria 33 also describe a No. 40 built at Aguascalientes in 1912 or 1913; the sources do not explain how they relate, so that claim is not used.
+- RS-077-003: How many were made for the railway is not stated. The 554 figure is all Baldwin engines of 1881.
+- RS-077-003: The length is short for engine and tender, so it probably covers the engine only; the source does not say.
+- RS-077-003: searched, none found: cab, drawing
+- RS-077-004: The catalogue gives 1901 as the year it entered service, not a build year, so first_built is empty.
+- RS-077-004: searched, none found: front, cab, drawing
+- RS-077-005: The catalogue prints the power figure in square brackets, which suggests an estimate by the museum.
+- RS-077-005: searched, none found: front, cab, drawing
+- RS-077-006: Whether the first buyer ordered this design or bought a stock engine is not stated.
+- RS-077-006: The two museum signs differ: one says the War and Navy Secretariat acquired it in October 1910, the other that it was part of a batch that arrived in Mexico in 1912.
+- RS-077-006: searched, none found: left side, right side, cab, drawing
+- RS-077-007: The two lengths probably measure different things (engine, and engine with tender), but neither source says so; both kept.
+- RS-077-007: The 2021 article writes the old class as GR-45 in its text; the museum writes G-45r.
+- RS-077-007: Driving wheel diameter differs: 1.21 m (museum page) and 1.40 m (2021 article).
+- RS-077-007: The 2021 article's parts add to 146,600 kg but it prints a total of 145,600 kg.
+- RS-077-007: searched, none found: front, cab, drawing
+- RS-077-007 (pictures): A 1984 photo of No. 1150 at Fresnillo (Commons) was left out: it carries a sparkle mark like that of an AI image tool, so details may be altered, and it is a print posted as own work
+- RS-077-008: Engine weight: 387,000 lb in Trains is about 175.5 tonnes and agrees with the museum's 175.
+- RS-077-008: The museum counts 11, Wikipedia 12 including No. 3028 in the United States. Both kept.
+- RS-077-008: Trains credits the design to ALCO's Nashville, Chattanooga & St. Louis engines.
+- RS-077-008: The museum catalogue says the class was bought for freight and passengers; Trains says principally freight.
+- RS-077-008: searched, none found: front, cab, drawing
+- RS-077-008 (pictures): Roger Puta 1966 photos on Commons were not listed: they are tagged public domain by the Flickr poster, not by the photographer
+- RS-077-009: The Sinclair text (1907) is cited from an online reprint because no library scan was opened.
+- RS-077-009: The builder is left empty: no page opened names it.
+- RS-077-009: 'unsuccessful' tag rests on Sinclair's words 'unsatisfactory service'.
+- RS-077-009: The patent describes the improved form of January 1893; the 1892 engines may differ in detail.
+- RS-077-009: searched, none found: all views
+- RS-077-009 (pictures): Commons searched; no picture could be tied to this engine by number, name or caption
+- RS-077-010: The Swiss Museum of Transport photo record confirms class, type, works and year; numbers 2700-2709, the total of ten and the survivor rest on Wikipedia.
+- RS-077-010: searched, none found: left side, right side, cab, drawing
+- RS-077-010 (pictures): Color set to no because the picture has a strong tone filter
+- RS-077-011: Rests on Wikipedia, which cites LeMassena and Drury. First and last built are purchase years.
+- RS-077-011: searched, none found: all views
+- RS-077-011 (pictures): Commons searched; no picture could be tied to this engine by number, name or caption
+- RS-077-012: Fuel: Trains calls the four engines wood-burners; Wikipedia says the fireboxes were changed from bunker oil. The oil use may date from the rebuilding for Disney, so both are kept.
+- RS-077-012: The engines were heavily rebuilt for Disney; their present look is not how they ran in Yucatán.
+- RS-077-012: The number of sister engines in Yucatán is not stated, so number_built is empty.
+- RS-077-012: searched, none found: front, cab, drawing
+- RS-077-012 (pictures): Both pictures show the rebuilt engines; no picture as they ran in Yucatan was found
+- RS-077-013: Fuel: Trains calls the four engines wood-burners; Wikipedia says the fireboxes were changed from bunker oil. The oil use may date from the rebuilding for Disney, so both are kept.
+- RS-077-013: The engines were heavily rebuilt for Disney; their present look is not how they ran in Yucatán.
+- RS-077-013: The number of sister engines in Yucatán is not stated, so number_built is empty.
+- RS-077-013: searched, none found: front, cab, drawing
+- RS-077-013 (pictures): No picture of No. 260 as it ran in Yucatan was found
+- RS-077-014: Fuel: Trains calls the four engines wood-burners; Wikipedia says the fireboxes were changed from bunker oil. The oil use may date from the rebuilding for Disney, so both are kept.
+- RS-077-014: The engines were heavily rebuilt for Disney; their present look is not how they ran in Yucatán.
+- RS-077-014: The number of sister engines in Yucatán is not stated, so number_built is empty.
+- RS-077-014: searched, none found: front, cab, drawing
+- RS-077-014 (pictures): No picture of No. 251 as it ran in Yucatan was found
+- RS-077-015: Gauge and wheel arrangement are not stated on the pages opened. The newspaper mentions 'other two narrow-gauge locomotives' to be built, which hints at narrow gauge; not used.
+- RS-077-015: One note in Mirada Ferroviaria 33 prints 290 where its text prints 296; 296 is used.
+- RS-077-015: The Interoceanic Railway is where they worked after 1949-1950; the first owner is not named on the pages opened.
+- RS-077-015: searched, none found: front, cab, drawing
+- RS-077-015 (pictures): Two museum prints photographed and posted as own work were left out; the rights in the prints are not shown
+- RS-077-016: 'Vía ancha' is the term the same museum uses for 1.435 m.
+- RS-077-016: Tagged one-off because the source treats No. 903 as a single engine; no sister is mentioned.
+- RS-077-016: Porter No. 2 of the Ferrocarril Occidental (museum catalogue) left out: it was built for the US Army.
+- RS-077-016: Whether No. 903 survives is not stated.
+- RS-077-016: Mirada Ferroviaria calls No. 903 the fourth steam locomotive built in the country and names 40 (Aguascalientes, 1913), 295 and 296 before it.
+- RS-077-016: searched, none found: all views
+- RS-077-016 (pictures): Commons searched; no picture could be tied to this engine by number, name or caption
+- RS-077-017: Build year: EcuRed says 1842, the Santiago article 1843; both kept.
+- RS-077-017: Location: EcuRed (undated) says Havana Central Station; the 2018 article says Cristina station, used here.
+- RS-077-017: EcuRed also gives cylinders 11 x 18 in and driving wheels 4 1/2 ft, and says the diamond chimney is not original (design of 1856-1857): useful for the build notes, no row field.
+- RS-077-017: EcuRed page was a stored copy with no date.
+- RS-077-017: searched, none found: front, cab, drawing
+- RS-077-018: Weights, 5 ft gauge, tender capacity and tractive effort appear only on community sites, so they are leads, not facts.
+- RS-077-018: A US government ICC report on govinfo.gov could not be opened.
+- RS-077-018: Maker left blank: the opened library pages do not name it.
+- RS-077-018: searched, none found: front, cab, drawing
+- RS-077-019: The museum says No. 35 was Baldwin's first articulated locomotive; the claim is noted here only.
+- RS-077-019: The museum gives 37 in driving wheels and Baldwin numbers 24827, 24828, 24829 and 24949; no row field.
+- RS-077-019: The year of withdrawal is stated to be unknown; gauge not stated on the page.
+- RS-077-019: 'steam' rests on Baldwin 0-6-6-0 Mallet in a page about steam engines; the quote shows only 'locomotora articulada'.
+- RS-077-019: Cane haulage rests on a museum photo caption (engine believed to be No. 37).
+- RS-077-019: searched, none found: front, cab, drawing
+- RS-077-019 (pictures): Unknown author and a hobby page as the only source: DO NOT USE
+- RS-077-020: Build year differs by source; both kept.
+- RS-077-020: The Guardian says it was overhauled in 1924.
+- RS-077-020: Same National Trust article describes dock engine 'D' (Hunslet, 1914); too few facts for its own record.
+- RS-077-020: searched, none found: all views
+- RS-077-020 (pictures): Commons has Trinidad Government Railway No. 21 but nothing captioned No. 11
+- RS-077-021: Pages were stored copies with no date, on the trust's web host address.
+- RS-077-021: The trust notes that Picton is much wider than a British standard-gauge engine; its tanks and cab were badly corroded and were taken off.
+- RS-077-021: searched, none found: right side, cab, drawing
+- RS-077-021 (pictures): Missing parts mean the pictures do not show its working look
+- RS-077-022: Wheel arrangement left blank: Wikipedia's table came back as 0-6-2ST, while search listings describe Joan as an 0-6-2T.
+- RS-077-022: The present engine is not as built: it ran at Llanfair from 1977 with a rebuilt cab, and from 2011 with a new boiler and other changes.
+- RS-077-022: The 'steam' quote shows a boiler rather than the word steam.
+- RS-077-022: searched, none found: right side, cab, drawing
+- RS-077-023: dropped. Rests only on a Nasmyth Wilson drawing; no opened page shows that the engine was built.
+- RS-077-024: dropped. Rests only on a Nasmyth Wilson drawing; no opened page shows that the engine was built.
+- RS-077-025: dropped. Rests only on a Nasmyth Wilson drawing; no opened page shows that the engine was built.
+- RS-077-026: The railway that ordered them is not named in the opened sources, so railroad is blank (International Railways of Central America is likely).
+- RS-077-026: The size of the class was not found.
+- RS-077-026: Filing under Guatemala as first country is probable, not proved: the first buyer is not named. No. 205 (1948) is not claimed as a sister.
+- RS-077-026: searched, none found: cab, drawing
+- RS-077-027: La Nación calls it the first locomotive imported to Costa Rica; the country had railways well before 1898, so that claim was not used as a fact.
+- RS-077-027: La Nación says two complete examples of the model exist, one of them in Louisiana.
+- RS-077-027: Wheel arrangement, weight and gauge are not in either source.
+- RS-077-027: Gandoca (No. 14, attributed to Baldwin, about 1885) stands beside it; its year and maker are uncertain, so it has no record.
+- RS-077-027: searched, none found: front, cab, drawing
+- RS-077-028: Wikipedia calls them tender engines; the paper quoting the Barbados Museum journal says tank engines, which is used.
+- RS-077-028: Wheelbase 18 ft 8 in is given in the paper; it is not a length, so length is blank.
+- RS-077-028: Build date not found; the railway opened in 1883 (Science Museum Group).
+- RS-077-028: Avonside, Bagnall (two 0-6-0 tanks, 1891) and Baldwin 2-8-2T engines of this line rest mainly on Wikipedia and have no record.
+- RS-077-028: searched, none found: front, cab, drawing
+- RS-077-028 (pictures): Date range 1877-1937 and unknown photographer: DO NOT USE
+- RS-077-029: The article does not name the first buyer; the mill given is the one it says the engine belonged to, under its post-1959 name. Cuba is taken as the first country on that basis.
+- RS-077-029: Checker: an enthusiast builders list (guide only, not cited as fact) shows Baldwin 14436 new to Central Hormiguero, which supports Cuba as first country; that list gives 3 ft gauge against 30 in in the article.
+- RS-077-029: searched, none found: all views
+- RS-077-029 (pictures): Commons files for Cuba (146 titles) name neither this number nor its nickname; many are untitled museum views that were not opened one by one
+- RS-077-030: dropped. Not confirmed as first built for Cuba: no source names the first buyer of Baldwin 61888.
+- RS-077-031: dropped. Not confirmed as first built for Cuba: no source names the first buyer; other lists give 1925 and an earlier owner.
+- RS-077-032: The article does not name the first buyer; the mill given is the one it says the engine belonged to, under its post-1959 name. Cuba is taken as the first country on that basis.
+- RS-077-032: The article calls it the oldest engine still working in Cuba ('la más vieja de Cuba en labores'); noted here only.
+- RS-077-032: Prensa Latina (December 17, 2025) also reports 1112 as an 1878 Baldwin in the same park.
+- RS-077-032: Fireless engines 1130 (Orenstein & Koppel, 1914) and 1131 (Baldwin, 1916) of the Espartaco mill appear in the same article and could make later records.
+- RS-077-032: Checker: enthusiast lists (guide only, not cited as fact) give Baldwin 4502, new to F. F. Ibanez in Cuba, which supports Cuba as first country.
+- RS-077-032: searched, none found: all views
+- RS-077-032 (pictures): Commons files for Cuba (146 titles) name neither this number nor its nickname; many are untitled museum views that were not opened one by one

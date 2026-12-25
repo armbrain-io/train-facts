@@ -1,0 +1,57 @@
+id,field,old value,new value,reason
+RS-078-001,first_built,2012 (prototypes in production),,"Nov 2011 article says 2,000 cars of 150 t already ran on the EFC, so 2012 AMAX Mine prototypes are not the first GDU"
+RS-078-001,summary,"The GDU is a broad-gauge ore gondola for the Carajás Railway, with prototypes by AmstedMaxion in 2012. It weighs 22 t empty, may gross 150 t, and measures 9.80 m between couplers.","The GDU is a broad-gauge iron-ore gondola on the Carajás Railway; AmstedMaxion was making prototypes of its own GDU model in 2012. It weighs 22 t empty, may gross 150 t, and measures 9.80 m between couplers.",first-built claim removed
+RS-078-001,capacity (quote),GDU: 129 t,GDU - 129 t,slide uses a hyphen
+RS-078-002,summary,"The GDT is the lighter companion to the GDU in the Carajás ore trains, with 10,594 in circulation in 2019. It weighs 20 t empty with a maximum gross of 130 t on 1.60 m gauge.","The GDT is an iron-ore gondola of the Carajás Railway, with 10,594 in circulation in 2019. It weighs 20 t empty with a maximum gross of 130 t on 1.60 m gauge.","""companion"" to GDU not sourced"
+RS-078-003,capacity (quote),HTT: 102 t,HTT - 102 t,slide uses a hyphen
+RS-078-003,tags,covered-van,,not supported; it is a hopper
+RS-078-003,tags,,numerous,168 bought by one railway
+RS-078-003,railroad (fact added),,Transnordestina,railroad value lacked a quote for Transnordestina
+RS-078-003,number_built,"VLI order: 168 (2023); Transnordestina: 100 delivered, 433 more announced (August 2026)","VLI order: 168 (ordered 2023); Transnordestina: 100 delivered, 433 more announced (August 2026)",clearer: 2023 is the order year
+RS-078-003,number_built (fact value),VLI order: 168 (2023),VLI order: 168 (ordered 2023),clearer
+RS-078-004,capacity (quote),FTT: 88 t,FTT - 88 t,slide uses a hyphen
+RS-078-004,what_it_pulled (quote),Celulose,complexa operação logística para o transporte da celulose,quote from the article on this order instead of a slide heading
+RS-078-005,first_built (quote),20/09/2012 - Randon desenvolve vagão sider para o transporte de cimento,O protótipo ficará por três meses em teste na malha ferroviária do sudeste do País.,old quote joined date and headline; article dated 20/09/2012
+RS-078-005,what_it_pulled (fact added),,bagged cement,"""bagged"" lacked a quote"
+RS-078-005,summary,Randon developed this curtain-sided wagon for MRS to carry pallets of cement. A prototype was due for three months of tests in southeast Brazil in 2012.,Randon developed this sider wagon for MRS to carry pallets of bagged cement. In September 2012 a prototype was due for three months of tests in southeast Brazil.,tighter to source
+RS-078-006,railroad,"Arauco (own branch line, EF-A35)","Arauco (EF-A35 branch, under construction in 2026)",article: branch is still being built
+RS-078-006,railroad (fact value),"Arauco (own branch line, EF-A35)","Arauco (EF-A35 branch, under construction in 2026)",same
+RS-078-006,number_built (fact value),721 ordered; first 40 delivered by August 2026,721 ordered,quote covers the order only
+RS-078-006,number_built (fact added),,first 40 delivered by August 2026,second half of the value lacked its quote
+RS-078-006,price_new,R$ 770 million for the 721-wagon contract (2026),R$ 770 million (estimated) for the 721-wagon contract (2026),article says estimated
+RS-078-006,price_new (fact value),R$ 770 million for the 721-wagon contract (2026),R$ 770 million (estimated) for the 721-wagon contract (2026),article says estimated
+RS-078-006,tags,numerous,,only 40 delivered at the source date
+RS-078-006,summary,"Randon's Sider FLT for Arauco's pulp mill project is 23 m long, 3.3 m wide and 4.28 m high, and carries 98 t of pulp. The contract covers 721 wagons for R$ 770 million, and the first 40 were delivered by August 2026.","Randon's Sider FLT for Arauco's pulp mill project is 23 m long, 3.3 m wide and 4.28 m high, and carries 98 t net. The contract covers 721 wagons for an estimated R$ 770 million, and the first 40 were delivered by August 2026.",order and estimate made clear
+RS-078-007,summary,Randon sold 74 curtain-sided sider wagons to MRS in 2019. Each can carry up to 88 t of net load.,"Randon sold 74 sider wagons to MRS, as reported in December 2019. Each can carry up to 88 t of net load.","""curtain-sided"" not in source"
+RS-078-008,other_names,PRT,,no opened page cited; a 2025 slide uses PCT for another container wagon
+RS-078-008,tags,flat,,not stated by the source
+RS-078-008,summary,"Brado bought 74 of these container wagons from Greenbrier Maxion for R$30m in 2019. Each stacks two 40-foot containers, and the report calls them Brazil's first double stack wagons.","Brado bought 74 of these container wagons from Greenbrier Maxion for R$30m, as reported in 2019. Each can stack two 40-foot containers, and the report calls them ""Brazil's first double stack train wagons"".",claim put in quotation marks
+RS-078-009,tags,covered-van,,source does not say it is closed
+RS-078-011,number_built,208 (VLI order),"208 ordered (VLI, January 2014)",source reports an order
+RS-078-011,number_built (fact value),208 (VLI order),"208 ordered (VLI, January 2014)",source reports an order
+RS-078-011,summary,VLI ordered 208 of these grain hoppers from Amsted Maxion for the North-South Railway. Each carries 98 tonnes.,"VLI ordered 208 of these grain hoppers from Amsted Maxion for the North-South Railway, as reported in January 2014. Each was to carry 98 tonnes.",source reports an order
+RS-078-012,source_link (all facts),https://railmarket.com/news/freight-rail/6010-freight-wagons-fall-5-meters-from-munich-bridge-onto-street-during-shunting-one-dead,https://railmarket.com/news/freight-rail/6010-brazil-inpasa-group-doubles-ethanol-transport-capacity-with-the-multimodal-rail-project,"article's own address, opened and quotes confirmed"
+RS-078-012,railroad,,Rumo,stated in the same article
+RS-078-012,railroad (fact added),,Rumo,stated in the same article
+RS-078-012,summary,"Greenbrier Maxion made 50 of these wagons for the Inpasa group's ethanol traffic, reported in 2023. Each holds 105,000 liters.","Greenbrier Maxion made these wagons for the Inpasa group's ethanol traffic, and a 2023 report gives a purchase of 50, to be operated by Rumo. Each holds 105,000 liters.",Rumo added
+RS-078-013,summary,"The FCCA planned in 2005 to upgrade around 200 flatcars to carry mineral concentrates in containers down from the Andes. Each 15-ton flatcar takes three 25-ton containers, for 90 tons gross.","In 2005 the FCCA planned to upgrade around 200 flatcars to move mineral concentrates down the mountain in containers. The plan put three 25-ton containers on each 15-ton flatcar, for 90 tons gross.",made plain that it is a plan
+RS-078-014,price_new,,"reputedly USD 10 thousand each (conversion, 2004)",literal quote confirmed on the page
+RS-078-014,price_new (fact added),,"reputedly USD 10 thousand each (conversion, 2004)",literal quote confirmed on the page
+RS-078-014,what_it_pulled (quote),"Cemento Andino SA, one of Peru's largest cement manufacturers",cope with the rising cement traffic,old quote named a customer only
+RS-078-017,first_built,"2016 (first contract, supplied 2016)",2016 (supplied 2016),Maker says it has worked with Cuba since 2010; 'first contract' not stated
+RS-078-018,first_built,"2016 (first contract, supplied 2016)",2016 (supplied 2016),Maker says it has worked with Cuba since 2010; 'first contract' not stated
+RS-078-019,first_built,"2016 (first contract, supplied 2016)",2016 (supplied 2016),Maker says it has worked with Cuba since 2010; 'first contract' not stated
+RS-078-020,first_built (quote),llegaron a Uruguay los dos primeros prototipos de los vagones del nuevo tren de carga,El pasado 25 de mayo llegaron a Uruguay los dos primeros prototipos de los vagones,Quote now carries the date
+RS-078-020,tags,bogie,,"Page gives four axles, does not say bogie"
+RS-078-020,tags,covered-van,,No source calls it a van; it is loaded through a top cover
+RS-078-020,summary,"PorTren's 120 pulp wagons carry pulp from the UPM mill to the port of Montevideo; the first two reached Uruguay in 2022. Each is 17 metres long, carries 64 tonnes and is loaded through an electrically opened top.","PorTren's 120 pulp wagons were ordered for Uruguay's Ferrocarril Central project; the first two prototypes arrived in May 2022 and the last wagons by October 2023. Each is 17 metres long, has four axles, carries 64 tonnes and is loaded and unloaded through its top cover.",Restates filled facts only
+RS-078-021,summary,"ANCAP, Uruguay's state fuel company, bought 22 fuel tank wagons from Brazil for 3,750,000 dollars, announced in February 2014. Each holds 51 cubic metres, against 30 for the older units, and can be loaded from above or below.","ANCAP bought 22 fuel tank wagons from Brazil for 3,750,000 dollars, reported in February 2014, to run over AFE, the Uruguayan railway. Each holds 51 cubic metres.","Removed details with no fact entry (older units, dual loading, state company)"
+RS-078-022,country (quote),Con el objetivo de transportar concentrado de cobre por vías férreas existentes desde el Proyecto Sierra Gorda,"el Ferrocarril Antofagasta Bolivia (FCAB), adquirió nuevos carros",Old quote named no Chilean railway or town
+RS-078-022,summary,"The Antofagasta and Bolivia Railway (FCAB) bought 12 gondola cars, reported in January 2014, to carry copper concentrate from the Sierra Gorda mine. Each carries 51 tonnes in a steel box closed by a glass-fibre lid.","The Antofagasta and Bolivia Railway (FCAB) bought 12 gondola cars, reported in January 2014, to carry copper concentrate from the Sierra Gorda mine in Chile. Each carries 51 tonnes.",Removed body details with no fact entry
+RS-078-024,name,"Belgrano Cargas grain hopper (CMEC order, 2025)","Belgrano Cargas grain hopper (CMEC, 2025)","Order came from a 2023 tender, so 'order, 2025' was wrong"
+RS-078-024,first_built,By 2025 (first 90 landed July 2025),By 2025 (first 90 began landing July 2025),Page says unloading began the day before
+RS-078-024,number_built,180 ordered; first 90 landed July 2025,180 ordered; first 90 began landing July 2025,Page says unloading began the day before
+RS-078-024,summary,"Belgrano Cargas bought 180 narrow-gauge grain hoppers through the Chinese firm CMEC, and the first 90 were landed at Buenos Aires in July 2025. The government gives a load of 55 net tonnes each, while a farm news site says up to 65 tonnes.","Belgrano Cargas bought 180 narrow-gauge grain hoppers through the Chinese firm CMEC, and the first 90 began landing at Buenos Aires in July 2025. The government gives a load of 55 net tonnes each, while a farm news site says up to 65 tonnes.",Page says unloading began the day before
+RS-078-026,record,"Mexico North-Western box car, lot 5203",,Known only from a Pullman Library drawing list; no opened source shows the cars were built
+RS-078-027,record,"Mexico North-Western stock car, lot 5204",,Known only from a Pullman Library drawing list; no opened source shows the cars were built
+RS-078-028,record,"National Railways of Mexico steel-sheathed box car, lot 5453",,Known only from a Pullman Library drawing list; no opened source shows the cars were built
