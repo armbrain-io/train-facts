@@ -1,0 +1,183 @@
+id,field,old value,new value,reason
+RS-074-002,fact.known_faults.value,flat tyres; many tyres needed,flat tyres,quoted sentence covers only flat tyres; second fact added
+RS-074-002,fact.known_faults,,up to 20 tyres needed per car,added: tyre count is on the page
+RS-074-002,row.known_faults,flat tyres; many tyres needed,flat tyres; up to 20 tyres needed per car,matched to quotes
+RS-074-003,fact.survivors_today,,"Picasso railcars kept up by the CFTVA heritage railway, checked 2026-12-25 (not a full count)",added: supports tag preserved
+RS-074-003,row.survivors_today,,"Picasso railcars kept up by the CFTVA heritage railway, checked 2026-12-25 (not a full count)",now sourced
+RS-074-003,row.summary,"The X 3800 was a French diesel railcar of which 251 were built between 1950 and 1961 by several makers. It was 21.85 m long, weighed 31.5 t and could reach 120 km/h.","The X 3800 Picasso was a French diesel railcar of which 251 were built between 1950 and 1961 by several makers. It was 21.85 m long, weighed 31.5 t and could reach 120 km/h, while sources differ on its engine power (335 to 360 hp).",mentions disagreement
+RS-074-004,fact.first_built,,1957 (series),added: series build years on the page
+RS-074-004,fact.last_built,,1962,added: series build years on the page
+RS-074-004,row.first_built,by 1958 (X 2830 entered service 3 December 1958),1957 (X 2830 entered service 3 December 1958),page gives 1957 to 1962
+RS-074-004,row.last_built,,1962,page gives 1957 to 1962
+RS-074-004,fact.first_built.value,by 1958 (X 2830 entered service 3 December 1958),X 2830 entered service 3 December 1958,now an example only
+RS-074-004,fact.designer,,"SNCF railcar design division, led by Charles Tourneur",added: designer named on the page
+RS-074-004,row.designer,,"SNCF railcar design division, led by Charles Tourneur",on the page
+RS-074-004,row.summary,"The X 2800 was a French single railcar type of 119 machines, built first by Decauville and then by Renault. The recorded example, X 2830, is 27.73 m long with an 825 hp engine and entered service in December 1958.","The X 2800 was a French single railcar type of 119 machines built from 1957 to 1962, the first 16 by Decauville and the rest by Renault. The recorded example, X 2830, is 27.73 m long with an 825 hp engine and entered service in December 1958.",summary matched to facts
+RS-074-005,fact.survivors_today.value,3 power cars preserved (source page read as stored 2026-11-30),"3 power cars, a cab end and one complete set preserved (source page read as stored 2026-11-30)",page also lists a cab end and a complete set
+RS-074-005,fact.survivors_today.exact_quote,3 Powercars of the TGV Sud-Est sets are preserved,3 Powercars of the TGV Sud-Est sets are preserved along with a cab end and one complete set,page also lists a cab end and a complete set
+RS-074-005,row.survivors_today,3 power cars preserved (source page read as stored 2026-11-30),"3 power cars, a cab end and one complete set preserved (source page read as stored 2026-11-30)",page also lists a cab end and a complete set
+RS-074-005,fact.top_speed,,service: originally 260 km/h (data box),added: page contradicts itself
+RS-074-005,row.top_speed,service: 270 km/h as built; service: 300 km/h after upgrade (most sets),service: 270 km/h as built (text) or 260 km/h (data box); service: 300 km/h after upgrade (most sets),page contradicts itself
+RS-074-005,row.summary,"The TGV Sud-Est was a French high-speed electric train of 111 sets built between 1978 and 1988, each 200 m long. It first ran at 270 km/h, most sets were raised to 300 km/h, and the last left service in December 2019.","The TGV Sud-Est was a French high-speed electric train of 111 sets built between 1978 and 1988, each 200 m long. Its page gives its first speed as both 270 and 260 km/h and its power as both 6,450 and 6,800 kW; most sets were raised to 300 km/h, and all had left service in December 2019.",mentions disagreements
+RS-074-006,fact.first_built.exact_quote,"in 1936, an articulated and traction-distributed train","in 1936, an articulated and traction-distributed train with three cars on four bogies",fuller quote
+RS-074-006,fact.kind.exact_quote,"in 1936, an articulated and traction-distributed train",is an Italian electric multiple unit (EMU) introduced in 1936.,quote shows the kind
+RS-074-006,fact.country.exact_quote,The ETR 200 entered service in 1937 on the Bologna-Rome-Naples line.,is an Italian electric multiple unit (EMU) introduced in 1936.,quote shows the country
+RS-074-006,fact.survivors_today,,ETR 232 is the former ETR 212,added: identity of preserved set
+RS-074-006,fact.top_speed,,record run by ETR 212 on 20 July 1939,added: date and set of the record
+RS-074-007,fact.maker.value,Società Italiana Ernesto Breda,"Breda, Sesto San Giovanni",owning society preferred; Italian company name is not in the data box
+RS-074-007,fact.maker.source_link,https://en.wikipedia.org/wiki/FS_Class_ETR_300,https://www.fondazionefs.it/content/dam/fondazionefs/it/news/documenti/2016/08/2016_08_18_cs_Fondazione_Settebello.pdf,owning society preferred; Italian company name is not in the data box
+RS-074-007,fact.maker.source_type,Wikipedia,owning society,owning society preferred; Italian company name is not in the data box
+RS-074-007,fact.maker.exact_quote,Società Italiana Ernesto Breda,Costruito dalla Breda di Sesto San Giovanni,owning society preferred; Italian company name is not in the data box
+RS-074-007,fact.maker.english_translation,,Built by Breda of Sesto San Giovanni,owning society preferred; Italian company name is not in the data box
+RS-074-007,row.maker,Società Italiana Ernesto Breda,"Breda, Sesto San Giovanni",matched to owning society
+RS-074-007,fact.capacity,,sets of seven cars,added: car count needed a quote
+RS-074-007,fact.survivors_today.exact_quote,"Nos. 301 and 303 were abandoned and scrapped in 1998, under safety protocols, due to the presence of asbestos","due to the presence of asbestos, leaving only number ETR 302 surviving, and used for occasional display or private hire.",quote names the survivor
+RS-074-007,row.summary,"The ETR 300 Settebello was an Italian seven-car first-class electric train, with three sets built by Breda from 1952. It ran between Milan and Rome from March 1953 and left regular service in 1988, and one set survives.","The ETR 300 Settebello was an Italian seven-car first-class electric train, with three sets built by Breda from 1952; sources give its top speed as 180 or 200 km/h. It ran between Milan and Rome from March 1953 and left regular service in 1988, and one set survives.",mentions disagreement
+RS-074-008,fact.known_faults,,2004: shortage of tilting controls,added: year and cause
+RS-074-008,row.known_faults,tilting mechanism switched off in 2004,tilting mechanism switched off in 2004 after a shortage of tilting controls,cause is on the page
+RS-074-009,fact.power.exact_quote,394 kW,394,wording corrected to the page
+RS-074-009,fact.first_built,,No. 1001 rebuilt 1952-1953,added: rebuild date needed a quote
+RS-074-009,fact.first_built.value,"1935 (No. 1001 built 1935-1936, rebuilt 1952-1953)",1935 (No. 1001 built 1935-1936),rebuild moved to its own fact
+RS-074-011,fact.number_built,,30 numbered RABe 521.001 to 521.030,added: second half of the row value needed a fact
+RS-074-011,fact.fuel_or_current.exact_quote,"15 kV, 16.7 Hz","15 kV 16,7 Hz",wording corrected to the page
+RS-074-011,fact.pulling_force.value,maximum 200 kN; continuous 90 kN at 80 km/h,maximum 200 kN,value held two figures
+RS-074-011,fact.capacity.exact_quote,"assises : 180, debout : 200.","assises : 180, debout : 200",wording corrected to the page
+RS-074-012,fact.railroad.exact_quote,Nederlandse Spoorwegen (NS),Nederlandsche Spoorwegen (NS),wording corrected to the page
+RS-074-012,fact.first_built,,museum set No. 386 dated 1962,added: year of the museum set needed a quote
+RS-074-013,fact.name.exact_quote,Its unusual blue colour and winged decoration on the nose earned this series the nickname of 'Blue Angel'.,Its unusual blue colour and winged decoration on the nose earned this series the nickname of ‘Blue Angel’.,wording corrected to the page
+RS-074-014,fact.railroad,,ran between Brussels and Antwerp,added: summary route needed a quote
+RS-074-014,fact.survivors_today,,leading car displayed at Train World,added: second half of the row value needed a quote
+RS-074-015,fact.name,,nickname Pato (duck),added: summary nickname needed a quote
+RS-074-016,fact.name,,CP 0300 and 9300 series,added: series numbers needed a quote
+RS-074-016,fact.number_built.value,35 railcars: 25 broad gauge (with 12 trailers) and 10 narrow gauge (with 8 trailers),25 broad gauge railcars and 12 trailers,fact quote covers broad gauge only
+RS-074-016,fact.number_built,,35 railcars in all,added: total needed a quote
+RS-074-005,survivors_today,"3 power cars, a cab end and one complete set preserved",,two readings of the source page conflicted; removed
+RS-074-017,known_faults,"the track, not the cars, failed in the first trials above 100 km/h",,"the quote is about the track, not a fault of the cars, and gives no 1901 date"
+RS-074-017,top_speed,,"test: 201 km/h, Siemens car, October 6, 1903 (Siemens history paper)",sources disagree on this run; both kept
+RS-074-017,weight.value,96 t (Siemens car),96 t,date and wording check
+RS-074-017,summary,"Two electric test cars, one equipped by Siemens and one by AEG, ran on three-phase current between Marienfelde and Zossen from 1901. In 1903 they reached 206 km/h and 210 km/h.","Two electric test cars, one equipped by Siemens and one by AEG, ran on three-phase current between Marienfelde and Zossen from 1901. In 1903 the Siemens car reached 206 km/h (201 km/h in a Siemens paper) and the AEG car 210 km/h; sources also differ on the power.",summary matched to facts / names disagreement
+RS-074-017,row.weight,96 t (Siemens car),96 t,row matched to facts
+RS-074-017,row.known_faults,"the track, not the cars, failed in the first trials above 100 km/h",,row matched to facts
+RS-074-017,row.top_speed,"record: 206 km/h, Siemens car; record: 210 km/h, AEG car","record: 206 km/h, Siemens car; record: 210 km/h, AEG car; test: 201 km/h, Siemens car, October 6, 1903 (Siemens history paper)",row matched to facts
+RS-074-018,kind.source_link,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=de,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,country.source_link,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,railroad.source_link,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,maker.source_link,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=de,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,number_built.source_link,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,track_gauge.source_link,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=de,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,fuel_or_current.source_link,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,what_it_pulled.source_link,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,?lang=de copy gave an error; same object page opened as ?lang=en
+RS-074-018,summary,"The Prussian State Railways ordered these battery-powered units between 1907 and 1914, mainly for branch lines. One unit survives with the Polish society PSMK.","The Prussian State Railways ordered these battery-powered units between 1907 and 1914, mainly for branch lines; one source counts 178 units and another 168. One unit survives with the Polish society PSMK.",summary matched to facts / names disagreement
+RS-074-019,name.source_link,https://sachsen.museum-digital.de/pdf/object/12785.pdf?lang=de,https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877-1,old source page would not open (502)
+RS-074-019,name.exact_quote,Fliegender Hamburger,Fliegender Hamburger – VT 877,old source page would not open (502)
+RS-074-019,name.english_translation,Flying Hamburger,Flying Hamburger – VT 877,old source page would not open (502)
+RS-074-019,kind.source_link,https://sachsen.museum-digital.de/pdf/object/12785.pdf?lang=de,https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877-1,old source page would not open (502)
+RS-074-019,kind.exact_quote,sechsachsiger dieselelektrischer Doppeltriebwagen,"The two-coach railcar Fliegender Hamburger, delivered by the WUMAG company in Görlitz in 1932",old source page would not open (502)
+RS-074-019,kind.english_translation,six-axle diesel-electric double railcar,,old source page would not open (502)
+RS-074-019,track_gauge.source_link,https://sachsen.museum-digital.de/pdf/object/12785.pdf?lang=de,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,old source page would not open (502)
+RS-074-019,track_gauge.source_type,museum,Wikipedia,old source page would not open (502)
+RS-074-019,track_gauge.exact_quote,1435 mm,"1,435 mm (4 ft 8+1⁄2 in)",old source page would not open (502)
+RS-074-020,known_faults.exact_quote,the dangers of using an open propeller in crowded railway stations.,the dangers of using an open propeller in crowded railway stations,full stop is not on the page
+RS-074-020,top_speed.year,,1931,date added from page
+RS-074-020,summary,"Franz Kruckenberg's propeller-driven railcar set a rail record of 230.2 km/h. Only one was made, and it was taken apart in 1939.","Franz Kruckenberg's propeller-driven railcar, dated 1929 or 1930 by different sources, set a rail speed record of 230.2 km/h in 1931. Only one was made, and it was taken apart in 1939.",summary matched to facts / names disagreement
+RS-074-021,maker.value,Austro-Daimler (first car); Fablok (five cars),"Fablok, Chrzanów (five cars)",cell quoted covers Fablok only
+RS-074-021,maker,,Austro-Daimler (first car),better source than Wikipedia
+RS-074-021,first_built.value,1933 (Austro-Daimler car),1933 (Austro-Daimler car brought to Poland),cut quote replaced; the source gives the year it was brought to Poland
+RS-074-021,first_built.source_link,https://en.wikipedia.org/wiki/Luxtorpeda,https://dzieje.pl/node/166877,cut quote replaced; the source gives the year it was brought to Poland
+RS-074-021,first_built.source_type,Wikipedia,news agency history site,cut quote replaced; the source gives the year it was brought to Poland
+RS-074-021,first_built.exact_quote,"In April 1933, Austrian company","Wszystko zaczęło się od wagonu spalinowego marki Austro-Daimler-Puch, sprowadzonego z Austrii w 1933 roku.",cut quote replaced; the source gives the year it was brought to Poland
+RS-074-021,first_built.english_translation,,It all began with an Austro-Daimler-Puch railcar brought from Austria in 1933.,cut quote replaced; the source gives the year it was brought to Poland
+RS-074-021,number_built.source_link,https://en.wikipedia.org/wiki/Luxtorpeda,https://dzieje.pl/node/166877,better source than Wikipedia
+RS-074-021,number_built.source_type,Wikipedia,news agency history site,better source than Wikipedia
+RS-074-021,number_built.value,6: 1 by Austro-Daimler and 5 by Fablok,5 by Fablok,better source than Wikipedia
+RS-074-021,number_built.exact_quote,In 1936 Fablok built five Polish Luxtorpedas under his guidance.,"zbudowano w pierwszej polskiej fabryce lokomotyw Fablok pięć podobnych, ale ulepszonych pojazdów",better source than Wikipedia
+RS-074-021,number_built.english_translation,,"five similar but improved vehicles were built at the first Polish locomotive works, Fablok",better source than Wikipedia
+RS-074-021,number_built,,1 by Austro-Daimler,cell shows both counts
+RS-074-021,weight,,"21 t (Fablok, from a 1936 magazine)",second source
+RS-074-021,power.source_link,https://en.wikipedia.org/wiki/Luxtorpeda,https://dzieje.pl/node/166877,better source than Wikipedia
+RS-074-021,power.source_type,Wikipedia,news agency history site,better source than Wikipedia
+RS-074-021,power.exact_quote,"125 PS (92 kW; 123 hp) @ 1,350 rpm ea.",zaopatrzony w dwa silniki wysokoprężne MAN o mocy 125 KM każdy,better source than Wikipedia
+RS-074-021,power.english_translation,,fitted with two MAN diesel engines of 125 hp each,better source than Wikipedia
+RS-074-021,fuel_or_current.value,petrol (first car); diesel (Fablok cars),diesel (Fablok cars),quote covers only the Polish cars
+RS-074-021,fuel_or_current,,petrol (Austro-Daimler car),quote for the first car
+RS-074-021,retired.value,last car in Poland (90081) scrapped around 1954,last two cars scrapped around 1954,"better source than Wikipedia; it says two cars, not one"
+RS-074-021,retired.source_link,https://en.wikipedia.org/wiki/Luxtorpeda,https://dzieje.pl/node/166877,"better source than Wikipedia; it says two cars, not one"
+RS-074-021,retired.source_type,Wikipedia,news agency history site,"better source than Wikipedia; it says two cars, not one"
+RS-074-021,retired.exact_quote,It was scrapped around 1954.,Były one bardzo zniszczone i ok. 1954 r. zostały zezłomowane.,"better source than Wikipedia; it says two cars, not one"
+RS-074-021,retired.english_translation,,They were badly damaged and were scrapped around 1954.,"better source than Wikipedia; it says two cars, not one"
+RS-074-021,tags,express,,no source text supports it
+RS-074-021,summary,The Luxtorpeda was a light streamlined railcar based in Kraków that ran to Zakopane and other resorts. Austro-Daimler built the first car and Fablok built five more in 1936.,"The Luxtorpeda was a light railcar based in Kraków that ran to Zakopane and other resorts. An Austro-Daimler car came from Austria in 1933, and Fablok built five more with diesel engines in 1936.",summary matched to facts / names disagreement
+RS-074-021,row.number_built,6: 1 by Austro-Daimler and 5 by Fablok,5 by Fablok; 1 by Austro-Daimler,row matched to facts
+RS-074-021,row.weight,19.6 t (Austro-Daimler); 22 t (Fablok),"19.6 t (Austro-Daimler); 22 t (Fablok); 21 t (Fablok, from a 1936 magazine)",row matched to facts
+RS-074-021,row.maker,Austro-Daimler (first car); Fablok (five cars),"Fablok, Chrzanów (five cars); Austro-Daimler (first car)",row matched to facts
+RS-074-021,row.first_built,1933 (Austro-Daimler car),1933 (Austro-Daimler car brought to Poland),row matched to facts
+RS-074-021,row.retired,last car in Poland (90081) scrapped around 1954,last two cars scrapped around 1954,row matched to facts
+RS-074-021,row.fuel_or_current,petrol (first car); diesel (Fablok cars),diesel (Fablok cars); petrol (Austro-Daimler car),row matched to facts
+RS-074-022,what_it_pulled.value,"fast passenger service Budapest-Vienna, 2 h 50 min",fast passenger service Budapest-Vienna,"the 2 h 50 min was a journalist's estimate, not a timetable"
+RS-074-022,what_it_pulled.source_link,https://telex.hu/eszkombajn/2023/08/26/sinbusz-ganz-mavag-arpad-vonat,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=16,"the 2 h 50 min was a journalist's estimate, not a timetable"
+RS-074-022,what_it_pulled.source_type,news article,museum book,"the 2 h 50 min was a journalist's estimate, not a timetable"
+RS-074-022,what_it_pulled.exact_quote,a Budapest–Bécs távot 2 óra 50 perc alatt teheti meg az Árpád,MÁV has bought the two railcars and made them run on the line Budapest-Vienna.,"the 2 h 50 min was a journalist's estimate, not a timetable"
+RS-074-022,what_it_pulled.english_translation,the Árpád can cover the Budapest–Vienna distance in 2 hours 50 minutes,,"the 2 h 50 min was a journalist's estimate, not a timetable"
+RS-074-022,row.what_it_pulled,"fast passenger service Budapest-Vienna, 2 h 50 min",fast passenger service Budapest-Vienna,row matched to facts
+RS-074-023,top_speed.value,maximum: 130 km/h,service: up to 130 km/h on the Prague-Bratislava express run,the page gives this as the top speed of the scheduled run
+RS-074-023,what_it_pulled.value,express service between Prague and Bratislava,ran between Prague and Bratislava,word express has its own quote below
+RS-074-023,what_it_pulled,,express service,supports express
+RS-074-023,row.what_it_pulled,express service between Prague and Bratislava,ran between Prague and Bratislava; express service,row matched to facts
+RS-074-023,row.top_speed,"maximum: 130 km/h; record: 148 km/h on May 13, 1936","service: up to 130 km/h on the Prague-Bratislava express run; record: 148 km/h on May 13, 1936",row matched to facts
+RS-074-026,name.exact_quote,der von der Deutschen Bundesbahn konzipierten Dieseltriebzug VT 11.5,der von der Deutschen Bundesbahn konzipierte Dieseltriebzug VT 11.5,quote was not literal
+RS-074-026,weight,,214 t in service (Wikipedia data box),page gives two weights; both kept
+RS-074-026,summary,"These diesel trains entered Trans Europ Express service in 1957 with first class only. They later ran InterCity services, and one trainset is preserved.","These diesel trains entered Trans Europ Express service in 1957 with first class only, and later ran InterCity services. One trainset is preserved; the main source gives two weights, 230 t and 214 t.",summary matched to facts / names disagreement
+RS-074-026,row.weight,230 t (seven-unit train),230 t (seven-unit train); 214 t in service (Wikipedia data box),row matched to facts
+RS-074-027,summary,"Pafawag of Wrocław made 1,452 of these three-car electric trains up to 1993. A Polish study of 2010 called it the most numerous type in regional service.","Pafawag of Wrocław made 1,452 of these three-car electric trains up to 1993; sources differ slightly on the start year, weight and power. A Polish study of 2010 called it the most numerous type in regional service.",summary matched to facts / names disagreement
+RS-074-028,number_built.source_link,https://en.wikipedia.org/wiki/VR_Class_Sm3,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,better source than Wikipedia
+RS-074-028,number_built.source_type,Wikipedia,trade journal,better source than Wikipedia
+RS-074-028,number_built.exact_quote,18 six-carriage units,Ostatecznie zakupiono 18 zespołów Pendolino,better source than Wikipedia
+RS-074-028,number_built.english_translation,,In the end 18 Pendolino sets were bought,better source than Wikipedia
+RS-074-028,track_gauge.source_link,https://en.wikipedia.org/wiki/VR_Class_Sm3,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,better source than Wikipedia
+RS-074-028,track_gauge.source_type,Wikipedia,trade journal,better source than Wikipedia
+RS-074-028,track_gauge.exact_quote,"1,524 mm (5 ft)",1524 mm,better source than Wikipedia
+RS-074-028,length.source_link,https://en.wikipedia.org/wiki/VR_Class_Sm3,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,better source than Wikipedia
+RS-074-028,length.source_type,Wikipedia,trade journal,better source than Wikipedia
+RS-074-028,length.exact_quote,158.90 m (521 ft 4 in),158 900 mm,better source than Wikipedia
+RS-074-028,weight.source_link,https://en.wikipedia.org/wiki/VR_Class_Sm3,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,better source than Wikipedia
+RS-074-028,weight.source_type,Wikipedia,trade journal,better source than Wikipedia
+RS-074-028,weight.exact_quote,328 t (323 long tons; 362 short tons),328 t,better source than Wikipedia
+RS-074-028,power.source_link,https://en.wikipedia.org/wiki/VR_Class_Sm3,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,better source than Wikipedia
+RS-074-028,power.source_type,Wikipedia,trade journal,better source than Wikipedia
+RS-074-028,power.exact_quote,"4,000 kW (5,400 hp)",4000 kW,better source than Wikipedia
+RS-074-028,top_speed.value,maximum: 220 km/h,service: 220 km/h,better source than Wikipedia
+RS-074-028,top_speed.source_link,https://en.wikipedia.org/wiki/VR_Class_Sm3,https://vr.fi/en/trains/pendolino,better source than Wikipedia
+RS-074-028,top_speed.source_type,Wikipedia,operator,better source than Wikipedia
+RS-074-028,top_speed.exact_quote,220 km/h (140 mph),"In Finland, the speed limit for Pendolino trains in passenger service is 220 km/h.",better source than Wikipedia
+RS-074-028,last_built.value,2006,2006 (last deliveries),delivery range kept
+RS-074-028,capacity,,262 seats per unit (journal),sources disagree
+RS-074-028,capacity,,up to 287 passengers per unit (Alstom),sources disagree
+RS-074-028,summary,"Finland's broad-gauge tilting train is a relative of the Italian ETR 460, with 18 six-car units built. It has a maximum of 220 km/h and reached 242 km/h in testing.","Finland's broad-gauge tilting train is based on the Italian ETR 460, with 18 six-car units built. It runs at up to 220 km/h and reached 242 km/h in testing; sources give different seat counts, from 262 to 309.",summary matched to facts / names disagreement
+RS-074-028,row.top_speed,maximum: 220 km/h; record (test): 242 km/h,service: 220 km/h; record (test): 242 km/h,row matched to facts
+RS-074-028,row.last_built,2006,2006 (last deliveries),row matched to facts
+RS-074-028,row.capacity,"309 seats per unit, raised from 264","309 seats per unit, raised from 264; 262 seats per unit (journal); up to 287 passengers per unit (Alstom)",row matched to facts
+RS-074-029,replaced_by.value,trains with class 111 locomotives,"trains with class 111 locomotives, on InterCity work from 1979",date and scope added from the page
+RS-074-029,replaced_by.year,,1979,date and scope added from the page
+RS-074-029,replaced_by.exact_quote,replaced by Class 111 locomotives,They were removed from IC services in 1979 and replaced by Class 111 locomotives,date and scope added from the page
+RS-074-029,why_replaced.value,growing corrosion of the aluminum sheets,InterCity trains gained second class in 1979,corrosion ended use in 1993; it is not why class 111 replaced them in 1979
+RS-074-029,why_replaced.year,,1979,corrosion ended use in 1993; it is not why class 111 replaced them in 1979
+RS-074-029,why_replaced.exact_quote,Usage ended in 1993 due to increasing corrosion of the aluminium sheets.,when the IC '79 scheme introduced the 2nd class on previously 1st class-only IC services.,corrosion ended use in 1993; it is not why class 111 replaced them in 1979
+RS-074-029,retired.value,1993,"1993, because of growing corrosion of the aluminum sheets",reason kept here
+RS-074-029,row.why_replaced,growing corrosion of the aluminum sheets,InterCity trains gained second class in 1979,row matched to facts
+RS-074-029,row.retired,1993,"1993, because of growing corrosion of the aluminum sheets",row matched to facts
+RS-074-029,row.replaced_by,trains with class 111 locomotives,"trains with class 111 locomotives, on InterCity work from 1979",row matched to facts
+RS-074-030,length.value,358 m (as now run),358 m (2021 maker paper),date from paper
+RS-074-030,length.year,,2021,date from paper
+RS-074-030,capacity.year,,2021,date from paper
+RS-074-030,top_speed.value,test: 288 km/h,"test: 288 km/h by a shortened train in Switzerland, 2007","page: one shortened set in the Lötschberg tunnel, 2007"
+RS-074-030,top_speed.year,,2007,"page: one shortened set in the Lötschberg tunnel, 2007"
+RS-074-030,top_speed,,test: 310 km/h between Fulda and Würzburg,higher test speed on the same page
+RS-074-030,survivors_today.value,"59 trainsets listed; class due to serve until at least 2030 (as of December 21, 2026)","59 trainsets (as of December 21, 2026)",2030 claim had no quote; the page text on 12 middle cars is out of date
+RS-074-030,power.value,"9,600 kW per trainset","9,600 kW per trainset (as built)",page also gives a later figure
+RS-074-030,summary,"Germany's first ICE class has a power car at each end and began regular service on June 2, 1991. Sixty trainsets were built, and one was destroyed at Eschede in 1998.","This German high-speed train has a power car at each end and began regular service on June 2, 1991. Sixty trainsets were built, and one was destroyed at Eschede in 1998; sources give different seat counts.","""first ICE class"" had no quote"
+RS-074-030,row.survivors_today,"59 trainsets listed; class due to serve until at least 2030 (as of December 21, 2026)","59 trainsets (as of December 21, 2026)",row matched to facts
+RS-074-030,row.power,"9,600 kW per trainset","9,600 kW per trainset (as built)",row matched to facts
+RS-074-030,row.top_speed,design: 280 km/h; test: 288 km/h,"design: 280 km/h; test: 288 km/h by a shortened train in Switzerland, 2007; test: 310 km/h between Fulda and Würzburg",row matched to facts
+RS-074-030,row.length,358 m (as now run); 410.70 m with 14 cars,358 m (2021 maker paper); 410.70 m with 14 cars,row matched to facts
+RS-074-032,summary,"Denmark's three-car diesel InterCity train runs on four bogies, two of them shared, and can run with up to five sets coupled. The design was also sold to Sweden and Israel.","Denmark's three-car diesel InterCity train runs on four bogies, two of them shared, and can run with up to five sets coupled; sources differ on its weight. The design was also sold to Sweden and Israel.",summary matched to facts / names disagreement
+RS-074-007,picture P02,Surviving end car at Santhia,removed,"may be a rebuilt ETR 252 car, not an original ETR 300"

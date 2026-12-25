@@ -1,2 +1,131 @@
 
 - RS-073-020: Commons photos show wagon NS 99088 lettered 2 x 14 m3, while the record gives 17 m3 per silo. The record follows its text source.
+
+## Checking (2026-12-25 14:41 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-73-check.csv. RS-073-016 was dropped (no page named its country, railway, maker or year).
+- 5 records have a usable picture. Pictures were found by grouped title searches on Commons only, so some are likely missed.
+- 014 is kept as a freight wagon because the museum calls it one; no page says which trains it ran in.
+- No Hungarian, Belgian, Czech, Danish, Norwegian or Finnish record: no usable page found.
+
+## Calls and gaps by record
+
+- RS-073-001: Source is the operator's heritage foundation catalogue of its own vehicles; blank fields are not given there.
+- RS-073-001: Body changed from wooden boards on the early ones to all metal on later ones, so one 3D model will not fit every year.
+- RS-073-001: searched, none found: any view
+- RS-073-001 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-002: Source is the operator's heritage foundation catalogue of its own vehicles; blank fields are not given there.
+- RS-073-002: Railroad is shown by the FS Foundation's catalogue and the former networks named; the quote does not spell out FS.
+- RS-073-002: Listed by the source under goods wagons although it also carried luggage.
+- RS-073-002: searched, none found: interior, drawing
+- RS-073-003: Source is the operator's heritage foundation catalogue of its own vehicles; blank fields are not given there.
+- RS-073-003: Country and railroad rest on the catalogue being Fondazione FS's own list; no quote names them directly.
+- RS-073-003: searched, none found: any view
+- RS-073-003 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-004: Source is the operator's heritage foundation catalogue of its own vehicles; blank fields are not given there.
+- RS-073-004: Country and railroad rest on the catalogue being Fondazione FS's own list; no quote names them directly. Gabs is an international type letter also used by other railways; this record is the Italian one only.
+- RS-073-004: Floor area printed: 53 square metres.
+- RS-073-004: searched, none found: any view
+- RS-073-004 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-005: Ferrovie Nord Milano (FNM) runs this online museum of its own vehicles.
+- RS-073-005: Total built is not stated; the number range is not used as a count.
+- RS-073-005: Some wagons had a raised brakeman's cab at one end, later removed on some.
+- RS-073-005: searched, none found: any view
+- RS-073-005 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-006: Ferrovie Nord Milano (FNM) runs this online museum of its own vehicles.
+- RS-073-006: Total built is not stated; the number range is not used as a count.
+- RS-073-006: searched, none found: any view
+- RS-073-006 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-007: Ferrovie Nord Milano (FNM) runs this online museum of its own vehicles.
+- RS-073-007: The museum files crane wagons under freight wagons, so it is kept here. X 0092 is a different, older crane (Esslingen, 1888); the figures are for X 0093 only.
+- RS-073-007: The page says the cranes are at the MILS museum and also names Volandia as the place of one of the three.
+- RS-073-007: searched, none found: any view
+- RS-073-007 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-008: Ferrovie Nord Milano (FNM) runs this online museum of its own vehicles.
+- RS-073-008: The page prints both 16 tons of load and 10 cubic metres of water; both kept, although 10 cubic metres of water is about 10 tons.
+- RS-073-008: searched, none found: any view
+- RS-073-008 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-009: The register gives height 3500, width 2565 and length 8700 'cm', which must be a unit slip, so no length is recorded.
+- RS-073-009: Both dates are marked 'ca.' in the register; about 1970 is read as the end of use.
+- RS-073-009: searched, none found: any view
+- RS-073-009 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-010: First year of the whole series is not on the page, so first_built is blank; the number range is not used as a count.
+- RS-073-010: The page prints the body length as '9.3540 mm', a misprint, so it is left out.
+- RS-073-010: The museum car now has end doors added for the Tren de la Fresa; the original had four windows and a central sliding door each side.
+- RS-073-010: searched, none found: any view
+- RS-073-010 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-011: The page describes one van of the series; 1962 is that van's date.
+- RS-073-011: The museum says earlier RENFE vans were conversions of J-300000 wagons, while this series was new; the railroad comes from that passage.
+- RS-073-011: searched, none found: any view
+- RS-073-011 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-012: The museum says the wagon probably came from the Dão line and was first in the series J8 to J18.
+- RS-073-012: 'External fans' is the museum's own English wording; what they looked like is not explained.
+- RS-073-012: 50 covered wagons is the number CP managed on the Tua line, not the number of this type built, so it is not used.
+- RS-073-012: searched, none found: any view
+- RS-073-012 (pictures): Commons photos of a visit to the Bragança museum were found; two were opened and showed people and engines, no wagon named
+- RS-073-013: Flat body taken from the museum's description; the picture helper should confirm it.
+- RS-073-013: CP regrouped these wagons into the series LEf 1277-1286 after 1947.
+- RS-073-013: searched, none found: any view
+- RS-073-013 (pictures): Commons photos of a visit to the Bragança museum were found; two were opened and showed people and engines, no wagon named
+- RS-073-014: A baggage and mail van; kept because the museum itself calls it a freight wagon.
+- RS-073-014: As first built it was wood-covered with a lookout in the roof; the sheet metal came in the 1960s.
+- RS-073-014: searched, none found: any view
+- RS-073-014 (pictures): Commons photos of a visit to the Bragança museum were found; two were opened and showed people and engines, no wagon named
+- RS-073-015: The museum entry gives 1220 cm over buffers in one place and 12.24 m in the text; 12.24 m is used, the other noted here.
+- RS-073-015: searched, none found: interior, drawing
+- RS-073-016: dropped. country and first owner cannot be shown: the sheet names no railway, country, maker or year, and no other page found does
+- RS-073-017: The museum page contradicts itself on the date: text 1938, table 1949; both kept.
+- RS-073-017: searched, none found: any view
+- RS-073-017 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-018: Page text (1949-1961) and table (1956-1963) disagree on dates; both kept.
+- RS-073-018: The page treats three type codes as one group, so they are one record.
+- RS-073-018: searched, none found: interior, drawing
+- RS-073-019: The page does not say which maker, weight or series size belongs to which wagon.
+- RS-073-019: 'trailer' in the quote is the museum's own translation for the wagon.
+- RS-073-019: searched, none found: any view
+- RS-073-019 (pictures): Commons has HUA-167503 and HUA-167504 of NS 87693, type LWRK. Not used: the record covers LWR and LWGK
+- RS-073-020: Page text and table name different makers; both kept.
+- RS-073-020: searched, none found: any view
+- RS-073-020 (pictures): Commons files HUA-169568 and HUA-169572 (CC BY 4.0) show NS ball-silo cement wagons at Goor in 1961. Not used: No. 99088 is painted 2 x 14 cubic metres, but the record gives 17 for each silo, so it looks like another version
+- RS-073-021: Series size is printed '1000en', which is the Dutch for 'thousands'; value kept vague.
+- RS-073-021: The preserved wagon was made in Germany but for the Dutch railway, so country is the Netherlands.
+- RS-073-021: searched, none found: interior, drawing
+- RS-073-022: Number of axles and load are not stated on the page, so left blank.
+- RS-073-022: searched, none found: interior, drawing
+- RS-073-023: Weight is the tare after the 1938 conversion, which the page says added half a ton.
+- RS-073-023: Track gauge not stated on the page, left blank.
+- RS-073-023: Survivor count covers what the page says; no other survivor was looked for beyond it.
+- RS-073-023: searched, none found: any view
+- RS-073-023 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-024: The page gives no length, weight or load.
+- RS-073-024: No. 25199 arrived at Downpatrick on 4 October 2025 per the page.
+- RS-073-024: searched, none found: any view
+- RS-073-024 (pictures): Commons photo 05 985 Bf Killarney shows other Irish Cement wagons, not the bubble type
+- RS-073-025: The page counts 'hundreds' of covered goods wagons in general, not H vans, so number_built is blank.
+- RS-073-025: searched, none found: any view
+- RS-073-025 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-026: The page title says 22ft and the body says 20ft; no measured length given, so length is blank.
+- RS-073-026: searched, none found: any view
+- RS-073-026 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-027: searched, none found: any view
+- RS-073-027 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-028: No maker, size or weight on the page.
+- RS-073-028: searched, none found: any view
+- RS-073-028 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-029: The PDF's text layer has broken Polish letters; quotes have them restored, so a checker may see odd characters.
+- RS-073-029: Build year not stated (design work 1996-1998), so first_built is blank.
+- RS-073-029: Whether more than the two test wagons were built was not found.
+- RS-073-029: searched, none found: any view
+- RS-073-029 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-030: Page dates of use (1913-1969) and text (into the 1980s) disagree; both kept.
+- RS-073-030: searched, none found: any view
+- RS-073-030 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-031: The catalogue has no date, so first_built is blank.
+- RS-073-031: The 2004 Sggrss 80 in World Cargo News has three bogies and is a different, earlier type; used here only to show where the maker is based.
+- RS-073-031: searched, none found: any view
+- RS-073-031 (pictures): Grouped Commons title search found no file that names this wagon
+- RS-073-032: The maker's table of sizes lists general models (BD 20/8 to BD 30/12) without saying which is LKAB's, so length and tare are blank.
+- RS-073-032: LKAB ordered 100 more in November 2022 (LKAB news page).
+- RS-073-032: Wikipedia used only for chassis maker, pairing and type name; no better page gave them.
+- RS-073-032: searched, none found: any view
+- RS-073-032 (pictures): Two 2026 Commons photos of LKAB ore wagons at Kiruna were seen (LKAB, Kiruna vagnar - 20260707 - 11 and 12). Not used: caption and markings do not name the Fammoorr050 type

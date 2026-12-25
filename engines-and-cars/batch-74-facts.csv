@@ -23,7 +23,8 @@ RS-074-002,length,13.6 m overall,m,1933,https://archive.commercialmotor.com/arti
 RS-074-002,weight,about 9.6 tons loaded with passengers and luggage,tons,1933,https://archive.commercialmotor.com/article/31st-march-1933/42/a-new-development-in-pneumatic-tyred-railcars,magazine,the total weight of the vehicle with its load being then about 9.6 tons.,
 RS-074-002,top_speed,maximum: 95 km/h,km/h,1933,https://archive.commercialmotor.com/article/31st-march-1933/42/a-new-development-in-pneumatic-tyred-railcars,magazine,"The maximum speed is 95 k.p.h. (69.023 m.p.h.), and an average of 53i m.p.h. can. be maintained regularly.",
 RS-074-002,capacity,36 passengers plus 540 kg of luggage,,,https://archive.commercialmotor.com/article/31st-march-1933/42/a-new-development-in-pneumatic-tyred-railcars,magazine,"In addition to 36 passengers, 540 kilos. of luggage can be carried",
-RS-074-002,known_faults,flat tyres; many tyres needed,,,https://en.wikipedia.org/wiki/Micheline_(railcar),Wikipedia,"they were subject to flat tyres, unlike cars with steel wheels.",
+RS-074-002,known_faults,flat tyres,,,https://en.wikipedia.org/wiki/Micheline_(railcar),Wikipedia,"they were subject to flat tyres, unlike cars with steel wheels.",
+RS-074-002,known_faults,up to 20 tyres needed per car,,,https://en.wikipedia.org/wiki/Micheline_(railcar),Wikipedia,demanded a high number of tyres (up to 20) per car.,
 RS-074-003,name,SNCF Class X 3800 Picasso,,,https://en.wikipedia.org/wiki/SNCF_Class_X_3800,Wikipedia,SNCF Class X 3800,
 RS-074-003,kind,railcar and multiple unit,,,https://cftva62.com/en/association/_04nos-trains/autorails-picasso,preserved railway,"Numbered X 3801 to 4051, these railcars were built in 251 units between 1950 and 1961.",
 RS-074-003,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_X_3800,Wikipedia,SNCF Class X 3800,
@@ -41,17 +42,21 @@ RS-074-003,top_speed,maximum: 120 km/h,km/h,,https://cftva62.com/en/association/
 RS-074-003,fuel_or_current,diesel,,,https://cftva62.com/en/association/_04nos-trains/autorails-picasso,preserved railway,Diesel,
 RS-074-003,retired,"X 3817 on 28 September 1986 and X 3853 on 19 June 1987 (two examples, not the class)",,,https://cftva62.com/en/association/_04nos-trains/autorails-picasso,preserved railway,"it ended its career on September 28, 1986 in Sotteville-lès-Rouen.",
 RS-074-003,retired,X 3853 ended service 19 June 1987,,,https://cftva62.com/en/association/_04nos-trains/autorails-picasso,preserved railway,"it ended its career on June 19, 1987 in Mohon.",
+RS-074-003,survivors_today,"Picasso railcars kept up by the CFTVA heritage railway, checked 2026-12-25 (not a full count)",,,https://cftva62.com/en/association/_04nos-trains/autorails-picasso,preserved railway,Faire un don pour l'entretien des autorails Picasso,Make a donation for the upkeep of the Picasso railcars
 RS-074-004,name,SNCF X 2800 railcar,,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,"AUTORAIL X 2800, N° X 2830","Railcar X 2800, No. X 2830"
 RS-074-004,kind,railcar and multiple unit,,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,"AUTORAIL X 2800, N° X 2830","Railcar X 2800, No. X 2830"
 RS-074-004,country,France,,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,est rattaché au dépôt de Dijon et circule habituellement sur les lignes de Franche-Comté,is attached to the Dijon depot and usually runs on the lines of Franche-Comté
 RS-074-004,maker,"Decauville (first 16), then Renault",,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,la société Decauville (les 16 premières) puis par la Régie nationale des Usines Renault,the Decauville company (the first 16) then by the Régie nationale des Usines Renault
-RS-074-004,first_built,by 1958 (X 2830 entered service 3 December 1958),,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,Mis en service le 3 décembre 1958,Put into service on 3 December 1958
+RS-074-004,first_built,X 2830 entered service 3 December 1958,,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,Mis en service le 3 décembre 1958,Put into service on 3 December 1958
 RS-074-004,number_built,119 (whole X 2800 type),,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,Il fait partie d'une série de 119 machines du type X 2800,It belongs to a series of 119 machines of type X 2800
 RS-074-004,length,27.73 m,m,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,"une longueur de 27, 73 mètres pour une largeur de 2, 84 mètres",a length of 27.73 metres and a width of 2.84 metres
 RS-074-004,weight,54 t (50 t originally),t,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,une masse de 54 tonnes (50 à l'origine),a mass of 54 tonnes (50 originally)
 RS-074-004,power,"825 chevaux (607 kW) at 1,500 rpm",kW,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,développant 825 chevaux à 1500 tours / minute (607 kW),developing 825 horsepower at 1500 revolutions per minute (607 kW)
 RS-074-004,top_speed,maximum: 120 km/h (140 km/h for 14 of them),km/h,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,peut atteindre 120 kilomètres à l'heure (voire 140 pour 14 des exemplaires),can reach 120 kilometres per hour (even 140 for 14 of the examples)
 RS-074-004,capacity,"67 places after modernization (12 first class, 50 second class, 5 folding seats)",,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,"sa capacité a été ramenée à 67 places (12 en 1ère classe, 50 en 2e classe et 5 strapontins)","its capacity was brought down to 67 places (12 in 1st class, 50 in 2nd class and 5 folding seats)"
+RS-074-004,first_built,1957 (series),,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,fabriquées de 1957 à 1962,made from 1957 to 1962
+RS-074-004,last_built,1962,,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,fabriquées de 1957 à 1962,made from 1957 to 1962
+RS-074-004,designer,"SNCF railcar design division, led by Charles Tourneur",,,https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM39002220,other site,"des Etudes d'Autorails de la SNCF, dirigée par Charles Tourneur","[Division of] Railcar Studies of the SNCF, led by Charles Tourneur"
 RS-074-005,name,SNCF TGV Sud-Est,,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,SNCF TGV Sud-Est,
 RS-074-005,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,A total of 111 trainsets were built between 1978 and 1988.,
 RS-074-005,country,France,,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,SNCF TGV Sud-Est,
@@ -72,13 +77,13 @@ RS-074-005,fuel_or_current,"electric, 25 kV 50 Hz AC and 1,500 V DC (bi-current 
 RS-074-005,capacity,345 seats per set,,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,(capacity 345 seats),
 RS-074-005,retired,December 2019,,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,"In December 2019, all TGV Sud-Est sets were retired from service.",
 RS-074-005,replaced_by,TGV POS,,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,TGV POS,
-RS-074-005,survivors_today,3 power cars preserved (source page read as stored 2026-11-30),,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,3 Powercars of the TGV Sud-Est sets are preserved,
+RS-074-005,top_speed,service: originally 260 km/h (data box),km/h,,https://en.wikipedia.org/wiki/SNCF_TGV_Sud-Est,Wikipedia,300 km/h (186 mph) (originally 260 km/h or 162 mph),
 RS-074-006,name,FS Class ETR 200,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,The ETR 200 entered service in 1937 on the Bologna-Rome-Naples line.,
-RS-074-006,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,"in 1936, an articulated and traction-distributed train",
-RS-074-006,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,The ETR 200 entered service in 1937 on the Bologna-Rome-Naples line.,
+RS-074-006,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,is an Italian electric multiple unit (EMU) introduced in 1936.,
+RS-074-006,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,is an Italian electric multiple unit (EMU) introduced in 1936.,
 RS-074-006,railroad,Ferrovie dello Stato (FS),,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,FS Class ETR 200,
 RS-074-006,maker,Società Italiana Ernesto Breda,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,Società Italiana Ernesto Breda,
-RS-074-006,first_built,1936 (in service 1937),,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,"in 1936, an articulated and traction-distributed train",
+RS-074-006,first_built,1936 (in service 1937),,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,"in 1936, an articulated and traction-distributed train with three cars on four bogies",
 RS-074-006,number_built,18 trainsets,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,18 trainsets,
 RS-074-006,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-074-006,length,62.8 m per three-car set,m,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,62.8 m (206 ft 1⁄2 in),
@@ -92,11 +97,13 @@ RS-074-006,capacity,ETR 207-218: 100 first class seats per set,,,https://en.wiki
 RS-074-006,known_faults,early pantographs gave trouble above 130 km/h,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,the first pantographs caused problems over 130 km/h (81 mph),
 RS-074-006,retired,early 1980s (regular service),,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,They remained in service until the early 1980s,
 RS-074-006,survivors_today,ETR 232 (formerly ETR 212) preserved (source page read as stored 2026-11-02),,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,has been preserved as a historical train,
+RS-074-006,survivors_today,ETR 232 is the former ETR 212,,,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,"The ETR 232, former 212 (the unit making the 1939 record run),",
+RS-074-006,top_speed,record run by ETR 212 on 20 July 1939,,1939,https://en.wikipedia.org/wiki/FS_Class_ETR_200,Wikipedia,"On 20 July 1939, the ETR 212, driven by driver Alessandro Cervellati, established a",
 RS-074-007,name,FS Class ETR 300 Settebello,,,https://www.fondazionefs.it/content/dam/fondazionefs/it/news/documenti/2016/08/2016_08_18_cs_Fondazione_Settebello.pdf,history society,l‟ultimo esemplare esistente di ETR300,the last existing example of the ETR300
 RS-074-007,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,"the project of a new first-class only EMU (ETR, Elettrotreno rapido)",
 RS-074-007,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,The first two ETR 300-series trains entered regular service between Milan and Rome on 30 March 1953,
 RS-074-007,railroad,Ferrovie dello Stato (FS),,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,"the first unit, no. 301, was delivered to FS on 21 November 1952.",
-RS-074-007,maker,Società Italiana Ernesto Breda,,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,Società Italiana Ernesto Breda,
+RS-074-007,maker,"Breda, Sesto San Giovanni",,,https://www.fondazionefs.it/content/dam/fondazionefs/it/news/documenti/2016/08/2016_08_18_cs_Fondazione_Settebello.pdf,history society,Costruito dalla Breda di Sesto San Giovanni,Built by Breda of Sesto San Giovanni
 RS-074-007,designer,Giò Ponti and Giulio Minoletti (interiors),,,https://www.fondazionefs.it/content/dam/fondazionefs/it/news/documenti/2016/08/2016_08_18_cs_Fondazione_Settebello.pdf,history society,Sotto la guida dei celebri architetti Giò Ponti e Giulio Minoletti,Under the guidance of the famous architects Giò Ponti and Giulio Minoletti
 RS-074-007,first_built,1952,,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,"the first unit, no. 301, was delivered to FS on 21 November 1952.",
 RS-074-007,number_built,3 trainsets,,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,3 trainsets,
@@ -107,8 +114,9 @@ RS-074-007,top_speed,could easily reach 180 km/h (FS Foundation),km/h,,https://w
 RS-074-007,fuel_or_current,"electric, 3 kV DC overhead",,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,3 kV DC Overhead catenary,
 RS-074-007,capacity,190 per seven-car set,,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,190,
 RS-074-007,retired,1988 (regular passenger service),,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,"In 1988, the trains were retired from regular passenger service.",
-RS-074-007,survivors_today,"1 (ETR 302), two scrapped in 1998 (source page read as stored 2026-09-04)",,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,"Nos. 301 and 303 were abandoned and scrapped in 1998, under safety protocols, due to the presence of asbestos",
+RS-074-007,survivors_today,"1 (ETR 302), two scrapped in 1998 (source page read as stored 2026-09-04)",,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,"due to the presence of asbestos, leaving only number ETR 302 surviving, and used for occasional display or private hire.",
 RS-074-007,survivors_today,last surviving example,,2016,https://www.fondazionefs.it/content/dam/fondazionefs/it/news/documenti/2016/08/2016_08_18_cs_Fondazione_Settebello.pdf,history society,l‟ultimo esemplare esistente di ETR300,the last existing example of the ETR300
+RS-074-007,capacity,sets of seven cars,,,https://en.wikipedia.org/wiki/FS_Class_ETR_300,Wikipedia,Seven-car trainset,
 RS-074-008,name,FS Class ETR 450 Pendolino,,,https://www.alstom.com/press-releases-news/2013/10/Pendolino-25th-anniversary,maker,"the ETR 450, the first model to enter commercial service in 1988 on the Milan to Rome line.",
 RS-074-008,kind,railcar and multiple unit,,,https://www.alstom.com/press-releases-news/2013/10/Pendolino-25th-anniversary,maker,"the ETR 450, the first model to enter commercial service in 1988 on the Milan to Rome line.",
 RS-074-008,country,Italy,,,https://www.alstom.com/press-releases-news/2013/10/Pendolino-25th-anniversary,maker,"the ETR 450, the first model to enter commercial service in 1988 on the Milan to Rome line.",
@@ -129,17 +137,19 @@ RS-074-008,capacity,"390 seats per set (170 first class, 220 second class; or 12
 RS-074-008,known_faults,tilting mechanism switched off in 2004,,,https://en.wikipedia.org/wiki/FS_Class_ETR_450,Wikipedia,resulted in a decision to deactivate the tilting mechanism in the ETR 450,
 RS-074-008,retired,December 2014,,,https://en.wikipedia.org/wiki/FS_Class_ETR_450,Wikipedia,"In December 2014, the last of the ETR 450 trains were removed from service",
 RS-074-008,survivors_today,"1, held by Fondazione FS (source page read as stored 2026-10-26)",,,https://en.wikipedia.org/wiki/FS_Class_ETR_450,Wikipedia,( for Fondazione FS ),
+RS-074-008,known_faults,2004: shortage of tilting controls,,2004,https://en.wikipedia.org/wiki/FS_Class_ETR_450,Wikipedia,"In 2004, shortage of gyroscopic tilting controls",
 RS-074-009,name,SBB RAe 2/4 Roter Pfeil (Red Arrow),,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,Nr. 1001 heute in Betrieb durch SBB Historic.,No. 1001 today operated by SBB Historic.
 RS-074-009,name,Roter Pfeil,,,https://en.wikipedia.org/wiki/Roter_Pfeil,Wikipedia,Red Arrow (Swiss train),
 RS-074-009,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Roter_Pfeil,Wikipedia,Single unit electric railcar,
 RS-074-009,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,"1933 erteilten die SBB den Auftrag, zwei Prototypen für einen grundlegend neuen Schnelltriebwagen zu bauen.",In 1933 the SBB gave the order to build two prototypes of a fundamentally new express railcar.
 RS-074-009,railroad,Swiss Federal Railways (SBB),,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,"1933 erteilten die SBB den Auftrag, zwei Prototypen für einen grundlegend neuen Schnelltriebwagen zu bauen.",In 1933 the SBB gave the order to build two prototypes of a fundamentally new express railcar.
-RS-074-009,first_built,"1935 (No. 1001 built 1935-1936, rebuilt 1952-1953)",,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,Baujahr 1935-1936,Year built 1935-1936
-RS-074-009,power,394 kW (No. 1001),kW,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,394 kW,
+RS-074-009,first_built,1935 (No. 1001 built 1935-1936),,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,Baujahr 1935-1936,Year built 1935-1936
+RS-074-009,power,394 kW (No. 1001),kW,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,394,
 RS-074-009,top_speed,maximum: 125 km/h,km/h,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,Die Höchstgeschwindigkeit stieg von 100 auf 125 km/h.,The top speed rose from 100 to 125 km/h.
 RS-074-009,fuel_or_current,electric,,,https://en.wikipedia.org/wiki/Roter_Pfeil,Wikipedia,Single unit electric railcar,
 RS-074-009,survivors_today,"No. 1001 run by SBB Historic, checked 2026-12-25",,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,Nr. 1001 heute in Betrieb durch SBB Historic.,No. 1001 today operated by SBB Historic.
 RS-074-009,survivors_today,three single railcars still exist (source page read as stored 2026-07-25),,,https://en.wikipedia.org/wiki/Roter_Pfeil,Wikipedia,Three of the single unit railcars also still exist,
+RS-074-009,first_built,No. 1001 rebuilt 1952-1953,,,https://sammlung.verkehrshaus.ch/en/collection/item/139567,museum,umgebaut 1952-1953,rebuilt 1952-1953
 RS-074-010,name,SBB RAe TEE II,,,https://blog.nationalmuseum.ch/en/2021/12/trans-europe-express/,museum,decided in 1959 to procure four RAe TEE II trains,
 RS-074-010,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/SBB_RAe_TEE_II,Wikipedia,"One of the five RAe TEE II trainsets, No. 1053, has been preserved",
 RS-074-010,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_RAe_TEE_II,Wikipedia,SBB RAe TEE II,
@@ -172,15 +182,16 @@ RS-074-011,length,74 m per four-car set,m,,https://www.railwaygazette.com/busine
 RS-074-011,weight,123.4 t per set,t,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,"123,4 t",123.4 t
 RS-074-011,power,continuous: 2000 kW at the motor shafts,kW,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,Puissance continue aux arbres des moteurs: 2000 kW,Continuous power at the motor shafts: 2000 kW
 RS-074-011,power,maximum: 2600 kW at the motor shafts,kW,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,Puissance maximale aux arbres des moteurs: 2600 kW,Maximum power at the motor shafts: 2600 kW
-RS-074-011,pulling_force,maximum 200 kN; continuous 90 kN at 80 km/h,kN,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,Z = 200 kN,
+RS-074-011,pulling_force,maximum 200 kN,kN,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,Z = 200 kN,
 RS-074-011,pulling_force,continuous 90 kN at 80 km/h,kN,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,Z = 90 kN à 80 km/h,Z = 90 kN at 80 km/h
 RS-074-011,top_speed,maximum: 160 km/h,km/h,,https://www.railwaygazette.com/business/2004/07/01/stadler-relies-on-tailor-made-trains/,magazine,should allow the train to reach 160 km/h,
-RS-074-011,fuel_or_current,"electric, 15 kV 16.7 Hz",,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,"15 kV, 16.7 Hz",
-RS-074-011,capacity,180 seated and 200 standing per set,,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,"assises : 180, debout : 200.","seated: 180, standing: 200."
+RS-074-011,fuel_or_current,"electric, 15 kV 16.7 Hz",,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,"15 kV 16,7 Hz",
+RS-074-011,capacity,180 seated and 200 standing per set,,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,"assises : 180, debout : 200","seated: 180, standing: 200."
+RS-074-011,number_built,30 numbered RABe 521.001 to 521.030,,,https://documents.epfl.ch/users/a/al/allenbac/www/documents/Fich0321.pdf,other site,RABe 521.001 – 521.030,
 RS-074-012,name,NS Mat '54 Hondekop,,,https://www.spoorwegmuseum.nl/?p=6911,museum,The shape of the driver’s cab quickly earned it the nickname Hondekop (Dog nose).,
 RS-074-012,kind,railcar and multiple unit,,,https://www.spoorwegmuseum.nl/?p=6911,museum,"During the 1970s, the Hondekop was the most important train in the intercity rail network.",
 RS-074-012,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=6911,museum,"Werkspoor, Utrecht",
-RS-074-012,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=6911,museum,Nederlandse Spoorwegen (NS),
+RS-074-012,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=6911,museum,Nederlandsche Spoorwegen (NS),
 RS-074-012,maker,"Werkspoor, Utrecht (museum set No. 386)",,,https://www.spoorwegmuseum.nl/?p=6911,museum,"Werkspoor, Utrecht",
 RS-074-012,first_built,introduced late 1950s; museum set No. 386 dated 1962,,,https://www.spoorwegmuseum.nl/?p=6911,museum,"When the Mat ’54 was introduced in the late 1950s, it caused quite a stir.",
 RS-074-012,number_built,68 (series size the museum gives for the type of its set No. 386),,,https://www.spoorwegmuseum.nl/?p=6911,museum,68,
@@ -189,7 +200,8 @@ RS-074-012,weight,"104,000 kg (set No. 386)",kg,,https://www.spoorwegmuseum.nl/?
 RS-074-012,top_speed,maximum: 140 km/h,km/h,,https://www.spoorwegmuseum.nl/?p=6911,museum,140 km/u,140 km/h
 RS-074-012,retired,set No. 386: 1996,,,https://www.spoorwegmuseum.nl/?p=6911,museum,"While the NS386 was decommissioned in 1996, it continues to operate for the Railway Museum to this very day.",
 RS-074-012,survivors_today,"set No. 386 runs for the Railway Museum, checked 2026-12-25 (not a full count)",,,https://www.spoorwegmuseum.nl/?p=6911,museum,"While the NS386 was decommissioned in 1996, it continues to operate for the Railway Museum to this very day.",
-RS-074-013,name,NS Blauwe Engel (Blue Angel) diesel railcar,,,https://www.spoorwegmuseum.nl/?p=6915,museum,Its unusual blue colour and winged decoration on the nose earned this series the nickname of 'Blue Angel'.,
+RS-074-012,first_built,museum set No. 386 dated 1962,,1962,https://www.spoorwegmuseum.nl/?p=6911,museum,1962,
+RS-074-013,name,NS Blauwe Engel (Blue Angel) diesel railcar,,,https://www.spoorwegmuseum.nl/?p=6915,museum,Its unusual blue colour and winged decoration on the nose earned this series the nickname of ‘Blue Angel’.,
 RS-074-013,kind,railcar and multiple unit,,,https://www.spoorwegmuseum.nl/?p=6915,museum,Thirty motor coaches and 46 two-car sets of this type of rolling stock were built.,
 RS-074-013,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=6915,museum,"Allan, Rotterdam",
 RS-074-013,railroad,Nederlandsche Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=6915,museum,Nederlandsche Spoorwegen,
@@ -217,6 +229,8 @@ RS-074-014,top_speed,service: 120 km/h,km/h,,https://en.wikipedia.org/wiki/Belgi
 RS-074-014,fuel_or_current,"electric, 3000 V DC",,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_35,Wikipedia,3000 V DC,
 RS-074-014,retired,1959 to 1962 (from passenger service),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_35,Wikipedia,were withdrawn from passenger service between 1959 and 1962.,
 RS-074-014,survivors_today,"a four-car set was kept, and its leading car was later displayed at Train World (source page read as stored 2026-09-04)",,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_35,Wikipedia,A four car set was kept in working order by Belgian State Railways,
+RS-074-014,railroad,ran between Brussels and Antwerp,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_35,Wikipedia,along the first electric line between Brussels and Antwerp,
+RS-074-014,survivors_today,leading car displayed at Train World,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_35,Wikipedia,the leading car was later put on display at Train World,
 RS-074-015,name,Renfe Class 102 (Talgo 350),,,https://en.wikipedia.org/wiki/Renfe_Class_102,Wikipedia,Renfe Class 102,
 RS-074-015,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Renfe_Class_102,Wikipedia,46 trainsets: 16 S-102 and 30 S-112,
 RS-074-015,country,Spain,,,https://en.wikipedia.org/wiki/Renfe_Class_102,Wikipedia,the first eight series units commenced operation on the Madrid-Zaragoza-Lleida line on 26 February 2005.,
@@ -235,19 +249,22 @@ RS-074-015,top_speed,service: 300 km/h from 7 May 2007,km/h,2007,https://en.wiki
 RS-074-015,top_speed,record: 365 km/h (26 June 2004),km/h,2004,https://en.wikipedia.org/wiki/Renfe_Class_102,Wikipedia,a new record of 365 km/h (227 mph) was achieved in the early hours of 26 June 2004.,
 RS-074-015,fuel_or_current,"electric, 25 kV 50 Hz AC",,,https://en.wikipedia.org/wiki/Renfe_Class_102,Wikipedia,25 kV 50 Hz AC overhead line,
 RS-074-015,capacity,S-102: 316 seats per set; S-112: 353 seats per set,,,https://en.wikipedia.org/wiki/Renfe_Class_102,Wikipedia,S-102: 316 seats S-112: 353 seats,
+RS-074-015,name,nickname Pato (duck),,,https://en.wikipedia.org/wiki/Renfe_Class_102,Wikipedia,"The train is nicknamed Pato, Spanish for duck, due to the aerodynamic design of the power cars resembling a beak.",
 RS-074-016,name,CP Allan railcars (0300 and 9300 series),,,https://artsandculture.google.com/asset/allan-diesel-eletric-railcar-my-304-n-v-allan/kgEL2a2AWkZy1w?hl=en,museum,Railcar My 304 was part of 35 units ordered from the Dutch manufacturer Allan.,
 RS-074-016,kind,railcar and multiple unit,,,https://artsandculture.google.com/asset/allan-diesel-eletric-railcar-my-304-n-v-allan/kgEL2a2AWkZy1w?hl=en,museum,Railcar My 304 was part of 35 units ordered from the Dutch manufacturer Allan.,
 RS-074-016,country,Portugal,,,https://cp.pt/info/w/as-automotoras-allan,railway company,As duas primeiras unidades chegaram a Portugal no dia 10 de março de 1954,The first two units reached Portugal on 10 March 1954
 RS-074-016,railroad,Comboios de Portugal (CP),,,https://cp.pt/info/w/as-automotoras-allan,railway company,Desde 1954 ao serviço da CP.,In the service of CP since 1954.
 RS-074-016,maker,"N.V. Allan, Rotterdam",,,https://cp.pt/info/w/as-automotoras-allan,railway company,"a Allan, empresa sediada em Roterdão, nos Países Baixos","Allan, a company based in Rotterdam, in the Netherlands"
 RS-074-016,first_built,1954 (first two arrived 10 March 1954),,,https://cp.pt/info/w/as-automotoras-allan,railway company,As duas primeiras unidades chegaram a Portugal no dia 10 de março de 1954,The first two units reached Portugal on 10 March 1954
-RS-074-016,number_built,35 railcars: 25 broad gauge (with 12 trailers) and 10 narrow gauge (with 8 trailers),,,https://cp.pt/info/w/as-automotoras-allan,railway company,25 unidades e 12 reboques para a via larga,25 units and 12 trailers for the broad gauge
+RS-074-016,number_built,25 broad gauge railcars and 12 trailers,,,https://cp.pt/info/w/as-automotoras-allan,railway company,25 unidades e 12 reboques para a via larga,25 units and 12 trailers for the broad gauge
 RS-074-016,number_built,10 narrow gauge railcars and 8 trailers,,,https://cp.pt/info/w/as-automotoras-allan,railway company,dez unidades e oito reboques para a via estreita,ten units and eight trailers for the narrow gauge
 RS-074-016,track_gauge,broad gauge and narrow gauge versions,,,https://cp.pt/info/w/as-automotoras-allan,railway company,dez unidades e oito reboques para a via estreita,ten units and eight trailers for the narrow gauge
 RS-074-016,length,23.65 m (broad gauge No. 304),m,,https://artsandculture.google.com/asset/allan-diesel-eletric-railcar-my-304-n-v-allan/kgEL2a2AWkZy1w?hl=en,museum,Length 23.65 m,
 RS-074-016,fuel_or_current,diesel (diesel-electric),,,https://artsandculture.google.com/asset/allan-diesel-eletric-railcar-my-304-n-v-allan/kgEL2a2AWkZy1w?hl=en,museum,Allan Diesel Eletric Railcar My 304,
 RS-074-016,retired,narrow gauge units: 2001 to 2002,,,https://cp.pt/info/w/as-automotoras-allan,railway company,entre 2001 e 2002,between 2001 and 2002
 RS-074-016,survivors_today,"No. 0304 in the National Railway Museum, checked 2026-12-25 (not a full count)",,,https://cp.pt/info/w/as-automotoras-allan,railway company,"a unidade 0304 foi preservada, integrando a exposição permanente do Museu Nacional Ferroviário",unit 0304 was preserved and is part of the permanent exhibition of the National Railway Museum
+RS-074-016,name,CP 0300 and 9300 series,,,https://cp.pt/info/w/as-automotoras-allan,railway company,"as automotoras diesel Allan, séries CP 0300 e 9300","the Allan diesel railcars, CP series 0300 and 9300"
+RS-074-016,number_built,35 railcars in all,,,https://artsandculture.google.com/asset/allan-diesel-eletric-railcar-my-304-n-v-allan/kgEL2a2AWkZy1w?hl=en,museum,Railcar My 304 was part of 35 units ordered from the Dutch manufacturer Allan.,
 RS-074-017,name,Siemens and AEG experimental three-phase high-speed railcars,,,https://assets.new.siemens.com/siemens/assets/api/uuid:7beed37b-29f9-4677-aed3-7dc1509c261e/077-201812_lifelines-7-walter-reichel-english.pdf,maker,"Engineers from Siemens and AEG worked together on almost all mechanical matters related to the fast, self-propelled cars.",
 RS-074-017,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,The society commissioned two railcars for testing.,
 RS-074-017,country,Germany,,,https://berlin.museum-digital.de/pdf/object/9142.pdf?lang=en,museum,Auf der Bahnstrecke zwischen Marienfelde und Zossen,On the railway line between Marienfelde and Zossen
@@ -258,45 +275,45 @@ RS-074-017,designer,Walter Reichel of Siemens (shape of the front end),,,https:/
 RS-074-017,first_built,1901 (first test runs),,1901,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,The summer of 1901 saw a series of early test runs,
 RS-074-017,number_built,"2 cars, one with Siemens and one with AEG equipment",,,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,The society commissioned two railcars for testing.,
 RS-074-017,wheel_arrangement,"two six-wheel bogies, outer axles powered",,,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,"mounted on two six-wheel bogies, the outer axle being motorized.",
-RS-074-017,weight,96 t (Siemens car),t,,https://berlin.museum-digital.de/pdf/object/9142.pdf?lang=en,museum,wog 96 t,weighed 96 t
+RS-074-017,weight,96 t,t,,https://berlin.museum-digital.de/pdf/object/9142.pdf?lang=en,museum,wog 96 t,weighed 96 t
 RS-074-017,power,"1,000 HP (museum)",HP,,https://berlin.museum-digital.de/pdf/object/9142.pdf?lang=en,museum,Die Schnellbahn verfügte über eine Leistung von 1000 HP,The high-speed car had an output of 1000 HP
 RS-074-017,power,"equivalent of 1,475 hp (Wikipedia)",hp,,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,"giving a power equivalent of 1,475 hp (1,100 kW).",
 RS-074-017,top_speed,"record: 206 km/h, Siemens car",km/h,1903,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,"206 kilometres per hour (128 mph), by the Siemens railcar.",
 RS-074-017,top_speed,"record: 210 km/h, AEG car",km/h,1903,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,"210 kilometres per hour (130 mph), by the AEG railcar.",
 RS-074-017,fuel_or_current,"three-phase current at not less than 10,000 V from overhead wires",V,,https://assets.new.siemens.com/siemens/assets/api/uuid:7beed37b-29f9-4677-aed3-7dc1509c261e/077-201812_lifelines-7-walter-reichel-english.pdf,maker,"the train ran on three-phase current at not less than 10,000 volts.",
 RS-074-017,capacity,50 passengers,,,https://en.wikipedia.org/wiki/Experimental_three-phase_railcar,Wikipedia,a capacity for 50 passengers.,
-RS-074-017,known_faults,"the track, not the cars, failed in the first trials above 100 km/h",km/h,1901,https://assets.new.siemens.com/siemens/assets/api/uuid:7beed37b-29f9-4677-aed3-7dc1509c261e/077-201812_lifelines-7-walter-reichel-english.pdf,maker,Yet neither the tracks nor the railbed could withstand the initial trial runs at speeds above 100 kph.,
+RS-074-017,top_speed,"test: 201 km/h, Siemens car, October 6, 1903 (Siemens history paper)",,1903,https://assets.new.siemens.com/siemens/assets/api/uuid:7beed37b-29f9-4677-aed3-7dc1509c261e/077-201812_lifelines-7-walter-reichel-english.pdf,maker,the Siemens car was the first to achieve a speed of 201 kilometers per hour on the test track.,
 RS-074-018,name,Wittfeld battery railcar (Prussian class AT 3),,,https://en.wikipedia.org/wiki/Gustav_Wittfeld,Wikipedia,Even today the design of the Class AT 3 accumulator cars (later DRG Class ETA 178) is associated with the name of Wittfeld.,
-RS-074-018,kind,railcar and multiple unit,,1910,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=de,museum,der zweiteilige Akkumulatortriebwagenzug,the two-part battery railcar train
-RS-074-018,country,Germany (Prussia),,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,museum,bei der Preußischen Staatsbahn,on the Prussian State Railway
-RS-074-018,railroad,Prussian State Railways,,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,museum,bei der Preußischen Staatsbahn,on the Prussian State Railway
-RS-074-018,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz (unit 417/418),,1910,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=de,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,Company for the Manufacture of Railway Material at Görlitz
+RS-074-018,kind,railcar and multiple unit,,1910,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=en,museum,der zweiteilige Akkumulatortriebwagenzug,the two-part battery railcar train
+RS-074-018,country,Germany (Prussia),,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,museum,bei der Preußischen Staatsbahn,on the Prussian State Railway
+RS-074-018,railroad,Prussian State Railways,,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,museum,bei der Preußischen Staatsbahn,on the Prussian State Railway
+RS-074-018,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz (unit 417/418),,1910,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=en,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,Company for the Manufacture of Railway Material at Görlitz
 RS-074-018,designer,Gustav Wittfeld,,,https://en.wikipedia.org/wiki/Gustav_Wittfeld,Wikipedia,Even today the design of the Class AT 3 accumulator cars (later DRG Class ETA 178) is associated with the name of Wittfeld.,
 RS-074-018,first_built,1907 (start of the orders),,1907,https://www.psmk.org.pl/?p=355,history society,had ordered in 1907-1914 years 178 accumulator mobile units,
 RS-074-018,last_built,1914 (end of the orders),,1914,https://www.psmk.org.pl/?p=355,history society,had ordered in 1907-1914 years 178 accumulator mobile units,
 RS-074-018,number_built,178 battery units ordered (owning society),,,https://www.psmk.org.pl/?p=355,history society,had ordered in 1907-1914 years 178 accumulator mobile units,
-RS-074-018,number_built,168 double railcars of the Wittfeld type (museum),,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,museum,insgesamt 168 Doppeltriebwagen der Bauart „Wittfeld“,"168 double railcars of the ""Wittfeld"" type in all"
-RS-074-018,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=de,museum,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-074-018,number_built,168 double railcars of the Wittfeld type (museum),,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,museum,insgesamt 168 Doppeltriebwagen der Bauart „Wittfeld“,"168 double railcars of the ""Wittfeld"" type in all"
+RS-074-018,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/55867.pdf?lang=en,museum,1435 mm (Normalspur),1435 mm (standard gauge)
 RS-074-018,length,25.650 m over buffers (unit Ma 090802),mm,1913,https://www.psmk.org.pl/?p=355,history society,25.650 mm,
 RS-074-018,weight,60 t (unit Ma 090802),t,1913,https://www.psmk.org.pl/?p=355,history society,60 t,
 RS-074-018,power,2 x 62 kW nominal (unit Ma 090802),kW,1913,https://www.psmk.org.pl/?p=355,history society,2×62 kW,
 RS-074-018,top_speed,60 km/h maximum (unit Ma 090802; service or design not stated),km/h,1913,https://www.psmk.org.pl/?p=355,history society,60 km/h,
 RS-074-018,fuel_or_current,"batteries, 560 V nominal; theoretical range about 200 km",V,1913,https://www.psmk.org.pl/?p=355,history society,560 V =,
-RS-074-018,fuel_or_current,at first little more than 100 km on one charge,km,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,museum,Zunächst überschritt die Reichweite der Züge mit einer Ladung kaum mehr als 100 Kilometer.,At first the range of the trains on one charge was hardly more than 100 kilometers.
+RS-074-018,fuel_or_current,at first little more than 100 km on one charge,km,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,museum,Zunächst überschritt die Reichweite der Züge mit einer Ladung kaum mehr als 100 Kilometer.,At first the range of the trains on one charge was hardly more than 100 kilometers.
 RS-074-018,capacity,90 seats (unit Ma 090802),,1913,https://www.psmk.org.pl/?p=355,history society,90,
-RS-074-018,what_it_pulled,"passenger service, mainly on branch lines",,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=de,museum,vor allem für den Nebenbahndienst,above all for branch-line service
+RS-074-018,what_it_pulled,"passenger service, mainly on branch lines",,,https://berlin.museum-digital.de/pdf/object/9108.pdf?lang=en,museum,vor allem für den Nebenbahndienst,above all for branch-line service
 RS-074-018,retired,in service until the early 1960s (class),,,https://en.wikipedia.org/wiki/Gustav_Wittfeld,Wikipedia,They were still in service until the early 1960s.,
 RS-074-018,retired,1959 (preserved unit Ma 090802),,1959,https://www.psmk.org.pl/?p=355,history society,Pulled out of service in 1959,
 RS-074-018,survivors_today,"1: unit Ma 090802, owned by the Polish society PSMK, which calls it the only one left (page read December 25, 2026)",,2026,https://www.psmk.org.pl/?p=355,history society,is the only remaining vehicle of this type in the world,
-RS-074-019,name,Fliegender Hamburger (DRG SVT 877),,,https://sachsen.museum-digital.de/pdf/object/12785.pdf?lang=de,museum,Fliegender Hamburger,Flying Hamburger
-RS-074-019,kind,railcar and multiple unit,,,https://sachsen.museum-digital.de/pdf/object/12785.pdf?lang=de,museum,sechsachsiger dieselelektrischer Doppeltriebwagen,six-axle diesel-electric double railcar
+RS-074-019,name,Fliegender Hamburger (DRG SVT 877),,,https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877-1,museum,Fliegender Hamburger – VT 877,Flying Hamburger – VT 877
+RS-074-019,kind,railcar and multiple unit,,,https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877-1,museum,"The two-coach railcar Fliegender Hamburger, delivered by the WUMAG company in Görlitz in 1932",
 RS-074-019,country,Germany,,,https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877-1,museum,Deutsche Reichsbahn created an early high-speed rail network in the 1930s.,
 RS-074-019,railroad,Deutsche Reichsbahn,,,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,Wikipedia,ordered by the Deutsche Reichsbahn-Gesellschaft in 1932,
 RS-074-019,maker,"WUMAG, Görlitz",,1932,https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877-1,museum,delivered by the WUMAG company in Görlitz in 1932,
 RS-074-019,first_built,1932,,1932,https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877-1,museum,delivered by the WUMAG company in Görlitz in 1932,
 RS-074-019,number_built,1 two-car set,,,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,Wikipedia,One 2-car set,
 RS-074-019,wheel_arrangement,2′Bo′2′,,,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,Wikipedia,2′Bo′2′,
-RS-074-019,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/12785.pdf?lang=de,museum,1435 mm,
+RS-074-019,track_gauge,1435 mm,mm,,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-074-019,length,"41,920 mm over buffers",mm,,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,Wikipedia,"41,920 mm (137 ft 6+3⁄8 in)",
 RS-074-019,weight,85.0 t in service,t,,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,Wikipedia,85.0 t (83.7 long tons; 93.7 short tons),
 RS-074-019,power,"604 kW, two engines together",kW,,https://en.wikipedia.org/wiki/DRG_Class_SVT_877,Wikipedia,The two engines developed a combined power of 604 kW (810 hp).,
@@ -318,12 +335,12 @@ RS-074-020,wheel_arrangement,"two axles, 19.6 m wheelbase",m,,https://en.wikiped
 RS-074-020,length,25.85 m,m,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,25.85 m (84 ft 9+3⁄4 in),
 RS-074-020,weight,20.3 t,t,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,20.3 t (20.0 long tons; 22.4 short tons),
 RS-074-020,power,600 hp,hp,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,600 hp (450 kW),
-RS-074-020,top_speed,record: 230.2 km/h,km/h,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,it set a new world railway speed record of 230.2 km/h (143.0 mph),
+RS-074-020,top_speed,record: 230.2 km/h,km/h,1931,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,it set a new world railway speed record of 230.2 km/h (143.0 mph),
 RS-074-020,top_speed,test run after rebuilding: 180 km/h,km/h,1933,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,This version of the vehicle reached 180 km/h (110 mph) at the beginning of 1933.,
 RS-074-020,fuel_or_current,"petrol aircraft engines driving a propeller, as first built",,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,As originally built it had two conjoined BMW IV 6-cylinder petrol aircraft engines,
 RS-074-020,capacity,up to 40 passengers,,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,The railcar could carry up to 40 passengers,
 RS-074-020,known_faults,could not climb steep gradients on its propeller,,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,the vehicle could not use its propeller to climb steep gradients,
-RS-074-020,known_faults,open propeller a danger in crowded stations,,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,the dangers of using an open propeller in crowded railway stations.,
+RS-074-020,known_faults,open propeller a danger in crowded stations,,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,the dangers of using an open propeller in crowded railway stations,
 RS-074-020,retired,"1939, taken apart",,1939,https://www.lindahall.org/franz-kruckenberg/,other site,"in 1939, it was decommissioned and dismantled",
 RS-074-020,why_replaced,the Reichsbahn chose to develop its own fast railcar,,,https://en.wikipedia.org/wiki/Schienenzeppelin,Wikipedia,the Deutsche Reichsbahn-Gesellschaft decided to go their own way in developing a high-speed railcar,
 RS-074-020,survivors_today,"none: dismantled in 1939 (page read December 25, 2026)",,2026,https://www.lindahall.org/franz-kruckenberg/,other site,"in 1939, it was decommissioned and dismantled",
@@ -331,26 +348,30 @@ RS-074-021,name,Luxtorpeda (PKP class SAx),,,https://en.wikipedia.org/wiki/Luxto
 RS-074-021,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,Due to the lack of buffers and couplings it was impossible to join the railcars together,
 RS-074-021,country,Poland,,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,In 1936 Fablok built five Polish Luxtorpedas under his guidance.,
 RS-074-021,railroad,PKP (Polish State Railways),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,PKP,
-RS-074-021,maker,Austro-Daimler (first car); Fablok (five cars),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,Pierwsza Fabryka Lokomotyw w Polsce Sp. Akc. (Fablok),
+RS-074-021,maker,"Fablok, Chrzanów (five cars)",,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,Pierwsza Fabryka Lokomotyw w Polsce Sp. Akc. (Fablok),
 RS-074-021,designer,Klemens Stefan Sielecki (Fablok cars),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,"Klemens Stefan Sielecki, an engineer at The First Factory of Locomotives in Poland Ltd.",
-RS-074-021,first_built,1933 (Austro-Daimler car),,1933,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,"In April 1933, Austrian company",
+RS-074-021,first_built,1933 (Austro-Daimler car brought to Poland),,1933,https://dzieje.pl/node/166877,magazine,"Wszystko zaczęło się od wagonu spalinowego marki Austro-Daimler-Puch, sprowadzonego z Austrii w 1933 roku.",It all began with an Austro-Daimler-Puch railcar brought from Austria in 1933.
 RS-074-021,last_built,1936 (Fablok cars),,1936,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,In 1936 Fablok built five Polish Luxtorpedas under his guidance.,
-RS-074-021,number_built,6: 1 by Austro-Daimler and 5 by Fablok,,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,In 1936 Fablok built five Polish Luxtorpedas under his guidance.,
+RS-074-021,number_built,5 by Fablok,,,https://dzieje.pl/node/166877,magazine,"zbudowano w pierwszej polskiej fabryce lokomotyw Fablok pięć podobnych, ale ulepszonych pojazdów","five similar but improved vehicles were built at the first Polish locomotive works, Fablok"
 RS-074-021,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-074-021,length,22.5 m,m,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,22.5 m (74 ft),
 RS-074-021,weight,19.6 t (Austro-Daimler),t,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,19.6 t (19.3 long tons; 21.6 short tons),
 RS-074-021,weight,22 t (Fablok),t,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,22 t (22 long tons; 24 short tons),
 RS-074-021,power,2 x 80 PS (Austro-Daimler),PS,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,"80 PS (59 kW; 79 hp) @ 3,000 rpm ea.",
-RS-074-021,power,2 x 125 PS (Fablok),PS,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,"125 PS (92 kW; 123 hp) @ 1,350 rpm ea.",
+RS-074-021,power,2 x 125 PS (Fablok),PS,,https://dzieje.pl/node/166877,magazine,zaopatrzony w dwa silniki wysokoprężne MAN o mocy 125 KM każdy,fitted with two MAN diesel engines of 125 hp each
 RS-074-021,top_speed,maximum: 115 km/h (Fablok),km/h,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,115 km/h (71 mph),
 RS-074-021,top_speed,service: 100-105 km/h,km/h,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,with 100–105 km/h (62–65 mph) set as a practical operational maximum.,
 RS-074-021,top_speed,trials: 120 km/h (Fablok),km/h,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,The maximum speed reached by Fablok-built railcars during trials was 120 km/h,
-RS-074-021,fuel_or_current,petrol (first car); diesel (Fablok cars),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,It was decided to power Polish-built Luxtorpedas by diesel engines,
+RS-074-021,fuel_or_current,diesel (Fablok cars),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,It was decided to power Polish-built Luxtorpedas by diesel engines,
 RS-074-021,capacity,56 seats + 18 folding (Austro-Daimler),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,56 + 18 folding,
 RS-074-021,capacity,52-56 seats + 4 folding (Fablok),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,52–56 + 4 folding,
 RS-074-021,what_it_pulled,"passenger runs from Kraków to Zakopane, Warsaw, Katowice and mountain resorts",,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,"Luxtorpedas also ran from Kraków to Warsaw, Katowice, other mountain resorts and Krynica via Tarnów.",
 RS-074-021,known_faults,could not be coupled together: no buffers or couplings,,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,Due to the lack of buffers and couplings it was impossible to join the railcars together,
-RS-074-021,retired,last car in Poland (90081) scrapped around 1954,,1954,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,It was scrapped around 1954.,
+RS-074-021,retired,last two cars scrapped around 1954,,1954,https://dzieje.pl/node/166877,magazine,Były one bardzo zniszczone i ok. 1954 r. zostały zezłomowane.,They were badly damaged and were scrapped around 1954.
+RS-074-021,maker,Austro-Daimler (first car),,1933,https://dzieje.pl/node/166877,magazine,"Wszystko zaczęło się od wagonu spalinowego marki Austro-Daimler-Puch, sprowadzonego z Austrii w 1933 roku.",It all began with an Austro-Daimler-Puch railcar brought from Austria in 1933.
+RS-074-021,number_built,1 by Austro-Daimler,,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,Austro-Daimler: 1; Fablok: 5;,
+RS-074-021,weight,"21 t (Fablok, from a 1936 magazine)",,1936,https://dzieje.pl/node/166877,magazine,przy 54 miejscach pasażerskich waży tylko 21 ton i rozwija szybkość 115 km/h,with 54 passenger seats it weighs only 21 tonnes and reaches a speed of 115 km/h
+RS-074-021,fuel_or_current,petrol (Austro-Daimler car),,,https://en.wikipedia.org/wiki/Luxtorpeda,Wikipedia,2 × petrol,
 RS-074-022,name,Árpád railcar,,1934,https://library.hungaricana.hu/en/view/ORSZ_KOZL_Sk_1985_Nagyvas_vontat/?pg=357,museum,"In 1934, the Ganz factory developed the Árpád type rapid railcar with bogies",
 RS-074-022,kind,railcar and multiple unit,,1934,https://library.hungaricana.hu/en/view/ORSZ_KOZL_Sk_1985_Nagyvas_vontat/?pg=357,museum,"In 1934, the Ganz factory developed the Árpád type rapid railcar with bogies",
 RS-074-022,country,Hungary,,,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=16,museum,MÁV has bought the two railcars and made them run on the line Budapest-Vienna.,
@@ -363,7 +384,7 @@ RS-074-022,wheel_arrangement,"eight wheels, on bogies",,,https://library.hungari
 RS-074-022,power,"220 hp, six-cylinder engine",lóerő (hp),,https://telex.hu/eszkombajn/2023/08/26/sinbusz-ganz-mavag-arpad-vonat,magazine,"220 lóerős, hathengeres dízelmotor",220-horsepower six-cylinder diesel engine
 RS-074-022,top_speed,trial run: 131 km/h at one point on the first trip to Komárom,km/h,1934,https://telex.hu/eszkombajn/2023/08/26/sinbusz-ganz-mavag-arpad-vonat,magazine,"Az Árpád első, komáromi útján egy ponton 131 km/órával ment","On its first trip, to Komárom, the Árpád went at 131 km/h at one point"
 RS-074-022,fuel_or_current,diesel,,,https://telex.hu/eszkombajn/2023/08/26/sinbusz-ganz-mavag-arpad-vonat,magazine,"220 lóerős, hathengeres dízelmotor",220-horsepower six-cylinder diesel engine
-RS-074-022,what_it_pulled,"fast passenger service Budapest-Vienna, 2 h 50 min",,,https://telex.hu/eszkombajn/2023/08/26/sinbusz-ganz-mavag-arpad-vonat,magazine,a Budapest–Bécs távot 2 óra 50 perc alatt teheti meg az Árpád,the Árpád can cover the Budapest–Vienna distance in 2 hours 50 minutes
+RS-074-022,what_it_pulled,fast passenger service Budapest-Vienna,,,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=16,museum,MÁV has bought the two railcars and made them run on the line Budapest-Vienna.,
 RS-074-022,retired,three cars destroyed in the siege of Budapest; three went abroad,,,https://telex.hu/eszkombajn/2023/08/26/sinbusz-ganz-mavag-arpad-vonat,magazine,"Három kocsi elpusztult Budapest ostromakor, három pedig külföldre került","Three cars were destroyed in the siege of Budapest, and three ended up abroad"
 RS-074-023,name,Slovenská strela (ČSD M 290.0),,,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,Motorový železniční vůz M 290.002 zvaný Slovenská strela z roku 1936 je výrobkem kopřivnické automobilky TATRA.,"Motor railway car M 290.002, called Slovenská strela, from 1936 is a product of the Kopřivnice car maker TATRA."
 RS-074-023,kind,railcar and multiple unit,,,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,Motorový železniční vůz,Motor railway car
@@ -375,15 +396,16 @@ RS-074-023,first_built,1936,,1936,https://csg.com/en/news/the-repaired-slovenska
 RS-074-023,number_built,2,,,https://csg.com/en/news/the-repaired-slovenska-strela-is-returning-to-koprivnice,magazine,manufactured in 1936 in the Kopřivnice Tatra in only two units,
 RS-074-023,wheel_arrangement,(1A)′ (A1)′,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_M_290.0,Wikipedia,(1A)′ (A1)′,
 RS-074-023,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_M_290.0,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
-RS-074-023,top_speed,maximum: 130 km/h,km/h,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_M_290.0,Wikipedia,maximum speed of 130 kilometres per hour (81 mph),
+RS-074-023,top_speed,service: up to 130 km/h on the Prague-Bratislava express run,km/h,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_M_290.0,Wikipedia,maximum speed of 130 kilometres per hour (81 mph),
 RS-074-023,top_speed,"record: 148 km/h on May 13, 1936",km/h,1936,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,se 13. 5. 1936 uskutečnil rychlostní rekord 148 km/h,on 13 May 1936 the speed record of 148 km/h was made
 RS-074-023,fuel_or_current,petrol engines with a patented hybrid electromechanical drive,,,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,patentovaný hybridní elektromechanický pohon,patented hybrid electromechanical drive
 RS-074-023,fuel_or_current,"T 68 petrol engine, adapted from the T 67 diesel",,,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,Benzínový motor typu T 68 vznikl úpravou dieselového motoru T 67,The T 68 petrol engine was made by adapting the T 67 diesel engine
 RS-074-023,capacity,72 seats originally,,,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,Z původního počtu 72 sedadel,From the original number of 72 seats
-RS-074-023,what_it_pulled,express service between Prague and Bratislava,,1936,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,Strela jezdila mezi Prahou a Bratislaví,The Strela ran between Prague and Bratislava
+RS-074-023,what_it_pulled,ran between Prague and Bratislava,,1936,https://pamatky.npu.cz/pdfs/pam/2022/04/04.pdf,engineering journal,Strela jezdila mezi Prahou a Bratislaví,The Strela ran between Prague and Bratislava
 RS-074-023,retired,M 290.001 in 1953,,1953,https://en.wikipedia.org/wiki/%C4%8CSD_Class_M_290.0,Wikipedia,The M 290.001 was taken out of service in 1953,
 RS-074-023,retired,M 290.002 in 1960,,1960,https://en.wikipedia.org/wiki/%C4%8CSD_Class_M_290.0,Wikipedia,the M290.002 in 1960.,
 RS-074-023,survivors_today,"1: M 290.002, kept in Kopřivnice (page read December 25, 2026)",,2026,https://csg.com/en/news/the-repaired-slovenska-strela-is-returning-to-koprivnice,magazine,"they were designated M 290.001 and M 290.002, with the latter still existing today.",
+RS-074-023,what_it_pulled,express service,,1936,https://en.wikipedia.org/wiki/%C4%8CSD_Class_M_290.0,Wikipedia,were used on newly introduced express train,
 RS-074-024,name,Uerdingen railbus (DB VT 95 and VT 98),,,https://en.wikipedia.org/wiki/Uerdingen_railbus,Wikipedia,"557 single-motored Class VT 95.9 units were built, as well as 564 Class VB 142 trailer cars",
 RS-074-024,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Uerdingen_railbus,Wikipedia,"These vehicles were diesel-powered, twin-axle railbuses of light construction.",
 RS-074-024,country,Germany (West),,,https://en.wikipedia.org/wiki/Uerdingen_railbus,Wikipedia,for the Deutsche Bundesbahn and private railways,
@@ -426,7 +448,7 @@ RS-074-025,what_it_pulled,"passenger service, mostly on fairly level routes",,,h
 RS-074-025,known_faults,short range on hilly lines,,,https://en.wikipedia.org/wiki/DB_Class_ETA_150,Wikipedia,They were rarely used on hilly lines owing to the resultant high current consumption and hence limited range.,
 RS-074-025,retired,1995,,1995,https://en.wikipedia.org/wiki/DB_Class_ETA_150,Wikipedia,1955–1995,
 RS-074-025,survivors_today,"several, including 515 556 at Bochum-Dahlhausen (as of December 21, 2026)",,2026,https://en.wikipedia.org/wiki/DB_Class_ETA_150,Wikipedia,515 556-9 and 815 672-1,
-RS-074-026,name,DB class VT 11.5 TEE trainset,,,https://deutschebahnstiftung.de/resource/blob/13010794/909bb479ca9dad719ef46686c6bd40af/180726-TEE-trifft-Vindobona-in-DB-Museum-data.pdf,museum,der von der Deutschen Bundesbahn konzipierten Dieseltriebzug VT 11.5,the VT 11.5 diesel trainset conceived by the Deutsche Bundesbahn
+RS-074-026,name,DB class VT 11.5 TEE trainset,,,https://deutschebahnstiftung.de/resource/blob/13010794/909bb479ca9dad719ef46686c6bd40af/180726-TEE-trifft-Vindobona-in-DB-Museum-data.pdf,museum,der von der Deutschen Bundesbahn konzipierte Dieseltriebzug VT 11.5,the VT 11.5 diesel trainset conceived by the Deutsche Bundesbahn
 RS-074-026,kind,railcar and multiple unit,,,https://deutschebahnstiftung.de/resource/blob/13010794/909bb479ca9dad719ef46686c6bd40af/180726-TEE-trifft-Vindobona-in-DB-Museum-data.pdf,museum,Dieseltriebzug VT 11.5,VT 11.5 diesel trainset
 RS-074-026,country,Germany (West),,,https://en.wikipedia.org/wiki/DB_Class_VT_11.5,Wikipedia,built by Deutsche Bundesbahn (DB) in 1957,
 RS-074-026,railroad,Deutsche Bundesbahn,,,https://en.wikipedia.org/wiki/DB_Class_VT_11.5,Wikipedia,built by Deutsche Bundesbahn (DB) in 1957,
@@ -450,6 +472,7 @@ RS-074-026,what_it_pulled,InterCity services until the end of the 1970s,,,https:
 RS-074-026,known_faults,turbine power cars (class 602): technical trouble and higher fuel use,,,https://en.wikipedia.org/wiki/DB_Class_VT_11.5,Wikipedia,Since the turbines caused some problems and had higher fuel consumption,
 RS-074-026,retired,1988 (DB) or 1991 (DR),,1988,https://en.wikipedia.org/wiki/DB_Class_VT_11.5,Wikipedia,1957 to 1988 (DB) or 1991 (DR),
 RS-074-026,survivors_today,"one trainset preserved by DB, and car 5012 (as of October 19, 2026)",,2026,https://en.wikipedia.org/wiki/DB_Class_VT_11.5,Wikipedia,One trainset has been preserved in operating condition by DB,
+RS-074-026,weight,214 t in service (Wikipedia data box),,,https://en.wikipedia.org/wiki/DB_Class_VT_11.5,Wikipedia,214 t (211 long tons; 236 short tons),
 RS-074-027,name,PKP class EN57,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2912-1464/c/Terczynski.pdf,engineering journal,"(seria EN57, typ 5B/6B produkcji Pafawagu)","(series EN57, type 5B/6B made by Pafawag)"
 RS-074-027,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/PKP_class_EN57,Wikipedia,Each unit can seat up to 212 passengers.,
 RS-074-027,country,Poland,,,https://en.wikipedia.org/wiki/PKP_class_EN57,Wikipedia,They were built by Pafawag works in Wrocław.,
@@ -480,21 +503,23 @@ RS-074-028,maker,Rautaruukki-Transtech (assembly of the first two),,,https://en.
 RS-074-028,maker,Fiat Ferroviaria (the rest),,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,The rest of the series of eighteen EMUs were built by Fiat Ferroviaria,
 RS-074-028,designer,based on the Italian ETR 460,,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,its design is based on the ETR 460,
 RS-074-028,first_built,1992-1994 (first two units),,1992,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,1992–1994,
-RS-074-028,last_built,2006,,2006,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,The last eight trains were ordered in 2002 and delivered in 2004–2006,
-RS-074-028,number_built,18 six-car units,,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,18 six-carriage units,
+RS-074-028,last_built,2006 (last deliveries),,2006,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,The last eight trains were ordered in 2002 and delivered in 2004–2006,
+RS-074-028,number_built,18 six-car units,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,engineering journal,Ostatecznie zakupiono 18 zespołów Pendolino,In the end 18 Pendolino sets were bought
 RS-074-028,price_new,70 million FIM per unit,FIM,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,the latter was chosen due to its lower price (70 million FIM per unit) and because it was already running.,
 RS-074-028,wheel_arrangement,(1A)(A1)+(1A)(A1)+2′2′+2′2′+(1A)(A1)+(1A)(A1),,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,(1A)(A1)+(1A)(A1)+2′2′+2′2′+(1A)(A1)+(1A)(A1),
-RS-074-028,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,"1,524 mm (5 ft)",
-RS-074-028,length,158.90 m per unit,m,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,158.90 m (521 ft 4 in),
-RS-074-028,weight,328 t per unit,t,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,328 t (323 long tons; 362 short tons),
-RS-074-028,power,"4,000 kW",kW,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,"4,000 kW (5,400 hp)",
-RS-074-028,top_speed,maximum: 220 km/h,km/h,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,220 km/h (140 mph),
+RS-074-028,track_gauge,"1,524 mm",mm,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,engineering journal,1524 mm,
+RS-074-028,length,158.90 m per unit,m,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,engineering journal,158 900 mm,
+RS-074-028,weight,328 t per unit,t,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,engineering journal,328 t,
+RS-074-028,power,"4,000 kW",kW,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,engineering journal,4000 kW,
+RS-074-028,top_speed,service: 220 km/h,km/h,,https://vr.fi/en/trains/pendolino,railway company,"In Finland, the speed limit for Pendolino trains in passenger service is 220 km/h.",
 RS-074-028,top_speed,record (test): 242 km/h,km/h,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,The highest speed ever reached by the class has been 242 km/h (150 mph) during testing.,
 RS-074-028,fuel_or_current,25 kV 50 Hz AC,kV,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,25 kV 50 Hz AC,
 RS-074-028,capacity,"309 seats per unit, raised from 264",,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,The number of seats was increased from 264 to 309,
 RS-074-028,what_it_pulled,passenger services to Finland's major cities,,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,"The trains serve most of Finland's major cities such as Helsinki, Turku, Oulu and Joensuu",
 RS-074-028,known_faults,trouble with the tilting system and the couplers,,,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,mostly caused by technical problems with the tilting system and the couplers.,
 RS-074-028,known_faults,"more failures in winter, as a VR manager said in 2011",,2011,https://en.wikipedia.org/wiki/VR_Class_Sm3,Wikipedia,are more prone to failures especially during winter.,
+RS-074-028,capacity,262 seats per unit (journal),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-63922787-5104-4cf3-b259-d2ab2d7733c2/c/Graff_Pociagi.pdf,engineering journal,262,
+RS-074-028,capacity,up to 287 passengers per unit (Alstom),,,https://alstom.com/cn/node/48251,maker,carries up to 287 passengers at 220 km/h,
 RS-074-029,name,DB class 403 / ET 403 (1973),,,https://www.nordkurier.de/regional/neustrelitz/neustrelitzer-bahnwerker-restaurieren-%22entenschnabel%22-1267565,magazine,Mit dem Lufthansa Airport Express ET 403 hat das Neustrelitzer Netinera Bahnwerk,With the Lufthansa Airport Express ET 403 the Netinera works at Neustrelitz has
 RS-074-029,kind,railcar and multiple unit,,1973,https://trid.trb.org/view/13234,engineering journal,ULTRA-MODERN LIGHT-WEIGHT CONSTRUCTIONAL FEATURES APPLIED TO DB 200 KM/H ELECTRIC TRAIN SETS,
 RS-074-029,country,Germany (West),,,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,commissioned by the Deutsche Bundesbahn in the 1970s,
@@ -515,9 +540,9 @@ RS-074-029,what_it_pulled,InterCity services,,,https://en.wikipedia.org/wiki/DB_
 RS-074-029,what_it_pulled,airport trains for Lufthansa between Düsseldorf and Frankfurt,,,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,a shuttle service connecting the airports of Düsseldorf and Frankfurt,
 RS-074-029,known_faults,tilting gear shut off,,,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,The tilting mechanism was shut off because it did not fulfil expectations.,
 RS-074-029,known_faults,fixed train length could not follow passenger numbers,,,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,The impossibility of reacting to fluctuating passenger numbers soon made the trainsets prohibitive and impractical.,
-RS-074-029,retired,1993,,1993,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,Usage ended in 1993 due to increasing corrosion of the aluminium sheets.,
-RS-074-029,replaced_by,trains with class 111 locomotives,,,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,replaced by Class 111 locomotives,
-RS-074-029,why_replaced,growing corrosion of the aluminum sheets,,,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,Usage ended in 1993 due to increasing corrosion of the aluminium sheets.,
+RS-074-029,retired,"1993, because of growing corrosion of the aluminum sheets",,1993,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,Usage ended in 1993 due to increasing corrosion of the aluminium sheets.,
+RS-074-029,replaced_by,"trains with class 111 locomotives, on InterCity work from 1979",,1979,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,They were removed from IC services in 1979 and replaced by Class 111 locomotives,
+RS-074-029,why_replaced,InterCity trains gained second class in 1979,,1979,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,when the IC '79 scheme introduced the 2nd class on previously 1st class-only IC services.,
 RS-074-029,survivors_today,"sold in 2001 and in disrepair (as of September 4, 2026)",,2026,https://en.wikipedia.org/wiki/DB_Class_403_(1973),Wikipedia,All trains were finally sold by the Deutsche Bahn in 2001 and have fallen into disrepair.,
 RS-074-030,name,ICE 1 (DB class 401),,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,Deutsche Bahn is the sole operator and owner of ICE 1 trains.,
 RS-074-030,kind,railcar and multiple unit,,,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,"Each trainset comprised two 280-km/h power cars with two double-axle bogies and 9,600 kW output,",
@@ -532,19 +557,20 @@ RS-074-030,last_built,1993,,1993,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,1
 RS-074-030,number_built,60 trainsets,,,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,DB ordered 60 trainsets in a number of tranches:,
 RS-074-030,price_new,about 1.8 billion DM for the first 41 trainsets,DM,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,"The purchase price of the first 41 trainsets ordered was about 1.8 billion DM,",
 RS-074-030,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
-RS-074-030,length,358 m (as now run),m,,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,are 358 meters long and have currently 703 seats.,
+RS-074-030,length,358 m (2021 maker paper),m,2021,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,are 358 meters long and have currently 703 seats.,
 RS-074-030,length,410.70 m with 14 cars,m,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,"A train consisting of 14 cars had a length of 410.70 metres (1,347 ft 5 in).",
 RS-074-030,weight,849 t (train with 12 middle cars),t,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,849 t (836 long tons; 936 short tons),
-RS-074-030,power,"9,600 kW per trainset",kW,,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,"Each trainset comprised two 280-km/h power cars with two double-axle bogies and 9,600 kW output,",
+RS-074-030,power,"9,600 kW per trainset (as built)",kW,,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,"Each trainset comprised two 280-km/h power cars with two double-axle bogies and 9,600 kW output,",
 RS-074-030,pulling_force,200 kN starting,kN,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,"the largest starting tractive effort 200 kN (45,000 lbf)",
 RS-074-030,top_speed,design: 280 km/h,km/h,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,bogies and brakes were designed to 280 km/h (175 mph),
-RS-074-030,top_speed,test: 288 km/h,km/h,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,The trainset reached 288 km/h (179 mph).,
+RS-074-030,top_speed,"test: 288 km/h by a shortened train in Switzerland, 2007",km/h,2007,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,The trainset reached 288 km/h (179 mph).,
 RS-074-030,fuel_or_current,15 kV 16.7 Hz AC overhead line,kV,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,15 kV 16.7 Hz AC,
-RS-074-030,capacity,"703 seats per trainset (maker, 2021 paper)",,,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,are 358 meters long and have currently 703 seats.,
+RS-074-030,capacity,"703 seats per trainset (maker, 2021 paper)",,2021,https://assets.new.siemens.com/siemens/assets/api/uuid:a74d2d00-3648-4bad-b07f-03c49e84607f/FINAL-Background-information-30-years-ICE-cwo.pdf,maker,are 358 meters long and have currently 703 seats.,
 RS-074-030,capacity,743 seats with 12 middle cars (Wikipedia),,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,743 seats,
 RS-074-030,what_it_pulled,"high-speed passenger service, from June 2, 1991",,1991,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,"The first regularly scheduled ICE train, Münchner Kindl, departed from Hamburg-Altona in Hamburg at 5.53 am on 2 June 1991.",
 RS-074-030,retired,trainset 51 destroyed in the Eschede disaster of 1998,,1998,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,One of the 60 trainsets (trainset 51) was destroyed in the 1998 Eschede train disaster,
-RS-074-030,survivors_today,"59 trainsets listed; class due to serve until at least 2030 (as of December 21, 2026)",,2026,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,There are currently 59 units of twelve intermediate cars.,
+RS-074-030,survivors_today,"59 trainsets (as of December 21, 2026)",,2026,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,There are currently 59 units of twelve intermediate cars.,
+RS-074-030,top_speed,test: 310 km/h between Fulda and Würzburg,,,https://en.wikipedia.org/wiki/ICE_1,Wikipedia,where they reached speeds of 310 km/h (195 mph).,
 RS-074-031,name,X 2000 (SJ class X2),,,https://www.railwaygroup.kth.se/polopoly_fs/1.362145.1550158386!/Menu/general/column-content/attachment/OH%20X2000%20121121_EA4.pdf,other site,X 2000 = X2-tåget + service,X 2000 = the X2 train + service
 RS-074-031,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/X_2000,Wikipedia,an electric high-speed tilting train operated by SJ in Sweden,
 RS-074-031,country,Sweden,,,https://en.wikipedia.org/wiki/X_2000,Wikipedia,an electric high-speed tilting train operated by SJ in Sweden,
