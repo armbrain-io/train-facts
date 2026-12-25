@@ -30,3 +30,6 @@
 
 ## Skipped
 - No site refused the browser or the fetcher, and no CAPTCHA was met. A web search listed copies of Chinese library scans on other sites; none was opened.
+
+## After the check
+- 103 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
