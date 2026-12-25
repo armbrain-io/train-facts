@@ -5330,18 +5330,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Smiley.toerist, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ligne_d'Auteuil_3.jpg>
   - Saved as: files/40-032-P1 (stories 40-032)
+- **CPA-Gare de Courcelles-Ceinture.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Cadot, Paris, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CPA-Gare_de_Courcelles-Ceinture.jpg>
+  - Saved as: files/40-033-P1 (stories 40-033, 40-035, 42-040)
 - **Vue officielle a vol d'oiseau de l'exposition universelle de 1867.jpg**
   - License: Public domain
   - Rights holder: Eugène Ciceri and Philippe Benoist
   - Credit line: Eugène Ciceri and Philippe Benoist, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Vue_officielle_a_vol_d'oiseau_de_l'exposition_universelle_de_1867.jpg>
   - Saved as: files/40-034-P1 (stories 40-034)
-- **CPA-Gare de Courcelles-Ceinture.jpg**
-  - License: Public domain
-  - Rights holder: Cadot, Paris
-  - Credit line: Cadot, Paris, Public domain, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:CPA-Gare_de_Courcelles-Ceinture.jpg>
-  - Saved as: files/40-035-P1 (stories 40-035)
 - **Caillebotte-PontdeL'Europe-Geneva.jpg**
   - License: Public domain
   - Rights holder: Gustave Caillebotte
@@ -5372,6 +5372,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: TouN, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tunnel_de_Saint_Irénée_tête_Saône.jpg>
   - Saved as: files/40-038-P2 (stories 40-038)
+- **Embarcadère du Chemin de Fer de l'Est à Paris, G.52944.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Paris Musées, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Embarcad%C3%A8re_du_Chemin_de_Fer_de_l'Est_%C3%A0_Paris,_G.52944.jpg>
+  - Saved as: files/41-003-P1 (stories 41-003)
 - **Aff ciwl orient express4 jw.jpg**
   - License: Public domain
   - Rights holder: Jules Chéret
@@ -5588,6 +5594,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Chabe01, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_Montargis_1.jpg>
   - Saved as: files/42-026-P1 (stories 42-026)
+- **La voiture de M. Herriot assaillie par la foule gare Saint Lazare - btv1b9022856m.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Agence Meurisse, Bibliothèque nationale de France, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_voiture_de_M._Herriot_assaillie_par_la_foule_gare_Saint_Lazare_-_btv1b9022856m.jpg>
+  - Saved as: files/42-038-P1 (stories 42-038)
 - **Adler Originalfoto.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -5600,12 +5612,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: J. J. Lechner, Nuremberg, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Zinkographie_-_Ankunft_des_Adlers_in_F%C3%BCrth_-Lechner_-_1835.jpg>
   - Saved as: files/43-006-P1 (stories 43-006)
+- **Ludwigsbahnhof Fuerth 1835.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Urmelbeauftragter
+  - Credit line: Urmelbeauftragter, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ludwigsbahnhof_Fuerth_1835.JPG>
+  - Saved as: files/43-007-P1 (stories 43-007)
 - **Eröffnung Leipzig Dresdner Bahn.jpg**
   - License: Public domain
   - Rights holder: Unknown author
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Eröffnung_Leipzig_Dresdner_Bahn.jpg>
   - Saved as: files/43-011-P1 (stories 43-011)
+- **20080405065DR Dresden-Übigau Maschinenbauanstalt.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Jörg Blobelt
+  - Credit line: Jörg Blobelt, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20080405065DR_Dresden-%C3%9Cbigau_Maschinenbauanstalt.jpg>
+  - Saved as: files/43-012-P1 (stories 43-012)
 - **Adolph Menzel - Die Berlin-Potsdamer Bahn - Google Art Project.jpg**
   - License: Public domain
   - Rights holder: Adolph von Menzel
@@ -5654,6 +5678,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Kleeblatt187, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hp-Radebeul-Weintraube-view-towards-Dresden.JPG>
   - Saved as: files/43-025-P1 (stories 43-025)
+- **20220428.Eisenbahnbrücke Riesa.-011.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Christian Gebhardt (Bybbisch94)
+  - Credit line: Christian Gebhardt (Bybbisch94), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20220428.Eisenbahnbr%C3%BCcke_Riesa.-011.jpg>
+  - Saved as: files/43-027-P1 (stories 43-027)
 - **19857-Niederau-1915-Eisenbahntunnel-Brück & Sohn Kunstverlag.jpg**
   - License: CC0
   - Rights holder: Brück & Sohn Kunstverlag Meißen
@@ -5726,6 +5756,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L'engoulevent, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Neuer_und_alter_Bahnhof_Berlin-Westend.JPG>
   - Saved as: files/44-002-P1 (stories 44-002)
+- **Siemens locomotive 1879.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Zenfox
+  - Credit line: Zenfox, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Siemens_locomotive_1879.jpg>
+  - Saved as: files/44-003-P1 (stories 44-003)
 - **S-Bahn Berlin Grunewald.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Jcornelius
@@ -5846,6 +5882,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: MdE, CC BY-SA 3.0 de, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Butzbach-Licher_Eisenbahn_mit_GTW_2-6_der_HLB_zum_Rosenfest_Steinfurth.jpg>
   - Saved as: files/44-040-P1 (stories 44-040)
+- **Bundesarchiv Bild 183-R98029, Schienenzeppelin in Berlin.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 DE
+  - Rights holder: Bundesarchiv
+  - Credit line: Bundesarchiv, Bild 183-R98029, CC BY-SA 3.0 DE, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R98029,_Schienenzeppelin_in_Berlin.jpg>
+  - Saved as: files/45-001-P1 (stories 45-001, 45-002)
+- **Bundesarchiv Bild 102-11904, Schienenzeppelin, Förderer.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 DE
+  - Rights holder: Bundesarchiv
+  - Credit line: Bundesarchiv, Bild 102-11904, CC BY-SA 3.0 DE, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-11904,_Schienenzeppelin,_F%C3%B6rderer.jpg>
+  - Saved as: files/45-002-P2 (stories 45-002)
+- **Flug -Nordholz-Hammelburg 2015 by-RaBoe 0998 - Hattenbach.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 DE
+  - Rights holder: Ra Boe / Wikipedia
+  - Credit line: Ra Boe / Wikipedia, CC BY-SA 3.0 DE, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flug_-Nordholz-Hammelburg_2015_by-RaBoe_0998_-_Hattenbach.jpg>
+  - Saved as: files/45-015-P1 (stories 45-015)
 - **LE Hauptbahnhof-4.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Appaloosa
@@ -5858,12 +5912,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: PeterBonn, CC BY-SA 2.0 de, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Flughafen_Köln-Bonn.jpg>
   - Saved as: files/45-021-P1 (stories 45-021)
+- **Bundesarchiv Bild 102-14151, "Fliegender Hamburger", DRG 778.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 DE
+  - Rights holder: Bundesarchiv
+  - Credit line: Bundesarchiv, Bild 102-14151, CC BY-SA 3.0 DE, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14151,_%22Fliegender_Hamburger%22,_DRG_778.jpg>
+  - Saved as: files/45-027-P1 (stories 45-027)
 - **Berlin Hauptbahnhof Ostseite HDR.jpg**
   - License: CC BY 3.0 de
   - Rights holder: Ansgar Koreng
   - Credit line: Ansgar Koreng, CC BY 3.0 de, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Berlin_Hauptbahnhof_Ostseite_HDR.jpg>
   - Saved as: files/45-032-P1 (stories 45-032)
+- **TEE Helvetia Zürich HB 1957.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Brechbühl
+  - Credit line: Brechbühl, ETH-Bibliothek Zürich, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TEE_Helvetia_Z%C3%BCrich_HB_1957.jpg>
+  - Saved as: files/45-034-P1 (stories 45-034)
 - **Foggia - stazione ferroviaria - tettoia.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
