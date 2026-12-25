@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Argentina,1880s,"A trip by sea to Liverpool cost 16 shillings a ton, less than the 20 shillings for the rail trip to the port.",,,Let a long sea leg cost less per ton than a short branch line to the port.,COST-176-003,medium
+Argentina,1960s,,,"Paying freight on the state railways fell from 22.0 million tons in 1966 to 16.8 million in 1967, then was back to 20.9 million in 1969.","Give each line its own job in 1969: Sarmiento moved 119.4 million passengers but 1.6 million tons, while San Martin moved 53.4 million passengers and 5.2 million tons.",ACCT-176-003 ACCT-176-004 SHIP-176-015 SHIP-176-016 SHIP-176-017,high
