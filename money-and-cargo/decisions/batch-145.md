@@ -9,7 +9,7 @@
 ## Choices
 
 - The 1930s tariff table prints its year range only over the price column. The rate rows have no year. The table names no railway, so that field is empty.
-- The tariff column does not print a tonne. The percentage column only works out if the tariff is per tonne; this was checked for all ten lines. Flour works out to 7.30, printed 7.29.
+- The tariff column does not print a tonne. The percentage column only works out if the tariff is per tonne; this was checked for all ten lines. Flour works out to 7.30, printed 7.29, and zinc to 2.41, printed 2.40. The unit is labelled inferred in the rate rows.
 - Ore appears three times at three values. The value is part of the cargo name.
 - Executive pay has no year and no pay period, because the page gives neither.
 - The income table prints no money name. The money quote comes from printed page 106 of the same article, which gives the railway's gross income in pesos.
@@ -41,3 +41,6 @@ Income less costs against the printed net income, National Railways. All printed
 - No fares and no shipments in this batch.
 - No railway rates, fares or pay from before 1877 were found.
 - No pay by job for train crews was found for the 1930s to 1970s.
+
+## After the check
+- 72 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
