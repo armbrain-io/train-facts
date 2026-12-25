@@ -1,0 +1,5 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-159-001,South Africa,Metrorail,2026,"monthly ticket, 1km to 15km",,,,215,R (as printed),month,"A Metrorail monthly ticket for 1km to 15km costs R215 from December 1, 2026, up from R180. Checked December 25, 2026."
+FARE-159-002,South Africa,Metrorail,2026,"monthly ticket, 16km to 40km",,,,266,R (as printed),month,"A Metrorail monthly ticket for 16km to 40km costs R266 from December 1, 2026, up from R220. Checked December 25, 2026."
+FARE-159-003,South Africa,Metrorail,2026,"monthly ticket, 41km to 60km",,,,291,R (as printed),month,"A Metrorail monthly ticket for 41km to 60km costs R291 from December 1, 2026, up from R250. Checked December 25, 2026."
+FARE-159-004,South Africa,Metrorail,2026,"monthly ticket, 61km or more",,,,322,R (as printed),month,"A Metrorail monthly ticket for 61km or more costs R322 from December 1, 2026, up from R280. Checked December 25, 2026."
