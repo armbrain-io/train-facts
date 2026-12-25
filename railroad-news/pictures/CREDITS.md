@@ -6211,7 +6211,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: VivirElTren.es
   - Credit line: VivirElTren.es, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Alvia_S-130_passing_through_station_Busdongo.jpg>
-  - Saved as: files/48-006-P1 (stories 48-006)
+  - Saved as: files/48-006-P1 (stories 48-006, 49-011)
 - **Busdongo estación.jpg**
   - License: CC BY 2.0
   - Rights holder: José Antonio Gil Martínez
@@ -6229,7 +6229,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: King of Hearts
   - Credit line: King of Hearts, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Toledo_station_June_2016_panorama.jpg>
-  - Saved as: files/49-006-P1 (stories 49-006)
+  - Saved as: files/49-006-P1 (stories 49-006, 49-017)
 - **Arnedillo - 003 (30083251824).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Luis Rogelio HM
@@ -6254,6 +6254,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Lozano Manzanedo, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Canfranc_Estación._Puerta_de_acceso.jpg>
   - Saved as: files/49-013-P1 (stories 49-013)
+- **Silo de Fregenal de la Sierra 11.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: 19Tarrestnom65
+  - Credit line: 19Tarrestnom65, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Silo_de_Fregenal_de_la_Sierra_11.jpg>
+  - Saved as: files/49-014-P1 (stories 49-014)
 - **Vall de nuria-ripolles-2009 (8).JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Alberto-g-rovi
@@ -6272,12 +6278,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Zarateman, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hendaya_-_Gare_d%27Hendaye_1.jpg>
   - Saved as: files/49-020-P1 (stories 49-020)
+- **Talgo I diesel train (3).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Patentes Talgo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Talgo_I_diesel_train_(3).jpg>
+  - Saved as: files/49-023-P1 (stories 49-023)
+- **»Virgen de Aranzazu«.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Falk2
+  - Credit line: Falk2, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%C2%BBVirgen_de_Aranzazu%C2%AB.jpg>
+  - Saved as: files/49-025-P1 (stories 49-025)
+- **Estacion de Ponferrada - 2013-05-12 - vivireltren.jpg**
+  - License: CC BY 2.0
+  - Rights holder: VivirElTren.es
+  - Credit line: VivirElTren.es, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_de_Ponferrada_-_2013-05-12_-_vivireltren.jpg>
+  - Saved as: files/49-026-P1 (stories 49-026)
 - **Frontal antigua estación de Atocha.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Robot8A
   - Credit line: Robot8A, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Frontal_antigua_estaci%C3%B3n_de_Atocha.jpg>
   - Saved as: files/49-027-P1 (stories 49-027)
+- **Tren Transcantabrico (01) Oviedo ⁄ Uvieu.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Xuliu Pombar, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_Transcantabrico_(01)_Oviedo_%E2%81%84_Uvieu.jpg>
+  - Saved as: files/49-037-P1 (stories 49-037)
+- **Tren de la Fresa. IMG 0959.1 (8023086066).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Andrés Gómez - Club Ferroviario 241
+  - Credit line: Andrés Gómez - Club Ferroviario 241, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_de_la_Fresa._IMG_0959.1_(8023086066).jpg>
+  - Saved as: files/49-038-P1 (stories 49-038)
+- **Interior de un coche de madera - Tren de la fresa - Madrid 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Javier Perez Montes
+  - Credit line: Javier Perez Montes, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Interior_de_un_coche_de_madera_-_Tren_de_la_fresa_-_Madrid_01.jpg>
+  - Saved as: files/49-038-P2 (stories 49-038)
 - **AVE en Sevilla, en la estación de Santa Justa, tren Serie 100 de Renfe.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Carlos Teixidor Cadenas
@@ -6290,6 +6332,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Falk2, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:J29_337_Bf_Puertollano,_9_100_210.jpg>
   - Saved as: files/49-039-P2 (stories 49-039)
+- **Siemens Velaro high speed.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Kim FOR sure
+  - Credit line: Kim FOR sure, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Siemens_Velaro_high_speed.jpg>
+  - Saved as: files/49-041-P1 (stories 49-041)
 - **Pferdeeisenbahn Budweis Linz Waechterhaus 39.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Dralon
@@ -6721,7 +6769,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: From James Stafford Ransome, Japan in Transition, 1899; British Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Shimbashi_Station_1899.jpg>
-  - Saved as: files/56-003-P1 (stories 56-003, 56-018)
+  - Saved as: files/56-003-P1 (stories 56-003, 56-018, 56-029)
 - **No.199 steam locomotive of Nippon Railway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -7232,6 +7280,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Pratik12951, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Howrah_Rajdhani_Express_at_New_Delhi.jpg>
   - Saved as: files/60-016-P1 (stories 60-016, 60-026)
+- **Life at the Karachi Cantonment railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Noorulhuda.daudpota
+  - Credit line: Noorulhuda.daudpota, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Life_at_the_Karachi_Cantonment_railway_station.jpg>
+  - Saved as: files/60-017-P1 (stories 60-017)
 - **12952 Mumbai Rajdhani Express with a WAP 7 engine at New Delhi.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Superfast1111
