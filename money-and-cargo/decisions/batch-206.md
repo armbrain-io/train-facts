@@ -16,3 +16,11 @@
 - No site refused the browser. HathiTrust and irishstatutebook.ie were not opened.
 - Sacramento & Placerville tariff 1880 on archive.org (cscrm_000369): three of its page scans were opened and showed only instructions to agents.
 - Luxembourg gazette 1909 no. 17: seen only through the page fetcher, which found rules but no rates.
+
+## After the check
+- All 69 rows were compared with their pages and kept. The changes are in batch-206-check.csv.
+- France: the fast train heading has a footnote that adds a receipt and registration charge to each shipment. The summaries now say so. The words "general tariff" were taken out of the railway name because the price table is not labelled that way.
+- Chile: the 50 and 100 percent additions for express and luxury trains stand in the part on ordinary baggage and parcels, before the special rates used here, so they are not in the summaries.
+
+## After the check
+- 69 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
