@@ -32,3 +32,6 @@ All pages were read on December 25, 2026, on the government's own legislation si
 ## Gaps
 
 - No hours of work and no uniform rules were seen in the parts read. No fares, freight rates or accounts.
+
+## After the check
+- 69 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
