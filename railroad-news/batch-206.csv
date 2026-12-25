@@ -2,3 +2,27 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 206-001,1974,year,Enschede to Boekelo,Netherlands,,,Museum Buurtspoorweg,business,,,,,,,The track between Enschede and Boekelo closed to make way for national road 35.
 206-002,1958,year,Galicia,Spain,,,,business,,,,,,,"The 1800 series locomotives, 24 in all and built in North America, were all assigned to Galicia to replace steam engines step by step."
 206-003,1991,year,Spain,Spain,,,,first run,,,,,,,"Electric locomotive 269.601 reached 241 kilometres an hour in tests, a forerunner of high speed rail in Spain."
+206-004,1887-06-28,day,Apeldoorn to Dieren,Netherlands,,,Apeldoorn-Dieren line,opening,,,,,,,"The railway from Apeldoorn to Dieren, about 22 km long, was officially opened."
+206-005,1947,year,Apeldoorn to Dieren,Netherlands,,,Apeldoorn-Dieren line,business,,,,,,Goods trains kept running until 1984.,Regular passenger trains on the Apeldoorn to Dieren line ended.
+206-006,1984-06-01,day,Apeldoorn to Dieren,Netherlands,,,Apeldoorn-Dieren line,business,,,,,,,"The last goods train ran on the line, pulled by a steam locomotive of the museum company."
+206-007,1975-07-14,day,Apeldoorn,Netherlands,,,Veluwsche Stoomtrein Maatschappij,first run,,,,,,Timetabled steam trains followed from 15 July.,"The Veluwsche Stoomtrein Maatschappij made its opening steam ride with locomotive 094 055-1, bought from the German Federal Railway."
+206-008,1975-10-01,day,Apeldoorn,Netherlands,,,Veluwsche Stoomtrein Maatschappij,business,,,,,,In early January 1976 hairline cracks were found in several places.,"The first season of the Veluwsche Stoomtrein closed, and it proved to be the last working day of its first steam locomotive."
+206-009,1957,year,,Netherlands,,,Nederlandse Spoorwegen,business,,,,,,,By the end of the year the Netherlands Railways had taken its last steam locomotives out of service.
+206-010,1971-09,month,,Netherlands,,,,first run,,,,,,,"Steam was seen on a Dutch main line again, for the first time in almost 14 years."
+206-011,1976-01-30,day,,Netherlands,,,Stoom Stichting Nederland,business,,,,,,,Enthusiasts founded the Stoom Stichting Nederland to save and run steam locomotives.
+206-012,1976-03-12,day,Lehrte to Rheine,Germany,,,Stoom Stichting Nederland,business,,,,,,The locomotive reached Beekbergen in the Netherlands the same month.,Locomotive 23 023 was moved to Rheine just two days before its boiler certificate was due to run out.
+206-013,1989-06-30,day,,Netherlands,,,Stoom Stichting Nederland,daily life,,,,,,,"For the 150th anniversary of the Netherlands Railways, five of the foundation's steam locomotives were put to work in different parts of the country."
+206-014,1971,year,,Netherlands,,,Stoomtrein Goes-Borsele,business,,,,,,,The Goes-Borsele steam train museum railway company was founded.
+206-015,1853,year,Maastricht to Aachen via Valkenburg,Netherlands; Germany,,,Maastricht-Aachen line,opening,,,,,,,The cross-border railway from Maastricht by way of Valkenburg to Aachen was opened.
+206-016,1925,year,Kerkrade to Simpelveld,Netherlands,,,Miljoenenlijn,business,,,,,,,"Construction of the Kerkrade to Simpelveld line, later called the Miljoenenlijn, began."
+206-017,1995-04,month,South Limburg,Netherlands,,,Zuid-Limburgse Stoomtrein Maatschappij,first run,,,,,,,The South Limburg steam railway's first steam train ran through the hill country.
+206-018,1914-10-21,day,Skierniewice,Poland,,,,daily life,General Ludendorff,,,,,"The front stayed near in 1914 and 1915, which got in the way of any major rebuilding.",The buildings and equipment of the Skierniewice engine shed were blown up and burnt on General Ludendorff's order.
+206-019,1970,year,Skierniewice,Poland,,,Polish State Railways,business,,,,,,,"The first diesel locomotive arrived at the Skierniewice shed, from Kutno."
+206-020,1989,year,Skierniewice,Poland,,,Polish State Railways,business,,,,,,,Steam working ended at the Skierniewice shed.
+206-021,1991-10-31,day,Skierniewice,Poland,,,Polish State Railways,business,,,,,,A preservation society was offered the site in 1992.,After 146 years the Skierniewice engine house ceased to exist as a working unit of the railway.
+206-022,2000-07-14,day,Budapest,Hungary,,,Hungarian Railway History Park,opening,,,,,,,"The Hungarian railway history park opened, described by the park as Europe's first interactive railway park."
+206-023,1846-06,month,Celje,Slovenia,,,Southern Railway (Sudbahn),opening,,,,,,,The first train reached Celje on the Southern Railway.
+206-024,1964-11-27,day,Gorenjska line,Slovenia,,,,first run,,,,,,The sets served until 2021.,"Polish-built electric train sets, nicknamed gomulke after Poland's leader Władysław Gomułka, first ran on the newly electrified Gorenjska line."
+206-025,2021-06-24,day,Ljubljana,Slovenia,,,Slovenian Railways,daily life,,,,,,,"The last gomulka electric set left Ljubljana station at midnight, ending its service in Slovenia."
+206-026,1906,year,Régua to Vila Real,Portugal,,,Corgo line,opening,,,,,,,"The first section of the Corgo line, from Régua to Vila Real, was opened."
+206-027,1921,year,Régua to Chaves,Portugal,,,Corgo line,opening,,,,,,The line linked Régua and Chaves until 1990.,The Corgo line joined Régua and Chaves.
