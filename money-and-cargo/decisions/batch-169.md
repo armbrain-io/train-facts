@@ -12,7 +12,7 @@
 - Average rate per tonne-kilometer is kept as printed. For 2018-19 to 2022-23 it is 2 to 7 paise lower than the same table's earnings divided by its tonne-kilometers; each row says so.
 - The 2023-24 average goods rate (108.25 paise) was left out: the same table's earnings and tonne-kilometers give about 185, so the printed figure looks wrong.
 - 2005-06 average goods rate: this table prints 80.8 paise; RATE-045-015 has 80.9 from an older provisional table. No new row was made.
-- The 2016-17 statement does not name Indian Railways itself, so the country and railway name for that row are quoted from the Economic Survey table.
+- The 2016-17 statement does not name Indian Railways itself, so that row's railway name is "Ministry of Railways" as its footnote prints it, and its country is empty.
 - Central Japan Railway 2018 accounts are already in batch 040, so only its power and tax costs were added.
 - The Japanese data file does not print its year. The year comes from the yearbook contents page that links to it.
 - That contents page says the yearbook had errors and links a list of corrections. The list is a spreadsheet that neither tool could read. Every row from the yearbook says so. Income minus cost equals the printed result for all six companies.
@@ -33,4 +33,8 @@
 - Nothing was found for Japan 1872 to 1880 beyond what batches 039 and 079 hold.
 - No Indian ticket prices by class and no published goods tariff after 2000.
 - No Japanese railway pay by job for the 2010s.
-- Pay commission link for printed page 308 (page 326 of the file) was read by turning pages; its direct link was still loading when tested. The links for the pages before and after it open at the right page.
+- Pay commission links are slow (up to about three minutes to load). The checker loaded page 326 directly and it opens at printed page 308.
+- The JR Freight table never names Japan, so country is empty in its eight rows.
+
+## After the check
+- 96 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
