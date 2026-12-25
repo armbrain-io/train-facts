@@ -1,7 +1,7 @@
 # Batch 155: Argentina and Uruguay, thin decades
 
 ## Sources used
-- Handbook of the River Plate, sixth edition, printed 1892 (open scan from the University of Toronto on archive.org): railway accounts for 1887, 1890 and 1891, Uruguay's railways, two freight rates, hotel prices.
+- Handbook of the River Plate, sixth edition, printed 1892 (open scan from the University of Toronto on archive.org): railway accounts for 1887, 1890 and 1891, Uruguay's railways, one freight rate, one freight price not said to be by rail, hotel prices.
 - Manual de las repúblicas del Plata, printed 1876 (open scan on archive.org): one freight price from before the railway.
 - World Bank appraisal PTR-62a, Argentine Railways: Table 12 (income accounts 1964 to 1969) and Table 7 (freight by cargo 1968).
 
@@ -11,7 +11,7 @@
 - Prices in running text with no date have no year.
 - World Bank Table 12: money is in new pesos ($a), turned by the source from the older money at 100 to 1 (footnote 1). The 1969 column is tentative and includes audit adjustments. Losses are printed without a minus sign; the minus is ours.
 - World Bank Table 7: only 1968 is used, because it is marked as the railway's own figures. 1969 is provisional, 1970 is estimated and later years are forecasts.
-- Average haul is given in a summary only where the scan was clear and the haul times the tons matches the printed ton-km.
+- Average haul is given in a summary only where the scan was clear. For wheat and citrus fruit the printed haul does not fit the printed ton-km, and the summaries say so.
 - A shepherd's pay of $240 a year was skipped because batch 056 already has it.
 
 ## Totals checked
@@ -28,3 +28,10 @@
 
 ## Gaps
 - No railway pay by job, no fares, and nothing for the 1900s, 1930s, 1940s or after 1969. Reading stopped at the token limit for the batch.
+
+## Independent check
+- RATE-155-002 and RATE-155-003 are not railway rates. They moved to costs as COST-155-016 and COST-155-017. The two old IDs are not reused.
+- Every change is in batch-155-check.csv.
+
+## After the check
+- 69 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

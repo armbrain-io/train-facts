@@ -1,4 +1,2 @@
 id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
 RATE-155-001,Argentina,,1888,surplus wheat,the Chubut colony,Port Madryn,,20,British shillings,ton,,Wheat from the Chubut colony paid 20 shillings a ton for the short rail trip to Port Madryn. The sea trip on to Liverpool cost only 16 shillings. The line was 47 miles long.
-RATE-155-002,Argentina,,,wood,,Buenos Ayres,,16,$ currency,ton,,Wood paid $16 currency a ton to reach Buenos Ayres from a province with 485 miles of railway. The page does not say the trip was by rail and gives no year for the price; the book was printed in 1892.
-RATE-155-003,Argentina,,,,Jujuy,Rosario,,200,$ (as printed),tonne,,"Before the Rosario to Córdoba railway opened, freight from Jujuy to Rosario cost 200 $ a tonne and took 4 months. This is a price from before the railway, not a railway rate, and the page gives no year for it."
