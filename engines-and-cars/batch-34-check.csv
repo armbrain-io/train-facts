@@ -1,0 +1,102 @@
+id,field,old value,new value,reason
+RS-034-001,last_built (fact),,1922 (Wikipedia) | 1902–1922,sources disagree; keep both
+RS-034-001,last_built,1913 (SBB Historic),1913 (SBB Historic); 1922 (Wikipedia),sources disagree; keep both
+RS-034-001,summary,"The A 3/5 is a 4-6-0 express engine, first ordered by the Jura-Simplon Railway and continued by the Swiss Federal Railways, with 111 built. No. 705 is preserved.","The A 3/5 is a 4-6-0 express engine, first ordered by the Jura-Simplon Railway and continued by the Swiss Federal Railways, with 111 built from 1902 to 1913 or 1922, depending on the source. No. 705 is preserved.",mention disagreement
+RS-034-002,country (fact),,Switzerland | In der Schweiz stellte die,other source does not name the maker
+RS-034-003,weight (fact value),128.0 t in service (source does not say if the tender is included),128.0 t in service with tender,"same page gives engine-only weight, so 128 t includes the tender"
+RS-034-003,weight (fact),,86 t in service without tender | Dienstgewicht der Lokomotive ohne Tender: 86 t,"same page gives engine-only weight, so 128 t includes the tender"
+RS-034-003,weight,128.0 t in service (source does not say if the tender is included),128.0 t in service with tender; 86 t in service without tender,"same page gives engine-only weight, so 128 t includes the tender"
+RS-034-005,weight (fact value),94.0 t in service (source does not say if the tender is included),94.0 t in service with tender,same page gives engine-only weights (57 t + 37 t tender = 94 t; 51 t + 15 t = 66 t)
+RS-034-005,weight (fact value),66.0 t empty,66.0 t empty with tender,same page gives engine-only weights (57 t + 37 t tender = 94 t; 51 t + 15 t = 66 t)
+RS-034-005,weight (fact),,"57 t in service, engine only | Dienstgewicht der Lok: 57 t",same page gives engine-only weights (57 t + 37 t tender = 94 t; 51 t + 15 t = 66 t)
+RS-034-005,weight (fact),,"51 t empty, engine only | Leergewicht (Tara) der Lok: 51 t",same page gives engine-only weights (57 t + 37 t tender = 94 t; 51 t + 15 t = 66 t)
+RS-034-005,weight,94.0 t in service (source does not say if the tender is included); 66.0 t empty,"94.0 t in service with tender; 66.0 t empty with tender; 57 t in service, engine only; 51 t empty, engine only",same page gives engine-only weights (57 t + 37 t tender = 94 t; 51 t + 15 t = 66 t)
+RS-034-006,first_built (fact value),1858 (No. 28; first year of the class not found),1858 (No. 28),page gives delivery years of all 26 engines (4 + 10 + 12)
+RS-034-006,first_built (fact),,1854 (first four delivered) | 1854 wurden die ersten vier Lokomotiven dieser Bauart (Ec 2/5 Nr. 1-4) ausgeliefert,page gives delivery years of all 26 engines (4 + 10 + 12)
+RS-034-006,last_built (fact),,1858 (last twelve delivered) | 1858 weitere zwölf Einheiten (Ec 2/5 Nr. 27-38),page gives delivery years of all 26 engines (4 + 10 + 12)
+RS-034-006,first_built,1858 (No. 28; first year of the class not found),1854 (first four delivered); 1858 (No. 28),page gives delivery years of all 26 engines (4 + 10 + 12)
+RS-034-006,last_built,,1858 (last twelve delivered),page gives delivery years of all 26 engines (4 + 10 + 12)
+RS-034-006,summary,"The Ec 2/5 is an Engerth-type passenger engine, 26 of which the Swiss Central Railway bought. No. 28 ""Genf"", built in Esslingen in 1858, is kept in the Swiss Museum of Transport.","The Ec 2/5 is an Engerth-type passenger engine, 26 of which were delivered to the Swiss Central Railway from 1854 to 1858. No. 28 ""Genf"", built in Esslingen in 1858, is kept in the Swiss Museum of Transport.",page gives delivery years of all 26 engines (4 + 10 + 12)
+RS-034-007,name (fact exact_quote),Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196 (10 Loks),Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196,stored quote left out words in the middle; cut to literal text
+RS-034-007,railroad (fact exact_quote),Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196 (10 Loks),Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196,stored quote left out words in the middle; cut to literal text
+RS-034-007,number_built (fact exact_quote),Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196 (10 Loks),SCB-Nr. 187-196 / SBB-Nr. 7687-7696 (10 Loks),stored quote left out words in the middle; cut to literal text
+RS-034-007,last_built (fact),,1893 (whole second series entered service) | 1893: Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196,page dates whole series to 1893
+RS-034-007,last_built,,1893 (whole second series entered service),page dates whole series to 1893
+RS-034-008,capacity (fact value),water 4.0 t,water 4.0 t (preserved replica),label as replica like the row
+RS-034-008,tags,preserved,,original was scrapped in 1882; tag replica stays
+RS-034-009,summary,"The E 3/3 ""Tigerli"" is a small 0-6-0 tank engine for shunting. SLM built 83 for the Swiss Federal Railways from 1902 to 1915, and sources report 20 to 26 preserved.","The E 3/3 ""Tigerli"" is a 0-6-0 tank engine for shunting. SLM built 83 for the Swiss Federal Railways from 1902 to 1915, while Wikipedia counts 118 from 1896; sources report 20 or 26 preserved.","mention count disagreement; ""small"" not sourced"
+RS-034-010,summary,"""Langnau"" is a small tank engine with three driving axles that SLM built for the Emmentalbahn in 1881. It was withdrawn in 1933 and is kept as a museum engine.","""Langnau"" is a tank engine with three driving axles that SLM built for the Emmentalbahn in 1881. It was withdrawn in 1933 and is kept as a museum engine.","""small"" not sourced"
+RS-034-011,what_it_pulled (fact value),street trams from the Länggass quarter to the station in Bern,"steam tram trains in Bern, Länggass quarter to the station and Grosswabern",page: trailer wagons; line also ran to Grosswabern
+RS-034-011,what_it_pulled (fact exact_quote),Das Dampftram der Berner Tramway-Gesellschaft BTG fuhr von 1894 bis 1902 vom Länggassquartier zum Bahnhof,vom Länggassquartier zum Bahnhof und nach Grosswabern,page: trailer wagons; line also ran to Grosswabern
+RS-034-011,what_it_pulled (fact english_translation),The steam tram of the Berner Tramway-Gesellschaft BTG ran from 1894 to 1902 from the Länggass quarter to the station,from the Länggass quarter to the station and to Grosswabern,page: trailer wagons; line also ran to Grosswabern
+RS-034-011,what_it_pulled (fact),,trailer cars | mit Anhängerwagen für Meterspur,page: trailer wagons; line also ran to Grosswabern
+RS-034-011,what_it_pulled,street trams from the Länggass quarter to the station in Bern,"steam tram trains in Bern, Länggass quarter to the station and Grosswabern, with trailer cars",page: trailer wagons; line also ran to Grosswabern
+RS-034-012,price_new (fact),,"Fr. 26'500 | Baujahr 1912: Produktion der SLM, Fabrik-Nr. 2276, für Fr. 26'500.","on page, was missed"
+RS-034-012,price_new,,Fr. 26'500 (1912),"on page, was missed"
+RS-034-012,summary,A small 750 mm gauge tank engine that SLM built in 1912 for the Waldenburgerbahn. It was withdrawn in 1954 when the line was electrified and is now in the Swiss Museum of Transport.,A 750 mm gauge tank engine that SLM built in 1912 for the Waldenburgerbahn. It was withdrawn in 1954 when the line was electrified and is now in the Swiss Museum of Transport.,"""small"" not sourced"
+RS-034-014,last_built (fact),,"1996 | Steam Locomotives No. 12, 14 to 16 built 1992/96",maker source for the years and numbers
+RS-034-014,summary,The H 2/3 of 1992 is a modern oil-fired rack engine that one person can run without a fireman. The Brienz Rothorn Bahn uses the 800 mm gauge version.,The H 2/3 of 1992 is a modern oil-fired rack engine that is run without a fireman. The Brienz Rothorn Bahn uses the 800 mm gauge version.,"source says only ""ohne Heizer"", not one person"
+RS-034-015,replaced_by (fact value),HGm 4/4 diesel locomotives,"HGm 4/4 diesel locomotives (Nos. 3 and 4, snow clearing, 1967)","source says this only of Nos. 3 and 4, made unnecessary for snow clearing in 1967"
+RS-034-015,replaced_by,HGm 4/4 diesel locomotives,"HGm 4/4 diesel locomotives (Nos. 3 and 4, snow clearing, 1967)","source says this only of Nos. 3 and 4, made unnecessary for snow clearing in 1967"
+RS-034-016,fuel_or_current (fact),,coal | Coal,infobox fuel type; was missed
+RS-034-016,fuel_or_current,,coal,infobox fuel type; was missed
+RS-034-016,capacity,"water 5,000 L (Nos. 101-104); fuel 2.0 tonnes (Nos. 101-104)","water 5,000 L (Nos. 101-104); coal 2.0 tonnes (Nos. 101-104)",fuel type is coal
+RS-034-016,capacity (fact value),fuel 2.0 tonnes (Nos. 101-104),coal 2.0 tonnes (Nos. 101-104),fuel type is coal
+RS-034-013,quotes,straight apostrophes,curly apostrophes,match page text
+RS-034-017,other_names,KFNB No. 37,,on neither cited page
+RS-034-018,summary,"Steinbrück is a 4-4-0 type built in 1848 by the Wien-Gloggnitz railway's works under John Haswell and later sold by the Südbahn to the Graz-Köflacher Bahn. The engine, renamed Söding, is now in the Technisches Museum Wien.","Steinbrück is a type built in 1848 by the Wien-Gloggnitz railway's works under John Haswell and bought by the Graz-Köflacher Bahn from 1864; the operator's poster gives it as 2B (4-4-0) in one place and 2D in its data table. The engine, renamed Söding, is now in the Technisches Museum Wien.",mentions the disagreement inside the source
+RS-034-019,other_names,Engerth Stütztender-Lokomotive,,not shown on the cited pages
+RS-034-019,tags,tank,,sources describe an articulated supporting tender; none calls it a tank engine
+RS-034-019,top_speed,service: 19 km/h uphill on 1 in 40 (2.5%),"19 km/h uphill on 1 in 40 (2.5%), as proved capable","source says ""proved capable"", not service speed"
+RS-034-019,fact top_speed,service: 19 km/h uphill on 1 in 40 (2.5%),"19 km/h uphill on 1 in 40 (2.5%), as proved capable",same
+RS-034-019,summary,"Wilhelm von Engerth designed this ten-wheeled engine for the Semmering mountain line after none of the 1851 trial engines was found ready for series production. Cockerill and Kessler of Esslingen built it, and sources differ on whether 16 or 26 were supplied.","Wilhelm von Engerth designed this ten-wheeled engine for the Semmering mountain line after none of the 1851 trial engines was found ready for series production. One source says 26 were ordered from Cockerill and Kessler of Esslingen, while another says 16 were supplied by May 1854.","26 is an order figure, not a supplied figure"
+RS-034-020,last_built,,1872,quote confirmed on page
+RS-034-020,fact last_built,,1872,quote confirmed on page
+RS-034-020,tags,standard-gauge,,the page prints no track gauge
+RS-034-020,known_faults,engine 671: running-gear damage in 2007 and a crank fracture in 2009,engine 671: drive-gear (Getriebe) damage in 2007 and a crank fracture in 2009,"Getriebeschaden is damage to the drive gear, not the running gear"
+RS-034-020,fact known_faults,engine 671: running-gear damage in 2007 and a crank fracture in 2009,engine 671: drive-gear (Getriebe) damage in 2007 and a crank fracture in 2009,same
+RS-034-021,quote first_built,1872,141 C-n2 StEG 1872 1222,bare year replaced by the engine-list line
+RS-034-021,quote last_built,1873,151 C-n2 StEG 1873 1315,bare year replaced by the engine-list line
+RS-034-021,fact railroad,,also used on the Südbahn in the First World War,row value had no quote for the Südbahn part
+RS-034-024,retired,"No. 4 Carl withdrawn 1930, dismantled 1955; the others not retired","No. 4 Carl withdrawn 1930, dismantled 1955","""the others not retired"" is not stated; No. 1 is reported on display by one source"
+RS-034-024,fact retired,"No. 4 Carl withdrawn 1930, dismantled 1955; the others not retired","No. 4 Carl withdrawn 1930, dismantled 1955",same
+RS-034-024,fact wheel_arrangement,,Riggenbach rack,row value had no quote for the rack system
+RS-034-024,fact survivors_today,,No. 1 on display in the Achenseer Museumswelt since 2009 (checked 2026-12-25),disagreement between sources recorded
+RS-034-024,fact known_faults,,engine 1 badly damaged in the Jenbach shed fire of 16 May 2008,fire date had no quote
+RS-034-024,summary,The Achensee Railway's four metre-gauge rack tank engines were built by the Floridsdorf works in Vienna in 1888 and 1889 and work both by adhesion and on a rack. The type has been in service on the line since 1889.,"The Achensee Railway's four metre-gauge rack tank engines were built by the Floridsdorf works in Vienna in 1888 and 1889, and the operator says they have been in service since 1889. Sources disagree on No. 1, damaged in a 2008 fire: one says it is serviceable again, another that it is on display.",mentions the disagreement on No. 1
+RS-034-025,other_names,DRB 97.2,,not on the cited page
+RS-034-025,other_names,ÖBB 97,,not on the cited page
+RS-034-025,tags,tank,,page never says it is a tank engine
+RS-034-026,other_names,ÖBB 999.1,,"page gives only the numbers 999.101 to 999.106, no class name and no ÖBB"
+RS-034-026,name,Schafbergbahn Z1 to Z6 (ÖBB 999.1),Schafbergbahn Z1 to Z6 (999.101 to 999.106),class name ÖBB 999.1 not on the page
+RS-034-026,fact name,Schafbergbahn Z1 to Z6 (ÖBB 999.1),Schafbergbahn Z1 to Z6 (999.101 to 999.106),same
+RS-034-026,tags,tank,,sheet never says it is a tank engine
+RS-034-026,fact wheel_arrangement,,Abt rack system,summary names Abt without a fact
+RS-034-027,length,"10,007 mm (engine)","10,007 mm",page does not say the length is for the engine alone
+RS-034-027,fact length,"10,007 mm (engine)","10,007 mm",same
+RS-034-028,other_names,Stadtbahnlokomotive Reihe 30,,wording not on the page
+RS-034-028,other_names,GKB Reihe 30,,wording not on the page
+RS-034-028,other_names,,Stadtbahnreihe 30,as printed on the page
+RS-034-028,other_names,,Reihe 30,as printed on the page
+RS-034-028,maker,"Floridsdorf, StEG and Wiener Neustadt","Floridsdorf, StEG and Wiener Neustadt (makers of the GKB engines)",makers' list covers the GKB's engines only
+RS-034-028,fact maker,"Floridsdorf, StEG and Wiener Neustadt",Floridsdorf,quote names only Floridsdorf
+RS-034-028,fact maker,,"StEG, Vienna",row value had no quote for StEG
+RS-034-028,fact maker,,Wiener Neustadt,row value had no quote for Wiener Neustadt
+RS-034-028,fact railroad,,Graz-Köflacher Bahn: 13 bought 1931 to 1936,row value had no quote for the GKB
+RS-034-028,fact survivors_today,,30.33 passed to the Strasshof railway museum in 1975,number and place had no quote
+RS-034-029,other_names,16.08,,on none of the cited pages
+RS-034-029,other_names,BBÖ 310,,wording on none of the cited pages
+RS-034-029,fact top_speed,service: 100 to 110 km/h with 406-ton trains,,page does not make clear that the 406-ton claim is about class 310; it may describe class 210
+RS-034-029,fact what_it_pulled,406-ton trains,,page does not make clear that the 406-ton claim is about class 310; it may describe class 210
+RS-034-029,top_speed,service: 100 km/h,100 km/h (source does not say if service or design),"source says only ""reached a speed of 100 km/h"""
+RS-034-029,fact top_speed,service: 100 km/h,100 km/h (source does not say if service or design),same
+RS-034-029,summary,"The kkStB 310 was Karl Gölsdorf's four-cylinder compound 2-6-4 express engine, delivered from 1911. Sources give 90 or 98 built, and 310.23 is the preserved example.","The kkStB 310 was Karl Gölsdorf's four-cylinder compound 2-6-4 express engine, delivered from 1911. Sources disagree on the total, giving 90 built by 1916 or 98 built by 1918, and 310.23 is the preserved example.",both disagreements stated
+RS-034-030,quote survivors_today,has been on display in the museum's west hall since September 2020.,has been on display in the museum’s west hall since September 2020.,page prints a curly apostrophe
+RS-034-030,quote retired,the locomotives were scrapped in 1961 and 1962,1961–1962,infobox row Retired; the old quote was about scrapping
+RS-034-030,summary,"The BBÖ 214 was a 2-8-4 express engine class of 13 built by Floridsdorf for Austria's Western Railway, and one reached 154 or 155 km/h on a test run. Only 12.10 remains, on display in the Technisches Museum Wien since September 2020.","The BBÖ 214 was a 2-8-4 express engine class of 13 built by Floridsdorf for Austria's Western Railway; sources start the building in 1928 or 1932, and one engine reached 154 or 155 km/h on a test run. Only 12.10 remains, on display in the Technisches Museum Wien since September 2020.",mentions the start-year disagreement
+RS-034-031,survivors_today,"78.606, Austrian Railway Museum (partly dismantled); 78.618, ÖGEG (checked 2026-12-24)","78.606, Austrian Railway Museum; 78.618, ÖGEG, partly dismantled exhibit since a 2019 engine failure (checked 2026-12-25)","the partly dismantled engine is 78.618, not 78.606"
+RS-034-031,fact survivors_today,"78.606, Austrian Railway Museum (partly dismantled); 78.618, ÖGEG (checked 2026-12-24)","78.606, Austrian Railway Museum; 78.618, ÖGEG, partly dismantled exhibit since a 2019 engine failure (checked 2026-12-25)",same
+RS-034-031,fact survivors_today,,78.618 partly dismantled exhibit since March 2019 (checked 2026-12-25),supports corrected value
+RS-034-031,fact what_it_pulled,,fast passenger trains,passenger tag and summary had no quote
+RS-034-031,what_it_pulled,"light express trains, among other work",fast passenger trains and light express trains,page wording
+RS-034-031,summary,"The BBÖ 729 was a superheated 4-6-4 tank engine for passenger and light express work, with 26 built from 1931 to 1938. The class stayed in use until 1973.","The BBÖ 729 was a 4-6-4 tank engine for fast passenger and light express trains, with 26 built from 1931 to 1938. The class stayed in use until 1973.","""superheated"" has no fact entry"

@@ -1,0 +1,650 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-035-001,name,Bayard type (Bayard and Vesuvio),,,https://en.wikipedia.org/wiki/Naples%E2%80%93Portici_railway,Wikipedia,"two 2-2-2 locomotives for passenger traffic, Bayard and Vesuvio",
+RS-035-001,kind,steam,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,la prima delle locomotive che racconterà ai visitatori la storia del vapore,the first of the locomotives that will tell visitors the story of steam
+RS-035-001,country,Italy,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,Il 3 ottobre 1839 nel Regno delle Due Sicilie veniva inaugurata la prima strada ferrata d'Italia.,"On 3 October 1839, in the Kingdom of the Two Sicilies, the first railway of Italy was opened."
+RS-035-001,railroad,Naples-Portici railway,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,gemella della Vesuvio che il 3 ottobre del 1839 trainò il convoglio inaugurale della Napoli-Portici,"twin of the Vesuvio, which on 3 October 1839 hauled the opening train of the Naples-Portici line"
+RS-035-001,maker,"Longridge, Newcastle",,,https://www.ferrovie.it/portale/articoli/90/pdf,magazine,costruita da Longridge di Newcastle,built by Longridge of Newcastle
+RS-035-001,number_built,2 for the Naples-Portici line (Bayard and Vesuvio),,,https://en.wikipedia.org/wiki/Naples%E2%80%93Portici_railway,Wikipedia,"two 2-2-2 locomotives for passenger traffic, Bayard and Vesuvio",
+RS-035-001,wheel_arrangement,2-2-2,,,https://en.wikipedia.org/wiki/Naples%E2%80%93Portici_railway,Wikipedia,"two 2-2-2 locomotives for passenger traffic, Bayard and Vesuvio",
+RS-035-001,what_it_pulled,passenger trains; Vesuvio hauled the opening train on 3 October 1839,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,gemella della Vesuvio che il 3 ottobre del 1839 trainò il convoglio inaugurale della Napoli-Portici,"twin of the Vesuvio, which on 3 October 1839 hauled the opening train of the Naples-Portici line"
+RS-035-001,survivors_today,working replica from 1939 in the Pietrarsa museum (museum guide dated 24 March 2017),,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Riproduzione del convoglio trainato dalla Bayard, costr. Officine FS Firenze, 1939","Reproduction of the train hauled by the Bayard, built by the FS Florence workshops, 1939"
+RS-035-002,name,Mastodonte dei Giovi,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,two 0-4-0 locomotives coupled back-to-back,
+RS-035-002,kind,steam,,,https://digit.biblio.polito.it/14/1/1868_011.pdf,engineering journal,Peso della locomotiva doppia in servizio,Weight of the double locomotive in service
+RS-035-002,country,Italy,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,The construction of the Giovi Railway,
+RS-035-002,railroad,"Giovi line, Turin-Genoa railway",,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,The construction of the Giovi Railway,
+RS-035-002,maker,Robert Stephenson (five pairs),,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,five by Stephenson in England,
+RS-035-002,maker,"John Cockerill, Seraing (five pairs)",,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,"five by John Cockerill and Company in Seraing, Belgium",
+RS-035-002,designer,Germain Sommeiller,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,brilliant Italian engineer Germain Sommeiller,
+RS-035-002,first_built,1853,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,built between 1853 and 1855,
+RS-035-002,first_built,1853,,1853,https://digit.biblio.polito.it/14/1/1868_011.pdf,engineering journal,Entrambe furono costrutte nel 1853.,Both were built in 1853.
+RS-035-002,last_built,1855,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,built between 1853 and 1855,
+RS-035-002,number_built,5 pairs by Stephenson,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,five by Stephenson in England,
+RS-035-002,number_built,5 pairs by Cockerill,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,"five by John Cockerill and Company in Seraing, Belgium",
+RS-035-002,wheel_arrangement,0-4-0+0-4-0ST (pair),,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,0-4-0+0-4-0ST,
+RS-035-002,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-002,weight,56 tonnes (coupled pair),tonnes,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,56 tonnes (55 long tons; 62 short tons),
+RS-035-002,power,382 hp (pair),hp,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,382 hp (285 kW),
+RS-035-002,top_speed,maximum: 35 km/h,km/h,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,35 km/h (22 mph),
+RS-035-002,what_it_pulled,a train of 130 tonnes at 12 km/h on the steep grade (pair),tonnes,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,could haul a train of 130 tonnes,
+RS-035-002,what_it_pulled,a train of 130 tonnes at 12 km/h on the steep grade (pair),km/h,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,at 12 kilometres per hour,
+RS-035-002,retired,mid-1870s,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,The locomotives served until the mid 1870s,
+RS-035-002,replaced_by,Beugniot locomotives,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,replaced by Beugniot locomotives,
+RS-035-002,survivors_today,Checked 2026-12-21 (page copy date): none,,,https://en.wikipedia.org/wiki/Mastodonte_dei_Giovi_(locomotive),Wikipedia,none has been preserved,
+RS-035-003,name,FS Class 113,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,registered only 25 units and assigned them to Class 113,
+RS-035-003,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,They are not included in the FS list of locomotives and railcars at 30 June 1914.,
+RS-035-003,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,inherited from older railway companies on the nationalization of Italian railways in 1905,
+RS-035-003,railroad,"several early railways, later Strade Ferrate dell'Alta Italia (SFAI), Rete Mediterranea and FS",,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,"In 1865 they all passed to the SFAI, which had absorbed all the various local companies",
+RS-035-003,railroad,"several early railways, later Strade Ferrate dell'Alta Italia (SFAI), Rete Mediterranea and FS",,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,"In 1885 all 40 passed to the Rete Mediterranea (RM), which numbered them RM 2733-2773.",
+RS-035-003,maker,Gio. Ansaldo & C.,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,They were built by Gio. Ansaldo & C. between 1854 and 1869.,
+RS-035-003,first_built,1854,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,They were built by Gio. Ansaldo & C. between 1854 and 1869.,
+RS-035-003,last_built,1869,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,They were built by Gio. Ansaldo & C. between 1854 and 1869.,
+RS-035-003,number_built,40 (all railways),,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,"In 1885 all 40 passed to the Rete Mediterranea (RM), which numbered them RM 2733-2773.",
+RS-035-003,wheel_arrangement,0-4-2,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,0-4-2,
+RS-035-003,top_speed,maximum: 65 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,65 km/h (40 mph),
+RS-035-003,what_it_pulled,"the opening of the Palermo-Bagheria line, 28 April 1863 (first three Sicilian engines)",,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,"The first three, named Archimede, Diodoro and Novelli, inaugurated the Palermo - Bagheria line",
+RS-035-003,retired,soon after 1905,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,these were obsolete machines which were soon withdrawn and scrapped,
+RS-035-003,why_replaced,obsolete,,,https://en.wikipedia.org/wiki/FS_Class_113,Wikipedia,these were obsolete machines which were soon withdrawn and scrapped,
+RS-035-004,name,FS Class 396,,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,which registered them as Class 396 with numbers from 3961-3965.,
+RS-035-004,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,The boiler pressure was 7 bars (0.70 MPa; 100 psi),
+RS-035-004,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,In 1865 the locomotives passed to the Società per le strade ferrate dell'Alta Italia (SFAI),
+RS-035-004,railroad,"Victor Emmanuel Railway; later SFAI, Rete Mediterranea and FS",,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,originally built for the Victor Emmanuel Railway (VE),
+RS-035-004,maker,Cail,,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,VE ordered six locomotives from the Cail rolling stock factory,
+RS-035-004,first_built,1860 (delivered),,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,they were delivered in 1860,
+RS-035-004,number_built,6 (Victor Emmanuel Railway),,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,VE ordered six locomotives from the Cail rolling stock factory,
+RS-035-004,wheel_arrangement,0-6-0,,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,0-6-0,
+RS-035-004,length,13.4 m,m,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,13.4 m (44 ft),
+RS-035-004,weight,30 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,30 tonnes (30 long tons; 33 short tons),
+RS-035-004,top_speed,maximum: 50 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,50 km/h (31 mph),
+RS-035-004,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,"They were designed for hauling passenger trains and were nicknamed ""Mammoth""",
+RS-035-004,retired,"1911, scrapped 1912",,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,They remained in service until 1911.,
+RS-035-004,retired,"1911, scrapped 1912",,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,"By then, they were obsolete and they were scrapped in 1912.",
+RS-035-004,why_replaced,obsolete,,,https://en.wikipedia.org/wiki/FS_Class_396,Wikipedia,"By then, they were obsolete and they were scrapped in 1912.",
+RS-035-005,name,Locomotive SFAI 1400,,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,Locomotive SFAI 1400 was a small,
+RS-035-005,kind,steam,,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,24 tonnes (24 long tons; 26 short tons),
+RS-035-005,country,Italy,,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,built in 1870 for the Società per le strade ferrate dell'Alta Italia,
+RS-035-005,railroad,Strade Ferrate dell'Alta Italia (SFAI); later Rete Mediterranea and FS,,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,"On completion of the work in 1871, it passed to the SFAI, which numbered it 1400.",
+RS-035-005,first_built,1870,,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,built in 1870 for the Società per le strade ferrate dell'Alta Italia,
+RS-035-005,wheel_arrangement,0-4-0T,,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,0-4-0T,
+RS-035-005,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-005,length,7.185 m,m,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,7.185 m (23.57 ft),
+RS-035-005,weight,24 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,24 tonnes (24 long tons; 26 short tons),
+RS-035-005,power,190 CV,CV,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,190 CV (140 kW; 190 hp),
+RS-035-005,top_speed,maximum: 35 km/h,km/h,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,35 km/h (22 mph),
+RS-035-005,capacity,"water 4,000 L",L,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,"4,000 L (880 imp gal; 1,100 US gal)",
+RS-035-005,what_it_pulled,works trains for the Fréjus tunnel,,,https://en.wikipedia.org/wiki/Locomotive_SFAI_1400,Wikipedia,works trains,
+RS-035-006,name,FS Class 420,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"The Class 420 was a typical long-boiler, inside-frame 0-8-0 locomotive of the era",
+RS-035-006,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"The Class 420 was a typical long-boiler, inside-frame 0-8-0 locomotive of the era",
+RS-035-006,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,all these were divided in 1885 between the Rete Adriatica and the Rete Mediterranea,
+RS-035-006,railroad,"SFAI; later Rete Adriatica, Rete Mediterranea and FS",,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,all these were divided in 1885 between the Rete Adriatica and the Rete Mediterranea,
+RS-035-006,maker,Sigl (first 60),,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,The first 60 locomotives were built by Sigl,
+RS-035-006,maker,"Maffei, Ansaldo, Breda and others",,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,from both foreign (such as Maffei) and Italian firms (such as Ansaldo and Breda),
+RS-035-006,designer,Ufficio d'Arte di Torino,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,The Ufficio d'Arte di Torino chose a 0-8-0 locomotive,
+RS-035-006,first_built,1873,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,1873-1905,
+RS-035-006,last_built,1905,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"Building of further locomotives for the RM resumed in 1897, and continued until 1905",
+RS-035-006,number_built,293 (all makers),,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,bringing the total of the Class to 293,
+RS-035-006,wheel_arrangement,0-8-0,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,The Ufficio d'Arte di Torino chose a 0-8-0 locomotive,
+RS-035-006,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-006,length,"16,320 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"16,320 mm (53 ft 7 in)",
+RS-035-006,weight,55.7 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,55.7 tonnes (54.8 long tons; 61.4 short tons),
+RS-035-006,power,620 PS,PS,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,620 PS (456 kW; 612 hp),
+RS-035-006,pulling_force,"11,450 kgf",kgf,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"11,450 kgf (112 kN; 25,200 lbf)",
+RS-035-006,top_speed,maximum: 45 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,45 km/h (28 mph),
+RS-035-006,capacity,"water 9,000 L",L,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"9,000 L (2,000 imp gal; 2,400 US gal)",
+RS-035-006,capacity,"coal 4,000 kg",kg,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,"4,000 kg (8,800 lb)",
+RS-035-006,what_it_pulled,two engines together: trains of 450 t,t,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,two Class 420s were able to pull trains of 450 t,
+RS-035-006,retired,two still listed as active in 1953,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,as late as 1953 two Class 420 locomotives were still listed as active in Piedmont.,
+RS-035-006,why_replaced,more powerful locomotives took over the main mountain lines,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,when they were replaced by more powerful locomotives such as the,
+RS-035-006,survivors_today,Checked 2026-12-21 (page copy date): none,,,https://en.wikipedia.org/wiki/FS_Class_420,Wikipedia,None survived into preservation.,
+RS-035-007,name,FS Class 170,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,FS Class 170 was a class of 2-4-0 steam locomotives acquired by Italian State Railways (FS),
+RS-035-007,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,FS Class 170 was a class of 2-4-0 steam locomotives acquired by Italian State Railways (FS),
+RS-035-007,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,FS Class 170 was a class of 2-4-0 steam locomotives acquired by Italian State Railways (FS),
+RS-035-007,railroad,Rete Mediterranea; later FS,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,from Rete Mediterranea (RM) on nationalization in 1905.,
+RS-035-007,maker,"Koechlin, Maffei, Société Franco-Belge",,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,"Koechlin, Maffei, Société Franco-Belge",
+RS-035-007,first_built,1873,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,The oldest were delivered from Koechlin of Mulhouse between 1873 and 1874,
+RS-035-007,last_built,1889,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,1873–1889,
+RS-035-007,number_built,73 (all makers),,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,73,
+RS-035-007,wheel_arrangement,2-4-0,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,FS Class 170 was a class of 2-4-0 steam locomotives acquired by Italian State Railways (FS),
+RS-035-007,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-007,length,15.716 m,m,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,15.716 m (51.56 ft),
+RS-035-007,weight,43.4 or 43.7 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,43.4 or 43.7 tonnes (42.7 or 43.0 long tons; 47.8 or 48.2 short tons),
+RS-035-007,weight,tender 29 tonnes,tonnes,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,A three-axle tender of total mass 29 tonnes (29 long tons; 32 short tons),
+RS-035-007,top_speed,maximum: 80 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,80 km/h (50 mph),
+RS-035-007,capacity,water 10 m3,m3,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,"The water capacity was 10 m3 (2,200 imp gal; 2,600 US gal)",
+RS-035-007,capacity,coal 3.5 tonnes,tonnes,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,the coal capacity was 3.5 tonnes (3.4 long tons; 3.9 short tons),
+RS-035-007,what_it_pulled,passenger trains,,,https://en.wikipedia.org/wiki/FS_Class_170,Wikipedia,It was typical of the passenger locomotives of the time.,
+RS-035-008,name,Ferrovia Sicula-Occidentale three-coupled locomotive,,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,Una Locomotiva a tre assi accoppiati ed a cilindri,A locomotive with three coupled axles and [inside] cylinders
+RS-035-008,kind,steam,,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,Superficie di riscaldamento del focolare,Heating surface of the firebox
+RS-035-008,country,Italy,,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,negli Scabilimenti Governativi di Pietrarsa e dei Granili,in the government works of Pietrarsa and the Granili
+RS-035-008,railroad,Ferrovia Sicula-Occidentale,,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,La Società anonima della Ferrovia Sicula-Occidentale si,The Sicula-Occidentale Railway Company
+RS-035-008,maker,"Government works of Pietrarsa and Granili, Naples",,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,negli Scabilimenti Governativi di Pietrarsa e dei Granili,in the government works of Pietrarsa and the Granili
+RS-035-008,designer,A. Cottrau (overall drawings and data),,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,in base ai disegni d’insieme ed ai dati del signor commendatore Ingegnere A. Cottrau.,based on the overall drawings and data of the engineer A. Cottrau
+RS-035-008,wheel_arrangement,three coupled axles,,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,Una Locomotiva a tre assi accoppiati ed a cilindri,A locomotive with three coupled axles and [inside] cylinders
+RS-035-008,weight,"about 26,800 kg empty (locomotive)",kg,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,Questa locomotiva pesa a vuoto circa 26 800 chilogrammi,"This locomotive weighs about 26,800 kilograms empty"
+RS-035-008,weight,"about 30,000 kg loaded (locomotive)",kg,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,e circa 30 000 chilogrammi in pieno carico,"and about 30,000 kilograms fully loaded"
+RS-035-008,pulling_force,"3,200 kg in normal conditions after a year of service",kg,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,ossia 3200 chilogrammi in condizioni normali e dopo un anno di esercizio.,"that is 3,200 kilograms in normal conditions and after a year of service"
+RS-035-008,top_speed,service average: 36 km/h,km/h,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,con una velocità media di 36 chilometri all’ora.,at an average speed of 36 kilometres an hour
+RS-035-008,top_speed,"light trains, held over 31 km: 58 km/h",km/h,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,58 chilometri all’ora mantenuta per traiti di ben 31 chilometri,58 kilometres an hour kept up over stretches of fully 31 kilometres
+RS-035-008,what_it_pulled,up to 13 carriages like those exhibited,,,https://digit.biblio.polito.it/4468/1/10_ING.CIV.%20ART_IND_1881_OTT.pdf,engineering journal,un massimo di 13 vetture identiche a quelle esposte,a maximum of 13 carriages identical to those exhibited
+RS-035-009,name,FS Class 650,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,Class 650 (Italian: Gruppo 650),
+RS-035-009,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,the first steam locomotive in continental Europe to have the 4-6-0 'Ten-Wheeler' arrangement,
+RS-035-009,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,The first locomotive was built in the SFAI's Turin works in 1884,
+RS-035-009,railroad,Strade Ferrate dell'Alta Italia (SFAI); later Rete Mediterranea and FS,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,The first locomotive was built in the SFAI's Turin works in 1884,
+RS-035-009,maker,"SFAI Turin works (1), Ansaldo (36), Maffei (13), Miani & Silvestri (5)",,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,SFAI Turin works (1),
+RS-035-009,maker,"SFAI Turin works (1), Ansaldo (36), Maffei (13), Miani & Silvestri (5)",,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,Gio. Ansaldo & C. (36),
+RS-035-009,maker,"SFAI Turin works (1), Ansaldo (36), Maffei (13), Miani & Silvestri (5)",,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,Maffei (13),
+RS-035-009,maker,"SFAI Turin works (1), Ansaldo (36), Maffei (13), Miani & Silvestri (5)",,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,Officine Miani & Silvestri (5),
+RS-035-009,designer,Cesare Frescot,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,Designed by Cesare Frescot,
+RS-035-009,first_built,1884,,,https://www.cr.piemonte.it/dwd/pubblicazioni/tascabili/museo.pdf,museum,nel 1884 fece costruire nelle officine di Torino una locomotiva innovativa,in 1884 he had an innovative locomotive built in the Turin workshops
+RS-035-009,last_built,1896,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,1884–1896,
+RS-035-009,number_built,55 (all makers),,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,55,
+RS-035-009,number_built,"54 (all series, Piedmont museum booklet)",,,https://www.cr.piemonte.it/dwd/pubblicazioni/tascabili/museo.pdf,museum,"ne vennero costruite diverse serie, per un totale di 54 unità","several series were built, 54 units in total"
+RS-035-009,wheel_arrangement,4-6-0,,,https://www.cr.piemonte.it/dwd/pubblicazioni/tascabili/museo.pdf,museum,la prima con rodiggio 2.3.0,the first with the 2.3.0 wheel arrangement
+RS-035-009,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-009,length,"10,280 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,"10,280 mm (33 ft 8+3⁄4 in)",
+RS-035-009,weight,54.1 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,54.1 tonnes (53.2 long tons; 59.6 short tons),
+RS-035-009,power,630 CV (Wikipedia),CV,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,630 CV (463 kW; 621 hp),
+RS-035-009,power,650 cavalli (Piedmont museum booklet),cavalli,,https://www.cr.piemonte.it/dwd/pubblicazioni/tascabili/museo.pdf,museum,potenza di 650 cavalli,power of 650 horsepower
+RS-035-009,pulling_force,"6,250 kgf",kgf,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,"6,250 kgf (61.3 kN; 13,800 lbf)",
+RS-035-009,top_speed,maximum: 80 km/h,km/h,,https://www.cr.piemonte.it/dwd/pubblicazioni/tascabili/museo.pdf,museum,velocità massima di 80 km/h,maximum speed of 80 km/h
+RS-035-009,capacity,"water 10,000 litres",litres,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,"10,000 litres (2,200 imp gal; 2,600 US gal)",
+RS-035-009,capacity,"coal 3,500 kg",kg,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,"3,500 kg (7,700 lb)",
+RS-035-009,what_it_pulled,130 tons at 45 km/h over the new Giovi railway,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,being able to pull 130 tons over the new Giovi railway at a speed of 45 kilometres per hour (28 mph),
+RS-035-009,retired,1920s,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,The last locomotives of the Class 650 were withdrawn in the 1920s,
+RS-035-009,why_replaced,more powerful engines took over,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,gradually replaced by more powerful ones,
+RS-035-009,survivors_today,Checked 2026-12-21 (page copy date): none,,,https://en.wikipedia.org/wiki/FS_Class_650,Wikipedia,with none surviving into preservation.,
+RS-035-010,name,FNM Group 250,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,FNM 250-05,
+RS-035-010,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,locomotiva a vapore,steam locomotive
+RS-035-010,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,vennero realizzate nel 1917 dalle Costruzioni Meccaniche di Saronno,were made in 1917 by Costruzioni Meccaniche di Saronno
+RS-035-010,railroad,Ferrovie Nord Milano (FNM),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,FNM 250-05,
+RS-035-010,maker,Maschinenfabrik Esslingen (first engines),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,Maschinenfabrik Esslingen,
+RS-035-010,maker,Costruzioni Meccaniche di Saronno (1917),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,vennero realizzate nel 1917 dalle Costruzioni Meccaniche di Saronno,were made in 1917 by Costruzioni Meccaniche di Saronno
+RS-035-010,first_built,by 1887 (entered service),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,entrarono in funzione su queste linee nel 1887,entered service on these lines in 1887
+RS-035-010,last_built,1917,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,vennero realizzate nel 1917 dalle Costruzioni Meccaniche di Saronno,were made in 1917 by Costruzioni Meccaniche di Saronno
+RS-035-010,wheel_arrangement,0-6-0 (Italian 030),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,"rodiggio 030, formato da tre sale accoppiate","030 wheel arrangement, made up of three coupled axles"
+RS-035-010,track_gauge,"1,435 mm",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,1435,
+RS-035-010,length,"9,200 mm (250-05, approximate)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,9200,
+RS-035-010,weight,35.40 t on the coupled wheels (250-05),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,"35,40",
+RS-035-010,power,550 CV (250-05),CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,550,
+RS-035-010,top_speed,maximum: 60 km/h (250-05),km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,"velocità massima, km/h, 60","maximum speed, km/h, 60"
+RS-035-010,capacity,water 3.70 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,"capacità acqua, m³, 3,70","water capacity, m³, 3.70"
+RS-035-010,capacity,coal 1.40 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,"capacità carbone, m³, 1,40","coal capacity, m³, 1.40"
+RS-035-010,what_it_pulled,passenger trains at first,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,adibite al servizio passeggeri,used for passenger service
+RS-035-010,what_it_pulled,later goods trains and heavy shunting,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,assegnate al trasporto merci e alle manovre pesanti,assigned to goods traffic and heavy shunting
+RS-035-010,retired,1952 (the two 1917 engines),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,vennero ritirate dal servizio nel 1952,were withdrawn from service in 1952
+RS-035-010,why_replaced,electrification of the lines from 1948,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,fino all'avvio del programma di elettrificazione delle linee nel 1948,until the start of the electrification programme of the lines in 1948
+RS-035-010,survivors_today,"250-05 in the Museo Nazionale della Scienza e della Tecnologia, Milan (record condition check 2009)",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00437,museum,Museo Nazionale della Scienza e della Tecnologia,National Museum of Science and Technology
+RS-035-011,name,FS Class 310,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,formerly Rete Mediterranea Class 380,
+RS-035-011,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,was a 0-6-0 steam locomotive,
+RS-035-011,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,they were the first Italian as-built compound locomotives,
+RS-035-011,railroad,Rete Mediterranea; later FS,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,formerly Rete Mediterranea Class 380,
+RS-035-011,maker,"Ernesto Breda (49), MÁVAG (20)",,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,built between 1894 and 1901 by Ernesto Breda and MÁVAG,
+RS-035-011,designer,"Ufficio d'Arte di Torino, Rete Mediterranea",,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,Ufficio d'Arte di Torino of the Rete Mediterranea,
+RS-035-011,first_built,1894,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,These locomotives were built between 1894 and 1901,
+RS-035-011,last_built,1901,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,These locomotives were built between 1894 and 1901,
+RS-035-011,number_built,69 (both makers),,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,69,
+RS-035-011,wheel_arrangement,0-6-0,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,was a 0-6-0 steam locomotive,
+RS-035-011,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-035-011,length,"8,723 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,"8,723 mm (28 ft 7+3⁄8 in)",
+RS-035-011,weight,43.5 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,43.5 tonnes (42.8 long tons; 48.0 short tons),
+RS-035-011,weight,33 tonnes (tender),tonnes,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,33 tonnes (32 long tons; 36 short tons),
+RS-035-011,power,500 CV at 30 km/h; first engines 430 CV,CV,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,from the original 430 CV (316 kW; 424 hp) to 500 CV (368 kW; 493 hp),
+RS-035-011,pulling_force,"6,620 kgf",kgf,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,"6,620 kgf (64.9 kN; 14,600 lbf)",
+RS-035-011,top_speed,maximum: 60 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,60 km/h (37 mph),
+RS-035-011,capacity,"water 12,000 litres",litres,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,"12,000 litres (2,600 imp gal; 3,200 US gal)",
+RS-035-011,capacity,"coal 4,000 kg",kg,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,"4,000 kg (8,800 lb)",
+RS-035-011,what_it_pulled,passenger and goods trains on secondary lines,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,served on both passenger and freight trains on secondary lines for their whole career,
+RS-035-011,known_faults,one cut-off control for both cylinders made the work hard to equalise,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,the unique cut-off command for both cylinders made it difficult to equalize the work being done,
+RS-035-011,retired,soon after the early 1930s,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,the last units survived till the early 1930s around Asti,
+RS-035-011,retired,soon after the early 1930s,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,but were withdrawn soon after,
+RS-035-011,survivors_today,Checked 2026-12-21 (page copy date): none,,,https://en.wikipedia.org/wiki/FS_Class_310,Wikipedia,No locomotive survived into preservation.,
+RS-035-012,name,FS Class 851,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,Class 851 locomotives were a class of steam locomotives of the Italian State Railways (FS).,
+RS-035-012,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,Class 851 locomotives were a class of steam locomotives of the Italian State Railways (FS).,
+RS-035-012,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,Class 851 locomotives were a class of steam locomotives of the Italian State Railways (FS).,
+RS-035-012,railroad,Rete Adriatica; later FS,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,The design of RA 270 was developed by the Florence Study Office of the Adriatic Network,
+RS-035-012,maker,Breda and others,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 851.110, costr. Breda-Milano, 1904, in servizio sulle linee umbre e abruzzesi","Loco 851.110, built by Breda, Milan, 1904, in service on the Umbrian and Abruzzo lines"
+RS-035-012,designer,"Rete Adriatica, Florence study office",,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,The design of RA 270 was developed by the Florence Study Office of the Adriatic Network,
+RS-035-012,first_built,1898,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,1898-1911,
+RS-035-012,last_built,1911,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,1898-1911,
+RS-035-012,number_built,207 (all makers),,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,207,
+RS-035-012,wheel_arrangement,0-6-0T,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,0-6-0T,
+RS-035-012,length,"9,000 mm over buffers",mm,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,"9,000 mm (29 ft 6+3⁄8 in)",
+RS-035-012,weight,43 or 44 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,43 or 44 tonnes (42 or 43 long tons; 47 or 49 short tons),
+RS-035-012,power,continuous: 400 PS,PS,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,400 PS (294 kW; 395 hp),
+RS-035-012,pulling_force,"6,950 kgf",kgf,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,"6,950 kgf (15,300 lbf)",
+RS-035-012,top_speed,maximum: 65 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,65 km/h (40 mph),
+RS-035-012,what_it_pulled,trains on Umbrian and Abruzzo lines (851.110),,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 851.110, costr. Breda-Milano, 1904, in servizio sulle linee umbre e abruzzesi","Loco 851.110, built by Breda, Milan, 1904, in service on the Umbrian and Abruzzo lines"
+RS-035-012,what_it_pulled,later shunting,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,"assign them to shunting services, especially in central and southern Italy.",
+RS-035-012,retired,"1970s, end of steam in Italy",,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,served until the end of the steam traction era in Italy in the 1970s.,
+RS-035-012,survivors_today,Checked 2026-12-21 (page copy date): 851.110 at Pietrarsa; others are reported,,,https://en.wikipedia.org/wiki/FS_Class_851,Wikipedia,is preserved in the Pietrarsa National Railway Museum.,
+RS-035-013,name,FS Class 290,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"formerly the Rete Adriatica Class 350 bis, is a 0-6-0 steam locomotive.",
+RS-035-013,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"formerly the Rete Adriatica Class 350 bis, is a 0-6-0 steam locomotive.",
+RS-035-013,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"The class was built by several Italian and foreign manufacturers, between 1899 and 1913.",
+RS-035-013,railroad,Rete Adriatica; later FS,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,The first 112 locomotives were classified as Class RA 350 bis,
+RS-035-013,maker,"Borsig, Saronno, Breda, Henschel, Ansaldo, Miani & Silvestri, Maffei, MÁVAG, Esslingen",,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"Borsig, Costruzioni Meccaniche di Saronno, Breda, Henschel & Son, Ansaldo",
+RS-035-013,maker,"Borsig, Saronno, Breda, Henschel, Ansaldo, Miani & Silvestri, Maffei, MÁVAG, Esslingen",,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"Miani & Silvestri, Maffei, MÁVAG, Maschinenfabrik Esslingen",
+RS-035-013,first_built,1899 (Wikipedia),,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"The class was built by several Italian and foreign manufacturers, between 1899 and 1913.",
+RS-035-013,first_built,prototype 1889 (Pietrarsa museum guide),,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Si parte dalla 290, il cui prototipo risale al 1889.","It starts with the 290, whose prototype dates from 1889."
+RS-035-013,last_built,1913,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"The class was built by several Italian and foreign manufacturers, between 1899 and 1913.",
+RS-035-013,number_built,338 (all makers),,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,338,
+RS-035-013,wheel_arrangement,0-6-0,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"formerly the Rete Adriatica Class 350 bis, is a 0-6-0 steam locomotive.",
+RS-035-013,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-013,length,"15,800 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"15,800 mm (51 ft 10 in)",
+RS-035-013,weight,43.8 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,43.8 tonnes (43.1 long tons; 48.3 short tons),
+RS-035-013,weight,29.9 tonnes (tender),tonnes,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,29.9 tonnes (29.4 long tons; 33.0 short tons),
+RS-035-013,power,500 PS,PS,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,500 PS (368 kW; 493 hp),
+RS-035-013,pulling_force,"8,740 kgf",kgf,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,"8,740 kgf (85.7 kN; 19,300 lbf)",
+RS-035-013,top_speed,maximum: 60 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,60 km/h (37 mph),
+RS-035-013,retired,end of the 1950s,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,their activity ceased by the end of the 1950s.,
+RS-035-013,survivors_today,Checked 2026-12-21 (page copy date): 290.319 at the Pietrarsa museum,,,https://en.wikipedia.org/wiki/FS_Class_290,Wikipedia,it is currently kept in the Pietrarsa railway museum.,
+RS-035-013,survivors_today,Checked 2026-12-21 (page copy date): 290.319 at the Pietrarsa museum,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 290.319, costr. OM-Milano, 1913, prima locomotiva a entrare nel Museo","Loco 290.319, built by OM Milan, 1913, first locomotive to enter the Museum"
+RS-035-014,name,FS Class 552,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,basically an evolution of the earlier Class 545 and Class 550 locomotives,
+RS-035-014,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,it was the final development in Italy of the 'American' express locomotive type,
+RS-035-014,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,it was the final development in Italy of the 'American' express locomotive type,
+RS-035-014,railroad,Rete Adriatica; later FS,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,dalla preesistente Rete Adriatica,from the earlier Rete Adriatica
+RS-035-014,maker,"Ernesto Breda (24), Gio. Ansaldo & C. (12)",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,ERNESTO BREDA / PER COSTRUZIONI MECCANICHE,"Ernesto Breda, for mechanical construction"
+RS-035-014,maker,"Ernesto Breda (24), Gio. Ansaldo & C. (12)",,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,Ernesto Breda (24),
+RS-035-014,maker,"Ernesto Breda (24), Gio. Ansaldo & C. (12)",,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,Gio. Ansaldo & C. (12),
+RS-035-014,first_built,1890,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,The first series of 24 units was built in 1890 by,
+RS-035-014,last_built,1901,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,12 more were built by Breda from 1900 to 1901,
+RS-035-014,number_built,36 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,Costruite in 36 esemplari,Built in 36 examples
+RS-035-014,wheel_arrangement,4-4-0 (Italian 220),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,"rodiggio 220, composto da due assi portanti anteriori e due sale motrici","220 wheel arrangement, made up of two leading carrying axles and two driving axles"
+RS-035-014,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-014,length,"16,113 mm (552.036, museum record, approximate)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,16113,
+RS-035-014,length,"9,173 mm (Wikipedia)",mm,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,"9,173 mm (30 ft 1.1 in)",
+RS-035-014,weight,48.3 t (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,48.3 tonnes (47.5 long tons; 53.2 short tons),
+RS-035-014,weight,29.9 tonnes (tender),tonnes,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,29.9 tonnes (29.4 long tons; 33.0 short tons),
+RS-035-014,power,650 CV,CV,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,650 CV (478 kW; 641 hp),
+RS-035-014,pulling_force,"maximum 6,570 kg",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,"sforzo massimo di trazione, kg, 6570","maximum tractive effort, kg, 6570"
+RS-035-014,top_speed,maximum: 100 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,"velocità massima, km/h, 100","maximum speed, km/h, 100"
+RS-035-014,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,Coal,
+RS-035-014,capacity,"water 12,000 l",l,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,"capacità acqua, l, 12000","water capacity, l, 12000"
+RS-035-014,capacity,coal 4 t,t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,"capacità carbone, t, 4","coal capacity, t, 4"
+RS-035-014,what_it_pulled,fast passenger trains,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,primarily assigned to the most prestigious fast passenger trains of their time,
+RS-035-014,what_it_pulled,the weekly London-Bombay mail train,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,convoglio postale settimanale Londra-Bombay,weekly London-Bombay mail train
+RS-035-014,retired,early post-war years; some until 1946,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00410,museum,rimasero in servizio fino ai primi anni del secondo dopoguerra,remained in service until the first years after the Second World War
+RS-035-014,retired,early post-war years; some until 1946,,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,some locomotives of the class managed to survive until 1946,
+RS-035-014,survivors_today,"Checked 2026-12-21 (page copy date): 552.036, Museo della Scienza e della Tecnologia, Milan",,,https://en.wikipedia.org/wiki/FS_Class_552,Wikipedia,"One Class 552, the 552.036, survived into preservation",
+RS-035-015,name,FS Class 670 (Rete Adriatica Class 500),,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,La locomotiva 3701,Locomotive 3701
+RS-035-015,name,FS Class 670 (Rete Adriatica Class 500),,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,Withdrawals of both the Class 670 and Class 671 locomotives began in the 1930s,
+RS-035-015,kind,steam,,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,il focolaio col macchinista e fuochista nella parte anteriore,"the firebox, with the driver and fireman, at the front end"
+RS-035-015,country,Italy,,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,costruita nel 1900 dalle Officine della Società Italiana per le Strade Ferrate Meridionali,built in 1900 by the workshops of the Società Italiana per le Strade Ferrate Meridionali
+RS-035-015,railroad,Rete Adriatica (Strade Ferrate Meridionali); later FS,,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,designed by Eng. Giuseppe Zara of the Rete Adriatica,
+RS-035-015,maker,Strade Ferrate Meridionali workshops (first engine),,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,costruita nel 1900 dalle Officine della Società Italiana per le Strade Ferrate Meridionali,built in 1900 by the workshops of the Società Italiana per le Strade Ferrate Meridionali
+RS-035-015,maker,Ernesto Breda and Borsig (other 42),,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,the other forty-two were built by Ernesto Breda and the German firm Borsig-Werke,
+RS-035-015,designer,Giuseppe Zara,,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,designed by Eng. Giuseppe Zara of the Rete Adriatica,
+RS-035-015,first_built,1900,,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,costruita nel 1900 dalle Officine della Società Italiana per le Strade Ferrate Meridionali,built in 1900 by the workshops of the Società Italiana per le Strade Ferrate Meridionali
+RS-035-015,last_built,1906,,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,1900–1906,
+RS-035-015,number_built,43 (all makers),,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,43,
+RS-035-015,wheel_arrangement,4-6-0,,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,4-6-0,
+RS-035-015,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-035-015,length,"13,687 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,"13,687 mm (44 ft 10+7⁄8 in)",
+RS-035-015,weight,"66,500 kg in service (locomotive, 1901 journal)",kg,,https://digit.biblio.polito.it/4727/1/03_ING.CIV.%20ART_IND_1901_N.3.pdf,engineering journal,Peso totale della macchina in servizio kg. 66 500.,"Total weight of the engine in service, 66,500 kg"
+RS-035-015,weight,"29,000 kg in service (tender)",kg,,https://digit.biblio.polito.it/4727/1/03_ING.CIV.%20ART_IND_1901_N.3.pdf,engineering journal,Tender peso totale in servizio kg. 29 000 con 15 000 litri d'acqua.,"Tender, total weight in service 29,000 kg with 15,000 litres of water"
+RS-035-015,weight,"69.9 tonnes (locomotive, Wikipedia)",tonnes,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,69.9 tonnes,
+RS-035-015,power,870 CV (Wikipedia),CV,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,870 CV (640 kW; 858 hp),
+RS-035-015,power,test: useful power 800 HP (3701),HP,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,la corrispondente potenza utile ad 800 HP,the corresponding useful power at 800 HP
+RS-035-015,pulling_force,"8,000 kgf",kgf,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,"8,000 kgf (78.5 kN; 17,600 lbf)",
+RS-035-015,top_speed,maximum: 110 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,110 km/h (68 mph),
+RS-035-015,capacity,"water 15,000 litres in the tender",litres,,https://digit.biblio.polito.it/4727/1/03_ING.CIV.%20ART_IND_1901_N.3.pdf,engineering journal,Tender peso totale in servizio kg. 29 000 con 15 000 litri d'acqua.,"Tender, total weight in service 29,000 kg with 15,000 litres of water"
+RS-035-015,capacity,"coal 3,600 kg",kg,,https://digit.biblio.polito.it/4727/1/03_ING.CIV.%20ART_IND_1901_N.3.pdf,engineering journal,può contenerne 3600 kg.,"can hold 3,600 kg of it"
+RS-035-015,what_it_pulled,heavy fast trains,,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,per treni rapidi pesanti,for heavy fast trains
+RS-035-015,what_it_pulled,up to 397 tonnes in the trials,tonnes,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,di ben 397 tonnellate,of fully 397 tonnes
+RS-035-015,known_faults,uneven cylinder work caused hunting (Wikipedia; the 1903 trial report found running always steady),,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,this provoked hunting,
+RS-035-015,known_faults,uneven cylinder work caused hunting (Wikipedia; the 1903 trial report found running always steady),,,https://digit.biblio.polito.it/4782/1/09_ING.CIV.%20ART_IND_1903_N.9.pdf,engineering journal,La stabilità in corsa risultò sempre ottima,Stability when running always proved excellent
+RS-035-015,retired,from the 1930s,,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,Withdrawals of both the Class 670 and Class 671 locomotives began in the 1930s,
+RS-035-015,survivors_today,Checked 2026-12-21 (page copy date): none,,,https://en.wikipedia.org/wiki/FS_Class_670,Wikipedia,None survived into preservation.,
+RS-035-016,name,FS Class 600,,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,the Class 600 was meant to pull both passenger and freight trains,
+RS-035-016,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,it is considered by some as the first Italian modern steam locomotive,
+RS-035-016,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,it is considered by some as the first Italian modern steam locomotive,
+RS-035-016,railroad,Rete Adriatica; later FS,,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,Designed in Florence for the Rete Adriatica by engineers such as Enrico Plancher and Giuseppe Zara,
+RS-035-016,designer,"Enrico Plancher, Giuseppe Zara and others",,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,Designed in Florence for the Rete Adriatica by engineers such as Enrico Plancher and Giuseppe Zara,
+RS-035-016,first_built,1904,,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"In all, 248 locomotives were built between 1904 and 1908.",
+RS-035-016,last_built,1908 (text),,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"In all, 248 locomotives were built between 1904 and 1908.",
+RS-035-016,last_built,1910 (table on the same page),,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,1904–1910,
+RS-035-016,number_built,248 (all makers),,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"In all, 248 locomotives were built between 1904 and 1908.",
+RS-035-016,wheel_arrangement,2-6-0,,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,2-6-0,
+RS-035-016,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-035-016,length,"9,607 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"9,607 mm (31 ft 6.2 in)",
+RS-035-016,weight,54 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,54 tonnes (53 long tons; 60 short tons),
+RS-035-016,power,660–730 CV,CV,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,660–730 CV (485–537 kW; 651–720 hp),
+RS-035-016,pulling_force,"6,870 kgf",kgf,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"6,870 kgf (67.4 kN; 15,100 lbf)",
+RS-035-016,top_speed,maximum: 80 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,80 km/h (50 mph),
+RS-035-016,capacity,"water 12,000 L",L,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"12,000 L (2,600 imp gal; 3,200 US gal)",
+RS-035-016,capacity,"coal 6,000 kg",kg,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,"6,000 kg (13,000 lb)",
+RS-035-016,what_it_pulled,passenger and goods trains,,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,the Class 600 was meant to pull both passenger and freight trains,
+RS-035-016,retired,before 1940 (engines not rebuilt),,,https://en.wikipedia.org/wiki/FS_Class_600,Wikipedia,The remaining unrebuilt Class 600 locomotives were gradually withdrawn before 1940.,
+RS-035-017,name,FS Class 910,,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,FS Class 910 were 2-6-2 tank locomotives designed by Guglielmo Cappa for Rete Sicula,
+RS-035-017,kind,steam,,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,Steam,
+RS-035-017,country,Italy,,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,Il primo lotto di queste macchine venne impiegato dalla Rete Sicula sulla linea Palermo-Messina,The first lot of these engines was used by the Rete Sicula on the Palermo-Messina line
+RS-035-017,railroad,"Rete Sicula, then Ferrovie dello Stato (FS)",,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,Il primo lotto di queste macchine venne impiegato dalla Rete Sicula sulla linea Palermo-Messina,The first lot of these engines was used by the Rete Sicula on the Palermo-Messina line
+RS-035-017,maker,Ansaldo (first 19),,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,The first 19 locomotives were built by Ansaldo of Sampierdarena,
+RS-035-017,maker,Breda (remaining 35),,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,the remaining 35 were built by Società Italiana Ernesto Breda of Milan,
+RS-035-017,designer,Guglielmo Cappa,,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,designed by Guglielmo Cappa for Rete Sicula,
+RS-035-017,first_built,1905,,1905,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Ansaldo-Genova, 1905","Ansaldo, Genoa, 1905"
+RS-035-017,last_built,1908,,1908,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,1905–1908,
+RS-035-017,number_built,54 (whole class),,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,portò la consistenza complessiva del gruppo a 54 esemplari,brought the total size of the class to 54 engines
+RS-035-017,wheel_arrangement,2-6-2T (1'C1'),,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,1'C1',1'C1' (2-6-2)
+RS-035-017,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,"1,435 mm",
+RS-035-017,length,"12,752 mm over buffers",mm,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,"12,752 mm (41 ft 10 in)",
+RS-035-017,weight,"63,400 kg in service",kg,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,Massa in servizio 63.400 kg,"Mass in service 63,400 kg"
+RS-035-017,power,690 CV,CV,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,690 CV,690 CV (metric horsepower)
+RS-035-017,top_speed,maximum: 75 km/h,km/h,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,75 km/h,75 km/h
+RS-035-017,capacity,"8,000 kg water; 3,000 kg coal",kg,,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,"the locomotive carried 3,000 kg (6,600 lb) of coal and 8,000 kg (18,000 lb) of water",
+RS-035-017,what_it_pulled,commuter trains,,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,i pesanti treni per pendolari della pianura Padana,the heavy commuter trains of the Po plain
+RS-035-017,what_it_pulled,Palermo-Messina line,,,https://www.ferrovie.it/portale/articoli/91/pdf,magazine,Il primo lotto di queste macchine venne impiegato dalla Rete Sicula sulla linea Palermo-Messina,The first lot of these engines was used by the Rete Sicula on the Palermo-Messina line
+RS-035-017,survivors_today,910.001 at Pietrarsa museum (checked 2026-12-25),,2026,https://en.wikipedia.org/wiki/FS_Class_910,Wikipedia,Number 910.001 was restored and is at the National Railway Museum of Pietrarsa.,
+RS-035-018,name,FS Class 835,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,Gr. 835-186 FS,Gr. 835-186 FS
+RS-035-018,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,Locomotiva-tender a vapore poggiante su un rodiggio 030,Steam tank locomotive on an 0-3-0 (axles) wheel arrangement
+RS-035-018,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,che venne ripreso dalle neonate Ferrovie dello Stato,which was taken up by the newly born State Railways
+RS-035-018,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,che venne ripreso dalle neonate Ferrovie dello Stato,which was taken up by the newly born State Railways
+RS-035-018,maker,Breda (835.001),,1906,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Breda-Milano, 1906","Breda, Milan, 1906"
+RS-035-018,maker,OM (835.186),,1910,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,OM,OM
+RS-035-018,designer,"Ufficio d'Arte, Turin",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,Il Gruppo di locomotive 835 fu tra i pochi progetti derivanti dall'Ufficio d'Arte di Torino,The Class 835 was among the few designs derived from the Turin design office
+RS-035-018,first_built,1906,,1906,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,tra il 1906 e il 1922 vennero costruite 370 locomotive Gr. 835,"between 1906 and 1922, 370 Class 835 locomotives were built"
+RS-035-018,last_built,1922,,1922,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,tra il 1906 e il 1922 vennero costruite 370 locomotive Gr. 835,"between 1906 and 1922, 370 Class 835 locomotives were built"
+RS-035-018,number_built,370 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,tra il 1906 e il 1922 vennero costruite 370 locomotive Gr. 835,"between 1906 and 1922, 370 Class 835 locomotives were built"
+RS-035-018,wheel_arrangement,0-6-0T (UIC C),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,"poggiante su un rodiggio 030, composto da tre sale accoppiate",on an 0-3-0 arrangement of three coupled axles
+RS-035-018,power,370 CV,CV,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Potenza 370 CV,Power 370 CV
+RS-035-018,weight,"45,300 kg in service",kg,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Massa in servizio 45.300 kg,"Mass in service 45,300 kg"
+RS-035-018,what_it_pulled,shunting in railway yards,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,appositamente concepito per i servizi di manovra all'interno degli scali ferroviari,specially conceived for shunting inside railway yards
+RS-035-018,retired,about thirty still in service in the early 1980s,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,una trentina delle quali era ancora in servizio agli inizi degli anni '80,about thirty of which were still in service at the start of the 1980s
+RS-035-018,survivors_today,"835.186, Milan",,2009,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Museum of Science and Technology Leonardo da Vinci - Rail Transport Pavilion
+RS-035-018,survivors_today,"835.001, Pietrarsa",,2017,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Breda-Milano, 1906","Breda, Milan, 1906"
+RS-035-018,length,"9,160 mm (approx.)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,Lunghezza: 9160,Length: 9160
+RS-035-018,power,380 CV,CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,Potenza: 380,Power: 380
+RS-035-018,pulling_force,"7,680 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,"sforzo massimo di trazione, kg, 7680","maximum tractive effort, kg, 7680"
+RS-035-018,top_speed,maximum: 55 km/h,km/h,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,55 km/h,55 km/h
+RS-035-018,capacity,"water 5,000 l",l,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,"capacità acqua, l, 5000","water capacity, l, 5000"
+RS-035-018,capacity,coal 1.5 t,t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00409,museum,"capacità carbone, t, 1,5","coal capacity, t, 1.5"
+RS-035-019,name,FS Class 680,,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,Class 680 (Italian: Gruppo 680),
+RS-035-019,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,la millesima locomotiva a vapore realizzata dalla Società Italiana Ernesto Breda,the thousandth steam locomotive built by the Società Italiana Ernesto Breda (built in 1908 as a Class 680)
+RS-035-019,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,The Ferrovie dello Stato Italiane (FS; Italian State Railways) Class 680,
+RS-035-019,railroad,Ferrovie dello Stato (FS),,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,The Ferrovie dello Stato Italiane (FS; Italian State Railways) Class 680,
+RS-035-019,maker,Ernesto Breda (91),,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,Ernesto Breda (91),
+RS-035-019,maker,Gio. Ansaldo & C. (40),,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,Gio. Ansaldo & C. (40),
+RS-035-019,maker,Berliner Maschinenbau (20),,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,Berliner Maschinenbau (20),
+RS-035-019,first_built,1907,,1907,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Breda-Milano, 1907","Breda, Milan, 1907"
+RS-035-019,last_built,1911,,1911,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,1907–1911,
+RS-035-019,number_built,151 (whole class),,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,151,
+RS-035-019,wheel_arrangement,2-6-2 (1'C1'),,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,1′C1′ n4v,
+RS-035-019,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,"1,435 mm",
+RS-035-019,length,"11,980 mm (as listed by the source)",mm,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,"11,980 mm",
+RS-035-019,weight,"70 tonnes, locomotive only",t,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,70 tonnes (69 long tons; 77 short tons),
+RS-035-019,power,"1,100 CV",CV,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,"1,100 CV (809 kW; 1,080 hp)",
+RS-035-019,top_speed,maximum: 110 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,110 km/h (68 mph),
+RS-035-019,top_speed,record: 118 km/h with a 210-tonne train,km/h,1907,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,stabilì un primato raggiungendo con un treno di 210 tonnellate la velocità di 118 km/h,set a record by reaching 118 km/h with a train of 210 tonnes
+RS-035-019,capacity,"water 20,000 L",L,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,"20,000 L (4,400 imp gal; 5,300 US gal)",
+RS-035-019,capacity,"coal 6,000 kg",kg,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,"6,000 kg",
+RS-035-019,what_it_pulled,express trains on long-distance routes,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,utilizzata per i primi treni direttissimi sulle lunghe percorrenze,used for the first fast express trains on long-distance runs
+RS-035-019,known_faults,unbalanced and unstable,,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,it made the locomotive somewhat unbalanced and unstable,
+RS-035-019,known_faults,tender prone to derail,,,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,proved prone to derail at high speeds,
+RS-035-019,retired,withdrawals completed by 1955,,1955,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,"After the war, their withdrawals began, and by 1955 these were all completed.",
+RS-035-019,survivors_today,"680.037, Pietrarsa",,2026,https://en.wikipedia.org/wiki/FS_Class_680,Wikipedia,she was eventually transferred to the Pietrarsa railway museum,
+RS-035-019,survivors_today,"S685.600 (ex-680), Milan",,2008,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,costruita nel 1908 come Gr. 680 e successivamente trasformata in Gr. S.685,built in 1908 as Gr. 680 and later converted to Gr. S.685
+RS-035-020,name,FS Class 470,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,Gr. 470-092 FS,Gr. 470-092 FS
+RS-035-020,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,Locomotiva-tender a vapore con telaio in lamiera d'acciaio,Steam tank locomotive with a steel-plate frame
+RS-035-020,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,da parte della neonata Ferrovie dello Stato,by the newly born State Railways
+RS-035-020,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,da parte della neonata Ferrovie dello Stato,by the newly born State Railways
+RS-035-020,maker,OM (470.092),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,OM,OM
+RS-035-020,designer,FS Ufficio Studi Locomotive,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,Ufficio Studi Locomotive,Locomotive Study Office
+RS-035-020,first_built,1907,,1907,https://en.wikipedia.org/wiki/FS_Class_470,Wikipedia,The Class 470 was built between 1907 and 1911,
+RS-035-020,last_built,1911,,1911,https://en.wikipedia.org/wiki/FS_Class_470,Wikipedia,The Class 470 was built between 1907 and 1911,
+RS-035-020,number_built,143 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"143 esemplari, impiegati principalmente su linee di montagna","143 engines, used mainly on mountain lines"
+RS-035-020,wheel_arrangement,0-10-0 (Italian 050),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"rodiggio 050, composto da un carrello a cinque sale accoppiate",0-5-0 arrangement of five coupled axles
+RS-035-020,what_it_pulled,trains on mountain lines,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"143 esemplari, impiegati principalmente su linee di montagna","143 engines, used mainly on mountain lines"
+RS-035-020,known_faults,Crews had to work in very high temperatures,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,costringeva i macchinisti a lavorare a temperature molto elevate,forced the drivers to work in very high temperatures
+RS-035-020,retired,last rebuilt Class 471 engines withdrawn in the early 1970s,,,https://en.wikipedia.org/wiki/FS_Class_470,Wikipedia,The last Class 471 locomotives were withdrawn in the early 1970s,
+RS-035-020,survivors_today,470.092 at the Milan science museum (checked 2026-12-25),,2026,https://en.wikipedia.org/wiki/FS_Class_470,Wikipedia,"One Class 470 locomotive survived into preservation, the 470.092",
+RS-035-020,survivors_today,470.092 at the Milan science museum (checked 2026-12-25),,2008,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Museum of Science and Technology Leonardo da Vinci - Rail Transport Pavilion
+RS-035-020,length,"20,565 mm (approx.)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,Lunghezza: 20565,Length: 20565
+RS-035-020,weight,94.6 t (approx.),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,Peso: 94.6,Weight: 94.6
+RS-035-020,power,"1,000 CV (approx.)",CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,Potenza: 1000,Power: 1000
+RS-035-020,pulling_force,"14,200 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"sforzo massimo di trazione, kg, 14200","maximum tractive effort, kg, 14200"
+RS-035-020,top_speed,maximum: 50 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"velocità massima, km/h, 50","maximum speed, km/h, 50"
+RS-035-020,capacity,water 13 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"capacità acqua, m³, 13","water capacity, m³, 13"
+RS-035-020,capacity,"coal 5,6 t",t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"capacità carbone, t, 5,6","coal capacity, t, 5,6"
+RS-035-020,track_gauge,"1,435 mm",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00377,museum,"scartamento, mm, 1435","gauge, mm, 1435"
+RS-035-021,name,Ferrovie Nord Milano 240 series,,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,La 240-05 è una delle undici locomotive di queste serie,240-05 is one of the eleven locomotives of this series
+RS-035-021,kind,steam,,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,la locomotiva a vapore del Treno Storico di Trenord,the steam locomotive of Trenord's historic train
+RS-035-021,country,Italy,,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,impiegata da Ferrovie Nord Milano inizialmente per il trasporto merci,used by Ferrovie Nord Milano at first for goods transport
+RS-035-021,railroad,Ferrovie Nord Milano (FNM),,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,impiegata da Ferrovie Nord Milano inizialmente per il trasporto merci,used by Ferrovie Nord Milano at first for goods transport
+RS-035-021,maker,"Société Anonyme des Ateliers de la Meuse, Belgium",,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,costruita dalla Società Anonyme del Atelies de la Meuse,built by the Société Anonyme des Ateliers de la Meuse
+RS-035-021,first_built,1908 (240-05),,1908,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,costruita nel 1908,built in 1908
+RS-035-021,number_built,11 (this series),,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,La 240-05 è una delle undici locomotive di queste serie,240-05 is one of the eleven locomotives of this series
+RS-035-021,top_speed,maximum: 40 km/h,km/h,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,i 40 km/h di velocità che questa locomotiva costruita in Belgio nel 1908 poteva raggiungere,"the 40 km/h that this locomotive, built in Belgium in 1908, could reach"
+RS-035-021,what_it_pulled,goods trains at first,,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,impiegata da Ferrovie Nord Milano inizialmente per il trasporto merci,used by Ferrovie Nord Milano at first for goods transport
+RS-035-021,what_it_pulled,later passenger trains,,,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,fu usata anche per il servizio passeggeri,it was also used for passenger service
+RS-035-021,retired,1976 (240-05),,1976,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,Il suo servizio è terminato nel 1976.,Its service ended in 1976.
+RS-035-021,survivors_today,"240-05, overhauled July 2025, for Trenord's historic train (checked 2026-12-25)",,2025,https://www.trenord.it/news/il-bello-di-trenord/articoli/la-locomotiva-a-vapore-del-treno-storico-di-trenord/,railway company,L’ultimo intervento è stato completato nelle officine di Lucato Termica a Castelletto Monferrato a luglio 2025.,The latest work was completed in the Lucato Termica workshops at Castelletto Monferrato in July 2025.
+RS-035-022,name,FS Class 980,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Sulle 980 erano infatti presenti ben cinque sistemi di frenatura,The 980s in fact carried as many as five braking systems
+RS-035-022,kind,steam,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,la locomotiva funziona a doppia espansione,the locomotive works by double expansion (of steam)
+RS-035-022,country,Italy,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Queste macchine furono acquisite dalle Ferrovie dello Stato,These engines were acquired by the State Railways
+RS-035-022,railroad,Ferrovie dello Stato (FS),,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Queste macchine furono acquisite dalle Ferrovie dello Stato,These engines were acquired by the State Railways
+RS-035-022,maker,"SLM (Schweizerische Lokomotivfabrik), Winterthur",,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Realizzate in Svizzera dalla S.L.M. Schweizerische Lokomotivfabrik di Winterthur,"Built in Switzerland by SLM, Schweizerische Lokomotivfabrik of Winterthur"
+RS-035-022,first_built,1908,,1908,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Costruito in 12 unità fra il 1908 ed il 1913,Built in 12 units between 1908 and 1913
+RS-035-022,last_built,1913,,1913,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Costruito in 12 unità fra il 1908 ed il 1913,Built in 12 units between 1908 and 1913
+RS-035-022,number_built,12 (whole class),,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Costruito in 12 unità fra il 1908 ed il 1913,Built in 12 units between 1908 and 1913
+RS-035-022,wheel_arrangement,0-6-0 (UIC C),,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Rodiggio UIC C,UIC wheel arrangement C
+RS-035-022,weight,"44,400 kg in service",kg,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Massa in servizio 44.400 kg,"Mass in service 44,400 kg"
+RS-035-022,power,440 CV,CV,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Potenza 440 CV,Power 440 CV
+RS-035-022,top_speed,maximum: 40/15 km/h,km/h,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,40/15 km/h,40/15 km/h
+RS-035-022,what_it_pulled,"trains on rack lines, including Saline di Volterra-Volterra and Paola-Cosenza",,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Saline di Volterra-Volterra e Paola-Cosenza,Saline di Volterra-Volterra and Paola-Cosenza
+RS-035-022,what_it_pulled,rack lines,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,in uso su linee a cremagliera,in use on rack lines
+RS-035-022,retired,1966 (980.002),,1966,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,terminò la propria carriera nel 1966,ended its career in 1966
+RS-035-022,survivors_today,"980.002 at Pietrarsa, listed in the museum's 2017 guide (checked 2026-12-25)",,2017,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Schweizerische Lokomotivfabrik, 1908-1913","Schweizerische Lokomotivfabrik, 1908-1913"
+RS-035-023,name,FS Class 625,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,le 625 passarono al servizio su linee secondarie alla trazione di treni accelerati,the 625s moved to secondary lines hauling stopping trains
+RS-035-023,kind,steam,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,rimaste in servizio fino alla fine della trazione a vapore negli anni ’80,stayed in service until the end of steam traction in the 1980s
+RS-035-023,country,Italy,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"soprannominata dai ferrovieri la Signorina, per le sue forme aggraziate",nicknamed 'the Young Lady' by railwaymen for its graceful shape (guide of the Italian national railway museum)
+RS-035-023,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,Fondazione FS: i nostri treni,FS Foundation: our trains (catalogue that lists the class)
+RS-035-023,maker,"Ansaldo, Genoa (625.030, 1911)",,1911,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,realizzate dall'Ansaldo di Genova,built by Ansaldo of Genoa
+RS-035-023,maker,"Ansaldo, Genoa (625.030, 1911)",,1911,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Ansaldo-Genova, 1911","Ansaldo, Genoa, 1911"
+RS-035-023,first_built,1910,,1910,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1910 - 1923,1910 - 1923
+RS-035-023,last_built,1923,,1923,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1910 - 1923,1910 - 1923
+RS-035-023,number_built,341 total,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,Costruite per un totale di 341 unità,Built to a total of 341 units
+RS-035-023,number_built,188 original,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Le 188 locomotive appartenenti al gruppo originale,The 188 locomotives belonging to the original class
+RS-035-023,number_built,153 converted,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,"fra il 1929 ed il 1933, le 153 macchine della serie 300","between 1929 and 1933, the 153 engines of the 300 series"
+RS-035-023,wheel_arrangement,2-6-0 (Italian 1-3-0),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1-3-0,1-3-0 (axles; 2-6-0)
+RS-035-023,length,"16,695 mm",mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,16.695 mm,"16,695 mm"
+RS-035-023,weight,"53,900 kg in service",kg,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,Massa in servizio 53.900 kg,"Mass in service 53,900 kg"
+RS-035-023,power,800 CV,CV,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,800 CV,800 CV
+RS-035-023,top_speed,maximum: 80 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,80 km/h,80 km/h
+RS-035-023,capacity,12 m³ water; 6 t coal,m3; t,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,12 m3 6 ton,"12 m3, 6 tonnes"
+RS-035-023,what_it_pulled,mixed services,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,adatte a servizi misti su linee di media importanza,suited to mixed services on lines of medium importance
+RS-035-023,what_it_pulled,light passenger trains,,,https://www.ferrovie.it/portale/articoli/106/pdf,magazine,traino di leggeri convogli passeggeri,hauling light passenger trains
+RS-035-023,retired,in service to the end of steam in the 1980s,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,rimaste in servizio fino alla fine della trazione a vapore negli anni ’80,stayed in service until the end of steam traction in the 1980s
+RS-035-023,survivors_today,"625.030 at Pietrarsa, listed in the museum's 2017 guide (checked 2026-12-25)",,2017,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Ansaldo-Genova, 1911","Ansaldo, Genoa, 1911 (museum guide entry for 625.030)"
+RS-035-024,name,FS Class 740,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 740.115, costr. Breda-Milano, 1914, trasportò la salma del Milite Ignoto nel 1921","Loco 740.115, built by Breda, Milan, 1914, carried the body of the Unknown Soldier in 1921"
+RS-035-024,kind,steam,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,locomotive a vapore versatili e maneggevoli,versatile and easily handled steam locomotives
+RS-035-024,country,Italy,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,venne costruito fra il 1911 ed il 1922 da numerose aziende italiane,was built between 1911 and 1922 by numerous Italian firms
+RS-035-024,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,Fondazione FS: i nostri treni,FS Foundation: our trains (catalogue that lists the class)
+RS-035-024,maker,"numerous Italian firms, including Breda (740.115, 1914)",,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,venne costruito fra il 1911 ed il 1922 da numerose aziende italiane,was built between 1911 and 1922 by numerous Italian firms
+RS-035-024,maker,Breda (740.115),,1914,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Fabbrica Breda (Milano),Maker Breda (Milan)
+RS-035-024,first_built,1911,,1911,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1911 - 1922,1911 - 1922
+RS-035-024,last_built,1922,,1922,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1911 - 1922,1911 - 1922
+RS-035-024,number_built,470 (whole class),,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,ben 470 esemplari di questa locomotiva,as many as 470 examples of this locomotive
+RS-035-024,wheel_arrangement,2-8-0 (Italian 1-4-0),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1-4-0,1-4-0 (axles; 2-8-0)
+RS-035-024,length,"18,885 mm",mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,18.885 mm,"18,885 mm"
+RS-035-024,weight,"66,500 kg in service (as printed, engine 740.115)",kg,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Massa in servizio 66.500 kg,"Mass in service 66,500 kg"
+RS-035-024,power,980 CV,CV,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,980 CV,980 CV
+RS-035-024,top_speed,maximum: 65 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,65 km/h,65 km/h
+RS-035-024,capacity,12 m³ water; 6 t coal (FS Foundation catalogue),m3; t,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,12 m3 6 ton,"12 m3, 6 tonnes"
+RS-035-024,what_it_pulled,"heavy goods trains, even on steep lines",,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,trainare anche su linee acclivi pesanti convogli merci senza necessità di spinta,haul heavy goods trains even on steep lines without needing a banking engine
+RS-035-024,retired,some kept as reserve engines into the 1990s,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,tenute in attività in alcuni casi fino agli anni ’90 come macchine di riserva per servizi speciali,kept active in some cases into the 1990s as reserve engines for special services
+RS-035-024,survivors_today,"740.115 at Pietrarsa, listed in the museum's 2017 guide (checked 2026-12-25)",,2017,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 740.115, costr. Breda-Milano, 1914, trasportò la salma del Milite Ignoto nel 1921","Loco 740.115, built by Breda, Milan, 1914, carried the body of the Unknown Soldier in 1921"
+RS-035-025,name,FS Class 685,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 685.068, costr. Breda-Milano; OM-Reggio Emilia, 1915, denominata Regina per la sua perfezione","Loco 685.068, built by Breda, Milan; OM, Reggio Emilia, 1915, called Queen for its perfection"
+RS-035-025,kind,steam,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,locomotive a vapore surriscaldato e a semplice espansione,locomotives with superheated steam and simple expansion
+RS-035-025,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,hanno operato su un gran numero di linee in tutta Italia,worked on a great number of lines throughout Italy
+RS-035-025,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,delle FS per treni viaggiatori diretti e direttissimi,of the FS for fast and express passenger trains
+RS-035-025,maker,"Breda, Milan; OM, Reggio Emilia (685.068)",,1915,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"costr. Breda-Milano; OM-Reggio Emilia, 1915","built by Breda, Milan; OM, Reggio Emilia, 1915"
+RS-035-025,first_built,1912,,1912,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,"dal 1912, anno di introduzione, fino al 1975","from 1912, year of introduction, to 1975"
+RS-035-025,last_built,1928,,1928,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1912 - 1928,1912 - 1928
+RS-035-025,last_built,1933,,1933,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,Prodotto in 391 esemplari fra il 1912 e il 1933,Produced in 391 examples between 1912 and 1933
+RS-035-025,number_built,391 (whole class),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,costruite in 391 unità in cinque serie,built in 391 units in five series
+RS-035-025,wheel_arrangement,2-6-2 (Italian 1-3-1),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1-3-1,1-3-1 (axles; 2-6-2)
+RS-035-025,length,"11,730 mm",mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,11.730 mm,"11,730 mm"
+RS-035-025,length,"20,570 mm (S685.600)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,Lunghezza: 20570,Length: 20570
+RS-035-025,weight,"120 t (approx., S685.600)",t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,Peso: 120,Weight: 120
+RS-035-025,power,"1,250 CV",CV,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1250 CV,1250 CV
+RS-035-025,power,"1,450 CV (S685.600)",CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,Potenza: 1450,Power: 1450
+RS-035-025,pulling_force,"11,300 kg maximum (approx., S685.600)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,"sforzo massimo di trazione, kg, 11300","maximum tractive effort, kg, 11300"
+RS-035-025,top_speed,maximum: 120 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,120 km/h,120 km/h
+RS-035-025,capacity,12 m³ water; 6 t coal,m3; t,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,12 m3 6 ton,"12 m3, 6 tonnes"
+RS-035-025,capacity,22 m³ water (S685.600),m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,"capacità acqua, m³, 22","water capacity, m³, 22"
+RS-035-025,capacity,6 t coal (S685.600),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,"capacità carbone, t, 6","coal capacity, t, 6"
+RS-035-025,what_it_pulled,fast and express passenger trains,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,per treni viaggiatori diretti e direttissimi,for fast and express passenger trains
+RS-035-025,retired,in service until the mid-1970s,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,rimanere in servizio fino alla metà degli anni '70,remain in service until the middle of the 1970s
+RS-035-025,survivors_today,"685.068, Pietrarsa",,2017,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 685.068, costr. Breda-Milano; OM-Reggio Emilia, 1915, denominata Regina per la sua perfezione","Loco 685.068, built by Breda, Milan; OM, Reggio Emilia, 1915, called Queen for its perfection"
+RS-035-025,survivors_today,"S685.600, Milan",,2008,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00379,museum,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Museum of Science and Technology Leonardo da Vinci - Rail Transport Pavilion
+RS-035-026,name,FS Class R.301,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,FS / GRUPPO R301,FS / CLASS R301
+RS-035-026,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Locomotiva a vapore a scartamento ridotto poggiante su un rodiggio 130,Narrow-gauge steam locomotive on a 1-3-0 wheel arrangement
+RS-035-026,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,venne realizzato specificatamente per la rete ferroviaria siciliana a scartamento ridotto,was made specifically for the Sicilian narrow-gauge railway network
+RS-035-026,railroad,"Ferrovie dello Stato (FS), Sicilian narrow-gauge network",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Gr. 301-002 FS,Gr. 301-002 FS
+RS-035-026,railroad,Sicilian narrow-gauge network,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,venne realizzato specificatamente per la rete ferroviaria siciliana a scartamento ridotto,was made specifically for the Sicilian narrow-gauge railway network
+RS-035-026,maker,"Costruzioni Meccaniche, Saronno",,1912,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,COSTRUZIONI MECCANICHE / SARONNO - 1912,COSTRUZIONI MECCANICHE / SARONNO - 1912
+RS-035-026,first_built,1912,,1912,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Tra il 1912 e il 1914 vennero costruiti 33 esemplari di locomotive Gr. 301,"Between 1912 and 1914, 33 Class 301 locomotives were built"
+RS-035-026,last_built,1914,,1914,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Tra il 1912 e il 1914 vennero costruiti 33 esemplari di locomotive Gr. 301,"Between 1912 and 1914, 33 Class 301 locomotives were built"
+RS-035-026,number_built,33 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Tra il 1912 e il 1914 vennero costruiti 33 esemplari di locomotive Gr. 301,"Between 1912 and 1914, 33 Class 301 locomotives were built"
+RS-035-026,wheel_arrangement,2-6-0T (Italian 130),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,"rodiggio 130, composto da un asse portante anteriore e tre sale accoppiate",1-3-0 arrangement of one leading carrying axle and three coupled axles
+RS-035-026,what_it_pulled,trains on the Sicilian narrow-gauge network and on colonial railways,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,"venne destinato alle reti ferroviarie coloniali in Cirenaica, Tripolitania, Somalia ed Eritrea","was sent to the colonial railways in Cyrenaica, Tripolitania, Somalia and Eritrea"
+RS-035-026,replaced_by,Class R.302,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Questo gruppo venne successivamente sviluppato e sostituito dalle locomotive Gr. 302,This class was later developed and replaced by the Class 302 locomotives
+RS-035-026,survivors_today,R.301.002 at the Milan science museum (checked 2026-12-25),,2009,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Museum of Science and Technology Leonardo da Vinci - Rail Transport Pavilion
+RS-035-026,length,"7,428 mm (approx.)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Lunghezza: 7428,Length: 7428
+RS-035-026,weight,36 t (approx.),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Peso: 36,Weight: 36
+RS-035-026,power,320 CV (approx.),CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,Potenza: 320,Power: 320
+RS-035-026,pulling_force,"6,750 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,"sforzo massimo di trazione, kg, 6750","maximum tractive effort, kg, 6750"
+RS-035-026,top_speed,maximum: 50 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,"velocità massima, km/h, 50","maximum speed, km/h, 50"
+RS-035-026,capacity,water 4500 l,l,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,"capacità acqua, l, 4500","water capacity, l, 4500"
+RS-035-026,capacity,"coal 1,5 t",t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,"capacità carbone, t, 1,5","coal capacity, t, 1,5"
+RS-035-026,track_gauge,950 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00411,museum,"scartamento, mm, 950","gauge, mm, 950"
+RS-035-027,name,FS Class 880,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Gr. 880-159 FS,Gr. 880-159 FS
+RS-035-027,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Locomotiva a vapore con telaio in lamiera d'acciaio,Steam locomotive with a steel-plate frame
+RS-035-027,country,Italy,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,Fondazione FS: i nostri treni,FS Foundation: our trains (catalogue of the Italian state railways' heritage body)
+RS-035-027,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Gr. 880-159 FS,Gr. 880-159 FS
+RS-035-027,maker,Breda (880.159),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Breda,Breda
+RS-035-027,designer,FS Ufficio Studi Locomotive,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Ufficio Studi Locomotive,Locomotive Study Office
+RS-035-027,first_built,1914 (880.159),,1914,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Da: 1914,From: 1914
+RS-035-027,first_built,1916,,1916,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1916 - 1922,1916 - 1922
+RS-035-027,last_built,1922,,1922,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,1916 - 1922,1916 - 1922
+RS-035-027,wheel_arrangement,2-6-0 (Italian 1-3-0),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,poggiante su un rodiggio 130,on a 1-3-0 wheel arrangement
+RS-035-027,track_gauge,"1,435 mm",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,"scartamento, mm, 1435","gauge, mm, 1435"
+RS-035-027,length,"9,172 mm",mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,9.172 mm,"9,172 mm"
+RS-035-027,weight,51.7 t (approx.),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Peso: 51.7,Weight: 51.7
+RS-035-027,power,500 CV,CV,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,500 CV,500 CV
+RS-035-027,power,600 CV,CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Potenza: 600,Power: 600
+RS-035-027,pulling_force,"5,500 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,"sforzo massimo di trazione, kg, 5500","maximum tractive effort, kg, 5500"
+RS-035-027,top_speed,maximum: 75 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,75 km/h,75 km/h
+RS-035-027,capacity,"5,500 l water; 1,700 kg coal",l; kg,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,"5500 litri, 1700 kg","5500 litres, 1700 kg"
+RS-035-027,what_it_pulled,goods and passenger trains on secondary lines,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,trainavano sia treni merci che treni passeggeri,hauled both goods trains and passenger trains
+RS-035-027,retired,from the 1980s,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/03_locomotive_a_vapore.pdf,railway company,furono radiate solo a partire dagli anni ’80,were withdrawn only from the 1980s onward
+RS-035-027,survivors_today,880.159 at the Milan science museum (checked 2026-12-25),,2008,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,museum,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Museum of Science and Technology Leonardo da Vinci - Rail Transport Pavilion
+RS-035-028,name,FS Class 940,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,Gr. 940-001 FS,Gr. 940-001 FS
+RS-035-028,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,"Locomotiva a vapore a scartamento universale, poggiante su un rodiggio 141",Standard-gauge steam locomotive on a 1-4-1 wheel arrangement
+RS-035-028,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,utilizzate principalmente sulle linee Roma-Pescara e Orte-Ancona fino all'avvento dell'elettrificazione,used mainly on the Rome-Pescara and Orte-Ancona lines until electrification came
+RS-035-028,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,Gr. 940-001 FS,Gr. 940-001 FS
+RS-035-028,maker,"OM, Milan (940.001)",,1922,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,N.795 - MILANO - 1922,No. 795 - MILAN - 1922
+RS-035-028,maker,"Officine Meccaniche Navali, Naples (940.033)",,1922,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 940.033, costr. Officine Meccaniche Navali Napoli, 1922, in uso su linee a forte pendenza","Loco 940.033, built by Officine Meccaniche Navali, Naples, 1922, in use on steep lines"
+RS-035-028,first_built,1922 (940.001),,1922,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,N.795 - MILANO - 1922,No. 795 - MILAN - 1922
+RS-035-028,number_built,50 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,prodotte in 50 esemplari,produced in 50 examples
+RS-035-028,wheel_arrangement,2-8-2T (Italian 141),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,poggiante su un rodiggio 141,on a 1-4-1 wheel arrangement
+RS-035-028,what_it_pulled,"trains on Apennine cross-country lines, mainly Rome-Pescara and Orte-Ancona",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,progettate specificatamente per il servizio sulle trasversali appenniniche,designed specifically for service on the Apennine cross lines
+RS-035-028,what_it_pulled,Rome-Pescara and Orte-Ancona,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,utilizzate principalmente sulle linee Roma-Pescara e Orte-Ancona fino all'avvento dell'elettrificazione,used mainly on the Rome-Pescara and Orte-Ancona lines until electrification came
+RS-035-028,why_replaced,electrification of the lines it worked,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,fino all'avvento dell'elettrificazione,until electrification came
+RS-035-028,survivors_today,"940.001, Milan",,2009,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Museum of Science and Technology Leonardo da Vinci - Rail Transport Pavilion
+RS-035-028,survivors_today,"940.033, Pietrarsa",,2017,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"Loc. 940.033, costr. Officine Meccaniche Navali Napoli, 1922, in uso su linee a forte pendenza","Loco 940.033, built by Officine Meccaniche Navali, Naples, 1922, in use on steep lines"
+RS-035-028,length,"13,178 mm (approx.)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,Lunghezza: 13178,Length: 13178
+RS-035-028,weight,87.3 t (approx.),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,Peso: 87.3,Weight: 87.3
+RS-035-028,power,980 CV (approx.),CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,Potenza: 980,Power: 980
+RS-035-028,pulling_force,"13,500 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,"sforzo massimo di trazione, kg, 13500","maximum tractive effort, kg, 13500"
+RS-035-028,top_speed,maximum: 65 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,"velocità massima, km/h, 65","maximum speed, km/h, 65"
+RS-035-028,capacity,water 10 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,"capacità acqua, m³, 10","water capacity, m³, 10"
+RS-035-028,capacity,"coal 3,5 t",t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,"capacità carbone, t, 3,5","coal capacity, t, 3,5"
+RS-035-028,track_gauge,"1,435 mm",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00413,museum,"scartamento, mm, 1435","gauge, mm, 1435"
+RS-035-029,name,FS narrow-gauge Class P,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,Le locomotive del gruppo P sono strettamente legate alle sorti della linea giuliana Trieste-Buie-Parenzo,The Class P locomotives are closely tied to the fate of the Julian line Trieste-Buie-Parenzo
+RS-035-029,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,Locomotiva a vapore a scartamento ridotto,Narrow-gauge steam locomotive
+RS-035-029,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,le macchine vennero trasferite nel deposito di Palermo S. Erasmo,the engines were transferred to the Palermo S. Erasmo depot
+RS-035-029,railroad,"Ferrovie dello Stato (FS), Trieste-Buie-Parenzo line",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,FS P 7,FS P 7
+RS-035-029,railroad,Trieste-Buie-Parenzo line,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,Le locomotive del gruppo P sono strettamente legate alle sorti della linea giuliana Trieste-Buie-Parenzo,The Class P locomotives are closely tied to the fate of the Julian line Trieste-Buie-Parenzo
+RS-035-029,maker,"Officine Meccaniche Italiane (Reggiane), Reggio Emilia",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,commissionarono alle Officine Meccaniche Italiane di Reggio Emilia nove locomotive,ordered nine locomotives from the Officine Meccaniche Italiane of Reggio Emilia
+RS-035-029,first_built,1922 (plate),,1922,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,REGGIO EMILIA - 1922,REGGIO EMILIA - 1922
+RS-035-029,first_built,1923 (record),,1923,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,Da: 1923,From: 1923
+RS-035-029,number_built,"9 (this FS order, from Austrian designs)",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"nove locomotive, derivate, con minimi aggiustamenti, dai progetti originali austriaci","nine locomotives, derived with minimal adjustments from the original Austrian designs"
+RS-035-029,wheel_arrangement,0-8-2 (Italian 041),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"poggiante su un rodiggio 041, formato da quattro sale accoppiate e da un asse portante posteriore",on an 0-4-1 arrangement of four coupled axles and one rear carrying axle
+RS-035-029,track_gauge,760 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"scartamento, mm, 760","gauge, mm, 760"
+RS-035-029,track_gauge,later 950 mm,mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,con l'adattamento allo scartamento 950 millimetri,with adaptation to 950 millimetre gauge
+RS-035-029,weight,37 t (approx.),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,Peso: 37,Weight: 37
+RS-035-029,power,300 CV (approx.),CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,Potenza: 300,Power: 300
+RS-035-029,pulling_force,"5,150 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"sforzo massimo di trazione, kg, 5150","maximum tractive effort, kg, 5150"
+RS-035-029,top_speed,maximum: 30 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"velocità massima, km/h, 30","maximum speed, km/h, 30"
+RS-035-029,capacity,water 3.6 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"capacità acqua, m³, 3,6","water capacity, m³, 3.6"
+RS-035-029,capacity,coal 2 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"capacità carbone, m³, 2","coal capacity, m³, 2"
+RS-035-029,what_it_pulled,trains on the 123 km Trieste-Buie-Parenzo line; later moved to Sicily,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,"La linea, lunga 123 chilometri, fu realizzata dalle Ferrovie Statali Austriache","The line, 123 kilometres long, was built by the Austrian State Railways"
+RS-035-029,what_it_pulled,later moved to Sicily,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,le macchine vennero trasferite nel deposito di Palermo S. Erasmo,the engines were transferred to the Palermo S. Erasmo depot
+RS-035-029,why_replaced,the Trieste-Parenzo line was dismantled,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,Con lo smantellamento della linea Trieste-Parenzo,With the dismantling of the Trieste-Parenzo line
+RS-035-029,survivors_today,"P 7 at the Milan science museum; the only Class P in original condition, per its record (checked 2026-12-25)",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00412,museum,è l'unica locomotiva P sopravvissuta nella condizione originale,is the only P locomotive surviving in original condition
+RS-035-030,name,FS Class 746,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,Gr. 746-031 FS,Gr. 746-031 FS
+RS-035-030,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,Locomotiva a vapore con telaio in lamiera d'acciaio,Steam locomotive with a steel-plate frame
+RS-035-030,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,alle Ferrovie dello Stato si pose il problema di rinnovare il parco di locomotive,the State Railways faced the problem of renewing their locomotive fleet
+RS-035-030,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,alle Ferrovie dello Stato si pose il problema di rinnovare il parco di locomotive,the State Railways faced the problem of renewing their locomotive fleet
+RS-035-030,maker,Breda,,,https://en.wikipedia.org/wiki/FS_Class_746,Wikipedia,"Forty locomotives were ordered to the Ernesto Breda, which produced them in 1922, and then ten more in 1926;",
+RS-035-030,designer,FS Ufficio Studi Locomotive,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,Ufficio Studi Locomotive,Locomotive Study Office
+RS-035-030,first_built,1923,,1923,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,prodotte in 60 esemplari a partire dal 1923,produced in 60 examples from 1923 onward
+RS-035-030,first_built,1922,,1922,https://en.wikipedia.org/wiki/FS_Class_746,Wikipedia,"Forty locomotives were ordered to the Ernesto Breda, which produced them in 1922, and then ten more in 1926;",
+RS-035-030,number_built,60 (whole class),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,prodotte in 60 esemplari a partire dal 1923,produced in 60 examples from 1923 onward
+RS-035-030,wheel_arrangement,2-8-2 (Italian 141),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,un rodiggio 141,a 1-4-1 wheel arrangement
+RS-035-030,what_it_pulled,heavy passenger trains on medium-speed lines,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,attive su linee a media velocità per treni viggiatori pesanti,active on medium-speed lines for heavy passenger trains
+RS-035-030,known_faults,starting and top speed,,,https://en.wikipedia.org/wiki/FS_Class_746,Wikipedia,proved difficult to start and somewhat uneasy when running at or close to its top speed,
+RS-035-030,known_faults,reverse running,,,https://en.wikipedia.org/wiki/FS_Class_746,Wikipedia,The locomotives fitted with Caprotti valve gear also turned out to have problems when functioning in reverse.,
+RS-035-030,retired,withdrawals concluded by 1967,,1967,https://en.wikipedia.org/wiki/FS_Class_746,Wikipedia,"until their withdrawals, which were concluded by 1967",
+RS-035-030,survivors_today,"two, including 746.031 at the Milan science museum (checked 2026-12-25)",,2026,https://en.wikipedia.org/wiki/FS_Class_746,Wikipedia,Two Class 746 locomotives survive into preservation:,
+RS-035-030,survivors_today,"746.031, Milan",,2008,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,Museo della Scienza e della Tecnologia Leonardo da Vinci - Padiglione Trasporti ferroviari,Museum of Science and Technology Leonardo da Vinci - Rail Transport Pavilion
+RS-035-030,length,"22,930 mm (approx.)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,Lunghezza: 22930,Length: 22930
+RS-035-030,weight,95 t (approx.),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,Peso: 95,Weight: 95
+RS-035-030,power,"1,600 CV (approx.)",CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,Potenza: 1600,Power: 1600
+RS-035-030,pulling_force,"14,000 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,"sforzo massimo di trazione, kg, 14000","maximum tractive effort, kg, 14000"
+RS-035-030,top_speed,maximum: 100 km/h,km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,"velocità massima, km/h, 100","maximum speed, km/h, 100"
+RS-035-030,capacity,water 22 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,"capacità acqua, m³, 22","water capacity, m³, 22"
+RS-035-030,capacity,coal 6 t,t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,"capacità carbone, t, 6","coal capacity, t, 6"
+RS-035-030,track_gauge,"1,435 mm",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00375,museum,"scartamento, mm, 1435","gauge, mm, 1435"
+RS-035-031,name,Calabro-Lucane Class 350,,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,le 11 macchine del Gr.350 avevano una potenza di circa 800 cv su un rodiggio 040,the 11 engines of Class 350 had a power of about 800 hp on an 0-4-0 (axles) arrangement
+RS-035-031,kind,steam,,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,l'epico periodo del vapore su questa rete nata nel 1914,the epic period of steam on this network born in 1914
+RS-035-031,country,Italy,,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,"4 da Ansaldo, assegnate a Cosenza, Castrovillari, Gioia Tauro.","4 by Ansaldo, assigned to Cosenza, Castrovillari, Gioia Tauro."
+RS-035-031,railroad,"Mediterraneo Calabro-Lucane (MCL), later Ferrovie Calabro-Lucane (FCL)",,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,queste teutoniche vaporiere erano per le MCL quello che,these Teutonic steam engines were for the MCL what
+RS-035-031,railroad,FCL,,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,Per i lavori al porto di questa città le FCL avevano pensato di modificarle per la combustione a nafta.,For work at this city's port the FCL had thought of modifying them to burn oil.
+RS-035-031,maker,Borsig (3),,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,I primi tre esemplari erano stati costruiti da Borsig nel 1926-1928,The first three had been built by Borsig in 1926-1928
+RS-035-031,maker,Breda (4),,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,mentre le restanti 8 su licenza in Italia: 4 da Breda e con distribuzione Caprotti,while the remaining 8 were built under licence in Italy: 4 by Breda with Caprotti valve gear
+RS-035-031,maker,Ansaldo (4),,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,"4 da Ansaldo, assegnate a Cosenza, Castrovillari, Gioia Tauro.","4 by Ansaldo, assigned to Cosenza, Castrovillari, Gioia Tauro."
+RS-035-031,first_built,1926,,1926,https://www.ferrovie.it/portale/articoli/4/pdf,magazine,macchina da ben 820 CV costruita dalla Borsig nel 1926,an engine of fully 820 CV built by Borsig in 1926
+RS-035-031,number_built,11 (whole class),,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,le 11 macchine del Gr.350 avevano una potenza di circa 800 cv su un rodiggio 040,the 11 engines of Class 350 had a power of about 800 hp on an 0-4-0 (axles) arrangement
+RS-035-031,wheel_arrangement,0-8-0 (Italian 040),,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,le 11 macchine del Gr.350 avevano una potenza di circa 800 cv su un rodiggio 040,the 11 engines of Class 350 had a power of about 800 hp on an 0-4-0 (axles) arrangement
+RS-035-031,track_gauge,0.95 m,m,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,"scartamento 0,95",gauge 0.95
+RS-035-031,power,about 800 CV,CV,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,le 11 macchine del Gr.350 avevano una potenza di circa 800 cv su un rodiggio 040,the 11 engines of Class 350 had a power of about 800 hp on an 0-4-0 (axles) arrangement
+RS-035-031,power,820 CV (353),CV,,https://www.ferrovie.it/portale/articoli/4/pdf,magazine,macchina da ben 820 CV costruita dalla Borsig nel 1926,an engine of fully 820 CV built by Borsig in 1926
+RS-035-031,what_it_pulled,heavy goods trains,,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,che le vedeva alla testa di pesanti composizioni merci,which saw them at the head of heavy goods trains
+RS-035-031,what_it_pulled,snow clearing (358),,,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,D'inverno espletava servizio di sgombraneve unita ad una carrozza mista a due assi.,In winter it worked as a snow clearer coupled to a two-axle composite coach.
+RS-035-031,known_faults,"In 1943 No. 352 crashed at a tunnel mouth for lack of braking power, hauling tree trunks",,1943,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,per mancata capacità frenante (il carico erano dei tronchi di albero per gli alleati),for lack of braking capacity (the load was tree trunks for the Allies)
+RS-035-031,retired,Breda engines scrapped in 1983,,1983,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,assegnate a Bari e demolite nel non troppo lontano 1983!!,assigned to Bari and scrapped in the not too distant 1983!!
+RS-035-031,survivors_today,"353, restored at Cosenza 1990-1991 (source dated 1997) (checked 2026-12-25)",,1997,https://www.ferrovie.it/portale/articoli/23/pdf,magazine,"caldaia e targa di costruzione sono ora sulla 353, restaurata a Cosenza nel 1990/1991.","the boiler and builder's plate are now on 353, restored at Cosenza in 1990/1991."
+RS-035-032,name,FS Class 691,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,Gr. 691-022 FS,Gr. 691-022 FS
+RS-035-032,kind,steam,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,l'esemplare 691.011 stabilì il primato italiano di velocità per una locomotiva a vapore,691.011 set the Italian speed record for a steam locomotive
+RS-035-032,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,l'esemplare 691.011 stabilì il primato italiano di velocità per una locomotiva a vapore,691.011 set the Italian speed record for a steam locomotive
+RS-035-032,railroad,Ferrovie dello Stato (FS),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,Gr. 691-022 FS,Gr. 691-022 FS
+RS-035-032,maker,"rebuilt partly by FS workshops, partly by Ernesto Breda",,,https://en.wikipedia.org/wiki/FS_Class_691,Wikipedia,"The 33 locomotives were rebuilt, part by the FS workshops, and part by the Ernesto Breda company.",
+RS-035-032,designer,FS Ufficio Studi Locomotive,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,Ufficio Studi Locomotive,Locomotive Study Office
+RS-035-032,first_built,1928,,1928,https://en.wikipedia.org/wiki/FS_Class_691,Wikipedia,1928–1934,
+RS-035-032,first_built,1929,,1929,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,Da: 1929,From: 1929
+RS-035-032,last_built,1934 (last rebuild),,1934,https://en.wikipedia.org/wiki/FS_Class_691,Wikipedia,1928–1934,
+RS-035-032,number_built,33 (all rebuilt from Class 690),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,tutti i 33 modelli del precedente Gruppo 690,all 33 engines of the earlier Class 690
+RS-035-032,wheel_arrangement,4-6-2 (Italian 231),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,su un rodiggio 231,on a 2-3-1 wheel arrangement
+RS-035-032,top_speed,record: 150 km/h (691.011),km/h,1939,https://en.wikipedia.org/wiki/FS_Class_691,Wikipedia,with 150 kilometres per hour (93 mph),
+RS-035-032,what_it_pulled,the heaviest and fastest express trains,,,https://en.wikipedia.org/wiki/FS_Class_691,Wikipedia,pulling the heaviest and fastest express trains,
+RS-035-032,retired,by the early 1960s,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,restando in servizio fino agli inizi degli anni '60,remaining in service until the early 1960s
+RS-035-032,survivors_today,"one, 691.022, at the Milan science museum (checked 2026-12-25)",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,è l'unico dei 33 modelli realizzati sopravvissuto alla demolizione,is the only one of the 33 engines made to survive scrapping
+RS-035-032,survivors_today,"one, 691.022, at the Milan science museum (checked 2026-12-25)",,2026,https://en.wikipedia.org/wiki/FS_Class_691,Wikipedia,"Only one locomotive of the class survived into preservation, the 691.022",
+RS-035-032,length,"22,635 mm (approx.)",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,Lunghezza: 22635,Length: 22635
+RS-035-032,weight,94.6 t (approx.),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,Peso: 94.6,Weight: 94.6
+RS-035-032,power,"1,750 CV (approx.)",CV,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,Potenza: 1750,Power: 1750
+RS-035-032,pulling_force,"14,500 kg maximum (approx.)",kg,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,"sforzo massimo di trazione, kg, 14500","maximum tractive effort, kg, 14500"
+RS-035-032,top_speed,maximum: 130 km/h; record: 150 km/h (691.011),km/h,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,"velocità massima, km/h, 130","maximum speed, km/h, 130"
+RS-035-032,capacity,water 29 m³,m³,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,"capacità acqua, m³, 29","water capacity, m³, 29"
+RS-035-032,capacity,"coal 5,5 t",t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,"capacità carbone, t, 5,5","coal capacity, t, 5,5"
+RS-035-032,track_gauge,"1,435 mm",mm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00376,museum,"scartamento, mm, 1435","gauge, mm, 1435"

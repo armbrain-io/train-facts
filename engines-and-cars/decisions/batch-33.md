@@ -1,0 +1,155 @@
+
+## Checking (2026-12-24 19:08 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-33-check.csv. No record was removed.
+- Many of these figures come from Wikipedia; museum and maker pages are used where found.
+
+## Calls and gaps by record
+
+- RS-033-001: Museum prints the length as 7800 cm, an evident slip; length left blank.
+- RS-033-001: Museum data table gives a top speed of 50 km/h, at odds with its own text (18/36 km/h); not used in the row.
+- RS-033-001: Number built not stated on the pages opened; left blank.
+- RS-033-001: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-001: searched, none found: cab, color photo with usable rights
+- RS-033-002: Voltage and frequency are table cells: quote is the cell text only; the fields are 'Spannung [V]' and 'Frequenz [Hz]'.
+- RS-033-002: Number built is not stated on the page; left blank.
+- RS-033-002: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-002: searched, none found: No. 1 itself, cab, any picture with usable rights
+- RS-033-002 (pictures): Picture shows No. 4, not the museum engine No. 1
+- RS-033-003: Table cells for speed, voltage and frequency are quoted as cell text only.
+- RS-033-003: The museum's 'Zugkraft [t]' value of 300 looks like a train load, not a pulling force; left out.
+- RS-033-003: Museum page says the exhibited engine ran until 1954, while the last two of the class went in 1964; both can be true.
+- RS-033-003: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-003: searched, none found: cab
+- RS-033-004: Wikipedia's text says 45 km/h and its data box 50 km/h for the original engines; the museum says 45.
+- RS-033-004: The museum figures are attached to No. 222, a 1946 rebuild, but its line reads '7 ex 1913'.
+- RS-033-004: historic-rhb.ch dossier PDF returned an error; not read.
+- RS-033-004: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-004: searched, none found: unrebuilt engine with usable rights
+- RS-033-004 (pictures): The original 1912-13 look is not shown in a usable picture; the ETH library photo of No. 201 has an unknown photographer and was left out
+- RS-033-005: Wikipedia is the only source opened with class data; the historic-rhb.ch dossier PDF returned an error.
+- RS-033-005: Wheel arrangement, length and weight are not on the page as read; left blank.
+- RS-033-005: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-005: searched, none found: cab
+- RS-033-005 (pictures): The two engines differ in body and drive details; do not mix them
+- RS-033-006: Museum gives 1919-1920 and 1920 as the building year; Wikipedia gives delivery on 7 July 1919, used here.
+- RS-033-006: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-006: searched, none found: cab, large picture with usable rights
+- RS-033-006 (pictures): SBB Historic archive photo of 14201 has an unknown photographer and was left out
+- RS-033-007: The museum gives 1919 as the model's prototype year; Wikipedia gives delivery from 1 February 1920, used here.
+- RS-033-007: One-hour power of the first series: museum 1300 kW, Wikipedia 1,230 kW; both kept.
+- RS-033-007: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-007: searched, none found: cab
+- RS-033-008: Wikipedia lists seven survivors by number and place, but the fetch gave no literal quote for the list, so the count is not in the row.
+- RS-033-008: The ASME brochure assumes, but does not prove, that Hans Behn-Eschenburg was a leading designer; not entered as designer.
+- RS-033-008: ASME says elsewhere that the original ten were phased out between 1968 and 1982; the fleet range 1965-1982 is used.
+- RS-033-008: ASME figures (126 tons, 75 km/h, continuous 1340 kW) describe preserved 14253, which was rebuilt; so they are marked as such.
+- RS-033-008: No new-build price found; the 38.5 million francs in the ASME brochure is for the whole Gotthard electrification.
+- RS-033-008: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-008: ASME says the principal mechanical designer can no longer be identified with certainty; designer left blank.
+- RS-033-008: searched, none found: cab
+- RS-033-009: The museum's 'series of 6' means Nos. 401-406 of 1921; the full class is 15.
+- RS-033-009: Added fact on steam replacement is only in the museum text: 'Durch diese Serie wurden die Dampfloks auf dem RhB-Stammnetz endgültig ersetzt.'
+- RS-033-009: Table cells for speed, voltage and frequency are quoted as cell text only.
+- RS-033-009: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-009: searched, none found: cab
+- RS-033-010: Sources write the wheel arrangement differently: ABB Review (1'Bo 1') (Bo'), Wikipedia (1'B1')(B1'). A type numbered 4/7 has seven axles, which fits Wikipedia; both kept.
+- RS-033-010: Wikipedia also mentions 12506 and the Swiss Museum of Transport but its present state is unclear; not counted as a survivor.
+- RS-033-010: Current system not stated for this type on the pages opened; left blank.
+- RS-033-010: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-010: searched, none found: cab
+- RS-033-011: ABB Review calls the 114-strong Buchli-drive type 'Ae 3/6 II'; that is a slip, since the museum and Wikipedia give Ae 3/6 I for the Buchli type and II for the MFO rod-driven type.
+- RS-033-011: Wikipedia's 1921-1994 is headed years of operation; 1921 taken as the first year.
+- RS-033-011: Length left blank: no opened page gives it.
+- RS-033-011: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-011: searched, none found: cab
+- RS-033-012: Not the same as the three-phase Simplon Tunnel locomotives, which ABB Review also calls Ae 3/5.
+- RS-033-012: Wikipedia is the only source opened for this type.
+- RS-033-012: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-012: searched, none found: cab
+- RS-033-013: Start year: museum legend 1924, museum prototype date 1925 for No. 10439, Wikipedia 1925; 1924 used from the museum's class line.
+- RS-033-013: Wikipedia page is a stored copy of 2026-09-04.
+- RS-033-013: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-013: searched, none found: cab
+- RS-033-014: Wikipedia's text ends building in 1935, its data box, ABB Review and the museum in 1934; 1934 used.
+- RS-033-014: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-014: searched, none found: cab, front
+- RS-033-014 (pictures): Only one side is shown; the gear-drive side is not
+- RS-033-015: Class was Be 6/8 until 1939; filed here because the first engines date from 1926.
+- RS-033-015: Technical figures are for No. 205 of the second series; the first four were re-geared in 1939 and may differ as built.
+- RS-033-015: The page's count of 1 is the historic fleet, not the number built; 8 is counted from the numbers 201-208.
+- RS-033-015: The operator says the engine was then 'die stärkste Lokomotive der Welt' (the most powerful locomotive in the world); not used in the row.
+- RS-033-015: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-015: searched, none found: cab
+- RS-033-016: Treated as one class (SBB Ae 8/14) although each engine differed.
+- RS-033-016: Present home of 11852: SBB Historic lists it at its Erstfeld depot; Wikipedia says inside the museum in Lucerne. Not settled.
+- RS-033-016: e-periodica.ch (Schweizerische Bauzeitung, Swiss Express) showed a confirmation screen when fetched; not worked round, so no period journal is cited.
+- RS-033-016: searched, none found: 11851, 11852, cab
+- RS-033-016 (pictures): Notes cover 11801 only; the other two engines look different and are not shown
+- RS-033-017: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-017: Whole record rests on Wikipedia. The page says weight rose to 111 t and speed fell to 110 km/h after rebuilding; as-built figures used.
+- RS-033-017: searched, none found: cab, color photo with usable rights
+- RS-033-018: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-018: number_built left empty: numbers 31-37 suggest seven, but no page read says so.
+- RS-033-018: The similar Visp-Zermatt No. 16 (1939) is a different railway's engine and is not counted here.
+- RS-033-018: SBB HGe 4/4 I of the Brünig line is a different type and has no record here.
+- RS-033-018: searched, none found: cab
+- RS-033-019: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-019: Museum says the class exceeded 1000 PS per axle; BLS calls it one of the first modern four-axle bogie locomotives. Neither superlative put in the row.
+- RS-033-019: Museum also gives 2940 kW against BLS's 2945 kW.
+- RS-033-019: Last year differs: BLS 1954, German Wikipedia 1955.
+- RS-033-019: searched, none found: cab
+- RS-033-020: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-020: Other survivors exist according to Wikipedia but were not listed, as only No. 10001 was confirmed.
+- RS-033-020: searched, none found: cab
+- RS-033-021: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-021: survivors_today left empty: pages disagree on which engines are kept and historic-rhb.ch did not load.
+- RS-033-021: A copy of historic RhB's list on haribu.ch was seen but not used or cited, as it is a hobby site.
+- RS-033-021: searched, none found: cab
+- RS-033-022: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-022: gotthardbahn.ch (private site) read for orientation only, not cited.
+- RS-033-022: searched, none found: cab
+- RS-033-023: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-023: Page also gives 1,776 kW at 46 km/h in its text.
+- RS-033-023: Price removed by checker: English and German Wikipedia print 230,000 francs each for Nos. 701-702, but it looks far too low and no independent source was found.
+- RS-033-023: searched, none found: cab
+- RS-033-024: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-024: number_built left empty: the BLS '2' is the number left today, and no page read gives a clear total.
+- RS-033-024: The museum model of No. 274 (made from Ae 4/4 253 and 254) gives 5500 kW against BLS's 6475 kW; BLS figure used.
+- RS-033-024: Some engines were made from existing Ae 4/4s.
+- RS-033-024: searched, none found: cab
+- RS-033-025: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-025: Wikipedia contradicts itself on the number (267 or 277); both kept.
+- RS-033-025: The geared-down Re 4/4 III (Re 430) is a separate type and not counted.
+- RS-033-025: Checker: number ranges printed on the English page add up to 276, so 267 looks like a slip; the German infobox prints 273. No non-Wikipedia total found.
+- RS-033-025: searched, none found: cab
+- RS-033-026: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-026: The No. 165 page prints a length of 10.1 m; the BLS fleet page gives 15.1 m for early engines, so 10.1 is taken as a misprint and not used.
+- RS-033-026: searched, none found: cab
+- RS-033-027: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-027: Two of the four prototypes (11601, 11602) had a split, jointed body; not tagged 'articulated' because the rest of the class did not.
+- RS-033-027: searched, none found: cab
+- RS-033-028: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-028: survivors_today left empty: the page says both that all are in service and that 616, 619 and 628 were scrapped.
+- RS-033-028: The page's table gives 1,650 kW against 1,700 kW in its text.
+- RS-033-028: Second series dated 1984 by Wikipedia; RhB gives deliveries up to 1985.
+- RS-033-028: searched, none found: cab, normal paint on the side
+- RS-033-029: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-029: The museum page gives 1900 kW and 100 km/h for the FO version.
+- RS-033-029: Similar engines built for other countries are not covered.
+- RS-033-029: last_built left empty: no page read gave it clearly.
+- RS-033-029: searched, none found: cab
+- RS-033-030: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-030: Railcolor's 3.2 MW is seen only in paraphrase, so power is left empty.
+- RS-033-030: The 600 million francs reported covers renovation of whole trains, not a price new.
+- RS-033-030: searched, none found: cab
+- RS-033-031: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-031: Sources disagree on top speed (230 or 200 km/h) and last year (1995 or 1996); both kept.
+- RS-033-031: SBB's own news page on the modernisation does not allow automated reading, so it was skipped.
+- RS-033-031: BLS Re 465 is a related class with no record here.
+- RS-033-031: searched, none found: cab
+- RS-033-031 (pictures): The one picture was taken at dusk, so colors look darker than in daylight
+- RS-033-032: Metric figures kept as printed; Wikipedia used only where no better readable source was found (e-periodica.ch PDFs sit behind a verification page and were left alone).
+- RS-033-032: Similar engines of the Bière-Apples-Morges and Montreux-Oberland Bernois railways are not counted.
+- RS-033-032: Country quote comes from the sister Ge 4/4 II article, as the same sentence here was returned cut short.
+- RS-033-032: searched, none found: cab
