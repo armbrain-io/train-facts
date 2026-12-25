@@ -14,3 +14,6 @@
 - Not used: 1878 and 1905 editions (already in batches 38 and 162). Dutch routes that batches 38 and 162 already hold were not repeated.
 - Site trouble: archive.org's word search for the 1910 book returned nothing (reply cut off), so only its Belgian introduction was read. No site refused access. The Jaarcijfers 1898 scans and the weekly journal at esb.nu were not opened, for lack of room.
 - Gaps: no company accounts or traffic, no wages, no Dutch prices from 1910.
+
+## After the check
+- 89 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
