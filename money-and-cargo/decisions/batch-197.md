@@ -8,13 +8,13 @@ Read on December 25, 2026.
 
 ## Choices
 - Accounts are for groups of railways, because the yearbook prints no single companies: joint Austro-Hungarian lines, lines run by the state railways, private lines, and the total. 1899 is left out because batch 062 already has it.
-- Money is Gulden for 1881 to 1893 and Kronen for 1900 and 1905. The yearbook prints 19,303.986 for 19303986 (comma for millions, dot for thousands).
+- Money is Gulden for 1881 to 1893 and Kronen for 1900 and for the undated fares in the 1905 guide. The yearbook prints 19,303.986 for 19303986 (comma for millions, dot for thousands).
 - Operating cost is the "Betriebs-Ausgaben" column. "Sonstige Ausgaben" (other expenses) are left out. net_result is empty: the yearbook's surplus column counts state guarantee money and interest.
 - Route length is the length the yearbook's footnotes give for the lines behind the figures (for example 15,436.347 km in 1885), not the length on Austrian soil in the table (13,317.293 km). It includes stretches in Hungary and leaves out some small lines. The footnotes give it only for 1885, 1891 and 1893, so other years have no length.
 - Day pay in 1885 is general day labour at market towns, not railway pay, so it is filed as an everyday price.
 - Item and amount quotes join column heading, town and value from one table with "..." between them.
 - The guide does not date its fares, so year is empty. It prints three fares without class names, and the class column says so.
-- "Ordinary train" is printed only for Gratz-Trieste. For Eger-Vienna and Prague-Vienna the guide prints "fares ...; express ...", and the first set is labelled ordinary here to set it apart from express.
+- "Ordinary train" is printed only for Gratz-Trieste. For Eger-Vienna and Prague-Vienna the guide prints "fares ...; express ...", so the first set is recorded as "not marked express".
 - Prague to Vienna: the first ordinary fare (28 K. 80) is at the cut edge of the scan, so it was left out.
 
 ## Checks
@@ -33,3 +33,6 @@ Read on December 25, 2026.
 
 ## Gaps
 - No single-company accounts, goods by kind, freight rates or railway pay, and nothing for 1870 to 1880 or after 1905.
+
+## After the check
+- 71 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
