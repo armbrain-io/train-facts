@@ -21,7 +21,7 @@ All pages were read in the browser on December 25, 2026. 90 records.
 - Perth trains 2012-13 were left out: the page gives no operating cost for that year.
 
 ## Checks
-- TasRail cargo rows add up to the printed totals in both years.
+- TasRail cargo rows add up to the printed total in 2022-23. In 2023-24 they add up to 516,362,742, which is 90,000 less than the printed 516,452,742.
 - TasRail 2024 expenses add up. For 2023 the parts miss the printed total and the loss by 1, and "other expenses" is 28,089 in the statement but 28,124 in note A2 (whose parts add up to 28,124).
 - Aurizon coal by region adds up to the total in both years; revenue and cost lines agree with the printed earnings.
 - Perth line lengths for June 2007 add up to 102.4 km against the printed 101.7 km.
@@ -38,3 +38,6 @@ All pages were read in the browser on December 25, 2026. 90 records.
 
 ## Note from the coordinator of this batch
 - After bitre.gov.au refused the browser (403), a stored copy was read in the page fetcher to list the report contents. No figures were taken. The site is not to be opened again.
+
+## After the check
+- 90 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
