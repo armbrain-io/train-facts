@@ -100,3 +100,12 @@ RS-034-031,fact survivors_today,,78.618 partly dismantled exhibit since March 20
 RS-034-031,fact what_it_pulled,,fast passenger trains,passenger tag and summary had no quote
 RS-034-031,what_it_pulled,"light express trains, among other work",fast passenger trains and light express trains,page wording
 RS-034-031,summary,"The BBÖ 729 was a superheated 4-6-4 tank engine for passenger and light express work, with 26 built from 1931 to 1938. The class stayed in use until 1973.","The BBÖ 729 was a 4-6-4 tank engine for fast passenger and light express trains, with 26 built from 1931 to 1938. The class stayed in use until 1973.","""superheated"" has no fact entry"
+RS-034-011-P01,picture,https://commons.wikimedia.org/wiki/File:Dampftram_G_3-3_12_(cropped).jpg,,"shows engine No. 12; the record and its source name only No. 18, and nothing shows both were one type"
+RS-034-011,build note,"as preserved, No. 12",,rested only on the removed picture
+RS-034-019-P01,picture,https://commons.wikimedia.org/wiki/File:SB_610.jpg,,shows No. 610; the record lists only 617-626 and the page does not name the Semmering line; matched by shape alone
+RS-034-019,build note,"in service or as rebuilt, No. 610",,rested only on the removed picture
+RS-034-003-P01,how_confirmed,File title names the class C 5/6; five coupled axles and one leading axle seen. Cab number not readable,"Page caption names C 5/6 2978, the engine in the record; one leading and five driven axles seen. Cab number not readable at the size viewed",caption gives the engine number
+RS-034-015-P01,how_confirmed,File title names the class DFB HG 3/4; engine number not readable,"Page caption names HG 3/4 No. 4, within 1-10 in the record; number not readable at the size viewed",caption gives the engine number
+RS-034-016-P01,how_confirmed,File title: G 4/5 107; in service in the record. Number not readable at the size viewed,"Page caption names G 4/5 107 Albula, named in the record; number not readable at the size viewed",caption names the engine
+RS-034-017-P02,view,front,three-quarter,one side of the engine is plainly in view; the page calls it a left frontal view
+RS-034-030-P02,year_taken,,2007,page caption dates the photo 22 April 2007

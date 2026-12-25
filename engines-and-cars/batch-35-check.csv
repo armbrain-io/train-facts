@@ -1,0 +1,127 @@
+id,field,old value,new value,reason
+RS-035-001,kind quote,la prima delle locomotive che racconterà ai visitatori la storia del vapore,Three steam locomotives were imported from Longridge and Co of England,"old quote is about engine 290.319, not Bayard"
+RS-035-002,wheel_arrangement fact,,later Stephenson pairs: twelve wheels in all (1868 journal),added from reopened page
+RS-035-002,wheel_arrangement,0-4-0+0-4-0ST (pair),0-4-0+0-4-0ST (pair); later Stephenson pairs: twelve wheels in all (1868 journal),sources disagree; both kept
+RS-035-002,summary,"These were pairs of small tank engines coupled back to back for the steep Giovi line between Genoa and Turin, built by Stephenson and Cockerill from 1853 to 1855. Beugniot locomotives replaced them in the 1870s and none is preserved.","These were pairs of small tank engines coupled back to back for the steep Giovi line between Genoa and Turin, built by Stephenson and Cockerill from 1853 to 1855; Wikipedia gives every engine four wheels, while an 1868 journal says the later Stephenson pairs had twelve wheels in all. Beugniot locomotives replaced them in the 1870s and none is preserved.",restates sourced facts only and mentions disagreements
+RS-035-003,kind quote,They are not included in the FS list of locomotives and railcars at 30 June 1914.,steam locomotives of the Ferrovie dello Stato,old quote did not show steam
+RS-035-003,what_it_pulled fact,,"the opening of the Palermo-Bagheria line, 28 April 1863 (first three Sicilian engines)",added from reopened page
+RS-035-005,kind quote,24 tonnes (24 long tons; 26 short tons),Steam,old quote (a weight) did not show steam
+RS-035-005,maker,,"Cockerill, Seraing",literal quote found
+RS-035-005,maker fact,,"Cockerill, Seraing",added from reopened page
+RS-035-005,number_built,,1 (this engine),supports one-off tag
+RS-035-005,number_built fact,,1 (this engine),added from reopened page
+RS-035-005,summary,This small 0-4-0 tank engine was built in 1870 and hauled works trains for the Fréjus tunnel before joining the Alta Italia railway as number 1400. It later became FS number 8001.,"Cockerill of Seraing built this small 0-4-0 tank engine in 1870, and it hauled works trains for the Fréjus tunnel. When that work ended in 1871 it joined the Alta Italia railway as number 1400.",restates sourced facts only and mentions disagreements
+RS-035-007,capacity quote,the coal capacity was 3.5 tonnes (3.4 long tons; 3.9 short tons),coal capacity was 3.5 tonnes (3.4 long tons; 3.9 short tons),first word differs in capital; trimmed to be literal
+RS-035-007,pulling_force,,"4,070 or 4,260 kgf",literal value on page
+RS-035-007,pulling_force fact,,"4,070 or 4,260 kgf",added from reopened page
+RS-035-007,summary,"These 2-4-0 passenger engines were all built outside Italy, by Koechlin, Maffei and Franco-Belge, between 1873 and 1889. The state railways took them over from the Rete Mediterranea in 1905 and still listed 60 at the end of 1914.","These 2-4-0 passenger engines were built by Koechlin, Maffei and Franco-Belge between 1873 and 1889, 73 in all. The state railways took them over from the Rete Mediterranea in 1905.",restates sourced facts only and mentions disagreements
+RS-035-009,summary,"Cesare Frescot designed this 4-6-0 for the Alta Italia railway, and the Turin works built the first one, named Vittorio Emanuele II, in 1884. The class was withdrawn in the 1920s and none survives.","Cesare Frescot designed this 4-6-0 for the Alta Italia railway, whose Turin works built the first one in 1884. Wikipedia counts 55 engines of 630 CV and a Piedmont museum booklet 54 of 650 horsepower; the class was withdrawn in the 1920s and none survives.",restates sourced facts only and mentions disagreements
+RS-035-010,kind quote,locomotiva a vapore,Locomotiva a vapore,capital letter as printed
+RS-035-010,number_built,,"6 (4 by Esslingen, 2 by Saronno)",literal counts found
+RS-035-010,number_built fact,,"6 (4 by Esslingen, 2 by Saronno)",added from reopened page
+RS-035-010,number_built fact,,"6 (4 by Esslingen, 2 by Saronno)",added from reopened page
+RS-035-011,summary,"This two-cylinder compound 0-6-0 was designed in Turin for the Rete Mediterranea, with 69 built by Breda and MÁVAG from 1894 to 1901. It was hard to balance the work of the two cylinders, and the more successful Class 320 followed.","This two-cylinder compound 0-6-0 was designed in Turin for the Rete Mediterranea, with 69 built by Breda and MÁVAG from 1894 to 1901. Its single cut-off control made it hard to balance the work of the two cylinders, and it spent its career on secondary lines.",restates sourced facts only and mentions disagreements
+RS-035-012,maker,Breda and others,"Ansaldo, Breda, Maffei, Costruzioni Meccaniche di Saronno, Officine Meccaniche",'and others' was unsupported; makers named from the page
+RS-035-012,maker fact,,"Ansaldo, Breda, Maffei, Costruzioni Meccaniche di Saronno, Officine Meccaniche",added from reopened page
+RS-035-012,maker fact,,"Ansaldo, Breda, Maffei, Costruzioni Meccaniche di Saronno, Officine Meccaniche",added from reopened page
+RS-035-012,maker fact,,"Ansaldo, Breda, Maffei, Costruzioni Meccaniche di Saronno, Officine Meccaniche",added from reopened page
+RS-035-012,maker fact,,"Ansaldo, Breda, Maffei, Costruzioni Meccaniche di Saronno, Officine Meccaniche",added from reopened page
+RS-035-012,maker fact,,"Ansaldo, Breda, Maffei, Costruzioni Meccaniche di Saronno, Officine Meccaniche",added from reopened page
+RS-035-012,what_it_pulled quote,"assign them to shunting services, especially in central and southern Italy.",assign them to shunting services,trimmed before a citation mark
+RS-035-013,survivors_today fact,,Checked 2026-12-21 (page copy date): 290.319 at the Pietrarsa museum,added from reopened page
+RS-035-013,summary,"This 0-6-0 grew out of the earlier Class 270 of the Rete Adriatica, and 338 were built by Italian and foreign makers up to 1913. Its last active engine, 290.319, is in the Pietrarsa museum.","Italian and foreign makers built 338 of these 0-6-0 engines up to 1913; Wikipedia starts the class in 1899, while the Pietrarsa museum guide dates its prototype to 1889. The last one active, 290.319, is in the Pietrarsa museum.",restates sourced facts only and mentions disagreements
+RS-035-014,first_built,1890,1899 (Italian Wikipedia); 1890 (English Wikipedia),sources disagree; both kept
+RS-035-014,first_built fact,,1899 (Italian Wikipedia),added from reopened page
+RS-035-014,summary,"Breda and Ansaldo built 36 of these 4-4-0 express engines for the Rete Adriatica, and they hauled the London-Bombay mail train in Italy. They were soon moved to lesser work, and number 552.036 is kept in the Milan science museum.","Breda and Ansaldo built 36 of these 4-4-0 express engines for the Rete Adriatica, the first in 1899 by Italian Wikipedia or 1890 by English Wikipedia, and they hauled the London-Bombay mail train in Italy. Number 552.036 is kept in the Milan science museum.",restates sourced facts only and mentions disagreements
+RS-035-015,country quote,costruita nel 1900 dalle Officine della Società Italiana per le Strade Ferrate Meridionali,costruita nel 1900 a Firenze nelle Officine,quote was not literal on the page; replaced with literal text
+RS-035-015,first_built quote,costruita nel 1900 dalle Officine della Società Italiana per le Strade Ferrate Meridionali,costruita nel 1900 a Firenze nelle Officine,quote was not literal on the page; replaced with literal text
+RS-035-015,maker quote,costruita nel 1900 dalle Officine della Società Italiana per le Strade Ferrate Meridionali,Officine della Società Italiana per le Strade,quote was not literal on the page; replaced with literal text
+RS-035-015,kind quote,il focolaio col macchinista e fuochista nella parte anteriore,"il focolaio col macchinista e fuoch ista nella par te anteriore, e la camera del fumo",quote was not literal on the page; replaced with literal text (scan spacing)
+RS-035-015,known_faults quote,La stabilità in corsa risultò sempre ottima,La stabi li tà in corsa risultò sempre ottima,quote was not literal on the page; replaced with literal text (scan spacing)
+RS-035-015,survivors_today quote,None survived into preservation.,none survived into preservation.,capital letter as printed
+RS-035-015,summary,"This compound 4-6-0 ran with its boiler reversed and the crew at the front; the first, number 3701, was built in 1900 by the railway's own workshops, and 43 were built by 1906. A 1903 journal praised its power and steadiness, while Wikipedia says the cylinder layout caused hunting.","This compound 4-6-0 ran with its boiler reversed and the crew at the front; the first, number 3701, was built in 1900 by the railway's own workshops, and 43 were built by 1906. A 1903 journal found its running always steady while Wikipedia says uneven cylinder work caused hunting, and sources give the engine's weight as 66.5 or 69.9 tonnes.",restates sourced facts only and mentions disagreements
+RS-035-016,retired,before 1940 (engines not rebuilt),153 rebuilt as Class 625.3 by 1933; the rest withdrawn before 1940,rebuilding was in the summary without a fact
+RS-035-016,retired fact,,153 rebuilt as Class 625.3 by 1933; the rest withdrawn before 1940,added from reopened page
+RS-035-016,summary,"Engineers in Florence, among them Enrico Plancher and Giuseppe Zara, designed this compound 2-6-0 for the Rete Adriatica to haul both passenger and goods trains. The page gives 248 built, and 153 were rebuilt as Class 625.3 engines by 1933.","Engineers in Florence, among them Enrico Plancher and Giuseppe Zara, designed this compound 2-6-0 for the Rete Adriatica to haul both passenger and goods trains. Wikipedia counts 248 built from 1904, ending in 1908 in its text but 1910 in its table, and 153 were rebuilt as Class 625.3 engines by 1933.",restates sourced facts only and mentions disagreements
+RS-035-017,maker,Ansaldo (first 19); Breda (remaining 35),"Ansaldo and Breda (Wikipedia: 19 Ansaldo, 35 Breda; Ferrovie.it: the later lot was ordered from Ansaldo)",sources disagree on who built the later lot
+RS-035-017,maker fact,,later lot ordered from Ansaldo,added from opened page
+RS-035-017,summary,The Class 910 was a 2-6-2 tank engine first used by the Rete Sicula on the Palermo-Messina line. The class reached 54 engines and later hauled heavy commuter trains in the Po plain.,"The Class 910 was a 2-6-2 tank engine first used by the Rete Sicula on the Palermo-Messina line, and later hauled heavy commuter trains in the Po plain. The class reached 54 engines, but sources disagree on whether Breda built 35 of them or the later lot came from Ansaldo.",maker disagreement added
+RS-035-017,survivors_today,910.001 at Pietrarsa museum (checked 2026-12-25),910.001 at Pietrarsa museum (Wikipedia; also listed in the museum's 2017 guide) (checked 2026-12-25),evidence date stated
+RS-035-017,survivors_today fact,,"910.001, Pietrarsa",added from opened page
+RS-035-018,survivors_today,"835.001 at Pietrarsa and 835.186 at the Milan science museum, per their museum records (checked 2026-12-25)",835.001 at Pietrarsa (2017 guide) and 835.186 at the Milan science museum (2009 record) (checked 2026-12-25),evidence date stated
+RS-035-018,summary,"The Class 835 was a six-coupled tank engine made for shunting in railway yards. 370 were built from 1906 to 1922, and about thirty were still in service in the early 1980s.","The Class 835 was a six-coupled tank engine made for shunting in railway yards; sources give its power as 370 or 380 CV. 370 were built from 1906 to 1922, and about thirty were still in service in the early 1980s.",power disagreement added
+RS-035-019,last_built fact,,1909,added from opened page
+RS-035-019,last_built,1911,1911 (Wikipedia table); 1909 (Wikipedia text),page contradicts itself
+RS-035-019,last_built fact value,1911,1911 (table),page contradicts itself
+RS-035-019,top_speed fact,,trial: 118 km/h with 6801 (later 680.001),added from opened page
+RS-035-019,top_speed fact,,"trial: 118 km/h, Parma to Piacenza",added from opened page
+RS-035-019,known_faults fact,,three-axle tender,added from opened page
+RS-035-019,top_speed,maximum: 110 km/h; record: 118 km/h with a 210-tonne train,maximum: 110 km/h; record: 118 km/h with a 210-tonne train (680.037 per museum guide; 680.001 per Wikipedia),sources name different engines
+RS-035-019,survivors_today,"680.037 at Pietrarsa; S685.600, built in 1908 as a 680 and later converted, at the Milan science museum (checked 2026-12-25)","680.037 at Pietrarsa; S685.600, built in 1908 as a 680 and later converted, at the Milan science museum (2008 record) (checked 2026-12-25)",evidence date stated
+RS-035-019,summary,"The Class 680 was a compound 2-6-2 built from 1907 to 1911 for express trains. 680.037 reached 118 km/h with a 210-tonne train, and withdrawals were complete by 1955.","The Class 680 was a compound 2-6-2 for express trains, built from 1907 to 1909 or 1911 (the source gives both). One engine reached 118 km/h with a 210-tonne train, though sources disagree on whether it was 680.037 or 680.001.",disagreements added
+RS-035-020,maker,OM (470.092),Maffei (64); Officine Meccaniche (52); Ernesto Breda (10); Officine Meccaniche e Navali di Napoli (17),full builder split on opened page; only OM was listed
+RS-035-020,maker fact,,Maffei (64),added from opened page
+RS-035-020,maker fact,,Officine Meccaniche (52),added from opened page
+RS-035-020,maker fact,,Ernesto Breda (10),added from opened page
+RS-035-020,maker fact,,Officine Meccaniche e Navali di Napoli (17),added from opened page
+RS-035-020,retired fact,,used until the end of the Second World War (Lombardy record),added from opened page
+RS-035-020,retired,last rebuilt Class 471 engines withdrawn in the early 1970s,used to the end of the Second World War (Lombardy record); last rebuilt Class 471 engines withdrawn in the early 1970s (Wikipedia),sources differ
+RS-035-020,summary,"The Class 470 was a compound 0-10-0 designed for steep mountain lines. 143 were built, and one engine, 470.092, is kept in Milan.","The Class 470 was a compound 0-10-0 used mainly on mountain lines, of which 143 were built. One source says it worked until the end of the Second World War, while another says the last engines, rebuilt as Class 471, went in the early 1970s.","""designed for steep"" not in the quotes; disagreement added"
+RS-035-022,retired,1966 (980.002),1966 (class),"page subject is the class, not 980.002"
+RS-035-022,retired fact value,1966 (980.002),1966 (class),"page subject is the class, not 980.002"
+RS-035-022,retired fact exact_quote,terminò la propria carriera nel 1966,terminò la propria carriera nel 1966,"page subject is the class, not 980.002"
+RS-035-022,what_it_pulled fact,,rack lines with Strub rack,added from opened page
+RS-035-023,maker,"Ansaldo, Genoa (625.030, 1911)","Ansaldo, Genoa; Costruzioni Meccaniche, Saronno; Officine Meccaniche, Milan; Schwartzkopff, Berlin",all four makers are named on the opened page
+RS-035-023,maker fact,,Ansaldo; Saronno; Officine Meccaniche,added from opened page
+RS-035-023,maker fact,,"Schwartzkopff, Berlin",added from opened page
+RS-035-024,number_built fact exact_quote,ben 470 esemplari di questa locomotiva,ben 470 esemplari di questa,line break inside quote
+RS-035-024,number_built fact english_translation,as many as 470 examples of this locomotive,as many as 470 examples of this,line break inside quote
+RS-035-024,maker,"numerous Italian firms, including Breda (740.115, 1914)","numerous Italian firms, including Breda (740.115, 1914); Henschel, Kassel",page also names Henschel
+RS-035-024,maker fact,,"Henschel, Kassel",added from opened page
+RS-035-025,number_built fact exact_quote,costruite in 391 unità in cinque serie,in 391 unità in cinque serie,line break inside quote
+RS-035-025,number_built fact english_translation,built in 391 units in five series,in 391 units in five series,line break inside quote
+RS-035-025,survivors_today,685.068 at Pietrarsa (2017 guide) and S685.600 at the Milan science museum (checked 2026-12-25),685.068 at Pietrarsa (2017 guide) and S685.600 at the Milan science museum (2008 record) (checked 2026-12-25),evidence date stated
+RS-035-025,summary,"The Class 685 was a superheated, simple-expansion 2-6-2 for express passenger trains, known as 'the queen of locomotives'. 391 are counted from 1912, and the class ran until the mid-1970s.","The Class 685 was a superheated, simple-expansion 2-6-2 for express passenger trains, counted at 391 engines and in service until the mid-1970s. Sources disagree on when building ended (1928 or 1933) and on the length (11,730 mm or 20,570 mm).","disagreements added; ""the queen of locomotives"" not in any quote"
+RS-035-025,other_names,La regina delle locomotive,,not found on opened pages (guide says Regina)
+RS-035-026,survivors_today,R.301.002 at the Milan science museum (checked 2026-12-25),R.301.002 at the Milan science museum (2009 record) (checked 2026-12-25),evidence date stated
+RS-035-027,source_link (museum record facts),https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378,https://www.lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00378/,old address gave a connection error; same record opened here
+RS-035-027,first_built fact,,1914 (plate of 880.159),added from opened page
+RS-035-027,wheel_arrangement fact,,2-6-0T,added from opened page
+RS-035-027,wheel_arrangement,2-6-0 (Italian 1-3-0),2-6-0T (Italian 1-3-0),FS Foundation calls it a locotender
+RS-035-027,wheel_arrangement fact value,2-6-0 (Italian 1-3-0),2-6-0T (Italian 1-3-0),match row
+RS-035-027,tags,,tank,FS Foundation: locotender
+RS-035-027,survivors_today,880.159 at the Milan science museum (checked 2026-12-25),880.159 at the Milan science museum (museum catalogue record) (checked 2026-12-25),evidence date stated
+RS-035-027,summary,The Class 880 was a 2-6-0 for goods and passenger trains on local and secondary lines. It was withdrawn only from the 1980s.,"The Class 880 was a 2-6-0 tank engine for goods and passenger trains on secondary lines, withdrawn only from the 1980s. Sources disagree on its start, with 1916 in the FS Foundation catalogue but 1914 on the plate of 880.159, and on its power (500 or 600 CV).",disagreements added
+RS-035-028,survivors_today,940.001 at the Milan science museum; 940.033 at Pietrarsa (2017 guide) (checked 2026-12-25),940.001 at the Milan science museum (2009 record); 940.033 at Pietrarsa (2017 guide) (checked 2026-12-25),evidence date stated
+RS-035-029,track_gauge,760 mm; some later adapted to 950 mm,760 mm,page says conversion to 950 mm was only planned
+RS-035-029,track_gauge fact,later 950 mm,,"page: engines ""avrebbero dovuto essere trasformate"" - planned, not shown as done"
+RS-035-029,survivors_today,"P 7 at the Milan science museum; the only Class P in original condition, per its record (checked 2026-12-25)","P 7 at the Milan science museum; the only Class P in original condition, per its 2009 record (checked 2026-12-25)",evidence date stated
+RS-035-029,summary,"The FS Class P was a 760 mm gauge engine of Austrian design, nine of which were ordered from Reggio Emilia for the Trieste-Buie-Parenzo line. After the line was dismantled the engines moved to Palermo, and P 7 survives in original condition.","The FS Class P was a 760 mm gauge engine of Austrian design, nine of which were ordered from Reggio Emilia for the Trieste-Buie-Parenzo line. After the line was dismantled they moved to Palermo; P 7 survives, dated 1922 on its plate but 1923 in the museum record.",date disagreement added
+RS-035-030,maker,Breda,Ernesto Breda (50); Gio. Ansaldo & C. (10),page names Ansaldo for the last ten
+RS-035-030,maker fact,,Gio. Ansaldo & C. (10),added from opened page
+RS-035-030,maker fact value,Breda,"Ernesto Breda (50: forty, then ten more)",match row
+RS-035-030,power fact,,"1,750 CV",added from opened page
+RS-035-030,power,"1,600 CV (approx.)","1,600 CV approx. (museum record); 1,750 CV at 75 km/h (Wikipedia)",sources differ
+RS-035-030,survivors_today,"two, including 746.031 at the Milan science museum (checked 2026-12-25)","two, including 746.031 at the Milan science museum (2008 record) (checked 2026-12-25)",evidence date stated
+RS-035-030,summary,"The Class 746 was a four-cylinder compound 2-8-2 for heavy passenger trains. Sixty were built from the early 1920s, and they were found difficult to start.","The Class 746 was a four-cylinder compound 2-8-2 for heavy passenger trains, and was found difficult to start. Sixty were built by Breda and Ansaldo; sources disagree on whether the first came in 1922 or 1923 and on the power (1,600 or 1,750 CV).",disagreements added
+RS-035-031,track_gauge fact value,0.95 m,0.950 m,"old quote was a general remark on secondary lines, not this network"
+RS-035-031,track_gauge fact unit,m,m,"old quote was a general remark on secondary lines, not this network"
+RS-035-031,track_gauge fact source_link,https://www.ferrovie.it/portale/articoli/23/pdf,https://ferrovieappulolucane.it/en/the-railways/history-and-development/,"old quote was a general remark on secondary lines, not this network"
+RS-035-031,track_gauge fact source_type,trade magazine,operator,"old quote was a general remark on secondary lines, not this network"
+RS-035-031,track_gauge fact exact_quote,"scartamento 0,95",at narrow gauge (0.950 metres),"old quote was a general remark on secondary lines, not this network"
+RS-035-031,track_gauge fact english_translation,gauge 0.95,,"old quote was a general remark on secondary lines, not this network"
+RS-035-031,track_gauge,0.95 m,0.950 m,sourced to the network operator
+RS-035-031,maker fact exact_quote,I primi tre esemplari erano stati costruiti da Borsig nel 1926-1928,I primi tre esemplari erano stati costruiti da Borsig,line break inside quote
+RS-035-031,maker fact english_translation,The first three had been built by Borsig in 1926-1928,The first three had been built by Borsig,line break inside quote
+RS-035-031,known_faults fact,,352 crash,added from opened page
+RS-035-031,survivors_today fact value,"353, restored at Cosenza 1990-1991 (source dated 1997) (checked 2026-12-25)","353, restored at Cosenza 1990-1991",evidence date stated
+RS-035-031,survivors_today fact,,"353, out of service",added from opened page
+RS-035-031,survivors_today,"353, restored at Cosenza 1990-1991 (source dated 1997) (checked 2026-12-25)","353, restored at Cosenza 1990-1991; out of service and needing major overhaul in May 2026 (checked 2026-12-25)",newer page opened
+RS-035-031,summary,"The Class 350 was a powerful 0.95 m gauge 0-8-0 for heavy goods trains in southern Italy. Borsig built the first three from 1926, and Breda and Ansaldo built eight more under licence.","The Class 350 was a 0.950 m gauge 0-8-0 for heavy goods trains in southern Italy, with a power of about 800 CV. Borsig built the first three, and Breda and Ansaldo built eight more under licence.","""powerful"" is not a source word; dates trimmed"
+RS-035-032,top_speed fact,,record: 150 km/h (691.011),added from opened page
+RS-035-032,top_speed fact,,record: 150 km/h (691.011),added from opened page
+RS-035-032,top_speed fact year,1939,,year is not on this page; year now sourced to the Lombardy record
+RS-035-032,top_speed fact value,maximum: 130 km/h; record: 150 km/h (691.011),maximum: 130 km/h,quote covers the maximum only
+RS-035-032,top_speed,maximum: 130 km/h; record: 150 km/h (691.011),"maximum: 130 km/h; record: 150 km/h (691.011, 1939)",year sourced
+RS-035-032,survivors_today,"one, 691.022, at the Milan science museum (checked 2026-12-25)","one, 691.022, at the Milan science museum (2008 record) (checked 2026-12-25)",evidence date stated
+RS-035-032,summary,"The Class 691 was a 4-6-2 express engine made by rebuilding all 33 engines of Class 690. 691.011 set the Italian steam speed record at 150 km/h, and 691.022 is the sole survivor.","The Class 691 was a 4-6-2 express engine made by rebuilding all 33 engines of Class 690, from 1928 or 1929 depending on the source. 691.011 set the Italian steam speed record at 150 km/h in 1939, and 691.022 is the sole survivor.",start-year disagreement added

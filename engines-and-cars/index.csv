@@ -1082,7 +1082,7 @@ RS-034-007,"SCB Ed 2x2/2 Mallet, 2nd series (187-196)",SCB 187-196; SCB C4 196; 
 RS-034-008,"D 1/3 ""Limmat"" (Spanisch-Brötli-Bahn)",Limmat; Spanisch-Brötli-Bahn No. 1; Aare (No. 2); Spanish Bun Railway engine,34,steam,Switzerland,Spanisch-Brötli-Bahn,1840s,"3 axles, 1 of them driven",,passenger; single-driver; replica,0,no,no
 RS-034-009,"SBB E 3/3 ""Tigerli""",Tigerli; SBB E 3/3 8451-8533; E 3/3,34,steam,Switzerland,Swiss Federal Railways (SBB),1900s,0-6-0T,"1,435 mm",tank; shunting; standard-gauge; preserved,1,no,no
 RS-034-010,"EB Ed 3/3 (No. 3 ""Langnau"")",Langnau; EB Ed 3/3 No. 3; Emmenthalbahn No. 3,34,steam,Switzerland,Emmentalbahn (EB),1880s,C (0-6-0T),,tank; preserved,0,no,yes
-RS-034-011,Bern steam tram engine G 3/3 (No. 18),Berner Dampftram; Berner Tramway-Gesellschaft No. 18; SSB No. 18,34,steam,Switzerland,Berner Tramway-Gesellschaft (BTG); later Städtische Strassenbahnen Bern (SSB),1890s,,metre gauge,passenger; narrow-gauge; preserved,1,no,no
+RS-034-011,Bern steam tram engine G 3/3 (No. 18),Berner Dampftram; Berner Tramway-Gesellschaft No. 18; SSB No. 18,34,steam,Switzerland,Berner Tramway-Gesellschaft (BTG); later Städtische Strassenbahnen Bern (SSB),1890s,,metre gauge,passenger; narrow-gauge; preserved,0,no,no
 RS-034-012,"WB G 3/3 (No. 6 ""Waldenburg"")","Waldenburgerli; WB No. 6 ""Waldenburg""",34,steam,Switzerland,Waldenburgerbahn (WB),1910s,,750 mm,tank; narrow-gauge; preserved,0,no,yes
 RS-034-013,Rigi Railway H 1/2 vertical-boiler rack engine (No. 7),Rigi Lok 7; VRB No. 7; Stehkessel-Lokomotive; H 1/2 No. 7,34,steam,Switzerland,Rigi Railway,1870s,,,rack; mountain; passenger; preserved,2,yes,no
 RS-034-014,"BRB H 2/3 oil-fired rack engine (Nos. 12, 14-16)","BRB 12, 14-16; SLM H 2/3 (1992); DLM H 2/3; New rack steam locomotive H 2/3",34,steam,Switzerland,Brienz Rothorn Bahn (BRB),1990s,,800 mm (BRB engines),rack; mountain; passenger; narrow-gauge,1,yes,no
@@ -1104,35 +1104,67 @@ RS-034-029,kkStB 310,kkStB Reihe 310; 310.23; PKP Pn11 (Polish engines),34,steam
 RS-034-030,BBÖ 214,BBÖ 214; ÖBB 12; DRB 12; 12.10; CFR 142 (Romanian licence-built),34,steam,Austria,"Austrian Federal Railways (BBÖ, later ÖBB)",1930s,2-8-4,"1,435 mm",express; passenger; standard-gauge; preserved,1,no,no
 RS-034-031,BBÖ 729,BBÖ 729; DRB 78.6; ÖBB 78; 78.601 to 78.626,34,steam,Austria,"Austrian Federal Railways (BBÖ, later ÖBB)",1930s,4-6-4T,"1,435 mm",tank; express; passenger; standard-gauge; preserved,2,yes,no
 RS-034-032,BBÖ Uh,BBÖ Uh; ÖBB 498; 498.01 to 498.08; Uh.1 to Uh.6; Uh.101 and Uh.102,34,steam,Austria,"Austrian Federal Railways (BBÖ, later ÖBB)",1920s,C1' (0-6-2T),760 mm,tank; narrow-gauge; preserved,2,yes,no
-RS-035-001,Bayard type (Bayard and Vesuvio),Vesuvio (twin engine); Napoli-Portici locomotive,35,steam,Italy,Naples-Portici railway,,2-2-2,,passenger; replica,0,no,no
-RS-035-002,Mastodonte dei Giovi,I Mastodonti dei Giovi; Giovi double locomotive; locomotiva doppia dei Giovi,35,steam,Italy,"Giovi line, Turin-Genoa railway",1850s,0-4-0+0-4-0ST (pair),"1,435 mm",mountain; tank; standard-gauge,0,no,no
+RS-035-001,Bayard type (Bayard and Vesuvio),Vesuvio (twin engine); Napoli-Portici locomotive,35,steam,Italy,Naples-Portici railway,,2-2-2,,passenger; replica,2,no,no
+RS-035-002,Mastodonte dei Giovi,I Mastodonti dei Giovi; Giovi double locomotive; locomotiva doppia dei Giovi,35,steam,Italy,"Giovi line, Turin-Genoa railway",1850s,0-4-0+0-4-0ST (pair); later Stephenson pairs: twelve wheels in all (1868 journal),"1,435 mm",mountain; tank; standard-gauge,0,no,no
 RS-035-003,FS Class 113,Gruppo 113; RM 2733-2773; SFCS 1-10,35,steam,Italy,"several early railways, later Strade Ferrate dell'Alta Italia (SFAI), Rete Mediterranea and FS",1850s,0-4-2,,,0,no,no
 RS-035-004,FS Class 396,Gruppo 396; Mammoth; SFAI 767-772; RM 3942-3947,35,steam,Italy,"Victor Emmanuel Railway; later SFAI, Rete Mediterranea and FS",1860s,0-6-0,,passenger,0,no,no
 RS-035-005,Locomotive SFAI 1400,RM 5101; FS 8001; FS Class 800 (first),35,steam,Italy,Strade Ferrate dell'Alta Italia (SFAI); later Rete Mediterranea and FS,1870s,0-4-0T,"1,435 mm",tank; one-off; standard-gauge,0,no,no
 RS-035-006,FS Class 420,Gruppo 420; Sigl,35,steam,Italy,"SFAI; later Rete Adriatica, Rete Mediterranea and FS",1870s,0-8-0,"1,435 mm",goods; mountain; standard-gauge; numerous,0,no,no
 RS-035-007,FS Class 170,Gruppo 170,35,steam,Italy,Rete Mediterranea; later FS,1870s,2-4-0,"1,435 mm",passenger; standard-gauge,0,no,no
 RS-035-008,Ferrovia Sicula-Occidentale three-coupled locomotive,Locomotiva Ferrovia Sicula-Occidentale; Cottrau locomotive,35,steam,Italy,Ferrovia Sicula-Occidentale,,three coupled axles,,passenger,0,no,no
-RS-035-009,FS Class 650,Gruppo 650; SFAI 1181-1200; Rete Mediterranea 300; Vittorio Emanuele; Locomotiva Frescot,35,steam,Italy,Strade Ferrate dell'Alta Italia (SFAI); later Rete Mediterranea and FS,1880s,4-6-0,"1,435 mm",mountain; standard-gauge,0,no,no
-RS-035-010,FNM Group 250,Ferrovie Nord Milano 250; FNM 250-01 to 250-06,35,steam,Italy,Ferrovie Nord Milano (FNM),,0-6-0 (Italian 030),"1,435 mm",passenger; goods; shunting; standard-gauge; preserved,0,no,no
+RS-035-009,FS Class 650,Gruppo 650; SFAI 1181-1200; Rete Mediterranea 300; Vittorio Emanuele; Locomotiva Frescot,35,steam,Italy,Strade Ferrate dell'Alta Italia (SFAI); later Rete Mediterranea and FS,1880s,4-6-0,"1,435 mm",mountain; standard-gauge,1,no,no
+RS-035-010,FNM Group 250,Ferrovie Nord Milano 250; FNM 250-01 to 250-06,35,steam,Italy,Ferrovie Nord Milano (FNM),,0-6-0 (Italian 030),"1,435 mm",passenger; goods; shunting; standard-gauge; preserved,2,no,no
 RS-035-011,FS Class 310,Gruppo 310; Rete Mediterranea 380,35,steam,Italy,Rete Mediterranea; later FS,1890s,0-6-0,"1,435 mm",mixed-traffic; compound; standard-gauge,0,no,no
-RS-035-012,FS Class 851,Gruppo 851; Rete Adriatica 270,35,steam,Italy,Rete Adriatica; later FS,1890s,0-6-0T,,tank; mountain; shunting; preserved; numerous,0,no,no
-RS-035-013,FS Class 290,Gruppo 290; Rete Adriatica 350 bis,35,steam,Italy,Rete Adriatica; later FS,1890s,0-6-0,"1,435 mm",standard-gauge; preserved; numerous,0,no,no
-RS-035-014,FS Class 552,Gruppo 552,35,steam,Italy,Rete Adriatica; later FS,1890s,4-4-0 (Italian 220),"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
-RS-035-015,FS Class 670 (Rete Adriatica Class 500),Gruppo 670; Rete Adriatica 500; RA 3701; Mucca; FS 690 (early number series 6901-6943),35,steam,Italy,Rete Adriatica (Strade Ferrate Meridionali); later FS,1900s,4-6-0,"1,435 mm",express; passenger; compound; standard-gauge,0,no,no
+RS-035-012,FS Class 851,Gruppo 851; Rete Adriatica 270,35,steam,Italy,Rete Adriatica; later FS,1890s,0-6-0T,,tank; mountain; shunting; preserved; numerous,2,no,no
+RS-035-013,FS Class 290,Gruppo 290; Rete Adriatica 350 bis,35,steam,Italy,Rete Adriatica; later FS,1890s,0-6-0,"1,435 mm",standard-gauge; preserved; numerous,1,no,no
+RS-035-014,FS Class 552,Gruppo 552,35,steam,Italy,Rete Adriatica; later FS,1890s,4-4-0 (Italian 220),"1,435 mm",express; passenger; standard-gauge; preserved,2,no,no
+RS-035-015,FS Class 670 (Rete Adriatica Class 500),Gruppo 670; Rete Adriatica 500; RA 3701; Mucca; FS 690 (early number series 6901-6943),35,steam,Italy,Rete Adriatica (Strade Ferrate Meridionali); later FS,1900s,4-6-0,"1,435 mm",express; passenger; compound; standard-gauge,1,yes,no
 RS-035-016,FS Class 600,Gruppo 600,35,steam,Italy,Rete Adriatica; later FS,1900s,2-6-0,"1,435 mm",mixed-traffic; compound; standard-gauge; numerous,0,no,no
-RS-035-017,FS Class 910,Gruppo 910; Gr. 910; RS 400; Rete Sicula 400,35,steam,Italy,"Rete Sicula, then Ferrovie dello Stato (FS)",1900s,2-6-2T (1'C1'),"1,435 mm",tank; passenger; suburban; standard-gauge; preserved,0,no,no
-RS-035-018,FS Class 835,Gruppo 835; Gr. 835; Cirilla,35,steam,Italy,Ferrovie dello Stato (FS),1900s,0-6-0T (UIC C),,tank; shunting; numerous; preserved,0,no,no
+RS-035-017,FS Class 910,Gruppo 910; Gr. 910; RS 400; Rete Sicula 400,35,steam,Italy,"Rete Sicula, then Ferrovie dello Stato (FS)",1900s,2-6-2T (1'C1'),"1,435 mm",tank; passenger; suburban; standard-gauge; preserved,2,no,no
+RS-035-018,FS Class 835,Gruppo 835; Gr. 835; Cirilla,35,steam,Italy,Ferrovie dello Stato (FS),1900s,0-6-0T (UIC C),,tank; shunting; numerous; preserved,2,no,no
 RS-035-019,FS Class 680,Gruppo 680; Gr. 680,35,steam,Italy,Ferrovie dello Stato (FS),1900s,2-6-2 (1'C1'),"1,435 mm",express; compound; numerous; standard-gauge; preserved,0,no,no
-RS-035-020,FS Class 470,Gruppo 470; Gr. 470; Gr. 471 (rebuilt with superheater),35,steam,Italy,Ferrovie dello Stato (FS),1900s,0-10-0 (Italian 050),"1,435 mm",compound; mountain; numerous; standard-gauge; preserved,0,no,no
-RS-035-021,Ferrovie Nord Milano 240 series,FNM 240; 240-05; 240.05,35,steam,Italy,Ferrovie Nord Milano (FNM),1900s,,,goods; passenger; preserved,0,no,no
-RS-035-022,FS Class 980,Gruppo 980; Gr. 980,35,steam,Italy,Ferrovie dello Stato (FS),1900s,0-6-0 (UIC C),,rack; mountain; compound; preserved,0,no,no
-RS-035-023,FS Class 625,Gruppo 625; Gr. 625; Signorina; La signorina,35,steam,Italy,Ferrovie dello Stato (FS),1910s,2-6-0 (Italian 1-3-0),,mixed-traffic; numerous; preserved,0,no,no
-RS-035-024,FS Class 740,Gruppo 740; Gr. 740; Gr. 741 and 743 (Franco-Crosti rebuilds),35,steam,Italy,Ferrovie dello Stato (FS),1910s,2-8-0 (Italian 1-4-0),,goods; numerous; preserved,0,no,no
-RS-035-025,FS Class 685,Gruppo 685; Gr. 685; Gr. S.685 (converted from 680); Regina; La regina delle locomotive,35,steam,Italy,Ferrovie dello Stato (FS),1910s,2-6-2 (Italian 1-3-1),,express; passenger; numerous; preserved,0,no,no
-RS-035-026,FS Class R.301,Gruppo R.301; Gr. 301; R 301,35,steam,Italy,"Ferrovie dello Stato (FS), Sicilian narrow-gauge network",1910s,2-6-0T (Italian 130),950 mm,narrow-gauge; tank; preserved,0,no,no
-RS-035-027,FS Class 880,Gruppo 880; Gr. 880,35,steam,Italy,Ferrovie dello Stato (FS),,2-6-0 (Italian 1-3-0),"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
-RS-035-028,FS Class 940,Gruppo 940; Gr. 940,35,steam,Italy,Ferrovie dello Stato (FS),1920s,2-8-2T (Italian 141),"1,435 mm",tank; mountain; standard-gauge; preserved,0,no,no
-RS-035-029,FS narrow-gauge Class P,Gruppo P; P 7; FS P.7,35,steam,Italy,"Ferrovie dello Stato (FS), Trieste-Buie-Parenzo line",1920s,0-8-2 (Italian 041),760 mm; some later adapted to 950 mm,narrow-gauge; preserved,0,no,no
-RS-035-030,FS Class 746,Gruppo 746; Gr. 746,35,steam,Italy,Ferrovie dello Stato (FS),1920s,2-8-2 (Italian 141),"1,435 mm",passenger; compound; standard-gauge; preserved,0,no,no
-RS-035-031,Calabro-Lucane Class 350,Gruppo 350; Gr. 350; MCL 350; FCL 353,35,steam,Italy,"Mediterraneo Calabro-Lucane (MCL), later Ferrovie Calabro-Lucane (FCL)",1920s,0-8-0 (Italian 040),0.95 m,narrow-gauge; goods; preserved,0,no,no
-RS-035-032,FS Class 691,Gruppo 691; Gr. 691; Gr. 690 (before rebuilding),35,steam,Italy,Ferrovie dello Stato (FS),1920s,4-6-2 (Italian 231),"1,435 mm",express; standard-gauge; preserved,0,no,no
+RS-035-020,FS Class 470,Gruppo 470; Gr. 470; Gr. 471 (rebuilt with superheater),35,steam,Italy,Ferrovie dello Stato (FS),1900s,0-10-0 (Italian 050),"1,435 mm",compound; mountain; numerous; standard-gauge; preserved,1,no,no
+RS-035-021,Ferrovie Nord Milano 240 series,FNM 240; 240-05; 240.05,35,steam,Italy,Ferrovie Nord Milano (FNM),1900s,,,goods; passenger; preserved,1,no,no
+RS-035-022,FS Class 980,Gruppo 980; Gr. 980,35,steam,Italy,Ferrovie dello Stato (FS),1900s,0-6-0 (UIC C),,rack; mountain; compound; preserved,1,no,no
+RS-035-023,FS Class 625,Gruppo 625; Gr. 625; Signorina; La signorina,35,steam,Italy,Ferrovie dello Stato (FS),1910s,2-6-0 (Italian 1-3-0),,mixed-traffic; numerous; preserved,1,no,no
+RS-035-024,FS Class 740,Gruppo 740; Gr. 740; Gr. 741 and 743 (Franco-Crosti rebuilds),35,steam,Italy,Ferrovie dello Stato (FS),1910s,2-8-0 (Italian 1-4-0),,goods; numerous; preserved,2,no,no
+RS-035-025,FS Class 685,Gruppo 685; Gr. 685; Gr. S.685 (converted from 680); Regina,35,steam,Italy,Ferrovie dello Stato (FS),1910s,2-6-2 (Italian 1-3-1),,express; passenger; numerous; preserved,1,no,no
+RS-035-026,FS Class R.301,Gruppo R.301; Gr. 301; R 301,35,steam,Italy,"Ferrovie dello Stato (FS), Sicilian narrow-gauge network",1910s,2-6-0T (Italian 130),950 mm,narrow-gauge; tank; preserved,2,yes,no
+RS-035-027,FS Class 880,Gruppo 880; Gr. 880,35,steam,Italy,Ferrovie dello Stato (FS),,2-6-0T (Italian 1-3-0),"1,435 mm",tank; mixed-traffic; standard-gauge; preserved,2,no,no
+RS-035-028,FS Class 940,Gruppo 940; Gr. 940,35,steam,Italy,Ferrovie dello Stato (FS),1920s,2-8-2T (Italian 141),"1,435 mm",tank; mountain; standard-gauge; preserved,2,no,no
+RS-035-029,FS narrow-gauge Class P,Gruppo P; P 7; FS P.7,35,steam,Italy,"Ferrovie dello Stato (FS), Trieste-Buie-Parenzo line",1920s,0-8-2 (Italian 041),760 mm,narrow-gauge; preserved,2,yes,no
+RS-035-030,FS Class 746,Gruppo 746; Gr. 746,35,steam,Italy,Ferrovie dello Stato (FS),1920s,2-8-2 (Italian 141),"1,435 mm",passenger; compound; standard-gauge; preserved,2,no,no
+RS-035-031,Calabro-Lucane Class 350,Gruppo 350; Gr. 350; MCL 350; FCL 353,35,steam,Italy,"Mediterraneo Calabro-Lucane (MCL), later Ferrovie Calabro-Lucane (FCL)",1920s,0-8-0 (Italian 040),0.950 m,narrow-gauge; goods; preserved,2,yes,no
+RS-035-032,FS Class 691,Gruppo 691; Gr. 691; Gr. 690 (before rebuilding),35,steam,Italy,Ferrovie dello Stato (FS),1920s,4-6-2 (Italian 231),"1,435 mm",express; standard-gauge; preserved,2,no,no
+RS-036-001,FS Class E.430,"Gr. E 430; E.430; Ferrovia della Valtellina 34.1 and 34.2; 0341, 0342",36,electric,Italy,"Ferrovia della Valtellina, later Ferrovie dello Stato (FS)",1900s,Bo'Bo',,preserved,0,no,no
+RS-036-002,FS Class E.380,E.380,36,electric,Italy,,1900s,1'C1',,,0,no,no
+RS-036-003,FS Class E.550,Gr. E 550; E.550; Mulo dei Giovi,36,electric,Italy,Ferrovie dello Stato (FS),1900s,E (0-10-0),1435 mm,mountain; goods; preserved; numerous,0,no,no
+RS-036-004,FS Class E.330,Gr. E 330; E.330,36,electric,Italy,Ferrovie dello Stato (FS),1910s,1'C1',1435 mm,preserved,0,no,no
+RS-036-005,FS Class E.551,E.551,36,electric,Italy,Ferrovie dello Stato (FS),1920s,E,,goods; mountain; preserved,0,no,no
+RS-036-006,FS Class E.431,E.431,36,electric,Italy,Ferrovie dello Stato (FS),1920s,1'D1',,express; preserved,0,no,no
+RS-036-007,FS Class E.333,E.333,36,electric,Italy,Ferrovie dello Stato (FS),1920s,1'C1',,express; passenger; preserved,0,no,no
+RS-036-008,FS Class E.321 (third-rail type of 1923),Gr. 321; Gr. E 321; E.321 (first use of the number),36,electric,Italy,Ferrovie dello Stato (FS),1920s,1'C1',1435 mm,preserved,0,no,no
+RS-036-009,FS Class E.626,E.626; E.625 (early number); locomotive da battaglia,36,electric,Italy,Ferrovie dello Stato (FS),1920s,Bo'BoBo',,mixed-traffic; preserved; numerous,0,no,no
+RS-036-010,FS Class E.432,E.432,36,electric,Italy,Ferrovie dello Stato (FS),1920s,1'D1',,preserved,0,no,no
+RS-036-011,FS Class E.554,E.554,36,electric,Italy,Ferrovie dello Stato (FS),,E,,goods; mountain; mixed-traffic; preserved; numerous,0,no,no
+RS-036-012,FS Class E.326,E.326,36,electric,Italy,Ferrovie dello Stato (FS),1930s,2'Co2',,express; passenger; preserved,0,no,no
+RS-036-013,FAV Class E.440,FAV E.440; E 440,36,electric,Italy,FAV (Sondrio-Tirano line),1930s,D,,preserved,0,no,no
+RS-036-014,FS Class E.428,E.428,36,electric,Italy,Ferrovie dello Stato (FS),1930s,(2'Bo)(Bo2'),,express; passenger; preserved; numerous,0,no,no
+RS-036-015,FS Class E.636,E.636,36,electric,Italy,Ferrovie dello Stato (FS),1940s,Bo'Bo'Bo',,mixed-traffic; articulated; preserved; numerous,0,no,no
+RS-036-016,FS Class E.424,E.424,36,electric,Italy,Ferrovie dello Stato (FS),1940s,Bo'Bo',,suburban,0,no,no
+RS-036-017,FS E.645,E645; Gruppo E.645; E.645,36,electric,Italy,Ferrovie dello Stato (FS),1950s,Bo'Bo'Bo',,articulated; mixed-traffic; preserved,0,no,no
+RS-036-018,FS E.646,E646; Gruppo E.646; E.646,36,electric,Italy,Ferrovie dello Stato (FS),1950s,Bo'Bo'Bo',,express; passenger; articulated; numerous,0,no,no
+RS-036-019,"FS E.656 ""Caimano""",E656; Caimano; Gruppo E.656; E.655 (rebuilt goods version),36,electric,Italy,Ferrovie dello Stato (FS),1970s,Bo'Bo'Bo',,mixed-traffic; preserved; numerous,0,no,no
+RS-036-020,"FS E.444 ""Tartaruga""",E444; Tartaruga; E.444R (rebuilt),36,electric,Italy,"Ferrovie dello Stato (FS), later FS-Trenitalia",1960s,,,express; passenger; preserved; numerous,0,no,no
+RS-036-021,"FS E.633 ""Tigre""",E633; Tigre,36,electric,Italy,"Ferrovie dello Stato (FS), later Trenitalia",1970s,,,goods; numerous,0,no,no
+RS-036-022,"FS E.632 ""Tigre""",E632; Tigre,36,electric,Italy,"Ferrovie dello Stato (FS), later Trenitalia",1980s,B'B'B',,passenger,0,no,no
+RS-036-023,FS E.652,E652; Tigre,36,electric,Italy,Trenitalia / Mercitalia Rail (FS group),1980s,,,mixed-traffic; numerous,0,no,no
+RS-036-024,FS E.491 and E.492,E491; E492; E.491; E.492; E.491-492,36,electric,Italy,"Ferrovie dello Stato (FS), for the Sardinian main line",1980s,,,goods; passenger,0,no,no
+RS-036-025,FNM E.620,E620; FNM E 620,36,electric,Italy,Ferrovie Nord Milano (FNM),1980s,Bo-Bo,,passenger; preserved,0,no,no
+RS-036-026,FS E.402A,E402A; E.402; E.401 (rebuilt single-cab version),36,electric,Italy,"Ferrovie dello Stato (FS), later Trenitalia",1990s,,,passenger,0,no,no
+RS-036-027,FS E.402B,E402B; E.402BF (part fitted for France),36,electric,Italy,FS Trenitalia,,,,passenger,0,no,no
+RS-036-028,FS E.412,E412; EU43 (Polish order),36,electric,Italy,Ferrovie dello Stato (FS),1990s,Bo'Bo',"1,435 mm",mountain; standard-gauge,0,no,no
+RS-036-029,FS E.464,E464; E 464,36,electric,Italy,Trenitalia (FS group),1990s,Bo'Bo',"1,435 mm",passenger; suburban; numerous; standard-gauge,0,no,yes
+RS-036-030,FS E.403,E403; E.402C (first name of the programme),36,electric,Italy,Trenitalia (FS group),2000s,Bo'Bo',"1,435 mm",goods; passenger; standard-gauge,0,no,no
+RS-036-031,E.494 (TRAXX DC3),E494; TRAXX DC3; Traxx Universal (later maker name),36,electric,Italy,Mercitalia Rail (FS group),,Bo'Bo',1435 mm,goods; standard-gauge,0,no,yes
+RS-036-032,FNM E.610,E610; FNM E 610,36,electric,Italy,Ferrovie Nord Milano (FNM),1940s,Bo-Bo,,preserved,0,no,no

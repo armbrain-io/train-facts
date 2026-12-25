@@ -1,0 +1,137 @@
+
+## Checking (2026-12-24 19:31 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-34-check.csv. No record was removed; two pictures that could not be tied to their record were removed.
+- RS-034-001 and 002 keep the IDs another unchecked run gave the same classes (batch-034.csv).
+
+## Calls and gaps by record
+
+- RS-034-001: last_built: SBB Historic says the engines entered service 1902-1913; the Wikipedia infobox says built 1902-1922. The archive date is used.
+- RS-034-001: Coal: SBB Historic gives 9.0 t for No. 705, Wikipedia 8 t for a four-axle tender.
+- RS-034-001: Whether 110.0 t includes the tender is not stated, but the same page gives 67 t without tender.
+- RS-034-001: Table quotes give label and value from adjacent cells; the page may show a cell break between them.
+- RS-034-001: Page came as a stored copy with no retrieval date; read 2026-12-24.
+- RS-034-001: searched, none found: side view, front, cab, drawing
+- RS-034-002: Boiler pressure 60 atm (850 lb per sq in in Railway Wonders of the World) has no row field.
+- RS-034-002: Wikipedia also says it was tested between 1928 and 1931 and reports up to 40 percent coal saving against the SBB B 3/4; Railway Wonders of the World gives 35 to 40 percent.
+- RS-034-002: Railway Wonders of the World lists similar engines on the Swiss Federal Railways, but this engine's owner is not stated, so railroad is empty.
+- RS-034-002: loco-info.com (used in the earlier unchecked row) is a hobby site and is not cited.
+- RS-034-002: e-periodica.ch showed a verification check; skipped.
+- RS-034-002: douglas-self.com could not be fetched.
+- RS-034-002: searched, none found: front, cab, drawing, any picture with usable rights
+- RS-034-003: SBB Historic lists No. 2978 as in working but not ready-for-service condition at the hand-over in 2001; Wikipedia counts one of four survivors in working order.
+- RS-034-003: The earlier C 5/6 engines 2801-2804 are not covered by the cited pages and are left out.
+- RS-034-003: Table quotes give label and value from adjacent cells; the page may show a cell break between them.
+- RS-034-003: Page came as a stored copy with no retrieval date; read 2026-12-24.
+- RS-034-003: searched, none found: side view, front, drawing
+- RS-034-004: The class series number 5801-5834 is on the same page. The one-off high-pressure Eb 3/5 is record RS-034-002.
+- RS-034-004: Table quotes give label and value from adjacent cells; the page may show a cell break between them.
+- RS-034-004: Page came as a stored copy with no retrieval date; read 2026-12-24.
+- RS-034-004: searched, none found: side view, front, cab, drawing
+- RS-034-005: Other B 3/4 series (Jura-Simplon 301-375, SBB 1601-1747) are different types and are not counted here.
+- RS-034-005: Table quotes give label and value from adjacent cells; the page may show a cell break between them.
+- RS-034-005: Page came as a stored copy with no retrieval date; read 2026-12-24.
+- RS-034-005: searched, none found: side view, front, cab, drawing
+- RS-034-006: The number of survivors in total is not stated; only No. 28 is named.
+- RS-034-006: Table quotes give label and value from adjacent cells; the page may show a cell break between them.
+- RS-034-006: Page came as a stored copy with no retrieval date; read 2026-12-24.
+- RS-034-006: searched, none found: front, cab, drawing
+- RS-034-007: last_built left empty: only No. 196's entry year (1893) was found.
+- RS-034-007: The railway bought 28 Mallet engines in all; the page says some, built by SLM, had separate tenders. Only the 10 Maffei tank engines are counted here.
+- RS-034-007: Table quotes give label and value from adjacent cells; the page may show a cell break between them.
+- RS-034-007: Page came as a stored copy with no retrieval date; read 2026-12-24.
+- RS-034-007: searched, none found: front, cab, drawing
+- RS-034-008: The technical table belongs to the object SBB Historic holds, which is the replica; the values are labelled that way, although the table itself does not say so.
+- RS-034-008: first_built: the page gives the opening year, not a separate build year for the engine.
+- RS-034-008: Tag passenger rests on the railway opening scheduled service, not on a stated train type.
+- RS-034-008: Table quotes give label and value from adjacent cells; the page may show a cell break between them.
+- RS-034-008: Page came as a stored copy with no retrieval date; read 2026-12-24.
+- RS-034-008: searched, none found: side view, front, cab, drawing, any picture with usable rights
+- RS-034-009: Counts differ because Wikipedia includes engines from 1896; both are kept. Survivor counts also differ (20 and 26).
+- RS-034-009: Wikipedia gives indicated power 368 kW; the society gives 350 PS. The society figure is used.
+- RS-034-009: Society page (VVT, a steam railway association) is hosted on voisin.ch.
+- RS-034-009: searched, none found: side view, front, cab, drawing
+- RS-034-009 (pictures): A second picture was left out: its title says 8474 and its caption 8774, and no number is readable
+- RS-034-010: Number built is not stated, so it is left empty.
+- RS-034-010: The museum's own page (inventory VHS-4606) gives power as 206 kW and top speed 50 km/h; the data sheet's 300 PS is used.
+- RS-034-010: searched, none found: side view, front, cab, drawing, any picture with usable rights
+- RS-034-011: Museum inventory number VHS-55.
+- RS-034-011: The page's table also gives a top speed of 24 km/h; no clean literal quote, so top_speed is empty.
+- RS-034-011: Number built is not stated on the page.
+- RS-034-011: searched, none found: side view, front, cab, drawing
+- RS-034-011 (pictures): The picture shows No. 12, not the museum engine No. 18; no picture of No. 18 was found
+- RS-034-012: Museum inventory number VHS-3.
+- RS-034-012: The page's table also gives a top speed of 25 km/h; no clean literal quote, so top_speed is empty.
+- RS-034-012: Number built is not stated on the page.
+- RS-034-012: searched, none found: side view, front, cab, drawing, any picture with usable rights
+- RS-034-012 (pictures): Only a period picture of the older No. 4 Waldenburg (built 1887) was found; it is a different engine
+- RS-034-013: designer left empty: the page says Niklaus Riggenbach designed the railway, not the engine.
+- RS-034-013: The page does not state gauge or the number built.
+- RS-034-013: searched, none found: front, cab, drawing
+- RS-034-014: number_built counts the maker's eight reference engines on both railways; the maker lists BRB Nos. 12 and 14-16.
+- RS-034-014: No. 13 was not used, according to Wikipedia.
+- RS-034-014: The Schafbergbahn engines (1,000 mm gauge) are the same maker's type in Austria; do not count them twice.
+- RS-034-014: Table quotes are full table rows; the first number is the BRB engine.
+- RS-034-014: searched, none found: front, cab, drawing
+- RS-034-015: The page says No. 1 was in Vietnam for 40 years and came back in 1990.
+- RS-034-015: Two coal figures are kept; the DFB page describes No. 1 as it is today (retubed 2007/2008).
+- RS-034-015: dfb-rollmaterial.ch does not name its publisher on the page; it is written as the rolling-stock site of the Furka steam railway (DFB).
+- RS-034-015: Short quotes from this page are the table cells; the row label is in the translation field.
+- RS-034-015: searched, none found: side view, front, cab, drawing
+- RS-034-016: Mostly from Wikipedia; no better page with full data was found. The museum page describes a model of No. 107.
+- RS-034-016: Wikipedia mentions a sale to the Royal State Railways of Siam.
+- RS-034-016: searched, none found: side view, front, cab, drawing
+- RS-034-017: The preserved Ajax is much altered: Grace's Guide says the tender dates from 1847 and the boiler from 1857, and valve gear was converted; artists should not treat it as the 1841 state.
+- RS-034-017: The museum's claim of oldest preserved steam locomotive on the European continent is not repeated in the row.
+- RS-034-017: searched, none found: side view, cab, drawing
+- RS-034-018: The poster's data table prints the arrangement as 2D-n2, while its heading and engine list print 2B-n2; 2B (4-4-0) is used as the evident correct form.
+- RS-034-018: The poster does not say whether 26 t includes the tender.
+- RS-034-018: searched, none found: front, cab, drawing
+- RS-034-019: Number built disagrees between sources (26 ordered, 16 supplied); both kept.
+- RS-034-019: The heritage PDF's text layer drops the spaces between words; the quotes restore them and the end-of-line hyphen, with no other change.
+- RS-034-019: No weight is given because the scan's figures are not legible in text form.
+- RS-034-019: searched, none found: front, cab, drawing, any picture with usable rights
+- RS-034-020: The magazine prints the water supply in m²; taken as a misprint for m³ and flagged in the value.
+- RS-034-020: The dates 1860 to 1872 come from the magazine's text; last_built left empty because no literal quote was captured.
+- RS-034-020: The magazine is from 2010, when 671 was under repair; its present working state was not confirmed.
+- RS-034-020: searched, none found: cab, drawing
+- RS-034-021: The poster spells Bauart as Baurart and Wasservorrat as Wasservorat; quotes keep that.
+- RS-034-021: Build years stand in the poster's engine list (1872 for 141 to 150, 1873 for 151 to 153).
+- RS-034-021: The poster does not say whether 59.7 t includes the tender.
+- RS-034-021: searched, none found: side view, front, cab, drawing, any picture with usable rights
+- RS-034-021 (pictures): No picture found; the record says none survives
+- RS-034-022: No non-Wikipedia page with class data could be opened, so Wikipedia is cited (stored copy retrieved 2026-12-21).
+- RS-034-022: searched, none found: side view, cab, drawing
+- RS-034-023: No non-Wikipedia page with class data could be opened, so Wikipedia is cited (stored copy retrieved 2026-12-21).
+- RS-034-023: The infobox prints water in cubic metres with a superscript that does not copy cleanly, so the quote is the converted part of the same cell.
+- RS-034-023: searched, none found: front, cab, drawing
+- RS-034-024: The two Wikipedia texts disagree on No. 1: the German one says it is serviceable, the English one says it is on display at the Achenseer Museumswelt.
+- RS-034-024: A present No. 4 was assembled from parts of the other engines; it is not counted as a new-built engine.
+- RS-034-024: No opened source gave length, weight, power or capacity.
+- RS-034-024: searched, none found: front, cab, drawing
+- RS-034-025: Number built is inferred from the running-number range only.
+- RS-034-025: 'Oldest and most built' is the museum's wording about this one line's rack engines.
+- RS-034-025: The page prints Zahnradanatrieb (sic).
+- RS-034-025: searched, none found: side view, front, cab, drawing
+- RS-034-026: The sheet covers only the Schafberg engines; the sister engines of the Schneeberg railway are not counted.
+- RS-034-026: The type sheet is dated January 2017, so the state of each engine may have changed.
+- RS-034-026: searched, none found: front, cab, drawing
+- RS-034-027: No non-Wikipedia page with class data could be opened, so Wikipedia is cited (stored copy retrieved 2026-12-21).
+- RS-034-027: The page does not say whether the 10,007 mm length excludes the tender; '(engine)' is a judgment from its wheelbase of 7,300 mm.
+- RS-034-027: searched, none found: front, cab, drawing, any picture with usable rights
+- RS-034-028: The poster is undated; the working state of 30.33 may have changed.
+- RS-034-028: searched, none found: side view, front, cab, drawing
+- RS-034-029: Number built and end year disagree between sources; both kept.
+- RS-034-029: The Queensland Museum page calls the class a 2-6-0; the Verkehrshaus and Wikipedia give 1C2 / 2-6-4, which is used.
+- RS-034-029: The Verkehrshaus page describes a model of 310.23.
+- RS-034-029: Infobox figures on the Wikipedia page belong to the earlier class 210 and were not used.
+- RS-034-029: searched, none found: side view, front, cab, drawing
+- RS-034-029 (pictures): The page date of P02 is 9 November 2013 at night, but the photo is in daylight; the file title also says 2013
+- RS-034-030: Sources differ on start year, power, weight and the test-run speed; each figure is kept with its source.
+- RS-034-030: The museum's 'largest, heaviest, fastest and most powerful' claim is quoted as evidence of country only.
+- RS-034-030: searched, none found: front, cab, drawing
+- RS-034-031: No non-Wikipedia page with class data could be opened, so Wikipedia is cited (stored copy retrieved 2026-12-21).
+- RS-034-031: searched, none found: front, cab, drawing
+- RS-034-032: Only a Wikipedia text (stored copy retrieved 2026-11-17) was found with class data.
+- RS-034-032: The table names only Krauss as maker; the article text gives two engines to Floridsdorf.
+- RS-034-032: searched, none found: cab, drawing
