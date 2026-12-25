@@ -1,0 +1,5 @@
+id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
+WAGE-165-001,United States,Boston and Providence Railroad Corporation,1860,switchmen,25.00,$ (as printed),month,,,,"Average monthly pay of switchmen on the Boston and Providence, $25.00. Year ending November 30, 1860."
+WAGE-165-002,United States,Boston and Providence Railroad Corporation,1860,gate-keepers,25.00,$ (as printed),month,,,,"Average monthly pay of gate-keepers on the Boston and Providence, $25.00. Year ending November 30, 1860."
+WAGE-165-003,United States,Boston and Providence Railroad Corporation,1860,signal-men,25.00,$ (as printed),month,,,,"Average monthly pay of signal-men on the Boston and Providence, $25.00. Year ending November 30, 1860."
+WAGE-165-004,United States,Boston and Providence Railroad Corporation,1860,watchmen,33.67,$ (as printed),month,,,,"Average monthly pay of watchmen on the Boston and Providence, $33.67. Year ending November 30, 1860."
