@@ -7,8 +7,8 @@
 - Brazilian national price survey, November 1975, printed page 26 (scan).
 
 ## Choices
-- 1890 pay: the table prints no pay period and no money name, only the $ sign, so per_unit is empty and the currency is "$ (as printed)". Where the table prints a full-pay column that is the amount. For conductors, ticket sellers and first-class telegraph operators it prints only salary and bonus for one person, so the amount is the salary and the bonus is in extras.
-- The two day-pay rows for the stores are the range the director was allowed to pay, not pay handed out; the summaries say so.
+- 1890 pay: the table prints no pay period and no money name, only the $ sign, so per_unit is empty (except the two store rows below) and the currency is "$ (as printed)". Where the table prints a full-pay column that is the amount. For conductors, ticket sellers and first-class telegraph operators it prints only salary and bonus for one person, so the amount is the salary and the bonus is in extras.
+- The two day-pay rows for the stores are the range the director was allowed to pay, not pay handed out; the summaries say so. The note calls the pay jornal (day's wage), so per_unit is day there.
 - Argentine pay: the tables carry no date, so year is empty; the report was printed in 1904. The page does not say paper or gold pesos. The engine crew table does not print "per month", so per_unit is empty there.
 - The food cost for a laborer's family is the report author's own estimate and is marked so.
 - The 1938 prices in the yearbook are printed in Cr$ like the later years. Kept as printed.
@@ -29,3 +29,6 @@
 
 ## Tool note
 - The build script's list of money words lacks "cruzeiro". The batch was built through a small wrapper that adds that one word, as batches 116 and 118 did for theirs.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
