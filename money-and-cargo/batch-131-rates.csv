@@ -1,0 +1,3 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-131-001,Canada,All steam railways in Canada,1915,all freight,,,,1.520,$ (as printed),ton,,On average the railways took $1.520 for each ton of freight in 1915. The average haul was 202 miles.
+RATE-131-002,Canada,All steam railways in Canada,1918,all freight,,,,1.789,$ (as printed),ton,,On average the railways took $1.789 for each ton of freight in 1918. The average haul was 243 miles.
