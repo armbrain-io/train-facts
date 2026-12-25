@@ -1,4 +1,4 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-163-001,Canada,Canadian National System (express department),1933,taxes,taxes on the express business,54312.87,$ (as printed),year,"Canadian National System was charged $54,312.87 in taxes on its express parcels business in Canada in 1933."
-COST-163-002,Canada,Canadian Pacific Express Company,1933,taxes,taxes on the express business,79085.08,$ (as printed),year,"Canadian Pacific Express Company was charged $79,085.08 in taxes on its express parcels business in Canada in 1933."
+COST-163-001,Canada,Canadian National System (express department),1933,taxes,taxes on the express business,54312.87,$ (as printed),year,"Canadian National System was charged $54,312.87 in taxes on its express parcels business in 1933. That includes $25.47 of foreign taxes."
+COST-163-002,Canada,Canadian Pacific Express Company,1933,taxes,taxes on the express business,79085.08,$ (as printed),year,"Canadian Pacific Express Company was charged $79,085.08 in taxes on its express parcels business in 1933. That includes $825.40 of foreign taxes."
 COST-163-003,Canada,Railway Express Agency (Canadian lines),1933,taxes,taxes (Impôts) on the express business,15105.27,$ (as printed),year,"Railway Express Agency was charged $15,105.27 in taxes on its express parcels business in Canada in 1933."
