@@ -1,0 +1,55 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-168-001,Sudan,,,fuel,diesel fuel,3.5,Sudanese pounds (LSd),gallon,Price of diesel in Sudan. The report says the government held it below cost. The page gives no date; the report is from March 1988.
+COST-168-002,Sudan,,,fuel,"gasoline, new retail price",9.5,Sudanese pounds (LSd),gallon,Retail price of gasoline after the Sudanese pound was devalued. It was 7.5 before. The page gives no date; the report is from March 1988.
+COST-168-003,Sudan,,1987,fuel,"fuel, CIF Port Sudan",172.15,US dollars (US$),other: metric ton,"Price of imported fuel at Port Sudan in October 1987, before duties and inland transport. The page prints 775 Sudanese pounds as the same price."
+COST-168-004,Sudan,,1987,taxes,custom duties and taxes on fuel,148,Sudanese pounds (LSd),ton,"Duties and taxes on each ton of imported fuel, October 1987."
+COST-168-005,Egypt,,,everyday price,Fowl,4-9,piastres,other: each,Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-006,Egypt,,,everyday price,fat turkey,45-62,piastres,other: each,Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-007,Egypt,,,everyday price,pair of pigeons,4-8,piastres,other: pair,Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-008,Egypt,,,everyday price,sheep,128-350,piastres,other: each,Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-009,Egypt,,,everyday price,eggs,5-8,piastres,other: 16 eggs,Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-010,Egypt,,,everyday price,butter,9-13,piastres,other: rotl (about 15 oz.),Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-011,Egypt,,,everyday price,beef,5-8,piastres,other: rotl (about 15 oz.),Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-012,Egypt,,,everyday price,mutton,4-5,piastres,other: rotl (about 15 oz.),Price range a Nile boat traveler could expect at markets along the river. The guide is from 1892 and does not date the prices.
+COST-168-013,Egypt,,,everyday price,carriage in Alexandria by day,2s. to 2s. 6d.,"shillings and pence (s. d., as printed)",hour,Fixed charge for hiring a carriage in Alexandria until 9 in the evening. At night it was 3s. to 3s. 6d. The guide is from 1873 by the library's catalogue and does not date the price.
+COST-168-014,Egypt,,,everyday price,donkey ride in Alexandria,1,"shillings (s., as printed)",hour,What the guide says a donkey driver in Alexandria should accept. A short ride was 6d. The guide is from 1873 by the library's catalogue and does not date the price.
+COST-168-015,Egypt,,,everyday price,hired guide-servant (valet de place),5,"shillings (s., as printed)",day,Daily pay for a hired guide-servant while a traveler made plans. This is not railway pay. The guide is from 1873 by the library's catalogue and does not date the price.
+COST-168-016,Egypt,,1960,everyday price,"Weißbrot (white bread), Cairo",3.8,piastres (P.T.),other: kg,"Shop price in Cairo, average for the year 1960."
+COST-168-017,Egypt,,1967,everyday price,"Weißbrot (white bread), Cairo",5.0,piastres (P.T.),other: kg,"Shop price in Cairo, October 1967."
+COST-168-018,Egypt,,1960,everyday price,"Reis, ganzkörnig, poliert (rice, whole grain, polished), Cairo",3.1,piastres (P.T.),other: kg,"Shop price in Cairo, average for the year 1960."
+COST-168-019,Egypt,,1967,everyday price,"Reis, ganzkörnig, poliert (rice, whole grain, polished), Cairo",8.5,piastres (P.T.),other: kg,"Shop price in Cairo, October 1967."
+COST-168-020,Egypt,,1960,everyday price,"Kartoffeln (potatoes), Cairo",2.2,piastres (P.T.),other: kg,"Shop price in Cairo, average for the year 1960."
+COST-168-021,Egypt,,1967,everyday price,"Kartoffeln (potatoes), Cairo",6.5,piastres (P.T.),other: kg,"Shop price in Cairo, October 1967."
+COST-168-022,Egypt,,1960,everyday price,"Butter (butter), Cairo",35.6,piastres (P.T.),other: kg,"Shop price in Cairo, average for the year 1960."
+COST-168-023,Egypt,,1967,everyday price,"Butter (butter), Cairo",88.0,piastres (P.T.),other: kg,"Shop price in Cairo, October 1967."
+COST-168-024,Egypt,,1960,everyday price,"Eier (eggs), Cairo",0.7,piastres (P.T.),other: each,"Shop price in Cairo, average for the year 1960."
+COST-168-025,Egypt,,1967,everyday price,"Eier (eggs), Cairo",1.5,piastres (P.T.),other: each,"Shop price in Cairo, October 1967."
+COST-168-026,Egypt,,1960,everyday price,"Kaffee, rein, geröstet (coffee, pure, roasted), Cairo",86.9,piastres (P.T.),other: kg,"Shop price in Cairo, average for the year 1960."
+COST-168-027,Egypt,,1967,everyday price,"Kaffee, rein, geröstet (coffee, pure, roasted), Cairo",74.0,piastres (P.T.),other: kg,"Shop price in Cairo, October 1967."
+COST-168-028,Egypt,,1960,everyday price,"Verkehr und Nachrichtenübermittlung (transport and communications), average gross weekly earnings",330,piastres (P.T.),week,"Average weekly pay before deductions of men and women in transport and communications. It covers all transport and communications, not the railway alone."
+COST-168-029,Egypt,,1964,everyday price,"Verkehr und Nachrichtenübermittlung (transport and communications), average gross weekly earnings",373,piastres (P.T.),week,"Average weekly pay before deductions of men and women in transport and communications. It covers all transport and communications, not the railway alone."
+COST-168-030,Egypt,,1965,everyday price,"Verkehr und Nachrichtenübermittlung (transport and communications), average gross weekly earnings",416,piastres (P.T.),week,"Average weekly pay before deductions of men and women in transport and communications. It covers all transport and communications, not the railway alone."
+COST-168-031,Egypt,,1966,everyday price,"Verkehr und Nachrichtenübermittlung (transport and communications), average gross weekly earnings",423,piastres (P.T.),week,"Average weekly pay before deductions of men and women in transport and communications. It covers all transport and communications, not the railway alone."
+COST-168-032,Egypt,,1967,everyday price,"Verkehr und Nachrichtenübermittlung (transport and communications), average gross weekly earnings",413,piastres (P.T.),week,"Average weekly pay before deductions of men and women in transport and communications. It covers all transport and communications, not the railway alone."
+COST-168-033,Egypt,,1960,everyday price,"Baugewerbe (construction), average gross weekly earnings",246,piastres (P.T.),week,Average weekly pay before deductions of men and women in construction. This is not railway pay.
+COST-168-034,Egypt,,1967,everyday price,"Baugewerbe (construction), average gross weekly earnings",284,piastres (P.T.),week,Average weekly pay before deductions of men and women in construction. This is not railway pay.
+COST-168-035,Sudan,,1973,everyday price,Weißbrot (white bread),7.5,piastres (PT.),other: kg,Average shop price in October 1973.
+COST-168-036,Sudan,,1977,everyday price,Weißbrot (white bread),12.0,piastres (PT.),other: kg,"Average shop price in October 1977, Khartoum only."
+COST-168-037,Sudan,,1973,everyday price,Eier (eggs),3.0,piastres (PT.),other: each,Average shop price in October 1973.
+COST-168-038,Sudan,,1977,everyday price,Eier (eggs),6.0,piastres (PT.),other: each,"Average shop price in October 1977, Khartoum only."
+COST-168-039,Sudan,,1973,everyday price,"Reis, poliert (rice, polished)",17.5,piastres (PT.),other: kg,Average shop price in October 1973.
+COST-168-040,Sudan,,1977,everyday price,"Reis, poliert (rice, polished)",40.0,piastres (PT.),other: kg,"Average shop price in October 1977, Khartoum only."
+COST-168-041,Sudan,,1973,everyday price,"Zucker, weiß (sugar, white)",18.0,piastres (PT.),other: kg,Average shop price in October 1973.
+COST-168-042,Sudan,,1977,everyday price,"Zucker, weiß (sugar, white)",27.0,piastres (PT.),other: kg,"Average shop price in October 1977, Khartoum only."
+COST-168-043,Sudan,,1973,everyday price,"Rindfleisch, Lende, ohne Knochen (beef, loin, boneless)",30.0,piastres (PT.),other: kg,Average shop price in October 1973.
+COST-168-044,Sudan,,1977,everyday price,"Rindfleisch, Lende, ohne Knochen (beef, loin, boneless)",60.0,piastres (PT.),other: kg,"Average shop price in October 1977, Khartoum only."
+COST-168-045,Sudan,,1973,everyday price,Tee,72.5,piastres (PT.),other: kg,Average shop price in October 1973.
+COST-168-046,Sudan,,1977,everyday price,Tee,316.5,piastres (PT.),other: kg,"Average shop price in October 1977, Khartoum only."
+COST-168-047,Sudan,,1973,everyday price,Brennholz (firewood),112.5,piastres (PT.),other: dt,"Average shop price in October 1973. The unit dt is a German Dezitonne, 100 kg."
+COST-168-048,Sudan,,1977,everyday price,Brennholz (firewood),361.5,piastres (PT.),other: dt,"Average shop price in October 1977, Khartoum only. The unit dt is a German Dezitonne, 100 kg."
+COST-168-049,Sudan,,1973,everyday price,Haushaltskohle (household coal),271.0,piastres (PT.),other: dt,"Average shop price in October 1973. The unit dt is a German Dezitonne, 100 kg."
+COST-168-050,Sudan,,1977,everyday price,Haushaltskohle (household coal),565.0,piastres (PT.),other: dt,"Average shop price in October 1977, Khartoum only. The unit dt is a German Dezitonne, 100 kg."
+COST-168-051,Sudan,,1970,everyday price,"Lastkraftwagenfahrer (truck drivers), hourly wage rate",12.0,piastres (PT.),hour,Prevailing hourly wage rate of adult workers in October 1970. The trucks carry less than 2 tons. This is not railway pay.
+COST-168-052,Sudan,,1977,everyday price,"Lastkraftwagenfahrer (truck drivers), hourly wage rate",25.0,piastres (PT.),hour,"Prevailing hourly wage rate of adult workers in October 1977, Khartoum only. The trucks carry less than 2 tons. This is not railway pay."
+COST-168-053,Sudan,,1970,everyday price,"Ziegelmaurer (bricklayers), hourly wage rate",9.0,piastres (PT.),hour,Prevailing hourly wage rate of adult workers in October 1970. This is not railway pay.
+COST-168-054,Sudan,,1977,everyday price,"Ziegelmaurer (bricklayers), hourly wage rate",47.3,piastres (PT.),hour,"Prevailing hourly wage rate of adult workers in October 1977, Khartoum only. This is not railway pay."

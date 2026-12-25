@@ -1,0 +1,3 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-168-001,Sudan,SRC,1986,,petroleum,"194,000",tons,,,,,"Imports moved by rail. Trucks moved 600,000 tons. The year comes from the sentence just before."
+SHIP-168-002,Sudan,SRC,1986,,flour and wheat,"115,000",tons,,,,,"Imports moved by rail. Trucks moved 683,000 tons. The year comes from the sentence just before."
