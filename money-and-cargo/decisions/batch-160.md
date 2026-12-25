@@ -19,7 +19,7 @@ All three are the publishers' own typed text, not scans.
 - 1919 pay: shillings and pence stand in separate columns, so 13 6 is entered as 13s 6d and `_words` is set on those rows. Each amount was read from the printed row.
 - 1919 pay per day comes from the "Per Day." heading of the class, and per week from the "Per Week." heading.
 - Engine-drivers grade 1 in 1919: the page prints 15s 6d to 16s 6d with one yearly raise of 6d, while the same gap for guards has two raises. Both are left as printed, and the summary says so.
-- Notes on grade caps were read in the browser for guards, shunters and engine-drivers. Caps for signalmen, firemen and gangers are not in the summaries.
+- Notes on grade caps were read in the browser for guards, shunters and engine-drivers. Caps for signalmen, firemen and gangers were added in the check.
 - The Act came into force from April 1, 1919 although it was passed on November 4, 1919. A 1920 Act may change the scale; it is in the leads.
 - "Miscellaneous" and "Dairy by-products" of 1965 were left out as too vague or minor.
 - 1939 and 1964 have no money figures, only traffic. The table does not say if they are financial years.
@@ -38,3 +38,6 @@ All three are the publishers' own typed text, not scans.
 ## Gaps
 
 - No freight rates, no fares and no railway accounts in money. Nothing for the 1860s, 1880s, 1900s, 1920s to 1930s (apart from 1939 traffic), 1940s, 1950s, 1970s or 1980s.
+
+## After the check
+- 72 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
