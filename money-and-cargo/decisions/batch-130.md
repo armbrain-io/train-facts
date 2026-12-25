@@ -10,7 +10,7 @@
 - 1865 to 1874 accounts: the page prints only a £ sign, so the currency is "£ (as printed)". Years to 1868 end 30 June; 1874 ends 31 December.
 - Miles open are given at 31 December, so they are used only for 1874, not for the year ended 30 June 1866.
 - Rate and fare changes in the 1899-1900 report are dated by its page 166: they are for "the calendar year under review", and the fare table beside them is dated 31 December 1899.
-- Where a goods rate is printed as a fraction of a pie (such as one tenth of a pie), the amount is the pence figure printed beside it. The report made it at 1s. 4d. to the rupee and 27.22 maunds to the ton. The summary says so.
+- Goods rates printed in pies keep the printed Indian money, fractions included (such as 1/10 or ¼ of a pie). The pence figure beside them is the report's own conversion, at 1s. 4d. to the rupee and 27.22 maunds to the ton; it is only in the summary and in a separate amount_converted fact.
 - rate_kind is empty for these rates: the report says quoted, fixed or charged, not published, paid or average.
 - Three lines in Burma are listed under India because the Indian report covers them.
 - Bengal paper mill pay is in costs as an everyday price.
@@ -24,7 +24,7 @@
 ## Left out
 - Wardha Coal State fares: page 167 says they were cut from 1 January, but the table on page 172 still shows the old fares at 31 December 1899.
 - Fitters at Lahore in 1889: the daily and monthly figures printed do not agree.
-- Rates table on pages 172 onward: its footnotes were not read.
+- Rates table on pages 172 to 177 (Statement No. 38): used only to check the fares. It prints 15, 7·50 and 3·50 pies for 1st, 2nd and intermediate class on the Bengal and North-Western and Segowlie-Raxaul lines, against 12, 6 and 3 in the text. Both are kept, the table figures as amount_conflicting. Its other fares agree with the rows used.
 - Government zones in 1960-61: several digits are broken on the scan.
 - Statistical Abstract 1920-21 to 1929-30 (in.ernet.dli.2015.121392): the scan is too faint to trust digits.
 
@@ -33,3 +33,9 @@
 
 ## Gaps
 - No cargo shipment rows. Nothing after 1961. Famine rate cuts of 1899 are mentioned on page 166 without amounts.
+
+## Independent check
+- All 91 records were checked against the scans and kept. Changes are in batch-130-check.csv.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
