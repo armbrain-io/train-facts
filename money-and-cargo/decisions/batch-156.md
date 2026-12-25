@@ -13,7 +13,7 @@
 - Paulista 1916 length: 1.232 km in the text (1.188 single plus 44 double), 1.234 in the fold-out. The general inspector's report gives 1.276,396 km counting the second line from Jundiahy to Campinas.
 - The new Paulista rates have no start date in the report, so the year is empty. Three of the six distance bands were taken. The report does not say which goods sit in tables 3, 6, 7 and 8.
 - Yearbook lines are named by their end points, as printed; the owning company is not on the page, so it is not given. Names are on the left-hand page and the totals on the right-hand page, matched by row.
-- Wholesale prices: the yearly maximum is the amount and the minimum is in the summary.
+- Wholesale prices: the amount is the printed yearly range, minimum to maximum.
 - 1876 book: figures it dates only as "last year" have an empty year. The D. Pedro II gross income of 7.604:032$290 is printed under 1875 but fits the 1874 net figure, so it is only mentioned.
 - The word check is off for the two salt rows, because "sal" has three letters.
 
@@ -21,7 +21,7 @@
 
 ## Totals checked
 - Paulista: income minus spending equals the balance in all 15 years, and coffee plus other goods equals the total for 1910 to 1916.
-- Yearbook 1912: income parts, side income, spending and balance add up for the 14 lines used, except two points. Rio Claro: the printed 830,438 km does not fit the printed income per km (about 803 would), so the length is left out. Recife a Limoeiro: the income parts miss the total by 30:000$, so the passenger income is left out.
+- Yearbook 1912: income parts, side income, spending and balance add up for the 14 lines used, except two points. Rio Claro: the printed 830,438 km does not fit the printed income per km (about 803 would), so the length field is empty and the printed figure is kept as a conflicting fact. Recife a Limoeiro: the second digit of the passenger income is damaged in the print (a 4 would fit the total), so it is left out.
 - Yearbook 1912: cargo columns add up to the total for the five lines used.
 - Santos and Jundiahy 1874, D. Pedro II 1874: income minus spending fits the balance.
 
@@ -35,3 +35,6 @@
 
 ## Gaps
 - No railway pay by job, no fares by class, no fuel prices, and nothing from the 1850s and 1860s or 1917 to 1919. See leads-156.csv.
+
+## After the check
+- 86 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
