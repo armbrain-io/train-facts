@@ -1,0 +1,142 @@
+
+## Checking (2026-12-25 13:09 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-70-check.csv. No record was removed.
+- 22 records have a usable picture (Commons only was searched).
+- Danish cars 025-028 rest on one owning-society book.
+- 032 (M7) count is cars ordered, not built. 023 has no built total.
+- No Icelandic record (not searched).
+
+## Calls and gaps by record
+
+- RS-070-001: The page is the museum's record of a 1:10 model made in 1923; only facts it gives for the original carriage are used.
+- RS-070-001: The museum says of the model's paint: 'När det gäller exakt färgsättning måste därför en viss reservation lämnas' (the exact colours are uncertain). The model is dark green and black with a grey roof and gold decoration, three doors and two coats of arms a side.
+- RS-070-001: The museum record of the preserved carriage (Jvm00015) numbers it A 103 and does not use the words Litt A Nr 1; it is matched by maker, year and class to the 1:10 model record. The two lengths are probably over buffers and over the body, but the second record does not say.
+- RS-070-001: searched, none found: exterior, interior, drawing
+- RS-070-001 (pictures): No picture found on Commons
+- RS-070-002: Maker's name: the page gives two spellings (AG Norddeutsche Fabrik für Eisenbahn-Betriebs-Material and AG Norddeutscher Fabrik für Eisenbahnbetrieb).
+- RS-070-002: Museum notes useful to artists: green since its last repaint in 1914; red plush sofas that pull right out into beds ('Sofforna, klädda i röd plysch, var fullt utdragbara till sovplatser.').
+- RS-070-002: The page does not say what the 8500 mm is measured over.
+- RS-070-002: The page says No. 650 belongs to the second series of its model, introduced 1874; first_built is the year of No. 650.
+- RS-070-002: searched, none found: exterior, interior, drawing
+- RS-070-002 (pictures): No picture found on Commons
+- RS-070-003: The museum's web page gives Gothaer Waggonfabrik in its text but Waggon- und Maschinenbau AG, Görlitz in its specification list. The two collection records both say Gotha, so Gotha is used and Görlitz kept as a fact.
+- RS-070-003: Seat counts differ by carriage and period (24 first + 39 second, and 18 first + 32 second, on the collection records).
+- RS-070-003: Colour: the museum calls the green of No. 2978 a presumed East Coast Line green, and says of No. 2975 that the cars were originally grey ('ursprungligen var gråa').
+- RS-070-003: searched, none found: interior, drawing
+- RS-070-004: Same page, for modellers: body length (Korglängd) 1995.0 cm, body width (Korgbredd) 315.0 cm, bogie spacing (Boggiavstånd) 15500.0 mm, height without roof vents 3885.0 mm; 'Vagnkorgen är klädd med teakpanel.' (the body is clad in teak panelling); two compartments beside a corridor at each end and two larger sections in the middle.
+- RS-070-004: The number built and the seat count really are both 78: each is stated in its own separate sentence as well as in the list.
+- RS-070-004: searched, none found: interior
+- RS-070-005: Same collection page, for modellers: body length (Korglängd) 20100.0 mm, body width (Korgbredd) 3135.0 mm, height 4080.0 mm, bogie spacing (Boggiavstånd) 16000.0 mm; riveted steel, red; two saloons ('uppdelad i två avdelningar (salonger)').
+- RS-070-005: The original wooden seats were replaced by tubular sofas with sprung cushions in 1939: 'Invändigt byttes de ursprungliga träsofforna till rörsoffor med fjädrande dynor år 1939.' The restored car shows the later interior.
+- RS-070-005: searched, none found: interior, drawing
+- RS-070-006: Build year of No. 3137: 1936 on the museum's collection record, 1937 on its web page; both kept.
+- RS-070-006: The collection record also has a maker's line with 'No. built (steel)', which implies non-steel versions exist; not researched.
+- RS-070-006: Same collection page, for modellers: body width (Korgbredd) 3135.0 mm, height 4080.0 mm, bogie spacing 16000.0 mm; 'Dubbla kupéer i ändarna och två salonger.' (double compartments at the ends and two saloons).
+- RS-070-006: A related car, a welded Co8d/b built 1944 and turned into couchette car BC2T 3566 in 1975, is on digitaltmuseum.org/021028368465.
+- RS-070-006: That 38 is the count of the Co8d version is read from its place in the record's Co8d history block ('Tillverkade: 38 (totalt 166 i stål varav de flesta i helsvetsad korg'); the page does not spell it out.
+- RS-070-006: searched, none found: interior, drawing
+- RS-070-007: Country rests on SJ (the Swedish state railway) and the Swedish Railway Museum's page.
+- RS-070-007: searched, none found: drawing
+- RS-070-008: Compartments: the museum's web page says 'four sleeping compartments with two berths'; the collection record says four ordinary and two larger sleeping compartments ('fyra vanliga sovkupéer samt två större sovkupéer').
+- RS-070-008: The museum's collection record lists a colour of reddish brown ('Rödbrun').
+- RS-070-008: The page does not say whether the MD bogies are original.
+- RS-070-008: searched, none found: exterior, interior, drawing
+- RS-070-008 (pictures): No picture found on Commons
+- RS-070-009: The Berlin quote and the weight, speed and berths are for No. 4639 as the museum lists it now, after its 1988 rebuild at SJ's Malmö workshop; the as-built figures may differ.
+- RS-070-009: Two museum pages disagree on length (23.5 m and 24.1 m), and the collection record's history text says 1959 while its production field says 1958.
+- RS-070-009: In the 1988 rebuild four of the ten compartments got their own toilet space: 'Fyra av tio kupéer förses med ett eget litet utrymme med toalett'.
+- RS-070-009: searched, none found: drawing
+- RS-070-010: No number built or first year for the whole type found on an allowed source.
+- RS-070-010: Tågab statement is the museum's, undated on the page.
+- RS-070-010: searched, none found: drawing
+- RS-070-011: Source is Store norske leksikon (signed article by Jon Gunnar Arntzen). It gives the first use, October 1862, but not the build year, so first_built is blank.
+- RS-070-011: searched, none found: exterior, interior, drawing
+- RS-070-011 (pictures): No picture of the 1862 car found; later Norwegian royal cars were left out
+- RS-070-012: The owner's page does not say how many were built. Its table lists 54 'Passenger coaches', its text lists 6 A5, 33 B5, 8 BC5 and 9 FR5 (56) and says 56 were upgraded in 2011 to 2013; 54 is read as the present fleet.
+- RS-070-012: Same page: width 3100 mm; other versions weigh up to 44 t; 'Class 5 was the first coach with automatic doors.'
+- RS-070-012: NSB as first operator is not in a captured quote, so railroad is blank.
+- RS-070-012: searched, none found: interior, drawing
+- RS-070-013: 59 built, but the owner's fleet table lists 56 and the versions in its text add up to 57 or 59 depending on whether the two reclining-seat coaches are counted separately.
+- RS-070-013: Seats, length and weight are for version A7-1 after the 2009 to 2011 upgrade. A second table with 68 standard second-class seats is probably the B7 but was not clearly labelled, so it is left out.
+- RS-070-013: Same page: width 3110 mm (A7-1).
+- RS-070-013: NSB as first operator is not in a captured quote, so railroad is blank.
+- RS-070-013: searched, none found: interior, drawing
+- RS-070-013 (pictures): NSB B7 interior.jpg left out: its caption does not name the car type
+- RS-070-014: The owner's page lists the type among its fleet but does not state how many run today, so survivors_today is blank.
+- RS-070-014: NSB as first operator is not in a captured quote, so railroad is blank.
+- RS-070-014: searched, none found: interior, drawing
+- RS-070-015: The maker's name when the first cars were built (1998) was not confirmed; Transtech is quoted for the 2017 order.
+- RS-070-015: The maker's 'over 150' has no date on the page.
+- RS-070-015: Class of travel is not stated by either source.
+- RS-070-015: Same maker's page: width 3 200 mm, height above rail 5 200 mm, floor height 550 mm, bogie TB201.
+- RS-070-015: searched, none found: exterior, interior, drawing
+- RS-070-015 (pictures): P01 removed by the checker: it showed service coach Edfs 28321, a version the record does not name, not the plain Ed
+- RS-070-016: Railway Gazette's article is dated 1 February 2006.
+- RS-070-016: Railway Gazette said the new cars let 33 older vehicles be sold or scrapped: 'allowing 33 older vehicles to be offered for sale or scrapped'; their type is not named, so replaced_by and why_replaced are not used.
+- RS-070-016: Layout: 'The upper level has eight compartments, each with two beds, a toilet and shower.' and 'The mezzanine and lower floors have 11 compartments'.
+- RS-070-016: Type code Edm comes from a search heading only.
+- RS-070-016: Same maker's page: width 3 200 mm, height above rail 5 200 mm, bogie TB201.
+- RS-070-016: searched, none found: drawing
+- RS-070-017: Short quotes are the exact text of a cell in the museum page's data table (object date, series size, weight, manufacturer).
+- RS-070-017: Stored copy of the page dated 2026-11-02 was read.
+- RS-070-017: Open-saloon tag rests on 'The double seats on each side of the centre aisle feature reversible seat cushions.'
+- RS-070-017: searched, none found: interior, drawing
+- RS-070-018: Short quotes are the exact text of a cell in the museum page's data table (object date, series size, weight, manufacturer).
+- RS-070-018: The page says 1993 for the end of service; the museum's page for SR10 says that coach was first used in February 1994.
+- RS-070-018: The page does not say that 1932 is the original building date in so many words; it is the 'Date' cell and the text says the 1950s work was a refurbishment.
+- RS-070-018: searched, none found: drawing
+- RS-070-019: Short quotes are the exact text of a cell in the museum page's data table (object date, series size, weight, manufacturer).
+- RS-070-019: RD 7659 has its own museum page (spoorwegmuseum.nl/?p=5884), seen in search results but not opened.
+- RS-070-019: searched, none found: interior, drawing
+- RS-070-020: Short quotes are the exact text of a cell in the museum page's data table (object date, series size, weight, manufacturer).
+- RS-070-020: The two museum series sizes count single versions, not all Plan E coaches; no total was found.
+- RS-070-020: Colour for the build note helper: 'The trains are a shade of blue known as Prussian (or Berlin) blue with sandy yellow trim.' (?p=5883).
+- RS-070-020: searched, none found: interior, drawing
+- RS-070-021: Short quotes are the exact text of a cell in the museum page's data table (object date, series size, weight, manufacturer).
+- RS-070-021: No total seat number is given, so capacity is left empty.
+- RS-070-021: searched, none found: exterior, drawing
+- RS-070-022: Short quotes are the exact text of a cell in the museum page's data table (object date, series size, weight, manufacturer).
+- RS-070-022: Plan W2 was ordered in 1968 ('In 1968, the NS commissioned a second series known as Plan W2.'); its building years are not given, so last_built is empty.
+- RS-070-022: The page says Plan W coaches are 10 tons lighter than Plan E.
+- RS-070-022: searched, none found: interior, drawing
+- RS-070-023: First year: treinreiziger.nl says in use since 1980 and the Railway Museum dates one car 1980; Railway Gazette gives 1981-1988. Both kept.
+- RS-070-023: Saloon coach 12 is tied to the type by the museum's words 'Saloon coach 12 looks largely the same as a First Class Intercity (ICR) coach.'
+- RS-070-023: SR10, the other rebuilt car: 'The choice was made to convert an existing Intercity coach.' (spoorwegmuseum.nl/?p=25354).
+- RS-070-023: searched, none found: exterior, drawing
+- RS-070-024: The museum page's series-size cell says 169, which does not match the 75 coaches of DDM-1 named twice by treinreiziger.nl; 169 is left out of the row.
+- RS-070-024: Entry to service: museum 1984, treinreiziger.nl 1985; both noted.
+- RS-070-024: A treinreiziger.nl headline seen in search results says the museum is giving away first-generation double-deck stock; not opened.
+- RS-070-024: searched, none found: interior, drawing
+- RS-070-025: The book also says 26 open coaches were built up to 1897; whether they share this design is unclear, so they are not counted.
+- RS-070-025: Sliding windows were fitted 1906-1908 per the same book.
+- RS-070-025: The data sheet describes the preserved car.
+- RS-070-025: searched, none found: interior, drawing
+- RS-070-026: The book says the 1923 coaches were turned into motor trailers in the early 1930s ('blev omdannet til motorbivogne').
+- RS-070-026: CF 10173 (Scandia, 1913) is on the Danish Railway Museum's 2022 stock list.
+- RS-070-026: Cladding: 'De første 60 vogne fra 1912 - 14 var pladebeklædte, mens de sidste, fra 1923, var teaktræsbeklædte.' (first 60 plate clad, 1923 cars teak clad).
+- RS-070-026: searched, none found: interior, drawing
+- RS-070-027: In 1934 the car was downgraded and its seats changed to leather; in 1941 it became Cv 4304.
+- RS-070-027: The data sheet gives four compartments ('Antal kupéer.........4').
+- RS-070-027: searched, none found: exterior, interior, drawing
+- RS-070-027 (pictures): No picture found on Commons
+- RS-070-028: Seats are two on one side of the aisle and three on the other, per the same book.
+- RS-070-028: The book does not clearly say that Scandia built all eight series.
+- RS-070-028: searched, none found: exterior, interior, drawing
+- RS-070-028 (pictures): Only CLE 1678, a combined coach and baggage car, was found; the record does not name it, so it was left out
+- RS-070-029: Maker: the museum's 2022 stock list gives Scandia for S 1 of 1937; the Royal House page says DSB built it. Both kept.
+- RS-070-029: Renovated in 1983/84 with a modernised interior, so its present inside is not that of 1937.
+- RS-070-029: The museum's exhibition page describes the carriage as one of those on show.
+- RS-070-029: searched, none found: drawing
+- RS-070-030: The page gives no building years, so first_built is empty; none was found on an allowed site.
+- RS-070-030: Short quotes are cell text from the page's data table.
+- RS-070-030: The page ties the K type to retiring the wooden GCI coaches.
+- RS-070-030: searched, none found: drawing
+- RS-070-031: Speed: the maker's 1999 order notice said 220 km/h; its 2002 delivery notice and La Libre (2001) say 160 km/h, which is used.
+- RS-070-031: Seats: La Libre (2001) gives 1,572 travellers for 12 cars; the maker gives 1,576.
+- RS-070-031: The apostrophe in the belgiantrain.be quote may be curly on the page.
+- RS-070-031: A Bombardier press page on 72 more M6 cars (128 million euro in its address) showed only a bot check; skipped.
+- RS-070-031: searched, none found: drawing
+- RS-070-032: The type includes powered driving cars as well as unpowered coaches; it is filed as a passenger car because it also runs hauled with M6 coaches.
+- RS-070-032: Number delivered so far was not found on an allowed site.
+- RS-070-032: searched, none found: interior, drawing

@@ -1,0 +1,155 @@
+id,field,old value,new value,reason
+RS-071-001,replaced_by (fact),,"Diesel traction, 1967-1969 (operator)",added: operator page states it
+RS-071-001,replaced_by,,"Diesel traction, 1967-1969 (operator)",operator page states it
+RS-071-001,summary,"This large 2-12-4 tank engine class of 20 hauled heavy freight and coal trains for the Bulgarian State Railways. Twelve two-cylinder engines came from Cegielski in 1931 and eight three-cylinder engines from Berlin in 1943, and all were withdrawn in 1975.","This 2-12-4 tank engine class of 20 hauled heavy freight and coal trains for the Bulgarian State Railways, with twelve two-cylinder engines from Cegielski in 1931 and eight three-cylinder engines from Berlin in 1943. The operator says diesels replaced them between 1967 and 1969, while two magazines date the withdrawal of the class to 1975.",mentions the source disagreement
+RS-071-002,summary,"The class 01 was a Bulgarian standard 2-8-2 of which 23 were built from 1930 to 1935 by five makers. A preserved example, 01.22, is listed at 22,400 mm long and 169.5 tonnes in working order, with a top speed of 90 km/h.","The class 01 was a Bulgarian standard 2-8-2 of which 23 were built from 1930 to 1935 by five makers. Engine 01.22 is listed at 22,400 mm long and 169.5 tonnes in working order, with a top speed of 90 km/h, and the operator still advertises 01.23 for excursions.","""preserved example"" was not a stated fact for 01.22"
+RS-071-002,survivors_today (value),"01.23, first restored in 1988 and advertised by the operator for excursions (checked 2026-12-25); others not checked","01.23, first restored in 1988, in excursion use for the operator (checked 2026-12-25); others not checked","quote now supports excursion use, seen on page"
+RS-071-002,survivors_today,"01.23, first restored in 1988 and advertised by the operator for excursions (checked 2026-12-25); others not checked","01.23, first restored in 1988, in excursion use for the operator (checked 2026-12-25); others not checked",match fact
+RS-071-005,name (exact_quote),Тт 1-5-1,601.76–620.76,quote now shows the numbers
+RS-071-005,maker (fact),,"Chrzanow (No. 609.76, 1949)",added: operator source
+RS-071-005,survivors_today (fact),,"609.76, restored in 2004, runs special and tourist trips for the operator (checked 2026-12-25)","added: operator source, newer than Wikipedia"
+RS-071-005,survivors_today,"As of 2010, 609.76 was operational on tourist trains; other preserved engines were not running (stored copy of page dated 2026-09-04)","609.76, restored in 2004, runs special and tourist trips for the operator (checked 2026-12-25)",operator page is newer than the 2010 statement
+RS-071-005,track_gauge (fact),,"760 mm (the Septemvri-Dobrinishte line, on which 609.76 runs)",added: gauge of the line 609.76 works
+RS-071-005,track_gauge,,"760 mm (the Septemvri-Dobrinishte line, on which 609.76 runs)",gauge of the line 609.76 works
+RS-071-005,summary,Twenty of these narrow-gauge 2-10-2 tank engines were built for the Bulgarian State Railways by BMAG and Chrzanow between 1940 and 1949. No. 609.76 was working tourist trains as of 2010.,"Twenty of these narrow-gauge 2-10-2 tank engines were built for the Bulgarian State Railways by BMAG and Chrzanow between 1940 and 1949. No. 609.76, made at Chrzanow in 1949 and restored in 2004, still runs tourist trips for the operator.",updated from operator page
+RS-071-006,first_built (fact),,1868 for the 0-6-0 in the Ruse museum,added: independent support for 1868 against the operator page
+RS-071-006,what_it_pulled (fact),,Mixed traffic,added: stated on page
+RS-071-006,what_it_pulled,,Mixed traffic,stated on page
+RS-071-006,retired (value),1914 (one withdrawn earlier),1914 (No. 12 had been dismantled for spares in 1873),"one engine was dismantled in 1873, not withdrawn"
+RS-071-006,retired,1914 (one withdrawn earlier),1914 (No. 12 had been dismantled for spares in 1873),match page
+RS-071-006,retired (fact),,No. 12 dismantled 1873,added: supports the row value
+RS-071-006,tags,preserved,mixed-traffic;preserved,page says mixed-traffic
+RS-071-006,summary,"Ten British-built 0-6-0 tender engines were ordered for the railway linking Ruse and Varna and were built in 1868 and 1869. They were withdrawn in 1914, and No. 148 is preserved in Ruse.","Ten British-built 0-6-0 mixed-traffic tender engines were ordered for the railway linking Ruse and Varna and were built in 1868 and 1869. The last were withdrawn in 1914, and No. 148 is kept in the Ruse museum; the operator dates it to 1848, which conflicts with the 1868 given by a heritage body.",one engine went in 1873; date conflict now mentioned
+RS-071-007,summary,Romania built 79 of these 2-8-4 passenger engines at Resita and Malaxa under an Austrian licence. They could reach 110 km/h with heavy fast trains on a route across the Carpathians.,"Romania built 79 of these 2-8-4 passenger engines at Resita and Malaxa under an Austrian licence, with minor changes from the Austrian class 214. They could reach 110 km/h with heavy fast trains on a route across the Carpathians.",says how it differs from the Austrian class held as RS-034-030
+RS-071-008,survivors_today (fact),,131.040 listed 2000,added: supports the second number
+RS-071-008,survivors_today (fact),,"131.045 listed 2000 (called a prototype, 1941)",added: supports the third number
+RS-071-009,wheel_arrangement (value),2C1 (4-6-2),"4-6-2 (two carrying axles, three driving, one trailing)",notation is not on the page; axle count is
+RS-071-009,wheel_arrangement,2C1 (4-6-2),"4-6-2 (two carrying axles, three driving, one trailing)",match fact
+RS-071-009,tags,express;passenger;preserved,preserved,no source states express or passenger use
+RS-071-010,survivors_today (fact),,764.205 listed 2000,added: supports the second number
+RS-071-010,maker (fact),,"23 August works, Bucharest (formerly Malaxa, later FAUR)",added: second source
+RS-071-011,summary,"Resita built more than 230 of these 760 mm gauge 0-8-0 tank engines between 1951 and 1959, copying the MAVAG type 70. They hauled timber on Romanian forest railways, and some still worked tourist trains in 2022.","Resita built more than 230 of these 760 mm gauge 0-8-0 tank engines between 1951 and 1959, copying the Hungarian MAVAG type 70 for Romanian forest railways. They hauled timber, and most Romanian tourist trains on such lines were still worked by them in 2022.",says it copies a type held as RS-043-015
+RS-071-011,survivors_today (fact),,764.425 on a tourist railway in the Czech Republic (checked 2026-12-21),added: where it is
+RS-071-012,wheel_arrangement (fact),,2-10-2,added: literal quote found
+RS-071-012,wheel_arrangement,,2-10-2,literal quote found
+RS-071-012,what_it_pulled (fact),,"Mainly freight trains, some express passenger trains",added: on page
+RS-071-012,what_it_pulled,,"Mainly freight trains, some express passenger trains",on page
+RS-071-012,replaced_by (fact),,Diesel traction,added: on page
+RS-071-012,replaced_by,,Diesel traction,on page
+RS-071-012,why_replaced (fact),,Complete conversion to diesel traction,added: on page
+RS-071-012,why_replaced,,Complete conversion to diesel traction,on page
+RS-071-012,tags,standard-gauge;preserved,goods;standard-gauge;preserved,page says mainly freight
+RS-071-012,summary,"Breda and Ansaldo in Italy built ten each of this 20-strong Greek class in 1953 and 1954, rated at 2,950 hp. Technical problems led to modifications two years later, and the engines were withdrawn in the early 1970s.","Breda and Ansaldo in Italy built ten each of this 20-strong Greek 2-10-2 class in 1953 and 1954, rated at 2,950 hp and used mainly on freight. Technical problems led to modifications two years later, the engines were withdrawn in the early 1970s, and the source gives both 90 and 110 km/h as top speed.",wheel arrangement and speed conflict added
+RS-071-015,country (exact_quote),"The picture shows DK 8001 (Cail 2343/1891) with the return working on November 5, approaching Kalávryta.",THE only rack railway in Greece – Diakoftó to Kalávryta on the Peloponnese Peninsula,clearer quote for the country
+RS-071-015,track_gauge (source_link),https://en.wikipedia.org/wiki/Diakopto%E2%80%93Kalavryta_railway,https://www.railwaymagazine.co.uk/?p=1161,trade magazine in place of Wikipedia
+RS-071-015,track_gauge (source_type),Wikipedia,trade magazine,trade magazine in place of Wikipedia
+RS-071-015,track_gauge (exact_quote),750 mm (2 ft 5+1⁄2 in),"The 750mm-gauge Abt rack-equipped line opened on March 10, 1896 after four years construction",trade magazine in place of Wikipedia
+RS-071-015,maker (fact),,"Krupp (one, ΔΚ11, by Wikipedia's table)",added: table lists it
+RS-071-015,maker,Cail; later copy by SPAP Piraeus Works,Cail; one credited to Krupp by Wikipedia; later copy by SPAP Piraeus Works,row left out one listed maker
+RS-071-015,survivors_today (fact),,ΔΚ 8003 at Kalavryta (article text; its table says Diakopto),added: conflict recorded
+RS-071-015,tags,rack;tank;narrow-gauge;mountain;preserved,rack;tank;narrow-gauge;preserved,no source says mountain
+RS-071-015,summary,"Six 0-6-2 rack tank engines were built for the 750 mm gauge Diakopto-Kalavryta line on a basic design by Cail of 1891, the last at Piraeus in 1954. Three Cail engines are preserved, at Kalavryta, Diakopto and Athens.","Six 0-6-2 rack tank engines were built for the 750 mm gauge Diakopto-Kalavryta line on a basic design by Cail of 1891, the last at Piraeus in 1954. Three Cail engines are preserved, at Kalavryta, Diakopto and Athens, though the source is not consistent about which engine stands at Kalavryta.",source conflict mentioned
+RS-071-016,country (source_link),https://en.wikipedia.org/wiki/Pelion_railway,https://dimosvolos.gr/en/node/210,clearer quote
+RS-071-016,country (source_type),Wikipedia,municipality,clearer quote
+RS-071-016,country (exact_quote),OSE reopened the section from Ano Lechonia to Mileai as a heritage railway,"Its line, 60 cm wide, is the narrowest railway line in Greece and one of the narrowest in the world.",clearer quote
+RS-071-016,top_speed (fact),service: 20 km/h (train),,"speed of the present tourist line, which changed to diesel traction in 1999, not of these engines"
+RS-071-016,top_speed,service: 20 km/h (train),,not a speed of these engines
+RS-071-016,maker (fact),,Belgian engines,added: supports Belgium
+RS-071-016,summary,Three of these Belgian 2-6-0 tank engines were built by Haine St. Pierre in 1912 for the 600 mm gauge Pelion railway. Trains on the line run at up to 20 km/h.,Three of these Belgian 2-6-0 tank engines were built by Haine St. Pierre in 1912 for the 600 mm gauge Pelion railway in Greece. The municipality of Volos also dates steam engines of the line to 1912.,speed removed
+RS-071-023,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IVa5,https://de.wikipedia.org/wiki/BHStB_IVa5,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-024,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IIIb5,https://de.wikipedia.org/wiki/BHStB_IIIb5,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-025,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IIa4,https://de.wikipedia.org/wiki/BHStB_IIa4,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-026,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IIIa4,https://de.wikipedia.org/wiki/BHStB_IIIa4,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-027,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IIIa5,https://de.wikipedia.org/wiki/BHStB_IIIa5,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-028,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IIIb4,https://de.wikipedia.org/wiki/BHStB_IIIb4,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-029,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IIIc5_701%E2%80%93721,https://de.wikipedia.org/wiki/BHStB_IIIc5_701%E2%80%93721,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-030,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_IIIc5_751%E2%80%93752,https://de.wikipedia.org/wiki/BHStB_IIIc5_751%E2%80%93752,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-031,source_link,https://austria-forum.org/af/AustriaWiki/BHStB_Vb6,https://de.wikipedia.org/wiki/BHStB_Vb6,Austria-Forum is a copy of Wikipedia; original article opened instead
+RS-071-017,top_speed,,"80 km/h (maximum, museum manuscript)",the museum manuscript gives another figure; both kept
+RS-071-017,top_speed.value,85 km/h (permitted maximum),"85 km/h (maximum, museum article)",source labels it only maximum speed
+RS-071-017,top_speed,85 km/h (permitted maximum),"85 km/h (maximum, museum article); 80 km/h (maximum, museum manuscript)",sources disagree
+RS-071-017,track_gauge,,1435 mm,added from an opened page
+RS-071-017,track_gauge,,1435 mm,museum table
+RS-071-017,survivors_today,,06-018 working museum trains at Ljubljana (list as of 2026-12-14),added from an opened page
+RS-071-017,survivors_today.value,"06 013, 06 016 and 06 018 (pages checked 2026-12-25; manuscript undated)","06 013, 06 016 and 06 018 (undated museum manuscript, page copy of 2026-12-14)",stored copy date
+RS-071-017,survivors_today,"06 013, 06 016 and 06 018 (pages checked 2026-12-25; manuscript undated); 06-016 at the Slovenian Railway Museum, Ljubljana (list as of 2026-12-14)","06 013, 06 016 and 06 018 (undated museum manuscript, page copy of 2026-12-14); 06-016 at the Slovenian Railway Museum, Ljubljana, and 06-018 working museum trains (list as of 2026-12-14)",added and dated
+RS-071-017,summary,"Borsig delivered these 2-8-2 passenger engines to the Yugoslav state railways from 1930, and they worked mainly in hilly Slovenia until 1975. The museum's own texts disagree on whether 30 or 40 were built, and three engines are listed as preserved.","Borsig delivered these 2-8-2 passenger engines to the Yugoslav state railways from 1930, and they worked mainly in hilly Slovenia until 1975. The museum's own texts disagree on whether 30 or 40 were built and on a top speed of 80 or 85 km/h, and three engines are listed as preserved.",speed conflict
+RS-071-018,tags,standard-gauge,,no gauge source for this class
+RS-071-018,survivors_today.value,none preserved (manuscript undated; page checked 2026-12-25),"none preserved (undated museum manuscript, page copy of 2026-12-14)",stored copy date
+RS-071-018,survivors_today,none preserved (manuscript undated; page checked 2026-12-25),"none preserved (undated museum manuscript, page copy of 2026-12-14)",stored copy date
+RS-071-019,tags,standard-gauge,,no gauge source for this class
+RS-071-019,survivors_today.value,none preserved (manuscript undated; page checked 2026-12-25),"none preserved (undated museum manuscript, page copy of 2026-12-14)",stored copy date
+RS-071-019,survivors_today,none preserved (manuscript undated; page checked 2026-12-25),"none preserved (undated museum manuscript, page copy of 2026-12-14)",stored copy date
+RS-071-020,country,,Serbia,added from an opened page
+RS-071-020,survivors_today.value,"one on display as a monument in Trebnje, Slovenia (page as of 2026-12-21); others not checked","one on display as a monument in Trebnje, Slovenia (page as of 2026-12-21); others not checked",name the engine
+RS-071-020,summary,"The class 20 was a 2-6-0 with a separate bogie tender, first numbered in Serbia's 6000 series and built by several German makers from 1912 to 1922. In all 243 were built, and one stands as a monument at Trebnje in Slovenia.","The class 20 was a 2-6-0 with a separate bogie tender, used by the Serbian and later the Yugoslav railways and built by several German makers from 1912 to 1922. In all 243 were built for several railways, and one stands as a monument at Trebnje in Slovenia.","""first numbered in Serbia's 6000 series"" not supported: Wikipedia gives SDŽ 601-623 and SHS 6001-6200"
+RS-071-021,summary,"After taking over American wartime 0-6-0 tank engines, Yugoslav Railways had about 90 more built at the Đuro Đaković works in Slavonski Brod for shunting. Sources differ on whether building began in 1952 or 1956, and many of the class survive.","Besides its ex-American 0-6-0 tank engines of this type, Yugoslav Railways had 90 built at the Đuro Đaković works in Slavonski Brod, mainly for shunting. Sources differ on whether building began in 1952 or 1956, and at least 70 of the whole class are preserved or derelict.",keep to the facts
+RS-071-023,maker,"Krauss, Linz (including 83-106) [izgrađena je 1916. u Linzu (Austrija), u tvornici „Krauss”.] ; MÁVAG, Budapest [MÁVAG/Budapest]","Krauss, Linz [Krauss & Comp. in Linz an der Donau] ; Krauss, Linz (including 83-106) [izgrađena je 1916. u Linzu (Austrija), u tvornici „Krauss”.] ; MÁVAG, Budapest [die seit 1922 auf MÁVAG umbenannte Budapester Lokomotivfabrik]",infobox cell not visible; text quotes used
+RS-071-023,track_gauge,760 mm [760 mm (Bosnische Spur)],760 mm [Parne lokomotive serije 83 za uskotračnu prugu kolosijeka širine 760 mm],better source
+RS-071-023,top_speed,35 km/h (maximum) [35 km/h],35 km/h (maximum) [Brzina im je bila samo 35 km/h.],better source
+RS-071-023,capacity,"water 7,0 m³ [7,0 m³] ; fuel 3,0 m³ (about 2,4 t) [3,0 m³ (ca. 2,4 t)]",water 7 m³; coal 3 t (tender T3) [Imaju mali tender T3 zapremine 3 t ugljena i 7 m³ vode.],better source
+RS-071-023,capacity,"water 7,0 m³; fuel 3,0 m³ (about 2,4 t)",water 7 m³; coal 3 t (tender T3),museum article replaces infobox figures
+RS-071-023,power,ca. 450–500 PSi indicated (compound version) [ca. 450–500 PSi],"350 PSi compound, 400 PSi superheated (cautious rating) [mit 350 PSi für die Verbund- und mit 400 PSi für die Heißdampf-Variante angenommen.] ; ca. 500 and 550 PSi (implied by the JDŽ load tables) [Laut den Belastungstafeln der JDŽ traute man ihnen aber durchaus Leistungen im Bereich von ca. 500 bzw. 550 PSi zu.]",infobox range could not be confirmed; article text gives these figures
+RS-071-023,power,ca. 450–500 PSi indicated (compound version),"350 PSi compound, 400 PSi superheated (indicated, cautious rating); ca. 500 and 550 PSi (implied by the JDŽ load tables)",as above
+RS-071-023,wheel_arrangement.value,"D1' n2v compound (0-8-2), first 29",D1' n2v compound (0-8-2),the 29/156 split is not stated in the text
+RS-071-023,wheel_arrangement.value,"D1' h2 superheated (0-8-2), later 156",D1' h2 superheated (0-8-2),the 29/156 split is not stated in the text
+RS-071-023,wheel_arrangement,"D1' n2v compound (0-8-2), first 29; D1' h2 superheated (0-8-2), later 156",D1' n2v compound and D1' h2 superheated (0-8-2),as above
+RS-071-023,summary,"The IVa5, later Yugoslav class 83, was a 760 mm gauge 0-8-2 first built for the Bosnian railways in 1903 and used as an all-purpose engine. Four makers built 185 of them, first as compounds and then superheated, and 21 still existed in 2023.","The IVa5, later Yugoslav class 83, was a 760 mm gauge 0-8-2 first built for the Bosnian railways in 1903 and used as an all-purpose engine. Four makers built 185 of them in compound and superheated versions, sources give 1949 or 1950 as the end of building, and 21 still existed in 2023.",end-of-building conflict added
+RS-071-024,maker,"Krauss, Linz (15); MÁVAG, Budapest (8) [stammten 15 Maschinen aus dem Werk Linz von Krauss-Maffei und die anderen 8 von der Budapester Maschinenfabrik]","Krauss, Linz (15) [15 Maschinen aus dem Werk Linz] ; MÁVAG, Budapest (8) [die anderen 8 von der Budapester Maschinenfabrik]","old quote not literal (page says Krauss, not Krauss-Maffei)"
+RS-071-024,first_built,1907 [1907–1913],1907 [beschafft von 1907 bis 1913 durch die Bosnisch-Herzegowinischen Staatsbahnen (BHStB)],text quote instead of infobox
+RS-071-024,last_built,1913 [1907–1913],1913 [beschafft von 1907 bis 1913 durch die Bosnisch-Herzegowinischen Staatsbahnen (BHStB)],text quote instead of infobox
+RS-071-024,track_gauge,760 mm [760 mm (Bosnische Spur)],"760 mm [760 mm gauge express train locomotive of BHOV IIIa5, also built by MÁV Machine Factory as type 100.]",better source
+RS-071-024,top_speed,60 km/h maximum (50 km/h according to JDŽ) [60 km/h (50 km/h lt. JDŽ)],60 km/h (design maximum) [für eine Höchstgeschwindigkeit von 60 km/h geeignet] ; 50 km/h (JDŽ limit) [(50 km/h lt. JDŽ)],text quotes
+RS-071-024,top_speed,60 km/h maximum (50 km/h according to JDŽ),60 km/h (design maximum); 50 km/h (JDŽ limit),wording
+RS-071-024,survivors_today,"three: 73-002 Požega, 73-018 Jablanica, 73-019 Club 760 (page checked 2026-12-25) [Insgesamt blieben drei Lokomotiven erhalten]","three (stored page copy of 2025-04-09) [Insgesamt blieben drei Lokomotiven erhalten] ; 73-019, on loan from Club 760, runs on the Pinzgauerbahn, Austria (undated magazine article) [obtained on extended loan from Club 760 at Frojach]",quote did not cover the numbers and places; magazine added for 73-019
+RS-071-024,survivors_today,"three: 73-002 Požega, 73-018 Jablanica, 73-019 Club 760 (page checked 2026-12-25)","three (stored page copy of 2025-04-09); 73-019, on loan from Club 760, runs on the Pinzgauerbahn, Austria (undated magazine article)",as above
+RS-071-025,kind,,steam (compound),added from an opened page
+RS-071-025,first_built,1894 [1894–1896],1894 [Zur Verbesserung der Wirtschaftlichkeit entschlossen sich die kkBB und die BHStB ab 1894],text quote
+RS-071-025,last_built,1896 [1894–1896],1896 [1895 und 1896 lieferte Krauss in Linz sieben Schnellzuglokomotiven an die BHStB],text quote
+RS-071-025,number_built,,"7 for the BHStB, plus one for the kkBB",added from an opened page
+RS-071-025,wheel_arrangement,"1'B1' n2v (2-4-2, compound) [1'B1' n2v]",1'B1' (2-4-2) [Die Lokomotiven hatten dieselbe Achsfolge 1'B1' wie der],text quote
+RS-071-025,wheel_arrangement,"1'B1' n2v (2-4-2, compound)",1'B1' (2-4-2),text quote
+RS-071-025,power,ca. 250–270 PSi indicated [ca. 250–270 PSi],ca. 170 PS (cautious rating) [Die Leistung der Lokomotive wurde eher konservativ mit ca. 170 PS angenommen.] ; 280 to 290 PS (calculated peak) [Daraus ergibt sich eine Spitzenleistung von 280 bis 290 PS],infobox figure not confirmed; text differs
+RS-071-025,power,ca. 250–270 PSi indicated,ca. 170 PS (cautious rating); 280 to 290 PS (calculated peak),as above
+RS-071-025,top_speed,,65 km/h (maximum) [Mit ihrer Höchstgeschwindigkeit von maximal 65 km/h] ; service: 50 km/h (permitted) [Im Betrieb wurden zwar nur 50 km/h zugelassen],text states both clearly
+RS-071-025,top_speed,,65 km/h (maximum); service: 50 km/h (permitted),as above
+RS-071-025,retired,1961 (last of class) [1961],"1961 (last known use, on a pioneer railway in Ljubljana) [auf einer Pioniereisenbahn in Ljubljana noch bis 1961 im Einsatz]",text quote
+RS-071-025,retired,1961 (last of class),"1961 (last known use, on a pioneer railway in Ljubljana)",as above
+RS-071-026,maker,"Krauss, Munich (first engine) and Krauss, Linz [Krauss & Comp. in Linz lieferte von 1887 bis 1896 weitere 33 etwas verbesserte Lokomotiven]","Krauss, Linz (33 engines, 1887-96) [Krauss & Comp. in Linz lieferte von 1887 bis 1896 weitere 33 etwas verbesserte Lokomotiven]",maker of the 1885 prototype not stated on the page
+RS-071-026,maker,"Krauss, Munich (first engine) and Krauss, Linz","Krauss, Linz (33 engines, 1887-96)",as above
+RS-071-026,first_built,1885 [1885–1896],1885 [Der im Oktober 1885 gelieferte Prototyp],text quote
+RS-071-026,last_built,1896 [1885–1896],1896 [Krauss & Comp. in Linz lieferte von 1887 bis 1896 weitere 33 etwas verbesserte Lokomotiven],text quote
+RS-071-026,number_built,34 (whole class) [34],34 (prototype and 33 more) [Krauss & Comp. in Linz lieferte von 1887 bis 1896 weitere 33 etwas verbesserte Lokomotiven],text quote
+RS-071-026,number_built,34 (whole class),34 (prototype and 33 more),as above
+RS-071-026,track_gauge,760 mm [760 mm (Bosnische Spur)],760 mm [Schmalspurbahnen mit 760 mm Spurweite],text quote
+RS-071-026,power,ca. 250–270 PSi indicated [ca. 250–270 PSi],200 PS (rating) [Die Leistung der Lokomotive wurde mit 200 PS angenommen.] ; up to 300 PS (calculated peak) [Daraus ergibt sich eine tatsächliche Spitzenleistung von bis zu 300 PS.],infobox figure not confirmed; text differs
+RS-071-026,power,ca. 250–270 PSi indicated,200 PS (rating); up to 300 PS (calculated peak),as above
+RS-071-026,top_speed,50 km/h maximum (40 km/h permitted) [50 km/h],50 km/h (maximum) [Höchstgeschwindigkeit von 50 km/h bei völliger Laufruhe möglich] ; service: 40 km/h (permitted) [Zulässig: 40 km/h],text quotes
+RS-071-026,top_speed,50 km/h maximum (40 km/h permitted),50 km/h (maximum); service: 40 km/h (permitted),as above
+RS-071-026,summary,"The IIIa4 was a 760 mm gauge 0-6-2 with Klose steering gear and a supporting tender; Krauss built 34 from 1885 to 1896. For years it carried most of the Brod–Sarajevo traffic, and the last ran in 1967.","The IIIa4 was a 760 mm gauge engine with Klose steering gear and a supporting tender; after a prototype of 1885, Krauss of Linz built 33 more from 1887 to 1896. For many years it carried most of the Brod–Sarajevo traffic, and it stayed in use until 1967.",prototype maker not stated
+RS-071-027,maker,"Krauss, Linz; Weitzer, Arad [18 Lokomotiven von der Lokomotivfabrik Krauss & Comp. Linz in Linz und 27 von der Maschinenfabrik Weitzer] ; MÁVAG, Budapest (last ones) [Letztlich wurden sie 1904 von der Budapester Maschinenfabrik (MÁVAG) fertiggestellt.]","Krauss, Linz (18 of the first series); Weitzer, Arad (27) [18 Lokomotiven von der Lokomotivfabrik Krauss in Linz und 27 von der Maschinenfabrik Weitzer in Arad] ; MÁVAG, Budapest (last four) [Letztlich wurden sie 1904 von der Budapester Maschinenfabrik (MÁVAG) fertiggestellt.]",old quote not literal
+RS-071-027,maker,"Krauss, Linz; Weitzer, Arad; MÁVAG, Budapest (last ones)","Krauss, Linz; Weitzer, Arad; MÁVAG, Budapest (last four)",journal and article agree
+RS-071-027,number_built,45 (first series) [Deshalb wurde 1900 und 1901 eine erste große Serie von 45 Loks beschafft] ; 11 (second series) [11],"45 (first series) [Deshalb wurde 1900 und 1901 eine erste große Serie von 45 Loks beschafft] ; 11 (second series: 7 by Krauss, 4 completed by MÁVAG) [7 davon wurden 1901 und 1902 von Krauss ausgeliefert] ; 11 (second series: 7 by Krauss, 4 completed by MÁVAG) [die Bestellung wurde auf 4 Stück gekürzt]",text quotes for the eleven
+RS-071-027,number_built,45 (first series); 11 (second series),"45 (first series); 11 (second series: 7 by Krauss, 4 completed by MÁVAG)",as above
+RS-071-027,kind,"steam [built the last four, heavier versions of the Hungarian class IIIa3 steam locomotives]","steam [built the last four, heavier versions of the Hungarian class IIIa3 steam locomotives] ; steam (compound, supporting tender) [Die Reihe IIIa5 war eine Stütztender-Verbundlokomotive mit drei Kuppelachsen und Klose-Lenkwerk in Bosnischer Spurweite.]",compound and coupled axles sourced
+RS-071-027,track_gauge,760 mm [760 mm (Bosnische Spur)],760 mm [in Budapest for the 760 mm gauge Bosnian network],better source
+RS-071-028,replaced_by,,class IIIc5,added from an opened page
+RS-071-028,replaced_by,,class IIIc5,page names it as successor
+RS-071-029,first_built,1894 [1894–1919],1894 [Als Nachfolgerin der Reihe IIIb4 wurde von 1894 bis 1919 die Baureihe IIIc5],text quote
+RS-071-029,last_built,1919 [1894–1919],1919 [Als Nachfolgerin der Reihe IIIb4 wurde von 1894 bis 1919 die Baureihe IIIc5],text quote
+RS-071-029,number_built,38 (whole class) [38],38 (whole class) [Sie ist mit 38 Exemplaren eine der in größter Stückzahl gebauten Zahnradlokomotiven der Welt.],text quote
+RS-071-029,power,ca. 300–350 PSi indicated [ca. 300–350 PSi (≙ 221–257 kW)],more than 300 PS [entwickelten dabei eine Leistung von mehr als 300 PS.],infobox range not confirmed; text figure used
+RS-071-029,power,ca. 300–350 PSi indicated,more than 300 PS,as above
+RS-071-029,summary,"The IIIc5, later Yugoslav class 97, was a 760 mm gauge Abt rack engine from the Floridsdorf works, with 38 built from 1894 to 1919. It handled most traffic on Bosnia's two rack lines until they closed or were rebuilt in 1966 and 1975, and four are listed as preserved.","The IIIc5, later Yugoslav class 97, was a 760 mm gauge rack engine from the Floridsdorf works, with 38 built from 1894 to 1919. It handled most traffic on Bosnia's two rack lines until one was regauged in 1966 and the other closed in 1975, and several are preserved.",wording; count of survivors pending
+RS-071-031,power,ca. 400–450 PSi indicated [ca. 400–450 PSi (≙ 294–331 kW)],ca. 350 PSi indicated (reached in trials) [ca. 350 PSi],infobox figure not confirmed; text differs
+RS-071-031,power,ca. 400–450 PSi indicated,ca. 350 PSi indicated (reached in trials),as above
+RS-071-031,top_speed,30 km/h (maximum) [30 km/h],30 km/h (maximum) [verhältnismäßig geringe Höchstgeschwindigkeit von nur 30 km/h],text quote
+RS-071-031,retired,between 1933 and 1938 [zw. 1933 und 1938],between 1933 and 1938 [1933 wurde sie zwar noch als 191-001 von den Jugoslawischen Staatsbahnen JDŽ übernommen] ; between 1933 and 1938 [bereits 1938 war sie nicht mehr in den Belastungstabellen zum Buchfahrplan enthalten.],text quotes
+RS-071-031,summary,"Krauss of Linz built this single 760 mm gauge ten-coupled engine in 1893 to test working the Ivan pass without a rack. No really suitable use was found for it, and it was withdrawn between 1933 and 1938.","Krauss of Linz built this single 760 mm gauge ten-coupled engine in 1893 as an alternative to rack working on the Ivan pass. No really suitable use was found for it, and it went out of use between 1933 and 1938.",wording
+RS-071-023,survivors_today,21 in 2023 (page copy of 2026-11-28),21 in 2023 (stored page copy of 2025-04-09),date of the page copy read
+RS-071-025,survivors_today,none (page checked 2026-12-25),none (stored page copy of 2025-04-09),date of the page copy read
+RS-071-026,survivors_today,none (page checked 2026-12-25),none (stored page copy of 2025-04-09),date of the page copy read
+RS-071-027,survivors_today,none (page copy of 2026-11-16),none (stored page copy of 2025-04-09),date of the page copy read
+RS-071-028,survivors_today,none (page checked 2026-12-25),none (stored page copy of 2025-04-09),date of the page copy read
+RS-071-029,survivors_today,"97-019 at Lokwelt Freilassing, Germany (page checked 2026-12-25); 97-028 at the railway museum, Ljubljana; 97-029 with Club 760, Frojach, Austria; 97-036 at Travnik, Bosnia","97-019 at Lokwelt Freilassing, Germany (stored page copy of 2025-04-09); 97-028 at the railway museum, Ljubljana; 97-029 with Club 760, Frojach, Austria; 97-036 at Travnik, Bosnia",date of the page copy read
+RS-071-031,kind.exact_quote,E1’ n2st,war eine Stütztenderlokomotive mit fünf Kuppelachsen und Klose-Lenkwerk,infobox cell not visible
