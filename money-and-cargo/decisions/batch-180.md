@@ -29,3 +29,6 @@
 ## Gaps
 - 2017-18 earnings by class and cargo, and 2021-22 and 2023-24 by class, are left as leads.
 - The 2025-26 survey gives 6905 million passengers for 2023-24, not the provisional 6730 in ACCT-169-012.
+
+## After the check
+- 77 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
