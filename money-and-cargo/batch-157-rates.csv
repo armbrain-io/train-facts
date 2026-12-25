@@ -1,0 +1,3 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-157-001,China,Peking syndicate line,1904,goods,Taokow,Pa Shan,,4.5,cents (as printed),ton mile,,Goods paid 4½ cents a ton mile soon after the line opened at the start of 1904. The book calls the rates 'merely nominal' and says final rates were still to be set. The kind of ton is not stated.
+RATE-157-002,China,all the lines,,freight,,,,5,cents (Mexican),ton mile,average,"Average freight charge over all the lines in China, in round numbers. The next page treats 5 cents (Mexican) as a little over 1d. English or 2½ cents American money. No date is printed; the book came out in 1905."
