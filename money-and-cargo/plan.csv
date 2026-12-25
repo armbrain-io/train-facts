@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",190
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",210
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -189,3 +189,23 @@ batch,country_or_region,from_year,to_year,scope,run_order
 188,Netherlands and Belgium,1870,1912,guidebook fares and prices,187
 189,Tasmania and New South Wales,1884,1896,more parliament paper pages,188
 190,China,1895,1912,unused travel and engineering books,189
+191,New Zealand,1920,1959,"thin decades: railway statements, pay and fares from official yearbooks",190
+192,Japan,1906,1920,"thin decade after nationalisation: traffic, fares, pay and prices",191
+193,Germany,1870,1895,"thin decades: statistical yearbook traffic, rates, pay and prices",192
+194,Argentina,1900,1950,thin decades: railway statistics and pay,193
+195,Canada,2010,2026,"thin decades: fares, freight revenue by commodity and company accounts",194
+196,China,1955,1985,"thin decades: traffic, fares, rates and pay",195
+197,Austria,1870,1913,thin decades: statistical handbooks,196
+198,Brazil,1855,1890,"thin decades: early railway reports, rates and pay",197
+199,South Africa,1880,1919,thin decades: colonial railway returns,198
+200,Spain,1865,1935,thin decades: statistics yearbooks,199
+201,Italy,1900,1914,thin decade: statistics yearbooks,200
+202,Netherlands,1900,1950,thin decades: statistics yearbooks and journals,201
+203,Egypt,1870,1925,thin decades: official yearbooks and handbooks,202
+204,New Zealand,1970,2010,thin decades: annual reports and official statistics,203
+205,Australia,2000,2025,thin decades: transport bureau reports and fares,204
+206,Worldwide,1850,1960,"unusual cargo rates: ice, milk, fish, bees, circus, coffins, bullion",205
+207,"Poland, Hungary and Czechoslovakia",1920,1989,thin decades: national statistical yearbooks,206
+208,Portugal,1856,1990,thin decades: national statistical yearbooks,207
+209,United States,1861,1940,missing pay by job from labor bureau and company reports,208
+210,Older batches,1830,2026,recheck of records from an early batch against its sources,209
