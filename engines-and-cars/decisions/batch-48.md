@@ -95,3 +95,101 @@
 - RS-048-027: Checker: the Jiayang Coal Railway page also names the RJ type; no source outside Wikipedia was found.
 - RS-048-027: searched, none found: all views
 - RS-048-027 (pictures): No picture of this type found on Commons under the names searched.
+
+## Checking (2026-12-25 01:10 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-48-check.csv. No record was removed.
+- RS-048-005, 026 and 027 have no picture. 013 and 014 have only DO NOT USE pictures.
+- RS-048-003: the only good picture is a replica with six coupled wheels; the sources give four.
+- RS-048-026 (XH) and 027 (RJ) rest on one Wikipedia list row each.
+- RS-048-001 and 002 share one small 1876 engraving that shows both engines.
+
+## Calls and gaps by record
+
+- RS-048-001: The 1876 newspaper is scanned text with reading errors; quotes keep them ("wetghtd thirty ewt." = weighed thirty cwt).
+- RS-048-001: The newspaper prints the gauge as 2ft. 'Urn.', a scan error for 6in.; the gauge is taken from Wikipedia.
+- RS-048-002: Quotes keep the newspaper's scanning errors ("fiansomes and Kapier" = Ransomes and Rapier).
+- RS-048-002: A later engine, Viceroy (总督号), is named on Wikipedia with no details, so it is not counted here.
+- RS-048-002: The scan also gives outside cylinders of 8in. diameter with 10in. stroke (read as 'Sin.' and 'lOin.').
+- RS-048-003: Dates differ: winter 1880/81 (Bristol archive) and 1882 (Wikipedia infobox); the archive date is kept.
+- RS-048-003: Wikipedia's text describes three pairs of driving wheels; the archive says six wheels, four coupled, which is used.
+- RS-048-003: The archive also says boiler and cylinders (8 x 15½ in) came from portable winding engines, scrap chilled-iron wheels were by Whitney & Son of Philadelphia, and brass dragons were added to the side tanks.
+- RS-048-003: What happened to the engine is disputed, so no retirement or survivor entry; a replica stands at Tangshan works.
+- RS-048-004: Number: the journal says three, the Wikipedia list says 4 (cell '4'); both given.
+- RS-048-004: The year 1908 is only a Wikipedia list cell (row ML1, 0-6-6-0, North British).
+- RS-048-004: The journal gives 18 in as the low-pressure and 28¾ in as the high-pressure cylinder, which looks swapped; not used.
+- RS-048-004: The journal does not say whether tons are long tons, so no metric conversion.
+- RS-048-004: Scientific American confirms the mountain engines were mostly Mallet compounds by North British.
+- RS-048-005: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-005: The page says 'This class retired 1990', a sentence repeated on other class pages with no source; left out.
+- RS-048-005: Later rebuilt engines weighed 78.56 t.
+- RS-048-005: Page says they first ran only on the main line and from 1912 also on the Anfeng Line.
+- RS-048-005: searched, none found: all views
+- RS-048-005 (pictures): No picture of this type found on Commons under the names searched.
+- RS-048-006: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-006: The Wikipedia list of Chinese locomotives gives 2,083 instead of 2,095.
+- RS-048-006: The page also gives a 14.00 t fuel capacity for another tender; the 9.60 t and 24 m³ pair is used.
+- RS-048-006: The type was first built in 1918, so it is filed here although JF1 building ran from 1950 to 1960.
+- RS-048-007: The page gives tender fuel as '1 short hundredweight', which cannot be right for a tender; left out.
+- RS-048-007: Length 29 ft 8 in is not said to be with or without tender.
+- RS-048-007: No. 29 at the Yunnan Railway Museum is confirmed by the Xinhua photo report of May 2025.
+- RS-048-008: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-008: The page dates the class from 1933 but says the first twelve Pashiro were built by Hitachi in 1934; the infobox start year is kept.
+- RS-048-009: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-009: The grate fault on the page concerns the earlier Pashishi engines, so it is not listed here.
+- RS-048-010: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-010: 140 km/h is the infobox maximum; the source does not say whether it was a design or test figure.
+- RS-048-011: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-011: The page lists 146.77 t as 'loco weight', which does not fit an adhesive weight of about 65 t; weight left empty.
+- RS-048-011: The page says it was based on the smaller Mikasa class; both are counted together there and here.
+- RS-048-012: Designer disputed: the museum names Kenneth Cantlie, Wikipedia names Ying Shangcai; both kept.
+- RS-048-012: Top speed differs (100 km/h in The Paper, 120 km/h on Wikipedia); both kept.
+- RS-048-012: Withdrawal differs (1977 class, 1981 No. 7); both kept.
+- RS-048-012: Weight: maker 191.8 tons, museum 194,870 kg, Wikipedia 259.5 t; the Wikipedia total is left out.
+- RS-048-012: Wikipedia gives a tractive effort of 36,100 lb; the maker's 34,960 lb is used.
+- RS-048-012: The Paper calls the maker '沃尔冈', an odd rendering of Vulcan.
+- RS-048-012: The maker's sheet header says 4-8-2, its text 4-8-4.
+- RS-048-013: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-013: The page says 'This class retired 1990', a sentence repeated on other class pages with no source; left out.
+- RS-048-013 (pictures): No usable picture found, only DO NOT USE ones.
+- RS-048-014: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-014: They were planned for high-speed, short-distance trains; no speed figure is given.
+- RS-048-014 (pictures): No usable picture found, only DO NOT USE ones.
+- RS-048-015: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-016: Data checked against a stored copy of the Wikipedia page; no museum or maker page with figures for this class was found.
+- RS-048-016: 152 t looks like engine and tender together; kept as printed with a note.
+- RS-048-017: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-017: Tender water capacity left out: the infobox prints 40 L, which is plainly a unit error.
+- RS-048-017: The two lengths differ because the 26.1 m figure is an overall length for No. 0001; the page does not explain the 16,140 mm figure.
+- RS-048-018: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-018: The Taiyuan Railway page also prints a class total of 16, an evident misprint for 1,916; not used.
+- RS-048-018: A January 2026 Chinese news item still mentions a steam engine nearing its end at Sandaoling, without class or number; not used.
+- RS-048-018: The soot remark is from an unnamed worker, so it is under known_faults, not crew_opinion.
+- RS-048-019: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-019: The source also mentions the front half of No. 1163 in Hyogo, Japan; not counted as a complete survivor.
+- RS-048-019: 163.com article on this class could not be opened.
+- RS-048-020: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-020: Retirement date left out: the page gives both 25 April 2022 and 15 January 2024 for the end of steam at Sandaoling, and other sources say those engines were JS class.
+- RS-048-021: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-021: The infobox gives last run 1961 but retired 2002; the text says No. 232 was last reported working in 2002.
+- RS-048-022: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-022: The page's infobox puts No. 1019 at Datong, its text at Beijing; the text is quoted.
+- RS-048-023: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-023: No opened page gave length, weight, power or tractive effort; left empty.
+- RS-048-023: The same type is called C2 and ZM16-4 in the Jiayang article; treated as one record.
+- RS-048-024: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-024: Built in Poland, filed under China because the class was delivered new to China.
+- RS-048-025: Wikipedia used because no museum, maker or railway page with the figure was found; infobox cells are quoted without their labels.
+- RS-048-025: Built in Poland, filed under China because the class was built for China.
+- RS-048-026: Only a table row on Wikipedia's list was found and opened; all other fields are left empty.
+- RS-048-026: kind: the row sits in the page's steam locomotive table.
+- RS-048-026: Gauge not stated in the row, so left empty.
+- RS-048-026: Checker: two further searches found no second source for this class; the record rests on one table row.
+- RS-048-026: searched, none found: all views
+- RS-048-026 (pictures): No picture of this type found on Commons under the names searched.
+- RS-048-027: Only a table row on Wikipedia's list was found and opened; all other fields are left empty.
+- RS-048-027: kind: the row sits in the page's steam locomotive table.
+- RS-048-027: Exact gauge not stated. The Jiayang Coal Railway page says its early 600 mm line probably used RJ engines, which is too uncertain to record.
+- RS-048-027: Checker: the Jiayang Coal Railway page also names the RJ type; no source outside Wikipedia was found.
+- RS-048-027: searched, none found: all views
+- RS-048-027 (pictures): No picture of this type found on Commons under the names searched.

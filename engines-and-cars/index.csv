@@ -1541,34 +1541,66 @@ RS-048-024,XK13 class,Fablok T3A (China export); Fablok TKh49 group,48,steam,Chi
 RS-048-025,ET7 class,,48,steam,China,China Railway,1950s,0-8-0T,"1,435 mm",tank; industrial; standard-gauge; preserved,1,no,no
 RS-048-026,XH class,,48,steam,China,China Railways,1960s,0-8-0,,,0,no,no
 RS-048-027,RJ class,,48,steam,China,China Railways,1950s,0-8-0,,narrow-gauge,0,no,no
-RS-049-001,DF (Dongfeng),"东风型; Dongfeng; ND (early designation, no. 0003)",49,diesel,China,,,Co-Co,,goods; numerous; preserved,0,no,no
-RS-049-002,DF3 (Dongfeng 3),东风3型; Dongfeng 3,49,diesel,China,China Railways,1970s,Co-Co,,passenger; numerous,0,no,no
-RS-049-003,DF4 (Dongfeng 4),东风4型; Dongfeng 4; DF4A (common name for the original type),49,diesel,China,China's national railways,1960s,,,goods; passenger; numerous; preserved,0,no,no
-RS-049-004,DF4B (Dongfeng 4B),东风4B型; Dongfeng 4B; Watermelon (green livery nickname),49,diesel,China,,,C-C,,goods; passenger; numerous; preserved,0,no,no
-RS-049-005,DF4DD (Dongfeng 4DD),东风4DD型; Dongfeng 4DD,49,diesel,China,,,,,shunting,0,no,no
-RS-049-006,DFH5 (Dongfanghong 5),东方红5型; Dongfanghong 5,49,diesel,China,local railways and industrial and mining companies,1970s,,"1,435 mm",shunting; industrial; standard-gauge; numerous; preserved,0,no,no
+RS-049-001,DF (Dongfeng),"东风型; Dongfeng; ND (early designation, no. 0003)",49,diesel,China,,,Co-Co,,goods; numerous; preserved,2,no,no
+RS-049-002,DF3 (Dongfeng 3),东风3型; Dongfeng 3,49,diesel,China,China Railways,1970s,Co-Co,,passenger; numerous,2,no,no
+RS-049-003,DF4 (Dongfeng 4),东风4型; Dongfeng 4; DF4A (common name for the original type),49,diesel,China,China's national railways,1960s,,,goods; passenger; numerous; preserved,1,no,no
+RS-049-004,DF4B (Dongfeng 4B),东风4B型; Dongfeng 4B; Watermelon (green livery nickname),49,diesel,China,,,Co'Co',,goods; passenger; numerous; preserved,2,yes,no
+RS-049-005,DF4DD (Dongfeng 4DD),东风4DD型; Dongfeng 4DD,49,diesel,China,,,,,shunting; numerous,2,no,no
+RS-049-006,DFH5 (Dongfanghong 5),东方红5型; Dongfanghong 5,49,diesel,China,local railways and industrial and mining companies,1970s,,"1,435 mm",shunting; industrial; standard-gauge; numerous; preserved,2,yes,no
 RS-049-007,DFH1 (Dongfanghong 1),"东方红1型; Dongfanghong 1; 卫星型 (Weixing, prototype); China Railways NY1",49,diesel,China,,1950s,Bo-Bo (as printed; B'B' on another page),,passenger; numerous; preserved,0,no,no
-RS-049-008,BJ (Beijing type),北京型; Beijing type; BJ3000; EQJ2 (design code); China Railways BJ,49,diesel,China,China Railway; Korean State Railway (second-hand),1970s,B-B (standard passenger version),"1,435 mm",passenger; standard-gauge; numerous; preserved,0,no,no
-RS-049-009,DFH21 (Dongfanghong 21),东方红21型; Dongfanghong 21; D10H (Vietnam Railways),49,diesel,China,Kunming Railway Bureau,1970s,B-B,"1,000 mm",mixed-traffic; shunting; narrow-gauge; numerous; preserved,0,no,no
-RS-049-010,ND2,ND2型; ND3 (later shunting version),49,diesel,China,,1970s,Co-Co,,passenger; numerous; preserved,0,no,no
-RS-049-011,ND4,ND4型; Alsthom/MTE diesel for China,49,diesel,China,,1970s,Co-Co,,goods; preserved,0,no,yes
-RS-049-012,DF5 (Dongfeng 5),东风5型; Dongfeng 5,49,diesel,China,China Railways; Korean State Railway (a small number),1970s,Co'Co',,shunting; numerous,0,no,no
-RS-049-013,DFH3 (Dongfanghong 3),东方红3型; Dongfanghong 3,49,diesel,China,China Railways,1970s,B'B',,passenger; numerous; preserved,0,no,no
-RS-049-014,ND5,ND5型; GE C36-7 (China version),49,diesel,China,,,C-C,,goods; numerous,0,no,no
-RS-049-015,DF8 (Dongfeng 8),东风8型; Dongfeng 8,49,diesel,China,China Railways,1980s,Co'Co',,goods; numerous,0,no,no
-RS-049-016,DF7 (Dongfeng 7),东风7型; Dongfeng 7; 蓝皮鼠 (nickname),49,diesel,China,,,,,passenger,0,no,no
-RS-049-017,DF4D (Dongfeng 4D),Dongfeng 4D; 东风4D型; 东风4D型内燃机车; DF4DK (passenger),49,diesel,China,,1990s,Co-Co,1435 mm,passenger; goods; standard-gauge; numerous,0,no,no
-RS-049-018,DF7C (Dongfeng 7C),Dongfeng 7C; 东风7C型; DF7C型内燃机车,49,diesel,China,,,C0-C0,1435 mm,shunting; industrial; standard-gauge,0,no,no
-RS-049-019,DF7G (Dongfeng 7G),Dongfeng 7G; 东风7G型; DF7G型电传动调车内燃机车,49,diesel,China,industrial users outside the national railway (2013 order),,C0-C0,1435 mm,shunting; industrial; standard-gauge,0,no,no
-RS-049-020,DF8B (Dongfeng 8B),Dongfeng 8B; 东风8B型; DF8B型大功率货运内燃机车,49,diesel,China,China Railway main lines,1990s,Co-Co,1435 mm,goods; standard-gauge; numerous,0,no,no
-RS-049-021,DF8CJ (Dongfeng 8CJ),Dongfeng 8CJ; 东风8CJ型; DF8CJ型内燃机车,49,diesel,China,,,Co-Co,1435 mm,goods; standard-gauge,0,no,no
-RS-049-022,DF11 (Dongfeng 11),Dongfeng 11; 东风11型; 东风11型准高速客运内燃机车; Lion,49,diesel,China,China Railway,,Co-Co,1435 mm,express; passenger; standard-gauge; numerous,0,no,no
-RS-049-023,DF11G (Dongfeng 11G),Dongfeng 11G; 东风11G型; DF11G型准高速客运内燃机车,49,diesel,China,China Railway,,Co-Co per unit,1435 mm,express; passenger; standard-gauge; numerous,0,no,no
-RS-049-024,DF12 (Dongfeng 12),Dongfeng 12; 东风12型; DF12型内燃机车,49,diesel,China,,,C0-C0,1435 mm,shunting; goods; standard-gauge,0,no,no
-RS-049-025,HXN3 (JT56ACe),Hexie 3 diesel; 和谐3型; 和谐N3; HXn3; JT56ACe; EMD JT56ACe,49,diesel,China,China Railway (Ministry of Railways),,C0-C0,1435 mm,goods; standard-gauge; numerous,0,no,no
-RS-049-026,HXN3B,和谐3B型; 和谐N3B; HXN3B型调车内燃机车,49,diesel,China,"Qinghai-Tibet Railway Company (six plateau units, 2022)",,Co-Co,,shunting; standard-gauge,0,no,no
-RS-049-027,HXN5 (ES59ACi),和谐5型; 和谐N5; HXN5型; ES59ACi; GE ES59ACi; China Mainline Locomotive; CML,49,diesel,China,China Railway (Ministry of Railways),2000s,Co-Co,1435 mm,goods; standard-gauge; numerous,0,no,yes
-RS-049-028,HXN5B,和谐5B型; 和谐N5B; HXN5B型大功率交流传动调车内燃机车,49,diesel,China,China Railway,2010s,C0-C0,1435 mm,shunting; standard-gauge,0,no,no
-RS-049-029,FXN3B,Fuxing 3B; 复兴3B型; FXN3B型混合动力调车机车,49,diesel,China,an operator in Beijing outside China Railway (delivered March 2026),,,,shunting,0,no,no
-RS-049-030,FXN3C,Fuxing 3C; 复兴3C型; FXN3C型,49,diesel,China,,,Co-Co,,goods,0,no,no
-RS-049-031,FXN5C,Fuxing 5C; 复兴5C型; FXN5C型4400马力交流传动货运内燃机车,49,diesel,China,"Daqin Railway (first batch of 15, 2024)",,,,goods; numerous,0,no,no
+RS-049-008,BJ (Beijing type),北京型; Beijing type; EQJ2 (design code); China Railways BJ,49,diesel,China,China Railway; Korean State Railway (second-hand),1970s,B-B (standard passenger version),"1,435 mm",passenger; standard-gauge; numerous; preserved,2,no,no
+RS-049-009,DFH21 (Dongfanghong 21),东方红21型; Dongfanghong 21; D10H (Vietnam Railways),49,diesel,China,Kunming Railway Bureau,1970s,B-B,"1,000 mm",mixed-traffic; shunting; narrow-gauge; numerous; preserved,2,no,no
+RS-049-010,ND2,ND2型; ND3 (later shunting version),49,diesel,China,,1970s,Co-Co,,passenger; numerous; preserved,2,no,no
+RS-049-011,ND4,ND4型; Alsthom/MTE diesel for China,49,diesel,China,,1970s,Co-Co,,goods; preserved,1,no,yes
+RS-049-012,DF5 (Dongfeng 5),东风5型; Dongfeng 5,49,diesel,China,China Railways; Korean State Railway (a small number),1970s,Co'Co',,shunting; numerous,2,no,no
+RS-049-013,DFH3 (Dongfanghong 3),东方红3型; Dongfanghong 3,49,diesel,China,China Railways,1970s,B'B',,passenger; numerous; preserved,2,yes,no
+RS-049-014,ND5,ND5型; GE C36-7 (China version),49,diesel,China,,,C-C,,goods; numerous,2,no,no
+RS-049-015,DF8 (Dongfeng 8),东风8型; Dongfeng 8,49,diesel,China,China Railways,1980s,Co'Co',,goods; numerous,1,no,no
+RS-049-016,DF7 (Dongfeng 7),东风7型; Dongfeng 7; 蓝皮鼠 (nickname),49,diesel,China,,,,,passenger; shunting,2,no,no
+RS-049-017,DF4D (Dongfeng 4D),Dongfeng 4D; 东风4D型; 东风4D型内燃机车; DF4DK (passenger),49,diesel,China,,1990s,Co-Co,1435 mm,passenger; goods; standard-gauge; numerous,2,yes,no
+RS-049-018,DF7C (Dongfeng 7C),Dongfeng 7C; 东风7C型; DF7C型内燃机车,49,diesel,China,,,C0-C0,1435 mm,shunting; industrial; standard-gauge,2,no,no
+RS-049-019,DF7G (Dongfeng 7G),Dongfeng 7G; 东风7G型; DF7G型电传动调车内燃机车,49,diesel,China,"Inner Mongolia Baotou Steel Union Co. (six ordered, 2013)",,C0-C0,1435 mm,shunting; industrial; standard-gauge,2,yes,no
+RS-049-020,DF8B (Dongfeng 8B),Dongfeng 8B; 东风8B型; DF8B型大功率货运内燃机车,49,diesel,China,China Railway main lines,1990s,Co-Co,1435 mm,goods; standard-gauge; numerous,2,yes,no
+RS-049-021,DF8CJ (Dongfeng 8CJ),Dongfeng 8CJ; 东风8CJ型; DF8CJ型内燃机车,49,diesel,China,,,Co-Co,1435 mm,goods; standard-gauge,2,no,no
+RS-049-022,DF11 (Dongfeng 11),Dongfeng 11; 东风11型; 东风11型准高速客运内燃机车; Lion,49,diesel,China,China Railway,,Co-Co,1435 mm,express; passenger; standard-gauge; numerous,2,no,no
+RS-049-023,DF11G (Dongfeng 11G),Dongfeng 11G; 东风11G型; DF11G型准高速客运内燃机车,49,diesel,China,China Railway,,Co-Co per unit,1435 mm,express; passenger; standard-gauge; numerous,2,no,no
+RS-049-024,DF12 (Dongfeng 12),Dongfeng 12; 东风12型; DF12型内燃机车,49,diesel,China,,,C0-C0,1435 mm,shunting; goods; standard-gauge,2,no,no
+RS-049-025,HXN3 (JT56ACe),Hexie 3 diesel; 和谐3型; 和谐N3; HXn3; JT56ACe; EMD JT56ACe,49,diesel,China,China Railway (Ministry of Railways),,C0-C0,1435 mm,goods; standard-gauge; numerous,2,no,no
+RS-049-026,HXN3B,和谐3B型; 和谐N3B; HXN3B型调车内燃机车,49,diesel,China,"Qinghai-Tibet Railway Company (six plateau units, 2022)",,Co-Co,,shunting; standard-gauge,2,no,no
+RS-049-027,HXN5 (ES59ACi),和谐5型; 和谐N5; HXN5型; ES59ACi; GE ES59ACi; China Mainline Locomotive; CML,49,diesel,China,China Railway (Ministry of Railways),2000s,Co-Co,1435 mm,goods; standard-gauge; numerous,2,yes,yes
+RS-049-028,HXN5B,和谐5B型; 和谐N5B; HXN5B型大功率交流传动调车内燃机车,49,diesel,China,China Railway,2010s,C0-C0,1435 mm,shunting; standard-gauge,2,no,no
+RS-049-029,FXN3B,Fuxing 3B; 复兴3B型; FXN3B型混合动力调车机车,49,diesel,China,"Jinggu Railway, Beijing (one delivered, March 2026)",,,,shunting,2,yes,no
+RS-049-030,FXN3C,Fuxing 3C; 复兴3C型; FXN3C型,49,diesel,China,,,Co-Co,,goods,1,no,no
+RS-049-031,FXN5C,Fuxing 5C; 复兴5C型; FXN5C型4400马力交流传动货运内燃机车,49,diesel,China,"Daqin Railway (first batch of 15, 2024)",,,,goods; numerous,1,no,no
+RS-050-001,Bengal Nagpur Railway high-sided end-tipping coal wagon,BNR end-tipping coal wagon,50,freight car,India,Bengal Nagpur Railway,1900s,,5 ft 6 in,goods; wagon; open; mineral; broad-gauge,0,no,no
+RS-050-002,Bengal Nagpur Railway 40 ton bogie coal hopper wagon,BNR 40 ton hopper,50,freight car,India,Bengal Nagpur Railway,1920s,bogie,5 ft 6 in,goods; wagon; hopper; mineral; bogie; broad-gauge,0,no,no
+RS-050-003,Indian 22 ton standard closed steel goods wagon,22 ton standard closed steel wagon; standard covered goods wagon,50,freight car,India,Indian Railways; the model is credited to the North Western Railway of India,,,5 ft 5 in as printed,goods; wagon; covered-van; broad-gauge,0,no,no
+RS-050-004,East Indian Railway double-deck sheep van,Double-decker sheep van; EIR/PYE-97488,50,freight car,India,East Indian Railway,1920s,four-wheel,broad gauge,goods; wagon; four-wheel; preserved; broad-gauge,0,no,no
+RS-050-005,Liluah elephant cage wagon,Elephant wagon,50,freight car,India,,1920s,,,goods; wagon,0,no,no
+RS-050-006,Indian Railways BOX open wagon,BOX 'C',50,freight car,India,Indian Railways,,,,goods; wagon; open,0,no,no
+RS-050-007,Indian Railways BOXN open wagon,BOX 'N'; BOX-N,50,freight car,India,Indian Railways,,bogie (Casnub),,goods; wagon; open; mineral; bogie; numerous,0,no,yes
+RS-050-008,Indian Railways BCN covered wagon,BCN,50,freight car,India,Indian Railways,,"bogie (bogie centers 10,000 mm)",,goods; wagon; covered-van; bogie,0,no,no
+RS-050-009,Indian Railways BTPN tank wagon,BTPN; Bogie POL tank wagon,50,freight car,India,Indian Railways,,bogie (Casnub 22 NLB),,goods; wagon; tank; bogie,0,no,no
+RS-050-010,Indian Railways BOBR bottom-discharge hopper wagon,BOBR; BOB R,50,freight car,India,Indian Railways,,bogie (Casnub 22 NLB),,goods; wagon; hopper; mineral; bogie,0,no,no
+RS-050-011,Indian Railways BCNHL covered wagon,BCNHL,50,freight car,India,Indian Railways,,bogie (Casnub 22 HS),,goods; wagon; covered-van; bogie,0,no,no
+RS-050-012,Indian Railways BLC (BLCA/BLCB) low-platform container flat wagon,BLC; BLCA; BLCB,50,freight car,India,Indian Railways,,bogie (LCCF 20 (c)),,goods; wagon; flat; container; bogie,0,no,no
+RS-050-013,Indian Railways BVZI bogie brake van,BVZI,50,freight car,India,Indian Railways,,bogie (8 wheels),,goods; wagon; brake-van; bogie,0,no,no
+RS-050-014,Hindalco-Besco aluminium bottom-discharge coal wagon,BOBRNALHSM1; Hindalco aluminium freight rake,50,freight car,India,,2020s,,,goods; wagon; hopper; mineral,0,no,yes
+RS-050-015,China Railway C96 coal gondola,C96型敞车; C96型运煤专用敞车,50,freight car,China,,,,,goods; wagon; open; mineral,0,no,no
+RS-050-016,CRRC Qiqihar carbon-fibre composite heavy-duty freight car,CRRC carbon fibre freight car,50,freight car,China,,2020s,,,goods; wagon,0,no,no
+RS-050-017,5-ton imported wagons of the opening Shimbashi-Yokohama goods service,明治開業時の貨車; 5トン積貨車,50,freight car,Japan,Shimbashi-Yokohama railway,,four-wheel (2 axles),,goods; wagon; covered-van; open; four-wheel,0,no,no
+RS-050-018,"Tewa 1 (テワ1), ex Kansai Railway No. 458",テワ1; 関西鉄道458号; テワ1003形1009,50,freight car,Japan,Kansai Railway; later the government railway; Ryugasaki Railway from 1921,1900s,,,goods; wagon; covered-van; preserved,0,no,no
+RS-050-019,JGR Wamu 3500 (ワム3500形),ワム3500形; ワム32000形,50,freight car,Japan,Japanese Government Railways,1910s,four-wheel (2 axles),,goods; wagon; covered-van; four-wheel; preserved; numerous,0,no,no
+RS-050-020,JGR Waki 1 (ワキ1形),ワキ1形,50,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1930s,bogie (8 wheels),,goods; express; wagon; covered-van; bogie; numerous,0,no,no
+RS-050-021,JGR Toki 900 (トキ900形),トキ900形,50,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1940s,six-wheel (3 axles),,goods; wagon; open; mineral; six-wheel; numerous; preserved,0,no,no
+RS-050-022,JNR Yo 3500 conductor's van (ヨ3500形),ヨ3500形; ヨ5000形; 車掌車,50,freight car,Japan,Japanese National Railways,1950s,,,goods; wagon; brake-van; preserved; numerous,0,no,no
+RS-050-023,JNR Seki 3000 coal wagon (セキ3000形),セキ3000形,50,freight car,Japan,Japanese National Railways,1950s,,,goods; wagon; hopper; mineral; numerous,0,no,no
+RS-050-024,Shiki 300 210 t heavy-load wagon (シキ300形),シキ300形,50,freight car,Japan,Hitachi private wagon registered with JNR,,20 axles on multi-axle bogies,,goods; wagon; well-wagon; private-owner,0,no,no
+RS-050-025,"JNR Wamu 80000 (ワム80000形, nickname Wamu-hachi)",ワム80000形; ワムハチ,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,,,goods; wagon; covered-van; numerous; preserved,0,no,no
+RS-050-026,Shiki 700 280 t heavy-load wagon (シキ700形),シキ700形,50,freight car,Japan,,,28 axles on 4-4-3-3-axle compound bogies,narrow gauge,goods; wagon; well-wagon,0,no,no
+RS-050-027,JNR Hoki 2200 grain hopper (ホキ2200形),ホキ2200形,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,bogie (8 wheels),,goods; wagon; hopper; bogie; numerous; preserved,0,no,no
+RS-050-028,JNR Ku 5000 car-carrying wagon (ク5000形),ク5000形; 車運車,50,freight car,Japan,Japanese National Railways; later JR Freight,1960s,,,goods; wagon; numerous; preserved,0,no,no
+RS-050-029,JNR Resa 10000 high-speed refrigerator wagon (レサ10000形),レサ10000形,50,freight car,Japan,Japanese National Railways,1960s,,,goods; express; wagon; covered-van,0,no,no
+RS-050-030,JNR Koki 50000 container wagon (コキ50000形),コキ50000形,50,freight car,Japan,Japanese National Railways; later JR Freight,1970s,,,goods; wagon; flat; container; numerous,0,no,no
+RS-050-031,Taki 1000 petrol tank wagon (タキ1000形),タキ1000形,50,freight car,Japan,"private wagons of Japan Oil Transportation and Japan Oil Terminal, run in JR Freight trains",1990s,bogie (8 wheels),,goods; wagon; tank; private-owner; bogie; numerous,0,no,no
+RS-050-032,JR Freight Koki 107 container wagon (コキ107形),コキ107形,50,freight car,Japan,JR Freight,2000s,,,goods; wagon; flat; container; numerous,0,no,no

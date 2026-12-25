@@ -1,0 +1,111 @@
+id,field,old value,new value,reason
+RS-049-002,retired (exact_quote),1980年代后期，东风3型内燃机车已经从中国铁路的机车序列中消失,"1980年代后期,东风3型内燃机车已经从中国铁路的机车序列中消失",page uses an ASCII comma
+RS-049-003,railroad (exact_quote),东风4,东风 4 型,literal row label has spaces
+RS-049-003,what_it_pulled (fact),,became the main freight type | 并逐渐成为我国铁路主型货运机车,"supports ""mainly freight"", which the first quote does not"
+RS-049-004,pulling_force (fact),continuous: 243 kN (passenger),,"infobox figure covers the whole DF4 family, not named as DF4B; DF4B table prints 328 kN"
+RS-049-004,pulling_force (fact),continuous: 302 kN (freight),,"infobox figure covers the whole DF4 family, not named as DF4B; DF4B table prints 328 kN"
+RS-049-004,pulling_force (fact),,328 kN (basis not stated) | 328 kN,added; read on the page
+RS-049-004,pulling_force,continuous: 243 kN (passenger); continuous: 302 kN (freight),328 kN (basis not stated),"infobox figure covers the whole DF4 family, not named as DF4B; DF4B table prints 328 kN"
+RS-049-004,wheel_arrangement (value),C-C,Co'Co',C-C is the family infobox; DF4B table prints UIC
+RS-049-004,wheel_arrangement (exact_quote),C-C,Co'Co',C-C is the family infobox; DF4B table prints UIC
+RS-049-004,wheel_arrangement,C-C,Co'Co',as DF4B table
+RS-049-004,top_speed (value),maximum: 120 km/h (passenger),maximum: 120 km/h,DF4B table prints 120 km/h with no version; literal cell text
+RS-049-004,top_speed (exact_quote),120 km/h (75 mph) (P),120 km/h,DF4B table prints 120 km/h with no version; literal cell text
+RS-049-004,top_speed (value),maximum: 100 km/h (freight),"maximum: 100 km/h (freight gearing, DF4 family figure)",freight figure is from the family infobox
+RS-049-004,top_speed,maximum: 120 km/h (passenger); maximum: 100 km/h (freight),"maximum: 120 km/h; maximum: 100 km/h (freight gearing, DF4 family figure)",labelled by source
+RS-049-004,capacity (value),"9,000 L fuel","9,000 L fuel (DF4 family figure)",family infobox figure
+RS-049-004,capacity,"9,000 L fuel","9,000 L fuel (DF4 family figure)",labelled by source
+RS-049-004,survivors_today (fact),,"no. 1029, Shenyang railway museum (page copy dated 2026-12-21) | is preserved at the Shengyang Railway Museum",added; read on the page
+RS-049-004,survivors_today (fact),,"no. 9008, China Railway Museum (page copy dated 2026-12-21) | DF4B-9008: is preserved at the China Railway Museum",added; read on the page
+RS-049-004,survivors_today,,"no. 1029, Shenyang railway museum (page copy dated 2026-12-21); no. 9008, China Railway Museum (page copy dated 2026-12-21)",supports the preserved tag
+RS-049-005,number_built (fact),,238 | DF4DD: 238,added; read on the page
+RS-049-005,number_built,,238,sourced figure found
+RS-049-005,tags,,numerous,238 built
+RS-049-005,summary,"The DF4DD is a heavy shunting diesel that Dalian developed from the DF4D, first completed in June 1999. It has a 4,000 hp engine and shunts and transfers heavy trains.","The DF4DD is a heavy shunting diesel that Dalian developed from the DF4D, first completed in June 1999, with 238 listed as built. It has a 4,000 hp engine and shunts and transfers heavy trains.",number added
+RS-049-006,number_built (fact),,more than 500 (table) | >500,second figure in the row had no fact
+RS-049-006,top_speed (fact),,maximum: 40 km/h | 40 km/h (25 mph),disagreement kept as a fact
+RS-049-006,top_speed,40 to 80 km/h (as printed; basis not explained),"maximum: 40 km/h (Wikipedia); 40 to 80 km/h (railway newspaper, basis not explained)",sources disagree
+RS-049-006,first_built (fact),,"1975 (by another page) | Between 1975 and 1993, 450 units were manufactured.",disagreement kept as a fact
+RS-049-006,first_built,"1976 (no. 0001, 27 April 1976)","1976 (no. 0001, 27 April 1976); another page says 1975",sources disagree
+RS-049-006,survivors_today (fact),,"no. 0001, China Railway Museum, Beijing (page copy dated 2026-12-21) | DFH2 0008 and DFH5 0001 are both preserved at the Beijing China Railway Museum.",added; read on the page
+RS-049-006,survivors_today,,"no. 0001, China Railway Museum, Beijing (page copy dated 2026-12-21)",supports the preserved tag
+RS-049-006,summary,"The DFH5 is a 13.7 m shunting diesel from Ziyang, whose no. 0001 was completed in April 1976. It was used widely by local railways and by industry, and no. 0001 was retired in 2002.","The DFH5 is a 13.7 m shunting diesel from Ziyang, used widely by local railways and by industry; no. 0001 was completed in April 1976 and is kept in Beijing. Sources disagree on the start of building (1975 or 1976), the number built (450 or more than 500) and the top speed (40 or 80 km/h).",disagreements added
+RS-049-007,number_built (fact),,109 (another page) | DFH1 109,second figure in the row had no fact
+RS-049-007,wheel_arrangement (fact),,"B'B' (another page) | DFH1, DFH3 B'B'",second figure in the row had no fact
+RS-049-007,length (value),"18,354 mm (between coupler centers, first version)","18,354 mm (between coupler centers, one version)",page does not say which version is which
+RS-049-007,length,"18,354 mm (between coupler centers, first version); 16,550 mm (between coupler centers, other version)","18,354 mm (between coupler centers, one version); 16,550 mm (between coupler centers, other version)",page does not say which came first
+RS-049-007,summary,"The DFH1 is a twin-engined passenger diesel from the Sifang works in Qingdao, developed from the Weixing prototype of 1959. About 106 were built by 1972, and all were out of service in 1998.","The DFH1 is a twin-engined passenger diesel from the Sifang works in Qingdao, developed from the Weixing prototype of 1959. Sources give 106 or 109 built by 1972, and all were out of service in 1998.",disagreement stated
+RS-049-008,other_names,BJ3000,,not on either cited page
+RS-049-009,length (fact),,12.000 m (another page) | 12.000 m (39 ft 4.4 in),disagreement kept as a fact
+RS-049-009,power (fact),,640 kW (860 hp) (another page) | 640 kW (860 hp),disagreement kept as a fact
+RS-049-009,length,"12,836 mm","12,836 mm; another page says 12.000 m",sources disagree
+RS-049-009,power,1100 hp,1100 hp; another page says 640 kW (860 hp),sources disagree
+RS-049-009,survivors_today (value),"one at the Yunnan Railway Museum, Kunming (delivered May 2014; checked December 2026)","no. 001 (renumbered) at the Yunnan Railway Museum, Kunming (delivered May 2014; checked December 2026)","page names the engine as 001, renumbered"
+RS-049-009,survivors_today,"one at the Yunnan Railway Museum, Kunming (delivered May 2014; checked December 2026)","no. 001 (renumbered) at the Yunnan Railway Museum, Kunming (delivered May 2014; checked December 2026)",number added
+RS-049-009,summary,"The DFH21 is a metre-gauge B-B diesel of 60 t and 1100 hp from the Sifang works, built from 1977. It worked passenger, freight and shunting trains and one is at the Yunnan Railway Museum in Kunming.","The DFH21 is a metre-gauge B-B diesel of 60 t from the Sifang works, built from 1977, which worked passenger, freight and shunting trains; one is at the Yunnan Railway Museum in Kunming. Sources disagree on its length (12,836 mm or 12.000 m) and power (1100 hp or 640 kW).",disagreements added
+RS-049-010,maker (source_link),https://zh.wikipedia.org/wiki/ND2,https://en.wikipedia.org/wiki/China_Railways_ND2,cited page lacks the name Electroputere; this one prints it
+RS-049-010,maker (exact_quote),ND2型机车由罗马尼亚克拉约瓦电力机车设备公司制造,Electroputere Romania,cited page lacks the name Electroputere; this one prints it
+RS-049-010,maker (english_translation),the ND2 was built by the Craiova electric locomotive equipment company of Romania,,cited page lacks the name Electroputere; this one prints it
+RS-049-010,maker (value),"Electroputere, Craiova, Romania","Electroputere, Romania",cited page lacks the name Electroputere; this one prints it
+RS-049-010,maker (fact),,"Craiova works, Romania | ND2型机车由罗马尼亚克拉约瓦电力机车设备公司制造",added; read on the page
+RS-049-010,weight (fact),,"118 t | 118 t (260,000 lb)",added; read on the page
+RS-049-010,weight,,118 t,sourced figure found
+RS-049-010,length (fact),,"16,910 mm | 16,910 mm (55 ft 6 in)",added; read on the page
+RS-049-010,length,,"16,910 mm",sourced figure found
+RS-049-010,pulling_force (fact),,"starting: 280 kN | 280 kN (63,000 lbf)",added; read on the page
+RS-049-010,pulling_force,continuous: 169 kN,starting: 280 kN; continuous: 169 kN,sourced figure found
+RS-049-010,survivors_today (value),"one at the Hainan Railway Museum, Basuo, Dongfang (page copy dated 2025-04-09)","no. 0203, Hainan Railway Museum, Basuo, Dongfang (page copy dated 2025-04-09)",page names no. 0203
+RS-049-010,survivors_today,"one at the Hainan Railway Museum, Basuo, Dongfang (page copy dated 2025-04-09)","no. 0203, Hainan Railway Museum, Basuo, Dongfang (page copy dated 2025-04-09)",number added
+RS-049-010,summary,"The ND2 is a Romanian Co-Co diesel built for China, with 284 made at Craiova between 1972 and 1987. It hauled main-line passenger trains at up to 120 km/h but had cooling trouble in hot summers.","The ND2 is a Romanian Co-Co diesel built for China, with 284 made at Craiova between 1972 and 1987. It hauled main-line passenger trains and had a design speed of 120 km/h, but had cooling trouble in hot summers.",120 km/h is a design speed
+RS-049-011,power (fact),,3650 hp (installed) | 装车功率为3650马力,added; read on the page
+RS-049-011,power,"3,650 hp (as advertised in 1974); 2,880 hp (nominal)","3,650 hp (installed; also the advertised figure in 1974); 2,880 hp (nominal)",basis found
+RS-049-011,replaced_by (value),DF4,"DF4, on the Beijing-Shanhaiguan line, by October 1982",page limits this to one line
+RS-049-011,replaced_by (exact_quote),已基本上被东风4型机车取代,至1982年10月，京山线上的ND4型机车已基本上被东风4型机车取代,page limits this to one line
+RS-049-011,replaced_by (english_translation),had largely been replaced by the DF4,by October 1982 the ND4s on the Jingshan line had largely been replaced by the DF4,page limits this to one line
+RS-049-011,replaced_by,DF4,"DF4, on the Beijing-Shanhaiguan line, by October 1982",page limits this to one line
+RS-049-011,summary,"The ND4 is a French Co-Co freight diesel, with 50 built by Alsthom and MTE for China under a 200 million franc contract in 1973 and 1974. Engine failures were common, all were out of service by 2000 and one survives in Beijing.","The ND4 is a French Co-Co freight diesel, with 50 built by Alsthom and MTE for China in 1973 and 1974 under a contract worth 200 million francs. Its engines suffered cracked blocks and seized pistons, all were out of service by 2000 and one is in the China Railway Museum.","contract was signed earlier; ""common"" not quoted"
+RS-049-012,kind (exact_quote),It is the most common road switcher locomotive,is a diesel-electric locomotive used by China Railway,old quote did not show diesel
+RS-049-013,summary,"The DFH3 is a twin-engined diesel-hydraulic passenger locomotive with a cab at each end, built at Sifang from 1976 to 1987. 268 are listed, and no. 0009 is in the Beijing museum.","The DFH3 is a twin-engined diesel-hydraulic passenger locomotive with two driving cabs, built at Sifang from 1976 to 1987. 268 are listed, and no. 0009 is in the Beijing museum.","""at each end"" is not in the quote"
+RS-049-013,kind (fact),,"diesel, twin engines, hydraulic transmission | The DFH3 shares the same twin engine and twin hydraulic transmission as the DFH",added; read on the page
+RS-049-015,first_built (exact_quote),1984-present,"It was in production from 1984 until mid-1990s, with mass production starting in 1989.",clearer sentence for the class
+RS-049-016,kind (exact_quote),我国从1958年开始制造内燃机车,东风7（DF7）调机型内燃机车由北京二七车辆厂制造,old quote was about diesels in general
+RS-049-016,kind (english_translation),our country began building diesel locomotives in 1958,the DF7 shunting diesel locomotive was built by the Beijing February 7th works,old quote was about diesels in general
+RS-049-016,what_it_pulled (fact),,shunting and short transfer runs | 主要担当调车以及小运转任务,added; read on the page
+RS-049-016,what_it_pulled,passenger trains between Datong and Beijing East,mainly shunting and short transfer runs; passenger trains between Datong and Beijing East,main duty was missing
+RS-049-016,tags,,shunting,page calls it a shunting type
+RS-049-016,summary,The DF7 is a diesel from the Beijing February 7th works with 1470 kW installed power and a 100 km/h maximum speed. It worked Datong to Beijing East passenger trains until the Beijing type took over.,The DF7 is a shunting diesel from the Beijing February 7th works with 1470 kW installed power and a 100 km/h maximum speed. It also worked Datong to Beijing East passenger trains until the Beijing type took over.,main duty added
+RS-049-017,first_built (fact added),,"1999 (infobox build date, DF4D/DD)",on the opened source page; DF4D/DD: 1999-present
+RS-049-017,top_speed (fact added),,service: up to 170 km/h (another passenger version),on the opened source page; The passenger versions increased top speed to 145 km/h (90 mph) or 170 km/h (110 mph).
+RS-049-017,top_speed,service: 145 km/h (passenger version); service: 100 km/h (freight version),service: 145 km/h (passenger version); service: 100 km/h (freight version); service: up to 170 km/h (another passenger version),second passenger version on source page
+RS-049-017,summary,"The DF4D is a six-axle Chinese diesel made in a 100 km/h freight form and a faster passenger form geared for 145 km/h. It has been produced since 1996, and one count gives 1,339 built.","The DF4D is a six-axle Chinese diesel made in a 100 km/h freight form and in faster passenger forms for 145 km/h or, by one source, 170 km/h. The same source gives its start of production as 1996 in the text but 1999 in its table, and counts 1,339 built.","""geared"" unsourced; date and speed disagreements now stated"
+RS-049-019,name exact_quote,中国中车 DF7G型内燃机车,DF7G型内燃机车,prefix is only in the page title metadata
+RS-049-019,kind exact_quote,中国中车 DF7G型内燃机车,DF7G型内燃机车,same
+RS-049-019,country exact_quote,中国中车 DF7G型内燃机车,DF7G型内燃机车,same
+RS-049-019,railroad exact_quote,这是近几年中国南车戚墅堰公司路外机车市场单笔最大合同,南车戚墅堰机车有限公司与内蒙古包钢钢联股份有限公司成功签约6台东风7G机车供货合同,old quote did not name the type or customer
+RS-049-019,maker exact_quote,这是近几年中国南车戚墅堰公司路外机车市场单笔最大合同,南车戚墅堰机车有限公司与内蒙古包钢钢联股份有限公司成功签约6台东风7G机车供货合同,old quote did not name the type
+RS-049-019,railroad,industrial users outside the national railway (2013 order),"Inner Mongolia Baotou Steel Union Co. (six ordered, 2013)",customer named in the source
+RS-049-019,summary,The DF7G is a 138 t six-axle diesel for making up trains and shunting in medium and large yards. CSR Qishuyan was among its makers and in 2013 sold six to a steel company.,The DF7G is a 138 t six-axle diesel for making up trains and shunting in medium and large yards. In 2013 CSR Qishuyan signed a contract to supply six to a steel company in Inner Mongolia.,"""among its makers"" unsupported; source is a contract, not a completed sale"
+RS-049-022,number_built exact_quote,"Qishuyan factory produced 459 units total (license number 0001-0458, 1898).","Qishuyan factory produced 459 units total (license number 0001-0458, 1898)","page has a comma, not a full stop"
+RS-049-022,top_speed (fact added),,"test: 180 km/h (maker, dynamics test)",on the opened source page; 10.动力学试验最高速度：180km/h
+RS-049-022,top_speed,"service: 170 km/h; test, April 1994: 183 km/h (No. 0002)","service: 170 km/h; test, April 1994: 183 km/h (No. 0002); test: 180 km/h (maker, dynamics test)",maker figure added beside Wikipedia figure
+RS-049-022,summary,"The DF11 is a Qishuyan-built express passenger diesel first completed in December 1992 and made until 2005. It was a principal passenger diesel of China's railway speed-ups, running at up to 170 km/h.","The DF11 is a Qishuyan-built express passenger diesel first completed in December 1992 and made until 2005. It was a principal passenger diesel of China's railway speed-ups, running at up to 170 km/h in service, while its top test speed is given as 180 km/h by the maker and 183 km/h by another source.",disagreement stated
+RS-049-025,name exact_quote,中国中车 HXN3型内燃机车,HXN3型内燃机车,prefix is only in the page title metadata
+RS-049-025,kind exact_quote,中国中车 HXN3型内燃机车,HXN3型内燃机车,same
+RS-049-025,designer (fact added),,Electro-Motive Diesel (USA),on the opened source page; designed by Electro-Motive Diesel in the United States for export to China
+RS-049-025,designer,,Electro-Motive Diesel (USA),summary said EMD design but no fact backed it
+RS-049-025,summary,The HXN3 is a 150 t AC-drive freight diesel designed by EMD and supplied with Dalian Locomotive Works. The first was rolled out in July 2008 and it can run at 120 km/h.,"The HXN3 is a 150 t, 120 km/h AC-drive freight diesel designed by EMD and supplied with Dalian Locomotive Works, the first being rolled out in July 2008. A 2009 trade report gives an order of 300, while a later count gives 334 built by 2014.",number disagreement stated
+RS-049-026,summary,"The HXN3B is a powerful AC-drive yard shunter developed at Dalian, with a top speed of 100 km/h. Six plateau-adapted units started work on the Qinghai-Tibet Railway in July 2022.","The HXN3B is an AC-drive yard shunter from the Dalian works, with a top speed of 100 km/h. Six plateau-adapted units developed by CRRC Dalian started work on the Qinghai-Tibet Railway in July 2022.","""powerful"" is opinion"
+RS-049-027,maker,"GE Transportation (first two); Qishuyan Locomotive, Changzhou (the other 298, assembly)","GE Transportation (first two); Qishuyan Locomotive, Changzhou (planned assembly of the other 298)",2008 source states a plan
+RS-049-027,summary,"The HXN5 is a 150 t AC-drive freight diesel by General Electric and Qishuyan, ordered as a batch of 300 in 2005. The first two came from Pennsylvania and the rest were assembled at Changzhou, with the first Chinese-assembled one shown in November 2008.","The HXN5 is a 150 t AC-drive freight diesel by General Electric and Qishuyan, with 300 ordered in 2005; another source says the order was first 700 and was cut to 300. The first two came from Pennsylvania and the rest were to be assembled at Changzhou, with the first Chinese-made one shown in November 2008.",plan worded as plan; order disagreement stated
+RS-049-029,railroad exact_quote,the first hybrid shunting locomotive introduced into a non-China Railway operator in Beijing,was officially delivered to Jinggu Railway.,names the operator
+RS-049-029,railroad,an operator in Beijing outside China Railway (delivered March 2026),"Jinggu Railway, Beijing (one delivered, March 2026)",operator named in the source
+RS-049-029,summary,"The FXN3B is a Fuxing-family hybrid shunter from Dalian that draws on both a 2,500 kW diesel engine and a traction battery. The first was rolled out in June 2018, and one was delivered to a Beijing operator in March 2026.","The FXN3B is a Fuxing-family hybrid shunter from Dalian that draws on both a 2,500 kW diesel engine and a traction battery. The first was rolled out in June 2018, and one was delivered to the Jinggu Railway in Beijing in March 2026.",operator named
+RS-049-030,wheel_arrangement exact_quote,the twin-cabbed Co-Co locomotive is powered by a 3·5 MW 12V265C-V engine.,the twin-cabbed Co-Co locomotive is powered by a 3·5 MW 12V265C-V engine,sentence continues on the page
+RS-049-030,what_it_pulled exact_quote,Designed to haul trains of up to 5 000 tonnes.,Designed to haul trains of up to 5 000 tonnes,sentence continues on the page
+RS-049-030,maker exact_quote,CRRC Dalian’s FXN3C main line freight diesel locomotive has passed emissions testing at Turpan in Xinjiang.,CRRC Dalian’s FXN3C main line freight diesel locomotive has passed emissions testing at Turpan in Xinjiang,sentence continues on the page
+RS-049-031,first_built exact_quote,2019年7月，首台机车下线。,2019年7月，首台机车下线,page has a semicolon
+RS-049-031,pulling_force exact_quote,starting tractive effort of 580 kN and a continuous of 540 kN.,starting tractive effort of 580 kN and a continuous of 540 kN,sentence continues on the page
+RS-049-031,weight,axle load only: 25 t on six axles,,axle load is not a locomotive weight
+RS-049-031,summary,"The FXN5C is a 4,400 hp AC-drive freight diesel developed by CRRC Qishuyan, with the first rolled out in July 2019. A batch of 15 went to the Daqin line in 2024 and the 100th was finished by March 2026.","The FXN5C is a 4,400 hp AC-drive freight diesel developed by CRRC Qishuyan, with the first rolled out in July 2019. A trade report of March 2024 says a first batch of 15 went to Daqin Railway, and the 100th was finished by March 2026.",customer is a company; the source has them hauling coal on another line
+RS-049-020,summary,"The DF8B is a 150 t six-axle freight diesel for busy Chinese main lines, with a top speed of 100 km/h. Production started in 1997 at Qishuyan, with another series from Ziyang, and more than 1,200 are credited.","The DF8B is a 150 t six-axle freight diesel for busy Chinese main lines, with a top speed of 100 km/h. Production started in 1997, with one series built at Qishuyan and another at Ziyang, and more than 1,200 are credited.",source does not say where the 1997 start was
+RS-049-024,summary,"The DF12 is a heavy six-axle diesel for shunting and main-line freight, offered at 138 t or 150 t. Its maker's site also lists it as exported to Libya.","The DF12 is a heavy six-axle diesel for shunting and main-line freight, offered at 138 t or 150 t. The CRRC Ziyang site also lists it as exported to Libya.",maker is not stated by the source
