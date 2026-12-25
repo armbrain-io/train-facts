@@ -18,7 +18,9 @@
 - Paulista: income minus spending equals the balance in all 16 years. Coffee plus other goods equals the total for 1881 to 1895, except 1888: the parts give 219.486 and the sheet prints 212.486. The printed total is kept and the gap is stated.
 - D. Pedro II: income minus running cost equals net income in all 19 years used. The 14 income lines of 1888 add up to the printed total.
 - Tariff table: each rate used was checked against the printed percent above or below the D. Pedro II rate.
-- Coffee: each year used fits the printed percent change from the year before, except 1874 to 1875, where the page repeats 16,69 for both years; the 1876 row fits only with the 1875 figure used.
+- Coffee: each year used fits the printed percent change from the year before, except 1875 and 1876. The page prints 16,69 for both, but the quantities give a rise of about 17,4 and a fall of about 14,3. Both summaries say so.
+- Paulista income is also listed on page 7 of the inspector's report. It matches the fold-out for 1880 to 1895 except 1887 (2.922:222$683) and 1892 (9.227:635$114). The fold-out figures are kept because the balances add up.
+- D. Pedro II page 5 prints a second income series, a little lower than page 14 before 1877, so the summaries say it is not clear what the page 14 figures include.
 
 ## Left out
 - D. Pedro II 1866: page 14 prints an income of 1.044:714$182, but page 5 shows a much higher income for that year.
@@ -32,3 +34,6 @@
 
 ## Gaps
 - No pay and no everyday food prices for 1855 to 1895 in this batch. No figures for 1855 to 1858. See leads-198.csv.
+
+## After the check
+- 106 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

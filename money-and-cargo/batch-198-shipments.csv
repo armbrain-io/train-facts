@@ -1,8 +1,8 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
 SHIP-198-001,Brazil,Estrada de Ferro D. Pedro II,1871,,coffee (café),89.957.956,kilograms,,,,,Coffee carried by the D. Pedro II railway in 1871: 89.957.956 kilograms (dots mark thousands).
 SHIP-198-002,Brazil,Estrada de Ferro D. Pedro II,1874,,coffee (café),100.760.611,kilograms,,,,,Coffee carried by the D. Pedro II railway in 1874: 100.760.611 kilograms (dots mark thousands).
-SHIP-198-003,Brazil,Estrada de Ferro D. Pedro II,1875,,coffee (café),118.272.605,kilograms,,,,,Coffee carried by the D. Pedro II railway in 1875: 118.272.605 kilograms (dots mark thousands).
-SHIP-198-004,Brazil,Estrada de Ferro D. Pedro II,1876,,coffee (café),101.350.300,kilograms,,,,,Coffee carried by the D. Pedro II railway in 1876: 101.350.300 kilograms (dots mark thousands).
+SHIP-198-003,Brazil,Estrada de Ferro D. Pedro II,1875,,coffee (café),118.272.605,kilograms,,,,,"Coffee carried by the D. Pedro II railway in 1875: 118.272.605 kilograms (dots mark thousands). The page prints a rise of 16,69 percent from the year before, but the printed quantities give about 17,4; the page does not explain this."
+SHIP-198-004,Brazil,Estrada de Ferro D. Pedro II,1876,,coffee (café),101.350.300,kilograms,,,,,"Coffee carried by the D. Pedro II railway in 1876: 101.350.300 kilograms (dots mark thousands). The page prints a fall of 16,69 percent from the year before, but the printed quantities give about 14,3; the page does not explain this."
 SHIP-198-005,Brazil,Estrada de Ferro D. Pedro II,1877,,coffee (café),114.240.025,kilograms,,,,,Coffee carried by the D. Pedro II railway in 1877: 114.240.025 kilograms (dots mark thousands).
 SHIP-198-006,Brazil,Estrada de Ferro D. Pedro II,1879,,coffee (café),151.309.898,kilograms,,,,,Coffee carried by the D. Pedro II railway in 1879: 151.309.898 kilograms (dots mark thousands).
 SHIP-198-007,Brazil,Estrada de Ferro D. Pedro II,1882,,coffee (café),171.491.726,kilograms,,,,,Coffee carried by the D. Pedro II railway in 1882: 171.491.726 kilograms (dots mark thousands).
