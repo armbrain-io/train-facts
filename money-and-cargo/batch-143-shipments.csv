@@ -1,0 +1,24 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-143-001,Barbados,Barbados Government Railway,1929,,"sugar, syrup and molasses",16663 tons 7 cwt 0 qr,tons cwt qr,,,,,"Sugar, syrup and molasses carried by the Barbados railway in 1929. Printed as tons, hundredweights and quarters."
+SHIP-143-002,Barbados,Barbados Government Railway,1929,,canes,9078 tons 16 cwt 2 qr,tons cwt qr,,,,,"Canes carried by the Barbados railway in 1929. Printed as tons, hundredweights and quarters."
+SHIP-143-003,Barbados,Barbados Government Railway,1929,,fuel,156 tons 8 cwt 2 qr,tons cwt qr,,,,,"Fuel carried by the Barbados railway in 1929. Printed as tons, hundredweights and quarters."
+SHIP-143-004,Barbados,Barbados Government Railway,1929,,sundries,9704 tons 13 cwt 1 qr,tons cwt qr,,,,,"Sundries carried by the Barbados railway in 1929. Printed as tons, hundredweights and quarters."
+SHIP-143-005,Barbados,Barbados Government Railway,1928,,"sugar, syrup and molasses",16433 tons 14 cwt 0 qr,tons cwt qr,,,,,"Sugar, syrup and molasses carried by the Barbados railway in 1928. Printed as tons, hundredweights and quarters."
+SHIP-143-006,Barbados,Barbados Government Railway,1928,,canes,12889 tons 2 cwt 0 qr,tons cwt qr,,,,,"Canes carried by the Barbados railway in 1928. Printed as tons, hundredweights and quarters."
+SHIP-143-007,Barbados,Barbados Government Railway,1928,,fuel,231 tons 8 cwt 0 qr,tons cwt qr,,,,,"Fuel carried by the Barbados railway in 1928. Printed as tons, hundredweights and quarters."
+SHIP-143-008,Barbados,Barbados Government Railway,1928,,sundries,6452 tons 8 cwt 2 qr,tons cwt qr,,,,,"Sundries carried by the Barbados railway in 1928. Printed as tons, hundredweights and quarters."
+SHIP-143-009,Barbados,Barbados Government Railway,1927,,"sugar, syrup and molasses",17399 tons 13 cwt 0 qr,tons cwt qr,,,,,"Sugar, syrup and molasses carried by the Barbados railway in 1927. Printed as tons, hundredweights and quarters."
+SHIP-143-010,Barbados,Barbados Government Railway,1927,,canes,11988 tons 6 cwt 0 qr,tons cwt qr,,,,,"Canes carried by the Barbados railway in 1927. Printed as tons, hundredweights and quarters."
+SHIP-143-011,Barbados,Barbados Government Railway,1927,,fuel,311 tons 9 cwt 0 qr,tons cwt qr,,,,,"Fuel carried by the Barbados railway in 1927. Printed as tons, hundredweights and quarters."
+SHIP-143-012,Barbados,Barbados Government Railway,1927,,sundries,8524 tons 14 cwt 2 qr,tons cwt qr,,,,,"Sundries carried by the Barbados railway in 1927. Printed as tons, hundredweights and quarters."
+SHIP-143-013,Barbados,Barbados Government Railway,1930,,"sugar, syrup and molasses",15675 tons 5 cwt 0 qr,tons cwt qr,,,,,"Sugar, syrup and molasses carried by the Barbados railway in 1930. Printed as tons, hundredweights and quarters. The next year's report prints 15,679 tons, but its own total only adds up with 15,675."
+SHIP-143-014,Barbados,Barbados Government Railway,1930,,canes,7204 tons 8 cwt 0 qr,tons cwt qr,,,,,"Canes carried by the Barbados railway in 1930. Printed as tons, hundredweights and quarters."
+SHIP-143-015,Barbados,Barbados Government Railway,1930,,fuel,232 tons 7 cwt 2 qr,tons cwt qr,,,,,"Fuel carried by the Barbados railway in 1930. Printed as tons, hundredweights and quarters."
+SHIP-143-016,Barbados,Barbados Government Railway,1930,,sundries,7867 tons 10 cwt 0 qr,tons cwt qr,,,,,"Sundries carried by the Barbados railway in 1930. Printed as tons, hundredweights and quarters."
+SHIP-143-017,Barbados,Barbados Government Railway,1931,,"sugar, syrup and molasses",7515,tons,,,,,"Sugar, syrup and molasses carried by the Barbados railway in 1931."
+SHIP-143-018,Barbados,Barbados Government Railway,1931,,canes,4060,tons,,,,,Canes carried by the Barbados railway in 1931.
+SHIP-143-019,Barbados,Barbados Government Railway,1931,,fuel,87,tons,,,,,Fuel carried by the Barbados railway in 1931.
+SHIP-143-020,Barbados,Barbados Government Railway,1931,,sundries,4932,tons,,,,,Sundries carried by the Barbados railway in 1931.
+SHIP-143-021,Barbados,Barbados Government Railway,1931,,live stock,139,animals,,,,,Live stock carried by the Barbados railway in 1931. The table prints a count of animals.
+SHIP-143-022,Barbados,Barbados Government Railway,1930,,live stock,109,animals,,,,,Live stock carried by the Barbados railway in 1930. The table prints a count of animals.
+SHIP-143-023,Barbados,Barbados Government Railway,1929,,live stock,171,animals,,,,,Live stock carried by the Barbados railway in 1929. The table prints a count of animals.

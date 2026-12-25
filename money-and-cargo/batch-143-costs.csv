@@ -1,0 +1,46 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-143-001,Barbados,,1931-32,everyday price,Cornmeal,1¾d,£ s d (as printed),pound,"Ordinary price of cornmeal in Barbados, from the same page that lists railway pay."
+COST-143-002,Barbados,,1931-32,everyday price,Sugar (white),2¾d,£ s d (as printed),pound,"Ordinary price of sugar (white) in Barbados, from the same page that lists railway pay."
+COST-143-003,Barbados,,1931-32,everyday price,Fire wood,1s 8d,£ s d (as printed),other: 100 pounds,"Ordinary price of fire wood in Barbados, from the same page that lists railway pay."
+COST-143-004,Barbados,,1931-32,everyday price,Milk (condensed),6d to 8d,£ s d (as printed),other: tin,"Ordinary price of milk (condensed) in Barbados, from the same page that lists railway pay."
+COST-143-005,Barbados,,1931-32,everyday price,Rice,2d,£ s d (as printed),pound,"Ordinary price of rice in Barbados, from the same page that lists railway pay."
+COST-143-006,Barbados,,1931-32,everyday price,Beef (salt),6d,£ s d (as printed),pound,"Ordinary price of beef (salt) in Barbados, from the same page that lists railway pay."
+COST-143-007,Barbados,,1931-32,everyday price,Pork (salt),10d,£ s d (as printed),pound,"Ordinary price of pork (salt) in Barbados, from the same page that lists railway pay."
+COST-143-008,Barbados,,1931-32,everyday price,Pork (fresh),8d,£ s d (as printed),pound,"Ordinary price of pork (fresh) in Barbados, from the same page that lists railway pay."
+COST-143-009,Barbados,,1931-32,everyday price,Beef (fresh),8d,£ s d (as printed),pound,"Ordinary price of beef (fresh) in Barbados, from the same page that lists railway pay."
+COST-143-010,Barbados,,1931-32,everyday price,Mutton (fresh),1s 3d,£ s d (as printed),pound,"Ordinary price of mutton (fresh) in Barbados, from the same page that lists railway pay."
+COST-143-011,Barbados,,1931-32,everyday price,Milk (fresh),2½d,£ s d (as printed),other: pint,"Ordinary price of milk (fresh) in Barbados, from the same page that lists railway pay."
+COST-143-012,Barbados,,1931-32,everyday price,Flour,2d,£ s d (as printed),pound,"Ordinary price of flour in Barbados, from the same page that lists railway pay."
+COST-143-013,Barbados,,1931-32,everyday price,Salmon,10d to 1s 8d,£ s d (as printed),other: tin,"Ordinary price of salmon in Barbados, from the same page that lists railway pay."
+COST-143-014,Barbados,,1931-32,everyday price,Fish,9d to 1s,£ s d (as printed),pound,"Ordinary price of fish in Barbados, from the same page that lists railway pay."
+COST-143-015,Barbados,,1931-32,everyday price,Grain (whole peas),2d,£ s d (as printed),other: pint,"Ordinary price of grain (whole peas) in Barbados, from the same page that lists railway pay."
+COST-143-016,Barbados,,1931-32,everyday price,Grain (split peas),2d,£ s d (as printed),other: pint,"Ordinary price of grain (split peas) in Barbados, from the same page that lists railway pay."
+COST-143-017,Barbados,,1931-32,everyday price,Tea,1s 8d to 3s 4d,£ s d (as printed),pound,"Ordinary price of tea in Barbados, from the same page that lists railway pay."
+COST-143-018,Barbados,,1931-32,everyday price,Margarine,1s,£ s d (as printed),pound,"Ordinary price of margarine in Barbados, from the same page that lists railway pay."
+COST-143-019,Barbados,,1931-32,everyday price,Coffee,6d to 1s 3d,£ s d (as printed),pound,"Ordinary price of coffee in Barbados, from the same page that lists railway pay."
+COST-143-020,Barbados,,1931-32,everyday price,Kerosine oil,2d to 3d,£ s d (as printed),other: pint,"Ordinary price of kerosine oil in Barbados, from the same page that lists railway pay."
+COST-143-021,Barbados,,1931-32,everyday price,Soap (household),9d,£ s d (as printed),other: bar,"Ordinary price of soap (household) in Barbados, from the same page that lists railway pay."
+COST-143-022,Barbados,,1931-32,everyday price,Cocoa,8d,£ s d (as printed),pound,"Ordinary price of cocoa in Barbados, from the same page that lists railway pay."
+COST-143-023,Barbados,,1931-32,everyday price,Bread (white),4d,£ s d (as printed),pound,"Ordinary price of bread (white) in Barbados, from the same page that lists railway pay."
+COST-143-024,Barbados,,1931-32,everyday price,Butter (fresh),2s,£ s d (as printed),pound,"Ordinary price of butter (fresh) in Barbados, from the same page that lists railway pay."
+COST-143-025,Barbados,,1931-32,everyday price,Cheese,1s 8d,£ s d (as printed),pound,"Ordinary price of cheese in Barbados, from the same page that lists railway pay."
+COST-143-026,Barbados,,1931-32,everyday price,Eggs,1s 3d,£ s d (as printed),other: dozen,"Ordinary price of eggs in Barbados, from the same page that lists railway pay."
+COST-143-027,Barbados,,1931-32,everyday price,"agricultural labourers, men",1s 3d to 2s,£ s d (as printed),day,A farm man's pay for an average nine-hour day. Not railway pay.
+COST-143-028,Barbados,,1931-32,everyday price,"agricultural labourers, women",10d to 1s 3d,£ s d (as printed),day,A farm woman's pay for an average nine-hour day. Not railway pay.
+COST-143-029,Barbados,,1931-32,everyday price,"agricultural labourers, children",6d to 8d,£ s d (as printed),day,A child's farm pay for an average nine-hour day. Not railway pay.
+COST-143-030,Barbados,,1931-32,everyday price,"lightermen, general cargo",$4.15 to $6.35,$ (as printed),"other: trip, shared by four men","Pay for one harbour barge trip with general cargo, shared by four men. Not railway pay."
+COST-143-031,Barbados,,1931-32,everyday price,"lightermen, coal cargo",$5.40 to $7.15,$ (as printed),"other: trip, shared by four men","Pay for one harbour barge trip with coal, shared by four men. Not railway pay."
+COST-143-032,Barbados,,1931-32,everyday price,"ships labourers, general cargo",$1.50,$ (as printed),day,A dock labourer's day loading or unloading general cargo at Bridgetown. Not railway pay.
+COST-143-033,Barbados,,1931-32,everyday price,"ships labourers, coal cargo",$1.50 to $2.40,$ (as printed),day,"A dock labourer's day working a coal cargo at Bridgetown, by the duty done. Not railway pay."
+COST-143-034,Barbados,,1931-32,everyday price,"steamers' warehouses, permanent labourers",$5.00 to $6.00,$ (as printed),week,Weekly pay of a regular warehouse labourer at the port. Not railway pay.
+COST-143-035,Barbados,,1931-32,everyday price,"steamers' warehouses, casual labourers",$1.20,$ (as printed),day,A casual warehouse labourer's day at the port. Not railway pay.
+COST-143-036,Barbados,,1931-32,everyday price,boatmen attending steamers,$1.00,$ (as printed),day,A boatman's day helping load or unload steamers; overtime was 18 cents an hour. Not railway pay.
+COST-143-037,Barbados,,1931-32,everyday price,"artisans, average",3s to 5s,£ s d (as printed),day,"Average daily pay of craftsmen in general on the island, by skill. Not railway pay."
+COST-143-038,Barbados,,1931-32,everyday price,omnibus fare,1½d,£ s d (as printed),other: section,"Fare on the Bridgetown motor buses for one section, in some cases over two miles. The report calls it a low rate forced by competition between bus companies. Not a railway fare."
+COST-143-039,Barbados,Barbados Government Railway,,repairs,reconstruction of the line since 1916,47917,£ (as printed),,"Total spent rebuilding the line from the government's purchase in 1916 up to the date of the report, which is signed March 8, 1921. The year is left empty because the sum covers several years."
+COST-143-040,Barbados,,1919,taxes,Produce Tax on sugar,1,£ (as printed),ton,"Island tax on sugar, set to run only until December 31, 1919. It fell on the produce, not on the railway."
+COST-143-041,Barbados,,1919,taxes,Produce Tax on molasses,6s 8d,£ s d (as printed),other: 100 gallons,"Island tax on molasses, set to run only until December 31, 1919. It fell on the produce, not on the railway."
+COST-143-042,Martinique,,,everyday price,"fret, sucre",15,francs,other: boucaut (hogshead),"Boat freight for a hogshead of sugar in northern Martinique, the charge a proposed railway hoped to undercut. The same page puts a hogshead at 600 kg on average. Not a railway charge. The notes quoted in the book are not dated on this page, so the year is empty."
+COST-143-043,Martinique,,,everyday price,"fret, tafia",7 à 8,francs,other: futaille (cask),"Boat freight for a cask of tafia (raw rum) in northern Martinique. The same page puts a cask at 300 liters. Not a railway charge. The notes quoted in the book are not dated on this page, so the year is empty."
+COST-143-044,Martinique,,,everyday price,"frais d'embarquement, sucre",3 à 5,francs,other: boucaut (hogshead),"Loading a hogshead of sugar onto a boat in northern Martinique, on top of the freight. It rose with rough seas and could pass 5 francs. Not a railway charge. The notes quoted in the book are not dated on this page, so the year is empty."
+COST-143-045,Martinique,,,everyday price,"frais d'embarquement, tafia",1 à 3,francs,other: futaille (cask),"Loading a cask of tafia (raw rum) onto a boat in northern Martinique, on top of the freight. It changed with the state of the sea. Not a railway charge. The notes quoted in the book are not dated on this page, so the year is empty."
