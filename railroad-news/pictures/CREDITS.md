@@ -5375,7 +5375,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
 - **Embarcadère du Chemin de Fer de l'Est à Paris, G.52944.jpg**
   - License: CC0
   - Rights holder: None (public domain)
-  - Credit line: Unknown author, Paris Musées, CC0, via Wikimedia Commons
+  - Credit line: Adolphe Maugendre, Musée Carnavalet, Paris Musées, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Embarcad%C3%A8re_du_Chemin_de_Fer_de_l'Est_%C3%A0_Paris,_G.52944.jpg>
   - Saved as: files/41-003-P1 (stories 41-003)
 - **Aff ciwl orient express4 jw.jpg**
@@ -6986,6 +6986,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer (Leeds Forge Company), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Barsi_Light_Railway_-_Low_Sided_Truck_by_Leeds_Forge_Co_(1897)_01.jpg>
   - Saved as: files/59-005-P2 (stories 59-005)
+- **Types of Engines - First 1854 - Latest 1897 (c. 1897).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Elgin Collection, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Types_of_Engines_-_First_1854_-_Latest_1897_(c._1897).jpg>
+  - Saved as: files/59-007-P1 (stories 59-007)
 - **VijayawadaRailwayStation.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: MyVijayawada
@@ -7004,6 +7010,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Yogabrata Chakraborty (Billjones94), CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kalka_Railway_Station_in_Haryana,_photographed_by_Yogabrata_Chakraborty,_on_June_4,_2023.jpg>
   - Saved as: files/59-012-P2 (stories 59-012)
+- **Victoria Terminus postcard (1908).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Stereo-Travel Co., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Victoria_Terminus_postcard_(1908).jpg>
+  - Saved as: files/59-013-P1 (stories 59-013, 59-023)
 - **Gaya Junction platform.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Anup Sadi
@@ -7058,6 +7070,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Annemarie Schwarzenbach (Swiss National Library), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:CH-NB_-_Britisch-Indien,_Landi_Kotal_(Landikotal)-_Landschaft_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-22-015.jpg>
   - Saved as: files/59-025-P2 (stories 59-025)
+- **12903 Frontier Mail (2).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Superfast1111
+  - Credit line: Superfast1111, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:12903_Frontier_Mail_(2).jpg>
+  - Saved as: files/59-027-P1 (stories 59-027)
+- **12124 Deccan Queen Express.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Superfast1111
+  - Credit line: Superfast1111, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:12124_Deccan_Queen_Express.jpg>
+  - Saved as: files/59-031-P1 (stories 59-031)
+- **Flying Ranee at Vangaon railway station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Superfast1111
+  - Credit line: Superfast1111, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flying_Ranee_at_Vangaon_railway_station.jpg>
+  - Saved as: files/59-034-P1 (stories 59-034)
 - **Kurukshetra Junction railway station (1).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Anup Sadi
@@ -7076,6 +7106,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Manzooralam.www, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Barsoi_Junction_railway_station_Katihar.jpg>
   - Saved as: files/60-004-P1 (stories 60-004)
+- **Mughalsarai Railway Station, Uttar Pardesh, India.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ravi Dwivedi
+  - Credit line: Ravi Dwivedi, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mughalsarai_Railway_Station,_Uttar_Pardesh,_India.jpg>
+  - Saved as: files/60-009-P1 (stories 60-009)
+- **Business end of broad gauge dc electric locomotive WCM-5.jpg**
+  - License: CC BY 4.0
+  - Rights holder: shankar s.
+  - Credit line: shankar s., CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Business_end_of_broad_gauge_dc_electric_locomotive_WCM-5.jpg>
+  - Saved as: files/60-011-P1 (stories 60-011)
+- **Stamp of India - 1955 - Colnect 355041 - 1 - Chittaranjan Locomotive Works.jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Post of India, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1955_-_Colnect_355041_-_1_-_Chittaranjan_Locomotive_Works.jpeg>
+  - Saved as: files/60-012-P1 (stories 60-012)
 - **Kirandul Railway Station.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Jithin.hill
@@ -7088,6 +7136,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Drashokk, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:A_bridge_of_the_KK_line_near_Araku_02.jpg>
   - Saved as: files/60-014-P2 (stories 60-014)
+- **12952 Mumbai Rajdhani Express with a WAP 7 engine at New Delhi.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Superfast1111
+  - Credit line: Superfast1111, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:12952_Mumbai_Rajdhani_Express_with_a_WAP_7_engine_at_New_Delhi.jpg>
+  - Saved as: files/60-022-P1 (stories 60-022)
 - **Howrah Rajdhani Express at New Delhi.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Pratik12951
@@ -7112,6 +7166,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: WillaMissionary, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:KolkataMetroOldCoaches.jpg>
   - Saved as: files/60-029-P2 (stories 60-029)
+- **Srirangam railway station (85433).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Manukrishnan80
+  - Credit line: Manukrishnan80, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Srirangam_railway_station_(85433).jpg>
+  - Saved as: files/60-035-P1 (stories 60-035)
 - **Lahore Subway Train.jpg**
   - License: Public domain
   - Rights holder: Voice of America
