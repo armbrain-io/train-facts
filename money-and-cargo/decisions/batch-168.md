@@ -1,7 +1,7 @@
 # Batch 168: Egypt and Sudan, thin decades, 1854 to 2000
 
 ## Sources used
-- The Sudan in Evolution (1921 by the library's catalogue date): Port Sudan quay charges of the Sudan Government Railways, in force April 1, 1914.
+- The Sudan in Evolution (1921, title page): Port Sudan quay charges of the Sudan Government Railways, in force April 1, 1914.
 - The Anglo-Egyptian Sudan (1905 by the library's catalogue date): gross receipts of the Sudan Government Railways, 1902 and 1903.
 - Guidebook to Upper Egypt (1892): Cairo to Assiut fares and market prices.
 - Guidebook to Egypt (1873 by the library's catalogue date): carriage, donkey and guide prices in Alexandria.
@@ -33,3 +33,13 @@
 
 ## Gaps
 - No railway pay by job, no train freight tariff before 1980, nothing for the 1920s or 1950s, and nothing for Egypt after 1970.
+
+## Independent check
+- All 73 records were reopened on the page image and kept. Every number matched.
+- The two 1986 tonnages are now 1985/86, because Table 2.3 of the same report prints the same rail tons under that year. Its truck petroleum figure (528 thousand, confirmed by adding the column) differs from the 600,000 in the text; both are in the summary.
+- Port Sudan charges are now called quay porterage in the cargo field. Page 544 says the railway collects the porter charges.
+- The Sudan 1970s note now shows the 1976 firewood spike.
+- The 1873 guidebook's title page was not found, so its date still rests on the library's catalogue. The 1905 handbook's preface is dated 1905.
+
+## After the check
+- 73 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
