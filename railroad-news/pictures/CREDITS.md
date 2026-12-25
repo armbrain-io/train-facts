@@ -326,24 +326,60 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Herbert Ortner, CC BY 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:U37_parenzana_koper.jpg>
   - Saved as: files/106-006-P1 (stories 106-006)
+- **Estación trens Pontevedra.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bene Riobó
+  - Credit line: Bene Riobó, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_trens_Pontevedra.jpg>
+  - Saved as: files/107-001-P1 (stories 107-001)
+- **Redondela - Viaducto de Pontevedra 2.jpg**
+  - License: CC0
+  - Rights holder: Zarateman
+  - Credit line: Zarateman, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Redondela_-_Viaducto_de_Pontevedra_2.jpg>
+  - Saved as: files/107-001-P2 (stories 107-001)
 - **Redondela, entrada del pueblo, Hauser y Menet, 1893.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Hauser y Menet, Biblioteca Nacional de España, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Redondela,_entrada_del_pueblo,_Hauser_y_Menet,_1893.jpg>
-  - Saved as: files/107-002-P1 (stories 107-002)
+  - Saved as: files/107-002-P1 (stories 107-002, 107-005)
 - **Vilagarcia, Museo ferrocarril 23032010 02-01.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Lameiro
   - Credit line: Lameiro, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Vilagarcia,_Museo_ferrocarril_23032010_02-01.jpg>
   - Saved as: files/107-004-P1 (stories 107-004, 107-017)
+- **Vigo. Estación de Ferrocarril, s. XIX.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vigo._Estación_de_Ferrocarril,_s._XIX.jpg>
+  - Saved as: files/107-005-P1 (stories 107-005, 107-016)
+- **Carrer de Redondela amb gent i al fons un viaducte.jpeg**
+  - License: Public domain
+  - Rights holder: Joaquim Morelló
+  - Credit line: Joaquim Morelló, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Carrer_de_Redondela_amb_gent_i_al_fons_un_viaducte.jpeg>
+  - Saved as: files/107-006-P1 (stories 107-006)
+- **Redondela - Viaducto de Madrid 2.jpg**
+  - License: CC0
+  - Rights holder: Zarateman
+  - Credit line: Zarateman, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Redondela_-_Viaducto_de_Madrid_2.jpg>
+  - Saved as: files/107-006-P2 (stories 107-006)
 - **Estación de Guillarei.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Bene Riobó
   - Credit line: Bene Riobó, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Guillarei.jpg>
   - Saved as: files/107-009-P1 (stories 107-009)
+- **Estación ferrocarril Ribadavia.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Estevoaei
+  - Credit line: Estevoaei, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estación_ferrocarril_Ribadavia.jpg>
+  - Saved as: files/107-012-P1 (stories 107-012)
 - **Ourense 30-07-2008 06 estacion.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: JT Curses
@@ -517,7 +553,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Dawson093
   - Credit line: Dawson093, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarril_Paraguay.JPG>
-  - Saved as: files/125-003-P1 (stories 125-003)
+  - Saved as: files/125-002-P1 (stories 125-002, 125-003)
+- **Antigua Estación Central de Ferrocarril de Asunción.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Arthuro SantaCruz
+  - Credit line: Arthuro SantaCruz, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Antigua_Estación_Central_de_Ferrocarril_de_Asunción.jpg>
+  - Saved as: files/125-002-P2 (stories 125-002, 86-012)
 - **Estación de Trenes Las Piedras. Ubicada en el departamento de Canelones. Vista general.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Alefer1970
@@ -763,7 +805,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Davidbstanley (released to the public domain)
   - Credit line: Davidbstanley, Wikivoyage, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Freetown_Railway_Museum.jpg>
-  - Saved as: files/132-015-P1 (stories 132-015)
+  - Saved as: files/132-015-P1 (stories 132-015, 90-038)
 - **Chemin de fer Dakar-Saint-Louis-1889.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -829,7 +871,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Unknown author, Heritage Portal Newsletter 43, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kowie_Railway_4-4-0T_on_Blaauwkrantz_Bridge.jpg>
-  - Saved as: files/136-008-P1 (stories 136-008, 136-012)
+  - Saved as: files/136-007-P1 (stories 136-007, 136-008, 136-012)
 - **PikiWiki Israel 52010 old jerusalem railway station.jpg**
   - License: CC BY 2.5
   - Rights holder: Shaula Haitner, Pikiwiki Israel
@@ -902,12 +944,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Allan Mustard, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Turkmen-Rail-employees-new-Turkmenabat-Amu-Darya-railroad-bridge.jpg>
   - Saved as: files/144-006-P1 (stories 144-006)
+- **Tzarskoselskaya Railway - Watercolour.jpg**
+  - License: Public domain
+  - Rights holder: Karl Beggrov
+  - Credit line: Karl Beggrov, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tzarskoselskaya_Railway_-_Watercolour.jpg>
+  - Saved as: files/145-001-P1 (stories 145-001)
 - **The Ceremonial Opening of the Tzarskoye Selo Railway.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: F. Martens, Russian Museum, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_Ceremonial_Opening_of_the_Tzarskoye_Selo_Railway.jpg>
-  - Saved as: files/145-002-P1 (stories 145-002)
+  - Saved as: files/145-001-P2 (stories 145-001, 145-002)
+- **T-Centralen 1957.jpg**
+  - License: Public domain
+  - Rights holder: Olle Seijbold, Pressens bild
+  - Credit line: Olle Seijbold, Pressens bild, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:T-Centralen_1957.jpg>
+  - Saved as: files/146-003-P1 (stories 146-003)
+- **Berg Lundborg Larsson 1957.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Berg_Lundborg_Larsson_1957.jpg>
+  - Saved as: files/146-003-P2 (stories 146-003)
 - **Bernstorff Slot set fra Fortunen 1860.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -8390,12 +8450,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Marcelo Reston, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Viaducto_del_Malleco_(Puente_Ferroviario).jpg>
   - Saved as: files/86-011-P2 (stories 86-011)
-- **Antigua Estación Central de Ferrocarril de Asunción.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 3.0
-  - Rights holder: Arthuro SantaCruz
-  - Credit line: Arthuro SantaCruz, CC BY-SA 3.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Antigua_Estación_Central_de_Ferrocarril_de_Asunción.jpg>
-  - Saved as: files/86-012-P1 (stories 86-012)
 - **Estación Central del Ferrocarril en Asunción by Felipe Méndez.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: FF MM
@@ -8438,6 +8492,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:'Rapid_Transit',_steam-hauled_tramway_in_Port-au-Prince,_Haiti_02.jpg>
   - Saved as: files/87-020-P2 (stories 87-020)
+- **NRC Natal c.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author, SAR&H archives
+  - Credit line: Unknown author, SAR&H archives, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NRC_Natal_c.jpg>
+  - Saved as: files/88-001-P1 (stories 88-001)
+- **DurbanPointRailway.jpg**
+  - License: Public domain
+  - Rights holder: Robert Tatham
+  - Credit line: Robert Tatham, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DurbanPointRailway.jpg>
+  - Saved as: files/88-001-P2 (stories 88-001)
+- **NRC Natal b.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author, SAR&H archives
+  - Credit line: Unknown author, SAR&H archives, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NRC_Natal_b.jpg>
+  - Saved as: files/88-001-P3 (stories 88-001)
 - **ChurchillCapture Graves.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Martinvl
@@ -8522,6 +8594,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: calflier001, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:MOROCCAN_RAILWAYS_ELECRIC_LOCO_HAULED_TRAIN_AT_MARRAKSH_GARE_MOROCCO_APRIL_2013_(8694649027).jpg>
   - Saved as: files/89-033-P2 (stories 89-033)
+- **General Kitchener and the Anglo-egyptian Nile Campaign, 1898 HU93843.jpg**
+  - License: Public domain
+  - Rights holder: Francis Gregson, Imperial War Museums
+  - Credit line: Francis Gregson, Imperial War Museums, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:General_Kitchener_and_the_Anglo-egyptian_Nile_Campaign,_1898_HU93843.jpg>
+  - Saved as: files/89-036-P1 (stories 89-036)
+- **General Kitchener and the Anglo-egyptian Nile Campaign, 1898 HU93845.jpg**
+  - License: Public domain
+  - Rights holder: Francis Gregson, Imperial War Museums
+  - Credit line: Francis Gregson, Imperial War Museums, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:General_Kitchener_and_the_Anglo-egyptian_Nile_Campaign,_1898_HU93845.jpg>
+  - Saved as: files/89-036-P2 (stories 89-036)
+- **General Kitchener and the Anglo-egyptian Nile Campaign, 1898 HU93844.jpg**
+  - License: Public domain
+  - Rights holder: Francis Gregson, Imperial War Museums
+  - Credit line: Francis Gregson, Imperial War Museums, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:General_Kitchener_and_the_Anglo-egyptian_Nile_Campaign,_1898_HU93844.jpg>
+  - Saved as: files/89-036-P3 (stories 89-036)
 - **Bamako Train Station - Horizontal.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Mark Fischer
@@ -8534,6 +8624,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Babacar Dioum, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:La_gare_de_Thiès.jpg>
   - Saved as: files/90-015-P1 (stories 90-015)
+- **Articulated steam locomotive No 101 of Lagos Government Railway built by Hunslet Engine Co Ltd of Leeds in 1901.png**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Articulated_steam_locomotive_No_101_of_Lagos_Government_Railway_built_by_Hunslet_Engine_Co_Ltd_of_Leeds_in_1901.png>
+  - Saved as: files/90-025-P1 (stories 90-025)
+- **Lagos Government Railway, 1912. Freight train hauled by a conventional Bagnall steam locomotive behind a passenger train hauled by an articulated steam locomotive built by Hunslet Engine Co Ltd of Leeds.png**
+  - License: Public domain
+  - Rights holder: Unknown photographer
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lagos_Government_Railway,_1912._Freight_train_hauled_by_a_conventional_Bagnall_steam_locomotive_behind_a_passenger_train_hauled_by_an_articulated_steam_locomotive_built_by_Hunslet_Engine_Co_Ltd_of_Leeds.png>
+  - Saved as: files/90-025-P2 (stories 90-025)
+- **River Benue (in Makurdi showing OLD Bridge).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bandele Femi (uploaded by Ashinze)
+  - Credit line: Bandele Femi (uploaded by Ashinze), CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:River_Benue_(in_Makurdi_showing_OLD_Bridge).jpg>
+  - Saved as: files/90-027-P1 (stories 90-027)
 - **Uganda Railways - Theodore Roosevelt.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -8576,6 +8684,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bmnda, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ngaoundéré_camrail_railway_station_1.jpg>
   - Saved as: files/90-037-P2 (stories 90-037)
+- **"Railway Station in the Protectorate", Sierra Leone, c 1944 (3133798403).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Sludge G
+  - Credit line: Sludge G, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:"Railway_Station_in_the_Protectorate",_Sierra_Leone,_c_1944_(3133798403).jpg>
+  - Saved as: files/90-038-P1 (stories 90-038)
 - **La gare de Lorient - btv1b90342588.jpg**
   - License: Public domain
   - Rights holder: Agence de presse Meurisse
