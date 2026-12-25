@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Canada,1980s,,,"Wheat on the two big railways went from 14,015 thousand tonnes in 1989 to 20,104 thousand in 1990.",A grain cargo whose volume jumps by several million tonnes between one year and the next.,SHIP-178-055 SHIP-178-007,medium
+Canada,1990s,,,,"Cargo that is heavy but poor against cargo that is light but rich: in 1990 gypsum brought 18,357 thousand dollars for 5,286 thousand tonnes, while cars and chassis brought 290,493 thousand dollars for 1,339 thousand tonnes. Regional demand: the Prairies sent wheat both east to Ontario and west to British Columbia.",SHIP-178-019 SHIP-178-029 SHIP-178-042 SHIP-178-046,medium
