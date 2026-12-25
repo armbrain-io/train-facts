@@ -1796,6 +1796,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: A. Ruger, Chicago Lithographing Co., 1870, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bird%27s-eye-view_of_the_city_of_Sandusky,_Erie_County,_Ohio_1870._LOC_73694516.jpg>
   - Saved as: files/184-034-P1 (stories 184-034, 184-035)
+- **Nickel Plate Road No. 900 at the Mad River & NKP Railroad Museum - May 2008.jpg**
+  - License: CC BY 2.0
+  - Rights holder: NOYB #1
+  - Credit line: NOYB #1, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nickel_Plate_Road_No._900_at_the_Mad_River_&_NKP_Railroad_Museum_-_May_2008.jpg>
+  - Saved as: files/184-036-P1 (stories 184-036)
 - **Maywood Station April 2014.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Adam Moss
@@ -3518,6 +3524,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: NOAA (US government), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Clinch_River.jpg>
   - Saved as: files/21-032-P1 (stories 21-032)
+- **Norfolk and Western Railroad's coal-fired 4-8-4 Class J streamlined locomotive, built in Roanoke in 1950, is on display at the Museum of Transportation, Roanoke, Virginia LCCN2011633294.tif**
+  - License: Public domain
+  - Rights holder: Carol M. Highsmith, Library of Congress
+  - Credit line: Carol M. Highsmith, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Norfolk_and_Western_Railroad's_coal-fired_4-8-4_Class_J_streamlined_locomotive,_built_in_Roanoke_in_1950,_is_on_display_at_the_Museum_of_Transportation,_Roanoke,_Virginia_LCCN2011633294.tif>
+  - Saved as: files/21-033-P1 (stories 21-033)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -3986,6 +3998,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hikki Nagasaki, TrainWeb, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Auto_Train_leaving_Lorton,_October_1993.jpg>
   - Saved as: files/22-010-P2 (stories 22-010)
+- **Adrian, Michigan 1866. LOC 73693418.jpg**
+  - License: Public domain
+  - Rights holder: A. Ruger, Chicago Lithographing Co.
+  - Credit line: A. Ruger, Chicago Lithographing Co., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Adrian,_Michigan_1866._LOC_73693418.jpg>
+  - Saved as: files/23-001-P1 (stories 23-001)
 - **Pioneer CNW 4-2-0.jpg**
   - License: Public domain
   - Rights holder: Unknown author (Library of Congress)
@@ -4010,6 +4028,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: F. J. Bandholts, Library of Congress, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Winterset,_Iowa_-_1907.jpg>
   - Saved as: files/24-001-P1 (stories 24-001)
+- **Pennsylvania Special Pennsylvania Railroad.JPG**
+  - License: Public domain
+  - Rights holder: Pittsburgh Post Card Publishing
+  - Credit line: Pittsburgh Post Card Publishing, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pennsylvania_Special_Pennsylvania_Railroad.JPG>
+  - Saved as: files/25-008-P1 (stories 25-008)
+- **Pennsylvania Special observation car.jpg**
+  - License: Public domain
+  - Rights holder: Pennsylvania Railroad
+  - Credit line: Pennsylvania Railroad, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pennsylvania_Special_observation_car.jpg>
+  - Saved as: files/25-008-P2 (stories 25-008)
 - **Union Depot, Omaha, Nebraska (66662).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4028,6 +4058,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Abbie Rowe, U.S. National Archives, NAID 199960, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:President_Harry_S._Truman_standing_on_the_rear_platform_of_the_presidential_train,_shaking_hands_with_an_unknown_man...._-_NARA_-_199960.jpg>
   - Saved as: files/26-008-P1 (stories 26-008)
+- **GM Aerotrain Number 2 at the Museum of Transportation - September 2013.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Andrew Phelps
+  - Credit line: Andrew Phelps, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:GM_Aerotrain_Number_2_at_the_Museum_of_Transportation_-_September_2013.jpg>
+  - Saved as: files/26-017-P1 (stories 26-017)
+- **Aerotrain Diesel Locomotive.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: artistmac
+  - Credit line: artistmac, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Aerotrain_Diesel_Locomotive.jpg>
+  - Saved as: files/26-017-P2 (stories 26-017)
 - **Ann Arbor AMTK May 1975 5-14.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Lawrence and David Barera
@@ -4082,12 +4124,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Andrew J. Russell; restoration by Adam Cuerden (Yale University Libraries), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg>
   - Saved as: files/27-001-P1 (stories 27-001)
+- **Map showing the location of Sacramento Valley Railroad, Cal. Sacramento, Septr., 1854; T.D. Judah, Chief Engineer. LOC 98688796.jpg**
+  - License: Public domain
+  - Rights holder: Theodore D. Judah, Library of Congress
+  - Credit line: Theodore D. Judah, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Map_showing_the_location_of_Sacramento_Valley_Railroad,_Cal._Sacramento,_Septr.,_1854;_T.D._Judah,_Chief_Engineer._LOC_98688796.jpg>
+  - Saved as: files/27-004-P1 (stories 27-004, 27-005)
 - **60-lb Welsh Pear Rail SVRR 1856.jpg**
   - License: CC BY 3.0
   - Rights holder: Centpacrr (The Cooper Collection of U.S. Railroadiana)
   - Credit line: Centpacrr (The Cooper Collection of U.S. Railroadiana), CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:60-lb_Welsh_Pear_Rail_SVRR_1856.jpg>
-  - Saved as: files/27-007-P1 (stories 27-007)
+  - Saved as: files/27-004-P2 (stories 27-004, 27-007)
 - **Upper Landing at the Cascades, north bank of the Columbia River, Washington, 1867 (WASTATE 1202).jpeg**
   - License: Public domain
   - Rights holder: Carleton Watkins
@@ -4183,7 +4231,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Mangoman88 (rights waived)
   - Credit line: Mangoman88, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Officers_Circle_(Fort_Douglas,_Utah)_-_23_August_2012.JPG>
-  - Saved as: files/28-029-P1 (stories 28-029)
+  - Saved as: files/28-029-P1 (stories 28-029, 28-030, 28-031)
 - **Park City UP Depot 01.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Farragutful

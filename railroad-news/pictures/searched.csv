@@ -339,6 +339,7 @@ id,result,searched,checked_on
 184-031,found,Wikimedia Commons: Baxter Springs Kansas,2026-12-24
 184-034,found,Wikimedia Commons: Sandusky railroad station; Sandusky Ohio 1870,2026-12-24
 184-035,found,Commons: Sandusky (earlier search),2026-12-24
+184-036,found,Commons: Nickel Plate Bellevue Ohio railroad,2026-12-24
 184-038,found,Wikimedia Commons: Maywood station Jersey,2026-12-24
 19-001,found,Wikimedia Commons: Best Friend of Charleston,2026-12-22
 19-002,found,Wikimedia Commons: Portsmouth Roanoke Railroad Suffolk,2026-12-22
@@ -564,6 +565,7 @@ id,result,searched,checked_on
 21-017,found,Commons: Santa Train (earlier search),2026-12-24
 21-031,found,first train Key West 1912,2026-12-24
 21-032,found,Copper Creek Viaduct Clinchfield; Speers Ferry Virginia,2026-12-24
+21-033,found,Commons: Norfolk and Western class J 611 Roanoke,2026-12-24
 211-002,none usable,Wikimedia Commons: Pitt Street horse tram Sydney; Pitt Street Sydney tramway 1860s,2026-12-22
 211-003,"searched, none found",Commons: Sydney tram; steam tram Botany Sydney,2026-12-24
 211-004,found,Doncaster Box Hill tram,2026-12-24
@@ -622,9 +624,11 @@ id,result,searched,checked_on
 22-009,found,Commons: Auto-Train Corporation,2026-12-24
 22-010,found,"Amtrak ""Auto Train"" Lorton",2026-12-24
 22-024,found,Wikimedia Commons: Santa Train Clinchfield; Challenger 3985 Clinchfield 676,2026-12-22
+23-001,found,Commons: Erie Kalamazoo Railroad Toledo Adrian; bird's eye view Adrian Michigan 1866,2026-12-24
 23-002,found,Commons: Pioneer locomotive Galena and Chicago Union,2026-12-24
 23-022,found,Galion Ohio railroad depot,2026-12-24
 24-001,found,Winterset Iowa railroad; Winterset Iowa courthouse,2026-12-24
+25-008,found,Commons: Pennsylvania Special train,2026-12-24
 25-031,found,Wikimedia Commons: Omaha Union Station postcard,2026-12-22
 26-003,found,Wikimedia Commons: Freedom Train 1948,2026-12-22
 26-004,found,Wikimedia Commons: Freedom Train 1948,2026-12-22
@@ -632,6 +636,7 @@ id,result,searched,checked_on
 26-006,found,Wikimedia Commons: Truman September 1948 train campaign,2026-12-22
 26-007,found,Wikimedia Commons: Truman September 1948 train campaign,2026-12-22
 26-008,found,Wikimedia Commons: Truman 1948 campaign train,2026-12-23
+26-017,found,Commons: Aerotrain locomotive museum,2026-12-24
 26-031,found,Commons: Amtrak Turboliner Michigan 197*,2026-12-24
 26-034,found,Wikimedia Commons: American Freedom Train 2101,2026-12-23
 26-038,found,Amtrak Borealis,2026-12-24
@@ -639,6 +644,8 @@ id,result,searched,checked_on
 26-040,found,Wikimedia Commons: Big Boy 4014 September 2024,2026-12-23
 26-041,found,Wikimedia Commons: Big Boy 4014 September 2024,2026-12-23
 27-001,found,Commons: Promontory Summit May 10 1869 Russell,2026-12-24
+27-004,found,Commons: Sacramento Valley Railroad,2026-12-24
+27-005,found,Commons: Sacramento Valley Railroad,2026-12-24
 27-007,found,"Commons: ""Sacramento Valley Railroad""",2026-12-24
 27-010,found,Commons: Cascades Columbia River Watkins 1867,2026-12-24
 27-012,found,Commons: Oregon Pony,2026-12-24
@@ -662,6 +669,8 @@ id,result,searched,checked_on
 28-024,found,"Commons: Salt Lake ""Fort Douglas"" railway locomotive; ""Salt Lake City"" 1891",2026-12-24
 28-028,found,"Commons: ""Fort Douglas"" Utah",2026-12-24
 28-029,found,Wikimedia Commons: Fort Douglas Salt Lake railway; Fort Douglas Utah,2026-12-23
+28-030,found,Commons: Emigration Canyon brewery Wagener; Fort Douglas (earlier search),2026-12-24
+28-031,found,Commons: Red Butte Canyon Utah; Fort Douglas (earlier search),2026-12-24
 28-033,found,"Commons: ""Park City"" Utah railroad depot; mining town 1890s",2026-12-24
 28-036,found,"Commons: ""Hot Springs"" ""Salt Lake City"" Beck; ""Salt Lake City"" 1891",2026-12-24
 28-038,found,Commons: Saltair pavilion Great Salt Lake train,2026-12-24
