@@ -19,3 +19,6 @@
 ## Gaps
 
 - No railway pay by job for East Germany or for West Germany before 1960 or after it, no East German freight rates, no Deutsche Bahn pay for 1994 and 1995, and only fares for the 1940s.
+
+## After the check
+- 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
