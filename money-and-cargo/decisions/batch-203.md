@@ -3,7 +3,7 @@
 ## Sources used
 - Guidebook to Lower Egypt, 1878 (title page): Alexandria to Cairo and Suez train fares, Cairo carriage, donkey, guide, hotel and meal prices.
 - Guidebook to Egypt and the Sudan, 1914 (title page): Helwan, Port Said and Heliopolis fares, Cairo and Port Said cab, hotel and meal prices not used by earlier batches.
-- The Statesman's Year-Book, volumes 1890, 1895 and 1921: railway accounts and traffic. The volume year comes from the library's catalogue; the title pages were not opened. The figures themselves are dated by the pages.
+- The Statesman's Year-Book, volumes 1890, 1895 and 1921: railway accounts and traffic. The check opened the three title pages: they print 1890, 1895 and 1921. The figures themselves are dated by the pages.
 
 ## Choices
 - Guidebook prices are undated, so year is empty and the guide's date is in the summary.
@@ -29,3 +29,6 @@
 
 ## Gaps
 - No freight rates, railway pay or cargo by type were found in the pages read. No accounts for 1894 to 1918 except those of earlier batches.
+
+## After the check
+- 69 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
