@@ -1,0 +1,33 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-197-001,Austria-Hungary,,1885,everyday price,a day's pay without board in Wien (Vienna) (Taglohn ohne Kost),1.30,Gulden,day,"A day's pay without board in Vienna, 1885 average: 1.30 Gulden average day's pay."
+COST-197-002,Austria-Hungary,,1885,everyday price,a day's pay without board in Linz (Taglohn ohne Kost),1.10,Gulden,day,"A day's pay without board in Linz, 1885 average: 1.10 Gulden average day's pay."
+COST-197-003,Austria-Hungary,,1885,everyday price,a day's pay without board in Graz (Taglohn ohne Kost),0.80,Gulden,day,"A day's pay without board in Graz, 1885 average: 0.80 Gulden average day's pay."
+COST-197-004,Austria-Hungary,,1885,everyday price,a day's pay without board in Klagenfurt (Taglohn ohne Kost),0.90,Gulden,day,"A day's pay without board in Klagenfurt, 1885 average: 0.90 Gulden average day's pay."
+COST-197-005,Austria-Hungary,,1885,everyday price,a day's pay without board in Innsbruck (Taglohn ohne Kost),1.50,Gulden,day,"A day's pay without board in Innsbruck, 1885 average: 1.50 Gulden average day's pay."
+COST-197-006,Austria-Hungary,,1885,everyday price,a day's pay without board in Prag (Prague) (Taglohn ohne Kost),0.77,Gulden,day,"A day's pay without board in Prague, 1885 average: 0.77 Gulden average day's pay."
+COST-197-007,Austria-Hungary,,1885,everyday price,a day's pay without board in Czernowitz (Chernivtsi) (Taglohn ohne Kost),0.65,Gulden,day,"A day's pay without board in Chernivtsi, 1885 average: 0.65 Gulden average day's pay."
+COST-197-008,Austria-Hungary,,1885,everyday price,a day's pay without board in Zara (Taglohn ohne Kost),1.20,Gulden,day,"A day's pay without board in Zara, 1885 average: 1.20 Gulden average day's pay."
+COST-197-009,Austria-Hungary,,1885,everyday price,a day's pay with board in Salzburg (Taglohn mit Kost),1.00,Gulden,day,"A day's pay with board in Salzburg, 1885 average: 1.00 Gulden average day's pay."
+COST-197-010,Austria-Hungary,,1885,everyday price,a day's pay with board in Innsbruck (Taglohn mit Kost),1.00,Gulden,day,"A day's pay with board in Innsbruck, 1885 average: 1.00 Gulden average day's pay."
+COST-197-011,Austria-Hungary,,1885,everyday price,a day's pay with board in Klagenfurt (Taglohn mit Kost),0.45,Gulden,day,"A day's pay with board in Klagenfurt, 1885 average: 0.45 Gulden average day's pay."
+COST-197-012,Austria-Hungary,,1885,everyday price,a day's pay with board in Prag (Prague) (Taglohn mit Kost),0.57,Gulden,day,"A day's pay with board in Prague, 1885 average: 0.57 Gulden average day's pay."
+COST-197-013,Austria-Hungary,,1885,everyday price,beef in Wien (Vienna) (Rindfleisch),0.70,Gulden,other: kilogram,"Beef in Vienna, 1885 average: 0.70 Gulden per kilogram."
+COST-197-014,Austria-Hungary,,1885,everyday price,beef in Innsbruck (Rindfleisch),0.70,Gulden,other: kilogram,"Beef in Innsbruck, 1885 average: 0.70 Gulden per kilogram."
+COST-197-015,Austria-Hungary,,1885,everyday price,beef in Graz (Rindfleisch),0.52,Gulden,other: kilogram,"Beef in Graz, 1885 average: 0.52 Gulden per kilogram."
+COST-197-016,Austria-Hungary,,1885,everyday price,beef in Czernowitz (Chernivtsi) (Rindfleisch),0.45,Gulden,other: kilogram,"Beef in Chernivtsi, 1885 average: 0.45 Gulden per kilogram."
+COST-197-017,Austria-Hungary,,1885,everyday price,potatoes in Wien (Vienna) (Kartoffeln),3.34,Gulden,other: hectoliter,"Potatoes in Vienna, 1885 average: 3.34 Gulden per hectoliter."
+COST-197-018,Austria-Hungary,,1885,everyday price,potatoes in Triest (Trieste) (Kartoffeln),5.57,Gulden,other: hectoliter,"Potatoes in Trieste, 1885 average: 5.57 Gulden per hectoliter."
+COST-197-019,Austria-Hungary,,1885,everyday price,potatoes in Troppau (Opava) (Kartoffeln),0.99,Gulden,other: hectoliter,"Potatoes in Opava, 1885 average: 0.99 Gulden per hectoliter."
+COST-197-020,Austria-Hungary,,1885,everyday price,wheat in Triest (Trieste) (Weizen),9.32,Gulden,other: hectoliter,"Wheat in Trieste, 1885 average: 9.32 Gulden per hectoliter."
+COST-197-021,Austria-Hungary,,1885,everyday price,wheat in Wien (Vienna) (Weizen),7.16,Gulden,other: hectoliter,"Wheat in Vienna, 1885 average: 7.16 Gulden per hectoliter."
+COST-197-022,Austria-Hungary,,1885,everyday price,wheat in Lemberg (Lviv) (Weizen),5.39,Gulden,other: hectoliter,"Wheat in Lviv, 1885 average: 5.39 Gulden per hectoliter."
+COST-197-023,Austria-Hungary,,1885,fuel,hard firewood in Wien (Vienna) (Holz hartes),5.82,Gulden,other: stacked cubic meter (Raum-Meter),"Hard firewood in Vienna, 1885 average: 5.82 Gulden per stacked cubic meter."
+COST-197-024,Austria-Hungary,,1885,fuel,hard firewood in Klagenfurt (Holz hartes),3.45,Gulden,other: stacked cubic meter (Raum-Meter),"Hard firewood in Klagenfurt, 1885 average: 3.45 Gulden per stacked cubic meter."
+COST-197-025,Austria-Hungary,,1885,fuel,hard firewood in Lemberg (Lviv) (Holz hartes),3.67,Gulden,other: stacked cubic meter (Raum-Meter),"Hard firewood in Lviv, 1885 average: 3.67 Gulden per stacked cubic meter."
+COST-197-026,Austria-Hungary,,1885,everyday price,hay in Innsbruck (Heu),5.90,Gulden,other: 100 kilograms (Meter-Centner),"Hay in Innsbruck, 1885 average: 5.90 Gulden per metric hundredweight."
+COST-197-027,Austria-Hungary,,1885,everyday price,hay in Lemberg (Lviv) (Heu),1.81,Gulden,other: 100 kilograms (Meter-Centner),"Hay in Lviv, 1885 average: 1.81 Gulden per metric hundredweight."
+COST-197-028,Austria-Hungary,,1900,everyday price,carp in Wien (Vienna) (Karpfen),1.9,Kronen,other: kilogram,Carp at the Vienna market cost 1.9 Kronen a kilogram on average in 1900.
+COST-197-029,Austria-Hungary,,1900,everyday price,carp in Graz (Karpfen),1.5,Kronen,other: kilogram,Carp at the Graz market cost 1.5 Kronen a kilogram on average in 1900.
+COST-197-030,Austria-Hungary,,1900,everyday price,trout in Wien (Vienna) (Forellen),9.8,Kronen,other: kilogram,Trout at the Vienna market cost 9.8 Kronen a kilogram on average in 1900.
+COST-197-031,Austria-Hungary,,1900,everyday price,trout in Salzburg (Forellen),6.0,Kronen,other: kilogram,Trout at the Salzburg market cost 6.0 Kronen a kilogram on average in 1900.
+COST-197-032,Austria-Hungary,,1900,everyday price,pike in Wien (Vienna) (Hechte),2.4,Kronen,other: kilogram,Pike at the Vienna market cost 2.4 Kronen a kilogram on average in 1900.
