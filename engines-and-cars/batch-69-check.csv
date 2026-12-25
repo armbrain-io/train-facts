@@ -1,0 +1,141 @@
+id,field,old value,new value,reason
+RS-069-001,summary,"The class B was a two-cylinder locomotive for heavy express and fast freight trains, with 96 bought by the Swedish State Railways. Engine B 1429, built by Motala in 1919, is 19.5 metres long and allowed 90 km/h forward.","The class B was a 4-6-0 for heavy express and fast freight trains, with 96 bought by the Swedish State Railways and three more built later for a private railway. Engine B 1429 is 19.5 metres long and was allowed 90 km/h forward and 60 km/h in reverse.","summary said things no fact in the record supported, or left out a disagreement"
+RS-069-002,kind fact added,,"steam (four-cylinder compound, superheated)",supports the compound tag
+RS-069-003,known_faults fact value,oil firing not very successful; fires damaged some engines,oil firing not very successful,value fitted to its own quote
+RS-069-003,known_faults fact value,fires linked to oil firing,some engines damaged in fires related to oil firing,value fitted to its own quote
+RS-069-003,known_faults,oil firing not very successful; fires damaged some engines; fires linked to oil firing,oil firing not very successful; some engines damaged in fires related to oil firing,duplicate wording
+RS-069-003,retired fact value,to the strategic reserve in the 1960s; four withdrawn in 1973,to the strategic reserve in the 1960s,value fitted to its own quote
+RS-069-003,retired fact value,1973 (four engines),four withdrawn in 1973,value fitted to its own quote
+RS-069-003,retired fact added,,other six in the reserve until 1990,completes the retirement dates
+RS-069-003,retired,to the strategic reserve in the 1960s; four withdrawn in 1973; 1973 (four engines),to the strategic reserve in the 1960s; four withdrawn in 1973; other six in the reserve until 1990,duplicate wording; 1990 added from the same page
+RS-069-004,first_built fact value,No. 1923 built 1952 (class start date not found),1952 (delivered),museum page gives delivery years for the whole class
+RS-069-004,first_built fact exact_quote,"Nydqvist & Holm AB, 1952","The locomotives were delivered in 1952–1953, and S1 1923 was part of this delivery.",museum page gives delivery years for the whole class
+RS-069-004,first_built,No. 1923 built 1952 (class start date not found),1952 (delivered),museum page gives delivery years for the whole class
+RS-069-004,last_built fact added,,1953 (delivered),museum page gives delivery years for the whole class
+RS-069-004,last_built,,1953 (delivered),museum page gives delivery years for the whole class
+RS-069-004,kind fact added,,steam (tank locomotive),supports the tank tag
+RS-069-004,tags,,tank,museum calls it a tank locomotive
+RS-069-004,survivors_today fact exact_quote,It then became a museum locomotive and was parked next to the station in Sveg for many years.,"In the 1990s, the locomotive ended up at the Swedish Railway Museum after a renovation in Grängesberg.","old quote was about Sveg, not the museum"
+RS-069-004,summary,"The class S1 was a steam locomotive for both passenger and freight work, and SJ bought 20. Engine 1923, built in 1952, is 14 metres long and was allowed 80 km/h in both directions.","The class S1 was a tank locomotive for both passenger and freight work, and SJ bought 20, delivered in 1952 and 1953. Engine 1923 is 14 metres long and was allowed 80 km/h in both directions.",museum page gives delivery years for the whole class
+RS-069-005,railroad fact exact_quote,They met SJ's expectations and a total of 64 locomotives of this model were purchased.,They met SJ’s expectations and a total of 64 locomotives of this model were purchased.,page uses a curly apostrophe
+RS-069-005,first_built fact value,No. 576 built 1900 (class start date not found),"1900 (No. 576, of the first production series)",page places No. 576 in the first production series
+RS-069-005,first_built,No. 576 built 1900 (class start date not found),"1900 (No. 576, of the first production series)",page places No. 576 in the first production series
+RS-069-005,first_built fact added,,No. 576 is of the first production series,supports the row
+RS-069-005,what_it_pulled fact value,heavy shunting; pushing ore trains,heavy shunting; pushing on the Iron Ore Line,fitted to quote
+RS-069-005,what_it_pulled,heavy shunting; pushing ore trains,heavy shunting; pushing on the Iron Ore Line,fitted to quote
+RS-069-006,name fact value,"SJ class K (Ka, Kd)","SJ class Kd (later Ka, K)",museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-006,name,"SJ class K (Ka, Kd)","SJ class Kd (later Ka, K)",museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-006,other_names,SJ litt K; SJ Ka; SJ Kd; Ka 692; Kd 390,SJ Kd1; SJ Kd2; SJ Ka; SJ K; Ka 692; Kd 390,museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-006,first_built fact value,No. 390 in use from 1890 (class start date not found),1890,museum page gives class build years
+RS-069-006,first_built fact exact_quote,Användning: 1890 - 1911,Från 1890 till 1902 byggdes 139 stycken.,museum page gives class build years
+RS-069-006,first_built fact english_translation,Use: 1890 - 1911,"From 1890 to 1902, 139 were built.",museum page gives class build years
+RS-069-006,first_built,No. 390 in use from 1890 (class start date not found),1890,museum page gives class build years
+RS-069-006,last_built fact added,,1902,museum page gives class build years
+RS-069-006,last_built,,1902,museum page gives class build years
+RS-069-006,name fact added,,"Kd, a variant developed at Swedish works from the K engines",museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-006,name fact added,,Ka for engines modernised with superheaters in the 1920s,museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-006,number_built fact value,139 (whole class),139 (whole Kd class),museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-006,number_built,139 (whole class),139 (whole Kd class),museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-006,length fact value,14100.0 mm (Kd 390 with tender),14100.0 mm (Kd 390),page does not say the length includes the tender
+RS-069-006,length,"14100.0 mm (Kd 390 with tender); 14.6 metres (Ka 692, later three-axle tender)","14100.0 mm (Kd 390); 14.6 metres (Ka 692, later three-axle tender)",page does not say the length includes the tender
+RS-069-006,summary,"The class K was a freight locomotive used on most Swedish State Railways lines, with 139 built. Two are in the Swedish Railway Museum's collection: Kd 390 of 1890 and Ka 692 of 1901.","The class Kd was a freight locomotive developed at Swedish works, with 139 built from 1890 to 1902. Many were modernised with superheaters in the 1920s as class Ka, and Kd 390 and Ka 692 are in the Swedish Railway Museum's collection.",museum separates the German-built K engines from the Kd variant; the count of 139 is for the Kd
+RS-069-007,length fact value,16405.0 mm (Tb 864 with tender),16405.0 mm (Tb 864),page does not say the length includes the tender
+RS-069-007,length,16405.0 mm (Tb 864 with tender),16405.0 mm (Tb 864),page does not say the length includes the tender
+RS-069-007,fuel_or_current fact value,"peat powder (Tb 864, converted during the First World War trials)","peat powder (Tb 864, converted)",war date is in another sentence
+RS-069-007,fuel_or_current fact added,,peat-powder trials near Nässjö in the First World War,supports the row
+RS-069-007,survivors_today fact added,,Tb 864 passed to the Railway Museum in 1932,supports the summary
+RS-069-009,maker fact value,"Beyer, Peacock & Co, Manchester","Beyer, Peacock & Co, Manchester (No. 93)","page names Beyer, Peacock for No. 93 but does not say who built all 51"
+RS-069-009,maker,"Beyer, Peacock & Co, Manchester","Beyer, Peacock & Co, Manchester (No. 93)","page names Beyer, Peacock for No. 93 but does not say who built all 51"
+RS-069-009,summary,"The class G was a freight locomotive by Beyer, Peacock of Manchester for the Swedish State Railways, with 51 built. The engines later worked on the ore line between Gällivare and Luleå, and No. 93 Jernsida was kept for the railway museum.","The class G was a freight locomotive of the Swedish State Railways, with 51 built; No. 93 Jernsida came from Beyer, Peacock of Manchester. The engines later worked on the ore line between Gällivare and Luleå, and No. 93 was kept for the railway museum.","page names Beyer, Peacock for No. 93 but does not say who built all 51"
+RS-069-010,retired fact added,,1899 (set aside),same page gives 1890 and 1899
+RS-069-010,retired,1890,1890 (taken out of traffic); 1899 (set aside),same page gives 1890 and 1899
+RS-069-010,survivors_today fact added,,little altered since it was made,supports the summary
+RS-069-010,summary,"Trollhättan was the first locomotive built at Nydqvist & Holm, made for the 1219 mm gauge Uddevalla-Vänersborg-Herrljunga railway. The museum calls it Sweden's first museum locomotive and says it is little altered.","Trollhättan was the first locomotive built at Nydqvist & Holm, made for the 1219 mm gauge Uddevalla-Vänersborg-Herrljunga railway. The museum says it is little altered, and gives both 1890 and 1899 for the end of its work.","summary said things no fact in the record supported, or left out a disagreement"
+RS-069-011,summary,"This Bergslagernas type of 1901 was made for light, fast trains. No. 51 of 1904 was sold to Nässjö-Oskarshamn in 1941, later became SJ C7 1774, and has been put back in running order.","This Bergslagernas type of 1901 was made for light, fast trains and was allowed 90 km/h. No. 51 of 1904, later SJ C7 1774, was taken out of service in 1953 and has been put back in running order.","summary said things no fact in the record supported, or left out a disagreement"
+RS-069-012,what_it_pulled fact value,heavy trains and expresses on the Dovre line,heavy trains on the Dovre line,quote does not mention expresses
+RS-069-012,what_it_pulled fact added,,"southbound express on the Dovre line, 1935",supports expresses in the row
+RS-069-012,kind fact added,,steam (four-cylinder superheated compound),supports the compound tag and summary
+RS-069-012,summary,"Type 49, called Dovregubben, was a four-cylinder compound 2-8-4 made for the Dovre line, and seven were built in three versions. The early engines had many defects, and No. 470 is kept at the Norwegian Railway Museum.","Type 49, called Dovregubben, was a four-cylinder compound 2-8-4 for the Dovre line, and seven were built in three versions. The first three had many defects, sources give about 2,400 or 2,600 hp, and No. 470 is kept at the Norwegian Railway Museum.",power disagreement added
+RS-069-013,last_built fact added,,1917 (box on the same page),same page disagrees with itself
+RS-069-013,last_built,1919,1919 (text); 1917 (box on the same page),same page disagrees with itself
+RS-069-013,summary,"Type 21 was a Norwegian 2-6-0 for light or short trains on track that could not take heavier engines. It was the last steam type NSB used in ordinary traffic, and the Krøderen heritage line runs No. 225.","Type 21 was a Norwegian 2-6-0 for light or short trains on track that could not take heavier engines, built from 1904 to 1919, though one list gives 1917. It was the last steam type NSB used in ordinary traffic, and the Krøderen heritage line runs No. 225.",disagreement added
+RS-069-014,name fact value,"Urskog-Høland Railway type XXIX (Setskogen, Høland, Prydz)","Prydz, No. 7 (NSB type XXIXb)",museum uses XXIXa for Høland and XXIXb for Prydz only; nothing puts Setskogen in type XXIX
+RS-069-014,name,"Urskog-Høland Railway type XXIX (Setskogen, Høland, Prydz)","Urskog-Høland Railway 2-6-2 engines Setskogen, Høland and Prydz",museum uses XXIXa for Høland and XXIXb for Prydz only; nothing puts Setskogen in type XXIX
+RS-069-014,name fact added,,"Høland, No. 6 (type XXIXa)",museum uses XXIXa for Høland and XXIXb for Prydz only; nothing puts Setskogen in type XXIX
+RS-069-014,name fact added,,"Setskogen, No. 4 (model for the later engines)",why the engines share a record
+RS-069-014,maker fact added,,Hartmann (Høland),maker of Høland had no quote
+RS-069-014,maker fact value,"Hartmann (Setskogen, Høland)",Hartmann (Setskogen),quote covers Setskogen only
+RS-069-014,number_built fact value,3,"3 (printed for No. 7, type XXIXb; engines counted not named)","printed on the page for No. 7; Nos. 5, 6 and 7 are the alike engines, so it cannot be read as these three"
+RS-069-014,number_built,3,"3 (printed for No. 7, type XXIXb; engines counted not named)","printed on the page for No. 7; Nos. 5, 6 and 7 are the alike engines, so it cannot be read as these three"
+RS-069-014,summary,"These three small 2-6-2 locomotives worked the 750 mm gauge Urskog-Høland railway: Setskogen of 1909, Høland of 1925 and Prydz of 1950. All three stayed in use until the line closed in 1960 and are kept by museums.","These small 2-6-2 locomotives worked the 750 mm gauge Urskog-Høland railway: Setskogen of 1909, which was the model for later deliveries, Høland of 1925 and Prydz of 1950. They differ in weight and pulling force, and the museum railway calls itself the only one in Norway with three working steam locomotives.",museum uses XXIXa for Høland and XXIXb for Prydz only; nothing puts Setskogen in type XXIX
+RS-069-015,summary,"Type XXI was a small tank engine made for the 1,067 mm gauge Setesdal line in Norway, with four built between 1894 and 1912. It normally worked the freight trains, and No. 2 was having a major overhaul in 2022.","Type XXI was a tank engine for the 1,067 mm gauge Setesdal line in Norway, with four built between 1894 and 1912. It normally worked the freight trains, and museum papers give its design speed as 40 km/h or 30 km/h.",speed disagreement added
+RS-069-016,number_built fact added,,130 (text of the same page),same page disagrees with itself
+RS-069-016,number_built,133 (listed as number in class),133 (listed as number in class); 130 (text of the same page),same page disagrees with itself
+RS-069-016,survivors_today fact value,Several preserved in Sweden; count not captured (page as retrieved 2026-12-21),11 E preserved in Sweden (page as retrieved 2026-12-21),page gives counts
+RS-069-016,survivors_today fact exact_quote,have been preserved in Sweden.,11 E,page gives counts
+RS-069-016,survivors_today fact added,,26 E2 preserved in Sweden (page as retrieved 2026-12-21),page gives counts
+RS-069-016,survivors_today,Several preserved in Sweden; count not captured (page as retrieved 2026-12-21),11 E and 26 E2 preserved in Sweden (page as retrieved 2026-12-21),page gives counts
+RS-069-016,summary,"The class E was a Swedish 0-8-0 built between 1907 and 1920 with a low axle load, for mixed work in Norrland and heavy freight in southern Sweden. Ninety were rebuilt with two leading wheels as class E2 between 1935 and 1951.",The class E was a Swedish 0-8-0 built between 1907 and 1920 for mixed work in Norrland and heavy freight in southern Sweden; one page gives both 130 and 133 built. Ninety were rebuilt with two leading wheels as class E2 between 1935 and 1951.,"summary said things no fact in the record supported, or left out a disagreement"
+RS-069-018,kind quote,Canada-lokomotivernes hovedtype var oprindelig konstrueret nogle år tidligere af Alexander Allen,"nedsættelse af kedeltrykket fra de 7,7 kg/cm2 til 7,0 kg/cm2",old quote did not show steam
+RS-069-018,name quote,blev canada-lokomotiverne tildelt litra A,"Da statsbanerne omnummererede til bogstavbetegnelse i 1879, blev canada-lokomotiverne tildelt litra A.",fuller quote shows the year
+RS-069-019,survivors_today,"P 917 (Hanomag 1909) and P 931 (BMAG 1910), plus rebuilt Pr 908, held by the Danish Railway Museum (list published 2018, checked 25 December 2026)","P 917 (Hanomag 1909) and P 931 (BMAG 1910), plus rebuilt PR 908, held by the Danish Railway Museum (list dated 4 April 2022, checked 25 December 2026)",article page does not print its year; museum list of 2022 opened and used instead
+RS-069-019,survivors_today quote,P 917 Hanomag 1909 DSB Kørsel,P 917* Hanomag 1909 DSB,re-sourced to dated museum list
+RS-069-019,survivors_today fact,,"P 917 (Hanomag 1909) and P 931 (BMAG 1910), plus rebuilt PR 908, held by the Danish Railway Museum (list dated 4 April 2022, checked 25 December 2026) | P 931 BMAG 1910 DSB",added from opened page
+RS-069-019,survivors_today fact,,"P 917 (Hanomag 1909) and P 931 (BMAG 1910), plus rebuilt PR 908, held by the Danish Railway Museum (list dated 4 April 2022, checked 25 December 2026) | PR 908 Hanomag/DSB 1908 DSB",added from opened page
+RS-069-019,number_built quote,P901–P933,33,direct count cell instead of number range
+RS-069-019,summary,"Hanomag and Schwartzkopff built 33 of these 4-4-2 express engines for the Danish State Railways between 1907 and 1910. Two survive as built, together with one of the rebuilt PR engines.","Hanomag and Schwartzkopff built 33 of these 4-4-2 express engines for the Danish State Railways between 1907 and 1910. The Danish Railway Museum holds P 917 and P 931, together with one of the rebuilt PR engines.","""as built"" not in a source"
+RS-069-020,railroad quote,LEMMINKÄINEN had the distinction of hauling the inauguration train to Hämeenlinna on 31 January 1862.,LEMMINKÄINEN had the distinction of hauling the inauguration train to Hämeenlinna on 31 January 1862,"page has a semicolon, not a full stop"
+RS-069-021,retired,1920s,1925-28,"Finnish text of the same page is more exact than ""in the 1920s"""
+RS-069-021,retired fact,,1925-28 | Kaikki B1-veturit hylättiin muutaman vuoden sisällä 1925–28.,added from opened page
+RS-069-021,summary,"Beyer, Peacock built these wood-burning saddle tanks for Finland from 1868 to 1890, and they spent most of their lives shunting. They were withdrawn in the 1920s, and no. 9 is in the Finnish Railway Museum.","Beyer, Peacock built these small wood-burning saddle tanks for Finland from 1868 to 1890, and they proved their worth in shunting. They were withdrawn in 1925-28, and no. 9 is in the Finnish Railway Museum.","""most of their lives"" not quoted; dates tightened; ""small"" kept out of facts"
+RS-069-022,wheel_arrangement,six-coupled,0-6-0,page caption prints 0–6–0
+RS-069-022,wheel_arrangement quote,This typically British six-coupled design was chosen for maximum tractive effort.,C1 class 0–6–0 no. 27 on the swing bridge at the Market Square in Helsinki in 1907.,caption prints the arrangement
+RS-069-022,kind quote,"Originally, a mechanical screw brake was the only means of engine braking",until a steam brake was fitted,old quote did not show steam
+RS-069-022,why_replaced quote,Gradually main line demands outclassed these engines.,Gradually main line demands outclassed these engines,page has no full stop here
+RS-069-023,number_built,,"6 (five of an older design, one modernised)",page breaks the total down: five F1s plus one F1
+RS-069-023,number_built fact,,"6 (five of an older design, one modernised) | Five of the locomotives were to an older design (all F1s) and three to a slightly modernised one (one F1 and two Vk6s).",added from opened page
+RS-069-023,other_names,"nos. 71-72 (later 115-116), 132-133",added nos. 63-64,same page
+RS-069-024,maker,"Tampella, Tampere",Tampella,quoted text names no town
+RS-069-025,kind quote,The six-coupled L1s were simple expansion engines using Walschaerts valve gear,Nos. 530–544 and 656–670 used saturated steam whilst nos. 787–799 were superheated.,quote now shows steam
+RS-069-025,wheel_arrangement quote,"L1 class 0–6–0T no. 530, the first of the class to be constructed",ousted from the larger marshalling yards by L1/Vr1 class 0–6–0Ts.,old caption not found on two fetches; same society’s B1 page used
+RS-069-025,fuel_or_current quote,nos. 787–793 and 796–799 (coal) and nos. 794–795 (wood).,nos. 787–793 and 796–799 (coal) and nos. 794–795 (wood),page has no full stop here
+RS-069-025,number_built,15 in the first order plus 28 more,43 (15 in the first order plus 28 more),"total printed on Wikipedia, agrees with 15 + 28"
+RS-069-025,number_built fact,,43 (15 in the first order plus 28 more) | 43,added from opened page
+RS-069-025,survivors_today,"No. 669 (Hanomag, 1923) in the Finnish Railway Museum (page copy dated 14 September 2026)","No. 669 in the Finnish Railway Museum, among others listed (page copy dated 21 December 2026)",builder-cell quote replaced by a quote naming the engine
+RS-069-025,survivors_today quote,Hannoversche Maschinenbau,"669 Finnish Railway Museum, 670 Imatra",old quote was only the builder cell
+RS-069-025,tags,,preserved,survivors listed
+RS-069-025,summary,"Tampella and Hanomag built these 0-6-0 tank engines for shunting on the Finnish State Railways from 1913 to 1927. Diesels replaced them, and no. 669 is in the Finnish Railway Museum.","Tampella and Hanomag built 43 of these 0-6-0 tank engines for shunting on the Finnish State Railways from 1913 to 1927. Diesels replaced them, and no. 669 is in the Finnish Railway Museum.",total added
+RS-069-026,wheel_arrangement quote,following discussions with Hanomag the decision fell on a 2–8–2T for suburban traffic.,following discussions with Hanomag the decision fell on a 2–8–2T for suburban traffic,sentence goes on; full stop removed
+RS-069-026,replaced_by quote,after Sr12 class diesel-hydraulics nos. 2701–2712 were allocated to Helsinki.,after Sr12 class diesel-hydraulics nos. 2701–2712 were allocated to Helsinki,sentence goes on; full stop removed
+RS-069-028,summary,"Tampella and Lokomo built 22 of these 4-6-2 express engines for the Finnish State Railways between 1937 and 1957. Diesels took over from 1963, the class was withdrawn by 1974, and most engines are preserved.","Tampella and Lokomo built 22 of these 4-6-2 express engines for the Finnish State Railways up to 1957; the first year is given as 1937 by one source and 1939 by another. Diesels started to replace them in 1963, the class was withdrawn in 1968-74, and 16 are listed as preserved.",disagreement on first year must be stated
+RS-069-028,maker quote,"Tampella erected nos. 1000–1011 and 1020–1021, and Lokomo nos. 1012–1019.","two express passenger engines, large in comparison with previous VR locomotives, were ordered from Lokomo in 1936",the number split quoted before is contradicted by the Finnish text and captions of the same page
+RS-069-029,last_built quote,"built by Tampella in 1957, was the last member of the class",Tr1 1096 was the last steam locomotive manufactured for VR in 1957.,old caption quote not found on two fetches
+RS-069-029,weight,157 tonnes,157 tonnes (listed as locomotive weight),label of the cell is Loco weight
+RS-069-030,name quote,The last member of the O1 class 0–10–0Ts was no. 756.,The last member of the O1 class 0–10–0Ts was no. 756,sentence goes on
+RS-069-030,wheel_arrangement quote,The last member of the O1 class 0–10–0Ts was no. 756.,The last member of the O1 class 0–10–0Ts was no. 756,sentence goes on
+RS-069-030,country quote,This was the first time a five-coupled locomotive was employed in Finland.,This was the first time a five-coupled locomotive was employed in Finland,sentence goes on
+RS-069-030,what_it_pulled quote,these engines were not used in line service.,VR had Hanomag design a similar heavy shunting engine with as many common parts as possible.,old quote did not show shunting
+RS-069-030,replaced_by quote,"When the heavy shunting class Vr12 (Dr14) diesels arrived from 1969 onwards, Vr3s were drafted for short periods to other yards.","When the heavy shunting class Vr12 (Dr14) diesels arrived from 1969 onwards, Vr3s were drafted for short periods to other yards",sentence goes on
+RS-069-030,summary,"Hanomag designed this ten-coupled tank engine for heavy shunting in Finland; one came from Hanomag and four from Tampella, delivered in 1926. Diesels displaced the class from 1969, and no. 755 worked its last turn in August 1975.","Hanomag designed this ten-coupled tank engine for heavy shunting in Finland; one was ordered from Hanomag and four from Tampella, the latter delivered in 1926. Diesels arrived from 1969, and no. 755 worked its final turn in August 1975.",wording kept to the quotes
+RS-069-031,maker,"Hohenzollern, Düsseldorf (first three); last 11 by Latvian railway workshops","Hohenzollern (3), Krupp (3), Henschel (3); last 11 by Latvian railway workshops",Krupp and Henschel were missing
+RS-069-031,maker fact,,"Hohenzollern (3), Krupp (3), Henschel (3); last 11 by Latvian railway workshops | Hohenzollern (231-233) Krupp (234-236) Henschel & Sohn (237-239)",added from opened page
+RS-069-031,wheel_arrangement,,2-2-2T,"infobox prints 2-2-2T, and text says one driving axle"
+RS-069-031,wheel_arrangement fact,,2-2-2T | 2-2-2T,added from opened page
+RS-069-031,wheel_arrangement fact,,2-2-2T | it was the only steam locomotive in Poland with one driving axle,added from opened page
+RS-069-031,track_gauge,,"1,524 mm (could be fitted for 1,435 mm)",infobox
+RS-069-031,track_gauge fact,,"1,524 mm (could be fitted for 1,435 mm) | 1,524 mm (5 ft)",added from opened page
+RS-069-031,tags,,single-driver,one driving axle quoted
+RS-069-032,designer,,"A. Borsig works, Berlin-Tegel","journal Eesti Raudtee no. 2, 1931 (no. 151)"
+RS-069-032,designer fact,,"A. Borsig works, Berlin-Tegel | Veduri kavand on koostatud A. Borsigi (Berlin-Tegel) tehase poolt",added from opened page
+RS-069-032,weight,,"27,675 kg empty, 30,875 kg in working order (no. 151)","journal Eesti Raudtee no. 2, 1931 (no. 151)"
+RS-069-032,weight fact,,"27,675 kg empty, 30,875 kg in working order (no. 151) | töötavas seisukorras — 30875 kg",added from opened page
+RS-069-032,weight fact,,"27,675 kg empty, 30,875 kg in working order (no. 151) | 27675 kg (kava järgi 28000 kg)",added from opened page
+RS-069-032,top_speed,,maximum: 40 km/h,"journal Eesti Raudtee no. 2, 1931 (no. 151)"
+RS-069-032,top_speed fact,,maximum: 40 km/h | Veduri suurim kiirus — 40 km /t.,added from opened page
+RS-069-032,what_it_pulled,,rated for 260 gross tonnes at 15 km/h up a 10 per mille grade,"journal Eesti Raudtee no. 2, 1931 (no. 151)"
+RS-069-032,what_it_pulled fact,,rated for 260 gross tonnes at 15 km/h up a 10 per mille grade | tema vedada võib 15 km /t. kiirusega 260 brutto/t. rongi,added from opened page
+RS-069-032,capacity,,"6 tonnes water, 8 tonnes oil shale (tender)","journal Eesti Raudtee no. 2, 1931 (no. 151)"
+RS-069-032,capacity fact,,"6 tonnes water, 8 tonnes oil shale (tender) | Põlevkivi m a h u tu s..................... 8 t.",added from opened page
+RS-069-032,capacity fact,,"6 tonnes water, 8 tonnes oil shale (tender) | 6 tons",added from opened page
+RS-069-032,maker fact,,"Franz Krull, Tallinn | A/S. „Franz Krulli“ tehaselt",added from opened page
+RS-069-032,summary,"Franz Krull of Tallinn built 16 of these 750 mm gauge engines for Estonian Railways between 1931 and 1940, and they burned oil shale. None survives, and the last was scrapped in 1980.","Franz Krull of Tallinn built 16 of these 750 mm gauge, oil-shale-burning engines for Estonian Railways between 1931 and 1940, to a design by Borsig of Berlin. None survives, and the last was scrapped in 1980.",designer added

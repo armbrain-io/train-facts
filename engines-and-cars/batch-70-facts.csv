@@ -1,0 +1,449 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-070-001,name,SJ Litt A No. 1 first-class carriage (1856),,,https://digitaltmuseum.se/021028426692/personvagn,museum,Litt A Nr 1,Class A No. 1
+RS-070-001,kind,passenger car,,,https://digitaltmuseum.se/021028426692/personvagn,museum,Personvagn,Passenger car
+RS-070-001,country,Sweden,,,https://digitaltmuseum.se/021028426692/personvagn,museum,Statens Järnvägar,(Swedish) State Railways
+RS-070-001,railroad,Statens Järnvägar (SJ),,,https://digitaltmuseum.se/021028426692/personvagn,museum,Statens Järnvägar,(Swedish) State Railways
+RS-070-001,maker,"Lauenstein, Hamburg",,,https://digitaltmuseum.se/021028426692/personvagn,museum,byggdes 1856 av Lauenstein i Hamburg.,was built in 1856 by Lauenstein in Hamburg.
+RS-070-001,first_built,1856,,1856,https://digitaltmuseum.se/021028426692/personvagn,museum,Tillverkningsår: 1856,Year of manufacture: 1856
+RS-070-001,length,"6,8 meter over buffers",m,,https://digitaltmuseum.se/021028426692/personvagn,museum,"Längd över buffertar: 6,8 meter",Length over buffers: 6.8 metres
+RS-070-001,weight,"5,7 ton (loading not stated)",ton,,https://digitaltmuseum.se/021028426692/personvagn,museum,"Vikt: 5,7 ton",Weight: 5.7 tonnes
+RS-070-001,capacity,24 seats,,,https://digitaltmuseum.se/021028426692/personvagn,museum,Antal sittplatser: 24,Number of seats: 24
+RS-070-001,survivors_today,"One, kept by the Swedish Railway Museum (checked 2026-12-25)",,,https://digitaltmuseum.se/021028426692/personvagn,museum,museets bevarade vagn,the museum's preserved carriage
+RS-070-002,name,SJ A3a day and sleeping carriage (No. 650),,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Sitt- och sovvagn,Seating and sleeping carriage
+RS-070-002,kind,passenger car,,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Sitt- och sovvagn,Seating and sleeping carriage
+RS-070-002,country,Sweden,,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,överlämnades till Järnvägsmuseum (numera Järnvägsmuseet),was handed over to the Railway Museum (now Järnvägsmuseet)
+RS-070-002,maker,"AG Norddeutsche Fabrik für Eisenbahn-Betriebs-Material, Berlin",,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,"Tillverkare: AG Norddeutscher Fabrik für Eisenbahnbetrieb, Berlin","Maker: AG Norddeutscher Fabrik für Eisenbahnbetrieb, Berlin"
+RS-070-002,first_built,1875 (No. 650),,1875,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Produktion: 1875,Production: 1875
+RS-070-002,number_built,34 (this type),,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Tillverkat antal: 34,Number made: 34
+RS-070-002,length,8500.0 mm,mm,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,8500.0 mm,
+RS-070-002,capacity,"18 seats, five of them in the ladies' compartment",,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Antal sittplatser: 18 (varav fem i damkupé),Number of seats: 18 (five of them in the ladies' compartment)
+RS-070-002,capacity,"7 berths, one of them in the ladies' compartment",,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Antal liggplatser: 7 (varav en i damkupén),Number of berths: 7 (one of them in the ladies' compartment)
+RS-070-002,what_it_pulled,Night trains,,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Vagntypen var avsedd för nattåg,The carriage type was meant for night trains
+RS-070-002,retired,1926 (No. 650),,1926,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,Först 1926 togs den ur trafik,Only in 1926 was it taken out of service
+RS-070-002,survivors_today,"No. 650, Swedish Railway Museum (checked 2026-12-25)",,,https://digitaltmuseum.se/021028367857/sitt-och-sovvagn,museum,överlämnades till Järnvägsmuseum (numera Järnvägsmuseet),was handed over to the Railway Museum (now Järnvägsmuseet)
+RS-070-003,name,"East Coast Line (OKB) BCo first and third class carriage, later SJ BCo6b / ABo6c",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,Combination first and second class carriage ABo6c 2971,
+RS-070-003,name,"OKB Bco 58, later SJ BCo6b 2978",,,https://digitaltmuseum.se/021028368449/sittvagn,museum,OKB Bco 58 1926-1933,
+RS-070-003,kind,passenger car,,,https://digitaltmuseum.se/021028368449/sittvagn,museum,Sittvagn,Seating carriage
+RS-070-003,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,It was built back in 1926 for the East Coast Line (Ostkustbanan).,
+RS-070-003,railroad,"Ostkustbanan (OKB, East Coast Line)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,It was built back in 1926 for the East Coast Line (Ostkustbanan).,
+RS-070-003,railroad,SJ from 1933,,1933,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,SJ took over the carriages in 1933,
+RS-070-003,maker,"Gothaer Waggonfabrik AG, Gotha",,,https://digitaltmuseum.se/021028368449/sittvagn,museum,"Gothaer Waggonfabrik AG i Gotha, Thüringen 1926.","Gothaer Waggonfabrik AG in Gotha, Thuringia, 1926."
+RS-070-003,maker,"Waggon- und Maschinenbau AG, Görlitz (same museum's specification list)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,"Waggon- und Maschinenbau AG, Görlitz, 1926.",
+RS-070-003,first_built,1926,,1926,https://digitaltmuseum.se/021028368449/sittvagn,museum,Produktion: 1926,Production: 1926
+RS-070-003,number_built,9 (this type),,,https://digitaltmuseum.se/021028368449/sittvagn,museum,Totalt nio vagnar av denna typ tillverkades,Nine carriages of this type were made in total
+RS-070-003,wheel_arrangement,bogie,,,https://digitaltmuseum.se/021028368449/sittvagn,museum,Grön boggivagn med dragspelsbälgar.,Green bogie carriage with concertina gangway bellows.
+RS-070-003,length,21180.0 mm over buffers (No. 2978),mm,,https://digitaltmuseum.se/021028368449/sittvagn,museum,21180.0 mm,
+RS-070-003,length,21.2 metres (No. 2971),m,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,21.2 metres,
+RS-070-003,weight,40.0 ton (loading not stated),ton,,https://digitaltmuseum.se/021028368449/sittvagn,museum,40.0 ton,
+RS-070-003,top_speed,130 km/h maximum permitted (No. 2971),km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,130 km/h,
+RS-070-003,capacity,As built: 24 first-class seats in four compartments,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,There were originally 24 seats in first class divided into four compartments,
+RS-070-003,capacity,45 third-class seats in two saloons,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,45 seats in third class divided into two saloons.,
+RS-070-003,retired,1978 (No. 2978),,1978,https://digitaltmuseum.se/021028368449/sittvagn,museum,Slopades 1978,Withdrawn 1978
+RS-070-003,retired,mid-1980s (No. 2971),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,The carriage was taken out of service in the mid-1980s,
+RS-070-003,survivors_today,"No. 2971, Swedish Railway Museum since 2016; the museum's collection also lists Nos. 2975 and 2978 (checked 2026-12-25)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/abo6c-2971,museum,It has been at the Swedish Railway Museum since 2016,
+RS-070-003,survivors_today,No. 2978 in the museum's collection record,,,https://digitaltmuseum.se/021028368449/sittvagn,museum,Fd ID AB5 2978.,Former ID AB5 2978.
+RS-070-003,survivors_today,No. 2975 in the museum's collection record,,,https://digitaltmuseum.se/021028368448/sittvagn,museum,SJ BCo6b 2975 1933-1956,
+RS-070-004,name,SJ Co8a third-class day carriage (No. 2772),,,https://digitaltmuseum.se/021028368470/sittvagn,museum,SJ Co8a nr 2772 (1930-56),
+RS-070-004,kind,passenger car,,,https://digitaltmuseum.se/021028368470/sittvagn,museum,Vagnen levererades som tredjeklass sittvagn för dagtåg,The carriage was delivered as a third-class seating carriage for day trains
+RS-070-004,country,Sweden,,,https://digitaltmuseum.se/021028368470/sittvagn,museum,År 1963 slopades vagnen och såldes till regementet K3 i Skövde,In 1963 the carriage was withdrawn and sold to the K3 regiment in Skövde
+RS-070-004,railroad,SJ,,,https://digitaltmuseum.se/021028368470/sittvagn,museum,SJ Co8 (1929-30),
+RS-070-004,maker,"Kockums Mekaniska Verkstad, Malmö",,,https://digitaltmuseum.se/021028368470/sittvagn,museum,"Tillverkare: Kockums Mekaniska Verkstad, Malmö, 1929","Maker: Kockums Mekaniska Verkstad, Malmö, 1929"
+RS-070-004,first_built,1929 (No. 2772),,1929,https://digitaltmuseum.se/021028368470/sittvagn,museum,"Tillverkare: Kockums Mekaniska Verkstad, Malmö, 1929","Maker: Kockums Mekaniska Verkstad, Malmö, 1929"
+RS-070-004,number_built,78 (as the museum counts this type),,,https://digitaltmuseum.se/021028368470/sittvagn,museum,Tillverkat antal: 78,Number made: 78
+RS-070-004,wheel_arrangement,bogie,,,https://digitaltmuseum.se/021028368470/sittvagn,museum,Med boggier av 1907 års modell,With bogies of the 1907 model
+RS-070-004,length,2125.0 cm over buffers,cm,,https://digitaltmuseum.se/021028368470/sittvagn,museum,2125.0 cm,
+RS-070-004,weight,37.0 ton with 1907-model bogies,ton,,https://digitaltmuseum.se/021028368470/sittvagn,museum,37.0 ton,
+RS-070-004,capacity,78 seats (third class),,,https://digitaltmuseum.se/021028368470/sittvagn,museum,Antal sittplatser: 78,Number of seats: 78
+RS-070-004,what_it_pulled,Day trains,,,https://digitaltmuseum.se/021028368470/sittvagn,museum,Vagnen levererades som tredjeklass sittvagn för dagtåg,The carriage was delivered as a third-class seating carriage for day trains
+RS-070-004,retired,1963 (No. 2772),,1963,https://digitaltmuseum.se/021028368470/sittvagn,museum,År 1963 slopades vagnen och såldes till regementet K3 i Skövde,In 1963 the carriage was withdrawn and sold to the K3 regiment in Skövde
+RS-070-004,survivors_today,"No. 2772, in the Swedish Railway Museum's collection (checked 2026-12-25)",,,https://digitaltmuseum.se/021028368470/sittvagn,museum,Co8a nr 2772,
+RS-070-005,name,SJ Co13 third-class local-train carriage (No. 2832),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co13-2832,museum,Third class carriage Co13 2832,
+RS-070-005,kind,passenger car,,,https://digitaltmuseum.se/021028368441/sittvagn,museum,3-klass sittvagn.,Third-class seating carriage.
+RS-070-005,country,Sweden,,,https://digitaltmuseum.se/021028368441/sittvagn,museum,Från 1931 användes vagnstypen i lokaltågstrafik i Stockholm och Göteborg,From 1931 the type was used in local train service in Stockholm and Gothenburg
+RS-070-005,maker,"Kockums Mekaniska Verkstad, Malmö",,,https://digitaltmuseum.se/021028368441/sittvagn,museum,tillverkades 1931 vid Kockums Mekaniska Verkstadsaktiebolag i Malmö,was made in 1931 at Kockums Mekaniska Verkstadsaktiebolag in Malmö
+RS-070-005,first_built,1931,,1931,https://digitaltmuseum.se/021028368441/sittvagn,museum,tillverkades 1931 vid Kockums Mekaniska Verkstadsaktiebolag i Malmö,was made in 1931 at Kockums Mekaniska Verkstadsaktiebolag in Malmö
+RS-070-005,number_built,21 (this type),,,https://digitaltmuseum.se/021028368441/sittvagn,museum,Tillverkat antal: 21,Number made: 21
+RS-070-005,length,23500.0 mm over buffers,mm,,https://digitaltmuseum.se/021028368441/sittvagn,museum,23500.0 mm,
+RS-070-005,weight,39 tonnes (loading not stated),tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co13-2832,museum,39 tonnes,
+RS-070-005,top_speed,100 km/h maximum permitted,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co13-2832,museum,100 km/h,
+RS-070-005,capacity,104 seats,,,https://digitaltmuseum.se/021028368441/sittvagn,museum,Antal sittplatser: 104,Number of seats: 104
+RS-070-005,what_it_pulled,Local trains in Stockholm and Gothenburg,,,https://digitaltmuseum.se/021028368441/sittvagn,museum,Från 1931 användes vagnstypen i lokaltågstrafik i Stockholm och Göteborg,From 1931 the type was used in local train service in Stockholm and Gothenburg
+RS-070-005,survivors_today,"6 of 21 as the museum states, including No. 2832 (checked 2026-12-25)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co13-2832,museum,"Out of 21 manufactured, 6 remain to this day.",
+RS-070-006,name,SJ Co8d steel carriage (No. 3137),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co8d-3137,museum,Second class carriage Co8d 3137,
+RS-070-006,kind,passenger car,,,https://digitaltmuseum.se/021027854182/sittvagn,museum,Co8d 3137 är en röd tredjeklass personvagn med nitad stålkorg.,Co8d 3137 is a red third-class passenger carriage with a riveted steel body.
+RS-070-006,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co8d-3137,museum,It was one of SJ's most common types of carriage,
+RS-070-006,railroad,SJ,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co8d-3137,museum,It was one of SJ's most common types of carriage,
+RS-070-006,maker,"AB Svenska Maskinverken, Södertälje (No. 3137)",,,https://digitaltmuseum.se/021027854182/sittvagn,museum,"Tillverkare: AB Svenska Maskinverken, Södertälje","Maker: AB Svenska Maskinverken, Södertälje"
+RS-070-006,first_built,1936 (No. 3137; the museum's web page says 1937),,1936,https://digitaltmuseum.se/021027854182/sittvagn,museum,Personvagnen Co8d 3137 byggdes år 1936 vid AB Svenska Maskinverken,The passenger carriage Co8d 3137 was built in 1936 at AB Svenska Maskinverken
+RS-070-006,first_built,1937 (No. 3137),,1937,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co8d-3137,museum,Built in 1937,
+RS-070-006,number_built,166 (steel version),,,https://digitaltmuseum.se/021027854182/sittvagn,museum,Antal tillverkade (stål): 166,Number made (steel): 166
+RS-070-006,wheel_arrangement,bogie,,,https://digitaltmuseum.se/021027854182/sittvagn,museum,boggivagn,bogie carriage
+RS-070-006,length,23500.0 mm overall,mm,,https://digitaltmuseum.se/021027854182/sittvagn,museum,23500.0 mm,
+RS-070-006,length,body 22200.0 mm,mm,,https://digitaltmuseum.se/021027854182/sittvagn,museum,22200.0 mm,
+RS-070-006,weight,45.1 ton with Görlitz bogies,ton,,https://digitaltmuseum.se/021027854182/sittvagn,museum,45.1 ton,
+RS-070-006,top_speed,130 km/h maximum permitted,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co8d-3137,museum,130 km/h,
+RS-070-006,capacity,86 seats,,,https://digitaltmuseum.se/021027854182/sittvagn,museum,Sittplatser: 86,Seats: 86
+RS-070-006,retired,Type in service until the end of the 1980s,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co8d-3137,museum,in service throughout the country until the end of the 1980s,
+RS-070-006,survivors_today,"No. 3137, Swedish Railway Museum (checked 2026-12-25)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/co8d-3137,museum,The carriage was completely refurbished and put into service in 2011,
+RS-070-007,name,SJ Ro3b restaurant carriage (No. 3749),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,Restaurant carriage: Ro3b 3749,
+RS-070-007,kind,passenger car,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,Restaurant carriage: Ro3b 3749,
+RS-070-007,maker,Kalmar Verkstad,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,by Kalmar Verkstad,
+RS-070-007,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,by Kalmar Verkstad,
+RS-070-007,first_built,1946,,1946,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,Built in 1946,
+RS-070-007,number_built,3 (one series),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,in a series of three,
+RS-070-007,length,23.5 metres,m,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,23.5 metres,
+RS-070-007,weight,47 tonnes (loading not stated),tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,47 tonnes,
+RS-070-007,top_speed,130 km/h maximum permitted,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,130 km/h,
+RS-070-007,capacity,48 seats (dining),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,48 seats,
+RS-070-007,survivors_today,"No. 3749, Swedish Railway Museum, cooking on board in its original kitchen (checked 2026-12-25)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/ro3b-3749,museum,All food is cooked from scratch on board in the original kitchen,
+RS-070-008,name,"SJ Ao3 No. 3945, the Director-General's carriage",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,popularly known as the DG carriage,
+RS-070-008,name,SJ Ao3 No. 3945,,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,SJ Ao3 nr 3945 (1947-1956),
+RS-070-008,kind,passenger car,,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,Representationsvagn,Carriage for official entertaining
+RS-070-008,country,Sweden,,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,År 1947 levererades en enda vagn till SJ.,In 1947 a single carriage was delivered to SJ.
+RS-070-008,railroad,SJ,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,SJ ordered it to serve as a representative carriage for SJ’s Director-General and guests.,
+RS-070-008,maker,Kalmar Verkstad,,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,Kalmar Verkstad,
+RS-070-008,first_built,1947,,1947,https://digitaltmuseum.se/021028367203/representationsvagn,museum,År 1947 levererades en enda vagn till SJ.,In 1947 a single carriage was delivered to SJ.
+RS-070-008,last_built,1947,,1947,https://digitaltmuseum.se/021028367203/representationsvagn,museum,År 1947 levererades en enda vagn till SJ.,In 1947 a single carriage was delivered to SJ.
+RS-070-008,number_built,1,,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,Tillverkade: 1,Made: 1
+RS-070-008,wheel_arrangement,"bogie (MD56,1 bogies)",,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,"Boggier: MD56,1","Bogies: MD56,1"
+RS-070-008,length,24.1 metres,m,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,24.1 metres,
+RS-070-008,weight,40 tonnes (loading not stated),tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,40 tonnes,
+RS-070-008,top_speed,130 km/h maximum permitted,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,130 km/h,
+RS-070-008,capacity,"Ten people could live aboard, with the attendant",,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,Sammanlagt kunde tio personer bo i vagnen tillsammans med vagnskötaren.,"In all, ten people could live in the carriage together with the attendant."
+RS-070-008,what_it_pulled,Trips of SJ's Director-General and guests,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,SJ ordered it to serve as a representative carriage for SJ’s Director-General and guests.,
+RS-070-008,what_it_pulled,"the Dollar Train, as cinema, dance hall and post office",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,"it served as a cinema, dance hall and post office",
+RS-070-008,retired,"1995, to the museum",,1995,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,"until 1995, when it came to the Swedish Railway Museum.",
+RS-070-008,survivors_today,"1, Swedish Railway Museum, used by staff and for charter (checked 2026-12-25)",,,https://digitaltmuseum.se/021028367203/representationsvagn,museum,Bevarade: 1,Preserved: 1
+RS-070-008,survivors_today,Staff use,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/ao3-3945,museum,"Today, the carriage is mainly used for the Swedish Railway Museum’s staff when travelling",
+RS-070-009,name,SJ WL5 sleeping carriage (WL5DE No. 4639),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,Sleeper carriage WL5DE 4639,
+RS-070-009,kind,passenger car,,,https://digitaltmuseum.se/021028368455/sovvagn,museum,Sovvagn,Sleeping carriage
+RS-070-009,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,"it was used, for example, in SJ’s night train between Malmö and Berlin.",
+RS-070-009,railroad,SJ,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,"it was used, for example, in SJ’s night train between Malmö and Berlin.",
+RS-070-009,maker,Kockums Mekaniska Verkstad,,,https://digitaltmuseum.se/021028368455/sovvagn,museum,Kockums Mekaniska Werkstad,
+RS-070-009,first_built,1958 (No. 4639),,1958,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,Sleeper carriage WL5DE 4639 was built in 1958.,
+RS-070-009,length,23.5 metres (the museum's collection record says 24100.0 mm),m,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,23.5 metres,
+RS-070-009,length,24100.0 mm,mm,,https://digitaltmuseum.se/021028368455/sovvagn,museum,24100.0 mm,
+RS-070-009,weight,48 tonnes (loading not stated),tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,48 tonnes,
+RS-070-009,top_speed,160 km/h maximum permitted,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,160 km/h,
+RS-070-009,capacity,20 berths in 10 compartments,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,20 (10 compartments),
+RS-070-009,what_it_pulled,"Night trains, for example Malmö to Berlin",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,"it was used, for example, in SJ’s night train between Malmö and Berlin.",
+RS-070-009,retired,2 April 2013 (No. 4639),,2013,https://www.jarnvagsmuseet.se/en/explore/our-trains/closed-train-carriages2/wl5de-4639,museum,The carriage was taken out of service on 2 April 2013,
+RS-070-009,survivors_today,"No. 4639, Swedish Railway Museum, used as a staff carriage (checked 2026-12-25)",,,https://digitaltmuseum.se/021028368455/sovvagn,museum,I dag används den som personalvagn,Today it is used as a staff carriage
+RS-070-010,name,SJ A2 first-class carriage (No. 5043),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,First class carriage A2 5043,
+RS-070-010,kind,passenger car,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,First class carriage A2 5043,
+RS-070-010,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,SJ used these carriages in service well into the 2000s,
+RS-070-010,railroad,SJ,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,SJ used these carriages in service well into the 2000s,
+RS-070-010,maker,"ASJ, Linköping",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,Built in 1964 by ASJ in Linköping,
+RS-070-010,first_built,1964 (No. 5043),,1964,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,Built in 1964 by ASJ in Linköping,
+RS-070-010,length,24.1 metres,m,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,24.1 metres,
+RS-070-010,weight,43 tonnes (loading not stated),tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,43 tonnes,
+RS-070-010,top_speed,160 km/h maximum permitted,km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,160 km/h,
+RS-070-010,capacity,40 seats (first class),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,40,
+RS-070-010,what_it_pulled,Main line express trains,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,"It was commonly used on main line express trains in the 1960s, 1970s and 1980s.",
+RS-070-010,retired,SJ used the type well into the 2000s,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,SJ used these carriages in service well into the 2000s,
+RS-070-010,survivors_today,"No. 5043, Swedish Railway Museum; the museum says others still run with Tågab (checked 2026-12-25)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/passenger-train-carriages2/a2-5043,museum,it is still possible to travel with them on routes operated by Tågab.,
+RS-070-011,name,"First Norwegian royal carriage (Kongevognen, 1862)",,,https://snl.no/Kongevognen_-_jernbanevogner,other site,Den første kongevognen ble bygd hos vognfabrikken Joseph Wright & Sons i Birmingham,The first royal carriage was built at the carriage works Joseph Wright & Sons in Birmingham
+RS-070-011,kind,passenger car,,,https://snl.no/Kongevognen_-_jernbanevogner,other site,"Vognen var en såkalt karetvogn, det vil si at den ikke hadde gjennomgang, men separate innganger utenfra","The carriage was a so-called coach-type car, meaning it had no way through but separate entrances from outside"
+RS-070-011,country,Norway,,,https://snl.no/Kongevognen_-_jernbanevogner,other site,og første gang brukt på Kongsvingerbanen da kong Karl 4. foretok den offisielle åpningen,and first used on the Kongsvinger line when King Karl IV performed the official opening
+RS-070-011,maker,"Joseph Wright & Sons, Birmingham",,,https://snl.no/Kongevognen_-_jernbanevogner,other site,Den første kongevognen ble bygd hos vognfabrikken Joseph Wright & Sons i Birmingham,The first royal carriage was built at the carriage works Joseph Wright & Sons in Birmingham
+RS-070-011,what_it_pulled,"Royal trains; first used at the opening of the Kongsvinger line, October 1862",,1862,https://snl.no/Kongevognen_-_jernbanevogner,other site,og første gang brukt på Kongsvingerbanen da kong Karl 4. foretok den offisielle åpningen,and first used on the Kongsvinger line when King Karl IV performed the official opening
+RS-070-011,known_faults,"Not practical and so little used, as it also lacked buffer couplings",,,https://snl.no/Kongevognen_-_jernbanevogner,other site,"Fordi den heller ikke var utstyrt med bufferkoblinger, var den lite praktisk og ble derfor lite brukt.","As it was not fitted with buffer couplings either, it was not very practical and was therefore little used."
+RS-070-011,survivors_today,"1, on permanent display at the Norwegian Railway Museum, Hamar (checked 2026-12-25)",,,https://snl.no/Kongevognen_-_jernbanevogner,other site,Vognen står i dag i Norsk jernbanemuseums faste utstilling i Hamar,The carriage stands today in the Norwegian Railway Museum's permanent exhibition in Hamar
+RS-070-012,name,NSB Class 5 passenger coach,,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,Passenger coach Class 5,
+RS-070-012,kind,passenger car,,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,Passenger coach Class 5,
+RS-070-012,country,Norway,,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,Strømmen Værksted,
+RS-070-012,maker,Strømmen Værksted,,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,Strømmen Værksted,
+RS-070-012,first_built,1977,,1977,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,1977 – 1981,
+RS-070-012,last_built,1981,,1981,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,1977 – 1981,
+RS-070-012,length,25 300 mm (A5-1),mm,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,25 300 mm,
+RS-070-012,weight,42 t net (A5-1),t,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,42 t,
+RS-070-012,top_speed,160 km/h maximum permitted,km/h,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,160 km/h,
+RS-070-012,capacity,"48 first-class comfort seats (A5-1, after refurbishment)",,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,48,
+RS-070-012,survivors_today,54 coaches in Norske tog's fleet (checked 2026-12-25),,,https://www.norsketog.no/en/trains/passenger-coaches/type-5,railway company,54,
+RS-070-013,name,NSB Class 7 passenger coach,,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,Passenger coach Class 7 – Norske tog,
+RS-070-013,kind,passenger car,,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,Class 7 is a passenger coach produced and delivered by Strømmen Værksted.,
+RS-070-013,country,Norway,,,https://norsketog.no/en/trains/type7,railway company,This train class are today servicing as day- and night trains on the Bergen Line.,
+RS-070-013,maker,Strømmen Værksted,,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,Class 7 is a passenger coach produced and delivered by Strømmen Værksted.,
+RS-070-013,first_built,1982,,1982,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,"In total, 59 coached was produced and delivered between 1982 and 1988.",
+RS-070-013,last_built,1988,,1988,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,"In total, 59 coached was produced and delivered between 1982 and 1988.",
+RS-070-013,number_built,59 (all versions),,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,"In total, 59 coached was produced and delivered between 1982 and 1988.",
+RS-070-013,length,26 100 mm (A7-1),mm,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,26 100 mm,
+RS-070-013,weight,41.3 t net (A7-1),t,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,41.3 t,
+RS-070-013,top_speed,160 km/h maximum permitted,km/h,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,160 km/h,
+RS-070-013,capacity,"48 first-class comfort seats (A7-1, after refurbishment)",,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,48,
+RS-070-013,what_it_pulled,Day and night trains on the Bergen Line (checked 2026-12-25),,,https://norsketog.no/en/trains/type7,railway company,This train class are today servicing as day- and night trains on the Bergen Line.,
+RS-070-013,survivors_today,In service; fleet table lists 56 coaches (checked 2026-12-25),,,https://www.norsketog.no/en/trains/passenger-coaches/type-7,railway company,56,
+RS-070-014,name,NSB WLAB2 sleeping carriage,,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,Sleeping carriage WLAB2,
+RS-070-014,kind,passenger car,,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,WLAB2 are sleeping carriages produced by Strømmen Værksted.,
+RS-070-014,country,Norway,,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,WLAB2 are sleeping carriages produced by Strømmen Værksted.,
+RS-070-014,maker,Strømmen Værksted,,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,WLAB2 are sleeping carriages produced by Strømmen Værksted.,
+RS-070-014,first_built,1986,,1986,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,"In total, 20 carriages were produced and delivered between 1986-1987.",
+RS-070-014,last_built,1987,,1987,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,"In total, 20 carriages were produced and delivered between 1986-1987.",
+RS-070-014,number_built,20,,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,"In total, 20 carriages were produced and delivered between 1986-1987.",
+RS-070-014,length,27 000 mm,mm,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,27 000 mm,
+RS-070-014,weight,50 t net,t,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,50 t,
+RS-070-014,weight,"52.4 t gross, fully loaded",t,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,52.4 t,
+RS-070-014,top_speed,150 km/h maximum permitted,km/h,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,150 km/h,
+RS-070-014,capacity,30 sleeping spaces in 14 compartments,,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,30,
+RS-070-014,capacity,14 sleeping compartments,,,https://www.norsketog.no/en/trains/passenger-coaches/wlab2,railway company,14,
+RS-070-015,name,VR Type Ed double-deck coach,,,https://www.railwaygazette.com/passenger/2017/08/31/vr-orders-double-deck-coaches/,magazine,The TSI-compliant aluminium-bodied Type Ed coaches have 113 seats,
+RS-070-015,kind,passenger car,,,https://www.skodagroup.com/reference/double-deck-coaches,maker,The first double-decker passenger car was used on Finnish railways in June 1998.,
+RS-070-015,country,Finland,,,https://www.skodagroup.com/reference/double-deck-coaches,maker,The first double-decker passenger car was used on Finnish railways in June 1998.,
+RS-070-015,railroad,VR,,,https://www.railwaygazette.com/passenger/2017/08/31/vr-orders-double-deck-coaches/,magazine,The first coaches from the double-deck family entered service with VR in June 1998,
+RS-070-015,maker,"Transtech Oy, now a Škoda company (2017 order)",,2017,https://www.railwaygazette.com/passenger/2017/08/31/vr-orders-double-deck-coaches/,magazine,Škoda Transportation subsidiary Transtech Oy a €50m order,
+RS-070-015,first_built,In service from June 1998,,1998,https://www.skodagroup.com/reference/double-deck-coaches,maker,The first double-decker passenger car was used on Finnish railways in June 1998.,
+RS-070-015,number_built,"Over 150 of this coach type, as the maker states (checked 2026-12-25)",,,https://www.skodagroup.com/reference/double-deck-coaches,maker,There are currently over 150 of these cars carrying passengers on all major lines.,
+RS-070-015,number_built,more than 270 of the whole double-deck family delivered by August 2017,,2017,https://www.railwaygazette.com/passenger/2017/08/31/vr-orders-double-deck-coaches/,magazine,more than 270 have now been delivered,
+RS-070-015,price_new,€50m for 20 coaches (2017 order),EUR,2017,https://www.railwaygazette.com/passenger/2017/08/31/vr-orders-double-deck-coaches/,magazine,a €50m order to supply a further 20 Type Ed double-deck coaches,
+RS-070-015,length,26 400 mm,mm,,https://www.skodagroup.com/reference/double-deck-coaches,maker,26 400 mm,
+RS-070-015,weight,51 t (loading not stated),t,,https://www.skodagroup.com/reference/double-deck-coaches,maker,51 t,
+RS-070-015,top_speed,"200 km/h, design",km/h,,https://www.railwaygazette.com/passenger/2017/08/31/vr-orders-double-deck-coaches/,magazine,designed for a maximum speed of 200 km/h,
+RS-070-015,capacity,113 seats per car,,,https://www.skodagroup.com/reference/double-deck-coaches,maker,113 seats,
+RS-070-015,what_it_pulled,Trains on all major Finnish lines (checked 2026-12-25),,,https://www.skodagroup.com/reference/double-deck-coaches,maker,There are currently over 150 of these cars carrying passengers on all major lines.,
+RS-070-015,survivors_today,"Over 150 in service, as the maker states (checked 2026-12-25)",,,https://www.skodagroup.com/reference/double-deck-coaches,maker,There are currently over 150 of these cars carrying passengers on all major lines.,
+RS-070-016,name,VR double-deck sleeping car,,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,Double-deck sleeper cars,
+RS-070-016,kind,passenger car,,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,Double-deck sleeper cars,
+RS-070-016,country,Finland,,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,"Currently, Finnish railways have 40 double-decker sleeper cars in use.",
+RS-070-016,maker,Talgo Oy,,,https://www.railwaygazette.com/news/vr-unveils-double-deck-sleepers/26072.article,magazine,being built by Talgo Oy,
+RS-070-016,maker,Škoda (the present company's own wording),,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,The first double-decker sleeper car produced by Škoda was launched in February 2006.,
+RS-070-016,designer,Talgo and Citec Engineering Vehicles,,,https://www.railwaygazette.com/news/vr-unveils-double-deck-sleepers/26072.article,magazine,The cars were designed by Talgo and Citec Engineering Vehicles.,
+RS-070-016,first_built,Launched February 2006,,2006,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,The first double-decker sleeper car produced by Škoda was launched in February 2006.,
+RS-070-016,number_built,20 in the first order,,,https://www.railwaygazette.com/news/vr-unveils-double-deck-sleepers/26072.article,magazine,the first five of 20 double-deck sleeping cars,
+RS-070-016,price_new,€2·9m a car,EUR,2006,https://www.railwaygazette.com/news/vr-unveils-double-deck-sleepers/26072.article,magazine,The €2·9m cars will enter revenue service between Helsinki and Rovaniemi from February 1.,
+RS-070-016,length,26 400 mm,mm,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,26 400 mm,
+RS-070-016,weight,59 t (loading not stated),t,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,59 t,
+RS-070-016,top_speed,160 km/h maximum,km/h,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,160 km/h,
+RS-070-016,capacity,38 beds per car,,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,38,
+RS-070-016,what_it_pulled,"Night trains, first between Helsinki and Rovaniemi",,,https://www.railwaygazette.com/news/vr-unveils-double-deck-sleepers/26072.article,magazine,will enter revenue service between Helsinki and Rovaniemi from February 1,
+RS-070-016,survivors_today,"40 in use, as the maker states (checked 2026-12-25)",,,https://www.skodagroup.com/reference/double-deck-sleeper-cars,maker,"Currently, Finnish railways have 40 double-decker sleeper cars in use.",
+RS-070-017,name,"NCS second-class local coach, series of B 119",,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,NCS B 119,
+RS-070-017,kind,passenger car,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,the NCS workshop in Utrecht finished these 2nd-class coaches to an exceedingly luxurious standard.,
+RS-070-017,country,Netherlands,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,Nederlandse Centraal Spoorweg-Maatschappij (NCS),
+RS-070-017,railroad,Nederlandse Centraal Spoorweg-Maatschappij (NCS),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,Nederlandse Centraal Spoorweg-Maatschappij (NCS),
+RS-070-017,maker,"NCS workshop, Utrecht",,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,"Werkplaats NCS, Utrecht","NCS workshop, Utrecht"
+RS-070-017,first_built,1904 (museum car B 119),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,1904,
+RS-070-017,number_built,16 (series of B 119),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,Series size 16,
+RS-070-017,length,17.54 m (as given; body or buffers not stated),m,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,Length: 17.54m,
+RS-070-017,weight,"25,000 kg",kg,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,25.000 KG,
+RS-070-017,top_speed,80 km/h (kind of speed not stated),km/h,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,80 km/u,80 km/h
+RS-070-017,what_it_pulled,local lines Utrecht - Den Dolder - Baarn and Utrecht - Bilthoven - Zeist,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,These coaches were used on the local railway lines Utrecht – Den Dolder – Baarn and Utrecht – Bilthoven – Zeist.,
+RS-070-017,retired,1952 (B 119),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,This coach was decommissioned in 1952 and preserved for the Railway Museum.,
+RS-070-017,survivors_today,"B 119 is in the Railway Museum, Utrecht, restored in 1977 (page opened 2026-12-25)",,2026,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ncs-b-119/,museum,This coach was decommissioned in 1952 and preserved for the Railway Museum.,
+RS-070-018,name,NS royal saloon coaches 8 and 9,,,https://www.spoorwegmuseum.nl/?p=5887,museum,Saloon coaches 8 & 9,
+RS-070-018,kind,passenger car,,,https://www.spoorwegmuseum.nl/?p=5887,museum,"In the early 1950s, two steel coaches were refurbished to create a Royal train",
+RS-070-018,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=5887,museum,"for the then-Queen of the Netherlands, Juliana.",
+RS-070-018,railroad,Nederlandsche Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=5887,museum,Nederlandsche Spoorwegen (NS),
+RS-070-018,maker,"Werkspoor, Amsterdam",,,https://www.spoorwegmuseum.nl/?p=5887,museum,"Werkspoor, Amsterdam",
+RS-070-018,first_built,1932 (built as ordinary steel coaches; rebuilt as saloons in the early 1950s),,,https://www.spoorwegmuseum.nl/?p=5887,museum,1932,
+RS-070-018,number_built,2 (both royal coaches),,,https://www.spoorwegmuseum.nl/?p=5887,museum,"In the early 1950s, two steel coaches were refurbished to create a Royal train",
+RS-070-018,length,21.80 m (as given; body or buffers not stated),m,,https://www.spoorwegmuseum.nl/?p=5887,museum,Length: 21.80m,
+RS-070-018,weight,"56,000 kg",kg,,https://www.spoorwegmuseum.nl/?p=5887,museum,56.000 KG,
+RS-070-018,top_speed,140 km/h (kind of speed not stated),km/h,,https://www.spoorwegmuseum.nl/?p=5887,museum,140 km/u,140 km/h
+RS-070-018,what_it_pulled,state visits and winter sports holidays in Austria,,,https://www.spoorwegmuseum.nl/?p=5887,museum,These Royal coaches were mainly used for state visits and winter sports holidays in Austria.,
+RS-070-018,retired,1993,,,https://www.spoorwegmuseum.nl/?p=5887,museum,"The two coaches were in service until 1993, when they were replaced by the SC10.",
+RS-070-018,replaced_by,royal saloon coach 10 (SC10 / SR10),,,https://www.spoorwegmuseum.nl/?p=5887,museum,"The two coaches were in service until 1993, when they were replaced by the SC10.",
+RS-070-018,survivors_today,both are listed in the Railway Museum's collection (page opened 2026-12-25),,2026,https://www.spoorwegmuseum.nl/?p=5887,museum,16526 & 16527,museum object numbers
+RS-070-019,name,NS Plan D D-train coach,,,https://www.spoorwegmuseum.nl/?p=5885,museum,Plan D-NS AB 7709,
+RS-070-019,kind,passenger car,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-d-ns-ab-7709/,museum,An AB coach has 8 passenger compartments and offers more comfort and legroom than its predecessors.,
+RS-070-019,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=5885,museum,Nederlandsche Spoorwegen (NS),
+RS-070-019,railroad,Nederlandsche Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=5885,museum,Nederlandsche Spoorwegen (NS),
+RS-070-019,maker,"Werkspoor, Utrecht (AB 7709)",,,https://www.spoorwegmuseum.nl/?p=5885,museum,"Werkspoor, Utrecht",
+RS-070-019,first_built,1950 (AB 7709),,,https://www.spoorwegmuseum.nl/?p=5885,museum,1950,
+RS-070-019,number_built,"70 ordered in 1949: 20 AB, 40 C and 10 RD (baggage car with restaurant section)",,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-d-ns-ab-7709/,museum,"In 1949, the NS therefore decided to order 70 new D train coaches",
+RS-070-019,number_built,"20 AB, 40 C, 10 RD",,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-d-ns-ab-7709/,museum,"20 type AB (1st and 2nd class), 40 type C (3rd class) and 10 RDs",
+RS-070-019,length,22.65 m (AB 7709; body or buffers not stated),m,,https://www.spoorwegmuseum.nl/?p=5885,museum,Length: 22.65m,
+RS-070-019,weight,"47,000 kg (AB 7709)",kg,,https://www.spoorwegmuseum.nl/?p=5885,museum,47.000 KG,
+RS-070-019,top_speed,140 km/h (kind of speed not stated),km/h,,https://www.spoorwegmuseum.nl/?p=5885,museum,140 km/u,140 km/h
+RS-070-019,what_it_pulled,D trains,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-d-ns-ab-7709/,museum,"In 1949, the NS therefore decided to order 70 new D train coaches",
+RS-070-019,known_faults,the light turquoise colour discoloured easily,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-d-ns-ab-7709/,museum,The light turquoise colour proved quite susceptible to discolouration.,
+RS-070-019,survivors_today,AB 7709 is in the Railway Museum's collection (page opened 2026-12-25),,2026,https://www.spoorwegmuseum.nl/?p=5885,museum,Plan D-NS AB 7709,
+RS-070-020,name,NS Plan E coach,,,https://www.spoorwegmuseum.nl/?p=5882,museum,These Plan E coaches were meant for long-distance journeys.,
+RS-070-020,kind,passenger car,,,https://www.spoorwegmuseum.nl/?p=5882,museum,"In 1954, the NS ordered new steel coaches to replace the old wooden ones.",
+RS-070-020,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=5883,museum,These coaches were used only for domestic transport in the Netherlands.,
+RS-070-020,railroad,Nederlandsche Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=5882,museum,Nederlandsche Spoorwegen (NS),
+RS-070-020,maker,"Werkspoor, Utrecht (C 6703)",,,https://www.spoorwegmuseum.nl/?p=5882,museum,"Werkspoor, Utrecht",
+RS-070-020,maker,"Beijnes, Haarlem (CKD 6910)",,,https://www.spoorwegmuseum.nl/?p=5883,museum,"Beijnes, Haarlem",
+RS-070-020,first_built,1955,,,https://www.spoorwegmuseum.nl/?p=5883,museum,The NS CKD 6910 belonged to the Plan E series that was taken into service starting in 1955.,
+RS-070-020,number_built,114 (series of C 6703),,,https://www.spoorwegmuseum.nl/?p=5882,museum,114,
+RS-070-020,number_built,26 (series of CKD 6910),,,https://www.spoorwegmuseum.nl/?p=5883,museum,Series size 26,
+RS-070-020,length,23.05 m (body or buffers not stated),m,,https://www.spoorwegmuseum.nl/?p=5882,museum,Length: 23.05m,
+RS-070-020,weight,"45,000 kg (C 6703)",kg,,https://www.spoorwegmuseum.nl/?p=5882,museum,45.000 KG,
+RS-070-020,weight,"46,000 kg (CKD 6910)",kg,,https://www.spoorwegmuseum.nl/?p=5883,museum,46.000 KG,
+RS-070-020,top_speed,140 km/h (kind of speed not stated),km/h,,https://www.spoorwegmuseum.nl/?p=5882,museum,140 km/u,140 km/h
+RS-070-020,what_it_pulled,"long-distance domestic trains, mainly Amsterdam - Maastricht and Amsterdam - Groningen/Leeuwarden",,,https://www.spoorwegmuseum.nl/?p=5882,museum,They were deployed primarily on the lines from Amsterdam to Maastricht and Amsterdam to Groningen/Leeuwarden.,
+RS-070-020,what_it_pulled,"later, push-pull trains with diesel locomotives (klompentreinen) in the north and east",,,https://www.spoorwegmuseum.nl/?p=5882,museum,These trains ran on the diesel lines in the northern and eastern Netherlands.,
+RS-070-020,known_faults,the museum calls it mediocre in performance,,,https://www.spoorwegmuseum.nl/?p=5883,museum,The Plan E is considered a mediocre model in terms of performance.,
+RS-070-020,retired,most in 1988,,,https://www.spoorwegmuseum.nl/?p=5883,museum,Most of the coaches were retired from service in 1988.,
+RS-070-020,survivors_today,C 6703 is in the Railway Museum under its original number (page opened 2026-12-25),,2026,https://www.spoorwegmuseum.nl/?p=5882,museum,"In the Railway Museum, however, the C 6703 has been reassigned its original number.",
+RS-070-021,name,NS Plan K coach,,,https://www.spoorwegmuseum.nl/?p=5881,museum,Plan K - NS AB7376,
+RS-070-021,kind,passenger car,,,https://www.spoorwegmuseum.nl/?p=5881,museum,The coaches have eight compartments: three for 1st class and five for 2nd-class passengers.,
+RS-070-021,country,Netherlands,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-k-ns-ab7376/,museum,Nederlandsche Spoorwegen (NS),
+RS-070-021,railroad,Nederlandsche Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-k-ns-ab7376/,museum,Nederlandsche Spoorwegen (NS),
+RS-070-021,maker,"Beijnes, Haarlem",,,https://www.spoorwegmuseum.nl/?p=5881,museum,"Beijnes, Haarlem",
+RS-070-021,first_built,1958 (museum car AB 7376),,,https://www.spoorwegmuseum.nl/?p=5881,museum,1958,
+RS-070-021,number_built,30 (series of AB 7376),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-k-ns-ab7376/,museum,30,
+RS-070-021,length,22.65 m (body or buffers not stated),m,,https://www.spoorwegmuseum.nl/?p=5881,museum,Length: 22.65m,
+RS-070-021,weight,"49,000 kg",kg,,https://www.spoorwegmuseum.nl/?p=5881,museum,49.000 KG,
+RS-070-021,top_speed,140 km/h (kind of speed not stated),km/h,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-k-ns-ab7376/,museum,140 km/u,140 km/h
+RS-070-021,what_it_pulled,"international service, including travel agency holiday trains",,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-k-ns-ab7376/,museum,commissioned for international service,
+RS-070-021,what_it_pulled,"from 1984, AB 7376 ran in the royal train",,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-k-ns-ab7376/,museum,"In 1984, the NS 7376 coach was added to Queen Juliana's Royal train.",
+RS-070-021,known_faults,sleeping on the pulled-out seats was not very comfortable when a compartment was full,,,https://www.spoorwegmuseum.nl/?p=5881,museum,this wasn't terribly comfortable with eight people in a single compartment!,
+RS-070-021,retired,1990 (AB 7376),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/plan-k-ns-ab7376/,museum,The coach was taken out of service in 1990.,
+RS-070-021,survivors_today,AB 7376 is in the Railway Museum's collection (page opened 2026-12-25),,2026,https://www.spoorwegmuseum.nl/?p=5881,museum,Plan K - NS AB7376,
+RS-070-022,name,NS Plan W coach,,,https://www.spoorwegmuseum.nl/?p=5879,museum,The 24 Prussian blue 2nd-class passenger coaches known as 'Plan W' were taken into service in 1966.,
+RS-070-022,kind,passenger car,,,https://www.spoorwegmuseum.nl/?p=5879,museum,The 24 Prussian blue 2nd-class passenger coaches known as 'Plan W' were taken into service in 1966.,
+RS-070-022,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=5879,museum,Nederlandse Spoorwegen (NS),
+RS-070-022,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=5879,museum,Nederlandse Spoorwegen (NS),
+RS-070-022,maker,"Werkspoor, Utrecht",,,https://www.spoorwegmuseum.nl/?p=5879,museum,"Werkspoor, Utrecht",
+RS-070-022,first_built,1966,,,https://www.spoorwegmuseum.nl/?p=5879,museum,The 24 Prussian blue 2nd-class passenger coaches known as 'Plan W' were taken into service in 1966.,
+RS-070-022,number_built,50 (24 of the first series and 26 of Plan W2),,,https://www.spoorwegmuseum.nl/?p=5879,museum,50,
+RS-070-022,length,26.40 m (body or buffers not stated),m,,https://www.spoorwegmuseum.nl/?p=5879,museum,Length: 26.40m,
+RS-070-022,weight,"35,000 kg",kg,,https://www.spoorwegmuseum.nl/?p=5879,museum,35.000 KG,
+RS-070-022,top_speed,140 km/h (kind of speed not stated),km/h,,https://www.spoorwegmuseum.nl/?p=5879,museum,140 km/u,140 km/h
+RS-070-022,what_it_pulled,trains to Germany and Belgium,,,https://www.spoorwegmuseum.nl/?p=5879,museum,These coaches were made especially for train services to Germany and Belgium.,
+RS-070-022,what_it_pulled,Plan W2: domestic trains only,,,https://www.spoorwegmuseum.nl/?p=5879,museum,These 26 coaches were intended only for domestic service within the Netherlands.,
+RS-070-022,retired,start of the 21st century,,,https://www.spoorwegmuseum.nl/?p=5879,museum,The start of the 21st century brought the definitive end of these coaches.,
+RS-070-022,survivors_today,4118 is in the Railway Museum; 4105 and 4107 were given to a diesel stock foundation (page opened 2026-12-25),,2026,https://www.spoorwegmuseum.nl/?p=5879,museum,"The Railway Museum received the three best examples of the Plan W series: the 4105, 4107 and 4118.",
+RS-070-022,survivors_today,4105 and 4107 passed to the Historical Diesel Stock Foundation,,,https://www.spoorwegmuseum.nl/?p=5879,museum,The 4105 and 4107 were donated to the Historical Diesel Stock Foundation.,
+RS-070-023,name,NS ICR Intercity coach,,,https://www.railwaygazette.com/tenders-and-jobs/icr-passenger-coaches-for-sale/62276.article,magazine,NS will withdraw around 275 passenger coaches of type ICR from service.,
+RS-070-023,kind,passenger car,,,https://www.railwaygazette.com/tenders-and-jobs/icr-passenger-coaches-for-sale/62276.article,magazine,NS will withdraw around 275 passenger coaches of type ICR from service.,
+RS-070-023,country,Netherlands,,,https://www.treinreiziger.nl/intercityrijtuig-verdwijnt-van-treindienst-naar-brussel-afscheidsrit-in-september/,magazine,sinds 1980 in gebruik bij NS,in use with NS since 1980
+RS-070-023,railroad,Nederlandse Spoorwegen (NS),,,https://www.treinreiziger.nl/intercityrijtuig-verdwijnt-van-treindienst-naar-brussel-afscheidsrit-in-september/,magazine,sinds 1980 in gebruik bij NS,in use with NS since 1980
+RS-070-023,maker,"Talbot, Aachen",,,https://www.railwaygazette.com/tenders-and-jobs/icr-passenger-coaches-for-sale/62276.article,magazine,"Manufacturer: Talbot, Aachen (Germany)",
+RS-070-023,first_built,1980 (in use with NS; Railway Gazette gives construction from 1981),,,https://www.treinreiziger.nl/intercityrijtuig-verdwijnt-van-treindienst-naar-brussel-afscheidsrit-in-september/,magazine,sinds 1980 in gebruik bij NS,in use with NS since 1980
+RS-070-023,last_built,1988,,,https://www.railwaygazette.com/tenders-and-jobs/icr-passenger-coaches-for-sale/62276.article,magazine,Years of construction: 1981-1988,
+RS-070-023,number_built,built total not found; around 275 were still to be withdrawn in 2022,,2022,https://www.railwaygazette.com/tenders-and-jobs/icr-passenger-coaches-for-sale/62276.article,magazine,NS will withdraw around 275 passenger coaches of type ICR from service.,
+RS-070-023,length,"26.40 m (1981 car, later saloon coach 12; body or buffers not stated)",m,,https://www.spoorwegmuseum.nl/?p=30129,museum,Length: 26.40m,
+RS-070-023,top_speed,maximum 160 km/h,km/h,,https://www.railwaygazette.com/tenders-and-jobs/icr-passenger-coaches-for-sale/62276.article,magazine,Maximum speed 160 km/h,
+RS-070-023,what_it_pulled,Intercity trains; services to Brussels from 1986,,,https://www.treinreiziger.nl/intercityrijtuig-verdwijnt-van-treindienst-naar-brussel-afscheidsrit-in-september/,magazine,Sinds 1986 worden ICR’s ingezet op de diensten naar Brussel,Since 1986 ICRs have been used on the services to Brussels
+RS-070-023,retired,2025 (last ones at NS),,,https://www.treinreiziger.nl/poolse-skpl-koopt-alle-resterende-icr-rijtuigen-op/,magazine,NS nam vorig jaar afscheid van de laatste ICR-rijtuigen.,NS said farewell to the last ICR coaches last year. (article of 8 December 2026)
+RS-070-023,survivors_today,"168 were left in the Netherlands in autumn 2026, all sold to the Polish operator SKPL (article of 8 December 2026)",,2026,https://www.treinreiziger.nl/poolse-skpl-koopt-alle-resterende-icr-rijtuigen-op/,magazine,Dit najaar waren er nog 168 ICR-rijtuigen over in Nederland.,This autumn there were still 168 ICR coaches left in the Netherlands.
+RS-070-023,survivors_today,"saloon coach 12, a rebuilt 1981 car, is in the Railway Museum (page opened 2026-12-25)",,2026,https://www.spoorwegmuseum.nl/?p=30129,museum,"Build in 1981, renovated in 2012",
+RS-070-024,name,NS DDM-1 double-deck coach,,,https://www.treinreiziger.nl/ns-dubbeldeksmaterieel-ddm/,magazine,De in 1985 in dienst gestelde serie DDM-1 is het eerste dubbeldeksmaterieel van de NS.,"The DDM-1 series, put into service in 1985, is the first double-deck stock of NS."
+RS-070-024,kind,passenger car,,,https://www.treinreiziger.nl/ns-dubbeldeksmaterieel-ddm/,magazine,In 1985 zijn er in totaal 75 rijtuigen van dit type besteld.,In 1985 a total of 75 coaches of this type were ordered.
+RS-070-024,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=30198,museum,"In 1984, the first Dutch double-decker train, the DDM-1, based on a French design, entered service.",
+RS-070-024,railroad,Nederlandse Spoorwegen (NS),,,https://www.treinreiziger.nl/ns-dubbeldeksmaterieel-ddm/,magazine,De in 1985 in dienst gestelde serie DDM-1 is het eerste dubbeldeksmaterieel van de NS.,"The DDM-1 series, put into service in 1985, is the first double-deck stock of NS."
+RS-070-024,maker,"Talbot, Aachen",,,https://www.spoorwegmuseum.nl/?p=30198,museum,"Talbot, Aken (D)","Talbot, Aachen (Germany)"
+RS-070-024,first_built,"1985 (museum cars; entered service 1984 or 1985, sources differ)",,,https://www.spoorwegmuseum.nl/?p=30198,museum,1985,
+RS-070-024,number_built,75 coaches ordered,,,https://www.treinreiziger.nl/ns-dubbeldeksmaterieel-ddm/,magazine,In 1985 zijn er in totaal 75 rijtuigen van dit type besteld.,In 1985 a total of 75 coaches of this type were ordered.
+RS-070-024,length,26.90 m (body or buffers not stated),m,,https://www.spoorwegmuseum.nl/?p=30198,museum,Length: 26.90m,
+RS-070-024,weight,"52,200 kg (which of the two museum cars is not stated)",kg,,https://www.spoorwegmuseum.nl/?p=30198,museum,52.200 KG,
+RS-070-024,capacity,132 seats (which of the two museum cars is not stated),seats,,https://www.spoorwegmuseum.nl/?p=30198,museum,132,
+RS-070-024,what_it_pulled,busy commuter lines in the Randstad,,,https://www.spoorwegmuseum.nl/?p=30198,museum,The double-decker rolling stock mainly operates on the busy commuter lines in the Randstad.,
+RS-070-024,what_it_pulled,first meant only for rush-hour trains,,,https://www.treinreiziger.nl/afscheid-van-oudste-ns-dubbeldekkers/,magazine,Ze waren oorspronkelijk bedoeld als uitsluitend spitstreinen.,They were originally meant purely as rush-hour trains.
+RS-070-024,retired,September 2010; part of the fleet returned in 2016; farewell in December 2019,,,https://www.treinreiziger.nl/afscheid-van-oudste-ns-dubbeldekkers/,magazine,Maar in september 2010 werden de treinen dan toch echt aan de kant gezet.,But in September 2010 the trains were really set aside.
+RS-070-024,retired,44 of the 75 returned in 2016,,,https://www.treinreiziger.nl/afscheid-van-oudste-ns-dubbeldekkers/,magazine,In 2016 keert een deel (44) van de 75 rijtuigen toch weer in de reizigersdienst.,In 2016 part (44) of the 75 coaches returned to passenger service after all.
+RS-070-024,replaced_by,new Sprinter trains (SLT) were meant to take over,,,https://www.treinreiziger.nl/afscheid-van-oudste-ns-dubbeldekkers/,magazine,"Doordat de instroom van nieuwe Sprinters (SLT) moeizamer liep dan gepland, werd dat niet gehaald.","Because the arrival of new Sprinters (SLT) went less smoothly than planned, that was not achieved."
+RS-070-024,survivors_today,"control car Bvk 6908 is listed by the Railway Museum, with coach ABv 6618 (page opened 2026-12-25)",,2026,https://www.spoorwegmuseum.nl/?p=30198,museum,"The latter (Bvk6908) is preserved by the Railway Museum, together with a standard carriage (ABv 6618)",
+RS-070-025,name,"Danish summer coach (skovvogn), later DSB CE",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,De fik hurtigt tilnavnet 'Skovvogne'.,They soon got the nickname 'forest coaches'.
+RS-070-025,kind,passenger car,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,til dette selskab blev der fra 1880 til 1885 bygget 18 personvogne uden vinduer til brug i sommerhalvåret.,for this company 18 passenger coaches without windows were built from 1880 to 1885 for use in the summer half-year.
+RS-070-025,country,Denmark,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Vognene blev indsat på strækningen fra København til Holte og Klampenborg,The coaches were put on the line from Copenhagen to Holte and Klampenborg
+RS-070-025,railroad,"Det Sjællandske Jernbane Selskab, later DSB",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Det Sjællandske Jernbane Selskab,The Zealand Railway Company
+RS-070-025,maker,"Atlas, Stockholm (CE 1304)",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"DSB CE 1304 Atlas, Stockholm 1885",
+RS-070-025,first_built,1880,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,fra 1880 til 1885 bygget 18 personvogne uden vinduer,18 passenger coaches without windows built from 1880 to 1885
+RS-070-025,last_built,1885,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,fra 1880 til 1885 bygget 18 personvogne uden vinduer,18 passenger coaches without windows built from 1880 to 1885
+RS-070-025,number_built,"18 (first design, 1880 to 1885)",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,fra 1880 til 1885 bygget 18 personvogne uden vinduer,18 passenger coaches without windows built from 1880 to 1885
+RS-070-025,length,"10,200 mm over buffers",mm,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Længde over puffere..10 200 mm,"Length over buffers 10,200 mm"
+RS-070-025,weight,10.6 tonnes tare,t,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Taravægt.............10,6 tons",Tare weight 10.6 tonnes
+RS-070-025,top_speed,maximum 80 km/h (preserved car's data sheet),km/h,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Max. hastighed.......80 km/t,Maximum speed 80 km/h
+RS-070-025,capacity,"40 seats, third class",seats,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Antal siddepladser...40,Number of seats 40
+RS-070-025,what_it_pulled,summer trains from Copenhagen to Holte and Klampenborg,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Vognene blev indsat på strækningen fra København til Holte og Klampenborg,The coaches were put on the line from Copenhagen to Holte and Klampenborg
+RS-070-025,retired,1934,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Ved S-banens åbning i 1934 blev vognene udrangeret.,When the S-train line opened in 1934 the coaches were withdrawn.
+RS-070-025,why_replaced,opening of the S-train line,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Ved S-banens åbning i 1934 blev vognene udrangeret.,When the S-train line opened in 1934 the coaches were withdrawn.
+RS-070-025,survivors_today,"CE 1304, owned by the North Zealand railway club since 1968 (club's 2023 book, opened 2026-12-25)",,2023,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Nordsjællands Jernbaneklub overtog i 1968 den gamle skovvogn.,The North Zealand Railway Club took over the old forest coach in 1968.
+RS-070-026,name,DSB CF third-class coach with large end platforms,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"DSB CF 10135 Scandia, Randers 1923",
+RS-070-026,kind,passenger car,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,i alt 90 styk 3.-klasses-vogne med store endeperroner,"90 third-class coaches in all, with large end platforms"
+RS-070-026,country,Denmark,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,til den københavnske nærtrafik,for the Copenhagen local traffic
+RS-070-026,railroad,DSB (Danske Statsbaner),,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"DSB CF 10135 Scandia, Randers 1923",
+RS-070-026,maker,"Scandia, Randers (CF 10135)",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"DSB CF 10135 Scandia, Randers 1923",
+RS-070-026,first_built,1912,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,I årene 1912 - 1914 og 1923 leveredes i alt 90 styk,In the years 1912 to 1914 and 1923 a total of 90 were delivered
+RS-070-026,last_built,1923,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,I årene 1912 - 1914 og 1923 leveredes i alt 90 styk,In the years 1912 to 1914 and 1923 a total of 90 were delivered
+RS-070-026,number_built,90 (all deliveries),,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,I årene 1912 - 1914 og 1923 leveredes i alt 90 styk,In the years 1912 to 1914 and 1923 a total of 90 were delivered
+RS-070-026,length,"13,500 mm over buffers",mm,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Længde over puffere..13 500 mm,"Length over buffers 13,500 mm"
+RS-070-026,weight,16 tonnes tare,t,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Taravægt.............16 tons,Tare weight 16 tonnes
+RS-070-026,top_speed,maximum 80 km/h,km/h,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Max. hastighed.......80 km/t,Maximum speed 80 km/h
+RS-070-026,capacity,"66 seats, third class: 30 smoking",seats,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Antal rygere.........30,Smoking seats 30
+RS-070-026,capacity,36 non-smoking,seats,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Antal ikke rygere....36,Non-smoking seats 36
+RS-070-026,what_it_pulled,Copenhagen local trains,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,til den københavnske nærtrafik,for the Copenhagen local traffic
+RS-070-026,what_it_pulled,"later, guard's coach in long goods trains",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,som togførervogn i de store godstog,as guard's coach in the big goods trains
+RS-070-026,retired,last in 1967,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,I 1967 blev de sidste vogne udrangeret.,In 1967 the last coaches were withdrawn.
+RS-070-026,survivors_today,"CF 10135 belongs to the North Zealand railway club (club's 2023 book, opened 2026-12-25)",,2023,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,jernbaneklubben købte 10135 med restaurering for øje,the railway club bought 10135 with restoration in mind
+RS-070-027,name,DSB Be second and third class corridor coach,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Det var ikke kun i Sønderjylland, de fem Be-vogne kørte.",It was not only in South Jutland that the five Be coaches ran.
+RS-070-027,kind,passenger car,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Der blev bygget i alt 244 sidegangsvogne fra 1916 til 1924, men af dem var kun fem den kombinerede 2.- 3.-klasses type.","In all 244 side-corridor coaches were built from 1916 to 1924, but of these only five were the combined second and third class type."
+RS-070-027,country,Denmark,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Det var ikke kun i Sønderjylland, de fem Be-vogne kørte.",It was not only in South Jutland that the five Be coaches ran.
+RS-070-027,railroad,DSB (Danske Statsbaner),,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,DSB BE 10404,
+RS-070-027,maker,"Scandia, Randers",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Scandia, Randers 1922",
+RS-070-027,first_built,1922,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,De blev leveret i 1922,They were delivered in 1922
+RS-070-027,last_built,1922,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,De blev leveret i 1922,They were delivered in 1922
+RS-070-027,number_built,"5 (this version; 244 corridor coaches of all kinds, 1916 to 1924)",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Der blev bygget i alt 244 sidegangsvogne fra 1916 til 1924, men af dem var kun fem den kombinerede 2.- 3.-klasses type.","In all 244 side-corridor coaches were built from 1916 to 1924, but of these only five were the combined second and third class type."
+RS-070-027,length,"13,550 mm over buffers",mm,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Længde over puffere..13 550 mm,"Length over buffers 13,550 mm"
+RS-070-027,weight,17.8 tonnes tare,t,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Taravægt.............17,8 tons",Tare weight 17.8 tonnes
+RS-070-027,top_speed,maximum 80 km/h,km/h,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Max. hastighed.......80 km/t,Maximum speed 80 km/h
+RS-070-027,capacity,12 second class and 24 third class seats,seats,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Antal siddepladser...12 / 24,Number of seats 12 / 24
+RS-070-027,retired,late 1950s,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Sidst i 50'erne blev vognene udrangeret.,At the end of the 1950s the coaches were withdrawn.
+RS-070-027,survivors_today,"Be 10404, with the North Zealand railway club at Græsted since 2012 (club's 2023 book, opened 2026-12-25)",,2023,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Den 03.05.2012 kom den til Græsted.,On 3 May 2012 it came to Græsted.
+RS-070-028,name,DSB CL common-class coach,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,CL 1514 er en repræsentant for DSB's fællesklassesvogne,CL 1514 is a representative of DSB's common-class coaches
+RS-070-028,kind,passenger car,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,CL 1514 er en repræsentant for DSB's fællesklassesvogne,CL 1514 is a representative of DSB's common-class coaches
+RS-070-028,country,Denmark,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,I 1979 købte Kolding Lokomotiv Klub (KLK) vognen af DSB.,In 1979 the Kolding Locomotive Club (KLK) bought the coach from DSB.
+RS-070-028,railroad,DSB (Danske Statsbaner),,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,CL 1514 er en repræsentant for DSB's fællesklassesvogne,CL 1514 is a representative of DSB's common-class coaches
+RS-070-028,maker,Scandia (first series; the rest not stated),,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Scandia fik derfor til opgave at levere en serie CL vogne,Scandia was therefore given the task of delivering a series of CL coaches
+RS-070-028,first_built,1943,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,CL vognene blev leveret i 8 serier fra 1943 til 1962.,The CL coaches were delivered in 8 series from 1943 to 1962.
+RS-070-028,last_built,1962,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,CL vognene blev leveret i 8 serier fra 1943 til 1962.,The CL coaches were delivered in 8 series from 1943 to 1962.
+RS-070-028,number_built,168 (all eight series),,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,I alt blev der leveret 168 vogne.,In all 168 coaches were delivered.
+RS-070-028,wheel_arrangement,bogie,,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Bogieafstand.........14 000 mm,"Distance between bogies 14,000 mm"
+RS-070-028,length,"21,720 mm over buffers",mm,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Længde over puffere..21 720 mm,"Length over buffers 21,720 mm"
+RS-070-028,weight,28.7 tonnes tare,t,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"Taravægt.............28,7 tons",Tare weight 28.7 tonnes
+RS-070-028,top_speed,maximum 100 km/h,km/h,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Max. hastighed.......100 km/t,Maximum speed 100 km/h
+RS-070-028,capacity,"86 seats, second class (as listed for CL 1514)",seats,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,Antal ikke rygere....86,Non-smoking seats 86
+RS-070-028,what_it_pulled,"local traffic, often with DSB class MO motor coaches",,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,til brug i nærtrafikken og ofte sammen med DSB's motorvogne litra MO.,for use in local traffic and often together with DSB's class MO motor coaches.
+RS-070-028,retired,1977 (CL 1514),,,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,"kørte frem til 1977, hvor den blev udrangeret.","ran until 1977, when it was withdrawn."
+RS-070-028,survivors_today,"CL 1514, in the North Zealand club's stock book of 2023 (opened 2026-12-25)",,2023,https://veterantoget.dk/books/E_Bog%202023%20Nordsjaellands%20Jernbaneklub%20og%20Materiellet%20ver_A2.pdf,history society,CL 1514 er en repræsentant for DSB's fællesklassesvogne,CL 1514 is a representative of DSB's common-class coaches
+RS-070-029,name,Danish royal saloon carriage S 1 of 1937,,,https://www.jernbanemuseet.dk/en/exhibitions/royal-travel/,museum,a modern steel carriage from 1937,
+RS-070-029,kind,passenger car,,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,"In this connection, DSB built a new saloon carriage in 1937",
+RS-070-029,country,Denmark,,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,The saloon carriage managed to serve three Danish monarchs.,
+RS-070-029,railroad,DSB (Danske Statsbaner),,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,"In this connection, DSB built a new saloon carriage in 1937",
+RS-070-029,maker,"Scandia, per the Danish Railway Museum's stock list; the Royal House says DSB built it",,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,Scandia,
+RS-070-029,designer,interior after a sketch by Crown Prince Frederik,,,https://www.jernbanemuseet.dk/en/exhibitions/royal-travel/,museum,Its interior is attributed to a sketch by the then Crown Prince Frederik (Frederik IX).,
+RS-070-029,first_built,1937,,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,it went into service on Christian X's birthday on 26 September 1937.,
+RS-070-029,last_built,1937,,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,it went into service on Christian X's birthday on 26 September 1937.,
+RS-070-029,number_built,1 (this carriage),,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,DSB built a new saloon carriage in 1937,
+RS-070-029,length,23.5 metres (body or buffers not stated),m,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,"At that time, the new saloon carriage was the longest train coach in Denmark at 23.5 meters.",
+RS-070-029,what_it_pulled,royal journeys in Denmark and abroad,,,https://www.kongehuset.dk/en/royal-collections/the-royal-saloon-carriage/,other site,it was also made for travel in foreign lands,
+RS-070-029,retired,2000,,,https://www.jernbanemuseet.dk/en/exhibitions/royal-travel/,museum,The carriage was used until 2000.,
+RS-070-029,survivors_today,in the Danish Railway Museum's royal travel exhibition (page opened 2026-12-25),,2026,https://www.jernbanemuseet.dk/en/exhibitions/royal-travel/,museum,a modern steel carriage from 1937,
+RS-070-030,name,SNCB/NMBS type K3 coach,,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,2 restored K3 coaches are in running order,
+RS-070-030,kind,passenger car,,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,2 restored K3 coaches are in running order,
+RS-070-030,country,Belgium,,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,retire the SNCB wooden coaches (type GCI),
+RS-070-030,railroad,SNCB/NMBS (Belgian State Railways),,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,retire the SNCB wooden coaches (type GCI),
+RS-070-030,maker,SNCB central workshop (CW) Mechelen,,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,completely built by the CW Mechelen,
+RS-070-030,maker,bogies: AC Salzinnes,,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,the bogies were built by the AC Salzinnes,
+RS-070-030,designer,M department of SNCB,,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,designed by the M department of SNCB,
+RS-070-030,number_built,100 (K3 version),,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,100 units,
+RS-070-030,weight,43 to 48 tonnes,t,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,43 - 48 T,
+RS-070-030,top_speed,maximum 140 km/h,km/h,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,140 km/h,
+RS-070-030,capacity,108 seats,seats,,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,108,
+RS-070-030,survivors_today,"22476 and 22418, in running order with the Baasrode - Puurs society (page opened 2026-12-25)",,2026,https://www.stoomtrein.be/en/erfgoed/rijtuigen/k3-rijtuigen/,history society,2 restored K3 coaches are in running order,
+RS-070-031,name,SNCB/NMBS M6 double-deck coach,,,https://www.alstom.com/press-releases-news/2002/11/SNCB-takes-delivery-of-double-deck-coaches-20021118,maker,"the first 12 in an order of 210 double-deck ""M6"" coaches",
+RS-070-031,kind,passenger car,,,https://www.alstom.com/press-releases-news/1999/7/ALSTOM-receives-double-deck-train-car-order-from-the-Belgian-railways-19990721,maker,has just placed an order for 35 sets of 6 Double Deck passenger train cars,
+RS-070-031,country,Belgium,,,https://www.alstom.com/press-releases-news/2002/11/SNCB-takes-delivery-of-double-deck-coaches-20021118,maker,"to boost its intercity service to and from Brussels, especially in high-traffic periods",
+RS-070-031,railroad,SNCB/NMBS (Belgian State Railways),,,https://www.alstom.com/press-releases-news/2015/12/bombardier-alstom-consortium-to-provide-up-to-1362-double-deck-train-cars-to-belgian-national-railways-sncb-nmbs,maker,SNCB-NMBS,
+RS-070-031,maker,Alstom and Bombardier Transportation,,,https://www.alstom.com/press-releases-news/2002/11/SNCB-takes-delivery-of-double-deck-coaches-20021118,maker,built by a consortium composed of ALSTOM and Bombardier Transportation,
+RS-070-031,first_built,2002 (first deliveries),,,https://www.alstom.com/press-releases-news/2002/11/SNCB-takes-delivery-of-double-deck-coaches-20021118,maker,"the first 12 in an order of 210 double-deck ""M6"" coaches",
+RS-070-031,last_built,2008,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,Les voitures M6 (2002-2008) d'abord,First the M6 coaches (2002-2008)
+RS-070-031,number_built,492 delivered (all M6),,,https://www.alstom.com/press-releases-news/2015/12/bombardier-alstom-consortium-to-provide-up-to-1362-double-deck-train-cars-to-belgian-national-railways-sncb-nmbs,maker,of which 492 were delivered by the same Bombardier - Alstom consortium,
+RS-070-031,price_new,198 million euro for the first 210 cars (1999),euro,1999,https://www.alstom.com/press-releases-news/1999/7/ALSTOM-receives-double-deck-train-car-order-from-the-Belgian-railways-19990721,maker,This 198 million euro order will be shared equally between these two consortium members.,
+RS-070-031,top_speed,top speed 160 km/h (2002),km/h,2002,https://www.alstom.com/press-releases-news/2002/11/SNCB-takes-delivery-of-double-deck-coaches-20021118,maker,"with a total of 1,576 seats and will have a top speed of 160 kmh.",
+RS-070-031,capacity,"1,576 seats per 12-coach train",seats,,https://www.alstom.com/press-releases-news/2002/11/SNCB-takes-delivery-of-double-deck-coaches-20021118,maker,"with a total of 1,576 seats and will have a top speed of 160 kmh.",
+RS-070-031,what_it_pulled,intercity service to and from Brussels,,,https://www.alstom.com/press-releases-news/2002/11/SNCB-takes-delivery-of-double-deck-coaches-20021118,maker,"to boost its intercity service to and from Brussels, especially in high-traffic periods",
+RS-070-032,name,SNCB/NMBS M7 double-deck coach,,,https://www.alstom.com/press-releases-news/2015/12/bombardier-alstom-consortium-to-provide-up-to-1362-double-deck-train-cars-to-belgian-national-railways-sncb-nmbs,maker,"The M7 concept is based on the very successful and highly reliable M6 double deck cars,",
+RS-070-032,kind,passenger car,,,https://railwaygazette.com/traction-and-rolling-stock/sncb-signs-33bn-framework-for-1362-m7-cars/41813.article,magazine,signed a €1·3bn firm order for 445 Type M7 double-deck passenger vehicles,
+RS-070-032,country,Belgium,,,https://railwaygazette.com/traction-and-rolling-stock/sncb-signs-33bn-framework-for-1362-m7-cars/41813.article,magazine,"is intended for use on all Belgian main lines, including high speed lines",
+RS-070-032,railroad,SNCB/NMBS (Belgian State Railways),,,https://www.alstom.com/press-releases-news/2021/12/alstom-supply-belgiums-sncb-additional-98-multifunction-m7-train-cars,maker,SNCB has ordered a total of 747,
+RS-070-032,maker,Bombardier (Bruges),,,https://www.alstom.com/press-releases-news/2015/12/bombardier-alstom-consortium-to-provide-up-to-1362-double-deck-train-cars-to-belgian-national-railways-sncb-nmbs,maker,"Bombardier’s site in Bruges (Belgium), will provide 65 multifunctional steering cars and 290 trailer cars.",
+RS-070-032,maker,Alstom (Valenciennes),,,https://www.alstom.com/press-releases-news/2015/12/bombardier-alstom-consortium-to-provide-up-to-1362-double-deck-train-cars-to-belgian-national-railways-sncb-nmbs,maker,Alstom will design and build 90 motorized cab cars in its Valenciennes site (France),
+RS-070-032,first_built,2020 (start of the operator's date range),,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les toutes modernes M7 (2020-2026),the very modern M7 (2020-2026)
+RS-070-032,number_built,747 cars ordered by December 2021 (built total not confirmed),,2021,https://www.alstom.com/press-releases-news/2021/12/alstom-supply-belgiums-sncb-additional-98-multifunction-m7-train-cars,maker,SNCB has ordered a total of 747,
+RS-070-032,price_new,1.3 billion euro for the first 445 cars (2015),euro,2015,https://railwaygazette.com/traction-and-rolling-stock/sncb-signs-33bn-framework-for-1362-m7-cars/41813.article,magazine,signed a €1·3bn firm order for 445 Type M7 double-deck passenger vehicles,
+RS-070-032,top_speed,design: up to 200 km/h,km/h,,https://www.alstom.com/press-releases-news/2015/12/bombardier-alstom-consortium-to-provide-up-to-1362-double-deck-train-cars-to-belgian-national-railways-sncb-nmbs,maker,The trains will be able to run at speeds of up to 200km/h,
+RS-070-032,what_it_pulled,"Belgian main lines, including high speed lines",,,https://railwaygazette.com/traction-and-rolling-stock/sncb-signs-33bn-framework-for-1362-m7-cars/41813.article,magazine,"is intended for use on all Belgian main lines, including high speed lines",
+RS-070-032,survivors_today,"new cars were still being delivered, with the last expected by the end of 2026 (page opened 2026-12-25)",,2026,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,Leur livraison complète est attendue pour fin 2026.,Their full delivery is expected for the end of 2026.

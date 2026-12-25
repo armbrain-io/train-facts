@@ -1,0 +1,179 @@
+
+## Checking (2026-12-25 12:10 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-68-check.csv. No record was removed.
+- 19 records have a usable picture (Commons only was searched).
+- Several records rest on Wikipedia alone (002, 008, 009, 011, 016, 018, 030).
+- 017 price removed (the sum was a loan). 018 fire claim removed (the source does not name that engine).
+
+## Calls and gaps by record
+
+- RS-068-001: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-001: The 60 mph figure was a claim made by Charles Vignoles for a quarter-mile test, so it is marked as a test claim, not a service speed.
+- RS-068-001: searched, none found: left side, front, three-quarter, cab, drawing
+- RS-068-002: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-002: Built under the name 'single' for several lines; only the five Dublin and Kingstown engines are counted here.
+- RS-068-002: The page says all five were rebuilt as six-wheel tank engines by 1841. No field fits that, so it is noted here only.
+- RS-068-002: Incidents to Swiftsure on the page belong to another railway's engine and were left out.
+- RS-068-002: Track gauge is not in the page's table, so it is blank.
+- RS-068-002: Country rests on the railway, which ran between Dublin and Kingstown.
+- RS-068-002: The page says three were ordered from Forrester in 1833 and two 2-2-0T later; its total for the line is five.
+- RS-068-002: searched, none found: left side, front, three-quarter, cab, drawing
+- RS-068-002 (pictures): P01: public-domain tag gives a source (The Engineer, 1883) but no author, so DO NOT USE.
+- RS-068-002 (pictures): The full journal page showing both Hibernia and Vauxhall is also on Commons with the same tag.
+- RS-068-003: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-003: Dates differ: Wikipedia's table says about 1845 for the class and its text says No. 36 was built in 1847.
+- RS-068-003: Mileage for No. 36 differs: 487,918 (Victorian Web) and 300,000 (Wikipedia). Not placed in a field.
+- RS-068-003: Wikipedia only says there were suggestions of 60 mph downhill at Ballybrophy; Victorian Web states 60 mph for passenger trains.
+- RS-068-003: searched, none found: right side, front, cab, drawing
+- RS-068-003 (pictures): P01: the page date (2023-01-12) may be the upload date, so year_taken is blank.
+- RS-068-004: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-004: Wikipedia notes some authors count 119 by adding related Class 200 engines; 111 is used because the preservation society gives it too.
+- RS-068-004: McDonnell is the credited designer; the page says he may have worked from Beyer, Peacock drawings.
+- RS-068-004: The society page gives No. 186's withdrawal as March 1963 in text and 1964 in its table.
+- RS-068-004: searched, none found: left side, right side, front, cab, drawing
+- RS-068-005: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-005: Dates and weights differ: Wikipedia ends withdrawals in 1959, the railway's own page says No. 90 went in 1961; 23 tons 7 cwt against 23 long tons 8 cwt. Both kept.
+- RS-068-005: No. 90 was built with a carriage portion, removed in 1915 when side tanks were added (Downpatrick page). Dimensions are likely for the rebuilt form, but the sources do not say.
+- RS-068-005: Wikipedia mentions two similar engines, 91 and 92, built in 1881; they are not in its total of 3.
+- RS-068-005: 'Under restoration' has no date on the page.
+- RS-068-005: searched, none found: left side, right side, front, cab, drawing
+- RS-068-006: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-006: The two sources describe the usual routes differently, so both are kept.
+- RS-068-006: No. 131 was rebuilt with a superheated boiler in 1920; the weight given is not tied to a date.
+- RS-068-006: searched, none found: left side, right side, front, cab, drawing
+- RS-068-007: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-007: The three S2 engines of 1915 are a sister class and are not counted.
+- RS-068-007: The society's page listed No. 171 as 'In traffic', but its collection page showed it under non-operational engines the same day, so running condition is left out.
+- RS-068-007: No. 171 was renewed at Dundalk in 1938, so its present look is not as built.
+- RS-068-007: The page does not name a designer.
+- RS-068-007: searched, none found: left side, right side, cab, drawing
+- RS-068-008: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-008: Only Wikipedia was opened for this class; no better page was found.
+- RS-068-008: Built with four cylinders and rebuilt with two (same page's table).
+- RS-068-008: The page's own fleet table withdraws Nos. 401 and 402 in 1961, against 1962 in its text.
+- RS-068-008: searched, none found: all views
+- RS-068-008 (pictures): Commons has a Coey 4-6-0 drawing, but it is an earlier class, not the 400 class.
+- RS-068-009: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-009: Only Wikipedia was opened for this class.
+- RS-068-009: searched, none found: all views
+- RS-068-010: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-010: Wikipedia says the engines were popular with crews, but names no crew member, so crew_opinion is blank.
+- RS-068-010: The steaming trouble reported after a modern overhaul was a restoration fault and is left out.
+- RS-068-010: searched, none found: left side, right side, front, cab, drawing
+- RS-068-011: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-011: Only Wikipedia was opened for this class.
+- RS-068-011: Nos. 70-73 and 84-87 had a bigger tender (2,690 gallons, 6 long tons; 85 long tons 12 cwt with tender).
+- RS-068-011: The crew remark names no crew member, so it is under known_faults and not crew_opinion.
+- RS-068-011: searched, none found: left side, right side, front, cab, drawing
+- RS-068-011 (pictures): A Commons photo titled No. 74 (1905) shows a GS&WR engine, not this class.
+- RS-068-012: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-012: Boiler pressure was cut from 250 to 215 psi (Wikipedia); the society page mentions a further cut to 200 psi.
+- RS-068-012: 'First' in the quoted name fact is the source's word and is not repeated as a row value.
+- RS-068-012: searched, none found: left side, right side, front, cab, drawing
+- RS-068-013: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-013: Wikipedia's table gives only 1933 as the build date for all 15; last_built is blank because later building is likely but was not confirmed.
+- RS-068-013: 'w.o.' is copied as printed and not explained by the source (probably working order).
+- RS-068-013: The new engine is an RPSI project numbered 103, begun 2018.
+- RS-068-013: Wikipedia's table of engines runs from 90 to 105, against 15 engines numbered 90-104 in its data box.
+- RS-068-013: searched, none found: all views
+- RS-068-014: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-014: History Ireland says No. 800 worked from 1939 to 1959; Wikipedia's table ends withdrawals in 1962.
+- RS-068-014: Tractive effort fell when boiler pressure was cut from 225 to 180 psi.
+- RS-068-014: The 130-ton figure is probably with tender, but the source does not say.
+- RS-068-014: searched, none found: left side, right side, front, cab, drawing
+- RS-068-015: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-015: The two sources give different speeds, over 70 and well over 80 mph; both kept.
+- RS-068-015: The £1,275 on the society page was the second-hand price of No. 4, so price_new is blank.
+- RS-068-015: searched, none found: left side, right side, front, cab, drawing
+- RS-068-016: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-016: Only Wikipedia was opened for this class.
+- RS-068-016: The weight is printed as '67 t', a tonne mark, so no long-ton conversion is given.
+- RS-068-016: searched, none found: all views
+- RS-068-017: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-017: The delivery date, 1951, is from Wikipedia's table ('1951').
+- RS-068-017: £22,000 is a loan amount, not a printed price per engine.
+- RS-068-017: The boiler failure of 1972 came in preservation and is left out of known_faults.
+- RS-068-017: The society's page gives no delivery date; 1951 rests on Wikipedia alone.
+- RS-068-017: searched, none found: right side, front, three-quarter, cab, drawing
+- RS-068-017 (pictures): P02 is a detail view, filed as left side; the side was not confirmed.
+- RS-068-018: Table facts quote the value cell only. The Wikipedia text was a stored copy retrieved 2026-12-21.
+- RS-068-018: The last run date, 1958, is from Wikipedia's table ('1958').
+- RS-068-018: Tagged articulated because it rides on two powered bogies.
+- RS-068-018: The Bord na Móna page was dropped as a source: it runs the converted 1903 engine and CC1 together, so its 1957 fire and no-passengers remarks cannot be tied to CC1.
+- RS-068-018: searched, none found: all views
+- RS-068-019: 'steam' is shown by the wheel arrangement and magazine context (a review in Steam Railway magazine), not by the word in the quote.
+- RS-068-019: The magazine wording is 'the only 4-8-0 tender and 4-8-4 tank engines in the British Isles'; other claims about size were not used.
+- RS-068-019: collection.narrowgaugerailwaymuseum.org.uk was read with WebFetch (stored copy, no retrieval date shown); a browser may be refused there.
+- RS-068-019: No allowed source opened gave weight, size, power or capacity, so those are blank.
+- RS-068-019: The older 4-6-2T engines on the main line also carried Nos. 5 and 6; the museum lists them separately.
+- RS-068-019: searched, none found: all views
+- RS-068-019 (pictures): Commons photos of Lough Swilly engines show other classes (4-6-0T No. 3, the 1909 Hawthorn Leslie pair, No. 10), so none is used.
+- RS-068-020: Source is Paul Ellison's article in The Industrial Railway Record, No. 22, December 1968, on the society's own site.
+- RS-068-020: Tagged unsuccessful because the article calls the engines slow and troublesome.
+- RS-068-020: The country is shown by the Dublin address quoted from the same article; the article is about the Dublin brewery throughout.
+- RS-068-020: searched, none found: all views
+- RS-068-020 (pictures): Commons shows a Lewin engine from a Durham mine, not one of the Guinness engines.
+- RS-068-021: Count disagreement: Grace's Guide says fifteen by Spence; the 1968 article's text and stock list give Nos. 7 to 24, which is 18. Both are given.
+- RS-068-021: Survivor list is from a December 1968 article and is dated as such; only No. 23's later location was checked.
+- RS-068-021: The article also gives cylinders 7 in by 8 in, wheels 1 ft 10 in, wheelbase 3 ft 0 in and boiler pressure 180 lb per sq in; there is no field for these.
+- RS-068-021: Grace's Guide gives Spence building dates as 1887 to 1921.
+- RS-068-021: searched, none found: left side, right side, front, cab, drawing
+- RS-068-022: The article also gives cylinders 15 in by 22 in and boiler pressure 175 lb per sq in; its wheel diameter is misprinted on the web page, so it was not used.
+- RS-068-022: A diesel, No. 4 of 1949, worked on the same line, but the source does not say it replaced these engines.
+- RS-068-022: searched, none found: all views
+- RS-068-023: Survivor status is what the Irish Times article says; the article is older than the stored copy (20 Nov 2026), so status may have moved on.
+- RS-068-023: The article says the engines were meant for one man but ran with a driver and fireman.
+- RS-068-023: collection.narrowgaugerailwaymuseum.org.uk was read with WebFetch (stored copy, no retrieval date shown); a browser may be refused there.
+- RS-068-023: Tagged unsuccessful because the sources say they performed badly and were soon withdrawn.
+- RS-068-023: searched, none found: left side, right side, front, cab, drawing
+- RS-068-024: The two surviving engines' pages give 30 mph and 32 mph; both kept.
+- RS-068-024: The Railway Magazine and the society's pages differ slightly on which factory each number belonged to.
+- RS-068-024: searched, none found: left side, right side, front, cab, drawing
+- RS-068-025: The page heading is 'LONDONDERRY PORT & HARBOUR COMMISSIONERS'; the city is in Northern Ireland, filed as Ireland under the batch rule.
+- RS-068-025: The page also gives cylinders 14 in by 22 in, boiler pressure 160 psi and width 8 ft 6 in.
+- RS-068-025: number_built left blank: the page does not say how many of this type Avonside built. The same page says the engine also worked on dual gauge track with 3 ft gauge wagons.
+- RS-068-025: searched, none found: all views
+- RS-068-025 (pictures): Commons has another harbour engine (LP&HC No. 1, at Cultra) but no picture found of R.H. Smyth. Geograph search also gave none.
+- RS-068-026: Tractive effort, water, coal and withdrawal span come from Wikipedia, which cites Clements & McMahon, Locomotives of the GSR (2008).
+- RS-068-026: Wikipedia dates the new boilers to 1902 to 1906.
+- RS-068-026: The railway's history page gives the closing date as 31 March 1959 in one place and May 1959 in another.
+- RS-068-026: searched, none found: left side, right side, front, cab, drawing
+- RS-068-027: Builder, dates, type and gauge rest on the Narrow Gauge Railway Museum; the other figures rest on Wikipedia, which cites Clements & McMahon (2008).
+- RS-068-027: The Wikipedia page gives works number 677 for No. 6 in one place and 667 in another; the Narrow Gauge Railway Museum's West Clare page gives 667.
+- RS-068-027: The page also gives cylinders 13 in by 18 in, driving wheels 3 ft 0½ in and pressure 150 lbf per sq in.
+- RS-068-027: survivors_today left blank; the page's list gives a scrapping year for every engine.
+- RS-068-027: Weight blank: the 23 tons 16 cwt on the Wikipedia page is the adhesive weight, not the engine's total.
+- RS-068-027: searched, none found: all views
+- RS-068-027 (pictures): Commons pictures of Tralee and Dingle engines looked at show No. 5, a separate record.
+- RS-068-028: Wikipedia is the only allowed source found for dimensions; it cites Clements & McMahon, Locomotives of the GSR (2008).
+- RS-068-028: number_built rests on Wikipedia's words 'sole representative of GSR Class 5T'; the page also says it is believed to have been a prototype.
+- RS-068-028: The Railway Magazine item carries no date on the copy read; it refers to a May 14 council meeting.
+- RS-068-028: The page also gives cylinders 13.5 in by 18 in and pressure 150 lbf per sq in.
+- RS-068-028: searched, none found: right side, front, cab, drawing
+- RS-068-029: The museum record says the engines were ordered in 1907/8; works numbers are all dated 1907.
+- RS-068-029: The museum record gives width 8 ft and height 11 ft for Drumboe; superheated in 1929.
+- RS-068-029: Class 5A (three similar engines of 1912, one of them Blanche, at the Ulster museum at Cultra) is a separate class and is not counted here.
+- RS-068-029: collection.narrowgaugerailwaymuseum.org.uk was read with WebFetch (stored copy, no retrieval date shown); a browser may be refused there.
+- RS-068-029: searched, none found: left side, right side, front, cab, drawing
+- RS-068-029 (pictures): A 1957 color photo of Drumboe on Commons was left out: posted in 2015 under a name that does not show who took it.
+- RS-068-030: Only Wikipedia was found; it cites Patterson's narrow gauge histories (1965, 1968) and the railway's own general arrangement drawing.
+- RS-068-030: The page also gives width 7 ft 4 in, height 9 ft 8 in, driving wheels 3 ft 9 in, leading and trailing wheels 2 ft 0 in, cylinders 14¾ and 21 in by 20 in, pressure 160 psi and Walschaerts valve gear.
+- RS-068-030: Wikipedia's data box names S. Rendall as designer; its text says the class was designed under the supervision of Bowman Malcolm.
+- RS-068-030: Several were rebuilt from 1928, so the figures may not fit every engine.
+- RS-068-030: searched, none found: all views
+- RS-068-030 (pictures): A 1903 York Road photo on Commons shows a 4-4-0, not this class.
+- RS-068-031: Two boilers, one each side of the rail: Wikipedia says 'They were specially built with two boilers to balance on the track, and consequently two fireboxes'.
+- RS-068-031: A 2002 Irish Times article credits the French engineer Charles Lartigue with the design, but it speaks of the railway, so designer is blank.
+- RS-068-031: No tag on the list fits: the line was a monorail, so the narrow-gauge tag was removed.
+- RS-068-031: No allowed source opened gave weight, size or speed.
+- RS-068-031: collection.narrowgaugerailwaymuseum.org.uk was read with WebFetch (stored copy, no retrieval date shown); a browser may be refused there.
+- RS-068-031: searched, none found: left side, right side, cab, drawing
+- RS-068-031 (pictures): Both public-domain tags lack a named photographer, so DO NOT USE.
+- RS-068-031 (pictures): year_taken is the date of the book, not of the photo.
+- RS-068-031 (pictures): Other Commons Lartigue pictures show the modern copy, lines in France or Algeria, or carry a one-country tag.
+- RS-068-032: Two Irish Times articles of 2009 disagree on price (£1,750 and £1,900); both kept.
+- RS-068-032: The 40-tonne figure is a newspaper's rounded number, not a railway weight.
+- RS-068-032: A similar engine, No. 8 Lisdoonvarna (Dübs 3169 of 1894), is not counted here.
+- RS-068-032: collection.narrowgaugerailwaymuseum.org.uk was read with WebFetch (stored copy, no retrieval date shown); a browser may be refused there.
+- RS-068-032: searched, none found: left side, right side, front, cab, drawing
