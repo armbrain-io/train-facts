@@ -8629,7 +8629,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Marco Aurélio Esparz…
   - Credit line: Marco Aurélio Esparz…, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Museu_Histórico_e_Arqueológico_de_Lins_-_Vagão_de_passageiros_da_Estrada_de_Ferro_Noroeste_do_Brasil._A_linha_da_Noroeste_foi_inaugurada_em_1914,_chegando_a_Corumbá_em_1952._Os_passageiros_chamavam_a_lin_-_panoramio.jpg>
-  - Saved as: files/84-019-P2 (stories 84-019, 85-011)
+  - Saved as: files/84-019-P2 (stories 84-019)
 - **O Malho 25 de abril de 1908.jpg**
   - License: Public domain
   - Rights holder: O Malho
