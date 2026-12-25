@@ -18,9 +18,10 @@ All pages were read on December 25, 2026.
 - Norway 1969: every total was checked as scale pay plus supplements.
 - Sweden: the amount is starting pay and the end of the scale is in extras. The 1879 figures are printed on two pages (414 and 418) and agree. The heading of the table does not say "per year"; the text just above it on page 418 counts the driver's final pay per year. The page prints only "kr.".
 - Sweden: the scan has no title page, so its date is given only as covering 1875 to about 1923.
-- Denmark: the year is 1893, because the law came into force on April 1, 1893. Clause 31 points to clause 29, which was read only through the page fetcher (it is about the yearly budget). The minister could start single clauses earlier.
+- Denmark: the year is 1893, because the law came into force on April 1, 1893. Clause 31 points to clause 29, which is about the yearly budget (read on the scan by the checker). The minister could start single clauses earlier.
 - Denmark: the law itself does not name the country on the pages read. The country quote is from the library's cover page of the same file.
 - Game notes cover only what the pay rows show.
+- Denmark: for the general pay classes the amount is starting pay, because clause 9 adds 10 percent after every fourth year, three times. The clause names only the general classes and the general director, not the special classes.
 
 ## Skipped or not reached
 
@@ -31,3 +32,6 @@ All pages were read on December 25, 2026.
 ## Gaps
 
 - Only pay rows. No new prices, freight rates or fares, and nothing for Finland or Iceland: reading stopped at the usage limit. See the leads file.
+
+## After the check
+- 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
