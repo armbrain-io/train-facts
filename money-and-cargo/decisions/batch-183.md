@@ -4,7 +4,7 @@
 - Pay is the net daily pay (remuneración líquida diaria), the legal minimum in the first pay zone. It is not the same measure as the gross hourly pay in batch 153, so the two must not be mixed.
 - Railway pay was kept for 1954 and 1957 only. The same tables print 1955 and 1958, but batch 153 already has those jobs and years. For the other trades the same two years were used.
 - The 1954 table has a line saying Sundays and holidays are included. The 1957 table does not have that line. The 1954 summaries say so.
-- The scan of the first pay table names no yearbook; its source type names the years of the table instead.
+- The first pay table (1954 and 1955) is from the 1956 yearbook: the footer of the page image says Anuario 1956.
 - Notes (1) and (2) in the pay tables mean a normal day of six and seven hours. Only the coal driller row carries one (2), and its summary says so.
 - Railway materials, coal, oil and food are wholesale prices from the 1962 yearbook. The word pesetas is in the heading on the first page of that table, so the currency quote links there.
 - Price check: price divided by the printed index should give nearly the same base in each year. It does within 0.2 percent for most rows, within 0.8 percent for fine anthracite, fine bituminous coal, lignite and high-voltage electricity. Screened bituminous coal of 1959 is 2 percent off; the nut and small sizes, not used here, show the same gap that year, and the digits are clear on the page, so the row was kept as printed. No totals are printed.
@@ -22,3 +22,6 @@
 ## Gaps
 
 - No retail price table was found in these files, no 1962 or 1963 rows, and only two railway jobs.
+
+## After the check
+- 69 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
