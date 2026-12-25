@@ -3,3 +3,147 @@
 
 - RS-062-021: "passenger car (sleeping cars of a tourist train)" is now "passenger car".
 - RS-062-026: "passenger car (dining cars and a kitchen car)" is now "passenger car".
+
+## Checking (2026-12-25 09:41 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-62-check.csv. No record was removed.
+- No usable picture: 002, 006, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 023, 025, 026, 029 (Commons only was searched).
+- Pictures under Taiwan's government open-information notice are DO NOT USE: it is not one of the allowed licences.
+- Some number_built values are orders, not finished cars; the values say so.
+
+## Calls and gaps by record
+
+- RS-062-001: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-001: The product page also gives a maximum length of 20,920 mm, width 2,990 mm and axle load 15 ton.
+- RS-062-001: The programme is reported as starting in 2023 and running to 2027; the first build date of this type was not found, so first_built is blank.
+- RS-062-001: The June 2026 article says 391 cars had been delivered, while its class figures (297 and 199) belong to the wider programme; do not read them as cars already delivered.
+- RS-062-001: searched, none found: left side, right side, interior, drawing
+- RS-062-002: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-002: The product page also gives a maximum length of 20,920 mm, width 2,990 mm and axle load 15 ton.
+- RS-062-002: The programme is reported as starting in 2023 and running to 2027; the first build date of this type was not found, so first_built is blank.
+- RS-062-002: The June 2026 article says 391 cars had been delivered, while its class figures (297 and 199) belong to the wider programme; do not read them as cars already delivered.
+- RS-062-002: Not the same as the older 106-seat cars that KAI rebuilt at Balai Yasa Manggarai in 2023 with 80 seats and also called Ekonomi New Generation (oto.detik.com d-6954765).
+- RS-062-002: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-002 (pictures): Commons pictures titled Ekonomi New Generation show cars rebuilt at Balai Yasa Manggarai, a different type; not used.
+- RS-062-003: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-003: The report says cars were planned to arrive from February 2018 to March 2019, a plan and not a build date, so first_built is blank.
+- RS-062-003: Matching INKA's undated product page to the 2018 order is a judgment: both describe stainless steel executive cars by INKA.
+- RS-062-003: The report puts the investment for all 438 cars at Rp 2 trillion; not entered as this type's price.
+- RS-062-003: kompas.com spec article disallows fetching; not used.
+- RS-062-003: searched, none found: left side, right side, interior, drawing
+- RS-062-004: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-004: Page also gives axle load 14 ton, width 2.990 mm, height 3.610 mm, bogie TB-1014, coupler AAR 10A.
+- RS-062-004: Maker rests on the coach being on INKA's own product site; the quoted words are only the product title.
+- RS-062-004: Seats left blank: the product page has none. A 2019 article mentions 2017 production only in passing, so first_built is blank.
+- RS-062-004: The 150 premium cars in KAI's 2018 stainless steel order may be a different body, so no number is given.
+- RS-062-004: searched, none found: left side, right side, interior, drawing
+- RS-062-004 (pictures): Commons picture of stainless steel premium car K3 0 18 24 left out: a different body from the 2017 cars.
+- RS-062-005: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-005: Page also gives axle load 14 ton, width 2.990 mm, height 3.610 mm, bogie TB-1014, coupler AAR 10A.
+- RS-062-005: Maker rests on the coach being on INKA's own product site; the quoted words are only the product title.
+- RS-062-005: The type is called New Image 2016 but no source gives a build date, so first_built is blank.
+- RS-062-005: searched, none found: left side, right side, interior, drawing
+- RS-062-006: The report says deliveries of the INKA order began in February (2018), but that covers the whole order, so first_built is blank.
+- RS-062-006: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-006 (pictures): Commons pictures of luxury cars are of later generations; not used.
+- RS-062-007: The number IW 3821 looks like a printing slip in the article; kept as printed.
+- RS-062-007: The article says the train ran Surabaya to Jakarta. No original railway name was quoted, so railroad is blank.
+- RS-062-007: The country quote shows the service, not the country by name.
+- RS-062-007: searched, none found: left side, right side, interior, drawing
+- RS-062-008: Length and per-car capacity rest on Wikipedia, which gives no separate citation for them.
+- RS-062-008: The capacity figures count passengers, not seats.
+- RS-062-008: The launch reports say only Thursday; first_built left blank.
+- RS-062-008: searched, none found: right side, drawing
+- RS-062-008 (pictures): P01 is square to the side; a hauled car has no marked front, so "left side" only means one side.
+- RS-062-009: The order includes power cars; they are counted in the 115.
+- RS-062-009: The Nation gives a Cabinet budget of Bt4.98 billion approved in April 2010, against 4.7 billion baht in the Bangkok Post.
+- RS-062-009: Second-class berth numbers were found only on a hobby site (railtravelstation.com), so they are not used.
+- RS-062-009: Delivery year not quoted, so first_built is blank.
+- RS-062-009: searched, none found: left side, right side, drawing
+- RS-062-010: The 32 million baht in funding is project money and the 50 million baht is an average car value; neither is entered as the price.
+- RS-062-010: The designer entry rests on the institute unveiling the prototype.
+- RS-062-010: The Nation page is printed 30 July 2023; the Bangkok Post page as read shows no date.
+- RS-062-010: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-011: The report says the contract went to a Japanese trading company and does not clearly name the builder, so maker is blank.
+- RS-062-011: Delivery is put at about February 1987 in a schedule table; no clean quote, so first_built is blank.
+- RS-062-011: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-011: Checker confirmed the table heads: Total length (mm), Highest speed (km/h).
+- RS-062-011: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-011 (pictures): A 2010 Commons picture of a Thai second class sleeper interior does not show which series; not used.
+- RS-062-012: The report's tables point to service from April 1988 and delivery up to May 1988, but the text extraction was unclear, so first_built is blank.
+- RS-062-012: The body is described as made of stainless steel and air-conditioned.
+- RS-062-012: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-012: Checker confirmed the table heads: Total length (mm), Highest speed (km/h).
+- RS-062-012: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-012 (pictures): A 2010 Commons picture of a Thai second class sleeper interior does not show which series; not used.
+- RS-062-013: Kept apart from ANS 1001-1036 because the maker country, contract and years differ; the report calls the specifications basically the same.
+- RS-062-013: Figures are printed in millimetres and tons, so no metric conversion entry was added.
+- RS-062-013: Checker confirmed the table heads: Total length (mm), Highest speed (km/h).
+- RS-062-013: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-013 (pictures): A 2010 Commons picture of a Thai second class sleeper interior does not show which series; not used.
+- RS-062-014: The page sits on INKA's own site but reads like a reposted passenger article; treat the wording with that in mind.
+- RS-062-014: The launch date is not a build date, so first_built is blank.
+- RS-062-014: Seats and total number not found on an allowed source.
+- RS-062-014: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-014 (pictures): Commons picture KTM ASC does not show the maker or car number; not used.
+- RS-062-015: Source is an Indian parliamentary answer dated 1 December 2005; that is not a build date, so first_built is blank.
+- RS-062-015: Hartasuma is named as the buyer; that it finished the interiors is likely but not stated.
+- RS-062-015: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-015 (pictures): Commons picture KTM ASC does not show the maker or car number; not used.
+- RS-062-016: The US$45 million Korean loan covers the whole purchase, so it is not entered as a price.
+- RS-062-016: Seats not found.
+- RS-062-016: Pages are printed 9 and 12 January 2020.
+- RS-062-016: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-017: The page prints the sizes in mm; no metric conversion needed.
+- RS-062-017: uiwang.go.kr refused automated reading, so it was not used.
+- RS-062-017: The 1927 date is in the page's era field, not in its description sentence.
+- RS-062-017: Tagged one-off for the 1955 conversion; how many cars of the 1927 design were made is unknown.
+- RS-062-017: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-018: The page prints the sizes in mm; no metric conversion needed.
+- RS-062-018: The Korea railway information page (kric.go.kr) says the car was made in Japan in 1936; the heritage page says it was assembled at the Gyeongseong works. The heritage page is used.
+- RS-062-018: The name quote comes from the page title as listed by search and echoed by the page.
+- RS-062-018: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-019: The museum page gives no running number or seat count.
+- RS-062-019: Other cars of the type may survive; only the one on the museum's page is counted.
+- RS-062-019: open-saloon tag rests on the seat description: seats facing each other along the windows.
+- RS-062-019: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-020: The article is a 2005 web reprint of a Sunday Seoul piece dated 16 February 1969, so the 1969 dates come from its footer.
+- RS-062-020: The number is the cars in the train described; total imported is not stated.
+- RS-062-020: Checker: the article also prints "(총 236량)" next to the import sentence; its meaning is unclear against the 11-car train, so it was not used as a number built.
+- RS-062-020: searched, none found: left side, right side, three-quarter, interior, drawing
+- RS-062-021: No opened page gives the number of cars, maker or base cars.
+- RS-062-021: "First" in the quotes is the tourism page's own word.
+- RS-062-021: searched, none found: left side, right side, interior, drawing
+- RS-062-022: Older governor-general's and prince's saloons in Taiwan were searched for; the one listed page (cardu.com.tw) would not load.
+- RS-062-022: Checker: Taiwan Railway Corp is the operator in 2024; the article does not name the operator of 1967.
+- RS-062-022: searched, none found: right side, drawing
+- RS-062-022 (pictures): A CC0 picture titled saloon car seats shows ordinary reclining seats that do not match the record; not used.
+- RS-062-022 (pictures): P01 is square to the side; a hauled car has no marked front, so "left side" only means one side.
+- RS-062-023: Number built, maker and sizes are not given on any opened page.
+- RS-062-023: Chinese Wikipedia pages for Taiwanese coach types would not load.
+- RS-062-023: searched, none found: left side, right side, three-quarter, drawing
+- RS-062-024: Railroad left blank for want of a literal sentence.
+- RS-062-024: The Indian table is text taken from a scanned paper; spacing in the quotes is as returned.
+- RS-062-024: searched, none found: left side, right side, interior, drawing
+- RS-062-025: The romanised company name is my own reading of the Chinese.
+- RS-062-025: The window frame is 168 cm wide against 146 cm on the earlier Alishan cars, per the same article; there is no field for it.
+- RS-062-025: Seats, builder and cost are not stated on the opened pages.
+- RS-062-025: searched, none found: left side, right side, drawing
+- RS-062-025 (pictures): Both pictures carry the Taiwan government open information notice (reuse with credit); treated as DO NOT USE under the strict licence rule.
+- RS-062-026: The year 2022 comes from the article's date (22 February 2022).
+- RS-062-026: Whether the cars are rebuilt from older ones is not stated on this page.
+- RS-062-026: searched, none found: left side, right side, three-quarter, drawing
+- RS-062-026 (pictures): Picture carries the Taiwan government open information notice (reuse with credit); treated as DO NOT USE under the strict licence rule.
+- RS-062-027: Wikipedia used because no opened museum or government page describes No. 302.
+- RS-062-027: The other museum coaches were left as leads: only a class and year could be supported.
+- RS-062-027: Railroad left blank: the quoted lines do not name it.
+- RS-062-027: Checker: no opened page names the railway; government conservation page opened does not mention No. 302.
+- RS-062-027: searched, none found: left side, right side, drawing
+- RS-062-028: Seat counts differ: Railway Gazette 74, Wikipedia 72 for the higher class. The classes are also named differently (first and standard; premium and first).
+- RS-062-028: Hauled by separate locomotives at each end, so counted as hauled coaches, not a multiple unit.
+- RS-062-028: Wikipedia (stored copy of 2026-09-04) used for size, weight and service dates only.
+- RS-062-028: The Wikipedia page says a service speed of 140 km/h applied on the Hong Kong section.
+- RS-062-028: searched, none found: left side, right side, drawing
+- RS-062-029: The article (13 March 2014) reports an order; no opened page confirms delivery, so the date and number are as ordered.
+- RS-062-029: Based on the maker's 61-4440 and 61-4445 designs, so the basic design was not new; the Mongolian version is what is recorded.
+- RS-062-029: searched, none found: left side, right side, three-quarter, interior, drawing
