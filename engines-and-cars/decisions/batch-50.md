@@ -1,0 +1,119 @@
+
+## Checking (2026-12-25 01:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-50-check.csv. No record was removed.
+- Many wagons have no usable picture (Commons only was searched): 001-006, 008, 010, 013-021 and 026.
+- 010, 011 and 013 show design years, not first-built years.
+
+## Calls and gaps by record
+
+- RS-050-001: Known only from an archive catalogue entry (Birmingham archives photograph); wheel count and load not stated.
+- RS-050-001: first_built is the date of the photograph, not a stated building date.
+- RS-050-001: searched, none found: any view (Wikimedia Commons only)
+- RS-050-002: first_built is the date of the photograph. A steel hopper car for the same railway was described in The Railway Mechanical Engineer in 1906 (seen only through a fan gallery, so not used); it may be an earlier type.
+- RS-050-002: Tons taken as long tons, the usual unit of a British maker.
+- RS-050-002: searched, none found: any view (Wikimedia Commons only)
+- RS-050-003: Gauge kept as the museum prints it; Indian broad gauge is 5 ft 6 in (see RS-050-001), so this is probably a slip on the page.
+- RS-050-003: c.1923 is the date of the model. The page was read as a model of a real type; the museum also has a 1:12 model of an East India Railway 22 ton open steel wagon (undated, not recorded).
+- RS-050-003: searched, none found: any view (Wikimedia Commons only)
+- RS-050-004: The museum story credits the 1929 van to 'Eastern Railway' (Liluah's later owner) while the heritage inventory marks it EIR; the railway is given as East Indian Railway.
+- RS-050-004: The six vans of 1906 may differ in detail from the 1929 van.
+- RS-050-004: searched, none found: any view (Wikimedia Commons only)
+- RS-050-005: Only one sentence supports this record; number built, size and railway are not stated.
+- RS-050-005: searched, none found: any view (Wikimedia Commons only)
+- RS-050-006: Price left out: garbled in the scan ('Rs. 4 -5 lakhs').
+- RS-050-006: An IRIMEE training paper has a table headed BOX whose figures (56.29 cu m) disagree with the 68.59 cu m in the parliamentary report and look like BOXN's, so none of it was used here.
+- RS-050-006: searched, none found: any view (Wikimedia Commons only)
+- RS-050-007: Loads disagree (58.3 t and 58.81 t); both kept.
+- RS-050-007: Length left blank: the paper prints it in a table headed BOX that looks mislabelled.
+- RS-050-007 (pictures): Rajahmundry files titled BOXN show wagons that look to be marked BOXNHL, so they were left out
+- RS-050-008: No opened source gives a trustworthy year of introduction; left blank.
+- RS-050-008: Payload is not printed (only a pay load to tare ratio of 1.99), so not calculated.
+- RS-050-008: searched, none found: any view (Wikimedia Commons only)
+- RS-050-008 (pictures): The only file found is captioned BCNA, another type code, and was left out
+- RS-050-009: Year of introduction left blank: the only dated page found looked unreliable.
+- RS-050-009: POL is read as petroleum, oil and lubricants.
+- RS-050-010: 1986 is the design year.
+- RS-050-010: A shorter version, BOBRN, was designed in 1991 per the same paper; treated as a separate type and not recorded.
+- RS-050-010: searched, none found: any view (Wikimedia Commons only)
+- RS-050-010 (pictures): BOBRN files on Commons were left out: the record treats BOBRN as a separate type
+- RS-050-011: 2006 is the design year.
+- RS-050-011: Speeds disagree; both kept.
+- RS-050-012: Year of introduction not found on a trustworthy page; left blank.
+- RS-050-012: GATX's page gives 62.1 t for the B-car; the training paper gives 61 T without distinction.
+- RS-050-013: 2000 is the design year.
+- RS-050-013: Ride and length statement: 'Bogie to achieve comfortable ride, 5 m longer than BVZC.' (same training paper).
+- RS-050-013: The table's 5.875 t is read as an axle load, so no weight is given.
+- RS-050-013: searched, none found: any view (Wikimedia Commons only)
+- RS-050-013 (pictures): Brake van 74684 on Commons is lettered BVZC, not BVZI, and was left out
+- RS-050-014: Hindalco's press release calls the train 'India's first all-aluminium freight rail rakes'.
+- RS-050-014: Hindalco's two pages word the gain differently (5-10% more payload; '19% higher payload'; '19 per cent higher payload to tare weight ratio').
+- RS-050-014: searched, none found: any view (Wikimedia Commons only)
+- RS-050-015: Building date and maker not stated. Xinhua (5 November 2025) reports a train of 84 of these arriving at Rizhao over the Wari line on 4 November; that is entry into service, so first_built is blank.
+- RS-050-015: searched, none found: any view (Wikimedia Commons only)
+- RS-050-016: The page also gives a weight-to-loading-capacity ratio 'as low as 0.22'; no absolute weight or load is stated.
+- RS-050-016: Country rests on the maker's name (China Energy).
+- RS-050-016: searched, none found: any view (Wikimedia Commons only)
+- RS-050-017: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-017: The source prints '15ft (2,286mm)'; 2,286 mm is not 15 ft (it is 7.5 ft). The same source gives about 4 to 5 m for early open wagons, so 15 ft was kept.
+- RS-050-017: Filed under Japan because the wagons were made for Japan's first line; the British maker is not named.
+- RS-050-017: Covers the mixed opening fleet (covered and open), because the source gives no split by type.
+- RS-050-017: searched, none found: any view (Wikimedia Commons only)
+- RS-050-018: The article says no works drawings survive and that parts were designed from drawings of similar wagons, and that couplers and brake gear were not restored; an artist should not take the restored underframe as fully original.
+- RS-050-018: searched, none found: any view (Wikimedia Commons only)
+- RS-050-019: The building years 1917 to 1926 come from Wikipedia; the museum page confirms 1917 for No. 7055.
+- RS-050-019: Several Wikipedia quotes contain links on the page; link markup was removed.
+- RS-050-019: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-019: searched, none found: any view (Wikimedia Commons only)
+- RS-050-020: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-020: Sources disagree on design speed (95 or 85 km/h); both kept.
+- RS-050-020: Country and kind quotes come from the same museum report.
+- RS-050-020: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-020 (pictures): Photo shows Waki 1 itself. Date not stated on either file
+- RS-050-021: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-021: Total differs: 8,219 (museum report) and 8,209 (Wikipedia); both kept.
+- RS-050-021: A figure caption places the restored wagon at JR Central's Hamamatsu works; Wikipedia says it moved to Minoota depot in 2011.
+- RS-050-021: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-021: searched, none found: any view (Wikimedia Commons only)
+- RS-050-022: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-022: The Kyoto museum gives Yo 5008 as Kawasaki, 1959.
+- RS-050-022: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-022: Both speeds for the rebuilt Yo 5000 (75 and 85 km/h) are kept as facts.
+- RS-050-022 (pictures): A Yo 14234 file is licensed GFDL only and was not listed
+- RS-050-023: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-023: The W-shaped floor and side doors come from the museum report (section 3.7.1): 車体の底は W 型で左右の側開き戸を同時に開いて石炭を放出する.
+- RS-050-023: Otaru City Museum's No. Seki 7342 (1961, altered in 1970) was left out of survivors_today: its number falls in the Seki 6000 to 7508 range, which Wikipedia says was converted from this class by 1970, but no source states the link for this wagon.
+- RS-050-023: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-024: The article's text layer is machine-read with errors (for example 'aXles', 中籍 for 車籍); quotes are copied as they stand.
+- RS-050-024: The article gives no building date; 'by May 1958' rests on the transformer delivery trip in late May, in an article of December 1958.
+- RS-050-024: A table entry 'about 60 t' may be the tare, but its label is unreadable, so weight was left empty.
+- RS-050-024: The article compares it with the earlier Hitachi Shiki 140 (150 t, 1954).
+- RS-050-025: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-025: The four sliding side doors come from the museum report: 基本は側の 4 枚の引き戸を移動することによって、側のどの位置からもフォークリフト作業が出来る車体構造である。
+- RS-050-025: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-026: The article's text layer is machine-read with errors (ほ for は, 'knl/11' for km/h); quotes are copied as they stand.
+- RS-050-026: No building date is printed; 'by April 1962' is the issue date of the article reporting its completion and first transformer trip.
+- RS-050-026: The table prints 'lll.4t', probably a tare of 111.4 t; left out because the reading is uncertain.
+- RS-050-026: Railroad left empty: the owner is not named in the text read.
+- RS-050-026: searched, none found: any view (Wikimedia Commons only)
+- RS-050-027: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-027: Body shape from the museum report: 卵型断面で下部を V 字形にした有蓋ホッパ車体で、ホッパー下部に設けた 2 箇所の排出口は二重の引き戸式である。
+- RS-050-027: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-028: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-028: Speed is quoted for the 1966 prototype Ku 9000; the museum report says the Ku 5000 had almost the same construction.
+- RS-050-028: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-029: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-029: Dry ice cooling and the shared bogies and brakes come from the museum report: ワキ 10000 形式と同じ台車・ブレーキを備えたドライアイス使用の高保冷の高速冷蔵車で、
+- RS-050-029: The museum report counts 335 wagons for five classes of the series together, so number_built was left empty.
+- RS-050-029: Load, length and tare not found on an allowed page. The related 85 km/h Resa 5000 of 1968 carried 24 t.
+- RS-050-029: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-030: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-030: The museum report gives building years 1971 to 1987, the maker Nippon Sharyo about 1971 to 1974; last_built left empty.
+- RS-050-030: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-031: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-031: Nippon Sharyo's undated page says about 700 had been built at that time; the later Wikipedia total was used.
+- RS-050-031: Liveries per Wikipedia: green and grey for Japan Oil Transportation, ink blue (Blue No. 15) for Japan Oil Terminal.
+- RS-050-031: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
+- RS-050-032: Read as a stored copy dated 2026-10-08 of the National Museum of Nature and Science survey (Arai Sadao, 2009); its tables are garbled in text form, so only sentences and captions were used.
+- RS-050-032: JR Freight's page still lists the class as built from 2006 onward (checked 2026-12-25).
+- RS-050-032: Wikipedia (stored copy of 2025-04-09) used only where no museum, maker or operator page with the fact was found.
