@@ -1922,6 +1922,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, photo postcard, 1908, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:B%26H_interurban_in_Ancaster,_1907-8.jpg>
   - Saved as: files/191-022-P1 (stories 191-022)
+- **Passengers on the first excursion train in Alaska, Skagway, July 21, 1898 (AL+CA 1061).jpg**
+  - License: Public domain
+  - Rights holder: Henry Dedman
+  - Credit line: Henry Dedman, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Passengers_on_the_first_excursion_train_in_Alaska,_Skagway,_July_21,_1898_(AL+CA_1061).jpg>
+  - Saved as: files/191-026-P1 (stories 191-026)
+- **Group of people surrounding the first locomotive in Alaska, purchased by White Pass and Yukon Railroad, Skagway, 1898 (AL+CA 417).jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (University of Washington Libraries)
+  - Credit line: Unknown author (University of Washington Libraries), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Group_of_people_surrounding_the_first_locomotive_in_Alaska,_purchased_by_White_Pass_and_Yukon_Railroad,_Skagway,_1898_(AL+CA_417).jpg>
+  - Saved as: files/191-026-P2 (stories 191-026)
 - **Arrival of the first passenger train of the White Pass & Yukon Railroad on the summit of White Pass, Alaska, February 20, 1899 (HEGG 703).jpeg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2419,19 +2431,19 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Alan Murray-Rust
   - Credit line: Alan Murray-Rust / Welshpool and Llanfair Railway, Castle Caereinion Station – 1969 / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Welshpool_and_Llanfair_Railway,_Castle_Caereinion_Station_%E2%80%93_1969_-_geograph.org.uk_-_6957404.jpg>
-  - Saved as: files/196-006-P1 (stories 196-006)
+  - Saved as: files/196-003-P1 (stories 196-003, 196-006)
+- **The Earl runs round its train at Welshpool - geograph.org.uk - 1560245.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: John Firth
+  - Credit line: John Firth / The Earl runs round its train at Welshpool / CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Earl_runs_round_its_train_at_Welshpool_-_geograph.org.uk_-_1560245.jpg>
+  - Saved as: files/196-003-P2 (stories 196-003, 196-009)
 - **The Earl approaches Castle Caereinion with a train from Welshpool (geograph 2610632).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Roger Cornfoot
   - Credit line: Roger Cornfoot / The 'Earl' approaches Castle Caereinion with a train from Welshpool / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_Earl_approaches_Castle_Caereinion_with_a_train_from_Welshpool_(geograph_2610632).jpg>
   - Saved as: files/196-006-P2 (stories 196-006)
-- **The Earl runs round its train at Welshpool - geograph.org.uk - 1560245.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 2.0
-  - Rights holder: John Firth
-  - Credit line: John Firth / The Earl runs round its train at Welshpool / CC BY-SA 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:The_Earl_runs_round_its_train_at_Welshpool_-_geograph.org.uk_-_1560245.jpg>
-  - Saved as: files/196-009-P1 (stories 196-009)
 - **Cranmore - Moorbarrow taking water.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Geof Sheppard
@@ -3038,6 +3050,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ajznponar, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Zidani_Most,_a_view_of_railway_bridges_01.JPG>
   - Saved as: files/203-025-P2 (stories 203-025)
+- **Wiki Šumadija XII Železnička stanica Čačak 032.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ванилица
+  - Credit line: Ванилица, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wiki_Šumadija_XII_Železnička_stanica_Čačak_032.jpg>
+  - Saved as: files/203-028-P1 (stories 203-028)
 - **Old Railway Bridge over river Sava in Belgrade 02.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Miomir Magdevski
@@ -3050,6 +3068,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Михајло Анђелковић, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Serbia,_Belgrade,_Old_railway_bridge,_10.04.2011.jpg>
   - Saved as: files/203-030-P2 (stories 203-030)
+- **Beogrado, Panĉevo-Ponto super Danubo, 1.jpeg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Aisano
+  - Credit line: Aisano, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Beogrado,_Panĉevo-Ponto_super_Danubo,_1.jpeg>
+  - Saved as: files/203-031-P1 (stories 203-031)
+- **Pancevacki most Danube platform.JPG**
+  - License: CC0
+  - Rights holder: Jan Pešula
+  - Credit line: Jan Pešula, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pancevacki_most_Danube_platform.JPG>
+  - Saved as: files/203-031-P2 (stories 203-031)
+- **Железничка станица Београд главна и споменик Стефана Немање (closed Belgrade Main Railway station, 2023).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Petar Milošević
+  - Credit line: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Железничка_станица_Београд_главна_и_споменик_Стефана_Немање_(closed_Belgrade_Main_Railway_station,_2023).jpg>
+  - Saved as: files/203-032-P1 (stories 203-032, 81-014)
 - **The first train on the narrow gauge railway line Belgrade-Obrenovac on 30 September 1928.jpg**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -8726,12 +8762,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Herbert Ortner, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Plavi_voz_carriages_topcider_2016-06-11.jpg>
   - Saved as: files/81-009-P2 (stories 81-009)
-- **Железничка станица Београд главна и споменик Стефана Немање (closed Belgrade Main Railway station, 2023).jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 4.0
-  - Rights holder: Petar Milošević
-  - Credit line: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Железничка_станица_Београд_главна_и_споменик_Стефана_Немање_(closed_Belgrade_Main_Railway_station,_2023).jpg>
-  - Saved as: files/81-014-P1 (stories 81-014)
 - **Glavna železnička stanica Beograd 3.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Dungodung
