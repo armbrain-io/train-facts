@@ -1,0 +1,15 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-138-001,United States,Boston & Albany,1874,,,,,2.47,US cents,mile,The average fare on the Boston & Albany was 2.47 cents a mile in 1874.
+FARE-138-002,United States,Boston & Albany,1877,,,,,2.31,US cents,mile,The average fare on the Boston & Albany was 2.31 cents a mile in 1877.
+FARE-138-003,United States,Boston & Maine,1874,,,,,1.88,US cents,mile,The average fare on the Boston & Maine was 1.88 cents a mile in 1874.
+FARE-138-004,United States,Boston & Maine,1877,,,,,2.03,US cents,mile,The average fare on the Boston & Maine was 2.03 cents a mile in 1877.
+FARE-138-005,United States,Old Colony,1874,,,,,2.30,US cents,mile,The average fare on the Old Colony was 2.30 cents a mile in 1874.
+FARE-138-006,United States,Old Colony,1877,,,,,2.10,US cents,mile,The average fare on the Old Colony was 2.10 cents a mile in 1877.
+FARE-138-007,United States,Fitchburg,1874,,,,,2.20,US cents,mile,The average fare on the Fitchburg was 2.20 cents a mile in 1874.
+FARE-138-008,United States,Fitchburg,1877,,,,,2.00,US cents,mile,The average fare on the Fitchburg was 2.00 cents a mile in 1877.
+FARE-138-009,United States,Worcester & Nashua,1874,,,,,3.17,US cents,mile,The average fare on the Worcester & Nashua was 3.17 cents a mile in 1874.
+FARE-138-010,United States,Worcester & Nashua,1877,,,,,2.88,US cents,mile,The average fare on the Worcester & Nashua was 2.88 cents a mile in 1877.
+FARE-138-011,United States,Eastern railroad,,workingmen's train,Boston,Linden,6,6,US cents,trip,"A ride on the workers' train between Boston and points up to Linden cost 6 cents, up from 5. The report is dated January 1878 and speaks of the last year; the page prints no year, so the year is left empty."
+FARE-138-012,United States,Eastern railroad,,workingmen's train,Boston,Lynn,,10,US cents,trip,"The workers' train fare between Boston and Lynn went from 5 to 8 and then 10 cents. A price fight with a rival line had cut the normal fare to 10 cents too, so the cheap train lost its point. The page prints no year; the report is dated January 1878."
+FARE-138-013,United States,,1895,,,,,2.040,US cents,mile,"US railways took in 2.040 cents per passenger per mile in the year ending June 30, 1895."
+FARE-138-014,United States,,1897,,,,,2.022,US cents,mile,"US railways took in 2.022 cents per passenger per mile in the year ending June 30, 1897."
