@@ -1,0 +1,149 @@
+
+## Checking (2026-12-24 18:19 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-32-check.csv. No record was removed.
+- Many of these wagon types have no picture.
+
+## Calls and gaps by record
+
+- RS-032-001: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-001: The jury report compares it with a Prussian (Ruffer) 11-tonne wagon; 'l'autre' and 'le second' are the Lyon wagon.
+- RS-032-001: OCR scan; accents and obvious misprints cleaned by the fetch tool.
+- RS-032-001: searched, none found: side, three-quarter, interior, drawing
+- RS-032-001 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-002: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-002: Railway not stated, left blank.
+- RS-032-002: The report adds: 'avec frein à main, ressorts de choc, ressorts de traction en acier et à côtés tombants' (hand brake, buffing springs, steel draw springs, drop sides): useful for build notes.
+- RS-032-002: searched, none found: side, three-quarter, interior, drawing
+- RS-032-002 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-003: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-003: Layout quote for build notes: 'dans l'un, le plus petit, se place le garde-frein, et dans l'autre, le plus grand, on charge les marchandises.'
+- RS-032-003: searched, none found: side, three-quarter, interior, drawing
+- RS-032-003 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-004: This is a family of similar wagons, not one railway's type; railroad and maker left blank.
+- RS-032-004: utahrails.net magazine scan gives about 21.5 ft by 8.5 ft: not cited (hobby host), kept as a lead.
+- RS-032-004: The 1943-built example at the National Museum of the USAF is outside this scope.
+- RS-032-004: Wikipedia used only for the name; a military museum page carries the rest.
+- RS-032-004: searched, none found: side, interior, drawing
+- RS-032-005: The register's text says the train was 'designed in 1917 in the USA', which conflicts with its own title (type Artillerie 1888) and date; it appears to describe other cars of the same display train. Title and creation-date field followed.
+- RS-032-005: The register gives a width of 160 cm ('la = 160'); no width column, so noted here for build notes.
+- RS-032-005: Track gauge is not stated in the opened register text, left blank.
+- RS-032-005: searched, none found: side, three-quarter, interior, drawing
+- RS-032-005 (pictures): Commons has many Péchot wagons, but none seen in the listing names the pivoting gear of this type.
+- RS-032-005 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-006: The register's text says the train was 'designed in 1917 in the USA', which conflicts with its own title (type Artillerie 1888) and date; it appears to describe other cars of the same display train. Title and creation-date field followed.
+- RS-032-006: The register gives a width of 160 cm ('la = 160'); no width column, so noted here for build notes.
+- RS-032-006: Track gauge is not stated in the opened register text, left blank.
+- RS-032-006: searched, none found: side, interior, drawing
+- RS-032-007: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-007: For build notes: interior width 2.500 m, height under cross-members 1.990 m; 'La caisse est couverte, les portes sont roulantes, les volets se rabattent'; iron frame and body framing; Wenger air brake.
+- RS-032-007: searched, none found: side, three-quarter, interior, drawing
+- RS-032-007 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-008: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-008: For build notes: interior width 2.760 m, side boards 0.200 m high, mixed iron and oak frame, guard's hut at one end, screw brake with four shoes.
+- RS-032-008: searched, none found: side, three-quarter, interior, drawing
+- RS-032-008 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-009: The notice adds the design was inspired by an Italian type: 's’inspirant d’un type qui était en service sur les lignes italiennes.'
+- RS-032-009: Quote is one OCR line, cut where the line ends.
+- RS-032-009: searched, none found: side, three-quarter, interior, drawing
+- RS-032-009 (pictures): A 1911 picture of a PLM fresh-produce van (File:Wagon à primeurs des Chemins de fer PLM.jpg) was seen; its number cannot be read and nothing ties it to this type.
+- RS-032-009 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-010: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-010: Length over buffers is garbled in the OCR ('71,650', probably 7m,650), so it is left out of the row.
+- RS-032-010: For build notes: interior width 2.630 m, height 1.000 m; 'Le châssis et les montants de la caisse sont en acier'; 'les parois de caisse et le plancher seuls sont en bois (chêne ou sapin).'; screw brake with four shoes.
+- RS-032-010: searched, none found: side, three-quarter, interior
+- RS-032-010 (pictures): Build notes come from the record only, not from the drawing.
+- RS-032-011: One vehicle's date is used for the type; the size of the series is not stated.
+- RS-032-011: searched, none found: side, three-quarter, interior, drawing
+- RS-032-011 (pictures): A covered wagon at the same museum reads K 539, not K 102; not used.
+- RS-032-011 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-012: Fourgon (van) filed as a freight car; the register does not say whether it ran in goods or passenger trains.
+- RS-032-012: searched, none found: side, three-quarter, interior, drawing
+- RS-032-012 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-013: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-013: For build notes: pivots 7.200 m apart; bogie wheelbase 1.650 m; wheel diameter 0.900 m (OCR 01,900); body width 2.850 m; interior width 2.630 m, height 1.000 m; total height 2.280 m; door openings 1.520 m; brakeman's cabin top 3.651 m; all body posts and frame of pressed steel plate; two-leaf hinged doors.
+- RS-032-013: searched, none found: side, three-quarter, interior, drawing
+- RS-032-013 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-014: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-014: The OCR prints the series as HP1, HPf or IP; HPf is the table's reading.
+- RS-032-014: The table also shows an ordinary-speed load read as '15.000*6' (probably 15,000 kg) and outside length '70420' (probably 7m,420): left out of the row as garbled.
+- RS-032-014: For build notes: 'caisse en bois à doubles parois et à double pavillon.'; 'baies d'aération fermées par des persiennes fixes et des volets mobiles.'; interior width 2.550 m, height 2.185 m; enclosed brakeman's cabin with two seats.
+- RS-032-014: searched, none found: side, three-quarter, interior, drawing
+- RS-032-014 (pictures): A 1911 picture of a PLM fresh-produce van (File:Wagon à primeurs des Chemins de fer PLM.jpg) was seen; no number read and no brakeman's cabin visible, so it is not filed here.
+- RS-032-014 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-015: The register also gives PO-Corrèze as place of origin, which conflicts with the Blanc-Argent heading.
+- RS-032-015: The register dimensions 'l = 680 ; la = 260' (cm) are noted for build notes; one field calls them wheelbase, so length is left blank.
+- RS-032-015: "Bataclan" is probably a slip for Bacalan (Dyle et Bacalan, Bordeaux); not proven here, so the value keeps the printed form.
+- RS-032-015: searched, none found: side, three-quarter, interior, drawing
+- RS-032-015 (pictures): Pictures at Butry-sur-Oise show open wagon I 316, outside the I 351 to 367 series of this record; not used.
+- RS-032-015 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-016: Build date not stated; 'by' year is the exhibition year in the document title.
+- RS-032-016: Empty weight and load are garbled in the OCR ('97,420' and '67,500', perhaps 9 t 420 and 6 t 500), so both are left blank.
+- RS-032-016: For build notes: all-metal frame; metal body framing with fir and oak boards; coated-canvas roof; two-leaf doors at each end with a movable bridge plate; two-leaf service door each side; end opening 2.640 m high, 2.210 m wide; Westinghouse-Henry air brake.
+- RS-032-016: Dropped for lack of room: PLM flat wagon 177004-42 of 1913 (thin register entry) and the 1901-1909 Saint-Gervais-Vallorcine covered motor van ZS 10316. Sites that failed: some cnum.cnam.fr PDFs (client error); recherche-anmt.culture.gouv.fr (bot check, skipped).
+- RS-032-016: searched, none found: side, three-quarter, interior, drawing
+- RS-032-016 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-017: 1931 is the creation year of the recorded wagon; the start of the type is not stated.
+- RS-032-017: The record prints 'h = 791 ; la = 450' with no unit and an unclear label, so no length was filled.
+- RS-032-017: searched, none found: side, three-quarter, interior, drawing
+- RS-032-017 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-018: The record also says 'En 1991 il en reste 32 à l'effectif' (32 left on the roster in 1991) although it gives 1985 for the last SNCF withdrawals; both are kept here, not reconciled.
+- RS-032-018: The recorded van was built in 1953 by Soulé.
+- RS-032-018: searched, none found: side, interior, drawing
+- RS-032-019: 1949 is the creation year of the recorded wagon; the start of the type is not stated.
+- RS-032-019: Dimensions, tare and builder are not in the record.
+- RS-032-019: searched, none found: side, interior, drawing
+- RS-032-020: Kangourou material: Wikipedia cites Loco-Revue no. 814 (May 2015) and Rail Miniature Flash; these were not available to open.
+- RS-032-020: Wikipedia dates the wagons from 1958; Commercial Motor (1964) dates the system in France from 1959. Both kept.
+- RS-032-020: searched, none found: side, three-quarter, interior, drawing
+- RS-032-020 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-021: Kangourou material: Wikipedia cites Loco-Revue no. 814 (May 2015) and Rail Miniature Flash; these were not available to open.
+- RS-032-021: Which types the 'marshalling hump' sentence covers was read as SK, from its place after the SK speed.
+- RS-032-021: searched, none found: side, three-quarter, interior, drawing
+- RS-032-021 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-022: Kangourou material: Wikipedia cites Loco-Revue no. 814 (May 2015) and Rail Miniature Flash; these were not available to open.
+- RS-032-022: Design study is dated 1968-1969 but first deliveries are not stated, so first_built is blank.
+- RS-032-022: The page says wagons were written off in 2006 and demolished in 2007 except about ten; it is not clear this covers every KB series, so it is only noted here.
+- RS-032-022: Checked: the eight series listed (50+50+50+70+50+40+50+80) add up to 440.
+- RS-032-022: searched, none found: side, three-quarter, interior, drawing
+- RS-032-022 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-023: The train ran at 100 km/h, but no speed limit for the wagon itself is given, so top_speed is blank.
+- RS-032-023: The page's last part was not read (document longer than one fetch).
+- RS-032-023: searched, none found: side, three-quarter, interior, drawing
+- RS-032-023 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-024: The report says one hopper's side-bearer clearances were not optimal but within the standards; not entered as a fault of the type.
+- RS-032-024: searched, none found: three-quarter, interior, drawing
+- RS-032-025: 1977 is the in-service date, not a stated build date.
+- RS-032-025: 32 is the fleet size in 2001, not a stated number built.
+- RS-032-025: The IAEA Bulletin wagon figures do not name the Q70, so they are a lead only.
+- RS-032-025: searched, none found: side, three-quarter, interior, drawing
+- RS-032-025 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-026: The order also included 104 m3 ammonia and 50 m3 soda wagons; the counts per type were garbled in the source text and are left out.
+- RS-032-026: This is an interim report; it gives the wheel break as the probable immediate cause. A final report was not opened.
+- RS-032-026: searched, none found: side, three-quarter, interior, drawing
+- RS-032-026 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-027: The derailment was at Drancy on 23 December 2013.
+- RS-032-027: searched, none found: side, three-quarter, interior, drawing
+- RS-032-027 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-028: The maker's web page gives other versions (UIC 1: 33.87 m, tare 41.7 t, payload 75.3 t); the brochure figure is used.
+- RS-032-028: The maker's page says '3-axle double wagon' while the brochure drawing names Y33 and Y25 bogies; wheel_arrangement left blank because no clear sentence was found.
+- RS-032-028: 2003 is the service date, not a stated build date.
+- RS-032-028: searched, none found: side, interior, drawing
+- RS-032-029: The article (5 April 2013) reports an order; no source found confirms delivery, so first_built is blank.
+- RS-032-029: Volume, tare and length are not given.
+- RS-032-029: searched, none found: side, three-quarter, interior, drawing
+- RS-032-029 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-030: Eurotunnel is a Channel Tunnel operator serving France and Britain; filed under France because the maker is French.
+- RS-032-030: The first-generation wagons were made by Breda in Italy and have no record here.
+- RS-032-030: The report says the roof covers (pagodas) on Arbel wagons were not structural and were progressively removed.
+- RS-032-030: Build dates are not stated in the pages opened, so first_built is blank.
+- RS-032-030: searched, none found: side, three-quarter, interior, drawing
+- RS-032-030 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-031: Only the opening of the article is public; the rest is behind a paywall and was not sought elsewhere.
+- RS-032-031: The article is dated 2001-10-11 and says the wagon was on test; no build date is stated, so first_built is blank.
+- RS-032-031: searched, none found: side, three-quarter, interior, drawing
+- RS-032-031 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.
+- RS-032-032: Only the opening of the article (10 November 2005) is public; the rest is behind a paywall.
+- RS-032-032: No page found says whether it went into production; the build date is not stated, so first_built is blank.
+- RS-032-032: searched, none found: side, three-quarter, interior, drawing
+- RS-032-032 (pictures): Looked through the first 470 titles of the Commons category for French railway wagons; no picture tied to this record.

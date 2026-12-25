@@ -1,0 +1,92 @@
+id,field,old value,new value,reason
+RS-033-003,exact_quote,Wegen den kurzen Lieferfristen liess die MFO sechs Lokomotiven nach ihren Plänen bei der BBC bauen.,liess die MFO sechs Lokomotiven nach ihren Plänen bei der BBC bauen.,second reading of the page differs in one letter/hyphen; cut to the part both readings share
+RS-033-003,exact_quote,"BLS Bern-Lötschberg-Simplon-Bahn (1907 - 2006), Betreiber/in, archivalisch belegt",BLS Bern-Lötschberg-Simplon,second reading of the page differs in one letter/hyphen; cut to the part both readings share
+RS-033-003,tags,standard-gauge,,no gauge given on any page cited for this record
+RS-033-010,tags,standard-gauge,,no gauge given on any page cited for this record
+RS-033-011,tags,standard-gauge,,no gauge given on any page cited for this record
+RS-033-013,tags,standard-gauge,,no gauge given on any page cited for this record
+RS-033-015,tags,standard-gauge,,no gauge given on any page cited for this record
+RS-033-004,tags,mountain,,no cited page text supports it
+RS-033-005,tags,mountain,,no cited page text supports it
+RS-033-010,tags,express,,the words do not appear on the Wikipedia page; ABB gives no use
+RS-033-010,tags,passenger,,the words do not appear on the Wikipedia page; ABB gives no use
+RS-033-016,tags,express,,no quote supports express use
+RS-033-016,tags,,passenger,"source: ""could be used for passenger trains"""
+RS-033-004,summary,"Seven metre-gauge locomotives, Nos. 201-207, built in 1912-1913 by SLM and Brown Boveri for the Rhaetian Railway. They were withdrawn between 1974 and 2006, except for one kept as a heritage engine, and sources disagree on whether the original top speed was 45 or 50 km/h.","Seven metre-gauge locomotives, Nos. 201-207, built in 1912-1913 by SLM and Brown Boveri for the Rhaetian Railway. They were withdrawn between 1974 and 2006, with one kept as a heritage engine, and sources disagree on the original power (220 or 228 kW) and top speed (45 or 50 km/h).",power disagreement added
+RS-033-005,wheel_arrangement,,1′D1′,on the cited page: 1′D1′
+RS-033-006,source_link,https://sammlung.verkehrshaus.ch/de/collection/item/114129,https://sammlung.verkehrshaus.ch/en/collection/item/114129,the German page as read lacks the firms list; the English page has these strings
+RS-033-006,summary,"One test locomotive, delivered to the SBB in July 1919 by Brown Boveri and SLM as a prototype for the later Crocodile. It gave 1,750 kW for one hour, ran at up to 65 km/h and was withdrawn in 1982 after use as a brake-test engine.","One test locomotive, delivered to the SBB in July 1919 by Brown Boveri and SLM as a prototype for the later Crocodile. It gave 1,750 kW for one hour, ran at up to 65 km/h and was withdrawn in 1982 after use as a brake-test engine; the museum gives 1920 as its building year.",source disagreement on year added
+RS-033-007,survivors_today,"three preserved: 12320 (restored 1975), 12332 (to the Swiss Museum of Transport in 1982) and 12339 (to Italy in 1976) (checked 2026-12-21)","preserved: 12320 (restored 1975), 12332 (to the Swiss Museum of Transport in 1982) and 12339 (to Italy in 1976) (checked 2026-12-21)",count of three is not stated by the source
+RS-033-007,summary,"Forty locomotives by SLM and Brown Boveri, delivered to the SBB between February 1920 and April 1923. Nos. 12313-12342 were heavier and more powerful than the first ten; the class ran express trains and went out of use between 1965 and 1976.","Forty locomotives by SLM and Brown Boveri, delivered to the SBB between February 1920 and April 1923. Nos. 12313-12342 were heavier and more powerful than the first ten (whose one-hour power is given as 1,230 or 1,300 kW); the class ran express trains and went out of use between 1965 and 1976.",source disagreement added
+RS-033-007,exact_quote,BBC/SLM supplied 40 passenger train locomotives (1’B)(B1’).,BBC/SLM supplied 40 passenger train locomotives (1’B)(B1’),sentence goes on; full stop is not in the source
+RS-033-008,designer,not identified with certainty,,not a designer name; the source only says the mechanical designer cannot be identified
+RS-033-008,length (fact value),"19,400 mm or 19,460 mm over buffers","19,400 mm (Ce 6/8 II); 19,460 mm (Be 6/8 II rebuild)",page labels the two lengths by version
+RS-033-008,length,"19,400 mm or 19,460 mm over buffers","19,400 mm (Ce 6/8 II); 19,460 mm (Be 6/8 II rebuild)",page labels the two lengths by version
+RS-033-008,exact_quote,primarily used on the Gotthard Railway in front of freight trains.,primarily used on the Gotthard Railway in front of freight trains,sentence goes on; full stop is not in the source
+RS-033-008,exact_quote,The roller switch was cumbersome.,The roller switch was cumbersome,sentence goes on; full stop is not in the source
+RS-033-009,exact_quote,began slowly to force the Crocodiles into less demanding services,the newer locomotives of class Ge 6/6 II began slowly to force the Crocodiles,longer quote names the replacing class
+RS-033-003,exact_quote,"BLS ordered several Be 5/7 (1'E1') 1,800 kW locomotives, the first of which was delivered in 1913.","BLS ordered several Be 5/7 (1’E1’) 1,800 kW locomotives, the first of which was delivered in 1913.",source prints curly apostrophes
+RS-033-010,exact_quote,"In 1921/22 ABB's predecessor company, Sécheron, supplied six Be 4/7 locomotives (1'Bo 1') (Bo')","In 1921/22 ABB’s predecessor company, Sécheron, supplied six Be 4/7 locomotives (1’Bo 1’) (Bo’)",source prints curly apostrophes
+RS-033-014,exact_quote,127 Ae 4/7 (2'Do1') locomotives were built between 1927 and 1934.,127 Ae 4/7 (2’Do1’) locomotives were built between 1927 and 1934.,source prints curly apostrophes
+RS-033-010,summary,"Six locomotives with individually driven axles and Westinghouse quill drives, supplied in 1921 and 1922 by Sécheron with SLM. Their drive springs often broke and were later replaced with rubber bushings; the last three were withdrawn in 1976.","Six locomotives with individually driven axles and Westinghouse quill drives, supplied in 1921 and 1922 by Sécheron with SLM. Their drive springs often broke and were later replaced with rubber bushings; the last three were withdrawn in 1976, and the two sources write the wheel arrangement differently.",source disagreement added
+RS-033-012,track_gauge,,"1,435 mm","on the cited page: 1,435 mm (4 ft 8+1⁄2 in) standard gauge"
+RS-033-013,source_link,https://sammlung.verkehrshaus.ch/fr/collection/item/114103,https://sammlung.verkehrshaus.ch/de/collection/item/114103,French page as read lacks the firms list and class line; the German page has all the quotes
+RS-033-013,summary,"The SBB had 60 of these express locomotives, built by Oerlikon and SLM from 1924. The type gave 1500 kW and ran at up to 100 km/h.","The SBB had 60 of these express locomotives, built by Oerlikon and SLM from 1924 according to the museum, while Wikipedia starts their service years in 1925. The type gave 1500 kW and ran at up to 100 km/h.",source disagreement added
+RS-033-014,source_link,https://sammlung.verkehrshaus.ch/en/collection/item/114102,https://sammlung.verkehrshaus.ch/de/collection/item/114102,English page as read words two firm names differently; German page has these strings
+RS-033-016,survivors_today (fact value),11801 preserved in working order; 11852 in a museum; 11851 scrapped (checked 2026-12-21),"11801 preserved in working order; 11852 preserved (SBB Historic lists it at Erstfeld depot, Wikipedia in a museum) (checked 2026-12-24)",made to match the row
+RS-033-016,summary,"Three double locomotives for the Gotthard line, built between 1931 and 1938 and each of a different design. No. 11852, nicknamed Landi-Lok, had 8,170 kW, but the couplers of the day were too weak for its full pull, and a fire in 1971 ended its service.","Three double locomotives for the Gotthard line, built between 1931 and 1938 and each of a different design. No. 11852, nicknamed Landi-Lok, had 8,170 kW, but the couplers of the day were too weak for its full pull, and a fire in 1971 ended its service; its present home is given differently by the two sources.",source disagreement added
+RS-033-017,maker fact,,MFO,builder cell names four makers
+RS-033-017,maker fact,,SAAS (Sécheron),builder cell names four makers
+RS-033-017,maker,"SLM; Brown, Boveri (BBC)",SLM; BBC; MFO; SAAS (Sécheron),builder cell names four makers
+RS-033-018,length fact exact_quote,"14,1 m ü.Puffer","14,1 m",page prints the label in a separate cell
+RS-033-018,length fact english_translation,14.1 m over buffers,14.1 m,quote fixed
+RS-033-018,kind fact exact_quote,Die VZ HGe 4/4 16 und die FO HGe 4/4 31–37 sind Meterspur-Elektrolokomotiven,sind Meterspur-Elektrolokomotiven für den gemischten Adhäsions- und Zahnradbetrieb,longer literal quote also shows rack working
+RS-033-018,kind fact english_translation,VZ HGe 4/4 16 and FO HGe 4/4 31-37 are metre-gauge electric locomotives,are metre-gauge electric locomotives for mixed adhesion and rack working,quote changed
+RS-033-018,tags,,rack,quote: Adhäsions- und Zahnradbetrieb
+RS-033-018,retired fact exact_quote,"nach Ablieferung der HGe 4/4II wurden ab 1992 die Lokomotiven Nummer 31, 34","wurden ab 1992 die Lokomotiven Nummer 31, 34 und im Jahr 2007 die Lokomotive Nummer 37","longer quote; sentence ends ""abgebrochen"""
+RS-033-018,retired fact english_translation,"after delivery of the HGe 4/4 II, from 1992 locomotives number 31, 34 ... were","from 1992 locomotives Nos. 31 and 34 were, and in 2007 No. 37 [sentence ends: broken up]",quote changed
+RS-033-018,survivors_today,Two: Nos. 32 and 36; No. 36 listed as in working order (checked 2026-12-24),Two: Nos. 32 and 36 (copy dated 2025-04-08); No. 36 in working order (checked 2026-12-24),each claim given its own date
+RS-033-019,name fact exact_quote,"Elektrolokomotive Ae 4/4 (BB), Nr. 258, der BLS","Elektrolok Ae 4/4 (BB), Nr. 258, der BLS",page wording is Elektrolok
+RS-033-019,kind fact exact_quote,"Elektrolokomotive Ae 4/4 (BB), Nr. 258, der BLS","Elektrolok Ae 4/4 (BB), Nr. 258, der BLS",page wording is Elektrolok
+RS-033-019,wheel_arrangement fact exact_quote,"Elektrolokomotive Ae 4/4 (BB), Nr. 258, der BLS","Elektrolok Ae 4/4 (BB), Nr. 258, der BLS",page wording is Elektrolok
+RS-033-019,last_built fact,,1955,museum confirms 1955
+RS-033-019,last_built,1955 (German Wikipedia); 1954 (BLS),1955 (museum and German Wikipedia); 1954 (BLS),museum also gives 1955
+RS-033-019,summary,"Eight electric locomotives, two prototypes and six more, were supplied to the BLS by SLM and BBC from 1944. They were built for express trains, later worked car trains through the Lötschberg, and No. 251 is kept as a historic engine.","Eight electric locomotives, two prototypes and six more, were supplied to the BLS by SLM and BBC from 1944 to 1954 or 1955, as sources differ. They were built for express trains, later worked car trains through the Lötschberg, and No. 251 is kept as a historic engine.",disagreement on last year now mentioned
+RS-033-020,survivors_today,"No. 10001 back in use after repair (2024 report, checked 2026-12-22)","No. 10001 repaired and tested successfully (2024 report, checked in a copy dated 2026-12-22)","quote says tested, not back in use"
+RS-033-022,last_built fact exact_quote,1955- 1966 (Serienlokomotiven 11403-11520),1966 (Serienlokomotiven 11403-11520) an die SBB,literal part of the line
+RS-033-022,last_built fact english_translation,1955-1966 (series locomotives 11403-11520),1966 (series locomotives 11403-11520) to the SBB,quote changed
+RS-033-023,price_new fact,"230,000 Swiss francs each (Nos. 701-702)",,"implausibly low, no year printed, Wikipedia only; German Wikipedia repeats it, no independent source"
+RS-033-023,price_new,"230,000 Swiss francs each (Nos. 701-702)",,see price fact
+RS-033-024,railroad fact,und 1959 als Doppellokomotive BLS Ae 8/8 271,BLS page sentence,quote now from the operator page on this class
+RS-033-024,maker fact,,BBC (model of No. 274),maker given on cited page
+RS-033-024,maker fact,,SLM (model of No. 274),maker given on cited page
+RS-033-024,maker,,SLM; BBC,maker given on cited museum page
+RS-033-025,number_built fact,,277 delivered (German Wikipedia),second page supports 277
+RS-033-025,number_built,"267 (article text) or 277 (article table), Re 4/4 II only",277 delivered (German article and English table); 267 (English text); Re 4/4 II only,277 has more support; both kept
+RS-033-025,what_it_pulled fact value,paired with the Re 620,"freight, sometimes paired with the Re 620",page says freight services
+RS-033-025,what_it_pulled fact,,mainly freight (as of 2024),freight had no supporting quote
+RS-033-025,summary,"A versatile electric locomotive built over 21 years, from 1964 to 1985, for the Swiss Federal Railways. SBB Cargo plans to retire its engines by 2030 because it will need fewer line locomotives.","A versatile electric locomotive built over 21 years, from 1964 to 1985, for the Swiss Federal Railways; sources give 267 or 277 built. SBB Cargo plans to retire its engines by 2030 because it will need fewer line locomotives.",disagreement now mentioned
+RS-033-026,maker fact,"SLM, developed with BLS",,"quote is about design, not building"
+RS-033-026,maker fact,,SLM and BBC,page names the builders
+RS-033-026,maker,SLM (developed with BLS),SLM; BBC,page names both builders
+RS-033-026,length,15.47 m from No. 174,15.1 m; 15.47 m from No. 174,fleet page gives both
+RS-033-026,length fact,,15.1 m (engines before No. 174),early length on the same page
+RS-033-026,summary,"Thirty-five electric locomotives built from 1964 to 1983 for the BLS mountain line between Bern and Brig, for both express and freight trains. Passenger work ended in December 2013, and No. 165 has been in the BLS foundation's collection since 2017.","Thirty-five electric locomotives built from 1964 to 1983 for the BLS, used on express trains between Bern and Brig and on freight trains from Basel to Domodossola. Passenger work ended in December 2013, and No. 165 has been in the BLS foundation's collection since 2017.","""mountain line"" not sourced"
+RS-033-027,what_it_pulled fact,,"heavy services on the Gotthard, replacing the Ae 6/6",summary claim had no fact
+RS-033-027,what_it_pulled fact exact_quote,they are used all over Switzerland for heavy trains,In freight traffic they are used all over Switzerland for heavy trains,longer quote shows freight
+RS-033-027,what_it_pulled fact value,heavy trains across Switzerland,heavy freight trains across Switzerland,matches quote
+RS-033-028,power fact,,"1,650 kW (table)",page disagrees with itself; both kept
+RS-033-028,power,"1,700 kW at 52 km/h","1,700 kW at 52 km/h (text); 1,650 kW (table)",both figures kept
+RS-033-028,summary,Twenty-three metre-gauge electric locomotives supplied to the Rhaetian Railway in two series between 1973 and 1985. They pull both passenger and freight trains.,"Twenty-three metre-gauge electric locomotives supplied to the Rhaetian Railway in two series between 1973 and 1985. They pull both passenger and freight trains, and their power is given as 1,700 or 1,650 kW.",disagreement mentioned
+RS-033-030,other_names,DPZ,,"DPZ names the train, not the locomotive"
+RS-033-030,railroad fact exact_quote,"After seven years, SBB's Yverdon-les-Bains works have completed the modernization","After seven years, SBB’s Yverdon-les-Bains works have completed the modernization",curly apostrophe on page
+RS-033-031,top_speed fact value,230 km/h maximum,230 km/h technical maximum (museum),Wikipedia explains 230 as technical limit
+RS-033-031,top_speed fact value,200 km/h maximum,200 km/h allowed maximum,design/allowed speed
+RS-033-031,top_speed fact,,230 km/h technical maximum,explains 200 against 230
+RS-033-031,top_speed fact,,200 km/h allowed maximum,explains 200 against 230
+RS-033-031,top_speed,230 km/h maximum (museum); 200 km/h (Wikipedia),200 km/h allowed; 230 km/h technical maximum,the two figures measure different things
+RS-033-031,last_built,1996,1996 (Wikipedia); 1995 in service (museum),both facts now in the row
+RS-033-031,summary,"The 'Lok 2000', styled by Pininfarina: 119 electric locomotives built by SLM and ABB for the Swiss Federal Railways from 1991. They pull long-distance passenger trains, and all had been modernised by November 2022.","The 'Lok 2000', styled by Pininfarina: 119 electric locomotives built by SLM and ABB for the Swiss Federal Railways from 1991 to 1995 or 1996, as sources differ. They pull long-distance passenger trains at up to 200 km/h, though the technical limit is given as 230 km/h, and all had been modernised by November 2022.",disagreements mentioned
+RS-033-032,what_it_pulled fact exact_quote,"The Ge 4/4 IIIs are now found at the head of almost all of the train sets on the Albula Railway,",The Ge 4/4 IIIs are now found at the head of almost all of the train sets on the Albula Railway,page has no comma there
+RS-033-032,summary,"Twelve metre-gauge electric locomotives delivered to the Rhaetian Railway between 1993 and 1999. They pull most trains on the Albula line and the car trains through the Vereina Tunnel, and all were still in service.","Twelve metre-gauge electric locomotives delivered to the Rhaetian Railway between 1993 and 1999, with a weight given as 60 or 62 t. They pull most trains on the Albula line and the car trains through the Vereina Tunnel, and all were still in service.",disagreement mentioned
+RS-033-032,power,"3,100 kW","3,100 kW (table); 2,400 kW at 80 km/h (text)",second sourced figure kept in row

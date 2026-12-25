@@ -1,0 +1,600 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-034-001,name,SBB A 3/5 (701-811),,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Von 1902-1913 Inbetriebsetzung von 111 Loks dieses Typs A 3/5.,"From 1902 to 1913, 111 locomotives of this type A 3/5 were put into service."
+RS-034-001,kind,steam,,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Bauart:Dampf,Type: steam
+RS-034-001,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Schweizerische Lokomotiv- und Maschinenfabrik SLM,Swiss Locomotive and Machine Works SLM
+RS-034-001,railroad,Swiss Federal Railways (SBB),,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Schnellzugs-Dampflokomotiven des Typs A 3/5 besass die SBB in den frühen Jahren in verschiedenen Ausführungen,In its early years the SBB owned express steam locomotives of type A 3/5 in various versions
+RS-034-001,railroad,Jura-Simplon Railway (first order),,,https://en.wikipedia.org/wiki/SBB_A_3/5,Wikipedia,originally ordered by the Jura-Simplon Railway (JS),
+RS-034-001,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Schweizerische Lokomotiv- und Maschinenfabrik SLM,Swiss Locomotive and Machine Works SLM
+RS-034-001,first_built,1902,,1902,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Von 1902-1913 Inbetriebsetzung von 111 Loks dieses Typs A 3/5.,"From 1902 to 1913, 111 locomotives of this type A 3/5 were put into service."
+RS-034-001,last_built,1913 (SBB Historic),,1913,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Von 1902-1913 Inbetriebsetzung von 111 Loks dieses Typs A 3/5.,"From 1902 to 1913, 111 locomotives of this type A 3/5 were put into service."
+RS-034-001,number_built,111 (all of this type),,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Von 1902-1913 Inbetriebsetzung von 111 Loks dieses Typs A 3/5.,"From 1902 to 1913, 111 locomotives of this type A 3/5 were put into service."
+RS-034-001,number_built,111 (all of this type),,,https://en.wikipedia.org/wiki/SBB_A_3/5,Wikipedia,In total 111 4-6-0 locomotives of this type were built,
+RS-034-001,wheel_arrangement,4-6-0,,,https://en.wikipedia.org/wiki/SBB_A_3/5,Wikipedia,In total 111 4-6-0 locomotives of this type were built,
+RS-034-001,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_A_3/5,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-034-001,length,"18,600 mm over buffers",mm,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Länge über Puffer [mm]:18600,Length over buffers [mm]: 18600
+RS-034-001,weight,110.0 t in service (No. 705),t,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,"Dienstgewicht [t]:110,0",Service weight [t]: 110.0
+RS-034-001,weight,67 t in service without tender (No. 705),t,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Dienstgewicht der Lok ohne Tender: 67 t,Service weight of the locomotive without tender: 67 t
+RS-034-001,power,"1,000 kW (1,360 PS)",kW,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Leistung [kW]:1000 kW (1360 PS),Power [kW]: 1000 kW (1360 PS)
+RS-034-001,pulling_force,75 kN (starting),kN,,https://en.wikipedia.org/wiki/SBB_A_3/5,Wikipedia,"75 kN (17,000 lbf)",
+RS-034-001,top_speed,"maximum: 100 km/h forward, 45 km/h backward",km/h,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Geschwindigkeit max. vorwärts/ rückwärts [km/h]:100 / 45,Max. speed forward/backward [km/h]: 100 / 45
+RS-034-001,fuel_or_current,coal,,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,"Kohlevorrat [t]:9,0",Coal supply [t]: 9.0
+RS-034-001,capacity,water 17.0 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,"Wasservorrat [t]:17,0",Water supply [t]: 17.0
+RS-034-001,capacity,"coal 9.0 t (No. 705, four-axle tender)",t,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,"Kohlevorrat [t]:9,0",Coal supply [t]: 9.0
+RS-034-001,what_it_pulled,express trains,,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Schnellzugs-Dampflokomotiven des Typs A 3/5 besass die SBB in den frühen Jahren in verschiedenen Ausführungen,In its early years the SBB owned express steam locomotives of type A 3/5 in various versions
+RS-034-001,retired,1926-1964,,,https://en.wikipedia.org/wiki/SBB_A_3/5,Wikipedia,1926-1964,
+RS-034-001,replaced_by,electric locomotives,,,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,führte zu einer raschen Ablösung vieler Dampflokomotiven durch elektrische Lokomotiven,led to a rapid replacement of many steam locomotives by electric locomotives
+RS-034-001,survivors_today,"1: No. 705, listed as operational (page read 2026-12-24)",,2026,https://www.sbbarchiv.ch/detail.aspx?ID=510089,archive,Betriebsbereitschaft:I Betriebsfähig,"Readiness: I, operational"
+RS-034-001,survivors_today,"1: No. 705, listed as operational (page read 2026-12-24)",,,https://en.wikipedia.org/wiki/SBB_A_3/5,Wikipedia,Preserved: No. 705,
+RS-034-002,name,SLM Eb 3/5 high-pressure prototype,,,https://de.wikipedia.org/wiki/Hochdrucklokomotive,Wikipedia,Tenderlokomotive der Bauart Eb 3/5,tank locomotive of type Eb 3/5
+RS-034-002,kind,steam,,1927,https://de.wikipedia.org/wiki/Hochdrucklokomotive,Wikipedia,1927 eine Lokomotive mit Röhrenkessel und 60 atm Kesseldruck her,in 1927 [produced] a locomotive with tube boiler and 60 atm boiler pressure
+RS-034-002,country,Switzerland,,,https://www.railwaywondersoftheworld.com/experimental-locomotives.html,magazine,"the Swiss example, using steam at 850 lb per sq in",
+RS-034-002,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://de.wikipedia.org/wiki/Hochdrucklokomotive,Wikipedia,Schweizerische Lokomotiv- und Maschinenfabrik,Swiss Locomotive and Machine Works
+RS-034-002,first_built,1927,,1927,https://de.wikipedia.org/wiki/Hochdrucklokomotive,Wikipedia,1927 eine Lokomotive mit Röhrenkessel und 60 atm Kesseldruck her,in 1927 [produced] a locomotive with tube boiler and 60 atm boiler pressure
+RS-034-002,number_built,1 (experimental engine),,,https://de.wikipedia.org/wiki/Hochdrucklokomotive,Wikipedia,Dies blieb eine Versuchslokomotive,This remained an experimental locomotive
+RS-034-003,name,"SBB C 5/6 ""Elefant"" (2951-2978)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,1917 Inbetriebsetzung der C 5/6 2978 mit der Fabriknummer 2612,"1917 C 5/6 2978, works number 2612, put into service"
+RS-034-003,name,"SBB C 5/6 ""Elefant"" (2951-2978)",,,https://en.wikipedia.org/wiki/SBB_C_5/6,Wikipedia,28 of them were built between 1913 and 1917,
+RS-034-003,kind,steam,,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,"Kohlevorrat [t]:8,0",Coal supply [t]: 8.0
+RS-034-003,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Gebaut wurden die 28 Maschinen von der SLM in Winterthur in den Jahren 1913 bis 1917.,The 28 engines were built by SLM in Winterthur in the years 1913 to 1917.
+RS-034-003,railroad,Swiss Federal Railways (SBB),,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Kurz vor deren Auslieferung bestellte die SBB bereits die Prototyp-Elektrolokomotiven für die Gotthardstrecke.,Shortly before their delivery the SBB already ordered the prototype electric locomotives for the Gotthard line.
+RS-034-003,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Gebaut wurden die 28 Maschinen von der SLM in Winterthur in den Jahren 1913 bis 1917.,The 28 engines were built by SLM in Winterthur in the years 1913 to 1917.
+RS-034-003,first_built,1913,,1913,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Gebaut wurden die 28 Maschinen von der SLM in Winterthur in den Jahren 1913 bis 1917.,The 28 engines were built by SLM in Winterthur in the years 1913 to 1917.
+RS-034-003,last_built,1917,,1917,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Gebaut wurden die 28 Maschinen von der SLM in Winterthur in den Jahren 1913 bis 1917.,The 28 engines were built by SLM in Winterthur in the years 1913 to 1917.
+RS-034-003,number_built,28 (series 2951-2978),,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Gebaut wurden die 28 Maschinen von der SLM in Winterthur in den Jahren 1913 bis 1917.,The 28 engines were built by SLM in Winterthur in the years 1913 to 1917.
+RS-034-003,wheel_arrangement,2-10-0,,,https://en.wikipedia.org/wiki/SBB_C_5/6,Wikipedia,2-10-0,
+RS-034-003,wheel_arrangement,2-10-0,,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,"5 Triebachsen, 1 Laufachse / Tender: 3 Laufachsen","5 driving axles, 1 carrying axle / tender: 3 carrying axles"
+RS-034-003,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_C_5/6,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-034-003,length,"19,195 mm over buffers",mm,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Länge über Puffer [mm]:19195,Length over buffers [mm]: 19195
+RS-034-003,weight,128.0 t in service (source does not say if the tender is included),t,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,"Dienstgewicht [t]:128,0",Service weight [t]: 128.0
+RS-034-003,power,"1,200 kW (1,630 PS)",kW,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Leistung [kW]:1200 kW (1630 PS),Power [kW]: 1200 kW (1630 PS)
+RS-034-003,top_speed,"maximum: 65 km/h forward, 45 km/h backward",km/h,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Geschwindigkeit max. vorwärts/ rückwärts [km/h]:65 / 45,Max. speed forward/backward [km/h]: 65 / 45
+RS-034-003,fuel_or_current,coal,,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,"Kohlevorrat [t]:8,0",Coal supply [t]: 8.0
+RS-034-003,capacity,water 18.0 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,"Wasservorrat [t]:18,0",Water supply [t]: 18.0
+RS-034-003,capacity,coal 8.0 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,"Kohlevorrat [t]:8,0",Coal supply [t]: 8.0
+RS-034-003,what_it_pulled,"heavy freight and passenger trains, first on the Gotthard, later in the lowlands",,,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,"Einsatz zunächst am Gotthard, später im Flachland vor schweren Güter- und Reisezügen.","Used first on the Gotthard, later in the lowlands on heavy freight and passenger trains."
+RS-034-003,retired,No. 2978 in 1967,,1967,https://www.sbbarchiv.ch/detail.aspx?ID=510093,archive,Die C 5/6 2978 wurde 1967 ausgemustert.,C 5/6 2978 was withdrawn in 1967.
+RS-034-003,retired,class withdrawn up to 1968,,1968,https://en.wikipedia.org/wiki/SBB_C_5/6,Wikipedia,Up to 1968,
+RS-034-003,survivors_today,4 (1 in working order) (Wikipedia copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SBB_C_5/6,Wikipedia,4 (1 in working order),
+RS-034-004,name,"SBB Eb 3/5 ""Habersack"" (5801-5834)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,1912 Inbetriebsetzung der Eb 3/5 5819 (SLM-Fabriknummer 2220),1912 Eb 3/5 5819 (SLM works number 2220) put into service
+RS-034-004,name,"SBB Eb 3/5 ""Habersack"" (5801-5834)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Habersack wurde sie genannt,It was called Habersack (haversack)
+RS-034-004,kind,steam,,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,bestellte für diese Anwendung bei der SLM 34 Heissdampf-Tenderlokomotiven,ordered for this use 34 superheated-steam tank locomotives from SLM
+RS-034-004,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Schweizerische Lokomotiv- und Maschinenfabrik SLM,Swiss Locomotive and Machine Works SLM
+RS-034-004,railroad,Swiss Federal Railways (SBB),,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Der jungen SBB,The young SBB
+RS-034-004,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Schweizerische Lokomotiv- und Maschinenfabrik SLM,Swiss Locomotive and Machine Works SLM
+RS-034-004,first_built,1911,,1911,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Die 34 Loks wurden von 1911 bis 1916 in 8 Losen gefertigt,The 34 engines were made from 1911 to 1916 in 8 batches
+RS-034-004,last_built,1916,,1916,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Die 34 Loks wurden von 1911 bis 1916 in 8 Losen gefertigt,The 34 engines were made from 1911 to 1916 in 8 batches
+RS-034-004,number_built,34 (whole class),,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Die 34 Loks wurden von 1911 bis 1916 in 8 Losen gefertigt,The 34 engines were made from 1911 to 1916 in 8 batches
+RS-034-004,wheel_arrangement,"3 driving axles, 2 carrying axles",,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,"5 (3 Triebachsen, 2 Laufachsen)","5 (3 driving axles, 2 carrying axles)"
+RS-034-004,length,"12,740 mm over buffers",mm,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Länge über Puffer [mm]:12740,Length over buffers [mm]: 12740
+RS-034-004,weight,74.0 t in service,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Dienstgewicht [t]:74.0,Service weight [t]: 74.0
+RS-034-004,power,730 kW (990 PS),kW,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Leistung [kW]:730 kW (990 PS),Power [kW]: 730 kW (990 PS)
+RS-034-004,top_speed,maximum permitted: 75 km/h in both directions,km/h,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Die Tenderlokomotiven waren in beiden Fahrrichtungen für 75 km/h zugelassen.,The tank locomotives were approved for 75 km/h in both directions.
+RS-034-004,fuel_or_current,coal,,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Kohlevorrat [t]:2.5,Coal supply [t]: 2.5
+RS-034-004,capacity,water 7.7 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Wasservorrat [t]:7.7,Water supply [t]: 7.7
+RS-034-004,capacity,coal 2.5 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Kohlevorrat [t]:2.5,Coal supply [t]: 2.5
+RS-034-004,what_it_pulled,suburban passenger trains,,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Nebst Personenzügen im Vorortsverkehr,Besides passenger trains in suburban traffic
+RS-034-004,what_it_pulled,light freight trains,,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,vor leichten Güterzügen,on light freight trains
+RS-034-004,known_faults,limited space for water and coal,,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Etwas problematisch war der beschränkte Platz für die Betriebsstoffvorräte,The limited space for supplies was somewhat problematic
+RS-034-004,retired,last one in 1965,,1965,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,1965 wurde die letzte Eb 3/5 ausrangiert.,The last Eb 3/5 was withdrawn in 1965.
+RS-034-004,why_replaced,electrification of the lines from the 1920s,,,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,Die Elektrifizierung der Strecken ab den 1920er-Jahren verdrängte die Dampfloks zunehmend,Electrification of the lines from the 1920s increasingly displaced the steam engines
+RS-034-004,survivors_today,"3: Nos. 5810, 5811 and 5819 (page read 2026-12-24)",,2026,https://www.sbbarchiv.ch/detail.aspx?ID=510121,archive,"Der Nachwelt erhalten blieben die Nr. 5810, 5811 und 5819.","Nos. 5810, 5811 and 5819 have been preserved for posterity."
+RS-034-005,name,SBB B 3/4 (1301-1369),,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Die B 3/4 1367 aus der Serie B 3/4 1301-1369 (69 Stück):,B 3/4 1367 from the series B 3/4 1301-1369 (69 units):
+RS-034-005,kind,steam,,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Heissdampf-Zwillingsmaschine mit einfacher Dampfdehnung,superheated two-cylinder engine with simple steam expansion
+RS-034-005,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Schweizerische Lokomotiv- und Maschinenfabrik SLM,Swiss Locomotive and Machine Works SLM
+RS-034-005,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Diese erste Heissdampflokomotive der Schweiz hatte einen Dampfdruck von 12 Atm.,This first superheated locomotive in Switzerland had a steam pressure of 12 atm.
+RS-034-005,railroad,Swiss Federal Railways (SBB),,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Aufgrund der guten Erfahrungen liess die SBB von 1907-1916 weitere 67 Lokomotiven dieser Bauart fertigen (Nr. 1303-1369).,Because of the good experience the SBB had a further 67 locomotives of this type made from 1907 to 1916 (Nos. 1303-1369).
+RS-034-005,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Schweizerische Lokomotiv- und Maschinenfabrik SLM,Swiss Locomotive and Machine Works SLM
+RS-034-005,first_built,1905 (two prototypes),,1905,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,1905 beschaffte die SBB zwei Versuchslokomotiven (B 3/4 1301 und 1302),In 1905 the SBB acquired two trial locomotives (B 3/4 1301 and 1302)
+RS-034-005,last_built,1916,,1916,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,von 1907-1916 weitere 67 Lokomotiven dieser Bauart fertigen,had a further 67 locomotives of this type made from 1907 to 1916
+RS-034-005,number_built,"69 (whole class, including two prototypes)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Die B 3/4 1367 aus der Serie B 3/4 1301-1369 (69 Stück):,B 3/4 1367 from the series B 3/4 1301-1369 (69 units):
+RS-034-005,wheel_arrangement,"3 driving axles, 1 carrying axle; tender with 3 axles",,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,7 (Lok: 3 Triebachsen und 1 Laufachse / Tender: 3 Laufachsen),7 (engine: 3 driving axles and 1 carrying axle / tender: 3 carrying axles)
+RS-034-005,length,"16,275 mm over buffers",mm,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Länge über Puffer [mm]:16275,Length over buffers [mm]: 16275
+RS-034-005,weight,94.0 t in service (source does not say if the tender is included),t,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Dienstgewicht [t]:94.0,Service weight [t]: 94.0
+RS-034-005,weight,66.0 t empty,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Gewicht Tara [t]:66.0,Empty weight [t]: 66.0
+RS-034-005,power,730 kW (990 PS),kW,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Leistung [kW]:730 kW (990 PS),Power [kW]: 730 kW (990 PS)
+RS-034-005,top_speed,"maximum: 75 km/h forward, 45 km/h backward",km/h,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Geschwindigkeit max. vorwärts/ rückwärts [km/h]:75 / 45,Max. speed forward/backward [km/h]: 75 / 45
+RS-034-005,fuel_or_current,coal,,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Kohlevorrat [t]:6.0,Coal supply [t]: 6.0
+RS-034-005,capacity,water 16.0 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Wasservorrat [t]:16.0,Water supply [t]: 16.0
+RS-034-005,capacity,coal 6.0 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,Kohlevorrat [t]:6.0,Coal supply [t]: 6.0
+RS-034-005,what_it_pulled,medium passenger and freight trains,,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,im mittleren Personen- und Güterzugeinsatz,in medium passenger and freight train service
+RS-034-005,retired,No. 1367 in 1964,,1964,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,1964 Ausrangierung,1964 withdrawal
+RS-034-005,why_replaced,rapid electrification of the network,,,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,die rasch voranschreitende Elektrifizierung des Schienenetzes,the rapidly advancing electrification of the rail network
+RS-034-005,survivors_today,1: No. 1367 (page read 2026-12-24),,2026,https://www.sbbarchiv.ch/detail.aspx?ID=510092,archive,übrig blieb einzig die Nr. 1367.,only No. 1367 remained.
+RS-034-006,name,"SCB Ec 2/5 Engerth type (No. 28 ""Genf"")",,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,RM_T_0010 Ec 2/5 28,RM_T_0010 Ec 2/5 28 (page title)
+RS-034-006,kind,steam,,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,"Das Gewicht der Lokomotive sinkt dadurch mit dem Wasserbrauch, wodurch die Schleuderneigung zunimmt.","The engine's weight therefore falls as water is used, which increases the tendency to slip."
+RS-034-006,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Die Schweizerische Centralbahn SCB beschaffte die 26 Stütztender-Lokomotiven für den Personenzugdienst.,The Swiss Central Railway SCB acquired the 26 support-tender locomotives for passenger service.
+RS-034-006,railroad,Swiss Central Railway (SCB),,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Die Schweizerische Centralbahn SCB beschaffte die 26 Stütztender-Lokomotiven für den Personenzugdienst.,The Swiss Central Railway SCB acquired the 26 support-tender locomotives for passenger service.
+RS-034-006,maker,Maschinenfabrik Esslingen,,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Maschinenfabrik Esslingen Aktiengesellschaft ME AG,"Esslingen Machine Works company, ME AG"
+RS-034-006,designer,"Engerth system, named after Wilhelm von Engerth",,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Ingenieur Wilhelm Freiherr von Engerth,engineer Wilhelm Baron von Engerth
+RS-034-006,first_built,1858 (No. 28; first year of the class not found),,1858,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Baujahr:1858,Year built: 1858
+RS-034-006,number_built,26 (this railway's class),,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Die Schweizerische Centralbahn SCB beschaffte die 26 Stütztender-Lokomotiven für den Personenzugdienst.,The Swiss Central Railway SCB acquired the 26 support-tender locomotives for passenger service.
+RS-034-006,wheel_arrangement,"2 driving axles, 3 carrying axles",,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,"5 (2 Triebachsen, 3 Laufachsen)","5 (2 driving axles, 3 carrying axles)"
+RS-034-006,length,"9,540 mm over buffers",mm,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Länge über Puffer [mm]:9540,Length over buffers [mm]: 9540
+RS-034-006,weight,47.0 t in service,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,"Dienstgewicht [t]:47,0",Service weight [t]: 47.0
+RS-034-006,power,296 kW (400 PS),kW,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Leistung [kW]:296 kW (400 PS),Power [kW]: 296 kW (400 PS)
+RS-034-006,top_speed,"maximum: 55 km/h forward, 25 km/h backward",km/h,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Geschwindigkeit max. vorwärts/ rückwärts [km/h]:55 / 25,Max. speed forward/backward [km/h]: 55 / 25
+RS-034-006,fuel_or_current,coal (as listed for No. 28),,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,"Kohlevorrat [t]:3,0",Coal supply [t]: 3.0
+RS-034-006,capacity,water 4.6 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,"Wasservorrat [t]:4,6",Water supply [t]: 4.6
+RS-034-006,capacity,coal 3.0 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,"Kohlevorrat [t]:3,0",Coal supply [t]: 3.0
+RS-034-006,what_it_pulled,"passenger trains, and as pilot engine in the lowlands and on the hill line",,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Einsatz im Personenzugverkehr und als Vorspannlokomotive im Mittelland und auf der 'Bergstrecke',Used in passenger traffic and as a pilot engine in the lowlands and on the 'mountain line'
+RS-034-006,known_faults,struggled on steeper lines with heavy trains,,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Da die Ec 2/5 mit ihren zwei Triebachsen auf steileren Stecken mit schweren Zügen Mühe bekundete,As the Ec 2/5 with its two driving axles had trouble on steeper lines with heavy trains
+RS-034-006,known_faults,more likely to slip as its water was used up,,,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,"Das Gewicht der Lokomotive sinkt dadurch mit dem Wasserbrauch, wodurch die Schleuderneigung zunimmt.","The engine's weight therefore falls as water is used, which increases the tendency to slip."
+RS-034-006,retired,No. 28 in 1898,,1898,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Sie wurde bereits 1898 - noch vor der Gründung der SBB - ausgemustert.,"It was withdrawn as early as 1898, before the SBB was founded."
+RS-034-006,survivors_today,"No. 28 ""Genf"", shown in the Swiss Museum of Transport (page read 2026-12-24)",,2026,https://www.sbbarchiv.ch/detail.aspx?ID=510138,archive,Ausgestellt in der Schienenhalle des Verkehrshauses der Schweiz (VHS),Exhibited in the rail hall of the Swiss Museum of Transport (VHS)
+RS-034-007,name,"SCB Ed 2x2/2 Mallet, 2nd series (187-196)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196 (10 Loks),"2nd series Ed 2x2/2, SCB Nos. 187-196 (10 engines), put into service"
+RS-034-007,kind,steam,,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Antriebsart:Nassdampf 4-Zylinder Verbund System Mallet,"Drive: saturated steam, 4-cylinder compound, Mallet system"
+RS-034-007,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Die Schweizerische Centralbahn SCB beschaffte insgesamt 28 Mallet-Lokomotiven,The Swiss Central Railway SCB acquired 28 Mallet locomotives in all
+RS-034-007,railroad,Swiss Central Railway (SCB),,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196 (10 Loks),"2nd series Ed 2x2/2, SCB Nos. 187-196 (10 engines), put into service"
+RS-034-007,maker,J. A. Maffei,,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Lokomotivfabrik J. A. Maffei,J. A. Maffei locomotive works
+RS-034-007,designer,"Mallet system, by Anatole Mallet",,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,1884 vom Genfer Ingenieur Anatole Mallet entwickelt,developed in 1884 by the Geneva engineer Anatole Mallet
+RS-034-007,first_built,1893 (No. 196),,1893,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,1893 Inbetriebnahme als C4 196 (Fabr.-Nr. 1710),1893 put into service as C4 196 (works no. 1710)
+RS-034-007,number_built,"10 (second series, Nos. 187-196)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Inbetriebsetzung der 2. Serie Ed 2x2/2 SCB-Nr. 187-196 (10 Loks),"2nd series Ed 2x2/2, SCB Nos. 187-196 (10 engines), put into service"
+RS-034-007,wheel_arrangement,4 driving axles in two trucks,,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,4 Triebachsen in zwei Drehgestellen,4 driving axles in two trucks
+RS-034-007,length,"10,400 mm over buffers",mm,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Länge über Puffer [mm]:10400,Length over buffers [mm]: 10400
+RS-034-007,weight,59.0 t in service,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,"Dienstgewicht [t]:59,0",Service weight [t]: 59.0
+RS-034-007,power,515 kW (700 PS),kW,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Leistung [kW]:515 kW (700 PS),Power [kW]: 515 kW (700 PS)
+RS-034-007,top_speed,maximum: 45 km/h in both directions,km/h,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Geschwindigkeit max. vorwärts/ rückwärts [km/h]:45 / 45,Max. speed forward/backward [km/h]: 45 / 45
+RS-034-007,fuel_or_current,coal,,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,"Kohlevorrat [t]:3,3",Coal supply [t]: 3.3
+RS-034-007,capacity,water 7.2 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,"Wasservorrat [t]:7,2",Water supply [t]: 7.2
+RS-034-007,capacity,coal 3.3 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,"Kohlevorrat [t]:3,3",Coal supply [t]: 3.3
+RS-034-007,what_it_pulled,"freight trains, mainly on the Hauenstein line",,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Einsatz vorwiegend am Hauenstein und vor Güterzügen,Used mainly on the Hauenstein and on freight trains
+RS-034-007,known_faults,prone to wheel slip,,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,Die Maschinen neigten dadurch vermehrt zum Schleudern.,The engines were therefore more prone to slipping.
+RS-034-007,retired,No. 196 in 1938,,1938,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,1938 Ausrangierung nach 45 Betriebsjahren,1938 withdrawal after 45 years of service
+RS-034-007,survivors_today,"No. 196, repaired and run in 1992-1993 (page read 2026-12-24)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510122,archive,1992 - 1993 Instandstellung und Betrieb durch die Dampflokgruppe der OeBB in Balsthal.,1992-1993 repair and operation by the steam engine group of the OeBB in Balsthal.
+RS-034-008,name,"D 1/3 ""Limmat"" (Spanisch-Brötli-Bahn)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Die Nr. 1 ""Limmat"" und die Nr. 2 ""Aare"" der Bauart 1/3","No. 1 ""Limmat"" and No. 2 ""Aare"" of type 1/3"
+RS-034-008,kind,steam,,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Wasservorrat [t]:4,0",Water supply [t]: 4.0
+RS-034-008,country,Switzerland,,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Zürich Schweizerische Lokomotiv- und Maschinenfabrik SLM,"Zürich, Swiss Locomotive and Machine Works SLM (makers of the replica)"
+RS-034-008,railroad,Spanisch-Brötli-Bahn,,1847,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Die Spanisch-Brötli-Bahn nahm den fahrplanmässigen Betrieb am 9. August 1847 auf.,The Spanisch-Brötli-Bahn began scheduled service on 9 August 1847.
+RS-034-008,maker,"Emil Kessler, Karlsruhe (original)",,1847,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Maschinenbau-Gesellschaft Karlsruhe des Emil Kessler,Machine-building company Karlsruhe of Emil Kessler
+RS-034-008,maker,SLM (1947 replica),,1947,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Der Nachbau erhielt die SLM-Nr. 3937.,The replica was given SLM No. 3937.
+RS-034-008,first_built,1847 (year the railway opened),,1847,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Die Spanisch-Brötli-Bahn nahm den fahrplanmässigen Betrieb am 9. August 1847 auf.,The Spanisch-Brötli-Bahn began scheduled service on 9 August 1847.
+RS-034-008,number_built,"2 (Nos. 1 ""Limmat"" and 2 ""Aare"", this railway)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Die Nr. 1 ""Limmat"" und die Nr. 2 ""Aare"" der Bauart 1/3","No. 1 ""Limmat"" and No. 2 ""Aare"" of type 1/3"
+RS-034-008,wheel_arrangement,"3 axles, 1 of them driven",,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Bauart 1/3 (3 Achsen, davon 1 Triebachse)","type 1/3 (3 axles, 1 of them a driving axle)"
+RS-034-008,length,"11,630 mm over buffers (preserved replica)",mm,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Länge über Puffer [mm]:11630,Length over buffers [mm]: 11630
+RS-034-008,weight,35.0 t in service (preserved replica),t,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Dienstgewicht [t]:35,0",Service weight [t]: 35.0
+RS-034-008,power,125 kW (170 PS) (preserved replica),kW,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Leistung [kW]:125 kW (170 PS),Power [kW]: 125 kW (170 PS)
+RS-034-008,top_speed,"maximum: 30 km/h, exceptionally 40 km/h (preserved replica)",km/h,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Geschwindigkeit max. vorwärts/ rückwärts [km/h]:30 / 30 (in Ausnahmefällen 40 / 40),Max. speed forward/backward [km/h]: 30 / 30 (in exceptional cases 40 / 40)
+RS-034-008,fuel_or_current,coal (as listed for the replica),,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Kohlevorrat [t]:2,5",Coal supply [t]: 2.5
+RS-034-008,capacity,water 4.0 t,t,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Wasservorrat [t]:4,0",Water supply [t]: 4.0
+RS-034-008,capacity,coal 2.5 t (preserved replica),t,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,"Kohlevorrat [t]:2,5",Coal supply [t]: 2.5
+RS-034-008,what_it_pulled,from 1857 only station duty and material trains,,1857,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,ab 1857 nur noch im Bahnhofsdienst und für Materialtransporte,from 1857 only in station service and for moving materials
+RS-034-008,known_faults,weak pulling power,,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,aufgrund der schwachen Traktionsleistung,because of the weak pulling performance
+RS-034-008,retired,1882 (after rebuilding to E 2/2),,1882,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,1882 Ausrangierung und Abbruch der E 2/2,1882 withdrawal and scrapping of the E 2/2
+RS-034-008,survivors_today,"1947 replica, SLM No. 3937; the original was scrapped (page read 2026-12-24)",,,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,Der Nachbau erhielt die SLM-Nr. 3937.,The replica was given SLM No. 3937.
+RS-034-008,survivors_today,"1947 replica, SLM No. 3937; the original was scrapped (page read 2026-12-24)",,1882,https://www.sbbarchiv.ch/detail.aspx?ID=510155,archive,1882 Ausrangierung und Abbruch der E 2/2,1882 withdrawal and scrapping of the E 2/2
+RS-034-009,name,"SBB E 3/3 ""Tigerli""",,,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,Tigerli (Tiger),
+RS-034-009,name,"SBB E 3/3 ""Tigerli""",,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,noch heute 20 Stücke der SBB E 3/3,still today 20 units of the SBB E 3/3
+RS-034-009,kind,steam,,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,Rangierdampfloks der Schweiz,shunting steam locomotives of Switzerland
+RS-034-009,country,Switzerland,,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,Rangierdampfloks der Schweiz,shunting steam locomotives of Switzerland
+RS-034-009,railroad,Swiss Federal Railways (SBB),,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,83 Einheiten wurden von 1902 bis 1915 für die SBB gebaut.,83 units were built for the SBB from 1902 to 1915.
+RS-034-009,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,SLM Winterthur,SLM Winterthur
+RS-034-009,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,Swiss Locomotive and Machine Works,
+RS-034-009,first_built,1902 (built for the SBB),,1902,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,83 Einheiten wurden von 1902 bis 1915 für die SBB gebaut.,83 units were built for the SBB from 1902 to 1915.
+RS-034-009,first_built,"1896 (Wikipedia, whole class)",,1896,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,1896–1915,
+RS-034-009,last_built,1915,,1915,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,83 Einheiten wurden von 1902 bis 1915 für die SBB gebaut.,83 units were built for the SBB from 1902 to 1915.
+RS-034-009,number_built,"83 (built for the SBB, 1902-1915)",,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,83 Einheiten wurden von 1902 bis 1915 für die SBB gebaut.,83 units were built for the SBB from 1902 to 1915.
+RS-034-009,number_built,"118 (Wikipedia, whole class, 1896-1915)",,,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,118,
+RS-034-009,wheel_arrangement,0-6-0T,,,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,0-6-0T,
+RS-034-009,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-034-009,length,"8,715 mm",mm,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,8 715 mm,"8,715 mm"
+RS-034-009,weight,34.9 t,t,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,"34,9 Tonnen",34.9 tonnes
+RS-034-009,weight,32.7-34.9 t in service (Wikipedia),t,,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,32.7–34.9 t (32.2–34.3 long tons; 36.0–38.5 short tons),
+RS-034-009,power,350 PS,PS,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,350 PS,350 PS (metric horsepower)
+RS-034-009,top_speed,maximum: 45-50 km/h (Wikipedia),km/h,,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,45–50 km/h (28–31 mph),
+RS-034-009,fuel_or_current,coal,,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,"1,7 t Kohle und 4,2 m3 Wasser",1.7 t coal and 4.2 m3 water
+RS-034-009,capacity,water 4.2 m3; coal 1.7 t,m3; t,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,"1,7 t Kohle und 4,2 m3 Wasser",1.7 t coal and 4.2 m3 water
+RS-034-009,what_it_pulled,shunting,,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,Rangierdampfloks der Schweiz,shunting steam locomotives of Switzerland
+RS-034-009,survivors_today,"20 (society page, no date shown, read 2026-12-24)",,,https://www.voisin.ch/vvt/materiel/locs/tigerli_d.html,history society,noch heute 20 Stücke der SBB E 3/3,still today 20 units of the SBB E 3/3
+RS-034-009,survivors_today,26 (Wikipedia copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/SBB_E_3/3,Wikipedia,"26 preserved, remainder scrapped",
+RS-034-010,name,"EB Ed 3/3 (No. 3 ""Langnau"")",,,https://sammlung.verkehrshaus.ch/de/collection/item/115349/,museum,"Tenderdampflokomotive Ed 3/3, Nr. 3, Langnau, der Emmentalbahn","tank steam locomotive Ed 3/3, No. 3, Langnau, of the Emmentalbahn"
+RS-034-010,kind,steam,,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Nassdampf-Tenderlokomotive,saturated-steam tank locomotive
+RS-034-010,country,Switzerland,,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Schweizerische Lokomotiv- und Maschinenfabrik Winterthur,Swiss Locomotive and Machine Works Winterthur
+RS-034-010,railroad,Emmentalbahn (EB),,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Emmentalbahn (EB),Emmentalbahn (EB)
+RS-034-010,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Schweizerische Lokomotiv- und Maschinenfabrik Winterthur,Swiss Locomotive and Machine Works Winterthur
+RS-034-010,first_built,1881 (No. 3),,1881,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Baujahr 1881 (Neubau des Kessels 1909),Built 1881 (new boiler 1909)
+RS-034-010,price_new,"CHF 36,000 in the year it was built",CHF,1881,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Kaufpreis im Herstellungsjahr CHF 36'000.-,"Purchase price in the year of manufacture CHF 36,000"
+RS-034-010,wheel_arrangement,C (0-6-0T),,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Achsfolge C,Axle arrangement C
+RS-034-010,length,"8,530 mm over buffers",mm,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Länge über Puffer 8530 mm,Length over buffers 8530 mm
+RS-034-010,weight,30.6 t in service,t,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,"Dienstgewicht 30,6 Tonnen",Service weight 30.6 tonnes
+RS-034-010,weight,22.6 t empty,t,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,"Gewicht leer 22,6 Tonnen",Empty weight 22.6 tonnes
+RS-034-010,power,300 PS,PS,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Leistung 300 PS,Power 300 PS
+RS-034-010,top_speed,maximum: 50 km/h,km/h,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Höchstgeschwindigkeit 50 km/h,Maximum speed 50 km/h
+RS-034-010,fuel_or_current,coal,,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Kohlevorrat 2 Tonnen,Coal supply 2 tonnes
+RS-034-010,capacity,water 3.9 m3,m3,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,"Wasservorrat 3,9 m3",Water supply 3.9 m3
+RS-034-010,capacity,coal 2 t,t,,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,Kohlevorrat 2 Tonnen,Coal supply 2 tonnes
+RS-034-010,retired,1933,,1933,https://sammlung.verkehrshaus.ch/de/collection/item/115349/,museum,wurde 1933 ausrangiert und danach von der Dr. Dübi-Stiftung aufbewahrt,was withdrawn in 1933 and then kept by the Dr. Dübi Foundation
+RS-034-010,survivors_today,"No. 3, being overhauled at Konolfingen (data sheet of January 2025, read 2026-12-24)",,2025,https://bahnonline.ch/wp-content/uploads/2025/01/Technische-Daten-Dampflok_LANGNAU_Dampfbahn-Bern_16-1-25.pdf,history society,"In Aufarbeitung in Konolfingen (DBB, Verein Dampfbahn Bern)","Being overhauled at Konolfingen (DBB, Dampfbahn Bern association)"
+RS-034-011,name,Bern steam tram engine G 3/3 (No. 18),,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,"Dampftramlokomotive G 3/3, Nr. 18, der Berner Tramway-Gesellschaft bzw. der Städtische Strassenbahnen Bern","steam tram engine G 3/3, No. 18, of the Berner Tramway-Gesellschaft, later the Bern city tramways"
+RS-034-011,kind,steam,,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,Das Dampftram der Berner Tramway-Gesellschaft BTG fuhr von 1894 bis 1902 vom Länggassquartier zum Bahnhof,The steam tram of the Berner Tramway-Gesellschaft BTG ran from 1894 to 1902 from the Länggass quarter to the station
+RS-034-011,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,SSB Städtische Strassenbahnen Bern (1900 - 1947),SSB Bern city tramways (1900-1947)
+RS-034-011,railroad,Berner Tramway-Gesellschaft (BTG); later Städtische Strassenbahnen Bern (SSB),,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,"Dampftramlokomotive G 3/3, Nr. 18, der Berner Tramway-Gesellschaft bzw. der Städtische Strassenbahnen Bern","steam tram engine G 3/3, No. 18, of the Berner Tramway-Gesellschaft, later the Bern city tramways"
+RS-034-011,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in","SLM Swiss Locomotive and Machine Works (1871-1998), maker"
+RS-034-011,first_built,1894 (No. 18),,1894,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,Baujahr 1894; in Betrieb bis 1902,Built 1894; in service until 1902
+RS-034-011,track_gauge,metre gauge,,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,Meterspur,metre gauge
+RS-034-011,weight,"16,000 kg (source does not say empty or loaded)",kg,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,16000 kg,"16,000 kg"
+RS-034-011,power,103 PS at 24 km/h,PS,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,Leistung 103 PS bei 24 km/h.,Power 103 PS at 24 km/h.
+RS-034-011,what_it_pulled,street trams from the Länggass quarter to the station in Bern,,,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,Das Dampftram der Berner Tramway-Gesellschaft BTG fuhr von 1894 bis 1902 vom Länggassquartier zum Bahnhof,The steam tram of the Berner Tramway-Gesellschaft BTG ran from 1894 to 1902 from the Länggass quarter to the station
+RS-034-011,retired,1902,,1902,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,Baujahr 1894; in Betrieb bis 1902,Built 1894; in service until 1902
+RS-034-011,survivors_today,"No. 18, in the collection of the Swiss Museum of Transport (page read 2026-12-24)",,2026,https://sammlung.verkehrshaus.ch/de/collection/item/115332/,museum,"Dampftramlokomotive G 3/3, Nr. 18, der Berner Tramway-Gesellschaft bzw. der Städtische Strassenbahnen Bern","steam tram engine G 3/3, No. 18, of the Berner Tramway-Gesellschaft, later the Bern city tramways"
+RS-034-012,name,"WB G 3/3 (No. 6 ""Waldenburg"")",,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,"Tender-Dampflok G 3/3, Nr. 6, Waldenburg, der Waldenburgerbahn, genannt Waldenburgerli, Schmalspurbahn","tank steam engine G 3/3, No. 6, Waldenburg, of the Waldenburgerbahn, called Waldenburgerli, narrow-gauge railway"
+RS-034-012,kind,steam,,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,"Tender-Dampflok G 3/3, Nr. 6, Waldenburg, der Waldenburgerbahn, genannt Waldenburgerli, Schmalspurbahn","tank steam engine G 3/3, No. 6, Waldenburg, of the Waldenburgerbahn, called Waldenburgerli, narrow-gauge railway"
+RS-034-012,country,Switzerland,,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in","SLM Swiss Locomotive and Machine Works (1871-1998), maker"
+RS-034-012,railroad,Waldenburgerbahn (WB),,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,"WB Waldenburgerbahn (Waldenburgbahn) (1880), Betreiber/in","WB Waldenburgerbahn (Waldenburgbahn) (1880), operator"
+RS-034-012,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,"SLM Schweizerische Lokomotiv- und Maschinenfabrik (1871 - 1998), Hersteller/in","SLM Swiss Locomotive and Machine Works (1871-1998), maker"
+RS-034-012,first_built,1912 (No. 6),,1912,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,Baujahr 1912; in Betrieb bis 1954,Built 1912; in service until 1954
+RS-034-012,track_gauge,750 mm,mm,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,Spurweite 750 mm; Zylinderleistung: 123 PS bei 24 km/h,Track gauge 750 mm; cylinder power: 123 PS at 24 km/h
+RS-034-012,length,588 cm over buffers,cm,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,L über Puffer 588 x 202 x 330 cm,L over buffers 588 x 202 x 330 cm
+RS-034-012,weight,"12,000 kg and 15,400 kg (source does not label the two figures)",kg,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,12000 kg 15400 kg,"12,000 kg 15,400 kg"
+RS-034-012,power,123 PS at 24 km/h (cylinder power),PS,,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,Spurweite 750 mm; Zylinderleistung: 123 PS bei 24 km/h,Track gauge 750 mm; cylinder power: 123 PS at 24 km/h
+RS-034-012,retired,1954,,1954,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,Wegen Elektrifizierung der Strecke 1954 ausgemustert.,Withdrawn in 1954 because the line was electrified.
+RS-034-012,why_replaced,electrification of the line,,1954,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,Wegen Elektrifizierung der Strecke 1954 ausgemustert.,Withdrawn in 1954 because the line was electrified.
+RS-034-012,survivors_today,"No. 6, in the collection of the Swiss Museum of Transport (page read 2026-12-24)",,2026,https://sammlung.verkehrshaus.ch/de/collection/item/115331/,museum,"Tender-Dampflok G 3/3, Nr. 6, Waldenburg, der Waldenburgerbahn, genannt Waldenburgerli, Schmalspurbahn","tank steam engine G 3/3, No. 6, Waldenburg, of the Waldenburgerbahn, called Waldenburgerli, narrow-gauge railway"
+RS-034-013,name,Rigi Railway H 1/2 vertical-boiler rack engine (No. 7),,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,H 1/2 Nr. 7,
+RS-034-013,kind,steam,,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,it is now the world's only operational rack-and-pinion steam locomotive with a vertical boiler,
+RS-034-013,country,Switzerland,,1873,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,The locomotive was built in 1873 by the Swiss Locomotive and Machine Works (SLM) in Winterthur.,
+RS-034-013,railroad,Rigi Railway,,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,"between 1882 and 1892, almost all of the Rigi Railway's locomotives were converted to horizontal boilers.",
+RS-034-013,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,1873,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,The locomotive was built in 1873 by the Swiss Locomotive and Machine Works (SLM) in Winterthur.,
+RS-034-013,first_built,1873 (No. 7),,1873,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,The locomotive was built in 1873 by the Swiss Locomotive and Machine Works (SLM) in Winterthur.,
+RS-034-013,length,"6,400 mm over buffers",mm,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,6400mm,
+RS-034-013,weight,11.7 t (source does not say empty or loaded),t,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,11.7 t,
+RS-034-013,power,88 kW (120 PS),kW,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,88 kW / 120 PS,
+RS-034-013,top_speed,"7.5 km/h (source says only ""Speed"")",km/h,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,"7,5 km/h",
+RS-034-013,known_faults,the vertical boiler had operational drawbacks,,,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,"Although the vertical boiler was safe, it had operational drawbacks.",
+RS-034-013,survivors_today,"No. 7, operational, kept at Rigi Kulm (page read 2026-12-24)",,2026,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,it is now the world's only operational rack-and-pinion steam locomotive with a vertical boiler,
+RS-034-013,survivors_today,"No. 7, operational, kept at Rigi Kulm (page read 2026-12-24)",,2026,https://www.rigi.ch/en/about-us/history/lok-7-history,railway company,It has found a new home in the former engine shed at Rigi Kulm.,
+RS-034-014,name,"BRB H 2/3 oil-fired rack engine (Nos. 12, 14-16)",,1992,https://de.wikipedia.org/wiki/Brienz-Rothorn-Bahn,Wikipedia,die ölgefeuerte Lok Nr. 12 in Betrieb,the oil-fired engine No. 12 in service
+RS-034-014,kind,steam,,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,Die neuen Dampflokomotiven werden ohne Heizer bedient.,The new steam locomotives are operated without a fireman.
+RS-034-014,country,Switzerland,,,https://dlm-ag.ch/en/25-years-of-modern-steam-traction/,maker,Swiss Locomotive-& Machine Works SLM in Winterthur,
+RS-034-014,railroad,Brienz Rothorn Bahn (BRB),,,https://de.wikipedia.org/wiki/Brienz-Rothorn-Bahn,Wikipedia,Die Brienz Rothorn Bahn (BRB) ist eine Zahnradbahn (Bauart Abt),The Brienz Rothorn Bahn (BRB) is a rack railway (Abt system)
+RS-034-014,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://dlm-ag.ch/en/25-years-of-modern-steam-traction/,maker,Swiss Locomotive-& Machine Works SLM in Winterthur,
+RS-034-014,first_built,1992,,1992,https://de.wikipedia.org/wiki/Brienz-Rothorn-Bahn,Wikipedia,1992/96 Dampfloks der dritten Generation (ölgefeuert),1992/96 third-generation steam engines (oil-fired)
+RS-034-014,last_built,1996,,1996,https://de.wikipedia.org/wiki/Brienz-Rothorn-Bahn,Wikipedia,1992/96 Dampfloks der dritten Generation (ölgefeuert),1992/96 third-generation steam engines (oil-fired)
+RS-034-014,number_built,8 (reference engines at Brienz and on the Schafbergbahn in Austria),,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,Unsere acht Referenzlokomotiven sind seit 1992 in der Sommersaison täglich im Einsatz,Our eight reference locomotives have been in daily use in the summer season since 1992
+RS-034-014,track_gauge,800 mm (BRB engines),mm,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,Spurweite mm 800 1000 1000,Track gauge mm 800 1000 1000 (first column: BRB)
+RS-034-014,length,"6,260 mm over buffers",mm,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,Länge über Puffer mm 6260 6260 6260,Length over buffers mm 6260 6260 6260
+RS-034-014,weight,15.5 t with 2/3 supplies,t,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,Gewicht (2/3 Vorräte) t 15.5 15.5 15.9,Weight (2/3 supplies) t 15.5 15.5 15.9 (first column: BRB)
+RS-034-014,top_speed,maximum: 12 km/h,km/h,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,Höchstgeschwindigkeit km/h 12 12 15,Maximum speed km/h 12 12 15 (first column: BRB)
+RS-034-014,fuel_or_current,extra-light heating oil,,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,Dank einer modernen Feuerung mit Heizöl extraleicht,Thanks to modern firing with extra-light heating oil
+RS-034-014,what_it_pulled,two passenger coaches with 120 seats on a 250 per mille grade at 12 km/h,,,https://dlm-ag.ch/neue-zahnraddampflokomotive-h-2-3_d_2020-05-14,maker,auf 250‰ Steigung zwei Vorstellwagen mit 120 Sitzplätzen mit 12 km/h befördern,move two coaches with 120 seats at 12 km/h on a 250 per mille grade
+RS-034-015,name,BFD HG 3/4 (Furka line),,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,"HG 3/4 Zahnraddampflokomotive Nr. 1 ""Furkahorn""","HG 3/4 rack steam locomotive No. 1 ""Furkahorn"""
+RS-034-015,kind,steam,,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,"HG 3/4 Zahnraddampflokomotive Nr. 1 ""Furkahorn""","HG 3/4 rack steam locomotive No. 1 ""Furkahorn"""
+RS-034-015,country,Switzerland,,1990,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,1990 Back to Switzerland,
+RS-034-015,railroad,Brig-Furka-Disentis Railway (BFD),,1913,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,1913 Inbetriebnahme B.F.D,"1913 put into service, B.F.D"
+RS-034-015,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,1913,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,SLM 1913,SLM 1913
+RS-034-015,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,Schweizerischen Lokomotiv- und Maschinenfabrik Winterthur,Swiss Locomotive and Machine Works Winterthur
+RS-034-015,first_built,1913,,1913,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,wurden ab 1913 in zehn Exemplaren durch die,were [built] from 1913 in ten examples by the
+RS-034-015,number_built,10,,,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,wurden ab 1913 in zehn Exemplaren durch die,were [built] from 1913 in ten examples by the
+RS-034-015,wheel_arrangement,1'C (2-6-0T),,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,1`C,1'C
+RS-034-015,length,"8,750 mm over buffers",mm,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,8750 mm,8750 mm
+RS-034-015,weight,44 t in service,t,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,44 t,"44 t (row: Dienstgewicht, service weight)"
+RS-034-015,weight,34 t empty,t,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,34 t,"34 t (row: Leergewicht, empty weight)"
+RS-034-015,power,440 kW (600 PS),kW,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,440 kW/600 PS,440 kW/600 PS
+RS-034-015,top_speed,maximum: 45 km/h without rack,km/h,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,45 km/h,45 km/h (row: Vmax Adhäsion)
+RS-034-015,top_speed,20 km/h on the rack,km/h,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,20 km/h,20 km/h (row: Vmax Zahnrad)
+RS-034-015,fuel_or_current,coal,,,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,Der Kohlevorrat von 1030 kg wird ebenfalls im linken Wasserkasten gelagert.,The coal supply of 1030 kg is also stored in the left water tank.
+RS-034-015,capacity,water 3.2 m3,m3,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,"3,2 m³",3.2 m3
+RS-034-015,capacity,coal 1.5 t (No. 1 today),t,,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,"1,5 t",1.5 t (row: coal)
+RS-034-015,capacity,"coal 1,030 kg (Wikipedia)",kg,,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,Der Kohlevorrat von 1030 kg wird ebenfalls im linken Wasserkasten gelagert.,The coal supply of 1030 kg is also stored in the left water tank.
+RS-034-015,what_it_pulled,trains of up to 60 t,,,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,die Anhängelast sollte auf Adhäsions- und Zahnradabschnitten maximal 60 Tonnen betragen,the trailing load was to be at most 60 tonnes on adhesion and rack sections
+RS-034-015,retired,No. 1 in 1967,,1967,https://www.dfb-rollmaterial.ch/dl/hg341.htm,preserved railway,1967 ausrangiert,withdrawn 1967
+RS-034-015,replaced_by,HGm 4/4 diesel locomotives,,,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,Inbetriebnahme der Diesellokomotiven des Typs HGm 4/4,entry into service of the HGm 4/4 type diesel locomotives
+RS-034-015,survivors_today,"4 in working order, 3 of them with the DFB (Wikipedia copy of 2025-04-09)",,2025,https://de.wikipedia.org/wiki/BFD_HG_3/4,Wikipedia,"Bis heute sind vier Exemplare betriebsfähig erhalten, drei davon bei der","To this day four examples are preserved in working order, three of them with the"
+RS-034-016,name,RhB G 4/5 (101-129),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,procured a total of 29 examples of the G 4/5 class,
+RS-034-016,kind,steam,,,https://sammlung.verkehrshaus.ch/en/collection/item/114420,museum,Dampflokomotive mit Schlepptender und Heissdampf,steam locomotive with separate tender and superheated steam
+RS-034-016,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/114420,museum,SLM Schweizerische Lokomotiv- und Maschinenfabrik,SLM Swiss Locomotive and Machine Works
+RS-034-016,railroad,Rhaetian Railway (RhB),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,were used mainly on the Albula Railway until that line was electrified in 1919,
+RS-034-016,railroad,Rhaetian Railway (RhB),,,https://sammlung.verkehrshaus.ch/en/collection/item/114420,museum,RhB Rhätische Bahn,RhB Rhaetian Railway
+RS-034-016,maker,"SLM (Swiss Locomotive and Machine Works), Winterthur",,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,Swiss Locomotive and Machine Works,
+RS-034-016,first_built,1904,,1904,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,1904–1915,
+RS-034-016,last_built,1915,,1915,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,1904–1915,
+RS-034-016,number_built,29 (whole class),,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,procured a total of 29 examples of the G 4/5 class,
+RS-034-016,wheel_arrangement,2-8-0,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,2-8-0,
+RS-034-016,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in)",
+RS-034-016,length,"13,970 mm (Nos. 105-129)",mm,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,"105–129: 13,970 mm (45 ft 10 in)",
+RS-034-016,weight,58.9 tonnes total (Nos. 101-104),t,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,"101–104: 58.9 tonnes (129,900 lb)",
+RS-034-016,power,800 PS (Nos. 105-129),PS,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,105–129: 800 PS (590 kW; 790 hp),
+RS-034-016,top_speed,maximum: 45 km/h,km/h,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,45 km/h (28 mph),
+RS-034-016,capacity,"water 5,000 L (Nos. 101-104)",L,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,"101–104: 5,000 L (1,100 imp gal; 1,300 US gal)",
+RS-034-016,capacity,fuel 2.0 tonnes (Nos. 101-104),t,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,"101–104: 2.0 tonnes (4,400 lb)",
+RS-034-016,why_replaced,electrification of all the railway's lines,,,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,decided to electrify all of its lines on the model of the Engadine Railway,
+RS-034-016,survivors_today,2 in service (Wikipedia copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/Rhaetian_Railway_G_4/5,Wikipedia,Two preserved examples of the class are still in service,
+RS-034-017,name,KFNB Minotaurus and Ajax,,,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,The Minotaurus and Ajax were a pair of 0-4-2 steam locomotives,
+RS-034-017,kind,steam,,,"https://gracesguide.co.uk/Jones,_Turner_and_Evans:_Ajax",history site,"Built by Jones, Turner and Evans as a 0-4-2 steam locomotive,",
+RS-034-017,country,Austria,,,"https://gracesguide.co.uk/Jones,_Turner_and_Evans:_Ajax",history site,Ajax was acquired in 1841 to work the line between Vienna and Stockerau.,
+RS-034-017,railroad,Emperor Ferdinand Northern Railway (KFNB),,,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,Emperor Ferdinand Northern Railway,
+RS-034-017,maker,"Jones, Turner and Evans, Newton-le-Willows",,,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,"Jones, Turner and Evans, Newton-le-Willows, England",
+RS-034-017,first_built,1841,,1841,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,"from Jones, Turner and Evans of Newton-le-Willows, England in 1841",
+RS-034-017,number_built,2 (Minotaurus and Ajax),,,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,The Minotaurus and Ajax were a pair of 0-4-2 steam locomotives,
+RS-034-017,wheel_arrangement,0-4-2,,,"https://gracesguide.co.uk/Jones,_Turner_and_Evans:_Ajax",history site,"Built by Jones, Turner and Evans as a 0-4-2 steam locomotive,",
+RS-034-017,track_gauge,"1,435 mm (4 ft 8 1/2 in)",mm,,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,"4 ft 8+1⁄2 in (1,435 mm)",
+RS-034-017,what_it_pulled,"passenger and freight trains, especially raw materials from Moravia and Silesia",,,"https://gracesguide.co.uk/Jones,_Turner_and_Evans:_Ajax",history site,"Ajax was used for both passenger and freight operations, especially transporting raw materials from Moravia and Silesia.",
+RS-034-017,retired,Minotaurus 1867; Ajax 1874,,1874,"https://gracesguide.co.uk/Jones,_Turner_and_Evans:_Ajax",history site,It was used until 1874 when it was withdrawn and stored in a locomotive shed but not scrapped.,
+RS-034-017,retired,Minotaurus 1867,,1867,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,Minotaurus was withdrawn from service in 1867,
+RS-034-017,survivors_today,"Ajax, Technisches Museum Wien (checked 2026-12-24)",,,https://en.wikipedia.org/wiki/KFNB_Minotaurus_and_Ajax,Wikipedia,transferred to its present location at the Technisches Museum Wien in 1992,
+RS-034-017,survivors_today,Ajax back at the Vienna Technical Museum since 2008 (checked 2026-12-24),,,"https://gracesguide.co.uk/Jones,_Turner_and_Evans:_Ajax",history site,returning to the Vienna Technical Museum in 2008.,
+RS-034-018,name,Steinbrück type (GKB Söding),,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,"wurden diese dann in „Lieboch“, „Krems, „Graz“, „Kainach“ und „Söding“ umbenannt","these were then renamed Lieboch, Krems, Graz, Kainach and Söding"
+RS-034-018,kind,steam,,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,"Kesseldruck 6,3 bar",boiler pressure 6.3 bar
+RS-034-018,country,Austria,,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,Maschinenfabrik Wien-Gloggnitzer Eisenbahn,Engine works of the Vienna-Gloggnitz Railway
+RS-034-018,railroad,Südbahn; Graz-Köflacher Bahn (GKB) from 1864,,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,wurden ab 1864 von der GKB gekauft,were bought by the GKB from 1864
+RS-034-018,maker,"Maschinenfabrik der Wien-Gloggnitzer Eisenbahn, Vienna",,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,Maschinenfabrik Wien-Gloggnitzer Eisenbahn,Engine works of the Vienna-Gloggnitz Railway
+RS-034-018,designer,John Haswell (built under his direction),,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,unter der Leitung von John Haswell gebaut,built under the direction of John Haswell
+RS-034-018,first_built,1848,,1848,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,Wien-Gl. 1848,Vienna-Gloggnitz [works] 1848
+RS-034-018,wheel_arrangement,2B (4-4-0),,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,2B-n2,"2B, wet steam, two cylinders"
+RS-034-018,track_gauge,1435 mm,mm,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,Spurweite 1435 mm,Track gauge 1435 mm
+RS-034-018,length,14.880 m over buffers,m,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,"Länge über Puffer 14,880 m",Length over buffers 14.880 m
+RS-034-018,weight,26 t in service,t,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,Dienstgewicht 26 t,Service weight 26 t
+RS-034-018,retired,stored at Voitsberg engine shed from 1878,,1878,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,von 1878 bis 1908 wurde sie im Heizhaus Voitsberg abgestellt,from 1878 to 1908 it was put aside in the Voitsberg engine shed
+RS-034-018,survivors_today,"Söding, ex Steinbrück, Technisches Museum Wien (checked 2026-12-24)",,,https://www.gkb.at/images/plakate_pdf/dampflok-steinbrueckhoch.pdf,railway company,steht heute wieder im Haupthaus des Technischen Museums in Wien,stands today again in the main building of the Technical Museum in Vienna
+RS-034-019,name,Semmering Engerth locomotive,,,https://www.ekeving.se/div/rm/Esslingen_1924/051.pdf,maker,die C + B-Semmeringmaschine mit Kohlenfeuerung,the C + B Semmering engine with coal firing
+RS-034-019,kind,steam,,,https://en.wikipedia.org/wiki/Engerth_locomotive,Wikipedia,Sixteen locomotives were supplied to the Semmering Railway between November 1853 and May 1854.,
+RS-034-019,country,Austria,,,https://en.wikipedia.org/wiki/Engerth_locomotive,Wikipedia,Sixteen locomotives were supplied to the Semmering Railway between November 1853 and May 1854.,
+RS-034-019,railroad,Semmering Railway,,,https://www.ekeving.se/div/rm/Esslingen_1924/051.pdf,maker,Semmering-Bahn Nr. 617 bis 626.,Semmering Railway Nos. 617 to 626.
+RS-034-019,maker,Cockerill (Seraing) and Kessler (Esslingen),,,https://opac.geologie.ac.at/ais312/dokumente/NOE_Denkmalpflege_029_S_16-19.pdf,other site,26 Stück dieses Lokomotivtyps bei den Firmen Cockerill und Kessler in Esslingen bestellt wurden.,26 of this locomotive type were ordered from the firms Cockerill and Kessler in Esslingen.
+RS-034-019,designer,Wilhelm von Engerth,,,https://opac.geologie.ac.at/ais312/dokumente/NOE_Denkmalpflege_029_S_16-19.pdf,other site,"sodass Wilhelm von Engerth beauftragt wurde,",so that Wilhelm von Engerth was commissioned
+RS-034-019,first_built,1853,,1853,https://en.wikipedia.org/wiki/Engerth_locomotive,Wikipedia,Sixteen locomotives were supplied to the Semmering Railway between November 1853 and May 1854.,
+RS-034-019,number_built,26 ordered for the Semmering line (heritage office); 16 supplied by May 1854 (Wikipedia),,,https://opac.geologie.ac.at/ais312/dokumente/NOE_Denkmalpflege_029_S_16-19.pdf,other site,26 Stück dieses Lokomotivtyps bei den Firmen Cockerill und Kessler in Esslingen bestellt wurden.,26 of this locomotive type were ordered from the firms Cockerill and Kessler in Esslingen.
+RS-034-019,number_built,16 supplied November 1853 to May 1854,,,https://en.wikipedia.org/wiki/Engerth_locomotive,Wikipedia,Sixteen locomotives were supplied to the Semmering Railway between November 1853 and May 1854.,
+RS-034-019,wheel_arrangement,C+B (ten wheels),,,https://www.ekeving.se/div/rm/Esslingen_1924/051.pdf,maker,die C + B-Semmeringmaschine mit Kohlenfeuerung,the C + B Semmering engine with coal firing
+RS-034-019,top_speed,service: 19 km/h uphill on 1 in 40 (2.5%),km/h,,https://en.wikipedia.org/wiki/Engerth_locomotive,Wikipedia,They proved capable of 19 kilometres per hour (12 mph) uphill on gradients of 1 in 40 (2.5%).,
+RS-034-019,fuel_or_current,coal,,,https://www.ekeving.se/div/rm/Esslingen_1924/051.pdf,maker,die C + B-Semmeringmaschine mit Kohlenfeuerung,the C + B Semmering engine with coal firing
+RS-034-019,known_faults,gear drive to the tender wheels too complex to maintain and dropped,,,https://en.wikipedia.org/wiki/Engerth_locomotive,Wikipedia,This arrangement proved too complex to maintain and was dropped from the design.,
+RS-034-019,known_faults,gear coupling not continued,,,https://www.ekeving.se/div/rm/Esslingen_1924/051.pdf,maker,"Die Weiterverwendung der Kupplung unterblieb,","Further use of the coupling was abandoned,"
+RS-034-020,name,Südbahn class 29 (GKB 671),,,https://www.gkb.at/downloads/DS48.pdf,magazine,"Güterzuglokomotive GKB „671“, Reihe 29 ex BBÖ 49.03, Reihe 49, ex SB „671“ Serie 29, ex SB „671“, Serie 23","Goods locomotive GKB 671, class 29, ex BBÖ 49.03, class 49, ex Südbahn 671 series 29, ex Südbahn 671, series 23"
+RS-034-020,kind,steam,,,https://www.gkb.at/downloads/DS48.pdf,magazine,dass die Erhaltung der GKB-Dampflokomotive „671“ im öffentlichen Interesse liegt,that preserving the GKB steam locomotive 671 is in the public interest
+RS-034-020,country,Austria,,,https://www.gkb.at/downloads/DS48.pdf,magazine,bildeten das Rückgrat der Kohlentransporte auf den GKB-Strecken,formed the backbone of the coal traffic on the GKB lines
+RS-034-020,railroad,Südbahn; later BBÖ and Graz-Köflacher Bahn (GKB),,,https://www.gkb.at/downloads/DS48.pdf,magazine,"Güterzuglokomotive GKB „671“, Reihe 29 ex BBÖ 49.03, Reihe 49, ex SB „671“ Serie 29, ex SB „671“, Serie 23","Goods locomotive GKB 671, class 29, ex BBÖ 49.03, class 49, ex Südbahn 671 series 29, ex Südbahn 671, series 23"
+RS-034-020,maker,"StEG, Vienna (engine 671)",,,https://www.gkb.at/downloads/DS48.pdf,magazine,Fabriknummer StEG 504,Works number StEG 504
+RS-034-020,designer,John Haswell,,,https://www.gkb.at/downloads/DS48.pdf,magazine,Als Konstrukteur zeichnete der geniale erste Direktor der StEG John Haswell,"The designer was the brilliant first director of the StEG, John Haswell"
+RS-034-020,first_built,1860,,1860,https://www.gkb.at/downloads/DS48.pdf,magazine,Baujahr 1860,Year built 1860
+RS-034-020,number_built,205 (all of the series),,,https://www.gkb.at/downloads/DS48.pdf,magazine,insgesamt 205 C-n2 Schlepptenderlokomotiven dieser Serie,in all 205 C-n2 tender locomotives of this series
+RS-034-020,wheel_arrangement,C (0-6-0),,,https://www.gkb.at/downloads/DS48.pdf,magazine,Bauart C - n 2,"Type C, wet steam, two cylinders"
+RS-034-020,length,14480 mm over buffers,mm,,https://www.gkb.at/downloads/DS48.pdf,magazine,Länge über Puffer 14480 mm,Length over buffers 14480 mm
+RS-034-020,weight,engine 38.3 t; with tender 65.5 t in service,t,,https://www.gkb.at/downloads/DS48.pdf,magazine,"Fahrzeugdienstgewicht 65,5 t",Vehicle service weight 65.5 t
+RS-034-020,weight,engine 38.3 t,t,,https://www.gkb.at/downloads/DS48.pdf,magazine,"Lok 38,3 t",Engine 38.3 t
+RS-034-020,power,284 kW,kW,,https://www.gkb.at/downloads/DS48.pdf,magazine,Leistung 284 kW,Power 284 kW
+RS-034-020,top_speed,service maximum: 45 km/h,km/h,,https://www.gkb.at/downloads/DS48.pdf,magazine,Höchstgeschwindigkeit 45 km/h,Maximum speed 45 km/h
+RS-034-020,fuel_or_current,coal,,,https://www.gkb.at/downloads/DS48.pdf,magazine,"Kohlevorrat 7,2 t",Coal supply 7.2 t
+RS-034-020,capacity,water 8.4 m³ (printed as m²); coal 7.2 t,m³,,https://www.gkb.at/downloads/DS48.pdf,magazine,"Wasservorrat 8,4 m²",Water supply 8.4 m² [so printed]
+RS-034-020,capacity,coal 7.2 t,t,,https://www.gkb.at/downloads/DS48.pdf,magazine,"Kohlevorrat 7,2 t",Coal supply 7.2 t
+RS-034-020,what_it_pulled,coal trains on the GKB lines,,,https://www.gkb.at/downloads/DS48.pdf,magazine,bildeten das Rückgrat der Kohlentransporte auf den GKB-Strecken,formed the backbone of the coal traffic on the GKB lines
+RS-034-020,known_faults,engine 671: running-gear damage in 2007 and a crank fracture in 2009,,2007,https://www.gkb.at/downloads/DS48.pdf,magazine,Am 2. April 2007 erlitt die „671“ dann im Bf Straßgang einen Getriebeschaden,On 2 April 2007 671 then suffered running-gear damage at Strassgang station
+RS-034-020,known_faults,"crank fracture, 12 September 2009",,2009,https://www.gkb.at/downloads/DS48.pdf,magazine,am 12. September 2009 kam es dann zu einem weiteren Bruch an einer Antriebskurbel,on 12 September 2009 there was then a further fracture of a drive crank
+RS-034-020,survivors_today,"GKB 671, protected as a monument (magazine of 2010, checked 2026-12-24)",,,https://www.gkb.at/downloads/DS48.pdf,magazine,dass die Erhaltung der GKB-Dampflokomotive „671“ im öffentlichen Interesse liegt,that preserving the GKB steam locomotive 671 is in the public interest
+RS-034-021,name,GKB class 24 (Stainz class),,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,als Baureihe 24 eingereiht,classed as series 24
+RS-034-021,kind,steam,,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,Kesseldruck 10 bar,Boiler pressure 10 bar
+RS-034-021,country,Austria,,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,bei der GKB zusätzliche Lokomotiven benötigt,additional locomotives needed at the GKB
+RS-034-021,railroad,Graz-Köflacher Bahn (GKB); also used on the Südbahn,,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,bei der GKB zusätzliche Lokomotiven benötigt,additional locomotives needed at the GKB
+RS-034-021,maker,"StEG, Vienna",,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,bei der StEG 13 Lokomotiven bestellt,13 locomotives ordered from the StEG
+RS-034-021,designer,John Haswell,,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,ihrem Schöpfer John Haswell,their creator John Haswell
+RS-034-021,first_built,1872,,1872,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,1872,1872
+RS-034-021,last_built,1873,,1873,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,1873,1873
+RS-034-021,number_built,13 (GKB order),,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,bei der StEG 13 Lokomotiven bestellt,13 locomotives ordered from the StEG
+RS-034-021,wheel_arrangement,C (0-6-0),,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,Baurart C-n2,"Type C, wet steam, two cylinders"
+RS-034-021,track_gauge,1435 mm,mm,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,Spurweite 1435 mm,Track gauge 1435 mm
+RS-034-021,length,13.300 m over buffers,m,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,"Länge über Puffer 13,300 m",Length over buffers 13.300 m
+RS-034-021,weight,59.7 t in service,t,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,"Dienstgewicht 59,7 t",Service weight 59.7 t
+RS-034-021,power,490 PSi (indicated),PSi,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,Leistung 490 Psi,Power 490 indicated metric horsepower
+RS-034-021,top_speed,service maximum: 40 km/h,km/h,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,Höchstgeschwindigkeit 40 km/h,Maximum speed 40 km/h
+RS-034-021,fuel_or_current,coal,,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,"Kohlevorrat 7,9 t",Coal supply 7.9 t
+RS-034-021,capacity,coal 7.9 t; water 6.0 m³,t,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,"Kohlevorrat 7,9 t",Coal supply 7.9 t
+RS-034-021,capacity,water 6.0 m³,m³,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,"Wasservorat 6,0 m³",Water supply 6.0 m³
+RS-034-021,survivors_today,none (checked 2026-12-24),,,https://www.gkb.at/images/plakate_pdf/dampflok-24hoch.pdf,railway company,Leider blieb kein einziges Exemplar dieser Baureihe erhalten.,Unfortunately not a single example of this class was preserved.
+RS-034-022,name,kkStB 73,,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,The kkStB 73 were a class of 0-8-0 steam locomotives,
+RS-034-022,kind,steam,,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,The kkStB 73 were a class of 0-8-0 steam locomotives,
+RS-034-022,country,Austria,,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,All five Austrian locomotive factories were involved in the delivery of the 73 class.,
+RS-034-022,railroad,Imperial-Royal Austrian State Railways (kkStB),,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,A total of 453 locomotives were added to the kkStB inventory.,
+RS-034-022,maker,"all five Austrian locomotive factories, including Floridsdorf and Wiener Neustadt",,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,All five Austrian locomotive factories were involved in the delivery of the 73 class.,
+RS-034-022,first_built,1885,,1885,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,The kkStB procured these eight-coupled locomotives from 1885 to 1909.,
+RS-034-022,last_built,1909,,1909,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,The kkStB procured these eight-coupled locomotives from 1885 to 1909.,
+RS-034-022,number_built,453 (kkStB),,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,A total of 453 locomotives were added to the kkStB inventory.,
+RS-034-022,wheel_arrangement,0-8-0,,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,The kkStB 73 were a class of 0-8-0 steam locomotives,
+RS-034-022,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-034-022,length,"16,477 mm over beams",mm,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,"16,477 mm (54 ft 3⁄4 in)",
+RS-034-022,weight,55.1 t in service; 47.5 t empty,t,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,55.1 t (54.2 long tons; 60.7 short tons),
+RS-034-022,weight,47.5 t empty,t,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,47.5 t (46.7 long tons; 52.4 short tons),
+RS-034-022,top_speed,service maximum: 35 km/h,km/h,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,35 km/h (22 mph),
+RS-034-022,what_it_pulled,"freight trains, later shunting",,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,shaped freight transport in what was then Austria for 25 years,
+RS-034-022,what_it_pulled,later shunting,,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,it was reused for shunting service.,
+RS-034-022,retired,1964 (last engine),,1964,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,"The last machine, 55.5708 (kkStB 73.79), was taken out of service in 1964",
+RS-034-022,survivors_today,"55.5708 (kkStB 73.79), Austrian Railway Museum collection (checked 2026-12-24)",,,https://en.wikipedia.org/wiki/KkStB_73,Wikipedia,given to the collection of the Austrian Railway Museum,
+RS-034-023,name,kkStB 97,,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,The kkStB 97 were a class of 228,
+RS-034-023,kind,steam,,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,"1.0–1.5 t (2,200–3,310 lb) of coal",
+RS-034-023,country,Austria,,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,operated by the Imperial Royal Austrian State Railways,
+RS-034-023,railroad,Imperial-Royal Austrian State Railways (kkStB),,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,operated by the Imperial Royal Austrian State Railways,
+RS-034-023,maker,"all five Austrian locomotive factories, including Wiener Neustadt (66)",,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,built by all five Austrian locomotive factories,
+RS-034-023,maker,Wiener Neustädter Lokomotivfabrik: 66,,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,Wiener Neustädter Lokomotivfabrik (66),
+RS-034-023,first_built,1878,,1878,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,between 1878 and 1911,
+RS-034-023,last_built,1911,,1911,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,between 1878 and 1911,
+RS-034-023,number_built,228 (class total),,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,for a total of 228 examples.,
+RS-034-023,wheel_arrangement,0-6-0T,,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,0-6-0T,
+RS-034-023,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-034-023,length,"7,927 mm",mm,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,"7,927 mm (26 ft 0 in)",
+RS-034-023,weight,29.0 or 30.6 t in service; 22.1 or 22.6 t empty,t,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,29.0 or 30.6 t,
+RS-034-023,weight,22.1 or 22.6 t empty,t,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,22.1 or 22.6 t,
+RS-034-023,power,310 PS (indicated),PS,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,310 PS (228 kW; 306 hp),
+RS-034-023,top_speed,service maximum: 40 km/h,km/h,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,40 km/h (25 mph),
+RS-034-023,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,"1.0–1.5 t (2,200–3,310 lb) of coal",
+RS-034-023,capacity,coal 1.0 to 1.5 t; water 3.0 to 4.1 m³,t,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,"1.0–1.5 t (2,200–3,310 lb) of coal",
+RS-034-023,capacity,water 3.0 to 4.1 m³,imp gal,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,"(660–900 imp gal; 790–1,080 US gal)",
+RS-034-023,what_it_pulled,trains on secondary and branch lines,,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,for duties on secondary routes (Nebenbahnen) and branch lines (Lokalbahnen).,
+RS-034-023,retired,Austria 1958; Czechoslovakia 1968,,1968,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,ÖBB: by 1958 ČSD: by 1968,
+RS-034-023,survivors_today,15 preserved (checked 2026-12-24),,,https://en.wikipedia.org/wiki/KkStB_97,Wikipedia,Fifteen locomotives have been preserved,
+RS-034-024,name,Achenseebahn rack locomotive (Nos. 1 to 4),,,https://austria-forum.org/af/AustriaWiki/Achenseebahn,other site,"Sie erhielten die Nummern 1 bis 4 und die Namen Theodor, Hermann, Georg und Carl.","They received the numbers 1 to 4 and the names Theodor, Hermann, Georg and Carl."
+RS-034-024,kind,steam,,,https://www.achenseebahn.at/rack-steam-locomotives,railway company,as 4 meter-gauge steam locomotives,
+RS-034-024,country,Austria,,,https://www.achenseebahn.at/rack-steam-locomotives,railway company,were built in 1888-1889 at the Vienna Locomotive Factory Floridsdorf,
+RS-034-024,railroad,Achenseebahn (Jenbach to Achensee),,,https://austria-forum.org/af/AustriaWiki/Achenseebahn,other site,vier Zahnrad-Dampflokomotiven mit der Achsfolge Bzt-n2 beschafft,four rack steam locomotives of wheel arrangement Bzt-n2 obtained
+RS-034-024,maker,Wiener Lokomotivfabrik Floridsdorf,,,https://www.achenseebahn.at/rack-steam-locomotives,railway company,were built in 1888-1889 at the Vienna Locomotive Factory Floridsdorf,
+RS-034-024,first_built,1888,,1888,https://www.achenseebahn.at/rack-steam-locomotives,railway company,were built in 1888-1889 at the Vienna Locomotive Factory Floridsdorf,
+RS-034-024,last_built,1889,,1889,https://www.achenseebahn.at/rack-steam-locomotives,railway company,were built in 1888-1889 at the Vienna Locomotive Factory Floridsdorf,
+RS-034-024,number_built,4 (this railway),,,https://www.achenseebahn.at/rack-steam-locomotives,railway company,as 4 meter-gauge steam locomotives,
+RS-034-024,wheel_arrangement,"0-4-0RT (rack tank, Riggenbach rack)",,,https://en.wikipedia.org/wiki/Achensee_Railway,Wikipedia,All steam locomotives are 0-4-0RT engines.,
+RS-034-024,wheel_arrangement,Bzt-n2,,,https://austria-forum.org/af/AustriaWiki/Achenseebahn,other site,vier Zahnrad-Dampflokomotiven mit der Achsfolge Bzt-n2 beschafft,four rack steam locomotives of wheel arrangement Bzt-n2 obtained
+RS-034-024,track_gauge,metre gauge,,,https://www.achenseebahn.at/rack-steam-locomotives,railway company,as 4 meter-gauge steam locomotives,
+RS-034-024,what_it_pulled,the line's scheduled trains,,,https://austria-forum.org/af/AustriaWiki/Achenseebahn,other site,fahrplanmäßig ausschließlich mit Dampflokomotiven befahren,worked in scheduled service solely by steam locomotives
+RS-034-024,known_faults,"engine 1 damaged in the 2008 fire, rebuilt by the end of 2009",,2009,https://austria-forum.org/af/AustriaWiki/Achenseebahn,other site,Bis Ende 2009 wurde die beschädigte Lokomotive 1 wieder neu aufgebaut und ist seitdem wieder betriebsfähig.,By the end of 2009 the damaged locomotive 1 was rebuilt and has been serviceable again since.
+RS-034-024,retired,"No. 4 Carl withdrawn 1930, dismantled 1955; the others not retired",,1930,https://en.wikipedia.org/wiki/Achensee_Railway,Wikipedia,"Withdrawn 1930, dismantled 1955 for spares.",
+RS-034-024,survivors_today,type still in service on the line (checked 2026-12-24),,,https://www.achenseebahn.at/rack-steam-locomotives,railway company,They have been in service since 1889.,
+RS-034-025,name,kkStB 69 (Erzbergbahn rack engine),,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,The kkStB 69 was the oldest and most built series of rack railway steam locomotives of the,
+RS-034-025,kind,steam,,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,The kkStB 69 was the oldest and most built series of rack railway steam locomotives of the,
+RS-034-025,country,Austria,,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,they were transferred to the Imperial and Royal Austrian State Railways (kkStB) as 69.01-18.,
+RS-034-025,railroad,Lokalbahn Eisenerz-Vordernberg (Erzbergbahn); later kkStB,,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,“Lokalbahn Eisenerz-Vordernberg” (Erzbergbahn).,
+RS-034-025,maker,"Wiener Lokomotivfabrik AG, Floridsdorf (engine 97 210)",,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,"Wiener Lokomotivfabrik-AG, Wien-Floridsdorf (A)",
+RS-034-025,first_built,1891 (first in service),,1891,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,The first examples of this locomotive were put into service in 1891.,
+RS-034-025,number_built,18 (kkStB numbers 69.01 to 69.18),,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,they were transferred to the Imperial and Royal Austrian State Railways (kkStB) as 69.01-18.,
+RS-034-025,wheel_arrangement,C1' with Abt rack drive (0-6-2),,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,C1′ Zahnradanatrieb System Abt,"C1', rack drive, Abt system"
+RS-034-025,weight,64.5 t,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,"64,5 t",
+RS-034-025,power,588 kW (800 PS),kW,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,588 kW (800 PS),
+RS-034-025,top_speed,"service maximum: 30 km/h by adhesion, 15 km/h on the rack",km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,"30 km/h, Zahnradantrieb 15 km/h","30 km/h, rack drive 15 km/h"
+RS-034-025,retired,1979 (engine 97 210),,1979,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,"After the end of the war, the locomotive returned to ÖBB stock and was taken out of service in 1979.",
+RS-034-025,survivors_today,97 210 (kkStB 69.10) in the museum (checked 2026-12-24),,,https://bahnwelt.de/en/das-museum/fahrzeuge/97-210/,museum,"After it was taken out of service, it came to our museum.",
+RS-034-026,name,Schafbergbahn Z1 to Z6 (ÖBB 999.1),,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Die Garnituren Z1-Z6,The sets Z1 to Z6
+RS-034-026,kind,steam,,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Nassdampflokomotive 110 kW,Wet-steam locomotive 110 kW
+RS-034-026,country,Austria,,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Hersteller Krauss & Comp. Linz,"Maker Krauss & Comp., Linz"
+RS-034-026,railroad,Schafbergbahn,,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,werden nach wie vor im planmäßigen Nostalgieverkehr eingesetzt,are still used in scheduled nostalgia service
+RS-034-026,maker,"Krauss & Comp., Linz",,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Hersteller Krauss & Comp. Linz,"Maker Krauss & Comp., Linz"
+RS-034-026,first_built,1893,,1893,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Baujahr Z1-Z4: 1893; Z5-Z6: 1894;,Year built Z1-Z4: 1893; Z5-Z6: 1894
+RS-034-026,last_built,1894,,1894,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Baujahr Z1-Z4: 1893; Z5-Z6: 1894;,Year built Z1-Z4: 1893; Z5-Z6: 1894
+RS-034-026,number_built,6 (Schafbergbahn Z1 to Z6),,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Die Garnituren Z1-Z6,The sets Z1 to Z6
+RS-034-026,wheel_arrangement,"21'zz (two coupled axles, one carrying axle, rack)",,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Achsfolge 21‘zz,Wheel arrangement 21'zz
+RS-034-026,track_gauge,"1.000 mm (1,000 mm)",mm,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Spurweite 1.000 mm,"Track gauge 1,000 mm"
+RS-034-026,length,"5.550 mm (5,550 mm) over buffers",mm,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Länge über Puffer 5.550 mm,"Length over buffers 5,550 mm"
+RS-034-026,weight,"18.000 kg (18,000 kg) total; 14.500 kg (14,500 kg) empty",kg,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Gesamtgewicht 18.000 kg,"Total weight 18,000 kg"
+RS-034-026,weight,"14,500 kg empty",kg,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Leermasse 14.500 kg,"Empty mass 14,500 kg"
+RS-034-026,power,110 kW,kW,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Nassdampflokomotive 110 kW,Wet-steam locomotive 110 kW
+RS-034-026,top_speed,service maximum: 7 km/h,km/h,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Höchstgeschwindigkeit 7 km/h,Maximum speed 7 km/h
+RS-034-026,fuel_or_current,coal,,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Brennstoffvorrat 500 kg Kohle,Fuel supply 500 kg coal
+RS-034-026,capacity,coal 500 kg; water 1.2 m³,kg,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Brennstoffvorrat 500 kg Kohle,Fuel supply 500 kg coal
+RS-034-026,capacity,water 1.2 m³,m³,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,"Wasservorrat 1,2 m³",Water supply 1.2 m³
+RS-034-026,survivors_today,"all six existed on the sheet of January 2017: Z4 and Z6 on nostalgia trains, Z1 in use, Z2 and Z3 on loan, Z5 to Technisches Museum Wien (checked 2026-12-24)",,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,werden nach wie vor im planmäßigen Nostalgieverkehr eingesetzt,are still used in scheduled nostalgia service
+RS-034-026,survivors_today,Z5 to the Technisches Museum Wien in 1996,,,https://www.5schaetze.at/content/dam/tourism/downloads/typenblätter-/sbb/Typenblatt%20Z1-Z6.pdf,railway company,Die Z5 „Alm-rausch“ wurde 1996 an das technische Museum Wien,Z5 Almrausch was [sold] in 1996 to the Technical Museum Vienna
+RS-034-027,name,kkStB 6,,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,Gölsdorf designed the considerably more powerful 6 series as a compound locomotive,
+RS-034-027,kind,steam,,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,A total of 68 locomotives were delivered by Lokomotivfabrik Floridsdorf (24),
+RS-034-027,country,Austria,,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,kkStB: 68 BBÖ: 20 (from kkStB) ČSD: 28 (from kkStB) PKP: 9 (from kkStB),
+RS-034-027,railroad,Imperial-Royal Austrian State Railways (kkStB),,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,kkStB: 68 BBÖ: 20 (from kkStB) ČSD: 28 (from kkStB) PKP: 9 (from kkStB),
+RS-034-027,maker,"Floridsdorf (24), Wiener Neustadt (20), StEG (24)",,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,Lokomotivfabrik Floridsdorf (24); Wiener Neustädter Lokomotivfabrik (20);,
+RS-034-027,designer,Karl Gölsdorf,,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,Gölsdorf designed the considerably more powerful 6 series as a compound locomotive,
+RS-034-027,first_built,1894,,1894,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,1894–1898,
+RS-034-027,last_built,1898,,1898,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,1894–1898,
+RS-034-027,number_built,68 (kkStB),,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,A total of 68 locomotives were delivered by Lokomotivfabrik Floridsdorf (24),
+RS-034-027,wheel_arrangement,4-4-0,,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,4-4-0,
+RS-034-027,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-034-027,length,"10,007 mm (engine)",mm,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,"10,007 mm (32 ft 10 in)",
+RS-034-027,weight,56.1 t in service; 50.1 t empty,t,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,56.1 t (55.2 long tons; 61.8 short tons),
+RS-034-027,weight,50.1 t empty,t,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,50.1 t (49.3 long tons; 55.2 short tons),
+RS-034-027,top_speed,service maximum: 90 km/h; could be driven at 130 km/h,km/h,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,90 km/h (56 mph),
+RS-034-027,top_speed,could be driven at 130 km/h,km/h,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,they could be driven at 130 km/h (81 mph) without problem,
+RS-034-027,what_it_pulled,"express trains, including the Orient Express and Ostend-Vienna Express",,,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,"They also hauled the Orient-Express, the Ostend-Vienna Express",
+RS-034-027,retired,Austria 1932; Czechoslovakia 1938,,1938,https://en.wikipedia.org/wiki/KkStB_6,Wikipedia,"The BBÖ retired its last locomotive in 1932, the ČSD its last in 1938.",
+RS-034-028,name,kkStB 30 (Stadtbahn class 30),,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,speziell für den Wiener Stadtbahnbetrieb entwickelt,developed specially for the Vienna Stadtbahn service
+RS-034-028,kind,steam,,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,wurden nach dem 1. Weltkrieg diese Abschnitte mit Dampfbetrieb eingestellt,after the First World War these steam-worked sections were closed
+RS-034-028,country,Austria,,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,speziell für den Wiener Stadtbahnbetrieb entwickelt,developed specially for the Vienna Stadtbahn service
+RS-034-028,railroad,Wiener Stadtbahn; later Graz-Köflacher Bahn and others,,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"die ab 1898 den Dienst auf den Abschnitten Wiental-, Gürtel-, und Donaukanallinie versahen","which from 1898 worked the Wiental, Gürtel and Donaukanal sections"
+RS-034-028,maker,"Floridsdorf, StEG and Wiener Neustadt",,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"Wiener Lokomotivfabrik AG, Wien-Floridsdorf","Vienna Locomotive Works, Vienna-Floridsdorf"
+RS-034-028,designer,Karl Gölsdorf,,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,Konstrukteur der Maschine war einmal mehr der geniale Ing. Dr. Karl Gölsdorf.,The engine's designer was once again the brilliant Dr. Karl Gölsdorf.
+RS-034-028,first_built,1898 (first in service),,1898,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"die ab 1898 den Dienst auf den Abschnitten Wiental-, Gürtel-, und Donaukanallinie versahen","which from 1898 worked the Wiental, Gürtel and Donaukanal sections"
+RS-034-028,number_built,114 (class total),,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,Insgesamt wurden 114 Maschinen gebaut,In all 114 engines were built
+RS-034-028,wheel_arrangement,1C1 (2-6-2T),,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,Baurart 1C1-n2vt,"Type 1C1, wet steam, two-cylinder compound, tank"
+RS-034-028,track_gauge,1435 mm,mm,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,Spurweite 1435 mm,Track gauge 1435 mm
+RS-034-028,length,11.334 m over buffers,m,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"Länge über Puffer 11,334 m",Length over buffers 11.334 m
+RS-034-028,weight,69.5 t in service,t,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"Dienstgewicht 69,5 t",Service weight 69.5 t
+RS-034-028,power,709 PSi (indicated),PSi,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,Leistung 709 Psi,Power 709 indicated metric horsepower
+RS-034-028,top_speed,service maximum: 60 km/h,km/h,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,Höchstgeschwindigkeit 60 km/h,Maximum speed 60 km/h
+RS-034-028,fuel_or_current,coal,,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"Kohlevorrat 3,0 t",Coal supply 3.0 t
+RS-034-028,capacity,coal 3.0 t; water 8.5 m³,t,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"Kohlevorrat 3,0 t",Coal supply 3.0 t
+RS-034-028,capacity,water 8.5 m³,m³,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,"Wasservorat 8,5 m³",Water supply 8.5 m³
+RS-034-028,what_it_pulled,Vienna Stadtbahn passenger trains,,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,speziell für den Wiener Stadtbahnbetrieb entwickelt,developed specially for the Vienna Stadtbahn service
+RS-034-028,survivors_today,"30.33, working museum engine at Strasshof (checked 2026-12-24)",,,https://www.gkb.at/images/plakate_pdf/dampflok-30hoch.pdf,railway company,Dort steht sie als betriebsfähige Museumslokomotive zur Verfügung,There it is available as a working museum locomotive
+RS-034-029,name,kkStB 310,,,https://sammlung.verkehrshaus.ch/en/collection/item/114231,museum,"Dampflok Reihe 310, 1C2, Nr. 23, der kaiserlich-königlichen österreichischen Staatsbahnen KKStB, Spur 0","Steam locomotive class 310, 1C2, No. 23, of the Imperial-Royal Austrian State Railways, 0 gauge [model]"
+RS-034-029,kind,steam,,,https://sammlung.verkehrshaus.ch/en/collection/item/114231,museum,"Dampflok Reihe 310, 1C2, Nr. 23, der kaiserlich-königlichen österreichischen Staatsbahnen KKStB, Spur 0","Steam locomotive class 310, 1C2, No. 23, of the Imperial-Royal Austrian State Railways, 0 gauge [model]"
+RS-034-029,country,Austria,,,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,The famous Austrian locomotive engineer Karl Gölsdorf developed this showpiece for the Austrian railways,
+RS-034-029,railroad,Imperial-Royal Austrian State Railways (kkStB),,,https://sammlung.verkehrshaus.ch/en/collection/item/114231,museum,Vier-Zylinder-Verbundlokomotive der Kaiserlich-Königlichen Staatsbahn (KKStB),Four-cylinder compound locomotive of the Imperial-Royal State Railway (KKStB)
+RS-034-029,designer,Karl Gölsdorf,,,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,The famous Austrian locomotive engineer Karl Gölsdorf developed this showpiece for the Austrian railways,
+RS-034-029,first_built,1911,,1911,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,Ninety-eight locomotives were built between 1911 and 1918,
+RS-034-029,last_built,1916 (Queensland Museum) or 1918 (Minimundus),,1916,https://collections.qm.qld.gov.au/objects/264750/model-kkstb-310-class-steam-locomotive,museum,The 310s were built by numerous builders between 1911-1916 with 90 being built in total.,
+RS-034-029,last_built,1918,,1918,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,Ninety-eight locomotives were built between 1911 and 1918,
+RS-034-029,number_built,"90 (Queensland Museum) or 98 (Minimundus), class total",,,https://collections.qm.qld.gov.au/objects/264750/model-kkstb-310-class-steam-locomotive,museum,The 310s were built by numerous builders between 1911-1916 with 90 being built in total.,
+RS-034-029,number_built,98,,,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,Ninety-eight locomotives were built between 1911 and 1918,
+RS-034-029,wheel_arrangement,1C2 (2-6-4),,,https://sammlung.verkehrshaus.ch/en/collection/item/114231,museum,"Dampflok Reihe 310, 1C2, Nr. 23, der kaiserlich-königlichen österreichischen Staatsbahnen KKStB, Spur 0","Steam locomotive class 310, 1C2, No. 23, of the Imperial-Royal Austrian State Railways, 0 gauge [model]"
+RS-034-029,weight,86 t,t,,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,The express train locomotive weighed 86 tonnes and reached a speed of 100 km/h.,
+RS-034-029,top_speed,service: 100 km/h,km/h,,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,The express train locomotive weighed 86 tonnes and reached a speed of 100 km/h.,
+RS-034-029,top_speed,service: 100 to 110 km/h with 406-ton trains,km/h,,https://en.wikipedia.org/wiki/G%C3%B6lsdorf_Adriatics,Wikipedia,They were capable of hauling 406-ton trains at speeds of 100 to 110 km/h in regular service.,
+RS-034-029,what_it_pulled,express trains and imperial court trains,,,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,The imperial court trains were often coupled up behind it.,
+RS-034-029,what_it_pulled,406-ton trains,,,https://en.wikipedia.org/wiki/G%C3%B6lsdorf_Adriatics,Wikipedia,They were capable of hauling 406-ton trains at speeds of 100 to 110 km/h in regular service.,
+RS-034-029,survivors_today,"310.23, Austrian Railway Museum (checked 2026-12-24)",,,https://collections.qm.qld.gov.au/objects/264750/model-kkstb-310-class-steam-locomotive,museum,preserved at the Austrian Railway Museum in Vienna.,
+RS-034-029,survivors_today,"one, used for special trips (checked 2026-12-24)",,,https://www.minimundus.at/en/objekt/steam-locomotive-310-series/,railway company,only one of which is still in existence today and used for special trips.,
+RS-034-030,name,BBÖ 214,,,https://wien.orf.at/stories/3065444/,magazine,"Von den dreizehn Lokomotiven, die zwischen 1932 und 1936 als Reihe 214 in der Lokomotivfabrik Floridsdorf entstanden",Of the thirteen locomotives built between 1932 and 1936 as class 214 at the Floridsdorf locomotive works
+RS-034-030,kind,steam,,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,The 12.10 was the only one that remained for posterity.,
+RS-034-030,country,Austria,,,https://www.technischesmuseum.at/the_giant_returns,museum,"It is the largest, heaviest, fastest and most powerful locomotive ever built in the Republic of Austria.",
+RS-034-030,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,BBÖ: 214.01 – 214.13; DRB: 12 001 – 12 013; ÖBB: 12.01 – 12.13;,
+RS-034-030,maker,"Lokomotivfabrik Floridsdorf, Vienna",,,https://wien.orf.at/stories/3065444/,magazine,1936 wurde sie in der Lokomotivfabrik Wien-Floridsdorf gebaut,In 1936 it was built at the Vienna-Floridsdorf locomotive works
+RS-034-030,first_built,1932 (ORF); Wikipedia gives 1928 to 1936,,1932,https://wien.orf.at/stories/3065444/,magazine,"Von den dreizehn Lokomotiven, die zwischen 1932 und 1936 als Reihe 214 in der Lokomotivfabrik Floridsdorf entstanden",Of the thirteen locomotives built between 1932 and 1936 as class 214 at the Floridsdorf locomotive works
+RS-034-030,first_built,1928,,1928,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,1928–1936,
+RS-034-030,last_built,1936,,1936,https://wien.orf.at/stories/3065444/,magazine,1936 wurde sie in der Lokomotivfabrik Wien-Floridsdorf gebaut,In 1936 it was built at the Vienna-Floridsdorf locomotive works
+RS-034-030,number_built,13 (Austrian class),,,https://wien.orf.at/stories/3065444/,magazine,"Von den dreizehn Lokomotiven, die zwischen 1932 und 1936 als Reihe 214 in der Lokomotivfabrik Floridsdorf entstanden",Of the thirteen locomotives built between 1932 and 1936 as class 214 at the Floridsdorf locomotive works
+RS-034-030,wheel_arrangement,2-8-4,,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,2-8-4,
+RS-034-030,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-034-030,length,22.6 m with tender,m,,https://wien.orf.at/stories/3065444/,magazine,"Lok und Tender sind insgesamt 22,6 Meter lang und 138 Tonnen schwer.",Engine and tender together are 22.6 metres long and weigh 138 tonnes.
+RS-034-030,length,"22,580 mm over beams",mm,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,"22,580 mm (74 ft 1 in)",
+RS-034-030,weight,engine 118 or 123.5 t in service; 12.10 as displayed 138 t with tender,t,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,118 or 123.5 t (116.1 or 121.5 long tons; 130.1 or 136.1 short tons),
+RS-034-030,weight,12.10 with tender 138 t (as displayed),t,,https://www.technischesmuseum.at/the_giant_returns,museum,The combined weight of 138 tonnes of the locomotive and its tender,
+RS-034-030,weight,12.10 engine without tender 114 t,t,,https://wien.orf.at/stories/3065444/,magazine,Die Lok selbst bringt ohne den Tender 114 Tonnen auf die Waage.,The engine itself without the tender weighs 114 tonnes.
+RS-034-030,power,"2,700 PS (ORF); 2,940 PS indicated (Wikipedia)",PS,,https://wien.orf.at/stories/3065444/,magazine,Mit ihren 2.700 PS brachte sie es auf eine Maximalgeschwindigkeit von 154 km/h.,"With its 2,700 hp it reached a maximum speed of 154 km/h."
+RS-034-030,power,"2,940 PS indicated",PS,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,"2,940 PS (2,160 kW; 2,900 hp)",
+RS-034-030,pulling_force,200 kN starting,kN,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,"200 kN (45,000 lbf)",
+RS-034-030,top_speed,service maximum: 110 or 120 km/h; record: 154 km/h (ORF) or 155 km/h (Wikipedia) on a test run,km/h,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,110 or 120 km/h (68 or 75 mph),
+RS-034-030,top_speed,record: 154 km/h on a test run,km/h,,https://wien.orf.at/stories/3065444/,magazine,Während einer Probefahrt konnte sie 154 km/h erreichen.,During a test run it was able to reach 154 km/h.
+RS-034-030,top_speed,record: 155 km/h on a test run,km/h,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,"During test runs, a locomotive reached a speed of 155 km/h.",
+RS-034-030,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,8.0 t (7.9 long tons; 8.8 short tons) of coal,
+RS-034-030,capacity,"coal 8.0 t; water 29.5 m³ (6,500 imp gal)",t,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,8.0 t (7.9 long tons; 8.8 short tons) of coal,
+RS-034-030,capacity,"water 6,500 imp gal (29.5 m³)",imp gal,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,"(6,500 imp gal; 7,800 US gal)",
+RS-034-030,what_it_pulled,express trains on the Western Railway (Westbahn),,,https://wien.orf.at/stories/3065444/,magazine,"Die Zwölfer wurde für die Westbahn gebaut, um die Fahrzeiten zu verringern",The Twelve was built for the Western Railway to cut journey times
+RS-034-030,what_it_pulled,express trains,,,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,The new locomotives were used in the express train service between,
+RS-034-030,retired,1961 to 1962,,1962,https://en.wikipedia.org/wiki/BB%C3%96_214,Wikipedia,the locomotives were scrapped in 1961 and 1962,
+RS-034-030,survivors_today,"12.10 only, Technisches Museum Wien (checked 2026-12-24)",,,https://wien.orf.at/stories/3065444/,magazine,ist nur die Nummer 10 erhalten geblieben.,only number 10 has survived.
+RS-034-030,survivors_today,on display since September 2020 (checked 2026-12-24),,,https://www.technischesmuseum.at/the_giant_returns,museum,has been on display in the museum's west hall since September 2020.,
+RS-034-031,name,BBÖ 729,,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,BBÖ: 729.01 – 729.16; DRB: 78 601 – 78 626; ÖBB: 78.601 – 78.626,
+RS-034-031,kind,steam,,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,6.0 t (5.91 long tons; 6.61 short tons) of coal,
+RS-034-031,country,Austria,,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,"with a smaller Austria, the BBÖ wanted to use tank locomotives",
+RS-034-031,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,"with a smaller Austria, the BBÖ wanted to use tank locomotives",
+RS-034-031,maker,Lokomotivfabrik Floridsdorf,,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,Lokomotivfabrik Floridsdorf,
+RS-034-031,designer,BBÖ together with Lokomotivfabrik Floridsdorf,,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,"together with the Lokomotivfabrik Floridsdorf, designed",
+RS-034-031,first_built,1931,,1931,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,Six were delivered in 1931 and four more in 1932.,
+RS-034-031,last_built,1938,,1938,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,1931–1938,
+RS-034-031,number_built,26 (class total),,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,26,
+RS-034-031,wheel_arrangement,4-6-4T,,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,4-6-4T,
+RS-034-031,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-034-031,length,"14,990 mm over beams",mm,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,"14,990 mm (49 ft 2+1⁄4 in)",
+RS-034-031,weight,108.4 or 113.1 t in service,t,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,108.4 or 113.1 t (106.7 or 111.3 long tons; 119.5 or 124.7 short tons),
+RS-034-031,power,"1,800 PS (indicated)",PS,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,"1,800 PS (1,320 kW; 1,780 hp)",
+RS-034-031,top_speed,service maximum: 95 or 105 km/h,km/h,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,95 or 105 km/h (59 or 65 mph),
+RS-034-031,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,6.0 t (5.91 long tons; 6.61 short tons) of coal,
+RS-034-031,capacity,"coal 6.0 t; water 3,700 imp gal (16.8 m³)",t,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,6.0 t (5.91 long tons; 6.61 short tons) of coal,
+RS-034-031,capacity,"water 3,700 imp gal (16.8 m³)",imp gal,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,"(3,700 imp gal; 4,400 US gal)",
+RS-034-031,what_it_pulled,"light express trains, among other work",,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,they also hauled light express trains on the 300 km long,
+RS-034-031,retired,1973,,1973,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,they were in use until 1973,
+RS-034-031,survivors_today,"78.606, Austrian Railway Museum (partly dismantled); 78.618, ÖGEG (checked 2026-12-24)",,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,The 78.606 is owned by the Austrian Railway Museum,
+RS-034-031,survivors_today,"78.618, ÖGEG (checked 2026-12-24)",,,https://en.wikipedia.org/wiki/BB%C3%96_729,Wikipedia,ÖGEG 78.618 in Mikulov station,
+RS-034-032,name,BBÖ Uh,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,"BBÖ Uh.1–6, 101–102",
+RS-034-032,kind,steam,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Zwischen 1928 und 1930 wurden sechs Lokomotiven von Krauss in Linz gebaut,Between 1928 and 1930 six locomotives were built by Krauss in Linz
+RS-034-032,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Auf der Pinzgaubahn ersetzten sie die Reihe Z,On the Pinzgau railway they replaced class Z
+RS-034-032,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,"BBÖ Uh.1–6, 101–102",
+RS-034-032,maker,"Krauss, Linz (6); Lokomotivfabrik Floridsdorf (2)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Zwischen 1928 und 1930 wurden sechs Lokomotiven von Krauss in Linz gebaut,Between 1928 and 1930 six locomotives were built by Krauss in Linz
+RS-034-032,maker,Floridsdorf: 2,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,1931 beschaffte man bei der Lokomotivfabrik Floridsdorf noch zwei weitere Maschinen,In 1931 two more engines were obtained from the Floridsdorf works
+RS-034-032,first_built,1928,,1928,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Zwischen 1928 und 1930 wurden sechs Lokomotiven von Krauss in Linz gebaut,Between 1928 and 1930 six locomotives were built by Krauss in Linz
+RS-034-032,last_built,1931,,1931,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,1931 beschaffte man bei der Lokomotivfabrik Floridsdorf noch zwei weitere Maschinen,In 1931 two more engines were obtained from the Floridsdorf works
+RS-034-032,number_built,"8 (BBÖ), plus 1 for the Zillertalbahn",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,BBÖ: 8,
+RS-034-032,number_built,"1 for the Zillertalbahn, 1930",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Auch die Zillertalbahn beschaffte 1930 eine Lokomotive der Reihe Uh,The Zillertalbahn too obtained one class Uh locomotive in 1930
+RS-034-032,wheel_arrangement,C1' (0-6-2T),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,C1’ h2t,
+RS-034-032,track_gauge,760 mm,mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,760 mm,
+RS-034-032,length,"8.020 mm (8,020 mm) over couplers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,8.020 mm,"8,020 mm"
+RS-034-032,weight,28.1 t in service; 21.7 t empty,t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,"28,1 t",28.1 t
+RS-034-032,weight,21.7 t empty,t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,"21,7 t",21.7 t
+RS-034-032,power,about 320 to 340 PSi (indicated),PSi,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,ca. 320–340 PSi,about 320 to 340 indicated metric horsepower
+RS-034-032,pulling_force,60 kN starting,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,60 kN,
+RS-034-032,top_speed,service maximum: 40 km/h,km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,40 km/h,
+RS-034-032,capacity,water 3.0 m³; fuel 1.65 m³ (about 1.3 t),m³,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,"3,0 m³",3.0 m³
+RS-034-032,capacity,fuel 1.65 m³ (about 1.3 t),m³,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,"1,65 m³ (ca. 1,3 t)",1.65 m³ (about 1.3 t)
+RS-034-032,what_it_pulled,trains on 760 mm gauge lines such as the Pinzgaubahn,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Auf der Pinzgaubahn ersetzten sie die Reihe Z,On the Pinzgau railway they replaced class Z
+RS-034-032,retired,1973 (formally); three withdrawn in 1960,,1973,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Formell ausgemustert wurden die 498er aber erst 1973,The 498s were not formally withdrawn until 1973
+RS-034-032,retired,"498.01, 02 and 05 in 1960",,1960,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,"1960 wurden die Lokomotiven 498.01, 02 und 05 ausgemustert","In 1960 locomotives 498.01, 02 and 05 were withdrawn"
+RS-034-032,survivors_today,498.08 (Uh.102) in use on the Bregenzerwaldbahn; others preserved (checked 2026-12-24),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,Die als letzte gebaute 498.08 (Uh.102) steht bei der Bregenzerwaldbahn im Einsatz,"498.08 (Uh.102), the last built, is in use on the Bregenzerwaldbahn"
+RS-034-032,survivors_today,others set up as monuments (checked 2026-12-24),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_Uh,other site,wurden nach ihrer Ausmusterung als Denkmäler aufgestellt,were set up as monuments after withdrawal
