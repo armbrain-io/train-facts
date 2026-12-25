@@ -2,7 +2,7 @@
 ## Checking (2026-12-25 05:06 CST)
 
 - Other helpers reopened the sources and pictures. Changes are in batch-55-check.csv. No record was removed.
-- Twenty-six records or more have no usable picture (Commons only was searched).
+- 27 records have no usable picture (Commons only was searched).
 - RS-055-011: the Canberra society page showed a browser check, so its facts were removed or re-sourced from Transport Heritage NSW.
 
 ## Calls and gaps by record
