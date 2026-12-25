@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",170
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",190
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -169,3 +169,23 @@ batch,country_or_region,from_year,to_year,scope,run_order
 168,Egypt and Sudan,1854,2000,thin decades,167
 169,Japan and India,1854,2026,thin decades,168
 170,Rechecks,1830,2026,"recheck of older records, batches 011 onward",169
+171,German country reports,1960,1995,"unused leads: Egypt, Sudan, Chile and other country reports with rail traffic, pay and prices",170
+172,New Zealand,1896,1915,"railway pay by job from the 1896, 1907 and 1912 Acts",171
+173,Morocco and Tunisia,1959,1996,unused World Bank railway reports,172
+174,Norway,1959,1976,"more railway jobs from 1959, 1969 and 1976 state pay books",173
+175,Belgium,1846,1895,"state railway reports for 1849, 1850 and 1892",174
+176,Argentina,1885,1972,unused World Bank tables and the rest of the 1892 River Plate handbook,175
+177,Brazil,1908,1912,cargo and Rio prices from the statistical yearbook,176
+178,Canada,1919,1995,express statistics and Rail in Canada yearly books,177
+179,Soviet Union,1913,1958,transport chapter of the 1958 yearbook,178
+180,India,2015,2026,"earnings and traffic by class and cargo, actual columns only",179
+181,South Korea,1964,1987,unused World Bank railway reports,180
+182,West Germany,1955,1968,pay by job and Bundesbahn costs from parliament papers,181
+183,Spain,1954,1963,railway and trade pay from the statistics yearbooks,182
+184,Mexico,1890,1970,"tariffs, wholesale prices and pay leads",183
+185,South Africa,1970,1985,railway debates,184
+186,United States and Britain,1855,1886,rest of the 1860 Massachusetts returns and British engine costs,185
+187,Ireland,1920,1945,railway company accounts papers,186
+188,Netherlands and Belgium,1870,1912,guidebook fares and prices,187
+189,Tasmania and New South Wales,1884,1896,more parliament paper pages,188
+190,China,1895,1912,unused travel and engineering books,189
