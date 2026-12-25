@@ -1,0 +1,139 @@
+
+## Checking (2026-12-24 22:41 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-42-check.csv. No record was removed.
+- RS-042-016 was not used.
+- Photos from the Utrecht Archive are marked DO NOT USE until its terms can be confirmed.
+
+## Calls and gaps by record
+
+- RS-042-001: Sources disagree on top speed (45 or 30 km/h), engine weight, and number built: museum series size 4, Wikipedia infobox 2 but text names 4.
+- RS-042-001: Wikipedia dates the replica both 1938 and 1939; museum says 1938.
+- RS-042-001: Museum page headline measurements may be those of the replica; the page does not say.
+- RS-042-001: searched, none found: cab, drawing, side view
+- RS-042-002: Wikipedia only; no museum page for the class opened.
+- RS-042-002: The infobox's separate '1871' probably refers to a small sub-batch; left out of the row.
+- RS-042-002: searched, none found: cab, drawing
+- RS-042-002 (pictures): Commons credits only the archive collection number, no photographer, so the CC0 tag does not show who held the rights. The archive site showed a bot check, left alone.
+- RS-042-002 (pictures): Files that name Nederlandse Spoorwegen as maker were put on Commons by a volunteer upload account, and the archive page could not be opened to confirm the terms, so they are marked DO NOT USE.
+- RS-042-003: Weight is printed as 63.900 with no unit; probably kg, not converted.
+- RS-042-003: Museum weight does not say whether the tender is included, or empty or loaded.
+- RS-042-003: Wheel arrangement left empty: only hobby pages gave it.
+- RS-042-003: searched, none found: cab, drawing, side view
+- RS-042-004: Number built differs by what is counted: 179 series size, 176 ordered by the SS (museum), 175 in one Wikipedia sentence.
+- RS-042-004: Museum weight (75,000 kg) is higher than engine plus tender on Wikipedia (64 t); both kept.
+- RS-042-004: Museum weight does not say whether the tender is included, or empty or loaded.
+- RS-042-004: searched, none found: cab, drawing
+- RS-042-005: The NVBS drawing list prints 'Merryweather?' with a question mark; the museum gives the maker without doubt.
+- RS-042-005: The news report's 15 km/h and '500 of this model' describe early Dutch steam trams in general, so they are not in the row.
+- RS-042-005: Museum says donated in 1966, the news report around 1930; left out.
+- RS-042-005: searched, none found: all views
+- RS-042-005 (pictures): No picture of RSTM Nos. 1-5 found on Commons.
+- RS-042-006: Wikipedia gives two withdrawal spans (1935-1938 except 1604, and 1936-1949); the general one is used.
+- RS-042-006: Museum text says 50 more nearly identical engines were ordered after the first series; 9 + 50 matches 59.
+- RS-042-006: searched, none found: cab, drawing, front
+- RS-042-007: Museum page calls the engine a gift; Wikipedia says it was sold for a symbolic amount. Not in the row.
+- RS-042-007: searched, none found: cab, drawing, front
+- RS-042-008: Wikipedia only; no better public page found within the fetch budget.
+- RS-042-008: The 1925 rebuild is in the article text: 'In 1925, these locomotives were rebuilt with a boiler that was practically the same as that of the series'.
+- RS-042-008: searched, none found: cab, drawing
+- RS-042-008 (pictures): Commons credits only the archive collection number, no photographer, so the CC0 tag does not show who held the rights. The archive site showed a bot check, left alone.
+- RS-042-008 (pictures): Files that name Nederlandse Spoorwegen as maker were put on Commons by a volunteer upload account, and the archive page could not be opened to confirm the terms, so they are marked DO NOT USE.
+- RS-042-009: Museum gives the end of class service as 1957, Wikipedia the withdrawal as 1958.
+- RS-042-009: Length differs by sub-series; the museum figure for No. 3737 (18.48 m) matches 3721-3784 on Wikipedia (18,480 mm).
+- RS-042-009: searched, none found: cab, drawing, side view
+- RS-042-010: The museum's Jumbo family page also says only 26 of 40 ordered engines were delivered (https://www.spoorwegmuseum.nl/?p=30150).
+- RS-042-010: searched, none found: cab, drawing, front, picture with clear rights
+- RS-042-010 (pictures): Commons credits only the archive collection number, no photographer, so the CC0 tag does not show who held the rights. The archive site showed a bot check, left alone.
+- RS-042-010 (pictures): Files that name Nederlandse Spoorwegen as maker were put on Commons by a volunteer upload account, and the archive page could not be opened to confirm the terms, so they are marked DO NOT USE.
+- RS-042-011: Driving wheels are 2,100 mm in diameter: 'The locomotive’s enormous wheels, which were 2,100 mm in diameter'. No row field for this.
+- RS-042-011: Wheel arrangement left empty: no allowed page opened gives it.
+- RS-042-011: Museum weight does not say whether the tender is included, or empty or loaded.
+- RS-042-011: searched, none found: cab, drawing, front
+- RS-042-012: Wikipedia prints power as '1,600 kgf', which is not a unit of power, so power is left empty.
+- RS-042-012: Museum on the design: 'They were an enlarged version of the Jumbo, and therefore even more powerful.'
+- RS-042-012: Some engines later had WD tenders (56 t, 23 m3 water, 9 t fuel per Wikipedia).
+- RS-042-012: searched, none found: cab, drawing, side view, picture with clear rights
+- RS-042-012 (pictures): Files that name Nederlandse Spoorwegen as maker were put on Commons by a volunteer upload account, and the archive page could not be opened to confirm the terms, so they are marked DO NOT USE.
+- RS-042-013: The museum's English page says 'the heaviest tender locomotive in Europe'; the Dutch 'tenderlocomotief' means tank engine, so this looks like a translation slip. The claim is not in the row.
+- RS-042-013: Not tagged tank, and the wheel arrangement is left empty, because no allowed page opened gives either.
+- RS-042-013: No. 6317 itself is dated 1931.
+- RS-042-013: Weight is printed as 127.000 with no unit; probably kg.
+- RS-042-013: searched, none found: cab, drawing, front, picture with clear rights
+- RS-042-013 (pictures): Commons credits only the archive collection number, no photographer, so the CC0 tag does not show who held the rights. The archive site showed a bot check, left alone.
+- RS-042-013 (pictures): Files that name Nederlandse Spoorwegen as maker were put on Commons by a volunteer upload account, and the archive page could not be opened to confirm the terms, so they are marked DO NOT USE.
+- RS-042-014: Wikipedia only.
+- RS-042-014: searched, none found: cab, drawing, front, side view, picture with clear rights
+- RS-042-014 (pictures): Files that name Nederlandse Spoorwegen as maker were put on Commons by a volunteer upload account, and the archive page could not be opened to confirm the terms, so they are marked DO NOT USE.
+- RS-042-015: Wikipedia only.
+- RS-042-015: searched, none found: cab, drawing, picture with clear rights
+- RS-042-015 (pictures): Files that name Nederlandse Spoorwegen as maker were put on Commons by a volunteer upload account, and the archive page could not be opened to confirm the terms, so they are marked DO NOT USE.
+- RS-042-016: dropped. No sixteenth type could be supported. Leads: RTM tram engines 50, 54, 56, 57 and the Werkspoor 'Backertje' No. 37 type (https://rtm-ouddorp.nl/tractievoertuigen/ gives makers, years and 1067 mm gauge, but not which engines form one class, nor any dimensions); LTM 53 (Krupp 1924, https://en.wikipedia.org/wiki/LTM_53, almost no data); narrow-gauge brickworks engines of Stoomtrein Katwijk Leiden (stoomtreinkatwijkleiden.nl item pages could not be fetched: robots.txt unreachable, tried again once, then left).
+- RS-042-017: Three sources give three gauges (1,145, 1,150 and 1,151 mm); all kept.
+- RS-042-017: Service end differs: series out of service 1880-1890, but the same Wikipedia page also says the engine ran until 1896.
+- RS-042-017: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-017: searched, none found: cab, drawing, side view
+- RS-042-017 (pictures): P02 carries the printed mark 2018 D. J. Maciulaitis but Commons credits nzsteam, so the rights are not clear.
+- RS-042-018: Builder: CFV3V names a consortium of Belgian builders, Wikipedia names the Tubize works; both kept.
+- RS-042-018: CFV3V gives no maximum speed; only an average speed is stated.
+- RS-042-018: The CFV3V page heading '1002 ZOANS' is the source for this class.
+- RS-042-018: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-018: searched, none found: cab, drawing, side view
+- RS-042-019: The 1939 article (Le Rail, 15 May 1939, by R. Notesse) is an SNCB staff journal hosted on altaplana.be; the source type is the journal.
+- RS-042-019: The article writes the wheel arrangement by axle count as 2-4-2, which is 4-4-2 in Whyte notation.
+- RS-042-019: Power and maximum speed differ between 1939 and later sources; all kept. OKV puts the building in 1939, Wikipedia 1938-1939.
+- RS-042-019: searched, none found: cab, drawing, side view
+- RS-042-020: OKV calls it 'toen de krachtigste locomotief van Europa' (then the most powerful locomotive in Europe); quoted here only, not used as a row fact.
+- RS-042-020: The wheelbase (11,425 mm) is stated but no overall length, so length is left empty.
+- RS-042-020: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-020: searched, none found: drawing, side view
+- RS-042-021: Maker left empty: Wikipedia says the class was built by the SNCB's own Mechelen workshops, but the SNCB dates only from 1926, so this is doubtful for 1909-1914.
+- RS-042-021: SNCB museum catalogue No. 411 has a Type 36 item; the page could not be opened, so nothing is said about survivors.
+- RS-042-021: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-021: searched, none found: cab, drawing, front, picture with clear rights
+- RS-042-021 (pictures): CC0 tag, but the photographer is unknown.
+- RS-042-021 (pictures): Two pictures of a museum model were left out.
+- RS-042-022: The SNCB class list on Wikipedia gives 437 built; the class page and CFV3V both give 436.
+- RS-042-022: CFV3V says 59 engines disappeared in the First World War.
+- RS-042-022: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-022: searched, none found: cab, drawing, side view
+- RS-042-023: Filed under Belgium because the class was built new for the SNCB, although made in North America.
+- RS-042-023: The 1966 date is for all SNCB steam, not this class by name; the row says so.
+- RS-042-023: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-023: searched, none found: cab, drawing
+- RS-042-024: The SNCB class list on Wikipedia ends building in 1904, the class page in 1905; the class page is used.
+- RS-042-024: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-024: searched, none found: cab, drawing, side view
+- RS-042-025: SNCB class list on Wikipedia has a Type 44 with the same total (502, 1902-1909, withdrawn 1949); probably the later number, but no opened page says so, so it is not listed as another name.
+- RS-042-025: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-025: searched, none found: cab, drawing, front, picture with clear rights
+- RS-042-025 (pictures): Public-domain tag gives no death date or proof for Fernand Fleury; the source is a postcard sales site.
+- RS-042-026: The Tubize 2069 society says production stopped in 1950 after 3,300 steam locomotives; this reads as all Cockerill steam locomotives, so it is not used as a count of this type.
+- RS-042-026: The society says Cockerill made six sizes; types III and IV are treated as variants of one model line.
+- RS-042-026: The society says such an engine was up to pressure in only 1 hour.
+- RS-042-026: searched, none found: cab, drawing, side view
+- RS-042-027: The page says two sisters were to be converted to diesel as a trial in the 1970s.
+- RS-042-027: Tubize 2069 may be a standard maker's design; only the Hoboken order of three is counted.
+- RS-042-027: searched, none found: cab, drawing, front
+- RS-042-028: The page gives no maker, build year or dimensions for No. 808; left empty.
+- RS-042-028: Bodywork fact from the page: 'elles furent dotées d’un carénage complet' (they were given full casing).
+- RS-042-028: searched, none found: cab, drawing, side view
+- RS-042-029: The file dates No. 1066 to 1920 and mentions 85 engines ordered in August 1919, but not when the first Type 18 was built, so first_built is empty.
+- RS-042-029: The file names HL 814 and HL 979 as also in the Schepdaal collection but does not say they are Type 18.
+- RS-042-029: Wheel arrangement kept as 'three axles' because coupling is not stated.
+- RS-042-029: searched, none found: cab, drawing, front
+- RS-042-030: OKV names Liège as the place of building but no maker; maker left empty.
+- RS-042-030: Gauge is not stated on an opened page; left empty.
+- RS-042-030: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-030: searched, none found: cab, drawing, side view
+- RS-042-031: The SNCB class list on Wikipedia ends building in 1923, the class page in 1924; the class page is used.
+- RS-042-031: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-031: searched, none found: cab, drawing, front, picture with clear rights
+- RS-042-031 (pictures): The CC tag was put on an old postcard with no known author.
+- RS-042-031 (pictures): Commons also holds an 1896 engine called Type 7, which is another class and was left out.
+- RS-042-032: The page gives 9 m3 for the tender without saying water; kept as printed.
+- RS-042-032: The page's table names Cockerill, Tubize, Saint-Léonard, Couillet and others among the makers.
+- RS-042-032: Wikipedia is used where no better open page was found; the SNCB museum catalogue (nmbs-asp.adlibhosting.com) could not be fetched.
+- RS-042-032: searched, none found: cab, drawing, front, picture with clear rights
+- RS-042-032 (pictures): Public-domain tag names only a publisher and gives no photographer or clear date.
+- RS-042-032 (pictures): Pictures of a museum model and of a cut-open boiler were left out.

@@ -1354,35 +1354,67 @@ RS-042-029,SNCV/NMVB Type 18 steam tram locomotive,NMVB type 18; SNCV type 18; H
 RS-042-030,Belgian State Railways Type 18,SNCB Type 18; État belge type 18; McIntosh type 18; 18.051,42,steam,Belgium,Belgian State Railways (Chemins de fer de l'État belge),1900s,4-4-0,,express; passenger; preserved; numerous,2,no,no
 RS-042-031,Belgian State Railways Type 7 (1921),Type 8 bis; SNCB Type 7; NMBS Type 7; 7.039,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1920s,4-6-0,"1,435 mm",passenger; compound; preserved; standard-gauge,0,no,no
 RS-042-032,Belgian State Railways Type 25 (1884),État belge type 25; Belpaire type 25,42,steam,Belgium,Belgian State Railways,1880s,0-6-0,"1,435 mm",goods; standard-gauge; numerous,0,no,no
-RS-043-001,OKl27,OKl 27; PKP OKl27,43,steam,Poland,Polish State Railways (PKP),1920s,1'C1' (2-6-2T),,suburban; tank; passenger; numerous; preserved,0,no,no
-RS-043-002,Ty51,Ty 51,43,steam,Poland,Polish State Railways (PKP) and Polish industry,1950s,1'E (2-10-0),,goods; numerous; preserved,0,no,no
-RS-043-003,Ol49,Ol 49,43,steam,Poland,Polish State Railways (PKP),1950s,1'C1' (2-6-2),,passenger; numerous; preserved,0,no,no
-RS-043-004,Pu29,Pu 29,43,steam,Poland,Polish State Railways (PKP),,2'D1' (4-8-2),,express; passenger; preserved,0,no,no
-RS-043-005,TKt48,TKt 48,43,steam,Poland,Polish State Railways (PKP),1950s,1'D1' (2-8-2T),,tank; passenger; suburban; numerous; preserved,0,no,no
-RS-043-006,Pt47,Pt 47; nickname Petucha (Pt47-65),43,steam,Poland,Polish State Railways (PKP),1940s,1'D1' (2-8-2),,express; passenger; numerous; preserved,0,no,no
-RS-043-007,Pt31,Pt 31; DR class 19.1; ÖBB class 919,43,steam,Poland,Polish State Railways (PKP),1930s,1'D1' (2-8-2),"1,435 mm (4 ft 8½ in) standard gauge",express; passenger; standard-gauge; numerous; preserved,0,no,no
-RS-043-008,Pm36,Pm 36; Piękna Helena / Beautiful Helena (Pm36-2); DR 18 601 and 18 602,43,steam,Poland,Polish State Railways (PKP),1930s,2'C1' (4-6-2),,express; passenger; preserved,0,no,no
-RS-043-009,Ok22,Ok 22; DR class 38.45-46,43,steam,Poland,Polish State Railways (PKP),1920s,2'C (4-6-0),"1,435 mm (4 ft 8½ in) standard gauge",passenger; standard-gauge; numerous; preserved,0,no,no
-RS-043-010,Ty45,Ty 45,43,steam,Poland,Polish State Railways (PKP) and Polish industrial railways,1940s,1'E (2-10-0),,goods; numerous; preserved,0,no,no
-RS-043-011,Px48,Px 48,43,steam,Poland,Polish State Railways (PKP) narrow-gauge lines,,,750 mm (most of them),narrow-gauge; preserved,0,no,no
-RS-043-012,"TKh49 (T3A, Ferrum)",T3A; Ferrum 47; Ferrum 724; TKh; China Railways XK13,43,steam,Poland,"Polish industry (mines, ironworks, chemical works)",1940s,0-6-0T,"1,435 mm (4 ft 8½ in)",industrial; tank; standard-gauge; numerous; preserved,0,no,no
-RS-043-013,MÁV Class 424,Bivaly; Buffalo; Nurmi; 424-es,43,steam,Hungary,MÁV (Hungarian State Railways),1920s,4-8-0,,mixed-traffic; standard-gauge; preserved; numerous,0,no,no
-RS-043-014,MÁV Class 601,601 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1910s,,,goods; articulated; mountain; standard-gauge,0,no,no
+RS-043-001,OKl27,OKl 27; PKP OKl27,43,steam,Poland,Polish State Railways (PKP),1920s,1'C1' (2-6-2T),,suburban; tank; passenger; numerous; preserved,1,yes,no
+RS-043-002,Ty51,Ty 51,43,steam,Poland,Polish State Railways (PKP) and Polish industry,1950s,1'E (2-10-0),,goods; numerous; preserved,2,yes,no
+RS-043-003,Ol49,Ol 49,43,steam,Poland,Polish State Railways (PKP),1950s,1'C1' (2-6-2),,passenger; numerous; preserved,2,no,no
+RS-043-004,Pu29,Pu 29,43,steam,Poland,Polish State Railways (PKP),,2'D1' (4-8-2),,express; passenger; preserved,1,no,no
+RS-043-005,TKt48,TKt 48,43,steam,Poland,Polish State Railways (PKP),1950s,1'D1' (2-8-2T),,tank; passenger; suburban; numerous; preserved,1,yes,no
+RS-043-006,Pt47,Pt 47; nickname Petucha (Pt47-65),43,steam,Poland,Polish State Railways (PKP),1940s,1'D1' (2-8-2),,express; passenger; numerous; preserved,2,no,no
+RS-043-007,Pt31,Pt 31; DR class 19.1; ÖBB class 919,43,steam,Poland,Polish State Railways (PKP),1930s,1'D1' (2-8-2),"1,435 mm (4 ft 8½ in) standard gauge",express; passenger; standard-gauge; numerous; preserved,1,no,no
+RS-043-008,Pm36,Pm 36; Piękna Helena / Beautiful Helena (Pm36-2); DR 18 601 and 18 602,43,steam,Poland,Polish State Railways (PKP),1930s,2'C1' (4-6-2),,express; passenger; preserved,1,no,no
+RS-043-009,Ok22,Ok 22; DR class 38.45-46,43,steam,Poland,Polish State Railways (PKP),1920s,2'C (4-6-0),"1,435 mm (4 ft 8½ in) standard gauge",passenger; standard-gauge; numerous; preserved,1,no,no
+RS-043-010,Ty45,Ty 45,43,steam,Poland,Polish State Railways (PKP) and Polish industrial railways,1940s,1'E (2-10-0),,goods; numerous; preserved,1,yes,no
+RS-043-011,Px48,Px 48,43,steam,Poland,Polish State Railways (PKP) narrow-gauge lines,,,750 mm (most of them),narrow-gauge; preserved,2,no,no
+RS-043-012,"TKh49 (T3A, Ferrum)",T3A; Ferrum 47; Ferrum 724; TKh; China Railways XK13,43,steam,Poland,"Polish industry (mines, ironworks, chemical works)",1940s,0-6-0T,"1,435 mm (4 ft 8½ in)",industrial; tank; standard-gauge; numerous; preserved,2,yes,no
+RS-043-013,MÁV Class 424,Bivaly; Buffalo; Nurmi; 424-es,43,steam,Hungary,MÁV (Hungarian State Railways),1920s,4-8-0,,mixed-traffic; standard-gauge; preserved; numerous,2,yes,no
+RS-043-014,MÁV Class 601,601 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1910s,2-6-6-0,,goods; articulated; mountain; standard-gauge,0,no,no
 RS-043-015,MÁV Class 490 (MÁV Machine Factory type 70),490 sorozat; type 70; 70-es típus,43,steam,Hungary,MÁV local narrow gauge lines; forest and industrial railways,1900s,eight-wheeled tank locomotive,760 mm,narrow-gauge; tank; mixed-traffic; industrial; preserved; numerous,0,no,no
-RS-043-016,MÁV Class 242,242 sorozat; Coffin,43,steam,Hungary,MÁV (Hungarian State Railways),1930s,4-4-4T,"1,435 mm",express; tank; standard-gauge; preserved,0,no,no
-RS-043-017,MÁV Class 301,301 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1910s,,,express; preserved,0,no,no
-RS-043-018,MÁV Class 303,303 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1950s,,,express; preserved,0,no,no
-RS-043-019,ČKD C 760/90 D (Kolbenka),Kolbenka; C 760/90 d; C760-90 D,43,steam,Czechoslovakia,narrow-gauge forest railways in Slovakia,,,,narrow-gauge; industrial; preserved,0,no,no
-RS-043-020,MÁV Class 375,375 sorozat,43,steam,Hungary,"MÁV (Hungarian State Railways), local railways",1900s,,,preserved; numerous,0,no,no
-RS-043-021,ČSD Class 423.0,Velký bejček; 423.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,,,tank; preserved; numerous,0,no,no
-RS-043-022,ČSD Class 433.0,Skaličák; 433.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),,,,,0,no,no
-RS-043-023,ČSD Class 456.0,Krasin; 446.0 (first number); 456.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,1'D2' (2-8-4),,express; passenger,0,no,no
-RS-043-024,ČSD Class 464.0,Ušatá; Bulík; DR 68; 464.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1930s,,,express; tank; preserved,0,no,no
-RS-043-025,ČSD Class 464.2,Rosnička; 464.202,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,,,passenger; preserved,0,no,no
-RS-043-026,ČSD Class 475.1,Šlechtična; 475.1,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1940s,,,express; passenger; preserved; numerous,0,no,no
-RS-043-027,ČSD Class 477.0,"Papoušek; Papagáj; 476.1 (first series, earlier number); 477.0",43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,4-8-4T,"1,435 mm",passenger; tank; standard-gauge; preserved,0,no,no
-RS-043-028,ČSD Class 498.0,Albatros; 498.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1940s,4-8-2,"1,435 mm",express; standard-gauge; preserved,0,no,no
-RS-043-029,ČSD Class 498.1,Albatros; 498.1,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,4-8-2,"1,435 mm",express; standard-gauge; preserved,0,no,no
-RS-043-030,ČSD Class 387.0,Mikádo; Mikado; 387.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,4-6-2,"1,435 mm",express; standard-gauge; preserved,0,no,no
-RS-043-031,ČSD Class 534.0,Kremák; 534.0; 534.03,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,2-10-0,"1,435 mm",goods; standard-gauge; preserved,0,no,no
-RS-043-032,ČSD Class 556.0,Štokr; Bugatka; 556.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,2-10-0,"1,435 mm",goods; standard-gauge; preserved; numerous,0,no,no
+RS-043-016,MÁV Class 242,242 sorozat; Coffin,43,steam,Hungary,MÁV (Hungarian State Railways),1930s,4-4-4T,"1,435 mm",express; tank; standard-gauge; preserved,2,no,no
+RS-043-017,MÁV Class 301,301 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1910s,,,express; preserved,1,no,no
+RS-043-018,MÁV Class 303,303 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1950s,,,express; preserved,2,no,no
+RS-043-019,ČKD C 760/90 D (Kolbenka),Kolbenka; C 760/90 d; C760-90 D,43,steam,Czechoslovakia,narrow-gauge forest railways in Slovakia,,three-axle locomotive,,narrow-gauge; industrial; preserved,0,no,no
+RS-043-020,MÁV Class 375,375 sorozat,43,steam,Hungary,"MÁV (Hungarian State Railways), local railways",1900s,,,preserved; numerous,1,no,no
+RS-043-021,ČSD Class 423.0,Velký bejček; 423.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,1'D1' (2-8-2),,tank; preserved; numerous,1,no,no
+RS-043-022,ČSD Class 433.0,Skaličák; 433.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),,,,,1,no,no
+RS-043-023,ČSD Class 456.0,Krasin; 446.0 (first number); 456.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,1'D2' (2-8-4),,express; passenger; tank,0,no,no
+RS-043-024,ČSD Class 464.0,Ušatá; Bulík; DR 68; 464.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1930s,,,express; tank; preserved,2,yes,no
+RS-043-025,ČSD Class 464.2,Rosnička; 464.202,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,,,passenger; preserved,1,no,no
+RS-043-026,ČSD Class 475.1,Šlechtična; 475.1,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1940s,,,express; passenger; preserved; numerous,2,no,no
+RS-043-027,ČSD Class 477.0,"Papoušek; Papagáj; 476.1 (first series, earlier number); 477.0",43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,4-8-4T,"1,435 mm",passenger; tank; standard-gauge; preserved; suburban,2,yes,no
+RS-043-028,ČSD Class 498.0,Albatros; 498.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1940s,4-8-2,"1,435 mm",express; standard-gauge; preserved,1,no,no
+RS-043-029,ČSD Class 498.1,Albatros; 498.1,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,4-8-2,"1,435 mm",express; standard-gauge; preserved,2,no,no
+RS-043-030,ČSD Class 387.0,Mikádo; Mikado; 387.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,4-6-2,"1,435 mm",express; standard-gauge; preserved,1,no,no
+RS-043-031,ČSD Class 534.0,Kremák; 534.0; 534.03,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,2-10-0,"1,435 mm",goods; standard-gauge; preserved,1,no,no
+RS-043-032,ČSD Class 556.0,Štokr; Bugatka; 556.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,2-10-0,"1,435 mm",goods; standard-gauge; preserved; numerous,1,no,no
+RS-044-001,JNR Class C62,C62形; 国鉄C62形蒸気機関車; JNR C62,44,steam,Japan,Japanese National Railways (JNR) and its government predecessors,1940s,4-6-4 (Japanese notation 2C2),"1,067 mm (3 ft 6 in)",express; passenger; preserved,0,no,no
+RS-044-002,JNR Class D51,D51形; デゴイチ; Degoichi; 国鉄D51形蒸気機関車,44,steam,Japan,"Railway Ministry of Japan, predecessor of Japanese National Railways (JNR)",1930s,2-8-2,"1,067 mm (3 ft 6 in)",goods; numerous; preserved,0,no,no
+RS-044-003,JNR Class C57,C57形; 貴婦人; 国鉄C57形蒸気機関車,44,steam,Japan,Japanese National Railways (JNR) and its government predecessors,1930s,4-6-2,"1,067 mm (3 ft 6 in)",passenger; numerous; preserved,0,no,no
+RS-044-004,JGR Class 150 (Locomotive No. 1),Locomotive No. 1; 一号機関車; 1号機関車; 150形; Class A1; Class E,44,steam,Japan,Japanese Government Railways; later Shimabara Railway,1870s,2-4-0T,"1,067 mm",tank; one-off; preserved,0,no,no
+RS-044-005,JGR Class 1290 (Zenko),1290形; 善光号; Zenko; JNR No. 1292; ballast engine,44,steam,Japan,,1870s,0-6-0 (tank),"1,067 mm",tank; preserved,0,no,no
+RS-044-006,JGR Class 9850,9850形; No. 9856; Henschel Mallet,44,steam,Japan,,1910s,0-6-6-0 (Mallet),"1,067 mm",goods; articulated; preserved,0,no,no
+RS-044-007,JGR Class 230,230形; No. 233; 二三三号機関車,44,steam,Japan,"Railway Operation Bureau, Ministry of Communications (Japanese government railways)",1900s,2-4-2T (1B1),,tank; preserved,0,no,no
+RS-044-008,JGR Class 1800,1800形; No. 1801,44,steam,Japan,Japanese government railways (Kansetsu Tetsudo),1880s,0-6-0 (tank),"1,067 mm",tank; preserved,0,no,no
+RS-044-009,JGR Class 7100,7100形; Yoshitsune (義経); Benkei (弁慶); Shizuka (しづか); Horonai Railway engines,44,steam,Japan,"Horonai Railway (Hokkaido); later Hokkaido Colliery and Railway, then Japanese Government Railways",1880s,2-6-0,"1,067 mm",preserved,0,no,no
+RS-044-010,JGR Class 7150 (Taisho),7150形; Taisho-go (大勝号),44,steam,Japan,Hokkaido Colliery Railway (Hokkaido Tanko Tetsudo),1890s,2-6-0,"1,067 mm",one-off; preserved,0,no,no
+RS-044-011,JGR Class 160,160形; Meiji-mura No. 12; government railway No. 23; No. 165; Bisai Railway No. 12,44,steam,Japan,"Shimbashi-Yokohama line (government railway); No. 12 later Bisai Railway, then Nagoya Railroad",1870s,2-4-0 (tank),"1,067 mm",tank; passenger; preserved,0,no,no
+RS-044-012,JGR Class 3900,3900形; Abt rack locomotive; アプト式蒸気機関車,44,steam,Japan,"Japanese Government Railways, Usui Pass line",1890s,0-6-0T (two rack pinions),"1,067 mm",tank; rack,0,no,no
+RS-044-013,Tobu Railway Class B1,東武鉄道B1形; Tobu Railway Nos. 5 and 6,44,steam,Japan,Tobu Railway,1890s,4-4-0,,mixed-traffic; preserved,0,no,no
+RS-044-014,JGR Class 10 (Krauss),10形; Krauss LX type; Kyushu Railway Krauss tank; Boseki Railway No. 2; Kawagoe Railway No. 2,44,steam,Japan,"Kyushu Railway, Kawagoe Railway, Ryomo Railway and Kobu Railway",1880s,0-4-0 (tank),"1,067 mm",tank; mixed-traffic; preserved,0,no,no
+RS-044-015,JGR Class 860,860形; No. 221,44,steam,Japan,Japanese government railways; transferred to the Karafuto Agency Railway,1890s,2-4-2T,"1,067 mm",tank; compound; one-off,0,no,no
+RS-044-016,JNR Class 9600,9600形; Kyuroku (キューロク); Taiwan DT580; China KD5; China KD55,44,steam,Japan,"Japanese Government Railways, later Japanese National Railways",1910s,2-8-0,"1,067 mm (Japan)",goods; numerous; preserved,0,no,no
+RS-044-017,JNR Class 8620,8620形; ハチロク; Hachiroku,44,steam,Japan,Railway Agency of Japan (鉄道院),1910s,2-6-0 (Japanese notation 1C),,passenger; mixed-traffic; numerous; preserved,0,no,no
+RS-044-018,JNR Class C51,C51形; 18900形 (older class number); 18900形蒸気機関車,44,steam,Japan,"Railway Ministry of Japan, later JNR",1910s,4-6-2,"1,067 mm (3 ft 6 in)",express; passenger; numerous; preserved,0,no,no
+RS-044-019,JNR Class D50,D50形,44,steam,Japan,Japanese National Railways (JNR) and its government predecessors,1920s,2-8-2,"1,067 mm (3 ft 6 in)",goods; numerous; preserved,0,no,no
+RS-044-020,JNR Class C53,C53形,44,steam,Japan,Japanese National Railways (JNR) and its government predecessors,1920s,4-6-2,"1,067 mm (3 ft 6 in)",express; passenger; preserved,0,no,no
+RS-044-021,JNR Class C11,C11形,44,steam,Japan,"railway depots in Hokkaido, for example Kushiro (No. 171)",1930s,2-6-4 tank (Japanese notation 1C2),,tank; numerous; preserved,0,no,no
+RS-044-022,JNR Class C56,C56形; 国鉄C56形蒸気機関車,44,steam,Japan,,1930s,2-6-0 (Japanese notation 1C),,mixed-traffic; numerous; preserved,0,no,no
+RS-044-023,JNR Class C58,C58形; シゴハチ,44,steam,Japan,Japanese National Railways (JNR),1930s,2-6-2 (Japanese notation 1C1),,mixed-traffic; numerous; preserved,0,no,no
+RS-044-024,JNR Class D52,D52形; デゴニ; Degoni,44,steam,Japan,Japanese National Railways (JNR) and its government predecessors,1940s,2-8-2,,goods; numerous; preserved,0,no,no
+RS-044-025,JNR Class C59,C59形,44,steam,Japan,Japanese National Railways (JNR) and its government predecessors,1940s,,,express; passenger; numerous; preserved,0,no,no
+RS-044-026,JNR Class C61,C61形,44,steam,Japan,,1940s,"4-6-4 (Japanese notation 2C2, Hudson)",,passenger; preserved,0,no,no
+RS-044-027,JNR Class B20,B20形,44,steam,Japan,"Japanese Government Railways, later JNR",1940s,0-4-0T,,tank; shunting; preserved,0,no,no
+RS-044-028,JNR Class E10,E10形,44,steam,Japan,Japanese National Railways (JNR),1940s,2-10-4 tank (Japanese notation 1E2),,tank; mountain; preserved,0,no,no
+RS-044-029,JNR Class C12,C12形,44,steam,Japan,,1930s,,,tank; preserved,0,no,no
+RS-044-030,JNR Class C50,C50形,44,steam,Japan,,1920s,2-6-0 (Japanese notation 1C),,numerous,0,no,no
+RS-044-031,"Amemiya forest railway locomotive (No. 21, ex No. 19)",雨宮21号; 雨宮19号 (its first number); Amemiya No. 21; ムリイ森林鉄道 機関車,44,steam,Japan,"Government forest railway at Maruseppu, Hokkaido",1920s,,762 mm,tank; industrial; narrow-gauge; preserved,0,no,no
+RS-044-032,Imperial Japanese Army railway regiment Class K2,K2形; 旧日本陸軍K2形蒸気機関車; 鉄道連隊K2形,44,steam,Japan,"Imperial Japanese Army, 2nd Railway Regiment",,,,tank; preserved,0,no,no

@@ -1,0 +1,118 @@
+id,field,old value,new value,reason
+RS-043-001,railroad.exact_quote,"designed for use in suburban traffic: Warsaw, Gdańsk and Katowice",the Polish State Railways used 95 locomotives of this type,old quote did not name the railway
+RS-043-004,railroad.exact_quote,On commission of the Ministry of Communication under professor Antoni Xsiężopolskiego,in the fleet of Polish State Railways appeared only one unit from this series,old quote did not name the railway
+RS-043-004,replaced_by.exact_quote,The further production of Pu29 locomotives was abandoned in favor of more universal Pt31 locomotive.,The further production of Pu29 locomotives was abandoned in favor of more universal Pt31 locomotive,printed sentence goes on after a comma; full stop removed
+RS-043-004,why_replaced.exact_quote,The further production of Pu29 locomotives was abandoned in favor of more universal Pt31 locomotive.,The further production of Pu29 locomotives was abandoned in favor of more universal Pt31 locomotive,printed sentence goes on after a comma; full stop removed
+RS-043-007,railroad.exact_quote,the largest and most successful series of Polish express steam engines,steam locomotive of Polskie Koleje Państwowe,old quote did not name the railway
+RS-043-007,railroad.source_link,https://visitmalopolska.pl/-/kolekcja-zabytkowych-parowozow-,https://en.wikipedia.org/wiki/PKP_class_Pt31,page of the new quote
+RS-043-009,country.exact_quote,It was the first locomotive designed in Poland after World War I.,It was the first locomotive designed in Poland after World War I,printed sentence goes on after a comma; full stop removed
+RS-043-010,railroad.exact_quote,"Ty45-1 bis 428, Industriebahnen",Bis Ende der 1980er Jahre waren sie bei der Staatsbahn im Einsatz,old quote did not name the state railway
+RS-043-005,source_link (16 facts),https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-tkt48-36/,the /en/ copy served lacks the history text; this page has every quote
+RS-043-005,top_speed,80 km/h (maximum speed as listed by the museum; both directions),80 km/h (maximum speed as listed by the museum),quote does not show both directions
+RS-043-011,replaced_by,diesel locomotives,Romanian-built diesel locomotives of 450 KM,article text just before the quote names them
+RS-043-011,replaced_by.exact_quote (second fact),,zawitały rumuńskie lokomotywy spalinowe dużej mocy (450 KM),"shows that ""they"" means diesels"
+RS-043-002,summary,"The Ty51 was a heavy freight engine built by Cegielski in Poznań between 1953 and 1958. Sources give 232 or 242 built, and the last ones left PKP service at the beginning of the 1990s.","The Ty51 was a freight engine built by Cegielski in Poznań between 1953 and 1958. Sources give 232 or 242 built, and the last ones left PKP service at the beginning of the 1990s.","""heavy"" not in a sourced fact"
+RS-043-004,summary,"The Pu29 was a heavy express type built by Cegielski, of which only three prototypes were made. Further production was dropped in favour of the more universal Pt31, and Pu29-3 survives in Warsaw.","The Pu29 was an express type built by Cegielski, of which only three prototypes were made. Further production was dropped in favour of the more universal Pt31, and Pu29-3 survives in Warsaw.",only the trains are called heavy
+RS-043-008,summary,"Fablok built two Pm36 express engines in 1937. Pm36-1 reached 142 km/h with a 400-tonne train, and only Pm36-2 survived the war.","Fablok built two Pm36 express engines in 1937, and sources disagree on their length. Pm36-1 reached 142 km/h with a 400-tonne train, and only Pm36-2 survived the war.",mention disagreement
+RS-043-009,summary,"The Ok22 was a Polish passenger type modelled on the German P8, with five built by Hanomag and 185 by Fablok between 1923 and 1934. Two survive.","The Ok22 was a Polish passenger type modelled on the German P8, with five built by Hanomag and 185 by Fablok between 1923 and 1934. Two survive, and sources disagree on the length.",mention disagreement
+RS-043-012,summary,"The TKh49, also called T3A or Ferrum, was a small six-coupled tank engine built by Fablok for industry. Sources give at least 437 or 480 built, and 'Karel' survives in England.","The TKh49, also called T3A or Ferrum, was a lightweight six-coupled tank engine built by Fablok for industry. Sources give at least 437 or 480 built and disagree on its weight, and 'Karel' survives in England.","""small"" not sourced; mention disagreement"
+RS-043-014,wheel_arrangement (fact added),,2-6-6-0,stated in infobox
+RS-043-014,wheel_arrangement,,2-6-6-0,stated in infobox
+RS-043-014,weight,in service 163.32 tonnes (total),in service with tender 163.32 tonnes,page shows this is with tender
+RS-043-014,weight,locomotive empty 99.8 tonnes; in service 163.32 tonnes (total),locomotive empty 99.8 tonnes; in service with tender 163.32 tonnes,page shows this is with tender
+RS-043-014,fuel_or_current (exact_quote),8 tonnes,Coal,quote did not show the fuel; infobox says Coal
+RS-043-014,number_built (fact added),,57 by the end of the war,same page gives this for the end of the war
+RS-043-014,summary,MÁVAG in Budapest built this type between 1914 and 1921 to haul very heavy freight on very steep lines. None survives.,MÁVAG in Budapest built this type between 1914 and 1921 to haul very heavy freight on very steep lines; one source counts 60 engines and another 63. None survives.,source disagreement must be mentioned
+RS-043-015,name (exact_quote),"The type 70 locomotives, built first in 1905, were the same as the wood fired version.","the 490 class steam engines were replaced by Mk48,2000 class diesel locomotives",quote was not literal
+RS-043-015,fuel_or_current,coal; wood in an early version,coal,quote was not literal
+RS-043-015,fuel_or_current (exact_quote),"The type 70 locomotives, built first in 1905, were the same as the wood fired version.",The power of the locomotives reached 150 HP (110 kW) in case of firing with MÁV Standard coal.,quote was not literal
+RS-043-015,fuel_or_current (fact added),,wood,literal source for wood firing
+RS-043-015,fuel_or_current,coal; wood in an early version,coal or wood,matches literal quotes
+RS-043-015,power (fact added),,120 HP with wood firing,stated beside the coal figure
+RS-043-015,power,150 HP with MÁV standard coal,150 HP with MÁV standard coal; 120 HP with wood firing,stated beside the coal figure
+RS-043-015,track_gauge (exact_quote),"for 760 mm gauge and 5,5 t axle load, equipped with Klien-Lindner axles","designed a new eight-wheeled type tank locomotive for 760 mm gauge and 5,5 t axle load",joined quote not confirmed as one string
+RS-043-015,weight (exact_quote),"for 760 mm gauge and 5,5 t axle load, equipped with Klien-Lindner axles","designed a new eight-wheeled type tank locomotive for 760 mm gauge and 5,5 t axle load",joined quote not confirmed as one string
+RS-043-015,number_built (fact added),,61 put into service by MÁV,row value had no quote for 61
+RS-043-015,number_built,"142 (all type 70, all buyers); 61 put into service by MÁV","142 (all type 70, all buyers)",61 now has its own fact
+RS-043-015,replaced_by (fact added),,"Mk48,2000 class diesel locomotives",literal sentence captured
+RS-043-015,replaced_by,,"Mk48,2000 class diesel locomotives (1981)",literal sentence captured
+RS-043-015,decisions,"The article describes withdrawal around 1981 and Mk48 diesels as successors, but no literal sentence was captured for this, so those fields are empty.",,no longer true after check
+RS-043-015,survivors_today,"as told in the article: 490,057 at Nagycenk and 490,058 at Ópusztaszer; 490,039 restored (page read 2026-12-25)","as told in the article: 490,057 at Nagycenk and 490,058 at Ópusztaszer (page read 2026-12-25)","490,039 has its own fact"
+RS-043-015,survivors_today (fact added),,"490,039 restored (page read 2026-12-25)","row value had no quote for 490,039"
+RS-043-018,retired,1962,"1962 (the list's ""Year of scrapping"" column; 303.002 survives)","column in the list is ""Year of scrapping"""
+RS-043-018,retired,1962,"1962 (the list's ""Year of scrapping"" column; 303.002 survives)","column in the list is ""Year of scrapping"""
+RS-043-019,known_faults (exact_quote),Její jízdní vlastnosti způsobovaly problémy při průjezdu oblouků,Její jízdní vlastnosi způsobovaly problémy při průjezdu oblouků,"book prints ""vlastnosi""; misprint kept so the quote is literal"
+RS-043-019,number_built (fact added),,6 of the 16 ran on Slovak forest railways,needed: only 6 of 16 worked there
+RS-043-019,number_built,16 (whole type),16 (whole type); 6 of them ran on Slovak forest railways,only 6 of 16 worked there
+RS-043-019,wheel_arrangement (fact added),,three-axle locomotive,stated in book
+RS-043-019,wheel_arrangement,,three-axle locomotive,stated in book
+RS-043-019,summary,"ČKD built sixteen of these narrow-gauge engines for forest railways in Slovakia. The type had trouble in curves, and No. 5 is on the museum railway at Čierny Balog.","ČKD built sixteen of these three-axle engines, a type intended for narrow-gauge forest railways in Slovakia, where six of them ran. The type had trouble in curves, and No. 5 is on the museum railway at Čierny Balog.",only 6 of 16 worked in Slovakia
+RS-043-021,wheel_arrangement (fact added),,1'D1' (2-8-2),stated in magazine
+RS-043-021,wheel_arrangement,,1'D1' (2-8-2),stated in magazine
+RS-043-021,first_built (fact added),,"1922 (year ordered, book sample)",sources differ
+RS-043-021,first_built,1921,1921 (ordered in 1922 according to a book sample),sources differ
+RS-043-021,summary,"This tank engine was the standard type for Czechoslovak local lines, first built in 1921 and delivered until January 1947. The last one left regular service in 1980.","This tank engine was a standard type for Czechoslovak local lines; the operator's magazine dates the first four to 1921, while a book says they were ordered in 1922, and the last was taken over in January 1947. The last one left regular service in 1980.",sources differ
+RS-043-021,name (exact_quote),objednaly ČSD lokomotivy pro místní dráhy řady 423.0,čtyřspřežní dvojčitou tendrovku s kryšpínovským označením 423.0,printed sentence differs; confirmed phrase used
+RS-043-021,name (english_translation),ČSD ordered class 423.0 locomotives for local lines,a four-coupled two-cylinder tank engine with the Kryšpín designation 423.0,printed sentence differs; confirmed phrase used
+RS-043-021,name (source_link),https://cdn.albatrosmedia.cz/Files/Sample/24842528/,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,printed sentence differs; confirmed phrase used
+RS-043-021,name (source_type),book (publisher sample),operator magazine,printed sentence differs; confirmed phrase used
+RS-043-021,retired (fact added),,withdrawals from the 1960s,row value had no quote
+RS-043-021,number_built (fact added),,last engine numbered 231,row value had no quote
+RS-043-021,number_built,160 by 1938; last engine numbered 231,160 by 1938,231 now has its own fact
+RS-043-022,railroad (exact_quote),ČSD,druhá polovina série byla již vyrobena v pozměněném provedení a označena novou řadou 433.0,bare initials replaced; the sentence before names ČSD as the buyer
+RS-043-022,railroad (english_translation),,the second half of the series was built in a changed form and marked as the new class 433.0,bare initials replaced; the sentence before names ČSD as the buyer
+RS-043-022,decisions,"The railroad quote is only the initials ČSD, from the operator magazine article that describes the 433.0 as part of a ČSD order.",,no longer true after check
+RS-043-023,weight,in working order 110 t; adhesive 62.5 t,in working order 110 t,two figures split into two facts
+RS-043-023,weight (fact added),,adhesive 62.5 t,row value had no quote
+RS-043-023,railroad (exact_quote),nasazovala je hlavně do dopravy osobních vlaků do Benešova u Prahy,patří i řada 456.0 ČSD,quote did not name ČSD
+RS-043-023,railroad (english_translation),used them mainly on passenger trains to Benešov u Prahy,class 456.0 of ČSD also belongs,quote did not name ČSD
+RS-043-023,retired (fact added),,last two in 1972,literal sentence captured
+RS-043-023,retired,,last two in 1972,literal sentence captured
+RS-043-023,decisions,"The magazine says the last two were withdrawn in 1972 and that one used as a factory boiler was found too late to save; no literal sentence with the year was captured, so retired is empty.",,no longer true after check
+RS-043-023,decisions,"Whether it is a tank engine was not in the quotes captured, so it is not tagged tank.",,no longer true after check
+RS-043-023,tags (added),,tank,"magazine calls them ""nových tendrovek"" (new tank engines)"
+RS-043-023,summary,"ČKD delivered twenty-seven of these 2-8-4 engines from 1928 to 1932, designed by a team under Josef Židlický. They worked mainly passenger trains to Benešov u Prahy and later international expresses to Bad Schandau.","ČKD delivered twenty-seven of these 2-8-4 tank engines from 1928 to 1932, designed by a team under Josef Židlický. They worked mainly passenger trains to Benešov u Prahy and later international expresses to Bad Schandau.",tank type now sourced
+RS-043-024,survivors_today (fact added),,464.053 at the Lužná railway museum (checked 2026-12-25; stored copy of 2025-04-08),third survivor omitted
+RS-043-024,survivors_today,464.001 (ŽSR) and 464.008 (ČD) named as museum engines (checked 2026-12-25; stored copy of 2025-04-08),"464.001 (ŽSR) and 464.008 (ČD) named as museum engines, and 464.053 at the Lužná railway museum (checked 2026-12-25; stored copy of 2025-04-08)",third survivor omitted
+RS-043-026,number_built (fact added),,172 ordered,page gives both figures
+RS-043-026,number_built,147 (accepted by ČSD),172 ordered; 147 accepted by ČSD,page gives both figures
+RS-043-026,summary,"Škoda built this type from 1947 to 1950, and the Czechoslovak State Railways took 147 of them for passenger and express trains in hilly country. They were withdrawn by 1980 as main lines were electrified and diesels arrived.",Škoda built this type from 1947 to 1950; 172 were ordered and the Czechoslovak State Railways took 147 of them for passenger and express trains in hilly country. They were withdrawn by 1980 as main lines were electrified and diesels arrived.,both figures
+RS-043-027,what_it_pulled,fast passenger trains,fast passenger trains on suburban lines,magazine adds suburban lines
+RS-043-027,what_it_pulled (exact_quote),Jednalo se o tendrovku určenou pro rychlou osobní dopravu,Jednalo se o tendrovku určenou pro rychlou osobní dopravu na předměstských tratích,magazine adds suburban lines
+RS-043-027,what_it_pulled (english_translation),It was a tank engine meant for fast passenger traffic,It was a tank engine meant for fast passenger traffic on suburban lines,magazine adds suburban lines
+RS-043-027,what_it_pulled,fast passenger trains,fast passenger trains on suburban lines,magazine adds suburban lines
+RS-043-027,tags (added),,suburban,magazine says suburban lines
+RS-043-027,summary,"ČKD built sixty of these three-cylinder 4-8-4 tank engines in two series, in 1951–1952 and 1955, for fast passenger trains. Three are preserved.","ČKD built sixty of these three-cylinder 4-8-4 tank engines in two series, in 1951–1952 and 1955, for fast passenger trains on suburban lines. Three are preserved.",magazine adds suburban lines
+RS-043-028,top_speed,peak speeds up to 136 km/h,in acceptance runs: peaks up to 136 km/h with 600 t express trains,page says this was on acceptance runs
+RS-043-028,top_speed (exact_quote),mit Spitzengeschwindigkeiten bis zu 136 km/h.,Bei den Abnahmefahrten beförderten sie planmäßige Schnellzüge mit 600 t Last mit Spitzengeschwindigkeiten bis zu 136 km/h.,page says this was on acceptance runs
+RS-043-028,top_speed (english_translation),with peak speeds of up to 136 km/h.,On acceptance runs they hauled scheduled express trains of 600 t with peak speeds of up to 136 km/h.,page says this was on acceptance runs
+RS-043-028,top_speed,peak speeds up to 136 km/h,in acceptance runs: peaks up to 136 km/h with 600 t express trains,page says this was on acceptance runs
+RS-043-028,replaced_by,class T 478.3 diesel locomotives,"class T 478.3 diesel locomotives (last engines, at Plzeň depot)",page speaks of the last engines at Plzeň depot
+RS-043-028,replaced_by,class T 478.3 diesel locomotives,"class T 478.3 diesel locomotives (last engines, at Plzeň depot)",page speaks of the last engines at Plzeň depot
+RS-043-029,last_built (fact added),,1955 (498.106),sources differ
+RS-043-029,last_built,1954,"1954 (operator's magazine and Wikipedia); 1955 (ČT24, for 498.106)",sources differ
+RS-043-029,first_built,1952,1952 (deliveries began),page says delivered
+RS-043-029,first_built,1954 (operator's magazine); 1952 (Wikipedia),"1954 (operator's magazine); 1952 (Wikipedia, deliveries began)",page says delivered
+RS-043-029,top_speed (exact_quote),so erreichte die 498.106 am 27. August 1964 bei Versuchsfahrten auf dem Versuchsring Velim eine Geschwindigkeit von 162 km/h.,bei Versuchsfahrten auf dem Versuchsring Velim eine Geschwindigkeit von 162 km/h,long quote not confirmed whole; confirmed part used
+RS-043-029,top_speed (english_translation),thus 498.106 reached a speed of 162 km/h on 27 August 1964 during test runs on the Velim test ring.,a speed of 162 km/h during test runs on the Velim test ring,long quote not confirmed whole; confirmed part used
+RS-043-029,retired (fact added),,498.106 withdrawn in 1980,ČT24 contradicts withdrawal of all by 1973
+RS-043-029,retired,by summer 1973; withdrawals began in 1972,withdrawals began in 1972; by summer 1973 (Wikipedia); 498.106 in 1980 (ČT24),sources differ
+RS-043-029,summary,"Škoda built fifteen of these 4-8-2 express engines as a development of class 498.0. Number 498.106 reached 162 km/h on test in 1964, and main-line electrification ended the class's work in the early 1970s.","Škoda built fifteen of these 4-8-2 express engines in the 1950s; sources differ on the exact years, giving 1952, 1954 and 1955. Number 498.106 reached 162 km/h on test in 1964, and one source has the class withdrawn by summer 1973 while another says 498.106 lasted until 1980.",sources differ on dates and withdrawal
+RS-043-030,country (exact_quote),"Czechoslovak State Railways (Československé státní dráhy, ČSD)",Czechoslovak State Railways,infobox text confirmed as this
+RS-043-030,railroad (exact_quote),"Czechoslovak State Railways (Československé státní dráhy, ČSD)",Czechoslovak State Railways,infobox text confirmed as this
+RS-043-030,first_built (fact added),,1925 (ČT24),sources differ
+RS-043-030,first_built,1926,1926 (Wikipedia and E15); 1925 (ČT24),sources differ
+RS-043-030,summary,"Škoda built forty-three of these 4-6-2 engines between 1926 and 1937 for heavy long-distance trains. They were retired from 1967 to 1974, and 387.043 is preserved.","Škoda built forty-three of these 4-6-2 engines for heavy long-distance trains; most sources opened date them 1926 to 1937, one says from 1925. They were retired from 1967 to 1974, and 387.043 is preserved.",sources differ
+RS-043-031,railroad (exact_quote),"ČSD chose exhaust injectors, which led to up to 10% fuel savings","After comparing different options, ČSD chose exhaust injectors, which led to up to 10% fuel savings.",fuller literal sentence
+RS-043-031,known_faults,high fuel use and heavy physical work for the crew,high fuel use and heavy physical work for the crew (said of the engines of 1924),sentence is about the engines of 1924 onward
+RS-043-031,known_faults,high fuel use and heavy physical work for the crew,high fuel use and heavy physical work for the crew (said of the engines of 1924),sentence is about the engines of 1924 onward
+RS-043-031,summary,"Škoda introduced these 2-10-0 freight engines in 1923 and they stayed in production until 1947. They used much fuel and were hard work for their crews, and at least two are preserved.",Škoda introduced these 2-10-0 freight engines in 1923 and they stayed in production until 1947. A trade magazine says the engines of 1924 used much fuel and were hard work for their crews; at least two are preserved.,narrowed to what the source says
+RS-043-032,what_it_pulled,freight trains,heavy freight trains,old quote only named the type; this one states the use
+RS-043-032,what_it_pulled (source_link),https://seznam.cd.cz/assets/zeleznicar/zeleznicar_19_2017.pdf,https://www.e15.cz/byznys/doprava-a-logistika/e15-vybira-15-nejkrasnejsich-stroju-na-ceskych-kolejich-1261591,old quote only named the type; this one states the use
+RS-043-032,what_it_pulled (source_type),operator magazine,newspaper,old quote only named the type; this one states the use
+RS-043-032,what_it_pulled (exact_quote),Nákladní lokomotiva vznikla v roce 1958 v tehdejším ZVIL – dnes opět ŠKODA Plzeň.,byla určena pro těžké nákladní vlaky,old quote only named the type; this one states the use
+RS-043-032,what_it_pulled (english_translation),"The freight locomotive was made in 1958 at the then ZVIL, today again ŠKODA Plzeň.",it was meant for heavy freight trains,old quote only named the type; this one states the use
+RS-043-032,what_it_pulled,freight trains,heavy freight trains,quote states heavy freight
+RS-043-032,survivors_today,"five in Czechia, one of them working, as told in the newspaper article (read 2026-12-25)","five in Czechia, one of them working, as told in the newspaper article of 2021 (read 2026-12-25)",article is dated 21 May 2021
+RS-043-032,survivors_today,"five in Czechia, one of them working, as told in the newspaper article (read 2026-12-25)","five in Czechia, one of them working, as told in the newspaper article of 2021 (read 2026-12-25)",article is dated 21 May 2021
+RS-043-032,summary,"Škoda in Plzeň built 510 of these 2-10-0 freight engines from 1951 to 1958. They stayed at work until steam ended in the early 1980s, and a few survive.","Škoda in Plzeň built 510 of these 2-10-0 engines from 1951 to 1958 for heavy freight trains. They stayed at work until steam ended in the early 1980s, and a newspaper counted five left in Czechia in 2021.",restates sourced facts
