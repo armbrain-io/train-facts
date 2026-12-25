@@ -1,0 +1,12 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-144-001,Tunisia,"SNCFT, North-Central Network",1971,,Iron Ore,"1,106",thousands of tons,,,,,Iron Ore carried on the northern and central lines in 1971. This is the actual figure; the forecast beside it is not used.
+SHIP-144-002,Tunisia,"SNCFT, North-Central Network",1971,,Phosphates,137,thousands of tons,,,,,Phosphates carried on the northern and central lines in 1971. This is the actual figure; the forecast beside it is not used.
+SHIP-144-003,Tunisia,"SNCFT, North-Central Network",1971,,Grains,421,thousands of tons,,,,,Grains carried on the northern and central lines in 1971. This is the actual figure; the forecast beside it is not used.
+SHIP-144-004,Tunisia,"SNCFT, North-Central Network",1971,,Flour,157,thousands of tons,,,,,Flour carried on the northern and central lines in 1971. This is the actual figure; the forecast beside it is not used.
+SHIP-144-005,Tunisia,"SNCFT, Southern Network",1971,,Phosphates,"3,998",thousands of tons,,Sfax,,,Phosphates carried on the southern lines to Sfax in 1971. This is the actual figure; the forecast beside it is not used.
+SHIP-144-006,Tunisia,"SNCFT, North-Central Network",1974,,Iron Ore,"1,085",thousands of tons,,,,,Iron Ore carried on the northern and central lines in 1974. This is the actual figure; the forecast beside it is not used.
+SHIP-144-007,Tunisia,"SNCFT, North-Central Network",1974,,Phosphates,350,thousands of tons,,,,,Phosphates carried on the northern and central lines in 1974. This is the actual figure; the forecast beside it is not used.
+SHIP-144-008,Tunisia,"SNCFT, North-Central Network",1974,,Grains,424,thousands of tons,,,,,Grains carried on the northern and central lines in 1974. This is the actual figure; the forecast beside it is not used.
+SHIP-144-009,Tunisia,"SNCFT, North-Central Network",1974,,Flour,151,thousands of tons,,,,,Flour carried on the northern and central lines in 1974. This is the actual figure; the forecast beside it is not used.
+SHIP-144-010,Tunisia,"SNCFT, Southern Network",1974,,Phosphates,"3,254",thousands of tons,,Sfax,,,Phosphates carried on the southern lines to Sfax in 1974. This is the actual figure; the forecast beside it is not used.
+SHIP-144-011,Tunisia,"SNCFT, Southern Network",1974,,Phosphates,471,thousands of tons,,Gabes,,,Phosphates carried on the southern lines to Gabes in 1974. This is the actual figure; the forecast beside it is not used.
