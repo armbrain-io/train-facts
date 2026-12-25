@@ -1,0 +1,168 @@
+
+## Checking (2026-12-25 07:52 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-59-check.csv. No record was removed.
+- No usable picture: 002, 003, 004, 005, 009, 012, 013, 015, 017, 019, 022, 023, 024, 025, 026, 027, 029, 030, 031, 032, 033, 034 (Commons only was searched).
+- RS-059-019: facts that joined two sources on judgment were removed. 027: its source never says it is a steam engine.
+
+## Calls and gaps by record
+
+- RS-059-001: The kind field rests on the maker quote; the quoted sentences do not use the word steam. The article gives 27 January 1857 for the end of assembly of the first engine, and says La Porteña may have come second, so that date is not used.
+- RS-059-001: Other accounts dispute whether the engine was first ordered for another country; that was not checked, so country is where it first worked.
+- RS-059-001: Wheel arrangement, gauge and weight left blank: no allowed page opened gave them.
+- RS-059-001: searched, none found: side, cab, drawing
+- RS-059-002: Weights are printed as decimals of a ton; units come from the axleload line and ditto marks.
+- RS-059-002: Page also gives cylinders 19½ x 28 in, coupled wheels 5 ft 8 in, pressure 225 lb, maximum axleload 15.6 tons (useful for build notes).
+- RS-059-002: Fact check: the page itself prints (15B) in its top line, and names the railways.
+- RS-059-002: searched, none found: all views
+- RS-059-002 (pictures): Commons picture Locomotora 4116.jpg was left out: no page seen ties No. 4116 to this class.
+- RS-059-003: The Vulcan page is headed 1950 and 1953; it is not clear which is an order or delivery year, so last_built is blank.
+- RS-059-003: Weights are printed as decimals of a ton; units come from the axleload line and ditto marks.
+- RS-059-003: Vulcan batch page gives three cylinders 19½ x 26 in, coupled wheels 6 ft 2½ in, pressure 225 lb, maximum axleload 18 tons.
+- RS-059-003: Fact check: 1930 is now the order year from Wikipedia; the museum's 1930 is the date of the weight book, not the engines. Wikipedia calls the 50 modernised engines class PS12, while the Vulcan page heads them PS.11.
+- RS-059-003: searched, none found: front, three-quarter, cab, drawing
+- RS-059-004: The article gives a 13 February 1926 Buenos Aires-Rosario run of 3 h 21 min, about 90.4 km/h average, and only an estimate (about 140 km/h) for top speed, so top_speed is blank.
+- RS-059-004: It is kept at the Ferroviario Club Central Argentino in Pérez, near Rosario, per the article.
+- RS-059-004: Fact check: power and weight rest on one popular magazine only; maker, delivery year and numbers come from Canal 26, which also gives driving wheels of about 1.80 m.
+- RS-059-004: searched, none found: side, front, cab, drawing
+- RS-059-005: Sources disagree: Billiken says the engine was new, built at Central Argentine Railway shops, entered service in 1949, left it in 1960 and that a replica is kept at Rosario; the Coalition for Sustainable Rail paper says it was a rebuild of a 1906 engine. The paper is the more detailed technical source.
+- RS-059-005: The paper gives about 69.1 metric tons total engine weight and about 54.9 adhesive, a measured drawbar maximum of 2,120 hp and 11.9% drawbar thermal efficiency; no literal wording was obtained, so they are here only.
+- RS-059-005: Preserved tag not used: the paper describes it as scrapped in place by metal thieves.
+- RS-059-005: searched, none found: side, three-quarter, cab, drawing
+- RS-059-006: Diesel count differs: one source says four ex-Bulgarian engines, the other three second-hand ones.
+- RS-059-006: Paper lists 850 mm driving wheels, cylinders 419 x 441.3 mm, pressure 1,372 or 1,565 kPa.
+- RS-059-006: L.D. Porta modified the engines after delivery; he did not design them, so designer is blank.
+- RS-059-006: searched, none found: side, front, cab, drawing
+- RS-059-007: No better page than Wikipedia gave the order numbers; weight, power and speed left blank.
+- RS-059-007: The railroad and country quote is the operator's description of the train; it does not name the maker.
+- RS-059-007: Fact check: a Chamber of Deputies bill (3050-D-2022) confirms 50 Henschel and 25 Baldwin; it dates the decision for both to 1922, while Wikipedia says the Baldwins came later.
+- RS-059-007: searched, none found: side, front, cab, drawing
+- RS-059-008: No better page than Wikipedia gave the order numbers; weight, power and speed left blank.
+- RS-059-008: The railroad and country quote is the operator's description of the train; it does not name the maker.
+- RS-059-008: The page says Baldwin came later than the 1922 order but gives no separate year, so first_built is blank.
+- RS-059-008: Fact check: a Chamber of Deputies bill (3050-D-2022) confirms 50 Henschel and 25 Baldwin; it dates the decision for both to 1922, while Wikipedia says the Baldwins came later.
+- RS-059-008: searched, none found: front, cab, drawing
+- RS-059-009: Country set to Bolivia because 10 of 16 went to the Bolivian section; the other 6 were for Chile.
+- RS-059-009: The page text reads 74 tons of oil fuel, which exceeds the whole tender weight; probably a misread fraction, so fuel capacity is left out.
+- RS-059-009: Weights are printed as decimals of a ton; units come from the axleload line and ditto marks.
+- RS-059-009: Page also gives cylinders 19 x 26 in, coupled wheels 4 ft 0 in, pressure 200 lb, axleload 15 tons, and line summit of 13,396 ft.
+- RS-059-009: searched, none found: all views
+- RS-059-010: The page does not state wheel arrangement, gauge or the Henschel build years (it says only early 20th century). It is unclear whether 30 and 26 are the full total, so no sum is given.
+- RS-059-010: The page mentions Tren del Vino tourist use from 2004 to 2010, so 1983 is the end of regular work only.
+- RS-059-010: The page's sentence order suggests the railway (EFE) is the subject of the Henschel quote.
+- RS-059-010: searched, none found: side, front, cab, drawing
+- RS-059-011: Wikipedia only: no better page opened gave class data.
+- RS-059-011: The infobox weight is internally inconsistent (220 short tons, 200 long tons, 200 t) and does not mention the tender, so weight is left blank.
+- RS-059-011: The infobox gives 1979 as retirement year; the text says around 1980. The text gives 29 Mitsubishi engines numbered 840 to 869, which would be 30.
+- RS-059-011: Infobox also gives drivers 1,676 mm, pressure 205 psi, cylinders 22.5 x 28 in, Worthington feedwater heater.
+- RS-059-011: searched, none found: side, front, cab, drawing
+- RS-059-012: The Chilean register gives both 1900 (created) and 1906 (imported) for No. 59; both kept.
+- RS-059-012: The dimensions come from the Grace's Guide table entry 50, marked Kitson-Meyer; that No. 59 has the same dimensions is likely but not confirmed.
+- RS-059-012: That table credits its figures to J.D.H. Smith's locomotive site. It gives cylinders 14x18in(4), 160 psi, driving wheels 34 in.
+- RS-059-012: It is unclear if 61t means long or metric tons, so no conversion is supplied.
+- RS-059-012: searched, none found: all views
+- RS-059-013: The museum object is a model made about 1980 (550 x 1430 x 400 mm overall); all row facts are about the real engine it copies.
+- RS-059-013: No preserved full-size engine was searched out; survivors_today left blank.
+- RS-059-013: searched, none found: all views
+- RS-059-014: Grace's Guide places the adoption of this type around 1910, when the line was completed, without a build year, so first_built is blank.
+- RS-059-014: The Chilean register says three Kitsons survive: Los Andes, the Quinta Normal museum in Santiago, and one abroad as scrap.
+- RS-059-014: The wheel arrangement (0-8-6-0T on photo sites) was not on an allowed page, so it is blank.
+- RS-059-014: The 1916 Institution of Civil Engineers paper on emerald.com showed a robot check and was left alone; University of Chile journal pages did the same.
+- RS-059-014: searched, none found: front, cab, drawing
+- RS-059-015: The decree prints Gordon Foundry; the works is normally spelled Gorton.
+- RS-059-015: Fact check: the decree prints 2-6-0 and "clase Ns".
+- RS-059-015: searched, none found: all views
+- RS-059-016: The 1999 decree called it the last operational steam engine able to run long distances; that is a 1999 statement, not a present one.
+- RS-059-016: First owner (Central Uruguay Railway) and 2-6-0 arrangement appear only on enthusiast sites and are left out.
+- RS-059-016: How many of the type were built was not found.
+- RS-059-016: Possible close relation to No. 88 (RS-059-015); different build year and class wording, so kept apart.
+- RS-059-016: searched, none found: side, front, cab, drawing
+- RS-059-017: Withdrawal of No. 3925: 1973 per The Railway Magazine, 1974 per Canal 26. Canal 26 also says it arrived in Argentina in 1927.
+- RS-059-017: Canal 26 (21 October 2026) reports its boiler was lit again in July 2023 and that it ran again in 2026, on trips to Dolores and Mar del Plata.
+- RS-059-017: It is not confirmed that all 21 were by Vulcan Foundry.
+- RS-059-017: searched, none found: all views
+- RS-059-018: The article says it credits IBGE for the technical figures; no IBGE page with them was found.
+- RS-059-018: The kind rests on the headline; the article describes steam cylinders of 381 mm stroke.
+- RS-059-018: The article claims a second example in England; left out, not confirmed.
+- RS-059-018: The article dates the first run 30 April 1853; not used in the row.
+- RS-059-018: Another article from the same paper (link in leads) says the museum has been closed for five years; not opened.
+- RS-059-018: searched, none found: side, front, cab, drawing
+- RS-059-019: Railway Wonders of the World is a 1930s trade magazine; read on the site that reprints it, which prints no issue date on the text returned.
+- RS-059-019: Wheel arrangement not stated in the pages opened, so left empty.
+- RS-059-019: The older engines had a central brake rigid with the frames that fractured on sharp curves; that is their fault, not this type's.
+- RS-059-019: Checker: the Wikipedia page on the Cantagalo line lists two North British engines bought in 1929, but nothing opened ties them to this engine, so year and number are empty.
+- RS-059-019: searched, none found: all views
+- RS-059-020: The build year 1877 is the page's infobox entry, quoted as the bare cell.
+- RS-059-020: Only Wikipedia was found open with the core facts.
+- RS-059-020: searched, none found: front, three-quarter, drawing
+- RS-059-021: Sources print Kerr, Stewart and Robert Stepheson; the usual spellings are used in the row.
+- RS-059-021: Grace's Guide lists 11 survivors but says the fate of the other 8 is unknown, which leaves one of the 20 unaccounted for. Its page is undated, so the count may be old.
+- RS-059-021: A December 2024 trade report (lead) says the Paranapiacaba museum is in a state of abandonment, so 'good working order' was not repeated in the row.
+- RS-059-021: searched, none found: side, front, cab, drawing
+- RS-059-022: Railway Wonders of the World is a 1930s trade magazine; read on the site that reprints it, which prints no issue date on the text returned.
+- RS-059-022: Maker and build years were not in the pages opened, so they are empty. Wikipedia's table for this wheel arrangement does not list the São Paulo Railway engines.
+- RS-059-022: Driving wheels 5 ft 6 in per the same article.
+- RS-059-022: searched, none found: all views
+- RS-059-023: Railway Wonders of the World is a 1930s trade magazine; read on the site that reprints it, which prints no issue date on the text returned.
+- RS-059-023: Wikipedia's table also lists 6 engines of 1937 and 8 of 1943 of the same wheel arrangement for this railway; whether they were the same design is not stated, so they are not counted.
+- RS-059-023: 'Most powerful' is the magazine's wording, for this railway at that time.
+- RS-059-023: searched, none found: all views
+- RS-059-024: All facts come from one Wikimedia file description; nothing better was found. Weights and dimensions left empty.
+- RS-059-024: The caption's words 'had the largest boilers ever used on narrow-gauge Mallets' are quoted from the uploader, not from a measured source.
+- RS-059-024: searched, none found: side, front, cab, drawing
+- RS-059-025: The page says all 90 GELSA engines (24 of these and 66 2-8-4s) were delivered by January 1953; no exact first build year is given, so first_built is empty.
+- RS-059-025: The page is Wikipedia, resting partly on a private site by Thierry Stora.
+- RS-059-025: The page says crews did not favour them; no named crew member, so crew_opinion is empty.
+- RS-059-025: Coupled wheels 60 inches, grate 58 sq ft, boiler pressure 18 standard atmospheres per the page.
+- RS-059-025: Late 1960s: moved off first-class passenger trains; no retirement date.
+- RS-059-025: searched, none found: all views
+- RS-059-026: Only Wikipedia found; its Brazil section has no citations.
+- RS-059-026: The page says all were delivered by the end of 1952; the 4-8-4 page says all 90 GELSA engines by January 1953. Compatible, both noted.
+- RS-059-026: Axle load 10 tons per the page; total weight not found.
+- RS-059-026: searched, none found: side, three-quarter, cab, drawing
+- RS-059-027: The museum dates the photograph 1950; that is not a stated build year, so first_built is empty.
+- RS-059-027: The country rests on 'Peruvian Corporation Railway'. Kind rests on the museum's wheel arrangement and collection text (five tank and passenger steam locomotives among the prints).
+- RS-059-027: No 229 (order 1565, progressive number 7618, photograph dated 1953) is a second 2-8-2 for the same railway; whether it is the same design is not stated.
+- RS-059-027: The railway's 'Andes' 2-8-0 was looked for; only hobby sites were found, so no record.
+- RS-059-027: Checker: the museum page does not use the word steam; kind rests on the 2-8-2 wheel arrangement alone.
+- RS-059-027: searched, none found: all views
+- RS-059-028: Arias de Greiff article opened as a scanned PDF with OCR errors; quotes keep the OCR spelling as returned. The copy prints no date, but the journal page for the same title gives No. 18 (1989).
+- RS-059-028: The article's section heading prints 2-8-0, but its text says 4-8-0 (Docerruedas, twelve wheels); 4-8-0 used.
+- RS-059-028: Weights are the article's split between leading truck and driving wheels; a total was not added up.
+- RS-059-028: The Central del Norte class is given as 24,800 and 104,200 lb.
+- RS-059-028: The article says purchases came from seven makers in five nations but does not name them for this type.
+- RS-059-028: Track gauge is not stated for this type in the text returned, so it is empty.
+- RS-059-028: searched, none found: side, front, cab, drawing
+- RS-059-029: Arias de Greiff article opened as a scanned PDF with OCR errors; quotes keep the OCR spelling as returned. The copy prints no date, but the journal page for the same title gives No. 18 (1989).
+- RS-059-029: Railway Wonders of the World is a 1930s trade magazine; read on the site that reprints it, which prints no issue date on the text returned.
+- RS-059-029: Neither source gives a build year for these four (the article says the 19 older Kitson-Meyers came between 1909 and 1921), so first_built is empty.
+- RS-059-029: The magazine calls the type Kitson-Meyer and says Kitson & Co, Leeds, largely turned it out, but does not name the maker of these four; maker left empty.
+- RS-059-029: The article's context credits Dewhurst with the improved design, without a quotable sentence; designer left empty.
+- RS-059-029: searched, none found: all views
+- RS-059-029 (pictures): Commons has one maker picture lettered Ferrocarriles Nacionales (Kitson Meyer Columbia.jpg); it could not be tied to this type and gives no clear rights, so it was left out.
+- RS-059-030: Arias de Greiff article opened as a scanned PDF with OCR errors; quotes keep the OCR spelling as returned. The copy prints no date, but the journal page for the same title gives No. 18 (1989).
+- RS-059-030: The article says they 'fueron las mas grandes y poderosas Kitson-Meyer del mundo' (were the largest and most powerful Kitson-Meyers in the world); the summary attributes this to it.
+- RS-059-030: The article does not clearly say which railway had them, so railroad is empty. Weights not given.
+- RS-059-030: The article says scrap dealers took the Kitson-Meyers in general; no fate stated for these two.
+- RS-059-030: searched, none found: all views
+- RS-059-030 (pictures): Commons has one maker picture lettered Ferrocarriles Nacionales (Kitson Meyer Columbia.jpg); it could not be tied to this type and gives no clear rights, so it was left out.
+- RS-059-031: Arias de Greiff article opened as a scanned PDF with OCR errors; quotes keep the OCR spelling as returned. The copy prints no date, but the journal page for the same title gives No. 18 (1989).
+- RS-059-031: The Belgian maker's name is printed as Heine St Pierre; read as Haine-Saint-Pierre.
+- RS-059-031: No build year or weight is given, so both are empty.
+- RS-059-031: The article says they were experimental and that the Belgian suspension suited high speed but needed very good track.
+- RS-059-031: searched, none found: all views
+- RS-059-032: Arias de Greiff article opened as a scanned PDF with OCR errors; quotes keep the OCR spelling as returned. The copy prints no date, but the journal page for the same title gives No. 18 (1989).
+- RS-059-032: In the comparison table the first figure of each row is the Schwartzkopff engine of 1927, the second the Baldwin engines of 1936-1944, the third the percentage increase.
+- RS-059-032: Whether the total weight includes the tender is not stated.
+- RS-059-032: The article says the design raised hauling capacity by 12% over the two-cylinder standard; it criticises the later Baldwin 4-8-2s for their weight and longer rigid base.
+- RS-059-032: Three cylinders, 17 by 21 inches.
+- RS-059-032: searched, none found: all views
+- RS-059-033: The record covers the type as shown by No. 14; how many sisters were built was not found.
+- RS-059-033: El Mercurio (Cuenca) also gives Baldwin and 1901 and says the engine was handed over on 14 August 2026.
+- RS-059-033: The later Baldwin 2-8-0s of the Guayaquil & Quito were found only on hobby and photo sites, so no record.
+- RS-059-033: Checker: neither article opened names the line the engine worked, so railroad is empty.
+- RS-059-033: searched, none found: all views
+- RS-059-034: Only Wikipedia found open; it cites Op de Rails and Wicherts, The Railway of Suriname (2004), neither online.
+- RS-059-034: The country quote names only the Lawa Railway, which the page places in Suriname.
+- RS-059-034: searched, none found: front, cab, drawing
+- RS-059-034 (pictures): Both Onverwacht station pictures removed at the picture check: engine not identified by name, number or maker.
