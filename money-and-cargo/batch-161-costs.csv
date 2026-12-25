@@ -1,0 +1,25 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-161-001,Ireland,Londonderry and Lough Swilly Railway,1935-1940,fuel,locomotive coal,"3,750",£ (as printed),year,"The railway spent about £3,750 a year on coal for its engines between 1935 and 1940."
+COST-161-002,Ireland,Londonderry and Lough Swilly Railway,1944,fuel,locomotive coal,"13,000",£ (as printed),year,"By 1944 the railway's yearly spending on engine coal had risen to £13,000. The source puts this partly down to more miles run but mainly to dearer coal."
+COST-161-003,Ireland,,1939,everyday price,eggs,1s 11d,£ s. d. (as printed),dozen,"Eggs cost 1s 11d in Ireland in 1939, per dozen. The table gives a rise of 56 per cent from 1939 to 1946."
+COST-161-004,Ireland,,1946,everyday price,eggs,3s,£ s. d. (as printed),dozen,"Eggs cost 3s in Ireland in 1946, per dozen. The table gives a rise of 56 per cent from 1939 to 1946."
+COST-161-005,Ireland,,1939,everyday price,herrings,1s,£ s. d. (as printed),dozen,"Herrings cost 1s in Ireland in 1939, per dozen. The table gives a rise of 200 per cent from 1939 to 1946."
+COST-161-006,Ireland,,1946,everyday price,herrings,3s,£ s. d. (as printed),dozen,"Herrings cost 3s in Ireland in 1946, per dozen. The table gives a rise of 200 per cent from 1939 to 1946."
+COST-161-007,Ireland,,1939,everyday price,rabbits,6d,£ s. d. (as printed),each,Rabbits cost 6d in Ireland in 1939 each. The table gives a rise of 300 per cent from 1939 to 1946.
+COST-161-008,Ireland,,1946,everyday price,rabbits,2s,£ s. d. (as printed),each,Rabbits cost 2s in Ireland in 1946 each. The table gives a rise of 300 per cent from 1939 to 1946.
+COST-161-009,Ireland,,1939,everyday price,flour,2s 6d,£ s. d. (as printed),other: stone,"Flour cost 2s 6d in Ireland in 1939, per stone. The table gives a rise of 60 per cent from 1939 to 1946."
+COST-161-010,Ireland,,1946,everyday price,flour,4s,£ s. d. (as printed),other: stone,"Flour cost 4s in Ireland in 1946, per stone. The table gives a rise of 60 per cent from 1939 to 1946."
+COST-161-011,Ireland,,1939,everyday price,potatoes,1s,£ s. d. (as printed),other: stone,"Potatoes cost 1s in Ireland in 1939, per stone. The table gives a rise of 100 per cent from 1939 to 1946."
+COST-161-012,Ireland,,1946,everyday price,potatoes,2s,£ s. d. (as printed),other: stone,"Potatoes cost 2s in Ireland in 1946, per stone. The table gives a rise of 100 per cent from 1939 to 1946."
+COST-161-013,Ireland,,1939,everyday price,butter,1s 6d,£ s. d. (as printed),,Butter cost 1s 6d in Ireland in 1939. The table gives a rise of 55 per cent from 1939 to 1946. The table prints no unit for this item.
+COST-161-014,Ireland,,1946,everyday price,butter,2s 4d,£ s. d. (as printed),,Butter cost 2s 4d in Ireland in 1946. The table gives a rise of 55 per cent from 1939 to 1946. The table prints no unit for this item.
+COST-161-015,Ireland,,1939,everyday price,tea,2s,£ s. d. (as printed),,Tea cost 2s in Ireland in 1939. The table gives a rise of 83 per cent from 1939 to 1946. The table prints no unit for this item.
+COST-161-016,Ireland,,1946,everyday price,tea,3s 8d,£ s. d. (as printed),,Tea cost 3s 8d in Ireland in 1946. The table gives a rise of 83 per cent from 1939 to 1946. The table prints no unit for this item.
+COST-161-017,Ireland,,1939,everyday price,coal,£1 18s,£ s. d. (as printed),ton,"Coal cost £1 18s in Ireland in 1939, per ton. The table gives a rise of 184 per cent from 1939 to 1946."
+COST-161-018,Ireland,,1946,everyday price,coal,£5 8s,£ s. d. (as printed),ton,"Coal cost £5 8s in Ireland in 1946, per ton. The table gives a rise of 184 per cent from 1939 to 1946."
+COST-161-019,Ireland,,1939,everyday price,turf,£2 5s,£ s. d. (as printed),other: two tons,"Turf cost £2 5s in Ireland in 1939, per two tons. The table gives a rise of 140 per cent from 1939 to 1946."
+COST-161-020,Ireland,,1946,everyday price,turf,£5 8s,£ s. d. (as printed),other: two tons,"Turf cost £5 8s in Ireland in 1946, per two tons. The table gives a rise of 140 per cent from 1939 to 1946."
+COST-161-021,Ireland,,1939,everyday price,shoes (men's),£1 5s,£ s. d. (as printed),,Shoes (men's) cost £1 5s in Ireland in 1939. The table gives a rise of 68 per cent from 1939 to 1946. The table prints no unit for this item.
+COST-161-022,Ireland,,1946,everyday price,shoes (men's),£2 2s,£ s. d. (as printed),,Shoes (men's) cost £2 2s in Ireland in 1946. The table gives a rise of 68 per cent from 1939 to 1946. The table prints no unit for this item.
+COST-161-023,Ireland,,1939,everyday price,male suit,£5 5s,£ s. d. (as printed),,Male suit cost £5 5s in Ireland in 1939. The table gives a rise of 140 per cent from 1939 to 1946. The table prints no unit for this item.
+COST-161-024,Ireland,,1946,everyday price,male suit,£12 12s,£ s. d. (as printed),,Male suit cost £12 12s in Ireland in 1946. The table gives a rise of 140 per cent from 1939 to 1946. The table prints no unit for this item.
