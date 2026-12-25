@@ -1,3 +1,156 @@
 
 - A Commons photo shows a TransNamib engine painted SDD6-0004, not SDE16N; see the 015 naming doubt.
 - A video found for 028 was removed: pictures only.
+
+## Checking (2026-12-25 16:46 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-76-check.csv. RS-076-027 was dropped (the model was first ordered for Saudi Arabia).
+- 12 records have a usable picture (grouped title searches on Commons only).
+- Several records rest mostly on Wikipedia; 026 rests on it alone.
+- 028 and 032 are railways own classes of older maker models.
+
+## Calls and gaps by record
+
+- RS-076-001: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-001: searched, none found: cab, drawing
+- RS-076-001 (pictures): Both pictures show the same engine, out of use, in non-SAR paint
+- RS-076-002: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-002: Country set to South Africa, the buyer, with the South West Africa use stated.
+- RS-076-002: searched, none found: front, cab, drawing
+- RS-076-003: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-003: Wikipedia expected mass scrapping in January 2019; whether it happened was not found, so 'retired' is empty.
+- RS-076-003: Wikipedia also mentions 3 ft 6 in 'Bigfoot' bogies.
+- RS-076-003: searched, none found: cab, drawing
+- RS-076-003 (pictures): P02 is a small file
+- RS-076-004: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-004: Power: Railway Gazette prints 3 000 hp; Railway Journal prints 2.46 MW for class 39.200 (about 3,300 hp). Which is gross or net is not stated.
+- RS-076-004: searched, none found: cab, drawing
+- RS-076-005: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-005: CFM and Kumba engines are kept in this record as the same C30ACi type; the Angolan C30ACi has its own record because it was a separate US-built order.
+- RS-076-005: searched, none found: drawing
+- RS-076-005 (pictures): Two Flickr pictures at Ogies (43-110; 43-118 with 43-120) left out: the pages credit "Photo: D.Gallop" but the license comes from the account of Bob Adams
+- RS-076-006: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-006: searched, none found: cab, drawing
+- RS-076-007: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-007: Total actually built was not found: 232 is the order. Wikipedia shows 232 as 'total produced', which no opened news source supports, so it is not used.
+- RS-076-007: News24 story on failed tests is blocked to the fetcher (robots); left as a lead.
+- RS-076-007: searched, none found: cab, drawing
+- RS-076-007 (pictures): Both pages claim own work, but the files are small, hold no camera data and use the upload day as their date, so the rights are in doubt: DO NOT USE
+- RS-076-007 (pictures): Year left blank: the only date is the upload day, 11 January 2019
+- RS-076-008: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-008: Sources disagree on use: Railway Gazette (2022) says they never entered PRASA service; Wikipedia says the first entered trial service in April 2015.
+- RS-076-008: Sources disagree on price: Daily Maverick gives around R600 million for the 13; Wikipedia says R2.6 billion had been paid by 2017.
+- RS-076-008: 'unsuccessful' tag rests on the height fault and the ended contract.
+- RS-076-008: The Daily Maverick page gives R3.5 billion for a 70-engine contract, Wikipedia R4.8 billion.
+- RS-076-008: searched, none found: cab, drawing
+- RS-076-008 (pictures): P02 has a pale board over part of a side grille
+- RS-076-009: Wikipedia pages were read as stored copies retrieved 21 Dec 2026; used only where no better source gave the figure.
+- RS-076-009: Sandstone prints 'nearly 115 tons' for No. 1207, close to Wikipedia's 113 long tons (114.8 t).
+- RS-076-009: searched, none found: side, cab, drawing
+- RS-076-009 (pictures): A Commons file named "1035 Diesel-electric Rhodesia Railways locomotive" shows a wooden passenger car; not used
+- RS-076-010: Kept apart from the South African Class 43, which is the same GE model with a different order, screens and build plant.
+- RS-076-010: The maker says the engines began arriving in spring 2017; the exact build year of the first is not stated.
+- RS-076-010: GE gave no value in 2015, but its May 2017 report gives a $350 million deal, eight upgraded engines included. A US$429.5m export loan (Railway Journal) was dropped: it is not a price.
+- RS-076-010: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-010 (pictures): No picture of an Angolan C30ACi found on Commons
+- RS-076-011: First-built year left empty: the news page is dated 18 Dec 2017 and gives the launch, not the building date.
+- RS-076-011: The model rests on Wikipedia's fleet list (8 EMD GT42AC, 2017) and a 2014 Railway Journal report of a GT42AC order (15-18 units); the count, maker and year match BD5, but no opened page prints BD5 and GT42AC together.
+- RS-076-011: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-011 (pictures): No BD5 picture found on Commons
+- RS-076-012: Built year left empty; a January 2017 newspaper reports the engines being landed at Walvis Bay.
+- RS-076-012: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-012 (pictures): No C23EMP picture found on Commons
+- RS-076-013: CRRC's SDD1 product page names no buyer; its 1620 kW, 16.5 t axle load and 100 km/h match the CFM engines, so its dimensions are used. That page prints the gauge as 1065mm.
+- RS-076-013: The price as printed is 'MZM 422.4' without the word million; the dollar figure has it. The page ties it to the project, not to one engine.
+- RS-076-013: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-013 (pictures): No picture of the Mozambique SDD1 found on Commons
+- RS-076-014: In the Railway Gazette sentence, the 1 640 kW and 120 km/h figures belong to the Angolan engines; 'supplied to Namibia' describes the SDE16N design they were based on.
+- RS-076-014: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-014 (pictures): Commons has an SDD6 picture, but its caption says TransNamib No. 0004, not Luanda; not used here
+- RS-076-015: The four 2004 engines are taken as SDE16N because Railway Gazette calls the 2007 engines 'additional SDE16N'.
+- RS-076-015: Railway Gazette's 1 640 kW is for the Angolan SDD6 and is not used here.
+- RS-076-015: Windhoek Express (29 May 2026) says one of 17 engines 'bought in 2017' still runs. The number matches but the year and the name 'SSD' do not, so it is a lead, not a fact.
+- RS-076-015: 'unsuccessful' tag rests on the 2006 and 2014 reports.
+- RS-076-015: The first four came from a different works (CSR Ziyang) from the 17 (Sifang); no opened page prints SDE16N for the first four by name.
+- RS-076-015: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-015 (pictures): Commons has a 2012 side view of a Chinese-built TransNamib engine painted SDD6-0004 (File:TransNamib Class SDD6 0004.JPG, CC BY-SA 3.0, Wynand Vermeulen). The record is for the SDE16N, so it is not listed. The painted type may matter for the fact check of the first four engines
+- RS-076-016: Number built not found.
+- RS-076-016: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-016 (pictures): No picture found on Commons
+- RS-076-017: Source is a maker's or trade-press document of the day, hosted as a scan on a local-history or collector site; the scan text is OCR, so the checker should expect small misprints.
+- RS-076-017: Checker: track_gauge is the gauge of the railway system, not printed for this class.
+- RS-076-017: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-017 (pictures): No picture of a 71 or 91 class engine found on Commons; other East African classes were left out
+- RS-076-018: Country is given as Kenya; the railway also served Uganda and Tanganyika/Tanzania.
+- RS-076-018: The maker's sales list prints different order years (1959, 1963, 1965, 1967) from the 1968 article (1958, 1962, 1965, 1966).
+- RS-076-018: '87 class' is a later number series reported only on an enthusiast page; listed as a search name, not as a fact.
+- RS-076-018: The article says only that the last of the 44 were 90 class; one record is kept for the whole 1Co-Co1 family.
+- RS-076-018: Source is a maker's or trade-press document of the day, hosted as a scan on a local-history or collector site; the scan text is OCR, so the checker should expect small misprints.
+- RS-076-018: Checker: track_gauge is the gauge of the railway system, not printed for this class.
+- RS-076-018: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-018 (pictures): No picture confirmed as this class found on Commons
+- RS-076-019: Sources disagree on the count: Wikipedia 16 (serial and running numbers agree), Railway Gazette International 18. Both kept.
+- RS-076-019: Dimensions come from Wikipedia, which cites Modern Railways (April 1970) and Railway Gazette (6 February 1970).
+- RS-076-019: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-019 (pictures): Kumasi station picture of 2002 shows an old engine whose number cannot be read; not used
+- RS-076-020: The article gives a failure study for all 42 main-line diesels together, so no fault is assigned to this class.
+- RS-076-020: Checker: track_gauge is the gauge of the railway system, not printed for this class.
+- RS-076-020: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-020 (pictures): No class 2601 picture found on Commons; engines 1670 and 1679 are other classes
+- RS-076-021: The misspelling 'two heavy' is in the source.
+- RS-076-021: The museum's drawing roll is dated 1951-1953, before the 1955 build date.
+- RS-076-021: searched, none found: cab, drawing
+- RS-076-021 (pictures): Scan of a printed picture marked public domain by a Flickr user; original source and photographer are not shown
+- RS-076-021 (pictures): The caption says Ghana, but No. 1005 also fits the Nigerian 1001 class; railway not settled. The record covers both
+- RS-076-022: In the museum's wording 'prototype' means the real locomotive that the model copies, not a trial engine.
+- RS-076-022: The museum text runs 'Vulcan Foundry, 1960 model built by Showcroft': 1960 is read as the locomotive's date because the model is dated separately as c.1960.
+- RS-076-022: Checker: track_gauge is the gauge of the railway system, not printed for this class.
+- RS-076-022: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-022 (pictures): No picture confirmed as this class found; the Kosti station engines were not identified as it. A museum model is not a picture of the engine
+- RS-076-023: The maker's release calls them the first AC locomotives used by ENR.
+- RS-076-023: The model code ES40ACi comes only from Wikipedia; the maker's release says 'Evolution Series'.
+- RS-076-023: Related American type ES44AC is RS-013-026; this is a separate export model.
+- RS-076-023: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-023 (pictures): No picture named or numbered as an ES40ACi found on Commons; No. 2160 is captioned Class 66
+- RS-076-024: The museum dates the drawing roll 1960, but its photograph list dates SR406 to 1951/2; the photograph date is used for building.
+- RS-076-024: 'inlcusive' is misspelled in the source.
+- RS-076-024: The count of five is the size of the number range, not a printed total.
+- RS-076-024: An earlier Sudan shunter, SR2 of 1936 by English Electric and Hawthorn Leslie, is in the same photograph list and may be the older form of this design.
+- RS-076-024: Checker: track_gauge is the gauge of the railway system, not printed for this class.
+- RS-076-024: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-024 (pictures): No picture found on Commons
+- RS-076-025: The first ten belong to the 2017 agreement; the opened sources do not say whether the contract for 100 includes them, so no total is given.
+- RS-076-025: The year 2019 comes from the Wikipedia table; the magazine text prints only 'Dec. 5'.
+- RS-076-025: Checker: Wikipedia puts the first ten in November 2019; the trade press of 9 December 2019 says 5 December and is used.
+- RS-076-025: searched, none found: cab, drawing
+- RS-076-025 (pictures): P01 has "Foto: Matthias Hille" written on the picture; the page gives user Matthias-Tf, own work
+- RS-076-026: Only Wikipedia was found and opened for this class; its own references include a Railway Age article of April 1994.
+- RS-076-026: The builder's name was spelled Alsthom at the time.
+- RS-076-026: searched, none found: cab, drawing
+- RS-076-026 (pictures): The picture page says the roof casing holds filters against dust and sand
+- RS-076-027: dropped. True
+- RS-076-028: The country quote names no country; the page's headline does ('Progress Rail locomotives delivered to Tunisia').
+- RS-076-028: Checker: GT42AC is a maker model also reported for Botswana Railways (International Railway Journal, July 2014; compare RS-076-011). This record covers only the metre-gauge Tunisian class with its own numbers.
+- RS-076-028: searched, none found: front, cab, drawing
+- RS-076-028 (pictures): The file is a video; no still picture found
+- RS-076-028 (pictures): Number in the title (659) differs from the number read on the engine in the opening part (661)
+- RS-076-029: GE said similar locomotives were in service in South Africa, but that this design was fitted to Nigeria's axle loads and clearances.
+- RS-076-029: 'NRC 2200 series' is a search name only, not confirmed by an opened source.
+- RS-076-029: searched, none found: side, cab, drawing
+- RS-076-029 (pictures): A 2016 picture at Oshodi, Lagos, shows a similar engine but no number could be read; not listed
+- RS-076-030: No opened source gave the engine power, weight, speed or number ordered. The 310 kW figure in one article is for each traction motor, so it is not entered as locomotive power.
+- RS-076-030: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-030 (pictures): No picture found on Commons
+- RS-076-031: Dates disagree: the maker's page says 1949, Wikipedia's list says 1945-1947, and the maker's later sales list gives 1947 as the order year. The maker's page is used.
+- RS-076-031: The table line for tractive effort prints 36,000 lb maximum and the weight line prints 124 with an unclear unit; neither is entered because the scan did not give a clean sentence.
+- RS-076-031: Not the same as Metropolitan-Vickers main-line diesels Nos. 3001-3012 of about 1945, whose drawings the Science Museum Group holds (see lead).
+- RS-076-031: Source is a maker's or trade-press document of the day, hosted as a scan on a local-history or collector site; the scan text is OCR, so the checker should expect small misprints.
+- RS-076-031: Checker: The maker's sales list may show 12 main-line engines of 1600 hp ordered in 1947, but its scan does not line up; not entered. Wikipedia's list gives a top speed of 75 mph.
+- RS-076-031: searched, none found: side, front, three-quarter, cab, drawing
+- RS-076-031 (pictures): No picture confirmed as this type found on Commons
+- RS-076-032: The U26C model was not first built for Kenya; New Zealand's DX (RS-054-032) is the same model. This record covers the Kenyan classes and their derated engines only.
+- RS-076-032: The count of 36 is the sum of the two printed class totals.
+- RS-076-032: Only Wikipedia was found for this class; the length and weight there are ranges for all U26Cs, so they are left out.
+- RS-076-032: Checker: Kept because classes 93 and 94 are the Kenyan railway's own designated classes with lower power; the U26C model was first built for New Zealand (RS-054-032).
+- RS-076-032: searched, none found: cab, drawing
+- RS-076-032 (pictures): P02: the caption says April 2009 but the page date is 7 January 2009; only the year is used

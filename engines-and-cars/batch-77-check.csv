@@ -1,0 +1,101 @@
+id,field,old value,new value,reason
+RS-077-001,kind,https://railwaywondersoftheworld.com/fairlie-locomotive.html | Steam is used at a pressure of 185 pounds per square inch.,https://vulcan.newton-le-willows.com/vulcan_foundry/articles/mexican%20fairlie.pdf | On one barrel a steam dome is provided,reprint/enthusiast host replaced by a page already cited
+RS-077-001,source_type,reprint of The Engineer,re-written and updated from The Engineer,page credit says so
+RS-077-001,tags,goods,,no source says goods engine
+RS-077-003,tags,goods,,no source states goods service
+RS-077-003,survivors_today,,"No. 40, passed to the museum | http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf",old quote did not show the museum holds it
+RS-077-003,survivors_today,"No. 40 at the Museo Nacional de los Ferrocarriles Mexicanos, Puebla (checked 25 Dec 2026)","No. 40 in the collection of the Museo Nacional de los Ferrocarriles Mexicanos, Puebla (museum page checked 25 Dec 2026)","page says it belongs to the museum, not where it stands"
+RS-077-005,tags,goods,,no source states goods service
+RS-077-006,first_built,"Builder: Orenstein & Koppel, Drewitz, Berlin, Germany, 1910.","This locomotive was built in 1910 in Germany by the Orenstein and Koppel and Arthur Koppel, A.G. companies.",page spells the Builder line differently
+RS-077-007,summary,"The GR-20 class were 2-8-0 freight engines bought by the National Railways of Mexico in a lot of 55, with No. 1150 built by ALCO in 1921. No. 1150 was withdrawn in 1963, later ran in films and tourist trips, and is kept in Puebla.","The GR-20 class were 2-8-0 freight engines bought by the National Railways of Mexico in a lot of 55, with No. 1150 built by ALCO in 1921. No. 1150 was withdrawn in 1963 and is kept in Puebla; two sources give very different lengths for it.",film and tourist use had no fact; tourist and film text belongs to other entries
+RS-077-008,summary,"The QR-1 class were 32 heavy 4-8-4 engines delivered to the National Railways of Mexico in 1946 by ALCO and Baldwin. They mainly pulled freight out of Mexico City, and some were still working in late 1966.","The QR-1 class were 32 heavy 4-8-4 engines delivered to the National Railways of Mexico in 1946 by ALCO and Baldwin. They mainly pulled freight out of Mexico City until the late 1960s, and sources differ on whether 11 or 12 survive.",disagreement between sources now mentioned
+RS-077-009,what_it_pulled,an extraordinarily powerful flexible motor for climbing the steep mountain grades.,an extraordinarily powerful flexible motor for climbing the steep mountain grades,sentence runs on; full stop removed
+RS-077-009,known_faults,violated the principles relating to the conservation of heat.,violated the principles relating to the conservation of heat,full stop not on page
+RS-077-010,kind,"https://en.wikipedia.org/wiki/4-6-4 | single examples from the Chesapeake and Ohio Railway, N de M and Nickel Plate Road","https://sammlung.verkehrshaus.ch/en/collection/item/163720 | Fotoabzug, schwarzweiss. Mexikanische Dampflokomotive der NdeM Nationales de Mexico,",museum source found
+RS-077-010,wheel_arrangement,https://en.wikipedia.org/wiki/4-6-4 | the class NR-1 of the Ferrocarriles Nacionales de México (N de M),"https://sammlung.verkehrshaus.ch/en/collection/item/163720 | Typ 4-6-4, Hudson, Klasse NR-1, Lok-Nr. 2703.",museum source found
+RS-077-010,name,,"class NR-1, No. 2703 | https://sammlung.verkehrshaus.ch/en/collection/item/163720",museum source found
+RS-077-010,maker,,"ALCO, Schenectady Works | https://sammlung.verkehrshaus.ch/en/collection/item/163720",museum source found
+RS-077-010,number_built,,sister engines 2700-2703 (museum note) | https://sammlung.verkehrshaus.ch/en/collection/item/163720,disagrees with Wikipedia; both kept
+RS-077-010,maker,American Locomotive Company (ALCO),"American Locomotive Company (ALCO), Schenectady Works",museum source found
+RS-077-010,number_built,10 (class total),"10 (class total, Wikipedia); a museum note lists only Nos. 2700-2703 as identical",sources differ
+RS-077-010,summary,The NR-1 class were ten 4-6-4 engines built by ALCO in 1937 for the National Railways of Mexico. No. 2708 is preserved.,"The NR-1 class were 4-6-4 engines built by ALCO in 1937 for the National Railways of Mexico, and No. 2708 is preserved. Wikipedia counts ten, Nos. 2700 to 2709, while a museum photo note lists only Nos. 2700 to 2703 as identical.",disagreement mentioned
+RS-077-012,summary,"Nos. 274 and 275 were narrow-gauge 4-6-0 engines built by Baldwin in May 1925 for work in Yucatán. Both were bought in 1969 for Disney, rebuilt, and run today as Walt Disney World Railroad Nos. 1 and 3.","Nos. 274 and 275 were narrow-gauge 4-6-0 engines built by Baldwin in May 1925 that worked in Yucatán. Disney acquired them after a 1969 search and they run, rebuilt, as Walt Disney World Railroad Nos. 1 and 3; sources differ on whether they burned wood or oil.","built ""for"" Yucatán not stated; fuel disagreement mentioned"
+RS-077-012,maker,https://en.wikipedia.org/wiki/Walt_Disney_World_Railroad | four locomotives built by Baldwin Locomotive Works (BLW) could potentially be salvaged,https://www.trains.com/?p=18601 | where they selected Baldwin Ten-Wheel-ers Nos. 274 and 275,old quote did not name these engines
+RS-077-012,survivors_today,,No. 274 is Walt Disney World No. 1 | https://trains.com/?p=18632,link between old and new number was unsourced
+RS-077-013,summary,"No. 260 was a narrow-gauge 2-6-0 built by Baldwin in September 1928 for work in Yucatán. It was sold to Disney in 1969 and runs, rebuilt, as Lilly Belle at Walt Disney World.","No. 260 was a narrow-gauge 2-6-0 built by Baldwin in September 1928 that worked in Yucatán. Disney acquired it after a 1969 search and it runs, rebuilt, as Lilly Belle at Walt Disney World; sources differ on whether it burned wood or oil.","built ""for"" Yucatán not stated; fuel disagreement mentioned"
+RS-077-013,survivors_today,,No. 260 is Walt Disney World No. 2 Lilly Belle | https://trains.com/?p=18632,link between old and new number was unsourced
+RS-077-014,summary,No. 251 was a narrow-gauge 4-4-0 built by Baldwin in February 1916 and still at work in Yucatán when Disney's buyers chose it in 1969. It was rebuilt as Roy O. Disney for the Walt Disney World Railroad.,No. 251 was a narrow-gauge 4-4-0 built by Baldwin in February 1916 and still in service in Yucatán when Disney's buyers chose it. It was rebuilt as Roy O. Disney for the Walt Disney World Railroad; sources differ on whether it burned wood or oil.,fuel disagreement mentioned
+RS-077-014,survivors_today,,No. 251 is Walt Disney World No. 4 Roy O. Disney | https://trains.com/?p=18632,link between old and new number was unsourced
+RS-077-015,maker,construida en los talleres ferroviarios de Acámbaro.,construida en los talleres ferroviarios de Acámbaro,"page has a comma, not a full stop"
+RS-077-012,survivors_today,,No. 275 is No. 3 | trn-i0110.pdf,link between old and new number was unsourced
+RS-077-017,tags,single-driver;preserved;one-off,single-driver;preserved,tags matched to the facts
+RS-077-017,country (fact),Cuba | Reliquias centenarias del patrimonio cultural cubano,,article title does not show the first country
+RS-077-017,country (fact),,"Cuba | La Junta, primera del ferrocarril de Matanzas",fact added from page opened by checker
+RS-077-017,survivors_today,"This engine: on show at Cristina station (railway museum), Havana, per a 2018 article; read December 25, 2026","This engine, in Havana: at Cristina station (railway museum) per a 2018 article; at the Central Station per EcuRed (undated); read December 25, 2026",sources disagree on place; both kept
+RS-077-017,survivors_today (fact),,"At Havana Central Station (EcuRed, undated) | Está ubicada en la Calle Egido, Estación Central de Ferrocarriles de La Habana.",fact added from page opened by checker
+RS-077-017,summary,"La Junta is a 4-2-2 steam locomotive that Rogers built for the Matanzas railway in Cuba, bought in 1843 for 6,700 dollars. It was on show in Havana in 2018; sources date its building to 1842 or 1843.","La Junta is a 4-2-2 steam locomotive built by Rogers and bought in early 1843 for the Matanzas railway in Cuba for 6,700 dollars. Sources differ on its building year (1842 or 1843) and on which Havana station it stands in.",both disagreements stated
+RS-077-018,country (fact),Panama | had just returned from the Panama Canal Zone,,weak quote replaced
+RS-077-018,country (fact),,Panama | so instrumental in the construction of the Panama Canal,fact added from page opened by checker
+RS-077-018,first_built,,1906,stated by the library record
+RS-077-018,first_built (fact),,1906 | steam locomotive that was born here in 1906,fact added from page opened by checker
+RS-077-018,survivors_today (fact),,Returned to Paterson in 1979 | to its final resting place in the New Paterson Museum,fact added from page opened by checker
+RS-077-018,summary,"No. 299 is a 2-6-0 steam locomotive sold to the Panama Railroad for $11,307 and used on Panama Canal construction. It was recorded in Paterson, New Jersey, in 2010.","No. 299 is a 2-6-0 steam locomotive of 1906, sold to the Panama Railroad for $11,307 and used on Panama Canal construction. It came back to Paterson, New Jersey, in 1979 and was recorded there in 2010.",restated from facts
+RS-077-019,kind (fact),steam | la primera locomotora articulada,,quote does not show steam
+RS-077-019,kind (fact),,steam | las locomotoras de vapor antiguas,fact added from page opened by checker
+RS-077-019,first_built quote,fueron construidas para A.R.R. entre noviembre de 1904 y enero de 1905,entre noviembre de 1904 y enero de 1905,literal text
+RS-077-019,last_built quote,fueron construidas para A.R.R. entre noviembre de 1904 y enero de 1905,entre noviembre de 1904 y enero de 1905,literal text
+RS-077-019,length,,about 42 ft (engine and tender),on the museum page
+RS-077-019,length (fact),,about 42 ft (engine and tender) | unos 42 pies de largo (locomotora y tender),fact added from page opened by checker
+RS-077-019,capacity,,"2,200 gallons of water, 5 tons of coal (kinds of gallon and ton not stated)",on the museum page
+RS-077-019,capacity (fact),,"2,200 gallons of water, 5 tons of coal (kinds of gallon and ton not stated) | 2,200 galones de agua y 5 toneladas de carbón",fact added from page opened by checker
+RS-077-019,fuel_or_current,,coal,on the museum page
+RS-077-019,fuel_or_current (fact),,coal | 5 toneladas de carbón,fact added from page opened by checker
+RS-077-019,summary,"Baldwin built four 0-6-6-0 Mallets, Nos. 35 to 38, for the American Railroad Company of Porto Rico between November 1904 and January 1905. They weighed about 53 tons, hauled sugar cane and were rebuilt as 2-8-0s in 1916-1918.","Baldwin built four 0-6-6-0 Mallets, Nos. 35 to 38, for the American Railroad Company of Porto Rico between November 1904 and January 1905. They weighed about 53 tons, were seen hauling sugar cane, and were converted to 2-8-0s between 1916 and 1918.",cane haulage rests on a photo caption
+RS-077-020,kind (fact),"steam | the last steam Locomotive, engine 42, still stands unknown to the general public",,"quote is about another engine, which the same page calls a diesel"
+RS-077-020,kind (fact),,"steam | Old Steam Engine, San Fernando",fact added from page opened by checker
+RS-077-020,first_built (fact),,1894 | TGR Engine No 11 of 1894,fact added from page opened by checker
+RS-077-020,summary,"No. 11 is a 20-ton 4-4-0T built by Kitson of Leeds for the Trinidad Government Railway; sources give 1894 or 1895. It has been on display at Harris Promenade, San Fernando, since 1966.","No. 11 is a 20-ton 4-4-0T steam locomotive built by Kitson of Leeds for the Trinidad Government Railway; sources give 1894 or 1895. It was placed on display at Harris Promenade, San Fernando, in 1966.",wording
+RS-077-021,maker,,"Hunslet, Leeds (works number 1540)",named on the trust page
+RS-077-021,maker (fact),,"Hunslet, Leeds (works number 1540) | Picton (Hunslet 1540 of 1927)",fact added from page opened by checker
+RS-077-021,maker (fact),,"Hunslet, Leeds | Built 1927, at Leeds",fact added from page opened by checker
+RS-077-021,number_built,,"3 (one batch, for a sugar mill in Trinidad)",literal quote obtained
+RS-077-021,number_built (fact),,"3 (one batch, for a sugar mill in Trinidad) | one of a batch of three built for export to a sugar mill in Trinidad",fact added from page opened by checker
+RS-077-021,track_gauge,,standard gauge,literal quote obtained
+RS-077-021,track_gauge (fact),,standard gauge | Picton is for standard gauge track,fact added from page opened by checker
+RS-077-021,length,,31 ft 9 in over buffers,on the trust page
+RS-077-021,length (fact),,"31 ft 9 in over buffers | Length over buffers 31' 9""",fact added from page opened by checker
+RS-077-021,tags,tank;industrial;preserved,tank;industrial;preserved;standard-gauge,tags matched to the facts
+RS-077-021,summary,Picton is a 2-6-2T steam locomotive built at Leeds in 1927 that worked at the Usine Sainte Madeleine sugar plantation in Trinidad. It weighs 52 tons 9 cwt in working order and is now held by the Middleton Railway Trust.,"Picton is a standard-gauge 2-6-2T steam locomotive, one of three that Hunslet of Leeds built for a sugar mill in Trinidad, dated 1927. It is 31 ft 9 in long over buffers, weighs 52 tons 9 cwt in working order and is now at the Middleton Railway.",new facts
+RS-077-022,track_gauge,,2 ft 6 in (as preserved),table cell in Wikipedia
+RS-077-022,track_gauge (fact),,2 ft 6 in (as preserved) | 2 ft 6 in (762 mm),fact added from page opened by checker
+RS-077-022,tags,industrial;preserved,industrial;preserved;narrow-gauge,tags matched to the facts
+RS-077-022,kind (fact),steam | modified Matary with Huxley boiler,,better quote from the owner used
+RS-077-022,kind (fact),,steam | Joan re-entered service in 2011 with a new boiler,fact added from page opened by checker
+RS-077-023,record,Jamaica Railway 0-8-0T (Nasmyth Wilson drawing 54932),,Rests only on a Nasmyth Wilson drawing; no opened page shows that the engine was built.
+RS-077-024,record,Jamaica Railway 4-8-2 (Nasmyth Wilson drawing 56697),,Rests only on a Nasmyth Wilson drawing; no opened page shows that the engine was built.
+RS-077-025,record,Jamaica Railway 4-8-0 (Nasmyth Wilson drawing 58323),,Rests only on a Nasmyth Wilson drawing; no opened page shows that the engine was built.
+RS-077-026,name,Guatemala 1948 Baldwin Mikado (Nos. 204 and 205),Guatemala 1948 Baldwin Mikado (No. 204),the maker and wheel arrangement of No. 205 are not stated by any source
+RS-077-026,other_names,FEGUA 204;IRCA Mikado,FEGUA 204,owner IRCA not stated by the opened sources
+RS-077-026,tags,narrow-gauge;preserved,narrow-gauge,tags matched to the facts
+RS-077-026,summary,These are 914 mm gauge 2-8-2 steam locomotives built by Baldwin in 1948 and used in Guatemala. No. 204 was still hauling a special train in 2005.,"No. 204 is a 2-8-2 steam locomotive built by Baldwin in 1948 and used on the 914 mm gauge railway of Guatemala. It hauled a special train there on March 18, 2005.",limited to No. 204
+RS-077-026,kind (fact),"steam | la locomotora a vapor No. 205, de 1948, que en ese momento aún operaba",,quote is about No. 205
+RS-077-026,kind (fact),,steam | with a special steampowered train,fact added from page opened by checker
+RS-077-027,railroad,Ferrocarril al Pacífico,"Northern Railway, then the Pacific line from 1910",the 2020 article names the earlier user
+RS-077-027,railroad (fact),Ferrocarril al Pacífico | transportó mercancías y pasajeros hacia el Pacífico,,value restated
+RS-077-027,railroad (fact),,Northern Railway (first) | al principio prestó servicio para la Northern Railway,fact added from page opened by checker
+RS-077-027,railroad (fact),,"Pacific line, from 1910 | a partir de 1910, transportó mercancías y pasajeros hacia el Pacífico",fact added from page opened by checker
+RS-077-027,summary,María Cecilia is a steam locomotive built by Dickson in 1898 that carried goods and passengers on Costa Rica's Pacific railway. It was on display in the station gardens in San José in 2016.,María Cecilia is a steam locomotive built by Dickson in 1898 that first served the Northern Railway in Costa Rica and carried goods and passengers towards the Pacific from 1910. It was on display in the gardens of the Pacific Railway station in 2016.,first user added
+RS-077-028,known_faults (fact),said to be too heavy for the track | The 27-tonne locomotive was also said to be overweight for the track,,the newspaper does not name the Vulcan engines; the link was inferred
+RS-077-028,known_faults,said to be too heavy for the track,,unproved for this class
+RS-077-028,replaced_by (fact),"Baldwin engine, after the 1890s change of gauge | replaced the old engine with a Baldwin one from Philadelphia.",,the newspaper does not name the Vulcan engines; the link was inferred
+RS-077-028,replaced_by,"Baldwin engine, after the 1890s change of gauge",,unproved for this class
+RS-077-028,wheel_arrangement (fact),,2-6-2 tender engine (Wikipedia) | Two 2-6-2 tender locomotives from the Vulcan Foundry,fact added from page opened by checker
+RS-077-028,wheel_arrangement,2-6-2 tank,2-6-2 tank (2007 paper); 2-6-2 with tender (Wikipedia),disagreement shown
+RS-077-028,summary,"The Barbados Railway had two 2-6-2 tank engines from the Vulcan Foundry on its 3 ft 6 in gauge line. They weighed 27 tons 6 cwt in running order, were said to be too heavy for the track, and gave way to a Baldwin engine.","The Barbados Railway, opened as a 3 ft 6 in gauge line, had two 2-6-2 engines from the Vulcan Foundry that weighed 27 tons 6 cwt in running order. A 2007 paper calls them tank engines, while Wikipedia calls them tender engines.",disagreement stated
+RS-077-030,record,No. 1850 (Doña Bella),,Not confirmed as first built for Cuba: no source names the first buyer of Baldwin 61888.
+RS-077-031,record,No. 1910 (Doña Flor),,Not confirmed as first built for Cuba: no source names the first buyer; other lists give 1925 and an earlier owner.
+RS-077-032,maker (fact),Baldwin Locomotive Works | fabricado por Baldwin Locomotive Works,,general sentence replaced by one naming the engine
+RS-077-032,maker (fact),,"Baldwin Locomotive Works | la locomotora 1112, marca Baldwing y fabricada en 1878",fact added from page opened by checker
+RS-077-032,survivors_today (fact),,"In El Agrimensor park, Havana, in December 2025 | la locomotora 1112, marca Baldwing y fabricada en 1878",fact added from page opened by checker
+RS-077-032,survivors_today,"In El Agrimensor park, Havana (2018 article); read December 25, 2026","No. 1112, in El Agrimensor park, Havana (news report, December 17, 2025); read December 25, 2026",newer source
+RS-077-032,summary,"No. 1112, known as El Cuatrico, is a coal-burning 0-4-2T built by Baldwin in 1878 that belonged to the Rubén Martínez Villena sugar mill in Cuba. It stood in El Agrimensor park, Havana, in 2018.","No. 1112, known as El Cuatrico, is a coal-burning 0-4-2T built by Baldwin in 1878 that belonged to the Rubén Martínez Villena sugar mill in Cuba. It stood in El Agrimensor park, Havana, in 2025.",newer source

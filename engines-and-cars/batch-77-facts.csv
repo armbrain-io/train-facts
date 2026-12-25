@@ -1,7 +1,7 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 RS-077-001,name,"class R-3, Nos. 183-185",,1911,https://en.wikipedia.org/wiki/Fairlie_locomotive,Wikipedia,R-3,
 RS-077-001,name,Nos. 183-185,,1911,https://en.wikipedia.org/wiki/Fairlie_locomotive,Wikipedia,183-185,
-RS-077-001,kind,steam,,1913,https://railwaywondersoftheworld.com/fairlie-locomotive.html,book of the day,Steam is used at a pressure of 185 pounds per square inch.,
+RS-077-001,kind,steam,,1911,https://vulcan.newton-le-willows.com/vulcan_foundry/articles/mexican%20fairlie.pdf,other site,On one barrel a steam dome is provided,
 RS-077-001,country,Mexico,,1911,https://vulcan.newton-le-willows.com/vulcan_foundry/articles/mexican%20fairlie.pdf,other site,"to the order of Messrs. Rendel and Robertson, Westminster, for the Mexican Railway.",
 RS-077-001,railroad,Mexican Railway,,1911,https://vulcan.newton-le-willows.com/vulcan_foundry/articles/mexican%20fairlie.pdf,other site,"to the order of Messrs. Rendel and Robertson, Westminster, for the Mexican Railway.",
 RS-077-001,maker,Vulcan Foundry,,1911,https://vulcan.newton-le-willows.com/vulcan_foundry/articles/mexican%20fairlie.pdf,other site,"The Vulcan Foundry, Limited, of Newton-le-Willows, has recently built a powerful Fairlie type locomotive",
@@ -62,6 +62,7 @@ RS-077-003,pulling_force,110.4,kN,,http://www.imagimatica.com.mx/GUIA/propuesta_
 RS-077-003,fuel_or_current,changed from coal to oil,,,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,"en lugar de quemar carbón de piedra, quemara aceite",so that instead of burning coal it would burn oil
 RS-077-003,retired,1956,,1956,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,Retiro de servicio: 1956.,Withdrawn from service: 1956.
 RS-077-003,survivors_today,"No. 40, at the museum",,,https://patrimonioferrocarrilero.cultura.gob.mx/mnfm-equipo-rodante-historico/locomotora-de-vapor-fcm-40/,museum,es la más antigua que se conserva del Ferrocarril Mexicano.,it is the oldest that survives from the Ferrocarril Mexicano.
+RS-077-003,survivors_today,"No. 40, passed to the museum",,1988,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,cuando se decidió que pasara a custodia de este Museo,when it was decided that it should pass into the care of this Museum
 RS-077-004,name,"NdeM 650, class E-1",,,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,Clase: E-1,Class: E-1
 RS-077-004,kind,steam,,,https://miradaferroviaria.cultura.gob.mx/files/revistas/mf_33.pdf,museum,se rescataron las locomotoras de vapor 650 y 1150,the steam locomotives 650 and 1150 were rescued
 RS-077-004,country,Mexico,,,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,corrió en las líneas del Ferrocarril de Veracruz al Istmo,it ran on the lines of the Ferrocarril de Veracruz al Istmo
@@ -94,7 +95,7 @@ RS-077-006,country,Mexico,,1910,https://www.hmdb.org/m.asp?m=111423,museum,It wa
 RS-077-006,railroad,"War and Navy Secretariat, 1910",,1910,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,"vendida por su fabricante, en octubre de 1910, a la Secretaría de Guerra y Marina","sold by its maker, in October 1910, to the War and Navy Secretariat"
 RS-077-006,railroad,"Ferrocarriles Nacionales de México, 1917",,1917,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,"dio servicio a la empresa Ferrocarriles Nacionales de México, que la puso en servicio en 1917","it served the National Railways of Mexico, which put it into service in 1917"
 RS-077-006,maker,"Orenstein & Koppel, works no. 4339",,1910,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,"Constructor: Orenstein & Koppel – Arthur Koppel A.G., No. 4339, Drewitz, Berlín, Alemania, 1910.","Builder: Orenstein & Koppel - Arthur Koppel A.G., No. 4339, Drewitz, Berlin, Germany, 1910."
-RS-077-006,first_built,1910,,1910,https://www.hmdb.org/m.asp?m=111423,museum,"Builder: Orenstein & Koppel, Drewitz, Berlin, Germany, 1910.",
+RS-077-006,first_built,1910,,1910,https://www.hmdb.org/m.asp?m=111423,museum,"This locomotive was built in 1910 in Germany by the Orenstein and Koppel and Arthur Koppel, A.G. companies.",
 RS-077-006,wheel_arrangement,0-4-2T,,,https://www.hmdb.org/m.asp?m=111423,museum,"Type: 0-4-2T (0 trolley wheels, 4 drive wheels and 2 drag wheels, with water tank included).",
 RS-077-006,track_gauge,1.435 m,m,,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,Vía: ancha de 1.435 m.,"Track: standard (wide), 1.435 m."
 RS-077-006,length,7.74 m,m,,http://www.imagimatica.com.mx/GUIA/propuesta_20160329/Catalogo_de_coleccion.pdf,museum,Longitud: 7.74 m.,Length: 7.74 m.
@@ -160,22 +161,25 @@ RS-077-009,last_built,1892,,1892,https://catskillarchive.com/rrextra/odcuri.Html
 RS-077-009,number_built,3,,1892,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,which was one of three built in 1892.,
 RS-077-009,wheel_arrangement,like two 2-6-0 engines cab to cab,,,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,It looks like two Mogul—2-6-0—locomotives fastened cab to cab.,
 RS-077-009,wheel_arrangement,six driving wheels and a guide pair in each bogie,,1893,https://patents.google.com/patent/US493776,patent,six driving wheels 21 and a pair of guide or pony truck wheels,
-RS-077-009,what_it_pulled,meant for steep mountain grades,,,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,an extraordinarily powerful flexible motor for climbing the steep mountain grades.,
-RS-077-009,known_faults,heat-wasting cylinder layout,,1907,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,violated the principles relating to the conservation of heat.,
+RS-077-009,what_it_pulled,meant for steep mountain grades,,,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,an extraordinarily powerful flexible motor for climbing the steep mountain grades,
+RS-077-009,known_faults,heat-wasting cylinder layout,,1907,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,violated the principles relating to the conservation of heat,
 RS-077-009,known_faults,partly dismantled to pass tunnels,,,https://tekniskkulturarv.dk/book/1a639da4-672f-4caa-a5c3-8d5d8b4b1340?page=229,museum,partly dismantled in order to get them through certain tunnels.,
 RS-077-009,retired,changed to accepted forms after a few years,,,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,after a few years of unsatisfactory service they were changed to accepted forms.,
 RS-077-009,why_replaced,unsatisfactory service,,,https://catskillarchive.com/rrextra/odcuri.Html,book of the day,after a few years of unsatisfactory service they were changed to accepted forms.,
 RS-077-010,name,"class NR-1, Nos. 2700-2709",,1937,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,the class NR-1 of the Ferrocarriles Nacionales de México (N de M),
 RS-077-010,name,Nos. 2700-2709,,1937,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,2700–2709,
-RS-077-010,kind,steam,,,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,"single examples from the Chesapeake and Ohio Railway, N de M and Nickel Plate Road",
+RS-077-010,kind,steam,,1937,https://sammlung.verkehrshaus.ch/en/collection/item/163720,museum,"Fotoabzug, schwarzweiss. Mexikanische Dampflokomotive der NdeM Nationales de Mexico,","Photographic print, black and white. Mexican steam locomotive of the NdeM Nationales de Mexico,"
 RS-077-010,country,Mexico,,,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,the class NR-1 of the Ferrocarriles Nacionales de México (N de M),
 RS-077-010,railroad,Ferrocarriles Nacionales de México,,,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,the class NR-1 of the Ferrocarriles Nacionales de México (N de M),
 RS-077-010,maker,ALCO,,1937,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,ALCO,
 RS-077-010,first_built,1937,,1937,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,1937,
 RS-077-010,last_built,1937,,1937,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,1937,
 RS-077-010,number_built,10,,1937,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,10,
-RS-077-010,wheel_arrangement,4-6-4 (class listed on the 4-6-4 page),,,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,the class NR-1 of the Ferrocarriles Nacionales de México (N de M),
+RS-077-010,wheel_arrangement,4-6-4,,1937,https://sammlung.verkehrshaus.ch/en/collection/item/163720,museum,"Typ 4-6-4, Hudson, Klasse NR-1, Lok-Nr. 2703.","Type 4-6-4, Hudson, class NR-1, engine no. 2703."
 RS-077-010,survivors_today,No. 2708,,2026,https://en.wikipedia.org/wiki/4-6-4,Wikipedia,2708 preserved.,
+RS-077-010,name,"class NR-1, No. 2703",,1937,https://sammlung.verkehrshaus.ch/en/collection/item/163720,museum,"Typ 4-6-4, Hudson, Klasse NR-1, Lok-Nr. 2703.","Type 4-6-4, Hudson, class NR-1, engine no. 2703."
+RS-077-010,maker,"ALCO, Schenectady Works",,1937,https://sammlung.verkehrshaus.ch/en/collection/item/163720,museum,Gebaut im Alco-Werk Schenectady.,Built at the Alco works in Schenectady.
+RS-077-010,number_built,sister engines 2700-2703 (museum note),,1937,https://sammlung.verkehrshaus.ch/en/collection/item/163720,museum,Baugleiche Loks mit den Nr. 2700 - 2703.,Identical engines with the numbers 2700-2703.
 RS-077-011,name,NdeM narrow-gauge simple 2-6-6-2,,,https://en.wikipedia.org/wiki/2-6-6-2,Wikipedia,NdeM purchased ten simple (non-compound) narrow gauge (3 feet) 2-6-6-2 engines between 1928 and 1936,
 RS-077-011,kind,steam,,,https://en.wikipedia.org/wiki/2-6-6-2,Wikipedia,NdeM purchased ten simple (non-compound) narrow gauge (3 feet) 2-6-6-2 engines between 1928 and 1936,
 RS-077-011,country,Mexico,,,https://en.wikipedia.org/wiki/2-6-6-2,Wikipedia,both standard and narrow gauge engines for the National Railways of Mexico in the 1930s,
@@ -195,11 +199,13 @@ RS-077-012,survivors_today,"both, at Walt Disney World",,2026,https://en.wikiped
 RS-077-012,kind,steam,,1969,https://www.trains.com/?p=18601,magazine,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-012,country,Mexico (Yucatán),,1969,https://www.trains.com/?p=18601,magazine,"In 1969, Broggie discovered a fleet of Baldwins stored in Merida, Mexico, on the Yucatán Peninsula.",
 RS-077-012,railroad,Ferrocarriles Unidos de Yucatán,,,https://www.trains.com/?p=18601,magazine,Officials of the fast dieselizing Ferrocarriles Unidos de Yucatán Railway took Broggie and Vilmer,
-RS-077-012,maker,Baldwin,,,https://en.wikipedia.org/wiki/Walt_Disney_World_Railroad,Wikipedia,four locomotives built by Baldwin Locomotive Works (BLW) could potentially be salvaged,
+RS-077-012,maker,Baldwin,,1925,https://www.trains.com/?p=18601,magazine,where they selected Baldwin Ten-Wheel-ers Nos. 274 and 275,
 RS-077-012,track_gauge,36 in,in,,https://www.trains.com/?p=18601,magazine,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-012,track_gauge,914,mm,,https://www.trains.com/?p=18601,converted,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-012,fuel_or_current,wood,,,https://www.trains.com/?p=18601,magazine,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-012,fuel_or_current,"bunker oil, per Wikipedia",,,https://en.wikipedia.org/wiki/Walt_Disney_World_Railroad,Wikipedia,to burn ultra-low-sulfur diesel oil instead of bunker oil.,
+RS-077-012,survivors_today,No. 274 is Walt Disney World No. 1,,,https://trains.com/?p=18632,magazine,"No. 274 became Walt Disney World Railroad No. 1, the Walter E. Disney",
+RS-077-012,survivors_today,No. 275 is Walt Disney World No. 3,,,https://www.trains.com/wp-content/uploads/2020/10/trn-i0110.pdf,magazine,No. 3 (top) is a 4-6-0 that was No. 275 when it operated in Mexico;,
 RS-077-013,name,No. 260,,1928,https://www.trains.com/?p=18601,magazine,"Mogul No. 260, built in September 1928; and still-in-service American-type No. 251, built in February 1916.",
 RS-077-013,first_built,September 1928,,1928,https://www.trains.com/?p=18601,magazine,"Mogul No. 260, built in September 1928; and still-in-service American-type No. 251, built in February 1916.",
 RS-077-013,wheel_arrangement,2-6-0,,,https://en.wikipedia.org/wiki/Walt_Disney_World_Railroad,Wikipedia,2-6-0 (Mogul),
@@ -212,6 +218,7 @@ RS-077-013,track_gauge,36 in,in,,https://www.trains.com/?p=18601,magazine,"The f
 RS-077-013,track_gauge,914,mm,,https://www.trains.com/?p=18601,converted,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-013,fuel_or_current,wood,,,https://www.trains.com/?p=18601,magazine,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-013,fuel_or_current,"bunker oil, per Wikipedia",,,https://en.wikipedia.org/wiki/Walt_Disney_World_Railroad,Wikipedia,to burn ultra-low-sulfur diesel oil instead of bunker oil.,
+RS-077-013,survivors_today,No. 260 is Walt Disney World No. 2 Lilly Belle,,,https://trains.com/?p=18632,magazine,"Mogul No. 260 became No. 2, the Lilly Belle, named in honor of Walt's wife, Lillian Disney",
 RS-077-014,name,No. 251,,1916,https://www.trains.com/?p=18601,magazine,"Mogul No. 260, built in September 1928; and still-in-service American-type No. 251, built in February 1916.",
 RS-077-014,first_built,February 1916,,1916,https://www.trains.com/?p=18601,magazine,"Mogul No. 260, built in September 1928; and still-in-service American-type No. 251, built in February 1916.",
 RS-077-014,wheel_arrangement,4-4-0,,,https://en.wikipedia.org/wiki/Walt_Disney_World_Railroad,Wikipedia,4-4-0 (American),
@@ -224,12 +231,13 @@ RS-077-014,track_gauge,36 in,in,,https://www.trains.com/?p=18601,magazine,"The f
 RS-077-014,track_gauge,914,mm,,https://www.trains.com/?p=18601,converted,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-014,fuel_or_current,wood,,,https://www.trains.com/?p=18601,magazine,"The four 36-inch gauge wood-burners cost Disney $8,000 apiece.",
 RS-077-014,fuel_or_current,"bunker oil, per Wikipedia",,,https://en.wikipedia.org/wiki/Walt_Disney_World_Railroad,Wikipedia,to burn ultra-low-sulfur diesel oil instead of bunker oil.,
+RS-077-014,survivors_today,No. 251 is Walt Disney World No. 4 Roy O. Disney,,,https://trains.com/?p=18632,magazine,"American 251 became No. 4, named Roy O. Disney after Walt's brother and business partner.",
 RS-077-015,name,"No. 296, Fidelita",,1944,https://periodicocorreo.com.mx/municipios/2026/jun/14/celebran-82-anos-de-la-fidelita-la-locomotora-construida-en-talleres-ferroviarios-de-acambaro-159291.html,magazine,cuando fue inaugurada oficialmente la locomotora 296,when locomotive 296 was officially inaugurated
 RS-077-015,name,No. 295,,1942,https://periodicocorreo.com.mx/municipios/2026/jun/14/celebran-82-anos-de-la-fidelita-la-locomotora-construida-en-talleres-ferroviarios-de-acambaro-159291.html,magazine,"Dos años antes había nacido la locomotora 295, producto también de la iniciativa y liderazgo del maestro mecánico José Cardoso.","Two years earlier locomotive 295 had been born, also a product of the initiative and leadership of master mechanic José Cardoso."
 RS-077-015,kind,steam,,,https://notus.com.mx/cumple-80-anos-la-fidelita-locomotora-orgullo-de-acambaro/,magazine,una máquina a vapor construida por el genio mexicano,a steam engine built by Mexican genius
 RS-077-015,country,Mexico,,,https://miradaferroviaria.cultura.gob.mx/files/revistas/mf_33.pdf,museum,"en 1942 en Acámbaro, Guanajuato, la 295, en 1944 la 296 en los mismos talleres","in 1942 at Acámbaro, Guanajuato, No. 295, in 1944 No. 296 at the same workshops"
 RS-077-015,railroad,Ferrocarril Interoceánico (later work),,,https://periodicocorreo.com.mx/municipios/2026/jun/14/celebran-82-anos-de-la-fidelita-la-locomotora-construida-en-talleres-ferroviarios-de-acambaro-159291.html,magazine,para continuar operando en el Ferrocarril Interoceánico.,to continue working on the Interoceanic Railway.
-RS-077-015,maker,Acámbaro workshops,,,https://periodicocorreo.com.mx/municipios/2026/jun/14/celebran-82-anos-de-la-fidelita-la-locomotora-construida-en-talleres-ferroviarios-de-acambaro-159291.html,magazine,construida en los talleres ferroviarios de Acámbaro.,built in the railway workshops of Acámbaro.
+RS-077-015,maker,Acámbaro workshops,,,https://periodicocorreo.com.mx/municipios/2026/jun/14/celebran-82-anos-de-la-fidelita-la-locomotora-construida-en-talleres-ferroviarios-de-acambaro-159291.html,magazine,construida en los talleres ferroviarios de Acámbaro,built in the railway workshops of Acámbaro.
 RS-077-015,designer,"José Cardoso, master mechanic",,,https://periodicocorreo.com.mx/municipios/2026/jun/14/celebran-82-anos-de-la-fidelita-la-locomotora-construida-en-talleres-ferroviarios-de-acambaro-159291.html,magazine,"Dos años antes había nacido la locomotora 295, producto también de la iniciativa y liderazgo del maestro mecánico José Cardoso.","Two years earlier locomotive 295 had been born, also a product of the initiative and leadership of master mechanic José Cardoso."
 RS-077-015,first_built,1942 (No. 295),,1942,https://miradaferroviaria.cultura.gob.mx/files/revistas/mf_33.pdf,museum,"en 1942 en Acámbaro, Guanajuato, la 295, en 1944 la 296 en los mismos talleres","in 1942 at Acámbaro, Guanajuato, No. 295, in 1944 No. 296 at the same workshops"
 RS-077-015,last_built,1944 (No. 296),,1944,https://miradaferroviaria.cultura.gob.mx/files/revistas/mf_33.pdf,museum,"en 1942 en Acámbaro, Guanajuato, la 295, en 1944 la 296 en los mismos talleres","in 1942 at Acámbaro, Guanajuato, No. 295, in 1944 No. 296 at the same workshops"
@@ -248,7 +256,6 @@ RS-077-016,first_built,1950,,1950,https://miradaferroviaria.cultura.gob.mx/files
 RS-077-016,track_gauge,standard gauge,,1950,https://miradaferroviaria.cultura.gob.mx/files/revistas/mf_33.pdf,museum,"fue puesta en servicio la locomotora de vapor 903, de vía ancha,","the standard-gauge steam locomotive 903 was put into service,"
 RS-077-017,name,La Junta,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"La Junta, primera del ferrocarril de Matanzas","La Junta, first of the Matanzas railway"
 RS-077-017,kind,steam,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,las locomotoras a vapor,the steam locomotives
-RS-077-017,country,Cuba,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,Reliquias centenarias del patrimonio cultural cubano,Century-old relics of Cuban cultural heritage
 RS-077-017,railroad,Empresa del Ferro-Carril de Matanzas,,,https://www.ecured.cu/La_Junta_(Locomotora),other site,para la Empresa del Ferro-Carril de Matanzas,for the Matanzas Railway Company
 RS-077-017,maker,Rogers (Thomas Rogers),,,https://www.ecured.cu/La_Junta_(Locomotora),other site,Su constructor fue Thomas Rogers,Its builder was Thomas Rogers
 RS-077-017,first_built,1842 (EcuRed); a 2018 journal article dates it 1843,,1842,https://www.ecured.cu/La_Junta_(Locomotora),other site,fue construida en el año 1842,it was built in the year 1842
@@ -256,28 +263,35 @@ RS-077-017,first_built,1843,,1843,https://santiago.uo.edu.cu/index.php/stgo/arti
 RS-077-017,price_new,"6,700 dollars (1843)",dollars,1843,https://www.ecured.cu/La_Junta_(Locomotora),other site,a principios de 1843 por 6 700 dólares,"in early 1843 for 6,700 dollars"
 RS-077-017,wheel_arrangement,4-2-2,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,tipo 4-2-2,type 4-2-2
 RS-077-017,survivors_today,"This engine: on show at Cristina station (railway museum), Havana, per a 2018 article; read December 25, 2026",,2018,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"en exhibición en la Estación Cristina, en la provincia La Habana.","on display at Cristina Station, in Havana province."
+RS-077-017,country,Cuba,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"La Junta, primera del ferrocarril de Matanzas","La Junta, first of the Matanzas railway"
+RS-077-017,survivors_today,"At Havana Central Station (EcuRed, undated)",,,https://www.ecured.cu/La_Junta_(Locomotora),other site,"Está ubicada en la Calle Egido, Estación Central de Ferrocarriles de La Habana.","It is located on Egido Street, Havana Central Railway Station."
 RS-077-018,name,Panama Canal construction Mogul No. 299,,,https://digitalcollections.ric.edu/record/4079,archive,2-6-0 'Mogul' type steam locomotive,
 RS-077-018,kind,steam,,,https://digitalcollections.ric.edu/record/4079,archive,2-6-0 'Mogul' type steam locomotive,
-RS-077-018,country,Panama,,,https://digitalcollections.ric.edu/record/4079,archive,had just returned from the Panama Canal Zone,
 RS-077-018,railroad,Panama Railroad,,,https://dspace.njstatelib.org/items/11875fed-2619-4f69-98d2-151c3a63d99b/full,other site,"Locomotive #299 was sold to The Panama Railroad for $11,307.",
 RS-077-018,price_new,"$11,307",USD,,https://dspace.njstatelib.org/items/11875fed-2619-4f69-98d2-151c3a63d99b/full,other site,"Locomotive #299 was sold to The Panama Railroad for $11,307.",
 RS-077-018,wheel_arrangement,2-6-0,,,https://digitalcollections.ric.edu/record/4079,archive,2-6-0 'Mogul' type steam locomotive,
 RS-077-018,what_it_pulled,Panama Canal construction work,,,https://dspace.njstatelib.org/items/11875fed-2619-4f69-98d2-151c3a63d99b/full,other site,It was the last known locomotive used for the construction of the Panama Canal.,
 RS-077-018,survivors_today,"No. 299 at Paterson, New Jersey, in a library record dated March 22, 2010; read December 25, 2026",,2010,https://dspace.njstatelib.org/items/11875fed-2619-4f69-98d2-151c3a63d99b/full,other site,"Panama Railroad #299 in Paterson, NJ",
+RS-077-018,country,Panama,,,https://digitalcollections.ric.edu/record/4079,archive,so instrumental in the construction of the Panama Canal,
+RS-077-018,first_built,1906,,1906,https://digitalcollections.ric.edu/record/4079,archive,steam locomotive that was born here in 1906,
+RS-077-018,survivors_today,Returned to Paterson in 1979,,1979,https://digitalcollections.ric.edu/record/4079,archive,to its final resting place in the New Paterson Museum,
 RS-077-019,name,A.R.R. Mallet Nos. 35-38,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,"numeradas 35, 36, 37, y 38","numbered 35, 36, 37 and 38"
-RS-077-019,kind,steam,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,la primera locomotora articulada,the first articulated locomotive
 RS-077-019,country,Puerto Rico,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,American Railroad Company of Porto Rico (A.R.R.),
 RS-077-019,railroad,American Railroad Company of Porto Rico,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,American Railroad Company of Porto Rico (A.R.R.),
 RS-077-019,maker,Baldwin Locomotive Works,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,construida por la Baldwin Locomotive Works,built by the Baldwin Locomotive Works
-RS-077-019,first_built,November 1904,,1904,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,fueron construidas para A.R.R. entre noviembre de 1904 y enero de 1905,were built for A.R.R. between November 1904 and January 1905
-RS-077-019,last_built,January 1905,,1905,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,fueron construidas para A.R.R. entre noviembre de 1904 y enero de 1905,were built for A.R.R. between November 1904 and January 1905
+RS-077-019,first_built,November 1904,,1904,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,entre noviembre de 1904 y enero de 1905,between November 1904 and January 1905
+RS-077-019,last_built,January 1905,,1905,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,entre noviembre de 1904 y enero de 1905,between November 1904 and January 1905
 RS-077-019,number_built,"4 (this railway's engines, Nos. 35 to 38)",,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,"numeradas 35, 36, 37, y 38","numbered 35, 36, 37 and 38"
 RS-077-019,wheel_arrangement,0-6-6-0 as built; 2-8-0 after rebuilding in 1916-1918,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,fueron convertidas a el tipo 2-8-0 (Consolidation) entre 1916 y 1918,were converted to the 2-8-0 (Consolidation) type between 1916 and 1918
 RS-077-019,wheel_arrangement,0-6-6-0 as built,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,typo 0-6-6-0,type 0-6-6-0
 RS-077-019,weight,"about 53 tons (kind of ton, and whether with tender, not stated)",tons,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,pesabas unas 53 toneladas,weighed about 53 tons
 RS-077-019,what_it_pulled,sugar cane trains,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,tren de caña de azúcar,sugar cane train
+RS-077-019,kind,steam,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,las locomotoras de vapor antiguas,the old steam locomotives
+RS-077-019,length,about 42 ft (engine and tender),ft,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,unos 42 pies de largo (locomotora y tender),about 42 feet long (locomotive and tender)
+RS-077-019,length,12.802,m,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,converted,unos 42 pies de largo (locomotora y tender),
+RS-077-019,capacity,"2,200 gallons of water, 5 tons of coal (kinds of gallon and ton not stated)",,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,"2,200 galones de agua y 5 toneladas de carbón","2,200 gallons of water and 5 tons of coal"
+RS-077-019,fuel_or_current,coal,,,https://sites.google.com/view/museo-del-tren-de-puerto-rico/exhibiciones/Mallet-en,museum,5 toneladas de carbón,5 tons of coal
 RS-077-020,name,TGR 4-4-0T No. 11,,,https://nationaltrust.tt/bringing-history-alive-railway-edition/,other site,On Harris Promenade the TGR 4-4-0T No. 11 locomotive,
-RS-077-020,kind,steam,,,https://nationaltrust.tt/bringing-history-alive-railway-edition/,other site,"the last steam Locomotive, engine 42, still stands unknown to the general public",
 RS-077-020,country,Trinidad and Tobago,,,https://www.guardian.co.tt/news/new-life-for-last-train-to-san-fernando-6.2.2319266.2ba137bb30,magazine,It was originally part of the Trinidad Government Railway (TGR) fleet,
 RS-077-020,railroad,Trinidad Government Railway,,,https://www.guardian.co.tt/news/new-life-for-last-train-to-san-fernando-6.2.2319266.2ba137bb30,magazine,It was originally part of the Trinidad Government Railway (TGR) fleet,
 RS-077-020,maker,"Kitson and Company, Leeds",,,https://nationaltrust.tt/bringing-history-alive-railway-edition/,other site,built in 1894 by Kitson and Company of Leeds,
@@ -286,6 +300,8 @@ RS-077-020,first_built,1895,,1895,https://www.guardian.co.tt/news/new-life-for-l
 RS-077-020,wheel_arrangement,4-4-0T,,,https://nationaltrust.tt/bringing-history-alive-railway-edition/,other site,On Harris Promenade the TGR 4-4-0T No. 11 locomotive,
 RS-077-020,weight,20 tons (basis not stated),tons,,https://www.guardian.co.tt/news/new-life-for-last-train-to-san-fernando-6.2.2319266.2ba137bb30,magazine,"a 20-ton locomotive built in 1895 by Kitson and Company of Leeds, England",
 RS-077-020,survivors_today,"No. 11 on display at Harris Promenade, San Fernando (newspaper, May 29, 2025); read December 25, 2026",,2025,https://www.guardian.co.tt/news/new-life-for-last-train-to-san-fernando-6.2.2319266.2ba137bb30,magazine,placed on permanent display at Harris Promenade in 1966.,
+RS-077-020,kind,steam,,,https://uwispace.sta.uwi.edu/items/e76b048e-53ca-4775-b955-9d6e6ce22cf4/full,archive,"Old Steam Engine, San Fernando",
+RS-077-020,first_built,1894,,1894,https://newsday.co.tt/?p=576360,magazine,TGR Engine No 11 of 1894,
 RS-077-021,name,Picton (Hunslet 1540),,,https://c9425687.myzen.co.uk/MRT2/development-projects/conserving-picton,preserved railway,Picton is a 2-6-2,
 RS-077-021,kind,steam,,,https://c9425687.myzen.co.uk/MRT2/museum-collection/rolling-stock-steam-locomotives/s16-hunslet-1540,preserved railway,2-6-2T steam locomotive,
 RS-077-021,country,Trinidad and Tobago,,,https://c9425687.myzen.co.uk/MRT2/museum-collection/rolling-stock-steam-locomotives/s16-hunslet-1540,preserved railway,"Usine Sainte Madeleine sugar plantation, Trinidad",
@@ -296,54 +312,39 @@ RS-077-021,weight,52 tons 9 cwt (in working order),tons cwt,,https://c9425687.my
 RS-077-021,weight,53.3,t,,https://c9425687.myzen.co.uk/MRT2/museum-collection/rolling-stock-steam-locomotives/s16-hunslet-1540,converted,Weight 52 tons 9 cwt (in working order),
 RS-077-021,survivors_today,"Picton, held by the Middleton Railway Trust, Leeds; chosen as the best of three survivors found in Trinidad. Undated page, read December 25, 2026",,,https://c9425687.myzen.co.uk/MRT2/development-projects/conserving-picton,preserved railway,he was eventually able to select it as the best of the three survivors,
 RS-077-021,survivors_today,Bought from the plantation in 2002,,2002,https://c9425687.myzen.co.uk/MRT2/museum-collection/rolling-stock-steam-locomotives/s16-hunslet-1540,preserved railway,Purchased by an MRT member from Usine Sainte Madeleine in 2002,
+RS-077-021,maker,"Hunslet, Leeds (works number 1540)",,,https://c9425687.myzen.co.uk/MRT2/development-projects/conserving-picton,preserved railway,Picton (Hunslet 1540 of 1927),
+RS-077-021,maker,"Hunslet, Leeds",,,https://c9425687.myzen.co.uk/MRT2/museum-collection/rolling-stock-steam-locomotives/s16-hunslet-1540,preserved railway,"Built 1927, at Leeds",
+RS-077-021,number_built,"3 (one batch, for a sugar mill in Trinidad)",,,https://c9425687.myzen.co.uk/MRT2/development-projects/conserving-picton,preserved railway,one of a batch of three built for export to a sugar mill in Trinidad,
+RS-077-021,track_gauge,standard gauge,,,https://c9425687.myzen.co.uk/MRT2/development-projects/conserving-picton,preserved railway,Picton is for standard gauge track,
+RS-077-021,length,31 ft 9 in over buffers,ft in,,https://c9425687.myzen.co.uk/MRT2/museum-collection/rolling-stock-steam-locomotives/s16-hunslet-1540,preserved railway,"Length over buffers 31' 9""",
+RS-077-021,length,9.677,m,,https://c9425687.myzen.co.uk/MRT2/museum-collection/rolling-stock-steam-locomotives/s16-hunslet-1540,converted,"Length over buffers 31' 9""",
 RS-077-022,name,Joan (Kerr Stuart modified Matary),,,https://wllr.org.uk/?p=5144,preserved railway,made many fine locomotives for colonial use of which Joan was one.,
 RS-077-022,name,modified Matary class,,,https://en.wikipedia.org/wiki/Kerr_Stuart,Wikipedia,modified Matary with Huxley boiler,
-RS-077-022,kind,steam,,,https://en.wikipedia.org/wiki/Kerr_Stuart,Wikipedia,modified Matary with Huxley boiler,
 RS-077-022,country,Antigua and Barbuda,,,https://wllr.org.uk/?p=5144,preserved railway,"She was built in 1927 for a sugar cane company in Antigua, West Indies",
 RS-077-022,railroad,A sugar cane company in Antigua (name not stated),,,https://wllr.org.uk/?p=5144,preserved railway,"She was built in 1927 for a sugar cane company in Antigua, West Indies",
 RS-077-022,maker,"Kerr Stuart, Stoke on Trent",,,https://wllr.org.uk/?p=5144,preserved railway,Kerr Stuart of Stoke on Trent were late into the locomotive manufacturing field,
 RS-077-022,first_built,1927,,1927,https://wllr.org.uk/?p=5144,preserved railway,"She was built in 1927 for a sugar cane company in Antigua, West Indies",
 RS-077-022,survivors_today,"Joan, on static display at Welshpool Station; undated page, read December 25, 2026",,,https://wllr.org.uk/?p=5144,preserved railway,Joan is currently on static display in our Welshpool Station Display Shed.,
-RS-077-023,name,Jamaica Railway 0-8-0T (Nasmyth Wilson drawing 54932),,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,museum,"Jamaica Railway 0-8-0T 4' 8 1/2"" Gauge Tank Engine",
-RS-077-023,country,Jamaica,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,museum,"Jamaica Railway 0-8-0T 4' 8 1/2"" Gauge Tank Engine",
-RS-077-023,railroad,Jamaica Railway,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,museum,"Jamaica Railway 0-8-0T 4' 8 1/2"" Gauge Tank Engine",
-RS-077-023,kind,steam,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,museum,"Jamaica Railway 0-8-0T 4' 8 1/2"" Gauge Tank Engine",
-RS-077-023,maker,Nasmyth Wilson & Company Ltd (maker of the drawing),,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,museum,Nasmyth Wilson & Company Ltd,
-RS-077-023,wheel_arrangement,0-8-0T,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,museum,"Jamaica Railway 0-8-0T 4' 8 1/2"" Gauge Tank Engine",
-RS-077-023,track_gauge,4 ft 8 1/2 in,ft in,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,museum,"Jamaica Railway 0-8-0T 4' 8 1/2"" Gauge Tank Engine",
-RS-077-023,track_gauge,1.435,m,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096171,converted,"Jamaica Railway 0-8-0T 4' 8 1/2"" Gauge Tank Engine",
-RS-077-024,name,Jamaica Railway 4-8-2 (Nasmyth Wilson drawing 56697),,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,museum,"Jamaica Railway (Elevation & Plan) 4-8-2 4' 8 1/2"" Gauge Engine",
-RS-077-024,country,Jamaica,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,museum,"Jamaica Railway (Elevation & Plan) 4-8-2 4' 8 1/2"" Gauge Engine",
-RS-077-024,railroad,Jamaica Railway,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,museum,"Jamaica Railway (Elevation & Plan) 4-8-2 4' 8 1/2"" Gauge Engine",
-RS-077-024,kind,steam,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,museum,"Jamaica Railway (Elevation & Plan) 4-8-2 4' 8 1/2"" Gauge Engine",
-RS-077-024,maker,Nasmyth Wilson & Company Ltd (maker of the drawing),,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,museum,Nasmyth Wilson & Company Ltd,
-RS-077-024,wheel_arrangement,4-8-2,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,museum,"Jamaica Railway (Elevation & Plan) 4-8-2 4' 8 1/2"" Gauge Engine",
-RS-077-024,track_gauge,4 ft 8 1/2 in,ft in,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,museum,"Jamaica Railway (Elevation & Plan) 4-8-2 4' 8 1/2"" Gauge Engine",
-RS-077-024,track_gauge,1.435,m,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096176,converted,"Jamaica Railway (Elevation & Plan) 4-8-2 4' 8 1/2"" Gauge Engine",
-RS-077-025,name,Jamaica Railway 4-8-0 (Nasmyth Wilson drawing 58323),,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,museum,"Jamaica Railway (Elevation & Plan) 4-8-0 4' 8 1/2"" Gauge Engine",
-RS-077-025,country,Jamaica,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,museum,"Jamaica Railway (Elevation & Plan) 4-8-0 4' 8 1/2"" Gauge Engine",
-RS-077-025,railroad,Jamaica Railway,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,museum,"Jamaica Railway (Elevation & Plan) 4-8-0 4' 8 1/2"" Gauge Engine",
-RS-077-025,kind,steam,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,museum,"Jamaica Railway (Elevation & Plan) 4-8-0 4' 8 1/2"" Gauge Engine",
-RS-077-025,maker,Nasmyth Wilson & Company Ltd (maker of the drawing),,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,museum,Nasmyth Wilson & Company Ltd,
-RS-077-025,wheel_arrangement,4-8-0,,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,museum,"Jamaica Railway (Elevation & Plan) 4-8-0 4' 8 1/2"" Gauge Engine",
-RS-077-025,track_gauge,4 ft 8 1/2 in,ft in,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,museum,"Jamaica Railway (Elevation & Plan) 4-8-0 4' 8 1/2"" Gauge Engine",
-RS-077-025,track_gauge,1.435,m,,https://collection.sciencemuseumgroup.org.uk/documents/aa110096181,converted,"Jamaica Railway (Elevation & Plan) 4-8-0 4' 8 1/2"" Gauge Engine",
-RS-077-026,name,Guatemala 1948 Baldwin Mikado (Nos. 204 and 205),,,https://rrdc.com//uploads/article-03-2004-fvg-5th-celebration-latin-tracks.pdf,magazine,Headed by 1948 Baldwin 2-8-2 number 204,
-RS-077-026,kind,steam,,,https://agn.gt/museo-del-ferrocarril-de-guatemala-rieles-que-conducen-a-la-historia,magazine,"la locomotora a vapor No. 205, de 1948, que en ese momento aún operaba","steam locomotive No. 205, of 1948, which at that time was still running"
+RS-077-022,track_gauge,2 ft 6 in (as preserved),ft in,,https://en.wikipedia.org/wiki/Kerr_Stuart,Wikipedia,2 ft 6 in (762 mm),
+RS-077-022,track_gauge,0.762,m,,https://en.wikipedia.org/wiki/Kerr_Stuart,converted,2 ft 6 in (762 mm),
+RS-077-022,kind,steam,,,https://wllr.org.uk/?p=5144,preserved railway,Joan re-entered service in 2011 with a new boiler,
+RS-077-026,name,Guatemala 1948 Baldwin Mikado (No. 204),,,https://rrdc.com//uploads/article-03-2004-fvg-5th-celebration-latin-tracks.pdf,magazine,Headed by 1948 Baldwin 2-8-2 number 204,
 RS-077-026,country,Guatemala,,,https://agn.gt/museo-del-ferrocarril-de-guatemala-rieles-que-conducen-a-la-historia,magazine,Las locomotoras de vapor dejaron de funcionar en la ciudad de Guatemala,Steam locomotives stopped running in Guatemala City
 RS-077-026,maker,Baldwin,,,https://rrdc.com//uploads/article-07-2005-fvg-special-latin-tracks.pdf,magazine,Baldwin 2-8-2 No. 204 (74134/48) heading south at MP 139.6,
 RS-077-026,first_built,1948,,1948,https://rrdc.com//uploads/article-03-2004-fvg-5th-celebration-latin-tracks.pdf,magazine,Headed by 1948 Baldwin 2-8-2 number 204,
 RS-077-026,wheel_arrangement,2-8-2,,,https://rrdc.com//uploads/article-03-2004-fvg-5th-celebration-latin-tracks.pdf,magazine,Headed by 1948 Baldwin 2-8-2 number 204,
 RS-077-026,track_gauge,914 mm (3 ft),mm,,https://rrdc.com//uploads/article-03-2004-fvg-5th-celebration-latin-tracks.pdf,magazine,Track gauge is 914mm.,
 RS-077-026,survivors_today,"No. 204 ran a special on March 18, 2005; read December 25, 2026",,2005,https://rrdc.com//uploads/article-07-2005-fvg-special-latin-tracks.pdf,magazine,Mikado No. 204 handling the extra from El Rancho,
+RS-077-026,kind,steam,,,https://rrdc.com//uploads/article-03-2004-fvg-5th-celebration-latin-tracks.pdf,magazine,with a special steampowered train,
 RS-077-027,name,María Cecilia (No. 1),,,https://archivo.revistas.ucr.ac.cr//index.php/herencia/article/download/43299/43535/159368,engineering journal,Esta locomotora rotulada en su parte frontal con el número 1,"This locomotive, lettered on its front with the number 1"
 RS-077-027,kind,steam,,,https://www.nacion.com/el-pais/patrimonio/locomotoras-recuperan-su-atractivo-centenario/SIYFZU5CLVGIZEEVDRKK6DR63Q/story/,magazine,locomotoras de vapor,steam locomotives
 RS-077-027,country,Costa Rica,,,https://www.nacion.com/el-pais/patrimonio/locomotoras-recuperan-su-atractivo-centenario/SIYFZU5CLVGIZEEVDRKK6DR63Q/story/,magazine,fue la primera locomotora en llegar importada a Costa Rica,was the first locomotive to arrive imported to Costa Rica
-RS-077-027,railroad,Ferrocarril al Pacífico,,,https://archivo.revistas.ucr.ac.cr//index.php/herencia/article/download/43299/43535/159368,engineering journal,transportó mercancías y pasajeros hacia el Pacífico,carried goods and passengers towards the Pacific
 RS-077-027,maker,Dickson Manufacturing Company,,,https://www.nacion.com/el-pais/patrimonio/locomotoras-recuperan-su-atractivo-centenario/SIYFZU5CLVGIZEEVDRKK6DR63Q/story/,magazine,Construida en 1898 por la empresa estadounidense Dickson Manufacturing Company,Built in 1898 by the US firm Dickson Manufacturing Company
 RS-077-027,first_built,1898,,1898,https://www.nacion.com/el-pais/patrimonio/locomotoras-recuperan-su-atractivo-centenario/SIYFZU5CLVGIZEEVDRKK6DR63Q/story/,magazine,Construida en 1898 por la empresa estadounidense Dickson Manufacturing Company,Built in 1898 by the US firm Dickson Manufacturing Company
 RS-077-027,what_it_pulled,goods and passengers,,,https://archivo.revistas.ucr.ac.cr//index.php/herencia/article/download/43299/43535/159368,engineering journal,transportó mercancías y pasajeros hacia el Pacífico,carried goods and passengers towards the Pacific
 RS-077-027,survivors_today,"María Cecilia, in the gardens of the Pacific Railway station, San José (2016 article); read December 25, 2026",,2016,https://www.nacion.com/el-pais/patrimonio/locomotoras-recuperan-su-atractivo-centenario/SIYFZU5CLVGIZEEVDRKK6DR63Q/story/,magazine,en los jardines de la Estación del Ferrocarril al Pacífico,in the gardens of the Pacific Railway Station
+RS-077-027,railroad,Northern Railway (first),,,https://archivo.revistas.ucr.ac.cr//index.php/herencia/article/download/43299/43535/159368,engineering journal,al principio prestó servicio para la Northern Railway,at first it served the Northern Railway
+RS-077-027,railroad,"Pacific line, from 1910",,1910,https://archivo.revistas.ucr.ac.cr//index.php/herencia/article/download/43299/43535/159368,engineering journal,"a partir de 1910, transportó mercancías y pasajeros hacia el Pacífico",from 1910 it carried goods and passengers towards the Pacific
 RS-077-028,name,Barbados Railway Vulcan Foundry 2-6-2 tank,,,https://vulcan.newton-le-willows.com/vulcan_foundry/miscellaneous/The%20Barbados%20Railway.pdf,history society,The Vulcans were 2-6-2 tank engines,
 RS-077-028,kind,steam,,,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia,"Initially, five steam locomotives were used:",
 RS-077-028,country,Barbados,,,https://collection.sciencemuseumgroup.org.uk/people/cp33014,museum,"railway from Bridgetown to St Andrew, Barbados.",
@@ -355,8 +356,7 @@ RS-077-028,track_gauge,3 ft 6 in,ft in,,https://collection.sciencemuseumgroup.or
 RS-077-028,track_gauge,1.067,m,,https://collection.sciencemuseumgroup.org.uk/people/cp33014,converted,"The Barbados Railway opened in 1883 as a 3 ft 6 in (1,067 mm) gauge railway",
 RS-077-028,weight,27 tons 6 cwt (in running order),tons cwt,,https://vulcan.newton-le-willows.com/vulcan_foundry/miscellaneous/The%20Barbados%20Railway.pdf,history society,a weight in running order of 27 tons 6 cwts.,
 RS-077-028,weight,27.7,t,,https://vulcan.newton-le-willows.com/vulcan_foundry/miscellaneous/The%20Barbados%20Railway.pdf,converted,a weight in running order of 27 tons 6 cwts.,
-RS-077-028,known_faults,said to be too heavy for the track,,,https://nationnews.com/?p=104747,magazine,The 27-tonne locomotive was also said to be overweight for the track,
-RS-077-028,replaced_by,"Baldwin engine, after the 1890s change of gauge",,,https://nationnews.com/?p=104747,magazine,replaced the old engine with a Baldwin one from Philadelphia.,
+RS-077-028,wheel_arrangement,2-6-2 tender engine (Wikipedia),,,https://en.wikipedia.org/wiki/Barbados_Railway,Wikipedia,Two 2-6-2 tender locomotives from the Vulcan Foundry,
 RS-077-029,name,No. 1326,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"la No. 1326 es una 2-8-0 (Consolidado) serie 14436, fabricada en 1895","No. 1326 is a 2-8-0 (Consolidation), serial 14436, made in 1895"
 RS-077-029,kind,steam,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,las locomotoras a vapor,the steam locomotives
 RS-077-029,country,Cuba,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,Reliquias centenarias del patrimonio cultural cubano,Century-old relics of Cuban cultural heritage
@@ -368,26 +368,13 @@ RS-077-029,track_gauge,30 in,in,,https://santiago.uo.edu.cu/index.php/stgo/artic
 RS-077-029,track_gauge,762,mm,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,converted,Corría sobre un ancho de vía de 30 pulgadas,
 RS-077-029,fuel_or_current,crude oil,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,usaba como combustible el petróleo crudo.,used crude oil as fuel.
 RS-077-029,survivors_today,"On display in the railway museum, Havana (2018 article); read December 25, 2026",,2018,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"se exhibe otra Baldwin centenaria, la No. 1326","another century-old Baldwin, No. 1326, is on display"
-RS-077-030,name,No. 1850 (Doña Bella),,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"No. 1850, fabricada por Baldwin en 1935, serie 61 888, tipo 2-8-2 (Mikado)","No. 1850, made by Baldwin in 1935, serial 61 888, type 2-8-2 (Mikado)"
-RS-077-030,kind,steam,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,las locomotoras a vapor,the steam locomotives
-RS-077-030,country,Cuba,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,Reliquias centenarias del patrimonio cultural cubano,Century-old relics of Cuban cultural heritage
-RS-077-030,railroad,Central Efraín Alfonso (sugar mill),,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,que trabajaba en el central Efraín Alfonso,which worked at the Efraín Alfonso mill
-RS-077-030,maker,Baldwin,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"No. 1850, fabricada por Baldwin en 1935","No. 1850, made by Baldwin in 1935"
-RS-077-030,first_built,1935,,1935,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"No. 1850, fabricada por Baldwin en 1935","No. 1850, made by Baldwin in 1935"
-RS-077-030,wheel_arrangement,2-8-2,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,tipo 2-8-2 (Mikado),type 2-8-2 (Mikado)
-RS-077-030,survivors_today,"On show at the Marcelo Salado museum, Villa Clara (2018 article); read December 25, 2026",,2018,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"expuesta en el museo Marcelo Salado, en la provincia Villa Clara.","on show at the Marcelo Salado museum, in Villa Clara province."
-RS-077-031,name,No. 1910 (Doña Flor),,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"la No. 1910, tipo 2-8-2, del propio Central Agro-Industrial (CAI) fabricada por ALCO en 1926","No. 1910, type 2-8-2, of the mill itself, made by ALCO in 1926"
-RS-077-031,kind,steam,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,las locomotoras a vapor,the steam locomotives
-RS-077-031,country,Cuba,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,Reliquias centenarias del patrimonio cultural cubano,Century-old relics of Cuban cultural heritage
-RS-077-031,maker,ALCO (American Locomotive Company),,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,fabricada por ALCO en 1926,made by ALCO in 1926
-RS-077-031,first_built,1926,,1926,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,fabricada por ALCO en 1926,made by ALCO in 1926
-RS-077-031,wheel_arrangement,2-8-2,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"la No. 1910, tipo 2-8-2","No. 1910, type 2-8-2"
 RS-077-032,name,No. 1112 (El Cuatrico),,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"La No. 1112, El Cuatrico, del central Rubén Martínez Villena, una 0-4-2T que data de 1878","No. 1112, El Cuatrico, of the Rubén Martínez Villena mill, an 0-4-2T dating from 1878"
 RS-077-032,kind,steam,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,las locomotoras a vapor,the steam locomotives
 RS-077-032,country,Cuba,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,Reliquias centenarias del patrimonio cultural cubano,Century-old relics of Cuban cultural heritage
 RS-077-032,railroad,Central Rubén Martínez Villena (sugar mill),,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"El Cuatrico, del central Rubén Martínez Villena","El Cuatrico, of the Rubén Martínez Villena mill"
-RS-077-032,maker,Baldwin Locomotive Works,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,fabricado por Baldwin Locomotive Works,made by Baldwin Locomotive Works
 RS-077-032,first_built,1878,,1878,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,una 0-4-2T que data de 1878,an 0-4-2T dating from 1878
 RS-077-032,wheel_arrangement,0-4-2T,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,una 0-4-2T que data de 1878,an 0-4-2T dating from 1878
 RS-077-032,fuel_or_current,coal,,,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,"Solo unas pocas máquinas, como la No. 1112, utilizaban carbón.","Only a few engines, such as No. 1112, used coal."
 RS-077-032,survivors_today,"In El Agrimensor park, Havana (2018 article); read December 25, 2026",,2018,https://santiago.uo.edu.cu/index.php/stgo/article/download/4396/3773/16748,engineering journal,ubicada hoy en el parque El Agrimensor de La Habana.,"today located in El Agrimensor park, Havana."
+RS-077-032,maker,Baldwin Locomotive Works,,,https://www.prensa-latina.cu/2025/12/17/el-parque-del-agrimensor-como-atractivo-turistico-de-cuba/,magazine,"la locomotora 1112, marca Baldwing y fabricada en 1878","locomotive 1112, Baldwin make and built in 1878"
+RS-077-032,survivors_today,"In El Agrimensor park, Havana, in December 2025",,2025,https://www.prensa-latina.cu/2025/12/17/el-parque-del-agrimensor-como-atractivo-turistico-de-cuba/,magazine,"la locomotora 1112, marca Baldwing y fabricada en 1878","locomotive 1112, Baldwin make and built in 1878"
