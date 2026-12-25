@@ -9,7 +9,8 @@ RS-041-001,number_built,"3 (this first batch, one railway)",,,https://en.wikiped
 RS-041-001,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Thamshavn_Line,Wikipedia,"It is Scandinavia's only railway with a rail gauge of 1,000 mm (3 ft 3+3⁄8 in)",
 RS-041-001,fuel_or_current,6.6 kV 25 Hz AC,,,https://en.wikipedia.org/wiki/Thamshavn_Line,Wikipedia,using 6.6 kV 25 Hz AC,
 RS-041-001,what_it_pulled,line's traffic: ore from the Løkken mines to shipping at Thamshavn,,,https://snl.no/Thamshavnbanen,other site,Thamshavnbanen fraktet malm fra gruvene på Løkken Verk til utskipning på Thamshavn.,The Thamshavn line carried ore from the mines at Løkken Verk for shipment at Thamshavn.
-RS-041-001,survivors_today,"No. 2, restored and put into museum service in 1993 (page checked 2026-12-25)",,1993,https://lokalhistoriewiki.no/wiki/Thamshavnbanen,history site,Lokomotiv nr. 2 ble restaurert og tatt i bruk til museumsdrift i 1993.,Locomotive no. 2 was restored and put into museum service in 1993.
+RS-041-001,survivors_today,"No. 2, restored and put into museum service in 1993 (page checked 2026-12-25)",,1993,https://lokalhistoriewiki.no/wiki/Thamshavnbanen,history site,mens nr. 2 ble restaurert og tatt i bruk til museumsdrift i 1993.,while no. 2 was restored and put into use for museum operation in 1993.
+RS-041-001,maker,"Elektrisk Bureau, to a British Westinghouse design (Wikipedia)",,,https://en.wikipedia.org/wiki/Thamshavn_Line,Wikipedia,The line initially bought three electric locomotives from Elektrisk Bureau,
 RS-041-002,name,SJ Pa,,,https://en.wikipedia.org/wiki/SJ_Pa,Wikipedia,SJ needed a fast locomotive to haul the passenger trains on the line,
 RS-041-002,kind,electric,,,https://digitaltmuseum.org/021028367880/ellok,museum,det första Elsnälltågsloket på Malmbanan,the first electric express locomotive on the Iron Ore Line
 RS-041-002,country,Sweden,,,https://digitaltmuseum.org/021028367880/ellok,museum,"Tillverkare: ASEA (den elektriska utrustningen), Västerås/Vagn och Maskinfabriken, Falun, 1914.","Maker: ASEA (the electrical equipment), Västerås / Vagn och Maskinfabriken, Falun, 1914."
@@ -29,6 +30,7 @@ RS-041-002,what_it_pulled,passenger trains on Malmbanan (Iron Ore Line),,,https:
 RS-041-002,what_it_pulled,express engines intended for a train weight of 200 tons,,1914,https://runeberg.org/sweden14/2/0635.html,book of the day,"intended for a train-weight, of 200 tons",
 RS-041-002,retired,1957 (the preserved engine),,1957,https://digitaltmuseum.org/021028367880/ellok,museum,Loket togs ur drift 1957,The locomotive was taken out of service in 1957
 RS-041-002,survivors_today,"One: no. 27, Swedish Railway Museum, given 1958 (page checked 2026-12-25)",,,https://digitaltmuseum.org/021028367880/ellok,museum,överlämnades av Maskinbyrån till Järnvägsmuseum (numera Järnvägsmuseet) 1958,handed over by the Machinery Bureau to the Railway Museum (now Järnvägsmuseet) in 1958
+RS-041-002,last_built,1915 (Wikipedia; the museum gives 1914 only),,1915,https://en.wikipedia.org/wiki/SJ_Pa,Wikipedia,1914-1915,
 RS-041-003,name,"SJ O (Oa and Ob, later Oe and Of)",,,https://en.wikipedia.org/wiki/SJ_O,Wikipedia,The type Oa locomotives were built by Siemens and type Ob were built by ASEA.,
 RS-041-003,kind,electric,,,https://en.wikipedia.org/wiki/SJ_O,Wikipedia,electric locomotives,
 RS-041-003,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_O,Wikipedia,for hauling heavy iron ore trains on the Iron Ore Line in Sweden,
@@ -70,6 +72,7 @@ RS-041-004,what_it_pulled,passenger and freight trains,,,https://en.wikipedia.or
 RS-041-004,retired,1962-1973 (NSB),,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,El 1 ble utrangert i perioden 1962–1973.,El 1 was withdrawn in the period 1962–1973.
 RS-041-004,retired,two sold to the Rjukan Line in 1966 ran until 1988,,,https://en.wikipedia.org/wiki/NSB_El_1,Wikipedia,where they served until 1988.,
 RS-041-004,survivors_today,Two: nos. 2001 and 2011 (page copy of 2026-12-12),,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Lokomotiv nummer 2001 og 2011 er bevart som museumslokomotiver.,Locomotives number 2001 and 2011 are preserved as museum locomotives.
+RS-041-004,maker,ASEA and Thune (Wikipedia),,,https://en.wikipedia.org/wiki/NSB_El_1,Wikipedia,ASEA Thune,
 RS-041-005,name,SJ D,,,https://digitaltmuseum.se/021028367924/None,museum,Lok 101 är det första loket i den stora D-loksserien,Locomotive 101 is the first in the large D locomotive series
 RS-041-005,kind,electric,,,https://digitaltmuseum.se/021028367924/None,museum,med elektrisk utrustning från ASEA i Västerås.,with electrical equipment from ASEA in Västerås.
 RS-041-005,country,Sweden,,,https://digitaltmuseum.se/021028367924/None,museum,levererades 1925 av Vagn- och Maskinfabriken i Falun,was delivered in 1925 by Vagn- och Maskinfabriken in Falun
@@ -97,6 +100,7 @@ RS-041-005,what_it_pulled,passenger and freight trains,,,https://jarnvagsmuseet.
 RS-041-005,retired,1980s (last ones),,,https://jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/d-432,museum,the last ones being taken out of service in the 1980s,
 RS-041-005,replaced_by,SJ Da,,,https://jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/d-432,museum,The Da locomotive that was introduced in the 1950s was its successor.,
 RS-041-005,survivors_today,"No. 101 (wooden body) and no. 432 (steel body), Swedish Railway Museum (page checked 2026-12-25)",,,https://jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/d-432,museum,"the 101 has a wooden body, while the 432 has a steel body",
+RS-041-005,retired,1988 (Wikipedia),,1988,https://en.wikipedia.org/wiki/SJ_D,Wikipedia,1988,
 RS-041-006,name,NSB El 3,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,El 3 ble anskaffet til malmtogene på Ofotbanen,El 3 was acquired for the ore trains on the Ofoten line
 RS-041-006,kind,electric,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,hadde elektrisk utstyr fra AEG og SSW,had electrical equipment from AEG and SSW
 RS-041-006,country,Norway,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,De ble bygd av Hamar Jernstøberi & Mek. Verksted og Thune,They were built by Hamar Jernstøberi & Mek. Verksted and Thune
@@ -134,16 +138,17 @@ RS-041-007,top_speed,70 km/h,km/h,,https://en.wikipedia.org/wiki/NSB_El_5,Wikipe
 RS-041-007,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/NSB_El_5,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
 RS-041-007,retired,1972 (last one),,1972,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Det siste ble utrangert i 1972.,The last was withdrawn in 1972.
 RS-041-007,survivors_today,"One: no. 2039, Norwegian Railway Museum (page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/NSB_El_5,Wikipedia,Number 2039 is preserved by the Norwegian Railway Museum.,
+RS-041-007,first_built,1927 (Wikipedia),,1927,https://en.wikipedia.org/wiki/NSB_El_5,Wikipedia,1927–1936,
 RS-041-008,name,SJ U (NSB El 10),,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,U is a class of 152 electric shunter locomotives,
 RS-041-008,kind,electric,,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,U is a class of 152 electric shunter locomotives,
 RS-041-008,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,operated by the Swedish State Railways,
 RS-041-008,railroad,SJ (Swedish State Railways),,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,operated by the Swedish State Railways,
 RS-041-008,railroad,"in Norway: NSB, LKAB at Narvik and Norsk Jernverk at Mo i Rana",,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,"I Norge anskaffet både NSB, LKAB i Narvik og Norsk Jernverk i Mo i Rana denne lokomotivtypen.","In Norway NSB, LKAB in Narvik and Norsk Jernverk in Mo i Rana all acquired this locomotive type."
-RS-041-008,maker,NSB's order: ASJ,,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,ordered 13 locomotives from ASJ,
+RS-041-008,maker,ASJ (NSB's order for 13),,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,ordered 13 locomotives from ASJ,
 RS-041-008,first_built,1926 (order for three Ua),,1926,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,The initial order was for three Ua-locomotives to be built in 1926,
 RS-041-008,last_built,1956,,1956,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,1929–1956,
-RS-041-008,number_built,152 (all owners),,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,U is a class of 152 electric shunter locomotives,
-RS-041-008,number_built,"30 of these are El 10 in Norway, 1930-1952",,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Det ble bygget 30 eksemplarer av El 10 i perioden 1930–1952.,30 examples of El 10 were built in the period 1930–1952.
+RS-041-008,number_built,152 (class total),,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,U is a class of 152 electric shunter locomotives,
+RS-041-008,number_built,"30 El 10 for Norway, 1930-1952 (SNL)",,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Det ble bygget 30 eksemplarer av El 10 i perioden 1930–1952.,30 examples of El 10 were built in the period 1930–1952.
 RS-041-008,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-041-008,length,"9,600 mm",mm,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,"9,600 mm (31 ft 6 in)",
 RS-041-008,wheel_arrangement,Co',,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,Co',
@@ -159,6 +164,11 @@ RS-041-008,known_faults,Ua: poor view from the cab in one direction,,,https://en
 RS-041-008,retired,2006 (last units),,2006,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,The last units were taken out of service in 2006.,
 RS-041-008,why_replaced,less shunting work and growing unreliability in the 1990s,,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,"During the 1990s, the need for shunters decreased and the units started to become unreliable.",
 RS-041-008,survivors_today,No. 2504 in Norway (page copy of 2026-12-12); survivors in Sweden not checked,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,"Nummer 2504 er bevart, og ble brukt i Barne-TV-serien Sesam Stasjon.","Number 2504 is preserved, and was used in the children's TV series Sesam Stasjon."
+RS-041-008,maker,"ASEA, Nyqvist och Holm, Motala, ASJ, Falun and Thune (whole class)",,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,ASEA Nyqvist och Holm Motala ASJ Falun Thune,
+RS-041-008,first_built,1929 (build dates in the same article's table),,1929,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,1929–1956,
+RS-041-008,weight,49.2 tonnes (Uc),tonnes,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,49.2 tonnes (48.4 long tons; 54.2 short tons) (Uc),
+RS-041-008,power,"515 kW (Ua to Ud, article text)",kW,,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,"It had a power output of 515 kilowatts (691 hp), as did all the Ua through Ud.",
+RS-041-008,survivors_today,"No. 2508, moved to the Norwegian Railway Museum in 1999 (page copy of 2026-12-21)",,1999,https://en.wikipedia.org/wiki/SJ_U,Wikipedia,retired and moved to the Norwegian Railway Museum in 1999,
 RS-041-009,name,NSB El 8,,,https://en.wikipedia.org/wiki/NSB_El_8,Wikipedia,The NSB El 8 was a Norwegian electric locomotive which was built between 1940 and 1949.,
 RS-041-009,kind,electric,,,https://en.wikipedia.org/wiki/NSB_El_8,Wikipedia,The NSB El 8 was a Norwegian electric locomotive which was built between 1940 and 1949.,
 RS-041-009,country,Norway,,,https://en.wikipedia.org/wiki/NSB_El_8,Wikipedia,The NSB El 8 was a Norwegian electric locomotive which was built between 1940 and 1949.,
@@ -179,6 +189,7 @@ RS-041-009,what_it_pulled,express trains on the lines from Oslo East,,,https://s
 RS-041-009,known_faults,"no bogies, so stiff in curves",,,https://en.wikipedia.org/wiki/NSB_El_8,Wikipedia,"did not have bogies, making it rather stiff in the turns",
 RS-041-009,retired,1987 (last one),,1987,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Det siste ble utrangert i 1987,The last was withdrawn in 1987
 RS-041-009,survivors_today,One: no. 2060 (page copy of 2026-12-12),,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,nummer 2060 er bevart som museumslokomotiv,number 2060 is preserved as a museum locomotive
+RS-041-009,replaced_by,"NSB El 13, on express trains",,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Bruken av El 8 som hurtigtog ble avviklet etter at El 13 ble tatt i bruk.,The use of El 8 as an express engine ended after El 13 was taken into use.
 RS-041-010,name,SJ F,,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,a class of electric locomotives operated by the Swedish state railways (SJ),
 RS-041-010,kind,electric,,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,a class of electric locomotives operated by the Swedish state railways (SJ),
 RS-041-010,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,a class of electric locomotives operated by the Swedish state railways (SJ),
@@ -201,7 +212,7 @@ RS-041-010,top_speed,reduced to 100 km/h late in service,km/h,,https://en.wikipe
 RS-041-010,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,15 kV 16+2⁄3 Hz AC catenary,
 RS-041-010,what_it_pulled,express passenger and express freight trains,,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,The F-locomotives pulled express passenger trains and express freight trains.,
 RS-041-010,retired,1978-1983,,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,The F-locomotives were withdrawn from service between 1978 and 1983.,
-RS-041-010,replaced_by,thyristor-controlled Bo′Bo′ locomotives (SJ Rc),,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,were replaced by the thyristor-controlled Bo′Bo′ locomotives,
+RS-041-010,replaced_by,"thyristor-controlled Bo′Bo′ locomotives (Rc), on the Stockholm-Gothenburg-Malmö triangle",,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,were replaced by the thyristor-controlled Bo′Bo′ locomotives,
 RS-041-010,survivors_today,"Three, including F 621 at a public museum in Gävle (page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/SJ_F,Wikipedia,"Three F-locomotives are preserved; F 621 is owned by a public museum in Gävle, Sweden",
 RS-041-011,name,NSB El 9,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,ble anskaffet i tre eksemplarer til Flåmsbanen,were acquired in three examples for the Flåm line
 RS-041-011,kind,electric,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,levert av Thune med elutstyr fra NEBB og Per Kure,supplied by Thune with electrical equipment from NEBB and Per Kure
@@ -222,6 +233,9 @@ RS-041-011,what_it_pulled,trains on the steep Flåm and Hardanger branch lines,,
 RS-041-011,known_faults,limited reliability and lack of spare parts,,,https://en.wikipedia.org/wiki/NSB_El_9,Wikipedia,Lack of spare parts and limited reliability accelerated the need to replace the units in scheduled trains.,
 RS-041-011,why_replaced,lack of spare parts and limited reliability,,,https://en.wikipedia.org/wiki/NSB_El_9,Wikipedia,Lack of spare parts and limited reliability accelerated the need to replace the units in scheduled trains.,
 RS-041-011,survivors_today,Two: nos. 2063 and 2064 (page copy of 2026-12-12),,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,"To av lokomotivene, nummer 2063 og 2064, er bevart.","Two of the locomotives, number 2063 and 2064, are preserved."
+RS-041-011,track_gauge,standard gauge (both lines it worked),,,https://en.wikipedia.org/wiki/NSB_El_9,Wikipedia,"Both lines had a maximum permitted axle load of 12 tonnes (12 long tons; 13 short tons), standard gauge",
+RS-041-011,retired,"1988, after use as shunters",,1988,https://en.wikipedia.org/wiki/NSB_El_9,Wikipedia,They were then used as shunters until being retired in 1988.,
+RS-041-011,replaced_by,"NSB El 11, on the Flåm line in 1983",,1983,https://en.wikipedia.org/wiki/NSB_El_9,Wikipedia,"The units were used on the Flåm Line until 1983, when they were replaced by El 11.",
 RS-041-012,name,NSB El 11,,,https://en.wikipedia.org/wiki/NSB_El_11,Wikipedia,"The El 11s was withdrawn from service during the 1990s, with the last use in 1998.",
 RS-041-012,kind,electric,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,De ble bygd av Thune med elektrisk utstyr fra NEBB,They were built by Thune with electrical equipment from NEBB
 RS-041-012,country,Norway,,,https://en.wikipedia.org/wiki/NSB_El_11,Wikipedia,two by the Norwegian Railway Club for use on special trains,
@@ -244,6 +258,7 @@ RS-041-012,retired,last use 1998 (Wikipedia),,1998,https://en.wikipedia.org/wiki
 RS-041-012,replaced_by,multiple units such as the NSB BM69,,,https://en.wikipedia.org/wiki/NSB_El_11,Wikipedia,They have since been replaced by multiple units such as the NSB BM69,
 RS-041-012,survivors_today,"At least nos. 2098 and 2107 (SNL, page copy of 2026-12-12)",,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,nummer 2098 og 2107 er bevart,number 2098 and 2107 are preserved
 RS-041-012,survivors_today,"four (Wikipedia, page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/NSB_El_11,Wikipedia,There are four preserved engines,
+RS-041-012,known_faults,too weak for much use on the high mountain lines,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Lokomotivene var for svake til å bli brukt noe særlig på høyfjellsstrekningene.,The locomotives were too weak to be used much on the high mountain lines.
 RS-041-013,name,SJ Dm / Dm3,,,https://en.wikipedia.org/wiki/SJ_Dm3,Wikipedia,"An initial twenty-four twin-section locomotives, designated the Dm class, were ordered and delivered in 1953.",
 RS-041-013,kind,electric,,,https://en.wikipedia.org/wiki/SJ_Dm3,Wikipedia,Electric,
 RS-041-013,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_Dm3,Wikipedia,pulling iron ore trains on the Iron Ore Line in Sweden and Ofoten Line in Norway,
@@ -269,6 +284,7 @@ RS-041-013,what_it_pulled,"iron ore trains; Dm twin up to 3,400 tonnes",,,https:
 RS-041-013,what_it_pulled,"Dm3 up to 5,400 tonnes",,,https://en.wikipedia.org/wiki/SJ_Dm3,Wikipedia,"the Dm3 class locomotives were able to haul trains up to 5,400 tonnes",
 RS-041-013,replaced_by,IORE,,,https://en.wikipedia.org/wiki/SJ_Dm3,Wikipedia,Replaced by IORE from 2010s,
 RS-041-013,survivors_today,One set given to Malmbanans Vänner in 2004 (page copy of 2026-12-21),,,https://en.wikipedia.org/wiki/SJ_Dm3,Wikipedia,In 2004 one set was donated to the heritage society Malmbanans Vänner,
+RS-041-013,first_built,"1954 (same article, elsewhere)",,1954,https://en.wikipedia.org/wiki/SJ_Dm3,Wikipedia,A total of 39 double-locomotives (Dm) were delivered between 1954 and 1971.,
 RS-041-014,name,SJ Da,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/da-820,museum,This model is a further development of the classic D locomotive,
 RS-041-014,kind,electric,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/da-820,museum,Electric locomotive Da 820 was produced by several workshops working together in 1953.,
 RS-041-014,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_Da,Wikipedia,One unit has been preserved by the Swedish Railway Museum.,
@@ -290,6 +306,7 @@ RS-041-014,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia
 RS-041-014,what_it_pulled,heavy passenger or freight trains,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/da-820,museum,The locomotive was designed for heavy passenger or freight trains,
 RS-041-014,retired,1980s to mid 1990s,,,https://en.wikipedia.org/wiki/SJ_Da,Wikipedia,SJ started retiring the locos during the 1980s and had finished the task by the mid 1990s.,
 RS-041-014,survivors_today,"Da 820 at the Swedish Railway Museum, still able to run (page checked 2026-12-25)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/da-820,museum,operates well in both transport and passenger trains,
+RS-041-014,survivors_today,Da 888 also at the Swedish Railway Museum (page checked 2026-12-25),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/da-888,museum,"This locomotive came to the museum in the 1990s, and operates in both transport and passenger trains.",
 RS-041-015,name,SJ Ra,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/ra-846,museum,They therefore partnered with ASEA to develop electric locomotive Ra.,
 RS-041-015,kind,electric,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/ra-846,museum,They therefore partnered with ASEA to develop electric locomotive Ra.,
 RS-041-015,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/electric-locomotives2/ra-846,museum,after which the Swedish Railway Museum took over,
@@ -389,6 +406,7 @@ RS-041-019,top_speed,"135 km/h (maximum, as listed)",km/h,,https://en.wikipedia.
 RS-041-019,fuel_or_current,"15 kV 16.7 Hz AC, overhead",,,https://en.wikipedia.org/wiki/SJ_Rc,Wikipedia,15 kV 16.7 Hz AC Catenary,
 RS-041-019,what_it_pulled,passenger and cargo services,,,https://en.wikipedia.org/wiki/SJ_Rc,Wikipedia,Having a top speed of 135 km/h they were deployed on both passenger and cargo services,
 RS-041-019,survivors_today,"No. 1166 repainted as Amtrak X995 (article of May 23, 2025; checked 2026-12-25)",,2025,https://railfan.com/amtrak-demonstrator-restored-in-sweden/,magazine,has been restored to its mid-1970s appearance in Europe.,
+RS-041-019,what_it_pulled,No. 1166 used on the Northeast Corridor (USA) in 1976 and 1977,,1976-1977,https://railfan.com/amtrak-demonstrator-restored-in-sweden/,magazine,Electric locomotive Rc4 1166 was sent to the U.S. and used on the Northeast Corridor in 1976 and 1977.,
 RS-041-020,name,SJ class Rm,,,https://en.wikipedia.org/wiki/SJ_Rm,Wikipedia,The SJ Class Rm is an electric locomotive operated by Swedish State Railways,
 RS-041-020,kind,electric,,,https://en.wikipedia.org/wiki/SJ_Rm,Wikipedia,Electric,
 RS-041-020,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_Rm,Wikipedia,The SJ Class Rm is an electric locomotive operated by Swedish State Railways,
@@ -426,6 +444,8 @@ RS-041-021,top_speed,"80 km/h (maximum, as listed)",km/h,,https://en.wikipedia.o
 RS-041-021,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/Iore,Wikipedia,15 kV 16+2⁄3 Hz AC catenary,
 RS-041-021,what_it_pulled,"iron ore trains of up to 8,000 tonnes (2010)",t,2010,https://railwaygazette.com/news/heavy-haul-hand-over/34728.article,magazine,Nine similar locomotives delivered in 2000-04 are now hauling iron ore trains of up to 8 000 tonnes,
 RS-041-021,what_it_pulled,"68-car, 8,600-tonne ore trains (Wikipedia)",t,,https://en.wikipedia.org/wiki/Iore,Wikipedia,"The trains hauled by Iore are 68 cars long and weigh 8,600 tonnes",
+RS-041-021,number_built,9 twin units delivered 2000-04 (Railway Gazette),,2004,https://railwaygazette.com/news/heavy-haul-hand-over/34728.article,magazine,Nine similar locomotives delivered in 2000-04 are now hauling iron ore trains of up to 8 000 tonnes,
+RS-041-021,number_built,second batch of 4 twin units ordered 2007 (Railway Gazette),,2007,https://railwaygazette.com/news/heavy-haul-hand-over/34728.article,magazine,The second batch of four locomotives was ordered in September 2007.,
 RS-041-022,name,NSB El 14,,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,El 14.2186 at Trondheim Central Station in 1997,
 RS-041-022,kind,electric,,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,Electric,
 RS-041-022,country,Norway,,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Etter oppdelingen av NSB i gods- og persontrafikk ble El 14 overtatt av godstrafikkselskapet CargoNet.,"After NSB was split into freight and passenger traffic, El 14 was taken over by the freight company CargoNet."
@@ -438,12 +458,13 @@ RS-041-022,last_built,1973,,1973,https://snl.no/Elektrisk_lokomotiv_NSB,other si
 RS-041-022,number_built,31 (whole class),,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,"Of the 31 units numbered 14 2164 to 14 2190 and 14 2197 to 14 2200, 11 remain in service.",
 RS-041-022,length,17.7 m,m,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,17.7 m (58 ft 1 in),
 RS-041-022,weight,105 t (loading state not given),t,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,105 t (103 long tons; 116 short tons),
-RS-041-022,power,"5,082 kW (rating basis not stated)",kW,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,"5,082 kW (6,815 hp)",
+RS-041-022,power,"5,082 kW (rating basis not stated; Wikipedia text gives 5,097 kW)",kW,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,"5,082 kW (6,815 hp)",
 RS-041-022,top_speed,120 km/h (maximum); 100 km/h from 1997,km/h,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,120 km/h (75 mph) 100 km/h (62 mph) (1997- ),
 RS-041-022,fuel_or_current,"15 kV 16 2/3 Hz AC, overhead",,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,15 kV 16+2⁄3 Hz AC Catenary,
 RS-041-022,what_it_pulled,"passenger trains until the 1980s, then freight",,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,seen hauling passenger trains until the 1980s.,
 RS-041-022,replaced_by,El 19 (gradually),,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,"Flere er fortsatt i bruk, men blir etter hvert erstattet av El 19.",Several are still in use but are gradually being replaced by El 19.
 RS-041-022,survivors_today,"11 in service (Wikipedia, checked 2026-12-21, date of the count not given)",,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,"Of the 31 units numbered 14 2164 to 14 2190 and 14 2197 to 14 2200, 11 remain in service.",
+RS-041-022,power,"5,097 kW (Wikipedia text)",kW,,https://en.wikipedia.org/wiki/NSB_El_14,Wikipedia,"while the power was increased to 5,097 kW (6,835 hp)",
 RS-041-023,name,NSB El 15,,,https://en.wikipedia.org/wiki/NSB_El_15,Wikipedia,El 15,
 RS-041-023,kind,electric,,,https://en.wikipedia.org/wiki/NSB_El_15,Wikipedia,Electric,
 RS-041-023,country,Norway,,,https://en.wikipedia.org/wiki/NSB_El_15,Wikipedia,The locomotives were originally built for the Norwegian State Railways (NSB) in 1967,
@@ -492,7 +513,7 @@ RS-041-025,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/NSB_El_17,Wi
 RS-041-025,maker,"Thyssen-Henschel, electrical equipment by NEBB/BBC",,,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,The El 17 was built by the manufacturer Thyssen-Henschel of Germany.,
 RS-041-025,maker,"Thyssen-Henschel, electrical equipment by NEBB/BBC",,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,De ble levert av Henschel & Sohn med elektrisk utstyr fra BBC.,They were supplied by Henschel & Sohn with electrical equipment from BBC.
 RS-041-025,designer,BBC and Henschel,,,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,BBC and Henschel,
-RS-041-025,first_built,1981 (delivered; in service from 1982),,1981,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Seks lokomotiver ble levert i 1981 (i drift fra 1982) og ytterligere seks kom i 1987.,Six locomotives were delivered in 1981 (in service from 1982) and six more came in 1987.
+RS-041-025,first_built,1981 (delivered; in service from 1982); Wikipedia says delivered 1982,,1981,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Seks lokomotiver ble levert i 1981 (i drift fra 1982) og ytterligere seks kom i 1987.,Six locomotives were delivered in 1981 (in service from 1982) and six more came in 1987.
 RS-041-025,last_built,1987,,1987,https://snl.no/Elektrisk_lokomotiv_NSB,other site,Seks lokomotiver ble levert i 1981 (i drift fra 1982) og ytterligere seks kom i 1987.,Six locomotives were delivered in 1981 (in service from 1982) and six more came in 1987.
 RS-041-025,number_built,12 (whole class),,,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,The NSB El 17 is a class of twelve,
 RS-041-025,length,16.3 m,m,,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,16.3 m (53 ft 6 in),
@@ -509,6 +530,7 @@ RS-041-025,known_faults,"major technical problems, the first series worst; overh
 RS-041-025,retired,first series out of regular service from 2003; No. 2226 scrapped the year after being put aside in 1997,,2003,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,"From 2003, the first series was taken out of regular service",
 RS-041-025,retired,first series out of regular service from 2003; No. 2226 scrapped the year after being put aside in 1997,,1998,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,"In 1997, no. 2226 was put aside, and scrapped the following year.",
 RS-041-025,survivors_today,"No. 2223 at the Norwegian Railway Museum (Wikipedia, checked 2026-12-21)",,,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,"Unit 2223 was transferred to the Norwegian Railway Museum, where it was put on display.",
+RS-041-025,first_built,1982 (Wikipedia),,1982,https://en.wikipedia.org/wiki/NSB_El_17,Wikipedia,"The first six locomotives, numbered 2221–2226, were delivered in 1982.",
 RS-041-026,name,NSB El 18,,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,El 18 at Trondheim station,
 RS-041-026,kind,electric,,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,Electric,
 RS-041-026,country,Norway,,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,built by Adtranz and Swiss Locomotive & Machine Works (SLM) for the Norwegian State Railways (NSB),
@@ -522,14 +544,15 @@ RS-041-026,number_built,22 (whole class),,,https://norsketog.no/en/trains/el18,o
 RS-041-026,length,18.5 m,m,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,18.5 m (60 ft 8 in),
 RS-041-026,weight,88 tons (owner's table),t,,https://norsketog.no/en/trains/el18,other site,88 Weight tons,
 RS-041-026,weight,83 t (Wikipedia),t,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,83 t (82 long tons; 91 short tons),
-RS-041-026,power,"5,880 kW (Store norske leksikon)",kW,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,en effekt på 5880 kilowatt,an output of 5880 kilowatts
-RS-041-026,power,"5,400 kW (Wikipedia)",kW,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,"5,400 kW (7,240 hp)",
+RS-041-026,power,"5,880 kW (Store norske leksikon; maximum per Wikipedia)",kW,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,en effekt på 5880 kilowatt,an output of 5880 kilowatts
+RS-041-026,power,"5,400 kW continuous (Wikipedia)",kW,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,"5,400 kW (7,200 hp)",
 RS-041-026,pulling_force,275 kN,kN,,https://norsketog.no/en/trains/el18,other site,275 Maximum traction kN,
 RS-041-026,top_speed,"160 km/h (maximum, owner's table)",km/h,,https://norsketog.no/en/trains/el18,other site,160 Maximum speed km/h,
 RS-041-026,top_speed,"200 km/h (maximum, Store norske leksikon)",km/h,,https://snl.no/Elektrisk_lokomotiv_NSB,other site,en toppfart på 200 kilometer i timen,a top speed of 200 kilometres per hour
 RS-041-026,fuel_or_current,"15 kV 16.7 Hz AC, overhead",,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,15 kV 16.7 Hz AC Catenary,
 RS-041-026,what_it_pulled,"day and night passenger trains on the Dovre, Bergen and Sørlandet lines",,,https://norsketog.no/en/trains/el18,other site,"Today, the locomotives are used as day and night trains servicing on the Dovre Line,",
 RS-041-026,survivors_today,"in service (Norske tog page, checked 2026-12-25)",,,https://norsketog.no/en/trains/el18,other site,"Today, the locomotives are used as day and night trains servicing on the Dovre Line,",
+RS-041-026,power,"5,880 kW maximum (Wikipedia)",kW,,https://en.wikipedia.org/wiki/NSB_El_18,Wikipedia,"The locomotives have a maximum power output of 5,880 kW (7,890 hp)",
 RS-041-027,kind,electric,,,https://en.wikipedia.org/wiki/DSB_Class_EA,Wikipedia,Electric,
 RS-041-027,country,Denmark,,,https://en.wikipedia.org/wiki/DSB_Class_EA,Wikipedia,"Twenty-two were built for DSB, about half were acquired by Deutsche Bahn in 2001",
 RS-041-027,railroad,Danish State Railways (DSB),,,https://en.wikipedia.org/wiki/DSB_Class_EA,Wikipedia,"Twenty-two were built for DSB, about half were acquired by Deutsche Bahn in 2001",
@@ -578,7 +601,7 @@ RS-041-029,number_built,42 ordered (by September 2020),,2020,https://www.globalr
 RS-041-029,power,"6,400 kW (maximum)",kW,,https://www.globalrailwayreview.com/news/109757/danish-safety-authority-approves-vectron-locomotives,magazine,"All locomotives have a maximum power output of 6,400 KW and a top speed of 200km/h.",
 RS-041-029,top_speed,200 km/h (maximum),km/h,,https://www.globalrailwayreview.com/news/109757/danish-safety-authority-approves-vectron-locomotives,magazine,"All locomotives have a maximum power output of 6,400 KW and a top speed of 200km/h.",
 RS-041-029,fuel_or_current,15 kV 16.7 Hz and 25 kV 50 Hz AC,,,https://www.globalrailwayreview.com/news/109757/danish-safety-authority-approves-vectron-locomotives,magazine,designed to operate on 15 kV / 16.7 Hz as well as on 25 kV / 50 Hz voltage systems,
-RS-041-029,what_it_pulled,"DSB's double-decker passenger coaches, mainly regional trains",,,https://press.siemens.com/global/en/pressrelease/siemens-delivers-26-locomotives-danish-state-railways,maker,"as traction units for DSB's 113 double-decker passenger coaches,",
+RS-041-029,what_it_pulled,"DSB's double-decker passenger coaches, mainly in regional transport",,,https://press.siemens.com/global/en/pressrelease/siemens-delivers-26-locomotives-danish-state-railways,maker,as traction units for DSB's 113 double-decker passenger coaches,
 RS-041-030,name,VR class Sr1,,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,Three Sr1 class locomotives have been damaged beyond repair and withdrawn from service,
 RS-041-030,kind,electric,,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,Electric,
 RS-041-030,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,The trains have been used in passenger and cargo transport on Finland's electrified rail network.,
@@ -588,7 +611,7 @@ RS-041-030,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Sr1
 RS-041-030,railroad,VR (Finnish railways),,2023,https://www.vrgroup.fi/en/vrgroup/news/vr-putting-sr1-locomotives-that-have-received-a-recycling-decision-up-for-sale-280320230834/,railway company,VR is putting up for public sale ten Sr1 locomotives manufactured in the 1970s and 1980s,
 RS-041-030,maker,Novocherkassk Electric Locomotive Factory; last two at VR Hyvinkää,,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,built in the Soviet Union at the Novocherkassk Electric Locomotive Factory between 1973 and 1985,
 RS-041-030,maker,Novocherkassk Electric Locomotive Factory; last two at VR Hyvinkää,,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,Two additional locomotives of this class were built at the VR Hyvinkää Machine Workshop in 1993 and 1995,
-RS-041-030,first_built,1973,,1973,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,built in the Soviet Union at the Novocherkassk Electric Locomotive Factory between 1973 and 1985,
+RS-041-030,first_built,1973 (series); prototype 1971,,1973,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,built in the Soviet Union at the Novocherkassk Electric Locomotive Factory between 1973 and 1985,
 RS-041-030,last_built,1995,,1995,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,Two additional locomotives of this class were built at the VR Hyvinkää Machine Workshop in 1993 and 1995,
 RS-041-030,number_built,112 (whole class),,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,112,
 RS-041-030,length,18.96 m,m,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,18.96 m (62 ft 2+1⁄2 in),
@@ -602,6 +625,7 @@ RS-041-030,replaced_by,Sr3 (Siemens Vectron),,,https://en.wikipedia.org/wiki/VR_
 RS-041-030,why_replaced,about 40 years old and would need major investment (ten sold in 2023),,2023,https://www.vrgroup.fi/en/vrgroup/news/vr-putting-sr1-locomotives-that-have-received-a-recycling-decision-up-for-sale-280320230834/,railway company,"are, on average, 40 years old and are not suitable for use in traffic without major investments",
 RS-041-030,survivors_today,"still in service, number not verified (Wikipedia, checked 2026-12-21); VR offered ten for sale in 2023",,,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,"Still in service, planned retirement from 2019",
 RS-041-030,survivors_today,"still in service, number not verified (Wikipedia, checked 2026-12-21); VR offered ten for sale in 2023",,2023,https://www.vrgroup.fi/en/vrgroup/news/vr-putting-sr1-locomotives-that-have-received-a-recycling-decision-up-for-sale-280320230834/,railway company,VR is putting up for public sale ten Sr1 locomotives manufactured in the 1970s and 1980s,
+RS-041-030,first_built,1971 (prototype),,1971,https://en.wikipedia.org/wiki/VR_Class_Sr1,Wikipedia,"1971, 1973–1985, 1993, 1995",
 RS-041-031,name,VR class Sr2,,,https://en.wikipedia.org/wiki/VR_Class_Sr2,Wikipedia,"In 1992, VR ordered the first 20 class Sr2 locomotives.",
 RS-041-031,kind,electric,,,https://en.wikipedia.org/wiki/VR_Class_Sr2,Wikipedia,Electric,
 RS-041-031,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Sr2,Wikipedia,"In 1992, VR ordered the first 20 class Sr2 locomotives.",

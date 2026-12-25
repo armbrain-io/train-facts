@@ -46,3 +46,6 @@ RS-040-031,wheel_arrangement,"eight axles (16 wheels), two bodies joined by a se
 RS-040-032,wheel_arrangement,"eight axles (16 wheels), two bodies joined by a semi-rigid coupling","eight axles (16 wheels), semi-rigid coupling",no quote says that the coupling joins two bodies
 RS-040-031,summary,"An eight-axle gondola with a semi-rigid coupling, shown as a prototype in March 2024 and delivered as a batch of 40 to the Federal Freight Company by January 2026. It carries 151 tonnes in 176 cubic metres and is 24,700 mm long.","An eight-axle gondola with a semi-rigid coupling, shown as a prototype in March 2024 and delivered as a batch of 40 to the Federal Freight Company by January 2026. It holds 176 cubic metres and is 24,700 mm long; its load is given as 150 t in a 2024 report and 151 tonnes in a 2026 one.",disagreement on load was missing
 RS-040-032,what_it_pulled (added fact),,technical salt (test shipments),literal quote now obtained
+RS-040-023,P01,LDz hopper No. 95716247,,Caption gives no model or maker; load and tare marks alone do not prove model 19-752
+RS-040-023,looks,build note from P01,,Its only picture was removed
+RS-040-021,P01-P02 how_confirmed,caption gives type; maker not shown,caption type equals the record type; maker and year not shown,Kept: the record is this type as a whole; wording made exact

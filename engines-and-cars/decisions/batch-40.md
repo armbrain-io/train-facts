@@ -1,0 +1,120 @@
+
+## Checking (2026-12-24 21:55 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-40-check.csv.
+- RS-040-020 was removed: no opened page shows it was built for Russia or the Soviet Union.
+- Most of these wagon types have no picture.
+
+## Calls and gaps by record
+
+- RS-040-001: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-001: The 3000 total covers all freight wagons of the works; labelled so.
+- RS-040-001: The article says the works were run by the American specialists Harrison and Winans; not entered as designers.
+- RS-040-001: Checker: the 8.2 t load and 7.79 t tare follow the word for flat wagons in the source, so they are kept only on RS-040-002.
+- RS-040-001: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-002: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-002: The 3000 total covers all freight wagons of the works; labelled so.
+- RS-040-002: The article says the works were run by the American specialists Harrison and Winans; not entered as designers.
+- RS-040-002: Checker: load and tare follow the word for flat wagons in the source sentence; confirmed here.
+- RS-040-002: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-003: Source is a Literaturnaya Gazeta article; no better source found.
+- RS-040-003: The other article used here says the works built flat wagons from 1846, so this record is only the open type for carrying vehicles.
+- RS-040-003: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-004: The source's claim to be earlier than the USA is not repeated in the summary because it was not checked.
+- RS-040-004: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-005: railroad left blank: the railway's workshops built the wagons, but the source does not say which line used them.
+- RS-040-005: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-005 (pictures): Old two-axle tank wagons were found, but no caption names these workshops.
+- RS-040-006: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-006: The Haapsalu page calls its wagon a "standard Czarist-era covered goods wagon" from the late 19th or early 20th century; matched to the normal type from that wording, its two axles and its load.
+- RS-040-006: The Haapsalu wagon was later a living van, has newer SA-3 couplers and was restored as a goods wagon.
+- RS-040-006: Fleet of 120-140 thousand is quoted in the article as wagons in the country, not a number built, so number_built is blank.
+- RS-040-006: Capacity disagreement: 16.5 t (1911, article) against 16.4 t / 1,000 poods (museum); both kept.
+- RS-040-006: searched, none found: front, interior, drawing
+- RS-040-007: Designer left blank: the article names Dmitry Lorenzo as head of the four-person design department, not as designer of this car.
+- RS-040-007: About 35,400 pre-war vehicles of various types is a works total, so number_built is blank.
+- RS-040-007: Wagon production in Nizhny Tagil stopped on 26 September 1941 for all types; not entered as this type's last year.
+- RS-040-007: The article says the period's typical gondola had a metal frame and wooden cladding; useful for the build notes.
+- RS-040-007: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-008: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-008: The maker quote is from the sentence just before, which names the Bryansk Works; the 1883 sentence says "this works".
+- RS-040-008: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-008 (pictures): Two-axle tank wagons in the Saint Petersburg and other museums were found, but no caption names the Bryansk Works.
+- RS-040-009: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-009: The wording may mean a single wagon; number_built left blank.
+- RS-040-009: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-010: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-010: A Literaturnaya Gazeta caption says an ice wagon served railways in Russia in 1910-1915, without a maker; not used.
+- RS-040-010: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-011: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-011: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-012: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-012: Maker left blank: the 1910 sentence does not name the works, though it stands between sentences about the Mytishchi Works.
+- RS-040-012: The article says the wagon had a staff compartment, a cooling plant and a goods chamber, useful for the build notes.
+- RS-040-012: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-013: Main source is a 2012 Ukrainian history-of-science journal article by N. V. Ustyak; it is secondary and gives no drawing.
+- RS-040-013: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-014: Country is Soviet Union because the works stood in Soviet Ukraine in the years concerned; the quote shows only the city.
+- RS-040-014: First year left blank: the entry gives the founding year of the works but the first delivery date was not confirmed.
+- RS-040-014: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-015: Country is Soviet Union because the works stood in Soviet Ukraine in the years concerned; the quote shows only the city.
+- RS-040-015: The date phrase and the hopper phrase are neighbouring parts of one sentence.
+- RS-040-015: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-016: Country is Soviet Union because the works stood in Soviet Ukraine in the years concerned; the quote shows only the city.
+- RS-040-016: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-016 (pictures): Later dump cars were found, but none is shown to be this 1930s type.
+- RS-040-017: The 3,069 covered cars of 1950 are not stated to be all 50 t cars, so they are not counted here.
+- RS-040-017: Whether other works built 50 t boxcars earlier is not covered; this record is the Altai works' car only.
+- RS-040-017: WebFetch served a stored copy of the Altai library PDF; retrieval date 2026-12-24.
+- RS-040-017: Bogie arrangement read from 'four-axle'.
+- RS-040-017: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-017 (pictures): Covered wagon No. 394-6879, built 1950, was found, but nothing shows its maker or load.
+- RS-040-018: Axle count is not stated for this car, so wheel_arrangement is blank.
+- RS-040-018: WebFetch served a stored copy of the Altai library PDF; retrieval date 2026-12-24.
+- RS-040-018: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-019: The report's 'approximately 35 cubic meters' for 45 tons looks too small and is left out of the row.
+- RS-040-019: Units had 5, 7, 10 or 12 cars, a three-man crew, a power car holding -20 C and fuel for up to 300 hours (same report).
+- RS-040-019: The report was written after an August 1977 visit and published September 1979.
+- RS-040-019: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-019 (pictures): A refrigerator car at Urgal-1 was found, but nothing shows that it belongs to one of these units.
+- RS-040-020: dropped. No opened page names the maker or shows it was built for the Soviet Union (Russian Railways manual 705-TsV-2007 and Latvian Railway wagon rules give neither).
+- RS-040-021: The US report of 1979 describes a newly designed eight-axle tank car of 125 metric tons shown in 1977 and planned cars of 145 metric tons; neither is tied to the 1969 frameless type, so no capacity is given.
+- RS-040-021: Country read from the 1969 date and the Soviet institute MIIT.
+- RS-040-021: WebFetch served a stored copy of the encyclopedia page; retrieval date unknown.
+- RS-040-021: searched, none found: front, interior, drawing
+- RS-040-021 (pictures): Maker not shown; the caption gives the type only.
+- RS-040-022: The Uzbek railway register gives tare 21,3 to 22,7 t against 22 t in the magazine; they agree within range.
+- RS-040-022: Four round loading hatches lie along the roof centre line and six unloading hatches below (magazine).
+- RS-040-022: WebFetch served a stored copy of the Uzbek railway register; retrieval date unknown.
+- RS-040-022: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-022 (pictures): Unnamed grain hoppers were found; none is shown to be this model.
+- RS-040-023: First year left blank: the maker's article gives no year for the start at Kryukiv, and a sale listing (lead only) shows cars dated 1979.
+- RS-040-023: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-023 (pictures): Latvian grain hopper No. 95716247 was removed by the checker: its caption says only covered hopper wagon, and no model or maker is marked. Load and tare alone do not prove model 19-752.
+- RS-040-024: The two tare figures are printed as a pair in the wagon album without explanation in the text read.
+- RS-040-024: WebFetch served a stored copy of the Altai library PDF; retrieval date 2026-12-24.
+- RS-040-024: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-024 (pictures): Boxcars No. 52151719 (marked 67 t) and No. 52137353 (marked 68 t, volume mark not clear) were looked at; neither could be shown to be this model, so not used.
+- RS-040-025: The predecessor is given as model 12-532 ('By 1979, the plant had moved entirely to building all-metal 12-532 gondola cars'); no opened source gave its dimensions, so it has no record.
+- RS-040-025: WebFetch served a stored copy of the Uzbek railway register; retrieval date unknown.
+- RS-040-025: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-026: The 2008 quote is about the new bogie; the next sentence on the page begins 'That same year' and reports the first 12-196-01 train.
+- RS-040-026: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-027: The plant's history page prints no years beside its entries, so the 2010 newspaper date is used.
+- RS-040-027: Table quotes run across three model columns: 19-9835, 19-9835-01 and 19-9870.
+- RS-040-027: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-028: The plant's history page places the first Barber-bogie 12-9853 cars on the network in a February entry, probably 2012, but prints no year.
+- RS-040-028: The 120 km/h figure is printed for the Barber S-2-R bogie, not for the car.
+- RS-040-028: Table quotes run across three model columns: 12-9761, 12-9761-02 and 12-9853.
+- RS-040-028: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-029: First year left blank: the plant's history page has batch-production entries in May and September without printed years (probably 2013 and 2014).
+- RS-040-029: The 120 km/h figure is printed for the bogie.
+- RS-040-029: Table quotes run across three model columns: 12-9833, 12-9833-01 and 12-9869.
+- RS-040-029: Country rests on the maker's name: Tikhvin is in Russia.
+- RS-040-029: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-030: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-031: Payload is 150 t in the March 2024 report and 151 tonnes in January 2026; both kept.
+- RS-040-031: The 1-T loading gauge applies to this model (Rolling Stock World, January 2026).
+- RS-040-031: searched, none found: side view, front, three-quarter, interior, drawing
+- RS-040-032: WebFetch served a stored copy of the www1.ru page; retrieval date unknown.
+- RS-040-032: searched, none found: side view, front, three-quarter, interior, drawing

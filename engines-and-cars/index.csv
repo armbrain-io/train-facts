@@ -1281,7 +1281,7 @@ RS-040-018,Altai 60-ton boxcar,АВЗ крытый вагон 60 т,40,freight c
 RS-040-019,Soviet multi-car refrigerator unit,рефрижераторная секция; рефрижераторный поезд; refrigerator car unit,40,freight car,Soviet Union,,,,,wagon; covered-van; goods; numerous,0,no,no
 RS-040-021,Eight-axle frameless tank car,восьмиосная цистерна; eight-axle tank car; безрамная цистерна,40,freight car,Soviet Union,,1960s,eight axles (16 wheels),,wagon; tank; goods,2,no,no
 RS-040-022,Grain hopper model 11-739,вагон-зерновоз 11-739; вагон-хоппер для зерна; KVBZ grain hopper,40,freight car,Soviet Union,,1970s,"bogie (four axles, 8 wheels)",,wagon; hopper; bogie; goods,0,no,no
-RS-040-023,Grain hopper model 19-752,вагон-зерновоз 19-752,40,freight car,Soviet Union,,,,,wagon; hopper; goods,1,yes,no
+RS-040-023,Grain hopper model 19-752,вагон-зерновоз 19-752,40,freight car,Soviet Union,,,,,wagon; hopper; goods,0,no,no
 RS-040-024,Boxcar model 11-217,крытый вагон 11-217,40,freight car,Soviet Union,,1970s,"bogie (four axles, 8 wheels)",,wagon; covered-van; bogie; goods,0,no,no
 RS-040-025,Gondola model 12-119,полувагон 12-119,40,freight car,Soviet Union,,1980s,"bogie (four axles, 8 wheels)",,wagon; open; bogie; goods,0,no,no
 RS-040-026,Gondola model 12-196-01,полувагон 12-196-01,40,freight car,Russia,Russian Railways,2000s,,,wagon; open; goods,0,no,no
@@ -1291,35 +1291,66 @@ RS-040-029,Solid-bottom gondola model 12-9869,полувагон с глухим
 RS-040-030,Articulated hopper type 19-6978 and 19-6978-01,19-6978-01; сочлененный вагон-хоппер,40,freight car,Russia,,,"articulated, six axles (12 wheels)",,wagon; hopper; articulated; bogie; goods,0,no,no
 RS-040-031,Eight-axle gondola 12-5991 Ural,полувагон 12-5991 «Урал»,40,freight car,Russia,Federal Freight Company (FGK),2020s,"eight axles (16 wheels), semi-rigid coupling",,wagon; open; goods,0,no,no
 RS-040-032,Eight-axle gondola 12-5992 BAM,полувагон 12-5992 «БАМ»,40,freight car,Russia,Federal Freight Company (FGK),2020s,"eight axles (16 wheels), semi-rigid coupling",,wagon; open; goods,0,no,no
-RS-041-001,Thamshavnbanen electric locomotives nos. 1-3,"Thamshavnbanen lok 1, 2 and 3; Thamshavn Line locomotives 1-3",41,electric,Norway,Thamshavnbanen (owner Salvesen & Thams),1900s,,"1,000 mm",narrow-gauge; preserved,0,no,no
+RS-041-001,Thamshavnbanen electric locomotives nos. 1-3,"Thamshavnbanen lok 1, 2 and 3; Thamshavn Line locomotives 1-3",41,electric,Norway,Thamshavnbanen (owner Salvesen & Thams),1900s,,"1,000 mm",narrow-gauge; preserved,1,yes,no
 RS-041-002,SJ Pa,SJ litt. Pa; Pa 27; Lok 27,41,electric,Sweden,SJ (Swedish State Railways),1910s,2'B2',"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
-RS-041-003,"SJ O (Oa and Ob, later Oe and Of)",SJ Oa; SJ Ob; SJ Oe; SJ Of; SJ Of3; litt. O,41,electric,Sweden,SJ (Swedish State Railways),1910s,(1′C)+(C1′),"1,435 mm",goods; articulated; standard-gauge,0,no,no
-RS-041-004,NSB El 1,El 1b; NSB type 1,41,electric,Norway,NSB (Norwegian State Railways),1920s,B'B',"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
-RS-041-005,SJ D,SJ Dg; SJ Ds; SJ Dk; SJ Du; SJ Du2; SJ Dr; litt. D; D-lok,41,electric,Sweden,SJ; also Bergslagarnas and Dalslands railways,1920s,1′C1′,"1,435 mm",mixed-traffic; standard-gauge; preserved; numerous,0,no,no
-RS-041-006,NSB El 3,NSB El3; fornorsket Oe,41,electric,Norway,NSB (Norwegian State Railways),1920s,(1′C)+(C1′),"1,435 mm",goods; articulated; standard-gauge,0,no,no
+RS-041-003,"SJ O (Oa and Ob, later Oe and Of)",SJ Oa; SJ Ob; SJ Oe; SJ Of; SJ Of3; litt. O,41,electric,Sweden,SJ (Swedish State Railways),1910s,(1′C)+(C1′),"1,435 mm",goods; standard-gauge,1,yes,no
+RS-041-004,NSB El 1,El 1b; NSB type 1,41,electric,Norway,NSB (Norwegian State Railways),1920s,B'B',"1,435 mm",mixed-traffic; standard-gauge; preserved,1,no,no
+RS-041-005,SJ D,SJ Dg; SJ Ds; SJ Dk; SJ Du; SJ Du2; SJ Dr; litt. D; D-lok,41,electric,Sweden,SJ; also Bergslagarnas and Dalslands railways,1920s,1′C1′,"1,435 mm",mixed-traffic; standard-gauge; preserved; numerous,2,yes,no
+RS-041-006,NSB El 3,NSB El3; fornorsket Oe,41,electric,Norway,NSB (Norwegian State Railways),1920s,(1′C)+(C1′),"1,435 mm",goods; standard-gauge,0,no,no
 RS-041-007,NSB El 5,NSB El5; El 5b,41,electric,Norway,NSB (Norwegian State Railways),1920s,B'B',"1,435 mm",standard-gauge; preserved,0,no,no
-RS-041-008,SJ U (NSB El 10),SJ Ua; SJ Ub; SJ Uc; SJ Ud; SJ Ue; SJ Uf; NSB El 10; litt. U,41,electric,Sweden,"SJ (Swedish State Railways); in Norway: NSB, LKAB at Narvik and Norsk Jernverk at Mo i Rana",1920s,Co',"1,435 mm",shunting; standard-gauge; preserved; numerous,0,no,no
-RS-041-009,NSB El 8,NSB El8,41,electric,Norway,NSB (Norwegian State Railways),1940s,1'Do1',"1,435 mm",express; standard-gauge; preserved,0,no,no
-RS-041-010,SJ F,litt. F; F-lok; Littera F,41,electric,Sweden,SJ (Swedish State Railways),1940s,1′Do1′,"1,435 mm",express; standard-gauge; preserved,0,no,no
-RS-041-011,NSB El 9,NSB El9,41,electric,Norway,"NSB, for the Flåm line (Norwegian State Railways)",1940s,Bo'Bo',,mixed-traffic; mountain; standard-gauge; preserved,0,no,no
-RS-041-012,NSB El 11,NSB El11; El 11b,41,electric,Norway,NSB (Norwegian State Railways),1950s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
-RS-041-013,SJ Dm / Dm3,SJ Dm3; SJ Dm2; Dm+Dm; Dm+Dm3+Dm; NSB El 12 (similar),41,electric,Sweden,SJ (Swedish State Railways),1950s,1′D+D1′ (Dm twin); 1′D+D+D1′ (Dm3 triple),"1,435 mm",goods; standard-gauge; preserved,0,no,no
-RS-041-014,SJ Da,litt. Da; Da-lok,41,electric,Sweden,SJ (Swedish State Railways),1950s,1′C1′,"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
-RS-041-015,SJ Ra,Rapidlok; litt. Ra,41,electric,Sweden,SJ (Swedish State Railways),1950s,Bo′Bo′,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
-RS-041-016,NSB El 13,NSB El13,41,electric,Norway,NSB (Norwegian State Railways),1950s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
-RS-041-017,SJ class Rb,Rb1; Rb2; Rb3; Rb1T; Littera Rb,41,electric,Sweden,Swedish State Railways (SJ),1960s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge,0,no,no
-RS-041-018,SJ class Rc1,Rc; Littera Rc1,41,electric,Sweden,SJ,1960s,Bo'Bo',"1,435 mm",mixed-traffic; preserved; standard-gauge,0,no,no
-RS-041-019,SJ class Rc4,Littera Rc4; Amtrak X995 (No. 1166 on loan),41,electric,Sweden,Swedish State Railways (SJ),1970s,Bo'Bo',"1,435 mm",mixed-traffic; numerous; preserved; standard-gauge,0,no,no
-RS-041-020,SJ class Rm,Littera Rm,41,electric,Sweden,Swedish State Railways (SJ),1970s,Bo'Bo',"1,435 mm",goods; standard-gauge,0,no,no
-RS-041-021,LKAB/MTAB class IORE,IORE; Bombardier Kiruna; Malmtrafik IORE; MTAB IORE,41,electric,Sweden,"Malmtrafik i Kiruna AB (MTAB), LKAB subsidiary",2000s,Co'Co' (each section),"1,435 mm",goods; standard-gauge,0,no,no
-RS-041-022,NSB El 14,NSB type 14; El14,41,electric,Norway,"NSB, later CargoNet",1960s,Co'Co',"1,435 mm",mixed-traffic; standard-gauge,0,no,no
-RS-041-023,NSB El 15,Hector Rail 161; NSB type 15; El15,41,electric,Norway,Norwegian State Railways (NSB),1960s,Co'Co',"1,435 mm",goods; standard-gauge,0,no,no
-RS-041-024,NSB El 16,NSB type 16; El16,41,electric,Norway,Norwegian State Railways (NSB),1970s,Bo'Bo',,mixed-traffic; standard-gauge,0,no,no
-RS-041-025,NSB El 17,NSB type 17; El17,41,electric,Norway,Norwegian State Railways (NSB),1980s,Bo'Bo',"1,435 mm",passenger; shunting; preserved; standard-gauge,0,no,no
-RS-041-026,NSB El 18,NSB type 18; El18; Norwegian Lok 2000,41,electric,Norway,Norwegian State Railways (NSB),1990s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge,0,no,no
-RS-041-027,DSB litra EA,Litra EA; DSB EA 3000; EA 3001-3022,41,electric,Denmark,Danish State Railways (DSB),1980s,Bo'Bo',"1,435 mm",mixed-traffic; preserved; standard-gauge,0,no,no
-RS-041-028,DSB litra EG (EG 3100),Litra EG; EG 3100; DSB EG 3101-3113; EuroSprinter EG 3100,41,electric,Denmark,"DSB, later Railion / DB Schenker Rail / DB Cargo",1990s,Co'Co',,goods; standard-gauge,0,no,no
-RS-041-029,DSB litra EB (Siemens Vectron),Litra EB; DSB Vectron; Siemens Vectron AC (DSB),41,electric,Denmark,Danish State Railways (DSB),2020s,,,passenger; standard-gauge,0,no,no
-RS-041-030,VR class Sr1,Sr1; Siperian susi; Kaalihäkki; Sähköryssä,41,electric,Finland,VR (Finnish railways),1970s,Bo'Bo',"1,524 mm",mixed-traffic; numerous; broad-gauge,0,no,no
-RS-041-031,VR class Sr2,Sr2; Alppiruusu; Käkikello; Marsu; Möhkö; Finnish Lok 2000,41,electric,Finland,VR (Finnish railways),1990s,Bo'Bo',"1,524 mm",mixed-traffic; broad-gauge,0,no,no
-RS-041-032,VR class Sr3,Sr3; Vektori; Vekkuli; Siemens Vectron (Finland),41,electric,Finland,VR Group; also Fenniarail,2010s,,"1,524 mm",mixed-traffic; broad-gauge,0,no,yes
+RS-041-008,SJ U (NSB El 10),SJ Ua; SJ Ub; SJ Uc; SJ Ud; SJ Ue; SJ Uf; NSB El 10; litt. U,41,electric,Sweden,"SJ (Swedish State Railways); in Norway: NSB, LKAB at Narvik and Norsk Jernverk at Mo i Rana",1920s,Co',"1,435 mm",shunting; standard-gauge; preserved; numerous,2,yes,no
+RS-041-009,NSB El 8,NSB El8,41,electric,Norway,NSB (Norwegian State Railways),1940s,1'Do1',"1,435 mm",express; standard-gauge; preserved,2,no,no
+RS-041-010,SJ F,litt. F; F-lok; Littera F,41,electric,Sweden,SJ (Swedish State Railways),1940s,1′Do1′,"1,435 mm",express; standard-gauge; preserved,2,no,no
+RS-041-011,NSB El 9,NSB El9,41,electric,Norway,"NSB, for the Flåm line (Norwegian State Railways)",1940s,Bo'Bo',standard gauge (both lines it worked),mountain; standard-gauge; preserved,2,yes,no
+RS-041-012,NSB El 11,NSB El11; El 11b,41,electric,Norway,NSB (Norwegian State Railways),1950s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved,2,no,no
+RS-041-013,SJ Dm / Dm3,SJ Dm3; SJ Dm2; Dm+Dm; Dm+Dm3+Dm; NSB El 12 (similar),41,electric,Sweden,SJ (Swedish State Railways),1950s,1′D+D1′ (Dm twin); 1′D+D+D1′ (Dm3 triple),"1,435 mm",goods; standard-gauge; preserved,1,no,no
+RS-041-014,SJ Da,litt. Da; Da-lok,41,electric,Sweden,SJ (Swedish State Railways),1950s,1′C1′,"1,435 mm",mixed-traffic; standard-gauge; preserved,2,yes,no
+RS-041-015,SJ Ra,Rapidlok; litt. Ra,41,electric,Sweden,SJ (Swedish State Railways),1950s,Bo′Bo′,"1,435 mm",express; passenger; standard-gauge; preserved,2,no,no
+RS-041-016,NSB El 13,NSB El13,41,electric,Norway,NSB (Norwegian State Railways),1950s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved,2,no,no
+RS-041-017,SJ class Rb,Rb1; Rb2; Rb3; Rb1T; Littera Rb,41,electric,Sweden,Swedish State Railways (SJ),1960s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge,1,no,no
+RS-041-018,SJ class Rc1,Rc; Littera Rc1,41,electric,Sweden,SJ,1960s,Bo'Bo',"1,435 mm",mixed-traffic; preserved; standard-gauge,1,no,no
+RS-041-019,SJ class Rc4,Littera Rc4; Amtrak X995 (No. 1166 on loan),41,electric,Sweden,Swedish State Railways (SJ),1970s,Bo'Bo',"1,435 mm",mixed-traffic; numerous; standard-gauge,2,yes,no
+RS-041-020,SJ class Rm,Littera Rm,41,electric,Sweden,Swedish State Railways (SJ),1970s,Bo'Bo',"1,435 mm",goods; standard-gauge,1,no,no
+RS-041-021,LKAB/MTAB class IORE,IORE; Bombardier Kiruna; Malmtrafik IORE; MTAB IORE,41,electric,Sweden,"Malmtrafik i Kiruna AB (MTAB), LKAB subsidiary",2000s,Co'Co' (each section),"1,435 mm",goods; standard-gauge,2,no,no
+RS-041-022,NSB El 14,NSB type 14; El14,41,electric,Norway,"NSB, later CargoNet",1960s,Co'Co',"1,435 mm",mixed-traffic; standard-gauge,2,no,no
+RS-041-023,NSB El 15,Hector Rail 161; NSB type 15; El15,41,electric,Norway,Norwegian State Railways (NSB),1960s,Co'Co',"1,435 mm",goods; standard-gauge,1,no,no
+RS-041-024,NSB El 16,NSB type 16; El16,41,electric,Norway,Norwegian State Railways (NSB),1970s,Bo'Bo',,mixed-traffic; standard-gauge,1,no,no
+RS-041-025,NSB El 17,NSB type 17; El17,41,electric,Norway,Norwegian State Railways (NSB),1980s,Bo'Bo',"1,435 mm",passenger; shunting; preserved; standard-gauge,2,yes,no
+RS-041-026,NSB El 18,NSB type 18; El18; Norwegian Lok 2000,41,electric,Norway,Norwegian State Railways (NSB),1990s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge,2,no,no
+RS-041-027,DSB litra EA,Litra EA; DSB EA 3000; EA 3001-3022,41,electric,Denmark,Danish State Railways (DSB),1980s,Bo'Bo',"1,435 mm",passenger; preserved; standard-gauge,2,no,no
+RS-041-028,DSB litra EG (EG 3100),Litra EG; EG 3100; DSB EG 3101-3113; EuroSprinter EG 3100,41,electric,Denmark,"DSB, later Railion / DB Schenker Rail / DB Cargo",1990s,Co'Co',,goods; standard-gauge,2,yes,no
+RS-041-029,DSB litra EB (Siemens Vectron),Litra EB; DSB Vectron; Siemens Vectron AC (DSB),41,electric,Denmark,Danish State Railways (DSB),2020s,,,passenger; standard-gauge,2,yes,no
+RS-041-030,VR class Sr1,Sr1; Siperian susi; Kaalihäkki; Sähköryssä,41,electric,Finland,VR (Finnish railways),1970s,Bo'Bo',"1,524 mm",mixed-traffic; numerous; broad-gauge,2,yes,no
+RS-041-031,VR class Sr2,Sr2; Alppiruusu; Käkikello; Marsu; Möhkö; Finnish Lok 2000,41,electric,Finland,VR (Finnish railways),1990s,Bo'Bo',"1,524 mm",mixed-traffic; broad-gauge,2,no,no
+RS-041-032,VR class Sr3,Sr3; Vektori; Vekkuli; Siemens Vectron (Finland),41,electric,Finland,VR Group; also Fenniarail,2010s,,"1,524 mm",mixed-traffic; broad-gauge,2,no,yes
+RS-042-001,De Arend type,"Arend; HIJSM/HSM Arend, Snelheid, Hoop, Leeuw; The Arend",42,steam,Netherlands,Hollandsche IJzeren Spoorweg-Maatschappij (HSM),1830s,2-2-2,"1,945 mm (Dutch broad gauge)",passenger; broad-gauge; single-driver; replica,0,no,no
+RS-042-002,NS 700,NS 701-775,42,steam,Netherlands,"Staatsspoorwegen (SS), later NS",1860s,2-4-0,"1,435 mm",standard-gauge,0,no,no
+RS-042-003,HSM 'Nestor' series (nicknamed 'Tenners'),Nestor; HSM No. 89; Tenners,42,steam,Netherlands,Hollandsche IJzeren Spoorweg-Maatschappij (HSM),1880s,,,preserved,0,no,no
+RS-042-004,NS 1300 ('Grote Groene'),Grote Groene; Big Greens; SS 326,42,steam,Netherlands,Maatschappij tot Exploitatie van Staatsspoorwegen (SS); later NS,1880s,2-4-0,"1,435 mm",express; standard-gauge; preserved; numerous,0,no,no
+RS-042-005,RSTM 1-5 steam tram locomotive,RSTM 2; HSM 216; HSM 215-219; NZHTM A14-A18,42,steam,Netherlands,Rijnlandsche Stoomtramweg-Maatschappij (RSTM); later HSM; taken over by HSM,1880s,Bt (0-4-0 tank),,tank; preserved,0,no,no
+RS-042-006,NS 1600 ('Rhijnboog'),Rhijnboog; NRS 101-109; NRS 107,42,steam,Netherlands,"Nederlandsche Rhijnspoorweg-Maatschappij (NRS); later HSM, SS, NCS, NS",1880s,4-4-0,"1,435 mm",standard-gauge; preserved,0,no,no
+RS-042-007,NS 7700 ('Bello'),Bello; NS 7742; HSM local-line tank engines later NS 7701-7744,42,steam,Netherlands,"HSM, later NS",1900s,0-6-0T,"1,435 mm",tank; shunting; standard-gauge; preserved,0,no,no
+RS-042-008,NS 3600 ('Zeppelins'),Zeppelins,42,steam,Netherlands,"Nederlandsche Centraal-Spoorweg-Maatschappij (NCS); later SS, NS",1910s,4-6-0,"1,435 mm",express; standard-gauge,0,no,no
+RS-042-009,NS 3700 ('Jumbo'),Jumbo; De Jumbo; SS 731; NS 3737,42,steam,Netherlands,"Staatsspoorwegen (SS), later NS",1910s,4-6-0,"1,435 mm",express; mixed-traffic; standard-gauge; preserved; numerous,0,no,no
+RS-042-010,NS 6000,NS 6001-6026,42,steam,Netherlands,"Maatschappij tot Exploitatie van Staatsspoorwegen (SS), later NS",1910s,2′C2′ (4-6-4T),"1,435 mm",tank; standard-gauge,0,no,no
+RS-042-011,"HSM 500 series ('Blikken Tinus', later NS 2104)",Blikken Tinus; Tin Tinus; HSM 500 series; HSM 504; NS 2104,42,steam,Netherlands,"Hollandsche IJzeren Spoorweg-Maatschappij (HSM), later NS",1910s,,,express; preserved,0,no,no
+RS-042-012,NS 3900,enlarged Jumbo,42,steam,Netherlands,Dutch Railways (NS),1920s,4-6-0,"1,435 mm",express; standard-gauge,0,no,no
+RS-042-013,NS 6300 ('De Beul'),De Beul; NS 6317; Moordenaar; Executioner; Murderer,42,steam,Netherlands,Nederlandsche Spoorwegen (NS),1930s,,,goods; tank; preserved,0,no,no
+RS-042-014,NS 4700,,42,steam,Netherlands,Nederlandse Spoorwegen (NS),1940s,0-8-0,"1,435 mm",goods; standard-gauge,0,no,no
+RS-042-015,NS 4000,,42,steam,Netherlands,Dutch Railways (NS),1940s,2'C (4-6-0),"1,435 mm",express; mixed-traffic; standard-gauge,0,no,no
+RS-042-017,Pays de Waes type (De Ridder),Pietje Waas; De Ridder locomotive; Antwerp-Ghent narrow-gauge locomotive,42,steam,Belgium,Antwerp-Ghent line via Sint-Niklaas and Lokeren,1840s,2-2-2ST,"1,151 mm (Wikipedia); 1.145 m (L'Avenir); 1,150 mm (OKV)",tank; narrow-gauge; single-driver; preserved,0,no,no
+RS-042-018,SNCB Type 1 (1935),SNCB Type 1; NMBS Type 1; Pacific type 1; 1.001-1.035; 101-135,42,steam,Belgium,SNCB/NMBS,1930s,4-6-2,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
+RS-042-019,SNCB Type 12 Atlantic (1939),NMBS Type 12; SNCB Atlantic; 12.001-12.006; 1201; Atlantic Notesse; La Douce,42,steam,Belgium,SNCB/NMBS,1930s,4-4-2,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
+RS-042-020,Belgian State Railways Type 10 Pacific,SNCB Type 10; NMBS Type 10; Flamme Pacific; État belge type 10; 10.018,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1910s,4-6-2,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
+RS-042-021,Belgian State Railways Type 36,SNCB Type 36; NMBS Type 36; Flamme Decapod; 4365-4500; 3600-3692,42,steam,Belgium,SNCB/NMBS (from 1926),1900s,2-10-0,"1,435 mm",goods; standard-gauge; numerous,0,no,no
+RS-042-022,Belgian State Railways Type 23 (later SNCB Type 53),SNCB Type 53; NMBS Type 53; Belgian State Railways Type 23; la cuisinière; 5620; 53.320,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1900s,0-8-0T,"1,435 mm",shunting; tank; standard-gauge; preserved; numerous,0,no,no
+RS-042-023,SNCB Type 29 (1945),SNCB Type 29; NMBS Type 29; Consolidation type 29; 29.013,42,steam,Belgium,SNCB/NMBS,1940s,2-8-0,,preserved; numerous,0,no,no
+RS-042-024,Belgian State Railways Type 51,SNCB Type 51; État belge type 51; 1152,42,steam,Belgium,Belgian State Railways,1860s,0-6-0T,standard gauge (No. 1152),shunting; tank; standard-gauge; preserved; numerous,0,no,no
+RS-042-025,Belgian State Railways Type 32,SNCB Type 44; NMBS Type 44; Type 32S; État belge type 32,42,steam,Belgium,Belgian State Railways (Chemins de fer de l'État belge),1900s,0-6-0,"1,435 mm",goods; mixed-traffic; standard-gauge; numerous,0,no,no
+RS-042-026,"Cockerill vertical-boiler shunter (""bouteille"")",Cockerill bouteille; Cockerill bottle locomotive; Cockerill à chaudière verticale; Cockerill type III; Cockerill type IV; Jojo; Micheline,42,steam,Belgium,"industrial users, such as the Patience et Beaujonc mine at Glain; Heuze-Malevez-Simon, Auvelais",1870s,,,industrial; shunting; preserved; numerous,0,no,no
+RS-042-027,Tubize 2068-2070 Hoboken works type,Tubize 2068-2070; Helena; Métallurgie Hoboken locomotive,42,steam,Belgium,Métallurgie Hoboken,1920s,0-6-0 (axle layout C),,industrial; preserved,0,no,no
+RS-042-028,SNCV two-cab standard-gauge type (No. 808),SNCV bicabine; SNCV 808; HL 808; locomotive bi-cabine vicinale,42,steam,Belgium,SNCV/NMVB (Groenendael-Overijse line),,,standard gauge,passenger; goods; standard-gauge; preserved,0,no,no
+RS-042-029,SNCV/NMVB Type 18 steam tram locomotive,NMVB type 18; SNCV type 18; HL 1066; stoomtramlocomotief type 18; tramtrekker,42,steam,Belgium,SNCV/NMVB (National Company of Light Railways),,three axles,one metre,narrow-gauge; preserved; numerous,0,no,no
+RS-042-030,Belgian State Railways Type 18,SNCB Type 18; État belge type 18; McIntosh type 18; 18.051,42,steam,Belgium,Belgian State Railways (Chemins de fer de l'État belge),1900s,4-4-0,,express; passenger; preserved; numerous,0,no,no
+RS-042-031,Belgian State Railways Type 7 (1921),Type 8 bis; SNCB Type 7; NMBS Type 7; 7.039,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1920s,4-6-0,,passenger; compound; preserved,0,no,no
+RS-042-032,Belgian State Railways Type 25 (1884),État belge type 25; Belpaire type 25,42,steam,Belgium,Belgian State Railways,1880s,0-6-0,"1,435 mm",goods; standard-gauge; numerous,0,no,no
