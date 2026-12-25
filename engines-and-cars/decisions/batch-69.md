@@ -1,0 +1,133 @@
+
+## Checking (2026-12-25 12:42 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-69-check.csv. No record was removed.
+- 23 records have a usable picture (Commons only was searched).
+- Several records rest mainly on Wikipedia (Swedish E, Danish P, Latvian Tk, most Finnish dimensions).
+- 006 is one Swedish class under its three letters. 014 is three similar engines, not one class.
+- No Icelandic or Lithuanian record: none found with an allowed source.
+
+## Calls and gaps by record
+
+- RS-069-001: Museum counts 96 for SJ; Wikipedia adds 3 for a private railway.
+- RS-069-001: Museum gives total weight without saying whether the tender is included. Wikipedia lists 116.8 tonnes as the total weight, which matches B 1429 with tender.
+- RS-069-001: Museum says withdrawn in the late 1960s; Wikipedia says the class stayed until the end of SJ steam.
+- RS-069-001: searched, none found: left side, right side, three-quarter, cab interior, drawing
+- RS-069-002: Wheel arrangement 4-6-2 is read from the museum's words, not printed as a code.
+- RS-069-002: Compound is tagged from the museum's words: "fyrcylindriga kompoundlok med överhettning av ångan".
+- RS-069-002: Museum gives total weight without saying whether the tender is included.
+- RS-069-002: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-003: Wikipedia is inconsistent on survivors: five preserved in its lead, six passed on in its body.
+- RS-069-003: Total weight 116.2 tonnes appears in both sources; Wikipedia labels it the total weight.
+- RS-069-003: searched, none found: left side, right side, cab interior, drawing
+- RS-069-004: Wheel arrangement left empty: only a photo-site title gave it.
+- RS-069-004: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-005: Wheel arrangement left empty: the museum page does not give it.
+- RS-069-005: searched, none found: left side, right side, three-quarter, cab interior, drawing
+- RS-069-006: The museum does not say whether the 54 and 70 tonne weights include the tender.
+- RS-069-006: Swedish Railway Museum page read as a stored copy with no retrieval date; opened 2026-12-25.
+- RS-069-006: Checker: the museum says Ka is the designation of Kd engines modernised with superheaters, so one record is right; the older German-built K engines are not covered.
+- RS-069-006: searched, none found: left side, right side, cab interior, drawing
+- RS-069-007: 101 is the sum of the two printed counts.
+- RS-069-007: The museum record also lists height 4200.0 mm and width 3022.0 mm for Tb 864.
+- RS-069-007: Museum gives total weight without saying whether the tender is included.
+- RS-069-007: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-008: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-009: The museum says No. 93 was partly put back to 1800s form and that most parts probably come from a sister engine, 'Vik'.
+- RS-069-009: The page gives a use start of 1875 against an 1867 build plate; both are kept.
+- RS-069-009: The museum's text gives 1856 to 1866 for Beyer, Peacock deliveries, while this engine's plate reads 1867.
+- RS-069-009: Checker: page names Beyer, Peacock for No. 93 but does not say who built all 51.
+- RS-069-009: searched, none found: all views
+- RS-069-009 (pictures): Commons title searches and category listing gave no picture that could be tied to this type
+- RS-069-010: The museum page disagrees with itself: taken out of traffic in 1890, set aside in 1899. Both are kept.
+- RS-069-010: The 3,500 kronor is a buy-back price, not a price when new, so price_new is empty.
+- RS-069-010: How many sister engines existed is not stated, so number_built is empty.
+- RS-069-010: searched, none found: all views
+- RS-069-010 (pictures): Commons title searches and category listing gave no picture that could be tied to this type
+- RS-069-011: Museum spells the railway 'Bergslagarnes' on this page and 'Bergslagernas' elsewhere.
+- RS-069-011: Swedish Railway Museum page read as a stored copy with no retrieval date; opened 2026-12-25.
+- RS-069-011: Museum gives total weight without saying whether the tender is included.
+- RS-069-011: searched, none found: all views
+- RS-069-011 (pictures): Commons title searches and category listing gave no picture that could be tied to this type
+- RS-069-012: Builders disagree. Wikipedia credits Krupp with two and Thune and Hamar with five; the journal review says Krupp built the first engines and the Norwegian firms got the series.
+- RS-069-012: The review says design length was limited to 20 metres by turntables; Wikipedia lists 22.0 m, probably measured differently.
+- RS-069-012: Museum model page: 49b No. 465 had a booster on the trailing bogie that was soon removed, after which it matched 49a.
+- RS-069-012: Compound and four cylinders rest on the review: "en fire cylindres overhedet kompound-type".
+- RS-069-012: Wikipedia's tender weights are left out because they look too low against the coal and water it lists.
+- RS-069-012: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-013: Wikipedia's box says built 1904 to 1917, its text says type 21b came until 1919; the text is used.
+- RS-069-013: A preheater fitted to some engines needed much maintenance per Wikipedia, not listed as a fault of the type.
+- RS-069-013: searched, none found: left side, front, cab interior, drawing
+- RS-069-014: 'Maximum cylinder pressure force' in the museum's English text is entered as pulling_force.
+- RS-069-014: The museum page calls Prydz both a superheater and a wet-steam engine.
+- RS-069-014: A 2023 Norwegian Railway Directorate report says one of the three was not operational, against the museum's 'three working'.
+- RS-069-014: Checker: three similar engines share this record, not one class. museum uses XXIXa for Høland and XXIXb for Prydz only; nothing puts Setskogen in type XXIX. The printed count of 3 more likely means Nos. 5, 6 and 7 (No. 5 of 1924 has no data here).
+- RS-069-014: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-015: Museum sources disagree on design speed: 40 km/h in the management plan, 30 km/h in the 2022 article.
+- RS-069-015: The article's date is read from its file name (16 August 2022).
+- RS-069-015: searched, none found: right side, front, cab interior, drawing
+- RS-069-016: Only Wikipedia was found for the fields sourced to it.
+- RS-069-016: Wikipedia's text and box differ on the count: about 130 built in the text, 133 in the box.
+- RS-069-016: Maker left empty: the page names none.
+- RS-069-016: No Icelandic record: the Reykjavik engines worked in Denmark first.
+- RS-069-016: searched, none found: right side, three-quarter, front, cab interior, drawing
+- RS-069-017: The Dresler/Harnow article says Odin was delivered in 1847; Railway Magazine and the museum list say built 1846. Both are kept: 1846 built, 1847 line opening.
+- RS-069-017: 50 km/h is the speed at which 120 tons could be hauled, so top_speed is left empty.
+- RS-069-017: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-018: The bogie rebuild (2-B-0) in the article concerns the engines in Canada, not the Danish ones.
+- RS-069-018: Driving wheels 1524 mm (nos. 1-4) and 1539 mm (nos. 5-20); boiler pressure cut from 7,7 to 7,0 kg/cm2, all from the same article; there is no row field for these.
+- RS-069-018: The article prints a price difference between batches (500 pounds dearer each) but no full price was found, so price_new is empty.
+- RS-069-018: Otto Busse's praise ('Det var gode og velkonstruerede Lokomotiver for deres Tid') is an engineer's view, not a crew's, so crew_opinion is empty.
+- RS-069-018: A 20 ton weight appears in the article, but its context (contract or as built) is unclear, so weight is empty.
+- RS-069-018: searched, none found: all views
+- RS-069-018 (pictures): Commons title searches and category listing gave no picture that could be tied to this type
+- RS-069-019: Most figures rest on Wikipedia, which cites Niels Jensen, Danske damplokomotiver (2001).
+- RS-069-019: Wikipedia says seven engines were rebuilt as 4-6-2 class PR from 1943; treated here as a rebuild, not a separate record.
+- RS-069-019: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-020: Related to the Danish Canada engines (RS-069-018) by maker only.
+- RS-069-020: searched, none found: left side, three-quarter, front, cab interior, drawing
+- RS-069-021: The page lists nos. 9, 10, 53, 54-56 and 150-151 but no printed total, so number_built is empty.
+- RS-069-021: Boiler pressure rose from 8.4 to 9.8 and then 10.6 kg/cm2 by batch (same page).
+- RS-069-021: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-022: The page says six-coupled without printing 0-6-0 in the text read, so the row uses its words.
+- RS-069-022: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-023: The page says five of the locomotives were 'all F1s' but the numbers and dates read add up unclearly, so number_built is empty.
+- RS-069-023: searched, none found: left side, front, cab interior, drawing
+- RS-069-024: The total of 17 is ten plus seven; the text read prints no total.
+- RS-069-024: Rebuild quote: 'major rebuilds in 1929–32 when the class was converted from compound to simple engines' (same page).
+- RS-069-024: searched, none found: all views
+- RS-069-024 (pictures): Commons title searches and category listing gave no picture that could be tied to this type
+- RS-069-025: The page does not print a total; 15 + 28 is shown as printed. It implies preserved engines may run at 40 km/h.
+- RS-069-025: The survivor quote is only the builder cell of the museum list row for Vr1 no. 669; the row reads class, number, builder, year in separate cells.
+- RS-069-025: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-026: Dimensions come from Wikipedia because the Finnish Railway History Society page gives none; no maker or diagram source was found open.
+- RS-069-026: The weight is given without saying empty or loaded.
+- RS-069-026: searched, none found: all views
+- RS-069-026 (pictures): Commons title searches and category listing gave no picture that could be tied to this type
+- RS-069-027: Dimensions come from Wikipedia because the Finnish Railway History Society page gives none; no maker or diagram source was found open.
+- RS-069-027: Boiler: 'superheated boilers pressed to 14kg/cm2 for the first time in Finland' (society page).
+- RS-069-027: The society page calls 1928 the oldest Tampella batch and gives 1927-30 for the first hundred.
+- RS-069-027: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-028: Dimensions come from Wikipedia because the Finnish Railway History Society page gives none; no maker or diagram source was found open.
+- RS-069-028: Sources disagree on the first year (1937 society and Wikipedia, 1939 Yle).
+- RS-069-028: The society's caption says no. 1021 was built by Lokomo while its text gives 1020-1021 to Tampella; both are left as printed.
+- RS-069-028: 16 = 22 built less six scrapped, worked out from the Wikipedia box.
+- RS-069-028: Checker: the society page contradicts itself on which works built which numbers (its Finnish text and captions reverse the English text), so only the two makers' names are used.
+- RS-069-028: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-029: Dimensions come from Wikipedia because the Finnish Railway History Society page gives none; no maker or diagram source was found open.
+- RS-069-029: Wikipedia does not say whether 157 tonnes and 22.25 m include the tender.
+- RS-069-029: Survivor count was made by counting the Wikipedia list (1030, 1033, 1037, 1047, 1051, 1055, 1057, 1060, 1067, 1071, 1074, 1077, 1082, 1087, 1088, 1092-1095, 1096); the checker should recount.
+- RS-069-029: Fuel box also shows '9T, 16 m³' for coal or wood.
+- RS-069-029: searched, none found: left side, right side, front, cab interior, drawing
+- RS-069-030: The first engine was ordered on 22 November 1923 for delivery by 30 June 1924, but no completion date was read, so first_built is empty.
+- RS-069-030: The total of five is one plus four; the page prints no total.
+- RS-069-030: searched, none found: right side, front, cab interior, drawing
+- RS-069-031: Rests on Wikipedia alone, which cites Toms Altbergs, Latvijas dzelzceļu lokomotīves (2005), and Altbergs in Locomotives International 101.
+- RS-069-031: Axle load is printed as 17.3 tons, which sits oddly with 'light'; not used.
+- RS-069-031: Checker: 1A1 agrees with the printed 2-2-2T and with the text (one driving axle), so wheel_arrangement is filled.
+- RS-069-031: searched, none found: left side, three-quarter, front, cab interior, drawing
+- RS-069-032: Mostly Wikipedia, plus the journal Eesti Raudtee no. 2 of 1931; no Estonian museum page with class data was found.
+- RS-069-032: No Lithuanian type could be supported from an allowed source.
+- RS-069-032: Checker: the 1931 article also reports 45 km/h on a test run while giving 40 km/h as the maximum; it prints 82000 kg for the design working weight, which looks like a misprint and is not used.
+- RS-069-032: searched, none found: all views
+- RS-069-032 (pictures): Commons title searches and category listing gave no picture that could be tied to this type
