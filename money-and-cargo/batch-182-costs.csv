@@ -1,0 +1,2 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-182-001,West Germany,Deutsche Bundesbahn,,,"own cost of carrying one passenger one kilometre in stopping trains (Selbstkosten je Personen-km, Personenzugverkehr)",9.0,Pfennig (Deutsche Mark),other: passenger-km,"Own cost of stopping-train traffic: 9.0 Pfennig for each passenger-kilometre. The table prints this one cost beside all its rows: all stopping trains, commuters, pupils and the brothers-and-sisters ticket. It prints no year, so the year is left empty. The report is dated January 1960."
