@@ -1,0 +1,29 @@
+id,field,old value,new value,reason
+ACCT-176-001,route_length,"8,700 km",,A digit is typed over and cannot be read on the scan; it was filled in from the printed total
+ACCT-176-001,summary,"The Roca line carried 108.5 million passengers and 4.2 million tons of paying freight on 8,700 km of route in 1969. The average freight haul was 480 km. It had 28.2 thousand employees on average. The route length is typed over on the page; the reading fits the printed total of 23,400 km.","The Roca line carried 108.5 million passengers and 4.2 million tons of paying freight in 1969. The average freight haul was 480 km. It had 28.2 thousand employees on average. The route length is typed over on the page and cannot be read, so it is left out.",A digit is typed over and cannot be read on the scan; it was filled in from the printed total
+ACCT-176-003,route_length,"4,600 km",,A digit is typed over and cannot be read on the scan; it was filled in from the printed total
+ACCT-176-003,summary,"The San Martin line carried 53.4 million passengers and 5.2 million tons of paying freight on 4,600 km of route in 1969. The average freight haul was 855 km. It had 20.8 thousand employees on average. The route length is typed over on the page; the reading fits the printed total of 23,400 km.","The San Martin line carried 53.4 million passengers and 5.2 million tons of paying freight in 1969. The average freight haul was 855 km. It had 20.8 thousand employees on average. The route length is typed over on the page and cannot be read, so it is left out.",A digit is typed over and cannot be read on the scan; it was filled in from the printed total
+SHIP-176-013,(whole record),"Freight, revenue earning (all) 20.8",removed,Column head is typed over and the year cannot be read; the table title says 1964
+SHIP-176-018,(whole record),"Passengers, urban 434",removed,Column head is typed over and the year cannot be read; the table title says 1964
+SHIP-176-024,(whole record),"Passengers, general 47",removed,Column head is typed over and the year cannot be read; the table title says 1964
+SHIP-176-014,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-015,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-016,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-017,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-019,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-020,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-021,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-022,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-023,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-025,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-026,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-027,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-028,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-029,year quote,1963/64 1965 1966 1967 1968 1969,1965 1966 1967 1968 1969,Leaves out the column head that cannot be read
+SHIP-176-023,summary,All the state railways together carried 447 million urban passengers in 1969.,All the state railways together carried 447 million urban passengers in 1969. Table 8 of the same report prints 449 million for the same year.,Table 8 prints a different figure
+SHIP-176-023,quantity_conflicting,,449,"Fact added from Table 8 (PDF page 45), marked actual figures"
+COST-176-001,summary,"Muleteers charged about $8 a ton for a mountain trip of a little more than 40 miles, from the Restauradora copper mine to the Pilciao smelting works. It took 3 days, with 16 mules to a man and 300 to 330 lbs. on each mule. The page gives no year; the book was printed in 1892.","Muleteers charged about $8 a ton for a trip of a little more than 40 miles, one-third of it through mountains, from the Restauradora copper mine to the Pilciao smelting works. It took 3 days, with 16 mules to a man and 300 to 330 lbs. on each mule. The page gives no year; the book was printed in 1892.",The page says only one-third of the way is mountainous
+ACCT-176-002,route_length quote,"Route-km 8,700 6,200 4,600 3,900 23,400 3,300 13,600 40,300","Route-km ... 6,200 ... 3,900 23,400 3,300 13,600 40,300",Leaves out the two figures that cannot be read
+ACCT-176-004,route_length quote,"Route-km 8,700 6,200 4,600 3,900 23,400 3,300 13,600 40,300","Route-km ... 6,200 ... 3,900 23,400 3,300 13,600 40,300",Leaves out the two figures that cannot be read
+ACCT-176-005,route_length quote,"Route-km 8,700 6,200 4,600 3,900 23,400 3,300 13,600 40,300","Route-km ... 6,200 ... 3,900 23,400 3,300 13,600 40,300",Leaves out the two figures that cannot be read
+ACCT-176-006,route_length quote,"Route-km 8,700 6,200 4,600 3,900 23,400 3,300 13,600 40,300","Route-km ... 6,200 ... 3,900 23,400 3,300 13,600 40,300",Leaves out the two figures that cannot be read

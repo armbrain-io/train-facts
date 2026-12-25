@@ -1,7 +1,7 @@
 # Batch 176: Argentina around 1969 and around 1890
 
 ## Sources used
-- World Bank appraisal PTR-62a, Argentine Railways, dated March 3, 1971: Table 9 (each railway, 1969) and Table 6 (whole system, 1963/64 to 1969). The cover says the report was for use within the Bank. It is also stamped "Public Disclosure Authorized" and the Bank hosts it openly. Batch 155 uses the same report.
+- World Bank appraisal PTR-62a, Argentine Railways, dated March 3, 1971: Table 9 (each railway, 1969) and Table 6 (whole system, 1965 to 1969). The cover says the report was for use within the Bank. It is also stamped "Public Disclosure Authorized" and the Bank hosts it openly. Batch 155 uses the same report.
 - Handbook of the River Plate, sixth edition, printed 1892 (University of Toronto scan on archive.org): line lengths, mule, sea and river prices, everyday prices.
 
 ## Choices
@@ -13,16 +13,16 @@
 - Handbook prices with no date have no year. "$" with no other mark is "$ (as printed)".
 - The hour rate for a hack-coach (1.50) has no money word, so it has no row of its own.
 - Western of Buenos Ayres, 1890: 756 miles here. The next page says 634 miles after some sections were sold, which is also the figure in batch 155. A line for this (route_length_conflicting) was added to the facts file by hand after the build. Rebuilding would drop it.
-- One date head in Table 6 is typed over and reads 1963/64. The title of Table 6 has a mark 1/ but the page prints no note for it.
+- The first date head in Table 6 is typed over and cannot be read for certain; the title says 1964. The checker removed the three records that rested on it (SHIP-176-013, 018, 024). The title of Table 6 has a mark 1/ but the page prints no note for it.
 
 ## Totals checked
-- Table 9: urban, general and total passengers, freight tons and route length all add up. Two route figures (Roca 8,700 and San Martin 4,600) are typed over; both fit the printed total.
+- Table 9: urban, general and total passengers, freight tons and route length all add up. Two route figures (Roca and San Martin) are typed over and cannot be read digit by digit. The checker removed both.
 - Table 9 staff: the four broad-gauge lines add to 86.6 thousand, the page prints 88.6. Mitre's printed 26.1 does not fit its own printed 4.5 employees per route-km; 28.1 would fit both. The printed figure is kept and the summary warns about it.
 - Table 6: urban and general passengers add up to the printed totals in every year.
 
 ## Not used
 - Tariff rises (PDF page 20) are printed as per cent only, so they are not rates. The page fetcher found no rate per ton-km in money.
-- Table 8 repeats Table 6 by gauge. Forecast years were not used.
+- Table 8 repeats Table 6 by gauge for 1966 to 1968. For 1969 it prints 449 million urban passengers against 447; the second figure is kept as a conflicting fact on SHIP-176-023. Forecast years were not used.
 - Mine expenses for a run of 10 years and smelting expenses that "exceed $5,000 a month" are not single prices.
 
 ## Skipped or not reached
@@ -30,3 +30,6 @@
 
 ## Gaps
 - No pay by job, no railway fares and no freight rates in money.
+
+## After the check
+- 55 records kept, 3 removed. `tools/build.py` must not be rerun for this batch from the old data file.
