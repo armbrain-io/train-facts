@@ -946,6 +946,7 @@ id,result,searched,checked_on
 50-036,found,de.wikipedia Tauernbahn and Tauerntunnel; Commons file pages,2026-12-24
 51-001,found,Wikimedia Commons: Kopfstetten Bahnhof,2026-12-23
 51-021,found,de.wikipedia Koralmbahn; Commons file pages,2026-12-24
+51-024,found,Wikimedia Commons,2026-12-25
 51-030,found,de.wikipedia Bahnhof St. Anton am Arlberg; Commons file pages,2026-12-24
 51-034,found,de.wikipedia Wien Hauptbahnhof; Commons file pages,2026-12-24
 52-001,found,Wikimedia Commons: Warmond spoorbrug; station Warmond,2026-12-22
@@ -1084,6 +1085,7 @@ id,result,searched,checked_on
 62-007,none usable,Wikimedia Commons: Murulla,2026-12-22
 62-008,found,Wikimedia Commons: Redfern Sydney railway station,2026-12-22
 62-009,found,"en.wikipedia Central railway station, Sydney; Commons file pages",2026-12-24
+62-011,found,Wikimedia Commons,2026-12-25
 62-012,found,en.wikipedia Lithgow Zig Zag; Commons file pages,2026-12-24
 62-013,none usable,en.wikipedia Camden railway line; Commons file page,2026-12-24
 62-014,found,en.wikipedia Albury railway station; Commons file pages,2026-12-24
@@ -1091,8 +1093,13 @@ id,result,searched,checked_on
 62-017,found,"en.wikipedia Central railway station, Sydney; Commons file pages",2026-12-24
 62-018,found,en.wikipedia Lithgow Zig Zag and Ten Tunnels Deviation; Commons file pages,2026-12-24
 62-021,found,"en.wikipedia Central railway station, Sydney; Commons file pages",2026-12-24
+62-023,found,Wikimedia Commons,2026-12-25
 62-025,found,Commons: Sydney Harbour Bridge train railway; en.wikipedia bridge article,2026-12-24
+62-026,found,Wikimedia Commons,2026-12-25
+62-027,found,Wikimedia Commons,2026-12-25
 62-032,found,en.wikipedia Bondi Junction railway station; Commons file page,2026-12-24
+62-034,found,Wikimedia Commons,2026-12-25
+62-036,found,Wikimedia Commons,2026-12-25
 62-038,found,"en.wikipedia Central railway station, Sydney; Commons file pages",2026-12-24
 63-004,found,en.wikipedia Grandchester railway station; Commons file pages,2026-12-24
 63-005,found,en.wikipedia Toowoomba railway station and Main railway line; Commons file pages,2026-12-24
@@ -1104,7 +1111,11 @@ id,result,searched,checked_on
 63-017,found,en.wikipedia Trams in Brisbane; Commons file pages,2026-12-24
 63-023,found,en.wikipedia Daradgee; Commons file pages,2026-12-24
 63-024,found,en.wikipedia Mount Isa line; Commons file pages,2026-12-24
+63-025,found,Wikimedia Commons,2026-12-25
+63-028,found,Wikimedia Commons,2026-12-25
 63-034,found,en.wikipedia Merivale Bridge; Commons file page,2026-12-24
+63-035,found,Wikimedia Commons,2026-12-25
+63-036,found,Wikimedia Commons,2026-12-25
 63-038,found,en.wikipedia Kippa-Ring railway station; Commons file page,2026-12-24
 63-039,found,en.wikipedia North Australia Railway; Commons file page,2026-12-24
 64-001,found,Commons: Adelaide Port Adelaide railway 1856; en.wikipedia station article,2026-12-24
@@ -1113,10 +1124,13 @@ id,result,searched,checked_on
 64-004,found,Commons: Murray Bridge River Murray rail road bridge 1879,2026-12-24
 64-005,found,en.wikipedia Nairne and Blackwood station articles; Commons file pages,2026-12-24
 64-006,found,en.wikipedia Bordertown railway station; Commons file page,2026-12-24
+64-007,found,Wikimedia Commons,2026-12-25
 64-009,found,en.wikipedia Trams in Adelaide; Commons file pages,2026-12-24
 64-010,found,en.wikipedia Port Augusta railway station; Commons file page,2026-12-24
 64-011,found,Commons: Trans-Australian Railway Ooldea,2026-12-24
+64-012,found,Wikimedia Commons,2026-12-25
 64-013,"searched, none found",Wikimedia Commons: Prince of Wales 1920 train derailment Western Australia; royal train 1920 Prince Wales Australia; Bridgetown railway Western Australia,2026-12-23
+64-018,found,Wikimedia Commons,2026-12-25
 64-019,found,en.wikipedia Alice Springs railway station; Commons file pages,2026-12-24
 64-024,found,en.wikipedia Goldsworthy railway line; Commons file page,2026-12-24
 64-025,found,en.wikipedia Kalgoorlie railway station; Commons file pages,2026-12-24
