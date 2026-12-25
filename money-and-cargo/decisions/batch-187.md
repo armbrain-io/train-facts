@@ -37,3 +37,6 @@ Read on December 25, 2026. Every cited page was opened in the browser. The page 
 
 - No freight rates and no fares for 1920 to 1945 were found on an open page.
 - No Great Southern Railways accounts: the known sources are on the site that timed out, or on sites barred by the brief.
+
+## After the check
+- 86 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
