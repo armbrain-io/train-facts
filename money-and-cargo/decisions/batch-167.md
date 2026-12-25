@@ -10,6 +10,10 @@
 - The reports warn that provisional and estimated figures are mostly not marked.
 - The $ sign in the 1880 row is not explained in the book pages read.
 - Sites skipped: memoriachilena.gob.cl report files (the page fetcher got a client error on the 1885 and 1936 State Railways reports, so no report file was opened, and the National Library's archived copies were not used).
-- Page links: the pages next to each other in a scan were checked by paging from a loaded link. Not every link was loaded on its own: Chile 155, 161, 162; Peru 2, 28, 29; Venezuela 70, 71; Colombia 25.
+- Page links: checked by the second reader. Chile 155, 161, 162; Peru 2, 28, 29; Venezuela 70, 71 and Colombia 25 each open on the right page when loaded on their own. The 1883 date of the Chile book is only a pencil note and library record; its title page prints no date.
 - Not found: the railway traffic table of the Chile 1970 report (printed pages 135 and 137) was not reached; the pages are out of order in the scan.
 - Gaps: no freight rates, fares, running costs or shipments; nothing for 1850-1879, 1890-1949 or after 1983.
+
+## After the check
+- 92 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+- The library site returned 403 for its robots.txt file only; the report PDFs opened normally, so they are kept (a missing or refused robots.txt is not a block on the documents).
