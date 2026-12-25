@@ -1,0 +1,2 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-185-001,South Africa,South African Transport Services,1982,cattle,De Aar,Johannesburg,,18.99,R (as printed),other: head,,"Sending one head of cattle by rail from De Aar to Johannesburg cost R18,99 in March 1982. The Minister of Transport Affairs gave the figure in his budget speech of 3 March 1982, from a typed copy of the debate. He announced a rise to R21,84 from 1 April 1982 and said livestock tariffs covered 49,6% of the cost."
