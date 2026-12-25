@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",150
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",170
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -149,3 +149,23 @@ batch,country_or_region,from_year,to_year,scope,run_order
 148,"Sweden, Norway, Denmark and Finland",1854,2026,thin decades,147
 149,Switzerland and Belgium,1835,2026,thin decades,148
 150,Australia and New Zealand,1850,1899,everyday prices and railway pay before 1900,149
+151,United States,1840,1890,railway pay by job and everyday prices before 1890,150
+152,West and East Germany,1945,1995,"railway pay, fares and prices",151
+153,Spain,1850,2000,"thin decades: 1860s, 1890s to 1910s, after 1950",152
+154,Canada,1980,2026,thin decades,153
+155,Argentina and Uruguay,1857,2000,thin decades,154
+156,Brazil,1854,1919,thin decades,155
+157,China,1876,1911,thin decades before the Republic,156
+158,Russia and the Soviet Union,1851,2026,thin decades,157
+159,South Africa,1860,2026,thin decades,158
+160,New Zealand,1863,1990,thin decades and pay by job,159
+161,Ireland,1920,1980,thin decades,160
+162,Netherlands,1839,2000,thin decades and pay by job,161
+163,"Worldwide, unusual cargo",1830,2026,"milk, fish, fruit, ice, mail, parcels, animals and other uncommon goods",162
+164,"Worldwide, earliest railways",1830,1855,"fares, rates, pay and running costs",163
+165,"Worldwide, fuel and water",1830,1914,"running costs: coal, wood, water, oil",164
+166,"Turkey, Iran and Iraq",1856,2000,"pay, fares and rates",165
+167,"Chile, Peru, Colombia and Venezuela",1850,2000,thin decades,166
+168,Egypt and Sudan,1854,2000,thin decades,167
+169,Japan and India,1854,2026,thin decades,168
+170,Rechecks,1830,2026,"recheck of older records, batches 011 onward",169

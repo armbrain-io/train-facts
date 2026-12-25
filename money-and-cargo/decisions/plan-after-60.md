@@ -7,3 +7,7 @@
 - Later, if time remains: recheck the earliest batches (001 to 010), which were built before the quote rules were tightened.
 - December 24: batches 110 to 124 added for thin countries and decades. Batches 001 to 010 are rechecked between them.
 - December 24: batches 126 to 150 added: second rounds of leads, war and depression years, railway pay where thin, and countries with no rows.
+
+## Batches 151 to 170 (added December 25, 2026)
+
+- Chosen from countries and decades with fewer than 5 records, missing pay and fares, unusual cargo, the earliest railways, fuel and water costs, and rechecks of older records.
