@@ -29,3 +29,6 @@
 ## Gaps
 - No railway pay and no freight rates were found in the pages read.
 - Nothing for the 1920s, 1936 or the 1940s, and no company accounts from before 1868.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
