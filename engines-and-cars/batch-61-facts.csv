@@ -35,6 +35,7 @@ RS-061-002,wheel_arrangement,4-6-2,,,https://en.wikipedia.org/wiki/SS_1000_class
 RS-061-002,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/SS_1000_class,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-061-002,length,"20,792 mm",mm,,https://en.wikipedia.org/wiki/SS_1000_class,Wikipedia,"20,792 mm (68 ft 2+5⁄8 in)",
 RS-061-002,weight,66.5 t (engine; loaded or empty not stated),t,,https://en.wikipedia.org/wiki/SS_1000_class,Wikipedia,66.5 t (65.4 long tons; 73.3 short tons),
+RS-061-002,weight,109.19 t (page text; what it includes is not stated),t,,https://en.wikipedia.org/wiki/SS_1000_class,Wikipedia,weighs 109.19 t (120.4 short tons; 107.5 long tons),
 RS-061-002,power,"1,200 PS (basis not stated)",PS,,https://en.wikipedia.org/wiki/SS_1000_class,Wikipedia,"1,200 PS (883 kW; 1,180 hp)",
 RS-061-002,top_speed,maximum: 90 km/h,km/h,,https://en.wikipedia.org/wiki/SS_1000_class,Wikipedia,90 km/h (56 mph),
 RS-061-002,top_speed,service: up to 120 km/h reported,km/h,,https://en.wikipedia.org/wiki/SS_1000_class,Wikipedia,with trains even topping up 120 km/h (75 mph) in operation.,
@@ -73,6 +74,7 @@ RS-061-004,railroad,"state railway in West Sumatra (SSS), later Indonesian Railw
 RS-061-004,maker,"Maschinenfabrik Esslingen, Swiss Locomotive and Machine Works, Nippon Sharyo",,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,"built by Maschinenfabrik Esslingen, Swiss Locomotive and Machine Works, and Nippon Sharyo",
 RS-061-004,first_built,1921 (delivered),,1921,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,"They were delivered in stages in 1921, 1926, and 1928.",
 RS-061-004,last_built,1966,,1966,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,1922–1928 1964–1966,
+RS-061-004,last_built,"1967 (class list, Nippon Sharyo batch)",,1967,https://en.wikipedia.org/wiki/List_of_locomotives_in_Indonesia,Wikipedia,1967,
 RS-061-004,number_built,39 (all makers and batches),,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,increasing the amount of E10 locomotives to a total of 39.,
 RS-061-004,wheel_arrangement,0-10-0RT,,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,0-10-0RT,
 RS-061-004,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,"1,067 mm (3 ft 6 in)",
@@ -81,6 +83,7 @@ RS-061-004,power,750 hp (basis not stated),hp,,https://en.wikipedia.org/wiki/Ind
 RS-061-004,top_speed,maximum: 50 km/h,km/h,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,50 km/h,
 RS-061-004,fuel_or_current,coal; wood,,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,Coal; Wood;,
 RS-061-004,what_it_pulled,passenger and freight trains on the rack line,,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,hauled both passenger and freight trains on the rack railway between Sawahlunto and Padang,
+RS-061-004,what_it_pulled,coal trains of up to 130 tons,,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,These locomotives were capable of hauling coal trains up to 130 tons.,
 RS-061-004,known_faults,E1060's rack gear did not suit the Jambu-Bedono rack section on Java,,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,E1060's rack gears were found to be incompatible with the Jambu to Bedono rack section,
 RS-061-004,retired,after the mid-1980s,,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,"Until the mid-1980s, the E10s were used for both passenger and freight trains.",
 RS-061-004,replaced_by,BB204 rack diesels,,,https://en.wikipedia.org/wiki/Indonesian_Railways_Class_E10,Wikipedia,the SLM delivered the BB204 class diesel locomotives to the Perusahaan Jawatan Kereta Api,
@@ -127,11 +130,14 @@ RS-061-007,maker,Maschinenfabrik Esslingen,,,https://id.wikipedia.org/wiki/Lokom
 RS-061-007,first_built,1902,,1902,https://direktoripariwisata.id/pdf/8459,other site,Lokomotif B25 buatan pabrik Esslingen (Jerman) mulai dioperasionalkan pada tahun 1902.,"The B25 locomotive, made by the Esslingen factory (Germany), began operating in 1902."
 RS-061-007,last_built,1906,,1906,https://en.wikipedia.org/wiki/List_of_locomotives_in_Indonesia,Wikipedia,1902-1906,
 RS-061-007,number_built,5 (whole class),,,https://direktoripariwisata.id/pdf/8459,other site,membeli 5 (lima) unit lokomotif uap B25,bought 5 (five) B25 steam locomotives
-RS-061-007,wheel_arrangement,0-4-2RT (B'1),,,https://id.wikipedia.org/wiki/Lokomotif_B25,Wikipedia,Lokomotif ini memiliki susunan gandar B'1.,This locomotive has the B'1 axle arrangement.
+RS-061-007,wheel_arrangement,B'1,,,https://id.wikipedia.org/wiki/Lokomotif_B25,Wikipedia,Lokomotif ini memiliki susunan gandar B'1.,This locomotive has the B'1 axle arrangement.
+RS-061-007,wheel_arrangement,0-4-2RT,,,https://en.wikipedia.org/wiki/List_of_locomotives_in_Indonesia,Wikipedia,0-4-2RT,
+RS-061-007,wheel_arrangement,"four cylinders, two only for the cog wheel",,,https://id.wikipedia.org/wiki/Lokomotif_B25,Wikipedia,"B 25 memiliki empat silinder, dua di antaranya hanya untuk menggerakkan roda gigi.","The B 25 has four cylinders, two of which are only for driving the cog wheel."
 RS-061-007,top_speed,service: 10 km/h on the rack,km/h,,https://direktoripariwisata.id/pdf/8459,other site,Penggunaan roda gigi memungkinkan kecuraman 65% dapat dilalui meskipun dengan kecepatan rendah 10 km/jam.,"The use of a cog wheel lets a 65% gradient be climbed, though at a low speed of 10 km/h."
 RS-061-007,top_speed,service: up to 30 km/h on level track,km/h,,https://id.wikipedia.org/wiki/Lokomotif_B25,Wikipedia,B 25 dapat melaju hingga 30 km/jam untuk jalur datar.,The B 25 can run at up to 30 km/h on level track.
 RS-061-007,what_it_pulled,"museum tourist trains, Ambarawa-Bedono",,,https://id.wikipedia.org/wiki/Lokomotif_B25,Wikipedia,melayani kereta wisata rute Ambarawa – Bedono.,serving tourist trains on the Ambarawa–Bedono route.
 RS-061-007,survivors_today,"B25 02 and B25 03 at Ambarawa, described as operational (page as of 2025-04-09)",,,https://id.wikipedia.org/wiki/Lokomotif_B25,Wikipedia,lokomotif uap B25 02 dan B25 03 yang masih operasional,"steam locomotives B25 02 and B25 03, which are still operational"
+RS-061-007,survivors_today,B25 02 withdrawn from service in 2020 (page as of 2026-12-14),,2020,https://en.wikipedia.org/wiki/Ambarawa_Railway_Museum,Wikipedia,Withdrawn from service in 2020.,
 RS-061-008,name,D52 class,,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,"hanya tersisa satu unit utuh, yaitu bernomor D52099","only one intact unit remains, numbered D52099"
 RS-061-008,kind,steam,,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,Sebanyak 100 unit lokomotif uap bergandar 2-8-2,As many as 100 steam locomotives of 2-8-2 arrangement
 RS-061-008,country,Indonesia,,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,Djawatan Kereta Api (DKA),Railway Service (DKA)
@@ -143,8 +149,10 @@ RS-061-008,last_built,1952,,1952,https://en.wikipedia.org/wiki/List_of_locomotiv
 RS-061-008,number_built,100 (whole class),,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,Sebanyak 100 unit lokomotif uap bergandar 2-8-2,As many as 100 steam locomotives of 2-8-2 arrangement
 RS-061-008,wheel_arrangement,2-8-2,,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,Sebanyak 100 unit lokomotif uap bergandar 2-8-2,As many as 100 steam locomotives of 2-8-2 arrangement
 RS-061-008,top_speed,maximum: 90 km/h,km/h,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,kecepatan maksimum hingga 90 km/jam,maximum speed of up to 90 km/h
-RS-061-008,what_it_pulled,mainly passenger trains rather than freight,,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,dititik beratkan sebagai angkutan penumpang dibanding angkutan barang,focused on passenger transport rather than freight transport
+RS-061-008,what_it_pulled,mainly passenger trains on Java,,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,dititik beratkan sebagai angkutan penumpang dibanding angkutan barang,focused on passenger transport rather than freight transport
+RS-061-008,what_it_pulled,coal trains in South Sumatra,,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,yaitu untuk menarik rangkaian batubara.,namely to haul coal trains.
 RS-061-008,survivors_today,1 complete: D52 099 (page as of 2025-04-09),,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,"hanya tersisa satu unit utuh, yaitu bernomor D52099","only one intact unit remains, numbered D52099"
+RS-061-008,fuel_or_current,coal (nos. 001-050); residual oil (the rest),,,https://id.wikipedia.org/wiki/Lokomotif_D52,Wikipedia,"D52001 sampai D52050 menggunakan batu bara, sementara sisanya menggunakan minyak residu.","D52001 to D52050 used coal, while the rest used residual oil."
 RS-061-009,name,RSR Japanese Pacific locomotives (SRT 821-850),,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"class of 4-6-2 ""Pacific"" metre gauge steam locomotives",
 RS-061-009,kind,steam,,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"class of 4-6-2 ""Pacific"" metre gauge steam locomotives",
 RS-061-009,country,Thailand,,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"Royal State Railway of Siam (RSR), later State Railway of Thailand (SRT) Jordan Hejaz Railway (JHR)",
@@ -154,6 +162,7 @@ RS-061-009,first_built,1942 (delivered),,1942,https://en.wikipedia.org/wiki/RSR_
 RS-061-009,last_built,1953 (five that never went to Thailand),,1953,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"A batch of five Pacifics built by Nippon for the railway in 1953 were built, but never sent to Thailand",
 RS-061-009,number_built,10 in the first batch for Siam (1942),,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,the first 10 locomotives which comprised the first batch of the class were delivered in 1942.,
 RS-061-009,number_built,"5 more in 1953, not sent to Thailand",,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"A batch of five Pacifics built by Nippon for the railway in 1953 were built, but never sent to Thailand",
+RS-061-009,number_built,20 more added to a later order of 10 (from 1949),,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,an initial batch of 10 Pacifics was amended to include 20 more in response.,
 RS-061-009,wheel_arrangement,4-6-2,,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"class of 4-6-2 ""Pacific"" metre gauge steam locomotives",
 RS-061-009,track_gauge,"1,000 mm (Thailand)",mm,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in) (Thailand)",
 RS-061-009,length,"19,335 mm over couplers",mm,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"19,335 mm (63.435 ft)",
@@ -164,7 +173,8 @@ RS-061-009,retired,1977 (newspaper's date for the end of SRT steam),,1977,https:
 RS-061-009,replaced_by,diesel locomotives,,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,The slow dieselisation of the Thai railways eventually resulted in the gradual withdrawal and scrapping of the steam fleet.,
 RS-061-009,survivors_today,"nos. 824 and 850 in Thailand, billed to haul an excursion in August 2026 (article of 2026-07-13)",,2026,https://www.nationthailand.com/life/40068571,magazine,Pacific-class steam locomotives No. 824 and 850,
 RS-061-009,survivors_today,"4 in Jordan: nos. 81, 82, 84, 85 (page as of 2026-12-21)",,,https://en.wikipedia.org/wiki/RSR_Japanese_Pacific_locomotives,Wikipedia,"JHR nos. 81, 82, 84, and 85",
-RS-061-010,name,FMSR O class (later 561-564),,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,"564.01 - 564.40 (3)13""×24"" 54"" North British Locomotive Company 25756 - 27595 / 1946",
+RS-061-010,name,FMSR O class (later 561-564),,,https://aphtro.info/wp-content/uploads/2026/03/malaysia_railway_heritage%20_2025.pdf,other site,FMSR O Class,
+RS-061-010,name,561-564 numbering,,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,North British Locomotive Company 24419 - 24429 / 1938 -> 561.01-11,
 RS-061-010,kind,steam,,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,"564.36 ""Temerloh"" was the last operational steam locomotive in Peninsular Malaysia, inactive since 1997.",
 RS-061-010,country,Malaysia (then British Malaya),,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,The Federated Malay States Railways (FMSR) was a consolidated railway operator in British Malaya,
 RS-061-010,railroad,"Federated Malay States Railways, later Malayan Railway",,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,The Federated Malay States Railways (FMSR) was a consolidated railway operator in British Malaya,
@@ -175,7 +185,7 @@ RS-061-010,number_built,"66 (whole class, all four batches)",,,https://aphtro.in
 RS-061-010,wheel_arrangement,4-6-2,,,https://aphtro.info/wp-content/uploads/2026/03/malaysia_railway_heritage%20_2025.pdf,other site,3 Remaining O Class Pacifics,
 RS-061-010,retired,last engine inactive since 1997,,1997,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,"564.36 ""Temerloh"" was the last operational steam locomotive in Peninsular Malaysia, inactive since 1997.",
 RS-061-010,survivors_today,3 (2025 presentation),,2025,https://aphtro.info/wp-content/uploads/2026/03/malaysia_railway_heritage%20_2025.pdf,other site,3 Remaining O Class Pacifics,
-RS-061-010,survivors_today,"4 named: 562.04, 564.12, 564.34, 564.36 (Wikipedia, page as of 2026-12-14)",,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,"564.12 ""Alor Gajah"" (preserved in Port Dickson)",
+RS-061-010,survivors_today,"4 named: 562.04, 564.12, 564.34, 564.36 (Wikipedia, page as of 2026-12-14)",,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,Four examples have been preserved,
 RS-061-011,name,FMSR L class (later 531),,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,"Designated as FMSR numbers 214 to 233, the FMSR Class L was introduced 1921 with the arrival of 20 Kitson locomotives",
 RS-061-011,kind,steam,,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,"Like the Class P, the Class L was a 4-6-2 tender locomotive pulling an eight-wheel bogie tender.",
 RS-061-011,country,Malaysia (then British Malaya),,,https://en.wikipedia.org/wiki/Federated_Malay_States_Railway,Wikipedia,The Federated Malay States Railways (FMSR) was a consolidated railway operator in British Malaya,
@@ -202,7 +212,7 @@ RS-061-012,number_built,10 (whole class),,,https://en.wikipedia.org/wiki/Manila_
 RS-061-012,wheel_arrangement,4-8-2,,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,Wikipedia,4-8-2,
 RS-061-012,track_gauge,3 ft 6 in,ft in,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,Wikipedia,"3 ft 6 in (1,067 mm)",
 RS-061-012,track_gauge,1.067,m,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,converted,"3 ft 6 in (1,067 mm)",
-RS-061-012,length,80 ft (with tender),ft,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,Wikipedia,80 ft (24 m),
+RS-061-012,length,80 ft (with or without tender not stated),ft,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,Wikipedia,80 ft (24 m),
 RS-061-012,length,24.384,m,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,converted,80 ft (24 m),
 RS-061-012,weight,"183,000 lb engine",lb,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,Wikipedia,"183,000 lb (83 t; 83,000 kg)",
 RS-061-012,weight,83007,kg,,https://en.wikipedia.org/wiki/Manila_Railroad_170_class,converted,"183,000 lb (83 t; 83,000 kg)",
@@ -238,6 +248,8 @@ RS-061-013,weight,"188,000 lb engine",lb,,https://en.wikipedia.org/wiki/Manila_R
 RS-061-013,weight,85275,kg,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,converted,"188,000 lb (85,000 kg)",
 RS-061-013,weight,"343,500 lb with tender",lb,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,Wikipedia,"With a four-axle tender, a 200 class was 80 ft (24 m) long and weighed 343,500 pounds (155,800 kg; 155.8 t).",
 RS-061-013,weight,155809,kg,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,converted,"With a four-axle tender, a 200 class was 80 ft (24 m) long and weighed 343,500 pounds (155,800 kg; 155.8 t).",
+RS-061-013,weight,"343,000 lb with tender (table)",lb,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,Wikipedia,"343,000 lb (156,000 kg)",
+RS-061-013,weight,155582,kg,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,converted,"343,000 lb (156,000 kg)",
 RS-061-013,power,"1,944 hp (basis not stated)",hp,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,Wikipedia,"1,944 hp (1,450 kW)",
 RS-061-013,pulling_force,"53,550 lbf",lbf,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,Wikipedia,"53,550 lbf (238.2 kN)",
 RS-061-013,pulling_force,238.2,kN,,https://en.wikipedia.org/wiki/Manila_Railroad_200_class,converted,"53,550 lbf (238.2 kN)",
@@ -267,12 +279,15 @@ RS-061-014,pulling_force,"35,709 lbf",lbf,,https://en.wikipedia.org/wiki/Manila_
 RS-061-014,pulling_force,158.8,kN,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,converted,"35,709 lbf (158.84 kN)",
 RS-061-014,top_speed,service: average 10 mph,mph,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,the locomotives themselves had an average speed of only 10 miles per hour (16 km/h).,
 RS-061-014,top_speed,16.1,km/h,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,converted,the locomotives themselves had an average speed of only 10 miles per hour (16 km/h).,
+RS-061-014,top_speed,maximum: 10 mph (table),mph,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,10 mph (16 km/h),
+RS-061-014,top_speed,16.1,km/h,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,converted,10 mph (16 km/h),
 RS-061-014,fuel_or_current,oil,,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,Oil,
 RS-061-014,capacity,"water 3,000 imp gal",imp gal,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,"3,000 imp gal (14,000 L)",
 RS-061-014,capacity,13638,L,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,converted,"3,000 imp gal (14,000 L)",
 RS-061-014,capacity,fuel 4 long tons,long tons,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,"4 long tons (4.1 t; 4,100 kg)",
 RS-061-014,capacity,4.1,t,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,converted,"4 long tons (4.1 t; 4,100 kg)",
 RS-061-014,what_it_pulled,meant for mixed traffic on the Antipolo line,,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,The class was introduced in 1914 and was originally intended for mixed traffic services on the Antipolo line.,
+RS-061-014,what_it_pulled,the line was steep,,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,The line was notable for its steep gradient,
 RS-061-014,known_faults,"inefficient, costly to maintain, very slow",,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,"the locomotives had three strikes against them as they were inefficient, expensive to maintain, and ran very slowly.",
 RS-061-014,known_faults,heavy fuel use,,,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,Their massive weight also contributed to higher fuel consumption than necessary for efficient runs.,
 RS-061-014,retired,1925,,1925,https://en.wikipedia.org/wiki/Manila_Railroad_160_class,Wikipedia,"All were withdrawn in 1925, shortly after the arrival of their replacements such as the Manila Railroad 200 class.",
@@ -297,13 +312,9 @@ RS-061-015,weight,"92,000 lb engine, first batch",lb,,https://en.wikipedia.org/w
 RS-061-015,weight,41730,kg,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,converted,"92,000 lb (42,000 kg; 42 t) (I) 94,000 lb (43,000 kg; 43 t) (II)",
 RS-061-015,weight,"94,000 lb engine, second batch",lb,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,"92,000 lb (42,000 kg; 42 t) (I) 94,000 lb (43,000 kg; 43 t) (II)",
 RS-061-015,weight,42638,kg,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,converted,"92,000 lb (42,000 kg; 42 t) (I) 94,000 lb (43,000 kg; 43 t) (II)",
-RS-061-015,weight,"162,000 lb with tender",lb,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,"162,000 lb (73,000 kg; 73 t)",
+RS-061-015,weight,"162,000 lb with tender (fits the second batch)",lb,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,"162,000 lb (73,000 kg; 73 t)",
 RS-061-015,weight,73482,kg,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,converted,"162,000 lb (73,000 kg; 73 t)",
-RS-061-015,top_speed,maximum: 53 mph (design or service not stated),mph,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,53 mph (85 km/h),
-RS-061-015,top_speed,85.3,km/h,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,converted,53 mph (85 km/h),
 RS-061-015,fuel_or_current,"oil, coal",,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,"Oil, coal",
-RS-061-015,capacity,"water 5,000 US gal",US gal,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,"5,000 US gal (19,000 L)",
-RS-061-015,capacity,fuel 5.5 t,t,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,"5.5 t (12,000 lb)",
 RS-061-015,what_it_pulled,express passenger trains and maintenance trains,,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,They carried express trains for passengers as well as short-range maintenance trains for 70 years,
 RS-061-015,retired,1956 on main lines; about 1989 on ballast trains,,1956,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,1956 (mainline) c. 1989 (ballast train),
 RS-061-015,replaced_by,diesel locomotives,,,https://en.wikipedia.org/wiki/Manila_Railroad_45_class,Wikipedia,The switch to diesel power made the Manila Railroad to retire its steam locomotive fleet starting in 1954.,
@@ -326,23 +337,24 @@ RS-061-016,top_speed,maximum: 20 mph,mph,,https://en.wikipedia.org/wiki/Manila_R
 RS-061-016,top_speed,32.2,km/h,,https://en.wikipedia.org/wiki/Manila_Railway_Dagupan_class,converted,20 mph (32 km/h),
 RS-061-016,fuel_or_current,wood,,,https://en.wikipedia.org/wiki/Manila_Railway_Dagupan_class,Wikipedia,Wood,
 RS-061-016,what_it_pulled,"main-line trains, Manila to Dagupan",,,https://en.wikipedia.org/wiki/Manila_Railway_Dagupan_class,Wikipedia,the first true mainline locomotives in service of the Ferrocarril de Manila a Dagupan,
-RS-061-016,known_faults,not suited to long-distance travel,,,https://en.wikipedia.org/wiki/Manila_Railway_Dagupan_class,Wikipedia,the design was not suitable for long-distance travel,
 RS-061-016,retired,1963 (last two others scrapped by then),,1963,https://en.wikipedia.org/wiki/Manila_Railway_Dagupan_class,Wikipedia,The other two surviving units were scrapped by 1963.,
 RS-061-016,replaced_by,larger British and American tender engines,,,https://en.wikipedia.org/wiki/Manila_Railway_Dagupan_class,Wikipedia,due to the arrival of larger tender locomotives from British and later American manufacturers,
 RS-061-016,survivors_today,"1: no. 17 Urdaneta, Dagupan (page as of 2026-12-21)",,,https://en.wikipedia.org/wiki/Manila_Railway_Dagupan_class,Wikipedia,"No. 17 Urdaneta, the sole surviving example.",
 RS-061-017,name,Alishan 18-ton Shay,,,https://afrch.forest.gov.tw/EN/0000107,railway company,"a total of eight 18-metric ton, two-cylinder steam Shay locomotives were purchased",
 RS-061-017,kind,steam,,,https://afrch.forest.gov.tw/EN/0000107,railway company,"a total of eight 18-metric ton, two-cylinder steam Shay locomotives were purchased",
-RS-061-017,country,Taiwan,,,https://afrch.forest.gov.tw/EN/0000107,railway company,the 18-ton locomotive failed to climb the steep slope from Erwanping Station to Shenmu Station,
-RS-061-017,railroad,Alishan Forest Railway,,,https://afrch.forest.gov.tw/EN/0000107,railway company,the 18-ton locomotive failed to climb the steep slope from Erwanping Station to Shenmu Station,
+RS-061-017,country,Taiwan,,,https://afrch.forest.gov.tw/EN/0000107,railway company,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,
+RS-061-017,railroad,Alishan Forest Railway,,,https://afrch.forest.gov.tw/EN/0000107,railway company,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,
 RS-061-017,maker,"Lima Locomotive Manufacturing Company, Ohio",,,https://afrch.forest.gov.tw/EN/0000107,railway company,designed and manufactured by the Lima Locomotive Manufacturing Company in Ohio,
 RS-061-017,number_built,8 (bought by the Alishan railway),,,https://afrch.forest.gov.tw/EN/0000107,railway company,"a total of eight 18-metric ton, two-cylinder steam Shay locomotives were purchased",
 RS-061-017,weight,18 metric tons (class weight; loading not stated),t,,https://afrch.forest.gov.tw/EN/0000107,railway company,"a total of eight 18-metric ton, two-cylinder steam Shay locomotives were purchased",
 RS-061-017,known_faults,could not climb the slope from Erwanping to Shenmu,,,https://afrch.forest.gov.tw/EN/0000107,railway company,the 18-ton locomotive failed to climb the steep slope from Erwanping Station to Shenmu Station,
 RS-061-017,replaced_by,28-ton three-cylinder Shay on the upper line,,,https://afrch.forest.gov.tw/EN/0000107,railway company,a three-cylinder 28-ton steam locomotive was introduced,
+RS-061-017,first_built,bought from 1910,,1910,https://afrch.forest.gov.tw/EN/0000107,railway company,"From 1910 to 1913, in order to carry out the construction work in the high mountain area",
+RS-061-017,last_built,bought until 1913,,1913,https://afrch.forest.gov.tw/EN/0000107,railway company,"From 1910 to 1913, in order to carry out the construction work in the high mountain area",
 RS-061-018,name,Alishan 28-ton Shay,,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a8?lang=en,museum,"28-ton, three-cylinder SHAY steam locomotive",
 RS-061-018,kind,steam,,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a8?lang=en,museum,"28-ton, three-cylinder SHAY steam locomotive",
-RS-061-018,country,Taiwan,,,https://afrch.forest.gov.tw/EN/0000107,railway company,so that the No. 26 steam locomotive can be preserved and provide passenger service,
-RS-061-018,railroad,Alishan Forest Railway,,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a8?lang=en,museum,has been on static display at the Fenqihu Loco Shed ever since,
+RS-061-018,country,Taiwan,,,https://afrch.forest.gov.tw/EN/0000107,railway company,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,
+RS-061-018,railroad,Alishan Forest Railway,,,https://afrch.forest.gov.tw/EN/0000107,railway company,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,
 RS-061-018,maker,Lima Locomotive Works,,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a8?lang=en,museum,manufactured by the American LIMA Locomotive Works in 1913,
 RS-061-018,first_built,bought from 1912,,1912,https://afrch.forest.gov.tw/EN/0000107,railway company,"Between 1912 and 1918, a total of 12 locomotives of the type were purchased",
 RS-061-018,last_built,bought until 1918,,1918,https://afrch.forest.gov.tw/EN/0000107,railway company,"Between 1912 and 1918, a total of 12 locomotives of the type were purchased",
@@ -351,12 +363,12 @@ RS-061-018,weight,28 tons (class weight; loading not stated),t,,https://fenqihul
 RS-061-018,what_it_pulled,trains on the mountainous section,,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a2?lang=en,museum,mainly used 28-ton steam locomotives,
 RS-061-018,retired,No. 29: 1969,,1969,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a8?lang=en,museum,retired in 1969,
 RS-061-018,replaced_by,diesel locomotives,,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a2?lang=en,museum,eventually replaced steam locomotives,
-RS-061-018,survivors_today,"Nos. 21, 25, 26 and 31 named as kept through running; No. 29 on show at Fenqihu (page checked Dec 25, 2026)",,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a2?lang=en,museum,"steam locomotives No. 21, 25, 26, and 31",
+RS-061-018,survivors_today,"Nos. 21, 25, 26 and 31 restored (page checked Dec 25, 2026)",,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a2?lang=en,museum,"has restored steam locomotives No. 21, 25, 26, and 31",
 RS-061-018,survivors_today,No. 29 on show at Fenqihu,,,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a8?lang=en,museum,has been on static display at the Fenqihu Loco Shed ever since,
 RS-061-019,name,Teng Yun and Yu Feng (Taiwan Railway Nos. 1 and 2),,,https://themefile.culture.tw/file/2021-11-02/3d8fa0ca-e957-4f3e-8ab8-df6451c16847/%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E4%BF%9D%E5%AD%98%E5%AD%B8%E5%88%8A(54)-02+%E8%94%A1%E4%BE%91%E6%A8%BA.pdf,engineering journal,日本統治臺灣後，接收自清政府的機關車共有 8輛，包括騰雲（1號）、御風（2號）,"After Japan took over Taiwan, eight locomotives were received from the Qing government, including Teng Yun (No. 1) and Yu Feng (No. 2)"
 RS-061-019,kind,steam,,,https://www.hmdb.org/m.asp?m=199121,museum,The Steam Locomotive No. 1 of Taiwan Railway,
 RS-061-019,country,Taiwan,,,https://www.hmdb.org/m.asp?m=199121,museum,They had been running among Taiwan from 1888 to 1924.,
-RS-061-019,railroad,Taiwan Railway (Qing government line),,,https://www.hmdb.org/m.asp?m=199121,museum,The Steam Locomotive No. 1 of Taiwan Railway,
+RS-061-019,railroad,Taiwan Railway (Qing government line),,,https://themefile.culture.tw/file/2021-11-02/3d8fa0ca-e957-4f3e-8ab8-df6451c16847/%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E4%BF%9D%E5%AD%98%E5%AD%B8%E5%88%8A(54)-02+%E8%94%A1%E4%BE%91%E6%A8%BA.pdf,engineering journal,日本統治臺灣後，接收自清政府的機關車共有 8輛，包括騰雲（1號）、御風（2號）,"After Japan took over Taiwan, eight locomotives were received from the Qing government, including Teng Yun (No. 1) and Yu Feng (No. 2)"
 RS-061-019,maker,"Hohenzollern, Germany",,,https://themefile.culture.tw/file/2021-11-02/3d8fa0ca-e957-4f3e-8ab8-df6451c16847/%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E4%BF%9D%E5%AD%98%E5%AD%B8%E5%88%8A(54)-02+%E8%94%A1%E4%BE%91%E6%A8%BA.pdf,engineering journal,德國 Aktiengesellschaft für Lokomotivbau Hohenzollern,"Aktiengesellschaft für Lokomotivbau Hohenzollern, Germany"
 RS-061-019,first_built,1887,,1887,https://www.hmdb.org/m.asp?m=199121,museum,manufactured by Hohenzollern in 1887,
 RS-061-019,number_built,2 (Taiwan engines),,,https://themefile.culture.tw/file/2021-11-02/3d8fa0ca-e957-4f3e-8ab8-df6451c16847/%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E4%BF%9D%E5%AD%98%E5%AD%B8%E5%88%8A(54)-02+%E8%94%A1%E4%BE%91%E6%A8%BA.pdf,engineering journal,騰雲、御風,"Teng Yun, Yu Feng (remarks cell of the row whose quantity cell reads 2)"
@@ -364,8 +376,8 @@ RS-061-019,wheel_arrangement,0-4-0,,,https://themefile.culture.tw/file/2021-11-0
 RS-061-019,weight,16 tons (1898 roster; loading not stated),t,1898,https://themefile.culture.tw/file/2021-11-02/3d8fa0ca-e957-4f3e-8ab8-df6451c16847/%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E4%BF%9D%E5%AD%98%E5%AD%B8%E5%88%8A(54)-02+%E8%94%A1%E4%BE%91%E6%A8%BA.pdf,engineering journal,16,
 RS-061-019,known_faults,limited speed and pulling power,,,https://www.hmdb.org/m.asp?m=199121,museum,its speed and traction is limited.,
 RS-061-019,retired,1924,,1924,https://www.hmdb.org/m.asp?m=199121,museum,They had been running among Taiwan from 1888 to 1924.,
-RS-061-019,survivors_today,"Teng Yun, on show in the park by the National Taiwan Museum (page checked Dec 25, 2026)",,,https://www.hmdb.org/m.asp?m=199121,museum,Teng-Yung has been preserved and displayed in the park till now.,
-RS-061-020,name,LDT100 class (LDT103),,,https://student.hlc.edu.tw/action/file/384/20220914130317784.pdf,magazine,1942 年由日本東及公司製造的LDT103蒸汽機車，以煤為燃料產生蒸汽為動力。,"The LDT103 steam locomotive, made in 1942 by the Japanese firm 'Dongji', burns coal to raise steam for power."
+RS-061-019,survivors_today,"Teng Yun, preserved and displayed in a park (page checked Dec 25, 2026)",,,https://www.hmdb.org/m.asp?m=199121,museum,Teng-Yung has been preserved and displayed in the park till now.,
+RS-061-020,name,LDT103 and its sister engines,,,https://student.hlc.edu.tw/action/file/384/20220914130317784.pdf,magazine,1942 年由日本東及公司製造的LDT103蒸汽機車，以煤為燃料產生蒸汽為動力。,"The LDT103 steam locomotive, made in 1942 by the Japanese firm 'Dongji', burns coal to raise steam for power."
 RS-061-020,kind,steam,,,https://student.hlc.edu.tw/action/file/384/20220914130317784.pdf,magazine,1942 年由日本東及公司製造的LDT103蒸汽機車，以煤為燃料產生蒸汽為動力。,The LDT103 steam locomotive ... burns coal to raise steam for power.
 RS-061-020,country,Taiwan,,,https://student.hlc.edu.tw/action/file/384/20220914130317784.pdf,magazine,希望讓更多人了解蒸汽機車對東臺灣經濟的奉獻。,hoping more people will learn what steam locomotives gave to eastern Taiwan's economy
 RS-061-020,railroad,Eastern line (Taiwan),,,https://student.hlc.edu.tw/action/file/384/20220914130317784.pdf,magazine,是東線鐵路主力車種。,was the main type on the eastern line railway
@@ -410,7 +422,7 @@ RS-061-023,country,Vietnam,,,https://www.historicvietnam.com/pacific-type-locomo
 RS-061-023,railroad,Chemins de fer de l'Indochine (CFI),,,https://www.historicvietnam.com/pacific-type-locomotives-1939/,magazine,built for CFI by SACM-Graffenstaden in 1939-1940,
 RS-061-023,maker,"SACM, Graffenstaden",,,https://www.historicvietnam.com/pacific-type-locomotives-1939/,magazine,built for CFI by SACM-Graffenstaden in 1939-1940,
 RS-061-023,first_built,1939,,1939,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,delivered in 1939,
-RS-061-023,last_built,1947-1948 (231-536 to 545),,1948,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,"a further, last tranche of 10 units (231-536 to 545) was still constructed by SACM in 1947-1948.",
+RS-061-023,last_built,1947-1948 (231-536 to 545),,1948,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,"a further, last tranche of 10 units (231-536 to 231-545) was still constructed by SACM in 1947-1948.",
 RS-061-023,number_built,"15 (first order, 1939)",,1939,https://www.historicvietnam.com/pacific-type-locomotives-1939/,magazine,"15 new steam locomotives of the “Pacific” type, 15 tenders and related replacement parts.",
 RS-061-023,wheel_arrangement,4-6-2,,,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,"SACM-Graffenstaden 4-6-2 “Pacific” No 231-502 (SACM No 7742, 1939)",
 RS-061-023,track_gauge,1 m,m,,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,"when 1m gauge routes stretched for over 3000km, from the north to the south of present-day Việt Nam",
@@ -436,8 +448,8 @@ RS-061-024,number_built,36 (SACM engines for the two Indochina networks),,,https
 RS-061-024,number_built,98 (all makers),,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,98,
 RS-061-024,wheel_arrangement,2-8-2,,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,2-8-2,
 RS-061-024,track_gauge,"1,000 mm",mm,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,"1,000 mm (3 ft 3+3⁄8 in) (Vietnam & Cambodia)",
-RS-061-024,length,11.450 m engine; 19.010 m with tender,m,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,19.010 m (62 ft 4.4 in) (with tender),
-RS-061-024,weight,"50 t (engine); 57 t total, as listed",t,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,50 t (49 long tons; 55 short tons),
+RS-061-024,length,19.010 m (with tender),m,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,19.010 m (62 ft 4.4 in) (with tender),
+RS-061-024,weight,50 t (engine),t,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,50 t (49 long tons; 55 short tons),
 RS-061-024,pulling_force,"10,700 kg",kg,,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,"the tensile force was increased to 10,700kg",
 RS-061-024,top_speed,service: 60 km/h,km/h,,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,brought the speed in service down to 60 km/h,
 RS-061-024,top_speed,maximum: 67 km/h,km/h,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,67 km/h (42 mph),
@@ -446,6 +458,8 @@ RS-061-024,capacity,6 t coal (water not found),t,,https://en.wikipedia.org/wiki/
 RS-061-024,what_it_pulled,"trains of 680 tonnes, or 400 tonnes on a steeper grade",t,,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,These locomotives were able to haul trains of 680 tonnes on a 10% incline or 400 tonnes on a 17% incline.,
 RS-061-024,replaced_by,diesel locomotives,,2002,https://www.historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul/,other site,After the complete dieselisation of the network in 2002,
 RS-061-024,survivors_today,"10 preserved: 9 in Vietnam, 1 in Cambodia (page checked Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,"10 (9 in Vietnam, 1 in Cambodia)",
+RS-061-024,length,11.450 m (engine),m,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,11.450 m (37 ft 6.8 in),
+RS-061-024,weight,"57 t (total, as listed)",t,,https://en.wikipedia.org/wiki/Vietnam_Railways_141_Class,Wikipedia,57 t (56 long tons; 63 short tons),
 RS-061-025,name,Sentetsu Mikasa class (KNR Mika 3),,,https://railroadmuseum.co.kr/ebook/download.php,museum,미카3형 증기기관차 161호,Mika type 3 steam locomotive No. 161
 RS-061-025,kind,steam,,,https://railroadmuseum.co.kr/ebook/download.php,museum,미카3형 증기기관차 161호,Mika type 3 steam locomotive No. 161
 RS-061-025,country,Korea,,,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,1927년에 제작된 조선철도 설계의 국산 기관차는 파시이-미카사 테호로의 3형식이었다.,"The home-built locomotives of Chosen Railway design made in 1927 were three types: Pashii, Mikasa and Tehoro."
@@ -462,11 +476,14 @@ RS-061-025,weight,90.65 t (engine; loading not stated),t,,https://en.wikipedia.o
 RS-061-025,weight,65.80 t (tender),t,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,65.80 t (64.76 long tons),
 RS-061-025,pulling_force,179.0 kN,kN,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,179.0 kN,
 RS-061-025,top_speed,maximum: 70 km/h,km/h,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,70 km/h (43 mph),
-RS-061-025,capacity,12.0 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,12.0 t (11.8 long tons),
-RS-061-025,capacity,28.0 m³ water,,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,"28.0 m³ (7,400 US gal)",
+RS-061-025,capacity,12.0 t coal (later engines),t,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,12.0 t (11.8 long tons),
+RS-061-025,capacity,28.0 m³ water (later engines),,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,"28.0 m³ (7,400 US gal)",
 RS-061-025,pulling_force,"18,250 kg (cylinder)",kg,,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,"실린더 인장력도 미카사형 18,250kg에 대해서 22,450kg으로 강력해졌다","cylinder pull was also raised to 22,450 kg against the Mikasa's 18,250 kg"
 RS-061-025,what_it_pulled,freight trains,,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,The Mikasa class became Sentetsu's standard locomotive for freight trains,
 RS-061-025,survivors_today,"5 preserved: 1 in China, 4 in South Korea (page checked Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,"5 preserved (1 in China, 4 in South Korea), remainder scrapped",
+RS-061-025,first_built,first ordered 1926,,1926,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,이 미카사형은 1926년 기차회사에 최초로 발주되어,this Mikasa type was first ordered from Kisha in 1926
+RS-061-025,capacity,11.0 t coal (first series),t,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,11.0 t,
+RS-061-025,capacity,22.7 m³ water (first series),,,https://en.wikipedia.org/wiki/Sentetsu_Mikasa-class_locomotive,Wikipedia,22.7 m³,
 RS-061-026,name,Sentetsu Pashiko class (KNR Pasi 5),,,https://railroadmuseum.co.kr/ebook/download.php,museum,파시5형 증기기관차 23호,Pasi type 5 steam locomotive No. 23
 RS-061-026,kind,steam,,,https://railroadmuseum.co.kr/ebook/download.php,museum,파시5형 증기기관차 23호,Pasi type 5 steam locomotive No. 23
 RS-061-026,country,Korea,,,https://en.wikipedia.org/wiki/Sentetsu_Pashiko-class_locomotive,Wikipedia,Chosen Government Railway Korean National Railroad Korean State Railway,
@@ -486,12 +503,13 @@ RS-061-026,capacity,14.0 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Pashik
 RS-061-026,capacity,"35,000 L water",,,https://en.wikipedia.org/wiki/Sentetsu_Pashiko-class_locomotive,Wikipedia,"35,000 L (9,200 US gal)",
 RS-061-026,weight,196 t (engine and tender),t,,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,"최고 속도 110km/h, 중량 196톤이라는 조선철도가 자랑하는 강대 기관차였다","a mighty locomotive, pride of the Chosen Railway, with a top speed of 110 km/h and a weight of 196 tons"
 RS-061-026,what_it_pulled,"heavy fast passenger trains, including the express Akatsuki",,,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,고속·중량 여객용 파시코형 2량을 시험 제작하여 특급‘ 아카쓰키’에 그 모습을 드러내었다,"two Pashiko engines for fast, heavy passenger work were built as a trial and appeared on the limited express Akatsuki"
-RS-061-026,retired,still in use in 1968,,1968,https://en.wikipedia.org/wiki/Sentetsu_Pashiko-class_locomotive,Wikipedia,Still in service in 1968,
-RS-061-026,survivors_today,"1 (No. 23, Korean Railway Museum; page checked Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/Sentetsu_Pashiko-class_locomotive,Wikipedia,"One preserved, remainder scrapped.",
+RS-061-026,retired,No. 37 still in use in 1968,,1968,https://en.wikipedia.org/wiki/Sentetsu_Pashiko-class_locomotive,Wikipedia,Still in service in 1968,
+RS-061-026,survivors_today,"1 in South Korea (No. 23, Korean Railway Museum; page checked Dec 25, 2026)",,2026,https://railroadmuseum.co.kr/ebook/download.php,museum,우리나라에 남아있는 유일한 파시형 증기기관차이며,the only Pasi type steam locomotive left in our country
+RS-061-026,number_built,40 (infobox total),,,https://en.wikipedia.org/wiki/Sentetsu_Pashiko-class_locomotive,Wikipedia,40,
 RS-061-027,name,Sentetsu Tehoko class (KNR Teou 5),,,https://railroadmuseum.co.kr/ebook/download.php,museum,터우5형 증기기관차 700호,Teou type 5 steam locomotive No. 700
 RS-061-027,kind,steam,,,https://railroadmuseum.co.kr/ebook/download.php,museum,터우5형 증기기관차 700호,Teou type 5 steam locomotive No. 700
-RS-061-027,country,Korea,,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,initially used as mainline passenger power on the Gyeongbu Line,
-RS-061-027,railroad,Chosen Government Railway (Sentetsu),,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,initially used as mainline passenger power on the Gyeongbu Line,
+RS-061-027,country,Korea,,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,Chosen Government Railway Korean National Railroad Korean State Railway,
+RS-061-027,railroad,Chosen Government Railway (Sentetsu),,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,Chosen Government Railway (Sentetsu) with 4-6-0 wheel arrangement.,
 RS-061-027,maker,ALCO (USA) and Shahekou Works,,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,"ALCo, Shahekou Works",
 RS-061-027,first_built,1917,,1917,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,were built by ALCo's Schenectady Works in 1917,
 RS-061-027,last_built,1919,,1919,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,1917–1919,
@@ -506,7 +524,8 @@ RS-061-027,top_speed,maximum: 95 km/h,km/h,,https://en.wikipedia.org/wiki/Sentet
 RS-061-027,capacity,6.00 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,6.00 t (5.91 long tons),
 RS-061-027,capacity,"15,100 L water",,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,"15,100 L (4,000 US gal)",
 RS-061-027,what_it_pulled,main-line passenger trains on the Gyeongbu Line,,,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,initially used as mainline passenger power on the Gyeongbu Line,
-RS-061-027,survivors_today,"1 (No. 700, cut open to teach how it works; page checked Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,Wikipedia,The only surviving Teho type locomotive in South Korea is,
+RS-061-027,survivors_today,"1 in South Korea (No. 700, rebuilt cut open in 1935 to show how it works; page checked Dec 25, 2026)",,2026,https://railroadmuseum.co.kr/ebook/download.php,museum,1935년 절개형으로 개조하여 용산의 철도박물관에 전시를 시작했으며,"rebuilt cut open in 1935, it went on show at the railway museum in Yongsan"
+RS-061-027,survivors_today,No. 700 is the only one left in South Korea,,,https://railroadmuseum.co.kr/ebook/download.php,museum,우리나라에 남아있는 유일한 터우형이다,it is the only Teou type left in our country
 RS-061-028,name,Sentetsu Tehoro class (KNR Teou 6),,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,the Korean National Railroad designated them 터우6 (Teou6) class,Korean word is the class name Teou 6
 RS-061-028,kind,steam,,1927,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,1927년에는 경성공장에서 조선 설계의 테호로형 증기기관차가 처음으로 제작되고,"In 1927 the Tehoro steam locomotive, of Korean design, was first built at the Gyeongseong works"
 RS-061-028,country,Korea,,,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,1927년에 제작된 조선철도 설계의 국산 기관차는 파시이-미카사 테호로의 3형식이었다.,"The home-built locomotives of Chosen Railway design made in 1927 were three types: Pashii, Mikasa and Tehoro."
@@ -519,12 +538,12 @@ RS-061-028,number_built,95,,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class
 RS-061-028,wheel_arrangement,4-6-0,,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,with 4-6-0 wheel arrangement,
 RS-061-028,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-061-028,length,"18,424 mm",mm,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,"18,424 mm (60 ft 5.4 in)",
-RS-061-028,weight,75.10 t (engine; loading not stated),t,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,75.10 t (73.91 long tons) to 77.20 t (75.98 long tons),
-RS-061-028,weight,48.50 t (tender),t,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,48.50 t (47.73 long tons) to 54.00 t (53.15 long tons),
+RS-061-028,weight,75.10 to 77.20 t (engine; loading not stated),t,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,75.10 t (73.91 long tons) to 77.20 t (75.98 long tons),
+RS-061-028,weight,48.50 to 54.00 t (tender),t,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,48.50 t (47.73 long tons) to 54.00 t (53.15 long tons),
 RS-061-028,pulling_force,120.0 kN,kN,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,120.0 kN,
 RS-061-028,top_speed,maximum: 95 km/h,km/h,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,95 km/h (59 mph),
-RS-061-028,capacity,7.6 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,7.6 t (7.5 long tons) to 9.5 t (9.3 long tons),
-RS-061-028,capacity,"17,500 L water",,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,"17,500 L (4,600 US gal) to 20,000 L (5,300 US gal)",
+RS-061-028,capacity,7.6 to 9.5 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,7.6 t (7.5 long tons) to 9.5 t (9.3 long tons),
+RS-061-028,capacity,"17,500 to 20,000 L water",,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,"17,500 L (4,600 US gal) to 20,000 L (5,300 US gal)",
 RS-061-028,what_it_pulled,widely used on regional main lines,,,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,테호로는 지방 간선의 중견으로서 각 선에 널리 이용되었다,the Tehoro was widely used on each line as the backbone of the regional main lines
 RS-061-028,retired,South Korea: April 1955,,1955,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,"used them until April 1955, when they were replaced by diesel locomotives",
 RS-061-028,replaced_by,diesel locomotives,,,https://en.wikipedia.org/wiki/Sentetsu_Tehoro-class_locomotive,Wikipedia,"used them until April 1955, when they were replaced by diesel locomotives",
@@ -543,11 +562,13 @@ RS-061-029,weight,116.00 t (engine; loading not stated),t,,https://en.wikipedia.
 RS-061-029,weight,85.80 t (tender),t,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,85.80 t (84.44 long tons),
 RS-061-029,pulling_force,221.0 kN,kN,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,221.0 kN,
 RS-061-029,top_speed,maximum: 80 km/h,km/h,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,80 km/h (50 mph),
-RS-061-029,capacity,9.60 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,9.60 t (9.4 long tons) (coal),
+RS-061-029,capacity,9.60 t coal (second figure),t,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,9.60 t (9.4 long tons) (coal),
 RS-061-029,capacity,35.0 m³ water,,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,"35.0 m³ (9,200 US gal)",
 RS-061-029,pulling_force,"22,450 kg (cylinder)",kg,,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,"실린더 인장력도 미카사형 18,250kg에 대해서 22,450kg으로 강력해졌다","cylinder pull was also raised to 22,450 kg against the Mikasa's 18,250 kg"
 RS-061-029,what_it_pulled,fast and long-distance freight trains,,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,became a mainstay on long-distance freight trains on mountainous lines,
-RS-061-029,survivors_today,"1 (page checked Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,"One preserved, remainder scrapped.",
+RS-061-029,survivors_today,"1, on display at Imjingak (page checked Dec 21, 2026)",,2026,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,The locomotive is now on display at Imjingak.,
+RS-061-029,capacity,14.00 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,14.00 t (13.78 long tons),
+RS-061-029,capacity,24 m³ water (second figure),,,https://en.wikipedia.org/wiki/Sentetsu_Matei-class_locomotive,Wikipedia,"24 m³ (6,300 US gal)",
 RS-061-030,name,Sentetsu Mateni class,,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,The Mateni class (マテニ) locomotives were a class of steam tender locomotives of the,Japanese word is the class name Mateni
 RS-061-030,kind,steam,,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,The Mateni class (マテニ) locomotives were a class of steam tender locomotives of the,Japanese word is the class name Mateni
 RS-061-030,country,Korea,,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,Chosen Government Railway (Sentetsu) with 4-8-2 wheel arrangement.,
@@ -563,9 +584,12 @@ RS-061-030,weight,112.82 t (engine; loading not stated),t,,https://en.wikipedia.
 RS-061-030,weight,65.80 t (tender),t,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,65.80 t (64.76 long tons),
 RS-061-030,pulling_force,220.2 kN,kN,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,220.2 kN,
 RS-061-030,top_speed,maximum: 90 km/h,km/h,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,90 km/h (56 mph),
-RS-061-030,capacity,9.60 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,9.60 t (9.4 long tons) (coal),
+RS-061-030,capacity,9.60 t coal (second figure),t,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,9.60 t (9.4 long tons) (coal),
 RS-061-030,capacity,28.0 m³ water,,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,"28.0 m³ (7,400 US gal)",
 RS-061-030,what_it_pulled,long-distance freight and passenger trains on steep lines,,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,designed for long-distance freight and passenger trains on steep lines,
+RS-061-030,capacity,12.00 t coal,t,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,12.00 t (11.81 long tons),
+RS-061-030,capacity,24 m³ water (second figure),,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,"24 m³ (6,300 US gal)",
+RS-061-030,number_built,34 (total listed),,,https://en.wikipedia.org/wiki/Sentetsu_Mateni-class_locomotive,Wikipedia,34,
 RS-061-031,name,Sentetsu Satai class,,,https://en.wikipedia.org/wiki/Sentetsu_Satai-class_locomotive,Wikipedia,The Satai class (サタイ) class locomotives were a class of large steam tank locomotives of the,Japanese word is the class name Satai
 RS-061-031,kind,steam,,,https://en.wikipedia.org/wiki/Sentetsu_Satai-class_locomotive,Wikipedia,The Satai class (サタイ) class locomotives were a class of large steam tank locomotives of the,Japanese word is the class name Satai
 RS-061-031,country,Korea,,1934,https://www.kric.go.kr/jsp/railman/blg/historyBlogList.jsp?q_relorg=nr7,other site,혜산선에 사타이형(2-10-2) 기관차가 조선철도 공작진의 설계에 의해서 경성공장에서 제작되었다.,"for the Hyesan Line, the Satai (2-10-2) was built at the Gyeongseong works to the design of the Chosen Railway's staff"
@@ -586,13 +610,14 @@ RS-061-031,capacity,8.50 m³ water,,,https://en.wikipedia.org/wiki/Sentetsu_Sata
 RS-061-031,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/Sentetsu_Satai-class_locomotive,Wikipedia,Coal,
 RS-061-031,what_it_pulled,trains on mountain lines,,,https://en.wikipedia.org/wiki/Sentetsu_Satai-class_locomotive,Wikipedia,designed specifically for use on mountainous lines,
 RS-061-031,retired,some southern engines by 1953,,1953,https://en.wikipedia.org/wiki/Sentetsu_Satai-class_locomotive,Wikipedia,Retired by 1953 and stored at Susaek Station near Seoul.,
-RS-061-032,name,Sha Tau Kok Railway Bagnall 0-4-4T,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",
-RS-061-032,kind,steam,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",
+RS-061-031,maker,Nippon Sharyo (build table),,,https://en.wikipedia.org/wiki/Sentetsu_Satai-class_locomotive,Wikipedia,Nippon Sharyo (日本車輌),
+RS-061-032,name,Sha Tau Kok Railway Bagnall 0-4-4T,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,W. G. Bagnall 0-4-4T narrow gauge steam locomotive,
+RS-061-032,kind,steam,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,W. G. Bagnall 0-4-4T narrow gauge steam locomotive,
 RS-061-032,country,Hong Kong,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,branch line between Fanling and Sha Tau Kok.,
 RS-061-032,railroad,Sha Tau Kok Railway,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,The locomotive is one of two of its type that formerly ran on the narrow gauge Sha Tau Kok Railway,
-RS-061-032,maker,W. G. Bagnall,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",
+RS-061-032,maker,W. G. Bagnall,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,W. G. Bagnall 0-4-4T narrow gauge steam locomotive,
 RS-061-032,number_built,2 (on this railway),,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,The locomotive is one of two of its type that formerly ran on the narrow gauge Sha Tau Kok Railway,
-RS-061-032,wheel_arrangement,0-4-4T,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",
+RS-061-032,wheel_arrangement,0-4-4T,,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,W. G. Bagnall 0-4-4T narrow gauge steam locomotive,
 RS-061-032,track_gauge,narrow gauge (width not stated),,,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,The locomotive is one of two of its type that formerly ran on the narrow gauge Sha Tau Kok Railway,
 RS-061-032,retired,"1928, when the Hong Kong line closed; then sold to a sugar mill in the Philippines",,1928,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,"Following closure of the line in 1928, after only 17 years of operation, the locomotives were sold",
 RS-061-032,survivors_today,"No. 17BG at the Hong Kong Railway Museum; the other was reported under restoration (page checked Nov 30, 2026)",,2026,https://en.wikipedia.org/wiki/Hong_Kong_Railway_Museum,Wikipedia,The other locomotive of the pair was also brought back to Hong Kong and is reported to be undergoing restoration.,

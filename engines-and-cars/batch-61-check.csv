@@ -1,0 +1,135 @@
+id,field,old value,new value,reason
+RS-061-002,weight,,109.19 t (page text; what it includes is not stated),fact added: page text differs from its table
+RS-061-002,weight,66.5 t (engine; loaded or empty not stated),66.5 t (engine; loaded or empty not stated); 109.19 t (page text; what it includes is not stated),second printed weight
+RS-061-002,summary,"A four-cylinder compound 4-6-2 built by Werkspoor for the state railway on Java, 20 in all. It hauled express trains such as the Eendaagsche Express but rode roughly above 90 km/h, and one is preserved.","A four-cylinder compound 4-6-2 built by Werkspoor for the state railway on Java, 20 in all. It hauled express trains such as the Eendaagsche Express but rode roughly above 90 km/h, and one is preserved; the source gives two starting years, 1917 and 1918.",mention disagreement
+RS-061-004,last_built,,"1967 (class list, Nippon Sharyo batch)",fact added: class list disagrees with class page
+RS-061-004,last_built,1966,1966 (class page); 1967 (class list),disagreement kept
+RS-061-004,what_it_pulled,,coal trains of up to 130 tons,fact added: supports the coal line in the summary
+RS-061-004,what_it_pulled,passenger and freight trains on the rack line,passenger and freight trains on the rack line; coal trains of up to 130 tons,sourced
+RS-061-004,summary,"A 0-10-0 rack tank engine for the coal line between Sawahlunto and Padang in West Sumatra, 39 in total. Batches came in the 1920s and again in the 1960s, and diesel rack engines later replaced it.","A 0-10-0 rack tank engine for the coal-carrying line between Sawahlunto and Padang in West Sumatra, 39 in total. Batches came in the 1920s and again in the 1960s, with 1966 or 1967 given as the last year, and diesel rack engines later replaced it.",mention disagreement
+RS-061-005,summary,"A 4-6-4T express tank engine, 58 built by three German makers for the state railway on Java. It hauled express trains such as the Eendaagsche, and one is at the Ambarawa museum.","A 4-6-4T express tank engine, 58 built by three German makers for the state railway on Java. It hauled express trains such as the Eendaagsche, sources differ on its power and speed, and one is at the Ambarawa museum.",mention disagreement
+RS-061-006,tags,mountain,,page does not say the CC10 worked mountain lines
+RS-061-006,summary,"A 2-6-6-0T Mallet tank engine for the hill lines of West Java, 33 built from 1904 to 1911. Its flexible steam pipes tended to leak, and none is known to survive.","A 2-6-6-0T Mallet tank engine for the Purwakarta-Bandung and Cicalengka-Banjar lines on Java, 33 built from 1904 to 1911. Its flexible steam pipes tended to leak, and none is known to survive.","""hill lines"" not in any source opened"
+RS-061-007,wheel_arrangement,0-4-2RT (B'1),"0-4-2RT (B'1); four cylinders, two only for the cog wheel",summary needed a sourced fact
+RS-061-007,wheel_arrangement,0-4-2RT (B'1),B'1,value matched to its quote
+RS-061-007,wheel_arrangement,,0-4-2RT,fact added: Whyte notation needed its own source
+RS-061-007,wheel_arrangement,,"four cylinders, two only for the cog wheel",fact added: supports summary
+RS-061-007,survivors_today,,B25 02 withdrawn from service in 2020 (page as of 2026-12-14),fact added: newer page disagrees
+RS-061-007,survivors_today,"B25 02 and B25 03 at Ambarawa, described as operational (page as of 2025-04-09)","B25 02 and B25 03 at Ambarawa, described as operational (page as of 2025-04-09); B25 02 withdrawn from service in 2020 (page as of 2026-12-14)",disagreement kept
+RS-061-007,summary,"A four-cylinder rack tank engine built by Esslingen for the NIS company's line through Ambarawa on Java, five in all. Two of its cylinders drive only the cog wheel, and engines of the class still work museum trains.","A four-cylinder rack tank engine built by Esslingen for the NIS company on Java, five in all, with two cylinders driving only the cog wheel. One page calls nos. 02 and 03 at Ambarawa operational, but another says no. 02 was withdrawn in 2020.","mention disagreement; ""still work"" doubtful"
+RS-061-008,fuel_or_current,,coal (nos. 001-050); residual oil (the rest),fact added: clean quote found
+RS-061-008,fuel_or_current,,coal (nos. 001-050); residual oil (the rest),clean quote found
+RS-061-008,what_it_pulled,,coal trains in South Sumatra,fact added: same page
+RS-061-008,what_it_pulled,mainly passenger trains rather than freight,mainly passenger trains on Java,quote is about Java only
+RS-061-008,what_it_pulled,mainly passenger trains rather than freight,mainly passenger trains on Java; coal trains in South Sumatra,page limits this to Java
+RS-061-008,summary,"A 2-8-2 tender engine, 100 built by Krupp of Essen for the Indonesian state railway in the early 1950s. It worked mostly passenger trains on Java, and one complete engine remains.","A 2-8-2 tender engine, 100 built by Krupp of Essen for the Indonesian state railway from 1950 or 1951. On Java it worked mainly passenger trains, in South Sumatra coal trains, and one complete engine remains.",mention disagreement
+RS-061-009,tags,passenger,,page does not say what the class hauled in regular service
+RS-061-009,number_built,,20 more added to a later order of 10 (from 1949),fact added: later Thai batch was missing
+RS-061-009,number_built,"10 in the first batch for Siam (1942); 5 more in 1953, not sent to Thailand","10 in the first batch for Siam (1942); a later order of 10 raised by 20 more (from 1949); 5 more in 1953, not sent to Thailand",later Thai batch was missing
+RS-061-009,summary,"A metre-gauge 4-6-2 built by Japanese makers for the Siamese state railway, delivered from 1942. Nos. 824 and 850 are preserved in Bangkok and still haul special trains.","A metre-gauge 4-6-2 built by Japanese makers for the Siamese state railway, delivered from 1942. Nos. 824 and 850 are preserved in Thailand and still haul special trains; sources differ on whether steam there ended in 1977 or 1982.","""in Bangkok"" not sourced; mention disagreement"
+RS-061-010,name,"564.01 - 564.40 (3)13""×24"" 54"" North British Locomotive Company 25756 - 27595 / 1946",FMSR O Class,quote did not show the class name; slide title used
+RS-061-010,name,,561-564 numbering,fact added: supports later numbers
+RS-061-010,survivors_today,"564.12 ""Alor Gajah"" (preserved in Port Dickson)",Four examples have been preserved,quote named only one engine
+RS-061-010,summary,A 4-6-2 built by the North British Locomotive Company in batches from 1938 to 1946 for the railway in Malaya. No. 564.36 Temerloh was the last working steam engine in Peninsular Malaysia.,"A 4-6-2 built by the North British Locomotive Company in batches from 1938 to 1946 for the railway in Malaya. No. 564.36 Temerloh was the last working steam engine in Peninsular Malaysia, and sources count three or four survivors.",mention disagreement
+RS-061-012,length,80 ft (with tender),80 ft (with or without tender not stated),page does not say with tender
+RS-061-012,length,80 ft (with tender),80 ft (with or without tender not stated),page does not say with tender
+RS-061-013,weight,,"343,000 lb with tender (table)",fact added: table differs from text
+RS-061-013,weight,"188,000 lb engine; 343,500 lb with tender","188,000 lb engine; 343,500 lb (text) or 343,000 lb (table) with tender",disagreement kept
+RS-061-013,summary,"A 2-10-2, ten built by the American Locomotive Company in 1921-22 for freight on Luzon's South Main Line. Four came through the Second World War, but none exists now.","A 2-10-2, ten built by the American Locomotive Company in 1921-22 for freight on Luzon's South Main Line. Four came through the Second World War, but none exists now; the source prints two slightly different total weights.",mention disagreement
+RS-061-014,top_speed,,maximum: 10 mph (table),fact added: table calls it maximum
+RS-061-014,top_speed,service: average 10 mph,service: average 10 mph (text); maximum: 10 mph (table),disagreement kept
+RS-061-014,what_it_pulled,,the line was steep,fact added: supports summary
+RS-061-014,what_it_pulled,meant for mixed traffic on the Antipolo line,meant for mixed traffic on the steep Antipolo line,sourced
+RS-061-014,summary,"A 2-6-0+0-6-2 Kitson-Meyer tank engine, four built in 1914 for the steep Antipolo line near Manila. They were costly to maintain and very slow, and all were scrapped in 1925.","A 2-6-0+0-6-2 Kitson-Meyer tank engine, four built in 1914 for the steep Antipolo line near Manila. They were costly to maintain and very slow (10 mph is given as both average and maximum), and all were scrapped in 1925.",mention disagreement
+RS-061-015,top_speed,maximum: 53 mph (design or service not stated),,"same figures as the 200 class page, in a table whose cylinder cells are plainly copied from it; body text does not support them"
+RS-061-015,capacity,"water 5,000 US gal; fuel 5.5 t",,"same figures as the 200 class page, in a table whose cylinder cells are plainly copied from it; body text does not support them"
+RS-061-015,weight,"162,000 lb with tender","162,000 lb with tender (fits the second batch)","94,000 + 68,000 lb tender"
+RS-061-015,weight,"92,000 lb engine, first batch; 94,000 lb engine, second batch; 162,000 lb with tender","92,000 lb engine, first batch; 94,000 lb engine, second batch; 162,000 lb with tender (fits the second batch)","94,000 + 68,000 lb tender"
+RS-061-016,known_faults,not suited to long-distance travel,,"quote is about the earlier Hunslet Manila class, not this class"
+RS-061-016,summary,The first main-line engines of the Manila to Dagupan railway: 30 small tank engines in two types from two Glasgow makers. No. 17 Urdaneta is the one survivor.,The first true main-line engines of the Manila to Dagupan railway: 30 tank engines in two types from two Glasgow makers. No. 17 Urdaneta is the one survivor.,"""small"" not sourced"
+RS-061-017,country fact exact_quote,the 18-ton locomotive failed to climb the steep slope from Erwanping Station to Shenmu Station,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,direct quote instead of indirect one
+RS-061-018,country fact exact_quote,so that the No. 26 steam locomotive can be preserved and provide passenger service,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,direct quote instead of indirect one
+RS-061-018,country fact source_link,https://afrch.forest.gov.tw/EN/0000107,https://afrch.forest.gov.tw/EN/0000107,direct quote instead of indirect one
+RS-061-018,country fact source_type,railway operator,railway operator,direct quote instead of indirect one
+RS-061-017,railroad fact exact_quote,the 18-ton locomotive failed to climb the steep slope from Erwanping Station to Shenmu Station,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,direct quote instead of indirect one
+RS-061-018,railroad fact exact_quote,has been on static display at the Fenqihu Loco Shed ever since,This is the rare asset unique to the Alishan Forest Railway in Taiwan.,direct quote instead of indirect one
+RS-061-018,railroad fact source_link,https://fenqihulocoshedglory.forest.gov.tw/story/a-%E8%BB%8A%E5%BA%AB%E6%98%8E%E6%98%9F%E4%BC%B8%E5%B1%95%E5%8F%B0/a8?lang=en,https://afrch.forest.gov.tw/EN/0000107,direct quote instead of indirect one
+RS-061-018,railroad fact source_type,museum,railway operator,direct quote instead of indirect one
+RS-061-017,first_built,,bought from 1910,purchase years now quoted
+RS-061-017,last_built,,bought until 1913,purchase years now quoted
+RS-061-017,first_built fact,,"bought from 1910 | From 1910 to 1913, in order to carry out the construction work in the high mountain area",quoted from page
+RS-061-017,last_built fact,,"bought until 1913 | From 1910 to 1913, in order to carry out the construction work in the high mountain area",quoted from page
+RS-061-017,summary,"The Alishan railway in Taiwan bought eight of these 18-ton, two-cylinder geared Shay engines from Lima. They could not climb the slope from Erwanping to Shenmu, so a 28-ton three-cylinder type was brought in.","The Alishan railway in Taiwan bought eight of these 18-ton, two-cylinder Shay engines from Lima between 1910 and 1913. They could not climb the slope from Erwanping to Shenmu, so a 28-ton three-cylinder type was brought in.","""geared"" not sourced; years added"
+RS-061-018,summary,"Twelve of these 28-ton, three-cylinder geared Shay engines were bought for Taiwan's Alishan railway between 1912 and 1918. They worked mainly on the mountain section, diesels later took over, and several are kept, including No. 29 at Fenqihu.","Twelve of these 28-ton, three-cylinder Shay engines were bought for Taiwan's Alishan railway between 1912 and 1918. They worked mainly on the mountain section, diesels later took over, and several are kept, including No. 29 at Fenqihu.","""geared"" not sourced"
+RS-061-018,survivors_today,"Nos. 21, 25, 26 and 31 named as kept through running; No. 29 on show at Fenqihu (page checked Dec 25, 2026)","Nos. 21, 25, 26 and 31 restored; No. 29 on show at Fenqihu (page checked Dec 25, 2026)",page says restored
+RS-061-018,survivors_today fact value,"Nos. 21, 25, 26 and 31 named as kept through running; No. 29 on show at Fenqihu (page checked Dec 25, 2026)","Nos. 21, 25, 26 and 31 restored (page checked Dec 25, 2026)",page says restored
+RS-061-018,survivors_today fact exact_quote,"steam locomotives No. 21, 25, 26, and 31","has restored steam locomotives No. 21, 25, 26, and 31",page says restored
+RS-061-019,railroad fact exact_quote,The Steam Locomotive No. 1 of Taiwan Railway,日本統治臺灣後，接收自清政府的機關車共有 8輛，包括騰雲（1號）、御風（2號）,quote now shows the Qing government line
+RS-061-019,railroad fact english_translation,,"After Japan took over Taiwan, eight locomotives were received from the Qing government, including Teng Yun (No. 1) and Yu Feng (No. 2)",quote now shows the Qing government line
+RS-061-019,railroad fact source_link,https://www.hmdb.org/m.asp?m=199121,https://themefile.culture.tw/file/2021-11-02/3d8fa0ca-e957-4f3e-8ab8-df6451c16847/%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E4%BF%9D%E5%AD%98%E5%AD%B8%E5%88%8A(54)-02+%E8%94%A1%E4%BE%91%E6%A8%BA.pdf,quote now shows the Qing government line
+RS-061-019,railroad fact source_type,museum sign text (as reproduced on Historical Marker Database),journal,quote now shows the Qing government line
+RS-061-019,survivors_today,"Teng Yun, on show in the park by the National Taiwan Museum (page checked Dec 25, 2026)","Teng Yun, preserved and displayed in a park (page checked Dec 25, 2026)",museum location not in the quote
+RS-061-019,survivors_today fact value,"Teng Yun, on show in the park by the National Taiwan Museum (page checked Dec 25, 2026)","Teng Yun, preserved and displayed in a park (page checked Dec 25, 2026)",museum location not in the quote
+RS-061-020,name,LDT100 class (LDT103),LDT103 and its sister engines,"""LDT100 class"" is not in the cited article"
+RS-061-020,name fact value,LDT100 class (LDT103),LDT103 and its sister engines,"""LDT100 class"" is not in the cited article"
+RS-061-020,summary,"These 762 mm gauge engines were built in 1942 for Taiwan's eastern line, where they were a main type. LDT103 stopped work in 1969 and is kept at the Hualien railway culture park.","LDT103 is a 762 mm gauge engine built in 1942 as one of a batch of four, a main type on Taiwan's eastern line. It stopped work in 1969 and is kept at the Hualien railway culture park.",limited to what the article says
+RS-061-023,last_built fact exact_quote,"a further, last tranche of 10 units (231-536 to 545) was still constructed by SACM in 1947-1948.","a further, last tranche of 10 units (231-536 to 231-545) was still constructed by SACM in 1947-1948.",quote wording corrected to page
+RS-061-023,summary,"SACM first delivered this heavier Pacific to the Indochina railways in 1939, and a last batch followed in 1947-1948. It was designed for 100 km/h but limited to 90 km/h; Cambodia's 231-501 was restored.","SACM first delivered this heavier Pacific to the Indochina railways in 1939, and a last batch followed in 1947-1948. It was designed for 100 km/h but limited to 90 km/h, and its weight is given as 60,200 kg in one article and 54,250 in another.",weight disagreement must be mentioned
+RS-061-024,length fact,,11.450 m (engine) | 11.450 m (37 ft 6.8 in),row value had no own quote
+RS-061-024,length fact value,11.450 m engine; 19.010 m with tender,19.010 m (with tender),split
+RS-061-024,weight fact,,"57 t (total, as listed) | 57 t (56 long tons; 63 short tons)",row value had no own quote
+RS-061-024,weight fact value,"50 t (engine); 57 t total, as listed",50 t (engine),split
+RS-061-025,first_built fact,,first ordered 1926 | 이 미카사형은 1926년 기차회사에 최초로 발주되어,order year had no own quote
+RS-061-025,capacity,12.0 t coal; 28.0 m³ water,"12.0 t coal; 28.0 m³ water (later engines); first series 11.0 t coal, 22.7 m³ water",page gives both series
+RS-061-025,capacity fact value,12.0 t coal,12.0 t coal (later engines),page: later series
+RS-061-025,capacity fact value,28.0 m³ water,28.0 m³ water (later engines),page: later series
+RS-061-025,capacity fact,,11.0 t coal (first series) | 11.0 t,page gives both series
+RS-061-025,capacity fact,,22.7 m³ water (first series) | 22.7 m³,page gives both series
+RS-061-026,retired,still in use in 1968,No. 37 still in use in 1968,table note is on one engine only
+RS-061-026,retired fact value,still in use in 1968,No. 37 still in use in 1968,table note is on one engine only
+RS-061-026,survivors_today fact value,"1 (No. 23, Korean Railway Museum; page checked Dec 21, 2026)","1 in South Korea (No. 23, Korean Railway Museum; page checked Dec 25, 2026)",museum quote names the engine type
+RS-061-026,survivors_today fact exact_quote,"One preserved, remainder scrapped.",우리나라에 남아있는 유일한 파시형 증기기관차이며,museum quote names the engine type
+RS-061-026,survivors_today fact english_translation,,the only Pasi type steam locomotive left in our country,museum quote names the engine type
+RS-061-026,survivors_today fact source_link,https://en.wikipedia.org/wiki/Sentetsu_Pashiko-class_locomotive,https://railroadmuseum.co.kr/ebook/download.php,museum quote names the engine type
+RS-061-026,survivors_today fact source_type,Wikipedia,museum,museum quote names the engine type
+RS-061-026,survivors_today,"1 (No. 23, Korean Railway Museum; page checked Dec 21, 2026)","1 in South Korea (No. 23, Korean Railway Museum; page checked Dec 25, 2026)",matches museum
+RS-061-026,number_built,"42 (2 Gyeongseong, 40 Kawasaki)","42 (2 Gyeongseong, 40 Kawasaki); 40 (total in the same page's infobox)",page disagrees with itself
+RS-061-026,number_built fact,,40 (infobox total) | 40,page disagrees with itself
+RS-061-026,summary,"Korea's government railway built two of these big 4-6-2 engines in 1939, and Kawasaki built 40 more by 1944 for fast, heavy passenger trains. No. 23 is preserved at the Korean Railway Museum.","Korea's government railway built two of these big 4-6-2 engines in 1939, and Kawasaki built 40 more by 1944 for fast, heavy passenger trains, though one total says 40 in all. No. 23 is preserved at the Korean Railway Museum.",disagreement must be mentioned
+RS-061-027,country fact exact_quote,initially used as mainline passenger power on the Gyeongbu Line,Chosen Government Railway Korean National Railroad Korean State Railway,direct quote instead of indirect one
+RS-061-027,railroad fact exact_quote,initially used as mainline passenger power on the Gyeongbu Line,Chosen Government Railway (Sentetsu) with 4-6-0 wheel arrangement.,direct quote instead of indirect one
+RS-061-027,survivors_today,"1 (No. 700, cut open to teach how it works; page checked Dec 21, 2026)","1 in South Korea (No. 700, rebuilt cut open in 1935 to show how it works; page checked Dec 25, 2026)",matches museum
+RS-061-027,survivors_today fact value,"1 (No. 700, cut open to teach how it works; page checked Dec 21, 2026)","1 in South Korea (No. 700, rebuilt cut open in 1935 to show how it works; page checked Dec 25, 2026)",cut-short quote replaced by museum text
+RS-061-027,survivors_today fact exact_quote,The only surviving Teho type locomotive in South Korea is,1935년 절개형으로 개조하여 용산의 철도박물관에 전시를 시작했으며,cut-short quote replaced by museum text
+RS-061-027,survivors_today fact english_translation,,"rebuilt cut open in 1935, it went on show at the railway museum in Yongsan",cut-short quote replaced by museum text
+RS-061-027,survivors_today fact source_link,https://en.wikipedia.org/wiki/Sentetsu_Tehoko-class_locomotive,https://railroadmuseum.co.kr/ebook/download.php,cut-short quote replaced by museum text
+RS-061-027,survivors_today fact source_type,Wikipedia,museum,cut-short quote replaced by museum text
+RS-061-027,survivors_today fact,,No. 700 is the only one left in South Korea | 우리나라에 남아있는 유일한 터우형이다,supports only-survivor statement
+RS-061-028,weight,75.10 t (engine; loading not stated); 48.50 t (tender),75.10 to 77.20 t (engine; loading not stated); 48.50 to 54.00 t (tender),page gives a range
+RS-061-028,weight fact value,75.10 t (engine; loading not stated),75.10 to 77.20 t (engine; loading not stated),page gives a range
+RS-061-028,weight fact value,48.50 t (tender),48.50 to 54.00 t (tender),page gives a range
+RS-061-028,capacity,"7.6 t coal; 17,500 L water","7.6 to 9.5 t coal; 17,500 to 20,000 L water",page gives a range
+RS-061-028,capacity fact value,7.6 t coal,7.6 to 9.5 t coal,page gives a range
+RS-061-028,capacity fact value,"17,500 L water","17,500 to 20,000 L water",page gives a range
+RS-061-029,capacity,9.60 t coal; 35.0 m³ water,"14.00 t coal, 35.0 m³ water; also listed as 9.60 t coal, 24 m³ water",page gives two figures for each
+RS-061-029,capacity fact,,14.00 t coal | 14.00 t (13.78 long tons),page gives two figures
+RS-061-029,capacity fact,,"24 m³ water (second figure) | 24 m³ (6,300 US gal)",page gives two figures
+RS-061-029,capacity fact value,9.60 t coal,9.60 t coal (second figure),page gives two figures
+RS-061-030,capacity,9.60 t coal; 28.0 m³ water,"12.00 t coal, 28.0 m³ water; also listed as 9.60 t coal, 24 m³ water",page gives two figures for each
+RS-061-030,capacity fact,,12.00 t coal | 12.00 t (11.81 long tons),page gives two figures
+RS-061-030,capacity fact,,"24 m³ water (second figure) | 24 m³ (6,300 US gal)",page gives two figures
+RS-061-030,capacity fact value,9.60 t coal,9.60 t coal (second figure),page gives two figures
+RS-061-029,survivors_today,"1 (page checked Dec 21, 2026)","1, on display at Imjingak (page checked Dec 21, 2026)",place now quoted
+RS-061-029,survivors_today fact value,"1 (page checked Dec 21, 2026)","1, on display at Imjingak (page checked Dec 21, 2026)",place now quoted
+RS-061-029,survivors_today fact exact_quote,"One preserved, remainder scrapped.",The locomotive is now on display at Imjingak.,place now quoted
+RS-061-029,summary,"The Matei was a 4-8-2 built from 1939 to 1945 for heavy, fast freight on Korea's government railway, which had 50 of them. One is preserved.","The Matei was a 4-8-2 built from 1939 to 1945 for heavy, fast freight on Korea's government railway, which had 50 of them. One is on display at Imjingak, and the source gives two different figures for coal and water.",disagreement must be mentioned
+RS-061-030,number_built,33 (to 1945),33 (to 1945); 34 (total listed),page gives both
+RS-061-030,number_built fact,,34 (total listed) | 34,page gives both
+RS-061-030,summary,Kawasaki built 33 of these 4-8-2 engines from 1943 to 1945 for Korea's government railway. They were meant for long-distance freight and passenger trains on steep lines.,"Kawasaki built these 4-8-2 engines from 1943 to 1945 for Korea's government railway, with the total given as 33 or 34. They were meant for long-distance freight and passenger trains on steep lines, and the source gives two different figures for coal and water.",disagreements must be mentioned
+RS-061-031,maker,"Gyeongseong Works, Hitachi","Gyeongseong Works, Hitachi; Nippon Sharyo also listed",page's build table names Nippon Sharyo
+RS-061-031,maker fact,,Nippon Sharyo (build table) | Nippon Sharyo (日本車輌),page's build table names Nippon Sharyo
+RS-061-031,summary,This large 2-10-2 tank engine was designed by the Korean railway's own staff for steep mountain lines and first built in 1934. Twenty-four were made by 1939.,"This large 2-10-2 tank engine was designed by the Korean railway's own staff for steep mountain lines and first built in 1934. Twenty-four were made by 1939, and the source names Hitachi in one place and Nippon Sharyo in another as the outside maker.",disagreement must be mentioned
+RS-061-032,name fact exact_quote,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",W. G. Bagnall 0-4-4T narrow gauge steam locomotive,stray comma before number removed
+RS-061-032,kind fact exact_quote,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",W. G. Bagnall 0-4-4T narrow gauge steam locomotive,stray comma before number removed
+RS-061-032,maker fact exact_quote,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",W. G. Bagnall 0-4-4T narrow gauge steam locomotive,stray comma before number removed
+RS-061-032,wheel_arrangement fact exact_quote,"W. G. Bagnall 0-4-4T narrow gauge steam locomotive, No. 17BG",W. G. Bagnall 0-4-4T narrow gauge steam locomotive,stray comma before number removed

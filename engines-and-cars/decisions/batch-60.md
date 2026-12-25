@@ -1,0 +1,146 @@
+
+## Checking (2026-12-25 08:29 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-60-check.csv. No record was removed; 030 was dropped during research.
+- No usable picture: 001, 002, 003, 004, 005, 007, 008, 009, 010, 011, 012, 013, 014, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 028, 029 (Commons only was searched).
+- RS-060-008 to 011 rest on one 2023 Argentine bill, which states claims, not findings.
+
+## Calls and gaps by record
+
+- RS-060-001: The resolution says ten coaches but gives numbers 11 to 16, which is only six numbers; both kept as printed.
+- RS-060-001: The seat wording may describe one compartment, not the whole car.
+- RS-060-001: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-001 (pictures): Commons searches for Uruguay, AFE, coach and wagon words found none of these cars.
+- RS-060-002: The resolution says made in 1912 but acquired in 1910; probably ordered in 1910, not stated. Both kept.
+- RS-060-002: Maker's name is not given, only England.
+- RS-060-002: In 1920 it passed to the state railways as No. 14.
+- RS-060-002: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-002 (pictures): Commons searches for Uruguay, AFE, coach and wagon words found none of these cars.
+- RS-060-003: Railroad left blank: the resolution does not name the railway that ordered them.
+- RS-060-003: Three interiors of one 1952 maker's group kept as one record. Whether they ran as trailers with Allan motor cars is not stated.
+- RS-060-003: Checker: Wikipedia (Allan of Rotterdam) says 16 passenger cars were built for the Uruguayan state railways (AFE) in 1951; not used because the link to these three 1952 cars is not stated.
+- RS-060-003: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-003 (pictures): Commons searches for Uruguay, AFE, coach and wagon words found none of these cars.
+- RS-060-004: Maker comes from the item listed just before it ("same maker as the previous one").
+- RS-060-004: Railroad left blank: the resolution does not name it for this car.
+- RS-060-004: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-004 (pictures): Commons searches for Uruguay, AFE, coach and wagon words found none of these cars.
+- RS-060-005: A 2004 bill (7346-D-04) gives the same number, OF3, to a different car: built 1902 at the Ferrocarril Andino works, Río Cuarto, and standing at San Antonio Oeste. Treated as two cars; not verified.
+- RS-060-005: Only a newspaper was found for this car.
+- RS-060-005: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-005 (pictures): Commons searches for "coche presidencial" and "OF3" showed no picture of this car.
+- RS-060-006: Maker left blank: the article gives only the town, Lancaster.
+- RS-060-006: Which railway owned it from 1898 to about 1910 is not stated.
+- RS-060-006: Only a newspaper was found.
+- RS-060-006: searched, none found: interior, drawing
+- RS-060-006 (pictures): The second picture shows people close up; use the first for modelling.
+- RS-060-007: Railroad and maker left blank: the article says only "of English origin".
+- RS-060-007: Height of 3.80 m is also given in the length quote.
+- RS-060-007: Only a newspaper was found.
+- RS-060-007: Checker: a second newspaper (El Día, Gualeguaychú) now backs year, length, weight and rooms.
+- RS-060-007: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-007 (pictures): Commons searches for "coche reservado" and Gualeguaychú station found no picture of this car.
+- RS-060-008: first_built left blank: the bill gives the contract year (1951), not a first delivery year.
+- RS-060-008: The bill splits an earlier 1950 plan as 415 broad-gauge and 93 standard-gauge cars, which adds up to 508, not 448. Gauge left blank for the Pullman type.
+- RS-060-008: Railroad left blank: not named in the quoted text.
+- RS-060-008: BA400 bar car was altered from a Pullman-type car by Junín works in 1970.
+- RS-060-008: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-008 (pictures): Commons search for Werkspoor Argentina gave only locomotives, railcars and trains, no coach named as this type.
+- RS-060-009: White leather in the summary: quote "tapizados en cuero blanco" from the same bill (furniture in Coromandel wood).
+- RS-060-009: A mail van was changed into the supporting power car and also carries the OF 1 mark.
+- RS-060-009: Railroad left blank: not named in the quoted text.
+- RS-060-009: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-009 (pictures): Commons searches for "coche presidencial" and Werkspoor Argentina found none.
+- RS-060-010: The bill gives no number built or dimensions.
+- RS-060-010: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-010 (pictures): Commons search for Materfer coach gave railcars, metro and tram cars in its first 50 titles; none named as this coach.
+- RS-060-011: The bill dates the cinema refit to 1968; the quoted words describe the projector as "equipo proyector de 35 mm".
+- RS-060-011: How many Hitachi cars were built is not stated, and railroad is left blank because the first owner is not named.
+- RS-060-011: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-011 (pictures): Commons search for "coche cine" found none.
+- RS-060-012: Maker is not given by the source.
+- RS-060-012: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-012 (pictures): Commons searches for "vagão presidencial" and São Paulo Railway passenger car found none; a repeat search for "São Paulo Railway" with vagão, carro, pullman, buffet and inspeção also found none (first 20 of 555 titles read).
+- RS-060-013: The source also gives it a glass viewing end: "cauda panorâmica (de vidro)".
+- RS-060-013: Maker is not given by the source.
+- RS-060-013: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-013 (pictures): Commons searches for "vagão presidencial" and São Paulo Railway passenger car found none; a repeat search for "São Paulo Railway" with vagão, carro, pullman, buffet and inspeção also found none (first 20 of 555 titles read).
+- RS-060-014: Inside it has "cozinha com bar e banheiro" (kitchen with bar, and bathroom).
+- RS-060-014: Pullman here is the car's name in the source, not a maker.
+- RS-060-014: Maker is not given by the source.
+- RS-060-014: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-014 (pictures): Commons searches for "vagão presidencial" and São Paulo Railway passenger car found none; a repeat search for "São Paulo Railway" with vagão, carro, pullman, buffet and inspeção also found none (first 20 of 555 titles read).
+- RS-060-015: first_built left blank: sources give arrival in Vitória at the end of December 2013 and service from 2014, not a build year.
+- RS-060-015: The same maker was to supply 39 cars for the Carajás railway for USD 55 million (Revista Ferroviária); IstoÉ Dinheiro says US$56 million.
+- RS-060-015: searched, none found: interior, drawing
+- RS-060-015 (pictures): An executive-class interior dated December 2025 was left out: CRRC cars were running by then, so the maker is not sure.
+- RS-060-016: Four cars of different interiors kept as one record because the source gives no separate build years, numbers or sizes. The first-class car is the oldest.
+- RS-060-016: Maker not named.
+- RS-060-016: searched, none found: front, interior, drawing
+- RS-060-016 (pictures): The file page says Cravens of Sheffield built both coaches in 1928 or before and that the bogies are dated 1928; the record's sources say 1903 to 1907. The two do not rule each other out, and the painted class ties the near car to the record. The maker is the uploader's statement only.
+- RS-060-017: Build year is not given by any page opened, so left blank.
+- RS-060-017: The same sign says second-class cars were first aluminum color and that 4285 now wears two FNM blues.
+- RS-060-017: Wikipedia's Hawker Siddeley Canada page lists NdeM coaches as series 4600/4700/5600, which does not include 4285; not used.
+- RS-060-017: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-017 (pictures): Commons searches for the Yucatán railroad museum and FNM passenger cars found none.
+- RS-060-018: One record for the five-car set because the source does not describe each car separately.
+- RS-060-018: Maker comes from two linked sentences: same company as the 1895 train, which Pullman gave.
+- RS-060-018: elcongresista.mx returned a server error.
+- RS-060-018: The article says cars 1, 2 and 5 went to a technology museum from the 1960s.
+- RS-060-018: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-018 (pictures): Commons search for "tren olivo" found none.
+- RS-060-019: Types named by the news source: first-class coaches, sleepers with private baths, a dining car and a bar-observation car; numbers of each not given.
+- RS-060-019: Maker rests on Wikipedia; the news article says only 'Europe'.
+- RS-060-019: Build year left blank: Wikipedia dates the trains 1952, other captions 1953, the article only the 1950s.
+- RS-060-019: searched, none found: drawing
+- RS-060-019 (pictures): Public domain tags put on by another person than the photographer: not usable.
+- RS-060-019 (pictures): An interior of a 14-section sleeper on the same train was left out: nothing shows it is one of the cars bought in Europe.
+- RS-060-019 (pictures): Matched by train name and car type only; no page names the maker.
+- RS-060-020: The sign says the car was rebuilt around 1978 with important changes, so today's look is not the 1912 look.
+- RS-060-020: The sign says 'bought from' ACF; taken as the maker.
+- RS-060-020: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-020 (pictures): Commons searches for the Cuscatlán car, "vagón presidencial" and the El Salvador railway museum found none.
+- RS-060-021: The sign says the seats were upholstered and their backs could be flipped to face the direction of travel.
+- RS-060-021: Country is where it is recorded in service (IRCA also worked in Guatemala).
+- RS-060-021: No maker named.
+- RS-060-021: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-021 (pictures): Commons searches for the Cuscatlán car, "vagón presidencial" and the El Salvador railway museum found none.
+- RS-060-022: Number is the quantity ordered, not confirmed as delivered.
+- RS-060-022: The magazine expected all 240 cars by the end of 2021; not confirmed.
+- RS-060-022: Railroad left blank: no literal quote naming the operator was obtained.
+- RS-060-022: Sources disagree on the first shipment in May 2019: the magazine says 12 coaches, OnCuba says 56.
+- RS-060-022: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-022 (pictures): Commons searches for Cuban trains, CRRC and coaches found no picture named as these cars.
+- RS-060-023: Number is the quantity ordered, not confirmed as delivered.
+- RS-060-023: The magazine expected all 240 cars by the end of 2021; not confirmed.
+- RS-060-023: Railroad left blank: no literal quote naming the operator was obtained.
+- RS-060-023: Sources disagree on the first shipment in May 2019: the magazine says 12 coaches, OnCuba says 56.
+- RS-060-023: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-023 (pictures): Commons searches for Cuban trains, CRRC and coaches found no picture named as these cars.
+- RS-060-024: Number is the quantity ordered, not confirmed as delivered.
+- RS-060-024: The magazine expected all 240 cars by the end of 2021; not confirmed.
+- RS-060-024: Railroad left blank: no literal quote naming the operator was obtained.
+- RS-060-024: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-024 (pictures): Commons searches for Cuban trains, CRRC and coaches found no picture named as these cars.
+- RS-060-025: No build year given; the text places them after 1947 and before the 1952 publication.
+- RS-060-025: The Budd cars on the same page are self-propelled, so excluded; the 20 steel sleepers were bought and adapted, original owner not stated, so excluded.
+- RS-060-025: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-025 (pictures): Commons search for Cuban train coaches found no picture named as this car.
+- RS-060-026: The source says they had reclining seats.
+- RS-060-026: The same sentence covers the dining cars Turquino and Escambray; read as built in the same shops.
+- RS-060-026: Placed after 1947 and before 1952 by the text.
+- RS-060-026: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-026 (pictures): Commons search for Cuban train coaches found no picture named as this car.
+- RS-060-027: The same source gives 2.4 m wide and 5.3 m high over the canopies.
+- RS-060-027: The quote for gauge is the end of a longer superlative sentence; no superlative is claimed.
+- RS-060-027: Present number in use not checked.
+- RS-060-027: searched, none found: interior, drawing
+- RS-060-028: Maker and build year not stated; the source lists them in the 1879 contract specification.
+- RS-060-028: The 1937 disposal list is garbled in the scan, so its seat and weight figures were not used.
+- RS-060-028: searched, none found: interior, drawing
+- RS-060-028 (pictures): Public domain tag, photographer unknown: not usable.
+- RS-060-029: Maker and build year not stated; the source lists them in the 1879 contract specification.
+- RS-060-029: The 1937 disposal list is garbled in the scan, so its seat and weight figures were not used.
+- RS-060-029: searched, none found: left side, right side, front, three-quarter, interior, drawing
+- RS-060-029 (pictures): Two old Barbados train pictures found; the one looked at shows a car lettered first and second class (see RS-060-028) and no car marked third class.
+- RS-060-030: dropped. No further type supported. Leads: 1948 Orizaba-built steel train (Yanes Rizo thesis, UNAM, 1998, ch. IV not readable in fetch); Coche Mambi (1900) excluded as built for the Pennsylvania Railroad; Iranian Wagon Pars cars for Cuba known only from the 2007 contract; no usable coach pages for Jamaica, Trinidad, Puerto Rico or the Dominican Republic.
