@@ -1,0 +1,7 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-132-001,Sweden,Nora Bergslags Järnväg,1941,wagonload freight (Fraktgods i vagnslaster),,,,6.17,öre (as printed),other: ton-kilometer,,Money received for each ton moved one kilometer in 1941: 6.17 öre. Not a tariff price.
+RATE-132-002,Sweden,Nora Bergslags Järnväg,1943,wagonload freight (Fraktgods i vagnslaster),,,,6.21,öre (as printed),other: ton-kilometer,,Money received for each ton moved one kilometer in 1943: 6.21 öre. Not a tariff price.
+RATE-132-003,Sweden,Nora Bergslags Järnväg,1944,wagonload freight (Fraktgods i vagnslaster),,,,6.68,öre (as printed),other: ton-kilometer,,Money received for each ton moved one kilometer in 1944: 6.68 öre. Not a tariff price.
+RATE-132-004,Sweden,Nora Bergslags Järnväg,1945,wagonload freight (Fraktgods i vagnslaster),,,,8.93,öre (as printed),other: ton-kilometer,,Money received for each ton moved one kilometer in 1945: 8.93 öre. Not a tariff price. The average haul dropped from 52.79 km in 1944 to 41.00 km in 1945.
+RATE-132-005,Sweden,Nora Bergslags Järnväg,1945,live animals (Levande djur),,,,28.16,öre (as printed),other: ton-kilometer,,Money received for each ton moved one kilometer in 1945: 28.16 öre. Not a tariff price. Wagonload freight brought 8.93 öre.
+RATE-132-006,Sweden,Nora Bergslags Järnväg,1945,parcels (Paket),,,,250.86,öre (as printed),other: ton-kilometer,,Money received for each ton moved one kilometer in 1945: 250.86 öre. Not a tariff price. Wagonload freight brought 8.93 öre.
