@@ -20,3 +20,6 @@
 ## Gaps
 - No pay by job and no ticket prices or tariff tables were found in the pages read. Total labor cost and staff numbers are in the account summaries.
 - No income figures for 1967 to 1980.
+
+## After the check
+- 79 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
