@@ -27,3 +27,10 @@ Sources used (all opened in the browser on December 25, 2026): Statistics Canada
 
 ## Gaps
 - Nothing after 2013. No ticket prices, no collective-agreement pay, no grain revenue rows, and only cargo for the 1980s. One French search was run at the end; it found the yearly Rail in Canada books for 1987 to 1994 and a 1980 cargo volume, listed in the leads file and not opened.
+
+## Independent check (December 25, 2026)
+- All 92 records were compared with the reopened sources. No number was wrong and none was removed. Fourteen records and one game note were changed (footnotes, wording, unit quotes); see batch-154-check.csv.
+- The 14,000 kilometres for VIA in 2003 is printed as track its trains run on, so the value now says "of track".
+
+## After the check
+- 92 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
