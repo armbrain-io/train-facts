@@ -5,7 +5,7 @@ Read on December 25, 2026. Every cited page was opened in the browser as a page 
 ## Sources used
 - Government railway report for 1905 (item 1905_Relazione_sull_esercizio_delle_strade_ferrate.pdf). It covers private lines only: the Mediterranean, Adriatic and Sicilian networks are left out (title page).
 - Government railway statistics for 1902 (item 1902_Relazione_sull_esercizio_delle_strade_ferrate.pdf). It covers every Italian railway, with 1901 beside 1902.
-- Both are Google scans held openly on archive.org, with no library mark on the pages read.
+- Both are Google scans held openly on archive.org, with no "Original from" library line. The 1905 title page has a small ownership stamp (crown and monogram, no readable name).
 
 ## Choices
 - Years are calendar years. No fiscal year end is given.
@@ -30,3 +30,14 @@ Read on December 25, 2026. Every cited page was opened in the browser as a page 
 
 ## Gaps
 - Nothing for 1906 to 1914, no published fares or tariffs, no goods by kind, no everyday prices, no pay by single job. The 1905 tariff chapter (p. 373) lists changes without prices.
+
+## Independent check (December 25, 2026)
+- All 97 records were compared with the page images; none removed. Changes are in batch-201-check.csv.
+- The year 1902 for the fuel and water rows stands: the half-title of table 25 (p. 417) is dated 1902 and says its costs are those of table 23.
+- Fuel and water in table 23 are now named by their column group (rolling stock and traction), since the heading does not say locomotives only.
+- The Sondrio-Tirano summary wrongly carried the note for the three big networks; corrected.
+- One more small mismatch: the 1902 allowance average for all staff is printed as 297.18, while total divided by staff gives 297.17. Kept as printed and noted.
+- No overlap with other Italy batches (033 has three railways for 1905 accounts only).
+
+## After the check
+- 97 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
