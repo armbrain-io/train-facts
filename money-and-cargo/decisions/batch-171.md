@@ -21,6 +21,7 @@
 - Egypt passenger traffic: the 1986 report has 12,479 million passenger-kilometers for 1982; the 1988 report has 17,903 million for 1981/82 and 21,823 million for 1982/83. Neither explains the gap on the pages read. Both are kept, with a note in the summaries.
 - Egypt route length for 1983: 4,321 km (1986 report) or 5,321 km (1988 report).
 - Chile passenger-kilometers for 1980: 1,421 million (1984 report) or 1,415 million (1988 report).
+- Chile freight for 1970: 19.0 million tons with private railways included (1988 report); the 1984 report says 14.6 million tons in 1980 was more than in 1970, so it counts 1970 lower.
 - The Egyptian reports differ on some shop prices (sugar 1980, olive oil 1980); those rows were not used.
 
 ## Skipped
@@ -28,3 +29,6 @@
 
 ## Gaps
 - No fares, freight rates or railway pay by job in the pages read; those three files are empty.
+
+## After the check
+- 82 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
