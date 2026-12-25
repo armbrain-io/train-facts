@@ -1,0 +1,8 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Chile,1880s,,,,A State network that carries over a million passengers and more than half a million tons in a year.,ACCT-167-011,low
+Chile,1950s,Pay jumped: in Valparaíso railway loaders went from 10.63 to 62.88 pesos an hour between 1950 and 1955.,,,Fast pay growth: the same loading gang costs several times more after five years.,WAGE-167-009 WAGE-167-010 WAGE-167-022 WAGE-167-023 WAGE-167-026 WAGE-167-027,medium
+Chile,1960s,"Pay and bread both rose fast in escudos, and railway pay differed by city.",,,"Loader pay set city by city, with bread prices climbing at the same time.",WAGE-167-002 WAGE-167-004 WAGE-167-024 WAGE-167-025 COST-167-002 COST-167-003,medium
+Peru,1970s,Railway loaders went from 27 to 58 S/. an hour between 1974 and 1978; bread went from 8.75 to 27.40 S/. a kg between 1973 and 1977.,,,Rising traffic together with rising pay and food prices.,WAGE-167-031 WAGE-167-035 WAGE-167-036 WAGE-167-040 COST-167-013 COST-167-014 ACCT-167-002 ACCT-167-005,medium
+Colombia,1960s,,,,Passengers leave the railway while freight holds steady; farm hands earn more in tropical areas.,ACCT-167-006 ACCT-167-007 COST-167-035 COST-167-033,medium
+Colombia,1970s,,,,Passenger numbers that recover from about 2.1 million to 3.1 million in two years while freight stays near 2.7 million tons.,ACCT-167-008 ACCT-167-009 ACCT-167-010,medium
+Venezuela,1980s,Railway hourly rates rose each year from 1981 to 1983.,,,"Loaders and track workers start on the same rate, and by 1983 loaders earn more.",WAGE-167-041 WAGE-167-042 WAGE-167-043 WAGE-167-044 WAGE-167-045 WAGE-167-046,medium
