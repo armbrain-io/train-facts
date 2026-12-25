@@ -27,3 +27,9 @@
 
 ## Sites skipped
 - None refused or blocked. HathiTrust was not opened.
+
+## Independent check
+- Every stored page link was loaded exactly as stored, including staff chapter pages 8 to 10, and each landed on the right page. Changes are in batch-211-check.csv.
+
+## After the check
+- 105 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
