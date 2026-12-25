@@ -1,0 +1,17 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-128-001,France,,1934,everyday price,"Lait (milk), January",160,French centimes,other: litre,Paris shop price in January 1934: 1.60 francs for one litre of milk.
+COST-128-002,France,,1934,everyday price,"Lait (milk), June",130,French centimes,other: litre,Paris shop price in June 1934: 1.30 francs for one litre of milk.
+COST-128-003,France,,1934,everyday price,"Beurre frais de table (fresh table butter), January","2,410",French centimes,other: kilogram,Paris shop price in January 1934: 24.10 francs for one kilogram of fresh table butter.
+COST-128-004,France,,1934,everyday price,"Beurre frais de table (fresh table butter), May","1,755",French centimes,other: kilogram,Paris shop price in May 1934: 17.55 francs for one kilogram of fresh table butter.
+COST-128-005,France,,1934,everyday price,"Sucre scié (sawn sugar), January",405,French centimes,other: kilogram,Paris shop price in January 1934: 4.05 francs for one kilogram of sawn sugar. Sawn sugar is sugar cut into lumps.
+COST-128-006,France,,1934,everyday price,"Sucre scié (sawn sugar), December",355,French centimes,other: kilogram,Paris shop price in December 1934: 3.55 francs for one kilogram of sawn sugar. Sawn sugar is sugar cut into lumps.
+COST-128-007,France,,1934,everyday price,"Vin rouge ordinaire 9° (ordinary red wine, 9 degrees), January",230,French centimes,other: litre,"Paris shop price in January 1934: 2.30 francs for one litre of ordinary red wine, 9 degrees."
+COST-128-008,France,,1934,everyday price,"Vin rouge ordinaire 9° (ordinary red wine, 9 degrees), December",180,French centimes,other: litre,"Paris shop price in December 1934: 1.80 francs for one litre of ordinary red wine, 9 degrees."
+COST-128-009,France,,1934,everyday price,"Porc saindoux français (French pork lard), January","1,050",French centimes,other: kilogram,Paris shop price in January 1934: 10.50 francs for one kilogram of French pork lard.
+COST-128-010,France,,1934,everyday price,"Porc saindoux français (French pork lard), December",520,French centimes,other: kilogram,Paris shop price in December 1934: 5.20 francs for one kilogram of French pork lard.
+COST-128-011,France,,1934,everyday price,"Bœuf tranche (beefsteak) (sliced beef (beefsteak)), June","2,185",French centimes,other: kilogram,Paris shop price in June 1934: 21.85 francs for one kilogram of sliced beef (beefsteak).
+COST-128-012,France,,1934,everyday price,"Café (coffee), January","1,935",French centimes,other: kilogram,Paris shop price in January 1934: 19.35 francs for one kilogram of coffee.
+COST-128-013,France,,1934,everyday price,"Farine de blé (wheat flour), January",285,French centimes,other: kilogram,Paris shop price in January 1934: 2.85 francs for one kilogram of wheat flour.
+COST-128-014,France,,1934,everyday price,"Haricots blancs, suisses (white beans), January",450,French centimes,other: kilogram,Paris shop price in January 1934: 4.50 francs for one kilogram of white beans.
+COST-128-015,France,,1934,everyday price,"Bière (beer), January",128,French centimes,other: litre,Paris shop price in January 1934: 1.28 francs for one litre of beer.
+COST-128-016,France,,1934,everyday price,"Pétrole raffiné (refined paraffin (lamp oil)), January",216,French centimes,other: litre,Paris shop price in January 1934: 2.16 francs for one litre of refined paraffin (lamp oil).
