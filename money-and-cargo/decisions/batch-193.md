@@ -8,7 +8,10 @@
 - Checks: for every accounts row the income parts add up to total income, and income less costs equals the surplus. For every goods row the four movements add up to the total. No mismatch.
 - Average income per tonne-kilometre and passenger-kilometre is printed by the yearbook, not worked out here. In 1870 and 1871 the goods traffic count leaves out the Bavarian state railways. From 1878/79 it includes livestock, vehicles and chargeable service goods, so the 1870s and 1880s are not exactly alike.
 - "_words" is set only on rows from the 1892 volume, which prints short years (88/89, 90). Their quotes show the short form next to a full year or the "18.." heading.
-- Prices are wholesale yearly averages. Rows with a footnote that was not read (the notes under the table on p. 127 of the 1888 volume) were not used.
-- Route length is left empty: the notes on that column in the 1892 volume were not read.
+- Prices are wholesale yearly averages. The checker read the notes under the tables on pp. 127-128 of the 1888 volume and pp. 132-133 of the 1892 volume: none changes a row used here.
+- Route length is left empty. The checker read the notes on that column (1892 volume, p. 102): it is the length owned at the end of the year and includes lines run for the building fund, whose income is left out of the accounts, so the two do not cover the same lines.
 - Skipped: Archiv für Eisenbahnwesen 1891 on archive.org, because its text search returned an error twice. The other two Archiv volumes were not opened. No site refused the browser.
 - Gaps: no railway pay by job, no fares by class, no published tariff rates, no single state railway for this period.
+
+## After the check
+- 75 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
