@@ -13,10 +13,10 @@
 - JR West is entered by the year in which the financial year ends, as in batch 110. The sheet prints the end month as "88.3" and its notes speak of "the fiscal year ended March 1999". The city yearbooks print only "financial year 1955" or "1984 Fiscal Year"; that printed year is kept and fiscal_year_end is empty.
 - JR West rows are the company alone. Batch 110 has the whole group for 2007 to 2009, so those three years are not entered here.
 - The price tables list the item on the left page and the price on the facing right page. Rows were matched by their order and spacing. Item and unit facts link to the left page, amounts to the right page.
-- 1960 prints only monthly prices, so the amount is the January price. 1980 and 1991 print a yearly average, which is used. No average was worked out here.
+- 1960 prints only monthly prices, so the amount is the January price. 1991 prints a column headed as the yearly average; 1980 prints a column headed only "1980", which works out as the average of the months. Those are used. No average was worked out here.
 - Household coal, charcoal, kerosene and electricity are entered as everyday prices, not railway fuel. A carpenter's day charge is also an everyday price, not a wage.
 - The 1980 streetcar and private railway fares name no operator, so railroad is empty.
-- The 1955 and 1984 pages do not name the country. The country quotes there are the source lines naming the Ministry of Transport and the city transport bureau.
+- The 1955 and 1984 pages do not name the country. The country quotes there are the source lines naming the Ministry of Transport and the city transport bureau. For 1960 the country quote is the table title, which names Tokyo.
 - 1955 company names are printed in Japanese only; the English names follow those printed in the 1960 yearbook, or common English forms.
 - "_words" is set on the JR West and 1955 rows because the years are printed as "88.3" or "Showa 30", and on the 1990-1991 fares and the city subway because the names are in Japanese.
 
@@ -34,3 +34,6 @@
 ## Gaps
 - No railway wages, freight rates or cargo by kind were found in these sources. The 1985 yearbook's pay tables have no line for railway workers (page summary only).
 - The 1900s and 1930s are still thin.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
