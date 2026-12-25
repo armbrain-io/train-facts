@@ -16,7 +16,7 @@
 
 ## Checks
 - Fish tariff: every price in réis is 180 times the price in pesetas beside it.
-- 1905 table: the printed difference equals the two totals on every line used. For the Companhia Real old network, the total to 25 November plus the last week does not give the printed 1905 total (2.000.000 réis apart); the difference column agrees with the printed total.
+- 1905 table: the printed difference equals the two totals on every line used. For the Companhia Real old network, the total to 25 November plus the last week does not give the printed 1905 total (2.000.000 réis apart); the difference column agrees with the printed total. Companhia Nacional 1904: the last two printed lines are 600 réis apart; the difference column agrees with the printed total.
 - 1914 table: the Companhia Caminhos de ferro Portuguezes general network total for 1913 is 50.000$00 off the printed difference, so 1913 is left out. Companhia Nacional is one centavo off. Porto á Povoa e Famalicão (totals do not fit the difference) and Guimarães (the printed sign is wrong) are left out, and their lengths look swapped.
 
 ## Skipped
@@ -26,4 +26,7 @@
 
 ## Gaps
 - No railway pay for Portugal was found, and nothing after 1935 was added.
-- Page links: PDF pages 2 and 6 of Boletim no. 4, page 2 of Boletim no. 67, page 17 of Gazeta no. 22 and pages 17 and 18 of Gazeta no. 21 were reached by turning pages from a loaded link in the same file. The other links were loaded directly.
+- Page links: PDF pages 2 and 6 of Boletim no. 4, page 2 of Boletim no. 67, page 17 of Gazeta no. 22 and pages 17 and 18 of Gazeta no. 21 were reached by turning pages from a loaded link in the same file. The other links were loaded directly. The checker later loaded all six exact links and each opened the right page.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
