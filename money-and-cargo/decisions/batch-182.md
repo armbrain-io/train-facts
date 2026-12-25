@@ -22,3 +22,6 @@
 
 ## Gaps
 - No railway pay by job after 1960, no Bundesbahn accounts for 1957 to 1959, 1965 and 1968, no season ticket prices in Deutsche Mark. The yearbook's note on the area covered by the 1957 pay table (its page 439) was not read.
+
+## After the check
+- 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
