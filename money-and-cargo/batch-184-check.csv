@@ -1,0 +1,90 @@
+id,field,old value,new value,reason
+ACCT-184-018,exact_quote of year (facts),"1891 76,788 74,259 78 11,506 820 59,427 26 133,687 04","1891 76,788 $74,259 78 11,506 820 $ 59,427 26 $ 133,687 04",the page prints a dollar sign on the three money columns of this row
+ACCT-184-018,exact_quote of revenue (facts),"1891 76,788 74,259 78 11,506 820 59,427 26 133,687 04","1891 76,788 $74,259 78 11,506 820 $ 59,427 26 $ 133,687 04",the page prints a dollar sign on the three money columns of this row
+ACCT-184-018,exact_quote of passenger_revenue (facts),"1891 76,788 74,259 78 11,506 820 59,427 26 133,687 04","1891 76,788 $74,259 78 11,506 820 $ 59,427 26 $ 133,687 04",the page prints a dollar sign on the three money columns of this row
+ACCT-184-018,exact_quote of passengers_carried (facts),"1891 76,788 74,259 78 11,506 820 59,427 26 133,687 04","1891 76,788 $74,259 78 11,506 820 $ 59,427 26 $ 133,687 04",the page prints a dollar sign on the three money columns of this row
+ACCT-184-021,railroad,Mexican Railway,Mexican Railway (printed as Mexican Railroad),"the table heading prints MEXICAN RAILROAD, not Railway"
+ACCT-184-021,railroad (facts),Mexican Railway,Mexican Railway (printed as Mexican Railroad),"the table heading prints MEXICAN RAILROAD, not Railway"
+ACCT-184-022,railroad,Mexican Railway,Mexican Railway (printed as Mexican Railroad),"the table heading prints MEXICAN RAILROAD, not Railway"
+ACCT-184-022,railroad (facts),Mexican Railway,Mexican Railway (printed as Mexican Railroad),"the table heading prints MEXICAN RAILROAD, not Railway"
+ACCT-184-023,railroad,Mexican Railway,Mexican Railway (printed as Mexican Railroad),"the table heading prints MEXICAN RAILROAD, not Railway"
+ACCT-184-023,railroad (facts),Mexican Railway,Mexican Railway (printed as Mexican Railroad),"the table heading prints MEXICAN RAILROAD, not Railway"
+ACCT-184-018,summary,"Mexican Southern Railway in 1891: 76,788 passengers paid $74,259.78, 11,506 tons 820 kilos of freight were carried, and total receipts were $133,687.04. The book says the company gave these figures to the Mexican government.","Mexican Southern Railway in 1891: 76,788 passengers paid $74,259.78, 11,506 tons 820 kilos of freight were carried, and total receipts were $133,687.04. The book says the company gave these figures to the Mexican government. For 1894 the same table prints total receipts of $438,292.51, but a monthly table one page earlier prints $480,476.53, so the totals of this table may leave out some income. The book says contractors ran the road before April 1, 1893, and that the company holds no data for that time.",warning on the page before the table was missing
+ACCT-184-018,summary_note (facts),,monthly table prints 480476.53 for 1894,page behind the new warning
+ACCT-184-018,summary_note (facts),,this table prints 438292.51 for 1894,page behind the new warning
+ACCT-184-018,summary_note (facts),,"contractors ran the road before April 1, 1893",page behind the new warning
+ACCT-184-018,summary_note (facts),,company gave the figures to the government,summary claim had no quote
+ACCT-184-019,summary,"Mexican Southern Railway in 1892: 104,296 passengers paid $109,011.90, 26,977 tons 490 kilos of freight were carried, and total receipts were $261,871.01. The book says the company gave these figures to the Mexican government.","Mexican Southern Railway in 1892: 104,296 passengers paid $109,011.90, 26,977 tons 490 kilos of freight were carried, and total receipts were $261,871.01. The book says the company gave these figures to the Mexican government. For 1894 the same table prints total receipts of $438,292.51, but a monthly table one page earlier prints $480,476.53, so the totals of this table may leave out some income. The book says contractors ran the road before April 1, 1893, and that the company holds no data for that time.",warning on the page before the table was missing
+ACCT-184-019,summary_note (facts),,monthly table prints 480476.53 for 1894,page behind the new warning
+ACCT-184-019,summary_note (facts),,this table prints 438292.51 for 1894,page behind the new warning
+ACCT-184-019,summary_note (facts),,"contractors ran the road before April 1, 1893",page behind the new warning
+ACCT-184-019,summary_note (facts),,company gave the figures to the government,summary claim had no quote
+ACCT-184-020,summary,"Mexican Southern Railway in 1895: 218,213 passengers paid $196,462.34, 36,511 tons 210 kilos of freight were carried, and total receipts were $483,888.93. The book says the company gave these figures to the Mexican government.","Mexican Southern Railway in 1895: 218,213 passengers paid $196,462.34, 36,511 tons 210 kilos of freight were carried, and total receipts were $483,888.93. The book says the company gave these figures to the Mexican government. For 1894 the same table prints total receipts of $438,292.51, but a monthly table one page earlier prints $480,476.53, so the totals of this table may leave out some income.",warning on the page before the table was missing
+ACCT-184-020,summary_note (facts),,monthly table prints 480476.53 for 1894,page behind the new warning
+ACCT-184-020,summary_note (facts),,this table prints 438292.51 for 1894,page behind the new warning
+ACCT-184-020,summary_note (facts),,company gave the figures to the government,summary claim had no quote
+ACCT-184-021,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-022,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-023,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-024,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-025,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-026,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-027,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-028,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-029,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-030,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-031,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-032,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-033,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-034,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-035,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-036,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-037,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-038,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-039,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-040,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-041,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-042,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-043,summary_note (facts),,table taken from the government's yearbook of 1895,summary claim had no quote; it is printed on page 201
+ACCT-184-001,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-002,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-003,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-006,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-007,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-008,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-009,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-010,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-011,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-012,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-013,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-014,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-015,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-016,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-017,summary_note (facts),,"length counts main, secondary and private track",footnote behind the summary is printed on the last page of the table
+ACCT-184-017,summary_note (facts),,1952 to 1976 figures corrected by the government railway office,footnote behind the summary had no quote
+RATE-184-011,summary_note (facts),,less than carloads heading,the heading that covers this class is on the page before
+COST-184-001,summary,"Maize (most-used variety): 313.5 pesos per tonne, average wholesale price in Mexico City in 1945.","Maize (most-used variety): 313.5 pesos per tonne, annual wholesale price in Mexico City in 1945.",the table title says annual wholesale prices; it does not say average
+COST-184-001,exact_quote of item (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Maíz (variedad de mayor consumo) t 320.6 313.5 358.9 403.5 412.5 384.7 486.9 717.9,quote and translation did not match each other or did not show the value
+COST-184-001,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Maíz (variedad de mayor consumo) t 320.6 313.5 358.9 403.5 412.5 384.7 486.9 717.9,quote and translation did not match each other or did not show the value
+COST-184-002,summary,"Maize (most-used variety): 412.5 pesos per tonne, average wholesale price in Mexico City in 1948.","Maize (most-used variety): 412.5 pesos per tonne, annual wholesale price in Mexico City in 1948.",the table title says annual wholesale prices; it does not say average
+COST-184-002,exact_quote of item (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Maíz (variedad de mayor consumo) t 320.6 313.5 358.9 403.5 412.5 384.7 486.9 717.9,quote and translation did not match each other or did not show the value
+COST-184-002,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Maíz (variedad de mayor consumo) t 320.6 313.5 358.9 403.5 412.5 384.7 486.9 717.9,quote and translation did not match each other or did not show the value
+COST-184-003,summary,"Maize (most-used variety): 717.9 pesos per tonne, average wholesale price in Mexico City in 1951.","Maize (most-used variety): 717.9 pesos per tonne, annual wholesale price in Mexico City in 1951.",the table title says annual wholesale prices; it does not say average
+COST-184-003,exact_quote of item (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Maíz (variedad de mayor consumo) t 320.6 313.5 358.9 403.5 412.5 384.7 486.9 717.9,quote and translation did not match each other or did not show the value
+COST-184-003,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Maíz (variedad de mayor consumo) t 320.6 313.5 358.9 403.5 412.5 384.7 486.9 717.9,quote and translation did not match each other or did not show the value
+COST-184-004,summary,"Eggs: 16.0 pesos per 100 eggs, average wholesale price in Mexico City in 1944.","Eggs: 16.0 pesos per 100 eggs, annual wholesale price in Mexico City in 1944.",the table title says annual wholesale prices; it does not say average
+COST-184-004,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Huevo Ciento 16.0 18.8 18.6 21.8 24.1 25.4 27.6 41.4,quote and translation did not match each other or did not show the value
+COST-184-005,summary,"Eggs: 41.4 pesos per 100 eggs, average wholesale price in Mexico City in 1951.","Eggs: 41.4 pesos per 100 eggs, annual wholesale price in Mexico City in 1951.",the table title says annual wholesale prices; it does not say average
+COST-184-005,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Huevo Ciento 16.0 18.8 18.6 21.8 24.1 25.4 27.6 41.4,quote and translation did not match each other or did not show the value
+COST-184-006,summary,"First-grade wheat flour: 1.2 pesos per kg, average wholesale price in Mexico City in 1951.","First-grade wheat flour: 1.2 pesos per kg, annual wholesale price in Mexico City in 1951.",the table title says annual wholesale prices; it does not say average
+COST-184-006,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Harina de trigo de primera kg 0.5 0.5 0.8 0.8 0.8 0.9 0.9 1.2,quote and translation did not match each other or did not show the value
+COST-184-006,exact_quote of currency (facts),Harina de trigo de primera kg 0.5 0.5 0.8 0.8 0.8 0.9 0.9 1.2,Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),quote and translation did not match each other or did not show the value
+COST-184-007,summary,"First-grade granulated sugar: 0.9 pesos per kg, average wholesale price in Mexico City in 1946.","First-grade granulated sugar: 0.9 pesos per kg, annual wholesale price in Mexico City in 1946.",the table title says annual wholesale prices; it does not say average
+COST-184-007,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Azúcar granulada de primera kg 0.6 0.7 0.9 0.8 0.8 0.8 0.9 1.0,quote and translation did not match each other or did not show the value
+COST-184-008,summary,"Ordinary washing soap: 1.8 pesos per kg, average wholesale price in Mexico City in 1946.","Ordinary washing soap: 1.8 pesos per kg, annual wholesale price in Mexico City in 1946.",the table title says annual wholesale prices; it does not say average
+COST-184-008,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Jabón corriente para lavar kg 1.4 1.5 1.8 1.7 1.8 1.8 1.6 2.2,quote and translation did not match each other or did not show the value
+COST-184-009,summary,"Gasoline: 0.3 pesos per liter, average wholesale price in Mexico City in 1948.","Gasoline: 0.3 pesos per liter, annual wholesale price in Mexico City in 1948.",the table title says annual wholesale prices; it does not say average
+COST-184-009,exact_quote of per_unit (facts),Precios anuales al mayoreo en la Ciudad de México Serie anual de 1928 a 1976 (Pesos),Gasolina Litro 0.2 0.2 0.2 0.2 0.3 0.3 0.3 0.3,quote and translation did not match each other or did not show the value
+game note 1900s,what_in_a_game_this_could_become,"A boom decade: all railways went from 7,552,923 tonnes and 13,301 kilometers of track in 1900 to 14,577,551 tonnes and 16,658 kilometers in 1905.","Growth, then a dip: all railways went from 7,552,923 tonnes and 13,301 kilometers of track in 1900 to 14,577,551 tonnes and 16,658 kilometers in 1905, but tonnes were 12,310,000 in 1908 and 14,440,000 in 1909.","the growth stopped after 1905, so ""a boom decade"" was too strong"
+game note 1900s,ids_used,ACCT-184-002 ACCT-184-003,ACCT-184-002 ACCT-184-003 ACCT-184-004 ACCT-184-005,rows for 1908 and 1909 added
+game note 1940s,what_in_a_game_this_could_become,"Rising prices: freight pays more pesos each year, but food costs more too.","Rising prices: freight pays more pesos at the end of the decade than at the start, but food costs more too.","income per tonne dipped in 1943 and 1948, so ""each year"" was wrong"

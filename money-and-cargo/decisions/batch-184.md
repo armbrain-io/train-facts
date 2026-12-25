@@ -19,7 +19,7 @@
 
 ## Checks and mismatches
 
-- Passenger receipts plus other receipts equal total receipts in all 26 rows used from the 1898 book. The full passenger and receipt columns of the Southern, Interoceanic, Sonora, Hidalgo, Sinaloa, Mérida and Campeche, and Mérida and Valladolid tables add up to the printed totals. The Mexican Railway columns were not added.
+- Passenger receipts plus other receipts equal total receipts in all 26 rows used from the 1898 book. The full passenger and receipt columns of the Southern, Interoceanic, Sonora, Hidalgo, Sinaloa, Mérida and Campeche, and Mérida and Valladolid tables add up to the printed totals. The checker added the Mexican Railway columns too, and they match the printed totals.
 - Mexican Southern 1893 and 1894: page 201 differs from the monthly table on page 200 used by batch 104 (for 1894, 438,292.51 against 480,476.53 total receipts), so those years were not added.
 - Income divided by passengers, and by tonnes, gives the printed average in every year used.
 - Freight income in table 13.20 is headed "millones de pesos", but its figures only fit the printed averages as thousands of pesos. It was not entered.
@@ -36,3 +36,13 @@
 ## Gaps
 
 - No railway pay, operating cost or cargo by product was added.
+
+## Second check
+
+- Every page used was opened again. All amounts, years and units match. No record was removed.
+- The book prints the 1894 total receipts of the Mexican Southern as $438,292.51 on page 201 and $480,476.53 on page 200, so the three Mexican Southern rows now carry a warning.
+- Table 13.20 shows that income per tonne dipped in 1943 and 1948, and table 13.18 shows less freight in 1908 than in 1905. The game notes were corrected.
+- All changes are in batch-184-check.csv.
+
+## After the check
+- 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
