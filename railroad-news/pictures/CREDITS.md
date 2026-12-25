@@ -31,7 +31,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Asher & Adams, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Asher_%26_Adams%27_Texas_(Eastern_Half)_1871_UTA.jpg>
-  - Saved as: files/02-018-P1 (stories 02-018, 02-023)
+  - Saved as: files/02-018-P1 (stories 02-018, 02-019, 02-023)
 - **Rand, McNally and Co. Map of the Houston and Texas Central Railway 1880 UTA.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -43,7 +43,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Rand, McNally and Company, University of Texas at Arlington Libraries, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rand,_McNally_and_Co._Map_of_the_Houston_and_Texas_Central_Railway_1880_UTA_(Court_House,_Austin).jpg>
-  - Saved as: files/02-022-P1 (stories 02-022, 02-023)
+  - Saved as: files/02-019-P2 (stories 02-019, 02-022, 02-023)
 - **North-South Railway Connection, Denison, Texas.jpg**
   - License: CC0 1.0
   - Rights holder: None (public domain)
@@ -67,13 +67,25 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: G. W. & C. B. Colton, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:G._W._%26_C._B._Colton_%26_Co._True_Southern_Pacific_Railway_c._1881_UTA.jpg>
-  - Saved as: files/03-011-P1 (stories 03-011, 03-013, 03-014)
+  - Saved as: files/03-010-P1 (stories 03-010, 03-011, 03-013, 03-014)
 - **SP 6053 E9A with Train 1, the Sunset, El Paso, TX on March 21, 1967 (32168106063).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Roger Puta, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SP_6053_E9A_with_Train_1,_the_Sunset,_El_Paso,_TX_on_March_21,_1967_(32168106063).jpg>
-  - Saved as: files/03-011-P2 (stories 03-011)
+  - Saved as: files/03-010-P2 (stories 03-010, 03-011)
+- **Hotel Bristol and the Union Depot at El Paso, Texas.jpg**
+  - License: Public domain
+  - Rights holder: Benham Co., University of Houston Digital Library
+  - Credit line: Benham Co., University of Houston Digital Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hotel_Bristol_and_the_Union_Depot_at_El_Paso,_Texas.jpg>
+  - Saved as: files/03-012-P1 (stories 03-012)
+- **Mexican Central Railway train.jpg**
+  - License: Public domain
+  - Rights holder: William Henry Jackson
+  - Credit line: William Henry Jackson, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mexican_Central_Railway_train.jpg>
+  - Saved as: files/03-017-P1 (stories 03-017, 70-021)
 - **201, Fort Worth (20106804).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -110,6 +122,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Union News Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rusk_Avenue_looking_north,_Denison,_Texas.jpg>
   - Saved as: files/05-009-P1 (stories 05-009)
+- **Sam Houston Zephyr circa 1936 - 1944.JPG**
+  - License: Public domain
+  - Rights holder: Chicago, Burlington & Quincy and Rock Island Railroads
+  - Credit line: Chicago, Burlington & Quincy and Rock Island Railroads, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sam_Houston_Zephyr_circa_1936_-_1944.JPG>
+  - Saved as: files/06-004-P1 (stories 06-004)
+- **Sam Houston Zephyr Chicago Burlington and Quincy Railroad 1939.JPG**
+  - License: Public domain
+  - Rights holder: General Specialty Company
+  - Credit line: General Specialty Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sam_Houston_Zephyr_Chicago_Burlington_and_Quincy_Railroad_1939.JPG>
+  - Saved as: files/06-004-P2 (stories 06-004)
 - **Fort Worth and Denver South Plains Railway Depot 2013.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Fredlyfish4
@@ -433,7 +457,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Just an image guy
   - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cumberland_River_Swing_Bridge.jpg>
-  - Saved as: files/11-008-P1 (stories 11-008)
+  - Saved as: files/11-008-P1 (stories 11-008, 11-017)
 - **Naid 2070653020 Sketch of the Vicinity of Grenada, Mississippi 01.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -746,6 +770,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Sanborn map, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Sedalia,_Pettis_County,_Missouri,_1908,_Plate_0002.jpg>
   - Saved as: files/13-001-P1 (stories 13-001)
+- **1933 Seventy Years of progress in the railway post office 1.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1933_Seventy_Years_of_progress_in_the_railway_post_office_1.jpg>
+  - Saved as: files/13-017-P1 (stories 13-017)
 - **Knobnoster 1-62,500 1915 - PCL Map Collection - pclmaps-topo-mo-knobnoster-1915.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1357,13 +1387,31 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Harry M. Pettit, Scribner's Magazine, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:PATH_junction.jpg>
-  - Saved as: files/17-029-P1 (stories 17-029, 17-030, 17-031)
+  - Saved as: files/17-029-P1 (stories 17-029, 17-030, 17-031, 17-032)
 - **Passengers walking through hallway at Pennsylvania Station, New York, New York LCCN2004670837.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Passengers_walking_through_hallway_at_Pennsylvania_Station,_New_York,_New_York_LCCN2004670837.jpg>
   - Saved as: files/17-033-P1 (stories 17-033)
+- **Flying Yankee trial run 1935.JPG**
+  - License: Public domain
+  - Rights holder: Acme Newspictures
+  - Credit line: Acme Newspictures, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flying_Yankee_trial_run_1935.JPG>
+  - Saved as: files/17-037-P1 (stories 17-037)
+- **Flying Yankee 1935.jpg**
+  - License: Public domain
+  - Rights holder: Veedol motor oil
+  - Credit line: Veedol motor oil, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flying_Yankee_1935.jpg>
+  - Saved as: files/17-037-P2 (stories 17-037)
+- **Flying Yankee arriving at Old Orchard Beach, Maine (61001).jpg**
+  - License: Public domain
+  - Rights holder: Tichnor Brothers, Boston Public Library
+  - Credit line: Tichnor Brothers, Boston Public Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Flying_Yankee_arriving_at_Old_Orchard_Beach,_Maine_(61001).jpg>
+  - Saved as: files/17-037-P3 (stories 17-037)
 - **Le nouveau pont interprovincial entre Hull et Ottawa.jpg**
   - License: Public domain
   - Rights holder: Le Monde illustré
@@ -1382,6 +1430,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Wm. Notman & Son, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rideau_Canal_and_Interprovincial_Bridge,_Ottawa,_ON,_1901.jpg>
   - Saved as: files/174-011-P3 (stories 174-011)
+- **Phoebe Snow Erie Lackawanna Railroad.JPG**
+  - License: Public domain
+  - Rights holder: Eagle Postcard View Company
+  - Credit line: Eagle Postcard View Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Phoebe_Snow_Erie_Lackawanna_Railroad.JPG>
+  - Saved as: files/18-020-P1 (stories 18-020)
+- **Lackawanna Limited Phoebe Snow 1906.JPG**
+  - License: Public domain
+  - Rights holder: Rochester News Company
+  - Credit line: Rochester News Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lackawanna_Limited_Phoebe_Snow_1906.JPG>
+  - Saved as: files/18-020-P2 (stories 18-020)
+- **EL E8A 831 with Train 1, The Phoebe Snow at 130th St. And Torrence Ave., Chicago, Illinois on November 25, 1966 (23749456109).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta
+  - Credit line: Roger Puta, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:EL_E8A_831_with_Train_1,_The_Phoebe_Snow_at_130th_St._And_Torrence_Ave.,_Chicago,_Illinois_on_November_25,_1966_(23749456109).jpg>
+  - Saved as: files/18-020-P3 (stories 18-020)
 - **2014-08-09 09 28 12 Panorama of Cherry Creek, Nevada from the east looking west from former Nevada State Route 489 (Cherry Creek Road, now part of White Pine County Route 21)-cropped.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Famartin
@@ -1393,7 +1459,19 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: NOYB #1
   - Credit line: NOYB #1, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nevada_Northern_No._93_passing_Ely_Station.jpg>
-  - Saved as: files/181-002-P2 (stories 181-002, 181-003)
+  - Saved as: files/181-002-P2 (stories 181-002, 181-003, 181-004)
+- **Ely-McGill Nevada, Nevada Northern Railway - panoramio.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Chris English
+  - Credit line: Chris English, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ely-McGill_Nevada,_Nevada_Northern_Railway_-_panoramio.jpg>
+  - Saved as: files/181-004-P1 (stories 181-004)
+- **McGill Depot 2 - McGill Nevada.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Ian Poellet
+  - Credit line: Ian Poellet, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:McGill_Depot_2_-_McGill_Nevada.jpg>
+  - Saved as: files/181-005-P1 (stories 181-005)
 - **Johnstown 357 crossing trestle at sunset, August 2016.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Kathyradziunas
@@ -1418,6 +1496,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Nyttend, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Putnamville_United_Methodist_Church.jpg>
   - Saved as: files/182-023-P1 (stories 182-023)
+- **PHOTOCOPY, WATER, OTHER RAILROAD BUILDINGS, AND THE NEARBY IRON AND WOOD BRIDGE DURING THE 1913 FLOOD - New Albany and Salem Railroad, North Street, Gosport, Owen County, IN HAER IND,60-GOSP,2A-1.tif**
+  - License: Public domain
+  - Rights holder: Historic American Engineering Record, Library of Congress
+  - Credit line: Historic American Engineering Record, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PHOTOCOPY,_WATER,_OTHER_RAILROAD_BUILDINGS,_AND_THE_NEARBY_IRON_AND_WOOD_BRIDGE_DURING_THE_1913_FLOOD_-_New_Albany_and_Salem_Railroad,_North_Street,_Gosport,_Owen_County,_IN_HAER_IND,60-GOSP,2A-1.tif>
+  - Saved as: files/182-024-P1 (stories 182-024)
+- **CA&E 20 at the Fox River Trolley Museum on ex-Aurora, Elgin and Fox River Electric trackage, South Elgin, IL in July 1966 (25409267234).jpg**
+  - License: Public domain
+  - Rights holder: Roger Puta
+  - Credit line: Roger Puta, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CA&E_20_at_the_Fox_River_Trolley_Museum_on_ex-Aurora,_Elgin_and_Fox_River_Electric_trackage,_South_Elgin,_IL_in_July_1966_(25409267234).jpg>
+  - Saved as: files/182-030-P1 (stories 182-030)
 - **North Geneva HD.JPG**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1460,18 +1550,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Beautiful_Southern_Pacific_Depot,_Tucson,_Arizona_(65322).jpg>
   - Saved as: files/183-003-P1 (stories 183-003)
-- **P&A passenger station Pensacola.jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: State Library and Archives of Florida, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:P%26A_passenger_station_Pensacola.jpg>
-  - Saved as: files/183-005-P1 (stories 183-005)
 - **Pensacola and Atlantic RR map 1885.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Poole Brothers, State Library and Archives of Florida, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pensacola_and_Atlantic_RR_map_1885.jpg>
-  - Saved as: files/183-005-P2 (stories 183-005)
+  - Saved as: files/183-004-P1 (stories 183-004, 183-005)
+- **P&A passenger station Pensacola.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: State Library and Archives of Florida, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:P%26A_passenger_station_Pensacola.jpg>
+  - Saved as: files/183-004-P2 (stories 183-004, 183-005)
 - **Johnstown Inclined Plane.jpg**
   - License: CC BY 3.0
   - Rights holder: Niagara
@@ -1496,6 +1586,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy H. O'Sullivan, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Culpeper_Court_House,_Va._Freight_train_on_Orange_and_Alexandria_Railroad_LOC_cwpb.01079.jpg>
   - Saved as: files/183-014-P1 (stories 183-014)
+- **Colebrookdale Railroad train at Boyertown station, August 2017.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Montgomery County Planning Commission
+  - Credit line: Montgomery County Planning Commission, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Colebrookdale_Railroad_train_at_Boyertown_station,_August_2017.jpg>
+  - Saved as: files/183-016-P1 (stories 183-016)
 - **FortCollinsBirney streetcar MountainAve.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Steve Morgan
@@ -7166,12 +7262,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nogales,_Arizona_near_the_International_Border.jpg>
   - Saved as: files/70-019-P1 (stories 70-019)
-- **Mexican Central Railway train.jpg**
-  - License: Public domain
-  - Rights holder: William Henry Jackson
-  - Credit line: William Henry Jackson, Public domain, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Mexican_Central_Railway_train.jpg>
-  - Saved as: files/70-021-P1 (stories 70-021)
 - **Station on Mexican National railway LCCN2014688842.jpg**
   - License: Public domain
   - Rights holder: Bain News Service
