@@ -1,0 +1,134 @@
+
+## Checking (2026-12-25 13:32 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-71-check.csv. No record was removed.
+- 18 records have a usable picture (Commons only was searched).
+- Several records rest mostly or wholly on Wikipedia (003, 004, 013, 014, 016 and much of 020-031).
+- 007 and 011 are licence copies of types already held (RS-034-030, RS-043-015), kept as the local classes.
+- No Albanian or Montenegrin record: no usable source found.
+
+## Calls and gaps by record
+
+- RS-071-001: Two versions (two- and three-cylinder) kept in one record because the railway used one class number.
+- RS-071-001: BDZ says class 46 was replaced by diesels between 1967 and 1969, while two magazines give withdrawal in 1975; the first may mean main-line work, so replaced_by is left empty.
+- RS-071-001: The magazine prints the length as '18.205 mm' with a German thousands point; read as 18,205 mm.
+- RS-071-001: searched, none found: cab, drawing
+- RS-071-002: Dimensions come from the Vapeur Val-de-Travers page for its engine 01.22, not a class diagram; the page names itself only as VVT. The weight probably includes the tender, but the page does not say so.
+- RS-071-002: The same page prints '90 km/h (49 mph)'; the mph figure is wrong, so only the km/h is used.
+- RS-071-002: The society page says these engines were paid for with tobacco; no money amount, so price is empty.
+- RS-071-002: Class totals: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-002: searched, none found: cab, drawing
+- RS-071-003: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-003: Survivor 03.12 appears only on photo sites, so survivors_today is empty.
+- RS-071-003: searched, none found: exterior, cab, drawing
+- RS-071-003 (pictures): No picture of this class found on Commons
+- RS-071-004: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-004: 17 = numbers 11.01-11.22 less five cancelled; the page's own quantity cell also reads 17.
+- RS-071-004: searched, none found: exterior, cab, drawing
+- RS-071-004 (pictures): No picture of this class found on Commons
+- RS-071-005: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-005: Checker: gauge is that of the line 609.76 runs on; no opened page states it for the class itself.
+- RS-071-005: searched, none found: cab, drawing
+- RS-071-006: The operator's museum page gives 1848 for No. 148, before the railway opened; 1868-1869 is kept in the row and both facts are recorded.
+- RS-071-006: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-006: Filed under Bulgaria by present location; the line was built under Ottoman rule.
+- RS-071-006: searched, none found: cab, drawing
+- RS-071-007: Licence version of Austrian class 214 (batch 034 scope). Kept because the batch guide names 142 and CFR's 79 engines had minor changes; the lead may drop it if 214 already covers them.
+- RS-071-007: Build years left empty: the 2000 heritage order dates 142.008 to 1937 while Radio Romania says the engines left the factory in 1939.
+- RS-071-007: Checker: kept as a distinct Romanian-built class of 79; the Austrian parent is RS-034-030 (13 engines), which lists CFR 142 only as another name. Radio Romania says 12 were built in Austria, that record says 13.
+- RS-071-007: searched, none found: cab, drawing
+- RS-071-008: Source is a scanned ministry order with OCR errors; quotes keep the OCR text as returned.
+- RS-071-008: Total built, wheel arrangement and dimensions appear only on hobby sites, so left empty.
+- RS-071-008: searched, none found: cab, drawing
+- RS-071-009: 1922 is the date of 231.065; the start date of the lot is not stated.
+- RS-071-009: An earlier CFR Pacific series by another maker may exist; it is not covered here.
+- RS-071-009: searched, none found: cab, drawing
+- RS-071-009 (pictures): No picture with clear free rights found
+- RS-071-010: Number built is read from the running-number range.
+- RS-071-010: searched, none found: cab, drawing
+- RS-071-011: The design is a copy of a Hungarian type; filed here as a Romanian-built type for Romanian forest railways.
+- RS-071-011: The article says the first and fourth coupled axles are Klien-Lindner hollow axles.
+- RS-071-011: Later engines rebuilt or newly built at Reghin in 1982-87 are not counted in the total.
+- RS-071-011: Weight, speed and fuel are for one engine, 764.425, from Wikipedia.
+- RS-071-011: Checker: kept as a distinct Romanian-built series; the Hungarian parent type 70 is RS-043-015.
+- RS-071-011: searched, none found: cab, drawing
+- RS-071-012: Top speed: Wikipedia gives 110 km/h in its table and 90 km/h in its text; both kept.
+- RS-071-012: Wikipedia used because no maker, museum or journal page giving these facts could be opened. The Breda photograph archive confirms name, maker and customer.
+- RS-071-012: searched, none found: cab, drawing
+- RS-071-013: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-013: The page itself warns that it relies largely on one source.
+- RS-071-013: StEG was in Vienna and Skoda in Pilsen, but the class was bought for Greece; the lead should check it is not already held under Austria.
+- RS-071-013: searched, none found: exterior, cab, drawing
+- RS-071-013 (pictures): No picture of this class found on Commons
+- RS-071-014: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-014: searched, none found: exterior, cab, drawing
+- RS-071-014 (pictures): No picture of this class found on Commons
+- RS-071-015: Wikipedia credits one of the six (ΔΚ11, 1891) to Krupp, which is doubtful for that date; the maker field leaves it out and this note records it.
+- RS-071-015: Wikipedia's text puts ΔΚ-8003 at Kalavryta, its table at Diakopto; the table is followed.
+- RS-071-015: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-015: searched, none found: cab, drawing
+- RS-071-016: The municipality names five engines (Miliai, Iasson, Pelion, Volos, Tsagarada) without saying which maker built each, so names and survivors are left out.
+- RS-071-016: The related Tubize engines are dated 1909 by Wikipedia and 1903 by the municipality; not filed because the date is unsettled.
+- RS-071-016: Wikipedia used because no maker, museum or journal page giving these facts could be opened.
+- RS-071-016: searched, none found: exterior, cab, drawing
+- RS-071-016 (pictures): Commons has Pelion pictures, but those opened name a Tubize engine or no engine, not the 1912 Haine St. Pierre type
+- RS-071-017: The museum's article gives 40 class 05 and 30 class 06; the museum's longer manuscript gives 30 class 05 and 40 class 06. Both kept.
+- RS-071-017: The article gives works number 12202 for 06 013; the manuscript's Borsig numbers run to 14396, so the works number was not used as a fact.
+- RS-071-017: Top speed: 85 km/h in the article, 80 km/h in the manuscript. Both kept.
+- RS-071-017: searched, none found: cab, drawing
+- RS-071-018: The museum's article gives 40 class 05 and 30 class 06; the museum's longer manuscript gives 30 class 05 and 40 class 06. Both kept.
+- RS-071-018: Makers of each class are only separated in the manuscript (Schwartzkopff Pacifics, Borsig goods engines).
+- RS-071-018: searched, none found: exterior, cab, drawing
+- RS-071-018 (pictures): No picture of this class found on Commons
+- RS-071-019: First and last years are known only for the whole three-class order.
+- RS-071-019: searched, none found: exterior, cab, drawing
+- RS-071-019 (pictures): No picture of this class found on Commons
+- RS-071-020: Filed under Serbia because a Slovenian book ties the class to the SDŽ 6000 series and building began in 1912, before Yugoslavia existed.
+- RS-071-020: Henschel is in the Wikipedia infobox but not its text; Rheinmetall the reverse.
+- RS-071-020: The infobox weight (54) has no clear unit, so it was left out.
+- RS-071-020: The Slovenian book heads the class "SDŽ 6000"; Wikipedia gives SDŽ 601-623 and SHS 6001-6200, so the 6000 numbers may be later than the Serbian period.
+- RS-071-020: searched, none found: exterior, cab, drawing
+- RS-071-020 (pictures): No picture of this class found on Commons
+- RS-071-021: This record covers only the Yugoslav-built engines, not the 106 ex-USATC S100s.
+- RS-071-021: Start of building: 1952 in a Slovenian book and Wikipedia, 1956 in the Croatian museum article; surviving engines dated 1953 in the Slovenian list support the earlier year.
+- RS-071-021: The museum's length and weight figures are for American-built 62-084, so they were left out.
+- RS-071-021: searched, none found: cab, drawing
+- RS-071-021 (pictures): 62-019, 62-084 and 62-125 left out: 62-019 is captioned as American-built, 62-084 is American-built in the record, 62-125 may be
+- RS-071-022: Power differs widely: 952 LE indicated (journal) against 420 PSi (JDŽ type sheet, quoted by Wikipedia). Both kept.
+- RS-071-022: Survivor information comes from a page copy dated 2025-04-09.
+- RS-071-022: searched, none found: cab, drawing
+- RS-071-023: One record for both the compound and superheated versions, since both carried the same class number.
+- RS-071-023: End of building: 1950 (Wikipedia) or 1949 (Croatian museum article).
+- RS-071-023: The other two makers named on the page are Jung and Đuro Đaković.
+- RS-071-023: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-023: searched, none found: cab, drawing
+- RS-071-024: The Hungarian journal caption calls the type 100 engine 'BHOV IIIa5'; the Wikipedia table gives MÁVAG type 100 as IIIb5, which is followed here. The caption is used only for the train type.
+- RS-071-024: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-024: searched, none found: cab, drawing
+- RS-071-025: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-025: searched, none found: cab, drawing
+- RS-071-025 (pictures): No picture with clear free rights found
+- RS-071-026: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-026: The article also names Julius Kraft of the Bosna Railway as working on the design.
+- RS-071-026: searched, none found: cab, drawing
+- RS-071-027: Both series kept as one record because they shared the class name IIIa5.
+- RS-071-027: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-027: The Hungarian journal calls the class IIIa3 where Wikipedia has IIIa5; its four heavier engines of 1904 match.
+- RS-071-027: searched, none found: cab, drawing
+- RS-071-028: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-028: searched, none found: cab, drawing
+- RS-071-028 (pictures): No picture with clear free rights found
+- RS-071-029: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-029: searched, none found: cab, drawing
+- RS-071-030: Kept apart from the other IIIc5 engines: different wheel arrangement and Yugoslav class number.
+- RS-071-030: The page names no survivor but does not say outright that none exists, so survivors_today is blank.
+- RS-071-030: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-030: searched, none found: cab, drawing
+- RS-071-030 (pictures): No picture with clear free rights found
+- RS-071-031: The page says scrapping is reported to have followed soon after 1938; not certain, so survivors_today is blank.
+- RS-071-031: Rests on the German Wikipedia article (stored page copy of 2025-04-09); no better open source was found.
+- RS-071-031: searched, none found: exterior, cab, drawing
+- RS-071-031 (pictures): No picture naming the single Vb6 engine found; works pictures of other Bosnian types left out
+- RS-071-032: The maker's own type name was not found; the record is named after the museum engine.
+- RS-071-032: searched, none found: exterior, cab, drawing
+- RS-071-032 (pictures): No picture of this class found on Commons

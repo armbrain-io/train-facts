@@ -1,0 +1,398 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-073-001,name,FS type F covered wagon,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,I carri merci tipo F sono stati molto diffusi in Italia,Type F goods wagons were very widespread in Italy
+RS-073-001,kind,freight car,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,I carri merci tipo F,Type F goods wagons
+RS-073-001,country,Italy,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,I carri merci tipo F sono stati molto diffusi in Italia,Type F goods wagons were very widespread in Italy
+RS-073-001,railroad,"Private networks that became the Ferrovie dello Stato (FS), then FS",,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,costruiti già dalle Reti private che daranno origine alle FS prima del 1905,already built before 1905 by the private networks that would give rise to the FS
+RS-073-001,first_built,before 1905,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,costruiti già dalle Reti private che daranno origine alle FS prima del 1905,already built before 1905 by the private networks that would give rise to the FS
+RS-073-001,length,10 m,m,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Lunghezza: 10 m,Length: 10 m
+RS-073-001,capacity,43 cubic metres,m3,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Capacità: 43 mc,Capacity: 43 cubic metres
+RS-073-001,retired,in service until the 1990s,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,sono rimasti in servizio per molto tempo fino agli anni ’90,"they stayed in service for a long time, until the 1990s"
+RS-073-001,survivors_today,"one held by Fondazione FS, for film work only (checked 25 December 2026)",,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,disponibile esclusivamente per riprese cinematografiche,available only for film shoots
+RS-073-002,name,FS FDIz 149.000 type 1931R 'Carnera' goods and luggage wagon,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Serie FDIz 149.000 tipo 1931R,Series FDIz 149.000 type 1931R
+RS-073-002,kind,freight car,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,per il trasporto di merci e bagagli,for carrying goods and luggage
+RS-073-002,country,Italy,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,"ex Rete Adriatica, Rete Mediterranea","former Adriatic Network, Mediterranean Network"
+RS-073-002,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,"ex Rete Adriatica, Rete Mediterranea","former Adriatic Network, Mediterranean Network"
+RS-073-002,first_built,1931,,1931,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,1931,1931
+RS-073-002,length,"18,730 mm",mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Lunghezza: 18.730 mm,"Length: 18,730 mm"
+RS-073-002,weight,30 t (printed as mass),t,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Massa: 30 t.,Mass: 30 t
+RS-073-002,top_speed,120 km/h (catalogue speed),km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Velocità: 120 km/h,Speed: 120 km/h
+RS-073-002,what_it_pulled,goods and luggage,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,per il trasporto di merci e bagagli,for carrying goods and luggage
+RS-073-002,survivors_today,held by Fondazione FS (checked 25 December 2026),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,livrea originale rosso vagone,original wagon-red livery
+RS-073-003,name,FS type Hcs-uvy covered wagon,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Tipo Hcs-uvy,Type Hcs-uvy
+RS-073-003,kind,freight car,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Questi carri merci coperti sono stati utilizzati fino agli anni ’80,These covered goods wagons were used until the 1980s
+RS-073-003,country,Italy,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Questi carri merci coperti sono stati utilizzati fino agli anni ’80,These covered goods wagons were used until the 1980s
+RS-073-003,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Questi carri merci coperti sono stati utilizzati fino agli anni ’80,These covered goods wagons were used until the 1980s
+RS-073-003,length,10.6 m,m,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,"Lunghezza: 10,6 m",Length: 10.6 m
+RS-073-003,top_speed,maximum: 120 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,La velocità massima era di 120 km/h,The maximum speed was 120 km/h
+RS-073-003,capacity,"12,000 kg",kg,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Capacità: 12.000 kg,"Capacity: 12,000 kg"
+RS-073-003,what_it_pulled,small consignments (part-load goods),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,per il trasporto collettame,for carrying part-load goods
+RS-073-003,retired,used until the 1980s in passenger trains,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,utilizzati fino agli anni ’80 in composizione a treni viaggiatori,used until the 1980s in passenger trains
+RS-073-004,name,FS type Gabs long bogie covered wagon,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Tipo Gabs,Type Gabs
+RS-073-004,kind,freight car,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,merci che esigono grande capacità di carico,goods that need a large loading capacity
+RS-073-004,country,Italy,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Questo tipo di carro a carrelli è particolarmente lungo,This type of bogie wagon is particularly long
+RS-073-004,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Questo tipo di carro a carrelli è particolarmente lungo,This type of bogie wagon is particularly long
+RS-073-004,wheel_arrangement,bogie (8 wheels),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Questo tipo di carro a carrelli è particolarmente lungo,This type of bogie wagon is particularly long
+RS-073-004,length,21.7 m,m,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,"Lunghezza: 21,7 m",Length: 21.7 m
+RS-073-004,capacity,173 cubic metres,m3,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,Capacità: 173 mc,Capacity: 173 cubic metres
+RS-073-004,what_it_pulled,goods needing a large loading space; now bicycles,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,merci che esigono grande capacità di carico,goods that need a large loading capacity
+RS-073-004,survivors_today,"held by Fondazione FS, hired out for bicycle transport (checked 25 December 2026)",,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/10_carri_merci.pdf,railway company,trasporto biciclette,bicycle transport
+RS-073-005,name,FNM Ef 0591-0715 covered wagon,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,The wagons in the Ef 0591-0715 series were built in several batches in Belgium,
+RS-073-005,kind,freight car,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,a large sliding door on each side for loading goods,
+RS-073-005,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,The Ef 0668 wagon is preserved at the MILS Museum in Saronno,
+RS-073-005,railroad,Ferrovie Nord Milano (FNM),,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Ferrovienord S.p.A.,
+RS-073-005,maker,"Ind. De Louvain, Belgium",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Builder: Ind. De Louvain,
+RS-073-005,first_built,1897,,1897,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Build date: 1897-1907,
+RS-073-005,last_built,1907,,1907,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Build date: 1897-1907,
+RS-073-005,wheel_arrangement,four-wheel,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,it was a two-axle vehicle with leaf spring suspension and double-spoke wheels,
+RS-073-005,length,"8,570 mm",mm,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,"Overall length: 8,570 mm",
+RS-073-005,weight,tare: 9 tons,tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Tare weight: 9 tons,
+RS-073-005,top_speed,maximum: 70 km/h,km/h,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Maximum speed: 70 Km/h,
+RS-073-005,capacity,12 tons,tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Load capacity: 12 tons,
+RS-073-005,capacity,35.50 cubic metres,m3,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,Load capacity: 35.50 m³,
+RS-073-005,survivors_today,"Ef 0668 preserved at the MILS Museum, Saronno (checked 25 December 2026)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/ef-0668-wagon/,museum,The Ef 0668 wagon is preserved at the MILS Museum in Saronno,
+RS-073-006,name,FNM Hf 3601-3678 low-sided open wagon,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,The wagons in the Hf 3601-3678 series were built by Carminati & Toselli of Milan in 1916,
+RS-073-006,kind,freight car,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,This type of wagon had no brakeman's cab,
+RS-073-006,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,The wagons in the Hf 3601-3678 series were built by Carminati & Toselli of Milan in 1916,
+RS-073-006,railroad,Ferrovie Nord Milano (FNM),,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,wagons for railway work also outside the FNM network,
+RS-073-006,maker,"Carminati & Toselli, Milan",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,Builder: Carminati & Toselli,
+RS-073-006,first_built,1916,,1916,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,Build date: 1916,
+RS-073-006,wheel_arrangement,four-wheel,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,Steel chassis with leaf spring suspension and 2-axles with double spoked wheels.,
+RS-073-006,length,"8,930 mm",mm,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,"Overall length: 8,930 mm",
+RS-073-006,weight,tare: 8 tons,tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,Tare weight: 8 tons,
+RS-073-006,top_speed,maximum: 50 km/h,km/h,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,Maximum speed: 50 Km/h,
+RS-073-006,capacity,15 tons,tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,Load capacity: 15 tons,
+RS-073-006,what_it_pulled,"gravel, sand, sleepers, lumber and other non-perishable goods",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,"They were mainly used for transporting gravel, sand, sleepers, lumber and all non-perishable goods in general.",
+RS-073-006,retired,on track renewal work in the 1970s and 1980s at the end of their careers,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,At the end of their careers they were used for track renovation work in the 1970s and 1980s.,
+RS-073-006,survivors_today,"one, Hf 3621, at the MILS museum, Saronno (checked 25 December 2026)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/hf-3621-wagon/,museum,The only surviving example is displayed at the MILS museum in Saronno,
+RS-073-007,name,FNM X 0093 hand crane wagon,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,"The X 0092 and X 0093 cranes, now preserved at the MILS museum in Saronno.",
+RS-073-007,kind,freight car,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,"A third very similar wagon, the X 0091, was given to Francesco Ogliari",
+RS-073-007,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,in 1908 by Larini Nathan of Milan,
+RS-073-007,railroad,Ferrovie Nord Milano (FNM),,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,the FNM centenary celebrated in the spring of that year,
+RS-073-007,maker,"Larini Nathan, Milan",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,in 1908 by Larini Nathan of Milan,
+RS-073-007,first_built,1908,,1908,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,Build date: 1908,
+RS-073-007,length,"5,100 mm",mm,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,"Overall length: 5,100 mm",
+RS-073-007,weight,tare: 22 tons,tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,Tare weight: 22 tons,
+RS-073-007,top_speed,maximum: 50 km/h,km/h,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,Maximum speed: 50 Km/h,
+RS-073-007,capacity,lift: 4 tons (8 with clamps),tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,Load capacity: 4 tons (8 with clamps),
+RS-073-007,survivors_today,"X 0093 preserved at the MILS museum, Saronno (checked 25 December 2026)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/crane-wagons/,museum,"The X 0092 and X 0093 cranes, now preserved at the MILS museum in Saronno.",
+RS-073-008,name,FNM X 0003 water tank wagon,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,The X 0003 wagon still exists today.,
+RS-073-008,kind,freight car,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,Other tank wagons were built in 1903 in Belgium by Metallurgique de Nivelles.,
+RS-073-008,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,The Ferrovie Nord water transport wagons were used to supply drinking water to remote gatehouses along the line,
+RS-073-008,railroad,Ferrovie Nord Milano (FNM),,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,This necessity led FNM to equip itself from as early as 1883 with an X 0001 tank wagon.,
+RS-073-008,maker,"Métallurgique de Nivelles, Belgium",,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,Other tank wagons were built in 1903 in Belgium by Metallurgique de Nivelles.,
+RS-073-008,first_built,1903,,1903,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,Build date: 1903,
+RS-073-008,wheel_arrangement,four-wheel,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,"This is a 2-axle vehicle with spoked wheels, leaf spring suspension",
+RS-073-008,length,"8,880 mm",mm,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,"Overall length: 8,880 mm",
+RS-073-008,weight,tare: 8 tons,tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,Tare weight: 8 tons,
+RS-073-008,top_speed,maximum: 50 km/h,km/h,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,Maximum speed: 50 Km/h,
+RS-073-008,capacity,10 cubic metres of water,m3,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,Tank capacity: 10 m³ water,
+RS-073-008,capacity,load 16 tons,tons,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,Load capacity: 16 tons,
+RS-073-008,what_it_pulled,drinking water for line-side gatehouses,,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,The Ferrovie Nord water transport wagons were used to supply drinking water to remote gatehouses along the line,
+RS-073-008,survivors_today,X 0003 exists (checked 25 December 2026),,,https://museo.ferrovienord.it/en/header/railway-vehicles/freight-wagons/tank-wagons/,museum,The X 0003 wagon still exists today.,
+RS-073-009,name,FNM type X065 ballasted brake van,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,FNM chiuso a 2 assi tipo X065,FNM closed two-axle type X065
+RS-073-009,kind,freight car,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,Questo carro fungeva da bagagliaio zavorrato ed era impiegato in composizione ai treni merci per la frenatura,This wagon served as a ballasted luggage van and was used in goods trains for braking
+RS-073-009,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,Nel 1959 erano stati trasformati dalle Officine sociali di Novate in bagagliai per servizio interno,In 1959 they had been converted by the company workshops at Novate into vans for internal service
+RS-073-009,railroad,Ferrovie Nord Milano (FNM),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,FNM chiuso a 2 assi tipo X065,FNM closed two-axle type X065
+RS-073-009,maker,Carminati e Toselli,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,Carminati e Toselli,Carminati e Toselli
+RS-073-009,first_built,about 1916,,1916,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,Da: 1916,From: 1916
+RS-073-009,wheel_arrangement,four-wheel,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,FNM chiuso a 2 assi tipo X065,FNM closed two-axle type X065
+RS-073-009,weight,11 tons,ton,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,Peso: 11,Weight: 11
+RS-073-009,retired,about 1970,,1970,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,A: 1970,To: 1970
+RS-073-009,survivors_today,"one at the Museo delle Industrie e del Lavoro del Saronnese, Saronno (register entry dated 2008, checked 25 December 2026)",,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/6t010-00229,other site,Museo delle Industrie e del Lavoro del Saronnese,Museum of the Industries and Labour of the Saronno area
+RS-073-010,name,RENFE J2 'ORE' covered wagon,,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,a los que RENFE adjudicó el código J2,to which RENFE gave the code J2
+RS-073-010,name,ORE (nickname),,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,también conocida como “ORE” –iniciales de Office de Recherche et Essai–,"also known as 'ORE', the initials of Office de Recherche et Essai"
+RS-073-010,kind,freight car,,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,la primera serie de vagones cerrados normalizados por la UIC que circuló por nuestras vías,the first series of UIC-standard covered wagons to run on our tracks
+RS-073-010,country,Spain,,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,la primera serie de vagones cerrados normalizados por la UIC que circuló por nuestras vías,the first series of UIC-standard covered wagons to run on our tracks
+RS-073-010,railroad,RENFE,,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,a los que RENFE adjudicó el código J2,to which RENFE gave the code J2
+RS-073-010,number_built,"second lot only: 1,000 wagons, built 1966-1967",,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,"de 1.000 vagones, fabricado entre 1966 y 1967","of 1,000 wagons, built between 1966 and 1967"
+RS-073-010,length,"10,580 mm between buffers",mm,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,10.580 mm,"10,580 mm"
+RS-073-010,weight,"tare: 12,000 kg",kg,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,12.000 kg,"12,000 kg"
+RS-073-010,top_speed,maximum: 100 km/h,km/h,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,Puede circular a una velocidad máxima de 100 km/h.,It can run at a maximum speed of 100 km/h.
+RS-073-010,capacity,50.166 cubic metres,m3,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,"50,166 m3",50.166 cubic metres
+RS-073-010,survivors_today,"J2-401331 at the Museo del Ferrocarril de Madrid since 1999 (checked 25 December 2026, stored copy of the page)",,,https://old.museodelferrocarril.org/comercial/pdf/J2-401331_IG_01990.pdf,museum,fue cedido al Museo del Ferrocarril de Madrid en 1999,it was transferred to the Madrid Railway Museum in 1999
+RS-073-011,name,RENFE DV-340101 to DV-340250 goods train van,,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,Perteneciente a la serie DV‐340101 a DV‐340250,Belonging to the series DV-340101 to DV-340250
+RS-073-011,kind,freight car,,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,Circulaba fundamentalmente en composiciones de trenes de mercancías,It ran mainly in goods trains
+RS-073-011,country,Spain,,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,fue construido por la bilbaína Compañía Euskalduna en 1962,it was built by the Bilbao firm Compañía Euskalduna in 1962
+RS-073-011,railroad,RENFE,,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,Perteneciente a la serie DV‐340101 a DV‐340250,Belonging to the series DV-340101 to DV-340250
+RS-073-011,maker,"Compañía Euskalduna, Bilbao",,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,fue construido por la bilbaína Compañía Euskalduna en 1962,it was built by the Bilbao firm Compañía Euskalduna in 1962
+RS-073-011,first_built,1962,,1962,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,fue construido por la bilbaína Compañía Euskalduna en 1962,it was built by the Bilbao firm Compañía Euskalduna in 1962
+RS-073-011,wheel_arrangement,four-wheel,,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,Número de ejes 2,Number of axles 2
+RS-073-011,track_gauge,"1,668 mm",mm,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,1.668 mm,"1,668 mm"
+RS-073-011,length,"9,950 mm between buffers",mm,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,9.950 mm,"9,950 mm"
+RS-073-011,weight,"tare: 12,700 kg",kg,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,12.700 kg,"12,700 kg"
+RS-073-011,top_speed,maximum: 100 km/h,km/h,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,100 km/h,100 km/h
+RS-073-011,what_it_pulled,"the train manager, registered luggage and animals",,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,"estaba destinado al jefe de tren, para transportar equipajes facturados y animales","it was meant for the train manager, to carry registered luggage and animals"
+RS-073-011,survivors_today,"DV-340115 at the Museo del Ferrocarril de Madrid, in the Tren de la Fresa from 2004 (checked 25 December 2026, stored copy of the page)",,,https://old.museodelferrocarril.org/comercial/pdf/DV_340115-Furgon_IG_05840.pdf,museum,"En 2004, al incorporarse el vehículo al “Tren de la Fresa”","In 2004, when the vehicle joined the 'Strawberry Train'"
+RS-073-012,name,Companhia Nacional ventilated covered wagon (later Gk),,,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,was ventilated by external fans,
+RS-073-012,kind,freight car,,,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,Starting in 1887 the Companhia Nacional (CN) acquired several vehicles for exclusive transportation of goods,
+RS-073-012,country,Portugal,,,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,"National Railway Museum, Bragança, Portugal",
+RS-073-012,railroad,Companhia Nacional (CN),,,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,Starting in 1887 the Companhia Nacional (CN) acquired several vehicles for exclusive transportation of goods,
+RS-073-012,maker,"Société Anonyme La Métallurgique, Nivelles, Belgium",,,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,Societé Anonyme La Metallurgique à Nivelles,
+RS-073-012,first_built,1890,,1890,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,Date Created: 1890,
+RS-073-012,what_it_pulled,perishable goods or livestock,,,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,It was used in the transport of perishable goods or livestock.,
+RS-073-012,survivors_today,"one at the National Railway Museum, Bragança (checked 25 December 2026)",,,https://artsandculture.google.com/asset/covered-wagon-111-5-046-3-gk/4QF2zxiQ7QcvrA,museum,"National Railway Museum, Bragança, Portugal",
+RS-073-013,name,Companhia Nacional flat wagon with open brakeman's seat (later Ekmo),,,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,The open seat in one of the extremities stands out,
+RS-073-013,kind,freight car,,,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,"The National Company, from 1887, acquired several vehicles for exclusive transportation of goods",
+RS-073-013,country,Portugal,,,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,"National Railway Museum, Bragança, Portugal",
+RS-073-013,railroad,"Companhia Nacional (CN), Dão line",,,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,the vehicle on display was purchased for the Dão line,
+RS-073-013,maker,"Société Anonyme La Métallurgique, Nivelles, Belgium",,,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,Societé Anonyme La Metallurgique à Nivelles,
+RS-073-013,first_built,1890,,1890,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,Date Created: 1890,
+RS-073-013,length,5.96 m,m,,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,Length 5.96 m x Width 2.2 m,
+RS-073-013,survivors_today,"one at the National Railway Museum, Bragança (checked 25 December 2026)",,,https://artsandculture.google.com/asset/wagon-ekmo-539-8-034-8/ZAFWk8VKFbxZ1w,museum,"National Railway Museum, Bragança, Portugal",
+RS-073-014,name,Companhia Nacional Dfv 258 baggage and mail van,,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,This one received the number DEfv 558.,
+RS-073-014,kind,freight car,,,https://artsandculture.google.com/story/0wWBEJn8C9Iu6A,museum,acquired this freight wagon to transport luggage and mail,
+RS-073-014,country,Portugal,,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,"National Railway Museum, Bragança, Portugal",
+RS-073-014,railroad,"Companhia Nacional (CN), Dão line",,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,"for the Dão line, where it circulated until 1947.",
+RS-073-014,maker,"Compagnie Internationale de Construction, Braine-le-Comte, Belgium",,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,Compagnie Internationale de Construction,
+RS-073-014,first_built,1890,,1890,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,1890,
+RS-073-014,length,7.64 m,m,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,Height 3.07 m x Length 7.64 m x Width 2.37 m,
+RS-073-014,what_it_pulled,baggage and mail,,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,purchased for baggage and mail transportation,
+RS-073-014,retired,"on the Vale do Vouga network until 1981, then used from Pocinho",,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,"Later, it was used in the Vale do Vouga network, where it remained until 1981.",
+RS-073-014,survivors_today,"one at the National Railway Museum, Bragança (checked 25 December 2026)",,,https://artsandculture.google.com/asset/van-cn-dfv-258/sgGOc5S3Oz9Vmw,museum,"National Railway Museum, Bragança, Portugal",
+RS-073-015,name,SBB type M6 low-sided flat wagon,,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"Niederbord-Flachwagen M6, Nr. 67587, der SBB","Low-sided flat wagon M6, No. 67587, of the SBB"
+RS-073-015,kind,freight car,,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"a total of 1,070 type M6 goods wagons",
+RS-073-015,country,Switzerland,,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"In the years between 1905 and 1920, Swiss Federal Railways purchased a total of 1,070 type M6 goods wagons.",
+RS-073-015,railroad,Swiss Federal Railways (SBB),,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"In the years between 1905 and 1920, Swiss Federal Railways purchased a total of 1,070 type M6 goods wagons.",
+RS-073-015,maker,SIG Neuhausen (No. 67587),,1912,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,1912 gebaut von SIG Neuhausen.,Built in 1912 by SIG Neuhausen.
+RS-073-015,first_built,1905 (first year of purchase),,1905,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"In the years between 1905 and 1920, Swiss Federal Railways purchased a total of 1,070 type M6 goods wagons.",
+RS-073-015,last_built,1920 (last year of purchase),,1920,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"In the years between 1905 and 1920, Swiss Federal Railways purchased a total of 1,070 type M6 goods wagons.",
+RS-073-015,number_built,"1,070 bought by the Swiss Federal Railways",,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"In the years between 1905 and 1920, Swiss Federal Railways purchased a total of 1,070 type M6 goods wagons.",
+RS-073-015,wheel_arrangement,four-wheel,,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,Zweiachsiger,Two-axle
+RS-073-015,length,12.24 m,m,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"They disappeared from regular traffic in the early 1970s due to their inadequate length of 12,24 m.",
+RS-073-015,capacity,"11,300 kg maximum",kg,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,max. 11300 kg,max. 11300 kg
+RS-073-015,what_it_pulled,"rock, logs, machines and heavy boxes",,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"These were mainly used to transport rock, logs, machines and heavy boxes.",
+RS-073-015,retired,early 1970s from regular traffic; a few until the mid-1990s,,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,A few survived in service until the mid-1990s.,
+RS-073-015,why_replaced,too short,,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,"They disappeared from regular traffic in the early 1970s due to their inadequate length of 12,24 m.",
+RS-073-015,survivors_today,"No. 67587, restored 1996, lent by SBB Historic to the Swiss Museum of Transport, Lucerne (checked 25 December 2026)",,,https://sammlung.verkehrshaus.ch/en/collection/item/148820,museum,Depositum von SBB Historic - Stiftung Historisches Erbe der SBB,"Deposit from SBB Historic, the SBB heritage foundation"
+RS-073-016,name,Srbija Kargo Uacs-z (931) two-silo cement wagon,,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,Special 4-axle wagons series Uacs-z (931),
+RS-073-016,kind,freight car,,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,4-axle wagons primarily for transport cement,
+RS-073-016,country,Serbia,,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,Special 4-axle wagons series Uacs-z (931),
+RS-073-016,railroad,Srbija Kargo,,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,Special 4-axle wagons series Uacs-z (931),
+RS-073-016,wheel_arrangement,bogie (8 wheels),,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,Number of axles - 4,
+RS-073-016,length,14.89 m over buffers,m,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,"Length over buffers m 14,89",
+RS-073-016,weight,tare: 23.80 t,t,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,"Wagon dead weight (tare) T 23,80",
+RS-073-016,top_speed,service: up to 100 km/h,km/h,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,s – for the speeds of up to 100 km/h,
+RS-073-016,capacity,60 cubic metres in two silos,m3,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,"Silo volume m3 60,00",
+RS-073-016,what_it_pulled,mainly cement,,,https://www.srbcargo.rs/wp-content/uploads/2024/Teretni%20kolski%20park/ENG%20prevod/ENG_11%20Uacs-z%20931.pdf,railway company,4-axle wagons primarily for transport cement,
+RS-073-017,name,NS GTUW steel open wagon (No. 65248 type),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,NS 65248 GTUW - Spoorwegmuseum,
+RS-073-017,kind,freight car,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,steel successor to the wooden goods wagons,
+RS-073-017,country,Netherlands,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,Nederlandse Spoorwegen (NS),
+RS-073-017,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,Nederlandse Spoorwegen (NS),
+RS-073-017,maker,Werkspoor,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,"This wagon was built in 1938 by Werkspoor, in collaboration with NS.",
+RS-073-017,first_built,1938 (page text; the page's table says 1949 for the preserved wagon),,1938,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,"This wagon was built in 1938 by Werkspoor, in collaboration with NS.",
+RS-073-017,first_built,1949 (date in the page's table),,1949,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,1949,
+RS-073-017,number_built,5190 (series size given by the museum),,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,5190,
+RS-073-017,length,9.00 m,m,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,9.00m,
+RS-073-017,weight,"10,500 kg",kg,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,10.500 KG,
+RS-073-017,top_speed,80 km/h,km/h,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,80 km/h,
+RS-073-017,capacity,28 tonnes,tonnes,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,"28 tonnes of material can be transported, rather than 8 tonnes",
+RS-073-017,body,four doors on each side,,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,four doors on each side instead of the usual two,
+RS-073-017,type_code,"G = open, T = tiltable, U = shape",,,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,"G stands for 'open', T for 'tiltable' and U for the shape.",
+RS-073-017,survivors_today,No. 65248 at the Dutch railway museum (checked 2026-12-25),,1989,https://www.spoorwegmuseum.nl/en/ontdek/de-collectie/our-trains/ns-65248-gtuw/,museum,arrived at the Railway Museum in 1989,
+RS-073-018,name,"NS closed freight wagon types Gs, Gbs and S-CHR",,,https://www.spoorwegmuseum.nl/?p=30182,museum,"Closed freight wagons Type Gs, Gbs, S-CHR",
+RS-073-018,kind,freight car,,,https://www.spoorwegmuseum.nl/?p=30182,museum,"Closed freight wagons Type Gs, Gbs, S-CHR",
+RS-073-018,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=30182,museum,Nederlandsche Spoorwegen (NS),
+RS-073-018,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=30182,museum,Nederlandsche Spoorwegen (NS),
+RS-073-018,maker,"Werkspoor, Utrecht",,,https://www.spoorwegmuseum.nl/?p=30182,museum,"Werkspoor, Utrecht",
+RS-073-018,first_built,1949 (page text; table says 1956),,1949,https://www.spoorwegmuseum.nl/?p=30182,museum,built between 1949 and 1961 at Werkspoor in Utrecht,
+RS-073-018,last_built,1961 (page text; table says 1963),,1961,https://www.spoorwegmuseum.nl/?p=30182,museum,built between 1949 and 1961 at Werkspoor in Utrecht,
+RS-073-018,first_built,1956 to 1963 (table),,,https://www.spoorwegmuseum.nl/?p=30182,museum,Between 1956 - 1963,
+RS-073-018,last_built,1963 (table),,,https://www.spoorwegmuseum.nl/?p=30182,museum,Between 1956 - 1963,
+RS-073-018,number_built,more than 3000 (series size given by the museum),,,https://www.spoorwegmuseum.nl/?p=30182,museum,>3000,
+RS-073-018,length,10.67 m,m,,https://www.spoorwegmuseum.nl/?p=30182,museum,10.67m,
+RS-073-018,weight,"12,000 kg",kg,,https://www.spoorwegmuseum.nl/?p=30182,museum,12.000 KG,
+RS-073-018,top_speed,100 km/h,km/h,,https://www.spoorwegmuseum.nl/?p=30182,museum,100 km/h,
+RS-073-018,what_it_pulled,general cargo,,,https://www.spoorwegmuseum.nl/?p=30182,museum,designed for the transport of general cargo,
+RS-073-018,body,sliding doors reinforced at the bottom on some wagons,,,https://www.spoorwegmuseum.nl/?p=30182,museum,the sliding doors reinforced at the bottom,
+RS-073-019,name,NS stanchion wagons LWR and LWGK,,,https://www.spoorwegmuseum.nl/?p=30141,museum,NS 87915 LWR and NS 87583 LWGK - Spoorwegmuseum,
+RS-073-019,kind,freight car,,,https://www.spoorwegmuseum.nl/?p=30141,museum,The stanchion wagons preserved by the Railway Museum date from the 1930s and 1940s.,
+RS-073-019,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=30141,museum,Nederlandse Spoorwegen (NS),
+RS-073-019,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=30141,museum,Nederlandse Spoorwegen (NS),
+RS-073-019,maker,"Werkspoor, Utrecht; Beijnes, Haarlem",,,https://www.spoorwegmuseum.nl/?p=30141,museum,"Werkspoor, Utrecht Beijnes, Haarlem",
+RS-073-019,first_built,1930,,1930,https://www.spoorwegmuseum.nl/?p=30141,museum,1930 en 1947,1930 and 1947
+RS-073-019,last_built,1947 (date of the later of the two preserved wagons),,1947,https://www.spoorwegmuseum.nl/?p=30141,museum,1930 en 1947,1930 and 1947
+RS-073-019,number_built,two series of 100 and 150,,,https://www.spoorwegmuseum.nl/?p=30141,museum,100 and 150,
+RS-073-019,weight,"12,800 kg and 11,900 kg (the two wagons)",kg,,https://www.spoorwegmuseum.nl/?p=30141,museum,12.800 and 11.900 KG,
+RS-073-019,top_speed,80 km/h,km/h,,https://www.spoorwegmuseum.nl/?p=30141,museum,80 km/h,
+RS-073-019,what_it_pulled,"pipes, steel plates and tree trunks",,,https://www.spoorwegmuseum.nl/?p=30141,museum,"Pipes, steel plates or tree trunks thus remain securely in place.",
+RS-073-019,body,folding side stanchions,,,https://www.spoorwegmuseum.nl/?p=30141,museum,"can be folded down, making it easier to load or unload the trailer.",
+RS-073-019,survivors_today,two held by the Dutch railway museum: Nos. 87915 and 87583 (checked 2026-12-25),,,https://www.spoorwegmuseum.nl/?p=30141,museum,The stanchion wagons preserved by the Railway Museum date from the 1930s and 1940s.,
+RS-073-020,name,NS Ucs spherical-silo wagon (bulb wagon),,,https://www.spoorwegmuseum.nl/?p=30180,museum,Bulb wagon (NS 99625 Ucs) - Spoorwegmuseum,
+RS-073-020,kind,freight car,,,https://www.spoorwegmuseum.nl/?p=30180,museum,NS has been using these special silo wagons since the late 1950s,
+RS-073-020,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=30180,museum,Nederlandsche Spoorwegen (NS),
+RS-073-020,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=30180,museum,Nederlandsche Spoorwegen (NS),
+RS-073-020,maker,"Talbot, Aachen and Smulders, Utrecht (silos), per the page's table; the page text says Werkspoor underframes and Interconsult silos",,,https://www.spoorwegmuseum.nl/?p=30180,museum,"Talbot Aachen, Smulders Utrecht (Silo’s)",
+RS-073-020,maker,"underframes Werkspoor, silos Interconsult (page text)",,,https://www.spoorwegmuseum.nl/?p=30180,museum,"The undercarriages were built by Werkspoor, the silos by the Swedish firm Interconsult.",
+RS-073-020,first_built,late 1950s,,,https://www.spoorwegmuseum.nl/?p=30180,museum,NS has been using these special silo wagons since the late 1950s,
+RS-073-020,wagon_date,1961 (No. 99625),,1961,https://www.spoorwegmuseum.nl/?p=30180,museum,1961,
+RS-073-020,number_built,240 (series size given by the museum),,,https://www.spoorwegmuseum.nl/?p=30180,museum,240,
+RS-073-020,length,9.27 m,m,,https://www.spoorwegmuseum.nl/?p=30180,museum,9.27m,
+RS-073-020,weight,"11,400 kg",kg,,https://www.spoorwegmuseum.nl/?p=30180,museum,11.400 KG,
+RS-073-020,top_speed,100 km/h,km/h,,https://www.spoorwegmuseum.nl/?p=30180,museum,100 km/h,
+RS-073-020,capacity,17 cubic metres in each silo,m3,,https://www.spoorwegmuseum.nl/?p=30180,museum,The spherical silos of these silo wagons each have a capacity of 17 m³.,
+RS-073-020,what_it_pulled,fine powders such as chalk and soda,,,https://www.spoorwegmuseum.nl/?p=30180,museum,"very fine, powdery substances such as chalk and soda",
+RS-073-020,unloading,compressed air,,,https://www.spoorwegmuseum.nl/?p=30180,museum,NS uses compressed air to load and unload the silo wagons.,
+RS-073-020,survivors_today,No. 99625 in the Dutch railway museum (checked 2026-12-25),,,https://www.spoorwegmuseum.nl/?p=30180,museum,came into the museum’s possession in the late 1990s.,
+RS-073-021,name,NS GTMK open coal wagon (No. 59221 type),,,https://www.spoorwegmuseum.nl/?p=30163,museum,NS 59221 (GTMK) - Spoorwegmuseum,
+RS-073-021,kind,freight car,,,https://www.spoorwegmuseum.nl/?p=30163,museum,The freight wagons were built between 1912 and 1930.,
+RS-073-021,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=30163,museum,Nederlandse Spoorwegen (NS),
+RS-073-021,railroad,Nederlandse Spoorwegen (NS),,,https://www.spoorwegmuseum.nl/?p=30163,museum,Nederlandse Spoorwegen (NS),
+RS-073-021,maker,"Westwaggon, Cologne (No. 59221)",,,https://www.spoorwegmuseum.nl/?p=30163,museum,"Westwaggon, Keulen (D)","Westwaggon, Cologne (Germany)"
+RS-073-021,first_built,1912,,1912,https://www.spoorwegmuseum.nl/?p=30163,museum,The freight wagons were built between 1912 and 1930.,
+RS-073-021,last_built,1930,,1930,https://www.spoorwegmuseum.nl/?p=30163,museum,The freight wagons were built between 1912 and 1930.,
+RS-073-021,wagon_date,1929 (No. 59221),,1929,https://www.spoorwegmuseum.nl/?p=30163,museum,1929,
+RS-073-021,number_built,thousands (series size given by the museum),,,https://www.spoorwegmuseum.nl/?p=30163,museum,1000en,
+RS-073-021,length,9.72 m,m,,https://www.spoorwegmuseum.nl/?p=30163,museum,9.72m,
+RS-073-021,weight,"11,200 kg",kg,,https://www.spoorwegmuseum.nl/?p=30163,museum,11.200 KG,
+RS-073-021,top_speed,80 km/h,km/h,,https://www.spoorwegmuseum.nl/?p=30163,museum,80 km/h,
+RS-073-021,capacity,20 tonnes or more,tonnes,,https://www.spoorwegmuseum.nl/?p=30163,museum,The M stands for a load capacity of 20 tonnes or more.,
+RS-073-021,what_it_pulled,coal from South Limburg,,,https://www.spoorwegmuseum.nl/?p=30163,museum,From the coal mines in South Limburg,
+RS-073-021,brake,Kunze-Knorr freight brake,,,https://www.spoorwegmuseum.nl/?p=30163,museum,The K stands for Kunze-Knorr freight train brake.,
+RS-073-021,type_code,"G = open wagon, T = tipping",,,https://www.spoorwegmuseum.nl/?p=30163,museum,The G stands for ‘open wagon’ and the T for ‘tipping’.,
+RS-073-021,retired,1960s,,,https://www.spoorwegmuseum.nl/?p=30163,museum,"In the 1960s, NS had all the wagons scrapped.",
+RS-073-021,replaced_by,"new steel wagons, from 1938",,1938,https://www.spoorwegmuseum.nl/?p=30163,museum,"From 1938 onwards, NS began using new steel wagons.",
+RS-073-021,survivors_today,"one, No. 59221, in the Dutch railway museum (checked 2026-12-25)",,,https://www.spoorwegmuseum.nl/?p=30163,museum,All but one: the 59221 GTMK.,
+RS-073-022,name,VAM Tads refuse and compost wagon,,,https://www.spoorwegmuseum.nl/?p=30156,museum,VAM Compost 566 9 025 P Tads - Spoorwegmuseum,
+RS-073-022,kind,freight car,,,https://www.spoorwegmuseum.nl/?p=30156,museum,household waste is also transported by rail.,
+RS-073-022,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=30156,museum,began operating garbage trains from the Randstad to disposal sites in Wijster and Mierlo in 1931.,
+RS-073-022,railroad,"Vuil Afvoer Maatschappij (VAM), private owner",,,https://www.spoorwegmuseum.nl/?p=30156,museum,"This refuse wagon was purchased by the VAM, the Vuil Afvoer Maatschappij (Waste Disposal Company).",
+RS-073-022,maker,"Werkspoor, Utrecht",,,https://www.spoorwegmuseum.nl/?p=30156,museum,"Werkspoor, Utrecht",
+RS-073-022,first_built,1966,,1966,https://www.spoorwegmuseum.nl/?p=30156,museum,1966,
+RS-073-022,number_built,50 (series size given by the museum),,,https://www.spoorwegmuseum.nl/?p=30156,museum,50,
+RS-073-022,length,15.00 m,m,,https://www.spoorwegmuseum.nl/?p=30156,museum,15.00m,
+RS-073-022,weight,"30,100 kg",kg,,https://www.spoorwegmuseum.nl/?p=30156,museum,30.100 KG,
+RS-073-022,top_speed,100 km/h,km/h,,https://www.spoorwegmuseum.nl/?p=30156,museum,100 km/h,
+RS-073-022,what_it_pulled,household waste,,,https://www.spoorwegmuseum.nl/?p=30156,museum,household waste is also transported by rail.,
+RS-073-022,unloading,flaps on the underside or side,,,https://www.spoorwegmuseum.nl/?p=30156,museum,It can be unloaded by opening one or more flaps on the underside or side.,
+RS-073-022,survivors_today,"one owned by the Dutch railway museum, lent to the STAR museum railway in 2001 (checked 2026-12-25)",,2001,https://www.spoorwegmuseum.nl/?p=30156,museum,"In 2001, the self-unloader from the Railway Museum was loaned to the STAR Museum Railway.",
+RS-073-023,name,GNR(I) Guinness bogie van (No. 504 type),,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,504 Guinness Grain Van,
+RS-073-023,kind,freight car,,1903,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"In 1903, the Great Northern Railway (Ireland) built six large vans",
+RS-073-023,country,Ireland,,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,GREAT NORTHERN RAILWAY (IRELAND),
+RS-073-023,railroad,Great Northern Railway (Ireland),,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,GREAT NORTHERN RAILWAY (IRELAND),
+RS-073-023,maker,"Great Northern Railway (Ireland), Dundalk (wooden bodies)",,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,Dundalk built wooden bodies on the steel underframes which could carry up to 20 tons,
+RS-073-023,first_built,1903,,1903,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"In 1903, the Great Northern Railway (Ireland) built six large vans",
+RS-073-023,last_built,1911,,1911,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"Eight years later, in 1911, the GNR(I) built a further batch of six of these vans.",
+RS-073-023,number_built,12 (two batches of six),,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"In 1938, six of the twelve bogie vans were converted to carry 17 tons of grain in bulk",
+RS-073-023,wheel_arrangement,bogie (8 wheels),,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,The new vans had Fox’s Pressed Steel underframes and Fox’s Pressed Steel Frame pattern four-wheel bogies.,
+RS-073-023,length,27 ft 6 in (body),ft in,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,27 feet 6 inches (8.4 metres) long bodies,
+RS-073-023,length,8.382,m,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,converted,27 feet 6 inches (8.4 metres) long bodies,
+RS-073-023,weight,12 tons 10 cwt empty (after grain conversion),tons cwt,1938,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,The conversion added half a ton to the tare weight of the vans which now weighed 12 tons 10 cwt when empty.,
+RS-073-023,weight,12.7,t,1938,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,converted,The conversion added half a ton to the tare weight of the vans which now weighed 12 tons 10 cwt when empty.,
+RS-073-023,capacity,up to 20 tons as built; 17 tons of grain after conversion,tons,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,Dundalk built wooden bodies on the steel underframes which could carry up to 20 tons,
+RS-073-023,capacity,20.3,t,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,converted,Dundalk built wooden bodies on the steel underframes which could carry up to 20 tons,
+RS-073-023,capacity,17 tons of grain (six converted vans),tons,1938,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"In 1938, six of the twelve bogie vans were converted to carry 17 tons of grain in bulk",
+RS-073-023,capacity,17.3,t,1938,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,converted,"In 1938, six of the twelve bogie vans were converted to carry 17 tons of grain in bulk",
+RS-073-023,what_it_pulled,"casks of Guinness, later grain in bulk",,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,held about 104 gallons (472 litres) of Guinness,
+RS-073-023,what_it_pulled,grain (converted vans),,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"In 1938, six of the twelve bogie vans were converted to carry 17 tons of grain in bulk",
+RS-073-023,retired,"1965 (No. 504, by the UTA)",,1965,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"UTA, 1965",
+RS-073-023,survivors_today,"No. 504, on display at Whitehead; sister 2518 scrapped (checked 2026-12-25)",,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,"officially launched to the public, for subsequent display in the Museum, on 25th September 2021",
+RS-073-023,survivors_today,sister 2518 scrapped,,,https://steamtrainsireland.com/rpsi-collection/52/504-guinness-grain-van,history society,from now-scrapped sister 2518,
+RS-073-024,name,CIÉ bulk cement bubble wagon,,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,CIÉ Cement Wagon 25199 - Downpatrick and County Down Railway,
+RS-073-024,kind,freight car,,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,"No.25199 is the last of 150 bulk cement bubble wagons constructed at CIÉ’s Inchicore Works, Dublin, between 1964 and 1972.",
+RS-073-024,country,Ireland,,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,"No.25199 is the last of 150 bulk cement bubble wagons constructed at CIÉ’s Inchicore Works, Dublin, between 1964 and 1972.",
+RS-073-024,railroad,Córas Iompair Éireann (CIÉ),,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,CIÉ Cement Wagon 25199 - Downpatrick and County Down Railway,
+RS-073-024,maker,"CIÉ Inchicore Works, Dublin; tank body imported from Sweden",,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,a ‘bubble’ shaped tank body imported from Sweden,
+RS-073-024,maker,CIÉ Inchicore Works,,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,"No.25199 is the last of 150 bulk cement bubble wagons constructed at CIÉ’s Inchicore Works, Dublin, between 1964 and 1972.",
+RS-073-024,first_built,1964,,1964,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,"No.25199 is the last of 150 bulk cement bubble wagons constructed at CIÉ’s Inchicore Works, Dublin, between 1964 and 1972.",
+RS-073-024,last_built,1972,,1972,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,"No.25199 is the last of 150 bulk cement bubble wagons constructed at CIÉ’s Inchicore Works, Dublin, between 1964 and 1972.",
+RS-073-024,number_built,150 (all built by CIÉ),,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,"No.25199 is the last of 150 bulk cement bubble wagons constructed at CIÉ’s Inchicore Works, Dublin, between 1964 and 1972.",
+RS-073-024,what_it_pulled,bulk cement,,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,"These carried cement from the Irish Cement factories in Platin, near Drogheda",
+RS-073-024,retired,2009,,2009,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,all of the cement bubbles were withdrawn from traffic in 2009.,
+RS-073-024,why_replaced,cement left the railway in the late 2000s,,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,Cement traffic ceased to be carried by rail in the late 2000s.,
+RS-073-024,survivors_today,"one, No. 25199, stored at Downpatrick (checked 2026-12-25)",,,https://www.downrail.co.uk/rollingstock/cie-cement-bubble-wagon-25199,history society,No.25199 was the only one to escape scrap.,
+RS-073-025,name,CIÉ H van (No. 18864 type),,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,CIÉ H Van 18864 - Downpatrick and County Down Railway,
+RS-073-025,kind,freight car,,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,CIÉ constructed hundreds of covered goods wagons throughout the 1950s and 60s.,
+RS-073-025,country,Ireland,,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,operated on goods trains all cross Ireland,
+RS-073-025,railroad,Córas Iompair Éireann (CIÉ),,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,CIÉ built this H-Van in Inchicore in 1953.,
+RS-073-025,maker,CIÉ Inchicore Works,,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,Córas Iompair Éireann (Inchicore Works),
+RS-073-025,first_built,1953 (No. 18864; start of the type not stated),,1953,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,CIÉ built this H-Van in Inchicore in 1953.,
+RS-073-025,wheel_arrangement,four-wheel,,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,These vans had this uniform design with four wheels,
+RS-073-025,retired,1987 (No. 18864),,1987,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,1987,
+RS-073-025,survivors_today,"No. 18864 under restoration at Downpatrick, which believes it is the only preserved one in railway use (checked 2026-12-25)",,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,ours is the only preserved example in railway use.,
+RS-073-025,survivors_today,many survive as grounded bodies,,,https://www.downrail.co.uk/rollingstock/hvan18864/,history society,Many H vans survive today as grounded bodies on farms across the country.,
+RS-073-026,name,CIÉ 22 ft container flat (No. 27756 type),,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,CIÉ 22ft container flat 27756 - Downpatrick and County Down Railway,
+RS-073-026,kind,freight car,,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,"a wide-scale replacement project of the ageing, non-standard fleet of goods wagons",
+RS-073-026,country,Ireland,,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,CIÉ constructed the wagon in 1970 at Inchicore Works.,
+RS-073-026,railroad,Córas Iompair Éireann (CIÉ),,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,CIÉ constructed the wagon in 1970 at Inchicore Works.,
+RS-073-026,maker,CIÉ Inchicore Works,,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,CIÉ constructed the wagon in 1970 at Inchicore Works.,
+RS-073-026,first_built,1970 (No. 27756; start of the type not stated),,1970,https://www.downrail.co.uk/rollingstock/cie27756/,history society,CIÉ constructed the wagon in 1970 at Inchicore Works.,
+RS-073-026,what_it_pulled,ISO containers and Guinness keg cages,,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,transporting standardised ISO containers and the famous Guinness keg cages,
+RS-073-026,retired,2006 (No. 27756),,2006,https://www.downrail.co.uk/rollingstock/cie27756/,history society,IÉ took 27756 out of service when the Guinness traffic ended in 2006.,
+RS-073-026,why_replaced,the Guinness traffic ended,,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,IÉ took 27756 out of service when the Guinness traffic ended in 2006.,
+RS-073-026,survivors_today,"No. 27756, listed as operational at Downpatrick (checked 2026-12-25)",,,https://www.downrail.co.uk/rollingstock/cie27756/,history society,Operational,
+RS-073-027,name,SJ UIC-standard freight wagon of 1954 (type of water wagon Ge 47133),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,Water tank wagon Ge 47133,
+RS-073-027,kind,freight car,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,It was very common in freight trains in Sweden up to the 1980s.,
+RS-073-027,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,It was very common in freight trains in Sweden up to the 1980s.,
+RS-073-027,railroad,Statens Järnvägar (SJ),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,"Beginning in 1954, SJ purchased a total of 3,875 wagons of this type.",
+RS-073-027,maker,Kalmar Verkstad (No. 47133),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,Wagon 47133 was built in 1956 by Kalmar Verkstad and has been restored to like-new appearance.,
+RS-073-027,designer,"SJ, to UIC standard",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,SJ developed this wagon model with international dimensions according to what is known as the UIC standard.,
+RS-073-027,first_built,1954,,1954,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,"Beginning in 1954, SJ purchased a total of 3,875 wagons of this type.",
+RS-073-027,number_built,"3,875 (bought by SJ)",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,"Beginning in 1954, SJ purchased a total of 3,875 wagons of this type.",
+RS-073-027,capacity,15 cubic metres of water (No. 47133 as a water wagon),m3,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,The water tanks hold 15 cubic metres of water.,
+RS-073-027,what_it_pulled,No. 47133 now carries water for steam engines,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,The water is used to supply water to steam locomotives,
+RS-073-027,service_years,common until the 1980s,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,It was very common in freight trains in Sweden up to the 1980s.,
+RS-073-027,survivors_today,No. 47133 with the Swedish Railway Museum (checked 2026-12-25),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/freight-wagons2/ge-47133,museum,Wagon 47133 was built in 1956 by Kalmar Verkstad and has been restored to like-new appearance.,
+RS-073-028,name,Swedish type G freight wagon of 1935 (Giu 37448 type),,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,Freight wagon Giu 37448,
+RS-073-028,kind,freight car,,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,Freight wagon type G saw the light of day in 1935 and was considered large and spacious at that time.,
+RS-073-028,country,Sweden,,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,It was ordered both by SJ and private railway companies in the 1930s and '40s.,
+RS-073-028,railroad,Statens Järnvägar (SJ) and private Swedish railways,,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,It was ordered both by SJ and private railway companies in the 1930s and '40s.,
+RS-073-028,first_built,1935,,1935,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,Freight wagon type G saw the light of day in 1935 and was considered large and spacious at that time.,
+RS-073-028,last_built,1940s (orders),,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,It was ordered both by SJ and private railway companies in the 1930s and '40s.,
+RS-073-028,number_built,"more than 3,400 (all buyers)",,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,"More than 3,400 were built and they remained in service until the 1980s.",
+RS-073-028,retired,1980s,,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,"More than 3,400 were built and they remained in service until the 1980s.",
+RS-073-028,rebuild,No. 37448 rebuilt with end doors and bicycle hooks,,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,This particular wagon was rebuilt with gable doors and with bicycle hooks for bicycle transport,
+RS-073-028,survivors_today,No. 37448 with the Swedish Railway Museum (checked 2026-12-25),,,https://jarnvagsmuseet.se/en/explore/our-trains/vagnar/giu-37448,museum,is parked at Fiskeby freight warehouse to show how mixed cargo was handled.,
+RS-073-029,name,911Ra gauge-changing petroleum tank wagon,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,Zbudowane i przebadane dwa 4-osiowe wagony cysterny typu 911Ra,"Two 4-axle tank wagons of type 911Ra, built and tested"
+RS-073-029,kind,freight car,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,przeznaczone są do przewozu produktów naftowych na kolejach WNP oraz UIC w systemie przewozów przestawczych,are intended for carrying petroleum products on CIS and UIC railways in the wheel-changing transport system
+RS-073-029,country,Poland,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,Zbudowany został przez „Wagony Świdnica” S.A.,It was built by Wagony Świdnica S.A.
+RS-073-029,railroad,none named; meant for CIS and UIC railways,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,przeznaczone są do przewozu produktów naftowych na kolejach WNP oraz UIC w systemie przewozów przestawczych,are intended for carrying petroleum products on CIS and UIC railways in the wheel-changing transport system
+RS-073-029,maker,Wagony Świdnica S.A.,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,Zbudowany został przez „Wagony Świdnica” S.A.,It was built by Wagony Świdnica S.A.
+RS-073-029,number_built,"2 (built and tested, per the article)",,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,Zbudowane i przebadane dwa 4-osiowe wagony cysterny typu 911Ra,"Two 4-axle tank wagons of type 911Ra, built and tested"
+RS-073-029,wheel_arrangement,bogie (8 wheels),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,Zbudowane i przebadane dwa 4-osiowe wagony cysterny typu 911Ra,"Two 4-axle tank wagons of type 911Ra, built and tested"
+RS-073-029,track_gauge,1435 mm and 1520 mm,mm,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,"na obszarach europejskich – 1435 mm, a w krajach WNP – 1520 mm","in European areas 1435 mm, and in the CIS countries 1520 mm"
+RS-073-029,length,"15,270 mm over buffers",mm,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,Długość wagonu ze zderzakami 15 270,Wagon length with buffers 15 270
+RS-073-029,weight,"29.5 t tare, plus or minus 3%",t,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,"Masa własna (tara) [t] 29,5 ± 3%",Own weight (tare) [t] 29.5 ± 3%
+RS-073-029,top_speed,design: 120 km/h,km/h,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,Prędkość konstrukcyjna [km/h] 120,Design speed [km/h] 120
+RS-073-029,capacity,60.5 t; tank 80.6 cubic metres,t,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,"Maksymalna ładowność wagonu [t] 60,5",Maximum wagon load [t] 60.5
+RS-073-029,capacity,80.6 cubic metres (whole tank),m3,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,"Pojemność całkowita zbiornika [m3] 80,6",Total tank capacity [m3] 80.6
+RS-073-029,what_it_pulled,petroleum products,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-0055-2243/c/Kos.pdf,engineering journal,przeznaczone są do przewozu produktów naftowych na kolejach WNP oraz UIC w systemie przewozów przestawczych,are intended for carrying petroleum products on CIS and UIC railways in the wheel-changing transport system
+RS-073-030,name,SJ standard ice-cooled refrigerator wagon (H3/Hs 26581 type),,,https://digitaltmuseum.se/021028736050/kylvagn,museum,Standard SJ kylvagn.,Standard SJ refrigerator wagon.
+RS-073-030,kind,freight car,,,https://digitaltmuseum.se/021028736050/kylvagn,museum,Vagnen används i godståg in på 1980-talet.,The wagon is used in freight trains into the 1980s.
+RS-073-030,country,Sweden,,,https://digitaltmuseum.se/021028736050/kylvagn,museum,"Statens J, SJ, 1435",
+RS-073-030,railroad,Statens Järnvägar (SJ),,,https://digitaltmuseum.se/021028736050/kylvagn,museum,"Statens J, SJ, 1435",
+RS-073-030,maker,"Ljunggrens Mekaniska Verkstad, Kristianstad (No. 26581)",,,https://digitaltmuseum.se/021028736050/kylvagn,museum,Ljunggrens Mekaniska Verkstad,
+RS-073-030,first_built,1913 (No. 26581; start of the type not stated),,1913,https://digitaltmuseum.se/021028736050/kylvagn,museum,Produktion: 1913,Production: 1913
+RS-073-030,track_gauge,1435 mm,mm,,https://digitaltmuseum.se/021028736050/kylvagn,museum,"Statens J, SJ, 1435",
+RS-073-030,length,9380 mm,mm,,https://digitaltmuseum.se/021028736050/kylvagn,museum,9380.0 mm,
+RS-073-030,retired,1969 by the page's dates of use (its text says it ran into the 1980s),,1969,https://digitaltmuseum.se/021028736050/kylvagn,museum,1913 - 1969,
+RS-073-030,retired,1980s (page text),,,https://digitaltmuseum.se/021028736050/kylvagn,museum,Vagnen används i godståg in på 1980-talet.,The wagon is used in freight trains into the 1980s.
+RS-073-030,body,"insulated for ice, wooden body, high arched roof, brake platform",,,https://digitaltmuseum.se/021028736050/kylvagn,museum,"Isolerad vagn för is, med träkorg och högvälvt tak samt bromsplattform med ratt.","Insulated wagon for ice, with wooden body, high arched roof and brake platform with handwheel."
+RS-073-030,cooling,"ice, loaded through roof hatches; no machinery",,,https://digitaltmuseum.se/021028736050/kylvagn,museum,Vagnen är försedd med anordning för iskylning och luckor i taket.,The wagon has equipment for ice cooling and hatches in the roof.
+RS-073-030,rebuild,"new body 1931, roller bearings 1945, present look 1954",,,https://digitaltmuseum.se/021028736050/kylvagn,museum,"Vagnen fick ny korg och bromshytten borttagen 1931, rullager 1945 och nuvarande utseende 1954.","The wagon got a new body and lost its brake cabin in 1931, roller bearings in 1945 and its present look in 1954."
+RS-073-030,survivors_today,"No. 26581 at the Swedish Railway Museum, under restoration (checked 2026-12-25)",,,https://digitaltmuseum.se/021028736050/kylvagn,museum,Vagnen är under upprustning.,The wagon is under restoration.
+RS-073-031,name,Tatravagónka Sggrrss 80´ articulated container wagon,,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Sggrrss 80´,
+RS-073-031,kind,freight car,,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,It is an 8-axle articulated wagon designed for the transportation of containers.,
+RS-073-031,country,Slovakia,,2004,https://worldcargonews.com/?p=10658,magazine,"Poprad, Slovakia-based wagon builder Tatravagónka AS",
+RS-073-031,railroad,none named; builder's catalogue type,,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Tatravagónka a.s.,
+RS-073-031,maker,"Tatravagónka a.s., Poprad",,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Tatravagónka a.s.,
+RS-073-031,wheel_arrangement,"8 axles, articulated",,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,It is an 8-axle articulated wagon designed for the transportation of containers.,
+RS-073-031,track_gauge,"1,435 mm",mm,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,"Track gauge: 1,435 mm",
+RS-073-031,length,"26,480 mm over buffers",mm,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,"Wagon length over buffers: 26,480 mm",
+RS-073-031,weight,32.2 t tare,t,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Wagon tare: 32.2 t,
+RS-073-031,top_speed,120 km/h empty or at 20 t axle load; 100 km/h at 22.5 t axle load,km/h,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Max. speed (empty wagon): 120 km/h,
+RS-073-031,top_speed,100 km/h loaded at 22.5 t axle load,km/h,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Max. speed (loaded wagon at 22.5 t axle load): 100 km/h,
+RS-073-031,top_speed,120 km/h loaded at 20 t axle load,km/h,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Max. speed (loaded wagon at 20 t axle load): 120 km/h,
+RS-073-031,capacity,147.8 t,t,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,Max. weight of cargo: 147.8 t,
+RS-073-031,what_it_pulled,containers,,,https://pdf.directindustry.com/pdf/tatravagonka-as/sggrrss-80/4612886-1117637.html,maker,It is an 8-axle articulated wagon designed for the transportation of containers.,
+RS-073-032,name,LKAB Fammoorr050 bottom-dumping ore wagon,,,https://en.wikipedia.org/wiki/Kiruna_Wagon,Wikipedia,Kiruna Wagon's largest order to date is the manufacture of Bottom Dumper FAMMOORR050 for Swedish mining company,
+RS-073-032,kind,freight car,,,https://railmarket.com/news/freight-rail/18924-100-new-wagons-for-lkab-from-kiruna-wagon?region=ap,magazine,F050 bottom dumping wagons,
+RS-073-032,country,Sweden,,,https://kirunawagon.com/?p=4055,maker,"Kiruna Wagon has since 2005 delivered more than 1,000 units of Bottom Dumpers to Swedish iron ore producer LKAB.",
+RS-073-032,railroad,LKAB,,,https://kirunawagon.com/?p=4055,maker,"Kiruna Wagon has since 2005 delivered more than 1,000 units of Bottom Dumpers to Swedish iron ore producer LKAB.",
+RS-073-032,maker,"Kiruna Wagon; chassis by K Industrier, Malmö",,,https://en.wikipedia.org/wiki/Kiruna_Wagon,Wikipedia,"The Bottom Dumpers for LKAB are manufactured in collaboration with K Industrier in Malmö, which builds the chassis",
+RS-073-032,first_built,2005,,2005,https://kirunawagon.com/?p=4055,maker,"Kiruna Wagon has since 2005 delivered more than 1,000 units of Bottom Dumpers to Swedish iron ore producer LKAB.",
+RS-073-032,number_built,"more than 1,000 units delivered to LKAB (all its bottom dumpers from this maker)",,,https://kirunawagon.com/?p=4055,maker,"Kiruna Wagon has since 2005 delivered more than 1,000 units of Bottom Dumpers to Swedish iron ore producer LKAB.",
+RS-073-032,capacity,up to 100 tonnes,tonnes,,https://en.wikipedia.org/wiki/Kiruna_Wagon,Wikipedia,"The new-generation ore wagon is built for a 30-tonne axle load and carries up to 100 tonnes,",
+RS-073-032,capacity,100 tons (trade news),tons,,https://railmarket.com/news/freight-rail/18924-100-new-wagons-for-lkab-from-kiruna-wagon?region=ap,magazine,each capable of carrying 100 tons.,
+RS-073-032,what_it_pulled,iron ore pellets,,2022,https://lkab.com/en/news/lkab-signs-agreement-with-kiruna-wagon-for-new-production-and-refurbishment-of-ore-wagons/,railway company,transport of iron ore pellets,
+RS-073-032,coupling,run in short-coupled pairs,,,https://en.wikipedia.org/wiki/Kiruna_Wagon,Wikipedia,"When in operation, the ore wagons travel in pairs – two short-coupled Fanoo040 making up one Fammoorr050.",
+RS-073-032,unloading,two large bottom hatches,,,https://kirunawagon.com/?p=4055,maker,The bottom of the wagon consists of two large hatches that open entirely during discharge.,
