@@ -55,3 +55,4 @@ RS-038-030,fuel_or_current,"coal, oil",coal,"page's ""oil"" is tied to FD^P, an 
 RS-038-018,summary,"Class M was a three-cylinder 4-8-0 passenger engine turned out by the Putilov works in 1927. Wikipedia lists 100 built, to 1930.","Class M was a three-cylinder 4-8-0 passenger engine turned out by the Putilov works in 1927. Wikipedia instead dates it 1926 to 1930, with 100 built.",first-year disagreement now mentioned
 RS-038-013,number_built,"3,193 or more (all copies, both world wars)","3,193 or more (all copies, both world wars; includes the 1944-1947 engines also filed as RS-038-026)",Say that the total overlaps RS-038-026
 RS-038-014,record,Russian tank locomotive class (letter yer),removed,"The series letter covers many tank designs, not one class or type"
+RS-038-020,P02 view,left side,right side,"In the picture the boiler (front) lies to the right of the cab and the door to the left, so this is the right side"

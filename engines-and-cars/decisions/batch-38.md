@@ -1,0 +1,123 @@
+
+## Checking (2026-12-24 21:04 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-38-check.csv.
+- RS-038-014 was removed: the series letter covers many tank designs, not one class. RS-038-015, 016 and 032 were not used.
+- RS-038-001 keeps the ID another unchecked run gave the same engine (batch-038.csv).
+- Many of these types have no picture that may be reused.
+
+## Calls and gaps by record
+
+- RS-038-001: Researched afresh; replaces the unchecked Wikipedia-only record. The 30 hp figure in it was not found in the pages opened and is left out.
+- RS-038-001: The encyclopedia page as fetched places the line in the Altai; other sources place the Cherepanovs in the Urals, so the location wording was not used as a fact.
+- RS-038-001: The 1948 book gives a boiler 5 1/2 ft long and 3 ft in diameter, about 80 copper tubes and two horizontal cylinders 9 in long by 7 in diameter; no field for these.
+- RS-038-001: Track length: 857 metres (St Petersburg railway university) against about 800 metres (1948 book).
+- RS-038-001: searched, none found: side, front, three-quarter, cab
+- RS-038-001 (pictures): Pictures of modern copies and mock-ups of this engine were left out; a model is not a picture of the engine.
+- RS-038-002: The magazine places Hackworth's works in Newcastle; the Science Museum Group drawing says New Shildon, which is used.
+- RS-038-002: The museum dates the drawing '1836?' and the archive copy September 1836.
+- RS-038-002: searched, none found: side, front, three-quarter, cab, drawing
+- RS-038-002 (pictures): No picture found on Commons; the Science Museum Group drawing is linked in the fact record.
+- RS-038-003: Wikipedia gives 75-120 hp and about 16 tonnes for the line's imported engines as a group; not used because it is not tied to these two.
+- RS-038-003: Only one source opened names Stephenson as the builder of Strela.
+- RS-038-003: searched, none found: side, front, three-quarter, cab, drawing
+- RS-038-003 (pictures): Only a photo of a museum model of Provorny was found; not used.
+- RS-038-004: Russian sources count axles, so 0-4-0 there equals 0-8-0.
+- RS-038-004: Od and Ov differ in valve gear (Joy and Walschaerts) and are kept in one record.
+- RS-038-004: Russian Wikipedia class pages could not be fetched (not found), so figures there were not used.
+- RS-038-004: Wikipedia says some engines were simple expansion and others two-cylinder compounds; the textbook describes the series as compound.
+- RS-038-004: searched, none found: side, front, cab, drawing
+- RS-038-005: Designer is the subject of a 175th anniversary note by the railway university library.
+- RS-038-005: Russian Wikipedia class pages could not be fetched (not found), so figures there were not used.
+- RS-038-005: searched, none found: side, front, cab, drawing
+- RS-038-006: No passenger tag: the pages opened do not state the trains it worked.
+- RS-038-006: The page does not say whether 115 km/h was a design or service figure.
+- RS-038-006: Russian Wikipedia class pages could not be fetched (not found), so figures there were not used.
+- RS-038-006: searched, none found: front, three-quarter, cab, drawing
+- RS-038-007: The page also says 121 went to the Chinese Eastern Railway; wording not captured literally, so not a fact row. Unclear whether the 121 are inside the 235.
+- RS-038-007: searched, none found: side, front, cab, drawing
+- RS-038-008: Compound tag: Wikipedia calls U-127 'a four-cylinder de Glehn compound locomotive'.
+- RS-038-008: Two Wikipedia pages disagree on the last year; both kept.
+- RS-038-008: searched, none found: side, front, cab, drawing
+- RS-038-009: 1-4-0 in Russian axle notation equals 2-8-0.
+- RS-038-009: Russian Wikipedia class pages could not be fetched (not found), so figures there were not used.
+- RS-038-009: searched, none found: side, front, cab, drawing
+- RS-038-010: 56 comes from a list row dated 1908-1918; whether it includes the 1927-1931 engines is not stated.
+- RS-038-010: Related class Y (Ы) is a separate class: 350 built by one page, 372 by the list.
+- RS-038-010: searched, none found: side, front, cab, drawing
+- RS-038-011: Later classes Sv and Su are separate types and not counted here.
+- RS-038-011: Russian Wikipedia class pages could not be fetched (not found), so figures there were not used.
+- RS-038-011: searched, none found: three-quarter, cab, drawing
+- RS-038-011 (pictures): P02 is a close view of a detail; which side of the engine it is on could not be confirmed from the picture.
+- RS-038-012: Record covers the original 1912-1925 type; Eu, Em and Er belong to the 1918-to-today helper.
+- RS-038-012: Wikipedia's 0-10-0 page gives around 11,000 for all E sub-classes; not used as this type's total.
+- RS-038-012: Russian Wikipedia class pages could not be fetched (not found), so figures there were not used.
+- RS-038-012: searched, none found: front, cab, drawing
+- RS-038-013: Museum names Montreal Locomotive Works as a maker; Wikipedia names Canadian Locomotive Company. Both kept in facts.
+- RS-038-013: Museum and Wikipedia figures for length, weight and tractive effort differ: the museum's are for one 1918 engine now on American gauge.
+- RS-038-013: The two Baldwin 2-10-0s of 1895 also lettered Ye-F are a different type, not counted.
+- RS-038-013: The 1943-1947 engines inside the 3,193+ total, the 1947 end date and the 1940s mention also have their own record, RS-038-026 (Ye-a and Ye-m).
+- RS-038-013: searched, none found: side, cab, drawing
+- RS-038-014: dropped. The series letter Ь covers many different tank engine designs, so it is not one class or type. ID not reused.
+- RS-038-017: First year (1924/1925), totals and speed disagree between sources; both kept. Wikipedia's list splits it as 2,270 plus 411.
+- RS-038-017: Survivors: only the engine on the opened museum page is stated; more exist but were not counted.
+- RS-038-017: rzd-expo.ru, gudok.ru, svzd.rzd.ru, company.rzd.ru and privzd.rzd.ru could not be fetched (robots file unreachable); skipped.
+- RS-038-017: searched, none found: front, three-quarter, cab, drawing
+- RS-038-018: Thin record: no opened page gave dimensions or power. Wikipedia says they were rebuilt from 1932 with two cylinders as Mr.
+- RS-038-018: Wikipedia used for figures that no opened museum, maker or journal page gave.
+- RS-038-018: searched, none found: front, three-quarter, cab, drawing
+- RS-038-019: Coupled wheels: Railway Magazine prints 4ft 11ins, Industrial Railway Record prints 4ft 11 7/8in.
+- RS-038-019: Tons on the British-built engine converted as long tons.
+- RS-038-019: Railway Magazine reports the older belief that it was broken up in the late 1930s as contradicted by later research.
+- RS-038-019: No opened page confirms how or when it was finally scrapped.
+- RS-038-019: searched, none found: side, front, three-quarter, cab
+- RS-038-020: Literaturnaya Gazeta rounds the weight to 140 tonnes; Wikipedia's 134.4 kept.
+- RS-038-020: Number sent to China differs: 'several dozen' (Literaturnaya Gazeta) against over 1000 (Wikipedia, China Railways FD).
+- RS-038-020: Wikipedia used for figures that no opened museum, maker or journal page gave.
+- RS-038-020: rzd-expo.ru, gudok.ru, svzd.rzd.ru, company.rzd.ru and privzd.rzd.ru could not be fetched (robots file unreachable); skipped.
+- RS-038-020: searched, none found: front, cab, drawing
+- RS-038-021: The Great Russian Encyclopedia page (bigenc.ru/c/parovoz-eeb09d) credits a streamlined IS of 1937 with 155 and later 170 km/h; the 170 km/h run is credited to 2-3-2K No. 1 by Wikipedia, so it is not used here.
+- RS-038-021: Wikipedia used for figures that no opened museum, maker or journal page gave.
+- RS-038-021: rzd-expo.ru, gudok.ru, svzd.rzd.ru, company.rzd.ru and privzd.rzd.ru could not be fetched (robots file unreachable); skipped.
+- RS-038-021: searched, none found: side, front, cab, drawing
+- RS-038-021 (pictures): No picture of the survivor IS20-578 found.
+- RS-038-022: Wikipedia's list has separate rows: SO 2,523, SO18 489 (1939-1946) and SO19 1,436. A Kharkiv local-history site gives 4,487 in all from six factories; site not cited because it is a personal site, so the total and the designer it names are left as a lead.
+- RS-038-022: No opened citable page gave weight, power or speed.
+- RS-038-022: searched, none found: front, three-quarter, cab, drawing
+- RS-038-023: Well-known claims about track damage were not on any opened page, so known_faults is empty.
+- RS-038-023: Whether 33,730 mm includes the tender is not stated.
+- RS-038-023: Wikipedia used for figures that no opened museum, maker or journal page gave.
+- RS-038-023: searched, none found: side, front, cab, drawing
+- RS-038-024: Wikipedia lists 9Pm (500 built 1955-1957) as a separate row; whether 2,688 includes it is not stated.
+- RS-038-024: searched, none found: side, front, cab, drawing
+- RS-038-025: Single-source record (Wikipedia); no museum or journal page with this class could be opened.
+- RS-038-025: Fuel-use point is an operating matter rather than a design fault.
+- RS-038-025: The separate Voroshilovgrad engine 2-3-2V (one, 1938) is not covered here.
+- RS-038-025: searched, none found: front, three-quarter, cab, drawing
+- RS-038-026: Treated as a separate type from the 1915-1918 Ye engines, which fall in the other helper's period. Wikipedia's infobox dimensions mix both and were left out.
+- RS-038-026: Wikipedia's list page gives 425 Ye-m; that equals 412 plus 13 Ye-mv.
+- RS-038-026: searched, none found: three-quarter, cab, drawing
+- RS-038-027: Speed (80/85 km/h) and total (4,200/4,199) differ; both kept.
+- RS-038-027: rzd-expo.ru, gudok.ru, svzd.rzd.ru, company.rzd.ru and privzd.rzd.ru could not be fetched (robots file unreachable); skipped.
+- RS-038-027: searched, none found: front, cab, drawing
+- RS-038-028: Wheel arrangement and dimensions left empty: no citable opened page gave them.
+- RS-038-028: Country set to Soviet Union: the class was supplied to the USSR and carries a Soviet series name; the quote shows only the Grozny engine.
+- RS-038-028: The guidebook is undated, so its 'now' is older than the check date.
+- RS-038-028: The other_names entry 'Babelsberg 750 mm 0-8-0' is a search aid, not a sourced fact.
+- RS-038-028: searched, none found: front, cab, drawing
+- RS-038-028 (pictures): P02 is a close view of a detail; which side of the engine it is on could not be confirmed from the picture.
+- RS-038-029: Prototype date differs: December 1949 (Literaturnaya Gazeta) or March 1950 (Wikipedia).
+- RS-038-029: The article calls Oshats a decorated driver (машинист-орденоносец) who ran a test train on the October Railway.
+- RS-038-029: Wikipedia's infobox lists 26 preserved; not used as a present-day count.
+- RS-038-029: Wikipedia used for figures that no opened museum, maker or journal page gave.
+- RS-038-029: rzd-expo.ru, gudok.ru, svzd.rzd.ru, company.rzd.ru and privzd.rzd.ru could not be fetched (robots file unreachable); skipped.
+- RS-038-029: searched, none found: side, front, cab, drawing
+- RS-038-029 (pictures): A picture of P36-0147 with only a public-domain mark on Flickr was left out.
+- RS-038-030: Single-source record (Wikipedia); no museum or journal page on the LV could be opened.
+- RS-038-030: Prototype was numbered OR18-01.
+- RS-038-030: searched, none found: side, front, cab, drawing
+- RS-038-031: First year and total left empty: the magazine says only 'late 1940s and 1950s'.
+- RS-038-031: Length and weight are the magazine's rounded figures; presumably engine only, but the source does not say.
+- RS-038-031: Similar Finnish, Hungarian and Czechoslovak-built engines of the same family are not covered.
+- RS-038-031: searched, none found: side, front, cab, drawing
+- RS-038-032: dropped. No class with enough opened, citable sources. P38, P34, Ta, Tb, 2-3-2V, SO19 and teploparovoz TP1 had only one-line Wikipedia list entries or fan sites.
