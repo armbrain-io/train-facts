@@ -1,0 +1,5 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-187-001,Ireland,Great Northern Railway Company (Ireland),1924,,merchandise,"802,228",tons,,,"733,300",£ (as printed),"The Great Northern Railway carried 802,228 tons of merchandise in 1924 and earned £733,300 from it. Livestock is counted apart."
+SHIP-187-002,Ireland,Great Northern Railway Company (Ireland),1924,,livestock,"728,826",,,,"144,370",£ (as printed),"The Great Northern Railway's livestock figure for 1924 is 728,826, earning £144,370. The page prints no unit for livestock, so the unit is left empty."
+SHIP-187-003,Ireland,Great Northern Railway Company (Ireland),1932,,merchandise,"581,589",tons,,,"401,765",£ (as printed),"The Great Northern Railway carried 581,589 tons of merchandise in 1932 and earned £401,765 from it. Livestock is counted apart."
+SHIP-187-004,Ireland,Great Northern Railway Company (Ireland),1932,,livestock,"440,695",,,,"78,001",£ (as printed),"The Great Northern Railway's livestock figure for 1932 is 440,695, earning £78,001. The page prints no unit for livestock, so the unit is left empty."
