@@ -12,7 +12,7 @@
 ## Choices
 - Djibouti: the railway is shared with Ethiopia and the table is headed Ethiopia. The rows say so. They carry Djibouti because the report says import and export tons travel all the way to or from its port.
 - Djibouti: the 1983-84 export and local tons were left out because the digits could not be read for certain. The 1981-82 row is printed 1931-82, clearly a slip.
-- Liberia: tons shipped by the company, not a railway count. The company's sales and profit were left out because they are mine money, not railway money. The report does not say on these pages whether tons are long or metric.
+- Liberia: tons shipped by the company, not a railway count. The company's sales and profit were left out because they are mine money, not railway money. The table says only tons; the report's measures page defines the long ton.
 - Nepal: years are the Nepali calendar (B.S.) as printed and were not converted. The page says rupees only.
 - Laos: the fares were announced two days before trains started. The page does not call the freight price published or average, so rate_kind is empty.
 - Guinea: the fees are for small government tracks in three towns where users ran their own wagons, not for the Conakry-Niger main line.
@@ -33,3 +33,10 @@
 
 ## Gaps
 - No rows for Suriname or Reunion. No pay by job for any of these countries.
+
+## Check
+- All 74 records were compared with their sources; every number matched. None removed. Changes are in batch-142-check.csv.
+- Djibouti: the country stays because the report calls the line the jointly-owned Ethio-Djibouti railway (page 5). The report's port paragraph gives far fewer export tons at Djibouti than the rail table; the export rows say so.
+
+## After the check
+- 74 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
