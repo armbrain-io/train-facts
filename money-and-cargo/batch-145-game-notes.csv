@@ -1,0 +1,7 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Mexico,1870s,,,,"Use the 1877 Mexico City wholesale prices as a starting market: maize is cheap by weight, coffee is worth far more.",COST-145-009 COST-145-007 COST-145-008 COST-145-010,medium
+Mexico,1890s,,,"Beans cost 10.59 pesos per 80 kg in 1892, against 3.16 in 1877.",A dear-beans year: a load of beans is suddenly worth more in the city.,COST-145-012 COST-145-008,medium
+Mexico,1910s,,,,A government takes over the railways and still takes in more than it spends.,ACCT-145-019,low
+Mexico,1920s,,,,A big national railway that earns over 110 million pesos a year but keeps only a small part of it after costs.,ACCT-145-001 ACCT-145-002 ACCT-145-003,high
+Mexico,1930s,Grain paid more than ore for the same 500 kilometers: maize 12.36 pesos against 8.28 for ore of the same value.,,National Railways income fell from 107.5 million pesos in 1930 to 73.5 million in 1932.,"Let the player pick who gets cheap freight, mines or farmers.",RATE-145-001 RATE-145-002 ACCT-145-005 ACCT-145-007,medium
+Mexico,1940s,Costs rose with income: from 147.0 million pesos in 1940 to 238.8 million in 1943.,,Peaberry coffee went from 1.7 pesos a kg in 1944 to 8.7 in 1950.,A boom where income climbs every year but profit does not.,ACCT-145-015 ACCT-145-016 ACCT-145-017 ACCT-145-018 COST-145-031 COST-145-032,high
