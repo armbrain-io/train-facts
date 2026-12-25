@@ -23,3 +23,6 @@
 
 ## Gaps
 - No railway pay, fares, freight rates or fuel prices here. The other ten months of prices were not read. See leads-177.csv.
+
+## After the check
+- 79 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
