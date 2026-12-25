@@ -28,3 +28,12 @@
 
 ## Gaps
 - No railway staff pay, no fares or freight rates dated 1915-1920, no everyday prices after 1914, and no accounts for 1914-15 to 1916-17.
+
+## Independent check
+- All 82 records were compared with their page images. None was removed.
+- The 1931 freight table's government tonnage for 1909 to 1913 matches the yearbook's years ended March 1910 to 1914 within 1 thousand tons, and its private tonnage for 1912 and 1913 matches too. That supports reading its years as the year the fiscal year began, but the study does not print this.
+- The 1931 freight rows add up to the printed totals within 1 thousand.
+- The Yokohama raw silk row does not add up on the page: the steamer part looks misprinted. The summary says so.
+
+## After the check
+- 82 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
