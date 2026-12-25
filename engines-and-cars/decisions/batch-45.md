@@ -1,0 +1,116 @@
+
+## Checking (2026-12-25 00:02 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-45-check.csv. No record was removed.
+- EF81 (115 or 110 km/h) and EF200 (120 or 110 km/h): sources disagree, both kept. EF66: 56 were built by 1975 and 89 in all.
+- RS-045-016 (ED46) has no usable picture.
+
+## Calls and gaps by record
+
+- RS-045-001: Wikipedia used only for facts no better opened page gave.
+- RS-045-001: Source text is an OCR scan; quotes keep its misprints and odd spaces.
+- RS-045-001: The 210 kW rating is per motor, not for the whole locomotive.
+- RS-045-001: The 46.00 t figure is from the passage on one engine's later conversion; a footnote on the same page gives another design weight, 39.5 t.
+- RS-045-001 (pictures): P02 is a 1921 print with no named author; rights not shown, so not for use.
+- RS-045-002: Tonnage is the class name the owners used, not a weighed figure, so it is marked nominal.
+- RS-045-002: The searched pages gave no dimensions, voltage or power.
+- RS-045-002 (pictures): Also seen among four engines under a roof at the Mikawa pit (Commons, 2017); too far off to list.
+- RS-045-003: Tonnage is the class name the owners used, not a weighed figure, so it is marked nominal.
+- RS-045-003: The searched pages gave no dimensions, voltage or power.
+- RS-045-003: Siemens and Mitsubishi engines are kept as one record: a trade article (trafficnews.jp/post/649833) says the Mitsubishi engine was modelled on the Siemens one.
+- RS-045-003: The tourism page names the 1915 maker as Mitsubishi Heavy Industries; the prefecture's Mitsubishi Goshi Kaisha is used.
+- RS-045-003: last_built and number_built left blank: no opened page gives them for the type.
+- RS-045-003 (pictures): No. 5 of this class was seen only from far off in a Mikawa pit picture; not listed.
+- RS-045-004: Wikipedia used only for facts no better opened page gave.
+- RS-045-004: The tetsudo-ch page prints an impossible width (22,950 mm); not used.
+- RS-045-004: No. 10 worked for Tobu Railway from 1944 and was withdrawn in 1968 (trafficnews), so the class dates cover the government railway only.
+- RS-045-004 (pictures): P02 has no named author or source; the public-domain claim is not shown, so not for use.
+- RS-045-005: Source text is an OCR scan; quotes keep its misprints and odd spaces.
+- RS-045-005: No opened page gave size, weight or power, so they are blank.
+- RS-045-005: Status is from a 2022 article; later changes not found.
+- RS-045-006: Wikipedia used only for facts no better opened page gave.
+- RS-045-006: Source text is an OCR scan; quotes keep its misprints and odd spaces.
+- RS-045-006: Sources disagree on the build year (1922 or 1923); both kept.
+- RS-045-006: Wheel arrangement left blank: the source says two axles but gives no code.
+- RS-045-007: Wikipedia used only for facts no better opened page gave.
+- RS-045-007: Source text is an OCR scan; quotes keep its misprints and odd spaces.
+- RS-045-007: No top speed: Wikipedia only infers a limit from the class number.
+- RS-045-008: Wikipedia used only for facts no better opened page gave.
+- RS-045-008: Wikipedia's infobox counts 2 preserved but does not say where the second is in the text read; only No. 1 is listed.
+- RS-045-008: Nos. 8 and 9 were regeared for speed and later became EF54, then EF14 (toretabi).
+- RS-045-009: Wikipedia used only for facts no better opened page gave.
+- RS-045-009: Working weight differs: 78.8 t (press article on the cultural property listing) or 76.80 t (Wikipedia); both kept.
+- RS-045-009: JR East's Ome Railway Park front page now names only an ED60, so where No. 1 is shown today should be checked.
+- RS-045-010: Wikipedia used only for facts no better opened page gave.
+- RS-045-010: Build years differ by source (1933 to 1947, or 1934 to 1948); both kept.
+- RS-045-010: A second engine is at a Karuizawa school, but sources disagree on which (Tobu or Seibu elementary), so it is left out of survivors_today.
+- RS-045-010: A 14,000 kg rack figure on Wikipedia has no readable label, so it is not used.
+- RS-045-011: Wikipedia used only for facts no better opened page gave.
+- RS-045-011: The trade article credits Hitachi for No. 1; Wikipedia lists three makers for the class.
+- RS-045-012: Tonnage is the class name the owners used, not a weighed figure, so it is marked nominal.
+- RS-045-012: The searched pages gave no dimensions, voltage or power.
+- RS-045-012: 1936 is the build year of No. 17; no opened page says whether it was the first of the class.
+- RS-045-012: A trade article (trafficnews.jp/post/649833) says it was the pattern for the Toshiba wartime type.
+- RS-045-013: Wikipedia used only for facts no better opened page gave.
+- RS-045-013: Source text is an OCR scan; quotes keep its misprints and odd spaces.
+- RS-045-013: The 1953 Hitachi table describes the rebuilt streamlined version; the 1946 engines looked different.
+- RS-045-013: Other EF58s survive but were not counted, so only No. 61 is named.
+- RS-045-013: The current type is taken from the class; the quote gives the voltage only.
+- RS-045-014: Wikipedia used only for facts no better opened page gave.
+- RS-045-014: Hitachi's 1958 journal calls the EH10 the most powerful of the types it had built; not used as a class-wide claim.
+- RS-045-015: Source text is an OCR scan; quotes keep its misprints and odd spaces.
+- RS-045-015: Overall length 14.4 m, 16,000 kg and 95 km/h were removed: their labels cannot be read in the scanned table.
+- RS-045-015: 32 is the count in the 1961 paper; 55 is the class total.
+- RS-045-015: Production engines were heavier than the trial engines; only the trial figure is used.
+- RS-045-016: Source text is an OCR scan; quotes keep its misprints and odd spaces.
+- RS-045-016: The scan misprints the build year, so Wikipedia's 1959 is used.
+- RS-045-016: Renamed Class ED92 in 1961 (Wikipedia).
+- RS-045-016: searched, none found: any view
+- RS-045-016 (pictures): Title and category searches on Commons for ED46 and ED92 gave nothing usable.
+- RS-045-017: Track gauge left blank: not stated on opened pages.
+- RS-045-017: Survivors: the source text says all but No. 3 were withdrawn; other displayed units were not confirmed.
+- RS-045-017: Hitachi journal scan has garbled characters.
+- RS-045-017: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-018: Retirement left blank: the source sentence found covers only one sub-fleet.
+- RS-045-018: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-018: Checker: the page counts three static survivors but notes EF62 3 was dismantled in September 2019.
+- RS-045-018 (pictures): EF62 1 wears brown and an event sign; EF62 54 wears blue and cream.
+- RS-045-019: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-020: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-020: Checker: "As of 2025, all of them are withdrawn" directly follows the first 12 locomotives' move to the Chuo line; retirement left blank.
+- RS-045-021: JR West calls 308 "the most of any electric locomotive in Japan" (quoted).
+- RS-045-021: Wikipedia in-service counts conflict by date and were not used.
+- RS-045-021: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-022: Totals differ: 56 is the JNR-era count, 89 the infobox total; end date of the later units was not on the text read.
+- RS-045-022: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-022: Checker: 56 (to 1975) and 89 (whole class) fit together: EF66-100 Nos. 101-133 were built 1989 to 1991.
+- RS-045-023: Top speed differs: 115 km/h (Hitachi 1969) and 110 km/h (Wikipedia).
+- RS-045-023: Hitachi scan text has garbled characters.
+- RS-045-023: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-023: Checker: page subclass counts (152 + 4 + 5 + 3 new engines) do not add up to the listed 161; the 115 km/h sentence says the basic performance equals the EF65.
+- RS-045-023 (pictures): A Commons picture of EF81 103 in service is tagged "Copyrighted free use", not a listed licence, so it was not used.
+- RS-045-024: Tractive effort left blank: 1964 table labels unreadable in the scan text.
+- RS-045-024: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-025: Mitsubishi scan text prints rated tractive effort as 1260.7kN, probably a misread 260.7 (26,600 kgf); not used.
+- RS-045-025: what_it_pulled left blank: only hauling targets were found.
+- RS-045-025: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-025: Checker: the 1,500 V figure is in the Mitsubishi 1991 table, where the scan prints "1,50OV/交流 20kV 50,60HZ".
+- RS-045-026: Top speed differs: 120 km/h (Hitachi 1991) and 110 km/h (Wikipedia).
+- RS-045-026: Survivors blank: the prototype is reported at Hitachi Mito works, but no literal count quote was obtained.
+- RS-045-026: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-027: last_built blank: the source gives 1996-present.
+- RS-045-027: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-028: EF510-300 units were built from 2021; their number was not found, so 40 is not the present total. last_built blank.
+- RS-045-028: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-029: last_built blank: infobox shows an open range.
+- RS-045-029: EH800 replaced it only on the Seikan Tunnel route.
+- RS-045-029: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-030: last_built blank: not stated.
+- RS-045-030: Number is an in-service count, not a stated production total.
+- RS-045-030: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-031: The infobox gives a 2012 build date; the prototype delivery date is used.
+- RS-045-031: Number is an in-service count as of 2017.
+- RS-045-031: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.
+- RS-045-032: what_it_pulled left blank: not stated on the opened pages.
+- RS-045-032: Replacement of DeKi 400 and DeKi 600 is on the same page: "replaced the fleet of Meitetsu's two DeKi 400 and four DeKi 600 locomotives during fiscal 2015".
+- RS-045-032: Wikipedia "power" and "maximum speed" figures are infobox values; the page does not give the rating basis.

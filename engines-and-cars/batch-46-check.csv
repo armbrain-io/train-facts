@@ -1,0 +1,132 @@
+id,field,old value,new value,reason
+RS-046-001,survivors_today:exact_quote,最高速度210km/h,21-86 (1971年 製造),quote did not support the value
+RS-046-001,survivors_today:english_translation,Top speed 210 km/h,21-86 (built 1971),quote did not support the value
+RS-046-001,survivors_today:exact_quote,プロムナード,東海道新幹線開業時の車両。世界初200km/hでの営業運転を実現した。,quote did not support the value
+RS-046-001,survivors_today:english_translation,Promenade (the display area listed for this car),A car from the opening of the Tokaido Shinkansen; it achieved the world's first commercial running at 200 km/h.,quote did not support the value
+RS-046-001,top_speed,,"page says maximum speed: 220 km/h, 1986-2008",added from opened page
+RS-046-001,top_speed,service: 210 km/h (JR Central museum); planned maximum operating speed before opening: 200 km/h,"service: 210 km/h (JR Central museum); planned maximum operating speed before opening: 200 km/h; 220 km/h from 1986 (Wikipedia, page says maximum speed)",later speed limit was missing
+RS-046-001,summary,"The 0 series ran the Tokaido Shinkansen from its 1964 opening, with end cars 25,150 mm long and a service top speed given as 210 km/h. Wikipedia counts 3,216 cars built from 1963 to 1986, and the last sets retired on 30 November 2008.","The 0 series ran on the Tokaido Shinkansen from its opening, with 25,150 mm end cars; the JR Central museum gives a service top speed of 210 km/h, a 1964 article a planned 200 km/h, and Wikipedia 220 km/h from 1986. Wikipedia counts 3,216 cars built from 1963 to 1986, and the last sets retired on 30 November 2008.",sources disagree on speed
+RS-046-002,name:exact_quote,戦後初の長距離電車として登場、「湘南色」と呼ばれる塗色が特長。,モハ80形,quote did not support the value
+RS-046-002,name:english_translation,"Appeared as the first long-distance electric train after the war; known for its paint scheme, called ""Shonan colors"".",MoHa 80 type,quote did not support the value
+RS-046-004,power:value,120 kW motor (type MT54),"120 kW per motor (type MT54, 181 series)",source ties the motor to the 181 series
+RS-046-004,power,120 kW motor (type MT54),"120 kW per motor (type MT54, 181 series)",source ties the motor to the 181 series
+RS-046-004,summary,"The 151 series began running Kodama limited expresses on the Tokaido Main Line in 1958, and the 181 series was developed from it with stronger motors for steep lines. End car KuHa 26001, finished by Kawasaki on 17 September 1958, led the first up Kodama and is kept at the Kawasaki Hyogo works.","The 151 series began running Kodama limited expresses on the Tokaido Main Line in 1958, and the 181 series was developed from it with stronger motors for steep lines. End car KuHa 26001, finished by Kawasaki on 17 September 1958, is kept at the Kawasaki Hyogo works.",first up Kodama claim had no fact entry
+RS-046-005,survivors_today:value,KiHa 81-3 at Kyoto Railway Museum (checked 2026-12-25),KiHa 81-3 at Kyoto Railway Museum (checked 2026-10-20),page is a stored copy of 2026-10-20
+RS-046-005,survivors_today,"KiHa 81-3 at Kyoto Railway Museum (checked 2026-12-25); KiHa 82-73 (built 1965) at SCMaglev and Railway Park, Nagoya","KiHa 81-3 at Kyoto Railway Museum (checked 2026-10-20); KiHa 82-73 (built 1965) at SCMaglev and Railway Park, Nagoya",page is a stored copy of 2026-10-20
+RS-046-008,survivors_today:value,"car 122-5003 (Hitachi, 1989) at Kyoto Railway Museum (checked 2026-12-25)","car 122-5003 (Hitachi, 1989) at Kyoto Railway Museum (checked 2026-10-20)",page is a stored copy of 2026-10-20
+RS-046-008,survivors_today,"car 122-5003 (Hitachi, 1989) at Kyoto Railway Museum (checked 2026-12-25); cars 123-1 and 168-9001 (double-deck dining car) at SCMaglev and Railway Park, Nagoya","car 122-5003 (Hitachi, 1989) at Kyoto Railway Museum (checked 2026-10-20); cars 123-1 and 168-9001 (double-deck dining car) at SCMaglev and Railway Park, Nagoya",page is a stored copy of 2026-10-20
+RS-046-008,top_speed:exact_quote,"運転速度は,時速230kmである",時速230km,quote not literal
+RS-046-008,top_speed:english_translation,the operating speed is 230 km/h,230 km per hour,quote not literal
+RS-046-008,summary,"The 100 series entered revenue service on 1 October 1985 as a 16-car train with 12 motor cars and 4 trailers, two of them double-deck. Wikipedia counts 1,056 cars, and the last runs were on 16 March 2012.","The 100 series was a Shinkansen train that followed the 0 series, with 1,056 cars built from 1984 to 1992 by Wikipedia's count and last runs on 16 March 2012. A 1986 Hitachi article gives an operating speed of 230 km/h, while Wikipedia gives 220 km/h, and 230 km/h only for the former V sets.",service date and formation had no fact entry; speed disagreement not mentioned
+RS-046-009,kind:exact_quote,200系新幹線電車は，新幹線として初めて本格的な寒冷降雪地域を走行するため,200系新幹線電車,quote punctuation differs
+RS-046-009,top_speed,,H sets: 245 km/h (page fact box; its text says 240 km/h),added from opened page
+RS-046-009,top_speed,E and G sets: 210 km/h; F and K sets: 240 km/h; sets F90-93: 275 km/h,E and G sets: 210 km/h; F and K sets: 240 km/h; H sets: 245 km/h (fact box; text says 240 km/h); sets F90-93: 275 km/h,H sets were missing
+RS-046-009,fuel_or_current,,set F80: 25 kV 60 Hz AC,added from opened page
+RS-046-009,fuel_or_current,25 kV 50 Hz AC overhead,25 kV 50 Hz AC overhead; set F80: 25 kV 60 Hz AC,set F80 differs
+RS-046-009,kind:english_translation,because the 200 series Shinkansen electric train is the first Shinkansen to run in a true cold and snowy region,200 series Shinkansen electric train,translation matched to the shorter quote
+RS-046-010,name:source_link,https://www.hitachihyoron.com/jp/pdf/1973/11/1973_11_09.pdf,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,quote not literal in the damaged scan; re-sourced
+RS-046-010,name:source_type,maker journal,operator,quote not literal in the damaged scan; re-sourced
+RS-046-010,name:exact_quote,今回の381系電車は、振子装置により、地上設備を変えることなく車両の高速化を実現させたものである,クハ３８１形式 特急電車,quote not literal in the damaged scan; re-sourced
+RS-046-010,name:english_translation,The present 381 series electric train achieves higher speed by means of its pendulum device without changing the trackside equipment.,KuHa 381 type limited express electric train,quote not literal in the damaged scan; re-sourced
+RS-046-010,kind:source_link,https://www.hitachihyoron.com/jp/pdf/1973/11/1973_11_09.pdf,https://jr-central.co.jp/news/release/_pdf/000005597.pdf,quote not literal in the damaged scan; re-sourced
+RS-046-010,kind:source_type,maker journal,operator,quote not literal in the damaged scan; re-sourced
+RS-046-010,kind:exact_quote,今回の381系電車は、振子装置により、地上設備を変えることなく車両の高速化を実現させたものである,クハ３８１形式 特急電車,quote not literal in the damaged scan; re-sourced
+RS-046-010,kind:english_translation,The present 381 series electric train achieves higher speed by means of its pendulum device without changing the trackside equipment.,KuHa 381 type limited express electric train,quote not literal in the damaged scan; re-sourced
+RS-046-010,weight,"motor car MoHa 381: 36.1 t, unladen",,damaged scan; figures cannot be matched to car types
+RS-046-010,weight,"end car KuHa 381: 34.0 t, unladen",,damaged scan; figures cannot be matched to car types
+RS-046-010,weight,"end car KuHa 381: 34.0 t, unladen; motor car MoHa 381: 36.1 t, unladen",,damaged scan; figures cannot be matched to car types
+RS-046-010,survivors_today:exact_quote,振子式,クハ381-1,quote did not support the value
+RS-046-010,survivors_today:english_translation,pendulum type,KuHa 381-1,quote did not support the value
+RS-046-011,railroad:exact_quote,東急5000系電車,東急電鉄で使用された後、長野電鉄で再利用され,quote did not support the value
+RS-046-011,railroad:english_translation,Tokyu 5000 series electric train,after use on Tokyu it was reused on Nagano Electric Railway,quote did not support the value
+RS-046-012,kind:exact_quote,1999(平成11)年こどもの国線で現役を終える,計134両が製造された7000系の原型最終稼働車である,quote did not support the value
+RS-046-012,kind:english_translation,ended service on the Kodomonokuni Line in 1999,"the last original-form car in service of the 7000 series, of which 134 cars were built in all",quote did not support the value
+RS-046-012,survivors_today,,"the preserved car is at the maker's address in Kanazawa-ku, Yokohama; not normally open to the public",added from opened page
+RS-046-012,survivors_today,"car 7052 (built 1965) at the J-TREC site, Yokohama (checked 2026-12-25)","car 7052 (built 1965) at the J-TREC site, Yokohama (checked 2026-12-25; not normally open to the public)",access note on the page
+RS-046-013,survivors_today:source_link,https://www.jsme.or.jp/kikaiisan/heritage_118_jp.html,https://www.odakyu.jp/romancecarmuseum/floor/romancecar-gallery/,quote did not support the value
+RS-046-013,survivors_today:source_type,engineering society,museum,quote did not support the value
+RS-046-013,survivors_today:exact_quote,ロマンスカーミュージアムに保存展示されている,先頭車2両と中間車1両が展示されています,quote did not support the value
+RS-046-013,survivors_today:english_translation,preserved and displayed at the Romancecar Museum,two end cars and one middle car are on display,quote did not support the value
+RS-046-013,survivors_today,,at the Romancecar Museum,added from opened page
+RS-046-014,survivors_today:value,"on show at the Romancecar Museum, Ebina (checked 2026-12-25)","two end cars and one middle car on show at the Romancecar Museum, Ebina (checked 2026-12-25)",quote did not support the value
+RS-046-014,survivors_today:exact_quote,小田急線で初めて展望席と2階の運転席を導入した車両です。,先頭車2両と中間車1両が展示されています,quote did not support the value
+RS-046-014,survivors_today:english_translation,The first train on the Odakyu Line with an observation lounge and an upstairs cab.,two end cars and one middle car are on display,quote did not support the value
+RS-046-014,survivors_today,"on show at the Romancecar Museum, Ebina (checked 2026-12-25)","two end cars and one middle car on show at the Romancecar Museum, Ebina (checked 2026-12-25)",page gives the car count
+RS-046-014,summary,"The Odakyu 3100 series NSE entered service in 1963 with passenger seats right at the front and the driver's cab upstairs. Seven eleven-car sets were built, and it retired in 1999.","The Odakyu 3100 series NSE was a limited express train with passenger viewing seats at the front and the driver's cab upstairs. Wikipedia counts seven eleven-car sets built from 1962 to 1967, and regular Romancecar service ended on 16 July 1999.",1963 service date had no fact entry
+RS-046-015,summary,The Kintetsu 10000 series Vista Car began running between Uehommachi and Ujiyamada in 1958. Kintetsu calls its double-deck layout a world first for an electric train and lists air-spring bogies and rotating seats among its features.,"The Kintetsu 10000 series Vista Car began running between Uehommachi and Ujiyamada in 1958. Kintetsu calls its double-deck layout a world first for an electric train, and Kinki Sharyo lists the delivery in the same year.",air springs and rotating seats had no fact entry
+RS-046-016,retired:value,regular service ended 26 December 2008; last commercial run 30 August 2009,regular service ended 26 December 2008,quote did not support the value
+RS-046-016,retired:year,2009,2008,quote did not support the value
+RS-046-016,retired:exact_quote,最終営業運行,7000系パノラマカー　定期運行終了,quote did not support the value
+RS-046-016,retired:english_translation,last commercial run,7000 series Panorama Car: end of regular service,quote did not support the value
+RS-046-016,retired,,last commercial run 30 August 2009,added from opened page
+RS-046-016,retired,,Wikipedia: in service until 26 December 2009,added from opened page
+RS-046-016,retired,regular service ended 26 December 2008; last commercial run 30 August 2009,regular service ended 26 December 2008; last commercial run 30 August 2009 (Meitetsu); Wikipedia says 26 December 2009,disagreement kept
+RS-046-016,summary,"The Meitetsu 7000 series Panorama Car appeared in 1961 with observation seats at the very front, air springs and double glazing. The railway counts 116 cars built, and the last commercial run was on 30 August 2009.","The Meitetsu 7000 series Panorama Car appeared in 1961 with observation seats at the very front, air springs and double glazing. The railway counts 116 cars built and dates the last commercial run to 30 August 2009, while Wikipedia gives 26 December 2009.",sources disagree
+RS-046-016,survivors_today,,cars 7001 and 7002 at Maigi inspection center,added from opened page
+RS-046-016,survivors_today,,"cars 7027, 7092 and 7028 at Chukyo Racecourse",added from opened page
+RS-046-016,survivors_today,5 cars preserved (page checked 2026-09-04),"5 cars preserved: 7027, 7028 and 7092 at Chukyo Racecourse, 7001 and 7002 at Maigi inspection center (page checked 2026-09-04)",locations are on the page
+RS-046-016,tags,,preserved,cars and locations given on the page
+RS-046-018,first_built fact value,1996 (car 521-1 new 28 January 1996),"1996 (January, pre-production set W1)",operator timeline names the first set
+RS-046-018,first_built fact source_link,https://www.westjr.co.jp/railway-cultural-property/pages/00015.html,https://www.jr-odekake.net/navi/the_last_run/project-500k/,operator timeline names the first set
+RS-046-018,first_built fact source_type,operator heritage page,operator,operator timeline names the first set
+RS-046-018,first_built fact exact_quote,1997(平成9)年3月22日(新製日:1996年1月28日),1996年 1月 500系量産先行車W1編成新造,operator timeline names the first set
+RS-046-018,first_built fact english_translation,22 March 1997 (date built: 28 January 1996),January 1996: 500 series pre-production set W1 newly built,operator timeline names the first set
+RS-046-018,first_built,1996 (car 521-1 new 28 January 1996),"1996 (January, pre-production set W1)",operator timeline
+RS-046-018,last_built fact added,,"1998 (October, set W9)",sourced from opened page
+RS-046-018,last_built,,"1998 (October, set W9)",operator timeline
+RS-046-019,first_built fact value,by March 1991 (pre-production set complete),"1990 (March, pre-production set appeared)",more exact date on a page already cited; the 1991 article only says it was complete
+RS-046-019,first_built fact year,1991,1990,more exact date on a page already cited; the 1991 article only says it was complete
+RS-046-019,first_built fact source_link,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_02.pdf,https://toretabi.jp/train/vol57/01.html,more exact date on a page already cited; the 1991 article only says it was complete
+RS-046-019,first_built fact source_type,maker journal,JR group travel magazine,more exact date on a page already cited; the 1991 article only says it was complete
+RS-046-019,first_built fact exact_quote,量産先行試作車1編成が完成した,まずは平成2年3月に300系の先行試作車が登場しました,more exact date on a page already cited; the 1991 article only says it was complete
+RS-046-019,first_built fact english_translation,One pre-production prototype set has been completed,"first, in March 1990, the 300 series prototype appeared",more exact date on a page already cited; the 1991 article only says it was complete
+RS-046-019,first_built,by March 1991 (pre-production set complete),"1990 (March, pre-production set appeared)",dated source
+RS-046-019,railroad fact value,Tokaido and San'yo Shinkansen,JR Central and JR West,"railroad field held a line name, not the railways"
+RS-046-019,railroad fact exact_quote,平成24年3月改正で東海道・山陽新幹線から全車両が引退する,JR東海のJ編成61本、JR西日本のF編成9本の計70本が製造され,"railroad field held a line name, not the railways"
+RS-046-019,railroad fact english_translation,All cars retire from the Tokaido and San'yo Shinkansen at the March 2012 timetable change,"61 J sets of JR Central and 9 F sets of JR West, 70 in all, were built","railroad field held a line name, not the railways"
+RS-046-019,railroad,Tokaido and San'yo Shinkansen,JR Central and JR West,page names the two railways
+RS-046-021,first_built fact added,,2010 (pre-production set shown to the press on 9 July 2010),sourced from opened page
+RS-046-021,first_built,,2010 (pre-production set shown to the press on 9 July 2010),sourced
+RS-046-022,maker fact value,"E7: Kawasaki Heavy Industries, Hitachi, Japan Transport Engineering Company (J-TREC)","E7: Kawasaki Heavy Industries, Hitachi, Japan Transport Engineering Company (J-TREC); W7: Kawasaki Heavy Industries, Hitachi, Kinki Sharyo",quote was cut before Kinki Sharyo (W7 only)
+RS-046-022,maker fact exact_quote,가와사키(川崎) 중공업·히타치(日立) 제작소·종합차량제작소(E7계신칸센 고속열차만 제작),가와사키(川崎) 중공업·히타치(日立) 제작소·종합차량제작소(E7계신칸센 고속열차만 제작)·킨키(近畿) 차량(W7계신칸센 고속열차만 제작)이 담당하였다,quote was cut before Kinki Sharyo (W7 only)
+RS-046-022,maker fact english_translation,"Kawasaki Heavy Industries, Hitachi, Japan Transport Engineering Company (E7 only)","Kawasaki Heavy Industries, Hitachi, J-TREC (E7 only) and Kinki Sharyo (W7 only) were in charge of building",quote was cut before Kinki Sharyo (W7 only)
+RS-046-022,maker,"E7: Kawasaki Heavy Industries, Hitachi, Japan Transport Engineering Company (J-TREC)","E7: Kawasaki Heavy Industries, Hitachi, Japan Transport Engineering Company (J-TREC); W7: Kawasaki Heavy Industries, Hitachi, Kinki Sharyo",full maker list
+RS-046-022,first_built fact value,2013 (first E7 set shipped from Kawasaki's Hyogo works in October 2013),2013 (E7 set shipped from Kawasaki's Hyogo works in October 2013),source does not clearly say it was the first set
+RS-046-022,first_built,2013 (first E7 set shipped from Kawasaki's Hyogo works in October 2013),2013 (E7 set shipped from Kawasaki's Hyogo works in October 2013),"removed ""first"""
+RS-046-022,summary,"The E7 and W7 are 12-car trains of JR East and JR West for the Hokuriku Shinkansen, running at 260 km/h and seating 934. The first E7 set left Kawasaki's works in October 2013, and there were 264 E7 and 134 W7 cars by April 2019.","The E7 and W7 are 12-car trains of JR East and JR West for the Hokuriku Shinkansen, running at 260 km/h and seating 934. An E7 set left Kawasaki's works in October 2013, and there were 264 E7 and 134 W7 cars by April 2019.",kept in step with facts
+RS-046-023,summary,"The EV-E301 series is JR East's two-car battery train, running from 1,500 V DC overhead wire or its own lithium-ion batteries at up to 100 km/h. The pre-production set reached the Karasuyama Line in January 2014 and entered service on 15 March 2014.","The EV-E301 series is JR East's two-car battery train, running from 1,500 V DC overhead wire or its own lithium-ion batteries at up to 100 km/h, and it entered service on the Karasuyama Line on 15 March 2014. Sources differ on capacity: JR East's journal gives 133 persons per car with 48 seated, while Railway Gazette gives 99 seated and 265 standing for the unit.",source disagreement must be stated
+RS-046-024,first_built fact exact_quote,新潟市の工場で製造される山手線の新型車両E235系,2015年3月30日（月）、総合車両製作所は山手線の次世代車両E235系について、製造風景の写真を公開しました。,quote now carries the year
+RS-046-024,first_built fact english_translation,"the Yamanote Line's new E235 series, built at the factory in Niigata city","On 30 March 2015 J-TREC released photos of the E235 series, the next Yamanote Line train, being built.",quote now carries the year
+RS-046-025,first_built fact added,,"2015 (pre-production set, reported complete August 2015)",sourced from opened page
+RS-046-025,first_built,,"2015 (pre-production set, reported complete August 2015)",sourced
+RS-046-025,capacity fact value,"686 seats in a 12-car formation (656 standard, 30 Green)","686 passengers in a 12-car formation (656 standard, 30 Green)","page says passengers, not seats"
+RS-046-025,capacity,"686 seats in a 12-car formation (656 standard, 30 Green)","686 passengers in a 12-car formation (656 standard, 30 Green)",page says passengers
+RS-046-027,first_built fact value,2017 (completion planned for November 2017),"2017 (first completed set, no. 70051, shown to the press on 5 December 2017)",planned date replaced by reported completion
+RS-046-027,first_built fact source_link,https://newswitch.jp/p/6543,https://response.jp/article/2017/12/06/303406.html,planned date replaced by reported completion
+RS-046-027,first_built fact source_type,industry newspaper,news site,planned date replaced by reported completion
+RS-046-027,first_built fact exact_quote,１７年１１月,今回完成したのは、70000形の第70051編成。12月5日、大野総合車両所（神奈川県相模原市）で1・2号車の車内外が報道陣に公開された。,planned date replaced by reported completion
+RS-046-027,first_built fact english_translation,November (20)17,The set now completed is no. 70051 of the 70000 type. On 5 December cars 1 and 2 were shown to the press at the Ono depot.,planned date replaced by reported completion
+RS-046-027,first_built,2017 (completion planned for November 2017),"2017 (first completed set, no. 70051, shown to the press on 5 December 2017)",reported completion
+RS-046-027,number_built fact value,14 cars (2 sets of 7),"14 cars (2 sets of 7), as planned in December 2017",second set not yet reported complete
+RS-046-027,number_built,14 cars (2 sets of 7),"14 cars (2 sets of 7), as planned in December 2017",planned total
+RS-046-029,country fact exact_quote,大阪難波駅～近鉄名古屋駅間,近鉄（近畿日本鉄道）は、新型名阪特急「ひのとり」（80000系）を2020年3月14日から運行すると発表した。,quote that names the railway
+RS-046-029,country fact english_translation,between Osaka-Namba and Kintetsu-Nagoya stations,Kintetsu Railway announced that the new Nagoya-Osaka limited express Hinotori (80000 series) will run from 14 March 2020.,quote that names the railway
+RS-046-029,railroad fact exact_quote,大阪難波駅～近鉄名古屋駅間,近鉄（近畿日本鉄道）は、新型名阪特急「ひのとり」（80000系）を2020年3月14日から運行すると発表した。,quote that names the railway
+RS-046-029,railroad fact english_translation,between Osaka-Namba and Kintetsu-Nagoya stations,Kintetsu Railway announced that the new Nagoya-Osaka limited express Hinotori (80000 series) will run from 14 March 2020.,quote that names the railway
+RS-046-029,maker fact added,,Kinki Sharyo,sourced from opened page
+RS-046-029,maker,,Kinki Sharyo,sourced
+RS-046-029,first_built fact added,,2019 (reported complete 25 October 2019),sourced from opened page
+RS-046-029,first_built,,2019 (reported complete 25 October 2019),sourced
+RS-046-029,summary,"Kintetsu's 80000 series Hinotori works limited expresses between Osaka-Namba and Kintetsu-Nagoya. The plan was for 72 cars in 11 sets, an investment of about 18.4 billion yen, with 239 places in a six-car set and 327 in an eight-car set.","Kintetsu's 80000 series Hinotori was built by Kinki Sharyo for limited expresses between Osaka-Namba and Kintetsu-Nagoya, and was reported complete in October 2019. The plan was for 72 cars in 11 sets, an investment of about 18.4 billion yen, with 239 places in a six-car set and 327 in an eight-car set.",kept in step with facts
+RS-046-030,first_built fact value,2018 (test train planned for completion in March 2018),2018 (test train completed by March 2018),planned date replaced by reported completion
+RS-046-030,first_built fact source_link,https://response.jp/article/2017/10/02/300517.html,https://trafficnews.jp/post/80027,planned date replaced by reported completion
+RS-046-030,first_built fact source_type,news site,trade magazine,planned date replaced by reported completion
+RS-046-030,first_built fact exact_quote,2018年3月に完成させ,JR東海は2018年3月22日（木）、東海道・山陽新幹線の新型車両N700Sの「確認試験車」が完成し、20日（火）から走行試験を開始したと発表しました。,planned date replaced by reported completion
+RS-046-030,first_built fact english_translation,to be completed in March 2018,On 22 March 2018 JR Central announced that the N700S test train was complete and had begun running tests on the 20th.,planned date replaced by reported completion
+RS-046-030,first_built,2018 (test train planned for completion in March 2018),2018 (test train completed by March 2018),reported completion
+RS-046-030,length fact value,"25,000 mm (middle cars), 27,350 mm (end cars)","end cars 27,350 mm",value matched to its quote
+RS-046-030,length fact value,"middle car 25,000 mm","middle cars 25,000 mm",plain wording
+RS-046-030,length,"25,000 mm (middle cars), 27,350 mm (end cars); middle car 25,000 mm","end cars 27,350 mm; middle cars 25,000 mm",repeat removed
+RS-046-030,top_speed fact value,"service: 285 km/h (Tokaido), 300 km/h (San'yo)",service: 300 km/h on the San'yo,value matched to its quote
+RS-046-030,top_speed,"service: 285 km/h (Tokaido), 300 km/h (San'yo); service: 285 km/h on the Tokaido",service: 300 km/h on the San'yo; service: 285 km/h on the Tokaido,repeat removed
+RS-046-018,weight,44 t average per car,,"Removed: the figure was read only from scanned text, not the page image"
