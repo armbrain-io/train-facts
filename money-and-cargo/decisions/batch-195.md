@@ -13,7 +13,7 @@
 - Yield (cents per passenger-mile) is printed by VIA. It is a company average, not a ticket price. It is not computed here.
 - Service rows left out: Montréal-Gaspé (no trains, all zeros), The Pas and Pukatawagan (run by Keewatin Railway Company) and the subtotals.
 - VIA's 2023 cost line joins train operations and fuel. It is filed under fuel with its full name, and the summary says it is not fuel alone.
-- The pages used from VIA's 2023 report do not print "Canada" beside the name, so the country quote is "(in millions of Canadian dollars)" from page 44.
+- For VIA's 2023 report the country quote is from PDF page 33 and the full company name from PDF page 32.
 - The West Coast Express page prints no year and no country. Both fields are empty; the summary gives the date checked.
 - All-railway rows for 2024 are in batch 051 and were not repeated.
 - Wages and benefits of all railways ($3.4 billion in 2022) are a total, not pay by job, so there is no wage row.
@@ -21,7 +21,7 @@
 ## Totals and conflicts
 - VIA 2018 and 2023 service tables: revenues, costs (with The Pas and Pukatawagan) and passengers add up to the printed totals.
 - Printed subsidy per passenger differs slightly from shortfall divided by passengers for Sudbury-White River and Jasper-Prince Rupert in 2018 and Montréal-Senneterre in 2023. The shortfall is printed only in thousands. The printed figures are kept.
-- All railways, 2022: $19.7 billion in the 2024 release. The 2025 release gives $20.9 billion for 2023, up 2.5%, which does not fit $19.7 billion. The older figure is kept as printed and the summary says so.
+- All railways, 2022: $19.7 billion in the 2024 release. The 2025 release gives $20.9 billion for 2023, up 2.5%, which does not fit $19.7 billion. The 2025 release says survey data were revised back to 2018. The older figure is kept as printed and the summary says so.
 
 ## Sites skipped
 - tdih-cdit.tc.canada.ca (Transport Canada's tables): a browser check page appeared. Left alone, nothing used.
@@ -31,3 +31,6 @@
 
 ## Gaps
 - 2010 to 2013 for VIA, CN and CPKC accounts, freight revenue by commodity, pay by job, GO Transit and exo fares. See leads-195.csv.
+
+## After the check
+- 90 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
