@@ -1,0 +1,101 @@
+id,field,old value,new value,reason
+RS-042-001,kind fact exact_quote,was one of the two first steam locomotives in the Netherlands,Steam,cell text is the direct proof
+RS-042-001,retired fact value,De Arend scrapped 1857,De Arend scrapped 1857 (museum),Wikipedia prints a span
+RS-042-001,retired,De Arend scrapped 1857,De Arend scrapped 1857 (museum); 1856-57 (Wikipedia),second source differs
+RS-042-001,retired fact,,1856-57 (Wikipedia),second source
+RS-042-001,tags,passenger,,no source calls it a passenger type
+RS-042-001,summary,"De Arend was one of a small group of 2-2-2 broad-gauge engines from Longridge that worked the first official train trip in the Netherlands in 1839. The original was scrapped in 1857, and a replica built at Zwolle in 1938 is in the Spoorwegmuseum.","De Arend was one of four 2-2-2 broad-gauge engines from Longridge and worked the first official train trip in the Netherlands, though one source also gives a total of two and the sources differ on weight and top speed. The original was scrapped in 1857, and a replica built at Zwolle in 1938 is in the Spoorwegmuseum.",summary must mention the disagreement between sources
+RS-042-002,length fact value,"13,637 mm","13,637 mm (most engines)",SS 17-20 are printed with different figures
+RS-042-002,length fact,,"SS 17-20: 13,552 mm",SS 17-20 are printed with different figures
+RS-042-002,length,"13,637 mm","13,637 mm (most engines); SS 17-20: 13,552 mm",SS 17-20 are printed with different figures
+RS-042-002,weight fact value,engine 28.8 t,engine 28.8 t (most engines),SS 17-20 are printed with different figures
+RS-042-002,weight fact value,tender 20.5 t,tender 20.5 t (most engines),SS 17-20 are printed with different figures
+RS-042-002,weight fact,,"engine, SS 17-20: 26.3 t",SS 17-20 are printed with different figures
+RS-042-002,weight fact,,"tender, SS 17-20: 19.9 t",SS 17-20 are printed with different figures
+RS-042-002,weight,engine 28.8 t; tender 20.5 t,"engine 28.8 t, tender 20.5 t (most engines); SS 17-20: engine 26.3 t, tender 19.9 t",SS 17-20 are printed with different figures
+RS-042-002,capacity fact value,water 6.6 m3,water 6.6 m3 (most engines),SS 17-20 are printed with different figures
+RS-042-002,capacity fact,,"water, SS 17-20: 5.8 m3",SS 17-20 are printed with different figures
+RS-042-002,capacity fact,,coal 3.5 t (most engines),printed on the page
+RS-042-002,capacity,water 6.6 m3,"water 6.6 m3 (most engines), 5.8 m3 (SS 17-20); coal 3.5 t (most engines)",SS 17-20 are printed with different figures
+RS-042-002,pulling_force fact value,33.83 kN (with higher boiler pressure),"33.83 kN (most engines, with higher boiler pressure)",SS 17-20 are printed with different figures
+RS-042-002,pulling_force,33.83 kN (with higher boiler pressure),"33.83 kN (most engines, with higher boiler pressure)",SS 17-20 are printed with different figures
+RS-042-002,retired fact value,1917-1933,1917-1933 (table),article text differs from its table
+RS-042-002,retired fact,,1930-1933 (article text),article text differs from its table
+RS-042-002,retired,1917-1933,1917-1933 (table); 1930-1933 (article text),article text differs from its table
+RS-042-002,summary,"The NS 700 was a class of 86 Beyer, Peacock 2-4-0 engines built from 1865 to 1873. They were withdrawn by 1933 and one is preserved.","The NS 700 was a class of 86 Beyer, Peacock 2-4-0 engines built from 1865 to 1873. They were withdrawn by 1933, though the source gives two different starting years for this, and one is preserved.",summary must mention the disagreement between sources
+RS-042-003,survivors_today fact source_link,https://www.spoorwegmuseum.nl/?p=6906,https://en.wikipedia.org/wiki/Spoorwegmuseum,museum page has no sentence on survival; re-sourced
+RS-042-003,survivors_today fact source_type,museum,Wikipedia,museum page has no sentence on survival; re-sourced
+RS-042-003,survivors_today fact exact_quote,"The Nestor, for instance, was also assigned the number 89.",No. 89 Nestor - Built in 1880,museum page has no sentence on survival; re-sourced
+RS-042-003,survivors_today fact value,"No. 89 Nestor, Spoorwegmuseum, Utrecht (page read 2026-12-25; stored copy date not given)","No. 89 Nestor, Spoorwegmuseum, Utrecht (stored page copy of 2026-07-25)",museum page has no sentence on survival; re-sourced
+RS-042-003,survivors_today,"No. 89 Nestor, Spoorwegmuseum, Utrecht (page read 2026-12-25; stored copy date not given)","No. 89 Nestor, Spoorwegmuseum, Utrecht (stored page copy of 2026-07-25)",re-sourced
+RS-042-003,summary,"Nestor is HSM No. 89, an 1880 Borsig steam locomotive from a series of 29. It is in the Spoorwegmuseum and has a cab made of wood.","Nestor is HSM No. 89, an 1880 Borsig steam locomotive from a series of 29 nicknamed Tenners. It is in the Spoorwegmuseum in Utrecht.",wooden cab had no fact entry
+RS-042-004,number_built fact,,"175 built by Beyer, Peacock 1880-1895 (Wikipedia article text)",disagreement kept as a fact
+RS-042-004,number_built,179 (series size); 176 ordered by the SS,"179 (series size); 176 ordered by the SS; 175 built by Beyer, Peacock 1880-1895 (Wikipedia article text)",disagreement kept
+RS-042-004,summary,"The 'Big Greens' were 2-4-0 express engines built by Beyer, Peacock from 1880 to 1895, 179 in all. They were withdrawn between 1925 and 1940, and No. 326 is in the Spoorwegmuseum.","The 'Big Greens' were 2-4-0 express engines built by Beyer, Peacock from 1880 to 1895, 179 in all by the museum's count, though one source also says 175, and the sources differ on weight. They were withdrawn between 1925 and 1940, and No. 326 is in the Spoorwegmuseum.",summary must mention the disagreement between sources
+RS-042-005,first_built fact value,1881,1881 (No. 2),date is for No. 2
+RS-042-005,first_built,1881,1881 (No. 2),date is for No. 2
+RS-042-006,length fact value,"NRS 101-109: 16,585 mm; others 16,746 mm","NRS 101-109: 16,585 mm",quote covered only NRS 101-109; split
+RS-042-006,length fact,,"others: 16,746 mm",quote covered only NRS 101-109; split
+RS-042-006,weight fact,,"engine, others: 50 t",printed on the page
+RS-042-006,weight,"engine: 101-109 48.0 t; tender 32.5 t; NRS 107: 81.300 KG (81,300 kg; basis not stated)","engine: 101-109 48.0 t, others 50 t; tender 32.5 t; NRS 107: 81.300 KG (81,300 kg; basis not stated)",printed on the page
+RS-042-006,summary,"The 'Rhijnboog' 4-4-0 was first built by Sharp, Stewart in 1889 for the Dutch Rhenish Railway, and the class later reached 59 engines on several railways. NRS 107 is on display on columns in the Spoorwegmuseum.","The 'Rhijnboog' 4-4-0 was first built by Sharp, Stewart in 1889 for the Dutch Rhenish Railway, and the class later reached 59 engines on several railways. NRS 107 is on columns in the Spoorwegmuseum; the sources give different lengths for it.",summary must mention the disagreement between sources
+RS-042-009,length fact,,"3721-3784: 18,480 mm",sub-series lengths; 3721-3784 matches the museum figure for No. 3737
+RS-042-009,length fact,,"3816-3820: 19,700 mm",sub-series lengths; 3721-3784 matches the museum figure for No. 3737
+RS-042-009,length,"3701-3720: 19,450 mm; No. 3737: 18.48 m (museum)","3701-3720: 19,450 mm; 3721-3784: 18,480 mm (No. 3737: 18.48 m, museum); 3816-3820: 19,700 mm",sub-series lengths; 3721-3784 matches the museum figure for No. 3737
+RS-042-009,pulling_force fact,,3816-3820: 103.7 kN,printed on the page
+RS-042-009,pulling_force,3701-3815: 94.05 kN,3701-3815: 94.05 kN; 3816-3820: 103.7 kN,printed on the page
+RS-042-009,fuel_or_current fact,,coal,printed on the page
+RS-042-009,fuel_or_current,,coal,printed on the page
+RS-042-009,capacity fact value,fuel 6 t,coal 6 t,fuel type is printed
+RS-042-009,capacity,water 18 m3; fuel 6 t,water 18 m3; coal 6 t,fuel type is printed
+RS-042-009,decisions,"Lengths differ: 18.48 m for No. 3737 (museum) and 19,450 mm for 3701-3720 (Wikipedia); both kept.","Length differs by sub-series; the museum figure for No. 3737 (18.48 m) matches 3721-3784 on Wikipedia (18,480 mm).",corrected after check
+RS-042-010,kind fact exact_quote,2′C2′ h2t,Steam,direct proof
+RS-042-010,decisions,"Kind rests on the steam class code h2t (superheated, two cylinders, tank).",,corrected after check
+RS-042-010,what_it_pulled fact,,commuter trains (designed for),museum source added
+RS-042-010,what_it_pulled,,commuter trains (designed for),museum source added
+RS-042-011,designer fact exact_quote,"Before becoming Director of the NS, Willem Hupkes had been employed as an engineer",One of his assigned tasks was to design a steam locomotive for express trains.,quote now shows the design work
+RS-042-011,survivors_today fact source_link,https://www.spoorwegmuseum.nl/?p=6425,https://en.wikipedia.org/wiki/Spoorwegmuseum,old quote did not show survival; re-sourced
+RS-042-011,survivors_today fact source_type,museum,Wikipedia,old quote did not show survival; re-sourced
+RS-042-011,survivors_today fact exact_quote,Blikken Tinus (HSM 504/NS2104),No. 2104 - Built in 1914,old quote did not show survival; re-sourced
+RS-042-011,survivors_today fact value,"No. 504 / NS 2104, Spoorwegmuseum (page read 2026-12-25; stored copy date not given)","No. 504 / NS 2104, Spoorwegmuseum (stored page copy of 2026-07-25)",old quote did not show survival; re-sourced
+RS-042-011,survivors_today,"No. 504 / NS 2104, Spoorwegmuseum (page read 2026-12-25; stored copy date not given)","No. 504 / NS 2104, Spoorwegmuseum (stored page copy of 2026-07-25)",re-sourced
+RS-042-012,why_replaced fact exact_quote,the rapid electrification of the main lines.,the rapid electrification of the main lines,quote had a full stop that is not on the page
+RS-042-013,tags,tank,,only a mistranslated museum phrase; no allowed page gives the type
+RS-042-013,decisions,Tagged tank on that reading; the wheel arrangement is left empty because no allowed page opened gives it.,"Not tagged tank, and the wheel arrangement is left empty, because no allowed page opened gives either.",corrected after check
+RS-042-013,summary,"The NS 6300 was a series of 22 heavy goods engines that entered service in 1930, designed by the Dutch Railways as a freight version of the 3900. They burned a great deal of coal, and No. 6317 is in the Spoorwegmuseum.","The NS 6300 was a series of 22 goods engines that entered service in 1930, designed by the Dutch Railways as a freight version of the 3900. They burned a great deal of coal, and No. 6317 is in the Spoorwegmuseum.",'heavy' not in the facts
+RS-042-014,capacity fact,,coal 7 t,printed on the page
+RS-042-014,capacity,water 22.5 m3,water 22.5 m3; coal 7 t,printed on the page
+RS-042-014,replaced_by fact value,NS Class 2200 diesel locomotives,NS Class 2200 diesel locomotives (on the coal trains),source says this of the coal trains only
+RS-042-014,replaced_by,NS Class 2200 diesel locomotives,NS Class 2200 diesel locomotives (on the coal trains),source says this of the coal trains only
+RS-042-017,weight,13.5 tonnes,"13.5 tonnes (L'Avenir); 13.5-17.55 tonnes (Wikipedia, range not explained)",Wikipedia prints a range
+RS-042-017,weight (fact),,"13.5-17.55 tonnes (Wikipedia, range not explained)",disagreement added
+RS-042-017,summary,"Gustave De Ridder designed and built this series of nine small 2-2-2 saddle tank engines for the narrow-gauge Antwerp-Ghent line, with one source dating the preserved engine to 1844 and another dating the series 1844-1846. Pays de Waes, the survivor, is given as 13.5 tonnes and 8.6 m long and is shown at Train World.","Gustave De Ridder designed and built this series of nine small 2-2-2 saddle tank engines for the narrow-gauge Antwerp-Ghent line, with one source dating the preserved engine to 1844 and another dating the series 1844-1846. Pays de Waes, the survivor, is given as 13.5 tonnes in one source and 13.5-17.55 tonnes in another, is 8.6 m long, and is shown at Train World.",mention weight disagreement
+RS-042-018,summary,"The Type 1 was a four-cylinder 4-6-2 ordered in batches of 15 in 1935 and 20 in 1938 for heavy international expresses across Belgium. It weighed 124 tonnes without its tender, was credited with 2,500 CV, and was retired in 1962 with one engine kept.","The Type 1 was a 4-6-2 ordered in batches of 15 in 1935 and 20 in 1938 for heavy international expresses across Belgium. It weighed 124 tonnes without its tender, was credited with 2,500 CV, and was retired in 1962 with one engine kept.",cylinders not in facts
+RS-042-019,maker (fact exact_quote),Société anonyme John Cockerill,Société Anonyme John Cockerill,literal capitalisation
+RS-042-020,retired,1956,1956 (Luxembourg line); last four used until 1959,infobox gives 1956-1959; four engines ran at Brussels South until 1959
+RS-042-020,retired (fact),,last four used until 1959,same page gives the later date
+RS-042-020,summary,"The Type 10 was a four-cylinder 4-6-2 designed by Jean-Baptiste Flamme, with 58 built from 1910 to 1914 for express trains such as those between Brussels and Luxembourg. It outlasted a planned replacement and was withdrawn in 1956 when the Luxembourg line was electrified.","The Type 10 was a 4-6-2 designed by Jean-Baptiste Flamme, with 58 built from 1910 to 1914 for express trains such as those between Brussels and Luxembourg. It was withdrawn in 1956 when the Luxembourg line was electrified, though four engines were used at Brussels South until 1959.","""outlasted a planned replacement"" not supported; 1959 added"
+RS-042-020,maker,"several, including John Cockerill (Seraing); Société Anglo-Franco-Belge","eight makers, including Société Anglo-Franco-Belge (17) and John Cockerill (10)",infobox prints the counts; matches quotes
+RS-042-020,maker (fact value),"several, including John Cockerill (Seraing)","John Cockerill (Seraing), builder of No. 10.018",quote covers one engine only
+RS-042-020,maker (fact),,John Cockerill (10),count from infobox
+RS-042-020,what_it_pulled (fact value),express trains over hilly main lines,first 29 engines: mostly over hilly main lines,quote is about the first 29 engines only
+RS-042-020,what_it_pulled,the luxury train Edelweiss between Brussels and Luxembourg; express trains over hilly main lines,the luxury train Edelweiss between Brussels and Luxembourg; first 29 engines mostly over hilly main lines,page says this of the first 29 engines only
+RS-042-021,summary,"The Type 36 was a 2-10-0 designed by Jean-Baptiste Flamme for heavy freight, with 136 built from 1909 to 1914. It worked freight on the Luxembourg line, some went to Russia in the First World War, and the class was withdrawn between 1947 and 1951.","The Type 36 was a 2-10-0 designed by Jean-Baptiste Flamme for heavy freight, with 136 built from 1909 to 1914. It worked freight on the Luxembourg line and was withdrawn between 1947 and 1951.","Russia statement was not in the facts and the page says engines were earmarked, some lost on the way"
+RS-042-022,number_built,436 (whole class),436 (whole class; a few more for private operators not counted),infobox prints this
+RS-042-022,number_built (fact),,436 (whole class; a few more for private operators not counted),says what is counted
+RS-042-023,track_gauge,,"1,435 mm",printed on the page already cited
+RS-042-023,track_gauge (fact),,"1,435 mm",found on page
+RS-042-023,tags,,standard-gauge,gauge now sourced
+RS-042-031,track_gauge,,"1,435 mm",printed on the page already cited
+RS-042-031,track_gauge (fact),,"1,435 mm",found on page
+RS-042-031,tags,,standard-gauge,gauge now sourced
+RS-042-024,survivors_today (fact),,No. 1152 is a Type 51,ties the quoted engine to the class
+RS-042-025,other_names,SNCB Type 44;NMBS Type 44;Type 32S;État belge type 32,État belge type 32,"Type 44 renumbering only inferred, no opened page states it; 32S is a separate variant"
+RS-042-025,number_built,502 (whole class),502 (Type 32 only; 307 superheated Type 32S not counted),page counts Type 32S separately
+RS-042-025,number_built (fact),,"307 more of the superheated Type 32S, 1905-1913",variant count
+RS-042-025,what_it_pulled (fact value),goods trains,"goods trains (superheated version, 1905 drawing)",drawing shows the superheated version
+RS-042-025,what_it_pulled,mixed service; goods trains,"mixed service; goods trains (superheated version, 1905 drawing)",drawing shows the superheated version
+RS-042-025,wheel_arrangement (fact),,0-6-0,class page confirms; drawing is the superheated version
+RS-042-026,number_built,"942 of this type by Cockerill, 1871-1950 (CFV3V); production stopped after 3,300 steam locomotives (Tubize 2069 society)","942 (this type by Cockerill, 1871-1950)","3,300 is the Cockerill figure for ""steam locomotives"", not this type"
+RS-042-026,number_built (fact),"production stopped after 3,300 steam locomotives (Tubize 2069 society)",,"counts Cockerill steam locomotives in general, not this type"
+RS-042-026,summary,"Cockerill made these compact industrial shunters with a vertical boiler, nicknamed bouteille (bottle), until 1950. Sources differ on the total, with one saying 942 from 1871 to 1950 and another 3,300 steam locomotives before production stopped.","Cockerill made these compact industrial shunters with a vertical boiler, nicknamed bouteille (bottle), until 1950. One preserved railway gives 942 of the type from 1871 to 1950, and says they were used to shunt a few wagons in places such as quarries.",two totals were for different things

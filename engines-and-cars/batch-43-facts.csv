@@ -1,0 +1,536 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-043-001,name,OKl27,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,Steam locomotive OKl27-26,
+RS-043-001,kind,steam,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,Steam locomotive OKl27-26,
+RS-043-001,country,Poland,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,In 1928 in Poznań H. Cegielski Manufacturing Company started the production,
+RS-043-001,railroad,Polish State Railways (PKP),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,"designed for use in suburban traffic: Warsaw, Gdańsk and Katowice",
+RS-043-001,maker,"H. Cegielski, Poznań",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,"H. Cegielski Spółka Akcyjna, Poznań",
+RS-043-001,designer,engineer Gustaw Bryling (documentation),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,documentation prepared under engineer Gustav Brylinga,
+RS-043-001,first_built,1928,,1928,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,In 1928 in Poznań H. Cegielski Manufacturing Company started the production,
+RS-043-001,last_built,1933,,1933,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,To 1933 122 locomotives of this type were built,
+RS-043-001,number_built,"122 (whole type, to 1933)",,1933,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,To 1933 122 locomotives of this type were built,
+RS-043-001,wheel_arrangement,1'C1' (2-6-2T),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,1'C1',
+RS-043-001,length,12 863 mm over buffers,mm,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,12 863 mm,
+RS-043-001,weight,80 800 kg (service mass),kg,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,80 800 kg,
+RS-043-001,top_speed,80 km/h (maximum speed as listed by the museum),km/h,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,80 km/h,
+RS-043-001,capacity,water 10 (9) m³; coal 3.5 (4) t,m³; t,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,"10 (9) m³/ 3,5 (4) t",
+RS-043-001,what_it_pulled,"suburban trains around Warsaw, Gdańsk and Katowice",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,"designed for use in suburban traffic: Warsaw, Gdańsk and Katowice",
+RS-043-001,survivors_today,"OKl27-26 at Stacja Muzeum, Warsaw (checked 2026-12-25; other survivors not checked)",,2026,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-okl27-26/,museum,Steam locomotive OKl27-26,
+RS-043-002,name,Ty51,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,Steam locomotive Ty51-228,
+RS-043-002,kind,steam,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,Steam locomotive Ty51-228,
+RS-043-002,country,Poland,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,"Zakłady Przemysłu Metalowego H. Cegielski, Poznań",
+RS-043-002,railroad,Polish State Railways (PKP) and Polish industry,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,The end of exploitation of the last units at the Polish State Railways took place at the beginning of the 90s.,
+RS-043-002,maker,"H. Cegielski, Poznań (then named after J. Stalin)",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,"Zakłady Przemysłu Metalowego H. Cegielski, Poznań",
+RS-043-002,first_built,1953,,1953,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,Between 1953-58 232 locomotives were manufactured.,
+RS-043-002,last_built,1958,,1958,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,Between 1953-58 232 locomotives were manufactured.,
+RS-043-002,number_built,"232 (whole type, per Stacja Muzeum)",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,Between 1953-58 232 locomotives were manufactured.,
+RS-043-002,number_built,"242 (whole type, per Wolsztyn depot)",,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Ogółem wyprodukowano 242 maszyn tego typu.,In total 242 machines of this type were produced.
+RS-043-002,wheel_arrangement,1'E (2-10-0),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,1’E,
+RS-043-002,length,"23 025 mm over buffers, with tender",mm,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,23 025 mm,
+RS-043-002,weight,188 900 kg (service mass with tender),kg,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,188 900 kg,
+RS-043-002,weight,"109.9 t (engine only, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"109,9 t",
+RS-043-002,power,1590 kW (as listed),kW,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,1590 kW,
+RS-043-002,top_speed,80 km/h (maximum speed as listed by the museum),km/h,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,80 km/h,
+RS-043-002,fuel_or_current,coal,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,Water/ Coal supply,
+RS-043-002,capacity,water 27 m³; coal 20.5 t,m³; t,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,"27 m³/ 20,5 t",
+RS-043-002,what_it_pulled,freight trains,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,First deliveries were dedicated to locomotive sheds handling freight truck lines.,
+RS-043-002,known_faults,poorly suited to weak local lines,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,co negatywnie wpłynęło na wykorzystanie tego parowozu na słabych liniach lokalnych,which had a negative effect on the use of this locomotive on weak local lines
+RS-043-002,retired,beginning of the 1990s (last at PKP),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,The end of exploitation of the last units at the Polish State Railways took place at the beginning of the 90s.,
+RS-043-002,survivors_today,"Ty51-228 at Stacja Muzeum, Warsaw (checked 2026-12-25; other survivors not counted)",,2026,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-ty51-228/,museum,Steam locomotive Ty51-228,
+RS-043-003,name,Ol49,,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,Lokomotywa parowa Ol49-21,Steam locomotive Ol49-21
+RS-043-003,kind,steam,,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,Lokomotywa parowa Ol49-21,Steam locomotive Ol49-21
+RS-043-003,country,Poland,,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,zaprojektowano w Polsce,designed in Poland
+RS-043-003,railroad,Polish State Railways (PKP),,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,skreślony z inwentarza PKP 22.10.1993 r.,struck off the PKP inventory on 22.10.1993
+RS-043-003,maker,"Fablok, Chrzanów",,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,"Fabryka Lokomotyw im. F. Dzierżyńskiego, Chrzanów (Fablok)","F. Dzierżyński Locomotive Factory, Chrzanów (Fablok)"
+RS-043-003,first_built,1951,,1951,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,w latach 1951-54 zbudowano 116 egzemplarzy,116 examples were built in 1951-54
+RS-043-003,last_built,1954,,1954,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,w latach 1951-54 zbudowano 116 egzemplarzy,116 examples were built in 1951-54
+RS-043-003,number_built,"116 (whole type, per Stacja Muzeum)",,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,w latach 1951-54 zbudowano 116 egzemplarzy,116 examples were built in 1951-54
+RS-043-003,number_built,"115 (whole type, per Wolsztyn depot)",,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,łączna liczba wyprodukowanych maszyn to 115 sztuk,the total number of machines produced is 115
+RS-043-003,wheel_arrangement,1'C1' (2-6-2),,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,1’C1’,
+RS-043-003,length,"20 675 mm over buffers, with tender",mm,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,20 675 mm,
+RS-043-003,weight,144 900 kg (service mass with tender),kg,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,144 900 kg,
+RS-043-003,weight,"83.25 t (engine only, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"83,25 t",
+RS-043-003,power,949 kW (as listed),kW,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,949 kW,
+RS-043-003,top_speed,100 km/h (maximum speed as listed by the museum),km/h,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,100 km/h,
+RS-043-003,fuel_or_current,coal,,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,Zapas wody/węgla,Water/coal supply
+RS-043-003,capacity,water 25 m³; coal 12 t,m³; t,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,"25 m³, 12 t",
+RS-043-003,what_it_pulled,passenger trains,,,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,do obsługi pociągów pasażerskich,for working passenger trains
+RS-043-003,retired,"winter of 1992 (last in service, per visitmalopolska.pl)",,1992,https://visitmalopolska.pl/-/kolekcja-zabytkowych-parowozow-,other site,The last ones ended their service in the winter of 1992.,
+RS-043-003,survivors_today,"Ol49-21 at Stacja Muzeum, Warsaw (checked 2026-12-25; other survivors not counted)",,2026,https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/,museum,Lokomotywa parowa Ol49-21,Steam locomotive Ol49-21
+RS-043-003,survivors_today,8 on the Wolsztyn depot's inventory (2023 catalogue),,2023,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Obecnie na inwentarzu znajduje się aż 8 maszyn tego typu.,At present there are as many as 8 machines of this type on the inventory.
+RS-043-004,name,Pu29,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,Steam locomotive Pu29-3,
+RS-043-004,kind,steam,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,Steam locomotive Pu29-3,
+RS-043-004,country,Poland,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,"H. Cegielski Spółka Akcyjna, Poznań",
+RS-043-004,railroad,Polish State Railways (PKP),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,On commission of the Ministry of Communication under professor Antoni Xsiężopolskiego,
+RS-043-004,maker,"H. Cegielski, Poznań",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,"H. Cegielski Spółka Akcyjna, Poznań",
+RS-043-004,designer,"design office of H. Cegielski, under Prof. Antoni Xiężopolski",,1929,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,On commission of the Ministry of Communication under professor Antoni Xsiężopolskiego,
+RS-043-004,number_built,3 (all prototypes),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,"Only three prototypes, which received the designation of Pu29 series were produced.",
+RS-043-004,wheel_arrangement,2'D1' (4-8-2),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,2’D1’,
+RS-043-004,length,"24 620 mm over buffers, with tender",mm,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,24 620 mm,
+RS-043-004,weight,181 300 kg (service mass with tender),kg,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,181 300 kg,
+RS-043-004,top_speed,110 km/h (maximum speed as listed by the museum),km/h,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,110 km/h,
+RS-043-004,fuel_or_current,coal,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,Water/ Coal supply,
+RS-043-004,capacity,water 32 m³; coal 9 t,m³; t,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,32 m³/ 9 t,
+RS-043-004,what_it_pulled,heavy German express trains in transit to East Prussia (intended use),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,It was designed to run German heavy express trains; transit to East Prussia on the route Chojnice - Tczew – Malbork.,
+RS-043-004,retired,20 March 1970 (Pu29-3 struck off),,1970,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,it was withdrawn from traffic at the Toruń locomotive shed and deleted from the inventory on 20 March 1970.,
+RS-043-004,replaced_by,Pt31 (further production dropped in its favour),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,The further production of Pu29 locomotives was abandoned in favor of more universal Pt31 locomotive.,
+RS-043-004,why_replaced,the Pt31 was more universal,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,The further production of Pu29 locomotives was abandoned in favor of more universal Pt31 locomotive.,
+RS-043-004,why_replaced,the more compact Pt31 better suited Polish turntables,,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,"both were similar, but more compact Pt31 better suited Polish turntables.",
+RS-043-004,survivors_today,"Pu29-3 at Stacja Muzeum, Warsaw (checked 2026-12-25)",,2026,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pu29-3/,museum,Steam locomotive Pu29-3,
+RS-043-005,name,TKt48,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,Steam locomotive TKt48-36,
+RS-043-005,kind,steam,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,Steam locomotive TKt48-36,
+RS-043-005,country,Poland,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,entirely in Fablok Company of Chrzanów,
+RS-043-005,railroad,Polish State Railways (PKP),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,In the first group from the years 1950-1952 91 copies for the Polish State Railways,
+RS-043-005,maker,"H. Cegielski, Poznań (then named after J. Stalin)",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,"Zakłady Przemysłu Metalowego im. J. Stalina, Poznań",
+RS-043-005,maker,"Fablok, Chrzanów (all of the second group)",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,entirely in Fablok Company of Chrzanów,
+RS-043-005,first_built,1950,,1950,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,pierwsze maszyny tego typu zostały wyprodukowane w 1950 roku,the first machines of this type were produced in 1950
+RS-043-005,number_built,"91 for PKP in the first group, 1950-1952",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,In the first group from the years 1950-1952 91 copies for the Polish State Railways,
+RS-043-005,number_built,"100 in the second group, from 1955; exports extra",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,"After a three-year break, in 1955, production of the second group of 100 steam locomotives",
+RS-043-005,wheel_arrangement,1'D1' (2-8-2T),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,1’D1’,
+RS-043-005,length,14 200 mm over buffers,mm,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,14 200 mm,
+RS-043-005,weight,98 000 kg (service mass),kg,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,98 000 kg,
+RS-043-005,weight,78 t (empty),t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,78 t,
+RS-043-005,power,785 kW (as listed),kW,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,785 kW,
+RS-043-005,top_speed,80 km/h (maximum speed as listed by the museum; both directions),km/h,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,80 km/h,
+RS-043-005,fuel_or_current,coal,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,Water/ Coal supply,
+RS-043-005,capacity,water 10 m³; coal 6 t,m³; t,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,10 m³/ 6 t,
+RS-043-005,what_it_pulled,"passenger trains around cities, and passenger and express trains on mountain routes",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,where on the mountain routes they were successfully used to run passenger and express trains,
+RS-043-005,what_it_pulled,freight trains as well (Wolsztyn),,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,był używany do prowadzenie pociągów towarowych i osobowych,was used to haul freight and passenger trains
+RS-043-005,survivors_today,"TKt48-36 at Stacja Muzeum, Warsaw (checked 2026-12-25; other survivors not counted)",,2026,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-tkt48-36/,museum,Steam locomotive TKt48-36,
+RS-043-006,name,Pt47,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,Steam locomotive Pt47-104,
+RS-043-006,kind,steam,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,Steam locomotive Pt47-104,
+RS-043-006,country,Poland,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,"Zakłady Przemysłu Metalowego H. Cegielski, Poznań",
+RS-043-006,railroad,Polish State Railways (PKP),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,deleted from the Polish State Railways inventory at Rozwadów locomotive shed on 4 May 1989.,
+RS-043-006,maker,"H. Cegielski, Poznań",,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,"Zakłady Przemysłu Metalowego H. Cegielski, Poznań",
+RS-043-006,maker,"Fablok, Chrzanów",,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Pt47-65 ma numer fabryczny 2065 i został zbudowany w Chrzanowie w 1949 roku.,Pt47-65 has works number 2065 and was built in Chrzanów in 1949.
+RS-043-006,designer,Fablok design office under engineer Kazimierz Zembrzuski,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,designed by the Fablok Design Office under engineer Kazimierz Zembrzuski,
+RS-043-006,first_built,1948,,1948,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,undertaken in 1948,
+RS-043-006,last_built,1951,,1951,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,Between 1948-1951,
+RS-043-006,number_built,180 (whole type),,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Ogółem zbudowano 180 sztuk parowozów tej serii.,In total 180 locomotives of this series were built.
+RS-043-006,wheel_arrangement,1'D1' (2-8-2),,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,1’D1’,
+RS-043-006,length,"23 920 mm over buffers, with tender (Pt47-104)",mm,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,23 920 mm,
+RS-043-006,length,"23 835 mm with tender (Wolsztyn, tender 27D48)",mm,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,23 835 mm,
+RS-043-006,weight,172 700 kg (service mass with tender),kg,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,172 700 kg,
+RS-043-006,weight,"103 t (engine only, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,103 t,
+RS-043-006,power,1200 kW (as listed),kW,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,1200 kW,
+RS-043-006,top_speed,110 km/h (maximum speed as listed by the museum),km/h,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,110 km/h,
+RS-043-006,fuel_or_current,coal,,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,Water/ Coal supply,
+RS-043-006,capacity,water 32 m³; coal 9 t (Pt47-104),m³; t,,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,32 m³/ 9 t,
+RS-043-006,capacity,water 27.0 m³ (tender 27D48),m³,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"27,0 m3",
+RS-043-006,what_it_pulled,fast trains,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Jest to parowóz przeznaczony do prowadzenia pociągów pospiesznych.,This is a locomotive intended for hauling fast trains.
+RS-043-006,survivors_today,"Pt47-104 at Stacja Muzeum, Warsaw (checked 2026-12-25; other survivors not counted)",,2026,https://stacjamuzeum.pl/en/tabor/lokomotywa-parowa-pt47-104/,museum,Steam locomotive Pt47-104,
+RS-043-006,survivors_today,Pt47-65 returned to scheduled steam work at Wolsztyn in June 2023 (2023 catalogue),,2023,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Parowóz Pt47-65 wrócił do ruchu planowego „pod parą” w czerwcu 2023,Locomotive Pt47-65 returned to scheduled traffic under steam in June 2023
+RS-043-007,name,Pt31,,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,Pt31 became the strongest machines hauling long-distance passenger trains in Poland.,
+RS-043-007,kind,steam,,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,"By the outbreak of war in 1939, 100 Pt31 steam locomotives were already operating on the main lines",
+RS-043-007,country,Poland,,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,These locomotives were used until 1979 in Poland.,
+RS-043-007,railroad,Polish State Railways (PKP),,,https://visitmalopolska.pl/-/kolekcja-zabytkowych-parowozow-,other site,the largest and most successful series of Polish express steam engines,
+RS-043-007,maker,"Fablok, Chrzanów",,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,designed in Fablok in Chrzanów.,
+RS-043-007,maker,order for three prototypes given to Fablok,,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,received an order for three prototype steam locomotives,
+RS-043-007,designer,engineer Kazimierz Zembrzuski,,,https://stacjamuzeum.pl/wp-content/uploads/2022/05/Kolej_na_cyfryzacje_komunikat-1.pdf,museum,zaprojektowanego przez inż. Kazimierza Zembrzuskiego,designed by engineer Kazimierz Zembrzuski
+RS-043-007,first_built,1932 (three prototypes),,1932,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,Three prototypes were built in 1932 and successfully competed with,
+RS-043-007,last_built,1940,,1940,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,1932–1940,
+RS-043-007,number_built,"110 (whole type, including engines finished under German occupation)",,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,110,
+RS-043-007,wheel_arrangement,1'D1' (2-8-2),,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,2-8-2,
+RS-043-007,track_gauge,"1,435 mm (4 ft 8½ in) standard gauge",mm,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-043-007,length,23.955 m with tender,m,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,23.955 m (78 ft 7 in) (with tender),
+RS-043-007,weight,"106.2 tonnes (engine only, loading not stated)",t,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,106.2 tonnes,
+RS-043-007,weight,"174.7 tonnes (engine and tender, loading not stated)",t,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,174.7 tonnes,
+RS-043-007,power,"2,000 hp (as listed)",hp,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,"2,000 hp (1,500 kW)",
+RS-043-007,top_speed,110 km/h (maximum speed as listed),km/h,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,110 km/h (68 mph),
+RS-043-007,capacity,tender coal 10.0 tonnes,t,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,10.0 tonnes,
+RS-043-007,what_it_pulled,long-distance passenger trains,,,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,Pt31 became the strongest machines hauling long-distance passenger trains in Poland.,
+RS-043-007,retired,1979 (in Poland),,1979,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,These locomotives were used until 1979 in Poland.,
+RS-043-007,survivors_today,"2, neither in working order (page read as of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/PKP_class_Pt31,Wikipedia,"Only two were preserved, in non-working condition.",
+RS-043-008,name,Pm36,,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,in August 1936 Fablok received a formal order for the construction of two steam locomotives named Pm36,
+RS-043-008,kind,steam,,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,in August 1936 Fablok received a formal order for the construction of two steam locomotives named Pm36,
+RS-043-008,country,Poland,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,W roku 1936 opracowano w Chrzanowie pospieszny parowóz doświadczalny typu Pm36.,In 1936 an experimental express locomotive of type Pm36 was developed in Chrzanów.
+RS-043-008,railroad,Polish State Railways (PKP),,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,was operated regularly by the PKP,
+RS-043-008,maker,"Fablok, Chrzanów",,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,in August 1936 Fablok received a formal order for the construction of two steam locomotives named Pm36,
+RS-043-008,designer,Kazimierz Zembrzuski,,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,the constructor of the Pm36 locomotive,
+RS-043-008,first_built,1937,,1937,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,"In early April 1937, work on the Pm36-1 steam locomotive was completed",
+RS-043-008,last_built,1937,,1937,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,"the Pm36-2, was completed in June 1937.",
+RS-043-008,number_built,2 (whole type),,1937,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,W następnym roku zbudowano dwie maszyny tego typu.,The following year two machines of this type were built.
+RS-043-008,wheel_arrangement,2'C1' (4-6-2),,,https://en.wikipedia.org/wiki/PKP_class_Pm36,Wikipedia,4-6-2,
+RS-043-008,length,23 820 mm (Wolsztyn depot),mm,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,23 820 mm,
+RS-043-008,length,24.843 m (Wikipedia),m,,https://en.wikipedia.org/wiki/PKP_class_Pm36,Wikipedia,24.843 m (81 ft 6 in),
+RS-043-008,weight,"94 t (engine only, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,94 t,
+RS-043-008,weight,"161.5 t (with tender, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"161,5 t",
+RS-043-008,power,1325 kW (as listed),kW,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,1325 kW,
+RS-043-008,pulling_force,147.5 kN (tractive effort),kN,,https://en.wikipedia.org/wiki/PKP_class_Pm36,Wikipedia,"147.5 kN (33,160 lbf)",
+RS-043-008,top_speed,record: 142 km/h (Pm36-1 with a 400-tonne train),km/h,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,the machine accelerated to 142 km/h while carrying a 400-tonne train.,
+RS-043-008,top_speed,"maximum as listed: Pm36-1 140 km/h, Pm36-2 130 km/h",km/h,,https://en.wikipedia.org/wiki/PKP_class_Pm36,Wikipedia,Pm36-1: 140 km/h (87 mph) Pm36-2: 130 km/h (81 mph),
+RS-043-008,capacity,water 32.0 m³,m³,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"32,0 m3",
+RS-043-008,capacity,coal 9.0 t,t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"9,0 t",
+RS-043-008,what_it_pulled,"the Nord Express luxury train between Kutno, Poznań and Zbąszyń",,,https://problemykolejnictwa.pl/images/PDF/202_2E.pdf,engineering journal,the machine was assigned to run the Nord Express luxury train on the Kutno – Poznań – Zbąszyń section.,
+RS-043-008,known_faults,no Polish track suited its top speed,,,https://culture.pl/en/article/full-steam-ahead-the-trains-of-interwar-poland,other site,the problem was that there were no tracks for such a high-speed train.,
+RS-043-008,retired,April 1965 (last scheduled run of Pm36-2),,1965,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Swoją ostatnią planową jazdę „Piękna Helena” wykonała w kwietniu 1965.,"""Beautiful Helena"" made her last scheduled run in April 1965."
+RS-043-008,survivors_today,"1: Pm36-2, at Wolsztyn awaiting repair (page read as of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/PKP_class_Pm36,Wikipedia,"Currently, Beautiful Helena waits for repair in Wolsztyn.",
+RS-043-008,survivors_today,only Pm36-2 survived the war,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Wojnę przetrwał tylko parowóz Pm36-2,Only locomotive Pm36-2 survived the war
+RS-043-009,name,Ok22,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Ok 22-31 została zbudowana w roku 1929 w Fabryce Lokomotyw w Chrzanowie,Ok 22-31 was built in 1929 at the Locomotive Factory in Chrzanów
+RS-043-009,kind,steam,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Jest to polski parowóz wzorowany na niemieckiej konstrukcji P8 czyli Ok1.,"This is a Polish steam locomotive modelled on the German P8 design, that is, Ok1."
+RS-043-009,country,Poland,,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,It was the first locomotive designed in Poland after World War I.,
+RS-043-009,railroad,Polish State Railways (PKP),,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,PKP class Ok22,
+RS-043-009,maker,"Hanomag (5); Fablok, Chrzanów (185)",,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,Hanomag (5) Fablok (185),
+RS-043-009,designer,designed jointly with Hanomag,,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,the design work was done jointly with Hanomag,
+RS-043-009,first_built,1923,,1923,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,"1923, 1928–1934",
+RS-043-009,last_built,1934,,1934,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,"1923, 1928–1934",
+RS-043-009,number_built,190 (whole type),,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,190,
+RS-043-009,wheel_arrangement,2'C (4-6-0),,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,4-6-0,
+RS-043-009,track_gauge,"1,435 mm (4 ft 8½ in) standard gauge",mm,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-043-009,length,"18540 mm over buffers, with tender (Wolsztyn depot)",mm,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,18540 mm,
+RS-043-009,length,18.612 m or 18.940 m (Wikipedia),m,,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,18.612 m (61 ft 3⁄4 in) 18.940 m (62 ft 1+5⁄8 in),
+RS-043-009,weight,"78.9 t (engine only, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"78,9 t",
+RS-043-009,weight,"133.0 t (with tender, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"133,0 t",
+RS-043-009,power,721 kW (as listed),kW,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,721 kW,
+RS-043-009,top_speed,100 km/h (maximum speed as listed),km/h,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,100 km/h,
+RS-043-009,capacity,water 21.5 m³,m³,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"21,5 m3",
+RS-043-009,capacity,coal 10.0 t,t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"10,0 t",
+RS-043-009,survivors_today,2: Ok22-23 at Jaworzyna Śląska and Ok22-31 at Wolsztyn (page read as of 2026-12-21),,2026,https://en.wikipedia.org/wiki/PKP_class_Ok22,Wikipedia,Only two examples have survived.,
+RS-043-010,name,Ty45,,,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,"Ty45-1 bis 428, Industriebahnen","Ty45-1 to 428, industrial railways"
+RS-043-010,kind,steam,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Parowóz ten został zbudowany w 1949 roku w zakładach Cegielskiego w Poznaniu.,This steam locomotive was built in 1949 at the Cegielski works in Poznań.
+RS-043-010,country,Poland,,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Parowóz ten został zbudowany w 1949 roku w zakładach Cegielskiego w Poznaniu.,This locomotive was built in 1949 at the Cegielski works in Poznań.
+RS-043-010,railroad,Polish State Railways (PKP) and Polish industrial railways,,,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,"Ty45-1 bis 428, Industriebahnen","Ty45-1 to 428, industrial railways"
+RS-043-010,maker,"H. Cegielski, Poznań (258)",,,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,in 258 Exemplaren als Weiterentwicklung der,in 258 examples as a further development of the
+RS-043-010,maker,"Fablok, Chrzanów (190)",,,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,in 190 Exemplaren und von,in 190 examples and by
+RS-043-010,first_built,1947,,1947,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,Die Lokomotiven entstanden von 1947 bis 1951,The locomotives were made from 1947 to 1951
+RS-043-010,last_built,1951,,1951,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,Die Lokomotiven entstanden von 1947 bis 1951,The locomotives were made from 1947 to 1951
+RS-043-010,number_built,"448 (whole type, PKP and industry)",,,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,448,
+RS-043-010,wheel_arrangement,1'E (2-10-0),,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,1-5-0 / 1E,
+RS-043-010,length,12550 mm over buffers (as listed; tender not included),mm,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,12550 mm,
+RS-043-010,weight,"97.5 t (engine only, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"97,5 t",
+RS-043-010,weight,"163.1 t (with tender, working order)",t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"163,1 t",
+RS-043-010,power,1266 kW (as listed),kW,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,1266 kW,
+RS-043-010,top_speed,75 km/h (maximum speed as listed),km/h,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,75 km/h,
+RS-043-010,capacity,water 32.0 m³,m³,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"32,0 m3",
+RS-043-010,capacity,coal 12.0 t,t,,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,"12,0 t",
+RS-043-010,what_it_pulled,freight trains on main lines,,,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,"Die Lokomotive war vor allem für den Güterzugdienst auf Hauptstrecken vorgesehen,","The locomotive was intended above all for freight service on main lines,"
+RS-043-010,retired,end of the 1980s at the state railway,,,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,Bis Ende der 1980er Jahre waren sie bei der Staatsbahn im Einsatz,Until the end of the 1980s they were in service with the state railway
+RS-043-010,retired,1993 on the last industrial railways,,1993,https://de.wikipedia.org/wiki/PKP-Baureihe_Ty45,Wikipedia,bei den letzten Industriebahnen waren sie bis 1993 vorhanden.,on the last industrial railways they were present until 1993.
+RS-043-010,survivors_today,Ty45-379 is a museum exhibit at Wolsztyn (2023 catalogue; other survivors not counted),,2023,https://www.parowozowniawolsztyn.pl/pliki/ebook.pdf,museum,Od 19 lutego 2003 stanowi eksponat muzealny Parowozowni Wolsztyn.,Since 19 February 2003 it has been a museum exhibit of the Wolsztyn depot.
+RS-043-011,name,Px48,,,https://sochaczew.stacjamuzeum.pl/powitanie-parowozu-px48-3916-w-piasecznie/,museum,Nowa seria parowozów miała być na PKP oznaczana jako Px48.,The new series of locomotives was to be designated Px48 on PKP.
+RS-043-011,kind,steam,,,https://sochaczew.stacjamuzeum.pl/powitanie-parowozu-px48-3916-w-piasecznie/,museum,Nowa seria parowozów miała być na PKP oznaczana jako Px48.,The new series of steam locomotives was to be designated Px48 on PKP.
+RS-043-011,country,Poland,,,https://sochaczew.stacjamuzeum.pl/powitanie-parowozu-px48-3916-w-piasecznie/,museum,chrzanowski Fablok przystąpił do budowy parowozów dla PKP,Fablok of Chrzanów began building locomotives for PKP
+RS-043-011,railroad,Polish State Railways (PKP) narrow-gauge lines,,,https://bibliotekanauki.pl/articles/250180.pdf,engineering journal,Na zamówienie PKP wyprodukowano 93 parowozy Px48 o mocy 200 KM,93 Px48 locomotives of 200 metric horsepower were produced to PKP's order
+RS-043-011,maker,"Fablok, Chrzanów",,,https://sochaczew.stacjamuzeum.pl/powitanie-parowozu-px48-3916-w-piasecznie/,museum,chrzanowski Fablok przystąpił do budowy parowozów dla PKP,Fablok of Chrzanów began building locomotives for PKP
+RS-043-011,number_built,close to 120 (all built),,,https://sochaczew.stacjamuzeum.pl/powitanie-parowozu-px48-3916-w-piasecznie/,museum,Łącznie zbudowano blisko 120 parowozów.,In total close to 120 locomotives were built.
+RS-043-011,number_built,93 (for PKP),,,https://bibliotekanauki.pl/articles/250180.pdf,engineering journal,Na zamówienie PKP wyprodukowano 93 parowozy Px48 o mocy 200 KM,93 Px48 locomotives of 200 metric horsepower were produced to PKP's order
+RS-043-011,track_gauge,750 mm (most of them),mm,,https://sochaczew.stacjamuzeum.pl/powitanie-parowozu-px48-3916-w-piasecznie/,museum,Zasadniczo parowozy były produkowane dla kolejek o rozstawie toru 750mm,In principle the locomotives were produced for railways of 750 mm gauge
+RS-043-011,power,200 KM (metric horsepower),KM,,https://bibliotekanauki.pl/articles/250180.pdf,engineering journal,Na zamówienie PKP wyprodukowano 93 parowozy Px48 o mocy 200 KM,93 Px48 locomotives of 200 metric horsepower were produced to PKP's order
+RS-043-011,replaced_by,diesel locomotives,,,https://bibliotekanauki.pl/articles/250180.pdf,engineering journal,"Zdominowały one obsługę pociągów towarowych i towarowo-osobowych, wypierając parowozy Px48.","They came to dominate the working of freight and mixed trains, displacing the Px48 locomotives."
+RS-043-011,what_it_pulled,freight and mixed trains,,,https://bibliotekanauki.pl/articles/250180.pdf,engineering journal,"Zdominowały one obsługę pociągów towarowych i towarowo-osobowych, wypierając parowozy Px48.","They came to dominate the working of freight and mixed trains, displacing the Px48 locomotives."
+RS-043-011,survivors_today,"about 40, in Poland and in collections abroad (page read 2026-12-25)",,2026,https://sochaczew.stacjamuzeum.pl/powitanie-parowozu-px48-3916-w-piasecznie/,museum,Do dnia dzisiejszego zachowało się około 40 parowozów serii Px48 w Polsce oraz kolekcjach zagranicznych.,To this day about 40 Px48 series locomotives survive in Poland and in collections abroad.
+RS-043-012,name,"TKh49 (T3A, Ferrum)",,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,Fablok TKh49,
+RS-043-012,kind,steam,,,https://www.avrht.org/locos/karel,preserved railway,"a class of 480 lightweight, robust, low-maintenance 0-6-0 tank locos for use in industrial settings",
+RS-043-012,country,Poland,,,https://www.avonvalleyrailway.org/about-us/locomotives-rolling-stock/tkh49-no-4015-karel/,preserved railway,originally built in Poland for industrial use.,
+RS-043-012,railroad,"Polish industry (mines, ironworks, chemical works)",,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,worked exclusively in industry,
+RS-043-012,maker,"Fablok, Chrzanów",,,https://www.avonvalleyrailway.org/about-us/locomotives-rolling-stock/tkh49-no-4015-karel/,preserved railway,"Fablok, Poland",
+RS-043-012,first_built,1948,,1948,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,1948-1961,
+RS-043-012,last_built,1961,,1961,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,1948-1961,
+RS-043-012,number_built,"480 (whole class, per Avon Valley Railway Heritage Trust)",,,https://www.avrht.org/locos/karel,preserved railway,"a class of 480 lightweight, robust, low-maintenance 0-6-0 tank locos for use in industrial settings",
+RS-043-012,number_built,at least 437 (per Wikipedia),,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,437,
+RS-043-012,wheel_arrangement,0-6-0T,,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,0-6-0T,
+RS-043-012,track_gauge,"1,435 mm (4 ft 8½ in)",mm,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-043-012,length,9.11 m,m,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,9.11 m (29 ft 10.66 in),
+RS-043-012,weight,"48 tons (engine 4015 'Karel', kind of ton and loading not stated)",tons,,https://www.avrht.org/locos/karel,preserved railway,48 tons,
+RS-043-012,weight,44.4 tonnes (loading not stated),t,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,44.4 tonnes (43.7 long tons; 48.9 short tons),
+RS-043-012,power,400 hp (as listed),hp,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,400 hp (300 kW),
+RS-043-012,top_speed,40 km/h (maximum speed as listed),km/h,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,40 km/h (25 mph),
+RS-043-012,capacity,water 1200 gallons (engine 4015 'Karel'),gal,,https://www.avrht.org/locos/karel,preserved railway,1200 gallons,
+RS-043-012,capacity,5455,L,,https://www.avrht.org/locos/karel,converted,1200 gallons,
+RS-043-012,capacity,fuel 2.5 tonnes,t,,https://en.wikipedia.org/wiki/Fablok_TKh49,Wikipedia,2.5 tonnes (2.5 long tons; 2.8 short tons),
+RS-043-012,known_faults,about 4 inches too wide across the cylinders for the British loading gauge,in,,https://www.avrht.org/locos/karel,preserved railway,The Ferrum type is about 4 inches over gauge across the cylinders but otherwise within gauge.,
+RS-043-012,known_faults,102,mm,,https://www.avrht.org/locos/karel,converted,The Ferrum type is about 4 inches over gauge across the cylinders but otherwise within gauge.,
+RS-043-012,survivors_today,"4015 'Karel' at the Avon Valley Railway, England, out of service awaiting overhaul (checked 2026-12-25; other survivors not counted)",,2026,https://www.avonvalleyrailway.org/about-us/locomotives-rolling-stock/tkh49-no-4015-karel/,preserved railway,"is now out of service, awaiting overhaul.",
+RS-043-013,name,MÁV Class 424,,,https://www.mavcsoport.hu/mav/centenariumi-gozmozdonyunnep-vasuttorteneti-parkban,railway company,"Kereken száz esztendeje helyezte ugyanis forgalomba a MÁV a legendás 424-es gőzmozdonyt, a „Bivalyt”.","Exactly a hundred years ago MÁV put into traffic the legendary 424 steam locomotive, the ""Buffalo""."
+RS-043-013,kind,steam,,,https://www.mavcsoport.hu/mav/centenariumi-gozmozdonyunnep-vasuttorteneti-parkban,railway company,a legendás 424-es gőzmozdonyt,the legendary 424 steam locomotive
+RS-043-013,country,Hungary,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,"They remained in service until 1984, when steam engines were withdrawn in Hungary.",
+RS-043-013,railroad,MÁV (Hungarian State Railways),,,https://www.mavcsoport.hu/mav/centenariumi-gozmozdonyunnep-vasuttorteneti-parkban,railway company,ezek közül 365-öt a MÁV üzemeltetett,of these MÁV operated 365
+RS-043-013,maker,MÁVAG,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,MÁVAG,
+RS-043-013,designer,Béla Kertész (led the planning),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,The planning was led by Béla Kertész (1882–1970) locomotive constructor.,
+RS-043-013,first_built,1924,,,https://www.mavcsoport.hu/mav/centenariumi-gozmozdonyunnep-vasuttorteneti-parkban,railway company,A 424-es mozdonyokból 1924 és 1958 között 514 jármű épült,"Between 1924 and 1958, 514 of the 424 locomotives were built"
+RS-043-013,last_built,1958,,,https://www.mavcsoport.hu/mav/centenariumi-gozmozdonyunnep-vasuttorteneti-parkban,railway company,A 424-es mozdonyokból 1924 és 1958 között 514 jármű épült,"Between 1924 and 1958, 514 of the 424 locomotives were built"
+RS-043-013,number_built,514 (all buyers); MÁV operated 365,,,https://www.mavcsoport.hu/mav/centenariumi-gozmozdonyunnep-vasuttorteneti-parkban,railway company,"A 424-es mozdonyokból 1924 és 1958 között 514 jármű épült, ezek közül 365-öt a MÁV üzemeltetett.","Between 1924 and 1958, 514 of the 424 locomotives were built; MÁV operated 365 of them."
+RS-043-013,wheel_arrangement,4-8-0,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,4-8-0,
+RS-043-013,length,20.79 m,m,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,20.79 m (68 ft 3 in),
+RS-043-013,weight,locomotive 83.2 tonnes,tonnes,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,83.2 tonnes (81.9 long tons; 91.7 short tons),
+RS-043-013,weight,total 137.7 tonnes,tonnes,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,137.7 tonnes (135.5 long tons; 151.8 short tons),
+RS-043-013,top_speed,maximum 90 km/h (kind of speed not stated),km/h,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,90 km/h,
+RS-043-013,fuel_or_current,some converted to burn oil in the early 1960s,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,In the early 1960s some engines were converted to burn oil,
+RS-043-013,what_it_pulled,"heavy freight, stopping and express trains",,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,"It was used to haul heavy freight trains, stopping trains and express trains.",
+RS-043-013,retired,1984 (end of scheduled service),,,https://www.mavcsoport.hu/mav/centenariumi-gozmozdonyunnep-vasuttorteneti-parkban,railway company,"Menetrend szerinti forgalomban 1984-ig, vagyis hatvan évig közlekedtek.","They ran in scheduled traffic until 1984, that is for sixty years."
+RS-043-013,survivors_today,424.009 and 424.247 named as working examples (checked 2026-12-25; stored copy of 2026-12-21); others stand on display,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_424,Wikipedia,Two working examples (424.009 and 424.247) were preserved and used for historical and excursion trains.,
+RS-043-014,name,MÁV Class 601,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,MÁV scrapped its remaining eight Class 601 locomotives in 1958.,
+RS-043-014,kind,steam,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,Not a single example of these locomotives has survived for posterity,
+RS-043-014,country,Hungary,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,produced by the MÁVAG Company for the MÁV,
+RS-043-014,railroad,MÁV (Hungarian State Railways),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,57 units of this type had been produced by the MÁVAG Company for the MÁV,
+RS-043-014,maker,"MÁVAG, Budapest",,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,MÁVAG in Budapest,
+RS-043-014,first_built,1914,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,1914–1921,
+RS-043-014,last_built,1921,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,1914–1921,
+RS-043-014,number_built,60 (total produced),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,60,
+RS-043-014,number_built,63 (Wikipedia list of Hungarian locomotives),,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,63,
+RS-043-014,length,22.5 m,m,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,At 22.5 m (73 ft 10 in) long,
+RS-043-014,weight,locomotive empty 99.8 tonnes,tonnes,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,Empty: 99.8 tonnes,
+RS-043-014,weight,in service 163.32 tonnes (total),tonnes,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,In service: 163.32 tonnes,
+RS-043-014,power,"optimal 1,550 hp; maximum 2,950 hp",hp,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,"Optimal: 1,550 hp (1,160 kW) Maximum: 2,950 hp (2,200 kW)",
+RS-043-014,pulling_force,218.76 kN,kN,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,"218.76 kN (49,179.20 lbf)",
+RS-043-014,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,8 tonnes,
+RS-043-014,capacity,8 tonnes coal,tonnes,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,8 tonnes,
+RS-043-014,what_it_pulled,"long, very heavy freight on very steep lines",,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,designed to haul long and very heavy cargo on very steep railway tracks,
+RS-043-014,known_faults,faster wear of the swinging arch bedding,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,causes faster wear of the swinging arch bedding,
+RS-043-014,retired,MÁV scrapped its last eight in 1958,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,MÁV scrapped its remaining eight Class 601 locomotives in 1958.,
+RS-043-014,survivors_today,none (checked 2026-12-25; stored copy of 2026-12-21),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,Not a single example of these locomotives has survived for posterity,
+RS-043-014,capacity,26 m3 water,m3,,https://en.wikipedia.org/wiki/M%C3%81V_Class_601,Wikipedia,"26 m3 (5,700 imp gal)",
+RS-043-015,name,MÁV Class 490 (MÁV Machine Factory type 70),,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"The type 70 locomotives, built first in 1905, were the same as the wood fired version.",
+RS-043-015,kind,steam,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,decades of experience in building narrow gauge steam engines,
+RS-043-015,country,Hungary,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,142 units were built in 21 batches in Budapest between 1905 and 1950.,
+RS-043-015,railroad,MÁV local narrow gauge lines,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,MÁV put into service 61 locomotives on its local narrow gauge lines between 1906 and 1950,
+RS-043-015,railroad,forest and industrial railways,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,Nine units were delivered to the forest and industrial railway lines.,
+RS-043-015,maker,"MÁV Machine Factory, Budapest",,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,The MÁV Machine Factory with its decades of experience in building narrow gauge steam engines designed a new,
+RS-043-015,designer,MÁV Machine Factory,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,The MÁV Machine Factory with its decades of experience in building narrow gauge steam engines designed a new,
+RS-043-015,first_built,1905,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,142 units were built in 21 batches in Budapest between 1905 and 1950.,
+RS-043-015,last_built,1950,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,142 units were built in 21 batches in Budapest between 1905 and 1950.,
+RS-043-015,number_built,"142 (all type 70, all buyers); 61 put into service by MÁV",,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,142 units were built in 21 batches in Budapest between 1905 and 1950.,
+RS-043-015,wheel_arrangement,eight-wheeled tank locomotive,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,a new eight-wheeled type tank locomotive,
+RS-043-015,track_gauge,760 mm,mm,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"for 760 mm gauge and 5,5 t axle load, equipped with Klien-Lindner axles",
+RS-043-015,weight,design axle load 5.5 t (whole-engine weight not found),t,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"for 760 mm gauge and 5,5 t axle load, equipped with Klien-Lindner axles",
+RS-043-015,power,150 HP with MÁV standard coal,HP,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,The power of the locomotives reached 150 HP (110 kW) in case of firing with MÁV Standard coal.,
+RS-043-015,fuel_or_current,coal; wood in an early version,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"The type 70 locomotives, built first in 1905, were the same as the wood fired version.",
+RS-043-015,capacity,coal bunkers raised to 1.3 m3 on later engines,m3,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"The capacity of coal bunkers on the coal firing locomotives was increased to 1,3 m3.",
+RS-043-015,what_it_pulled,"heavy passenger, mixed and freight trains",,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"They hauled heavy passenger, mixed and freight trains.",
+RS-043-015,known_faults,trial oil firing failed and was removed after a year,,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"The oil firing was unsuccessful on the locomotives, so after one year of operation it was removed.",
+RS-043-015,survivors_today,"as told in the article: 490,057 at Nagycenk and 490,058 at Ópusztaszer; 490,039 restored (page read 2026-12-25)",,,https://pp.bme.hu/tr/article/download/1820/1085/0,engineering journal,"The 490,057 was exhibited in Nagycenk and 490,058 in Ópusztaszer.",
+RS-043-016,name,MÁV Class 242,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"One example, 242.001, survives.",
+RS-043-016,kind,steam,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,set a speed record for Hungarian steam traction of 161 kilometres per hour (100 mph).,
+RS-043-016,country,Hungary,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"MÁVAG, Budapest",
+RS-043-016,railroad,MÁV (Hungarian State Railways),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,MÁV,
+RS-043-016,maker,"MÁVAG, Budapest",,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"MÁVAG, Budapest",
+RS-043-016,first_built,1936,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"A small class of only four examples, they were built between 1936 and 1939.",
+RS-043-016,last_built,1939,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"A small class of only four examples, they were built between 1936 and 1939.",
+RS-043-016,number_built,4 (whole class),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"A small class of only four examples, they were built between 1936 and 1939.",
+RS-043-016,wheel_arrangement,4-4-4T,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,4-4-4T,
+RS-043-016,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-043-016,length,14.275 m,m,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,14.275 metres (46 ft 10.0 in),
+RS-043-016,weight,locomotive 85.4 tonnes,tonnes,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,85.4 tonnes (84.1 long tons; 94.1 short tons),
+RS-043-016,top_speed,service: 120 km/h,km/h,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,120 kilometres per hour (75 mph) (service),
+RS-043-016,top_speed,in tests: 152 km/h,km/h,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,152 kilometres per hour (94 mph) (in tests),
+RS-043-016,top_speed,record: 161 km/h (1961),km/h,1961,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,161 kilometres per hour (100 mph) (Hungarian speed record in 1961),
+RS-043-016,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,coal,
+RS-043-016,capacity,4.9 tonnes coal,tonnes,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,4.9 tonnes (4.8 long tons; 5.4 short tons),
+RS-043-016,capacity,"10,000 litres water",litres,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"10,000 litres (2,200 imp gal)",
+RS-043-016,known_faults,cracking of steel fireboxes; the later two engines had copper ones,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"The later two locomotives were fitted with copper fireboxes, owing to cracking problems with the steel.",
+RS-043-016,retired,1961,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,1961,
+RS-043-016,survivors_today,"one, 242.001 (checked 2026-12-25; stored copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/M%C3%81V_Class_242,Wikipedia,"One example, 242.001, survives.",
+RS-043-017,name,MÁV Class 301,,,https://gallery.hungaricana.hu/en/SzerencsKepeslap/1207171/,museum,"A MÁV 301 sorozatú, annak idején Európa egyik legesztétikusabb gyorsvonatú mozdonya.","The MÁV 301 series, in its time one of the most handsome express locomotives in Europe."
+RS-043-017,kind,steam,,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"The express train steam locomotive No. 301, 016 had been built in the MÁV Machine Factory in 1914.",
+RS-043-017,country,Hungary,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,List of Hungarian locomotives,
+RS-043-017,railroad,MÁV (Hungarian State Railways),,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,It was regarded as the most famous and finest-looking express train locomotive of the MÁV,
+RS-043-017,maker,MÁV Machine Factory,,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"The express train steam locomotive No. 301, 016 had been built in the MÁV Machine Factory in 1914.",
+RS-043-017,first_built,1911,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1911–1914,
+RS-043-017,last_built,1914,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1911–1914,
+RS-043-017,number_built,20 (whole class),,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,20,
+RS-043-017,what_it_pulled,express trains,,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"As express train locomotive it had been in service till 1968, after that it was converted into a heating locomotive.",
+RS-043-017,retired,"301,016 left express service in 1968",,1968,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"As express train locomotive it had been in service till 1968, after that it was converted into a heating locomotive.",
+RS-043-017,survivors_today,301.006 and one more 301 listed in Budapest (checked 2026-12-25; stored copy of 2026-09-04),,,https://en.wikipedia.org/wiki/List_of_steam_locomotives_remaining_in_Hungary,Wikipedia,301.006,
+RS-043-018,name,MÁV Class 303,,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"The largest express train steam locomotive with the number 303, 002 built by MÁVAG was completed in 1951.",
+RS-043-018,kind,steam,,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"The largest express train steam locomotive with the number 303, 002",
+RS-043-018,country,Hungary,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,List of Hungarian locomotives,
+RS-043-018,railroad,MÁV (Hungarian State Railways),,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,most famous and finest-looking express train locomotive of the MÁV,
+RS-043-018,maker,MÁVAG,,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"The largest express train steam locomotive with the number 303, 002 built by MÁVAG was completed in 1951.",
+RS-043-018,first_built,1951,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1951,
+RS-043-018,last_built,1951,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1951,
+RS-043-018,number_built,2 (whole class),,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,2,
+RS-043-018,top_speed,"highest: 158 km/h (303,002; service or trial not stated)",km/h,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,The highest speed of this locomotive was 158 km/h.,
+RS-043-018,what_it_pulled,express trains,,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"The largest express train steam locomotive with the number 303, 002",
+RS-043-018,retired,1962,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1962,
+RS-043-018,survivors_today,"303,002, owned by the Transport Museum (yearbook of 2003-2004); listed at the Hungarian Railway History Park, Budapest (checked 2026-12-25)",,,https://library.hungaricana.hu/hu/view/ORSZ_KOZL_Evkonyv_2003_2004/?pg=312,museum,"The locomotive No. 303, 002 being in the possession of the Transport Museum has been renewed",
+RS-043-019,name,ČKD C 760/90 D (Kolbenka),,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,ČKD C 760/90 d – Kolbenka č. 5,
+RS-043-019,kind,steam,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Parní lokomotivy,Steam locomotives
+RS-043-019,country,Czechoslovakia,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Výrobce – ČKD,Maker: ČKD
+RS-043-019,railroad,narrow-gauge forest railways in Slovakia,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,určen pro úzkorozchodné lesní železnice na Slovensku,intended for narrow-gauge forest railways in Slovakia
+RS-043-019,maker,ČKD,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Výrobce – ČKD,Maker: ČKD
+RS-043-019,number_built,16 (whole type),,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,bylo vyrobeno celkem 16 kusů,16 were built in total
+RS-043-019,known_faults,running qualities caused trouble in curves,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Její jízdní vlastnosti způsobovaly problémy při průjezdu oblouků,Its running qualities caused problems when going through curves
+RS-043-019,survivors_today,"No. 5 on the museum railway at Čierny Balog (undated book sample, read 2026-12-25)",,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Dnes je lokomotiva na muzejní železnici v Čierném Balogu.,Today the locomotive is on the museum railway at Čierny Balog.
+RS-043-020,name,MÁV Class 375,,,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=11,museum,The MÁV's steam engine of series no. 375 was one of the most popular engine types for local railways,
+RS-043-020,kind,steam,,,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=11,museum,The MÁV's steam engine of series no. 375,
+RS-043-020,country,Hungary,,,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=11,museum,The Hungarian Royal State Ironworks produced them in several sub-series.,
+RS-043-020,railroad,"MÁV (Hungarian State Railways), local railways",,,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=11,museum,The MÁV's steam engine of series no. 375 was one of the most popular engine types for local railways,
+RS-043-020,maker,Hungarian Royal State Ironworks,,,https://library.hungaricana.hu/hu/view/ORSZ_SKAN_SkFuz_2011_AskanzenVonat/?pg=11,museum,The Hungarian Royal State Ironworks produced them in several sub-series.,
+RS-043-020,first_built,1907,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1907–1959,
+RS-043-020,last_built,1959,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1907–1959,
+RS-043-020,number_built,596 (Wikipedia list; what is counted is not stated),,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,596,
+RS-043-020,survivors_today,"18 entries listed in Hungary, including 375.1032 at the Hungarian Railway History Park, Budapest (checked 2026-12-25; stored copy of 2026-09-04, list may be incomplete)",,,https://en.wikipedia.org/wiki/List_of_steam_locomotives_remaining_in_Hungary,Wikipedia,375.1032,
+RS-043-021,name,ČSD Class 423.0,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,objednaly ČSD lokomotivy pro místní dráhy řady 423.0,ČSD ordered class 423.0 locomotives for local lines
+RS-043-021,kind,steam,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Parní lokomotivy,Steam locomotives
+RS-043-021,country,Czechoslovakia,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,"První českomoravská továrna na stroje v Praze, ŠKODA a Adamov.","First Bohemian-Moravian Machine Works in Prague, Škoda and Adamov."
+RS-043-021,railroad,ČSD (Czechoslovak State Railways),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,magazine,Poslední lokomotivu číslo 231 ČSD převzaly 27. ledna 1947,"ČSD took over the last locomotive, number 231, on 27 January 1947"
+RS-043-021,maker,"První českomoravská továrna na stroje v Praze (later ČKD), Škoda, Adamov",,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,"První českomoravská továrna na stroje v Praze, ŠKODA a Adamov.","First Bohemian-Moravian Machine Works in Prague, Škoda and Adamov."
+RS-043-021,first_built,1921,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,magazine,První čtyři stroje vznikly v roce 1921,The first four engines were made in 1921
+RS-043-021,last_built,1947 (last engine taken over 27 January 1947),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,magazine,Poslední lokomotivu číslo 231 ČSD převzaly 27. ledna 1947,"ČSD took over the last locomotive, number 231, on 27 January 1947"
+RS-043-021,number_built,160 by 1938; last engine numbered 231,,1938,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,magazine,dosáhl počet těchto mašin čísla 160,the number of these engines reached 160
+RS-043-021,power,530 kW,kW,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,výkon 530 kW,output 530 kW
+RS-043-021,top_speed,maximum 50 km/h (design or service not stated),km/h,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Maximální rychlost byla 50 km/h,The maximum speed was 50 km/h
+RS-043-021,what_it_pulled,trains on local lines,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,magazine,jednotného typu pro místní dráhy,a standard type for local lines
+RS-043-021,retired,from the 1960s; last out of regular service in 1980,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,magazine,Poslední kus dojezdil v pravidelném provozu až v roce 1980,The last one ended regular service only in 1980
+RS-043-021,survivors_today,"423.009 and 423.094 listed at the ČD Museum, Lužná (checked 2026-12-25; stored copy of 2026-09-04)",,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,423.094,
+RS-043-022,name,ČSD Class 433.0,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,433.001 – Skaličák,
+RS-043-022,kind,steam,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Parní lokomotivy,Steam locomotives
+RS-043-022,country,Czechoslovakia,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Výrobce – ČKD Praha,Maker: ČKD Prague
+RS-043-022,railroad,ČSD (Czechoslovak State Railways),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_08_2021.pdf,magazine,ČSD,
+RS-043-022,maker,ČKD Praha,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Výrobce – ČKD Praha,Maker: ČKD Prague
+RS-043-022,number_built,60 (whole class),,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Celkem bylo vyrobeno 60 kusů.,60 were built in total.
+RS-043-022,weight,73.7 t,t,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,"hmotnost 73,7 tun",weight 73.7 tonnes
+RS-043-022,power,600 kW,kW,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,výkon 600 kW,output 600 kW
+RS-043-022,top_speed,maximum 60 km/h (design or service not stated),km/h,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Maximální rychlost byla 60 km/h,The maximum speed was 60 km/h
+RS-043-022,what_it_pulled,trains on secondary lines,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,určena pro provoz na vedlejších tratích,intended for use on secondary lines
+RS-043-022,retired,after 1980,,,https://cdn.albatrosmedia.cz/Files/Sample/24842528/,book of the day,Jejich provoz byl ukončen až po roce 1980.,Their service ended only after 1980.
+RS-043-023,name,ČSD Class 456.0,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Příběh obdivovaných Krasinů řady 456.0,The story of the admired Krasins of class 456.0
+RS-043-023,kind,steam,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Počet parních válců: 2,Number of steam cylinders: 2
+RS-043-023,country,Czechoslovakia,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Sedmadvacet strojů dodaných v letech 1928 až 1932 firmou ČKD,Twenty-seven engines delivered from 1928 to 1932 by ČKD
+RS-043-023,railroad,ČSD (Czechoslovak State Railways),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,nasazovala je hlavně do dopravy osobních vlaků do Benešova u Prahy,used them mainly on passenger trains to Benešov u Prahy
+RS-043-023,maker,"ČKD, Prague",,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Sedmadvacet strojů dodaných v letech 1928 až 1932 firmou ČKD,Twenty-seven engines delivered from 1928 to 1932 by ČKD
+RS-043-023,designer,design team led by Ing. Josef Židlický,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,konstruktéři pod vedením Ing. Josefa Židlického,designers led by Ing. Josef Židlický
+RS-043-023,first_built,1928,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Sedmadvacet strojů dodaných v letech 1928 až 1932 firmou ČKD,Twenty-seven engines delivered from 1928 to 1932 by ČKD
+RS-043-023,last_built,1932,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Sedmadvacet strojů dodaných v letech 1928 až 1932 firmou ČKD,Twenty-seven engines delivered from 1928 to 1932 by ČKD
+RS-043-023,number_built,27 (whole class),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Sedmadvacet strojů dodaných v letech 1928 až 1932 firmou ČKD,Twenty-seven engines delivered from 1928 to 1932 by ČKD
+RS-043-023,wheel_arrangement,1'D2' (2-8-4),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Uspořádání dvojkolí: 1’D 2‘,Wheel arrangement: 1’D 2‘
+RS-043-023,weight,in working order 110 t; adhesive 62.5 t,t,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Služební hmotnost: 110t,Service weight: 110 t
+RS-043-023,power,"indicated 1,650 k (metric horsepower)",k,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Indikovaný výkon: 1 650 k,"Indicated output: 1,650 hp"
+RS-043-023,top_speed,maximum 80 km/h,km/h,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Max. rychlost: 80 km/h,Max. speed: 80 km/h
+RS-043-023,top_speed,in tests: 90 km/h,km/h,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,dosahovaly rychlost 90 km/h,reached a speed of 90 km/h
+RS-043-023,what_it_pulled,passenger trains to Benešov u Prahy,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,nasazovala je hlavně do dopravy osobních vlaků do Benešova u Prahy,used them mainly on passenger trains to Benešov u Prahy
+RS-043-023,what_it_pulled,later international express trains to Bad Schandau,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,mezistátní rychlíky až do saského Bad Schandau,international express trains as far as Bad Schandau in Saxony
+RS-043-023,replaced_by,class 476.1 (first Papoušek engines),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_04_2019.pdf,magazine,Osudy Krasinů zahýbaly až první dodávky Papoušků řady 476.1.,Only the first deliveries of the class 476.1 Papoušek engines changed the fate of the Krasins.
+RS-043-024,name,ČSD Class 464.0,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_464.0,Wikipedia,Ab 1973 bis 1981 wurden die Lokomotiven der Reihe 464.0 ausgemustert.,From 1973 to 1981 the locomotives of class 464.0 were withdrawn.
+RS-043-024,kind,steam,,,"https://seznam.cd.cz/zeleznicar/zpravodajstvi/cd-ziskaly-prispevek-na-opravu-lokomotivy-usata/-34519/0,0,,/",magazine,Jednalo se o tendrovou parní lokomotivu.,It was a steam tank locomotive.
+RS-043-024,country,Czechoslovakia,,,"https://seznam.cd.cz/zeleznicar/zpravodajstvi/cd-ziskaly-prispevek-na-opravu-lokomotivy-usata/-34519/0,0,,/",magazine,pro Československé státní dráhy,for the Czechoslovak State Railways
+RS-043-024,railroad,ČSD (Czechoslovak State Railways),,,"https://seznam.cd.cz/zeleznicar/zpravodajstvi/cd-ziskaly-prispevek-na-opravu-lokomotivy-usata/-34519/0,0,,/",magazine,pro Československé státní dráhy,for the Czechoslovak State Railways
+RS-043-024,maker,ČKD (Prague-Vysočany) and Škoda (Plzeň),,,"https://seznam.cd.cz/zeleznicar/zpravodajstvi/cd-ziskaly-prispevek-na-opravu-lokomotivy-usata/-34519/0,0,,/",magazine,Parní stroj byl vyráběn v letech 1933 až 1939 ve Škodových závodech v Plzni a v ČKD v pražských Vysočanech,The engine was made from 1933 to 1939 at the Škoda works in Plzeň and at ČKD in Prague-Vysočany
+RS-043-024,first_built,1933,,,"https://seznam.cd.cz/zeleznicar/zpravodajstvi/cd-ziskaly-prispevek-na-opravu-lokomotivy-usata/-34519/0,0,,/",magazine,Parní stroj byl vyráběn v letech 1933 až 1939,The engine was made from 1933 to 1939
+RS-043-024,last_built,1939,,,"https://seznam.cd.cz/zeleznicar/zpravodajstvi/cd-ziskaly-prispevek-na-opravu-lokomotivy-usata/-34519/0,0,,/",magazine,Parní stroj byl vyráběn v letech 1933 až 1939,The engine was made from 1933 to 1939
+RS-043-024,number_built,76 (whole class),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_464.0,Wikipedia,"bestellten die ČSD insgesamt 76 Lokomotiven, welche außer von ČKD auch von Škoda in Pilsen geliefert wurden.","ČSD ordered 76 locomotives in all, supplied by Škoda in Plzeň as well as by ČKD."
+RS-043-024,what_it_pulled,express trains on lines with a lower load limit,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,určené pro rychlíkovou dopravu na tratích s menší únosností,meant for express traffic on lines with a lower load limit
+RS-043-024,retired,1973 to 1981,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_464.0,Wikipedia,Ab 1973 bis 1981 wurden die Lokomotiven der Reihe 464.0 ausgemustert.,From 1973 to 1981 the locomotives of class 464.0 were withdrawn.
+RS-043-024,survivors_today,464.001 (ŽSR) and 464.008 (ČD) named as museum engines (checked 2026-12-25; stored copy of 2025-04-08),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_464.0,Wikipedia,"Erhalten blieben die Lokomotiven 464.001 (Museumslokomotive der ŽSR), 464.008 (Museumslokomotive der ČD)","Preserved are locomotives 464.001 (museum engine of ŽSR), 464.008 (museum engine of ČD)"
+RS-043-025,name,ČSD Class 464.2,,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,posledním typem parních lokomotiv vyrobených pro ČSD,the last type of steam locomotive made for ČSD
+RS-043-025,kind,steam,,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,posledním typem parních lokomotiv vyrobených pro ČSD,the last type of steam locomotive made for ČSD
+RS-043-025,country,Czechoslovakia,,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,posledním typem parních lokomotiv vyrobených pro ČSD,the last type of steam locomotive made for ČSD
+RS-043-025,railroad,ČSD (Czechoslovak State Railways),,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,posledním typem parních lokomotiv vyrobených pro ČSD,the last type of steam locomotive made for ČSD
+RS-043-025,maker,"Škoda works, Plzeň",,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,Škodových závodů v Plzni,of the Škoda works in Plzeň
+RS-043-025,first_built,1956,,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,v roce 1956,in 1956
+RS-043-025,last_built,1956,,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,v roce 1956,in 1956
+RS-043-025,number_built,2 (whole class),,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,vyrobeny pouze dvě,only two made
+RS-043-025,what_it_pulled,"passenger trains from Jihlava to Brno, Znojmo and Prague",,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,"na vozbu osobních vlaků z Jihlavy do Brna, Znojma a Prahy","for hauling passenger trains from Jihlava to Brno, Znojmo and Prague"
+RS-043-025,what_it_pulled,the special train that carried N. S. Khrushchev from Bratislava to Marchegg,,1961,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,"stanula v čele zvláštního vlaku, který vezl N. S. Chruščova z Bratislavy do Marcheggu",it headed the special train that carried N. S. Khrushchev from Bratislava to Marchegg
+RS-043-025,retired,464.202 passed to the National Technical Museum in 1974,,1974,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,V roce 1974 byla lokomotiva předána do sbírek Národního technického muzea,In 1974 the locomotive was handed over to the collections of the National Technical Museum
+RS-043-025,survivors_today,"464.202, National Technical Museum collection (undated museum press release, read 2026-12-25)",,,https://stary-web.ntm.cz/data/tiskove-zpravy/tz-lokomotiva-464.2.pdf,museum,V roce 1974 byla lokomotiva předána do sbírek Národního technického muzea,In 1974 the locomotive was handed over to the collections of the National Technical Museum
+RS-043-026,name,ČSD Class 475.1,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_475.1,Wikipedia,dass die Baureihe 475.1 bis 1980 ausgemustert werden konnte.,that class 475.1 could be withdrawn by 1980.
+RS-043-026,kind,steam,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,Největšími provozovanými parními lokomotivami v Česku tak v současnosti je trojice „Šlechtičen“,"The largest steam locomotives running in Czechia today are thus the three ""Šlechtičny"""
+RS-043-026,country,Czechoslovakia,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,vyráběná v letech 1947–1950 Škodovými závody v Plzni,made from 1947 to 1950 by the Škoda works in Plzeň
+RS-043-026,railroad,ČSD (Czechoslovak State Railways),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_475.1,Wikipedia,von der ČSD wurden aber nur 147 Maschinen abgenommen.,but only 147 engines were accepted by ČSD.
+RS-043-026,maker,"Škoda works, Plzeň",,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,vyráběná v letech 1947–1950 Škodovými závody v Plzni,made from 1947 to 1950 by the Škoda works in Plzeň
+RS-043-026,first_built,1947,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,vyráběná v letech 1947–1950 Škodovými závody v Plzni,made from 1947 to 1950 by the Škoda works in Plzeň
+RS-043-026,last_built,1950,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,vyráběná v letech 1947–1950 Škodovými závody v Plzni,made from 1947 to 1950 by the Škoda works in Plzeň
+RS-043-026,number_built,147 (accepted by ČSD),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_475.1,Wikipedia,von der ČSD wurden aber nur 147 Maschinen abgenommen.,but only 147 engines were accepted by ČSD.
+RS-043-026,what_it_pulled,"passenger, semi-fast and express trains in hilly country",,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_475.1,Wikipedia,"Entworfen wurde sie für die Beförderung von Personen-, Eil- und Schnellzügen im hügeligen Gelände","It was designed to haul passenger, semi-fast and express trains in hilly country"
+RS-043-026,what_it_pulled,able to take a 600 t train at 100 km/h on the level,t,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_475.1,Wikipedia,"Sie waren in der Lage, einen Zug von 600 t in der Ebene mit 100 km/h zu befördern",They could haul a 600 t train on the level at 100 km/h
+RS-043-026,retired,by 1980,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_475.1,Wikipedia,dass die Baureihe 475.1 bis 1980 ausgemustert werden konnte.,that class 475.1 could be withdrawn by 1980.
+RS-043-026,why_replaced,electrification of main lines and purchase of diesel locomotives,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_475.1,Wikipedia,Mit der Elektrifizierung der wichtigsten Hauptstrecken und der Beschaffung von Diesellokomotiven,With the electrification of the main lines and the purchase of diesel locomotives
+RS-043-026,survivors_today,three working engines in Czechia as told in the news article (read 2026-12-25); others may exist,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,Největšími provozovanými parními lokomotivami v Česku tak v současnosti je trojice „Šlechtičen“,"The largest steam locomotives running in Czechia today are thus the three ""Šlechtičny"""
+RS-043-027,name,ČSD Class 477.0,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,It was a tank locomotive development of the ČSD Class 475.0 locomotive.,
+RS-043-027,kind,steam,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,Steam,
+RS-043-027,country,Czechoslovakia,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Vyráběla se v letech 1951–1952 a 1955 v ČKD ve dvou sériích.,It was made in 1951–1952 and 1955 at ČKD in two series.
+RS-043-027,railroad,ČSD (Czechoslovak State Railways),,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,ČSD,
+RS-043-027,maker,ČKD,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Vyráběla se v letech 1951–1952 a 1955 v ČKD ve dvou sériích.,It was made in 1951–1952 and 1955 at ČKD in two series.
+RS-043-027,first_built,1951,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Vyráběla se v letech 1951–1952 a 1955 v ČKD ve dvou sériích.,It was made in 1951–1952 and 1955 at ČKD in two series.
+RS-043-027,last_built,1955,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Vyráběla se v letech 1951–1952 a 1955 v ČKD ve dvou sériích.,It was made in 1951–1952 and 1955 at ČKD in two series.
+RS-043-027,number_built,60 (whole class),,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,In total 60 tank locomotives with axle arrangement 2′D′ 2′ (4-8-4) were produced in 1951-1952 and 1955.,
+RS-043-027,wheel_arrangement,4-8-4T,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,4-8-4T,
+RS-043-027,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-043-027,length,17300 mm over couplers,mm,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,17300 mm,
+RS-043-027,power,about 1590 kW,kW,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,This locomotive has 3 pistons (two on the sides and one in the middle) with an approximate power of 1590 kW,
+RS-043-027,top_speed,maximum 100 or 110 km/h (kind of speed not stated),km/h,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,100 or 110 km/h (62 or 68 mph),
+RS-043-027,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,Coal,
+RS-043-027,what_it_pulled,fast passenger trains,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Jednalo se o tendrovku určenou pro rychlou osobní dopravu,It was a tank engine meant for fast passenger traffic
+RS-043-027,known_faults,poor weight distribution; had to be modified,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,had poor weight distribution on the tender and they had to be modified.,
+RS-043-027,survivors_today,"three preserved, two of them (013 and 043) working as of 2025 (checked 2026-12-25; stored copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_477.0,Wikipedia,"Three are preserved, as of 2025 two of them were still operational (013 and 043).",
+RS-043-028,name,ČSD Class 498.0,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.0,Wikipedia,1976 wurde als letzter „Albatros“ 498.022 ausgemustert.,"In 1976 498.022 was withdrawn as the last ""Albatros""."
+RS-043-028,kind,steam,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Definitivní konec parního provozu v Československu nastal v roce 1981.,The definitive end of steam operation in Czechoslovakia came in 1981.
+RS-043-028,country,Czechoslovakia,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Šlo o první poválečnou rychlíkovou lokomotivu v ČSR.,It was the first postwar express locomotive in Czechoslovakia.
+RS-043-028,railroad,ČSD (Czechoslovak State Railways),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.0,Wikipedia,ČSD 498.001–040,
+RS-043-028,maker,"Škoda works, Plzeň",,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Vznikala v letech 1946–1947 ve Škodových závodech v Plzni.,It was built in 1946–1947 at the Škoda works in Plzeň.
+RS-043-028,first_built,1946,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Vznikala v letech 1946–1947 ve Škodových závodech v Plzni.,It was built in 1946–1947 at the Škoda works in Plzeň.
+RS-043-028,last_built,1947,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Vznikala v letech 1946–1947 ve Škodových závodech v Plzni.,It was built in 1946–1947 at the Škoda works in Plzeň.
+RS-043-028,number_built,40 (whole class),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Všech 40 kusů bylo určeno pro těžké rychlíky na hlavních tratích.,All 40 were meant for heavy express trains on main lines.
+RS-043-028,wheel_arrangement,4-8-2,,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,4-8-2,
+RS-043-028,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-043-028,top_speed,peak speeds up to 136 km/h,km/h,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.0,Wikipedia,mit Spitzengeschwindigkeiten bis zu 136 km/h.,with peak speeds of up to 136 km/h.
+RS-043-028,what_it_pulled,heavy express trains on main lines,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Všech 40 kusů bylo určeno pro těžké rychlíky na hlavních tratích.,All 40 were meant for heavy express trains on main lines.
+RS-043-028,retired,"last one, 498.022, in 1976",,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.0,Wikipedia,1976 wurde als letzter „Albatros“ 498.022 ausgemustert.,"In 1976 498.022 was withdrawn as the last ""Albatros""."
+RS-043-028,replaced_by,class T 478.3 diesel locomotives,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.0,Wikipedia,und hier von den Diesellokomotiven der Reihe T 478.3 verdrängt wurden.,and were displaced here by the class T 478.3 diesel locomotives.
+RS-043-028,survivors_today,498.022 (checked 2026-12-25; stored copy of 2025-04-09),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.0,Wikipedia,498.022 blieb erhalten und wird als betriebsfähige Museumslokomotive der ČD in Praha-Smíchov betreut.,498.022 was preserved and is looked after as a working museum engine of ČD at Praha-Smíchov.
+RS-043-029,name,ČSD Class 498.1,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,Die ČSD-Baureihe 498.1 war eine für den schweren Schnellzugdienst konzipierte Schlepptenderlokomotive,The ČSD class 498.1 was a tender locomotive designed for heavy express service
+RS-043-029,kind,steam,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,stellen den Höhepunkt des Dampflokomotivbaues,represent the high point of steam locomotive building
+RS-043-029,country,Czechoslovakia,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,der einstigen Tschechoslowakischen Staatsbahnen (ČSD).,of the former Czechoslovak State Railways (ČSD).
+RS-043-029,railroad,ČSD (Czechoslovak State Railways),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,der einstigen Tschechoslowakischen Staatsbahnen (ČSD).,of the former Czechoslovak State Railways (ČSD).
+RS-043-029,maker,"Škoda, Plzeň",,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,Škoda in Plzeň lieferte in den Jahren 1952 bis 1954 insgesamt 15 Lokomotiven an die ČSD aus.,Škoda in Plzeň delivered 15 locomotives in all to ČSD in the years 1952 to 1954.
+RS-043-029,first_built,1954,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,jíž se v roce 1954 vyrobilo 15 exemplářů,of which 15 were made in 1954
+RS-043-029,last_built,1954,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,jíž se v roce 1954 vyrobilo 15 exemplářů,of which 15 were made in 1954
+RS-043-029,number_built,15 (whole class),,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,jíž se v roce 1954 vyrobilo 15 exemplářů,of which 15 were made in 1954
+RS-043-029,wheel_arrangement,4-8-2,,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,4-8-2,
+RS-043-029,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-043-029,top_speed,"record: 162 km/h (498.106, test run, 27 August 1964)",km/h,1964,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,so erreichte die 498.106 am 27. August 1964 bei Versuchsfahrten auf dem Versuchsring Velim eine Geschwindigkeit von 162 km/h.,thus 498.106 reached a speed of 162 km/h on 27 August 1964 during test runs on the Velim test ring.
+RS-043-029,what_it_pulled,"international express trains of up to 1,000 t",t,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,Eingesetzt wurden die Lokomotiven vor allem vor den bis 1.000 t schweren internationalen Expresszügen.,"The locomotives were used above all on international expresses weighing up to 1,000 t."
+RS-043-029,retired,by summer 1973,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,und sie wurden bis Sommer 1973 ausgemustert.,and they were withdrawn by summer 1973.
+RS-043-029,retired,withdrawals began in 1972,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,"Vyřazování těchto lokomotiv ovšem začalo již v roce 1972, tedy po sedmnácti letech od vyrobení","Withdrawal of these locomotives began as early as 1972, seventeen years after they were made"
+RS-043-029,why_replaced,electrification of the main lines,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,Mit der Elektrifizierung der wichtigsten tschechoslowakischen Hauptbahnen verloren die Lokomotiven ihr Einsatzgebiet,With the electrification of the most important Czechoslovak main lines the locomotives lost their field of work
+RS-043-029,survivors_today,498.104 at Bratislava (checked 2026-12-25; stored copy of 2025-04-09),,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,Erhalten blieben die 498.104 als betriebsfähige Museumslokomotive in Bratislava Východ,Preserved are 498.104 as a working museum engine at Bratislava Východ
+RS-043-029,survivors_today,"498.106, given to the National Technical Museum in 1980",,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,"ČSD ji vyřadily v roce 1980, kdy ji předaly Národnímu technickému muzeu.","ČSD withdrew it in 1980, when they handed it to the National Technical Museum."
+RS-043-029,first_built,1952,,,https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_498.1,Wikipedia,Škoda in Plzeň lieferte in den Jahren 1952 bis 1954 insgesamt 15 Lokomotiven an die ČSD aus.,Škoda in Plzeň delivered 15 locomotives in all to ČSD in the years 1952 to 1954.
+RS-043-030,name,ČSD Class 387.0,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,mocná rychlíková „Mikáda“ řady 387.0,"the mighty express ""Mikádos"" of class 387.0"
+RS-043-030,kind,steam,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,Steam,
+RS-043-030,country,Czechoslovakia,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"Czechoslovak State Railways (Československé státní dráhy, ČSD)",
+RS-043-030,railroad,ČSD (Czechoslovak State Railways),,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"Czechoslovak State Railways (Československé státní dráhy, ČSD)",
+RS-043-030,maker,"Škoda, Plzeň",,,https://www.e15.cz/byznys/doprava-a-logistika/e15-vybira-15-nejkrasnejsich-stroju-na-ceskych-kolejich-1261591,magazine,Lokomotiva vyráběná v plzeňské Škodě mezi lety 1926 až 1937.,A locomotive made at Škoda in Plzeň between 1926 and 1937.
+RS-043-030,first_built,1926,,,https://www.e15.cz/byznys/doprava-a-logistika/e15-vybira-15-nejkrasnejsich-stroju-na-ceskych-kolejich-1261591,magazine,Lokomotiva vyráběná v plzeňské Škodě mezi lety 1926 až 1937.,A locomotive made at Škoda in Plzeň between 1926 and 1937.
+RS-043-030,last_built,1937,,,https://www.e15.cz/byznys/doprava-a-logistika/e15-vybira-15-nejkrasnejsich-stroju-na-ceskych-kolejich-1261591,magazine,Lokomotiva vyráběná v plzeňské Škodě mezi lety 1926 až 1937.,A locomotive made at Škoda in Plzeň between 1926 and 1937.
+RS-043-030,number_built,43 (whole class),,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"Forty-three of these 2,100-horsepower (1,570 kW) pacific locomotives were built by Škoda Works",
+RS-043-030,wheel_arrangement,4-6-2,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,4-6-2,
+RS-043-030,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-043-030,weight,"locomotive 89.6–92.6 tonnes, by batch",tonnes,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"89.6–92.6 tonnes, depending on the batch.",
+RS-043-030,power,"2,100 hp",hp,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"Forty-three of these 2,100-horsepower (1,570 kW) pacific locomotives were built by Škoda Works",
+RS-043-030,pulling_force,"109.00 or 98.89 kN, by batch",kN,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"109.00 or 98.89 kN (24,504 or 22,231 lbf)",
+RS-043-030,top_speed,maximum 110 km/h (kind of speed not stated),km/h,,https://www.e15.cz/byznys/doprava-a-logistika/e15-vybira-15-nejkrasnejsich-stroju-na-ceskych-kolejich-1261591,magazine,Maximální rychlost byla 110 kilometrů v hodině.,The maximum speed was 110 kilometres per hour.
+RS-043-030,top_speed,"maximum 110 or 120 km/h, by batch",km/h,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"110 or 120 km/h (68 or 75 mph), depending on the batch.",
+RS-043-030,fuel_or_current,coal,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,Coal,
+RS-043-030,what_it_pulled,heavy long-distance and international trains,,,https://www.e15.cz/byznys/doprava-a-logistika/e15-vybira-15-nejkrasnejsich-stroju-na-ceskych-kolejich-1261591,magazine,Velký výkon ji předurčoval k vedení těžkých dálkových a mezinárodních vlaků.,Its great power fitted it for heavy long-distance and international trains.
+RS-043-030,known_faults,maintenance trouble with the Gresley conjugated valve gear,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,maintenance problems with the Gresley conjugated valve gear,
+RS-043-030,retired,1967 to 1974,,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"The locomotives started to be retired in 1967, with last one being retired in 1974.",
+RS-043-030,survivors_today,"one, 387.043 (checked 2026-12-25; stored copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_387.0,Wikipedia,"One example, 387.043, has been preserved.",
+RS-043-031,name,ČSD Class 534.0,,,https://www.railtarget.eu/passenger/kremak-locomotives-bridging-the-gap-between-prewar-and-modern-steam-trains-6469.html,magazine,Locomotives of the 534.0 series were evaluated by Czechoslovak experts as very good,
+RS-043-031,kind,steam,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,Parní lokomotivy odjely do vzpomínek před 40 lety,Steam locomotives left for the realm of memories 40 years ago
+RS-043-031,country,Czechoslovakia,,,https://www.railtarget.eu/passenger/kremak-locomotives-bridging-the-gap-between-prewar-and-modern-steam-trains-6469.html,magazine,Locomotives of the 534.0 series were evaluated by Czechoslovak experts as very good,
+RS-043-031,railroad,ČSD (Czechoslovak State Railways),,,https://www.railtarget.eu/passenger/kremak-locomotives-bridging-the-gap-between-prewar-and-modern-steam-trains-6469.html,magazine,"ČSD chose exhaust injectors, which led to up to 10% fuel savings",
+RS-043-031,maker,"Škoda, Plzeň",,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,"Škodovka ji následovala v roce 1923 s nákladními lokomotivami 534.0, které vydržely ve výrobě až do roku 1947.","Škoda followed it in 1923 with the class 534.0 freight locomotives, which stayed in production until 1947."
+RS-043-031,first_built,1923,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,"Škodovka ji následovala v roce 1923 s nákladními lokomotivami 534.0, které vydržely ve výrobě až do roku 1947.","Škoda followed it in 1923 with the class 534.0 freight locomotives, which stayed in production until 1947."
+RS-043-031,last_built,1947,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,"Škodovka ji následovala v roce 1923 s nákladními lokomotivami 534.0, které vydržely ve výrobě až do roku 1947.","Škoda followed it in 1923 with the class 534.0 freight locomotives, which stayed in production until 1947."
+RS-043-031,wheel_arrangement,2-10-0,,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,2-10-0,
+RS-043-031,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-043-031,what_it_pulled,freight trains,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,nákladními lokomotivami 534.0,class 534.0 freight locomotives
+RS-043-031,known_faults,high fuel use and heavy physical work for the crew,,,https://www.railtarget.eu/passenger/kremak-locomotives-bridging-the-gap-between-prewar-and-modern-steam-trains-6469.html,magazine,consumed a lot of fuel and required operators to be in excellent physical condition,
+RS-043-031,survivors_today,"534.0301, given to the National Technical Museum in 1982 (article read 2026-12-25)",,,https://www.railtarget.eu/passenger/kremak-locomotives-bridging-the-gap-between-prewar-and-modern-steam-trains-6469.html,magazine,donated to the National Technical Museum in 1982 as a fully operational locomotive,
+RS-043-031,survivors_today,"534.0323 listed at the ČD Museum, Lužná (checked 2026-12-25; stored copy of 2026-09-04)",,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,534.0323 Kremák,
+RS-043-032,name,ČSD Class 556.0,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,Škodovka jich v letech 1951 až 1958 vyrobila 510,Škoda made 510 of them from 1951 to 1958
+RS-043-032,kind,steam,,,https://collection.sciencemuseumgroup.org.uk/objects/co8011182/model-steam-locomotive-model-steam-locomotive,museum,"prototype built 1958 (last steam locomotive supplied to CSD) by Skoda,",
+RS-043-032,country,Czechoslovakia,,,https://collection.sciencemuseumgroup.org.uk/objects/co8011182/model-steam-locomotive-model-steam-locomotive,museum,"Model steam locomotive, 1:16 scale live steam, Czechoslovak State Railways 2-10-0 No 556.0.510,",
+RS-043-032,railroad,ČSD (Czechoslovak State Railways),,,https://collection.sciencemuseumgroup.org.uk/objects/co8011182/model-steam-locomotive-model-steam-locomotive,museum,"Model steam locomotive, 1:16 scale live steam, Czechoslovak State Railways 2-10-0 No 556.0.510,",
+RS-043-032,maker,"Škoda, Plzeň (then named Závody V. I. Lenina)",,,https://www.novinky.cz/clanek/koktejl-nejsilnejsi-masina-unikla-autogenu-40360440,magazine,"roku 1954 ji vyrobila plzeňská Škodovka, pardon, Závody V. I. Lenina.","it was made in 1954 by Škoda in Plzeň, or rather the V. I. Lenin Works."
+RS-043-032,first_built,1951,,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,Škodovka jich v letech 1951 až 1958 vyrobila 510,Škoda made 510 of them from 1951 to 1958
+RS-043-032,last_built,1958,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Poslední Štokr vyjel z Plzně v květnu 1958,The last Štokr left Plzeň in May 1958
+RS-043-032,number_built,510 (whole class),,,https://ct24.ceskatelevize.cz/clanek/domaci/parni-lokomotivy-odjely-do-vzpominek-pred-40-lety-40105,magazine,Škodovka jich v letech 1951 až 1958 vyrobila 510,Škoda made 510 of them from 1951 to 1958
+RS-043-032,wheel_arrangement,2-10-0,,,https://collection.sciencemuseumgroup.org.uk/objects/co8011182/model-steam-locomotive-model-steam-locomotive,museum,"Model steam locomotive, 1:16 scale live steam, Czechoslovak State Railways 2-10-0 No 556.0.510,",
+RS-043-032,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_dr%C3%A1hy_Museum,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-043-032,weight,with tender 175 t,t,,https://www.novinky.cz/clanek/koktejl-nejsilnejsi-masina-unikla-autogenu-40360440,magazine,"I s tendrem váží 175 tun, do Jaroměře ji odtáhnou po kolejích.",With its tender it weighs 175 tonnes; it will be towed to Jaroměř by rail.
+RS-043-032,what_it_pulled,freight trains,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_19_2017.pdf,magazine,Nákladní lokomotiva vznikla v roce 1958 v tehdejším ZVIL – dnes opět ŠKODA Plzeň.,"The freight locomotive was made in 1958 at the then ZVIL, today again ŠKODA Plzeň."
+RS-043-032,known_faults,tenders were missing at first,,,https://seznam.cd.cz/assets/zeleznicar/zeleznicar_11_2018.pdf,magazine,Zkraje chyběly tendry.,At first there were no tenders.
+RS-043-032,retired,at the end of steam working in the early 1980s,,,https://www.e15.cz/byznys/doprava-a-logistika/e15-vybira-15-nejkrasnejsich-stroju-na-ceskych-kolejich-1261591,magazine,na kolejích vydržely až do ukončení parního povozu počátkem osmdesátých let.,they lasted on the rails until the end of steam working in the early 1980s.
+RS-043-032,survivors_today,"five in Czechia, one of them working, as told in the newspaper article (read 2026-12-25)",,,https://www.novinky.cz/clanek/koktejl-nejsilnejsi-masina-unikla-autogenu-40360440,magazine,"Štokrů je podle Kučery v Česku jen pět, pojízdný je jediný, vlastněný ČD.","According to Kučera there are only five Štokrs in Czechia, and only one, owned by ČD, runs."

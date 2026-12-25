@@ -1323,34 +1323,66 @@ RS-041-029,DSB litra EB (Siemens Vectron),Litra EB; DSB Vectron; Siemens Vectron
 RS-041-030,VR class Sr1,Sr1; Siperian susi; Kaalihäkki; Sähköryssä,41,electric,Finland,VR (Finnish railways),1970s,Bo'Bo',"1,524 mm",mixed-traffic; numerous; broad-gauge,2,yes,no
 RS-041-031,VR class Sr2,Sr2; Alppiruusu; Käkikello; Marsu; Möhkö; Finnish Lok 2000,41,electric,Finland,VR (Finnish railways),1990s,Bo'Bo',"1,524 mm",mixed-traffic; broad-gauge,2,no,no
 RS-041-032,VR class Sr3,Sr3; Vektori; Vekkuli; Siemens Vectron (Finland),41,electric,Finland,VR Group; also Fenniarail,2010s,,"1,524 mm",mixed-traffic; broad-gauge,2,no,yes
-RS-042-001,De Arend type,"Arend; HIJSM/HSM Arend, Snelheid, Hoop, Leeuw; The Arend",42,steam,Netherlands,Hollandsche IJzeren Spoorweg-Maatschappij (HSM),1830s,2-2-2,"1,945 mm (Dutch broad gauge)",passenger; broad-gauge; single-driver; replica,0,no,no
+RS-042-001,De Arend type,"Arend; HIJSM/HSM Arend, Snelheid, Hoop, Leeuw; The Arend",42,steam,Netherlands,Hollandsche IJzeren Spoorweg-Maatschappij (HSM),1830s,2-2-2,"1,945 mm (Dutch broad gauge)",broad-gauge; single-driver; replica,2,no,no
 RS-042-002,NS 700,NS 701-775,42,steam,Netherlands,"Staatsspoorwegen (SS), later NS",1860s,2-4-0,"1,435 mm",standard-gauge,0,no,no
-RS-042-003,HSM 'Nestor' series (nicknamed 'Tenners'),Nestor; HSM No. 89; Tenners,42,steam,Netherlands,Hollandsche IJzeren Spoorweg-Maatschappij (HSM),1880s,,,preserved,0,no,no
-RS-042-004,NS 1300 ('Grote Groene'),Grote Groene; Big Greens; SS 326,42,steam,Netherlands,Maatschappij tot Exploitatie van Staatsspoorwegen (SS); later NS,1880s,2-4-0,"1,435 mm",express; standard-gauge; preserved; numerous,0,no,no
+RS-042-003,HSM 'Nestor' series (nicknamed 'Tenners'),Nestor; HSM No. 89; Tenners,42,steam,Netherlands,Hollandsche IJzeren Spoorweg-Maatschappij (HSM),1880s,,,preserved,2,no,no
+RS-042-004,NS 1300 ('Grote Groene'),Grote Groene; Big Greens; SS 326,42,steam,Netherlands,Maatschappij tot Exploitatie van Staatsspoorwegen (SS); later NS,1880s,2-4-0,"1,435 mm",express; standard-gauge; preserved; numerous,2,yes,no
 RS-042-005,RSTM 1-5 steam tram locomotive,RSTM 2; HSM 216; HSM 215-219; NZHTM A14-A18,42,steam,Netherlands,Rijnlandsche Stoomtramweg-Maatschappij (RSTM); later HSM; taken over by HSM,1880s,Bt (0-4-0 tank),,tank; preserved,0,no,no
-RS-042-006,NS 1600 ('Rhijnboog'),Rhijnboog; NRS 101-109; NRS 107,42,steam,Netherlands,"Nederlandsche Rhijnspoorweg-Maatschappij (NRS); later HSM, SS, NCS, NS",1880s,4-4-0,"1,435 mm",standard-gauge; preserved,0,no,no
-RS-042-007,NS 7700 ('Bello'),Bello; NS 7742; HSM local-line tank engines later NS 7701-7744,42,steam,Netherlands,"HSM, later NS",1900s,0-6-0T,"1,435 mm",tank; shunting; standard-gauge; preserved,0,no,no
+RS-042-006,NS 1600 ('Rhijnboog'),Rhijnboog; NRS 101-109; NRS 107,42,steam,Netherlands,"Nederlandsche Rhijnspoorweg-Maatschappij (NRS); later HSM, SS, NCS, NS",1880s,4-4-0,"1,435 mm",standard-gauge; preserved,1,yes,no
+RS-042-007,NS 7700 ('Bello'),Bello; NS 7742; HSM local-line tank engines later NS 7701-7744,42,steam,Netherlands,"HSM, later NS",1900s,0-6-0T,"1,435 mm",tank; shunting; standard-gauge; preserved,2,no,no
 RS-042-008,NS 3600 ('Zeppelins'),Zeppelins,42,steam,Netherlands,"Nederlandsche Centraal-Spoorweg-Maatschappij (NCS); later SS, NS",1910s,4-6-0,"1,435 mm",express; standard-gauge,0,no,no
-RS-042-009,NS 3700 ('Jumbo'),Jumbo; De Jumbo; SS 731; NS 3737,42,steam,Netherlands,"Staatsspoorwegen (SS), later NS",1910s,4-6-0,"1,435 mm",express; mixed-traffic; standard-gauge; preserved; numerous,0,no,no
+RS-042-009,NS 3700 ('Jumbo'),Jumbo; De Jumbo; SS 731; NS 3737,42,steam,Netherlands,"Staatsspoorwegen (SS), later NS",1910s,4-6-0,"1,435 mm",express; mixed-traffic; standard-gauge; preserved; numerous,2,no,no
 RS-042-010,NS 6000,NS 6001-6026,42,steam,Netherlands,"Maatschappij tot Exploitatie van Staatsspoorwegen (SS), later NS",1910s,2′C2′ (4-6-4T),"1,435 mm",tank; standard-gauge,0,no,no
-RS-042-011,"HSM 500 series ('Blikken Tinus', later NS 2104)",Blikken Tinus; Tin Tinus; HSM 500 series; HSM 504; NS 2104,42,steam,Netherlands,"Hollandsche IJzeren Spoorweg-Maatschappij (HSM), later NS",1910s,,,express; preserved,0,no,no
+RS-042-011,"HSM 500 series ('Blikken Tinus', later NS 2104)",Blikken Tinus; Tin Tinus; HSM 500 series; HSM 504; NS 2104,42,steam,Netherlands,"Hollandsche IJzeren Spoorweg-Maatschappij (HSM), later NS",1910s,,,express; preserved,1,no,no
 RS-042-012,NS 3900,enlarged Jumbo,42,steam,Netherlands,Dutch Railways (NS),1920s,4-6-0,"1,435 mm",express; standard-gauge,0,no,no
-RS-042-013,NS 6300 ('De Beul'),De Beul; NS 6317; Moordenaar; Executioner; Murderer,42,steam,Netherlands,Nederlandsche Spoorwegen (NS),1930s,,,goods; tank; preserved,0,no,no
+RS-042-013,NS 6300 ('De Beul'),De Beul; NS 6317; Moordenaar; Executioner; Murderer,42,steam,Netherlands,Nederlandsche Spoorwegen (NS),1930s,,,goods; preserved,0,no,no
 RS-042-014,NS 4700,,42,steam,Netherlands,Nederlandse Spoorwegen (NS),1940s,0-8-0,"1,435 mm",goods; standard-gauge,0,no,no
 RS-042-015,NS 4000,,42,steam,Netherlands,Dutch Railways (NS),1940s,2'C (4-6-0),"1,435 mm",express; mixed-traffic; standard-gauge,0,no,no
-RS-042-017,Pays de Waes type (De Ridder),Pietje Waas; De Ridder locomotive; Antwerp-Ghent narrow-gauge locomotive,42,steam,Belgium,Antwerp-Ghent line via Sint-Niklaas and Lokeren,1840s,2-2-2ST,"1,151 mm (Wikipedia); 1.145 m (L'Avenir); 1,150 mm (OKV)",tank; narrow-gauge; single-driver; preserved,0,no,no
-RS-042-018,SNCB Type 1 (1935),SNCB Type 1; NMBS Type 1; Pacific type 1; 1.001-1.035; 101-135,42,steam,Belgium,SNCB/NMBS,1930s,4-6-2,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
-RS-042-019,SNCB Type 12 Atlantic (1939),NMBS Type 12; SNCB Atlantic; 12.001-12.006; 1201; Atlantic Notesse; La Douce,42,steam,Belgium,SNCB/NMBS,1930s,4-4-2,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
-RS-042-020,Belgian State Railways Type 10 Pacific,SNCB Type 10; NMBS Type 10; Flamme Pacific; État belge type 10; 10.018,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1910s,4-6-2,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
+RS-042-017,Pays de Waes type (De Ridder),Pietje Waas; De Ridder locomotive; Antwerp-Ghent narrow-gauge locomotive,42,steam,Belgium,Antwerp-Ghent line via Sint-Niklaas and Lokeren,1840s,2-2-2ST,"1,151 mm (Wikipedia); 1.145 m (L'Avenir); 1,150 mm (OKV)",tank; narrow-gauge; single-driver; preserved,1,no,no
+RS-042-018,SNCB Type 1 (1935),SNCB Type 1; NMBS Type 1; Pacific type 1; 1.001-1.035; 101-135,42,steam,Belgium,SNCB/NMBS,1930s,4-6-2,"1,435 mm",express; passenger; standard-gauge; preserved,2,no,no
+RS-042-019,SNCB Type 12 Atlantic (1939),NMBS Type 12; SNCB Atlantic; 12.001-12.006; 1201; Atlantic Notesse; La Douce,42,steam,Belgium,SNCB/NMBS,1930s,4-4-2,"1,435 mm",express; passenger; standard-gauge; preserved,2,no,no
+RS-042-020,Belgian State Railways Type 10 Pacific,SNCB Type 10; NMBS Type 10; Flamme Pacific; État belge type 10; 10.018,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1910s,4-6-2,"1,435 mm",express; passenger; standard-gauge; preserved,2,no,no
 RS-042-021,Belgian State Railways Type 36,SNCB Type 36; NMBS Type 36; Flamme Decapod; 4365-4500; 3600-3692,42,steam,Belgium,SNCB/NMBS (from 1926),1900s,2-10-0,"1,435 mm",goods; standard-gauge; numerous,0,no,no
-RS-042-022,Belgian State Railways Type 23 (later SNCB Type 53),SNCB Type 53; NMBS Type 53; Belgian State Railways Type 23; la cuisinière; 5620; 53.320,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1900s,0-8-0T,"1,435 mm",shunting; tank; standard-gauge; preserved; numerous,0,no,no
-RS-042-023,SNCB Type 29 (1945),SNCB Type 29; NMBS Type 29; Consolidation type 29; 29.013,42,steam,Belgium,SNCB/NMBS,1940s,2-8-0,,preserved; numerous,0,no,no
-RS-042-024,Belgian State Railways Type 51,SNCB Type 51; État belge type 51; 1152,42,steam,Belgium,Belgian State Railways,1860s,0-6-0T,standard gauge (No. 1152),shunting; tank; standard-gauge; preserved; numerous,0,no,no
-RS-042-025,Belgian State Railways Type 32,SNCB Type 44; NMBS Type 44; Type 32S; État belge type 32,42,steam,Belgium,Belgian State Railways (Chemins de fer de l'État belge),1900s,0-6-0,"1,435 mm",goods; mixed-traffic; standard-gauge; numerous,0,no,no
-RS-042-026,"Cockerill vertical-boiler shunter (""bouteille"")",Cockerill bouteille; Cockerill bottle locomotive; Cockerill à chaudière verticale; Cockerill type III; Cockerill type IV; Jojo; Micheline,42,steam,Belgium,"industrial users, such as the Patience et Beaujonc mine at Glain; Heuze-Malevez-Simon, Auvelais",1870s,,,industrial; shunting; preserved; numerous,0,no,no
-RS-042-027,Tubize 2068-2070 Hoboken works type,Tubize 2068-2070; Helena; Métallurgie Hoboken locomotive,42,steam,Belgium,Métallurgie Hoboken,1920s,0-6-0 (axle layout C),,industrial; preserved,0,no,no
-RS-042-028,SNCV two-cab standard-gauge type (No. 808),SNCV bicabine; SNCV 808; HL 808; locomotive bi-cabine vicinale,42,steam,Belgium,SNCV/NMVB (Groenendael-Overijse line),,,standard gauge,passenger; goods; standard-gauge; preserved,0,no,no
-RS-042-029,SNCV/NMVB Type 18 steam tram locomotive,NMVB type 18; SNCV type 18; HL 1066; stoomtramlocomotief type 18; tramtrekker,42,steam,Belgium,SNCV/NMVB (National Company of Light Railways),,three axles,one metre,narrow-gauge; preserved; numerous,0,no,no
-RS-042-030,Belgian State Railways Type 18,SNCB Type 18; État belge type 18; McIntosh type 18; 18.051,42,steam,Belgium,Belgian State Railways (Chemins de fer de l'État belge),1900s,4-4-0,,express; passenger; preserved; numerous,0,no,no
-RS-042-031,Belgian State Railways Type 7 (1921),Type 8 bis; SNCB Type 7; NMBS Type 7; 7.039,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1920s,4-6-0,,passenger; compound; preserved,0,no,no
+RS-042-022,Belgian State Railways Type 23 (later SNCB Type 53),SNCB Type 53; NMBS Type 53; Belgian State Railways Type 23; la cuisinière; 5620; 53.320,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1900s,0-8-0T,"1,435 mm",shunting; tank; standard-gauge; preserved; numerous,2,no,no
+RS-042-023,SNCB Type 29 (1945),SNCB Type 29; NMBS Type 29; Consolidation type 29; 29.013,42,steam,Belgium,SNCB/NMBS,1940s,2-8-0,"1,435 mm",preserved; numerous; standard-gauge,2,yes,no
+RS-042-024,Belgian State Railways Type 51,SNCB Type 51; État belge type 51; 1152,42,steam,Belgium,Belgian State Railways,1860s,0-6-0T,standard gauge (No. 1152),shunting; tank; standard-gauge; preserved; numerous,2,no,no
+RS-042-025,Belgian State Railways Type 32,État belge type 32,42,steam,Belgium,Belgian State Railways (Chemins de fer de l'État belge),1900s,0-6-0,"1,435 mm",goods; mixed-traffic; standard-gauge; numerous,0,no,no
+RS-042-026,"Cockerill vertical-boiler shunter (""bouteille"")",Cockerill bouteille; Cockerill bottle locomotive; Cockerill à chaudière verticale; Cockerill type III; Cockerill type IV; Jojo; Micheline,42,steam,Belgium,"industrial users, such as the Patience et Beaujonc mine at Glain; Heuze-Malevez-Simon, Auvelais",1870s,,,industrial; shunting; preserved; numerous,2,no,no
+RS-042-027,Tubize 2068-2070 Hoboken works type,Tubize 2068-2070; Helena; Métallurgie Hoboken locomotive,42,steam,Belgium,Métallurgie Hoboken,1920s,0-6-0 (axle layout C),,industrial; preserved,2,yes,no
+RS-042-028,SNCV two-cab standard-gauge type (No. 808),SNCV bicabine; SNCV 808; HL 808; locomotive bi-cabine vicinale,42,steam,Belgium,SNCV/NMVB (Groenendael-Overijse line),,,standard gauge,passenger; goods; standard-gauge; preserved,2,no,no
+RS-042-029,SNCV/NMVB Type 18 steam tram locomotive,NMVB type 18; SNCV type 18; HL 1066; stoomtramlocomotief type 18; tramtrekker,42,steam,Belgium,SNCV/NMVB (National Company of Light Railways),,three axles,one metre,narrow-gauge; preserved; numerous,2,yes,no
+RS-042-030,Belgian State Railways Type 18,SNCB Type 18; État belge type 18; McIntosh type 18; 18.051,42,steam,Belgium,Belgian State Railways (Chemins de fer de l'État belge),1900s,4-4-0,,express; passenger; preserved; numerous,2,no,no
+RS-042-031,Belgian State Railways Type 7 (1921),Type 8 bis; SNCB Type 7; NMBS Type 7; 7.039,42,steam,Belgium,"Belgian State Railways, later SNCB/NMBS",1920s,4-6-0,"1,435 mm",passenger; compound; preserved; standard-gauge,0,no,no
 RS-042-032,Belgian State Railways Type 25 (1884),État belge type 25; Belpaire type 25,42,steam,Belgium,Belgian State Railways,1880s,0-6-0,"1,435 mm",goods; standard-gauge; numerous,0,no,no
+RS-043-001,OKl27,OKl 27; PKP OKl27,43,steam,Poland,Polish State Railways (PKP),1920s,1'C1' (2-6-2T),,suburban; tank; passenger; numerous; preserved,0,no,no
+RS-043-002,Ty51,Ty 51,43,steam,Poland,Polish State Railways (PKP) and Polish industry,1950s,1'E (2-10-0),,goods; numerous; preserved,0,no,no
+RS-043-003,Ol49,Ol 49,43,steam,Poland,Polish State Railways (PKP),1950s,1'C1' (2-6-2),,passenger; numerous; preserved,0,no,no
+RS-043-004,Pu29,Pu 29,43,steam,Poland,Polish State Railways (PKP),,2'D1' (4-8-2),,express; passenger; preserved,0,no,no
+RS-043-005,TKt48,TKt 48,43,steam,Poland,Polish State Railways (PKP),1950s,1'D1' (2-8-2T),,tank; passenger; suburban; numerous; preserved,0,no,no
+RS-043-006,Pt47,Pt 47; nickname Petucha (Pt47-65),43,steam,Poland,Polish State Railways (PKP),1940s,1'D1' (2-8-2),,express; passenger; numerous; preserved,0,no,no
+RS-043-007,Pt31,Pt 31; DR class 19.1; ÖBB class 919,43,steam,Poland,Polish State Railways (PKP),1930s,1'D1' (2-8-2),"1,435 mm (4 ft 8½ in) standard gauge",express; passenger; standard-gauge; numerous; preserved,0,no,no
+RS-043-008,Pm36,Pm 36; Piękna Helena / Beautiful Helena (Pm36-2); DR 18 601 and 18 602,43,steam,Poland,Polish State Railways (PKP),1930s,2'C1' (4-6-2),,express; passenger; preserved,0,no,no
+RS-043-009,Ok22,Ok 22; DR class 38.45-46,43,steam,Poland,Polish State Railways (PKP),1920s,2'C (4-6-0),"1,435 mm (4 ft 8½ in) standard gauge",passenger; standard-gauge; numerous; preserved,0,no,no
+RS-043-010,Ty45,Ty 45,43,steam,Poland,Polish State Railways (PKP) and Polish industrial railways,1940s,1'E (2-10-0),,goods; numerous; preserved,0,no,no
+RS-043-011,Px48,Px 48,43,steam,Poland,Polish State Railways (PKP) narrow-gauge lines,,,750 mm (most of them),narrow-gauge; preserved,0,no,no
+RS-043-012,"TKh49 (T3A, Ferrum)",T3A; Ferrum 47; Ferrum 724; TKh; China Railways XK13,43,steam,Poland,"Polish industry (mines, ironworks, chemical works)",1940s,0-6-0T,"1,435 mm (4 ft 8½ in)",industrial; tank; standard-gauge; numerous; preserved,0,no,no
+RS-043-013,MÁV Class 424,Bivaly; Buffalo; Nurmi; 424-es,43,steam,Hungary,MÁV (Hungarian State Railways),1920s,4-8-0,,mixed-traffic; standard-gauge; preserved; numerous,0,no,no
+RS-043-014,MÁV Class 601,601 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1910s,,,goods; articulated; mountain; standard-gauge,0,no,no
+RS-043-015,MÁV Class 490 (MÁV Machine Factory type 70),490 sorozat; type 70; 70-es típus,43,steam,Hungary,MÁV local narrow gauge lines; forest and industrial railways,1900s,eight-wheeled tank locomotive,760 mm,narrow-gauge; tank; mixed-traffic; industrial; preserved; numerous,0,no,no
+RS-043-016,MÁV Class 242,242 sorozat; Coffin,43,steam,Hungary,MÁV (Hungarian State Railways),1930s,4-4-4T,"1,435 mm",express; tank; standard-gauge; preserved,0,no,no
+RS-043-017,MÁV Class 301,301 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1910s,,,express; preserved,0,no,no
+RS-043-018,MÁV Class 303,303 sorozat,43,steam,Hungary,MÁV (Hungarian State Railways),1950s,,,express; preserved,0,no,no
+RS-043-019,ČKD C 760/90 D (Kolbenka),Kolbenka; C 760/90 d; C760-90 D,43,steam,Czechoslovakia,narrow-gauge forest railways in Slovakia,,,,narrow-gauge; industrial; preserved,0,no,no
+RS-043-020,MÁV Class 375,375 sorozat,43,steam,Hungary,"MÁV (Hungarian State Railways), local railways",1900s,,,preserved; numerous,0,no,no
+RS-043-021,ČSD Class 423.0,Velký bejček; 423.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,,,tank; preserved; numerous,0,no,no
+RS-043-022,ČSD Class 433.0,Skaličák; 433.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),,,,,0,no,no
+RS-043-023,ČSD Class 456.0,Krasin; 446.0 (first number); 456.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,1'D2' (2-8-4),,express; passenger,0,no,no
+RS-043-024,ČSD Class 464.0,Ušatá; Bulík; DR 68; 464.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1930s,,,express; tank; preserved,0,no,no
+RS-043-025,ČSD Class 464.2,Rosnička; 464.202,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,,,passenger; preserved,0,no,no
+RS-043-026,ČSD Class 475.1,Šlechtična; 475.1,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1940s,,,express; passenger; preserved; numerous,0,no,no
+RS-043-027,ČSD Class 477.0,"Papoušek; Papagáj; 476.1 (first series, earlier number); 477.0",43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,4-8-4T,"1,435 mm",passenger; tank; standard-gauge; preserved,0,no,no
+RS-043-028,ČSD Class 498.0,Albatros; 498.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1940s,4-8-2,"1,435 mm",express; standard-gauge; preserved,0,no,no
+RS-043-029,ČSD Class 498.1,Albatros; 498.1,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,4-8-2,"1,435 mm",express; standard-gauge; preserved,0,no,no
+RS-043-030,ČSD Class 387.0,Mikádo; Mikado; 387.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,4-6-2,"1,435 mm",express; standard-gauge; preserved,0,no,no
+RS-043-031,ČSD Class 534.0,Kremák; 534.0; 534.03,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1920s,2-10-0,"1,435 mm",goods; standard-gauge; preserved,0,no,no
+RS-043-032,ČSD Class 556.0,Štokr; Bugatka; 556.0,43,steam,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,2-10-0,"1,435 mm",goods; standard-gauge; preserved; numerous,0,no,no

@@ -1,0 +1,133 @@
+
+## Checking (2026-12-24 22:13 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-41-check.csv. No record was removed.
+- No Danish or Finnish type before 1960 was searched for on its own; a later pass should.
+
+## Calls and gaps by record
+
+- RS-041-001: SNL prints the second maker as 'B.G. Bagnall'; read as W.G. Bagnall of Stafford, printed form kept in the value.
+- RS-041-001: Wikipedia says the three were bought from Elektrisk Bureau on a British Westinghouse design; the other two sources name British Westinghouse as supplier.
+- RS-041-001: Later ASEA (1916-17) and Skabo/NEBB (1950) locomotives on the line are other types and not included.
+- RS-041-001: No weight, power or speed found.
+- RS-041-001: searched, none found: front, three-quarter, cab, interior, drawing
+- RS-041-002: The 1914 handbook describes the express locomotives of the Kiruna-Riksgränsen electrification without printing the letter Pa; its 100 km/h figure and date match this class.
+- RS-041-002: searched, none found: side view, front, cab, interior, drawing
+- RS-041-002 (pictures): The 1906 picture titled Lokomotiv litt. Pa was not used: it predates this 1914 class, so it is another type.
+- RS-041-002 (pictures): Photographer and rights are not shown clearly, so P01 is DO NOT USE.
+- RS-041-003: The 1914 handbook gives 1,700 hp and 140 tons for the ore-train locomotives without printing the class letter; Wikipedia gives 1,200 kW and 125.8 to 136.8 t. Both kept.
+- RS-041-003: The handbook gives 16,000 volts for the contact wire against Wikipedia's 15 kV.
+- RS-041-003: Dates and numbers of Oe and Of were not found, so last_built is blank.
+- RS-041-003: searched, none found: front, three-quarter, cab, interior, drawing
+- RS-041-004: Technical figures come from Wikipedia because no maker, operator or museum page giving them could be opened.
+- RS-041-004: Wikipedia names ASEA with Thune as builder; SNL names Per Kure for the electrical equipment. SNL's version is used.
+- RS-041-004: searched, none found: side view, front, cab, interior, drawing
+- RS-041-005: The museum record for no. 101 prints '660 hk (1220 kw)'; the two figures do not match each other (possibly hp per motor), so 1,220 kW is cited from Wikipedia instead.
+- RS-041-005: Retirement: museum says the 1980s; Wikipedia's box says 1988 while its text says some Du2 stayed until 1993.
+- RS-041-005: The fetched text shows lbf with a subscript f.
+- RS-041-005: searched, none found: front, cab, interior, drawing
+- RS-041-006: Technical figures come from Wikipedia because no maker, operator or museum page giving them could be opened.
+- RS-041-006: No separate number for this double locomotive's total power was found; the source gives power per section.
+- RS-041-006: The parallel El 4 (1925, Hamar/Thune/NEBB, 5 built) is a separate type and has no record here.
+- RS-041-006: searched, none found: side view, front, cab, interior, drawing
+- RS-041-006 (pictures): Photographer unknown on a public-domain tag, so P01 is DO NOT USE.
+- RS-041-007: Technical figures come from Wikipedia because no maker, operator or museum page giving them could be opened.
+- RS-041-007: Wikipedia's box starts the build dates at 1927; SNL says nine came in 1926-1927, which is used.
+- RS-041-007: searched, none found: side view, front, cab, interior, drawing
+- RS-041-007 (pictures): P01 comes from another website with a public-domain tag that does not show who released it, so it is DO NOT USE.
+- RS-041-008: Wikipedia disagrees with itself: box build dates 1929-1956 but text says three Ua were ordered to be built in 1926; box power 610 kW but text 515 kW for early units. The box power is used.
+- RS-041-008: The UIC code Co' is Wikipedia's; not confirmed elsewhere, and other descriptions of the class may give C.
+- RS-041-008: Counted under Sweden because it was first built for SJ. No page says whether SNL's 30 El 10 are inside Wikipedia's 152.
+- RS-041-008: searched, none found: front, cab, interior, drawing
+- RS-041-009: Technical figures come from Wikipedia because no maker, operator or museum page giving them could be opened.
+- RS-041-009: Wikipedia also lists AEG and Per Kure among the builders; SNL's Thune and NEBB used.
+- RS-041-009: searched, none found: side view, front, cab, interior, drawing
+- RS-041-010: Whole record rests on Wikipedia; no museum, maker or journal page on this class could be found and opened.
+- RS-041-010: searched, none found: side view, cab, interior, drawing
+- RS-041-011: Power differs: SNL 736 kW, Wikipedia 712 kW. Both kept.
+- RS-041-011: Technical figures come from Wikipedia because no maker, operator or museum page giving them could be opened.
+- RS-041-011: searched, none found: front, cab, interior, drawing
+- RS-041-012: Technical figures come from Wikipedia because no maker, operator or museum page giving them could be opened.
+- RS-041-012: Last withdrawal: SNL 1997, Wikipedia 1998. Survivors: SNL names two, Wikipedia says four. Both kept.
+- RS-041-012: Wikipedia's El 13 article says a type was 'popular among its crew but unsuitable for journeys in heavy snow'; the subject (El 11 or El 13) was not certain from the fetched excerpt, so neither known_faults nor crew_opinion was filled.
+- RS-041-012: searched, none found: side view, front, cab, interior, drawing
+- RS-041-013: Whole record rests on Wikipedia, which gives both 1953 and 1954 for the first delivery; the sentence naming the first batch (1953) is used.
+- RS-041-013: The page says the remaining Dm3 'will be retired in 2011', a plan and not an outcome, so retired is blank.
+- RS-041-013: Norway's El 12 (built by Motala with ASEA equipment, 8 sections, SNL) is a related type for NSB and is only listed as a similar name; it is not counted here.
+- RS-041-013: searched, none found: side view, front, cab, interior, drawing
+- RS-041-013 (pictures): A second Dm3 picture was found with a GFDL license only, so it was not used.
+- RS-041-014: The museum's maker line for no. 820 (NOHAB, ASEA and the Falun works, 1953) came back once with 'och' and once with 'and', so it is not quoted; the sentence about several workshops is quoted instead.
+- RS-041-014: Wikipedia remarks that others regarded rod drive as obsolete at the time; not treated as a fault.
+- RS-041-014: The museum has two engines, Da 820 and Da 888; Wikipedia says one is preserved.
+- RS-041-014: searched, none found: three-quarter, cab, interior, drawing
+- RS-041-015: Weight differs: museum 62 tonnes, Wikipedia 65 t. Both kept.
+- RS-041-015: searched, none found: side view, front, cab, interior, drawing
+- RS-041-016: Technical figures come from Wikipedia because no maker, operator or museum page giving them could be opened.
+- RS-041-016: searched, none found: side view, front, cab, interior, drawing
+- RS-041-017: Wikipedia is the only opened source for the fields marked so; no better page could be opened.
+- RS-041-017: One Rb1 was rebuilt with thyristors in 1965 as Rb1T (Wikipedia); kept inside this record.
+- RS-041-017: Survivors not found; Wikipedia says parts of 1005 went into a maintenance vehicle later scrapped.
+- RS-041-017: searched, none found: side view, front, cab, interior, drawing
+- RS-041-017 (pictures): A 1964 picture of No. 1002 has a public-domain tag but an unknown author, so it was not used.
+- RS-041-018: Museum says SJ bought 360 Rc locomotives up through 1988 across all variants; only the 20 Rc1 are counted here.
+- RS-041-018: Rc2, Rc3, Rc5, Rc6 have no own record in this batch (ID limit); Rc4 is RS-041-019 and Rm is RS-041-020.
+- RS-041-018: Wikipedia says speed was raised from 130 to 135 km/h.
+- RS-041-018: svt.se page on 50 years of the Rc refused automated reading; skipped.
+- RS-041-018: Museum page came as a stored copy with unknown date; date checked = date opened.
+- RS-041-018: searched, none found: side view, front, cab, interior, drawing
+- RS-041-018 (pictures): A 1967 picture of No. 1007 on Flickr was not used: it is not clear that the uploader held the rights.
+- RS-041-019: Wikipedia is the only opened source for the fields marked so; no better page could be opened.
+- RS-041-019: Amtrak link: history.amtrak.com says the Rc4 design 'became the basis for the Amtrak dual cab AEM-7'; railfan.com gives the 1976-77 dates.
+- RS-041-019: maker taken from ASEA as designer (Amtrak) and builder (Wikipedia infobox 'ASEA').
+- RS-041-019: Wikipedia: two units scrapped after a crash; Green Cargo Rd2 rebuilds not covered.
+- RS-041-019: searched, none found: front, cab, interior, drawing
+- RS-041-020: Wikipedia is the only opened source for the fields marked so; no better page could be opened.
+- RS-041-020: Wikipedia: ballast, SA3 couplings and extra brakes of the ore period were removed for ordinary freight.
+- RS-041-020: Wikipedia lists 90 t without saying whether that is with ballast.
+- RS-041-020: searched, none found: side view, front, cab, interior, drawing
+- RS-041-020 (pictures): A 1977 picture of No. 1257 is marked photographer unknown, so it was not used.
+- RS-041-021: Country set to Sweden because the buyer is the Kiruna-based LKAB subsidiary; the class also works in Norway.
+- RS-041-021: Train weight differs: 8,000 t (Railway Gazette, 2010) and 8,600 t (Wikipedia).
+- RS-041-021: Wikipedia mentions a price of 52 million euro for one order, not used because the quote does not show which order.
+- RS-041-021: bombardier.com press page returned only a bot-protection script; skipped.
+- RS-041-021: searched, none found: side view, front, cab, interior, drawing
+- RS-041-022: Technical figures only from Wikipedia; NSB's own 1999 booklet 'Elektrisk trekkmateriell' (brage.bibsys.no) could not be reached.
+- RS-041-022: searched, none found: side view, cab, interior, drawing
+- RS-041-023: Builder differs: Store norske leksikon says built by Thune, Wikipedia lists ASEA.
+- RS-041-023: hectorrail.com class 161 page did not load.
+- RS-041-023: searched, none found: side view, front, cab, interior, drawing
+- RS-041-023 (pictures): A 1967 picture of No. 2191 on Flickr was not used: it is not clear that the uploader held the rights.
+- RS-041-024: Technical figures only from Wikipedia, whose page is tagged as needing more citations.
+- RS-041-024: Gauge not shown in the text returned from the page, left blank.
+- RS-041-024: Survivors not clear from the sources, left blank.
+- RS-041-024: searched, none found: side view, front, cab, interior, drawing
+- RS-041-024 (pictures): A second picture of No. 2202 has a GFDL license only, so it was not used.
+- RS-041-025: First deliveries: 1981 (Store norske leksikon) or 1982 (Wikipedia).
+- RS-041-025: Wikipedia still names NSB as owner; not relied on for the present.
+- RS-041-025: searched, none found: front, cab, interior, drawing
+- RS-041-026: Norske tog's table reads value first, label second ('160 Maximum speed km/h'); a checker should confirm the pairing. It also reads '16 Motor vehicles', which was not used.
+- RS-041-026: Norske tog says made in Switzerland; Store norske leksikon and Wikipedia also name Adtranz Strømmen in Norway. SNL quote: De er bygget i 1996–1997 av Adtranz, ABB Strømmen (Strømmens Verksted), og ABB Verkehrssysteme (Sveits).
+- RS-041-026: Wikipedia's 'approximately 700 million' for 22 units omitted because the quote shows no currency.
+- RS-041-026: searched, none found: side view, front, cab, interior, drawing
+- RS-041-027: Last delivery: 1992 (Ingeniøren) or 1992-93 (Wikipedia).
+- RS-041-027: Some went to Railion and to Bulgarian operators; their present state was not checked, so survivors lists only the museum engine.
+- RS-041-027: searched, none found: side view, front, cab, interior, drawing
+- RS-041-028: Power, weight and speed left blank: found only on hobby and model sites or in search snippets.
+- RS-041-028: 'Siemens Mobility' in the quote is the maker's later name; value given as Siemens.
+- RS-041-028: searched, none found: front, cab, interior, drawing
+- RS-041-029: The Vectron itself was not first built for Denmark; this record covers only DSB's own class EB.
+- RS-041-029: Several dsb.dk pages failed to load, so completion of deliveries could not be cited; last_built and survivors left blank.
+- RS-041-029: A DSB note (trm.dk) plans 42 in stock from 2023 but does not name the type; not cited.
+- RS-041-029: searched, none found: front, cab, interior, drawing
+- RS-041-030: Technical figures only from Wikipedia. Its infobox lists '1971, 1973–1985, 1993, 1995' as build dates; text says deliveries began September 1973, so 1973 used.
+- RS-041-030: Wikipedia also says 110 in use, which does not fit withdrawals; not used.
+- RS-041-030: The VR sale notice's year 2023 is taken from the page address (28 March 2023).
+- RS-041-030: searched, none found: front, cab, interior, drawing
+- RS-041-031: 18.5 m may be the length of the Swiss original; both values kept.
+- RS-041-031: Moottori calls 280,000 Nm the torque; Wikipedia gives 280 kN tractive effort; only the latter used.
+- RS-041-031: Moottori credits the styling to Pininfarina; no full literal quote obtained, so designer left blank.
+- RS-041-031: searched, none found: side view, cab, interior, drawing
+- RS-041-032: Belongs to Siemens' Vectron family; filed as Finland's own broad-gauge class.
+- RS-041-032: First example shown in Finland January 2016 (Siemens press release); revenue service from 31 May 2017 (Railway Gazette).
+- RS-041-032: Wheel arrangement not stated on any opened page, left blank.
+- RS-041-032: searched, none found: side view, front, cab, interior, drawing
