@@ -103,7 +103,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Larry D. Moore
   - Credit line: Larry D. Moore, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Old_No_9_Trail_Boerne_Texas_2026.jpg>
-  - Saved as: files/04-014-P1 (stories 04-014, 04-016)
+  - Saved as: files/04-014-P1 (stories 04-014)
 - **Welfare-tx2016-35(nicolaus-zink).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Darrylpearson
@@ -481,7 +481,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Just an image guy
   - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cumberland_River_Swing_Bridge.jpg>
-  - Saved as: files/11-008-P1 (stories 11-008, 11-017)
+  - Saved as: files/11-008-P1 (stories 11-008)
 - **Naid 2070653020 Sketch of the Vicinity of Grenada, Mississippi 01.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1178,12 +1178,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dquai, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_No.353_in_Ciaotou_Sugar_Factory.jpg>
   - Saved as: files/150-016-P1 (stories 150-016)
-- **TSC HR-30G locomotive No. 13 Xinying Taiwan 2026 03 28.jpg**
-  - License: CC0
-  - Rights holder: The Nature Box
-  - Credit line: The Nature Box, CC0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:TSC_HR-30G_locomotive_No._13_Xinying_Taiwan_2026_03_28.jpg>
-  - Saved as: files/150-017-P1 (stories 150-017)
 - **1882 Spuyten Duyvil train wreck contemporary illustration.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -9560,18 +9554,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer (Alleinverlag Friedrich Haack), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_von_Bad_Aibling,_um_1900.png>
   - Saved as: files/97-011-P2 (stories 97-011)
-- **Arlbergbahn km122p6 BauSchmiedtobevia Arlbergbahn05 01 cropped.jpg**
-  - License: CC BY 4.0
-  - Rights holder: German Wolf
-  - Credit line: German Wolf, CC BY 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Arlbergbahn_km122p6_BauSchmiedtobevia_Arlbergbahn05_01_cropped.jpg>
-  - Saved as: files/98-004-P1 (stories 98-004)
-- **Arlbergbahn km121p6 BauHoelltobel Kronberger Arlbergbahn04 01 cropped.jpg**
-  - License: CC BY 4.0
-  - Rights holder: German Wolf
-  - Credit line: German Wolf, CC BY 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Arlbergbahn_km121p6_BauHoelltobel_Kronberger_Arlbergbahn04_01_cropped.jpg>
-  - Saved as: files/98-004-P2 (stories 98-004)
 - **T-Jenbach-Achenseebahn-3.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: SchiDD
