@@ -2006,6 +2006,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stephen Craven / Cheddleton station, south end / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cheddleton_station,_south_end_geograph-2761119-by-Stephen-Craven.jpg>
   - Saved as: files/192-036-P1 (stories 192-036)
+- **London Pneumatic Despatch testing.JPG**
+  - License: Public domain
+  - Rights holder: Alfred E Beach
+  - Credit line: Alfred E Beach, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:London_Pneumatic_Despatch_testing.JPG>
+  - Saved as: files/192-038-P1 (stories 192-038)
+- **London Pneumatic Despatch Co - Extension of the new mode of sending parcels.jpg**
+  - License: Public domain
+  - Rights holder: Jen Eyck
+  - Credit line: Jen Eyck, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:London_Pneumatic_Despatch_Co_-_Extension_of_the_new_mode_of_sending_parcels.jpg>
+  - Saved as: files/192-038-P2 (stories 192-038)
 - **Mount Pleasant Eastbound.jpg**
   - License: CC BY 2.0
   - Rights holder: kitmasterbloke
@@ -2762,6 +2774,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Frans Berkelaar, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Traxx_2839_-_B-Logistics_-_Viaduct_Moresnet_-_Belgi%C3%AB_(30207921376).jpg>
   - Saved as: files/202-032-P2 (stories 202-032)
+- **SNCB Autorail type 551 at Train World (DSC 0428).jpg**
+  - License: CC BY 4.0
+  - Rights holder: Trougnouf (Benoit Brummer)
+  - Credit line: Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SNCB_Autorail_type_551_at_Train_World_(DSC_0428).jpg>
+  - Saved as: files/202-036-P1 (stories 202-036)
 - **Gara de Nord 1872.jpg**
   - License: Public domain
   - Rights holder: Carol Szathmari
@@ -3326,6 +3344,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Perth_tram_3,_opening_day_-1899.jpg>
   - Saved as: files/211-012-P1 (stories 211-012)
+- **Electric trams, George Street, David Jones corner from The Powerhouse Museum Collection.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (The Powerhouse Museum)
+  - Credit line: Unknown author (The Powerhouse Museum), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Electric_trams,_George_Street,_David_Jones_corner_from_The_Powerhouse_Museum_Collection.jpg>
+  - Saved as: files/211-013-P1 (stories 211-013)
+- **Electric Tram, George Street, David Jones Corner from The Powerhouse Museum Collection.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (The Powerhouse Museum)
+  - Credit line: Unknown author (The Powerhouse Museum), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Electric_Tram,_George_Street,_David_Jones_Corner_from_The_Powerhouse_Museum_Collection.jpg>
+  - Saved as: files/211-013-P2 (stories 211-013)
 - **Horse drawn trolley at Toronto, NSW, (n.d.) (Photographerː Ralph Snowball).jpg**
   - License: Public domain
   - Rights holder: Ralph Snowball
@@ -3380,6 +3410,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kalgoorlie_railway_station,_2016_(01).jpg>
   - Saved as: files/211-039-P2 (stories 211-039)
+- **Quorn-Railway-Station.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Kerry Raymond
+  - Credit line: Kerry Raymond, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Quorn-Railway-Station.JPG>
+  - Saved as: files/212-001-P1 (stories 212-001, 64-030)
 - **Walhalla 1910 first train.jpg**
   - License: Public domain
   - Rights holder: W. Lee
@@ -3415,7 +3451,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: nzsteam
   - Credit line: nzsteam, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bendigo_Birney_tram_30_westbound_on_Pall_Mall,_passing_the_Beehive_Building_(2016).jpg>
-  - Saved as: files/212-007-P1 (stories 212-007, 212-008)
+  - Saved as: files/212-007-P1 (stories 212-007, 212-008, 212-010)
 - **Birney30-Bendigo.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: William Adams
@@ -3434,18 +3470,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Geogast, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Carlos_Gomes_%E2%80%A2_plataforma.jpg>
   - Saved as: files/212-014-P2 (stories 212-014)
+- **StateLibQld 1 49484 Workers at Ipswich Railway Workshops, ca. 1913.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
+  - Saved as: files/212-016-P1 (stories 212-016, 212-018)
 - **StateLibQld 1 48944 - Rolls-Royce Eagle from Ross and Keith Smith's Vickers Vimy, 1920.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_48944_-_Rolls-Royce_Eagle_from_Ross_and_Keith_Smith%27s_Vickers_Vimy,_1920.jpg>
   - Saved as: files/212-018-P1 (stories 212-018)
-- **StateLibQld 1 49484 Workers at Ipswich Railway Workshops, ca. 1913.jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: John Oxley Library, State Library of Queensland, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_49484_Workers_at_Ipswich_Railway_Workshops,_ca._1913.jpg>
-  - Saved as: files/212-018-P2 (stories 212-018)
 - **Steam locomotive Victoria and tram in Lambton Quay 1879.jpg**
   - License: Public domain
   - Rights holder: James Bragge
@@ -3475,7 +3511,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Philip Mallis
   - Credit line: Philip Mallis, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Heritage_administration_building_at_Essendon_Tram_Depot,_Travancore.jpg>
-  - Saved as: files/212-031-P1 (stories 212-031)
+  - Saved as: files/212-031-P1 (stories 212-031, 213-025)
 - **B2-class tram running a down route 59 service, Essendon (31177339678).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Philip Mallis
@@ -3494,6 +3530,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Orderinchaos, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Essendon_station_platforms_2018.jpg>
   - Saved as: files/212-034-P2 (stories 212-034)
+- **W class tram c1942.jpg**
+  - License: Public domain
+  - Rights holder: Argus, Melbourne
+  - Credit line: Argus, Melbourne, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:W_class_tram_c1942.jpg>
+  - Saved as: files/212-037-P1 (stories 212-037, 213-008, 213-032)
 - **Station building, Semarang Tawang Station, 2025 (01).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Bahnfrend
@@ -3602,6 +3644,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Marcus Wong (Wongm), CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fairfield-station-from-footbridge.jpg>
   - Saved as: files/213-022-P2 (stories 213-022)
+- **Essendon tram depot, 2013.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Liamdavies
+  - Credit line: Liamdavies, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Essendon_tram_depot,_2013.JPG>
+  - Saved as: files/213-025-P2 (stories 213-025)
+- **W2 class tram No 350 turning from Spencer Street into Flinders Street 1978.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: John Ward
+  - Credit line: John Ward, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:W2_class_tram_No_350_turning_from_Spencer_Street_into_Flinders_Street_1978.jpg>
+  - Saved as: files/213-025-P3 (stories 213-025)
 - **Parramatta-NSW-RailwayStation.jpg**
   - License: Public domain
   - Rights holder: OAlexander
@@ -4027,7 +4081,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Illustrated London News, 1852; uploaded by Honbicot
   - Credit line: Illustrated London News, 1852; uploaded by Honbicot, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kings_Cross_ILN_1852.jpg>
-  - Saved as: files/33-003-P1 (stories 33-003)
+  - Saved as: files/33-003-P1 (stories 33-003, 33-021, 34-008)
 - **Paddington Station in 1854 – Illustrated London News.jpg**
   - License: Public domain
   - Rights holder: Unknown author (Illustrated London News, 1854)
@@ -4082,12 +4136,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (The Illustrated London News, 27 December 1862), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Baker_Street_tube_station,_1862.jpg>
   - Saved as: files/33-025-P2 (stories 33-025)
+- **Ffestiniog PDold 5.jpg**
+  - License: Public domain
+  - Rights holder: Unknown author (Festiniog Railway Archive)
+  - Credit line: Unknown author (Festiniog Railway Archive), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ffestiniog_PDold_5.jpg>
+  - Saved as: files/33-027-P1 (stories 33-027, 33-032, 33-040)
 - **The great Gantry (Charing Cross Station) 1906, RP-P-1979-118.jpg**
   - License: CC0
   - Rights holder: Muirhead Bone; Rijksmuseum
   - Credit line: Muirhead Bone; Rijksmuseum, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_great_Gantry_(Charing_Cross_Station)_1906,_RP-P-1979-118.jpg>
   - Saved as: files/33-028-P1 (stories 33-028)
+- **Crystal Palace Athmosperic Rly.1864.jpeg**
+  - License: Public domain
+  - Rights holder: Unknown author, signed T. W.
+  - Credit line: Unknown author, signed T. W., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Crystal_Palace_Athmosperic_Rly.1864.jpeg>
+  - Saved as: files/33-030-P1 (stories 33-030)
 - **The city terminus of the south-eastern railway. Wellcome L0028496.jpg**
   - License: CC BY 4.0
   - Rights holder: L. H. Michael; Wellcome Collection
@@ -4106,6 +4172,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: R. C. Hulme (The Illustrated London News, 15 February 1868), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:St_Pancras_station_train_shed_under_construction_in_1868_full_page.jpg>
   - Saved as: files/33-039-P1 (stories 33-039)
+- **Ffestiniog PDold 1.jpg**
+  - License: Public domain
+  - Rights holder: John Owen
+  - Credit line: John Owen, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ffestiniog_PDold_1.jpg>
+  - Saved as: files/33-040-P1 (stories 33-040)
+- **Little Wonder, Ffestiniog railway NLW3363955.jpg**
+  - License: Public domain
+  - Rights holder: John Thomas
+  - Credit line: John Thomas, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Little_Wonder,_Ffestiniog_railway_NLW3363955.jpg>
+  - Saved as: files/33-040-P3 (stories 33-040)
 - **Rly Ribblehead Viaduct 2 12.03.14R edited-2.jpg**
   - License: CC BY 3.0
   - Rights holder: RuthAS
@@ -6950,12 +7028,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Caleb Jenkins, CC BY 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Pichi_Richi_Railway_diesel_locomotive_NSU52_crosses_Saltia_Bridge,_near_Quorn,_South_Australia,_with_passenger_train_on_26_Oct_2019_(Caleb_Jenkins).jpg>
   - Saved as: files/64-030-P1 (stories 64-030)
-- **Quorn-Railway-Station.JPG** **SHARE-ALIKE**
-  - License: CC BY-SA 3.0
-  - Rights holder: Kerry Raymond
-  - Credit line: Kerry Raymond, CC BY-SA 3.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Quorn-Railway-Station.JPG>
-  - Saved as: files/64-030-P2 (stories 64-030)
 - **Tarcoola South Australia 2012.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Peter Bell
