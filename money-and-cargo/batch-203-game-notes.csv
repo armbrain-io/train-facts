@@ -1,0 +1,6 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Egypt,1870s,Faster trains cost more: the first express fare from Alexandria to Cairo is 35 fr. 90 and the first ordinary fare is 30 fr. 20.,,,"Sell an express ticket at a higher price beside a slower, cheaper one on the same line.",FARE-203-001 FARE-203-003,medium
+Egypt,1880s,,,,A state network with receipts of more than twice its spending in 1889: the player keeps a wide margin to invest.,ACCT-203-006,medium
+Egypt,1890s,,,"Goods fell from 2,296,996 tons in 1892 to 2,113,002 in 1893 while passengers rose from 7,047,295 to 9,301,081.","A year when freight dips but passenger numbers jump, so the player shifts trains between the two.",ACCT-203-004 ACCT-203-005,medium
+Egypt,1910s,A cab from Cairo to the Pyramids costs 40 piastres one way and 60 there and back with a 3-hour stop.,,,"Tourist packages: a day return ticket with a hotel lunch included, and cab rides priced by sight.",COST-203-013 COST-203-014 FARE-203-010,medium
+Sudan,1910s,,,,One government company that runs both trains and river steamers and shares one cash box.,ACCT-203-008,low
