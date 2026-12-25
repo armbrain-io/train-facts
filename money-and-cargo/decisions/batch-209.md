@@ -22,3 +22,11 @@
 
 ## Gaps
 - Nothing was added for 1861 to 1909 or 1919 to 1940. Sleeping car porters were not found. See leads-209.csv.
+
+## Second check
+- All 71 records were read again on the scans; every amount matched and none was removed.
+- The daily minimums of Coal and Coke passenger trainmen now cite printed page 188, which lists each job group with its amount.
+- Shop helpers at 45 cents and WAGE-131-011 at 58 cents rest on different texts and dates; the summary of WAGE-209-070 says so.
+
+## After the check
+- 71 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
