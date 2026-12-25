@@ -231,3 +231,7 @@
 - RS-016-034: searched, none found: side, front, three-quarter, interior, drawing
 - RS-016-034 (pictures): Nothing usable found in the Commons searches made for this car or its museum.
 - RS-016-034 (pictures): A 1917 picture on Commons shows a modern Pullman steel sleeping car by day, but it does not name Jamestown and is later than this car, so it is not listed.
+
+## Second pass (2026-12-24 21:28 CST)
+
+- Quotes that no checker had confirmed were reopened. Changes are at the end of batch-16-check.csv.

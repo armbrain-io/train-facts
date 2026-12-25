@@ -1,12 +1,12 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 RS-039-001,name,Shchel1 (Щэл1),,,https://rzd-museum.ru/en/museum/news/muzej-zeleznyh-dorog-rossii-otkrylas-vystavka-k-150-letiu-izobretatela-akova-gakkela,museum,"the first domestic diesel locomotive Shchel1, built according to his project.",
 RS-039-001,kind,diesel,,,https://library.istu.edu/hoe/books/locomotive.pdf,book of the day,Тепловоз Щ-т-ЭЛ—1 представляет собой дизель-электрический локомотив.,The Shch-EL-1 is a diesel-electric locomotive.
-RS-039-001,country,Soviet Union,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"The earliest model, the Shch-EL-l, was built in 1924 in Leningrad.",
-RS-039-001,railroad,Russian railways (Soviet),,,https://paperspast.natlib.govt.nz/newspapers/EP19260324.2.119,magazine,"built in Leningrad, is now being tested on the Russian railways.",
+RS-039-001,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,the Soviet Union's first diesel locomotive,
+RS-039-001,railroad,Moscow-Kursk line,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,"After trials, the locomotive worked on the Moscow-Kursk line",
 RS-039-001,maker,Baltic Shipbuilding Works,,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Тепловоз строили на Балтийском судостроительном заводе и при постройке назвали ЯГ №1 по имени его главного создателя.,The locomotive was built at the Baltic shipbuilding works and when built was called YaG No. 1 after its main creator.
 RS-039-001,maker,Putilov Plant and Baltic Shipyard,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,Putilov Plant and Baltic Shipyard,
 RS-039-001,designer,Yakov Gakkel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,Yakov Gakkel,
-RS-039-001,first_built,1924,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"The earliest model, the Shch-EL-l, was built in 1924 in Leningrad.",
+RS-039-001,first_built,1924,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,It was completed in 1924,
 RS-039-001,wheel_arrangement,1Co+Do+Co1,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_shch-el-1,Wikipedia,1Co+Do+Co1,
 RS-039-001,power,800 hp (diesel engine),hp,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,В его кузове стоял 800-сильный 10-цилиндровый двигатель от подводной лодки «Лебедь» и два лодочных же электрогенератора.,"In its body stood an 800-horsepower 10-cylinder engine from the submarine Lebed and two generators, also from a submarine."
 RS-039-001,top_speed,up to 75 km/h (source does not say design or service),km/h,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Развивал тепловоз скорость до 75 км/ч.,The locomotive reached speeds of up to 75 km/h.
@@ -19,7 +19,7 @@ RS-039-001,power,"1,030 hp (diesel engine)",hp,,https://en.wikipedia.org/wiki/So
 RS-039-002,name,Eel2 (Ээл2),,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"его локомотив переименовали в Ээл2, потому что по мощности он соответствовал паровозу типа Э","his locomotive was renamed Eel2, because in power it matched the class E steam locomotive"
 RS-039-002,kind,diesel,,,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"Die erste Diesel-elektrische Vollhahn-Güterzuglokomotive, erbaut 1924 unter der Leitung von Professor Georg Lomonossoff, Moskau.","The first diesel-electric main-line goods locomotive, built 1924 under the direction of Professor Georg Lomonossoff, Moscow."
 RS-039-002,country,Soviet Union,,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,Оба – по заказу советского правительства и русскими инженерами.,Both to the order of the Soviet government and by Russian engineers.
-RS-039-002,railroad,Russian railways (Soviet),,,https://paperspast.natlib.govt.nz/newspapers/EP19260324.2.119,magazine,"By now this locomotive has been 30,000 miles over various Russian lines.",
+RS-039-002,railroad,"USSR main lines, mostly between Moscow and Kursk",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el-2,Wikipedia,It spent the remainder of that year on several USSR mainline routes then worked mostly between Moscow and Kursk.,
 RS-039-002,maker,"Maschinenfabrik Esslingen, Germany",,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"В то время, пока на Балтийском заводе строили ЯГ №1, в Германии на заводе Esslingen строился локомотив того же типа.","While YaG No. 1 was being built at the Baltic works, a locomotive of the same type was being built in Germany at the Esslingen works."
 RS-039-002,designer,Yury Lomonosov,,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,тоже по проекту русского инженера-железнодорожника Юрия Ломоносова,also to the design of the Russian railway engineer Yury Lomonosov
 RS-039-002,first_built,1924,,,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,"erbaut 1924 unter der Leitung von Professor Georg Lomonossoff, Moskau.","built 1924 under the direction of Professor Georg Lomonossoff, Moscow."
@@ -36,7 +36,7 @@ RS-039-002,retired,1954,,,https://www.techinsider.ru/technologies/1668521-kak-ss
 RS-039-002,maker,"Maschinenfabrik Esslingen, Germany (the vehicle)",,1924,https://ekeving.se/ext/Organ/1925/05.pdf,engineering journal,die Maschinenfabrik Efslingen endlich lieferte das Fahrzeug und den Prüfstand,"the Esslingen engineering works, finally, supplied the vehicle and the test stand"
 RS-039-003,name,Eel (Ээл),,,https://www.techinsider.ru/technologies/1668521-kak-sssr-sam-sebya-operedil-neobychnaya-istoriya-pervyh-teplovozov-magistralov/,magazine,"А вот Э-ЭЛ-2 стал прототипом для серийного тепловоза Ээл, который до войны в СССР построили в количестве 46 единиц.","But the E-EL-2 became the prototype for the series diesel locomotive Eel, of which 46 were built in the USSR before the war."
 RS-039-003,kind,diesel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,Class E el (Cyrillic script: Ээл) was a Soviet diesel-electric locomotive class built between 1931 and 1941.,
-RS-039-003,country,Soviet Union,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,This E-EL-12 class was the standard diesel locomotive in the USSR before World War II.,
+RS-039-003,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,was a Soviet diesel-electric locomotive class built between 1931 and 1941.,
 RS-039-003,maker,"Kolomna Works (E-el-9 and E-el-12); Krupp, Germany (E-el-5 prototype)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,E el-5: Krupp E el-9: Kolomna Works E el-12: Kolomna Works,
 RS-039-003,first_built,1931,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,E el-5 was a prototype built in Germany in 1931.,
 RS-039-003,last_built,1941,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,was a Soviet diesel-electric locomotive class built between 1931 and 1941.,
@@ -49,16 +49,16 @@ RS-039-003,retired,last ones worked until the 1960s,,,https://www.techinsider.ru
 RS-039-003,survivors_today,none known (stored copy of 21 Dec 2026),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,None of the class is known to have been preserved.,
 RS-039-003,weight,"134 t (E-el-5, marked uncertain)",t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,E el-5: 134 t (132 long tons; 148 short tons)(?),
 RS-039-003,weight,140 t (E-el-9),t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_E_el,Wikipedia,E el-9: 140 t (138 long tons; 154 short tons),
-RS-039-004,name,VM-20 (ВМ20),,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,1 unit designated the VM-20 in 1934,
+RS-039-004,name,VM class (ВМ),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,VM or BM class diesel-electric locomotive,
 RS-039-004,kind,diesel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,"The two diesel engines were of the six cylinder, four stroke type.",
 RS-039-004,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,They were Soviet-built and based on the MAN engine used in the Soviet E el-5 locomotive.,
-RS-039-004,first_built,1934,,1934,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,1 unit designated the VM-20 in 1934,
+RS-039-004,first_built,1934,,1934,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,Build date: 1934,
 RS-039-004,number_built,1 pair of units (whole class),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,1 pair,
 RS-039-004,wheel_arrangement,2-Do-1+1-Do-2,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,2-Do-1+1-Do-2,
 RS-039-004,weight,2 x 123 tonnes,tonnes,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,2 x 123 tonnes (121 long tons; 136 short tons),
 RS-039-004,power,"2 x 1,050 hp",hp,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_VM,Wikipedia,"2 x 1,050 hp (780 kW) (diesel)",
 RS-039-005,name,"Da (Да), ALCO RSD-1",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,Для поставки в Советский Союз был выбран тепловоз RSD-1.,The RSD-1 diesel locomotive was chosen for delivery to the Soviet Union.
-RS-039-005,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"DA-Class Diesel-Electric Locomotive (1,000 Brake Horsepower), Produced by the American Locomotive Company",
+RS-039-005,kind,diesel,,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,шестиосный тепловоз с дизелем мощностью 1000 л. с. и электрической передачей постоянного тока,six-axle diesel locomotive with a 1000 hp diesel engine and direct-current electric transmission
 RS-039-005,country,Soviet Union,,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,Для поставки в Советский Союз был выбран тепловоз RSD-1.,The RSD-1 diesel locomotive was chosen for delivery to the Soviet Union.
 RS-039-005,railroad,Ashkhabad Railway (most of them),,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"В дальнейшем основная часть тепловозов Д была направлена на Ашхабадскую железную дорогу в Среднюю Азию,","Later most of the D diesel locomotives were sent to the Ashkhabad Railway in Central Asia,"
 RS-039-005,maker,"American Locomotive Company (ALCO), United States",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,"Завод «American Locomotive Company» («ALCO») построил и отправил в СССР 70 тепловозов,","The American Locomotive Company (ALCO) built and sent 70 diesel locomotives to the USSR,"
@@ -74,7 +74,7 @@ RS-039-005,what_it_pulled,"the Soviet government train to the Potsdam Conference
 RS-039-005,survivors_today,"Da20-09, in the railway museum since 1996 (checked 25 Dec 2026)",,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,Грузопассажирский тепловоз Д 20-09 поступил в музей из депо Тихорецкая в 1996 году.,Goods and passenger diesel locomotive D 20-09 came to the museum from Tikhoretskaya depot in 1996.
 RS-039-005,pulling_force,"16,000 kgf, continuous",kgf,,https://9may.rzd.ru/museum/museum_rzd.pdf,museum,сила тяги продолжительного режима 16000 кгс,"continuous tractive effort 16,000 kgf"
 RS-039-006,name,"Db (Дб), Baldwin 0-6-6-0 1000",,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,as Class Дб (Class Db),
-RS-039-006,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"DB-Class Diesel-Electric Locomotive (1,000 Brake Horsepower), Produced by the Baldwin Locomotive Works",
+RS-039-006,kind,diesel,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,diesel-electric locomotives built by Baldwin Locomotive Works in 1945.,
 RS-039-006,country,Soviet Union,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,30 of these models were built for Soviet Railways,
 RS-039-006,railroad,Soviet Railways,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,30 of these models were built for Soviet Railways,
 RS-039-006,maker,"Baldwin Locomotive Works, United States",,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,built by Baldwin Locomotive Works in 1945,
@@ -82,7 +82,7 @@ RS-039-006,first_built,June 1945,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0
 RS-039-006,last_built,August 1945,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,June-August 1945,
 RS-039-006,number_built,30 (all for Soviet Railways),,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,30 of these models were built for Soviet Railways,
 RS-039-006,wheel_arrangement,0-6-6-0,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,0-6-6-0-1000/1DE,
-RS-039-006,power,"1,000 brake horsepower",hp,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"DB-Class Diesel-Electric Locomotive (1,000 Brake Horsepower), Produced by the Baldwin Locomotive Works",
+RS-039-006,power,"1,000 hp",hp,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,"746 kW (1,000 hp)",
 RS-039-006,retired,1981,,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,1981,
 RS-039-006,survivors_today,no complete engine; the cab of one was used as a shed (stored copy of 21 Dec 2026),,,https://en.wikipedia.org/wiki/Baldwin_0-6-6-0_1000,Wikipedia,All were scrapped except the cab of one unit that was used as a shed,
 RS-039-007,name,TE1 (ТЭ1),,,https://kpi.kharkov.ua/archive/Наукова_періодика/Dvs/2011_1/6.PDF,engineering journal,В июле 1947 года первый тепловоз ТЭ-1 вышел из ворот завода,In July 1947 the first TE-1 diesel locomotive left the works gates
@@ -96,13 +96,13 @@ RS-039-007,number_built,298 (whole class),,,https://en.wikipedia.org/wiki/Soviet
 RS-039-007,wheel_arrangement,Co-Co,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,Co′Co′,
 RS-039-007,length,"16,892 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,"16,892 mm (665.0 in)",
 RS-039-007,weight,123.9 t in service,t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,123.9 t (121.9 long tons; 136.6 short tons),
-RS-039-007,power,"1,000 hp",hp,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"was of the TE-1 class (1,000 hp)",
+RS-039-007,power,"1,000 hp",hp,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,"diesel engine of the D50 type with an output of 1,000 hp",
 RS-039-007,top_speed,"90 to 93 km/h, early and late engines (source does not say design or service)",km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,90–93 km/h (56–58 mph) (early/late),
 RS-039-007,capacity,"fuel 5,150 kg",kg,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,"5,150 kg (11,350 lb)",
 RS-039-007,survivors_today,"TE1-20-135, museum in Saint Petersburg (stored copy of 21 Dec 2026)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,TE1-20-135 in the museum in St. Petersburg,
 RS-039-007,first_built,March 1947 (first locomotive produced),,1947,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE1,Wikipedia,The first locomotive was produced in March 1947.,
-RS-039-008,name,TE5 (ТЭ5),,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"Diesel locomotives were to be of the TE-1, TE -2, and.TE-5 classes.",
-RS-039-008,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,is continuing its production of the TE-2 and TE-5 classes of diesel locomotives.,
+RS-039-008,name,TE5 (ТЭ5),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,"Initially, the TE5 locomotives worked in the Moscow passenger depot of the Moscow-Kursk railway.",
+RS-039-008,kind,diesel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,Diesel-electric,
 RS-039-008,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,"Initially, the TE5 locomotives worked in the Moscow passenger depot of the Moscow-Kursk railway.",
 RS-039-008,railroad,Moscow-Kursk railway; Northern Railway (testing),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,"Initially, the TE5 locomotives worked in the Moscow passenger depot of the Moscow-Kursk railway.",
 RS-039-008,railroad,Moscow-Kursk railway; Northern Railway (testing),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,They were later in 1949 sent to the depot of the Northern Railway for testing.,
@@ -114,7 +114,7 @@ RS-039-008,replaced_by,TE2 (chosen for series production instead),,,https://en.w
 RS-039-008,why_replaced,the TE2 was more modern,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,The TE5 did not go into series production because of the advent of the more modern TE2 (ТЭ2) locomotive.,
 RS-039-008,survivors_today,"TE5-20-032, Saint Petersburg (stored copy of 21 Dec 2026)",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE5,Wikipedia,Diesel loco TE5-20-032 preserved in Saint Petersburg,
 RS-039-009,name,TE2 (ТЭ2),,,https://www.techinsider.ru/technologies/1652269-lokomotiv-dlya-zolotoi-ordy-pochemu-sovetskii-teplovoz-te2-s-nostalgiei-pomnyat-v-srednei-azii/,magazine,необычный для нашей страны двухсекционный ТЭ2,"the two-unit TE2, unusual for our country"
-RS-039-009,kind,diesel,,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,Cutaway View of the TE-2-Class Diesel-Electric Locomotive Currently in Production.,
+RS-039-009,kind,diesel,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,is a class of Soviet diesel-electric locomotives built by Malyshev Factory,
 RS-039-009,country,Soviet Union,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,is a class of Soviet diesel-electric locomotives built by Malyshev Factory.,
 RS-039-009,maker,"Malyshev Factory, Kharkiv",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,"Malyshev Factory, Kharkiv, Ukraine",
 RS-039-009,first_built,1948 (prototypes),,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,Prototypes: 1948-1949 Series-built: 1950-1955,
@@ -124,7 +124,7 @@ RS-039-009,number_built,"528 pairs (text) or 527 (table), whole class",,,https:/
 RS-039-009,wheel_arrangement,Bo-Bo+Bo-Bo,,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,Bo-Bo+Bo-Bo,
 RS-039-009,length,"2 x 11,948 mm",mm,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,"2 x 11,948 mm (39 ft 2+3⁄8 in)",
 RS-039-009,weight,2 x 83.25 t,t,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,2 x 83.25 t (81.94 long tons; 91.77 short tons),
-RS-039-009,power,"2 x 1,000 hp",hp,,https://www.cia.gov/readingroom/document/cia-rdp79r01141a000200100004-3,other site,"The locomotive consists of 2 units, each of 1,000 horsepower.",
+RS-039-009,power,"2 x 736 kW (987 hp; 1,001 PS)",hp,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,"2 x 736 kW (987 hp; 1,001 PS)",
 RS-039-009,pulling_force,2 x 246 kN,kN,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,2 x 246 kN,
 RS-039-009,top_speed,93 km/h (source does not say design or service),km/h,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,93 km/h (58 mph),
 RS-039-009,survivors_today,"at least TE2-414 (Museum of Railway Technology, stored copy of 21 Dec 2026) and one in Ulaanbaatar, Mongolia",,,https://en.wikipedia.org/wiki/Soviet_locomotive_class_TE2,Wikipedia,"A TE2-414 is preserved at the Museum of Railway Technology,",

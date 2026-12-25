@@ -272,3 +272,7 @@
 - RS-003-036: searched, none found: square-on side view, cab interior, drawing
 - RS-003-036 (pictures): Commons licence, author and date details were read through the site's own data interface; every listed picture was opened and looked at.
 - RS-003-036 (pictures): Another 26040 picture with a brake van in front was opened and left out: the van hides one end.
+
+## Second pass (2026-12-24 21:28 CST)
+
+- Quotes that no checker had confirmed were reopened. Changes are at the end of batch-03-check.csv.

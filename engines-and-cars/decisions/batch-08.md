@@ -211,3 +211,7 @@
 - RS-008-036: searched, none found: square side view, front, double-flanged original wheels, drawing
 - RS-008-036 (pictures): The fact notes say original wagons had double-flanged wheels loose on short axles; the wheels here look ordinary.
 - RS-008-036 (pictures): File:Original padarn railway wagon. (28801959266).jpg shows a Padarn guard cabin on a host wagon with slate wagons partly hidden behind, so it was not used.
+
+## Second pass (2026-12-24 21:28 CST)
+
+- Quotes that no checker had confirmed were reopened. Changes are at the end of batch-08-check.csv.

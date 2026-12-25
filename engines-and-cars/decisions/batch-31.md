@@ -164,3 +164,7 @@
 - RS-031-032: Wikipedia is used for build facts because no better opened page gave them (stored copy retrieved 2026-09-04).
 - RS-031-032: searched, none found: drawing
 - RS-031-032 (pictures): Commons was searched by category and title; other sites were not searched
+
+## Second pass (2026-12-24 21:28 CST)
+
+- Quotes that no checker had confirmed were reopened. Changes are at the end of batch-31-check.csv.

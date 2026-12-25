@@ -1,0 +1,121 @@
+
+## Checking (2026-12-24 21:28 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-39-check.csv. No record was removed.
+- A second pass re-sourced facts whose pages could no longer be opened; several now rest on Wikipedia.
+
+## Calls and gaps by record
+
+- RS-039-001: Builder: the magazine names only the Baltic works, Wikipedia adds the Putilov plant; both kept.
+- RS-039-001: The 1920s-30s book does not show its author or year in the scan text.
+- RS-039-001: searched, none found: side view, cab, drawing
+- RS-039-002: The scanned 1925 journal text has machine-reading errors (siehenachsig = siebenachsig, Vollhahn = Vollbahn); quotes copy the page text.
+- RS-039-002: Wikipedia also names Hohenzollern as builder; the 1925 journal page and the magazine name Esslingen, so only Esslingen is entered.
+- RS-039-002: The article's 'first' claims are not repeated in the summary.
+- RS-039-002: searched, none found: side view, cab, drawing
+- RS-039-002 (pictures): A second archive picture of the same engine has the same unclear rights and was left out.
+- RS-039-003: The 1953 US government report gives about 27 pre-war diesel locomotives for the whole country and says E-EL-5 and E-EL-8 were built in Germany; two other sources give 46 for this class. The 46 is kept and the clash noted.
+- RS-039-003: E-el-8 is left out for lack of facts.
+- RS-039-003: The 1953 report's page text prints E-EL-5 and E-EL-8 with misread digits.
+- RS-039-003: Second pass: the page of the 1953 US government report no longer opens, so what these notes say of it is unconfirmed.
+- RS-039-003: searched, none found: three-quarter, side, front, cab, drawing
+- RS-039-003 (pictures): No Commons picture found by number (E-el-12) or class name.
+- RS-039-004: Builder left empty: no opened page states it plainly for this engine.
+- RS-039-004: Everything comes from Wikipedia, for want of anything better.
+- RS-039-004: Second pass: the number 20 in the name (VM-20) was in a 1953 government report whose page no longer opens; it is kept only as a search name.
+- RS-039-004: searched, none found: side view, cab, drawing
+- RS-039-005: The museum brochure prints the class as D or Д 20-09; other sources write Да.
+- RS-039-005: First built date left empty: sources give shipping (1945) and service dates (from March 1945), not a build date.
+- RS-039-005: Wikipedia's general RSD-1 weight (247,500 lb) differs from the museum's 121 t for the Soviet engines; the museum figure is used.
+- RS-039-005: searched, none found: side view, cab, drawing
+- RS-039-006: Weight and speed left empty: found only on fan pages.
+- RS-039-006: searched, none found: three-quarter, side, front, cab, drawing
+- RS-039-006 (pictures): No Commons picture found for the Soviet Baldwin engines.
+- RS-039-007: First engine: the 2011 engine-building journal says July 1947; the 1953 US government report says September 1946. The Ukrainian journal date is used, the clash noted.
+- RS-039-007: The copy of the RSD-1 is stated by Wikipedia ('a modified copy of the American ALCO RSD-1') and by the RZhD museum brochure, which calls the Da the prototype of the TE1.
+- RS-039-007: Second pass: the page of the 1953 US government report no longer opens, so what these notes say of it is unconfirmed.
+- RS-039-007: searched, none found: side view, cab, drawing
+- RS-039-008: The 1953 US government report says the TE-5 was still in production, against Wikipedia's two (or five) engines and no series production.
+- RS-039-008: Second pass: the page of the 1953 US government report no longer opens, so what these notes say of it is unconfirmed.
+- RS-039-008: searched, none found: side view, cab, drawing
+- RS-039-009: Number built differs inside the Wikipedia page (527 and 528 pairs); both kept.
+- RS-039-009: The magazine's explanation of the nickname 'Mongolka' uses an insulting word and is not quoted.
+- RS-039-009: searched, none found: side view, cab, drawing
+- RS-039-010: The 2011 journal's page text prints the name with the letter З in place of the digit 3; quotes copy the page.
+- RS-039-010: Railroad left empty: no opened page named one.
+- RS-039-010: searched, none found: side view, cab, drawing
+- RS-039-011: Thin record on purpose. Build date, maker and number are empty: the Russian encyclopedia page that has them would not open, and the rest are fan photo sites.
+- RS-039-011: Kind and country quotes describe the TE3, of which the same abstract calls the TE7 a modified version.
+- RS-039-011: searched, none found: side view, cab, drawing
+- RS-039-011 (pictures): A picture of TE7-013 was left out: its page data name no author.
+- RS-039-012: The magazine gives the diesel as 195 kW; Wikipedia gives the engine as 300 hp and 195 kW for the generator.
+- RS-039-012: Kaluga is in Russia; the quote shows the works, not the word Soviet.
+- RS-039-012: Its forerunner, the TU1, had two examples criticised by the state commission according to the magazine; no separate record, too few facts.
+- RS-039-012: searched, none found: side view, cab, drawing
+- RS-039-013: Filed here because this Soviet version was first delivered to the USSR, in 1958; the wider Hungarian family dates from 1954.
+- RS-039-013: The 'numerous' tag rests on the 310 total for VME1 and VME2 and on the museum's 61 for the Baltic railway alone.
+- RS-039-013: searched, none found: side view, cab, drawing
+- RS-039-014: Wikipedia is the only source used: the pages found from the maker cover later classes.
+- RS-039-014: searched, none found: side view, cab, drawing
+- RS-039-015: Covers only the first single-unit design of 1958; the twin-unit 2TE10 versions date from 1960 on and belong to the other helper's range, so their numbers, power and speeds are not entered.
+- RS-039-015: searched, none found: three-quarter, side, front, cab, drawing
+- RS-039-015 (pictures): No Commons picture found of the TE10 prototype; later 2TE10 types are not the same record.
+- RS-039-016: Kind is 'diesel' only because that is this batch's fixed category; the engine is a gas turbine, not a diesel.
+- RS-039-016: The magazine abstract does not name the class; it is matched as the first Soviet gas turbine locomotive, June 1960.
+- RS-039-016: The type of ton is not stated, so no conversion is given.
+- RS-039-016: Testing ran from 1959 into the early 1970s for this and the later GP1 together.
+- RS-039-016: searched, none found: side view, cab, drawing
+- RS-039-016 (pictures): The page names the maker as author, but does not show that the uploader could license the picture.
+- RS-039-017: Retirement and fault facts describe one museum engine, not the class.
+- RS-039-017: The museum's country is Estonia; Kolomna is a Russian town and the engine is dated 1980, so filed under Soviet Union.
+- RS-039-017: searched, none found: side view, cab, drawing
+- RS-039-018: Several figures rest on Wikipedia because no better page could be opened; replace when a museum or maker page is found.
+- RS-039-018: The series power range (1,830 to 2,040 kW depending on version) was not entered because the page does not tie a figure to the 2TE10L.
+- RS-039-018: The parent TE10 (1958 on) and 2TE10M/U versions are separate; TE10 belongs to the 1920-1959 helper.
+- RS-039-018: searched, none found: side view, cab, drawing
+- RS-039-019: Several figures rest on Wikipedia because no better page could be opened; replace when a museum or maker page is found.
+- RS-039-019: Country filed as Russia because the opened page names Russia, not the Soviet Union; the number built for the Soviet Union alone was not found on an openable page.
+- RS-039-019: The page gives both 8,200 (table) and 'over 8,000' (text).
+- RS-039-019: searched, none found: side view, cab, drawing
+- RS-039-020: Kind is set to diesel to fit the batch; it is a gas turbine locomotive, not a diesel engine.
+- RS-039-020: Every fact is from one line on the maker's own history page (list of Kolomna products), so country is read from the date and the works.
+- RS-039-020: searched, none found: side view, cab, drawing
+- RS-039-020 (pictures): The page names the maker as author, but does not show that the uploader could license the picture.
+- RS-039-021: Several figures rest on Wikipedia because no better page could be opened; replace when a museum or maker page is found.
+- RS-039-021: The design was first made for Hungarian railways (page: 'The first model of the locomotive was developed for Hungarian Railways in Hungary (HNR).'); filed here as a Soviet type that also had a Soviet railways' version.
+- RS-039-021: Two-section versions (2M62 and others) and exports are not counted in the 723.
+- RS-039-021: searched, none found: side view, cab, drawing
+- RS-039-022: Several figures rest on Wikipedia because no better page could be opened; replace when a museum or maker page is found.
+- RS-039-022: No total number built was found on an opened page.
+- RS-039-022: searched, none found: side view, cab, drawing
+- RS-039-023: Several figures rest on Wikipedia because no better page could be opened; replace when a museum or maker page is found.
+- RS-039-023: The page's table gives a gauge range up to 1,435 mm, its text up to 1,067 mm; both are kept.
+- RS-039-023: The Vietnam statement is undated on the page.
+- RS-039-023: searched, none found: side view, cab, drawing
+- RS-039-024: Several figures rest on Wikipedia because no better page could be opened; replace when a museum or maker page is found.
+- RS-039-024: The page prints one weight and one power figure for the 'double' engine; read as both sections together.
+- RS-039-024: searched, none found: front, cab, drawing
+- RS-039-025: Kolomna's history page gives the early 1970s; the exact month is from Wikipedia.
+- RS-039-025: Tractive effort left empty: the page ties 280 kN 'starting' to 160 km/h, which is unclear.
+- RS-039-025: searched, none found: side view, cab, drawing
+- RS-039-026: Sources disagree on the status of the 271 km/h run: the maker claims a world record, TechInsider says unofficial.
+- RS-039-026: searched, none found: side view, cab, drawing
+- RS-039-027: Kind is set to diesel to fit the batch; it is a gas turbine engine.
+- RS-039-027: The earlier prototype GT1-001 was made differently (from an electric engine), so its figures are not mixed in.
+- RS-039-027: The magazine says compressed gas (CNG); the maker's page says liquefied natural gas.
+- RS-039-027: The maker gives 7,355 kW hourly, the magazine 7,335 kW; hourly rating left out.
+- RS-039-027: searched, none found: side view, cab, drawing
+- RS-039-028: The maker's leaflet is a table; values were matched to labels by order and unit.
+- RS-039-028: The maker's 2008-era news item says 3,000 kW, the leaflet 2,942 kW.
+- RS-039-028: Wikipedia dates series building from 2006 with a 2002 prototype and counts 383.
+- RS-039-028: searched, none found: side view, cab, drawing
+- RS-039-029: The parent TEM7 is a separate, older type; no allowed source with its figures could be opened.
+- RS-039-029: A contract for 80 engines by 2010 is a plan, so it is not entered as number built.
+- RS-039-029: 2TE25A, 3TE25K2M and TEM23 were also looked at; each could be a further record (see the maker's site tmholding.ru).
+- RS-039-029: searched, none found: side view, cab, drawing
+- RS-039-030: The leaflet is a table; values were matched to labels by order and unit.
+- RS-039-030: searched, none found: side view, cab, drawing
+- RS-039-031: The year the first TEM9 was built was not on any opened page, so it is left empty.
+- RS-039-031: searched, none found: side view, cab, drawing
+- RS-039-032: Power differs between maker pages (2,528 hp product page; 2,400 hp news item); both kept.
+- RS-039-032: searched, none found: side view, cab, drawing

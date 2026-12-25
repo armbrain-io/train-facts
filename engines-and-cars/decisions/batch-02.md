@@ -307,3 +307,7 @@
 - RS-002-034 (pictures): The only plain OK picture is the cab view; whole-engine pictures are share-alike.
 - RS-002-034 (pictures): A very altered Wren on display in Thailand (No. 2387) was left out: its orange paint and patched parts would mislead a modeller.
 - RS-002-034 (pictures): Search depth: missing views were looked for only in Commons search and category lists, mostly by file title. No separate museum or archive drawing search was made, and a combined Commons search for cab pictures returned nothing, so 'none found' does not mean none exists.
+
+## Second pass (2026-12-24 21:28 CST)
+
+- Quotes that no checker had confirmed were reopened. Changes are at the end of batch-02-check.csv.

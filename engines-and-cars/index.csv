@@ -1228,10 +1228,10 @@ RS-038-028,Class Gr,Гр; GR; Babelsberg 750 mm 0-8-0,38,steam,Soviet Union,,194
 RS-038-029,Class P36,П36; P-36; General; Генерал,38,steam,Soviet Union,"Soviet railways, incl. the Oktyabrskaya",1950s,4-8-4,"1,524 mm",express; passenger; broad-gauge; preserved; numerous,2,no,no
 RS-038-030,Class LV,ЛВ; OR18; ОР18; OR18-01,38,steam,Soviet Union,,1950s,2-10-2,"1,524 mm",goods; broad-gauge; preserved; numerous,2,no,no
 RS-038-031,Class Kp4,Кп4; Kp-4; Кп-4; Chrzanow 750 mm,38,steam,Soviet Union,,,four driving axles (full arrangement not stated),750 mm,narrow-gauge; preserved,1,no,no
-RS-039-001,Shchel1 (Щэл1),Shch-el-1; Щ-ЭЛ-1; ЯГ №1; Гэ1; Gakkel (Hackel) locomotive,39,diesel,Soviet Union,Russian railways (Soviet),1920s,1Co+Do+Co1,,one-off; goods; preserved,2,no,no
-RS-039-002,Eel2 (Ээл2),E-el-2; Э-ЭЛ-2; Юэ001; Lomonosov diesel-electric locomotive; Lomonossoff-Lokomotive,39,diesel,Soviet Union,Russian railways (Soviet),1920s,"seven axles, five of them driven",1.524 m,one-off; goods,0,no,no
+RS-039-001,Shchel1 (Щэл1),Shch-el-1; Щ-ЭЛ-1; ЯГ №1; Гэ1; Gakkel (Hackel) locomotive,39,diesel,Soviet Union,Moscow-Kursk line,1920s,1Co+Do+Co1,,one-off; goods; preserved,2,no,no
+RS-039-002,Eel2 (Ээл2),E-el-2; Э-ЭЛ-2; Юэ001; Lomonosov diesel-electric locomotive; Lomonossoff-Lokomotive,39,diesel,Soviet Union,"USSR main lines, mostly between Moscow and Kursk",1920s,"seven axles, five of them driven",1.524 m,one-off; goods,0,no,no
 RS-039-003,Eel (Ээл),E-el; E-el-5; E-el-9; E-el-12; Э-ЭЛ-12; Ээл12,39,diesel,Soviet Union,,1930s,2-Eo-1,,,0,no,no
-RS-039-004,VM-20 (ВМ20),VM; ВМ; ВМ20; VM-20,39,diesel,Soviet Union,,1930s,2-Do-1+1-Do-2,,one-off,0,no,no
+RS-039-004,VM class (ВМ),VM; ВМ; ВМ20; VM-20,39,diesel,Soviet Union,,1930s,2-Do-1+1-Do-2,,one-off,0,no,no
 RS-039-005,"Da (Да), ALCO RSD-1",Да20; Да; Д 20; DA; ALCO RSD-1 (Soviet lend-lease),39,diesel,Soviet Union,Ashkhabad Railway (most of them),,six axles,,mixed-traffic; preserved,2,no,no
 RS-039-006,"Db (Дб), Baldwin 0-6-6-0 1000",Дб; Дб20; DB; Baldwin 0-6-6-0-1000/1DE,39,diesel,Soviet Union,Soviet Railways,,0-6-6-0,,,0,no,no
 RS-039-007,TE1 (ТЭ1),ТЭ1; ТЭ-1; TE-1; ТЭ1-20,39,diesel,Soviet Union,railways in the southern regions of the Soviet Union,1940s,Co-Co,,numerous; preserved,2,no,no
@@ -1252,7 +1252,7 @@ RS-039-021,M62,М62; M62; TE112; Taigatrommel,39,diesel,Soviet Union,Soviet Mini
 RS-039-022,TEM2,ТЭМ2; TEM2,39,diesel,Soviet Union,,1960s,Co'Co',"1,520 mm",shunting; broad-gauge,2,no,no
 RS-039-023,TU7,ТУ7; TU7; ТУ7А; TU7A,39,diesel,Soviet Union,,1970s,B'B',"750 mm to 1,067 mm in the text; up to 1,435 mm in the table",narrow-gauge; numerous,2,no,no
 RS-039-024,2TE116,2ТЭ116; 2TE116,39,diesel,Soviet Union,"Russian Railways (RZD), among others",1970s,Co-Co+Co-Co (two sections),"1,520 mm",goods; broad-gauge; numerous,1,yes,no
-RS-039-025,TEP70,ТЭП70; TEP70,39,diesel,Soviet Union,"October Railway (largest fleet), among others",,Co′Co′,"1,520 mm",passenger; broad-gauge; numerous,2,no,no
+RS-039-025,TEP70,ТЭП70; TEP70,39,diesel,Soviet Union,"October Railway (largest fleet), among others",,Co′Co′,"1,520 mm",passenger; broad-gauge; numerous,1,no,no
 RS-039-026,TEP80,ТЭП80; TEP80,39,diesel,Soviet Union,,1980s,"eight axles, (Bo′+Bo′)(Bo′+Bo′)","1,520 mm",broad-gauge; preserved,2,no,no
 RS-039-027,GT1h,ГТ1h; GT1h-002; ГТ1h-002; Gazoturbovoz,39,diesel,Russia,Russian Railways (RZD),2010s,"(2o+2o-2o+2o)+(2o+2o-2o+2o), two sections, sixteen axles",,goods,2,no,no
 RS-039-028,TEP70BS,ТЭП70БС; TEP70BS,39,diesel,Russia,,2000s,3o-3o (six axles),1520 mm,passenger; broad-gauge; numerous,2,no,no
@@ -1265,7 +1265,7 @@ RS-040-002,Aleksandrovsky Works four-axle flat wagon,чотиривісна пл
 RS-040-003,Aleksandrovsky Works open carriage-carrying wagon,открытый вагон для перевозки экипажей,40,freight car,Russia,,1850s,,,goods; wagon; open,0,no,no
 RS-040-004,Ice wagon of 1862 (vagon-lednik),вагон-ледник; изотермический вагон,40,freight car,Russia,,1860s,,,goods; wagon; covered-van,0,no,no
 RS-040-005,Kovrov and Gryazi-Tsaritsyn tank wagon,первые отечественные цистерны,40,freight car,Russia,,1870s,,,goods; wagon; tank,0,no,no
-RS-040-006,Normal goods wagon (NTV),нормальный товарный вагон; НТВ; теплушка; teplushka; normal cargo car,40,freight car,Russia,all state and private railways of Russia,1870s,two-axle (four-wheel),,goods; wagon; covered-van; four-wheel; preserved,0,no,no
+RS-040-006,Normal goods wagon (NTV),нормальный товарный вагон; НТВ; теплушка; teplushka; normal cargo car,40,freight car,Russia,all state and private railways of Russia (made standard by law in 1892),1870s,two-axle (four-wheel),,goods; wagon; covered-van; four-wheel; preserved,2,no,no
 RS-040-007,Uralvagonzavod 60-tonne gondola car of 1936,полувагон УВЗ; четырёхосный полувагон 60 т,40,freight car,Soviet Union,,1930s,four-axle (8 wheels),,goods; wagon; open,0,no,no
 RS-040-008,Bryansk Works two-axle tank wagon,двухосная цистерна Брянского завода; двовісна цистерна,40,freight car,Russia,,1880s,two-axle (four-wheel),,goods; wagon; tank; four-wheel,0,no,no
 RS-040-009,Mytishchi bogie covered wagon of 1898,чотиривісний візковий критий вагон; четырёхосный тележечный крытый вагон,40,freight car,Russia,,1890s,bogie (8 wheels),,goods; wagon; covered-van; bogie,0,no,no
@@ -1279,10 +1279,9 @@ RS-040-016,Dniprodzerzhynsk 60-tonne dump car,думпкар 60 т; вагон-�
 RS-040-017,Altai 50-ton four-axle boxcar,АВЗ крытый четырехосный вагон 50 т,40,freight car,Soviet Union,Soviet Ministry of Railways (1950 order),,"bogie (four axles, 8 wheels)",,wagon; covered-van; bogie; goods; numerous,0,no,no
 RS-040-018,Altai 60-ton boxcar,АВЗ крытый вагон 60 т,40,freight car,Soviet Union,,1950s,,,wagon; covered-van; goods; numerous,0,no,no
 RS-040-019,Soviet multi-car refrigerator unit,рефрижераторная секция; рефрижераторный поезд; refrigerator car unit,40,freight car,Soviet Union,,,,,wagon; covered-van; goods; numerous,0,no,no
-RS-040-020,120-ton coupled-type transporter (type codes 3960 and 3961),транспортер сцепного типа г/п 120 т; тип 3960; тип 3961,40,freight car,Soviet Union,,1960s,,1520 mm,wagon; well-wagon; goods; broad-gauge,0,no,no
-RS-040-021,Eight-axle frameless tank car,восьмиосная цистерна; eight-axle tank car; безрамная цистерна,40,freight car,Soviet Union,,1960s,"bogie (four two-axle trucks, 16 wheels)",,wagon; tank; bogie; goods,0,no,no
-RS-040-022,Grain hopper model 11-739,вагон-зерновоз 11-739; вагон-хоппер для зерна; KVBZ grain hopper,40,freight car,Soviet Union,,1970s,"bogie (four axles, 8 wheels)",,wagon; hopper; bogie; goods; numerous,0,no,no
-RS-040-023,Grain hopper model 19-752,вагон-зерновоз 19-752,40,freight car,Soviet Union,,,,,wagon; hopper; goods; numerous,0,no,no
+RS-040-021,Eight-axle frameless tank car,восьмиосная цистерна; eight-axle tank car; безрамная цистерна,40,freight car,Soviet Union,,1960s,eight axles (16 wheels),,wagon; tank; goods,2,no,no
+RS-040-022,Grain hopper model 11-739,вагон-зерновоз 11-739; вагон-хоппер для зерна; KVBZ grain hopper,40,freight car,Soviet Union,,1970s,"bogie (four axles, 8 wheels)",,wagon; hopper; bogie; goods,0,no,no
+RS-040-023,Grain hopper model 19-752,вагон-зерновоз 19-752,40,freight car,Soviet Union,,,,,wagon; hopper; goods,1,yes,no
 RS-040-024,Boxcar model 11-217,крытый вагон 11-217,40,freight car,Soviet Union,,1970s,"bogie (four axles, 8 wheels)",,wagon; covered-van; bogie; goods,0,no,no
 RS-040-025,Gondola model 12-119,полувагон 12-119,40,freight car,Soviet Union,,1980s,"bogie (four axles, 8 wheels)",,wagon; open; bogie; goods,0,no,no
 RS-040-026,Gondola model 12-196-01,полувагон 12-196-01,40,freight car,Russia,Russian Railways,2000s,,,wagon; open; goods,0,no,no
@@ -1290,5 +1289,37 @@ RS-040-027,Mineral fertilizer hopper model 19-9835,вагон-хоппер 19-98
 RS-040-028,Drop-bottom gondola model 12-9853,полувагон 12-9853,40,freight car,Russia,,,,,wagon; open; goods,0,no,no
 RS-040-029,Solid-bottom gondola model 12-9869,полувагон с глухим кузовом 12-9869,40,freight car,Russia,,,,,wagon; open; goods,0,no,no
 RS-040-030,Articulated hopper type 19-6978 and 19-6978-01,19-6978-01; сочлененный вагон-хоппер,40,freight car,Russia,,,"articulated, six axles (12 wheels)",,wagon; hopper; articulated; bogie; goods,0,no,no
-RS-040-031,Eight-axle gondola 12-5991 Ural,полувагон 12-5991 «Урал»,40,freight car,Russia,Federal Freight Company (FGK),2020s,"eight axles (16 wheels), two bodies joined by a semi-rigid coupling",,wagon; open; goods,0,no,no
-RS-040-032,Eight-axle gondola 12-5992 BAM,полувагон 12-5992 «БАМ»,40,freight car,Russia,Federal Freight Company (FGK),2020s,"eight axles (16 wheels), two bodies joined by a semi-rigid coupling",,wagon; open; goods,0,no,no
+RS-040-031,Eight-axle gondola 12-5991 Ural,полувагон 12-5991 «Урал»,40,freight car,Russia,Federal Freight Company (FGK),2020s,"eight axles (16 wheels), semi-rigid coupling",,wagon; open; goods,0,no,no
+RS-040-032,Eight-axle gondola 12-5992 BAM,полувагон 12-5992 «БАМ»,40,freight car,Russia,Federal Freight Company (FGK),2020s,"eight axles (16 wheels), semi-rigid coupling",,wagon; open; goods,0,no,no
+RS-041-001,Thamshavnbanen electric locomotives nos. 1-3,"Thamshavnbanen lok 1, 2 and 3; Thamshavn Line locomotives 1-3",41,electric,Norway,Thamshavnbanen (owner Salvesen & Thams),1900s,,"1,000 mm",narrow-gauge; preserved,0,no,no
+RS-041-002,SJ Pa,SJ litt. Pa; Pa 27; Lok 27,41,electric,Sweden,SJ (Swedish State Railways),1910s,2'B2',"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
+RS-041-003,"SJ O (Oa and Ob, later Oe and Of)",SJ Oa; SJ Ob; SJ Oe; SJ Of; SJ Of3; litt. O,41,electric,Sweden,SJ (Swedish State Railways),1910s,(1′C)+(C1′),"1,435 mm",goods; articulated; standard-gauge,0,no,no
+RS-041-004,NSB El 1,El 1b; NSB type 1,41,electric,Norway,NSB (Norwegian State Railways),1920s,B'B',"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
+RS-041-005,SJ D,SJ Dg; SJ Ds; SJ Dk; SJ Du; SJ Du2; SJ Dr; litt. D; D-lok,41,electric,Sweden,SJ; also Bergslagarnas and Dalslands railways,1920s,1′C1′,"1,435 mm",mixed-traffic; standard-gauge; preserved; numerous,0,no,no
+RS-041-006,NSB El 3,NSB El3; fornorsket Oe,41,electric,Norway,NSB (Norwegian State Railways),1920s,(1′C)+(C1′),"1,435 mm",goods; articulated; standard-gauge,0,no,no
+RS-041-007,NSB El 5,NSB El5; El 5b,41,electric,Norway,NSB (Norwegian State Railways),1920s,B'B',"1,435 mm",standard-gauge; preserved,0,no,no
+RS-041-008,SJ U (NSB El 10),SJ Ua; SJ Ub; SJ Uc; SJ Ud; SJ Ue; SJ Uf; NSB El 10; litt. U,41,electric,Sweden,"SJ (Swedish State Railways); in Norway: NSB, LKAB at Narvik and Norsk Jernverk at Mo i Rana",1920s,Co',"1,435 mm",shunting; standard-gauge; preserved; numerous,0,no,no
+RS-041-009,NSB El 8,NSB El8,41,electric,Norway,NSB (Norwegian State Railways),1940s,1'Do1',"1,435 mm",express; standard-gauge; preserved,0,no,no
+RS-041-010,SJ F,litt. F; F-lok; Littera F,41,electric,Sweden,SJ (Swedish State Railways),1940s,1′Do1′,"1,435 mm",express; standard-gauge; preserved,0,no,no
+RS-041-011,NSB El 9,NSB El9,41,electric,Norway,"NSB, for the Flåm line (Norwegian State Railways)",1940s,Bo'Bo',,mixed-traffic; mountain; standard-gauge; preserved,0,no,no
+RS-041-012,NSB El 11,NSB El11; El 11b,41,electric,Norway,NSB (Norwegian State Railways),1950s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
+RS-041-013,SJ Dm / Dm3,SJ Dm3; SJ Dm2; Dm+Dm; Dm+Dm3+Dm; NSB El 12 (similar),41,electric,Sweden,SJ (Swedish State Railways),1950s,1′D+D1′ (Dm twin); 1′D+D+D1′ (Dm3 triple),"1,435 mm",goods; standard-gauge; preserved,0,no,no
+RS-041-014,SJ Da,litt. Da; Da-lok,41,electric,Sweden,SJ (Swedish State Railways),1950s,1′C1′,"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
+RS-041-015,SJ Ra,Rapidlok; litt. Ra,41,electric,Sweden,SJ (Swedish State Railways),1950s,Bo′Bo′,"1,435 mm",express; passenger; standard-gauge; preserved,0,no,no
+RS-041-016,NSB El 13,NSB El13,41,electric,Norway,NSB (Norwegian State Railways),1950s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved,0,no,no
+RS-041-017,SJ class Rb,Rb1; Rb2; Rb3; Rb1T; Littera Rb,41,electric,Sweden,Swedish State Railways (SJ),1960s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge,0,no,no
+RS-041-018,SJ class Rc1,Rc; Littera Rc1,41,electric,Sweden,SJ,1960s,Bo'Bo',"1,435 mm",mixed-traffic; preserved; standard-gauge,0,no,no
+RS-041-019,SJ class Rc4,Littera Rc4; Amtrak X995 (No. 1166 on loan),41,electric,Sweden,Swedish State Railways (SJ),1970s,Bo'Bo',"1,435 mm",mixed-traffic; numerous; preserved; standard-gauge,0,no,no
+RS-041-020,SJ class Rm,Littera Rm,41,electric,Sweden,Swedish State Railways (SJ),1970s,Bo'Bo',"1,435 mm",goods; standard-gauge,0,no,no
+RS-041-021,LKAB/MTAB class IORE,IORE; Bombardier Kiruna; Malmtrafik IORE; MTAB IORE,41,electric,Sweden,"Malmtrafik i Kiruna AB (MTAB), LKAB subsidiary",2000s,Co'Co' (each section),"1,435 mm",goods; standard-gauge,0,no,no
+RS-041-022,NSB El 14,NSB type 14; El14,41,electric,Norway,"NSB, later CargoNet",1960s,Co'Co',"1,435 mm",mixed-traffic; standard-gauge,0,no,no
+RS-041-023,NSB El 15,Hector Rail 161; NSB type 15; El15,41,electric,Norway,Norwegian State Railways (NSB),1960s,Co'Co',"1,435 mm",goods; standard-gauge,0,no,no
+RS-041-024,NSB El 16,NSB type 16; El16,41,electric,Norway,Norwegian State Railways (NSB),1970s,Bo'Bo',,mixed-traffic; standard-gauge,0,no,no
+RS-041-025,NSB El 17,NSB type 17; El17,41,electric,Norway,Norwegian State Railways (NSB),1980s,Bo'Bo',"1,435 mm",passenger; shunting; preserved; standard-gauge,0,no,no
+RS-041-026,NSB El 18,NSB type 18; El18; Norwegian Lok 2000,41,electric,Norway,Norwegian State Railways (NSB),1990s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge,0,no,no
+RS-041-027,DSB litra EA,Litra EA; DSB EA 3000; EA 3001-3022,41,electric,Denmark,Danish State Railways (DSB),1980s,Bo'Bo',"1,435 mm",mixed-traffic; preserved; standard-gauge,0,no,no
+RS-041-028,DSB litra EG (EG 3100),Litra EG; EG 3100; DSB EG 3101-3113; EuroSprinter EG 3100,41,electric,Denmark,"DSB, later Railion / DB Schenker Rail / DB Cargo",1990s,Co'Co',,goods; standard-gauge,0,no,no
+RS-041-029,DSB litra EB (Siemens Vectron),Litra EB; DSB Vectron; Siemens Vectron AC (DSB),41,electric,Denmark,Danish State Railways (DSB),2020s,,,passenger; standard-gauge,0,no,no
+RS-041-030,VR class Sr1,Sr1; Siperian susi; Kaalihäkki; Sähköryssä,41,electric,Finland,VR (Finnish railways),1970s,Bo'Bo',"1,524 mm",mixed-traffic; numerous; broad-gauge,0,no,no
+RS-041-031,VR class Sr2,Sr2; Alppiruusu; Käkikello; Marsu; Möhkö; Finnish Lok 2000,41,electric,Finland,VR (Finnish railways),1990s,Bo'Bo',"1,524 mm",mixed-traffic; broad-gauge,0,no,no
+RS-041-032,VR class Sr3,Sr3; Vektori; Vekkuli; Siemens Vectron (Finland),41,electric,Finland,VR Group; also Fenniarail,2010s,,"1,524 mm",mixed-traffic; broad-gauge,0,no,yes
