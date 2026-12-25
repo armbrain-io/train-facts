@@ -1,0 +1,155 @@
+
+## Checking (2026-12-24 23:25 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-44-check.csv. No record was removed.
+- RS-044-001 to 006 keep the IDs another unchecked run gave the same engines (batch-044.csv).
+
+## Calls and gaps by record
+
+- RS-044-001: Driving wheel diameter 1750 mm (tetsushako n=3090) has no row field; use in build notes.
+- RS-044-001: 88.83 t: the industry association labels it empty mass, Wikipedia gives the same figure as plain locomotive weight; the label may be a slip.
+- RS-044-001: Wikipedia also gives 130 km/h without saying what kind of speed; left out.
+- RS-044-001: The December 1954 date is on the JR West page in the same passage; the quote holds the speed and place.
+- RS-044-001: searched, none found: front, cab, drawing
+- RS-044-002: Two city pages disagree on power: 1280 (Kitami) and 1,565 (Mito); both kept.
+- RS-044-002: Mito city gives length 19.5 m and total weight 88.8 t for its engine; Yonago's 19,730 mm used.
+- RS-044-002: Wikipedia is inconsistent on operational engines (6 in the box, five in the text); the other run's 166 preserved comes from an undated document.
+- RS-044-002: Some engines (Nara page, No. 895) carried a smoke-collecting device and oil co-firing gear, added later.
+- RS-044-002: Wikipedia lists further engines built for Taiwan, Korea, the Philippines and the Soviet Union; not counted in the 1,115.
+- RS-044-002: Checker: the industry association page (n=3084) gives 1935-1950 and 1,184 built, a wider count; not entered.
+- RS-044-002: searched, none found: front, cab, drawing
+- RS-044-002 (pictures): P01: the file name says April 2002 but the page date is 2010, so the year is left blank.
+- RS-044-003: Two lengths kept: 20,330 mm from the city page for No. 180 and 20,280 mm from Wikipedia.
+- RS-044-003: Wikipedia contradicts itself on working engines (box says four, text says two); not used.
+- RS-044-003: 115.50 t is the city's figure for the whole engine in running order; it does not say outright that the tender is included.
+- RS-044-003: Checker: Wikipedia gives the same 115.50 t as total weight beside 67.50 t for the engine, so the figure includes the tender.
+- RS-044-003: searched, none found: left side, cab, drawing
+- RS-044-004: Built in 1871, first run in Japan 1872, so kept in this batch.
+- RS-044-004: Wikipedia says its figures are after modification, from the 1909 edition of the type drawings.
+- RS-044-004: The Agency for Cultural Affairs page for this engine was not found by search; Wikipedia used. Page was a stored copy of 2026-12-21.
+- RS-044-004: searched, none found: front, cab, drawing
+- RS-044-004 (pictures): A Commons picture titled as a model of Class 150 was not used.
+- RS-044-005: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-005: The page gives the second import as 1882 (Meiji 14), but Meiji 14 is 1881; the earlier unchecked record dates No. 1292 to 1881. Printed year kept.
+- RS-044-005: railroad left empty: the quotes collected do not name the first owner.
+- RS-044-005: searched, none found: left side, cab, drawing
+- RS-044-006: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-006: The page covers Classes 9750, 9800 and 9850 together; the figures used are those listed for 9850.
+- RS-044-006: The page says 9856 was cut open to show its inside, so its look as a museum piece differs from service.
+- RS-044-006: searched, none found: front, cab, drawing
+- RS-044-006 (pictures): P02 comes from a 1952 book by the Japanese railways works bureau; the public-domain claim rests on Japanese rules, so not for use.
+- RS-044-007: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-007: Totals and first years disagree (51 from Meiji 34, against 41 from 1902); both kept.
+- RS-044-007: The page prints the weight as 37,08 with a comma; read as 37.08.
+- RS-044-007: searched, none found: rear, cab, drawing
+- RS-044-007 (pictures): The file titles say "model 233" but this is the full-size engine, not a scale model.
+- RS-044-008: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-008: The page groups Class 1800 with later related classes (over 100 engines); only the first eight are counted here.
+- RS-044-008: Withdrawal of the 1800s themselves is not given; 1938 on the page is for the related Class 1850.
+- RS-044-008: Checker: the numbers 1800-1812 make 13, but the page was not seen to state a class total, so none is given.
+- RS-044-008: searched, none found: left side, cab, drawing
+- RS-044-008 (pictures): The file title says "model 1801" but this is the full-size engine, not a scale model.
+- RS-044-008 (pictures): Checker: the figure 40 is explained by the class page (Railway Operations Bureau 40, later 1801), so the picture stays.
+- RS-044-009: Grate area on the Wikipedia page is an obvious misprint and was not used; its other figures should be read with care.
+- RS-044-009: Wikipedia page was a stored copy of 2026-12-21.
+- RS-044-009: searched, none found: rear, cab, drawing
+- RS-044-010: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-010: Government guide page was a stored copy of 2026-11-28.
+- RS-044-010: searched, none found: left side, cab, drawing
+- RS-044-010 (pictures): A picture of about 1925 on Commons (7150.JPG) has no author; rights not shown, not listed.
+- RS-044-011: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-011: First built in 1871 for the line that opened in 1872, so kept in this batch.
+- RS-044-011: The survivor count is what these pages show, not a full census.
+- RS-044-011: Checker: a trafficnews.jp subheading (8 August 2022) speaks of an engine out of service for repair; the rest is paywalled, so present running condition is not confirmed.
+- RS-044-011: searched, none found: free picture, front, cab, drawing
+- RS-044-011 (pictures): Picture from a 1952 book by the Japanese railways works bureau; the public-domain claim rests on Japanese rules, so not for use.
+- RS-044-011 (pictures): No picture of No. 12 at Museum Meiji-mura was found in the Commons searches.
+- RS-044-012: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-012: English Wikipedia gives 1892 only and 35.5 t; Japanese Wikipedia gives 1892 and 1908 and 39.56 t in working order. Both weights kept.
+- RS-044-012: searched, none found: front, cab, drawing, free picture
+- RS-044-012 (pictures): Picture from a 1952 book by the Japanese railways works bureau; the public-domain claim rests on Japanese rules, so not for use.
+- RS-044-013: The 12 may cover more than one type; the page does not say, so the count is worded as engines bought from the maker.
+- RS-044-013: The page says all Tobu steam ended in 1966, against October 1965 for these two; both can be true.
+- RS-044-013: Survivor count is only what this museum shows.
+- RS-044-013: Checker: the withdrawal date is in a table shared by Nos. 5 and 6.
+- RS-044-013: searched, none found: left side, cab, drawing
+- RS-044-013 (pictures): Two older Commons pictures of No. 5 show no author or source, so they are not listed.
+- RS-044-014: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-014: Length disagrees strongly (5,709 mm against 7,799 mm for Boseki No. 2); the pages do not say what each measures, so both are kept.
+- RS-044-014: searched, none found: front, cab, drawing
+- RS-044-014 (pictures): Checker: No. 15 is confirmed by the class page as a preserved class 10 engine, so the picture stays.
+- RS-044-015: Wikipedia (Japanese) text came from a stored copy dated 2025-04-09; survivors from it carry that date.
+- RS-044-015: Coal saving is given as 15-20% (English Wikipedia) and 10-15% (Japanese Wikipedia); not entered in a field.
+- RS-044-015: A JSME booklet gives 1898 in its text and 1893 in its caption; 1893 is supported by the IMechE archive date (May 1893).
+- RS-044-015: Checker: the page says it was withdrawn again at the end of March 1929 and is said to have been broken up then.
+- RS-044-015: searched, none found: free picture, front, cab, drawing
+- RS-044-015 (pictures): Picture from a 1952 book by the Japanese railways works bureau; the public-domain claim rests on Japanese rules, so not for use.
+- RS-044-015 (pictures): Checker: 137 is the later number of No. 221, so the picture shows the right engine; it stays links-only because of its rights.
+- RS-044-016: No museum or railway page with full figures was found, so Wikipedia is used; weight 'Total weight' read as engine with tender.
+- RS-044-016: The page also mentions 39 engines built for Taiwan and does not say if the 770 includes them.
+- RS-044-016: Loading state of the weights is not stated on the page.
+- RS-044-016: searched, none found: front, cab, drawing
+- RS-044-017: 15 engines taken over from the former Karafuto railway are mentioned separately by the same page and not added to 687.
+- RS-044-017: The page's maker-by-maker figures came back inconsistent, so they were not used.
+- RS-044-017: Driving wheel diameter 1600 mm (tetsushako) for build notes.
+- RS-044-017: Checker: the association table gives 1914-1922, but its own text has Mitsubishi joining in 1924, so last_built stays blank.
+- RS-044-017: searched, none found: front, cab, drawing
+- RS-044-018: The JSME newsletter prints 大正8年 beside 1920; 大正8年 is 1919, which matches the other sources.
+- RS-044-018: Boiler pressure 13 atmospheres (JSME newsletter) has no row field.
+- RS-044-018: Railway Museum (Saitama) page could not be read: it redirects in a loop.
+- RS-044-018: searched, none found: rear, cab, drawing
+- RS-044-018 (pictures): P02 shows only its upload date (2009), so the year is left blank.
+- RS-044-019: The maker figures add up to 380.
+- RS-044-019: Sizes rest on Wikipedia; no official page with dimensions was opened.
+- RS-044-019: searched, none found: rear, cab, drawing
+- RS-044-020: No. 45 at Kyoto Railway Museum was built by Kisha Seizo in 1928 (museum list).
+- RS-044-020: No length, speed or pulling force found on the pages opened.
+- RS-044-020: 115.50 t is the same figure the Niigata page prints for C57 180; the Wikipedia value may be a copying slip, so treat with care.
+- RS-044-020: searched, none found: left side, cab, drawing
+- RS-044-020 (pictures): Another Commons picture (JNR-C5345.jpg) shows no author or source, so it is not listed.
+- RS-044-021: The JR Hokkaido table prints 610 both for piston stroke and for horsepower; the horsepower cell may be a slip, so a checker should look.
+- RS-044-021: Driving wheel 1520 mm, height 3900 mm (JR Hokkaido) for build notes.
+- RS-044-021: Several engines run today at Oigawa, Tobu and JR Hokkaido, but no page opened gives a dated total, so survivors is blank.
+- RS-044-021: Checker: JR Hokkaido has a separate row 馬力（PS） with 610 beside the 610 mm piston stroke row; figure kept as the operator prints it, kind not stated.
+- RS-044-021: searched, none found: front, cab, drawing
+- RS-044-022: 160 or 165 built: both figures stand on one page; the reason for the gap was not shown.
+- RS-044-022: The two empty weights probably differ by the tender, but neither page says so.
+- RS-044-022: The industry page also says 90 engines were requisitioned in 1941, regauged to 1000 mm and sent to Thailand and Burma, and that running backwards often caused derailments; no long literal quotes were returned, so these are left out of the row.
+- RS-044-022: No railroad quote found, field left blank.
+- RS-044-022: searched, none found: front, cab, drawing
+- RS-044-023: Driving wheel 1520 mm, boiler pressure 16.0 kg/cm2, width 2936 mm, height 3940 mm (Chichibu Railway) for build notes.
+- RS-044-023: No dated count of survivors opened; left blank.
+- RS-044-023: searched, none found: left side, cab, drawing
+- RS-044-024: Wikipedia still says six preserved while reporting D52 1 scrapped in March 2026; the present total was not worked out. The JSME text also says six (undated).
+- RS-044-024: D52 70 at Yamakita has been able to move on compressed air since 2016 (Kanagawa Prefecture).
+- RS-044-024: Wikipedia lists JNR among the makers; the quote starts after that word because of a line break.
+- RS-044-024: searched, none found: left side, cab, drawing
+- RS-044-024 (pictures): The record says D52 1 was reported scrapped in March 2026; the picture is from 2005.
+- RS-044-025: Wheel arrangement left blank: not returned as a quote from the pages opened; JSME says the C59 was an enlarged C57 (4-6-2).
+- RS-044-025: Sizes rest on Wikipedia.
+- RS-044-025: searched, none found: right side, cab, drawing
+- RS-044-026: No. 20 was withdrawn in August 1973 (JR East); no class-wide end date opened.
+- RS-044-026: Driving wheel 1.75 m, height 3.98 m (JR East) for build notes.
+- RS-044-026: Country quote is a withdrawal line from JR East's page about its own engine; railroad left blank for want of a quote.
+- RS-044-026: searched, none found: rear, cab, drawing
+- RS-044-027: Years disagree: JR West says 1945-1946, Wikipedia says 1944-1947; the operator's dates are in the row.
+- RS-044-027: JR West says one engine was restored to working order in 2002 (平成14年); the Kyoto museum shows B20 10.
+- RS-044-027: searched, none found: rear, cab, drawing
+- RS-044-028: The same page says it hauled 270 t on a 33 per mil grade in a test, 1.5 times the Class 4110; only a fragment was returned as a quote, so it is not in the row.
+- RS-044-028: Driving wheel 1250 mm for build notes.
+- RS-044-028: One engine is shown at Ome Railway Park (JR East page), but no page opened states the number left.
+- RS-044-028: searched, none found: rear, cab, drawing
+- RS-044-029: The Moka page says the class was made as a small engine for lightly built lines; only a paraphrase was returned, so not in the row.
+- RS-044-029: No opened page gives the class total or wheel arrangement; left blank.
+- RS-044-029: No railroad quote, left blank. The tank tag rests on the industry association's C56 page, which says the C56 was made by giving the C12 a tender in place of its tanks.
+- RS-044-029: searched, none found: left side, cab, drawing
+- RS-044-030: crew_opinion comes from a rolling stock industry association article, not a named crew member; drop it if the checker finds that too weak.
+- RS-044-030: The page compares it with the 8620: slightly more pulling force, harder to handle. Driving wheel 1600 mm.
+- RS-044-030: searched, none found: front, cab, drawing
+- RS-044-031: Wheel arrangement left blank: the JSME text returned both 0-6-2 and 0-6-0 (scan unclear).
+- RS-044-031: Retirement: the town document says withdrawn end of March 1957 with a farewell run in 1961; the Hokkaido forestry office gives 1958.
+- RS-044-031: The Hokkaido forestry office reports the engine running on 29 April 2026 with a No. 19 plate.
+- RS-044-031: searched, none found: left side, cab, drawing
+- RS-044-032: Gauge, weight and wheel arrangement are not on the pages opened; left blank.
+- RS-044-032: Two Narashino city history pages could not be fetched (site did not answer); kept as leads.
+- RS-044-032: searched, none found: left side, cab, drawing

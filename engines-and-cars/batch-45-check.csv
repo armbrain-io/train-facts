@@ -1,0 +1,151 @@
+id,field,old value,new value,reason
+RS-045-001,weight,,"39.5 t, engine, design figure from a drawing series",sources on the page disagree; second figure kept
+RS-045-001,weight,"46.00 t, engine, before a later private-railway conversion","46.00 t, engine, before a later private-railway conversion; 39.5 t, engine, design figure from a drawing series",disagreement kept
+RS-045-001,summary,"Twelve of these German rack locomotives were imported in 1911 for the Usui Pass line. All were withdrawn by April 1936, and the ED42 class was built to take their place.","Twelve of these rack locomotives were built in Germany in 1911 for the Usui Pass line, and their weight is given as either 46.00 t or 39.5 t. All were withdrawn by April 1936, and the ED42 class was built to take their place.","source gives 1911 as the build year, not import year; weight disagreement added"
+RS-045-004,fuel_or_current,"600 V DC; third rail on the main line, overhead wire in station yards; 600 V DC; third rail on the main line, overhead wire in station yards","600 V DC; third rail on the main line, overhead wire in station yards",text was doubled
+RS-045-005,what_it_pulled,freight trains; later event trains; freight trains; later event trains,freight trains; later event trains,text was doubled
+RS-045-006,summary,This small German centre-cab engine first worked for the Okinoyama coal mine and went to the Choshi Electric Railway in 1941. It is only about 4.5 m long and carried materials such as salt to a soy sauce factory.,"This small German centre-cab engine, built in 1922 or 1923 depending on the source, first worked for the Okinoyama coal mine and went to the Choshi Electric Railway in 1941. It is only about 4.5 m long and carried materials such as salt to a soy sauce factory.",summary must mention the disagreement
+RS-045-007,kind.exact_quote,"BB,59t, 1,100HP電気機関車(2)(3)を完成した。","BB,59t, 1,100HP電気機関車",words are not continuous on the page; cut to the literal part
+RS-045-007,kind.english_translation,"Completed the BB, 59 t, 1,100 HP electric locomotive.","BB, 59 t, 1,100 HP electric locomotive",words are not continuous on the page; cut to the literal part
+RS-045-007,weight.exact_quote,"BB,59t, 1,100HP電気機関車(2)(3)を完成した。","BB,59t, 1,100HP電気機関車",words are not continuous on the page; cut to the literal part
+RS-045-007,weight.english_translation,"Completed the BB, 59 t, 1,100 HP electric locomotive.","BB, 59 t, 1,100 HP electric locomotive",words are not continuous on the page; cut to the literal part
+RS-045-007,power.exact_quote,"BB,59t, 1,100HP電気機関車(2)(3)を完成した。","BB,59t, 1,100HP電気機関車",words are not continuous on the page; cut to the literal part
+RS-045-007,power.english_translation,"Completed the BB, 59 t, 1,100 HP electric locomotive.","BB, 59 t, 1,100 HP electric locomotive",words are not continuous on the page; cut to the literal part
+RS-045-007,what_it_pulled.value,freight on the Tokaido Main Line,"freight on the Tokaido Main Line, later used on the Chuo Main Line",quote did not show freight; fuller quote; Chuo line added
+RS-045-007,what_it_pulled.exact_quote,Tokaido Main Line,"The locomotives were initially used on Tokaido Main Line freight services, and were later employed on the Chuo Main Line.",quote did not show freight; fuller quote; Chuo line added
+RS-045-007,what_it_pulled,freight on the Tokaido Main Line,"freight on the Tokaido Main Line, later used on the Chuo Main Line",matches source
+RS-045-007,summary,"Hitachi finished its first ED15 in 1924 and built three in all. The class worked freight on the Tokaido Main Line, and ED15 1 is kept at Hitachi's Mito works.","Hitachi finished its first ED15 in 1924 and three were built in all. The class first worked freight on the Tokaido Main Line, and ED15 1 is kept at Hitachi's Mito works.",wording
+RS-045-008,first_built.exact_quote,昭和3年に製造した試作機で実用化の目処が立ったため、昭和6年までに9両が製造されました。,1928（昭和3）年に製造した試作機で実用化の目処が立ったため、1931（昭和6）年までに9両が製造されました,quote was not literal
+RS-045-008,last_built.exact_quote,昭和3年に製造した試作機で実用化の目処が立ったため、昭和6年までに9両が製造されました。,1928（昭和3）年に製造した試作機で実用化の目処が立ったため、1931（昭和6）年までに9両が製造されました,quote was not literal
+RS-045-008,number_built.exact_quote,昭和3年に製造した試作機で実用化の目処が立ったため、昭和6年までに9両が製造されました。,1928（昭和3）年に製造した試作機で実用化の目処が立ったため、1931（昭和6）年までに9両が製造されました,quote was not literal
+RS-045-009,survivors_today,,No. 1 was on show at the park before its 2026 renewal; the page does not say whether it still is,newer operator source
+RS-045-009,survivors_today,"No. 1, Ome Railway Park (page copy of 2025-04-09, checked 2026-12-25)","No. 1, Ome Railway Park (page copy of 2025-04-09, checked 2026-12-25); on show there before the 2026 renewal, present display not confirmed",newer operator source
+RS-045-009,summary,"The ED16 was a small freight locomotive for hilly lines, designed jointly by the Ministry of Railways and private industry and introduced in 1931. The class later hauled limestone, and only No. 1 is left.","The ED16 was a small freight locomotive for hilly lines, designed jointly by the Ministry of Railways and private industry and introduced in 1931. The class later hauled limestone, only No. 1 is left, and sources give its working weight as 78.8 t or 76.80 t.",summary must mention the disagreement
+RS-045-010,retired,,in use on the line until 1963,the other quote gives no year; this one does
+RS-045-010,summary,"Five Japanese makers built 28 of these rack locomotives, designed to replace the EC40 on the Usui Pass line. They pulled passenger and freight trains there until 1963.","Five Japanese makers built 28 of these rack locomotives for the Usui Pass line, from 1933 to 1947 in one source and 1934 to 1948 in another. They pulled passenger and freight trains there until 1963.",disagreement added; replacement claim is not in the row
+RS-045-011,retired,,No. 1 ran event trains again from 1986,supports summary
+RS-045-011,retired,,No. 1 finally withdrawn January 2009,supports summary
+RS-045-011,retired,all withdrawn in the 1960s,all withdrawn in the 1960s; No. 1 ran event trains again from 1986 and was finally withdrawn in January 2009,supports summary
+RS-045-011,survivors_today.value,No. 1 (checked 2026-12-25),No. 1,place added below
+RS-045-011,survivors_today,,No. 1 on show at JR East's Railway Museum from April 2015,place found
+RS-045-011,survivors_today,No. 1 (checked 2026-12-25),"No. 1, on show at JR East's Railway Museum from April 2015 (checked 2026-12-25)",place found
+RS-045-011,summary,"Only three EF55s were made, all in 1936, with a streamlined nose at just one end, and they pulled Tokaido limited expresses. Having to turn them round counted against them, but No. 1 was kept and ran again from 1986 to 2009.","Three EF55s were made in 1936, each with a single cab, and they pulled Tokaido limited expresses. Having to turn them round counted against them, but No. 1 was kept and ran again from 1986 to 2009.",streamlined nose was not in any fact
+RS-045-013,last_built,,1958,literal sentence found
+RS-045-013,last_built,,1958,literal sentence found
+RS-045-013,summary,"The EF58 was the postwar passenger locomotive of Japan's national railway; 172 were built, starting in 1946. The first ones broke down often because of very poor quality, yet the class went on to pull limited expresses.","The EF58 was a postwar passenger locomotive of Japan's national railway; 172 were built from 1946 to 1958. The first ones broke down often because of very poor quality, yet the class went on to pull limited expresses; its top speed is given as 95 or 100 km/h.",dates and speed disagreement added
+RS-045-015,top_speed,design: 95 km/h | 95km/h,,scanned table: label not readable beside the number; no other opened page confirms it
+RS-045-015,pulling_force,"16,000 kg continuous rating | 16,000kg",,scanned table: label not readable beside the number; no other opened page confirms it
+RS-045-015,length,14.4 m | 14.4m,,scanned table: label not readable beside the number; no other opened page confirms it
+RS-045-015,length,"14.4 m; 13,600 mm, body only","13,600 mm, body only",14.4 m unconfirmed
+RS-045-015,pulling_force,"16,000 kg continuous rating",,unconfirmed
+RS-045-015,top_speed,design: 95 km/h,,unconfirmed
+RS-045-015,maker.exact_quote,"このほど3両製作することになり,そのうち1両(ED711号串)が日立製作所において完成した｡",日立製作所において完成した,as above
+RS-045-015,maker.english_translation,"Three were to be built, and one of them (ED71 1) has been completed at Hitachi.",completed at Hitachi,as above
+RS-045-015,first_built.source_link,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,journal prints no build date; dated source used
+RS-045-015,first_built.source_type,engineering journal,Wikipedia,journal prints no build date; dated source used
+RS-045-015,first_built.exact_quote,"このほど3両製作することになり,そのうち1両(ED711号串)が日立製作所において完成した｡",計3両が1959年4月に製造された,journal prints no build date; dated source used
+RS-045-015,first_built.english_translation,"Three were to be built, and one of them (ED71 1) has been completed at Hitachi.",three in all were built in April 1959,journal prints no build date; dated source used
+RS-045-015,number_built.exact_quote,"このほど3両製作することになり,そのうち1両(ED711号串)が日立製作所において完成した｡",このほど3両製作することになり,scan misprint differs between readings; cut to the firm part
+RS-045-015,number_built.english_translation,"Three were to be built, and one of them (ED71 1) has been completed at Hitachi.",Three are now to be built,scan misprint differs between readings; cut to the firm part
+RS-045-015,weight.value,"64 t, engine, working order","64.0 t, engine (Nos. 1-3)",table label not readable; clear source used
+RS-045-015,weight.source_link,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_02.pdf,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,table label not readable; clear source used
+RS-045-015,weight.source_type,engineering journal,Wikipedia,table label not readable; clear source used
+RS-045-015,weight.exact_quote,64t,64.0 t(1 - 3),table label not readable; clear source used
+RS-045-015,weight.english_translation,64 t,64.0 t (Nos. 1 to 3),table label not readable; clear source used
+RS-045-015,weight,"64 t, engine, working order","64.0 t, engine (Nos. 1-3)",re-sourced
+RS-045-015,number_built,,55 (whole class),class total found
+RS-045-015,last_built,,1963,found
+RS-045-015,retired,,last run 22 November 1982,found
+RS-045-015,survivors_today,,"No. 37, in Miyagi Prefecture (page speaks of 2021; checked 2026-12-25)",found
+RS-045-015,number_built,3 trial engines; 32 on the line by the 1961 paper,"55 (whole class), 3 of them trial engines; 32 on the line by the 1961 paper",class total found
+RS-045-015,last_built,,1963,found
+RS-045-015,retired,,last run 22 November 1982,found
+RS-045-015,survivors_today,,"No. 37, in Miyagi Prefecture (page speaks of 2021; checked 2026-12-25)",found
+RS-045-015,tags,goods,goods;preserved,No. 37 preserved
+RS-045-015,summary,"The ED71 was made for the new 20 kV alternating current line north of Kuroiso, and was meant to pull 1,100 t freight trains. Hitachi's journal reported the first one finished in 1959, and 32 were at work by 1961.","The ED71 was made for the new 20 kV alternating current line north of Kuroiso, and was meant to pull 1,100 t freight trains. Three trial engines came in 1959, 55 had been built by 1963, and the class last ran in 1982.",restated from facts
+RS-045-016,first_built.source_link,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,https://ja.wikipedia.org/wiki/国鉄ED46形電気機関車,year misprinted in the scan; clear source used
+RS-045-016,first_built.source_type,engineering journal,Wikipedia,year misprinted in the scan; clear source used
+RS-045-016,first_built.exact_quote,本機関車は昭和3咋8月に完成し,1959年(昭和34年)に日立製作所で1両(ED46 1)が製造された。,year misprinted in the scan; clear source used
+RS-045-016,first_built.english_translation,This locomotive was completed in August of Showa 3[4],One engine (ED46 1) was built by Hitachi in 1959.,year misprinted in the scan; clear source used
+RS-045-016,number_built,,1 (whole class),found
+RS-045-016,number_built,,1 (whole class),found
+RS-045-016,retired,,1975,found
+RS-045-016,retired,,1975,found
+RS-045-016,survivors_today,,"none (page copy of 2025-04-09, checked 2026-12-25)",found
+RS-045-016,survivors_today,,"none (page copy of 2025-04-09, checked 2026-12-25)",found
+RS-045-016,other_names,,ED92形,renamed 1961 per Wikipedia
+RS-045-016,tags,passenger;express,passenger;express;one-off,one built
+RS-045-016,name.exact_quote,常磐線用ED4る形交直両用電気機関車,交直両用電気機関車,scan misprint; literal text shortened
+RS-045-016,name.english_translation,Class ED46 AC/DC dual-system electric locomotive for the Joban Line,AC/DC dual-system electric locomotive,scan misprint; literal text shortened
+RS-045-016,summary,"Hitachi and Japanese National Railways designed the ED46 together for passenger trains on the Joban Line, and it could run on both direct and alternating current. Its top running speed in service was 110 km/h.","Hitachi and Japanese National Railways designed the ED46 together for passenger trains on the Joban Line, and it could run on both direct and alternating current. One was built, in 1959, and it was scrapped in 1975.",restated from facts
+RS-045-016,name.exact_quote,交直両用電気機関車,1959年(昭和34年)に日立製作所で1両(ED46 1)が製造された。,quote must show the class name; scan misprints it
+RS-045-016,power.exact_quote,"連続定格1,400kW","続定格1,400kW",cut to literal text; first character is split in the scan
+RS-045-017,fuel_or_current,,"1,500 V DC and 20,000 V AC 60 Hz",on page
+RS-045-017,fuel_or_current (fact),,"1,500 V DC and 20,000 V AC 60 Hz",added: supply
+RS-045-017,fuel_or_current (fact),,"1,500 V DC and 20,000 V AC 60 Hz",added: supply
+RS-045-018,survivors_today,three preserved statically (page copy of 2026-12-21),EF62 1 and EF62 54 at the Usui Pass Railway Heritage Park; cab section of EF62 18 at Omiya Works (page copy of 2026-12-21),page says three preserved but also says EF62 3 was dismantled in 2019; named survivors used
+RS-045-018,survivors_today (fact),three preserved statically (page copy of 2026-12-21),,page says three preserved but also says EF62 3 was dismantled in 2019; named survivors used
+RS-045-018,survivors_today (fact),,EF62 1 and EF62 54 at the Usui Pass Railway Heritage Park; cab section of EF62 18 at Omiya Works (page copy of 2026-12-21),added: named survivor
+RS-045-018,survivors_today (fact),,EF62 1 and EF62 54 at the Usui Pass Railway Heritage Park; cab section of EF62 18 at Omiya Works (page copy of 2026-12-21),added: named survivor
+RS-045-018,survivors_today (fact),,EF62 1 and EF62 54 at the Usui Pass Railway Heritage Park; cab section of EF62 18 at Omiya Works (page copy of 2026-12-21),added: named survivor
+RS-045-018,retired,,last three in 1998,on page
+RS-045-018,retired (fact),,last three in 1998,added: final withdrawal
+RS-045-019,why_replaced,the only line section it served closed in September 1997,the Yokokawa-Karuizawa section closed in September 1997,page does not say it was the only section served
+RS-045-019,why_replaced (fact),the only line section it served closed in September 1997,the Yokokawa-Karuizawa section closed in September 1997,page does not say it was the only section served
+RS-045-019,what_it_pulled (fact),,"banking (helper) duty on the Usui Pass section, Yokokawa to Karuizawa",added: dedicated Usui Pass use
+RS-045-019,maker (fact),,"Toshiba (prototype); Kawasaki, Mitsubishi and Toshiba (production)",added: prototype maker
+RS-045-019,known_faults,EF63 5 and 9 written off after a runaway derailment in 1975,accident: EF63 5 and 9 written off after a runaway derailment in 1975,"an accident, not a fault the source blames on the design"
+RS-045-019,known_faults (fact),EF63 5 and 9 written off after a runaway derailment in 1975,accident: EF63 5 and 9 written off after a runaway derailment in 1975,"an accident, not a fault the source blames on the design"
+RS-045-020,retired,all withdrawn as of 2025,,"sentence follows the transfer of the first 12 locomotives, so it may cover only them; 47 of the class were listed in service in 2016"
+RS-045-020,retired (fact),all withdrawn as of 2025,,"sentence follows the transfer of the first 12 locomotives, so it may cover only them; 47 of the class were listed in service in 2016"
+RS-045-020,number_built,53 (EF64-1000 subclass only); EF64-0 numbered to 79,132 (whole class); 53 of them EF64-1000; EF64-0 numbered to 79,infobox total added
+RS-045-020,number_built (fact),,132 (whole class),added: infobox total produced
+RS-045-020,survivors_today,two preserved as of 2014 (page copy of 2026-12-21),"listed as preserved: EF64 18 in a park, cab end of EF64 22 (page copy of 2026-12-21)",the 2014 count is out of date: the same list notes a unit dismantled in January 2020
+RS-045-020,survivors_today (fact),two preserved as of 2014 (page copy of 2026-12-21),,the 2014 count is out of date: the same list notes a unit dismantled in January 2020
+RS-045-020,survivors_today (fact),,"listed as preserved: EF64 18 in a park, cab end of EF64 22 (page copy of 2026-12-21)",added: named survivor
+RS-045-020,survivors_today (fact),,"listed as preserved: EF64 18 in a park, cab end of EF64 22 (page copy of 2026-12-21)",added: named survivor
+RS-045-020,summary,"Class EF64 was a six-axle DC type first delivered in 1964 for passenger and freight trains. The EF64-1000 subclass added 53 locomotives by 1982, and the type is reported withdrawn as of 2025.","Class EF64 was a six-axle DC type of 132 locomotives, first delivered in 1964 for passenger and freight trains. The total includes 53 of the EF64-1000 subclass, built by 1982.","retirement claim removed, total added"
+RS-045-022,last_built,1975 (JNR production series),1991 (EF66-100); 1975 (JNR production series),later series on page
+RS-045-022,last_built (fact),,1991 (EF66-100),added: EF66-100 series
+RS-045-022,what_it_pulled,fast freight on the Tokaido and Sanyo main lines,fast freight on the Tokaido and Sanyo main lines; later also sleeping car expresses,on JR West page; supports express tag
+RS-045-022,what_it_pulled (fact),,"sleeping car expresses, later",added: JR West page
+RS-045-022,summary,"Class EF66 was a 3.9 MW DC type for fast freight on the Tokaido and Sanyo main lines, with a 1966 prototype and production from 1968. EF66 35 is displayed at the Kyoto Railway Museum.","Class EF66 was a 3.9 MW DC type for fast freight on the Tokaido and Sanyo main lines, with a 1966 prototype and later batches to 1991. Sources give 56 for the engines built by 1975 and 89 for the whole class.",disagreement in totals explained
+RS-045-023,kind (quote),multi-voltage AC/DC electric locomotive type operated on passenger and freight services in Japan since 1968.,electric locomotive type operated on passenger and freight services in Japan since 1968.,quote trimmed to literal page text
+RS-045-023,country (quote),multi-voltage AC/DC electric locomotive type operated on passenger and freight services in Japan since 1968.,electric locomotive type operated on passenger and freight services in Japan since 1968.,quote trimmed to literal page text
+RS-045-023,number_built,161 (whole class); 152 (main series),"161 (whole class, as listed); 152 (main series)",subclass counts on the page do not add up to 161
+RS-045-023,number_built (fact),161 (whole class),"161 (whole class, as listed)",same
+RS-045-023,summary,"Class EF81 was a three-system AC/DC type first delivered in 1968 for passenger and freight work, with 161 built in all. EF81 103 is displayed in Twilight Express colours at the Kyoto Railway Museum.","Class EF81 was a three-system AC/DC type first delivered in 1968 for passenger and freight work, with 161 listed as built. Sources differ on its top speed: 115 km/h in the 1969 maker article and 110 km/h in a later listing.",top speed disagreement must be mentioned
+RS-045-024,weight,"67.2 t, in working order (Joban Line version)","67.2 t, locomotive",1964 table cell has no readable label; same figure is labelled Loco weight on Wikipedia
+RS-045-024,weight (fact),"67.2 t, in working order (Joban Line version)",,1964 table cell has no readable label; same figure is labelled Loco weight on Wikipedia
+RS-045-024,weight (fact),,"67.2 t, locomotive",added: labelled weight
+RS-045-025,kind (quote),is a withdrawn prototype Bo-Bo-Bo wheel arrangement multi-voltage AC/DC electric locomotive,"世界最大級の6,000kW の交直流機を実現し",re-sourced to maker journal
+RS-045-025,weight (quote),従来機のEF81形と同一質量(総質量100.8t)で,(総質量100.8t),two printings differ in the words before it; only this part kept
+RS-045-025,fuel_or_current,"20 kV AC 50/60 Hz overhead, and DC (multi-voltage)","1,500 V DC and 20 kV AC 50/60 Hz overhead",DC voltage from the maker spec table
+RS-045-025,fuel_or_current (fact),"20 kV AC 50/60 Hz overhead, and DC (multi-voltage)","1,500 V DC and 20 kV AC 50/60 Hz overhead",same
+RS-045-025,fuel_or_current (fact),,"1,500 V DC and 20 kV AC 50/60 Hz overhead",added: AC/DC
+RS-045-026,top_speed,"design: 120 km/h; maximum: 110 km/h, as listed","maximum: 120 km/h per the 1991 maker article; maximum: 110 km/h, as listed","source says maximum, not design"
+RS-045-026,top_speed (fact),design: 120 km/h,maximum: 120 km/h per the 1991 maker article,"source says maximum, not design"
+RS-045-026,known_faults (fact),,"overhead line power supply was insufficient, so output was held down",added: output held down
+RS-045-026,summary,"Class EF200 was a 6,000 kW DC freight type of 21 locomotives built by Hitachi from 1990 to 1993. The overhead supply could not support its output, and it retired on 28 March 2019.","Class EF200 was a DC freight type of 21 locomotives designed for 6,000 kW, but the overhead supply was insufficient and its output was held down until it retired on 28 March 2019. Sources differ on its top speed, 120 km/h or 110 km/h.",top speed disagreement must be mentioned
+RS-045-027,number_built,"131 (infobox count, still in production; page copy of 2026-12-21)","131 (number in class as listed, undated; page copy of 2026-12-21)","cell is number in class, undated"
+RS-045-027,number_built (fact),"131 (infobox count, still in production; page copy of 2026-12-21)","131 (number in class as listed, undated; page copy of 2026-12-21)",same
+RS-045-028,number_built,"40 (24 EF510-0 and 16 EF510-500, before the EF510-300)",40 (number in class as of 1 April 2016: 24 EF510-0 and 16 EF510-500); the same page gives 15 for the EF510-500,as-of date added; page contradicts itself on the EF510-500
+RS-045-028,number_built (fact),"40 (24 EF510-0 and 16 EF510-500, before the EF510-300)",40 (number in class as of 1 April 2016: 24 EF510-0 and 16 EF510-500),as-of date added; page contradicts itself on the EF510-500
+RS-045-028,number_built (fact),,15 (EF510-500 subclass),added: conflicting count
+RS-045-028,what_it_pulled (fact),,freight along the Sea of Japan coast; Cassiopeia and Hokutosei sleeping car trains for JR East,added: JR East use
+RS-045-028,summary,"Class EF510 is a 3,390 kW AC/DC type built from 2001 for freight along the Sea of Japan coast. A batch built for JR East hauled the Cassiopeia and Hokutosei sleeping car trains.","Class EF510 is a 3,390 kW AC/DC type built from 2001 for freight along the Sea of Japan coast, with a passenger subclass ordered by JR East for the Cassiopeia and Hokutosei sleeping car trains. The source gives that subclass as 16 in one place and 15 in another.",count disagreement; wording
+RS-045-029,kind (quote),is a Bo′Bo′+Bo′Bo′ wheel arrangement multi-system AC/DC two-unit electric locomotive type,wheel arrangement multi-system,quote trimmed to literal page text
+RS-045-029,kind (quote),wheel arrangement multi-system,two-unit electric locomotive type,quote trimmed to literal page text
+RS-045-029,number_built,82 (prototype included),"82 (as of 1 April 2013, prototype included)",as-of date added
+RS-045-029,number_built (fact),82 (prototype included),"82 (as of 1 April 2013, prototype included)",as-of date added
+RS-045-030,first_built,2001 (in operation since; prototype EH200-901),2001 (prototype EH200-901),delivery quote
+RS-045-030,first_built (fact),2001 (in operation since; prototype EH200-901),2001 (prototype EH200-901),same
+RS-045-030,first_built (quote),operated by JR Freight in Japan since 2001.,delivered to Takasaki depot in 2001,delivery quote
+RS-045-030,number_built (quote),"As of 1 March 2017, 25 Class EH200 locomotives are in service (EH200-901 and EH200-1 to EH200-24).",25 Class EH200 locomotives are in service (EH200-901 and EH200-1 to EH200-24).,quote trimmed to literal page text
+RS-045-030,what_it_pulled,mainly oil tank trains north of Tokyo; trains that JNR-type electrics had worked in pairs,mainly oil tank trains north of Tokyo; trains that JNR-type electrics had worked in pairs; freight on steep lines such as the Joetsu Line,supports mountain tag
+RS-045-030,what_it_pulled (fact),,freight on steep lines such as the Joetsu Line,added: supports mountain tag
+RS-045-031,maker (quote),"is modelled on the EH500, which was also manufactured by Toshiba.","is modelled on the EH500, which was also manufactured by Toshiba",quote trimmed to literal page text
+RS-045-031,first_built,prototype delivered January 2013,prototype delivered January 2013 (build date listed as 2012),infobox differs
+RS-045-031,first_built (fact),,"2012, as listed",added: infobox build date
+RS-045-017,tags,mixed-traffic;narrow-gauge;preserved,mixed-traffic;preserved,no opened page states the gauge
+RS-045-020,tags,mixed-traffic;narrow-gauge;preserved,mixed-traffic;narrow-gauge;preserved;numerous,132 built

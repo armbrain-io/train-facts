@@ -1418,35 +1418,67 @@ RS-044-029,JNR Class C12,C12形,44,steam,Japan,"Railway Ministry of Japan (鉄�
 RS-044-030,JNR Class C50,C50形,44,steam,Japan,"Railway Ministry of Japan (鉄道省), predecessor of JNR",1920s,2-6-0 (Japanese notation 1C),,numerous; passenger,2,yes,no
 RS-044-031,"Amemiya forest railway locomotive (No. 21, ex No. 19)",雨宮21号; 雨宮19号 (its first number); Amemiya No. 21; ムリイ森林鉄道 機関車,44,steam,Japan,"Murii (武利意) forest railway at Maruseppu, Hokkaido",1920s,,762 mm,tank; industrial; narrow-gauge; preserved,1,no,no
 RS-044-032,Imperial Japanese Army railway regiment Class K2,K2形; 旧日本陸軍K2形蒸気機関車; 鉄道連隊K2形,44,steam,Japan,"Imperial Japanese Army, 2nd Railway Regiment",,,,tank; preserved,2,no,no
-RS-045-001,JNR Class EC40 (originally Class 10000),10000形; Class 10000; EC40形,45,electric,Japan,"Japanese Government Railways, Usui line (Yokokawa-Karuizawa)",1910s,,,rack; mountain; preserved,0,no,no
-RS-045-002,Miike coal mine 15-ton class electric locomotive (No. 5),15トン5号電気機関車; Miike No. 5; 三池炭鉱 15トン電気機関車,45,electric,Japan,"Mitsui Miike coal mine private railway, Omuta and Arao",1900s,,,industrial; preserved,0,no,no
-RS-045-003,Miike coal mine 20-ton class electric locomotive (Nos. 1 and 5),20トン1号電気機関車; 20トン5号電気機関車; 三池炭鉱 20トン電気機関車,45,electric,Japan,"Mitsui Miike coal mine private railway, Omuta and Arao",1910s,,,industrial; preserved,0,no,no
-RS-045-004,JNR Class ED40 (originally Class 10020),10020形; Class 10020; ED40形,45,electric,Japan,"Japanese Government Railways, Shinetsu Main Line (Yokokawa-Karuizawa)",1910s,,,rack; mountain; preserved,0,no,no
-RS-045-005,Joshin Dentetsu Class Deki 1,デキ1形; 上信電鉄デキ1形; 上州のシーラカンス,45,electric,Japan,Joshin Dentetsu (Joshin Electric Railway),1920s,,,goods; preserved,0,no,no
-RS-045-006,Choshi Electric Railway Class Deki 3,デキ3形; 銚子電気鉄道デキ3,45,electric,Japan,"Okinoyama coal mine railway, then Choshi Electric Railway",1920s,,"1,067 mm",industrial; goods; preserved,0,no,no
-RS-045-007,JNR Class ED15,ED15形,45,electric,Japan,Japanese Government Railways,1920s,B+B,"1,067 mm",goods; preserved,0,no,no
-RS-045-008,JNR Class EF52,EF52形,45,electric,Japan,Japanese Government Railways,1920s,,"1,067 mm",express; passenger; preserved,0,no,no
-RS-045-009,JNR Class ED16,ED16形,45,electric,Japan,"Japanese Government Railways, Chuo Main Line",1930s,1B+B1,,goods; preserved,0,no,no
-RS-045-010,JNR Class ED42,ED42形,45,electric,Japan,"Japanese Government Railways, later JNR, Usui line",1930s,,,rack; mountain; passenger; goods; preserved,0,no,no
-RS-045-011,JNR Class EF55,EF55形; ムーミン; Moomin,45,electric,Japan,"Japanese Government Railways, Tokaido Main Line",1930s,(2'Co)(Co'1),"1,067 mm",express; passenger; preserved,0,no,no
-RS-045-012,Miike coal mine 45-ton class electric locomotive (No. 17),45トン17号電気機関車; 三池炭鉱 45トン電気機関車,45,electric,Japan,"Mitsui Miike coal mine private railway, Omuta and Arao",1930s,,,industrial; preserved,0,no,no
-RS-045-013,JNR Class EF58,EF58形,45,electric,Japan,Japanese National Railways,1940s,2C+C2,,express; passenger; preserved; numerous,0,no,no
-RS-045-014,JNR Class EH10,EH10形; マンモス; Mammoth,45,electric,Japan,"Japanese National Railways, Tokaido Main Line",1950s,Bo′Bo′+Bo′Bo′,"1,067 mm",goods; articulated; preserved,0,no,no
-RS-045-015,JNR Class ED71,ED71形,45,electric,Japan,"Japanese National Railways, Tohoku Main Line",1950s,Bo-Bo,,goods,0,no,no
-RS-045-016,JNR Class ED46,ED46形; ED461,45,electric,Japan,"Japanese National Railways, Joban Line",1950s,B-B,,passenger; express,0,no,no
-RS-045-017,JNR Class EF30,国鉄EF30形電気機関車; EF30形,45,electric,Japan,Japanese National Railways (JNR),1960s,B+B+B,,mixed-traffic; narrow-gauge; preserved,0,no,no
-RS-045-018,JNR Class EF62,EF62形; 国鉄EF62形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Co'Co',"1,067 mm",narrow-gauge; preserved,0,no,no
-RS-045-019,JNR Class EF63,EF63形; 国鉄EF63形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo-Bo-Bo,"1,067 mm",mountain; narrow-gauge; preserved,0,no,no
-RS-045-020,JNR Class EF64,EF64形; 国鉄EF64形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo'Bo'Bo',"1,067 mm",mixed-traffic; narrow-gauge; preserved,0,no,no
-RS-045-021,JNR Class EF65,EF65形; 国鉄EF65形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo-Bo-Bo,"1,067 mm",mixed-traffic; numerous; narrow-gauge; preserved,0,no,no
-RS-045-022,JNR Class EF66,EF66形; EF90 (prototype); 国鉄EF66形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo'Bo'Bo',"1,067 mm",goods; express; narrow-gauge; preserved,0,no,no
-RS-045-023,JNR Class EF81,EF81形; 国鉄EF81形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo'Bo'Bo',"1,067 mm",mixed-traffic; numerous; narrow-gauge; preserved,0,no,no
-RS-045-024,JNR Class ED75,ED75形; 国鉄ED75形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo-Bo,"1,067 mm",mixed-traffic; numerous; narrow-gauge; preserved,0,no,no
-RS-045-025,JR Freight Class EF500,EF500形; JR貨物EF500形電気機関車,45,electric,Japan,JR Freight,1990s,Bo-Bo-Bo,"1,067 mm",goods; one-off; narrow-gauge,0,no,no
-RS-045-026,JR Freight Class EF200,EF200形; JR貨物EF200形電気機関車,45,electric,Japan,JR Freight,1990s,Bo'Bo'Bo',"1,067 mm",goods; narrow-gauge,0,no,no
-RS-045-027,JR Freight Class EF210,EF210形; ECO-POWER 桃太郎 (Momotaro),45,electric,Japan,JR Freight,1990s,Bo'Bo'Bo',"1,067 mm",goods; numerous; narrow-gauge,0,no,no
-RS-045-028,JR Freight Class EF510,EF510形; ECO-POWER レッドサンダー (Red Thunder),45,electric,Japan,JR Freight,2000s,Bo'Bo'Bo',"1,067 mm",goods; express; narrow-gauge,0,no,no
-RS-045-029,JR Freight Class EH500,EH500形; ECO-POWER 金太郎 (Kintaro),45,electric,Japan,JR Freight,1990s,Bo'Bo'+Bo'Bo',"1,067 mm",goods; narrow-gauge,0,no,no
-RS-045-030,JR Freight Class EH200,EH200形; ECO-POWER ブルーサンダー (Blue Thunder),45,electric,Japan,JR Freight,2000s,Bo'Bo'+Bo'Bo',"1,067 mm",goods; mountain; narrow-gauge,0,no,no
-RS-045-031,JR Freight Class EH800,EH800形,45,electric,Japan,JR Freight,,Bo'Bo'+Bo'Bo',"1,067 mm",goods; narrow-gauge,0,no,no
-RS-045-032,Meitetsu Class EL120,名鉄EL120形電気機関車,45,electric,Japan,Meitetsu (Nagoya Railroad),,Bo-Bo,"1,067 mm",narrow-gauge,0,no,no
+RS-045-001,JNR Class EC40 (originally Class 10000),10000形; Class 10000; EC40形,45,electric,Japan,"Japanese Government Railways, Usui line (Yokokawa-Karuizawa)",1910s,,,rack; mountain; preserved,1,no,no
+RS-045-002,Miike coal mine 15-ton class electric locomotive (No. 5),15トン5号電気機関車; Miike No. 5; 三池炭鉱 15トン電気機関車,45,electric,Japan,"Mitsui Miike coal mine private railway, Omuta and Arao",1900s,,,industrial; preserved,1,no,no
+RS-045-003,Miike coal mine 20-ton class electric locomotive (Nos. 1 and 5),20トン1号電気機関車; 20トン5号電気機関車; 三池炭鉱 20トン電気機関車,45,electric,Japan,"Mitsui Miike coal mine private railway, Omuta and Arao",1910s,,,industrial; preserved,1,no,no
+RS-045-004,JNR Class ED40 (originally Class 10020),10020形; Class 10020; ED40形,45,electric,Japan,"Japanese Government Railways, Shinetsu Main Line (Yokokawa-Karuizawa)",1910s,,,rack; mountain; preserved,1,no,no
+RS-045-005,Joshin Dentetsu Class Deki 1,デキ1形; 上信電鉄デキ1形; 上州のシーラカンス,45,electric,Japan,Joshin Dentetsu (Joshin Electric Railway),1920s,,,goods; preserved,2,no,no
+RS-045-006,Choshi Electric Railway Class Deki 3,デキ3形; 銚子電気鉄道デキ3,45,electric,Japan,"Okinoyama coal mine railway, then Choshi Electric Railway",1920s,,"1,067 mm",industrial; goods; preserved,1,no,no
+RS-045-007,JNR Class ED15,ED15形,45,electric,Japan,Japanese Government Railways,1920s,B+B,"1,067 mm",goods; preserved,1,no,no
+RS-045-008,JNR Class EF52,EF52形,45,electric,Japan,Japanese Government Railways,1920s,,"1,067 mm",express; passenger; preserved,1,no,no
+RS-045-009,JNR Class ED16,ED16形,45,electric,Japan,"Japanese Government Railways, Chuo Main Line",1930s,1B+B1,,goods; preserved,2,no,no
+RS-045-010,JNR Class ED42,ED42形,45,electric,Japan,"Japanese Government Railways, later JNR, Usui line",1930s,,,rack; mountain; passenger; goods; preserved,2,no,no
+RS-045-011,JNR Class EF55,EF55形; ムーミン; Moomin,45,electric,Japan,"Japanese Government Railways, Tokaido Main Line",1930s,(2'Co)(Co'1),"1,067 mm",express; passenger; preserved,2,no,no
+RS-045-012,Miike coal mine 45-ton class electric locomotive (No. 17),45トン17号電気機関車; 三池炭鉱 45トン電気機関車,45,electric,Japan,"Mitsui Miike coal mine private railway, Omuta and Arao",1930s,,,industrial; preserved,1,no,no
+RS-045-013,JNR Class EF58,EF58形,45,electric,Japan,Japanese National Railways,1940s,2C+C2,,express; passenger; preserved; numerous,2,no,no
+RS-045-014,JNR Class EH10,EH10形; マンモス; Mammoth,45,electric,Japan,"Japanese National Railways, Tokaido Main Line",1950s,Bo′Bo′+Bo′Bo′,"1,067 mm",goods; articulated; preserved,2,no,no
+RS-045-015,JNR Class ED71,ED71形,45,electric,Japan,"Japanese National Railways, Tohoku Main Line",1950s,Bo-Bo,,goods; preserved,2,no,no
+RS-045-016,JNR Class ED46,ED46形; ED461; ED92形,45,electric,Japan,"Japanese National Railways, Joban Line",1950s,B-B,,passenger; express; one-off,0,no,no
+RS-045-017,JNR Class EF30,国鉄EF30形電気機関車; EF30形,45,electric,Japan,Japanese National Railways (JNR),1960s,B+B+B,,mixed-traffic; preserved,2,no,no
+RS-045-018,JNR Class EF62,EF62形; 国鉄EF62形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Co'Co',"1,067 mm",narrow-gauge; preserved,2,no,no
+RS-045-019,JNR Class EF63,EF63形; 国鉄EF63形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo-Bo-Bo,"1,067 mm",mountain; narrow-gauge; preserved,1,no,no
+RS-045-020,JNR Class EF64,EF64形; 国鉄EF64形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo'Bo'Bo',"1,067 mm",mixed-traffic; narrow-gauge; preserved; numerous,2,no,no
+RS-045-021,JNR Class EF65,EF65形; 国鉄EF65形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo-Bo-Bo,"1,067 mm",mixed-traffic; numerous; narrow-gauge; preserved,1,no,no
+RS-045-022,JNR Class EF66,EF66形; EF90 (prototype); 国鉄EF66形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo'Bo'Bo',"1,067 mm",goods; express; narrow-gauge; preserved,2,no,no
+RS-045-023,JNR Class EF81,EF81形; 国鉄EF81形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo'Bo'Bo',"1,067 mm",mixed-traffic; numerous; narrow-gauge; preserved,1,no,no
+RS-045-024,JNR Class ED75,ED75形; 国鉄ED75形電気機関車,45,electric,Japan,Japanese National Railways (JNR),1960s,Bo-Bo,"1,067 mm",mixed-traffic; numerous; narrow-gauge; preserved,1,no,no
+RS-045-025,JR Freight Class EF500,EF500形; JR貨物EF500形電気機関車,45,electric,Japan,JR Freight,1990s,Bo-Bo-Bo,"1,067 mm",goods; one-off; narrow-gauge,1,no,no
+RS-045-026,JR Freight Class EF200,EF200形; JR貨物EF200形電気機関車,45,electric,Japan,JR Freight,1990s,Bo'Bo'Bo',"1,067 mm",goods; narrow-gauge,2,no,no
+RS-045-027,JR Freight Class EF210,EF210形; ECO-POWER 桃太郎 (Momotaro),45,electric,Japan,JR Freight,1990s,Bo'Bo'Bo',"1,067 mm",goods; numerous; narrow-gauge,2,no,no
+RS-045-028,JR Freight Class EF510,EF510形; ECO-POWER レッドサンダー (Red Thunder),45,electric,Japan,JR Freight,2000s,Bo'Bo'Bo',"1,067 mm",goods; express; narrow-gauge,2,no,no
+RS-045-029,JR Freight Class EH500,EH500形; ECO-POWER 金太郎 (Kintaro),45,electric,Japan,JR Freight,1990s,Bo'Bo'+Bo'Bo',"1,067 mm",goods; narrow-gauge,1,no,no
+RS-045-030,JR Freight Class EH200,EH200形; ECO-POWER ブルーサンダー (Blue Thunder),45,electric,Japan,JR Freight,2000s,Bo'Bo'+Bo'Bo',"1,067 mm",goods; mountain; narrow-gauge,2,no,no
+RS-045-031,JR Freight Class EH800,EH800形,45,electric,Japan,JR Freight,,Bo'Bo'+Bo'Bo',"1,067 mm",goods; narrow-gauge,2,no,no
+RS-045-032,Meitetsu Class EL120,名鉄EL120形電気機関車,45,electric,Japan,Meitetsu (Nagoya Railroad),,Bo-Bo,"1,067 mm",narrow-gauge,2,no,no
+RS-046-001,Shinkansen 0 series,0系新幹線電車; 0系; 0 Series; Tokaido Shinkansen train; 21形,46,multiple unit,Japan,"Japanese National Railways (Tokaido Shinkansen); later JR companies, including JR Central (which shows 0 series cars in its museum)",1960s,,"1,435 mm",express; passenger; standard-gauge; numerous; preserved,0,no,no
+RS-046-002,JNR 80 series,国鉄80系電車; 80系; モハ80形; クハ86形; 湘南電車; Shonan train,46,multiple unit,Japan,Japanese National Railways,1950s,,"1,067 mm",passenger; narrow-gauge; numerous; preserved,0,no,no
+RS-046-003,JNR 103 series,国鉄103系電車; 103系; クハ103形,46,multiple unit,Japan,Japanese National Railways,1960s,,"1,067 mm",passenger; suburban; narrow-gauge; numerous; preserved,0,no,no
+RS-046-004,JNR 151 / 181 series,151系; 181系; 国鉄181系電車; 20系電車 (early); こだま形; クハ26形; クハ181形; Kodama train,46,multiple unit,Japan,Japanese National Railways,1950s,,,express; passenger; narrow-gauge; preserved,0,no,no
+RS-046-005,JNR KiHa 80 series (KiHa 81 and KiHa 82),キハ80系; キハ81形; キハ82形; 国鉄キハ80系気動車; KiHa 81; KiHa 82,46,multiple unit,Japan,Japanese National Railways,1960s,,"1,067 mm",express; passenger; narrow-gauge; preserved,0,no,no
+RS-046-006,JNR 489 series,489系; 国鉄489系電車; クハ489形; 485系 (parent family),46,multiple unit,Japan,Japanese National Railways; later JR East and JR West,1970s,,"1,067 mm",express; passenger; narrow-gauge; preserved,0,no,no
+RS-046-007,JNR 581 / 583 series,581系; 583系; 国鉄583系電車; クハネ581形; 月光形; Gekko type,46,multiple unit,Japan,"Japanese National Railways; later JR companies, including JR West",1960s,,"1,067 mm",express; passenger; narrow-gauge; numerous; preserved,0,no,no
+RS-046-008,Shinkansen 100 series,100系新幹線電車; 100系; 100 Series; 2階建て新幹線,46,multiple unit,Japan,"Japanese National Railways; later JR companies, including JR Central (which shows cars in its museum)",1980s,,"1,435 mm",express; passenger; standard-gauge; numerous; preserved,0,no,no
+RS-046-009,Shinkansen 200 series,200系新幹線電車; 200系; 200 Series; 222形,46,multiple unit,Japan,Japanese National Railways (Tohoku and Joetsu Shinkansen),1980s,,"1,435 mm",express; passenger; standard-gauge; numerous; preserved,0,no,no
+RS-046-010,JNR 381 series,381系; 国鉄381系電車; クハ381形; 振子電車; やくも; しなの,46,multiple unit,Japan,Japanese National Railways; later JR companies (JR Central shows a car in its museum),1970s,,"1,067 mm",express; passenger; narrow-gauge; numerous; preserved,0,no,no
+RS-046-011,Tokyu 5000 series (1954),東急5000系（初代）; 東急デハ5000形; 青ガエル; Aogaeru; Green Frog; 長野電鉄2500系 (after transfer),46,multiple unit,Japan,Tokyu; some cars later to Nagano Electric Railway,1950s,,,passenger; suburban; numerous; preserved,0,no,no
+RS-046-012,Tokyu 7000 series (1962),東急7000系（初代）; 東急デハ7000形; Tokyu 7000 (1962); デハ7052,46,multiple unit,Japan,Tokyu,1960s,,,passenger; suburban; numerous; preserved,0,no,no
+RS-046-013,Odakyu 3000 series SE Romancecar,小田急3000形 SE; 小田急3000形電車; SE車; SSE; Super Express; ロマンスカー,46,multiple unit,Japan,Odakyu Electric Railway,1950s,,"1,067 mm",express; passenger; narrow-gauge; articulated; preserved,0,no,no
+RS-046-014,Odakyu 3100 series NSE Romancecar,小田急3100形 NSE; 小田急3100形電車; NSE車; New Super Express; ロマンスカー,46,multiple unit,Japan,Odakyu Electric Railway,1960s,,"1,067 mm",express; passenger; narrow-gauge; preserved,0,no,no
+RS-046-015,Kintetsu 10000 series Vista Car,近鉄10000系; 近鉄10000系電車; 初代ビスタカー; Vista Car I,46,multiple unit,Japan,Kintetsu (Kinki Nippon Railway),1950s,,,express; passenger,0,no,no
+RS-046-016,Meitetsu 7000 series Panorama Car,名鉄7000系; 名鉄7000系電車; パノラマカー; Panorama Car,46,multiple unit,Japan,Meitetsu (Nagoya Railroad),1960s,,"1,067 mm",express; passenger; narrow-gauge; numerous,0,no,no
+RS-046-017,Tobu 100 series Spacia,Tobu 100 series; 東武100系; Spacia; スペーシア,46,multiple unit,Japan,Tobu Railway,1990s,,,express; passenger,0,no,no
+RS-046-018,500 series Shinkansen,500 series Shinkansen; 500系新幹線; W編成 (16-car); V編成 (8-car),46,multiple unit,Japan,JR West,1990s,,,express; passenger; preserved,0,no,no
+RS-046-019,300 series Shinkansen,300 series Shinkansen; 300系新幹線; Super Hikari (development name); スーパーひかり,46,multiple unit,Japan,Tokaido and San'yo Shinkansen,,,,express; passenger; numerous,0,no,no
+RS-046-020,E5 series Shinkansen,E5 series Shinkansen; E5系,46,multiple unit,Japan,JR East,2000s,,,express; passenger; numerous,0,no,no
+RS-046-021,E6 series Shinkansen,E6 series Shinkansen; E6系,46,multiple unit,Japan,JR East,,,,express; passenger; numerous,0,no,no
+RS-046-022,E7 / W7 series Shinkansen,E7 series Shinkansen; E7系; W7 series; W7系,46,multiple unit,Japan,JR East (E7) and JR West (W7),2010s,,,express; passenger; numerous,0,no,no
+RS-046-023,EV-E301 series,EV-E301系; ACCUM; EV-E300 and EV-E301 cars,46,multiple unit,Japan,JR East,,,,passenger,0,no,no
+RS-046-024,E235 series,E235系; E235 series EMU,46,multiple unit,Japan,JR East,2010s,,,passenger; suburban; numerous,0,no,no
+RS-046-025,E353 series,E353系; E353 series EMU,46,multiple unit,Japan,JR East,,,,express; passenger; numerous,0,no,no
+RS-046-026,"E001 type, Train Suite Shiki-shima",E001形; TRAIN SUITE 四季島; Train Suite Shiki-shima,46,multiple unit,Japan,JR East,,,,passenger,0,no,no
+RS-046-027,Odakyu 70000 type GSE,小田急70000形; GSE; Graceful Super Express; Romancecar GSE,46,multiple unit,Japan,Odakyu Electric Railway,2010s,,,express; passenger,0,no,yes
+RS-046-028,Seibu 001 series Laview,西武001系; Laview; ラビュー,46,multiple unit,Japan,Seibu Railway,2010s,,"1,067 mm",express; passenger; narrow-gauge,0,no,no
+RS-046-029,Kintetsu 80000 series Hinotori,近鉄80000系; Hinotori; ひのとり,46,multiple unit,Japan,Kintetsu Railway,,,,express; passenger,0,no,yes
+RS-046-030,N700S Shinkansen,N700S series Shinkansen; N700S,46,multiple unit,Japan,JR Central,2010s,,,express; passenger,0,no,yes
+RS-046-031,HC85 series,HC85系; HC85 series hybrid limited express,46,multiple unit,Japan,JR Central,,,,express; passenger,0,no,no
+RS-046-032,Tobu N100 series Spacia X,Tobu N100 series; 東武N100系; SPACIA X; スペーシア X,46,multiple unit,Japan,Tobu Railway,2020s,,,express; passenger,0,no,no

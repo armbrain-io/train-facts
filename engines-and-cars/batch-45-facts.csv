@@ -13,6 +13,7 @@ RS-045-001,top_speed,service: about 18 km/h on the rack section,km/h,,https://ja
 RS-045-001,retired,all remaining engines withdrawn by April 1936,,1936,https://ja.wikipedia.org/wiki/国鉄EC40形電気機関車,Wikipedia,1936年(昭和11年)4月には残る全車が廃車された,In April 1936 all the remaining engines were withdrawn
 RS-045-001,replaced_by,JNR Class ED42,,,https://ja.wikipedia.org/wiki/国鉄ED42形電気機関車,Wikipedia,EC40の置換え用として設計・開発された。,Designed and developed to replace the EC40.
 RS-045-001,survivors_today,"1 at the former Karuizawa station museum (page copy of 2025-04-09, checked 2026-12-25)",,2025,https://ja.wikipedia.org/wiki/国鉄EC40形電気機関車,Wikipedia,「10000」として旧軽井沢駅舎記念館に静態保存されている。,"Preserved as a static exhibit, as ""10000"", at the Old Karuizawa Station memorial hall."
+RS-045-001,weight,"39.5 t, engine, design figure from a drawing series",t,,https://ja.wikipedia.org/wiki/国鉄EC40形電気機関車,Wikipedia,39.5 t(機械部分18.8 t、電機部分20.7 t),"39.5 t (mechanical part 18.8 t, electrical part 20.7 t)"
 RS-045-002,kind,electric,,,https://www.pref.fukuoka.lg.jp/uploaded/attachment/280710.pdf,other site,①１５トン５号電気機関車は１９０８年米国ゼネラル・エレクトリック社製,"15-ton No. 5 electric locomotive was built in 1908 by General Electric, USA"
 RS-045-002,country,Japan,,,https://www.pref.fukuoka.lg.jp/uploaded/attachment/280710.pdf,other site,三井三池炭鉱専用鉄道で長年使用された車輌である。,Vehicles used for many years on the Mitsui Miike coal mine private railway.
 RS-045-002,name,Miike coal mine 15-ton class electric locomotive (No. 5),,,https://www.pref.fukuoka.lg.jp/uploaded/attachment/280710.pdf,other site,①１５トン５号電気機関車は１９０８年米国ゼネラル・エレクトリック社製,"15-ton No. 5 electric locomotive was built in 1908 by General Electric, USA"
@@ -71,7 +72,7 @@ RS-045-006,track_gauge,"1,067 mm",mm,,https://ja.wikipedia.org/wiki/銚子電気
 RS-045-006,length,about 4.5 m,m,,https://ja.wikipedia.org/wiki/銚子電気鉄道デキ3形電気機関車,Wikipedia,全長わずか4.5mほどの凸型電気機関車である,A centre-cab electric locomotive only about 4.5 m long
 RS-045-006,what_it_pulled,materials such as raw salt to the Yamasa soy sauce factory,,,https://ja.wikipedia.org/wiki/銚子電気鉄道デキ3形電気機関車,Wikipedia,ヤマサ醤油の工場へ原料塩などの材料を運んでいた,It carried materials such as raw salt to the Yamasa soy sauce factory
 RS-045-006,survivors_today,"1, at Nakanocho depot (page speaks of 2015; checked 2026-12-25)",,2015,https://ja.wikipedia.org/wiki/銚子電気鉄道デキ3形電気機関車,Wikipedia,2015年現在は仲ノ町車庫で動態保存され,As of 2015 it is kept in working order at Nakanocho depot
-RS-045-007,kind,electric,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"BB,59t, 1,100HP電気機関車(2)(3)を完成した。","Completed the BB, 59 t, 1,100 HP electric locomotive."
+RS-045-007,kind,electric,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"BB,59t, 1,100HP電気機関車","BB, 59 t, 1,100 HP electric locomotive"
 RS-045-007,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"本機は計3禰完成,国鉄に納入せられ,後ED15形と呼称された。","Three were completed in all, delivered to the national railway, and later called Class ED15."
 RS-045-007,name,JNR Class ED15,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"本機は計3禰完成,国鉄に納入せられ,後ED15形と呼称された。","Three were completed in all, delivered to the national railway, and later called Class ED15."
 RS-045-007,railroad,Japanese Government Railways,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"本機は計3禰完成,国鉄に納入せられ,後ED15形と呼称された。","Three were completed in all, delivered to the national railway, and later called Class ED15."
@@ -82,11 +83,11 @@ RS-045-007,number_built,3 (whole class),,,https://www.hitachihyoron.com/jp/pdf/1
 RS-045-007,wheel_arrangement,B+B,,,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,B + B,
 RS-045-007,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-007,length,"13,260 mm over couplers",mm,,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,"13,260 mm (43 ft 6 in)",
-RS-045-007,weight,"59 t, engine",t,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"BB,59t, 1,100HP電気機関車(2)(3)を完成した。","Completed the BB, 59 t, 1,100 HP electric locomotive."
-RS-045-007,power,"design: 1,100 HP",HP,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"BB,59t, 1,100HP電気機関車(2)(3)を完成した。","Completed the BB, 59 t, 1,100 HP electric locomotive."
+RS-045-007,weight,"59 t, engine",t,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"BB,59t, 1,100HP電気機関車","BB, 59 t, 1,100 HP electric locomotive"
+RS-045-007,power,"design: 1,100 HP",HP,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"BB,59t, 1,100HP電気機関車","BB, 59 t, 1,100 HP electric locomotive"
 RS-045-007,pulling_force,"9,000 kgf",kgf,,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,"9,000 kgf (20,000 lbf)",
 RS-045-007,fuel_or_current,"1,500 V DC overhead line",V,,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,"1,500 V DC overhead line",
-RS-045-007,what_it_pulled,freight on the Tokaido Main Line,,,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,Tokaido Main Line,
+RS-045-007,what_it_pulled,"freight on the Tokaido Main Line, later used on the Chuo Main Line",,,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,"The locomotives were initially used on Tokaido Main Line freight services, and were later employed on the Chuo Main Line.",
 RS-045-007,retired,1959 to 1960,,1959-1960,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,The locomotives were withdrawn from service between 1959 and 1960.,
 RS-045-007,survivors_today,ED15 1 at the Hitachi Mito works (checked 2026-12-25),,2026,https://en.wikipedia.org/wiki/JNR_Class_ED15,Wikipedia,"ED15 1 is preserved at the Hitachi Mito Factory in Hitachinaka, Ibaraki.",
 RS-045-008,kind,electric,,,https://www.westjr.co.jp/railway-cultural-property/railway-monument.html,railway company,国内数社の車両・電気メーカーが協力して製造した最初の幹線用標準形電気機関車です。,"The first standard main-line electric locomotive, built jointly by several Japanese vehicle and electrical makers."
@@ -95,9 +96,9 @@ RS-045-008,name,JNR Class EF52,,,https://www.westjr.co.jp/railway-cultural-prope
 RS-045-008,railroad,Japanese Government Railways,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,1928年国鉄とわが国主要製作者との共同設計になるEF52形電気機関車を納入したのを初めとして,"Starting in 1928 with delivery of the EF52 electric locomotive, designed jointly by the national railway and the main Japanese makers"
 RS-045-008,maker,"Hitachi, Mitsubishi Electric, Shibaura, Kisha Seizo, Kawasaki Shipyard",,,https://en.wikipedia.org/wiki/JNR_Class_EF52,Wikipedia,"Hitachi Limited, Mitsubishi Electric Company, Shibaura Engmeering Works, Kisha Seizo Company and Kawasaki Shipyard Company",
 RS-045-008,designer,joint design by the government railway and the main Japanese makers,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,1928年国鉄とわが国主要製作者との共同設計になるEF52形電気機関車を納入したのを初めとして,"Starting in 1928 with delivery of the EF52 electric locomotive, designed jointly by the national railway and the main Japanese makers"
-RS-045-008,first_built,1928,,1928,https://www.toretabi.jp/train/vol37/01.html,magazine,昭和3年に製造した試作機で実用化の目処が立ったため、昭和6年までに9両が製造されました。,"The prototype built in 1928 showed it was practical, so nine were built by 1931."
-RS-045-008,last_built,1931,,1931,https://www.toretabi.jp/train/vol37/01.html,magazine,昭和3年に製造した試作機で実用化の目処が立ったため、昭和6年までに9両が製造されました。,"The prototype built in 1928 showed it was practical, so nine were built by 1931."
-RS-045-008,number_built,9 (whole class),,,https://www.toretabi.jp/train/vol37/01.html,magazine,昭和3年に製造した試作機で実用化の目処が立ったため、昭和6年までに9両が製造されました。,"The prototype built in 1928 showed it was practical, so nine were built by 1931."
+RS-045-008,first_built,1928,,1928,https://www.toretabi.jp/train/vol37/01.html,magazine,1928（昭和3）年に製造した試作機で実用化の目処が立ったため、1931（昭和6）年までに9両が製造されました,"The prototype built in 1928 showed it was practical, so nine were built by 1931."
+RS-045-008,last_built,1931,,1931,https://www.toretabi.jp/train/vol37/01.html,magazine,1928（昭和3）年に製造した試作機で実用化の目処が立ったため、1931（昭和6）年までに9両が製造されました,"The prototype built in 1928 showed it was practical, so nine were built by 1931."
+RS-045-008,number_built,9 (whole class),,,https://www.toretabi.jp/train/vol37/01.html,magazine,1928（昭和3）年に製造した試作機で実用化の目処が立ったため、1931（昭和6）年までに9両が製造されました,"The prototype built in 1928 showed it was practical, so nine were built by 1931."
 RS-045-008,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JNR_Class_EF52,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-008,top_speed,95 km/h (page does not say design or service),km/h,,https://en.wikipedia.org/wiki/JNR_Class_EF52,Wikipedia,95 km/h (59 mph),
 RS-045-008,what_it_pulled,express passenger trains on the Tokaido Main Line,,,https://en.wikipedia.org/wiki/JNR_Class_EF52,Wikipedia,The locomotives were first used for pulling express passenger trains on the relatively flat Tokaido Main line.,
@@ -124,6 +125,7 @@ RS-045-009,fuel_or_current,"1,500 V DC, overhead wire",V,,https://tetsudo-ch.com
 RS-045-009,what_it_pulled,"freight, later limestone trains",,,https://ja.wikipedia.org/wiki/国鉄ED16形電気機関車,Wikipedia,石灰石列車の牽引に使用された,Used to haul limestone trains
 RS-045-009,retired,whole class withdrawn by 19 June 1984,,1984,https://ja.wikipedia.org/wiki/国鉄ED16形電気機関車,Wikipedia,1984年(昭和59年)6月19日をもって全車廃車となった,All were withdrawn as of 19 June 1984
 RS-045-009,survivors_today,"No. 1, Ome Railway Park (page copy of 2025-04-09, checked 2026-12-25)",,2025,https://ja.wikipedia.org/wiki/国鉄ED16形電気機関車,Wikipedia,現存するED16は青梅鉄道公園の1号機のみとなった,The only surviving ED16 is No. 1 at Ome Railway Park
+RS-045-009,survivors_today,No. 1 was on show at the park before its 2026 renewal; the page does not say whether it still is,,2025,https://www.jreast.co.jp/press/2025/hachioji/20251212_hc02.pdf,railway company,国指定重要文化財のＥＤ１６など、１０両の車両が展示されていました。,"Ten vehicles were on display, including the ED16, a nationally designated Important Cultural Property."
 RS-045-010,kind,electric,,,https://www.bunka.go.jp/kindai/bijutsu/research/index.html,other site,旧信越本線横川―軽井沢間（旧碓氷線）で運用されたアプト式の電気機関車です。,An Abt rack electric locomotive used between Yokokawa and Karuizawa on the former Shinetsu Main Line (old Usui line).
 RS-045-010,country,Japan,,,https://www.bunka.go.jp/kindai/bijutsu/research/index.html,other site,旧信越本線横川―軽井沢間（旧碓氷線）で運用されたアプト式の電気機関車です。,An Abt rack electric locomotive used between Yokokawa and Karuizawa on the former Shinetsu Main Line (old Usui line).
 RS-045-010,name,JNR Class ED42,,,https://www.bunka.go.jp/kindai/bijutsu/research/index.html,other site,旧信越本線横川―軽井沢間（旧碓氷線）で運用されたアプト式の電気機関車です。,An Abt rack electric locomotive used between Yokokawa and Karuizawa on the former Shinetsu Main Line (old Usui line).
@@ -138,6 +140,7 @@ RS-045-010,top_speed,service: 18 km/h on the rack,km/h,,https://ja.wikipedia.org
 RS-045-010,what_it_pulled,passenger and freight trains over the Usui Pass,,,https://www.bunka.go.jp/kindai/bijutsu/research/index.html,other site,戦後の復興期に至るまで旅客や貨物の輸送に大きく貢献しました。,It did much for passenger and freight transport up to the postwar recovery years.
 RS-045-010,retired,whole class withdrawn 9 December 1963,,1963,https://ja.wikipedia.org/wiki/国鉄ED42形電気機関車,Wikipedia,12月9日付で全機が廃車された。,All were withdrawn as of 9 December.
 RS-045-010,survivors_today,"ED42 1 at Usui Pass Railway Heritage Park (page copy of 2026-12-12, checked 2026-12-25)",,2026,https://www.bunka.go.jp/kindai/bijutsu/research/index.html,other site,［写真1］ED421車輛（碓氷峠鉄道文化むら保管）,[Photo 1] ED42 1 (kept at Usui Pass Railway Heritage Park)
+RS-045-010,retired,in use on the line until 1963,,1963,https://www.bunka.go.jp/kindai/bijutsu/research/index.html,other site,昭和9年から38年までの間，旧信越本線横川―軽井沢間（旧碓氷線）で運用されたアプト式の電気機関車です。,An Abt rack electric locomotive used from 1934 to 1963 between Yokokawa and Karuizawa on the former Shinetsu Main Line (old Usui line).
 RS-045-011,kind,electric,,,https://en.wikipedia.org/wiki/JNR_Class_EF55,Wikipedia,Electric,
 RS-045-011,country,Japan,,,https://trafficnews.jp/post/37488/3,magazine,東海道本線で特別急行「つばめ」「はと」といった当時の日本における花形列車をけん引,Hauled star trains of the Japan of the day such as the limited expresses Tsubame and Hato on the Tokaido Main Line
 RS-045-011,name,JNR Class EF55,,,https://trafficnews.jp/post/37488/3,magazine,3両だけ誕生したEF55形,"The EF55, of which only three were made"
@@ -156,7 +159,10 @@ RS-045-011,fuel_or_current,"1,500 V DC",V,,https://en.wikipedia.org/wiki/JNR_Cla
 RS-045-011,what_it_pulled,limited expresses such as Tsubame and Hato,,,https://trafficnews.jp/post/37488/3,magazine,東海道本線で特別急行「つばめ」「はと」といった当時の日本における花形列車をけん引,Hauled star trains of the Japan of the day such as the limited expresses Tsubame and Hato on the Tokaido Main Line
 RS-045-011,known_faults,"one cab only, so the engine had to be turned",,,https://en.wikipedia.org/wiki/JNR_Class_EF55,Wikipedia,The need to turn locomotives round due to the single cab proved to be the downfall of this small class.,
 RS-045-011,retired,all withdrawn in the 1960s,,1960s,https://trafficnews.jp/post/37488/3,magazine,1960年代にすべて廃車されますが,"All were withdrawn in the 1960s, but"
-RS-045-011,survivors_today,No. 1 (checked 2026-12-25),,2026,https://trafficnews.jp/post/37488/3,magazine,この1号機だけは保存されました,Only this No. 1 was preserved
+RS-045-011,survivors_today,No. 1,,2026,https://trafficnews.jp/post/37488/3,magazine,この1号機だけは保存されました,Only this No. 1 was preserved
+RS-045-011,retired,No. 1 ran event trains again from 1986,,1986,https://en.wikipedia.org/wiki/JNR_Class_EF55,Wikipedia,re-entering service in 1986 for use hauling special event trains.,
+RS-045-011,retired,No. 1 finally withdrawn January 2009,,2009,https://en.wikipedia.org/wiki/JNR_Class_EF55,Wikipedia,finally withdrawn in January 2009,
+RS-045-011,survivors_today,No. 1 on show at JR East's Railway Museum from April 2015,,2015,https://en.wikipedia.org/wiki/JNR_Class_EF55,Wikipedia,exhibited at JR East's Railway Museum from 12 April.,
 RS-045-012,kind,electric,,,https://www.pref.fukuoka.lg.jp/uploaded/attachment/280710.pdf,other site,④４５トン１７号電気機関車は昭和１１年（１９３６）株式会社芝浦製作所製,45-ton No. 17 electric locomotive was built in 1936 by Shibaura Seisakusho
 RS-045-012,country,Japan,,,https://www.pref.fukuoka.lg.jp/uploaded/attachment/280710.pdf,other site,三井三池炭鉱専用鉄道で長年使用された車輌である。,Vehicles used for many years on the Mitsui Miike coal mine private railway.
 RS-045-012,name,Miike coal mine 45-ton class electric locomotive (No. 17),,,https://www.pref.fukuoka.lg.jp/uploaded/attachment/280710.pdf,other site,④４５トン１７号電気機関車は昭和１１年（１９３６）株式会社芝浦製作所製,45-ton No. 17 electric locomotive was built in 1936 by Shibaura Seisakusho
@@ -184,6 +190,7 @@ RS-045-013,fuel_or_current,"1,500 V DC, overhead wire",V,,https://ja.wikipedia.o
 RS-045-013,what_it_pulled,limited express and other passenger trains,,,https://ja.wikipedia.org/wiki/国鉄EF58形電気機関車,Wikipedia,特急列車の牽引にしばしば用いられた,Often used to haul limited expresses
 RS-045-013,known_faults,first engines were of very poor quality and often broke down,,,https://ja.wikipedia.org/wiki/国鉄EF58形電気機関車,Wikipedia,品質が極めて粗悪だったために就役当初から故障や事故が頻発し,Quality was so poor that breakdowns and accidents were frequent from the start
 RS-045-013,survivors_today,"No. 61 on permanent display at the Railway Museum, Saitama (page copy of 2025-04-09, checked 2026-12-25)",,2025,https://ja.wikipedia.org/wiki/国鉄EF58形電気機関車,Wikipedia,10月30日より常設展示されている,On permanent display since 30 October
+RS-045-013,last_built,1958,,1958,https://ja.wikipedia.org/wiki/国鉄EF58形電気機関車,Wikipedia,1958年(昭和33年)までに合わせて172両が製造された,172 in all were built by 1958
 RS-045-014,kind,electric,,,https://trafficnews.jp/post/82116,magazine,1954（昭和29）年から1957（昭和32）年にかけて64両が製造された国鉄の電気機関車です。,A national railway electric locomotive of which 64 were built between 1954 and 1957.
 RS-045-014,country,Japan,,,https://trafficnews.jp/post/82116,magazine,重い貨物列車を引っ張りながら東海道本線・大垣～関ケ原間にある急勾配を走るため,To climb the steep grade between Ogaki and Sekigahara on the Tokaido Main Line while pulling heavy freight trains
 RS-045-014,name,JNR Class EH10,,,https://trafficnews.jp/post/82116,magazine,1954（昭和29）年から1957（昭和32）年にかけて64両が製造された国鉄の電気機関車です。,A national railway electric locomotive of which 64 were built between 1954 and 1957.
@@ -207,34 +214,38 @@ RS-045-015,kind,electric,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_e
 RS-045-015,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,東北本線の黒磯以北も同方式により電化される,The Tohoku Main Line north of Kuroiso will also be electrified on the same system
 RS-045-015,name,JNR Class ED71,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_02.pdf,engineering journal,ED71形交流電気機関車の性能について,On the performance of the Class ED71 AC electric locomotive
 RS-045-015,railroad,"Japanese National Railways, Tohoku Main Line",,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,東北本線の黒磯以北も同方式により電化される,The Tohoku Main Line north of Kuroiso will also be electrified on the same system
-RS-045-015,maker,Hitachi (ED71 1),,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,"このほど3両製作することになり,そのうち1両(ED711号串)が日立製作所において完成した｡","Three were to be built, and one of them (ED71 1) has been completed at Hitachi."
-RS-045-015,first_built,1959,,1959,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,"このほど3両製作することになり,そのうち1両(ED711号串)が日立製作所において完成した｡","Three were to be built, and one of them (ED71 1) has been completed at Hitachi."
-RS-045-015,number_built,3 trial engines,,1959,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,"このほど3両製作することになり,そのうち1両(ED711号串)が日立製作所において完成した｡","Three were to be built, and one of them (ED71 1) has been completed at Hitachi."
+RS-045-015,maker,Hitachi (ED71 1),,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,日立製作所において完成した,completed at Hitachi
+RS-045-015,first_built,1959,,1959,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,Wikipedia,計3両が1959年4月に製造された,three in all were built in April 1959
+RS-045-015,number_built,3 trial engines,,1959,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,このほど3両製作することになり,Three are now to be built
 RS-045-015,number_built,32 on the line by the 1961 paper,,1961,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_02.pdf,engineering journal,機を含めて合計32両が同線区に投入され,"32 in all, including the [trial] engines, were put to work on this line"
 RS-045-015,wheel_arrangement,Bo-Bo,,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,Bo-Bo,Bo-Bo
-RS-045-015,length,14.4 m,m,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,14.4m,14.4 m
 RS-045-015,length,"13,600 mm, body only",mm,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,"車体ほ全長13,600mm,幅2,800mm","The body is 13,600 mm long and 2,800 mm wide"
-RS-045-015,weight,"64 t, engine, working order",t,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_02.pdf,engineering journal,64t,64 t
+RS-045-015,weight,"64.0 t, engine (Nos. 1-3)",t,,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,Wikipedia,64.0 t(1 - 3),64.0 t (Nos. 1 to 3)
 RS-045-015,power,"design: 2,040 kW one-hour, 1,900 kW continuous",kW,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,"1時間定格2,040kW,連続定格1,900kW で狭軌用","One-hour rating 2,040 kW, continuous rating 1,900 kW, for narrow gauge"
-RS-045-015,pulling_force,"16,000 kg continuous rating",kg,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_02.pdf,engineering journal,"16,000kg","16,000 kg"
-RS-045-015,top_speed,design: 95 km/h,km/h,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_02.pdf,engineering journal,95km/h,95 km/h
 RS-045-015,fuel_or_current,"20 kV, 50 Hz single-phase AC",,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,単相交流20kV 50,"Single-phase AC, 20 kV, 50"
 RS-045-015,what_it_pulled,"1,100 t freight trains on a line with 1 in 100 grades (design aim)",t,,https://www.hitachihyoron.com/jp/pdf/1959/08/1959_08_11.pdf,engineering journal,"10‰の勾配を含む幹線で1,100 tの貨物列車を所定の速度で牽引できるよう","So as to pull 1,100 t freight trains at the set speed on a main line with 10 per mille grades"
+RS-045-015,number_built,55 (whole class),,,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,Wikipedia,1963年まで量産機52両の計55両が製造された,"55 in all, 52 of them production engines, were built up to 1963"
+RS-045-015,last_built,1963,,1963,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,Wikipedia,1963年まで量産機52両の計55両が製造された,"55 in all, 52 of them production engines, were built up to 1963"
+RS-045-015,retired,last run 22 November 1982,,1982,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,Wikipedia,1982年11月22日に黒磯 - 福島間で普通列車1往復を牽引したのを最後に全車運用を離脱,All left service after hauling one local train each way between Kuroiso and Fukushima on 22 November 1982
+RS-045-015,survivors_today,"No. 37, in Miyagi Prefecture (page speaks of 2021; checked 2026-12-25)",,2021,https://ja.wikipedia.org/wiki/国鉄ED71形電気機関車,Wikipedia,2021年現在37号機の1輌のみ宮城県内で静態保存されている。,"As of 2021 only No. 37 is preserved, as a static exhibit in Miyagi Prefecture."
 RS-045-016,kind,electric,,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,世界でほじめて製作された交直全出力旅客専用機関車である,The first passenger-only locomotive in the world built to give full power on both AC and DC
 RS-045-016,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,国鉄常磐線向として,For the Joban Line of the national railway
-RS-045-016,name,JNR Class ED46,,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,常磐線用ED4る形交直両用電気機関車,Class ED46 AC/DC dual-system electric locomotive for the Joban Line
+RS-045-016,name,JNR Class ED46,,,https://ja.wikipedia.org/wiki/国鉄ED46形電気機関車,Wikipedia,1959年(昭和34年)に日立製作所で1両(ED46 1)が製造された。,One engine (ED46 1) was built by Hitachi in 1959.
 RS-045-016,railroad,"Japanese National Railways, Joban Line",,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,国鉄常磐線向として,For the Joban Line of the national railway
 RS-045-016,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,日本国有鉄道と日立製作所の共同設計により世界でほじめて製作された,Built for the first time in the world to a joint design by Japanese National Railways and Hitachi
 RS-045-016,designer,joint design by Japanese National Railways and Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,日本国有鉄道と日立製作所の共同設計により世界でほじめて製作された,Built for the first time in the world to a joint design by Japanese National Railways and Hitachi
-RS-045-016,first_built,1959,,1959,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,本機関車は昭和3咋8月に完成し,This locomotive was completed in August of Showa 3[4]
+RS-045-016,first_built,1959,,1959,https://ja.wikipedia.org/wiki/国鉄ED46形電気機関車,Wikipedia,1959年(昭和34年)に日立製作所で1両(ED46 1)が製造された。,One engine (ED46 1) was built by Hitachi in 1959.
 RS-045-016,wheel_arrangement,B-B,,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,B-B形,B-B type
 RS-045-016,length,"14,500 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,"14,500×2,900×3,550","14,500 x 2,900 x 3,550"
 RS-045-016,weight,"64 t, engine",t,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,4軸64tの小形軽量機関車,"A small, light four-axle locomotive of 64 t"
-RS-045-016,power,"design: 1,400 kW continuous",kW,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,"連続定格1,400kW","Continuous rating 1,400 kW"
+RS-045-016,power,"design: 1,400 kW continuous",kW,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,"続定格1,400kW","Continuous rating 1,400 kW"
 RS-045-016,pulling_force,"8,500 kg continuous rating at full field",kg,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,"8,500/7,000/5,450kg","8,500/7,000/5,450 kg"
 RS-045-016,top_speed,service: 110 km/h,km/h,1960,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,最高運転速度ほ110km/h でわが国最高である,"Its top running speed is 110 km/h, the highest in Japan"
 RS-045-016,fuel_or_current,"20 kV 50 Hz single-phase AC and 1,500 V DC, overhead",V,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,"単相交流50～20kV(電圧変動範囲22～16kV)および直流1,500V(電圧変動範囲1,650～1,000V)","Single-phase AC 50 Hz 20 kV (range 22 to 16 kV) and DC 1,500 V (range 1,650 to 1,000 V)"
 RS-045-016,what_it_pulled,550 t express and 600 t stopping passenger trains,t,,https://www.hitachihyoron.com/jp/pdf/1960/03/1960_03_10.pdf,engineering journal,550tの急行旅客列車ならびに600tの各駅停車旅客列車をけん引する,Hauls 550 t express passenger trains and 600 t all-stations passenger trains
+RS-045-016,number_built,1 (whole class),,1959,https://ja.wikipedia.org/wiki/国鉄ED46形電気機関車,Wikipedia,1959年(昭和34年)に日立製作所で1両(ED46 1)が製造された。,One engine (ED46 1) was built by Hitachi in 1959.
+RS-045-016,retired,1975,,1975,https://ja.wikipedia.org/wiki/国鉄ED46形電気機関車,Wikipedia,1975年(昭和50年)に廃車解体され、現存しない。,Withdrawn and scrapped in 1975; it no longer exists.
+RS-045-016,survivors_today,"none (page copy of 2025-04-09, checked 2026-12-25)",,1975,https://ja.wikipedia.org/wiki/国鉄ED46形電気機関車,Wikipedia,1975年(昭和50年)に廃車解体され、現存しない。,Withdrawn and scrapped in 1975; it no longer exists.
 RS-045-017,name,JNR Class EF30,,,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,国鉄EF30形電気機関車,JNR Class EF30 electric locomotive
 RS-045-017,kind,electric,,,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,国鉄EF30形電気機関車,JNR Class EF30 electric locomotive
 RS-045-017,country,Japan,,,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,国鉄EF30形電気機関車,Japanese National Railways Class EF30 electric locomotive
@@ -255,6 +266,8 @@ RS-045-017,what_it_pulled,all passenger and freight trains between Shimonoseki a
 RS-045-017,retired,production units 1984-1987; prototype December 1978,,,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,1978年12月に試作車1号機が廃車された,Prototype No. 1 was scrapped in December 1978
 RS-045-017,retired,production units 1984-1987; prototype December 1978,,,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,量産車もJR発足前の1984年から1987年にかけて,"the production units too, from 1984 to 1987, before JR was formed"
 RS-045-017,survivors_today,No. 3 kept in working order (page copy of 2025-04-09),,2025,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,動態保存の3号機以外の全車が廃車され,"all were withdrawn except No. 3, preserved in working order"
+RS-045-017,fuel_or_current,"1,500 V DC and 20,000 V AC 60 Hz",,,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,"直流1,500 V","1,500 V DC"
+RS-045-017,fuel_or_current,"1,500 V DC and 20,000 V AC 60 Hz",,,https://ja.wikipedia.org/wiki/国鉄EF30形電気機関車,Wikipedia,"交流20,000 V・60 Hz","20,000 V AC, 60 Hz"
 RS-045-018,name,JNR Class EF62,,,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,JNR Class EF62,
 RS-045-018,kind,electric,,,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,is a Co′Co′ wheel arrangement DC electric locomotive type built between 1962 and 1969,
 RS-045-018,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,this sub-fleet was withdrawn before JNR became JR in 1987,
@@ -271,7 +284,10 @@ RS-045-018,power,"2.55 MW, as listed",MW,,https://en.wikipedia.org/wiki/JNR_Clas
 RS-045-018,top_speed,"maximum: 100 km/h, as listed",km/h,,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,100 km/h (60 mph),
 RS-045-018,fuel_or_current,"1,500 V DC overhead",V,,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,"1,500 V DC overhead line",
 RS-045-018,what_it_pulled,trains over the whole Ueno-Nagano route,,,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,The EF62s were able to operate over the entire route from Ueno to Nagano,
-RS-045-018,survivors_today,three preserved statically (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,Three Class EF62 locomotives are preserved statically.,
+RS-045-018,survivors_today,EF62 1 and EF62 54 at the Usui Pass Railway Heritage Park; cab section of EF62 18 at Omiya Works (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,"EF62 1: Preserved at Usui Pass Railway Heritage Park in Annaka, Gunma",
+RS-045-018,survivors_today,EF62 1 and EF62 54 at the Usui Pass Railway Heritage Park; cab section of EF62 18 at Omiya Works (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,"EF62 54: Preserved at Usui Pass Railway Heritage Park in Annaka, Gunma",
+RS-045-018,survivors_today,EF62 1 and EF62 54 at the Usui Pass Railway Heritage Park; cab section of EF62 18 at Omiya Works (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,"EF62 18: JR East's Omiya Works in Saitama, Saitama (cab section only)",
+RS-045-018,retired,last three in 1998,,1998,https://en.wikipedia.org/wiki/JNR_Class_EF62,Wikipedia,before they themselves were withdrawn in 1998,
 RS-045-019,name,JNR Class EF63,,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,JNR Class EF63,
 RS-045-019,kind,electric,,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,"is a class of 1,500 V DC electric locomotives formerly operating in Japan.",
 RS-045-019,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,"is a class of 1,500 V DC electric locomotives formerly operating in Japan.",
@@ -289,10 +305,12 @@ RS-045-019,pulling_force,"23,400 kgf, as listed",kgf,,https://en.wikipedia.org/w
 RS-045-019,top_speed,"maximum: 100 km/h, as listed",km/h,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,100 km/h (62 mph),
 RS-045-019,fuel_or_current,"1,500 V DC overhead",V,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,"1,500 V DC overhead lines",
 RS-045-019,what_it_pulled,"banking (helper) duty on the Usui Pass section, Yokokawa to Karuizawa",,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,the steeply-graded Usui Pass section of the Shinetsu Main Line,
-RS-045-019,known_faults,EF63 5 and 9 written off after a runaway derailment in 1975,,1975,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,written off after a runaway derailment also involving two EF62s in 1975,
+RS-045-019,known_faults,accident: EF63 5 and 9 written off after a runaway derailment in 1975,,1975,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,written off after a runaway derailment also involving two EF62s in 1975,
 RS-045-019,retired,"1997, when the Yokokawa-Karuizawa section closed",,,https://media.jreast.co.jp/articles/1422,railway company,1997年の信越本線横川駅～軽井沢駅間廃止まで活躍していた碓氷峠専用の電気機関車,"the electric locomotive dedicated to the Usui Pass, active until the Yokokawa-Karuizawa section of the Shin-etsu Main Line closed in 1997"
-RS-045-019,why_replaced,the only line section it served closed in September 1997,,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,The closure of the Yokokawa to Karuizawa section of the Shinetsu Main Line in September 1997,
+RS-045-019,why_replaced,the Yokokawa-Karuizawa section closed in September 1997,,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,The closure of the Yokokawa to Karuizawa section of the Shinetsu Main Line in September 1997,
 RS-045-019,survivors_today,EF63s kept in working order and used for driving sessions at the Usui Pass park (page copy of 2026-12-13),,2026,https://media.jreast.co.jp/articles/1422,railway company,動態保存されているEF63形電気機関車を運転体験することができます。,Visitors can try driving the EF63 electric locomotives preserved in working order.
+RS-045-019,what_it_pulled,"banking (helper) duty on the Usui Pass section, Yokokawa to Karuizawa",,,https://media.jreast.co.jp/articles/1422,railway company,碓氷峠専用の電気機関車,an electric locomotive dedicated to the Usui Pass
+RS-045-019,maker,"Toshiba (prototype); Kawasaki, Mitsubishi and Toshiba (production)",,,https://en.wikipedia.org/wiki/JNR_Class_EF63,Wikipedia,produced in 1962 by Toshiba for testing,
 RS-045-020,name,JNR Class EF64,,,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,JNR Class EF64,
 RS-045-020,kind,electric,,,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,is a 6-axle (Bo-Bo-Bo wheel arrangement) DC electric locomotive type,
 RS-045-020,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,operated on passenger and freight services in Japan since 1964.,
@@ -312,9 +330,10 @@ RS-045-020,power,"2.55 MW, as listed",MW,,https://en.wikipedia.org/wiki/JNR_Clas
 RS-045-020,top_speed,"maximum: 100 km/h, as listed",km/h,,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,100 km/h (62 mph),
 RS-045-020,fuel_or_current,"1,500 V DC overhead",V,,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,"1,500 V DC overhead line",
 RS-045-020,what_it_pulled,passenger and freight; Chuo Main Line freight for EF64 13 onward,,,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,"The second batch, from EF64 13 onward, were allocated to the Chūō Main Line for use primarily on freight duties.",
-RS-045-020,retired,all withdrawn as of 2025,,2025,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,"As of 2025, all of them are withdrawn.",
 RS-045-020,replaced_by,JR Freight Class EH200,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,replacing pairs of Class EF64s,
-RS-045-020,survivors_today,two preserved as of 2014 (page copy of 2026-12-21),,2014,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,"As of 2014, two Class EF64 locomotives were preserved.",
+RS-045-020,number_built,132 (whole class),,,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,132,
+RS-045-020,survivors_today,"listed as preserved: EF64 18 in a park, cab end of EF64 22 (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,EF64 18: Preserved in a park close to,
+RS-045-020,survivors_today,"listed as preserved: EF64 18 in a park, cab end of EF64 22 (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/JNR_Class_EF64,Wikipedia,EF64 22: Cab end only privately preserved in,
 RS-045-021,name,JNR Class EF65,,,https://en.wikipedia.org/wiki/JNR_Class_EF65,Wikipedia,JNR Class EF65,
 RS-045-021,kind,electric,,,https://en.wikipedia.org/wiki/JNR_Class_EF65,Wikipedia,is a 6-axle (Bo-Bo-Bo wheel arrangement) DC electric locomotive type,
 RS-045-021,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_EF65,Wikipedia,operated on passenger and freight services in Japan since 1965.,
@@ -361,15 +380,17 @@ RS-045-022,what_it_pulled,fast freight on the Tokaido and Sanyo main lines,,,htt
 RS-045-022,retired,regular service ended with the 2022 timetable revision,,2022,https://en.wikipedia.org/wiki/JNR_Class_EF66,Wikipedia,In the timetable revision in 2022 all EF66 Units were withdrawn from regular service.,
 RS-045-022,replaced_by,JR Freight Class EF210,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,replacing Class EF66 locomotives,
 RS-045-022,survivors_today,EF66 35 at the Kyoto Railway Museum (checked 2026-12-25),,2026,https://www.westjr.co.jp/railway-cultural-property/pages/00022.html,railway company,現在は京都鉄道博物館にて保存・展示されています。,It is now preserved and displayed at the Kyoto Railway Museum.
+RS-045-022,last_built,1991 (EF66-100),,,https://en.wikipedia.org/wiki/JNR_Class_EF66,Wikipedia,built 1989 to 1991,
+RS-045-022,what_it_pulled,"sleeping car expresses, later",,,https://www.westjr.co.jp/railway-cultural-property/pages/00022.html,railway company,寝台特急列車も牽引し,also hauled sleeping car limited expresses
 RS-045-023,name,JNR Class EF81,,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,JNR Class EF81,
-RS-045-023,kind,electric,,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,multi-voltage AC/DC electric locomotive type operated on passenger and freight services in Japan since 1968.,
-RS-045-023,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,multi-voltage AC/DC electric locomotive type operated on passenger and freight services in Japan since 1968.,
+RS-045-023,kind,electric,,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,electric locomotive type operated on passenger and freight services in Japan since 1968.,
+RS-045-023,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,electric locomotive type operated on passenger and freight services in Japan since 1968.,
 RS-045-023,railroad,Japanese National Railways (JNR),,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,JNR Class EF81,
 RS-045-023,maker,"Hitachi, Mitsubishi",,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,"Hitachi, Mitsubishi",
 RS-045-023,first_built,1968 (prototype by Hitachi),,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,"The prototype locomotive, EF81 1, was built by Hitachi, and delivered in 1968.",
 RS-045-023,last_built,"1979 (main series, EF81 1-152)",,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,152 locomotives were built from 1968 to 1979 in three batches and numbered EF81 1 to EF81 152.,
 RS-045-023,last_built,1992 (whole class),,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,1968–1992,
-RS-045-023,number_built,161 (whole class),,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,161,
+RS-045-023,number_built,"161 (whole class, as listed)",,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,161,
 RS-045-023,number_built,152 (main series),,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,152 locomotives were built from 1968 to 1979 in three batches and numbered EF81 1 to EF81 152.,
 RS-045-023,wheel_arrangement,Bo'Bo'Bo',,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,Bo′Bo′Bo′,
 RS-045-023,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JNR_Class_EF81,Wikipedia,"1,067 mm (3 ft 6 in)",
@@ -395,7 +416,6 @@ RS-045-024,number_built,302 (whole class),,,https://en.wikipedia.org/wiki/JNR_Cl
 RS-045-024,wheel_arrangement,Bo-Bo,,,https://en.wikipedia.org/wiki/JNR_Class_ED75,Wikipedia,is a Bo-Bo wheel arrangement AC electric locomotive type,
 RS-045-024,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JNR_Class_ED75,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-024,length,"14,300 mm",mm,,https://en.wikipedia.org/wiki/JNR_Class_ED75,Wikipedia,"14,300 mm (46 ft 11 in)",
-RS-045-024,weight,"67.2 t, in working order (Joban Line version)",t,1964,https://www.hitachihyoron.com/jp/pdf/1964/11/1964_11_08.pdf,engineering journal,67.2t,
 RS-045-024,power,"1,900 kW, as listed",kW,,https://en.wikipedia.org/wiki/JNR_Class_ED75,Wikipedia,"1,900 kW (2,500 hp)",
 RS-045-024,top_speed,"maximum: 100 km/h, as listed",km/h,,https://en.wikipedia.org/wiki/JNR_Class_ED75,Wikipedia,100 km/h (60 mph),
 RS-045-024,top_speed,design: 95 km/h with a 550 t passenger train (Joban Line version),km/h,1964,https://www.hitachihyoron.com/jp/pdf/1964/11/1964_11_08.pdf,engineering journal,95km/hの最高速度を出しうる条件のもとに設計された,designed to be able to reach a maximum speed of 95 km/h
@@ -404,8 +424,9 @@ RS-045-024,what_it_pulled,"1,200 t freight trains (planned 1,300 t) and 550 t pa
 RS-045-024,what_it_pulled,"1,200 t freight trains (planned 1,300 t) and 550 t passenger trains (planned 600 t) on the Joban Line",t,1964,https://www.hitachihyoron.com/jp/pdf/1964/11/1964_11_08.pdf,engineering journal,定数550t(計画600t)の旅客列車をけん引して,hauling passenger trains rated at 550 t (600 t planned)
 RS-045-024,replaced_by,JR Freight Class EH500 (north of Kuroiso),,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,"replacing DC Class EF65s south of Kuroiso, pairs of AC Class ED75s north of Kuroiso",
 RS-045-024,survivors_today,three preserved (page copy of 2026-12-21),,2026,https://en.wikipedia.org/wiki/JNR_Class_ED75,Wikipedia,"three examples have been preserved, as listed below.",
+RS-045-024,weight,"67.2 t, locomotive",t,,https://en.wikipedia.org/wiki/JNR_Class_ED75,Wikipedia,67.2 t (66.1 long tons; 74.1 short tons),
 RS-045-025,name,JR Freight Class EF500,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,JR Freight Class EF500,
-RS-045-025,kind,electric,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,is a withdrawn prototype Bo-Bo-Bo wheel arrangement multi-voltage AC/DC electric locomotive,
+RS-045-025,kind,electric,,,https://www.giho.mitsubishielectric.co.jp/giho/pdf/1991/9106.pdf,engineering journal,"世界最大級の6,000kW の交直流機を実現し","achieved a 6,000 kW AC/DC locomotive, among the most powerful in the world"
 RS-045-025,country,Japan,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,The locomotive is stored at JR Freight's Hiroshima Depot.,
 RS-045-025,railroad,JR Freight,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,The locomotive is stored at JR Freight's Hiroshima Depot.,
 RS-045-025,maker,Kawasaki Heavy Industries and Mitsubishi Electric,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,was built jointly by Kawasaki Heavy Industries and Mitsubishi Electric,
@@ -415,14 +436,15 @@ RS-045-025,number_built,1 (prototype),,,https://en.wikipedia.org/wiki/JR_Freight
 RS-045-025,wheel_arrangement,Bo-Bo-Bo,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,Bo-Bo-Bo,
 RS-045-025,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-025,length,"20,000 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,"20,000 mm (65 ft 7+3⁄8 in)",
-RS-045-025,weight,"100.8 t, total",t,1991,https://www.giho.mitsubishielectric.co.jp/giho/pdf/1991/9106.pdf,engineering journal,従来機のEF81形と同一質量(総質量100.8t)で,at the same mass as the existing Class EF81 (total mass 100.8 t)
+RS-045-025,weight,"100.8 t, total",t,1991,https://www.giho.mitsubishielectric.co.jp/giho/pdf/1991/9106.pdf,engineering journal,(総質量100.8t),(total mass 100.8 t)
 RS-045-025,power,"6,000 kW",kW,1991,https://www.giho.mitsubishielectric.co.jp/giho/pdf/1991/9106.pdf,engineering journal,"世界最大級の6,000kW の交直流機を実現し","achieved a 6,000 kW AC/DC locomotive, among the world's most powerful"
 RS-045-025,pulling_force,"26,600 kgf, as listed",kgf,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,"26,600 kgf (59,000 lbf)",
 RS-045-025,top_speed,"maximum: 120 km/h, as listed",km/h,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,120 km/h (75 mph),
-RS-045-025,fuel_or_current,"20 kV AC 50/60 Hz overhead, and DC (multi-voltage)",kV,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,20 kV AC at 50/60 Hz overhead wire,
+RS-045-025,fuel_or_current,"1,500 V DC and 20 kV AC 50/60 Hz overhead",kV,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,20 kV AC at 50/60 Hz overhead wire,
 RS-045-025,known_faults,high-frequency electromagnetic noise broke new government guidelines,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,fell foul of newly introduced government guidelines covering high-frequency electromagnetic noise emissions,
 RS-045-025,retired,29 March 2002,,2002,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,It was formally withdrawn on 29 March 2002.,
 RS-045-025,survivors_today,"1, stored at JR Freight's Hiroshima Depot (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/JR_Freight_Class_EF500,Wikipedia,The locomotive is stored at JR Freight's Hiroshima Depot.,
+RS-045-025,fuel_or_current,"1,500 V DC and 20 kV AC 50/60 Hz overhead",,,https://www.giho.mitsubishielectric.co.jp/giho/pdf/1991/9106.pdf,engineering journal,"1,50OV/交流 20kV 50,60HZ","1,500 V / AC 20 kV 50, 60 Hz (scan text)"
 RS-045-026,name,JR Freight Class EF200,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,JR Freight Class EF200,
 RS-045-026,kind,electric,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,was a Bo-Bo-Bo wheel arrangement DC electric locomotive type,
 RS-045-026,country,Japan,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,on the Tokaido and Sanyo Main Lines.,
@@ -438,19 +460,20 @@ RS-045-026,length,"19,400 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class
 RS-045-026,weight,"100.8 t, in working order",t,1991,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_04.pdf,engineering journal,運転整備質量 100.8t,working-order mass 100.8 t
 RS-045-026,power,"design: 6,000 kW",kW,,https://trafficnews.jp/post/84853,magazine,出力は国鉄・JRの機関車で最高となる6000kWで設計。,"Designed for 6,000 kW, the highest of any JNR or JR locomotive."
 RS-045-026,pulling_force,"26,600 kgf, as listed",kgf,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,"26,600 kgf (261,000 N; 59,000 lbf)",
-RS-045-026,top_speed,design: 120 km/h,km/h,1991,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_04.pdf,engineering journal,速度0から最高速度120km/hまでの連続的制御を可能にしている,allows continuous control from 0 to the maximum speed of 120 km/h
+RS-045-026,top_speed,maximum: 120 km/h per the 1991 maker article,km/h,1991,https://www.hitachihyoron.com/jp/pdf/1991/03/1991_03_04.pdf,engineering journal,速度0から最高速度120km/hまでの連続的制御を可能にしている,allows continuous control from 0 to the maximum speed of 120 km/h
 RS-045-026,top_speed,"maximum: 110 km/h, as listed",km/h,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,110 km/h (70 mph),
 RS-045-026,fuel_or_current,"1,500 V DC overhead",V,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,"1,500 V DC overhead wire",
 RS-045-026,what_it_pulled,"1,300 t freight trains on the Tokaido and Sanyo main lines",t,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,"They are used primarily on 1,300 t freight trains west of Tokyo on the Tokaido and Sanyo Main Lines.",
 RS-045-026,known_faults,"overhead line power supply was insufficient, so output was held down",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF200,Wikipedia,problems of insufficient power supply capacity to the overhead lines,
 RS-045-026,retired,28 March 2019,,2019,https://trafficnews.jp/post/84853,magazine,2019年3月28日（木）に引退しました。,It retired on Thursday 28 March 2019.
+RS-045-026,known_faults,"overhead line power supply was insufficient, so output was held down",,,https://trafficnews.jp/post/84853,magazine,EF200形は出力を抑えたまま、東海道・山陽本線などで使用が続けられました。,"The EF200 went on being used on the Tokaido, Sanyo and other lines with its output held down"
 RS-045-027,name,JR Freight Class EF210,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,JR Freight Class EF210,
 RS-045-027,kind,electric,,,https://www.giho.mitsubishielectric.co.jp/giho/pdf/1999/9901109.pdf,engineering journal,直流電気機関車,DC electric locomotive
 RS-045-027,country,Japan,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,they are primarily used on freight on the Tokaido Main Line and Sanyo Main Line,
 RS-045-027,railroad,JR Freight,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,JR Freight Class EF210,
 RS-045-027,maker,"Kawasaki Heavy Industries, Mitsubishi Electric",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,Kawasaki Heavy Industries Mitsubishi Electric,
 RS-045-027,first_built,1996 (prototype EF210-901),,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,"The pre-production prototype, EF210-901, was delivered to Shin-Tsurumi depot in 1996.",
-RS-045-027,number_built,"131 (infobox count, still in production; page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,131,
+RS-045-027,number_built,"131 (number in class as listed, undated; page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,131,
 RS-045-027,wheel_arrangement,Bo'Bo'Bo',,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,Bo′Bo′Bo′,
 RS-045-027,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-027,length,"18,200 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF210,Wikipedia,"18,200 mm (59 ft 8+1⁄2 in)",
@@ -466,7 +489,7 @@ RS-045-028,railroad,JR Freight,,,https://en.wikipedia.org/wiki/JR_Freight_Class_
 RS-045-028,kind,electric,,2004,https://www.giho.mitsubishielectric.co.jp/giho/pdf/2004/0412103.pdf,engineering journal,EF510形式交直流機関車の主回路システムは,The main circuit system of the Class EF510 AC/DC locomotive
 RS-045-028,maker,Kawasaki Heavy Industries,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,delivered from the Kawasaki Heavy Industries factory in Hyogo Prefecture on 18 December 2009,
 RS-045-028,first_built,2001 (EF510-0),,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,built from 2001 for JR Freight,
-RS-045-028,number_built,"40 (24 EF510-0 and 16 EF510-500, before the EF510-300)",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,the fleet consists of 40 locomotives (24 EF510-0s and 16 EF510-500s),
+RS-045-028,number_built,40 (number in class as of 1 April 2016: 24 EF510-0 and 16 EF510-500),,2016,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,the fleet consists of 40 locomotives (24 EF510-0s and 16 EF510-500s),
 RS-045-028,wheel_arrangement,Bo'Bo'Bo',,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,Bo′Bo′Bo′,
 RS-045-028,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-028,length,"19,800 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,"19,800 mm (64 ft 11+1⁄2 in)",
@@ -477,13 +500,15 @@ RS-045-028,top_speed,"maximum: 110 km/h, as listed",km/h,,https://en.wikipedia.o
 RS-045-028,fuel_or_current,"1,500 V DC and 20 kV AC 50/60 Hz overhead",V,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,"1,500 V DC & 20 kV AC at 50/60 Hz overhead wire",
 RS-045-028,what_it_pulled,freight along the Sea of Japan coast; Cassiopeia and Hokutosei sleeping car trains for JR East,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,intended to replace ageing Class EF81 locomotives on freight services operating along the Sea of Japan coastal routes,
 RS-045-028,what_it_pulled,freight along the Sea of Japan coast; Cassiopeia and Hokutosei sleeping car trains for JR East,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,replaced its fleet of EF81 locomotives formerly used to haul Cassiopeia and Hokutosei overnight sleeping car trains,
+RS-045-028,number_built,15 (EF510-500 subclass),,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,The EF510-500 subclass consists of 15 locomotives,
+RS-045-028,what_it_pulled,freight along the Sea of Japan coast; Cassiopeia and Hokutosei sleeping car trains for JR East,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EF510,Wikipedia,ordered and originally operated on passenger services by JR East,
 RS-045-029,name,JR Freight Class EH500,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,JR Freight Class EH500,
-RS-045-029,kind,electric,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,is a Bo′Bo′+Bo′Bo′ wheel arrangement multi-system AC/DC two-unit electric locomotive type,
+RS-045-029,kind,electric,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,two-unit electric locomotive type,
 RS-045-029,country,Japan,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,operated by JR Freight in Japan since 1997.,
 RS-045-029,railroad,JR Freight,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,JR Freight Class EH500,
 RS-045-029,maker,"Toshiba (Fuchu, Tokyo)",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,"The locomotives are built at the Toshiba factory in Fuchū, Tokyo.",
 RS-045-029,first_built,1997,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,1997–,
-RS-045-029,number_built,82 (prototype included),,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,the fleet totalled 82 locomotives (EH500-901 and EH500-1 to EH500-81),
+RS-045-029,number_built,"82 (as of 1 April 2013, prototype included)",,2013,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,the fleet totalled 82 locomotives (EH500-901 and EH500-1 to EH500-81),
 RS-045-029,wheel_arrangement,Bo'Bo'+Bo'Bo',,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,Bo′Bo′+Bo′Bo′,
 RS-045-029,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-029,length,"25,000 mm (two units)",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH500,Wikipedia,"25,000 mm (82 ft 1⁄4 in)",
@@ -499,8 +524,8 @@ RS-045-030,kind,electric,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,
 RS-045-030,country,Japan,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,operated by JR Freight in Japan since 2001.,
 RS-045-030,railroad,JR Freight,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,JR Freight Class EH200,
 RS-045-030,maker,"Toshiba (Fuchu, Tokyo)",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,"The locomotives are built at the Toshiba factory in Fuchū, Tokyo.",
-RS-045-030,first_built,2001 (in operation since; prototype EH200-901),,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,operated by JR Freight in Japan since 2001.,
-RS-045-030,number_built,"25 (as of 1 March 2017, prototype included)",,2017,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,"As of 1 March 2017, 25 Class EH200 locomotives are in service (EH200-901 and EH200-1 to EH200-24).",
+RS-045-030,first_built,2001 (prototype EH200-901),,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,delivered to Takasaki depot in 2001,
+RS-045-030,number_built,"25 (as of 1 March 2017, prototype included)",,2017,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,25 Class EH200 locomotives are in service (EH200-901 and EH200-1 to EH200-24).,
 RS-045-030,wheel_arrangement,Bo'Bo'+Bo'Bo',,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,Bo′Bo′+Bo′Bo′,
 RS-045-030,track_gauge,"1,067 mm",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,"1,067 mm (3 ft 6 in)",
 RS-045-030,length,"25,000 mm (two units)",mm,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,"25,000 mm (82 ft 1⁄4 in)",
@@ -511,11 +536,12 @@ RS-045-030,top_speed,"maximum: 110 km/h, as listed",km/h,,https://en.wikipedia.o
 RS-045-030,fuel_or_current,"1,500 V DC overhead",V,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,"1,500 V DC overhead wire",
 RS-045-030,what_it_pulled,mainly oil tank trains north of Tokyo,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH200,Wikipedia,"They are all based at Takasaki depot, and are primarily used on oil tank trains north of Tokyo",
 RS-045-030,what_it_pulled,trains that JNR-type electrics had worked in pairs,,,https://www.mlit.go.jp/tetudo/tetudo_tk2_000022.html,other site,従来は国鉄型電気機関車が重連（２両連結）でけん引していた列車を１両でけん引する能力があります。,One can haul trains that JNR-type electric locomotives formerly hauled double-headed.
+RS-045-030,what_it_pulled,freight on steep lines such as the Joetsu Line,,,https://www.mlit.go.jp/tetudo/tetudo_tk2_000022.html,other site,上越線などの勾配線区を中心に貨物列車をけん引している機関車です。,hauls freight mainly on graded lines such as the Joetsu Line
 RS-045-031,name,JR Freight Class EH800,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,JR Freight Class EH800,
 RS-045-031,kind,electric,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,is a Bo′Bo′+Bo′Bo′ wheel arrangement multi-voltage AC two-unit electric locomotive type,
 RS-045-031,country,Japan,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,In order to allow Hokkaido Shinkansen services to operate through the dual-gauge Seikan Tunnel,
 RS-045-031,railroad,JR Freight,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,JR Freight Class EH800,
-RS-045-031,maker,Toshiba,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,"is modelled on the EH500, which was also manufactured by Toshiba.",
+RS-045-031,maker,Toshiba,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,"is modelled on the EH500, which was also manufactured by Toshiba",
 RS-045-031,first_built,prototype delivered January 2013,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,It was delivered to JR Freight in Sendai in January 2013.,
 RS-045-031,number_built,"20 (in service, as of 1 March 2017)",,2017,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,20 Class EH800 locomotives are in service.,
 RS-045-031,wheel_arrangement,Bo'Bo'+Bo'Bo',,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,Bo′Bo′+Bo′Bo′,
@@ -528,6 +554,7 @@ RS-045-031,pulling_force,continuous: 240.5 kN,kN,,https://en.wikipedia.org/wiki/
 RS-045-031,top_speed,"maximum: 110 km/h, as listed",km/h,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,110 km/h (70 mph),
 RS-045-031,fuel_or_current,"20 kV and 25 kV AC, 50 Hz",kV,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,"20/25 kV AC, 50 Hz",
 RS-045-031,what_it_pulled,freight on the Kaikyo Line through the Seikan Tunnel,,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,hauling freight trains on the Kaikyō Line through the Seikan Tunnel,
+RS-045-031,first_built,"2012, as listed",,,https://en.wikipedia.org/wiki/JR_Freight_Class_EH800,Wikipedia,2012–,
 RS-045-032,name,Meitetsu Class EL120,,,https://en.wikipedia.org/wiki/Meitetsu_Class_EL120,Wikipedia,Meitetsu Class EL120,
 RS-045-032,kind,electric,,,https://en.wikipedia.org/wiki/Meitetsu_Class_EL120,Wikipedia,is a Bo-Bo wheel arrangement DC electric locomotive type operated by the private railway operator Meitetsu,
 RS-045-032,country,Japan,,,https://en.wikipedia.org/wiki/Meitetsu_Class_EL120,Wikipedia,"operated by the private railway operator Meitetsu in Aichi Prefecture, Japan, since 2015",
