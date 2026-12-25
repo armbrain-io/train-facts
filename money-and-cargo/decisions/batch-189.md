@@ -12,3 +12,6 @@
 - The rate tables are undated; the letter in front of them is dated 2 July 1896. rate_kind is empty because the page does not say it. The seven-colony averages were not used because they belong to no one railway.
 - Pay is printed as ranges for three jobs and kept that way. Where the page prints no pay period, per_unit is empty. The pay of the six assistant engineers was left out because the 1889 and 1890 columns run together.
 - No site refused or blocked. The pay return of 1884, the Main Line accounts of 1889, the reports for 1888 and 1891 and the 1893 accounts of the Sorell, Apsley and Oatlands lines were not used; they are in the leads.
+
+## After the check
+- 70 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
