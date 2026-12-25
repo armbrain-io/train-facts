@@ -1,0 +1,133 @@
+
+## Checking (2026-12-25 17:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-78-check.csv. Dropped: RS-078-026 to 028 (drawing-list entries only, no proof the cars were built). IDs 029 to 032 were never used.
+- 1 record has a usable picture; most of these modern types have none on Commons.
+- Records are almost all modern types; few older ones with a source were found.
+- Build notes marked "from the record text only" rest on no picture.
+- Nothing citable for Bolivia, Ecuador, Venezuela or the Guianas.
+
+## Calls and gaps by record
+
+- RS-078-001: Quadro 4.1 columns: wagon type, coupler distance (m), tare (t), maximum total weight (t), gauge (m). Tabela 4.2 gives the 2019 fleet in circulation.
+- RS-078-001: The magazine calls the figure 150 t 'per wagon'; the thesis table shows it is maximum gross weight, so load is given as 129 t. The thesis also gives an average net load of 104.2 t in 2018.
+- RS-078-001: The 2012 article names AMAX Mine as a GDU prototype; treated as the same type. No price found.
+- RS-078-001: The fleet may include cars by other makers: the magazine says prototypes from other makers were being tested.
+- RS-078-001: Checker: a magazine article of 22 November 2011 says the EFC already had 2,000 wagons for 150 t in operation, so the 2012 prototypes were not the first; first_built left blank.
+- RS-078-001: searched, none found: all views
+- RS-078-001 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-002: GDT is a national type code used by several railways (MRS too); this record covers the Carajás cars only.
+- RS-078-002: A 2025 ABIFER slide gives GDT 96 t capacity; the thesis gives 105.12 t average net load in 2018. They may describe different GDT cars, so capacity is left blank.
+- RS-078-002: Quadro 4.1 columns: wagon type, coupler distance (m), tare (t), maximum total weight (t), gauge (m). First-built year and maker not found.
+- RS-078-002: searched, none found: all views
+- RS-078-002 (pictures): Commons 'Estrada de Ferro Carajas 7.jpg' (Fernando Santos Cunha Filho, CC BY 3.0, 2011) shows Carajás ore gondolas well, but no type code is readable, so it was not matched to GDT
+- RS-078-003: An earlier VLI purchase of 78 HTT hoppers was reported in May 2023; the 168 may include it, so only 168 is shown.
+- RS-078-003: The maker's HTT 2.0 is a revision (700 kg less tare per wagon, says Railway Technology) and is not split out. First-built year not found.
+- RS-078-003: searched, none found: all views
+- RS-078-003 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-004: The order total and first delivery come from an article dated 31/03/2021. '463' is a plan, not a confirmed output.
+- RS-078-004: The same magazine reports 400 MRS pulp wagons in Endur stainless steel, in production by Greenbrier Maxion from December 2020 with up to two tonnes less tare. Probably this order, but no source says so; not merged.
+- RS-078-004: searched, none found: all views
+- RS-078-004 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-005: The article lists movable inner walls (patent applied for) worked from outside the wagon and a reinforced tarpaulin cover: useful for the build notes.
+- RS-078-005: No dimensions, tare or load figure given; no proof found of series production.
+- RS-078-005: searched, none found: all views
+- RS-078-005 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-006: Article dated 17 August 2026. Width and height appear in the length quote: use them in the build notes. The whole side opens.
+- RS-078-006: Shares the Sider FLT name with the 2012 cement prototype for MRS, but load and customer differ, so kept apart.
+- RS-078-006: Tare not stated; not worked out from gross minus net.
+- RS-078-006: searched, none found: all views
+- RS-078-006 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-007: Article dated 10 December 2019; build year not stated, so first_built is blank. The cargo is not stated either.
+- RS-078-007: Could be a later form of the 2012 Sider FLT, but no source links them.
+- RS-078-007: searched, none found: all views
+- RS-078-007 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-008: Article dated 13 June 2019; build year not stated.
+- RS-078-008: Checker: code PRT removed from other names, no citable page.
+- RS-078-008: searched, none found: all views
+- RS-078-008 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-009: The magazine prints 'aproximadamente 4,20 metros de comprimento'. A 110 m³ wagon cannot be 4.20 m long, so this looks like a slip for height; length left blank.
+- RS-078-009: The article says it is wider than usual wagons, with no figure. No maker named; tag covered-van is from the cargo volume only and should be checked against a picture.
+- RS-078-009: Checker: covered-van tag removed; the article never says the Klabin wagon is closed.
+- RS-078-009: searched, none found: all views
+- RS-078-009 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-010: The article gives a clear span of 13.80 m with no support inside, so forklifts can move about. This is the opening, not the wagon's length, so length is blank; use it in the build notes.
+- RS-078-010: Conversion year not stated; the source is the October 2006 issue.
+- RS-078-010: searched, none found: all views
+- RS-078-010 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-011: Article dated 8 January 2014. It says the previous generation carried 90 tonnes.
+- RS-078-011: The type code is not given. It may be an early HTT (102 t in 2025), but no source says so.
+- RS-078-011: The 98 tank wagons in the same order have no stated size, so no record was made for them.
+- RS-078-011: Checker: kept apart from RS-078-003 (different payload and date, no source links them).
+- RS-078-011: searched, none found: all views
+- RS-078-011 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-012: Article dated 30/05/2023; its own address is now cited.
+- RS-078-012: About R$ 100 million was spent on the wagons and two locomotives together, so no wagon price is given.
+- RS-078-012: The article names 'Motion Control' bogies, hence the bogie tag.
+- RS-078-012: searched, none found: all views
+- RS-078-012 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-013: Empties were to be stacked three high for the trip uphill.
+- RS-078-013: The article also says the FCCA developed a 50-ton capacity mineral container, which does not match the 25-ton loads; only the loading plan is used. It does not say whether tons are metric.
+- RS-078-013: 200 is a plan, not a confirmed count. Copy on the owner's site (rrdc.com) of a 2005 trade article.
+- RS-078-013: searched, none found: all views
+- RS-078-013 (pictures): Commons photos of FCCA trains (2013) show hopper and gondola cars, not container flatcars
+- RS-078-014: The body: 'fitting them with second hand 40 foot ocean going containers equipped with wide side doors' (same article): use in the build notes.
+- RS-078-014: The railway bought 86 second-hand flatcars rated 80 tons; how many became boxcars is not stated.
+- RS-078-014: Conversion under way in the 2004 article; first year not stated.
+- RS-078-014: searched, none found: all views
+- RS-078-014 (pictures): Commons photos of FCCA trains (2013) show hopper and gondola cars, not cement box cars
+- RS-078-015: The page treats the fleet as one kind; it may hold more than one build. Maker, gauge and year not stated there.
+- RS-078-015: Trains run with 150 wagons and three locomotives, per the same page.
+- RS-078-015: searched, none found: all views
+- RS-078-015 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-017: The 2017 contract is counted as ordered only; no page opened confirms delivery.
+- RS-078-017: The maker's English page calls 1435 mm 'narrow' because Russian track is wider.
+- RS-078-017: The cited RM Rail pages are stored copies with no retrieval date.
+- RS-078-017: searched, none found: all views
+- RS-078-017 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-018: The 2017 contract is counted as ordered only; no page opened confirms delivery.
+- RS-078-018: The maker's English page calls 1435 mm 'narrow' because Russian track is wider.
+- RS-078-018: The cited RM Rail pages are stored copies with no retrieval date.
+- RS-078-018: searched, none found: all views
+- RS-078-018 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-019: The 2017 contract is counted as ordered only; no page opened confirms delivery.
+- RS-078-019: The maker's English page calls 1435 mm 'narrow' because Russian track is wider.
+- RS-078-019: The cited RM Rail pages are stored copies with no retrieval date.
+- RS-078-019: searched, none found: all views
+- RS-078-019 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-020: No page names the wagon maker; wagons were shipped from Bilbao, Spain.
+- RS-078-020: The 20 chemical wagons have too few facts for their own record.
+- RS-078-020: May 25 is in the article body; the year comes from its June 13, 2022 date.
+- RS-078-020: Tagged bogie from the four axles; the page does not use the word bogie.
+- RS-078-020: searched, none found: drawing, interior
+- RS-078-020 (pictures): The license is backed by the city's own media office permission note on the file page
+- RS-078-021: The page prints the maker as 'Random'; read as the Brazilian maker Randon.
+- RS-078-021: The build year is not stated, so first_built is blank; the page is dated February 12, 2014.
+- RS-078-021: searched, none found: all views
+- RS-078-021 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-022: Maker and build year are not stated; the article is dated January 23, 2014.
+- RS-078-022: Body: steel box with straight side and end panels, and a glass-fibre lid that unlocks when lifted.
+- RS-078-022: The article text does not name Chile; the Sierra Gorda mine is in Chile's Antofagasta region.
+- RS-078-022: searched, none found: all views
+- RS-078-022 (pictures): Commons photos of FCAB trains name other traffic (lead ore from Bolivia) or no wagon type, so none was matched
+- RS-078-023: Maker not named; the article says only that the cars came from China.
+- RS-078-023: The article uses 24 metres for both the car's extent and its usable length, so length over couplers may be more.
+- RS-078-023: Article dated June 22, 2021.
+- RS-078-023: searched, none found: all views
+- RS-078-023 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-024: Sources disagree on load: 55 net tonnes (government) and up to 65 tonnes (Bichos de Campo). Both kept.
+- RS-078-024: The government page is a stored copy from October 16, 2026.
+- RS-078-024: searched, none found: all views
+- RS-078-024 (pictures): Commons searched by country, maker and railway; nothing could be tied to this type
+- RS-078-025: Capacity left blank: the 45-tonne figure belongs to the maker's 2014-15 design, and no page says it is the same wagon.
+- RS-078-025: The flat, spine and tank wagons in the 2014-15 plan have no proof of being built, so no records.
+- RS-078-025: searched, none found: drawing, interior
+- RS-078-025 (pictures): The license tag used is the one for Argentina's Presidency website, but the source is the maker's own website, so the right to license is not shown: DO NOT USE
+- RS-078-025 (pictures): The photo is dated December 2013, years before the 10 delivered in 2020; it may be an early example with different details
+- RS-078-026: dropped. Known only from a Pullman Library drawing list; no opened source shows the cars were built
+- RS-078-027: dropped. Known only from a Pullman Library drawing list; no opened source shows the cars were built
+- RS-078-028: dropped. Known only from a Pullman Library drawing list; no opened source shows the cars were built
+- RS-078-029: dropped. no further type could be supported from allowed sources
+- RS-078-030: dropped. no further type could be supported from allowed sources
+- RS-078-031: dropped. no further type could be supported from allowed sources
+- RS-078-032: dropped. no further type could be supported from allowed sources

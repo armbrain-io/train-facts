@@ -2453,3 +2453,27 @@ RS-077-027,María Cecilia (No. 1),Locomotora María Cecilia,77,steam,Costa Rica,
 RS-077-028,Barbados Railway Vulcan Foundry 2-6-2 tank,Barbados Railway Vulcans,77,steam,Barbados,Barbados Railway,,2-6-2 tank (2007 paper); 2-6-2 with tender (Wikipedia),3 ft 6 in,tank; narrow-gauge,0,no,no,batch-77.csv
 RS-077-029,No. 1326,Baldwin 14436,77,steam,Cuba,"Central Espartaco (formerly Hormiguero), Cienfuegos",1890s,2-8-0,30 in,industrial; narrow-gauge; preserved,0,no,no,batch-77.csv
 RS-077-032,No. 1112 (El Cuatrico),El Cuatrico,77,steam,Cuba,Central Rubén Martínez Villena (sugar mill),1870s,0-4-2T,,tank; industrial; preserved,0,no,no,batch-77.csv
+RS-078-001,GDU iron-ore gondola (Carajás Railway),AMAX Mine; GDU gondola,78,freight car,Brazil,"Estrada de Ferro Carajás (EFC), Vale",,,1.60 m,wagon; open; mineral; broad-gauge; numerous,0,no,no,batch-78.csv
+RS-078-002,GDT iron-ore gondola (Carajás Railway),GDT gondola,78,freight car,Brazil,Estrada de Ferro Carajás (EFC),,,1.60 m,wagon; open; mineral; broad-gauge; numerous,0,no,no,batch-78.csv
+RS-078-003,Greenbrier Maxion HTT hopper,Hopper HTT; HTT 2.0,78,freight car,Brazil,VLI (North-South Railway); Transnordestina,,,,wagon; hopper; numerous,0,no,yes,batch-78.csv
+RS-078-004,"Greenbrier Maxion Total Sider FTT pulp wagon (Bracell, MRS)",Total Sider FTT,78,freight car,Brazil,MRS (for Bracell),,,,wagon; covered-van; numerous,0,no,no,batch-78.csv
+RS-078-005,Randon Sider FLT cement-pallet wagon (2012),Vagão sider para cimento; Randon Sider FLT,78,freight car,Brazil,MRS Logística,2010s,,,wagon; covered-van,0,no,no,batch-78.csv
+RS-078-006,"Randon Sider FLT pulp wagon (Arauco, Sucuriú project)",Randon Sider FLT; Vagão do Projeto Sucuriú,78,freight car,Brazil,"Arauco (EF-A35 branch, under construction in 2026)",2020s,,,wagon; covered-van,0,no,yes,batch-78.csv
+RS-078-007,Randon sider wagon for MRS (2019 order),Vagão sider Randon MRS 2019,78,freight car,Brazil,MRS,,,,wagon; covered-van,0,no,no,batch-78.csv
+RS-078-008,Brado double-stack container wagon,Vagão double stack,78,freight car,Brazil,Brado Logística (Rumo),,,,wagon; container,0,no,yes,batch-78.csv
+RS-078-009,Klabin paper-reel wagon (ALL),Vagão Klabin; Vagão para bobinas de papel,78,freight car,Brazil,América Latina Logística (ALL),,,,wagon,0,no,no,batch-78.csv
+RS-078-010,Masisa wood-products wagon (ALL),Vagão Masisa,78,freight car,Brazil,América Latina Logística (ALL),,,,wagon; covered-van,0,no,yes,batch-78.csv
+RS-078-011,Amsted Maxion 98-tonne grain hopper (VLI),VLI 98-tonne grain hopper,78,freight car,Brazil,VLI (North-South Railway),,,,wagon; hopper; numerous,0,no,no,batch-78.csv
+RS-078-012,Greenbrier Maxion ethanol tank wagon (Inpasa),Inpasa ethanol wagon,78,freight car,Brazil,Rumo,,,,wagon; tank; bogie,0,no,no,batch-78.csv
+RS-078-013,FCCA mineral-container flatcar,FCCA mineral container flatcar,78,freight car,Peru,Ferrocarril Central Andino (FCCA),,,,wagon; flat; container; mineral; mountain,0,no,no,batch-78.csv
+RS-078-014,"FCCA ""quickie"" cement boxcar",Quickie boxcar,78,freight car,Peru,Ferrocarril Central Andino (FCCA),,,,wagon; covered-van,0,no,yes,batch-78.csv
+RS-078-015,Drummond coal wagon (Colombia),Drummond coal wagon,78,freight car,Colombia,Drummond Ltd. trains to Puerto Drummond,,,,wagon; mineral; numerous,0,no,no,batch-78.csv
+RS-078-017,RM Rail model 19-1260 sugar hopper car for Cuba,19-1260; sugar hopper wagon,78,freight car,Cuba,,2010s,,1435 mm,wagon; hopper; goods; standard-gauge; numerous,0,no,no,batch-78.csv
+RS-078-018,RM Rail model 11-1262 box car for Cuba,11-1262; covered van,78,freight car,Cuba,,2010s,,1435 mm,wagon; covered-van; goods; standard-gauge; numerous,0,no,no,batch-78.csv
+RS-078-019,RM Rail model 13-1261 container flat car for Cuba,13-1261; 60 ft container flat wagon,78,freight car,Cuba,,2010s,,1435 mm,wagon; flat; container; goods; standard-gauge; numerous,0,no,no,batch-78.csv
+RS-078-020,PorTren pulp wagon,UPM 2 pulp wagon; vagón de celulosa,78,freight car,Uruguay,"PorTren (Ferrocarril Central, Uruguay)",,"four axles, 25 t per axle",,wagon; goods; numerous,2,no,no,batch-78.csv
+RS-078-021,ANCAP fuel tank wagon (2014 set of 22),vagón cisterna ANCAP,78,freight car,Uruguay,AFE (wagons bought by ANCAP),,,,wagon; tank; goods,0,no,yes,batch-78.csv
+RS-078-022,FCAB copper concentrate gondola (Sierra Gorda),carro góndola FCAB Sierra Gorda,78,freight car,Chile,Ferrocarril Antofagasta Bolivia (FCAB),,,,wagon; open; mineral; goods,0,no,no,batch-78.csv
+RS-078-023,Fepasa 24-metre container car (2021),carro portacontenedores Fepasa,78,freight car,Chile,Fepasa,,,,wagon; flat; container; goods,0,no,yes,batch-78.csv
+RS-078-024,"Belgrano Cargas grain hopper (CMEC, 2025)",vagón granero CMEC 2025; tolva granera china,78,freight car,Argentina,"Belgrano Cargas y Logística (BCyL), Belgrano line",,,Narrow gauge (Belgrano line),wagon; hopper; goods; narrow-gauge; numerous,0,no,no,batch-78.csv
+RS-078-025,Tolva Granero 60 grain hopper,TG60; vagón tolva granero Fabricaciones Militares,78,freight car,Argentina,Belgrano Cargas,,,Narrow gauge,wagon; hopper; goods; narrow-gauge,0,no,yes,batch-78.csv
