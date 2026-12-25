@@ -1,0 +1,13 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-212-001,Denmark,Nordfynske Jernbane,1883-84,,horses (Heste),29,Stk. (head),,,,,The North Funen Railway carried 29 horses in operating year 1883-84.
+SHIP-212-002,Denmark,Nordfynske Jernbane,1916-17,,horses (Heste),934,Stk. (head),,,,,The North Funen Railway carried 934 horses in operating year 1916-17.
+SHIP-212-003,Denmark,Nordfynske Jernbane,1921-22,,horses (Heste),222,Stk. (head),,,,,The North Funen Railway carried 222 horses in operating year 1921-22.
+SHIP-212-004,Denmark,Nordfynske Jernbane,1883-84,,horned cattle (Hornkvæg),1708,Stk. (head),,,,,"The North Funen Railway carried 1,708 horned cattle in operating year 1883-84."
+SHIP-212-005,Denmark,Nordfynske Jernbane,1916-17,,horned cattle (Hornkvæg),6564,Stk. (head),,,,,"The North Funen Railway carried 6,564 horned cattle in operating year 1916-17."
+SHIP-212-006,Denmark,Nordfynske Jernbane,1921-22,,horned cattle (Hornkvæg),5676,Stk. (head),,,,,"The North Funen Railway carried 5,676 horned cattle in operating year 1921-22."
+SHIP-212-007,Denmark,Nordfynske Jernbane,1883-84,,pigs (Svin),7135,Stk. (head),,,,,"The North Funen Railway carried 7,135 pigs in operating year 1883-84."
+SHIP-212-008,Denmark,Nordfynske Jernbane,1916-17,,pigs (Svin),27590,Stk. (head),,,,,"The North Funen Railway carried 27,590 pigs in operating year 1916-17."
+SHIP-212-009,Denmark,Nordfynske Jernbane,1921-22,,pigs (Svin),15226,Stk. (head),,,,,"The North Funen Railway carried 15,226 pigs in operating year 1921-22."
+SHIP-212-010,Denmark,Nordfynske Jernbane,1883-84,,sheep and lambs (Faar og Lam),1783,Stk. (head),,,,,"The North Funen Railway carried 1,783 sheep and lambs in operating year 1883-84."
+SHIP-212-011,Denmark,Nordfynske Jernbane,1916-17,,sheep and lambs (Faar og Lam),366,Stk. (head),,,,,The North Funen Railway carried 366 sheep and lambs in operating year 1916-17.
+SHIP-212-012,Denmark,Nordfynske Jernbane,1921-22,,sheep and lambs (Faar og Lam),404,Stk. (head),,,,,The North Funen Railway carried 404 sheep and lambs in operating year 1921-22.
