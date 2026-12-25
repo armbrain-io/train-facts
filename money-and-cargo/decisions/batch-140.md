@@ -15,7 +15,7 @@ See the CSV files for the records. Sources were opened on 2026-12-25.
 - World Bank traffic (table 2) is headed Number (million) and Total Tons (mil.). Tables 2 and 4 differ a little on passenger-kilometers for 1978, 1979 and 1981; only table 4 figures are in the summaries. For 1981 table 4 prints 16.9 billion passenger-kilometers, which does not give its own 6.7 paisa average; the 16.39 billion in table 2 does. No 1981 fare row was made. For 1983 table 5 prints 26.7 paisa, but its own revenue, traffic and 1989-price columns point to about 26.4, so no 1983 rate row was made.
 - The yearbook heads its passenger table "(Number in thousands & Pass/km. in million)" and its freight table "Tonnes carried (Thousands)".
 - 1980 and 1985 accounts were left out because batch 096 already has those years. Deficits are printed in parentheses and stored with a minus sign.
-- The yearbook's cargo table (20.13) prints no unit, which is why batch 070 left it. Its totals equal the "Tonnes carried (Thousands)" totals of table 20.12 in every year but 2017-18 (8,655 against 8,355), so the unit is taken from there and 2017-18 was not used. 2010-11 to 2012-13 were not used because the numbers do not line up with the row names.
+- The yearbook's cargo table (20.13) prints no unit, which is why batch 070 left it. Its totals equal the "Tonnes carried (Thousands)" totals of table 20.12 in every year but 2017-18 (8,655 against 8,355), so the unit is recorded as "thousand tonnes (inferred)" and 2017-18 was not used. 2010-11 to 2012-13 were not used because the numbers do not line up with the row names.
 - All other yearbook columns used were added up and match. Each average rate was checked by division.
 - The auditor's average pay prints no period. It equals the yearbook's total cost of employees divided by their number for 2010-11, so it may cover more than basic pay. per_unit is empty.
 - The two sources differ on 2019-20 revenue: Rs 47.59 billion (audit) and 59,338,329 thousand rupees (yearbook, already in batch 070). No row was made from the audit figure.
@@ -28,3 +28,11 @@ See the CSV files for the records. Sources were opened on 2026-12-25.
 
 ## Gaps
 - Nothing before 1970, nothing from 1990 to 2010, no Bangladesh freight rates, pay or accounts, no pay by job, no coal, diesel or sleeper unit prices.
+
+## After the check
+- Every cited page was reopened and every number compared. 83 records kept, none removed. Changes are in batch-140-check.csv.
+- Net income (table 3) comes from the World Bank's own appraisal and completion reports, not from the railway yearbooks; the source type now says so.
+- `tools/build.py` must not be rerun for this batch from the old data file.
+
+## After the check
+- 83 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
