@@ -1627,7 +1627,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Smallbones, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:North_Geneva_HD.JPG>
-  - Saved as: files/182-033-P1 (stories 182-033)
+  - Saved as: files/182-033-P1 (stories 182-033, 184-029)
 - **Main Street looking west, Laurel, Md (73471).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1663,7 +1663,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Tichnor Brothers collection, Boston Public Library, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Beautiful_Southern_Pacific_Depot,_Tucson,_Arizona_(65322).jpg>
-  - Saved as: files/183-003-P1 (stories 183-003)
+  - Saved as: files/183-003-P1 (stories 183-003, 196-025)
 - **Pensacola and Atlantic RR map 1885.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1736,6 +1736,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Alexander Gardner, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Depot_ca1867_Topeka_Kansas_USA_5096005535.jpg>
   - Saved as: files/183-036-P1 (stories 183-036)
+- **02435 Grand Canyon Historic Railroad Depot- First Passenger Train 1901 (4683218908).jpg**
+  - License: Public domain
+  - Rights holder: G. L. Rose, Grand Canyon National Park
+  - Credit line: G. L. Rose, Grand Canyon National Park, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:02435_Grand_Canyon_Historic_Railroad_Depot-_First_Passenger_Train_1901_(4683218908).jpg>
+  - Saved as: files/184-009-P1 (stories 184-009)
 - **Grand Canyon Railway train in Williams, Arizona.jpg**
   - License: CC BY 4.0
   - Rights holder: Quintin Soloviev
@@ -2414,6 +2420,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Geof Sheppard, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cranmore_-_Moorbarrow_taking_water.JPG>
   - Saved as: files/196-011-P1 (stories 196-011)
+- **Dunaskin Steam Railway Centre - geograph.org.uk - 4104040.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Billy McCrorie
+  - Credit line: Billy McCrorie, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dunaskin_Steam_Railway_Centre_-_geograph.org.uk_-_4104040.jpg>
+  - Saved as: files/196-015-P1 (stories 196-015)
 - **Memphis and Charleston Railroad Depot 1890.JPG**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2624,6 +2636,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L. Marienborg / NTNU UB, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Thamshavn_stasjon_UBT-TO-001334-24_01_1.jpg>
   - Saved as: files/201-012-P2 (stories 201-012)
+- **1013. Hamar T.hjems B., Koppang St. - no-nb digifoto 20160104 00081 bldsa AL1013.jpg**
+  - License: Public domain
+  - Rights holder: Axel Lindahl
+  - Credit line: Axel Lindahl, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1013._Hamar_T.hjems_B.,_Koppang_St._-_no-nb_digifoto_20160104_00081_bldsa_AL1013.jpg>
+  - Saved as: files/201-013-P1 (stories 201-013)
+- **Koppang stasjon 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Kitayama
+  - Credit line: Kitayama, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Koppang_stasjon_1.jpg>
+  - Saved as: files/201-013-P2 (stories 201-013)
 - **LarvikStasjon.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Arnstein Rønning
@@ -2822,6 +2846,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Agence Rol, BnF/Gallica, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:3-12-32,_la_gare_Montparnasse_-_btv1b53263805x.jpg>
   - Saved as: files/202-009-P2 (stories 202-009)
+- **(Tramway hippomobile, ligne) Saint-Sulpice à Auteuil, 1907 - btv1b69107276.jpg**
+  - License: Public domain
+  - Rights holder: Agence Rol, Bibliothèque nationale de France
+  - Credit line: Agence Rol, Bibliothèque nationale de France, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:(Tramway_hippomobile,_ligne)_Saint-Sulpice_à_Auteuil,_1907_-_btv1b69107276.jpg>
+  - Saved as: files/202-011-P1 (stories 202-011)
 - **Zittau - Oybin - Jonsdorf Schmalspurbahn. 99 1762-6 takes on water at Bahnhof Oybin, 10 November 1989.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Felix O
@@ -3194,6 +3224,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Marie Čcheidzeová, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nádraží_Kořenov_2015_(1).jpg>
   - Saved as: files/204-021-P1 (stories 204-021, 204-022)
+- **https://digitaltmuseum.se/021018122304/nora-ervalla-jarnvag-nej-forstlingen**
+  - License: Public domain mark (CC pdm)
+  - Rights holder: None (public domain)
+  - Credit line: Järnvägsmuseet, via DigitaltMuseum (JvmKDAJ05120)
+  - Page: <https://digitaltmuseum.se/021018122304/nora-ervalla-jarnvag-nej-forstlingen>
+  - Saved as: files/204-024-P1 (stories 204-024, 204-026)
 - **https://digitaltmuseum.se/021018131226/ervalla-station-foreningsstation-med-nora-ervalla-jarnvag-nora-bergslags**
   - License: Public domain mark (CC pdm)
   - Rights holder: None (public domain)
@@ -3206,12 +3242,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Sam Lindskog, Järnvägsmuseet, via DigitaltMuseum (JvmKDAA03612)
   - Page: <https://digitaltmuseum.se/021018133436/nora-ervalla-jarnvag-nej-sveriges-forsta-jarnvagsstation-byggd-1854>
   - Saved as: files/204-026-P2 (stories 204-026)
-- **https://digitaltmuseum.se/021018122304/nora-ervalla-jarnvag-nej-forstlingen**
-  - License: Public domain mark (CC pdm)
-  - Rights holder: None (public domain)
-  - Credit line: Järnvägsmuseet, via DigitaltMuseum (JvmKDAJ05120)
-  - Page: <https://digitaltmuseum.se/021018122304/nora-ervalla-jarnvag-nej-forstlingen>
-  - Saved as: files/204-026-P3 (stories 204-026)
 - **201 Estació de Vilanova i la Geltrú, façana que dóna a les vies.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Enric
@@ -3434,6 +3464,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rob Dammers, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Najaarsstoomdag_MBS_Loc_16_met_passagierstrein_12_(48929487557).jpg>
   - Saved as: files/205-040-P1 (stories 205-040)
+- **RN269-601.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Jean-Pierre Vergez-Larrouy
+  - Credit line: Jean-Pierre Vergez-Larrouy, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:RN269-601.JPG>
+  - Saved as: files/206-003-P1 (stories 206-003)
 - **Arrival of first train at Key West, Fla., over sea, Florida East Coast R. R., Jan. 22, (19)12 LCCN2007660721.tif**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -3608,6 +3644,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: William Adams, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Birney30-Bendigo.jpg>
   - Saved as: files/212-007-P2 (stories 212-007)
+- **"Railway Station in the Protectorate", Sierra Leone, c 1944 (3133798403).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Sludge G
+  - Credit line: Sludge G, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:"Railway_Station_in_the_Protectorate",_Sierra_Leone,_c_1944_(3133798403).jpg>
+  - Saved as: files/212-011-P1 (stories 212-011, 90-038)
 - **Estação Carlos Gomes • desde Sul • 2.jpg**
   - License: CC BY 4.0
   - Rights holder: Geogast
@@ -3896,6 +3938,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Postcard, 1909 or 1910, unknown author, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Birmingham_Terminal_Station_(1909).jpg>
   - Saved as: files/22-005-P1 (stories 22-005)
+- **Autotrain Lorton.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Bengt Mutén
+  - Credit line: Bengt Mutén, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Autotrain_Lorton.jpg>
+  - Saved as: files/22-009-P1 (stories 22-009)
 - **Loading vehicles at Lorton station, December 1983.jpg**
   - License: Public domain
   - Rights holder: Hikki Nagasaki
@@ -3944,6 +3992,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Abbie Rowe, U.S. National Archives, NAID 199960, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:President_Harry_S._Truman_standing_on_the_rear_platform_of_the_presidential_train,_shaking_hands_with_an_unknown_man...._-_NARA_-_199960.jpg>
   - Saved as: files/26-008-P1 (stories 26-008)
+- **Ann Arbor AMTK May 1975 5-14.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Lawrence and David Barera
+  - Credit line: Lawrence and David Barera, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ann_Arbor_AMTK_May_1975_5-14.jpg>
+  - Saved as: files/26-031-P1 (stories 26-031)
+- **Turboliner at Niles station, July 13, 1975.jpg**
+  - License: Public domain
+  - Rights holder: Hikki Nagasaki
+  - Credit line: Hikki Nagasaki, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Turboliner_at_Niles_station,_July_13,_1975.jpg>
+  - Saved as: files/26-031-P2 (stories 26-031)
 - **American Freedom Train at Notre Dame, July 1975.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Tim_kd5urs
@@ -4033,7 +4093,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Lawrence & Houseworth, publisher (Library of Congress)
   - Credit line: Lawrence & Houseworth, publisher (Library of Congress), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_Levee_and_Central_Pacific_Railroad,_Freight_Trains,_Sacramento_-_People_resting_LCCN2002723145.tif>
-  - Saved as: files/27-030-P1 (stories 27-030, 27-056)
+  - Saved as: files/27-030-P1 (stories 27-030, 27-031, 27-043, 27-056)
 - **Temporary and permanent bridges and Citadel Rock Green River by Andrew J Russell.jpg**
   - License: Public domain
   - Rights holder: Andrew J. Russell (Beinecke Library, Yale University)
@@ -9218,12 +9278,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bmnda, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ngaoundéré_camrail_railway_station_1.jpg>
   - Saved as: files/90-037-P2 (stories 90-037)
-- **"Railway Station in the Protectorate", Sierra Leone, c 1944 (3133798403).jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 2.0
-  - Rights holder: Sludge G
-  - Credit line: Sludge G, CC BY-SA 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:"Railway_Station_in_the_Protectorate",_Sierra_Leone,_c_1944_(3133798403).jpg>
-  - Saved as: files/90-038-P1 (stories 90-038)
 - **La gare de Lorient - btv1b90342588.jpg**
   - License: Public domain
   - Rights holder: Agence de presse Meurisse
