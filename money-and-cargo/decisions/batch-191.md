@@ -27,7 +27,7 @@ Both are the publishers' own typed text, not scans.
 - Net revenue equals revenue less expenditure in all 11 years.
 - The four parts of operating revenue add up in all 11 years, and the six parts of operating expenditure add up in 1933, 1938 and 1943.
 - The 28 goods lines add up to the printed tons (8,887,089), ton-miles (781,379 thousand) and revenue (£8,207,835). Every rate per ton-mile agrees with revenue divided by ton-miles.
-- The commodity table's revenue (£8,207,835) is £163,272 more than goods and live-stock revenue in the revenue table (£8,044,563). The part of the section that was read does not explain it.
+- The commodity table's revenue (£8,207,835) is £163,272 more than goods and live-stock revenue in the revenue table (£8,044,563). The whole railway section was read in the check and does not explain it. The commodity table leaves out the Lake Wakatipu steamers.
 
 ## Sites and pages skipped
 
@@ -41,3 +41,6 @@ Both are the publishers' own typed text, not scans.
 
 - No passenger fares, no published freight charges and no everyday prices. A search of the 1944 Year-Book for bread found no price in shillings and pence.
 - Accounts for 1921 to 1932 and 1944 to 1959, and pay after 1920, are still missing.
+
+## After the check
+- 99 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
