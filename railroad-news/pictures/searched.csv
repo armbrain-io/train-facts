@@ -347,6 +347,7 @@ id,result,searched,checked_on
 191-009,found,Wikimedia Commons: Toronto Union Station Prince of Wales opening 1927,2026-12-24
 191-010,found,Wikimedia Commons: John Street Roundhouse Toronto turntable,2026-12-24
 191-011,found,Wikimedia Commons: GO Transit train 1967 Toronto; GO Transit Lakeshore West train Toronto,2026-12-24
+191-014,found,Commons: Talyllyn Railway 195*,2026-12-24
 191-015,found,Wikimedia Commons: Southwold Railway train; Southwold Railway Halesworth narrow gauge,2026-12-24
 191-018,found,Wikimedia Commons: Brighton Rottingdean Seashore Electric Railway,2026-12-24
 191-020,found,Wikimedia Commons: Brighton Rottingdean Seashore Electric Railway,2026-12-24
@@ -378,12 +379,14 @@ id,result,searched,checked_on
 193-006,found,Wikimedia Commons: Romney Hythe Dymchurch Railway Hercules,2026-12-24
 193-007,found,Wikimedia Commons: Romney Hythe Dymchurch Railway Dungeness station,2026-12-22
 193-008,none usable,Wikimedia Commons: Ravenglass Eskdale Railway Boot station,2026-12-24
+193-009,found,Commons: Ravenglass and Eskdale Railway station steam,2026-12-24
 193-012,found,Wikimedia Commons: Lakeside Haverthwaite Railway station steam Windermere,2026-12-24
 193-014,found,Wikimedia Commons: Lakeside Haverthwaite Railway station steam Windermere,2026-12-24
 193-016,found,Wikimedia Commons: Lethbridge railway coal Galt narrow gauge; Lethbridge Alberta railway station,2026-12-24
 193-017,found,Wikimedia Commons: Galt Historic Railway Park Alberta; Lethbridge Alberta railway station,2026-12-24
 193-018,found,Wikimedia Commons: London and Port Stanley Railway; Port Stanley Ontario harbour,2026-12-24
 193-021,found,Wikimedia Commons: St Nicholas Abbey railway Barbados,2026-12-24
+193-022,found,Commons: Morecambe tram; Morecambe promenade,2026-12-24
 193-026,found,"Wikimedia Commons: Highgate Hill cable tramway (1884 picture has no source, not used); Highgate Hill London road",2026-12-24
 193-029,found,Wikimedia Commons: London County Council tram 1903,2026-12-22
 193-032,found,Wikimedia Commons: Canadian Pacific Toronto yard Agincourt; Toronto Yard Canadian Pacific,2026-12-24
@@ -395,6 +398,7 @@ id,result,searched,checked_on
 194-010,found,Wikimedia Commons: Rhyl miniature railway,2026-12-24
 194-015,found,Wikimedia Commons: Colne Valley Halstead railway,2026-12-24
 194-019,found,Wikimedia Commons: Southend Pier electric railway,2026-12-24
+194-029,found,Commons: Earl's Court tube station escalator,2026-12-24
 194-030,found,Wikimedia Commons: Swindon Works category; Swindon engine house Bourne,2026-12-24
 194-031,found,Wikimedia Commons: Horsted Keynes Bluebell Railway; Lewes East Grinstead line; Bluebell Railway Sheffield Park,2026-12-24
 194-033,found,Wikimedia Commons: Vale of Rheidol Aberystwyth Devil's Bridge,2026-12-24
@@ -526,7 +530,7 @@ id,result,searched,checked_on
 21-031,found,first train Key West 1912,2026-12-24
 21-032,found,Copper Creek Viaduct Clinchfield; Speers Ferry Virginia,2026-12-24
 211-002,none usable,Wikimedia Commons: Pitt Street horse tram Sydney; Pitt Street Sydney tramway 1860s,2026-12-22
-211-003,"searched, none found",Commons: Sydney tram; Botany,2026-12-24
+211-003,"searched, none found",Commons: Sydney tram; steam tram Botany Sydney,2026-12-24
 211-004,found,Doncaster Box Hill tram,2026-12-24
 211-005,found,Wikimedia Commons: Doncaster tram Box Hill,2026-12-22
 211-006,found,Bendigo Sandhurst; Bendigo railway station,2026-12-24
@@ -574,6 +578,7 @@ id,result,searched,checked_on
 213-040,found,Cooma railway station,2026-12-24
 214-001,found,Michelago railway station,2026-12-24
 214-002,found,Bombala railway station,2026-12-24
+214-004,found,Commons: Illawarra Light Railway Museum,2026-12-24
 22-005,found,Wikimedia Commons: Birmingham Alabama Terminal Station,2026-12-22
 22-010,found,"Amtrak ""Auto Train"" Lorton",2026-12-24
 22-024,found,Wikimedia Commons: Santa Train Clinchfield; Challenger 3985 Clinchfield 676,2026-12-22
@@ -627,6 +632,7 @@ id,result,searched,checked_on
 31-011,found,Wikimedia Commons: Liverpool Manchester Railway 1831,2026-12-22
 31-012,found,Commons: Bourne Great Western; Taplow Maidenhead 1838; Wharncliffe Viaduct Hanwell,2026-12-24
 31-016,found,"Commons: ""John Cooke Bourne"" railway",2026-12-24
+31-017,found,Commons: Camden Town London and Birmingham Railway Bourne,2026-12-24
 31-019,found,"Commons: ""John Cooke Bourne"" railway",2026-12-24
 32-002,found,Commons: Steventon railway station Great Western,2026-12-24
 32-003,found,Commons: Maryport Carlisle Railway,2026-12-24
@@ -634,11 +640,14 @@ id,result,searched,checked_on
 32-007,found,"Commons: ""Northern and Eastern Railway"" 1840; Broxbourne railway station",2026-12-24
 32-024,found,"Commons: ""Trent Valley"" railway Tamworth",2026-12-24
 32-036,found,Commons: Bletchley Bedford railway 1846,2026-12-24
+32-042,found,Commons: South Devon atmospheric railway Brunel,2026-12-24
 33-001,found,Commons: Britannia tubular bridge Menai 1850,2026-12-24
 33-003,found,Commons: King's Cross station Great Northern Railway 1852; Illustrated London News,2026-12-24
 33-005,found,Commons: Paddington station 1854,2026-12-24
 33-011,found,Commons: Crumlin Viaduct,2026-12-24
+33-017,found,Commons: water troughs railway LNWR,2026-12-24
 33-018,found,Commons: London Victoria station Brighton Chatham Dover railway; Victoria Station Pimlico 1861,2026-12-24
+33-019,found,Commons: Fowler's Ghost,2026-12-24
 33-021,found,Commons: King's Cross; reuse,2026-12-24
 33-022,found,Wikimedia Commons: Metropolitan Railway Gladstone 1862,2026-12-23
 33-023,found,Commons: London Victoria station Brighton Chatham Dover railway; Victoria Station Pimlico 1861,2026-12-24

@@ -1850,6 +1850,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: GTD Aquitaine, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Lakeshore_West_GO_Train_Westbound.jpg>
   - Saved as: files/191-011-P1 (stories 191-011)
+- **Towyn - Abergynolwyn train at Dolgoch, 1952 (geograph 5209260).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Walter Dendy
+  - Credit line: Walter Dendy, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Towyn_-_Abergynolwyn_train_at_Dolgoch,_1952_(geograph_5209260).jpg>
+  - Saved as: files/191-014-P1 (stories 191-014)
+- **Numbers 3 & 4 approaching Rhydyronen Station, Talyllyn Railway (geograph 5811453).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Chris Allen
+  - Credit line: Chris Allen, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Numbers_3_&_4_approaching_Rhydyronen_Station,_Talyllyn_Railway_(geograph_5811453).jpg>
+  - Saved as: files/191-014-P2 (stories 191-014)
 - **Southwold Railway Luggage Van (geograph 2989797).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Roger Jones
@@ -2036,6 +2048,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Basingstoker (slide by Terry Foulger), CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Typhoon_departs_Dungeness_on_The_Romney,_Hythe_and_Dymchurch_Railway_in_April_1996.jpg>
   - Saved as: files/193-007-P1 (stories 193-007)
+- **RIVER MITE STEAM LOCOMOTIVE AT RAVENGLASS STATION ON THE RAVENGLASS AND ESKDALE RAILWAY CUMBRIA OCT 2013 (10115420815).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: calflier001
+  - Credit line: calflier001, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:RIVER_MITE_STEAM_LOCOMOTIVE_AT_RAVENGLASS_STATION_ON_THE_RAVENGLASS_AND_ESKDALE_RAILWAY_CUMBRIA_OCT_2013_(10115420815).jpg>
+  - Saved as: files/193-009-P1 (stories 193-009)
+- **Ravenglass and Eskdale Railway Station - geograph.org.uk - 1328495.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Chadwick
+  - Credit line: Nigel Chadwick, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ravenglass_and_Eskdale_Railway_Station_-_geograph.org.uk_-_1328495.jpg>
+  - Saved as: files/193-009-P2 (stories 193-009)
 - **Haverthwaite Steam Railway loco arriving at Lakeside Windermere - geograph.org.uk - 290826.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Alan Pennington
@@ -2060,6 +2084,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy Titus, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:SNAHR-train-view.jpg>
   - Saved as: files/193-021-P1 (stories 193-021)
+- **Promenade, West, Morecambe, England-LCCN2002697085.jpg**
+  - License: Public domain
+  - Rights holder: Photochrom Print Collection, Library of Congress
+  - Credit line: Photochrom Print Collection, Library of Congress, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Promenade,_West,_Morecambe,_England-LCCN2002697085.jpg>
+  - Saved as: files/193-022-P1 (stories 193-022)
 - **View over London from Highgate Hill - geograph.org.uk - 4478506.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Robert Lamb
@@ -2144,6 +2174,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: kitmasterbloke, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Southend_Pier_Railway,_Essex_UK.jpg>
   - Saved as: files/194-019-P2 (stories 194-019)
+- **Earls Court - site of the tube's first escalator 2024-07-03.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Matt Brown
+  - Credit line: Matt Brown, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Earls_Court_-_site_of_the_tube's_first_escalator_2024-07-03.jpg>
+  - Saved as: files/194-029-P1 (stories 194-029)
 - **Swindon 3 Locomotive Works geograph-2534283-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
@@ -3722,6 +3758,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ymblanter, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bombala_railway_station_seen_from_the_southeast.jpg>
   - Saved as: files/214-002-P2 (stories 214-002)
+- **Tully Sugar Mill No.6.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Hpeterswald
+  - Credit line: Hpeterswald, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tully_Sugar_Mill_No.6.jpg>
+  - Saved as: files/214-004-P1 (stories 214-004)
+- **Cairns 0-6-0 Locomotive.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Hpeterswald
+  - Credit line: Hpeterswald, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cairns_0-6-0_Locomotive.jpg>
+  - Saved as: files/214-004-P2 (stories 214-004)
 - **Birmingham Terminal Station (1909).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3961,7 +4009,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Artist not named, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Euston_Station_showing_wrought_iron_roof_of_1837.jpg>
-  - Saved as: files/31-007-P1 (stories 31-007)
+  - Saved as: files/31-007-P1 (stories 31-007, 31-017)
 - **JMW Turner - Rain Steam and Speed - 1844.jpg**
   - License: CC BY 2.0
   - Rights holder: kitmasterbloke (photo of the painting)
@@ -3998,6 +4046,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: John Cooke Bourne (Science Museum Group), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:John_Cooke_Bourne_-_Watford_Tunnel_-_Pic_1990_7214.jpg>
   - Saved as: files/31-016-P1 (stories 31-016)
+- **Building retaining wall near Park Street, Camden Town Sepr 17th 1836 (BM 1880,1113.4745).jpg**
+  - License: Public domain
+  - Rights holder: John Cooke Bourne
+  - Credit line: John Cooke Bourne, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Building_retaining_wall_near_Park_Street,_Camden_Town_Sepr_17th_1836_(BM_1880,1113.4745).jpg>
+  - Saved as: files/31-017-P1 (stories 31-017)
 - **View of the Birmingham Station, 1837.jpg**
   - License: Public domain
   - Rights holder: John Cooke Bourne
@@ -4064,6 +4118,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bedford_St._Johns_railway_station,_1981_(geograph_3386010).jpg>
   - Saved as: files/32-036-P1 (stories 32-036)
+- **Starcross station and atmospheric pumping station, South Devon.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Rosser1954
+  - Credit line: Rosser1954, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Starcross_station_and_atmospheric_pumping_station,_South_Devon.jpg>
+  - Saved as: files/32-042-P1 (stories 32-042)
 - **The Britannia Tubular Bridge over the Menai Straits. Robert Stephenson engineer.jpeg**
   - License: Public domain
   - Rights holder: George Hawkins (National Library of Wales)
@@ -4100,12 +4160,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Crumlin_(Low_Level)_station_and_Crumlin_Viaduct_geograph-2986824-by-Ben-Brooksbank.jpg>
   - Saved as: files/33-011-P2 (stories 33-011)
+- **LNWR Ramsbottom Water Troughs 1904 edited-2.jpg**
+  - License: Public domain
+  - Rights holder: London and North Western Railway (postcard)
+  - Credit line: London and North Western Railway (postcard), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LNWR_Ramsbottom_Water_Troughs_1904_edited-2.jpg>
+  - Saved as: files/33-017-P1 (stories 33-017)
 - **London Victoria Station (8103884565).jpg**
   - License: CC BY 2.0
   - Rights holder: Elliott Brown
   - Credit line: Elliott Brown, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:London_Victoria_Station_(8103884565).jpg>
   - Saved as: files/33-018-P1 (stories 33-018)
+- **Fowler's Ghost Locomotive.png**
+  - License: Public domain
+  - Rights holder: Unknown author
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fowler's_Ghost_Locomotive.png>
+  - Saved as: files/33-019-P1 (stories 33-019)
 - **Clayton Tunnel, West Sussex, England - May 2012.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: David Iliff
