@@ -1,0 +1,133 @@
+
+## Checking (2026-12-26 01:56 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-90-check.csv.
+- 28 records have a usable picture. None for 023, 024 or 027. RS-090-032 was dropped in research and the ID is not reused.
+- Many South African dimensions rest on Wikipedia alone; 028 to 031 rest almost wholly on it.
+- 026: the Alstom and Railway Gazette prices disagree; both are kept.
+- Algeria, Egypt, Zambian mines and Katanga: no usable source found yet.
+
+## Calls and gaps by record
+
+- RS-090-001: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-001: The Sydney Electric Train Society page also lists E1 at Krugersdorp as preserved; not cited because it is an enthusiast society.
+- RS-090-001 (pictures): Two period pictures tagged public domain (one with no known author) were left out unopened: their rights are not shown.
+- RS-090-001 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-002: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-002: last_built left empty: the page gives a build date of 1947 but deliveries into 1948.
+- RS-090-002 (pictures): A period picture tagged public domain with no known author was left out unopened.
+- RS-090-002 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-003: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-003: Built 1952-1953 but the page says deliveries ran to 1954.
+- RS-090-003 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-003 (pictures): Left or right side is judged from the cab end seen in the picture; the page does not say.
+- RS-090-004: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-004 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-005: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-005: The museum writes the class as 5EI.
+- RS-090-005 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-006: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-006: The page says two further units went to Iscor with works numbers 6E.58 and 6E.59.
+- RS-090-006: last_built left empty: build date 1970, deliveries into 1971.
+- RS-090-006 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-007: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-007: The total of 960 for all series comes from the Class 18E, Series 1 page.
+- RS-090-007 (pictures): The page of the E1830 picture says it was later rebuilt as Class 18E No. 18-387.
+- RS-090-007 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-008: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-008 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-009: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-009 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-009 (pictures): Left or right side is judged from the cab end seen in the picture; the page does not say.
+- RS-090-010: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-010 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-011: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-011: Scooter compartment: page says "a compartment houses a small motor scooter for use by the crew"; there is no field for it beyond the summary.
+- RS-090-011: Only Series 1 is described; Series 2 had redesigned bogies.
+- RS-090-011 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-012: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-012: Classes 10E1 and 10E2 are separate types and are not counted.
+- RS-090-012 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-013: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-013 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-013 (pictures): Left or right side is judged from the cab end seen in the picture; the page does not say.
+- RS-090-014: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-014 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-015: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-015: The price article's address dates it to 5 April 2011.
+- RS-090-015: Wikipedia says Mitsui was responsible for the design; the article says Toshiba supplied the electrical portion.
+- RS-090-015 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-016: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-016: A rebuild class, kept because it has its own class number and a new single-cab layout.
+- RS-090-016: Power and speed left empty: the page's table does not show them.
+- RS-090-016 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-017: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-017: Railway Gazette's order article does not use the number 19E; the count, supplier and coal line match. It is dated 1 March 2006, and the JORSA page also gives a 2006 contract.
+- RS-090-017: JORSA gives deliveries of 2009 to 2012; Wikipedia gives a build date of 2007-2011.
+- RS-090-017 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-018: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-018: The order date (October 2012) is from Engineering News: "a larger order, signed in October 2012, for 95 Class 20E locomotives".
+- RS-090-018: The power basis is not labelled on the page.
+- RS-090-018 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-019: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-019: The article reports the price as part of a corruption investigation; it is a contract price, not a judged fair price.
+- RS-090-019: Wikipedia gives an axle load of 26,000 kg but no total weight, so weight is empty.
+- RS-090-019 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-019 (pictures): Left or right side is judged from the cab end seen in the picture; the page does not say.
+- RS-090-020: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-020: Wikipedia lists 359 as produced, but no opened source confirms that all were completed, so the field says ordered.
+- RS-090-020: Railvolution gives the CSR electrics as 4,650 kW; Railway Gazette and Wikipedia give 4,600 kW.
+- RS-090-020 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-021: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-021: first_built left empty: assembly began in November 2015 and service in December 2017 (Railvolution), but no source states the first completion.
+- RS-090-021: A November 2025 Engineering News article reports the 200th locomotive, but the page would not open, so it is a lead only.
+- RS-090-021 (pictures): Both pictures are small and show the same engine in what looks like the same place, though the pages give different dates.
+- RS-090-021 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-022: Wikipedia is used for most figures because no open maker, railway or journal page with them was found; the copies read were stored ones of 2026-12-21.
+- RS-090-022 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-023: Source PDF is a scan with OCR noise in its text layer; quotes are copied as the text layer gives them, values read with the noise corrected.
+- RS-090-023: The 1969 article gives 52 km/h as maximum operating speed and 70 km/h as maximum safe speed; both kept.
+- RS-090-023: The 1977 article counts 15 tap-changer locomotives delivered to KDL and mentions the earlier 1,600 kW locomotives; the 15 are taken as one type.
+- RS-090-023: The railway is BCK in the 1969 article and KDL (Kinshasa-Dilolo-Lubumbashi) in the 1977 article.
+- RS-090-023: Checker: the 1977 article does not say outright that all 15 were alike; the figures are from the 1969 article on the first five.
+- RS-090-023: searched, none found: side, front, three-quarter, cab, drawing
+- RS-090-023 (pictures): Two Commons searches (locomotive SNCC Congo; Zaire, Katanga, Lubumbashi or Kolwezi electric locomotive) found no picture of an electric locomotive of this railway.
+- RS-090-024: Source PDF is a scan with OCR noise in its text layer; quotes are copied as the text layer gives them, values read with the noise corrected.
+- RS-090-024: The article (October 1977) gives no delivery date, so first_built is empty.
+- RS-090-024: The leading digit of the length is garbled in the text layer (18,660 read as a symbol plus 8'660); the quote leaves the symbol out. Two readings of the page gave 18,660.
+- RS-090-024: The article says the body is box-shaped with one pantograph on the roof, two cabs, and driving wheels of 1,016 mm (useful for build notes).
+- RS-090-024: searched, none found: side, front, three-quarter, cab, drawing
+- RS-090-024 (pictures): Two Commons searches (locomotive SNCC Congo; Zaire, Katanga, Lubumbashi or Kolwezi electric locomotive) found no picture of an electric locomotive of this railway.
+- RS-090-025: Order date differs: Railvolution says October 2007, Railway Gazette November 2007.
+- RS-090-025: Class name comes from Railvolution and Wikipedia; maker pages say only Prima II.
+- RS-090-025: Tractive effort only from Wikipedia.
+- RS-090-025 (pictures): The engines are small in both pictures, so fine detail was not noted.
+- RS-090-025 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-026: Contract value differs: Alstom's February 2018 French release says about 130 million euros, Railway Gazette in January 2020 says 1.5 billion dirhams (over 140 million euros). Both kept.
+- RS-090-026: No page opened gives weight, length or wheel arrangement.
+- RS-090-026: Railvolution (2021) calls these a second batch of Class E-1400; Wikipedia lists them as E 1450.
+- RS-090-026 (pictures): The page of the E-1451 picture asks people to contact the photographer before commercial use; the licence shown is still CC BY-SA 4.0.
+- RS-090-026 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-027: Wikipedia prints the year made as 1980/3, which may mean 1980 to 1983; kept as printed. Its other page says the first electric train ran on 22 October 1983.
+- RS-090-027: No open page of good standing gives power, weight or speed; enthusiast pages that do were not used.
+- RS-090-027: The Standard (Zimbabwe, 17 May 2020) article on why the electric trains disappeared showed only its summary.
+- RS-090-027: searched, none found: side, front, three-quarter, cab, drawing
+- RS-090-027 (pictures): One Commons search for Zimbabwe railways electric locomotive listed only a few rail pictures; the three read are captioned as diesel engines, and none names an electric.
+- RS-090-028: Figures come from Wikipedia's ONCF stock list (stored copy of 2026-10-26), because no better open page could be read.
+- RS-090-028: E 1200 (1982, 8 delivered) has the same listed figures and maker; it is left as a note and not given its own record.
+- RS-090-028: The kind and country quotes are the title of the 1978 trade article that the page cites.
+- RS-090-028 (pictures): Only one picture was used. Others by another photographer were left out unopened: they were copied from a picture website and the pages do not show who gave the licence.
+- RS-090-028 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-029: Figures come from Wikipedia's ONCF stock list (stored copy of 2026-10-26), because no better open page could be read.
+- RS-090-029: The kind and country quotes are titles of trade articles that the page cites.
+- RS-090-029 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-030: Only Wikipedia could be found among allowed sources. Its two pages differ slightly: 1975-1976 in the ONCF list, delivered in 1976 on the ET22 page.
+- RS-090-030: Three (E-1003, 1018, 1021) were sold back to a Polish operator in 2003 according to the ET22 page; their present state was not checked, so survivors_today is empty.
+- RS-090-030 (pictures): The page text gives April 6, 2005 for this picture.
+- RS-090-030 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-031: Figures come from Wikipedia's ONCF stock list (stored copy of 2026-10-26), because no better open page could be read.
+- RS-090-031: Maker left empty: Alstom's 2009 release says it had delivered 27 electric locomotives since 1992, which fits 18 E 1300 plus 9 E 1350, but no page names it as maker of this class.
+- RS-090-031: E 1350 (1999, 9 delivered) is listed as similar with a lower gear ratio for phosphate trains; kept as a note, not a separate record.
+- RS-090-031 (pictures): The E 1301 page gives its source only as "author", so its rights are not clear enough: DO NOT USE.
+- RS-090-031 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-090-032: dropped. No further African type outside South Africa had enough support from an allowed source (Algerian 6FE and 6AE, Egyptian, Zambian mine and Belgian-built Katanga electrics were searched).

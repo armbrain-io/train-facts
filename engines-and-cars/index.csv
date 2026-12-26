@@ -2814,3 +2814,34 @@ RS-089-028,Vert-A-Pac automobile car,Vert-A-Pac,89,freight car,United States,Sou
 RS-089-029,"TrinityRail 6,541 cubic foot covered hopper",Trinity 6541 covered hopper,89,freight car,United States,,,,,goods,0,no,no,batch-89.csv
 RS-089-030,"Greenbrier 5,185 cubic foot grain hopper with Tsunami Gate","Greenbrier 5,185 cubic foot grain hopper",89,freight car,United States,,,,,goods,0,no,no,batch-89.csv
 RS-089-031,Greenbrier Multi-Max autorack,Multi-Max; Multi-Max Plus,89,freight car,United States,,,,,goods,0,no,no,batch-89.csv
+RS-090-001,SAR Class 1E,Class 1ES (rebuilt shunting engines); South African Class 1E,90,electric,South Africa,South African Railways,1920s,Bo+Bo,"3 ft 6 in (1,067 mm) Cape gauge",passenger; goods; mixed-traffic; preserved; numerous,1,no,no,batch-90.csv
+RS-090-002,SAR Class 3E,South African Class 3E,90,electric,South Africa,South African Railways,1940s,Co+Co,"3 ft 6 in (1,067 mm) Cape gauge",passenger; goods; mixed-traffic; preserved,1,no,no,batch-90.csv
+RS-090-003,SAR Class 4E,South African Class 4E,90,electric,South Africa,South African Railways,1950s,1Co+Co1,"3 ft 6 in (1,067 mm) Cape gauge",preserved,2,yes,no,batch-90.csv
+RS-090-004,SAR Class 5E,"Class 5E Series 1, Series 2, Series 3",90,electric,South Africa,South African Railways,1950s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",preserved; numerous,1,no,no,batch-90.csv
+RS-090-005,SAR Class 5E1,Class 5E1 Series 1 to Series 5; 5EI,90,electric,South Africa,South African Railways,1950s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",passenger; goods; mixed-traffic; numerous,2,no,no,batch-90.csv
+RS-090-006,SAR Class 6E,South African Class 6E,90,electric,South Africa,South African Railways,1970s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",,2,no,no,batch-90.csv
+RS-090-007,SAR Class 6E1,Class 6E1 Series 1 to Series 11,90,electric,South Africa,South African Railways,1960s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",numerous,2,no,no,batch-90.csv
+RS-090-008,SAR Class 7E,South African Class 7E,90,electric,South Africa,South African Railways,1970s,Co-Co,"1,067 mm (3 ft 6 in)",goods; numerous,2,no,no,batch-90.csv
+RS-090-009,SAR Class 7E1,South African Class 7E1,90,electric,South Africa,South African Railways,1970s,Co-Co,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,yes,no,batch-90.csv
+RS-090-010,SAR Class 8E,South African Class 8E,90,electric,South Africa,South African Railways; Driefontein Gold Mine; Impala Platinum,1980s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",shunting; industrial; numerous,2,no,no,batch-90.csv
+RS-090-011,"SAR Class 9E, Series 1",Class 9E Series 1,90,electric,South Africa,South African Railways,1970s,Co-Co,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,no,no,batch-90.csv
+RS-090-012,SAR Class 10E,South African Class 10E,90,electric,South Africa,South African Railways,1980s,Co-Co,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,no,no,batch-90.csv
+RS-090-013,SAR Class 11E,South African Class 11E,90,electric,South Africa,South African Railways,1980s,Co-Co,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,yes,no,batch-90.csv
+RS-090-014,Spoornet Class 14E,SAR Class 14E; South African Class 14E,90,electric,South Africa,Spoornet; Transnet Freight Rail,1980s,Bo-Bo,"3 ft 6 in (1,067 mm)",passenger; goods,2,no,no,batch-90.csv
+RS-090-015,Transnet Class 15E,TFR Class 15E; South African Class 15E,90,electric,South Africa,Transnet Freight Rail,2000s,Co-Co,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,no,yes,batch-90.csv
+RS-090-016,"Transnet Class 18E, Series 1",Spoornet Class 18E; Class 18E Series 1,90,electric,South Africa,Spoornet,2000s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",passenger; numerous,2,no,no,batch-90.csv
+RS-090-017,Transnet Class 19E,TFR Class 19E; All-Purpose Traction locomotive,90,electric,South Africa,Transnet Freight Rail,2000s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",goods; numerous,2,no,yes,batch-90.csv
+RS-090-018,Transnet Class 20E,TFR Class 20E; South African Class 20E,90,electric,South Africa,Transnet,2010s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,no,yes,batch-90.csv
+RS-090-019,Transnet Class 21E,TFR Class 21E; South African Class 21E,90,electric,South Africa,Transnet,2010s,Bo-Bo,"3 ft 6 in (1,067 mm) Cape gauge",goods; numerous,2,yes,yes,batch-90.csv
+RS-090-020,Transnet Class 22E,TFR Class 22E; South African Class 22E,90,electric,South Africa,Transnet Freight Rail,2010s,Co-Co,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,no,yes,batch-90.csv
+RS-090-021,Transnet Class 23E (TRAXX Africa),Bombardier TRAXX Africa; TFR Class 23E; South African Class 23E,90,electric,South Africa,Transnet Freight Rail,,Co-Co,"3 ft 6 in (1,067 mm) Cape gauge",goods,2,no,no,batch-90.csv
+RS-090-022,SAR Class Experimental AC,No. E1600; Class 6E1 No. E1600 (before conversion),90,electric,South Africa,South African Railways,1970s,Bo-Bo,"1,067 mm (3 ft 6 in)",one-off,2,yes,no,batch-90.csv
+RS-090-023,"BCK 1,600 kW AC electric (Hitachi)","Hitachi 1,600 kW AC locomotive for BCK; KDL Hitachi Bo-Bo",90,electric,Democratic Republic of the Congo,BCK (Compagnie du Chemin de fer du Bas-Congo au Katanga),,Bo-Bo,"1,067 mm",mixed-traffic; narrow-gauge,0,no,no,batch-90.csv
+RS-090-024,"Zaire National Railways 2,400 kW thyristor electric (Hitachi)","SNCZ 2,400 kW thyristor locomotive; Hitachi Bo-Bo-Bo for Zaire",90,electric,Democratic Republic of the Congo (then Zaire),Zaire National Railways,,Bo-Bo-Bo,"1,067 mm",mixed-traffic; narrow-gauge,0,no,no,batch-90.csv
+RS-090-025,ONCF E 1400 (Alstom Prima II),E-1400; E-1401 to E-1420; Prima II Morocco,90,electric,Morocco,ONCF (Moroccan national railway),2000s,,,mixed-traffic,2,no,yes,batch-90.csv
+RS-090-026,ONCF E 1450 (Alstom Prima M4),E-1450; E-1451 to E-1480; Prima M4 Morocco,90,electric,Morocco,ONCF (Moroccan national railway),,,,mixed-traffic,2,no,yes,batch-90.csv
+RS-090-027,National Railways of Zimbabwe class EL1,NRZ EL1; 4101-30; NRZ electric locomotive 4101 class,90,electric,Zimbabwe,National Railways of Zimbabwe (NRZ),1980s,Co-Co,"3 ft 6 in (1,067 mm)",narrow-gauge,0,no,no,batch-90.csv
+RS-090-028,ONCF E 1100,E-1100; E1100,90,electric,Morocco,ONCF (Moroccan national railway),1970s,,,goods,1,no,no,batch-90.csv
+RS-090-029,ONCF E 1250,E-1250; E1250,90,electric,Morocco,ONCF (Moroccan national railway),1980s,,,passenger,2,no,no,batch-90.csv
+RS-090-030,ONCF E 1000 (Pafawag 201Eg),E-1000; Pafawag 201Eg,90,electric,Morocco,ONCF (Moroccan national railway),1970s,,,mixed-traffic,1,no,no,batch-90.csv
+RS-090-031,ONCF E 1300,E-1300; E1300,90,electric,Morocco,ONCF (Moroccan national railway),1990s,,,passenger,1,no,no,batch-90.csv
