@@ -18,3 +18,6 @@
 
 ## After the check
 - All 107 records kept; the checker changed wording, quotes and links only. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Second recheck (recorded as batch 296)
+- All 107 records were compared again with page images. No figure changed. The seven wage rows (none a railway job) are now COST-041-017 to 023. rate_kind emptied on 15 rates, currency names follow the page, missing warnings and conditions added (unofficial Shantung figures, a second 1919 revenue for the Hupeh-Hunan section), weak quotes replaced. See decisions/batch-296.md. `tools/build.py` must still not be rerun for this batch.
