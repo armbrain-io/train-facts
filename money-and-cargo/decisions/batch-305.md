@@ -28,4 +28,11 @@
 
 ## Gaps
 
-- Pay is for 1891 and prices are for 1911 and 1912, so they do not match in year. No pay after 1891 and nothing for 1850 to 1890 is in this batch; those years were barely searched before the record target was reached. The report's title page was not opened again here (its date rests on batches 017 and 109). No fares or rates.
+- Pay is for 1891 and prices are for 1911 and 1912, so they do not match in year. No pay after 1891 and nothing for 1850 to 1890 is in this batch; those years were barely searched before the record target was reached. The checker opened the report's title page (scan n7): "For the Year 1892", printed 1892; the pay question on each company's form asks for the year ending June 30, 1891. No fares or rates.
+
+## Checker's note
+
+- The scan of the Texas report opens with Google's notice asking for personal, non-commercial use of the files. It was kept because batches 017 and 109 already use the same scan (reason in decisions/batch-109.md).
+
+## After the check
+- 84 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
