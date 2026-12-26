@@ -3,3 +3,131 @@
 
 - 019 (auto trailer) and 022 (sleeping car) are separate Hawksworth designs from RS-007-009, the corridor stock.
 - 028 (Mark 2D) is the air-conditioned build of the Mark 2 in RS-007-016, kept as its own type.
+
+## Checking (2026-12-26 03:50 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-93-check.csv. No record was removed.
+- 25 records have a usable picture.
+- 025: whether the sources count single cars or two-car units is not settled. A newspaper page that would settle it sits on a site that showed a bot check, so it is not used.
+- 026 and 030 build facts rest on Wikipedia alone.
+- 003: the museum field and text disagree on the builder; 004: they disagree on where it was made.
+- 008: the picture was removed, since the painted number does not match the record.
+- No price was found.
+
+## Calls and gaps by record
+
+- RS-093-001: Two near-identical saloons recorded together because the museum calls them twins.
+- RS-093-001: Museum text spells 'arrangments' this way.
+- RS-093-001 (pictures): A detail picture of an LNWR royal saloon at another museum shows number 46 and its caption does not say which saloon it is, so it was left out.
+- RS-093-001 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-002: Museum page lists both 'Open Store' and 'Station Hall' as locations.
+- RS-093-002 (pictures): The Commons caption says Edward VIII; the record and the 1908 date show Edward VII.
+- RS-093-002 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-003: Record is for Topaz alone; the source does not say how many cars were alike.
+- RS-093-003 (pictures): A second Commons file named for Topaz shows LMS electric car 28249 instead, so it was left out.
+- RS-093-003 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-004: The museum page gives no build date for the cars, only the start of the horse service (1863), so first_built is empty.
+- RS-093-004: The page's place-made field says Port Carlisle, while its text says the four cars were built at St Margaret's Works, Edinburgh; the text is followed.
+- RS-093-004 (pictures): Interior use is taken from the painted lettering; the outside benches can be seen, but who used them is not stated in the pictures.
+- RS-093-004 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-005: Separate from RS-006-002, which is the first and second class composite of the same railway.
+- RS-093-005: The museum prints no maker; left empty.
+- RS-093-005: Width printed on the page: 2500 mm.
+- RS-093-005 (pictures): The Commons caption dates the carriage 1838; the record, from the museum, says 1834.
+- RS-093-005 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-006: Separate from RS-006-002 (composite) of the same railway.
+- RS-093-006: The museum prints no maker; left empty.
+- RS-093-006: The page also prints 5182 mm over buffers and 2500 mm width.
+- RS-093-006 (pictures): The Commons caption dates the carriage 1838; the museum board in the picture says 1834, as in the record.
+- RS-093-006 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-007: Not the same as RS-006-025 (third class dining saloon).
+- RS-093-007: The museum itself prints two lengths; both kept.
+- RS-093-007: searched, none found: all views
+- RS-093-007 (pictures): Wikimedia Commons only: searches for East Coast Joint Stock, Howlden, York and Shildon carriages. No picture confirmed as this type.
+- RS-093-008 (pictures): The carriage in the picture first chosen carries number 6474; no opened source ties that number to No 3598.
+- RS-093-008 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-008 (pictures): Picture 1 removed: the carriage is painted 6474 and its file page says only "Lavatory tri-composite"; nothing ties it to No 3598.
+- RS-093-009: Width 8 ft and height 11 ft 6 1/2 in are also printed on the page; there is no field for them.
+- RS-093-009: searched, none found: all views
+- RS-093-009 (pictures): Wikimedia Commons only: searches for directors' saloon and North London Railway carriage or saloon. No picture confirmed as this type.
+- RS-093-010: Width printed as 8 ft 3 in.
+- RS-093-010 (pictures): The side as now lettered shows two first class doors; the record gives one first and one second when built.
+- RS-093-010 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-011: Width printed as 9 ft 0 in.
+- RS-093-011 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-012: searched, none found: all views
+- RS-093-012 (pictures): Wikimedia Commons only: searches for No 2856, Howlden and the Ingrow museum. No picture confirmed as this type; some museum pictures with general titles were not opened.
+- RS-093-013: Mail-carrying van, not for paying passengers; kept under passenger car as the batch guide allows.
+- RS-093-013: 2650 mm is taken as the width and 14360 mm as the length.
+- RS-093-013 (pictures): The museum says the van is not in its original form (record).
+- RS-093-013 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-014: Nos 2343 and 4115 are both Billinton four-wheelers of 1896 and are recorded as one family.
+- RS-093-014 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-015: searched, none found: all views
+- RS-093-015 (pictures): Wikimedia Commons only: searches for No 9520 and Dean clerestory diners. Pictures of other Dean clerestory coaches were listed but not opened. No picture confirmed as this type.
+- RS-093-016: Unpowered trailer coach, so kept as a passenger car and not a railcar.
+- RS-093-016: The page's details table gives the original railway as GWR.
+- RS-093-016 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-017: Length disagreement kept: Didcot 61 ft 4.5 in, South Devon Railway 63 ft 6 in.
+- RS-093-017: South Devon Railway text describes 33 seats in 9116; its wording was not captured literally, so it is not used.
+- RS-093-017: Car names on the Didcot page: King George, Queen Mary, Prince of Wales, Duke of York, Duke of Gloucester, Duchess of York, Princess Royal (printed 'Princes Royal'), Princess Elizabeth.
+- RS-093-017 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-018: The page says the interior of No 190 is a re-creation, gutted before departmental service.
+- RS-093-018: Country rests on the GWR quote.
+- RS-093-018 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-019: Designer left blank: Hawksworth is only in the page title.
+- RS-093-019: The page mentions a replica of the 1949 pattern moquette inside.
+- RS-093-019 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-020: Interior per page: light birch panelling inlaid with mahogany in a simple Art Deco style.
+- RS-093-020: Separate from the Collett corridor stock (RS-007-007), which does not cover this open excursion type.
+- RS-093-020 (pictures): The date on the first picture's page (2011-04-03) differs from its caption (05/10); the caption date was used.
+- RS-093-020 (pictures): The outside of the coach was not seen.
+- RS-093-020 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-021: The page reports a rumour that General Eisenhower used it, with no document found; not recorded as fact.
+- RS-093-021: Royal train use is said on the page to lack clear details; not recorded.
+- RS-093-021 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-022: The chocolate and cream paint of No 9083 is not a service livery: the page says it wore it for the first time in preservation.
+- RS-093-022 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-023: RS-006-029 covers Gresley's 1907-1911 articulated carriages; this is the later four-car set. The 1924 date is for set No. 74, not proof of when the type began.
+- RS-093-023: Set No. 74 introduced electric lighting per the page.
+- RS-093-023 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-024: Museum description gives the class of travel as 3rd class and the number as 14241.
+- RS-093-024: Papers Past (NEM19280412.2.99) returned a bot-protection page; skipped.
+- RS-093-024: searched, none found: all views
+- RS-093-024 (pictures): Wikimedia Commons only: searches for LMS sleeping car. One picture of an LMS sleeper at Horsted Keynes was found, but its number (603 in the file name, 623 in the caption) is not the record's No 14241, so it was not opened or used.
+- RS-093-025: Hansard quotes are Mr. Driberg MP's words in debate, a critic of the cars.
+- RS-093-025: The magazine calls them conversions of former buffet and refreshment cars and counts eight pub cars at £64,000; IanVisits (a London news blog, not cited) says eight two-car sets for the same sum. The count may mean pairs.
+- RS-093-025: Checker: whether eight means single cars or two-car units could not be settled from a citable page.
+- RS-093-025 (pictures): Magazine printed the picture; the public-domain tag does not show who held the rights, so DO NOT USE for both.
+- RS-093-025 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-026: Wikipedia used for build facts; no better open page found.
+- RS-093-026: The Science Museum Group holds Pullman Car Company drawings that may cover these cars.
+- RS-093-026 (pictures): In 1976 this car had been turned into an ordinary open first, according to the caption.
+- RS-093-026 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-027: RS-007-015 covers the gangwayed Mark 1; this is the separate suburban version.
+- RS-093-027: E43041 Doncaster 1954, E43357 York 1955, W46139 Wolverton 1954, E48001 Doncaster 1955.
+- RS-093-027 (pictures): Only about half of the coach is in view.
+- RS-093-027 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-028: RS-007-016 covers the whole Mark 2 family; this is the air-conditioned 2D version.
+- RS-093-028: The museum titles No. 5669 a Pullman carriage but gives no reason; noted, not used in the row.
+- RS-093-028: Seating-area windows do not open and are tinted, per Wikipedia's table.
+- RS-093-028 (pictures): The first picture is marked with another name than the Flickr account that gave the licence, so DO NOT USE.
+- RS-093-028 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-029: Sources differ on when work began: 1938 or 1939.
+- RS-093-029: The ten cars of 1951-52 are taken to include Cygnus and Perseus, both completed in 1951; the source does not name them.
+- RS-093-029: Phoenix, sometimes grouped with these, was rebuilt from a 1927 car, so it is left out. Cygnus was redecorated in 2021, so its present interior is not the 1951 one.
+- RS-093-029: Kent Rail and SREMG pages on these cars not used (enthusiast sites).
+- RS-093-029 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-030: A mail vehicle, not for passengers; kept as kind passenger car under the guide.
+- RS-093-030: Wikipedia's infobox splits the 96 into new vans and conversions from corridor seconds.
+- RS-093-030: Light-Straw page on the Nene Valley vans not cited (hobby site).
+- RS-093-030 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-031: The Talyllyn Railway is in Wales; the page quotes captured do not name the country.
+- RS-093-031: Builder and year for Nos 19 (1969), 20 (1970), 21 (1971), 22 (1972) and 23 (1975) come from the page's table.
+- RS-093-031 (pictures): Both files carry the PD-self tag, uploaded by the photographer as own work, so OK.
+- RS-093-031 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-032: Delivery dates disagree: the railway says 2012 with three more due in early 2013, the maker says October 2013.
+- RS-093-032: The maker says the bodies use polypropylene honeycomb panels.
+- RS-093-032 (pictures): The Commons caption says 74 people; the record gives 60.
+- RS-093-032 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-093-032 (pictures): Caption of picture 1 says the coaches carry 74 people; the record says 60. The record value is kept.

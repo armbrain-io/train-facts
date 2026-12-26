@@ -1,0 +1,183 @@
+id,field,old value,new value,reason
+RS-094-002,top_speed (fact),service: 80 km/h,maximum: 80 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-002,top_speed,service: 80 km/h,maximum: 80 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-004,top_speed (fact),service: 120.5 km/h,maximum: 120.5 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-004,top_speed,service: 120.5 km/h,maximum: 120.5 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-005,top_speed (fact),service: 120.5 km/h,maximum: 120.5 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-005,top_speed,service: 120.5 km/h,maximum: 120.5 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-007,top_speed (fact),service: 120 km/h,maximum: 120 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-007,top_speed,service: 120 km/h,maximum: 120 km/h,"page labels this only ""Maximum speed"", not service speed"
+RS-094-001,summary,"A 1,500 volt DC passenger electric of the Great Indian Peninsula Railway, 22 built in England in 1928 and 1929. One, No. 4006, is kept at the National Rail Museum in New Delhi.","A 1,500 volt DC passenger electric of the Great Indian Peninsula Railway; Wikipedia counts 22 built in England in 1928 and 1929, while the Kalyan shed account counts 21 kept there and the two name different builders. One, No. 4006, is kept at the National Rail Museum in New Delhi.",source disagreements stated; only sourced facts kept
+RS-094-002,fuel_or_current (fact added),,"3,000 volts DC (Swiss National Museum)",source conflict kept
+RS-094-002,fuel_or_current,1.5 kV DC overhead,"1.5 kV DC overhead; 3,000 volts DC (Swiss National Museum)",source conflict kept
+RS-094-002,retired (fact added),,"1998, at Kalyan shed",source conflict kept
+RS-094-002,retired,early 2000s,early 2000s; 1998 at Kalyan shed,source conflict kept
+RS-094-002,summary,"A C + C 'Crocodile' freight electric of the Great Indian Peninsula Railway; the first ten came from Winterthur and later ones from Britain. It worked freight from Bombay toward Pune and Igatpuri, and two are preserved.","A C + C 'Crocodile' freight electric of the Great Indian Peninsula Railway, used from Bombay toward Pune and Igatpuri; the first ten came from Winterthur and the later order from British makers. Sources disagree on the total (40 or 41), the line voltage (1,500 or 3,000) and the end of service (1998 or the early 2000s), and Wikipedia lists two preserved.",source disagreements stated; only sourced facts kept
+RS-094-003,wheel_arrangement (quote),2'Bo(A1),2’Bo (A1),literal text
+RS-094-003,retired (fact added),,1980s (Wikipedia),source conflict kept
+RS-094-003,retired,"by 1979, when donated to a museum (Central Railway)","by 1979, when donated to a museum (Central Railway); 1980s (Wikipedia)",source conflict kept
+RS-094-003,summary,A single 1938 passenger electric for the Great Indian Peninsula Railway that worked between Kalyan and Pune and hauled the Deccan Queen. Central Railway gave it to the Nehru Science Centre in Mumbai in 1979 and rededicated it after restoration in 2021.,"A single 1938 passenger electric for the Great Indian Peninsula Railway that worked between Kalyan and Pune and hauled the Deccan Queen; Central Railway names Metropolitan-Vickers as maker, Wikipedia names SLM. Central Railway says it was donated to the Nehru Science Centre in Mumbai in 1979, while Wikipedia puts its withdrawal in the 1980s.",source disagreements stated; only sourced facts kept
+RS-094-004,power (fact),"one hour: 3,700 hp","starting maximum: 3,700 hp","page labels this ""Starting"", not one hour"
+RS-094-004,power,"one hour: 3,700 hp; continuous: 3,170 hp","starting maximum: 3,700 hp; continuous: 3,170 hp","page labels this ""Starting"", not one hour"
+RS-094-005,number_built (fact added),,7 to be procured (same Wikipedia page),conflict inside the page kept
+RS-094-005,number_built,12 (whole class),12 (whole class); the same page also says seven were to be procured,conflict inside the page kept
+RS-094-005,summary,"Twelve Co-Co electrics built in England in 1956 and 1957 for 3,000 volt DC lines and later modified for the 1,500 volt DC lines at Mumbai. They hauled passenger and freight trains, were withdrawn by 2000 and none is preserved.","Twelve Co-Co electrics built in England in 1956 and 1957 for 3,000 volt DC lines and later modified for the 1,500 volt DC lines at Mumbai, though the same Wikipedia page once says seven were to be bought. They hauled passenger and freight trains, were withdrawn by 2000 and none is preserved.",source disagreements stated; only sourced facts kept
+RS-094-006,top_speed (fact added),,maximum: 120.7 km/h (Wikipedia box),conflict inside the page kept
+RS-094-006,top_speed,design: 105 km/h,design: 105 km/h; maximum: 120.7 km/h (Wikipedia box),conflict inside the page kept
+RS-094-006,summary,"Three Co-Co electrics built by Hitachi in Japan in 1958 for 3,000 volt DC lines and later modified for 1,500 volts. They were withdrawn in the mid-1990s and none is preserved.","Three Co-Co electrics built by Hitachi in Japan in 1958 for 3,000 volt DC lines and later modified for 1,500 volts; Wikipedia gives both 105 and 120.7 km/h as the top speed. They were withdrawn in the mid-1990s and none is preserved.",source disagreements stated; only sourced facts kept
+RS-094-007,summary,"A Co-Co DC electric built at Chittaranjan between 1961 and 1963, designed in India in collaboration with English Electric; the class was used mostly on passenger trains. No. 20103 is on display at the Howrah rail museum.","A Co-Co DC electric built at Chittaranjan between 1961 and 1963, designed in India in collaboration with English Electric and used mostly on passenger trains; Wikipedia counts 21 built and the Kalyan shed account 20 maintained. No. 20103 is on display at the Howrah rail museum.",source disagreements stated; only sourced facts kept
+RS-094-008,top_speed (quote),restricted to speeds of 80 kmph.,being restricted to speeds of 80 kmph,"page has a comma, not a full stop"
+RS-094-008,first_built (fact added),,1970 (Wikipedia box),source conflict kept
+RS-094-008,last_built (fact added),,1983 (Wikipedia text),source conflict kept
+RS-094-008,summary,"Fifty-seven Co-Co DC freight electrics from Chittaranjan, known for blowers so loud that crews could not hear each other. They pushed trains up the ghat inclines out of Mumbai, and two are preserved.","Fifty-seven Co-Co DC freight electrics from Chittaranjan, with blowers so loud that crews could not talk to each other, used to push trains up steep ghat sections; two are preserved. Sources disagree on when they were built (1971 to 1977 in RailPost, 1970 to 1976 or 1978 to 1983 in Wikipedia) and when they ended (2012 or mid-2015).",source disagreements stated; only sourced facts kept
+RS-094-008,last_built,1977,1977; 1983 (Wikipedia text),source conflict kept
+RS-094-008,first_built,1971 (in service),1971 (in service); 1970 (Wikipedia box),source conflict kept
+RS-094-009,top_speed (fact added),,"100 km/h on DC, 120 km/h on AC (Wikipedia box)",conflict inside the page kept
+RS-094-009,top_speed (fact),"service: 100 km/h, later 110 km/h","maximum: 100 km/h, 110 km/h after regearing","page says ""Max. speed"""
+RS-094-009,top_speed,"service: 100 km/h, later 110 km/h","maximum: 100 km/h, 110 km/h after regearing; 100 km/h on DC, 120 km/h on AC (Wikipedia box)",conflict inside the page kept
+RS-094-009,summary,"A dual-current Co-Co able to run on both 25,000 volt AC and 1,500 volt DC, with 53 built at Chittaranjan from 1973 to 1979. The last was withdrawn on 11 May 2015 and none is preserved.","A dual-current Co-Co able to run on both 25,000 volt AC and 1,500 volt DC, with 53 built at Chittaranjan from 1973 to 1979; all details rest on Wikipedia, which gives two sets of top speeds. The last was withdrawn on 11 May 2015 and none is preserved.",source disagreements stated; only sourced facts kept
+RS-094-010,top_speed (fact added),,"80-100 km/h on DC, 120 km/h on AC (Wikipedia box)",conflict inside the page kept
+RS-094-010,top_speed,"rated: 105 km/h on DC, 120 km/h on AC","rated: 105 km/h on DC, 120 km/h on AC; 80-100 km/h on DC, 120 km/h on AC (Wikipedia box)",conflict inside the page kept
+RS-094-010,survivors_today (fact added),,12 active in May 2026 (table on the same page),conflict inside the page kept
+RS-094-010,survivors_today,3 still working in March 2026 (Wikipedia copy of 2026-12-21),"3 still working in March 2026, or 12 active in May 2026 (both on the Wikipedia copy of 2026-12-21)",conflict inside the page kept
+RS-094-010,summary,"Twenty dual-current electrics built by BHEL in 1995 and 1996, more powerful on AC than on DC. Withdrawals began in December 2024.","Twenty dual-current electrics built by BHEL in 1995 and 1996, more powerful on AC than on DC. Withdrawals began in December 2024, but Wikipedia disagrees with itself on how many still run, giving 3 in March 2026 and 12 in May 2026.",source disagreements stated; only sourced facts kept
+RS-094-011,retired (fact added),,"46 converted to WAG-7M, 2022-2024",relevant fact seen on the page
+RS-094-011,retired (fact),withdrawals recorded from July 2025,one (No. 21936) withdrawn July 2025,quote covers one engine only
+RS-094-011,retired,withdrawals recorded from July 2025,"one (No. 21936) withdrawn July 2025; 46 converted to WAG-7M, 2022-2024",quote covers one engine only; conversion added
+RS-094-011,summary,"Fifty-three Co-Co dual-current electrics built by BHEL in 1997 and 1998 under a build, own, lease and transfer scheme. They worked between Mumbai and Igatpuri and Lonavla, and one was withdrawn in July 2025.","Fifty-three Co-Co dual-current electrics by BHEL that worked between Mumbai and Igatpuri and Lonavla; Wikipedia dates them 1997 to 1998, while the Kalyan shed account says they were there from 1996. From 2022 to 2024, 46 were converted to class WAG-7M, and one engine was withdrawn in July 2025.",source disagreements stated; only sourced facts kept
+RS-094-012,top_speed (fact),service: restricted to 100 km/h,maximum: restricted to 100 km/h,"page says ""maximum speeds"""
+RS-094-012,top_speed,service: restricted to 100 km/h,maximum: restricted to 100 km/h,"page says ""maximum speeds"""
+RS-094-012,summary,"Twelve dual-current Co-Co freight electrics by BHEL, similar to the WCAM-3 but heavier and with a different gear ratio. Until 2016 they were used only for freight.","Twelve dual-current Co-Co freight electrics by BHEL, used only for freight until 2016. Wikipedia dates them 1999 to 2000, while the Kalyan shed account says they were kept there from 1998.",source disagreements stated; only sourced facts kept
+RS-094-013,known_faults (fact),worn out for lack of maintenance,in bad condition for lack of maintenance,closer to the quote
+RS-094-013,known_faults,worn out for lack of maintenance,in bad condition for lack of maintenance,closer to the quote
+RS-094-013,retired (fact added),,between 2007 and 2010 (reports differ),2010 end of the range had no fact
+RS-094-013,price_new (fact added),,Rs142 million total cost (Dawn),source conflict kept
+RS-094-013,price_new,"Rs140 million for the whole electrification project, including infrastructure, substations and 29 engines","Rs140 million for the whole electrification project, including infrastructure, substations and 29 engines (The Nation); Rs142 million total cost (Dawn)",source conflict kept
+RS-094-013,summary,"Twenty-nine British-built 25,000 volt AC electrics of 3,000 horsepower that worked between Lahore and Khanewal in Pakistan. Wire theft and a lack of money ended the service, with reports giving end dates from 2007 to 2010.","Twenty-nine British-built 25,000 volt AC electrics of 3,000 horsepower that worked between Lahore and Khanewal in Pakistan. Reports blame wire theft, lack of money and poor maintenance for the end of the service, and give end dates from 2007 to 2010.",source disagreements stated; only sourced facts kept
+RS-094-014,what_it_pulled (fact added),,materials handling at a coal-fired power station,"""coal-fired"" had no supporting quote"
+RS-094-014,summary,"Six 6,000 horsepower electric locomotives ordered from BHEL in April 2022 for materials handling at NTPC's Lara power station in India. They were to be built at Jhansi.","Six 6,000 horsepower electric locomotives ordered from BHEL in April 2022 for materials handling at NTPC's coal-using Lara power station in India, to be built at Jhansi. Only the order is documented here; delivery is not confirmed.",source disagreements stated; only sourced facts kept
+RS-094-015,railroad,Indian Railways [Indian Railways imported 2900 HP passenger and freight locomotives],,source does not name the class; tie to class not stated on any page
+RS-094-015,maker,"Krauss-Maffei, Krupp, SFAC, La Brugeoise & Nivelle (50 cycles European group) [from 50 cycles group in France in the year 1960.]",,source does not name the class; tie to class not stated on any page
+RS-094-015,power,"continuous: 2,180 kW [2,180kW]",,source does not name the class; tie to class not stated on any page
+RS-094-015,power,"2,900 HP [Indian Railways imported 2900 HP passenger and freight locomotives]",,source does not name the class; tie to class not stated on any page
+RS-094-015,fact maker,,"Krauss-Maffei, Krupp, SFAC, La Brugeoise & Nivelle (50 cycles European group) [Kraus-Maffei, Krupp, SFAC, La Brugeoise & Nivelle (50 cycles European group)]",added from page opened by checker
+RS-094-015,fact power,,"continuous: 2,870 hp (2,140 kW) [Continuous: 2,870 hp (2,140 kW)]",added from page opened by checker
+RS-094-015,fact pulling_force,,"starting: 25,000 kgf (250 kN) [Starting : 25,000 kgf (250 kN; 55,000 lbf)]",added from page opened by checker
+RS-094-015,pulling_force,,"starting: 25,000 kgf (250 kN)",on the opened page
+RS-094-015,fuel_or_current,AC,25 kV AC,fuller sourced value
+RS-094-015,fuel_or_current.value,AC,25 kV AC,fuller sourced value
+RS-094-015,fuel_or_current.source_link,https://indianrailways.gov.in/railwayboard/uploads/directorate/Heritage/2025/4_%20Diesel%20and%20Electric%20Locomotives%20-%20AUGUST%202025.pdf,https://en.wikipedia.org/wiki/Indian_locomotive_class_WAM-1,fuller sourced value
+RS-094-015,fuel_or_current.source_type,railway heritage inventory,Wikipedia,fuller sourced value
+RS-094-015,fuel_or_current.exact_quote,WAM1-20202-BG AC Electric Locomotive,was a class of 25 kV AC electric locomotives,fuller sourced value
+RS-094-015,name.exact_quote,The Indian locomotive class WAM-1 was a class of 25,The Indian locomotive class WAM-1 was a class of 25 kV AC electric locomotives,whole literal phrase
+RS-094-015,country.exact_quote,The Indian locomotive class WAM-1 was a class of 25,The Indian locomotive class WAM-1 was a class of 25 kV AC electric locomotives,whole literal phrase
+RS-094-016,kind,electric [インド国鉄向けイグナイトロン電気機関車],,source does not name the class; tie to class not stated on any page
+RS-094-016,number_built,10 (first order) [10両を発注した],,source does not name the class; tie to class not stated on any page
+RS-094-016,wheel_arrangement,B-B [軸配置　B－B],,source does not name the class; tie to class not stated on any page
+RS-094-016,track_gauge,"1,676 mm [軌間　1，676 mm]",,source does not name the class; tie to class not stated on any page
+RS-094-016,length,"14,700 mm between coupler faces [14，700mm（連結面間）]",,source does not name the class; tie to class not stated on any page
+RS-094-016,weight,75.2 t in working order [75．2 t],,source does not name the class; tie to class not stated on any page
+RS-094-016,power,"continuous: 2,100 kW [2,100kW]",,source does not name the class; tie to class not stated on any page
+RS-094-016,top_speed,maximum permitted safe speed: 120.7 km/h [最大許容安全速度　120．7km／h],,source does not name the class; tie to class not stated on any page
+RS-094-016,what_it_pulled,"passenger trains of 686 t and freight trains of 2,340 t and 3,660 t [旅客列車686t貨物列車2，340tおよび3，660t]",,source does not name the class; tie to class not stated on any page
+RS-094-016,fact kind,,electric [were 25 kV AC electric locomotives that were imported from Japan in the 1960s for Indian Railways],added from page opened by checker
+RS-094-016,fact number_built,,10 (first batch) [the initial batch of 10 locos having air brakes],added from page opened by checker
+RS-094-016,fact wheel_arrangement,,B-B [B-B],added from page opened by checker
+RS-094-016,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-016,fact power,,"maximum: 2,910 hp (2,170 kW) [2,910 hp (2,170 kW)]",added from page opened by checker
+RS-094-016,fact top_speed,,maximum: 120 km/h (75 mph) [120 km/h (75 mph)],added from page opened by checker
+RS-094-016,track_gauge,"1,676 mm","5 ft 6 in (1,676 mm)",source does not name the class; tie to class not stated on any page; replaced by Wikipedia figure
+RS-094-016,length,"14,700 mm between coupler faces",14.600 m (47 ft 10 13/16 in),source does not name the class; tie to class not stated on any page; replaced by Wikipedia figure
+RS-094-016,weight,75.2 t in working order,"76,000 kg (168,000 lb)",source does not name the class; tie to class not stated on any page; replaced by Wikipedia figure
+RS-094-016,power,"continuous: 2,100 kW","continuous: 2,790 hp (2,081 kW)",source does not name the class; tie to class not stated on any page; replaced by Wikipedia figure
+RS-094-016,top_speed,maximum permitted safe speed: 120.7 km/h,maximum: 120 km/h (75 mph),source does not name the class; tie to class not stated on any page; replaced by Wikipedia figure
+RS-094-016,what_it_pulled,"passenger trains of 686 t and freight trains of 2,340 t and 3,660 t","freight trains, double-headed",source does not name the class; tie to class not stated on any page; replaced by Wikipedia figure
+RS-094-016,what_it_pulled.exact_quote,They were also used double-headed for freight trains.,used double-headed for freight trains,trimmed to literal text
+RS-094-016,summary,"The WAM2 was a Japanese-built ignitron-rectifier AC locomotive for Indian Railways, first ordered as a batch of 10 and shipped at the end of 1960. Wikipedia counts 38 engines including two WAM3s, and none was kept.","The WAM2 was a 25 kV AC electric locomotive imported from Japan for Indian Railways, with a first batch of 10. Wikipedia counts 38 engines including two WAM3s, and none was kept.",journal facts removed
+RS-094-017,country,India [インド国鉄納めメータゲージ用],,source does not name the class; tie to class not stated on any page
+RS-094-017,number_built,18 (first order) [交流電気機関車18両],,source does not name the class; tie to class not stated on any page
+RS-094-017,track_gauge,"1,000 mm [The locomotive has a gage of 1,000mm which is 67mm narrower than that of the Japanese National Railways.]",,source does not name the class; tie to class not stated on any page
+RS-094-017,weight,52 t [52t],,source does not name the class; tie to class not stated on any page
+RS-094-017,fact country,,India [They were used on the electrified metre gauge lines of the Southern Railway zone of Indian Railways.],added from page opened by checker
+RS-094-017,fact track_gauge,,"1,000 mm (3 ft 3 3/8 in) [1,000 mm (3 ft 3+3⁄8 in)]",added from page opened by checker
+RS-094-017,fact weight,,"52 tonnes (114,600 lb) [52 tonnes (114,600 lb)]",added from page opened by checker
+RS-094-017,fact fuel_or_current,,25 kV AC [25 kV AC overhead],added from page opened by checker
+RS-094-017,fuel_or_current,AC,25 kV AC overhead,fuller sourced value
+RS-094-017,track_gauge,"1,000 mm","1,000 mm (3 ft 3 3/8 in)",as printed
+RS-094-017,weight,52 t,"52 tonnes (114,600 lb)",as printed
+RS-094-017,known_faults.exact_quote,They were not very powerful.,They were not very powerful,literal text has no full stop there
+RS-094-017,summary,"The YAM1 was a metre-gauge AC electric locomotive built by a Japanese group from 1964 for the Madras area. Twenty were made, the last use was on 30 June 2004, and two are listed as kept at Chittaranjan and Chennai.","The YAM1 was a metre-gauge AC electric locomotive built by a Japanese group from 1964 and used on Southern Railway lines. Twenty were made, the last use was on 30 June 2004, and two are listed as kept at Chittaranjan and Chennai.",Madras rested on journal that does not name the class
+RS-094-019,maker.exact_quote,was imported from Europe in the 1960s for Indian Railways,"Kraus-Maffei, Krupp, SFAC, La Brugeoise & Nivelle (50 cycles European group)",quote now shows the makers
+RS-094-019,fact number_built,,42 ordered from the European group [Forty-two locomotives of this type were ordered from European Group.],added from page opened by checker
+RS-094-020,fact name,,Indian Railways class WAG2 [WAG2形貨物用交流電気機関車特性],added from page opened by checker
+RS-094-020,fact top_speed,,maximum: 80 km/h (50 mph) [80 km/h (50 mph)],added from page opened by checker
+RS-094-020,summary,"The WAG2 was a 2,400 kW silicon-rectifier freight locomotive built in Japan for Indian Railways, with 45 made. All had been withdrawn and scrapped by January 2001.","The WAG2 was a 2,400 kW freight locomotive built in Japan for Indian Railways, with 45 made; Wikipedia gives a shorter length and lower weight than the makers. All had been withdrawn and scrapped by January 2001.",disagreement added; silicon rectifier had no fact
+RS-094-021,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-021,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-021,tags,,broad-gauge,supported by sourced facts
+RS-094-023,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-023,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-023,tags,,broad-gauge,supported by sourced facts
+RS-094-024,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-024,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-024,tags,,broad-gauge,supported by sourced facts
+RS-094-025,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-025,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-025,tags,,broad-gauge,supported by sourced facts
+RS-094-026,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-026,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-026,tags,,broad-gauge,supported by sourced facts
+RS-094-030,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-030,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-030,tags,,broad-gauge,supported by sourced facts
+RS-094-031,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-031,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-031,tags,,broad-gauge,supported by sourced facts
+RS-094-032,fact track_gauge,,"5 ft 6 in (1,676 mm) [5 ft 6 in (1,676 mm)]",added from page opened by checker
+RS-094-032,track_gauge,,"5 ft 6 in (1,676 mm)",confirmed on the page opened
+RS-094-032,tags,,broad-gauge,supported by sourced facts
+RS-094-026,fact fuel_or_current,,25 kV 50 Hz AC overhead [25 kV 50 Hz AC Overhead],added from page opened by checker
+RS-094-026,fuel_or_current,,25 kV 50 Hz AC overhead,confirmed on the page opened
+RS-094-031,fact fuel_or_current,,25 kV 50 Hz AC overhead [25 kV 50 Hz AC overhead],added from page opened by checker
+RS-094-031,fuel_or_current,,25 kV 50 Hz AC overhead,confirmed on the page opened
+RS-094-032,fact fuel_or_current,,25 kV 50 Hz AC overhead [25 kV 50 Hz AC Overhead],added from page opened by checker
+RS-094-032,fuel_or_current,,25 kV 50 Hz AC overhead,confirmed on the page opened
+RS-094-021,summary,"The WAG4 was a 25 kV AC electric locomotive built at Chittaranjan, with 186 made. It worked passenger and freight trains for over 40 years, and all but one had been scrapped by January 2020.","The WAG4 was a 25 kV AC electric locomotive built at Chittaranjan, with 186 made; Wikipedia gives build dates of both 1967-1969 and 1966-71. It worked passenger and freight trains for over 40 years, and all but one had been scrapped by January 2020.",disagreement added
+RS-094-021,fact first_built,,1966 [1966-71],added from page opened by checker
+RS-094-022,top_speed,"maximum: 80, 100 or 105 km/h, depending on version [105 km/h (65 mph), 100 km/h (62 mph), 80 km/h (50 mph)]",,quote joined three cell lines with commas not on page; split
+RS-094-022,fact top_speed,,maximum: 105 km/h (one of three versions) [105 km/h (65 mph)],added from page opened by checker
+RS-094-022,fact top_speed,,maximum: 100 km/h (one of three versions) [100 km/h (62 mph)],added from page opened by checker
+RS-094-022,fact top_speed,,maximum: 80 km/h (one of three versions) [80 km/h (50 mph)],added from page opened by checker
+RS-094-023,fact what_it_pulled,,"goods trains (from the class letters) [Goods (G) engine, 6th generation (6) First variant (A).]",added from page opened by checker
+RS-094-023,what_it_pulled,,goods trains (from the class letters),"supports ""freight"" in summary"
+RS-094-024,fact what_it_pulled,,"goods trains (from the class letters) [Goods (G) engine, 6th generation (6) Second/Third variant (B/C).]",added from page opened by checker
+RS-094-024,what_it_pulled,,goods trains (from the class letters),"supports ""freight"" in summary"
+RS-094-023,fact first_built,,"1987 (article text) [A total of six WAG-6A were built at ASEA, Sweden between 1987 and 1988.]",added from page opened by checker
+RS-094-023,summary,"The WAG6A was a 6,000 hp electric freight locomotive built by ASEA in Sweden, with six made. Withdrawal is dated 7 August 2015, and No. 26000 is listed at Waltair.","The WAG6A was a 6,000 hp electric freight locomotive built by ASEA in Sweden, with six made; Wikipedia dates them both 1987-1988 and 1988-1989. Withdrawal is dated 7 August 2015, and No. 26000 is listed at Waltair.",disagreement added
+RS-094-025,fact what_it_pulled,,freight trains [serving freight trains since its introduction in 1990],added from page opened by checker
+RS-094-025,what_it_pulled,,freight trains,supports summary
+RS-094-025,summary,"The WAG7 is a 5,000 hp six-axle electric freight locomotive built by Chittaranjan and BHEL, with 1,974 made in total. Chittaranjan inaugurated its last WAG7 shell on 7 August 2015.","The WAG7 is a 5,000 hp six-axle electric freight locomotive built by Chittaranjan and BHEL, with 1,974 made in total. Wikipedia dates it from 1990, while Chittaranjan lists its first high-adhesion WAG7 on 3 August 1992 and its last shell on 7 August 2015.",disagreement added
+RS-094-026,fact maker,,"ABB (later Bombardier Transportation), Switzerland; Chittaranjan Locomotive Works; later BHEL, Banaras Locomotive Works, Patiala Locomotive Works [Bharat Heavy Electricals Limited]",added from page opened by checker
+RS-094-026,fact maker,,"ABB (later Bombardier Transportation), Switzerland; Chittaranjan Locomotive Works; later BHEL, Banaras Locomotive Works, Patiala Locomotive Works [Patiala Locomotive Works]",added from page opened by checker
+RS-094-026,fact first_built,,first imported engines received October 1995 to October 1997 [These locomotives have been received during the period Oct'95 to Oct'97],added from page opened by checker
+RS-094-026,fact what_it_pulled,,freight trains; also special passenger trains [4700 T freight trains from EasternColleries to Northern India destinations.],added from page opened by checker
+RS-094-027,number_built.exact_quote,over 550 indigenously manufactured high-powered double-section Prima T8 locomotives have been delivered till date,over 550 indigenously manufactured high-powered double-section Prima T8 locomotives,trimmed to literal text
+RS-094-027,price_new.exact_quote,The Rs250bn contract for 800 locomotives.,The Rs250bn contract for 800 locomotives was agreed in November 2015.,full stop not on page there
+RS-094-027,fact maker,,Madhepura Electric Locomotive Pvt. Ltd. (Alstom and Indian Railways) [its public-private partnership with Indian Railways],added from page opened by checker
+RS-094-028,price_new,"Rs 260 billion for the contract of 1,200 engines","Rs 260 billion for the contract of 1,200 engines and 35 years of maintenance",source says maintenance is included
+RS-094-028,price_new.value,"Rs 260 billion for the contract of 1,200 engines","Rs 260 billion for the contract of 1,200 engines and 35 years of maintenance",source says maintenance is included
+RS-094-028,fact first_built,,flagged off 26 May 2025 [Speaking at the event on May 26],added from page opened by checker
+RS-094-028,summary,"The WAG-D9 is a 9,000 hp electric freight locomotive designed by Siemens and made at the Indian Railways factory in Dahod. The first was flagged off on 26 May 2025, under a contract for 1,200 engines.","The WAG-D9 is a 9,000 hp electric freight locomotive engineered by Siemens and made at the Indian Railways factory in Dahod. The first was flagged off on 26 May 2025, under a contract for 1,200 engines.",closer to source
+RS-094-029,country.exact_quote,Indian locomotive class WAP-1,The Indian locomotive class WAP-1 is a class of 25 kV AC electric locomotives,fuller literal quote
+RS-094-029,railroad.source_link,https://clw.indianrailways.gov.in/uploads/Milestone%20up%20to%2031st%20March-2025(1).pdf,https://en.wikipedia.org/wiki/Indian_locomotive_class_WAP-1,old quote did not show the railway
+RS-094-029,railroad.source_type,maker,Wikipedia,old quote did not show the railway
+RS-094-029,railroad.exact_quote,First Rajdhani Electric Loco WAP-1 commissioned.,for Indian Railways,old quote did not show the railway
+RS-094-029,fuel_or_current.value,AC,25 kV AC,fuller sourced value
+RS-094-029,fuel_or_current.exact_quote,"The model name stands for broad gauge (W), AC Current (A), Passenger traffic (P) locomotive, 1st generation (1).",is a class of 25 kV AC electric locomotives,fuller sourced value
+RS-094-029,fuel_or_current,AC,25 kV AC,fuller sourced value
+RS-094-030,fact number_built,,"776 (last engine called the 776th) [with the 776th unit, #25051, being rolled out.]",added from page opened by checker
+RS-094-030,summary,"The WAP4 is a 5,000 hp six-axle electric passenger locomotive built at Chittaranjan. The first, Ashok, was flagged off on 27 August 1994, and Wikipedia counts 778 built by 2015.","The WAP4 is a 5,000 hp six-axle electric passenger locomotive built at Chittaranjan, which flagged off its first, Ashok, on 27 August 1994, though Wikipedia dates building from 1993. Wikipedia counts 778 built by 2015 but also calls the last one the 776th.",disagreement added
+RS-094-032,summary,"The WAP7 is a three-phase six-axle electric passenger locomotive weighing 123 T. The first, Navkiran, was rolled out at Chittaranjan on 10 May 2000, and Wikipedia counts 2,425 as of November 2026.","The WAP7 is a three-phase six-axle electric passenger locomotive weighing 123 T. The first, Navkiran, was rolled out at Chittaranjan on 10 May 2000, though Wikipedia dates the class from 1999 and counts 2,425 as of November 2026.",disagreement added
+RS-094-015,fact railroad,,Indian Railways [infobox operator],replaces removed fact
+RS-094-016,what_it_pulled,"freight trains, double-headed",passenger and freight trains; freight also double-headed,on the opened page
+RS-094-017,retired.exact_quote,The last use of a YAM-1 was on 30 June 2004.,The last use of a YAM-1 was on 30 June 2004,trimmed to literal text
