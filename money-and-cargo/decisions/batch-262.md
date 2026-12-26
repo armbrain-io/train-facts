@@ -6,7 +6,7 @@
 ## Choices
 - The law collection prints the decrees as typed text, not as scans of the old gazette, and marks the text as informative ("Obsah tohto dokumentu má informatívny charakter").
 - Decree 146/1946 is dated 1946: article 23 puts it in force on the first day of the month after its promulgation (28 June 1946), and only in the Bohemian and Moravian-Silesian lands. Rows say so.
-- Decree 210/1947 applies to Slovakia. Its railway part falls under "the other provisions", in force from 1 January 1947 (§ 96), so rows are dated 1947. The cover line of the file shows 1 August 1945, which is the start of another part.
+- Decree 210/1947 applies to Slovakia. Its railway part falls under "the other provisions", in force from 1 January 1947 (§ 96), so rows are dated 1947. The decree was published on 23 December 1947, so the pay was set back to January. § 28 also moves the Slovak railway staff to the new scales from 1 January 1947. The cover line calls the file the version for 1 August 1945 to 31 December 1946, because another part of the decree starts in August 1945; the railway tables are printed in it all the same.
 - Money is printed as Kčs. Amounts are printed with a dot for thousands (12.240) and are recorded without it.
 - Jobs in the same pay scale share the same amount; the decree lists the jobs by scale on page 7 and the amounts on page 8. Each job has one row at the starting step, and each scale has one row at step 10.
 - Basic pay, trainee pay and rank allowance are separate items. They were not added together.
@@ -26,3 +26,6 @@
 
 ## Gaps
 - Fares for all six countries; pay for Yugoslavia, Bulgaria, Lithuania, Latvia and Estonia. See leads-262.csv.
+
+## After the check
+- 67 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
