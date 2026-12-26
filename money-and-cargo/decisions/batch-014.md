@@ -40,3 +40,6 @@
 
 ## After the check
 - All 99 records kept; 15 corrected. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Second recheck (batch 306, 26 December 2026)
+- All 99 records compared again; 49 had summaries or quotes fixed, none removed. See decisions/batch-306.md.
