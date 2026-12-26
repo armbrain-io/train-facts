@@ -1,0 +1,169 @@
+
+## Checking (2026-12-26 10:00 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-103-check.csv. No record was removed.
+- 30 records have a usable picture.
+- V43, V63, 461, 342, 362, 46, EP02 and S 499.0 rest mostly or wholly on Wikipedia. E 499.0 is thin.
+- Source disagreements on counts and dates are stated in the summaries. Class 380 has three contract sums, each labeled.
+
+## Calls and gaps by record
+
+- RS-103-001: Another journal article (Graff) was read as giving 1965 to 1977 for Pafawag's type 4E, against 1965–1974 in Czerwiński; no literal quote taken, so only the 1974 date is used.
+- RS-103-001: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-001: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-001 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-002: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-002: Check: withdrawal by 2027 confirmed and added.
+- RS-103-002: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-002 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-003: The Moroccan export version, E 1000, is already record RS-090-030, so export units are left out of the count here.
+- RS-103-003: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-003: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-003 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-004: Price covers the whole order with options and maintenance, not one engine.
+- RS-103-004: The first contracts add up to 8 engines (002-009); that is not a production total, so number_built is empty.
+- RS-103-004: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-004: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-103-004 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-005: The maker's catalog also lists 200 km/h versions (E4DCP, E4ACP, E4MSP); figures here are for the E4DCU / EU160.
+- RS-103-005: gov.pl and pap.pl pages on the contract could not be fetched (robots rules); not pursued.
+- RS-103-005: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-005: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-005 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-006: Pesa's English Marathon page prints 206 kN for starting force where its Polish label shows 320 kN; 320 kN used, as on the other Pesa page (206 kN is the axle load there).
+- RS-103-006: The diesel 111Db versions are outside this record.
+- RS-103-006: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-006: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-006 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-007: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-007: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-007 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-008: Eight engines and most dimensions rest on Wikipedia, which cites no sources on that page.
+- RS-103-008: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-008: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-008 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-009: The Správa železnic paper could not be fetched (robots rules unreadable, two tries), so numbers, power and weight are empty.
+- RS-103-009: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-009: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-009 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-010: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-010: Check: class 100 since 1987 is stated on the Wikipedia page.
+- RS-103-010: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-103-010 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-010 (pictures): Another search result, E422 Liberec0001.JPG, is a road sign, not the locomotive; left out.
+- RS-103-010 (pictures): No outside view turned up in the search used.
+- RS-103-011: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-011: Check: museum fate of Cilka confirmed in two short quotes and added.
+- RS-103-011: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-011 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-012: Table 5 also prints 186 beside 160 in the 110/111 tractive force cell; the running text's 180 and 160 kN are used.
+- RS-103-012: Power cell '800 / 760' covers classes 110 / 111; 800 taken for class 110.
+- RS-103-012: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-012: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-012 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-013: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-013: Check: table 4 of the journal dates production 1980–1982, against the text's 'designed in 1981'; both kept.
+- RS-103-013: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-013 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-014: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-014: Check: tables 4 and 7 of the journal give 27 produced.
+- RS-103-014: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-014 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-015: Rests on Wikipedia alone; no museum or operator page with figures was found.
+- RS-103-015: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-015: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-015 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-016: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-016: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-016 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-017: 1980 is worked out from 'ordered in 1976 ... presented four years later'.
+- RS-103-017: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-017: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-017 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-018: Lateness: Czech Television says one year late into passenger trials; Railway Gazette says the first engine was almost five years late.
+- RS-103-018: Three sources print three contract sums for the same 2004 order; all kept.
+- RS-103-018: Quotes come from fetches of the page text; accents and spacing should be checked against the original.
+- RS-103-018: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-018 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-019: The name joins two sources: the patent office page describes the 1923 trial locomotive without a class number; the museum yearbook page calls the test locomotive type VM5, series V50.
+- RS-103-019: The museum yearbook lists several Kandó types and their makers together, so no single maker is given here.
+- RS-103-019: The patent office page has no date for the copy that was read.
+- RS-103-019: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-019 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-019 (pictures): The file is tagged public domain with an unknown author and the source "GANZ Archiv" only, so DO NOT USE.
+- RS-103-020: Number: 29 in Wikipedia for the V40; the patent office page counts 32 phase-converter Kandó locomotives and says two types were made, so its figure may cover more than the V40. Both kept.
+- RS-103-020: Power: 1,620 kW and 2,500 hp are both printed; the sources do not say how each was measured.
+- RS-103-020: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-020: Maximum speed is printed without saying whether it is design or service.
+- RS-103-020: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-103-020 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-020 (pictures): P02 also shows V60.003 on the left and other engines on the right.
+- RS-103-021: Number built rests on 'Both vehicles' in the source.
+- RS-103-021: Build year and dimensions left empty: no citable source found.
+- RS-103-021: The Kandó Wikipedia article was read as a stored copy dated 2026-09-04.
+- RS-103-021: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-021 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-021 (pictures): The file is tagged public domain with an unknown author and a personal web page as source, so DO NOT USE.
+- RS-103-022: The makers of the first 7 locomotives are not named by an allowed source.
+- RS-103-022: replaced_by is MÁV's plan at the end of a tender dated 26 March 2022; delivery was not checked.
+- RS-103-022: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-022: Maximum speed is printed without saying whether it is design or service.
+- RS-103-022: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-022 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-023: The infobox gives 1974 as the first year; the text says the first two prototypes were delivered in 1975.
+- RS-103-023: Kind rests on the overhead supply printed for the class.
+- RS-103-023: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-023: Maximum speed is printed without saying whether it is design or service.
+- RS-103-023: searched, none found: left side, front, rear, cab, interior, drawing
+- RS-103-023 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-024: The newspaper says almost 1,000 electric locomotives had been built by 1989; Wikipedia gives 1,077 to 1991. Row uses Wikipedia's figure.
+- RS-103-024: The price covers the ten locomotives and the manufacturing licence together, as the article describes the 1964 purchase; no unit price is given.
+- RS-103-024: Wikipedia's text 'faulty and expensive to maintain' was not used because it was not clear what it refers to.
+- RS-103-024: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-024: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-024 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-025: Wikipedia gives a length of 20.7 m over couplers; the operator and the trade magazine give 19.740 m over buffers, used here.
+- RS-103-025: A news article says speeds of up to 200 km/h; the maker's figures in the trade magazine and the operator say 160 km/h, used here.
+- RS-103-025: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-025: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-025 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-026: Number: the professor's history counts 203 for Yugoslavia and 130 for Romania by 1990; Wikipedia gives 285 plus 130 for Romania. The larger Yugoslav figure may include the Traktion-Union deliveries; both noted, the history paper used.
+- RS-103-026: Technical data are for Croatian subseries 1141.000 (built 1968-1972); other subseries differ.
+- RS-103-026: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-026: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-026 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-026 (pictures): P01 is a scan of a printed picture; the page does not show that the uploader held the rights, so DO NOT USE.
+- RS-103-027: The thesis counts a prototype and 15 more, while the history paper dates all 16 thyristor locomotives to 1985-1990; the total agrees.
+- RS-103-027: The present-day number was not checked: the count of 15 running is from the history paper's web version of 2014.
+- RS-103-027: Body width 3100 mm and height 4630 mm with pantograph lowered are also printed in the thesis, for the build notes.
+- RS-103-027: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-027 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-028: Shares its design with the Romanian LE 5100 (RS-103-024); kept as its own class.
+- RS-103-028: Wikipedia is the only allowed source that could be read; it cites Jane's World Railways 1982-83.
+- RS-103-028: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-028: Maximum speed is printed without saying whether it is design or service.
+- RS-103-028: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-028 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-029: In 1968-1970 Slovenia was part of Yugoslavia; the page names only Slovenian Railways.
+- RS-103-029: Wikipedia is the only allowed source found; hobby pages with fuller tables were not used.
+- RS-103-029: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-029: Maximum speed is printed without saying whether it is design or service.
+- RS-103-029: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-029 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-030: The article's data box says 34 built, but its text lists 40 and 10; the text is used because it gives running numbers and years. 50 is the sum of the two.
+- RS-103-030: The article itself carries a notice that it has several issues.
+- RS-103-030: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-030: Maximum speed is printed without saying whether it is design or service.
+- RS-103-030: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-030 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-031: Shares its design with the Romanian LE 5100 (RS-103-024); kept as its own class.
+- RS-103-031: Škoda classes 41 to 45, also new for Bulgaria, were left out: only a bare Wikipedia list row could be read for each.
+- RS-103-031: Not the same as RS-071-001, the BDZ steam class also numbered 46.
+- RS-103-031: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-031 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
+- RS-103-031 (pictures): File RO Class 40 (46 109).jpg turned up but was not used: No. 46 109 falls outside the 45 engines of the record and the file name points to a Romanian class 40.
+- RS-103-032: Wikipedia's data box also prints 5.066 MW; the 5000 kW in its text is used.
+- RS-103-032: moved.gr (Greek transport news) showed a security check, so it was skipped.
+- RS-103-032: Wikipedia article read as a stored copy dated 2026-12-21; present-day statements carry that date.
+- RS-103-032: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-103-032 (pictures): Commons only, by joint name searches for several classes; at most two pictures per type, so not every listed view was looked for.
