@@ -1,0 +1,152 @@
+id,field,old value,new value,reason
+RS-085-001,first_built fact exact_quote,"1959, 1963-72",This locomotive was the prototype for the Y7400 class.,page states the 1959 machine was the prototype
+RS-085-001,first_built (fact added),,1959 (prototype); 1963 (production),keeps dates sourced
+RS-085-001,fuel_or_current (fact added),,drive: gearbox and chains to both axles,supports the summary
+RS-085-001,summary,"The Y 7400 is a four-wheeled SNCF diesel shunter built by Decauville, De Dietrich and Moyse, 489 in all. The engine drives both axles through a gearbox and chains, and the maximum speed is 60 km/h.","The Y 7400 is a four-wheeled SNCF diesel shunter built by Decauville, De Dietrich and Moyse, 489 in all, with a maximum speed of 60 km/h and chain drive to both axles. Sources disagree on its power: the gearbox designer CFD gives 156 kW, while Wikipedia gives both 129 kW and 150 kW.",mention disagreement
+RS-085-002,country fact exact_quote,the Clermont-Ferrand depot,Nouvelle-Aquitaine ; Charente-Maritime (17) ; Saujon,stronger quote for the country
+RS-085-002,country fact source_link,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,https://pop.culture.gouv.fr/notice/palissy/PM17002692,stronger quote for the country
+RS-085-002,country fact source_type,maker,government heritage register,stronger quote for the country
+RS-085-002,country fact english_translation,,New Aquitaine region; Charente-Maritime (17); Saujon,stronger quote for the country
+RS-085-002,survivors_today fact value,one kept by the Trains et Traction association at Saujon (register read 2026-12-26),"BB 710008, owned by the Trains et Traction association, at Saujon (register read 2026-12-26)",Wikipedia lists several more survivors; not just one
+RS-085-002,survivors_today,one kept by the Trains et Traction association at Saujon (register read 2026-12-26),"BB 710008 (register number), owned by the Trains et Traction association, at Saujon (register read 2026-12-26)","Wikipedia lists several more; ""one"" could read as the total"
+RS-085-002,summary,"The BB 71000 is a class of 30 SNCF centre-cab diesels designed by CFD and built by Fives-Lille for secondary lines and yard shunting. They had a rated 640 hp and a maximum of 80 km/h, and were withdrawn in 1998-1999.","The BB 71000 is a class of 30 SNCF centre-cab diesels designed by CFD and built by Fives-Lille for secondary lines and yard shunting, withdrawn in 1998-1999. Sources disagree on power (640 hp from CFD, 825 hp from Wikipedia), and two CFD pages differ on length (11.900 m and 11850) and weight (52.50 t and 55 tons).",mention disagreements
+RS-085-003,railroad (fact added),,designed for a branch line in the South East Region of the SNCF,page on service results opened
+RS-085-003,railroad,Chemins de fer Départementaux (CFD),Chemins de fer Départementaux (CFD); designed for a branch line in the South East Region of the SNCF,service-results page
+RS-085-003,power (fact added),,twin-engine,supports two engines
+RS-085-003,power (fact added),,2 x 200 hp,supports two engines
+RS-085-003,what_it_pulled (fact added),,daily trains of 200 tons,new sourced fact
+RS-085-003,what_it_pulled,,daily trains of 200 tons,service-results page
+RS-085-003,top_speed (fact added),,service: very often runs at 70 km/h,new sourced fact
+RS-085-003,top_speed,,service: very often runs at 70 km/h (highest gear corresponds to 55 km/h),service-results page
+RS-085-003,top_speed (fact added),,highest gear corresponds to 55 km/h,new sourced fact
+RS-085-004,kind fact source_link,https://www.cfd.group/documents/series-tractors-type-bb-400,https://www.cfd.group/documents/cfd-rolling-stock,old quote never says diesel
+RS-085-004,kind fact exact_quote,"two 207-horsepower Poyaud engines, each housed under a hood at each end of the chassis",the advent of diesel traction by locotractor,old quote never says diesel
+RS-085-004,maker fact source_link,https://www.cfd.group/documents/series-tractors-type-bb-400,https://www.cfd.group/documents/cfd-rolling-stock,old quote concerned the gearbox only
+RS-085-004,maker fact exact_quote,"a device, developed and patented by the C.F.D., called the Asynchro transmission.",Plan of the C.F.D. locotractor type BB 400.,old quote concerned the gearbox only
+RS-085-004,what_it_pulled (fact added),,goods and market trains (No. 003),supports row
+RS-085-004,what_it_pulled,goods and market trains; heavy timber trains between Lamastre and Tournon,No. 003: goods and market trains; suited to heavy timber trains between Lamastre and Tournon,"page says ""suitable for""; all about No. 003"
+RS-085-004,known_faults,too slow for other work,"No. 003 too slow, so kept to goods and market trains",page speaks of one engine
+RS-085-004,summary,"The BB 400 is a twin-engined CFD bogie diesel, with two 207 hp Poyaud engines under a hood at each end. The first two were sold in 1962, and one worked goods, market and timber trains on the Vivarais network.","The BB 400 is a twin-engined CFD bogie diesel, with two 207 hp Poyaud engines under a hood at each end. The first two were sold in 1962, and No. 003 worked goods and market trains on the Vivarais network because it was too slow for other work.",page only says suitable for timber trains
+RS-085-004,fuel_or_current fact value,diesel (two Poyaud engines),two Poyaud engines,keep the value to what the quote says
+RS-085-004,fuel_or_current (fact added),,diesel,maker's word for its locotractors
+RS-085-005,kind fact source_link,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,old quote was only a linked teaser
+RS-085-005,kind fact exact_quote,Conversion to diesel traction,generalise diesel traction on all its networks,old quote was only a linked teaser
+RS-085-005,last_built,,No. 15: completed 1 April 1951,page gives it
+RS-085-005,last_built (fact added),,No. 15: completed 1 April 1951,new sourced fact
+RS-085-005,retired,sold off in the 1950s; No. 11 went on 20 February 1952,"sold one by one; No. 11 on 20 February 1952, No. 15 on 20 July 1959",each date now has a quote
+RS-085-005,retired fact value,sold off in the 1950s; No. 11 went on 20 February 1952,No. 11 sold on 20 February 1952,match quote
+RS-085-005,retired (fact added),,No. 15 sold 20 July 1959,supports row
+RS-085-005,known_faults,engine failures on No. 11,engine failures on Nos. 11 and 12,both quoted
+RS-085-005,summary,"These were home-made diesel tractors that CFD's depot workshops built from 1940, using steam locomotive frames as far as possible and 150 hp Berliet engines. Six were planned and the sixth was never started.","These were diesel tractors that CFD had its own depot workshops build from 1940, with 150 hp Berliet engines. Six were planned and the sixth was never started.",steam-frame claim had no fact
+RS-085-006,first_built (fact added),,converted from an old steam locomotive,supports summary
+RS-085-006,first_built (fact added),,in regular service 13 May 1940,supports row
+RS-085-007,power (fact added),,"75 hp (first engine, CLM LC 35)",literal quote found
+RS-085-007,known_faults (fact added),,chain transmission,supports row and summary
+RS-085-007,power,150 hp (replacement Willème engine),75 hp (first CLM engine); later 150 hp (Willème),first engine now quoted
+RS-085-008,fuel_or_current (fact added),,diesel-electric,supports row
+RS-085-008,summary,"Brissonneau et Lotz of Nantes built this 240 CH diesel-electric tractor in 1937 to replace steam on the Tramways des Deux-Sèvres. It has two driving cabs, and a survivor is listed at Valmondois station.","Brissonneau et Lotz of Nantes built this 240 CH diesel-electric tractor, which appeared in 1937 and was ordered to replace steam on the Tramways des Deux-Sèvres. A survivor is listed at Valmondois station.",cab count had no fact
+RS-085-009,survivors_today (fact added),,"No. 643 at Villeneuve-la-Garenne, Chanteraines tourist railway",supports row
+RS-085-010,what_it_pulled (fact added),,later also freight,supports goods tag
+RS-085-010,what_it_pulled,heavy express trains on non-electrified main lines,heavy express trains on non-electrified main lines; later also freight,supports goods tag
+RS-085-013,first_built (fact added),,1956 (start of building),page also gives building dates
+RS-085-013,first_built,1957 (delivered),1956 (building began); delivered from 1957,page also gives building dates
+RS-085-013,summary,"The CC 65000 is a class of 20 six-axle SNCF diesels delivered in 1957-58 by Alsthom, CAFL and SACM, with two engines each. They worked mostly between Nantes, Tours, Bordeaux and La Rochelle, and two are preserved.","The CC 65000 is a class of 20 six-axle SNCF diesels built by Alsthom, CAFL and SACM from 1956 and delivered in 1957-58, with two engines each. They worked mostly between Nantes, Tours, Bordeaux and La Rochelle, and two are preserved.",building dates added
+RS-085-014,number_built (fact added),,349 (page total),page prints the total
+RS-085-014,number_built,,"349 (Wikipedia total, including other railways' engines); SNCF engines numbered BB 63001-63250",page prints operator counts adding up to 349
+RS-085-014,number_built (fact added),,SNCF numbers BB 63001-63250,last batch in number table
+RS-085-015,what_it_pulled (fact added),,passenger trains with boiler vans,supports row
+RS-085-017,weight fact,,"first series, adhesive weight: 64 tonnellate (16 t per axle) | massa aderente di 64 tonnellate (16 t/asse)",added from reopened page
+RS-085-017,weight,locomotive: 66.5 t or 67 t,"locomotive: 66.5 t or 67 t (English Wikipedia); first series, adhesive weight: 64 tonnellate (2017 article)",sources disagree; both kept
+RS-085-017,weight fact value,locomotive: 66.5 t or 67 t,locomotive: 66.5 t or 67 t (English Wikipedia),source named
+RS-085-017,summary,"The D.341 was a class of 105 diesel-electric locomotives for the Italian state railways, built from 1957 to 1963. Its Fiat, OM, Reggiane and Breda machines hauled freight and passenger trains until withdrawal between 1985 and 1991.","The D.341 was a class of 105 diesel-electric locomotives for the Italian state railways, built from 1957 to 1963 by Fiat, OM, Reggiane and Breda. They hauled freight and passenger trains and were withdrawn between 1985 and 1991; sources disagree on the weight, giving 64 tonnes on the axles for the first series and 66.5 to 67 tonnes for the class.",weight disagreement stated
+RS-085-018,maker quote,Fabbrica Ansaldo,Ansaldo,label removed; cell text only
+RS-085-018,first_built quote,Anno 1958-62,1958-62,label removed; cell text only
+RS-085-018,last_built quote,Anno 1958-62,1958-62,label removed; cell text only
+RS-085-018,wheel_arrangement quote,Rodiggio UIC B'B',B'B',label removed; cell text only
+RS-085-018,weight quote,Massa in servizio 62.000 kg,62.000 kg,label removed; cell text only
+RS-085-018,power quote,Potenza di taratura 2x515kW,2x515kW,label removed; cell text only
+RS-085-018,top_speed quote,Velocità max. 120 km/h,120 km/h,label removed; cell text only
+RS-085-018,first_built fact,,"early 1960s (the two OM machines, by a trade magazine) | nei primissimi anni '60 del secolo scorso",added from reopened page
+RS-085-018,top_speed fact value,maximum: 120 km/h,"Ansaldo series, maximum: 120 km/h",table is for D.342.4011 only
+RS-085-018,top_speed,maximum: 120 km/h,"Ansaldo series, maximum: 120 km/h",table is for D.342.4011 only
+RS-085-018,first_built,1958 (Ansaldo machines),"1958 (Ansaldo machines); OM machines 1957 or early 1960s, sources disagree",sources disagree; both kept
+RS-085-018,summary,"The D.342 was a class of 20 experimental diesel-hydraulic locomotives for the Italian state railways, in Ansaldo, Breda and OM versions. The Ansaldo machines could reach 120 km/h and the last of them were withdrawn in 1990.","The D.342 was a class of 20 experimental diesel-hydraulic locomotives for the Italian state railways, in Ansaldo, Breda and OM versions. The Ansaldo machines date from 1958 to 1962 and could reach 120 km/h, while sources disagree on whether the two OM machines were built in 1957 or the early 1960s.",date disagreement stated
+RS-085-020,wheel_arrangement fact,,Bo'Bo' (English Wikipedia) | Bo′Bo′,added from reopened page
+RS-085-020,power fact,,"750 kW (English Wikipedia) | 750 kW (1,010 hp)",added from reopened page
+RS-085-020,wheel_arrangement,B'B',B'B' (Fondazione FS catalogue); English Wikipedia lists Bo'Bo',sources disagree; both kept
+RS-085-020,power,"engine: 1 350 CV (993 kW) at 1,500 rpm; hourly: 785 kW","engine: 1 350 CV (993 kW) at 1,500 rpm; hourly: 785 kW (Fondazione FS catalogue) or 750 kW (English Wikipedia)",sources disagree; both kept
+RS-085-020,summary,"The D.345 was a class of 145 diesel locomotives built by Fiat, Breda and SOFER for the Italian state railways between 1970 and 1979. It was 13,240 mm long, could reach 130 km/h and worked freight and passenger trains.","The D.345 was a class of 145 diesel locomotives built by Fiat, Breda and SOFER for the Italian state railways between 1970 and 1979, for freight and also passenger trains. It was 13,240 mm long and could reach 130 km/h; sources disagree on the wheel arrangement (B'B' or Bo'Bo') and on the lower power figure (785 or 750 kW).",disagreement stated
+RS-085-021,kind quote,PADIGLIONE DELLE LOCOMOTIVE DIESEL,Le D.443 sono delle locomotive diesel-elettriche delle Ferrovie dello Stato Italiane.,old quote did not show the fact for this class (the D 443 is described under a different hall)
+RS-085-021,fuel_or_current quote,PADIGLIONE DELLE LOCOMOTIVE DIESEL,Le D.443 sono delle locomotive diesel-elettriche delle Ferrovie dello Stato Italiane.,old quote did not show the fact for this class (the D 443 is described under a different hall)
+RS-085-021,railroad quote,carrello monomotore di progettazione FS,Le D.443 sono delle locomotive diesel-elettriche delle Ferrovie dello Stato Italiane.,clearer quote
+RS-085-021,fuel_or_current fact value,diesel,"diesel, electric transmission",page says diesel-electric
+RS-085-021,fuel_or_current,diesel,"diesel, electric transmission",page says diesel-electric
+RS-085-021,wheel_arrangement fact,,Bo'Bo' (English Wikipedia) | Bo′Bo′,added from reopened page
+RS-085-021,wheel_arrangement fact,,bogies with one motor each (Italian Wikipedia) | carrello monomotore di progettazione FS,added from reopened page
+RS-085-021,wheel_arrangement,,"Bo'Bo' per English Wikipedia; Italian Wikipedia describes single-motor bogies, which does not fit that",sources disagree; both kept
+RS-085-021,what_it_pulled fact,,heavy freight trains | soprattutto alla trazione di treni merci pesanti,added from reopened page
+RS-085-021,what_it_pulled,long passenger trains (among other work),mainly heavy freight trains; also long passenger trains,page puts heavy freight first
+RS-085-021,what_it_pulled fact value,long passenger trains (among other work),long passenger trains,reworded
+RS-085-021,summary,The D.443 was a class of 50 diesel locomotives built by Fiat and Breda for the Italian state railways. The class was built from 1967 to 1970 after a 1966 prototype and had formally left service by 2016.,"The D.443 was a class of 50 diesel-electric locomotives built by Fiat and Breda for the Italian state railways from 1967 to 1970, after a 1966 prototype, mainly for heavy freight. It had formally left service by 2016; sources disagree on its wheel arrangement, one listing Bo'Bo' and another describing single-motor bogies.",disagreement stated
+RS-085-022,kind fact,diesel | le locomotive Diesel D.445,,source is a scale-model product notice; re-sourced
+RS-085-022,railroad fact,"Ferrovie dello Stato (FS), later Trenitalia | locomotive soccorso per i treni ad alta velocità di Trenitalia",,source is a scale-model product notice; re-sourced
+RS-085-022,fuel_or_current fact,diesel-electric | le locomotive Diesel D.445,,source is a scale-model product notice; re-sourced
+RS-085-022,what_it_pulled fact,"nearly every kind of train, from freight to Intercity | praticamente ogni tipo di treno, dai merci agli Intercity",,source is a scale-model product notice; re-sourced
+RS-085-022,railroad,"Ferrovie dello Stato (FS), later Trenitalia",Ferrovie dello Stato (FS),later Trenitalia rested on the model notice
+RS-085-022,what_it_pulled,"nearly every kind of train, from freight to Intercity",freight and passenger trains,re-sourced
+RS-085-022,kind fact,,diesel | locomotive diesel-elettriche più moderne e di potenza più elevata delle Ferrovie dello Stato Italiane,added from reopened page
+RS-085-022,railroad fact,,Ferrovie dello Stato (FS) | locomotive diesel-elettriche più moderne e di potenza più elevata delle Ferrovie dello Stato Italiane,added from reopened page
+RS-085-022,fuel_or_current fact,"diesel, electric transmission | Fiat A2212 SSF",,replaced by clearer quote
+RS-085-022,fuel_or_current fact,,"diesel, electric transmission | locomotive diesel-elettriche più moderne e di potenza più elevata delle Ferrovie dello Stato Italiane",added from reopened page
+RS-085-022,what_it_pulled fact,,freight and passenger trains | adatta sia per il trasporto merci che per il trasporto passeggeri,added from reopened page
+RS-085-022,weight fact,,73 t (English Wikipedia) | 73 t (72 long tons; 80 short tons),added from reopened page
+RS-085-022,weight,units 1036-1150: 76 t,units 1036-1150: 76 t (Italian Wikipedia); 73 t (English Wikipedia),sources disagree; both kept
+RS-085-022,summary,"The D.445 was a class of 150 Fiat diesel locomotives built for the Italian state railways from 1974 to 1988. It was 14,100 mm long, could reach 130 km/h and hauled nearly every kind of train from freight to Intercity.","The D.445 was a class of 150 Fiat diesel-electric locomotives built for the Italian state railways from 1974 to 1988 for freight and passenger trains. It was 14,100 mm long and could reach 130 km/h; sources give its weight as 73 or 76 tonnes.",unsupported wording removed; disagreement stated
+RS-085-024,maker fact,,units 2001-2020: Tecnomasio Italiano-Brown-Boveri version | una versione (serie D.145 2001-2020) da parte del Tecnomasio Italiano-Brown-Boveri,added from reopened page
+RS-085-024,maker,Fiat Ferroviaria Savigliano and its affiliate Elettromeccanica Parizzi,Fiat Ferroviaria Savigliano and its affiliate Elettromeccanica Parizzi; units 2001-2020: Tecnomasio Italiano-Brown-Boveri,second maker added
+RS-085-024,maker quote,da parte della FIAT Ferroviaria Savigliano e della sua consociata,e della sua consociata Elettromeccanica Parizzi,quote now names the affiliate
+RS-085-024,summary,"The D.145 is a four-axle diesel shunting locomotive designed by Fiat Ferroviaria Savigliano for the Italian state railways, with first deliveries in 1982. Its two engines are rated at 515 kW each and it can reach 100 km/h.","The D.145 is a four-axle diesel shunting locomotive for the Italian state railways, designed by Fiat Ferroviaria Savigliano, with a separate version by Tecnomasio Italiano-Brown-Boveri; first deliveries came in 1982. Its two engines are rated at 515 kW each and it can reach 100 km/h.",second maker added
+RS-085-025,power fact,,"design: 2.400 CV (about 1,765 kW) | con una potenza di 2.400 CV (circa 1.765 kW)",added from reopened page
+RS-085-025,top_speed fact,,design: 150 km/h | una velocità massima di 150 km/h,added from reopened page
+RS-085-025,power,rating after 1966 reduction: 736 kW (1 000 CV),design: 2.400 CV; rating after 1966 reduction: 736 kW (1 000 CV),design figure added
+RS-085-025,top_speed,limit from 1966: 130 km/h,design: 150 km/h; limit from 1966: 130 km/h,design figure added
+RS-085-025,fuel_or_current fact value,diesel (two Fiat MB 820 Db engines under Daimler-Benz licence),"diesel, electric transmission (two Fiat MB 820 Db engines under Daimler-Benz licence)",transmission added
+RS-085-025,fuel_or_current,diesel (two Fiat MB 820 Db engines under Daimler-Benz licence),"diesel, electric transmission (two Fiat MB 820 Db engines under Daimler-Benz licence)",transmission added
+RS-085-025,fuel_or_current fact,,electric transmission | locomotiva diesel a trasmissione elettrica D.461.1001,added from reopened page
+RS-085-027,kind quote,Power type: Diesel,Diesel,label removed; cell text only
+RS-085-027,railroad quote,Operators: FS,FS,label removed; cell text only
+RS-085-027,wheel_arrangement quote,AAR: 0-4-0DH,0-4-0DH,label removed; cell text only
+RS-085-028,length quote,Lunghezza: 624,624,label removed; cell text only
+RS-085-028,weight quote,Peso: 17,17,label removed; cell text only
+RS-085-028,fuel_or_current quote,Fiat 203 A diesel engine,"Fiat 203 A diesel engine, fitted to a GCNJ 114 electric generator",quote now shows the electric transmission
+RS-085-028,what_it_pulled quote,shunting passenger coaches in the non-electrified shunting yard,in the non-electrified shunting yard at Cadorna Station,quote now names Cadorna
+RS-085-028,first_built fact value,1967 (hired by FNM),by 1967 (year FNM hired them; building date not found),not a building date
+RS-085-028,first_built,1967 (hired by FNM),by 1967 (year FNM hired them; building date not found),not a building date
+RS-085-029,length quote,"Overall length: 10,440 mm","10,440 mm",label removed; cell text only
+RS-085-029,weight quote,"Service mass: 47,800 kg","47,800 kg",label removed; cell text only
+RS-085-029,power quote,Engine power: 191-198 Kw,191-198 Kw,label removed; cell text only
+RS-085-029,top_speed quote,Maximum speed: 75 Km/h,75 Km/h,label removed; cell text only
+RS-085-029,fuel_or_current quote,Number of diesel engines: N. 2 FIAT,The housings contained the motors and power generators for the 4 TIBB GDTM 0410 electric motors,quote now shows the electric transmission
+RS-085-029,last_built fact,,1975 (build date in the technical data) | 1971-1975,added from reopened page
+RS-085-029,last_built,1974 (bought new),1974 (last purchase) or 1975 (technical data),page disagrees with itself; both kept
+RS-085-029,last_built fact value,1974 (bought new),1974 (last purchase),reworded
+RS-085-029,summary,"The DE 500 was a diesel locomotive on bogies built by Tecnomasio Italiano Brown Boveri at Vado Ligure; Ferrovie Nord Milano bought five new between 1971 and 1974. It weighed 47,800 kg, could reach 75 km/h and hauled goods trains on the Castellanza-Cairate line.","The DE 500 was a diesel locomotive on bogies built by Tecnomasio Italiano Brown Boveri at Vado Ligure; Ferrovie Nord Milano bought five new between 1971 and 1974, though the museum's data table dates building to 1971-1975. It weighed 47,800 kg, could reach 75 km/h and hauled goods trains on the Castellanza-Cairate line.",disagreement stated
+RS-085-030,wheel_arrangement quote,Wheel arrangement: 0-3-0,0-3-0,label removed; cell text only
+RS-085-030,length quote,"Overall length: 9,800 mm","9,800 mm",label removed; cell text only
+RS-085-030,weight quote,"Service mass: 42,720 kg","42,720 kg",label removed; cell text only
+RS-085-030,power quote,Overall power: 520 hp,520 hp,label removed; cell text only
+RS-085-030,pulling_force quote,"Tractive effort: 7,300 Kg at 4Km/h","7,300 Kg at 4Km/h",label removed; cell text only
+RS-085-030,top_speed quote,Maximum speed: 80 Km/h,80 Km/h,label removed; cell text only
+RS-085-030,fuel_or_current quote,Fuel: diesel,diesel,label removed; cell text only
+RS-085-030,last_built fact,,1963 | 1960-1963,added from reopened page
+RS-085-030,last_built,,1963,build date on page
+RS-085-030,retired fact,,remaining units of the first series: 2000 | The remaining units from the first series were in service until 2000,added from reopened page
+RS-085-030,retired,five of the first batch in the early 1990s,five of the first batch in the early 1990s; the rest in service until 2000,page gives both
+RS-085-030,summary,"This was a type of seven three-axle Breda diesel locomotives for the S.N.F.T. railway, with the first six delivered in 1961 and a seventh ordered in 1963. They hauled heavy goods trains to the Valcamonica until a spare-parts shortage retired five in the early 1990s.","This was a type of seven three-axle Breda diesel locomotives for the S.N.F.T. railway, with the first six delivered in 1961 and a seventh ordered in 1963. They hauled heavy goods trains to the Valcamonica; a spare-parts shortage retired five in the early 1990s and the rest ran until 2000.",retirement completed
+RS-085-031,summary,"The BB 150 was a class of 13 diesel-electric locomotives built by Reggiane in 1959 for the Ferrovie del Sud Est in southern Italy. It weighed 52 tonnes, had 825 CV installed, and did both line work and shunting.","The BB 150 was a class of 13 diesel-electric locomotives built by Reggiane in 1959 for the Ferrovie del Sud Est in Italy. It weighed 52 tonnes, had 825 CV installed, and did both line work and shunting.","""southern Italy"" had no fact"
+RS-085-032,fuel_or_current fact value,diesel,diesel engine driving an air compressor; cylinders worked on a mixture of steam and compressed air,"hybrid, not plain diesel"
+RS-085-032,fuel_or_current,diesel,diesel engine driving an air compressor; cylinders worked on a mixture of steam and compressed air,"hybrid, not plain diesel"
+RS-085-032,fuel_or_current quote,"A six-cylinder, two-stroke, diesel engine built by Fiat-San Giorgio",an air compressor to supply compressed air to the existing steam cylinders,quote shows the drive
+RS-085-032,fuel_or_current fact,,steam and compressed air mixture | a mixture of steam and compressed air,added from reopened page
+RS-085-032,fuel_or_current fact,,hybrid diesel-steam | hybrid diesel-steam transmission system,added from reopened page
+RS-085-032,summary,"The Diesel-Zarlatti was a prototype diesel locomotive of 1929, made in Italy from a steam locomotive to patents by Fausto Zarlatti and Umberto Simoni. On tests on the Rome-Lido railway it reached 74 km/h with 101 tonnes.","The Diesel-Zarlatti was a prototype locomotive with a hybrid diesel-steam drive, made in Italy in 1929 from a steam locomotive to patents by Fausto Zarlatti and Umberto Simoni; its diesel engine drove a compressor feeding air to the steam cylinders. On tests on the Rome-Lido railway it reached 74 km/h with 101 tonnes.",hybrid drive stated

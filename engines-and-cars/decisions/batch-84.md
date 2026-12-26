@@ -1,0 +1,120 @@
+
+## Checking (2026-12-25 22:07 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-84-check.csv. No record was removed.
+- 26 records have a usable picture (Commons only; searches covered several types at a time).
+- RS-084-025 has only pictures whose printed copyright name differs from the page credit, so DO NOT USE.
+- Didcot Railway Centre pages are undated stored copies. 020 may be a prewar design. 028 covers one batch of 300.
+- No LNER or private-owner type was added.
+
+## Calls and gaps by record
+
+- RS-084-001: last_built left blank: 1923 is the end of the count for Shildon only, and a modified LNER version followed.
+- RS-084-001: Different type from RS-008-001 (LNER steel hopper, Diagram 100).
+- RS-084-001: searched, none found: interior, drawing
+- RS-084-002: Bluebell Railway pages were refused in the browser in earlier batches but open normally in the fetch tool, which is what was used.
+- RS-084-002: The page's two batches (20 SECR, 20 SR) are not added together, because it is not clear whether the 1918 pattern vehicle is counted.
+- RS-084-002: searched, none found: interior, drawing
+- RS-084-002 (pictures): P01: the page date of 13 May 2009 is marked as the original upload date, so the year taken is left blank.
+- RS-084-003: first_built left blank: the page dates No 55993 but not the first van of the type.
+- RS-084-003: Weight: the page uses 25 Ton only in the type name, so no tare is given.
+- RS-084-003: searched, none found: interior, drawing
+- RS-084-004: Page says 21 completely different bogie vans were built 1933 to 1935 on old electric power car underframes; they are not counted here.
+- RS-084-004: The makers are given for No 56290, not for the whole lot.
+- RS-084-004: 'accomodate' is the page's own spelling.
+- RS-084-004: searched, none found: interior, drawing
+- RS-084-004 (pictures): P02: the file name says S56302 and the caption prints 563296, but the wagon carries ADS56296.
+- RS-084-005: No wheel count is stated on the page, so wheel_arrangement is blank; the 10 ft wheelbase is in the number_built quote.
+- RS-084-005: No 12058 survived as an underframe and was being rebuilt with a new body.
+- RS-084-005: searched, none found: interior, drawing
+- RS-084-006: Two diagrams of one design are kept as one record; the 1429 order differed in reusing LSWR running gear.
+- RS-084-006: The numbers are for two orders only, not the whole type, so first_built and last_built are blank.
+- RS-084-006: Tare weights are for single vans, one with vacuum brake (47588).
+- RS-084-006: searched, none found: interior, drawing
+- RS-084-006 (pictures): Both pictures show the Diagram 1429 van; none of the Diagram 1428 van No. 47588 was found.
+- RS-084-007: Different type from any LMS record in batch 08 (which holds only the LMS brake van).
+- RS-084-007: searched, none found: any view
+- RS-084-007 (pictures): Commons searches by diagram D2103, No. 524178 and LMS plywood or ventilated van found no picture of this type.
+- RS-084-008: The museum does not print the diagram number; its wagon is joined to D1927 because the design, start year (1935) and total match and its number is close to the Bluebell example.
+- RS-084-008: The museum page says vacuum brakes were the main update, while Lot 1014 had hand brakes only (Bluebell page).
+- RS-084-008: searched, none found: interior, drawing
+- RS-084-009: Start year differs: 1933 (Didcot) and 1934 (Science Museum Group); both kept.
+- RS-084-009: Museum page read through the fetch tool as a stored copy whose own date is not known; the check date is the day it was read.
+- RS-084-009: searched, none found: interior, drawing
+- RS-084-010: Bloater was the code for GWR fish vans generally; this record is limited to Diagram S10.
+- RS-084-010: Museum page read through the fetch tool as a stored copy whose own date is not known; the check date is the day it was read.
+- RS-084-010: searched, none found: interior, drawing
+- RS-084-010 (pictures): The page date of 5 January 2025 does not fit the summer leaves and may be an upload date, so the year is left blank.
+- RS-084-011: The page says No 41934 was left behind at Dunkirk in 1941 and used by the German army before returning in 1945; the Dunkirk evacuation was in 1940, so that date was not used.
+- RS-084-011: Museum page read through the fetch tool as a stored copy whose own date is not known; the check date is the day it was read.
+- RS-084-011: searched, none found: interior, drawing
+- RS-084-011 (pictures): The page gives the picture date as 2010; the caption text says 2005. The page date is used.
+- RS-084-012: The 15 ft is probably the length of the well, not the wagon, but the page does not say; it is labelled so.
+- RS-084-012: 'Road vehicles' in what_it_pulled is this helper's reading of 'vehicles on own wheels'.
+- RS-084-012: Museum page read through the fetch tool as a stored copy whose own date is not known; the check date is the day it was read.
+- RS-084-012: searched, none found: interior, drawing
+- RS-084-013: Laden weight of 12 tons is as printed. It implies a load of about 4 1/2 tons, but the page gives no load, so capacity is blank.
+- RS-084-013: Museum page read through the fetch tool as a stored copy whose own date is not known; the check date is the day it was read.
+- RS-084-013: searched, none found: interior, drawing
+- RS-084-013 (pictures): P01: the page gives the picture date as 2010; the caption text says 2005. The page date is used.
+- RS-084-014: The museum page does not give a diagram number for No 99; it and Bluebell No 5706 are treated as one type because both are LSWR 10-ton road vans from Eastleigh in the 1890s, though details such as verandas may differ.
+- RS-084-014: first_built left blank: 1894 is the date of No 99, not stated as the start of the type.
+- RS-084-014: searched, none found: interior, drawing
+- RS-084-015: first_built left blank: 1940 is the date of the museum's wagon, not stated as the first of the type.
+- RS-084-015: railroad shows the later civil owner; the page describes the wagon as made for military traffic.
+- RS-084-015: searched, none found: interior, drawing
+- RS-084-016: Build year differs on the owner's own site: the January 2021 article says 1904, the wagon list says 'Build date 1909'.
+- RS-084-016: The article prints Nos '48998 and 48999' for the pair given removable buffers in 1930, which looks like a slip for 84998 and 84999; not used.
+- RS-084-016: Museum page read through the fetch tool as a stored copy whose own date is not known; the check date is the day it was read.
+- RS-084-016: searched, none found: interior, drawing
+- RS-084-017: The museum's longer text dates the first 50 vans to 1929-1930; its short text gives a span of 1930-1951. Both are kept.
+- RS-084-017: searched, none found: whole side, end, interior, drawing
+- RS-084-017 (pictures): The file name says S3373S; the van carries S3733S.
+- RS-084-017 (pictures): No whole view was found. A wagon has no front, so left or right side has no meaning; it is entered as right side.
+- RS-084-018: The museum's measurement field runs together as 'overall: 19 ft 13ton'; read as 19 ft long and 13 tons load, matching the title.
+- RS-084-018: The museum wagon is vacuum-braked and fitted with a hood support.
+- RS-084-018: searched, none found: interior, drawing
+- RS-084-018 (pictures): Side view entered as right side only because a wagon has no front.
+- RS-084-019: No conversion given for 100T: the page does not say whether long tons or tonnes.
+- RS-084-019: The country quote is the museum page's place of making.
+- RS-084-019: searched, none found: any view
+- RS-084-019 (pictures): Commons searches by number PP85209 and for Phillips Petroleum tank wagons found no picture of this wagon.
+- RS-084-020: first_built left blank: 1953 is the museum wagon's own date and the page does not date the type.
+- RS-084-020: A magazine preview (not used) speaks of prewar ICI limestone hoppers from the same builder, so the type may be older than this 1953 wagon.
+- RS-084-020: searched, none found: any view
+- RS-084-020 (pictures): Commons searches for ICI limestone hoppers and No. 19154 found no picture of this wagon.
+- RS-084-021: first_built left blank: 1951 is the museum wagon's date, not a stated date for the type.
+- RS-084-021: The three overall figures are height, width and length by size; the page does not label them.
+- RS-084-021: searched, none found: interior, drawing
+- RS-084-021 (pictures): B891054 at Highley was not used: it is marked 12T and Large, diagram 1/350 by its title, not the 8-ton wagon.
+- RS-084-022: No build years on the page, so first_built and last_built are blank.
+- RS-084-022: searched, none found: interior, drawing
+- RS-084-023: The page gives 15 lots but no total number built.
+- RS-084-023: searched, none found: interior, drawing
+- RS-084-023 (pictures): A 2026 picture titled Salmon wagons at Scunthorpe was not used: the wagon is painted BDA 950387, a different type code.
+- RS-084-024: The design is described as based on the earlier GWR Tunny.
+- RS-084-024: searched, none found: interior, drawing
+- RS-084-025: 800 counts the conversions from 21-ton hoppers; the earlier Grampus conversions are not counted on the pages.
+- RS-084-025: searched, none found: interior, drawing
+- RS-084-025 (pictures): Both pictures have "Copyright Steve Jones" printed on them, while the CC BY 2.0 page credits the account name Tutenkhamun Sleeping. Nothing read shows they are the same person, so DO NOT USE.
+- RS-084-026: Kept separate from the LNER 20-ton Diagram 100 hopper in batch 08: this is the later BR 21-ton type.
+- RS-084-026: Most wagons were rebodied to a simpler design with fewer ribs, according to the page.
+- RS-084-026: The wheelbase in the page's table is 12ft.
+- RS-084-026: searched, none found: interior, drawing
+- RS-084-027: first_built left blank: 1957 is this van's date, not the type's.
+- RS-084-027: searched, none found: interior, drawing
+- RS-084-028: 300 is one batch; the total number of OBA wagons is not stated.
+- RS-084-028: searched, none found: interior, drawing
+- RS-084-029: Length and tare quotes are single specification cells on the Drax page; Railway Gazette's table gives the same figures (18 880 mm, 30 tonnes).
+- RS-084-029: searched, none found: interior, drawing
+- RS-084-029 (pictures): Crop to the wagon: the locomotives and brand artwork belong to others.
+- RS-084-030: The 61 tonnes payload on VTG's page is for the earlier Ecofret (2012), so it is not used here.
+- RS-084-030: searched, none found: any view
+- RS-084-030 (pictures): Commons searches for Ecofret and Ecofret2 found no picture of this wagon.
+- RS-084-031: The HTA it was made from is a separate record in batch 08.
+- RS-084-031: 'Gross weight' is entered as loaded weight, not payload, though the article words it loosely.
+- RS-084-031: searched, none found: interior, drawing
+- RS-084-031 (pictures): Side views entered as right side only because a wagon has no front.
+- RS-084-032: A later order for more JNA-X wagons is reported in search results but was not opened, so it is not counted.
+- RS-084-032: searched, none found: any view
+- RS-084-032 (pictures): Commons searches for JNA-X and Porterbrook box wagons found no picture of this wagon.

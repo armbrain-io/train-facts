@@ -2624,3 +2624,35 @@ RS-083-029,Bombardier HR-412,"HR412; MLW HR-412; CN MR-20d; CN 2580-2589, later 
 RS-083-030,Bombardier HR-616,HR616; CN 2100-2119; CN MF-32a,83,diesel,Canada,Canadian National,,C-C,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-83.csv
 RS-083-031,LRC locomotive (LRC-2 and LRC-3),LRC; Light Rapid Comfortable; M429LRC (prototype JV-1); M437 (Amtrak 38-39); VIA 6900-6930,83,diesel,Canada,VIA Rail Canada; Amtrak (two on lease 1980-1982),1970s,B-B,,passenger; preserved,2,yes,no,batch-83.csv
 RS-083-032,White Pass & Yukon 101 class (MLW DL-535E),"DL-535E; DL535E; DL-535EW (Bombardier, Nos. 111-114); WP&YR 101-110; Alco DL-535",83,diesel,"Canada (also Alaska, USA)",White Pass & Yukon Route,1960s,C-C,3 ft,narrow-gauge; mountain,2,no,no,batch-83.csv
+RS-084-001,North Eastern Railway 20-ton wooden coal hopper wagon (Diagram P7),NER Diagram P7; NER 20-ton wooden mineral hopper wagon; NER hopper No 4551,84,freight car,Britain,North Eastern Railway; London & North Eastern Railway (modified version after 1923),1900s,,,goods; numerous; preserved,1,no,no,batch-84.csv
+RS-084-002,"South Eastern & Chatham Railway 25-ton ""Dance Hall"" goods brake van",Dance Hall brake van; SR Diagram 1560; SECR 25-ton goods brake van,84,freight car,Britain,South Eastern & Chatham Railway; Southern Railway,1910s,,,goods; preserved,2,no,no,batch-84.csv
+RS-084-003,"Southern Railway 25-ton ""Pillbox"" goods brake van",Pillbox brake van; SR Diagram 1578; SR Diagram 1579,84,freight car,Britain,Southern Railway,,,,goods; preserved,2,no,yes,batch-84.csv
+RS-084-004,"Southern Railway 25-ton ""Queen Mary"" bogie goods brake van",Queen Mary brake van; SR Diagram 1550,84,freight car,Britain,Southern Railway,1930s,bogie,,goods; preserved,2,no,no,batch-84.csv
+RS-084-005,Southern Railway 13-ton 5-plank open wagon (Diagram 1375),SR Diagram 1375; SR 13-ton open goods wagon,84,freight car,Britain,Southern Railway,1930s,,,goods; numerous; preserved,1,no,no,batch-84.csv
+RS-084-006,Southern Railway 12-ton ventilated goods van (Diagrams 1428 and 1429),SR Diagram 1428; SR Diagram 1429; SR ventilated covered goods van,84,freight car,Britain,Southern Railway,,,,goods; numerous; preserved,2,no,yes,batch-84.csv
+RS-084-007,LMS 12-ton plywood ventilated goods van (Diagram D2103),LMS Diagram D2103; LMSR plywood van,84,freight car,Britain,"London, Midland & Scottish Railway",1940s,,,goods; numerous; preserved,0,no,no,batch-84.csv
+RS-084-008,LMS 12-ton 3-plank open goods wagon (Diagram D1927),LMS Diagram D1927; LMS medium goods wagon; LMS 3-plank open wagon,84,freight car,Britain,London Midland & Scottish Railway,1930s,,,goods; numerous; preserved,2,no,no,batch-84.csv
+RS-084-009,GWR 'Mogo' motor car van (Diagram G31),Mogo; GWR Diagram G31; GWR 12-ton motor car van,84,freight car,Britain,Great Western Railway,1930s,,,goods; numerous; preserved,2,no,no,batch-84.csv
+RS-084-010,GWR 'Bloater' fish van (Diagram S10),Bloater; GWR Diagram S10,84,freight car,Britain,Great Western Railway,1920s,,,goods; preserved,1,no,no,batch-84.csv
+RS-084-011,GWR 'Crocodile F' bogie well wagon (Diagram C12),Crocodile F; GWR Diagram C12; boiler truck,84,freight car,Britain,Great Western Railway,1900s,bogie,,goods; preserved,1,no,no,batch-84.csv
+RS-084-012,GWR 'Hydra D' well wagon (Diagram G22),Hydra D; GWR Diagram G22; passenger well truck,84,freight car,Britain,Great Western Railway,1910s,,,goods; preserved,1,no,no,batch-84.csv
+RS-084-013,GWR 'Coral A' glass wagon (Diagram D2),Coral A; Coral; GWR Diagram D2; glass wagon,84,freight car,Britain,Great Western Railway,1890s,,,goods; preserved,2,no,no,batch-84.csv
+RS-084-014,London & South Western Railway 10-ton goods brake van (road van),LSWR road van; SR Diagram 1541; LSWR 10-ton goods brake van,84,freight car,Britain,London & South Western Railway; Southern Railway,,,,goods; numerous; preserved,2,yes,no,batch-84.csv
+RS-084-015,Warflat 50-ton bogie flat wagon,Warflat; BR Diagram 73; tank-carrying wagon,84,freight car,Britain,"War Department; British Railways (Western Region), 60 bought in 1961",,bogie,,goods; preserved,2,no,no,batch-84.csv
+RS-084-016,GWR 'Pollen E' gun-carrying wagon set (Nos 84997-85000),Pollen E; GWR Diagram A6; GWR Diagram A9; gun wagon set; GWR Diagram A10,84,freight car,Britain,Great Western Railway,1900s,,,goods; articulated; preserved; one-off,2,no,no,batch-84.csv
+RS-084-017,SR/BR Special Cattle Van (diagram 3141),SCV; Special Cattle Van; No. S3733S; diagram 3141,84,freight car,Britain,Southern Railway; British Railways,1930s,,,preserved,1,yes,no,batch-84.csv
+RS-084-018,BR 13-ton china clay wagon (diagram 1/051),Clay hood wagon; diagram 1/051; B743141,84,freight car,Britain,British Railways,1950s,,,preserved; numerous,2,yes,no,batch-84.csv
+RS-084-019,Phillips Petroleum 100T petrol tank wagon,PP85209; 100-ton GLW petrol tank wagon,84,freight car,Britain,Phillips Petroleum (private owner fleet),1970s,,,preserved,0,no,no,batch-84.csv
+RS-084-020,"ICI bogie limestone hopper wagon (Charles Roberts, 1953)",ICI hopper No 19154,84,freight car,Britain,ICI (private owner),,bogie,,preserved,0,no,no,batch-84.csv
+RS-084-021,BR 8-ton cattle wagon,B893343; 8T cattle wagon,84,freight car,Britain,British Railways,,,,preserved,1,no,no,batch-84.csv
+RS-084-022,BR insulated fish van (INSUL-FISH),INSUL-FISH; Blue Spot fish van; diagram 800; diagram 801,84,freight car,Britain,British Railways,,,,numerous; preserved,1,no,no,batch-84.csv
+RS-084-023,BR Salmon bogie wagon,diagram 1/640,84,freight car,Britain,British Railways,1940s,bogie,,preserved,2,no,no,batch-84.csv
+RS-084-024,BR Grampus ballast wagon,Grampus ballast wagon; diagram 1/572,84,freight car,Britain,British Railways,1950s,,,preserved,2,no,no,batch-84.csv
+RS-084-025,Rudd engineering wagon,design ZB001A,84,freight car,Britain,British Rail (BR),1980s,,,preserved; numerous,0,no,no,batch-84.csv
+RS-084-026,BR 21-ton steel coal hopper,HTV; 21T hopper; B425356,84,freight car,Britain,British Railways,1940s,,,numerous; preserved,2,no,no,batch-84.csv
+RS-084-027,BR Shark ballast plough brake van (diagram 1/597),Shark ballast plough brake van; DB993860,84,freight car,Britain,British Rail,,,,preserved,2,no,no,batch-84.csv
+RS-084-028,BR OBA open wagon (design OB001C),OBA; design code OB001C; 110772,84,freight car,Britain,British Rail,1970s,,,preserved; numerous,2,no,no,batch-84.csv
+RS-084-029,Drax biomass wagon,,84,freight car,Britain,Drax (private owner),2010s,,,numerous,2,no,no,batch-84.csv
+RS-084-030,VTG Ecofret2 triple container wagon,Ecofret2,84,freight car,Britain,GB Railfreight; part of VTG Rail UK's fleet,2020s,,,,0,no,no,batch-84.csv
+RS-084-031,HRA aggregate hopper wagon,HRA; shortened HTA,84,freight car,Britain,DB Cargo UK,,,,,2,yes,no,batch-84.csv
+RS-084-032,JNA-X box wagon,JNA X; JNA-X,84,freight car,Britain,GB Railfreight (on lease from Porterbrook),2020s,bogie (four axles),,,0,no,no,batch-84.csv
