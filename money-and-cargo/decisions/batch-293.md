@@ -11,7 +11,7 @@
 ## Checks
 - Table 5: every row's cents per ton-mile agrees with its cents per hundredweight and miles.
 - Tables 7 and 9: the 1946 rate plus the printed increase equals the 1950 rate on every row used.
-- Coal: rates divided by miles agree with the printed ton-mile column on the rows used.
+- Coal: rates divided by miles agree with the printed ton-mile column, except the Carbondale whole-train rate: $2.595 over 360 miles is about 0.721 cents, but the table prints 0.638. The Sunnyside ordinary-rate ton-mile figure is too faint to read in full.
 
 ## Skipped
 - search.library.wisc.edu (Minerals Yearbook scans): "Browser not allowed". Not opened in the browser, nor through its file server.
@@ -23,3 +23,6 @@
 ## Gaps
 - Nothing here for 1920 to 1927 or 1951 to 1968, and nothing after 1969.
 - No actually-paid rates between named places were found. Few industrial cargoes: coal only.
+
+## After the check
+- 84 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
