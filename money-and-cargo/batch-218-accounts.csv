@@ -1,0 +1,7 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-218-001,Jamaica,Jamaica Railway Company,1868,,"10,722",,,,,British pounds,,,,"The company's revenue in 1868, the year just before its extension to Old Harbour opened."
+ACCT-218-002,Jamaica,Jamaica Railway Company,1875,,"24,200",,,,,British pounds,,,,"Revenue grew step by step to £24,200 in 1875, which the handbook calls ""the largest amount ever received by the Company""."
+ACCT-218-003,Jamaica,Jamaica Railway,1879-80,,,,,,"5,621",British pounds,,,,"Profit in the first full year under the government. This is after working costs and interest, so it is not a plain working profit."
+ACCT-218-004,Jamaica,Jamaica Railway,1880-81,,,,,,"4,382",British pounds,,,,"Net revenue fell to £4,382. The handbook blames ""the bad state of trade""."
+ACCT-218-005,Jamaica,Jamaica Railway,1879 to 1887,,"255,747 12s 1d",,,"154,112 2s 2d",,GBP (£ s d),,,,"Not one year: the whole stretch from the government purchase in 1879 to September 30, 1887. Revenue includes £4,677 19s 10d of stores sold. Cost is what the page calls maintenance. Interest and sinking fund came on top and left £18,631 2s 9d to be paid from general revenue."
+ACCT-218-006,Ecuador,Ferrocarril de Yaguachi,1874,,358,,,,,pesos,,,,"One month only: freight and fares in the first month after official service began on May 1, 1874, between Yaguachi and Milagro. The figure comes from a history printed in 1933."
