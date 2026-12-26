@@ -19,7 +19,8 @@ All pages were read on December 26, 2026.
 
 - New London Northern: income of $189,425.57 less running cost of $128,717.77 and interest of $5,266.25 is $55,441.55, but the return prints net earnings of $45,441.55. The printed net equals the dividend plus the surplus printed below it. The printed figure is kept and the summary says so.
 - The accounts of the Worcester and Nashua, New Bedford and Taunton, Taunton Branch and South Reading Branch add up as printed.
-- The four pay lines were not checked against the yearly totals beside them, because the number of men in each job is not printed.
+- The number of men in each job is not printed, so most pay lines cannot be checked exactly against the yearly totals beside them. Lexington & West Cambridge, Middleborough & Taunton and South Reading Branch do fit theirs.
+- Norfolk County: the averages add up to $104 a month, or $1,248 a year for one man in each job, but the return prints a yearly total of only $577.81. The printed averages are kept and the summaries say so.
 
 ## Returns opened with no pay figures
 
@@ -34,3 +35,12 @@ All pages were read on December 26, 2026.
 
 - Only 1863 is covered. Conductors, engineers and firemen do not appear in these returns by pay.
 - A few returns between printed pages 107 and 283 were not opened (see leads-273.csv).
+
+## Check
+
+- Every cited page was reopened and every amount compared on December 26, 2026. No amount changed and no record was removed. Changes are in batch-273-check.csv.
+- New Haven and Northampton pay covers only the 30 miles north of Granby (heading on scan n169).
+- Every return used for accounts was added up: income, running cost and net agree as printed, apart from the $10,000 gap at the New London Northern.
+
+## After the check
+- 70 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
