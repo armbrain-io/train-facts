@@ -10,7 +10,6 @@
 - SNCF pay by job: the page says the values were worked out in 2016, while the file name says 2012-2015. The year is set to 2016 and each summary gives both. The spelling "Millieu" is the source's.
 - SNCF pay data is under the Open Database License (ODbL), which asks for attribution and for shared databases built from it to keep the same licence.
 - SNCF on-board fares: the three already in batch 029 were left out.
-- Income per kilometre is an average income, not a price. The kind of rate stays empty because the page does not use the word average, except for loads.
 
 ## Sources skipped
 
@@ -28,8 +27,20 @@
 ## Gaps
 
 - No everyday prices, track charges or shipments between named places. No French accounts or cargo in this batch.
-- The country quote for Deutsche Bahn rows is the group's name, because no page read in the booklet names Germany on its own.
-- Chart figures from the regulator's 2019 report were read from the printed labels.
+- No freight rates, and no game note for Germany in the 2010s, after the removal described below.
 
 ## After research: SNCF pay removed
 - The 15 SNCF pay rows (WAGE-259-001 to 015) and the note resting on them were removed before publishing. The data is under the Open Database License, which would put share-alike conditions on this public dataset. Do not add them back. IDs are not reused.
+
+## Independent check
+- Every figure left in the batch was compared with the page image of its source. No figure was wrong. One quote was wrong (income from passengers in 1999, 5 048 not 5 068).
+- The country quote for Deutsche Bahn rows now comes from printed page 6 of the booklet, which prints passengers "in Deutschland".
+- Removed: the 11 rows from the German rail regulator's 2019 market report (RATE-259-001 to 007, FARE-259-012 to 015) and the game note resting on them. The report prints no reuse notice. The regulator's website notice puts only xls, xlsx and csv data under an attribution licence and asks for prior written consent for further use. The same page also names a Creative Commons licence that allows no changed versions. Do not add these rows back without consent. IDs are not reused.
+- The 2018 rail statistics print on the cover that copying and sharing, also of parts, is allowed if the source is named.
+- The imprint of the Deutsche Bahn booklet (printed page 40) has no reuse terms.
+
+## Later: German rail regulator reports
+- Rows taken from the Bundesnetzagentur market reports were removed (batches 118 and 259). The reports print no reuse notice and the regulator's website notice (https://www.bundesnetzagentur.de/DE/Service/Impressum/start.html, read 2026-12-26) asks for written consent beyond its open data files. Its press releases were kept. The rows are in the git history if that reading is judged too strict.
+
+## After the check
+- 69 records kept; 26 removed for licence reasons (15 SNCF pay, 11 from the regulator report). `tools/build.py` must not be rerun for this batch from the old data file.

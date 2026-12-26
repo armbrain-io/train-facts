@@ -41,3 +41,6 @@
 
 ## After the check
 - 117 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Later: German rail regulator reports
+- Rows taken from the Bundesnetzagentur market reports were removed (batches 118 and 259). The reports print no reuse notice and the regulator's website notice (https://www.bundesnetzagentur.de/DE/Service/Impressum/start.html, read 2026-12-26) asks for written consent beyond its open data files. Its press releases were kept. The rows are in the git history if that reading is judged too strict.
