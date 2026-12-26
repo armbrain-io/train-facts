@@ -7,7 +7,7 @@
 - Receipts 1953: every line adds up. The printed grand total leaves out the two Hanoi lines, so it is not used.
 - The kilometer receipts row is labelled piastres but only fits if read as thousands of piastres. It is not used as a record.
 - Cargo 1953: every line's own column adds up to its printed total. The all-lines totals for food (110,758 printed, 110,704 added), forest products (143,857 printed, 141,434 added) and everything together (1,060,971 printed, 1,063,448 added) do not, so only line figures are used.
-- The slow-goods tons by line in table 155 (Saigon-Ninhhoa 149 thousand, Hanoi-Haiphong 706 thousand, uphill) differ from the cargo table 157 (153,621 and 667,971). The yearbook pages read do not explain it.
+- The slow-goods tons by line in table 155 (Saigon-Ninhhoa 149 thousand, Hanoi-Haiphong 706 thousand, up direction) differ from the cargo table 157 (153,621 and 667,971). The yearbook pages read do not explain it.
 - Only one direction (montée) of the 1953 cargo is recorded; the other is on PDF page 78.
 - Wholesale prices: the yearbook's errata page swaps the units of two lines (iron rounds and cotton yarn), so neither is used. The printed average was checked against the twelve months for each item used.
 - Pay in the yearbook is for town workers in general, not railway staff, so it is in costs as "everyday price".
@@ -15,4 +15,8 @@
 - Sites skipped: none refused. The World Bank file gives a server error when anything is added after ".pdf", so links use only "#page=".
 - The Siam yearbooks on seadelt.net (ID=344) were not opened: where those scans come from was not checked.
 - The build script does not know the word "satang", so it was run through a small wrapper that adds it.
+- Check: the World Bank report's page 2 gives metric weights and a fiscal year of October 1 to September 30; the cargo table's own footnote says bunker oil and cement products are included in other items in 1967. Both are now in the summaries.
 - Gaps: no railway pay, nothing on Cambodia, nothing on Siam before 1967. See the leads file.
+
+## After the check
+- 90 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
