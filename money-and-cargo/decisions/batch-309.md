@@ -9,7 +9,8 @@
 ## Choices
 - Ceylon: the horse, carriage, cattle and motor tables print no date, so the year is empty. The section on fuel for motor vehicles that follows the motor rates on page 313 ends with a gazette date of February 3, 1905; this is not taken as the date of the rates. Liquid fuel is dated 1904 by its own text. rate_kind is empty because the pages do not say published or paid.
 - Ceylon money is printed in two columns, "R. c."; "9 38" is written 9.38. Distances for the horse table come from the goods table of the same book and are linked to that page.
-- "One Car" in the horse table is read as a carriage: the title says "Horses and Carriages", and the motor car rate on the next page is higher per mile.
+- "One Car" in the horse table is a carriage: printed page 303 gives the same rates per mile for "One carriage" and "Two carriages".
+- The goods table heads its distances "Miles" and prints them like 22·54. Across about 80 stations the figures after the dot never pass 79, and single digits stand in the last place (128· 6). They look like chains (80 to a mile). The distances are kept as printed, Nanu-oya is left empty, and the conversions to kilometers were removed. No page read says "chains".
 - The cattle wagon column stands under a heading "Rates per ton". It is headed "Ordinary Wagon", so the unit is one wagon.
 - Liquid fuel: no unit is printed for the 8 and 10 cents, so per_unit is empty.
 - Only some stations were taken. Rates between them follow the same steps by distance.
@@ -29,5 +30,10 @@
 ## Gaps
 No new figures for bees, circuses, corpses, ice, fish, flowers, silkworms or theatre trains. No totals to add up in these tables.
 
-## Not reopened
-- Polish gazette page 1 (title of the order) is cited for country, railway and rate kind with the quote batch 207 already recorded. It was not opened again in this batch.
+## Check
+- Every cited page was reopened, including page 1 of the Polish gazette, which prints the title as quoted.
+- Reuse terms: Statistics Norway uses CC BY 4.0. UK Parliament uses the Open Parliament Licence. No limit was found on the archive.org item page. No terms page was read for the Polish gazette.
+- "East Africa" as the country of the Uganda Railway follows batch 224; the two debate pages do not print that name.
+
+## After the check
+- 84 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
