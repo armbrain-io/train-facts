@@ -1,10 +1,10 @@
 country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
-Morocco,1960s,,,Pay for railway loaders in the table fell from 2.10 dirhams an hour in 1964 and 1965 to 1.20 in 1966 and 1.05 in 1967.,A loader's hour of work set against bread at 0.58 dirhams a kilogram.,WAGE-246-005 WAGE-246-006 WAGE-246-007 WAGE-246-008 COST-246-016 COST-246-017,medium
+Morocco,1960s,,,"Pay for railway loaders in the table fell from 2.10 dirhams an hour in 1964 and 1965 to 1.20 in 1966 and 1.05 in 1967. The 1965 and 1966 figures are marked as Casablanca, the others are not.",A loader's hour of work set against bread at 0.58 dirhams a kilogram.,WAGE-246-005 WAGE-246-006 WAGE-246-007 WAGE-246-008 COST-246-016 COST-246-017,medium
 Morocco,1950s,,,,"A starting shop board for Casablanca in 1950: bread, rice, sugar, tea, charcoal and lamp oil.",COST-246-015 COST-246-018 COST-246-020 COST-246-022 COST-246-024 COST-246-026,medium
 Senegal,1960s,,,Goods traffic went from 301 million net tonne-kilometres in 1965 to 206 in 1966 and 187 in 1967.,A line whose goods traffic can drop by a third in a year while bread stays at 38 francs a kilogram.,SHIP-246-008 SHIP-246-009 SHIP-246-010 COST-246-028 COST-246-029,medium
 Ivory Coast and Upper Volta,1960s,,,,A railway whose goods traffic rises from 325 to 394 million net tonne-kilometres between 1965 and 1969.,SHIP-246-001 SHIP-246-002 SHIP-246-003,medium
 Ivory Coast,1960s,,,,Railway loaders' minimum rate steps up from 50.14 to 54.65 CFA francs an hour between 1967 and 1968.,WAGE-246-001 WAGE-246-002 WAGE-246-003 WAGE-246-004,medium
 Togo,1960s,,,Beef in Lome shops went from 187 CFA francs a kilogram in 1959 to 633 in 1965.,,COST-246-048 COST-246-049,medium
 Togo,1950s,,,,Minimum pay set by region: farm work was 21.65 CFA francs an hour in the towns and 14.10 in the middle and north in 1957.,COST-246-053 COST-246-057,medium
-French West Africa,1920s,,,,"Managers earn a duty supplement by rank: 4,000 francs for the head of a railway, 1,800 for its head of accounts.",WAGE-246-012 WAGE-246-019,medium
+French West Africa,1920s,,,,"Managers earn a duty supplement on top of salary by rank: 4,000 francs for the head of a railway, 1,800 for its head of accounts.",WAGE-246-012 WAGE-246-019,medium
 Guinea,1920s,,,,"A colonial line that covers its spending: 6.1 million francs in, 5.9 million out in 1922.",ACCT-246-007,medium
