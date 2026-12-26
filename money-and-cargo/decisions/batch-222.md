@@ -13,7 +13,7 @@
 ## Choices
 - PDF page numbers are one higher than the printed page in the Yugoslav and Romanian reports, and the same in the Bulgarian one.
 - Romania 1970 is not an accounts row, because batch 066 has it. The two reports differ on length for 1970: 11,006 km at the start of the year there, 11,012 km at the end of the year here.
-- Bulgarian route length is at the start of the year, Romanian at the end. The Yugoslav table does not say.
+- Route length in the 1970s and 1980: Bulgarian at the start of the year, Romanian at the end; the Yugoslav table does not say. In the 1930s: Bulgaria and Yugoslavia at the end of the business year, Romania the yearly average.
 - Pay is for all transport, not railways alone, and each row says so. Farm pay is in costs as an everyday price.
 - Coal, lignite and firewood prices are shop prices for households, so their kind is everyday price, not fuel.
 - Yugoslav bread for 1970 is from another flour type (footnote a); the row says so.
@@ -39,3 +39,6 @@
 
 ## Gaps
 - Nothing before 1933. No Serbian rows. No freight rates, fares, railway-only pay, or money accounts after 1934.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
