@@ -33,3 +33,6 @@
 
 ## After the check
 - 86 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Later
+- Batch 060's Korea rows were later relabelled to the report's own year name (1913), so the overlap of labels noted above no longer exists.

@@ -19,3 +19,6 @@
 
 ## After the check
 - All 100 records kept; the checker changed 12 records, source labels and game notes. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Korea year names (added later)
+- The 23 rows from the 1913 report were relabelled from 1914 to 1913, the name the report gives that year (ended March 31, 1914). Every Korea row in the dataset now uses the report's own year name.

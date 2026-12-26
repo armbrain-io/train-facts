@@ -38,3 +38,6 @@
 
 ## After the check
 - All 100 records kept; 36 changed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Second check (batch 258)
+- All 100 records compared again with the page images. No amount or year changed. Pay outside the railways moved from wages to costs (now COST-027-018 to 028). Details in decisions/batch-258.md.
