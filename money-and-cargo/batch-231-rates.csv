@@ -1,0 +1,3 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-231-001,Belgium,Société Nationale des Chemins de fer belges (SNCB),1938,all goods (marchandises),,,,0.38,francs,other: ton-kilometer,average,Average freight income of the Belgian national railway in 1938: 0.38 francs per ton-kilometer.
+RATE-231-002,Belgium,Société Nationale des Chemins de fer belges (SNCB),,all goods (marchandises),,,,0.94,francs,other: ton-kilometer,average,"Average freight income of the Belgian national railway in the early 1950s: 0.94 francs per ton-kilometer. The French text dates it 1952 and the Dutch text 1951, so the year is left empty. The report calls it 3.4 times the 1938 figure of 0.38, which does not fit those two numbers."
