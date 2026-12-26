@@ -34,3 +34,14 @@ All pages were read on December 26, 2026.
 ## Gaps
 
 - Only 1863 and 1878, and only two states' reports, are covered. No rows for 1861, 1862, 1864 to 1877 or 1879 to 1885 were added.
+
+
+## Check
+
+- All 93 records were compared with the scanned pages on December 26, 2026. No pay figure, job, railroad or year was wrong.
+- Yearly basis confirmed: the figures on page xii under average annual salaries match Table XI, and staff numbers times average pay come close to the printed yearly totals on page 59 for most railroads tested.
+- The Michigan Central parts add up to 3,645 employees and about $1,979,691, but page 59 prints 4,252 and $2,357,126.28. The report pages read do not explain the gap.
+- Page xii names the Galena and Southern Wisconsin as the lowest for station agents, but page 58 prints a lower figure, 100.00, for the Decatur, Mattoon and Southern. The summary now says so.
+
+## After the check
+- 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
