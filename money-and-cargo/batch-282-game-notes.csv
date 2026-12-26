@@ -1,5 +1,5 @@
 country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
-Mexico,1880s,,,,Building a line can pull workers off farms: in 1884 a railroad hand got 50 cents a day and a farm laborer 25 to 31¼ cents.,WAGE-282-015 COST-282-021,medium
+Mexico,1880s,,,,Railroad work can pay more than farm work: in 1884 a railroad hand got 50 cents a day and a farm laborer 25 to 31¼ cents.,WAGE-282-015 COST-282-021,medium
 Mexico,1900s,,,,Track gangs can cost more than farm labor: in 1905 railway laborers got 1.25-1.75 pesos a day and farm laborers .25-1.25.,WAGE-282-002 COST-282-003,medium
 Mexico,1910s,,,,Laborers' pay can rise over a decade: railway laborers went from 1.25-2.00 pesos a day in 1910 to 2.00-2.50 in 1918.,WAGE-282-003 WAGE-282-004,medium
-Mexico,1960s,,,,"The wage bill can grow while the number of men stays flat: the Pacifico paid 223.1 million pesos to 6,669 men in 1967 and 242.4 million to 6,667 men in 1969. Lines can also differ in pay per man: 39,600 pesos on the Pacifico and 25,100 on the Nacionales in 1969.",WAGE-282-017 WAGE-282-018 WAGE-282-034 WAGE-282-036,high
+Mexico,1960s,,,,"The wage bill can grow while the number of men stays flat: the Pacifico paid 223.1 million pesos to 6,669 men in 1967 and 242.4 million to 6,667 men in 1969. Lines can also differ in average payroll cost per man: 39,600 pesos on the Pacifico and 25,100 on the Nacionales in 1969.",WAGE-282-017 WAGE-282-018 COST-282-037 COST-282-039,high
