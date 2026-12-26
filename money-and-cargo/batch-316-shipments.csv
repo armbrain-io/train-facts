@@ -1,0 +1,3 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-316-001,Cuba,Guantanamo and Western Railroad,1915,,sugar,363098,bags,,,,,"The Guantanamo and Western Railroad moved 363,098 bags of sugar in the season of its year ended June 30, 1915. Bad weather had cut the output of most mills."
+SHIP-316-002,Cuba,Guantanamo and Western Railroad,1914,,sugar,396018,bags,,,,,"The Guantanamo and Western Railroad moved 396,018 bags of sugar in the season before the one of its year ended June 30, 1915."
