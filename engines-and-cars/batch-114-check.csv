@@ -1,0 +1,148 @@
+id,field,old value,new value,reason
+RS-114-001,country (quote),received a €4bn ($4.46bn) order from the Passenger Rail Agency of South Africa (PRASA),"Gibela, a joint venture led by Alstom, received a €4bn ($4.46bn) order from the Passenger Rail Agency of South Africa",longer quote supports Gibela in summary
+RS-114-001,summary,"Six-car electric trains ordered from the Alstom-led Gibela venture for South African commuter lines, 600 of them for R51bn in 2013. The first came from Lapa in Brazil in 2015, and the train is designed for 120 km/h on 1,067 mm gauge.","Six-car electric trains ordered from the Alstom-led Gibela venture for South African commuter lines, 600 of them under a R51bn contract signed in 2013. The first came from Lapa in Brazil in 2015 for 1,067 mm gauge track; sources disagree on whether a set holds up to 1,200 passengers or more than 1,300.",mention disagreement
+RS-114-002,country (quote),'well-proven' Electrostar platform has been 'transformed for South Africa',transformed for South Africa,only this part seen literally
+RS-114-002,maker (quote),for assembly at Union Carriage & Wagon’s plant in Nigel,The remaining 81 vehicles will be supplied as kits of parts,supports 81 kits
+RS-114-002,maker (fact added),,"Union Carriage & Wagon, Nigel (assembly of the other 81)",supports row or summary; quote seen on opened page
+RS-114-002,summary,"Bombardier's Electrostar electric train, adapted for South Africa's Gautrain line; 24 four-car trains were supplied. The first was shown at Derby in July 2008, and most cars were sent as kits for assembly at Nigel.","Bombardier's Electrostar electric train, adapted for South Africa's Gautrain line, which has a fleet of 24 four-car trains. The first was shown at Derby in July 2008; the other 81 of the 96 cars were to be sent as kits for assembly at Nigel.",plan stated as plan
+RS-114-003,power,,motor coach: 925 kW,added from cited page
+RS-114-003,power (fact added),,motor coach: 925 kW,supports row or summary; quote seen on opened page
+RS-114-003,summary,"The long-serving South African suburban electric train on 3,000 V DC, built first by Metro-Cammell and then, as Class 5M2A, by Union Carriage & Wagon. A 2001 report blamed longer gaps between overhauls for some of its reliability trouble.","South African suburban electric train on 3 kV DC, built first by Metro-Cammell and then, as Class 5M2A, by Union Carriage & Wagon. A 2001 report linked longer gaps between overhauls to reliability problems.","""long-serving"" and ""blamed"" not sourced"
+RS-114-004,kind (fact added),,railcar and multiple unit,supports row or summary; quote seen on opened page
+RS-114-004,capacity (fact added),,about 590 passengers per train (order report),supports row or summary; quote seen on opened page
+RS-114-004,capacity,589 passengers per train,589 passengers per train (2024 report); about 590 (order report),both sources
+RS-114-005,name (fact added),,Siemens Velaro high-speed train for Egypt,supports row or summary; quote seen on opened page
+RS-114-005,name (fact added),,Siemens Velaro high-speed train for Egypt,supports row or summary; quote seen on opened page
+RS-114-005,summary,"Eight-car Siemens high-speed train, 200 m long, for Egypt's new main-line network; 41 are planned. It comes from the Velaro MS used in Germany and is adapted for heat and sand.","Eight-car Siemens high-speed train, 200 m long, for Egypt; 41 are planned and five had been built and tested by September 2024. It draws on the Velaro MS used in Germany and is designed for Egypt's climate and sand.","""new main-line network"" not in facts"
+RS-114-006,kind (fact added),,railcar and multiple unit,supports row or summary; quote seen on opened page
+RS-114-007,name (fact added),,CRRC Dalian metro train for Lagos,supports row or summary; quote seen on opened page
+RS-114-008,maker (fact added),,"2013 order report: four trains planned in South Korea, the rest assembled in Egypt",supports row or summary; quote seen on opened page
+RS-114-008,maker,"Hyundai Rotem, Changwon (first 11 trains); Semaf (assembly of the last nine)","Hyundai Rotem, Changwon (first 11 trains); Semaf (assembly of the last nine); 2013 order report: four trains planned in South Korea, the rest assembled in Egypt",disagreement shown
+RS-114-008,summary,Twenty nine-car air-conditioned trains ordered from Hyundai Rotem in December 2012 for Cairo's Line 1. Eleven were built in Korea and nine were put together in Egypt by Semaf.,"Twenty nine-car air-conditioned trains ordered from Hyundai Rotem in December 2012 for Cairo's Line 1. The completion report says 11 were built in Korea and nine put together in Egypt by Semaf, while the order report had planned only four from Korea.",mention disagreement
+RS-114-009,top_speed (quote),The 80 km/h trainsets have been designed for local conditions,The 80 km/h trainsets have been designed for local conditions including summer temperatures close to 50º C,supports summary
+RS-114-009,price_new (quote),The contract is worth Won 433bn ($US 377.5m) which Hyundai Rotem says is its largest ever order in Africa.,The contract is worth Won 433bn ($US 377.5m),part confirmed literally
+RS-114-009,price_new (fact added),,"433bn won, contract for 256 cars including eight years' maintenance, 2017",supports row or summary; quote seen on opened page
+RS-114-009,summary,"Eight-car Hyundai Rotem metro train for the extension of Cairo's Line 3, with 32 trains ordered in 2017. It runs at 80 km/h and is designed for summer heat near 50 degrees C.","Eight-car Hyundai Rotem metro train for the extension of Cairo's Line 3, with 32 trains ordered in 2017. It is an 80 km/h train designed for summer heat near 50 degrees C.",wording
+RS-114-010,number_built (quote),The contract covers the delivery of 55 Metropolis trains,The contract covers the delivery of 55 Metropolis trains and an eight-year maintenance agreement.,fuller quote
+RS-114-010,price_new (fact added),,"€876 million, contract for 55 trains with an eight-year maintenance contract, 2021",supports row or summary; quote seen on opened page
+RS-114-011,name,CRRC Sifang electric train for Cairo's new cities line,CRRC Sifang electric train for the Cairo to 10th of Ramadan City line,"""new cities"" is on neither page"
+RS-114-011,name (fact added),,CRRC Sifang electric train for the Cairo to 10th of Ramadan City line,supports row or summary; quote seen on opened page
+RS-114-011,top_speed (fact added),,maximum: 120 km/h,supports row or summary; quote seen on opened page
+RS-114-011,summary,"Six-car electric train by CRRC Qingdao Sifang for the line from Cairo to its new cities; 22 were ordered. It runs at 120 km/h, holds 2,222 passengers and has parts made to resist wind and sand.","Six-car electric train by CRRC Qingdao Sifang for the line from Cairo to 10th of Ramadan City; 22 were ordered. It has a maximum speed of 120 km/h, holds 2,222 passengers and was to have parts made to resist wind and sand.","""new cities"" unsupported"
+RS-114-012,name (fact added),,CAF metro train for Algiers,supports row or summary; quote seen on opened page
+RS-114-012,summary,"Six-car CAF metro trains for Algiers, 14 in the first batch and 12 more ordered in 2017. The second batch belongs to CAF's Inneo family.","Six-car CAF metro trains for Algiers, 14 in the first batch and 12 more ordered in 2017. The second batch is based on CAF's Inneo metro train family.",wording of source
+RS-114-013,price_new,"Dinars 416m, contract for 28 four-car trains","Dinars 416m, contract for 28 four-car trains, October 2018",2016 page is only a preferred-bidder report; 2019 page gives the award
+RS-114-013,price_new (source),https://www.railjournal.com/africa/hyundai-rotem-wins-tunisian-emu-order/,https://www.railjournal.com/africa/first-tunis-rfr-trains-revealed/,award report replaces preferred-bidder report
+RS-114-014,name (fact),ONCF Z2M | https://www.ferrovie.it/portale/articoli/16330/pdf,,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,kind (fact),railcar and multiple unit | https://www.ferrovie.it/portale/articoli/16330/pdf,,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,maker (fact),AnsaldoBreda and Firema | https://www.ferrovie.it/portale/articoli/16330/pdf,,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,first_built (fact),2007 | https://www.ferrovie.it/portale/articoli/16330/pdf,,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,number_built (fact),24 trains in the ONCF fleet | https://www.ferrovie.it/portale/articoli/16330/pdf,,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,top_speed (fact),approved: 180 km/h | https://www.ferrovie.it/portale/articoli/16330/pdf,,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,top_speed (fact),service: 160 km/h | https://www.ferrovie.it/portale/articoli/16330/pdf,,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,capacity (fact),"413 seats (52 first class, 361 second) | https://www.ferrovie.it/portale/articoli/16330/pdf",,"ferrovie.it calls itself a web magazine for real railways and railway modelling; enthusiast site, not allowed"
+RS-114-014,name,ONCF Z2M,AnsaldoBreda double-deck electric train for ONCF,re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,maker,AnsaldoBreda and Firema,AnsaldoBreda,re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,first_built,2007,"2006 (first delivery, 3 August)",re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,number_built,24 trains in the ONCF fleet,24 trains ordered,re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,price_new,,"€200m, order for 24 trains (2006 report)",re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,top_speed,approved: 180 km/h; service: 160 km/h,design: maximum 180 km/h; service: 160 km/h,re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,capacity,"413 seats (52 first class, 361 second)",more than 400 seats (2005 report),re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,summary,"Electric trains for Morocco's ONCF, made in Italy from 2007 by AnsaldoBreda and Firema; there are 24. They are approved for 180 km/h but normally run at up to 160 km/h, with 413 seats.","Double-deck electric trains ordered from AnsaldoBreda of Italy for Morocco's ONCF, 24 of them at a cost of €200m. The first was delivered on 3 August 2006, and the type was designed for service at 160 km/h with a maximum of 180 km/h.",re-sourced to Railway Gazette and Aujourd'hui le Maroc after ferrovie.it removed
+RS-114-014,name (fact added),,AnsaldoBreda double-deck electric train for ONCF,supports row or summary; quote seen on opened page
+RS-114-014,kind (fact added),,railcar and multiple unit,supports row or summary; quote seen on opened page
+RS-114-014,maker (fact added),,AnsaldoBreda,supports row or summary; quote seen on opened page
+RS-114-014,first_built (fact added),,"2006 (first delivery, 3 August)",supports row or summary; quote seen on opened page
+RS-114-014,number_built (fact added),,24 trains ordered,supports row or summary; quote seen on opened page
+RS-114-014,price_new (fact added),,"€200m, order for 24 trains (2006 report)",supports row or summary; quote seen on opened page
+RS-114-014,top_speed (fact added),,service: 160 km/h,supports row or summary; quote seen on opened page
+RS-114-014,top_speed (fact added),,design: maximum 180 km/h,supports row or summary; quote seen on opened page
+RS-114-014,capacity (fact added),,more than 400 seats (2005 report),supports row or summary; quote seen on opened page
+RS-114-014,other_names,TAF Maroc,,name on no allowed page
+RS-114-015,first_built,,1928 (delivered 1929),"page infobox: Build date 1928, Delivered 1929"
+RS-114-015,first_built (fact added),,1928 (delivered 1929),supports row or summary; quote seen on opened page
+RS-114-015,first_built (fact added),,1928 (build date),supports row or summary; quote seen on opened page
+RS-114-015,wheel_arrangement,,0-4-0+4,page infobox
+RS-114-015,wheel_arrangement (fact added),,0-4-0+4,supports row or summary; quote seen on opened page
+RS-114-015,summary,"A single steam railmotor by Clayton for South African Railways, ordered in June 1928 for £4,780. It started regular work on 24 September 1929 and served the Milnerton, Cape Flats and Overberg lines near Cape Town.","A single steam railmotor by Clayton for South African Railways, ordered in June 1928 for £4,780. It started regular work on 24 September 1929 and served the Milnerton, Cape Flats and Overberg lines.","""near Cape Town"" not in a fact"
+RS-114-016,country (quote),for Natal Electrification. See P2360.,Side view of SAR composite motor coach 4M Type V43-CM,caption shows SAR
+RS-114-016,what_it_pulled (quote),"built by Metropolitan-Cammel Carriage and Wagon Company, Birmingham, England for Natal Electrification. See P2360.","Birmingham, England for Natal Electrification. See P2360.",literal ending of caption N90024_01
+RS-114-016,summary,"Electric motor coaches of 1938 for South African Railways, built in Birmingham by Metropolitan-Cammell. An archive caption says they were for the Natal electrification.","Composite motor coaches for South African Railways, built in Birmingham by Metropolitan-Cammell. Archive captions date them to 1938 and link them to the Natal electrification.",caption wording
+RS-114-017,summary,"Alstom built 42 of these trains, 219 cars in all, for Mexico's Tren Maya. The maker gives a maximum operating speed of 160 km/h and 260 passengers for the long-distance version.","Alstom was contracted to build 42 of these trains, 219 cars in all, for Mexico's Tren Maya. The maker gives a maximum operating speed of 160 km/h and 260 passengers for the long-distance version.","sources give an order and a planned end of deliveries, not completion"
+RS-114-017,number_built (fact),,"42 trains (219 cars) ordered, in three versions",fact added from opened page
+RS-114-019,railroad quote,"a consortium of China National Machinery Import & Export Corp, CNR and CNR Changchun",This covers the supply of 30 four-car 3 kV EMUs for suburban operator SuperVia.,old quote did not name the operator
+RS-114-019,top_speed,,maximum: 100 km/h (as ordered in 2009; source does not say design or service),printed in opened 2009 article
+RS-114-019,number_built (fact),,30 four-car units (2009 order),fact added from opened page
+RS-114-019,fuel_or_current quote,"The four-car 3 kV DC units have stainless steel bodies, air-conditioning, CCTV, passenger information systems,","The four-car 3 kV DC units have stainless steel bodies, air-conditioning, CCTV,",cut to the words seen
+RS-114-020,country quote,CPTM awarded Hyundai Rotem a R$788m contract in 2013,BRAZIL: São Paulo suburban operator CPTM has started testing,old quote did not name the country
+RS-114-020,railroad quote,CPTM awarded Hyundai Rotem a R$788m contract in 2013,São Paulo suburban operator CPTM,old quote did not name the city
+RS-114-022,country quote,Metro Valparaíso has begun operations with 10 EMUs,ON NOVEMBER 23 Metro Valparaíso was formally inaugurated by President Ricardo Lagos of Chile.,old quote did not name the country
+RS-114-022,railroad quote,ON NOVEMBER 23 Metro Valparaíso was formally inaugurated.,to upgrade the Puerto – Limache suburban route operated by EFE subsidiary Merval.,old quote did not show the route
+RS-114-022,railroad (fact),,Metro Valparaíso (Puerto – Limache),fact added from opened page
+RS-114-023,name,EFE X'Trapolis Modular,EFE X'Trapolis two-car train,no opened source uses the word Modular for these trains
+RS-114-023,railroad,EFE (Empresa de los Ferrocarriles del Estado),EFE (Empresa de Ferrocarriles del Estado),name as printed in the source
+RS-114-023,summary,"Alstom built these 46-metre electric trains for the Chilean state railway EFE, with 24 reported in 2014. Each weighs 80 tonnes, carries 376 passengers and reaches 120 km/h.","Alstom's two-car X'Trapolis electric trains for the Chilean state railway EFE were counted at 24 in 2014. Each weighs 80 tonnes, is 46 metres long, carries 376 passengers and reaches 120 km/h.",reworded to the sourced count
+RS-114-023,number_built,24 trains (as reported in September 2014),24 two-car trains (as reported in September 2014),maker gives two cars per train
+RS-114-023,name quote,correspondientes al modelo Xtrapolis,supply of 12 Xtrapolis trains,name now rests on the maker
+RS-114-023,kind quote,capacidad para transportar a 376 pasajeros,The train ordered by EFE is composed of two cars,old quote gave only capacity
+RS-114-023,country quote,"fueron descargadas 2 máquinas, de un total de 24",Chile's state-owned railway company,old quote did not name the country
+RS-114-023,railroad quote,"fueron descargadas 2 máquinas, de un total de 24",que la Empresa de Ferrocarriles del Estado (EFE) adquirió,old quote did not name the operator
+RS-114-023,maker quote,la firma francesa ALSTOM,The train ordered by EFE is composed of two cars,literal ALSTOM phrase not seen again; maker press release cited
+RS-114-023,number_built (fact),,24 two-car trains (as reported in September 2014),fact added from opened page
+RS-114-023,top_speed (fact),,maximum: 120 km/h (source does not say design or service),fact added from opened page
+RS-114-023,top_speed quote,alcanza los 120 km/h,El modelo de tren Xtrapolis alcanza los 120 km/h,fuller literal quote
+RS-114-023,weight quote,Su peso es de 80 toneladas,Su peso es de 80 toneladas con dimensiones de 46 metros de longitud,fuller literal quote
+RS-114-024,railroad quote,398 km Santiago – Chillán route,regional operator EFE Central,old quote did not name the operator
+RS-114-024,fuel_or_current,electro-diesel: overhead electric and a diesel engine,electro-diesel; diesel engine with a range of 1 000 km,overhead supply not stated in a literal quote
+RS-114-024,fuel_or_current (fact),,electro-diesel; diesel engine with a range of 1 000 km,fact added from opened page
+RS-114-024,summary,"CRRC Sifang built six four-car electro-diesel trains for the 398 km Santiago to Chillán route in Chile. The 160 km/h trains have 236 seats, and the US$70m contract included maintenance.","CRRC Sifang was building six four-car electro-diesel trains for the 398 km Santiago to Chillán route in Chile when the source was written. The 160 km/h trains were to have 236 seats, and the US$70m contract included maintenance.",source written while the first train was on test
+RS-114-024,price_new quote,US$70m contract signed in December 2020 includes maintenance,US$70m contract signed in December 2020,cut to the words seen
+RS-114-025,number_built quote,"Sixteen of these were four-unit trains intended for short distances, and five were fiye-unit long-distance trains.","Sixteen of these were four-unit trains intended for short distances, and five were fiye-unit long-",as the text layer shows it
+RS-114-025,railroad quote,were to be supplied to the General San :Martin Railways,21 trains out of the total of 26 were to be supplied to the General San :'>Iartin Railways.,"fuller quote, scan errors kept"
+RS-114-025,fuel_or_current,,diesel,scan text states it
+RS-114-025,fuel_or_current (fact),,diesel,fact added from opened page
+RS-114-025,number_built (fact),,five five-unit trains for the General San Martín Railway,fact added from opened page
+RS-114-025,summary,"Ganz built five of these five-unit trains, with a power car at each end, for long journeys on Argentina's General San Martín Railway. Each train had two 600 H.P. engines, 184 saloon seats and a maximum speed of 120 km/h.","Ganz built five of these five-unit trains, with a power car at each end, for long journeys on Argentina's General San Martín Railway. Each diesel train had two 600 H.P. engines, 184 saloon seats and a maximum speed of 120 km/h.",fuel now sourced
+RS-114-026,number_built,709 vehicles in two contracts; 409 of them for the Mitre and Sarmiento lines,709 cars in two contracts: 409 (55 trainsets) for the Sarmiento and Mitre lines and 300 for the Roca line,trade magazine confirms the 709 are cars
+RS-114-026,number_built (fact),,709 cars in two contracts: 409 (55 trainsets) for the Sarmiento and Mitre lines and 300 for the Roca line,fact added from opened page
+RS-114-026,number_built (fact),,709 cars in two contracts: 409 (55 trainsets) for the Sarmiento and Mitre lines and 300 for the Roca line,fact added from opened page
+RS-114-026,price_new,nearly USD 1 billion for all 709; over 3.4 billion yuan ($539.68 million) for the Sarmiento and Mitre contract (2013),"US$506m (Railway Gazette) or over 3.4 billion yuan ($539.68 million) (China Daily) for the 409 Sarmiento and Mitre cars, 2013; US$354m for the 300 Roca cars; nearly USD 1 billion for all 709 (maker)",sources disagree; both kept
+RS-114-026,price_new (fact),,US$506m for 409 vehicles,fact added from opened page
+RS-114-026,price_new (fact),,US$354m for 300 Roca cars,fact added from opened page
+RS-114-026,track_gauge (fact),,1 676 mm (Sarmiento and Mitre),fact added from opened page
+RS-114-026,length (fact),,25 m per car (Roca),fact added from opened page
+RS-114-026,top_speed (fact),,maximum: 120 km/h (Roca trains; source does not say design or service),fact added from opened page
+RS-114-026,fuel_or_current (fact),,830 V DC third rail (Sarmiento and Mitre); 25 kV AC (Roca),fact added from opened page
+RS-114-026,fuel_or_current (fact),,830 V DC third rail (Sarmiento and Mitre); 25 kV AC (Roca),fact added from opened page
+RS-114-026,what_it_pulled (fact),,220 passengers per car (Roca),fact added from opened page
+RS-114-026,summary,"CSR Sifang of Qingdao won two contracts in early 2013 for 709 vehicles for the Sarmiento, Mitre and Roca suburban lines of Buenos Aires. The maker puts the total at nearly USD 1 billion.","CSR Sifang of Qingdao won two contracts in early 2013 for 709 cars for the Sarmiento, Mitre and Roca suburban lines of Buenos Aires. The maker puts the total at nearly USD 1 billion, while sources disagree on the Sarmiento and Mitre share, giving US$506m or $539.68 million.",disagreement stated
+RS-114-026,tags,,broad-gauge,1 676 mm gauge sourced
+RS-114-028,country quote,The Line 7 trains are 102 meters long,Santiago Metro and Alstom present the first train for Chile's future Line 7,old quote did not name the country
+RS-114-028,railroad quote,The Line 7 trains are 102 meters long,Santiago Metro and Alstom present the first train for Chile's future Line 7,old quote did not name the operator
+RS-114-029,country quote,the first of 18 metro trainsets being produced by CAF arrived to Quito,ECUADOR: On September 6 the first of 18 metro trainsets being produced by CAF arrived to Quito.,fuller literal quote names the country
+RS-114-029,length,"109,104 m over the six cars","109.104 m over the six cars (printed 109,104 m)",decimal comma could be misread
+RS-114-029,fuel_or_current,"1,5 kV from the overhead line","1.5 kV from the overhead line (printed 1,5 kV)",decimal comma could be misread
+RS-114-029,what_it_pulled,"1 259 passengers per train, 144 of them seated","1 259 passengers per train, 144 of them seated (Railway Gazette); 144 seated and 1084 standing at 6 per square metre (city document)",sources disagree; both kept
+RS-114-029,what_it_pulled (fact),,"1 259 passengers per train, 144 of them seated (Railway Gazette); 144 seated and 1084 standing at 6 per square metre (city document)",fact added from opened page
+RS-114-029,summary,"CAF supplied 18 six-car trains for Quito's first metro line under a US$183m agreement of 2016. Each train is 109 m long, weighs 169 t empty and holds 1 259 people.","CAF supplied 18 six-car trains for Quito's first metro line under a US$183m agreement of 2016, each 109 m long and 169 t empty. Railway Gazette gives 1 259 passengers per train, while a city document gives 144 seated and 1084 standing.",disagreement stated
+RS-114-030,railroad quote,una ruta de 88 kilómetros y 11 estaciones,la Empresa de los Ferrocarriles del Estado (EFE),old quote did not name the operator
+RS-114-030,railroad (fact),,"EFE, Talca – Constitución branch",fact added from opened page
+RS-114-030,what_it_pulled (fact),,"passengers on the 88 km Talca – Constitución route, in service since 1962",fact added from opened page
+RS-114-030,source_type,trade magazine,infrastructure policy council,site belongs to the Consejo de Políticas de Infraestructura
+RS-114-031,railroad,EFE (Empresa de los Ferrocarriles del Estado),Chilean State Railways (EFE),"Wikipedia (citing a hobby site) replaced by TRID abstract of Hitachi Review, April 1975"
+RS-114-031,maker,Kawasaki and Hitachi,,rested only on Wikipedia citing a hobby site
+RS-114-031,first_built,1973,,rested only on Wikipedia citing a hobby site
+RS-114-031,number_built,6 trains,two four-coach trains (as reported in April 1975),"Wikipedia (citing a hobby site) replaced by TRID abstract of Hitachi Review, April 1975"
+RS-114-031,length,102.8 m per train,,rested only on Wikipedia citing a hobby site
+RS-114-031,top_speed,maximum: 160–180 km/h (source does not say design or service),maximum: 160 km/h (source does not say design or service),"Wikipedia (citing a hobby site) replaced by TRID abstract of Hitachi Review, April 1975"
+RS-114-031,what_it_pulled,,Santiago-Concepción long-distance service,"Wikipedia (citing a hobby site) replaced by TRID abstract of Hitachi Review, April 1975"
+RS-114-031,survivors_today,"four stored at San Eugenio depot, Santiago; AEZ-45 and AEZ-46 scrapped (page copy of September 21, 2026)",,rested only on Wikipedia citing a hobby site
+RS-114-031,summary,"Six AEZ electric trains were built in 1973 for Chile's 1,676 mm gauge railway by Kawasaki and Hitachi. Four remain stored in Santiago and two have been scrapped.","Two four-coach AEZ electric trains for the Santiago-Concepción long-distance service were described in the Hitachi Review of April 1975. They were designed for 1,676 mm gauge and had a maximum speed of 160 km/h.","Wikipedia (citing a hobby site) replaced by TRID abstract of Hitachi Review, April 1975"
+RS-114-031,other_names,AEZ-41 to AEZ-46,AEZ coaches,numbers rested only on Wikipedia
+RS-114-032,name (fact),,Mexico City Metro NM-02 (Line 2 trains ordered in 2002),class name is not in the Railway Gazette article
+RS-114-032,railroad quote,They will operate on Line 2.,Mexico City’s metro operator STC formally confirmed a US$478m contract,old quote did not name the operator
+RS-114-032,railroad (fact),,"Mexico City Metro (STC), Line 2",fact added from opened page
+RS-114-021,record,La Brugeoise Line A cars,,"First built 1911 (Wikipedia: 1911-1919, two more 1944), before this batch's 1920 start; measurements rested on uncited Wikipedia infobox figures."
+RS-114-026,number_built quote,marked the full delivery of 709 EMUs,received two contracts on supply of a total of 709 intercity EMUs,old quote not seen on reopening
+RS-114-031,name,EFE AEZ,Chilean State Railways AEZ,source does not print EFE
+RS-114-031,railroad,Chilean State Railways (EFE),Chilean State Railways,source does not print EFE

@@ -1,0 +1,136 @@
+
+## Checking (2026-12-26 15:13 CST)
+
+- Other helpers reopened the sources and pictures; 264 quotes were then rechecked in a browser. Changes are in batch-113-check.csv. No record was removed.
+- 28 records have a usable picture.
+- Facts that rested on a society shop page were removed; RS-113-011 was rebuilt from other pages and checked again.
+- RS-113-006, 022, 023 and 029 to 032 rest on Wikipedia.
+- RS-113-015 also covers the NIR 111 class.
+- The year of one picture (010) rests only on its file name.
+
+## Calls and gaps by record
+
+- RS-113-001: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-001: The same Wikipedia page gives 88 km/h in its table and 90 km/h in its text; the table figure is used.
+- RS-113-001: Society factsheet confirms only the number, place and first year; dimensions rest on Wikipedia.
+- RS-113-001: Wikipedia also says the power was raised to 960 hp in 1956; no literal quote taken, so not entered.
+- RS-113-001: searched, none found: cab, interior, drawing
+- RS-113-002: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-002: Build years differ: the ITG A39R page says the bodies were made between 1954 and 1956, the IRRS factsheet has the first delivered in July 1954 and Wikipedia says 1954-1956.
+- RS-113-002: The ITG A3R page gives its build year as both 1955 and 1956.
+- RS-113-002: searched, none found: cab, interior, drawing
+- RS-113-002 (pictures): P01: the file name says July 1988 but the page gives 25 August 1986, so the year is left blank.
+- RS-113-003: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-003: Not the same as the General Motors 201 class of 1994, which reused the number series.
+- RS-113-003: searched, none found: cab, interior, drawing
+- RS-113-004: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-004: Weight: ITG prints 75 tons, taken as long tons; Wikipedia prints 76.6 tonnes (75.4 long tons), which agrees.
+- RS-113-004: searched, none found: cab, interior, drawing
+- RS-113-004 (pictures): The page credits only the uploader, gives another website as the source and does not name the photographer, so it is not marked usable.
+- RS-113-005: The page is the owning society's own; wheel arrangement and length are not on it and are left empty.
+- RS-113-005: 18 tons taken as long tons.
+- RS-113-005: searched, none found: side view, front, three-quarter, cab, interior, drawing
+- RS-113-005 (pictures): No picture of G601 to G603 turned up in the Commons diesel listing for Ireland. Pictures of the later G611 type were not used here.
+- RS-113-006: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-006: Wikipedia only: no museum, journal or operator page with data was found.
+- RS-113-006: Whether 224 hp is per engine or for both is unclear: the table prints 2 x 224 hp, the text "two Gardner engines of 224 hp".
+- RS-113-006: searched, none found: side view, front, three-quarter, cab, interior, drawing
+- RS-113-006 (pictures): No picture of F501 to F503 turned up in two Commons searches.
+- RS-113-007: Withdrawal of 134: ITG says 31 March 2008, RPSI says June 2008.
+- RS-113-007: Weight: ITG prints 64 tons, RPSI 64 tonnes; RPSI figure used.
+- RS-113-007: Track gauge not on the pages opened, left empty.
+- RS-113-007: searched, none found: cab, interior, drawing
+- RS-113-008: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-008: The ITG page lists G611 as stored in its table but describes occasional shunting in its text; the text is used.
+- RS-113-008: searched, none found: cab, interior, drawing
+- RS-113-009: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-009: Restricted speed differs: the E421 page says 25 mph, the E432 page prints "30moh"; 25 mph is used, as Wikipedia also gives it.
+- RS-113-009: The E432 page puts the speed limit after the derailment at about 30 mph, the E421 page and Wikipedia at 25 mph.
+- RS-113-009: searched, none found: cab, interior, drawing
+- RS-113-010: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-010: Weight differs: ITG 62 tonnes, Wikipedia 67 tonnes; both kept.
+- RS-113-010: Power: ITG 950 hp, Wikipedia 960 hp; ITG used.
+- RS-113-010: The IRRS factsheet links the 1961-62 General Motors deliveries to the end of regular steam working in April 1963.
+- RS-113-010: searched, none found: cab, interior, drawing
+- RS-113-010 (pictures): P02: the page date is the upload date, so the year is left blank. P01: year read from the code 130701 in the file name (13 July 2001); the date field on the page says 2022-07-15, so the year is likely, not certain.
+- RS-113-011: narrowgaugerailwaymuseum.org.uk not tried (blocked list in the guide).
+- RS-113-011: Facts from The Industrial Railway Record No. 22 (1968) were removed because the article has no named author; most were found again on the Crowle Peatland Railway page. Gauge and train size were also removed because they rested on the same society's site.
+- RS-113-011: searched, none found: side view, front, three-quarter, cab, interior, drawing
+- RS-113-011 (pictures): A Commons picture of Bord na Mona LM308 was found, but nothing on the page shows it is the Hunslet Wagonmaster type, so it was not used.
+- RS-113-012: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-012: The fuel figure in gallons matches US gallons when compared with the printed litres.
+- RS-113-012: searched, none found: cab, interior, drawing
+- RS-113-013: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-013: First arrival: the IRRS factsheet says August 1969, the ITG page says No. 1 entered service on 31 July 1969.
+- RS-113-013: The ITG former-locomotives page carries no date, so its "currently stored" line may be old.
+- RS-113-013: searched, none found: cab, interior, drawing
+- RS-113-014: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-014: Fuel capacity left empty: Wikipedia prints 450 US gal, a doubtful unit for a British-built engine with no second source.
+- RS-113-014: world-of-railways.co.uk and accurascale.com results are about models; not used.
+- RS-113-014: Wikipedia gives the last withdrawal as 1998 in its text and 1999 in its table; the text is used.
+- RS-113-014: searched, none found: cab, interior, drawing
+- RS-113-014 (pictures): The P02 caption names a different builder (BREL) from the record; the maker was not taken from the caption.
+- RS-113-015: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-015: NIR 111 class is kept in this record because two sources call it identical to the 071 class.
+- RS-113-015: Four similar engines went to Yugoslavia; not counted in the Irish totals.
+- RS-113-015: Horsepower: Irish Rail prints 2450 HP, The Railway Magazine 2,475 hp gross.
+- RS-113-015: searched, none found: cab, interior, drawing
+- RS-113-016: Wikipedia pages were read as stored copies retrieved 2026-12-21.
+- RS-113-016: Weight: the accident investigators give 108,717 kg, Wikipedia 109 tonnes; the report is used.
+- RS-113-016: The investigators' report says the original specification was for a 3,000 hp locomotive.
+- RS-113-016: No price found in an allowed source.
+- RS-113-016: Not the same as the CIÉ 201 class of 1957 (RS-113-003).
+- RS-113-016: Irish Rail also mentions freight work; left out for want of a literal quote.
+- RS-113-016: searched, none found: cab, interior, drawing
+- RS-113-017: The data sheet does not print the track gauge, so it is left empty.
+- RS-113-017: Railway Gazette calls the engine MTU 16V 4000R41, the ÖBB sheet MTU 16 V 4000 R1.
+- RS-113-017: Railway Gazette reported a first build of 40 with options; the ÖBB sheet's 100 is the final class total.
+- RS-113-017: searched, none found: cab, interior, drawing
+- RS-113-018: The data sheet does not print the track gauge, so it is left empty.
+- RS-113-018: Engine power differs: ÖBB sheet 745 kW, Railway Gazette 738 kW; both kept.
+- RS-113-018: searched, none found: cab, interior, drawing
+- RS-113-019: The data sheet does not print the track gauge, so it is left empty.
+- RS-113-019: The sheet's count of 58 leaves out 2068 010 and 013, which it says were sold to Hungary as 409 001 and 002; it does not print a delivered total.
+- RS-113-019: searched, none found: cab, interior, drawing
+- RS-113-020: The data sheet does not print the track gauge, so it is left empty.
+- RS-113-020: The survivor count is dated 2020; no newer ÖBB figure was found.
+- RS-113-020: searched, none found: cab, interior, drawing
+- RS-113-021: The page dates only 2050.05 (1958), so the class first and last years and the number built are left empty.
+- RS-113-021: Other survivors were not checked.
+- RS-113-021: searched, none found: cab, interior, drawing
+- RS-113-022: Wikipedia only: no ÖBB data sheet for 2143 was found.
+- RS-113-022: The same page gives build dates 1964-1977 and says the class was introduced in 1965.
+- RS-113-022: Sister class 2043 not recorded: the ÖBB data sheet returned an error and Wikipedia's length range looked unreliable.
+- RS-113-022: searched, none found: cab, interior, drawing
+- RS-113-023: Wikipedia only (stored copy of 9 Apr 2025): no operator or museum page with class data was found.
+- RS-113-023: A 2019 local news article says all still exist, but Wikipedia says 2095.02 and 03 were withdrawn after a 2005 collision; survivors_today left empty.
+- RS-113-023: searched, none found: cab, interior, drawing
+- RS-113-024: DH 1500.7 (1992, a MaK G 1205 BB) is a different type and is not counted.
+- RS-113-024: The undated poster lists all six as in service; not used for survivors_today.
+- RS-113-024: The poster says some were re-engined from 1997 with an MTU 12V396 TC 14; figures are the poster's table.
+- RS-113-024: searched, none found: cab, interior, drawing
+- RS-113-025: The poster prints 'Baurart' (sic).
+- RS-113-025: The undated poster lists all three as in service; not used for survivors_today.
+- RS-113-025: The poster says all three later received Caterpillar engines.
+- RS-113-025: searched, none found: cab, interior, drawing
+- RS-113-026: The 2009 press release expected delivery in 2012/13; the EPFL sheet gives entry into service 2015.
+- RS-113-026: The price covers the locomotives only; snow blowers were a separate purchase.
+- RS-113-026: searched, none found: cab, interior, drawing
+- RS-113-027: Wikipedia's breakdown of the first order (40+14+4) makes 58, not 59. The same page says 14 more were ordered in 2005, that Sersa and BLS took 3 each, and its table shows 'Am 843: 83'; these do not reconcile, so no class total is given.
+- RS-113-027: The manual is an SBB one valid from 1 June 2021.
+- RS-113-027: searched, none found: cab, interior, drawing
+- RS-113-028: The sheet does not print an axle arrangement, so it is empty although the class name implies two driven axles.
+- RS-113-028: searched, none found: cab, interior, drawing
+- RS-113-028 (pictures): A second picture from the same day was opened but left out, because No. 75, a separate engine, fills most of it.
+- RS-113-029: Wikipedia only: the 1961 Schweizerische Bauzeitung article by H. Loosli could be reached only as an index page.
+- RS-113-029: searched, none found: cab, interior, drawing
+- RS-113-030: Wikipedia only (stored copy of 9 Apr 2025); it returned no builder, size, weight, power or speed figures, so they are empty.
+- RS-113-030: Preserved units are described on the page (stored copy of Apr 2025); survivors_today left empty as no current count is given.
+- RS-113-030: searched, none found: cab, interior, drawing
+- RS-113-030 (pictures): The two engines differ in hood doors and grilles; the record lists four prototypes first numbered 1501 to 1504, so 18504 may be one of them (not confirmed).
+- RS-113-031: Wikipedia only.
+- RS-113-031: The page counts 42, matching 41 SBB numbers plus SZU 11.
+- RS-113-031: searched, none found: cab, interior, drawing
+- RS-113-032: Wikipedia only; the maker's old page is linked there only as an archived copy, which was not opened.
+- RS-113-032: The page says 'In service' without a date, so survivors_today is empty.
+- RS-113-032: searched, none found: cab, interior, drawing
