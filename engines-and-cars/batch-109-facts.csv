@@ -1,0 +1,330 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-109-001,kind,freight car,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,Type C64K Open Top Wagon,
+RS-109-001,name,China Railway C64K open wagon,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,Type C64K Open Top Wagon,
+RS-109-001,country,China,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,Chinese 120,The braking system is listed as Chinese type 120.
+RS-109-001,maker,CRRC Qiqihar (product listed by),,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,Type C64K Open Top Wagon,
+RS-109-001,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,1435mm,
+RS-109-001,capacity,61 t load,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,61 t,
+RS-109-001,weight,23 t tare (empty),t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,23 t,
+RS-109-001,weight,axle load 21 t,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,21 t,
+RS-109-001,top_speed,listed speed: 120 km/h,km/h,,https://www.crrcgc.cc/qqheen/2011-06/09/article_76D6EC3D170A466EA67251399E313220.html,maker,120 km/h,
+RS-109-001,designer,CRRC Qiqihar (Qiqihar Railway Rolling Stock) technical centre,,,https://www.crrcgc.cc/qqhe/2011-05/30/article_A879137F6ABB44BF8C1ECD46F1A0A885.html,maker,C64K、P64GK等一批时速120公里铁路货车,a batch of 120 km/h freight wagons including C64K and P64GK
+RS-109-002,kind,freight car,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_09120DF20AEF4EEBAA37E1CD49BA731F.html,maker,Type C70 General-Purpose Open Top Wagon,
+RS-109-002,name,China Railway C70 general-purpose open wagon,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_09120DF20AEF4EEBAA37E1CD49BA731F.html,maker,Type C70 General-Purpose Open Top Wagon,
+RS-109-002,country,China,,,https://www.crrcgc.cc/cj/2013-12/06/article_23666D10D04A4EC7AA4BA9388C628B4F.html,maker,该车是适应在中国准轨铁路运行的通用敞车。,This wagon is a general-purpose open wagon suited to running on Chinese standard-gauge railways.
+RS-109-002,maker,CRRC Qiqihar; CRRC Yangtze (both list the product),,,https://www.crrcgc.cc/qqheen/2011-06/09/article_09120DF20AEF4EEBAA37E1CD49BA731F.html,maker,Type C70 General-Purpose Open Top Wagon,
+RS-109-002,designer,CRRC Qiqihar (Qiqihar Railway Rolling Stock) technical centre,,,https://www.crrcgc.cc/qqhe/2011-05/30/article_A879137F6ABB44BF8C1ECD46F1A0A885.html,maker,研制开发了具有自主知识产权的C70和C70A型敞车、P70型棚车,developed the C70 and C70A open wagons and P70 box wagon with its own intellectual property
+RS-109-002,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qqheen/2011-06/09/article_09120DF20AEF4EEBAA37E1CD49BA731F.html,maker,1435mm,
+RS-109-002,capacity,70 t load,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_09120DF20AEF4EEBAA37E1CD49BA731F.html,maker,70 t,
+RS-109-002,capacity,77 m3 volume,m3,,https://www.crrcgc.cc/cj/2013-12/06/article_23666D10D04A4EC7AA4BA9388C628B4F.html,maker,77,
+RS-109-002,weight,23.6 t tare (empty; Qiqihar page),t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_09120DF20AEF4EEBAA37E1CD49BA731F.html,maker,23.6 t,
+RS-109-002,weight,no more than 23.8 t tare (empty; Yangtze page),t,,https://www.crrcgc.cc/cj/2013-12/06/article_23666D10D04A4EC7AA4BA9388C628B4F.html,maker,≤23.8,
+RS-109-002,weight,axle load 23 t,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_09120DF20AEF4EEBAA37E1CD49BA731F.html,maker,23 t,
+RS-109-002,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/06/article_23666D10D04A4EC7AA4BA9388C628B4F.html,maker,120,
+RS-109-002,what_it_pulled,"coal, ore, building materials, machinery, steel and timber",,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_28C60A8A6D1F4F0BA38F769290231F9B.html,maker,主要用于装运煤炭、矿石、建材、机械设备、钢材及木材等货物的通用铁路车辆,"a general railway vehicle mainly for carrying coal, ore, building materials, machinery, steel, timber and similar goods"
+RS-109-003,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,C70E(H)型通用敞车,C70E(H) general-purpose open wagon
+RS-109-003,name,China Railway C70E general-purpose open wagon,,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,C70E(H)型通用敞车,C70E(H) general-purpose open wagon
+RS-109-003,country,China,,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,车体为全钢焊接结构，主要型钢、板材采用Q450NQR1高强度耐候钢材质，,"The body is all-steel welded, with main sections and plates of Q450NQR1 high-strength weathering steel."
+RS-109-003,maker,CRRC Yangtze (product listed by),,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,C70E(H)型通用敞车,C70E(H) general-purpose open wagon
+RS-109-003,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,1435,
+RS-109-003,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,70,
+RS-109-003,weight,axle load 23 t,t,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,23,
+RS-109-003,length,"13,976 mm (whole wagon)",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,13976,
+RS-109-003,length,"maximum width 3,180 mm",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,3180,
+RS-109-003,length,"maximum height empty 3,243 mm",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,3243,
+RS-109-003,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,120,
+RS-109-003,what_it_pulled,"coal, ore, building materials, machinery, steel and timber",,,https://www.crrcgc.cc/cj/2013-12/07/article_6706F18946584A0988351F91AC2A1DF2.html,maker,主要用于装运煤炭、矿石、建材、机械设备、钢材及木材等。,"Mainly used to carry coal, ore, building materials, machinery, steel, timber and the like."
+RS-109-004,kind,freight car,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,Type C80 Aluminum Coal Open Top Wagon,
+RS-109-004,name,China Railway C80 aluminium coal open wagon,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,Type C80 Aluminum Coal Open Top Wagon,
+RS-109-004,country,China,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,Chinese 120,The braking system is listed as Chinese type 120.
+RS-109-004,maker,CRRC Qiqihar (product listed by),,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,Type C80 Aluminum Coal Open Top Wagon,
+RS-109-004,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,1435mm,
+RS-109-004,capacity,80 t load,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,80 t,
+RS-109-004,weight,20 t tare (empty),t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,20 t,
+RS-109-004,weight,axle load 25 t,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,25 t,
+RS-109-004,top_speed,listed speed: 120 km/h,km/h,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,120 km/h,
+RS-109-004,designer,CRRC Qiqihar (Qiqihar Railway Rolling Stock) technical centre,,,https://www.crrcgc.cc/qqhe/2011-05/30/article_A879137F6ABB44BF8C1ECD46F1A0A885.html,maker,研制开发了大秦铁路用载重80t级C80型铝合金煤车、C80B型不锈钢煤车,developed the 80-tonne-class C80 aluminium coal wagon and C80B stainless steel coal wagon for the Daqin Railway
+RS-109-004,railroad,Daqin Railway,,,https://www.crrcgc.cc/qqhe/2011-05/30/article_A879137F6ABB44BF8C1ECD46F1A0A885.html,maker,研制开发了大秦铁路用载重80t级C80型铝合金煤车、C80B型不锈钢煤车,developed the 80-tonne-class C80 aluminium coal wagon and C80B stainless steel coal wagon for the Daqin Railway
+RS-109-004,what_it_pulled,coal,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_CA27700C270A415B9D09F9E38CEF57E2.html,maker,Type C80 Aluminum Coal Open Top Wagon,
+RS-109-004,survivors_today,"79,909 wagons of the whole C80 series in China, as stated in a journal article (Railway Sciences, DOI 10.1108/RS-10-2023-0032); as shown on 2026-11-07",,,https://emerald.com/insight/content/doi/10.1108/RS-10-2023-0032/full/html,engineering journal,"The total number of C80 series wagons in China is 79,909.",
+RS-109-005,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,C80B(H)型不锈钢运煤敞车,C80B(H) stainless steel coal open wagon
+RS-109-005,name,China Railway C80B stainless steel coal open wagon,,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,C80B(H)型不锈钢运煤敞车,C80B(H) stainless steel coal open wagon
+RS-109-005,country,China,,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,该车是用于大秦线装运煤炭的专用敞车。,This is a dedicated open wagon for carrying coal on the Daqin line.
+RS-109-005,railroad,Daqin line,,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,该车是用于大秦线装运煤炭的专用敞车。,This is a dedicated open wagon for carrying coal on the Daqin line.
+RS-109-005,maker,CRRC Yangtze; CRRC Shandong (both list the product),,,https://www.crrcgc.cc/sd/2016-06/17/article_67AE8A18EA5D4BF2B326B067A09F13D6.html,maker,C80B型不锈钢运煤专用敞车,C80B stainless steel dedicated coal open wagon
+RS-109-005,designer,CRRC Qiqihar (Qiqihar Railway Rolling Stock) technical centre,,,https://www.crrcgc.cc/qqhe/2011-05/30/article_A879137F6ABB44BF8C1ECD46F1A0A885.html,maker,研制开发了大秦铁路用载重80t级C80型铝合金煤车、C80B型不锈钢煤车,developed the 80-tonne-class C80 aluminium coal wagon and C80B stainless steel coal wagon for the Daqin Railway
+RS-109-005,capacity,80 t load,t,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,80,
+RS-109-005,capacity,84.8 m3 volume,m3,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,84.8,
+RS-109-005,weight,no more than 20.5 t tare (empty),t,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,≤20.5,
+RS-109-005,top_speed,service: 100 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,100,
+RS-109-005,top_speed,service: 120 km/h (Shandong page),km/h,,https://www.crrcgc.cc/sd/2016-06/17/article_67AE8A18EA5D4BF2B326B067A09F13D6.html,maker,120km/h,
+RS-109-005,what_it_pulled,coal,,,https://www.crrcgc.cc/cj/2013-12/06/article_716EEF71D8354CF1A2C7914ACF69B6FA.html,maker,该车是用于大秦线装运煤炭的专用敞车。,This is a dedicated open wagon for carrying coal on the Daqin line.
+RS-109-006,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,P70（H）型通用棚车,P70(H) general-purpose box wagon
+RS-109-006,name,China Railway P70 general-purpose box wagon,,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,P70（H）型通用棚车,P70(H) general-purpose box wagon
+RS-109-006,country,China,,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,该车是适应在中国准轨铁路运行的用于装运各种免受日晒和雨雪侵蚀的货物和箱装及袋装货物的通用车辆。,"A general vehicle for Chinese standard-gauge railways, for goods that must be kept from sun, rain and snow, and for boxed and bagged goods."
+RS-109-006,maker,CRRC Yangtze; CRRC Xi'an (both list the product),,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,P70（H）型通用棚车,P70(H) general-purpose box wagon
+RS-109-006,designer,CRRC Qiqihar (Qiqihar Railway Rolling Stock) technical centre,,,https://www.crrcgc.cc/qqhe/2011-05/30/article_A879137F6ABB44BF8C1ECD46F1A0A885.html,maker,研制开发了具有自主知识产权的C70和C70A型敞车、P70型棚车,developed the C70 and C70A open wagons and P70 box wagon with its own intellectual property
+RS-109-006,track_gauge,standard gauge,,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,该车是适应在中国准轨铁路运行的用于装运各种免受日晒和雨雪侵蚀的货物和箱装及袋装货物的通用车辆。,"A general vehicle for Chinese standard-gauge railways, for goods that must be kept from sun, rain and snow, and for boxed and bagged goods."
+RS-109-006,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,70,
+RS-109-006,capacity,145 m3 volume,m3,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,145,
+RS-109-006,weight,no more than 24.6 t tare (empty),t,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,≤24.6,
+RS-109-006,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/06/article_576D452E0044498AADF0A83FA0632D7A.html,maker,120,
+RS-109-006,weight,no more than 23.8 t tare (empty; CRRC group page),t,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_F298C6D36EB2460ABD4083FCD8A4D025.html,maker,≤23.8,
+RS-109-006,weight,axle load 23 t,t,,https://www.crrcgc.cc/xa/2016-07/11/article_E25153A37F9F402C9962F1DCB28DA245.html,maker,23t,
+RS-109-006,what_it_pulled,"packed, bagged and boxed goods that must be kept from sun, rain and snow",,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_F298C6D36EB2460ABD4083FCD8A4D025.html,maker,该车主要用于运输需避免日晒、雨雪侵袭的包装、袋装及各种箱装货物,"mainly used to carry packaged, bagged and boxed goods that must be kept from sun, rain and snow"
+RS-109-007,kind,freight car,,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,160kmh全侧开棚车,160 km/h full side-opening box wagon
+RS-109-007,name,CRRC Qiqihar 160 km/h full side-opening box wagon,,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,160kmh全侧开棚车,160 km/h full side-opening box wagon
+RS-109-007,country,China,,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,160kmh全侧开棚车,160 km/h full side-opening box wagon
+RS-109-007,maker,CRRC Qiqihar (product listed by),,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,160kmh全侧开棚车,160 km/h full side-opening box wagon
+RS-109-007,length,"24,186 mm (whole wagon)",mm,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,24186mm,
+RS-109-007,length,"side door opening 3,200 mm high by 10,750 mm wide",mm,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,3200X10750mm,
+RS-109-007,weight,38 t tare (empty),t,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,38t,
+RS-109-007,capacity,34 t load,t,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,34t,
+RS-109-007,capacity,205 m3 volume,m3,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,205m3,
+RS-109-007,top_speed,160 km/h (in the product name),km/h,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,160kmh全侧开棚车,160 km/h full side-opening box wagon
+RS-109-007,what_it_pulled,high-value online shopping goods,,,https://www.crrcgc.cc/qqhe/2023-05/10/article_F8D0627BF21C4758BC0B3C791E18CA83.html,maker,满足高附加值电商货物运输需求,meets the need to move high-value e-commerce goods
+RS-109-008,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,NX70A型共用平车,NX70A dual-use flat wagon
+RS-109-008,name,China Railway NX70A dual-use flat wagon,,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,NX70A型共用平车,NX70A dual-use flat wagon
+RS-109-008,country,China,,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,NX70A共用平车适应在国内准轨线路上运行，主要用于装运钢材、汽车、农用机械,"The NX70A dual-use flat wagon suits domestic standard-gauge lines and mainly carries steel, motor vehicles, farm machinery"
+RS-109-008,maker,CRRC Yangtze (product listed by),,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,NX70A型共用平车,NX70A dual-use flat wagon
+RS-109-008,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,1435,
+RS-109-008,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,70,
+RS-109-008,weight,axle load 23 t,t,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,23,
+RS-109-008,length,"13,966 mm (whole wagon)",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,13966,
+RS-109-008,length,"maximum width 3,180 mm",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,3180,
+RS-109-008,length,"maximum height empty 1,216 mm",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,1216,
+RS-109-008,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,120,
+RS-109-008,what_it_pulled,"steel, vehicles, farm machinery, large concrete beams, large machinery and military equipment",,,https://www.crrcgc.cc/cj/2013-12/07/article_576644B749774E889EDD0B022EFAB5BC.html,maker,主要用于装运钢材、汽车、农用机械、大型混凝土预制梁、大型机械设备及军用装备等。,"Mainly used to carry steel, motor vehicles, farm machinery, large precast concrete beams, large machinery and military equipment."
+RS-109-009,kind,freight car,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,Type N17G Flat Wagon,
+RS-109-009,name,China Railway N17G flat wagon,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,Type N17G Flat Wagon,
+RS-109-009,country,China,,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,Chinese 120,The braking system is listed as Chinese type 120.
+RS-109-009,maker,CRRC Qiqihar (product listed by),,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,Type N17G Flat Wagon,
+RS-109-009,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,1435mm,
+RS-109-009,capacity,60 t load,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,60 t,
+RS-109-009,weight,20 t tare (empty),t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,20 t,
+RS-109-009,weight,axle load 21 t,t,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,21 t,
+RS-109-009,top_speed,listed speed: 80 km/h,km/h,,https://www.crrcgc.cc/qqheen/2011-06/09/article_B3AE6CD365BE4FB5AA99F47EBE43F883.html,maker,80 km/h,
+RS-109-010,kind,freight car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_DD31202DB51442C7BE62E19F46633CEE.html,maker,X6K Container Special-purpose Flat Car,
+RS-109-010,name,China Railway X6K container flat wagon,,,https://www.crrcgc.cc/cjen/2013-12/22/article_DD31202DB51442C7BE62E19F46633CEE.html,maker,X6K Container Special-purpose Flat Car,
+RS-109-010,country,China,,,https://www.crrcgc.cc/cjen/2013-12/22/article_DD31202DB51442C7BE62E19F46633CEE.html,maker,This flat car specially utilized for container transportation is suitable for operating on China standard gauge railway.,
+RS-109-010,maker,CRRC Yangtze (product listed by),,,https://www.crrcgc.cc/cjen/2013-12/22/article_DD31202DB51442C7BE62E19F46633CEE.html,maker,X6K Container Special-purpose Flat Car,
+RS-109-010,track_gauge,standard gauge,,,https://www.crrcgc.cc/cjen/2013-12/22/article_DD31202DB51442C7BE62E19F46633CEE.html,maker,This flat car specially utilized for container transportation is suitable for operating on China standard gauge railway.,
+RS-109-010,capacity,61 t load,t,,https://www.crrcgc.cc/cj/2013-12/06/article_B1622F07F2364DF588CAF3BCF96238E2.html,maker,61,
+RS-109-010,weight,no more than 18 t tare (empty),t,,https://www.crrcgc.cc/cj/2013-12/06/article_B1622F07F2364DF588CAF3BCF96238E2.html,maker,≤18,
+RS-109-010,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/06/article_B1622F07F2364DF588CAF3BCF96238E2.html,maker,120,
+RS-109-010,what_it_pulled,"containers: one 45 ft or 1AAA, 1AA, 1A or 1AX box, or two 1CC, 1C or 1CX boxes",,,https://www.crrcgc.cc/cjen/2013-12/22/article_DD31202DB51442C7BE62E19F46633CEE.html,maker,This flat car specially utilized for container transportation is suitable for operating on China standard gauge railway.,
+RS-109-011,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,X70型集装箱专用平车,X70 container flat wagon
+RS-109-011,name,China Railway X70 container flat wagon,,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,X70型集装箱专用平车,X70 container flat wagon
+RS-109-011,country,China,,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,X70型集装箱专用平车适应在国内准轨线路上运行，用于装运两个20ft集装箱或一个40ft集装箱。,The X70 container flat wagon suits domestic standard-gauge lines and carries two 20 ft containers or one 40 ft container.
+RS-109-011,maker,CRRC Yangtze (product listed by),,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,X70型集装箱专用平车,X70 container flat wagon
+RS-109-011,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,1435,
+RS-109-011,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,70,
+RS-109-011,weight,axle load 23 t,t,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,23,
+RS-109-011,length,"13,446 mm (whole wagon)",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,13446,
+RS-109-011,length,"maximum width 3,164 mm",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,3164,
+RS-109-011,length,"maximum height empty 1,169 mm",mm,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,1169,
+RS-109-011,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,120,
+RS-109-011,what_it_pulled,two 20 ft containers or one 40 ft container,,,https://www.crrcgc.cc/cj/2013-12/07/article_C89AC0EF3EC54DBC9D5ED19209F5D9AB.html,maker,X70型集装箱专用平车适应在国内准轨线路上运行，用于装运两个20ft集装箱或一个40ft集装箱。,The X70 container flat wagon suits domestic standard-gauge lines and carries two 20 ft containers or one 40 ft container.
+RS-109-012,kind,freight car,,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,X2K型双层集装箱平车,X2K double-stack container flat wagon
+RS-109-012,name,China Railway X2K double-stack container well wagon,,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,X2K型双层集装箱平车,X2K double-stack container flat wagon
+RS-109-012,country,China,,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,该双层集装箱平车是为在我国准轨线路上进行双层集装箱运输而设计的专用平车,This double-stack container flat wagon is a special flat wagon designed for double-stack container transport on standard-gauge lines in our country
+RS-109-012,maker,CRRC (product listed by),,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,X2K型双层集装箱平车,X2K double-stack container flat wagon
+RS-109-012,designer,"CRRC Qiqihar (Qiqihar Railway Rolling Stock) technical centre, with partners",,,https://www.crrcgc.cc/qqhe/2011-05/30/article_A879137F6ABB44BF8C1ECD46F1A0A885.html,maker,合作开发了X2K型双层集装箱平车,jointly developed the X2K double-stack container flat wagon
+RS-109-012,track_gauge,standard gauge,,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,该双层集装箱平车是为在我国准轨线路上进行双层集装箱运输而设计的专用平车,This double-stack container flat wagon is a special flat wagon designed for double-stack container transport on standard-gauge lines in our country
+RS-109-012,length,"19,466 mm (whole wagon)",mm,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,19466mm,
+RS-109-012,length,"width 3,140 mm",mm,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,3140mm,
+RS-109-012,weight,no more than 22 t tare (empty),t,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,≤22t,
+RS-109-012,weight,axle load 25 t,t,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,25t,
+RS-109-012,capacity,78 t load,t,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,78t,
+RS-109-012,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,120km/h,
+RS-109-012,what_it_pulled,"20 and 40 ft containers below; 20, 40, 45, 48 and 53 ft containers on top",,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_358B1643B5BD40BE8E0A9515D67201F6.html,maker,该车底层可以装运20、40英尺集装箱，上层可以装运20、40、45、48、53英尺集装箱。,"The lower level can carry 20 and 40 ft containers and the upper level 20, 40, 45, 48 and 53 ft containers."
+RS-109-013,kind,freight car,,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,KM70型煤炭漏斗车,KM70 coal hopper wagon
+RS-109-013,name,China Railway KM70 coal hopper wagon,,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,KM70型煤炭漏斗车,KM70 coal hopper wagon
+RS-109-013,country,China,,,https://www.crrcgc.cc/cj/2013-12/06/article_A395F3C1D1394D17845CE58129806BB3.html,maker,该车是适应在中国准轨铁路运行的用于装运煤炭、矿石等散装货物的车辆。,"A vehicle for Chinese standard-gauge railways, for carrying coal, ore and other bulk goods."
+RS-109-013,maker,CRRC; CRRC Yangtze (both list the product),,,https://www.crrcgc.cc/cj/2013-12/06/article_A395F3C1D1394D17845CE58129806BB3.html,maker,KM70(H)型煤炭漏斗车,KM70(H) coal hopper wagon
+RS-109-013,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,1435mm,
+RS-109-013,length,"14,400 mm (whole wagon)",mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,14400mm,
+RS-109-013,length,"width 3,200 mm",mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,3200mm,
+RS-109-013,length,"maximum height empty 3,780 mm",mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,3780mm,
+RS-109-013,weight,23.8 t tare (empty),t,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,23.8t,
+RS-109-013,weight,axle load 23 t,t,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,23t,
+RS-109-013,capacity,70 t load,t,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,70t,
+RS-109-013,capacity,75 m3 volume,m3,,https://www.crrcgc.cc/cj/2013-12/06/article_A395F3C1D1394D17845CE58129806BB3.html,maker,75,
+RS-109-013,top_speed,maximum running speed: 120 km/h,km/h,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,120km/h,
+RS-109-013,what_it_pulled,"coal, ore and other loose bulk goods for power stations, ports, coal washing plants and steelworks",,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815330953747.html,maker,主要用于装运煤炭、矿石等散粒货物，满足固定编组、循环使用、定点装卸的电站、港口、选煤、钢铁等企业运用。,"Mainly used to carry coal, ore and other loose goods, for power stations, ports, coal washing plants and steelworks that use fixed trains on circuit working with set loading and unloading points."
+RS-109-014,kind,freight car,,,https://www.crrcgc.cc/cjjt/2020-11/23/article_1259672BF76A42A89F0BEDDDBD54EA4A.html,maker,KM82型铝合金煤炭漏斗车,KM82 aluminium alloy coal hopper wagon
+RS-109-014,name,China Railway KM82 aluminium coal hopper wagon,,,https://www.crrcgc.cc/cjjt/2020-11/23/article_1259672BF76A42A89F0BEDDDBD54EA4A.html,maker,KM82型铝合金煤炭漏斗车,KM82 aluminium alloy coal hopper wagon
+RS-109-014,country,China,,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,This wagon is suitable to operate on domestic standard gauge track and mainly used to transport coal.,
+RS-109-014,designer,CRRC Yangtze,,,https://www.crrcgc.cc/cjjt/2020-11/23/article_1259672BF76A42A89F0BEDDDBD54EA4A.html,maker,该产品是中车长江公司研制的自动化、绿色化、智能化、信息化煤炭漏斗车。,"This product is an automated, green, smart coal hopper wagon developed by CRRC Yangtze."
+RS-109-014,maker,CRRC Yangtze (product listed by),,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,KM82 Coal Hopper Wagon,
+RS-109-014,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,1435,
+RS-109-014,length,"12,220 mm (whole wagon)",mm,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,12220,
+RS-109-014,length,"maximum width 3,368 mm",mm,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,3368,
+RS-109-014,length,"maximum height empty 4,018 mm",mm,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,4018,
+RS-109-014,weight,axle load 25 t,t,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,25,
+RS-109-014,capacity,82 t load,t,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,82,
+RS-109-014,capacity,94 m3 volume,m3,,https://www.crrcgc.cc/cjjt/2020-11/23/article_1259672BF76A42A89F0BEDDDBD54EA4A.html,maker,94,
+RS-109-014,top_speed,service: 100 km/h,km/h,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,100,
+RS-109-014,what_it_pulled,coal,,,https://www.crrcgc.cc/cjen/2016-05/24/article_4AFAE84968CA4C8694A5F6EE2EC5B9FD.html,maker,This wagon is suitable to operate on domestic standard gauge track and mainly used to transport coal.,
+RS-109-015,kind,freight car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_D12D6732B64D4040B67E80F4D99458F6.html,maker,KZ70H (KZ70) Ballast Hopper Car,
+RS-109-015,name,China Railway KZ70 ballast hopper wagon,,,https://www.crrcgc.cc/cjen/2013-12/22/article_D12D6732B64D4040B67E80F4D99458F6.html,maker,KZ70H (KZ70) Ballast Hopper Car,
+RS-109-015,country,China,,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,该车供标准轨距铁路使用，主要用于线路新建、维修时铺设石砟或运送散粒货物,"This wagon is for standard-gauge railways and mainly for laying ballast when lines are built or repaired, or for carrying loose goods"
+RS-109-015,maker,CRRC; CRRC Yangtze (both list the product),,,https://www.crrcgc.cc/cjen/2013-12/22/article_D12D6732B64D4040B67E80F4D99458F6.html,maker,KZ70H (KZ70) Ballast Hopper Car,
+RS-109-015,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,1435mm,
+RS-109-015,length,"12,074 mm (whole wagon)",mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,12074mm,
+RS-109-015,length,"width 3,168 mm",mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,3168mm,
+RS-109-015,length,"maximum height 3,726 mm",mm,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,3726mm,
+RS-109-015,weight,23.8 t tare (empty),t,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,23.8t,
+RS-109-015,weight,axle load 23 t,t,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,23t,
+RS-109-015,capacity,70 t load,t,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,70t,
+RS-109-015,capacity,42 m3 volume,m3,,https://www.crrcgc.cc/cjen/2013-12/22/article_D12D6732B64D4040B67E80F4D99458F6.html,maker,42,
+RS-109-015,top_speed,maximum running speed: 120 km/h,km/h,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,120km/h,
+RS-109-015,what_it_pulled,track ballast and other loose goods,,,https://www.crrcgc.cc/crrcgc/2026-05/08/article_2026050815375985619.html,maker,主要用于线路新建、维修时铺设石砟或运送散粒货物,"mainly used for laying ballast when lines are built or repaired, or for carrying loose goods"
+RS-109-016,kind,freight car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,K16A Ore Hopper Car,
+RS-109-016,name,China Railway K16A ore hopper wagon,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,K16A Ore Hopper Car,
+RS-109-016,country,China,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,This hopper car utilized for ore and limestone transportation is suitable for operating on China standard gauge railway.,
+RS-109-016,maker,CRRC Yangtze (product listed by),,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,K16A Ore Hopper Car,
+RS-109-016,track_gauge,standard gauge,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,This hopper car utilized for ore and limestone transportation is suitable for operating on China standard gauge railway.,
+RS-109-016,capacity,93 t load,t,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,93,
+RS-109-016,capacity,45 m3 volume,m3,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,45,
+RS-109-016,weight,no more than 33 t tare (empty),t,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,≤33,
+RS-109-016,top_speed,service: 80 km/h,km/h,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,80,
+RS-109-016,what_it_pulled,ore and limestone,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CDE4FFAD401B4FC597538FB39AD68C6B.html,maker,This hopper car utilized for ore and limestone transportation is suitable for operating on China standard gauge railway.,
+RS-109-017,name,Imperial Railways of North China 30-ton low-sided open wagon (drawing of 1914),,1914,https://sachsen.museum-digital.de/pdf/object/56056.pdf?lang=de,museum,Fotografie: Maßzeichnung für offenen 30 Tonnen-Güterwagen,Photograph: dimensioned drawing for open 30-ton goods wagon
+RS-109-017,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/56056.pdf?lang=de,museum,Fotografie: Maßzeichnung für offenen 30 Tonnen-Güterwagen,Photograph: dimensioned drawing for open 30-ton goods wagon
+RS-109-017,country,China,,,https://sachsen.museum-digital.de/pdf/object/56056.pdf?lang=en,museum,Imperial Railways of North China (I.R.N.C.),
+RS-109-017,railroad,Imperial Railways of North China,,,https://sachsen.museum-digital.de/pdf/object/56056.pdf?lang=en,museum,Imperial Railways of North China (I.R.N.C.),
+RS-109-017,capacity,30 tons (as named on the museum record),tons,1914,https://sachsen.museum-digital.de/pdf/object/56056.pdf?lang=de,museum,Fotografie: Maßzeichnung für offenen 30 Tonnen-Güterwagen,Photograph: dimensioned drawing for open 30-ton goods wagon
+RS-109-018,name,Imperial Railways of North China 30-ton flat car (drawing of 1914),,1914,https://sachsen.museum-digital.de/pdf/object/56048.pdf?lang=en,museum,I.R.N.C. 30 Tons Flat Car,
+RS-109-018,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/56048.pdf?lang=de,museum,Maßzeichnung eines vierachsigen 30 Tonnen-Flachwagens der,dimensioned drawing of a four-axle 30-ton flat car of the
+RS-109-018,country,China,,,https://sachsen.museum-digital.de/pdf/object/56048.pdf?lang=de,museum,"Imperial Railways of North China (I.R.N.C.), 1914.",
+RS-109-018,railroad,Imperial Railways of North China,,1914,https://sachsen.museum-digital.de/pdf/object/56048.pdf?lang=de,museum,"Imperial Railways of North China (I.R.N.C.), 1914.",
+RS-109-018,wheel_arrangement,four axles,,,https://sachsen.museum-digital.de/pdf/object/56048.pdf?lang=de,museum,Maßzeichnung eines vierachsigen 30 Tonnen-Flachwagens der,dimensioned drawing of a four-axle 30-ton flat car of the
+RS-109-018,capacity,30 tons,tons,1914,https://sachsen.museum-digital.de/pdf/object/56048.pdf?lang=en,museum,I.R.N.C. 30 Tons Flat Car,
+RS-109-019,name,"Chinese Government Railways 20-ton covered goods wagon (ministry drawing 5 A, about 1922)",,about 1922,https://sachsen.museum-digital.de/pdf/object/56121.pdf?lang=en,museum,für gedeckten 20 Tonnen-Güterwagen,for covered 20-ton goods wagon
+RS-109-019,name,"Chinese Government Railways 20-ton covered goods wagon (ministry drawing 5 A, about 1922)",,,https://sachsen.museum-digital.de/pdf/object/56121.pdf?lang=en,museum,Zeichnungsnummer (des chinesischen Verkehrsministeriums): 5 A,Drawing number (of the Chinese transport ministry): 5 A
+RS-109-019,name,"Chinese Government Railways 20-ton covered goods wagon (ministry drawing 5 A, about 1922)",,,https://sachsen.museum-digital.de/pdf/object/56121.pdf?lang=en,museum,vermutlich um 1922,probably about 1922
+RS-109-019,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/56121.pdf?lang=en,museum,für gedeckten 20 Tonnen-Güterwagen,for covered 20-ton goods wagon
+RS-109-019,country,China,,,https://sachsen.museum-digital.de/pdf/object/56121.pdf?lang=en,museum,Maßzeichnung der Chinesischen Staats-Eisenbahnen,Dimensioned drawing of the Chinese State Railways
+RS-109-019,railroad,Chinese Government Railways,,,https://sachsen.museum-digital.de/pdf/object/56121.pdf?lang=en,museum,Maßzeichnung der Chinesischen Staats-Eisenbahnen,Dimensioned drawing of the Chinese State Railways
+RS-109-019,capacity,20 tons (as named on the museum record),tons,about 1922,https://sachsen.museum-digital.de/pdf/object/56121.pdf?lang=en,museum,für gedeckten 20 Tonnen-Güterwagen,for covered 20-ton goods wagon
+RS-109-020,name,"Chinese Government Railways 30-ton covered goods wagon (ministry drawing 4 A, about 1922)",,about 1922,https://sachsen.museum-digital.de/pdf/object/56112.pdf?lang=de,museum,für gedeckten 30 Tonnen-Güterwagen,for covered 30-ton goods wagon
+RS-109-020,name,"Chinese Government Railways 30-ton covered goods wagon (ministry drawing 4 A, about 1922)",,,https://sachsen.museum-digital.de/pdf/object/56112.pdf?lang=de,museum,Zeichnungsnummer (des chinesischen Verkehrsministeriums): 4 A,Drawing number (of the Chinese transport ministry): 4 A
+RS-109-020,name,"Chinese Government Railways 30-ton covered goods wagon (ministry drawing 4 A, about 1922)",,,https://sachsen.museum-digital.de/pdf/object/56112.pdf?lang=de,museum,vermutlich um 1922,probably about 1922
+RS-109-020,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/56112.pdf?lang=de,museum,für gedeckten 30 Tonnen-Güterwagen,for covered 30-ton goods wagon
+RS-109-020,country,China,,,https://sachsen.museum-digital.de/pdf/object/56112.pdf?lang=de,museum,Maßzeichnung der Chinesischen Staats-Eisenbahnen,Dimensioned drawing of the Chinese State Railways
+RS-109-020,railroad,Chinese Government Railways,,,https://sachsen.museum-digital.de/pdf/object/56112.pdf?lang=de,museum,Maßzeichnung der Chinesischen Staats-Eisenbahnen,Dimensioned drawing of the Chinese State Railways
+RS-109-020,capacity,30 tons (as named on the museum record),tons,about 1922,https://sachsen.museum-digital.de/pdf/object/56112.pdf?lang=de,museum,für gedeckten 30 Tonnen-Güterwagen,for covered 30-ton goods wagon
+RS-109-021,name,"Chinese Government Railways 30-ton high-sided open wagon (ministry drawing 10 A, about 1922)",,about 1922,https://sachsen.museum-digital.de/pdf/object/56129.pdf?lang=en,museum,für Räder und Achse von 30 Tonnen-Hochbord-Güterwagen,for wheels and axle of 30-ton high-sided goods wagon
+RS-109-021,name,"Chinese Government Railways 30-ton high-sided open wagon (ministry drawing 10 A, about 1922)",,,https://sachsen.museum-digital.de/pdf/object/56129.pdf?lang=en,museum,Zeichnungsnummer (des chinesischen Verkehrsministeriums): 10 A,Drawing number (of the Chinese transport ministry): 10 A
+RS-109-021,name,"Chinese Government Railways 30-ton high-sided open wagon (ministry drawing 10 A, about 1922)",,,https://sachsen.museum-digital.de/pdf/object/56129.pdf?lang=en,museum,vermutlich um 1922,probably about 1922
+RS-109-021,kind,freight car,,,https://sachsen.museum-digital.de/pdf/object/56129.pdf?lang=en,museum,für Räder und Achse von 30 Tonnen-Hochbord-Güterwagen,for wheels and axle of 30-ton high-sided goods wagon
+RS-109-021,country,China,,,https://sachsen.museum-digital.de/pdf/object/56129.pdf?lang=en,museum,Chinesischen Staats-Eisenbahnen (Chinese Government Railways),Chinese State Railways (Chinese Government Railways)
+RS-109-021,railroad,Chinese Government Railways,,,https://sachsen.museum-digital.de/pdf/object/56129.pdf?lang=en,museum,Chinesischen Staats-Eisenbahnen (Chinese Government Railways),Chinese State Railways (Chinese Government Railways)
+RS-109-021,capacity,30 tons (as named on the museum record),tons,about 1922,https://sachsen.museum-digital.de/pdf/object/56129.pdf?lang=en,museum,für Räder und Achse von 30 Tonnen-Hochbord-Güterwagen,for wheels and axle of 30-ton high-sided goods wagon
+RS-109-022,name,GQ70 light oil tank car,,,https://www.crrcgc.cc/cj/2013-12/07/article_9829390303114E318BCAA3140F7E634F.html,maker,GQ70(H)型轻油罐车,GQ70(H) type light oil tank car
+RS-109-022,kind,freight car,,,https://www.crrcgc.cc/sjzen/2014-01/02/article_15922A6DDC02456EA92A5AC580FB00CA.html,maker,GQ70 Light Oil Tank Wagon,
+RS-109-022,country,China,,,https://www.crrcgc.cc/cj/2013-12/07/article_9829390303114E318BCAA3140F7E634F.html,maker,适应在国内准轨线路上运行,suited to run on domestic standard-gauge lines
+RS-109-022,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/cj/2013-12/07/article_9829390303114E318BCAA3140F7E634F.html,maker,轨距（mm） 1435,gauge (mm) 1435
+RS-109-022,length,12216 mm (car),mm,,https://www.crrcgc.cc/cj/2013-12/07/article_9829390303114E318BCAA3140F7E634F.html,maker,车辆长度(mm) 12216,car length (mm) 12216
+RS-109-022,weight,23.6 t tare,t,,https://www.crrcgc.cc/sjzen/2014-01/02/article_15922A6DDC02456EA92A5AC580FB00CA.html,maker,Tare weight ：23.6t；,
+RS-109-022,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/07/article_9829390303114E318BCAA3140F7E634F.html,maker,商业运营速度(km/h) 120,commercial operating speed (km/h) 120
+RS-109-022,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/07/article_9829390303114E318BCAA3140F7E634F.html,maker,载重(t) 70,load (t) 70
+RS-109-022,capacity,"tank 80.3 m3 total, 78.7 m3 usable",m3,,https://www.crrcgc.cc/sjzen/2014-01/02/article_15922A6DDC02456EA92A5AC580FB00CA.html,maker,Capacity of tank ：80.3m3；,
+RS-109-022,capacity,"tank 80.3 m3 total, 78.7 m3 usable",m3,,https://www.crrcgc.cc/sjzen/2014-01/02/article_15922A6DDC02456EA92A5AC580FB00CA.html,maker,Effective capacity of tank ：78.7m3；,
+RS-109-022,what_it_pulled,"petrol, kerosene, diesel and similar light liquids",,,https://www.crrcgc.cc/cj/2013-12/07/article_9829390303114E318BCAA3140F7E634F.html,maker,主要用于装运汽油、煤油、柴油等轻质化工介质。,"mainly used to carry petrol, kerosene, diesel and other light chemical liquids"
+RS-109-023,name,GN70 viscous oil tank car,,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,GN70(H)型粘油罐车,GN70(H) type viscous oil tank car
+RS-109-023,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,用于装运原油、重柴油、润滑油等一般性粘油类介质的粘油罐车,"viscous oil tank car for carrying crude oil, heavy diesel oil, lubricating oil and similar general viscous oils"
+RS-109-023,country,China,,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,适应在中国准轨铁路运行,suited to run on Chinese standard-gauge railways
+RS-109-023,track_gauge,standard gauge,,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,适应在中国准轨铁路运行,suited to run on Chinese standard-gauge railways
+RS-109-023,weight,23.6 t tare or less,t,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,自重（t） ≤23.6,tare weight (t) ≤23.6
+RS-109-023,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,商业运营速度(km/h) 120,commercial operating speed (km/h) 120
+RS-109-023,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,载重（t） 70,load (t) 70
+RS-109-023,capacity,"tank 78.1 m3 total, 73.7 m3 usable",m3,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,总容积（m3） 78.1,total volume (m3) 78.1
+RS-109-023,capacity,"tank 78.1 m3 total, 73.7 m3 usable",m3,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,有效容积（m3） 73.7,effective volume (m3) 73.7
+RS-109-023,what_it_pulled,"crude oil, heavy diesel oil, lubricating oil and similar thick oils",,,https://www.crrcgc.cc/cj/2013-12/06/article_343DABCC1A224AB3BB658A3AB1E5EA7D.html,maker,用于装运原油、重柴油、润滑油等一般性粘油类介质的粘油罐车,"viscous oil tank car for carrying crude oil, heavy diesel oil, lubricating oil and similar general viscous oils"
+RS-109-024,name,GHA70 alcohol tank car,,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,GHA70型醇类罐车,GHA70 type alcohol tank car
+RS-109-024,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,GHA70型醇类罐车,GHA70 type alcohol tank car
+RS-109-024,country,China,,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,适应在国内准轨线路上运行,suited to run on domestic standard-gauge lines
+RS-109-024,track_gauge,1435 mm,mm,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,轨距（mm） 1435,gauge (mm) 1435
+RS-109-024,length,13446 mm (car),mm,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,车辆长度(mm) 13446,car length (mm) 13446
+RS-109-024,weight,23 t tare,t,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,自重(t) 23,tare weight (t) 23
+RS-109-024,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,商业运营速度(km/h) 120,commercial operating speed (km/h) 120
+RS-109-024,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,载重(t) 70,load (t) 70
+RS-109-024,what_it_pulled,"methanol, ethanol and similar alcohols",,,https://www.crrcgc.cc/cj/2013-12/07/article_9086B674DB1F4B2B94D53C9BAD003861.html,maker,主要用于装运甲醇、乙醇等醇类介质。,"mainly used to carry methanol, ethanol and other alcohols"
+RS-109-025,name,GF70 alumina powder tank car,,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,GF70型氧化铝粉罐车,GF70 type alumina powder tank car
+RS-109-025,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,用于装运氧化铝粉或其它相类似粉状物料的罐车,tank car for carrying alumina powder or other similar powdered materials
+RS-109-025,country,China,,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,中国标准轨距铁路,Chinese standard-gauge railways
+RS-109-025,track_gauge,standard gauge,,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,中国标准轨距铁路,Chinese standard-gauge railways
+RS-109-025,weight,23.6 t tare,t,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,自重（t） 23.6,tare weight (t) 23.6
+RS-109-025,top_speed,service (highest): 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,最高运营速度(km/h) 120,highest operating speed (km/h) 120
+RS-109-025,capacity,70 t load,t,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,载重（t） 70,load (t) 70
+RS-109-025,capacity,tank 76 m3,m3,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,容积（m3） 76,volume (m3) 76
+RS-109-025,what_it_pulled,alumina powder and similar powders,,,https://www.crrcgc.cc/cj/2013-12/06/article_2C065E3686C74044A76C976934393550.html,maker,用于装运氧化铝粉或其它相类似粉状物料的罐车,tank car for carrying alumina powder or other similar powdered materials
+RS-109-026,name,U70 bulk cement tank car,,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,U70型散装水泥罐车,U70 type bulk cement tank car
+RS-109-026,kind,freight car,,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,用于装运散装水泥或其它相类似粉状物料的罐车,tank car for carrying bulk cement or other similar powdered materials
+RS-109-026,country,China,,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,适应在中国标准轨距铁路上运行,suited to run on Chinese standard-gauge railways
+RS-109-026,track_gauge,standard gauge,,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,适应在中国标准轨距铁路上运行,suited to run on Chinese standard-gauge railways
+RS-109-026,weight,24.8 t tare,t,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,自重（t） 24.8,tare weight (t) 24.8
+RS-109-026,top_speed,service (highest): 120 km/h,km/h,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,最高运营速度(km/h) 120,highest operating speed (km/h) 120
+RS-109-026,capacity,69 t load,t,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,载重（t） 69,load (t) 69
+RS-109-026,capacity,tank 58.3 m3,m3,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,容积（m3） 58.3,volume (m3) 58.3
+RS-109-026,what_it_pulled,bulk cement and similar powders,,,https://www.crrcgc.cc/cj/2013-12/06/article_4ECC783384634784987E0450523DCA83.html,maker,用于装运散装水泥或其它相类似粉状物料的罐车,tank car for carrying bulk cement or other similar powdered materials
+RS-109-027,name,"CRRC Yangtze mechanical refrigerator car, 23 t axle load",,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,23t轴重机械冷藏车,23 t axle load mechanical refrigerator car
+RS-109-027,kind,freight car,,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,23t轴重机械冷藏车,23 t axle load mechanical refrigerator car
+RS-109-027,country,China,,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,该车供中国标准轨距线路上运行,this car is for running on Chinese standard-gauge lines
+RS-109-027,track_gauge,standard gauge,,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,该车供中国标准轨距线路上运行,this car is for running on Chinese standard-gauge lines
+RS-109-027,weight,34 t tare,t,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,自重（t） 34,tare weight (t) 34
+RS-109-027,top_speed,120 km/h (page does not say design or service),km/h,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,速度（km/h） 120,speed (km/h) 120
+RS-109-027,capacity,57 t load,t,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,载重（t） 57,load (t) 57
+RS-109-027,capacity,loading space 140 m3,m3,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,装货容积（m3） 140,loading volume (m3) 140
+RS-109-027,what_it_pulled,fresh and perishable goods; also precools fruit and vegetables,,,https://www.crrcgc.cc/cjjt/2020-11/03/article_7FE5E437A51D40FE98D35E2E04AFA9B8.html,maker,鲜活易腐货物的运输，以及水果、蔬菜的预冷,"transport of fresh and perishable goods, and precooling of fruit and vegetables"
+RS-109-028,name,KZ70 ballast hopper car,,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,KZ70型石碴漏斗车,KZ70 type ballast hopper car
+RS-109-028,kind,freight car,,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,KZ70型石碴漏斗车,KZ70 type ballast hopper car
+RS-109-028,country,China,,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,中国北车集团太原机车车辆厂,"China CNR group, Taiyuan Locomotive and Rolling Stock Works"
+RS-109-028,maker,"Taiyuan Locomotive & Rolling Stock Works, China CNR group",,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,中国北车集团太原机车车辆厂,"China CNR group, Taiyuan Locomotive and Rolling Stock Works"
+RS-109-028,track_gauge,standard gauge,,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,符合GB146.1-83《标准轨距铁路机车车辆限界》,"conforms to GB146.1-83, clearance gauge for standard-gauge railway rolling stock"
+RS-109-028,length,12074 mm (car),mm,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,车辆长度（mm） 12074,car length (mm) 12074
+RS-109-028,weight,23.8 t tare or less,t,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,自重（t） ≤23.8,tare weight (t) ≤23.8
+RS-109-028,top_speed,service: 120 km/h,km/h,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,商业运营速度（km/h） 120,commercial operating speed (km/h) 120
+RS-109-028,capacity,70 t load,t,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,载重（t） 70,load (t) 70
+RS-109-028,capacity,42 m3,m3,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,容积（m 3） 42,volume (m3) 42
+RS-109-028,what_it_pulled,track ballast for new and existing lines,,,https://www.crrcgc.cc/crrcgc/2015-06/05/article_71DEC617FE234C98BB093BE91859C3AC.html,maker,新型石碴漏斗车系供铁路新、旧线路铺设石碴之用,the new ballast hopper car is for laying ballast on new and old railway lines
+RS-109-029,name,D35 schnabel car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,D35 Schnabel Car,
+RS-109-029,kind,freight car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,D35 Schnabel Car,
+RS-109-029,country,China,,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,suitable for operating on China standard gauge railway,
+RS-109-029,track_gauge,standard gauge,,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,suitable for operating on China standard gauge railway,
+RS-109-029,wheel_arrangement,24 axles,,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,Number of axle 24,
+RS-109-029,weight,188 t tare or less,t,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,Tare weight（t） ≤188,
+RS-109-029,top_speed,"service (highest): 80 km/h empty, 40 km/h loaded",km/h,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,Max. operating speed (km/h) Empty car 80,
+RS-109-029,top_speed,"service (highest): 80 km/h empty, 40 km/h loaded",km/h,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,Loaded car 40,
+RS-109-029,capacity,300 t load,t,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,Loading capacity（t） 300,
+RS-109-029,what_it_pulled,"large transformers, generators and other very heavy loads",,,https://www.crrcgc.cc/cjen/2013-12/22/article_43B7955C78DC4BE0890235A283912EF3.html,maker,"very heavy goods transportation such as large-size transformer, generator, etc.",
+RS-109-030,name,DK36 360 t well-hole car,,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,DK36型360t落下孔车,DK36 type 360 t well-hole car
+RS-109-030,kind,freight car,,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,该车是适应在中国准轨铁路运行的用于装运大型变压器等阔大货物的特种车辆。,"this car is a special vehicle suited to run on Chinese standard-gauge railways, for carrying large transformers and other oversize goods"
+RS-109-030,country,China,,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,该车是适应在中国准轨铁路运行的用于装运大型变压器等阔大货物的特种车辆。,"this car is a special vehicle suited to run on Chinese standard-gauge railways, for carrying large transformers and other oversize goods"
+RS-109-030,track_gauge,standard gauge,,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,该车是适应在中国准轨铁路运行的用于装运大型变压器等阔大货物的特种车辆。,"this car is a special vehicle suited to run on Chinese standard-gauge railways, for carrying large transformers and other oversize goods"
+RS-109-030,wheel_arrangement,24 axles,,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,轴数 24,number of axles 24
+RS-109-030,weight,200 t tare,t,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,自重(t) 200,tare weight (t) 200
+RS-109-030,top_speed,"service (highest): 100 km/h empty, 60 km/h loaded",km/h,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,最高运行速度(km/h) 空车: 100 重车: 60,"highest running speed (km/h) empty: 100, loaded: 60"
+RS-109-030,capacity,360 t load,t,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,载重(t) 360,load (t) 360
+RS-109-030,what_it_pulled,large transformers and other oversize loads,,,http://www.crrcgc.cc/cj/2013-12/06/article_209A3F8FC28948BE80E602EE2E5592E4.html,maker,该车是适应在中国准轨铁路运行的用于装运大型变压器等阔大货物的特种车辆。,"this car is a special vehicle suited to run on Chinese standard-gauge railways, for carrying large transformers and other oversize goods"
+RS-109-031,name,D32A 320 t depressed-centre flat car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,D32A 320t Depressed Center Flat Car,
+RS-109-031,kind,freight car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,D32A 320t Depressed Center Flat Car,
+RS-109-031,country,China,,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,China standard gauge railway,
+RS-109-031,track_gauge,standard gauge,,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,China standard gauge railway,
+RS-109-031,wheel_arrangement,24 axles,,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,Number of axle 24,
+RS-109-031,weight,240 t tare,t,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,Tare weight（t） 240,
+RS-109-031,top_speed,"service (highest): 120 km/h empty, 50 km/h loaded",km/h,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,Empty car 120,
+RS-109-031,top_speed,"service (highest): 120 km/h empty, 50 km/h loaded",km/h,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,Loaded car 50,
+RS-109-031,capacity,320 t load,t,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,Loading capacity（t） 320,
+RS-109-031,what_it_pulled,very heavy and oversize goods,,,https://www.crrcgc.cc/cjen/2013-12/22/article_A73BE84D4DE64DE4A3C52B9B14105A52.html,maker,grossly oversized and very heavy goods,
+RS-109-032,name,D28 280 t depressed-centre flat car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,D28 280t Depressed Center Flat Car,
+RS-109-032,kind,freight car,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,D28 280t Depressed Center Flat Car,
+RS-109-032,country,China,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,China standard gauge railway,
+RS-109-032,track_gauge,standard gauge,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,China standard gauge railway,
+RS-109-032,wheel_arrangement,16 axles,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,Number of axle 16,
+RS-109-032,weight,120 t tare,t,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,Tare weight（t） 120,
+RS-109-032,top_speed,service (highest): 120 km/h,km/h,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,Max. operating peed (km/h) 120,
+RS-109-032,capacity,280 t load,t,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,Loading capacity（t） 280,
+RS-109-032,what_it_pulled,very heavy and oversize goods,,,https://www.crrcgc.cc/cjen/2013-12/22/article_CEA2A06050E241B6A97607690747026D.html,maker,grossly oversized and very heavy goods,

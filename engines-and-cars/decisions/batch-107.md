@@ -1,0 +1,122 @@
+
+## Checking (2026-12-26 12:23 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-107-check.csv. No record was removed.
+- 31 records have a usable picture. Class 17 has none.
+- Spanish and Portuguese dimensions for 251, 2550 and 4700, and most Belgian figures, rest on Wikipedia.
+- CP 2550 length and several NS and Belgian figures differ between sources; both are stated.
+- Planned dates for Renfe 253 were removed.
+- One picture removed (the number shown is not the class claimed). One photo year was blanked as unconfirmed.
+
+## Calls and gaps by record
+
+- RS-107-001: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-001: The museum sheet says two more locomotives were bought in 1918 and that nos. 6 and 7 were delivered in 1923; it is unclear whether these are the same two, so no total is given.
+- RS-107-002: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-002: The museum sheet is about a 1:10 model of 7201; only its statements about the real class are used.
+- RS-107-002: 7206 is captioned on Wikimedia Commons as a survivor, but no page confirming it was opened, so survivors_today is empty.
+- RS-107-003: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-003: The paper gives no figures for weight or power.
+- RS-107-003: Not tagged unsuccessful: the source says 'el proyecto no tuvo continuación' (the project had no continuation), not that it failed.
+- RS-107-004: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-004: The sheet is about a 1:5 model; the museum notes the model has three windows a side while the real engines had two.
+- RS-107-005: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-005: The museum says the rounded front earned them the nickname 'bañeras' (bathtubs).
+- RS-107-005: The page gives an order year only, so first_built is empty.
+- RS-107-005: searched, none found: cab
+- RS-107-005 (pictures): P01: the caption text prints 7402 once by mistake; title and painted number say 7420.
+- RS-107-006: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-006: Museum page for 7420 calls the 7500 series 'cocodrilo'.
+- RS-107-006: The conversion to 3,000 V in the source is of the Madrid lines, not of the locomotives.
+- RS-107-006: searched, none found: whole engine, front
+- RS-107-007: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-007: The Vulcan text is a scan of a works publication on a local-history site; the publication is not named on the page. It counts 60 for the 1950 and 1951 contracts.
+- RS-107-007: The Spanish railway archive lists numbers 7701 to 7775 in a record title seen only in search results, which suggests 75 in all; not used as a fact because the page would not open.
+- RS-107-007: 'English Electric as main contractor' is from the same Vulcan page, paraphrased by the fetch tool; check it when reopening.
+- RS-107-008: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-008: Mixed-traffic tag: the museum sheet says they worked passenger and freight trains.
+- RS-107-008: Distance between bogie centres is 9,000 mm ('entre centros de los mismos de 9.000 mm'); overall length not stated.
+- RS-107-009: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-009: The related 7900 series is only mentioned in the source and has no record.
+- RS-107-009: 'con una mayor una potencia' is printed that way.
+- RS-107-010: Wikipedia is used only for what the official gazette lacks.
+- RS-107-010: The gazette covers 28 locomotives authorised for Spanish building; Wikipedia gives a class total of 30. Both kept here.
+- RS-107-010: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-011: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-011: Source is a presentation by a Renfe engineer hosted by the Catalan engineers' institute. It prints April 2013 for the first arrivals, probably a slip for 1993, so first_built is left empty.
+- RS-107-011: The figures are those of the purchase decision, not measured results.
+- RS-107-012: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-012: Dates are the planned ones in the contract news; actual delivery dates were not found.
+- RS-107-012: Contract year is not on the opened text, so the price has no year.
+- RS-107-012: The Railway Gazette article also describes the units as 3 kV DC, but the quote was not returned word for word, so the field is empty.
+- RS-107-012 (pictures): Class pictures are fairly distant; small details were left out.
+- RS-107-013: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-013: The maker sheet also shows a second set of values (12, 2026, 1,435 mm), apparently a later standard-gauge order; not counted here.
+- RS-107-013: Power: Railway Gazette prints 6.2 MW, the maker 6,170 kW at the wheel rim; the maker's figure is used.
+- RS-107-014: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-014: Length differs: the museum gives 17.63 m for CP 2551, Wikipedia 15.38 m for the class. Both kept.
+- RS-107-014: The museum page says of the body: 'It was also the first in the world to have a stainless steel bodyshell.' That is a museum claim and was not checked.
+- RS-107-014: Wikipedia gives both 2009 and 2012 for the end of service of the class.
+- RS-107-014: The museum prints 'Scneider' and 'Groupment'; spelling corrected in the values only.
+- RS-107-015: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-015: CP's page gives no weight, length, power or voltage.
+- RS-107-016: Quotes come from the fetch tool's text of the page and are fragments, not always whole sentences.
+- RS-107-016: Dimensions rest on Wikipedia; no maker or operator page with them was found.
+- RS-107-016: The Engineer article is taken to be the first order of this class: 15 Eurosprinter-based locomotives for Portugal, first due July 2008. It does not name the class.
+- RS-107-016: The contract year is not on the opened text.
+- RS-107-017: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-017: The museum names only Werkspoor and 1949, for its No. 1010; Wikipedia splits the class between SLM and Werkspoor.
+- RS-107-017: The museum also says the goods speed limit was cut to 100 and later 80 km/h.
+- RS-107-018: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-018: Lengths differ: 12.98 m (museum, whose 1125 has lost its nose cap) and 14.11 m (Wikipedia). Both kept; the cause is not stated.
+- RS-107-018: Not a duplicate of RS-030-006 (SNCF BB 8100): that record counts the 60 NS engines in its data table as a further batch, but describes the French class. Wikipedia says the NS 1100 was based on the BB 8100; weight, power and top speed differ.
+- RS-107-019: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-019: The museum says No. 1202 itself ran until 1996; Wikipedia gives 1998 for the NS class.
+- RS-107-019: The museum says the engines were partly paid for through the Marshall Plan.
+- RS-107-019 (pictures): P02: the page gives 2015, the date of the slide scan, so the year is left blank.
+- RS-107-020: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-020: Totals of 15 (museum) and 16 (Wikipedia) both kept; Wikipedia says Alsthom supplied a new engine after No. 1303 was wrecked in 1953, which may bear on it, but no page says so.
+- RS-107-020: The museum calls the engines extremely reliable, so no fault is listed.
+- RS-107-021: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-021: Lengths differ: the museum prints 18.95 m, the same figure as on its NS 1300 page, so it may be a slip; Wikipedia prints 17,600 mm. Both kept.
+- RS-107-021: A Dutch trade article says the design was based on the SNCF BB 7200 (RS-030-025). NS 1700 is a separate later class and is not included.
+- RS-107-021 (pictures): Both pages give 2015, the date of the slide scans, so the years are left blank.
+- RS-107-021 (pictures): A museum picture of 1656 is described on its page as an edited version of another person's photo, so it was not used or opened.
+- RS-107-022: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-022: Luxembourg's 20 identical engines (CFL 3000) are counted apart from the Belgian 60.
+- RS-107-023: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-023: Wikipedia qualifies the 6 MW: 5 MW under 25 kV AC or 3 kV DC, with 6 MW as a 20-minute peak. Trade sources print only 6,000 kW.
+- RS-107-023: The infrasite order report is dated 18 January 2007; Global Railway Review gives 2006 as the order year.
+- RS-107-023: Homologation problems delayed entry into service; first revenue trains July 2011 (Wikipedia). Not listed as a design fault.
+- RS-107-023: The older Alsthom Class 18 of the 1970s is a different class.
+- RS-107-024: first_built left empty: the first engine reached the Velim test centre on 19 October 2024, but no source opened gives a build date.
+- RS-107-024: Railvolution (4 September 2025) expected regular service in 2026; no source opened confirms it began.
+- RS-107-024: searched, none found: any usable picture
+- RS-107-024 (pictures): Two Commons text searches (Traxx, HLE 17, Class 17, 1701 to 1705) returned no picture of this class.
+- RS-107-025: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-025: Railroad is quoted from the Wikipedia Class 23 page, which describes Types 122, 123, 125 and 140 as one SNCB generation.
+- RS-107-025: 'Niv' in the builder cell is read as Nivelles.
+- RS-107-025: Wikipedia says the last ten engines were also able to work on 1,500 V DC; no literal quote taken, so not listed.
+- RS-107-026: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-026: Regenerative braking is quoted on the Wikipedia page as: 'The third was the 23s had regenerative braking.'
+- RS-107-027: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-027: The total of 22 matches 16 Type 125 plus 6 Type 140, as the Wikipedia Class 22 page counts them.
+- RS-107-027: The eight engines of sub-series 25.5 are quoted on the page as 'This sub-series was renumbered 2551-2558 (Class 25.5) and painted dark blue with yellow bands.'
+- RS-107-028: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-028: Wikipedia says the class is close to the SNCF BB 9400 under the skin.
+- RS-107-028: Wikipedia says drivers and maintainers did not like the class, but names no source person, so crew_opinion is empty.
+- RS-107-028: The two brake-shoe quotes are parts of one long sentence.
+- RS-107-029: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-029: Retirement dates conflict within the Wikipedia page; both kept.
+- RS-107-029: SNCB's own history page also names the 'polycourant 15 et 16'.
+- RS-107-029: The Train World collection entry for 1503 could not be fetched (its rules for automated access were unreadable), so it was skipped.
+- RS-107-030: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-030: The railroad quote is the title of a Modern Railways article cited on the Wikipedia page.
+- RS-107-031: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-031: The Wikipedia data table gives 1975-1977, while its delivery row says 1975-1978.
+- RS-107-031: Wikipedia also mentions transmission problems and that 2005 is kept in its original green; no literal quote was returned for these.
+- RS-107-032: Figures from Wikipedia are used only where no museum, operator, maker or trade source was found.
+- RS-107-032: The magazine article prints 4.1kW, plainly a slip for MW; the Wikipedia figures are used.
+- RS-107-032: The article is 'End in sight for 1980s locos', which Wikipedia cites as The Railway Magazine no. 1466, May 2023, p. 104.
+- RS-107-032: The magazine says the 1980s family was designed for passenger use; Wikipedia also mentions heavy freight.
+- RS-107-032: No preserved engine was found.

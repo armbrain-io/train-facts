@@ -1,0 +1,146 @@
+id,field,old value,new value,reason
+RS-108-001,fact.country,Turkey | General Elektrik lokomotifleri (DE 20001- DE 20005) halen Türkiye'de denenmiş ve iyi netice vermiştir.,,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-001,fact.known_faults,"Senator Nihat Su, 1964: 4 scrapped within 6 years | 6 yıl içinde 4 tanesi hurdaya çıkmıştır.",,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-001,fact.known_faults,An MP in 1963: tested in Turkey with good results | General Elektrik lokomotifleri (DE 20001- DE 20005) halen Türkiye'de denenmiş ve iyi netice vermiştir.,,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-001,row.known_faults,A senator told parliament in 1964 that 4 of the GE locomotives sold to Turkey in 1958 were scrapped within 6 years; an MP had said in 1963 that the class was tested with good results,,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-001,fact.country,,Turkey,added from opened page
+RS-108-001,fact.kind.quote,Türkiye began incorporating its first mainline diesel locomotives into its fleet by the end of the 1950s.,TCDD DE20000 were the first diesel-electric locomotive built for operations on Turkish State Railways.,old quote did not name this class
+RS-108-001,fact.number_built.quote,DE20001 – DE20005,Five General Electric U18C units with Cooper Bessemer engines were built in 1957–58.,clearer quote
+RS-108-001,row.summary,General Electric built five six-axle diesel-electric locomotives for Turkish State Railways in 1957 and 1958. In the 1960s Turkish politicians disagreed about how well they had performed.,General Electric built five six-axle diesel-electric locomotives for Turkish State Railways in 1957 and 1958. All of them have since been retired.,parliament claims removed
+RS-108-001,other_names,,GE U18C,model name on opened page
+RS-108-002,row.what_it_pulled,,Freight and passenger trains from Ankara,added from opened page
+RS-108-002,fact.what_it_pulled,,Freight and passenger trains from Ankara,added from opened page
+RS-108-003,fact.name,TCDD DE21500 | 40 adet DE 21500 lokomotif alınmıştır.,,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-003,fact.country,Turkey | geri kalan 27'sinin de ondan 4 ay sonra memleketimize geleceğini,,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-003,fact.maker,General Electric (USA) | General Elektrik firmasından 40 adet DE 21500 lokomotif alınmıştır.,,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-003,fact.number_built,40 (whole TCDD class) | 40 adet DE 21500 lokomotif alınmıştır.,,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-003,fact.price_new,"8.3 million US dollars for 40 locomotives | bunun 8,3 milyon dolar tutacağını",,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-003,row.price_new,8.3 million US dollars for 40 locomotives (contract of March 1964),,rested on a hobby site reprint of a newspaper; no newspaper or parliament page found
+RS-108-003,fact.name,,TCDD DE21500,added from opened page
+RS-108-003,fact.country,,Turkey,added from opened page
+RS-108-003,fact.maker,,General Electric (USA),added from opened page
+RS-108-003,fact.number_built,,40 (whole TCDD class),added from opened page
+RS-108-003,fact.kind.quote,Four-stroke diesel,TCDD DE21500 were diesel-electric locomotives built for operations on Turkish State Railways.,clearer quote
+RS-108-003,row.summary,"Turkish State Railways bought 40 six-axle diesel-electrics from General Electric under a contract signed in March 1964, reported at 8.3 million US dollars for all 40. Most were retired in the early 2000s.","General Electric built 40 six-axle diesel-electric locomotives for Turkish State Railways in 1964 and 1965. Most were retired in the early 2000s, while a few worked on into the later part of that decade.",contract and price removed
+RS-108-004,row.maker,"Matériel de Traction Electrique (MTE), France",Matériel de Traction Electrique (MTE),country of the maker not stated on the cited page
+RS-108-004,row.summary,"Five four-axle DE18000 diesels were built in France in 1970 for Turkish State Railways. One of them, DE18003, was reported still at work around İzmir in January 2024.","MTE built five four-axle DE18000 diesel-electrics for Turkish State Railways in 1970. One of them, DE18003, was reported still at work around İzmir in January 2024.",page does not say built in France
+RS-108-005,fact.first_built.quote,1971 yılında ALSTOM ile DE24000 tipi lokomotifler için başlayan Teknoloji Transferi süreci,"Between 1971 and 1985, a total of 431 DE 24000 locomotives were produced for TCDD and added to the fleet.","old quote dated the technology transfer, not the building"
+RS-108-005,row.first_built,1971 (maker); 1970 (Wikipedia),1971 (KÜRE encyclopedia); 1970 (Wikipedia),source relabelled
+RS-108-005,row.weight,111 tons (locomotive; loading state not said),"111 tons (maker, first locomotive); 113 tonnes (Wikipedia); loading state not said",both facts shown
+RS-108-005,row.top_speed,"119 km/h (maximum, current catalogue)","119 km/h (maximum, current catalogue); 120 km/h (Wikipedia)",disagreement added
+RS-108-005,fact.top_speed,,120 km/h (Wikipedia),added from opened page
+RS-108-005,row.summary,"The DE24000 is a six-axle diesel-electric built mainly at Eskişehir for Turkish State Railways from the start of the 1970s to the mid 1980s. The maker counts 431 built there, and the class hauled the Blue Train expresses.","The DE24000 is a six-axle diesel-electric built mainly at Eskişehir for Turkish State Railways from the start of the 1970s to the mid 1980s, and it hauled the Blue Train expresses. The maker counts 431 built there by 1985, while Wikipedia gives 430 built between 1970 and 1984.",disagreement stated
+RS-108-006,fact.number_built.quote,38 units were built by Tüvasaş,38 units were built by Tüvasaş,split into two facts
+RS-108-006,fact.number_built,,"24 (Wikipedia, by running numbers)",added from opened page
+RS-108-006,fact.kind,,diesel,added from opened page
+RS-108-006,row.summary,"The DH3600 is a 360 hp diesel-hydraulic shunter built at Eskişehir under licence from MaK of Germany, starting in 1968. The works counts 25 built up to 1975.","The DH3600 is a 360 hp diesel-hydraulic shunter built at Eskişehir under licence from MaK of Germany, starting in 1968. The works counts 25 built up to 1975, while Wikipedia gives both 24 and 38.",disagreement stated
+RS-108-007,fact.kind,,diesel,added from opened page
+RS-108-007,fact.maker,,TÜLOMSAŞ units built under licence,added from opened page
+RS-108-007,row.summary,"The DE11000 is a 1100 hp four-axle diesel-electric for shunting and line work, built under a Krauss-Maffei licence for Turkish State Railways. TÜLOMSAŞ counts 70 built at Eskişehir by 1990.","The DE11000 is a 1100 hp four-axle diesel-electric for shunting and line work, built for Turkish State Railways by Krauss-Maffei and, under licence, by TÜLOMSAŞ. TÜLOMSAŞ counts 70 built at Eskişehir by 1990, and Wikipedia numbers the whole class at 85.",not all were licence built
+RS-108-008,fact.kind.quote,"In 1987, under a licensing agreement with GM-EMD, production of DE 22000 type locomotives with 2,200 hp began.",Diesel-electric,old quote did not say diesel
+RS-108-008,row.what_it_pulled,,"Mostly freight, often passenger trains too",added from opened page
+RS-108-008,fact.what_it_pulled,,"Mostly freight, often passenger trains too",added from opened page
+RS-108-008,row.summary,"The DE22000 is a 2200 hp General Motors design for Turkish State Railways, partly imported and partly built at Eskişehir under licence. The maker counts 39 imported and 48 built in Turkey.","The DE22000 is a 2200 hp General Motors design for Turkish State Railways, partly imported and partly built at Eskişehir under licence. The maker counts 39 imported and 48 built in Turkey, while Wikipedia counts 86 in all.",disagreement stated
+RS-108-009,fact.railroad.quote,TCDD DH7000,TCDD DH 7000,literal spacing
+RS-108-013,fact.name.quote,"PowerHaul, TCDD'ye DE36000 kodu ile servis etmektedir.","PowerHaul, TCDD’ye DE36000 kodu ile servis etmektedir.",literal apostrophe
+RS-108-013,fact.designer.quote,The company built GE PowerHaul locomotives under a partnership with GE Transportation.,Designed by GE Transportation and based on its PowerHaul family,old quote did not say who designed it
+RS-108-013,fact.number_built,,20 completed by the end of 2015,added from opened page
+RS-108-013,other_names,,PH37ACi (related type),Wikipedia GE PowerHaul page
+RS-108-013,row.summary,"The DE36000 is the Turkish version of General Electric's PowerHaul, assembled at Eskişehir. Turkish State Railways received a class of 20, built in 2014 and 2015.","The DE36000 is a separate Turkish class within General Electric's PowerHaul family, built at Eskişehir for Turkish State Railways. Its 20 locomotives were built in 2014 and 2015.",says it is its own class
+RS-108-015,fact.country.quote,The DE32C was produced for Syrian Railways.,The DE32C was produced for Syrian Railways,quote ran past a comma
+RS-108-015,fact.number_built,,30 (planned import from France),added from opened page
+RS-108-015,row.summary,"The LDE 3200 is a six-axle diesel-electric built in France by Alstom for Syrian Railways, dated 1999 in a Japanese aid study of the railway. It is rated at 3,200 hp.","The LDE 3200 is a 3,200 hp six-axle diesel-electric from Alstom, imported from France for Syrian Railways. A Japanese aid study of the railway dates it to 1999, and the class is given as 30 strong.",wording kept to the sources
+RS-108-016,row.maker,Soviet-built (table says Russia; works not named),Works not named (country given as Russia),source says only Russia
+RS-108-016,row.summary,"The LDE 2800 was the Soviet-built 2,800 hp main-line diesel of Syrian Railways, made between 1974 and 1984. In June 2000 only 22 of the 106 on the books were fit for use.","The LDE 2800 was a 2,800 hp diesel-electric of Syrian Railways, listed as made in Russia between 1974 and 1984. In June 2000 only 22 of the 106 on the books were available for use.","source says Russia, not Soviet-built"
+RS-108-005,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (1 facts)
+RS-108-006,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (1 facts)
+RS-108-007,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (1 facts)
+RS-108-008,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (1 facts)
+RS-108-009,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (2 facts)
+RS-108-010,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (2 facts)
+RS-108-011,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (2 facts)
+RS-108-012,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (1 facts)
+RS-108-013,fact.quote,TÜLOMSAŞ (bugünkü ...,TÜLOMSAŞ’ta (bugünkü ...,literal wording (1 facts)
+RS-108-017,name,Saudi Railway Company EMD SD70ACS,EMD SD70ACS (Saudi Arabia and United Arab Emirates),"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:name.value,Saudi Railway Company EMD SD70ACS,EMD SD70ACS (Saudi Arabia and United Arab Emirates),"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,country,Saudi Arabia,Saudi Arabia; United Arab Emirates,"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:country,,United Arab Emirates,"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,railroad,"Saudi Railway Company (SAR), North-South Railway","Saudi Railway Company (SAR), North-South Railway; Etihad Rail","merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:railroad,,Etihad Rail,"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,number_built,"25 (first SAR order, signed April 2009); 33 more ordered (announced September 2026)","25 (first Saudi order, April 2009); 7 (Etihad Rail order, August 2011); 33 more ordered for Saudi Arabia (announced September 2026)","merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:number_built,,"7 (Etihad Rail order, August 2011)","merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,length,,22.6 metres (Etihad Rail engines),"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:length,,22.6 metres (Etihad Rail engines),"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,weight,,187 tonnes (Etihad Rail engines; empty or loaded not stated),"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:weight,,187 tonnes (Etihad Rail engines; empty or loaded not stated),"merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,power,,"4,500 horsepower (Etihad Rail engines)","merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:power,,"4,500 horsepower (Etihad Rail engines)","merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,what_it_pulled,"planned: mineral trains, 100 wagons to a locomotive","planned: mineral trains, 100 wagons to a locomotive (Saudi Arabia); planned: sulphur trains of 110 wagons, up to 11,000 tonnes (Etihad Rail)","merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,fact:what_it_pulled,,"planned: sulphur trains of 110 wagons, up to 11,000 tonnes (Etihad Rail)","merged with RS-108-018: same EMD type, one record per type"
+RS-108-017,summary,"Saudi Railway Company ordered 25 of these EMD heavy-haul diesels in April 2009 for its North-South line, with movable sand ploughs and special air filtration for the desert. A further 33 SD70ACS engines were ordered in 2026.","Saudi Railway Company ordered 25 of these EMD heavy-haul diesels in April 2009 for its North-South line, and 33 more were announced in 2026. Etihad Rail in the United Arab Emirates ordered seven in 2011, planned for sulphur trains of 110 wagons.",sand plough and air filter claim had no fact; Etihad order added
+RS-108-018,record,Etihad Rail EMD SD70ACS,,"same type as RS-108-017 (EMD SD70ACS); merged there, dropped"
+RS-108-018,number_built/power,"38 more EMD locomotives; 4,600 BHP",,"not carried over: sources say EMD SD70, not SD70ACS"
+RS-108-019,fact:kind.exact_quote,has ordered 100 diesel locomotives from GEC Alsthom to haul 140 km/h passenger trains.,has ordered 100 diesel locomotives from GEC Alsthom to haul 140 km/h passenger trains,"full stop was not literal: sentence goes on ""and freights"""
+RS-108-019,known_faults,"suffered in hot, dusty conditions; about two-thirds of the class reported out of service (undated report on the re-engining contract)","suffered in hot, dusty conditions; about two-thirds of the class reported out of service (December 2016)","article is dated December 21, 2016"
+RS-108-019,fact:known_faults.value,"suffered in hot, dusty conditions; about two-thirds of the class reported out of service (undated report on the re-engining contract)","suffered in hot, dusty conditions; about two-thirds of the class reported out of service (December 2016)","article is dated December 21, 2016"
+RS-108-019,fact:known_faults.year,,2016,"article is dated December 21, 2016"
+RS-108-019,top_speed,design: 110 km/h (freight version); design: 150 km/h (passenger version),"design: 110 km/h (freight version); design: 150 km/h (passenger version, Wikipedia); planned: 140 km/h passenger trains (1998 order report)",conflicting source figure recorded
+RS-108-019,fact:top_speed.value,design: 150 km/h (passenger version),"design: 150 km/h (passenger version, Wikipedia)",source named because of conflict
+RS-108-019,fact:top_speed,,planned: 140 km/h passenger trains (1998 order report),conflicting source figure recorded
+RS-108-019,summary,"Alstom and Wagon Pars built these six-axle diesels for Iran, the first 20 at Belfort and the rest assembled in Iran. The engines suffered in heat and dust, and about two-thirds of the class was reported out of service when a trial re-engining was ordered.","Alstom and Wagon Pars built these six-axle diesels for Iran, the first 20 at Belfort and the rest assembled in Iran; sources disagree on the total (100 or 120), the contract value and the passenger top speed. The engines suffered in heat and dust, and in 2016 about two-thirds of the class was reported out of service.",conflicts stated; report dated
+RS-108-019,lead,Wagon Pars data sheet at a web archive address,,web archive copies are not to be used
+RS-108-020,number_built,"150 (whole class, one railway)","150 (whole class, one railway: 30 to be made in Germany, 120 in Iran)",split used in summary had no fact
+RS-108-020,fact:number_built,,30 to be made in Germany,summary claim had no fact
+RS-108-020,fact:number_built,,120 to be made in Iran under a technology transfer agreement,summary claim had no fact
+RS-108-020,summary,"Siemens and Iran's Mapna built 150 of these single-cab passenger diesels, 30 supplied by Siemens and 120 built in Iran under a technology transfer deal. They have four axles and a 160 km/h top speed.","Siemens and Iran's Mapna made 150 of these single-cab, four-axle passenger diesels, with 30 planned from Germany and 120 from Iran under a technology transfer deal. Sources disagree on the contract value, giving 450 million euros or 450 million US dollars.",conflict stated; split was the contract plan
+RS-108-021,fact:kind.source_link,https://www.railway.supply/en/mapna-locomotives-boost-irans-industrial-transport/,https://www.railwaygazette.com/freight/world-rail-freight-news-round-up/68520.article,re-sourced: Railway Gazette states diesel outright
+RS-108-021,fact:kind.exact_quote,"The six-axle MAP24 locomotive boasts 3,300 horsepower and reaches speeds up to 105 km/h.",Iranian manufacturer Mapna has completed delivery of 50 MAP24 3 000 hp diesel locomotives to Mobarakeh Steel of Esfahan.,re-sourced: Railway Gazette states diesel outright
+RS-108-021,number_built,"50 (one customer's order, all delivered by March 2025)","50 (one customer's order, all reported delivered)",month of last delivery not shown by the quoted page
+RS-108-021,fact:number_built.value,"50 (one customer's order, all delivered by March 2025)","50 (one customer's order, all reported delivered)",re-sourced to a stable page; month not shown
+RS-108-021,fact:number_built.source_link,https://railmarket.com/news/rolling-stock/31430-siemens-mobility-delivers-two-vectron-ms-to-laude?region=af,https://www.railwaygazette.com/freight/world-rail-freight-news-round-up/68520.article,re-sourced to a stable page; month not shown
+RS-108-021,fact:number_built.exact_quote,has delivered the last of fifty MAP24 freight locomotives ordered by Mobarakeh Steel,Iranian manufacturer Mapna has completed delivery of 50 MAP24 3 000 hp diesel locomotives to Mobarakeh Steel of Esfahan.,re-sourced to a stable page; month not shown
+RS-108-021,fact:number_built.year,2025,,re-sourced to a stable page; month not shown
+RS-108-021,power,"design: 3,300 horsepower (Railway Supply); 3,000 horsepower (Railmarket)","design: 3,300 horsepower (Railway Supply); 3,000 horsepower (Railway Gazette)",better source
+RS-108-021,fact:power.value,"3,000 horsepower (Railmarket)","3,000 horsepower (Railway Gazette)",better source
+RS-108-021,fact:power.source_link,https://railmarket.com/news/rolling-stock/31430-siemens-mobility-delivers-two-vectron-ms-to-laude?region=af,https://www.railwaygazette.com/freight/world-rail-freight-news-round-up/68520.article,better source
+RS-108-021,fact:power.exact_quote,"each with a capacity of 3,000 horsepower",Iranian manufacturer Mapna has completed delivery of 50 MAP24 3 000 hp diesel locomotives to Mobarakeh Steel of Esfahan.,better source
+RS-108-021,fact:railroad.source_link,https://railmarket.com/news/rolling-stock/31430-siemens-mobility-delivers-two-vectron-ms-to-laude?region=af,https://www.railwaygazette.com/freight/world-rail-freight-news-round-up/68520.article,re-sourced to a stable page
+RS-108-021,fact:railroad.exact_quote,has delivered the last of fifty MAP24 freight locomotives ordered by Mobarakeh Steel,Iranian manufacturer Mapna has completed delivery of 50 MAP24 3 000 hp diesel locomotives to Mobarakeh Steel of Esfahan.,re-sourced to a stable page
+RS-108-021,summary,"The MAP24 is a six-axle diesel freight locomotive made in Iran by Mapna. Fifty were ordered by Mobarakeh Steel, the last of them reported delivered in March 2025.","The MAP24 is a six-axle diesel freight locomotive made in Iran by Mapna, and fifty were delivered to Mobarakeh Steel. Sources disagree on its power, giving 3,000 or 3,300 horsepower.",conflict stated; unsupported month removed
+RS-108-022,power,"design: 2,950 kW; engine: 4,000 horsepower","design: 2,950 kW (Railway Gazette); 3.6 MW (Rollingstock World text; its caption says 3 MW); engine: 4,000 horsepower",conflicting figure recorded
+RS-108-022,fact:power.value,"design: 2,950 kW","design: 2,950 kW (Railway Gazette)",shortened to the words confirmed; source named
+RS-108-022,fact:power.exact_quote,the 2 950 kW locomotive is designed to withstand the most severe weather conditions,the 2 950 kW locomotive,shortened to the words confirmed; source named
+RS-108-022,fact:power,,3.6 MW (Rollingstock World text; its caption says 3 MW),conflicting figure recorded
+RS-108-022,fact:name.exact_quote,Mapna Group has unveiled a MAP30 freight locomotive with a MP610 diesel engine.,a MAP30 freight locomotive with a MP610 diesel engine,shortened to the words confirmed
+RS-108-022,fact:kind.exact_quote,Mapna Group has unveiled a MAP30 freight locomotive with a MP610 diesel engine.,a MAP30 freight locomotive with a MP610 diesel engine,shortened to the words confirmed
+RS-108-022,fact:what_it_pulled.exact_quote,Mapna Group has unveiled a MAP30 freight locomotive with a MP610 diesel engine.,a MAP30 freight locomotive with a MP610 diesel engine,shortened to the words confirmed
+RS-108-022,summary,Mapna unveiled this Iranian-built freight diesel in 2024 with its own MP610 engine. It is a six-axle design based on the Alstom AD43C.,"Mapna unveiled this Iranian-built freight diesel in 2024 with its MP610 engine, basing it on the six-axle AD43C. Sources disagree on its power, giving 2,950 kW or 3.6 MW.",conflict stated; Alstom origin not in a fact
+RS-108-025,summary,"Hitachi supplied Iran's railways with this diesel type, introduced in 1970. The listing gives 709 kW, 68 tonnes and 100 km/h.","Hitachi supplied Iran's railways with this diesel type, introduced in 1970 and listed at 709 kW, 68 tonnes and 100 km/h. The listing counts 37 engines, though its number range of 601 to 638 would hold 38.",conflict inside source stated
+RS-108-026,what_it_pulled,,"passenger trains, including push-pull trains",passenger use was in tags and summary without a fact
+RS-108-026,fact:what_it_pulled,,passenger trains,passenger use needed a fact
+RS-108-026,fact:what_it_pulled,,push-pull trains,use needed a fact
+RS-108-026,summary,"Alstom's Valencia works, later Vossloh, built 48 of these four-axle passenger diesels for Israel Railways between 1996 and 2006. They run at up to 140 km/h with an EMD engine.","The Meinfesa works of Alstom, later Vossloh España, built 48 of these four-axle passenger diesels for Israel Railways between 1996 and 2006. They have a 140 km/h top speed and were the railway's main passenger engines through the 2000s.",Valencia and EMD engine had no fact
+RS-108-027,fact:survivors_today.exact_quote,Series 702–709. EMD prime mover.,7,quote did not show the count
+RS-108-027,first_built,1996,1996 (build date in the box; the text says ordered in 1996 and in service in 1998),conflict inside source stated
+RS-108-027,fact:first_built.value,1996,1996 (build date in the box; the text says ordered in 1996 and in service in 1998),conflict inside source stated
+RS-108-027,fact:first_built,,"ordered 1996, in service 1998",conflict inside source stated
+RS-108-027,summary,"This is a six-axle Alstom diesel with an EMD engine, ordered by Israel Railways in 1996 and specified for phosphate trains from the Dead Sea. It has a 110 km/h top speed.","This six-axle Alstom diesel was specified for phosphate trains from the Dead Sea and also hauled passenger trains. The source gives 1996 as both build date and order date, with service from 1998, and counts eight built while the current fleet list shows seven.",conflicts stated
+RS-108-028,fact:kind.source_link,https://en.wikipedia.org/wiki/Stadler_Euro,https://en.wikipedia.org/wiki/Israel_Railways,old quote did not say diesel; type cell of the fleet table does
+RS-108-028,fact:kind.exact_quote,"they will utilize a newer and more advanced variant of the EMD710 12-cylinder 3,300 hp engine,",Diesel-Electric locomotive,old quote did not say diesel; type cell of the fleet table does
+RS-108-028,fact:number_built.source_link,https://en.wikipedia.org/wiki/Israel_Railways,https://en.wikipedia.org/wiki/Stadler_Euro,old quote did not show the count
+RS-108-028,fact:number_built.exact_quote,Series 1301–1324. With modifications capable of 200 km/h. EMD prime mover.,Euro 3000 AC: 24,old quote did not show the count
+RS-108-028,fact:number_built,,15 in the first order (reported 2012),summary claim had no fact
+RS-108-028,fact:number_built,,9 more ordered in 2012,summary claim had no fact
+RS-108-028,number_built,"24 (whole class, Nos. 1301-1324)","24 (whole class, Nos. 1301-1324; ordered as 15, then nine more in 2012)",summary claim had no fact
+RS-108-028,maker,Vossloh España,Vossloh España (Valencia),summary claim had no fact
+RS-108-028,fact:maker,,Vossloh España (Valencia),summary claim had no fact
+RS-108-029,fact:number_built.value,"6 (first order, 2015)","6 (first order, first two landed near Haifa in August 2015)",fuller quote supports the summary
+RS-108-029,fact:number_built.exact_quote,six GT26CW-2 diesel locomotives,The first two of six GT26CW-2 diesel locomotives which are being built for Israel Railways by TZV Gredelj,fuller quote supports the summary
+RS-108-029,number_built,"6 (first order, 2015); 13 (all units bought from NRE, Wikipedia)","6 (first order, first two landed near Haifa in August 2015); 13 (all units bought from NRE, Wikipedia)",matches facts
+RS-108-029,fact:power.exact_quote,rated at 3 300 hp,"Powered by a remanufactured EMD 645 engine rated at 3 300 hp, and running on reconditioned bogies,",fuller quote supports the summary
+RS-108-029,fact:maker,,subcontractor to National Railway Equipment,NRE had no quote
+RS-108-029,summary,"National Railway Equipment supplied these freight diesels to Israel Railways using remanufactured EMD engines, with TZV Gredelj of Croatia doing the building. The first two of six were landed near Haifa in August 2015.","TZV Gredelj of Croatia built these freight diesels for Israel Railways under National Railway Equipment, using remanufactured EMD engines and reconditioned bogies. Railway Gazette reported an order for six in 2015, while Wikipedia counts thirteen rebuilt units in all.",conflict stated
+RS-108-029,summary,"TZV Gredelj of Croatia built these freight diesels for Israel Railways under National Railway Equipment, using remanufactured EMD engines and reconditioned bogies. Railway Gazette reported an order for six in 2015, while Wikipedia counts thirteen rebuilt units in all.","TZV Gredelj built these freight diesels for Israel Railways under National Railway Equipment, using remanufactured EMD engines and reconditioned bogies. Railway Gazette reported an order for six in 2015, while Wikipedia counts thirteen rebuilt units in all.",Croatia not in a fact
+RS-108-032,fact:kind.source_link,https://en.wikipedia.org/wiki/Israel_Railways,https://en.wikipedia.org/wiki/DB_Class_V_60,old quote did not say diesel; Israel engines are called very similar to this class
+RS-108-032,fact:kind.exact_quote,"Series 211–228. Similar to DB Class V 60. In the mid-1960s, the Esslingen factory was closed.",The DB Class V 60 is a German diesel locomotive operated by the Deutsche Bundesbahn (DB),old quote did not say diesel; Israel engines are called very similar to this class
+RS-108-032,fact:kind,,diesel (very similar to DB Class V 60),links the Israeli engines to the diesel class

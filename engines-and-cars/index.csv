@@ -3329,3 +3329,35 @@ RS-106-029,Vietnam Railways D18E,D18E; Cockerill Vietnam 1800 hp,106,diesel,Viet
 RS-106-030,Siemens Asiarunner AR15 (Vietnam Railways D20E),D20E; Asiarunner AR15; Siemens AR15 VR,106,diesel,Vietnam,Vietnam Railways,,Co'Co',metre gauge,mixed-traffic; narrow-gauge,2,no,yes,batch-106.csv
 RS-106-031,CRRC Dalian CKD0B,CKD0B,106,diesel,Vietnam,"Formosa Plastics Corporation steel mill, Ha Tinh",,,,shunting; industrial,0,no,no,batch-106.csv
 RS-106-032,CKD6D (Cambodia),CKD6D; BB 1060 series,106,diesel,Cambodia,Cambodia Royal Railway,,Bo-Bo,1000 mm,mixed-traffic; narrow-gauge,0,no,no,batch-106.csv
+RS-107-001,Santa Fe-Gérgal three-phase locomotives,Locomotora trifásica nº 3; Linares-Almería three-phase locomotives nos. 1-7; Sur de España electric locomotives,107,electric,Spain,Compañía de los Caminos de Hierro del Sur de España,1900s,,Iberian gauge,goods; broad-gauge; preserved,2,no,no,batch-107.csv
+RS-107-002,Norte 7200 series,Norte 7201-7212; Renfe 7200; Renfe 272; 272-001 to 272-012,107,electric,Spain,Compañía de los Caminos de Hierro del Norte de España; later RENFE,1920s,2Co'Co'2,,express; passenger,2,no,no,batch-107.csv
+RS-107-003,Norte 7300 series prototype,SECN-Metrovick prototype,107,electric,Spain,Compañía de los Caminos de Hierro del Norte de España,1930s,,,one-off,2,no,no,batch-107.csv
+RS-107-004,Núria rack railway E1 to E4,Cremallera de Núria E1-E4; E1 Virgen de Nuria; E2 Obispo Guitart; E3 José Rogent; E4 Ramón Albó; Núria rack locomotives,107,electric,Spain,"Núria rack railway (Ribes de Freser-Queralbs-Núria); line opened March 22, 1931",1930s,0-3-0 (Spanish notation): three driving axles coupled by rods to two dummy axles,metre gauge,rack; mountain; narrow-gauge,2,no,no,batch-107.csv
+RS-107-005,Renfe 7400 series,Bañeras (bathtubs); 7420,107,electric,Spain,RENFE,,,,goods; preserved,1,no,no,batch-107.csv
+RS-107-006,Renfe 7500 series,Cocodrilo (crocodile); Renfe 7501-7512; Renfe 275; 275-007-3,107,electric,Spain,RENFE,1940s,2 Co-Co 2,,express; preserved,2,yes,no,batch-107.csv
+RS-107-007,Renfe 7700 series (English Electric),Renfe 7701; English Electric Co-Co for RENFE,107,electric,Spain,RENFE,1950s,Co-Co,5 ft 6 in,mountain; broad-gauge,2,no,no,batch-107.csv
+RS-107-008,Renfe 280 (ex 10000 series),Renfe 10001-10004; 280-001 to 280-004; 280-002-7,107,electric,Spain,RENFE,1960s,B'B',Iberian gauge,mixed-traffic; broad-gauge; preserved,1,no,no,batch-107.csv
+RS-107-009,Renfe 289 (ex 8900 series),Renfe 8900; 289-015-0,107,electric,Spain,RENFE,1960s,B'B',,mixed-traffic; preserved,2,no,no,batch-107.csv
+RS-107-010,Renfe 251,BBB series 251,107,electric,Spain,Renfe,1980s,BBB (B-B-B),"1,668 mm",goods; broad-gauge,2,no,no,batch-107.csv
+RS-107-011,Renfe 252 (EuroSprinter),Renfe S-252; EuroSprinter Renfe; 252,107,electric,Spain,Renfe,,,Iberian gauge and European (standard) gauge,passenger; standard-gauge; broad-gauge,2,no,no,batch-107.csv
+RS-107-012,Renfe 253 (TRAXX F140 DC),Bombardier TRAXX F140 DC; Renfe S-253; Traxx 253,107,electric,Spain,Renfe,2000s,,,goods; numerous,2,no,yes,batch-107.csv
+RS-107-013,Renfe 256 (Stadler Euro6000),Euro6000 Renfe; Stadler EURO6000; Renfe S-256,107,electric,Spain,Renfe Mercancías,2020s,Co'Co',"1,668 mm, with provision for change to 1,435 mm",goods; broad-gauge,2,no,yes,batch-107.csv
+RS-107-014,CP 2550 series,CP 2551; Série 2550,107,electric,Portugal,CP (Portuguese railways),1960s,Bo'Bo',"1,668 mm",express; goods; broad-gauge; preserved,2,no,no,batch-107.csv
+RS-107-015,CP 2600 and 2620 series,CP 2620 series; Série 2600,107,electric,Portugal,CP (Comboios de Portugal),1970s,,,express; mixed-traffic,2,yes,no,batch-107.csv
+RS-107-016,CP 4700 series,Siemens EuroSprinter CP 4700,107,electric,Portugal,CP (Comboios de Portugal),2000s,Bo'Bo',"1,668 mm",mixed-traffic; broad-gauge,2,no,yes,batch-107.csv
+RS-107-017,NS 1000,NS 1001-1010; NS 1000 class; NS 1010,107,electric,Netherlands,Nederlandsche Spoorwegen (NS),1940s,(1A)Bo(A1),"1,435 mm",goods; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-018,NS 1100,NS 1125; NS class 1100,107,electric,Netherlands,Nederlandsche Spoorwegen (NS),1950s,Bo-Bo (as printed),"1,435 mm",mixed-traffic; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-019,NS 1200,NS 1202; NS class 1200,107,electric,Netherlands,Nederlandsche Spoorwegen (NS),1950s,Co-Co,"1,435 mm",mixed-traffic; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-020,NS 1300,NS 1302; NS 1312; NS class 1300,107,electric,Netherlands,Nederlandsche Spoorwegen (NS),1950s,Co′Co′,"1,435 mm",goods; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-021,NS 1600 (later partly NS 1800),NS 1800; NS 1601-1658; NS 1656 / 1856 Hoogeveen,107,electric,Netherlands,Nederlandse Spoorwegen (NS),1980s,B′B′,"1,435 mm",mixed-traffic; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-022,SNCB/NMBS Class 13 (Tractis),SNCB HLE 13; NMBS reeks 13; Tractis,107,electric,Belgium,Belgian National Railways (SNCB/NMBS),1990s,Bo′Bo′,"1,435 mm",mixed-traffic; standard-gauge,2,no,yes,batch-107.csv
+RS-107-023,SNCB/NMBS Class 18 and 19 (Siemens),SNCB HLE 18; NMBS reeks 18; SNCB Class 19; EuroSprinter ES60U3; 1801-1896; 1901-1924,107,electric,Belgium,SNCB/NMBS,2000s,Bo′Bo′,"1,435 mm",passenger; numerous; standard-gauge,2,no,yes,batch-107.csv
+RS-107-024,SNCB/NMBS Class 17 (TRAXX 3 MS),SNCB HLE 17; NMBS reeks 17; TRAXX 3 MS; Traxx Passenger; 1701-1704,107,electric,Belgium,SNCB/NMBS,,,,passenger; standard-gauge,0,no,yes,batch-107.csv
+RS-107-025,SNCB/NMBS Class 22 (Type 122),SNCB Type 122; NMBS reeks 22; 122.001-122.050,107,electric,Belgium,SNCB/NMBS,1950s,Bo′Bo′,"1,435 mm",mixed-traffic; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-026,SNCB/NMBS Class 23 (Type 123),SNCB Type 123; SNCB Type 124; NMBS reeks 23; 2383,107,electric,Belgium,SNCB/NMBS,1950s,Bo′Bo′,"1,435 mm",mixed-traffic; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-027,"SNCB/NMBS Class 25 (Type 125), including 25.5",SNCB Type 125; SNCB Type 140; NMBS reeks 25; SNCB Class 25.5; 2551,107,electric,Belgium,SNCB/NMBS,1960s,Bo′Bo′,"1,435 mm",passenger; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-028,SNCB/NMBS Class 26 (Type 126),SNCB Type 126; NMBS reeks 26; 126.001-126.005; 2629,107,electric,Belgium,SNCB/NMBS,1960s,B′B′,"1,435 mm",mixed-traffic; goods; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-029,SNCB/NMBS Class 15 (Type 150),SNCB Type 150; NMBS reeks 15; 1501-1505; 1503,107,electric,Belgium,SNCB/NMBS,1960s,Bo-Bo,"1,435 mm",express; passenger; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-030,SNCB/NMBS Class 16 (Type 160),SNCB Type 160; NMBS reeks 16,107,electric,Belgium,SNCB/NMBS,1960s,Bo-Bo,"1,435 mm",passenger; preserved; standard-gauge,2,no,no,batch-107.csv
+RS-107-031,SNCB/NMBS Class 20,NMBS reeks 20; SNCB série 20,107,electric,Belgium,SNCB/NMBS,1970s,Co′Co′,"1,435 mm",passenger; preserved; standard-gauge,2,yes,no,batch-107.csv
+RS-107-032,SNCB/NMBS Class 27,NMBS reeks 27; SNCB série 27,107,electric,Belgium,SNCB/NMBS,1980s,Bo-Bo,"1,435 mm",mixed-traffic; standard-gauge,2,no,no,batch-107.csv
