@@ -13,10 +13,10 @@ All numbers were read on page images on December 26, 2026.
 - The 1954 months are shipment rows, because they show the seasons. They are full wagonloads without livestock. Their mean is 2,086 thousand tons against the printed 2,087.
 - 1906: the Norwegian table prints 15,015 thousand tons. Batch 081 has 15,021,670 tons for that year from another source, so the tons were left out here and the small difference is only noted. The table warns that some countries' figures are for business years.
 - 1971: passenger-kilometers are left out because batch 081 has them (8.1 billion; this report prints 8,114 million). Goods and line length are new.
-- 1974 traffic covers January to June only.
+- 1974 traffic covers January to June only. Line length in the 1974 report is for the start of each year (JA).
 - 1975 and 1980 give line length only. The 1988 report spells the company "Spoorvegen"; kept in the quote.
 - 1980 border traffic by rail is one figure for loaded and unloaded goods together.
-- Money is as printed: hfl is written "Dutch guilders (hfl)", cts "Dutch cents". The unit "dt" is kept as printed.
+- Money is as printed: hfl is written "Dutch guilders (hfl)", cts "Dutch cents". The unit "dt" is 100 kg by the key on page 2 of the 1974 report.
 - Railway hourly rates are for October. The figures up to 1972 cover wage zone I only; 1973 has no such mark on the railway rows.
 - Industry and farm pay is filed as everyday price, not as railway wages. The industry pay for 1948 is from a week in November, the other years from other autumn weeks.
 - Foundry coke is a wholesale market price, not a price paid by a railway.
@@ -34,3 +34,6 @@ All numbers were read on page images on December 26, 2026.
 ## Gaps
 
 - Nothing for 1900 to 1904 and 1907 to 1909. No fares, no freight rates and no railway income in this batch.
+
+## After the check
+- 88 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
