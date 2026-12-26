@@ -12,3 +12,6 @@
 - Town and farm pay is in costs as "everyday price".
 - Skipped: cia.gov, fraser.stlouisfed.org and HathiTrust copies (barred); zenodo.org International Labour Office files (an earlier batch found non-commercial terms); istmat.org (earlier batches met too many requests and client errors); International Labour Office site (one article looked at through the page reader; no Russian railway pay seen; nothing used).
 - Gaps: 1860s, 1870s, 1890s to 1910s and all Soviet years; no fares found in the pages read.
+
+## After the check
+- 68 records kept, 1 removed (WAGE-311-023, amount not certain on the scan). `tools/build.py` must not be rerun for this batch from the old data file.
