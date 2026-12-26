@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Confederate States,1860s,,,"The Richmond & Petersburg set its freight table in October 1863, and a later note says three times those rates were charged from July 1864.","The army pays set prices by class of goods, with gunpowder dearer than ordinary goods, and pays by the mile for special trains.",RATE-304-001 RATE-304-032 RATE-304-033 RATE-304-038,medium
+United States,1860s,,,,"Pay for the same job differs by railroad: in 1862 watchmen averaged $25 a month on one Massachusetts line and $41.19 on another. Engines can burn wood or coal, and the fuel bill shifts with the mix.",WAGE-304-001 WAGE-304-012 COST-304-001 COST-304-002 COST-304-010 COST-304-011,high
