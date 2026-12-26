@@ -1,0 +1,426 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-091-001,name,kkStB Vienna Stadtbahn coach type Ia (CDu 12003),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,Ia (Wiener Stadtbahn),Ia (Vienna Stadtbahn)
+RS-091-001,kind,passenger car,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,Personenwagen,passenger car
+RS-091-001,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,Wiener Stadtbahn,Vienna Stadtbahn
+RS-091-001,railroad,"Imperial-Royal Austrian State Railways (kkStB), Vienna Stadtbahn",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,"Der Personenwagen mit Gepäckabteil wurde für die kkStB gebaut, die ihn als CDu 12003 auf der Wiener Stadtbahn einsetzte.","The passenger car with baggage compartment was built for the kkStB, which used it as CDu 12003 on the Vienna Stadtbahn."
+RS-091-001,maker,Ringhoffer (car CDu 12003),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,Waggonfabrik Ringhoffer,Ringhoffer wagon works
+RS-091-001,first_built,1897,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,1897 - 1899,1897 - 1899
+RS-091-001,last_built,1899,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,1897 - 1899,1897 - 1899
+RS-091-001,number_built,117 (the series),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,117 Stück,117 units
+RS-091-001,wheel_arrangement,two axles,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,2,"2 (cell in the row 'Achsen', axles)"
+RS-091-001,length,10 000 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,10 000 mm,10 000 mm
+RS-091-001,weight,"10,8 t empty",t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,"10,8 t",10.8 t
+RS-091-001,top_speed,maximum (as listed): 60 km/h,km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,60 km/h,60 km/h
+RS-091-001,capacity,28 seats (CDu 12003),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,28,"28 (cell in the row 'Sitzplätze', seats)"
+RS-091-001,what_it_pulled,"Vienna Stadtbahn trains, then passenger trains across Austria",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,gelangte er in Personenzügen in Österreich zum Einsatz.,it came into use in passenger trains in Austria.
+RS-091-001,retired,1974 (end of the series' use),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,bis 1974,until 1974
+RS-091-001,survivors_today,"CDu 12003 at the Strasshof railway museum, checked 26 Dec 2026",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/kkstb-cdu-12003,museum,1980 erhielt er im Eisenbahnmuseum Strasshof eine braune Lackierung und seine ursprüngliche Nummerierung zurück.,In 1980 at the Strasshof railway museum it got a brown paint finish and its original number back.
+RS-091-002,name,BBÖ two-axle 3rd class coach type Ce (Ce 64-695),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung,museum,BBÖ Ce 64-695,BBÖ Ce 64-695
+RS-091-002,kind,passenger car,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,Personenwagen,passenger car
+RS-091-002,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,Ganz Österreich,All of Austria
+RS-091-002,railroad,Austrian Federal Railways (BBÖ),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,Der 3. Klasse-Waggon wurde 1925 für die BBÖ gebaut.,The 3rd class coach was built in 1925 for the BBÖ.
+RS-091-002,maker,Simmering wagon works (car Ce 64-695),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,Waggonfabrik Simmering,Simmering wagon works
+RS-091-002,first_built,1919,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,1919 - 1925,1919 - 1925
+RS-091-002,last_built,1925,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,1919 - 1925,1919 - 1925
+RS-091-002,number_built,352 (the series),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,352 Stück,352 units
+RS-091-002,wheel_arrangement,two axles,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,2,"2 (cell in the row 'Achsen', axles)"
+RS-091-002,length,13 430 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,13 430 mm,13 430 mm
+RS-091-002,weight,"17,4 t empty",t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,"17,4 t",17.4 t
+RS-091-002,top_speed,maximum (as listed): 90 km/h,km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,90 km/h,90 km/h
+RS-091-002,capacity,51 seats,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,51,"51 (cell in the row 'Sitzplätze', seats)"
+RS-091-002,what_it_pulled,passenger trains,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,Der Wagen wurde in Personenzügen eingesetzt.,The car was used in passenger trains.
+RS-091-002,retired,1966 (end of the series' use),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,bis 1966,until 1966
+RS-091-002,survivors_today,"Ce 64-695 in the Strasshof collection, checked 26 Dec 2026",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-ce-64-695,museum,ist der erste Personenwagen der heutigen Fahrzeugsammlung in Strasshof.,is the first passenger car of today's vehicle collection at Strasshof.
+RS-091-003,name,BBÖ baggage and post car type N28 (Dpgh 53 714),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung,museum,BBÖ Dpgh 53 714,BBÖ Dpgh 53 714
+RS-091-003,kind,passenger car,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,Gepäcks- und Postwagen,baggage and post cars
+RS-091-003,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,Ganz Österreich,All of Austria
+RS-091-003,railroad,Austrian Federal Railways (BBÖ),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,Als letzter seiner Gattung wurde der Dienstwagen 1932 an die BBÖ ausgeliefert.,The service car was delivered to the BBÖ in 1932 as the last of its class.
+RS-091-003,maker,Simmering wagon works,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,Waggonfabrik Simmering,Simmering wagon works
+RS-091-003,first_built,1931,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,1931 - 1932,1931 - 1932
+RS-091-003,last_built,1932,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,1931 - 1932,1931 - 1932
+RS-091-003,number_built,15 (the series),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,15 Stück,15 units
+RS-091-003,length,15 500 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,15 500 mm,15 500 mm
+RS-091-003,weight,15 t empty,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,15 t,15 t
+RS-091-003,top_speed,maximum (as listed): 80 km/h,km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,80 km/h,80 km/h
+RS-091-003,what_it_pulled,light express trains,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,Anfangs war er am Bahnhof Linz beheimatet und wurde in leichten Schnellzügen eingesetzt.,At first it was based at Linz station and was used in light express trains.
+RS-091-003,survivors_today,"Dpgh 53 714 at the Strasshof railway museum, checked 26 Dec 2026",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/bboe-dpgh-53-714,museum,2009 wurde der Dpgh 53 714 für das Eisenbahnmuseum Strasshof angekauft.,In 2009 Dpgh 53 714 was bought for the Strasshof railway museum.
+RS-091-004,name,CIWL (ISG) dining car WR 1881 series,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung,museum,ÖSEK WR 1881 D (Speisewagen),ÖSEK WR 1881 D (dining car)
+RS-091-004,kind,passenger car,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,Personenwagen,passenger car
+RS-091-004,country,Germany,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,Anfangs wurde er in Schnellzügen zwischen Berlin und Warnemünde eingesetzt.,At first it was used in express trains between Berlin and Warnemünde.
+RS-091-004,railroad,International Sleeping Car Company (ISG/CIWL); Mitropa from 1917,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,1917 gelangte er in das Eigentum von Mitropa.,In 1917 it passed into the ownership of Mitropa.
+RS-091-004,railroad,International Sleeping Car Company (ISG/CIWL); Mitropa from 1917,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,Der Speisewagen wurde 1909 für die internationale Schlafwagengesellschaft gebaut.,The dining car was built in 1909 for the international sleeping car company.
+RS-091-004,maker,"MAN, Nuremberg (WR 1881)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,"MAN, Nürnberg","MAN, Nuremberg"
+RS-091-004,first_built,1906,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,1906 - 1908,1906 - 1908
+RS-091-004,last_built,1908,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,1906 - 1908,1906 - 1908
+RS-091-004,number_built,35 for the ISG,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,35 Stück für die ISG,35 units for the ISG
+RS-091-004,wheel_arrangement,four axles,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,4,"4 (cell in the row 'Achsen', axles)"
+RS-091-004,length,22 320 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,22 320 mm,22 320 mm
+RS-091-004,capacity,40 seats,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,40,"40 (cell in the row 'Sitzplätze', seats)"
+RS-091-004,what_it_pulled,express trains Berlin-Warnemünde (WR 1881),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,Anfangs wurde er in Schnellzügen zwischen Berlin und Warnemünde eingesetzt.,At first it was used in express trains between Berlin and Warnemünde.
+RS-091-004,retired,about 1945 (series in dining use),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,bis ca. 1945,until about 1945
+RS-091-004,survivors_today,"WR 1881 in the Strasshof museum collection, checked 26 Dec 2026",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-isg-wr-1881,museum,1990 wurde der ehemalige Speisewagen WR 1881 für die Fahrzeugsammlung des Eisenbahnmuseum Strasshof angekauft.,In 1990 the former dining car WR 1881 was bought for the vehicle collection of the Strasshof railway museum.
+RS-091-005,name,Pwi 28 standard two-axle baggage car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,The Pwi 28 was used as a baggage car.,
+RS-091-005,kind,passenger car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,The Pwi 28 was used as a baggage car.,
+RS-091-005,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,"Dessauer Waggonfabrik GmbH (DWF), Dessau",
+RS-091-005,maker,"Dessauer Waggonfabrik (DWF), Dessau (museum car)",,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,"Dessauer Waggonfabrik GmbH (DWF), Dessau",
+RS-091-005,first_built,1928 (museum car),,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,1928,
+RS-091-005,wheel_arrangement,two axles,,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,2,'2' is the cell in the row Axles
+RS-091-005,length,13920 mm,mm,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,13920 mm,
+RS-091-005,weight,20 t,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,20 t,
+RS-091-005,top_speed,maximum (as listed): 90 km/h,km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,90 km/h,
+RS-091-005,capacity,driver's compartment with pulpit and two dog compartments,,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,it has a driver's compartment with a pulpit and two dog compartments,
+RS-091-005,known_faults,steel body droned heavily,,,https://bahnwelt.de/en/das-museum/fahrzeuge/pwi-28-pwi-29/,museum,because the steel body tended to drone heavily,
+RS-091-006,name,Chemnitz-Aue-Adorf short wooden compartment coach (Saxon Csa75),,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,die CAAE (Chemnitz - Aue - Adorf Eisenbahn) um 1875 ca. 33 dieser kurzen Wagen,the CAAE (Chemnitz-Aue-Adorf railway) around 1875 about 33 of these short cars
+RS-091-006,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,Kurze Abteilwagen mit 4 Abteilen waren bis zum vermehrten Aufkommen längerer Wagen,"Short compartment cars with 4 compartments were, until longer cars became more common, ..."
+RS-091-006,country,Germany,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,die CAAE (Chemnitz - Aue - Adorf Eisenbahn) um 1875 ca. 33 dieser kurzen Wagen,the CAAE (Chemnitz-Aue-Adorf railway) around 1875 about 33 of these short cars
+RS-091-006,railroad,"Chemnitz-Aue-Adorf railway, later Royal Saxon State Railways and DRG",,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,CAAE / k.sä.Sts.B. / DRG,CAAE / Royal Saxon State Railways / DRG
+RS-091-006,maker,Eisenbahnwagen-Bau-Anstalt Hamburg-Rothenburgsort,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,Eisenbahnwagen-Bau-Anstalt Hamburg-Rothenburgsort,"Railway car building works, Hamburg-Rothenburgsort"
+RS-091-006,first_built,1874,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,alle 33 Wagen 1874/75 nach Sachsen lieferte,delivered all 33 cars to Saxony in 1874/75
+RS-091-006,last_built,1875,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,alle 33 Wagen 1874/75 nach Sachsen lieferte,delivered all 33 cars to Saxony in 1874/75
+RS-091-006,number_built,33 for the CAAE,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,alle 33 Wagen 1874/75 nach Sachsen lieferte,delivered all 33 cars to Saxony in 1874/75
+RS-091-006,length,6930 mm over buffers,mm,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,6930 mm,6930 mm
+RS-091-006,weight,7625 kg,kg,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,7625 kg,7625 kg
+RS-091-006,top_speed,maximum (as listed): 50 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,50 km/h,50 km/h
+RS-091-006,capacity,35 third-class seats (car 2131),,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,-/-/35/-/?,-/-/35/-/? (places 1st/2nd/3rd/4th class/standing)
+RS-091-006,known_faults,the light wooden cars were not strong enough for later train service,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,waren diese leichten Holzwagen nicht stabil genug,these light wooden cars were not sturdy enough
+RS-091-006,retired,about 1922/23,,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,bis ca. 1922/23 in untergeordneten Diensten in Betrieb,in use on minor duties until about 1922/23
+RS-091-006,survivors_today,"body of car 2131, stored under covers at the VVM museum in Aumühle, checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C201,history society,wo er seitdem abgeplant seiner Zukunft harrt,where it has since been waiting under tarpaulins for its future
+RS-091-007,name,Prussian three-axle 3rd class compartment coach C3pr91,,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,Gattung C3pr91,class C3pr91
+RS-091-007,kind,passenger car,,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,preuß. Abteilwagen dritter Klasse,Prussian third-class compartment car
+RS-091-007,country,Germany,,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,preuß. Abteilwagen dritter Klasse,Prussian third-class compartment car
+RS-091-007,railroad,"Prussian state railways (KPEV), later DRG",,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,Ab etwa 1890 beschaffte die KPEV zunehmend größere Serien 3-achsiger Abteilwagen,From about 1890 the KPEV bought ever larger series of 3-axle compartment cars
+RS-091-007,first_built,about 1890 (start of the larger three-axle series),,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,Ab etwa 1890 beschaffte die KPEV zunehmend größere Serien 3-achsiger Abteilwagen,From about 1890 the KPEV bought ever larger series of 3-axle compartment cars
+RS-091-007,number_built,about 3000 of the 7800 three-axle cars of this basic form,,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,Mit ca. 3000 der 7800 Dreiachser dieser Grundform,With about 3000 of the 7800 three-axle cars of this basic form
+RS-091-007,wheel_arrangement,"three axles, 7,00 m wheelbase",,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,"Radstand 7,00 m",wheelbase 7.00 m
+RS-091-007,length,"11,30 m over buffers",m,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,"Länge über Puffer 11,30 m",length over buffers 11.30 m
+RS-091-007,capacity,60 third-class seats,,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,3. Klasse 60,3rd class 60
+RS-091-007,retired,"about 1935, presumed (museum car)",,,https://www.vvm-museumsbahn.de/fz/C2/C230C391/c3pr91.html?env=vv,history society,Ausmusterung vermutlich um 1935.,Withdrawal presumably about 1935.
+RS-091-008,name,Prussian 1st/2nd class compartment coach AB3pr11 (pattern sheet Ib5b),,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,AB3pr11 / Mbl. Ib5b,AB3pr11 / pattern sheet Ib5b
+RS-091-008,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,von 1904 bis 1922 etwa 2000 Polsterklasse-Wagen,from 1904 to 1922 about 2000 upholstered-class cars
+RS-091-008,country,Germany,,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,KPEV / PKP,KPEV / PKP (Prussian state railways / Polish State Railways)
+RS-091-008,railroad,Prussian state railways (KPEV); later PKP (museum car),,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,KPEV / PKP,KPEV / PKP
+RS-091-008,maker,"Goossens, Eschweiler (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,"Goossens, Eschweiler","Goossens, Eschweiler"
+RS-091-008,first_built,"1904 (group of drawings Ib5, Ib5a and Ib5b); 1912 (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,von 1904 bis 1922 etwa 2000 Polsterklasse-Wagen,from 1904 to 1922 about 2000 upholstered-class cars
+RS-091-008,first_built,"1904 (group of drawings Ib5, Ib5a and Ib5b); 1912 (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,1912 / 22053,1912 / 22053 (year / works number)
+RS-091-008,last_built,1922 (same group),,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,von 1904 bis 1922 etwa 2000 Polsterklasse-Wagen,from 1904 to 1922 about 2000 upholstered-class cars
+RS-091-008,number_built,"about 2000 to drawings Ib5, Ib5a and Ib5b together",,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,von 1904 bis 1922 etwa 2000 Polsterklasse-Wagen,from 1904 to 1922 about 2000 upholstered-class cars
+RS-091-008,length,13080 mm over buffers,mm,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,13080 mm,13080 mm
+RS-091-008,top_speed,maximum (as listed): 90 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,90 km/h,90 km/h
+RS-091-008,capacity,5 first-class and 25 second-class seats,,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,5/25-/-/-/?,5/25-/-/-/? (places 1st/2nd/3rd/4th class/standing)
+RS-091-008,retired,1950s (last cars),,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,Die letzten dieser Wagen verschwanden dann in den 1950er Jahren,The last of these cars then disappeared in the 1950s
+RS-091-008,survivors_today,"two known: the VVM car (Aumühle museum) and one in Bochum, checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,nur noch ein weiteres Exemplar in Bochum bekannt,"only one further example known, in Bochum"
+RS-091-008,survivors_today,"two known: the VVM car (Aumühle museum) and one in Bochum, checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C231,history society,wurde dann privat angekauft und in das Aumühler Museum eingebracht,was then bought privately and brought into the Aumühle museum
+RS-091-009,name,Prussian four-axle 3rd class compartment coach C4pr02 (pattern sheet D.I.23),,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,C4pr02 - Mbl. D.I.23,C4pr02 - pattern sheet D.I.23
+RS-091-009,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,Bekannt ist nur noch ein weiterer existierender vierachsiger Abteilwagen,Only one further existing four-axle compartment car is known
+RS-091-009,country,Germany,,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,KPEV / SNCB,KPEV / SNCB (Prussian state railways / Belgian railways)
+RS-091-009,railroad,Prussian state railways (KPEV); later SNCB (museum car),,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,KPEV / SNCB,KPEV / SNCB
+RS-091-009,maker,"Beuchelt & Co, Grünberg/Silesia (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,"Beuchelt & Co, Grünberg/Schlesien","Beuchelt & Co, Grünberg/Silesia"
+RS-091-009,first_built,1903 (museum car),,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,1903 / ?,1903 / ? (year / works number)
+RS-091-009,number_built,"700 to drawings D.I.21, D.I.22 and D.I.23 together",,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,von denen insgesamt 700 Stück gebaut wurden,of which 700 in total were built
+RS-091-009,wheel_arrangement,four axles,,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,Die vierachsigen Abteilwagen bildeten nun für knapp 3 Jahrzehnte vorrangig die Eilzüge.,For nearly 3 decades the four-axle compartment cars now mainly formed the semi-fast trains.
+RS-091-009,length,18550 mm over buffers,mm,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,18550 mm,18550 mm
+RS-091-009,top_speed,maximum (as listed): 100 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,100 km/h,100 km/h
+RS-091-009,capacity,76 third-class seats,,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,-/-/76/-/?,-/-/76/-/? (places 1st/2nd/3rd/4th class/standing)
+RS-091-009,what_it_pulled,semi-fast trains (Eilzüge),,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,Die vierachsigen Abteilwagen bildeten nun für knapp 3 Jahrzehnte vorrangig die Eilzüge.,For nearly 3 decades the four-axle compartment cars now mainly formed the semi-fast trains.
+RS-091-009,survivors_today,"VVM car Magdeburg 1306 in Aumühle, page as stored 16 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,der Mag 1306 ist der letzte der 1600 Wagen mit dem niedrigen Oberlichtdach,Mag 1306 is the last of the 1600 cars with the low clerestory roof
+RS-091-009,survivors_today,"VVM car Magdeburg 1306 in Aumühle, page as stored 16 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C221,history society,im September 2001 nach Aumühle überführt werden,be transferred to Aumühle in September 2001
+RS-091-010,name,Prussian steel four-axle baggage car Pw4pr16,,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,Pw4pr16,Pw4pr16
+RS-091-010,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,Mit nur 30 Wagen erlangten diese Eilzug-Packwagen kaum historische Bedeutung,With only 30 cars these semi-fast-train baggage cars gained hardly any historical importance
+RS-091-010,country,Germany,,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,Der noch preußischen Bezeichnung Hannover 4027 folgte die 93023 des Nummernplans 1925,Its still Prussian designation Hannover 4027 was followed by 93023 of the 1925 number plan
+RS-091-010,railroad,"Deutsche Reichsbahn (DRG), later DB",,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,"DRG, DB","DRG, DB"
+RS-091-010,maker,"AG für Fabrikation von Eisenbahnmaterial, Görlitz (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,"AG für Fabrikation von Eisenbahnmaterial, Görlitz","Company for the Manufacture of Railway Material, Görlitz"
+RS-091-010,first_built,1921 (museum car),,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,1921 / ?,1921 / ? (year / works number)
+RS-091-010,number_built,"about 30 without gangways, plus 301 for express trains with bellows gangways",,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,Die etwa 30 Wagen umfassende Bauserie unseres Exemplars,"The building series of our example, comprising about 30 cars"
+RS-091-010,number_built,"about 30 without gangways, plus 301 for express trains with bellows gangways",,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,Weitere 301 Wagen wurden für den Schnellzugdienst gleich mit Faltenbalg-Übergängen geliefert.,A further 301 cars were delivered for express service with bellows gangways from the start.
+RS-091-010,length,18590 mm over buffers,mm,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,18590 mm,18590 mm
+RS-091-010,top_speed,maximum (as listed): 120 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,120 km/h,120 km/h
+RS-091-010,what_it_pulled,long-distance trains; first series meant for semi-fast trains,,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,Bedeutsam war diese Bauform überwiegend für den Fernverkehr,This design was important mostly for long-distance traffic
+RS-091-010,survivors_today,"two known: the VVM car at Aumühle and an apparently identical car at Bochum-Dahlhausen, checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C223,history society,"Außer einem zumindest äußerlich aufgearbeiteten, soweit bekannt baugleichen Wagen in Bochum-Dahlhausen","Apart from a car in Bochum-Dahlhausen, at least externally restored and as far as known identical"
+RS-091-011,name,Prussian express corridor coach 3rd class C4üpr11 (pattern sheet Ia6a),,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,C4üpr11 (Mbl. Ia6a),C4üpr11 (pattern sheet Ia6a)
+RS-091-011,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,Die vierachsigen Durchgangwagen mit meist Seitengang und geschlossenen Faltenbalg-Übergängen,"The four-axle through cars, mostly with side corridor and closed bellows gangways"
+RS-091-011,country,Germany,,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,1911 wurde unser Wagen mit der Nummer 03328 in der Eisenbahndirektion Halle der preußischen Staatsbahn in Dienst gestellt.,In 1911 our car entered service as number 03328 in the Halle division of the Prussian State Railway.
+RS-091-011,railroad,"Prussian state railways (KPEV), later DRG and DB",,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,KPEV / DRG / DB,KPEV / DRG / DB
+RS-091-011,maker,"Beuchelt & Co, Grünberg/Silesia (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,"Beuchelt & Co, Grünberg/Schlesien","Beuchelt & Co, Grünberg/Silesia"
+RS-091-011,first_built,1911 (museum car),,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,1911 wurde unser Wagen mit der Nummer 03328 in der Eisenbahndirektion Halle der preußischen Staatsbahn in Dienst gestellt.,In 1911 our car entered service as number 03328 in the Halle division of the Prussian State Railway.
+RS-091-011,number_built,"632 cars of the CCü kind, which includes this design",,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,mit 632 Wagen die höchste Stückzahl erreichten,"reached the highest number, with 632 cars"
+RS-091-011,wheel_arrangement,four axles,,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,Die vierachsigen Durchgangwagen mit meist Seitengang und geschlossenen Faltenbalg-Übergängen,"The four-axle through cars, mostly with side corridor and closed bellows gangways"
+RS-091-011,length,19775 mm over buffers,mm,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,19775 mm,19775 mm
+RS-091-011,weight,42510 kg,kg,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,42510 kg,42510 kg
+RS-091-011,top_speed,maximum (as listed): 120 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,120 km/h,120 km/h
+RS-091-011,capacity,68 third-class seats (printed in brackets),,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,-/-/(68)/-/?,-/-/(68)/-/? (places 1st/2nd/3rd/4th class/standing)
+RS-091-011,retired,by 1955 (museum car),,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,1955 zuvor bereits die Ausmusterung erfolgte,"the withdrawal had already taken place before, in 1955"
+RS-091-011,survivors_today,"VVM car Halle 03328 at Schönberger Strand (location dated 2009 on the page), checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C212,history society,sonnt sich der Plochinger am Ende von Gleis 2 am Schönberger Strand,the 'Plochinger' is sunning itself at the end of track 2 at Schönberger Strand
+RS-091-012,name,Reichsbahn Hechtwagen express coach 1st/2nd class AB4ü-23,,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,AB4ü23a (Zeichn. B.e. 1100),AB4ü23a (drawing B.e. 1100)
+RS-091-012,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,wurden alle D-Zugwagen nur noch als Stahlwagen bestellt,all express train cars were now ordered only as steel cars
+RS-091-012,country,Germany,,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,Linke Hofmann Breslau,"Linke Hofmann, Breslau"
+RS-091-012,railroad,"Deutsche Reichsbahn (DRG), later DB",,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,DRG / DB,DRG / DB
+RS-091-012,maker,"Linke Hofmann, Breslau (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,Linke Hofmann Breslau,"Linke Hofmann, Breslau"
+RS-091-012,first_built,1924 (museum car; design of 1923),,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,1924,1924
+RS-091-012,number_built,102 of the AB4ü 1923 design; 364 cars of all 'Spitzender' kinds 1921-1927,,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,Unser Wagen gehört zu den 102 AB4ü der Bauart 1923,Our car is one of the 102 AB4ü of the 1923 design
+RS-091-012,number_built,102 of the AB4ü 1923 design; 364 cars of all 'Spitzender' kinds 1921-1927,,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,Das ergibt zusammen lediglich 364 Spitzender für den Zeitraum 1921 bis 1927.,Together that makes only 364 'pointed-end' cars for the period 1921 to 1927.
+RS-091-012,length,20610 mm over buffers,mm,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,20610 mm,20610 mm
+RS-091-012,weight,41700 kg,kg,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,41700 kg,41700 kg
+RS-091-012,top_speed,maximum (as listed): 120 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,120 km/h,120 km/h
+RS-091-012,capacity,12 first-class and 33 second-class seats (printed in brackets),,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,(12)/(33)/-/-/?,(12)/(33)/-/-/? (places 1st/2nd/3rd/4th class/standing)
+RS-091-012,retired,"1964 (museum car, then rebuilt as a crew sleeping car)",,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,Bereits 1964 erfolgte die Ausmusterung und im Aw Limburg der Umbau zum Wohnschlafwagen,It was withdrawn as early as 1964 and rebuilt at the Limburg works as a living and sleeping car
+RS-091-012,survivors_today,"one with the VVM (car 11258), checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C252,history society,Erst 1998 ging er in VVM-Eigentum über.,Only in 1998 did it pass into VVM ownership.
+RS-091-013,name,Reichsbahn riveted express coach 1st/2nd class AB4ü-28,,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,"AB4ü-28, Zeichn. B.e.1100.7","AB4ü-28, drawing B.e.1100.7"
+RS-091-013,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,"Ab 1928 folgten dann 710 D-Zugwagen genieteter Bauart, bei denen die Türnischen zurückkehrten","From 1928 there followed 710 express cars of riveted construction, on which the door recesses returned"
+RS-091-013,country,Germany,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,Der Wagen wurde 1930 für die Deutsche Reichsbahn hergestellt.,The car was made in 1930 for the Deutsche Reichsbahn.
+RS-091-013,railroad,"Deutsche Reichsbahn (DRG), later DB and ÖBB",,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,DRG / DB,DRG / DB
+RS-091-013,railroad,"Deutsche Reichsbahn (DRG), later DB and ÖBB",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,Durch einen Fahrzeugtausch gelangte 1954 der Wagen zur ÖBB.,Through an exchange of vehicles the car came to the ÖBB in 1954.
+RS-091-013,maker,"Linke Hofmann, Breslau (car 11516); Wegmann & Co, Kassel (A4üh 11 326)",,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,"Linke Hofmann, Breslau, Vertrag 61.8911","Linke Hofmann, Breslau, contract 61.8911"
+RS-091-013,maker,"Linke Hofmann, Breslau (car 11516); Wegmann & Co, Kassel (A4üh 11 326)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,"Waggonfabrik Wegmann & Co, Kassel","Wegmann & Co wagon works, Kassel"
+RS-091-013,first_built,1928,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,1928 - 1930,1928 - 1930
+RS-091-013,last_built,1930,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,1928 - 1930,1928 - 1930
+RS-091-013,number_built,236 AB4ü,,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,"Die Aufteilung auf die Wagenklassen war 8 A4ü, 236 AB4ü, 136 ABC4ü","The split into car classes was 8 A4ü, 236 AB4ü, 136 ABC4ü"
+RS-091-013,number_built,236 AB4ü,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,(236 Stück) 7 Stück bei den ÖBB,(236 units) 7 units with the ÖBB
+RS-091-013,wheel_arrangement,four axles,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,4,"4 (cell in the row 'Achsen', axles)"
+RS-091-013,length,21720 mm over buffers (car 11516); 21 700 mm (A4üh 11 326),mm,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,21720 mm,21720 mm
+RS-091-013,length,21720 mm over buffers (car 11516); 21 700 mm (A4üh 11 326),mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,21 700 mm,21 700 mm
+RS-091-013,weight,"45500 kg (car 11516); 47 t empty (A4üh 11 326, refitted)",kg,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,45500 kg,45500 kg
+RS-091-013,weight,"45500 kg (car 11516); 47 t empty (A4üh 11 326, refitted)",kg,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,47 t,47 t
+RS-091-013,top_speed,maximum (as listed): 120 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,120 km/h,120 km/h
+RS-091-013,capacity,12 first-class and 36 second-class seats,,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,12/36/-/-/?,12/36/-/-/? (places 1st/2nd/3rd/4th class/standing)
+RS-091-013,retired,last riveted express cars in West Germany 1983; ÖBB cars 1988,,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,1983 verschwanden dann die letzten Exemplare der genieteten D-Zugwagen in der Bundesrepublik.,In 1983 the last examples of the riveted express cars then disappeared in the Federal Republic.
+RS-091-013,retired,last riveted express cars in West Germany 1983; ÖBB cars 1988,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,bis 1988,until 1988
+RS-091-013,survivors_today,"at least two: 11516 (VVM, Schönberger Strand) and A4üh 11 326 (Strasshof museum), checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C253,history society,kam im Januar 1991 zum VVM am Schönberger Strand,came to the VVM at Schönberger Strand in January 1991
+RS-091-013,survivors_today,"at least two: 11516 (VVM, Schönberger Strand) and A4üh 11 326 (Strasshof museum), checked 26 Dec 2026",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-a4ueh-11-326,museum,2007 konnte der Wagen für das Eisenbahnmuseum Strasshof erworben werden.,In 2007 the car could be acquired for the Strasshof railway museum.
+RS-091-014,name,Reichsbahn/Reichspost combined baggage and mail express car PwPost4ü-28,,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,"PwPost4ü-28, Zeichn. Bl 2100(g 25 834b)","PwPost4ü-28, drawing Bl 2100(g 25 834b)"
+RS-091-014,kind,passenger car,,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,Auf Hauptbahnen und besonders in Schnellzügen gab es in allen Reisezügen einen Packwagen,On main lines and especially in express trains there was a baggage car in every passenger train
+RS-091-014,country,Germany,,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,Nach dem Krieg verblieben vmtl. 6 Wagen in Westdeutschland und gelangten an die DB.,After the war probably 6 cars remained in West Germany and passed to the DB.
+RS-091-014,railroad,"Deutsche Reichsbahn (DRG), later DB",,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,DRG / DB,DRG / DB
+RS-091-014,maker,"Sächsische Waggonfabrik AG, Werdau (museum car)",,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,"Sächsische Waggonfabrik AG, Werdau, Vertr. 61.5552","Saxon wagon works, Werdau, contract 61.5552"
+RS-091-014,first_built,1928,,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,Reichsbahn und Reichspost 1928/29 zur Beschaffung,Reichsbahn and Reichspost in 1928/29 to the procurement
+RS-091-014,last_built,1929,,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,Reichsbahn und Reichspost 1928/29 zur Beschaffung,Reichsbahn and Reichspost in 1928/29 to the procurement
+RS-091-014,number_built,2 x 10 cars,,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,2x10 kombinierten Wagen genieteter Bauart mit Görlitz II schwer Drehgestellen,2x10 combined cars of riveted construction with Görlitz II heavy bogies
+RS-091-014,length,22470 mm over buffers,mm,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,22470 mm,22470 mm
+RS-091-014,weight,44500 kg,kg,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,44500 kg,44500 kg
+RS-091-014,top_speed,maximum (as listed): 120 km/h,km/h,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,120 km/h,120 km/h
+RS-091-014,retired,1976 (last car),,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,Der letzte Wagen schied 1976 aus.,The last car left service in 1976.
+RS-091-014,survivors_today,"one with the VVM at Schönberger Strand, checked 26 Dec 2026",,,https://www.vvm-museumsbahn.de/?id=vv-C254,history society,1991 wurde die Modellbahnnutzung aufgegeben und der Wagen zum Schönberger Strand verbracht.,In 1991 its use for a model railway was given up and the car was taken to Schönberger Strand.
+RS-091-015,name,BBÖ four-axle express coach type N28 (later ÖBB B4üh 30 222),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung,museum,ÖSEK B4üh 30 222,ÖSEK B4üh 30 222
+RS-091-015,kind,passenger car,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,Personenwagen,passenger car
+RS-091-015,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,Ganz Österreich,All of Austria
+RS-091-015,railroad,"Austrian Federal Railways (BBÖ), later ÖBB",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,Der Waggon wurde 1930 an die BBÖ geliefert und im Schnellzugverkehr eingesetzt.,The coach was delivered to the BBÖ in 1930 and used in express service.
+RS-091-015,maker,Simmering wagon works (car 30 222),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,Waggonfabrik Simmering,Simmering wagon works
+RS-091-015,first_built,1930,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,1930 - 1931,1930 - 1931
+RS-091-015,last_built,1931,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,1930 - 1931,1930 - 1931
+RS-091-015,number_built,150 (the series),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,150 Stück,150 units
+RS-091-015,wheel_arrangement,four axles,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,4,"4 (cell in the row 'Achsen', axles)"
+RS-091-015,length,21 000 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,21 000 mm,21 000 mm
+RS-091-015,weight,39 t empty,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,39 t,39 t
+RS-091-015,top_speed,maximum (as listed): 120 km/h,km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,120 km/h,120 km/h
+RS-091-015,capacity,72 seats (as listed for the modernized car),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,72,"72 (cell in the row 'Sitzplätze', seats)"
+RS-091-015,what_it_pulled,express trains; regional trains from 1976 (car 30 222),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,Ab 1976 wurde er nur noch in Regionalzügen verwendet.,From 1976 it was used only in regional trains.
+RS-091-015,retired,1994 (end of the series' use),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,bis 1994,until 1994
+RS-091-015,survivors_today,"car 30 222, sold to the Strasshof railway museum in 1998, checked 26 Dec 2026",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-b4ueh-30-222,museum,1998 wurde er von den ÖBB an das Eisenbahnmuseum Strasshof verkauft.,In 1998 it was sold by the ÖBB to the Strasshof railway museum.
+RS-091-016,name,Mitropa skirted dining car WR4ü-39 (Schürzenspeisewagen),,,https://de.wikipedia.org/wiki/Sch%C3%BCrzenwagen,Wikipedia,Diese neuen WR4ü-39 waren mit einer Masse von 51 Tonnen Gewicht recht schwer ausgefallen,"These new WR4ü-39 had turned out rather heavy, with a mass of 51 tonnes"
+RS-091-016,kind,passenger car,,,https://sachsen.museum-digital.de/pdf/object/14376.pdf?lang=de,museum,"Fotografie: Speisewagen, Schürzenwagen (Innenansicht, Spurweite: 1435 mm), Kleiderschrank, 1939.","Photograph: dining car, skirted car (interior view, track gauge: 1435 mm), wardrobe, 1939."
+RS-091-016,country,Germany,,,https://de.wikipedia.org/wiki/Sch%C3%BCrzenwagen,Wikipedia,Als Schürzenwagen wird eine Bauserie deutscher Schnellzugwagen bezeichnet,'Schürzenwagen' is the name for a series of German express cars
+RS-091-016,railroad,Mitropa,,,https://sachsen.museum-digital.de/pdf/object/14376.pdf?lang=de,museum,Auftraggeber war die MITROPA (Mitteleuropäische Schlafwagen- und Speisewagen-Aktiengesellschaft) Berlin.,"The customer was MITROPA (Central European Sleeping Car and Dining Car Company), Berlin."
+RS-091-016,maker,"Görlitz and Linke-Hofmann-Lauchhammer, Breslau, half each (first series)",,,https://de.wikipedia.org/wiki/Sch%C3%BCrzenwagen,Wikipedia,je zur Hälfte in Görlitz und von der Linke-Hofmann-Lauchhammer AG in Breslau gefertigt.,made half in Görlitz and half by Linke-Hofmann-Lauchhammer AG in Breslau.
+RS-091-016,first_built,1939,,,https://de.wikipedia.org/wiki/Sch%C3%BCrzenwagen,Wikipedia,ab 1939 gefertigten Speisewagen,dining cars made from 1939
+RS-091-016,track_gauge,1435 mm,mm,,https://sachsen.museum-digital.de/pdf/object/14376.pdf?lang=de,museum,Spurweite: 1435 mm (Normalspur),track gauge: 1435 mm (standard gauge)
+RS-091-016,weight,51 t,t,,https://de.wikipedia.org/wiki/Sch%C3%BCrzenwagen,Wikipedia,Diese neuen WR4ü-39 waren mit einer Masse von 51 Tonnen Gewicht recht schwer ausgefallen,"These new WR4ü-39 had turned out rather heavy, with a mass of 51 tonnes"
+RS-091-016,known_faults,rather heavy,,,https://de.wikipedia.org/wiki/Sch%C3%BCrzenwagen,Wikipedia,Diese neuen WR4ü-39 waren mit einer Masse von 51 Tonnen Gewicht recht schwer ausgefallen,"These new WR4ü-39 had turned out rather heavy, with a mass of 51 tonnes"
+RS-091-016,retired,1984,,,https://de.wikipedia.org/wiki/Sch%C3%BCrzenwagen,Wikipedia,Bevor die Schürzenspeisewagen 1984 ausgemustert wurden,Before the skirted dining cars were withdrawn in 1984
+RS-091-017,name,Bghw four-axle Rekowagen,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,Nahverkehrswagen Bghw 2. Klasse,"Local-service coach Bghw, 2nd class"
+RS-091-017,kind,passenger car,,,https://osef.de/fahrzeuge/waggons/sitzwagen-bghw,history society,Sitzwagen (Bghw),Seating coach (Bghw)
+RS-091-017,country,Germany,,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,bei der DB AG ausgemustert Mitte der 90er Jahre,withdrawn at DB AG in the mid-1990s
+RS-091-017,maker,RAW Halberstadt (railway repair works),,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,gebaut 1968 im RAW Halberstadt als Rekowagen,built 1968 at RAW Halberstadt as a Rekowagen
+RS-091-017,first_built,1968 (oldest dated Bghw seen; type start year not found),,1968,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,gebaut 1968 im RAW Halberstadt als Rekowagen,built 1968 at RAW Halberstadt as a Rekowagen
+RS-091-017,wheel_arrangement,four axles,,,https://osef.de/fahrzeuge/waggons/sitzwagen-bghw,history society,Achsanzahl,Number of axles (cell value: 4)
+RS-091-017,track_gauge,"1,435 mm",mm,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,1.435 mm,"1,435 mm"
+RS-091-017,length,"18,700 mm over buffers",mm,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,18.700 mm,"18,700 mm (row: length over buffers)"
+RS-091-017,weight,30.0 t service mass,t,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,"30,0 t",30.0 t (row: service mass)
+RS-091-017,weight,29 t own weight (another coach),t,,https://www.berlin-macht-dampf.com/unsere-fahrzeuge/,history society,29 Tonnen,29 tonnes (row: own weight)
+RS-091-017,top_speed,permitted: 120 km/h,km/h,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,120 km/h,
+RS-091-017,capacity,64 second-class seats plus 2 folding seats,seats,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,64 in der 2.Klasse + 2 Klappsitze im Vorraum,64 in 2nd class + 2 folding seats in the vestibule
+RS-091-017,retired,mid-1990s at DB AG (the Weimar society's coach),,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,bei der DB AG ausgemustert Mitte der 90er Jahre,withdrawn at DB AG in the mid-1990s
+RS-091-017,survivors_today,Thüringer Eisenbahnverein lists coach 50 80 28-15 718-0 at the former Weimar engine shed. Checked 2026-12-26,,,http://thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bghw.htm,history society,Rekowagen 50 80 28-15 718-0 des Thüringer Eisenbahnvereins e.V. im ehemaligen Bw Weimar,Rekowagen 50 80 28-15 718-0 of the Thüringer Eisenbahnverein in the former Weimar engine shed
+RS-091-018,name,WRge Rekowagen dining car (later buffet car WR4üge),,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,These were built in the Reichsbahn repair works in Halberstadt as type Wrge.,
+RS-091-018,kind,passenger car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,additional dining cars were built for Mitropa,
+RS-091-018,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,These were built in the Reichsbahn repair works in Halberstadt as type Wrge.,
+RS-091-018,railroad,"Mitropa / Deutsche Reichsbahn (DR, East Germany)",,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,additional dining cars were built for Mitropa,
+RS-091-018,maker,Reichsbahnausbesserungswerk Halberstadt,,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,"Reichsbahnausbesserungswerk Halberstadt, Halberstadt",Reichsbahn repair works Halberstadt
+RS-091-018,first_built,1974 (Darmstadt-Kranichstein car; type start year not found),,1974,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,1974,
+RS-091-018,wheel_arrangement,2'2' (two two-axle bogies),,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,2'2',
+RS-091-018,length,18700 mm,mm,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,18700 mm,
+RS-091-018,weight,29 t (Darmstadt-Kranichstein car),t,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,29 t,
+RS-091-018,weight,33 t (Meiningen car),t,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,33 t,
+RS-091-018,top_speed,permitted: 120 km/h,km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,120 km/h,
+RS-091-018,top_speed,140 km/h in one society's list,km/h,,https://www.fraenkische-museumseisenbahn.de/fuhrpark/personenwagen.php,history society,140 km/h,
+RS-091-018,capacity,standing places only after the 1986 buffet conversion,,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,but only standing places,
+RS-091-018,retired,1993 (Darmstadt-Kranichstein car),,1993,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,retired from service in 1993,
+RS-091-018,survivors_today,one car went to the Darmstadt-Kranichstein railway museum. Checked 2026-12-26,,,https://bahnwelt.de/en/das-museum/fahrzeuge/wr4uege/,museum,the car went to the Darmstadt-Kranichstein railway museum,
+RS-091-019,name,"Halberstadt 26.4 m compartment coach (Am, ABom, Bom)",,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,Abteilwagen Am 51 80 10-40 303-0,Compartment coach Am 51 80 10-40 303-0
+RS-091-019,kind,passenger car,,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,Abteilwagen Bom 50 80 21-50 147-4,Compartment coach Bom 50 80 21-50 147-4
+RS-091-019,country,Germany,,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,verkörpert dieser Am-Wagen das edelste Reisesegment der ehemaligen Deutschen Reichsbahn,this Am coach embodies the finest travel segment of the former Deutsche Reichsbahn
+RS-091-019,railroad,"Deutsche Reichsbahn (DR, East Germany)",,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,verkörpert dieser Am-Wagen das edelste Reisesegment der ehemaligen Deutschen Reichsbahn,this Am coach embodies the finest travel segment of the former Deutsche Reichsbahn
+RS-091-019,maker,RAW Halberstadt,,,http://www.thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bomz.htm,history society,"Baujahr 1985, gebaut im RAW Halberstadt, Abnahmedatum 30.05.1985.","Built 1985 at RAW Halberstadt, accepted 30 May 1985."
+RS-091-019,first_built,"1983 (oldest dated example seen, an Am)",,1983,https://www.meininger-dampflokverein.de/fahrzeuge,history society,1983,
+RS-091-019,length,"26,400 mm over buffers",mm,,http://www.thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bomz.htm,history society,26.400 mm,"26,400 mm (row: length over buffers)"
+RS-091-019,weight,Am 38 t,t,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,38 t,
+RS-091-019,weight,ABom 39 t,t,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,39 t,
+RS-091-019,weight,Bom 39.5 t,t,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,"39,5 t",39.5 t
+RS-091-019,top_speed,permitted: 140 km/h,km/h,,https://osef.de/fahrzeuge/waggons/sitzwagen-abom,history society,eine Höchstgeschwindigkeit von 140 km/h,a top speed of 140 km/h
+RS-091-019,top_speed,22 coaches with GP 200 bogies approved for 160 km/h,km/h,,http://www.thueringer-eisenbahnverein.de/fahrzeuge/personenwagen/bomz.htm,history society,"22 Wagen hatten jedoch Drehgestelle der Bauart GP 200 erhalten, damit konnten sie für 160 km/h zugelassen werden.","22 coaches, however, had received GP 200 bogies, so they could be approved for 160 km/h."
+RS-091-019,capacity,Am 60 seats,seats,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,60,
+RS-091-019,capacity,ABom 18 first class / 64 second class,seats,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,18 / 64,
+RS-091-019,capacity,Bom 88 seats,seats,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,88,
+RS-091-019,survivors_today,"the Meiningen steam society lists an Am, an ABom and two Bom. Its page as stored 2026-12-26",,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,Abteilwagen ABom 51 80 31-43 842-8,Compartment coach ABom 51 80 31-43 842-8
+RS-091-020,name,MDyg 986 baggage car (MPw4yg),,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,In 1966 the wagons were re-designated MDyg-986 and modernised and were in service until the 1990s.,
+RS-091-020,kind,passenger car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,"After the war, there was a high demand for baggage wagons for long-distance express trains.",
+RS-091-020,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,verschiedene Ausbesserungswerke,various repair works
+RS-091-020,maker,"various railway repair works, joining two MCi-43 bodies",,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,verschiedene Ausbesserungswerke,various repair works
+RS-091-020,first_built,1950,,1950,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,The cars built from 1950 onwards were designated MPw4yg.,
+RS-091-020,wheel_arrangement,2'2' (two two-axle bogies),,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,2'2',
+RS-091-020,length,23014 mm,mm,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,23014 mm,
+RS-091-020,top_speed,permitted: 120 km/h,km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,120 km/h,
+RS-091-020,retired,1990s,,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,were in service until the 1990s,
+RS-091-020,survivors_today,"one car, dated 1957, is on the Darmstadt-Kranichstein museum's vehicle list. Checked 2026-12-26",,,https://bahnwelt.de/en/das-museum/fahrzeuge/mdyg-986-mpw-4yge/,museum,1957,
+RS-091-021,name,Post mr-a express mail car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,The railway post wagon Post mr-a was an express train post wagon of the German Federal Post Office.,
+RS-091-021,kind,passenger car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,The railway post wagon Post mr-a was an express train post wagon of the German Federal Post Office.,
+RS-091-021,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,an express train post wagon of the German Federal Post Office,
+RS-091-021,railroad,"Deutsche Bundespost (post office, not a railway)",,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,an express train post wagon of the German Federal Post Office,
+RS-091-021,maker,"Linke-Hofmann-Busch, Salzgitter",,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,"Linke-Hofmann-Busch GmbH (LHB), Salzgitter",
+RS-091-021,first_built,1972 (museum car),,1972,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,1972,
+RS-091-021,wheel_arrangement,2'2' (two two-axle bogies),,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,2'2′,
+RS-091-021,length,26400 mm,mm,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,26400 mm,
+RS-091-021,weight,39 t,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,39 t,
+RS-091-021,top_speed,permitted: 140 km/h,km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,140 km/h,
+RS-091-021,survivors_today,one is on the Darmstadt-Kranichstein museum's vehicle list. Checked 2026-12-26,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post-mr-4-post-mr-b/,museum,The railway post wagon Post mr-a was an express train post wagon of the German Federal Post Office.,
+RS-091-022,name,Post2-a/14 two-axle mail car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,Inside there was a parcel and a letter post compartment.,
+RS-091-022,kind,passenger car,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,"The wagons were used in passenger, express or special post trains, both on main lines and branch lines.",
+RS-091-022,country,Germany,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,"Maschinenfabrik Esslingen, Esslingen",
+RS-091-022,maker,Maschinenfabrik Esslingen,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,"Maschinenfabrik Esslingen, Esslingen",
+RS-091-022,first_built,1953 (museum car),,1953,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,1953,
+RS-091-022,wheel_arrangement,two axles,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,2,
+RS-091-022,length,15620 mm,mm,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,15620 mm,
+RS-091-022,weight,18.5 t,t,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,"18,5 t",18.5 t
+RS-091-022,top_speed,permitted: 100 km/h,km/h,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,100 km/h,
+RS-091-022,retired,1985,,1985,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,"They were in service until 1985, when the last of them were taken out of service.",
+RS-091-022,survivors_today,one is on the Darmstadt-Kranichstein museum's vehicle list. Checked 2026-12-26,,,https://bahnwelt.de/en/das-museum/fahrzeuge/post2-a-14/,museum,This carriage is a typical representative of the post-war period.,
+RS-091-023,name,"Type Y express coach (ABme, Bautzen)",,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,Schnellzugwagen ABme 1./2. Klasse Typ Y,"Express coach ABme, 1st/2nd class, type Y"
+RS-091-023,kind,passenger car,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,Schnellzugwagen ABme 1./2. Klasse Typ Y,"Express coach ABme, 1st/2nd class, type Y"
+RS-091-023,country,Germany,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,VEB Waggonbau Bautzen,
+RS-091-023,railroad,"Deutsche Reichsbahn (DR, East Germany)",,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,ex DR 5150 39-40 043-4,formerly DR 5150 39-40 043-4
+RS-091-023,maker,VEB Waggonbau Bautzen,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,VEB Waggonbau Bautzen,
+RS-091-023,first_built,1969 (museum car; type start year not found),,1969,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,1969,
+RS-091-023,length,"24,500 mm over buffers",mm,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,24.500 mm,"24,500 mm (row: length over buffers)"
+RS-091-023,retired,stored 11 October 1995 (this coach),,1995,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,abgestellt am 11.10.1995 im Raw Delitzsch.,stored on 11 October 1995 at the Delitzsch works
+RS-091-023,survivors_today,"one ABme, back in use since 2009, is listed by the Leipzig railway museum. Checked 2026-12-26",,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,am 06.03.2009 erfolgte die Wiederinbetriebnahme,returned to service on 6 March 2009
+RS-091-024,name,Mitropa dining car type WR4g(61),,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,MITROPA Speisewagen Typ WR4g(61),MITROPA dining car type WR4g(61)
+RS-091-024,kind,passenger car,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,MITROPA Speisewagen Typ WR4g(61),MITROPA dining car type WR4g(61)
+RS-091-024,country,Germany,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,VEB Waggonbau Görlitz,
+RS-091-024,railroad,Mitropa,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,MITROPA Speisewagen Typ WR4g(61),MITROPA dining car type WR4g(61)
+RS-091-024,maker,VEB Waggonbau Görlitz,,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,VEB Waggonbau Görlitz,
+RS-091-024,first_built,1961,,1961,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,Der Wagen wurde 1961 in Dienst gestellt.,The car entered service in 1961.
+RS-091-024,length,"24,900 mm over buffers",mm,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,24.900 mm,"24,900 mm (row: length over buffers)"
+RS-091-024,capacity,"42 seats as built, 34 after the 1969 rebuild",seats,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,Die Anzahl der Sitzplätze wurde von 42 auf 34 verringert.,The number of seats was cut from 42 to 34.
+RS-091-024,retired,stored at Zittau in 1992 (this car),,1992,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,1992 Zittau (abgestellt),1992 Zittau (stored)
+RS-091-024,survivors_today,"one is on show at the Leipzig railway museum, not in running order. Checked 2026-12-26",,,https://www.dampfbahnmuseum.de/fuhrpark/unsere-reisezugwagen/,museum,ist Teil der permanenten Ausstellung,is part of the permanent exhibition
+RS-091-025,name,B4yg four-axle rebuilt coach (Umbauwagen),,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,Umbauwagen B4yg der Deutschen Bundesbahn,Rebuilt coach B4yg of the Deutsche Bundesbahn
+RS-091-025,kind,passenger car,,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,Umbauwagen B4yg der Deutschen Bundesbahn,Rebuilt coach B4yg of the Deutsche Bundesbahn
+RS-091-025,country,Germany,,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,Umbauwagen B4yg der Deutschen Bundesbahn,Rebuilt coach B4yg of the Deutsche Bundesbahn
+RS-091-025,railroad,Deutsche Bundesbahn,,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,Umbauwagen B4yg der Deutschen Bundesbahn,Rebuilt coach B4yg of the Deutsche Bundesbahn
+RS-091-025,maker,"DB repair works Hannover, Karlsruhe and Neuaubing",,,https://de.wikipedia.org/wiki/Umbauwagen_(DB),Wikipedia,"von den Ausbesserungswerken Hannover, Karlsruhe und Neuaubing hergestellt","made by the repair works at Hannover, Karlsruhe and Neuaubing"
+RS-091-025,first_built,1955 (trial coach),,1955,https://de.wikipedia.org/wiki/Umbauwagen_(DB),Wikipedia,1955 baute des AW Hannover einen ersten vierachsigen Probewagen,in 1955 the Hannover works built a first four-axle trial coach
+RS-091-025,first_built,series from 1957,,1957,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,begann man 1957 die ersten Vierachser-Wagen in Serie entstehen zu lassen,in 1957 they began to build the first four-axle coaches in series
+RS-091-025,number_built,1821 (all four-axle Umbauwagen versions),coaches,,https://de.wikipedia.org/wiki/Umbauwagen_(DB),Wikipedia,1821,
+RS-091-025,wheel_arrangement,four axles,,,https://de.wikipedia.org/wiki/Umbauwagen_(DB),Wikipedia,1955 baute des AW Hannover einen ersten vierachsigen Probewagen,in 1955 the Hannover works built a first four-axle trial coach
+RS-091-025,length,19.50 m,m,,https://www.fraenkische-museumseisenbahn.de/fuhrpark/personenwagen.php,history society,"19,50 m",19.50 m
+RS-091-025,weight,B4yg 28.5 t,t,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,"ein Gewicht von 28,5 t",a weight of 28.5 t
+RS-091-025,weight,B4yg 31.9 t (coach FME 24),t,,https://www.fraenkische-museumseisenbahn.de/fuhrpark/personenwagen.php,history society,"31,9 t",31.9 t
+RS-091-025,top_speed,permitted: 120 km/h,km/h,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,eine Höchstgeschwindigkeit von 120 km/h,a top speed of 120 km/h
+RS-091-025,capacity,B4yg 72 seats,seats,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,72 Sitzplätze,72 seats
+RS-091-025,known_faults,"no control line, so not used in push-pull trains",,,https://de.wikipedia.org/wiki/Umbauwagen_(DB),Wikipedia,Mangels Steuerleitung wurden die Wagen nicht in Wendezügen eingesetzt.,For lack of a control line the coaches were not used in push-pull trains.
+RS-091-025,retired,"end of 1990, a few in 1992",,,https://de.wikipedia.org/wiki/Umbauwagen_(DB),Wikipedia,"Die letzten Wagen wurden Ende 1990, vereinzelt 1992, ausgemustert","The last coaches were withdrawn at the end of 1990, a few in 1992"
+RS-091-025,survivors_today,the Hanau museum railway runs two in its museum train. Checked 2026-12-26,,,http://museumseisenbahn-hanau.de/verein/fahrzeuge-personenwagen,history society,zwei fahren in unserem Museumszug mit,two run in our museum train
+RS-091-026,name,TEE bar car ARDmh,,,https://rheingold-zug.eu/Unsere_Wagen/,history society,ARD - TEE Barwagen,ARD - TEE bar car
+RS-091-026,kind,passenger car,,,https://rheingold-zug.eu/Unsere_Wagen/,history society,4 Abteile 1. Klasse mit je 6 Plätzen,4 first-class compartments with 6 seats each
+RS-091-026,country,Germany,,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,Bis 1980 wurde stattdessen ein Barwagen der Gattung ARDmh105 mitgeführt,Until 1980 a bar car of class ARDmh105 ran in the train instead
+RS-091-026,first_built,1969 (preserved car),,1969,https://rheingold-zug.eu/Unsere_Wagen/,history society,Baujahr: 1969,Year built: 1969
+RS-091-026,length,27.5 m over buffers,m,,https://rheingold-zug.eu/Unsere_Wagen/,history society,"LüP: 27,5 m",Length over buffers: 27.5 m
+RS-091-026,top_speed,permitted: 200 km/h,km/h,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Höchstgeschwindigkeit: 200 km/h,Top speed: 200 km/h
+RS-091-026,capacity,"four first-class compartments of 6 seats, plus an open room with 20 seats",seats,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Großraum mit 20 Plätzen an 3x 4er und 4x 2er Tischen.,Open room with 20 seats at three 4-seat and four 2-seat tables.
+RS-091-026,survivors_today,"one, in running order, with the Freundeskreis Eisenbahn Köln train. Checked 2026-12-26",,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Zustand: betriebsfähig,Condition: in running order
+RS-091-027,name,"Halberstadt centre-entrance coach (Bmhe, Bmh)",,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,Die Halberstädter Mitteleinstiegswagen sind eine Gattung von Personenwagen,The Halberstadt centre-entrance coaches are a class of passenger coaches
+RS-091-027,kind,passenger car,,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,Die Halberstädter Mitteleinstiegswagen sind eine Gattung von Personenwagen,The Halberstadt centre-entrance coaches are a class of passenger coaches
+RS-091-027,country,Germany,,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,Diese wurden vom Raw Halberstadt hergestellt.,These were made by the Halberstadt repair works.
+RS-091-027,railroad,"Deutsche Reichsbahn (DR, East Germany)",,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,gehört zu den bekanntesten Klassikern des einstigen DR-Städte- und Eilzugverkehrs,is one of the best-known classics of the former DR city and semi-fast train service
+RS-091-027,maker,RAW Halberstadt,,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,Diese wurden vom Raw Halberstadt hergestellt.,These were made by the Halberstadt repair works.
+RS-091-027,first_built,1978,,1978,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,In den Jahren von 1978 bis 1983,In the years from 1978 to 1983
+RS-091-027,last_built,1983,,1983,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,In den Jahren von 1978 bis 1983,In the years from 1978 to 1983
+RS-091-027,number_built,1279 (Bmhe coaches),coaches,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,insgesamt 1279 Bmhe-Mitteleinstiegswagen gebaut,1279 Bmhe centre-entrance coaches built in all
+RS-091-027,length,26.4 m,m,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,"26,4 Meter langen Fahrzeugen",vehicles 26.4 metres long
+RS-091-027,weight,37.5 t,t,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,"37,5 t",37.5 t
+RS-091-027,top_speed,"permitted: 140 km/h, later limited to 120 km/h",km/h,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,für eine Höchstgeschwindigkeit von 140 km/h zugelassen,approved for a top speed of 140 km/h
+RS-091-027,top_speed,"permitted: 140 km/h, later limited to 120 km/h",km/h,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,auf 120 km/h beschränkt,limited to 120 km/h
+RS-091-027,capacity,88 seats,seats,,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,88 Sitzplätze in elf fiktiven Abteilen,88 seats in eleven notional compartments
+RS-091-027,retired,12 December 2015 at Deutsche Bahn,,2015,https://de.wikipedia.org/wiki/Halberst%C3%A4dter_Mitteleinstiegswagen,Wikipedia,endete bei der Deutschen Bahn am 12. Dezember 2015,ended at Deutsche Bahn on 12 December 2015
+RS-091-027,survivors_today,the Meiningen steam society lists Bmh 50 80 21-12 053-2 of 1979. Its page as stored 2026-12-26,,,https://www.meininger-dampflokverein.de/fahrzeuge,history society,Mitteleinstiegswagen Bmh 50 80 21-12 053-2,Centre-entrance coach Bmh 50 80 21-12 053-2
+RS-091-028,name,ÖBB double-deck push-pull coach (Dosto),,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,Die Nahverkehrs-Doppelstockwagen der Österreichischen Bundesbahnen (ÖBB),The local-service double-deck coaches of the Austrian Federal Railways (ÖBB)
+RS-091-028,kind,passenger car,,,https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege/doppelstock,railway company,A train set includes 1 control car and 4 intermediate cars.,
+RS-091-028,country,Austria,,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,Die Nahverkehrs-Doppelstockwagen der Österreichischen Bundesbahnen (ÖBB),The local-service double-deck coaches of the Austrian Federal Railways (ÖBB)
+RS-091-028,railroad,ÖBB,,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,Die Nahverkehrs-Doppelstockwagen der Österreichischen Bundesbahnen (ÖBB),The local-service double-deck coaches of the Austrian Federal Railways (ÖBB)
+RS-091-028,maker,SGP Verkehrstechnik; Siemens Transportation Systems (Prague); Jenbacher Transportsysteme,,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,"SGP Verkehrstechnik, Siemens Transportation Systems (Prag), Jenbacher Transportsysteme",
+RS-091-028,first_built,1996 (in service since),,1996,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,Sie sind seit 1996 im Einsatz.,They have been in use since 1996.
+RS-091-028,number_built,253 intermediate cars and 72 control cars,coaches,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,253 Zwischenwagen 72 Steuerwagen,"253 intermediate cars, 72 control cars"
+RS-091-028,price_new,"about 85 million schillings for one five-car set, paid by the city of Vienna",ATS,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,finanzierte gänzlich den Kauf einer fünfteiligen Garnitur (etwa 85 Mio. Schilling),paid in full for a five-car set (about 85 million schillings)
+RS-091-028,length,intermediate car: 26.8 m,m,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,"26,8 m",26.8 m
+RS-091-028,weight,intermediate car: 48 t,t,,https://de.wikipedia.org/wiki/%C3%96BB_Nahverkehrs-Doppelstockwagen,Wikipedia,48 t,
+RS-091-028,top_speed,service: 140 km/h,km/h,,https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege/doppelstock,railway company,Maximum speed: 140 km/h,
+RS-091-028,capacity,"86 seats in the control car, 114 in each intermediate car",seats,,https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege/doppelstock,railway company,Number of seats: 200 (including 86 in the control car and 114 in the intermediate cars),
+RS-091-028,survivors_today,still offered by ÖBB on its page about its trains. Checked 2026-12-26,,,https://www.oebb.at/en/reiseplanung-services/im-zug/unsere-zuege/doppelstock,railway company,A train set includes 1 control car and 4 intermediate cars.,
+RS-091-029,name,IC2 double-deck coach (Bombardier Twindexx),,2011,https://www.railwaygazette.com/?p=70689,magazine,137 Twindexx 2010 coaches and 27 Traxx P160AC electric locomotives,
+RS-091-029,kind,passenger car,,2011,https://www.railwaygazette.com/?p=70689,magazine,137 Twindexx 2010 coaches and 27 Traxx P160AC electric locomotives,
+RS-091-029,country,Germany,,2017,https://www.globalrailwayreview.com/?p=33195,magazine,on several routes in Germany,
+RS-091-029,railroad,Deutsche Bahn (long-distance),,2011,https://www.railwaygazette.com/?p=70689,magazine,DB’s first order for long-distance routes,
+RS-091-029,maker,"Bombardier Transportation, Görlitz (bogies from Siegen)",,2011,https://www.railwaygazette.com/?p=70689,magazine,"Görlitz plant, with bogies from Siegen",
+RS-091-029,number_built,137 coaches in the first order,coaches,2011,https://www.railwaygazette.com/?p=70689,magazine,137 Twindexx 2010 coaches and 27 Traxx P160AC electric locomotives,
+RS-091-029,number_built,25 more trainsets ordered later,trainsets,2017,https://www.globalrailwayreview.com/?p=33195,magazine,a further 25 TWINDEXX Vario double-deck Intercity trainsets,
+RS-091-029,price_new,€362m in 2011 for 137 coaches and 27 locomotives together,EUR,2011,https://www.railwaygazette.com/?p=70689,magazine,awarded Bombardier Transportation a €362m contract,
+RS-091-029,top_speed,service: 160 km/h,km/h,2011,https://www.railwaygazette.com/?p=70689,magazine,The 160 km/h push-pull trains,
+RS-091-029,capacity,"469 seats per five-car train, 70 in first class",seats,2011,https://www.railwaygazette.com/?p=70689,magazine,"providing a total of 469 seats, 70 in first class",
+RS-091-030,name,WLABme Görlitz prototype sleeping car of 1979,,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,Schlafwagen (WLABme),Sleeping car (WLABme)
+RS-091-030,kind,passenger car,,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,Schlafwagen (WLABme),Sleeping car (WLABme)
+RS-091-030,country,Germany,,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,Typenerprobung bei der DR und CSD in Velin,Type trials at the DR and the ČSD at Velim
+RS-091-030,railroad,"tried by the Deutsche Reichsbahn (DR, East Germany)",,1980,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,erster Einsatz bei der DR im Binnenverkehr,first use at the DR in domestic service
+RS-091-030,maker,VEB Waggonbau Görlitz,,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,VEB Waggonbau Görlitz,
+RS-091-030,first_built,1979,,1979,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,Baumuster als Schweißkonstruktion in Leichtbauweise,prototype as a welded lightweight construction (row: 1979)
+RS-091-030,wheel_arrangement,four axles,,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,Achsanzahl,Number of axles (cell value: 4)
+RS-091-030,length,26.4 m over buffers,m,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,"26,4","26.4 (row: length over buffers, m)"
+RS-091-030,weight,"52 t own weight, 54 t occupied",t,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,52,"52 (row: own weight, t)"
+RS-091-030,weight,"52 t own weight, 54 t occupied",t,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,54,"54 (row: occupied weight, t)"
+RS-091-030,top_speed,"listed: 160 km/h, printed in brackets",km/h,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,(160),
+RS-091-030,capacity,11 compartments; 22 berths in first class or 33 in second,berths,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,22/33,"22/33 (row: berths, 1st class/2nd class)"
+RS-091-030,retired,1998,,1998,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,Ausmusterung durch DB,withdrawn by DB (row: 1998)
+RS-091-030,survivors_today,"owned by OSEF, Löbau. Page as stored 2026-10-01",,,https://osef.de/fahrzeuge/waggons/schlafwagen,history society,Übernahme duch OSEF e.V.,taken over by OSEF e.V. (row: 1999)
+RS-091-031,name,WR4üm-62 hump-roofed dining car (Buckelspeisewagen),,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,einzige noch existierende Original-Speisewagen (Buckelspeisewagen) des Rheingold von 1962,only surviving original dining car (Buckelspeisewagen) of the 1962 Rheingold
+RS-091-031,kind,passenger car,,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Speisewagen mit 48 Plätzen und doppelstöckigem Versorgungstrakt.,Dining car with 48 seats and a double-deck service section.
+RS-091-031,country,Germany,,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,hatte die Bundesbahn als wartungsintensive und teure Sonderbauarten bereits in den 1970er Jahren außer Dienst gestellt,the Bundesbahn had already withdrawn them in the 1970s as costly special types needing much upkeep
+RS-091-031,railroad,Deutsche Bundesbahn,,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,hatte die Bundesbahn als wartungsintensive und teure Sonderbauarten bereits in den 1970er Jahren außer Dienst gestellt,the Bundesbahn had already withdrawn them in the 1970s as costly special types needing much upkeep
+RS-091-031,maker,Orenstein & Koppel (car 11 105),,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Hersteller: O&K (Orenstein und Koppel),Maker: O&K (Orenstein und Koppel)
+RS-091-031,first_built,1962 (type),,1962,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,einzige noch existierende Original-Speisewagen (Buckelspeisewagen) des Rheingold von 1962,only surviving original dining car (Buckelspeisewagen) of the 1962 Rheingold
+RS-091-031,first_built,1963 (car 11 105),,1963,https://rheingold-zug.eu/Unsere_Wagen/,history society,Baujahr: 1963,Year built: 1963
+RS-091-031,number_built,5 (whole type),cars,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,Fünf dieser Wagen wurden in Dienst gestellt.,Five of these cars were put into service.
+RS-091-031,length,26.4 m over buffers,m,,https://rheingold-zug.eu/Unsere_Wagen/,history society,"LüP: 26,4 m",Length over buffers: 26.4 m
+RS-091-031,top_speed,permitted: 160 km/h,km/h,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Höchstgeschwindigkeit: 160 km/h,Top speed: 160 km/h
+RS-091-031,capacity,48 seats,seats,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Speisewagen mit 48 Plätzen und doppelstöckigem Versorgungstrakt.,Dining car with 48 seats and a double-deck service section.
+RS-091-031,known_faults,needed much upkeep and was costly,,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,wartungsintensive und teure Sonderbauarten,costly special types needing much upkeep
+RS-091-031,retired,1970s,,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,bereits in den 1970er Jahren außer Dienst gestellt,already withdrawn in the 1970s
+RS-091-031,why_replaced,costly special type needing much upkeep,,,https://de.wikipedia.org/wiki/Rheingold_(Zug),Wikipedia,wartungsintensive und teure Sonderbauarten,costly special types needing much upkeep
+RS-091-031,survivors_today,car 11 105 is in running order with the Freundeskreis Eisenbahn Köln. Checked 2026-12-26,,,https://rheingold-zug.eu/Unsere_Wagen/,history society,Zustand: betriebsfähig,Condition: in running order
+RS-091-032,name,ÖBB Long Schlieren coach (CityShuttle),,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,"The Long Schlieren, currently branded as the CityShuttle, is a class of push-pull railway carriage",
+RS-091-032,kind,passenger car,,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,"The Long Schlieren, currently branded as the CityShuttle, is a class of push-pull railway carriage",
+RS-091-032,country,Austria,,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,Introduced in 1980 as ÖBB's flagship long-distance carriage,
+RS-091-032,railroad,ÖBB,,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,Introduced in 1980 as ÖBB's flagship long-distance carriage,
+RS-091-032,maker,Simmering-Graz-Pauker; Jenbacher,,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,"Simmering-Graz-Pauker, Jenbacher",
+RS-091-032,first_built,1980,,1980,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,Introduced in 1980 as ÖBB's flagship long-distance carriage,
+RS-091-032,last_built,1989,,1989,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,1980-1989,
+RS-091-032,number_built,566 standard coaches and 152 cab cars,coaches,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,"566 standard carriages, 152 cab cars",
+RS-091-032,length,26.4 m,m,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,a UIC-standard car body length of 26.4 meters,
+RS-091-032,top_speed,design: 160 km/h,km/h,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,a higher design speed of 160kph,
+RS-091-032,retired,withdrawals since 2016,,,https://en.wikipedia.org/wiki/%C3%96BB_Long_Schlieren,Wikipedia,Since 2016,

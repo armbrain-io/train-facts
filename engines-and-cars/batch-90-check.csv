@@ -1,0 +1,118 @@
+id,field,old value,new value,reason
+RS-090-001,weight (fact),"68,075 kg (150,080 lb) (adhesive weight)","68,075 kg (150,080 lb) (engine)",page gives the same figure as locomotive weight
+RS-090-001,weight,"68,075 kg (150,080 lb) (adhesive weight)","68,075 kg (150,080 lb) (engine)",page gives the same figure as locomotive weight
+RS-090-002,weight (fact),"113,797 kg (250,879 lb) (adhesive weight)","113,797 kg (250,879 lb) (engine)",page gives the same figure as locomotive weight
+RS-090-002,weight,"113,797 kg (250,879 lb) (adhesive weight)","113,797 kg (250,879 lb) (engine)",page gives the same figure as locomotive weight
+RS-090-009,weight (fact),"125,500 kg (276,700 lb) (adhesive weight)","125,500 kg (276,700 lb) (engine)",page gives the same figure as locomotive weight
+RS-090-009,weight,"125,500 kg (276,700 lb) (adhesive weight)","125,500 kg (276,700 lb) (engine)",page gives the same figure as locomotive weight
+RS-090-001,survivors_today (fact),No. E23 on a plinth and No. E25 at Danskraal (page as of 2026-12-21),No. E25 at Danskraal (page as of 2026-12-21),one quote covered only E25
+RS-090-001,survivors_today (fact),,"No. E23 on a plinth at Union Carriage & Wagon, photographed 2009 (page as of 2026-12-21)",added: No. E23 plinthed at
+RS-090-001,survivors_today,No. E23 on a plinth and No. E25 at Danskraal (page as of 2026-12-21),"No. E25 at Danskraal (page as of 2026-12-21); No. E23 on a plinth at Union Carriage & Wagon, photographed 2009 (page as of 2026-12-21)",E23 evidence is a 2009 photo caption
+RS-090-005,survivors_today (fact),E496 of Series 1 was a workshop shunter in 2014 (page as of 2026-12-21),,a 2014 status does not show what survives today
+RS-090-005,survivors_today,E496 of Series 1 was a workshop shunter in 2014 (page as of 2026-12-21),,a 2014 status does not show what survives today
+RS-090-005,known_faults (fact),flaking white metal linings,flaking white metal linings in the traction motor suspension bearings,part named on the page
+RS-090-005,known_faults,flaking white metal linings,flaking white metal linings in the traction motor suspension bearings,part named on the page
+RS-090-007,number_built (fact),,960 (all eleven series),added: with altogether 960 units built
+RS-090-007,number_built,100 (Series 4 only),100 (Series 4 only); 960 (all eleven series),total found on the page already cited for the dates
+RS-090-007,summary,The Class 6E1 was a 3 kV DC locomotive delivered in eleven series between 1969 and 1984. One Series 4 engine reached a speed of 245 km/h; the measurements here are for Series 4.,The Class 6E1 was a 3 kV DC locomotive with 960 delivered in eleven series between 1969 and 1984. One Series 4 engine reached a speed of 245 km/h; the measurements here are for Series 4.,total added
+RS-090-008,what_it_pulled (fact),goods trains; first used on the Ermelo to Richards Bay coal line,first used on the Ermelo to Richards Bay coal line,split so each part has its own quote
+RS-090-008,what_it_pulled (fact),,mainly goods trains,added: The Class 7E was designed primarily for goods train service
+RS-090-008,what_it_pulled,goods trains; first used on the Ermelo to Richards Bay coal line,first used on the Ermelo to Richards Bay coal line; mainly goods trains,split so each part has its own quote
+RS-090-009,designer (fact),,Hitachi,added: Hitachi
+RS-090-009,designer,,Hitachi,printed in the page table
+RS-090-010,designer (fact),,BBC-Siemens,added: BBC-Siemens
+RS-090-010,designer,,BBC-Siemens,printed in the page table
+RS-090-010,what_it_pulled (fact),,shunting work,added: The Class 8E electric shunting locomotive was designed for the SAR
+RS-090-010,what_it_pulled,,shunting work,stated on the page
+RS-090-010,summary,"The Class 8E was a low-speed 3 kV DC locomotive, with a maximum of 75 km/h, built by Union Carriage & Wagon between 1983 and 1985. Of 107 built, 100 went to the South African Railways.","The Class 8E was a 3 kV DC shunting locomotive, with a maximum of 75 km/h, built by Union Carriage & Wagon between 1983 and 1985. Of 107 built, 100 went to the South African Railways.","""low-speed"" was not quoted; page says shunting"
+RS-090-010,tags,,shunting,page says shunting locomotive
+RS-090-011,name (fact),"South African Class 9E, Series 1","The South African Railways Class 9E, Series 1 of 1978 is an electric locomotive.",quote was the page title
+RS-090-014,name (fact),South African Class 14E,The Spoornet Class 14E of 1991 was a South African electric locomotive.,quote was the page title
+RS-090-016,name (fact),"South African Class 18E, Series 1","The Spoornet Class 18E, Series 1 of 2000 is a",quote was the page title
+RS-090-011,other_names,Class 9E Series 2,,"a separate series, not a name for this record"
+RS-090-016,other_names,Class 18E Series 2,,"a separate series, not a name for this record"
+RS-090-014,length (fact),"17,400 mm (57 ft 1 in) over body","18,500 mm (60 ft 8+3⁄8 in) over couplers","over couplers, as in the other records; body length was used before"
+RS-090-014,length,"17,400 mm (57 ft 1 in) over body","18,500 mm (60 ft 8+3⁄8 in) over couplers","over couplers, as in the other records; body length was used before"
+RS-090-014,length (fact),"17,400 mm (57 ft 1 in)","18,500 mm (60 ft 8+3⁄8 in)",over couplers
+RS-090-016,known_faults (fact),pipes leaked at the joints and were hard to repair,,"the leaking pipes were on the Class 6E1 before rebuilding, not on the 18E"
+RS-090-016,known_faults (fact),fleet already ageing by 2013,,fleet age is not a fault of the design
+RS-090-016,known_faults,pipes leaked at the joints and were hard to repair; fleet already ageing by 2013,,leaking pipes belonged to the Class 6E1; fleet age is not a fault
+RS-090-016,what_it_pulled (fact),"Blue Train, among others","Blue Train (Class 18E, series not stated)","""among others"" not in the quote; the page does not name the series"
+RS-090-016,what_it_pulled,"Blue Train, among others","Blue Train (Class 18E, series not stated)","""among others"" not in the quote; the page does not name the series"
+RS-090-016,summary,The Class 18E is a 3 kV DC locomotive made by rebuilding Class 6E1 engines at Koedoespoort in Pretoria. Series 1 came to 446 rebuilds between 2000 and 2009.,"The Class 18E, Series 1 is a 3 kV DC locomotive made by rebuilding Class 6E1 engines at Koedoespoort in Pretoria. Series 1 came to 446 rebuilds between 2000 and 2009.",names the series
+RS-090-017,kind (fact),to purchase 110 electric locomotives over the next five years.,to purchase 110 electric locomotives over the next five years,the full stop is not on the page at that point
+RS-090-017,maker (fact),Principal subcontractors are Toshiba and the Union Carriage & Wagon Partnership.,Principal subcontractors are Toshiba and the Union Carriage & Wagon Partnership,the full stop is not on the page at that point
+RS-090-017,price_new (fact),R3.5 billion for 110 locomotives,"R3.5 billion for 110 locomotives, 2006 contract",article dated 1 March 2006
+RS-090-017,price_new,R3.5 billion for 110 locomotives,"R3.5 billion for 110 locomotives, 2006 contract",article dated 1 March 2006
+RS-090-017,summary,The Class 19E is a dual-voltage locomotive built by Toshiba and Union Carriage & Wagon that hauls export coal. The order was for 110 engines at a cost of R3.5 billion.,The Class 19E is a dual-voltage locomotive built by Toshiba and Union Carriage & Wagon that hauls export coal. The order was for 110 engines at a cost of R3.5 billion in 2006.,year added
+RS-090-017,summary,The Class 19E is a dual-voltage locomotive built by Toshiba and Union Carriage & Wagon that hauls export coal. The order was for 110 engines at a cost of R3.5 billion in 2006.,The Class 19E is a dual-voltage locomotive from Toshiba and Union Carriage & Wagon that hauls export coal. The order was for 110 engines at a cost of R3.5 billion in 2006.,both were subcontractors
+RS-090-017,designer (fact),,Mitsui,added: Mitsui
+RS-090-017,designer,,Mitsui,printed in the page table
+RS-090-017,country source_type,maker association (JORSA),trade association,JORSA is an industry association
+RS-090-017,name (fact),https://en.wikipedia.org/wiki/South_African_Class_19E | Wikipedia | South African Class 19E,https://jorsa.or.jp/en/exports/detail.php?id=57 | trade association | Class 19E Dual-Voltage (25kV AC/ 3kV DC) Electric locomotive,better source than Wikipedia
+RS-090-018,price_new (fact),"R2.7 billion for 95 locomotives, contract value","R2.7 billion for 95 locomotives (contract value, stated in 2015)",makes clear what the year refers to
+RS-090-018,price_new,"R2.7 billion for 95 locomotives, contract value","R2.7 billion for 95 locomotives (contract value, stated in 2015)",makes clear what the year refers to
+RS-090-018,length (fact),"18,268 mm (59 ft 11.2 in)","18,268 mm (59 ft 11.2 in) over couplers",page says over couplers
+RS-090-018,length,"18,268 mm (59 ft 11.2 in)","18,268 mm (59 ft 11.2 in) over couplers",page says over couplers
+RS-090-018,fuel_or_current (fact),Dual 3 kV DC & 25 kV AC 50 Hz catenary |  | https://en.wikipedia.org/wiki/South_African_Class_20E | Wikipedia | Dual 3 kV DC & 25 kV AC 50 Hz catenary,"3 kV DC and 25 kV AC | 2013 | https://www.engineeringnews.co.za/article/transnet-gears-up-to-assemble-chinese-locomotives-after-receiving-first-units-2013-11-18 | trade magazine | which were able to operate on 3 kV direct current networks, as well as 25 kV alternating current traction supply systems.",better source than Wikipedia
+RS-090-018,fuel_or_current,Dual 3 kV DC & 25 kV AC 50 Hz catenary,3 kV DC and 25 kV AC,better source than Wikipedia
+RS-090-019,railroad (fact),"2014 | accepted delivery of all 100 locomotives from CSR, paying for them in eight instalments totalling R1.63-billion",2015 | Transnet accepted delivery of all 100 locomotives from CSR,quote cut before a sum that conflicts with the contract price; delivery was July to December 2015
+RS-090-021,length (fact),,"22,632 mm over couplings","added: measure 22,632 mm in length over couplings"
+RS-090-021,length,,"22,632 mm over couplings",found on the trade page
+RS-090-022,what_it_pulled (fact),"test work, not normal trains | withdrawn from revenue service for use as an experimental 25 kV AC locomotive",test work for the 25 kV AC electrification | It was used for testing to detect and eliminate potential problems,quote shows the use
+RS-090-022,what_it_pulled,"test work, not normal trains",test work for the 25 kV AC electrification,matches quote
+RS-090-022,first_built (fact),1978,In 1978 one was withdrawn from revenue service for use as an experimental 25 kV AC locomotive.,quote shows a conversion
+RS-090-023,row.railroad,"BCK (Compagnie du Chemin de fer du Bas-Congo au Katanga), later KDL",BCK (Compagnie du Chemin de fer du Bas-Congo au Katanga),"""later KDL"" not stated: neither article links BCK to KDL"
+RS-090-023,railroad.value,"BCK (Compagnie du Chemin de fer du Bas-Congo au Katanga), later KDL",BCK (Compagnie du Chemin de fer du Bas-Congo au Katanga),quote now shows the full name
+RS-090-023,railroad.exact_quote,"コ ン ゴB･C･K･鉄道納1,600kW交流電気機関車",COMPAGNIEDUCHEMINDEFERDUBAS,quote now shows the full name
+RS-090-023,railroad.english_translation,"1,600 kW AC electric locomotive delivered to the B.C.K. railway, Congo",Compagnie du Chemin de fer du Bas-(Congo au Katanga); run together in the scanned text,quote now shows the full name
+RS-090-023,row.length,"13,960 mm (first of three printed dimensions)","13,960 mm over coupling faces",table label is length over coupling faces
+RS-090-023,length.value,"13,960 mm (first of three printed dimensions)","13,960 mm over coupling faces",table label is length over coupling faces
+RS-090-023,top_speed.value,service: 52 km/h maximum operating speed; 70 km/h maximum safe speed,service: 52 km/h maximum operating speed,quote covers only 52 km/h
+RS-090-023,top_speed,,70 km/h maximum safe speed,row value had no fact of its own; b is scan noise for h
+RS-090-023,top_speed.value,design: can accelerate to 70 km/h on level track with 850 t,can haul 850 t on level track and accelerate to 70 km/h,literal spacing; not labelled a design speed
+RS-090-023,top_speed.exact_quote,平たん線にて850tをけん引し70km/hまで加速可能,平たん線にて850 tをけん引し70km/hまで加速可能,literal spacing; not labelled a design speed
+RS-090-023,row.what_it_pulled,passenger and freight trains; 850 t designed load,passenger and freight trains; 850 t on level track,source says it can haul 850 t
+RS-090-023,what_it_pulled.value,passenger and freight trains; 850 t designed load,passenger and freight trains,quote covers only the use
+RS-090-023,what_it_pulled.unit,t,,quote covers only the use
+RS-090-023,what_it_pulled.value,850 t designed load,can start 850 t and haul it on level track,"literal spacing; ""designed load"" not in source"
+RS-090-023,what_it_pulled.exact_quote,"850tけん引引出し可能,平たん線にて850tをけん引し70km/hまで加速可能","850tけん引引出し可能,平たん線にて850 tをけん引し70km/hまで加速可能","literal spacing; ""designed load"" not in source"
+RS-090-023,pulling_force.value,"maximum 22,800 kg; one-hour rating 15,320 kg","maximum 22,800 kg",quote covers only the maximum
+RS-090-023,row.summary,"Hitachi delivered these 62 t Bo-Bo electrics for passenger and freight work in Congo in July 1969 and April 1972, 15 in all. They ran on 1,067 mm gauge under 50 Hz AC wires and were rated at 1,600 kW for one hour.","Hitachi delivered 15 AC electrics to Congo in July 1969 and April 1972, starting with five of these 62 t Bo-Bo machines for passenger and freight work. They ran on 1,067 mm gauge under 50 Hz AC wires and were rated at 1,600 kW for one hour.",62 t and Bo-Bo are given for the first five
+RS-090-024,row.length,"18,660 mm (first of three printed dimensions)","18,660 mm over main coupling faces",table label
+RS-090-024,length.value,"18,660 mm (first of three printed dimensions)","18,660 mm over main coupling faces",table label
+RS-090-024,what_it_pulled.value,"passenger and freight trains; 1,200 t load",passenger and freight trains,quote covers only the use
+RS-090-024,what_it_pulled.unit,t,,quote covers only the use
+RS-090-024,what_it_pulled.exact_quote,用 途 客貨両用,客貨両用,quote covers only the use
+RS-090-024,what_it_pulled.value,"1,200 t designed load","1,200 t load, within a 15.5 t axle load limit","source says hauling, within a 15.5 t axle load limit"
+RS-090-024,power.value,"2,400 kW rated","2,400 kW output",table gives output with speed and tractive force
+RS-090-024,row.power,"2,400 kW rated","2,400 kW output",kind of rating not confirmed
+RS-090-024,row.summary,"Hitachi delivered ten of these 93 t Bo-Bo-Bo thyristor electrics to Zaire National Railways. They were rated at 2,400 kW and designed to haul 1,200 t under 50 Hz AC wires on 1,067 mm gauge.","Hitachi delivered ten of these 93 t Bo-Bo-Bo thyristor electrics to Zaire National Railways. They had an output of 2,400 kW and were meant to haul 1,200 t under 50 Hz AC wires on 1,067 mm gauge.",follows corrected facts
+RS-090-024,name.exact_quote,"2,400kW ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS",ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS,first figure reads 2.400 in the scan; trimmed to the literal part
+RS-090-024,kind.exact_quote,"2,400kW ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS",ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS,first figure reads 2.400 in the scan; trimmed to the literal part
+RS-090-024,country.exact_quote,"2,400kW ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS",ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS,first figure reads 2.400 in the scan; trimmed to the literal part
+RS-090-024,railroad.exact_quote,"2,400kW ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS",ThYristorized AC Electric Locomotives for Zaire NationalRailwaYS,first figure reads 2.400 in the scan; trimmed to the literal part
+RS-090-026,name,,listed by Railvolution as a second batch of Class E-1400,naming differs between sources
+RS-090-026,price_new,,about EUR 130 million for the order of 30 (2018),second price found on maker page
+RS-090-026,row.price_new,1.5 billion dirhams (over EUR 140 million) for the order of 30,"about EUR 130 million (maker, 2018) or 1.5 billion dirhams, over EUR 140 million (Railway Gazette, 2020), for the order of 30",sources disagree
+RS-090-026,row.summary,"ONCF ordered 30 of these 3 kV DC electrics from Alstom's Belfort plant in 2018, and the first was shipped to Morocco in December 2019. They have a nominal power of 5.5 MW and a maximum operating speed of 160 km/h.","ONCF ordered 30 of these 3 kV DC, 5.5 MW, 160 km/h electrics from Alstom's Belfort plant in 2018, and the first was shipped to Morocco in December 2019. Sources disagree on the price of the order: about 130 million euros in Alstom's release, over 140 million in Railway Gazette.",mention the disagreement
+RS-090-027,kind.source_link,https://core.ac.uk/download/43593562.pdf,https://www.heraldonline.co.zw/nrz-seeks-to-dispose-of-30-electric-locos/,quote tied to this fleet and route
+RS-090-027,kind.source_type,journal,newspaper,quote tied to this fleet and route
+RS-090-027,kind.year,1985,,quote tied to this fleet and route
+RS-090-027,kind.exact_quote,"made up of 30 electric locomotives, 87 steam locomotives",30 electric locomotives that used to ply the Dabuka- Harare line,quote tied to this fleet and route
+RS-090-027,known_faults,stranded on the line when the power supply was cut,,loss of line power is not a fault of the locomotive
+RS-090-027,row.known_faults,stranded on the line when the power supply was cut,,see fact removal
+RS-090-027,retired.value,"electric working suspended, as reported 22 February 2008","out of use by 22 February 2008, when diesels hauled all trains on the route",source says diesels hauled all trains
+RS-090-027,retired,,de-commissioned (undated newspaper report),states the retirement directly
+RS-090-027,row.retired,"electric working suspended, as reported 22 February 2008",de-commissioned (undated newspaper report); diesels hauled all trains on the route by 22 February 2008,match to sources
+RS-090-030,row.summary,"Pafawag in Poland built 23 of these six-axle electrics for Morocco in 1975 and 1976, a modified version of the Polish ET22. They were meant for phosphorite trains to Casablanca and later worked passenger trains.","Pafawag in Poland built 23 of these electrics for Morocco, a modified type of the Polish 201E (ET22) family; one source page dates them 1975 to 1976 and another says delivered in 1976. They were meant for phosphorite trains to Casablanca and later worked passenger trains.",mention the date disagreement
+RS-090-030,last_built,,delivered in 1976,second dating
+RS-090-030,what_it_pulled.value,"phosphorite trains to Casablanca, later passenger trains",later passenger trains,quote covers only passenger use
+RS-090-031,maker,Alstom,,"maker inferred, no page names Alstom as maker of E 1300"
+RS-090-031,row.maker,Alstom,,inferred
+RS-090-031,kind.value,electric,"electric (listed as similar to SNCF BB 7200, an electric locomotive)",Alstom sentence does not name E 1300
+RS-090-031,kind.source_link,https://alstom.com/press-releases-news/2009/9/Alstom-delivers-the-first-Prima-II-locomotive-to-the-ONCF-in-Morocco-20090924,https://en.wikipedia.org/wiki/List_of_stock_used_by_ONCF,Alstom sentence does not name E 1300
+RS-090-031,kind.source_type,maker,Wikipedia,Alstom sentence does not name E 1300
+RS-090-031,kind.exact_quote,Twenty-seven electric locomotives have been delivered to the ONCF since 1992.,Similar to SNCF Class BB 7200.,Alstom sentence does not name E 1300
+RS-090-031,kind,,electric: the BB 7200 it is compared with is a 1.5 kV DC electric,supports the kind
+RS-090-031,row.summary,"Morocco's railway received 18 of these electrics for passenger trains, listed under 1992. They are listed at 4000 kW with a maximum speed of 160 km/h and resemble the French BB 7200.","Morocco's railway received 18 of these electrics for passenger trains, listed under 1992. They are listed at 4000 kW with a maximum speed of 160 km/h and as similar to the French BB 7200.",wording

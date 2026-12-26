@@ -2784,3 +2784,33 @@ RS-088-029,MÁV class M44,M44; Ganz-MÁVAG DVM2; A25 (MOL); PKP SM41; ŽS 641; B
 RS-088-030,Ganz-MÁVAG class M63,"MÁV M63; M63; M63,003",88,diesel,Hungary,,1970s,Co'Co',,express; preserved,2,no,no,batch-88.csv
 RS-088-031,Ganz-MÁVAG class M31,"MÁV M31; M31; M31,2035",88,diesel,Hungary,,1950s,C,,shunting; preserved,2,yes,no,batch-88.csv
 RS-088-032,JŽ class 731 (Jenbacher licence),JŽ 731; SŽ 731; HŽ 2131; Jembah; Jenbach; ĐĐ DHL 400,88,diesel,Yugoslavia,"Yugoslav Railways (JŽ), later Slovenian (SŽ 731) and Croatian (HŽ 2131) railways",1950s,C,"1,435 mm",shunting; standard-gauge,1,no,no,batch-88.csv
+RS-089-001,Pennsylvania Railroad class F39 75-foot piggyback flat car,F39; PRR 470513; TTX 470513; ATTX 470513; TrucTrain flat car; F39A (PRR-built follow-on),89,freight car,United States,Pennsylvania Railroad (leased); later Trailer Train,1950s,,,goods; numerous; preserved,0,no,yes,batch-89.csv
+RS-089-002,Pennsylvania Railroad class ND four-wheel caboose,ND; PRR 476199; Huntingdon & Broad Top No. 16; Pennsylvania Railroad bobber caboose; cabin car,89,freight car,United States,Pennsylvania Railroad; Huntingdon & Broad Top Mountain Railroad (No. 16),1900s,,,goods; preserved,1,no,no,batch-89.csv
+RS-089-003,Pennsylvania Railroad class N5c caboose,N5c; PRR 477947; porthole caboose; cabin car,89,freight car,United States,Pennsylvania Railroad,1940s,,,goods; preserved,0,no,no,batch-89.csv
+RS-089-004,Pennsylvania Railroad class GL steel hopper car,GL; PRR 33164; Schoen pressed steel hopper,89,freight car,United States,Pennsylvania Railroad,1890s,,,goods; preserved,2,no,no,batch-89.csv
+RS-089-005,Pennsylvania Railroad class G39a ore car,G39a; ore jenny; PRR 13182,89,freight car,United States,Pennsylvania Railroad,1960s,,,goods; preserved,1,no,no,batch-89.csv
+RS-089-006,Pennsylvania Railroad class X54 insulated boxcar,X54; PRR 19103; insulated boxcar,89,freight car,United States,Pennsylvania Railroad,1960s,,,goods; preserved,2,yes,no,batch-89.csv
+RS-089-007,Baltimore & Ohio class M-15N wagon-top boxcar,M-15N; B&O 374065; wagon-top boxcar; wagontop box car,89,freight car,United States,Baltimore & Ohio,1920s,,,goods; preserved,0,no,no,batch-89.csv
+RS-089-008,Baltimore & Ohio class I-17A bay window caboose,I-17A; B&O C-2943; CSX 902943; bay window caboose,89,freight car,United States,Baltimore & Ohio Railroad; later Chessie System and CSX Transportation,1960s,,,goods; preserved,1,no,no,batch-89.csv
+RS-089-009,Chesapeake & Ohio 90700 series center-cupola caboose,C&O 90700-90799; K3-3 (1926-35); 2-CCA specification; C&O 90751,89,freight car,United States,Chesapeake & Ohio,1920s,,,goods; preserved,2,yes,no,batch-89.csv
+RS-089-010,Illinois Central side-door steel cupola caboose,IC 9792; ICG 9792; Illinois Central homebuilt caboose; Centralia caboose,89,freight car,United States,Illinois Central; later Illinois Central Gulf,1940s,,,goods; preserved,1,no,no,batch-89.csv
+RS-089-011,Norfolk & Western class H2a 70-ton hopper car,H2a; N&W 15500-25499; H-2a,89,freight car,United States,Norfolk & Western Railway,1940s,,,goods; numerous,0,no,no,batch-89.csv
+RS-089-012,Norfolk & Western class F1 depressed-center flat car No. 70099,F1; N&W 70099; F-1,89,freight car,United States,Norfolk & Western Railway,1940s,,,goods; one-off,0,no,no,batch-89.csv
+RS-089-013,Norfolk & Western class HC-3 covered hopper,HC-3; N&W 70220-70284,89,freight car,United States,Norfolk & Western Railway,1930s,,,goods,0,no,no,batch-89.csv
+RS-089-015,Fruit Growers Express ice refrigerator car (No. 57708),FGE 57708; FGEX; reefer; class RS refrigerator car,89,freight car,United States,Fruit Growers Express Company (private car line),1920s,,,goods; preserved,2,no,no,batch-89.csv
+RS-089-016,Lehigh Valley four-wheel bobber caboose (No. 2606),LV 2606; Lehigh Valley bobber,89,freight car,United States,Lehigh Valley Railroad,,,,goods; preserved,2,no,no,batch-89.csv
+RS-089-017,Santa Fe class Rr-W and Rr-X wooden refrigerator car,SFRD 12951-17950; SFRD 21335; ATSF 205073-MW; class Rr-19 (rebuild),89,freight car,United States,"Atchison, Topeka & Santa Fe",1920s,,,goods; preserved; numerous,0,no,no,batch-89.csv
+RS-089-018,Milwaukee Road ribbed-side bay window caboose (No. 01904 type),Milwaukee Road 01904; 991904; STMA 995; Milwaukee Road 01907 (photo caption),89,freight car,United States,"Chicago, Milwaukee, St. Paul & Pacific (Milwaukee Road)",1940s,,,goods; preserved,0,no,no,batch-89.csv
+RS-089-019,Union Pacific class BI-70-9 steel boxcar,UP 498769,89,freight car,United States,Union Pacific,1960s,,,goods; preserved,0,no,no,batch-89.csv
+RS-089-020,Santa Fe class Ga-108 mill gondola,ATSF 72250-72999; ATSF 72312,89,freight car,United States,"Atchison, Topeka & Santa Fe",1950s,,,goods; preserved; numerous,0,no,no,batch-89.csv
+RS-089-021,Union Pacific class CA-5 steel caboose,UP 3900-3999; UP 3947; UP 25247,89,freight car,United States,Union Pacific,1950s,,,goods; preserved; numerous,0,no,no,batch-89.csv
+RS-089-022,Southern Pacific class C-40-3 steel cupola caboose,SP 1058,89,freight car,United States,Southern Pacific,1940s,,,goods; preserved; numerous,1,no,no,batch-89.csv
+RS-089-023,Southern Pacific class C-30-6 bay window caboose,SP 1351,89,freight car,United States,Southern Pacific,1950s,,,goods; preserved,0,no,no,batch-89.csv
+RS-089-024,Union Pacific class H-70-1 open-top triple hopper,UP 6000-7949; UP 17801; SWPC 101; UP 7801,89,freight car,United States,Union Pacific,1940s,,,goods; preserved; numerous,0,no,no,batch-89.csv
+RS-089-025,Union Pacific class S-40-16 tri-level hog car,UP 43000-43269; UP 43009; tri-level hog car,89,freight car,United States,Union Pacific,1960s,,,goods; preserved; numerous,0,no,no,batch-89.csv
+RS-089-026,Pacific Fruit Express class R-70-7 mechanical refrigerator car,PFE 300001-300025; PFE 300010; UPRX 300010,89,freight car,United States,Pacific Fruit Express,1950s,,,goods; preserved,0,no,no,batch-89.csv
+RS-089-027,Pacific Fruit Express class R-30-12 wooden refrigerator car,PFE 19920-22519; PFE 20420; PFE 74583; class R-30-16 (rebuild),89,freight car,United States,Pacific Fruit Express,1920s,,,goods; preserved; numerous,0,no,no,batch-89.csv
+RS-089-028,Vert-A-Pac automobile car,Vert-A-Pac,89,freight car,United States,Southern Pacific,,,,goods,0,no,no,batch-89.csv
+RS-089-029,"TrinityRail 6,541 cubic foot covered hopper",Trinity 6541 covered hopper,89,freight car,United States,,,,,goods,0,no,no,batch-89.csv
+RS-089-030,"Greenbrier 5,185 cubic foot grain hopper with Tsunami Gate","Greenbrier 5,185 cubic foot grain hopper",89,freight car,United States,,,,,goods,0,no,no,batch-89.csv
+RS-089-031,Greenbrier Multi-Max autorack,Multi-Max; Multi-Max Plus,89,freight car,United States,,,,,goods,0,no,no,batch-89.csv

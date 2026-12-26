@@ -1,0 +1,143 @@
+
+## Checking (2026-12-26 01:15 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-89-check.csv.
+- RS-089-014 (New York Central Flexi-Van flat car) was removed: its court-opinion source came back empty and another copy is not accepted. The ID is not reused. RS-089-032 was never used.
+- 10 records have a usable picture. 020 was not searched by name.
+- 018: the two pictures of a 1951 car were removed, since the record covers the 1941 type.
+- 023: the count of 50 may be one order only.
+
+## Calls and gaps by record
+
+- RS-089-001: Weight read as empty weight: the page gives it beside a separate load-carrying capacity.
+- RS-089-001: The F39A museum car No. 470860 (page p=360) is listed at 78,800 lb and also 75 ft; treated as a follow-on of the same type, not a separate record.
+- RS-089-001: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-001 (pictures): One Commons search for Trailer Train flat cars found no picture.
+- RS-089-002: Class designers' term is cabin car; the class was wooden bodied with a cupola.
+- RS-089-002: Number built not found on an allowed page, left empty.
+- RS-089-002: The page does not say in so many words that the car is on display; survivors_today says only that the collection page lists it.
+- RS-089-002: searched, none found: side, front, interior, drawing
+- RS-089-002 (pictures): One still picture of the class found. It shows the car in Huntingdon & Broad Top paint, not Pennsylvania Railroad paint.
+- RS-089-003: For the build notes: the same page says the car has four porthole windows on each side, "making use of glass manufactured for battleships."
+- RS-089-003: Different from class N5 (1914), already in batch 19.
+- RS-089-003: Dimensions and number built not found on an allowed page.
+- RS-089-003: The page does not say in so many words that the car is on display; survivors_today says only that the collection page lists it.
+- RS-089-003: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-003 (pictures): Commons searches for N5c and Pennsylvania Railroad cabooses found only an engine picture with a small part of a caboose behind it; its class cannot be shown.
+- RS-089-004: Separate from class GLa (batch 18), a later hopper.
+- RS-089-004: The page's general remark that a steel car 2 tons heavier than a wooden one carried 10 tons more is not a figure for this class, so capacity is empty.
+- RS-089-004: The page does not say in so many words that the car is on display; survivors_today says only that the collection page lists it.
+- RS-089-004: searched, none found: side, front, interior, drawing
+- RS-089-005: For the build notes: the same page says "Jennies were unloaded by rotating upside down in a rotary dumper."
+- RS-089-005: 70 tons is as printed; ton type not stated, so no conversion.
+- RS-089-005: The page does not say in so many words that the car is on display; survivors_today says only that the collection page lists it.
+- RS-089-005: searched, none found: side, three-quarter, interior, drawing
+- RS-089-005 (pictures): Only an end view was chosen; the search showed one other file of this car, a close view of the wheels.
+- RS-089-006: For the build notes: "These cars feature a heavy layer of insulation, tight-sealing doors, and a cushioned underframe." and two Evans Quick Loader gates on the ceiling that came down to hold the load.
+- RS-089-006: The page does not say in so many words that the car is on display; survivors_today says only that the collection page lists it.
+- RS-089-006: searched, none found: front, interior, drawing
+- RS-089-006 (pictures): For the side view, left means the left part of the side as seen; the page does not say which side of the car it is.
+- RS-089-007: The museum page gives 1922 in its caption and 1925 in its specification; both are kept.
+- RS-089-007: The page says it was built "as a modernization of an older wooden boxcar", so 1925 may be the date of the original car.
+- RS-089-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-007 (pictures): One Commons search for the wagon-top boxcar found no picture of the car.
+- RS-089-008: For the build notes: red with white lettering when new; blue and yellow in 1966 for service in Du Bois, PA; yellow about 1977 (all from the museum page).
+- RS-089-008: Number built not stated.
+- RS-089-008: searched, none found: side, front, interior, drawing
+- RS-089-009: Number built left empty: the page gives the number series 90700-90799 but not a count.
+- RS-089-009: For the build notes: red with white lettering until 1957; "original potbelly stove, coal bin, sink, icebox, cabinets, conductor's desk, antique mirror"; arch-bar trucks later replaced.
+- RS-089-009: searched, none found: front, interior, drawing
+- RS-089-009 (pictures): The page does not say which side of the car is shown.
+- RS-089-010: For the build notes: "It also has an unusual side door located in the middle of each side, a feature unique to the IC's homebuilt cabooses."
+- RS-089-010: The museum page leaves weight as unknown.
+- RS-089-010: searched, none found: side, front, interior, drawing
+- RS-089-010 (pictures): The picture is a digital copy of a print that Gary Todd released as CC0 on his own Flickr account.
+- RS-089-011: Quotes are the roster row's own text as scanned; column headings (Cars Owned, Capacity, Average Light Weight) read separately.
+- RS-089-011: 9,048 is cars owned on the roster date, not total ever built.
+- RS-089-011: 70-ton in the name restates the 140,000 lb capacity.
+- RS-089-011: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-011 (pictures): Two N&W hoppers were looked at and left out: Nos. 92679 and 544265 (H46A) are other classes.
+- RS-089-012: The roster gives 54'4" in its size column without saying what points it is measured between.
+- RS-089-012: A class called F1 was one car at the roster date; no later additions checked.
+- RS-089-012: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-012 (pictures): One Commons search for the depressed-center flat car found nothing.
+- RS-089-013: The 1953 roster lists 34 cars left in the first lot (35 in 1940) and a second lot of 30 dated 1941.
+- RS-089-013: Earlier N&W covered hoppers HC (1935, 10 cars) and HC-1 (1937, 10 cars) are separate classes, listed in the 1940 roster as hopper-cement.
+- RS-089-013: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-013 (pictures): The N&W hopper search showed one covered hopper by title; it was not opened, and nothing in the title gives the class.
+- RS-089-014: dropped. True
+- RS-089-015: For the build notes: "Insulated walls, three inches thick," ice loaded through roof hatches, meltwater drained through chutes in the corners, and air circulation driven by the car's wheels (same page).
+- RS-089-015: RS is a general class code for ice refrigerator cars, so it is not used as the name.
+- RS-089-015: The page does not say in so many words that the car is on display; survivors_today says only that the collection page lists it.
+- RS-089-015: searched, none found: side, front, interior, drawing
+- RS-089-016: After retirement the car was "a watchman’s shanty, a storage shed, and finally a playhouse for kids", so its present body may have been restored.
+- RS-089-016: For the build notes: "With a short, rigid, four-wheeled truck and un-cushioned couplers".
+- RS-089-016: The page does not say in so many words that the car is on display; survivors_today says only that the collection page lists it.
+- RS-089-016: searched, none found: side, front, interior, drawing
+- RS-089-016 (pictures): The museum sign quoted on the picture page says the car was rebuilt after 1982 on an underframe from another car, and that 2606 is probably not its first Lehigh Valley number.
+- RS-089-017: Page says 402 Rr-W/Rr-X cars were rebuilt as class Rr-19 in 1937 and 393 Rr-19 cars were rebuilt at Wichita in 1957; the size, weight and capacity describe the survivor with its later steel sheathing, not the original wooden car.
+- RS-089-017: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-017 (pictures): One Commons search for Santa Fe refrigerator cars found only documents.
+- RS-089-018: Page calls the car 01904 in the text and 01907 in captions and the donation line; 01904 is used because the built date is tied to it.
+- RS-089-018: first_built is this car's date; the page gives no class start or total.
+- RS-089-018: searched, none found: side, three-quarter, front, interior, drawing
+- RS-089-018 (pictures): Two pictures of No. 992114 were found and removed: it is a later car built in 1951, and this record covers the 1941 type.
+- RS-089-019: The page's heading wrongly carries ATSF #276594; its title and text are about UP 498769. The railroad quote is the page title.
+- RS-089-019: first_built is this car's date; class total not given.
+- RS-089-019: Weight is read as empty: it is listed beside the load capacity.
+- RS-089-019: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-019 (pictures): One Commons search for Union Pacific boxcars and hoppers showed no file titled with this class or number; none was opened.
+- RS-089-020: The page also says 18 of the class were still in service in 1991.
+- RS-089-020: The page leaves the building plant open (Warren or East Chicago).
+- RS-089-020: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-020 (pictures): Not searched on Commons by name: time ran out. A listing of the museum that holds the car showed no picture of it.
+- RS-089-021: The page gives no length or weight.
+- RS-089-021: The car was completely rebuilt in February 1974, so its present state is not as built.
+- RS-089-021: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-021 (pictures): No. 25256 (California State Railroad Museum) was looked at and left out: nothing on the picture or page shows it is class CA-5.
+- RS-089-022: first_built is this car's date; the page does not give the class start.
+- RS-089-022: searched, none found: side, front, interior, drawing
+- RS-089-022 (pictures): No. 1111 (Roseburg, 1982) was looked at and left out: its public-domain tag comes from an account other than the named photographer.
+- RS-089-022 (pictures): No. 1037 (Poway) was looked at and left out: its class lettering ends in 1, so it is not shown to be C-40-3.
+- RS-089-023: The page spells bay window as "bay-widow"; quoted as printed.
+- RS-089-023: The count of 50 is the museum's and may be one order rather than the whole class.
+- RS-089-023: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-023 (pictures): Nos. 4612 and 4653 were looked at and left out: they are other, later-numbered bay window cars and no class C-30-6 mark was seen.
+- RS-089-024: The car was renumbered 17801, then SWPC 101 for a cement company, and got its old number back in 1987.
+- RS-089-024: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-024 (pictures): One Commons search for Union Pacific boxcars and hoppers showed no file titled with this class or number; none was opened.
+- RS-089-025: No. 43009 was altered in 1976 for feeding and watering the hogs in the car.
+- RS-089-025: The page says the hog train was discontinued in 1985; that is the train, not the class, so retired is left empty.
+- RS-089-025: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-025 (pictures): One Commons search for Union Pacific stock cars showed double-deck cars only by title; none was opened.
+- RS-089-026: Separate from class R-70-24 (batch 19), a later type.
+- RS-089-026: Another museum page (tour.wplives.org/PFE100468) says some 380 mechanical cars 55 ft long were in service by the end of 1953; only the 25-car lot is used here.
+- RS-089-026: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-026 (pictures): A mechanical refrigerator car at Sebastopol and UPFE 460294 were looked at and left out: neither shows class R-70-7 or a number in its series.
+- RS-089-027: Length and weight are from the museum roster and describe the car as it is, after its 1941 rebuild.
+- RS-089-027: The page gives the 2,600 for the number series; it does not say one maker built them all.
+- RS-089-027: The museum page was last modified June 4, 2011, so its note on the car's condition may be old.
+- RS-089-027: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-027 (pictures): The Pacific Fruit Express search showed no wooden R-30-12 car by title; No. 11454 at Portola was looked at and is class R-40-27.
+- RS-089-028: first_built left empty: the 1971 journal abstract calls the car new and Railway Age dates the Vega to 1970, but neither page gives a build date.
+- RS-089-028: The abstract also gives a height of 18 ft 4 in above rail; there is no height field.
+- RS-089-028: Railway Age says the system cut the transport charge per vehicle by about 40%; no dollar price is given.
+- RS-089-028: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-028 (pictures): One Commons search for Vert-A-Pac showed no picture titled as one.
+- RS-089-029: Page checked Dec 26, 2026. It gives no year of introduction or number built.
+- RS-089-029: Table cell quotes stand under the labels Length Over Coupler Pulling Faces, Length Over Strikers, Estimated Lightweight, Gross Rail Load, Cubic Capacity and Estimated Load Limit.
+- RS-089-029: The country is taken from the maker's Dallas address. Railroad is empty: a builder's design.
+- RS-089-029: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-029 (pictures): One Commons search for Trinity covered hoppers found only documents.
+- RS-089-030: first_built left empty: the articles are about the announcement in September 2019, not a first car built.
+- RS-089-030: Railway Age says the gate can unload in as little as 30 seconds.
+- RS-089-030: Railway Gazette (Sept 11, 2019) gives 147 cubic metres and 15.4 m, in agreement.
+- RS-089-030: The country is taken from the maker's headquarters address at Lake Oswego, Oregon. Railroad is empty: a builder's design.
+- RS-089-030: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-030 (pictures): AOKX 603846, a Greenbrier covered hopper, was looked at and left out: 6580 cu ft is painted on it, not 5,185.
+- RS-089-031: Pages checked Dec 26, 2026; the product pages give no year; the maker's release introducing it is dated May 28, 2013, and no build date or number built is given.
+- RS-089-031: Height is 19 ft for the Multi-Max and 20 ft 2 in for the Plus.
+- RS-089-031: A 2016 Greenbrier brochure lists Multi-Max beside Auto-Max II, but its flattened table does not show safely which figures belong to which, so Auto-Max II got no record.
+- RS-089-031: The country is taken from the maker's own May 28, 2013 release introducing the Multi-Max, dated from Lake Oswego, Oregon; it says the car would debut at Greenbrier's Cleburne, Texas facility.
+- RS-089-031: searched, none found: side, front, three-quarter, interior, drawing
+- RS-089-031 (pictures): One Commons search for Greenbrier autoracks found nothing.
