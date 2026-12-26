@@ -1,0 +1,44 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-249-001,Poland,PKP CARGO Group,2020,fuel,"electricity and traction fuel, whole year",492.7,million PLN,year,What the freight group spent on electricity and traction fuel in 2020. The table prints costs with a minus sign.
+COST-249-002,Poland,PKP CARGO Group,2020,tolls,"infrastructure access services, whole year",517.3,million PLN,year,What the freight group spent on infrastructure access services in 2020. The table prints costs with a minus sign.
+COST-249-003,Poland,PKP CARGO Group,2022,fuel,"electricity and traction fuel, whole year",762.5,million PLN,year,What the freight group spent on electricity and traction fuel in 2022. The table prints costs with a minus sign.
+COST-249-004,Poland,PKP CARGO Group,2022,tolls,"infrastructure access services, whole year",562.5,million PLN,year,What the freight group spent on infrastructure access services in 2022. The table prints costs with a minus sign.
+COST-249-005,Poland,PKP CARGO Group,2024,fuel,"electricity and traction fuel, whole year",611.9,million PLN,year,What the freight group spent on electricity and traction fuel in 2024. The table prints costs with a minus sign.
+COST-249-006,Poland,PKP CARGO Group,2024,tolls,"infrastructure access services, whole year",409.1,million PLN,year,What the freight group spent on infrastructure access services in 2024. The table prints costs with a minus sign.
+COST-249-007,Hungary,"Hungarian state railway MAV (Magyar Allami Vasentak, as printed)",1990,repairs,"upkeep (Unterhalt), whole year",6,thousand million forint (Mrd. Forint),year,"State railway spending on upkeep of plant and rolling stock in 1990, rounded in the source. About the same as in 1980 in nominal money, says the report."
+COST-249-008,Hungary,"Hungarian state railway MAV (Magyar Allami Vasentak, as printed)",1980,repairs,"renewals (Erneuerungen), whole year",10,thousand million forint (Mrd. Forint),year,"State railway spending on renewals of plant and rolling stock in 1980, rounded in the source. It fell to 3 thousand million by 1990."
+COST-249-009,Hungary,"Hungarian state railway MAV (Magyar Allami Vasentak, as printed)",1990,repairs,"renewals (Erneuerungen), whole year",3,thousand million forint (Mrd. Forint),year,"State railway spending on renewals of plant and rolling stock in 1990, rounded in the source. It had been 10 thousand million in 1980."
+COST-249-010,Hungary,,1960,everyday price,bread (Brot),3.00,forint (Ft),kilogram,"Bread (Brot) in Hungary at the end of 1960, national average in state shops."
+COST-249-011,Hungary,,1960,everyday price,sugar (Zucker),10.60,forint (Ft),kilogram,"Sugar (Zucker) in Hungary at the end of 1960, national average in state shops."
+COST-249-012,Hungary,,1960,everyday price,milk (Milch),3.00,forint (Ft),liter,"Milk (Milch) in Hungary at the end of 1960, national average in state shops."
+COST-249-013,Hungary,,1960,everyday price,pork (Schweinefleisch),26.60,forint (Ft),kilogram,"Pork (Schweinefleisch) in Hungary at the end of 1960, national average in state shops."
+COST-249-014,Hungary,,1960,everyday price,"coffee, 1st quality (Kaffee)",400.00,forint (Ft),kilogram,"Coffee, 1st quality (Kaffee) in Hungary at the end of 1960, national average in state shops."
+COST-249-015,Hungary,,1960,everyday price,"cement, Portland (Zement)",90.00,forint (Ft),other: 100 kilograms (dz),"Cement, Portland (Zement) in Hungary at the end of 1960."
+COST-249-016,Hungary,,1960,everyday price,haircut (Haarschnitt),3.60,forint (Ft),other: haircut,Haircut (Haarschnitt) in Hungary at the end of 1960.
+COST-249-017,Hungary,,1972,everyday price,"grey bread (Brot, grau)",3.00,forint (Ft),kilogram,"Grey bread (Brot, grau) in Hungary at the end of 1972. It cost the same at the end of 1965."
+COST-249-018,Hungary,,1972,everyday price,"loose milk (Milch, lose)",3.00,forint (Ft),liter,"Loose milk (Milch, lose) in Hungary at the end of 1972. It cost the same at the end of 1965."
+COST-249-019,Hungary,,1972,everyday price,"pork leg without bone (Schweinefleisch, Keule)",39.00,forint (Ft),kilogram,"Pork leg without bone (Schweinefleisch, Keule) in Hungary at the end of 1972. It cost 30 forint at the end of 1965."
+COST-249-020,Hungary,,1972,everyday price,"roasted coffee (Kaffee, geröstet)",160.00,forint (Ft),kilogram,"Roasted coffee (Kaffee, geröstet) in Hungary at the end of 1972. The 1965 and 1969 prices beside it are for first quality."
+COST-249-021,Hungary,,1972,everyday price,"table wine (Wein, Kommerztischwein)",18.20,forint (Ft),liter,"Table wine (Wein, Kommerztischwein) in Hungary at the end of 1972."
+COST-249-022,Hungary,,1985,everyday price,white bread (Weißbrot),7.60,forint (Ft),kilogram,"White bread (Weißbrot) in Hungary, average price over 1985."
+COST-249-023,Hungary,,1990,everyday price,white bread (Weißbrot),14.80,forint (Ft),kilogram,"White bread (Weißbrot) in Hungary, average price over 1990."
+COST-249-024,Hungary,,1985,everyday price,potatoes in shops (Kartoffeln in Geschäften),7.00,forint (Ft),kilogram,"Potatoes in shops (Kartoffeln in Geschäften) in Hungary, average price over 1985."
+COST-249-025,Hungary,,1990,everyday price,potatoes in shops (Kartoffeln in Geschäften),14.20,forint (Ft),kilogram,"Potatoes in shops (Kartoffeln in Geschäften) in Hungary, average price over 1990."
+COST-249-026,Hungary,,1985,everyday price,coke (Koks),260.00,forint (Ft),other: 100 kilograms,"Coke (Koks) in Hungary, average price over 1985."
+COST-249-027,Hungary,,1990,everyday price,coke (Koks),476.00,forint (Ft),other: 100 kilograms,"Coke (Koks) in Hungary, average price over 1990."
+COST-249-028,Hungary,,1985,everyday price,"regular petrol, 86 octane (Benzin, Normal)",18.50,forint (Ft),liter,"Regular petrol, 86 octane (Benzin, Normal) in Hungary, average price over 1985."
+COST-249-029,Hungary,,1990,everyday price,"regular petrol, 86 octane (Benzin, Normal)",33.10,forint (Ft),liter,"Regular petrol, 86 octane (Benzin, Normal) in Hungary, average price over 1990."
+COST-249-030,Hungary,,1985,everyday price,tram transfer ticket (Umsteigefahrkarte),2.00,forint (Ft),other: ticket,"Tram transfer ticket (Umsteigefahrkarte) in Hungary, average price over 1985."
+COST-249-031,Hungary,,1990,everyday price,tram transfer ticket (Umsteigefahrkarte),8.00,forint (Ft),other: ticket,"Tram transfer ticket (Umsteigefahrkarte) in Hungary, average price over 1990."
+COST-249-032,Poland,,1980,everyday price,dark bread (Schwarzbrot),8.80,złoty (Zl),kilogram,Dark bread (Schwarzbrot) in Poland at the end of 1980. From a survey of state and cooperative shops.
+COST-249-033,Poland,,1989,everyday price,dark bread (Schwarzbrot),1097,złoty (Zl),kilogram,Dark bread (Schwarzbrot) in Poland at the end of 1989. From a survey of state and cooperative shops.
+COST-249-034,Poland,,1992,everyday price,dark bread (Schwarzbrot),4142,złoty (Zl),kilogram,Dark bread (Schwarzbrot) in Poland at the end of 1992.
+COST-249-035,Poland,,1980,everyday price,pork chop (Schweinekotelett),59.00,złoty (Zl),kilogram,Pork chop (Schweinekotelett) in Poland at the end of 1980. From a survey of state and cooperative shops.
+COST-249-036,Poland,,1989,everyday price,pork chop (Schweinekotelett),8291,złoty (Zl),kilogram,Pork chop (Schweinekotelett) in Poland at the end of 1989. From a survey of state and cooperative shops.
+COST-249-037,Poland,,1992,everyday price,pork chop (Schweinekotelett),37735,złoty (Zl),kilogram,Pork chop (Schweinekotelett) in Poland at the end of 1992.
+COST-249-038,Poland,,1980,everyday price,butter (Butter),100,złoty (Zl),kilogram,Butter (Butter) in Poland at the end of 1980. From a survey of state and cooperative shops.
+COST-249-039,Poland,,1989,everyday price,butter (Butter),9452,złoty (Zl),kilogram,Butter (Butter) in Poland at the end of 1989. From a survey of state and cooperative shops.
+COST-249-040,Poland,,1992,everyday price,butter (Butter),35468,złoty (Zl),kilogram,Butter (Butter) in Poland at the end of 1992.
+COST-249-041,Poland,,1980,everyday price,"milk, 2 % fat (Milch)",2.90,złoty (Zl),liter,"Milk, 2 % fat (Milch) in Poland at the end of 1980. From a survey of state and cooperative shops."
+COST-249-042,Poland,,1989,everyday price,"milk, 2 % fat (Milch)",210,złoty (Zl),liter,"Milk, 2 % fat (Milch) in Poland at the end of 1989. From a survey of state and cooperative shops."
+COST-249-043,Poland,,1992,everyday price,"milk, 2 % fat (Milch)",3603,złoty (Zl),liter,"Milk, 2 % fat (Milch) in Poland at the end of 1992."
