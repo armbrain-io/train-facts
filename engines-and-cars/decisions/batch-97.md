@@ -1,0 +1,114 @@
+
+## Checking (2026-12-26 06:27 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-97-check.csv.
+- RS-097-025 was removed: its source describes a parcels train service, not a wagon type. 015, 016 and 028 to 032 were never used.
+- Only 2 records have a usable picture.
+- Most early wagons rest on heritage register notices, so dimensions are sparse. 014 has one secondary source.
+- 019 may overlap the Lohr UIC wagon in RS-032-028; both are kept until a source settles it.
+
+## Calls and gaps by record
+
+- RS-097-001: Different vehicle from RS-032-001 (Lyon coal wagon) and RS-032-003 (Est goods brake van) in the same report.
+- RS-097-001: The report says the body's wooden sides were lined with sheet metal over their full height: 'Les parois de la caisse en bois sont garnies de tôle dans toute leur hauteur.'
+- RS-097-001: kind: a parcels/produce van run in fast trains; filed as freight car because it carried only goods.
+- RS-097-001 (pictures): No search of its own.
+- RS-097-002: Dimensions not recorded in the register.
+- RS-097-002: searched, none found: all views
+- RS-097-002 (pictures): Shared search by number and a search for PLM goods wagons: nothing fitting.
+- RS-097-003: The register gives no building date, so nothing on the page proves it was built before 1945; first_built left empty.
+- RS-097-003: Dimensions not recorded in the register.
+- RS-097-003: searched, none found: side, front, interior, drawing
+- RS-097-003 (pictures): Other Réseau Breton covered wagons on Commons (Kf 1457, Kf 1590) have other numbers and were not used.
+- RS-097-004: Dimensions not recorded in the register.
+- RS-097-004: searched, none found: all views
+- RS-097-004 (pictures): Shared search with Marquèze: no wagon picture in the first 40 titles.
+- RS-097-005: 'porte-flèche' is kept in French: the register does not explain it, and no opened page does.
+- RS-097-005: Dimensions not recorded in the register.
+- RS-097-005: searched, none found: all views
+- RS-097-005 (pictures): Commons search for Transvap repeated by the checker: 23 station pictures at Beillé. 20 opened, none shows this wagon; the other 3 are captioned as two Billard railcars and steam engine no. 51 and were not opened.
+- RS-097-006: Service wagon used for goods handling; included under the guide's service-wagon line.
+- RS-097-006: The page was read as a stored copy with unknown retrieval date.
+- RS-097-006: searched, none found: all views
+- RS-097-006 (pictures): Commons search for Transvap repeated by the checker: 23 station pictures at Beillé. 20 opened, none shows this wagon; the other 3 are captioned as two Billard railcars and steam engine no. 51 and were not opened.
+- RS-097-007: The register calls the route a rack line ('ligne à crémaillère'); not tagged rack because the wagon's own drive is not described.
+- RS-097-007: A powered goods vehicle; filed as freight car because the register names it a wagon.
+- RS-097-007: Dimensions not recorded in the register.
+- RS-097-007: searched, none found: all views
+- RS-097-007 (pictures): One Commons search: only an inside view of van Z 209, another vehicle; not used.
+- RS-097-008: The register calls the route a rack line ('ligne à crémaillère'); not tagged rack because the wagon's own drive is not described.
+- RS-097-008: A powered goods vehicle; filed as freight car because the register names it a wagon.
+- RS-097-008: Dimensions not recorded in the register.
+- RS-097-008: searched, none found: all views
+- RS-097-008 (pictures): Same search as RS-097-007: nothing fitting.
+- RS-097-009: The date range runs past 1945; kept here because it starts in 1930. Decauville tip wagons as a type are older, but no opened source gave a date.
+- RS-097-009: Dimensions not recorded in the register.
+- RS-097-009: searched, none found: all views
+- RS-097-009 (pictures): A Decauville type DAC tipping wagon picture (about 1890, unknown author, auction source) was opened but not used: not shown to be this type, and no usable license.
+- RS-097-010: 'essieurx' is the register's own spelling.
+- RS-097-010: Dimensions not recorded in the register.
+- RS-097-010: searched, none found: all views
+- RS-097-010 (pictures): Shared search by number and type: nothing fitting.
+- RS-097-011: The register says the wagon has no number: "Pas de numéro d'immatriculation."
+- RS-097-011: Dimensions not recorded in the register.
+- RS-097-011: searched, none found: all views
+- RS-097-011 (pictures): One Commons search: nothing fitting.
+- RS-097-012: Different type from RS-032-005 (pivoting gear) and RS-032-006 (platform), which come from the same rebuilt train.
+- RS-097-012: The notice dates the wagon 1888 but its history text says 'Matériel conçu en 1917 aux USA', which conflicts; the dated creation year and type name were kept.
+- RS-097-012: The register prints 'la = 160' (cm, width); no width column in the row, so it is noted here only.
+- RS-097-012: searched, none found: side, front, interior, drawing
+- RS-097-012 (pictures): Tagged public domain with unknown author and an auction-site link as source: DO NOT USE. No build note, the wagon is mostly hidden.
+- RS-097-013: The third vehicle in this notice, an open wagon, is probably TK 355, already RS-032-015; only the flat wagons are recorded here.
+- RS-097-013: No running numbers or makers on the page. The notice says the line's fleet took in wagons from other networks, so the original owner is not certain.
+- RS-097-013: searched, none found: all views
+- RS-097-013 (pictures): Shared search with Valmondois and Butry: no wagon picture in the first 40 titles.
+- RS-097-014: The page is a scan with reading errors and some dates in it look wrong (it prints 1869 twice for different totals), so 1895 rests on one secondary source.
+- RS-097-014: searched, none found: all views
+- RS-097-014 (pictures): One Commons search: nothing fitting.
+- RS-097-017: The report's page says the safety authority suspended these wagons after the July 2010 derailment; not entered as retired because no literal sentence was captured.
+- RS-097-017: searched, none found: all views
+- RS-097-017 (pictures): Shared search by type name: nothing fitting.
+- RS-097-018: Country rests on the 87 (France) code in the running number.
+- RS-097-018: The report names no builder or build year; the November 2004 date in it is for the brake distributor only.
+- RS-097-018: searched, none found: all views
+- RS-097-018 (pictures): One Commons search for Ermewa: no title in the first 40 of 227 carries this wagon number; none used.
+- RS-097-019: RS-032-028 covers the 2003 Modalohr and quotes the 100W-1 brochure figures (33.87 m, 41.1 t); this record is only the later UIC version, and the checker should confirm the two do not overlap.
+- RS-097-019: Lohr's page prints 77.3 t payload for UIC 3; kept as printed.
+- RS-097-019: Checker: kept apart from RS-032-028 because the Cour des comptes treats the UIC wagon as a third generation, unlike the first two; RS-032-028 lists "Lohr UIC wagon" as another name and its 100W-1 brochure has the same 33.87 m length, so its figures may partly describe this version. RS-097-027 is described elsewhere as a fourth generation.
+- RS-097-019: searched, none found: side, front, drawing
+- RS-097-019 (pictures): A third picture of the same show wagon (trailer wheels in close view) was left out: at most two per type.
+- RS-097-020: Country follows RS-032-030; the wagons were Italian-built for a French-British operator.
+- RS-097-020: The 1990 article gives 3.85 m internal width; no field for width.
+- RS-097-020: Checker: first built for the Channel Tunnel operator, a French-British undertaking, by an Italian maker.
+- RS-097-020: searched, none found: all views
+- RS-097-020 (pictures): Three Commons searches for the Eurotunnel truck shuttle: nothing fitting.
+- RS-097-021: The 40 million euros covers three trains including loading wagons and other vehicles, not carrier wagons alone.
+- RS-097-021: Checker: first built for the Channel Tunnel operator, a French-British undertaking, by a German maker.
+- RS-097-021: searched, none found: all views
+- RS-097-021 (pictures): Three Commons searches for the Eurotunnel truck shuttle: nothing fitting.
+- RS-097-022: Built in Slovakia for a French owner; country is the owner's.
+- RS-097-022: The French article's claim of fastest on the European market is the owner's, so it is not used in the summary.
+- RS-097-022: searched, none found: all views
+- RS-097-022 (pictures): Shared type search: older Sggmrss wagons only by title (2008, 2011); not this wagon.
+- RS-097-023: Delivery dates are the plan in the article; completion not confirmed.
+- RS-097-023: searched, none found: all views
+- RS-097-023 (pictures): Shared type search: other owners' Shimmns wagons by title; not confirmed as this order.
+- RS-097-024: The article page shows no date, so no build date is given.
+- RS-097-024: Greenbrier had an Eamnos 57 m3 type E06B approved by February 2025 (11.3 m, 18 t tare); no source ties the Hexafret order to that version, so those figures are left out.
+- RS-097-024: searched, none found: all views
+- RS-097-024 (pictures): Shared type search: Hexafret locomotives and other Eamnos wagons by title; not confirmed as this type.
+- RS-097-025: dropped. The one source describes a parcels train service, not an identified wagon type; no builder, type name, number or date found.
+- RS-097-026: A conversion, not a new build; the older type is not named in the report.
+- RS-097-026: No dimensions found in the first 100,000 characters of the report.
+- RS-097-026: searched, none found: all views
+- RS-097-026 (pictures): Two Commons searches: nothing fitting.
+- RS-097-027: Kept apart from RS-097-019: the 2023 article calls these Lohr's fourth generation of wagons, while RS-097-019 is the third generation.
+- RS-097-027: Two sources disagree on the price: 22 million euros (2023) and 17 million euros (2025); both kept.
+- RS-097-027: The 2023 delivery date is a plan.
+- RS-097-027: searched, none found: all views
+- RS-097-027 (pictures): Modalohr search: no title names Brittany Ferries or the double-pocket wagon.
+- RS-097-028: dropped. No further post-1945 type could be supported from allowed sources. Tried: Palissy records, BEA-TT/ERA accident reports, trade press, CIRAD Fruits articles. recherche-anmt.culture.gouv.fr showed a bot-protection denial and was left. Not supportable here: SNCF car carriers, UFR and STEF wagons (only shop, model or hobby pages found); Laaips wagons (German registered); Novatrans pocket wagon 33 87 4549 (too few facts).
+- RS-097-029: dropped. No further post-1945 type could be supported from allowed sources. Tried: Palissy records, BEA-TT/ERA accident reports, trade press, CIRAD Fruits articles. recherche-anmt.culture.gouv.fr showed a bot-protection denial and was left. Not supportable here: SNCF car carriers, UFR and STEF wagons (only shop, model or hobby pages found); Laaips wagons (German registered); Novatrans pocket wagon 33 87 4549 (too few facts).
+- RS-097-030: dropped. No further post-1945 type could be supported from allowed sources. Tried: Palissy records, BEA-TT/ERA accident reports, trade press, CIRAD Fruits articles. recherche-anmt.culture.gouv.fr showed a bot-protection denial and was left. Not supportable here: SNCF car carriers, UFR and STEF wagons (only shop, model or hobby pages found); Laaips wagons (German registered); Novatrans pocket wagon 33 87 4549 (too few facts).
+- RS-097-031: dropped. No further post-1945 type could be supported from allowed sources. Tried: Palissy records, BEA-TT/ERA accident reports, trade press, CIRAD Fruits articles. recherche-anmt.culture.gouv.fr showed a bot-protection denial and was left. Not supportable here: SNCF car carriers, UFR and STEF wagons (only shop, model or hobby pages found); Laaips wagons (German registered); Novatrans pocket wagon 33 87 4549 (too few facts).
+- RS-097-032: dropped. No further post-1945 type could be supported from allowed sources. Tried: Palissy records, BEA-TT/ERA accident reports, trade press, CIRAD Fruits articles. recherche-anmt.culture.gouv.fr showed a bot-protection denial and was left. Not supportable here: SNCF car carriers, UFR and STEF wagons (only shop, model or hobby pages found); Laaips wagons (German registered); Novatrans pocket wagon 33 87 4549 (too few facts).

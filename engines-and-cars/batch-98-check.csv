@@ -1,0 +1,102 @@
+id,field,old value,new value,reason
+RS-098-001,track_gauge,broad gauge (bitola larga),1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-001,track_gauge (fact),,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-002,track_gauge,broad gauge (bitola larga),1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-002,track_gauge (fact),,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-003,track_gauge,broad gauge (bitola larga),1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-003,track_gauge (fact),,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-006,track_gauge,,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-006,track_gauge (fact),,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-006,tags,goods,goods; broad-gauge,1.60 m gauge now sourced
+RS-098-007,track_gauge,,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-007,track_gauge (fact),,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-007,tags,goods,goods; broad-gauge,1.60 m gauge now sourced
+RS-098-008,track_gauge,,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-008,track_gauge (fact),,1.60 m,The 1929 annual report puts all 41 electric locomotives in the 1.60 m gauge column; 41 equals the table's total through 1929
+RS-098-008,tags,passenger,passenger; broad-gauge,1.60 m gauge now sourced
+RS-098-001,number_built,4 listed for 1922 (Companhia Paulista),4 listed for 1922 (Companhia Paulista); 5 in the same chapter's text,The chapter's text disagrees with its own table; both kept
+RS-098-001,number_built (fact),,5 in the same chapter's text,The chapter's text disagrees with its own table; both kept
+RS-098-002,number_built,8 listed for 1922 (Companhia Paulista),8 listed for 1922 (Companhia Paulista); 7 in the same chapter's text,The chapter's text disagrees with its own table; both kept
+RS-098-002,number_built (fact),,7 in the same chapter's text,The chapter's text disagrees with its own table; both kept
+RS-098-001,summary,"Four General Electric passenger locomotives of 1,648 HP listed for 1922, when the Companhia Paulista electrified Jundiaí to Campinas. They ran on 3,000 V direct current.","The Companhia Paulista's list for 1922 has four General Electric passenger locomotives of 1,648 HP, though the text of the chapter that prints the list says five. They ran on 3,000 V direct current.",Mention the disagreement
+RS-098-002,summary,"Eight General Electric freight locomotives of 1,648 HP listed for 1922 on the Companhia Paulista. They worked on the railway's 3,000 V direct current system.","The Companhia Paulista's list for 1922 has eight General Electric freight locomotives of 1,648 HP, though the text of the chapter that prints the list says seven. They ran on 3,000 V direct current.",Mention the disagreement
+RS-098-004,name (fact),,Companhia Paulista General Electric steeple-cab shunting locomotive (1924),Supports 'steeple-cab' in the name
+RS-098-004,price_new,"$291,400 C.I.F. Santos for five locomotives (decree of 9 January 1924)","$291,400 C.I.F. Santos for five locomotives (decree of 9 January 1924; currency not named)",Decree prints only the $ sign
+RS-098-004,summary,"A 56-tonne, 653 HP General Electric shunting locomotive with four driving axles on two trucks. Five were priced at $291,400 delivered to Santos in 1924, and four more followed in 1926.","A 56-tonne, 653 HP General Electric shunting locomotive with four driving axles on two trucks. Five were priced at $291,400 (currency not named) including freight to Santos in a 1924 decree, and four more are listed for 1926.",Match source wording
+RS-098-005,other_names,1-C+C-1 MK 1 (Museu Catavento label),,No opened citable page supports this name; it came from hobby pages or an unused label
+RS-098-010,wheel_arrangement,,1 Do 1,"Brown Boveri Review, June 1930, captions of Figs. 4 and 5"
+RS-098-010,track_gauge,,1600 mm,"Brown Boveri Review, June 1930, captions of Figs. 4 and 5"
+RS-098-010,wheel_arrangement (fact),,1 Do 1,"Brown Boveri Review, June 1930, captions of Figs. 4 and 5"
+RS-098-010,track_gauge (fact),,1600 mm,"Brown Boveri Review, June 1930, captions of Figs. 4 and 5"
+RS-098-010,maker (fact),,Brown Boveri (Switzerland),"Brown Boveri Review, June 1930, captions of Figs. 4 and 5"
+RS-098-010,tags,passenger; one-off,passenger; express; broad-gauge; one-off,"Brown Boveri Review, June 1930, captions of Figs. 4 and 5"
+RS-098-010,summary,"A single Brown Boveri passenger locomotive of 3,140 HP, listed by the Companhia Paulista for 1929. The railway's system used 3,000 V direct current.","A single 1 Do 1 express passenger locomotive of 3,140 HP, listed by the Companhia Paulista for 1929 and supplied by Brown Boveri. It ran on 1600 mm gauge track, on a railway system using 3,000 V direct current.","Brown Boveri Review, June 1930, captions of Figs. 4 and 5"
+RS-098-011,other_names,GE EP-4 (Brazil); Fepasa 6370 series,,No opened citable page supports this name; it came from hobby pages or an unused label
+RS-098-011,first_built,,1939 (first engine shipped at the end of that year); late 1950s (newspaper),"Adds a building date; sources disagree, so all are kept"
+RS-098-011,first_built (fact),,1939 (first engine shipped at the end of that year),"Adds a building date; sources disagree, so all are kept"
+RS-098-011,first_built (fact),,late 1950s (newspaper),"Adds a building date; sources disagree, so all are kept"
+RS-098-011,summary,"A 165-tonne General Electric passenger locomotive of the Companhia Paulista with a continuous power of 4,050 HP. The railway acquired 22 of the type.","A 165-tonne General Electric passenger locomotive of the Companhia Paulista with a continuous power of 4,050 HP; the railway acquired 22. The first was shipped at the end of 1939 according to Wikipedia, while a newspaper dates the type to the late 1950s.","Adds a building date; sources disagree, so all are kept"
+RS-098-012,tags,mixed-traffic; narrow-gauge,passenger; goods; narrow-gauge,"Contract is for two passenger and three freight engines, not mixed-traffic ones"
+RS-098-012,summary,"A 42-tonne metre-gauge Bo-Bo for the Oeste de Minas Railway, five of which were contracted from Metropolitan-Vickers in 1926. The contract gives 440 HP normal power; a museum photo caption gives 600 hp.","A 42-tonne metre-gauge Bo-Bo for the Oeste de Minas Railway; five were contracted from Metropolitan-Vickers in 1926, two for passenger and three for freight service. The contract gives 440 HP normal power, while a museum photo caption gives 600 hp.",Clearer wording of sourced facts
+RS-098-013,other_names,Pimentinha,,No opened citable page supports this name; it came from hobby pages or an unused label
+RS-098-014,other_names,Sorocabana 1-C+C-1; Loba; Fepasa 2000 series,,No opened citable page supports this name; it came from hobby pages or an unused label
+RS-098-014,tags,mixed-traffic; narrow-gauge; mountain,passenger; goods; mixed-traffic; narrow-gauge; mountain,"Abstract names passenger, freight and mixed trains"
+RS-098-015,country (fact),"já na Santos-Jundiaí da RFFSA, a linha antiga, denominada Serra Velha, foi transformada em cremalheira na década de 70","Customer MRS Logística S.A., Brazil","Old quote was about the Serra Velha line, not this engine"
+RS-098-015,pulling_force,760 kN starting tractive effort,760 kN starting tractive effort; 700 kN (2012 trade article),Trade article gives another figure; both kept
+RS-098-015,pulling_force (fact),,700 kN (2012 trade article),Trade article gives another figure; both kept
+RS-098-015,summary,"A 5000 kW Stadler locomotive for rack and plain track, seven of which were ordered by MRS in January 2010 and commissioned in 2012 and 2013. Two together can take 850 tonnes up a grade of 104 per thousand.","A 5000 kW Stadler locomotive for rack and plain track, seven of which were ordered by MRS in January 2010 and commissioned in 2012 and 2013. Two together can take 850 tonnes up a grade of 104 per thousand; Stadler gives 760 kN starting effort, a trade article 700 kN.",Trade article gives another figure; both kept
+RS-098-016,kind (quote),"100% electric, battery-powered switchyard","100% electric, battery-powered switchyard EMD Joule locomotive",Literal wording of the page
+RS-098-016,country (quote),industrial plant in Sete Lagoas in Minas Gerais state.,at Progress Rail's industrial plant in Sete Lagoas in Minas Gerais state.,Literal wording of the page
+RS-098-016,fuel_or_current (quote),"100% electric, battery-powered switchyard","100% electric, battery-powered switchyard EMD Joule locomotive",Literal wording of the page
+RS-098-016,capacity (quote),"1.9 megawatt hours, expandable to 2.4MWh.","battery capacity was 1.9 megawatt hours, expandable to 2.4MWh,",Literal wording of the page
+RS-098-017,name,EFE E-28 class (E-2803),"EFE electric locomotive E-2803 (Baldwin-Westinghouse, 1922)","source names only the engine E-2803, not a class E-28"
+RS-098-017,name quote,Ficha E 2803,E-2803,"""Ficha E 2803"" is not on the page; the heading line reads E-2803"
+RS-098-017,first_built quote,Fecha de creación: 1922,1922,label and value are on separate lines
+RS-098-017,country quote,llegando a Chile durante el proceso de electrificación de la vía entre Valparaíso a Santiago entre 1922-24.,llegando a Chile durante el proceso de electrificación de la vía entre Valparaíso a Santiago entre 1922-24,trimmed to literal text
+RS-098-017,what_it_pulled fact,,"express and ordinary passenger trains between Valparaíso and Santiago, and on the Los Andes branch",added from opened page: incluyendo el ramal a Los Andes
+RS-098-017,summary,"A Baldwin-Westinghouse electric locomotive of 1922, brought to Chile when the Valparaíso to Santiago line was electrified. It pulled express and ordinary passenger trains there for decades, and EFE still keeps No. E-2803.","A Baldwin-Westinghouse electric locomotive of 1922, brought to Chile when the Valparaíso to Santiago line was electrified. It pulled express and ordinary passenger trains there for decades, and EFE, which still keeps it, calls it its oldest preserved electric locomotive.",oldest claim is quoted
+RS-098-018,number_built quote,"llegaron al país 34 unidades de la locomotora E-32, el modelo más grande de los adquiridos.","Entre 1961 y 1962, llegaron al país 34 unidades de la locomotora E-32",quote now also covers the years in the summary
+RS-098-018,top_speed,service: between 130 and 140 km/h,between 130 and 140 km/h (source does not say design or service),source does not call it a service speed
+RS-098-018,railroad quote,la Empresa de Ferrocarriles del Estado (EFE),Empresa de Ferrocarriles del Estado (EFE),trimmed to confirmed text
+RS-098-018,tags,mixed-traffic,,article mentions neither passenger nor freight work
+RS-098-019,name,Chilean Transandine Railway 1-C-C-1 rack and adhesion electric (E-100 class),Chilean Transandine Railway 1-C-C-1 rack and adhesion electric,"""E-100 class"" is in no allowed source"
+RS-098-019,other_names,FCTC E-100 class,,not in any allowed source
+RS-098-019,power quote,One-hour rating of each motor: 235 kW at 74 0 r. p. m. and 2700/ 2 V,One-hour rating of each motor: 235 kW at 74 0 r. p. m.,voltage tail not confirmed; trimmed
+RS-098-019,power fact,,6 motors of 235 kW each (one-hour rating),added from opened page: Number of driving motors 6 (4 adhesion motors 2 rack motors)
+RS-098-019,pulling_force quote,call for a tractive effort of about 21 tons at the tread of the wheel,a tractive effort of about 21 tons at the tread of the wheel,trimmed to confirmed text
+RS-098-019,pulling_force,about 21 tons at the wheel tread (required),"maximum at wheel tread: 32,000 kg on rack sections, 16,000 kg on adhesion sections; about 21 tons was required",article also gives the maximum the engine produces
+RS-098-019,pulling_force fact,,"maximum at wheel tread: 32,000 kg on rack sections, 16,000 kg on adhesion sections; about 21 tons was required","added from opened page: Maximum tractive effort at wheel tread: On rack sections 32,000 kg."
+RS-098-019,pulling_force fact,,"maximum at wheel tread: 32,000 kg on rack sections, 16,000 kg on adhesion sections; about 21 tons was required","added from opened page: On adhesion sections 16,000 kg."
+RS-098-019,what_it_pulled quote,the new electric locomotives should be capable of hauling eastward-bound trains of 150 tons trailing weight,hauling eastward-bound trains of 150 tons trailing weight,trimmed to confirmed text
+RS-098-019,fuel_or_current quote,converted by means of two 1500-kW motor generators into 3000-V direct current,by means of two 1500-kW motor generators into 3000-V direct current,trimmed to confirmed text
+RS-098-020,name quote,Class B-B -134/134-E-4GE289A,"Class B-B -134/134-E-4GE289A, operating on 1500 V DC power",literal clause
+RS-098-020,track_gauge quote,"3 ft 6 in (1,067 mm) gauge track","They ran on 3 ft 6 in (1,067 mm) gauge track",literal clause
+RS-098-020,first_built quote,1927,"In 1927 the new owners replaced the Kitson-Meyer locomotives on the Tocopilla-Tigre route, electrifying it",sentence is better than a bare table cell
+RS-098-020,first_built,1927,1927 (entered service),"source gives introduction, not building"
+RS-098-020,number_built,seven at work on this railway in 2009 (numbers 601-607),seven put into service on this railway in 1927 (numbers 601-607),source gives the original seven
+RS-098-020,number_built fact,,seven put into service on this railway in 1927 (numbers 601-607),"added from opened page: putting into service seven General Electric ""boxcab"" locomotives of 67 tons, which ran at 12km/h."
+RS-098-020,number_built fact,,seven put into service on this railway in 1927 (numbers 601-607),added from opened page: 601-607
+RS-098-020,weight,,67 tons (kind of ton not stated),printed in the source
+RS-098-020,weight fact,,67 tons (kind of ton not stated),"added from opened page: putting into service seven General Electric ""boxcab"" locomotives of 67 tons, which ran at 12km/h."
+RS-098-020,retired,2016,2015 or 2016 (sources differ),"fleet table says 2016, text of the same page says operations ceased November 2015"
+RS-098-020,retired fact,,2015 or 2016 (sources differ),"added from opened page: both electric and diesel, in late November 2015."
+RS-098-020,railroad quote,The Ferrocarril de Tocopilla al Toco,"The Ferrocarril de Tocopilla al Toco, owned by Chile's Sociedad Quimica y Minera de Chile",quote now covers the owner
+RS-098-020,wheel_arrangement quote,General Electric B-B electrics,General Electric B-B electrics 606 and 601,quote extended with the numbers
+RS-098-020,what_it_pulled quote,conveying processed nitrate to the shipping terminal at Tocopilla.,conveying processed nitrate to the shipping terminal at Tocopilla,trimmed to confirmed text
+RS-098-020,summary,General Electric box-cab electrics that carried nitrate down to the port of Tocopilla. Seven were still at work when a magazine reported on them in August 2009.,"Seven General Electric box-cab electrics put to work in 1927 on the nitrate railway down to the port of Tocopilla. A 2009 magazine found all seven still working, though Wikipedia says No. 602 was wrecked in the 1990s, and sources put their end in 2015 or 2016.",now states the disagreements
+RS-098-020,number_built fact,,seven put into service on this railway in 1927 (numbers 601-607),added from opened page: 602 wrecked in the '90s
+RS-098-021,country quote,Codelco's Esmeralda mine at the Chilean copper producer's El Teniente underground mine complex,at the Chilean copper producer's El Teniente underground mine complex,trimmed to confirmed text
+RS-098-021,railroad quote,Codelco's Esmeralda mine at the Chilean copper producer's El Teniente underground mine complex,at the Chilean copper producer's El Teniente underground mine complex,trimmed to confirmed text
+RS-098-021,top_speed quote,provide a maximum speed of 60 km/h,The 130-mt units were designed to Codelco's specifications and provide a maximum speed of 60 km/h,"quote now supports ""design"""
+RS-098-021,summary,"A 130-tonne trolley-wire locomotive by Schalke for Codelco's El Teniente copper mine, first delivered in 2002. It pulls 2,400-tonne trains, and the system allows running without a crew on board.","A 130-tonne trolley-wire locomotive by Schalke for Codelco's El Teniente copper mine, first delivered in 2002, that pulls 2,400-tonne trains. Sources disagree on its power: one gives four 600 kW motors, another a single 1,600 kW motor.",states the power disagreement; crewless claim had no fact
+RS-098-022,country quote,Codelco's Esmeralda mine at the Chilean copper producer's El Teniente underground mine complex,at the Chilean copper producer's El Teniente underground mine complex,trimmed to confirmed text
+RS-098-022,railroad quote,Codelco's Esmeralda mine at the Chilean copper producer's El Teniente underground mine complex,at the Chilean copper producer's El Teniente underground mine complex,trimmed to confirmed text
+RS-098-022,what_it_pulled,work on the haulage level of the Esmeralda mine,,"source says only ""the older units"" work the haulage level, not this type by name"
+RS-098-022,summary,A 72-tonne Schalke mine locomotive that can run from a battery or a trolley wire. Codelco began buying them in 1996 for the haulage level of its Esmeralda mine at El Teniente.,"A 72-tonne Schalke mine locomotive that can run from a battery or a trolley wire. Codelco began buying Schalke locomotives with this type in 1996, for its El Teniente mine.",haulage-level claim removed
+RS-098-023,railroad quote,The Ferrocarril de Tocopilla al Toco,"The Ferrocarril de Tocopilla al Toco, owned by Chile's Sociedad Quimica y Minera de Chile",quote now covers the owner
+RS-098-023,number_built quote,651-656,6,class-size cell; numbers are in the name fact
+RS-098-023,first_built,2009,2009 (introduced 2009-2011),"table column is years introduced, not built"
+RS-098-023,last_built,2011,2011 (introduced 2009-2011),"table column is years introduced, not built"
+RS-098-023,retired,2016,2015 or 2016 (source gives both),"fleet table says 2016, text of the same page says operations ceased November 2015"
+RS-098-023,retired fact,,2015 or 2016 (source gives both),"added from opened page: both electric and diesel, in late November 2015."
+RS-098-023,summary,"Six B-B electrics numbered 651 to 656, made by Chesta Ingeniería and Casagrande Motori for the nitrate railway to Tocopilla in 2009-2011. Wikipedia lists them as ""Chile's first domestically manufactured locomotives"" and as withdrawn in 2016.","Six Bo-Bo electrics numbered 651 to 656, by Chesta Ingeniería and Casagrande Motori, introduced on the Tocopilla nitrate railway in 2009-2011. Wikipedia calls them ""Chile's first domestically manufactured locomotives"" and gives both 2015 and 2016 for the end of service.","introduced, not made; states the date disagreement"
