@@ -20,3 +20,7 @@
 
 ## After the check
 - 82 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Later: reuse notice of the German statistics office
+- 1991 Spain country report (LB-Spanien-1991.pdf), page 2, read 2026-12-26: "Alle Rechte vorbehalten. Es ist insbesondere nicht gestattet, ohne ausdrückliche Genehmigung des Statistischen Bundesamtes diese Veröffentlichung oder Teile daraus zu übersetzen, zu vervielfältigen, auf Mikrofilm/-fiche zu verfilmen oder in elektronische Systeme einzuspeichern." Do not use this edition.
+- Removed: 25 records and their facts (163 fact rows in all), 0 game notes, 1 lead. Now 57 records kept. Lines above that describe these editions are history. `tools/build.py` must not be rerun for this batch from the old data file.

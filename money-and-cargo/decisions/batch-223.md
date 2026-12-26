@@ -30,3 +30,8 @@
 
 ## After the check
 - 88 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Later: reuse notice of the German statistics office
+- 1992 Iran country report (LB-Iran-1992.pdf), page 2, read 2026-12-26: "Alle Rechte vorbehalten. Es ist insbesondere nicht gestattet, ohne ausdrückliche Genehmigung des Statistischen Bundesamtes diese Veröffentlichung oder Teile daraus zu übersetzen, zu vervielfältigen, auf Mikrofilm/-fiche zu verfilmen oder in elektronische Systeme einzuspeichern." Do not use this edition.
+- 1993 Saudi Arabia country report (LB-SaudiArabien-1993.pdf), page 2, read 2026-12-26: "Alle Rechte vorbehalten. Es ist insbesondere nicht gestattet, ohne ausdrückliche Genehmigung des Statistischen Bundesamtes diese Veröffentlichung oder Teile daraus zu übersetzen, zu vervielfältigen, auf Mikrofilm/-fiche zu verfilmen oder in elektronische Systeme einzuspeichern." Do not use this edition.
+- Removed: 19 records and their facts (112 fact rows in all), 2 game notes, 2 leads. Now 69 records kept. Lines above that describe these editions are history. `tools/build.py` must not be rerun for this batch from the old data file.

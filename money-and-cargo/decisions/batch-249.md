@@ -20,3 +20,8 @@
 
 ## After the check
 - 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Later: reuse notice of the German statistics office
+- 1994 Poland country report (LB-Polen-1994.pdf), page 2, read 2026-12-26: "Alle Rechte vorbehalten. Es ist insbesondere nicht gestattet, ohne ausdrückliche Genehmigung des Statistischen Bundesamtes diese Veröffentlichung oder Teile daraus zu übersetzen, zu vervielfältigen, auf Mikrofilm/-fiche zu verfilmen oder in elektronische Systeme einzuspeichern." Do not use this edition.
+- 1992 Hungary country report (LB-Ungarn-1992.pdf), page 2, read 2026-12-26: "Alle Rechte vorbehalten. Es ist insbesondere nicht gestattet, ohne ausdrückliche Genehmigung des Statistischen Bundesamtes diese Veröffentlichung oder Teile daraus zu übersetzen, zu vervielfältigen, auf Mikrofilm/-fiche zu verfilmen oder in elektronische Systeme einzuspeichern." Do not use this edition.
+- Removed: 39 records and their facts (283 fact rows in all), 3 game notes, 1 lead. ACCT-249-002 stays: it rests on the 1973 report, and only the route length quoted from the 1992 report was taken out. The Hungary 1990s game note was rewritten to rest on the fare decree alone. Now 54 records kept. Lines above that describe these editions are history. `tools/build.py` must not be rerun for this batch from the old data file.

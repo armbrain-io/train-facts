@@ -44,3 +44,7 @@
 
 ## Later: German rail regulator reports
 - Rows taken from the Bundesnetzagentur market reports were removed (batches 118 and 259). The reports print no reuse notice and the regulator's website notice (https://www.bundesnetzagentur.de/DE/Service/Impressum/start.html, read 2026-12-26) asks for written consent beyond its open data files. Its press releases were kept. The rows are in the git history if that reading is judged too strict.
+
+## Later: reuse notice of the German statistics office
+- 1995 rail statistics (Fachserie 8 Reihe 2) (FS-8-2-J-1995.pdf), page 2, read 2026-12-26: "Alle Rechte vorbehalten. Es ist insbesondere nicht gestattet, ohne ausdrückliche Genehmigung des Statistischen Bundesamtes diese Veröffentlichung oder Teile daraus für gewerbliche Zwecke zu übersetzen, zu vervielfältigen, auf Mikrofilm/-fiche zu verfilmen oder in elektronische Systeme einzuspeichern." Do not use this edition.
+- Removed: 8 records and their facts (53 fact rows in all), 1 game note, 1 lead. Now 97 records kept. Lines above that describe these editions are history. `tools/build.py` must not be rerun for this batch from the old data file.

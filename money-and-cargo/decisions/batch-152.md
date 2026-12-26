@@ -22,3 +22,7 @@
 
 ## After the check
 - 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Later: reuse notice of the German statistics office
+- 1995 transport price report (Fachserie 17 Reihe 9) (FS-17-9-J-1995.pdf), page 2, read 2026-12-26: "Alle Rechte vorbehalten. Es ist insbesondere nicht gestattet, ohne ausdrückliche Genehmigung des Statistischen Bundesamtes diese Veröffentlichung oder Teile daraus für gewerbliche Zwecke zu übersetzen, zu vervielfältigen, auf Mikrofilm/-fiche zu verfilmen oder in elektronische Systeme einzuspeichern." Do not use this edition.
+- Removed: 18 records and their facts (144 fact rows in all), 1 game note, 0 leads. Now 62 records kept. Lines above that describe these editions are history. `tools/build.py` must not be rerun for this batch from the old data file.
