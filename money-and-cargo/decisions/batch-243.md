@@ -30,5 +30,15 @@
 
 ## Gaps
 - No freight rates found. No fares except one Nepal ticket from 2004, which is later than the batch years.
-- Afghanistan had no railway accounts in these sources, only prices.
+- Afghanistan has prices only. The 1976 report says there is no railway in the country (printed page 10).
 - Nothing before 1880 for any of the four places.
+
+## Independent check
+- All 102 records were compared with the page images; none was removed. Changes are in batch-243-check.csv.
+- Title pages opened: Ferguson's Ceylon Directory for 1920-21 (scan page n43, revised up to October 1920) and Hong Kong Blue Book for the year 1928 (scan page n5, printed 1929). The 1906-7 handbook scan has lost its title page, and the archive's record says the title is assumed. Its 1905 table is dated on the page.
+- The 1905 total receipts and spending also match batch 088, which used another book.
+- Coffee was 36,282 tons in 1881-82, so the fall from 1880-81 was not steady.
+- The Afghan report does not say whether the price years are calendar or Afghan years.
+
+## After the check
+- 102 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
