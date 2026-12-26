@@ -7,7 +7,7 @@
 - Passengers leave out the Berlin S-Bahn (footnote 1 in the 1989 book, table title in the 1955 book). The S-Bahn has its own two rows. Its row name says Reichsbahn because the table title says these are the Reichsbahn's services.
 - Passengers by fare group are kept as shipments ("million passengers"), since the fares file needs a price. Commuters are all trips by season-ticket holders (footnote 3), and the reduced-price group has no season tickets (footnote 4).
 - Goods by kind leave out goods received across the border. Footnotes for 1950 (ores with metals, building materials with cement, grain with flour, potatoes with vegetables) are in the summaries.
-- Goods from the 1955 yearbook stand on a two-page spread. The left page holds the year and railway, the right page repeats the row number. The unit heading "1 000 Tonnen" is split by the fold: "1 000" on the left page, "Tonnen" on the right.
+- Goods from the 1955 yearbook stand on a two-page spread. The left page holds the year and railway, the right page repeats the row number. The unit heading "1 000 Tonnen" is split by the fold: "1 000" on the left page, "Tonnen" on the right. The unit fact cites the right page and the unit_multiplier fact cites the left.
 - Pay for 1975 was not used here: the year carries a small triangle mark whose meaning was not found.
 
 ## Totals checked
@@ -25,3 +25,6 @@
 ## Gaps
 - No freight rates found, no railway income or costs, no pay by single job, no fares after 1975, nothing for 1949, and nothing by season.
 - The yearbooks for 1956, 1960, 1970, 1975, 1978 and 1985 were not opened.
+
+## After the check
+- 100 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
